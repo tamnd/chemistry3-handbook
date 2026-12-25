@@ -69,7 +69,7 @@ Read this when your table is full. We let a program do the same. It throws the t
 The page for your counts, to copy. Left it is empty. Right it has ten counts for each string from a program. The thick mark is the mean of the ten, and the thin line is the value that the program would find after a great many runs. We picked a run whose means lie near the thin lines. Many runs scatter more, and this program does not stop at 100.
 :::
 
-In the model it takes 57 shakes on the average without a string, 40 with 10 cm, 20 with 5 cm and 7 with 2 cm. So the last column would be 1, 1.4, 2.8 and 7.7. Now give it a meaning. One free ball in the box is a concentration of *one ball per box*. The string of 2 cm does what 7.7 free balls in the box would do. That is the effective molarity.
+In the model it takes 57 shakes on the average without a string, 40 with 10 cm, 20 with 5 cm and 7.4 with 2 cm. So the last column would be 1, 1.4, 2.8 and 7.7. Now give it a meaning. One free ball in the box is a concentration of *one ball per box*. The string of 2 cm does what 7.7 free balls in the box would do. That is the effective molarity.
 
 Your counts will be smaller than those of the program, perhaps much smaller. Your balls *roll*, and on the way each one sweeps over a whole strip of the floor. The balls of the program only jump. Patches that do not cover the whole ball work the other way. Look at the ratio before you compare, for a part of such faults cancels in it.
 

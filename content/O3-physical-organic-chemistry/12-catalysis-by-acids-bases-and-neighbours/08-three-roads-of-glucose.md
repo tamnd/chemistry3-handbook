@@ -50,7 +50,7 @@ You need a pencil, graph paper and a calculator. The table is from the year 1907
 - *Base.* The slope is $8800 \pm 900$ L/(mol min) and the start $0.013 \pm 0.004$ per minute, from six points.
 - *The same place.* The two starts agree within their errors. The acid line knows it twenty times better, for one of its points is almost at zero. Hudson fixed $k_0$ and got 9750 for the base. With 0.0096 fixed, our fit gives 9500.
 - *The slowest pH.* $\tfrac12(14.00 + \lg(0.258/8800)) = 4.73$, and 4.71 with Hudson's constant.
-- *How sure?* An error of 10 percent in the slope moves the pH by $\tfrac12 \lg 1.1 = 0.02$. So the *formula* gives a sharp number even from poor points. But the rate stays within 1 percent of its lowest value from pH 3.4 to pH 5.9. The place is well known, and it is of little use.
+- *How sure?* An error of 10 percent in the slope moves the pH by $\tfrac12 \lg 1.1 = 0.02$. So the *formula* gives a sharp number even from poor points. But the rate stays within 1 percent of its lowest value from pH 3.4 to pH 6.1. The place is well known, and it is of little use.
 - *Pure water.* At pH 7 you get $0.0096 + 0.0009 = 0.0105$, and the table has 0.0106.
 - *The hidden road.* The base could take a proton by itself, with a term $k_\mathrm{B}[\mathrm{B}]$. The test is Section 2: one pH, more and more buffer. The table does not give the amount of the base, so it cannot answer. You may write "agrees with three roads", and you may not write "there are only three roads".
 

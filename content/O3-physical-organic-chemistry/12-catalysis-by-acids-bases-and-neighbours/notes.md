@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 Late in the nineteenth century people believed that one thing makes an acid help: its free protons. Hudson's paper of 1907 has this picture. He adds up water, H⁺ and OH⁻, and nobody else gets a term [@hudson1907].
 
-In 1924 J. N. Brønsted and Kai Pedersen published a long paper in Copenhagen on a small molecule that falls apart in water. Each base in the water helped by itself, and the stronger bases helped more. The relation of this chapter comes from there [@bronsted1924]. Hammett's line with the guests on a ring came more than ten years later.
+In 1924 J. N. Brønsted and Kai Pedersen published a long paper from Copenhagen on a small molecule that falls apart in water. Each base in the water helped by itself, and the stronger bases helped more. The relation of this chapter comes from there [@bronsted1924]. Hammett's line with the guests on a ring came more than ten years later.
 
 In the 1960s the question moved into the molecule. Fersht and Kirby asked what the neighbour in aspirin does [@fersht1967]. In 1971 Page and Jencks turned the help of a neighbour into entropy [@page1971]. Their paper answered another idea, that groups have to point at each other within a few degrees [@jencks1974]. In 1980 Kirby collected the known effective molarities in one long table [@kirby1980].
 

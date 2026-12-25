@@ -14,7 +14,7 @@ Take the lower reaction of @fig:nbr-two-mechanisms, where the proton goes to car
 Three compounds and five acids in water at 25 °C. Up: the logarithm of the constant $k_\mathrm{HA}$. To the right: the p$K_\mathrm{a}$ of the acid, so strong acids are on the left. The compounds are α-methoxystyrene and two of its relatives with a guest on the ring, opposite the double bond. Open points: $\ce{H3O+}$, which the lines leave out. Data: Table 1 of [@richard2007].
 :::
 
-The five acids of @fig:nbr-bronsted-line are, from right to left, ethanoic acid and four relatives of it with one or two electron-poor guests. Three of the relatives are worse to meet than ethanoic acid. Chloroethanoic acid is poisonous when it is swallowed, breathed in or gets on the skin, and it burns. Dichloroethanoic acid burns too and is poisonous through the skin, and cyanoethanoic acid burns. The fifth, methoxyethanoic acid, burns and may harm fertility or an unborn child [@pubchem2026]. We need nothing of them but ten numbers in a table.
+The five acids of @fig:nbr-bronsted-line are, from right to left, ethanoic acid and four relatives of it with one or two electron-poor guests. Each of them has its own warning. Chloroethanoic acid is poisonous when it is swallowed, breathed in or gets on the skin, and it burns. Dichloroethanoic acid burns too and is poisonous through the skin, and cyanoethanoic acid burns. The fifth, methoxyethanoic acid, burns and may harm fertility or an unborn child [@pubchem2026]. We need nothing of them but ten numbers in a table.
 
 ::: law law:nbr-bronsted (Brønsted relation) {lean="none: a regularity of measurements, not a theorem"}
 For one reaction with a family of similar acids, at one temperature, the points lie near a straight line, the **Brønsted relation**:
@@ -86,11 +86,11 @@ A model line that runs into the speed of meeting. For weak acids the slope is 0.
 
 So a slope near 0 in @fig:nbr-bend-at-limit does not mean "a pass right at the start". It can mean "no pass for the proton at all". You know the question from Chapter 7: when a line bends, ask whether another *step* has become the slow one (@law:ham-bends).
 
-*The slope can lie outside.* There is a family of carbon acids with a nitro group whose slope against hydroxide ion is *negative*: the stronger acid of the two loses its proton more slowly [@kresge1974]. No place on a road is less than zero. In these molecules the electrons move to their new places late, long after the proton has gone. So the pass does not feel what the end feels. What $\alpha$ measures is a share of energy. The place is our reading of it.
+*The slope can lie outside.* There is a family of carbon acids with a nitro group whose slope against hydroxide ion is *negative*: of two such acids the stronger one loses its proton more slowly [@kresge1974]. No place on a road is less than zero. In these molecules the electrons move to their new places late, long after the proton has gone. So the pass does not feel what the end feels. What $\alpha$ measures is a share of energy. The place is our reading of it.
 
 *The family can be mixed.* Take acids of different kinds together, some with a charge and some without, and you get a cloud. With luck the cloud has a slope, and it means nothing.
 
-After all this you may ask what $\alpha$ is still good for. It is good for a forecast inside the family. It is good for a comparison, because a change of $\alpha$ says more than its value. And it rules out something: a slope of 0.74 with a clean line rules out that the proton is only a guest who sits there before the slow step.
+After all this you may ask what $\alpha$ is still good for. It is good for a forecast inside the family. It is good for a comparison, because a change of $\alpha$ says more than its value. And it rules out something: a slope of 0.74 with a clean line rules out that the proton is only a guest who sits there before the slow step, and that nothing else helps. The twin of Section 2, a proton before and a base during the slow step, also gives a slope between 0 and 1.
 
 ## Before you go on {#sec:nbr-check-three}
 

@@ -90,7 +90,7 @@ One reaction, three ways to do the test. In the first row more buffer also means
 
 *Too little.* If HA adds 5 percent and your clock is good to 5 percent, you see a flat line and write "specific". But the flat line says only "$k_\mathrm{HA}$ is smaller than so much". Say how much.
 
-*The wrong buffer.* Some bases do more than take a proton. They attack the molecule themselves, as a partner and not as a helper. Then the products are different, and you find them if you look.
+*The wrong buffer.* Some bases do more than take a proton. They attack the molecule themselves, as a partner and not as a helper. Sometimes the products are different, and then you find them. Often they are not, for water opens the new piece afterwards, and at the end you have the same products as with a helper. Then only the piece in between shows it. Or you take a base with crowded groups, which can take a proton and cannot attack.
 
 ::: figure fig:nbr-stepwise {fig=o3-12-buffer-test-by-step width=1 interactive=buffer-test-by-step}
 The test step by step. On paper: the points after two, three and four flasks with the band of lines that still fit. In the reader you fill flask after flask and see the band shrink. The rate constants are those of @ex:nbr-buffer, with an error of 5 percent.

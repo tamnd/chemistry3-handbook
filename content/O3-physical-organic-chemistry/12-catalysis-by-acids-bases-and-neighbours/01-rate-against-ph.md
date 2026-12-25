@@ -53,7 +53,7 @@ $$ \mathrm{pH} = \tfrac12\left(14.00 + \lg\frac{0.258}{9750}\right) = \tfrac12(1
 
 *Another place.* Hudson had $K_\mathrm{w} = 1.4 \times 10^{-14}$, and with this number it is 4.64. In P4 you read 4.6 for it.
 
-*Which one is right?* Look at the constant at the bottom: $0.0096 + 2\sqrt{0.258 \times 9750 \times 10^{-14}} = 0.0096 + 0.00001$. The two helpers together do one part in a thousand of the work there. From pH 3.4 to pH 5.9 the rate changes by less than 1 percent. Nobody could see from the clock whether the bottom lies at 4.64 or at 4.71.
+*Which one is right?* Look at the constant at the bottom: $0.0096 + 2\sqrt{0.258 \times 9750 \times 10^{-14}} = 0.0096 + 0.00001$. The two helpers together do one part in a thousand of the work there. From pH 3.4 to pH 6.0 the rate changes by less than 1 percent. Nobody could see from the clock whether the bottom lies at 4.64 or at 4.71.
 :::
 
 ::: figure fig:nbr-glucose-valley {fig=o3-12-slowest-ph-of-glucose width=1}
