@@ -1,0 +1,3 @@
+- Added: B2 Chapter 4, "Electron Carriers": the ladder of potentials at pH 7, NAD⁺ and its hydride, flavins, iron-sulfur clusters and haem, the real potential of a carrier in a cell, a paper lab, a data lab, 15 problems with solutions, and three moving figures.
+- Added: two data sets for B2, `half-reactions` (potentials of twelve pairs at pH 7) and `nadh-in-its-pocket` (atoms of 1I10 around NADH), each with a program that checks them.
+- Changed: The plan of B2 and the numbers behind its figures now have ubiquinone at +0.07 V and cytochrome c at +0.25 V, each from an open source. The three falls of the breathing chain are 75, 35 and 110 kJ/mol. A source that nobody can open is gone from Chapters 10 and 11.

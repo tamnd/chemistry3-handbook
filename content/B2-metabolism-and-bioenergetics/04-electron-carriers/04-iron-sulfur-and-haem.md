@@ -12,7 +12,7 @@ Then take a metal. An iron ion can be $\ce{Fe^3+}$ or $\ce{Fe^2+}$. The differen
 An **iron-sulfur cluster** is a group of iron ions with sulfide ions, $\ce{S^2-}$, between them. As a rule, sulfur atoms of the amino acid cysteine tie it to a protein. In the proteins of this volume it takes and gives **one** electron.
 :::
 
-@fig:nad-clusters has the two common kinds. The small one is a flat rhomb of two irons and two sulfides. The large one is a cube, with iron and sulfide taking turns at the corners.
+@fig:nad-clusters has the two common kinds. The small one is a flat rhomb of two irons and two sulfides. The large one is a cube, with iron and sulfide taking turns at the corners [@wikipediaironsulfur2026].
 
 ::: figure fig:nad-clusters {fig=b2-04-cluster-shapes width=1}
 Two clusters, 2Fe−2S and 4Fe−4S. Orange is iron, and yellow is sulfur. The four outer sulfur atoms belong to cysteines of the protein. A drawing of the bonds, and not to scale.

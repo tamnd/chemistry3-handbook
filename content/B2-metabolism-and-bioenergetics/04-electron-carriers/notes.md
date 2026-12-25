@@ -12,7 +12,7 @@ Thirty years lie between "something in the juice" and "this carbon atom". We hav
 
 ## Where the numbers of the ladder come from {#sec:nad-numbers}
 
-- The potentials are those of a table on Wikipedia [@wikipediahalfreactions2026]. Two of them we took from elsewhere. For ubiquinone it is +0.07 V, a value in the membrane [@sarewicz2021], and for cytochrome c it is +0.25 V [@wikipediacytochromec2026]. Other tables have ubiquinone and cytochrome c a little higher or lower, by up to 0.04 V.
+- The potentials are those of a table on Wikipedia [@wikipediahalfreactions2026]. Two of them we took from elsewhere. For ubiquinone it is +0.07 V, a value in the membrane [@sarewicz2021], and for cytochrome c it is +0.25 V [@wikipediacytochromec2026]. Other tables have +0.10 V for ubiquinone. This would move 6 kJ/mol from the last two steps of the chain to the first one.
 - Each value has two digits after the point, NAD⁺ and NADP⁺ have three. So a step can be wrong by 0.01 or 0.02 V, and a $\Delta G^{\circ\prime}$ by 2 to 4 kJ/mol.
 - The lines "in a cell" of the table do not say which cell (@lab:nad-two-ratios).
 - The distances in @fig:nad-pocket were computed from the coordinates of 1I10 with a program of ours [@read2001ldh]. The crystal holds the carrier and a molecule that resembles pyruvate, so it shows the place just before the hand-over and not the hand-over itself.
