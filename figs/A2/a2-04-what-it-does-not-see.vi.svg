@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure a2-04-what-it-does-not-see from figs/A2/a2-04-what-it-does-not-see.py, function blind; fig:frg-not-seen -->
-<metadata id="m3-figure">{"name": "a2-04-what-it-does-not-see", "source": "figs/A2/a2-04-what-it-does-not-see.py", "function": "blind", "labels": ["fig:frg-not-seen"], "sha256": "32be578c762e0dfda4a0c6ed810ee6ce23d06a00c4cda7ea8f09964c428f67d6", "kind": "structure", "sidecar": "8aa4a323e2dad0865e4d1a042892fb233f7a1e943612f0bce6c168b973dea139", "alt": "Three balances in a row, each level. On the first lie 1,2-xylene and 1,4-xylene, both 106. On the second the two 1,2-dichloroethenes, both 96. On the third the two mirror images of butan-2-ol, both 74. Under them stand the witnesses who know: the carbon and proton spectra, the proton spectrum, and a tool that has a hand."}</metadata>
+<metadata id="m3-figure">{"name": "a2-04-what-it-does-not-see", "source": "figs/A2/a2-04-what-it-does-not-see.py", "function": "blind", "labels": ["fig:frg-not-seen"], "sha256": "ae902772d39e4b8200683d6fdb366a45aed78796c8c60a3a44e8920a8125c69b", "kind": "structure", "sidecar": "8aa4a323e2dad0865e4d1a042892fb233f7a1e943612f0bce6c168b973dea139", "alt": "Three balances in a row, each level. On the first lie 1,2-xylene and 1,4-xylene, both 106. On the second the two 1,2-dichloroethenes, both 96. On the third the two mirror images of butan-2-ol, both 74. Under them stand the witnesses who know: the carbon and proton spectra, the proton spectrum, and a tool that has a hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
