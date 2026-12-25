@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-check-alias from figs/F5/f5-07-length.py, function check; fig:fou-check-alias -->
-<metadata id="m3-figure">{"name": "f5-07-check-alias", "source": "figs/F5/f5-07-length.py", "function": "check", "labels": ["fig:fou-check-alias"], "sha256": "8212b18c114d2383ff28d875ac1b21e5a320a19fac246ac783903a7142794887", "kind": "graph", "sidecar": "541a666cc6228a0bc37e9e597c49c533ee89e01459cb533f214d383e4215c0df", "alt": "Two spectra on one scale. Spectrum 1 ends at 1975 and has lines at 951, 1200 and 1700. Spectrum 2 ends at 2634 and has lines at 1200, 1700 and 2268."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-check-alias", "source": "figs/F5/f5-07-length.py", "function": "check", "labels": ["fig:fou-check-alias"], "sha256": "c1e6a1956006e57fdede67258f11a270fcfb9f09d4b3ed5fd6cc8cc8635c0154", "kind": "graph", "sidecar": "541a666cc6228a0bc37e9e597c49c533ee89e01459cb533f214d383e4215c0df", "alt": "Two spectra on one scale. Spectrum 1 ends at 1975 and has lines at 951, 1200 and 1700. Spectrum 2 ends at 2634 and has lines at 1200, 1700 and 2268."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

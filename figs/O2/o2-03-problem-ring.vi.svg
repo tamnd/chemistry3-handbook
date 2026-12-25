@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="102.32pt" viewBox="0 0 310.41 102.32">
 <!-- figure o2-03-problem-ring from figs/O2/o2-03-problem-ring.py, function problem_ring; fig:imi-problem-ring -->
-<metadata id="m3-figure">{"name": "o2-03-problem-ring", "source": "figs/O2/o2-03-problem-ring.py", "function": "problem_ring", "labels": ["fig:imi-problem-ring"], "sha256": "0779d6eec98df81b5a9ff4e677b69692c368b5ba764c7784ff77fa1202893937", "kind": "structure", "sidecar": "9b74ce5f45d52c1a5785e4edf4c3a7ad8712b1f86f84a9ba97b2fdad3f12582e", "alt": "A chain: a carbon atom with a group COO minus and a group NH2, then two CH2 groups, then an aldehyde group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-problem-ring", "source": "figs/O2/o2-03-problem-ring.py", "function": "problem_ring", "labels": ["fig:imi-problem-ring"], "sha256": "f5de7aa455a00b5e56eba78fbd70ef0fdab0708a766d9e0985b943b3a4419b64", "kind": "structure", "sidecar": "9b74ce5f45d52c1a5785e4edf4c3a7ad8712b1f86f84a9ba97b2fdad3f12582e", "alt": "A chain: a carbon atom with a group COO minus and a group NH2, then two CH2 groups, then an aldehyde group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
