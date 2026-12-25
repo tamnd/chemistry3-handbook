@@ -1,0 +1,12 @@
+key: deoliveira2025
+type: web
+authors: [Mário J. de Oliveira]
+title: "Origins of the Ising model"
+publisher: "arXiv, 2509.00632"
+year: 2025
+url: https://arxiv.org/abs/2509.00632
+accessed: 2026-12-24
+open: true
+note: "A history: Lenz 1920, Ising 1924 and 1925, the average of the neighbours in alloys and on surfaces in 1934 and 1935, Peierls 1936, Kramers and Wannier 1941, Onsager 1944."
+uses:
+  P6/13: "Who proved what, and in which year."

@@ -11,3 +11,5 @@ doi: 10.1186/s13321-020-00456-1
 accessed: 2026-12-23
 open: true
 note: "CC BY 4.0. We read only the abstract. The paper has more authors than the first five that stand here."
+uses:
+  F5/11: "How a large collection checks and tidies each structure before it goes in."
