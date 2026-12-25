@@ -22,7 +22,7 @@ The band of the smoke has two causes. The smoke is *warm*, and there is *a lot o
 *The smoke* of one mole of methane is then 1 mol of carbon dioxide, 2 mol of water, 0.40 mol of oxygen and 9.03 mol of nitrogen.
 
 *Its heat,* with the column for 150 °C in the table of @sec:enr-sea-level:
-$$ 1 \times 4.97 + 2 \times 4.25 + 0.40 \times 3.73 + 9.03 \times 3.65 = \qty{47.9}{kJ} . $$
+$$ 1 \times \qty{4.97}{} + 2 \times \qty{4.25}{} + \qty{0.40}{} \times \qty{3.73}{} + \qty{9.03}{} \times \qty{3.65}{} = \qty{47.9}{kJ} . $$
 
 *The share* is $47.9/802.3 = 6.0$ percent.
 
@@ -36,7 +36,7 @@ What warm smoke takes away, for four readings of oxygen. The lines begin at 25 �
 :::
 
 The lines in @fig:enr-chimney-loss-lines are nearly straight. So a short rule is enough for a cellar. For methane
-$$ \text{loss in percent} \approx (0.041 + 0.035\,e)\,(t - \qty{25}{\degree C}) , $$ {#eq:enr-loss-rule}
+$$ \text{loss in percent} \approx (\qty{0.041}{} + \qty{0.035}{}\,e)\,(t - \qty{25}{\degree C}) , $$ {#eq:enr-loss-rule}
 with $t$ in °C and without its unit. The first part is the smoke of the exact air. The second part is the air that nobody needed. @exr:enr-straight-loss asks you to find both numbers.
 
 What does this say to the owner of a boiler? With 4 percent oxygen each degree in the chimney costs about 0.05 percent of the gas. That is little. But suppose the smoke of a boiler that is dirty inside is 50 degrees warmer. This is 2.4 percent in every hour of the winter.
@@ -73,7 +73,7 @@ It can, if it makes the smoke cold enough. Think of a cold glass on a warm day. 
 *The dew point.* Water has this vapour pressure at 55.7 °C [@iapws2012]. There the first drops come.
 
 *At 40 °C* the vapour pressure is 7.38 kPa. This is all that the vapour can have next to drops. The dry smoke, 10.43 mol, has the rest, $101.3 - 7.4 = 93.9$ kPa. So there are still
-$$ \qty{10.43}{mol} \times \frac{7.38}{93.9} = \qty{0.82}{mol} $$
+$$ \qty{10.43}{mol} \times \frac{\qty{7.38}{}}{\qty{93.9}{}} = \qty{0.82}{mol} $$
 of vapour. The other $2 - 0.82 = 1.18$ mol are liquid.
 
 *The heat.* $1.18 \times 44.0 = 51.9$ kJ, and $51.9/802.3 = 6.5$ percent of the lower heating value.
