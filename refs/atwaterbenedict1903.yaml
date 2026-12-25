@@ -1,0 +1,12 @@
+key: atwaterbenedict1903
+type: book
+authors: [Wilbur Olin Atwater, Francis Gano Benedict]
+title: "Experiments on the metabolism of matter and energy in the human body, 1900-1902"
+publisher: "United States Department of Agriculture, Office of Experiment Stations, Bulletin No. 136, Government Printing Office, Washington"
+year: 1903
+url: https://archive.org/details/experimentsonmet136atwa
+accessed: 2026-12-25
+open: true
+note: "A work of the government of the United States, scanned by the Internet Archive. Read by us: the description of the chamber, pages 193 to 198 with Tables 107 and 108, and the words on what income and outgo mean. The rest was not read."
+uses:
+  B2/01: "Table 107: energy from what was burned in the body and heat given off, for seven sets of days; and how the chamber was built."
