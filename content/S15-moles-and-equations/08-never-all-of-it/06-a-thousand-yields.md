@@ -6,7 +6,7 @@ title: A thousand yields
 
 ## The question
 
-Which yields do chemists get? A database has thousands of reactions from patents that the United States granted in 1976 [@ord1976; @kearnes2021]. A program read the patents and wrote down the yields. For 2,333 products it found a number in percent.
+Which yields do chemists get? A database has thousands of reactions from patents that the United States granted in 1976 [@ord1976; @kearnes2021]. A program read the patents and wrote down the yields. For 2333 products it found a number in percent.
 
 Nobody has compared these numbers with the printed pages. So a few of them can be wrong.
 
@@ -14,7 +14,7 @@ Guess first. Most of the yields lie between ______ and ______ percent.
 
 ::: lab lab:yld-thousand-yields (Forty yields by hand) {kind=data data=P1/ord-yields}
 
-You need a pencil, a ruler and about 30 minutes. A program has picked these 40 yields by chance out of the 2,333. They are in percent.
+You need a pencil, a ruler and about 30 minutes. A program has picked these 40 yields by chance out of the 2333. They are in percent.
 
 | | | | | | | | | | |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -40,7 +40,7 @@ Empty axes for step 3. There is one place for each ten percent.
 
 Finish your own bars before you read on.
 
-| Yield, percent | Your 40 | All 2,333 |
+| Yield, percent | Your 40 | All 2333 |
 | --- | ---: | ---: |
 | 0 up to 10 | 1 | 57 |
 | 10 up to 20 | 2 | 51 |
