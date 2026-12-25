@@ -27,7 +27,7 @@ How do you find out? You hang the box beside a station and wait.
 :::
 
 ::: figure fig:trc-station {fig=e2-13-sensor-against-station width=1}
-Each dot is one day at one place. If the box were right, all dots would lie on the line. The cloud follows the line and lies above it. We draw each eighth day. Measured [@barkjohn2021].
+Each dot is one day at one place. If the box were right, all dots would lie on the line. The cloud follows the line and lies above it. We draw each eighth day. One dot, with 60 at the station and 123 in the box, lies outside the picture. Measured [@barkjohn2021].
 :::
 
 ## Humid days {#sec:trc-humid}

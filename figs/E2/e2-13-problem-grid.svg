@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.95pt" height="210.94pt" viewBox="0 0 362.95 210.94">
 <!-- figure e2-13-problem-grid from figs/E2/e2-13-rest.py, function grid; fig:trc-problem-grid -->
-<metadata id="m3-figure">{"name": "e2-13-problem-grid", "source": "figs/E2/e2-13-rest.py", "function": "grid", "labels": ["fig:trc-problem-grid"], "sha256": "fcb09fd3daec9ff6d03254e8fd439874bbf510fb7a9eb85d21e6581e9e0d8c56", "kind": "drawing", "alt": "A square field of 100 metres with 25 sample points in a square grid 20 metres apart, and five round spots with a radius of 5 metres. One spot, near the upper edge, has a sample point inside. The other four lie between the points."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-grid", "source": "figs/E2/e2-13-rest.py", "function": "grid", "labels": ["fig:trc-problem-grid"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "drawing", "alt": "A square field of 100 metres with 25 sample points in a square grid 20 metres apart, and five round spots with a radius of 5 metres. One spot, near the upper edge, has a sample point inside. The other four lie between the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

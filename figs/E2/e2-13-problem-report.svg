@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-13-problem-report from figs/E2/e2-13-rest.py, function report; fig:trc-problem-report -->
-<metadata id="m3-figure">{"name": "e2-13-problem-report", "source": "figs/E2/e2-13-rest.py", "function": "report", "labels": ["fig:trc-problem-report"], "sha256": "fcb09fd3daec9ff6d03254e8fd439874bbf510fb7a9eb85d21e6581e9e0d8c56", "kind": "drawing", "alt": "Two sheets. Page 1, well in Mill Lane, results: nitrate 12 plus or minus 1 milligrams per litre, lead 1.4372 plus or minus 0.4 micrograms per litre, PFOA 0.0 nanograms per litre. Page 2, about the measurement: reporting limits nitrate 0.5 milligrams per litre, lead 0.5 micrograms per litre, PFOA empty. Field blank: nitrate below 0.5, lead 1.1. Day of the sample: empty."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-problem-report", "source": "figs/E2/e2-13-rest.py", "function": "report", "labels": ["fig:trc-problem-report"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "drawing", "alt": "Two sheets. Page 1, well in Mill Lane, results: nitrate 12 plus or minus 1 milligrams per litre, lead 1.4372 plus or minus 0.4 micrograms per litre, PFOA 0.0 nanograms per litre. Page 2, about the measurement: reporting limits nitrate 0.5 milligrams per litre, lead 0.5 micrograms per litre, PFOA empty. Field blank: nitrate below 0.5, lead 1.1. Day of the sample: empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

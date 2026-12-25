@@ -19,7 +19,7 @@ The tuna story is in the paper of 1980 [@settle1980]. We read its summary and no
 - **The sensors:** 12,246 pairs are not 12,246 days, for at some places two instruments of the station stood beside one box [@barkjohn2021]. The two counters of each box had to agree, or the day was left out.
 - **The mean of $n$ boxes** in @fig:trc-many is a game with a computer. It draws $n$ pairs by chance from all days and places. So the scatters know nothing of each other. In a real town they do.
 - **Riverside:** the days have at least 18 hours with a number [@epaairdata2026]. A real plan with filters begins on a fixed day for the whole country. We tried all six days.
-- **Three standard deviations** are a custom. Other rules take the number of blanks into account, and with seven blanks the American recipe comes to 3.14 [@epamdl2016].
+- Three standard deviations are a custom. Other rules take the number of blanks into account, and with seven blanks the American recipe comes to 3.14 [@epamdl2016].
 - **What is left out:** how the instruments work (volumes A4 and A5), the two kinds of error of a limit (A1), and the finer statistics for lists with gaps.
 
 ## One open question
