@@ -1,10 +1,9 @@
 """B2, Chapter 7, fig:cit-synthase. Citrate synthase open and closed, one ball for each residue."""
 
-import numpy as np
 from _b2_07 import FULL, LABEL, SULFUR, figure, page, say, tint
 from _b2_07_space import SMALL, shape
 
-H = 3.0
+H = 3.2
 LARGE, PART = "#1E3A5F", "#2AA198"
 
 
@@ -22,8 +21,7 @@ def draw(c):
             c.circle((x + s * p[0], 3.95 + s * p[1]), 0.1, n=16, fill="#F59E0B", color=SULFUR, width=0.4)
         for p in citrate:
             c.circle((x + s * p[0], 3.95 + s * p[1]), 0.1, n=16, fill="#DC2626", color=LABEL, width=0.4)
-        say(c, x, 7.3, t)
+        say(c, x, 7.62, t)
     for x, ink, t in ((0.5, LARGE, "large part"), (3.3, PART, "small part, 276 to 378"), (8.0, "#DC2626", "citrate"), (10.3, "#F59E0B", "coenzyme A")):
         c.circle((x, 0.35), 0.13, fill=ink, color=ink)
         say(c, x + 0.25, 0.35, t, "right")
-    assert np.isfinite(s)

@@ -1,7 +1,6 @@
 """B2, Chapter 7, fig:cit-ester-thioester. The lone pair of oxygen helps the C=O well, and the pair of sulfur helps it badly."""
 
 import numpy as np
-
 from _b2_07 import FULL, RIGHT, SULFUR, bend, figure, lines, mol, page, say
 
 H = 2.2

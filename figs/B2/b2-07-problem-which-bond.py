@@ -1,7 +1,6 @@
 """B2, Chapter 7, fig:cit-problem-bond. Four ions whose C-C bonds have letters."""
 
 import numpy as np
-
 from _b2_07 import FULL, LABEL, figure, mol, page, say
 
 H = 2.9

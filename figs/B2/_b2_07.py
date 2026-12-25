@@ -9,10 +9,8 @@
 
 import math
 
+from _b2 import CARBON, ELECTRON, GIBBS, GREY, LABEL, PHOSPHATE, PROTON, RIGHT, STRUT, WRONG, adp, atp, books, carbon, cross, hook, page, phosphate, proton, tray
 from chb.figlib import FULL, Canvas, figure, molecules, tint
-
-from _b2 import (CARBON, ELECTRON, GIBBS, GREY, LABEL, PHOSPHATE, PROTON, RIGHT, STRUT, WRONG, adp, atp, books, carbon, cross, hook, page,
-                 phosphate, proton, tray)
 
 ACCENT = "#0F6868"
 SULFUR = "#A16207"
@@ -105,7 +103,7 @@ class Frame:
 # the way of the atoms: the row is (carbon beside the C=O end, C=O, CH2, last), and each place holds the share of the molecules whose
 # label is there. One turn: the row 1, 2, 3, 4 with the guests M and C becomes 3, 2, M, C, and in one half of the cases C, M, 2, 3.
 def turn(row, guests=(0.0, 0.0)):
-    one, two, three, four = row
+    two, three = row[1:3]
     m, k = guests
     new = (three, two, m, k)
     return tuple((a + b) / 2 for a, b in zip(new, reversed(new), strict=True))

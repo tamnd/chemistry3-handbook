@@ -21,7 +21,7 @@ def draw(c):
         if way == 1:
             c.arrow((x0 + 2.6, Y), (X - R - 0.12, Y), width=1.6)
             say(c, x0 + 1.45, Y, first)
-            say(c, X, Y, second, size=SMALL) if len(second) < 8 else say(c, X, y0 + 0.36, second, size=SMALL)
+            say(c, X, Y if len(second) < 8 else y0 + 0.36, second, size=SMALL)
         elif way == 0:
             c.arrow((X + R + 0.12, Y), (x0 + 3.9, Y), width=1.6)
             say(c, X, Y, first, size=SMALL)

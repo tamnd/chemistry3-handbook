@@ -19,7 +19,7 @@ def at(a, k=1.0):
 def draw(c):
     page(c, FULL, H)
     # where the arrow of a step starts and ends, so that it does not run through the words
-    ends = {1: (103, 80), 2: (56, 33), 3: (11, -11), 4: (-33, -53), 5: (-83, -98), 6: (-127, -147), 7: (-169, -191), 8: (147, 124)}
+    ends = {1: (103, 80), 2: (49, 33), 3: (11, -11), 4: (-33, -50), 5: (-83, -98), 6: (-127, -147), 7: (-169, -191), 8: (145, 129)}
     for s, (a, b) in ends.items():
         c.path([at(a + (b - a) * k / 20) for k in range(21)], width=1.6, arrow="->")
         p = at((a + b) / 2, 0.86 if s not in (1, 5) else 0.82)
@@ -40,18 +40,20 @@ def draw(c):
         x, y = at(a, 1.04)
         c.path([(x, y), (x + 0.75, y)], width=1.2, arrow="->")
         say(c, x + 0.85, y, r"$\mathrm{CO_2}$", "right")
-        tray(c, x + 2.05, y, True, r=0.26, words="")
+        tray(c, x + 2.05, y, True, r=0.26)
     x, y = at(-90, 1.03)
     c.path([(x, y), (x, y - 0.6)], color=PHOSPHATE, width=1.3, arrow="->")
     say(c, x, 0.4, "GTP, " + COA + "−SH", color=PHOSPHATE)
     x, y = at(-137, 1.04)
     c.path([(x, y), (x - 0.75, y)], width=1.2, arrow="->")
-    tray(c, x - 1.1, y, True, True, r=0.26)
+    tray(c, x - 1.1, y, True, True, r=0.26, words="")
+    say(c, x - 1.45, y, r"$\mathrm{FADH_2}$", "left")
     x, y = at(180, 1.04)
     c.path([(x - 0.8, y), (x, y)], width=1.2, arrow="->")
     say(c, x - 0.9, y, r"$\mathrm{H_2O}$", "left")
     x, y = at(136, 1.04)
     c.path([(x, y), (x - 0.75, y)], width=1.2, arrow="->")
-    tray(c, x - 1.1, y, True, r=0.26)
+    tray(c, x - 1.1, y, True, r=0.26, words="")
+    say(c, x - 1.45, y, "NADH", "left")
     say(c, X, Y + 0.25, "eight steps,")
     say(c, X, Y - 0.2, "and back again")

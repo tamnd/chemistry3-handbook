@@ -32,12 +32,11 @@ def draw(c):
     c.circle(s, 0.27, fill="white", color=ACCENT, width=1.4)
     say(c, *s, "4")
     say(c, s[0], s[1] - 0.52, "succinate, to sugar")
-    for (x, y), q, side in (((6.1, 7.15), polar(X, Y, R + 0.1, 95), "top"), ((5.2, 4.75), (5.0, 3.55), "in")):
+    for (x, y), q in (((6.1, 7.15), polar(X, Y, R + 0.1, 95)), ((5.2, 4.75), (5.0, 3.55))):
         c.circle((x, y), 0.24, fill="white", color=LABEL, width=1.4)
         say(c, x, y, "2", color=LABEL)
         c.path([(x - 0.03, y - 0.27), q], color=LABEL, width=1.5, arrow="->")
         say(c, x + 0.35, y, "acetyl", "right", LABEL)
-        assert side
     p = polar(X, Y, R + 0.1, 154)
     c.path([p, (p[0] - 0.8, p[1] + 0.3)], width=1.1, arrow="->")
     tray(c, p[0] - 1.15, p[1] + 0.4, True, r=0.27)

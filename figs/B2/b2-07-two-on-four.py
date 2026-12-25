@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-two-on-four. The join of citrate synthase in four pictures, with the arrows of the pairs."""
 
-from _b2_07 import COA, FULL, LABEL, SMALL, Canvas, figure, mol, molecules, page, say, thick
+from _b2_07 import COA, FULL, SMALL, Canvas, figure, mol, molecules, page, say, thick
 
 H = 3.55
 JOIN = molecules.mechanism("mechanisms/citrate-synthase-join.yaml")
@@ -28,7 +28,7 @@ def draw(c):
     say(c, float(d.atom(s.index[20] + 1)[0]) + 0.35, 5.5, "enzyme", color="mutedtext", size=SMALL)
     d, s = state(c, 2, 9.9, 6.55, 0.7)
     say(c, 6.95, 8.65, "2. The pair attacks the C=O.", "right")
-    say(c, 9.2, 5.0, "oxaloacetate", "right", "mutedtext", SMALL)
+    say(c, 9.75, 4.85, "oxaloacetate", "right", "mutedtext", SMALL)
     d, s = state(c, 3, 3.3, 2.15, 0.74)
     thick(c, d, s.index[4] + 1, s.index[9] + 1)
     say(c, 0.2, 4.1, "3. Two and four are joined.", "right")
@@ -37,4 +37,3 @@ def draw(c):
     say(c, 6.95, 4.1, "4. Water has cut off the sulfur.", "right")
     say(c, 13.2, 2.6, COA + "−SH", "left")
     say(c, 9.6, 0.3, "citrate", color="mutedtext", size=SMALL)
-    assert LABEL

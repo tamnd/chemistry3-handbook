@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-halves. Succinate can be turned round in its pocket. Citrate cannot."""
 
-from _b2_07 import FULL, GREY, RIGHT, SMALL, WRONG, cross, figure, hook, page, road, say, tint
+from _b2_07 import FULL, GREY, RIGHT, SMALL, cross, figure, hook, page, road, say, tint
 
 H = 3.0
 ARM, ACID, OH = "#374151", "#1D4ED8", "#BE123C"
@@ -51,4 +51,3 @@ def draw(c):
     say(c, 3.35, 0.8, "The same thing lies in the pocket.")
     cross(c, 10.1, 1.55, 0.2)
     say(c, 10.1, 0.8, "The OH is at the wrong side.")
-    assert WRONG

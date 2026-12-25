@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-summary. Five pictures for the five ideas of the chapter."""
 
-from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, page, polar, road, say, thick, mol, tray
+from _b2_07 import ACCENT, COA, FULL, LABEL, SMALL, SULFUR, carbon, figure, mol, page, polar, road, say, thick, tray
 
 H = 3.3
 X, Y, R = 6.73, 3.9, 1.5

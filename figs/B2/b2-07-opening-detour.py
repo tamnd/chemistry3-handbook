@@ -1,6 +1,6 @@
 """B2, Chapter 7, fig:cit-opening. The straight way from an acetyl group to carbon dioxide is closed, and the way round is open."""
 
-from _b2_07 import FULL, LABEL, RIGHT, WRONG, carbon, cross, figure, lines, page, polar, road, say
+from _b2_07 import FULL, RIGHT, WRONG, carbon, cross, figure, lines, page, polar, road, say
 
 H = 2.75
 

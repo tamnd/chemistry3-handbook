@@ -1,9 +1,8 @@
 """B2, Chapter 7, fig:cit-map. The map of metabolism with the round place in colour."""
 
+from _b2 import page
 from _b2_map import HEIGHT, WIDTH, Map
 from chb.figlib import figure
-
-from _b2 import page
 
 
 @figure("b2-07-map-the-circle", size=(WIDTH, HEIGHT), kind="map",

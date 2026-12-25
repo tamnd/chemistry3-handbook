@@ -1,0 +1,42 @@
+# B2, chapter 7. All residues of one chain of citrate synthase, open (1CTS) and closed (2CTS), to turn. The still picture is figs/B2/b2-07-synthase-closes.py.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape: 1 open, 2 closed", vi: "Hình dạng: 1 mở, 2 đóng"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: touch
+    label: {en: "Amino acids that touch the citrate", vi: "Số amino acid chạm vào citrate"}
+    digits: 0
+  - key: moved
+    label: {en: "Way of number 311 from its open place", vi: "Quãng đường của số 311 từ chỗ khi mở"}
+    unit: "Å"
+    digits: 0
+say:
+  open:
+    en: "Open. The red citrate lies in a gap that reaches the water. Now go to shape 2 and watch the small part."
+    vi: "Mở. Citrate màu đỏ nằm trong một khe thông ra nước. Hãy chuyển sang hình dạng 2 và nhìn phần nhỏ."
+  closed:
+    en: "Closed. The small part has turned by 19 degrees, and the gap is shut. The orange coenzyme A lies beside the citrate."
+    vi: "Đóng. Phần nhỏ đã quay 19 độ, và khe đã khép. Coenzyme A màu cam nằm cạnh citrate."
+# From a second program (Python with numpy), which lays the two chains on each other with a quaternion: 12.47 angstrom for residue 311.
+checks:
+  - in: {shape: 1, turn: 0, tilt: 0}
+    out: {touch: 4, moved: 0, say: open}
+  - in: {shape: 2, turn: 0, tilt: 0}
+    out: {touch: 10, moved: 12.4523090228, say: closed}
