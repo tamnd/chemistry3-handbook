@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure b2-07-first-carbon-leaves from figs/B2/b2-07-first-carbon-leaves.py, function draw; fig:cit-first-carbon -->
-<metadata id="m3-figure">{"name": "b2-07-first-carbon-leaves", "source": "figs/B2/b2-07-first-carbon-leaves.py", "function": "draw", "labels": ["fig:cit-first-carbon"], "sha256": "2763cc0397cd92a34d773cc6594ace7b602965876a6ea7d59d2bd3faa34f831b", "kind": "structure", "alt": "Left pyruvate, with a ring around the carbon atom of its carboxylate. A long arrow goes to the right, to acetyl coenzyme A. Above the arrow an empty tray comes in and a full tray goes out. Below the arrow coenzyme A comes in and carbon dioxide goes out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-first-carbon-leaves", "source": "figs/B2/b2-07-first-carbon-leaves.py", "function": "draw", "labels": ["fig:cit-first-carbon"], "sha256": "b283deaaddf56a3df17c974d632e9b26cc10ebc32a5d395b2f5213f7214fd635", "kind": "structure", "alt": "Left pyruvate, with a ring around the carbon atom of its carboxylate. A long arrow goes to the right, to acetyl coenzyme A. Above the arrow an empty tray comes in and a full tray goes out. Below the arrow coenzyme A comes in and carbon dioxide goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

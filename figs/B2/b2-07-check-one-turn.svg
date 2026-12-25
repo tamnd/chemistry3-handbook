@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b2-07-check-one-turn from figs/B2/b2-07-check-one-turn.py, function draw; fig:cit-check-turn -->
-<metadata id="m3-figure">{"name": "b2-07-check-one-turn", "source": "figs/B2/b2-07-check-one-turn.py", "function": "draw", "labels": ["fig:cit-check-turn"], "sha256": "0942510ef656146ac7b4296ef112405b0305dc30d9080e891a1be3fab1018711", "kind": "graph", "alt": "A bill. Left, what goes in: one acetyl coenzyme A, three empty round trays, one empty square tray, GDP with phosphate, two water. In the middle a ring with an arrow. Right, what comes out: an empty box before carbon dioxide, before NADH, before FADH2 and before GTP, and one coenzyme A with its H."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-check-one-turn", "source": "figs/B2/b2-07-check-one-turn.py", "function": "draw", "labels": ["fig:cit-check-turn"], "sha256": "e971e0db58053d4e6b1f68e52a0851a67dedcbc70f931596600b74c86778ca07", "kind": "graph", "alt": "A bill. Left, what goes in: one acetyl coenzyme A, three empty round trays, one empty square tray, GDP with phosphate, two water. In the middle a ring with an arrow. Right, what comes out: an empty box before carbon dioxide, before NADH, before FADH2 and before GTP, and one coenzyme A with its H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure b2-07-ester-and-thioester from figs/B2/b2-07-ester-and-thioester.py, function draw; fig:cit-ester-thioester -->
-<metadata id="m3-figure">{"name": "b2-07-ester-and-thioester", "source": "figs/B2/b2-07-ester-and-thioester.py", "function": "draw", "labels": ["fig:cit-ester-thioester"], "sha256": "36e9598203d66439c26697330aa0da8aa742ec28714622508382ad215d06a84d", "kind": "structure", "alt": "Two structures side by side. Left methyl ethanoate, an ester, with a lone pair at the oxygen atom in the chain and a thick curved arrow from it to the bond to the C=O. Right the same molecule with sulfur in this place, written with CoA at its end; the lobe of the pair is larger, and the curved arrow is thin and dashed."}</metadata>
+<metadata id="m3-figure">{"name": "b2-07-ester-and-thioester", "source": "figs/B2/b2-07-ester-and-thioester.py", "function": "draw", "labels": ["fig:cit-ester-thioester"], "sha256": "274fa5ca49963d046229c7f5b0299558c367ac8cb77e491c2d3c2e82678d7b5f", "kind": "structure", "alt": "Two structures side by side. Left methyl ethanoate, an ester, with a lone pair at the oxygen atom in the chain and a thick curved arrow from it to the bond to the C=O. Right the same molecule with sulfur in this place, written with CoA at its end; the lobe of the pair is larger, and the curved arrow is thin and dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
