@@ -31,11 +31,11 @@ A flavin between a carrier of two and a chain of ones. Two electrons arrive toge
 This has a consequence for the ladder. The rung of NAD⁺ is the same for all enzymes, because the carrier is free. A flavin feels the protein around it. A positive charge near the ring makes the electrons more welcome, and the potential goes up. So "the potential of FAD" does not exist. Our table has −0.22 V, and that is an example [@wikipediahalfreactions2026]. Each flavin enzyme has its own rung, and it is just where the enzyme needs it.
 
 ::: example ex:nad-which-flavin (Where must the rung be?)
-An enzyme takes two electrons from succinate (+0.03 V) and gives them to ubiquinone (+0.07 V). Where on the ladder can the flavin of this enzyme stand, if no step in between should cost more than 10 kJ/mol?
+An enzyme takes two electrons from succinate (+0.03 V) and gives them to ubiquinone (+0.07 V). Where on the ladder can the flavin of this enzyme stand, if no step in between should cost more than 25 kJ/mol?
 
-*Solution.* A climb of 10 kJ/mol with two electrons is $10/(2 \times 96.485) = 0.052$ V. From succinate we may climb so much, up to $0.03 - 0.05 = -0.02$ V. From the flavin to ubiquinone we may climb as much again, so the flavin may stand as low as $0.07 + 0.05 = +0.12$ V. Its rung lies between −0.02 V and +0.12 V.
+*Solution.* A climb of 25 kJ/mol with two electrons is $25/(2 \times 96.485) = 0.13$ V. From succinate we may climb so much, up to $0.03 - 0.13 = -0.10$ V. From the flavin to ubiquinone we may climb as much again, so the flavin may stand as low as $0.07 + 0.13 = +0.20$ V. Its rung lies between −0.10 V and +0.20 V.
 
-*Check.* The −0.22 V of the table lies far outside. A flavin with that number would need 48 kJ/mol to be filled by succinate. So this enzyme must hold its flavin in such a way that it takes electrons more eagerly. You will meet it in Chapters 7 and 10, under the name Complex II.
+*Check.* The −0.22 V of the table lies far outside. A flavin with that number would need 48 kJ/mol to be filled by succinate. So this enzyme must hold its flavin in such a way that it takes electrons more eagerly. Does it? A paper that computes with this enzyme uses −0.079 V for its flavin [@markevich2023]. That is inside our range, near the upper end. The climb from succinate costs 21 kJ/mol, and the steps after it pay for it. You will meet the enzyme in Chapters 7 and 10, under the name Complex II.
 :::
 
 Ubiquinone, by the way, is a carrier too. It is a small ring on a long greasy tail, and it swims in the membrane, not in the water. Like a flavin it can take one electron or two. Chapter 10 shows what a clever machine makes out of that.

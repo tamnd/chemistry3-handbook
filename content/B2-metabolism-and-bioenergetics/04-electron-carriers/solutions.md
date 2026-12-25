@@ -69,7 +69,7 @@ where Fe stands for the haem of a cytochrome c. It needs two of them.
 :::
 
 ::: solution exr:nad-hydride-arrow
-(a) First arrow: from the O−H bond to the base of the enzyme, which takes the H⁺. In the same step the pair on the oxygen atom comes down to make the C=O. Second arrow: from the C−H bond to the carbon atom opposite the nitrogen atom of the ring. Third arrow: a pair of the ring goes to the $\ce{N+}$. Some books draw the pair of the O−H bond straight into the C=O, with one arrow. Both ways say the same.
+(a) First arrow: from the lone pair of the base to the H of the OH. The base takes this H as an H⁺. Second arrow: the pair of the O−H bond stays behind and comes down between C and O, where it makes the C=O. Third arrow: from the C−H bond to the carbon atom opposite the nitrogen atom of the ring. The other two are in the ring. The pair of the double bond beside this carbon atom moves one bond on, and the pair of the C=N bond goes to the $\ce{N+}$. Now the nitrogen atom has a lone pair and no charge, and the ring is that of NADH.
 
 (b) $\ce{CH3CH2OH + NAD+ -> CH3CHO + NADH + H+}$. The H of the carbon atom is on the ring now, with its two electrons. The H of the OH is an H⁺ in the water.
 

@@ -123,5 +123,5 @@ The number of trays in a cell is small. The number of electrons in a day is not.
 :::
 
 ::: figure fig:nad-check-count {fig=b2-04-check-count-electrons width=1}
-For @chk:nad-count-electrons. The sign ? stands for how many carriers there are.
+For @chk:nad-count-electrons. In lines 1 and 2 the sign ? stands for how many carriers there are. In line 3 it stands for a full tray or an empty one.
 :::

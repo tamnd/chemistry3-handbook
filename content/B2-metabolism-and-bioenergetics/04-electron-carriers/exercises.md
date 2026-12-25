@@ -37,7 +37,7 @@ Give $\Delta E^{\circ\prime}$ and $\Delta G^{\circ\prime}$ for each. Write the b
 ::: exercise exr:nad-hydride-arrow {level=1 kind=data views=true}
 **A hydride with its arrows.** An enzyme lets ethanol give its hydride to NAD⁺. Ethanol becomes ethanal, $\ce{CH3CHO}$. Take @fig:nad-what-moves as a model.
 
-- *(a)* Draw ethanol with both H of its second carbon atom, and beside it the ring of NAD⁺. Draw three arrows: from the O−H bond, from a C−H bond, and in the ring.
+- *(a)* Draw ethanol with both H of its second carbon atom, and beside it the ring of NAD⁺ and a base of the enzyme. Draw five arrows: one from the base, one from the O−H bond, one from a C−H bond, and two in the ring.
 - *(b)* Write the equation with symbols. Where is each of the two H that left ethanol?
 - *(c)* What would an instrument show at 340 nm?
 - *(d)* A friend draws the arrow from the *H atom* to the ring. What is wrong with it?
