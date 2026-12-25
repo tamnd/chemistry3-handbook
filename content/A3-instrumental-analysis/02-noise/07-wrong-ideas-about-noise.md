@@ -19,7 +19,7 @@ The mean of all readings so far, up to the thousandth. It settles down, and it s
 ::: misconception mis:noi-bad-instrument (Noise means that the instrument is bad)
 A good instrument should give a line without fur. But the rain on the roof falls on a perfect detector too. A display that *never* trembles should make you ask. Perhaps a program has smoothed it, or the last digits were cut off, or the instrument has only a few steps for its numbers.
 
-*A better question:* how large is the noise beside the root of the count? If it is near the root, the instrument is as good as nature lets it be, and only more light can help (@sec:noi-root).
+*A better question:* how large is the noise beside the root of the count? If it is near the root, the noise is that of the counting itself. Then only more counts help: more light, more time, or a detector that misses fewer photons (@sec:noi-root).
 :::
 
 ::: misconception mis:noi-smooth-is-sure (A smooth line is a sure line)

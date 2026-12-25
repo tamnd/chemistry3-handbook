@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-02-blank-sample-blank from figs/A3/a3-02-drift.py, function between; fig:noi-between -->
-<metadata id="m3-figure">{"name": "a3-02-blank-sample-blank", "source": "figs/A3/a3-02-drift.py", "function": "between", "labels": ["fig:noi-between"], "sha256": "b2ea9d2c8fde77840ee3e2c40401f1494f75cbe2341a274d356501c53b6600b9", "kind": "graph", "alt": "A blank reads 20.0, then the sample reads 51.0, then the blank reads 24.0. A dashed line joins the two blanks and is at 22.0 under the sample. A long arrow from the level of the first blank up to the sample is called 31.0 and has a cross. A shorter one from the line between the blanks is called 29.0 and has a hook."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-blank-sample-blank", "source": "figs/A3/a3-02-drift.py", "function": "between", "labels": ["fig:noi-between"], "sha256": "87b3a49f025b67e0780431296ca3711ede914bcd03e909002c18616a05cc5fb4", "kind": "graph", "alt": "A blank reads 20.0, then the sample reads 51.0, then the blank reads 24.0. A dashed line joins the two blanks and is at 22.0 under the sample. A long arrow from the level of the first blank up to the sample is called 31.0 and has a cross. A shorter one from the line between the blanks is called 29.0 and has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

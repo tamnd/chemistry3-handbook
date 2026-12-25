@@ -133,6 +133,8 @@ def real(c):
     n = (1, 2, 4, 8, 16, 32)
     d = [neighbours(y, k) for k in n]
     assert all(abs(a - b) < 0.06 for a, b in zip(d, (16.3, 16.7, 17.6, 21.3, 35.5, 65.3), strict=True)), d
+    flat = y - np.polyval(np.polyfit(t, y, 1), t)
+    assert round(neighbours(flat, 1)) == 16 and round(neighbours(flat, 16)) == 17
     q = Plot(c, (8.7, 1.25, 13.1, 5.9), (0.9, 36), (2.2, 90), logx=True, logy=True)
     q.axes(n, (3, 10, 30), "readings in a group", "neighbours are apart by", fx=lambda v: f"{v:g}", fy=lambda v: f"{v:g}")
     q.points(n, [d[0] / k**0.5 for k in n], GREY, 1.4, dash="dashed")

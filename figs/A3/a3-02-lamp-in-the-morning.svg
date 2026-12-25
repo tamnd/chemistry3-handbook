@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure a3-02-lamp-in-the-morning from figs/A3/a3-02-drift.py, function morning; fig:noi-morning -->
-<metadata id="m3-figure">{"name": "a3-02-lamp-in-the-morning", "source": "figs/A3/a3-02-drift.py", "function": "morning", "labels": ["fig:noi-morning"], "sha256": "b2ea9d2c8fde77840ee3e2c40401f1494f75cbe2341a274d356501c53b6600b9", "kind": "graph", "alt": "A curve rises from 92 percent at the start, first fast and then more and more slowly, and is at 99.6 percent after half an hour. The first half hour is shaded grey, and in it stands: do not measure yet. After it the curve is nearly level."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-lamp-in-the-morning", "source": "figs/A3/a3-02-drift.py", "function": "morning", "labels": ["fig:noi-morning"], "sha256": "87b3a49f025b67e0780431296ca3711ede914bcd03e909002c18616a05cc5fb4", "kind": "graph", "alt": "A curve rises from 92 percent at the start, first fast and then more and more slowly, and is at 99.6 percent after half an hour. The first half hour is shaded grey, and in it stands: do not measure yet. After it the curve is nearly level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
