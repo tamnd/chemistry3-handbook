@@ -26,9 +26,9 @@ One swing takes 9 fs. So the left bond gives its energy to the right one within 
 
 Look at three atoms in a row, as in carbon dioxide, and let them move only along the row. Atom 1 is moved by $u_1$, atom 2 by $u_2$, atom 3 by $u_3$. How large is the force on each of them?
 
-If the whole molecule moves by the same amount, nothing is stretched, and no force acts. If only atom 1 moves out by 1, its bond pulls it back, and the same bond pulls atom 2 after it. So each displacement gives a force on each atom. For three atoms these are nine numbers. We write them in the **table of springs** $\mathbf F$. The row says which atom feels the force, and the column says which atom has moved.
+If the whole molecule moves by the same amount, nothing is stretched, and no force acts. If only atom 1 moves out by 1, its bond pulls it back, and the same bond pulls atom 2 after it. So each displacement gives a force on each atom. For three atoms these are nine numbers. We write them in the *table of springs* $\mathbf F$. The row says which atom feels the force, and the column says which atom has moved.
 
-The **table of masses** $\mathbf M$ is simple. It has the masses on its diagonal and zero everywhere else (@fig:nmd-tables).
+The *table of masses* $\mathbf M$ is simple. It has the masses on its diagonal and zero everywhere else (@fig:nmd-tables).
 
 ::: figure fig:nmd-tables {fig=p5-06-springs-table-masses-table width=1}
 The two tables for carbon dioxide along its row. $k$ is the spring of a bond, and $k_{12}$ says how much one bond feels the other. Each row of the left table has the sum zero.

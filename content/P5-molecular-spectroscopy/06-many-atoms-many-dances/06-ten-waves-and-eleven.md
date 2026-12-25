@@ -36,7 +36,7 @@ The dance in step moves both bonds in the same way. The dance against each other
 
 1. **First bond.** Compute $A + B$ for each square from 0 to 21, and draw the points on the upper strip. Take 1 cm for the number 1.
 2. **Second bond.** Compute $A - B$, and draw the points on the lower strip.
-3. **Join** the points of each strip with a smooth line.
+3. **A smooth line.** Join the points of each strip with a smooth line.
 4. **Rest.** Mark on each strip where this bond stands still.
 5. **Look ahead.** The table ends at square 21, but the strip goes on to 42. Draw with a dashed line how both bonds go on. Do not compute anything.
 6. **A name.** Write beside the upper strip the wavenumber of this wave. Can you?

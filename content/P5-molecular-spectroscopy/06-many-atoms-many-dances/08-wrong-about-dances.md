@@ -23,7 +23,7 @@ Left, the wrong picture: each bond has its own line. Right, the right one: each 
 ::: misconception mis:nmd-one-at-a-time (A molecule dances one dance at a time)
 Books draw the dances one beside the other, as we did in @fig:nmd-dances. So it looks as if a molecule chooses one of them. We found no study about it.
 
-All dances are there all the time. Even in the lowest state each of them has half a step of energy, so no atom ever stands still. For water this makes 54 kJ/mol (@exr:nmd-zero-point). The light adds one step to one dance, and the others go on.
+All dances are there all the time, and each motion is a sum of them (@sec:nmd-keeps-its-form). Even in the lowest state each of them has half a step of energy, so no atom ever stands still. For water this makes 54 kJ/mol (@exr:nmd-zero-point). The light adds one step to one dance, and the others go on.
 
 *A better sentence:* the drawings are the letters, and the molecule always writes with all of them.
 :::

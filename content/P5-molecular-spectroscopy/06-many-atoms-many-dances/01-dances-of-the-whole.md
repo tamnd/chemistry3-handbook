@@ -38,7 +38,7 @@ How many dances are there? F7 has given the answer and its proof (@der:wig-three
 Three atoms have nine arrows. Three of them carry the whole molecule away, three turn it, and three are dances.
 :::
 
-::: law rule:nmd-count (The number of the dances) {lean="none: recalled from F7, where the proof stands"}
+::: law law:nmd-count (The number of the dances) {lean="none: recalled from F7, where the proof stands"}
 A molecule with $N$ atoms has
 $$ 3N - 6 \ \text{dances, or}\ 3N - 5\ \text{when all atoms lie on one line.} $$ {#eq:nmd-count}
 Each dance is counted once. When two dances have the same frequency because of the shape, the table prints one number for them, but they are two.
