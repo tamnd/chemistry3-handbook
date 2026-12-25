@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:swe-which-material
 1. A là tinh bột thẳng, B là bông, C là glycogen và D là tinh bột có nhánh.
-2. A thành xanh. D thành tím ngả đỏ, vì các sợi xoắn của nó ngắn. B giữ màu nâu của giọt. Bài không nói C làm gì. Các chuỗi của nó có khoảng 13 mắt xích, nên theo cái thước, bạn có thể chờ đợi nhiều nhất là màu cam.
+2. A thành xanh. D thành tím ngả đỏ, vì các sợi xoắn của nó ngắn. B giữ màu nâu của giọt. Bài không nói C làm gì. Các chuỗi của nó có khoảng 13 mắt xích, nên theo cái thước, bạn có thể đoán là nhiều nhất là màu cam.
 3. Ở thẻ B. Nó không có mối nối α nào.
 4. Bông làm từ cùng một loại đường, D-glucose. Các mối nối giữa các mắt xích thì chỉ sang hướng khác.
 :::

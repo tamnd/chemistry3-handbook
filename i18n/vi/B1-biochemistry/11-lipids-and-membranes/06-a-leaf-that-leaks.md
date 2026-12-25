@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Bức hình chờ đợi là một phỏng đoán có lí do. Chưa có người nào làm bài thực hành này.
+**Chưa có người nào làm thử.** Bức hình về kết quả là một phỏng đoán có lí do. Chưa có người nào làm bài thực hành này.
 
 Màu của bắp cải tím nằm trong một cái túi ở bên trong mỗi tế bào, gọi là không bào, và cái túi ấy có màng [@wikipediavacuole2026]. Chừng nào các tấm màng còn lành, màu còn ở trong. Khi bạn thấy màu trong nước, có một tấm màng đã thủng.
 
@@ -55,7 +55,7 @@ Bạn cần hai lá bắp cải tím, một cái thước, một con dao, năm c
 Trước hết hãy viết ra thứ tự của chính bạn.
 
 ::: figure fig:lip-cups {fig=b1-11-lab-cups-of-cabbage width=1}
-Điều chúng tôi chờ đợi sau 30 phút, vẽ thành hình. Cốc có các miếng đông đá có màu đậm nhất. Nước lạnh và nước muối vẫn nhạt. Với cốc ấm thì chúng tôi không biết, nên nó có một dấu hỏi.
+Điều chúng tôi đoán sẽ thấy sau 30 phút, vẽ thành hình. Cốc có các miếng đông đá có màu đậm nhất. Nước lạnh và nước muối vẫn nhạt. Với cốc ấm thì chúng tôi không biết, nên nó có một dấu hỏi.
 :::
 
 *Đông đá.* Chúng tôi chờ màu đậm nhất ở đây. Khi nước trong lá đóng băng, các tinh thể lớn dần và các tế bào mất nước cho chúng [@wikipediafreezing2026]. Các tấm màng rách, và các đuôi bị ép vào nhau. Khi đá tan, các lỗ quá lớn và quá nhiều nên không khép lại được. Miếng lá cũng mềm, vì các tế bào không còn giữ nước dưới áp suất nữa.

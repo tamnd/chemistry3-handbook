@@ -81,6 +81,6 @@ Cho câu kiểm tra 1. Một đoạn chuỗi trước và sau ba cách xử lí 
 ::: check chk:the-egg-turns-white
 1. Hãy nhìn @fig:fld-check-broke. Trong ba cách xử lí *a*, *b* và *c*, cách nào là sự biến tính, và hai cách kia là gì?
 2. Một quả trứng chín đã nguội. Các chuỗi của nó vẫn có những chữ cái như trước. Vì sao chúng không cuộn gấp trở lại?
-3. Lòng trắng sống được trộn với một trăm phần nước. Sau đó hỗn hợp được đun nóng rồi để nguội. Bạn chờ đợi nhiều màu trắng hơn hay ít hơn so với trong chảo?
+3. Lòng trắng sống được trộn với một trăm phần nước. Sau đó hỗn hợp được đun nóng rồi để nguội. Bạn đoán sẽ có nhiều màu trắng hơn hay ít hơn so với trong chảo?
 4. Sữa có 3 % protein, vậy vì sao nó không đông chắc lại khi bạn đun? Hãy dùng những gì bạn biết về casein.
 :::

@@ -26,7 +26,7 @@ Table: Khoảng cách giữa các nguyên tử lưu huỳnh của các cysteine 
 
 1. Những cặp nào liên kết với nhau? Trong các cặp *không* liên kết, khoảng cách nhỏ nhất là bao nhiêu? Có chỗ nào đáng ngờ không?
 2. Với mỗi cầu nối, hãy đếm số gốc của cái vòng mà nó khép lại, từ cysteine đầu đến cysteine thứ hai, không tính cysteine đầu.
-3. Một chuỗi đang mở, và các nhóm SH của nó tình cờ gặp nhau. Bạn chờ đợi cặp nào gặp nhau nhiều nhất? Đó có phải là một cặp đúng không?
+3. Một chuỗi đang mở, và các nhóm SH của nó tình cờ gặp nhau. Theo bạn, cặp nào gặp nhau nhiều nhất? Đó có phải là một cặp đúng không?
 
 **Phần hai: lấy đi một cầu nối.** Klink và các cộng sự làm ra bốn dạng mới của ribonuclease. Ở mỗi dạng, hai cysteine đã được thay bằng alanine, nên thiếu một cầu nối. Cả bốn dạng vẫn cuộn gấp và vẫn cắt RNA. Sau đó họ đo nhiệt độ nóng chảy và lượng nhiệt mà sự mở ra thu vào [@klink2000].
 
@@ -70,6 +70,6 @@ Table: Sự nóng chảy của ribonuclease khi thiếu một cầu nối, ở p
 
 Số của bạn có thể khác ở chữ số thứ hai. Với hàng đầu tiên, công thức đã ra ngoài giới hạn của mình, vì 25 °C thấp hơn $T_\mathrm{m}$ đến 37 độ. Giá trị tốt hơn là −42 (@sec:fld-melting). Với hai hàng cuối, công thức dùng tốt, vì ở đó 25 °C gần với $T_\mathrm{m}$. Để trên bàn của bạn, hai protein này đã mở gần một nửa.
 
-*Câu 6.* Mất cầu nối có vòng nhỏ thì $T_\mathrm{m}$ giảm 19 độ, mất ba cầu nối có vòng lớn thì giảm 23, 35 và 36 độ. Vậy vòng nhỏ ít quan trọng nhất. Từ cán cân, bạn chờ đợi đúng điều ấy: một cầu nối có ích vì nó lấy bớt tự do của chuỗi *mở*, và vòng lớn thì lấy đi nhiều hơn. Nhưng ba vòng lớn gần bằng cỡ nhau mà chênh nhau đến 13 độ. Vậy cỡ của vòng chưa phải là toàn bộ câu chuyện. Bốn dấu chéo thì ít quá, và đừng ai kẻ một đường thẳng qua chúng.
+*Câu 6.* Mất cầu nối có vòng nhỏ thì $T_\mathrm{m}$ giảm 19 độ, mất ba cầu nối có vòng lớn thì giảm 23, 35 và 36 độ. Vậy vòng nhỏ ít quan trọng nhất. Từ cán cân, bạn đoán trước được đúng điều ấy: một cầu nối có ích vì nó lấy bớt tự do của chuỗi *mở*, và vòng lớn thì lấy đi nhiều hơn. Nhưng ba vòng lớn gần bằng cỡ nhau mà chênh nhau đến 13 độ. Vậy cỡ của vòng chưa phải là toàn bộ câu chuyện. Bốn dấu chéo thì ít quá, và đừng ai kẻ một đường thẳng qua chúng.
 
 *Và điều chính.* Cả bốn dạng vẫn cuộn gấp. Cầu nối làm cho hình tự nhiên chắc hơn, chứ không chọn ra hình ấy. Bạn đã thấy điều này hai lần, một lần từ phía Anfinsen và một lần từ phía này.

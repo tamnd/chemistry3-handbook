@@ -27,7 +27,7 @@ Cán cân của một protein là −25 kJ/mol ở 25 °C.
 Một protein có mười cysteine và năm cầu nối. Người ta mở các cầu nối ra, rồi chúng khép lại trong urea.
 
 - *(a)* Có bao nhiêu cách ghép cặp?
-- *(b)* Bạn chờ đợi nó làm được bao nhiêu công việc của protein tự nhiên?
+- *(b)* Theo bạn, nó làm được bao nhiêu công việc của protein tự nhiên?
 - *(c)* Bao nhiêu phần số chuỗi có đúng bạn ghép, ít nhất là cho cysteine đầu tiên?
 :::
 
@@ -104,7 +104,7 @@ Một chuỗi có 50 gốc, và mỗi gốc chỉ có hai hình. Mỗi giây chu
 
 - *(a)* *Liên kết.* Cầu nối 65-72 ra sao? Trên gốc 65 còn lại gì?
 - *(b)* *Cả chuỗi.* Điều gì thay đổi ở trạng thái cuộn gấp, và điều gì ở trạng thái mở? Cán cân nghiêng về phía nào?
-- *(c)* Hãy dùng bảng của @lab:fld-ribonuclease. Bạn chờ đợi nhiệt độ nóng chảy khoảng bao nhiêu?
+- *(c)* Hãy dùng bảng của @lab:fld-ribonuclease. Theo bạn, nhiệt độ nóng chảy vào khoảng bao nhiêu?
 - *(d)* Klink và các cộng sự thay *cả hai* cysteine của một cặp chứ không chỉ một. Họ đã tránh được rắc rối nào?
 :::
 

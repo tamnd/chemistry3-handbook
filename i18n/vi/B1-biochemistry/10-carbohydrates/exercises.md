@@ -105,7 +105,7 @@ Cho @exr:swe-lactose-free. Lactose giảm, còn glucose và galactose cùng nhau
 ::: exercise exr:swe-less-crowded {level=2 kind=data}
 **Nhóm đứng thẳng không tệ như đáng lẽ phải thế.** Trên vòng sáu nguyên tử carbon, một nhóm OH đứng thẳng tốn 3,6 kJ/mol [@wikipediaavalue2026].
 
-1. Từ cái giá ấy, bạn chờ đợi phần của α là bao nhiêu ở 25 °C? Lấy $RT$ = 2,479 kJ/mol.
+1. Từ cái giá ấy, theo bạn phần của α là bao nhiêu ở 25 °C? Lấy $RT$ = 2,479 kJ/mol.
 2. So với 36,3 phần trăm đo được. Ở glucose, giá là bao nhiêu, và còn thiếu bao nhiêu kJ/mol?
 3. Carbon 1 có gì ở bên cạnh mà không nguyên tử carbon nào của cyclohexane có?
 4. Hãy nghĩ ra một phép thử: bạn sẽ đo phân tử nào để biết câu trả lời ở phần 3 có đúng không?

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Bức hình chờ đợi được lấy từ những gì người khác đã đo ở chuối. Chưa có người nào làm bài thực hành này.
+**Chưa có người nào làm thử.** Bức hình về kết quả được lấy từ những gì người khác đã đo ở chuối. Chưa có người nào làm bài thực hành này.
 
 ::: lab lab:swe-banana-map (Bản đồ của một quả chuối) {kind=home kit=kitchen,pharmacy adult=true materials="fruit 400 g, iodine-tincture 0.2 mL 2 %, vitamin-c 1 tablet, water 100 mL, paper 4 pieces, gloves 2 pieces, safety-glasses 2 pieces"}
 
@@ -47,7 +47,7 @@ Bạn cần ba quả chuối: một quả còn xanh, một quả vàng và một
 Trước hết hãy làm bản đồ của chính bạn.
 
 ::: figure fig:swe-banana {fig=b1-10-lab-banana-drops width=1}
-Điều chúng tôi chờ đợi, vẽ thành hình. Lát của quả xanh sẫm lại gần như khắp nơi. Lát của quả vàng có vài chỗ màu xanh. Lát của quả đốm giữ màu nâu của giọt. Các thanh cho khoảng của lượng tinh bột và lượng đường nhiều nhất trong 100 g quả tươi, lúc bắt đầu chín và lúc chín hẳn, lấy từ một bài tổng quan.
+Điều chúng tôi đoán sẽ thấy, vẽ thành hình. Lát của quả xanh sẫm lại gần như khắp nơi. Lát của quả vàng có vài chỗ màu xanh. Lát của quả đốm giữ màu nâu của giọt. Các thanh cho khoảng của lượng tinh bột và lượng đường nhiều nhất trong 100 g quả tươi, lúc bắt đầu chín và lúc chín hẳn, lấy từ một bài tổng quan.
 :::
 
 *Đằng sau đó là gì.* Người ta hái chuối khi còn xanh, với 12 đến 35 phần trăm tinh bột. Lúc chín hẳn, nó còn từ 15 đến dưới 1 phần trăm, và có đến 20 phần trăm đường tan được. Bốn phần năm chỗ đường ấy là sucrose, phần còn lại là glucose và fructose với lượng bằng nhau [@cordenunsi2019]. Vậy tinh bột không biến đi đâu cả. Các enzyme của quả đã cắt nó thành glucose, và từ đó quả làm ra những loại đường nhỏ hơn.

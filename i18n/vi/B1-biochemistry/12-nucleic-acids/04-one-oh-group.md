@@ -15,7 +15,7 @@ Mối nối trong cả hai chuỗi là một: một nguyên tử phosphorus vớ
 RNA thì có một kẻ tấn công không cần đến từ bên ngoài. Nhóm OH ở carbon 2′ nằm ngay cạnh mối nối, trên nguyên tử carbon kế bên. Khi nó mất proton, một nguyên tử oxygen mang điện âm xuất hiện đúng chỗ cần thiết.
 
 ::: figure fig:dna-oh-attacks {fig=b1-12-oh-attacks-its-neighbour width=1}
-Một chuỗi RNA đứt trong base như thế nào. Một ion $\ce{OH-}$ lấy proton của nhóm OH ở carbon 2′. Nguyên tử oxygen còn lại tấn công nguyên tử phosphorus. Trong một khoảnh khắc phosphorus có năm hàng xóm. Rồi nguyên tử oxygen của đường tiếp theo rời đi. $\ce{OCH3}$ thay cho phần còn lại của chuỗi. Vòng là phân tử đường, vẽ không có base và không có carbon 5′.
+Một chuỗi RNA đứt trong dung dịch base như thế nào. Một ion $\ce{OH-}$ lấy proton của nhóm OH ở carbon 2′. Nguyên tử oxygen còn lại tấn công nguyên tử phosphorus. Trong một khoảnh khắc phosphorus có năm hàng xóm. Rồi nguyên tử oxygen của đường tiếp theo rời đi. $\ce{OCH3}$ thay cho phần còn lại của chuỗi. Vòng là phân tử đường, vẽ không có base và không có carbon 5′.
 :::
 
 Hãy cầm bút chì đi qua @fig:dna-oh-attacks.

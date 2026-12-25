@@ -35,7 +35,7 @@ Ubiquitin có 76 gốc. Ở 28 gốc trong đó, mạch bên như dầu, tức 3
 
 *Lời giải.* Từ tâm ra ngoài, danh sách là Leu 43, Leu 67, Val 26, Val 5, Ile 30, Lys 27, Leu 69, Leu 50, Gln 41, Ile 23, Leu 15, Ile 3, Leu 56, Val 17, Ile 61, Ile 13 và Ile 44. Chỉ lysine 27 và glutamine 41 là không như dầu. Vậy là 15 trên 17, tức 88 phần trăm.
 
-*Kiểm tra.* Nếu các chỗ được bốc thăm, ta sẽ chờ đợi $17 \times 0{,}37 = 6{,}3$ mạch bên như dầu. Khả năng bốc thăm được 15 hoặc hơn là khoảng một phần triệu.
+*Kiểm tra.* Nếu các chỗ được bốc thăm, ta sẽ có khoảng $17 \times 0{,}37 = 6{,}3$ mạch bên như dầu. Khả năng bốc thăm được 15 hoặc hơn là khoảng một phần triệu.
 :::
 
 @fig:fld-inside cho thấy phần lõi này. Còn lysine 27? Mạch dài của nó như dầu cho đến tận nguyên tử cuối cùng. NH₃⁺ ở đầu mạch cách một nguyên tử oxygen của aspartate 52 có 2,9 Å, dấu cộng nằm cạnh dấu trừ. Một điện tích có thể ở bên trong, nếu ở đó có bạn của nó.

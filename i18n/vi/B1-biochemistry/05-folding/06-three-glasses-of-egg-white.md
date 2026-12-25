@@ -42,7 +42,7 @@ Bạn cần bốn cốc thuỷ tinh trong, bốn thìa nhỏ, một cái chén, 
 :::
 
 ::: figure fig:fld-lab-glasses {fig=b1-05-lab-four-cups width=1}
-Điều bạn có thể chờ đợi sau một giờ, vẽ phác: trong nước có những sợi và một đám mờ mỏng, trong nước muối thì ít hơn, trong giấm có những mẩu trắng, còn miếng trứng chín vẫn như cũ.
+Điều bạn có thể thấy sau một giờ, vẽ phác: trong nước có những sợi và một đám mờ mỏng, trong nước muối thì ít hơn, trong giấm có những mẩu trắng, còn miếng trứng chín vẫn như cũ.
 :::
 
 ## Hãy so sánh {#sec:fld-lab-compare}
@@ -51,9 +51,9 @@ Hãy tự làm phần của bạn trước.
 
 *Nước.* Phần lớn lòng trắng vẫn trong. Bạn thấy có những sợi trong đó, vì lòng trắng không đặc như nhau ở mọi chỗ. Có thể bạn còn thấy một đám mờ mỏng. Lòng trắng có vài protein thuộc nhóm *globulin*, và nhóm này không tan trong nước tinh khiết. Chúng cần một ít muối [@wikipediaglobulin2026]. Trứng sống có sẵn muối của mình, và bạn đã pha loãng nó.
 
-*Nước muối.* Chúng tôi chờ đợi đây là cốc trong nhất trong ba cốc. Vậy ở đây muối giữ protein lại trong nước, chứ không làm protein hoá trắng. Điều này khớp với @sec:fld-three-ways: chỉ riêng muối thì không mở được viên. Chỉ ai đã đọc rằng "muối làm protein tách ra khỏi nước" mới thấy bất ngờ. Chuyện ấy cũng có, nhưng cần nhiều muối hơn hẳn.
+*Nước muối.* Chúng tôi đoán đây là cốc trong nhất trong ba cốc. Vậy ở đây muối giữ protein lại trong nước, chứ không làm protein hoá trắng. Điều này khớp với @sec:fld-three-ways: chỉ riêng muối thì không mở được viên. Chỉ ai đã đọc rằng "muối làm protein tách ra khỏi nước" mới thấy bất ngờ. Chuyện ấy cũng có, nhưng cần nhiều muối hơn hẳn.
 
-*Giấm.* Chúng tôi chờ đợi những vụn trắng hoặc một lớp màng trắng trong vòng vài phút, và sau một giờ thì nhiều hơn. Acid đưa proton cho các nhóm COO⁻. Nhiều viên mở ra, và các chuỗi của chúng dính vào nhau. Thứ này mềm hơn trứng chín, vì có ít chuỗi tham gia hơn.
+*Giấm.* Chúng tôi đoán sẽ có những vụn trắng hoặc một lớp màng trắng trong vòng vài phút, và sau một giờ thì nhiều hơn. Acid đưa proton cho các nhóm COO⁻. Nhiều viên mở ra, và các chuỗi của chúng dính vào nhau. Thứ này mềm hơn trứng chín, vì có ít chuỗi tham gia hơn.
 
 *Trứng chín.* Không có gì xảy ra. Miếng trứng không tan trong một giờ, và để cả tháng cũng không tan.
 

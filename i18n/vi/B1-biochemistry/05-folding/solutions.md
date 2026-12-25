@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:the-chain-knows
 1. Chỉ câu *A* suy ra được. Câu *B* nói quá, vì chỉ một protein được thử, và insulin thì không trở lại. Câu *C* nói ngược: các cầu nối đi theo hình dạng. Câu *D* nói về tế bào, mà trong cốc thì không có tế bào nào. Thí nghiệm cho thấy ở đây *không cần* giúp đỡ. Nó không cho thấy rằng tế bào chẳng bao giờ giúp.
-2. $5 \times 3 \times 1 = 15$ cách. Vậy khoảng mười lăm chuỗi có một chuỗi đúng bộ, và bạn chờ đợi chừng 7 phần trăm công việc.
+2. $5 \times 3 \times 1 = 15$ cách. Vậy khoảng mười lăm chuỗi có một chuỗi đúng bộ, nên có thể đoán là còn chừng 7 phần trăm công việc.
 3. Nó thỉnh thoảng mở các cầu nối, cả cầu đúng lẫn cầu sai, để các nhóm SH được chọn lại. Nó không chọn thay.
 4. Ngẫu nhiên chỉ cho 1 phần trăm. Vậy chuỗi đã không mở hẳn. Một phần hình cũ còn sót lại đã đưa các cysteine đúng đến với nhau. Khi đó, bạn không còn nói được rằng các chữ cái đã làm việc ấy mà không cần ai giúp.
 :::
@@ -169,7 +169,7 @@ Trong hình phác trong không gian, cả ba lúc sau đều trông tệ. Bạn 
 
 (b) Ở trạng thái cuộn gấp, thoạt nhìn ít có gì thay đổi, vì O và S ở cùng một chỗ. (O nhỏ hơn và nhóm OH thích có bạn để tạo liên kết hydrogen, nên có thể kém hơn một chút.) Ở trạng thái mở, vòng 7 gốc không còn khép kín, và chuỗi được tự do hơn. Điều đó có lợi cho trạng thái mở.
 
-(c) Dạng thiếu cầu nối 65-72 nóng chảy ở 316 K, so với 335 K. Hãy chờ đợi một giá trị ở gần đó. Nó không nhất thiết phải bằng, vì dạng kia có hai alanine, còn ở đây có một serine và một SH tự do.
+(c) Dạng thiếu cầu nối 65-72 nóng chảy ở 316 K, so với 335 K. Có thể đoán một giá trị ở gần đó. Nó không nhất thiết phải bằng, vì dạng kia có hai alanine, còn ở đây có một serine và một SH tự do.
 
 (d) Một SH tự do có thể mở một cầu S-S của chính chuỗi ấy hoặc của chuỗi khác, rồi giành lấy một bạn cho mình. Khi đó thứ bạn đo là một hỗn hợp các cầu nối sai, chứ không phải tác động của một cầu nối bị thiếu.
 :::

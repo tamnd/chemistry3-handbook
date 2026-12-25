@@ -6,11 +6,11 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Bức tranh chúng tôi chờ đợi lấy từ công thức của những người khác, họ dùng nước rửa bát hoặc cồn mạnh hơn. Chúng tôi không tìm được ai đã ghi lại kết quả với xà phòng rửa tay thường. Chưa có người nào làm bài thực hành này.
+**Chưa có người nào làm thử.** Bức tranh về kết quả lấy từ công thức của những người khác, họ dùng nước rửa bát hoặc cồn mạnh hơn. Chúng tôi không tìm được ai đã ghi lại kết quả với xà phòng rửa tay thường. Chưa có người nào làm bài thực hành này.
 
 ::: lab lab:dna-strawberry (Những sợi chỉ trong cốc) {kind=home kit=kitchen,pharmacy adult=true materials="fruit 100 g, soap 1 g, salt 1 g, water 100 mL, rubbing-alcohol 50 mL 70 %, ice 200 g, coffee-filter 1 piece, paper 2 pieces, safety-glasses 2 pieces"}
 
-**Câu hỏi.** Bạn có thể làm cho những sợi chỉ của một quả dâu tây hiện ra không? Hãy đoán trước. Ở ranh giới giữa nước dâu đỏ và cồn, tôi chờ đợi ______ (không có gì, một đám mờ, những sợi trắng). Màu của các sợi sẽ là ______ .
+**Câu hỏi.** Bạn có thể làm cho những sợi chỉ của một quả dâu tây hiện ra không? Hãy đoán trước. Ở ranh giới giữa nước dâu đỏ và cồn, tôi đoán sẽ thấy ______ (không có gì, một đám mờ, những sợi trắng). Màu của các sợi sẽ là ______ .
 
 ::: safety {ghs=GHS02,GHS07}
 Một người lớn làm mọi bước có chai cồn. Các hình đồ cảnh báo là ngọn lửa (GHS02) và dấu chấm than (GHS07), cả hai đều của cồn sát trùng.

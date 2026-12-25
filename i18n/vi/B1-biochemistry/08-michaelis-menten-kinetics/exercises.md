@@ -205,7 +205,7 @@ Một chương trình làm ra năm tốc độ từ một định luật có $K_
 :::
 
 ::: exercise exr:mmk-five-concentrations {level=3 kind=context}
-Một phòng thí nghiệm có một enzyme mới. Dựa vào những enzyme tương tự, họ chờ đợi $K_\mathrm{M}$ vào khoảng 2 mmol/L, nhưng nó có thể nhỏ hơn hoặc lớn hơn ba lần. Cơ chất tan được đến 20 mmol/L. Lượng enzyme đủ cho năm tốc độ.
+Một phòng thí nghiệm có một enzyme mới. Dựa vào những enzyme tương tự, họ đoán $K_\mathrm{M}$ vào khoảng 2 mmol/L, nhưng nó có thể nhỏ hơn hoặc lớn hơn ba lần. Cơ chất tan được đến 20 mmol/L. Lượng enzyme đủ cho năm tốc độ.
 
 - *(a)* Có người đề nghị 4, 8, 12, 16 và 20 mmol/L, có người khác đề nghị 0,2; 0,4; 0,6; 0,8 và 1,0. Mỗi người sẽ biết được gì, và không biết được gì?
 - *(b)* Hãy đề nghị năm nồng độ của riêng bạn.

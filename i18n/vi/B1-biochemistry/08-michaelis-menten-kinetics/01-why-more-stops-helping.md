@@ -104,7 +104,7 @@ Cho câu kiểm tra dưới đây. Một enzyme với đường cong tự đặt
 :::
 
 ::: check chk:why-more-stops-helping
-1. Đọc $r_\mathrm{max}$ và $K_\mathrm{M}$ từ @fig:mmk-check-read. Bạn chờ đợi tốc độ nào ở 6 mmol/L?
+1. Đọc $r_\mathrm{max}$ và $K_\mathrm{M}$ từ @fig:mmk-check-read. Theo bạn, tốc độ là bao nhiêu ở 6 mmol/L?
 2. Một enzyme làm việc ở 75 phần trăm tốc độ cao nhất của nó. Cơ chất bằng mấy lần $K_\mathrm{M}$? Muốn có 95 phần trăm thì cơ chất phải ở đâu?
 3. Bạn lấy nhiều enzyme gấp ba lần. Điều gì xảy ra với $r_\mathrm{max}$, với $K_\mathrm{M}$, và với thời gian của một lượt?
 4. Có người nói: "Có nhiều cơ chất hơn thì enzyme làm việc chăm hơn." Hãy nói lại cho đúng, trong một câu.

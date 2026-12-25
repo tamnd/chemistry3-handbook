@@ -119,7 +119,7 @@ Hãy lấy mạch 5′-ACGTTGCA-3′ và mạch ghép đôi của nó, tức hai
 1. Trong chương này có gì ủng hộ An?
 2. Một bài báo năm 2001 so sánh nhiều vi sinh vật, và tên bài nói rằng phần G và C cao *không phải* là một sự thích nghi với nhiệt độ cao [@hurst2001]. Chúng tôi chỉ đọc tên bài. Hãy nêu ba thứ khác có thể giữ một chuỗi xoắn dài đóng lại trong nước nóng.
 3. DNA của một tế bào như thế là một vòng tròn không có đầu. Vì sao điều đó giúp được?
-4. Các RNA trong ribosome cuộn gấp với những thân ngắn. Bạn có chờ đợi rằng phần G và C đối với chúng quan trọng hơn đối với DNA không? Hãy nêu một lí do.
+4. Các RNA trong ribosome cuộn gấp với những thân ngắn. Bạn có nghĩ rằng phần G và C đối với chúng quan trọng hơn đối với DNA không? Hãy nêu một lí do.
 :::
 
 ::: exercise exr:dna-oldest {level=2 kind=estimation}
@@ -167,8 +167,8 @@ Hãy lấy mạch 5′-ACGTTGCA-3′ và mạch ghép đôi của nó, tức hai
 **Do tình cờ.** Văn bản của người có 3,1 tỉ cặp. Hãy coi nó như một hàng chữ gieo ra bằng một con xúc xắc có bốn mặt như nhau.
 
 1. Một từ có 12 chữ có thể bắt đầu ở bao nhiêu chỗ, nếu bạn đọc cả hai mạch?
-2. Bạn chờ đợi gặp một từ 12 chữ cho trước bao nhiêu lần do tình cờ?
-3. Một từ phải dài bao nhiêu để bạn chờ đợi gặp nó ít hơn một lần?
+2. Chỉ do tình cờ, một từ 12 chữ cho trước xuất hiện khoảng bao nhiêu lần?
+3. Một từ phải dài bao nhiêu để chỉ do tình cờ, trung bình nó xuất hiện ít hơn một lần?
 4. Có những từ giống hệt nhau trên cả hai mạch khi đọc từ 5′ đến 3′, như CGCGAATTCGCG. Câu 2 có đúng cho chúng không?
 5. Văn bản thật không được gieo bằng xúc xắc. Điều đó làm câu trả lời của bạn ở câu 3 thay đổi theo hướng nào?
 :::

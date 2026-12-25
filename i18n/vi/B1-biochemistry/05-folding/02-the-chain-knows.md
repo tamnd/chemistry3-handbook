@@ -79,7 +79,7 @@ Cho câu kiểm tra 1. Bốn câu nói về thí nghiệm với ribonuclease.
 
 ::: check chk:the-chain-knows
 1. Trong bốn câu ở @fig:fld-check-shows, những câu nào suy ra được từ thí nghiệm? Với mỗi câu không suy ra được, hãy nêu một lí do.
-2. Một protein có sáu cysteine và ba cầu nối. Có bao nhiêu cách ghép cặp chúng, và bạn chờ đợi nó làm được bao nhiêu công việc sau khi khép lại trong urea?
+2. Một protein có sáu cysteine và ba cầu nối. Có bao nhiêu cách ghép cặp chúng, và theo bạn nó làm được bao nhiêu công việc sau khi khép lại trong urea?
 3. Chút thiol làm gì, và không làm gì?
 4. Giả sử protein khép lại trong urea làm được 40 phần trăm công việc. Khi đó bạn sẽ nói gì về chuỗi mở?
 :::

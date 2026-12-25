@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: lab lab:dna-paper-screw (Một cái thang bằng giấy) {kind=activity materials="paper 1 piece" kit=kitchen adult=true}
 
-**Câu hỏi.** Một cái thang giấy phẳng dài 29 cm. Bạn xoay một đầu đi hai vòng so với đầu kia. Khi ấy nó dài bao nhiêu? Tôi chờ đợi ______ cm.
+**Câu hỏi.** Một cái thang giấy phẳng dài 29 cm. Bạn xoay một đầu đi hai vòng so với đầu kia. Khi ấy nó dài bao nhiêu? Tôi đoán ______ cm.
 
 ::: safety
 - *Kéo* cắt đứt tay. Trẻ em chỉ cắt khi có người lớn ngồi bên cạnh, và không ai cầm kéo đang mở mà đi lại.

@@ -16,7 +16,7 @@ Từ bộ phận đến kho lưu trữ: mắt xích, cặp, chồng, và nhóm O
 - *Cặp.* A với T có hai liên kết hydrogen, và G với C có ba. Mọi cặp đều rộng như nhau, 10,6 Å từ đường đến đường trong 1BNA. Vậy hình dạng không phụ thuộc vào lời nhắn, số A bằng số T và số G bằng số C.
 - *Cái vít.* Các cặp cách nhau 0,332 nm, và 10,5 cặp làm thành một vòng. Hai mạch chạy ngược chiều nhau, và một rãnh rộng hơn rãnh kia. Một bức ảnh cho biết vòng, bậc và độ dời của hai mạch, nhưng không cho biết cặp nào.
 - *Cái giữ.* Xếp chồng góp trung bình 5,1 kJ/mol cho một bậc, còn ghép đôi góp 1,0. Tổng theo các cặp kề nhau cho biết trước nhiệt độ nóng chảy. Nhiều mạch hơn và nhiều muối hơn thì nhiệt độ ấy tăng.
-- *Một nhóm OH.* Ở carbon 2′, RNA có một kẻ tấn công nằm cạnh mỗi mối nối, nên nó đứt trong base yếu. Nó cũng cuộn gấp, và một số RNA làm việc như enzyme. DNA có T, nên một chữ U trong đó được nhận ra là chỗ hỏng.
+- *Một nhóm OH.* Ở carbon 2′, RNA có một kẻ tấn công nằm cạnh mỗi mối nối, nên nó đứt trong dung dịch base yếu. Nó cũng cuộn gấp, và một số RNA làm việc như enzyme. DNA có T, nên một chữ U trong đó được nhận ra là chỗ hỏng.
 - *Các con số.* Một cặp có 618 g/mol, hai điện tích và hai bit. DNA của một tế bào người dài hai mét và nặng sáu picôgam.
 
 ## Các công thức và giới hạn của chúng

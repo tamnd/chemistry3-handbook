@@ -28,7 +28,7 @@ Học xong chương này, bạn có thể:
 - ghép đôi các base bằng đúng các liên kết hydrogen, và viết mạch kia từ 5′ đến 3′;
 - tính chiều dài, số vòng và khối lượng của một chuỗi kép;
 - nói đoạn nào trong hai đoạn xoắn ngắn nóng chảy trước, và tính xem ở nhiệt độ nào;
-- vẽ bằng mũi tên vì sao một chuỗi RNA đứt trong base yếu, và vì sao DNA không đứt theo cách ấy.
+- vẽ bằng mũi tên vì sao một chuỗi RNA đứt trong dung dịch base yếu, và vì sao DNA không đứt theo cách ấy.
 
 ## Bạn đã sẵn sàng chưa?
 
