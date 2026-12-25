@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure i1-11-colours-over-gaps from figs/I1/i1-11-colours-and-gaps.py, function colours_over_gaps; fig:hal-colours-over-gaps -->
-<metadata id="m3-figure">{"name": "i1-11-colours-over-gaps", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "colours_over_gaps", "labels": ["fig:hal-colours-over-gaps"], "sha256": "25dd80bea47b21e5f8def1d41b79f752b809018675ababfc1d54d1598e89508f", "kind": "spectrum", "alt": "Four curves one below the other over the wavelength from 200 to 700 nanometres, each scaled to its own top. Fluorine has its top at 284.5 nm, chlorine at 330, bromine at 415 and iodine at 525. A coloured strip from 380 to 720 nm marks the light that an eye sees. Only the foot of chlorine reaches it, bromine covers the violet and the blue, and iodine covers the green."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-colours-over-gaps", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "colours_over_gaps", "labels": ["fig:hal-colours-over-gaps"], "sha256": "d34e9e444124760326fbc2849d27ecb5df28470e10c548732a420c32e0a3b78b", "kind": "spectrum", "alt": "Four curves one below the other over the wavelength from 200 to 700 nanometres, each scaled to its own top. Fluorine has its top at 284.5 nm, chlorine at 330, bromine at 415 and iodine at 525. A coloured strip from 380 to 720 nm marks the light that an eye sees. Only the foot of chlorine reaches it, bromine covers the violet and the blue, and iodine covers the green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

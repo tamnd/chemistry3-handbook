@@ -1,0 +1,14 @@
+key: petit1819
+type: article
+authors: [A.-T. Petit, P.-L. Dulong]
+title: "Recherches sur quelques points importants de la théorie de la chaleur"
+journal: Annales de Chimie et de Physique
+volume: 10
+pages: 395-413
+year: 1819
+url: https://web.lemoyne.edu/giunta/PETIT.html
+accessed: 2026-12-24
+open: true
+note: Read in the English translation of the Annals of Philosophy, which Carmen Giunta put on the web. A table gives the specific heats of thirteen elements, their atom weights with oxygen as 1, and the products, which lie between 0.3675 and 0.3830. The text says that the atoms of all simple bodies have exactly the same capacity for heat. For cobalt and tellurium the product fits, but the weight and the heat are both wrong.
+uses:
+  P6/08: "The rule of 1819 and its thirteen products."

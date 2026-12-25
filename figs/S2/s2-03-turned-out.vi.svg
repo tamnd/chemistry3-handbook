@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s2-03-turned-out from figs/S2/s2-03-turned-out.py, function turned_out; fig:bck-turned-out -->
-<metadata id="m3-figure">{"name": "s2-03-turned-out", "source": "figs/S2/s2-03-turned-out.py", "function": "turned_out", "labels": ["fig:bck-turned-out"], "sha256": "804fc784ca4d2fe2066caeb91216a4e01f13a1c35e7957ee74796ad98caa1713", "kind": "drawing", "sidecar": "c96b332aa3125b2b51558a9bb9855d729cd775170db5c9288736bf877b0c4457", "alt": "In the upper row stand three empty clear pots: a round bowl, a long box and a pan like a star. In the lower row lie three blocks of ice in another order: a star, a round one and a long one."}</metadata>
+<metadata id="m3-figure">{"name": "s2-03-turned-out", "source": "figs/S2/s2-03-turned-out.py", "function": "turned_out", "labels": ["fig:bck-turned-out"], "sha256": "804fc784ca4d2fe2066caeb91216a4e01f13a1c35e7957ee74796ad98caa1713", "kind": "drawing", "sidecar": "2df3e07d15edc6df26cf66a6fc9099213388a7a9ba5026453d565b2c7739f154", "alt": "In the upper row stand three empty clear pots: a round bowl, a long box and a pan like a star. In the lower row lie three blocks of ice in another order: a star, a round one and a long one."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.59 68 L 368.21 68 L 368.21 112 L 2.59 112 Z M 2.59 68 "/>

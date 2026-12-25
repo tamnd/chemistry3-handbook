@@ -137,6 +137,16 @@
   dim: Θ
   unit: K
   home: M1/08-heat-and-the-ceiling
+- symbol: k_\mathrm{dp}
+  name: rate constant of a unit that leaves the living end of a chain
+  dim: T^-1
+  unit: 1/s
+  home: M1/08-heat-and-the-ceiling
+- symbol: c_\mathrm{pure}
+  name: concentration of the pure liquid monomer
+  dim: L^-3 N
+  unit: mol/m^3
+  home: M1/08-heat-and-the-ceiling
 - symbol: r_1
   name: reactivity ratio of an end of the first kind
   dim: 1

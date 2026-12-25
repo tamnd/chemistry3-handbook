@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure i1-08-problem-water-pipe from figs/I1/i1-08-problems.py, function two_pipes; fig:sil-problem-pipe -->
-<metadata id="m3-figure">{"name": "i1-08-problem-water-pipe", "source": "figs/I1/i1-08-problems.py", "function": "two_pipes", "labels": ["fig:sil-problem-pipe"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "drawing", "alt": "Two lead pipes cut open along their length, with water in them. Left, soft water: the wall is bare, and many grey dots of dissolved lead are in the water. Right, hard water: a pale crust lies on the wall, and only a few grey dots are in the water."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-water-pipe", "source": "figs/I1/i1-08-problems.py", "function": "two_pipes", "labels": ["fig:sil-problem-pipe"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "drawing", "alt": "Two lead pipes cut open along their length, with water in them. Left, soft water: the wall is bare, and many grey dots of dissolved lead are in the water. Right, hard water: a pale crust lies on the wall, and only a few grey dots are in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

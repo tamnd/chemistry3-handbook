@@ -1,0 +1,15 @@
+key: burch1978
+type: article
+authors: [J. W. Burch, N. Stanford, P. W. Majerus]
+title: "Inhibition of platelet prostaglandin synthetase by oral aspirin"
+journal: The Journal of Clinical Investigation
+volume: 61
+number: 2
+year: 1978
+pages: "314-319"
+doi: 10.1172/JCI108941
+accessed: 2026-12-24
+open: true
+note: "We read the abstract only. It gives the life span of a platelet as 8.2 days with an uncertainty of 2 days, and suggests that the mother cells lose the enzyme too."
+uses:
+  B1/09: "Why there is a pause of two days."
