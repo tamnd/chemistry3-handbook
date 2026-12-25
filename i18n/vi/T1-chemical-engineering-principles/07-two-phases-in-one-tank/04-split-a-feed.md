@@ -29,7 +29,7 @@ Những gì chưa biết? Hai phần trong hơi, hai phần trong chất lỏng,
 Năm ổ khoá. Các phép cân bằng và các tổng mở được ba ổ. Hai chìa cuối cùng là các tỉ số $K$: chúng đến từ một bảng số đo, và không phép cân bằng nào thay được chúng.
 :::
 
-Hai chìa còn thiếu là hai tỉ số, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Bây giờ là năm chìa cho năm ổ. Đây là điều cốt lõi của cả chương. *Một mình phép cân bằng 0 tách được nguyên liệu.* Nó cần biết chất lỏng và hơi thoả thuận với nhau thế nào, và chỉ thí nghiệm mới nói được điều đó.
+Hai chìa còn thiếu là hai tỉ số, $y_\mathrm{J} = K_\mathrm{J}\,x_\mathrm{J}$. Bây giờ là năm chìa cho năm ổ. Đây là điều cốt lõi của cả chương. *Một mình phép cân bằng không tách được nguyên liệu.* Nó cần biết chất lỏng và hơi thoả thuận với nhau thế nào, và chỉ thí nghiệm mới nói được điều đó.
 
 ## Một phương trình cho một phần {#sec:fls-one-equation}
 
