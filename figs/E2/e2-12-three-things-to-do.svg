@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-12-three-things-to-do from figs/E2/e2-12-ideas.py, function three; fig:wst-three-things -->
-<metadata id="m3-figure">{"name": "e2-12-three-things-to-do", "source": "figs/E2/e2-12-ideas.py", "function": "three", "labels": ["fig:wst-three-things"], "sha256": "5c989aa91d4f4b149d4bdd81daa9418ce55cab8716752c9a57308cae9a189b09", "kind": "drawing", "alt": "Three cards. Take it away: a hole, and a lorry with the red load; digger, pump; and where is it now? Change it: red dots go into a grey wall and grey rings come out; iron, microbes; and what has it become? Stop its road: a red patch in the ground under a cover, with walls at both sides; cover, tight wall, a rule; and who looks after it?"}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-three-things-to-do", "source": "figs/E2/e2-12-ideas.py", "function": "three", "labels": ["fig:wst-three-things"], "sha256": "16dd76ae50d349dba7e062ed97f5c8c5fec63403c9e5e0a6c75841ed2dc5cae0", "kind": "drawing", "alt": "Three cards. Take it away: a hole, and a lorry with the red load; digger, pump; and where is it now? Change it: red dots go into a grey wall and grey rings come out; iron, microbes; and what has it become? Stop its road: a red patch in the ground under a cover, with walls at both sides; cover, tight wall, a rule; and who looks after it?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -212,9 +212,9 @@
 <path fill="#ce4d6d" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 291.46 -96.01 L 332.34 -96.01 L 326.9 -127.36 L 296.91 -127.36 Z M 291.46 -96.01 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
 <path fill="none" stroke-width="4.981" stroke="#a8937e" stroke-miterlimit="10" d="M 284.66 -139.61 L 284.66 -89.21 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
 <path fill="none" stroke-width="4.981" stroke="#a8937e" stroke-miterlimit="10" d="M 339.14 -139.61 L 339.14 -89.21 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
-<path fill="none" stroke-width="3.985" stroke="#111827" stroke-miterlimit="10" d="M 276.47 -85.95 L 347.33 -85.95 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
-<path fill="#e5e7eb" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 345.29 -88.67 L 358.9 -88.67 L 358.9 -77.76 L 352.1 -71.77 L 345.29 -77.76 Z M 345.29 -88.67 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
-<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 350.45 -88.67 L 353.74 -88.67 L 353.74 -83.22 L 350.45 -83.22 Z M 350.45 -88.67 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
+<path fill="none" stroke-width="3.985" stroke="#111827" stroke-miterlimit="10" d="M 280.55 -85.95 L 343.22 -85.95 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
+<path fill="#e5e7eb" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 349.09 -88.67 L 360.54 -88.67 L 360.54 -79.94 L 354.82 -75.15 L 349.09 -79.94 Z M 349.09 -88.67 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
+<path fill="#ffffff" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 353.45 -88.67 L 356.18 -88.67 L 356.18 -84.3 L 353.45 -84.3 Z M 353.45 -88.67 " transform="matrix(0.999, 0, 0, -0.999, -4.593, 2.552)"/>
 <path fill="#be123c" d="M 147.24 116.11 C 147.24 114.46 145.91 113.12 144.26 113.12 C 142.61 113.12 141.27 114.46 141.27 116.11 C 141.27 117.76 142.61 119.09 144.26 119.09 C 145.91 119.09 147.24 117.76 147.24 116.11 Z M 147.24 116.11 "/>
 <path fill="#be123c" d="M 156.78 132.44 C 156.78 130.79 155.45 129.46 153.8 129.46 C 152.15 129.46 150.81 130.79 150.81 132.44 C 150.81 134.09 152.15 135.43 153.8 135.43 C 155.45 135.43 156.78 134.09 156.78 132.44 Z M 156.78 132.44 "/>
 <path fill="#be123c" d="M 166.29 118.83 C 166.29 117.18 164.96 115.84 163.31 115.84 C 161.66 115.84 160.32 117.18 160.32 118.83 C 160.32 120.48 161.66 121.81 163.31 121.81 C 164.96 121.81 166.29 120.48 166.29 118.83 Z M 166.29 118.83 "/>

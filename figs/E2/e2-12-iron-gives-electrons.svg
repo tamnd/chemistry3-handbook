@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure e2-12-iron-gives-electrons from figs/E2/e2-12-ground.py, function ledger; fig:wst-iron-electrons -->
-<metadata id="m3-figure">{"name": "e2-12-iron-gives-electrons", "source": "figs/E2/e2-12-ground.py", "function": "ledger", "labels": ["fig:wst-iron-electrons"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "mechanism", "alt": "Left, four iron atoms, each with two electrons, eight in all. An arrow carries eight electrons to a molecule of tetrachloroethene. On the right are ethene and four chloride ions."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-iron-gives-electrons", "source": "figs/E2/e2-12-ground.py", "function": "ledger", "labels": ["fig:wst-iron-electrons"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "mechanism", "alt": "Left, four iron atoms, each with two electrons, eight in all. An arrow carries eight electrons to a molecule of tetrachloroethene. On the right are ethene and four chloride ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

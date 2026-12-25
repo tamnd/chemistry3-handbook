@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-12-water-between-grains from figs/E2/e2-12-ground.py, function between; fig:wst-between-grains -->
-<metadata id="m3-figure">{"name": "e2-12-water-between-grains", "source": "figs/E2/e2-12-ground.py", "function": "between", "labels": ["fig:wst-between-grains"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "drawing", "alt": "Left, round grains with blue water in all the gaps between them, and three arrows that wind their way around the grains. Right, struck through, a tunnel under the ground with a river in it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-water-between-grains", "source": "figs/E2/e2-12-ground.py", "function": "between", "labels": ["fig:wst-between-grains"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "drawing", "alt": "Left, round grains with blue water in all the gaps between them, and three arrows that wind their way around the grains. Right, struck through, a tunnel under the ground with a river in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

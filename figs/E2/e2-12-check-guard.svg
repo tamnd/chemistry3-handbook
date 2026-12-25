@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e2-12-check-guard from figs/E2/e2-12-ground.py, function guard; fig:wst-check-guard -->
-<metadata id="m3-figure">{"name": "e2-12-check-guard", "source": "figs/E2/e2-12-ground.py", "function": "guard", "labels": ["fig:wst-check-guard"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "drawing", "alt": "Three small hills of waste. A: a red-brown arrow goes down through a gap in the floor. B: arrows go up through the cover, and no pipe stands in the hill. C: the hill has no cover, and pieces fly over the fence to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-check-guard", "source": "figs/E2/e2-12-ground.py", "function": "guard", "labels": ["fig:wst-check-guard"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "drawing", "alt": "Three small hills of waste. A: a red-brown arrow goes down through a gap in the floor. B: arrows go up through the cover, and no pipe stands in the hill. C: the hill has no cover, and pieces fly over the fence to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

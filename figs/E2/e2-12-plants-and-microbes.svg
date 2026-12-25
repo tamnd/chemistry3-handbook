@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-12-plants-and-microbes from figs/E2/e2-12-ground.py, function helpers; fig:wst-plants-microbes -->
-<metadata id="m3-figure">{"name": "e2-12-plants-and-microbes", "source": "figs/E2/e2-12-ground.py", "function": "helpers", "labels": ["fig:wst-plants-microbes"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "drawing", "alt": "Left, two poplars whose roots reach into the ground water. Arrows show water going up into the roots, and the red plume ends under the trees. Right, a chain of five substances from tetrachloroethene to ethene, with four, three, two, one and no chlorine atoms, and a microbe beside each arrow."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-plants-and-microbes", "source": "figs/E2/e2-12-ground.py", "function": "helpers", "labels": ["fig:wst-plants-microbes"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "drawing", "alt": "Left, two poplars whose roots reach into the ground water. Arrows show water going up into the roots, and the red plume ends under the trees. Right, a chain of five substances from tetrachloroethene to ethene, with four, three, two, one and no chlorine atoms, and a microbe beside each arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

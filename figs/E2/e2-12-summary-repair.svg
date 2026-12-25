@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-12-summary-repair from figs/E2/e2-12-ideas.py, function summary; fig:wst-summary -->
-<metadata id="m3-figure">{"name": "e2-12-summary-repair", "source": "figs/E2/e2-12-ideas.py", "function": "summary", "labels": ["fig:wst-summary"], "sha256": "5c989aa91d4f4b149d4bdd81daa9418ce55cab8716752c9a57308cae9a189b09", "kind": "drawing", "alt": "Four steps from left to right. What and where: a plume with a source, a tongue and a well. How fast: a long blue arrow for the water and a shorter red one for the substance. Choose: take it away, change it, stop its road. Say which clean: as before, below the limit, no road. A curved arrow named measure again goes from the last step back to the first."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-summary-repair", "source": "figs/E2/e2-12-ideas.py", "function": "summary", "labels": ["fig:wst-summary"], "sha256": "16dd76ae50d349dba7e062ed97f5c8c5fec63403c9e5e0a6c75841ed2dc5cae0", "kind": "drawing", "alt": "Four steps from left to right. What and where: a plume with a source, a tongue and a well. How fast: a long blue arrow for the water and a shorter red one for the substance. Choose: take it away, change it, stop its road. Say which clean: as before, below the limit, no road. A curved arrow named measure again goes from the last step back to the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,8 +187,8 @@
 <path fill="none" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 359.18 -129.54 L 360.03 -129.43 L 360.83 -129.09 L 361.51 -128.58 L 362.02 -127.9 L 362.33 -127.11 L 362.44 -126.26 L 362.44 -112.11 L 362.33 -111.26 L 362.02 -110.47 L 361.51 -109.79 L 360.83 -109.28 L 360.03 -108.94 L 359.18 -108.82 L 294.86 -108.82 L 294.01 -108.94 L 293.25 -109.28 L 292.57 -109.79 L 292.03 -110.47 L 291.72 -111.26 L 291.6 -112.11 L 291.6 -126.26 L 291.72 -127.11 L 292.03 -127.9 L 292.57 -128.58 L 293.25 -129.09 L 294.01 -129.43 L 294.86 -129.54 Z M 359.18 -129.54 " transform="matrix(0.999, 0, 0, -0.999, -5.414, 2.552)"/>
 </g>
 <path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 327.04 -169.6 L 320.01 -172.04 L 312.98 -174.36 L 305.95 -176.57 L 298.94 -178.61 L 291.91 -180.57 L 284.88 -182.35 L 277.89 -184.06 L 270.86 -185.59 L 263.83 -187.01 L 256.79 -188.31 L 249.79 -189.47 L 242.76 -190.49 L 235.73 -191.4 L 228.73 -192.16 L 221.7 -192.81 L 214.67 -193.32 L 207.64 -193.72 L 200.64 -193.98 L 193.61 -194.09 L 186.58 -194.09 L 179.58 -193.98 L 172.55 -193.72 L 165.52 -193.32 L 158.49 -192.81 L 151.48 -192.16 L 144.45 -191.4 L 137.42 -190.49 L 130.42 -189.47 L 123.39 -188.31 L 116.36 -187.01 L 109.33 -185.59 L 102.33 -184.06 L 95.3 -182.35 L 88.27 -180.57 L 81.27 -178.61 L 74.24 -176.57 L 67.21 -174.36 " transform="matrix(0.999, 0, 0, -0.999, -5.414, 2.552)"/>
-<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 65.43 -176.4 L 57.36 -170.35 " transform="matrix(0.999, 0, 0, -0.999, -5.414, 2.552)"/>
-<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.38 0 L 1.63 1 L 2.56 0 L 1.63 -1.01 Z M 4.38 0 " transform="matrix(-0.799, -0.599, -0.599, 0.799, 53.707, 174.036)"/>
+<path fill="none" stroke-width="1.395" stroke="#6b7280" stroke-miterlimit="10" d="M 67.21 -174.36 L 56.51 -170.73 " transform="matrix(0.999, 0, 0, -0.999, -5.414, 2.552)"/>
+<path fill="#6b7280" stroke-width="0.985" stroke="#6b7280" stroke-miterlimit="10" d="M 4.39 0 L 1.63 1.01 L 2.56 0 L 1.63 -1 Z M 4.39 0 " transform="matrix(-0.945, -0.321, -0.321, 0.945, 53.205, 173.77)"/>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-0" x="13.364" y="32.592"/>
 <use xlink:href="#glyph-0-1" x="20.32" y="32.592"/>

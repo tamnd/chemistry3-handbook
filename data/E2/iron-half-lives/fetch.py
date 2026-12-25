@@ -64,7 +64,7 @@ def fetch(out):
     text = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True, check=True).stdout
     for r in rows():
         pattern = r"^\s*" + re.escape(r["line_in_table"]) + r"\s+" + re.escape(r["half_life_hours"]) + r"\(a\)"
-        if not re.search(pattern, text, re.M):
+        if not re.search(pattern, text, re.MULTILINE):
             fault(f"{r['solvent']}: the value is not in the table")
 
 

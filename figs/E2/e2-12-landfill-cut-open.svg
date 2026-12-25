@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.04pt" height="213.3pt" viewBox="0 0 361.04 213.3">
 <!-- figure e2-12-landfill-cut-open from figs/E2/e2-12-ground.py, function landfill; fig:wst-landfill -->
-<metadata id="m3-figure">{"name": "e2-12-landfill-cut-open", "source": "figs/E2/e2-12-ground.py", "function": "landfill", "labels": ["fig:wst-landfill"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "drawing", "alt": "A hill of waste cut open. Below lie clay, a black sheet and gravel with pipes. The waste lies in three layers with thin layers of soil between them. A green cover lies on it. Two wells take gas up to a flame. A pipe below takes the leachate to a tank at the side."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-landfill-cut-open", "source": "figs/E2/e2-12-ground.py", "function": "landfill", "labels": ["fig:wst-landfill"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "drawing", "alt": "A hill of waste cut open. Below lie clay, a black sheet and gravel with pipes. The waste lies in three layers with thin layers of soil between them. A green cover lies on it. Two wells take gas up to a flame. A pipe below takes the leachate to a tank at the side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

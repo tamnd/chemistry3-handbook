@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e2-12-two-rinses from figs/E2/e2-12-ground.py, function rinses; fig:wst-two-rinses -->
-<metadata id="m3-figure">{"name": "e2-12-two-rinses", "source": "figs/E2/e2-12-ground.py", "function": "rinses", "labels": ["fig:wst-two-rinses"], "sha256": "9d454976ab1be82cbe6ea18b59218fda05d602d209b2b668ae8b6f808817b58d", "kind": "drawing", "alt": "Three equal pots of sand. In the first, all of the salt: 27 red dots. After one rinse 9 dots are left, one third. After two rinses 3 dots, one ninth. Between the pots, arrows with two litres of clean water in and two litres of salty water out."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-two-rinses", "source": "figs/E2/e2-12-ground.py", "function": "rinses", "labels": ["fig:wst-two-rinses"], "sha256": "cb5549c69cf52d6700229fbdfd05caa98af96c4006a4c62b7d497261349d7c97", "kind": "drawing", "alt": "Three equal pots of sand. In the first, all of the salt: 27 red dots. After one rinse 9 dots are left, one third. After two rinses 3 dots, one ninth. Between the pots, arrows with two litres of clean water in and two litres of salty water out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
