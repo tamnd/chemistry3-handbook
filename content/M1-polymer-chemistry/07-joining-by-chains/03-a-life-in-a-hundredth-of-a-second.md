@@ -50,7 +50,7 @@ Why does dodecyl methacrylate make such long chains (@fig:rdc-three-lives)? Its 
 
 $\nu$ is not yet the length of a chain that you can take out of the flask. This depends on the last moment.
 
-::: rule rule:rdc-pairs-or-single (Pairs or single)
+::: law law:rdc-pairs-or-single (Pairs or single) {lean="none: a count of chains"}
 If all chains end by joining, a dead chain has the units of two starts, $X_\mathrm{n} = 2\nu$. If all of them end by handing over a hydrogen atom, it has the units of one, $X_\mathrm{n} = \nu$. If the share $\lambda$ of the deaths hands over a hydrogen atom,
 $$ X_\mathrm{n} = \frac{2\nu}{1 + \lambda} . $$ {#eq:rdc-pairs}
 :::
