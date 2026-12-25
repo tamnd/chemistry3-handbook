@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-08-problem-three-drawings from figs/I2/i2-08-problem-three-drawings.py, function problem_three_drawings; fig:mlo-problem-three -->
-<metadata id="m3-figure">{"name": "i2-08-problem-three-drawings", "source": "figs/I2/i2-08-problem-three-drawings.py", "function": "problem_three_drawings", "labels": ["fig:mlo-problem-three"], "sha256": "75d64a595d3d1f4efa21ebaaa56f54e3229dbb0440eefbb78e7223aaf6ca1727", "kind": "energy-profile", "alt": "Three drawings of the two shelves without and with a ligand that is a pi donor. A: the lower shelf goes up, the upper stays, the gap is smaller. B: the lower shelf goes down, the gap is larger. C: both shelves go up by the same amount, the gap is the same."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-problem-three-drawings", "source": "figs/I2/i2-08-problem-three-drawings.py", "function": "problem_three_drawings", "labels": ["fig:mlo-problem-three"], "sha256": "d72b4583bf4d9340cb6d3d9bfc309a20db1a6cde340a9b3f59af85d6b4ee6c56", "kind": "energy-profile", "alt": "Three drawings of the two shelves without and with a ligand that is a pi donor. A: the lower shelf goes up, the upper stays, the gap is smaller. B: the lower shelf goes down, the gap is larger. C: both shelves go up by the same amount, the gap is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

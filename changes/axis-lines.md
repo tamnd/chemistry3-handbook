@@ -1,0 +1,1 @@
+- Fixed: In nineteen moving figures some lines and dots used a class name that the style sheet does not have. Axis lines, guide lines and the line of the melted ice were not drawn at all, and some dots were black on the dark page. They are drawn now.

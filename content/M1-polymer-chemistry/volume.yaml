@@ -1,0 +1,30 @@
+code: M1
+title: Polymer Chemistry
+description: >-
+  The bottle on your table is made of chains, and each chain has hundreds or thousands of units. For ten years famous chemists said that no molecule could be so long, and a few people with thin solutions and a balance proved them wrong. In this volume you count chains. You learn why a reaction that is 95 percent complete gives chains of only 20 units and one that is 99.5 percent complete gives thread for a jacket, why one small radical can knit hundreds of units in a second, and why heat can undo the whole chain. You take the curve of a real polyethylene and get its two averages yourself. Then you see how a metal puts every unit on the same side, why a cup cracks and a bag stretches, and what becomes of a plastic when nobody wants it any more. With paper, beads and a rubber band you build the main ideas on your own table.
+slug: polymer-chemistry
+level: undergraduate
+year: 3
+budget: 440                      # the plan expects 576 for the chapters and 686 in all; Chapters 3 and 4 are built and counted first (docs/plan/volumes/M1.md, Section 2.3)
+prerequisites: [O2, P3, P4]
+math3: []
+phys3: []
+cas: [35]
+units: SI
+lean_lib: M1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-bottle-the-bag-and-the-jacket
+  - 02-the-fight-over-giant-molecules
+  - 03-counting-chains
+  - 04-joining-by-steps
+  - 05-the-flory-distribution
+  - 06-networks-and-gels
+  - 07-joining-by-chains
+  - 08-heat-and-the-ceiling
+  - 09-two-monomers-at-once
+  - 10-control
+  - 11-metals-that-knit
+  - 12-rings-that-open
+  - 13-hard-soft-and-stretchy
+  - 14-the-life-of-a-plastic
