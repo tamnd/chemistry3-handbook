@@ -97,14 +97,16 @@ Nobody knows. With seven blanks each limit can easily be wrong by half of its si
 :::
 
 ::: solution exr:det-water-report
-1. *Calcium:* too many digits, and no uncertainty. *Iron* is the good line. *Copper:* a zero. *Manganese:* the limit is missing. *Zinc:* a negative amount tells a reader nothing. It belongs into the notebook. *Nickel:* "not detected" is not true, because nobody measured it.
-2. The nickel. Each other line can be repaired by somebody who asks. Here the reader believes that a test was done and that it went well. The zero for copper comes second.
-3. See @fig:det-water-report-answer.
-4. "Less than" and "not detected". One sentence is enough: "If there were as much as this, we would almost surely have seen it. There may be less, or nothing." Perhaps also the ± and what one standard uncertainty is.
-:::
+@fig:det-water-report-answer has the report as it should be.
 
 ::: figure fig:det-water-report-answer {fig=a3-03-answer-water-report width=0.9}
 For @exr:det-water-report. The report as it should be. A model.
+:::
+
+1. *Calcium:* too many digits, and no uncertainty. *Iron* is the good line. *Copper:* a zero. *Manganese:* the limit is missing. *Zinc:* a negative amount tells a reader nothing. It belongs into the notebook. *Nickel:* "not detected" is not true, because nobody measured it.
+2. The nickel. Each other line can be repaired by somebody who asks. Here the reader believes that a test was done and that it went well. The zero for copper comes second.
+3. See the picture.
+4. "Less than" and "not detected". One sentence is enough: "If there were as much as this, we would almost surely have seen it. There may be less, or nothing." Perhaps also the ± and what one standard uncertainty is.
 :::
 
 ::: answer exr:det-dirty-blank

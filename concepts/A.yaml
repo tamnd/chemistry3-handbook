@@ -670,7 +670,7 @@
     vi: giới hạn định lượng
   forms:
     en: [limits of quantification]
-  home: A3/03-the-smallest-amount
+  home: A3/03-the-smallest-amount/04-what-to-write
   prerequisites: [detection-limit]
 - id: diffraction-grating
   term:

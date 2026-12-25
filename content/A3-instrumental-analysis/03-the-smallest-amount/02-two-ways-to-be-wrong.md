@@ -97,7 +97,7 @@ $$ 1.645\,s + 1.645\,s = 3.29\,s $$
 above the blank. One 1.645 pays for the false alarms and the other one for the misses.
 :::
 
-::: law law:det-limit (The signal that is seldom missed) {evidence=fig:det-two-hills lean="none: a rule that people chose; the factor is a number from the bell curve"}
+::: law law:det-limit (The signal that is seldom missed) {evidence=lab:det-twenty-blanks lean="none: a rule that people chose; the factor is a number from the bell curve"}
 Let the line stand at the critical level of @law:det-critical-level, and let the readings of the sample scatter as much as the blanks. Then a sample whose true signal stands
 $$ 3.29\,s_\mathrm{B} $$ {#eq:det-limit}
 above the mean of the blanks is missed in 5 percent of the cases.

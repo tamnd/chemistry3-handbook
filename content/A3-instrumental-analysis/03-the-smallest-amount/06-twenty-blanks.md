@@ -32,12 +32,12 @@ How many drops of food colour in a litre can your phone tell from plain water? N
 Left: the table from the side. The phone stands in front of the row and looks at the white paper through the water. Right: what the phone sees. The cup of plain water has a place in the middle, and you put it there twenty times.
 :::
 
-1. **Label the cups** with 0, a quarter, a half, 1, 2 and 4. The numbers are drops in a litre. The label sits low, so that the camera can look through the water above it.
+1. **Label the cups.** Write 0, ¼, ½, 1, 2 and 4 on them, and "LAB, do not drink". The numbers are drops in a litre. The label sits low, so that the camera can look through the water above it.
 2. **Make the strongest water.** Fill the jug to one litre, let four drops fall in, and stir. Fill the cup "4" up to a finger below its rim.
-3. **Halve it four times.** Pour water from the jug into the sink until it stands at half a litre. Fill it with tap water to one litre and stir. This is 2 drops in a litre. Fill the cup "2". Do the same for 1, a half and a quarter.
-4. **Rinse the jug** three times. Then fill the cup "0" with plain tap water.
+3. **Halve it four times.** Pour water from the jug into the sink until it stands at half a litre. Fill it with tap water to one litre and stir. This is 2 drops in a litre. Fill the cup "2". Do the same for 1, ½ and ¼.
+4. **Rinse the jug.** Do it three times. Then fill the cup "0" with plain tap water.
 5. **Set up the row.** Lay one sheet of paper on the tray. Tape the other sheet and the white strip upright behind it, on books. The cups stand in a row before the paper. The place of the cup "0" is in the middle, and a pencil mark shows it. The light of the window falls on the row from the side.
-6. **Set up the phone** on books in front of the row, so that all six cups and the strip are in the picture. No zoom, no flash, no filter. Hold the focus and the brightness if your phone can do it. The strip must stay under 250.
+6. **Set up the phone.** It stands on books in front of the row, so that all six cups and the strip are in the picture. No zoom, no flash, no filter. Hold the focus and the brightness if your phone can do it. The strip must stay under 250.
 7. **Take twenty pictures,** one every half minute. Between two pictures one of you lifts the cup "0" out of the row, sets it down on the tray, and puts it back on its mark. The other cups are not touched. Use the self timer.
 8. **Read the pictures.** In all twenty, read one square in the cup "0" and one on the strip. In the pictures 1, 5, 10, 15 and 20 read the five coloured cups as well. The squares are equally large and lie in the middle of the water. If the program shows red, green and blue apart, take the one that changes most. For a red food colour this is mostly the green one.
 

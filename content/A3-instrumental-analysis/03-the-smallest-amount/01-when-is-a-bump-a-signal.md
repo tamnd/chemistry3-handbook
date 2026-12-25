@@ -39,7 +39,7 @@ So somebody has to decide. You choose a height and make a rule: *readings above 
 
 Take the line that cuts off the upper 5 percent of the hill. For a bell curve it stands 1.645 standard deviations above the mean:
 
-::: law law:det-critical-level (The critical level) {evidence=fig:det-false-alarms lean="none: a rule that people chose; the factor is a number from the bell curve"}
+::: law law:det-critical-level (The critical level) {evidence=lab:det-twenty-blanks lean="none: a rule that people chose; the factor is a number from the bell curve"}
 Let the readings of blanks have the mean $\bar y_\mathrm{B}$ and the well known standard deviation $s_\mathrm{B}$, and let them follow a bell curve. A line at
 $$ y_\mathrm{C} = \bar y_\mathrm{B} + 1.645\,s_\mathrm{B} $$ {#eq:det-critical-level}
 gives a false alarm for 5 percent of all blanks.

@@ -36,7 +36,7 @@ The method of the United States for metals in water has two tables of limits [@e
 | Magnesium | 30 | 20 |
 | Copper | 5.4 | 3 |
 | Manganese | 1.4 | 1 |
-| Iron | 6.2 | **30** |
+| Iron | 6.2 | 30 |
 
 For four metals the whole method is better than the instrument, as it should be, since the water got stronger. For iron it is five times *worse*. Why?
 
