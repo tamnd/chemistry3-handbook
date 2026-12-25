@@ -1,0 +1,11 @@
+key: wikipediaenzyme2026
+type: web
+title: "Enzyme"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Enzyme
+accessed: 2026-12-24
+open: true
+note: "Lock and key (Fischer 1894), induced fit (Koshland 1958), hexokinase. CC BY-SA 4.0."
+uses:
+  B1/07: "The history of the pocket, and what induced fit does not explain."

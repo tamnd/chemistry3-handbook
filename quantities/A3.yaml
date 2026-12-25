@@ -1,0 +1,134 @@
+# A3 Instrumental Analysis (quantities/README.md)
+#
+# A3 takes the calibration line, the light and the recovery from A1, the scatter from F3, the wavelength from P1, the retention factor from F2 and the voltage of a cell from P2 and P7. The entries here are the signs that are new in A3 or that have another meaning than in those volumes (docs/plan/volumes/A3.md, Section 1). The pages give a place in mm, a wavelength in nm and a time in min. The writer of a chapter adds its own.
+
+- symbol: y
+  name: reading of an instrument
+  dim: 1
+  unit: 1
+  home: A3/01-inside-the-box
+- symbol: S/N
+  name: signal-to-noise ratio
+  dim: 1
+  unit: 1
+  home: A3/02-noise
+- symbol: f
+  name: frequency of a disturbance
+  dim: T^-1
+  unit: Hz
+  home: A3/02-noise
+- symbol: \Delta f
+  name: width of the band of frequencies
+  dim: T^-1
+  unit: Hz
+  home: A3/02-noise
+- symbol: s_\mathrm{st}
+  name: share of stray light in the light of the detector
+  dim: 1
+  unit: 1
+  home: A3/04-build-a-spectrometer
+- symbol: d
+  name: distance of two slits of a grating
+  dim: L
+  unit: m
+  home: A3/04-build-a-spectrometer
+- symbol: m
+  name: order of a grating
+  dim: 1
+  unit: 1
+  home: A3/04-build-a-spectrometer
+- symbol: L
+  name: length of the box of a spectrometer
+  dim: L
+  unit: m
+  home: A3/04-build-a-spectrometer
+- symbol: x
+  name: place on the scale of a spectrometer
+  dim: L
+  unit: m
+  home: A3/04-build-a-spectrometer
+- symbol: w_\mathrm{s}
+  name: width of a slit
+  dim: L
+  unit: m
+  home: A3/04-build-a-spectrometer
+- symbol: \Delta\lambda
+  name: band of wavelengths of a slit
+  dim: L
+  unit: m
+  home: A3/04-build-a-spectrometer
+- symbol: \Phi
+  name: quantum yield
+  dim: 1
+  unit: 1
+  home: A3/05-molecules-that-absorb-and-glow
+- symbol: F
+  name: glow that a detector sees
+  dim: 1
+  unit: 1
+  home: A3/05-molecules-that-absorb-and-glow
+- symbol: \delta
+  name: difference of the ways of two beams
+  dim: L
+  unit: m
+  home: A3/07-infrared-and-raman-instruments
+- symbol: t_\mathrm{R}
+  name: retention time
+  dim: T
+  unit: s
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: t_0
+  name: time of a substance that does not wait
+  dim: T
+  unit: s
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: w
+  name: width of a peak at its foot
+  dim: T
+  unit: s
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: w_{1/2}
+  name: width of a peak at half its height
+  dim: T
+  unit: s
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: R_\mathrm{s}
+  name: resolution of two peaks
+  dim: 1
+  unit: 1
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: H
+  name: height of one theoretical plate
+  dim: L
+  unit: m
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: U
+  name: steady voltage of a quadrupole
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A3/10-mass-spectrometers
+- symbol: V
+  name: swinging voltage of a quadrupole
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A3/10-mass-spectrometers
+- symbol: a
+  name: number of the steady voltage of a quadrupole
+  dim: 1
+  unit: 1
+  home: A3/10-mass-spectrometers
+- symbol: q
+  name: number of the swinging voltage of a quadrupole
+  dim: 1
+  unit: 1
+  home: A3/10-mass-spectrometers
+- symbol: K_{ij}
+  name: selectivity coefficient of an electrode
+  dim: 1
+  unit: 1
+  home: A3/11-electrodes-and-sensors
+- symbol: D
+  name: distribution ratio between two liquids
+  dim: 1
+  unit: 1
+  home: A3/12-sample-preparation
