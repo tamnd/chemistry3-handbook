@@ -36,7 +36,7 @@ There are more things to name in this volume than there are letters. This list h
 | $h$ | the enthalpy of one kilogram | Chapter 8 |
 | | the enthalpy of one mole of a gas above 25 °C | Chapter 9 |
 | | the level in a tank | Chapter 10 |
-| $k$ | how many times the salt of fresh water the water of a cooling tower has | a problem of Chapter 5 |
+| $k$ | the salt in the water of a cooling tower, divided by the salt in fresh water | a problem of Chapter 5 |
 | | how fast a leak or a reaction goes | Chapter 10 |
 | | the number of a round | Chapter 11 |
 | | the height of a tank, divided by its diameter | a problem of Chapter 12 |
