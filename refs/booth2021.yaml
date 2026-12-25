@@ -1,0 +1,16 @@
+key: booth2021
+type: article
+authors: [Christine S. Booth, Changsoo Song, Michelle E. Howell, Achilles Rasquinha, Aleš Saska, Resa Helikar, Sharmin M. Sikich, Brian A. Couch, Karin van Dijk, Rebecca L. Roston, Tomáš Helikar]
+title: "Teaching metabolism in upper-division undergraduate biochemistry courses using online computational systems and dynamical models improves student performance"
+journal: CBE Life Sciences Education
+volume: 20
+number: 1
+year: 2021
+pages: "ar13"
+doi: 10.1187/cbe.20-05-0105
+url: https://doi.org/10.1187/cbe.20-05-0105
+accessed: 2026-12-25
+open: true
+note: "Only the abstract was read: students who changed a model of a path by themselves and predicted the result learned more."
+uses:
+  B2/13: "Why the moving figures ask for a prediction first."

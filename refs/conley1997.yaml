@@ -1,0 +1,16 @@
+key: conley1997
+type: article
+authors: [K. E. Conley, M. L. Blei, T. L. Richards, M. J. Kushmerick, S. A. Jubrias]
+title: "Activation of glycolysis in human muscle in vivo"
+journal: American Journal of Physiology
+volume: 273
+number: 1
+year: 1997
+pages: "C306-C315"
+doi: 10.1152/ajpcell.1997.273.1.c306
+url: https://doi.org/10.1152/ajpcell.1997.273.1.c306
+accessed: 2026-12-25
+open: false
+note: "Only the abstract was read."
+uses:
+  B2/13: "That ADP, AMP and phosphate did not explain the start of glycolysis in a working muscle."

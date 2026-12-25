@@ -1,0 +1,16 @@
+key: beardqian2007
+type: article
+authors: [Daniel A. Beard, Hong Qian]
+title: "Relationship between thermodynamic driving force and one-way fluxes in reversible processes"
+journal: PLoS ONE
+volume: 2
+number: 1
+year: 2007
+pages: "e144"
+doi: 10.1371/journal.pone.0000144
+url: https://doi.org/10.1371/journal.pone.0000144
+accessed: 2026-12-25
+open: true
+note: "Read."
+uses:
+  B2/13: "The rates forward and backward follow from the distance from rest."

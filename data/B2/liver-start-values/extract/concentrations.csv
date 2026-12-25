@@ -1,0 +1,21 @@
+substance,mmol_per_L
+glucose,5
+glucose 6-phosphate,0.12
+fructose 6-phosphate,0.05
+"fructose 1,6-bisphosphate",0.02
+dihydroxyacetone phosphate,0.03
+glyceraldehyde 3-phosphate,0.1
+"1,3-bisphosphoglycerate",0.3
+3-phosphoglycerate,0.27
+2-phosphoglycerate,0.03
+phosphoenolpyruvate,0.15
+pyruvate,0.1
+oxaloacetate,0.01
+ATP,2.8
+ADP,0.8
+AMP,0.16
+GTP,0.29
+GDP,0.1
+phosphate,5
+NAD+,1.22
+NADH,0.00056

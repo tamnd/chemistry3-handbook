@@ -1,0 +1,16 @@
+key: konig2012
+type: article
+authors: [Matthias König, Sascha Bulik, Hermann-Georg Holzhütter]
+title: "Quantifying the contribution of the liver to glucose homeostasis: a detailed kinetic model of human hepatic glucose metabolism"
+journal: PLoS Computational Biology
+volume: 8
+number: 6
+year: 2012
+pages: "e1002577"
+doi: 10.1371/journal.pcbi.1002577
+url: https://doi.org/10.1371/journal.pcbi.1002577
+accessed: 2026-12-25
+open: true
+note: "Read in part: the start values of the model and where they come from."
+uses:
+  B2/13: "The amounts of 20 substances in a model of a liver cell."
