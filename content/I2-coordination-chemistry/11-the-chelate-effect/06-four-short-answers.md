@@ -25,7 +25,7 @@ The complex is the *stiffer* one. Its three rings leave it fewer ways to be than
 
 Two hands on one metal are enough. Glycinate with its two hands is a chelate ligand, and so is oxalate. A cage is something else, and the test is @sec:che-chain-and-ring: was the ring closed *before* the metal came? A chelate ring closes with the metal in it. Take the metal out, and the ring is open.
 
-*Test it with a pencil.* Draw en alone, and then en on nickel. The ring of five has nickel as one of its five atoms.
+*Test it with a pencil.* Draw en by itself, and then en on nickel. The ring of five has nickel as one of its five atoms.
 :::
 
 ::: misconception mis:che-constant-of-nature (The gain is a constant of nature)

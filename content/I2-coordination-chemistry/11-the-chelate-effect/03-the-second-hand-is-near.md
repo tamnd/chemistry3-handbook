@@ -27,10 +27,10 @@ For the second place, then, the glass looks full of hands. How full? That can be
 :::
 
 ::: definition def:che-effective-concentration (Effective concentration) {lean="none: a definition, with nothing to prove"}
-The **effective concentration** of a hand on a cord is the concentration that free hands of the same kind would need in order to fill the same place equally well. It is measured in mol/L, and it can be larger than any real concentration.
+The **effective concentration** of a hand on a cord is the concentration that free hands of the same kind would need to fill the same place equally well. It is measured in mol/L, and it can be larger than any real concentration.
 :::
 
-But is it really the *place* that is so full? Let us look with a ruler.
+But is it the *place* that is so full? Let us look with a ruler.
 
 ## Where can the hand be? {#sec:che-where}
 

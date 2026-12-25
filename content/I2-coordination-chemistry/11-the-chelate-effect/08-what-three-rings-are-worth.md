@@ -63,7 +63,7 @@ Then go on to @sec:che-worth-compare.
 
 *The other choice.* With 55.5 mol/L the gains are −20.7 and −19.5 kJ/mol. The heat is the same as before. The freedom is now +8.4 and +3.3, so its bar stands on the other side. The chemistry has not changed. This is why a sentence such as "the chelate effect is entropy" needs the unit beside it.
 
-*Line F.* It belongs to the first ring alone: $7.32 - 5.06 = 2.26$, an effective concentration of 182 mol/L (@ex:che-first-arm).
+*Line F.* It belongs to the first ring and to nothing else: $7.32 - 5.06 = 2.26$, an effective concentration of 182 mol/L (@ex:che-first-arm).
 
 ## Change one thing {#sec:che-worth-change}
 
