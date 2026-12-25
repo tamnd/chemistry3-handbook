@@ -1,0 +1,13 @@
+key: hare2016
+type: article
+authors: [Stephanie R. Hare, Dean J. Tantillo]
+title: "Dynamic behavior of rearranging carbocations - implications for terpene biosynthesis"
+journal: Beilstein Journal of Organic Chemistry
+volume: 12
+year: 2016
+pages: 377-390
+doi: 10.3762/bjoc.12.41
+open: true
+note: "A review of computed trajectories behind one pass, with a picture of a snowboarder. Read on the page of the journal."
+uses:
+  O3/13: "The snowboarder, computed forks, lifetimes in femtoseconds, and the memory in a cation of Berson and others."

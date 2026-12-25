@@ -1,0 +1,12 @@
+key: epa2000methyliodide
+type: web
+authors: [U.S. Environmental Protection Agency]
+title: "Methyl Iodide (Iodomethane)"
+publisher: U.S. Environmental Protection Agency
+year: 2000
+url: https://www.epa.gov/sites/default/files/2016-09/documents/methyl-iodide.pdf
+accessed: 2026-12-25
+open: true
+note: "A summary of hazards: the vapour harms the nerves, the lungs and the kidneys, and on the skin it can burn."
+uses:
+  O3/13: "The hazard of iodomethane at its first mention."

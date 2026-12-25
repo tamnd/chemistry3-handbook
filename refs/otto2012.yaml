@@ -1,0 +1,14 @@
+key: otto2012
+type: article
+authors: [R. Otto, J. Brox, S. Trippel, M. Stei, T. Best, R. Wester]
+title: "Single solvent molecules can affect the dynamics of substitution reactions"
+journal: Nature Chemistry
+volume: 4
+number: 7
+year: 2012
+pages: 534-538
+doi: 10.1038/nchem.1362
+open: false
+note: "Hydroxide with none, one or two water molecules meets iodomethane. We read the abstract."
+uses:
+  O3/13: "With one water molecule the exchange in a line is the main way. We read the abstract only."

@@ -1,0 +1,14 @@
+key: zhou2008
+type: article
+authors: [Jia Zhou, H. Bernhard Schlegel]
+title: "Dissociation of Acetone Radical Cation: An Ab Initio Direct Classical Trajectory Study of the Energy Dependence of the Branching Ratio"
+journal: The Journal of Physical Chemistry A
+volume: 112
+number: 50
+year: 2008
+pages: 13121-13127
+doi: 10.1021/jp8057492
+open: false
+note: "Computed trajectories. We read the abstract. The title is shortened by the formula of the reaction."
+uses:
+  O3/13: "Four computed ratios of the new and the old methyl group, and that the direction agrees with the experiments. We read the abstract only."

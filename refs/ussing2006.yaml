@@ -1,0 +1,14 @@
+key: ussing2006
+type: article
+authors: [Bryson R. Ussing, Chao Hang, Daniel A. Singleton]
+title: "Dynamic Effects on the Periselectivity, Rate, Isotope Effects, and Mechanism of Cycloadditions of Ketenes with Cyclopentadiene"
+journal: Journal of the American Chemical Society
+volume: 128
+number: 23
+year: 2006
+pages: 7594-7607
+doi: 10.1021/ja0606024
+open: false
+note: "Products, rates and isotope effects were measured, and trajectories were computed. We read the abstract."
+uses:
+  O3/13: "A measured case: two products come directly, and the computation finds one low pass only. Its isotope effects do not fit the pass. We read the abstract only."

@@ -1,0 +1,14 @@
+key: wester2021
+type: article
+authors: [Roland Wester]
+title: "Fifty years of nucleophilic substitution in the gas phase"
+journal: Mass Spectrometry Reviews
+volume: 41
+number: 4
+year: 2021
+pages: 627-644
+doi: 10.1002/mas.21705
+open: true
+note: "A review of measurements on single collisions and of computed trajectories. Read in full through Europe PMC."
+uses:
+  O3/13: "What one and two water molecules change, and a computed exchange in which the energy inside the pair is not shared."

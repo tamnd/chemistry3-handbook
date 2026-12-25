@@ -1,0 +1,14 @@
+key: thomas2008
+type: article
+authors: [Jacqueline B. Thomas, Jack R. Waas, Michael Harmata, Daniel A. Singleton]
+title: "Control Elements in Dynamically Determined Selectivity on a Bifurcating Surface"
+journal: Journal of the American Chemical Society
+volume: 130
+number: 44
+year: 2008
+pages: 14544-14555
+doi: 10.1021/ja802577v
+open: false
+note: "Products and isotope effects were measured, and trajectories were computed. We read the abstract."
+uses:
+  O3/13: "What decides the shares behind a common pass: the shape of the pass, the surface behind it, and the way in which the pass is crossed. We read the abstract only."
