@@ -1,9 +1,14 @@
 """Counts small grids of marks in full, and writes the files in extract/. Nothing is fetched and nothing was measured.
 
     python fetch.py --write     writes the files
-    python fetch.py --check     counts again and compares with the files
+    python fetch.py --all       counts everything again and compares with the files
+    python fetch.py --check     counts the parts again that need no other package, and compares them with the files
 
-It needs Python 3.10 or later and numpy. The whole count takes some minutes.
+It needs Python 3.10 or later. --write and --all also need numpy, and they take some minutes. --check takes some seconds. It
+counts again all of ways.csv, four-by-four.csv and heat-by-size.csv, and in mean-mark-by-size.csv the sides 2, 3 and 4 and the sheet
+without end. It does not count the sides 6 and 8 again, and it does not draw the three large grids again: it only looks that
+the mean marks of the sides 6 and 8 are not further from the sheet without end than that of side 4, and that each large grid is
+whole and has the mean mark of CITATION.md.
 
 A square is +1 (dark) or -1 (light). Two neighbours that agree count -1, two that differ count +1, in units of the price of a
 neighbour. The edges are joined: the right neighbour of the last square of a row is the first one. A temperature is kT divided by
@@ -14,10 +19,8 @@ import csv
 import io
 import sys
 from collections import Counter
-from math import cosh, exp, log, log1p, sinh, sqrt
+from math import cos, cosh, exp, log, log1p, pi, sinh, sqrt, tanh
 from pathlib import Path
-
-import numpy as np
 
 EXTRACT = Path(__file__).parent / "extract"
 SIDES = (2, 3, 4, 6, 8)
@@ -36,6 +39,19 @@ def ways(rows, cols):
     if rows > 1:
         e = e - (grid * np.roll(grid, -1, 1)).sum((1, 2))
     return Counter(zip(e.tolist(), grid.sum((1, 2)).tolist()))
+
+
+def ways_plain(rows, cols):
+    """The same count without numpy, one way after the other. It is quick enough up to 16 squares."""
+    n = rows * cols
+    pairs = [(r * cols + c, r * cols + (c + 1) % cols) for r in range(rows) for c in range(cols)]
+    if rows > 1:
+        pairs += [(r * cols + c, (r + 1) % rows * cols + c) for r in range(rows) for c in range(cols)]
+    count = Counter()
+    for way in range(1 << n):
+        mark = [1 - 2 * (way >> i & 1) for i in range(n)]
+        count[-sum(mark[i] * mark[j] for i, j in pairs), sum(mark)] += 1
+    return count
 
 
 def means(count, n, t):
@@ -95,9 +111,9 @@ def sum_over_ways(rows, cols, k):
     g = []
     for r in range(2 * cols):
         if r == 0:
-            g.append(2 * k + log(np.tanh(k)))
+            g.append(2 * k + log(tanh(k)))
         else:
-            c = cosh(2 * k) * cosh(2 * k) / sinh(2 * k) - np.cos(np.pi * r / cols)
+            c = cosh(2 * k) * cosh(2 * k) / sinh(2 * k) - cos(pi * r / cols)
             g.append(log(c + sqrt(c * c - 1)))
     x = [rows * v / 2 for v in g]
 
@@ -144,45 +160,103 @@ def large(t, sweeps, seed, start):
 
 
 # ---------------------------------------------------------------------------------------------- the files
-def files():
-    small = {"ring of 4": ways(1, 4), "3 x 3": ways(3, 3), "4 x 4": ways(4, 4)}
-    rows = [(name, e, m, w) for name, c in small.items() for (e, m), w in sorted(c.items())]
-    yield "ways.csv", ("grid", "energy", "sum_of_marks", "ways"), rows
-    table = []
-    for t in TEMPERATURES:
-        u, m, c, full = means(small["4 x 4"], 16, t)
-        table.append((t, f"{u:.5f}", f"{m:.5f}", f"{c:.5f}", f"{full:.5f}"))
-    yield "four-by-four.csv", ("kT_over_price", "energy_per_square", "mean_mark", "heat_capacity_over_k", "share_all_agree"), table
-    rows = [(t, *(f"{sheet(side, t):.5f}" for side in SIDES), f"{endless(t):.5f}") for t in TEMPERATURES]
-    yield "mean-mark-by-size.csv", ("kT_over_price", *(f"side_{s}" for s in SIDES), "without_end"), rows
+def way_rows(small):
+    return [(name, e, m, w) for name, c in small.items() for (e, m), w in sorted(c.items())]
+
+
+def four_rows(count):
+    return [(t, *(f"{x:.5f}" for x in means(count, 16, t))) for t in TEMPERATURES]
+
+
+def heat_rows():
     fine = [round(1.5 + 0.02 * i, 2) for i in range(101)]
-    rows = [(t, *(f"{heat(side, t):.4f}" for side in (4, 8, 16, 32))) for t in fine]
-    yield "heat-by-size.csv", ("kT_over_price", "side_4", "side_8", "side_16", "side_32"), rows
+    return [(t, *(f"{heat(side, t):.4f}" for side in (4, 8, 16, 32))) for t in fine]
+
+
+HEADS = {
+    "ways.csv": ("grid", "energy", "sum_of_marks", "ways"),
+    "four-by-four.csv": ("kT_over_price", "energy_per_square", "mean_mark", "heat_capacity_over_k", "share_all_agree"),
+    "mean-mark-by-size.csv": ("kT_over_price", *(f"side_{s}" for s in SIDES), "without_end"),
+    "heat-by-size.csv": ("kT_over_price", "side_4", "side_8", "side_16", "side_32"),
+    "three-large-grids.csv": ("kT_over_price", "row", "squares"),
+}
+GRIDS = {"ring of 4": (1, 4), "3 x 3": (3, 3), "4 x 4": (4, 4)}
+
+
+def files():
+    small = {name: ways(*size) for name, size in GRIDS.items()}
+    yield "ways.csv", way_rows(small)
+    yield "four-by-four.csv", four_rows(small["4 x 4"])
+    yield "mean-mark-by-size.csv", [(t, *(f"{sheet(side, t):.5f}" for side in SIDES), f"{endless(t):.5f}") for t in TEMPERATURES]
+    yield "heat-by-size.csv", heat_rows()
     rows = []
     for t, sweeps, seed, start in ((2.0, 2000, 13, True), (2.27, 20000, 14, False), (3.5, 2000, 15, False)):
         s = large(t, sweeps, seed, start)
         rows += [(t, i + 1, "".join("#" if v > 0 else "." for v in row)) for i, row in enumerate(s)]
-    yield "three-large-grids.csv", ("kT_over_price", "row", "squares"), rows
+    yield "three-large-grids.csv", rows
+
+
+def text(name, rows):
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(HEADS[name])
+    w.writerows(rows)
+    return out.getvalue()
+
+
+def kept(name):
+    path = EXTRACT / name
+    return path.read_text(encoding="utf-8") if path.exists() else ""
+
+
+def check():
+    """The faults that a count without numpy finds."""
+    small = {name: ways_plain(*size) for name, size in GRIDS.items()}
+    for name, rows in (("ways.csv", way_rows(small)), ("four-by-four.csv", four_rows(small["4 x 4"])), ("heat-by-size.csv", heat_rows())):
+        if kept(name) != text(name, rows):
+            yield f"different: {name}"
+    name = "mean-mark-by-size.csv"
+    head, *rows = csv.reader(io.StringIO(kept(name))) if kept(name) else [()]
+    if tuple(head) != HEADS[name] or [r[0] for r in rows] != [str(t) for t in TEMPERATURES]:
+        yield f"{name}: other columns or temperatures"
+    else:
+        count = {2: ways_plain(2, 2), 3: small["3 x 3"], 4: small["4 x 4"]}
+        for t, row in zip(TEMPERATURES, rows):
+            want = [f"{means(count[side], side * side, t)[1]:.5f}" for side in (2, 3, 4)] + [f"{endless(t):.5f}"]
+            if row[1:4] + row[6:] != want:
+                yield f"{name}: different at {t}"
+            four, six, eight, end = (float(x) for x in row[3:])
+            if max(abs(six - end), abs(eight - end)) > abs(four - end) + 2e-5:
+                yield f"{name}: side 6 or 8 is further from the sheet without end than side 4 at {t}"
+    name = "three-large-grids.csv"
+    head, *rows = csv.reader(io.StringIO(kept(name))) if kept(name) else [()]
+    if tuple(head) != HEADS[name] or [r[:2] for r in rows] != [[t, str(i + 1)] for t in ("2.0", "2.27", "3.5") for i in range(LARGE)]:
+        yield f"{name}: other columns, temperatures or rows"
+        return
+    for t, want in (("2.0", "0.909"), ("2.27", "0.416"), ("3.5", "0.018")):
+        squares = "".join(r[2] for r in rows if r[0] == t)
+        mark = abs(squares.count("#") - squares.count(".")) / LARGE ** 2
+        if len(squares) != LARGE ** 2 or set(squares) != {"#", "."} or f"{mark:.3f}" != want:
+            yield f"{name}: the grid at {t} has the mean mark {mark:.3f}, not {want}"
 
 
 def main():
-    write = "--write" in sys.argv
-    if not write and "--check" not in sys.argv:
+    global np
+    if "--check" in sys.argv:
+        bad = list(check())
+    elif "--write" in sys.argv or "--all" in sys.argv:
+        import numpy as np
+        bad = []
+        for name, rows in files():
+            if "--write" in sys.argv:
+                EXTRACT.mkdir(exist_ok=True)
+                (EXTRACT / name).write_text(text(name, rows), encoding="utf-8")
+            elif kept(name) != text(name, rows):
+                bad.append(f"different: {name}")
+    else:
         sys.exit(__doc__)
-    bad = 0
-    for name, head, rows in files():
-        out = io.StringIO()
-        w = csv.writer(out, lineterminator="\n")
-        w.writerow(head)
-        w.writerows(rows)
-        path = EXTRACT / name
-        if write:
-            EXTRACT.mkdir(exist_ok=True)
-            path.write_text(out.getvalue(), encoding="utf-8")
-        elif not path.exists() or path.read_text(encoding="utf-8") != out.getvalue():
-            print("different:", name)
-            bad = 1
-    sys.exit(bad)
+    print(*bad, sep="\n", end="\n" if bad else "")
+    sys.exit(1 if bad else 0)
 
 
 if __name__ == "__main__":
