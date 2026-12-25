@@ -1,0 +1,11 @@
+key: pdb5f19
+type: web
+title: "The crystal structure of aspirin acetylated human cyclooxygenase-2, entry 5F19"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: https://www.rcsb.org/structure/5F19
+accessed: 2026-12-24
+open: true
+note: "The structure file of M. J. Lucido and others, 2016, to 2.04 angstrom. We computed the distances from chain A. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B1/09: "The serine with the acetyl group."

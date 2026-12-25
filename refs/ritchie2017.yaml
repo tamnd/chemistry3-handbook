@@ -10,3 +10,4 @@ open: true
 note: Compares four estimates of the share of people who are fed by nitrogen from the ammonia process. The figure for 2008 is from Erisman and others, whose paper we did not open.
 uses:
   P3/13: "The estimate for 2008, 48 of 100 people."
+  F6/12: "The estimate for 2008, 48 of 100 people."

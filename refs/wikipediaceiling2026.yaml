@@ -1,0 +1,11 @@
+key: wikipediaceiling2026
+type: web
+title: "Ceiling temperature"
+publisher: Wikipedia
+year: 2025
+url: https://en.wikipedia.org/wiki/Ceiling_temperature
+accessed: 2026-12-25
+open: true
+note: "Read in the version of 25 May 2025. Its table of ceiling temperatures names the book of M. P. Stevens, Polymer Chemistry, 1999, as its source. Nobody has opened that book for us."
+uses:
+  M1/08: "The ceiling temperatures of eight monomers."

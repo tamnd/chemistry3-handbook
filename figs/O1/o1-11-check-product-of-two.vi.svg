@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o1-11-check-product-of-two from figs/O1/o1-11-check-product-of-two.py, function two; fig:cjg-check-two -->
-<metadata id="m3-figure">{"name": "o1-11-check-product-of-two", "source": "figs/O1/o1-11-check-product-of-two.py", "function": "two", "labels": ["fig:cjg-check-two"], "sha256": "7b2200c608f706b8962a6a73666d1a232354e688a756874607ccecab7a6f79b7", "kind": "structure", "sidecar": "86f3de2a8c56e741842ff767efc97485a5429b9f5ddfc7ae842fc9b014a478e2", "alt": "Four skeletons. A: 2-bromopropene. B: 2,2-dibromopropane. C: propene. D: (E)-1,2-dibromopropene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-check-product-of-two", "source": "figs/O1/o1-11-check-product-of-two.py", "function": "two", "labels": ["fig:cjg-check-two"], "sha256": "e25a4a5b1433619f65081b27ab619f8b03aa979b100aa0f73ebc07c28e52c192", "kind": "structure", "sidecar": "86f3de2a8c56e741842ff767efc97485a5429b9f5ddfc7ae842fc9b014a478e2", "alt": "Four skeletons. A: 2-bromopropene. B: 2,2-dibromopropane. C: propene. D: (E)-1,2-dibromopropene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

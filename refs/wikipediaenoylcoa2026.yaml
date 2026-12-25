@@ -1,0 +1,11 @@
+key: wikipediaenoylcoa2026
+type: web
+title: "Enoyl-CoA hydratase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Enoyl-CoA_hydratase
+accessed: 2026-12-24
+open: true
+note: "Water adds to the far carbon of an unsaturated thioester, and the OH and the H come from the same side. CC BY-SA 4.0. The papers that the page cites were not opened."
+uses:
+  O2/08: "Section 8.5."

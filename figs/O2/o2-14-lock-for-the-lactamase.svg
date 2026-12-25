@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o2-14-lock-for-the-lactamase from figs/O2/o2-14-lock-for-the-lactamase.py, function lock; fig:ser-lock -->
-<metadata id="m3-figure">{"name": "o2-14-lock-for-the-lactamase", "source": "figs/O2/o2-14-lock-for-the-lactamase.py", "function": "lock", "labels": ["fig:ser-lock"], "sha256": "2286cd083bce06619caa96e5336018849a10958818963ea3be176b129db8b679", "kind": "drawing", "alt": "Two rows. Above, clavulanic acid with its ring of four goes to a violet lactamase, and a teal piece fills its pocket: the enzyme is busy. Below, penicillin G with its ring of four goes past to the enzyme of the wall, and fills its pocket too. Beside this enzyme a green thread of the wall has loose ends."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-lock-for-the-lactamase", "source": "figs/O2/o2-14-lock-for-the-lactamase.py", "function": "lock", "labels": ["fig:ser-lock"], "sha256": "eb81fc4f7a9a2e34a63f47d7e75ccc534c8393a994c5413aa5e5a0a08d2299df", "kind": "drawing", "alt": "Two rows. Above, clavulanic acid with its ring of four goes to a violet lactamase, and a teal piece fills its pocket: the enzyme is busy. Below, penicillin G with its ring of four goes past to the enzyme of the wall, and fills its pocket too. Beside this enzyme a green thread of the wall has loose ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
