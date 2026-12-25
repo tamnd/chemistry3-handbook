@@ -27,7 +27,7 @@
     vi: polymer
   forms:
     en: [polymers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule, covalent-bond]
 - id: monomer
   term:
@@ -35,7 +35,7 @@
     vi: monomer
   forms:
     en: [monomers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule]
 - id: limiting-viscosity-number
   term:
@@ -43,7 +43,7 @@
     vi: độ nhớt đặc trưng
   forms:
     en: [limiting viscosity numbers, intrinsic viscosity]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/04-thick-solutions
   prerequisites: [polymer, molar-mass]
 - id: number-average-molar-mass
   term:
@@ -51,7 +51,7 @@
     vi: khối lượng mol trung bình số
   forms:
     en: [number-average molar masses, number average]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass, amount-of-substance]
 - id: mass-average-molar-mass
   term:
@@ -59,7 +59,7 @@
     vi: khối lượng mol trung bình khối
   forms:
     en: [mass-average molar masses, mass average, weight-average molar mass]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [number-average-molar-mass]
 - id: dispersity
   term:
@@ -67,7 +67,7 @@
     vi: độ đa phân tán
   forms:
     en: [dispersities]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass]
 - id: size-exclusion-chromatography
   term:
@@ -75,7 +75,7 @@
     vi: sắc kí loại trừ theo kích thước
   forms:
     en: [gel permeation chromatography]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/03-sorted-by-size
   prerequisites: [chromatography, number-average-molar-mass]
 - id: step-growth-polymerization
   term:
