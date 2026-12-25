@@ -23,10 +23,10 @@ An intermediate that lives for a short time is *not* a transition state. It is a
 The bond between C and H swings about 90 times in a picosecond (a millionth of a millionth of a second). A molecule on the pass stays there for about $h/k_\mathrm{B}T = 0.16$ ps at room temperature (@ex:pas-how-many-at-the-top). That is the time of one lazy swing of a weak bond, and this swing is the last one. It carries the molecule over.
 
 ::: figure fig:tsx-one-swing-of-a-bond {fig=o3-06-one-swing-of-a-bond width=1}
-Times on a ladder of tens. Below are the swing of a C-H bond and the stay on a pass. Above them are species that sit in a valley: a cation in water [@li2017], and molecules behind walls of 22, 50 and 100 kJ/mol, computed for 25 °C.
+Times on a ladder of tens. Below are the swing of a C-H bond and the stay on a pass. Above them are species that sit in a valley: a cation in water with an alcohol [@li2017], and molecules behind walls of 22, 50 and 100 kJ/mol, computed for 25 °C.
 :::
 
-Look at the tertiary cation in @fig:tsx-one-swing-of-a-bond. In water it lives from 1 to 7 ps [@li2017]. That is only ten times as long as the stay on a pass, and yet the two are different in kind. If you could cool the liquid without a limit, the cation would live longer and longer. The stay on the pass has no wall that cold could help.
+Look at the tertiary cation in @fig:tsx-one-swing-of-a-bond. In a mixture of water and trifluoroethanol it lives from 1 to 7 ps [@li2017]. That is only ten times as long as the stay on a pass, and yet the two are different in kind. If you could cool the liquid without a limit, the cation would live longer and longer. The stay on the pass has no wall that cold could help.
 
 > **A question that parts them.** Ask: "Is there a small push after which it comes back, for *each* direction?" If yes, it is a valley. If there is one direction in which it does not come back, it is a pass.
 

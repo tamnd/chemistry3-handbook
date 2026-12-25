@@ -819,7 +819,7 @@
     vi: thể tích hoạt hoá
   forms:
     en: [volumes of activation]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/03-pressure-asks-for-size
   prerequisites: [transition-state]
 - id: more-o-ferrall-jencks-diagram
   term:
@@ -827,7 +827,7 @@
     vi: "giản đồ More O'Ferrall-Jencks"
   forms:
     en: ["More O'Ferrall-Jencks diagrams"]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/04-a-map-with-two-roads
   prerequisites: [transition-state, hammond-postulate]
 - id: linear-free-energy-relation
   term:

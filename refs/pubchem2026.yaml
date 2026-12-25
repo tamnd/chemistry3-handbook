@@ -8,6 +8,7 @@ accessed: 2026-12-22
 open: true
 note: The table of the elements (electronegativity on the scale of Pauling) and properties of single compounds, as sodium chloride (compound 5234), sucrose (5988), octane (356), carbon monoxide (281), sodium bicarbonate (516892), iron (23925), copper (23978), aluminium (5359268), gold (23985), sodium hydroxide (14798), acetic acid (176), acetone (180), hydrogen fluoride (14917), sodium carbonate (10340), citric acid (311), silicon (5461123), ammonium nitrate (22985), calcium chloride (5284359) and Brilliant Blue FCF (19700), aspirin (2244), nitrous oxide (948), and lithium, sodium and potassium with water (3028194, 5360545, 5462222). Each record names the source of each value. The first aid is from the International Chemical Safety Cards of ILO and WHO in the records.
 uses:
+  O3/06: "Hazards of maleic anhydride, of 2-chloro-2-methylpropane and of sodium hydroxide."
   A1/02: The hazard statements of sodium fluoride (5235) and hydrofluoric acid (14917), and how this acid goes through the skin. Read on 2026-12-23.
   A1/03: "Hazards and the behaviour in air of iodine (807), sodium hydroxide (14798), potassium dichromate (24502), potassium hydrogen phthalate (23676735), sodium carbonate (10340) and phenolphthalein. Read on 2026-12-23."
   A1/07: "The hazard statements of ammonium hydroxide (14923) and zinc sulfate (24424), and the uses of EDTA (6049) in food, in detergents and in blood tubes. Read on 2026-12-23."
