@@ -387,6 +387,15 @@ entries:
     home: S15
     source: choice of this project
     note: "beside hiệu suất, the yield; no school textbook was opened for this term yet"
+  - en: density
+    vi: khối lượng riêng
+    home: S15
+    source: GDPT 2018
+  - en: percent by mass
+    vi: nồng độ phần trăm
+    home: S15
+    source: GDPT 2018
+    note: "of a solution; the share of an element in a substance is phần trăm khối lượng"
   - en: parts per million
     vi: phần triệu
     home: S15
@@ -7960,3 +7969,30 @@ entries:
     home: A3
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: Fock matrix
+    vi: ma trận Fock
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error function
+    vi: hàm sai số
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hückel's rule
+    vi: quy tắc Hückel
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pairing rule
+    vi: quy tắc ghép cặp
+  - en: ionic term
+    vi: số hạng ion
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: covalent term
+    vi: số hạng cộng hoá trị
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
