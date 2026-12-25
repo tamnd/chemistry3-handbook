@@ -59,7 +59,7 @@ The stairway in the cell. On the screen you change two ratios, NAD⁺ to NADH an
 
 ## Four steps that cannot be right {#sec:gly-cannot-be-right}
 
-Steps 5, 7, 8 and 9 have a plus sign in the cell. A reaction with a plus sign runs backwards. But the path runs forwards, in this very cell. So at least one number in each of these lines is a little wrong. The page says so itself: some of the concentrations are not accurately known.
+Steps 5, 7, 8 and 9 have a plus sign in the cell. A reaction with a plus sign runs backwards. But the path runs forwards, in this same cell. So at least one number in each of these lines is a little wrong. The page says so itself: some of the concentrations are not accurately known.
 
 How wrong would they have to be? For step 8, +0.8 kJ/mol, the quotient is too large by a factor of $\mathrm{e}^{0.8/2.579} = 1.4$. If the true amount of the product were 0.022 mmol/L and not 0.03, the sign would be gone. For step 5 it is a factor of 2.5. These are small errors for substances that a cell makes and uses up all the time. They can change while one opens the cell.
 

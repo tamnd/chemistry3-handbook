@@ -117,7 +117,7 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 
 *(b)* Step 4, the cut. Its quotient is too large by $\mathrm{e}^{4.3/2.579} = 5.3$, at the least.
 
-*(c)* *Fructose 1,6-bisphosphate:* it would have to be 3.2 mmol/L or more. Then step 3 comes to −10.9, which is still far below zero, so this is possible. *The aldehyde:* it would have to be 0.019 or less. Step 5 then goes to −5.5, and this is possible too. *The ketone:* it would have to be 0.57 or less. Then step 5 has $Q = 0.18$ and +3.1 kJ/mol, so the plus sign has only moved. The ketone alone it cannot be.
+*(c)* *Fructose 1,6-bisphosphate:* it would have to be 3.2 mmol/L or more. Then step 3 comes to −10.9, which is still far below zero, so this is possible. *The aldehyde:* it would have to be 0.019 or less. Step 5 then goes to −5.5, and this is possible too. *The ketone:* it would have to be 0.57 or less. Then step 5 has $Q = 0.18$ and +3.1 kJ/mol, so the plus sign has only moved. So the number of the ketone cannot be the only wrong one.
 :::
 
 ::: answer exr:gly-heavy-oxygen
