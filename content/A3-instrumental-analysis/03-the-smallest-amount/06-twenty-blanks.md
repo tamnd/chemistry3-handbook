@@ -79,7 +79,7 @@ Put each of the three on the middle mark, take one picture, and work out the dro
 
 ## Compare {#sec:det-lab-compare}
 
-Here is what should come out if one drop in a litre takes 4.5 percent of the light, and if the blanks scatter by 1.0 percent because a hand never puts a cup back in quite the same way. **These are computed numbers. Nobody has measured them.**
+Here is what should come out if one drop in a litre takes 4.5 percent of the light, and if the blanks scatter by 1.0 percent because a hand never puts a cup back twice in the same way. **These are computed numbers. Nobody has measured them.**
 
 | Drops in a litre | Light, percent of the blank | Signal divided by $s_\mathrm{B}$ | Seen in one picture |
 | ---: | ---: | ---: | ---: |
@@ -94,7 +94,7 @@ The last column uses a line at $1.645\,s_\mathrm{B}$. With the factor for twenty
 
 *Is your limit much higher?* Look at the list of blanks in the order of time. If they walk, you have a drift, and the strip did not take it out. If they jump, look at the hand and at the mark. That is the box "sample", and no better phone would help you.
 
-*Is your slope another one?* It should be. Food colours are not equally strong, and drops are not equally large. A wide cup has a longer way for the light. A very strong colour may need fewer drops from the start.
+*Is your slope another one?* It should be. Food colours are not equally strong, and drops are not equally large. A wide cup has a longer way for the light. A strong colour may need fewer drops from the start.
 
 *Did a blank cross your line?* With twenty blanks this happens in about two of three labs (@ex:det-one-false-alarm). Do not throw it away. It is the most honest reading on your sheet.
 
