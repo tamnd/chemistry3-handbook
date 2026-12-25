@@ -16,7 +16,7 @@ title: Sodium by its glow
 - **Hazard:** the gas burns, and a leak can fill a room with a mixture that explodes. If somebody smells gas, nobody touches a switch. All leave the room, and the staff act by their plan.
 - **Hazard:** gas bottles stand under high pressure. A bottle whose valve breaks off can fly away with great force and can injure or kill people [@wikipediagascylinder2026]. It is chained to the wall, and visitors do not touch it.
 - **Wear:** safety glasses the whole time, also for those who only watch.
-- **In an emergency:** a burn is cooled with cool running water, and the staff call for help. The number of the emergency service stands beside the telephone.
+- **In an emergency:** a burn is cooled with cool running water for 20 minutes [@nhsburns2026], and the staff call for help. The number of the emergency service stands beside the telephone.
 - **Throw away:** the drain of the instrument goes into a container of the laboratory.
 
 :::
