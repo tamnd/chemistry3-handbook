@@ -23,12 +23,12 @@ say:
     vi: "Các đoạn mạch đã dừng. Cao su thành thuỷ tinh, và đường thể tích thoải hơn."
 checks:
   - in: {cold: 25}
-    out: {volume: 1.017, say: soft}
+    out: {volume: 1.01675, say: soft}
   - in: {cold: 0}
     out: {volume: 1, say: soft}
   - in: {cold: -60}
-    out: {volume: 0.96, say: slow}
+    out: {volume: 0.9598, say: slow}
   - in: {cold: -72}
-    out: {volume: 0.952, say: still}
+    out: {volume: 0.95176, say: still}
   - in: {cold: -110}
-    out: {volume: 0.944, say: still}
+    out: {volume: 0.94416, say: still}

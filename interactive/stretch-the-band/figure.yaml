@@ -26,10 +26,10 @@ say:
     vi: "Các đoạn mạch dọc theo lực kéo gần như thẳng. Lưới như thế này đến đây thì cứng lại."
 checks:
   - in: {pull: 1}
-    out: {thick: 100, straight: 34, say: rest}
+    out: {thick: 100, straight: 34.48275862069, say: rest}
   - in: {pull: 2}
-    out: {thick: 71, straight: 69, say: open}
+    out: {thick: 70.71067811865, straight: 68.96551724138, say: open}
   - in: {pull: 2.2}
-    out: {thick: 67, straight: 76, say: open}
+    out: {thick: 67.41998624632, straight: 75.86206896552, say: open}
   - in: {pull: 2.8}
-    out: {thick: 60, straight: 97, say: taut}
+    out: {thick: 59.76143046672, straight: 96.55172413793, say: taut}
