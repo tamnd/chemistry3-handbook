@@ -98,7 +98,7 @@ An adult takes in about 8.4 MJ with the food of a day. Say that 40 percent of it
 $$ \frac{0.40 \times 8400}{50} = \qty{67}{mol}, \qquad 67 \times \qty{507}{g/mol} = \qty{34}{kg}. $$
 The body holds only $0.1 \times 507 = 51$ g. So each molecule is used $67/0.1 = 670$ times in a day, about once every two minutes.
 
-*Check.* A second way: about 3 mol of glucose would have the energy of this food, and 30 ATP for each make 90 mol or 46 kg. Other sources have "about 50 kg" [@wikipediaatp2026]. All of them agree within a factor of 1.5, and an estimate cannot do better.
+*Check.* A second way: about 3 mol of glucose would have the energy of this food, and 30 ATP for each make 90 mol or 46 kg. The source of the stock says that each ATP goes round 1000 to 1500 times in a day [@wikipediaatp2026]. That would be 100 to 150 mol, or 51 to 76 kg. The largest of these numbers is a little more than twice the smallest, and an estimate cannot do much better. (The source writes the stock as "0.1 mol/L" for the whole body. An amount has no "per litre", so we read it as 0.1 mol.)
 :::
 
 ::: figure fig:nrg-kilograms {fig=b1-14-kilograms-a-day width=1}

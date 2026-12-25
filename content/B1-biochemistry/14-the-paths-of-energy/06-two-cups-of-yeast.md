@@ -58,9 +58,9 @@ Say that S has lost 2.6 g and the other one 0.8 g. Both numbers are invented for
 
 ## What the lab does not show {#sec:nrg-yeast-limits}
 
-- *That there is alcohol.* You see a gas and you compute the rest from @eq:nrg-yeast. The nose may tell you something, but it is no balance.
+- *That there is alcohol.* You see a gas and you compute the rest from @eq:nrg-yeast.
 - *That it is CO₂.* You have weighed something that went away. That it puts out a flame or makes limewater cloudy would be another test, and it is not in this lab.
 - *How much gas there was,* if you look only at the foam. Foam is gas that has *stayed*. A stiff foam from a little gas can stand higher than a loose one from much. That is why the scale has the last word.
 - *Why it becomes slower.* The water cools, the sugar gets less, and the bubbles do not all get out. Three things change at once. How would you change only one?
 
-A good second run changes *one* thing: 10 g of sugar in place of 20 g. If the first minutes look the same, the sugar was not the narrow place at that time. It takes two new packets of yeast, and again nothing is kept.
+A good second run changes *one* thing: 10 g of sugar in place of 20 g. If the first minutes look the same, the sugar was not the narrow place at that time. It takes two new packets of yeast, again an adult is there, and the safety box of this lab holds for it too. Nothing is kept.

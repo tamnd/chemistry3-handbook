@@ -50,7 +50,7 @@ With dice there are only $3 \times 3 \times 3 = 27$ different results, and one c
 
 *Why do three doubts not add up to three times the doubt?* For the largest result all three dice must be on the good side at once. That happens in one of 27 throws. Mostly one is high, one is low, and they take away a part of each other's work.
 
-Now the second number. If a body holds 0.1 mol of ATP, each molecule goes round 670 times. For this stock we found one source [@wikipediaatp2026], which gives a number without a range. Give it a fourth die: 0.07, 0.10 and 0.15 mol. What happens to the "once in two minutes"? And would you still write "672 times", as a calculator does?
+Now the second number. If a body holds 0.1 mol of ATP, each molecule goes round 670 times. For this stock we found one source [@wikipediaatp2026]. It gives a number without a range, and in the same place 1000 to 1500 rounds in a day. Give it a fourth die: 0.07, 0.10 and 0.15 mol. What happens to the "once in two minutes"? And would you still write "672 times", as a calculator does?
 
 ## What this lab leaves out {#sec:nrg-day-limits}
 

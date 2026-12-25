@@ -83,6 +83,8 @@ Not each uphill step has an ATP beside it. Look at the ten steps from glucose to
 The ten steps from glucose to pyruvate. Pale bars: the standard value. Dark bars: the value in a red blood cell, from measured concentrations. The two kinds of bars are not the same thing, and only the dark ones say which way a step goes.
 :::
 
+Four dark bars stand a little above zero: steps 5, 7, 8 and 9. Do these steps run backwards? No. When sugar runs down the whole line, each step in it must lie below zero, even if only by a little. The highest of the four has $+2.4$ kJ/mol, which is a factor of 2.5 in $Q$. A mistake in the measured concentrations can make as much. So read these bars as "close to balance, and we cannot say more".
+
 Step 4 cuts the six carbon atoms into two threes. In the table it has $+23.9$ kJ/mol. That is a higher hill than the one of our sugar, and no ATP takes part. By the table this step should hardly go at all. In the cell it stands at $-0.2$ kJ/mol, and it runs. How can that be?
 
 ::: example ex:nrg-from-front (A hill of 23.9 that runs)
