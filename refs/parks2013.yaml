@@ -1,0 +1,15 @@
+key: parks2013
+type: article
+authors: [Jerry M. Parks, Alexander Johs, Mircea Podar, Romain Bridou, Richard A. Hurt, Steven D. Smith, Stephen J. Tomanicek, Yun Qian, Steven D. Brown, Craig C. Brandt, Anthony V. Palumbo, Jeremy C. Smith, Judy D. Wall, Dwayne A. Elias, Liyuan Liang]
+title: "The genetic basis for bacterial mercury methylation"
+journal: "Science"
+volume: 339
+number: 6125
+year: 2013
+pages: "1332-1335"
+doi: 10.1126/science.1230667
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "Two genes with which a microbe makes methylmercury."

@@ -1,0 +1,64 @@
+# A3, chapter 6. The share of excited atoms in a hot gas, from the law of Boltzmann with the ratio 3 of the numbers of states.
+# The gas has one temperature, and only the lowest level and one upper level are counted. Still picture: figs/A3/a3-06-share-against-temperature.py.
+inputs:
+  - key: metal
+    label: {en: "Element (1 sodium, 2 calcium, 3 zinc)", vi: "Nguyên tố (1 natri, 2 canxi, 3 kẽm)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: kelvin
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 1500
+    max: 8000
+    step: 100
+    start: 2500
+readout:
+  - key: power
+    label: {en: "Share of excited atoms, as a power of ten", vi: "Phần nguyên tử bị kích thích, theo lũy thừa của mười"}
+    digits: 1
+  - key: lit
+    label: {en: "Excited, of 100 atoms", vi: "Bị kích thích, trong 100 nguyên tử"}
+    digits: 0
+say:
+  none:
+    en: "Next to nothing can glow. Nearly all atoms can absorb."
+    vi: "Hầu như không có gì phát sáng được. Gần như mọi nguyên tử đều có thể hấp thụ."
+  few:
+    en: "Few atoms are excited. There are so many atoms that their glow can still be bright."
+    vi: "Ít nguyên tử bị kích thích. Có rất nhiều nguyên tử, nên ánh sáng của chúng vẫn có thể mạnh."
+  some:
+    en: "Of 100 atoms at least one is excited, and most of them still are not."
+    vi: "Trong 100 nguyên tử có ít nhất một bị kích thích, còn phần lớn thì vẫn không."
+# The numbers come from excited() in figs/A3/_a3_numbers.py.
+checks:
+  - in: {metal: 1, kelvin: 1500}
+    out: {power: -6.6, lit: 0, say: few}
+  - in: {metal: 1, kelvin: 2500}
+    out: {power: -3.8, lit: 0, say: few}
+  - in: {metal: 1, kelvin: 4000}
+    out: {power: -2.2, lit: 1, say: some}
+  - in: {metal: 1, kelvin: 7000}
+    out: {power: -1.1, lit: 8, say: some}
+  - in: {metal: 1, kelvin: 8000}
+    out: {power: -0.9, lit: 12, say: some}
+  - in: {metal: 2, kelvin: 1500}
+    out: {power: -9.4, lit: 0, say: none}
+  - in: {metal: 2, kelvin: 2500}
+    out: {power: -5.4, lit: 0, say: few}
+  - in: {metal: 2, kelvin: 4000}
+    out: {power: -3.2, lit: 0, say: few}
+  - in: {metal: 2, kelvin: 7000}
+    out: {power: -1.6, lit: 2, say: some}
+  - in: {metal: 2, kelvin: 8000}
+    out: {power: -1.4, lit: 4, say: some}
+  - in: {metal: 3, kelvin: 1500}
+    out: {power: -19.0, lit: 0, say: none}
+  - in: {metal: 3, kelvin: 2500}
+    out: {power: -11.2, lit: 0, say: none}
+  - in: {metal: 3, kelvin: 4000}
+    out: {power: -6.8, lit: 0, say: few}
+  - in: {metal: 3, kelvin: 7000}
+    out: {power: -3.7, lit: 0, say: few}
+  - in: {metal: 3, kelvin: 8000}
+    out: {power: -3.2, lit: 0, say: few}

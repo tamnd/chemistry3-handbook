@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-07-slow-reactions-list from figs/B1/b1-07-slow-reactions-list.py, function draw; fig:enz-slow -->
-<metadata id="m3-figure">{"name": "b1-07-slow-reactions-list", "source": "figs/B1/b1-07-slow-reactions-list.py", "function": "draw", "labels": ["fig:enz-slow"], "sha256": "7a5f254b9133e5e0faad600e9ed1acb7b87a805fa31f682227c72066d773b0a0", "kind": "graph", "alt": "Four bars on an axis of time where each step is ten times longer. A link of a protein has a half-life of 400 years, cane sugar 440 years, a phosphate 130,000 years, and a phosphate on the way to the letters of DNA 78 million years. A green line at a tenth of a second marks one round of a common enzyme, ten steps and more to the left of all bars."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-slow-reactions-list", "source": "figs/B1/b1-07-slow-reactions-list.py", "function": "draw", "labels": ["fig:enz-slow"], "sha256": "4d752e5552fe4f26cbd46f3ee00f375e2ba06d1e653af8dbcd769f6e1577a6f8", "kind": "graph", "alt": "Four bars on an axis of time where each step is ten times longer. A link of a protein has a half-life of 400 years, cane sugar 440 years, a phosphate 130,000 years, and a phosphate on the way to the letters of DNA 78 million years. A green line at a tenth of a second marks one round of a common enzyme, ten steps and more to the left of all bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

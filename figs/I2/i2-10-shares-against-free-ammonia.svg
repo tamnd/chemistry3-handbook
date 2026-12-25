@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-10-shares-against-free-ammonia from figs/I2/i2-10-shares-against-free-ammonia.py, function curves; fig:stb-shares -->
-<metadata id="m3-figure">{"name": "i2-10-shares-against-free-ammonia", "source": "figs/I2/i2-10-shares-against-free-ammonia.py", "function": "curves", "labels": ["fig:stb-shares"], "sha256": "565b6a378c4aef71763b571272313c04c9725259c53a3d98ef7294befb7a0047", "kind": "graph", "alt": "Seven curves over a lower axis from 10 to the power of minus 5 to 10. The curve for no ammonia falls from 100 percent on the left. Then come five overlapping hills for one to five ammonia, each about 45 to 52 percent high. The curve for six climbs on the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-shares-against-free-ammonia", "source": "figs/I2/i2-10-shares-against-free-ammonia.py", "function": "curves", "labels": ["fig:stb-shares"], "sha256": "7f3b145a334a6077bd1c91642054d5e7fbc61359d23a9e476548e568160cdc14", "kind": "graph", "alt": "Seven curves over a lower axis from 10 to the power of minus 5 to 10. The curve for no ammonia falls from 100 percent on the left. Then come five overlapping hills for one to five ammonia, each about 45 to 52 percent high. The curve for six climbs on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

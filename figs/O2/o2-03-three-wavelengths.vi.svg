@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o2-03-three-wavelengths from figs/O2/o2-03-three-wavelengths.py, function three_waves; fig:imi-three-waves -->
-<metadata id="m3-figure">{"name": "o2-03-three-wavelengths", "source": "figs/O2/o2-03-three-wavelengths.py", "function": "three_waves", "labels": ["fig:imi-three-waves"], "sha256": "7af279f48263e87181d7b8b54cdd72b423acaa02f9a299c369dd889fb04ce9c8", "kind": "spectrum", "sidecar": "4f5a30920bb3862666712c559a7db41e2ddc95c5ca2c2e578c8bee717967dcd8", "alt": "A graph with the wavelength from 300 to 620 nanometres across and the light that is taken up. Three bands of the same height and form. The first has its top at 380 nanometres: imine without a proton. The second at 440: with a proton, in solution. The third at 498: with a proton, in the pocket of the protein."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-three-wavelengths", "source": "figs/O2/o2-03-three-wavelengths.py", "function": "three_waves", "labels": ["fig:imi-three-waves"], "sha256": "a110625023f0767d3157dcfbe1c3899161ca7a45ec71db772c25f2b993a4c663", "kind": "spectrum", "sidecar": "4f5a30920bb3862666712c559a7db41e2ddc95c5ca2c2e578c8bee717967dcd8", "alt": "A graph with the wavelength from 300 to 620 nanometres across and the light that is taken up. Three bands of the same height and form. The first has its top at 380 nanometres: imine without a proton. The second at 440: with a proton, in solution. The third at 498: with a proton, in the pocket of the protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,4 @@
+f88a26e32ffe884d25ff94876a2230652a5d7d2aaeb6ba25b1254ab7f330c20b  extract/charges.csv
+82483d4531e973088ab7735b1ce3c6cc903100dce471a49ace4a93a6dcb0f554  extract/molecules.csv
+cc626f2e0e196c9ce46696cec3db7c08f2d0e2035302a54a786baf84b8003cac  extract/places.csv
+29503e09014b2e71770ccefec33d7d558fe71b5d4fb1a2ab745c7e534857d5e4  pyscf-2.15.1-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl

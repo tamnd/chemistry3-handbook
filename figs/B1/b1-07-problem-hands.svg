@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.95pt" height="147.67pt" viewBox="0 0 346.95 147.67">
 <!-- figure b1-07-problem-hands from figs/B1/b1-07-problem-hands.py, function draw; fig:enz-problem-hands -->
-<metadata id="m3-figure">{"name": "b1-07-problem-hands", "source": "figs/B1/b1-07-problem-hands.py", "function": "draw", "labels": ["fig:enz-problem-hands"], "sha256": "53f0f264ecd5c81cb061dda5284f0e3b606e261ec960510f2f9189ba74eae38d", "kind": "structure", "alt": "Left, a round pocket from above with three places. Clockwise from the top: a place with a plus for COO minus, an oily place for CH3, a place with a minus for NH3 plus. Right, two drawings of alanine with the same order on paper: COO minus at the top, NH3 plus at the lower right, CH3 at the lower left. In drawing 1 the H is on a wedge towards you. In drawing 2 it is on a dashed bond."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-problem-hands", "source": "figs/B1/b1-07-problem-hands.py", "function": "draw", "labels": ["fig:enz-problem-hands"], "sha256": "0efa96cfe10425ae0ed4a874e0244014f19fcc0a210b275e94a316f0e70cb857", "kind": "structure", "alt": "Left, a round pocket from above with three places. Clockwise from the top: a place with a plus for COO minus, an oily place for CH3, a place with a minus for NH3 plus. Right, two drawings of alanine with the same order on paper: COO minus at the top, NH3 plus at the lower right, CH3 at the lower left. In drawing 1 the H is on a wedge towards you. In drawing 2 it is on a dashed bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
