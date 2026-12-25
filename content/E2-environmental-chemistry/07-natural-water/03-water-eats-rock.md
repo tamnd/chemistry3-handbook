@@ -4,7 +4,7 @@ title: Water Eats Rock
 
 ## The sour breath of the soil {#sec:rvr-soil-breath}
 
-Clean rain is a poor thing to eat a mountain with. If a litre of it used up all the carbon dioxide that it brings along, it would dissolve 1.5 mg of limestone. The Mississippi carries ninety times as much. The rain must have taken up more acid on its way.
+Clean rain is a poor thing to eat a mountain with. If a litre of it used up all the carbon dioxide that it brings along, it would dissolve 1.7 mg of limestone. The Mississippi carries about eighty times as much. The rain must have taken up more acid on its way.
 
 It did so in the first metre of soil. Roots breathe there, and so do uncounted small eaters of dead leaves. Their carbon dioxide leaves the soil only slowly. So the air between the grains holds about one or two in a hundred of it, and not 425.6 in a million. In P2 you followed one drop through such a soil into a cave (@rxn:sto-cave). The rock pays with its calcium for the breath of the roots.
 
@@ -81,18 +81,18 @@ Now turn the alphabet round. If a river has met only limestone, then for each ch
 Forty river waters of a report from 1963, some of them much older. Each dot is a measured analysis. Up: calcium and magnesium. To the right: hydrogencarbonate. Both are counted in millimoles of charge in a litre, on scales with a factor of ten for each step. The line is calculated: one charge for one charge.
 :::
 
-Half of them, 21 of the 40, lie within a quarter of the line, though they come from six continents. But look at the ones that do not. The Pecos in New Mexico has ten times as much calcium and magnesium as it should have. There must be another source of calcium, and the analysis gives it away: 15.3 mmol of charge of sulfate. That is gypsum. The White Nile lies below the line. It has more hydrogencarbonate than its calcium and magnesium can explain, and sodium has the rest, as after a sodium feldspar or a soda soil.
+Half of them, 21 of the 40, lie within a quarter of the line, though they come from five continents. But look at the ones that do not. The Pecos in New Mexico has ten times as much calcium and magnesium as it should have. There must be another source of calcium, and the analysis gives it away: 15.3 mmol of charge of sulfate. That is gypsum. The White Nile lies below the line. It has more hydrogencarbonate than its calcium and magnesium can explain, and sodium has the rest, as after a sodium feldspar or a soda soil.
 
 A dot on the line is a good sign and not more. A calcium feldspar puts water on the same line (@exr:rvr-which-rock). To tell it from limestone you look for the sodium and the silica that come along from the rest of the granite, or you look at the map.
 
 ## The riddle of the two rivers {#sec:rvr-two-rivers}
 
-Now you can answer the question of the opening. The Mississippi has six times as much hydrogencarbonate in a litre as the Amazon and 17 times as much sulfate. The middle of North America is full of limestone, and there is gypsum in the dry west. At Óbidos the sodium has a larger part, 20 percent of the plus charges that were found. Much of the basin is old, leached land with little that dissolves fast.
+Now you can answer the question of the opening. The Mississippi has six times as much hydrogencarbonate in a litre as the Amazon and 17 times as much sulfate. The middle of North America is full of limestone, and there is gypsum in the dry west. In both rivers calcium leads the plus charges, with about half of them, and sodium has a fifth or a quarter. So the difference lies in how much there is. Much of the basin of the Amazon is old, leached land with little that dissolves fast.
 
 So it is the rock? Only in part. The Amazon hides a surprise.
 
 ::: example ex:rvr-two-yields (What a square metre gives)
-How many grams of ions does each river take from a square metre of its land in a year? The Mississippi carries 16,790 m³/s from 2.98 million km² [@kammerer1990]. Above Óbidos the Amazon carries about 188,000 m³/s from 4.7 million km² [@wikipediariverdischarge2026; @wikipediaamazon2026].
+How many grams of ions does each river take from a square metre of its land in a year? The Mississippi carries 16,790 m³/s from 2.98 million km² [@kammerer1990]. For the Amazon at Óbidos we calculated 188,000 m³/s, nine tenths of the water at its mouth, from 4.7 million km² [@wikipediariverdischarge2026; @wikipediaamazon2026].
 
 A guess first. The Mississippi has eight times as much in a litre. Does it take eight times as much from its land?
 

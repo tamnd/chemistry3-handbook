@@ -60,10 +60,10 @@ A guess first. There are 48 mg of the two metals. Will the hardness be a smaller
 
 The sum. $38/40.08 = 0.948$ mmol of calcium, and $10/24.31 = 0.411$ mmol of magnesium. Together they are 1.359 mmol. As calcium carbonate this is $1.359 \times 100.1 = 136$ mg/L.
 
-*What this means:* the number is larger, because a carbonate has been added in thought that nobody has weighed. A quarter of the metal by weight is magnesium, and it is 30 percent of the hardness, since its atoms are lighter.
+*What this means:* the number is larger, because a carbonate has been added in thought that nobody has weighed. A fifth of the metal by weight is magnesium, and it is 30 percent of the hardness, since its atoms are lighter.
 :::
 
-There is no such thing as a hardness of the rain at Hubbard Brook. The sum gives 0.2 mg/L. The Amazon has 15, and the sea more than 6000.
+The rain at Hubbard Brook has hardly any hardness. The sum gives 0.2 mg/L. The Amazon has 15, and the sea more than 6000.
 
 ::: check chk:rvr-bars
 @fig:rvr-check-bars has three waters P, Q and R as columns of charge.

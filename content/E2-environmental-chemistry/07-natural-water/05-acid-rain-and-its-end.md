@@ -18,7 +18,7 @@ Coal and heavy oil have some sulfur in them. In the fire it becomes sulfur dioxi
 **Acid rain** is rain, snow or fog that brings down much more acid than carbon dioxide can make. The acid is mostly sulfuric and nitric acid from gases that come from burning.
 :::
 
-The definition has no number in it, and that is on purpose (@sec:rvr-no-border). In the east of the USA it rained at pH 4.2 to 4.6 in 1985, over more than two million square kilometres (@fig:rvr-rain-map). In single storms of the 1960s and 1970s the pH was between 2.1 and 5 [@likens1974]. (We read the summary.) A tree or a fish does not notice one such rain. It notices forty years of it.
+The definition has no number in it, and that is on purpose (@sec:rvr-no-border). In the east of the USA it rained at pH 4.2 to 4.6 in 1985, over about two million square kilometres (@fig:rvr-rain-map). In single storms of the 1960s and 1970s the pH was between 2.1 and 5 [@likens1974]. (We read the summary.) A tree or a fish does not notice one such rain. It notices forty years of it.
 
 ::: figure fig:rvr-rain-map {fig=e2-07-ph-of-rain-map width=1}
 The pH of the rain over the USA in 1985 and in 2025. The maps are made of squares of 40 km. The network measures at some hundreds of stations, and its computer fills the places in between [@nadp2026]. So a square is not a measurement of its own.
@@ -42,11 +42,11 @@ As long as there is hydrogencarbonate, the pH moves little. When the last of it 
 ::: example ex:rvr-acid-lake (How long does the buffer last?)
 A small lake on granite has a buffer of 40 µmol/L. A river from a limestone land, the Mississippi, has 1850. To a litre of each comes a litre of rain with pH 4.3. What is left?
 
-A guess first. Rain of pH 4.3 is thin. Vinegar has a thousand times more acid. Can it matter at all?
+A guess first. Rain of pH 4.3 is thin. A litre of vinegar has more than ten thousand times as much acid. Can it matter at all?
 
 The sum. The rain brings $10^{-4.3} = 50\times 10^{-6}$ mol, or 50 µmol. The lake can catch 40. So 10 µmol of hydrogen ions stay, in 2 litres:
 $$ [\ce{H+}] = \frac{10\ \text{µmol}}{2\ \mathrm{L}} = 5\ \text{µmol/L}, \qquad \mathrm{pH}\ 5.3 . $$
-The river has 1800 of its 1850 µmol left. In the 2 litres that is 900 µmol/L, and its pH stays above 8.
+The carbon dioxide of the air adds a little acid, and with it the pH is 5.2. The river has 1800 of its 1850 µmol left. In the 2 litres that is 900 µmol/L, and its pH stays above 8.
 
 *What this means:* twenty times as much acid as in clean rain is nothing for a river from limestone and the end for a lake on granite. The harm does not lie in the rain by itself. It lies in the rain and in what it meets.
 :::

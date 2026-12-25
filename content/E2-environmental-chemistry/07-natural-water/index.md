@@ -3,7 +3,7 @@ title: Natural Water
 ---
 
 ::: figure fig:rvr-opening {fig=e2-07-opening-two-rivers width=1}
-What is left when a litre of river water dries. The Mississippi leaves a small heap, 262 mg, and the Amazon a few crumbs, 31 mg [@hem1985]. The heaps are drawn with the right ratio of their volumes.
+What is left when a litre of river water dries. The Mississippi leaves a small heap, about 205 mg, and the Amazon a few crumbs, about 22 mg. Both are calculated from the ions in the water [@hem1985]. About half of the hydrogencarbonate goes off as gas while the water dries (@sec:rvr-ring). The heaps are drawn with the right ratio of their volumes.
 :::
 
 Two rivers, and both begin as rain. A litre of the Amazon, scooped up at Óbidos on 16 July 1963, held 31 mg of ions. A litre of the Mississippi near New Orleans held 262 mg, as a mean of the year from October 1964 [@hem1985]. That is eight times as much.

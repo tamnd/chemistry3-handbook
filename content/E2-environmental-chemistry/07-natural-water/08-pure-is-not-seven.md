@@ -39,7 +39,7 @@ People see what it does to a kettle, and they think of their own pipes. E1 took 
 | Which pH has clean rain? | 5.1 to 5.2 far from people [@butler2012] | 5.59 with nothing but the CO₂ of 2025 (@ex:rvr-clean-rain) | which acids fell before there were chimneys, and how much of each |
 | What does a river carry? | 31 mg/L at Óbidos in 1963, 262 mg/L in the Mississippi in 1964 to 1965 [@hem1985] | 40 and 47 g from a square metre in a year (@ex:rvr-two-yields) | |
 | How sour was the rain? | pH 4.3 at Hubbard Brook in 1985, 5.2 in 2024 [@nadp2026] | 400 times the CO₂ would be needed for 4.3 | |
-| Did the lakes come back? | Mud Pond: pH 4.70, then 4.95 in forty years [@epaltm2025] | the pH from the buffer, right within 0.1 to 0.4 (@fig:rvr-buffer) | how fast the soils get their calcium back |
+| Did the lakes come back? | Mud Pond: pH 4.70, then 4.95 in forty years [@epaltm2025] | the pH from the buffer, for most lakes 0.1 to 0.4 too high (@fig:rvr-buffer) | how fast the soils get their calcium back |
 | Why do lakes get browner? | in Mud Pond from 3.9 to 7.0 mg/L of carbon [@epaltm2025] | | how much the end of the acid does, and how much the climate and the use of the land |
 
 Look at the last column. For the calcium of the soils, one thing would settle it: to dig in the same places every ten years, for the life of a person, and to count what is there. For the brown lakes it would be a place where only one of the causes changes. Such places are rare, and this is why the argument goes on.

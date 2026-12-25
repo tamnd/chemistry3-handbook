@@ -24,7 +24,7 @@ The network that measures the rain of the USA is still at work. In its yearly gr
 - **The two ponds** are means of 18 and 13 samples for Mud Pond, from the long-term program of the environmental office [@epaltm2025]. "Buffer" is there called acid neutralizing capacity.
 - **The curve of the lakes** has no adjusted number in it. It leaves out that a lake can have more carbon dioxide than the air would give it, and it leaves out brown acids and aluminium.
 - **The speeds of the minerals** hold for clean powder in fresh water, far from full [@palandri2004]. In the field, minerals dissolve more slowly, often by a large factor.
-- **Sulfur dioxide:** the table of the environmental office changed its method between 2001 and 2002, and the number jumped by 17 percent. We left the jump in the figure.
+- **Sulfur dioxide:** the table of the environmental office changed its method in some years. From 2001 to 2002 its nitrogen oxides jump up by 17 percent. Sulfur dioxide fell in the same year, from 14.5 to 13.5 million tonnes, so its row shows no jump. But a part of that fall may come from the method.
 - **What is left out:** the silica, which has no charge and is a large part of what granite gives; the mud; the seasons; and the melt of snow, which can bring the acid of a whole winter within a week.
 
 ## One open question

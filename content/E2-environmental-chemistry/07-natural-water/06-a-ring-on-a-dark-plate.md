@@ -61,9 +61,9 @@ The plate with its nine drops. Each column has one water, and the labels stand b
 
 :::
 
-## What the numbers say
+## What the numbers say {#sec:rvr-ring}
 
-A drop from a syringe has about 0.05 mL. From the concentration you can compute what stays on the plate.
+A drop from a syringe has about 0.05 mL. From the concentration you can compute how much of the ions sits in it. A little less stays on the plate, because about half of the hydrogencarbonate goes off as carbon dioxide and water.
 
 | Water | Ions in a litre | In a drop of 0.05 mL |
 | --- | ---: | ---: |

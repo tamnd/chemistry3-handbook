@@ -38,7 +38,7 @@ A guess first: will the plus side or the minus side be too small?
 
 The sum. Plus: $0.215 + 0.091 + 0.078 = 0.384$ mmol. Minus: $0.311 + 0.062 + 0.054 + 0.011 + 0.002 = 0.440$ mmol. The gap is 0.056 of 0.824, or 6.8 percent, and the plus side lacks it. If all of it is potassium, a litre held $0.056 \times 39.1 = 2.2$ mg.
 
-*What this means:* the law gives you a number for an ion that nobody has measured. It is an upper limit and no measurement. Each fault of all the other rows sits in it, too.
+*What this means:* the law gives you a number for an ion that nobody has measured. It is an upper limit and no measurement. Each fault of all the other rows sits in it, too. There is a second witness: an older report has another bottle from Óbidos, with 1.8 mg/L of potassium [@livingstone1963].
 :::
 
 ::: figure fig:rvr-missing-ion {fig=e2-07-find-the-missing-ion width=1}

@@ -30,7 +30,7 @@ You need paper, a pencil and a calculator. It takes about an hour.
 2. **Into charges.** Turn each number into millimoles of charge. For "Na + K" take the molar mass of sodium. Divide calcium by 20.04, magnesium by 12.15, sodium by 22.99, potassium by 39.10, hydrogencarbonate by 61.02, sulfate by 48.03, chloride by 35.45 and nitrate by 62.00.
 3. **Do they close?** Add up both sides for each bottle, and give the gap in percent of all the charge.
 4. **The largest pair.** Which plus ion and which minus ion are the largest in each bottle? Name the rock with the help of @fig:rvr-four-rocks.
-5. **A finer look.** In Bottle 3, take away the calcium that belongs to the sulfate. How much calcium is left, and how much hydrogencarbonate is there for it?
+5. **A finer look.** In Bottle 3, take away as much calcium and magnesium as belongs to the sulfate. How much of the two is left together, and how much hydrogencarbonate is there for it?
 6. **Hardness.** Give the hardness of each bottle in mg/L of $\ce{CaCO3}$ (@ex:rvr-hardness).
 7. **The acid test.** A litre of rain with pH 4.3 has 0.050 mmol of $\ce{H+}$. How many litres of it could a litre of each bottle take up, until its hydrogencarbonate is gone?
 8. **How sure are you?** Which of your four rocks would you bet on, and for which one would you like to have one more number? Which number?
