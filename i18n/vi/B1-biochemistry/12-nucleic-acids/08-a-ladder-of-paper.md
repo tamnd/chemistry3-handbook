@@ -26,7 +26,7 @@ Bạn cần một tờ giấy dày, một cây thước, một cây bút chì, k
 **Các bước.**
 
 1. Vẽ một dải rộng 4 cm và dài 28,8 cm, rồi cắt ra.
-2. Vẽ một đường cách mỗi mép dài 5 mm về phía trong. Đó là hai thanh dọc. Viết 5′ ở đầu trên của thanh bên trái và 3′ ở chân nó. Ở thanh bên phải thì ngược lại.
+2. Kẻ một vạch cách mỗi mép dài 5 mm về phía trong. Đó là hai thanh dọc. Viết 5′ ở đầu trên của thanh bên trái và 3′ ở chân nó. Ở thanh bên phải thì ngược lại.
 3. Vẽ ở mỗi đầu một thanh ngang rộng 5 mm, và thêm sáu thanh nữa ở giữa, cách đều nhau. Các điểm giữa của hai thanh ngang kề nhau cách nhau khoảng 4 cm. Mỗi thanh ngang thay cho một cặp, và mỗi ô cửa thay cho ba bậc.
 4. Cắt bỏ bảy ô cửa giữa các thanh ngang. Gập nhẹ từng ô để bắt đầu cắt từ giữa ô.
 5. Một người giữ thanh ngang dưới cùng. Người kia xoay thanh ngang trên cùng đủ hai vòng, thật chậm, và để nó hạ xuống dần khi cái thang ngắn lại. Hãy giúp từng thanh ngang về chỗ của nó: mỗi thanh xoay thêm khoảng 100 độ so với thanh bên dưới.

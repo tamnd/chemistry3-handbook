@@ -756,8 +756,6 @@ number of atoms in a molecular graph: số nguyên tử trong một đồ thị 
 number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
 number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
 number of rings in a molecular graph: số vòng trong một đồ thị phân tử
-<<<<<<< HEAD
-=======
 pair distribution function: hàm phân bố cặp
 size of the change of a wave at an atom: độ lớn của sự đổi sóng tại một nguyên tử
 structure factor of a liquid: thừa số cấu trúc của chất lỏng
@@ -816,7 +814,6 @@ share of monomer 1 in the chain that forms now: tỉ lệ monomer 1 trong đoạ
 chance of the hand that the catalyst prefers: xác suất một đơn vị có chiều mà chất xúc tác ưu tiên
 glass transition temperature: nhiệt độ chuyển thuỷ tinh
 melting temperature of the crystals in a polymer: nhiệt độ nóng chảy của các tinh thể trong polymer
->>>>>>> origin/main
 
 # B1 Biochemistry
 

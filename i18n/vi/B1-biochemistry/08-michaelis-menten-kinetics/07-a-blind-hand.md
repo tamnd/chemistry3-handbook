@@ -35,7 +35,7 @@ Hãy dành ra bốn mươi phút. Bạn cần một người phụ, bìa dày, k
 3. Ngồi xuống và nhắm mắt lại. Đặt một ngón tay lên giữa khay. Khi nghe "bắt đầu", hãy đưa ngón tay đi trên khay cho đến khi chạm một miếng. Nhặt nó lên, thả vào bát, rồi trở về giữa khay. Mỗi lần chỉ lấy một miếng, và chỉ dùng một tay.
 4. Người phụ lấy từng miếng từ bát ra và đặt lại lên khay, mỗi lần ở một chỗ khác. Người phụ đặt chúng gần mép khay xa ngón tay đang đi nhất. Nhờ thế số miếng trên khay gần như không đổi.
 5. Sau 30 giây, người phụ nói "dừng". Hãy đếm: bạn đã chuyển được bao nhiêu miếng? Người phụ cũng đếm, vì bạn có thể quên mất số.
-6. Làm ba lần với 5 miếng. Rồi làm với 2, 10, 20 và 40 miếng, mỗi số ba lần. Hãy trộn thứ tự, để đường cong không phải do tay mỏi hay tay đã quen làm ra.
+6. Làm ba lần với 5 miếng. Rồi làm với 2, 10, 20 và 40 miếng, mỗi số ba lần. Hãy trộn thứ tự, để tay mỏi hay tay đã quen không làm lệch kết quả.
 7. Vẽ trung bình của ba lần đếm theo số miếng trên khay.
 
 :::
