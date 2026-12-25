@@ -1,0 +1,11 @@
+key: nobelchemistry1994
+type: web
+title: "The Nobel Prize in Chemistry 1994: Press release"
+publisher: Nobel Prize Outreach
+year: 1994
+url: https://www.nobelprize.org/prizes/chemistry/1994/press-release/
+accessed: 2026-12-24
+open: true
+note: The prize for George A. Olah and his work on carbocations.
+uses:
+  O3/04: "The life of a carbocation in a common solvent, the factor of 10 to the 18, and the end of the dispute about one cation."

@@ -1,0 +1,56 @@
+# E2, chapter 7. The surface of calcite along which it splits, (1 0 -1 4), with a step on it. Water takes one unit of CaCO3 from
+# the edge of the step, and to the left on the slider it sets the unit down again. The places in the stone come from entry
+# 7020139 of the Crystallography Open Database: a = 498.69 pm, c = 1703.35 pm, space group R -3 c, x of oxygen 0.26569. The
+# ways of the molecules in the water are drawn to show the idea. The still picture is figs/E2/e2-07-cave-and-stalactite.py.
+uses: space
+inputs:
+  - key: s
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 16
+readout:
+  - key: ca
+    label: {en: "Calcium ions in the water", vi: "Số ion calcium trong nước"}
+    digits: 0
+  - key: hco3
+    label: {en: "Hydrogencarbonate ions in the water", vi: "Số ion hydrogencarbonate trong nước"}
+    digits: 0
+  - key: sum
+    label: {en: "Sum of their charges", vi: "Tổng điện tích của chúng"}
+    digits: 0
+say:
+  rest:
+    en: "The stone, with a step on its surface. The ions at the edge of the step have the fewest neighbours."
+    vi: "Đá vôi, với một bậc trên bề mặt. Các ion ở mép bậc có ít ion láng giềng nhất."
+  come:
+    en: "One molecule of carbon dioxide and one of water come near the edge."
+    vi: "Một phân tử carbon dioxide và một phân tử nước đến gần mép bậc."
+  proton:
+    en: "The carbon dioxide has taken the OH of the water. Its proton sits on a carbonate of the stone now. There are two hydrogencarbonate ions, one from the gas and one still in its place at the edge."
+    vi: "Carbon dioxide đã lấy nhóm OH của nước. Proton của nước giờ nằm trên một ion carbonate của đá. Có hai ion hydrogencarbonate: một đến từ khí, một vẫn còn ở chỗ của nó trên mép bậc."
+  gone:
+    en: "A calcium ion and two hydrogencarbonate ions swim in the water, and the edge has a gap. Go back with the slider: the gas leaves, and the stone grows. This is what happens in a cave and in a kettle."
+    vi: "Một ion calcium và hai ion hydrogencarbonate bơi trong nước, và mép bậc có một chỗ trống. Kéo thanh trượt ngược lại: khí thoát ra và đá lớn lên. Đó là điều xảy ra trong hang động và trong ấm đun nước."
+checks:
+  - in: {s: 0, turn: 20, tilt: 16}
+    out: {ca: 0, hco3: 0, sum: 0, say: rest}
+  - in: {s: 1, turn: 20, tilt: 16}
+    out: {ca: 0, hco3: 0, sum: 0, say: come}
+  - in: {s: 2, turn: 20, tilt: 16}
+    out: {ca: 0, hco3: 1, sum: -1, say: proton}
+  - in: {s: 3, turn: 20, tilt: 16}
+    out: {ca: 1, hco3: 2, sum: 0, say: gone}
