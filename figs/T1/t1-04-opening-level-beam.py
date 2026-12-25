@@ -28,7 +28,7 @@ def way(c):
         area = part * s * s
         block(c, x, top, x + 2.2, top + area / 2.2, colour, 0.65)
         words(c, x + 1.1, top + area / 4.4, f"{part:.1f} t", size="large")
-    words(c, 9.1, y + 2.0, ["carbon", "dioxide"])
+    words(c, 9.1, y + 2.15, ["carbon", "dioxide"])
     words(c, 11.7, y + 1.75, "steam")
     words(c, 10.4, y + 3.3, "what leaves through the chimney", colour="mutedtext")
     words(c, 2.8, y + 3.3, "what you put in", colour="mutedtext")

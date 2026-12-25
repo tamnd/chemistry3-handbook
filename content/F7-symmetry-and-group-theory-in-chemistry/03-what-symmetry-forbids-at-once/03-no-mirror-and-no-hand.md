@@ -23,7 +23,7 @@ Left the paper, in the middle its picture in a mirror that lies flat, right the 
 :::
 
 We can check it with numbers. Let the middle of the square be the origin, and measure in half sides of it. The middles of the four free edges lie at
-$$ (1,\ 0.7,\ h),\quad (-0.7,\ 1,\ -h),\quad (-1,\ -0.7,\ h),\quad (0.7,\ -1,\ -h). $$
+$$ (1\text{,}\ \qty{0.7}{}\text{,}\ h),\quad (-\qty{0.7}{}\text{,}\ 1\text{,}\ -h),\quad (-1\text{,}\ -\qty{0.7}{}\text{,}\ h),\quad (\qty{0.7}{}\text{,}\ -1\text{,}\ -h). $$
 The flat mirror changes the sign of $z$. The quarter turn makes $(-y,\ x)$ from $(x,\ y)$. Follow the first point: $(1,\ 0.7,\ h)$ goes to $(1,\ 0.7,\ -h)$, and then to $(-0.7,\ 1,\ -h)$. This is the second point. The second one goes to $(-0.7,\ 1,\ h)$, and then to $(-1,\ -0.7,\ h)$, which is the third. The third goes to the fourth, and the fourth to the first. All four places are filled again.
 
 So the list is $E$, $S_4$, $C_2$ and $S_4$ three times. The box is $\mathrm{S_4}$. It holds improper moves, and by @der:fbd-hand the paper has no hand. No mirror was needed for that.

@@ -19,7 +19,7 @@ def way(c):
         for k in range(3):
             flame(c, x0 + 2.05 + 0.6 * k, 1.1, 1.3, 0.6)
         arrow(c, [(x0 + 0.35, 1.9), (x0 + 1.3, 1.9)], width=1.8)
-        words(c, x0 + 0.6, 2.55, "air: ?")
+        words(c, x0 + 0.6, 3.25, "air: ?")
         c.segment((x0 + 2.6, 5.2), (x0 + 3.8, 5.2), width=1.4, layer=MAIN)
         c.rounded_rect(x0 + 3.8, 4.5, x0 + 5.9, 5.9, 0.12, width=1.3, fill="white")
         words(c, x0 + 4.85, 5.2, rf"{n}\,\%", size="large")
