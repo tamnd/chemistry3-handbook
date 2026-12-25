@@ -1,0 +1,15 @@
+key: ocola2025
+type: article
+authors: [Esther J. Ocola, Jaan Laane]
+title: "Beyond the Harmonic Oscillator; Highlights of Selected Studies of Vibrational Potential Energy Functions"
+year: 2025
+journal: Molecules
+volume: 30
+number: 7
+pages: "1492"
+doi: 10.3390/molecules30071492
+accessed: 2026-12-24
+open: true
+note: "Read in part, for the section on the inversion of ammonia: a curve fitted to the measured levels has its top at 2031 cm-1, 5.8 kcal/mol. The licence is CC BY 4.0."
+uses:
+  F7/14: "A second height for ammonia, 2031 cm-1."
