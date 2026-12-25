@@ -40,7 +40,7 @@ chbFigure("choose-what-to-buy", (function () {
       out.push('<path fill="none" stroke="' + ink + '" stroke-width="2.4" d="' + d + '"/>');
       out.push('<circle cx="' + f2(X(v.times)) + '" cy="' + f2(Y(m.total)) + '" r="6" fill="' + ink + '" stroke="#FFFFFF" stroke-width="1.5"/>');
       text(X1, Y(m.floor) + 15, vi ? "mức sàn" : "floor", "end");
-      text((X0 + X1) / 2, H - 8, vi ? "tốt hơn bao nhiêu lần" : "times better", "middle");
+      text((X0 + X1) / 2, H - 8, vi ? "tốt lên bao nhiêu lần" : "times better", "middle");
       return out.join("");
     },
   };

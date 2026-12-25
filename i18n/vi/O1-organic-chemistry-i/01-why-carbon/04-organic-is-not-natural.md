@@ -1,7 +1,7 @@
 ---
 title: Hữu cơ không phải là tự nhiên
 source: content/O1-organic-chemistry-i/01-why-carbon/04-organic-is-not-natural.md
-source_hash: 6ff5f780
+source_hash: 51b5ff79
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Bốn chất từ cây cối và con vật, và bốn chất do con người là
 
 Nếu nguồn gốc quyết định, thì mọi chiếc lá phải ở bên trái và mọi chiếc bình phải ở bên phải. Không phải thế. Kiến làm ra methanoic acid (axit fomic), và nó làm bỏng da. Chất cay của ớt có cùng từ cảnh báo với vinyl chloride. Đường ăn không mang từ cảnh báo nào, mà chất làm ngọt sucralose cũng không. Từ trên chai đến từ việc phân tử làm gì trong cơ thể.
 
-Lượng nhiều hay ít cũng quan trọng không kém. Quả chanh nào cũng có citric acid (axit xitric), và chanh thì tốt cho bạn. Một thìa bột trắng tinh khiết ấy mà vào mắt thì lại là chuyện khác. Vậy điều mà hình không nói được là: bao nhiêu thì quá nhiều. Muốn biết thì bạn cần liều lượng, và cần đọc nhãn của chính sản phẩm bạn đang cầm. Tập B7, tập về chất độc, bàn kĩ chuyện này.
+Lượng nhiều hay ít cũng quan trọng không kém. Quả chanh nào cũng có citric acid (axit xitric), và chanh thì tốt cho bạn. Một thìa bột trắng tinh khiết ấy mà vào mắt thì lại là chuyện khác. Vậy điều mà hình không nói được là: bao nhiêu thì quá nhiều. Muốn biết thì bạn cần liều lượng, và cần đọc nhãn của chính sản phẩm bạn đang cầm. Tập B11, tập về chất độc, bàn kĩ chuyện này.
 
 Vậy khi một gói hàng ghi "không có hoá chất", thì trong gói còn gì? Không có nước, không đường, không tinh bột, không muối. Gói phải trống không, và rồi không khí ở trong lại là vấn đề kế tiếp.
 

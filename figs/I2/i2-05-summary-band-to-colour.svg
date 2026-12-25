@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure i2-05-summary-band-to-colour from figs/I2/i2-05-summary-band-to-colour.py, function summary_band_to_colour; fig:hue-summary -->
-<metadata id="m3-figure">{"name": "i2-05-summary-band-to-colour", "source": "figs/I2/i2-05-summary-band-to-colour.py", "function": "summary_band_to_colour", "labels": ["fig:hue-summary"], "sha256": "be414ab3735cfbf2dbfb3d6a60adb4eb5ff174b76b519f2e69567f9c292d8c4c", "kind": "drawing", "alt": "A table with four kinds of bands. A spin must turn: strength up to 1, manganese(II) with water 0.037, nearly no colour. Inside the d shelves with a centre: up to 100, cobalt(II) with six water 4.8, pale. Inside the d shelves without a centre: 100 to 1500, cobalt(II) with four neighbours 470, strong. From ligand to metal: 1000 and more, chromate 4800, deep."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-summary-band-to-colour", "source": "figs/I2/i2-05-summary-band-to-colour.py", "function": "summary_band_to_colour", "labels": ["fig:hue-summary"], "sha256": "5e5194d7185b3aa441fc781e4c9ebb23a1b6b17d7408deaf514eeefbcfe4968a", "kind": "drawing", "alt": "A table with four kinds of bands. A spin must turn: strength up to 1, manganese(II) with water 0.037, nearly no colour. Inside the d shelves with a centre: up to 100, cobalt(II) with six water 4.8, pale. Inside the d shelves without a centre: 100 to 1500, cobalt(II) with four neighbours 470, strong. From ligand to metal: 1000 and more, chromate 4800, deep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

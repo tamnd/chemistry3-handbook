@@ -88,7 +88,7 @@ The division disappears. That is good, because at a node it would be a division 
 
 ::: example ex:ope-parabola-energy (The average energy of the parabola)
 With the right height the parabola is $\psi = Bx(L - x)$ with $B^2 = 30/L^5$ (@exr:box-parabola). The operator makes the flat line $\hat T\psi = 2B \times 0.0381$ eV nm² from it. The area under $x(L - x)$ is $L^3/6$. So
-$$ \int\psi\,\hat T\psi\,\mathrm{d}x = 0.0381 \times 2B^2 \times \frac{L^3}{6} = \frac{10 \times \qty{0.0381}{eV.nm^2}}{L^2}. $$
+$$ \int\psi\,\hat T\psi\,\mathrm{d}x = \qty{0.0381}{eV.nm^2} \times 2B^2 \times \frac{L^3}{6} = \frac{10 \times \qty{0.0381}{eV.nm^2}}{L^2}. $$
 For $L = 1$ nm this is 0.381 eV. Level 1 has 0.376 eV.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
 <!-- figure i2-05-check-gap-of-vanadium from figs/I2/i2-05-check-gap-of-vanadium.py, function check_gap_of_vanadium; fig:hue-check-vanadium -->
-<metadata id="m3-figure">{"name": "i2-05-check-gap-of-vanadium", "source": "figs/I2/i2-05-check-gap-of-vanadium.py", "function": "check_gap_of_vanadium", "labels": ["fig:hue-check-vanadium"], "sha256": "d098e5c0980dfe1a4a2f778d57fce1e03e4c5b8fa22fd2747ecb5bf1bc9ccc83", "kind": "spectrum", "alt": "A broad hill on an axis from 400 to 1000 nm. Its top lies a little before 800 nm, at 794 nm, behind the red end of the rainbow that is drawn from 400 to 700 nm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-check-gap-of-vanadium", "source": "figs/I2/i2-05-check-gap-of-vanadium.py", "function": "check_gap_of_vanadium", "labels": ["fig:hue-check-vanadium"], "sha256": "0eed5468142bc6e7efa357411c22b78628dac62b6e9d631bb99ceda4db064669", "kind": "spectrum", "alt": "A broad hill on an axis from 400 to 1000 nm. Its top lies a little before 800 nm, at 794 nm, behind the red end of the rainbow that is drawn from 400 to 700 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

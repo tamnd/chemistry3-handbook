@@ -13,7 +13,7 @@ readout:
     unit: "Eh"
     digits: 3
   - key: pull
-    label: {en: "Energy of the pull", vi: "Năng lượng hút"}
+    label: {en: "Energy of the pull", vi: "Năng lượng của lực hút"}
     unit: "Eh"
     digits: 3
   - key: sum
@@ -23,10 +23,10 @@ readout:
 say:
   narrow:
     en: "The bell is too narrow. Its motion costs more than the pull gives back."
-    vi: "Hình chuông quá hẹp. Chuyển động tốn nhiều hơn phần lực hút trả lại."
+    vi: "Hình chuông quá hẹp. Chuyển động của nó tốn nhiều hơn phần lực hút trả lại."
   best:
     en: "This is the best bell. Its sum is −0.424, and the right energy is −0.500."
-    vi: "Đây là hình chuông tốt nhất. Tổng là −0,424, còn năng lượng đúng là −0,500."
+    vi: "Đây là hình chuông tốt nhất. Tổng của nó là −0,424, còn năng lượng đúng là −0,500."
   wide:
     en: "The bell is too wide. The electron moves slowly, but it is far from the nucleus."
     vi: "Hình chuông quá rộng. Electron chuyển động chậm, nhưng nó ở xa hạt nhân."

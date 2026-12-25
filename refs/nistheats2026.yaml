@@ -1,0 +1,11 @@
+key: nistheats2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: gas phase data of carbon dioxide, water, oxygen, nitrogen, hydrogen and ammonia"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/
+accessed: 2026-12-24
+open: true
+note: "Enthalpies of formation of Chase (1998): carbon dioxide -393.52, water vapour -241.83, liquid water -285.83, ammonia -45.90 kJ/mol, and the Shomate equations of the heat capacities. Six pages were read, each with the link 'Gas phase thermochemistry data'. The year is the year of reading."
+uses:
+  T1/09: "The heats of formation and the warming of the gases in smoke and in the ammonia loop."

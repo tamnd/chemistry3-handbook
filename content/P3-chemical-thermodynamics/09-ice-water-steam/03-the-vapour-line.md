@@ -113,7 +113,7 @@ You can hold that with one arm. @sec:ice-lab-question is the lab.
 
 In a room the vapour is not under its own pressure. Air is there too, and it adds 1 bar on the water. Does that change $p^*$? Only by a hair: @exr:ice-hundred-bar shows that 100 bar of gas raise it by 8 percent, so 1 bar raises it by less than a tenth of a percent. So the part of the pressure that comes from water, $p_\mathrm{w}$, can be compared with the same line as before.
 
-The *relative humidity* is $p_\mathrm{w}/p^*$. If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew). Below it water falls out, as dew, as fog, or on a cold bottle.
+The *relative humidity* is $p_\mathrm{w}/p^*$ (@def:vap-relative-humidity). If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew; Volume T1 works with it in @def:vap-dew-point). Below it water falls out, as dew, as fog, or on a cold bottle.
 
 ::: figure fig:ice-dew {fig=p3-09-drying-air width=1}
 The dew point as a walk to the left. Air of 25 °C with 60 percent humidity has 0.0190 bar of water. It keeps this value while it cools, until it meets the line at 16.7 °C.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-08-check-does-it-fit from figs/I2/i2-08-check-does-it-fit.py, function check_does_it_fit; fig:mlo-check-fit -->
-<metadata id="m3-figure">{"name": "i2-08-check-does-it-fit", "source": "figs/I2/i2-08-check-does-it-fit.py", "function": "check_does_it_fit", "labels": ["fig:mlo-check-fit"], "sha256": "7367684fc6ed86877100709d6bb6fe24209d6f37836c6c5057bb7fecfcf96cad", "kind": "orbital", "alt": "Four drawings. A: a p cloud along z, plus above and minus below, with a plus cloud above and a minus cloud below. B: the same p cloud with a plus cloud above and a plus cloud below. C: z squared with minus clouds above and below. D: the clover leaf in the plane x z with a plus cloud above and a plus cloud below."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-check-does-it-fit", "source": "figs/I2/i2-08-check-does-it-fit.py", "function": "check_does_it_fit", "labels": ["fig:mlo-check-fit"], "sha256": "8d7be2eceea80fcd250a8217ae69d8142981056fb0655269d309fcf8f9802f26", "kind": "orbital", "alt": "Four drawings. A: a p cloud along z, plus above and minus below, with a plus cloud above and a minus cloud below. B: the same p cloud with a plus cloud above and a plus cloud below. C: z squared with minus clouds above and below. D: the clover leaf in the plane x z with a plus cloud above and a plus cloud below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
