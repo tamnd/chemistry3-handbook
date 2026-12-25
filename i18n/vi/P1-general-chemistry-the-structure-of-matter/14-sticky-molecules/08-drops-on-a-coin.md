@@ -1,7 +1,7 @@
 ---
 title: Những giọt nước trên đồng xu
 source: content/P1-general-chemistry-the-structure-of-matter/14-sticky-molecules/08-drops-on-a-coin.md
-source_hash: ef63abb8
+source_hash: dbac7a24
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bạn làm cùng một người lớn. Một người nhỏ giọt, người kia
 - **Sau khi làm:** người lớn cất chai đã đóng kín ở chỗ trẻ em không với tới được, xa nguồn nóng và lửa.
 - **Cái cân:** một số cân bỏ túi có pin cúc áo bên trong, và một đứa trẻ nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cân ở chỗ trẻ nhỏ không với tới được. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Dầu trên sàn rất trơn.** Hãy lau sạch ngay.
-- **Vứt bỏ:** cồn y tế và nước đổ xuống bồn rửa cùng với thật nhiều nước. Lấy giấy thấm dầu, vì không được đổ dầu xuống bồn rửa. Giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap của tập F2). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi buộc kín, rồi bỏ vào thùng rác, xa mọi vật nóng. Giấy đã ướt cồn thì xả dưới vòi nước trước khi bỏ vào thùng rác.
+- **Vứt bỏ:** cồn y tế và nước đổ xuống bồn rửa cùng với thật nhiều nước. Lấy giấy thấm dầu, vì không được đổ dầu xuống bồn rửa. Giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi buộc kín, rồi bỏ vào thùng rác, xa mọi vật nóng. Giấy đã ướt cồn thì xả dưới vòi nước trước khi bỏ vào thùng rác.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nếu có chuyện không ổn, hoặc có ai đã nuốt phải, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 

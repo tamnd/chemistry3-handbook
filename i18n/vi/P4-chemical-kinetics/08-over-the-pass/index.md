@@ -1,7 +1,7 @@
 ---
 title: Qua đèo
 source: content/P4-chemical-kinetics/08-over-the-pass/index.md
-source_hash: fb53cb7d
+source_hash: b5dd7c5c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Sau chương này bạn có thể:
 2. Năng lượng Gibbs của một phản ứng là $\Delta_\mathrm{r}G^\circ = \qty{5.7}{kJ/mol}$ ở 25 °C. Hằng số cân bằng của nó bằng bao nhiêu?
 3. Một biến đổi có enthalpy $\qty{50}{kJ/mol}$ và entropy $\qty{+100}{J/(K.mol)}$. Năng lượng Gibbs của nó ở 300 K là bao nhiêu?
 
-Đây là các câu trả lời. Ở câu 1, phần ấy là $\mathrm{e}^{-60/2{,}479} = 3 \times 10^{-11}$, gần với một phần mười tỉ hơn (@eq:fas-fraction-above ở P2). Ở câu 2, $K = \mathrm{e}^{-5{,}7/2{,}479} = 0{,}10$ (@eq:far-gibbs-constant ở P2). Ở câu 3, nó là $50 - 300 \times 0{,}100 = 20$ kJ/mol. Nếu câu 2 khó với bạn, hãy đọc @der:far-k-gibbs trước. Chương này dùng nó làm dụng cụ chính.
+Đây là các câu trả lời. Ở câu 1, phần ấy là $\mathrm{e}^{-60/2{,}479} = 3 \times 10^{-11}$, gần với một phần mười tỉ hơn (@eq:fas-fraction-above). Ở câu 2, $K = \mathrm{e}^{-5{,}7/2{,}479} = 0{,}10$ (@eq:far-gibbs-constant). Ở câu 3, nó là $50 - 300 \times 0{,}100 = 20$ kJ/mol. Nếu câu 2 khó với bạn, hãy đọc @der:far-k-gibbs trước. Chương này dùng nó làm dụng cụ chính.
 
 ## Dự đoán
 

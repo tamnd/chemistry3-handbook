@@ -1,12 +1,12 @@
 ---
 title: Một tấm bản đồ thay cho ngọn đồi
 source: content/P4-chemical-kinetics/08-over-the-pass/01-a-map-in-place-of-a-hill.md
-source_hash: bb253641
+source_hash: f63cea4f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn biết bức hình vẽ một phản ứng như một ngọn đồi. Một đường cong đi lên từ bên trái rồi đi xuống ở bên phải, và độ cao ở đỉnh là cái giá của phản ứng (@sec:fas-energy-profile ở P2, @def:hil-energy-profile ở O1). Đó là một bức hình tốt. Nhưng hãy nhìn trục nằm ngang của nó. Phần lớn sách ghi ở đó "đường đi của phản ứng" hoặc "tiến trình", và trục ấy không có con số nào. Cái gì ở đó đi từ trái sang phải?
+Bạn biết bức hình vẽ một phản ứng như một ngọn đồi. Một đường cong đi lên từ bên trái rồi đi xuống ở bên phải, và độ cao ở đỉnh là cái giá của phản ứng (@sec:fas-energy-profile, @def:hil-energy-profile). Đó là một bức hình tốt. Nhưng hãy nhìn trục nằm ngang của nó. Phần lớn sách ghi ở đó "đường đi của phản ứng" hoặc "tiến trình", và trục ấy không có con số nào. Cái gì ở đó đi từ trái sang phải?
 
 Một phân tử không có "tiến trình". Nó có các nguyên tử, và các nguyên tử có chỗ của chúng. Vậy chúng ta hãy bắt đầu từ các nguyên tử.
 

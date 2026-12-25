@@ -14,7 +14,7 @@ Look at the string of a guitar in the middle of its swing (@fig:box-string-to-eq
 The same two ends, one half wave and three. The circles show how sharply the string turns at a hill. Three times as many half waves give a circle with one ninth of the radius.
 :::
 
-The bend has a number. It is the second derivative, the change of the slope (@eq:slo-second in F1). At a hill it is negative, in a valley it is positive, and where the curve is straight it is zero (@fig:box-curvature-by-finger).
+The bend has a number. It is the second derivative, the change of the slope (@eq:slo-second). At a hill it is negative, in a valley it is positive, and where the curve is straight it is zero (@fig:box-curvature-by-finger).
 
 ::: figure fig:box-curvature-by-finger {fig=q1-02-curvature-by-finger width=0.9}
 A curve and the circles that fit it at three places. On a hill the bend is negative, in a valley it is positive. Between them the curve is straight for a moment, and the bend is zero.
@@ -29,7 +29,7 @@ Try it with numbers. A wave of 2 nm has a hill of height 1. Its bend there is $-
 
 ## The bend is the energy of motion {#sec:box-bend-is-energy}
 
-The rest is bookkeeping. By de Broglie, $m_\mathrm{e}v = h/\lambda$ (@eq:orb-de-broglie in P1). So the energy of motion is
+The rest is bookkeeping. By de Broglie, $m_\mathrm{e}v = h/\lambda$ (@eq:orb-de-broglie). So the energy of motion is
 $$ \tfrac12 m_\mathrm{e}v^2 = \frac{h^2}{2m_\mathrm{e}\lambda^2} = \frac{\hbar^2}{2m_\mathrm{e}}\left(\frac{2\pi}{\lambda}\right)^2, \qquad \hbar = \frac{h}{2\pi}. $$ {#eq:box-motion}
 
 The letter $\hbar$ is read "h bar". It saves us from writing $2\pi$ all day. Put @eq:box-bend-of-sine into this, and the wavelength is gone:
@@ -40,7 +40,7 @@ $$ -\frac{\hbar^2}{2m_\mathrm{e}}\frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = (\text
 ::: example ex:box-bend-constant (The factor in front)
 For an electron
 $$ \frac{\hbar^2}{2m_\mathrm{e}} = \frac{\const[6]{h}^2}{8\pi^2 \times \const[6]{m_e}} = \qty{0.0381}{eV.nm^2}. $$
-A wave of 2 nm has the bend $-9.87$ for each nm² and each unit of its height. So it has $0.0381 \times 9.87 = 0.376$ eV. This is the lowest level of a room of 1 nm, as in @ex:orb-one-nanometre of P1.
+A wave of 2 nm has the bend $-9.87$ for each nm² and each unit of its height. So it has $0.0381 \times 9.87 = 0.376$ eV. This is the lowest level of a room of 1 nm, as in @ex:orb-one-nanometre.
 :::
 
 Now comes the step that is more than bookkeeping. The electron has a fixed total energy $E$. At the place $x$ it has the potential energy $V(x)$. What is left for the motion is $E - V(x)$, and this changes from place to place. We *demand* that the wave has at each place the bend that belongs to this rest.

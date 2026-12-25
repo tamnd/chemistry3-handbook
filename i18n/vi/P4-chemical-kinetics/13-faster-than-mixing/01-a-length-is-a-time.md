@@ -1,7 +1,7 @@
 ---
 title: Một chiều dài là một thời gian
 source: content/P4-chemical-kinetics/13-faster-than-mixing/01-a-length-is-a-time.md
-source_hash: 4cb13f02
+source_hash: c4d14d48
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Không thể làm cho phản ứng chậm lại sao? Với hai chất phản ứ
 ::: example ex:jum-mixing-forbids (Một miligiây cấm điều gì)
 Hai chất gặp nhau, mỗi chất 1,0 mmol/L, và việc trộn mất 1,0 ms. Bạn còn đo được những hằng số tốc độ bậc 2 nào?
 
-*Giới hạn.* Chu kì bán huỷ đầu tiên là $1/(k[\mathrm{A}]_0)$ (@der:fas-second-order trong P2). Nó phải dài ít nhất bằng lúc trộn. Vậy
+*Giới hạn.* Chu kì bán huỷ đầu tiên là $1/(k[\mathrm{A}]_0)$ (@der:fas-second-order). Nó phải dài ít nhất bằng lúc trộn. Vậy
 $$ k \le \frac{1}{[\mathrm{A}]_0\,t_\mathrm{mix}} = \frac{1}{\qty{1.0e-3}{mol/L} \times \qty{1.0e-3}{s}} = \qty{1.0e6}{L/(mol.s)}. $$
 
 *Loãng hơn.* Với 10 µmol/L mỗi chất, giới hạn là $1{,}0 \times 10^{8}$. Như thế tốt hơn một trăm lần.

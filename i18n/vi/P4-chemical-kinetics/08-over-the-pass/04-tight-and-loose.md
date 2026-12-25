@@ -1,7 +1,7 @@
 ---
 title: Chặt và lỏng
 source: content/P4-chemical-kinetics/08-over-the-pass/04-tight-and-loose.md
-source_hash: c5af282b
+source_hash: 429bea80
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Các con số thật có đồng ý không? Một tuyển tập có phê phán t
 | $\ce{CH2=CH-O-CH2-CH=CH2}$ | một vòng sáu khép lại | 455 | 11,70 | −33 |
 | 1,5-hexadiene (có bốn D) | một vòng sáu khép lại | 530 | 11,1 | −46 |
 
-Các dấu đúng như chúng ta đã nói. Giai đoạn của hai hạt không có ở đây, vì tuyển tập ấy không có giai đoạn nào như thế. Hãy lấy một giai đoạn từ tập về hoá học hữu cơ. Năm 1935, trong một dung dịch, ion iodide đổi chỗ với iodine của một phân tử hữu cơ, với $E_\mathrm{a} = \qty{75.4}{kJ/mol}$ và $k = \qty{7.7e-4}{L/(mol.s)}$ ở 25 °C [@hughes1935] (@sec:hil-two-heights ở O1). Vậy $\Delta H^\ddagger = \qty{72.9}{kJ/mol}$ và $\Delta G^\ddagger = \qty{90.8}{kJ/mol}$. Entropy là $(72{,}9 - 90{,}8)/298 = -0{,}060$ kJ/(K mol), tức −60 J/(K mol) ở 1 mol/L.
+Các dấu đúng như chúng ta đã nói. Giai đoạn của hai hạt không có ở đây, vì tuyển tập ấy không có giai đoạn nào như thế. Hãy lấy một giai đoạn từ tập về hoá học hữu cơ. Năm 1935, trong một dung dịch, ion iodide đổi chỗ với iodine của một phân tử hữu cơ, với $E_\mathrm{a} = \qty{75.4}{kJ/mol}$ và $k = \qty{7.7e-4}{L/(mol.s)}$ ở 25 °C [@hughes1935] (@sec:hil-two-heights). Vậy $\Delta H^\ddagger = \qty{72.9}{kJ/mol}$ và $\Delta G^\ddagger = \qty{90.8}{kJ/mol}$. Entropy là $(72{,}9 - 90{,}8)/298 = -0{,}060$ kJ/(K mol), tức −60 J/(K mol) ở 1 mol/L.
 
 ::: remark rem:pas-solvent-counts (Chất lỏng cũng tính vào)
 Trong một chất lỏng, dung môi thuộc về con đèo. Khi hai ion trái dấu đến với nhau, các phân tử nước đang đứng có trật tự quanh chúng được giải phóng, và entropy có thể tăng dù hai hạt nhập lại. Khi một phân tử trung hoà bắt đầu tách thành ion, nước đi vào trật tự, và entropy có thể giảm dù một liên kết đứt. Vậy trong nước, dấu nói điều gì đó về *cả* đám đông ở trên đèo, chứ không chỉ về phân tử mà bạn đã vẽ.

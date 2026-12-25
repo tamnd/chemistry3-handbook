@@ -1,7 +1,7 @@
 ---
 title: Không bao giờ đứng yên
 source: content/Q1-quantum-chemistry/04-molecules-that-vibrate-and-turn/02-never-at-rest.md
-source_hash: 11b78dc4
+source_hash: f0fa4f28
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Bước đầu tiên của $\ce{HCl}$ và của $\ce{DCl}$. Vòng tròn chỉ ch
 
 ## Ai rung ở nhiệt độ phòng? {#sec:vib-who-shakes}
 
-Ở 0 K, mọi phân tử đều ở bậc thấp nhất. Một căn phòng ấm làm được gì? Hai mức cách nhau $\Delta E$ chia nhau các phân tử theo tỉ số $\mathrm{e}^{-\Delta E/(k_\mathrm{B}T)}$ (@eq:cha-boltzmann trong F1). Ở 25 °C, $k_\mathrm{B}T$ ứng với 207 cm⁻¹.
+Ở 0 K, mọi phân tử đều ở bậc thấp nhất. Một căn phòng ấm làm được gì? Hai mức cách nhau $\Delta E$ chia nhau các phân tử theo tỉ số $\mathrm{e}^{-\Delta E/(k_\mathrm{B}T)}$ (@eq:cha-boltzmann). Ở 25 °C, $k_\mathrm{B}T$ ứng với 207 cm⁻¹.
 
 ::: example ex:vib-who-shakes (Hydrogen chloride và iodine)
 Với $\ce{HCl}$, bước đầu tiên là 2886 cm⁻¹:

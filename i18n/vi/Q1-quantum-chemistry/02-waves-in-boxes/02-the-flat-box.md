@@ -1,7 +1,7 @@
 ---
 title: Cái hộp phẳng
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/02-the-flat-box.md
-source_hash: 94510568
+source_hash: d9bba434
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Electron trong cái hộp phẳng có tường cứng có các hàm sóng và c�
 $$ \psi_j = A\sin\frac{j\pi x}{L}, \qquad E_j = \frac{j^2h^2}{8m_\mathrm{e}L^2}, \qquad j = 1, 2, 3, \ldots $$ {#eq:box-levels}
 :::
 
-Đó là bài toán **hạt trong hộp**. Các năng lượng chính là năng lượng của @eq:orb-box trong P1. Vậy phương trình đã qua kì thi đầu tiên: trong trường hợp ta đã đặt vào, nó trả lại đúng cái ta đặt vào. Điều mới là bây giờ ta có cả hàm sóng, và từ đây ta sẽ dùng nó suốt.
+Đó là bài toán **hạt trong hộp**. Các năng lượng chính là năng lượng của @eq:orb-box. Vậy phương trình đã qua kì thi đầu tiên: trong trường hợp ta đã đặt vào, nó trả lại đúng cái ta đặt vào. Điều mới là bây giờ ta có cả hàm sóng, và từ đây ta sẽ dùng nó suốt.
 
 ::: example ex:box-constant (Một con số cho mọi cái hộp)
 Với electron, hằng số là

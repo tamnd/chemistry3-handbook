@@ -1,7 +1,7 @@
 ---
 title: Ít mà bận rộn
 source: content/P4-chemical-kinetics/06-the-ingredient-that-you-never-see/01-small-and-busy.md
-source_hash: 540dc9e2
+source_hash: 164227af
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,13 +35,13 @@ Trong cách suy ra này không có gì biết đến ổ bánh. @fig:nev-stock-i
 Trong cả ba hình, mỗi phút có hai người đến. Họ ở lại nửa phút, hai phút, năm phút. Vậy trung bình có 1, 4 và 10 người ở đó.
 :::
 
-Bây giờ hãy đặt các phân tử vào chỗ của những ổ bánh. A biến thành B, và B biến thành C. Dòng đi vào B là $k_1[\mathrm{A}]$. Một B ở lại bao lâu? Trong mỗi đơn vị thời gian, mỗi B có khả năng $k_2$ để rời đi, nên trung bình nó ở lại $1/k_2$ (@eq:req-mean-time ở F1). Nếu dòng không thay đổi nhiều trong một lần ở lại thì @eq:nev-stock nói rằng
+Bây giờ hãy đặt các phân tử vào chỗ của những ổ bánh. A biến thành B, và B biến thành C. Dòng đi vào B là $k_1[\mathrm{A}]$. Một B ở lại bao lâu? Trong mỗi đơn vị thời gian, mỗi B có khả năng $k_2$ để rời đi, nên trung bình nó ở lại $1/k_2$ (@eq:req-mean-time). Nếu dòng không thay đổi nhiều trong một lần ở lại thì @eq:nev-stock nói rằng
 $$ [\mathrm{B}] \approx k_1[\mathrm{A}] \times \frac{1}{k_2}. $$ {#eq:nev-first-stock}
 
 Đó là công thức của F1 cho một chất gần như nấp kín (@eq:req-steady), và bây giờ bạn đọc được nó mà không cần đại số. Có ít B vì nó rời đi nhanh, và không vì lí do nào khác. Mấy chữ "trong một lần ở lại" chính là điều kiện, và mục sau biến chúng thành một con số.
 
 ::: example ex:nev-no3-stay (NO3 sống được bao lâu?)
-Dinitrogen pentoxide phân huỷ qua nhiều giai đoạn, và $\ce{NO3}$ là một trong những chất nấp bên trong trên đường đi (@mech:fas-n2o5 ở P2). Nó gặp một $\ce{NO2}$ và đóng lại thành $\ce{N2O5}$. Ở 25 °C, trong nitơ ở 1 bar, việc này có hằng số $\qty{7.5e8}{L/(mol s)}$, tính từ các hằng số đã được đánh giá trong [@atkinson2004, trang 1589]. Cho 1,0 mmol/L $\ce{NO2}$ và cũng chừng ấy $\ce{N2O5}$. *Một $\ce{NO3}$ ở lại bao lâu, và có bao nhiêu chất ấy?*
+Dinitrogen pentoxide phân huỷ qua nhiều giai đoạn, và $\ce{NO3}$ là một trong những chất nấp bên trong trên đường đi (@mech:fas-n2o5). Nó gặp một $\ce{NO2}$ và đóng lại thành $\ce{N2O5}$. Ở 25 °C, trong nitơ ở 1 bar, việc này có hằng số $\qty{7.5e8}{L/(mol s)}$, tính từ các hằng số đã được đánh giá trong [@atkinson2004, trang 1589]. Cho 1,0 mmol/L $\ce{NO2}$ và cũng chừng ấy $\ce{N2O5}$. *Một $\ce{NO3}$ ở lại bao lâu, và có bao nhiêu chất ấy?*
 
 *Thời gian ở lại.* Khả năng bị bắt là $7{,}5 \times 10^{8} \times 1{,}0 \times 10^{-3} = 7{,}5 \times 10^{5}$ mỗi giây, nên trung bình nó ở lại $\qty{1.3e-6}{s}$, hơn một phần triệu giây một chút.
 

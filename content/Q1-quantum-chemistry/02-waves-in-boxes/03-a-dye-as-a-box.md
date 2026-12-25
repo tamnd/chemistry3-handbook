@@ -19,7 +19,7 @@ $$ L = N \times 139\ \mathrm{pm}, \qquad N = 6, 8, 10, 12. $$ {#eq:box-dye-lengt
 
 ## The smallest jump {#sec:box-jump}
 
-Two electrons fit into each level (@sec:orb-two-in-one in P1). $N$ electrons fill the levels 1 to $N/2$. The smallest jump goes from there to the next level (@fig:box-two-in-each-level).
+Two electrons fit into each level (@sec:orb-two-in-one). $N$ electrons fill the levels 1 to $N/2$. The smallest jump goes from there to the next level (@fig:box-two-in-each-level).
 
 ::: figure fig:box-two-in-each-level {fig=q1-02-two-in-each-level width=0.9}
 The electrons of the first and of the last dye in the levels of their boxes, on one scale of energy. The arrow is the smallest jump. In the longer box more levels are full, and still the jump is less than half as large.

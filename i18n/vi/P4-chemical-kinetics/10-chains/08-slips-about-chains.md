@@ -1,7 +1,7 @@
 ---
 title: Ba ý nghĩ dẫn bạn đi lạc
 source: content/P4-chemical-kinetics/10-chains/08-slips-about-chains.md
-source_hash: 8e54c9a3
+source_hash: 61a9a8f5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bên trái, cách đọc sai: từ giai đoạn này sang giai đoạn sau, mộ
 ::: misconception mis:whl-start-sets-the-rate (Khởi đầu thì chậm, nhưng nó không phải là tốc độ)
 Khởi đầu có tốc độ thấp hơn hẳn mọi giai đoạn khác. Một quy tắc ở trường nói rằng giai đoạn chậm nhất quyết định tốc độ. Vậy tốc độ của phản ứng có phải là tốc độ của khởi đầu không?
 
-Không. Năm 1907, phản ứng chạy nhanh gấp khoảng hai trăm lần khởi đầu của chính nó. Trong một nghiên cứu với 70 giáo viên hoá học, một số người viết rằng giai đoạn chậm nhất *là* tốc độ của phản ứng [@kolomuc2011, trang 90 và 92]. Với những giai đoạn nối tiếp nhau thì điều này gần đúng, vì mỗi phân tử phải đi qua chỗ hẹp (@def:fas-rate-determining-step trong P2). Trong một dây chuyền, các phân tử sản phẩm *không* đi qua khởi đầu. Chúng đến từ vòng quay. Khởi đầu chỉ quyết định có bao nhiêu hạt mang, và nó làm việc ấy cùng với kết thúc. Số lần khởi đầu gấp bốn cho tốc độ gấp đôi (@sec:whl-light). Nếu một mình khởi đầu quyết định tốc độ thì gấp bốn sẽ cho gấp bốn. @fig:whl-error-rate-of-the-start vẽ hai ý nghĩ ấy thành các cột.
+Không. Năm 1907, phản ứng chạy nhanh gấp khoảng hai trăm lần khởi đầu của chính nó. Trong một nghiên cứu với 70 giáo viên hoá học, một số người viết rằng giai đoạn chậm nhất *là* tốc độ của phản ứng [@kolomuc2011, trang 90 và 92]. Với những giai đoạn nối tiếp nhau thì điều này gần đúng, vì mỗi phân tử phải đi qua chỗ hẹp (@def:fas-rate-determining-step). Trong một dây chuyền, các phân tử sản phẩm *không* đi qua khởi đầu. Chúng đến từ vòng quay. Khởi đầu chỉ quyết định có bao nhiêu hạt mang, và nó làm việc ấy cùng với kết thúc. Số lần khởi đầu gấp bốn cho tốc độ gấp đôi (@sec:whl-light). Nếu một mình khởi đầu quyết định tốc độ thì gấp bốn sẽ cho gấp bốn. @fig:whl-error-rate-of-the-start vẽ hai ý nghĩ ấy thành các cột.
 :::
 
 ::: figure fig:whl-error-rate-of-the-start {fig=p4-10-error-rate-of-the-start width=1}

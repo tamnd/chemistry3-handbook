@@ -17,7 +17,7 @@ The chemical potential is one of this family: it is the partial molar Gibbs ener
 $$ V = n_\mathrm{A}V_\mathrm{A} + n_\mathrm{B}V_\mathrm{B}. $$ {#eq:pot-volume-sum}
 This is the answer to "whose". The first term is the room of the water and the second is the room of the alcohol, both *in this mixture*. The two rooms fill the glass and nothing is left over.
 
-There is even a tie between the family members. A second derivative does not care about its order (@thm:var-schwarz in volume F1). So
+There is even a tie between the family members. A second derivative does not care about its order (@thm:var-schwarz). So
 $$ \left(\frac{\partial\mu_\mathrm{B}}{\partial p}\right)_{T,n} = \frac{\partial}{\partial p}\frac{\partial G}{\partial n_\mathrm{B}} = \frac{\partial}{\partial n_\mathrm{B}}\frac{\partial G}{\partial p} = \left(\frac{\partial V}{\partial n_\mathrm{B}}\right)_{T,p} = V_\mathrm{B}. $$ {#eq:pot-mu-and-volume}
 In a mixture the partial molar volume says how fast the price of B rises when you squeeze. For a pure substance this is @eq:pot-dmu-dp again.
 

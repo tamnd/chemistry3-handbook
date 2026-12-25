@@ -34,7 +34,7 @@ After this chapter you can:
 2. What does the slope of a curve at one point tell you, and what is its unit when the curve shows litres against minutes?
 3. A scale shows 10.02, 10.01, 10.03 and 10.02 g for a coin of 9.80 g. Which part of its error is random, and which is systematic?
 
-The answers are these. In question 1 it falls by 2 mmol/L in a minute, because two molecules of it go for each one of oxygen (@def:fas-rate in P2, Chapter 6). In question 2 it is how fast the volume changes at this moment, in litres per minute (F1, Chapter 7). In question 3 the numbers jump by about 0.01 g, and that is random. They are all about 0.22 g too high, and that is systematic (F3, Chapter 4). If question 1 was hard, read @sec:fas-one-rate first. This chapter begins where that section stopped.
+The answers are these. In question 1 it falls by 2 mmol/L in a minute, because two molecules of it go for each one of oxygen (@def:fas-rate, Chapter 6). In question 2 it is how fast the volume changes at this moment, in litres per minute (F1, Chapter 7). In question 3 the numbers jump by about 0.01 g, and that is random. They are all about 0.22 g too high, and that is systematic (F3, Chapter 4). If question 1 was hard, read @sec:fas-one-rate first. This chapter begins where that section stopped.
 
 ## Predict
 

@@ -32,7 +32,7 @@ The lab takes two hours, and for most of this time you only wait. An adult is wi
 - **Oil in an eye:** rinse at once with plenty of running water, and take out contact lenses [@poisoncontrol2026]. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to.
 - **A broken glass:** an oily glass slips easily. Take the pieces up with a brush and a pan and not by hand. The adult does this.
 - **Stains:** an orange stain washes off badly. Wear old clothes and work on a tray with newspaper.
-- **Throw away:** take up the oil with paper. Oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). So make the paper wet with water, close it in a bag with the carrot, and put the bag into the waste bin, away from anything hot. No oil goes into the sink. The water of glass 1 may go there.
+- **Throw away:** take up the oil with paper. Oily paper in a heap can get hot by itself (@sec:air-heap). So make the paper wet with water, close it in a bag with the carrot, and put the bag into the waste bin, away from anything hot. No oil goes into the sink. The water of glass 1 may go there.
 - **At the end:** everybody washes the hands with soap and water.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, or if anything worse happens, call the emergency number of your country. Write the number here before you start: ______ And the number of the poison centre: ______
 

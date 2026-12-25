@@ -76,7 +76,7 @@ So it is not zero and not one. But it is not one half either, by five times the 
 
 ## The skin of the jet {#sec:fad-skin}
 
-Look at the hole. The water that comes out has a surface, and a surface pulls itself together (@def:sti-surface-tension in P1). In a thin jet this skin presses on the water inside, with $\gamma/R$ for a jet of the radius $R$. The push of the water above must first win against it.
+Look at the hole. The water that comes out has a surface, and a surface pulls itself together (@def:sti-surface-tension). In a thin jet this skin presses on the water inside, with $\gamma/R$ for a jet of the radius $R$. The push of the water above must first win against it.
 
 How much is this? A hole of 1.2 mm makes a jet with a radius of about 0.47 mm. With $\gamma$ = 0.072 N/m the skin presses with 150 Pa. That is the push of 1.6 cm of water. So the bottle does not work with $h$. It works with $h - 1.6$ cm, and it stops when 1.6 cm are left and the jet falls apart into drops.
 

@@ -1,7 +1,7 @@
 ---
 title: Dầu ăn gặp lạnh
 source: content/O1-organic-chemistry-i/02-drawing-without-fear/06-oil-in-the-cold.md
-source_hash: 2bcd6fa8
+source_hash: 0c004d89
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

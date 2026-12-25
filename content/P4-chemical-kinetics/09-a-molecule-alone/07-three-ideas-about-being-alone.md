@@ -25,7 +25,7 @@ We found no study on this idea.
 
 **What is right in it.** M is not used up, and more M can mean a higher rate. By a loose use of the word some people do call it so.
 
-**What is wrong.** A catalyst opens *another way* with a lower pass (@def:cat-catalyst in P2). M opens no other way and lowers nothing. It carries energy, to and fro. It does this without any chemistry, and helium can do it. And when there is enough of it, more of it does nothing.
+**What is wrong.** A catalyst opens *another way* with a lower pass (@def:cat-catalyst). M opens no other way and lowers nothing. It carries energy, to and fro. It does this without any chemistry, and helium can do it. And when there is enough of it, more of it does nothing.
 
 **A test.** Does M leave the step with the same energy that it brought? After a joining it flies away faster (@sec:alo-nowhere).
 

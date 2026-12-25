@@ -1,7 +1,7 @@
 ---
 title: Một giờ chờ đợi
 source: content/P3-chemical-thermodynamics/04-the-one-way-street/06-an-hour-of-waiting.md
-source_hash: 7b2b8934
+source_hash: 0da58182
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Lúc cuối chỉ thấp hơn một độ mà tổng của nước đã gần nh
 
 **Một giờ chờ.** Nếu nước tách ra thật, đáy và mặt nước sẽ xa nhau dần. Hãy nhìn hai cột của bạn. Nước ấm nhẹ hơn nước lạnh, và mặt nước chạm không khí, nên có thể có một khoảng chênh vài phần mười độ. Nó đến từ căn phòng, và nó không lớn lên thành 50 °C.
 
-Bạn sẽ phải chờ bao lâu? Một giờ không phải là bằng chứng, và một năm cũng không. Nhưng phép tính của @ex:why-coffee-odds ở tập P2 làm được với con số 2,95 J/K của bạn. Khả năng xảy ra là một số thập phân bắt đầu bằng khoảng $10^{23}$ chữ số không.
+Bạn sẽ phải chờ bao lâu? Một giờ không phải là bằng chứng, và một năm cũng không. Nhưng phép tính của @ex:why-coffee-odds làm được với con số 2,95 J/K của bạn. Khả năng xảy ra là một số thập phân bắt đầu bằng khoảng $10^{23}$ chữ số không.
 
 ## Không thành công?
 

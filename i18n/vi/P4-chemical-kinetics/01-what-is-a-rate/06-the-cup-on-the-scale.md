@@ -1,7 +1,7 @@
 ---
 title: Tự quay phim cái cốc
 source: content/P4-chemical-kinetics/01-what-is-a-rate/06-the-cup-on-the-scale.md
-source_hash: 05adabe0
+source_hash: af21c0b3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Ba viên tự đặt ra và một cốc nước: độ hao theo thời gian. Ch�
 
 Vậy con số 0,15 g của nửa phút đầu có đúng đến chữ số thứ hai không? Với viên này thì có, đến khoảng 0,01 g. Với *các viên* nói chung thì không.
 
-**Số liệu không nói được điều gì.** Độ hao cuối cùng là 0,36 g. Nói rằng viên ấy tạo ra 0,36 g thì sai. Có thể có đến 0,15 g ở lại trong nước (@ex:rat-gas-that-stays), và một phần nằm trong cốc cho đến khi bạn phẩy nó ra (@sec:eqp-wave ở P2). Trong chương trình của chúng tôi, việc phẩy lấy đi thêm 0,05 g. Chương trình đã cho viên thứ nhất 0,50 g. Và độ dốc ở giây 30 là tốc độ mà cốc mất khí, 4,8 mg/s. Lúc ấy viên tạo ra 7,4 mg/s. Cái cân không cho thấy điều đó, và bạn biết được chỉ vì bạn biết nghĩ đến nước.
+**Số liệu không nói được điều gì.** Độ hao cuối cùng là 0,36 g. Nói rằng viên ấy tạo ra 0,36 g thì sai. Có thể có đến 0,15 g ở lại trong nước (@ex:rat-gas-that-stays), và một phần nằm trong cốc cho đến khi bạn phẩy nó ra (@sec:eqp-wave). Trong chương trình của chúng tôi, việc phẩy lấy đi thêm 0,05 g. Chương trình đã cho viên thứ nhất 0,50 g. Và độ dốc ở giây 30 là tốc độ mà cốc mất khí, 4,8 mg/s. Lúc ấy viên tạo ra 7,4 mg/s. Cái cân không cho thấy điều đó, và bạn biết được chỉ vì bạn biết nghĩ đến nước.
 
 **Số liệu của bạn loại trừ điều gì.** Hãy so độ dốc ở giây 30 với độ dốc ở giây 80. Nếu chúng khác nhau hơn ba lần độ không đảm bảo đo của chúng thì độ hao không diễn ra với tốc độ không đổi.
 

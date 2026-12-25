@@ -19,7 +19,7 @@ Can you not make the reaction slower? For two partners you can. Take less of bot
 ::: example ex:jum-mixing-forbids (What a millisecond forbids)
 Two partners meet with 1.0 mmol/L each, and mixing takes 1.0 ms. Which rate constants of the second order can you still measure?
 
-*The limit.* The first half-life is $1/(k[\mathrm{A}]_0)$ (@der:fas-second-order in P2). It should be at least as long as the mixing. So
+*The limit.* The first half-life is $1/(k[\mathrm{A}]_0)$ (@der:fas-second-order). It should be at least as long as the mixing. So
 $$ k \le \frac{1}{[\mathrm{A}]_0\,t_\mathrm{mix}} = \frac{1}{\qty{1.0e-3}{mol/L} \times \qty{1.0e-3}{s}} = \qty{1.0e6}{L/(mol.s)}. $$
 
 *Thinner.* With 10 µmol/L of each the limit is $1.0 \times 10^{8}$. That is a hundred times better.

@@ -1,12 +1,12 @@
 ---
 title: Acid và base
 source: content/P4-chemical-kinetics/11-helpers/02-acid-and-base.md
-source_hash: 859a6e6d
+source_hash: e3cc6a0d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Chất giúp việc nhỏ nhất là một proton. Nó không có electron nào của riêng mình, và nó đi đến bất kì chỗ nào mà một phân tử có một cặp electron tự do. Ngồi ở đâu thì nó kéo ở đó, và một liên kết gần đấy yếu đi (@sec:pro-pull trong P2). Đối cực của nó, ion hydroxide, lấy một proton đi và để lại một cặp electron biết đẩy. Cả hai đều có thể mở một lối mới. Cả hai đều trở về lúc cuối. Và trong nước, cả hai lúc nào cũng có mặt.
+Chất giúp việc nhỏ nhất là một proton. Nó không có electron nào của riêng mình, và nó đi đến bất kì chỗ nào mà một phân tử có một cặp electron tự do. Ngồi ở đâu thì nó kéo ở đó, và một liên kết gần đấy yếu đi (@sec:pro-pull). Đối cực của nó, ion hydroxide, lấy một proton đi và để lại một cặp electron biết đẩy. Cả hai đều có thể mở một lối mới. Cả hai đều trở về lúc cuối. Và trong nước, cả hai lúc nào cũng có mặt.
 
 Vậy mỗi phản ứng trong nước có ba lối, không phải một. Và nếu bạn đổi pH, bạn vặn hai trong số các ống cùng một lúc, một cái mở ra và một cái khép lại. Khi đó tốc độ sẽ thế nào? Năm 1907, C. S. Hudson đã có những con số cho một câu trả lời tốt [@hudson1907].
 

@@ -1,7 +1,7 @@
 ---
 title: Từ sợi dây đến phương trình
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/01-from-a-string-to-an-equation.md
-source_hash: dfa4dd75
+source_hash: 646ca110
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hãy nhìn một sợi dây đàn ghi-ta lúc đang rung (@fig:box-string-to-equ
 Vẫn hai đầu ấy, một lần có một nửa sóng, một lần có ba. Các đường tròn cho thấy ở đỉnh đồi dây quay gấp đến đâu. Số nửa sóng gấp ba thì bán kính đường tròn còn một phần chín.
 :::
 
-Độ cong đo được bằng một con số. Đó là đạo hàm cấp hai, tức mức thay đổi của độ dốc (@eq:slo-second trong F1). Trên ngọn đồi nó âm, dưới thung lũng nó dương, và nơi đường cong đi thẳng thì nó bằng không (@fig:box-curvature-by-finger).
+Độ cong đo được bằng một con số. Đó là đạo hàm cấp hai, tức mức thay đổi của độ dốc (@eq:slo-second). Trên ngọn đồi nó âm, dưới thung lũng nó dương, và nơi đường cong đi thẳng thì nó bằng không (@fig:box-curvature-by-finger).
 
 ::: figure fig:box-curvature-by-finger {fig=q1-02-curvature-by-finger width=0.9}
 Một đường cong, và những đường tròn áp khít nó ở ba chỗ. Trên đồi độ cong âm, dưới thung lũng độ cong dương. Ở giữa hai chỗ ấy có một thoáng đường cong đi thẳng, và độ cong bằng không.
@@ -33,7 +33,7 @@ Hãy thử với con số. Một sóng dài 2 nm có một đỉnh cao 1. Độ 
 
 ## Độ cong là năng lượng chuyển động {#sec:box-bend-is-energy}
 
-Phần còn lại chỉ là ghép sổ sách. Theo de Broglie, $m_\mathrm{e}v = h/\lambda$ (@eq:orb-de-broglie trong P1). Vậy năng lượng chuyển động là
+Phần còn lại chỉ là ghép sổ sách. Theo de Broglie, $m_\mathrm{e}v = h/\lambda$ (@eq:orb-de-broglie). Vậy năng lượng chuyển động là
 $$ \tfrac12 m_\mathrm{e}v^2 = \frac{h^2}{2m_\mathrm{e}\lambda^2} = \frac{\hbar^2}{2m_\mathrm{e}}\left(\frac{2\pi}{\lambda}\right)^2, \qquad \hbar = \frac{h}{2\pi}. $$ {#eq:box-motion}
 
 Chữ $\hbar$ đọc là "h gạch". Nhờ nó, ta khỏi phải viết $2\pi$ suốt ngày. Đặt @eq:box-bend-of-sine vào đây, và bước sóng biến mất:
@@ -44,7 +44,7 @@ $$ -\frac{\hbar^2}{2m_\mathrm{e}}\frac{\mathrm{d}^2\psi}{\mathrm{d}x^2} = (\text
 ::: example ex:box-bend-constant (Hệ số đứng trước)
 Với electron,
 $$ \frac{\hbar^2}{2m_\mathrm{e}} = \frac{\const[6]{h}^2}{8\pi^2 \times \const[6]{m_e}} = \qty{0.0381}{eV.nm^2}. $$
-Sóng dài 2 nm có độ cong $-9{,}87$ cho mỗi nm² và mỗi đơn vị độ cao. Vậy nó có $0{,}0381 \times 9{,}87 = 0{,}376$ eV. Đó là mức thấp nhất của căn phòng 1 nm, như ở @ex:orb-one-nanometre trong P1.
+Sóng dài 2 nm có độ cong $-9{,}87$ cho mỗi nm² và mỗi đơn vị độ cao. Vậy nó có $0{,}0381 \times 9{,}87 = 0{,}376$ eV. Đó là mức thấp nhất của căn phòng 1 nm, như ở @ex:orb-one-nanometre.
 :::
 
 Bây giờ đến một bước không còn là sổ sách nữa. Electron có năng lượng toàn phần $E$ cố định. Tại chỗ $x$, nó có thế năng $V(x)$. Phần còn lại cho chuyển động là $E - V(x)$, và phần này mỗi chỗ một khác. Ta *đòi hỏi* rằng ở mỗi chỗ, sóng phải có độ cong ứng với phần còn lại ấy.

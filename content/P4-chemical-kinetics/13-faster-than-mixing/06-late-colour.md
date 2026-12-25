@@ -6,7 +6,7 @@ title: A colour that comes late
 
 Everything in this chapter was too fast for the hand. Here is a reaction with protons that is slow enough for the eye.
 
-A glass stands on the teacher's table, with a label. The teacher and all who stand near it wear safety glasses, because acid and base can splash. In it is water with a little of a base and an indicator, a dye that has one colour in base and another in acid (@def:pro-ph in P2). The teacher pours in a thin acid like vinegar. The colour turns at once. No eye can see a delay, and you know why: a proton needs some microseconds to find its partner.
+A glass stands on the teacher's table, with a label. The teacher and all who stand near it wear safety glasses, because acid and base can splash. In it is water with a little of a base and an indicator, a dye that has one colour in base and another in acid (@def:pro-ph). The teacher pours in a thin acid like vinegar. The colour turns at once. No eye can see a delay, and you know why: a proton needs some microseconds to find its partner.
 
 Then a second glass of the same kind gets carbonated water. This is an acid too, for in the end it turns the same indicator to the same colour. *But now the class waits.* The old colour stays for a while. Then it goes over to the new colour, as if it had thought about it (@fig:jum-teacher-page-late-colour).
 
@@ -16,7 +16,7 @@ What the class sees, in three moments. Upper row: a thin acid, and the colour tu
 
 Why does it wait? In carbonated water nearly all of the gas is $\ce{CO2}$, and $\ce{CO2}$ has no proton to give. To become an acid it must first take up water,
 $$ \ce{CO2 + H2O -> H2CO3}, $$
-and for this the straight molecule has to bend (@sec:sea-rod-bends in P2). In sea water at 25 °C the first half needs 19 seconds [@johnson1982]. The proton that comes *afterwards* is as quick as ever.
+and for this the straight molecule has to bend (@sec:sea-rod-bends). In sea water at 25 °C the first half needs 19 seconds [@johnson1982]. The proton that comes *afterwards* is as quick as ever.
 
 There is a second way, and it goes through the base. A $\ce{CO2}$ can also take an $\ce{OH-}$ directly,
 $$ \ce{CO2 + OH- -> HCO3-}. $$

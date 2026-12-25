@@ -1,7 +1,7 @@
 ---
 title: Cà rốt trong dầu
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/08-carrot-in-oil.md
-source_hash: 48d7f93a
+source_hash: 8898bae1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bài này mất hai giờ, và phần lớn thời gian bạn chỉ đợi. Có 
 - **Dầu vào mắt:** rửa ngay với thật nhiều nước đang chảy, và tháo kính áp tròng ra [@poisoncontrol2026]. Một người khác gọi trung tâm chống độc trong lúc bạn rửa, và đừng ngừng rửa cho đến khi họ bảo ngừng.
 - **Cốc vỡ:** cốc dính dầu dễ tuột tay. Hãy gom mảnh vỡ bằng chổi và hót rác, không nhặt bằng tay. Người lớn làm việc này.
 - **Vết ố:** vết màu cam khó giặt sạch. Hãy mặc quần áo cũ và làm trên một cái khay có lót giấy báo.
-- **Vứt bỏ:** thấm dầu bằng giấy. Giấy thấm dầu chất thành đống có thể tự nóng lên (@sec:air-heap ở tập F2). Vì vậy hãy làm giấy ướt bằng nước, buộc kín nó trong một cái túi cùng với cà rốt, rồi bỏ túi vào thùng rác, xa mọi thứ nóng. Không đổ dầu xuống bồn rửa. Nước của cốc 1 thì đổ được.
+- **Vứt bỏ:** thấm dầu bằng giấy. Giấy thấm dầu chất thành đống có thể tự nóng lên (@sec:air-heap). Vì vậy hãy làm giấy ướt bằng nước, buộc kín nó trong một cái túi cùng với cà rốt, rồi bỏ túi vào thùng rác, xa mọi thứ nóng. Không đổ dầu xuống bồn rửa. Nước của cốc 1 thì đổ được.
 - **Cuối cùng:** ai cũng rửa tay bằng xà phòng và nước.
 - **Nếu có chuyện không ổn:** ấn một miếng vải sạch lên vết đứt. Nếu máu không ngừng chảy, hoặc nếu có chuyện gì nặng hơn, hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______ Và số của trung tâm chống độc: ______
 

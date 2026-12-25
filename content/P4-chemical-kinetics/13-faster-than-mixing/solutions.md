@@ -110,7 +110,7 @@ $1/\tau$ against [A] at rest for the four records of @fig:jum-problem-dimer. The
 
 *(c)* Ions move faster in warm water, and so they meet more often. $k_1$ goes up. In truth the times fall by more than the numbers in (b) say. At 0 °C the constant is smaller and the time longer than 107 µs.
 
-*(d)* No. Acid means more $\ce{H+}$ than $\ce{OH-}$. In pure water both are equal at each temperature. What changes is the pH of the neutral point, 6.1 at 100 °C (@def:pro-ph in P2).
+*(d)* No. Acid means more $\ce{H+}$ than $\ce{OH-}$. In pure water both are equal at each temperature. What changes is the pH of the neutral point, 6.1 at 100 °C (@def:pro-ph).
 :::
 
 ::: answer exr:jum-size-of-push
@@ -130,7 +130,7 @@ Less than 6 percent. The last half of the curve gives the $\tau$ of the law.
 :::
 
 ::: solution exr:jum-silent
-*(a)* Silent. No heat means that $K$ does not change with the temperature (@der:far-van-t-hoff in P2). Colour does not help when nothing moves. Try pressure, if the volume changes.
+*(a)* Silent. No heat means that $K$ does not change with the temperature (@der:far-van-t-hoff). Colour does not help when nothing moves. Try pressure, if the volume changes.
 
 *(b)* The mixture moves, and the detector sees nothing. Add a little of a dye that notices one of the partners. Then ask whether the dye is fast enough, and whether it changes the reaction.
 

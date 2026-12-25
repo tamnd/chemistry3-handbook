@@ -84,7 +84,7 @@ Three invented tablets and one cup of water: the loss against the time. The prog
 
 So was the 0.15 g of the first half minute good to the second digit? Yes for this tablet, to about 0.01 g. For *tablets*, no.
 
-**What the data cannot tell.** The final loss is 0.36 g. It would be wrong to say that the tablet made 0.36 g. Up to 0.15 g can stay in the water (@ex:rat-gas-that-stays), and some lies in the cup until you wave it out (@sec:eqp-wave in P2). In our program, waving takes away another 0.05 g. The program had put in 0.50 g for the first tablet. And the slope at second 30 is the speed at which the cup loses gas, 4.8 mg/s. The tablet made 7.4 mg/s at this moment. The scale does not show it, and you know it only because you can think about the water.
+**What the data cannot tell.** The final loss is 0.36 g. It would be wrong to say that the tablet made 0.36 g. Up to 0.15 g can stay in the water (@ex:rat-gas-that-stays), and some lies in the cup until you wave it out (@sec:eqp-wave). In our program, waving takes away another 0.05 g. The program had put in 0.50 g for the first tablet. And the slope at second 30 is the speed at which the cup loses gas, 4.8 mg/s. The tablet made 7.4 mg/s at this moment. The scale does not show it, and you know it only because you can think about the water.
 
 **What your data rule out.** Compare the slope at second 30 with the slope at second 80. If they differ by more than three times their uncertainty, the loss does not go at a constant speed.
 

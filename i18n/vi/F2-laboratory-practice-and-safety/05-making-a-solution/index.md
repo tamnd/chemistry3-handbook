@@ -1,7 +1,7 @@
 ---
 title: Pha một dung dịch
 source: content/F2-laboratory-practice-and-safety/05-making-a-solution/index.md
-source_hash: 42b450eb
+source_hash: 720ba877
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -45,7 +45,7 @@ The amount is $\qty{0.200}{mol/L} \times \qty{0.500}{L} = \qty{0.100}{mol}$, and
 5.0 mL, 25.0 mL and 8.7 mL. The third one has no pipette. Make 100 mL of it, or take another stock.
 :::
 ::: solution exr:mak-three-flasks
-By @eq:sol-dilution of P2 the volume of the stock is $V_1 = c_2V_2/c_1$:
+By @eq:sol-dilution the volume of the stock is $V_1 = c_2V_2/c_1$:
 
 - $0.0250 \times 100/0.500 = 5.0$ mL;
 - $0.0500 \times 250/0.500 = 25.0$ mL;

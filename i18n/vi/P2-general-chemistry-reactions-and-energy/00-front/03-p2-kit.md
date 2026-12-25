@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/P2-general-chemistry-reactions-and-energy/00-front/03-p2-kit.md
-source_hash: 2362e27a
+source_hash: 3d0f4a9d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Mọi thứ trong các bài này đi ra theo bồn rửa của bếp hoặc theo
 
 - **Vào bồn rửa, hết cốc này mới đến cốc khác, trong khi vòi nước đang chảy:** dung dịch muối ăn, soda, citric acid, giấm, hydrogen peroxide, màu thực phẩm và nước bắp cải tím. Các cốc acid sủi bọt khi gặp các cốc soda.
 - **Iodine phải mất màu trước đã.** Rót dung dịch vitamin C của bài vào nó cho đến khi không còn chút màu xanh hay màu nâu nào. Sau đó đổ vào bồn rửa cùng với nhiều nước.
-- **Vào thùng rác:** các mẩu giấy, vỏ trứng, và bùi nhùi thép, còn ướt và đựng trong túi. Giấy dính dầu cũng bỏ vào đó, nhưng phải làm ướt bằng nước và cho vào túi buộc kín trước, vì giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap của tập F2). Để nó xa mọi vật nóng.
+- **Vào thùng rác:** các mẩu giấy, vỏ trứng, và bùi nhùi thép, còn ướt và đựng trong túi. Giấy dính dầu cũng bỏ vào đó, nhưng phải làm ướt bằng nước và cho vào túi buộc kín trước, vì giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap). Để nó xa mọi vật nóng.
 - **Giữ lại:** các lá kim loại, đã tráng nước và để khô, và các chai, đậy kín và ngoài tầm với của trẻ em.
 
 ## Nếu có chuyện không ổn

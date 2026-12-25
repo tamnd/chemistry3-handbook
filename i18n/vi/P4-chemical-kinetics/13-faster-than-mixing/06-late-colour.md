@@ -1,7 +1,7 @@
 ---
 title: Một màu đến muộn
 source: content/P4-chemical-kinetics/13-faster-than-mixing/06-late-colour.md
-source_hash: d1e485b5
+source_hash: cee08f9a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Mọi thứ trong chương này đều quá nhanh đối với bàn tay. Đây là một phản ứng có proton mà đủ chậm cho con mắt.
 
-Trên bàn giáo viên có một chiếc cốc dán nhãn. Giáo viên và tất cả những ai đứng gần đều đeo kính bảo hộ, vì acid và base có thể bắn ra. Trong cốc là nước có một chút base và một chất chỉ thị, tức là một chất màu có màu này trong base và màu khác trong acid (@def:pro-ph trong P2). Giáo viên rót vào một acid loãng như giấm. Màu đổi ngay. Không con mắt nào thấy được sự chậm trễ, và bạn biết vì sao: một proton chỉ cần vài micrôgiây để tìm được bạn cặp.
+Trên bàn giáo viên có một chiếc cốc dán nhãn. Giáo viên và tất cả những ai đứng gần đều đeo kính bảo hộ, vì acid và base có thể bắn ra. Trong cốc là nước có một chút base và một chất chỉ thị, tức là một chất màu có màu này trong base và màu khác trong acid (@def:pro-ph). Giáo viên rót vào một acid loãng như giấm. Màu đổi ngay. Không con mắt nào thấy được sự chậm trễ, và bạn biết vì sao: một proton chỉ cần vài micrôgiây để tìm được bạn cặp.
 
 Rồi một chiếc cốc thứ hai cùng loại nhận nước có ga. Đây cũng là một acid, vì rốt cuộc nó đưa cùng chất chỉ thị ấy sang cùng màu ấy. *Nhưng bây giờ cả lớp phải chờ.* Màu cũ còn ở lại một lúc. Rồi nó chuyển sang màu mới, như thể nó đã suy nghĩ (@fig:jum-teacher-page-late-colour).
 
@@ -20,7 +20,7 @@ Rồi một chiếc cốc thứ hai cùng loại nhận nước có ga. Đây c�
 
 Vì sao nó chờ? Trong nước có ga, gần như toàn bộ khí là $\ce{CO2}$, mà $\ce{CO2}$ không có proton nào để cho. Muốn thành acid, trước hết nó phải nhận nước,
 $$ \ce{CO2 + H2O -> H2CO3}, $$
-và để làm việc ấy, phân tử thẳng phải gập lại (@sec:sea-rod-bends trong P2). Trong nước biển ở 25 °C, nửa đầu tiên cần 19 giây [@johnson1982]. Còn proton đến *sau đó* thì vẫn nhanh như mọi khi.
+và để làm việc ấy, phân tử thẳng phải gập lại (@sec:sea-rod-bends). Trong nước biển ở 25 °C, nửa đầu tiên cần 19 giây [@johnson1982]. Còn proton đến *sau đó* thì vẫn nhanh như mọi khi.
 
 Có một con đường thứ hai, và nó đi qua base. Một $\ce{CO2}$ cũng có thể nhận thẳng một $\ce{OH-}$,
 $$ \ce{CO2 + OH- -> HCO3-}. $$

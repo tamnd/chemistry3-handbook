@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc an toàn
 source: content/S14-bonding-and-structure/00-front/03-s14-kit-and-safety.md
-source_hash: 07f0ff47
+source_hash: 40737dc8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -64,7 +64,7 @@ Ten runs, two in each water. The two halves of one tablet go into the same tempe
 
 1. **A rate from a time.** You do not know a rate constant, but a cup that is ready in half the time went twice as fast. So take $1/\text{time}$ as your measure of the speed, and compute $\ln(1/\text{time})$ for each run.
 2. **The line.** Draw it against $1/T$, with $T$ in kelvin, as in @fig:war-lab-lines. Fit a line to all ten points. The slope times $-R$ is your $E_\mathrm{a}$, by @def:war-measured-slope.
-3. **The band.** Take the uncertainty of the slope from the scatter (@der:fit-slope-error in F3).
+3. **The band.** Take the uncertainty of the slope from the scatter (@der:fit-slope-error).
 4. **The middle.** Compute $T_\mathrm{m}$ and the time there. Which one of your numbers is the best known?
 5. **Does it bend?** Fit the three cold temperatures and the three warm ones, each group for itself, with 25 °C in both. Do the two slopes differ by more than their uncertainties?
 

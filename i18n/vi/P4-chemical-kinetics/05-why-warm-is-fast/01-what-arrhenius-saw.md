@@ -1,7 +1,7 @@
 ---
 title: Điều Arrhenius đã thấy
 source: content/P4-chemical-kinetics/05-why-warm-is-fast/01-what-arrhenius-saw.md
-source_hash: bad70b3a
+source_hash: 10287322
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Vậy câu nói quen thuộc "phân tử ấm chuyển động nhanh hơn, vì t
 
 ## Một phần nhỏ đã sẵn sàng {#sec:war-active}
 
-Cái gì có thể tăng 15 phần trăm cho mỗi độ? Arrhenius biết một thứ như thế: một cân bằng hoá học thu nhiệt. Hằng số $K$ của nó có thể tăng nhanh đến vậy, theo phương trình van 't Hoff (@der:far-van-t-hoff ở P2). Thế là ông đưa ra một phỏng đoán. Thứ phản ứng không phải là đường mía, mà là một thứ hình thành từ nó, một "đường mía hoạt động" giả định. Nó ở trạng thái cân bằng với đường thường, lúc nào cũng chỉ có một lượng vết, và nó thu nhiệt khi hình thành. Làm ấm nước lên thì có nhiều chất này hơn. Acid chỉ gặp được số ít đã sẵn sàng ấy.
+Cái gì có thể tăng 15 phần trăm cho mỗi độ? Arrhenius biết một thứ như thế: một cân bằng hoá học thu nhiệt. Hằng số $K$ của nó có thể tăng nhanh đến vậy, theo phương trình van 't Hoff (@der:far-van-t-hoff). Thế là ông đưa ra một phỏng đoán. Thứ phản ứng không phải là đường mía, mà là một thứ hình thành từ nó, một "đường mía hoạt động" giả định. Nó ở trạng thái cân bằng với đường thường, lúc nào cũng chỉ có một lượng vết, và nó thu nhiệt khi hình thành. Làm ấm nước lên thì có nhiều chất này hơn. Acid chỉ gặp được số ít đã sẵn sàng ấy.
 
 ::: figure fig:war-active-molecules {fig=p4-05-active-molecules width=1}
 Ý tưởng của năm 1889. Phần lớn đường chưa sẵn sàng. Một vài phân tử thì đã sẵn sàng, và chúng cân bằng với phần còn lại. Khi ấm lên, đám đông trông vẫn thế, nhưng số phân tử sẵn sàng tăng gấp mấy lần. Số chấm trong hình lớn hơn rất nhiều so với một dung dịch thật.

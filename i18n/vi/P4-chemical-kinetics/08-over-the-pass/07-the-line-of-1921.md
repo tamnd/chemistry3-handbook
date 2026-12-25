@@ -1,7 +1,7 @@
 ---
 title: Đường thẳng của năm 1921
 source: content/P4-chemical-kinetics/08-over-the-pass/07-the-line-of-1921.md
-source_hash: e3eb43f1
+source_hash: 9ba6d142
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -79,4 +79,4 @@ Hãy làm tròn $\Delta H^\ddagger$ thành 101 và $\Delta S^\ddagger$ thành 10
 
 **Dữ liệu loại bỏ điều gì.** Một độ cao 97 hoặc 100 kJ/mol ở 25 °C. Và cả một con đèo chặt, −30 J/(K mol) hoặc thấp hơn.
 
-**Chúng không nói được điều gì.** Dấu của entropy, nếu bạn đòi 95 phần trăm. Và chúng không nói được rằng một phân tử có đi qua đúng một con đèo hay không. Đường thẳng Eyring vẽ được cho mọi phản ứng, kể cả một phản ứng có bốn giai đoạn. Khi ấy các độ cao chẳng thuộc về con đèo nào cả. Với chất khí này, chúng ta biết là có nhiều hơn một giai đoạn (@mech:fas-n2o5 ở P2).
+**Chúng không nói được điều gì.** Dấu của entropy, nếu bạn đòi 95 phần trăm. Và chúng không nói được rằng một phân tử có đi qua đúng một con đèo hay không. Đường thẳng Eyring vẽ được cho mọi phản ứng, kể cả một phản ứng có bốn giai đoạn. Khi ấy các độ cao chẳng thuộc về con đèo nào cả. Với chất khí này, chúng ta biết là có nhiều hơn một giai đoạn (@mech:fas-n2o5).

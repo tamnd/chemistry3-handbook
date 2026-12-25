@@ -72,7 +72,7 @@ $$ 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.8}{} = \q
 Somebody who forgets step 4 finds −382.9, which is 2.4 kJ/mol off. That is why you can meet two values for this acid in books.
 :::
 
-In @exr:hea-new-row of P2 the same paper gives −385.1. Why not −385.3? There the moles are not counted on the balance. Jessup caught the carbon dioxide and weighed it, and that gives a slightly larger heat. The two ways differ by 0.15 kJ/mol, and his own error is 0.32. So both numbers are right as far as anybody can tell.
+In @exr:hea-new-row the same paper gives −385.1. Why not −385.3? There the moles are not counted on the balance. Jessup caught the carbon dioxide and weighed it, and that gives a slightly larger heat. The two ways differ by 0.15 kJ/mol, and his own error is 0.32. So both numbers are right as far as anybody can tell.
 
 ::: check chk:tab-rt
 1. @fig:tab-check-sign has two reactions in boxes with a free lid. In which one does the lid rise? Which is larger there, $\Delta H$ or $\Delta U$?

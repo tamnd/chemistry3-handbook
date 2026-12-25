@@ -1,7 +1,7 @@
 ---
 title: Tới rồi lui
 source: content/P4-chemical-kinetics/14-back-and-forth/index.md
-source_hash: 87af79f2
+source_hash: 0dd5e710
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chương này không cho cách pha một hỗn hợp như thế, và đó là c�
 2. Trong một dây chuyền, một hạt mang làm ra hai. Số hạt mang thay đổi thế nào theo thời gian?
 3. Bạn biết *lúc này* một con số thay đổi nhanh đến đâu. Làm sao đoán được giá trị của nó một lát sau?
 
-Đây là các câu trả lời. Ở câu 1, nó không làm gì mà bạn thấy được: độ dốc ở đó bằng không, và lối nào cũng đi lên (@sec:ext-one-minimum trong P3, Chương 12). Ở câu 2, nó tăng cùng một số lần trong mỗi quãng thời gian, nên lúc đầu như không làm gì, rồi tăng vọt (@law:whl-growth ở Chương 10). Ở câu 3, bạn lấy giá trị cũ rồi cộng thêm tốc độ nhân với bước thời gian. Sau đó bạn lại bắt đầu từ giá trị mới. F1 làm như vậy trong Chương 13. Nếu câu 1 khó với bạn, hãy đọc @sec:ext-valley trước. Chương này dựa vào nó.
+Đây là các câu trả lời. Ở câu 1, nó không làm gì mà bạn thấy được: độ dốc ở đó bằng không, và lối nào cũng đi lên (@sec:ext-one-minimum, Chương 12). Ở câu 2, nó tăng cùng một số lần trong mỗi quãng thời gian, nên lúc đầu như không làm gì, rồi tăng vọt (@law:whl-growth ở Chương 10). Ở câu 3, bạn lấy giá trị cũ rồi cộng thêm tốc độ nhân với bước thời gian. Sau đó bạn lại bắt đầu từ giá trị mới. F1 làm như vậy trong Chương 13. Nếu câu 1 khó với bạn, hãy đọc @sec:ext-valley trước. Chương này dựa vào nó.
 
 ## Dự đoán
 

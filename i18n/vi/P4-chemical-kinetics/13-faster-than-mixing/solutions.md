@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P4-chemical-kinetics/13-faster-than-mixing/solutions.md
-source_hash: 097f0dc5
+source_hash: b1bebf50
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -114,7 +114,7 @@ $1/\tau$ theo [A] lúc nghỉ, cho bốn bản ghi của @fig:jum-problem-dimer.
 
 *(c)* Trong nước ấm, các ion chuyển động nhanh hơn, nên chúng gặp nhau thường hơn. $k_1$ tăng. Thật ra các thời gian giảm nhiều hơn các con số ở (b) nói. Ở 0 °C, hằng số nhỏ hơn và thời gian dài hơn 107 µs.
 
-*(d)* Không. Acid nghĩa là có nhiều $\ce{H+}$ hơn $\ce{OH-}$. Trong nước tinh khiết, hai lượng ấy bằng nhau ở mọi nhiệt độ. Cái thay đổi là pH của điểm trung hoà, 6,1 ở 100 °C (@def:pro-ph trong P2).
+*(d)* Không. Acid nghĩa là có nhiều $\ce{H+}$ hơn $\ce{OH-}$. Trong nước tinh khiết, hai lượng ấy bằng nhau ở mọi nhiệt độ. Cái thay đổi là pH của điểm trung hoà, 6,1 ở 100 °C (@def:pro-ph).
 :::
 
 ::: answer exr:jum-size-of-push
@@ -134,7 +134,7 @@ Dưới 6 phần trăm. Nửa cuối của đường cong cho $\tau$ của đị
 :::
 
 ::: solution exr:jum-silent
-*(a)* Im lặng. Không toả nhiệt cũng không thu nhiệt nghĩa là $K$ không thay đổi theo nhiệt độ (@der:far-van-t-hoff trong P2). Màu không giúp được gì khi không có gì dời đi. Hãy thử áp suất, nếu thể tích thay đổi.
+*(a)* Im lặng. Không toả nhiệt cũng không thu nhiệt nghĩa là $K$ không thay đổi theo nhiệt độ (@der:far-van-t-hoff). Màu không giúp được gì khi không có gì dời đi. Hãy thử áp suất, nếu thể tích thay đổi.
 
 *(b)* Hỗn hợp có dời đi, còn đầu dò không thấy gì. Hãy thêm một ít chất màu nhận ra một trong các bạn cặp. Rồi hãy hỏi xem chất màu có đủ nhanh không, và nó có làm phản ứng thay đổi không.
 

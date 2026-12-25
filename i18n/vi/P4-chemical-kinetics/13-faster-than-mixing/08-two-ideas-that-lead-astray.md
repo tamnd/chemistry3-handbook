@@ -1,7 +1,7 @@
 ---
 title: Hai ý nghĩ dẫn bạn đi lạc
 source: content/P4-chemical-kinetics/13-faster-than-mixing/08-two-ideas-that-lead-astray.md
-source_hash: 12fe6743
+source_hash: 4a507428
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bên trái là ý nghĩ sai: một bàn tay phải nhanh hơn người chạy. B
 ::: misconception mis:jum-forward-only (Cuộc trở về chỉ cho thấy giai đoạn thuận?)
 Một cú đẩy để lại quá nhiều A và B, và chúng trở về bằng cách kết hợp thành C. "Vậy $1/\tau$ là tốc độ kết hợp." Còn thiếu cái gì?
 
-Chiều nghịch. Trong lúc A và B kết hợp, C vẫn rã ra suốt, thưa hơn lúc nghỉ một chút. Khoảng cách khép lại vì việc kết hợp *nhanh hơn* lúc nghỉ và việc rã ra *chậm hơn* lúc nghỉ. Cả hai chênh lệch đều giúp vào, nên cả hai hằng số đều có mặt trong tổng (@sec:jum-two-constants). Bạn thấy được điều này ở chỗ đường thẳng bắt đầu. Khi hầu như không có A và B thì hầu như không có sự kết hợp nào, mà hỗn hợp vẫn trở về, với $k_{-1}$. Trong @fig:jum-error-relaxation-is-forward, ở tổng 0,10 mmol/L, nó trở về nhanh gấp 11 lần so với khi chỉ có một mình giai đoạn thuận. Lỗi này cũng hay gặp với $\ce{A <=> B}$, nơi hằng số của cuộc tiến về cân bằng cũng là tổng ấy (@der:req-return trong F1).
+Chiều nghịch. Trong lúc A và B kết hợp, C vẫn rã ra suốt, thưa hơn lúc nghỉ một chút. Khoảng cách khép lại vì việc kết hợp *nhanh hơn* lúc nghỉ và việc rã ra *chậm hơn* lúc nghỉ. Cả hai chênh lệch đều giúp vào, nên cả hai hằng số đều có mặt trong tổng (@sec:jum-two-constants). Bạn thấy được điều này ở chỗ đường thẳng bắt đầu. Khi hầu như không có A và B thì hầu như không có sự kết hợp nào, mà hỗn hợp vẫn trở về, với $k_{-1}$. Trong @fig:jum-error-relaxation-is-forward, ở tổng 0,10 mmol/L, nó trở về nhanh gấp 11 lần so với khi chỉ có một mình giai đoạn thuận. Lỗi này cũng hay gặp với $\ce{A <=> B}$, nơi hằng số của cuộc tiến về cân bằng cũng là tổng ấy (@der:req-return).
 :::
 
 ::: figure fig:jum-error-relaxation-is-forward {fig=p4-13-error-relaxation-is-forward width=1}

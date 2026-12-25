@@ -37,7 +37,7 @@ After this chapter you can:
 2. A hidden substance is made at the rate $v$ and has two ways out. How do you find how much of it there is?
 3. A constant comes from one fit with an uncertainty of 2 percent. Three repeats scatter by 15 percent. Which of the two numbers do you give?
 
-The answers are these. In question 1 the slow step makes iodine at a steady rate, and each iodine molecule uses up one molecule of vitamin C. When the vitamin C is gone, the iodine stays, and the starch turns blue (@der:fas-switching-time in P2, Chapter 6). In question 2 you set the gain equal to the loss (@def:nev-steady-state in Chapter 6). In question 3 you give the 15 percent. The scatter between runs is the larger truth, as Chapter 3 found. If question 2 was hard, go through the five lines of @der:nev-whole with a pencil. This chapter begins with the same five lines.
+The answers are these. In question 1 the slow step makes iodine at a steady rate, and each iodine molecule uses up one molecule of vitamin C. When the vitamin C is gone, the iodine stays, and the starch turns blue (@der:fas-switching-time, Chapter 6). In question 2 you set the gain equal to the loss (@def:nev-steady-state in Chapter 6). In question 3 you give the 15 percent. The scatter between runs is the larger truth, as Chapter 3 found. If question 2 was hard, go through the five lines of @der:nev-whole with a pencil. This chapter begins with the same five lines.
 
 ## Predict
 

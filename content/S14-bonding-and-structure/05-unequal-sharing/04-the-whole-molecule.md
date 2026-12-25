@@ -32,7 +32,7 @@ Two bent molecules. The thin arrows belong to the bonds, and the thick arrow is 
 :::
 
 ::: informal (In this book we say)
-A *[polar molecule]{.idx}* is a molecule with a plus end and a minus end. Its *[dipole moment]{.idx}* says how strongly it has them. The definition with charge and distance is in @def:sha-dipole of volume P1.
+A *[polar molecule]{.idx}* is a molecule with a plus end and a minus end. Its *[dipole moment]{.idx}* says how strongly it has them. The definition with charge and distance is in @def:sha-dipole.
 :::
 
 Why is one molecule straight and the other bent? The Lewis structure of $\ce{SO2}$ has a lone pair on the middle atom, and that of $\ce{CO2}$ has none. In Chapter 6 you learn to find the shape from this. Here we take the shapes as measured.

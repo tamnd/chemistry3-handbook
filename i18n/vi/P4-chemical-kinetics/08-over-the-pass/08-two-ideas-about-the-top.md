@@ -1,7 +1,7 @@
 ---
 title: Hai ý nghĩ về đỉnh đèo
 source: content/P4-chemical-kinetics/08-over-the-pass/08-two-ideas-about-the-top.md
-source_hash: 30c12a5c
+source_hash: 35fb0913
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Hãy dừng lại sau câu hỏi trong mỗi ô, và trả lời trước khi đ
 ::: misconception mis:pas-pass-in-a-bottle (Trạng thái chuyển tiếp là một chất)
 Một người bạn nói: "Trạng thái chuyển tiếp là cái thứ không bền ở giữa. Nếu bạn làm lạnh bình đủ nhanh thì bạn bắt được nó." Bạn có đồng ý không?
 
-Nó không phải là một thứ mà bạn giữ được. Một chất nằm trong thung lũng, và một cái đẩy nhẹ đưa nó trở về. Trạng thái chuyển tiếp nằm trên một đỉnh: một cái đẩy nhẹ theo hướng của con đường là nó mất, sang trái hoặc sang phải (@sec:pas-lowest-place). Nó sống chừng một dao động, khoảng một phần mười pico giây (@ex:pas-how-many-at-the-top). Thứ mà người bạn ấy nghĩ đến là một *chất trung gian*. Nó có một thung lũng của riêng mình giữa hai con đèo, và có những chất trung gian bắt được (@def:fas-intermediate ở P2).
+Nó không phải là một thứ mà bạn giữ được. Một chất nằm trong thung lũng, và một cái đẩy nhẹ đưa nó trở về. Trạng thái chuyển tiếp nằm trên một đỉnh: một cái đẩy nhẹ theo hướng của con đường là nó mất, sang trái hoặc sang phải (@sec:pas-lowest-place). Nó sống chừng một dao động, khoảng một phần mười pico giây (@ex:pas-how-many-at-the-top). Thứ mà người bạn ấy nghĩ đến là một *chất trung gian*. Nó có một thung lũng của riêng mình giữa hai con đèo, và có những chất trung gian bắt được (@def:fas-intermediate).
 
 Hai thứ này rất dễ lẫn. Trong một nghiên cứu, 36 sinh viên hoá hữu cơ giải thích điều họ thấy trong một giản đồ năng lượng. Phần tóm tắt nói rằng họ "lẫn lộn trạng thái chuyển tiếp với chất trung gian, dù đọc thuộc được định nghĩa" [@popova2018]. Chúng tôi chỉ đọc phần tóm tắt. Vậy một định nghĩa là chưa đủ. Lần nào cũng hãy hỏi xem một cái đẩy nhẹ sẽ làm gì.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Hình dạng của đường cong tắt dần
 source: content/P4-chemical-kinetics/02-the-shape-of-a-fading-line/index.md
-source_hash: 1bd10b5e
+source_hash: eee21ce5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Sau chương này bạn có thể:
 2. Một chất phản ứng theo bậc một có chu kì bán huỷ 8 phút. Sau 24 phút còn lại bao nhiêu?
 3. Giải $\mathrm{d}c/\mathrm{d}t = -kc$ bằng cách đưa mỗi biến về một vế.
 
-Đáp án như sau. Câu 1: $\ln c$ với bậc một và $1/c$ với bậc hai (@sec:fas-fingerprints ở P2). Câu 2: còn một phần tám. Câu 3: bạn được $\mathrm{d}c/c = -k\,\mathrm{d}t$, rồi $\ln c - \ln c_0 = -kt$ (@sec:req-separate ở F1). Nếu câu 1 mới lạ với bạn, hãy đọc @sec:the-shape-of-the-curve trước. Ta dùng bảng ở đó và không suy ra nó lần nữa.
+Đáp án như sau. Câu 1: $\ln c$ với bậc một và $1/c$ với bậc hai (@sec:fas-fingerprints). Câu 2: còn một phần tám. Câu 3: bạn được $\mathrm{d}c/c = -k\,\mathrm{d}t$, rồi $\ln c - \ln c_0 = -kt$ (@sec:req-separate). Nếu câu 1 mới lạ với bạn, hãy đọc @sec:the-shape-of-the-curve trước. Ta dùng bảng ở đó và không suy ra nó lần nữa.
 
 ## Dự đoán
 

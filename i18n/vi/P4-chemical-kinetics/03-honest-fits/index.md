@@ -1,7 +1,7 @@
 ---
 title: Khớp cho trung thực
 source: content/P4-chemical-kinetics/03-honest-fits/index.md
-source_hash: 61cb9b02
+source_hash: e95d07c0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 2. Hai nhóm đo cùng một độ dài: 10,0 ± 0,1 cm và 10,6 ± 0,2 cm. Giá trị tốt nhất từ cả hai gần giá trị thứ nhất hơn hay gần giá trị thứ hai hơn?
 3. Một lượng mất đi 9 phần trăm của chính nó trong mỗi phút. Đồ thị nào biến đường cong của nó thành một đường thẳng?
 
-Đây là câu trả lời. Ở câu 1, phần dư là số đọc trừ giá trị trên đường thẳng, và tổng ấy là tổng các bình phương của chúng (@eq:fit-sum-of-squares ở F3, Chương 9). Ở câu 2, nó gần giá trị thứ nhất hơn. Các trọng số là $1/u^2$, nên giá trị thứ nhất được tính gấp bốn lần, và trung bình là 10,12 cm (@def:man-weighted-mean). Ở câu 3, đó là logarit theo thời gian (P2, Chương 6). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:fit-what-to-write. Ở đây ta dùng chính những công cụ ấy, và hỏi khi nào chúng dẫn ta đi lạc.
+Đây là câu trả lời. Ở câu 1, phần dư là số đọc trừ giá trị trên đường thẳng, và tổng ấy là tổng các bình phương của chúng (@eq:fit-sum-of-squares, Chương 9). Ở câu 2, nó gần giá trị thứ nhất hơn. Các trọng số là $1/u^2$, nên giá trị thứ nhất được tính gấp bốn lần, và trung bình là 10,12 cm (@def:man-weighted-mean). Ở câu 3, đó là logarit theo thời gian (P2, Chương 6). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:fit-what-to-write. Ở đây ta dùng chính những công cụ ấy, và hỏi khi nào chúng dẫn ta đi lạc.
 
 ## Dự đoán
 

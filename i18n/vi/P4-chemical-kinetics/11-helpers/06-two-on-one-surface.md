@@ -1,7 +1,7 @@
 ---
 title: Hai chất trên một bề mặt
 source: content/P4-chemical-kinetics/11-helpers/06-two-on-one-surface.md
-source_hash: ccafa281
+source_hash: dab30c47
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Nghĩ về chuyện này theo thời gian thì thế nào? Bề mặt chờ ch�
 
 Một bậc đổi dấu trông có vẻ điên rồ, nếu bạn tin rằng một định luật tốc độ là một danh sách những thứ có ích. Không phải thế. Nó là một bản kê xem chất giúp việc tiêu thời gian ở đâu.
 
-Ống xả của xe biết rõ vấn đề này. Một chất xúc tác nguội bị phủ kín carbon monoxide, và oxygen không đáp xuống được. Khi nó đủ ấm, monoxide rời đi, các chỗ trống ra, và khi đó mọi thứ khởi động cùng một lúc (@sec:cat-two-guests trong P2). Và một số enzyme cũng biết điều ấy. Khi có quá nhiều S, một S thứ hai có thể ngồi chắn lối của S thứ nhất. Khi đó đường cong của Mục 4 cũng có một đỉnh.
+Ống xả của xe biết rõ vấn đề này. Một chất xúc tác nguội bị phủ kín carbon monoxide, và oxygen không đáp xuống được. Khi nó đủ ấm, monoxide rời đi, các chỗ trống ra, và khi đó mọi thứ khởi động cùng một lúc (@sec:cat-two-guests). Và một số enzyme cũng biết điều ấy. Khi có quá nhiều S, một S thứ hai có thể ngồi chắn lối của S thứ nhất. Khi đó đường cong của Mục 4 cũng có một đỉnh.
 
 ## Một sản phẩm ở lại {#sec:hel-product-stays}
 

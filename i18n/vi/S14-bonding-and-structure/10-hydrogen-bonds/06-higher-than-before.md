@@ -1,7 +1,7 @@
 ---
 title: Cao hơn trước
 source: content/S14-bonding-and-structure/10-hydrogen-bonds/06-higher-than-before.md
-source_hash: 1ab55844
+source_hash: a401836a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bạn làm bài này cùng một người lớn. Phần thứ nhất mất vài 
 - **Không có trẻ dưới sáu tuổi và không có vật nuôi** trong phòng khi nước đá hay dầu còn ở trên bàn. Một viên nước đá có thể làm tắc họng một em nhỏ. Người lớn ở lại bên bàn cho đến khi dầu đã được dọn đi.
 - **Không có gì ở đây là thức ăn.** Hãy ghi *không ăn được* lên mọi cái cốc, cả cái cốc trong ngăn đá. Không ai ăn nước đá, uống nước hay dùng lại dầu này trong bếp. Làm xong thì các cốc được bỏ vào thùng rác.
 - **Dầu trên sàn thì trơn.** Hãy làm trên một cái khay, và lau ngay các giọt rơi bằng khăn giấy.
-- **Sau khi làm:** thấm dầu và phần nước ở dưới bằng khăn giấy. Giấy dính dầu chất thành đống có thể tự nóng lên (@sec:air-heap trong tập F2). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi, buộc kín, rồi bỏ vào thùng rác ở xa mọi thứ nóng, nếu được thì để ngoài nhà. Không đổ dầu vào bồn rửa. Nước của các cốc kia thì đổ vào bồn rửa. Rửa tay bằng xà phòng.
+- **Sau khi làm:** thấm dầu và phần nước ở dưới bằng khăn giấy. Giấy dính dầu chất thành đống có thể tự nóng lên (@sec:air-heap). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi, buộc kín, rồi bỏ vào thùng rác ở xa mọi thứ nóng, nếu được thì để ngoài nhà. Không đổ dầu vào bồn rửa. Nước của các cốc kia thì đổ vào bồn rửa. Rửa tay bằng xà phòng.
 - **Dầu vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Gọi trung tâm chống độc trong lúc rửa [@poisoncontrol2026], và đừng ngừng rửa cho đến khi họ bảo ngừng.
 - **Có người bị nghẹn hoặc không thở được:** gọi số cấp cứu ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Trung tâm chống độc: ______ Cấp cứu: ______
 

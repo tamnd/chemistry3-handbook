@@ -1,7 +1,7 @@
 ---
 title: Từ bình kín sang bình hở
 source: content/P3-chemical-thermodynamics/03-the-heat-tables/02-from-closed-to-open.md
-source_hash: f8c2cff0
+source_hash: c352617f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ $$ 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.8}{} = \q
 Ai quên bước 4 thì được −382,9, lệch 2,4 kJ/mol. Vì thế trong sách bạn có thể gặp hai giá trị khác nhau cho acid này.
 :::
 
-Trong @exr:hea-new-row của P2, cũng bài báo ấy lại cho −385,1. Sao không phải là −385,3? Ở đó số mol không được tính từ khối lượng cân được của acid. Jessup thu carbon dioxide lại rồi cân nó, và cách này cho nhiệt lớn hơn một chút. Hai cách lệch nhau 0,15 kJ/mol, còn sai số của chính ông là 0,32. Vậy theo những gì ta biết được, cả hai con số đều đúng.
+Trong @exr:hea-new-row, cũng bài báo ấy lại cho −385,1. Sao không phải là −385,3? Ở đó số mol không được tính từ khối lượng cân được của acid. Jessup thu carbon dioxide lại rồi cân nó, và cách này cho nhiệt lớn hơn một chút. Hai cách lệch nhau 0,15 kJ/mol, còn sai số của chính ông là 0,32. Vậy theo những gì ta biết được, cả hai con số đều đúng.
 
 ::: check chk:tab-rt
 1. @fig:tab-check-sign có hai phản ứng trong hộp với chiếc nắp tự do. Ở phản ứng nào nắp nâng lên? Ở đó cái nào lớn hơn, $\Delta H$ hay $\Delta U$?

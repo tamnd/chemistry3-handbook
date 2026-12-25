@@ -6,7 +6,7 @@ Levels stand still. But things happen in the world: an electron jumps, a bond br
 
 ## Two hands, two speeds {#sec:ope-two-hands}
 
-The law of time has a property that you know from strings. If two functions obey it, their sum obeys it, too (@def:wav-superposition in F1). So nothing forbids a state that is half level 1 and half level 2.
+The law of time has a property that you know from strings. If two functions obey it, their sum obeys it, too (@def:wav-superposition). So nothing forbids a state that is half level 1 and half level 2.
 
 Take the box of 1 nm and add the two levels in equal parts:
 $$ \Psi = \frac{1}{\sqrt2}\left(\psi_1\,\mathrm{e}^{-\mathrm{i}E_1t/\hbar} + \psi_2\,\mathrm{e}^{-\mathrm{i}E_2t/\hbar}\right). $$ {#eq:ope-sum-of-two}

@@ -1,7 +1,7 @@
 ---
 title: Tốc độ là gì?
 source: content/P4-chemical-kinetics/01-what-is-a-rate/index.md
-source_hash: 56895b21
+source_hash: 3199b8a2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 2. Độ dốc của một đường cong tại một điểm cho bạn biết điều gì, và đơn vị của nó là gì khi đường cong vẽ số lít theo số phút?
 3. Một cái cân chỉ 10,02; 10,01; 10,03 và 10,02 g cho một đồng xu nặng 9,80 g. Phần nào của sai số là ngẫu nhiên, phần nào là hệ thống?
 
-Đáp án như sau. Câu 1: nó giảm 2 mmol/L trong một phút, vì cứ một phân tử oxygen thì có hai phân tử của nó mất đi (@def:fas-rate ở P2, Chương 6). Câu 2: đó là thể tích thay đổi nhanh đến mức nào ở thời điểm này, tính bằng lít trên phút (F1, Chương 7). Câu 3: các số nhảy lên xuống khoảng 0,01 g, và đó là phần ngẫu nhiên. Số nào cũng cao hơn khoảng 0,22 g, và đó là phần hệ thống (F3, Chương 4). Nếu câu 1 khó với bạn, hãy đọc @sec:fas-one-rate trước. Chương này bắt đầu ở chỗ mục đó dừng lại.
+Đáp án như sau. Câu 1: nó giảm 2 mmol/L trong một phút, vì cứ một phân tử oxygen thì có hai phân tử của nó mất đi (@def:fas-rate, Chương 6). Câu 2: đó là thể tích thay đổi nhanh đến mức nào ở thời điểm này, tính bằng lít trên phút (F1, Chương 7). Câu 3: các số nhảy lên xuống khoảng 0,01 g, và đó là phần ngẫu nhiên. Số nào cũng cao hơn khoảng 0,22 g, và đó là phần hệ thống (F3, Chương 4). Nếu câu 1 khó với bạn, hãy đọc @sec:fas-one-rate trước. Chương này bắt đầu ở chỗ mục đó dừng lại.
 
 ## Dự đoán
 

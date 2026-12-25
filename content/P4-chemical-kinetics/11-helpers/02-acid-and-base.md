@@ -2,7 +2,7 @@
 title: Acid and base
 ---
 
-The smallest helper is a proton. It has no electrons of its own, and it goes to any place where a molecule has a free pair. Where it sits it pulls, and a bond nearby gets weaker (@sec:pro-pull in P2). Its opposite, the hydroxide ion, takes a proton away and leaves a pair behind that pushes. Both can open a new way. Both come back at the end. And in water both are always there.
+The smallest helper is a proton. It has no electrons of its own, and it goes to any place where a molecule has a free pair. Where it sits it pulls, and a bond nearby gets weaker (@sec:pro-pull). Its opposite, the hydroxide ion, takes a proton away and leaves a pair behind that pushes. Both can open a new way. Both come back at the end. And in water both are always there.
 
 So each reaction in water has three ways, not one. And if you change the pH you turn two of the pipes at the same time, one up and one down. What does the rate do then? In 1907 C. S. Hudson had the numbers for a good answer [@hudson1907].
 

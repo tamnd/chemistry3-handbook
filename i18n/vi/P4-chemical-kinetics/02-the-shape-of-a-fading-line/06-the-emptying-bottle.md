@@ -1,7 +1,7 @@
 ---
 title: Cái chai cạn dần
 source: content/P4-chemical-kinetics/02-the-shape-of-a-fading-line/06-the-emptying-bottle.md
-source_hash: c273dd1e
+source_hash: c1fd6c46
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Vậy bậc không phải là 0, cũng không phải là 1. Nhưng nó cũng kh�
 
 ## Lớp da của tia nước {#sec:fad-skin}
 
-Hãy nhìn cái lỗ. Nước chảy ra có một bề mặt, và một bề mặt thì tự co lại (@def:sti-surface-tension ở P1). Trong một tia nước mảnh, lớp da này ép lên nước ở bên trong, với $\gamma/R$ cho một tia có bán kính $R$. Sức đẩy của nước ở phía trên trước hết phải thắng được nó.
+Hãy nhìn cái lỗ. Nước chảy ra có một bề mặt, và một bề mặt thì tự co lại (@def:sti-surface-tension). Trong một tia nước mảnh, lớp da này ép lên nước ở bên trong, với $\gamma/R$ cho một tia có bán kính $R$. Sức đẩy của nước ở phía trên trước hết phải thắng được nó.
 
 Điều đó lớn bao nhiêu? Một lỗ 1,2 mm tạo ra một tia có bán kính khoảng 0,47 mm. Với $\gamma$ = 0,072 N/m, lớp da ép với 150 Pa. Đó là sức đẩy của 1,6 cm nước. Vậy cái chai không làm việc với $h$. Nó làm việc với $h - 1{,}6$ cm, và nó dừng lại khi còn 1,6 cm và tia nước vỡ thành giọt.
 

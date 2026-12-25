@@ -34,7 +34,7 @@ After this chapter you can:
 2. An electron has the momentum $p$. How long is its wave? And if you double the momentum?
 3. A curve has its lowest point at some place. What is its slope there, and what is the slope a little to the right?
 
-The answers are these. In question 1 the energy is $-1440/100 = -14.4$ eV, because nothing is zero far apart and unlike charges pull. At 50 pm it is $-28.8$ eV (@mod:lin-bohr in P1). In question 2 the wavelength is $\lambda = h/p$, and for twice the momentum it is half as long (@eq:orb-de-broglie in P1). In question 3 the slope is zero at the lowest point and positive to the right of it (@sec:slo-flat in F1). If question 3 was hard, read this section of F1 before Section 3. The other two come back here in full.
+The answers are these. In question 1 the energy is $-1440/100 = -14.4$ eV, because nothing is zero far apart and unlike charges pull. At 50 pm it is $-28.8$ eV (@mod:lin-bohr). In question 2 the wavelength is $\lambda = h/p$, and for twice the momentum it is half as long (@eq:orb-de-broglie). In question 3 the slope is zero at the lowest point and positive to the right of it (@sec:slo-flat). If question 3 was hard, read this section of F1 before Section 3. The other two come back here in full.
 
 ## Predict
 

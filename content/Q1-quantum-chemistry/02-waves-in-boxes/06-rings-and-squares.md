@@ -58,7 +58,7 @@ The lowest state is $(1,1)$ with 2 units. Then come $(1,2)$ and $(2,1)$, both wi
 The functions $(1,2)$ and $(2,1)$ in a square box, seen from above. Full and dashed lines mark the two signs. A quarter turn carries one into the other.
 :::
 
-This is the rule behind nearly all pairs of equal levels in chemistry: *if a turn or a mirror leaves the box as it was and changes one state into another one, the two have the same energy.* For the ring any turn will do. For a cube there are three directions, so $(1,1,2)$, $(1,2,1)$ and $(2,1,1)$ are three states with one energy. The three p orbitals of an atom (@sec:orb-three-numbers in P1) are of this kind, too.
+This is the rule behind nearly all pairs of equal levels in chemistry: *if a turn or a mirror leaves the box as it was and changes one state into another one, the two have the same energy.* For the ring any turn will do. For a cube there are three directions, so $(1,1,2)$, $(1,2,1)$ and $(2,1,1)$ are three states with one energy. The three p orbitals of an atom (@sec:orb-three-numbers) are of this kind, too.
 
 Now break the symmetry. Pull the square a little, so that it is longer along $x$. Then the state with two half waves along $x$ gets cheaper than the one with two along $y$, and the level splits. Whenever an experiment shows one line that becomes two, ask what has lost its symmetry.
 

@@ -1,7 +1,7 @@
 ---
 title: Vòng và hình vuông
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/06-rings-and-squares.md
-source_hash: 3f863d8e
+source_hash: 210838eb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Trạng thái thấp nhất là $(1,1)$ với 2 đơn vị. Rồi đến $(1,2)$
 Hai hàm $(1,2)$ và $(2,1)$ trong cái hộp vuông, nhìn từ trên xuống. Nét liền và nét đứt là hai dấu. Quay một phần tư vòng thì hàm này thành hàm kia.
 :::
 
-Đó là quy tắc đứng sau gần như mọi cặp mức bằng nhau trong hoá học: *nếu một phép quay hoặc một tấm gương để cái hộp nguyên như cũ mà biến trạng thái này thành trạng thái khác, thì hai trạng thái ấy có cùng năng lượng.* Với cái vòng, quay góc nào cũng được. Với hình lập phương, có ba hướng, nên $(1,1,2)$, $(1,2,1)$ và $(2,1,1)$ là ba trạng thái có một năng lượng. Ba orbital p của nguyên tử (@sec:orb-three-numbers trong P1) cũng thuộc loại này.
+Đó là quy tắc đứng sau gần như mọi cặp mức bằng nhau trong hoá học: *nếu một phép quay hoặc một tấm gương để cái hộp nguyên như cũ mà biến trạng thái này thành trạng thái khác, thì hai trạng thái ấy có cùng năng lượng.* Với cái vòng, quay góc nào cũng được. Với hình lập phương, có ba hướng, nên $(1,1,2)$, $(1,2,1)$ và $(2,1,1)$ là ba trạng thái có một năng lượng. Ba orbital p của nguyên tử (@sec:orb-three-numbers) cũng thuộc loại này.
 
 Bây giờ hãy phá tính đối xứng. Kéo hình vuông một chút, cho nó dài hơn theo $x$. Khi đó trạng thái có hai nửa sóng theo $x$ rẻ hơn trạng thái có hai nửa sóng theo $y$, và mức tách ra. Mỗi khi một thí nghiệm cho thấy một vạch biến thành hai, hãy hỏi cái gì đã mất tính đối xứng.
 

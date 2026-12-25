@@ -1,7 +1,7 @@
 ---
 title: Cặp electron lệch
 source: content/S14-bonding-and-structure/05-unequal-sharing/01-a-pair-that-leans.md
-source_hash: be1fa011
+source_hash: 6653b5f7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Bên trái, hai nguyên tử giống nhau, và cặp electron ở chính giữa.
 :::
 
 ::: informal (Trong sách này chúng tôi nói)
-*[Liên kết phân cực]{.idx}* là một cặp chung nằm gần một trong hai nguyên tử hơn. Cả hai hạt nhân vẫn kéo cả hai electron. Câu chuyện đầy đủ nằm ở @sec:bon-tug của tập P1.
+*[Liên kết phân cực]{.idx}* là một cặp chung nằm gần một trong hai nguyên tử hơn. Cả hai hạt nhân vẫn kéo cả hai electron. Câu chuyện đầy đủ nằm ở @sec:bon-tug.
 :::
 
 ## Một chút dương, một chút âm {#sec:une-a-little-plus}

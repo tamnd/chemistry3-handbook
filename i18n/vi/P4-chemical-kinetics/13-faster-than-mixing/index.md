@@ -1,7 +1,7 @@
 ---
 title: Nhanh hơn cả lúc trộn
 source: content/P4-chemical-kinetics/13-faster-than-mixing/index.md
-source_hash: 735d4feb
+source_hash: f6763f2a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Học xong chương này, bạn có thể:
 2. Một cân bằng toả nhiệt khi đi theo chiều thuận. Bạn làm nó ấm lên. Nó dời về phía nào?
 3. Hai chất, mỗi chất 1 mmol/L, phản ứng với nhau với $k = 1{,}0 \times 10^{3}$ L/(mol s). Chu kì bán huỷ đầu tiên dài bao lâu?
 
-Đây là các câu trả lời. Ở câu 1, với 4 mỗi giây, tức là *tổng* của cả hai (@der:req-return trong F1). Ở câu 2, nó dời ngược lại, về phía thu nhiệt (@sec:far-heat trong P2). Ở câu 3, đó là $1/(k[\mathrm{A}]_0)$ = 1 s (@der:fas-second-order trong P2). Nếu câu 1 khó với bạn, hãy đọc @der:req-return trước, vì Mục 2 dựa vào nó.
+Đây là các câu trả lời. Ở câu 1, với 4 mỗi giây, tức là *tổng* của cả hai (@der:req-return). Ở câu 2, nó dời ngược lại, về phía thu nhiệt (@sec:far-heat). Ở câu 3, đó là $1/(k[\mathrm{A}]_0)$ = 1 s (@der:fas-second-order). Nếu câu 1 khó với bạn, hãy đọc @der:req-return trước, vì Mục 2 dựa vào nó.
 
 ## Dự đoán
 

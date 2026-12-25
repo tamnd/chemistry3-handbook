@@ -1,7 +1,7 @@
 ---
 title: Một ion kim loại đi vòng tròn
 source: content/P4-chemical-kinetics/11-helpers/03-a-metal-ion-in-a-circle.md
-source_hash: 548dfe2b
+source_hash: 50eb8e7a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Còn bậc theo kim loại thì sao? Số đò gấp đôi chở số người g
 Tốc độ theo lượng kim loại, cả hai trục đi theo luỹ thừa của mười. Một vòng tròn có một ion thì có độ dốc bằng một. Nếu hai ion phải gặp nhau, độ dốc là hai. Nếu kim loại trốn trong các cặp, độ dốc giảm còn một nửa. Tính với các hằng số tự đặt ra.
 :::
 
-"Nhưng kim loại không tham gia, nó không có trong phương trình." Nó tham gia vào mỗi vòng. Nó không có trong phương trình vì nó trở về (@pit:cat-no-part trong P2).
+"Nhưng kim loại không tham gia, nó không có trong phương trình." Nó tham gia vào mỗi vòng. Nó không có trong phương trình vì nó trở về (@pit:cat-no-part).
 
 ::: check chk:a-metal-ion-in-a-circle
 1. Trong @ex:hel-circle, bạn tăng X lên mười lần. Bây giờ một vòng dài bao lâu? Với nhiều X hơn nữa, bạn đạt được nhiều nhất là bao nhiêu?

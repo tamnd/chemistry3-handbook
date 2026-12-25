@@ -5,7 +5,7 @@ title: A number for the pull
 Which atom pulls harder, carbon or bromine? In @sec:a-pair-that-leans you had to know such things. Now you get a table for it, in @fig:une-pauling-table. It has one number for each element, and you compare two of them.
 
 ::: informal (In this book we say)
-*[Electronegativity]{.idx}* is a number that says how strongly an atom pulls on the electrons that it shares. The number has no unit. The definition is in @def:pul-electronegativity of volume P1.
+*[Electronegativity]{.idx}* is a number that says how strongly an atom pulls on the electrons that it shares. The number has no unit. The definition is in @def:pul-electronegativity.
 :::
 
 ::: figure fig:une-pauling-table {fig=s14-05-pauling-table width=1}

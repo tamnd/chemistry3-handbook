@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử hydrogen
 source: content/Q1-quantum-chemistry/05-the-hydrogen-atom/index.md
-source_hash: fe1322a2
+source_hash: a28cf789
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Học xong chương này, bạn có thể:
 2. Hàm $\mathrm{e}^{-3x}$ có đạo hàm cấp hai. Đó là hàm nào?
 3. Bạn bóc một củ hành. Lớp vỏ ngoài có bán kính gấp đôi một lớp vỏ bên trong và dày bằng lớp ấy. Lượng hành ở lớp ngoài gấp mấy lần ở lớp trong?
 
-Đây là câu trả lời. Ở câu 1 có bốn nút, vì mỗi sóng trọn vẹn đi qua số không hai lần (Chương 2). Ở câu 2, đó là $9\,\mathrm{e}^{-3x}$, gấp chín lần chính hàm ấy. Ở câu 3, gấp bốn lần, vì diện tích mặt cầu tăng theo bình phương của bán kính (@sec:orb-dots-in-a-shell trong P1).
+Đây là câu trả lời. Ở câu 1 có bốn nút, vì mỗi sóng trọn vẹn đi qua số không hai lần (Chương 2). Ở câu 2, đó là $9\,\mathrm{e}^{-3x}$, gấp chín lần chính hàm ấy. Ở câu 3, gấp bốn lần, vì diện tích mặt cầu tăng theo bình phương của bán kính (@sec:orb-dots-in-a-shell).
 
 ## Dự đoán
 

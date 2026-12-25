@@ -1,7 +1,7 @@
 ---
 title: Một phân tử một mình
 source: content/P4-chemical-kinetics/09-a-molecule-alone/index.md
-source_hash: c103606e
+source_hash: 9ea1ee50
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Sau chương này bạn có thể:
 2. Trong phòng bạn, một phân tử nitơ bị va bao nhiêu lần trong một giây? Nó bay bao lâu giữa hai cú va chạm?
 3. Một mẫu radium được làm lạnh từ 20 °C xuống −200 °C. Chu kì bán huỷ của nó thay đổi thế nào?
 
-Đây là các câu trả lời. Ở câu 1, cái gì được tạo ra thì phải rời đi: $[\mathrm{B}] = r/(a + b)$ (@def:nev-steady-state). Ở câu 2, đó là khoảng $7 \times 10^9$ lần, và nó bay trong 0,14 ns (@ex:hit-one-molecule). Ở câu 3 thì không có gì xảy ra. Sự phân rã của một hạt nhân không hỏi đến nhiệt độ (@def:dec-radioactive-decay ở S13). Nếu câu 1 khó với bạn, hãy đọc Chương 6 trước. Chương này là chị em của nó.
+Đây là các câu trả lời. Ở câu 1, cái gì được tạo ra thì phải rời đi: $[\mathrm{B}] = r/(a + b)$ (@def:nev-steady-state). Ở câu 2, đó là khoảng $7 \times 10^9$ lần, và nó bay trong 0,14 ns (@ex:hit-one-molecule). Ở câu 3 thì không có gì xảy ra. Sự phân rã của một hạt nhân không hỏi đến nhiệt độ (@def:dec-radioactive-decay). Nếu câu 1 khó với bạn, hãy đọc Chương 6 trước. Chương này là chị em của nó.
 
 ## Dự đoán
 

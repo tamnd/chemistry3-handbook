@@ -9,7 +9,7 @@ Look at a large glass of sugar water on a table, at a fixed temperature and a fi
 ## A term for each substance {#sec:pot-open-account}
 
 ::: derivation der:pot-open-account (The Gibbs energy of a system with an open border) {lean="none: the total differential of F1, Chapter 6, with a name for each slope"}
-The state of a mixture of A and B is fixed by its temperature, its pressure and the two amounts. So $G$ is a function of four variables, $G(T, p, n_\mathrm{A}, n_\mathrm{B})$. A small change of all four at once is the sum of four slopes, each times its own small step (@der:var-total in volume F1):
+The state of a mixture of A and B is fixed by its temperature, its pressure and the two amounts. So $G$ is a function of four variables, $G(T, p, n_\mathrm{A}, n_\mathrm{B})$. A small change of all four at once is the sum of four slopes, each times its own small step (@der:var-total):
 $$ \mathrm{d}G = \left(\frac{\partial G}{\partial T}\right)_{p,n}\mathrm{d}T + \left(\frac{\partial G}{\partial p}\right)_{T,n}\mathrm{d}p + \left(\frac{\partial G}{\partial n_\mathrm{A}}\right)_{T,p,n_\mathrm{B}}\mathrm{d}n_\mathrm{A} + \left(\frac{\partial G}{\partial n_\mathrm{B}}\right)_{T,p,n_\mathrm{A}}\mathrm{d}n_\mathrm{B}. $$
 The first two slopes are taken with both amounts held fixed. That is a closed system, and Chapter 6 found them already: they are $-S$ and $V$. The last two are new. Each asks how much $G$ rises when a little of one substance is added and nothing else is changed. Give them the letters $\mu_\mathrm{A}$ and $\mu_\mathrm{B}$. Then
 $$ \mathrm{d}G = -S\,\mathrm{d}T + V\,\mathrm{d}p + \mu_\mathrm{A}\,\mathrm{d}n_\mathrm{A} + \mu_\mathrm{B}\,\mathrm{d}n_\mathrm{B}. $$

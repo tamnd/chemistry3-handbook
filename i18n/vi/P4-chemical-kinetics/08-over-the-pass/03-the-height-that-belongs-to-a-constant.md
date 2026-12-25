@@ -1,7 +1,7 @@
 ---
 title: Độ cao ứng với một hằng số
 source: content/P4-chemical-kinetics/08-over-the-pass/03-the-height-that-belongs-to-a-constant.md
-source_hash: edbc6a3b
+source_hash: 9acb57b2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Những giá trị khác cũng ra như thế.
 | 1 thế kỉ | 127,2 |
 | tuổi của Trái Đất | 171,0 |
 
-Mỗi thừa số một nghìn trong thời gian tốn 17,1 kJ/mol, ba bậc thang 5,7 (@sec:hil-factor ở O1). Nếu bạn biết chu kì bán huỷ chứ không phải thời gian đợi trung bình thì $k = \ln 2/t_{1/2}$, và độ cao lớn hơn $RT\ln(1/\ln 2) = 0{,}9$ kJ/mol. Với chu kì bán huỷ một giờ, nó là 94,2 kJ/mol.
+Mỗi thừa số một nghìn trong thời gian tốn 17,1 kJ/mol, ba bậc thang 5,7 (@sec:hil-factor). Nếu bạn biết chu kì bán huỷ chứ không phải thời gian đợi trung bình thì $k = \ln 2/t_{1/2}$, và độ cao lớn hơn $RT\ln(1/\ln 2) = 0{,}9$ kJ/mol. Với chu kì bán huỷ một giờ, nó là 94,2 kJ/mol.
 :::
 
 Từ một giây đến tuổi của Trái Đất chưa đến 100 kJ/mol. Đó là lí do vì sao một sai lầm nhỏ trong độ cao tính được là một sai lầm lớn trong tốc độ. Một sai số 5,7 kJ/mol, nhỏ khi đặt cạnh bất kì liên kết nào, là một thừa số mười.

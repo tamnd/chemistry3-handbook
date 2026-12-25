@@ -1,7 +1,7 @@
 ---
 title: Một trạng thái nói gì
 source: content/Q1-quantum-chemistry/03-states-and-operators/01-what-a-state-says.md
-source_hash: 3a932700
+source_hash: fb4884a0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Mức 2 của một cái hộp, nhìn một lần, một trăm lần và mười
 Sáu mươi chấm, chia vào hai mươi dải, đặt cạnh điều mà hàm sóng nói. Trên trang web, bạn ném thêm electron và thấy các cột tiến đến đường cong chậm đến đâu.
 :::
 
-Các cột tiến đến đường cong chậm đến đâu? Nếu theo xác suất một dải có 100 chấm thì bạn gặp 100, thêm bớt chừng 10. Đó là quy tắc căn bậc hai, và nó đúng cho cả đồng xu lẫn electron (@sec:cha-one-place trong F1). Muốn hình đẹp hơn mười lần, bạn cần số electron gấp một trăm.
+Các cột tiến đến đường cong chậm đến đâu? Nếu theo xác suất một dải có 100 chấm thì bạn gặp 100, thêm bớt chừng 10. Đó là quy tắc căn bậc hai, và nó đúng cho cả đồng xu lẫn electron (@sec:cha-one-place). Muốn hình đẹp hơn mười lần, bạn cần số electron gấp một trăm.
 
 ::: figure fig:ope-three-views-one-electron {fig=q1-03-three-views-one-electron width=0.95}
 Ba cách nhìn một electron ở sau hai khe: bạn thấy gì, một chấm trên màn; ta tính bằng gì, một sóng có vân sọc trong bình phương của nó; và kí hiệu nói gì, một diện tích là một xác suất.

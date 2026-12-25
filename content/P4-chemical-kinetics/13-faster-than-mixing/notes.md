@@ -18,7 +18,7 @@ After a flash a whole hall of molecules claps in step, and we see what all do to
 
 ## Where it goes
 
-The limit of meetings in water is the matter of Chapter 12. Chapter 14 has reactions that do not come home by the shortest way. For mixtures with several steps there are several times, and the way to them goes over a matrix (@der:eig-chain in F1); P17 takes this up. P5 tells why a bond has a colour, P9 what light does with a molecule, and P24 follows a packet on its curve. B1 and B6 use the stopped flow every day.
+The limit of meetings in water is the matter of Chapter 12. Chapter 14 has reactions that do not come home by the shortest way. For mixtures with several steps there are several times, and the way to them goes over a matrix (@der:eig-chain); P17 takes this up. P5 tells why a bond has a colour, P9 what light does with a molecule, and P24 follows a packet on its curve. B1 and B6 use the stopped flow every day.
 
 ## Other books
 

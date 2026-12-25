@@ -34,7 +34,7 @@ After this chapter you can:
 2. In the chain of question 1, let $k_2$ be a hundred times as large as $k_1$. How long do you have to wait for the first molecule of C, a long time or a short one? Which constant do you see when you follow C?
 3. What is an elementary step, and what can you say about its rate law?
 
-The answers are these. In question 1 it is $k_1[\mathrm{A}] - k_2[\mathrm{B}]$: what comes minus what goes (@def:req-consecutive in F1, Chapter 7). In question 2 a B becomes C almost as soon as it is there, so C follows the first step, and you see $k_1$ (@der:fas-slow-step in P2, Chapter 6). In question 3 it is one event between the particles on its left side, and its orders are the numbers of these particles (@def:fas-elementary-step in P2). If question 1 was hard, read @sec:req-bookkeeping first. It takes a quarter of an hour, and this chapter uses it on every page.
+The answers are these. In question 1 it is $k_1[\mathrm{A}] - k_2[\mathrm{B}]$: what comes minus what goes (@def:req-consecutive, Chapter 7). In question 2 a B becomes C almost as soon as it is there, so C follows the first step, and you see $k_1$ (@der:fas-slow-step, Chapter 6). In question 3 it is one event between the particles on its left side, and its orders are the numbers of these particles (@def:fas-elementary-step). If question 1 was hard, read @sec:req-bookkeeping first. It takes a quarter of an hour, and this chapter uses it on every page.
 
 ## Predict
 

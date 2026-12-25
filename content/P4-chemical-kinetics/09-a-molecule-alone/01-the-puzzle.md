@@ -8,7 +8,7 @@ A single step of one molecule: this is the simplest thing that a molecule can do
 In a **unimolecular reaction** one molecule changes by itself, over its own pass. It falls apart, or its atoms take a new order. No other molecule is part of what goes over the pass.
 :::
 
-The word speaks about an *event*, and "order one" speaks about a *measurement* (@def:fas-order in P2). The two often come together, and this chapter asks when they do not.
+The word speaks about an *event*, and "order one" speaks about a *measurement* (@def:fas-order). The two often come together, and this chapter asks when they do not.
 
 ## What order one says {#sec:alo-order-one}
 
@@ -31,7 +31,7 @@ The constants of 1921 against the start pressure, each divided by the mean of it
 
 (You know from Chapter 6 that this decay has three steps behind it. In 1921 nobody knew it, and everybody took it for a single step. Let us think with them for a while. The puzzle is the same for the first step, the opening, and @sec:alo-why-so-late comes back to the difference.)
 
-Order one tells you how each molecule spends its time. In every second each one has the same small chance to go, and it does not matter how long it has waited. The mean wait is $1/k$ (@eq:req-mean-time in F1). At 25 °C this is 8 hours.
+Order one tells you how each molecule spends its time. In every second each one has the same small chance to go, and it does not matter how long it has waited. The mean wait is $1/k$ (@eq:req-mean-time). At 25 °C this is 8 hours.
 
 ## A nucleus and a molecule {#sec:alo-nucleus-molecule}
 

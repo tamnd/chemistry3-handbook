@@ -34,7 +34,7 @@ After this chapter you can:
 2. Two groups measured one length: 10.0 ± 0.1 cm and 10.6 ± 0.2 cm. Is the best value from both nearer to the first or to the second?
 3. A quantity loses 9 percent of itself in each minute. Which plot turns its curve into a straight line?
 
-The answers are these. In question 1 a residual is the reading minus the value on the line, and the sum is that of their squares (@eq:fit-sum-of-squares in F3, Chapter 9). In question 2 it is nearer to the first. The weights are $1/u^2$, so the first counts four times as much, and the mean is 10.12 cm (@def:man-weighted-mean). In question 3 it is the logarithm against the time (P2, Chapter 6). If question 1 was hard, read @sec:fit-what-to-write first. We use the same tools here, and we ask when they mislead us.
+The answers are these. In question 1 a residual is the reading minus the value on the line, and the sum is that of their squares (@eq:fit-sum-of-squares, Chapter 9). In question 2 it is nearer to the first. The weights are $1/u^2$, so the first counts four times as much, and the mean is 10.12 cm (@def:man-weighted-mean). In question 3 it is the logarithm against the time (P2, Chapter 6). If question 1 was hard, read @sec:fit-what-to-write first. We use the same tools here, and we ask when they mislead us.
 
 ## Predict
 

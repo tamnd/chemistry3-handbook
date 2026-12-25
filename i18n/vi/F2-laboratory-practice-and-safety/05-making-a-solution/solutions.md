@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-laboratory-practice-and-safety/05-making-a-solution/solutions.md
-source_hash: 6dcc06a2
+source_hash: 6e591050
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

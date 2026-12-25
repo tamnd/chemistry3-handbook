@@ -6,7 +6,7 @@ Everything in a box stands. But the electrons of the two slits came from somewhe
 
 ## A sine will not do {#sec:ope-sine-will-not-do}
 
-Take an electron with the energy 1 eV on a flat floor. Its wavelength comes from @eq:orb-de-broglie in P1, and it is 1.226 nm. So let us write a sine with this wavelength. Its bend divided by its height is right, and it solves the wave equation.
+Take an electron with the energy 1 eV on a flat floor. Its wavelength comes from @eq:orb-de-broglie, and it is 1.226 nm. So let us write a sine with this wavelength. Its bend divided by its height is right, and it solves the wave equation.
 
 Now square it. The square has hills and nodes, and between two nodes lies 0.61 nm. That would mean that the electron is never found at certain places of its empty tube. Why there? One place in the tube is like any other. The function of an electron that flies freely should have a square that is *flat*.
 
@@ -18,7 +18,7 @@ F1 has such a pair. At each place $\cos^2 + \sin^2 = 1$. So give the wave two he
 
 ## A row of clock hands {#sec:ope-clock-hands}
 
-Two numbers at each place are one complex number (@def:wav-complex in F1). Draw it as a hand of a clock: the first number to the right, the second one upward. As you walk along the line, the hand turns, and its length never changes (@fig:ope-clock-hands-along-a-line). After one wavelength it has turned once.
+Two numbers at each place are one complex number (@def:wav-complex). Draw it as a hand of a clock: the first number to the right, the second one upward. As you walk along the line, the hand turns, and its length never changes (@fig:ope-clock-hands-along-a-line). After one wavelength it has turned once.
 
 ::: figure fig:ope-clock-hands-along-a-line {fig=q1-03-clock-hands-along-a-line width=1}
 A wave that travels, at one moment. At each place stands a hand. All hands are equally long, and each one is turned a little more than its left neighbour.
@@ -51,7 +51,7 @@ $$ \hat p = -\mathrm{i}\hbar\,\frac{\mathrm{d}}{\mathrm{d}x}. $$ {#eq:ope-moment
 Its eigenfunctions are the waves $\mathrm{e}^{\mathrm{i}kx}$, and their eigenvalues are $\hbar k$.
 :::
 
-What did we put in? Only $p = h/\lambda$, the relation that Davisson and Germer tested with a crystal of nickel (@xp:orb-nickel in P1). The rest was writing.
+What did we put in? Only $p = h/\lambda$, the relation that Davisson and Germer tested with a crystal of nickel (@xp:orb-nickel). The rest was writing.
 
 Does it agree with what we have? The energy of motion is $p^2/2m$. Let $\hat p$ act twice: $(-\mathrm{i}\hbar)^2 = -\hbar^2$, so $\hat p^2 = -\hbar^2\,\mathrm{d}^2/\mathrm{d}x^2$. Divide by $2m_\mathrm{e}$, and there is $\hat T$ of @eq:ope-hamiltonian. The minus sign that looked so odd in Chapter 2 is the square of an i.
 
@@ -87,7 +87,7 @@ Now you also know what the pair on the ring was. In Chapter 2 you could draw $j 
 
 ## The hand turns in time {#sec:ope-time}
 
-A row of hands at one moment is a picture. When does it run? It runs when all hands turn with time. For a photon the energy fixes the frequency, $E = h\nu$ (@eq:lin-photon in P1). Louis de Broglie took the same rule for the electron. So the hand of an electron with the energy $E$ turns $E/h$ times in a second. For 1 eV that is $2.42\times10^{14}$ times, and one turn takes 4.14 fs.
+A row of hands at one moment is a picture. When does it run? It runs when all hands turn with time. For a photon the energy fixes the frequency, $E = h\nu$ (@eq:lin-photon). Louis de Broglie took the same rule for the electron. So the hand of an electron with the energy $E$ turns $E/h$ times in a second. For 1 eV that is $2.42\times10^{14}$ times, and one turn takes 4.14 fs.
 
 A hand that turns clockwise with time and against the clock along $x$ is
 $$ \Psi = \mathrm{e}^{\mathrm{i}(kx - \omega t)}, \qquad E = \hbar\omega. $$ {#eq:ope-running-in-time}

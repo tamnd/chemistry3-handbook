@@ -75,4 +75,4 @@ Round $\Delta H^\ddagger$ to 101 and $\Delta S^\ddagger$ to 10, as their errors 
 
 **What the data rule out.** A height of 97 or 100 kJ/mol at 25 °C. Also a tight pass, −30 J/(K mol) or below.
 
-**What they cannot tell.** The sign of the entropy, if you ask for 95 percent. And they do not tell whether one molecule goes over one pass. A line of Eyring can be drawn for every reaction, also for one with four steps. The heights then belong to no pass at all. For this gas we know that there is more than one step (@mech:fas-n2o5 in P2).
+**What they cannot tell.** The sign of the entropy, if you ask for 95 percent. And they do not tell whether one molecule goes over one pass. A line of Eyring can be drawn for every reaction, also for one with four steps. The heights then belong to no pass at all. For this gas we know that there is more than one step (@mech:fas-n2o5).

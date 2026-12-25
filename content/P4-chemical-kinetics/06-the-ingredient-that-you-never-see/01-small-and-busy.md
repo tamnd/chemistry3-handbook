@@ -31,13 +31,13 @@ Nothing in this derivation knows about loaves. @fig:nev-stock-is-flow-times-stay
 Two come in each minute, in all three pictures. They stay for half a minute, for two minutes, for five. So 1, 4 and 10 are there on the average.
 :::
 
-Now put molecules in the place of the loaves. A turns into B, and B turns into C. The flow into B is $k_1[\mathrm{A}]$. How long does a B stay? Each B has the chance $k_2$ in each unit of time to leave, so its mean stay is $1/k_2$ (@eq:req-mean-time in F1). If the flow does not change much during one stay, then @eq:nev-stock says
+Now put molecules in the place of the loaves. A turns into B, and B turns into C. The flow into B is $k_1[\mathrm{A}]$. How long does a B stay? Each B has the chance $k_2$ in each unit of time to leave, so its mean stay is $1/k_2$ (@eq:req-mean-time). If the flow does not change much during one stay, then @eq:nev-stock says
 $$ [\mathrm{B}] \approx k_1[\mathrm{A}] \times \frac{1}{k_2}. $$ {#eq:nev-first-stock}
 
 That is the formula of F1 for a substance that nearly hides (@eq:req-steady), and now you can read it without any algebra. There is little B because it leaves fast, and for no other reason. The words "during one stay" are the condition, and the next section turns them into a number.
 
 ::: example ex:nev-no3-stay (How long does NO3 live?)
-Dinitrogen pentoxide falls apart in steps, and $\ce{NO3}$ is one of the hidden substances on the way (@mech:fas-n2o5 in P2). It meets an $\ce{NO2}$ and closes to $\ce{N2O5}$ again. At 25 °C, in nitrogen at 1 bar, this has the constant $\qty{7.5e8}{L/(mol s)}$, computed from the evaluated constants of [@atkinson2004, page 1589]. Let there be 1.0 mmol/L of $\ce{NO2}$ and as much $\ce{N2O5}$. *How long does an $\ce{NO3}$ stay, and how much of it is there?*
+Dinitrogen pentoxide falls apart in steps, and $\ce{NO3}$ is one of the hidden substances on the way (@mech:fas-n2o5). It meets an $\ce{NO2}$ and closes to $\ce{N2O5}$ again. At 25 °C, in nitrogen at 1 bar, this has the constant $\qty{7.5e8}{L/(mol s)}$, computed from the evaluated constants of [@atkinson2004, page 1589]. Let there be 1.0 mmol/L of $\ce{NO2}$ and as much $\ce{N2O5}$. *How long does an $\ce{NO3}$ stay, and how much of it is there?*
 
 *Stay.* The chance to be caught is $7.5 \times 10^{8} \times 1.0 \times 10^{-3} = 7.5 \times 10^{5}$ per second, so the mean stay is $\qty{1.3e-6}{s}$, a little more than a millionth of a second.
 

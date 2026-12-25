@@ -2,7 +2,7 @@
 title: An enzyme that is full
 ---
 
-Now the yeast. What foams in the cup is the work of *catalase*, an enzyme. That is a protein with a pocket, and in the pocket a molecule of peroxide falls apart (@sec:cat-pocket in P2). You know the shape of its law from there: steep at first, then flatter, then nearly level. Here you learn three more things. Where does the law come from, step by step? When is it *fair* to use it? And how do you get two good numbers out of points that scatter?
+Now the yeast. What foams in the cup is the work of *catalase*, an enzyme. That is a protein with a pocket, and in the pocket a molecule of peroxide falls apart (@sec:cat-pocket). You know the shape of its law from there: steep at first, then flatter, then nearly level. Here you learn three more things. Where does the law come from, step by step? When is it *fair* to use it? And how do you get two good numbers out of points that scatter?
 
 ## Two steps and one pocket {#sec:hel-one-pocket}
 

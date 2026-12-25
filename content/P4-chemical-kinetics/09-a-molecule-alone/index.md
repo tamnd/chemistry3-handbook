@@ -43,7 +43,7 @@ After this chapter you can:
 2. How often is a molecule of nitrogen in your room hit in one second? How long does it fly between two hits?
 3. A sample of radium is cooled from 20 °C to −200 °C. What happens to its half-life?
 
-The answers are these. In question 1, what is made must leave: $[\mathrm{B}] = r/(a + b)$ (@def:nev-steady-state). In question 2 it is about $7 \times 10^9$ times, and it flies for 0.14 ns (@ex:hit-one-molecule). In question 3 nothing happens. A decay of a nucleus does not ask for the temperature (@def:dec-radioactive-decay in S13). If question 1 was hard, read Chapter 6 first. This chapter is its sister.
+The answers are these. In question 1, what is made must leave: $[\mathrm{B}] = r/(a + b)$ (@def:nev-steady-state). In question 2 it is about $7 \times 10^9$ times, and it flies for 0.14 ns (@ex:hit-one-molecule). In question 3 nothing happens. A decay of a nucleus does not ask for the temperature (@def:dec-radioactive-decay). If question 1 was hard, read Chapter 6 first. This chapter is its sister.
 
 ## Predict
 

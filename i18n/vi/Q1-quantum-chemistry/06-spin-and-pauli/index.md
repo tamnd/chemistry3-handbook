@@ -1,7 +1,7 @@
 ---
 title: Spin và Pauli
 source: content/Q1-quantum-chemistry/06-spin-and-pauli/index.md
-source_hash: d4f53015
+source_hash: 94d23af1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Học xong chương này, bạn có thể:
 3. Hãy tính $\begin{vmatrix} 2 & 3 \\ 4 & 5 \end{vmatrix}$. Nếu bạn đổi chỗ hai hàng thì sao?
 4. Một electron trong nguyên tử có bốn con số nào?
 
-Đây là các câu trả lời. Câu 1: các xác suất là bình phương của các phần góp, 0,36 và 0,64 (Chương 3). Câu 2: nút nằm ở chính giữa, một phía mang dấu cộng và phía kia mang dấu trừ (Chương 2). Câu 3: $2 \times 5 - 3 \times 4 = -2$, và khi đổi chỗ hai hàng thì được $+2$ (@eq:eig-determinant trong F1). Hãy nhớ kĩ sự đổi dấu này. Câu 4: đó là $n$, $\ell$, $m_\ell$ và $m_s$ (@sec:orb-two-in-one trong P1).
+Đây là các câu trả lời. Câu 1: các xác suất là bình phương của các phần góp, 0,36 và 0,64 (Chương 3). Câu 2: nút nằm ở chính giữa, một phía mang dấu cộng và phía kia mang dấu trừ (Chương 2). Câu 3: $2 \times 5 - 3 \times 4 = -2$, và khi đổi chỗ hai hàng thì được $+2$ (@eq:eig-determinant). Hãy nhớ kĩ sự đổi dấu này. Câu 4: đó là $n$, $\ell$, $m_\ell$ và $m_s$ (@sec:orb-two-in-one).
 
 ## Dự đoán
 

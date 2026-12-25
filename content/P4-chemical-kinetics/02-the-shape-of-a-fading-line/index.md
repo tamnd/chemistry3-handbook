@@ -35,7 +35,7 @@ After this chapter you can:
 2. A substance of order one has a half-life of 8 minutes. How much is left after 24 minutes?
 3. Solve $\mathrm{d}c/\mathrm{d}t = -kc$ by bringing each variable to its own side.
 
-The answers are these. In question 1 it is $\ln c$ for order one and $1/c$ for order two (@sec:fas-fingerprints in P2). In question 2 it is an eighth. In question 3 you get $\mathrm{d}c/c = -k\,\mathrm{d}t$, and then $\ln c - \ln c_0 = -kt$ (@sec:req-separate in F1). If question 1 was new, read @sec:the-shape-of-the-curve first. We use its table and do not derive it again.
+The answers are these. In question 1 it is $\ln c$ for order one and $1/c$ for order two (@sec:fas-fingerprints). In question 2 it is an eighth. In question 3 you get $\mathrm{d}c/c = -k\,\mathrm{d}t$, and then $\ln c - \ln c_0 = -kt$ (@sec:req-separate). If question 1 was new, read @sec:the-shape-of-the-curve first. We use its table and do not derive it again.
 
 ## Predict
 
