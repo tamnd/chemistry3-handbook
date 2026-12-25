@@ -1,0 +1,11 @@
+key: wikipediahydrogenstorage2026
+type: web
+title: "Hydrogen storage"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Hydrogen_storage
+accessed: 2026-12-24
+open: true
+note: "Read for the mass share of hydrogen in the full tank of a car of 2014."
+uses:
+  P7/13: "The share of hydrogen in the mass of a full tank."
