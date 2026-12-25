@@ -22,7 +22,7 @@ Start with something that you can hear.
 A glass that rings, and the same glass with a finger on it, in three views: what you do, how the swing dies, and which tones are in the sound. Computed for one tone of 1000 Hz whose swing falls to 1/e in 0.5 s and in 0.02 s.
 :::
 
-A glass that nobody touches rings long, and its tone is one clean peak. Put a finger on it and the tone dies at once. It is the same glass, and the peak is where it was. But now it is a broad hill (@fig:wid-short-ring). Nothing is wrong with the microphone. *A short sound has no exact tone.* The first section says why, and the rest of the chapter is what happens when molecules play the part of the finger.
+A glass that nobody touches rings long, and its tone is one clean peak. Put a finger on it and the tone dies at once. It is the same glass, and the peak is where it was. But now it is a broad hill (@fig:wid-short-ring). Nothing is wrong with the microphone. *A short sound has no exact tone.* (Do not try it yet. The lab in @sec:wid-glass-question says which glass is safe and how to tap it.) The first section says why, and the rest of the chapter is what happens when molecules play the part of the finger.
 
 ## Goals
 
