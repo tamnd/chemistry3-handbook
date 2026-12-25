@@ -40,4 +40,4 @@ The report of 1960 is free to read. It has bands of other gases, and those of ca
 2. A friend fits a band and gets a perfect curve and a wrong length. What should a paper print beside a fit, so that a reader can notice such a thing?
 3. A camera at a chimney measures the gas from far away. Which gases can it see by their bands, and which ones can it never see? (Think of nitrogen.)
 
-And one thing to look at. The two hills of this band are the crowd of Chapter 3, seen twice. Lay a small mirror upright into the hole of @fig:hcl-opening. How like is the picture in the mirror to the hill behind it, and where is it not like?
+And one thing to look at. The two hills of this band are the crowd of Chapter 3, seen twice. Away from sunlight, stand a small mirror upright in the hole of @fig:hcl-opening. How like is the picture in the mirror to the hill behind it, and where is it not like?

@@ -28,7 +28,7 @@ The reduced masses are 0.979593 u for H³⁵Cl and 0.981077 u for H³⁷Cl.
 2. **The hole.** Compute the distance from each light line to the next. One distance is twice as large as the others. There is the middle.
 3. **Letters.** Give each line its letter and its number. The first one to the right of the hole is R(0), the first one to the left is P(1).
 4. **Differences.** Compute $\tilde\nu_\mathrm{R}(J-1) - \tilde\nu_\mathrm{P}(J+1)$ for $J$ = 1 to 9 and $\tilde\nu_\mathrm{R}(J) - \tilde\nu_\mathrm{P}(J)$ for $J$ = 1 to 8.
-5. **Divide** each difference by $4(J + \tfrac12)$. Every result is nearly the constant, and it falls slowly with $J$.
+5. **Divide.** Take each difference and divide it by $4(J + \tfrac12)$. Every result is nearly the constant, and it falls slowly with $J$.
 6. **Two lines.** Plot the results against $(J+\tfrac12)^2$, both sets on one sheet. Take 10.05 to 10.45 for the upright axis. Draw the best straight line through each set, and read where it starts, at zero. These are $\tilde B_0$ and $\tilde B_1$. On a computer, let the table do the fit.
 7. **To the floor.** Compute $\tilde\alpha_\mathrm{e}$ and $\tilde B_\mathrm{e}$ with @eq:hcl-back-to-floor, and then $R_\mathrm{e}^2 = 168{,}576/(m_\mathrm{r}\tilde B_\mathrm{e})$.
 8. **The middle and the stiffness.** R(0) stands $2\tilde B_1$ above the middle, and P(1) stands $2\tilde B_0$ below it. Compute the middle in both ways. Then compute $k$ as in @ex:hcl-stiffness.
