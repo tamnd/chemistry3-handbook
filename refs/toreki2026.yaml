@@ -1,0 +1,12 @@
+key: toreki2026
+type: web
+authors: [Rob Toreki]
+title: "Fluxionality"
+year: 2026
+publisher: The Organometallic HyperTextBook
+url: https://www.ilpi.com/organomet/fluxional.html
+accessed: 2026-12-24
+open: true
+note: "Read for the hydrogen atoms of cyclohexane: exchanged at room temperature, two separate signals at -90 degrees Celsius. The year is the year in which we read the page."
+uses:
+  F7/14: "The one and the two lines of cyclohexane."
