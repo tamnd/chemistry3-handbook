@@ -43,7 +43,7 @@ The loose share of the mass after the gel point for units with three equal arms.
 :::
 
 ::: exercise exr:gel-older-too-high {level=2 kind=derivation}
-Units have $f$ equal arms. Show that the older estimate $2/f$ is above $1/(f-1)$ for each $f$ above 2. How large is the number average at the gel point? Test your formula with $f = 3$. What does it say for a very large $f$, and what does this mean in words?
+Units have $f$ equal arms. Show that the older estimate $2/f$ is above $1/(f-1)$ for each $f$ above 2. How large is the number average at the gel point? Test your formula with $f = 3$. What does it say when $f$ grows without end, and what does this mean in words?
 :::
 
 ::: exercise exr:gel-two-samples-swell {level=2 kind=context views=true}
@@ -60,46 +60,22 @@ Two pieces of a net are made from the same chains, and each has a mass of \qty{1
 Derive the loose share for units with *four* equal arms. Begin with one arm, as in @der:gel-loose-share. Show that the chance $u$ follows from $p\,u^2 + p\,u = 1 - p$. Where does the net begin? How large is the loose share at $p = 0.5$? Compare with three arms at the same conversion.
 :::
 
-::: hint exr:gel-loose-share-of-four
-With three further arms the equation is $u = (1-p) + p\,u^3$. One root is $u = 1$. Divide by $u - 1$. At the gel point the other root is also 1.
-:::
-
 ::: exercise exr:gel-six-arm-drop {level=3 kind=computation}
 A mixture of units with two arms gives lines only. Somebody adds a little of a unit with six arms. All arms can join with each other. Let $\rho$ be the share of all *arms* that sit on units with six arms. Show that the gel point is at $p\,(1 + 4\rho) = 1$. Compute it for 1, 5 and 10 percent. How many molecules with two arms stand beside one with six arms at 5 percent? Why does such a small guest have such a large effect?
-:::
-
-::: hint exr:gel-six-arm-drop
-You come into a unit by one of its arms. The chance that this unit has six arms is the share of the *arms*, $\rho$, and not the share of the molecules. How many arms lead on in each case?
 :::
 
 ::: exercise exr:gel-knots-in-a-band {level=3 kind=estimation}
 **Count the chains.** A rubber band has a mass of \qty{1}{g}. Between two knots there are about 100 units of $\ce{C5H8}$. Four pieces of chain meet at each knot. How many pieces are in the band, and how many knots? Forget the sulfur and the loose ends. Before you compute, guess: are there more knots in the band than grains of sand in a truck?
 :::
 
-::: hint exr:gel-knots-in-a-band
-Compute the molar mass of one piece first. Each piece has two ends, and four ends make one knot. A grain of sand has a mass of about \qty{1}{mg}, and a truck carries about \qty{10000}{kg}.
-:::
-
 ::: exercise exr:gel-no-net-below {level=3 kind=derivation}
 Knots with $f$ arms meet a partner with two arms. Show that no net can form when the balance $s$ is below $1/(f-1)$. Do it twice: once from @eq:gel-critical-partner, and once with a count for the end of the reaction, when all scarce arms have reacted and the *knots* are the scarce ones. Test with $f = 4$: how many partners has each knot at this border, and what do the finished molecules look like?
-:::
-
-::: hint exr:gel-no-net-below
-At the border $sp^2(f-1) = 1$ with $p = 1$. For the picture think of knots whose arms all hold a partner. Of the far ends of the partners only a share $s$ holds a next knot.
 :::
 
 ::: exercise exr:gel-how-much-thinner {level=3 kind=computation}
 A maker wants a thick liquid and no gel. Her units with three arms react until 90 percent of all arms have reacted. She thins them with units that have two arms, and all arms can join with each other. How many units with two arms does she need for each unit with three? What happens if the reaction goes to 95 percent by mistake?
 :::
 
-::: hint exr:gel-how-much-thinner
-Use the same step as in @exr:gel-six-arm-drop with three arms in the place of six. You find the share of the arms first. Then turn it into numbers of molecules.
-:::
-
 ::: exercise exr:gel-apart-again {level=3 kind=context}
-**A net that can be undone.** The mixture of @sec:gel-one-measured is a gel at \qty{70}{\celsius}. When it was heated slowly, the paper found the border between gel and liquid near \qty{97}{\celsius}. Explain with $p$ and $p_\mathrm{c}$ what happens in the heat. Is any chain cut? What would a chemist gain if a tyre were such a net? What would go wrong on a hot road? Compare with a cured glue and with a dessert.
-:::
-
-::: hint exr:gel-apart-again
-Each link opens and closes all the time. The share of closed links, $p$, is an equilibrium. The link gives off heat when it forms. What does warming do to it?
+**A net that can be undone.** The mixture of @sec:gel-one-measured is a gel at 70 °C. When it was heated slowly, the paper found the border between gel and liquid near 97 °C. Explain with $p$ and $p_\mathrm{c}$ what happens in the heat. Is any chain cut? What would a chemist gain if a tyre were such a net? What would go wrong on a hot road? Compare with a cured glue and with a dessert.
 :::

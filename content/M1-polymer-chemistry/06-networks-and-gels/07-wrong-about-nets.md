@@ -18,7 +18,7 @@ For lines this is nearly true: a long chain needs a conversion near 100 percent.
 The share of the mass in the net against the conversion, for knots with four arms and a partner. Left: the wrong picture, a step at 100 percent. Right: the count of arms.
 :::
 
-::: misconception mis:gel-thick-liquid (A gel is a very thick liquid)
+::: misconception mis:gel-thick-liquid (A gel is a thick liquid)
 *"Honey is thick, a gel is thicker. In the end each of them flows, one only has to wait."*
 
 Honey takes the form of its cup, and it needs minutes. A thicker liquid needs hours or years. But no molecule in it is held for good. In a net with bonds each part is tied to all others, and a small push only bends it. When the push ends, it goes back (@fig:gel-error-gel-is-thick-liquid). Near the gel point the thickness grows without a limit (@sec:gel-what-flows). So the step from the one to the other is a change of kind and not a larger number.

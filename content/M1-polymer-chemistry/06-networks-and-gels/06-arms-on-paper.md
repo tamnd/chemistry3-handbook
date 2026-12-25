@@ -50,7 +50,7 @@ Do your own work first. This is ours, counted by a program. No person has done t
 | dots in generation 3 | 10 | 10.8 | 57 | 58.8 |
 | dots in generation 4 | 7 | 6.5 | 77 | 82.3 |
 
-Table: Twenty trees with each chance, from the digits of @fig:flr-lab-digits-sheet, and the mean of very many trees by the count.
+Table: Twenty trees with each chance, from the digits of @fig:flr-lab-digits-sheet, and the mean that the count gives for endless trials.
 
 ::: figure fig:gel-lab-twenty-trees {fig=m1-06-lab-twenty-trees width=1}
 The dots in each generation for all 20 trees together. Bars: from the digits. Marks: by the count. Left $p = 0.3$, right $p = 0.7$.

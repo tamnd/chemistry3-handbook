@@ -76,7 +76,7 @@ You see this word in three views in @fig:gel-three-views-of-a-net. The clear blo
 A net in three views: a block that keeps its shape, chains that meet at knots, and one knot. The way through the net from wall to wall is marked. The sizes are not to scale.
 :::
 
-A line of 1000 units is long, but it is one of very many molecules in the glass, and they slide past each other. A net is different. You cannot pull one part away without pulling the rest. This is why it does not flow.
+A line of 1000 units is long, but it is one of countless molecules in the glass, and they slide past each other. A net is different. You cannot pull one part away without pulling the rest. This is why it does not flow.
 
 ::: figure fig:gel-check-how-many-arms {fig=m1-06-check-how-many-arms width=1}
 Four molecules, A to D. A and B meet an acid. C meets an epoxide. D meets an alcohol.

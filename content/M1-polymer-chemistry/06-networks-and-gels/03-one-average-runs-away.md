@@ -38,13 +38,13 @@ Three-armed units join with each other. How do the averages change on the last t
 *Look at the last two lines.* Less than one arm in a hundred has reacted between them. The mass average is ten times larger, and the number average has hardly moved.
 :::
 
-How can both be true? Most molecules are still single units and pairs. They are many, and the number average listens to them. A few molecules have become very large. They are few, but they hold a part of the mass that counts, and the mass average listens to these.
+How can both be true? Most molecules are still single units and pairs. They are many, and the number average listens to them. A few molecules have become giants. They are few, but they hold a part of the mass that counts, and the mass average listens to these.
 
 At the gel point the *chance* that a marked unit sits in the giant is still zero. Only the mean size has lost its limit.
 
 ## One giant and many small ones {#sec:gel-giant}
 
-What does the crowd look like just after the point? We let a program join 3000 units with three arms by chance. At $p = 0.40$ the largest molecule had 43 units. At $p = 0.55$ it had 1399, nearly half of all, and the second one had only 35 (@fig:gel-giant-among-small).
+What does the crowd look like shortly after the point? We let a program join 3000 units with three arms by chance. At $p = 0.40$ the largest molecule had 43 units. At $p = 0.55$ it had 1399, nearly half of all, and the second one had only 35 (@fig:gel-giant-among-small).
 
 ::: figure fig:gel-giant-among-small {fig=m1-06-giant-among-small width=1}
 The ten largest molecules among 3000 units with three arms, at three conversions. At 0.4 and at 0.5 they are a family. At 0.55 one of them has eaten the others. Simulated.

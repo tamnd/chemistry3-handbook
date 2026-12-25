@@ -80,7 +80,7 @@ The two readings on the curve of the problem. Computed.
 ::: solution exr:gel-older-too-high
 Both denominators are positive for $f > 2$. So $2/f > 1/(f-1)$ says the same as $2(f-1) > f$, and this is $f > 2$. At the gel point
 $$ X_\mathrm{n} = \frac{1}{1 - \frac f2\cdot\frac{1}{f-1}} = \frac{2(f-1)}{f-2}. $$
-For $f = 3$ it is 4, as in @sec:gel-stand-on-a-unit. For a very large $f$ it goes to 2. In words: with many arms one link for each two molecules is enough for a net, and most molecules are then still single.
+For $f = 3$ it is 4, as in @sec:gel-stand-on-a-unit. When $f$ grows without end, it goes to 2. In words: with many arms one link for each two molecules is enough for a net, and most molecules are then still single.
 :::
 
 ::: solution exr:gel-two-samples-swell
@@ -99,6 +99,10 @@ The flexible partner wastes the most, the stiff one the least. This is the order
 
 ## Longer ones
 
+::: hint exr:gel-loose-share-of-four
+With three further arms the equation is $u = (1-p) + p\,u^3$. One root is $u = 1$. Divide by $u - 1$. At the gel point the other root is also 1.
+:::
+
 ::: solution exr:gel-loose-share-of-four
 *One arm.* It ends at once with $1 - p$, or it has a link and all three further arms end: $u = (1-p) + p\,u^3$.
 
@@ -107,6 +111,10 @@ The flexible partner wastes the most, the stiff one the least. This is the order
 *Where it begins.* With $u = 1$ it says $2p = 1 - p$, so $p = \tfrac13$, as @eq:gel-critical wants.
 
 *At one half.* $u^2 + u = 1$, so $u = (\sqrt5 - 1)/2 = 0.618$. A unit is loose when all four arms end: $u^4 = 0.146$, 15 percent. With three arms the net only begins at this conversion, and all is still loose.
+:::
+
+::: hint exr:gel-six-arm-drop
+You come into a unit by one of its arms. The chance that this unit has six arms is the share of the *arms*, $\rho$, and not the share of the molecules. How many arms lead on in each case?
 :::
 
 ::: solution exr:gel-six-arm-drop
@@ -121,8 +129,16 @@ You come into a unit by an arm. With the chance $\rho$ five arms lead on, and wi
 At 5 percent take 100 arms. Five of them make $5/6$ of a six-armed molecule, and 95 make 47.5 molecules with two arms. That is one guest beside 57. It has a large effect because the lines are already long. A long line has only two ends, and one guest ties the ends of six long lines at once.
 :::
 
+::: hint exr:gel-knots-in-a-band
+Compute the molar mass of one piece first. Each piece has two ends, and four ends make one knot. A grain of sand has a mass of about \qty{1}{mg}, and a truck carries about \qty{10000}{kg}.
+:::
+
 ::: solution exr:gel-knots-in-a-band
 One unit of $\ce{C5H8}$ has \qty{68.1}{g/mol}, so a piece has \qty{6810}{g/mol}. In \qty{1}{g} there are $6.022\times10^{23}/6810 = 8.8\times10^{19}$ pieces. They have $1.8\times10^{20}$ ends, and four ends make one knot: $4.4\times10^{19}$ knots. The truck has $10^{10}$ grains. The band wins by a factor of four billion.
+:::
+
+::: hint exr:gel-no-net-below
+At the border $sp^2(f-1) = 1$ with $p = 1$. For the picture think of knots whose arms all hold a partner. Of the far ends of the partners only a share $s$ holds a next knot.
 :::
 
 ::: solution exr:gel-no-net-below
@@ -130,7 +146,11 @@ One unit of $\ce{C5H8}$ has \qty{68.1}{g/mol}, so a piece has \qty{6810}{g/mol}.
 
 *By a count.* All arms of the knots hold a partner. Come into a knot by one arm, and $f - 1$ arms lead on. Each holds a partner, but only the share $s$ of the far ends holds a next knot. So $s(f-1)$ new knots follow, and below 1 each tree ends.
 
-*Four arms.* At $s = \tfrac13$ there are three ends of partners for each arm. So there are $4\times3 = 12$ ends, or six partners for each knot. Many partners swim alone. The finished molecules are small and finite trees, and each of their arms ends with a partner that has one free end.
+*Four arms.* At $s = \tfrac13$ there are three ends of partners for each arm. So there are $4\times3 = 12$ ends, or six partners for each knot. Many partners swim without a knot. The finished molecules are small and finite trees, and each of their arms ends with a partner that has one free end.
+:::
+
+::: hint exr:gel-how-much-thinner
+Use the same step as in @exr:gel-six-arm-drop with three arms in the place of six. You find the share of the arms first. Then turn it into numbers of molecules.
 :::
 
 ::: solution exr:gel-how-much-thinner
@@ -139,6 +159,10 @@ Let $\rho$ be the share of the arms that sit on three-armed units. Two arms lead
 *Molecules.* Of 100 arms 11.1 make 3.70 units with three arms, and 88.9 make 44.4 units with two. That is 12 units with two arms for each one with three.
 
 *By mistake.* At $p = 0.95$ the border is at $\rho = 0.053$. Her mixture has twice as much and becomes a gel in the vessel. A plan that leaves no room for an error is a bad plan.
+:::
+
+::: hint exr:gel-apart-again
+Each link opens and closes all the time. The share of closed links, $p$, is an equilibrium. The link gives off heat when it forms. What does warming do to it?
 :::
 
 ::: solution exr:gel-apart-again

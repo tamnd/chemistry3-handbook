@@ -8,7 +8,7 @@ A count on paper is cheap. Does a real mixture turn into a gel where the count s
 
 A group in Prague and Clermont-Ferrand [@strachota2019] mixed two sorts of molecules. The first one has arms at the ends of a long, flexible chain. By design it has four. But the synthesis went to 95 percent only, so some molecules lack an arm. As a mean over the mass it has 3.84 arms. The partner has two arms, and the two sorts were in balance.
 
-They put the mixture between two plates at \qty{70}{\celsius}. One plate turned to and fro a little, once in each second. At the same time they followed the conversion with infrared light. At the start the mixture answered like a liquid. After 111 minutes the elastic part of the answer overtook the liquid part. At this moment the conversion was 0.66 (@fig:gel-strachota-2019).
+They put the mixture between two plates at 70 °C. One plate turned to and fro a little, once in each second. At the same time they followed the conversion with infrared light. At the start the mixture answered like a liquid. After 111 minutes the elastic part of the answer overtook the liquid part. At this moment the conversion was 0.66 (@fig:gel-strachota-2019).
 
 ::: figure fig:gel-strachota-2019 {fig=m1-06-strachota-2019 width=1}
 What was measured, as a sketch: two plates, one of which turns to and fro, and the two parts of the answer. They cross after 111 minutes, at a conversion of 0.66. The numbers are measured [@strachota2019]. The forms of the two curves are drawn freely.
@@ -68,7 +68,7 @@ The conversion at the gel point for a flexible and for a stiff partner. The line
 
 With the flexible partner the gel came at about 0.65. With the stiff one it came at about 0.59, where the count has it (@fig:gel-test-with-a-stiff-partner). The explanation could have failed here, and it did not.
 
-There is a third case, and it sounds like a contradiction. A partner with a *very long* flexible chain made hardly any rings. Think of the distance: its second arm is far from the first one, and on the way it meets many strangers. So a ring is likely when the chain can bend and is short.
+There is a third case, and it sounds like a contradiction. A partner with a *long* flexible chain made hardly any rings. Think of the distance: its second arm is far from the first one, and on the way it meets many strangers. So a ring is likely when the chain can bend and is short.
 
 One more thing is special in these mixtures. Their links open again in the heat. The authors can make the net, undo it above the temperature of the gel, and make it again.
 

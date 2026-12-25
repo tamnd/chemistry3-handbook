@@ -32,7 +32,7 @@ Somebody who uses a glue of two parts follows the label for the mixture. The num
 The conversion of the scarce arms at the gel point against the balance $s$, for knots with three and with four arms. Where a curve meets the upper edge, no net can form any more. Computed.
 :::
 
-Two dangers come with such a mixture before it is hard. *The skin:* parts of a resin or a hardener that has not set harm the skin, and the immune system can learn to attack them [@reissig2026]. This can happen at the first contact or after months. Afterwards very small amounts bring the rash back, and it is likely that this stays for life [@hsecausesskin2025]. *The heat:* the reaction gives off heat. A large volume of it in one cup can get so hot that it melts the cup or catches fire [@wikipediaepoxy2026]. No lab of this book uses such a resin.
+Two dangers come with such a mixture before it is hard. *The skin:* parts of a resin or a hardener that has not set harm the skin, and the immune system can learn to attack them [@reissig2026]. This can happen at the first contact or after months. Afterwards tiny amounts bring the rash back, and it is likely that this stays for life [@hsecausesskin2025]. *The heat:* the reaction gives off heat. A large volume of it in one cup can get so hot that it melts the cup or catches fire [@wikipediaepoxy2026]. No lab of this book uses such a resin.
 
 ## Rubber with a few knots {#sec:gel-rubber}
 
