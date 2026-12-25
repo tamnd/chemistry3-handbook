@@ -13,5 +13,5 @@ title: For the adult
 
 **Grapes, raisins and slices.** The grapes and raisins stand only in pictures. Whole grapes are on the list of foods that can choke a young child, and the doctors who wrote it want them chopped into tiny pieces [@healthychildrenchoking2026]. That raisins need the same care is our own rule. The slices of the lab are not food any more.
 
-**What comes next.** Chapter 11 puts the plant and your glass of water on the map of the water. The brown colour of the slice comes in Volume S6, and water in the ground in Volume S5. Some stones, such as sandstone, have so many small holes that they can hold much water [@wikipediasandstone2026].
+**What comes next.** Chapter 11 puts the plant and your glass of water on the map of the water. The brown colour of the slice comes in Volume S4, and water in the ground in Volume S5. Some stones, such as sandstone, have so many small holes that they can hold much water [@wikipediasandstone2026].
 :::

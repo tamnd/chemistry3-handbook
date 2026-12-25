@@ -13,6 +13,7 @@ uses:
   A2/12: "Trouble with breathing needs the emergency number at once, in the lab with gloves."
   B1/08: "A child who chokes needs the emergency number at once, in the lab with a blind hand."
   F5/10: "A child who chokes needs the emergency number at once, in the lab with thirty cards."
+  B1/02: "Rinse an eye for 15 to 20 minutes and then call, in the lab with drops of vinegar."
   F6/00: "When to call the emergency number at once, on the safety page."
   F7/01: "When a person chokes or has swallowed a thing, in the lab with two mirrors."
   F7/03: "When a child chokes or has swallowed a thing, in the lab with the paper that has four flaps."
@@ -22,6 +23,7 @@ uses:
   F7/13: "When a person chokes or has swallowed a thing, in the lab with ten wallpapers."
   F7/11: A child who chokes needs the emergency number at once, in the lab with clouds on a model.
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
+  T1/05: "When to call the emergency number at once, in the lab with salt and sand."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S15/05: "What to do when washing soda is swallowed, and when to call the emergency number."
