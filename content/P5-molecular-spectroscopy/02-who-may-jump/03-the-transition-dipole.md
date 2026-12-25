@@ -76,7 +76,7 @@ Why the square? The dipole counts twice. A larger dipole mixes the upper state i
 ::: derivation der:jmp-life (How long an excited state lives) {lean="none: a formula of the theory of light, with one factor taken from P16"}
 Begin with an aerial. A dipole that swings with the frequency $\nu$ and goes up to $p$ on each side sends out the power
 $$ P = \frac{(2\pi\nu)^4\,p^2}{12\pi\varepsilon_0c^3}. $$ {#eq:jmp-aerial}
-This is a law of electricity, from the time before the quanta. (Physics 3.0 derives it.) A photon has the energy $h\nu$. So $P/h\nu$ is a number of photons per second.
+This is a law of electricity, from the time before the quanta. (Physics 3.0 derives it.) A photon has the energy $h\nu$. So $P/h\nu$ tells how many photons leave in a second.
 
 Which $p$ belongs to a molecule? The swing of an equal mixture goes up to $\mu_{ul}$. But a molecule in the upper state is not an equal mixture, and the old law cannot answer. The full theory says: put in $p = 2\mu_{ul}$. We take this factor from P16. The rest is multiplication:
 $$ A_{ul} = \frac{16\pi^3\nu^3}{3\varepsilon_0hc^3}\,\lvert\mu_{ul}\rvert^2. $$ {#eq:jmp-life}

@@ -6,7 +6,7 @@ In the sky there are clouds of gas that shine green. In 1864 William Huggins fou
 
 ## Doors that open a little {#sec:jmp-open-doors}
 
-A rule is a zero in a model. The model has a perfect spring, or a perfect left and right, or a molecule that nobody touches, or a wave that is endlessly long. In the world none of these is perfect. So the zero is not quite zero, and the line is there, weak. @fig:jmp-doors has five ways in which it happens.
+A rule is a zero in a model. The model has a perfect spring, or a perfect left and right, or a molecule that nobody touches, or a wave that is endlessly long. In the world none of these is perfect. So the zero is not exactly zero, and the line is there, weak. @fig:jmp-doors has five ways in which it happens.
 
 ::: figure fig:jmp-doors {fig=p5-02-five-doors width=1}
 Five ways to open a forbidden line, each with an example and a size. "Of" means: compared with an allowed line of the same kind.

@@ -116,7 +116,7 @@ In A the mean place moves, because the cloud goes from the left to the right. In
 
 ::: solution exr:jmp-the-odd-twin
 - *(a)* A neutron has no charge. The two nuclei pull at the cloud in the same way, so the cloud should lie evenly around both.
-- *(b)* The light one. In the shake it goes twice as far as the heavy one. The cloud follows both nuclei, but not perfectly, and the two ends are not quite equal any more.
+- *(b)* The light one. In the shake it goes twice as far as the heavy one. The cloud follows both nuclei, but not perfectly, and the two ends are not equal any more.
 - *(c)* That the system is the same on the left and on the right. For the charges it is nearly true, for the masses it is not.
 - *(d)* A thousandth of a debye. The reason is that the electrons follow the slow nuclei almost perfectly, and only the small rest makes a dipole. The value from the intensity of its lines is 0.0006 D [@kamaya2002].
 :::

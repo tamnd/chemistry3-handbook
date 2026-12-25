@@ -103,7 +103,7 @@ In a tube of 1 cm, the first band of carbon monoxide takes a tenth of the light 
 :::
 
 ::: exercise exr:jmp-the-odd-twin {level=2 kind=context}
-In the molecule $\ce{HD}$ one of the two hydrogen atoms has a neutron more. It takes turning light, very weakly. $\ce{H2}$ and $\ce{D2}$ do not do this at all.
+In the molecule $\ce{HD}$ one of the two hydrogen atoms has a neutron more. It takes turning light, but weakly. $\ce{H2}$ and $\ce{D2}$ do not do this at all.
 
 - *(a)* The two nuclei of HD have the same charge. Why would you expect no dipole at first?
 - *(b)* Which atom moves farther when the bond shakes? What does this do to left and right?
@@ -128,7 +128,7 @@ Find the rule of the spring with nothing but the bell. The lowest states are, wi
 - *(a)* Write $q\psi_0$ and $q\psi_1$ as sums of these functions.
 - *(b)* Which transition dipoles from states 0 and 1 follow, when the dipole is $\mu_0 + \mu'q$?
 - *(c)* Now let the dipole be $\mu_0 + \mu'q + \mu''q^2$, a bent line. Which new door opens from state 0?
-- *(d)* A second bond has a straight dipole but a crooked spring. Can you see from the band of two steps alone which of the two you have?
+- *(d)* A second bond has a straight dipole but a crooked spring. Can you see from the area of the band of two steps which of the two you have?
 :::
 
 ::: exercise exr:jmp-box-in-a-field {level=3 kind=estimation}
