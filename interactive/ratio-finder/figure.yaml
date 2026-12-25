@@ -2,7 +2,7 @@
 # figs/S15/s15-05-ratio-finder.py.
 inputs:
   - key: slip
-    label: {en: "Slip: 1 dish A, 2 rust, 3 black oxide, 4 hard powder", vi: "Phiếu: 1 đĩa A, 2 gỉ sắt, 3 oxit đen, 4 bột cứng"}
+    label: {en: "Slip: 1 dish A, 2 rust, 3 black oxide, 4 hard powder", vi: "Phiếu: 1 đĩa A, 2 gỉ sắt, 3 oxide đen, 4 bột cứng"}
     min: 1
     max: 4
     step: 1

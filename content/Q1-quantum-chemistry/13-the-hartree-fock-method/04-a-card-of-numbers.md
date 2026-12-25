@@ -59,13 +59,13 @@ The first matrix has the energy of one electron with the two nuclei and nobody e
 *Where do $H_{11}$, $H_{12}$ and $H_{22}$ of the card come from?*
 
 *At the helium.* The motion costs 2.1643 $E_\mathrm{h}$. The pull of the own nucleus, with charge number 2, gives −4.1398, and the pull of the proton −0.6772.
-$$ H_{11} = 2.1643 - 4.1398 - 0.6772 = -2.6527 $$
+$$ H_{11} = \qty{2.1643}{} - \qty{4.1398}{} - \qty{0.6772}{} = -\qty{2.6527}{} $$
 
 *Between the two.* The motion is 0.1670, and the pulls are −1.1029 from the helium and −0.4113 from the proton.
-$$ H_{12} = 0.1670 - 1.1029 - 0.4113 = -1.3472 $$
+$$ H_{12} = \qty{0.1670}{} - \qty{1.1029}{} - \qty{0.4113}{} = -\qty{1.3472}{} $$
 
 *At the hydrogen.*
-$$ H_{22} = 0.7600 - 1.2266 - 1.2652 = -1.7318 $$
+$$ H_{22} = \qty{0.7600}{} - \qty{1.2266}{} - \qty{1.2652}{} = -\qty{1.7318}{} $$
 
 *Check.* The last line has a surprise. The pull of the helium nucleus on an electron at the *hydrogen*, −1.2652, is larger than the pull of its own proton, −1.2266. The helium is farther away, but it has twice the charge. So even a single electron would sit lower at the helium: $H_{11}$ is the lowest of the three.
 :::
