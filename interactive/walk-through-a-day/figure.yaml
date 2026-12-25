@@ -45,6 +45,6 @@ checks:
   - in: {a: 80, b: 110, c: 236}
     out: {area: 10.0008, mean: 115.75, say: same}
   - in: {a: 60, b: 80, c: 100}
-    out: {area: 6.552, mean: 75.83333333, say: low}
+    out: {area: 6.552, mean: 75.83333333333333, say: low}
   - in: {a: 80, b: 110, c: 500}
     out: {area: 12.852, mean: 148.75, say: high}
