@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b1-07-opening-400-years-and-a-second from figs/B1/b1-07-opening-400-years-and-a-second.py, function draw; fig:enz-opening -->
-<metadata id="m3-figure">{"name": "b1-07-opening-400-years-and-a-second", "source": "figs/B1/b1-07-opening-400-years-and-a-second.py", "function": "draw", "labels": ["fig:enz-opening"], "sha256": "c4fee6efc728596b98fb9bb4132f00e55fe6fc9de246ccfaec516eeedd501eb1", "kind": "graph", "alt": "An axis of time from a tenth of a second to a hundred thousand years, where each step is ten times longer than the one before it. Above one second stands an enzyme with a chain in its pocket: one link opened. Ten steps further right, at 400 years, stands a chain in water: half of the links are open."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-opening-400-years-and-a-second", "source": "figs/B1/b1-07-opening-400-years-and-a-second.py", "function": "draw", "labels": ["fig:enz-opening"], "sha256": "0ac83df91a1eed01b56f2f142b94dd35c27166c969cb160d1f2558098b110916", "kind": "graph", "alt": "An axis of time from a tenth of a second to a hundred thousand years, where each step is ten times longer than the one before it. Above one second stands an enzyme with a chain in its pocket: one link opened. Ten steps further right, at 400 years, stands a chain in water: half of the links are open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
