@@ -6,7 +6,8 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Ammonia"
 accessed: 2026-12-23
 open: true
-note: "The density of the liquid at -33.3 degrees Celsius, 0.6819 g/cm3."
+note: "The density of the liquid at -33.3 degrees Celsius, 0.6819 g/cm3. Also read for the umbrella: 23.79 GHz, a wavelength of 1.260 cm, the first microwave spectrum that was observed, and the first maser."
 uses:
+  F7/14: "The swing of the umbrella at 23.79 GHz, and the first maser."
   I1/05: "The density of liquid ammonia at its boiling point."
   P5/06: "The two halves of the lowest level, 23.79 GHz apart."

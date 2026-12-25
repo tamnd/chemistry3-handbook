@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.98pt" height="255.87pt" viewBox="0 0 353.98 255.87">
 <!-- figure e1-00-kit-matrix from figs/E1/e1-00-kit-matrix.py, function matrix; fig:e1-kit-matrix -->
-<metadata id="m3-figure">{"name": "e1-00-kit-matrix", "source": "figs/E1/e1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:e1-kit-matrix"], "sha256": "f1339d1a162942564670fb2ddaf4824d1d0fe7f8ee42488c67dcde923e77f0b1", "kind": "map", "sidecar": "f13b370b642853f157e3e6993738b319f45c0bf98a4cebe5cbd24c204bee345b", "alt": "A table of dots with twenty rows of things against the fourteen chapters. Safety glasses serve in Chapters 1, 3, 6, 7, 8, 9, 10, 12 and 14, gloves in 1, 8 and 14, syringes in 1, 6, 8 and 14, the pocket scale in 1, 7 and 8, the thermometer in 7 and 10, vinegar in 3, 9 and 10. Most other things serve in one chapter. Chapters 4 and 13 need nothing."}</metadata>
+<metadata id="m3-figure">{"name": "e1-00-kit-matrix", "source": "figs/E1/e1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:e1-kit-matrix"], "sha256": "cb5fa2433cffed6885f73829facee790ebe84dd42ba50686a95ffc37559ffe5f", "kind": "map", "sidecar": "f13b370b642853f157e3e6993738b319f45c0bf98a4cebe5cbd24c204bee345b", "alt": "A table of dots with twenty rows of things against the fourteen chapters. Safety glasses serve in Chapters 1, 3, 6, 7, 8, 9, 10, 12 and 14, gloves in 1, 8 and 14, syringes in 1, 6, 8 and 14, the pocket scale in 1, 7 and 8, the thermometer in 7 and 10, vinegar in 3, 9 and 10. Most other things serve in one chapter. Chapters 4 and 13 need nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

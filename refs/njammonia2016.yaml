@@ -4,8 +4,9 @@ title: "Hazardous Substance Fact Sheet: Ammonia"
 publisher: "New Jersey Department of Health"
 year: 2016
 url: https://nj.gov/health/eoh/rtkweb/documents/fs/0084.pdf
-accessed: 2026-12-25
+accessed: 2026-12-24
 open: true
-note: "Revision of February 2016. Contact burns the skin and the eyes."
+note: "A colorless gas with a strong, sharp smell. Contact can severely irritate and burn the skin and the eyes. Inhaling it can irritate the nose, the throat and the lungs, and higher exposure can fill the lungs with fluid. The hazard summary says corrosive, and that containers may explode in fire. Revision of February 2016."
 uses:
+  F7/14: "The words of the warning beside the closed bottle of ammonia."
   P5/06: "The hazard of ammonia gas."
