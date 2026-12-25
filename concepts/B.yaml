@@ -221,19 +221,19 @@
     vi: chất ức chế
   forms:
     en: [inhibitors]
-  home: B1/09-inhibitors
+  home: B1/09-inhibitors/01-products-are-brakes
   prerequisites: [enzyme]
 - id: competitive-inhibition
   term:
     en: competitive inhibition
     vi: ức chế cạnh tranh
-  home: B1/09-inhibitors
+  home: B1/09-inhibitors/02-the-same-seat
   prerequisites: [enzyme-inhibitor, michaelis-constant]
 - id: irreversible-inhibition
   term:
     en: irreversible inhibition
     vi: ức chế không thuận nghịch
-  home: B1/09-inhibitors
+  home: B1/09-inhibitors/04-a-bond-that-stays
   prerequisites: [enzyme-inhibitor]
 - id: monosaccharide
   term:
