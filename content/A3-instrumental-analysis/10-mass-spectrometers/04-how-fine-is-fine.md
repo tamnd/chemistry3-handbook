@@ -40,7 +40,7 @@ At $0.7 \times 195.0877 + 0.3 \times 195.1240 = 195.0986$. This is 0.011 too hig
 
 ## What no mass can tell {#sec:msp-same-mass}
 
-Now let the instrument be perfect. It has no width, and all decimals are right. Then you know the formula, if you know which elements to allow (@sec:mas-exact). Do you know the substance?
+Now let the instrument be perfect. It has no width, and all decimals are right. Then you know the formula, if you know which elements to allow (@sec:mas-exact-mass). Do you know the substance?
 
 ::: figure fig:msp-same-mass-many-names {fig=a3-10-same-mass-many-names width=1}
 Substances of a kitchen that share one formula. Their masses are the same in all decimals.

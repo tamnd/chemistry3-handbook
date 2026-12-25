@@ -57,7 +57,7 @@ One trouble is left, and it is a mean one. Put the same amount of caffeine into 
 You know this under the name matrix effect (@def:cal-matrix-effect), and you know one help: adding known portions. For this source there is a better one. Take caffeine in which three carbon atoms are ¹³C. It is the same molecule for the column and for the drop. It leaves the column at the same time, and it is swallowed in the same way. But it is 3.010 u heavier, and the rods can tell the two apart.
 
 ::: figure fig:msp-twin-with-heavy-atoms {fig=a3-10-twin-with-heavy-atoms width=1}
-Caffeine and its twin. In the twin the carbon atoms of the three methyl groups are ¹³C (marked). With a proton they have 195.0877 and 198.0978.
+Caffeine and its twin. In the twin the carbon atoms of the three methyl groups are ¹³C (marked). With a proton they have 195.0877 and 198.0977.
 :::
 
 Add a known amount of the twin to each sample *before* anything else is done. Then look at the ratio of the two signals, and no longer at one signal.
