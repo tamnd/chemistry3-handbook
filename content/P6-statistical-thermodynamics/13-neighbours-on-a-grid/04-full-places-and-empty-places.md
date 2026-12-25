@@ -38,7 +38,7 @@ A large grid at $kT = 2.0\,\varepsilon_\mathrm{n}$, read twice. Left: dark is fu
 
 Below the change the sheet has two answers. It can be nearly full, or nearly empty. The share of full places is
 $$ \frac{1+m}{2}\ \text{in the liquid} \qquad\text{and}\qquad \frac{1-m}{2}\ \text{in the vapour.} $$ {#eq:nei-densities}
-At $kT = 2.0\,\varepsilon_\mathrm{n}$ this is 0.955 and 0.045. The liquid is 21 times as dense as the vapour. For carbon dioxide this is so at 250 K. When the grid gets warmer, more holes come into the liquid and more drops into the vapour. At the change both have one half, and nothing is left to tell them apart. That is how the line in the tube goes away. No molecule changes. The two crowds become alike.
+At $kT = 2.0\,\varepsilon_\mathrm{n}$ this is 0.956 and 0.044. The liquid is about 22 times as dense as the vapour. For carbon dioxide this is so at 250 K. When the grid gets warmer, more holes come into the liquid and more drops into the vapour. At the change both have one half, and nothing is left to tell them apart. That is how the line in the tube goes away. No molecule changes. The two crowds become alike.
 
 And above the change? There is one fluid. You can make it denser or thinner little by little, and it never boils.
 

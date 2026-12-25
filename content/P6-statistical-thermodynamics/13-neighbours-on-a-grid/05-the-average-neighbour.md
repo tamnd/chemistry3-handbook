@@ -70,7 +70,7 @@ $$ p = \frac{\ln(0.761/0.246)}{\ln(24.09/0.958)} = \frac{1.13}{3.22} = 0.35. $$
 The difference of the densities of liquid and vapour of carbon dioxide against the distance from the top, both in powers of ten. Points: every tenth row of the data of [@nistgas2026]. The two lines have the slopes 0.350 and 1/2.
 :::
 
-The equation of van der Waals is an average neighbour, too: each molecule feels the mean pull of all others (@der:fug-critical-constants). It gives the power 1/2 as well. That is why the dome that it draws is too round at the top.
+The equation of van der Waals is an average neighbour, too: each molecule feels the mean pull of all others (@der:fug-critical-constants). It gives the power 1/2 as well. That is why the dome that it draws is not flat enough at the top.
 
 Why is a toy so good here? Far from the top each fluid is a case of its own. Near the top there are drops and holes of all sizes, as in the middle picture of @fig:nei-three-grids. What the single molecule looks like does not count then. It counts that the pull is short, that the room has three dimensions, and that the thing to be decided is one number, more or less dense. All fluids of this kind have the same power [@pelissetto2002].
 
