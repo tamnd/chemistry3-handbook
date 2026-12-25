@@ -15,7 +15,7 @@ The chapter in three pictures: how far a step is from rest, a sign that opens or
 5. Phosphofructokinase has a working place and a second place. ATP closes it there, and AMP opens it (@sec:trf-two-places).
 6. A small loss of ATP makes a large rise of AMP, because AMP goes with the square of ADP (@ex:trf-alarm).
 7. Gluconeogenesis shares seven steps with glycolysis and walks round three (@def:trf-gluconeogenesis).
-8. In one liver both roads run downhill at the same moment. So $\Delta G$ does not choose between them, and the enzymes do (@sec:trf-both-downhill).
+8. At the three places where the roads differ, both run downhill at the same moment in one liver. So $\Delta G$ does not choose between them, and the enzymes do (@sec:trf-both-downhill).
 9. One round down and up costs two ATP and two GTP and gives only heat (@ex:trf-circle).
 10. The control over the flux is shared, and the shares add up to 1 (@law:trf-sum-of-control). They move when a gate moves.
 11. A phosphate on an enzyme is a message that stays. The same phosphate opens one road and closes the other (@sec:trf-one-acid).

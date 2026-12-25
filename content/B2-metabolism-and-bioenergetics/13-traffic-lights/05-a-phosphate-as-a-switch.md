@@ -40,7 +40,7 @@ The stages have one more use. Each of them has its own phosphatase, and each can
 ## The gates on the map {#sec:trf-map}
 
 ::: figure fig:trf-map {fig=b2-13-map-gates width=1}
-The map of this volume with its gates. The bars stand where one road has an enzyme of its own. At each pair of bars one way opens when the other one closes.
+The map of this volume with its gates. The bars stand where one road has an enzyme of its own. The pair between sugar and glucose 6-phosphate has two enzymes as well, and there is no room for bars. At each pair of bars one way opens when the other one closes.
 :::
 
 @fig:trf-map shows where the gates of this chapter stand. You find them where a pathway begins, where two roads part, and where a way down and a way up use different enzymes. There are three ways to turn a gate, and they have three speeds. A guest sits down: this is the fastest. A phosphate is put on: this is slower and stays longer. And the cell can make more of the enzyme or less. This is the slowest, because a gene must be read and a chain must be built.

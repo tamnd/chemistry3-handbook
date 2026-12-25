@@ -46,6 +46,8 @@ The books close, as they did for the way down:
 | Phosphate | 4 ATP and 2 GTP, 6 spent | 6 free phosphates |
 | Gibbs energy | six phosphates split, −283.4 kJ/mol | hill climbed, +208.5 kJ/mol; left over −74.9 kJ/mol |
 
+The hill has 208.5 here and not 113.7, because no ATP is counted in it. The way down saves a part of the fall in 2 ATP: $113.7 + 2 \times 47.4 = 208.5$.
+
 The 6 phosphates of the way up stand against 2 ATP that the way down makes. Down is cheap, up is dear.
 
 ## Both roads run downhill {#sec:trf-both-downhill}
@@ -66,7 +68,9 @@ The numbers are in kJ/mol for one glucose, each for the reaction of its road, wi
 The same amounts in one liver, and two roads. Left: from glucose to pyruvate. Right: from pyruvate to glucose. Both fall. The shared steps are nearly level in both. Computed.
 :::
 
-Look at @fig:trf-stairs. Both roads fall steeply, at the same moment. So $\Delta G$ does *not* choose between them. Nothing in the Gibbs energy stops them from running together. The answer to the question of this chapter must lie in the enzymes: which of them are open.
+Look at @fig:trf-stairs. Both roads fall steeply, at the same moment. So $\Delta G$ does *not* choose between them.
+
+Be careful with the seven shared steps. Each of them has one net direction at one moment. With these amounts they lean down a little, and a net flow up needs a small shift first. But at the three places two different reactions stand side by side, and *both* run downhill. Nothing in the Gibbs energy stops them from running together. The answer to the question of this chapter must lie in the enzymes: which of them are open.
 
 ## The price of the circle {#sec:trf-circle}
 
@@ -77,7 +81,7 @@ One glucose goes down to two pyruvate, and the two pyruvate go up to glucose aga
 $$ 2\,\mathrm{ATP} + 2\,\mathrm{GTP} + 4\,\mathrm{H_2O} \rightarrow 2\,\mathrm{ADP} + 2\,\mathrm{GDP} + 4\,\mathrm{P_i} + 4\,\mathrm{H^+}. $$
 In this liver ATP gives −47.4 kJ/mol and GTP −46.9 kJ/mol. Together $2 \times (-47.4) + 2 \times (-46.9) = -188.6$ kJ/mol.
 
-*Check.* The two roads of the table give $-113.7 - 74.9 = -188.6$ kJ/mol. The same number came in two ways.
+*Check.* The two roads of the table give $-113.7 - 74.9 = -188.6$ kJ/mol. The same number came in two ways. The three places give it by themselves, for the shared steps cancel. So three small circles, one at each place, cost as much as the whole round.
 :::
 
 ::: figure fig:trf-idle-circle {fig=b2-13-idle-circle width=1}

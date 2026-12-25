@@ -2,7 +2,7 @@
 title: Far from rest
 ---
 
-**A lab on paper.** You need a calculator, or a table on a computer, and about 40 minutes.
+**A lab on paper.** You need a calculator, or a table on a computer, and about 40 minutes. No person has done this lab yet.
 
 ## The question {#sec:trf-lab-question}
 

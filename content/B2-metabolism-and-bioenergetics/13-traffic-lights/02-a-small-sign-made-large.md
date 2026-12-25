@@ -60,7 +60,7 @@ So ATP fell by 10 percent. AMP rose from 0.011 to 0.047, to more than four times
 :::
 
 ::: figure fig:trf-small-loss {fig=b2-13-small-loss-large-sign width=1 interactive=small-loss-large-sign}
-ATP, ADP and AMP when the store is used, each divided by its value at the start. The lower axis is the loss of ATP. ATP moves a little, and AMP many times. Computed with the constant 1 and the store of a red blood cell.
+ATP, ADP and AMP when the store is used, each divided by its value at the start. The lower axis is the loss of ATP. ATP moves a little, and AMP many times: 4.7 times at a loss of 10 percent. In the example the loss is 9.5 percent. Computed with the constant 1 and the store of a red blood cell.
 :::
 
 @fig:trf-small-loss shows the whole way. The rule behind it is short. At balance AMP goes with the *square* of ADP, and ADP starts from a small value. A large store loses a tenth, and the smallest one grows by a factor. So an enzyme that is opened by AMP hears a shout where ATP by itself would only whisper. In the muscle there is usually more than 100 times as much ATP as AMP [@wikipediaadenylatekinase2026].

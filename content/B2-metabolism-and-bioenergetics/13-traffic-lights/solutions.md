@@ -13,7 +13,7 @@ title: Solutions
 :::
 
 ::: answer chk:trf-way-up
-(a) The line on phosphates. The way up takes 6 phosphates, from 4 ATP and 2 GTP, and not 2. (b) A muscle does not have the enzyme that takes the phosphate off glucose 6-phosphate. (c) The two roads are different reactions. The way up has other inputs, more ATP and GTP. Both can have a negative $\Delta G$ at the same moment, as in the liver of @fig:trf-stairs.
+(a) The line on phosphates. The way up takes 6 phosphates, from 4 ATP and 2 GTP, and not 2. (b) A muscle does not have the enzyme that takes the phosphate off glucose 6-phosphate. (c) The two roads are different reactions. The way up has other inputs, more ATP and GTP. At the three places both can have a negative $\Delta G$ at the same moment, as in the liver of @fig:trf-stairs.
 :::
 
 ::: answer chk:trf-control
@@ -132,5 +132,5 @@ Give each step the resistance 1. A step with ten times the enzyme has 0.1.
 1. Each coefficient is $1/20 = 0.05$. One step without any resistance leaves 19 of 20, so the flux is $20/19 = 1.05$ times the old one. Five percent is the best that one enzyme can bring.
 2. The whole resistance is $20 - k + 0.1\,k = 20 - 0.9\,k$. So the flux is $20/(20 - 0.9\,k)$ in units of the old one.
 3. For twice the flux $20 - 0.9\,k = 10$, so $k = 11.1$. It takes 12 of the 20 enzymes.
-4. With the sum $C$ of the seven, the flux is $1/(1 - 0.9\,C) = 1.21$. So $C = 0.19$. The seven together had about a fifth of the control. We assumed that the row of gates is a fair model, that each enzyme was raised ten times, and that the other enzymes did not change. The last one is known to be wrong: the review says that the amount of phosphofructokinase fell by 10 to 20 percent [@morenosanchez2008].
+4. With the sum $C$ of the seven, the flux is $1/(1 - 0.9\,C) = 1.21$. So $C = 0.19$. The seven together had about a fifth of the control. We assumed that the row of gates is a fair model, that each enzyme was raised ten times, and that the other enzymes did not change. The last two are known to be wrong. In the review the seven were raised by different factors, from 1.08 to 16 times, and the amount of phosphofructokinase fell by 10 to 20 percent [@morenosanchez2008]. So 0.19 shows the method. It is no value for yeast.
 :::
