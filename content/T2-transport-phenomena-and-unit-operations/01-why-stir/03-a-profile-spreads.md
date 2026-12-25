@@ -2,7 +2,7 @@
 title: A profile spreads
 ---
 
-Until now all walkers began at one place. In a glass there is some sugar everywhere, much of it below and little above. Draw the concentration against the height and you have a **profile**. What does a profile do when each molecule only throws its coin?
+Until now all walkers began at one place. In a glass there is some sugar everywhere, much of it below and little above. Draw the concentration against the height and you have a *profile*. What does a profile do when each molecule only throws its coin?
 
 ## Who crosses the line? {#sec:stw-who-crosses}
 
@@ -43,7 +43,7 @@ $$ J = -\frac{\ell^2}{2t_1} \times \text{slope} . $$
 :::
 
 ::: law law:stw-fick (Fick's law) {lean="none: a law of nature with limits; the text derives it from the walk"}
-In a mixture that stands still, the flux of a dissolved substance is proportional to the slope of its concentration, and it goes from much to little:
+**Fick's law:** in a mixture that stands still, the flux of a dissolved substance is proportional to the slope of its concentration, and it goes from much to little:
 $$ J = -D\,\frac{\mathrm{d}c}{\mathrm{d}x} . $$ {#eq:stw-fick}
 It holds for one substance that is thin in the mixture, at one temperature. Chapter 4 has the form for a mixture that flows because of its own diffusion.
 :::

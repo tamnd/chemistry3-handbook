@@ -17,7 +17,7 @@ $$ \langle x^2\rangle = 2Dt , \qquad D = \frac{\ell^2}{2t_1} \text{ for a walk a
 Its unit is $\mathrm{m^2/s}$.
 :::
 
-The unit is square metres for each second. Do not read it as an area that grows somewhere. It says: the *square* of the distance is what grows in step with time. The word [[diffusion|diffusion]] itself means that things spread by such walks, with no wind and no stream.
+The unit is square metres for each second. Do not read it as an area that grows somewhere. It says: the *square* of the distance is what grows in step with time. The word [[diffusion>|diffusion]] itself means that things spread by such walks, with no wind and no stream.
 
 Here are the two numbers that we use in most of this chapter. For sugar in water at 25 °C, $D = 5.2\times10^{-10}$ m²/s [@bionumbers2026]. For water vapour in air at 25 °C, $D = 2.5\times10^{-5}$ m²/s [@marreromason1972]. The vapour is nearly 50,000 times faster. @sec:stw-gas and @sec:stw-liquid tell why.
 
