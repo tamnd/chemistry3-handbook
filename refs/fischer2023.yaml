@@ -10,4 +10,5 @@ accessed: 2026-12-24
 open: true
 note: "Version 1, licence CC BY 4.0. We read the page of the record, the list of samples, the tables of results and five traces at 210 nm."
 uses:
+  A3/01: "A chromatogram whose first signal is flat at the top."
   F5/06: "Four standards and one record without the product, for the floor of the blank and for the data lab."
