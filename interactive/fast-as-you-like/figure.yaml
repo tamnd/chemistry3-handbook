@@ -39,22 +39,22 @@ say:
 # The part that has gone by another way: from the half-life, 1 - 2^(-t/half).
 checks:
   - in: {ion: 1, t: -9}
-    out: {stay: -9.75587486, times: 0.75587486, gone: 99.66540345, say: all}
+    out: {stay: -9.75587486, times: 0.7558748556724912, gone: 99.66540345, say: all}
   - in: {ion: 6, t: -4.5}
-    out: {stay: -4.50514998, times: 0.00514998, gone: 63.64828676, say: some}
+    out: {stay: -4.50514998, times: 0.005149978319906044, gone: 63.64828676, say: some}
   - in: {ion: 8, t: -2}
-    out: {stay: -2.20411998, times: 0.20411998, gone: 79.81034820, say: some}
+    out: {stay: -2.2041199826559246, times: 0.20411998265592476, gone: 79.81034820, say: some}
   - in: {ion: 9, t: -6}
-    out: {stay: -1.95860731, times: -4.04139269, gone: 0.00909050, say: none}
+    out: {stay: -1.958607314841775, times: -4.0413926851582245, gone: 0.009090495880290225, say: none}
   - in: {ion: 10, t: 0}
     out: {stay: 0.00000000, times: 0.00000000, gone: 63.21205588, say: some}
   - in: {ion: 11, t: 5}
-    out: {stay: 5.61978876, times: -0.61978876, gone: 21.33721389, say: some}
+    out: {stay: 5.61978876, times: -0.619788758288394, gone: 21.33721389, say: some}
   - in: {ion: 11, t: -3}
     out: {stay: 5.61978876, times: -8.61978876, gone: 0.00000024, say: none}
   - in: {ion: 12, t: 8.5}
-    out: {stay: 8.67519523, times: -0.17519523, gone: 48.72893089, say: some}
+    out: {stay: 8.67519523, times: -0.17519522614090888, gone: 48.72893089, say: some}
   - in: {ion: 13, t: 10.5}
-    out: {stay: 9.97622522, times: 0.52377478, gone: 96.45707575, say: some}
+    out: {stay: 9.97622522, times: 0.5237747781951099, gone: 96.45707575, say: some}
   - in: {ion: 2, t: 0}
     out: {stay: -8.07918125, times: 8.07918125, gone: 100.00000000, say: all}
