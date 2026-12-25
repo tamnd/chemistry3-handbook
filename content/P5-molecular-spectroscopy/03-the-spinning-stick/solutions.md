@@ -46,7 +46,7 @@ title: Solutions
 
 ::: solution exr:rgd-eight-gases
 - *(a)* $\ce{CO}$, $\ce{HBr}$, $\ce{NH3}$ and $\ce{OCS}$. They have a dipole that turns with them. $\ce{N2}$, $\ce{CO2}$, $\ce{CH4}$ and $\ce{O2}$ have none.
-- *(b)* The one of ammonia. It is a top, and a molecule with a larger $K$ is stretched in another way, so its line is moved a little.
+- *(b)* The one of ammonia, for two reasons. The large splitting comes from the umbrella: the pyramid turns inside out, and this makes two levels of each. A small one comes from the stretching, which is not the same for each $K$.
 - *(c)* Oxygen, through its magnet.
 - *(d)* Two equal atoms have no dipole, so there are no such lines. The machine shows something else, or nothing.
 :::
@@ -113,7 +113,7 @@ title: Solutions
 - *(a)* 3, 6, 9, 12, 15, 18, 21, 24 and 4, 8, 12, 16, 20, 24.
 - *(b)* 12 and 24 cm⁻¹. There two teeth stand on each other.
 - *(c)* $\tilde B$ is 1.5 and 2.0 cm⁻¹. With the same length the masses go the other way, 4 to 3.
-- *(d)* In the one with the wide teeth. Its levels at a given number are higher, so a cold gas leaves them first.
+- *(d)* In the narrow comb. A tooth at the same place starts there from a higher level: the one at 24 cm⁻¹ from $J$ = 7 at 84 cm⁻¹ in the narrow comb, and from $J$ = 5 at 60 cm⁻¹ in the wide one. A cold gas leaves the higher level first. (For teeth with the same *number* it is the other way round.)
 :::
 
 ## An evening with a problem

@@ -12,7 +12,7 @@ From one comb to five answers. On each arrow stands what you need for it.
 - *A ruler.* The distance of the teeth is $2\tilde B$. It gives the moment of inertia and, for two atoms, the length of the bond (@eq:rgd-length).
 - *A thermometer.* A high level has many directions and few molecules for each. The crowd has its top where the two balance, and the longest tooth starts from a still higher level (@der:rgd-strongest).
 - *Two lengths.* One comb gives one number. An exchanged neutron gives a second one, or the place of one atom (@eq:rgd-where-is-it).
-- *What a length is.* The ways differ in the fourth digit, because each molecule shakes in its own way in the same valley (@sec:rgd-pairs-disagree).
+- *What a length is.* The ways differ in the third or fourth digit, because each molecule shakes in its own way in the same valley (@sec:rgd-pairs-disagree).
 - *Shapes.* A stick and a top have an even comb, and the teeth of the top are split. A ball has none. A crooked molecule has a wood of lines (@sec:rgd-three-axes).
 - *A field.* It moves the line with the square of its strength, and the shift gives the dipole (@eq:rgd-field).
 - *Stretching.* The teeth come slowly closer. From this you learn how stiff the bond is, without seeing it shake (@law:rgd-stretching).

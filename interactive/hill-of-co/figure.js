@@ -23,7 +23,7 @@ chbFigure("hill-of-co", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var g = gas(v.k), a = top(g.crowd);
-      return { hill: a, share: g.crowd[a], tooth: top(g.lines), low: g.crowd[0], say: v.k < 30 ? "cloud" : v.k < 250 ? "cool" : v.k <= 350 ? "room" : "hot" };
+      return { hill: a, share: g.crowd[a], tooth: top(g.lines), low: g.crowd[0], say: v.k < 30 ? "cloud" : v.k < 271 ? "cool" : v.k <= 350 ? "room" : "hot" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", g = gas(v.k), high = 1.15 * m.share, step = high > 30 ? 10 : high > 12 ? 5 : 2, j, h, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];

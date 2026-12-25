@@ -55,4 +55,4 @@ A bond is always in motion. What a table gives is a mean or the lowest point of 
 | How long is the bond of CO? | the lines from 115 GHz on [@jplco2026] | 113.09 pm, for a stiff stick | nothing here; Chapter 5 finds $R_\mathrm{e}$ |
 | How long are the bonds of OCS? | five constants [@nisttriatomic] | 116 and 156 pm | the next digit, from these numbers alone |
 | How warm is a cold cloud? | the ratio of two lines | the temperature, if the molecules share their energy | if they do |
-| How stiff is HCl? | the comb that closes [@jplcatalog2026] | shaking at 2950 cm⁻¹ | the last three percent, for Chapter 4 |
+| How stiff is HCl? | the comb that closes [@jplcatalog2026] | shaking at 2950 cm⁻¹ | the last two percent, for Chapter 4 |

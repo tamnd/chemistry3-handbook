@@ -29,7 +29,7 @@ The line from $J$ = 0 to 1 becomes two lines:
 $$ \Delta\nu_{M=0} = \frac{4}{15}\,\frac{x^2}{B}, \qquad \Delta\nu_{M=\pm1} = \frac{7}{60}\,\frac{x^2}{B}, \qquad x = \frac{\mu\mathcal E}{h}. $$ {#eq:rgd-field}
 :::
 
-One line becomes two, and their distance grows with the square of the field. Now measure the distance, know the field, and the dipole falls out. No other number is needed, not even how much gas there is.
+One line becomes two, and their distance grows with the square of the field. Now measure the distance, know the field, and the dipole falls out. The constant $B$ is needed too, and the line itself gives it. How much gas there is does not matter.
 
 ::: example ex:rgd-field-on-ocs (The first line of OCS in a field)
 The dipole of carbonyl sulfide is 0.7152 D [@nisttriatomic]. How far does a field of 1000 V/cm move its first line, at 12.163 GHz?
@@ -81,7 +81,7 @@ The sum. By @eq:rgd-stretching the two lines are $2\tilde B - 4\tilde D = 20.878
 $$ 6864\,\tilde D = 3.597, \qquad \tilde D = 5.24\times 10^{-4}\ \mathrm{cm^{-1}}, \qquad \tilde B = 10.440\ \mathrm{cm^{-1}}. $$
 Then $\tilde\nu_\text{shake} = \sqrt{4 \times 10.440^3/5.24\times 10^{-4}}$ = 2950 cm⁻¹.
 
-*What this means:* the molecule shows in its turning how it will shake. The infrared band of hydrogen chloride lies at 2886 cm⁻¹, within three percent of our forecast. The rest is because the bond is no perfect spring. Chapter 4 looks at this band.
+*What this means:* the molecule shows in its turning how it will shake. The infrared band of hydrogen chloride lies at 2886 cm⁻¹, two percent below our forecast. The rest is because the bond is no perfect spring. Chapter 4 looks at this band.
 :::
 
 Between the lines you can see it directly. The distance from one tooth to the next falls from 20.87 to 20.05 cm⁻¹ (@fig:rgd-closes-slowly).
