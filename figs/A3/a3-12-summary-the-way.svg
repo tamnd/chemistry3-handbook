@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-12-summary-the-way from figs/A3/a3-12-way.py, function summary; fig:pre-summary -->
-<metadata id="m3-figure">{"name": "a3-12-summary-the-way", "source": "figs/A3/a3-12-way.py", "function": "summary", "labels": ["fig:pre-summary"], "sha256": "eb709c1beffe1102493df5c54abd8e8a3b18514652b387e62e2d61a1ec3cd2c1", "kind": "drawing", "alt": "A table with five rows. Take: the part is not like the whole, found by repeats from the sack. Grind: warm, dusty, steel comes in, found by a clean stone in the mill. Dissolve: something stays behind, found by a known addition. Clean and hold: loss in the wash, a full column, found by a known addition and a second column. Fill and read: cap, air, last sample, found by a blank that goes the whole way."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-summary-the-way", "source": "figs/A3/a3-12-way.py", "function": "summary", "labels": ["fig:pre-summary"], "sha256": "618fdc62b17f96f8d659dbe9a5488c2979a30e7db1f9548389632392bd3369f6", "kind": "drawing", "alt": "A table with five rows. Take: the part is not like the whole, found by repeats from the sack. Grind: warm, dusty, steel comes in, found by a clean stone in the mill. Dissolve: something stays behind, found by a known addition. Clean and hold: loss in the wash, a full column, found by a known addition and a second column. Fill and read: cap, air, last sample, found by a blank that goes the whole way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

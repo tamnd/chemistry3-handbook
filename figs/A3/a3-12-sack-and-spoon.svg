@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-12-sack-and-spoon from figs/A3/a3-12-grains.py, function mill; fig:pre-sack-and-spoon -->
-<metadata id="m3-figure">{"name": "a3-12-sack-and-spoon", "source": "figs/A3/a3-12-grains.py", "function": "mill", "labels": ["fig:pre-sack-and-spoon"], "sha256": "04784e86040a9d4904db56af95dc3903995516ac2143e49aa92794816921a9f1", "kind": "particles", "alt": "Two windows into a sack with the same share of dark grains, 5 percent. Left the grains are large, and the ring of a spoon holds about 20 of them, none or one is dark. Right the grains are small and many, and the same ring holds hundreds, with dark ones spread evenly."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-sack-and-spoon", "source": "figs/A3/a3-12-grains.py", "function": "mill", "labels": ["fig:pre-sack-and-spoon"], "sha256": "eea685cac42b71ba6a80bd16aed807f1f5d59cefcc4dea7dda7a033856afefc7", "kind": "particles", "alt": "Two windows into a sack with the same share of dark grains, 5 percent. Left the grains are large, and the ring of a spoon holds about 20 of them, none or one is dark. Right the grains are small and many, and the same ring holds hundreds, with dark ones spread evenly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

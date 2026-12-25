@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-12-hold-and-let-go from figs/A3/a3-12-column.py, function hold; fig:pre-hold-and-go -->
-<metadata id="m3-figure">{"name": "a3-12-hold-and-let-go", "source": "figs/A3/a3-12-column.py", "function": "hold", "labels": ["fig:pre-hold-and-go"], "sha256": "4ebce7342d3b5d3493d63353e6c80f4275e7b792a06b75f5fc5a14e7e8f190e2", "kind": "particles", "alt": "Three short tubes with the same grains, eight blue dots and eight hatched squares. In the first liquid all sixteen sit on the grains. In the second one the dots sit on the grains and the squares are in the glass below. In the third one all are in the glass below."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-hold-and-let-go", "source": "figs/A3/a3-12-column.py", "function": "hold", "labels": ["fig:pre-hold-and-go"], "sha256": "a75919135a20ad925f784799464612f64d7af5c978fe133152a69244ba8a9c5d", "kind": "particles", "alt": "Three short tubes with the same grains, eight blue dots and eight hatched squares. In the first liquid all sixteen sit on the grains. In the second one the dots sit on the grains and the squares are in the glass below. In the third one all are in the glass below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

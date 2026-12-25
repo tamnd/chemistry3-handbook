@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-12-lab-two-rows-of-cups from figs/A3/a3-12-tasks.py, function cups; fig:pre-lab-cups -->
-<metadata id="m3-figure">{"name": "a3-12-lab-two-rows-of-cups", "source": "figs/A3/a3-12-tasks.py", "function": "cups", "labels": ["fig:pre-lab-cups"], "sha256": "ce23b38897c909f56371db4060e23dfbc8b48c270dbefe7029148c4821265e60", "kind": "drawing", "alt": "Above: cup A with a pink film gets 150 millilitres of water once. Cup B with the same film gets 50 millilitres three times, and the water is nearly without colour after the second time. Below: a row of five cups with the labels 0, 1, 2, 4 and 8 from colourless to pink, on a tray before white paper."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-lab-two-rows-of-cups", "source": "figs/A3/a3-12-tasks.py", "function": "cups", "labels": ["fig:pre-lab-cups"], "sha256": "7b5e5e3675a635ebf7810d7955cda191e48145f3afd8a23c76195700e569e29a", "kind": "drawing", "alt": "Above: cup A with a pink film gets 150 millilitres of water once. Cup B with the same film gets 50 millilitres three times, and the water is nearly without colour after the second time. Below: a row of five cups with the labels 0, 1, 2, 4 and 8 from colourless to pink, on a tray before white paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,12 +103,12 @@
 <path fill="#ffffff" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 33 -32.82 L 46.12 -32.82 L 46.12 -20.81 L 33 -20.81 Z M 33 -32.82 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 64.15 -39.26 L 104.74 -39.26 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0.997, 0, 0, -0.997, 98.341, 41.69)"/>
-<path fill="#f6dee3" d="M 113.97 64.86 L 142.31 64.86 L 145.22 25.75 L 111.05 25.75 Z M 113.97 64.86 "/>
+<path fill="#f6dee3" d="M 113.97 64.86 L 142.31 64.86 L 145.56 20.98 L 110.69 20.98 Z M 113.97 64.86 "/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 114.75 -14.66 L 118.32 -62.5 L 146.75 -62.5 L 150.3 -14.66 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 </g>
 <path fill="#ffffff" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 125.97 -32.82 L 139.1 -32.82 L 139.1 -20.81 L 125.97 -20.81 Z M 125.97 -32.82 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 115.4 -23.27 L 149.67 -23.27 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 115.03 -18.48 L 150.01 -18.48 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="#ce4d6d" d="M 21.27 135.74 L 49.62 135.74 L 49.93 131.45 L 20.93 131.45 Z M 21.27 135.74 "/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 21.77 -85.75 L 25.34 -133.6 L 53.77 -133.6 L 57.32 -85.75 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>

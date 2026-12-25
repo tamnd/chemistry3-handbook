@@ -29,7 +29,7 @@ How clean does a cup get with the same water, in one portion or in three? You ha
 **You need.** Eight equal cups of clear plastic, smooth and without a print. A measuring jug of plastic with marks at 50, 100, 150, 200 and 250 mL. A plastic teaspoon and a tray. Food colour in a small bottle with its own dropper. Two sheets of white paper, labels, a pencil, sticky tape, some books. Your phone, and the free program of Chapter 3. It takes about an hour.
 
 ::: figure fig:pre-lab-cups {fig=a3-12-lab-two-rows-of-cups width=1}
-The plan of the lab. Above: cup A gets one large rinse, and cup B gets three small ones. Below: the row of known cups that stands beside them in each picture.
+The plan of the lab. Above: cup A gets one large rinse, and cup B gets three small ones. Below: the row of known cups that stands beside them in each picture. Pale blue stands for water without a colour that one can see.
 :::
 
 1. **Label the cups.** Write S, A and B on three of them. Write 0, 1, 2, 4 and 8 on the other five. Each cup gets the words "LAB, do not drink". The label sits high, so that the camera can look through the water below it.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure a3-12-check-left-behind from figs/A3/a3-12-two-liquids.py, function check; fig:pre-check-left -->
-<metadata id="m3-figure">{"name": "a3-12-check-left-behind", "source": "figs/A3/a3-12-two-liquids.py", "function": "check", "labels": ["fig:pre-check-left"], "sha256": "54782f08a7b8699bb2d14e56c6cfa66973532fcf97545c43165621e16052c28b", "kind": "graph", "alt": "Three curves with computed points from zero to five portions of 10 millilitres, all beginning at 100 percent. The upper one falls to 71, 51, 36, 26 and 19 percent. The middle one falls to 50, 25, 12.5, 6 and 3 percent. The lower one falls to 29, 9, 3 and then nearly nothing."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-check-left-behind", "source": "figs/A3/a3-12-two-liquids.py", "function": "check", "labels": ["fig:pre-check-left"], "sha256": "89e159e9f8cdc6c177886ea120b1469e077d52dae1e9fb9bbce9fe3265b4c78a", "kind": "graph", "alt": "Three curves with computed points from zero to five portions of 10 millilitres, all beginning at 100 percent. The upper one falls to 71, 51, 36, 26 and 19 percent. The middle one falls to 50, 25, 12.5, 6 and 3 percent. The lower one falls to 29, 9, 3 and then nearly nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

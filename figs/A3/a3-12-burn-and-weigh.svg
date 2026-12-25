@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure a3-12-burn-and-weigh from figs/A3/a3-12-column.py, function burn; fig:pre-burn-weigh -->
-<metadata id="m3-figure">{"name": "a3-12-burn-and-weigh", "source": "figs/A3/a3-12-column.py", "function": "burn", "labels": ["fig:pre-burn-weigh"], "sha256": "4ebce7342d3b5d3493d63353e6c80f4275e7b792a06b75f5fc5a14e7e8f190e2", "kind": "apparatus", "alt": "A sketch in a row of boxes. Oxygen comes from the left into a hot tube with a small sample. The gas goes on through a first trap, which holds the water, and through a second one, which holds the carbon dioxide. Below the traps stands that each one is weighed before and after."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-burn-and-weigh", "source": "figs/A3/a3-12-column.py", "function": "burn", "labels": ["fig:pre-burn-weigh"], "sha256": "a75919135a20ad925f784799464612f64d7af5c978fe133152a69244ba8a9c5d", "kind": "apparatus", "alt": "A sketch in a row of boxes. Oxygen comes from the left into a hot tube with a small sample. The gas goes on through a first trap, which holds the water, and through a second one, which holds the carbon dioxide. Below the traps stands that each one is weighed before and after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

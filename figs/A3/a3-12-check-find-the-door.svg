@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.19pt" height="169.27pt" viewBox="0 0 349.19 169.27">
 <!-- figure a3-12-check-find-the-door from figs/A3/a3-12-iron.py, function find; fig:pre-check-door -->
-<metadata id="m3-figure">{"name": "a3-12-check-find-the-door", "source": "figs/A3/a3-12-iron.py", "function": "find", "labels": ["fig:pre-check-door"], "sha256": "c2161000807c01b75e3ac026c93090764bb50c0b8e002c36db73cb292da4adce", "kind": "graph", "alt": "Five lying bars with iron in micrograms per litre. The whole way 4.2, without the filter 3.9, without the week in the bottle 3.6, without standing open 1.3, with new gloves 4.0."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-check-find-the-door", "source": "figs/A3/a3-12-iron.py", "function": "find", "labels": ["fig:pre-check-door"], "sha256": "aa98046cadb0c472b4f02bcafef111fb7b2b57166e3ef9ecc87ad618a84c358d", "kind": "graph", "alt": "Five lying bars with iron in micrograms per litre. The whole way 4.2, without the filter 3.9, without the week in the bottle 3.6, without standing open 1.3, with new gloves 4.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

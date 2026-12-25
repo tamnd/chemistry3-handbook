@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a3-12-problem-lake-bottle from figs/A3/a3-12-tasks.py, function lake; fig:pre-lake -->
-<metadata id="m3-figure">{"name": "a3-12-problem-lake-bottle", "source": "figs/A3/a3-12-tasks.py", "function": "lake", "labels": ["fig:pre-lake"], "sha256": "c196624ec27e1a10306454bad31ccd66f5ec2d4215590b341258fb393e018957", "kind": "drawing", "alt": "Six numbered pictures. 1: a bottle is held into a lake with bare hands. 2: its cap lies on the ground. 3: the bottle stands in a warm car for two days. 4: the water runs through a filter. 5: a vial stands open. 6: the instrument, and beside it a second bottle with pure water that is opened only here."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-problem-lake-bottle", "source": "figs/A3/a3-12-tasks.py", "function": "lake", "labels": ["fig:pre-lake"], "sha256": "7b5e5e3675a635ebf7810d7955cda191e48145f3afd8a23c76195700e569e29a", "kind": "drawing", "alt": "Six numbered pictures. 1: a bottle is held into a lake with bare hands. 2: its cap lies on the ground. 3: the bottle stands in a warm car for two days. 4: the water runs through a filter. 5: a vial stands open. 6: the instrument, and beside it a second bottle with pure water that is opened only here."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

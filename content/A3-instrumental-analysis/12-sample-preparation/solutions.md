@@ -97,8 +97,12 @@ Their blank knows only the water of the laboratory and the inside of one more bo
 1. North: 0.97, 0.80 and 0.98. South: 0.85, 0.96 and 0.99. 2. 19.0 and 20.2 mg/g. 3. Both are about a fifth too low. 4. North the cleaning, South the first step.
 :::
 
-::: solution exr:pre-two-labs
+:::: solution exr:pre-two-labs
 @fig:pre-two-labs-answer has each step with its name.
+
+::: figure fig:pre-two-labs-answer {fig=a3-12-answer-two-labs width=1}
+For the solution of @exr:pre-two-labs. The same lines with the name and the recovery of each step. A model.
+:::
 
 1. The points of North stand at 97, 77.6 and 76.0 percent. So the steps have 0.97, $77.6/97 = 0.80$ and $76.0/77.6 = 0.98$. South stands at 85, 81.6 and 80.8, and this gives 0.85, 0.96 and 0.99.
 2. $25.0 \times 0.760 = 19.0$ mg/g and $25.0 \times 0.808 = 20.2$ mg/g.
@@ -106,11 +110,7 @@ Their blank knows only the water of the laboratory and the inside of one more bo
 4. North should look at the cleaning and South at the first step, where the caffeine leaves the leaves. And both should add a known amount *before* the first step. Then each of them would have seen its loss without the help of the other one.
 
 *When does the known addition lie?* If the added caffeine goes into the water at once, while the caffeine of the leaves stays inside, then South will find 100 percent in its first step and feel safe.
-:::
-
-::: figure fig:pre-two-labs-answer {fig=a3-12-answer-two-labs width=1}
-For the solution of @exr:pre-two-labs. The same lines with the name and the recovery of each step. A model.
-:::
+::::
 
 ::: answer exr:pre-instrument-or-mill
 1. 15.7 percent, and the result has 15.7 percent as well. 2. 15.7 percent. 3. 1.1 percent.

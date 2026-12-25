@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.96pt" height="203.12pt" viewBox="0 0 366.96 203.12">
 <!-- figure a3-12-field-to-vial from figs/A3/a3-12-way.py, function way; fig:pre-the-way -->
-<metadata id="m3-figure">{"name": "a3-12-field-to-vial", "source": "figs/A3/a3-12-way.py", "function": "way", "labels": ["fig:pre-the-way"], "sha256": "eb709c1beffe1102493df5c54abd8e8a3b18514652b387e62e2d61a1ec3cd2c1", "kind": "drawing", "alt": "Six pictures in two rows, joined by arrows. A sack of 25 kilograms. A bag of 500 grams. A mill with powder. A spoon with 2.0 grams. A flask with 100 millilitres of water. A vial, a needle with 10 microlitres, and an instrument."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-field-to-vial", "source": "figs/A3/a3-12-way.py", "function": "way", "labels": ["fig:pre-the-way"], "sha256": "618fdc62b17f96f8d659dbe9a5488c2979a30e7db1f9548389632392bd3369f6", "kind": "drawing", "alt": "Six pictures in two rows, joined by arrows. A sack of 25 kilograms. A bag of 500 grams. A mill with powder. A spoon with 2.0 grams. A flask with 100 millilitres of water. A vial, a needle with 10 microlitres, and an instrument."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-12-three-views-extraction from figs/A3/a3-12-way.py, function three; fig:pre-three-views -->
-<metadata id="m3-figure">{"name": "a3-12-three-views-extraction", "source": "figs/A3/a3-12-way.py", "function": "three", "labels": ["fig:pre-three-views"], "sha256": "eb709c1beffe1102493df5c54abd8e8a3b18514652b387e62e2d61a1ec3cd2c1", "kind": "three-views", "alt": "Three panels. What you see: a glass with two liquids, the yellow one above the blue one, and one line between them. What the particles do: full circles are crossing the line in both ways, and there are five times as many above as below. What the symbols say: D is the concentration in B divided by the concentration in water, and it is 5."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-three-views-extraction", "source": "figs/A3/a3-12-way.py", "function": "three", "labels": ["fig:pre-three-views"], "sha256": "618fdc62b17f96f8d659dbe9a5488c2979a30e7db1f9548389632392bd3369f6", "kind": "three-views", "alt": "Three panels. What you see: a glass with two liquids, the yellow one above the blue one, and one line between them. What the particles do: full circles are crossing the line in both ways, and there are five times as many above as below. What the symbols say: D is the concentration in B divided by the concentration in water, and it is 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

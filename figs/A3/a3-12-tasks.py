@@ -55,8 +55,8 @@ def cups(c):
             x = 4.6 + 3.6 * k
             c.arrow((x - 2.5, y + 0.85), (x - 0.9, y + 0.85), color=INK, width=1.1)
             words(c, x - 1.72, y + 1.15, f"{vol} mL", size=FINE)
-            cup(c, x, y, 1.3, 1.75, pink(s), 0.82 if vol == 150 else 0.4, name)
-            surface(c, x, y, 0.82 if vol == 150 else 0.4)
+            cup(c, x, y, 1.3, 1.75, pink(s), 0.92 if vol == 150 else 0.4, name)
+            surface(c, x, y, 0.92 if vol == 150 else 0.4)
     words(c, 5.9, 7.35, "one large rinse", pos="right")
     words(c, 12.85, 5.85, "three small rinses", pos="left")
     # the row of known cups
@@ -112,18 +112,18 @@ def pinks(c):
 
 
 @figure("a3-12-misconception-machine-repairs", size=(FULL, 2.6), kind="graph",
-        alt="Two bell curves over the axis of the result in percent of the true value, both with the middle at 90. The one of the cheap instrument is wide and low, the one of the dear instrument is narrow and high. A broken line at 100 marks the true value. Under the narrow curve nothing of it is reached.")
+        alt="Two bell curves over the axis of the result in percent of the true value, both with the middle at 90. The one of the simple instrument is wide and low, the one of the expensive instrument is narrow and high. A broken line at 100 marks the true value. Under the narrow curve nothing of it is reached.")
 def repairs(c):
     page(c, FULL, 2.6)
     model(c, 13.2, 6.3)
     p = Plot(c, (0.9, 1.2, 13.1, 5.7), (70, 112), (0, 1.08))
     p.axes(range(70, 111, 10), (), "result, percent of the true value", "")
     x = np.linspace(70, 112, 400)
-    for s, h, color, name, at in ((5.0, 0.3, DISTURB, "cheap instrument", (81.5, 0.4)), (1.0, 1.0, ANALYTE, "dear instrument", (91.6, 0.93))):
+    for s, h, color, name, at in ((5.0, 0.3, DISTURB, "simple instrument", (81.5, 0.4)), (1.0, 1.0, ANALYTE, "expensive instrument", (88.3, 0.93))):
         y = h * np.exp(-(((x - 90) / s) ** 2) / 2)
         c.polygon([p.at(70, 0), *[p.at(a, b) for a, b in zip(x, y, strict=True)], p.at(112, 0)], fill=tint(color, 0.85), color=None)
         p.points(x, y, color, 1.5)
-        words(c, *p.at(*at), name, color, pos="right" if s < 2 else "left")
+        words(c, *p.at(*at), name, color, pos="left")
     p.upright(100, color=INK, width=1.2)
     words(c, p.u(100) + 0.15, p.v(0.72), "true value", pos="right")
     c.arrow(p.at(99.7, 0.5), p.at(91.6, 0.5), color=GREY, width=1.2)

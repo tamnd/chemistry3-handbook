@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-12-portions from figs/A3/a3-12-two-liquids.py, function portions; fig:pre-portions -->
-<metadata id="m3-figure">{"name": "a3-12-portions", "source": "figs/A3/a3-12-two-liquids.py", "function": "portions", "labels": ["fig:pre-portions"], "sha256": "54782f08a7b8699bb2d14e56c6cfa66973532fcf97545c43165621e16052c28b", "kind": "graph", "alt": "Computed points for one to ten portions with together 15 millilitres. For D equal to 2 they fall from 63 to 56 percent, for D equal to 5 from 40 to 25, and for D equal to 12 from 22 to 5 percent. Most of the gain comes with the second and the third portion."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-portions", "source": "figs/A3/a3-12-two-liquids.py", "function": "portions", "labels": ["fig:pre-portions"], "sha256": "89e159e9f8cdc6c177886ea120b1469e077d52dae1e9fb9bbce9fe3265b4c78a", "kind": "graph", "alt": "Computed points for one to ten portions with together 15 millilitres. For D equal to 2 they fall from 63 to 56 percent, for D equal to 5 from 40 to 25, and for D equal to 12 from 22 to 5 percent. Most of the gain comes with the second and the third portion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

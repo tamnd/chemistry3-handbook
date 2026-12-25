@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure a3-12-two-layers-one-guest from figs/A3/a3-12-two-liquids.py, function layers; fig:pre-two-layers -->
-<metadata id="m3-figure">{"name": "a3-12-two-layers-one-guest", "source": "figs/A3/a3-12-two-liquids.py", "function": "layers", "labels": ["fig:pre-two-layers"], "sha256": "54782f08a7b8699bb2d14e56c6cfa66973532fcf97545c43165621e16052c28b", "kind": "particles", "alt": "A box with two liquids, B above and water below, both cut into six equal squares. In the squares of B there are 30 full circles, five in each. In the squares of water there are 6, one in each. Arrows cross the border in both ways."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-two-layers-one-guest", "source": "figs/A3/a3-12-two-liquids.py", "function": "layers", "labels": ["fig:pre-two-layers"], "sha256": "89e159e9f8cdc6c177886ea120b1469e077d52dae1e9fb9bbce9fe3265b4c78a", "kind": "particles", "alt": "A box with two liquids, B above and water below, both cut into six equal squares. In the squares of B there are 30 full circles, five in each. In the squares of water there are 6, one in each. Arrows cross the border in both ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

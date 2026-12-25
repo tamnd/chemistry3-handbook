@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure a3-12-check-which-spoon from figs/A3/a3-12-grains.py, function which; fig:pre-check-spoon -->
-<metadata id="m3-figure">{"name": "a3-12-check-which-spoon", "source": "figs/A3/a3-12-grains.py", "function": "which", "labels": ["fig:pre-check-spoon"], "sha256": "04784e86040a9d4904db56af95dc3903995516ac2143e49aa92794816921a9f1", "kind": "particles", "alt": "Three windows into sacks with the same share of dark grains, each with the ring of the same spoon. A: large grains, well mixed. B: small grains, and nearly all of the dark ones lie at the bottom, below the ring. C: small grains, well mixed."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-check-which-spoon", "source": "figs/A3/a3-12-grains.py", "function": "which", "labels": ["fig:pre-check-spoon"], "sha256": "eea685cac42b71ba6a80bd16aed807f1f5d59cefcc4dea7dda7a033856afefc7", "kind": "particles", "alt": "Three windows into sacks with the same share of dark grains, each with the ring of the same spoon. A: large grains, well mixed. B: small grains, and nearly all of the dark ones lie at the bottom, below the ring. C: small grains, well mixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

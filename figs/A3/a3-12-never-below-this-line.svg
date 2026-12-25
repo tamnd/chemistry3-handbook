@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-12-never-below-this-line from figs/A3/a3-12-two-liquids.py, function floor; fig:pre-floor -->
-<metadata id="m3-figure">{"name": "a3-12-never-below-this-line", "source": "figs/A3/a3-12-two-liquids.py", "function": "floor", "labels": ["fig:pre-floor"], "sha256": "54782f08a7b8699bb2d14e56c6cfa66973532fcf97545c43165621e16052c28b", "kind": "graph", "alt": "Computed points for D equal to 5: 40 percent for one portion, 29.6 for three, 26.9 for five and 24.7 for ten. A broken line at 22.3 percent is the floor, and all points lie above it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-never-below-this-line", "source": "figs/A3/a3-12-two-liquids.py", "function": "floor", "labels": ["fig:pre-floor"], "sha256": "89e159e9f8cdc6c177886ea120b1469e077d52dae1e9fb9bbce9fe3265b4c78a", "kind": "graph", "alt": "Computed points for D equal to 5: 40 percent for one portion, 29.6 for three, 26.9 for five and 24.7 for ten. A broken line at 22.3 percent is the floor, and all points lie above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

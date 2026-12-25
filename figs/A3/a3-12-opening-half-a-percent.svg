@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure a3-12-opening-half-a-percent from figs/A3/a3-12-way.py, function opening; fig:pre-opening -->
-<metadata id="m3-figure">{"name": "a3-12-opening-half-a-percent", "source": "figs/A3/a3-12-way.py", "function": "opening", "labels": ["fig:pre-opening"], "sha256": "eb709c1beffe1102493df5c54abd8e8a3b18514652b387e62e2d61a1ec3cd2c1", "kind": "drawing", "alt": "A chain of five links between a sack and a report. The links are called take, grind, dissolve, clean and read. The first four are dull and rusty. The last one is shiny. Under the chain: the first four together are wrong by 5 percent, and the last one by half a percent. The report says plus or minus 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-opening-half-a-percent", "source": "figs/A3/a3-12-way.py", "function": "opening", "labels": ["fig:pre-opening"], "sha256": "618fdc62b17f96f8d659dbe9a5488c2979a30e7db1f9548389632392bd3369f6", "kind": "drawing", "alt": "A chain of five links between a sack and a report. The links are called take, grind, dissolve, clean and read. The first four are dull and rusty. The last one is shiny. Under the chain: the first four together are wrong by 5 percent, and the last one by half a percent. The report says plus or minus 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

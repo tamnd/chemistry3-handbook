@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.85pt" height="133.27pt" viewBox="0 0 326.85 133.27">
 <!-- figure a3-12-check-recovery from figs/A3/a3-12-column.py, function notebook; fig:pre-check-recovery -->
-<metadata id="m3-figure">{"name": "a3-12-check-recovery", "source": "figs/A3/a3-12-column.py", "function": "notebook", "labels": ["fig:pre-check-recovery"], "sha256": "f3113d04abc095e4b6062857ad93571454e044f450fb97e4efe801226585438a", "kind": "drawing", "alt": "A page of a notebook with two columns, step and micrograms of X. At the start 10.0, held by the grains 9.6, still there after the wash 6.9, let go at the end 6.7."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-check-recovery", "source": "figs/A3/a3-12-column.py", "function": "notebook", "labels": ["fig:pre-check-recovery"], "sha256": "a75919135a20ad925f784799464612f64d7af5c978fe133152a69244ba8a9c5d", "kind": "drawing", "alt": "A page of a notebook with two columns, step and micrograms of X. At the start 10.0, held by the grains 9.6, still there after the wash 6.9, let go at the end 6.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-12-problem-two-labs from figs/A3/a3-12-tasks.py, function two; fig:pre-two-labs -->
-<metadata id="m3-figure">{"name": "a3-12-problem-two-labs", "source": "figs/A3/a3-12-tasks.py", "function": "two", "labels": ["fig:pre-two-labs"], "sha256": "c196624ec27e1a10306454bad31ccd66f5ec2d4215590b341258fb393e018957", "kind": "graph", "alt": "The caffeine that is left after each step in two laboratories. North: 100, 97.0, 77.6 and 76.0 percent. South: 100, 85.0, 81.6 and 80.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-problem-two-labs", "source": "figs/A3/a3-12-tasks.py", "function": "two", "labels": ["fig:pre-two-labs"], "sha256": "7b5e5e3675a635ebf7810d7955cda191e48145f3afd8a23c76195700e569e29a", "kind": "graph", "alt": "The caffeine that is left after each step in two laboratories. North: 100, 97.0, 77.6 and 76.0 percent. South: 100, 85.0, 81.6 and 80.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

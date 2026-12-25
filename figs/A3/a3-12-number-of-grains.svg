@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-12-number-of-grains from figs/A3/a3-12-grains.py, function scatter; fig:pre-grains-scatter -->
-<metadata id="m3-figure">{"name": "a3-12-number-of-grains", "source": "figs/A3/a3-12-grains.py", "function": "scatter", "labels": ["fig:pre-grains-scatter"], "sha256": "04784e86040a9d4904db56af95dc3903995516ac2143e49aa92794816921a9f1", "kind": "graph", "alt": "A falling straight line with powers of ten on both axes. Across: grains in the spoon from 100 to 10 million. Up: error in percent. Marked: 31 percent at 1,000 grains, 10 percent at 10,000 grains, and half a percent at 4 million grains."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-number-of-grains", "source": "figs/A3/a3-12-grains.py", "function": "scatter", "labels": ["fig:pre-grains-scatter"], "sha256": "eea685cac42b71ba6a80bd16aed807f1f5d59cefcc4dea7dda7a033856afefc7", "kind": "graph", "alt": "A falling straight line with powers of ten on both axes. Across: grains in the spoon from 100 to 10 million. Up: error in percent. Marked: 31 percent at 1,000 grains, 10 percent at 10,000 grains, and half a percent at 4 million grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-12-litre-into-a-drop from figs/A3/a3-12-column.py, function litre; fig:pre-litre -->
-<metadata id="m3-figure">{"name": "a3-12-litre-into-a-drop", "source": "figs/A3/a3-12-column.py", "function": "litre", "labels": ["fig:pre-litre"], "sha256": "f3113d04abc095e4b6062857ad93571454e044f450fb97e4efe801226585438a", "kind": "graph", "alt": "Two computed straight lines from the origin. The volume of water that was held goes from 0 to 1000 millilitres. At 1000 millilitres the upper line, for a recovery of 1, is at 500 times, and the lower one, for a recovery of 0.90, at 450 times."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-litre-into-a-drop", "source": "figs/A3/a3-12-column.py", "function": "litre", "labels": ["fig:pre-litre"], "sha256": "a75919135a20ad925f784799464612f64d7af5c978fe133152a69244ba8a9c5d", "kind": "graph", "alt": "Two computed straight lines from the origin. The volume of water that was held goes from 0 to 1000 millilitres. At 1000 millilitres the upper line, for a recovery of 1, is at 500 times, and the lower one, for a recovery of 0.90, at 450 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

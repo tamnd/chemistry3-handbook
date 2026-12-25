@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-12-lab-pink-steps from figs/A3/a3-12-tasks.py, function pinks; fig:pre-lab-steps -->
-<metadata id="m3-figure">{"name": "a3-12-lab-pink-steps", "source": "figs/A3/a3-12-tasks.py", "function": "pinks", "labels": ["fig:pre-lab-steps"], "sha256": "c196624ec27e1a10306454bad31ccd66f5ec2d4215590b341258fb393e018957", "kind": "graph", "alt": "An empty graph for the own points, with an axis in powers of ten from 0.001 to 100 drops in a litre. Faint computed steps stand in it: A 2.6, and B 7.8, 0.15 and 0.003. A broken line is at 0.8, the limit of a phone. A and the first rinse of B are above it, the other two are below it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-lab-pink-steps", "source": "figs/A3/a3-12-tasks.py", "function": "pinks", "labels": ["fig:pre-lab-steps"], "sha256": "7b5e5e3675a635ebf7810d7955cda191e48145f3afd8a23c76195700e569e29a", "kind": "graph", "alt": "An empty graph for the own points, with an axis in powers of ten from 0.001 to 100 drops in a litre. Faint computed steps stand in it: A 2.6, and B 7.8, 0.15 and 0.003. A broken line is at 0.8, the limit of a phone. A and the first rinse of B are above it, the other two are below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

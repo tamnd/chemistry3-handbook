@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure a3-12-one-large-three-small from figs/A3/a3-12-two-liquids.py, function one_three; fig:pre-one-three -->
-<metadata id="m3-figure">{"name": "a3-12-one-large-three-small", "source": "figs/A3/a3-12-two-liquids.py", "function": "one_three", "labels": ["fig:pre-one-three"], "sha256": "54782f08a7b8699bb2d14e56c6cfa66973532fcf97545c43165621e16052c28b", "kind": "drawing", "alt": "Two rows of glasses, each with 50 millilitres of water. Above: one portion of 15 millilitres of B, and 40 percent of X stays in the water. Below: three portions of 5 millilitres, and what stays goes from 66.7 to 44.4 to 29.6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-one-large-three-small", "source": "figs/A3/a3-12-two-liquids.py", "function": "one_three", "labels": ["fig:pre-one-three"], "sha256": "89e159e9f8cdc6c177886ea120b1469e077d52dae1e9fb9bbce9fe3265b4c78a", "kind": "drawing", "alt": "Two rows of glasses, each with 50 millilitres of water. Above: one portion of 15 millilitres of B, and 40 percent of X stays in the water. Below: three portions of 5 millilitres, and what stays goes from 66.7 to 44.4 to 29.6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.69pt" height="146.23pt" viewBox="0 0 364.69 146.23">
 <!-- figure a3-12-lab-line-of-known-cups from figs/A3/a3-12-tasks.py, function sheet; fig:pre-lab-sheet -->
-<metadata id="m3-figure">{"name": "a3-12-lab-line-of-known-cups", "source": "figs/A3/a3-12-tasks.py", "function": "sheet", "labels": ["fig:pre-lab-sheet"], "sha256": "ce23b38897c909f56371db4060e23dfbc8b48c270dbefe7029148c4821265e60", "kind": "drawing", "alt": "A table with six columns. The first one has the known cups 0, 1, 2, 4 and 8 drops in a litre. The next ones, for the value in the picture, the share of light and the signal, are empty. The two columns on the right are computed: share of light 1, 0.955, 0.912, 0.832 and 0.692, and signal 0, 4.5, 8.8, 16.8 and 30.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-12-lab-line-of-known-cups", "source": "figs/A3/a3-12-tasks.py", "function": "sheet", "labels": ["fig:pre-lab-sheet"], "sha256": "7b5e5e3675a635ebf7810d7955cda191e48145f3afd8a23c76195700e569e29a", "kind": "drawing", "alt": "A table with six columns. The first one has the known cups 0, 1, 2, 4 and 8 drops in a litre. The next ones, for the value in the picture, the share of light and the signal, are empty. The two columns on the right are computed: share of light 1, 0.955, 0.912, 0.832 and 0.692, and signal 0, 4.5, 8.8, 16.8 and 30.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
