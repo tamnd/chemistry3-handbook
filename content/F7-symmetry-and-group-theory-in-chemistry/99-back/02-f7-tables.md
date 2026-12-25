@@ -12,7 +12,7 @@ How the fifteen groups stand in this volume. The axis $z$ points up, $y$ to the 
 
 **A warning before you compare two books.** Many books put the molecule of water into the plane $xz$. Then $\mathrm{B_1}$ and $\mathrm{B_2}$ change places. The same happens to the rows B of $\mathrm{D_{2h}}$, and to $\mathrm{B_1}$ and $\mathrm{B_2}$ of $\mathrm{D_{4h}}$ when the axes $C_2'$ go between the atoms. Nothing in the molecule changes. So compare the axes before the names (@prop:chr-axes-first).
 
-## The fifteen character tables {#sec:f7-tables}
+## The fifteen character tables {#sec:f7-fifteen-tables}
 
 The first number in the head of a column says how many moves the class has. A row with a pair or a set of three has 2 or 3 in the column of $E$. The last two columns say what belongs to a row: a step along an axis, $x$, $y$ or $z$, a turn about an axis, $R_x$, $R_y$ or $R_z$, and the products of two steps. Brackets hold functions that no table can take apart. Under a wide table the functions stand in two lines.
 
