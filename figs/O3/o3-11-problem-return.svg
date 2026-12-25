@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-11-problem-return from figs/O3/o3-11-problem-return.py, function views; fig:ipr-problem-return -->
-<metadata id="m3-figure">{"name": "o3-11-problem-return", "source": "figs/O3/o3-11-problem-return.py", "function": "views", "labels": ["fig:ipr-problem-return"], "sha256": "f124ecc80ec959d44a28f119190854a3c2d5c33a593e7234ff40dd900f78bc94", "kind": "graph", "alt": "Two falling curves over 12 hours. The lower one, the turning of light, passes one half at 2.4 hours. The upper one, the starting compound, passes one half at 6.4 hours."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-problem-return", "source": "figs/O3/o3-11-problem-return.py", "function": "views", "labels": ["fig:ipr-problem-return"], "sha256": "b935dd86fc06248231a3022cba63f073866ed1eb693d3060685cc17f2aa96f29", "kind": "graph", "alt": "Two falling curves over 12 hours. The lower one, the turning of light, passes one half at 2.4 hours. The upper one, the starting compound, passes one half at 6.4 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

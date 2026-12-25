@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure o3-11-energy-of-a-pair from figs/O3/o3-11-energy-of-a-pair.py, function views; fig:ipr-energy-of-a-pair -->
-<metadata id="m3-figure">{"name": "o3-11-energy-of-a-pair", "source": "figs/O3/o3-11-energy-of-a-pair.py", "function": "views", "labels": ["fig:ipr-energy-of-a-pair"], "sha256": "7879c38b8e3932cd095db4a4577353b4855dbfd59b148e77b671619e6188f2d1", "kind": "graph", "alt": "Two curves that rise towards zero from the left. The one for ethanol is much deeper: minus 19 kilojoules per mole at 3 ångström. The one for water begins at minus 6. A dashed line marks RT. Water crosses it at 7 ångström and ethanol at 23."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-energy-of-a-pair", "source": "figs/O3/o3-11-energy-of-a-pair.py", "function": "views", "labels": ["fig:ipr-energy-of-a-pair"], "sha256": "8df63d654d1d6b408b01dce854e8cd87ccc617aa2c5a450a3409e662344b213a", "kind": "graph", "alt": "Two curves that rise towards zero from the left. The one for ethanol is much deeper: minus 19 kilojoules per mole at 3 ångström. The one for water begins at minus 6. A dashed line marks RT. Water crosses it at 7 ångström and ethanol at 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

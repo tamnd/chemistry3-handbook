@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o3-11-hand-is-lost-before-product from figs/O3/o3-11-hand-is-lost-before-product.py, function views; fig:ipr-hand-is-lost -->
-<metadata id="m3-figure">{"name": "o3-11-hand-is-lost-before-product", "source": "figs/O3/o3-11-hand-is-lost-before-product.py", "function": "views", "labels": ["fig:ipr-hand-is-lost"], "sha256": "1089e054df52aff256ca125311ea4a9c12fd52606a74562e902d81fd9b4570be", "kind": "graph", "alt": "Two falling curves over 20 hours. The turning of light reaches one half after 3.9 hours, and the starting compound after 9.6 hours. The space between the curves is the compound that has come home without its hand."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-hand-is-lost-before-product", "source": "figs/O3/o3-11-hand-is-lost-before-product.py", "function": "views", "labels": ["fig:ipr-hand-is-lost"], "sha256": "2014a269c535f5389fd4def0577bec39c81b3ec33a3f423a0f8eba91edef9e34", "kind": "graph", "alt": "Two falling curves over 20 hours. The turning of light reaches one half after 3.9 hours, and the starting compound after 9.6 hours. The space between the curves is the compound that has come home without its hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

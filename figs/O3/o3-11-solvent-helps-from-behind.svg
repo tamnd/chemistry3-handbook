@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-11-solvent-helps-from-behind from figs/O3/o3-11-solvent-helps-from-behind.py, function views; fig:ipr-solvent-helps -->
-<metadata id="m3-figure">{"name": "o3-11-solvent-helps-from-behind", "source": "figs/O3/o3-11-solvent-helps-from-behind.py", "function": "views", "labels": ["fig:ipr-solvent-helps"], "sha256": "fdc86e9f1047f4296fa92995afc8cc3669177502c3f7f0ad8e2dd332c1de8921", "kind": "drawing", "alt": "Two frames. On the left a carbon atom with three groups and a leaving group far away, with a large plus and a large minus. On the right a molecule of the solvent touches the carbon atom from the back. Now the solvent and the carbon atom share a smaller plus, and the leaving group has a smaller minus."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-solvent-helps-from-behind", "source": "figs/O3/o3-11-solvent-helps-from-behind.py", "function": "views", "labels": ["fig:ipr-solvent-helps"], "sha256": "00e7b8ed388e9835d3c427af937ebfabe558ecfc60b9c3585cb43c0e98eaf4fb", "kind": "drawing", "alt": "Two frames. On the left a carbon atom with three groups and a leaving group far away, with a large plus and a large minus. On the right a molecule of the solvent touches the carbon atom from the back. Now the solvent and the carbon atom share a smaller plus, and the leaving group has a smaller minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

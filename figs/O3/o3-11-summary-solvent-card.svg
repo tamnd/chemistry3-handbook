@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure o3-11-summary-solvent-card from figs/O3/o3-11-summary-solvent-card.py, function views; fig:ipr-summary-card -->
-<metadata id="m3-figure">{"name": "o3-11-summary-solvent-card", "source": "figs/O3/o3-11-summary-solvent-card.py", "function": "views", "labels": ["fig:ipr-summary-card"], "sha256": "1b2d75b16be95524c79abdd81325805d047b33824653569a29888e915c946aa7", "kind": "map", "alt": "Two cards, one over the other. The upper one has four kinds of steps with an arrow each: a bond opens, up; two neutral ones meet, up; an ion meets a neutral one, a little down; plus and minus meet, down. The lower one has the contact pair, the separated pair and the free ions, and the clue that sees each of them."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-summary-solvent-card", "source": "figs/O3/o3-11-summary-solvent-card.py", "function": "views", "labels": ["fig:ipr-summary-card"], "sha256": "300a84506515de1731e9cde18b8ef8a57af51099cfd2f6f08623b55e297223b9", "kind": "map", "alt": "Two cards, one over the other. The upper one has four kinds of steps with an arrow each: a bond opens, up; two neutral ones meet, up; an ion meets a neutral one, a little down; plus and minus meet, down. The lower one has the contact pair, the separated pair and the free ions, and the clue that sees each of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

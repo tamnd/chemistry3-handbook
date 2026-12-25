@@ -260,7 +260,7 @@ The means of both rows are nearly zero, which saves you work. The slope is the s
 :::
 
 ::: answer exr:ipr-slope-with-error
-*(a)* 0.65 and 0.00. *(b)* 0.014. *(c)* Nearly. *(d)* $m$ stays, and the intercept moves.
+*(a)* 0.65 and 0.00. *(b)* 0.014. *(c)* They lie two standard errors apart: no clear contradiction, no good agreement. *(d)* $m$ stays, and the intercept moves.
 :::
 
 ::: solution exr:ipr-slope-with-error

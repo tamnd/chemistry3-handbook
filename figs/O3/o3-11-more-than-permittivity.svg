@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-11-more-than-permittivity from figs/O3/o3-11-more-than-permittivity.py, function views; fig:ipr-more-than-permittivity -->
-<metadata id="m3-figure">{"name": "o3-11-more-than-permittivity", "source": "figs/O3/o3-11-more-than-permittivity.py", "function": "views", "labels": ["fig:ipr-more-than-permittivity"], "sha256": "3304c2d16867aaeaec5d841ca2d164cda1966c8bab83d8363f1de6cb103e9bc5", "kind": "graph", "alt": "Four points. Ethanol, methanol and water lie on a rising dashed line. Acetic acid is far to the left, at a permittivity of 6.25, and stands higher than ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-more-than-permittivity", "source": "figs/O3/o3-11-more-than-permittivity.py", "function": "views", "labels": ["fig:ipr-more-than-permittivity"], "sha256": "69db9dca09dfedbfaac34635c63a52dbbac8f1e1998772d10ae9ce9db1d471f7", "kind": "graph", "alt": "Four points. Ethanol, methanol and water lie on a rising dashed line. Acetic acid is far to the left, at a permittivity of 6.25, and stands higher than ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

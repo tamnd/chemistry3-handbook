@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure o3-11-salt-makes-the-liquid-more-polar from figs/O3/o3-11-salt-makes-the-liquid-more-polar.py, function views; fig:ipr-salt-more-polar -->
-<metadata id="m3-figure">{"name": "o3-11-salt-makes-the-liquid-more-polar", "source": "figs/O3/o3-11-salt-makes-the-liquid-more-polar.py", "function": "views", "labels": ["fig:ipr-salt-more-polar"], "sha256": "8fcade9f9a39582a3c15b992dfc6755986ffaa42ba61b9b571b3c5ddb4eb65f6", "kind": "drawing", "alt": "In the middle a stretched bond with a small plus on R and a small minus on Cl. Around the plus end stand anions Z, around the minus end cations M. Small discs of solvent fill the space between."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-salt-makes-the-liquid-more-polar", "source": "figs/O3/o3-11-salt-makes-the-liquid-more-polar.py", "function": "views", "labels": ["fig:ipr-salt-more-polar"], "sha256": "cfd722d98ab730d1299070a49f3dbf8845660daf049b95f03cf8a004b3141b5c", "kind": "drawing", "alt": "In the middle a stretched bond with a small plus on R and a small minus on Cl. Around the plus end stand anions Z, around the minus end cations M. Small discs of solvent fill the space between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

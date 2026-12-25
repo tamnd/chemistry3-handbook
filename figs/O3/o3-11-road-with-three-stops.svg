@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o3-11-road-with-three-stops from figs/O3/o3-11-road-with-three-stops.py, function views; fig:ipr-road-with-three-stops -->
-<metadata id="m3-figure">{"name": "o3-11-road-with-three-stops", "source": "figs/O3/o3-11-road-with-three-stops.py", "function": "views", "labels": ["fig:ipr-road-with-three-stops"], "sha256": "3d626d16f275f9d6879b8179ad6dba00175be7260c439543bd74896393a08c91", "kind": "energy-profile", "alt": "An energy curve with four valleys. It climbs from the molecule over a high pass to the contact pair, over a small pass to the separated pair, over another small pass to the free ions. Over each valley stands its drawing. Arrows show the ways back and on."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-road-with-three-stops", "source": "figs/O3/o3-11-road-with-three-stops.py", "function": "views", "labels": ["fig:ipr-road-with-three-stops"], "sha256": "22445223a82e41216f957703c80e97a9f1d5578c4d1831fae01b1830b9a1b76b", "kind": "energy-profile", "alt": "An energy curve with four valleys. It climbs from the molecule over a high pass to the contact pair, over a small pass to the separated pair, over another small pass to the free ions. Over each valley stands its drawing. Arrows show the ways back and on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

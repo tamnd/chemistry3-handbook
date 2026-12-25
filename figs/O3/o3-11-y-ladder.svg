@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure o3-11-y-ladder from figs/O3/o3-11-y-ladder.py, function views; fig:ipr-y-ladder -->
-<metadata id="m3-figure">{"name": "o3-11-y-ladder", "source": "figs/O3/o3-11-y-ladder.py", "function": "views", "labels": ["fig:ipr-y-ladder"], "sha256": "c33698e9911cdd4613e87ea83541e890440420fc67d5825deb1f50657649c6cb", "kind": "map", "alt": "A ladder with a rung for each whole number of Y, from minus 2 to plus 3. On the left ethanol stands at minus 2.03, methanol at minus 1.09, 80 percent ethanol at 0, 50 percent ethanol at 1.66, 50 percent methanol at 1.97 and water at 3.49. On the right acetic acid stands at minus 1.64, a mixture of equal parts of acetic and formic acid at 0.76, and one with 90 percent of formic acid at 1.86."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-y-ladder", "source": "figs/O3/o3-11-y-ladder.py", "function": "views", "labels": ["fig:ipr-y-ladder"], "sha256": "dc529b225c7f36716ab460028824e0eb302c0857f52b522ddb5c3918cb936e99", "kind": "map", "alt": "A ladder with a rung for each whole number of Y, from minus 2 to plus 3. On the left ethanol stands at minus 2.03, methanol at minus 1.09, 80 percent ethanol at 0, 50 percent ethanol at 1.66, 50 percent methanol at 1.97 and water at 3.49. On the right acetic acid stands at minus 1.64, a mixture of equal parts of acetic and formic acid at 0.76, and one with 90 percent of formic acid at 1.86."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

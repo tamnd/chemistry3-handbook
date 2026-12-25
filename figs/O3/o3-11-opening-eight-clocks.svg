@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o3-11-opening-eight-clocks from figs/O3/o3-11-opening-eight-clocks.py, function views; fig:ipr-opening-eight-clocks -->
-<metadata id="m3-figure">{"name": "o3-11-opening-eight-clocks", "source": "figs/O3/o3-11-opening-eight-clocks.py", "function": "views", "labels": ["fig:ipr-opening-eight-clocks"], "sha256": "99143c4d8e04ecf4a1282a379446dabd46820e649b1f2dedbcdd5307a95bb8f1", "kind": "drawing", "alt": "Eight glasses in a row, with 100, 90, 80, 70, 60, 50, 40 and 0 percent of ethanol. More and more blue dots of water are in them. The clocks under them say 83 days, 4.6 days, 21 hours, 4.7 hours, 91 minutes, 31 minutes, 9.0 minutes and 21 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-opening-eight-clocks", "source": "figs/O3/o3-11-opening-eight-clocks.py", "function": "views", "labels": ["fig:ipr-opening-eight-clocks"], "sha256": "1038bc9623bec640585225643afb4cf33cef2184247c33137f8c605e29e9fc15", "kind": "drawing", "alt": "Eight glasses in a row, with 100, 90, 80, 70, 60, 50, 40 and 0 percent of ethanol. More and more blue dots of water are in them. The clocks under them say 83 days, 4.6 days, 21 hours, 4.7 hours, 91 minutes, 31 minutes, 9.0 minutes and 21 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

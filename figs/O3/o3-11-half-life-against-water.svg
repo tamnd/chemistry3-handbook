@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o3-11-half-life-against-water from figs/O3/o3-11-half-life-against-water.py, function views; fig:ipr-half-life-against-water -->
-<metadata id="m3-figure">{"name": "o3-11-half-life-against-water", "source": "figs/O3/o3-11-half-life-against-water.py", "function": "views", "labels": ["fig:ipr-half-life-against-water"], "sha256": "e34a721e3181f8bfa126d40317535c47dd06416b06d997696df37537bc2a56fe", "kind": "graph", "alt": "Eight points that fall from the upper left to the lower right. Without water half of the substance has reacted after 83 days, and in pure water after 21 seconds. The first step, from no water to 10 percent, is the largest one."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-half-life-against-water", "source": "figs/O3/o3-11-half-life-against-water.py", "function": "views", "labels": ["fig:ipr-half-life-against-water"], "sha256": "8e47682a5e69f50352d358708fae85234e4799c4ccf1c68b215a5342a4cbb81a", "kind": "graph", "alt": "Eight points that fall from the upper left to the lower right. Without water half of the substance has reacted after 83 days, and in pure water after 21 seconds. The first step, from no water to 10 percent, is the largest one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o3-11-check-faster-or-slower-in-water from figs/O3/o3-11-check-faster-or-slower-in-water.py, function views; fig:ipr-check-faster-or-slower -->
-<metadata id="m3-figure">{"name": "o3-11-check-faster-or-slower-in-water", "source": "figs/O3/o3-11-check-faster-or-slower-in-water.py", "function": "views", "labels": ["fig:ipr-check-faster-or-slower"], "sha256": "76e4a2b7b490e9d669a731163b4acfc78f0f387c608b90379e8c1f55946f2baa", "kind": "drawing", "alt": "Four rows with a number, a step and an empty box. One: a chloride R Cl opens into two ions. Two: an anion attacks a neutral molecule R X. Three: a cation and an anion close a bond. Four: two neutral molecules become a salt."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-check-faster-or-slower-in-water", "source": "figs/O3/o3-11-check-faster-or-slower-in-water.py", "function": "views", "labels": ["fig:ipr-check-faster-or-slower"], "sha256": "32db4752312df299073b02f17db92966255305abd082b93ba103e323f09609ed", "kind": "drawing", "alt": "Four rows with a number, a step and an empty box. One: a chloride R Cl opens into two ions. Two: an anion attacks a neutral molecule R X. Three: a cation and an anion close a bond. Four: two neutral molecules become a salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

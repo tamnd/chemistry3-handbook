@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o3-11-check-three-curves from figs/O3/o3-11-check-three-curves.py, function views; fig:ipr-check-three-curves -->
-<metadata id="m3-figure">{"name": "o3-11-check-three-curves", "source": "figs/O3/o3-11-check-three-curves.py", "function": "views", "labels": ["fig:ipr-check-three-curves"], "sha256": "95d05677358908becd9add9a452afe21bdfe3ebf876a227f977db63449b30f36", "kind": "graph", "alt": "Three curves that start at 1 without salt. K rises gently in a straight line. L falls. M rises steeply at first and then gently, up to 2.2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-check-three-curves", "source": "figs/O3/o3-11-check-three-curves.py", "function": "views", "labels": ["fig:ipr-check-three-curves"], "sha256": "25bd776e9aca9421e9f217f7d9e46dc43a71821120e151bd0638cd88a830a42a", "kind": "graph", "alt": "Three curves that start at 1 without salt. K rises gently in a straight line. L falls. M rises steeply at first and then gently, up to 2.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

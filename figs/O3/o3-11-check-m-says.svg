@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-11-check-m-says from figs/O3/o3-11-check-m-says.py, function views; fig:ipr-check-m-says -->
-<metadata id="m3-figure">{"name": "o3-11-check-m-says", "source": "figs/O3/o3-11-check-m-says.py", "function": "views", "labels": ["fig:ipr-check-m-says"], "sha256": "118094fb1aba7ccd596755267b07cdf59aabbe894d94db1924c0e41a8658ab44", "kind": "graph", "alt": "Three lines through one point at zero. P is the steepest one, Q is in the middle, and R is nearly flat."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-check-m-says", "source": "figs/O3/o3-11-check-m-says.py", "function": "views", "labels": ["fig:ipr-check-m-says"], "sha256": "664f74e59a524df671d0db941182c917219592dd25b30aa33907e8b0856e3863", "kind": "graph", "alt": "Three lines through one point at zero. P is the steepest one, Q is in the middle, and R is nearly flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

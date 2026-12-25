@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o3-11-trap-between-two-ions from figs/O3/o3-11-trap-between-two-ions.py, function views; fig:ipr-trap-between-two-ions -->
-<metadata id="m3-figure">{"name": "o3-11-trap-between-two-ions", "source": "figs/O3/o3-11-trap-between-two-ions.py", "function": "views", "labels": ["fig:ipr-trap-between-two-ions"], "sha256": "1b6822f7e72475cac67a268337d452ea1fbe4cb4ec56db9d439852f17da403ad", "kind": "drawing", "alt": "In the upper row a separated pair R plus and X minus stands beside an ion pair M plus and Z minus. An arrow leads to the lower row: R plus and Z minus are a pair now, and M plus and X minus are the other one. The arrow back to R X is crossed out, and an arrow leads from the new pair to the product."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-trap-between-two-ions", "source": "figs/O3/o3-11-trap-between-two-ions.py", "function": "views", "labels": ["fig:ipr-trap-between-two-ions"], "sha256": "81353e86f89403d0882264c24fdbe558375325e9d7171d0eb93284c05adca31a", "kind": "drawing", "alt": "In the upper row a separated pair R plus and X minus stands beside an ion pair M plus and Z minus. An arrow leads to the lower row: R plus and Z minus are a pair now, and M plus and X minus are the other one. The arrow back to R X is crossed out, and an arrow leads from the new pair to the product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

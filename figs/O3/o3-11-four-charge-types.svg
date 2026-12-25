@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.99pt" height="212.7pt" viewBox="0 0 359.99 212.7">
 <!-- figure o3-11-four-charge-types from figs/O3/o3-11-four-charge-types.py, function views; fig:ipr-four-charge-types -->
-<metadata id="m3-figure">{"name": "o3-11-four-charge-types", "source": "figs/O3/o3-11-four-charge-types.py", "function": "views", "labels": ["fig:ipr-four-charge-types"], "sha256": "69e2ff2371c291b75b0ce30498f77fb15cad9d9d1cfd3320bd7b4ebaf112c629", "kind": "drawing", "alt": "Four rows. A whole molecule opens: a long arrow upwards. An amine and a halide without charges get two charged ends: a long arrow upwards. A hydroxide ion meets a neutral halide and the minus spreads: a short arrow downwards. A hydroxide ion meets a cation and the charges shrink: a long arrow downwards."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-four-charge-types", "source": "figs/O3/o3-11-four-charge-types.py", "function": "views", "labels": ["fig:ipr-four-charge-types"], "sha256": "a104a67c6cd59f3f1053fb4e679b74cbe70276e3e903e9f8972e784d672a32ac", "kind": "drawing", "alt": "Four rows. A whole molecule opens: a long arrow upwards. An amine and a halide without charges get two charged ends: a long arrow upwards. A hydroxide ion meets a neutral halide and the minus spreads: a short arrow downwards. A hydroxide ion meets a cation and the charges shrink: a long arrow downwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

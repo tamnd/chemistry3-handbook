@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure o3-11-marked-oxygen-in-the-pair from figs/O3/o3-11-marked-oxygen-in-the-pair.py, function views; fig:ipr-marked-oxygen -->
-<metadata id="m3-figure">{"name": "o3-11-marked-oxygen-in-the-pair", "source": "figs/O3/o3-11-marked-oxygen-in-the-pair.py", "function": "views", "labels": ["fig:ipr-marked-oxygen"], "sha256": "18b436a1eb3f4c7544b20a6ba4eb12e97448f97307fc6b5c800814653750d1ba", "kind": "drawing", "alt": "Four drawings with arrows between them. The carbon part is bonded to the marked oxygen, 18 O, of a leaving group. The bond opens to a pair. The anion turns. The bond closes with the other oxygen atom, and the marked one points away."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-marked-oxygen-in-the-pair", "source": "figs/O3/o3-11-marked-oxygen-in-the-pair.py", "function": "views", "labels": ["fig:ipr-marked-oxygen"], "sha256": "6b3522f308cc32f8d9a1219aa067dc284f74eca72f411b6e47095b668534274b", "kind": "drawing", "alt": "Four drawings with arrows between them. The carbon part is bonded to the marked oxygen, 18 O, of a leaving group. The bond opens to a pair. The anion turns. The bond closes with the other oxygen atom, and the marked one points away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

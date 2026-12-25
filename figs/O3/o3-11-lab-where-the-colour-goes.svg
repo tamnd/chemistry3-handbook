@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.51pt" height="169.36pt" viewBox="0 0 355.51 169.36">
 <!-- figure o3-11-lab-where-the-colour-goes from figs/O3/o3-11-lab-where-the-colour-goes.py, function views; fig:ipr-lab-where-colour-goes -->
-<metadata id="m3-figure">{"name": "o3-11-lab-where-the-colour-goes", "source": "figs/O3/o3-11-lab-where-the-colour-goes.py", "function": "views", "labels": ["fig:ipr-lab-where-colour-goes"], "sha256": "6e17bb815fef60892468767dcd4cd2fdf585a5eed2914e6f58ff6ad4d92505f8", "kind": "drawing", "alt": "Two layers. In the lower layer, water, a large anion and small cations have water molecules turned round them. In the upper layer, oil, long orange zigzag chains lie between grey zigzag chains, without any charge."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-lab-where-the-colour-goes", "source": "figs/O3/o3-11-lab-where-the-colour-goes.py", "function": "views", "labels": ["fig:ipr-lab-where-colour-goes"], "sha256": "b64573a6f2be340bbc837818efe1353a88ce4586d75bf7de952b7b4afc8b001d", "kind": "drawing", "alt": "Two layers. In the lower layer, water, a large anion and small cations have water molecules turned round them. In the upper layer, oil, long orange zigzag chains lie between grey zigzag chains, without any charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

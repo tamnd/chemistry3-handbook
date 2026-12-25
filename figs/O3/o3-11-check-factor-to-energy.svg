@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-11-check-factor-to-energy from figs/O3/o3-11-check-factor-to-energy.py, function views; fig:ipr-check-factor-to-energy -->
-<metadata id="m3-figure">{"name": "o3-11-check-factor-to-energy", "source": "figs/O3/o3-11-check-factor-to-energy.py", "function": "views", "labels": ["fig:ipr-check-factor-to-energy"], "sha256": "d98800e0eaf8f79adb93d6d9c251c47aca71ccf22c51cbdb45f2f09f60109c30", "kind": "graph", "alt": "A straight line through zero. The axis below has the factors 1, 10, 100, 1000 and 10 000 at equal distances, the axis on the left has 0 to 25 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-check-factor-to-energy", "source": "figs/O3/o3-11-check-factor-to-energy.py", "function": "views", "labels": ["fig:ipr-check-factor-to-energy"], "sha256": "e1c36966e1cdc0bf607f3386bcc1ecb544bd34e3f70bd7834a7c04ae01a369de", "kind": "graph", "alt": "A straight line through zero. The axis below has the factors 1, 10, 100, 1000 and 10 000 at equal distances, the axis on the left has 0 to 25 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="155.07pt" viewBox="0 0 363.81 155.07">
 <!-- figure o3-11-water-turns-round-a-charge from figs/O3/o3-11-water-turns-round-a-charge.py, function views; fig:ipr-water-turns -->
-<metadata id="m3-figure">{"name": "o3-11-water-turns-round-a-charge", "source": "figs/O3/o3-11-water-turns-round-a-charge.py", "function": "views", "labels": ["fig:ipr-water-turns"], "sha256": "1106f355af3659378fce8e630bd68760dff57dc971c0ec2a1d0450389bc3ea90", "kind": "drawing", "alt": "Two frames. On the left a molecule R Cl with water molecules that point in all directions. On the right a cation with the oxygen side of each water turned to it, and a chloride with a hydrogen of each water turned to it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-water-turns-round-a-charge", "source": "figs/O3/o3-11-water-turns-round-a-charge.py", "function": "views", "labels": ["fig:ipr-water-turns"], "sha256": "e0793d9f53f2f60f74b79a1dbc682a4fa8065b4c2013e9a5ec7e5f7f2e3e8f27", "kind": "drawing", "alt": "Two frames. On the left a molecule R Cl with water molecules that point in all directions. On the right a cation with the oxygen side of each water turned to it, and a chloride with a hydrogen of each water turned to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

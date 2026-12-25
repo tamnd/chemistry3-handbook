@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-11-winstein-line from figs/O3/o3-11-winstein-line.py, function views; fig:ipr-winstein-line -->
-<metadata id="m3-figure">{"name": "o3-11-winstein-line", "source": "figs/O3/o3-11-winstein-line.py", "function": "views", "labels": ["fig:ipr-winstein-line"], "sha256": "c28f6836c30a13f9b1476525486d97ff5612922a85932f4de4fb612361d00df3", "kind": "graph", "alt": "Two rising lines on a graph of the logarithm of the rate constant against Y. Eight full points of tert-butyl chloride lie on the lower line, two open points of tert-butyl bromide on the upper one. Both lines have nearly the same slope."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-winstein-line", "source": "figs/O3/o3-11-winstein-line.py", "function": "views", "labels": ["fig:ipr-winstein-line"], "sha256": "d5b70d5e8dd7e95a1442480d130f5d91d8ec108a9c59131b48210da1df65fa42", "kind": "graph", "alt": "Two rising lines on a graph of the logarithm of the rate constant against Y. Eight full points of tert-butyl chloride lie on the lower line, two open points of tert-butyl bromide on the upper one. Both lines have nearly the same slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

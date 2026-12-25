@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure o3-11-three-salts-three-curves from figs/O3/o3-11-three-salts-three-curves.py, function views; fig:ipr-three-salts-three-curves -->
-<metadata id="m3-figure">{"name": "o3-11-three-salts-three-curves", "source": "figs/O3/o3-11-three-salts-three-curves.py", "function": "views", "labels": ["fig:ipr-three-salts-three-curves"], "sha256": "f8a2f287de78d236254f5b3986e879d7ff5cd87272e8ce561bf06629dfdc1ef7", "kind": "graph", "alt": "Three curves that start at 1 without salt. The salt Z rises gently in a straight line to 1.3. The common ion falls to 0.4. The trap rises steeply to nearly 2 and then goes on gently."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-three-salts-three-curves", "source": "figs/O3/o3-11-three-salts-three-curves.py", "function": "views", "labels": ["fig:ipr-three-salts-three-curves"], "sha256": "19ba61500e84508ab0e9dfa61efb2e2771112b78a9285d0b9f4419a78cc1ca85", "kind": "graph", "alt": "Three curves that start at 1 without salt. The salt Z rises gently in a straight line to 1.3. The common ion falls to 0.4. The trap rises steeply to nearly 2 and then goes on gently."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

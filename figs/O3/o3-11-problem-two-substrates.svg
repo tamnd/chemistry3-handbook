@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o3-11-problem-two-substrates from figs/O3/o3-11-problem-two-substrates.py, function views; fig:ipr-problem-two-substrates -->
-<metadata id="m3-figure">{"name": "o3-11-problem-two-substrates", "source": "figs/O3/o3-11-problem-two-substrates.py", "function": "views", "labels": ["fig:ipr-problem-two-substrates"], "sha256": "66a6e4e821bbf885b29f7cd00eaeaa54d91013dc0b000662e635b5ff685feec2", "kind": "graph", "alt": "Two rising lines with points against Y from minus 2 to 3. The full points go from minus 6.9 to minus 2.15, the open points from minus 4.9 to minus 3.15. The lines cross between 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-problem-two-substrates", "source": "figs/O3/o3-11-problem-two-substrates.py", "function": "views", "labels": ["fig:ipr-problem-two-substrates"], "sha256": "b3f4e701717cef2f1b4384f8046151223d682e96fa65631eca588497a2d28bf9", "kind": "graph", "alt": "Two rising lines with points against Y from minus 2 to 3. The full points go from minus 6.9 to minus 2.15, the open points from minus 4.9 to minus 3.15. The lines cross between 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

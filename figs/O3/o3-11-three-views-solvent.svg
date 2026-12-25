@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o3-11-three-views-solvent from figs/O3/o3-11-three-views-solvent.py, function views; fig:ipr-three-views-solvent -->
-<metadata id="m3-figure">{"name": "o3-11-three-views-solvent", "source": "figs/O3/o3-11-three-views-solvent.py", "function": "views", "labels": ["fig:ipr-three-views-solvent"], "sha256": "bfafe1adc486e4b7199d7794f4107077858ea9685c2ed2a7569ed92b6e98ef3e", "kind": "three-views", "alt": "Three pictures side by side. Two glasses that look alike, with 83 days under ethanol and 21 seconds under water. A cation and an anion with water molecules turned round them. A straight line against Y with a slope of one."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-three-views-solvent", "source": "figs/O3/o3-11-three-views-solvent.py", "function": "views", "labels": ["fig:ipr-three-views-solvent"], "sha256": "b2f6ee09571a7e2534d6f0dd0cfcadb76a933c18be32c3920b8fd380291535cc", "kind": "three-views", "alt": "Three pictures side by side. Two glasses that look alike, with 83 days under ethanol and 21 seconds under water. A cation and an anion with water molecules turned round them. A straight line against Y with a slope of one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure o3-11-field-of-a-solvent from figs/O3/o3-11-field-of-a-solvent.py, function views; fig:ipr-field-of-a-solvent -->
-<metadata id="m3-figure">{"name": "o3-11-field-of-a-solvent", "source": "figs/O3/o3-11-field-of-a-solvent.py", "function": "views", "labels": ["fig:ipr-field-of-a-solvent"], "sha256": "ed8140024b8f0b9efe840b9c50a963018113b95ae50a3b280c914c1bad77dbfc", "kind": "drawing", "alt": "Five rows with a cation and an anion at the same distance, joined by a spring. In empty space, with the number 1, the spring is thick. In acetic acid, 6.25, ethanol, 24.3, methanol, 32.7, and water, 78.4, it gets thinner and thinner."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-field-of-a-solvent", "source": "figs/O3/o3-11-field-of-a-solvent.py", "function": "views", "labels": ["fig:ipr-field-of-a-solvent"], "sha256": "6042cae7a7c1ba8c7ddd45439e1fc6855ba7070bbe30f8264d7f2d3e631a24ce", "kind": "drawing", "alt": "Five rows with a cation and an anion at the same distance, joined by a spring. In empty space, with the number 1, the spring is thick. In acetic acid, 6.25, ethanol, 24.3, methanol, 32.7, and water, 78.4, it gets thinner and thinner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

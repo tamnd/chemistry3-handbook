@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.79pt" height="197.99pt" viewBox="0 0 363.79 197.99">
 <!-- figure o3-11-data-lab-y-by-hand from figs/O3/o3-11-data-lab-y-by-hand.py, function views; fig:ipr-data-lab-y-by-hand -->
-<metadata id="m3-figure">{"name": "o3-11-data-lab-y-by-hand", "source": "figs/O3/o3-11-data-lab-y-by-hand.py", "function": "views", "labels": ["fig:ipr-data-lab-y-by-hand"], "sha256": "6b550fc3d0112f399d94b58fdb28bc51b7db1816a1f70d0d128170c7d2016f97", "kind": "graph", "alt": "A graph of the logarithm of k over k zero against Y. A thin line has the slope 1, and seven full points of the chloride lie on it. The two rings of tert-butyl bromide lie nearly on it. The three rings of 2-bromopropane lie on a flatter line that bends at zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-data-lab-y-by-hand", "source": "figs/O3/o3-11-data-lab-y-by-hand.py", "function": "views", "labels": ["fig:ipr-data-lab-y-by-hand"], "sha256": "090e1c55f015c0df59062a9e98b2a1b3513ac30cd088ba41fafb9008c45cef00", "kind": "graph", "alt": "A graph of the logarithm of k over k zero against Y. A thin line has the slope 1, and seven full points of the chloride lie on it. The two rings of tert-butyl bromide lie nearly on it. The three rings of 2-bromopropane lie on a flatter line that bends at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

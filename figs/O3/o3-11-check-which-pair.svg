@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure o3-11-check-which-pair from figs/O3/o3-11-check-which-pair.py, function views; fig:ipr-check-which-pair -->
-<metadata id="m3-figure">{"name": "o3-11-check-which-pair", "source": "figs/O3/o3-11-check-which-pair.py", "function": "views", "labels": ["fig:ipr-check-which-pair"], "sha256": "331efa803d00518aecdd8bcd80d582c3b6cb248891dd3fa9ec157d6d582ad6c3", "kind": "drawing", "alt": "Three snapshots with the numbers 1 to 3. In the first the cation and the anion touch. In the second they are far apart, each with small discs of solvent all round. In the third a layer of small discs is between them."}</metadata>
+<metadata id="m3-figure">{"name": "o3-11-check-which-pair", "source": "figs/O3/o3-11-check-which-pair.py", "function": "views", "labels": ["fig:ipr-check-which-pair"], "sha256": "7236f1c2bea07a27bb3be78d6150b7bd9416d4597345d563b3d3bcdf5b8dcb6d", "kind": "drawing", "alt": "Three snapshots with the numbers 1 to 3. In the first the cation and the anion touch. In the second they are far apart, each with small discs of solvent all round. In the third a layer of small discs is between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
