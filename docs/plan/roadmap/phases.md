@@ -311,7 +311,7 @@ Total: 90 volumes, 36,000 pages.
 | --- | --- | --- | --- | --- |
 | 1 | S13 Atoms and the Periodic Table | 514 | 235 | S10, S11 |
 | 2 | S14 Bonding and Structure | 534 | 230 | S13 |
-| 3 | S15 Moles and Equations | 300 | 233 | S13 |
+| 3 | S15 Moles and Equations | 470 | 233 | S13 |
 | 4 | S16 Gases, Solutions and States of Matter | 300 | 229 | S14, S15 |
 | 5 | S17 Energy and Rates of Reaction | 320 | 228 | S16 |
 | 6 | S18 Chemical Equilibrium, Acids and Bases | 320 | 225 | S17 |
@@ -335,7 +335,7 @@ Total: 90 volumes, 36,000 pages.
 | 24 | S24 Olympiad Chemistry: Physical and Inorganic | 400 | 1 | S20 |
 | 25 | S25 Olympiad Chemistry: Organic, Analytical and Biological | 400 | 0 | S22, S23, S24 |
 
-Total: 25 volumes, 7,274 pages.
+Total: 25 volumes, 7,444 pages.
 
 <!-- /gen -->
 

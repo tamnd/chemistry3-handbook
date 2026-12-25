@@ -27,7 +27,7 @@ S11|Metals and Materials|middle|8|230|S9||S11|
 S12|Chemistry of Life and the Environment|middle|8|240|S10|S13|S12|
 S13|Atoms and the Periodic Table|high|9,10|514|S10,S11||S9|
 S14|Bonding and Structure|high|10|534|S13|S16||
-S15|Moles and Equations|high|10|300|S13|S15||
+S15|Moles and Equations|high|10|470|S13|S15||
 S16|Gases, Solutions and States of Matter|high|10,11|300|S14,S15|S17|S16|
 S17|Energy and Rates of Reaction|high|10,11|320|S16|S18|S15|
 S18|Chemical Equilibrium, Acids and Bases|high|11|320|S17|||
@@ -367,6 +367,7 @@ PAGES_FROM_DRAFTS = {
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "F6": "from two built chapters: Chapters 5 and 9 have 98 pages where the plan had 86, so 14 chapters 659, solutions 50, index 3, front and back matter 32; to be counted once more when seven chapters are on main (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
+ "S15": "counted in the draft of the twelve chapters: chapters 388, solutions 42. The front matter, the back matter and the index are not written and stand with 40, as in S14 (docs/plan/volumes/S15.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [
