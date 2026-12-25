@@ -29,8 +29,8 @@ checks:
   - in: {n: 0}
     out: {clock: 0, units: 0, say: born}
   - in: {n: 1}
-    out: {clock: 4.386, units: 1, say: grow}
+    out: {clock: 4.38596491228, units: 1, say: grow}
   - in: {n: 9}
-    out: {clock: 39.47, units: 9, say: grow}
+    out: {clock: 39.4736842105, units: 9, say: grow}
   - in: {n: 10}
     out: {clock: 42.4, units: 9, say: dead}

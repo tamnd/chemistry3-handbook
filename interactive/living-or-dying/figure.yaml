@@ -35,8 +35,8 @@ say:
 # From the lists of the program two_flasks().
 checks:
   - in: {n: 1}
-    out: {leftmean: 1, leftwidth: 1.65, rightmean: 9, rightwidth: 1.833, say: first}
+    out: {leftmean: 1, leftwidth: 1.65, rightmean: 9, rightwidth: 1.83333333333, say: first}
   - in: {n: 5}
-    out: {leftmean: 5, leftwidth: 1.234, rightmean: 10.3, rightwidth: 1.769, say: way}
+    out: {leftmean: 5, leftwidth: 1.234, rightmean: 10.3, rightwidth: 1.76925252144, say: way}
   - in: {n: 10}
-    out: {leftmean: 10, leftwidth: 1.1, rightmean: 10, rightwidth: 1.921, say: last}
+    out: {leftmean: 10, leftwidth: 1.1, rightmean: 10, rightwidth: 1.9215, say: last}

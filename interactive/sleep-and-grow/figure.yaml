@@ -34,6 +34,6 @@ checks:
   - in: {n: 1}
     out: {mean: 2.5, width: 1.2, say: apart}
   - in: {n: 4}
-    out: {mean: 3.333, width: 1.11, say: apart}
+    out: {mean: 3.33333333333, width: 1.11, say: apart}
   - in: {n: 12}
-    out: {mean: 5.667, width: 1.007, say: end}
+    out: {mean: 5.66666666667, width: 1.00692041522, say: end}
