@@ -1893,13 +1893,13 @@
   term:
     en: descent in symmetry
     vi: sự hạ bậc đối xứng
-  home: F7/12-symmetry-that-breaks
+  home: F7/12-symmetry-that-breaks/01-fewer-moves
   prerequisites: [subgroup, character-table]
 - id: jahn-teller-theorem
   term:
     en: Jahn-Teller theorem
     vi: định lí Jahn-Teller
-  home: F7/12-symmetry-that-breaks
+  home: F7/12-symmetry-that-breaks/03-equal-levels-unequally-filled
   prerequisites: [descent-in-symmetry]
 - id: plane-lattice
   term:

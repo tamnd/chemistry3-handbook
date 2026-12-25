@@ -1834,7 +1834,7 @@
     vi: thăng giáng
   forms:
     en: [fluctuations]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/01-fifty-looks
   prerequisites: [standard-deviation, boltzmann-distribution]
 - id: ideal-chain
   term:
@@ -1842,13 +1842,13 @@
     vi: chuỗi lí tưởng
   forms:
     en: [ideal chains]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/03-a-chain-of-links
   prerequisites: [microstate]
 - id: jarzynski-equality
   term:
     en: Jarzynski equality
     vi: đẳng thức Jarzynski
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/04-work-that-differs
   prerequisites: [fluctuation, helmholtz-energy]
 - id: ising-model
   term:
