@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.73pt" height="183.67pt" viewBox="0 0 377.73 183.67">
 <!-- figure i2-05-wheel-of-colours from figs/I2/i2-05-wheel-of-colours.py, function wheel_of_colours; fig:hue-wheel -->
-<metadata id="m3-figure">{"name": "i2-05-wheel-of-colours", "source": "figs/I2/i2-05-wheel-of-colours.py", "function": "wheel_of_colours", "labels": ["fig:hue-wheel"], "sha256": "c1f2f03e48a36bb75039016405400a76a70ce298c77adea0965e415146800636", "kind": "drawing", "alt": "Left: a wheel with six fields in the order blue, blue-green, green, yellow, red, purple. Blue lies across from yellow, blue-green across from red, green across from purple. Right: three pairs in rows, taken blue, left yellow; taken blue-green, left red; taken green, left purple."}</metadata>
+<metadata id="m3-figure">{"name": "i2-05-wheel-of-colours", "source": "figs/I2/i2-05-wheel-of-colours.py", "function": "wheel_of_colours", "labels": ["fig:hue-wheel"], "sha256": "7feb0327d4b079ac082598320c28fa96b44b3b9bf77b6ac6bc647c5a8a1c6097", "kind": "drawing", "alt": "Left: a wheel with six fields in the order blue, blue-green, green, yellow, red, purple. Blue lies across from yellow, blue-green across from red, green across from purple. Right: three pairs in rows, taken blue, left yellow; taken blue-green, left red; taken green, left purple."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

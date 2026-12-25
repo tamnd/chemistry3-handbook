@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="82.87pt" viewBox="0 0 378.1 82.87">
 <!-- figure i2-01-check-how-many-ions from figs/I2/i2-01-check-how-many-ions.py, function check_how_many_ions; fig:wer-check-ions -->
-<metadata id="m3-figure">{"name": "i2-01-check-how-many-ions", "source": "figs/I2/i2-01-check-how-many-ions.py", "function": "check_how_many_ions", "labels": ["fig:wer-check-ions"], "sha256": "b6831d7396a27cd77972a7223b3cbd27c36772497c1dfdee313052ddf5b88b7e", "kind": "graph", "alt": "The axis of the molar conductivity with the grey fields of the groups, without the number of ions. Q stands at 106.8, R at 236.8 and P at 399.5."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-check-how-many-ions", "source": "figs/I2/i2-01-check-how-many-ions.py", "function": "check_how_many_ions", "labels": ["fig:wer-check-ions"], "sha256": "fa4963a51851daf0605289c1344946f6c36d3a5055c682259bd38c97a63a2da4", "kind": "graph", "alt": "The axis of the molar conductivity with the grey fields of the groups, without the number of ions. Q stands at 106.8, R at 236.8 and P at 399.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-08-problem-square-pi from figs/I2/i2-08-problem-square-pi.py, function problem_square_pi; fig:mlo-problem-square -->
-<metadata id="m3-figure">{"name": "i2-08-problem-square-pi", "source": "figs/I2/i2-08-problem-square-pi.py", "function": "problem_square_pi", "labels": ["fig:mlo-problem-square"], "sha256": "78b350f55942ffb49a40ec9c69983d0f57d022b3da573fd585ed6fe05dc3748d", "kind": "orbital", "alt": "Two drawings of a square complex. Left from above: the clover leaf x squared minus y squared with four round clouds, plus on x and minus on y. Right from above: the clover leaf xy with four p clouds beside the bond."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-problem-square-pi", "source": "figs/I2/i2-08-problem-square-pi.py", "function": "problem_square_pi", "labels": ["fig:mlo-problem-square"], "sha256": "b5a1dca41fafd1eb7b96aa9dde2babab8f31076236f8cf0de0131afbe6cfa35f", "kind": "orbital", "alt": "Two drawings of a square complex. Left from above: the clover leaf x squared minus y squared with four round clouds, plus on x and minus on y. Right from above: the clover leaf xy with four p clouds beside the bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
