@@ -198,3 +198,45 @@ symbols:
     concept: fixed-point-iteration
     volume: T1/11-the-whole-flow-sheet
     local: true
+  - latex: C
+    macro: ""
+    meaning: "capital cost, paid once"
+    concept: capital-cost
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: i
+    macro: ""
+    meaning: "interest rate for one year, as a number"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: N
+    macro: ""
+    meaning: "number of years in which a sum is paid back"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: \alpha
+    macro: ""
+    meaning: "exponent of the rule for size, about 0.6"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "good gas that leaves with the purge, for each mole of argon in the fresh gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: r
+    macro: ""
+    meaning: "price of pumping one mole round the loop, divided by the price of one mole of gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true
+  - latex: c
+    macro: ""
+    meaning: "sum of both costs of the purge, counted in moles of gas"
+    concept: ""
+    volume: T1/12-what-does-it-cost
+    local: true

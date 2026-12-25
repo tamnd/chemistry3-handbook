@@ -1,0 +1,12 @@
+key: wmo1985
+type: report
+title: "Atmospheric Ozone 1985, Volume 1"
+publisher: World Meteorological Organization
+number: "Global Ozone Research and Monitoring Project, Report No. 16"
+year: 1985
+url: https://ntrs.nasa.gov/citations/19870001179
+accessed: 2026-12-24
+open: true
+note: "Table 7-4 on pages 355 to 362 was read: sunlight above the air, and how much of it oxygen and ozone take."
+uses:
+  E2/04: "The sunlight at the top of the air by wavelength, and the cross sections of oxygen and ozone."

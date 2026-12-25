@@ -1,0 +1,46 @@
+# T1, chapter 12. The lost gas and the pumping of the loop of Chapter 5 for 100 kmol of fresh gas (99 of nitrogen and hydrogen, 1 of argon, 20 percent in each
+# pass), in dollars. With q kmol of good gas lost, the recycle is 391 - 5q + 396/q kmol. The still picture is figs/T1/t1-12-best-purge-slider.py.
+inputs:
+  - key: gas
+    label: {en: "Price of 1 kmol of fresh gas, dollars", vi: "Giá 1 kmol khí mới, đô la"}
+    min: 0.5
+    max: 2.5
+    step: 0.1
+    start: 1.3
+  - key: pumping
+    label: {en: "Price of pumping 1000 kmol, dollars", vi: "Giá bơm 1000 kmol, đô la"}
+    min: 5
+    max: 30
+    step: 1
+    start: 13
+readout:
+  - key: best
+    label: {en: "Argon in the best purge, percent", vi: "Argon trong dòng xả tốt nhất, phần trăm"}
+    digits: 0
+  - key: lost
+    label: {en: "Lost gas costs there, dollars", vi: "Khí mất ở đó, đô la"}
+    digits: 1
+  - key: pump
+    label: {en: "Pumping costs there, dollars", vi: "Tiền bơm ở đó, đô la"}
+    digits: 1
+  - key: sum
+    label: {en: "Both together, dollars", vi: "Cả hai, đô la"}
+    digits: 1
+say:
+  near:
+    en: "The pumping of one mole costs about one percent of a mole of gas. The lowest point is near 33 percent of argon."
+    vi: "Bơm một mol tốn khoảng một phần trăm giá một mol khí. Điểm thấp nhất nằm gần 33 phần trăm argon."
+  close:
+    en: "The gas is dear against the pumping. Close the purge a little: less good gas leaves, and more argon goes round."
+    vi: "Khí đắt so với tiền bơm. Hãy khép dòng xả lại một chút: ít khí tốt đi ra hơn, và nhiều argon quay vòng hơn."
+  open:
+    en: "The pumping is dear against the gas. Open the purge a little: the loop gets smaller, and more good gas is lost."
+    vi: "Tiền bơm đắt so với khí. Hãy mở dòng xả thêm một chút: vòng tuần hoàn nhỏ lại, và mất nhiều khí tốt hơn."
+# By hand, first line: r = 0.013/1.3 = 0.01, q = sqrt(3.96/0.95) = 2.0417, argon 1/3.0417 = 32.9 percent.
+checks:
+  - in: {gas: 1.3, pumping: 13}
+    out: {best: 32.876663954463574, lost: 2.65417248477701, pump: 7.471755236299308, sum: 10.125927721076318, say: near}
+  - in: {gas: 2.5, pumping: 5}
+    out: {best: 52.78640450004207, lost: 2.23606797749979, pump: 4.146346617949794, sum: 6.382414595449584, say: close}
+  - in: {gas: 0.5, pumping: 30}
+    out: {best: 14.649761111500185, lost: 2.9130249373656736, pump: 12.895209974946269, sum: 15.808234912311942, say: open}
