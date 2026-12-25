@@ -32,8 +32,8 @@ say:
     en: "Fewer than six crossings are expected, so chance has a large part. Wait longer, or make the crowd larger."
     vi: "Chỉ chờ đợi chưa đến sáu lần vượt, nên ngẫu nhiên có phần lớn. Hãy chờ lâu hơn hoặc tăng độ đông."
   near:
-    en: "The count and the product agree within one root of the number. Now make the warmth four times as large: the traffic only doubles."
-    vi: "Số đếm và tích khớp nhau trong khoảng một căn bậc hai của số đó. Bây giờ hãy tăng độ nóng gấp bốn: lưu lượng chỉ tăng gấp đôi."
+    en: "The count and the product agree within one root of the number. Go from 1 to 4 with the warmth: the traffic only doubles."
+    vi: "Số đếm và tích khớp nhau trong khoảng một căn bậc hai của số đó. Hãy kéo độ nóng từ 1 lên 4: lưu lượng chỉ tăng gấp đôi."
   stray:
     en: "The count strays by more than one root of the number. With one fixed draw of speeds this happens. Change one slider and look again."
     vi: "Số đếm lệch quá một căn bậc hai của số đó. Với một lần rút tốc độ cố định, chuyện này có xảy ra. Hãy đổi một thanh trượt rồi nhìn lại."

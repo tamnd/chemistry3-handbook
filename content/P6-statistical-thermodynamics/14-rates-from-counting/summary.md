@@ -22,7 +22,7 @@ From a line on the ground to a rate constant: the traffic, the states, the price
 | $\Phi = \rho\sqrt{kT/(2\pi m)}$ | @eq:top-flux | the speeds are in balance; nobody steers |
 | $kT/h$ for each open state | @eq:top-kt-over-h | the state is filled as in a balance; the line has no hill of its own |
 | $k_\mathrm{r} = (kT/h)\,(q^\ddagger/(q_\mathrm{A}q_\mathrm{B}))\,\mathrm{e}^{-\Delta E_0^\ddagger/(RT)}$ | @eq:top-rate | balance at the top; nobody comes back; no tunnel |
-| $k_\mathrm{r} = \pi d^2\sqrt{8kT/(\pi\mu)}$ | @eq:top-hard-balls | each side of the partners is as good as each other |
+| $k_\mathrm{r} = \pi d^2\sqrt{8kT/(\pi\mu)}$ | @eq:top-hard-balls | each side of the partners is as good as any other |
 | forward over back $= K$ | @eq:top-both-ways | both ways use the same line |
 
 ## Symbols

@@ -80,7 +80,7 @@ So one looks at the rates of light and heavy hydrogen to find out whether a bond
 Four faults of the count: the direction of each one, when it is large, and which volume repairs it.
 :::
 
-Look at the column with the directions in @fig:top-who-repairs. Two faults make the count too large, and one makes it too small. So a computed constant that agrees with the measured one may be right twice, or wrong twice. To know which, you need a second temperature or a second mass.
+Look at the column with the directions in @fig:top-who-repairs. Two faults make the count too large, and one makes it too small. The fourth may do either. So a computed constant that agrees with the measured one may be right twice, or wrong twice. To know which, you need a second temperature or a second mass.
 
 ::: check chk:top-too-large-or-small
 Say for each case whether the count of @law:top-rate is too large or too small. *(a)* A large molecule turns over in a thick liquid. *(b)* A single hydrogen atom changes its place at −150 °C. *(c)* The line was put where the map has a small hollow on the way up. *(d)* Heavy atoms react in a dense hot gas.

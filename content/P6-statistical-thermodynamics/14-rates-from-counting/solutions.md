@@ -183,7 +183,7 @@ Ask what the partners feel *before* they touch.
 :::
 
 ::: answer exr:top-breaks-the-bound
-*(a)* The last one, by a factor of 8.
+*(a)* The last one, by a factor of 13.
 
 *(b)* No. @law:top-upper-bound holds for the true map of the energy, with the line where one likes. "Balls" is a model in which nothing happens before the touch. If a measured number is larger, the model is wrong and the law is not.
 

@@ -11,7 +11,7 @@ You know this gas. In Chapter 7 a few lines of light gave the balance of $\ce{H2
 
 *The line.* The nine points of $\ln k_\mathrm{r}$ against $1/T$ give the slope 185.7 kJ/mol, with a standard error of 1.8. The factor before the exponential is $A = 4.4\times10^{10}$ L/(mol s). The error of $\ln A$ is 0.33, so $A$ is good to a factor of 1.4.
 
-*The balls.* How large is this factor if every touch is as good as each other? We choose $d = 0.35$ nm for two molecules of HI. This is a guess from the sizes of atoms, and no measurement. At 700 K @eq:top-hard-balls gives $1.11\times10^{11}$ L/(mol s) for the mass $\mu = 63.96$ u.
+*The balls.* How large is this factor if every touch is as good as any other? We choose $d = 0.35$ nm for two molecules of HI. This is a guess from the sizes of atoms, and no measurement. At 700 K @eq:top-hard-balls gives $1.12\times10^{11}$ L/(mol s) for the mass $\mu = 63.96$ u.
 
 *Two corrections.* The two partners are alike. So the pair looks the same after half a turn, its symmetry number is 2, and the count is halved. (In the old picture one says: do not count each pair twice.) And the slope of a line holds half an $RT$ more than the hill, so $A$ is larger by $\mathrm{e}^{1/2} = 1.65$ (@der:hit-slope-of-the-model). Together the balls have
 
@@ -54,7 +54,7 @@ How many states does *one* direction of turning of HI bring at 700 K, and how ma
 
 Here is the answer to your guess from the start of the chapter. The reaction with the one exact way is slower. You see it in the *share*, and not in the hill or in $kT/h$.
 
-How many turns can two partners lose? Count them. A single atom has no turning, a molecule in a line has two, and a bent one has three. When they touch as balls, two new turns appear, those of the pair. A stiff bent top has three. So of all the turns of the partners only one is left over, and the rest is lost (@fig:top-lost-motions).
+How many turns can two partners lose? Count them. A single atom has no turning, a molecule in a line has two, and a bent one has three. When they touch as balls, two new turns appear, those of the pair. The balls have counted these two already. A stiff bent top has three turns, one more than the pair of balls. This one makes up for one turn of the partners, and all their other turns are lost (@fig:top-lost-motions). So a bent top loses one turn less than the partners had. A stiff top in one line has two turns and makes up for none. An atom and a molecule in a line, such as H and $\ce{H2}$, lose one turn at a bent top and two at a top in a line.
 
 | Partners | Turns before | Turns lost at a stiff top |
 | --- | ---: | ---: |

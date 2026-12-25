@@ -187,7 +187,9 @@ Five reactions in a gas, with the factor $A$, or $k_\mathrm{r}$ for the last one
 | $\ce{HO + H2}$ | $7.7\times10^{-12}$ | $1.1\times10^{-9}$ |
 | $\ce{HO + O3}$ | $1.7\times10^{-12}$ | $4.1\times10^{-10}$ |
 | $\ce{NO2 + O3}$ | $1.4\times10^{-13}$ | $3.0\times10^{-10}$ |
-| $\ce{H3O+}$ + acetone | $3.4\times10^{-9}$ | $4.4\times10^{-10}$ |
+| $\ce{H3O+}$ + acetone | $3.4\times10^{-9}$ | $2.5\times10^{-10}$ |
+
+The balls of the first four rows are factors $A$ too, with the root of e (@eq:top-hard-balls gives the constant without it). The balls of the last row are the constant itself at 353 K, because the measured side is a constant there.
 
 *(a)* Which one breaks the bound of the balls? By which factor?
 

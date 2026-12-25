@@ -83,4 +83,4 @@ This is the *line of centres* of P4. There it took an integral over all meetings
 For the check question. The masses are the same, and only the distance at the touch differs.
 :::
 
-Balls are the case in which nothing can go wrong at the touch: each side is as good as each other. Real molecules have sides. How much does this cost? Let a measured number answer.
+Balls are the case in which nothing can go wrong at the touch: each side is as good as any other. Real molecules have sides. How much does this cost? Let a measured number answer.
