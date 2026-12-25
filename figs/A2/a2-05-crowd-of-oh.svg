@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a2-05-crowd-of-oh from figs/A2/a2-05-crowd-of-oh.py, function crowd; fig:ifr-crowd-of-oh -->
-<metadata id="m3-figure">{"name": "a2-05-crowd-of-oh", "source": "figs/A2/a2-05-crowd-of-oh.py", "function": "crowd", "labels": ["fig:ifr-crowd-of-oh"], "sha256": "a00779638c05c99e90edfb2ae81baf6c5703a88650c11c13bd82bc241cd567a1", "kind": "particles", "alt": "Left, three molecules of an alcohol far from one another. Right, twelve molecules in two rows, each with its hydrogen atom to the oxygen atom of the next one. The dashed lines between them are long and short, and some O-H point past their partner."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-crowd-of-oh", "source": "figs/A2/a2-05-crowd-of-oh.py", "function": "crowd", "labels": ["fig:ifr-crowd-of-oh"], "sha256": "e0f3462f6979d2053e2259fe249418f263a8482d5b81ffdf8601212c2adddfe1", "kind": "particles", "alt": "Left, three molecules of an alcohol far from one another. Right, twelve molecules in two rows, each with its hydrogen atom to the oxygen atom of the next one. The dashed lines between them are long and short, and some O-H point past their partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

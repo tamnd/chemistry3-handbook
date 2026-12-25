@@ -1,0 +1,11 @@
+key: wikipediaicp2026
+type: web
+title: "Inductively coupled plasma"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Inductively_coupled_plasma"
+accessed: 2026-12-24
+open: true
+note: "Encyclopedia page. The year is the year of reading."
+uses:
+  A3/06: "The torch, its temperature, and the number of elements that are mostly ions."

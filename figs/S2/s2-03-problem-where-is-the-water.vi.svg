@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s2-03-problem-where-is-the-water from figs/S2/s2-03-problem-where-is-the-water.py, function problem_where_is_the_water; fig:bck-problem-where-is-the-water -->
-<metadata id="m3-figure">{"name": "s2-03-problem-where-is-the-water", "source": "figs/S2/s2-03-problem-where-is-the-water.py", "function": "problem_where_is_the_water", "labels": ["fig:bck-problem-where-is-the-water"], "sha256": "eb5eda64b82187a7090745397aa63c89f5aa3561c6c31c1d58f7c3544745e486", "kind": "drawing", "sidecar": "ee9627f9d55452d571b8487ff2d13e424828e8cc0494e47a1ce471f61b1d0c3d", "alt": "Four empty clear pots: a round bowl, a long box, a jug that stands, and a jug that leans to the side. A short orange mark on the bowl, the box and the jug that stands shows the half."}</metadata>
+<metadata id="m3-figure">{"name": "s2-03-problem-where-is-the-water", "source": "figs/S2/s2-03-problem-where-is-the-water.py", "function": "problem_where_is_the_water", "labels": ["fig:bck-problem-where-is-the-water"], "sha256": "eb5eda64b82187a7090745397aa63c89f5aa3561c6c31c1d58f7c3544745e486", "kind": "drawing", "sidecar": "5742051409dda80425bce875f14fb90962e8a36c3709433cf514a3ea90d71a47", "alt": "Four empty clear pots: a round bowl, a long box, a jug that stands, and a jug that leans to the side. A short orange mark on the bowl, the box and the jug that stands shows the half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

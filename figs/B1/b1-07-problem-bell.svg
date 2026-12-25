@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure b1-07-problem-bell from figs/B1/b1-07-problem-bell.py, function draw; fig:enz-problem-bell -->
-<metadata id="m3-figure">{"name": "b1-07-problem-bell", "source": "figs/B1/b1-07-problem-bell.py", "function": "draw", "labels": ["fig:enz-problem-bell"], "sha256": "02024a84064fa5d2b10b3f05fec49bbd4eaa123ff18f1fc7c9a9128732f8d689", "kind": "graph", "alt": "Eight points of a bell: the rate as a share of the highest possible one is 0.09 at pH 4, 0.50 at 5, 0.76 at 5.5, 0.90 at 6, 0.94 at 6.5, 0.90 at 7, 0.50 at 8 and 0.09 at 9."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-problem-bell", "source": "figs/B1/b1-07-problem-bell.py", "function": "draw", "labels": ["fig:enz-problem-bell"], "sha256": "6015f82e46a74156565c48b16f2cbd65e474cbc4f02ec29df89052175abdff28", "kind": "graph", "alt": "Eight points of a bell: the rate as a share of the highest possible one is 0.09 at pH 4, 0.50 at 5, 0.76 at 5.5, 0.90 at 6, 0.94 at 6.5, 0.90 at 7, 0.50 at 8 and 0.09 at 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-03-problem-pairs from figs/S1/s1-03-problem-pairs.py, function pairs; fig:fee-problem-pairs -->
-<metadata id="m3-figure">{"name": "s1-03-problem-pairs", "source": "figs/S1/s1-03-problem-pairs.py", "function": "pairs", "labels": ["fig:fee-problem-pairs"], "sha256": "6a6a4afb85c2345332c378487986f565ee99945c5fdb40884f03aa179bf63f7f", "kind": "drawing", "alt": "Six cards in two rows: a pillow, a piece of bark and a tile that shines. Under them a plate that shines, a sponge, and a stone with many corners."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-problem-pairs", "source": "figs/S1/s1-03-problem-pairs.py", "function": "pairs", "labels": ["fig:fee-problem-pairs"], "sha256": "da2fb339bda1ffed8638bdc840eabb8adac96e5fdb62ecafbce805a86d349ac0", "kind": "drawing", "alt": "Six cards in two rows: a pillow, a piece of bark and a tile that shines. Under them a plate that shines, a sponge, and a stone with many corners."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 1.99 L 139 1.99 L 139 112 L 2 112 Z M 2 1.99 "/>

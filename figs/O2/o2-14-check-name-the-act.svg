@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-14-check-name-the-act from figs/O2/o2-14-check-name-the-act.py, function four_stops; fig:ser-check-act -->
-<metadata id="m3-figure">{"name": "o2-14-check-name-the-act", "source": "figs/O2/o2-14-check-name-the-act.py", "function": "four_stops", "labels": ["fig:ser-check-act"], "sha256": "be50c8003b545a5f8cf8fbac22e8cad82fafef78bc733873aaf968ad038059e5", "kind": "mechanism", "alt": "Four numbered frames without arrows, each with the oxygen atom of the serine and the ring of histidine. 1: an acyl group on the serine as an ester, and a water molecule. 2: an amide, and a serine with its proton. 3: a middle with O minus and OH on the serine, and a ring with two protons. 4: a middle with O minus and the amine, and a ring with two protons."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-check-name-the-act", "source": "figs/O2/o2-14-check-name-the-act.py", "function": "four_stops", "labels": ["fig:ser-check-act"], "sha256": "b11e51b0a754753731ae897da38f36b2a95447bdb825055b70d3deb75585f770", "kind": "mechanism", "alt": "Four numbered frames without arrows, each with the oxygen atom of the serine and the ring of histidine. 1: an acyl group on the serine as an ester, and a water molecule. 2: an amide, and a serine with its proton. 3: a middle with O minus and OH on the serine, and a ring with two protons. 4: a middle with O minus and the amine, and a ring with two protons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-03-along-the-axis from figs/I2/i2-03-along-the-axis.py, function along_the_axis; fig:cis-axis -->
-<metadata id="m3-figure">{"name": "i2-03-along-the-axis", "source": "figs/I2/i2-03-along-the-axis.py", "function": "along_the_axis", "labels": ["fig:cis-axis"], "sha256": "0f5c568f7881e07b51bf4899823ff8088eeca92b2f977a5a7878128f1e34ff11", "kind": "molecule-3d", "alt": "Two propellers seen along the axis. Three strong nitrogen discs are near and three pale ones are far. In the left propeller the blades run from near to far against the clock, and its letter is lambda. In the right one they run with the clock, and its letter is delta."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-along-the-axis", "source": "figs/I2/i2-03-along-the-axis.py", "function": "along_the_axis", "labels": ["fig:cis-axis"], "sha256": "8113e3eb670ab26c17219bcaf3dc04cbb05467ec0c4b9f3066a05639b3444e20", "kind": "molecule-3d", "alt": "Two propellers seen along the axis. Three strong nitrogen discs are near and three pale ones are far. In the left propeller the blades run from near to far against the clock, and its letter is lambda. In the right one they run with the clock, and its letter is delta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
