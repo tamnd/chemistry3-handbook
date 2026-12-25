@@ -89,17 +89,18 @@ title: Solutions
 *(d)* In the flask the light substance is used up about 15 times as fast as the heavy one. At the hill the hydrogen atom does not have to go over the top; its wave reaches to the other side, where the hill is thin. In the plot this is the point on the far right, high above the line of the law.
 :::
 
-::: solution exr:kie-map
+:::: solution exr:kie-map
 *(a)* X first: only C2. The hydrogen atom first: only C3. Both on one pass: C2 and C3. C1, C4 and C5 stay near 1 in all three.
 
 *(b)* @fig:kie-answer-map has the map of the model: 1.001, 1.035, 1.024, 1.000 and 1.000. Two carbon atoms are busy on the same pass, so only the third mechanism is left. The size does not say that the C−X bond is broken further than the C−H bond, because an effect of the carbon atom also depends on the partner.
 
 *(c)* C5. It is far away from both places.
-:::
 
 ::: figure fig:kie-answer-map {fig=o3-08-answer-carbon-map width=1}
 The map of the model chain of @exr:kie-map.
 :::
+
+::::
 
 ::: solution exr:kie-two
 *(a)* One: the hydrogen atom is near the start or near the end of its way on the pass, or it goes round a bend. Two: another step has a part of the control. Three: not all molecules carried deuterium in the right place, or a part of it was exchanged.
