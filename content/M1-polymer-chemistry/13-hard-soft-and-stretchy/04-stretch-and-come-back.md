@@ -55,7 +55,7 @@ The bridges do two more things that you met before. They raise the glass transit
 For a spring of steel the change of the length is proportional to the load. Twice the load gives twice the change. Is a rubber band such a spring?
 
 ::: figure fig:hrd-first-line-then-not {fig=m1-13-first-line-then-not width=1}
-The length of a band against the load. The dashed line goes through the first points. Simulated readings, made with a simple law for a net of soft chains and errors of up to half a millimetre.
+The length of a band against the load. The dashed line goes through the first points. Simulated readings, made with a simple law for a net of soft chains and rounded to the millimetre.
 :::
 
 @fig:hrd-first-line-then-not has simulated readings for a band under small loads. The first points lie on a line. Then they leave it, and each new weight gives more length than the one before. The band gets *softer* as it gets longer, since it also gets thinner.
@@ -78,5 +78,5 @@ Four samples P, Q, R and S. The columns say whether the place is above the glass
 1. Which sample of @fig:hrd-check-knots is an elastomer? What are the other three?
 2. A band lies in a bath at −100 °C. What happens to its coils, and what does the band do under a hammer?
 3. A lump of rubber without sulfur is pulled for one second and then for one week. Why does it come back the first time and not the second time?
-4. In @fig:hrd-first-line-then-not the first 60 g made the band 13 mm longer. How long would it be at 160 g if it were a spring of steel, and how long is it?
+4. In @fig:hrd-first-line-then-not the first 40 g made the band 13 mm longer. How long would it be at 100 g if it were a spring of steel, and how long is it?
 :::

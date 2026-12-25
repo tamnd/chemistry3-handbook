@@ -11,7 +11,7 @@ Two caps of polypropylene have the densities 0.900 and 0.905 g/cm³. Compute the
 :::
 
 ::: exercise exr:hrd-other-side-of-the-line {level=1 kind=data}
-Take the numbers of @fig:hrd-map-of-two-temperatures. Which of the ten plastics change their place in @rule:hrd-room-between when they go from the room into water of 85 °C? Which ones change it on the way into a freezer of −18 °C? For the band, think of the time as well.
+Take the numbers of @fig:hrd-map-of-two-temperatures. Which of the ten plastics change their place in @rem:hrd-room-between when they go from the room into water of 85 °C? Which ones change it on the way into a freezer of −18 °C? For the band, think of the time as well.
 :::
 
 ::: exercise exr:hrd-three-drawings {level=1 kind=data}

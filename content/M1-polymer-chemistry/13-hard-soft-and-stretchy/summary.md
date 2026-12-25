@@ -15,7 +15,7 @@ Ten plastics, sorted by their glass transition. The last column says what each o
 5. Crystals grow only between $T_\mathrm{g}$ and $T_\mathrm{m}$. A melt that cools fast can miss this range.
 6. A regular chain can crystallize. Groups that stand by chance and branches hinder it.
 7. Volumes add, so the density gives the share of the crystals (@law:hrd-share-of-crystals).
-8. Compare the room with both temperatures, and you can foretell stiff, tough, soft or liquid (@rule:hrd-room-between).
+8. Compare the room with both temperatures, and you can foretell stiff, tough, soft or liquid (@rem:hrd-room-between).
 9. An elastomer is a net of soft chains with few ties (@def:hrd-elastomer). It comes back because crooked shapes are so many.
 10. A band is no spring. The line bends, and the way back lies elsewhere.
 11. Large, stiff and polar groups raise the glass transition. Small guests lower it. Longer chains raise it, and soon they do not any more.

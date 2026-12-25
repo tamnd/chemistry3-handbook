@@ -32,10 +32,10 @@ It does not have to do so in one plate. Some chains go from one plate through th
 
 A chain fits into a crystal only if it has the same shape at each place. This gives a rule that needs no measurement.
 
-- **Polyethylene** is a zigzag of carbon atoms with two hydrogens each. Nothing is in the way, and it crystallizes fast.
-- **Polypropylene** has a methyl group at each second carbon atom. If all these groups stand on the same side, the chain is regular and crystallizes. This form is called *isotactic*. If they stand to the left and right by chance, the chain is *atactic*. It gives a soft and sticky mass without crystals.
-- **Polystyrene** of a yoghurt cup has its rings by chance on both sides, so it has no crystals. It is a glass, and light goes through it.
-- **Branches** disturb. A long chain with a side arm at each fiftieth carbon atom has shorter straight parts, and fewer of them.
+- *Polyethylene* is a zigzag of carbon atoms with two hydrogens each. Nothing is in the way, and it crystallizes fast.
+- *Polypropylene* has a methyl group at each second carbon atom. If all these groups stand on the same side, the chain is regular and crystallizes. This form is called *isotactic*. If they stand to the left and right by chance, the chain is *atactic*. It gives a soft and sticky mass without crystals.
+- *Polystyrene* of a yoghurt cup has its rings by chance on both sides, so it has no crystals. It is a glass, and light goes through it.
+- *Branches* disturb. A long chain with a side arm at each fiftieth carbon atom has shorter straight parts, and fewer of them.
 
 Chapter 11 has the metal catalysts that put the groups on one side. Here you see what they are good for: they make the difference between a glue and a stiff pipe.
 

@@ -21,7 +21,7 @@ The volume of polystyrene against the temperature. Left: the wrong picture, with
 ::: misconception mis:hrd-strong-bonds (Hard plastics have stronger bonds)
 *"The cup is hard and the bag is soft. So the atoms in the cup must hold each other more strongly."*
 
-In both the chain is made of single bonds between carbon atoms, and these bonds are about equally strong. When a bag is pulled, its chains turn, slide and open. Hardly a bond gets longer. The difference is whether the pieces of the chains can *move* at the temperature of the room.
+In both the chain is made of single bonds between carbon atoms, and these bonds are about equally strong. When a bag is pulled, its chains turn, slide and open. Hardly a bond gets longer. The difference is whether the pieces of the chains can *move* at the temperature of the room, as the rule of @sec:hrd-one-rule says.
 
 *Better:* hard means that the chains cannot move. It does not mean that the bonds are strong.
 :::
@@ -40,5 +40,5 @@ In chemistry a glass is a state and not a substance: a disorder that has stopped
 
 ## Two smaller traps {#sec:hrd-smaller-traps}
 
-- **"More crystals, so a higher glass transition."** The step belongs to the tangle and not to the crystals. Look at the map: polyethylene has the most crystals of all ten plastics and nearly the lowest transition, and polycarbonate has none and the highest.
-- **"The density of a plastic."** A table that gives one number for polyethylene has left something out. The density depends on the branches and on the cooling, and so does the stiffness.
+- *"More crystals, so a higher glass transition."* The step belongs to the tangle and not to the crystals. Look at the map: polyethylene has the most crystals of all ten plastics and nearly the lowest transition, and polycarbonate has none and the highest.
+- *"The density of a plastic."* A table that gives one number for polyethylene has left something out. The density depends on the branches and on the cooling, and so does the stiffness.

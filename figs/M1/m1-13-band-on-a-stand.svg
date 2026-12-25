@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.7pt" height="244.56pt" viewBox="0 0 367.7 244.56">
 <!-- figure m1-13-band-on-a-stand from figs/M1/m1-13-band-on-a-stand.py, function stand; fig:hrd-band-on-a-stand -->
-<metadata id="m3-figure">{"name": "m1-13-band-on-a-stand", "source": "figs/M1/m1-13-band-on-a-stand.py", "function": "stand", "labels": ["fig:hrd-band-on-a-stand"], "sha256": "6595e0ca20c3a2ec1160a6960860800adcede8217b0e41107eb0d092e75eb8c5", "kind": "apparatus", "alt": "A chair from the side with books on its seat. A rubber band hangs from the top bar of the back, on the side away from the seat. A bag of paper hangs from the band by a cord, a little above a cushion. A ruler stands upright beside the band."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-band-on-a-stand", "source": "figs/M1/m1-13-band-on-a-stand.py", "function": "stand", "labels": ["fig:hrd-band-on-a-stand"], "sha256": "14cba7226f2d416ef6c65d170d04d551862a988a1293bda7811451747d238e8a", "kind": "apparatus", "alt": "A chair from the side with books on its seat. A rubber band hangs from the top bar of the back, on the side away from the seat. A paper bag hangs from the band by a cord, a little above a cushion. A ruler stands upright beside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,13 +220,12 @@
 <use xlink:href="#glyph-0-20" x="326.031" y="173.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="331.043" y="173.866"/>
-<use xlink:href="#glyph-0-1" x="335.689" y="173.866"/>
-<use xlink:href="#glyph-0-10" x="339.779" y="173.866"/>
+<use xlink:href="#glyph-0-17" x="331.043" y="173.866"/>
+<use xlink:href="#glyph-0-1" x="334.874" y="173.866"/>
+<use xlink:href="#glyph-0-4" x="338.964" y="173.866"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="344.487" y="173.866"/>
-<use xlink:href="#glyph-0-4" x="348.487" y="173.866"/>
+<use xlink:href="#glyph-0-3" x="342.231" y="173.866"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="228.926" y="218.206"/>

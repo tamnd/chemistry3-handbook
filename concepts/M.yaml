@@ -229,7 +229,7 @@
     vi: polymer bán tinh thể
   forms:
     en: [semicrystalline polymers]
-  home: M1/13-hard-soft-and-stretchy
+  home: M1/13-hard-soft-and-stretchy/02-crystals-in-a-tangle
   prerequisites: [polymer, tacticity]
 - id: elastomer
   term:
@@ -237,7 +237,7 @@
     vi: chất đàn hồi
   forms:
     en: [elastomers]
-  home: M1/13-hard-soft-and-stretchy
+  home: M1/13-hard-soft-and-stretchy/04-stretch-and-come-back
   prerequisites: [polymer-network]
 - id: plasticizer
   term:

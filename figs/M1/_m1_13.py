@@ -26,8 +26,8 @@ TEN = [("polyethylene (bag)", (-100, -100), (132, 132)), ("natural rubber (band)
        ("polystyrene (cup)", (95, 95), None), ("acrylic glass (PMMA)", (105, 105), None), ("polycarbonate (PC)", (145, 145), None)]
 assert [t for _, t, _ in TEN] == sorted(t for _, t, _ in TEN)
 
-# Simulated readings of the lab: grams of paper, mm on the way up, mm on the way back
-BAND = [(0, 81, 83), (20, 85, 86), (40, 89, 91), (60, 94, 96), (80, 97, 100), (100, 102, 106), (120, 107, 111), (140, 113, 118), (160, 120, 123)]
+# Simulated readings of the lab: grams of card, mm on the way up, mm on the way back
+BAND = [(0, 81, 83), (20, 87, 90), (40, 94, 98), (60, 102, 107), (80, 111, 116), (100, 121, 123)]
 
 
 def share(rho, tangle, crystal):

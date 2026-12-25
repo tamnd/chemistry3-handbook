@@ -4,7 +4,7 @@ title: Notes
 
 ## Two words for one step
 
-::: note {for=teacher}
+::: note {for=teachers}
 Many books call the glass transition "the glass transition temperature", and some speak of a "second-order transition". The curve of the volume has a kink, and a kink is what the word meant. Bekkedahl used it in 1934 for his rubber [@bekkedahl1934]. But a true transition would not depend on the speed of cooling, and this one does. So the word is avoided here. What the glass is, and why its number moves, belongs to Volume M4.
 :::
 
@@ -21,7 +21,7 @@ Many books call the glass transition "the glass transition temperature", and som
 
 ## The lab
 
-The first plan for the loads was a bag of beans or coins. Beans are a danger for people with an allergy, and coins are hard. Sheets of paper are soft, and their mass is printed on the packet. No person has tested the page yet.
+The first plan for the loads was a bag of beans or coins. Beans are a danger for people with an allergy, and coins are hard. Then came 32 sheets of printer paper, more than our list of materials allows for one lab. Ten sheets of card with a thin band need less load and show the same bend. The card is folded, and the mass of a square metre is printed on its packet. No person has tested the page yet.
 
 We left out the well-known test with a stretched band at the lip, which lets you feel that it gets warm. A band near the face can hit an eye.
 

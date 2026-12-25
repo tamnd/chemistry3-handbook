@@ -14,7 +14,7 @@ def bar(c, x0, y0, x1, y1, fill=WOOD, edge=WOOD_EDGE):
 
 
 @figure("m1-13-band-on-a-stand", size=(FULL, 3.5), kind="apparatus",
-        alt="A chair from the side with books on its seat. A rubber band hangs from the top bar of the back, on the side away from the seat. A bag of paper hangs from the band by a cord, a little above a cushion. "
+        alt="A chair from the side with books on its seat. A rubber band hangs from the top bar of the back, on the side away from the seat. A paper bag hangs from the band by a cord, a little above a cushion. "
             "A ruler stands upright beside the band.")
 def stand(c):
     page(c, FULL, 3.5)
@@ -38,7 +38,7 @@ def stand(c):
     for k in range(25):
         q = 8.02 - 0.12 * k
         c.segment((7.65, q), (7.65 + (0.22 if k % 5 == 0 else 0.12), q), color="#7C4A12", width=0.6)
-    for t, p, q, y in (("band round the top bar", 7.5, (6.88, 8.15), 8.5), ("ruler, zero at the top", 8.9, (8.1, 6.3), 6.3), ("bag with the packets of paper", 8.9, (7.55, 2.6), 2.6),
+    for t, p, q, y in (("band round the top bar", 7.5, (6.88, 8.15), 8.5), ("ruler, zero at the top", 8.9, (8.1, 6.3), 6.3), ("bag with the packets of card", 8.9, (7.55, 2.6), 2.6),
                        ("cushion, a few centimetres below", 8.35, (8.12, 0.8), 0.95)):
         c.segment((p - 0.08, y), q, color=GREY, width=0.7)
         words(c, p, y, t, pos="right")

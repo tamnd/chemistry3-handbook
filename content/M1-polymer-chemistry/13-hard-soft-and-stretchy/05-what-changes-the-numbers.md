@@ -68,9 +68,9 @@ The work that breaks one cubic metre of a plastic, against the share of short ch
 
 ## Speed and ties {#sec:hrd-speed-and-ties}
 
-**Slow cooling** gives the chains time to fold. More crystals form, and the plates are thicker. The plastic gets denser, stiffer and more milky. @ex:hrd-one-sample-two-densities has a pair of numbers for it. The glass transition moves only by a few degrees, and to the lower side, since a slow tangle finds better places.
+*Slow cooling* gives the chains time to fold. More crystals form, and the plates are thicker. The plastic gets denser, stiffer and more milky. @ex:hrd-one-sample-two-densities has a pair of numbers for it. The glass transition moves only by a few degrees, and to the lower side, since a slow tangle finds better places.
 
-**Ties** lift the glass transition when there are many of them, because each tie takes away freedom from its neighbours.
+*Ties* lift the glass transition when there are many of them, because each tie takes away freedom from its neighbours.
 
 ::: figure fig:hrd-sulfur-lifts-the-glass {fig=m1-13-sulfur-lifts-the-glass width=1}
 The glass transition of rubber against the sulfur that is bound in it. Measured points [@bekkedahl1934]. From 0 to 2 percent there is no change that he could see.

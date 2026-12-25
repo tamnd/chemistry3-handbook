@@ -29,7 +29,7 @@ title: Solutions
 1. P: soft chains with long pieces between the ties. Q has a tie at each second unit, so it is hard. R lies below its transition and is a glass. S has no ties and flows.
 2. The pieces stop to change places, and the coils stay as they are. The band is a glass and breaks.
 3. In one second the chains have no time to slide past each other, so the coils only open. In a week they slide, and the coils form again at a new place.
-4. $81 + 13\times160/60 = 116$ mm. The reading is 120 mm.
+4. $81 + 13\times100/40 = 113.5$ mm, so about 114 mm. The reading is 121 mm.
 :::
 
 ::: answer chk:hrd-what-changes

@@ -6,7 +6,7 @@ You now have two numbers for a plastic. Add a third one, the temperature of the 
 
 ## One rule, four behaviours {#sec:hrd-one-rule}
 
-::: rule rule:hrd-room-between (Where is the room?)
+::: remark rem:hrd-room-between (Where is the room?)
 Put the glass transition $T_\mathrm{g}$, the melting temperature $T_\mathrm{m}$ and the temperature of the room on one line.
 
 1. The room is *below* $T_\mathrm{g}$: the tangle is a glass. The plastic is stiff, and it often breaks when it is bent.
@@ -39,7 +39,7 @@ Look for the line of the room in @fig:hrd-map-of-two-temperatures and go down th
 
 **The band** is rubber with its transition at −72 °C or a little higher, and it has no crystals in a warm room. It is in the third place, and ties hold the chains. It gets its own section.
 
-Now look at your prediction. The bag has the lowest transition of the four, the band comes next, then the cup, and the safety glasses last. This is row **A**. In the table the bag and the band lie close together, and for polyethylene the sources give everything from −130 to −80 °C. So if you put the band first, your reason was good and the data are not.
+Now look at your prediction. The bag has the lowest transition of the four, the band comes next, then the cup, and the safety glasses last. This is row A. In the table the bag and the band lie close together, and for polyethylene the sources give everything from −130 to −80 °C. So if you put the band first, your reason was good and the data are not.
 
 ::: figure fig:hrd-cup-in-boiling-water {fig=m1-13-cup-in-boiling-water width=1}
 What the rule says about five plastics in water of 100 °C. Read from the map and not tried. This is no advice on what to use for food.
@@ -64,7 +64,7 @@ Four plastics E, F, G and H, with their glass transition and their melting tempe
 :::
 
 ::: check chk:hrd-room-between
-1. Which place of @rule:hrd-room-between has each plastic of @fig:hrd-check-foretell in the room?
+1. Which place in @rem:hrd-room-between has each plastic of @fig:hrd-check-foretell in the room?
 2. Which of them would you take for a clear stiff ruler, and which for a rope that stays tough at −30 °C?
 3. A bag and a yoghurt cup lie in a room of 20 °C. By how many degrees must the room be warmer or colder before the two behave alike? Give both answers.
 4. Somebody says: "Polypropylene is a tough plastic." What is missing in this sentence?
