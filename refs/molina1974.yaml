@@ -1,0 +1,16 @@
+key: molina1974
+type: article
+authors:
+  - "Mario J. Molina"
+  - "F. S. Rowland"
+title: "Stratospheric sink for chlorofluoromethanes: chlorine atom-catalysed destruction of ozone"
+journal: Nature
+volume: 249
+number: 5460
+year: 1974
+pages: "810-812"
+doi: 10.1038/249810a0
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The warning of 1974: gases that stay for 40 to 150 years, and could reach 10 to 30 times their amount of that time."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-09-warmer-more-alkene from figs/O1/o1-09-warmer-more-alkene.py, function warmer; fig:eli-warmer -->
-<metadata id="m3-figure">{"name": "o1-09-warmer-more-alkene", "source": "figs/O1/o1-09-warmer-more-alkene.py", "function": "warmer", "labels": ["fig:eli-warmer"], "sha256": "c720b4c49639875bd12ccf8237938a34710e12631c6431883c4dbfb02179f74f", "kind": "graph", "sidecar": "1fb47fbaa67bbbd7810b3e8e4873342f6499d79ac3d9b46d827fd602c8f5ba85", "alt": "The share of alkene in percent, from 0 to 80, against the temperature from 40 to 100 degrees Celsius. 2-Bromopropane with a strong base: 53.2 percent at 45, 57.5 at 75 and 63.6 at 100 degrees. The cation of 2-methylbutane: 49.4 percent at 65 and 53.4 at 83 degrees. Both lines rise a little."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-warmer-more-alkene", "source": "figs/O1/o1-09-warmer-more-alkene.py", "function": "warmer", "labels": ["fig:eli-warmer"], "sha256": "44a46946315927ae806b0da2b9c82009b0b2ad59accd361b49afa1e618b94c13", "kind": "graph", "sidecar": "1fb47fbaa67bbbd7810b3e8e4873342f6499d79ac3d9b46d827fd602c8f5ba85", "alt": "The share of alkene in percent, from 0 to 80, against the temperature from 40 to 100 degrees Celsius. 2-Bromopropane with a strong base: 53.2 percent at 45, 57.5 at 75 and 63.6 at 100 degrees. The cation of 2-methylbutane: 49.4 percent at 65 and 53.4 at 83 degrees. Both lines rise a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

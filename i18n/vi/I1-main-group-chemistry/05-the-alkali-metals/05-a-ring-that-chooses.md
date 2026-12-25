@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Cả năm ion đều là những quả bóng mang một điện tích dương và có lớp đầy. Một phân tử bình thường khó mà phân biệt được chúng. Năm 1967, Charles Pedersen, nhà hoá học ở hãng DuPont của Mỹ, mô tả một phân tử làm được việc ấy. Ông không hề đi tìm nó.
+Cả năm ion đều là những quả bóng mang một điện tích dương và có lớp đầy. Một phân tử bình thường khó mà phân biệt được chúng. Năm 1967, Charles Pedersen, nhà hoá học ở hãng DuPont của Hoa Kỳ, mô tả một phân tử làm được việc ấy. Ông không hề đi tìm nó.
 
 ## Bốn phần nghìn {#sec:alm-pedersen}
 

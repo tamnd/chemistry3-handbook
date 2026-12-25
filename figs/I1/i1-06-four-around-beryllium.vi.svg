@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure i1-06-four-around-beryllium from figs/I1/i1-06-beryllium.py, function four; fig:ear-four -->
-<metadata id="m3-figure">{"name": "i1-06-four-around-beryllium", "source": "figs/I1/i1-06-beryllium.py", "function": "four", "labels": ["fig:ear-four"], "sha256": "14a73fe158718d663f69742b9f19ac639b564de20c87fbf26b8eb2bf3b0321e1", "kind": "molecule-3d", "sidecar": "f21158ebfbc32fef9986d25bbf61b0e93f3e2866cbf91036ded441c4cc6b70c7", "alt": "Two ions to one scale. Left, a tiny beryllium ion with four water molecules at the corners of a tetrahedron, with 167 pm to the oxygen. Right, a larger magnesium ion with six water molecules above, below and on four sides, with 209 pm to the oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-four-around-beryllium", "source": "figs/I1/i1-06-beryllium.py", "function": "four", "labels": ["fig:ear-four"], "sha256": "14a73fe158718d663f69742b9f19ac639b564de20c87fbf26b8eb2bf3b0321e1", "kind": "molecule-3d", "sidecar": "7e627489c03af660fb4d893fc8e3b256e2e0d39054d058eed1d503b847c5609d", "alt": "Two ions to one scale. Left, a tiny beryllium ion with four water molecules at the corners of a tetrahedron, with 167 pm to the oxygen. Right, a larger magnesium ion with six water molecules above, below and on four sides, with 209 pm to the oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

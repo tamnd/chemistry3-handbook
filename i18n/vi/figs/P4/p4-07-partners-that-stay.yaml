@@ -1,0 +1,7 @@
+"distance": "khoảng cách"
+"time": "thời gian"
+"hard balls": "quả cầu cứng"
+"one touch, about 0.5 ps": "một lần chạm, khoảng 0,5 ps"
+"partners that attract each other": "hai hạt hút nhau"
+"many turns, no fixed time": "nhiều vòng, không có hạn định"
+"Two graphs of the distance between two partners against the time. For hard balls the distance falls in a straight line to the diameter d and rises again at once. For partners that attract each other it falls, then goes up and down near d many times, and at last rises.": "Hai đồ thị của khoảng cách giữa hai hạt theo thời gian. Với quả cầu cứng, khoảng cách giảm theo đường thẳng đến đường kính d rồi tăng lại ngay. Với hai hạt hút nhau, nó giảm, rồi lên xuống nhiều lần ở gần d, và cuối cùng thì tăng."

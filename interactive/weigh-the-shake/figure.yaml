@@ -10,7 +10,7 @@ inputs:
     start: 1
 readout:
   - key: shake
-    label: {en: "Smallest shake", vi: "Dao động nhỏ nhất"}
+    label: {en: "Smallest shake", vi: "Cái rung nhỏ nhất"}
     unit: "kJ/mol"
     digits: 1
   - key: out
@@ -23,7 +23,7 @@ say:
     vi: "Đây là H₂. Nó đứng cao nhất, nên đường ra ngắn nhất."
   d:
     en: "This is D₂ by the simple rule. The measured shake is 18.45, so the rule is good to half a percent."
-    vi: "Đây là D₂ theo quy tắc đơn giản. Dao động đo được là 18,45, nên quy tắc này chỉ sai nửa phần trăm."
+    vi: "Đây là D₂ theo quy tắc đơn giản. Cái rung đo được là 18,45, nên quy tắc này chỉ sai nửa phần trăm."
   t:
     en: "This is T₂ by the simple rule. The valley is still the same, and the molecule sits deeper in it."
     vi: "Đây là T₂ theo quy tắc đơn giản. Thung lũng vẫn như cũ, và phân tử nằm sâu hơn trong đó."

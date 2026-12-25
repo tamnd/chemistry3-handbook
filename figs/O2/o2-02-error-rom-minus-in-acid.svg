@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure o2-02-error-rom-minus-in-acid from figs/O2/o2-02-error-rom-minus-in-acid.py, function rom; fig:add-error-rom -->
-<metadata id="m3-figure">{"name": "o2-02-error-rom-minus-in-acid", "source": "figs/O2/o2-02-error-rom-minus-in-acid.py", "function": "rom", "labels": ["fig:add-error-rom"], "sha256": "ce7cf824280c83792e9bacaaa9b62e4c8988da2b60bab5664d2835b1287dd9d7", "kind": "mechanism", "alt": "Two frames with the word acid. Left, with a cross: an ion RO minus gives a pair to the carbon atom of ethanal with a proton on its oxygen atom. Right, with a hook: an ethanol molecule with its proton gives a pair to the same carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-error-rom-minus-in-acid", "source": "figs/O2/o2-02-error-rom-minus-in-acid.py", "function": "rom", "labels": ["fig:add-error-rom"], "sha256": "a84ebdbbadf49904a217b2cbee4ff676f21fe4d30e6545329681f73895a4cfdb", "kind": "mechanism", "alt": "Two frames with the word acid. Left, with a cross: an ion RO minus gives a pair to the carbon atom of ethanal with a proton on its oxygen atom. Right, with a hook: an ethanol molecule with its proton gives a pair to the same carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

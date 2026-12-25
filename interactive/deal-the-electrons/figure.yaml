@@ -14,23 +14,23 @@ inputs:
     step: 2
     start: 6
   - key: laid
-    label: {en: "Pairs laid on links", vi: "Số cặp đã đặt lên liên kết"}
+    label: {en: "Pairs laid on links", vi: "Số cặp đã đặt lên mối nối"}
     min: 0
     max: 7
     step: 1
     start: 0
 readout:
   - key: electrons
-    label: {en: "Outer electrons", vi: "Số electron ngoài"}
+    label: {en: "Outer electrons", vi: "Số electron lớp ngoài"}
     digits: 0
   - key: links
-    label: {en: "Links that must hold", vi: "Số liên kết phải giữ"}
+    label: {en: "Links that must hold", vi: "Số mối nối phải giữ"}
     digits: 0
   - key: hand
     label: {en: "Pairs still in your hand", vi: "Số cặp còn trên tay"}
     digits: 0
   - key: bare
-    label: {en: "Links without a pair", vi: "Số liên kết chưa có cặp"}
+    label: {en: "Links without a pair", vi: "Số mối nối chưa có cặp"}
     digits: 0
 say:
   deal:
@@ -38,13 +38,13 @@ say:
     vi: "Trên tay vẫn còn cặp electron. Hãy đặt cặp tiếp theo."
   short:
     en: "Your hand is empty, and one link has no pair. Move the pairs as you like: one link always stays bare."
-    vi: "Tay đã hết cặp mà vẫn còn một liên kết trống. Xếp lại thế nào thì cũng luôn còn một liên kết trống."
+    vi: "Tay đã hết cặp mà vẫn còn một mối nối trống. Xếp lại thế nào thì cũng luôn còn một mối nối trống."
   exact:
     en: "One pair for each link, and none left over."
-    vi: "Mỗi liên kết một cặp, không thừa cặp nào."
+    vi: "Mỗi mối nối một cặp, không thừa cặp nào."
   over:
     en: "Each link has its pair, and there is more. The rest goes to the middle: a double or a triple bond."
-    vi: "Liên kết nào cũng có cặp, và vẫn còn thừa. Phần thừa vào giữa: liên kết đôi hoặc liên kết ba."
+    vi: "Mối nối nào cũng có cặp, và vẫn còn thừa. Phần thừa vào giữa: liên kết đôi hoặc liên kết ba."
 # By hand: B2H6 has 2 x 3 + 6 = 12 electrons and 8 - 1 = 7 links. C2H6 has 14. C2H4 has 12 for 5 links. B2H4 has 10 for 5.
 checks:
   - in: {atom: 0, hydrogens: 6, laid: 7}
