@@ -7,7 +7,7 @@ chbFigure("drop-in-the-bath", (function () {
     { litres: 0.2, en: "a glass, 0.2", vi: "cốc, 0,2", wall: "M172 60L178 130H222L228 60", water: "M174.6 90L178 130H222L225.4 90Z" },
     { litres: 10, en: "a bucket, 10", vi: "xô, 10", wall: "M152 54L164 130H236L248 54", water: "M156 80L164 130H236L244 80Z" },
     { litres: 50, en: "a tub, 50", vi: "bồn tắm, 50", wall: "M110 66H116L132 130H268L284 66H290", water: "M121 86L132 130H268L279 86Z" },
-    { litres: 50000, en: "a pool, 50,000", vi: "bể bơi, 50.000", wall: "M50 82H64V104L336 130V82H350", water: "M64 88V104L336 130V88Z" },
+    { litres: 50000, en: "a pool, 50,000", vi: "bể bơi, 50 000", wall: "M50 82H64V104L336 130V82H350", water: "M64 88V104L336 130V88Z" },
   ];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, anchor, col) {
@@ -19,7 +19,7 @@ chbFigure("drop-in-the-bath", (function () {
   }
   function X(ppm) { return 40 + 40 * (Math.log(ppm) / Math.LN10 + 3); }   // from 0.001 to 100,000 ppm
   function drop(x, y) { return '<path ' + ink("fill", DOT) + ' d="M' + x + " " + y + "q-7 10 0 13q7 -3 0 -13z" + '"/>'; }
-  function mark(p, vi) { return p === 10000 ? (vi ? "10.000" : "10,000") : String(p).replace(".", vi ? "," : "."); }
+  function mark(p, vi) { return p === 10000 ? (vi ? "10 000" : "10,000") : String(p).replace(".", vi ? "," : "."); }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {

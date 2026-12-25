@@ -1,0 +1,18 @@
+key: etminan2016
+type: article
+authors:
+  - "M. Etminan"
+  - "G. Myhre"
+  - "E. J. Highwood"
+  - "K. P. Shine"
+title: "Radiative forcing of carbon dioxide, methane, and nitrous oxide: A significant revision of the methane radiative forcing"
+journal: "Geophysical Research Letters"
+volume: "43"
+number: "24"
+year: 2016
+pages: "12614-12623"
+doi: "10.1002/2016GL071930"
+open: true
+note: "Read in the copy that the University of Reading keeps open, with the table of the formulas."
+uses:
+  E2/06: "The longer formula for the forcing, and its error against the full computation."
