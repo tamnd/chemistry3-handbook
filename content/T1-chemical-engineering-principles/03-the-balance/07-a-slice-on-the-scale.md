@@ -8,7 +8,7 @@ title: A slice on the scale
 
 Where does the mass of a drying slice go, and how fast? Write down two guesses. After one hour my slice of 40 g has lost about ______ g. After a day it has lost about ______ g.
 
-::: lab lab:mbl-bread (Where does the mass of a drying slice go?) {kind=home kit=kitchen,measuring materials="slice-of-bread 2 pieces, pocket-scale 1 piece"}
+::: lab lab:mbl-bread (Where does the mass of a drying slice go?) {kind=home kit=kitchen,measuring adult=true materials="slice-of-bread 2 pieces, pocket-scale 1 piece"}
 
 You weigh one slice of bread in the open, each hour for a day. A second slice lies in a food box with its lid on. Each weighing takes two minutes.
 

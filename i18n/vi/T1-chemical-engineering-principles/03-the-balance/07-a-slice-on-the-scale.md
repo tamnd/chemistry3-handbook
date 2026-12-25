@@ -1,7 +1,7 @@
 ---
 title: Một lát bánh trên cân
 source: content/T1-chemical-engineering-principles/03-the-balance/07-a-slice-on-the-scale.md
-source_hash: 333a507f
+source_hash: 571dccc7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Khối lượng của một lát bánh đang khô đi đâu, và nhanh đến đâu? Hãy ghi hai điều bạn đoán. Sau một giờ, lát bánh 40 g của tôi mất khoảng ______ g. Sau một ngày, nó mất khoảng ______ g.
 
-::: lab lab:mbl-bread (Khối lượng của một lát bánh đang khô đi đâu?) {kind=home kit=kitchen,measuring materials="slice-of-bread 2 pieces, pocket-scale 1 piece"}
+::: lab lab:mbl-bread (Khối lượng của một lát bánh đang khô đi đâu?) {kind=home kit=kitchen,measuring adult=true materials="slice-of-bread 2 pieces, pocket-scale 1 piece"}
 
 Bạn cân một lát bánh mì để ngoài không khí, mỗi giờ một lần trong một ngày. Lát thứ hai nằm trong hộp đựng thức ăn đậy nắp. Mỗi lần cân mất hai phút.
 

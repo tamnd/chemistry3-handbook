@@ -13,7 +13,7 @@ What the six labs need. The numbers on top are the chapters, and a large dot say
 :::
 
 - **The jugs** are of plastic and have marks for each 50 or 100 mL. Nothing of glass stands on a wet floor.
-- **The pocket scale** weighs to 0.1 g or 1 g. Look at its lid before you buy it: it should close with a screw or a catch.
+- **The pocket scale** shows 0.1 g and carries 700 g. Chapter 5 needs both, and then the scale is good for all six labs. Look at its lid before you buy it: it should close with a screw or a catch.
 - **The thermometer** has no mercury in it. One for the kitchen or for a bath is fine.
 - **The safety glasses** are for each person at the table in Chapter 5. In Chapter 10 the adult who makes the holes wears a pair.
 - **The salt** is dry table salt. You need 70 g for the lab, and never more than 100 g stands on the table.
@@ -30,7 +30,7 @@ Read the rules once with the people who will be in the kitchen with you. The saf
 2. **An adult is there** in Chapters 3, 5, 8 and 10, from the first step to the last one. In Chapter 8 the adult sets the tap and pours the warm water. In Chapter 10 the adult makes the holes.
 3. **Nothing is heated.** No stove, no kettle, no candle, no oven. The warm water of Chapter 8 comes out of a tap and has 50 °C at most.
 4. **Nothing of the lab is eaten or drunk:** not the bread, not the ice, not the salt water. Too much salt in the body is dangerous, and for a small child a little is too much [@poisoncontrolsalt2026].
-5. **Salt water never stays in a drink bottle.** The bottle has the word SALT on it, and it goes into the waste bin on the same day.
+5. **Salt water never stays in a drink bottle.** The bottle and both jugs have the words "salt water, not for drinking" on them, and the bottle goes into the waste bin on the same day.
 6. **Water stays away from the mains.** No lamp, no charger and no cable is near the jug.
 7. **A wet floor is dried at once.** The bucket holds 5 L at most, and somebody empties it after the lab. A small child can drown in a bucket.
 8. **The pins are counted** before and after.
@@ -42,7 +42,7 @@ Read the rules once with the people who will be in the kitchen with you. The saf
 ## If something goes wrong {#sec:t1-first-aid}
 
 - **Call the emergency number at once** if somebody has trouble breathing or does not wake up. Do the same if somebody has swallowed, or may have swallowed, a battery or a drawing pin. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
-- **Hot water on the skin:** hold the place under cool running water for 20 minutes. No ice and no butter [@nhsburns2026].
+- **Hot water on the skin:** hold the place under cool running water for 20 minutes. No ice and no butter [@nhsburns2026]. For a scald of a child, for a large one, or for one on the face, call the emergency number or ask a doctor at once.
 - **Somebody drank salt water,** more than a taste: call the poison centre at once, also when the person feels well.
 - **Salt or sand in an eye:** rinse at once with much running water, and do not rub. If it still hurts after that, a doctor must look at it.
 - **If you are not sure, call.**
