@@ -1,1 +1,2 @@
 - Fixed: The check of the data folder `P6/small-grids` runs without numpy, so the tests of a release can run it.
+- Added: The release workflow can start from a branch or a commit that is not the newest main.
