@@ -1,7 +1,7 @@
 ---
 title: Phần của một nguyên tố
 source: content/S15-moles-and-equations/05-percent-and-formula/01-the-share-of-an-element.md
-source_hash: a0481977
+source_hash: 036c8e47
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Một tờ phiếu là danh sách của tất cả các phần. @fig:pct-three-s
 Từ ba công thức đến ba tờ phiếu. Ở mỗi hàng, các phần cộng lại thành 100 %.
 :::
 
-Đá phấn rất hợp để tính bằng tay. Công thức của nó là $\ce{CaCO3}$, nên một mol có 40,08 g calcium (canxi), 12,01 g carbon và 48,00 g oxygen, cộng lại là 100,09 g. Gần như không cần tính, bạn cũng đọc ra được các phần trăm. @fig:pct-three-views-chalk đặt chúng bên cạnh cục phấn và các ion của nó.
+Đá phấn rất hợp để tính bằng tay. Công thức của nó là $\ce{CaCO3}$, nên một mol có 40,08 g calcium (canxi), 12,01 g carbon và 48,00 g oxygen, cộng lại là 100,09 g. Gần như không cần tính, bạn cũng đọc ra được các phần trăm: 40,0; 12,0 và 48,0. Đó là tờ phiếu của đĩa C. @fig:pct-three-views-chalk đặt chúng bên cạnh cục phấn và các ion của nó.
 
 ::: figure fig:pct-three-views-chalk {fig=s15-05-three-views-chalk width=1}
 Đá phấn theo ba cách nhìn. Tờ phiếu bên phải đúng cho cả cục phấn, và cũng đúng cho từng phần nhỏ của tinh thể.

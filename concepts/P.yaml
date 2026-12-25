@@ -1349,6 +1349,250 @@
   home: P4/14-back-and-forth/04-a-loop-that-all-ways-reach
   prerequisites: [autocatalysis, oscillating-reaction]
 
+# P5 Molecular Spectroscopy
+- id: term-value
+  term:
+    en: term value
+    vi: số hạng phổ
+  forms:
+    en: [term values]
+  home: P5/01-what-can-a-molecule-do-with-light
+  prerequisites: [energy-level, wavenumber]
+- id: absorption-cross-section
+  term:
+    en: absorption cross section
+    vi: tiết diện hấp thụ
+  forms:
+    en: [absorption cross sections]
+  home: P5/01-what-can-a-molecule-do-with-light
+  prerequisites: [photon, absorbance]
+- id: spontaneous-emission
+  term:
+    en: spontaneous emission
+    vi: phát xạ tự phát
+  home: P5/01-what-can-a-molecule-do-with-light
+  prerequisites: [energy-level, photon]
+- id: stimulated-emission
+  term:
+    en: stimulated emission
+    vi: phát xạ cưỡng bức
+  home: P5/01-what-can-a-molecule-do-with-light
+  prerequisites: [spontaneous-emission]
+- id: transition-dipole
+  term:
+    en: transition dipole
+    vi: moment lưỡng cực chuyển mức
+  forms:
+    en: [transition dipoles, transition dipole moment]
+  home: P5/02-who-may-jump
+  prerequisites: [dipole-moment, wave-function, superposition]
+- id: selection-rule
+  term:
+    en: selection rule
+    vi: quy tắc chọn lọc
+  forms:
+    en: [selection rules]
+  home: P5/02-who-may-jump
+  prerequisites: [transition-dipole]
+- id: rotational-constant
+  term:
+    en: rotational constant
+    vi: hằng số quay
+  forms:
+    en: [rotational constants]
+  home: P5/03-the-spinning-stick
+  prerequisites: [rigid-rotor, term-value]
+- id: centrifugal-distortion
+  term:
+    en: centrifugal distortion
+    vi: sự biến dạng li tâm
+  home: P5/03-the-spinning-stick
+  prerequisites: [rotational-constant]
+- id: symmetric-top
+  term:
+    en: symmetric top
+    vi: con quay đối xứng
+  forms:
+    en: [symmetric tops]
+  home: P5/03-the-spinning-stick
+  prerequisites: [rotational-constant]
+- id: asymmetric-top
+  term:
+    en: asymmetric top
+    vi: con quay bất đối xứng
+  forms:
+    en: [asymmetric tops]
+  home: P5/03-the-spinning-stick
+  prerequisites: [symmetric-top]
+- id: overtone
+  term:
+    en: overtone
+    vi: dải hoạ âm
+  forms:
+    en: [overtones]
+  home: P5/04-the-shaking-spring
+  prerequisites: [harmonic-oscillator, selection-rule]
+- id: hot-band
+  term:
+    en: hot band
+    vi: dải nóng
+  forms:
+    en: [hot bands]
+  home: P5/04-the-shaking-spring
+  prerequisites: [harmonic-oscillator, boltzmann-distribution]
+- id: morse-curve
+  term:
+    en: Morse curve
+    vi: đường cong Morse
+  forms:
+    en: [Morse curves]
+  home: P5/04-the-shaking-spring
+  prerequisites: [potential-energy-curve, bond-energy]
+- id: band-branch
+  term:
+    en: branch of a band
+    vi: nhánh của dải phổ
+  forms:
+    en: [branches of a band]
+  home: P5/05-shake-and-spin-together
+  prerequisites: [selection-rule, rotational-constant]
+- id: rotation-vibration-coupling
+  term:
+    en: rotation-vibration coupling
+    vi: sự ghép quay-dao động
+  home: P5/05-shake-and-spin-together
+  prerequisites: [rotational-constant, morse-curve]
+- id: vibrational-coupling
+  term:
+    en: vibrational coupling
+    vi: sự ghép dao động
+  home: P5/06-many-atoms-many-dances
+  prerequisites: [normal-mode]
+- id: fermi-resonance
+  term:
+    en: Fermi resonance
+    vi: cộng hưởng Fermi
+  forms:
+    en: [Fermi resonances]
+  home: P5/06-many-atoms-many-dances
+  prerequisites: [vibrational-coupling, overtone]
+- id: combination-band
+  term:
+    en: combination band
+    vi: dải tổ hợp
+  forms:
+    en: [combination bands]
+  home: P5/06-many-atoms-many-dances
+  prerequisites: [overtone, normal-mode]
+- id: raman-shift
+  term:
+    en: Raman shift
+    vi: độ dịch chuyển Raman
+  forms:
+    en: [Raman shifts, Raman spectrum]
+  home: P5/07-the-light-that-comes-back-changed
+  prerequisites: [polarizability, photon]
+- id: franck-condon-principle
+  term:
+    en: Franck-Condon principle
+    vi: nguyên lí Franck-Condon
+  home: P5/08-frozen-nuclei
+  prerequisites: [born-oppenheimer-approximation, transition-dipole, potential-energy-curve]
+- id: vibrational-progression
+  term:
+    en: vibrational progression
+    vi: dãy dao động
+  forms:
+    en: [vibrational progressions]
+  home: P5/08-frozen-nuclei
+  prerequisites: [franck-condon-principle]
+- id: oscillator-strength
+  term:
+    en: oscillator strength
+    vi: lực dao động tử
+  forms:
+    en: [oscillator strengths]
+  home: P5/09-why-are-things-coloured
+  prerequisites: [transition-dipole]
+- id: n-pi-star-transition
+  term:
+    en: n to π* transition
+    vi: bước chuyển n → π*
+  forms:
+    en: [n to π* transitions]
+  home: P5/09-why-are-things-coloured
+  prerequisites: [lone-pair, chromophore]
+- id: line-width
+  term:
+    en: line width
+    vi: bề rộng vạch
+  forms:
+    en: [line widths]
+  home: P5/10-how-wide-is-a-line
+  prerequisites: [wavenumber]
+- id: lifetime-broadening
+  term:
+    en: lifetime broadening
+    vi: sự mở rộng vạch do thời gian sống
+  home: P5/10-how-wide-is-a-line
+  prerequisites: [line-width, uncertainty-principle, spontaneous-emission]
+- id: doppler-broadening
+  term:
+    en: Doppler broadening
+    vi: sự mở rộng vạch Doppler
+  home: P5/10-how-wide-is-a-line
+  prerequisites: [line-width]
+- id: pressure-broadening
+  term:
+    en: pressure broadening
+    vi: sự mở rộng vạch do áp suất
+  home: P5/10-how-wide-is-a-line
+  prerequisites: [line-width, collision-frequency]
+- id: saturated-line
+  term:
+    en: saturated line
+    vi: vạch bão hoà
+  forms:
+    en: [saturated lines]
+  home: P5/10-how-wide-is-a-line
+  prerequisites: [beer-lambert-law, line-width]
+- id: vertical-ionization-energy
+  term:
+    en: vertical ionization energy
+    vi: năng lượng ion hoá thẳng đứng
+  forms:
+    en: [vertical ionization energies]
+  home: P5/11-knocking-electrons-out
+  prerequisites: [ionization-energy, franck-condon-principle]
+- id: spectral-resolution
+  term:
+    en: spectral resolution
+    vi: độ phân giải phổ
+  home: P5/12-inside-the-instrument
+  prerequisites: [resolution, line-width]
+- id: thermal-radiation
+  term:
+    en: thermal radiation
+    vi: bức xạ nhiệt
+  home: P5/13-air-and-stars
+  prerequisites: [photon, spontaneous-emission]
+- id: brightness-temperature
+  term:
+    en: brightness temperature
+    vi: nhiệt độ sáng
+  forms:
+    en: [brightness temperatures]
+  home: P5/13-air-and-stars
+  prerequisites: [thermal-radiation]
+- id: optical-depth
+  term:
+    en: optical depth
+    vi: độ sâu quang học
+  forms:
+    en: [optical depths]
+  home: P5/13-air-and-stars
+  prerequisites: [absorption-cross-section]
+
 # P7 Electrochemistry
 - id: ionic-mobility
   term:
@@ -1576,13 +1820,13 @@
     vi: hàm phân bố cặp
   forms:
     en: [pair distribution functions]
-  home: P6/11-the-structure-of-a-liquid
+  home: P6/11-the-structure-of-a-liquid/01-rings-around-a-bead
   prerequisites: [pair-potential]
 - id: potential-of-mean-force
   term:
     en: potential of mean force
     vi: thế của lực trung bình
-  home: P6/11-the-structure-of-a-liquid
+  home: P6/11-the-structure-of-a-liquid/05-energy-and-hidden-forces
   prerequisites: [pair-distribution-function]
 - id: fluctuation
   term:
@@ -1590,7 +1834,7 @@
     vi: thăng giáng
   forms:
     en: [fluctuations]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/01-fifty-looks
   prerequisites: [standard-deviation, boltzmann-distribution]
 - id: ideal-chain
   term:
@@ -1598,25 +1842,25 @@
     vi: chuỗi lí tưởng
   forms:
     en: [ideal chains]
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/03-a-chain-of-links
   prerequisites: [microstate]
 - id: jarzynski-equality
   term:
     en: Jarzynski equality
     vi: đẳng thức Jarzynski
-  home: P6/12-ups-and-downs
+  home: P6/12-ups-and-downs/04-work-that-differs
   prerequisites: [fluctuation, helmholtz-energy]
 - id: ising-model
   term:
     en: Ising model
     vi: mô hình Ising
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/01-four-squares-in-a-ring
   prerequisites: [boltzmann-factor, partition-function]
 - id: lattice-gas
   term:
     en: lattice gas
     vi: khí mạng
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [ising-model]
 - id: order-parameter
   term:
@@ -1624,7 +1868,7 @@
     vi: tham số trật tự
   forms:
     en: [order parameters]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/03-a-change-at-one-temperature
   prerequisites: [ising-model, critical-point]
 - id: mean-field
   term:
@@ -1632,13 +1876,13 @@
     vi: trường trung bình
   forms:
     en: [mean fields]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/05-the-average-neighbour
   prerequisites: [ising-model]
 - id: cooperativity
   term:
     en: cooperativity
     vi: tính hợp tác
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [lattice-gas]
 
 - id: overpotential
@@ -1733,7 +1977,7 @@
     vi: tổng trở điện hoá
   forms:
     en: [impedance of an electrode]
-  home: P7/11-listening-to-an-electrode
+  home: P7/11-listening-to-an-electrode/01-a-small-wave
   prerequisites: [double-layer-capacitance, butler-volmer-equation]
 - id: pourbaix-diagram
   term:
@@ -1741,7 +1985,7 @@
     vi: giản đồ Pourbaix
   forms:
     en: [Pourbaix diagrams]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/02-a-map-line-by-line
   prerequisites: [nernst-equation, ph]
 - id: mixed-potential
   term:
@@ -1749,7 +1993,7 @@
     vi: thế hỗn hợp
   forms:
     en: [mixed potentials]
-  home: P7/12-rust-and-its-map
+  home: P7/12-rust-and-its-map/01-two-reactions-one-voltage
   prerequisites: [tafel-equation, corrosion]
 - id: fuel-cell
   term:
@@ -1757,7 +2001,7 @@
     vi: pin nhiên liệu
   forms:
     en: [fuel cells]
-  home: P7/13-boxes-of-charge
+  home: P7/13-boxes-of-charge/03-a-cell-that-is-fed
   prerequisites: [galvanic-cell, overpotential]
 - id: absolute-electrode-potential
   term:

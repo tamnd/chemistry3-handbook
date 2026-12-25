@@ -21,7 +21,7 @@ def tests(c):
         if k == 0:
             shown(c, read("penta-2-3-diene", (0, 1, 0)), (20, 24, 0.42, (6.7, y + 0.2)))
             c.text((6.7, y - 0.72), "a hand, no such atom", size="small")
-            shown(c, level(read("tartaric-acid-meso")), (12, 14, 0.33, (10.7, y + 0.22)))
+            shown(c, level(read("tartaric-acid-meso")), (12, 14, 0.28, (10.7, y + 0.26)))
             c.text((10.7, y - 0.72), "two such atoms, no hand", size="small")
         elif k < 3:
             sheet(c, (24, 24, 0.62, (6.7, y + 0.05)))

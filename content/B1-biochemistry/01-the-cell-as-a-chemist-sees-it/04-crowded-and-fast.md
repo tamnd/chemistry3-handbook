@@ -15,7 +15,7 @@ The formula says nothing about the size of the molecules. It is the same for sug
 There are 3.0 million proteins in the 0.9 fL inside the membrane. How far is it from the middle of one to the middle of the next? How much free water is between them?
 
 *Solution.* 1 fL is 1 µm³, and 1 µm is 1000 nm, so the room is $0.9 \times 10^{9}$ nm³. The share of each protein is $0.9 \times 10^{9}/(3.01 \times 10^{6}) = 299$ nm³, and
-$$ d = \sqrt[3]{299\ \text{nm}^3} = 6.7\ \text{nm}. $$
+$$ d = \sqrt[3]{299\ \text{nm}^3} = \qty{6.7}{}\ \text{nm}. $$
 How large is a protein? A folded protein is 1.3 to 1.4 times as dense as water [@bionumbersdensity2026], so one gram of it takes up about 0.73 cm³. So one molecule of 33,000 g/mol has $33000/(6.02 \times 10^{23}) \times 0.73 = 4.0 \times 10^{-20}$ cm³, which is 40 nm³. A ball of this volume is 4.2 nm wide, inside the 3 to 6 nm that are common for proteins [@bionumbersproteinsize2026]. The gap from surface to surface is $6.7 - 4.2 = 2.5$ nm.
 
 *Check.* The gap is *smaller than one protein*. In the whole 1 fL, with the wall counted in, the distance would be 6.9 nm, so the choice of the volume hardly matters. A cube root is kind to errors: if the count is wrong by a factor of two, the distance is wrong by only a quarter.
@@ -65,7 +65,7 @@ What is $D$ in the crowd? For a protein of medium size in pure water it is about
 How long does a protein need to go 1 µm through the cell, with $D = 10$ µm²/s?
 
 *Solution.*
-$$ t \approx \frac{(1\ \text{µm})^2}{6 \times 10\ \text{µm}^2/\text{s}} = 0.017\ \text{s}. $$
+$$ t \approx \frac{(1\ \text{µm})^2}{6 \times 10\ \text{µm}^2/\text{s}} = \qty{0.017}{}\ \text{s}. $$
 In about a fiftieth of a second it can be anywhere in the width of the cell.
 
 *Check.* For the 2 µm of the length it is four times as long, 0.07 s. A frame of a film lasts 0.04 s. Between two frames most proteins have changed their place.
