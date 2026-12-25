@@ -68,7 +68,7 @@ In a gas or a liquid the molecules lie in all directions. The mean of $\cos^2\th
 ## The rate goes with the square {#sec:jmp-square}
 
 ::: law law:jmp-rate-goes-with-the-square (Rate and square) {evidence=xp:jmp-oh-in-a-trap lean="none: a law of nature, from the theory of light and matter in P16"}
-The rate of a jump by light between two states is proportional to $\lvert\boldsymbol\mu_{fi}\rvert^2$. This holds for the way up, for the way down that light calls, and for the way down by itself. It holds as long as the light is so weak that few molecules jump during one swing of the light.
+The rate of a jump by light between two states is proportional to $\lvert\boldsymbol\mu_{fi}\rvert^2$. This holds for the way up, for the way down that light calls, and for the way down by itself. It holds for weak light: few molecules may jump during the time in which a molecule swings in step with the light, until a neighbour hits it, for example.
 :::
 
 Why the square? The dipole counts twice. A larger dipole mixes the upper state in with a larger amplitude, and the chance is the square of an amplitude (@law:ope-shares). For the light that goes out you know the reason from waves: twice the swing makes twice the field, and four times the energy.

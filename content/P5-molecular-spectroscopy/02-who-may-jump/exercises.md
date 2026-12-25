@@ -86,7 +86,7 @@ In a gas the arrows of the transition dipoles point in all directions.
 :::
 
 ::: exercise exr:jmp-one-unit {level=2 kind=context}
-A photon brings one unit of angular momentum.
+In a jump by the dipole, a photon brings one unit of angular momentum.
 
 - *(a)* A molecule with $J = 0$ swallows a photon and does nothing but turn. Which $J$ does it have now? Can it have $J = 2$?
 - *(b)* How can $J$ go from 3 to 2 when a unit is *added*?

@@ -65,10 +65,10 @@ Left: the state with $J = 0$ times the cosine is a state with $J = 1$. Right: th
 :::
 
 ::: rule rule:jmp-stick (One step of the stick) {evidence=lab:vib-co-and-its-lines lean="none: from the shapes of the turning states"}
-A turning molecule of two atoms takes and gives light only with $\Delta J = \pm1$, and only if it has a dipole at rest.
+By turning only, a molecule of two atoms takes and gives light with $\Delta J = \pm1$, and only if it has a dipole at rest.
 :::
 
-There is a second way to see it, and it is deeper. A thing that turns has an angular momentum, and it does not change unless somebody from outside changes it. A photon brings one unit of angular momentum along, always. If a molecule swallows it, its own turning must take up this unit (@fig:jmp-one-turn). So $J$ goes up by one or down by one, according to the direction of the unit. It could also stay the same with the arrow turned aside. But for a simple stick the parity closes this door, and from $J = 0$ to $J = 0$ it is closed in any case.
+There is a second way to see it, and it is deeper. A thing that turns has an angular momentum, and it does not change unless somebody from outside changes it. By the door of the dipole a photon brings exactly one unit of angular momentum along. If a molecule swallows it, its own turning must take up this unit (@fig:jmp-one-turn). So $J$ goes up by one or down by one, according to the direction of the unit. It could also stay the same with the arrow turned aside. But for a simple stick the parity closes this door, and from $J = 0$ to $J = 0$ it is closed in any case.
 
 ::: figure fig:jmp-one-turn {fig=p5-02-photon-brings-one-turn width=1}
 Three ways to add the unit of the photon to the turning of a molecule. The arrows are angular momenta, and their lengths are drawn in a simple way.
