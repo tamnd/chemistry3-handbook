@@ -1708,7 +1708,8 @@
 - id: macromolecular-hypothesis
   term:
     en: macromolecular hypothesis
-  home: F6/13-new-matter
+    vi: giả thuyết đại phân tử
+  home: F6/13-new-matter/01-clump-or-chain
   prerequisites: [polymer]
 - id: credit
   term:
