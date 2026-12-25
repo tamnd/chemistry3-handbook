@@ -58,7 +58,7 @@ Would you throw these leftovers away? The second is as good as the feed was. The
 So the fault is not the boiling. The fault is that each leftover stands in a pot of its own and nobody uses it.
 
 ::: figure fig:eqs-build-a-cascade {fig=t2-08-build-a-cascade width=1 interactive=eqs-build-a-cascade}
-Stages in a row, first without a way back and then with one. On screen you add one stage after the other, and you read the purity and the amount at the top. Then you open the way back.
+Stages in a row, first without a way back and then with one. On screen you add one stage after the other, and you read the purity and the moles that you boil for one mole of product. Then you open the way back.
 :::
 
 @fig:eqs-build-a-cascade shows both chains. The lower one is the subject of the next section.
