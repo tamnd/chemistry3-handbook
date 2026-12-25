@@ -12,7 +12,7 @@ The second number is the equilibrium constant. For the first one we have the rea
 The **mass action ratio** $Q$ of a step is its reaction quotient, computed with the concentrations that are measured in a cell. Water and the hydrogen ion are left out of it.
 :::
 
-Why these two are left out, is the subject of the next section. Take glucose 6-phosphate and fructose 6-phosphate. In a red blood cell there is 0.083 mmol/L of the first and 0.014 mmol/L of the second [@wikipediaglycolysis2026]. So
+Why these two are left out is the subject of the next section. Take glucose 6-phosphate and fructose 6-phosphate. In a red blood cell there is 0.083 mmol/L of the first and 0.014 mmol/L of the second [@wikipediaglycolysis2026]. So
 
 $$ Q = \frac{[\text{fructose 6-phosphate}]}{[\text{glucose 6-phosphate}]} = \frac{0.014}{0.083} = 0.17. $$
 
@@ -58,7 +58,7 @@ So the cell is not better than the flask at climbing. It never climbs. It holds 
 One reaction with +1.67 kJ/mol in the table, and three mixtures at 37 °C. Left: little product, and the slope goes down. Middle: as much product as start, and the slope is the one of the table. Right: much product, and it is steeper still. Computed.
 :::
 
-::: figure fig:fre-slide {fig=b2-02-standard-and-real-hill interactive=slide-the-mixture width=1}
+::: figure fig:fre-slide {fig=b2-02-standard-and-real-hill interactive=slope-of-a-mixture width=1}
 Choose the share of the product and the standard value. Search for the mixture in which nothing moves. Then make the standard value larger, and search again.
 :::
 

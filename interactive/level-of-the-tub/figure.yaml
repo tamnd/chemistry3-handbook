@@ -1,0 +1,64 @@
+# B2, chapter 2. An invented tub: 5 litres for each centimetre of level, 40 cm high. It starts at 12 cm. The drain lets out k litres per minute for each centimetre.
+# Level = a/k + (12 - a/k) exp(-k m/5); with a closed drain 12 + a m/5; at most 40, where it runs over. The still picture is figs/B2/b2-02-flow.py (b2-02-tub-and-jar).
+inputs:
+  - key: a
+    label: {en: "Tap", vi: "Vòi nước"}
+    unit: "L/min"
+    min: 0
+    max: 12
+    step: 1
+    start: 9
+  - key: k
+    label: {en: "Drain, for each cm of level", vi: "Lỗ thoát, cho mỗi cm mực nước"}
+    unit: "L/min"
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.5
+  - key: m
+    label: {en: "Time after the change", vi: "Thời gian sau khi thay đổi"}
+    unit: "min"
+    min: 0
+    max: 60
+    step: 1
+    start: 0
+readout:
+  - key: l
+    label: {en: "Level", vi: "Mực nước"}
+    unit: "cm"
+    digits: 1
+  - key: o
+    label: {en: "Outflow", vi: "Dòng ra"}
+    unit: "L/min"
+    digits: 1
+say:
+  up:
+    en: "More comes than goes. The level rises, and with it the outflow."
+    vi: "Nước vào nhiều hơn nước ra. Mực nước dâng lên, và dòng ra cũng tăng theo."
+  down:
+    en: "More goes than comes. The level falls, and with it the outflow."
+    vi: "Nước ra nhiều hơn nước vào. Mực nước hạ xuống, và dòng ra cũng giảm theo."
+  steady:
+    en: "As much goes as comes. The level stands still, and the water flows."
+    vi: "Nước ra bằng nước vào. Mực nước đứng yên, còn nước vẫn chảy."
+  closed:
+    en: "Nothing comes and nothing goes. This tub is a jar now, and at rest."
+    vi: "Không có gì vào và không có gì ra. Bồn này giờ như một cái lọ, và ở cân bằng."
+  over:
+    en: "The tub is full, and more comes than the drain can take. It runs over."
+    vi: "Bồn đã đầy, và nước vào nhiều hơn lượng lỗ thoát cho ra. Nước tràn ra ngoài."
+checks:
+  - in: {a: 9, k: 0.5, m: 0}
+    out: {l: 12.0, o: 6.0, say: up}
+  - in: {a: 9, k: 0.5, m: 60}
+    out: {l: 17.98512748694, o: 8.99256374347, say: steady}
+  - in: {a: 6, k: 0.5, m: 10}
+    out: {l: 12.0, o: 6.0, say: steady}
+  - in: {a: 0, k: 0.5, m: 10}
+    out: {l: 4.414553294057308, o: 2.207276647028654, say: down}
+  - in: {a: 0, k: 0, m: 30}
+    out: {l: 12.0, o: 0.0, say: closed}
+  - in: {a: 12, k: 0, m: 60}
+    out: {l: 40.0, o: 0.0, say: over}
+  - in: {a: 12, k: 0.1, m: 30}
+    out: {l: 40.0, o: 4.0, say: over}

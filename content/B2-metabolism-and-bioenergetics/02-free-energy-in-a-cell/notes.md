@@ -20,12 +20,12 @@ The three boxes take half an hour, and the second run is the better half. If tim
 
 ## Our numbers {#sec:fre-our-numbers}
 
-- **$RT$** is 2.479 kJ/mol at 25 °C and 2.579 kJ/mol at 37 °C. One power of ten is 5.71 and 5.94 kJ/mol.
-- **The ten steps** come from two tables of the page "Glycolysis" [@wikipediaglycolysis2026]. It gives concentrations in a red blood cell and standard values at pH 7. They are values for 25 °C. We use them with $RT$ for 37 °C, as many books do, and this is not exact. For most steps the change is smaller than the doubts of the concentrations.
-- **The sum for glutamine** uses +14.8 kJ/mol from eQuilibrator, for pH 7, 25 °C and pMg 3, with a doubt of 2.8. This value is computed from many measured reactions, and it is not the result of one experiment. Older books have numbers near 14.
-- **ATP and water** have −30.5 kJ/mol in this volume. The page of eQuilibrator itself says how much hangs on magnesium [@equilibratorfaq2026].
-- **The doubt of 20 percent** in the data lab is our guess. The page does not print a doubt for a single number.
-- **The tub, the model cell, the pathways with A, B and C, the four stories and the paper squares** are invented.
+- *$RT$* is 2.479 kJ/mol at 25 °C and 2.579 kJ/mol at 37 °C. One power of ten is 5.71 and 5.94 kJ/mol.
+- *The ten steps* come from two tables of the page "Glycolysis" [@wikipediaglycolysis2026]. It gives concentrations in a red blood cell and standard values at pH 7. They are values for 25 °C. We use them with $RT$ for 37 °C, as many books do, and this is not exact. For most steps the change is smaller than the doubts of the concentrations.
+- *The sum for glutamine* uses +14.8 kJ/mol from eQuilibrator, for pH 7, 25 °C and pMg 3, with a doubt of 2.8. This value is computed from many measured reactions, and it is not the result of one experiment. Older books have numbers near 14.
+- *ATP and water* have −30.5 kJ/mol in this volume. The page of eQuilibrator itself says how much hangs on magnesium [@equilibratorfaq2026].
+- *The doubt of 20 percent* in the data lab is our guess. The page does not print a doubt for a single number.
+- *The tub, the model cell, the pathways with A, B and C, the four stories and the paper squares* are invented.
 
 ## One open question
 

@@ -1,0 +1,47 @@
+# B2, chapter 2. Q = s/(100 - s) for the share s of the product in percent, K' = exp(-g/RT), delta G = g + RT ln Q, with RT = 2.579 kJ/mol for 37 degrees
+# Celsius in both. The 200 balls show the share. The still picture is figs/B2/b2-02-numbers.py (b2-02-standard-and-real-hill).
+inputs:
+  - key: s
+    label: {en: "Share of the product", vi: "Phần của sản phẩm"}
+    unit: "%"
+    min: 0.5
+    max: 99.5
+    step: 0.5
+    start: 14.5
+  - key: g
+    label: {en: "Standard value", vi: "Giá trị chuẩn"}
+    unit: "kJ/mol"
+    min: -10
+    max: 10
+    step: 0.1
+    start: 1.7
+readout:
+  - key: q
+    label: {en: "Q in this mixture", vi: "Q của hỗn hợp này"}
+    digits: 3
+  - key: k
+    label: {en: "K′, the Q at rest", vi: "K′, giá trị Q khi cân bằng"}
+    digits: 3
+  - key: d
+    label: {en: "ΔG of the step", vi: "ΔG của bước"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  on:
+    en: "Q is smaller than K′. The step runs forward and makes product."
+    vi: "Q nhỏ hơn K′. Bước này chạy theo chiều thuận và tạo ra sản phẩm."
+  rest:
+    en: "Q is as large as K′. Nothing moves on the whole."
+    vi: "Q bằng K′. Nhìn chung không có gì thay đổi."
+  back:
+    en: "Q is larger than K′. The step runs backward."
+    vi: "Q lớn hơn K′. Bước này chạy theo chiều nghịch."
+checks:
+  - in: {s: 14.5, g: 1.7}
+    out: {q: 0.1695906432748538, k: 0.5172447618149454, d: -2.8756163182582926, say: on}
+  - in: {s: 34, g: 1.7}
+    out: {q: 0.5151515151515151, k: 0.5172447618149454, d: -0.010457082618202884, say: rest}
+  - in: {s: 99.5, g: 10}
+    out: {q: 199.0, k: 0.020694713527926276, d: 23.650007025927387, say: back}
+  - in: {s: 0.5, g: -10}
+    out: {q: 0.005025125628140704, k: 48.32151934118633, d: -23.650007025927387, say: on}

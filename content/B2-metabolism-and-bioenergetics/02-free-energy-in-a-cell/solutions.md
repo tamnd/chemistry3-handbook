@@ -18,7 +18,7 @@ title: Answers
 
 ::: answer chk:fre-partner-or-pull
 1. Stories 1 and 4 are partners. Story 2 is a pull. Story 3 is neither: the two reactions have only the room in common.
-2. X-phosphate in story 1 and XZ in story 4.
+2. X-P in story 1 and XZ in story 4.
 3. Story 2. Without the next enzyme, Y heaps up until the step rests.
 :::
 
