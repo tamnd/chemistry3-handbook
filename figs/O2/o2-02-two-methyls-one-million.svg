@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.93pt" height="219.87pt" viewBox="0 0 326.93 219.87">
 <!-- figure o2-02-two-methyls-one-million from figs/O2/o2-02-two-methyls-one-million.py, function two_methyls; fig:add-two-methyls -->
-<metadata id="m3-figure">{"name": "o2-02-two-methyls-one-million", "source": "figs/O2/o2-02-two-methyls-one-million.py", "function": "two_methyls", "labels": ["fig:add-two-methyls"], "sha256": "c617c19ada4051eb9f4f333750590c359f01288081f45abf641860cb61599c28", "kind": "energy-profile", "alt": "One grey line at zero stands for the C=O form of each substance. The hydrate of methanal lies at -18.8, that of ethanal at -0.5 and that of acetone at +15.4 kJ/mol. Between them two arrows go up: one methyl group more, +18.4 and +15.9. From end to end the constant falls by a factor of one million."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-two-methyls-one-million", "source": "figs/O2/o2-02-two-methyls-one-million.py", "function": "two_methyls", "labels": ["fig:add-two-methyls"], "sha256": "bed50120efa3ccef9622469e150fe7d4ad1f57abfa7612941f9f25f1637c8e5a", "kind": "energy-profile", "alt": "One grey line at zero stands for the C=O form of each substance. The hydrate of methanal lies at -18.8, that of ethanal at -0.5 and that of acetone at +15.4 kJ/mol. Between them two arrows go up: one methyl group more, +18.4 and +15.9. From end to end the constant falls by a factor of one million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

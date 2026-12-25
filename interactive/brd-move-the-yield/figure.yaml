@@ -1,0 +1,51 @@
+# F6, chapter 12. The sum of Crookes with another yield: 516.5 million people, 4.5 bushels for each of them in a year, a growth of 1.12 percent a year,
+# and 263 million acres of land. The still picture is figs/F6/f6-12-move-the-yield.py. All numbers but the yield are those of 1898.
+inputs:
+  - key: crop
+    label: {en: "Bushels of wheat from an acre", vi: "Số giạ lúa mì từ một mẫu Anh"}
+    min: 9
+    max: 30
+    step: 0.1
+    start: 12.7
+readout:
+  - key: need
+    label: {en: "Land that is needed in 1898", vi: "Đất cần có vào năm 1898"}
+    unit: "million acres"
+    digits: 0
+  - key: year
+    label: {en: "Year in which the land is used up", vi: "Năm mà đất được dùng hết"}
+    unit: ""
+    digits: 0
+say:
+  crookes:
+    en: "The sum of Crookes: the land is used up in 1931."
+    vi: "Phép tính của Crookes: đất được dùng hết vào năm 1931."
+  bare:
+    en: "This is what the strip at Rothamsted gave without manure. If the whole world farmed so, the year would come sooner."
+    vi: "Dải đất ở Rothamsted cho chừng này khi không bón phân. Nếu cả thế giới canh tác như vậy, năm ấy sẽ đến sớm hơn."
+  less:
+    en: "A smaller yield. The line of the need starts higher and meets the land sooner."
+    vi: "Năng suất thấp hơn. Đường nhu cầu bắt đầu cao hơn và gặp đường đất sớm hơn."
+  more:
+    en: "A larger yield. The line of the need starts lower, and the year moves away."
+    vi: "Năng suất cao hơn. Đường nhu cầu bắt đầu thấp hơn, và năm ấy lùi xa."
+  wanted:
+    en: "The 20 bushels that Crookes wanted. They bring forty years, and not an end of the question."
+    vi: "20 giạ mà Crookes mong muốn. Chúng đem lại bốn mươi năm, chứ không chấm dứt câu hỏi."
+  far:
+    en: "More than Crookes asked for. Even so the line of the need rises on and meets the land one day, as long as the growth stays."
+    vi: "Nhiều hơn mức Crookes mong muốn. Dù vậy đường nhu cầu vẫn tăng và một ngày sẽ gặp đường đất, chừng nào mức tăng còn giữ nguyên."
+# Computed in Python: 516.5 x 4.5 / crop, and 1898 + ln(263 crop / (516.5 x 4.5)) / ln(1.0112).
+checks:
+  - in: {crop: 9}
+    out: {need: 258.25, year: 1899.636410705, say: less}
+  - in: {crop: 11.9}
+    out: {need: 195.31512605, year: 1924.71454255, say: bare}
+  - in: {crop: 12.7}
+    out: {need: 183.011811024, year: 1930.556263364, say: crookes}
+  - in: {crop: 14}
+    out: {need: 166.017857143, year: 1939.306269879, say: more}
+  - in: {crop: 20}
+    out: {need: 116.2125, year: 1971.330253442, say: wanted}
+  - in: {crop: 30}
+    out: {need: 77.475, year: 2007.734851462, say: far}

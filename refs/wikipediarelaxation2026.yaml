@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Relaxation_(NMR)
 accessed: 2026-12-23
 open: true
 note: "Read for the loss of step of the nuclei: the fields at the nuclei fluctuate, the phases get disordered, and the sum across the field goes to zero."
+uses:
+  A3/07: "That the magnet of the nuclei comes back after a push, and how the sound fades."
