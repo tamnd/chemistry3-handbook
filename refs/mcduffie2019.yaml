@@ -1,0 +1,14 @@
+key: mcduffie2019
+type: article
+authors: ["Erin E. McDuffie", "Caroline C. Womack", "Dorothy L. Fibiger", "William P. Dube", "Alessandro Franchin", "and others"]
+title: "On the contribution of nocturnal heterogeneous reactive nitrogen chemistry to particulate matter formation during wintertime pollution events in Northern Utah"
+journal: "Atmospheric Chemistry and Physics"
+volume: 19
+number: 14
+year: 2019
+pages: "9287-9308"
+doi: 10.5194/acp-19-9287-2019
+open: true
+note: "Ammonium nitrate is 70 to 80 percent of the fine particles by mass under the winter lids of Salt Lake Valley."
+uses:
+  E2/05: "What the winter dust of Salt Lake City consists of, and how fast it piles up."
