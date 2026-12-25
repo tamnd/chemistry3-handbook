@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-05-problem-three-drawings from figs/O2/o2-05-problem-three-drawings.py, function judge; fig:acy-problem-judge -->
-<metadata id="m3-figure">{"name": "o2-05-problem-three-drawings", "source": "figs/O2/o2-05-problem-three-drawings.py", "function": "judge", "labels": ["fig:acy-problem-judge"], "sha256": "be5605e25f63edeb2ceff6819d43b0782452640d8d41ba159054e5d5f251f948", "kind": "mechanism", "alt": "Three drawings, each in acid. A: an ethoxide ion with a minus sign; an arrow goes from its lone pair to the carbon atom of acetic acid, and one from the C=O to its oxygen atom. B: acetic acid with a proton at the oxygen atom of C=O, and a neutral ethanol molecule; the same two arrows. C: the same molecules as in B, and an arrow that goes from the carbon atom to the oxygen atom of ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-problem-three-drawings", "source": "figs/O2/o2-05-problem-three-drawings.py", "function": "judge", "labels": ["fig:acy-problem-judge"], "sha256": "ed5312f57c4b96f50d807bfc682a5506774b4ba56601fc9ef540ae11437a35a0", "kind": "mechanism", "alt": "Three drawings, each in acid. A: an ethoxide ion with a minus sign; an arrow goes from its lone pair to the carbon atom of acetic acid, and one from the C=O to its oxygen atom. B: acetic acid with a proton at the oxygen atom of C=O, and a neutral ethanol molecule; the same two arrows. C: the same molecules as in B, and an arrow that goes from the carbon atom to the oxygen atom of ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

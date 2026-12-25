@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s14-07-misconception-jumping from figs/S14/s14-07-misconception-jumping.py, function meaning; fig:rng-jumping -->
-<metadata id="m3-figure">{"name": "s14-07-misconception-jumping", "source": "figs/S14/s14-07-misconception-jumping.py", "function": "meaning", "labels": ["fig:rng-jumping"], "sha256": "d0b6621476c7a7fbc94263ac51d67c3b6b4eeee06b74c11d5a0cf881068f5cd9", "kind": "structure", "alt": "Two boxes. Left, with a red cross: two drawings of the ring with one arrow there and one arrow back, and the words first this, then that. Right, with a green tick: the same two drawings with an arrow with two tips between them, below them one ring with a circle, and the words two drawings, one molecule."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-misconception-jumping", "source": "figs/S14/s14-07-misconception-jumping.py", "function": "meaning", "labels": ["fig:rng-jumping"], "sha256": "7df0d377f2e6839a2592e73b4a05a49842055726204b29b4d8d209b1b30ebb96", "kind": "structure", "alt": "Two boxes. Left, with a red cross: two drawings of the ring with one arrow there and one arrow back, and the words first this, then that. Right, with a green tick: the same two drawings with an arrow with two tips between them, below them one ring with a circle, and the words two drawings, one molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,6 +6,7 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Raman_scattering
 accessed: 2026-12-25
 open: true
-note: Read in part. Scattering without change is 0.1 to 0.01 percent of the light, and about one photon in a million comes out changed; Raman and Krishnan, and independently Landsberg and Mandelstam in Moscow, 1928. The papers that the page cites were not opened.
+note: "Read for how rare the changed light is, for light that leaves or takes energy, for the prediction of Smekal in 1923 and the Nobel Prize of 1930."
 uses:
+  A3/07: "How rare Raman light is, and its history."
   P5/07: "How small a part of the light comes out changed, and who else found it in 1928."

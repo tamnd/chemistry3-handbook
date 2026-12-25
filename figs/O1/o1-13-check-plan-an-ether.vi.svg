@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o1-13-check-plan-an-ether from figs/O1/o1-13-check-plan-an-ether.py, function check_plan; fig:oxy-check-plan -->
-<metadata id="m3-figure">{"name": "o1-13-check-plan-an-ether", "source": "figs/O1/o1-13-check-plan-an-ether.py", "function": "check_plan", "labels": ["fig:oxy-check-plan"], "sha256": "157eb4b95f294f6f9fd83f3c86bba397c4005eef96fe4ce7cc25e9bee21370ee", "kind": "structure", "sidecar": "c3187848119399e4e0aa9a3fe299f7822edfdc6a0de403bd79a81ab522f821b5", "alt": "Three ethers. 1: methoxycyclohexane. 2: 1-ethoxybutane. 3: 2-ethoxy-2-methylbutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-plan-an-ether", "source": "figs/O1/o1-13-check-plan-an-ether.py", "function": "check_plan", "labels": ["fig:oxy-check-plan"], "sha256": "461984e49f03b9563db95e3fd1af932fb13460c7a560d04bf72469c741cc5a95", "kind": "structure", "sidecar": "c3187848119399e4e0aa9a3fe299f7822edfdc6a0de403bd79a81ab522f821b5", "alt": "Three ethers. 1: methoxycyclohexane. 2: 1-ethoxybutane. 3: 2-ethoxy-2-methylbutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

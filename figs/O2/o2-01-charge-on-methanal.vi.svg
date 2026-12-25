@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o2-01-charge-on-methanal from figs/O2/o2-01-charge-on-methanal.py, function charge; fig:mov-charge -->
-<metadata id="m3-figure">{"name": "o2-01-charge-on-methanal", "source": "figs/O2/o2-01-charge-on-methanal.py", "function": "charge", "labels": ["fig:mov-charge"], "sha256": "534b5b939a0ed6ca9d35efb0debdd026faf985b12215b9f84d722ff031f5d2b1", "kind": "mechanism", "sidecar": "fc90c99c4fd825e0ee0d3476e27a624a3f422745789025e9b93f0be202491f5b", "alt": "Left: methanal with two H atoms, C and O, with a small plus at carbon and a small minus at oxygen. Right: the same molecule with a skin in colours. The end of oxygen is red with a minus, the side of carbon and of the two H atoms is blue with a plus. Below is the scale from rich to poor."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-charge-on-methanal", "source": "figs/O2/o2-01-charge-on-methanal.py", "function": "charge", "labels": ["fig:mov-charge"], "sha256": "ab3082681021f1fdf30773fdd33b5bddae584b7fc007bf0f68ac2f3828352c42", "kind": "mechanism", "sidecar": "fc90c99c4fd825e0ee0d3476e27a624a3f422745789025e9b93f0be202491f5b", "alt": "Left: methanal with two H atoms, C and O, with a small plus at carbon and a small minus at oxygen. Right: the same molecule with a skin in colours. The end of oxygen is red with a minus, the side of carbon and of the two H atoms is blue with a plus. Below is the scale from rich to poor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

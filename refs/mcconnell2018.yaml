@@ -1,0 +1,15 @@
+key: mcconnell2018
+type: article
+authors: [Joseph R. McConnell, Andrew I. Wilson, Andreas Stohl, Monica M. Arienzo, Nathan J. Chellman, Sabine Eckhardt, Elisabeth M. Thompson, A. Mark Pollard, Jørgen Peder Steffensen]
+title: "Lead pollution recorded in Greenland ice indicates European emissions tracked plagues, wars, and imperial expansion during antiquity"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 115
+number: 22
+year: 2018
+pages: "5726-5731"
+doi: 10.1073/pnas.1721818115
+accessed: 2026-12-24
+open: true
+note: "Read in parts, in PubMed Central."
+uses:
+  E2/10: "Lead from the time of Rome in the ice of Greenland, year by year."

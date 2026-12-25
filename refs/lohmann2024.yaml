@@ -1,0 +1,20 @@
+key: lohmann2024
+type: article
+authors:
+  - "Victoria Lohmann"
+  - "Glen R. Jones"
+  - "Nghia P. Truong"
+  - "Athina Anastasaki"
+title: "The thermodynamics and kinetics of depolymerization: what makes vinyl monomer regeneration feasible?"
+journal: "Chemical Science"
+volume: "15"
+number: "3"
+year: 2024
+pages: "832-853"
+doi: "10.1039/d3sc05143a"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10793647/"
+accessed: 2026-12-25
+open: true
+note: "Read in the copy of Europe PMC. Licence CC BY-NC 3.0. The numbers for styrene stand in the note on the solvent that a radical way back would need at room temperature."
+uses:
+  M1/08: "The balance of growth and its reversal, the words of Ivin, the history of the ceiling, the zip length, and two routes back."

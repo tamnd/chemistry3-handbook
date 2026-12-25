@@ -1,0 +1,13 @@
+key: alfreygoldfinger1944
+type: article
+authors: [T. Alfrey, G. Goldfinger]
+title: "The Mechanism of Copolymerization"
+journal: "The Journal of Chemical Physics"
+volume: "12"
+pages: "205-209"
+year: 1944
+doi: "10.1063/1.1723934"
+open: false
+note: "Only the title and the record were read."
+uses:
+  M1/09: "Named in the history, by its title."

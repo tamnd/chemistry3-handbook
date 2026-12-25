@@ -1,0 +1,13 @@
+key: johnson1995
+type: article
+authors: [David A. Johnson, Peter G. Nelson]
+title: "Ligand-field stabilization energies of the first-row transition-metal dihalides and their bearing on the Irving-Williams rule"
+journal: "Journal of the Chemical Society, Dalton Transactions"
+pages: 3483-3488
+year: 1995
+doi: 10.1039/dt9950003483
+accessed: 2026-12-24
+open: false
+note: "Only the abstract was read."
+uses:
+  I2/07: "A second effect in the solid halides, the change of the repulsion between the electrons, which grows from chloride to iodide."

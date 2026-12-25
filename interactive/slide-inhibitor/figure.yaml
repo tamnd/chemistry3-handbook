@@ -1,0 +1,56 @@
+# B1, chapter 9. An invented inhibitor "I" on the seat of the substrate or on another seat. The substrate is counted in K_M and the inhibitor in K_I.
+# The still picture is figs/B1/b1-09-slide-inhibitor.py.
+inputs:
+  - key: amount
+    label: {en: "Invented inhibitor I, in units of K_I", vi: "Chất ức chế I (tự nghĩ ra), theo đơn vị K_I"}
+    min: 0
+    max: 10
+    step: 0.5
+    start: 4
+  - key: kind
+    label: {en: "Seat of I: 0 is the same, 1 is another", vi: "Chỗ của I: 0 là cùng chỗ, 1 là chỗ khác"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: half
+    label: {en: "Apparent K_M, in units of K_M", vi: "K_M biểu kiến, theo đơn vị K_M"}
+    unit: ""
+    digits: 1
+  - key: top
+    label: {en: "Highest rate, compared with no I", vi: "Tốc độ cao nhất so với khi không có I"}
+    unit: "%"
+    digits: 1
+  - key: right
+    label: {en: "Rate at 20 K_M, compared with no I", vi: "Tốc độ ở 20 K_M so với khi không có I"}
+    unit: "%"
+    digits: 1
+say:
+  none:
+    en: "No I in the tube. Both curves are one. Add some."
+    vi: "Chưa có I trong ống. Hai đường là một. Hãy thêm một ít."
+  same:
+    en: "I sits on the seat of the substrate. The half moves to the right, and the curve still climbs to the same height."
+    vi: "I ngồi đúng chỗ của cơ chất. Điểm một nửa dời sang phải, và đường cong vẫn leo đến cùng độ cao."
+  other:
+    en: "I has a seat of its own. The whole curve shrinks, and the half stays at the same amount of substrate."
+    vi: "I có chỗ riêng. Cả đường cong thấp đi, và điểm một nửa vẫn ở cùng lượng cơ chất."
+# From a second program (Python): the shares of the enzyme states with their weights, not the closed formulas.
+checks:
+  - in: {amount: 4, kind: 0}
+    out: {half: 5, top: 100, right: 84, say: same}
+  - in: {amount: 0, kind: 0}
+    out: {half: 1, top: 100, right: 100, say: none}
+  - in: {amount: 0, kind: 1}
+    out: {half: 1, top: 100, right: 100, say: none}
+  - in: {amount: 1, kind: 0}
+    out: {half: 2, top: 100, right: 95.4545454545, say: same}
+  - in: {amount: 1, kind: 1}
+    out: {half: 1, top: 50, right: 50, say: other}
+  - in: {amount: 4, kind: 1}
+    out: {half: 1, top: 20, right: 20, say: other}
+  - in: {amount: 10, kind: 0}
+    out: {half: 11, top: 100, right: 67.7419354839, say: same}
+  - in: {amount: 10, kind: 1}
+    out: {half: 1, top: 9.09090909091, right: 9.09090909091, say: other}

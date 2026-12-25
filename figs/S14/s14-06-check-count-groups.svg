@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s14-06-check-count-groups from figs/S14/s14-06-check-count-groups.py, function check; fig:shp-check-count-groups -->
-<metadata id="m3-figure">{"name": "s14-06-check-count-groups", "source": "figs/S14/s14-06-check-count-groups.py", "function": "check", "labels": ["fig:shp-check-count-groups"], "sha256": "9e01114747fcfb0a1cae08360dd771521348dd91a905d10eddd6927dfe69eee9", "kind": "structure", "alt": "Four Lewis structures, A to D, each with a ring round one atom. A, ammonia: the N, with three single bonds and one lone pair. B, hydrogen cyanide: the C, with a single and a triple bond. C, methanal: the C, with a double and two single bonds. D, hydrogen peroxide: the left O, with two single bonds and two lone pairs."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-check-count-groups", "source": "figs/S14/s14-06-check-count-groups.py", "function": "check", "labels": ["fig:shp-check-count-groups"], "sha256": "8e5a1236557453b70cfc0abc6de5819e0fcefb336887178f3bf92c6abab7a773", "kind": "structure", "alt": "Four Lewis structures, A to D, each with a ring round one atom. A, ammonia: the N, with three single bonds and one lone pair. B, hydrogen cyanide: the C, with a single and a triple bond. C, methanal: the C, with a double and two single bonds. D, hydrogen peroxide: the left O, with two single bonds and two lone pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
