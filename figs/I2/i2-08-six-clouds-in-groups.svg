@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure i2-08-six-clouds-in-groups from figs/I2/i2-08-six-clouds-in-groups.py, function six_clouds_in_groups; fig:mlo-six-sums -->
-<metadata id="m3-figure">{"name": "i2-08-six-clouds-in-groups", "source": "figs/I2/i2-08-six-clouds-in-groups.py", "function": "six_clouds_in_groups", "labels": ["fig:mlo-six-sums"], "sha256": "6bc98c94de1cb2ea29074c2189bd4b59e4e2a56559c6880c664059f11e887e2b", "kind": "orbital", "alt": "Six drawings of six round clouds round a metal. Group of one: all six plus. Group of three: a plus and a minus across from each other, on x, on y and on z, the other four empty. Group of two: plus on x and minus on y; and strong plus above and below with weak minus on the four sides."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-six-clouds-in-groups", "source": "figs/I2/i2-08-six-clouds-in-groups.py", "function": "six_clouds_in_groups", "labels": ["fig:mlo-six-sums"], "sha256": "7bb3e65e9bbd299b796937acb5d6df2de085e03e66e8bb3efa69fefbbb2fa71f", "kind": "orbital", "alt": "Six drawings of six round clouds round a metal. Group of one: all six plus. Group of three: a plus and a minus across from each other, on x, on y and on z, the other four empty. Group of two: plus on x and minus on y; and strong plus above and below with weak minus on the four sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

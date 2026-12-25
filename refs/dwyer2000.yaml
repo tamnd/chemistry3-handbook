@@ -1,0 +1,14 @@
+key: dwyer2000
+type: article
+authors: [John J. Dwyer, Apostolos G. Gittis, Daniel A. Karp, Eaton E. Lattman, Daniel S. Spencer, Wesley E. Stites, Bertrand García-Moreno E.]
+title: "High apparent dielectric constants in the interior of a protein reflect water penetration"
+journal: Biophysical Journal
+volume: 79
+number: 3
+year: 2000
+pages: "1610-1620"
+doi: 10.1016/S0006-3495(00)76411-3
+open: false
+note: "Only the abstract was read."
+uses:
+  B1/02: "The apparent permittivity in the core of a protein, and the shift of the pKa of a glutamic acid there."

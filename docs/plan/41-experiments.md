@@ -24,7 +24,7 @@ Each volume lists its kit in the front matter, with an approximate price. A lab 
 | Pharmacy | middle and up | Vitamin C tablets, 3 percent hydrogen peroxide, iodine tincture (drops only), citric acid, washing soda, Epsom salt, calcium lactate (E327), rubbing alcohol (small amounts, no flame near), food colours, gloves, safety glasses | about 15 US dollars |
 | Measuring | middle and up | A pocket scale to 0.01 g, a thermometer, plastic syringes of 1 and 10 mL without needles, pH paper, a stopwatch, a phone with a camera | about 25 US dollars |
 | Light | high and up | A phone colorimeter from card, white LEDs, food colours for calibration, a piece of diffraction grating film | about 10 US dollars |
-| Electric | high and up | 1.5 V and 9 V batteries, wires with clips, resistors of 100 ohm, pencil leads, copper and zinc strips, a multimeter | about 20 US dollars |
+| Electric | high and up | 1.5 V and 9 V batteries, wires with clips, resistors of 100 ohm and 1000 ohm, pencil leads, copper and zinc strips, a multimeter | about 20 US dollars |
 | Models | middle and up | Clay and toothpicks, or a set of molecular models; paper templates printed from the site | 0 to 25 US dollars |
 
 Safety glasses are in every kit from middle school on. The first lab of each volume has the reader put them on.
@@ -45,7 +45,7 @@ Safety glasses are in every kit from middle school on. The first lab of each vol
 | P3 | A coffee-cup calorimeter for a cold pack | An enthalpy of solution within 10 percent |
 | A1 | Vitamin C in juice by titration with iodine drops | A concentration with an uncertainty that the reader can defend |
 | F3 | Weigh the same coin forty times | What a standard deviation looks like |
-| A3 | A phone colorimeter for food colours | Beer's law, and the place where it bends |
+| A3 | A spectrometer from a box, a film and a phone | A wavelength with an error, the noise of the phone and the smallest amount |
 | M1 | Pieces of shop plastic in tap water and in salt water | Plastic is not one substance, and a density lies between two limits |
 
 The numbers in the last column are goals for the test readers, and the text prints what they got.
@@ -58,7 +58,7 @@ Each data set has a fetch script, checksums, a licence and a citation in `data/<
 | --- | --- | --- |
 | P2, P4 | Rates of historic and modern reactions, with temperature | The original papers, typed by two people and compared |
 | P3 | Vapour pressures, heat capacities, enthalpies | NIST Chemistry WebBook and other tables, within their terms |
-| P5 | Infrared and rotational lines of small molecules | HITRAN and the NIST databases, within their terms |
+| P5 | Infrared bands of gases, iodine vapour, Raman lines, heat light of the Earth, constants of small molecules | Infrared library of the US EPA (1992), MPI-Mainz atlas, Rasetti (1929), PREFIRE mission, NIST Chemistry WebBook, within their terms |
 | A2 | ¹H and ¹³C NMR, infrared and mass spectra of unknowns | NMRShiftDB, MassBank |
 | A6, M2 | Crystal structures | Crystallography Open Database |
 | B1, B9 | Protein structures | Protein Data Bank, AlphaFold Database |

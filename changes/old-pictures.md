@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese picture of penta-2,3-diene in Chapter 6 of O1 shows the two ends at right angles, as the English one does. Six more pictures of B1, O1 and O2 have a new record; their drawing is the same.

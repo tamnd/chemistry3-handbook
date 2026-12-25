@@ -726,14 +726,14 @@ battery-9-v:
   disposal: {en: "the collection of old batteries", vi: "điểm thu gom pin cũ"}
   note: "Never joined pole to pole. Electrolysis only in water with washing soda or Epsom salt, never in salt water, in an open vessel with the window open and no flame. Two 1.5 V cells in a row for 5 seconds, with a resistor of 100 ohm and an LED in the circuit, are inside this rule."
 resistor:
-  name: {en: "resistor, 100 ohm", vi: "điện trở 100 ôm"}
+  name: {en: "resistor, 100 ohm or 1000 ohm as the lab says", vi: "điện trở 100 ôm hoặc 1000 ôm, theo bài thực hành"}
   words: {en: ["resistor", "resistors"], vi: ["điện trở"]}
   kit: electric
   limits:
     high: {amount: 5 pieces}
   buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
   disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
-  note: "Only with the 1.5 V batteries of this kit, at most two in a row. A small part: keep it away from small children."
+  note: "Only with the 1.5 V batteries of this kit, at most two in a row, or with the weak cups with zinc and copper that a lab builds itself. A small part: keep it away from small children."
 pencil-lead:
   name: {en: "pencil lead", vi: "ruột bút chì"}
   words: {en: ["pencil lead", "pencil leads"], vi: ["ruột bút chì", "ruột chì"]}
@@ -913,3 +913,15 @@ raw-fish:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food, in a closed bag, on the same day", vi: "thùng rác thực phẩm, trong túi buộc kín, trong ngày"}
   note: "An adult handles it. It comes from the refrigerator shortly before the lab and goes away at once after it. The nose comes near the plate and nobody touches the fish. A person with an allergy to fish is not in the room. No child under six years takes part, and animals stay away. Hands are washed with soap before anything else is touched, and the plate and the knife are washed with hot water and soap."
+
+# The paper lab of A3 Chapter 9: counters that walk down ten circles (docs/plan/volumes/A3.md, Section 7)
+
+card-counter:
+  name: {en: "card counter", vi: "quân đếm bằng bìa"}
+  words: {en: ["card counter", "card counters"], vi: ["quân đếm bằng bìa"]}
+  kit: models
+  limits:
+    undergraduate: {amount: 40 pieces}
+  buy: {en: "cut from the thick card of an old box, or from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua ở cửa hàng đồ chơi"}
+  disposal: {en: "keep them in a closed box for the next lab, or the waste bin", vi: "cất trong hộp đậy kín cho lần sau, hoặc bỏ vào thùng rác"}
+  note: "Pieces of thick card, 2 cm wide or more, with no metal in them. An adult cuts them with scissors on a table before the lab. A small part that can choke: no child under six years and no animal is in the room, and a counter never goes into the mouth. They are counted before and after the game."

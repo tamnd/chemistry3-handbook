@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-08-error-ladder-by-heart from figs/I2/i2-08-error-ladder-by-heart.py, function error_ladder_by_heart; fig:mlo-error-ladder -->
-<metadata id="m3-figure">{"name": "i2-08-error-ladder-by-heart", "source": "figs/I2/i2-08-error-ladder-by-heart.py", "function": "error_ladder_by_heart", "labels": ["fig:mlo-error-ladder"], "sha256": "441b0ef82a7b43cca6efcf2403005238914c3cd8b2bd9133f252c83756af2f0c", "kind": "energy-profile", "alt": "A ladder with a cross. Metal nine levels, ligands six, and in the middle, from below, one, three, two, two, two, one and three. The level above the six low ones has two lines in place of three. Words: went in 9 plus 6 is 15; came out 14; one orbital is lost."}</metadata>
+<metadata id="m3-figure">{"name": "i2-08-error-ladder-by-heart", "source": "figs/I2/i2-08-error-ladder-by-heart.py", "function": "error_ladder_by_heart", "labels": ["fig:mlo-error-ladder"], "sha256": "6c7811d09b759515125c365b76476341147da66bd99b994c0660a1be0fb11d66", "kind": "energy-profile", "alt": "A ladder with a cross. Metal nine levels, ligands six, and in the middle, from below, one, three, two, two, two, one and three. The level above the six low ones has two lines in place of three. Words: went in 9 plus 6 is 15; came out 14; one orbital is lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
