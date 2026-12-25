@@ -3,7 +3,7 @@ title: Complexes at Work
 ---
 
 ::: figure fig:wrk-opening {fig=i2-13-opening-a-word-gets-darker width=1}
-One word, written with an ink that somebody made at home from iron and galls, and photographed four times: at once, after 8 seconds, after 40 seconds and after 3 minutes. The light was not the same each time, so compare the word with its own paper.
+One word, written with an ink made by hand from iron and galls, and photographed four times: at once, after 8 seconds, after 40 seconds and after 3 minutes. The light was not the same each time, so compare the word with its own paper.
 :::
 
 A pen leaves a line that you can hardly read. You look away, and when you look back the line is black. Nobody has touched it. For more than a thousand years people in Europe wrote their letters, laws, songs and maps with this ink, and it was common until about 1900 [@teixeira2021]. Some of those pages are perfect. Others have holes, and the holes have the shape of letters.

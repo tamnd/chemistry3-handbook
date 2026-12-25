@@ -8,7 +8,7 @@ And yet they have to be parted, because a battery needs the right mixture and a 
 
 ## Two layers {#sec:wrk-two-layers}
 
-Pour oil on water and it stays on top. A metal ion does not go into the oil: it has two charges and a coat of water, and oil has nothing to offer it. So put something into the oil that has.
+Oil on water stays on top. A metal ion does not go into the oil: it has two charges and a coat of water, and oil has nothing to offer it. So the oil needs something in it that has.
 
 ::: figure fig:wrk-two-layers {fig=i2-13-two-layers width=1}
 Water below, oil above. The extractant HL lives in the oil. At the border it gives H⁺ to the water and takes a metal ion up with it. A drawing.
@@ -101,7 +101,7 @@ The gap is not all. Between cobalt and nickel A is much better than B, although 
 
 A metal in the oil is of no use to anybody. How does one get it out?
 
-You have the answer already. One unit of pH less, and $D$ falls to a hundredth. Shake the oil with a little strong acid, and the reaction runs back: H⁺ goes to the ligand, the metal goes into the water, now without its neighbour. The oil with its ligand is as it was and goes back to the first tank.
+You have the answer already. One unit of pH less, and $D$ falls to a hundredth. When such oil meets acid, the reaction runs back: H⁺ goes to the ligand, the metal goes into the water, now without its neighbour. The oil with its ligand is as it was and goes back to the first tank.
 
 ::: figure fig:wrk-cycle {fig=i2-13-acid-takes-it-back width=1}
 The round trip of a ligand. Left it takes cobalt at pH 5.85. Right it gives it to acid and has its H⁺ back. The metal goes through, the ligand stays. The paid coin is H⁺.
@@ -148,7 +148,7 @@ That is no weakness of the subject that you should be ashamed of. It is the reas
 | What goes wrong | too weak takes nothing, too strong gives nothing back |
 
 ::: check chk:wrk-oil
-1. A water with zinc(II), copper(II) and nickel(II) stands at pH 5, in equal volumes with extractant A. Which metals are mostly in the oil? How would you get copper and zinc out of the oil one after the other?
+1. A water with zinc(II), copper(II) and nickel(II) stands at pH 5, in equal volumes with extractant A. Which metals are mostly in the oil? At which pH is half of the copper back in the water, and at which half of the zinc?
 2. Somebody has a new extractant with pH½ = −3 for cobalt. She is proud of it. What will she curse later?
 3. An extractant has a gap larger than that of water. Who goes first, nickel or zinc?
 :::

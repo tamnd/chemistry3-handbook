@@ -10,15 +10,15 @@ A good blue was a problem for painters. The best one was made from a blue stone 
 What later writers tell about the workshop in Berlin. The pictures are drawn. Nobody of that time left us a drawing of it.
 :::
 
-In Berlin, about 1706, Johann Diesbach makes paint. He wants a purple-red colour that is well known in his trade. It needs a red from insects, two salts, one of them a salt of iron, and potash. His own potash is used up, or so the story goes, and he takes some from Johann Dippel, an alchemist who has a laboratory near by. Dippel had used it to clean an oil that he made from the horns and other parts of animals [@parma2025].
+In Berlin, about 1706, Johann Diesbach makes paint. He wants a purple-red colour that is well known in his trade. One of the things in it is a salt of iron, another is potash. His own potash is used up, or so the story goes, and he takes some from Johann Dippel, an alchemist who has a laboratory near by. Dippel had used it before, for something else [@parma2025].
 
-The colour that comes out is not red. It is a deep blue that nobody has seen before.
+The colour that comes out is not red. It is a dark blue that nobody has seen before.
 
-What had happened? Horn, skin and blood hold nitrogen. When Dippel heated them with potash, carbon and nitrogen from the animals joined to cyanide, and cyanide took hold of iron. So there was a complex in the dirty potash, $\ce{[Fe(CN)6]^4-}$, almost two hundred years before anybody knew what a complex is. In the pot of paint it met the iron salt.
+What had happened? The potash was not clean any more. From its earlier use it held a complex of iron and cyanide, $\ce{[Fe(CN)6]^4-}$, almost two hundred years before anybody knew what a complex is. In the pot of paint it met more iron.
 
 How much of the story is true is not certain. The first text that tells how to make the blue came out in London in 1724, and the man who sent it in did not give his name [@parma2025].
 
-(This is history and no recipe. Animal matter is not heated with salts at home, and free cyanide is a fast poison. In the blue it is held so tightly by iron that it behaves like another substance, as you will see. This is a statement about the crystal and no permission to eat, heat or mix it.)
+(This is history and no recipe, and nobody should try to repeat any of it. Free cyanide is a fast poison (@sec:wrk-hazards). In the blue it is held so tightly by iron that it behaves like another substance, as you will see. This is a statement about the crystal and no permission to eat, heat or mix it.)
 
 ## Two irons {#sec:wrk-two-irons}
 

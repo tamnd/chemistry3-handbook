@@ -14,7 +14,7 @@ It looks like a proof. Current on: no division. Current off: division. What more
 
 They were not content, and they looked for two years. Then they knew: the field did nothing. A little of the platinum that "does nothing" had gone into the solution, and one of its compounds stopped the cells. After two more years they had the compound [@ncicisplatin2026]. Chemists had known it for more than a hundred years, and Werner had given it its shape. It is $\ce{[PtCl2(NH3)2]}$ with the two chlorides side by side.
 
-Trials with patients began in 1972, and in 1978 it was approved as a medicine in the United States. For cancer of the testicle, for which there had been little hope before, it changed a great deal [@ncicisplatin2026]. Its name is cisplatin, and we use it here as a name for the substance. This section follows one metal ion on its way. It is no advice for anybody who is ill: that is a matter between them and their doctors.
+Trials with patients began in 1972, and in 1978 it was approved as a medicine in the United States. For cancer of the testicle, for which there had been little hope before, it changed a great deal [@ncicisplatin2026]. Its name is cisplatin, and we use it here as a name for the substance. It is dangerous to touch or to breathe in (@sec:wrk-hazards), and only trained people work with it. This section follows one metal ion on its way. It is no advice for anybody who is ill: that is a matter between them and their doctors.
 
 ## Four corners {#sec:wrk-four-corners}
 
