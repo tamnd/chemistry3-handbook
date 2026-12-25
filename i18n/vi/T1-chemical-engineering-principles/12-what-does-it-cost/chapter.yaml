@@ -1,0 +1,11 @@
+title: Tốn bao nhiêu tiền?
+budget: 46
+concepts: [capital-cost, operating-cost, external-cost]
+figures: [t1-12-opening-five-bars, t1-12-look-here-first, t1-12-bar-of-a-tonne, t1-12-three-views-cost, t1-12-gas-and-ammonia, t1-12-ruler-of-prices, t1-12-check-which-part, t1-12-once-and-every-year, t1-12-loan-slider, t1-12-hours-of-a-year, t1-12-check-once-or-every-year, t1-12-wall-and-volume, t1-12-cost-against-size, t1-12-one-large-or-ten-small, t1-12-where-the-rule-ends, t1-12-history-first-large-plants, t1-12-check-size, t1-12-two-costs-one-sum, t1-12-best-purge-slider, t1-12-flat-valley, t1-12-second-pan-pays, t1-12-check-lowest, t1-12-line-of-the-firm, t1-12-who-pays-table, t1-12-carbon-with-a-price, t1-12-account-or-judgement, t1-12-check-outside-the-line, t1-12-data-prices, t1-12-error-cost-is-price, t1-12-error-double-is-double, t1-12-summary-four-questions, t1-12-problem-two-heaters, t1-12-problem-claim-of-a-seller, t1-12-problem-line-of-a-town]
+sims: []
+data: [T1/ammonia-and-gas]
+sources: [appl1997, eufertilisers2022, eurostatgas2026, netlscaling2025, pattabathula2016, usgs2025, usgscement2025, usgscopper2025, usgsgold2025, usgslime2025, usgsnickel2025, usgsnitrogen2020, usgsnitrogen2021, usgsnitrogen2022, usgsnitrogen2023, usgsnitrogen2024, usgsnitrogen2025, usgsnitrogen2026, usgsplatinum2025, usgssalt2025, usgssilver2025, usgssodaash2025, usgsstone2025, usgssulfur2025]
+source: content/T1-chemical-engineering-principles/12-what-does-it-cost/chapter.yaml
+source_hash: 2e91b077
+translator: agent:vi-2026-12
+reviewed_by: ""

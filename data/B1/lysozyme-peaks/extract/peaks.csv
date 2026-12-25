@@ -1,0 +1,8 @@
+# SIMULATED, not measured: from the real sequence, with a random error (seed 1989, spread 0.04) for each peak.
+peak,m_over_z,height
+a,1789.12,8
+b,1590.45,42
+c,1431.44,93
+d,1301.51,85
+e,1193.09,32
+f,1101.35,5

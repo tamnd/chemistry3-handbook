@@ -1,0 +1,4 @@
+"Time, h": "Thời gian, giờ"
+"Dye, mg/L": "Chất màu, mg/L"
+"mean time = ?": "thời gian lưu trung bình = ?"
+"The concentration of a dye in milligrams in a litre against the time from 0 to 16 hours. It starts at 8.0 and falls fast at first and then more slowly: 5.4 at 2 hours, 2.9 at 5 hours, 1.1 at 10 hours and 0.4 at 15 hours. A dashed straight line touches the curve at its start and meets the axis of time at 5 hours.": "Đồ thị nồng độ của một chất màu, tính bằng miligam trong một lít, theo thời gian từ 0 đến 16 giờ. Nồng độ bắt đầu ở 8,0, lúc đầu giảm nhanh rồi chậm dần: 5,4 lúc 2 giờ, 2,9 lúc 5 giờ, 1,1 lúc 10 giờ và 0,4 lúc 15 giờ. Một đường thẳng nét đứt chạm đường cong ở điểm đầu và gặp trục thời gian ở 5 giờ."

@@ -1,0 +1,11 @@
+title: Hai pha trong một bồn
+budget: 40
+concepts: [flash-separation, bubble-point]
+figures: [t1-07-opening-two-tents, t1-07-three-views-cartridge, t1-07-look-here-first, t1-07-vapour-is-richer, t1-07-two-pure-lines, t1-07-cartridges-of-the-shops, t1-07-check-who-is-richer, t1-07-straight-line-of-pressure, t1-07-two-parts-of-the-pressure, t1-07-when-the-line-bends, t1-07-check-pressure, t1-07-cartridge-empties, t1-07-five-pictures-of-one-squeeze, t1-07-lens-of-pressure, t1-07-read-the-lens, t1-07-check-lens, t1-07-tank-with-streams, t1-07-locks-of-the-split, t1-07-split-curve, t1-07-check-too-much, t1-07-brine-flashes, t1-07-sea-ice, t1-07-three-tanks, t1-07-history-first-wash-of-air, t1-07-paper-lab-cartridge, t1-07-data-lens-of-1900, t1-07-error-same-composition, t1-07-error-half-full-is-half-strong, t1-07-problem-night-on-a-mountain, t1-07-problem-two-brines, t1-07-summary-split]
+sims: []
+data: [zawidzki-1900]
+sources: [abels2023, campingazcv300n2026, iapws2012, linstrom2026, nhscarbonmonoxide2025, nistvapour2026, notz2009, nsidcseaice2026, optimusenergy2026, primussafety2015, primuswintergas2026, rachford1952, vankeulen1995, wikipedialinde2026, zawidzki1900]
+source: content/T1-chemical-engineering-principles/07-two-phases-in-one-tank/chapter.yaml
+source_hash: 952c9296
+translator: agent:vi-2026-12
+reviewed_by: ""
