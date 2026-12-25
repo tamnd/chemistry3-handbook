@@ -30,7 +30,7 @@ He found the same share for all three crowded monomers of his list, 2-methylprop
 
 The entropy of growth hardly asks about the groups (@sec:cei-size-of-the-loss). So the heat decides, and with less heat the two lines of @fig:cei-two-lines-cross meet earlier.
 
-::: rule rule:cei-crowd (The crowd lowers the ceiling) {lean="none: a rule from experience"}
+::: law law:cei-crowd (The crowd lowers the ceiling) {lean="none: a rule from experience"}
 Two groups on the *same* carbon atom of the double bond lower the ceiling temperature. The larger the groups are, the lower it lies.
 :::
 

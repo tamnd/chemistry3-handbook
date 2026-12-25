@@ -18,7 +18,7 @@ $$ k_\mathrm{p}\,[\mathrm{M}]_\mathrm{eq} = k_\mathrm{dp}, \qquad [\mathrm{M}]_\
 The length $n$ is not in this result, and the number of chains is not in it either. Only the monomer counts.
 
 Now the same balance with energies. Growth at the concentration $[\mathrm{M}]$ has $\Delta G = \Delta H - T\Delta S_{[\mathrm{M}]}$, with the entropy of @eq:cei-entropy-and-room. In balance $\Delta G$ is zero, and so
-$$ \ln\frac{[\mathrm{M}]_\mathrm{eq}}{c_\mathrm{pure}} = \frac{\Delta H}{\const{R}T} - \frac{\Delta S}{\const{R}}. $$ {#eq:cei-monomer-left}
+$$ \ln\frac{[\mathrm{M}]_\mathrm{eq}}{c_\mathrm{pure}} = \frac{\Delta H}{RT} - \frac{\Delta S}{R}. $$ {#eq:cei-monomer-left}
 Two ways lead to the same concentration: one counts events in a second, and the other weighs heat against freedom.
 :::
 
@@ -56,7 +56,7 @@ The **ceiling temperature** $T_\mathrm{c}$ of a monomer at the concentration $[\
 
 ::: law law:cei-dainton-ivin (The ceiling temperature) {evidence=lab:cei-line-for-styrene lean="none: the balance of the derivation, solved for the temperature"}
 With $\Delta H$ and $\Delta S$ for the growth from the pure liquid, which has the concentration $c_\mathrm{pure}$,
-$$ T_\mathrm{c} = \frac{\Delta H}{\Delta S + \const{R}\,\ln([\mathrm{M}]/c_\mathrm{pure})}. $$ {#eq:cei-ceiling}
+$$ T_\mathrm{c} = \frac{\Delta H}{\Delta S + R\,\ln([\mathrm{M}]/c_\mathrm{pure})}. $$ {#eq:cei-ceiling}
 For the pure liquid the logarithm is zero, and $T_\mathrm{c} = \Delta H/\Delta S$. If the entropy is given for 1 mol/L, then 1 mol/L takes the place of $c_\mathrm{pure}$.
 :::
 
@@ -85,7 +85,7 @@ So a ceiling temperature without its concentration is half a number. The same re
 
 ## A straight line {#sec:cei-a-straight-line}
 
-@eq:cei-monomer-left has the form of a line. Put $1/T$ on the axis below and $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure})$ on the axis at the side. The slope is $\Delta H/\const{R}$, and the line meets the side axis at $-\Delta S/\const{R}$. You have seen such a line for equilibrium constants (@der:far-van-t-hoff in P2, Chapter 5).
+@eq:cei-monomer-left has the form of a line. Put $1/T$ on the axis below and $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure})$ on the axis at the side. The slope is $\Delta H/R$, and the line meets the side axis at $-\Delta S/R$. You have seen such a line for equilibrium constants (@der:far-van-t-hoff in P2, Chapter 5).
 
 ::: figure fig:cei-line {fig=m1-08-dainton-ivin-line width=1}
 The logarithm of the monomer that is left against $1/T$, for the numbers of styrene. It falls when it gets colder, to the right. Where it reaches zero, the pure liquid is at its ceiling. Computed from @eq:cei-monomer-left.

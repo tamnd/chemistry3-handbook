@@ -12,8 +12,8 @@ The way of this chapter. The heat comes from the bonds and asks about the groups
 - *The freedom.* Growth takes about 100 to 120 J/(mol K) from the monomer, whatever it looks like. The number is for the pure liquid, and a thin solution costs more.
 - *The balance.* At every temperature a little monomer is left beside living chains (@der:cei-balance). When it gets warmer, more is left.
 - *The ceiling.* Where the two sides are equal, long chains stop growing (@def:cei-ceiling-temperature). This depends on the concentration (@law:cei-dainton-ivin).
-- *The crowd.* Two groups on one carbon atom of the double bond press on each other in the chain. They cost heat, and the ceiling falls (@rule:cei-crowd).
-- *The end.* Above the ceiling a chain opens only from a living end (@rule:cei-needs-an-active-end). A lens above its ceiling can stay a lens for years.
+- *The crowd.* Two groups on one carbon atom of the double bond press on each other in the chain. They cost heat, and the ceiling falls (@law:cei-crowd).
+- *The end.* Above the ceiling a chain opens only from a living end (@law:cei-needs-an-active-end). A lens above its ceiling can stay a lens for years.
 - *Zip or tear.* A chain without hydrogen atoms on each second carbon atom gives its monomer back. A chain full of hydrogen atoms tears into pieces.
 - *The lab.* With one entropy for all, four of five ceilings came out within 60 degrees (@lab:cei-line-for-styrene). The order was right, and the numbers were not good enough for a choice in a plant.
 
@@ -22,10 +22,10 @@ The way of this chapter. The heat comes from the bonds and asks about the groups
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
 | $\Delta H \approx E(\ce{C=C}) - 2E(\ce{C-C})$ | @eq:cei-heat-from-bonds | gases, and no crowd in the chain |
-| $\Delta S_{[\mathrm{M}]} = \Delta S + \const{R}\ln([\mathrm{M}]/c_\mathrm{pure})$ | @eq:cei-entropy-and-room | the monomers do not notice each other |
+| $\Delta S_{[\mathrm{M}]} = \Delta S + R\ln([\mathrm{M}]/c_\mathrm{pure})$ | @eq:cei-entropy-and-room | the monomers do not notice each other |
 | $[\mathrm{M}]_\mathrm{eq} = k_\mathrm{dp}/k_\mathrm{p}$ | @eq:cei-balance | living ends, long chains |
-| $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure}) = \Delta H/(\const{R}T) - \Delta S/\const{R}$ | @eq:cei-monomer-left | $\Delta H$ and $\Delta S$ do not change with temperature |
-| $T_\mathrm{c} = \Delta H/(\Delta S + \const{R}\ln([\mathrm{M}]/c_\mathrm{pure}))$ | @eq:cei-ceiling | the same, and the concentration is named |
+| $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure}) = \Delta H/(RT) - \Delta S/R$ | @eq:cei-monomer-left | $\Delta H$ and $\Delta S$ do not change with temperature |
+| $T_\mathrm{c} = \Delta H/(\Delta S + R\ln([\mathrm{M}]/c_\mathrm{pure}))$ | @eq:cei-ceiling | the same, and the concentration is named |
 
 ## Symbols
 

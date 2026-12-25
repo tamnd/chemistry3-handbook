@@ -75,8 +75,8 @@ For the check question 2. Four kinds of change, by the signs of $\Delta H$ and $
 
 One thing is missing. The −104 belongs to the *pure liquid*. In it, styrene has a concentration of 8.7 mol/L, because one litre weighs 909 g [@wikipediastyrene2026] and one mole weighs 104.15 g. Dilute it with a solvent, and each molecule has more room. More room is more freedom, so there is more to lose.
 
-For a molecule that is spread thinly you know how much: the entropy goes up by $R\ln 2$ for each doubling of the room (P3, Chapter 5). If we use this rule all the way from the pure liquid, the entropy of growth at the concentration $[\mathrm{M}]$ is
-$$ \Delta S_{[\mathrm{M}]} = \Delta S + \const{R}\,\ln\frac{[\mathrm{M}]}{c_\mathrm{pure}}. $$ {#eq:cei-entropy-and-room}
+For a molecule that is spread thinly you know how much: with the gas constant $R$, 8.314 J/(mol K), the entropy goes up by $R\ln 2$ for each doubling of the room (P3, Chapter 5). If we use this rule all the way from the pure liquid, the entropy of growth at the concentration $[\mathrm{M}]$ is
+$$ \Delta S_{[\mathrm{M}]} = \Delta S + R\,\ln\frac{[\mathrm{M}]}{c_\mathrm{pure}}. $$ {#eq:cei-entropy-and-room}
 Here $\Delta S$ is the value for the pure liquid and $c_\mathrm{pure}$ is its concentration. For styrene at 1 mol/L the second term is $-8.314 \times \ln 8.7 = -18.0$. So the loss is 122 J/(mol K) in place of 104.
 
 ::: pitfall pit:cei-which-concentration (An entropy without its concentration)

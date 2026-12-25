@@ -78,7 +78,7 @@ $\Delta H = \qty{-48}{kJ/mol}$ and $\Delta S = -130$ J/(mol K) for 1 mol/L. The 
 :::
 
 ::: solution exr:cei-line-of-five
-The logarithms are −2.76, −1.66, −0.67, 0.20 and 0.98, and the values of $1000/T$ are 3.193, 3.002, 2.832, 2.680 and 2.544. From the first point to the last the slope is $-3.74/0.649 = -5.77$, in thousands of kelvin. Times 8.314 this is $-48$ kJ/mol. The last point gives the entropy: $0.98 = -48000/(8.314 \times 393.15) - \Delta S/\const{R}$, so $\Delta S = -130$ J/(mol K).
+The logarithms are −2.76, −1.66, −0.67, 0.20 and 0.98, and the values of $1000/T$ are 3.193, 3.002, 2.832, 2.680 and 2.544. From the first point to the last the slope is $-3.74/0.649 = -5.77$, in thousands of kelvin. Times 8.314 this is $-48$ kJ/mol. The last point gives the entropy: $0.98 = -48000/(8.314 \times 393.15) - \Delta S/R$, so $\Delta S = -130$ J/(mol K).
 
 For the pure liquid the loss is smaller by $8.314 \times \ln 9.0 = 18.3$, which makes 112 J/(mol K). So $T_\mathrm{c} = 48000/112 = 429$ K, or 155 °C (@fig:cei-answer-line).
 
@@ -114,11 +114,11 @@ If $\ce{CO2}$ shall go into a chain, a partner must pay the 140 kJ/mol. A strain
 :::
 
 ::: answer exr:cei-pump
-$1/T_\mathrm{c} = \Delta S/\Delta H + (\const{R}/\Delta H)\ln x$. For each factor of ten $1/T_\mathrm{c}$ grows by $2.7 \times 10^{-4}$ 1/K. At 25 °C the chains open below $x = 1.5 \times 10^{-7}$.
+$1/T_\mathrm{c} = \Delta S/\Delta H + (R/\Delta H)\ln x$. For each factor of ten $1/T_\mathrm{c}$ grows by $2.7 \times 10^{-4}$ 1/K. At 25 °C the chains open below $x = 1.5 \times 10^{-7}$.
 :::
 
 ::: solution exr:cei-pump
-Turn @eq:cei-ceiling over: $1/T_\mathrm{c} = (\Delta S + \const{R}\ln x)/\Delta H$. This is a line in $\ln x$. As $\Delta H$ is negative and $\ln x$ is negative too, $1/T_\mathrm{c}$ grows when $x$ falls. A factor of ten gives $8.314 \times 2.303/70000 = 2.7 \times 10^{-4}$ 1/K.
+Turn @eq:cei-ceiling over: $1/T_\mathrm{c} = (\Delta S + R\ln x)/\Delta H$. This is a line in $\ln x$. As $\Delta H$ is negative and $\ln x$ is negative too, $1/T_\mathrm{c}$ grows when $x$ falls. A factor of ten gives $8.314 \times 2.303/70000 = 2.7 \times 10^{-4}$ 1/K.
 
 At 25 °C the first row of the table in @ex:cei-styrene-left has the limit, $1.5 \times 10^{-7}$ of the pure liquid. In a perfect vacuum $x$ is zero, and then every temperature lies above the ceiling. The review of 2024 says the same in its sentence about any temperature (@sec:cei-what-comes-back). The cup stays a cup, for its ends are closed. And even with living ends it would take long: at 25 °C a unit seldom leaves, as @exr:cei-two-rates shows.
 :::
@@ -146,13 +146,13 @@ Set the two streams equal, take the logarithm, and solve for $T$. Then hold the 
 :::
 
 ::: answer exr:cei-two-rates
-$T_\mathrm{c} = (E_\mathrm{dp} - E_\mathrm{p})/(\const{R}\ln(A_\mathrm{dp}/(A_\mathrm{p}[\mathrm{M}])))$, here 573 K or 300 °C. An end loses about 18,000 units in a second at the ceiling, and one in about four hours at 25 °C.
+$T_\mathrm{c} = (E_\mathrm{dp} - E_\mathrm{p})/(R\ln(A_\mathrm{dp}/(A_\mathrm{p}[\mathrm{M}])))$, here 573 K or 300 °C. An end loses about 18,000 units in a second at the ceiling, and one in about four hours at 25 °C.
 :::
 
 ::: solution exr:cei-two-rates
-From $k_\mathrm{p}[\mathrm{M}] = k_\mathrm{dp}$ follows $A_\mathrm{p}[\mathrm{M}]\,\mathrm{e}^{-E_\mathrm{p}/\const{R}T} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/\const{R}T}$. Take the logarithm:
-$$ \frac{E_\mathrm{dp} - E_\mathrm{p}}{\const{R}T_\mathrm{c}} = \ln\frac{A_\mathrm{dp}}{A_\mathrm{p}[\mathrm{M}]}. $$
-Compare: $\Delta H = E_\mathrm{p} - E_\mathrm{dp}$, and for 1 mol/L $\Delta S = \const{R}\ln(A_\mathrm{p}/A_\mathrm{dp})$, where the two $A$ are taken in L/(mol s) and 1/s. So the ceiling does not come only from the energies. The way back has the higher mountain, 100 against 30 kJ/mol, but it has also a far larger number in front.
+From $k_\mathrm{p}[\mathrm{M}] = k_\mathrm{dp}$ follows $A_\mathrm{p}[\mathrm{M}]\,\mathrm{e}^{-E_\mathrm{p}/RT} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/RT}$. Take the logarithm:
+$$ \frac{E_\mathrm{dp} - E_\mathrm{p}}{RT_\mathrm{c}} = \ln\frac{A_\mathrm{dp}}{A_\mathrm{p}[\mathrm{M}]}. $$
+Compare: $\Delta H = E_\mathrm{p} - E_\mathrm{dp}$, and for 1 mol/L $\Delta S = R\ln(A_\mathrm{p}/A_\mathrm{dp})$, where the two $A$ are taken in L/(mol s) and 1/s. So the ceiling does not come only from the energies. The way back has the higher mountain, 100 against 30 kJ/mol, but it has also a far larger number in front.
 
 With the numbers $\Delta H = -70$ kJ/mol, $\ln(2.4 \times 10^6) = 14.69$ and $T_\mathrm{c} = 70000/(8.314 \times 14.69) = 573$ K. There $k_\mathrm{dp} = 2.4 \times 10^{13} \times \mathrm{e}^{-20.99} = 1.8 \times 10^4$ per second, and just as many units come in. At 25 °C $k_\mathrm{dp} = 2.4 \times 10^{13} \times \mathrm{e}^{-40.34} = 7 \times 10^{-5}$ per second, which is one unit in 3.8 hours, while 55 come in during each second.
 :::
@@ -168,7 +168,7 @@ The error of the heat moves it to 381 or 419 °C, the error of the entropy to 37
 ::: solution exr:cei-error-of-a-ceiling
 $68000/104 = 654$ K and $72000/104 = 692$ K, which is 381 and 419 °C. $70000/108 = 648$ K and $70000/100 = 700$ K, which is 375 and 427 °C. Two in 70 are 2.9 percent, and four in 104 are 3.8 percent. If both errors come together in the worst way, you get $68000/108$ and $72000/100$, 356 and 447 °C.
 
-Now the measurement. $\ln(0.0062/8.7) = -7.25$, and times $\const{R}T$ at 423.15 K this is $-25.5$ kJ/mol. So $\Delta H - 423.15\,\Delta S = -25.5$ kJ/mol, and the two numbers are tied to each other. To $-68$ belongs $-100.4$, to $-70$ belongs $-105.2$, and to $-72$ belongs $-109.9$. The ceilings are 404, 392 and 382 °C. One point on the line has not told us the slope, but it holds the line at one place, and the end of it can swing much less.
+Now the measurement. $\ln(0.0062/8.7) = -7.25$, and times $RT$ at 423.15 K this is $-25.5$ kJ/mol. So $\Delta H - 423.15\,\Delta S = -25.5$ kJ/mol, and the two numbers are tied to each other. To $-68$ belongs $-100.4$, to $-70$ belongs $-105.2$, and to $-72$ belongs $-109.9$. The ceilings are 404, 392 and 382 °C. One point on the line has not told us the slope, but it holds the line at one place, and the end of it can swing much less.
 :::
 
 ::: hint exr:cei-price-of-the-way-back

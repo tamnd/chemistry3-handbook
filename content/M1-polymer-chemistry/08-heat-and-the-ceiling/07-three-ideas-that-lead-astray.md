@@ -17,7 +17,7 @@ The wrong ladder and the right one. Left, a bond in the middle of a chain is tor
 ::: misconception mis:cei-above-means-falls-apart (Above the ceiling a plastic falls apart at once)
 A film with a ceiling of 66 °C is put into a bath of 100 °C. Does it turn into monomer?
 
-If no chain has a living end, nothing happens. The ceiling tells you the direction and not the speed (@rule:cei-needs-an-active-end). It is also not the temperature at which a plastic gets soft or melts. Those are changes of the way in which whole chains lie and move, and Chapter 13 is about them.
+If no chain has a living end, nothing happens. The ceiling tells you the direction and not the speed (@law:cei-needs-an-active-end). It is also not the temperature at which a plastic gets soft or melts. Those are changes of the way in which whole chains lie and move, and Chapter 13 is about them.
 :::
 
 ::: figure fig:cei-error-melting {fig=m1-08-error-ceiling-is-melting width=1}

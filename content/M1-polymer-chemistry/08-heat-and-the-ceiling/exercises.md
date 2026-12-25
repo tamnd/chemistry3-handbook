@@ -11,7 +11,7 @@ A monomer M gives off 55 kJ/mol when it grows, and its entropy of growth from th
 :::
 
 ::: exercise exr:cei-order-three {level=1 kind=context}
-@fig:cei-problem-order has three monomers. Order them from the highest ceiling to the lowest, and give one reason. You have no table for them, only @rule:cei-crowd.
+@fig:cei-problem-order has three monomers. Order them from the highest ceiling to the lowest, and give one reason. You have no table for them, only @law:cei-crowd.
 :::
 
 ::: figure fig:cei-problem-order {fig=m1-08-problem-order-three width=1}
@@ -73,7 +73,7 @@ For @exr:cei-judge-three-drawings. Each drawing began with five chains of 8 unit
 ## A long evening
 
 ::: exercise exr:cei-two-rates {level=3 kind=derivation}
-Give both rate constants the form of Arrhenius, $k_\mathrm{p} = A_\mathrm{p}\,\mathrm{e}^{-E_\mathrm{p}/\const{R}T}$ and $k_\mathrm{dp} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/\const{R}T}$. Derive the ceiling temperature from @eq:cei-balance. Compare it with @eq:cei-ceiling and say what $\Delta H$ and $\Delta S$ are in terms of the four constants. Then put in numbers that are made up: $E_\mathrm{p} = 30$ and $E_\mathrm{dp} = 100$ kJ/mol, $A_\mathrm{p} = 1.0 \times 10^7$ L/(mol s), $A_\mathrm{dp} = 2.4 \times 10^{13}$ 1/s, and 1 mol/L of monomer. How often does an end lose a unit at the ceiling, and how often at 25 °C?
+Give both rate constants the form of Arrhenius, $k_\mathrm{p} = A_\mathrm{p}\,\mathrm{e}^{-E_\mathrm{p}/RT}$ and $k_\mathrm{dp} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/RT}$. Derive the ceiling temperature from @eq:cei-balance. Compare it with @eq:cei-ceiling and say what $\Delta H$ and $\Delta S$ are in terms of the four constants. Then put in numbers that are made up: $E_\mathrm{p} = 30$ and $E_\mathrm{dp} = 100$ kJ/mol, $A_\mathrm{p} = 1.0 \times 10^7$ L/(mol s), $A_\mathrm{dp} = 2.4 \times 10^{13}$ 1/s, and 1 mol/L of monomer. How often does an end lose a unit at the ceiling, and how often at 25 °C?
 :::
 
 ::: exercise exr:cei-error-of-a-ceiling {level=3 kind=computation}

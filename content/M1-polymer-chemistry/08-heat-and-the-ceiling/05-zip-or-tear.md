@@ -8,7 +8,7 @@ By now you may be worried about your lunch box. Styrene has a ceiling, ethene ha
 
 Go back to @eq:cei-balance. Units leave a *living* end, one that has a single electron or another active place. The chains in a plastic cup are not living. Their ends were closed when the chains were made, by a hydrogen atom, by another chain or by a piece of the initiator (Chapter 7). From such an end no unit can leave, whatever the Gibbs energy says.
 
-::: rule rule:cei-needs-an-active-end (Nothing moves without an active end) {lean="none: a rule from experience"}
+::: law law:cei-needs-an-active-end (Nothing moves without an active end) {lean="none: a rule from experience"}
 Below the ceiling a monomer does not grow without an active end, and above the ceiling a chain does not open without one. The ceiling says which way is downhill. It does not say that anybody goes.
 :::
 
