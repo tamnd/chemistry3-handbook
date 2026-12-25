@@ -39,4 +39,4 @@ In question 1 it is cold: heat makes $T\,\Delta S$ larger, and here this term wo
 
 ## Predict
 
-Somebody takes one mole of a folded protein, about 14 kg of it, and opens every chain. How much Gibbs energy does this cost at 25 °C? Choose one: near 40 kJ, near 400 kJ or near 4000 kJ. To compare: one mole of C-C bonds costs about 330 kJ. Write down your choice and one reason. The answer is in @sec:a-small-balance.
+Somebody takes one mole of a folded protein, about 14 kg of it, and opens every chain. How much Gibbs energy does this cost at 25 °C? Choose one: near 40 kJ, near 400 kJ or near 4000 kJ. To compare: one mole of C-C bonds costs about 350 kJ. Write down your choice and one reason. The answer is in @sec:a-small-balance.
