@@ -284,3 +284,33 @@
   dim: L
   unit: m
   home: P6/10-when-molecules-feel-each-other
+- symbol: g(r)
+  name: pair distribution function
+  dim: 1
+  unit: 1
+  home: P6/11-the-structure-of-a-liquid
+- symbol: Q
+  name: size of the change of a wave at an atom
+  dim: L^-1
+  unit: 1/m
+  home: P6/11-the-structure-of-a-liquid
+- symbol: S(Q)
+  name: structure factor of a liquid
+  dim: 1
+  unit: 1
+  home: P6/11-the-structure-of-a-liquid
+- symbol: n(R)
+  name: number of neighbours up to the distance R
+  dim: 1
+  unit: 1
+  home: P6/11-the-structure-of-a-liquid
+- symbol: U_\mathrm{pot}
+  name: energy of all pairs of a liquid
+  dim: M L^2 T^-2
+  unit: J
+  home: P6/11-the-structure-of-a-liquid
+- symbol: w(r)
+  name: potential of mean force
+  dim: M L^2 T^-2
+  unit: J
+  home: P6/11-the-structure-of-a-liquid
