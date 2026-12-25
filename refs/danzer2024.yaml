@@ -10,3 +10,4 @@ open: true
 note: "Version 1.0.0, licence CC BY 4.0. The set has the impedance of a capacitor of 3400 F at 2.85 V and 30 °C."
 uses:
   P7/04: "The resistance of a large double-layer capacitor, for the warning about its current."
+  P7/11: "The spectrum of the capacitor, all 29 frequencies."

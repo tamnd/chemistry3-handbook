@@ -8150,3 +8150,30 @@ entries:
     home: A3
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: Fock matrix
+    vi: ma trận Fock
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error function
+    vi: hàm sai số
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hückel's rule
+    vi: quy tắc Hückel
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pairing rule
+    vi: quy tắc ghép cặp
+  - en: ionic term
+    vi: số hạng ion
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: covalent term
+    vi: số hạng cộng hoá trị
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
