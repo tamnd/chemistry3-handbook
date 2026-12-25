@@ -382,7 +382,7 @@
     vi: nhu cầu oxygen
   forms:
     en: [demand of oxygen]
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/02-the-hunger-of-the-water
   prerequisites: [oxidation-number]
 - id: oxygen-sag
   term:
@@ -390,13 +390,13 @@
     vi: đường cong suy giảm oxygen
   forms:
     en: [oxygen sags]
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/03-the-worst-place
   prerequisites: [oxygen-demand, rate-constant]
 - id: eutrophication
   term:
     en: eutrophication
     vi: phú dưỡng
-  home: E2/08-oxygen-nutrients-and-dead-rivers
+  home: E2/08-oxygen-nutrients-and-dead-rivers/04-green-water
   prerequisites: [oxygen-demand]
 - id: flocculation
   term:
