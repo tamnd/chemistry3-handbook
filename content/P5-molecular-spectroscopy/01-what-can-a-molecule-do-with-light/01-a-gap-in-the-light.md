@@ -16,14 +16,14 @@ Ten photons go in on each side. Above, the light fits: six of ten end in a molec
 
 Nothing blocked the 60 photons. Each of them met a molecule and ended there. A photon is one packet, and it is taken whole or not at all (@law:lin-photon). So 60 molecules now have more energy than before, each by exactly one packet.
 
-Where in the molecule does it sit? Not in a store that can be filled up a little. The molecule is in another **state**: it turns faster, or it shakes harder, or one of its electrons is in another cloud. The states of a molecule have fixed energies, as those of an atom do. So a molecule can take the packet only when the packet brings it from one of its states to another one.
+Where in the molecule does it sit? Not in a store that can be filled up a little. The molecule is in another *state*: it turns faster, or it shakes harder, or one of its electrons is in another cloud. The states of a molecule have fixed energies, as those of an atom do. So a molecule can take the packet only when the packet brings it from one of its states to another one.
 
 ::: figure fig:wlt-three-views-of-a-missing-line {fig=p5-01-three-views-of-a-missing-line width=1}
 One gap in three views. Left: what the machine sees. Middle: one molecule before and after. Right: two states of the molecule, drawn as levels, and one arrow. The gap is not one of the levels. It belongs to the arrow.
 :::
 
 ::: definition def:wlt-absorption-line (Absorption line) {lean="none: a definition"}
-An **absorption line** is a narrow place in a spectrum where light is missing because molecules have taken it. Each missing photon has brought one molecule from a lower to an upper state. A row of lines that belong together is a **band**.
+An *absorption line* is a narrow place in a spectrum where light is missing because molecules have taken it. Each missing photon has brought one molecule from a lower to an upper state. A row of lines that belong together is a *band*.
 :::
 
 The word *line* is old. It comes from machines with a narrow slit, where each colour draws an image of the slit. You still see it when a machine draws a curve and the "line" is a narrow valley.

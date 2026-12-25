@@ -16,7 +16,7 @@ Take a ruler of one centimetre instead, and lay it along the wave. How many wave
 One centimetre of light, much enlarged. Above lie ten waves on it, below twenty. Twice as many waves, twice the energy of each photon.
 :::
 
-This number is the **wavenumber**, and Volume A2 uses it for infrared spectra (@def:ifr-wavenumber). Its sign is $\tilde\nu$, and its unit is one over a centimetre, cm⁻¹. You say "2169 wavenumbers" or "2169 reciprocal centimetres". The three signs hang together like this:
+This number is the *wavenumber*, and Volume A2 uses it for infrared spectra (@def:ifr-wavenumber). Its sign is $\tilde\nu$, and its unit is one over a centimetre, cm⁻¹. You say "2169 wavenumbers" or "2169 reciprocal centimetres". The three signs hang together like this:
 
 $$ E = h\nu = \frac{hc}{\lambda} = hc\,\tilde\nu . $$ {#eq:wlt-one-energy}
 
@@ -36,7 +36,7 @@ $$ \tilde\nu = \tilde T_\mathrm{upper} - \tilde T_\mathrm{lower}. $$ {#eq:wlt-te
 Here $\tilde T$ stands for a term value of any kind.
 :::
 
-The small wave on top of a letter, the **tilde**, is a promise: this quantity has been divided by $hc$ already. The book never leaves it out.
+The small wave on top of a letter, the *tilde*, is a promise: this quantity has been divided by $hc$ already. The book never leaves it out.
 
 ## Five numbers for one photon {#sec:wlt-five-numbers}
 

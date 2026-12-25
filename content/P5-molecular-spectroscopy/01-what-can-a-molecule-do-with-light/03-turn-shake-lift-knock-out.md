@@ -10,11 +10,11 @@ Take the molecule of the comb once more. It has two atoms, one bond and fourteen
 The same molecule, carbon monoxide, with its four jobs. It turns faster, it shakes harder, one electron goes to a wider cloud, or one electron leaves. Each packet is the smallest one that does the job in the state of lowest energy.
 :::
 
-**It can turn faster.** The two atoms go around their common centre like a dumb-bell that somebody has thrown. A packet of 3.845 cm⁻¹ takes CO from no turning at all to the first step [@huberherzberg2026]. The wave of this light is 2.6 mm long. You could see its length on a ruler, if you could see the light. It belongs to the **microwaves**, where the radio people work.
+**It can turn faster.** The two atoms go around their common centre like a dumb-bell that somebody has thrown. A packet of 3.845 cm⁻¹ takes CO from no turning at all to the first step [@huberherzberg2026]. The wave of this light is 2.6 mm long. You could see its length on a ruler, if you could see the light. It belongs to the *microwaves*, where the radio people work.
 
-**It can shake harder.** The bond is a stiff spring, and the atoms swing against each other. The first step needs 2143 cm⁻¹, more than five hundred times as much. The light is **infrared**, with a wave of 4.7 µm.
+**It can shake harder.** The bond is a stiff spring, and the atoms swing against each other. The first step needs 2143 cm⁻¹, more than five hundred times as much. The light is *infrared*, with a wave of 4.7 µm.
 
-**It can lift an electron.** One electron goes from its cloud to another one that is wider or has more nodes, and it still belongs to the molecule. In CO the first strong jump of this kind begins at 64,748 cm⁻¹, thirty times more again [@nistwebbookco2026]. This light has a wavelength of 154 nm. It is **ultraviolet**, so far out that air does not let it through.
+**It can lift an electron.** One electron goes from its cloud to another one that is wider or has more nodes, and it still belongs to the molecule. In CO the first strong jump of this kind begins at 64,748 cm⁻¹, thirty times more again [@nistwebbookco2026]. This light has a wavelength of 154 nm. It is *ultraviolet*, so far out that air does not let it through.
 
 **It can lose an electron.** At 113,030 cm⁻¹, or 14.01 eV, the electron does not come back, and an ion stays behind [@nistwebbookco2026].
 

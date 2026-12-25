@@ -29,7 +29,7 @@ You need about 40 minutes, a table and a calculator.
 - **Count:** there are fourteen cards before you start and fourteen at the end.
 - **If somebody chokes or cannot breathe:** call the emergency number of your country at once. Write the number here before you start: ______
 - **Eyes and hands:** safety glasses and gloves are not needed.
-- **After the lab:** count the cards, and put them and the strip away or into the waste paper.
+- **Throw away:** after the lab, count the cards. Put them and the strip into the waste paper, or keep them where no small child can reach them.
 - @sec:p5-rules has the rules for all labs of this volume.
 
 :::
@@ -49,7 +49,7 @@ The strip with its seven parts, and one part of it enlarged with the small marks
 4. Tear the second sheet into sixteen pieces: fold it four times in the middle, open it, and tear along the folds. Put two pieces into the waste paper. Copy one line of @fig:wlt-lab-cards-on-the-stick onto each of the others.
 
 ::: figure fig:wlt-lab-cards-on-the-stick {fig=p5-01-lab-cards-on-the-stick width=1}
-The fourteen cards. The energies of molecules are those of this chapter, and the O-H stretch is a value for water [@nistwatervib2026]. The three heats are $kT$: for one mole at a room and in a flame, and for one molecule at 10 K.
+The fourteen cards. The energies of molecules are those of this chapter, and the O-H stretch is the value for H₂O [@nistwatervib2026]. The three heats are $kT$: for one mole at a room and in a flame, and for one molecule at 10 K.
 :::
 
 5. Compute the wavenumber of each card and write it on its back. @eq:wlt-ten-thousand does the micrometres, and a nanometre is a thousandth of one. For gigahertz divide by 29.98. For the others use 8066 cm⁻¹ for each electronvolt and 83.59 cm⁻¹ for each kJ/mol.

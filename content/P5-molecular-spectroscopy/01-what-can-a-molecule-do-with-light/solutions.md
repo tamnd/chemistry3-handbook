@@ -165,12 +165,20 @@ A third sign helps too. On an axis of wavelengths the side with the wider steps 
 
 ## Longer ones
 
+::: hint exr:wlt-planck-and-einstein
+Solve the balance for $\rho$ first. Then lay the result beside the law of Planck and compare what stands in front of the fraction.
+:::
+
 ::: solution exr:wlt-planck-and-einstein
 From the balance, $\rho = \dfrac{A}{B}\,\dfrac{1}{\mathrm{e}^{h\nu/kT} - 1}$. Beside the law of Planck you read
 $$ \frac{A}{B} = \frac{8\pi h\nu^3}{c^3}. $$
 The factor with the temperature is the same on both sides, so it falls out. It had to: $A$ and $B$ belong to the molecule, and the molecule does not know how warm the walls are.
 
 The factor is $(18{,}182/3.845)^3 = 1.06\times10^{11}$. So for the same $B$, molecules fall by themselves a hundred billion times more often with green light than with microwaves. In a laser the light must call the molecules down before they fall by themselves. That is far harder for green light, and so the maser came first.
+:::
+
+::: hint exr:wlt-two-levels-are-not-enough
+At rest as many molecules go up as come down. What happens to the ratio when the light gets stronger and stronger?
 :::
 
 ::: solution exr:wlt-two-levels-are-not-enough
@@ -191,6 +199,10 @@ First the number of molecules in one cubic centimetre. For the law use $10^{-\va
 One shadow has $3.82\times10^{-21} \times 10^5 = 3.82\times10^{-16}$ cm². Together they have 0.23 cm² on each cm². If none lay on another one, 77 percent would pass.
 
 By the law $A = 10^5 \times 10^{-6} \times 1 = 0.10$, and $10^{-0.10} = 0.794$ passes. That is a little more, because some molecules stand in the shadow of others and take nothing there. In a much thinner solution the two numbers become equal.
+:::
+
+::: hint exr:wlt-how-long-a-lamp
+First the energy of one photon, then the number of photons that the gas takes in one second. Molecules upstairs are the number lifted in a second times the time they stay.
 :::
 
 ::: solution exr:wlt-how-long-a-lamp
