@@ -546,6 +546,46 @@ rate constant of the new air: hằng số tốc độ nạp lại oxygen
 retardation factor: hệ số trễ
 detection limit: giới hạn phát hiện
 
+# T2 Transport Phenomena and Unit Operations
+
+length that matters: chiều dài đặc trưng
+time of the diffusion clock: thời gian của đồng hồ khuếch tán
+molar flux: mật độ dòng mol
+flow against diffusion, a pure number: tỉ số giữa dòng chảy và khuếch tán
+shear stress: ứng suất cắt
+speed of the fluid at one place: tốc độ của chất lưu tại một điểm
+mean speed in a pipe: tốc độ trung bình trong ống
+speed as if the vessel were empty: tốc độ như thể bình rỗng
+heat flux: mật độ dòng nhiệt
+thermal conductivity: độ dẫn nhiệt
+thermal diffusivity: hệ số khuếch tán nhiệt
+thermal resistance of one square metre: nhiệt trở của một mét vuông
+thickness of a still film: bề dày của màng đứng yên
+heat transfer coefficient: hệ số truyền nhiệt
+mass transfer coefficient: hệ số truyền khối
+inertia against viscosity, a pure number: tỉ số giữa quán tính và độ nhớt
+spreading of momentum against that of heat, a pure number: tỉ số giữa sự lan truyền động lượng và nhiệt
+spreading of momentum against that of molecules, a pure number: tỉ số giữa sự lan truyền động lượng và phân tử
+length against the still film for heat, a pure number: tỉ số giữa chiều dài và màng đứng yên của nhiệt
+length against the still film for molecules, a pure number: tỉ số giữa chiều dài và màng đứng yên của phân tử
+common curve of heat and molecules: đường chung của nhiệt và phân tử
+friction factor: hệ số ma sát
+head of a pump: cột áp của bơm
+share of a bed that is empty room: tỉ lệ khoảng trống trong tầng hạt
+overall heat transfer coefficient: hệ số truyền nhiệt tổng
+logarithmic mean difference of temperature: hiệu nhiệt độ trung bình logarit
+effectiveness of an exchanger: hiệu quả của thiết bị trao đổi nhiệt
+number of transfer units: số đơn vị truyền
+relative volatility: độ bay hơi tương đối
+number of equilibrium stages: số bậc cân bằng
+reflux ratio: tỉ số hồi lưu
+share of the feed that joins the liquid: tỉ lệ của dòng vào nhập vào pha lỏng
+wash factor: hệ số rửa
+height of one transfer unit: chiều cao của một đơn vị truyền
+resistance of a filter cake for its mass on one square metre: trở lực riêng của bánh lọc
+water in a solid for each kilogram of dry solid: lượng nước trong chất rắn tính cho mỗi kilôgam chất khô
+least work of a separation: công tối thiểu của một phép tách
+
 # T1 Chemical Engineering Principles
 
 mass flow: lưu lượng khối lượng
