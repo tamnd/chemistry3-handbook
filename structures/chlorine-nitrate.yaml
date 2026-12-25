@@ -1,0 +1,8 @@
+id: chlorine-nitrate
+name: chlorine nitrate
+vi: chlorine nitrate
+formula: ClNO3
+charge: 0
+smiles: "ClO[N+](=O)[O-]"
+pairs: [3, 2, 0, 2, 3]
+layout: {by: hand, xy: [[-1.732, 0], [-0.866, 0.5], [0, 0], [0, -1], [0.866, 0.5]]}
