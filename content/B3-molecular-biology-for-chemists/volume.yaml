@@ -9,7 +9,7 @@ budget: 420                      # the plan expects 580; two chapters are built 
 prerequisites: [B1]
 math3: []
 phys3: []
-cas: [3, 6]
+cas: [3, 9]
 units: SI
 lean_lib: B3
 status: draft                    # the frame of the volume; the chapters come one by one
