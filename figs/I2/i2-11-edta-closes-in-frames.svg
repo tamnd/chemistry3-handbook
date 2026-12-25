@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure i2-11-edta-closes-in-frames from figs/I2/i2-11-edta.py, function closes; fig:che-edta-closes -->
-<metadata id="m3-figure">{"name": "i2-11-edta-closes-in-frames", "source": "figs/I2/i2-11-edta.py", "function": "closes", "labels": ["fig:che-edta-closes"], "sha256": "1dc95172a06812b7c9a80585c0b5230b85297348c57262b447149520750f0498", "kind": "drawing", "alt": "Six frames. A metal ion with six places. In the first frame one hand of EDTA holds and five water molecules sit at the metal. In each frame one more hand holds and one more water molecule goes free. In the sixth all six hands hold and six water molecules are free."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-edta-closes-in-frames", "source": "figs/I2/i2-11-edta.py", "function": "closes", "labels": ["fig:che-edta-closes"], "sha256": "fac68c654a2de91776832a040dab37c590dd202f90a2aa3e0af58066bce3e3c4", "kind": "drawing", "alt": "Six frames. A metal ion with six places. In the first frame one hand of EDTA holds and five water molecules sit at the metal. In each frame one more hand holds and one more water molecule goes free. In the sixth all six hands hold and six water molecules are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

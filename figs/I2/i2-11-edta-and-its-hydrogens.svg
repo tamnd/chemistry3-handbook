@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure i2-11-edta-and-its-hydrogens from figs/I2/i2-11-edta.py, function hydrogens; fig:che-edta-hydrogens -->
-<metadata id="m3-figure">{"name": "i2-11-edta-and-its-hydrogens", "source": "figs/I2/i2-11-edta.py", "function": "hydrogens", "labels": ["fig:che-edta-hydrogens"], "sha256": "1dc95172a06812b7c9a80585c0b5230b85297348c57262b447149520750f0498", "kind": "structure", "alt": "Left: the acid EDTA with four OH groups. Right: the ion with four minus charges and no hydrogen at the acid groups. Two arrows between them: four hydrogen ions go when acid is taken away, and come back in sour water."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-edta-and-its-hydrogens", "source": "figs/I2/i2-11-edta.py", "function": "hydrogens", "labels": ["fig:che-edta-hydrogens"], "sha256": "fac68c654a2de91776832a040dab37c590dd202f90a2aa3e0af58066bce3e3c4", "kind": "structure", "alt": "Left: the acid EDTA with four OH groups. Right: the ion with four minus charges and no hydrogen at the acid groups. Two arrows between them: four hydrogen ions go when acid is taken away, and come back in sour water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

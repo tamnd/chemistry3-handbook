@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i2-11-check-count-the-free from figs/I2/i2-11-edta.py, function check; fig:che-check-count -->
-<metadata id="m3-figure">{"name": "i2-11-check-count-the-free", "source": "figs/I2/i2-11-edta.py", "function": "check", "labels": ["fig:che-check-count"], "sha256": "1dc95172a06812b7c9a80585c0b5230b85297348c57262b447149520750f0498", "kind": "drawing", "alt": "Left: a calcium ion with six water molecules and one EDTA with six hands. Right: a calcium ion held by all six hands of EDTA, and an empty box with a question mark for the water."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-check-count-the-free", "source": "figs/I2/i2-11-edta.py", "function": "check", "labels": ["fig:che-check-count"], "sha256": "fac68c654a2de91776832a040dab37c590dd202f90a2aa3e0af58066bce3e3c4", "kind": "drawing", "alt": "Left: a calcium ion with six water molecules and one EDTA with six hands. Right: a calcium ion held by all six hands of EDTA, and an empty box with a question mark for the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

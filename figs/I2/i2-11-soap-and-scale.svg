@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="140.47pt" viewBox="0 0 371.7 140.47">
 <!-- figure i2-11-soap-and-scale from figs/I2/i2-11-edta.py, function scale; fig:che-soap -->
-<metadata id="m3-figure">{"name": "i2-11-soap-and-scale", "source": "figs/I2/i2-11-edta.py", "function": "scale", "labels": ["fig:che-soap"], "sha256": "1dc95172a06812b7c9a80585c0b5230b85297348c57262b447149520750f0498", "kind": "particles", "alt": "Two glasses. Left: calcium and carbonate ions sit together in a crust on the floor. Right: each calcium ion is inside a claw, and the carbonate ions swim free."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-soap-and-scale", "source": "figs/I2/i2-11-edta.py", "function": "scale", "labels": ["fig:che-soap"], "sha256": "fac68c654a2de91776832a040dab37c590dd202f90a2aa3e0af58066bce3e3c4", "kind": "particles", "alt": "Two glasses. Left: calcium and carbonate ions sit together in a crust on the floor. Right: each calcium ion is inside a claw, and the carbonate ions swim free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

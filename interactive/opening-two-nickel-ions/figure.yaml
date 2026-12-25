@@ -1,0 +1,52 @@
+# I2, chapter 11. A nickel ion with six ammonia or with three en, turned by the reader. The places of the en ion are measured, entry 2300357 of the
+# Crystallography Open Database. The ammonia ion is an ideal octahedron with the distance of entry 2010746. Still picture: figs/I2/i2-11-opening.py.
+uses: space
+inputs:
+  - key: ion
+    label: {en: "1: six ammonia, 2: three en", vi: "1: sáu ammonia, 2: ba en"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 55
+readout:
+  - key: much
+    label: {en: "Molecules at the metal", vi: "Số phân tử ở kim loại"}
+    unit: ""
+    digits: 0
+  - key: hands
+    label: {en: "Hands on the metal", vi: "Số bàn tay giữ kim loại"}
+    unit: ""
+    digits: 0
+  - key: away
+    label: {en: "Nickel to nitrogen", vi: "Từ niken đến nitơ"}
+    unit: "pm"
+    digits: 1
+  - key: angle
+    label: {en: "Angle between two neighbouring hands", vi: "Góc giữa hai bàn tay cạnh nhau"}
+    unit: "°"
+    digits: 1
+say:
+  single:
+    en: "Six molecules with one hand each. The shape is ideal, the distance is measured."
+    vi: "Sáu phân tử, mỗi phân tử một bàn tay. Hình là lý tưởng, khoảng cách là số đo."
+  pairs:
+    en: "Three molecules with two hands each. The chain pulls its two hands a little together."
+    vi: "Ba phân tử, mỗi phân tử hai bàn tay. Chuỗi kéo hai bàn tay của nó lại gần nhau một chút."
+# By another way: the angle from the scalar product of the two bonds at nickel.
+checks:
+  - in: {ion: 1}
+    out: {much: 6, hands: 6, away: 212.6, angle: 90, say: single}
+  - in: {ion: 2}
+    out: {much: 3, hands: 6, away: 213.226944, angle: 81.956561, say: pairs}

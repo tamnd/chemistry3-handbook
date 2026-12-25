@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="234.07pt" viewBox="0 0 377.53 234.07">
 <!-- figure i2-11-edta-row-of-metals from figs/I2/i2-11-edta.py, function row; fig:che-edta-row -->
-<metadata id="m3-figure">{"name": "i2-11-edta-row-of-metals", "source": "figs/I2/i2-11-edta.py", "function": "row", "labels": ["fig:che-edta-row"], "sha256": "1dc95172a06812b7c9a80585c0b5230b85297348c57262b447149520750f0498", "kind": "graph", "alt": "Twelve bars in kJ/mol. Whole free energies: magnesium 60, calcium 71, strontium 60, barium 44, manganese 89, iron(II) 91, cobalt 104, nickel 115, copper 117, zinc 103, cadmium 104, iron(III) 158. The freedom is the larger part in every bar. Only magnesium has a red piece of 14."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-edta-row-of-metals", "source": "figs/I2/i2-11-edta.py", "function": "row", "labels": ["fig:che-edta-row"], "sha256": "fac68c654a2de91776832a040dab37c590dd202f90a2aa3e0af58066bce3e3c4", "kind": "graph", "alt": "Twelve bars in kJ/mol. Whole free energies: magnesium 60, calcium 71, strontium 60, barium 44, manganese 89, iron(II) 91, cobalt 104, nickel 115, copper 117, zinc 103, cadmium 104, iron(III) 158. The freedom is the larger part in every bar. Only magnesium has a red piece of 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

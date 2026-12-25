@@ -89,7 +89,7 @@ def sheet(c):
     c.text((f.right, 0.2), STRUT + "kJ/mol", pos="left", gap=0)
 
 
-PAIRS = ((0, 2), (1, 4), (3, 5))
+PAIRS = ((0, 2), (1, 3), (4, 5))
 ROWS = (("formula", r"$\mathrm{[Ni(en)_3]^{2+}}$"), ("neighbours and shape", "6, octahedron"), ("oxidation number", ""), ("d electrons, unpaired", ""),
         ("rings, atoms in each", ""), ("all three together", ""), ("one en stays", ""))
 
