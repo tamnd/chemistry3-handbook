@@ -1,0 +1,17 @@
+id: oxaloacetate
+name: oxaloacetate ion
+formula: C4H2O5
+charge: -2
+smiles: "[O-]C(=O)C(=O)CC(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-2.117, -0.111]
+    - [-1.251, 0.389]
+    - [-1.251, 1.389]
+    - [-0.385, -0.111]
+    - [-0.385, -1.111]
+    - [0.481, 0.389]
+    - [1.347, -0.111]
+    - [1.347, -1.111]
+    - [2.213, 0.389]

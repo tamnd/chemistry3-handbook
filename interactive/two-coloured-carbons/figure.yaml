@@ -1,0 +1,65 @@
+# B2, chapter 7. One labelled carbon atom of an acetyl group in the citric acid cycle, turn by turn. The still picture is figs/B2/b2-07-two-coloured-carbons.py.
+inputs:
+  - key: turns
+    label: {en: "Turns", vi: "Số vòng"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: atom
+    label: {en: "Labelled atom: 1 methyl, 2 carboxyl", vi: "Nguyên tử đánh dấu: 1 methyl, 2 carboxyl"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: ends
+    label: {en: "Ends of succinate: 1 alike, 2 never turned, 3 always turned", vi: "Hai đầu succinate: 1 như nhau, 2 không bao giờ quay, 3 luôn quay"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Still in the circle", vi: "Còn trong chu trình"}
+    unit: "%"
+    digits: 1
+  - key: inner
+    label: {en: "At the two inner places", vi: "Ở hai vị trí giữa"}
+    unit: "%"
+    digits: 1
+  - key: now
+    label: {en: "Left as CO₂ in this turn", vi: "Ra dưới dạng CO₂ trong vòng này"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "One turn is over, and the labelled atom is still there. The two atoms that left came from oxaloacetate."
+    vi: "Một vòng đã xong, và nguyên tử đánh dấu vẫn còn. Hai nguyên tử vừa ra là của oxaloacetate."
+  still:
+    en: "The atom sat at an inner place, so it stays for the whole second turn. Now it is spread over all four places."
+    vi: "Nguyên tử ở vị trí giữa, nên nó ở lại trọn vòng thứ hai. Bây giờ nó trải ra cả bốn vị trí."
+  half:
+    en: "The half at the two outer places left. What is left is mixed again by the two like ends of succinate."
+    vi: "Nửa ở hai vị trí ngoài đã ra. Phần còn lại được hai đầu như nhau của succinate trộn lại."
+  told:
+    en: "This is not our cells. Here an enzyme tells the two ends apart, and chance is gone: all the atoms are at one place."
+    vi: "Đây không phải tế bào của chúng ta. Ở đây một enzyme phân biệt được hai đầu, và không còn ngẫu nhiên: mọi nguyên tử ở cùng một chỗ."
+  gone:
+    en: "The labelled atom is gone. It left as CO₂."
+    vi: "Nguyên tử đánh dấu đã đi. Nó ra dưới dạng CO₂."
+# From a second program (Python), which throws the coin in all possible ways and counts.
+checks:
+  - in: {turns: 1, atom: 1, ends: 1}
+    out: {left: 100, inner: 100, now: 0, say: one}
+  - in: {turns: 2, atom: 2, ends: 1}
+    out: {left: 0, inner: 0, now: 100, say: gone}
+  - in: {turns: 2, atom: 1, ends: 1}
+    out: {left: 100, inner: 50, now: 0, say: still}
+  - in: {turns: 4, atom: 1, ends: 1}
+    out: {left: 25, inner: 12.5, now: 25, say: half}
+  - in: {turns: 3, atom: 1, ends: 2}
+    out: {left: 0, inner: 0, now: 100, say: gone}
+  - in: {turns: 3, atom: 1, ends: 3}
+    out: {left: 100, inner: 0, now: 0, say: told}
+  - in: {turns: 4, atom: 1, ends: 3}
+    out: {left: 0, inner: 0, now: 100, say: gone}

@@ -1,0 +1,14 @@
+key: wolfe1990
+type: article
+authors: [Robert R. Wolfe, Farook Jahoor]
+title: "Recovery of labeled CO2 during the infusion of C-1- vs C-2-labeled acetate: implications for tracer studies of substrate oxidation"
+journal: "The American Journal of Clinical Nutrition"
+volume: 51
+number: 2
+year: 1990
+pages: "248-252"
+doi: 10.1093/ajcn/51.2.248
+open: false
+note: "Only the summary was read: 81.2 with 6.5 percent of the carboxyl label and 53.1 with 7.4 percent of the methyl label came back."
+uses:
+  B2/07: "The two recoveries in Section 7.4 and in the last problem."

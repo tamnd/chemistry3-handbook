@@ -1,0 +1,11 @@
+key: wikipediathiamine2026
+type: web
+title: "Thiamine pyrophosphate"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Thiamine_pyrophosphate
+accessed: 2026-12-25
+open: true
+note: "How the ylide of the helper joins the C=O of pyruvate, takes the pair and gives it back. The year is the year of reading."
+uses:
+  B2/07: "The helper that takes the pair for a moment."

@@ -1,0 +1,11 @@
+key: wikipediaacetylcoa2026
+type: web
+title: "Acetyl-CoA"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Acetyl-CoA
+accessed: 2026-12-25
+open: true
+note: "The step from pyruvate with its standard value, and the roads from and to acetyl coenzyme A. The year is the year of reading."
+uses:
+  B2/07: "The standard value of the step from pyruvate."
