@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.19pt" height="176.47pt" viewBox="0 0 374.19 176.47">
 <!-- figure o2-07-aldol-uphill-downhill from figs/O2/o2-07-aldol-uphill-downhill.py, function two; fig:ald-up-down -->
-<metadata id="m3-figure">{"name": "o2-07-aldol-uphill-downhill", "source": "figs/O2/o2-07-aldol-uphill-downhill.py", "function": "two", "labels": ["fig:ald-up-down"], "sha256": "20a2fea6681146d40278ac7531bbd49bec5e17bca7fcfb262166fa330cd6405d", "kind": "energy-profile", "alt": "Two pictures with one axis of energy. Left, two molecules of ethanal and, behind a dashed pass, their aldol at a lower level: 15 kJ/mol down. Right, two molecules of acetone and, behind a dashed pass, their aldol at a higher level: 10 kJ/mol up."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-aldol-uphill-downhill", "source": "figs/O2/o2-07-aldol-uphill-downhill.py", "function": "two", "labels": ["fig:ald-up-down"], "sha256": "d36b58ae41afec97eae48aa391da9b1be9ef75c7e352a9e60fd621443bd97d9f", "kind": "energy-profile", "alt": "Two pictures with one axis of energy. Left, two molecules of ethanal and, behind a dashed pass, their aldol at a lower level: 15 kJ/mol down. Right, two molecules of acetone and, behind a dashed pass, their aldol at a higher level: 10 kJ/mol up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,3 +9,5 @@ url: https://www.crystallography.net/cod/9008564.html
 accessed: 2026-12-23
 open: false
 note: We read the file of diamond in the Crystallography Open Database, entry 9008564, and not the book. The edge of the cell is a = 3.56679 angstroms.
+uses:
+  P6/08: "The edge of the cell of diamond, for the volume of one mole."
