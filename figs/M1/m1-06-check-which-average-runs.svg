@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.8pt" height="184.87pt" viewBox="0 0 368.8 184.87">
 <!-- figure m1-06-check-which-average-runs from figs/M1/m1-06-check-which-average-runs.py, function check_which_average_runs; fig:gel-check-which-average-runs -->
-<metadata id="m3-figure">{"name": "m1-06-check-which-average-runs", "source": "figs/M1/m1-06-check-which-average-runs.py", "function": "check_which_average_runs", "labels": ["fig:gel-check-which-average-runs"], "sha256": "7fc62a468b5ddc711c6464014d339855bb417fa0826d8d60afe6f07a446a626a", "kind": "graph", "alt": "Mean number of units in factors of ten from 1 to 1000 against the conversion from 0 to 0.4. Curve A climbs without a top at 0.33. Curve B is 3 there and goes on slowly."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-check-which-average-runs", "source": "figs/M1/m1-06-check-which-average-runs.py", "function": "check_which_average_runs", "labels": ["fig:gel-check-which-average-runs"], "sha256": "67cbafcdb66d3397701cd155bb61fe498012d7f3005744e22e864f2d53d9b9c8", "kind": "graph", "alt": "Mean number of units in factors of ten from 1 to 1000 against the conversion from 0 to 0.4. Curve A climbs without a top at 0.33. Curve B is 3 there and goes on slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

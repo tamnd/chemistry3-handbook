@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="206.18pt" viewBox="0 0 370.9 206.18">
 <!-- figure m1-06-one-carrier-makes-more-than-one from figs/M1/m1-06-one-carrier-makes-more-than-one.py, function one_carrier_makes_more_than_one; fig:gel-one-carrier-makes-more-than-one -->
-<metadata id="m3-figure">{"name": "m1-06-one-carrier-makes-more-than-one", "source": "figs/M1/m1-06-one-carrier-makes-more-than-one.py", "function": "one_carrier_makes_more_than_one", "labels": ["fig:gel-one-carrier-makes-more-than-one"], "sha256": "b9658d36d56052711e173b2eeec46b32b9e3dd53c39359ff43f73704e487aa0d", "kind": "graph", "alt": "The mean number of links against the generation from 0 to 30, on an axis in factors of ten from 0.001 to 1000. For 0.8 the line falls to about 0.001. For 1.0 it stays at 1. For 1.2 it climbs to about 240."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-one-carrier-makes-more-than-one", "source": "figs/M1/m1-06-one-carrier-makes-more-than-one.py", "function": "one_carrier_makes_more_than_one", "labels": ["fig:gel-one-carrier-makes-more-than-one"], "sha256": "fd19ba910f86fb750412bba1d75e5ac244f13f5a7c0c4ae1d15d5eaf0e29cfbf", "kind": "graph", "alt": "The mean number of links against the generation from 0 to 30, on an axis in factors of ten from 0.001 to 1000. For 0.8 the line falls to about 0.001. For 1.0 it stays at 1. For 1.2 it climbs to about 240."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

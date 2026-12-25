@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m1-06-check-critical from figs/M1/m1-06-check-critical.py, function check_critical; fig:gel-check-critical -->
-<metadata id="m3-figure">{"name": "m1-06-check-critical", "source": "figs/M1/m1-06-check-critical.py", "function": "check_critical", "labels": ["fig:gel-check-critical"], "sha256": "63496532ecf6ebdcf6f791daaee01e384a366d2fb25983f31203adb4bccc9fe1", "kind": "drawing", "alt": "Three panels. P: units with four equal arms. Q: units with three arms with filled ends and short partners with two open ends. R: units with six arms with filled ends and short partners with two open ends."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-check-critical", "source": "figs/M1/m1-06-check-critical.py", "function": "check_critical", "labels": ["fig:gel-check-critical"], "sha256": "90cda951a8ca0152453d5690162ad058479f73045e0f3366e796da8d39a41312", "kind": "drawing", "alt": "Three panels. P: units with four equal arms. Q: units with three arms with filled ends and short partners with two open ends. R: units with six arms with filled ends and short partners with two open ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

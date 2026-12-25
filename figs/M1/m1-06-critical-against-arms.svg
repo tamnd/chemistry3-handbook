@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="206.18pt" viewBox="0 0 370.9 206.18">
 <!-- figure m1-06-critical-against-arms from figs/M1/m1-06-critical-against-arms.py, function critical_against_arms; fig:gel-critical-against-arms -->
-<metadata id="m3-figure">{"name": "m1-06-critical-against-arms", "source": "figs/M1/m1-06-critical-against-arms.py", "function": "critical_against_arms", "labels": ["fig:gel-critical-against-arms"], "sha256": "7345b1596bfaae6479606b67ddc4d55c1802aa2b470aa9ae020c71f0c418f431", "kind": "graph", "alt": "Conversion at the gel point against the number of arms from 3 to 8. Lower points for units that join with each other: 0.50, 0.33, 0.25, 0.20, 0.17, 0.14. Upper points with a two-armed partner: 0.71, 0.58, 0.50, 0.45, 0.41, 0.38."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-critical-against-arms", "source": "figs/M1/m1-06-critical-against-arms.py", "function": "critical_against_arms", "labels": ["fig:gel-critical-against-arms"], "sha256": "e9c8a7d0c48659903831ecc86c096e12c3ac194f1f40066b0436568c8b71e5f1", "kind": "graph", "alt": "Conversion at the gel point against the number of arms from 3 to 8. Lower points for units that join with each other: 0.50, 0.33, 0.25, 0.20, 0.17, 0.14. Upper points with a two-armed partner: 0.71, 0.58, 0.50, 0.45, 0.41, 0.38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

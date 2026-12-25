@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="206.18pt" viewBox="0 0 370.9 206.18">
 <!-- figure m1-06-averages-near-the-point from figs/M1/m1-06-averages-near-the-point.py, function averages_near_the_point; fig:gel-averages-near-the-point -->
-<metadata id="m3-figure">{"name": "m1-06-averages-near-the-point", "source": "figs/M1/m1-06-averages-near-the-point.py", "function": "averages_near_the_point", "labels": ["fig:gel-averages-near-the-point"], "sha256": "3e7bf08840c360c70db7110bffb24c1d49900873b3c3507863b26420a3b2f39c", "kind": "graph", "alt": "Mean number of units in factors of ten from 1 to 1000 against the conversion from 0 to 0.55. The mass average climbs without a top at 0.5. The number average is 4 there."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-averages-near-the-point", "source": "figs/M1/m1-06-averages-near-the-point.py", "function": "averages_near_the_point", "labels": ["fig:gel-averages-near-the-point"], "sha256": "30f6842eb0d389c11ce585be7e879fbe106b232257086361fb827badfff35318", "kind": "graph", "alt": "Mean number of units in factors of ten from 1 to 1000 against the conversion from 0 to 0.55. The mass average climbs without a top at 0.5. The number average is 4 there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

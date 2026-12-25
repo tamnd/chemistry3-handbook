@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure m1-06-check-how-many-arms from figs/M1/m1-06-check-how-many-arms.py, function check_how_many_arms; fig:gel-check-how-many-arms -->
-<metadata id="m3-figure">{"name": "m1-06-check-how-many-arms", "source": "figs/M1/m1-06-check-how-many-arms.py", "function": "check_how_many_arms", "labels": ["fig:gel-check-how-many-arms"], "sha256": "ad79c577dcd83436eedefe7b7da781d4adb87baa8257fa287f0257794afac43e", "kind": "structure", "alt": "Four skeletal formulas. A: benzene-1,4-diol, with an acid. B: propane-1,3-diamine, with an acid. C: the same diamine, with an epoxide. D: acetic acid, with an alcohol."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-check-how-many-arms", "source": "figs/M1/m1-06-check-how-many-arms.py", "function": "check_how_many_arms", "labels": ["fig:gel-check-how-many-arms"], "sha256": "fdddf71e8e15027e4e6465d3d60e1a1ff7965edd86278880167651075e96e6af", "kind": "structure", "alt": "Four skeletal formulas. A: benzene-1,4-diol, with an acid. B: propane-1,3-diamine, with an acid. C: the same diamine, with an epoxide. D: acetic acid, with an alcohol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

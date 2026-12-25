@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-06-partner-with-two-ends from figs/M1/m1-06-partner-with-two-ends.py, function partner_with_two_ends; fig:gel-partner-with-two-ends -->
-<metadata id="m3-figure">{"name": "m1-06-partner-with-two-ends", "source": "figs/M1/m1-06-partner-with-two-ends.py", "function": "partner_with_two_ends", "labels": ["fig:gel-partner-with-two-ends"], "sha256": "5137f43682e20e97ab9def96a31ebeeeb13b4ee4e255fa32ca053277382122ce", "kind": "drawing", "alt": "A knot with three arms at the left, a short partner with two ends in the middle, and a second knot at the right, joined by two links. The first link has the letter p and the second one s times p. From the second knot two more arms lead on."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-partner-with-two-ends", "source": "figs/M1/m1-06-partner-with-two-ends.py", "function": "partner_with_two_ends", "labels": ["fig:gel-partner-with-two-ends"], "sha256": "7e1d8dfc31e8928e2d7f5f197835d50893edd9776341bd381e26de5530764a7c", "kind": "drawing", "alt": "A knot with three arms at the left, a short partner with two ends in the middle, and a second knot at the right, joined by two links. The first link has the letter p and the second one s times p. From the second knot two more arms lead on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

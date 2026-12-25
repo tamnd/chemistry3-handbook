@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-06-walk-on-the-tree from figs/M1/m1-06-walk-on-the-tree.py, function walk_on_the_tree; fig:gel-walk-on-the-tree -->
-<metadata id="m3-figure">{"name": "m1-06-walk-on-the-tree", "source": "figs/M1/m1-06-walk-on-the-tree.py", "function": "walk_on_the_tree", "labels": ["fig:gel-walk-on-the-tree"], "sha256": "2349cab226b67b5b11429f94d3a393c350078e1240c1518c869941287b60aedc", "kind": "drawing", "alt": "An arrow comes from the left into a dot with three arms. Two arms lead to the right, one up and one down, and beside each stands the letter p. Behind the upper one there is a next dot with two more arms, and the lower one ends open."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-walk-on-the-tree", "source": "figs/M1/m1-06-walk-on-the-tree.py", "function": "walk_on_the_tree", "labels": ["fig:gel-walk-on-the-tree"], "sha256": "40d61cb6043cc20f4620601472916243e2f5b16031885ff3bafa8840fa780762", "kind": "drawing", "alt": "An arrow comes from the left into a dot with three arms. Two arms lead to the right, one up and one down, and beside each stands the letter p. Behind the upper one there is a next dot with two more arms, and the lower one ends open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.5pt" viewBox="0 0 367.61 169.5">
 <!-- figure m1-06-test-with-a-stiff-partner from figs/M1/m1-06-test-with-a-stiff-partner.py, function test_with_a_stiff_partner; fig:gel-test-with-a-stiff-partner -->
-<metadata id="m3-figure">{"name": "m1-06-test-with-a-stiff-partner", "source": "figs/M1/m1-06-test-with-a-stiff-partner.py", "function": "test_with_a_stiff_partner", "labels": ["fig:gel-test-with-a-stiff-partner"], "sha256": "e0c23153deab3ec768dd19613e2697779bef69383b446d44bdc7732d431c296a", "kind": "graph", "alt": "Conversion at the gel point from 0.5 to 0.7 for two partners. The flexible one has about 0.65 and the stiff one about 0.59. A line at 0.593 shows the count."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-test-with-a-stiff-partner", "source": "figs/M1/m1-06-test-with-a-stiff-partner.py", "function": "test_with_a_stiff_partner", "labels": ["fig:gel-test-with-a-stiff-partner"], "sha256": "23c8c67df4b84ae46d4355ad342ed2914a9073ee86cce4d7e072a493d82ee051", "kind": "graph", "alt": "Conversion at the gel point from 0.5 to 0.7 for two partners. The flexible one has about 0.65 and the stiff one about 0.59. A line at 0.593 shows the count."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

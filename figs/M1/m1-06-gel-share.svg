@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-06-gel-share from figs/M1/m1-06-gel-share.py, function gel_share; fig:gel-share -->
-<metadata id="m3-figure">{"name": "m1-06-gel-share", "source": "figs/M1/m1-06-gel-share.py", "function": "gel_share", "labels": ["fig:gel-share"], "sha256": "886e70313e44d827e2dfb447d243278c85057ad1827285face12652b1c51a6ff", "kind": "graph", "alt": "Share of the mass in the net in percent against the conversion from 0.3 to 1. It is zero up to 0.5, climbs steeply to 45 percent at 0.55 and to 70 percent at 0.6, and reaches 100 percent at the right end. Four simulated points lie on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-gel-share", "source": "figs/M1/m1-06-gel-share.py", "function": "gel_share", "labels": ["fig:gel-share"], "sha256": "649777bfba039ebe23d0624640ee28ea0a2d21f6b853dd36ebece9d1b745fa92", "kind": "graph", "alt": "Share of the mass in the net in percent against the conversion from 0.3 to 1. It is zero up to 0.5, climbs steeply to 45 percent at 0.55 and to 70 percent at 0.6, and reaches 100 percent at the right end. Four simulated points lie on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.5pt" viewBox="0 0 367.61 169.5">
 <!-- figure m1-06-check-why-later from figs/M1/m1-06-check-why-later.py, function check_why_later; fig:gel-check-why-later -->
-<metadata id="m3-figure">{"name": "m1-06-check-why-later", "source": "figs/M1/m1-06-check-why-later.py", "function": "check_why_later", "labels": ["fig:gel-check-why-later"], "sha256": "1b1b95c4969047a4fc54328b41488e09268143fe354b94e1728e26472d6b5f39", "kind": "graph", "alt": "Pairs of marks for four mixtures D, E, F and G. Conversion at the gel point by the count and in the experiment: D 0.71 and 0.72. E 0.58 and 0.64. F 0.50 and 0.53. G 0.58 and 0.72."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-check-why-later", "source": "figs/M1/m1-06-check-why-later.py", "function": "check_why_later", "labels": ["fig:gel-check-why-later"], "sha256": "3e2f83758452389385f1722787656be21121d2aa915da391c3d5dedaf7513f07", "kind": "graph", "alt": "Pairs of marks for four mixtures D, E, F and G. Conversion at the gel point by the count and in the experiment: D 0.71 and 0.72. E 0.58 and 0.64. F 0.50 and 0.53. G 0.58 and 0.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-06-a-ring-wastes-a-link from figs/M1/m1-06-a-ring-wastes-a-link.py, function a_ring_wastes_a_link; fig:gel-a-ring-wastes-a-link -->
-<metadata id="m3-figure">{"name": "m1-06-a-ring-wastes-a-link", "source": "figs/M1/m1-06-a-ring-wastes-a-link.py", "function": "a_ring_wastes_a_link", "labels": ["fig:gel-a-ring-wastes-a-link"], "sha256": "35bf19f4baf4eb3d1f1096f8f3b0cd4494ecbe2da84bed9b1e8c66e86a2efe25", "kind": "structure", "alt": "Two panels with six units of three arms each and five links. Left: all six units are one tree with eight free arms. Right: five units are one molecule in which three units form a ring, and the sixth unit lies outside with three free arms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-a-ring-wastes-a-link", "source": "figs/M1/m1-06-a-ring-wastes-a-link.py", "function": "a_ring_wastes_a_link", "labels": ["fig:gel-a-ring-wastes-a-link"], "sha256": "cfc35716338a6a434320ce1718468c24eed76b7259cc2ec259bd30e63dfecaf0", "kind": "structure", "alt": "Two panels with six units of three arms each and five links. Left: all six units are one tree with eight free arms. Right: five units are one molecule in which three units form a ring, and the sixth unit lies outside with three free arms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,40 @@
+# M1, chapter 6. A tree of units with three arms, five generations around the unit in the middle. Each arm that leads outwards has one random number that never
+# changes, and it has a link when its number is below the conversion. The still picture is figs/M1/m1-06-tree-at-three-conversions.py.
+inputs:
+  - key: done
+    label: {en: "Conversion, percent of the arms", vi: "Độ chuyển hoá, phần trăm số tay"}
+    min: 20
+    max: 90
+    step: 2
+    start: 40
+readout:
+  - key: ways
+    label: {en: "Ways that lead on, as a mean", vi: "Số lối đi tiếp, trung bình"}
+    digits: 2
+  - key: together
+    label: {en: "Units joined to the middle", vi: "Số mắt nối với mắt ở giữa"}
+    digits: 0
+  - key: edge
+    label: {en: "Units at the edge of the picture", vi: "Số mắt ở rìa hình"}
+    digits: 0
+say:
+  below:
+    en: "Each link leads to less than one new link, as a mean. Every tree of this sort ends somewhere."
+    vi: "Trung bình mỗi liên kết dẫn tới chưa đầy một liên kết mới. Cây nào kiểu này rồi cũng dừng."
+  at:
+    en: "This is the gel point: one link leads to one new link, as a mean."
+    vi: "Đây là điểm gel: trung bình một liên kết dẫn tới một liên kết mới."
+  above:
+    en: "Each link leads to more than one new link, as a mean. Some trees never end."
+    vi: "Trung bình mỗi liên kết dẫn tới hơn một liên kết mới. Có những cây không bao giờ dừng."
+checks:
+  - in: {done: 20}
+    out: {ways: 0.4, together: 5, edge: 0, say: below}
+  - in: {done: 40}
+    out: {ways: 0.8, together: 6, edge: 0, say: below}
+  - in: {done: 50}
+    out: {ways: 1, together: 9, edge: 0, say: at}
+  - in: {done: 60}
+    out: {ways: 1.2, together: 36, edge: 11, say: above}
+  - in: {done: 90}
+    out: {ways: 1.8, together: 81, edge: 39, say: above}

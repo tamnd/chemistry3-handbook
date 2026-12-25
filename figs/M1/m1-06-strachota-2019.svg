@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-06-strachota-2019 from figs/M1/m1-06-strachota-2019.py, function strachota_2019; fig:gel-strachota-2019 -->
-<metadata id="m3-figure">{"name": "m1-06-strachota-2019", "source": "figs/M1/m1-06-strachota-2019.py", "function": "strachota_2019", "labels": ["fig:gel-strachota-2019"], "sha256": "fc7796572ccbe6240d19570befc5ffa084e817c48d49150819085a0e75fe88bb", "kind": "apparatus", "alt": "Left: a sample between two round plates, and a curved arrow at the upper one. Right: two curves against the time. The liquid part begins higher. The elastic part begins low and crosses it at 111 minutes, where the conversion is 0.66."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-strachota-2019", "source": "figs/M1/m1-06-strachota-2019.py", "function": "strachota_2019", "labels": ["fig:gel-strachota-2019"], "sha256": "57ef2652efba360082b2c64debc132b40b9d92e8a77e5ae81db67554b7f56bce", "kind": "apparatus", "alt": "Left: a sample between two round plates, and a curved arrow at the upper one. Right: two curves against the time. The liquid part begins higher. The elastic part begins low and crosses it at 111 minutes, where the conversion is 0.66."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

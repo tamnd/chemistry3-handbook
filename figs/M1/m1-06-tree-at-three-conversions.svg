@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-06-tree-at-three-conversions from figs/M1/m1-06-tree-at-three-conversions.py, function tree_at_three_conversions; fig:gel-tree-at-three-conversions -->
-<metadata id="m3-figure">{"name": "m1-06-tree-at-three-conversions", "source": "figs/M1/m1-06-tree-at-three-conversions.py", "function": "tree_at_three_conversions", "labels": ["fig:gel-tree-at-three-conversions"], "sha256": "a6348fe45ebd40215698cc924c35c595ed6aa721495aae493ab0993c776d7698", "kind": "particles", "alt": "The same round tree of 94 units three times. At p = 0.4 six dots around the middle are filled. At 0.5 nine dots are filled. At 0.6 thirty-six dots are filled, and eleven of them are at the edge."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-tree-at-three-conversions", "source": "figs/M1/m1-06-tree-at-three-conversions.py", "function": "tree_at_three_conversions", "labels": ["fig:gel-tree-at-three-conversions"], "sha256": "3d8be05a996449d35d1617ed1c6540411703867dc99bb59538d961d3365297bf", "kind": "particles", "alt": "The same round tree of 94 units three times. At p = 0.4 six dots around the middle are filled. At 0.5 nine dots are filled. At 0.6 thirty-six dots are filled, and eleven of them are at the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

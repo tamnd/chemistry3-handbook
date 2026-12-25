@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-06-opening-bubble-stands-still from figs/M1/m1-06-opening-bubble-stands-still.py, function opening_bubble_stands_still; fig:gel-opening-bubble-stands-still -->
-<metadata id="m3-figure">{"name": "m1-06-opening-bubble-stands-still", "source": "figs/M1/m1-06-opening-bubble-stands-still.py", "function": "opening_bubble_stands_still", "labels": ["fig:gel-opening-bubble-stands-still"], "sha256": "e300f1a5e690bcb14cb43ae4e3512b9b9a24c93cb6c467f063ed1160b9c18e86", "kind": "story", "alt": "Four glasses with a clear mixture, side by side. In the first one a bubble is near the bottom with a long arrow up. In the second and the third one it is higher, with shorter arrows. In the last one it hangs a little above the middle without an arrow, and thin lines through the whole mixture show a net."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-opening-bubble-stands-still", "source": "figs/M1/m1-06-opening-bubble-stands-still.py", "function": "opening_bubble_stands_still", "labels": ["fig:gel-opening-bubble-stands-still"], "sha256": "2f47ea0e982ed969f6623b9964d1e592a6855b07634b5fbfadf286f32c5ca86c", "kind": "story", "alt": "Four glasses with a clear mixture, side by side. In the first one a bubble is near the bottom with a long arrow up. In the second and the third one it is higher, with shorter arrows. In the last one it hangs a little above the middle without an arrow, and thin lines through the whole mixture show a net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

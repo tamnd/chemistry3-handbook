@@ -5,7 +5,7 @@ import copy
 import math
 import random
 
-from _m1_04 import FILL, GREY, MARK, ONE, THREE, TWO, WARM, WATER, WRONG, dot, graph, lines, page, panel, tint, words
+from _m1_04 import FILL, GREY, MARK, ONE, THREE, TWO, WARM, WATER, WRONG, cross, dot, graph, lines, page, panel, tint, words
 
 from chb.figlib import molecules
 from chb.figlib.tikz import Canvas
@@ -155,5 +155,5 @@ def marked(c, name, x, y, test, n, away=0.42, only=None, **kw):
     return d
 
 
-__all__ = ["DEEP", "FILL", "GREY", "MARK", "ONE", "THREE", "TWO", "WARM", "WATER", "WRONG", "arm", "closed", "critical", "dot", "glass", "go", "graph", "lattice", "lines", "loose", "marked",
+__all__ = ["DEEP", "FILL", "GREY", "MARK", "ONE", "THREE", "TWO", "WARM", "WATER", "WRONG", "arm", "closed", "critical", "cross", "dot", "glass", "go", "graph", "lattice", "lines", "loose", "marked",
            "mass_mean", "net", "number_mean", "numbers", "page", "panel", "parent", "place", "reached", "tint", "tree", "unit", "wavy", "words"]

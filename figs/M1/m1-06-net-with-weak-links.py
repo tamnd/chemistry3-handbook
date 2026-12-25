@@ -21,7 +21,7 @@ def net_with_weak_links(c):
     x = 4.6
     for j in range(3):
         y = 3.1 + 0.4 * j
-        c.path([*wavy((x + 0.2, y + 1.5 * (j - 1)), (x + 1.1, y), 0.1, 1.5), *wavy((x + 3.1, y), (x + 4.05, y + 1.5 * (1 - j)), 0.1, 1.5)], color=GREY, width=1.6)
+        c.path([*wavy((x + 0.2, y + 1.5 * (j - 1)), (x + 1.1, y), 0.1, 1.5), *wavy((x + 3.1, y), (x + 4.05, y + 1.5 * (j - 1)), 0.1, 1.5)], color=GREY, width=1.6)
     for j in range(2):
         for q in range(7):
             c.segment((x + 1.3 + 0.27 * q, 3.16 + 0.4 * j), (x + 1.3 + 0.27 * q, 3.44 + 0.4 * j), color=ONE, width=1.3, dash="dotted")

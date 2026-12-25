@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m1-06-line-or-tree from figs/M1/m1-06-line-or-tree.py, function line_or_tree; fig:gel-line-or-tree -->
-<metadata id="m3-figure">{"name": "m1-06-line-or-tree", "source": "figs/M1/m1-06-line-or-tree.py", "function": "line_or_tree", "labels": ["fig:gel-line-or-tree"], "sha256": "a68d9d1faaa40679c6c7b38b3d0e41396a33fef259170c9959e5cb15c42f1566", "kind": "structure", "alt": "Left: seven dots in a zigzag row, with one open end at each side. Right: seven dots with three arms each in a branched tree, with nine open ends all around it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-line-or-tree", "source": "figs/M1/m1-06-line-or-tree.py", "function": "line_or_tree", "labels": ["fig:gel-line-or-tree"], "sha256": "f0ddd6b05bd07d9bbf4632a27c9fb2c2cbd0117d8dfa81c14e94c55fb4f31644", "kind": "structure", "alt": "Left: seven dots in a zigzag row, with one open end at each side. Right: seven dots with three arms each in a branched tree, with nine open ends all around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

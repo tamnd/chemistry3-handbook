@@ -15,5 +15,4 @@ def balance_of_a_glue(c):
         c.path([f(a + (1 - a) * k / 100, critical(n, a + (1 - a) * k / 100)) for k in range(101)], color=ink, width=2.2, dash=dash)
         dot(c, f(a, 1), "circle", ink, 0.1)
         words(c, 10.55, f(1, critical(n, 1))[1], f"{'three' if n == 3 else 'four'} arms: {critical(n, 1):.2f}", ink, "right")
-    words(c, *f(0.22, 0.72), "no net", WRONG, "right")
-    words(c, *f(0.22, 0.66), "on this side", WRONG, "right")
+    words(c, *f(0.22, 0.47), "to the left of its dot a glue gets no net", WRONG, "right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-06-three-views-of-a-net from figs/M1/m1-06-three-views-of-a-net.py, function three_views_of_a_net; fig:gel-three-views-of-a-net -->
-<metadata id="m3-figure">{"name": "m1-06-three-views-of-a-net", "source": "figs/M1/m1-06-three-views-of-a-net.py", "function": "three_views_of_a_net", "labels": ["fig:gel-three-views-of-a-net"], "sha256": "7c008f461c9e8adf9b3df8128c477e44d9aa92ff0de35c1768c16897f1d0fabf", "kind": "three-views", "alt": "Three panels. What you see: a clear block on a bench. What you imagine: wavy chains that meet at dots, with one marked way from the left wall to the right wall. What you write: a square with the letter R in the middle and four wavy chains that go out from it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-three-views-of-a-net", "source": "figs/M1/m1-06-three-views-of-a-net.py", "function": "three_views_of_a_net", "labels": ["fig:gel-three-views-of-a-net"], "sha256": "fb3cb82b776f85aa27e1ccf9f312a0c5cabb170f7b59d7cb4b8026f38f12eb62", "kind": "three-views", "alt": "Three panels. What you see: a clear block on a bench. What you imagine: wavy chains that meet at dots, with one marked way from the left wall to the right wall. What you write: a square with the letter R in the middle and four wavy chains that go out from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m1-06-check-bond-or-weak from figs/M1/m1-06-check-bond-or-weak.py, function check_bond_or_weak; fig:gel-check-bond-or-weak -->
-<metadata id="m3-figure">{"name": "m1-06-check-bond-or-weak", "source": "figs/M1/m1-06-check-bond-or-weak.py", "function": "check_bond_or_weak", "labels": ["fig:gel-check-bond-or-weak"], "sha256": "85cb71ff12855bbeef0be29ca08ef46c85e83610eea35501bb498d014c314195", "kind": "graph", "alt": "How stiff a sample is, in factors of a thousand, against the temperature from 0 to 250 degrees. K is stiff, falls a little and drops to the bottom near 200 degrees. L is stiff, falls near 120 degrees to a flat part and stays there. M is soft and drops to the bottom at about 35 degrees. N is flat at a middle height from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-check-bond-or-weak", "source": "figs/M1/m1-06-check-bond-or-weak.py", "function": "check_bond_or_weak", "labels": ["fig:gel-check-bond-or-weak"], "sha256": "2fd221b0c5b91a6d4255eaaa832d7ce298be1c8e9ac3ce59e1a5da182b9b75b3", "kind": "graph", "alt": "How stiff a sample is, in factors of a thousand, against the temperature from 0 to 250 degrees. K is stiff, falls a little and drops to the bottom near 200 degrees. L is stiff, falls near 120 degrees to a flat part and stays there. M is soft and drops to the bottom at about 35 degrees. N is flat at a middle height from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

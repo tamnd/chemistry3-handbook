@@ -15,6 +15,6 @@ def count_the_arms(c):
     for k, (name, test, n, only, says, how) in enumerate(cells):
         x, y = 2.3 + 4.45 * (k % 3), 6.95 - 4.15 * (k // 3)
         panel(c, x - 2.15, y - 2.65, x + 2.15, y + 1.35)
-        marked(c, name, x, y - (0.12 if k == 2 else 0.15), test, n, only=only, bond=0.48 if k == 2 else 0.62)
+        marked(c, name, x, y - (0.07 if k == 2 else 0.15), test, n, only=only, bond=0.45 if k == 2 else 0.62)
         words(c, x, y - 1.75, says)
         words(c, x, y - 2.25, how, TWO)

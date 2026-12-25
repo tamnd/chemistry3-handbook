@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m1-06-one-molecule-as-large-as-a-bowling-ball from figs/M1/m1-06-one-molecule-as-large-as-a-bowling-ball.py, function one_molecule_as_large_as_a_bowling_ball; fig:gel-one-molecule-as-large-as-a-bowling-ball -->
-<metadata id="m3-figure">{"name": "m1-06-one-molecule-as-large-as-a-bowling-ball", "source": "figs/M1/m1-06-one-molecule-as-large-as-a-bowling-ball.py", "function": "one_molecule_as_large_as_a_bowling_ball", "labels": ["fig:gel-one-molecule-as-large-as-a-bowling-ball"], "sha256": "3e82a63f65b6691b7f98581f0f9b87be992fcd265807b1dc3201e8a44defdf45", "kind": "graph", "alt": "An axis for the molar mass in factors of a million, from 1 to ten to the thirtieth. Water stands at 18, a chain of a plastic bag at 100,000, a large molecule near the gel point between them and the ball, and the ball at three times ten to the twenty-seventh."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-one-molecule-as-large-as-a-bowling-ball", "source": "figs/M1/m1-06-one-molecule-as-large-as-a-bowling-ball.py", "function": "one_molecule_as_large_as_a_bowling_ball", "labels": ["fig:gel-one-molecule-as-large-as-a-bowling-ball"], "sha256": "beaa052c777feda5a3386af140e1fb44ccfd916b99ace8f10cc51302c9b8794e", "kind": "graph", "alt": "An axis for the molar mass in factors of a million, from 1 to ten to the thirtieth. Water stands at 18, a chain of a plastic bag at 100,000, a large molecule near the gel point between them and the ball, and the ball at three times ten to the twenty-seventh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

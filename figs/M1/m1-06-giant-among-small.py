@@ -37,7 +37,7 @@ def giant_among_small(c):
         c.label((1.1, y + 0.55), rf"p = {p:.2f}", pos="center")
         c.segment((2.1, y - 0.12), (13.1, y - 0.12), color=GREY, width=0.8)
         for j, n in enumerate(big):
-            s = 0.04 * math.sqrt(n)
+            s = 0.034 * math.sqrt(n)
             x = 3.6 + 1.0 * (j - 1) + 1.15 if j else 3.1
             c.polygon([(x - s / 2, y), (x + s / 2, y), (x + s / 2, y + s), (x - s / 2, y + s)], fill=TWO if j == 0 else ONE, color=None, layer=FILL)
             words(c, x, y - 0.4, str(n), TWO if j == 0 else "ink")

@@ -1,6 +1,6 @@
 """M1, Chapter 6, fig:gel-what-flows. Three glasses on their sides."""
 
-from _m1_06 import FILL, GREY, TWO, lattice, loose, mass_mean, net, page, tint, words
+from _m1_06 import FILL, GREY, TWO, lines, lattice, loose, mass_mean, net, page, tint, words
 
 from chb.figlib import FULL, figure
 
