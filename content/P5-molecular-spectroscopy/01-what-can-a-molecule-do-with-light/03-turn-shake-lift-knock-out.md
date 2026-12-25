@@ -77,7 +77,7 @@ Now lay the stick of the last section beside the three ladders. It is 207 cm⁻�
 A hundred molecules of CO at 298 K on the three ladders. On the ladder of turning they are spread out. On the ladders of shaking and of the electrons all hundred stand on the lowest step. Computed from the constants of [@huberherzberg2026].
 :::
 
-This explains a thing that you have seen already. The comb of carbon monoxide has 48 teeth, but the molecule makes only one step of shaking. Why not one line? The packet that shakes the molecule changes its turning at the same time. A packet of 2172.76 cm⁻¹ is 2143.27 for the shaking and 29.49 for faster turning. The molecules begin on twenty different steps of the turning ladder, so there are many different packets that fit. Each tooth of the comb belongs to molecules with one speed of turning.
+This explains a thing that you have seen already. The comb of carbon monoxide has more than fifty teeth, but the molecule makes only one step of shaking. Why not one line? The packet that shakes the molecule changes its turning at the same time. A packet of 2172.76 cm⁻¹ is 2143.27 for the shaking and 29.49 for faster turning. The molecules begin on twenty different steps of the turning ladder, so there are many different packets that fit. Each tooth of the comb belongs to molecules with one speed of turning.
 
 The rule is general. **A large packet does its large job and the small ones as well.** Light that shakes a molecule also changes its turning. Light that lifts an electron changes the shaking and the turning too, and this makes the bands of Chapter 8 so rich. It never goes the other way: no packet of microwaves will shake a bond, and no hundred of them will.
 

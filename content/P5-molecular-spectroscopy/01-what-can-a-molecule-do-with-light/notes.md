@@ -14,7 +14,7 @@ Albert Einstein needed the light that comes by itself and the light that light c
 
 ## Loose ends
 
-- *One photon at a time.* All of this chapter holds for lamps. In strong laser light a molecule can take two or more photons in one step, and then the sum must fit. The light that Raman saw is another case with two photons, and Chapter 6 has it.
+- *One photon at a time.* All of this chapter holds for lamps. In strong laser light a molecule can take two or more photons in one step, and then the sum must fit. The light that Raman saw is another case with two photons, and Chapter 7 has it.
 - *Einstein's box had more in it.* We took one single state below and one above. With several states of the same energy the two numbers $B$ and $B'$ differ by the ratio of the counts of states. The rule $B = B'$ is for one state with one state.
 - *Which $A$?* The absorbance and the coefficient of Einstein have the same letter in all books. Here the coefficient has two indices, $A_{ul}$. In the derivation we left them out, because there is no absorbance on that page.
 - *No scale for the depth.* The strips of 1960 give places and no depths. Where a figure of this chapter needs depths, they are calculated from the constants of the molecule, and the caption says so.

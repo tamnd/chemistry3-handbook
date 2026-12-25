@@ -58,7 +58,7 @@ Now the axis that lies. It may have nanometres, micrometres, wavenumbers, gigahe
 - In an infrared spectrum of practice the wavenumbers run from right to left, from 4000 on the left to 400 on the right. So rich photons are on the left here too. The first machines had a scale of wavelengths, and nobody wanted to turn the old pictures round.
 
 ::: figure fig:wlt-axis-that-runs-backwards {fig=p5-01-axis-that-runs-backwards width=1}
-The comb of carbon monoxide on three axes, with an arrow that points to more energy. Above, over the wavelength. In the middle, over the wavenumber from right to left, as in practice. Below, over the wavenumber from left to right, as in the pictures of this volume that explain a law. The places are measured [@plyler1960], and the depths are calculated.
+The comb of carbon monoxide on three axes, with an arrow that points to more energy. Above, over the wavelength. In the middle, over the wavenumber from right to left, as in practice. Below, over the wavenumber from left to right, as in the pictures of this volume that explain a law. The places are measured [@plyler1960], and the depths and nine places that the table leaves out are calculated.
 :::
 
 In this volume each axis of this kind has an arrow with the words "more energy". Other books do not have it, so draw it in, with a pencil.
@@ -84,7 +84,7 @@ Not each spectrum needs an empty run. A lamp or a flame is measured by its own l
 Now read. Here are four spectra of carbon monoxide, one for each job.
 
 ::: figure fig:wlt-four-spectra {fig=p5-01-four-spectra-one-page width=1}
-The four jobs of one molecule, each with the axes of its own trade. The lines of turning are computed from the constants, the places of the comb are measured [@plyler1960], and the far ultraviolet steps and the three energies of the lost electron are drawn from the constants and values of [@nistwebbookco2026]. The heights are drawn, not measured.
+The four jobs of one molecule, each with the axes of its own trade. The lines of turning are computed from the constants, the places of the comb are measured [@plyler1960] but for nine that are calculated, and the far ultraviolet steps and the three energies of the lost electron are drawn from the constants and values of [@nistwebbookco2026]. The heights are drawn, not measured.
 :::
 
 *The first one* has gigahertz below. The lines stand up and have equal distances of 115 GHz. That is 3.845 cm⁻¹, so the molecule turns. Rich photons are on the right.

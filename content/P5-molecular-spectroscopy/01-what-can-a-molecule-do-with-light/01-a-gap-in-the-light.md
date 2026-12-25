@@ -69,7 +69,7 @@ In 1960 four people at the National Bureau of Standards of the United States pub
 :::
 
 ::: figure fig:wlt-co-line-by-line {fig=p5-01-co-line-by-line width=1}
-Carbon monoxide, measured. The upper curve is one of the four strips of the pen, traced from the printed page. Light that is missing makes the pen go down. The marks below are all 48 lines of the table. The report prints no scale for the depth, so read only the places. Data: [@plyler1960].
+Carbon monoxide, measured. The upper curve is one of the four strips of the pen, traced from the printed page. Light that is missing makes the pen go down. The orange marks below are all 48 lines of the table. The nine grey ones are teeth that the table leaves out, and their places are calculated. The report prints no scale for the depth, so read only the places. Data: [@plyler1960].
 :::
 
 Take a quiet minute with @fig:wlt-co-line-by-line. The gaps are nearly evenly spaced, by about 4. *Nearly:* on the left they are a little farther apart than on the right. In the middle, near 2143, one tooth is missing. Some gaps are deep and some shallow, and the deepest ones are not in the middle. Between the large teeth of the strip you see small ones, and they have a comb of their own.

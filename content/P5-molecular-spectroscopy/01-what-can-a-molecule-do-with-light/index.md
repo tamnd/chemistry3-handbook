@@ -3,7 +3,7 @@ title: What Can a Molecule Do with Light?
 ---
 
 ::: figure fig:wlt-opening-tube-and-comb {fig=p5-01-opening-tube-and-comb width=1}
-Light goes through a tube, and a grating lays it out by its colour on a strip. Above, the tube is empty. Below, a clear gas is in it. The light is infrared, so the strips are drawn in grey. The places of the gaps are measured [@plyler1960]. Their depths are calculated.
+Light goes through a tube, and a grating lays it out by its colour on a strip. Above, the tube is empty. Below, a clear gas is in it. The light is infrared, so the strips are drawn in grey. The places of the gaps are measured [@plyler1960], and nine that the table leaves out are calculated. The depths are calculated too.
 :::
 
 A lamp shines through a glass tube. Behind the tube a grating spreads the light out by its colour, and it falls on a long strip. The tube is empty, and the strip is even from one end to the other.
