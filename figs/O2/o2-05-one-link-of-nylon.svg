@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-05-one-link-of-nylon from figs/O2/o2-05-one-link-of-nylon.py, function nylon; fig:acy-nylon -->
-<metadata id="m3-figure">{"name": "o2-05-one-link-of-nylon", "source": "figs/O2/o2-05-one-link-of-nylon.py", "function": "nylon", "labels": ["fig:acy-nylon"], "sha256": "62c4939552140c49b87108569121b91f14b12331b0088841fbf0bbd851b8e933", "kind": "structure", "alt": "A zigzag chain. From the left: a C=O, four CH2 groups and a second C=O make the first unit, with six carbon atoms. Then comes a nitrogen atom with a hydrogen atom, six CH2 groups and another nitrogen atom: the second unit, also with six carbon atoms. The bond between the second C=O and the first nitrogen atom is marked as the link. Dots on both sides say that the chain goes on."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-one-link-of-nylon", "source": "figs/O2/o2-05-one-link-of-nylon.py", "function": "nylon", "labels": ["fig:acy-nylon"], "sha256": "acfb8bf7f85f19b4345c7d176973d7b85246ecdb9026bb6b1b74df75cdadb5e9", "kind": "structure", "alt": "A zigzag chain. From the left: a C=O, four CH2 groups and a second C=O make the first unit, with six carbon atoms. Then comes a nitrogen atom with a hydrogen atom, six CH2 groups and another nitrogen atom: the second unit, also with six carbon atoms. The bond between the second C=O and the first nitrogen atom is marked as the link. Dots on both sides say that the chain goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.87pt" height="140.47pt" viewBox="0 0 345.87 140.47">
 <!-- figure i1-07-problem-borohydride from figs/I1/i1-07-problems.py, function three; fig:bor-problem-borohydride -->
-<metadata id="m3-figure">{"name": "i1-07-problem-borohydride", "source": "figs/I1/i1-07-problems.py", "function": "three", "labels": ["fig:bor-problem-borohydride"], "sha256": "d292a4dc153b845a13a038024bdc76ff5af04834248ec518c8b6dd49b8043eab", "kind": "structure", "alt": "Three drawings of a boron atom with four hydrogen atoms and a minus sign. A: four plain lines in a cross. B: the same cross with a pair of dots at boron. C: two plain lines, one wedge and one broken line."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-problem-borohydride", "source": "figs/I1/i1-07-problems.py", "function": "three", "labels": ["fig:bor-problem-borohydride"], "sha256": "2306dc1980b9f9a83ba819be020f6fb158a55969686aa821d6da2f7213b3850e", "kind": "structure", "alt": "Three drawings of a boron atom with four hydrogen atoms and a minus sign. A: four plain lines in a cross. B: the same cross with a pair of dots at boron. C: two plain lines, one wedge and one broken line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

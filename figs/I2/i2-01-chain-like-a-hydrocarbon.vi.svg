@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure i2-01-chain-like-a-hydrocarbon from figs/I2/i2-01-chain-like-a-hydrocarbon.py, function chain_like_a_hydrocarbon; fig:wer-hydrocarbon -->
-<metadata id="m3-figure">{"name": "i2-01-chain-like-a-hydrocarbon", "source": "figs/I2/i2-01-chain-like-a-hydrocarbon.py", "function": "chain_like_a_hydrocarbon", "labels": ["fig:wer-hydrocarbon"], "sha256": "5c14446b66c3fa81fb27b12ff8c1a1ec5c3b8010e9696d88f56416ecccfe1616", "kind": "structure", "sidecar": "1c023336f145ee5a1bca954f564df3905ee9d90f5caa0baf40586f0f725672a2", "alt": "Two chains of the same form. Above, four groups CH2 in a row with a CH3 at each end. Below, four groups NH3 in a row between a cobalt at the left and a chlorine at the right. Each group in the row has one line to the left and one to the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-chain-like-a-hydrocarbon", "source": "figs/I2/i2-01-chain-like-a-hydrocarbon.py", "function": "chain_like_a_hydrocarbon", "labels": ["fig:wer-hydrocarbon"], "sha256": "1ea6e8fb511dd3aeea4c689e32547ba0a9f1e02015ba6d948df3245fe4c4fda0", "kind": "structure", "sidecar": "1c023336f145ee5a1bca954f564df3905ee9d90f5caa0baf40586f0f725672a2", "alt": "Two chains of the same form. Above, four groups CH2 in a row with a CH3 at each end. Below, four groups NH3 in a row between a cobalt at the left and a chlorine at the right. Each group in the row has one line to the left and one to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

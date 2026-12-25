@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o2-02-pull-the-water-away from figs/O2/o2-02-pull-the-water-away.py, function pull; fig:add-pull-water -->
-<metadata id="m3-figure">{"name": "o2-02-pull-the-water-away", "source": "figs/O2/o2-02-pull-the-water-away.py", "function": "pull", "labels": ["fig:add-pull-water"], "sha256": "e9fe98aff3e79e5e44de1ca4c78ef6f2adcb75619215428616b717bdfacdb598", "kind": "particles", "sidecar": "df33d3773ea1b272a02801285300a7d4c01ae1faf6c6322710c1351d36ef00a0", "alt": "Two boxes with one hundred dots each. Left, all the water stays: 49 full dots are acetal, and 49 blue drops of water are beside them. Right, nine of ten water molecules are caught: 73 dots are acetal, 7 drops of water are free, and 66 are in a net."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-pull-the-water-away", "source": "figs/O2/o2-02-pull-the-water-away.py", "function": "pull", "labels": ["fig:add-pull-water"], "sha256": "dc832a13be0bf69600409956691b92a4971f2fee8a1b2093657bda364c7bb32e", "kind": "particles", "sidecar": "df33d3773ea1b272a02801285300a7d4c01ae1faf6c6322710c1351d36ef00a0", "alt": "Two boxes with one hundred dots each. Left, all the water stays: 49 full dots are acetal, and 49 blue drops of water are beside them. Right, nine of ten water molecules are caught: 73 dots are acetal, 7 drops of water are free, and 66 are in a net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
