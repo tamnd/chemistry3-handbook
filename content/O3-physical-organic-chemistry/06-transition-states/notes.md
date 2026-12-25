@@ -34,4 +34,4 @@ When you open another text on this subject, look for a table of $\Delta H^\ddagg
 2. Two groups measure the same reaction. One finds 60 kJ/mol and $-90$ J/(mol K), the other one 66 kJ/mol and $-70$ J/(mol K). Must one of them be wrong?
 3. "The reaction has a low entropy of activation, therefore it is an S~N~2 reaction." What would you like to see before you agree?
 
-And one thing to show, and it needs only a sheet of card. Bend it so that it falls to the left and to the right and rises to the front and to the back. Lay a small ball in the middle. Let a friend tilt it a little, first along the way down and then across it, and say each time where the lowest or the highest point has gone.
+And one thing to show, and it needs only a sheet of card. Bend it so that it falls to the left and to the right and rises to the front and to the back. Lay a small ball in the middle. Let a friend tilt it a little, first along the way down and then across it, and say each time where the lowest or the highest point has gone. The small ball is not for a child under six, and it goes away afterwards.

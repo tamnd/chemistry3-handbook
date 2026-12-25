@@ -6,7 +6,7 @@ title: Transition States
 One reaction, asked twice. On the left somebody has warmed the flask, and on the right somebody has pressed it. Maleic anhydride with 9,10-dimethylanthracene in toluene. Data from Kiselev [@kiselev2013].
 :::
 
-Two molecules in a warm liquid become one. A chemist measures how fast. First she warms the flask, and then she presses it, harder than the deepest sea. She gets two rows of points, and each row lies nearly on a line (@fig:tsx-opening-two-lines). (The first of the two substances burns the skin and the eyes [@pubchem2026]. We need only its numbers.)
+Two molecules in a warm liquid become one. A chemist measures how fast. First she warms the flask, and then she presses it, harder than the deepest sea. She gets two rows of points, and each row lies nearly on a line (@fig:tsx-opening-two-lines). (Maleic anhydride burns the skin and the eyes, and its dust can cause asthma. Toluene catches fire easily, and its vapour makes people dizzy [@pubchem2026]. We need only their numbers.)
 
 Then she puts down her pencil and says: "The transition state is tight, and it is smaller than the two molecules that it came from."
 

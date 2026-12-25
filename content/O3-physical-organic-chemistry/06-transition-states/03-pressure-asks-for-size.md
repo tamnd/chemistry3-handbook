@@ -89,7 +89,7 @@ There is a surprise as well. When the reaction is complete, the volume has falle
 
 ## Who presses so hard? {#sec:tsx-who-presses}
 
-The deepest place in the sea has a little over 100 MPa. More than that is made by a few laboratories, with machines and with people who have learned it. The sample is a few drops, and the steel around it is thick.
+The deepest place in the sea has a little over 100 MPa. More than that is made by a few laboratories, with machines and with people who have learned it. The sample is a few drops, and the vessel around it is thick. If such a vessel breaks, it can hurt the people beside it badly. So this is work only for those who have been trained for it.
 
 ::: figure fig:tsx-how-high-pressure-is-made {fig=o3-06-how-high-pressure-is-made width=1}
 The idea in one line. A pump presses on oil, the oil presses on a small cell with the liquid, and light shines through to count the molecules that are left. Only a sketch of the idea.

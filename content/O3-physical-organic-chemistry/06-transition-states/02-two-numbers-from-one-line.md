@@ -9,7 +9,7 @@ You warm the flask in five steps and measure five rate constants. One of them wo
 Volume P4 has drawn the line of Eyring for a gas (@eq:pas-line). Plot $\ln(k/T)$ against $1/T$. The slope is $-\Delta H^\ddagger/R$. The height at $1/T = 0$ is $23.76 + \Delta S^\ddagger/R$. Here the same line serves an old friend.
 
 ::: example ex:tsx-chloride (*tert*-Butyl chloride in ethanol with water)
-*What we want.* The enthalpy and the entropy of the pass, on the way to the cation. (*tert*-Butyl chloride is a liquid that catches fire easily [@pubchem2026]. We only read a table.)
+*What we want.* The enthalpy and the entropy of the pass, on the way to the cation. (*tert*-Butyl chloride and ethanol are liquids that catch fire easily [@pubchem2026]. We only read a table.)
 
 *What we have.* Five constants in ethanol with water, 80 percent ethanol [@nbs1951].
 
@@ -40,7 +40,7 @@ Two passes. On the left two partners share one carbon atom, and all must fit. On
 :::
 
 ::: example ex:tsx-ester (What the entropy costs)
-Ethyl benzoate reacts with hydroxide in acetone with water. (Sodium hydroxide burns the skin and the eyes badly [@pubchem2026].) The constants are $3.02 \times 10^{-4}$, $1.27 \times 10^{-3}$, $2.87 \times 10^{-3}$ and $9.56 \times 10^{-3}$ L/(mol s) at 0, 15, 25 and 40 °C [@nbs1951].
+Ethyl benzoate reacts with hydroxide in acetone with water. (Sodium hydroxide burns the skin and the eyes badly, and acetone catches fire easily [@pubchem2026].) The constants are $3.02 \times 10^{-4}$, $1.27 \times 10^{-3}$, $2.87 \times 10^{-3}$ and $9.56 \times 10^{-3}$ L/(mol s) at 0, 15, 25 and 40 °C [@nbs1951].
 
 *The line* gives $\Delta H^\ddagger = 58.8 \pm 0.6$ kJ/mol and $\Delta S^\ddagger = -96 \pm 2$ J/(mol K), with 1 mol/L as the standard.
 
