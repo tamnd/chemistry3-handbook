@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure i2-09-problem-thiourea-again from figs/I2/i2-09-problem-thiourea-again.py, function thiourea; fig:hsb-thiourea -->
-<metadata id="m3-figure">{"name": "i2-09-problem-thiourea-again", "source": "figs/I2/i2-09-problem-thiourea-again.py", "function": "thiourea", "labels": ["fig:hsb-thiourea"], "sha256": "38833ad35a255de6286945c1cdc1ce44723fc933ba651ae3ea6cf9578d4d10ee", "kind": "structure", "alt": "The molecule thiourea: a carbon atom with a double bond to sulfur and two NH2 groups. Rings mark the sulfur atom and the two nitrogen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-problem-thiourea-again", "source": "figs/I2/i2-09-problem-thiourea-again.py", "function": "thiourea", "labels": ["fig:hsb-thiourea"], "sha256": "4a381e3569d2513bd13ce2a56e09f053b5e131125c98234f4334f454facb4db5", "kind": "structure", "alt": "The molecule thiourea: a carbon atom with a double bond to sulfur and two NH2 groups. Rings mark the sulfur atom and the two nitrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

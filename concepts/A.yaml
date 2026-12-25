@@ -718,13 +718,13 @@
     vi: hiệu suất lượng tử
   forms:
     en: [quantum yields]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/02-light-on-loan
   prerequisites: [fluorescence, photon]
 - id: quenching
   term:
     en: quenching
     vi: sự dập tắt huỳnh quang
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, quantum-yield]
 - id: inner-filter-effect
   term:
@@ -732,7 +732,7 @@
     vi: hiệu ứng lọc nội
   forms:
     en: [inner filter effects]
-  home: A3/05-molecules-that-absorb-and-glow
+  home: A3/05-molecules-that-absorb-and-glow/04-when-a-glow-lies
   prerequisites: [fluorescence, beer-lambert-law]
 - id: atomic-absorption-spectrometry
   term:
@@ -792,13 +792,13 @@
     vi: giao thoa kế
   forms:
     en: [interferometers]
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/01-two-mirrors
   prerequisites: [interferogram]
 - id: raman-scattering
   term:
     en: Raman scattering
     vi: sự tán xạ Raman
-  home: A3/07-infrared-and-raman-instruments
+  home: A3/07-infrared-and-raman-instruments/04-light-that-changed
   prerequisites: [infrared-spectrum, photon]
 - id: eluent
   term:
@@ -806,7 +806,7 @@
     vi: dung môi rửa giải
   forms:
     en: [eluents]
-  home: A3/08-paper-and-thin-layers
+  home: A3/08-paper-and-thin-layers/01-go-and-stop
   prerequisites: [mobile-phase]
 - id: gas-chromatography
   term:
@@ -860,19 +860,19 @@
     vi: máy đo phổ khối lượng
   forms:
     en: [mass spectrometers]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [molecular-ion, mass-resolving-power]
 - id: electron-ionization
   term:
     en: electron ionization
     vi: ion hoá bằng electron
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer, molecular-ion]
 - id: electrospray
   term:
     en: electrospray
     vi: phun điện tích
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: quadrupole
   term:
@@ -880,7 +880,7 @@
     vi: bộ lọc tứ cực
   forms:
     en: [quadrupoles]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/02-the-saddle-that-turns
   prerequisites: [mass-spectrometer]
 - id: time-of-flight
   term:
@@ -888,13 +888,13 @@
     vi: thời gian bay
   forms:
     en: [times of flight]
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/03-a-race
   prerequisites: [mass-spectrometer]
 - id: vacuum
   term:
     en: vacuum
     vi: chân không
-  home: A3/10-mass-spectrometers
+  home: A3/10-mass-spectrometers/01-an-ion-in-an-empty-room
   prerequisites: [mass-spectrometer]
 - id: ion-selective-electrode
   term:

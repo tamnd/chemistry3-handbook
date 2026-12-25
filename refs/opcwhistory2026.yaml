@@ -1,0 +1,11 @@
+key: opcwhistory2026
+type: web
+title: "History"
+publisher: "Organisation for the Prohibition of Chemical Weapons, The Hague"
+year: 2026
+url: https://www.opcw.org/about-us/history
+accessed: 2026-12-24
+open: true
+note: "The page has no year in its text, so the year is the year of reading."
+uses:
+  F6/12: "More than 90,000 soldiers killed by gas in the war, and what the protocol of 1925 did not ban."

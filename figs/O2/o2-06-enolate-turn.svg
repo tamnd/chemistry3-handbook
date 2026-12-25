@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o2-06-enolate-turn from figs/O2/o2-06-enolate-turn.py, function ion; fig:alp-enolate-turn -->
-<metadata id="m3-figure">{"name": "o2-06-enolate-turn", "source": "figs/O2/o2-06-enolate-turn.py", "function": "ion", "labels": ["fig:alp-enolate-turn"], "sha256": "eb5077bfd0576f4988d56bb2ff6540e446320d4c0f7c46782a57f68db6032da4", "kind": "molecule-3d", "alt": "The flat enolate of ethanal two times, seen from a little above. Left, a pale skin round each heavy atom for the extra charge: large and red at oxygen, small and blue at carbon, middle and red at the alpha carbon. Right, the highest filled cloud: a ball above and one below each atom. The balls at the alpha carbon are the largest, those at oxygen are smaller, and those in the middle are small."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-enolate-turn", "source": "figs/O2/o2-06-enolate-turn.py", "function": "ion", "labels": ["fig:alp-enolate-turn"], "sha256": "2797278ad77ddab3c8b7a42c0fb41785472c913ec0386a51507c021645404bf5", "kind": "molecule-3d", "alt": "The flat enolate of ethanal two times, seen from a little above. Left, a pale skin round each heavy atom for the extra charge: large and red at oxygen, small and blue at carbon, middle and red at the alpha carbon. Right, the highest filled cloud: a ball above and one below each atom. The balls at the alpha carbon are the largest, those at oxygen are smaller, and those in the middle are small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
