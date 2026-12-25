@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-09-who-can-fly from figs/A3/a3-09-who-can-fly.py, function draw; fig:clm-who-can-fly -->
-<metadata id="m3-figure">{"name": "a3-09-who-can-fly", "source": "figs/A3/a3-09-who-can-fly.py", "function": "draw", "labels": ["fig:clm-who-can-fly"], "sha256": "627a91f2cae4fdb44aa3c2ca2421bd965e2883e8b5ae534672480645dd2cfeaf", "kind": "drawing", "alt": "A table with three columns. Flies in a warm oven: air, the scents of bananas, 142 degrees, apples, 171 degrees, oranges, 178 degrees, and lemons, 229 degrees. Either way: water, caffeine, benzoic acid. Goes with a liquid: sugar, table salt, quinine, a food colour, each with its reason."}</metadata>
+<metadata id="m3-figure">{"name": "a3-09-who-can-fly", "source": "figs/A3/a3-09-who-can-fly.py", "function": "draw", "labels": ["fig:clm-who-can-fly"], "sha256": "6d9b621c9f7d2c6c4a8d7b126ab419ef175a9dcf377a9cf65ca43630c0d166d8", "kind": "drawing", "alt": "A table with three columns. Flies in a warm oven: air, the scents of bananas, 142 degrees, apples, 171 degrees, oranges, 178 degrees, and lemons, 229 degrees. Either way: water, caffeine, benzoic acid. Goes with a liquid: sugar, table salt, quinine, a food colour, each with its reason."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -480,36 +480,33 @@
 <use xlink:href="#glyph-0-2" x="283.115" y="125.664"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="259.336" y="138.749"/>
-<use xlink:href="#glyph-0-8" x="263.743" y="138.749"/>
+<use xlink:href="#glyph-0-23" x="259.336" y="138.749"/>
+<use xlink:href="#glyph-0-5" x="266.398" y="138.749"/>
+<use xlink:href="#glyph-0-27" x="270.484" y="138.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="267.006" y="138.749"/>
-<use xlink:href="#glyph-0-5" x="271.002" y="138.749"/>
-<use xlink:href="#glyph-0-35" x="275.087" y="138.749"/>
-<use xlink:href="#glyph-0-3" x="279.664" y="138.749"/>
+<use xlink:href="#glyph-0-13" x="277.322" y="138.749"/>
+<use xlink:href="#glyph-0-8" x="281.729" y="138.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-34" x="285.376" y="138.749"/>
-<use xlink:href="#glyph-0-19" x="290.123" y="138.749"/>
+<use xlink:href="#glyph-0-2" x="284.992" y="138.749"/>
+<use xlink:href="#glyph-0-5" x="288.988" y="138.749"/>
+<use xlink:href="#glyph-0-35" x="293.073" y="138.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="296.998" y="138.749"/>
-<use xlink:href="#glyph-0-11" x="301.083" y="138.749"/>
+<use xlink:href="#glyph-0-34" x="299.876" y="138.749"/>
+<use xlink:href="#glyph-0-19" x="304.623" y="138.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="306.143" y="138.749"/>
-<use xlink:href="#glyph-0-11" x="308.565" y="138.749"/>
-<use xlink:href="#glyph-0-3" x="311.39" y="138.749"/>
+<use xlink:href="#glyph-0-26" x="311.497" y="138.749"/>
+<use xlink:href="#glyph-0-25" x="318.175" y="138.749"/>
+<use xlink:href="#glyph-0-2" x="322.984" y="138.749"/>
+<use xlink:href="#glyph-0-4" x="326.98" y="138.749"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-23" x="317.111" y="138.749"/>
-<use xlink:href="#glyph-0-2" x="324.173" y="138.749"/>
-<use xlink:href="#glyph-0-20" x="328.169" y="138.749"/>
-<use xlink:href="#glyph-0-11" x="330.529" y="138.749"/>
-<use xlink:href="#glyph-0-1" x="333.354" y="138.749"/>
-<use xlink:href="#glyph-0-4" x="335.776" y="138.749"/>
-<use xlink:href="#glyph-0-9" x="340.622" y="138.749"/>
+<use xlink:href="#glyph-0-25" x="334.06" y="138.749"/>
+<use xlink:href="#glyph-0-6" x="338.869" y="138.749"/>
+<use xlink:href="#glyph-0-11" x="343.375" y="138.749"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="259.336" y="163.845"/>

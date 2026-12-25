@@ -38,6 +38,6 @@ def draw(c):
 
 
     way([(3, 0)], 12.6, FIRST, "solid")
-    way([(2, 0), (1, 1.4 + 3.5 * a), (2, 1.4 + 6.5 * a)], 10.9, SECOND, "densely dashed")
+    way([(2, 0), (1, 1.4 + 3.5 * a), (2, 1.4 + 4.5 * a)], 10.9, SECOND, "densely dashed")
     way([(0, 0), (1, 1.4 + 2 * a), (0, 1.4 + 3 * a), (1, 1.4 + 5 * a), (0, 1.4 + 6 * a)], 9.2, THIRD, "densely dotted")
     words(c, 0.7, 6.3, "one time, three ways, and three places", pos="right")

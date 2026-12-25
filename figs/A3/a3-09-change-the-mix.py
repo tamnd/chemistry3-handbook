@@ -14,7 +14,8 @@ def draw(c):
     page(c, FULL, H)
     for k, name in enumerate(("one mixture", "more and more methanol")):
         y = 5.75 - 4.0 * k
-        f = plot(c, (0.8, y, 12.9, y + 2.2), (0, 20), (0, 1.15), range(0, 21, 5), x="minutes" if k else "")
+        f = plot(c, (0.8, y, 12.9, y + 2.2), (0, 20), (0, 1.15), range(0, 21, 5))
+        words(c, 12.9, y + 0.3, "minutes", "mutedtext", "left")
         ts = (1.8, 2.15, 2.7, 5.2, 9.6, 17.0) if k == 0 else (2.1, 4.3, 6.4, 9.3, 11.8, 14.6)
         for j in range(40):
             g = 0.3 if k == 0 else min(0.95, 0.08 + 0.9 * max(0, j - 3) / 30)

@@ -11,13 +11,13 @@ H = 2.9
             "made of a hundred thousand such times.")
 def draw(c):
     page(c, FULL, H)
-    rng = np.random.default_rng(12)
+    rng = np.random.default_rng(41)
     stops = 200
     rest = lambda n: 1.5 + rng.gamma(rng.poisson(stops, n), 3.5 / stops)
     few, many = rest(10), rest(100000)
     f = plot(c, (0.9, 1.35, 12.9, 4.4), (3.5, 6.5), (0, 1.15), (3.5, 4, 4.5, 5, 5.5, 6, 6.5), x="time of arrival in minutes")
-    n, e = np.histogram(many, 60, (3.5, 6.5))
-    pts = [spot(f, (e[k] + e[k + 1]) / 2, n[k] / n.max()) for k in range(60)]
+    n, e = np.histogram(many, 40, (3.5, 6.5))
+    pts = [spot(f, (e[k] + e[k + 1]) / 2, n[k] / n.max()) for k in range(40)]
     c.polygon([(pts[0][0], 1.35), *pts, (pts[-1][0], 1.35)], fill=tint(FIRST, 0.75), color=None, layer=UNDER)
     c.path(pts, color=FIRST, width=1.6)
     words(c, 1.2, 3.8, "a hundred thousand molecules", FIRST, "right")

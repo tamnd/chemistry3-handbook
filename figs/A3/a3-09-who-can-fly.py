@@ -15,7 +15,7 @@ def draw(c):
     cols = ((0.2, "flies in an oven", EXTRA, (("air", "is a gas"), ("scent of bananas", "142 °C"), ("scent of apples", "171 °C"),
               ("scent of oranges", "178 °C"), ("scent of lemons", "229 °C"))),
             (4.65, "either way", GREY, (("water", "100 °C"), ("caffeine", "178 °C, from the solid"), ("benzoic acid", "249 °C"))),
-            (9.1, "goes with a liquid", FIRST, (("sugar", "breaks up first"), ("table salt", "1465 °C"), ("quinine", "breaks up at its melting"),
+            (9.1, "goes with a liquid", FIRST, (("sugar", "breaks up first"), ("table salt", "1465 °C"), ("quinine", "may break up when hot"),
               ("a food colour", "is a salt"))))
     for x, name, ink, rows in cols:
         box(c, x, 0.2, x + 4.15, 7.5, ink, 0.94, 1.1)
