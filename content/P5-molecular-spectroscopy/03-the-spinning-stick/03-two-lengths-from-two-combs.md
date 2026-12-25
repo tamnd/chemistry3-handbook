@@ -23,7 +23,7 @@ If $I$ is fixed, a longer O-C must be paid with a shorter C-S. All the pairs tha
 A few in a hundred sulfur atoms are ³⁴S. In a molecule with this atom the electrons are the same, so both bonds have the same length. But the moment is different. That gives a second curve, and the two curves cross (@fig:rgd-crossing).
 
 ::: figure fig:rgd-crossing {fig=p5-03-crossing-lines-of-ocs width=1}
-Each isotope gives one curve of possible pairs. The curve of the common molecule and the one with ³⁴S cross at 116.3 and 156.0 pm. They have nearly the same slope, so a small shift of one curve moves the crossing far. Calculated from measured constants [@nisttriatomic].
+Each isotope gives one curve of possible pairs. Left, the curves of the common molecule and of the one with ³⁴S lie on top of each other. Right, one curve minus the other, much enlarged: they cross at 116.3 pm for O-C, and that is 156.0 pm for C-S. The slopes are nearly the same, so a small shift of one curve moves the crossing far. Calculated from measured constants [@nisttriatomic].
 :::
 
 You can find the crossing with a pencil. There is a short way that shows more than the crossing itself: an exchange asks *one atom* where it stands.
@@ -67,7 +67,7 @@ Now the test. Take the same common molecule, but exchange another atom.
 The first three agree within 0.02 pm. The last one is off by 0.8 pm. The frequencies are good to seven digits or more, so it is no fault of the machine (@fig:rgd-crossings).
 
 ::: figure fig:rgd-crossings {fig=p5-03-crossings-that-miss width=1}
-The crossings, much enlarged. The curve of the common molecule crosses the curves of the other four, and the crossings do not fall on one point. The whole picture is 2 pm wide. Calculated from measured constants [@nisttriatomic].
+The crossings, much enlarged. The level line is the curve of the common molecule, and the other four are drawn as their distance from it, in thousandths of a picometre. They do not cross it at one point. The whole picture is 2 pm wide. Calculated from measured constants [@nisttriatomic].
 :::
 
 The fault is in the sentence "both bonds have the same length". The *valley* is the same, for the electrons do not care about a neutron. But the atoms shake in the valley, and a heavier molecule shakes less. It sits deeper, where the valley is less lopsided, and its mean length is a little shorter (@fig:rgd-deeper). In carbon monoxide this was 0.006 pm.

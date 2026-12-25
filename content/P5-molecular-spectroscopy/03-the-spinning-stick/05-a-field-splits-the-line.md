@@ -62,7 +62,7 @@ Q1 found a small fault in the comb of carbon monoxide (@sec:vib-stretch). Its te
 $$ 20.878\ \mathrm{cm^{-1}} \quad\text{and}\quad 246.939\ \mathrm{cm^{-1}} \quad \text{[@jplcatalog2026]}. $$
 A stiff stick would have the twelfth line at $12 \times 20.878 = 250.5$ cm⁻¹. More than 3 cm⁻¹ are missing.
 
-The reason is a pull that you know from a merry-go-round. Whatever turns wants to go straight on, and the bond must hold it back. The bond is a spring, and it gives way. A longer molecule has a larger moment, and its levels lie lower than those of a stiff one. This is **centrifugal distortion** (@fig:rgd-turns-and-stretches).
+The reason is a pull that you know from a merry-go-round. Whatever turns would go straight on by itself, and the bond must hold it back. The bond is a spring, and it gives way. A longer molecule has a larger moment, and its levels lie lower than those of a stiff one. This is **centrifugal distortion** (@fig:rgd-turns-and-stretches).
 
 ::: law law:rgd-stretching (The comb of a stick that gives way) {evidence=lab:vib-co-and-its-lines lean="none: the formula was derived in Q1, Chapter 4"}
 A straight molecule that stretches a little absorbs at

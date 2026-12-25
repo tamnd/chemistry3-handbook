@@ -40,15 +40,15 @@ The hill of the table at 100 K, and the points at 200 K as rings. All are comput
 
 | $J$ | Crowd, 100 K | Percent | $J$ | Crowd, 100 K | Percent |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 0 | 1.000 | 2.7 | 7 | 3.187 | 8.7 |
+| 0 | 1.000 | 2.8 | 7 | 3.187 | 8.8 |
 | 1 | 2.839 | 7.8 | 8 | 2.320 | 6.4 |
-| 2 | 4.235 | 11.6 | 9 | 1.576 | 4.3 |
-| 3 | 5.023 | 13.8 | 10 | 1.002 | 2.7 |
+| 2 | 4.235 | 11.7 | 9 | 1.576 | 4.3 |
+| 3 | 5.023 | 13.8 | 10 | 1.002 | 2.8 |
 | 4 | 5.176 | 14.2 | 11 | 0.597 | 1.6 |
-| 5 | 4.798 | 13.1 | 12 | 0.334 | 0.9 |
-| 6 | 4.068 | 11.1 | 13 | 0.176 | 0.5 |
+| 5 | 4.798 | 13.2 | 12 | 0.334 | 0.9 |
+| 6 | 4.068 | 11.2 | 13 | 0.176 | 0.5 |
 
-The 14 numbers add up to 36.3, and the sum over all levels is 36.5. So your table has caught 99.6 percent of the molecules.
+The 14 numbers add up to 36.3, and the sum over all levels is 36.5. So your table has caught 99.6 percent of the molecules. The percents above are divided by the sum of the table, as yours are. With the full sum, some of them are smaller by 0.1.
 
 *The top* is at $J$ = 4. Our forecast before the sum was "4 or lower", and @eq:rgd-top-of-crowd gives 3.75.
 

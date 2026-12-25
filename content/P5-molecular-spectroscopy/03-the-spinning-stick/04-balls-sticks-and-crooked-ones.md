@@ -23,7 +23,7 @@ Carbon dioxide, ammonia, methane and water with their three axes. Equal axes hav
 A **symmetric top** is a molecule with two equal moments of inertia and a third one that is different and not zero.
 :::
 
-A molecule with an axis of threefold or higher order is always such a top or a ball. You can see it from the shape, without any number.
+A molecule that is not straight and has an axis of threefold or higher order is always such a top or a ball. You can see it from the shape, without any number.
 
 ::: definition def:rgd-asymmetric-top (Asymmetric top) {lean="none: a definition"}
 An **asymmetric top** is a molecule with three different moments of inertia.
@@ -61,7 +61,7 @@ The jump between two such umbrella levels is itself a radio line, near 1.2 cm wa
 Methane is a ball for the turning. Its four hydrogen atoms stand so evenly that the dipoles of the four bonds add up to nothing. When it turns, no charge swings. A radio wave runs past, and nothing happens (@fig:rgd-ball-is-silent). It turns as eagerly as its neighbours, but it does not tell.
 
 ::: figure fig:rgd-ball-is-silent {fig=p5-03-ball-is-silent width=1}
-Why carbon monoxide speaks and methane is silent. Above, a dipole that turns: seen from the side, its plus end goes up and down. Below, methane: after a part of a turn the picture of its charges is another one, but no end is more positive than the other.
+Why carbon monoxide speaks and methane is silent. Above, a dipole that turns: seen from the side, its plus end goes up and down. Below, methane (carbon grey, hydrogen white): after a part of a turn the picture of its charges is another one, but no end is more positive than the other.
 :::
 
 The same holds for $\ce{CO2}$, $\ce{N2}$ and $\ce{H2}$. That is why the hydrogen in the cold clouds is so hard to hear, and why the telescopes listen to the little carbon monoxide between it.
