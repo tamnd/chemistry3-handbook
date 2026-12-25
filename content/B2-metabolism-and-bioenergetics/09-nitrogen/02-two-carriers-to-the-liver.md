@@ -15,18 +15,18 @@ Ammonium has a p$K_\mathrm{a}$ of 9.24 at 25 °C [@bates1949]. Which share is NH
 
 By @eq:wat-share, which Volume B1 has for every weak acid, the ratio is
 
-$$ \frac{[\ce{NH3}]}{[\ce{NH4+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{\,7.4 - 9.24} = 0.0143 $$
+$$ \frac{[\ce{NH3}]}{[\ce{NH4+}]} = 10^{\,\mathrm{pH} - \mathrm{p}K_\mathrm{a}} = 10^{\,7.4 - 9.24} = 0.0145 $$
 
-The share is $0.0143/1.0143 = 1.4$ percent. So 1 of 71 has no charge.
+The share is $0.0145/1.0145 = 1.4$ percent. So 1 of 70 has no charge.
 
-*What we left out.* The body is warmer than 25 °C, and the p$K_\mathrm{a}$ falls when it gets warmer. The true share is a little larger. The idea does not change.
+*What we left out.* The body is warmer than 25 °C, and the p$K_\mathrm{a}$ falls when it gets warmer. Ammonium needs 52 kJ/mol to give up its proton (@exr:pro-enthalpy-three), so at 37 °C the p$K_\mathrm{a}$ is about 8.9. Then the share is about 3 percent, twice as large. It is still a small one.
 :::
 
-One of seventy sounds like nothing. But think of a membrane, a double sheet of fat. An ion does not go through it. Ammonia is small and has no charge, and it passes. In B1 you read that a sheet of lipids lets it through thirty thousand times faster than urea (@sec:lip-ladder). And when one NH₃ has gone through, the equilibrium makes a new one from ammonium. The small share is a door that never closes.
+One of seventy, or one of thirty in the warm body, sounds like nothing. But think of a membrane, a double sheet of fat. An ion does not go through it. Ammonia is small and has no charge, and it passes. In B1 you read that a sheet of lipids lets it through thirty thousand times faster than urea (@lab:lip-ladder). And when one NH₃ has gone through, the equilibrium makes a new one from ammonium. The small share is a door that never closes.
 
 So the body cannot lock ammonia up in one room. It can only keep the level low, everywhere and all the time.
 
-Why is much ammonia so bad for the brain? This is not completely understood [@wikipediaureacycle2026]. One part of the answer lies in the last section. Ammonium pulls @eq:ure-set-free to the left. It takes 2-oxoglutarate away, and this molecule is needed in the citric acid cycle of each brain cell. Glutamate goes on to bind a second ammonia, and glutamate carries signals between nerve cells.
+Why is much ammonia so bad for the brain? This is not completely understood [@wikipediaureacycle2026]. There are several ideas, and none of them is settled. One old idea uses the last section: ammonium could pull @eq:ure-set-free to the left and take 2-oxoglutarate away from the citric acid cycle of a brain cell. Another one looks at glutamate. It binds a second ammonia, and it also carries signals between nerve cells.
 
 ## Two disguises {#sec:ure-disguise}
 

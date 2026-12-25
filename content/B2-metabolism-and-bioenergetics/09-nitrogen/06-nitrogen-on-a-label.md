@@ -22,7 +22,7 @@ Which packet of your kitchen shelf holds the most nitrogen in 100 g? Guess befor
 - *Heavy tins and glass jars* stay on the shelf. Take light packets, and let an adult reach for the high ones.
 - *No child under six years and no pet* is at the table. A packet can tear, and dry peas or nuts can choke a small child. A person with an allergy to a food does not touch its packet.
 - *A packet has torn:* an adult sweeps up what fell out and throws it away. Nobody eats it.
-- *Somebody chokes or cannot breathe:* call the emergency number at once. Emergency: ______ Poison centre: ______
+- *Somebody chokes or cannot breathe:* call the emergency number at once, and see @sec:b2-first-aid. Emergency: ______ Poison centre: ______
 - *Throw away:* the paper goes into the bin for waste paper. The packets go back to the shelf.
 :::
 

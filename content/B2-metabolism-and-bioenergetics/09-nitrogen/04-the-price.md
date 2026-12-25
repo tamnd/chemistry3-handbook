@@ -32,11 +32,11 @@ Take the 0.40 mol of urea of @ex:ure-seventy-grams. What does it cost?
 
 Ask this for alanine. We need the numbers of Chapter 11: an NADH gives about 2.7 ATP, and an FADH₂ about 1.6. One GTP counts as one ATP.
 
-- Pyruvate to three CO₂: four NADH, one FADH₂, one GTP. This makes $4 \times 2.73 + 1.64 + 1 = 13.5$ ATP.
+- Pyruvate to three CO₂: four NADH, one FADH₂, one GTP. This makes $4 \times 2.727 + 1.636 + 1 = 13.5$ ATP.
 - The amino group: one NADH when it is set free. This makes 2.7 ATP.
 - Half a urea: $-2$ ATP.
 
-So alanine gives 16.3 ATP, and two of them go into urea, 12 percent. This is the honest number. For protein as a fuel one ATP of eight goes back into the box for the nitrogen.
+So alanine gives 16.3 ATP, and two of them go into urea, 12 percent. This is the honest number. With alanine as a fuel one ATP of eight goes back into the box for the nitrogen. Other amino acids have other shares.
 
 ::: figure fig:ure-price-against-gain {fig=b2-09-price-against-gain width=1}
 What one alanine gives and what its nitrogen costs, computed with the numbers of Chapter 11. The tray that is filled when the amino group comes off pays for its share of the urea.

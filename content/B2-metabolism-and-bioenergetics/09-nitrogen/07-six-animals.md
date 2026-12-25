@@ -45,7 +45,7 @@ The table has the share of the nitrogen, in percent, that leaves in each form. E
 
 One animal of six has said no. What do you do with a rule after that?
 
-*Read it more carefully.* "Water around the animal" is not what counts. What counts is the water that flows past a place where ammonia can leave. A fish pumps water over its gills with every breath. A turtle comes up for air. Its skin is in the water, but no fish gill sits behind its mouth. This is an idea of ours for the turtle, and the table does not test it.
+*Read it more carefully.* "Water around the animal" is not what counts. What counts is the water that flows past a place where ammonia can leave. A fish pumps water over its gills with every breath. A turtle comes up for air. It has no gills, but the soft-shelled turtle has a surprise. Most of its urea leaves through the *mouth*. Small folds in there give urea to the water and take up oxygen, and the animal dips its head into a puddle for this [@ip2012]. So it has a place where water flows past, and it still makes urea. The better sentence does not save the rule for the turtle.
 
 *Ask what the rule says.* Ammonia *can* leave with little trouble if there is much water. It does not say that an animal must do so. What an animal inherits is a set of enzymes, and this set is older than the pond in which it lives today.
 

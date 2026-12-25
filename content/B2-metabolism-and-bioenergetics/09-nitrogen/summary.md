@@ -11,7 +11,7 @@ Four words for one group of atoms: hands, disguise, circle, price.
 - *Each amino acid has a twin,* an oxo acid with =O in place of $\ce{-NH3+}$ and H. In a transamination the group changes hands, and no ammonia is set free (@def:ure-transamination).
 - *The helper is an aldehyde.* Pyridoxal phosphate ties, loosens, moves the double bond and opens. The partners never meet (@sec:ure-one-helper).
 - *Glutamate is the collector,* and it sets most of the ammonia free, in the liver, with one NADH as a gain (@sec:ure-set-free).
-- *At pH 7.4 only 1.4 percent of all ammonia is NH₃.* This small share passes membranes, so the level must be low everywhere (@ex:ure-at-ph-74).
+- *At pH 7.4 and 25 °C only 1.4 percent of all ammonia is NH₃*, and about 3 percent at 37 °C. This small share passes membranes, so the level must be low everywhere (@ex:ure-at-ph-74).
 - *In the blood nitrogen travels tied:* glutamine carries two N, and alanine carries one and brings carbon for glucose (@sec:ure-disguise).
 - *The urea cycle takes one N as ammonium and one from aspartate.* Ornithine comes back at the end (@def:ure-urea-cycle).
 - *One urea costs four phosphate bonds,* two for each N. For alanine this is 12 percent of its ATP (@ex:ure-price and @sec:ure-gain).
