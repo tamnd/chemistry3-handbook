@@ -1,0 +1,11 @@
+key: wikipediapepsin2026
+type: web
+title: "Pepsin"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Pepsin
+accessed: 2026-12-24
+open: true
+note: "Best at pH 1.5 to 2.5, without effect from pH 6.5 on, and spoiled for good only at pH 8. CC BY-SA 4.0."
+uses:
+  B1/07: "The stomach enzyme that rests in the gut."
