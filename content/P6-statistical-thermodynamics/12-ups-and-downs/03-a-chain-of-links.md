@@ -81,7 +81,7 @@ $$ q = \int_{-1}^{1}\mathrm{e}^{yc}\,\mathrm{d}c = \frac{\mathrm{e}^{y} - \mathr
 3. The mean of $c$ is the derivative of $\ln q$ with respect to $y$. That is @eq:ups-chain-space.
 :::
 
-The table has both chains. For a small pull the first column is $y$ and the second $y/3$. In space only one third of the links lie along the pull.
+The table has both chains. For a small pull the first column is $y$ and the second $y/3$. In space the pull acts along one of three directions, and the mean of $\cos^2\theta$ is one third.
 
 | $fb/(kT)$ | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
 | ------------------------- | --: | --: | --: | --: | --: | --: | --: |
@@ -133,9 +133,9 @@ A real chain cannot run through itself. It takes more room than an ideal one, an
 :::
 
 ::: figure fig:ups-check-chain {fig=p6-12-check-longer-chain width=1}
-The pull of two chains against the distance of their ends in nanometres. Both have links of the same length, at the same temperature.
+The pull of two chains against the distance of their ends in nanometres. Both have links of 1 nm, in water at 25 °C.
 :::
 
 ::: check chk:ups-longer-chain
-*(a)* Which chain in @fig:ups-check-chain has more links, and how many times as many? *(b)* A hand holds both chains with the same small force. Which one is longer? *(c)* Which curve would you get from chain A in hotter water?
+*(a)* Which chain in @fig:ups-check-chain has more links, and how many times as many? *(b)* A hand holds both chains with the same small force. Which one is longer? *(c)* How does the curve of chain A change in hotter water?
 :::

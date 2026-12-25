@@ -22,7 +22,7 @@ The force against the length, for one opening and one closing. The curves are *d
 
 ## Six rows, one number {#sec:ups-six-rows}
 
-In 2005 four of the same people and two others published numbers for another hairpin [@collin2005]. They pulled it with three speeds, 1210 times in all. We read the table. The work is that between two fixed lengths, 25 nm apart, at 25 °C.
+In 2005 three of the same people and three others published numbers for another hairpin [@collin2005]. They pulled it with three speeds, 1210 times in all. We read the table. The work is that between two fixed lengths, 25 nm apart, at 25 °C.
 
 | Force grows by | Pulls | Opening: mean and spread | Closing: mean and spread | Best $\Delta A$ |
 | -------------: | ----: | -----------------------: | -----------------------: | --------------: |
@@ -61,7 +61,7 @@ Table: The usual error of $\Delta A$ from the mean of the factors, in $kT$. Comp
 The error of the mean of the factors against the number of pulls, for a mean waste of 1, 3 and 5 $kT$. False pulls of a program, drawn from bells.
 :::
 
-So the equality is true at every speed, and it is *useful* only when the waste is a few $kT$. The second thread in the paper shows it. It is larger, and its opening wastes 36 $kT$ in the mean. There the bars are no bell. The rule for bells gives 127.5 $kT$ for the opening, and the best value is 154.1. That is not a small miss. A formula with a condition is wrong when the condition is.
+So the equality is true at every speed, and it is *useful* only when the waste is a few $kT$. The second thread in the paper shows it. It is larger, and its opening wastes 37 $kT$ in the mean. There the bars are no bell. The rule for bells gives 127.5 $kT$ for the opening, and the best value is 154.1. That is not a small miss. A formula with a condition is wrong when the condition is.
 
 Here is the answer to the question from the first page. Some pulls take less than $\Delta A$, and nobody has broken a law. The law of P3 was always about crowds. For one thread it holds for the mean, and in place of "never" it has a price list.
 
