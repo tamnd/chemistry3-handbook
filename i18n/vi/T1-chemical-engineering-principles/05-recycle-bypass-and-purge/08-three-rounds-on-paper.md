@@ -30,7 +30,7 @@ Ba bảng trống, mỗi vòng một bảng. Các mũi tên cho biết hàng nà
 4. Chuyển hàng cuối sang vòng 2, cộng thêm khí mới, rồi làm tiếp.
 5. Làm tương tự cho vòng 3.
 6. Lập một bảng nhỏ ghi lượng ammonia và lượng argon trước thiết bị phản ứng của ba vòng. Thứ nào tăng nhanh, thứ nào tăng chậm?
-7. Ở trạng thái dừng có 45 mol ammonia, và 40 mol argon trước thiết bị phản ứng. Sau ba vòng, mỗi thứ đã đi được bao nhiêu phần quãng đường của mình?
+7. Ở trạng thái dừng có 45 mol ammonia, và 40 mol argon trước thiết bị phản ứng. Sau ba vòng, mỗi thứ đã đạt được bao nhiêu phần của mức ấy?
 8. Hãy đoán: thứ nào cần nhiều vòng hơn mới đến trạng thái dừng?
 
 :::

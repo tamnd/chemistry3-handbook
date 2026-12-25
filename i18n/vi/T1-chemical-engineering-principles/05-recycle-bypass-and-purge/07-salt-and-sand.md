@@ -48,7 +48,7 @@ Hãy đọc phần này trước tiên. Một chai nước muối trông giống
 | Kính bảo hộ | mỗi người một chiếc |
 
 ::: figure fig:rec-lab-salt-and-sand {fig=t1-05-lab-salt-and-sand width=1}
-Đường đi của nước trong một vòng. Chai luôn được đổ đầy đến miệng, nên lần nào cũng chứa cùng một thể tích.
+Nước đi qua đâu trong một vòng. Chai luôn được đổ đầy đến miệng, nên lần nào cũng chứa cùng một thể tích.
 :::
 
 **Trên cái cân này, một gam muối là bao nhiêu?**

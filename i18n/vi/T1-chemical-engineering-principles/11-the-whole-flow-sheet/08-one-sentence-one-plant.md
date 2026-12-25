@@ -35,7 +35,7 @@ Bạn cần giấy, bút chì và máy tính bỏ túi. Bạn được mở sác
 
 1. Một hình vẽ có tên và số cho các hộp và các dòng.
 2. Một phép đếm: cái gì chưa biết, cái gì đã cho, và có gì còn tự do không?
-3. Câu trả lời cho sáu câu hỏi, mỗi câu ghi rõ đường bao bạn đã dùng.
+3. Câu trả lời cho sáu câu hỏi, mỗi câu ghi rõ bạn đã bao quanh những hộp nào.
 4. Hai phép kiểm tra bằng những phép cân bằng bạn chưa dùng. Một trong hai là khối lượng.
 5. Cũng nhà máy ấy thêm một lần nữa, với một tỉ lệ argon khác trong khí thải. Chọn 5 hoặc 20 phần trăm.
 6. Một câu: được gì và phải trả gì khi tỉ lệ ấy đi từ 10 lên 20 phần trăm?

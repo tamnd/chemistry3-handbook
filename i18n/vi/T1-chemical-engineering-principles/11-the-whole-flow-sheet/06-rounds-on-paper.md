@@ -27,11 +27,11 @@ Bảng trống cho sáu vòng, có một hàng cho bước nhảy và một hàn
 1. Chép bảng của @fig:wfs-paper-lab-rounds thành hai bản.
 2. *Chỗ bắt đầu thứ nhất:* vòng rỗng, 0 mol và 0 mol. Đi sáu vòng. Giữ hai chữ số sau dấu phẩy cho chất phản ứng và bốn chữ số cho argon.
 3. *Chỗ bắt đầu thứ hai:* 500 mol chất phản ứng và không có argon. Lại đi sáu vòng. Nếu có hai người, mỗi người nhận một chỗ bắt đầu.
-4. Vẽ cả hai đường cong của chất phản ứng lên một tờ giấy, số vòng sang phải và số mol lên trên. Chừa chỗ đến 550 mol.
-5. Nhìn hai đường cong, rồi kẻ một đường mảnh ở độ cao mà bạn nghĩ chúng sẽ gặp nhau. Ghi con số ấy lại. Đó là số bạn đánh cuộc.
+4. Vẽ cả hai đồ thị của chất phản ứng lên một tờ giấy, số vòng sang phải và số mol lên trên. Chừa chỗ đến 550 mol.
+5. Nhìn hai đồ thị, rồi kẻ một vạch mảnh ở độ cao mà bạn nghĩ chúng sẽ gặp nhau. Ghi con số ấy lại. Đó là số bạn đánh cuộc.
 6. Bây giờ hãy nhảy. Lấy hai vòng đầu của mỗi bảng và dùng @eq:wfs-jump, một lần cho chất phản ứng, một lần cho argon.
 7. Đi một vòng từ chỗ bạn đã đáp xuống. Nó có quay về đúng như lúc đi không?
-8. Kiểm tra đích bằng đường bao quanh cả nhà máy: bao nhiêu chất phản ứng và argon đi vào, và bao nhiêu được dùng hoặc đi ra?
+8. Kiểm tra đích bằng phép cân bằng của cả nhà máy: bao nhiêu chất phản ứng và argon đi vào, và bao nhiêu được dùng hoặc đi ra?
 9. So số bạn đánh cuộc với kết quả của bước nhảy.
 
 :::
