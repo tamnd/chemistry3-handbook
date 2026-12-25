@@ -31,8 +31,8 @@ You do this with an adult at the table. It takes about half an hour. You need 40
 **Get ready.**
 
 1. Draw a star on the paper: a point, and from it six lines of 8 cm with 60° between them. Mark every second line with a cross.
-2. Make two thick round discs of clay, 3 cm wide and 1.5 cm high.
-3. Lay a disc on the middle of the star. Press three sticks into its *edge*, flat above the table, along the lines with a cross. Each goes about 1 cm deep into the clay. Press from the outside towards the middle, and hold the disc from above with one finger. This is the lower fork.
+2. Make two thick round plates of clay, 3 cm wide and 1.5 cm high.
+3. Lay one of them on the middle of the star. Press three sticks into its *edge*, flat above the table, along the lines with a cross. Each goes about 1 cm deep into the clay. Press from the outside towards the middle, and hold the clay from above with one finger. This is the lower fork.
 4. Make the second fork in the same way on the other three lines, or on a second star. Lift it off with both hands.
 
 ::: figure fig:eth-lab {fig=o3-03-lab-two-forks width=1}
@@ -65,7 +65,7 @@ The lab in three steps: the star with one fork on it, the tower from the side, a
 
 ## Compare {#sec:eth-forks-compare}
 
-Read this when your table is full. Take a tower whose forks stand 10.5 cm apart and whose teeth reach 5.5 cm out from the middle. Geometry gives 10.5 cm above each other, 10.9 cm at 30° and 11.9 cm in the gaps. The number of pairs is 3, 3 and 6. Yours will differ by some millimetres, because a clay disc is no machine.
+Read this when your table is full. Take a tower whose forks stand 10.5 cm apart and whose teeth reach 5.5 cm out from the middle. Geometry gives 10.5 cm above each other, 10.9 cm at 30° and 11.9 cm in the gaps. The number of pairs is 3, 3 and 6. Yours will differ by some millimetres, because a hand is no machine.
 
 ::: figure fig:eth-count {fig=o3-03-lab-count-the-teeth width=1}
 The page for your results, to copy. Across, the angle. Upwards, the shortest distance in percent of the distance in the gaps. The two lines are the tower of the text and ethane.
