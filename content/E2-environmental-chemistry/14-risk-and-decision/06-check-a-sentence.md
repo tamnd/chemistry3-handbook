@@ -23,7 +23,7 @@ You have done all four calculations before, each in its own chapter. New is that
 3. A *ledger* of three columns, with at least one entry in each: measured, calculated, still argued about.
 4. A *better sentence*. It is true, and it is at most twice as long as the old one.
 
-### The first sentence
+**The first sentence.**
 
 *"Sunlight and oxygen explain the ozone layer completely."*
 
@@ -52,19 +52,19 @@ Calculate the missing two values with @law:ozn-chapman-ratio. Oxygen is 0.2095 o
 
 To compare: NASA measures 257 DU over the tropics [@nasaozonewatch2026], and the hill of the real layer is at 26 km [@match2025]. The values of $J$ are not measured. We calculated them from the sunlight in space [@wmo1985], slice by slice, as in @ex:ozn-chapman.
 
-### The second sentence
+**The second sentence.**
 
 *"Four molecules in ten thousand cannot change anything."*
 
 You need @law:ghg-log. The air had 278 ppm of carbon dioxide around 1750 and 425.6 ppm in 2025 [@noaaaggi2026]. To compare: the index of NOAA has 2.37 W/m² for the same step, and 240 W/m² is the sunlight that the earth takes up on average.
 
-### The third sentence
+**The third sentence.**
 
 *"We must cut sulfur and methane; both work equally fast."*
 
 The air holds 5324 Tg of methane, and 575 [553 to 586] Tg come in each year [@saunois2025]. Sulfate in the air stays about 4 days (@sec:wdg-five-times). Calculate what is left ten days after a source of sulfate has stopped, and what is left ten years after a source of methane has stopped. To compare: the tables of Chapter 1.
 
-### The fourth sentence
+**The fourth sentence.**
 
 *"The rain here has pH 5.6, so our air is dirty."*
 

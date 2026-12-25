@@ -38,7 +38,7 @@ In Bangladesh many children died of germs in ponds and rivers. So millions of we
 
 So the rule cannot be "when in doubt, do something". The something is a decision as well, with its own ledger. What else can it do? What will people do instead? When HFCs came in place of CFCs, they left the ozone in peace, and they warmed the earth.
 
-And what if a group of substances has thousands of members, like the PFAS (@def:pop-pfas)? If each one must first be judged by itself, the list is never finished. If the whole group is forbidden at once, some harmless and useful ones go with it. Both are ways to be wrong. A middle way is to judge by what the members share: do they stay, do they travel, do they collect in living things (@sec:pop-weigh)?
+And what if a group of substances has thousands of members, like the PFAS (@def:pop-pfas)? If each one must first be judged by itself, the list is never finished. If the whole group is forbidden at once, some harmless and useful ones go with it. Both are ways to be wrong. A middle way is to judge by what the members share: do they stay, do they travel, do they collect in living things (@def:pop-persistent)?
 
 ::: misconception mis:jdg-no-proof (Nothing is shown, so nothing is there)
 "There is no evidence of harm." This sentence can mean two things. *First:* many people looked carefully and found nothing. *Second:* nobody looked. Before the first test the ground water of Bangladesh had "no evidence of arsenic" too.

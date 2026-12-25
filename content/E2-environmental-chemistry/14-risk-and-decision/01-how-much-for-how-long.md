@@ -74,7 +74,7 @@ For arsenic the committee of 2001 did not know which line is the right one. So t
 
 1. Put the three in order by the dose.
 2. The water of one of them has twice the concentration of the others. Does this person have the highest dose?
-3. A friend says: "They all drink the same water works, so they all have the same risk." Name two things that he leaves out.
+3. A friend says: "Give all three the same water, and they all have the same risk." Name two things that he leaves out.
 :::
 
 ::: figure fig:jdg-check-dose {fig=e2-14-check-dose width=1}
