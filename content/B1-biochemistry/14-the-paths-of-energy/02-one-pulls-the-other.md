@@ -44,7 +44,8 @@ Add @eq:nrg-sugar and @eq:nrg-atp. How large is the constant of the sum at 25 °
 
 *Solution.* Phosphate and water stand on both sides and go out:
 $$ \text{glucose} + \text{ATP} \to \text{glucose 6-phosphate} + \text{ADP}, \qquad \Delta G^{\circ\prime} = 13.8 - 30.5 = \qty{-16.7}{kJ/mol}. $$
-$$ K = \mathrm{e}^{16.7/2.479} = 840 $$
+The constant of the sum is e to the power of $16.7/RT$:
+$$ \mathrm{e}^{16.7/2.479} = 840 $$
 
 *Check.* The constants must multiply: $0.0038 \times 2.2 \times 10^5 = 840$.
 :::

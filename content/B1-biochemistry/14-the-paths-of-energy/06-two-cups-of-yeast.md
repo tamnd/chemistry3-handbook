@@ -4,7 +4,7 @@ title: Two cups of yeast
 
 **Not yet tested by a person.** We planned this lab with the equation and with a few sums. What we expect comes from reading and not from a kitchen. No person has done this lab yet.
 
-::: lab lab:nrg-yeast-in-a-cup (Two cups of yeast) {kind=home kit=kitchen,measuring adult=true materials="yeast 14 g, sugar 20 g, warm-water 400 mL, thermometer 1 piece, safety-glasses 2 pieces, paper 2 pieces"}
+::: lab lab:nrg-yeast-in-a-cup (Two cups of yeast) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, yeast 14 g, sugar 20 g, warm-water 400 mL, thermometer 1 piece, safety-glasses 2 pieces, paper 2 pieces"}
 
 **The question.** What does yeast do with sugar, and how much gas can come of it? Two glasses get the same water and the same yeast. One of them gets sugar too. First your guess. After 45 minutes the foam in the glass with sugar stands ______ cm high, and in the glass without sugar ______ cm.
 

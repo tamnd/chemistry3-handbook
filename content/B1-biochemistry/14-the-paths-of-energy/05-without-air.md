@@ -38,7 +38,7 @@ Why does yeast do it then? Because it is fast, because it works without air, and
 Kitchen sugar is sucrose, $\ce{C12H22O11}$, with 342.3 g/mol. Water cuts it into two sugars with six carbon atoms, and yeast ferments both. How much CO₂ and how much ethanol can 10 g give at most?
 
 *Solution.* 10 g are $10/342.3 = 0.0292$ mol of sucrose, 0.0584 mol of simple sugars, and so 0.117 mol of CO₂ and as much ethanol:
-$$ 0.117 \times 44.0 = \qty{5.1}{g}\ \text{of CO₂}, \qquad 0.117 \times 46.1 = \qty{5.4}{g}\ \text{of ethanol}. $$
+$$ 0.117 \times 44.0 = \qty{5.1}{g}\ \text{of CO}_2, \qquad 0.117 \times 46.1 = \qty{5.4}{g}\ \text{of ethanol}. $$
 
 *Check.* Together these are 10.5 g, more than the sugar. The missing 0.5 g is the water that cut the sucrose: $0.0292 \times 18.0 = 0.53$ g.
 :::
