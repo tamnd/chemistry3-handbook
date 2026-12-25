@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-01-valley-of-platinum from figs/I2/i2-01-valley-of-platinum.py, function valley_of_platinum; fig:wer-valley -->
-<metadata id="m3-figure">{"name": "i2-01-valley-of-platinum", "source": "figs/I2/i2-01-valley-of-platinum.py", "function": "valley_of_platinum", "labels": ["fig:wer-valley"], "sha256": "6cfa3dffc23abf4371c6dd29559ecd74fe599ffaba6cfdc52bc318b785b082b8", "kind": "graph", "alt": "Two graphs of the molar conductivity against the number of ammonia, which falls from left to right. Left, platinum with four hands: six ammonia 522.9, four 228.9, two 3.52, one 108.5, none 256.8; for five and three a grey column, no value. Right, platinum with two hands: four ammonia 260.8, two 1.17, one 106.8, none 267.6; for three a grey column. Both have the form of a valley with the bottom at two ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-valley-of-platinum", "source": "figs/I2/i2-01-valley-of-platinum.py", "function": "valley_of_platinum", "labels": ["fig:wer-valley"], "sha256": "4aba5414ca1db71a626d21fb1fcddbb2ef594117997527f06eeea09bce4eb5d7", "kind": "graph", "alt": "Two graphs of the molar conductivity against the number of ammonia, which falls from left to right. Left, platinum with four hands: six ammonia 522.9, four 228.9, two 3.52, one 108.5, none 256.8; for five and three a grey column, no value. Right, platinum with two hands: four ammonia 260.8, two 1.17, one 106.8, none 267.6; for three a grey column. Both have the form of a valley with the bottom at two ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
