@@ -36,7 +36,7 @@ Follow the arrows in @fig:cit-two-on-four with your finger.
 
 Two and four are six. The new molecule is *citrate*, the ion of the acid that makes a lemon sour:
 
-$$ \text{acetyl−CoA} + \text{oxaloacetate} + \ce{H2O} \longrightarrow \text{citrate} + \ce{CoA-SH} + \ce{H+} $$ {#eq:cit-join}
+$$ \text{acetyl-CoA} + \text{oxaloacetate} + \ce{H2O} \longrightarrow \text{citrate} + \ce{CoA-SH} + \ce{H+} $$ {#eq:cit-join}
 
 An organic chemist looks at step 2 and says: a giver with an alpha hydrogen, a ketone as the taker, an OH at the beta place. This is an aldol. The rest is step 3, and it does what the sulfur is for. When the thioester breaks, much Gibbs energy is set free, and so the join runs one way only [@wikipediacitratesynthase2026]. You will soon see how badly the circle needs this push.
 

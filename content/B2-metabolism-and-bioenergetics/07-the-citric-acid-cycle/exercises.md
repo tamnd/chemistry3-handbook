@@ -22,7 +22,7 @@ One star is one idea in a new case. Two stars need two ideas, or an idea and dat
 - *(c)* Double all numbers and add the two NADH of glycolysis. How many electrons came from one glucose?
 :::
 
-::: exercise exr:cit-find-the-bond {level=1 kind=views}
+::: exercise exr:cit-find-the-bond {level=1 kind=context views=true}
 Look at the four ions of @fig:cit-problem-bond.
 
 - *(a)* Which of them can lose a $\ce{CO2}$ without a helper? Name the bond.
@@ -64,7 +64,7 @@ The pair fumarate and succinate has the standard potential +0.03 V. The pair oxa
 - *(d)* In step 3 and in step 4 a $\ce{CO2}$ leaves in the same step in which a tray is filled. What does this do to the hill?
 :::
 
-::: exercise exr:cit-label-in-pyruvate {level=2 kind=views}
+::: exercise exr:cit-label-in-pyruvate {level=2 kind=context views=true}
 Pyruvate can be labelled at carbon 1, the carboxylate, at carbon 2, the C=O, or at carbon 3, the $\ce{CH3}$ (@fig:cit-problem-label).
 
 - *(a)* Where does the label sit in acetyl coenzyme A in each case?
@@ -99,7 +99,7 @@ A mixture of 1000 labelled acetyl groups goes into the circle. In 400 of them th
 For @exr:cit-three-stores. The curves are computed for a model, and no cell was measured.
 :::
 
-::: exercise exr:cit-short-cut {level=2 kind=views}
+::: exercise exr:cit-short-cut {level=2 kind=context views=true}
 The young plant in an oily seed has no light yet. It makes sugar from fat, and fat gives it nothing but acetyl groups. For this it has a short cut through the circle (@fig:cit-problem-cut). An enzyme cuts isocitrate, six carbon atoms, into succinate and a small piece with two, *glyoxylate*. A second acetyl group joins the small piece and makes malate [@wikipediaglyoxylatecycle2026].
 
 - *(a)* Which steps of the circle are left out? What would have left there?
@@ -122,7 +122,7 @@ In @ex:cit-hard-step oxaloacetate came down to 0.07 µmol/L. Take a mitochondrio
 - *(d)* An enzyme that waits for oxaloacetate has few chances. Name one thing that could help.
 :::
 
-::: exercise exr:cit-one-atom-changed {level=2 kind=views}
+::: exercise exr:cit-one-atom-changed {level=2 kind=context views=true}
 A chemist makes a twin of acetyl coenzyme A on paper. The sulfur atom is an oxygen atom, and all else stays (@fig:cit-ester-thioester).
 
 - *(a)* What is this kind of group called?

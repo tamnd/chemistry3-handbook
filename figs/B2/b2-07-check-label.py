@@ -13,7 +13,7 @@ def draw(c):
     f.axes(range(11), (0, 25, 50, 75, 100), "turns", "percent still in the circle")
     rows = {"A": [100] + [0] * 10, "B": [100] + [100 * sum(after(n, "C")) for n in range(1, 11)], "C": [100] + [100 * sum(after(n)) for n in range(1, 11)]}
     assert rows["C"][9] < 1 < rows["C"][8]
-    for (t, row), dash, at in zip(rows.items(), ("dotted", "dashed", "solid"), ((0.35, 45), (1.35, 45), (3.3, 48)), strict=True):
+    for (t, row), dash, at in zip(rows.items(), ("dotted", "dashed", "solid"), ((0.62, 57), (1.62, 57), (3.3, 57)), strict=True):
         c.path([f(n, v) for n, v in enumerate(row)], width=1.6, dash=dash)
         for n, v in enumerate(row):
             c.circle(f(n, v), 0.07, fill="black" if t == "C" else "white", width=0.9)

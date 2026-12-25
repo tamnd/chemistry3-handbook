@@ -23,11 +23,11 @@ def draw(c):
             say(c, x0 + 1.45, Y, first)
             say(c, X, Y if len(second) < 8 else y0 + 0.36, second, size=SMALL)
         elif way == 0:
-            c.arrow((X + R + 0.12, Y), (x0 + 3.9, Y), width=1.6)
+            c.arrow((X + R + 0.12, Y), (x0 + 3.55, Y), width=1.6)
             say(c, X, Y, first, size=SMALL)
-            say(c, x0 + 5.05, Y, second)
+            say(c, x0 + 3.65, Y, second, "right")
         else:
-            c.arrow((x0 + 1.7, Y + 0.6), (X - 0.65, Y + 0.6), width=1.6)
-            say(c, x0 + 1.05, Y + 0.15, first)
+            c.arrow((x0 + 1.95, Y + 0.6), (X - 0.65, Y + 0.6), width=1.6)
+            say(c, x0 + 1.85, Y + 0.6, first, "left")
             c.arrow((X + 0.65, Y + 0.6), (x0 + 4.9, Y + 0.6), width=1.6)
             say(c, x0 + 5.5, Y + 0.6, second)

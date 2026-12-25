@@ -21,7 +21,7 @@ You need a pencil and paper. The work takes about 40 minutes. The tissue of thes
 - **E.** Citrate does the same as succinate: a small amount speeds up the taking up of oxygen.
 - **F.** The acid with four carbon atoms, added in a small amount, is not used up. It can be found again afterwards.
 
-*The three schemes* (@fig:cit-schemes). In the **line**, sugar turns into citrate, citrate into the acids with four carbon atoms, and these are burned to the end. In the **line with a branch**, sugar burns on a road of its own. The four-carbon acids stand beside this road and hand the electrons on, back and forth. Citrate has a side street that leads to them. In the **circle**, the end of the line is the start.
+*The three schemes* (@fig:cit-schemes). In the *line*, sugar turns into citrate, citrate into the acids with four carbon atoms, and these are burned to the end. In the *line with a branch*, sugar burns on a road of its own. The four-carbon acids stand beside this road and hand the electrons on, back and forth. Citrate has a side street that leads to them. In the *circle*, the end of the line is the start.
 
 ::: figure fig:cit-schemes {fig=b2-07-three-schemes width=1}
 Three schemes for the same substances. Each arrow is a claim that can be wrong.

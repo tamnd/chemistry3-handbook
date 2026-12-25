@@ -35,7 +35,7 @@ Two small things. In step 6 the tray is not NAD⁺ but FAD, and it does not floa
 
 Add up the eight reactions. All that is made in one step and used in the next one drops out, and this is left:
 
-$$ \begin{aligned} & \text{acetyl−CoA} + 3\,\ce{NAD+} + \ce{FAD} + \ce{GDP} + \mathrm{P_i} + 2\,\ce{H2O} \\ &\quad \longrightarrow 2\,\ce{CO2} + \ce{CoA-SH} + 3\,\ce{NADH} + 2\,\ce{H+} + \ce{FADH2} + \ce{GTP} \end{aligned} $$ {#eq:cit-one-turn}
+$$ \begin{aligned} & \text{acetyl-CoA} + 3\,\ce{NAD+} + \ce{FAD} + \ce{GDP} + \mathrm{P_i} + 2\,\ce{H2O} \\ &\quad \longrightarrow 2\,\ce{CO2} + \ce{CoA-SH} + 3\,\ce{NADH} + 2\,\ce{H+} + \ce{FADH2} + \ce{GTP} \end{aligned} $$ {#eq:cit-one-turn}
 
 This is no new law. It is the sum of eight lines, as a bill is the sum of what you bought. (How many H⁺ one writes depends on how one writes the phosphates. We take the ions at a pH a little above 7.)
 
@@ -61,14 +61,14 @@ Now a question with a trap. *Where do the four oxygen atoms of the two $\ce{CO2}
 
 ## The step that goes uphill {#sec:cit-uphill}
 
-Look at step 8. Malate gives two electrons to NAD⁺. The potentials of Chapter 4 say something alarming: −0.17 V for oxaloacetate and malate, −0.32 V for NAD⁺ and NADH. Malate holds its electrons *more* tightly than NADH does. This tray does not want to be filled.
+Look at step 8. Malate gives two electrons to NAD⁺. The potentials of Chapter 4 say something alarming: −0.17 V for oxaloacetate and malate, −0.32 V for NAD⁺ and NADH. Malate holds its electrons *more* tightly than NADH does. Filling this tray costs Gibbs energy.
 
 ::: example ex:cit-hard-step (How little oxaloacetate is there?)
 How large is the climb, and how much oxaloacetate stands in balance with malate?
 
 The two electrons go from −0.17 V up to −0.32 V. With $F$ = 96.485 kJ/(mol V):
 $$ \Delta G^{\circ\prime} = -2 \times 96.485 \times (-0.32 - (-0.17)) = +28.9\ \mathrm{kJ/mol}. $$
-At 25 °C this gives $K' = e^{-28.95/2.479} = 8.5 \times 10^{-6}$. Suppose that a mitochondrion holds 1 mmol/L malate and eight NAD⁺ for each NADH. Then
+At 25 °C the constant of this balance is $e^{-28.95/2.479} = 8.5 \times 10^{-6}$. Suppose that a mitochondrion holds 1 mmol/L malate and eight NAD⁺ for each NADH. Then
 $$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = 6.8 \times 10^{-5}\ \mathrm{mmol/L} = 0.07\ \mathrm{\mu mol/L}. $$
 
 *What this means:* for each oxaloacetate there are about 15,000 molecules of malate. (The table belongs to 25 °C, and a mitochondrion of ours is at 37 °C. That moves the numbers a little and the story not at all.) If step 1 waited for more, the circle would stand still.

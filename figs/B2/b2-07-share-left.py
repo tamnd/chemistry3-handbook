@@ -19,6 +19,6 @@ def draw(c):
         for n, v in enumerate(row):
             c.circle(f(n, v), 0.09, fill=ink if row is m else "white", color=ink, width=1.2)
     say(c, *f(3.15, 60), "methyl carbon: half goes in each turn", "right", LABEL)
-    say(c, *f(0.1, 32), "carboxyl carbon:", "right", OTHER)
-    say(c, *f(0.1, 22), "all of it in turn 2", "right", OTHER)
-    say(c, 12.6, 5.75, "computed", "left", "mutedtext")
+    say(c, *f(2.1, 20), "carboxyl carbon:", "right", OTHER)
+    say(c, *f(2.1, 10), "all of it in turn 2", "right", OTHER)
+    say(c, 12.6, 6.2, "computed", "left", "mutedtext")

@@ -7,7 +7,7 @@ Two carbon atoms go in and two come out. It is the most natural thing in the wor
 ## A mark that changes nothing {#sec:cit-label}
 
 ::: definition def:cit-label (Labelled atom) {lean="none: a definition"}
-A **labelled atom** is an atom of an isotope that is rare in nature, put at one known place of a molecule. It does the same chemistry as its common brother, and a machine can find it later.
+A *labelled atom* is an atom of an isotope that is rare in nature, put at one known place of a molecule. It does the same chemistry as its common brother, and a machine can find it later.
 :::
 
 For carbon there are two. Carbon-13 is stable, and a mass spectrometer finds it because it is heavier. Carbon-14 decays, and a counter finds the decays. For a cell both are carbon. You have met the idea as *isotopic labelling* in O3, and A2 shows how the masses are read.

@@ -10,7 +10,7 @@ Which of the two carbon atoms of an acetyl group leaves the circle first, and is
 
 Write down two predictions before you start. The coloured carbon atom leaves for the first time in turn ______. Of ten coloured ones, ______ are left after turn 3 and ______ after turn 4.
 
-::: lab lab:cit-two-coloured-carbons (Ten times four turns) {kind=activity kit=models materials="card counter 7 pieces, coin 1 piece, paper 1 piece"}
+::: lab lab:cit-two-coloured-carbons (Ten times four turns) {kind=activity kit=models,kitchen materials="card-counter 7 pieces, coin 1 piece, paper 1 piece"}
 
 You need seven counters of thick card, six in one colour and one in another, a coin, paper and a pencil. The game takes about 40 minutes. *No child under six and no animal is in the room until all is put away.* A counter or a coin can choke a small child. An adult cuts the counters, or a child does it beside an adult. Count before and after: seven counters, one coin. The numbers for the wall are in @sec:b2-rules. Emergency: ______. Poison centre: ______.
 

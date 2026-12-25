@@ -25,7 +25,7 @@ Breath goes in as $\ce{O2}$ and out as $\ce{CO2}$, and it looks as if the oxygen
 
 It is one case of a wider difficulty. In a large course of biology at a university many students did not follow matter when they thought about breathing and photosynthesis, and they tended to turn matter into energy [@wilson2006]. (We read the summary of this study.) An atom does not vanish. When you have lost it, go back to the last place where you saw it.
 
-*A better sentence:* in the circle carbon leaves as $\ce{CO2}$, and its oxygen atoms were there before you took the breath.
+*A better sentence:* in the circle carbon leaves as $\ce{CO2}$, and its oxygen atoms were there before you took the breath (@sec:cit-books).
 :::
 
 ## Three habits that help

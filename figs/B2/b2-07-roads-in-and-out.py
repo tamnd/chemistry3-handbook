@@ -26,7 +26,7 @@ def draw(c):
         elif name == "2-oxoglutarate":
             say(c, q[0] + 0.05, q[1], name, "left")
         else:
-            say(c, q[0] + 0.1, q[1] + 0.12, name, "left")
+            say(c, q[0] + 0.35, q[1] + 0.42, name, "left")
     top = polar(X, Y, R, 100)
     for x, t in ((3.6, "from sugar"), (8.7, "from fat")):
         c.path([(x, 7.35), (top[0] + (-0.12 if x < X else 0.12), top[1] + 0.2)], color=LABEL, width=3.4, arrow="->")

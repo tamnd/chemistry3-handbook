@@ -8,7 +8,7 @@ H = 2.7
 OTHER = "#1D4ED8"
 
 
-def disc(c, x, y, share, ink, r=0.3):
+def disc(c, x, y, share, ink, r=0.27):
     """An open disc whose filled part, from the top and clockwise, is the share."""
     c.circle((x, y), r, fill="white", color=CARBON, width=1.1)
     if share > 0.999:
@@ -22,15 +22,15 @@ def disc(c, x, y, share, ink, r=0.3):
 def draw(c):
     page(c, FULL, H)
     for n in range(1, 5):
-        x0 = 2.75 + 2.8 * (n - 1)
-        say(c, x0 + 1.05, 6.45, f"after turn {n}", color="mutedtext")
+        x0 = 2.5 + 2.85 * (n - 1)
+        say(c, x0 + 0.96, 6.45, f"after turn {n}", color="mutedtext")
         for atom, ink, y in (("M", LABEL, 4.75), ("C", OTHER, 1.85)):
             row = after(n, atom)
-            c.segment((x0, y), (x0 + 2.1, y), width=1.2)
+            c.segment((x0, y), (x0 + 1.92, y), width=1.2)
             for k, s in enumerate(row):
-                disc(c, x0 + 0.7 * k, y, s, ink)
+                disc(c, x0 + 0.64 * k, y, s, ink)
             left = sum(row)
-            say(c, x0 + 1.05, y - 0.8, "all of it" if left == 1 else "gone" if not left else f"{100 * left:g} of 100", color=ink)
+            say(c, x0 + 0.96, y - 0.8, "all of it" if left == 1 else "gone" if not left else f"{100 * left:g} of 100", color=ink)
     for atom, ink, y in (("methyl", LABEL, 4.75), ("carboxyl", OTHER, 1.85)):
         say(c, 0.15, y + 0.2, atom, "right", ink)
         say(c, 0.15, y - 0.2, "carbon", "right", ink)
