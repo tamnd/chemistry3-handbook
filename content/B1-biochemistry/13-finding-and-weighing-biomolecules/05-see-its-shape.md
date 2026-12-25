@@ -22,7 +22,7 @@ Each structure from a crystal comes with a number, its *resolution*, for example
 The same flat ring of six carbon atoms at 1.0, 2.0 and 3.5 Å. At 1 Å each atom has its own hill. At 2 Å you see a ring with a hole. At 3.5 Å there is one flat cloud, and only somebody who knows the sequence knows that a ring is in it. Computed.
 :::
 
-Remember this picture when you see a beautiful model at 3.5 Å with all its atoms as sharp little balls. The balls are drawn by the program. They are what the authors have put into the cloud, with good reasons, and not what the rays have shown one by one.
+Remember this picture when you see a model at 3.5 Å with all its atoms as sharp little balls. The balls are drawn by the program. They are what the authors have put into the cloud, with good reasons, and not what the rays have shown one by one.
 
 ## What a file does not say {#sec:wgh-file-leaves-out}
 

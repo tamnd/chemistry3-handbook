@@ -46,7 +46,7 @@ E can use 0.10 of the tunnels and T can use 0.50. After how many millilitres do 
 
 This sieve holds nothing back, and that is its charm: no protein gets hurt. It is also its weakness. Everything comes out within those 55 mL, so the column has room for a few peaks only. The portion that goes in at the top has to be small, or the peaks run into each other. So the sieve for size is mostly the last one, when a little liquid is left [@wikipediasizeexclusion2026]. It does one more useful thing. The salt of the old liquid comes out at 90 mL, far behind the proteins, so the proteins now swim in a new liquid.
 
-What does it measure, the mass? Not quite. It measures how much *room* a protein takes. A long thin protein needs more room than a round one with the same mass, and it comes out too early.
+What does it measure, the mass? No. It measures how much *room* a protein takes. A long thin protein needs more room than a round one with the same mass, and it comes out too early.
 
 ## Charge: hold it, then let it go {#sec:wgh-charge-sieve}
 
