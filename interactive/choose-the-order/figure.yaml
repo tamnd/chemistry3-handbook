@@ -42,7 +42,7 @@ say:
   soup:
     en: "The soup, invented for this page. Only 0.6 percent of the protein is T."
     vi: "Nồi súp do chúng tôi nghĩ ra cho trang này. Chỉ 0,6 phần trăm protein là T."
-  "on":
+  going:
     en: "Less than half of the protein is T. Go on."
     vi: "T chưa được một nửa lượng protein. Hãy tiếp tục."
   half:
@@ -59,17 +59,17 @@ checks:
   - in: {first: 1, second: 2, third: 3, step: 0}
     out: {all: 5000, share: 0.6, days: 0, say: soup}
   - in: {first: 1, second: 2, third: 3, step: 2}
-    out: {all: 742.46, share: 3.12905745764, days: 2, say: on}
+    out: {all: 742.46, share: 3.12905745764, days: 2, say: going}
   - in: {first: 1, second: 2, third: 3, step: 3}
     out: {all: 34.82872, share: 58.6991425467, days: 3, say: half}
   - in: {first: 1, second: 2, third: 3, step: 4}
     out: {all: 19.9798384, share: 90.0450766409, days: 4, say: done}
   - in: {first: 4, second: 1, third: 2, step: 1}
-    out: {all: 2000.6, share: 1.31960411876, days: 100, say: on}
+    out: {all: 2000.6, share: 1.31960411876, days: 100, say: going}
   - in: {first: 4, second: 1, third: 2, step: 4}
     out: {all: 19.9798384, share: 90.0450766409, days: 103, say: done}
   - in: {first: 3, second: 4, third: 2, step: 2}
-    out: {all: 62.716, share: 37.0431787742, days: 2, say: on}
+    out: {all: 62.716, share: 37.0431787742, days: 2, say: going}
   - in: {first: 2, second: 2, third: 1, step: 4}
     out: {all: 1914.6, share: 1.37887809464, days: 2, say: twice}
   - in: {first: 1, second: 3, third: 1, step: 4}

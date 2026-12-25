@@ -32,7 +32,7 @@ say:
   start:
     en: "The rungs of the ladder still stand close together. Computed, with invented proteins."
     vi: "Các bậc của thang còn đứng sát nhau. Hình tính toán, với các protein nghĩ ra."
-  "on":
+  going:
     en: "The longer the run, the farther the lines move apart. Computed, with invented proteins."
     vi: "Chạy càng lâu, các vạch càng xa nhau. Hình tính toán, với các protein nghĩ ra."
   end:
@@ -51,7 +51,7 @@ checks:
   - in: {run: 20, lane: 1}
     out: {band: 6.50216425874, gap: 7.98822862098, lines: 2, say: start}
   - in: {run: 60, lane: 1}
-    out: {band: 19.5064927762, gap: 23.9646858629, lines: 4, say: on}
+    out: {band: 19.5064927762, gap: 23.9646858629, lines: 4, say: going}
   - in: {run: 100, lane: 1}
     out: {band: 32.5108212937, gap: 39.9411431049, lines: 4, say: hidden}
   - in: {run: 100, lane: 2}
@@ -63,4 +63,4 @@ checks:
   - in: {run: 100, lane: 5}
     out: {band: 32.5108212937, gap: 39.9411431049, lines: 1, say: one}
   - in: {run: 40, lane: 3}
-    out: {band: 13.0043285175, gap: 15.976457242, lines: 2, say: on}
+    out: {band: 13.0043285175, gap: 15.976457242, lines: 2, say: going}

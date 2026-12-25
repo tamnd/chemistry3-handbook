@@ -29,7 +29,7 @@ chbFigure("choose-the-order", (function () {
     model: function (v) {
       var w = work(v), share = 100 * w.mg[0] / w.all, say;
       if (w.use.length < 4) say = "twice";
-      else say = w.n === 0 ? "soup" : w.n === 4 ? "done" : share >= 50 ? "half" : "on";
+      else say = w.n === 0 ? "soup" : w.n === 4 ? "done" : share >= 50 ? "half" : "going";
       return { all: w.all, share: share, days: w.days, say: say };
     },
     draw: function (v, m, t) {

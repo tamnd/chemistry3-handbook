@@ -17,7 +17,7 @@ chbFigure("gel-runs", (function () {
       shares(v.lane).forEach(function (s, i) { if (s >= 0.02) seen.push(r * end(SOUP[i][0])); });
       seen.sort(function (a, b) { return a - b; });
       for (var i = 1; i < seen.length; i++) if (seen[i] - seen[i - 1] >= 1) n += 1;
-      say = v.run < 30 ? "start" : v.run < 100 ? "on" : v.lane === 5 ? "one" : shares(v.lane)[0] < 0.02 ? "hidden" : "end";
+      say = v.run < 30 ? "start" : v.run < 100 ? "going" : v.lane === 5 ? "one" : shares(v.lane)[0] < 0.02 ? "hidden" : "end";
       return { band: r * end(30), gap: r * (end(10) - end(250)), lines: n, say: say };
     },
     draw: function (v, m, t) {
