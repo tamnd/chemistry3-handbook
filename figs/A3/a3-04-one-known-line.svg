@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-04-one-known-line from figs/A3/a3-04-box.py, function known; fig:grt-known -->
-<metadata id="m3-figure">{"name": "a3-04-one-known-line", "source": "figs/A3/a3-04-box.py", "function": "known", "labels": ["fig:grt-known"], "sha256": "f762a2f3c6ce57bbf50af8a2a924f9066993171e2d02156ebf6f5b34990541b4", "kind": "graph", "alt": "What the scale reads too much, against the wavelength from 400 to 700 nanometres. With the number on the packet a broken line rises from 4.0 to 7.0 nanometres. After one known line at 589 nanometres the full line lies on zero, in a grey band of about 4 nanometres to both sides."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-one-known-line", "source": "figs/A3/a3-04-box.py", "function": "known", "labels": ["fig:grt-known"], "sha256": "fa7c404d32e568a02fcea95402da4641704620f6d7b10815d4b118039ef6df3b", "kind": "graph", "alt": "What the scale reads too much, against the wavelength from 400 to 700 nanometres. With the number on the packet a broken line rises from 4.0 to 7.0 nanometres. After one known line at 589 nanometres the full line lies on zero, in a grey band of about 4 nanometres to both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

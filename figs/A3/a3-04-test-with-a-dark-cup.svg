@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure a3-04-test-with-a-dark-cup from figs/A3/a3-04-astray.py, function dark; fig:grt-dark-cup -->
-<metadata id="m3-figure">{"name": "a3-04-test-with-a-dark-cup", "source": "figs/A3/a3-04-astray.py", "function": "dark", "labels": ["fig:grt-dark-cup"], "sha256": "65387d1d816fc34575cbb31f65073508cf37d50d4bf8feb593c15b17fc7b537b", "kind": "apparatus", "alt": "Two rows. Above, light goes through a cup of clear water, and the bar for the light at one place of the scale is full, 100 percent. Below, a cup with dark red water stops all the green light, and the bar is still 2 percent long. This is stray light."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-test-with-a-dark-cup", "source": "figs/A3/a3-04-astray.py", "function": "dark", "labels": ["fig:grt-dark-cup"], "sha256": "2fc56b20083c6cba5db8abdcf4169910dd3916bb6226101b48c01d5ad62f9cd6", "kind": "apparatus", "alt": "Two rows. Above, light goes through a cup of clear water, and the bar for the light at one place of the scale is full, 100 percent. Below, a cup with dark red water stops all the green light, and the bar is still 2 percent long. This is stray light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

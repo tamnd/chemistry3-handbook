@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-04-spectrum-of-mercury from figs/A3/a3-04-machine.py, function mercury; fig:grt-mercury -->
-<metadata id="m3-figure">{"name": "a3-04-spectrum-of-mercury", "source": "figs/A3/a3-04-machine.py", "function": "mercury", "labels": ["fig:grt-mercury"], "sha256": "fd008bfaaf89f6f97b659b07d6db1befa64fa497399a1e6f4608cef0c1c1e9f0", "kind": "spectrum", "alt": "The light of a fluorescent lamp from 410 to 647 nanometres. Sharp lines stand at 435.8, 546.1, 577.0 and 579.1 nanometres, marked with mercury. The line at 435.8 is low. Two broad hills lie near 510 and 588 nanometres, and a small line without a mark stands near 615."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-spectrum-of-mercury", "source": "figs/A3/a3-04-machine.py", "function": "mercury", "labels": ["fig:grt-mercury"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "spectrum", "alt": "The light of a fluorescent lamp from 410 to 647 nanometres. Sharp lines stand at 435.8, 546.1, 577.0 and 579.1 nanometres, marked with mercury. The line at 435.8 is low. Two broad hills lie near 510 and 588 nanometres, and a small line without a mark stands near 615."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

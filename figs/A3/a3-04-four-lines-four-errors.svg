@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-04-four-lines-four-errors from figs/A3/a3-04-machine.py, function errors; fig:grt-four-errors -->
-<metadata id="m3-figure">{"name": "a3-04-four-lines-four-errors", "source": "figs/A3/a3-04-machine.py", "function": "errors", "labels": ["fig:grt-four-errors"], "sha256": "fd008bfaaf89f6f97b659b07d6db1befa64fa497399a1e6f4608cef0c1c1e9f0", "kind": "graph", "alt": "Four dots with bars against a line at zero. The dots stand at minus 0.04, minus 0.13, minus 0.09 and plus 0.03 nanometres. The bars, the widths of the lines at half height, reach 0.7 and 0.9 nanometres to each side for the first two lines and 0.2 for the last two."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-four-lines-four-errors", "source": "figs/A3/a3-04-machine.py", "function": "errors", "labels": ["fig:grt-four-errors"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "graph", "alt": "Four dots with bars against a line at zero. The dots stand at minus 0.04, minus 0.13, minus 0.09 and plus 0.03 nanometres. The bars, the widths of the lines at half height, reach 0.7 and 0.9 nanometres to each side for the first two lines and 0.2 for the last two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

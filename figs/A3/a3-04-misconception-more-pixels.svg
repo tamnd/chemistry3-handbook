@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.67pt" height="183.87pt" viewBox="0 0 367.67 183.87">
 <!-- figure a3-04-misconception-more-pixels from figs/A3/a3-04-rest.py, function pixels; fig:grt-pixels -->
-<metadata id="m3-figure">{"name": "a3-04-misconception-more-pixels", "source": "figs/A3/a3-04-rest.py", "function": "pixels", "labels": ["fig:grt-pixels"], "sha256": "05c9e3fc37395211beea29ceba6270965ab6f2966b3a1f786d53cd7f22b2560c", "kind": "graph", "alt": "The green line at 546 nanometres twice. On the left there is a point for each nanometre, and three points lie on top of the line. On the right there is a point for each 0.22 nanometres, and about 13 points lie on top. The line is 3 nanometres wide in both."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-misconception-more-pixels", "source": "figs/A3/a3-04-rest.py", "function": "pixels", "labels": ["fig:grt-pixels"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "graph", "alt": "The green line at 546 nanometres twice. On the left there is a point for each nanometre, and three points lie on top of the line. On the right there is a point for each 0.22 nanometres, and about 13 points lie on top. The line is 3 nanometres wide in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

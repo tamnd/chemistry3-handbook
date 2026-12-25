@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.12pt" height="155.07pt" viewBox="0 0 365.12 155.07">
 <!-- figure a3-04-answer-two-films from figs/A3/a3-04-rest.py, function answer; fig:grt-answer-films -->
-<metadata id="m3-figure">{"name": "a3-04-answer-two-films", "source": "figs/A3/a3-04-rest.py", "function": "answer", "labels": ["fig:grt-answer-films"], "sha256": "05c9e3fc37395211beea29ceba6270965ab6f2966b3a1f786d53cd7f22b2560c", "kind": "graph", "alt": "Two scales from 0 to 270 millimetres. With 500 slits in a millimetre 450, 550 and 650 nanometres stand at 69, 86 and 103 millimetres. With 1,000 slits they stand at 151, 198 and 257 millimetres. The wall ends at 170 millimetres, so green and red of the second film fall beside it."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-answer-two-films", "source": "figs/A3/a3-04-rest.py", "function": "answer", "labels": ["fig:grt-answer-films"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "graph", "alt": "Two scales from 0 to 270 millimetres. With 500 slits in a millimetre 450, 550 and 650 nanometres stand at 69, 86 and 103 millimetres. With 1,000 slits they stand at 151, 198 and 257 millimetres. The wall ends at 170 millimetres, so green and red of the second film fall beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

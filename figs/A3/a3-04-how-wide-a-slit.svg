@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure a3-04-how-wide-a-slit from figs/A3/a3-04-slit.py, function wide; fig:grt-how-wide -->
-<metadata id="m3-figure">{"name": "a3-04-how-wide-a-slit", "source": "figs/A3/a3-04-slit.py", "function": "wide", "labels": ["fig:grt-how-wide"], "sha256": "9c405c12f03f5e1ecec2b6763f625cbf72263d3c07245fcdeede82190f0e5032", "kind": "graph", "alt": "The yellow pair at 577.0 and 579.1 nanometres through three slits. At 0.2 millimetres there are two separate fields. At 0.4 millimetres they touch, and a small piece in the middle is twice as high. At 0.8 millimetres they are one broad field with a high middle."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-how-wide-a-slit", "source": "figs/A3/a3-04-slit.py", "function": "wide", "labels": ["fig:grt-how-wide"], "sha256": "da93bb8b117010b5175f55c07697bacf0111403477c298880206904294524487", "kind": "graph", "alt": "The yellow pair at 577.0 and 579.1 nanometres through three slits. At 0.2 millimetres there are two separate fields. At 0.4 millimetres they touch, and a small piece in the middle is twice as high. At 0.8 millimetres they are one broad field with a high middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

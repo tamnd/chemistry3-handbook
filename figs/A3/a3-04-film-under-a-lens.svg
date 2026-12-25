@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure a3-04-film-under-a-lens from figs/A3/a3-04-waves.py, function under; fig:grt-film -->
-<metadata id="m3-figure">{"name": "a3-04-film-under-a-lens", "source": "figs/A3/a3-04-waves.py", "function": "under", "labels": ["fig:grt-film"], "sha256": "d2bf4faba95bd4b13833d44b6d37903a8c071ca88399cdeda283e0d6ffab2d18", "kind": "drawing", "alt": "A strip of the film with 19 equal slits. From the middle of one slit to the middle of the next one there are 2 micrometres. Under the film lies a bacterium of 2 micrometres, as long as this distance. Beside it is the edge of a hair, 70 micrometres thick, of which only a part fits into the picture. A bar shows 10 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-film-under-a-lens", "source": "figs/A3/a3-04-waves.py", "function": "under", "labels": ["fig:grt-film"], "sha256": "e387e7a3b9a54a5b4cb0ffa354ce46bb88165b1752971a610bf5fb4061b747c9", "kind": "drawing", "alt": "A strip of the film with 19 equal slits. From the middle of one slit to the middle of the next one there are 2 micrometres. Under the film lies a bacterium of 2 micrometres, as long as this distance. Beside it is the edge of a hair, 70 micrometres thick, of which only a part fits into the picture. A bar shows 10 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

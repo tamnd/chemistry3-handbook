@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure a3-04-check-one-line-or-two from figs/A3/a3-04-slit.py, function which; fig:grt-check-lines -->
-<metadata id="m3-figure">{"name": "a3-04-check-one-line-or-two", "source": "figs/A3/a3-04-slit.py", "function": "which", "labels": ["fig:grt-check-lines"], "sha256": "9c405c12f03f5e1ecec2b6763f625cbf72263d3c07245fcdeede82190f0e5032", "kind": "graph", "alt": "Three curves A, B and C of the same two lines, all equally high. A is a broad field with a high part in the middle that is a third as wide as the whole. B is one very broad field, and its high part takes nearly half of it. C has two separate narrow fields."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-check-one-line-or-two", "source": "figs/A3/a3-04-slit.py", "function": "which", "labels": ["fig:grt-check-lines"], "sha256": "da93bb8b117010b5175f55c07697bacf0111403477c298880206904294524487", "kind": "graph", "alt": "Three curves A, B and C of the same two lines, all equally high. A is a broad field with a high part in the middle that is a third as wide as the whole. B is one very broad field, and its high part takes nearly half of it. C has two separate narrow fields."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

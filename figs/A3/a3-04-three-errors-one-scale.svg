@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-three-errors-one-scale from figs/A3/a3-04-box.py, function three; fig:grt-errors -->
-<metadata id="m3-figure">{"name": "a3-04-three-errors-one-scale", "source": "figs/A3/a3-04-box.py", "function": "three", "labels": ["fig:grt-errors"], "sha256": "6f7f34c1669848024c5031f426e0e9c5839cf7ebb57b12094b0130421c9696c9", "kind": "graph", "alt": "Uncertainty in nanometres against the wavelength from 400 to 700 nanometres. The place gives about 3 everywhere. The length gives 2.6 at 400 and 4.1 at 700. The film gives 4 at 400 and 7 at 700. All together give 5.7 at 400 and 8.6 at 700."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-three-errors-one-scale", "source": "figs/A3/a3-04-box.py", "function": "three", "labels": ["fig:grt-errors"], "sha256": "fa7c404d32e568a02fcea95402da4641704620f6d7b10815d4b118039ef6df3b", "kind": "graph", "alt": "Uncertainty in nanometres against the wavelength from 400 to 700 nanometres. The place gives about 3 everywhere. The length gives 2.6 at 400 and 4.1 at 700. The film gives 4 at 400 and 7 at 700. All together give 5.7 at 400 and 8.6 at 700."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,7 +44,7 @@ The table from the side. The lamp stands behind white paper, half a metre from t
 2. **Compute three places.** Where should 450, 550 and 650 nm stand in *your* box? Use @eq:grt-scale and mark the three places on the scale with a pencil.
 3. **Mix the water.** Fill the jug with tap water to half a litre, let 12 drops of food colour fall in, and stir. This is the strong water, 24 drops in a litre. Keep one cup of it, with a label. Rinse the jug three times. Then make a litre with 4 drops, keep a cup of it, pour half of the jug away, fill up to a litre, and you have 2 drops in a litre. Keep a cup of that one, too. A last cup gets plain water.
 
-**After sunset, with the film**
+*After sunset, with the film*
 
 4. **Set up.** Put the cup of plain water on the tray, close before the slit. Pour water in or out with the spoon until its surface stands at half the height of the slit. So the lower half of the slit gets light through the water, and the upper half gets light through the empty part of the cup. Mark the place of the cup, and mark the height of the water on its side. All the cups are filled to this mark.
 5. **One picture with everything in it.** Hold the camera against the film. In the picture you see two bands of colour, one above the other, and the scale (@fig:grt-lab-picture). The brightness must stay under 250. Fix the focus and the brightness if your phone can do it. Take three pictures of the plain water, and three of the strong water in the same place.

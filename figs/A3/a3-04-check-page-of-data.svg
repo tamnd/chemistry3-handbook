@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.57pt" height="194.47pt" viewBox="0 0 333.57 194.47">
 <!-- figure a3-04-check-page-of-data from figs/A3/a3-04-machine.py, function sheet; fig:grt-check-page -->
-<metadata id="m3-figure">{"name": "a3-04-check-page-of-data", "source": "figs/A3/a3-04-machine.py", "function": "sheet", "labels": ["fig:grt-check-page"], "sha256": "04f011aa999552fba2ae97d50eb8fd5a5f423eda801ec76bce1d3bb499010130", "kind": "drawing", "alt": "An invented page of data for a model instrument. Range 325 to 1000 nm. Bandwidth 5 nm. Error of the wavelength 1 nm. Step between two points 0.1 nm. Stray light less than 0.5 percent. Display up to an absorbance of 3.0. Light source lamp with a tungsten wire."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-check-page-of-data", "source": "figs/A3/a3-04-machine.py", "function": "sheet", "labels": ["fig:grt-check-page"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "drawing", "alt": "An invented page of data for a model instrument. Range 325 to 1000 nm. Bandwidth 5 nm. Error of the wavelength 1 nm. Step between two points 0.1 nm. Stray light less than 0.5 percent. Display up to an absorbance of 3.0. Light source lamp with a tungsten wire."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

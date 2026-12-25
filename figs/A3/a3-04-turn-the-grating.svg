@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-04-turn-the-grating from figs/A3/a3-04-machine.py, function turn; fig:grt-turn -->
-<metadata id="m3-figure">{"name": "a3-04-turn-the-grating", "source": "figs/A3/a3-04-machine.py", "function": "turn", "labels": ["fig:grt-turn"], "sha256": "04f011aa999552fba2ae97d50eb8fd5a5f423eda801ec76bce1d3bb499010130", "kind": "drawing", "alt": "Three positions of a grating with 1,200 lines in a millimetre. Turned by 14.4 degrees it sends 400 nanometres to the slit, with a guest of 200. Turned by 21.9 degrees it sends 600 nanometres, with a guest of 300. Turned by 29.8 degrees it sends 800 nanometres, with a guest of 400 nanometres. The ways in and out stay the same."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-turn-the-grating", "source": "figs/A3/a3-04-machine.py", "function": "turn", "labels": ["fig:grt-turn"], "sha256": "0be0ea7e8387653e88aec95160f776430b31b6727ee9d41ad9bcfc6b3eb91f26", "kind": "drawing", "alt": "Three positions of a grating with 1,200 lines in a millimetre. Turned by 14.4 degrees it sends 400 nanometres to the slit, with a guest of 200. Turned by 21.9 degrees it sends 600 nanometres, with a guest of 300. Turned by 29.8 degrees it sends 800 nanometres, with a guest of 400 nanometres. The ways in and out stay the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

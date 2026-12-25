@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.33pt" height="205.27pt" viewBox="0 0 334.33 205.27">
 <!-- figure a3-04-two-slits-in-step from figs/A3/a3-04-waves.py, function step; fig:grt-two-slits -->
-<metadata id="m3-figure">{"name": "a3-04-two-slits-in-step", "source": "figs/A3/a3-04-waves.py", "function": "step", "labels": ["fig:grt-two-slits"], "sha256": "f1a8465a6e28e358b0cc45ec8d2ef5e062d122737db551863d6b57ccee9cf7e4", "kind": "drawing", "alt": "Two panels, each with a wall with two slits and a wave from each slit in one direction. On the left the lower way is one whole wavelength longer, hills stand beside hills, and the light is bright. On the right the direction is flatter, the lower way is half a wavelength longer, hills stand beside valleys, and it is dark."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-two-slits-in-step", "source": "figs/A3/a3-04-waves.py", "function": "step", "labels": ["fig:grt-two-slits"], "sha256": "e387e7a3b9a54a5b4cb0ffa354ce46bb88165b1752971a610bf5fb4061b747c9", "kind": "drawing", "alt": "Two panels, each with a wall with two slits and a wave from each slit in one direction. On the left the lower way is one whole wavelength longer, hills stand beside hills, and the light is bright. On the right the direction is flatter, the lower way is half a wavelength longer, hills stand beside valleys, and it is dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

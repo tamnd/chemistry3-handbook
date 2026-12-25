@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure a3-04-problem-flat-bottom from figs/A3/a3-04-rest.py, function flat; fig:grt-problem-flat -->
-<metadata id="m3-figure">{"name": "a3-04-problem-flat-bottom", "source": "figs/A3/a3-04-rest.py", "function": "flat", "labels": ["fig:grt-problem-flat"], "sha256": "05c9e3fc37395211beea29ceba6270965ab6f2966b3a1f786d53cd7f22b2560c", "kind": "graph", "alt": "Five points of the absorbance shown against the drops in a litre. At 5, 10 and 20 drops the points rise nearly in a straight line to 0.24, 0.48 and 0.93. At 40 drops it is 1.53, and at 80 drops only 1.70."}</metadata>
+<metadata id="m3-figure">{"name": "a3-04-problem-flat-bottom", "source": "figs/A3/a3-04-rest.py", "function": "flat", "labels": ["fig:grt-problem-flat"], "sha256": "13681abdab2ffc6ceadd941ae8c548c2da1ea26a6d977a626d571ed7e6c95b51", "kind": "graph", "alt": "Five points of the absorbance shown against the drops in a litre. At 5, 10 and 20 drops the points rise nearly in a straight line to 0.24, 0.48 and 0.93. At 40 drops it is 1.53, and at 80 drops only 1.70."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
