@@ -53,7 +53,7 @@ $$55{,}000 \times 108 \times 10^{-9}\ \text{s} = 0.006\ \text{s}$$
 
 for as many visits as there are molecules.
 
-*What it says.* The nuclei take a good part of a second to calm down by themselves. In this time one gadolinium has called on its whole share of the water many times over. That is how a thousandth of a mole changes a litre.
+*What it says.* The nuclei in a body take about a second to calm down by themselves, some a little less and some more. In this time one gadolinium has called on its whole share of the water many times over. That is how a thousandth of a mole changes a litre.
 :::
 
 ## Two hands on the metal {#sec:wrk-free-gadolinium}

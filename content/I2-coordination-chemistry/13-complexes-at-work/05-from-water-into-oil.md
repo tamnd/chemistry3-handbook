@@ -97,6 +97,8 @@ So this job hangs on the *gap*, and on a comparison with water. It is the same t
 
 The gap is not all. Between cobalt and nickel A is much better than B, although both hold with the same atoms. The shape of the tails and how much room there is have a part in it. Nobody would have found the 1.7 with a pencil.
 
+And ask the first question of the passport once more: how many neighbours? In water cobalt(II) has six. In the oil with A or B its light is that of cobalt with *four*, in a tetrahedron [@raiguel2026]. Four take less room between bulky tails than six. The nickel of our little sum stays at six. According to the same paper this change does little to the order of the metals, so it is not the whole answer to the 1.7 either.
+
 ## And back again {#sec:wrk-back}
 
 A metal in the oil is of no use to anybody. How does one get it out?

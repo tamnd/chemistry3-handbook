@@ -22,7 +22,7 @@ Find three packages. One: a jar or a can of black olives. Two: a shampoo or a pi
 - **Not among the three:** no cleaner for the house and no medicine. Leave them where they are.
 - **Glass:** hold a jar over the table and put it down before you write.
 - **A small child in the room:** put the packages back in their place when you stop.
-- **If something goes wrong:** if a jar breaks, keep others away and pick up the pieces with a brush and a dustpan, not with your fingers. Throw the food away, since there may be glass in it.
+- **If something goes wrong:** if a jar breaks, keep others away and pick up the pieces with a brush and a dustpan, not with your fingers. Throw the food away, since there may be glass in it. Wash a small cut and press a clean cloth on it. If it is wide or does not stop after ten minutes, go to a doctor, and if it bleeds heavily, call the emergency number.
 - **An allergy** is a question for the label itself and for a doctor. This page does not help with it.
 
 :::
