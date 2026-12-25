@@ -18,7 +18,7 @@ readout:
     label: {en: "Argon in the best purge, percent", vi: "Argon trong dòng xả tốt nhất, phần trăm"}
     digits: 0
   - key: lost
-    label: {en: "Lost gas costs there, dollars", vi: "Khí mất ở đó, đô la"}
+    label: {en: "Lost gas costs there, dollars", vi: "Tiền khí mất ở đó, đô la"}
     digits: 1
   - key: pump
     label: {en: "Pumping costs there, dollars", vi: "Tiền bơm ở đó, đô la"}
@@ -35,7 +35,7 @@ say:
     vi: "Khí đắt so với tiền bơm. Hãy khép dòng xả lại một chút: ít khí tốt đi ra hơn, và nhiều argon quay vòng hơn."
   open:
     en: "The pumping is dear against the gas. Open the purge a little: the loop gets smaller, and more good gas is lost."
-    vi: "Tiền bơm đắt so với khí. Hãy mở dòng xả thêm một chút: vòng tuần hoàn nhỏ lại, và mất nhiều khí tốt hơn."
+    vi: "Tiền bơm đắt so với khí. Hãy mở dòng xả thêm một chút: vòng nhỏ lại, và mất nhiều khí tốt hơn."
 # By hand, first line: r = 0.013/1.3 = 0.01, q = sqrt(3.96/0.95) = 2.0417, argon 1/3.0417 = 32.9 percent.
 checks:
   - in: {gas: 1.3, pumping: 13}
