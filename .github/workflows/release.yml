@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "17 22 * * *"
   workflow_dispatch:
+    inputs:
+      base:
+        description: "Branch or commit from which the release is made. Empty: main."
+        required: false
+        default: ""
 
 permissions: {}
 
@@ -29,6 +34,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      RELEASE_BASE: ${{ inputs.base }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

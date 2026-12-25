@@ -1,0 +1,16 @@
+key: mendelsohn2026
+type: article
+authors: [Lauren N. Mendelsohn, Paul J. Chirik]
+title: "A Tutorial on the Mechanisms of Group 9 Transition-Metal-Catalyzed Asymmetric Olefin Hydrogenation"
+journal: "Organometallics"
+volume: 45
+number: 8
+pages: 913-939
+year: 2026
+doi: 10.1021/acs.organomet.5c00512
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13126682/
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0. The parts on rhodium were read in the open full text of Europe PMC."
+uses:
+  O3/09: "The crystal of the common complex, the three ways out, the spectrum of the liquid, the pressure of hydrogen, and the helpers for which hydrogen comes first."
