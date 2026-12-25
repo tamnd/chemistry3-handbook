@@ -25,7 +25,7 @@ chbFigure("fcm-wash-the-ore", (function () {
         out.push('<text class="num" x="' + (X0 - 7) + '" y="' + t.f2(y(i / 5) + 4) + '" text-anchor="end">' + 20 * i + "</text>");
       }
       for (i = 0; i <= 6; i++) out.push('<text class="num" x="' + t.f2(x(i)) + '" y="' + (Y0 + 17) + '" text-anchor="middle">' + i + "</text>");
-      out.push('<line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + y(1) + '"/>');
+      out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + y(1) + '"/>');
       words((X0 + X1) / 2, H - 14, vi ? "số lần đãi" : "number of washings", 'text-anchor="middle"');
       words(X0 - 28, 18, vi ? "phần trăm" : "percent");
       [["recovery", RUST], ["grade", TEAL]].forEach(function (c) {
