@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-10-problem-passport from figs/I2/i2-10-problem-passport.py, function passport; fig:stb-passport -->
-<metadata id="m3-figure">{"name": "i2-10-problem-passport", "source": "figs/I2/i2-10-problem-passport.py", "function": "passport", "labels": ["fig:stb-passport"], "sha256": "535487914ee9986b1949108e7ed867083512388560316c1a473c9885b35a6004", "kind": "structure", "alt": "Left: a nickel ion with six ammonia molecules at the corners of an octahedron, in brackets with the charge 2+. Right: a list. Formula and shape are filled in. Oxidation number, d electrons, unpaired electrons, all six together and one ligand stays are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-problem-passport", "source": "figs/I2/i2-10-problem-passport.py", "function": "passport", "labels": ["fig:stb-passport"], "sha256": "5c778058e2807a4263aa9eee880df38b2b89fc7ada898b1c44350f52c207bcaf", "kind": "structure", "alt": "Left: a nickel ion with six ammonia molecules at the corners of an octahedron, in brackets with the charge 2+. Right: a list. Formula and shape are filled in. Oxidation number, d electrons, unpaired electrons, all six together and one ligand stays are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

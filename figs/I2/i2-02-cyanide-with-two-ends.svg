@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-02-cyanide-with-two-ends from figs/I2/i2-02-cyanide-with-two-ends.py, function cyanide_with_two_ends; fig:lig-cyanide -->
-<metadata id="m3-figure">{"name": "i2-02-cyanide-with-two-ends", "source": "figs/I2/i2-02-cyanide-with-two-ends.py", "function": "cyanide_with_two_ends", "labels": ["fig:lig-cyanide"], "sha256": "6dfa00887ad3d15b6dc8e7e813b611f1ac98e8441a2a2b9576cd9f58cd655758", "kind": "structure", "alt": "Above, the free cyanide ion with one lone pair on carbon, to the left, and one on nitrogen, to the right. Below, the same ion between two metals M in one straight line. In Prussian blue it is 192 pm from metal to carbon, 115 pm from carbon to nitrogen and 204 pm from nitrogen to metal, together about 510 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-cyanide-with-two-ends", "source": "figs/I2/i2-02-cyanide-with-two-ends.py", "function": "cyanide_with_two_ends", "labels": ["fig:lig-cyanide"], "sha256": "5da88eb4cf98f5681c22fb710b73cd536e3695a54d70a6fba910fe80dd7b8db6", "kind": "structure", "alt": "Above, the free cyanide ion with one lone pair on carbon, to the left, and one on nitrogen, to the right. Below, the same ion between two metals M in one straight line. In Prussian blue it is 192 pm from metal to carbon, 115 pm from carbon to nitrogen and 204 pm from nitrogen to metal, together about 510 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

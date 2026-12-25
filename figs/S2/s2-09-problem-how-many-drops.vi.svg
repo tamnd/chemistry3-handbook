@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure s2-09-problem-how-many-drops from figs/S2/s2-09-problem-how-many-drops.py, function problem_how_many_drops; fig:drp-problem-how-many-drops -->
-<metadata id="m3-figure">{"name": "s2-09-problem-how-many-drops", "source": "figs/S2/s2-09-problem-how-many-drops.py", "function": "problem_how_many_drops", "labels": ["fig:drp-problem-how-many-drops"], "sha256": "dde77daca4ee0c6b51b1e87ce48cbf1cdbe6595dd60555a17b2b20543ecf7718", "kind": "drawing", "sidecar": "e1c61f6d89630cb564bf30b01f3f8d05c096a4dbd6bd36221a3a2ee23f5ea7ae", "alt": "Seven drops of water on baking paper. Three drops in a group touch each other. Two other drops touch. Two more drops lie far from the rest."}</metadata>
+<metadata id="m3-figure">{"name": "s2-09-problem-how-many-drops", "source": "figs/S2/s2-09-problem-how-many-drops.py", "function": "problem_how_many_drops", "labels": ["fig:drp-problem-how-many-drops"], "sha256": "dde77daca4ee0c6b51b1e87ce48cbf1cdbe6595dd60555a17b2b20543ecf7718", "kind": "drawing", "sidecar": "17be65e90bc224e2307e22f650846a53d1e9da7c3a190fb9b5c1db55b3e0b0bf", "alt": "Seven drops of water on baking paper. Three drops in a group touch each other. Two other drops touch. Two more drops lie far from the rest."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.93 1.97 L 357.6 1.97 L 357.6 123.17 L 2.93 123.17 Z M 2.93 1.97 "/>

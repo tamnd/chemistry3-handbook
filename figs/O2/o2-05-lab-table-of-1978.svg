@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure o2-05-lab-table-of-1978 from figs/O2/o2-05-lab-table-of-1978.py, function table; fig:acy-lab-table -->
-<metadata id="m3-figure">{"name": "o2-05-lab-table-of-1978", "source": "figs/O2/o2-05-lab-table-of-1978.py", "function": "table", "labels": ["fig:acy-lab-table"], "sha256": "24839986dddcf78b718e33cfb3e91f5ba917b7465f204cef1620a69710ad0ef5", "kind": "graph", "alt": "Ten rows, one for each ester, with a dot at its half-life on a line of powers of ten. From the fastest: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, benzyl acetate 1.1 years, ethyl acetate 2 years, ethyl propanoate 2.5 years, ethyl butanoate 5.8 years, propan-2-yl acetate 8.4 years, ethyl 2-methylpropanoate 9.6 years, tert-butyl acetate 140 years. The last one is far to the right of the others."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-lab-table-of-1978", "source": "figs/O2/o2-05-lab-table-of-1978.py", "function": "table", "labels": ["fig:acy-lab-table"], "sha256": "411443ea7240919f1acd85536a97bcc70b7a581d9ef3b3fd341802d7a0385efb", "kind": "graph", "alt": "Ten rows, one for each ester, with a dot at its half-life on a line of powers of ten. From the fastest: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, benzyl acetate 1.1 years, ethyl acetate 2 years, ethyl propanoate 2.5 years, ethyl butanoate 5.8 years, propan-2-yl acetate 8.4 years, ethyl 2-methylpropanoate 9.6 years, tert-butyl acetate 140 years. The last one is far to the right of the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
