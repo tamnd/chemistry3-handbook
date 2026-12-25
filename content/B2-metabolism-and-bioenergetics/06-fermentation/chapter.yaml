@@ -32,4 +32,4 @@ figures:
   - b2-06-summary-empty-trays
 sims: []
 data: [three-fermentations]
-sources: [brooks2020, cardinale2020, fagernes2017, malina2021, nistethanol2026, poisoncontrolsalt2026, robergs2004, robergs2021, schwane1983, wikipediacoricycle2026, wikipediaethanolfermentation2026, wikipediafermentation2026, wikipediapasteureffect2026, wikipediapyruvatedecarboxylase2026]
+sources: [boning2005, brooks2020, cardinale2020, fagernes2017, malina2021, nhsanaphylaxis2026, nistethanol2026, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolsalt2026, robergs2004, robergs2021, schwane1983, wikipediacoricycle2026, wikipediapasteureffect2026, wikipediapyruvatedecarboxylase2026]

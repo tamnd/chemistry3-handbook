@@ -1,0 +1,16 @@
+key: schwane1983
+type: article
+authors: [J. A. Schwane, B. G. Watrous, S. R. Johnson, R. B. Armstrong]
+title: "Is lactic acid related to delayed-onset muscle soreness?"
+journal: "The Physician and Sportsmedicine"
+volume: 11
+number: 3
+year: 1983
+pages: "124-131"
+doi: 10.1080/00913847.1983.11708485
+url: https://doi.org/10.1080/00913847.1983.11708485
+accessed: 2026-12-26
+open: false
+note: "Only the abstract was read, at Europe PMC. Level running raised lactic acid and gave no soreness. Downhill running did not raise it and gave soreness."
+uses:
+  B2/06: "That the ache after a run and lactic acid did not go together."

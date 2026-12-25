@@ -1,0 +1,16 @@
+key: robergs2021
+type: article
+authors: [Robert A. Robergs]
+title: "Quantifying H+ exchange from muscle cytosolic energy catabolism using metabolite flux and H+ coefficients from multiple competitive cation binding: New evidence for consideration in established theories"
+journal: "Physiological Reports"
+volume: 9
+number: 7
+year: 2021
+pages: "e14728"
+doi: 10.14814/phy2.14728
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8077081/
+accessed: 2026-12-26
+open: true
+note: "Read in parts: the history, the answer to the critique of the paper of 2004, and the count of H+ in a model muscle."
+uses:
+  B2/06: "The history of the quarrel, and that a part of the critique was right."
