@@ -1,0 +1,46 @@
+# P6, chapter 12. The fifty looks of Perrin at two layers of a drop, in the order of his page (data/P1/perrin-1909/extract/fifty-looks.csv).
+# The bars show how often each count came so far, and the rings show what pure chance with the same mean gives. The places of the grains in the
+# field are invented and called so. The still picture is figs/P6/p6-12-look-again.py.
+inputs:
+  - key: layer
+    label: {en: "Layer: 1 lower, 2 upper", vi: "Lớp: 1 dưới, 2 trên"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: looks
+    label: {en: "Looks so far", vi: "Số lần đã nhìn"}
+    min: 1
+    max: 50
+    step: 1
+    start: 5
+readout:
+  - key: mean
+    label: {en: "Mean so far", vi: "Trung bình đến lúc này"}
+    digits: 2
+  - key: variance
+    label: {en: "Variance so far", vi: "Phương sai đến lúc này"}
+    digits: 2
+say:
+  few:
+    en: "A few looks say little. Take the next look, and see how far one count can move the mean and the variance."
+    vi: "Vài lần nhìn chưa nói được nhiều. Hãy nhìn thêm một lần và xem một lần đếm làm trung bình và phương sai đổi bao nhiêu."
+  some:
+    en: "The mean settles first. The variance still jumps when a rare count comes in."
+    vi: "Trung bình ổn định trước. Phương sai vẫn nhảy khi gặp một số đếm hiếm."
+  lower:
+    en: "Bars and rings have the same shape, but the variance stays below the mean. Is that a law, or only chance? Fifty looks cannot tell."
+    vi: "Các cột và các vòng có cùng dáng, nhưng phương sai nhỏ hơn trung bình. Đó là quy luật hay chỉ là ngẫu nhiên? Năm mươi lần nhìn chưa đủ để biết."
+  upper:
+    en: "In the upper layer the grains are rarer, and an empty field is the most frequent count. Mean and variance end close together."
+    vi: "Ở lớp trên hạt thưa hơn, và trường nhìn trống là kết quả hay gặp nhất. Trung bình và phương sai cuối cùng gần nhau."
+# By hand: the first five counts below are 3, 2, 0, 3, 2. Their mean is 2, and the squares of the misses are 1 + 0 + 4 + 1 + 0 = 6; 6/5 = 1.2.
+checks:
+  - in: {layer: 1, looks: 5}
+    out: {mean: 2, variance: 1.2, say: few}
+  - in: {layer: 1, looks: 20}
+    out: {mean: 2.45, variance: 1.7475, say: some}
+  - in: {layer: 1, looks: 50}
+    out: {mean: 2.12, variance: 1.6256, say: lower}
+  - in: {layer: 2, looks: 50}
+    out: {mean: 0.92, variance: 1.0736, say: upper}

@@ -1,0 +1,14 @@
+key: yarnell1973
+type: article
+authors: [J. L. Yarnell, M. J. Katz, R. G. Wenzel, S. H. Koenig]
+title: Structure Factor and Radial Distribution Function for Liquid Argon at 85 K
+journal: Physical Review A
+volume: 7
+year: 1973
+pages: "2130"
+doi: 10.1103/PhysRevA.7.2130
+accessed: 2026-12-24
+open: false
+note: We did not open the paper. We know it from sullivan2025, which uses its structure factor.
+uses:
+  P6/11: "Named as the measurement behind the numbers of sullivan2025."

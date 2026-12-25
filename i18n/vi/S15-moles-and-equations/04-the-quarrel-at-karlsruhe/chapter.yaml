@@ -1,5 +1,5 @@
 title: Cuộc tranh cãi ở Karlsruhe
-budget: 34
+budget: 32
 concepts: [relative-gas-density]
 figures:
   - s15-04-two-cards-for-water
@@ -40,6 +40,6 @@ sims: []
 data: [S15/cannizzaro-1858]
 sources: [cannizzaro1858, avogadro1811, gaylussac1809, wurtz1860, tilden1912, kekule1861, mendeleev1897, mendeleev1869, webbook2026, williams2024, wikipediastaendehaus2026]
 source: content/S15-moles-and-equations/04-the-quarrel-at-karlsruhe/chapter.yaml
-source_hash: deb16712
+source_hash: fbd74de2
 translator: agent:vi-2026-12
 reviewed_by: ""

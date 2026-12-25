@@ -1,7 +1,7 @@
 ---
 title: Đường đi bị quên
 source: content/P3-chemical-thermodynamics/01-what-a-thermometer-tells/04-the-path-forgets.md
-source_hash: b9dd8e1a
+source_hash: c42c6ba6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -71,6 +71,10 @@ $$ \mathrm{d}U = \tfrac{3}{2}nR\,\mathrm{d}T + 0\,\mathrm{d}V, \qquad \text{nhi�
 2. Với nhiệt, $a$ vẫn như cũ, và độ dốc của nó theo $V$ là 0.
 3. Nhưng bây giờ $b = nRT/V$, và độ dốc của nó theo $T$ là $nR/V$. Số này không bằng 0.
 4. Vậy phép thử hỏng ở mọi trạng thái, và không có hàm nào của $T$ và $V$ nhận nhiệt làm độ biến thiên của mình.
+:::
+
+::: lean der:zer-heat-not-exact
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra nhiều hơn thế một chút. Nó không dùng phép thử ở trên. Nó giả sử rằng có ai đó có một hàm nhận nhiệt làm độ biến thiên, rồi đi từ đó đến một mâu thuẫn, với lượng khí bất kì. Cũng như với công ở F1, Chương 6, không thể có hàm ấy. Từ vật lí, Lean lấy $U = \frac{3}{2}nRT$ và $p = nRT/V$.
 :::
 
 ::: figure fig:zer-small-steps {fig=p3-01-small-steps-and-exact width=0.96}
