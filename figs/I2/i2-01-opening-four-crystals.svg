@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-01-opening-four-crystals from figs/I2/i2-01-opening-four-crystals.py, function opening_four_crystals; fig:wer-opening -->
-<metadata id="m3-figure">{"name": "i2-01-opening-four-crystals", "source": "figs/I2/i2-01-opening-four-crystals.py", "function": "opening_four_crystals", "labels": ["fig:wer-opening"], "sha256": "3ca8a4c6e5d3409ee51ba6bd168864ca3f7bb4a8cad4031902fa72bfd31104e0", "kind": "drawing", "alt": "A closed cupboard with a glass front. On its shelf stand four sealed tubes with crystals: yellow, labelled luteo; rose, labelled roseo; purple, labelled purpureo; green, labelled praseo. Under them stand the formulas of 1890, cobalt chloride with six, five, five and four ammonia, the rose one with one water, and the formulas of today with square brackets."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-opening-four-crystals", "source": "figs/I2/i2-01-opening-four-crystals.py", "function": "opening_four_crystals", "labels": ["fig:wer-opening"], "sha256": "fc7976e38c3c0613afecc1463e0b5d503d73350c56edb428ddc3dbe848fd67a3", "kind": "drawing", "alt": "A closed cupboard with a glass front. On its shelf stand four sealed tubes with crystals: yellow, labelled luteo; rose, labelled roseo; purple, labelled purpureo; green, labelled praseo. Under them stand the formulas of 1890, cobalt chloride with six, five, five and four ammonia, the rose one with one water, and the formulas of today with square brackets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

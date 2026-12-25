@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-01-problem-unknown-platinum from figs/I2/i2-01-problem-unknown-platinum.py, function problem_unknown_platinum; fig:wer-unknown -->
-<metadata id="m3-figure">{"name": "i2-01-problem-unknown-platinum", "source": "figs/I2/i2-01-problem-unknown-platinum.py", "function": "problem_unknown_platinum", "labels": ["fig:wer-unknown"], "sha256": "6d291b45b9b107d072f35c0bb82d53cc8dbc3de94b88b7a51a1e769171f93b87", "kind": "story", "alt": "Above, four letters on the axis of the molar conductivity: X 3.52, Z 228.9, W 256.8, Y 522.9. Below, four boxes of parts for one platinum with four hands: six ammonia and four chlorine; four and four; two and four; no ammonia, six chlorine and two potassium."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-problem-unknown-platinum", "source": "figs/I2/i2-01-problem-unknown-platinum.py", "function": "problem_unknown_platinum", "labels": ["fig:wer-unknown"], "sha256": "eb59c8b781444533241c9fce8a6b25664252fb86cba565c04f3e242ad49120ac", "kind": "story", "alt": "Above, four letters on the axis of the molar conductivity: X 3.52, Z 228.9, W 256.8, Y 522.9. Below, four boxes of parts for one platinum with four hands: six ammonia and four chlorine; four and four; two and four; no ammonia, six chlorine and two potassium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

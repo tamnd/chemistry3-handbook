@@ -1,0 +1,11 @@
+key: epapm2026
+type: web
+title: "Particulate Matter (PM) Basics"
+year: 2026
+publisher: "U.S. Environmental Protection Agency"
+url: https://www.epa.gov/pm-pollution/particulate-matter-pm-basics
+accessed: 2026-12-24
+open: true
+note: "Sizes of the particles, where they come from and how far into the body they get."
+uses:
+  E2/05: "What fine particles are, and how far they get into the lung."
