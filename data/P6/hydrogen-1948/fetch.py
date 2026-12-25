@@ -8,15 +8,17 @@ usage:
   python3 -I fetch.py DIR       download the scan of the paper (92 MB) to DIR and check it, then check the numbers
   python3 -I fetch.py --check   check the numbers only, without the network
 
-Tables 4 and 12 are typed from the images of pages 387 and 395, and the points of Figure 3 are read from page 389. The
-scan is there for a person who wants to compare. Date of the first download: 2026-12-24.
+Tables 4 and 12 are typed from the images of pages 387 and 395. The points of Figures 3 and 5 are read from pages 389 and
+395. The scan is there for a person who wants to compare. Date of the first download: 2026-12-24.
 
 The checks:
   * the two typings of each table are the same;
   * the heat of normal hydrogen is one quarter para and three quarters ortho within 0.005 cal/(mol K);
   * a sum over the levels J(J+1) 85.35 K gives the shares of H2 within 0.15 percent points and the heats within
     0.03 cal/(mol K), and 43.03 K gives the shares of D2 within 0.12. The authors also let the molecule stretch;
-  * the 27 points lie within 0.28 cal/(mol K) of the computed curve of the mixture 1 to 3 that does not change.
+  * the 27 points lie within 0.28 cal/(mol K) of the computed curve of the mixture 1 to 3 that does not change;
+  * the constant of H2 + D2 = 2 HD, summed over the levels of stiff molecules, passes the 17 points of Figure 5 within 15 %
+    and the 9 places on the curve within 2.5 %.
 """
 
 import csv
@@ -30,7 +32,8 @@ PDF = "jresv41n5p379_A1b.pdf"
 URL = "https://nvlpubs.nist.gov/nistpubs/jres/041/" + PDF
 HERE = os.path.dirname(os.path.abspath(__file__))
 GAS = 1.98714                                      # cal/(mol K), the value of the paper
-H2, D2 = 85.35, 43.03                              # K, the temperature of the turning, from the WebBook of NIST
+H2, HD, D2 = 85.35, 64.26, 43.03                   # K, the temperature of the turning, from the WebBook of NIST
+MASSES, FLOOR = 1.1928, 78.78                      # the factor of the masses, and the difference of the lowest levels in K
 faults = []
 
 
@@ -53,6 +56,14 @@ def ladder(first, theta, T):
     mean = sum(a * e for a, (e, _) in zip(w, rows)) / q
     square = sum(a * e * e for a, (e, _) in zip(w, rows)) / q
     return q, GAS * (2.5 + (square - mean * mean) / T**2)
+
+
+def constant(T):
+    """K of H2 + D2 = 2 HD from the masses, the turning and the lowest levels. No molecule shakes."""
+    hd = ladder(0, HD, T)[0] + ladder(1, HD, T)[0]
+    h2 = (ladder(0, H2, T)[0] + 3 * ladder(1, H2, T)[0]) / 4
+    d2 = (6 * ladder(0, D2, T)[0] + 3 * ladder(1, D2, T)[0]) / 9
+    return MASSES * hd * hd / (h2 * d2) * math.exp(-FLOOR / T)
 
 
 def check():
@@ -78,6 +89,13 @@ def check():
     gaps = [abs(r["cp"] - (ladder(0, H2, r["T_K"])[1] + 3 * ladder(1, H2, r["T_K"])[1]) / 4) for r in points]
     near("the largest gap of a point", max(gaps), 0.0, 0.28)
     print(f"27 points: {sum(gaps) / len(gaps):.3f} cal/(mol K) from the curve in the mean, {max(gaps):.3f} at most")
+    points = read("extract", "figure-5-points.csv")
+    near("the number of points of Figure 5", len(points), 17, 0)
+    off = [100 * abs(r["K"] / constant(r["T_K"]) - 1) for r in points]
+    near("the largest misfit of a constant in percent", max(off), 0.0, 15)
+    for r in read("extract", "figure-5-curve.csv"):
+        near(f"the curve at {r['T_K']:g} K in percent", 100 * (r["K"] / constant(r["T_K"]) - 1), 0.0, 2.5)
+    print(f"17 constants: {sum(off) / len(off):.1f} percent from the sums in the mean, {max(off):.1f} at most")
 
 
 def fetch(out):

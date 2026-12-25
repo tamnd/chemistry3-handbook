@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-07-read-too-seldom from figs/F5/f5-07-length.py, function seldom; fig:fou-read-too-seldom -->
-<metadata id="m3-figure">{"name": "f5-07-read-too-seldom", "source": "figs/F5/f5-07-length.py", "function": "seldom", "labels": ["fig:fou-read-too-seldom"], "sha256": "8212b18c114d2383ff28d875ac1b21e5a320a19fac246ac783903a7142794887", "kind": "graph", "sidecar": "541a666cc6228a0bc37e9e597c49c533ee89e01459cb533f214d383e4215c0df", "alt": "A pale wave of 9 turns in one second. Eleven dots, one every tenth of a second, lie on it. A blue line through them makes one single turn."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-read-too-seldom", "source": "figs/F5/f5-07-length.py", "function": "seldom", "labels": ["fig:fou-read-too-seldom"], "sha256": "c1e6a1956006e57fdede67258f11a270fcfb9f09d4b3ed5fd6cc8cc8635c0154", "kind": "graph", "sidecar": "541a666cc6228a0bc37e9e597c49c533ee89e01459cb533f214d383e4215c0df", "alt": "A pale wave of 9 turns in one second. Eleven dots, one every tenth of a second, lie on it. A blue line through them makes one single turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
