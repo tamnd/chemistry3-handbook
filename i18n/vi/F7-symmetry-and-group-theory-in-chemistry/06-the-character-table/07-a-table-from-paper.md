@@ -43,19 +43,19 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 | F | + | 0 | 0 | 0 | 0 | 0 |
 | G | + | 0 | + | 0 | + | 0 |
 
-5. Trên một tờ giấy để ghi, vẽ đường viền quanh một tam giác, một đỉnh hướng sang phải. Chép các dấu của A cạnh nó, ở *phía ngoài* đường viền. Đó là "lúc trước".
+5. Trên một tờ giấy để ghi, vẽ nét viền quanh một tam giác, một đỉnh hướng sang phải. Chép các dấu của A cạnh nó, ở *phía ngoài* nét viền. Đó là "lúc trước".
 
 **Hỏi từng hình mẫu.**
 
-6. Đặt A vào đường viền. Quay nó 120° ngược chiều kim đồng hồ. So các dấu trên mảnh giấy với các dấu trên tờ giấy. Viết "giữ nguyên", "ngược lại" hoặc "không phải cả hai".
+6. Đặt A vào nét viền. Quay nó 120° ngược chiều kim đồng hồ. So các dấu trên mảnh giấy với các dấu trên tờ giấy. Viết "giữ nguyên", "ngược lại" hoặc "không phải cả hai".
 7. Quay thêm một lần nữa, và so lại. Rồi đặt nó trở về lúc đầu, và lật nó, giữ một đỉnh ở yên chỗ của đỉnh ấy. Làm như vậy với từng đỉnh trong ba đỉnh.
-8. Làm tương tự với B đến G, mỗi hình có đường viền riêng.
+8. Làm tương tự với B đến G, mỗi hình có nét viền riêng.
 
 **Cặp mũi tên.**
 
-9. Trên tam giác lớn, vẽ một mũi tên 4 cm từ tâm thẳng đến đỉnh bên phải, ở cả hai mặt giấy. Đặt tam giác lên một tờ giấy, và đánh dấu đầu mũi tên cùng tâm lên tờ giấy ấy. Vẽ một đường thẳng dài qua cả hai điểm. Đó là đường $x$.
-10. Quay tam giác 120°. Bây giờ mũi tên vươn được bao xa dọc theo đường $x$? Từ đầu mũi tên, hãy đi vuông góc xuống đường ấy. Đo từ tâm, và thêm dấu trừ nếu bạn ở phía bên kia. Chia cho 4 cm.
-11. Làm như vậy với một mũi tên 4 cm chỉ thẳng lên từ tâm. Đường của nó là $y$. Cộng hai kết quả.
+9. Trên tam giác lớn, vẽ một mũi tên 4 cm từ tâm thẳng đến đỉnh bên phải, ở cả hai mặt giấy. Đặt tam giác lên một tờ giấy, và đánh dấu đầu mũi tên cùng tâm lên tờ giấy ấy. Vẽ một vạch thẳng dài qua cả hai điểm. Đó là trục $x$.
+10. Quay tam giác 120°. Bây giờ mũi tên vươn được bao xa dọc theo trục $x$? Từ đầu mũi tên, hãy đi vuông góc xuống trục ấy. Đo từ tâm, và thêm dấu trừ nếu bạn ở phía bên kia. Chia cho 4 cm.
+11. Làm như vậy với một mũi tên 4 cm chỉ thẳng lên từ tâm. Trục của nó là $y$. Cộng hai kết quả.
 12. Tìm tổng ấy cho phép gương giữ đỉnh bên phải.
 
 **Trung bình.**
