@@ -19,7 +19,7 @@ The willow of van Helmont gained 164 pounds, and the earth lost two ounces. Carb
 ::: misconception mis:psn-light-into-sugar (The light becomes sugar)
 *"In photosynthesis the energy of light is turned into matter."*
 
-Light brings no atom. Every atom of the sugar was in CO₂ or in water, and you can count them (@eq:psn-overall). The light lifts electrons, and a third of its energy at best is left as the difference between sugar with oxygen and CO₂ with water (@sec:psn-best-case).
+Light brings no atom. Every atom of the sugar was in CO₂ or in water, and you can count them in @eq:psn-overall. The light lifts electrons, and a third of its energy at best is left as the difference between sugar with oxygen and CO₂ with water (@sec:psn-best-case).
 
 *Better:* light makes ATP and NADPH, and these two build sugar from CO₂.
 :::

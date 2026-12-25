@@ -47,7 +47,7 @@ After this chapter you can:
 The answers: down, and the cell gets it as a force of H⁺ across a wall; 8/3, or 2.7; one phosphate group far from the working end, so that the cell can use one for burning and the other one for building; blue, because its wave is shorter.
 
 ::: remark rem:psn-photon (What you need about photons)
-Light comes in packets. One packet has the energy $E = hc/\lambda$, and only the wavelength counts. *More* light means more packets, and not larger ones. One photon is taken up by one molecule, whole or not at all. If you want to see where this comes from, read @sec:lin-one-straight-line in Volume P1.
+Light comes in packets. One packet has the energy $E = hc/\lambda$, and only the wavelength counts. *More* light means more packets, and not larger ones. One photon is taken up by one molecule, whole or not at all. If you want to see where this comes from, read @sec:lin-one-straight-line.
 :::
 
 ## Predict
