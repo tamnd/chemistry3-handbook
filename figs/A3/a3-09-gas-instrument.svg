@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-09-gas-instrument from figs/A3/a3-09-gas-instrument.py, function draw; fig:clm-gas-instrument -->
-<metadata id="m3-figure">{"name": "a3-09-gas-instrument", "source": "figs/A3/a3-09-gas-instrument.py", "function": "draw", "labels": ["fig:clm-gas-instrument"], "sha256": "43701026f9b1452b83fc3d645ebabb6ad8d6153fe87ceb0971fbb59d29cd182f", "kind": "apparatus", "alt": "A bottle of gas, an entrance for the sample, an oven with a long thin tube wound up in it, a detector with a small flame, and a screen. Below them stand the five boxes: source, sample, selector, detector and number."}</metadata>
+<metadata id="m3-figure">{"name": "a3-09-gas-instrument", "source": "figs/A3/a3-09-gas-instrument.py", "function": "draw", "labels": ["fig:clm-gas-instrument"], "sha256": "921e08e017f64422926274f27df804315adbac9f65c1efec9cdd2413c0382164", "kind": "apparatus", "alt": "A bottle of gas, an entrance for the sample, an oven with a long thin tube wound up in it, a detector with a small flame, and a screen. Below them stand the five boxes: source, sample, selector, detector and number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

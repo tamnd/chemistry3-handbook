@@ -12,7 +12,8 @@ H = 3.4
 def draw(c):
     page(c, FULL, H)
     for x, ink, t in ((0.55, STREAM, "A"), (1.6, SECOND, "B")):
-        c.path([(x - 0.4, 4.0), (x - 0.4, 5.6), (x - 0.15, 5.95), (x - 0.15, 6.3), (x + 0.15, 6.3), (x + 0.15, 5.95), (x + 0.4, 5.6), (x + 0.4, 4.0)], color="ink", width=1.2, closed=True)
+        c.path([(x - 0.4, 4.0), (x - 0.4, 5.6), (x - 0.15, 5.95), (x - 0.15, 6.3), (x + 0.15, 6.3), (x + 0.15, 5.95),
+                (x + 0.4, 5.6), (x + 0.4, 4.0)], color="ink", width=1.2, closed=True)
         field(c, x - 0.38, 4.03, x + 0.38, 5.2, tint(ink, 0.65))
         words(c, x, 4.6, t)
         c.path([(x, 4.4 + 0.75), (x, 6.9)], color=ink, width=1.1)
@@ -35,5 +36,6 @@ def draw(c):
     c.arrow((9.4, 5.7), (10.25, 5.7), color="#7C3AED", width=1.2)
     words(c, 9.8, 4.4, "light", EXTRA)
     c.segment((10.35, 5.8), (10.8, 5.8), color="ink", width=1.0)
-    f = screen(c, 10.8, 4.6, 13.2, 7.0, [(2, 0.12, 0.35, 0, GREY), (3.6, 0.2, 0.9, 0, SECOND), (6.3, 0.32, 0.7, 0, FIRST)], (0, 9))
-    five(c, 0.2, 13.26, 2.2, names={"source": "pump and bottles", "sample": "a loop of tube", "selector": "short and full", "detector": "sees what is dark", "number": "time and area"})
+    screen(c, 10.8, 4.6, 13.2, 7.0, [(2, 0.12, 0.35, 0, GREY), (3.6, 0.2, 0.9, 0, SECOND), (6.3, 0.32, 0.7, 0, FIRST)], (0, 9))
+    five(c, 0.2, 13.26, 2.2, names={"source": "pump and bottles", "sample": "a loop of tube", "selector": "short and full",
+                                 "detector": "sees what is dark", "number": "time and area"})

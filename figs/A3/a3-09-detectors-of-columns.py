@@ -6,13 +6,14 @@ from chb.figlib import FULL, figure
 H = 3.0
 
 
-@figure("a3-09-detectors-of-columns", size=(FULL, H), kind="table",
+@figure("a3-09-detectors-of-columns", size=(FULL, H), kind="drawing",
         alt="A table with three rows. A flame sees compounds of carbon that burn, and is blind to water, air and carbon dioxide. Ultraviolet light "
             "sees what takes up light, such as caffeine, and is blind to sugar and salt. A mass spectrometer sees the pieces of nearly everything "
             "that can become an ion, and is blind to what does not become one.")
 def draw(c):
     page(c, FULL, H)
-    rows = (("flame", DISTURB, ["carbon that can burn:", "scents, oils"], ["water, air,", "carbon dioxide"]), ("light", "#7C3AED", ["what takes up its light:", "caffeine, benzoic acid"], ["sugar, salt"]),
+    rows = (("flame", DISTURB, ["carbon that can burn:", "scents, oils"], ["water, air,", "carbon dioxide"]),
+            ("light", "#7C3AED", ["what takes up its light:", "caffeine, benzoic acid"], ["sugar, salt"]),
             ("mass", EXTRA, ["what becomes an ion,", "with the mass of its pieces"], ["what does not", "become an ion"]))
     for x, t in ((5.6, "sees"), (10.9, "is blind to")):
         words(c, x, 7.15, t)

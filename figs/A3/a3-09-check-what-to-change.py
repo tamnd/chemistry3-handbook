@@ -8,7 +8,7 @@ H = 2.8
 
 @figure("a3-09-check-what-to-change", size=(FULL, H), kind="graph",
         alt="Two traces against the time from 0 to 14 minutes. In column A a hump stands at 1.5 minutes and two peaks that overlap stand close "
-            "behind it, at 1.80 and 1.87 minutes. In column B the hump stands at 1.5 and two peaks that overlap come at 12.0 and 12.4 minutes.")
+            "behind it, at 1.95 and 2.03 minutes. In column B the hump stands at 1.5 and two peaks that overlap come at 12.0 and 12.4 minutes.")
 def draw(c):
     page(c, FULL, H)
     for k, (name, a, b, s) in enumerate((("column A", 1.95, 2.03, 0.026), ("column B", 12.0, 12.4, 0.125))):

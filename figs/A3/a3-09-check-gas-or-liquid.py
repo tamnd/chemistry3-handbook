@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 H = 2.4
 
 
-@figure("a3-09-check-gas-or-liquid", size=(FULL, H), kind="table",
+@figure("a3-09-check-gas-or-liquid", size=(FULL, H), kind="drawing",
         alt="Four cards with an empty box under each: how much sugar is in a juice, which scents are in the peel of an orange, how much caffeine is "
             "in a cold tea, and how much table salt is in a soup.")
 def draw(c):

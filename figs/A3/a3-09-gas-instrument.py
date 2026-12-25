@@ -31,5 +31,5 @@ def draw(c):
     box(c, 8.95, 4.6, 10.25, 7.3, EXTRA, None, 1.3)
     words(c, 9.6, 4.15, "flame", EXTRA)
     c.segment((10.25, 6.0), (10.8, 6.0), color="ink", width=1.0)
-    f = screen(c, 10.8, 4.6, 13.2, 7.0, [(2, 0.1, 0.9, 0, FIRST), (4, 0.14, 0.6, 0, SECOND), (7, 0.2, 0.8, 0, FIRST)], (0, 9))
+    screen(c, 10.8, 4.6, 13.2, 7.0, [(2, 0.1, 0.9, 0, FIRST), (4, 0.14, 0.6, 0, SECOND), (7, 0.2, 0.8, 0, FIRST)], (0, 9))
     five(c, 0.2, 13.26, 2.2, names={"source": "pushes the gas", "sample": "a small drop", "selector": "tube and oven", "detector": "counts carbon", "number": "time and area"})

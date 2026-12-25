@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure a3-09-liquid-instrument from figs/A3/a3-09-liquid-instrument.py, function draw; fig:clm-liquid-instrument -->
-<metadata id="m3-figure">{"name": "a3-09-liquid-instrument", "source": "figs/A3/a3-09-liquid-instrument.py", "function": "draw", "labels": ["fig:clm-liquid-instrument"], "sha256": "432cfefbf3535ea9db880ecd2094c418d39a874ed0aceb56800afed597cc7dbb", "kind": "apparatus", "alt": "Two bottles, a pump, a loop for the sample, a short column full of powder, a detector with a lamp, and a screen. Below them stand the five boxes: source, sample, selector, detector and number."}</metadata>
+<metadata id="m3-figure">{"name": "a3-09-liquid-instrument", "source": "figs/A3/a3-09-liquid-instrument.py", "function": "draw", "labels": ["fig:clm-liquid-instrument"], "sha256": "e1ad3c38d95077cbe2a9a9454a58623099ba1b29e3c3f05dc8060f0566387dd2", "kind": "apparatus", "alt": "Two bottles, a pump, a loop for the sample, a short column full of powder, a detector with a lamp, and a screen. Below them stand the five boxes: source, sample, selector, detector and number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
