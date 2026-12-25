@@ -35,7 +35,7 @@ chbFigure("move-the-pass", (function () {
           now = i < N ? Math.floor(height((i + 0.5) / N, (j + 0.5) / N, v) / 20) : null;
           if (i > 0 && now !== band) {
             k = Math.min(1, Math.max(0, (20 * band + 30) / 160));
-            out.push('<rect x="' + t.f2(X0 + c * from) + '" y="' + t.f2(Y1 - c * (j + 1)) + '" width="' + t.f2(c * (i - from) + 0.4) + '" height="' + t.f2(c + 0.4) + '" fill="rgb(' +
+            out.push('<rect x="' + t.f2(X0 + c * from) + '" y="' + t.f2(Y1 - c * (j + 1)) + '" width="' + t.f2(c * (i - from) + 0.4) + '" height="' + t.f2(c + (j ? 0.9 : 0)) + '" fill="rgb(' +
               LOW.map(function (a, q) { return Math.round(a + k * (HIGH[q] - a)); }).join(",") + ')"/>');
             from = i;
           }

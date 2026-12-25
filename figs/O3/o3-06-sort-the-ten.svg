@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o3-06-sort-the-ten from figs/O3/o3-06-sort-the-ten.py, function sort_the_ten; fig:tsx-sort-the-ten -->
-<metadata id="m3-figure">{"name": "o3-06-sort-the-ten", "source": "figs/O3/o3-06-sort-the-ten.py", "function": "sort_the_ten", "labels": ["fig:tsx-sort-the-ten"], "sha256": "93244877eb283b41bdfbc9bbf6b35c9840d65972e4e20f8378f29398ce046ac5", "kind": "particles", "alt": "Ten small drawings in two groups. Six valleys: ethanol, the tert-butyl cation, an enolate, staggered ethane, the tetrahedral middle of an ester reaction, and the methyl radical. Four passes: a carbon atom with two half bonds, three hydrogen atoms in a row, ethane with its hydrogen atoms one behind the other, and flat ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "o3-06-sort-the-ten", "source": "figs/O3/o3-06-sort-the-ten.py", "function": "sort_the_ten", "labels": ["fig:tsx-sort-the-ten"], "sha256": "7d64327b99179c6d279193e3dbb6af560f2cca2f5f33ff98bad8461369103adb", "kind": "particles", "alt": "Ten small drawings in two groups. Six valleys: ethanol, the tert-butyl cation, an enolate, staggered ethane, the tetrahedral middle of an ester reaction, and the methyl radical. Four passes: a carbon atom with two half bonds, three hydrogen atoms in a row, ethane with its hydrogen atoms one behind the other, and flat ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -178,9 +178,9 @@
 <path fill="#1f2328" stroke-width="0.299" stroke="#1f2328" stroke-miterlimit="10" d="M 352.95 -85.95 C 352.95 -85.51 352.59 -85.15 352.15 -85.15 C 351.71 -85.15 351.36 -85.51 351.36 -85.95 C 351.36 -86.39 351.71 -86.74 352.15 -86.74 C 352.59 -86.74 352.95 -86.39 352.95 -85.95 Z M 352.95 -85.95 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#1f2328" stroke-width="0.299" stroke="#1f2328" stroke-miterlimit="10" d="M 357.26 -85.95 C 357.26 -85.51 356.9 -85.15 356.46 -85.15 C 356.02 -85.15 355.67 -85.51 355.67 -85.95 C 355.67 -86.39 356.02 -86.74 356.46 -86.74 C 356.9 -86.74 357.26 -86.39 357.26 -85.95 Z M 357.26 -85.95 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="#1f2328" stroke-width="0.299" stroke="#1f2328" stroke-miterlimit="10" d="M 361.56 -85.95 C 361.56 -85.51 361.21 -85.15 360.77 -85.15 C 360.33 -85.15 359.97 -85.51 359.97 -85.95 C 359.97 -86.39 360.33 -86.74 360.77 -86.74 C 361.21 -86.74 361.56 -86.39 361.56 -85.95 Z M 361.56 -85.95 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 267.03 -167.81 L 265.41 -159.45 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 260.31 -187.31 L 253.9 -192.87 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 280.55 -183.38 L 288.6 -186.13 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 265.21 -168.3 L 262.32 -160.3 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 261.64 -188.62 L 256.17 -195.14 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 281.03 -181.56 L 289.39 -183.04 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 344.41 -173.82 L 344.41 -162.49 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 339.51 -182.33 L 329.67 -188 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 349.32 -182.33 L 359.15 -188 " transform="matrix(0.999, 0, 0, -0.999, 2.64, 2.557)"/>
@@ -284,13 +284,13 @@
 <use xlink:href="#glyph-1-1" x="193.213" y="70.768"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="19.275" y="171.707"/>
+<use xlink:href="#glyph-0-19" x="18.313" y="171.14"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="41.842" y="210.78"/>
+<use xlink:href="#glyph-0-19" x="41.842" y="211.913"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="64.408" y="171.707"/>
+<use xlink:href="#glyph-0-19" x="65.371" y="171.14"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="41.842" y="159.815"/>
@@ -358,13 +358,13 @@
 <use xlink:href="#glyph-0-19" x="367.454" y="91.294"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="263.372" y="159.163"/>
+<use xlink:href="#glyph-0-19" x="259.068" y="159.192"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="248.705" y="201.833"/>
+<use xlink:href="#glyph-0-19" x="250.885" y="205.542"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="292.988" y="193.225"/>
+<use xlink:href="#glyph-0-19" x="295.112" y="189.46"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="268.355" y="159.815"/>
