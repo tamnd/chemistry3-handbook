@@ -24,7 +24,7 @@ def draw(c):
     road(c, n, place(c, 11.66, y, ["particles", "$N$"]), r"\times\,N_\mathrm{A}", r"\div\,N_\mathrm{A}")
     a, b = place(c, 3.2, y - 2.85, ["volume of a gas", "$V$ in L"], w=3.7), place(c, 10.2, y - 2.85, ["volume of a solution", "$V$ in L"], w=4.2)
     for q, s, there, back in ((a, -1, r"\times\,V_\mathrm{m}", r"\div\,V_\mathrm{m}"), (b, 1, r"\div\,c", r"\times\,c")):
-        p0, p1 = (6.73 + 0.75 * s, y - 0.72), (q[0] - 0.2 * s, y - 2.15)
+        p0, p1 = (6.73 + 0.75 * s, y - 0.9), (q[0] - 0.2 * s, y - 2.0)
         d = math.hypot(p1[0] - p0[0], p1[1] - p0[1])
         u, v = -(p1[1] - p0[1]) / d * 0.2, (p1[0] - p0[0]) / d * 0.2
         c.arrow((p0[0] + u, p0[1] + v), (p1[0] + u, p1[1] + v), color=MARK, width=1.1)
