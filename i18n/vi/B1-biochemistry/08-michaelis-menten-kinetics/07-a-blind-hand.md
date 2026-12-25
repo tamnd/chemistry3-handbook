@@ -25,7 +25,7 @@ Hãy dành ra bốn mươi phút. Bạn cần một người phụ, bìa dày, k
 - **Mắt nhắm:** hãy ngồi ở bàn trong lúc nhắm mắt. Dọn bàn trước, để trên bàn chỉ còn cái khay và cái bát, không có gì nhọn, không có gì nóng và không có gì bằng thuỷ tinh.
 - **Mắt:** các miếng bìa thì không cần kính bảo hộ. Kính dành cho mọi bài thực hành có thứ có thể bắn lên, bật ra hoặc vỡ.
 - **Đếm:** có 40 miếng. Khi xong hãy đếm lại, và tìm trên sàn nếu thiếu miếng nào.
-- **Bỏ đi:** các miếng không có băng dính hay keo thì cho vào giấy tái chế, hoặc cất vào một phong bì để dùng cho Chương 9, ở chỗ trẻ em không với tới.
+- **Bỏ đi:** các miếng không có băng dính hay keo thì cho vào giấy tái chế, hoặc cất lại trong một phong bì để dùng cho Chương 9, ở chỗ trẻ em không với tới.
 - **Khi có chuyện không hay:** nếu có người bị nghẹn hoặc không thở được, hãy gọi số cấp cứu ngay [@poisoncontrolfirstaid2026]. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Nếu bị đứt tay, hãy ép một miếng vải sạch lên vết thương và gọi một người lớn. Ghi số vào đây trước khi bắt đầu: ______.
 
 :::

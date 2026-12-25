@@ -28,7 +28,7 @@ Một người lớn làm mọi bước có dao và có chai. Các hình đồ c
 - Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
 :::
 
-Bạn cần ba quả chuối: một quả còn xanh, một quả vàng và một quả có đốm nâu. Bạn cũng cần một cái đĩa cũ, một con dao, cồn iodine 2 phần trăm chứ không đặc hơn, một viên vitamin C, một cốc với 100 mL nước, giấy và bút chì. Hãy dành ra khoảng 30 phút.
+Bạn cần ba quả chuối: một quả còn xanh, một quả vàng và một quả có đốm nâu. Bạn cũng cần một cái đĩa ăn đã cũ, một con dao, cồn iodine 2 phần trăm chứ không đặc hơn, một viên vitamin C, một cốc với 100 mL nước, giấy và bút chì. Hãy dành ra khoảng 30 phút.
 
 **Các bước.**
 
