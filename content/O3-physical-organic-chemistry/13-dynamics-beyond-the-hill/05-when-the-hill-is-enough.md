@@ -9,7 +9,7 @@ After four sections with balls you may think that all your profiles are wrong. T
 The formula with the hill (@law:pas-eyring) needs three things.
 
 1. *The start is mixed.* Molecules in a flask hit each other all the time, and each of them has long forgotten its past. In the two beams of @sec:dyn-empty-chamber this was not so.
-2. *Who is over the pass stays over.* Few balls turn back behind it.
+2. *Who is over the pass stays over.* Few balls turn back behind it. In the case of the ring and the ketene some do, by the computation (@sec:dyn-fork-tests).
 3. *Each product has its own pass*, or the middle species between two passes lives long enough to forget.
 
 For a reaction in a warm solution the first point holds, because the solvent mixes. The second one costs you a factor in the rate. A factor of 2 would be 1.7 kJ/mol in the height, and many heights are not known better. The third one is a question of time, and time can be computed.

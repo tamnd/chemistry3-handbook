@@ -84,7 +84,7 @@ The same two partners, the same products, the same arrows, and two models. The e
 The profile of an exchange at carbon in the gas, as a sketch without numbers. The ion is bound to the molecule before the pass and after it. The pass lies lower than the start. In water both valleys are gone, and the pass stands high.
 :::
 
-With no solvent a chloride ion feels the dipole of the molecule from far away. The energy falls before anything has happened, and the pair sits in a valley (@fig:dyn-double-well-of-sn2). Behind the pass there is a second valley, with the iodide bound to the chloromethane.
+With no solvent a chloride ion feels the dipole of the molecule from far away. The energy falls before anything has happened, and the pair sits in a valley (@fig:dyn-double-well-of-sn2). Behind the pass there is a second valley, with the iodide bound to the chloromethane. (Chloromethane is a gas that catches fire easily. It is harmful to breathe, and it is suspected of causing cancer [@pubchem2026]. Here too we have only numbers of it.)
 
 For this reaction the pass lies even lower than the start. So each meeting has enough energy, always. If the height were everything, nearly each meeting would give the product. But only about one of ten pairs that catch each other reacts [@mikosch2010]. The pass is low, and it is *narrow*: the chloride has to come from behind, and most of them do not. This is the entropy of Volume P4 (@sec:pas-eyring), seen in a single meeting.
 
@@ -107,7 +107,7 @@ The roundabout in five frames, a drawing and no computed film. The molecule turn
 The authors called it the *roundabout* [@mikosch2008]. Take care with the words here. The slow ions were *measured*. The turn was *computed*, and it agrees with the slow ions. The data have not shown a turning molecule to anybody.
 
 ::: example ex:dyn-roundabout (Where has the energy gone?)
-*The question.* In a meeting at 1.90 eV the iodide leaves with 260 m/s, a quarter of its largest speed. How much energy stays in the chloromethane?
+*The question.* In a meeting at 1.90 eV one iodide ion leaves with 260 m/s. (This is an example: we have chosen a quarter of the largest speed, and it is no measured value.) How much energy stays in the chloromethane?
 
 *What there is.* $1.90 + 0.55 = \qty{2.45}{eV}$, because the reaction sets 0.55 eV free [@stei2016].
 
@@ -122,7 +122,7 @@ The authors called it the *roundabout* [@mikosch2008]. Take care with the words 
 The part of the energy that stays in the chloromethane, against the speed of the iodide as a part of its largest speed. It is the same curve for both meetings.
 :::
 
-One more result, because it shows how much a single neighbour can do. A hydroxide ion was sent to iodomethane with no water molecule on it, with one, and with two. You would guess that the bare ion hits straight and that water makes it clumsy. It was the other way round for one of them. Only with *one* water molecule the exchange in a line was the main way [@otto2012]. With two, the iodide came out slowly and in all directions [@wester2021].
+One more result, because it shows how much a single neighbour can do. A hydroxide ion was sent to iodomethane with no water molecule on it, with one, and with two. You would guess that the bare ion hits straight and that water makes it clumsy. But only with *one* water molecule the exchange in a line was the main way [@otto2012]. With two, the iodide came out slowly and in all directions [@wester2021].
 
 ::: figure fig:dyn-check-read-the-ring {fig=o3-13-check-read-the-ring width=1}
 For the questions. Three maps of a product ion X from three model reactions. In each of them the partner flew from left to right.

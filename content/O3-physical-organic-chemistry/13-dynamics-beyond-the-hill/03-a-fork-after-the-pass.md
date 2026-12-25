@@ -58,7 +58,7 @@ So the answer to the question of the beginning is the third one: *the way in whi
 
 You see products, and no map. How do you find out that a fork is behind them? Say first what each model forbids.
 
-**Two passes.** The ratio is $\mathrm{e}^{\Delta/RT}$, with the difference $\Delta$ of the two heights. If the flask gets warmer, the ratio must come closer to 1.
+**Two passes.** The ratio is $\mathrm{e}^{\Delta/RT}$, with the difference $\Delta$ of the two heights. If the flask gets warmer, the ratio must come closer to 1, as long as both passes are equally wide.
 
 **One pass and a fork.** There is no $\Delta$. In our model the shares hardly move (@fig:dyn-what-a-fork-does-to-temperature).
 
@@ -74,7 +74,7 @@ The second witness is the isotope effect (@sec:eli-heavy). A heavy atom slows a 
 What the two models foretell for heavy atoms at two places of a molecule. The bond at place 1 is made on both ways. The bond at place 2 is made only on the way to product Q. The words are a rule of thumb and no measured values.
 :::
 
-But behind the pass there is a second choice, and heavy atoms can take part in it too. They move more slowly, and at a fork that is enough to lead more of them to one side. One case was computed with a fork that is a mirror image, for an alkene and a singlet oxygen molecule. An H and a D atom stand at equal places, and there is no hill for the one or the other. Still the H atom is taken more often than the D atom [@singleton2003]. For the ring and the ketene of @sec:dyn-one-pass the measured effects of carbon-13 did not fit the pass and its formula. They did fit the counted trajectories better [@ussing2006].
+But behind the pass there is a second choice, and heavy atoms can take part in it too. They move more slowly, and at a fork that is enough to lead more of them to one side. One case was computed with a fork that is a mirror image, for an alkene and a singlet oxygen molecule. An H and a D atom stand at equal places, and there is no hill for the one or the other. Still the H atom is taken more often than the D atom [@singleton2003]. The choice is not the only thing that happens behind a pass. For the ring and the ketene of @sec:dyn-one-pass the measured effects of carbon-13 did not fit the pass and its formula. The authors give another reason than the fork: some trajectories turn back *behind* the pass. With this, they say, the computed trajectories can bring their observations together [@ussing2006].
 
 ::: figure fig:dyn-check-hill-or-fork {fig=o3-13-check-hill-or-fork width=1}
 For the questions. Four sketches of profiles, seen from above or from the side. P and Q are two products.

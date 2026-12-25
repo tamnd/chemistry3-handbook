@@ -155,7 +155,7 @@ The four ways, computed with our model. A stays on the ridge to the edge of the 
 
 *(c)* In flask 1 all differences are 0.001. So the same pass decides the rate for both. Behind it the way can fork. Or there is a middle species in a valley that is made slowly and then goes two ways fast.
 
-*(d)* With a valley and two passes behind it, a ratio of 4 needs passes that differ. If they differ in height, the ratio should move with the temperature. From 0 to 60 °C it would go from 4.6 to 3.5, when it is 4 in the middle. So this kind is ruled out, if the measurement is good enough. The fork is left, and so are two later passes of the same height.
+*(d)* With a valley and two passes behind it, a ratio of 4 needs passes that differ. If they differ in height, the ratio should move with the temperature. From 0 to 60 °C it would go from 4.7 to 3.5, when it is 4 in the middle. So this kind is ruled out, if the measurement is good enough. The fork is left, and so are two later passes of the same height.
 :::
 
 ## An evening each

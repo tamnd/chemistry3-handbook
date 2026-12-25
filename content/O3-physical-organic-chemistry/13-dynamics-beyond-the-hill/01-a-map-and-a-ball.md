@@ -52,7 +52,7 @@ Three balls on the model map. Ball 1 comes with 36 kJ/mol, straight along the va
 
 Look at ball 1 and ball 2 in @fig:dyn-ball-on-the-map. The pass is 33 kJ/mol high, and both balls have 36. For a profile the two are the same. But ball 2 has a part of its energy in the wrong motion. When it stands before the pass, too little is left in the direction that counts.
 
-Ball 3 is a surprise. It has more than twice the energy that it needs, and it fails. With the same small swing, a ball of 36 kJ/mol crosses. The valley makes a bend, the ball is too fast for it, and it runs up the wall like a bobsleigh that misses the curve. More energy does not always help.
+Ball 3 is a surprise. It has more than twice the energy that it needs, and it fails. With the same small swing, a ball of 36 kJ/mol crosses. The valley makes a bend, the ball is fast, and its swing carries it to the wrong side when the bend comes. So it runs up the wall like a bobsleigh that misses the curve. With no swing, or with the same swing to the other side, it crosses. More energy does not always help.
 
 Compare the drawings of ball 1 before and after the pass. It comes in along the middle of the valley, and it goes out in waves. In the language of atoms: the bond that was made is swinging. That is where a part of the energy goes, and an instrument can see it.
 

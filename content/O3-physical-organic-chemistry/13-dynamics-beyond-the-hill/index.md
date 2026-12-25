@@ -3,7 +3,7 @@ title: Dynamics Beyond the Hill
 ---
 
 ::: figure fig:dyn-opening-two-camera-pictures {fig=o3-13-opening-two-camera-pictures width=1}
-Two maps of the speed of the iodide ion, drawn by us as a sketch after the pictures of a camera. The cross is no speed at all, seen from the common centre. The dashed circle is the largest speed that the energy allows. Its radius is read from the pictures [@mikosch2010].
+Two maps of the speed of the iodide ion, drawn by us as a sketch after the pictures of a camera. The cross is no speed at all, seen from the common centre. The dashed circle is the largest speed that the energy allows. The authors computed it and drew it on their pictures, and we have read its radius there [@mikosch2010].
 :::
 
 Take an empty chamber. Shoot a chloride ion at one molecule of iodomethane, and let a camera look where the iodide ion flies.
