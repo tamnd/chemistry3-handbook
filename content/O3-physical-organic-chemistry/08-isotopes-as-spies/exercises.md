@@ -120,7 +120,7 @@ Estimate the largest effect of carbon-12 against carbon-13 at 25 °C when a sing
 
 - *(a)* Do it for a C−C bond with 1,000 cm⁻¹ and for a C−O bond with 1,100 cm⁻¹.
 - *(b)* Do it for the carbon atom of a C−H bond with 2,900 cm⁻¹. Why is the effect so much smaller here, although the wavenumber is larger?
-- *(c)* Most measured values lie between 1.01 and 1.05. Name two reasons why they are below your estimate, or one why they may be near it.
+- *(c)* At a place where a bond is made or broken one usually finds 1.02 to 1.05 (@sec:one-in-ninety). Name two reasons why many of them are below your estimate, or one why they may be near it.
 :::
 
 ::: exercise exr:kie-how-pure {level=3 kind=estimation}

@@ -22,7 +22,7 @@ title: Solutions
 1. A carbon atom with three neighbours that takes a fourth one closes: below 1. One with four neighbours that loses one opens: above 1. The two pictures of each kind differ only in the partner, and this does not change the sign.
 2. The one in which a leaving group goes first. There the carbon atom would open, and the effect would be above 1.
 3. Near 1. The place gets fuller on one side and emptier on the other. The bends change a little in both directions.
-4. The error is about 0.4 percent. Twelve percent is thirty times the error. A change of 0.4 percent is as large as the error itself.
+4. Look at the error of each number. The error of C1 is 0.4 percent, and its change of 12 percent is thirty times as large. The error of C5 is 0.2 percent, and its change of 0.4 percent is only two errors. A small fault that all runs share, for example in the weights, could make it.
 :::
 
 ::: answer chk:kie-solvent

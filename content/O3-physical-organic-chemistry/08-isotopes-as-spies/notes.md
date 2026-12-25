@@ -36,6 +36,10 @@ Models are the reaction with five temperatures, the chain of five carbon atoms, 
 
 Two things that a book usually has here are missing, because we could not read the source: Westheimer's own curve, and a measured set of rates in mixtures of light and heavy water with its errors.
 
+## The fourth row of the milestone
+
+@sec:one-ring-five-carbons ends with a question: what if C1 binds first, runs back easily, and the second bond is made on the high pass? Then C4 has an effect as before, about 1.02, because its bond is made on the pass. C1 is no longer on the pass. Its bond is made in a fast balance before it, and a balance has an isotope effect too, but a smaller one. So this row has C4 high and C1 nearer to 1.00. The measured numbers have C1 at least as high as C4 in most runs, and that does not fit. To strike the row out for good, one needs the size of the effect of that balance, from a computation or from another reaction. We have not found it, so for us the row is unlikely and not ruled out.
+
 ## Talk about it
 
 1. A spy must not change what he watches. Deuterium does change the speed. Is it a good spy all the same? What about carbon-13?

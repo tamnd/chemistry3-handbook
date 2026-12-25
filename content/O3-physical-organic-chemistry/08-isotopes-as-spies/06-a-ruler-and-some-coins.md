@@ -12,7 +12,7 @@ Take half an hour. You need a plastic ruler of 30 cm, four equal coins, clear ta
 
 ::: safety
 
-- **Eyes:** a ruler that swings back can hit an eye, and a coin that comes loose can fly. Everybody at the table must wear safety glasses, or spectacles where there are none.
+- **Eyes:** a ruler that swings back can hit an eye, and a coin that comes loose can fly. Everybody at the table must wear safety glasses. Glasses for reading are no replacement.
 - **Face:** nobody has the face at the height of the ruler, also not for the film. The phone stands by itself against the book, and nobody holds it close.
 - **Tape all the way round:** the tape goes round coin and ruler, one full turn and a bit more. Look at it again before each swing.
 - **Hand on the ruler:** one hand presses the ruler flat on the table for the whole time.
