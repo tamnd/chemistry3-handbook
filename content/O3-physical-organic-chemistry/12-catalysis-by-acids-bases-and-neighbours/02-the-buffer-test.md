@@ -56,7 +56,7 @@ Above in @fig:nbr-two-mechanisms, the proton is *first*. It sits on the oxygen a
 
 Below, the proton comes *during* the slow step. On the pass it lies between two owners, the carbon atom and the oxygen atom of the acid. So the acid is a part of the pass. A strong acid gives the proton away more easily than a weak one, and each has its own constant. So we get general catalysis.
 
-The lower reaction is a measured one. J. P. Richard and Kathleen Williams measured its rate for α-methoxystyrene with five acids in water at 25 °C [@richard2007]. The product is a ketone and methanol. Take a solution at pH 4.60. The constant for $\ce{H3O+}$ is 85 L/(mol s), and that for ethanoic acid (acetic acid) is 0.13. The free proton is 650 times as good a helper. But there are so few of it:
+The lower reaction is a measured one. J. P. Richard and Kathleen Williams measured its rate for α-methoxystyrene with five acids in water at 25 °C [@richard2007]. The products are a ketone and an alcohol. Take a solution at pH 4.60. The constant for $\ce{H3O+}$ is 85 L/(mol s), and that for ethanoic acid (acetic acid) is 0.13. The free proton is 650 times as good a helper. But there are so few of it:
 $$ 85 \times 10^{-4.60} = 0.0021\ \mathrm{s}^{-1}, \qquad 0.13 \times 0.10 = 0.013\ \mathrm{s}^{-1}\ \text{for 0.10 mol/L of ethanoic acid.} $$
 The weak acid does six times as much as the strong one. "Acid catalysis" and "low pH" are not the same thing.
 

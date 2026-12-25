@@ -46,6 +46,7 @@ This chapter needs no substance. All rates come from tables and models, and noth
 | hydrochloric acid | burns the skin and harms the eyes badly (H314) [@pubchem2026] |
 | citric acid | irritates the eyes badly (H319) [@pubchem2026] |
 | aspirin | harmful when swallowed (H302) [@pubchem2026]; questions about a medicine belong to a doctor or a pharmacist |
+| phenyl ethanoate | harmful when swallowed (H302) [@pubchem2026] |
 | α-methoxystyrene and its relatives | we found no lines, and that does not mean that they are harmless |
 
 ## Credits for the pictures and the data {#sec:nbr-credits}

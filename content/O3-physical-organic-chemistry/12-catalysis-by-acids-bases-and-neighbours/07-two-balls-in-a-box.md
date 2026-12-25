@@ -30,9 +30,9 @@ You do this with an adult at the table. It takes about an hour. You need two who
 
 **Get ready.**
 
-1. Cut the strip with the hooks into pieces of about 2 cm, and the strip with the loops too. You get about ten of each.
+1. The adult cuts the strip with the hooks into pieces of about 2 cm, and the strip with the loops too. You get about ten of each.
 2. Stick the pieces with hooks on one ball and those with loops on the other. Cover as much of each ball as you can. Press the two balls together and pull them apart, to see that they hold.
-3. Cut three pieces of string of 5, 8 and 13 cm.
+3. The adult cuts three pieces of string of 5, 8 and 13 cm.
 
 ::: figure fig:nbr-lab {fig=o3-12-lab-box-and-string width=1}
 The lab in three steps: the two balls with their patches, the string under one patch of each ball, and the closed box. Lengths in centimetres.
