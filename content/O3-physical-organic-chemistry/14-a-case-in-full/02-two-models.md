@@ -89,7 +89,7 @@ One hand of the *exo* ester gives a product with no hand. What does it rule out?
 
 *Model B.* The bridged ion has a mirror plane. A partner can come to C1 or to C2, with equal chances. Out come both hands. The model has no choice: it *must* be so.
 
-*Model A.* The first ion has a hand. If it is caught at once, the hand is still there. If it changes into its mirror image some thirty times before it is caught, the hand is gone. So this model allows it, too.
+*Model A.* The first ion has a hand. If it is caught at once, the hand is still there. If it changes into its mirror image some thirty times before it is caught, less than two percent of the hand are left. So this model allows it, too.
 
 *What dies?* A third model: a single classical ion that does not change its form, or one that is caught at the first meeting. So the experiment has ruled something out. It has not ruled out A or B.
 

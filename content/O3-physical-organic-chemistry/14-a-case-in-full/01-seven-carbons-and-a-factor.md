@@ -50,7 +50,7 @@ $$ \Delta\Delta G^\ddagger = RT \ln 350 = \qty{8.314}{J/(mol K)} \times \qty{298
 
 *A second measurement.* A later paper gives 280 for the same pair of esters at 25 °C [@brown1974]. That is 14.0 kJ/mol. The two numbers look different, and the two energies are nearly the same. A logarithm forgives a lot.
 
-*How large is it?* Compare it with a bond: 14.5 kJ/mol is about one part in 25 of what a C–C bond is worth. The whole quarrel is about such a small part. That is why nobody could see the answer at a glance.
+*How large is it?* Compare it with a bond: 14.5 kJ/mol is about one part in 25 of what a C−C bond is worth. The whole quarrel is about such a small part. That is why nobody could see the answer at a glance.
 :::
 
 ::: figure fig:nor-factor {fig=o3-14-factor-of-350 width=1}
@@ -67,7 +67,7 @@ There was a second observation. The *exo* ester has a mirror image. Winstein and
 One hand of the *exo* ester goes in. Out come both hands of the *exo* product, half and half. The mark shows the carbon atom that carried the group at the start. In one half of the product the guest sits on its old neighbour.
 :::
 
-Look at the mark in @fig:nor-hand. To make the mirror image, the guest must go to C1 and not to C2, and the bond from C6 must move from C1 to C2. So the frame has changed. Such a move of a carbon atom from one place to the next one has a name of its own, the *Wagner–Meerwein shift*.
+Look at the mark in @fig:nor-hand. To make the mirror image, the guest must go to C1 and not to C2, and the bond from C6 must move from C1 to C2. So the frame has changed. Such a move of a carbon atom from one place to the next one has a name of its own, the *Wagner-Meerwein shift*.
 
 And there was a third one. Later, when people could find traces with a gas chromatograph, they looked for the *endo* product. It was less than 0.02 percent [@wikipedianorbornyl2026]. The guest comes in from the outside, always.
 
