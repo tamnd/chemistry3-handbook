@@ -1,0 +1,13 @@
+key: phreeqcllnl2026
+type: dataset
+authors: [D. L. Parkhurst, C. A. J. Appelo]
+title: "llnl.dat, a database of the program PHREEQC, version 3"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://github.com/usgs-coupled/phreeqc3
+accessed: 2026-12-24
+open: true
+note: "Constants of complexes in water at an ionic strength of 0, from a table of the Lawrence Livermore National Laboratory, as the file stood on 24 December 2026."
+uses:
+  I2/09: "A third set of constants, to see how far tables differ, and palladium with chloride."
+  I2/10: "Six ammonia on nickel at an ionic strength of 0, for comparison."
