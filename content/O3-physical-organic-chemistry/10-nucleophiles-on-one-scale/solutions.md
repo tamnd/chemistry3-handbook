@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:may-times
 1. Pair 1 has $\lg k = 5.8$, a microsecond: at once. Pair 2 has −2.7, five minutes, and pair 3 has −3.7, about an hour: both by tomorrow. Pair 4 has −8.7, and that is ten years: not this year.
-2. Pair 3, to save an hour. For pair 4 sixty degrees more would give a factor of some hundreds at most, if each ten degrees make it two to three times as fast. Months would become weeks at best. And the equation is for 20 °C, so it says nothing about a warm flask.
+2. Pair 3, to save an hour. For pair 4 sixty degrees more would give a factor of some hundreds at most, if each ten degrees make it two to three times as fast. So ten years would become five days in the best case and two months in the worst. And the equation is for 20 °C, so it says nothing about a warm flask.
 3. The ratio must be 99 to 1, so $99 \times 0.0076 = 0.75$ mol/L.
 4. They have different units. The first is a rate per cation already. The second one becomes a rate per cation only when you multiply it by a concentration.
 :::
@@ -46,7 +46,7 @@ title: Solutions
 
 *(b)* It is small, and with errors of 0.1 in each run it may be zero. The solvent does not touch this cation much.
 
-*(c)* $0.693/1.60 = 0.43$ s. That needs a stopped flow. With 0.0001 mol/L it would take some ten seconds or more, but then the partner may no longer be in excess.
+*(c)* $0.693/1.60 = 0.43$ s. That needs a stopped flow. With 0.0001 mol/L the line gives 0.16 s⁻¹ and a half-life of about 4 s, and nearly all of this is the start of the line. If the start were zero, it would be 47 s. In both cases the partner may no longer be in excess.
 :::
 
 ::: solution exr:may-half-lives

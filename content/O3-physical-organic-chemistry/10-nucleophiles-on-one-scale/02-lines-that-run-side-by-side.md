@@ -60,7 +60,7 @@ Who decided that the zero is just there? Somebody had to. The cation with two me
 | chloride ion | 80 % ethanol | 13.00 | 0.60 |
 | propan-1-amine | water | 13.33 | 0.56 |
 
-All numbers are from the database of the group in Munich, at 20 °C [@mayrdatabase2026]. "80 % ethanol" is made of 80 parts of ethanol by volume and 20 parts of water, measured before they are mixed. (*Z*)-But-2-ene is a gas that catches fire extremely easily, methylenecyclopentane is harmful when swallowed, ethanol catches fire easily, and dichloromethane is suspected of causing cancer [@pubchem2026].
+All numbers are from the database of the group in Munich, at 20 °C [@mayrdatabase2026]. "80 % ethanol" is made of 80 parts of ethanol by volume and 20 parts of water, measured before they are mixed. (*Z*)-But-2-ene is a gas that catches fire extremely easily, ethanol catches fire easily, and dichloromethane is suspected of causing cancer [@pubchem2026]. Methylenecyclopentane catches fire easily too, and it may kill when it is swallowed and gets into the lungs [@nextsds2026].
 
 ## How a short ruler becomes a long one {#sec:may-chain}
 

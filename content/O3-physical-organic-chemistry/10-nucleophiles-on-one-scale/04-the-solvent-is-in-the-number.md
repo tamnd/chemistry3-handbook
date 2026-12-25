@@ -7,7 +7,7 @@ Look at the table of Section 10.2 once more. It has a column "In". Why does a pa
 ## One chloride, five numbers {#sec:may-chloride}
 
 ::: figure fig:may-chloride {fig=o3-10-same-chloride-five-solvents width=1}
-The number $N$ of the chloride ion in five liquids [@mayrdatabase2026]. The slope $s_\mathrm{N}$ is 0.60 in each of them.
+The number $N$ of the chloride ion in five liquids [@mayrdatabase2026]. Each of the five numbers comes from one reference cation only, and the slope 0.60 was estimated and not measured.
 :::
 
 It is the same ion each time, and its number goes from 10.10 in water to 14.70 in ethanol. (Methanol, one of the five liquids, burns easily and is a poison when it is swallowed or breathed in, and also through the skin [@pubchem2026].) What does this difference mean in a flask? For the cation with $E = -4.72$ the constant is 1700 L/(mol s) in water and 970,000 in ethanol. The ion became nearly 600 times as fast, and nobody touched it.
@@ -26,7 +26,7 @@ A story like this is cheap. Which observation would rule it out? If the coat is 
 | chloride | 10.10 | 0.60 | 550 L/(mol s) |
 | bromide | 11.70 | 0.60 | 5000 L/(mol s) |
 
-The order is the foretold one. So the story has passed a test that it could have failed. (Be careful with fluoride. Its number has one star of five in the database. That means: only one reference cation was used, and the slope was estimated.) And you know this order from your first course, where iodide was the quick one in methanol and fluoride the slow one (@sec:sub-partner-order).
+The order is the foretold one. So the story has passed a test that it could have failed. (Be careful with all three ions, and with the five numbers of chloride above. Each has one star of five in the database. That means: only one reference cation was used, and the slope was estimated.) And you know this order from your first course, where iodide was the quick one in methanol and fluoride the slow one (@sec:sub-partner-order).
 
 ## An amine leaves the water {#sec:may-amine-solvent}
 

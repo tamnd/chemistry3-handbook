@@ -6,7 +6,7 @@ A tool that never says "do not use me here" is a dangerous tool. This one has fo
 
 ## No line passes the ceiling {#sec:may-ceiling}
 
-Take 80 % ethanol with chloride in it, and the hottest cation of our family, $E = 5.47$. The equation says $\lg k = 0.60 \times 18.47 = 11.1$ for chloride. But two partners cannot react more often than they meet, and in water they meet some $7 \times 10^{9}$ times per second at 1 mol/L (@ex:cro-limit-in-water). So what does the cation do?
+Take 80 % ethanol with chloride in it, and the hottest cation of our family, $E = 5.47$. The equation says $\lg k = 0.60 \times 18.47 = 11.1$ for chloride. (The slope is an estimate, so read this as "ten or more".) But two partners cannot react more often than they meet, and in water they meet some $7 \times 10^{9}$ times per second at 1 mol/L (@ex:cro-limit-in-water). So what does the cation do?
 
 ::: law law:may-ceiling (The ceiling) {evidence=lab:may-two-numbers lean="none: a limit from P4, read off from measured rates here"}
 No constant of two partners in a liquid is larger than the limit of diffusion $k_\mathrm{dif}$ of this liquid. Where @eq:may gives more, the lines bend and end at the ceiling.
@@ -30,9 +30,9 @@ Now we can settle the quarrel of Section 10.2. The second person said that quick
 How many times faster 4-methylphenoxide is than chloride, both in water, for calm and hot cations. The curve is computed with @eq:may-with-ceiling and $k_\mathrm{dif} = 7.4 \times 10^{9}$ L/(mol s).
 :::
 
-(4-Methylphenol, the acid of this ion, is toxic and burns the skin [@pubchem2026].) For calm cations the ratio changes slowly, from about 190 at $E = -9.45$ to 63 at $E = 0$. That is the small difference of the slopes, while chloride itself becomes about half a million times as fast. Then, between $E = 0$ and $E = 5.47$, it falls to 4. The better partner has reached the ceiling and cannot get any faster, and the poorer one catches up. For a still hotter cation the two are equal.
+(4-Methylphenol, the acid of this ion, is toxic and burns the skin [@pubchem2026].) For calm cations the ratio changes slowly, from about 190 at $E = -9.45$ to 63 at $E = 0$. That is the small difference of the slopes, while chloride itself becomes about half a million times as fast. Then, between $E = 0$ and $E = 5.47$, it falls to 4. The better partner has reached the ceiling and cannot get any faster, and the poorer one catches up. For a still hotter cation the two are equal. (The line of chloride rests on one reference cation, so the 190 and the 63 are rough. The end of the curve is not: the ceiling sets it.)
 
-So here is the answer to "Predict". Over most of the scale choice A is nearly right, and the lines are nearly parallel. Choice B is right at the upper end, for a simple reason: whoever takes everybody at the first meeting cannot choose. Choice C has a grain of truth that we have not looked at yet. It is next.
+So here is the answer to "Predict". It depends on who the other partner is. Among partners of *one kind* choice A is nearly right over most of the scale, because their lines are nearly parallel. The amines and the ions of this chapter have slopes of 0.55 to 0.70, and the alkenes 0.90 to 1.09. Between the two kinds it fails. In Section 10.2 ten thousand times for styrene became about 230 times for propan-1-amine, and there the quicker partner was the less choosy one, as choice B says. At the upper end choice B is right for all kinds, for a simple reason: whoever takes everybody at the first meeting cannot choose. Choice C has a grain of truth that we have not looked at yet. It is next.
 
 ## A strong base is not a quick partner {#sec:may-basic}
 

@@ -1,0 +1,11 @@
+key: nextsds2026
+type: web
+authors: [NextSDS]
+title: "Methylenecyclopentane (CAS 1528-30-9)"
+year: 2026
+url: https://nextsds.com/substances/1528-30-9-methylenecyclopentane
+accessed: 2026-12-25
+open: true
+note: "A page on one substance with the hazard classes that companies have notified in the European Union. The page has no year of its own, so the year is the year of reading."
+uses:
+  O3/10: "The hazard classes of methylenecyclopentane: H225 and H304. One source only."

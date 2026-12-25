@@ -20,13 +20,14 @@ def centre(c, x, y, joined):
     if joined:
         c.segment((x, y + 0.22), (x, y + 0.78), color=IN, width=1.6)
         words(c, x, y + 1.0, "Nu", IN)
+        charge(c, x + 0.42, y + 1.18, plus=True, r=0.14)
     else:
         charge(c, x + 0.36, y + 0.2, plus=True, r=0.14)
 
 
 @figure("o3-10-three-views-fading", size=(FULL, H), kind="three-views",
         alt="Three frames. What you see: four small glasses, from a strong colour to none. What the particles do: a partner with an electron pair comes to a carbon atom "
-            "with a plus, two rings and a hydrogen atom, and then it is bound to it. What the symbols say: the reaction, and rate = k times the two concentrations.")
+            "with a plus, two rings and a hydrogen atom, and then it is bound to it and has the plus. What the symbols say: the reaction, and rate = k times the two concentrations.")
 def views(c):
     page(c, FULL, H)
     for (x0, x1), t in zip(((0.1, 4.0), (4.15, 9.0), (9.15, 13.36)), ("what you see", "what the particles do", "what the symbols say"), strict=True):

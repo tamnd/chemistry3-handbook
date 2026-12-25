@@ -30,13 +30,13 @@ The database is the place to go on, with a page of explanations in plain words a
 
 ## Our numbers
 
-$N$, $s_\mathrm{N}$ and $E$ are from the database, read on 24 December 2026. They are in the folder `mayr-numbers`, with the pages. We found no licence on these pages, so we took single numbers only and no drawing. The number of fluoride has one star of five.
+$N$, $s_\mathrm{N}$ and $E$ are from the database, read on 24 December 2026. They are in the folder `mayr-numbers`, with the pages. We found no licence on these pages, so we took single numbers only and no drawing. The numbers of fluoride, chloride and bromide have one star of five: one reference cation, and a slope that was estimated.
 
 A program read the points of @fig:may-kobs, @fig:may-ceiling, @fig:may-lab-sheet and @fig:may-lab-fit from pictures of the paper, which has the licence CC BY. In $\lg k$ they are good to about 0.05. No person has compared them with the pictures.
 
 In the paper there is a place that does not fit. Its text gives one factor between the balances of DABCO and DMAP, 160, and the two constants in the picture beside it give another one, about 650. So we wrote "more than a hundred".
 
-The p$K_\mathrm{a}$ values of @fig:may-basic are from the collection of the IUPAC [@iupac2026], and those of water, HF, HCl and HBr are from the tables of Hans Reich [@reich2024]. The value of the propan-2-ammonium ion has the word *uncertain* in the collection. The limit of diffusion in water, $7.4 \times 10^{9}$ L/(mol s), was computed in P4 (@ex:cro-limit-in-water). It holds for two neutral partners of equal size and not for each pair of this chapter.
+The p$K_\mathrm{a}$ values of @fig:may-basic are from the collection of the IUPAC [@iupac2026], and those of water and of the acids of the three halide ions are from the tables of Hans Reich [@reich2024]. The value of the propan-2-ammonium ion has the word *uncertain* in the collection. The limit of diffusion in water, $7.4 \times 10^{9}$ L/(mol s), was computed in P4 (@ex:cro-limit-in-water). It holds for two neutral partners of equal size and not for each pair of this chapter.
 
 ## Talk about it
 

@@ -10,4 +10,4 @@ open: true
 note: "An open table of acid numbers in water and in dimethyl sulfoxide, with the first papers. Acetone 19.3, ethanal 16.7, di(propan-2-yl)amine about 36."
 uses:
   O2/06: "The acid numbers of ethanal, acetone and the amine."
-  O3/10: "The acid constants of water, HF, HCl, HBr and the ammonium ion, beside the numbers N of their partners."
+  O3/10: "The acid constants of water, of the acids of the three halide ions and of the ammonium ion, beside the numbers N of their partners."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-10-three-views-fading from figs/O3/o3-10-three-views-fading.py, function views; fig:may-three-views -->
-<metadata id="m3-figure">{"name": "o3-10-three-views-fading", "source": "figs/O3/o3-10-three-views-fading.py", "function": "views", "labels": ["fig:may-three-views"], "sha256": "0440a670a15f7bcf36335e5e58e28d52ae83b2aee5d366f7621fbadbe639ce1d", "kind": "three-views", "alt": "Three frames. What you see: four small glasses, from a strong colour to none. What the particles do: a partner with an electron pair comes to a carbon atom with a plus, two rings and a hydrogen atom, and then it is bound to it. What the symbols say: the reaction, and rate = k times the two concentrations."}</metadata>
+<metadata id="m3-figure">{"name": "o3-10-three-views-fading", "source": "figs/O3/o3-10-three-views-fading.py", "function": "views", "labels": ["fig:may-three-views"], "sha256": "4ccfd7686720b2f7c6c11e5ef14f3461a5ee518a8e57d58753946a86172d1150", "kind": "three-views", "alt": "Three frames. What you see: four small glasses, from a strong colour to none. What the particles do: a partner with an electron pair comes to a carbon atom with a plus, two rings and a hydrogen atom, and then it is bound to it and has the plus. What the symbols say: the reaction, and rate = k times the two concentrations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,6 +185,9 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 191.31 -145.13 L 191.31 -160.02 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#ffffff" d="M 191.23 147.59 C 191.23 144.3 188.57 141.64 185.28 141.64 C 182 141.64 179.33 144.3 179.33 147.59 C 179.33 150.88 182 153.54 185.28 153.54 C 188.57 153.54 191.23 150.88 191.23 147.59 Z M 191.23 147.59 "/>
 <path fill="none" stroke-width="1.594" stroke="#1d4ed8" stroke-miterlimit="10" d="M 191.31 -139.15 L 191.31 -123.99 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="#ffffff" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 206.48 -113.16 C 206.48 -111.06 204.78 -109.36 202.68 -109.36 C 200.58 -109.36 198.88 -111.06 198.88 -113.16 C 198.88 -115.26 200.58 -116.96 202.68 -116.96 C 204.78 -116.96 206.48 -115.26 206.48 -113.16 Z M 206.48 -113.16 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 200.61 -113.16 L 204.78 -113.16 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 202.68 -115.26 L 202.68 -111.09 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="0.598" stroke="#b5b8c0" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 263.09 -99.07 L 363.32 -99.07 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 152.05 -39.49 L 153.41 -38.75 L 154.86 -38.21 L 156.39 -37.84 L 157.98 -37.62 L 159.62 -37.56 L 161.29 -37.64 L 163.02 -37.87 L 164.75 -38.24 L 166.48 -38.75 L 168.21 -39.37 L 169.94 -40.08 L 171.61 -40.93 L 173.26 -41.87 L 174.87 -42.89 L 176.4 -43.99 L 177.85 -45.16 L 179.24 -46.43 L 180.51 -47.74 L 181.7 -49.1 L 182.75 -50.51 L 183.69 -51.99 L 184.48 -53.46 L 185.11 -54.99 L 185.59 -56.52 L 185.64 -57.6 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#1d4ed8" d="M 179.87 63.66 L 181.34 58.61 L 179.62 60.12 L 177.72 58.87 Z M 179.87 63.66 "/>

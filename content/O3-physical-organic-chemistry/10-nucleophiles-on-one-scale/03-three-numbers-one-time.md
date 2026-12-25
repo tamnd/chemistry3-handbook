@@ -76,7 +76,7 @@ In a real flask a cation hardly ever meets one partner by itself. There is the s
 *Check.* The units tell you that something is different here. The solvent cannot be made thinner or thicker, so its concentration is inside the constant, and $k$ is of the first order.
 :::
 
-Now put chloride ions into the liquid. They take the cation with $E = 0$ at $k = 10^{7.80} = 6.3 \times 10^{7}$ L/(mol s). What decides between the two is the *rate*, so the constant times the amount.
+Now put chloride ions into the liquid. They take the cation with $E = 0$ at $k = 10^{7.80} = 6.3 \times 10^{7}$ L/(mol s). (The slope of chloride is only an estimate, so this constant is less sure than the ones before. @sec:may-chloride says why.) What decides between the two is the *rate*, so the constant times the amount.
 
 ::: figure fig:may-race {fig=o3-10-who-wins-the-cation width=1}
 The share of the cation with $E = 0$ that chloride catches in 80 % ethanol, against its concentration. The solvent gets the rest. At 0.0076 mol/L they share equally.
