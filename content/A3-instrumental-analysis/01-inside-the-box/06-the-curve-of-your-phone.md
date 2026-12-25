@@ -84,7 +84,7 @@ Write under the curve: **this curve is for this phone, in this mode, on this day
 
 ## Change one thing {#sec:ins-lab-change}
 
-- Take the same card in the evening under a room lamp behind white paper. Does the curve stay? Guess first.
+- Take the same card in the evening under a room lamp that has a white cover of its own. Do not put paper on a lamp or in front of it, because paper burns. Does the curve stay? Guess first.
 - Take a sharp picture and let the program average the stripes. Which field is most wrong, and in which direction?
 - Ask a friend with another phone. Do not compare your values with his. Compare the *curves*.
 

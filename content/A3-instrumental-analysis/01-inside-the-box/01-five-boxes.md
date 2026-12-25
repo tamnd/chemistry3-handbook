@@ -52,7 +52,7 @@ The pull of the Earth differs a little from place to place. So a good balance th
 
 ## Under the lid of a spectrophotometer {#sec:ins-lid}
 
-@fig:ins-open shows the instrument that stands in nearly every chemical laboratory, with its lid off. Follow the band of light with a pencil.
+@fig:ins-open shows the instrument that stands in nearly every chemical laboratory, with its lid off. Follow the band of light with a pencil. Do this only on paper: nobody takes the lid off a real one. Under it are the voltage of the socket, a hot lamp and, in many instruments, ultraviolet light that harms the eyes.
 
 ::: figure fig:ins-open {fig=a3-01-open-spectrophotometer width=1}
 A spectrophotometer without its lid, seen from above. White light comes from the lamp through a first slit. A grating spreads its colours, and a second slit cuts out one of them. This one goes through the cup and falls on the detector. A drawing and not a plan to build from.
