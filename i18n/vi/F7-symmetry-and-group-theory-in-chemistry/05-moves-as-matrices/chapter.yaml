@@ -1,0 +1,47 @@
+title: Mỗi phép là một ma trận
+budget: 40
+concepts: [matrix-representation, character-of-a-move]
+figures:
+  - f7-05-opening-four-numbers
+  - f7-05-three-views-water-matrices
+  - f7-05-where-the-arrows-go
+  - f7-05-turn-any-angle
+  - f7-05-moves-of-water-as-matrices
+  - f7-05-mirror-at-an-angle
+  - f7-05-moves-of-ammonia-as-matrices
+  - f7-05-arrows-in-space-under-s4
+  - f7-05-check-which-move-is-it
+  - f7-05-box-of-the-table-in-numbers
+  - f7-05-six-by-six-with-matrices
+  - f7-05-sign-of-the-volume
+  - f7-05-check-find-the-error
+  - f7-05-atoms-change-places
+  - f7-05-arrows-on-each-atom
+  - f7-05-nine-by-nine-of-water
+  - f7-05-one-move-three-matrices
+  - f7-05-no-end-of-sets
+  - f7-05-error-one-move-one-matrix
+  - f7-05-check-write-the-matrix
+  - f7-05-turn-your-own-axes
+  - f7-05-same-sum-in-a-class
+  - f7-05-sum-against-angle
+  - f7-05-error-trace-is-angle
+  - f7-05-diagonal-only
+  - f7-05-stay-or-go-in-ammonia
+  - f7-05-check-sum-without-matrix
+  - f7-05-z-stays-by-itself
+  - f7-05-pattern-one-one-one
+  - f7-05-two-patterns-that-mix
+  - f7-05-new-axes-make-blocks
+  - f7-05-does-it-fall-apart
+  - f7-05-check-how-many-blocks
+  - f7-05-lab-grid-sheet
+  - f7-05-problem-game-of-pixels
+  - f7-05-summary-matrix-to-number
+sims: []
+data: []
+sources: [poisoncontrolfirstaid2026]
+source: content/F7-symmetry-and-group-theory-in-chemistry/05-moves-as-matrices/chapter.yaml
+source_hash: 1f4da56e
+translator: agent:vi-2026-12
+reviewed_by: ""
