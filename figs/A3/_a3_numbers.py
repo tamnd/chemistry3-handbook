@@ -16,7 +16,7 @@ ZINC = 213.856                           # Method 200.7, the source of Table D
 SPACING, LENGTH, SLIT = 2000.0, 300.0, 0.5
 
 # Table D: the line in nm and the limit in micrograms in a litre that the authors of Method 200.7 found
-PLASMA = {"Mn": (257.610, 1.4), "Cu": (324.754, 5.4), "Fe": (259.940, 6.2), "Ni": (231.604, 15), "Na": (588.995, 29),
+PLASMA = {"Mn": (257.610, 1.4), "Zn": (213.856, 1.8), "Cu": (324.754, 5.4), "Fe": (259.940, 6.2), "Ni": (231.604, 15), "Na": (588.995, 29),
           "Mg": (279.079, 30), "Ca": (315.887, 30)}
 
 # Table H: quinine in tonic water, mg/L, five groups and two drinks (10.3390/mps8010005)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s14-03-check-which-grid from figs/S14/s14-03-check-which-grid.py, function which_grid; fig:brg-check-which-grid -->
-<metadata id="m3-figure">{"name": "s14-03-check-which-grid", "source": "figs/S14/s14-03-check-which-grid.py", "function": "which_grid", "labels": ["fig:brg-check-which-grid"], "sha256": "7603f5e0667d376048869b630f4655351400a00fe927e8a4946dc1a23bbef77e", "kind": "spectrum", "sidecar": "320df60a89486b46d8858dcaea10c3a3e4bf7d9deebd73f8dcb165d7b3608482", "alt": "Three dark strips, A, B and C, with a red lamp in the middle of each. In A the next spots stand about 2 centimetres to each side, in B a little more than 1 centimetre, and in C more than 5 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-check-which-grid", "source": "figs/S14/s14-03-check-which-grid.py", "function": "which_grid", "labels": ["fig:brg-check-which-grid"], "sha256": "7603f5e0667d376048869b630f4655351400a00fe927e8a4946dc1a23bbef77e", "kind": "spectrum", "sidecar": "5c5f9e580963c14ed41f7f9ae7493e212d793d89c6d383e7163b12ffafc1c465", "alt": "Three dark strips, A, B and C, with a red lamp in the middle of each. In A the next spots stand about 2 centimetres to each side, in B a little more than 1 centimetre, and in C more than 5 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,50 @@
+# P6, chapter 13. Sixteen squares with joined edges, played by a program with a fixed start of the random numbers, 20 rounds at each of four
+# temperatures. The still picture is figs/P6/p6-13-play-the-grid.py, and the function `play` of figs/P6/_p6_13.py makes the same grids.
+inputs:
+  - key: cold
+    label: {en: "Temperature, 1 cold to 4 hot", vi: "Nhiệt độ, từ 1 lạnh đến 4 nóng"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: round
+    label: {en: "Round", vi: "Vòng chơi"}
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+readout:
+  - key: temp
+    label: {en: "kT divided by the price", vi: "kT chia cho giá"}
+    unit: ""
+    digits: 3
+  - key: dark
+    label: {en: "Dark squares", vi: "Số ô tối"}
+    unit: ""
+    digits: 0
+  - key: mark
+    label: {en: "Mean mark, without its sign", vi: "Dấu trung bình, không kể âm dương"}
+    unit: ""
+    digits: 3
+say:
+  all:
+    en: "All 16 squares agree. No break is left."
+    vi: "Cả 16 ô đều giống nhau. Không còn chỗ gãy nào."
+  most:
+    en: "Most squares agree. The red lines are the breaks."
+    vi: "Phần lớn các ô giống nhau. Các vạch đỏ là những chỗ gãy."
+  mixed:
+    en: "The squares are mixed. The red lines are the breaks."
+    vi: "Các ô còn lẫn lộn. Các vạch đỏ là những chỗ gãy."
+# By another way: the dark squares were counted in the grids of the Python program.
+checks:
+  - in: {cold: 2, round: 0}
+    out: {dark: 8, mark: 0, temp: 2.232, say: mixed}
+  - in: {cold: 1, round: 20}
+    out: {dark: 16, mark: 1, temp: 1.5, say: all}
+  - in: {cold: 2, round: 3}
+    out: {dark: 12, mark: 0.5, temp: 2.232, say: most}
+  - in: {cold: 3, round: 10}
+    out: {dark: 8, mark: 0, temp: 3, say: mixed}
+  - in: {cold: 4, round: 20}
+    out: {dark: 9, mark: 0.125, temp: 5, say: mixed}

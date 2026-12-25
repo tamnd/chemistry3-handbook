@@ -353,7 +353,7 @@
     vi: năng lượng bền hoá bởi trường tinh thể
   forms:
     en: [crystal field stabilization energies]
-  home: I2/07-the-energy-colour-leaves
+  home: I2/07-the-energy-colour-leaves/02-the-colour-foretells-the-hump
   prerequisites: [crystal-field-splitting]
 - id: spinel
   term:
@@ -361,7 +361,7 @@
     vi: spinel
   forms:
     en: [spinels]
-  home: I2/07-the-energy-colour-leaves
+  home: I2/07-the-energy-colour-leaves/04-who-sits-in-which-hole
   prerequisites: [coordination-number]
 - id: pi-donor-ligand
   term:

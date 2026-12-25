@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure s14-03-lab-disc-and-lamp from figs/S14/s14-03-lab-disc-and-lamp.py, function lab_disc; fig:brg-lab-disc -->
-<metadata id="m3-figure">{"name": "s14-03-lab-disc-and-lamp", "source": "figs/S14/s14-03-lab-disc-and-lamp.py", "function": "lab_disc", "labels": ["fig:brg-lab-disc"], "sha256": "79788a7e205ba5c246f1a7825a397c3e8027f04bf63e0d75dd61b02b19c0c21b", "kind": "apparatus", "sidecar": "5f10b7c662a233bb74a9b61dd1fe83b4119d83a2ffcf90d477b024b107256d2f", "alt": "From above. A disc stands against a wall and is seen from its edge. A piece of tape marks a place to the right of its middle. A red lamp stands 50 centimetres in front of the mark and points at it. A red ray goes from the lamp to the mark and leaves to the right. There, as far from the wall as the lamp, is the eye."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-lab-disc-and-lamp", "source": "figs/S14/s14-03-lab-disc-and-lamp.py", "function": "lab_disc", "labels": ["fig:brg-lab-disc"], "sha256": "79788a7e205ba5c246f1a7825a397c3e8027f04bf63e0d75dd61b02b19c0c21b", "kind": "apparatus", "sidecar": "38e942cc138efcf1ef46c93d4cb791e342313ea7b83f348ad68dea319b2f5378", "alt": "From above. A disc stands against a wall and is seen from its edge. A piece of tape marks a place to the right of its middle. A red lamp stands 50 centimetres in front of the mark and points at it. A red ray goes from the lamp to the mark and leaves to the right. There, as far from the wall as the lamp, is the eye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
