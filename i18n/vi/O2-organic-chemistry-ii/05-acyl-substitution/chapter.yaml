@@ -1,0 +1,11 @@
+title: Phản ứng thế ở nhóm acyl
+budget: 44   # the guess of the plan; the pages of the built draft are counted later
+concepts: [tetrahedral-intermediate, acyl-substitution, ester-hydrolysis]
+figures: [o2-05-three-views-old-tablet, o2-05-in-then-out, o2-05-intermediate-turn, o2-05-not-in-one-step, o2-05-heavy-oxygen-comes-back, o2-05-two-hills-one-valley-acyl, o2-05-which-group-leaves, o2-05-check-draw-the-middle, o2-05-free-pair-pushes, o2-05-ladder-of-acyl, o2-05-acyl-stairs, o2-05-witness-from-the-spectrum, o2-05-sulfur-is-not-oxygen, o2-05-check-does-it-go, o2-05-half-lives-on-a-line, o2-05-acid-water-base, o2-05-half-life-at-ph, o2-05-stable-and-downhill, o2-05-check-read-the-line, o2-05-fischer-frames, o2-05-share-of-ester, o2-05-why-the-flask-loses-water, o2-05-push-the-ester, o2-05-base-ends-it, o2-05-soap-is-an-ester-cut, o2-05-pear-and-pineapple, o2-05-check-which-way, o2-05-amine-and-acid-make-a-salt, o2-05-activate-first, o2-05-one-link-of-nylon, o2-05-one-link-of-polyester, o2-05-bottle-back-to-units, o2-05-check-mark-the-link, o2-05-error-sn2-on-carbonyl, o2-05-lab-table-of-1978, o2-05-lab-pull-of-chlorine, o2-05-problem-marked-oxygen, o2-05-problem-three-drawings, o2-05-problem-ph-curve, o2-05-problem-ring-ester, o2-05-opening-tablet-and-wool, o2-05-answer-marked-oxygen, o2-05-summary-the-ladder]
+sources: [bender1951, columbiaacyl2026, flynn2017, libretextsirtable2026, mabey1978, nernst1904, popova2018, soderberg2024reactivity, soderbergacyllab2022, wikipediaaspirin2026, wikipediaester2026, wikipediafischer2026, wikipediairtable2026, wikipedianylon662026, wikipediapeptide2026, wikipediapolyester2026, wikipediasaponification2026, wikipediathioester2026]
+sims: []
+data: [O2/acyl-half-lives]
+source: content/O2-organic-chemistry-ii/05-acyl-substitution/chapter.yaml
+source_hash: 36ac473d
+translator: agent:vi-2026-12
+reviewed_by: ""
