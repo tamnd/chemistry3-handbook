@@ -9,11 +9,11 @@ You count chains. A balance does not. A buyer pays for grams, and a thread is ma
 A chain with 40 units has 40 times the mass of a single one. So each share of the count must be multiplied by its length.
 
 ::: derivation der:flr-mass-share (The share of the mass in chains of x units) {lean="none: a product and a division"}
-*Units.* Take $N$ chains. Of these, $N\,N_x$ have $x$ units, and together they hold $x\,N\,N_x$ units.
+*Units.* Take 1000 chains. Of these, $1000\,N_x$ have $x$ units, and together they hold $1000\,x\,N_x$ units.
 
-*All units.* The mean is $1/(1-p)$ units for each chain, so $N$ chains hold $N/(1-p)$ units.
+*All units.* The mean is $1/(1-p)$ units for each chain, so 1000 chains hold $1000/(1-p)$ units.
 
-*Share.* Divide the first by the second. $N$ goes away:
+*Share.* Divide the first by the second. The 1000 goes away:
 $$ w_x = (1-p)\,x\,N_x = x\,p^{\,x-1}(1-p)^2. $$ {#eq:flr-mass}
 :::
 
@@ -90,7 +90,7 @@ One gram, sorted by length and cut into ten parts of 0.1 g. Under each part stan
 
 The first tenth of the gram holds 41 percent of all chains, and the longest of them has 26 units. The last tenth holds only 2 percent of the chains, each one with more than 193 units. A few long chains weigh as much as a crowd of short ones.
 
-This has a use. If you want to know what melts first or washes out first, look at the *number* of short chains. If you want to know how a melt flows, the long ones matter, and they stand in the mass. No single number of a sample can answer both questions.
+This has a use. If you want to know how many ends a sample has, or how hard its solution presses on a membrane, look at the *number* of chains. If you want to know how a melt flows, the long ones matter, and they stand in the mass. No single number of a sample can answer both questions.
 
 ::: figure fig:flr-check-where-is-the-mass {fig=m1-05-check-where-is-the-mass width=1}
 Three samples, U, V and W. The share of the mass against the length.

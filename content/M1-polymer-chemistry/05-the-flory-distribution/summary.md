@@ -19,7 +19,7 @@ From one chance to a crowd: the question at each unit, the two curves and the tw
 9. The dispersity is $1 + p$, and for each long sample this is nearly 2.
 10. A Đ above 2 says that there was not one chance for all chains. It does not say why.
 11. A Đ below 2 says that something took a part of the chance away.
-12. Exchange of pieces leads back to the law. The number average stays, and the mass average goes to twice its size.
+12. Exchange of pieces leads back to the law. The number average stays, and the mass average goes to about twice the number average.
 
 ## The formulas and their limits
 

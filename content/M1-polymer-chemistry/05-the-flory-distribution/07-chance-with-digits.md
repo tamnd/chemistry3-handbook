@@ -34,7 +34,7 @@ A test for step 3: the first four chains have 8, 17, 7 and 2 units.
 9. Compute what @eq:flr-number promises for each step of five. Multiply by your number of chains. Where is the difference largest?
 10. Take your first ten chains, and compute their mean. Take the next ten. How far are these means from each other?
 11. How many of your chains are longer than the mean of 10 units? Which share of the units do they own?
-12. Does the long chain at the end change your number average much? Does it change the mass average?
+12. Does the longest chain change your number average much? Does it change the mass average?
 13. Write three sentences: what the sheet shows, what you assumed, and what would be different in a flask.
 
 ## What we found {#sec:flr-lab-found}

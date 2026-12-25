@@ -10,7 +10,7 @@ A town has 100,000 people. How many of them have 37 candles on the cake this yea
 
 A flask holds one gram of nylon. Its chains have formed by chance. Nobody chose which end meets which other end. How many of the chains have 37 units?
 
-This one you can say. All you need is one number, the share of the ends that have reacted. In this flask it is 99 percent. Then 0.696 percent of the chains have 37 units. That is $3.7\times10^{17}$ chains, and the count is right to better than a part in a hundred million.
+This one you can say. All you need is one number, the share of the ends that have reacted. In this flask it is 99 percent. Then 0.696 percent of the chains have 37 units. That is $3.7\times10^{17}$ chains, and if the 99 percent is exact, the count is right to better than a part in a hundred million.
 
 How can pure chance be so exact?
 
