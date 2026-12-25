@@ -50,7 +50,7 @@ readout:
 say:
   none:
     en: "No atom has a neighbour. The table is empty, and all four electrons stay at α."
-    vi: "Không nguyên tử nào có láng giềng. Bảng toàn số 0, và cả bốn electron ở lại mức α."
+    vi: "Không nguyên tử nào có nguyên tử kề. Bảng toàn số 0, và cả bốn electron ở lại mức α."
   pieces:
     en: "The drawing falls into pieces, and so does the table. Each piece has its own levels."
     vi: "Hình vẽ tách thành nhiều mảnh, và bảng cũng vậy. Mỗi mảnh có các mức riêng."
@@ -65,7 +65,7 @@ say:
     vi: "Mức thứ hai nằm đúng ở α. Hai electron ở đó không được lợi gì."
   all:
     en: "Each atom is a neighbour of all others. No flat molecule has six equal bonds between four atoms, but the table does not object."
-    vi: "Mỗi nguyên tử là láng giềng của mọi nguyên tử khác. Không phân tử phẳng nào có sáu liên kết bằng nhau giữa bốn nguyên tử, nhưng cái bảng không phản đối."
+    vi: "Nguyên tử nào cũng kề với mọi nguyên tử khác. Không phân tử phẳng nào có sáu liên kết bằng nhau giữa bốn nguyên tử, nhưng cái bảng không phản đối."
 # From the functions of the figure programs in Python (figs/Q1/_q1_12.py).
 checks:
   - in: {b12: 1, b13: 0, b14: 0, b23: 1, b24: 0, b34: 1}
