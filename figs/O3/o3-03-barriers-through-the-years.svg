@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.46pt" height="212.47pt" viewBox="0 0 368.46 212.47">
 <!-- figure o3-03-barriers-through-the-years from figs/O3/o3-03-barriers-through-the-years.py, function barriers_through_the_years; fig:eth-years -->
-<metadata id="m3-figure">{"name": "o3-03-barriers-through-the-years", "source": "figs/O3/o3-03-barriers-through-the-years.py", "function": "barriers_through_the_years", "labels": ["fig:eth-years"], "sha256": "8791a448bf03bc7ef67b5104082f591aabc336231b2309540f2188e02b2d349d", "kind": "graph", "alt": "Reported hills in kilojoules per mole against the year. Ethane in blue: 1.5 in 1932, at least 8.4 in 1937, then 13.2, 12.6, 11.5, 12.0, 12.7, 12.3 and 12.4, and a computed value of 14.6 in 1967. Propane in orange: eleven values between 12.3 and 15.4 from 1937 to 1970, more than 11.3 in 1960, and a computed 15.0 in 1968. Lines at 12.4 and 13.8."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-barriers-through-the-years", "source": "figs/O3/o3-03-barriers-through-the-years.py", "function": "barriers_through_the_years", "labels": ["fig:eth-years"], "sha256": "7ef6b054d02128243e2b6ebc851472528155c7f83d53f2956af7419a17dacef5", "kind": "graph", "alt": "Reported hills in kilojoules per mole against the year. Ethane in blue: 1.5 in 1932, at least 8.4 in 1937, then 13.2, 12.6, 11.5, 12.0, 12.7, 12.3 and 12.4, and a computed value of 14.6 in 1967. Propane in orange: eleven values between 12.3 and 15.4 from 1937 to 1970, more than 11.3 in 1960, and a computed 15.0 in 1968. Lines at 12.4 and 13.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

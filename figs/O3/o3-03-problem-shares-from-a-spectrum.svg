@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.16pt" height="169.27pt" viewBox="0 0 367.16 169.27">
 <!-- figure o3-03-problem-shares-from-a-spectrum from figs/O3/o3-03-problem-shares-from-a-spectrum.py, function problem_shares_from_a_spectrum; fig:eth-problem-spectrum -->
-<metadata id="m3-figure">{"name": "o3-03-problem-shares-from-a-spectrum", "source": "figs/O3/o3-03-problem-shares-from-a-spectrum.py", "function": "problem_shares_from_a_spectrum", "labels": ["fig:eth-problem-spectrum"], "sha256": "361075c2a54ed505d284dec041d5f9cf05d136d66918df8cc8dc181ed9f875cc", "kind": "graph", "alt": "Seven points of a model: the mean splitting in hertz against the temperature. 10.8 at 150 kelvin, 10.0 at 200, 9.4 at 250, 9.0 at 300, 8.4 at 400, 8.1 at 500 and 7.8 at 600. Lines at 12 for anti and 4 for gauche."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-problem-shares-from-a-spectrum", "source": "figs/O3/o3-03-problem-shares-from-a-spectrum.py", "function": "problem_shares_from_a_spectrum", "labels": ["fig:eth-problem-spectrum"], "sha256": "dc65bf770b8831a0b6817739d52844aff35418779532f2bdddc96c4cf4ccfe38", "kind": "graph", "alt": "Seven points of a model: the mean splitting in hertz against the temperature. 10.8 at 150 kelvin, 10.0 at 200, 9.4 at 250, 9.0 at 300, 8.4 at 400, 8.1 at 500 and 7.8 at 600. Lines at 12 for anti and 4 for gauche."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o3-03-problem-who-lies-well from figs/O3/o3-03-problem-who-lies-well.py, function problem_who_lies_well; fig:eth-problem-well -->
-<metadata id="m3-figure">{"name": "o3-03-problem-who-lies-well", "source": "figs/O3/o3-03-problem-who-lies-well.py", "function": "problem_who_lies_well", "labels": ["fig:eth-problem-well"], "sha256": "d3a1d03aaba4a6674664163467bc7afe8c6dda6d05b26ab74bd2e8d2dd77bd5b", "kind": "structure", "alt": "Four drawings of a molecule from the end. A: a blue C-H bond in front, an orange C-H bond at the back, 180 degrees apart. B: a blue lone pair at the back, an orange C-H bond in front, 180 degrees apart. C: a blue and an orange C-H bond 67 degrees apart. D: a blue lone pair and an orange C-F bond, 180 degrees apart."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-problem-who-lies-well", "source": "figs/O3/o3-03-problem-who-lies-well.py", "function": "problem_who_lies_well", "labels": ["fig:eth-problem-well"], "sha256": "6446e68954300953ef783c781b2d889751d91a7530a37ab41f28a38ef8e7a58b", "kind": "structure", "alt": "Four drawings of a molecule from the end. A: a blue C-H bond in front, an orange C-H bond at the back, 180 degrees apart. B: a blue lone pair at the back, an orange C-H bond in front, 180 degrees apart. C: a blue and an orange C-H bond 67 degrees apart. D: a blue lone pair and an orange C-F bond, 180 degrees apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

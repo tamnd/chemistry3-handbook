@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.47pt" viewBox="0 0 378.1 169.47">
 <!-- figure o3-03-like-the-price-of-a-meal from figs/O3/o3-03-like-the-price-of-a-meal.py, function like_the_price_of_a_meal; fig:eth-pizza -->
-<metadata id="m3-figure">{"name": "o3-03-like-the-price-of-a-meal", "source": "figs/O3/o3-03-like-the-price-of-a-meal.py", "function": "like_the_price_of_a_meal", "labels": ["fig:eth-pizza"], "sha256": "29897b0e49bdee242fef3ff61a39c2218a8d020e129e6833e5de6e4b493f9c4e", "kind": "drawing", "alt": "Two ways to split a receipt of 24 euros for a large pizza. In the upper row the small pizza for one costs 14 with Ada, and Bo adds 10. In the lower row the small pizza is with Bo, and Ada adds 10."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-like-the-price-of-a-meal", "source": "figs/O3/o3-03-like-the-price-of-a-meal.py", "function": "like_the_price_of_a_meal", "labels": ["fig:eth-pizza"], "sha256": "3540fd41ab97a1c4a1d7e07b0ce60874cba645ea34f4527cb5176d4ae0bdc972", "kind": "drawing", "alt": "Two ways to split a receipt of 24 euros for a large pizza. In the upper row the small pizza for one costs 14 with Ada, and Bo adds 10. In the lower row the small pizza is with Bo, and Ada adds 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

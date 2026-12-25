@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-lending-by-angle from figs/O3/o3-03-lending-by-angle.py, function lending_by_angle; fig:eth-by-angle -->
-<metadata id="m3-figure">{"name": "o3-03-lending-by-angle", "source": "figs/O3/o3-03-lending-by-angle.py", "function": "lending_by_angle", "labels": ["fig:eth-by-angle"], "sha256": "b90ea7ac0f2fbf3625179d9da362a46cf207ccda35b5587421d594365d06ec3d", "kind": "graph", "alt": "The overlap of a full bond with an empty partner against the angle from 0 to 180 degrees. It is plus 0.026 at 0 degrees, zero near 67 degrees, minus 0.050 at 120 and minus 0.081 at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-lending-by-angle", "source": "figs/O3/o3-03-lending-by-angle.py", "function": "lending_by_angle", "labels": ["fig:eth-by-angle"], "sha256": "cc9b5dea73f1ebe265ad6e2f43e4e931ee47bc6d1a1b4a070768d378936bdb28", "kind": "graph", "alt": "The overlap of a full bond with an empty partner against the angle from 0 to 180 degrees. It is plus 0.026 at 0 degrees, zero near 67 degrees, minus 0.050 at 120 and minus 0.081 at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

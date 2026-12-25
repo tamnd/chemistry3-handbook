@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.41pt" height="180.07pt" viewBox="0 0 375.41 180.07">
 <!-- figure o3-03-papers-in-a-row from figs/O3/o3-03-papers-in-a-row.py, function papers_in_a_row; fig:eth-papers -->
-<metadata id="m3-figure">{"name": "o3-03-papers-in-a-row", "source": "figs/O3/o3-03-papers-in-a-row.py", "function": "papers_in_a_row", "labels": ["fig:eth-papers"], "sha256": "4b4a2fc5e3dd7ba7b79b39e959459d7b343817e1bd268a6738542cbab25f5f5b", "kind": "map", "alt": "A line of years with six cards. 2001, loan: loans lead to the gap form. 2003, push: crowding is causing it. 2003, loan: a rebuttal. 2007, push: the push dominates. 2023, loan: without loans almost no hill. 2025, neither: no single part is the cause."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-papers-in-a-row", "source": "figs/O3/o3-03-papers-in-a-row.py", "function": "papers_in_a_row", "labels": ["fig:eth-papers"], "sha256": "2f9ed85c3c821d6c8369cf99bc6c7b970aaec654c08e155b45ffc349f090bed2", "kind": "map", "alt": "A line of years with six cards. 2001, loan: loans lead to the gap form. 2003, push: crowding is causing it. 2003, loan: a rebuttal. 2007, push: the push dominates. 2023, loan: without loans almost no hill. 2025, neither: no single part is the cause."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

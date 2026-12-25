@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-do-they-touch from figs/O3/o3-03-do-they-touch.py, function do_they_touch; fig:eth-touch -->
-<metadata id="m3-figure">{"name": "o3-03-do-they-touch", "source": "figs/O3/o3-03-do-they-touch.py", "function": "do_they_touch", "labels": ["fig:eth-touch"], "sha256": "4202e472851df7b4f2c30518598a95397baf0194aa08825a1165decbe9dc02a7", "kind": "molecule-3d", "alt": "Ethane in two forms, seen so that the nearest pair of hydrogen atoms of different ends lies in front. Each hydrogen atom is a ball with a radius of 1.20 angstroms. In the gap form the pair is 2.53 angstroms apart, and the two balls have a small gap between them. On top it is 2.32, and the balls cut a little into each other."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-do-they-touch", "source": "figs/O3/o3-03-do-they-touch.py", "function": "do_they_touch", "labels": ["fig:eth-touch"], "sha256": "7bfd4bf10d7e352adab022ec9a200c4799e239a923bfd6c0923a80cdfce8b6c1", "kind": "molecule-3d", "alt": "Ethane in two forms, seen so that the nearest pair of hydrogen atoms of different ends lies in front. Each hydrogen atom is a ball with a radius of 1.20 angstroms. In the gap form the pair is 2.53 angstroms apart, and the two balls have a small gap between them. On top it is 2.32, and the balls cut a little into each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

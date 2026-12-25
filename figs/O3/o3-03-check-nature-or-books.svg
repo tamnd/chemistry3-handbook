@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o3-03-check-nature-or-books from figs/O3/o3-03-check-nature-or-books.py, function check_nature_or_books; fig:eth-check-nature -->
-<metadata id="m3-figure">{"name": "o3-03-check-nature-or-books", "source": "figs/O3/o3-03-check-nature-or-books.py", "function": "check_nature_or_books", "labels": ["fig:eth-check-nature"], "sha256": "deb1332758f3d81f5b5656f3bfa66dfc0775c44c516d237a32f16e6d3f68d62c", "kind": "drawing", "alt": "Six numbered cards. 1: the hill is 12.5 kJ/mol high. 2: most of the hill is push. 3: one C-H bond of methylamine is longer than the others. 4: the lost loan costs 20.5 kJ/mol. 5: at 298 K, 5 of 1000 molecules are within 10 degrees of a top. 6: the loan is the true cause of the hill. Under them two empty boxes."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-check-nature-or-books", "source": "figs/O3/o3-03-check-nature-or-books.py", "function": "check_nature_or_books", "labels": ["fig:eth-check-nature"], "sha256": "e62b4e4bd281a2f54bf34062d525371e25ba23c988f5e2607fe51772e7e3ba81", "kind": "drawing", "alt": "Six numbered cards. 1: the hill is 12.5 kJ/mol high. 2: most of the hill is push. 3: one C-H bond of methylamine is longer than the others. 4: the lost loan costs 20.5 kJ/mol. 5: at 298 K, 5 of 1000 molecules are within 10 degrees of a top. 6: the loan is the true cause of the hill. Under them two empty boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

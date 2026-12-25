@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o3-03-check-shape-from-loan from figs/O3/o3-03-check-shape-from-loan.py, function check_shape_from_loan; fig:eth-check-shape -->
-<metadata id="m3-figure">{"name": "o3-03-check-shape-from-loan", "source": "figs/O3/o3-03-check-shape-from-loan.py", "function": "check_shape_from_loan", "labels": ["fig:eth-check-shape"], "sha256": "f73934c9b52499b5f30ebcb7314c37951eca9053e77ad49af2e3b18c82fa5195", "kind": "structure", "alt": "Three drawings of methylamine from the end, A to C, with the nitrogen atom at the back. In front stand the hydrogen atoms 1 at the top, 2 at the lower right and 3 at the lower left. The lone pair is a cloud: in A it stands behind hydrogen 1, in B it points straight down, and in C to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-check-shape-from-loan", "source": "figs/O3/o3-03-check-shape-from-loan.py", "function": "check_shape_from_loan", "labels": ["fig:eth-check-shape"], "sha256": "095b5984677b1ceb4d290f6c4d4f5be2f5ee2caed2878a70b1349ce28186fac3", "kind": "structure", "alt": "Three drawings of methylamine from the end, A to C, with the nitrogen atom at the back. In front stand the hydrogen atoms 1 at the top, 2 at the lower right and 3 at the lower left. The lone pair is a cloud: in A it stands behind hydrogen 1, in B it points straight down, and in C to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

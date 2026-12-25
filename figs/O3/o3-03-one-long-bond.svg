@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-one-long-bond from figs/O3/o3-03-one-long-bond.py, function one_long_bond; fig:eth-amine -->
-<metadata id="m3-figure">{"name": "o3-03-one-long-bond", "source": "figs/O3/o3-03-one-long-bond.py", "function": "one_long_bond", "labels": ["fig:eth-amine"], "sha256": "e9f4a1150963cf13a8691d88a59e64e4f14b457fee137e2761d35b9b1b06ed87", "kind": "structure", "alt": "Methylamine from the side. At the nitrogen atom on the right the lone pair, a blue cloud, points down. The C-H bond at the left carbon atom that points up, on the opposite side, is orange: 110.0 picometres, at 115 degrees to the C-N bond. The two other C-H bonds have 109.3 picometres and 109 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-one-long-bond", "source": "figs/O3/o3-03-one-long-bond.py", "function": "one_long_bond", "labels": ["fig:eth-amine"], "sha256": "18c67f78446d97043c1f963cab08ebd08801416e551575a6061fd097aefd397f", "kind": "structure", "alt": "Methylamine from the side. At the nitrogen atom on the right the lone pair, a blue cloud, points down. The C-H bond at the left carbon atom that points up, on the opposite side, is orange: 110.0 picometres, at 115 degrees to the C-N bond. The two other C-H bonds have 109.3 picometres and 109 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-03-six-loans from figs/O3/o3-03-six-loans.py, function six_loans; fig:eth-six -->
-<metadata id="m3-figure">{"name": "o3-03-six-loans", "source": "figs/O3/o3-03-six-loans.py", "function": "six_loans", "labels": ["fig:eth-six"], "sha256": "d08e9c2484b6a34cc19828d97936ecbeb94830061e9f1f0ca9d38985e9469e03", "kind": "structure", "alt": "Six small drawings of ethane from the end in the gap form. In the upper row the full bond, blue, is a front bond at 12, 4 and 8 o'clock, and the empty partner, orange, is the back bond opposite to it. In the lower row the roles are exchanged."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-six-loans", "source": "figs/O3/o3-03-six-loans.py", "function": "six_loans", "labels": ["fig:eth-six"], "sha256": "1582fd5450eaec555b029cb8b71d807a30e3448174077b28738ce253e0e93636", "kind": "structure", "alt": "Six small drawings of ethane from the end in the gap form. In the upper row the full bond, blue, is a front bond at 12, 4 and 8 o'clock, and the empty partner, orange, is the back bond opposite to it. In the lower row the roles are exchanged."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

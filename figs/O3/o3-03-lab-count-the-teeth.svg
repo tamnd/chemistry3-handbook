@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-lab-count-the-teeth from figs/O3/o3-03-lab-count-the-teeth.py, function lab_count_the_teeth; fig:eth-count -->
-<metadata id="m3-figure">{"name": "o3-03-lab-count-the-teeth", "source": "figs/O3/o3-03-lab-count-the-teeth.py", "function": "lab_count_the_teeth", "labels": ["fig:eth-count"], "sha256": "24ac9172a63f44977223450e8cf85a2eceee3d31d8e7b618836b826f1986b0b3", "kind": "graph", "alt": "An empty page for results over the angle from 0 to 60 degrees, with the shortest distance in percent of the distance in the gaps from 84 to 102. Two lines are drawn: the tower of the text rises from 88.6 to 100, ethane from 91.5 to 100."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-lab-count-the-teeth", "source": "figs/O3/o3-03-lab-count-the-teeth.py", "function": "lab_count_the_teeth", "labels": ["fig:eth-count"], "sha256": "d99919511991bdc00f7a2812472f3ae4cae5764f505e8ca112646129f5e5ca1d", "kind": "graph", "alt": "An empty page for results over the angle from 0 to 60 degrees, with the shortest distance in percent of the distance in the gaps from 84 to 102. Two lines are drawn: the tower of the text rises from 88.6 to 100, ethane from 91.5 to 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-lending-in-both-forms from figs/O3/o3-03-lending-in-both-forms.py, function lending_in_both_forms; fig:eth-both -->
-<metadata id="m3-figure">{"name": "o3-03-lending-in-both-forms", "source": "figs/O3/o3-03-lending-in-both-forms.py", "function": "lending_in_both_forms", "labels": ["fig:eth-both"], "sha256": "85e98f8a8b9d87508c19fd456512c1f5a03481821d4b3b060f0a9a76b4457aac", "kind": "orbital", "alt": "Ethane from the side, a model. Left, the gap form: the blue full cloud of a C-H bond points up at the left carbon atom, and the orange plus part behind the right carbon atom lies along it. Right, on top: both hydrogen atoms point up, the minus part and the plus part round the hydrogen atom meet the blue cloud, and the large part points away."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-lending-in-both-forms", "source": "figs/O3/o3-03-lending-in-both-forms.py", "function": "lending_in_both_forms", "labels": ["fig:eth-both"], "sha256": "9eaa69aa12a40b9428a9f1b5649f8a957ff85faf1515bccaad66c88c7718fbeb", "kind": "orbital", "alt": "Ethane from the side, a model. Left, the gap form: the blue full cloud of a C-H bond points up at the left carbon atom, and the orange plus part behind the right carbon atom lies along it. Right, on top: both hydrogen atoms point up, the minus part and the plus part round the hydrogen atom meet the blue cloud, and the large part points away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

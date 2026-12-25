@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o3-03-three-views-ethane from figs/O3/o3-03-three-views-ethane.py, function three_views_ethane; fig:eth-three-views -->
-<metadata id="m3-figure">{"name": "o3-03-three-views-ethane", "source": "figs/O3/o3-03-three-views-ethane.py", "function": "three_views_ethane", "labels": ["fig:eth-three-views"], "sha256": "1d9a54e8bfd8c6bbc029e74f99e042d5a7a0a9ba28099049bdc311b596510852", "kind": "three-views", "alt": "Three frames. (a) What you see: a glass flask that looks empty, with ethane gas. (b) What the particles are: a model of ethane on its way over the top. (c) What the symbols say: the curve of the energy with three hills of 12.5 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-three-views-ethane", "source": "figs/O3/o3-03-three-views-ethane.py", "function": "three_views_ethane", "labels": ["fig:eth-three-views"], "sha256": "1f1eac944eca8bca87986e2ffb9bd5ec00d879c205c379d3f7e91480fc11508e", "kind": "three-views", "alt": "Three frames. (a) What you see: a glass flask that looks empty, with ethane gas. (b) What the particles are: a model of ethane on its way over the top. (c) What the symbols say: the curve of the energy with three hills of 12.5 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

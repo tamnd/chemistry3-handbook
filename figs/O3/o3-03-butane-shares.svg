@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-03-butane-shares from figs/O3/o3-03-butane-shares.py, function butane_shares; fig:eth-butane-shares -->
-<metadata id="m3-figure">{"name": "o3-03-butane-shares", "source": "figs/O3/o3-03-butane-shares.py", "function": "butane_shares", "labels": ["fig:eth-butane-shares"], "sha256": "30ef7cfcb545610896f5e267f35df129913c5c9eb01a3445cdf04f8896d6d86b", "kind": "graph", "alt": "The share of anti butane against the temperature from 100 to 1000 kelvin for two gaps. For 3.8 kilojoules per mole it falls from 0.98 to 0.44, with 0.70 at 298 kelvin, for 2.8 from 0.94 to 0.41, with 0.61 at 298 kelvin. A dashed line at one third is the limit."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-butane-shares", "source": "figs/O3/o3-03-butane-shares.py", "function": "butane_shares", "labels": ["fig:eth-butane-shares"], "sha256": "7bded426d9feff9b0d4fd07af8c8d30a020f07d44e69dce590238e13a7e31ba1", "kind": "graph", "alt": "The share of anti butane against the temperature from 100 to 1000 kelvin for two gaps. For 3.8 kilojoules per mole it falls from 0.98 to 0.44, with 0.70 at 298 kelvin, for 2.8 from 0.94 to 0.41, with 0.61 at 298 kelvin. A dashed line at one third is the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

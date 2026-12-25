@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o3-03-bond-longer-on-top from figs/O3/o3-03-bond-longer-on-top.py, function bond_longer_on_top; fig:eth-lengths -->
-<metadata id="m3-figure">{"name": "o3-03-bond-longer-on-top", "source": "figs/O3/o3-03-bond-longer-on-top.py", "function": "bond_longer_on_top", "labels": ["fig:eth-lengths"], "sha256": "e624bddd0478fa42d23175d01894d9890b9d30daa3aefa6c40ac63809783f235", "kind": "graph", "alt": "Two small graphs over the angle from 0 to 60 degrees, computed. The C-C bond falls from 153.9 picometres on top to 152.4 in the gap form. The C-H bonds rise from 108.36 on top to 108.48 in the gap form."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-bond-longer-on-top", "source": "figs/O3/o3-03-bond-longer-on-top.py", "function": "bond_longer_on_top", "labels": ["fig:eth-lengths"], "sha256": "e83ffbcb11ddc7a3450b663d7acb04ced671b00e7363c60ce2da98febfa2100c", "kind": "graph", "alt": "Two small graphs over the angle from 0 to 60 degrees, computed. The C-C bond falls from 153.9 picometres on top to 152.4 in the gap form. The C-H bonds rise from 108.36 on top to 108.48 in the gap form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

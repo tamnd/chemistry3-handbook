@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-03-sigma-and-sigma-star from figs/O3/o3-03-sigma-and-sigma-star.py, function sigma_and_sigma_star; fig:eth-sigma -->
-<metadata id="m3-figure">{"name": "o3-03-sigma-and-sigma-star", "source": "figs/O3/o3-03-sigma-and-sigma-star.py", "function": "sigma_and_sigma_star", "labels": ["fig:eth-sigma"], "sha256": "a1ac3a72bd59df05cc66a95997de8d474a07280193a7f750092aa5e0e8c32132", "kind": "orbital", "alt": "Two pieces of ethane, a model. Left, a C-H bond with its full cloud in blue between the carbon and the hydrogen atom, with a plus. Right, the empty partner of a C-H bond in orange: one part round the hydrogen atom, a small one with a minus between the atoms, and a large part with a plus behind the carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-sigma-and-sigma-star", "source": "figs/O3/o3-03-sigma-and-sigma-star.py", "function": "sigma_and_sigma_star", "labels": ["fig:eth-sigma"], "sha256": "7cb85d4c85ebb3c50b116b5ec88156371b6fb1ef3734f05a4c661cfc18335771", "kind": "orbital", "alt": "Two pieces of ethane, a model. Left, a C-H bond with its full cloud in blue between the carbon and the hydrogen atom, with a plus. Right, the empty partner of a C-H bond in orange: one part round the hydrogen atom, a small one with a minus between the atoms, and a large part with a plus behind the carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

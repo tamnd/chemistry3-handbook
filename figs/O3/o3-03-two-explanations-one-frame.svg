@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-03-two-explanations-one-frame from figs/O3/o3-03-two-explanations-one-frame.py, function two_explanations_one_frame; fig:eth-both-answers -->
-<metadata id="m3-figure">{"name": "o3-03-two-explanations-one-frame", "source": "figs/O3/o3-03-two-explanations-one-frame.py", "function": "two_explanations_one_frame", "labels": ["fig:eth-both-answers"], "sha256": "5a1d622f9dbc55860666168e65657d23d97e7b998d6d1d3bb8fb3073ccb3514f", "kind": "graph", "alt": "Two rows of bars, with the gap form as 100. Above, full clouds with full clouds: 100 in the gap form and 109 on top. Below, full clouds with empty places: 100 in the gap form and 85 on top."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-two-explanations-one-frame", "source": "figs/O3/o3-03-two-explanations-one-frame.py", "function": "two_explanations_one_frame", "labels": ["fig:eth-both-answers"], "sha256": "df4e430f67a8f349e5892f50b542dfeb025aa98c3a89e873f88086f25c3e4add", "kind": "graph", "alt": "Two rows of bars, with the gap form as 100. Above, full clouds with full clouds: 100 in the gap form and 109 on top. Below, full clouds with empty places: 100 in the gap form and 85 on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

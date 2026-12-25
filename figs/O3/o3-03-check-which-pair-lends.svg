@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o3-03-check-which-pair-lends from figs/O3/o3-03-check-which-pair-lends.py, function check_which_pair_lends; fig:eth-check-pair -->
-<metadata id="m3-figure">{"name": "o3-03-check-which-pair-lends", "source": "figs/O3/o3-03-check-which-pair-lends.py", "function": "check_which_pair_lends", "labels": ["fig:eth-check-pair"], "sha256": "b31d1ce5568d3f8b9dda15645c0465332abd5acc92bec4eab15cbac1666e8e68", "kind": "structure", "alt": "Four drawings of a molecule from the end, A to D, each with one blue front bond and one orange back bond. In A they stand 180 degrees apart, in B 67, in C they hide each other, and in D they stand 180 degrees apart, and the orange bond goes to fluorine."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-check-which-pair-lends", "source": "figs/O3/o3-03-check-which-pair-lends.py", "function": "check_which_pair_lends", "labels": ["fig:eth-check-pair"], "sha256": "9686d7728b512b13cf740be449ee8d0723a35ecfca9f357b4498383d4494795d", "kind": "structure", "alt": "Four drawings of a molecule from the end, A to D, each with one blue front bond and one orange back bond. In A they stand 180 degrees apart, in B 67, in C they hide each other, and in D they stand 180 degrees apart, and the orange bond goes to fluorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

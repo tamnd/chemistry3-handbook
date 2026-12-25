@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.25pt" height="241.27pt" viewBox="0 0 370.25 241.27">
 <!-- figure o3-03-butane-forms-turn from figs/O3/o3-03-butane-forms-turn.py, function butane_forms_turn; fig:eth-butane -->
-<metadata id="m3-figure">{"name": "o3-03-butane-forms-turn", "source": "figs/O3/o3-03-butane-forms-turn.py", "function": "butane_forms_turn", "labels": ["fig:eth-butane"], "sha256": "a30a87704c8abe154c7234ad0a41e4056575906b65a5ccd7d29a97fe02aa1bd6", "kind": "structure", "alt": "Butane from the end of its middle bond in two forms, above: anti with the two methyl groups at 180 degrees, and gauche at 62 degrees. Below, the curve of the energy against that angle: 16.5 kilojoules per mole at 0, a valley of 2.8 near 62, a hill of 15.2 at 120 and zero at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-butane-forms-turn", "source": "figs/O3/o3-03-butane-forms-turn.py", "function": "butane_forms_turn", "labels": ["fig:eth-butane"], "sha256": "f1a17d1cec93147d4a531e2c7a19a8a6afcf45519dbb3a7704bd2cb59b526f6a", "kind": "structure", "alt": "Butane from the end of its middle bond in two forms, above: anti with the two methyl groups at 180 degrees, and gauche at 62 degrees. Below, the curve of the energy against that angle: 16.5 kilojoules per mole at 0, a valley of 2.8 near 62, a hill of 15.2 at 120 and zero at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

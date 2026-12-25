@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-ethane-shares-by-angle from figs/O3/o3-03-ethane-shares-by-angle.py, function ethane_shares_by_angle; fig:eth-shares -->
-<metadata id="m3-figure">{"name": "o3-03-ethane-shares-by-angle", "source": "figs/O3/o3-03-ethane-shares-by-angle.py", "function": "ethane_shares_by_angle", "labels": ["fig:eth-shares"], "sha256": "36aed0cc999a7b0b54aa0f9f02979cfd8dd5f32bfed7ab0e7bc32778798f2e31", "kind": "graph", "alt": "One thousand dots over an axis of the angle from 0 to 360 degrees. They stand in three piles at 60, 180 and 300 degrees. Near the tops at 0, 120, 240 and 360 degrees there are almost none. Over the dots runs the curve of the energy with its three hills."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-ethane-shares-by-angle", "source": "figs/O3/o3-03-ethane-shares-by-angle.py", "function": "ethane_shares_by_angle", "labels": ["fig:eth-shares"], "sha256": "48439b5732e750c0f8d05be64456c8d2130ef6abd5392fcacf81795080561e6a", "kind": "graph", "alt": "One thousand dots over an axis of the angle from 0 to 360 degrees. They stand in three piles at 60, 180 and 300 degrees. Near the tops at 0, 120, 240 and 360 degrees there are almost none. Over the dots runs the curve of the energy with its three hills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

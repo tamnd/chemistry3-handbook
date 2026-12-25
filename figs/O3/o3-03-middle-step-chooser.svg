@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.21pt" height="212.47pt" viewBox="0 0 372.21 212.47">
 <!-- figure o3-03-middle-step-chooser from figs/O3/o3-03-middle-step-chooser.py, function middle_step_chooser; fig:eth-chooser -->
-<metadata id="m3-figure">{"name": "o3-03-middle-step-chooser", "source": "figs/O3/o3-03-middle-step-chooser.py", "function": "middle_step_chooser", "labels": ["fig:eth-chooser"], "sha256": "6813bd506b7fc772df5895c51cd1e63d8dd0c14498ede3f952f3db1b6822c3ca", "kind": "energy-profile", "alt": "Energy levels in two columns, the gap form and on top, a model. The real ethane has 0 and 12.5 kilojoules per mole, thick lines. The ethane without loans has 64 and 56 by rule A, and 30 and 39 by rule B, dashed lines. By rule A the push is minus 8 and the lost loan 20.5, by rule B plus 9 and 3.5."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-middle-step-chooser", "source": "figs/O3/o3-03-middle-step-chooser.py", "function": "middle_step_chooser", "labels": ["fig:eth-chooser"], "sha256": "7e0b4f7591c25f4abbe1cd4e3b4b4f8463ceda0d0b46b50a44c7adb322732225", "kind": "energy-profile", "alt": "Energy levels in two columns, the gap form and on top, a model. The real ethane has 0 and 12.5 kilojoules per mole, thick lines. The ethane without loans has 64 and 56 by rule A, and 30 and 39 by rule B, dashed lines. By rule A the push is minus 8 and the lost loan 20.5, by rule B plus 9 and 3.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

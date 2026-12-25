@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-03-summary-what-is-measured from figs/O3/o3-03-summary-what-is-measured.py, function summary_what_is_measured; fig:eth-summary -->
-<metadata id="m3-figure">{"name": "o3-03-summary-what-is-measured", "source": "figs/O3/o3-03-summary-what-is-measured.py", "function": "summary_what_is_measured", "labels": ["fig:eth-summary"], "sha256": "0567e65a489bac4971ad614de6d8e70f3a0083b9e51bd6bfab8b0acbe605f56e", "kind": "map", "alt": "Three cards. Measured: the height 12.5 kJ/mol, the shape of the gap form, the entropy. Computed, and a measurement can check it: the shares, the speed, the longer C-H bonds. Chosen, by a rule: the ethane without loans, so many kJ/mol push, so many kJ/mol loan."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-summary-what-is-measured", "source": "figs/O3/o3-03-summary-what-is-measured.py", "function": "summary_what_is_measured", "labels": ["fig:eth-summary"], "sha256": "c6958a06a94a850c79c50a0b0839a77a3010ee71beb6b4510b9def6617684abe", "kind": "map", "alt": "Three cards. Measured: the height 12.5 kJ/mol, the shape of the gap form, the entropy. Computed, and a measurement can check it: the shares, the speed, the longer C-H bonds. Chosen, by a rule: the ethane without loans, so many kJ/mol push, so many kJ/mol loan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

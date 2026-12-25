@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-03-two-level-loan from figs/O3/o3-03-two-level-loan.py, function two_level_loan; fig:eth-levels -->
-<metadata id="m3-figure">{"name": "o3-03-two-level-loan", "source": "figs/O3/o3-03-two-level-loan.py", "function": "two_level_loan", "labels": ["fig:eth-levels"], "sha256": "74d53789c7fab77bddc7fa275b0e23fa8286205f545dc1dc07a1ce0b2bd00491", "kind": "energy-profile", "alt": "Four levels, a model. In the middle column the full level of one bond with two electrons lies low and the empty partner of the other bond lies high. After they meet, the full level lies a little lower and still has two electrons, the empty one lies a little higher and stays empty."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-two-level-loan", "source": "figs/O3/o3-03-two-level-loan.py", "function": "two_level_loan", "labels": ["fig:eth-levels"], "sha256": "4f473aee97da888fb2fb85c175b70c2ac931ef90e733b432272986637b9a9446", "kind": "energy-profile", "alt": "Four levels, a model. In the middle column the full level of one bond with two electrons lies low and the empty partner of the other bond lies high. After they meet, the full level lies a little lower and still has two electrons, the empty one lies a little higher and stays empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

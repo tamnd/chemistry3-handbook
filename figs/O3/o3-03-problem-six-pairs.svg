@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o3-03-problem-six-pairs from figs/O3/o3-03-problem-six-pairs.py, function problem_six_pairs; fig:eth-problem-six -->
-<metadata id="m3-figure">{"name": "o3-03-problem-six-pairs", "source": "figs/O3/o3-03-problem-six-pairs.py", "function": "problem_six_pairs", "labels": ["fig:eth-problem-six"], "sha256": "285f0bb84171fd81e7467138e96c4e2db80c88b1d41e57c85e4cce9011d08555", "kind": "structure", "alt": "Ethane from the end in the gap form. The front hydrogen atoms are 1 at the top, 2 at the lower right and 3 at the lower left. The back ones are 4 at the bottom, 5 at the upper left and 6 at the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-problem-six-pairs", "source": "figs/O3/o3-03-problem-six-pairs.py", "function": "problem_six_pairs", "labels": ["fig:eth-problem-six"], "sha256": "6750bbe7bafeee9b24bb9ad3fc93299dbd5daabbca53d8e2874fa1163bac0ae5", "kind": "structure", "alt": "Ethane from the end in the gap form. The front hydrogen atoms are 1 at the top, 2 at the lower right and 3 at the lower left. The back ones are 4 at the bottom, 5 at the upper left and 6 at the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o3-03-opening-two-forks from figs/O3/o3-03-opening-two-forks.py, function opening_two_forks; fig:eth-opening -->
-<metadata id="m3-figure">{"name": "o3-03-opening-two-forks", "source": "figs/O3/o3-03-opening-two-forks.py", "function": "opening_two_forks", "labels": ["fig:eth-opening"], "sha256": "fb07c1f2f6880f53e846ec55362a60c0f828c1ed3418f05a429dad83a6c85469", "kind": "drawing", "alt": "Two pairs of forks from the end, each fork with three teeth. On the left the grey teeth of the back fork stand in the gaps of the brown front fork. On the right the back fork is turned by 60 degrees and nearly hides behind the front one."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-opening-two-forks", "source": "figs/O3/o3-03-opening-two-forks.py", "function": "opening_two_forks", "labels": ["fig:eth-opening"], "sha256": "7ada759021001e618585e0c323e1957db0f89a29cd65a68c1afe769cd9b60e07", "kind": "drawing", "alt": "Two pairs of forks from the end, each fork with three teeth. On the left the grey teeth of the back fork stand in the gaps of the brown front fork. On the right the back fork is turned by 60 degrees and nearly hides behind the front one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-03-what-bumping-foretells from figs/O3/o3-03-what-bumping-foretells.py, function what_bumping_foretells; fig:eth-foretells -->
-<metadata id="m3-figure">{"name": "o3-03-what-bumping-foretells", "source": "figs/O3/o3-03-what-bumping-foretells.py", "function": "what_bumping_foretells", "labels": ["fig:eth-foretells"], "sha256": "64a75fffa4999454f17379153bf5d99704247e985be524f91cfd4132b36fea6b", "kind": "graph", "alt": "Five rows, sorted by the overlap of the balls on top. Overlap in angstroms on the left, the hill in kilojoules per mole on the right: ethane 0.09 and 12.25, 1,1,1-trifluoroethane 0.26 and 13.60, methanol 0.29 and 4.46, 1,1,1-trichloroethane 0.34 and 23.01, hexafluoroethane 0.50 and 16.57."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-what-bumping-foretells", "source": "figs/O3/o3-03-what-bumping-foretells.py", "function": "what_bumping_foretells", "labels": ["fig:eth-foretells"], "sha256": "1ee4ccaa59d45d169eaceda4184e1115922c510cd1625ba8cd71887405842006", "kind": "graph", "alt": "Five rows, sorted by the overlap of the balls on top. Overlap in angstroms on the left, the hill in kilojoules per mole on the right: ethane 0.09 and 12.25, 1,1,1-trifluoroethane 0.26 and 13.60, methanol 0.29 and 4.46, 1,1,1-trichloroethane 0.34 and 23.01, hexafluoroethane 0.50 and 16.57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

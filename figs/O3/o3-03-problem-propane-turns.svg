@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-03-problem-propane-turns from figs/O3/o3-03-problem-propane-turns.py, function problem_propane_turns; fig:eth-problem-propane -->
-<metadata id="m3-figure">{"name": "o3-03-problem-propane-turns", "source": "figs/O3/o3-03-problem-propane-turns.py", "function": "problem_propane_turns", "labels": ["fig:eth-problem-propane"], "sha256": "1950cb52c2bdc4f3632476c759a9f108c31764cd9a98bf6e87ada38c09bb3c02", "kind": "graph", "alt": "Two curves of the energy against the angle of one methyl group over a full turn, with three hills each. The solid curve P reaches 12.5, the dashed curve Q reaches 13.8 kilojoules per mole. Lines help to read."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-problem-propane-turns", "source": "figs/O3/o3-03-problem-propane-turns.py", "function": "problem_propane_turns", "labels": ["fig:eth-problem-propane"], "sha256": "9f28c4b3dbdb967afadc5ae7b5a24b96a4475cf4f70f4420f2c4c86e69dde865", "kind": "graph", "alt": "Two curves of the energy against the angle of one methyl group over a full turn, with three hills each. The solid curve P reaches 12.5, the dashed curve Q reaches 13.8 kilojoules per mole. Lines help to read."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

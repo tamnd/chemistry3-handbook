@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-03-misconception-hard-balls from figs/O3/o3-03-misconception-hard-balls.py, function misconception_hard_balls; fig:eth-hard-balls -->
-<metadata id="m3-figure">{"name": "o3-03-misconception-hard-balls", "source": "figs/O3/o3-03-misconception-hard-balls.py", "function": "misconception_hard_balls", "labels": ["fig:eth-hard-balls"], "sha256": "2c9a2be0da0d6ea9db43bdfa9c06450311d51a65042f3bf81f99f0f7a56a2b5a", "kind": "drawing", "alt": "Left, what people imagine: two hydrogen atoms as hard balls that press against each other, with small lines like sparks between them, crossed out. Right, what the shape gives: two circles of the radius 1.20 angstroms with their middles 2.32 angstroms apart, which overlap only in a thin lens."}</metadata>
+<metadata id="m3-figure">{"name": "o3-03-misconception-hard-balls", "source": "figs/O3/o3-03-misconception-hard-balls.py", "function": "misconception_hard_balls", "labels": ["fig:eth-hard-balls"], "sha256": "e57d1f2a4d7fb35bb7b6005ccc9f600c0b9185c3cf1c0f3bba118a1daa4ab559", "kind": "drawing", "alt": "Left, what people imagine: two hydrogen atoms as hard balls that press against each other, with small lines like sparks between them, crossed out. Right, what the shape gives: two circles of the radius 1.20 angstroms with their middles 2.32 angstroms apart, which overlap only in a thin lens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
