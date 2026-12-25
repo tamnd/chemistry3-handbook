@@ -46,5 +46,5 @@ One sign is a reason to look again. It is not yet a result. For the test of a do
 ::: check chk:dyn-enough
 1. A flask at 25 °C has a middle species in a valley of 50 kJ/mol. A friend says: "It may remember where it came from." What do you answer?
 2. Why does the formula with the hill fail for the two beams, although each pair has enough energy?
-3. A height is known to 4 kJ/mol. Is it worth to correct a factor of 1.5 for balls that turn back?
+3. A height is known to 4 kJ/mol. Is it worth correcting for a factor of 1.5 for balls that turn back?
 :::

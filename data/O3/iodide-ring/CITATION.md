@@ -1,8 +1,8 @@
 # Citation
 
-J. Mikosch, M. Weidemüller and R. Wester, "On the dynamics of chemical reactions of negative ions", arXiv 1006.3851 (2010), Figure 6 and the text of its Section V. The book reference is `mikosch2010`. The images are from J. Mikosch and others, *Science* 319 (2008), 183 to 186, of which we read the abstract (`mikosch2008`).
+J. Mikosch, M. Weidemüller and R. Wester, "On the dynamics of chemical reactions of negative ions", arXiv 1006.3851 (2010), https://arxiv.org/abs/1006.3851, Figure 6 and the text of its Section V. The book reference is `mikosch2010`. The images are from J. Mikosch and others, *Science* 319 (2008), 183 to 186, of which we read the abstract (`mikosch2008`).
 
-The energy that is set free, 0.55 eV, is from M. Stei and others, arXiv 1710.07786 (`stei2016`). The masses are standard atomic weights, rounded.
+The energy that is set free, 0.55 eV, is from M. Stei and others, arXiv 1710.07786, https://arxiv.org/abs/1710.07786 (`stei2016`). The masses are standard atomic weights, rounded.
 
 ## What it is
 

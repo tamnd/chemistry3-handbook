@@ -15,7 +15,7 @@ def problem_fork_on_paper(c):
     c.rounded_rect(10.35, 2.05, 13.3, 5.15, 0.1, color=GREY, width=0.8, fill="#F8FAFC", layer=1)
     words(c, lens[0], 5.5, "the pass, larger")
     c.segment((lens[0] - 0.9, 2.2), (lens[0] - 0.9, 5.0), color=GREY, width=0.7, dash="dashed")
-    c.segment((10.45, lens[1]), (13.2, lens[1]), color="#7A5A1E", width=0.8, dash="dashed")
+    c.segment((10.45, lens[1]), (11.7, lens[1]), color="#7A5A1E", width=0.8, dash="dashed")
     for name, (vx, vy, y) in FOUR.items():
         c.arrow(m(0, y), m(0.06 * vx, y + 0.06 * vy), color=INK, width=1.0)
         p = (lens[0] - 0.9, lens[1] + k * y)

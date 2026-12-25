@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-13-crossed-beams from figs/O3/o3-13-crossed-beams.py, function crossed_beams; fig:dyn-crossed-beams -->
-<metadata id="m3-figure">{"name": "o3-13-crossed-beams", "source": "figs/O3/o3-13-crossed-beams.py", "function": "crossed_beams", "labels": ["fig:dyn-crossed-beams"], "sha256": "aa50f7ac0b5de73bc828c13d08d24ebad5bf5d541a8770505883c75c1ee3d842", "kind": "apparatus", "alt": "A sketch of a machine. A blue beam of chloride ions comes from the left and an orange beam of iodomethane from the right side at an angle. They cross in the middle of an empty chamber. Arrows of an electric field point upwards to a plate, and a camera over the plate looks down on it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-13-crossed-beams", "source": "figs/O3/o3-13-crossed-beams.py", "function": "crossed_beams", "labels": ["fig:dyn-crossed-beams"], "sha256": "dd85e9e3007e0eceaf3e93e7d9fc177bd340e67e2c4eae10f6672470b0c9e144", "kind": "apparatus", "alt": "A sketch of a machine. A blue beam of chloride ions comes from the left and an orange beam of iodomethane from the right side at an angle. They cross in the middle of an empty chamber. Arrows of an electric field point upwards to a plate, and a camera over the plate looks down on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,39 +125,39 @@
 <use xlink:href="#glyph-0-5" x="340.766" y="126.07"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-4" x="53.962" y="147.786"/>
-<use xlink:href="#glyph-0-6" x="57.79" y="147.786"/>
-<use xlink:href="#glyph-0-7" x="62.602" y="147.786"/>
-<use xlink:href="#glyph-0-1" x="64.963" y="147.786"/>
-<use xlink:href="#glyph-0-3" x="69.471" y="147.786"/>
-<use xlink:href="#glyph-0-8" x="72.798" y="147.786"/>
-<use xlink:href="#glyph-0-9" x="75.222" y="147.786"/>
-<use xlink:href="#glyph-0-5" x="79.747" y="147.786"/>
+<use xlink:href="#glyph-0-4" x="60.889" y="146.966"/>
+<use xlink:href="#glyph-0-6" x="64.717" y="146.966"/>
+<use xlink:href="#glyph-0-7" x="69.529" y="146.966"/>
+<use xlink:href="#glyph-0-1" x="71.89" y="146.966"/>
+<use xlink:href="#glyph-0-3" x="76.398" y="146.966"/>
+<use xlink:href="#glyph-0-8" x="79.725" y="146.966"/>
+<use xlink:href="#glyph-0-9" x="82.149" y="146.966"/>
+<use xlink:href="#glyph-0-5" x="86.675" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="85.981" y="147.786"/>
-<use xlink:href="#glyph-0-1" x="88.405" y="147.786"/>
-<use xlink:href="#glyph-0-10" x="92.913" y="147.786"/>
-<use xlink:href="#glyph-0-0" x="97.761" y="147.786"/>
-<use xlink:href="#glyph-0-11" x="101.249" y="147.786"/>
+<use xlink:href="#glyph-0-8" x="92.909" y="146.966"/>
+<use xlink:href="#glyph-0-1" x="95.333" y="146.966"/>
+<use xlink:href="#glyph-0-10" x="99.841" y="146.966"/>
+<use xlink:href="#glyph-0-0" x="104.688" y="146.966"/>
+<use xlink:href="#glyph-0-11" x="108.176" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-1" x="105.453" y="147.786"/>
-<use xlink:href="#glyph-0-10" x="109.96" y="147.786"/>
-<use xlink:href="#glyph-0-5" x="114.808" y="147.786"/>
+<use xlink:href="#glyph-0-1" x="112.38" y="146.966"/>
+<use xlink:href="#glyph-0-10" x="116.888" y="146.966"/>
+<use xlink:href="#glyph-0-5" x="121.736" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="121.042" y="147.786"/>
-<use xlink:href="#glyph-0-12" x="124.53" y="147.786"/>
+<use xlink:href="#glyph-0-0" x="127.97" y="146.966"/>
+<use xlink:href="#glyph-0-12" x="131.458" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="129.235" y="147.786"/>
+<use xlink:href="#glyph-0-5" x="136.162" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-5" x="133.295" y="147.786"/>
+<use xlink:href="#glyph-0-5" x="140.223" y="146.966"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-9" x="137.356" y="147.786"/>
+<use xlink:href="#glyph-0-9" x="144.284" y="146.966"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-8" x="242.673" y="176.288"/>
