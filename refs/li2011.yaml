@@ -1,0 +1,13 @@
+key: li2011
+type: article
+authors: [Xin Li, Fan Wu, Feng Qi, Daniel A. Beard]
+title: "A database of thermodynamic properties of the reactions of glycolysis, the tricarboxylic acid cycle, and the pentose phosphate pathway"
+journal: Database
+volume: 2011
+year: 2011
+pages: bar005
+doi: 10.1093/database/bar005
+open: true
+note: "We read the text and Tables 1 and 4 in the open copy of Europe PMC (PMC3077827, CC BY-NC). Table 4 has the values at 37 °C, pH 7, an ionic strength of 0.18 mol/L and 0.8 mmol/L of free magnesium."
+uses:
+  B2/05: "A second set of standard values for the ten steps."
