@@ -933,7 +933,7 @@ pineapple:
   adult: true
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
-  note: "An adult cuts the fruit and opens the tin, because the knife and the rim of the tin cut the skin. Fresh pineapple makes the skin and the mouth of some people itch or burn, so touch it with a spoon and wash the hands. Not for a person with an allergy to it. What was in a lab is not eaten."
+  note: "An adult cuts the fruit and opens the tin, because the knife and the rim of the tin cut the skin. Fresh pineapple makes the skin and the mouth of some people itch or burn, so touch it with a spoon and wash the hands. Not for a person with an allergy to it. People with an allergy to latex often react to it too, so ask about both. What was in a lab is not eaten."
 mustard:
   name: {en: "mustard", vi: "mù tạt"}
   words: {en: ["mustard"], vi: ["mù tạt"]}
@@ -943,7 +943,7 @@ mustard:
   adult: true
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin, wiped up with paper", vi: "thùng rác, thấm bằng giấy"}
-  note: "Mustard from a jar for the table, no seeds and no powder. It is an allergen: a person with this allergy is not in the room. It burns in an eye, so everybody wears safety glasses, and the hands are washed before they touch the face. Nobody eats what was in a lab."
+  note: "Mustard from a jar for the table, no seeds and no powder. Never the oil of the seeds, and never warmed. It is an allergen: a person with this allergy is not in the room. It burns in an eye, so everybody wears safety glasses, and the hands are washed before they touch the face. Nobody eats what was in a lab."
 honey:
   name: {en: "honey", vi: "mật ong"}
   words: {en: ["honey"], vi: ["mật ong"]}
