@@ -91,7 +91,7 @@ There is your peg. After one cut for each chain the mean looks only a bit worse,
 
 ## The sun begins, and oxygen goes on {#sec:lif-sun}
 
-Who cuts? In the open air it is light together with oxygen. You know each step from Volume P4 (@sec:whl-take).
+Who cuts? In the open air it is light together with oxygen. You know each step from @sec:whl-take.
 
 ::: figure fig:lif-sun-oxygen {fig=m1-14-sun-oxygen-chain width=1}
 The circle of oxidation in a plastic. P is a chain. One turn takes in one O₂ molecule and leaves one peroxide group, and the radical comes back as new. The peroxide breaks later, in light or heat, and its RO• radical can cut the chain.

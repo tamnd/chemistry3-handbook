@@ -15,7 +15,7 @@ The sun cuts chains. A chain of 1400 units becomes three chains of some 500 unit
 :::
 
 ::: figure fig:lif-error-gone {fig=m1-14-error-gone-is-gone width=1}
-Struck out: a bag that turns into nothing. Right: a bag that turns into pieces, and each piece is still a tangle of chains.
+Struck out: a bag that turns into nothing. Below: a bag that turns into pieces, and each piece is still a tangle of chains.
 :::
 
 ::: misconception mis:lif-recycled-is-new (Recycled means as good as new)

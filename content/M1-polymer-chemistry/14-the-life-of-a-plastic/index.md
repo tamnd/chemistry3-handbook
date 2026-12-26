@@ -36,7 +36,7 @@ After this chapter you can:
 
 1. A sample has $M_\mathrm{n} = \qty{20000}{g/mol}$ and $M_\mathrm{w} = \qty{60000}{g/mol}$. How many chains are in \qty{1}{kg}, in moles, and how large is Đ? (@def:avg-number-average, @def:avg-dispersity.)
 2. What does "ceiling temperature" mean? (@def:cei-ceiling-temperature.)
-3. A radical in a chain meets an oxygen molecule. What forms? (Volume P4, @def:whl-chain-length and the pages around it.)
+3. A radical in a chain meets an oxygen molecule. What forms? (@def:whl-chain-length and the pages around it.)
 4. Which rings open and become chains, and which do not? (Chapter 12.)
 
 The answers are: 0.05 mol, and 3; above it the chain loses units faster than it gets them; a peroxide radical ROO•, which takes a hydrogen atom from the next chain; rings that are bent or crowded open, and rings with five or six members often do not.

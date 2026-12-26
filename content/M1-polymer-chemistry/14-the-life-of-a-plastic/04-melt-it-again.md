@@ -6,7 +6,7 @@ A chain of polyethylene or PET is not crosslinked. Make it warm, and it flows. S
 
 ## A screw is not kind to chains {#sec:lif-screw}
 
-In a factory plastic is melted in an extruder, a heated tube with a turning screw that pushes the melt through a hole. In there it is hot, there is always some oxygen and some damp, and the screw pulls at the chains. All cutters of @sec:lif-sun and @sec:lif-water are at work, only faster.
+In a factory plastic is melted in an extruder, a heated tube with a turning screw that pushes the melt through a hole. In there it is hot, there is always some oxygen and some damp, and the screw pulls at the chains. Oxygen (@sec:lif-sun) and water (@sec:lif-water) are at work, only faster.
 
 How much does one round cost? A group in Bratislava sent the PET of bottles through a small extruder, again and again, up to four times, and measured it after each round [@strakova2026].
 
