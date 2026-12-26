@@ -14,6 +14,7 @@ reviewed_by: ""
 
 Hãy viết dự đoán trước. Bốn ion là $\ce{[Cr(NH3)6]^3+}$, $\ce{[Co(NH3)6]^3+}$, $\ce{[CoF6]^3-}$ và $\ce{[Ni(NH3)6]^2+}$. Ion có nhiều electron độc thân nhất sẽ là ______, và ion có ít nhất sẽ là ______.
 
+<!-- chb:allow H004 muối ở đây là các hợp chất đã được đo, bài này không dùng muối nào -->
 ::: lab lab:mlo-fill-the-ladder (Xếp electron lên thang) {kind=activity materials=none}
 
 Bài này mất khoảng 40 phút. Bạn làm một mình cũng được. Bạn cần hai tờ giấy, một cây bút chì, một cây thước, và một cái kéo nếu muốn.

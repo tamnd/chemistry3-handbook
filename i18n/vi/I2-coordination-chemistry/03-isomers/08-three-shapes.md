@@ -14,6 +14,7 @@ Trang này là trạm chính của Phần I. Ở đây, bạn dùng giấy để
 
 *Những cái chai chọn hình nào, và bạn chắc được đến đâu?* Trước hết hãy viết một lời dự đoán. Sau khi đếm với hai dấu, tôi sẽ chắc ______ phần trăm là hình bát diện.
 
+<!-- chb:allow H004 muối ở đây là các hợp chất trong lịch sử, bài này không dùng muối nào -->
 ::: lab lab:cis-three-shapes (Ba hình và hai dấu) {kind=activity materials=none}
 
 Bài này mất chừng 90 phút, làm một mình hoặc với một người nữa. Bạn cần ba tờ giấy, một bút chì, hai bút chì màu, thước kẻ, kéo và một ít băng dính.

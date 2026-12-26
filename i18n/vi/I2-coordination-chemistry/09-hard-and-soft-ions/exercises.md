@@ -74,6 +74,7 @@ Bạc(I) với chloride có $\log K_1 = 3{,}31$ và toả 12,0 kJ/mol nhiệt. S
 ::: exercise exr:hsb-iron-in-warm-water {level=2 kind=computation}
 Nếu nhiệt không đổi, thì hằng số thay đổi theo nhiệt độ như sau:
 
+<!-- chb:allow I001 2,303 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$\log K(T_2) = \log K(T_1) + \frac{\Delta H^\circ}{2{,}303\,R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right)$$
 
 1. Tính $\log K_1$ của sắt(III) với chloride ở 60 °C. ($\Delta H^\circ = +23{,}0$ kJ/mol, $\log K_1 = 1{,}48$ ở 25 °C.)
