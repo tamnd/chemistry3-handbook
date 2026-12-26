@@ -7,7 +7,7 @@ Everybody has seen the picture: two long rails, and between them the pairs with 
 ## Two jobs {#sec:dhm-two-jobs}
 
 ::: figure fig:dhm-stack-of-plates {fig=b3-02-a-stack-of-plates interactive=turn-four-pairs width=1}
-Four pairs from the side and along the axis. Each pair is a flat plate, 0.33 nm above the last one and turned by 34 degrees. There is no room between them, not even for one molecule of water. On the screen you can turn the stack.
+Four pairs from the side and along the axis. Each pair is a flat plate, 0.33 nm above the last one and turned by 34 degrees. There is no room between them, not even for one molecule of water. Drawn with the mean measures of the helix [@wikipediadnahelix2026]. On the screen you can turn the stack.
 :::
 
 A pair is flat and about 1 nm long. The next one lies on it at a distance of 0.33 nm (@fig:dhm-stack-of-plates). This is as close as two flat rings can come, for a carbon atom is about that thick. So the inside of a helix is a full stack with nothing in the gaps.

@@ -35,4 +35,4 @@ The data sheet of a material: what holds, what chooses, what shields, and how it
 2. Why does ten times less salt cost the same number of degrees everywhere between 1 and 0.01 mol/L?
 3. What does a pair of G with T have in common with a right pair, and what not?
 4. Which price must a wrong pair have for one error in a thousand?
-5. Why is the DNA of a bacterium not at rest in its cell?
+5. Why does the DNA of a bacterium need help to stay inside its cell?
