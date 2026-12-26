@@ -25,5 +25,5 @@ Twelve questions, a sheet of paper and a calculator, about half an hour. They co
 **Your score.** With nine or more, turn to Chapter 1. With six to eight, read the places that your wrong answers name, and then start. That is an evening or two. With fewer, go through the summaries of Volume P2 first, because this book uses rates and equilibria in every chapter.
 
 ::: figure fig:e2-week-plan {fig=e2-00-week-plan width=1}
-A plan for the four ways of @sec:e2-four-ways, one chapter in a week. It is a proposal, and an empty box is a free week.
+A plan for the four ways through the book (@sec:e2-four-ways), one chapter in a week. It is a proposal, and an empty box is a free week.
 :::
