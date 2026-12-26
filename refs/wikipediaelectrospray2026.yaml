@@ -1,0 +1,11 @@
+key: wikipediaelectrospray2026
+type: web
+title: "Electrospray ionization"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Electrospray_ionization
+accessed: 2026-12-25
+open: true
+note: "Read in part. Rayleigh on the charge of a drop, Dole in 1968, Yamashita and Fenn and the group of Gall in 1984, the Nobel Prize of 2002, and the two ideas about the last step. The papers that the page cites were not opened."
+uses:
+  A3/10: "How a charged drop becomes ions, and who found it."

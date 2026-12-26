@@ -7,3 +7,5 @@ url: https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radi
 accessed: 2026-12-23
 open: true
 note: "Content current as of 19 August 2020. For the depth that UVA and UVB reach in skin, and for ozone, height, snow and water."
+uses:
+  A3/05: "That ultraviolet light harms the skin and the eyes."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s2-09-add-a-drop from figs/S2/s2-09-add-a-drop.py, function add_a_drop; fig:drp-add-a-drop -->
-<metadata id="m3-figure">{"name": "s2-09-add-a-drop", "source": "figs/S2/s2-09-add-a-drop.py", "function": "add_a_drop", "labels": ["fig:drp-add-a-drop"], "sha256": "9cd50f79010790561afa13c4c83e8e5262f359a9aac149ecb3684136221893f9", "kind": "drawing", "sidecar": "5978c66d70c729638caeaefccfa21931ae5bd896420ececa6a77e0df18171dce", "alt": "Four circles of the same size on baking paper, with the numbers 2, 6, 10 and 11. Two drops are a small hill in the middle. Six drops are wider. Ten drops fill the circle almost to its line. With eleven drops the hill goes over the line."}</metadata>
+<metadata id="m3-figure">{"name": "s2-09-add-a-drop", "source": "figs/S2/s2-09-add-a-drop.py", "function": "add_a_drop", "labels": ["fig:drp-add-a-drop"], "sha256": "9cd50f79010790561afa13c4c83e8e5262f359a9aac149ecb3684136221893f9", "kind": "drawing", "sidecar": "f3a88e2f32b1949b07a23450c9308cb64dd622660099468bfbdc38fbe7c4efa0", "alt": "Four circles of the same size on baking paper, with the numbers 2, 6, 10 and 11. Two drops are a small hill in the middle. Six drops are wider. Ten drops fill the circle almost to its line. With eleven drops the hill goes over the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

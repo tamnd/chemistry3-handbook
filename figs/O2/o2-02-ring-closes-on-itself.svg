@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-02-ring-closes-on-itself from figs/O2/o2-02-ring-closes-on-itself.py, function closes; fig:add-ring-closes -->
-<metadata id="m3-figure">{"name": "o2-02-ring-closes-on-itself", "source": "figs/O2/o2-02-ring-closes-on-itself.py", "function": "closes", "labels": ["fig:add-ring-closes"], "sha256": "74d99dbed572d7474438e38132079462a01d339be4414a90efe1c59e06f1d9c2", "kind": "mechanism", "alt": "Left: the open form of D-glucose, folded so that the OH group at carbon atom 5 is near the C=O group of carbon atom 1. A curved arrow goes from a lone pair of this oxygen atom to carbon atom 1, and another one from the second line of C=O to its oxygen atom. Right: the closed ring of six, with carbon atoms 1 to 5 and one oxygen atom, and an OH group at carbon atom 1."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-ring-closes-on-itself", "source": "figs/O2/o2-02-ring-closes-on-itself.py", "function": "closes", "labels": ["fig:add-ring-closes"], "sha256": "b4b80d422e5b9beaa2ffd005c14d9d1974989373284ece5471b6df2a833753d1", "kind": "mechanism", "alt": "Left: the open form of D-glucose, folded so that the OH group at carbon atom 5 is near the C=O group of carbon atom 1. A curved arrow goes from a lone pair of this oxygen atom to carbon atom 1, and another one from the second line of C=O to its oxygen atom. Right: the closed ring of six, with carbon atoms 1 to 5 and one oxygen atom, and an OH group at carbon atom 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: nobelapi2026
+type: web
+title: "The Nobel Prize API, version 2.1: laureates in chemistry"
+publisher: "Nobel Prize Outreach"
+year: 2026
+url: "https://api.nobelprize.org/2.1/laureates?limit=300&nobelPrizeCategory=che"
+accessed: 2026-12-24
+open: true
+note: "The list as a machine reads it, free under CC0."
+uses:
+  F6/14: "The 43 people with a prize from 1901 to 1945."

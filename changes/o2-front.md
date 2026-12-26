@@ -1,0 +1,3 @@
+- Added: The front pages of O2 have a map of the fourteen chapters with three ways through them, a page of six safety pictures, and a picture of the five things that a reader needs from O1.
+- Added: The end of O2 has tables (acid numbers, half-lives, shares of enol, the 24 reactions, wrong ideas, people), a glossary, the signs and short forms, and a page on the pictures, the data and the next books.
+- Added: The end of O2 has a sheet to print, with the starts of the 24 reactions of Chapter 8 and room for the products and the words.

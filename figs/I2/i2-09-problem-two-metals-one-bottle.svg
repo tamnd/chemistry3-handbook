@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i2-09-problem-two-metals-one-bottle from figs/I2/i2-09-problem-two-metals-one-bottle.py, function bottle; fig:hsb-bottle -->
-<metadata id="m3-figure">{"name": "i2-09-problem-two-metals-one-bottle", "source": "figs/I2/i2-09-problem-two-metals-one-bottle.py", "function": "bottle", "labels": ["fig:hsb-bottle"], "sha256": "4bde366f43b3706702c7cf9d8dabb8963515a49d5c6475f05c85b92deedc99ac", "kind": "particles", "alt": "A closed bottle with water. In it two iron(III) ions, two cadmium(II) ions, three fluoride ions and three chloride ions, mixed and apart from each other. The word poisonous stands beside cadmium."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-problem-two-metals-one-bottle", "source": "figs/I2/i2-09-problem-two-metals-one-bottle.py", "function": "bottle", "labels": ["fig:hsb-bottle"], "sha256": "e1231a633e5c006700aed86aaa43bf7ace24dfd3aefcd890693b614f35309ea4", "kind": "particles", "alt": "A closed bottle with water. In it two iron(III) ions, two cadmium(II) ions, three fluoride ions and three chloride ions, mixed and apart from each other. The word poisonous stands beside cadmium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediatofms2026
+type: web
+title: "Time-of-flight mass spectrometry"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Time-of-flight_mass_spectrometry
+accessed: 2026-12-25
+open: true
+note: "Read in part. Stephens proposed the idea in 1946, Cameron and Eggers reported the Velocitron in 1948, and digitizers of today have steps of about 100 ps. The papers that the page cites were not opened."
+uses:
+  A3/10: "The clock of a time-of-flight instrument, and its first years."

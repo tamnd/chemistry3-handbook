@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-14-plan-of-two-steps from figs/O1/o1-14-plan-of-two-steps.py, function two_plans; fig:map-two-plans -->
-<metadata id="m3-figure">{"name": "o1-14-plan-of-two-steps", "source": "figs/O1/o1-14-plan-of-two-steps.py", "function": "two_plans", "labels": ["fig:map-two-plans"], "sha256": "574b149b40c2203ecc52aad6e73e10c7037d801eae28b1a13795a66108f07a84", "kind": "drawing", "sidecar": "7fb498346cdcd6eeb8578e9ef21eb0b225e58d3a8b1da313ff2f74f6fd56f2ca", "alt": "The target 2-methoxy-2-methylpropane, twice, with an open arrow to a plan. Plan 1: methoxide and 2-bromo-2-methylpropane; forwards they give 2-methylpropene, an alkene, and the plan has a cross. Plan 2: the tert-butoxide ion and bromomethane; forwards they give the ether, and the plan has a hook."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-plan-of-two-steps", "source": "figs/O1/o1-14-plan-of-two-steps.py", "function": "two_plans", "labels": ["fig:map-two-plans"], "sha256": "590db476f0f24b95bc6ce68edda488d0a609edbb54ce830aa4f4e318daecefb1", "kind": "drawing", "sidecar": "7fb498346cdcd6eeb8578e9ef21eb0b225e58d3a8b1da313ff2f74f6fd56f2ca", "alt": "The target 2-methoxy-2-methylpropane, twice, with an open arrow to a plan. Plan 1: methoxide and 2-bromo-2-methylpropane; forwards they give 2-methylpropene, an alkene, and the plan has a cross. Plan 2: the tert-butoxide ion and bromomethane; forwards they give the ether, and the plan has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-04-problem-crowd-at-80 from figs/M1/m1-04-problem-crowd-at-80.py, function crowd80; fig:stg-problem-crowd-at-80 -->
-<metadata id="m3-figure">{"name": "m1-04-problem-crowd-at-80", "source": "figs/M1/m1-04-problem-crowd-at-80.py", "function": "crowd80", "labels": ["fig:stg-problem-crowd-at-80"], "sha256": "b214fa8b86cbe7852972016213c27a0d2730442f89e8b6fc3505de5c897a35f3", "kind": "particles", "alt": "Forty squares in eight pieces, spread over the picture: rows of 13, 11, 8, 3 and 2 squares and three single ones."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-problem-crowd-at-80", "source": "figs/M1/m1-04-problem-crowd-at-80.py", "function": "crowd80", "labels": ["fig:stg-problem-crowd-at-80"], "sha256": "49a4e07756441705688c9b147da299300ed72d24042d09df1f3136121e1288dd", "kind": "particles", "alt": "Forty squares in eight pieces, spread over the picture: rows of 13, 11, 8, 3 and 2 squares and three single ones."}</metadata>
 <path fill="none" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 148 -39.46 L 281.09 -39.46 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
 <path fill="#1d4ed8" stroke-width="0.598" stroke="#1d4ed8" stroke-miterlimit="10" d="M 144 -43.45 L 151.99 -43.45 L 151.99 -35.46 L 144 -35.46 Z M 144 -43.45 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
 <path fill="#1d4ed8" stroke-width="0.598" stroke="#1d4ed8" stroke-miterlimit="10" d="M 155.11 -43.45 L 163.08 -43.45 L 163.08 -35.46 L 155.11 -35.46 Z M 155.11 -43.45 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>

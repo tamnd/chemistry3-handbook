@@ -1,0 +1,16 @@
+key: lanphear2005
+type: article
+authors: [Bruce P. Lanphear, Richard Hornung, Jane Khoury, Kimberly Yolton, Peter Baghurst, David C. Bellinger, Richard L. Canfield, Kim N. Dietrich, Robert Bornschein, Tom Greene, Stephen J. Rothenberg, Herbert L. Needleman, Lourdes Schnaas, Gail Wasserman, Joseph Graziano, Russell Roberts]
+title: "Low-level environmental lead exposure and children's intellectual function: An international pooled analysis"
+journal: "Environmental Health Perspectives"
+volume: 113
+number: 7
+year: 2005
+pages: "894-899"
+doi: 10.1289/ehp.7688
+accessed: 2026-12-24
+open: true
+note: "For Chapter 10 we read the summary, for Chapter 14 also parts of the text."
+uses:
+  E2/10: "Seven studies with 1333 children: lead in the blood and the results of tests."
+  E2/14: "The points that children lose between three pairs of values, with their ranges."

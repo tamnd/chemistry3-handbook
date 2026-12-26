@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b1-07-pocket-closes from figs/B1/b1-07-pocket-closes.py, function draw; fig:enz-closes -->
-<metadata id="m3-figure">{"name": "b1-07-pocket-closes", "source": "figs/B1/b1-07-pocket-closes.py", "function": "draw", "labels": ["fig:enz-closes"], "sha256": "ea05c97b36f0d488b5b118ea5c603558b7d65327a8d2508d5f79b805191bb232", "kind": "structure", "alt": "Three moments. First an enzyme of two halves stands open like a mouth, full of small blue dots of water, with a star on each half far from the other. Then two joined rings lie in the open mouth, and most of the water is gone. In the third drawing the halves are closed around the rings, and the two stars stand at the link between the rings."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-pocket-closes", "source": "figs/B1/b1-07-pocket-closes.py", "function": "draw", "labels": ["fig:enz-closes"], "sha256": "dee33275149f60caa506b5d509086148688877b047c857c3b969ae1aba2e1741", "kind": "structure", "alt": "Three moments. First an enzyme of two halves stands open like a mouth, full of small blue dots of water, with a star on each half far from the other. Then two joined rings lie in the open mouth, and most of the water is gone. In the third drawing the halves are closed around the rings, and the two stars stand at the link between the rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

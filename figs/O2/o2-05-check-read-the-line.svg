@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure o2-05-check-read-the-line from figs/O2/o2-05-check-read-the-line.py, function line; fig:acy-check-line -->
-<metadata id="m3-figure">{"name": "o2-05-check-read-the-line", "source": "figs/O2/o2-05-check-read-the-line.py", "function": "line", "labels": ["fig:acy-check-line"], "sha256": "c5582fc6d7bc404cca2427f1033f63800a86302d884639ddafa58c7191f2270e", "kind": "graph", "alt": "A line with a mark for each power of ten, from one second to ten to the power 13 seconds. Three marks: C a little below 10 to the 5, A between 10 to the 6 and 10 to the 7, B a little above 10 to the 11."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-check-read-the-line", "source": "figs/O2/o2-05-check-read-the-line.py", "function": "line", "labels": ["fig:acy-check-line"], "sha256": "21ebf53e29f2054312843bffe04dbec4df961a4eb660c4537ae7e04f97cdccbd", "kind": "graph", "alt": "A line with a mark for each power of ten, from one second to ten to the power 13 seconds. Three marks: C a little below 10 to the 5, A between 10 to the 6 and 10 to the 7, B a little above 10 to the 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

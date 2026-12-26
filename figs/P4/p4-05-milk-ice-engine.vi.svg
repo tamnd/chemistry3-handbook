@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p4-05-milk-ice-engine from figs/P4/p4-05-milk-ice-engine.py, function three; fig:war-milk-fever-oven -->
-<metadata id="m3-figure">{"name": "p4-05-milk-ice-engine", "source": "figs/P4/p4-05-milk-ice-engine.py", "function": "three", "labels": ["fig:war-milk-fever-oven"], "sha256": "cf515bd8dc985df8a01f1efdaa5e424ff5d5833e6d2082b40ff8b857ac396f79", "kind": "graph", "sidecar": "0efed5ce6fc4daeacc2486a64ec3e7077ad3d28442744e0b38cd160897530114", "alt": "Three groups of two bars on a logarithmic height. Milk from 5 to 25 degrees: 4.3 times for 50 kilojoules per mole and 18 times for 100. Fever from 37 to 40 degrees: 1.20 and 1.45. Oven from 200 to 210 degrees: 1.30 and 1.69."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-milk-ice-engine", "source": "figs/P4/p4-05-milk-ice-engine.py", "function": "three", "labels": ["fig:war-milk-fever-oven"], "sha256": "cf515bd8dc985df8a01f1efdaa5e424ff5d5833e6d2082b40ff8b857ac396f79", "kind": "graph", "sidecar": "15f50d42589fa8649e520531260e27a448c8c18b49d8af18a355e283c8f25a80", "alt": "Three groups of two bars on a logarithmic height. Milk from 5 to 25 degrees: 4.3 times for 50 kilojoules per mole and 18 times for 100. Fever from 37 to 40 degrees: 1.20 and 1.45. Oven from 200 to 210 degrees: 1.30 and 1.69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

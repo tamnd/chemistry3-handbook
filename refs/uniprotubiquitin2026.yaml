@@ -1,0 +1,11 @@
+key: uniprotubiquitin2026
+type: web
+title: "P0CG47, P0CG63 and P0CH32, ubiquitin of human, baker's yeast and thale cress"
+publisher: "UniProt"
+year: 2026
+url: "https://rest.uniprot.org/uniprotkb/P0CG47.txt"
+accessed: 2026-12-24
+open: true
+note: "Entry versions 135, 120 and 82. The other two entries stand at the same address with their own numbers. Each entry holds the 76 residues several times. The data of UniProt have the licence CC BY 4.0."
+uses:
+  B1/13: "The three sequences of the second data lab."

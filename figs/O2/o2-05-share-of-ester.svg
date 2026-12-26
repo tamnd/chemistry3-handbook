@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o2-05-share-of-ester from figs/O2/o2-05-share-of-ester.py, function curves; fig:acy-share-of-ester -->
-<metadata id="m3-figure">{"name": "o2-05-share-of-ester", "source": "figs/O2/o2-05-share-of-ester.py", "function": "curves", "labels": ["fig:acy-share-of-ester"], "sha256": "f349bd4cbd0e90b3538e5b992431832ba045faa8e93ea6eaa232919fd7a0f916", "kind": "graph", "alt": "The share of acid that becomes ester against the parts of alcohol from 0 to 10. The upper line, for a constant of 4, goes through 0.67 at one part, 0.85 at two parts and 0.97 at eight parts. The lower line, for a constant of 1, goes through 0.5 at one part and 0.91 at ten parts. Six dots of old measurements lie close to the upper line."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-share-of-ester", "source": "figs/O2/o2-05-share-of-ester.py", "function": "curves", "labels": ["fig:acy-share-of-ester"], "sha256": "7396cae773a8c02cfe901b043516c2441b42ca063a43fc8cc363deb7ccde28b4", "kind": "graph", "alt": "The share of acid that becomes ester against the parts of alcohol from 0 to 10. The upper line, for a constant of 4, goes through 0.67 at one part, 0.85 at two parts and 0.97 at eight parts. The lower line, for a constant of 1, goes through 0.5 at one part and 0.91 at ten parts. Six dots of old measurements lie close to the upper line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

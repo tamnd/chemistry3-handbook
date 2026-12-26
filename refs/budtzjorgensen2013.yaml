@@ -1,0 +1,15 @@
+key: budtzjorgensen2013
+type: article
+authors: [Esben Budtz-Jørgensen, David Bellinger, Bruce Lanphear, Philippe Grandjean]
+title: "An international pooled analysis for obtaining a benchmark dose for environmental lead exposure in children"
+journal: "Risk Analysis"
+volume: 33
+number: 3
+year: 2013
+pages: "450-461"
+doi: 10.1111/j.1539-6924.2012.01882.x
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "No clear threshold, and what this means for a limit."

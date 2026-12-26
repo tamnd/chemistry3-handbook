@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-09-guess-against-measured from figs/I2/i2-09-guess-against-measured.py, function count; fig:hsb-count -->
-<metadata id="m3-figure">{"name": "i2-09-guess-against-measured", "source": "figs/I2/i2-09-guess-against-measured.py", "function": "count", "labels": ["fig:hsb-count"], "sha256": "0f96b054ed51f619405c339edff9e566ab9844245e45c2318e3804f606c378cb", "kind": "drawing", "alt": "Two rows of squares. First row, fluoride or chloride: chromium, manganese and iron(III) are hard and hold fluoride, a hook; silver, cadmium and mercury are soft and hold chloride, a hook; six ions of the middle have no hook. Second row, oxygen or sulfur in the ore: six hard metals with oxygen and three soft ones with sulfur have a hook, six of the middle have none."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-guess-against-measured", "source": "figs/I2/i2-09-guess-against-measured.py", "function": "count", "labels": ["fig:hsb-count"], "sha256": "f9982e1e49cfb955055c8bd911f4c64a2ff3d06e770039b0bba31d428745c575", "kind": "drawing", "alt": "Two rows of squares. First row, fluoride or chloride: chromium, manganese and iron(III) are hard and hold fluoride, a hook; silver, cadmium and mercury are soft and hold chloride, a hook; six ions of the middle have no hook. Second row, oxygen or sulfur in the ore: six hard metals with oxygen and three soft ones with sulfur have a hook, six of the middle have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

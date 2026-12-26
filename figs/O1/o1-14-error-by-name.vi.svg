@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o1-14-error-by-name from figs/O1/o1-14-error-by-name.py, function by_name; fig:map-error-name -->
-<metadata id="m3-figure">{"name": "o1-14-error-by-name", "source": "figs/O1/o1-14-error-by-name.py", "function": "by_name", "labels": ["fig:map-error-name"], "sha256": "e5753a49b86bdf8bde84eadf44b0ebc6047619f7c7922cd518ffb42749e0019d", "kind": "drawing", "sidecar": "afa967975abbfbfc9310e20129c998b942cd5cdc85b95f3202c79bf2bacc013d", "alt": "Two rows for the target ethoxybenzene. Above, ethoxide and bromobenzene: nothing happens, and a cross stands at the end. Below, the ion of phenol and bromoethane: ethoxybenzene forms, and the row has a hook."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-error-by-name", "source": "figs/O1/o1-14-error-by-name.py", "function": "by_name", "labels": ["fig:map-error-name"], "sha256": "763bc8025dd79d5eb674b3ca5b8b13ccbdf19cb324cd3906a8ed3a7597617ec1", "kind": "drawing", "sidecar": "afa967975abbfbfc9310e20129c998b942cd5cdc85b95f3202c79bf2bacc013d", "alt": "Two rows for the target ethoxybenzene. Above, ethoxide and bromobenzene: nothing happens, and a cross stands at the end. Below, the ion of phenol and bromoethane: ethoxybenzene forms, and the row has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

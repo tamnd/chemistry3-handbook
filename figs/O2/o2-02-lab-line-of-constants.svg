@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure o2-02-lab-line-of-constants from figs/O2/o2-02-lab-line-of-constants.py, function line; fig:add-lab-line -->
-<metadata id="m3-figure">{"name": "o2-02-lab-line-of-constants", "source": "figs/O2/o2-02-lab-line-of-constants.py", "function": "line", "labels": ["fig:add-lab-line"], "sha256": "57534911249c39759df7f4a10d308e69ef205391eaa06e6e1eb7f8a6da1c8189", "kind": "graph", "alt": "A line with powers of ten from 0.001 to 10,000 for the constant. Acetone stands at 0.0020, ethanal at 1.2 and methanal at 2,000. Under the line are six empty boxes with short lines for names."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-lab-line-of-constants", "source": "figs/O2/o2-02-lab-line-of-constants.py", "function": "line", "labels": ["fig:add-lab-line"], "sha256": "562cf051b5406475df096c27c153205942805e4f42f46ddf6bd12fc17c90a902", "kind": "graph", "alt": "A line with powers of ten from 0.001 to 10,000 for the constant. Acetone stands at 0.0020, ethanal at 1.2 and methanal at 2,000. Under the line are six empty boxes with short lines for names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

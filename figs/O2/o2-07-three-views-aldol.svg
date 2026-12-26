@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o2-07-three-views-aldol from figs/O2/o2-07-three-views-aldol.py, function views; fig:ald-three-views -->
-<metadata id="m3-figure">{"name": "o2-07-three-views-aldol", "source": "figs/O2/o2-07-three-views-aldol.py", "function": "views", "labels": ["fig:ald-three-views"], "sha256": "22b74cc454e9a1bb5f41da9c26ff5ca9249c8f9a731ee8b74242a2d65bd2272a", "kind": "three-views", "alt": "Three fields. What you see: a glass with a clear liquid, an arrow down, and the same glass with a yellow liquid. What the molecules do: two models of ethanal, an arrow down, and one model of 3-hydroxybutanal with the new bond marked. What we write: two CH3CHO, a sign of a balance, and CH3CH(OH)CH2CHO, with the count of four C, eight H and two O above and below."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-three-views-aldol", "source": "figs/O2/o2-07-three-views-aldol.py", "function": "views", "labels": ["fig:ald-three-views"], "sha256": "1236db122d40680de5ef2aee74791de1d7bfcdbcaa23fe3578645149941619bf", "kind": "three-views", "alt": "Three fields. What you see: a glass with a clear liquid, an arrow down, and the same glass with a yellow liquid. What the molecules do: two models of ethanal, an arrow down, and one model of 3-hydroxybutanal with the new bond marked. What we write: two CH3CHO, a sign of a balance, and CH3CH(OH)CH2CHO, with the count of four C, eight H and two O above and below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

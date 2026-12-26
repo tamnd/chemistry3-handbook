@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o2-07-longer-chain-more-colour from figs/O2/o2-07-longer-chain-more-colour.py, function rows; fig:ald-colour -->
-<metadata id="m3-figure">{"name": "o2-07-longer-chain-more-colour", "source": "figs/O2/o2-07-longer-chain-more-colour.py", "function": "rows", "labels": ["fig:ald-colour"], "sha256": "0ef9d25534f1d55c8bc3f04ebfd8f3a5c11e2ce4728be659e7b2988350009b0c", "kind": "spectrum", "alt": "Three rows. Left the molecules, right their bands on one scale of wavelength from 180 to 460 nm with the visible light from 400 nm on in violet and blue. A single C=O: the band lies below 200 nm. C=C beside C=O: about 210 nm. The dienone with a benzene ring at each end: a wide band at 327 nm whose right side runs into the violet."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-longer-chain-more-colour", "source": "figs/O2/o2-07-longer-chain-more-colour.py", "function": "rows", "labels": ["fig:ald-colour"], "sha256": "64cedd24a8b2761cdda2812d04d5e451ce6a50f5cd544004623eed416fc57433", "kind": "spectrum", "alt": "Three rows. Left the molecules, right their bands on one scale of wavelength from 180 to 460 nm with the visible light from 400 nm on in violet and blue. A single C=O: the band lies below 200 nm. C=C beside C=O: about 210 nm. The dienone with a benzene ring at each end: a wide band at 327 nm whose right side runs into the violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

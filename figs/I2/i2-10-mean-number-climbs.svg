@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure i2-10-mean-number-climbs from figs/I2/i2-10-mean-number-climbs.py, function climb; fig:stb-mean-climbs -->
-<metadata id="m3-figure">{"name": "i2-10-mean-number-climbs", "source": "figs/I2/i2-10-mean-number-climbs.py", "function": "climb", "labels": ["fig:stb-mean-climbs"], "sha256": "a1565b16731cf05222c32da92b56a7f9785012b612efa57747cf6460235d8a2e", "kind": "graph", "alt": "Four curves that climb from left to right without steps. Copper climbs first and stays at four for a while. Nickel, cobalt and zinc follow a hundredfold later. Nickel comes near six, zinc stops at four."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-mean-number-climbs", "source": "figs/I2/i2-10-mean-number-climbs.py", "function": "climb", "labels": ["fig:stb-mean-climbs"], "sha256": "9b10be7dfda49a54b01409bbeb75a4c154ae82a2c4762aac8d86ee37aad86e28", "kind": "graph", "alt": "Four curves that climb from left to right without steps. Copper climbs first and stays at four for a while. Nickel, cobalt and zinc follow a hundredfold later. Nickel comes near six, zinc stops at four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

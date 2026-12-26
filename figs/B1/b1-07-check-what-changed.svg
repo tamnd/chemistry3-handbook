@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.28pt" height="129.87pt" viewBox="0 0 359.28 129.87">
 <!-- figure b1-07-check-what-changed from figs/B1/b1-07-check-what-changed.py, function draw; fig:enz-check-changed -->
-<metadata id="m3-figure">{"name": "b1-07-check-what-changed", "source": "figs/B1/b1-07-check-what-changed.py", "function": "draw", "labels": ["fig:enz-check-changed"], "sha256": "6cb66274303bdd214fb0e239e856c47f6f8584abea6c751a3fefa788e554b60a", "kind": "graph", "alt": "Three small profiles, each with the grey curve of the reaction in water. Curve a follows the grey curve to the top and ends lower. Curve b begins and ends with the grey curve and has a lower top. Curve c begins lower than the grey curve and then goes over the same top."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-check-what-changed", "source": "figs/B1/b1-07-check-what-changed.py", "function": "draw", "labels": ["fig:enz-check-changed"], "sha256": "1d77d55bdea1f0b0134db77452921f8553763fb98d2e6ce6321bd03f01bc3ccc", "kind": "graph", "alt": "Three small profiles, each with the grey curve of the reaction in water. Curve a follows the grey curve to the top and ends lower. Curve b begins and ends with the grey curve and has a lower top. Curve c begins lower than the grey curve and then goes over the same top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

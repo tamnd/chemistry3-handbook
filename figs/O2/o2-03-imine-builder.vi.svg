@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-03-imine-builder from figs/O2/o2-03-imine-builder.py, function builder; fig:imi-builder -->
-<metadata id="m3-figure">{"name": "o2-03-imine-builder", "source": "figs/O2/o2-03-imine-builder.py", "function": "builder", "labels": ["fig:imi-builder"], "sha256": "1f30f8bf6376228da4e6d7eacd55aed231bc53fb16292e13bff462291bb4105a", "kind": "structure", "sidecar": "8f1de276e0aacc3ff4fca2708937a1b1270e8100db59c170c67caa1d6c4f8951", "alt": "Three fields. Left: acetone, with six hydrogen atoms on the neighbour carbon atoms. Middle: morpholine, with one hydrogen atom on nitrogen. Right: the product is an enamine, with a double bond between two carbon atoms, and the letters A, L and H."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-imine-builder", "source": "figs/O2/o2-03-imine-builder.py", "function": "builder", "labels": ["fig:imi-builder"], "sha256": "52b68d9d9a4ffd7a38b7cc88bd2e26a5ea8f47664b9485e497b928c99d894bac", "kind": "structure", "sidecar": "8f1de276e0aacc3ff4fca2708937a1b1270e8100db59c170c67caa1d6c4f8951", "alt": "Three fields. Left: acetone, with six hydrogen atoms on the neighbour carbon atoms. Middle: morpholine, with one hydrogen atom on nitrogen. Right: the product is an enamine, with a double bond between two carbon atoms, and the letters A, L and H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

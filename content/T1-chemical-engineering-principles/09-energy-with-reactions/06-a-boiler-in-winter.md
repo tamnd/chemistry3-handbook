@@ -63,7 +63,7 @@ Write down your own numbers before you read on.
 **Part 1.** It was day 47. The oxygen jumps from 7.6 to 3.3 percent, and it stays there. The smoke gets colder on the same day, by about 7 degrees, but it jumps up and down by a degree or two on any day, so one would not see it so well. And slowly, over the whole winter, the smoke gets warmer, by about one degree in nine days. That is what happens when dirt settles on the walls between the smoke and the water.
 
 **Part 2.** On day 46 the excess is $0.895 \times 7.6/13.4 = 0.51$, and on day 47 it is $0.895 \times 3.3/17.7 = 0.17$. The losses are
-$$ (0.041 + 0.035 \times 0.51) \times (148 - 18) = 7.6 \quad\text{and}\quad (0.041 + 0.035 \times 0.17) \times (141 - 19) = 5.7 $$
+$$ (\qty{0.041}{} + \qty{0.035}{} \times \qty{0.51}{}) \times (148 - 18) = \qty{7.6}{} \quad\text{and}\quad (\qty{0.041}{} + \qty{0.035}{} \times \qty{0.17}{}) \times (141 - 19) = \qty{5.7}{} $$
 percent. On day 1 it was 7.3 percent, and on day 120 it is 6.3. So a part of what the technician won was lost again by the dirt.
 
 **Part 3.** One degree costs $0.041 + 0.035 \times 0.18 = 0.047$ percent. Of 1293 m³ this is 0.61 m³, or about 6 kWh. Was your guess larger? One degree is nearly nothing. The 13 degrees of dirt in this winter are worth more, and a boiler that nobody cleans for ten years goes on like this.

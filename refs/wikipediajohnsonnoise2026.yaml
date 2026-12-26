@@ -1,0 +1,11 @@
+key: wikipediajohnsonnoise2026
+type: web
+title: "Johnson-Nyquist noise"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise"
+accessed: 2026-12-25
+open: true
+note: "Read for this: the formula for the voltage noise of a warm resistor in a band of frequencies, and that John B. Johnson measured it at Bell Labs and Harry Nyquist explained it."
+uses:
+  A3/02: "The voltage noise of a warm resistor."

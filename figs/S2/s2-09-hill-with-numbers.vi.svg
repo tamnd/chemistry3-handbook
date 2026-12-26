@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s2-09-hill-with-numbers from figs/S2/s2-09-hill-with-numbers.py, function hill_with_numbers; fig:drp-hill-with-numbers -->
-<metadata id="m3-figure">{"name": "s2-09-hill-with-numbers", "source": "figs/S2/s2-09-hill-with-numbers.py", "function": "hill_with_numbers", "labels": ["fig:drp-hill-with-numbers"], "sha256": "213e354344729a31f76e3bf58a24606645489c398cf6dc38ab76f813088a528d", "kind": "drawing", "sidecar": "cd0df481a19b65fadf9f16b1e60693fcc7864cd8610ec48b1ad161ef6f20479a", "alt": "Three hills of water on baking paper, from the side, with the numbers 1, 5 and 10. The hill of five drops is about twice as wide as the hill of one drop, and only a little higher. The hill of ten drops is still wider, and hardly higher."}</metadata>
+<metadata id="m3-figure">{"name": "s2-09-hill-with-numbers", "source": "figs/S2/s2-09-hill-with-numbers.py", "function": "hill_with_numbers", "labels": ["fig:drp-hill-with-numbers"], "sha256": "213e354344729a31f76e3bf58a24606645489c398cf6dc38ab76f813088a528d", "kind": "drawing", "sidecar": "ec83620aa6f6b7aa71f00a4f220054f19b62a5fde5d8f05b843b2404bdad3b96", "alt": "Three hills of water on baking paper, from the side, with the numbers 1, 5 and 10. The hill of five drops is about twice as wide as the hill of one drop, and only a little higher. The hill of ten drops is still wider, and hardly higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

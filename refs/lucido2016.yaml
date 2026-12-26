@@ -12,4 +12,5 @@ accessed: 2026-12-24
 open: true
 note: "The abstract was read, and the file 5F19 of the protein library was used for the places of the atoms."
 uses:
+  B1/09: "The serine with the acetyl group, and what it blocks."
   O2/14: "The acetyl group on serine 530."

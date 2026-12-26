@@ -1,0 +1,45 @@
+# A3, chapter 8, fig:ppr-hill. The row of cups: in each step a molecule goes on by one cup with the chance p. The share in cup k is the binomial share, the mean is np
+# and the scatter is the root of np(1-p), eq:ppr-hill. No measured number. The still picture is figs/A3/a3-08-row-of-coins.py.
+inputs:
+  - key: steps
+    label: {en: "Number of steps", vi: "Số bước"}
+    min: 1
+    max: 100
+    step: 1
+    start: 20
+  - key: share
+    label: {en: "Share that goes on in each step", vi: "Phần đi tiếp trong mỗi bước"}
+    min: 0.1
+    max: 0.9
+    step: 0.05
+    start: 0.5
+readout:
+  - key: mean
+    label: {en: "Middle of the hill, cups", vi: "Giữa ngọn đồi, tính bằng cốc"}
+    digits: 1
+  - key: width
+    label: {en: "Scatter of the hill, cups", vi: "Độ phân tán của ngọn đồi, tính bằng cốc"}
+    digits: 2
+  - key: part
+    label: {en: "Scatter as a share of the way of the front", vi: "Độ phân tán so với quãng đường của mép nước"}
+    digits: 3
+say:
+  few:
+    en: "Only a few steps. The crowd is spread over most of its way."
+    vi: "Mới vài bước. Đám đông trải ra trên phần lớn quãng đường của nó."
+  some:
+    en: "The hill walks and grows wider in cups. On the strip below, the spot becomes sharper."
+    vi: "Ngọn đồi đi tới và rộng ra khi tính bằng cốc. Trên dải giấy bên dưới, vết trở nên gọn hơn."
+  many:
+    en: "Many steps. The hill is at its widest in cups, and the spot below is at its sharpest."
+    vi: "Nhiều bước. Tính bằng cốc thì ngọn đồi rộng nhất, còn vết bên dưới gọn nhất."
+# By hand: 100 x 0.5 x 0.5 = 25, root 5; 20 x 0.5 x 0.5 = 5, root 2.236.
+checks:
+  - in: {steps: 20, share: 0.5}
+    out: {mean: 10, width: 2.23606797749979, part: 0.1118033988749895, say: some}
+  - in: {steps: 100, share: 0.5}
+    out: {mean: 50, width: 5, part: 0.05, say: many}
+  - in: {steps: 5, share: 0.5}
+    out: {mean: 2.5, width: 1.118033988749895, part: 0.223606797749979, say: few}
+  - in: {steps: 64, share: 0.2}
+    out: {mean: 12.8, width: 3.2, part: 0.05, say: many}

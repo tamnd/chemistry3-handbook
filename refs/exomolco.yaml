@@ -10,3 +10,4 @@ note: "The list of states, the list of lines and the list of quadrupole lines of
 uses:
   P5/02: "The places of the bands of carbon monoxide, and our sums over the lines of each band, in data/P5/overtones."
   P5/04: "The four places of carbon monoxide, the area of its first band, and the dipole of its shaking states from our sums over turning lines."
+  P5/10: "The area of the line R(7) of the third step, with which the depth of the line is computed."

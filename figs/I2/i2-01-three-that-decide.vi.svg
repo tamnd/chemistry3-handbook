@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-01-three-that-decide from figs/I2/i2-01-three-that-decide.py, function three_that_decide; fig:wer-decide -->
-<metadata id="m3-figure">{"name": "i2-01-three-that-decide", "source": "figs/I2/i2-01-three-that-decide.py", "function": "three_that_decide", "labels": ["fig:wer-decide"], "sha256": "15a491606b468222a1dce309c7de626eebecaddd8323de15fc8bb794a705de67", "kind": "graph", "sidecar": "55640694e7f8afb18ff1d09d79093978b4d41bf3d5d2899dcd4b990231ee7cb0", "alt": "An axis of the molar conductivity with twelve letters: I 1.17, F 3.52 and C 7.43 at the far left, L 22.4, H 99.3, D 106.8, J 190.6, G 228.9, B 236.8, K 260.8, E 412.9 and A 522.9. Below the letters three marks of known salts with two, three and four ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-three-that-decide", "source": "figs/I2/i2-01-three-that-decide.py", "function": "three_that_decide", "labels": ["fig:wer-decide"], "sha256": "2d7dcbb72cea25ccb38b67e9682d1a8ebceeda783d8b3c53d99010280a877aa4", "kind": "graph", "sidecar": "55640694e7f8afb18ff1d09d79093978b4d41bf3d5d2899dcd4b990231ee7cb0", "alt": "An axis of the molar conductivity with twelve letters: I 1.17, F 3.52 and C 7.43 at the far left, L 22.4, H 99.3, D 106.8, J 190.6, G 228.9, B 236.8, K 260.8, E 412.9 and A 522.9. Below the letters three marks of known salts with two, three and four ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

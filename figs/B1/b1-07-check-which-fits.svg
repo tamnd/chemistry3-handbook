@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-07-check-which-fits from figs/B1/b1-07-check-which-fits.py, function draw; fig:enz-check-fits -->
-<metadata id="m3-figure">{"name": "b1-07-check-which-fits", "source": "figs/B1/b1-07-check-which-fits.py", "function": "draw", "labels": ["fig:enz-check-fits"], "sha256": "6a7cac7a652f82bb4b3cef644c85644ea59e82a52124fa5f8d561012fb3c8b7b", "kind": "structure", "alt": "Above, a pocket with an oily corner on the left, an N H that points down in the middle, and a minus charge on the right. Below, four molecules, a to d. Each has a chain of carbon atoms. a: CH3 on the left, a C=O that points up, and COO minus on the right. b: CH3, no C=O, and NH3 plus. c: CH3, a C=O that points up, and NH3 plus. d: NH3 plus on the left, a C=O that points down, and CH3 on the right."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-check-which-fits", "source": "figs/B1/b1-07-check-which-fits.py", "function": "draw", "labels": ["fig:enz-check-fits"], "sha256": "9d80cf99f4ce5a74f9748bb33c5ee7515d4e86e105eaa0aa34ce3d9f4bb5a795", "kind": "structure", "alt": "Above, a pocket with an oily corner on the left, an N H that points down in the middle, and a minus charge on the right. Below, four molecules, a to d. Each has a chain of carbon atoms. a: CH3 on the left, a C=O that points up, and COO minus on the right. b: CH3, no C=O, and NH3 plus. c: CH3, a C=O that points up, and NH3 plus. d: NH3 plus on the left, a C=O that points down, and CH3 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

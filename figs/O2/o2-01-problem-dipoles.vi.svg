@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="189.78pt" viewBox="0 0 378.1 189.78">
 <!-- figure o2-01-problem-dipoles from figs/O2/o2-01-problem-dipoles.py, function dipoles; fig:mov-problem-dipoles -->
-<metadata id="m3-figure">{"name": "o2-01-problem-dipoles", "source": "figs/O2/o2-01-problem-dipoles.py", "function": "dipoles", "labels": ["fig:mov-problem-dipoles"], "sha256": "b62b9cc5f463b76ff2684a2d0dd157da42db7fc4fbee3d1e7a94421feff66f89", "kind": "graph", "sidecar": "6781e65ee276df600aba7c74a7533a0c8a7734e22ba145be07ff2f6c1319a765", "alt": "A diagram with the dipole moment from 0 to 4 debye across and the charge q/e from 0 to 0.8 upward. A straight line goes through the origin and reaches 0.69 at 4 debye. There are no dots."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-dipoles", "source": "figs/O2/o2-01-problem-dipoles.py", "function": "dipoles", "labels": ["fig:mov-problem-dipoles"], "sha256": "0c6b4e3811832155c82935bea2b65f85a56f320b57ba260edbe0afad6795eae8", "kind": "graph", "sidecar": "6781e65ee276df600aba7c74a7533a0c8a7734e22ba145be07ff2f6c1319a765", "alt": "A diagram with the dipole moment from 0 to 4 debye across and the charge q/e from 0 to 0.8 upward. A straight line goes through the origin and reaches 0.69 at 4 debye. There are no dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

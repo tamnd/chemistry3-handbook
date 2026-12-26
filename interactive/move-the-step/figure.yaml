@@ -1,0 +1,45 @@
+# P6, chapter 8. The heat of diamond from one step for all atoms, over the twelve points of the paper of 1907 (data/P6/diamond-weber-1907; 1 cal is
+# 4.184 J). The miss is the root of the mean square. The still picture is figs/P6/p6-08-move-the-step.py.
+inputs:
+  - key: step
+    label: {en: "Height of the step, K", vi: "Chiều cao của bậc, K"}
+    min: 600
+    max: 2400
+    step: 4
+    start: 900
+readout:
+  - key: miss
+    label: {en: "The curve misses the points by", vi: "Đường cong lệch khỏi các điểm"}
+    unit: "J/(K mol)"
+    digits: 2
+  - key: low
+    label: {en: "Points above the curve, of 12", vi: "Số điểm nằm trên đường cong, trong 12"}
+    digits: 0
+  - key: room
+    label: {en: "Heat from the curve at 298 K", vi: "Nhiệt theo đường cong ở 298 K"}
+    unit: "J/(K mol)"
+    digits: 2
+say:
+  early:
+    en: "The curve rises too early: its step is too low. Make it higher."
+    vi: "Đường cong tăng quá sớm: bậc quá thấp. Hãy nâng bậc lên."
+  good:
+    en: "One number, and the curve goes through nearly all points. Look at the coldest one: does it lie on the curve?"
+    vi: "Chỉ một con số, mà đường cong đi qua gần hết các điểm. Hãy nhìn điểm lạnh nhất: nó có nằm trên đường cong không?"
+  late:
+    en: "The curve comes too late: its step is too high. Make it lower."
+    vi: "Đường cong đến quá muộn: bậc quá cao. Hãy hạ bậc xuống."
+# By hand at 1300 K and 306.4 K: x = 4.243, and 24.94 times 0.2662 is 6.64; the paper has 6.62.
+checks:
+  - in: {step: 600}
+    out: {miss: 9.14237600943, low: 0, room: 17.9903356912, say: early}
+  - in: {step: 900}
+    out: {miss: 4.8047283889, low: 0, room: 12.277848996, say: early}
+  - in: {step: 1296}
+    out: {miss: 0.496232281451, low: 6, room: 6.26357515679, say: good}
+  - in: {step: 1300}
+    out: {miss: 0.497888241722, low: 7, room: 6.21613790883, say: good}
+  - in: {step: 1800}
+    out: {miss: 4.09061385726, low: 12, room: 2.1815850283, say: late}
+  - in: {step: 2400}
+    out: {miss: 6.93885354969, low: 12, room: 0.516263732508, say: late}

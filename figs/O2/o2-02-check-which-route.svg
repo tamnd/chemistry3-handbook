@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-02-check-which-route from figs/O2/o2-02-check-which-route.py, function which_route; fig:add-check-route -->
-<metadata id="m3-figure">{"name": "o2-02-check-which-route", "source": "figs/O2/o2-02-check-which-route.py", "function": "which_route", "labels": ["fig:add-check-route"], "sha256": "1da1cecfde7892c7afae7adbca2bb57437a9eb358a96d847a6d1c9536a86ac7a", "kind": "mechanism", "alt": "Four frames. A: water gives a pair to the carbon atom of ethanal with a proton on its oxygen atom. B: a hydroxide ion gives a pair to the carbon atom of ethanal. C: an oxygen atom with a negative charge takes a proton from water. D: a hydroxide ion gives a pair to the carbon atom of ethanal with a proton on its oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-check-which-route", "source": "figs/O2/o2-02-check-which-route.py", "function": "which_route", "labels": ["fig:add-check-route"], "sha256": "4de04040ad6fca8f92c87e2e542702eaf2c54d0f88812d24328d971dce065d06", "kind": "mechanism", "alt": "Four frames. A: water gives a pair to the carbon atom of ethanal with a proton on its oxygen atom. B: a hydroxide ion gives a pair to the carbon atom of ethanal. C: an oxygen atom with a negative charge takes a proton from water. D: a hydroxide ion gives a pair to the carbon atom of ethanal with a proton on its oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

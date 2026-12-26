@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure o2-05-one-link-of-polyester from figs/O2/o2-05-one-link-of-polyester.py, function polyester; fig:acy-polyester -->
-<metadata id="m3-figure">{"name": "o2-05-one-link-of-polyester", "source": "figs/O2/o2-05-one-link-of-polyester.py", "function": "polyester", "labels": ["fig:acy-polyester"], "sha256": "7891a3346bbe13fe7e5de16945310bd175e275552fa855171b2138c65f6c66c4", "kind": "structure", "alt": "Left, a drink bottle. A thin line leads from its wall to a piece of the chain: an oxygen atom, a C=O, a benzene ring, a second C=O, an oxygen atom, two CH2 groups, an oxygen atom and the next C=O. The bond between the second C=O and its oxygen atom is marked as the link. The unit with the ring and the unit with two carbon atoms have braces. Dots on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-one-link-of-polyester", "source": "figs/O2/o2-05-one-link-of-polyester.py", "function": "polyester", "labels": ["fig:acy-polyester"], "sha256": "bdca0a7850e3f02912a738fe5d848a4f1c42418002b858fcebbca963e5a5fa56", "kind": "structure", "alt": "Left, a drink bottle. A thin line leads from its wall to a piece of the chain: an oxygen atom, a C=O, a benzene ring, a second C=O, an oxygen atom, two CH2 groups, an oxygen atom and the next C=O. The bond between the second C=O and its oxygen atom is marked as the link. The unit with the ring and the unit with two carbon atoms have braces. Dots on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

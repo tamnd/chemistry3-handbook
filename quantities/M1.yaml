@@ -112,10 +112,40 @@
   dim: 1
   unit: 1
   home: M1/07-joining-by-chains
+- symbol: \tau
+  name: mean life of a growing chain
+  dim: T
+  unit: s
+  home: M1/07-joining-by-chains
+- symbol: C
+  name: transfer constant
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: \lambda
+  name: share of the ends that hand over a hydrogen atom
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: q
+  name: chance that a growing chain takes one more unit
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
 - symbol: T_\mathrm{c}
   name: ceiling temperature
   dim: Θ
   unit: K
+  home: M1/08-heat-and-the-ceiling
+- symbol: k_\mathrm{dp}
+  name: rate constant of a unit that leaves the living end of a chain
+  dim: T^-1
+  unit: 1/s
+  home: M1/08-heat-and-the-ceiling
+- symbol: c_\mathrm{pure}
+  name: concentration of the pure liquid monomer
+  dim: L^-3 N
+  unit: mol/m^3
   home: M1/08-heat-and-the-ceiling
 - symbol: r_1
   name: reactivity ratio of an end of the first kind

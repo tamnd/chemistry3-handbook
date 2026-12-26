@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/O2-organic-chemistry-ii/00-front/02-o2-how-to-use.md
-source_hash: 4f8473ac
+source_hash: a379c2ed
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,11 +29,15 @@ Trong Tập F4 bạn đã gặp một bộ bốn khác, trong đó một mũi t�
 
 ## Ba con đường đi qua sách
 
-- **Cả cuốn:** các Chương 1 đến 15, theo đúng thứ tự.
+- **Cả cuốn:** các Chương 1 đến 14, theo đúng thứ tự.
 - **Sớm đến sinh học:** các Chương 1, 2, 3, 5, 6, 7, 12, 13 và 14.
 - **Vòng trước:** các Chương 9, 10 và 11, rồi Chương 1 và những chương còn lại. Đường này dành cho bạn đọc nào học một khoá mở đầu bằng benzene.
 
-Các chương xếp thành ba chuỗi. Các Chương 1 đến 5 nói về sự tấn công vào nguyên tử carbon của C=O. Các Chương 6, 7 và 8 nói về nguyên tử carbon ở bên cạnh nó, và Chương 7 cần cả Chương 5. Các Chương 9, 10 và 11 nói về vòng.
+Các chương xếp thành ba chuỗi (@fig:o2-chapter-graph). Các Chương 1 đến 5 nói về sự tấn công vào nguyên tử carbon của C=O. Các Chương 6, 7 và 8 nói về nguyên tử carbon ở bên cạnh nó, và Chương 7 cần cả Chương 5. Các Chương 9, 10 và 11 nói về vòng.
+
+::: figure fig:o2-chapter-graph {fig=o2-00-chapter-graph width=1}
+Chương nào đứng trước chương nào. Một mũi tên nghĩa là chương sau dùng đến chương trước. Hãy đi ngược các mũi tên để biết bạn cần những gì cho một chương.
+:::
 
 ## Một chương đi thế nào
 

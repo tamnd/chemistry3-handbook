@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o2-14-three-side-chains-one-line from figs/O2/o2-14-three-side-chains-one-line.py, function triad; fig:ser-triad -->
-<metadata id="m3-figure">{"name": "o2-14-three-side-chains-one-line", "source": "figs/O2/o2-14-three-side-chains-one-line.py", "function": "triad", "labels": ["fig:ser-triad"], "sha256": "35362da0b166529a5e10258e44a7b9051b745cf0c3fcbe38ad673922b60aff63", "kind": "structure", "alt": "Three side chains stand in a row on a violet floor. Left serine 195, an OH group on a carbon atom. In the middle histidine 57, a flat ring of five with two nitrogen atoms. Right aspartate 102 with O minus. A dashed line leads from the proton of the OH group to the free pair of the ring, and a second one from the N-H of the ring to the O minus. A grey arrow shows that the proton of the OH group can go to the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-three-side-chains-one-line", "source": "figs/O2/o2-14-three-side-chains-one-line.py", "function": "triad", "labels": ["fig:ser-triad"], "sha256": "35a8bbe56175303e584f859e8277a76b1c5f4010488bfd0ad4da62027d1c4fa7", "kind": "structure", "alt": "Three side chains stand in a row on a violet floor. Left serine 195, an OH group on a carbon atom. In the middle histidine 57, a flat ring of five with two nitrogen atoms. Right aspartate 102 with O minus. A dashed line leads from the proton of the OH group to the free pair of the ring, and a second one from the N-H of the ring to the O minus. A grey arrow shows that the proton of the OH group can go to the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

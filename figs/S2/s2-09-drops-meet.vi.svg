@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s2-09-drops-meet from figs/S2/s2-09-drops-meet.py, function drops_meet; fig:drp-drops-meet -->
-<metadata id="m3-figure">{"name": "s2-09-drops-meet", "source": "figs/S2/s2-09-drops-meet.py", "function": "drops_meet", "labels": ["fig:drp-drops-meet"], "sha256": "4e6a1317855d8bbf303d47a2911fa1bbe2972871aa9272ace8c05bad6839a2c0", "kind": "story", "sidecar": "c73c4f14e95393a5a8a90a47faf9b96f5b86a46b4cbb92ebed49bf0861e621c2", "alt": "Three pictures. One: the hand of Sam lifts the left side of a sheet of baking paper a little, and two drops of water lie on the sheet, a large one and a small one. Two: the drops touch. Three: there is one drop, larger than each of the two."}</metadata>
+<metadata id="m3-figure">{"name": "s2-09-drops-meet", "source": "figs/S2/s2-09-drops-meet.py", "function": "drops_meet", "labels": ["fig:drp-drops-meet"], "sha256": "4e6a1317855d8bbf303d47a2911fa1bbe2972871aa9272ace8c05bad6839a2c0", "kind": "story", "sidecar": "e6577c8f34973eb3d359410cb5c2248d7cabdb7f7c3944efb31691cc79cdccf8", "alt": "Three pictures. One: the hand of Sam lifts the left side of a sheet of baking paper a little, and two drops of water lie on the sheet, a large one and a small one. Two: the drops touch. Three: there is one drop, larger than each of the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

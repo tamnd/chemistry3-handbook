@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-03-check-find-the-imine from figs/O2/o2-03-check-find-the-imine.py, function stories; fig:imi-stories -->
-<metadata id="m3-figure">{"name": "o2-03-check-find-the-imine", "source": "figs/O2/o2-03-check-find-the-imine.py", "function": "stories", "labels": ["fig:imi-stories"], "sha256": "2cd6edb8de4d122f08cf484fd04f1ad8b7d2a72fc6b58ba0c60cf0873b257a57", "kind": "structure", "sidecar": "0f6b2efaa6592321c63a0efb5e3f3a2ec9501e201c3f28a04716ec9c9b47317b", "alt": "Three pieces with wavy lines at their ends, A, B and C. A: a chain with a C=N in it. B: a chain with C=O, and beside this carbon atom an NH. C: a ring with a phosphate group, and at the ring a CH=N that goes on into a chain."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-find-the-imine", "source": "figs/O2/o2-03-check-find-the-imine.py", "function": "stories", "labels": ["fig:imi-stories"], "sha256": "55b8798197183796e14f878c5114d99ac7dba7438b2f0c62bf996af94e65de2b", "kind": "structure", "sidecar": "0f6b2efaa6592321c63a0efb5e3f3a2ec9501e201c3f28a04716ec9c9b47317b", "alt": "Three pieces with wavy lines at their ends, A, B and C. A: a chain with a C=N in it. B: a chain with C=O, and beside this carbon atom an NH. C: a ring with a phosphate group, and at the ring a CH=N that goes on into a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

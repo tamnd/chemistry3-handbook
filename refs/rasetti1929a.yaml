@@ -1,0 +1,15 @@
+key: rasetti1929a
+type: article
+title: "On the Raman Effect in Diatomic Gases. II"
+authors: [F. Rasetti]
+journal: Proceedings of the National Academy of Sciences of the United States of America
+year: 1929
+volume: 15
+number: 6
+pages: 515-519
+doi: 10.1073/pnas.15.6.515
+accessed: 2026-12-25
+open: true
+note: Read whole in a scan of the Internet Archive as machine text; the picture of page 517 was measured by our program (data/P5/rasetti-1929). The turning lines of oxygen and nitrogen, the constants 1.430 and 1.975 per centimetre, and that in nitrogen the even lines are the strong ones.
+uses:
+  P5/07: "The turning lines of nitrogen and oxygen, their constants, and the plate that we measured again."

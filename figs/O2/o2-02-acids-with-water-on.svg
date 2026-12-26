@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-02-acids-with-water-on from figs/O2/o2-02-acids-with-water-on.py, function acids; fig:add-acids-with-water -->
-<metadata id="m3-figure">{"name": "o2-02-acids-with-water-on", "source": "figs/O2/o2-02-acids-with-water-on.py", "function": "acids", "labels": ["fig:add-acids-with-water"], "sha256": "419e1c2385d4bdaa11760d550edfc8b26923f04f61d8d61abfd2cd609505a4fa", "kind": "structure", "alt": "Two lines. First: pyruvic acid plus water in balance with its hydrate, constant 1.4, and a bar that is full for 58 percent. Second: the pyruvate ion plus water in balance with its hydrate, constant 0.06, and a bar that is full for 5.7 percent. In each hydrate the carbon atom beside the acid group has two OH groups."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-acids-with-water-on", "source": "figs/O2/o2-02-acids-with-water-on.py", "function": "acids", "labels": ["fig:add-acids-with-water"], "sha256": "fd8564b40f854ba35f4cead5887913f328429da2067200c97cf3b9f33be0605a", "kind": "structure", "alt": "Two lines. First: pyruvic acid plus water in balance with its hydrate, constant 1.4, and a bar that is full for 58 percent. Second: the pyruvate ion plus water in balance with its hydrate, constant 0.06, and a bar that is full for 5.7 percent. In each hydrate the carbon atom beside the acid group has two OH groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

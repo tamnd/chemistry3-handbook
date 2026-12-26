@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o1-11-diene-heats from figs/O1/o1-11-diene-heats.py, function heats; fig:cjg-diene-heats -->
-<metadata id="m3-figure">{"name": "o1-11-diene-heats", "source": "figs/O1/o1-11-diene-heats.py", "function": "heats", "labels": ["fig:cjg-diene-heats"], "sha256": "e45b655be7bcc11a92f271fd80890709f0193ce1abdefd991cf1546d56b8ba4d", "kind": "energy-profile", "alt": "Butane as the lowest level. On the left a level 250.0 kilojoules per mole above it, for two double bonds that know nothing of each other. On the right the measured level of buta-1,3-diene, 234.4 above butane. The difference is 15.6."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-diene-heats", "source": "figs/O1/o1-11-diene-heats.py", "function": "heats", "labels": ["fig:cjg-diene-heats"], "sha256": "a9e6c84748c6d2f0fd676a61a4fdcc62f57bf0d8fe6f37f8806893c08aa50ffb", "kind": "energy-profile", "alt": "Butane as the lowest level. On the left a level 250.0 kilojoules per mole above it, for two double bonds that know nothing of each other. On the right the measured level of buta-1,3-diene, 234.4 above butane. The difference is 15.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

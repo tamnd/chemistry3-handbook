@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-07-summary-enzyme from figs/B1/b1-07-summary-enzyme.py, function draw; fig:enz-summary -->
-<metadata id="m3-figure">{"name": "b1-07-summary-enzyme", "source": "figs/B1/b1-07-summary-enzyme.py", "function": "draw", "labels": ["fig:enz-summary"], "sha256": "ebeaff673f7a6c5ac169501f968b950756f6fcc2cf53fb9a15d1610a5e7402a1", "kind": "map", "alt": "Three parts. First, two curves with the same ends, and the green one, with the enzyme, has the lower top. Second, a pocket with four places around a substrate: an oily one, a polar one, a plus and a minus. Third, a ring of four acts of the triad: serine attacks, the first piece leaves, water comes, the second piece leaves, and then serine is free again."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-summary-enzyme", "source": "figs/B1/b1-07-summary-enzyme.py", "function": "draw", "labels": ["fig:enz-summary"], "sha256": "dd5d0553ad7889fb144772a524cc0371bfa29a136075502c2c812e111acb1cb9", "kind": "map", "alt": "Three parts. First, two curves with the same ends, and the green one, with the enzyme, has the lower top. Second, a pocket with four places around a substrate: an oily one, a polar one, a plus and a minus. Third, a ring of four acts of the triad: serine attacks, the first piece leaves, water comes, the second piece leaves, and then serine is free again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

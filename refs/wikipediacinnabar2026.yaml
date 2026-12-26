@@ -1,0 +1,11 @@
+key: wikipediacinnabar2026
+type: web
+title: "Cinnabar"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Cinnabar
+accessed: 2026-12-24
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  E2/10: "The red ore, its use as a pigment and its very small solubility."

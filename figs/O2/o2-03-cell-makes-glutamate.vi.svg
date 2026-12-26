@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-03-cell-makes-glutamate from figs/O2/o2-03-cell-makes-glutamate.py, function glutamate; fig:imi-glutamate -->
-<metadata id="m3-figure">{"name": "o2-03-cell-makes-glutamate", "source": "figs/O2/o2-03-cell-makes-glutamate.py", "function": "glutamate", "labels": ["fig:imi-glutamate"], "sha256": "756984bd8135ec06aaa56400453219e4d1fd8dad670f6f11dbc39a51264003f3", "kind": "mechanism", "sidecar": "57f8afcc0b1b986416278a85b384971ecf089e0122b29cba49e32063c4fcd46a", "alt": "Above, 2-oxoglutarate with its ketone group and ammonia with a proton become an ion with C=N plus, and water leaves: the letters A and L. Below, the ring of NADPH hands a hydrogen atom with its two electrons to the carbon atom of C=N plus: the letter A. The product is glutamate, with an NH2 group, and NADP plus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-cell-makes-glutamate", "source": "figs/O2/o2-03-cell-makes-glutamate.py", "function": "glutamate", "labels": ["fig:imi-glutamate"], "sha256": "b4aae9bc8846028784161e8915278a2c03e97dce600be4802c12a9f425874a0e", "kind": "mechanism", "sidecar": "57f8afcc0b1b986416278a85b384971ecf089e0122b29cba49e32063c4fcd46a", "alt": "Above, 2-oxoglutarate with its ketone group and ammonia with a proton become an ion with C=N plus, and water leaves: the letters A and L. Below, the ring of NADPH hands a hydrogen atom with its two electrons to the carbon atom of C=N plus: the letter A. The product is glutamate, with an NH2 group, and NADP plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

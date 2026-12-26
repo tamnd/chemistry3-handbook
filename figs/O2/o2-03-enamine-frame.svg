@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-03-enamine-frame from figs/O2/o2-03-enamine-frame.py, function enamine; fig:imi-enamine-frames -->
-<metadata id="m3-figure">{"name": "o2-03-enamine-frame", "source": "figs/O2/o2-03-enamine-frame.py", "function": "enamine", "labels": ["fig:imi-enamine-frames"], "sha256": "892d1c6f96800b610b09b9cffe088658d9921d320ee9995622039a8410e743ea", "kind": "mechanism", "alt": "Left: the iminium ion of acetone and morpholine beside a water molecule. An arrow goes from a lone pair of water to a hydrogen atom of a CH3 group, one from the bond C-H into the bond between the two carbon atoms, and one from the bond C=N to nitrogen. Right: the enamine, with a double bond between two carbon atoms and a lone pair on nitrogen, and H3O plus."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-enamine-frame", "source": "figs/O2/o2-03-enamine-frame.py", "function": "enamine", "labels": ["fig:imi-enamine-frames"], "sha256": "1a0eaa1fde6efe947d2338ccff3e5ee6503546e44b292c563beb0bbcc5e0b2a5", "kind": "mechanism", "alt": "Left: the iminium ion of acetone and morpholine beside a water molecule. An arrow goes from a lone pair of water to a hydrogen atom of a CH3 group, one from the bond C-H into the bond between the two carbon atoms, and one from the bond C=N to nitrogen. Right: the enamine, with a double bond between two carbon atoms and a lone pair on nitrogen, and H3O plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

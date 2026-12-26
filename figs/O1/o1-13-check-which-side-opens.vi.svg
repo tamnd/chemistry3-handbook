@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o1-13-check-which-side-opens from figs/O1/o1-13-check-which-side-opens.py, function check_side; fig:oxy-check-side -->
-<metadata id="m3-figure">{"name": "o1-13-check-which-side-opens", "source": "figs/O1/o1-13-check-which-side-opens.py", "function": "check_side", "labels": ["fig:oxy-check-side"], "sha256": "faa80150b72050280e0acdac3d0a9c12bcfa5adc968740511dd387d6d1ccad66", "kind": "structure", "sidecar": "1bde5080d1754f2dac37dc00c5ff22568d614170003b16133a27b700e87717d6", "alt": "Three products. 1: 2-ethoxy-2-methylpropan-1-ol. 2: 1-ethoxy-2-methylpropan-2-ol. 3: trans-2-methoxy-1-methylcyclohexan-1-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-which-side-opens", "source": "figs/O1/o1-13-check-which-side-opens.py", "function": "check_side", "labels": ["fig:oxy-check-side"], "sha256": "701c8536c99caa79d860fe8f9d75c94aa174b8c5d6ce32b2d4e5e393e3221290", "kind": "structure", "sidecar": "1bde5080d1754f2dac37dc00c5ff22568d614170003b16133a27b700e87717d6", "alt": "Three products. 1: 2-ethoxy-2-methylpropan-1-ol. 2: 1-ethoxy-2-methylpropan-2-ol. 3: trans-2-methoxy-1-methylcyclohexan-1-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-02-answer-two-acetals from figs/O2/o2-02-answer-two-acetals.py, function two_acetals; fig:add-answer-rings -->
-<metadata id="m3-figure">{"name": "o2-02-answer-two-acetals", "source": "figs/O2/o2-02-answer-two-acetals.py", "function": "two_acetals", "labels": ["fig:add-answer-rings"], "sha256": "45eea570ab648e251c1cd261c1c988ff7188d597f502b81bf916faa6ced130f3", "kind": "structure", "alt": "Left: a ring of five with two oxygen atoms and a CH2OH group beside one of them. Right: a ring of six with two oxygen atoms and an OH group on the carbon atom in the middle. The three carbon atoms of acetone are orange in both, and the atoms of glycerol are blue."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-answer-two-acetals", "source": "figs/O2/o2-02-answer-two-acetals.py", "function": "two_acetals", "labels": ["fig:add-answer-rings"], "sha256": "a9c526b2783b6a584fd8d2f7f0ac9c9910c20edaa662cd5e0c832dde129e3006", "kind": "structure", "alt": "Left: a ring of five with two oxygen atoms and a CH2OH group beside one of them. Right: a ring of six with two oxygen atoms and an OH group on the carbon atom in the middle. The three carbon atoms of acetone are orange in both, and the atoms of glycerol are blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

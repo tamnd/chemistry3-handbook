@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p4-05-one-molecule-has-no-slope from figs/P4/p4-05-one-molecule-has-no-slope.py, function three; fig:war-one-molecule -->
-<metadata id="m3-figure">{"name": "p4-05-one-molecule-has-no-slope", "source": "figs/P4/p4-05-one-molecule-has-no-slope.py", "function": "three", "labels": ["fig:war-one-molecule"], "sha256": "9da7b50bc557488fe4f2e06f415add01c9067f737b60c3be1268ea2582903b8b", "kind": "graph", "sidecar": "af9041b5164699a1fac590b5d7335e8688be7f640fa3f874e6f81adfa942bf4a", "alt": "Three panels. Energy: one molecule on a ladder of energies, now at 9 kilojoules per mole, before at 1. Barrier: the height of a hill on the path of one step. Activation energy: the slope of a line through measured points."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-one-molecule-has-no-slope", "source": "figs/P4/p4-05-one-molecule-has-no-slope.py", "function": "three", "labels": ["fig:war-one-molecule"], "sha256": "9da7b50bc557488fe4f2e06f415add01c9067f737b60c3be1268ea2582903b8b", "kind": "graph", "sidecar": "5bf67aa61aed32d61f212d4dd8ec839df80fe3a7f32e003398020e21523b5cf1", "alt": "Three panels. Energy: one molecule on a ladder of energies, now at 9 kilojoules per mole, before at 1. Barrier: the height of a hill on the path of one step. Activation energy: the slope of a line through measured points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

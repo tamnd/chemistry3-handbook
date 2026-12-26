@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o2-02-what-1903-saw from figs/O2/o2-02-what-1903-saw.py, function lapworth; fig:add-lapworth -->
-<metadata id="m3-figure">{"name": "o2-02-what-1903-saw", "source": "figs/O2/o2-02-what-1903-saw.py", "function": "lapworth", "labels": ["fig:add-lapworth"], "sha256": "1ead3504fdd7860356896b22a05febf120fec3cebbca4a963f3675e489bda237", "kind": "drawing", "alt": "A table with two rows and three columns. Row one, a trace of base: if the whole molecule adds, it is no faster; if the ion adds first, it is faster; Lapworth saw that the yellow faded sooner. Row two, a strong acid: if the whole molecule adds, it is not held back; if the ion adds first, it is held back; Lapworth saw that the yellow stayed. The first picture has two crosses and the second one has two hooks."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-what-1903-saw", "source": "figs/O2/o2-02-what-1903-saw.py", "function": "lapworth", "labels": ["fig:add-lapworth"], "sha256": "abf57377675e7ae07d8f6da42b999eccd196c9205d821c3eb6973ae30b00939c", "kind": "drawing", "alt": "A table with two rows and three columns. Row one, a trace of base: if the whole molecule adds, it is no faster; if the ion adds first, it is faster; Lapworth saw that the yellow faded sooner. Row two, a strong acid: if the whole molecule adds, it is not held back; if the ion adds first, it is held back; Lapworth saw that the yellow stayed. The first picture has two crosses and the second one has two hooks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,15 @@
+key: holloway1991
+type: article
+authors: [H. Holloway, K. C. Hass, M. A. Tamor, T. R. Anthony, W. F. Banholzer]
+title: "Isotopic dependence of the lattice constant of diamond"
+journal: Physical Review B
+volume: 44
+number: 13
+pages: 7123-7126
+year: 1991
+doi: 10.1103/PhysRevB.44.7123
+accessed: 2026-12-24
+open: false
+note: Only the abstract was read. The edge of the cell of diamond at room temperature is 3.56715 angstroms minus 0.00053 times the share of carbon-13.
+uses:
+  P6/08: "A diamond of carbon-13 is a little smaller than one of carbon-12."

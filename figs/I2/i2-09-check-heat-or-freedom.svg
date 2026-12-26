@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure i2-09-check-heat-or-freedom from figs/I2/i2-09-check-heat-or-freedom.py, function check_bars; fig:hsb-check-bars -->
-<metadata id="m3-figure">{"name": "i2-09-check-heat-or-freedom", "source": "figs/I2/i2-09-check-heat-or-freedom.py", "function": "check_bars", "labels": ["fig:hsb-check-bars"], "sha256": "5235ad692a5f11830205aa0998e20ea5da233c743df065418e7477b696b642eb", "kind": "graph", "alt": "Bars for two pairs. P: heat 9.6 forwards, freedom 3.4 forwards. Q: heat 13.0 backwards, freedom 24.7 forwards."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-check-heat-or-freedom", "source": "figs/I2/i2-09-check-heat-or-freedom.py", "function": "check_bars", "labels": ["fig:hsb-check-bars"], "sha256": "c665bf3e948de8aea3e4bc24106f09d5df56490e64ba259f4a01b878ab382b52", "kind": "graph", "alt": "Bars for two pairs. P: heat 9.6 forwards, freedom 3.4 forwards. Q: heat 13.0 backwards, freedom 24.7 forwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

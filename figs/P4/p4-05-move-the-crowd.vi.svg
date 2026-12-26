@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.32pt" height="189.97pt" viewBox="0 0 376.32 189.97">
 <!-- figure p4-05-move-the-crowd from figs/P4/p4-05-move-the-crowd.py, function crowd; fig:war-move-the-crowd -->
-<metadata id="m3-figure">{"name": "p4-05-move-the-crowd", "source": "figs/P4/p4-05-move-the-crowd.py", "function": "crowd", "labels": ["fig:war-move-the-crowd"], "sha256": "23b44c62a752fc2642b4753b36a0c7399f1b0b3e62491f1a40d9122cfc1aa82f", "kind": "graph", "sidecar": "e170ee5b2f31e3493ff81db8a46cd3ececcbae323616c08183f64136ef30917d", "alt": "The spread of the energies at 600 kelvin and, thin, at 300 kelvin. The part above the limit of 15 kilojoules per mole is filled: 4.9 percent of all. The mean of all is at 5.0 and the mean of the filled part at 20.0; the distance is 15."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-move-the-crowd", "source": "figs/P4/p4-05-move-the-crowd.py", "function": "crowd", "labels": ["fig:war-move-the-crowd"], "sha256": "23b44c62a752fc2642b4753b36a0c7399f1b0b3e62491f1a40d9122cfc1aa82f", "kind": "graph", "sidecar": "713937822217a346933828b4704559bbf6ad380b94164d78fc226ff2f0c1b824", "alt": "The spread of the energies at 600 kelvin and, thin, at 300 kelvin. The part above the limit of 15 kilojoules per mole is filled: 4.9 percent of all. The mean of all is at 5.0 and the mean of the filled part at 20.0; the distance is 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-09-check-which-class from figs/I2/i2-09-check-which-class.py, function which_class; fig:hsb-check-class -->
-<metadata id="m3-figure">{"name": "i2-09-check-which-class", "source": "figs/I2/i2-09-check-which-class.py", "function": "which_class", "labels": ["fig:hsb-check-class"], "sha256": "7a85dc375c3c1e55787dfe2abd77b4ff1b3b2f27a5428524bed07a79b16d9ae4", "kind": "graph", "alt": "A graph of log K1. An ion marked with a question mark has 4.49 with fluoride, 1.64 with chloride and 1.16 with bromide. Two grey lines are iron(III), which falls, and mercury(II), which rises."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-check-which-class", "source": "figs/I2/i2-09-check-which-class.py", "function": "which_class", "labels": ["fig:hsb-check-class"], "sha256": "a0ac12668007643ae7163e76045de7884031516759a97f5f2812120cd47c89f9", "kind": "graph", "alt": "A graph of log K1. An ion marked with a question mark has 4.49 with fluoride, 1.64 with chloride and 1.16 with bromide. Two grey lines are iron(III), which falls, and mercury(II), which rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

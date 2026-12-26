@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure o2-03-check-name-partners from figs/O2/o2-03-check-name-partners.py, function partners; fig:imi-check-partners -->
-<metadata id="m3-figure">{"name": "o2-03-check-name-partners", "source": "figs/O2/o2-03-check-name-partners.py", "function": "partners", "labels": ["fig:imi-check-partners"], "sha256": "0b0a4cfc9fd99f94ef037d6ea7ec415cefa91c053698ec74db3b7091c96d5dc3", "kind": "structure", "sidecar": "dc2531cafcbad99cc047acc4fa8bafef0f0bf4b7a7f0c8b35be2a4a255d40d9e", "alt": "Three skeletal formulas with the letters A, B and C. A: a carbon atom with two CH3 groups and a double bond to nitrogen, which carries a benzene ring. B: a benzene ring with CH=N and a chain of three carbon atoms on nitrogen. C: a CH3 group with CH=N and a benzene ring on nitrogen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-name-partners", "source": "figs/O2/o2-03-check-name-partners.py", "function": "partners", "labels": ["fig:imi-check-partners"], "sha256": "169e60d2e49b77713e79e7f8554c52bb5b19afa5d5cc1bf235bb5b1ad7f94786", "kind": "structure", "sidecar": "dc2531cafcbad99cc047acc4fa8bafef0f0bf4b7a7f0c8b35be2a4a255d40d9e", "alt": "Three skeletal formulas with the letters A, B and C. A: a carbon atom with two CH3 groups and a double bond to nitrogen, which carries a benzene ring. B: a benzene ring with CH=N and a chain of three carbon atoms on nitrogen. C: a CH3 group with CH=N and a benzene ring on nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

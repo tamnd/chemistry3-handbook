@@ -1,0 +1,11 @@
+key: cccbdbpropenal2022
+type: web
+title: "Experimental data for propenal (trans) and for propanal"
+publisher: NIST Computational Chemistry Comparison and Benchmark Database, SRD 101, release 22
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=107028&charge=0
+accessed: 2026-12-24
+open: true
+note: "Dipole moments 3.117 D and 2.52 D and the lengths of the bonds; propanal is the page with casno=123386. We read the tables and not the papers behind them."
+uses:
+  O2/08: "Section 8.1."

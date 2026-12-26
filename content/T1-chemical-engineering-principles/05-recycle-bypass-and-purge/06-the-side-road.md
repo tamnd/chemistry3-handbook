@@ -28,10 +28,10 @@ You have solved such a plant already. In the juice plant of Chapter 3, 124 of 10
 *Basis:* 1 kg of dry air. Dry air passes both roads and does not change, so we count with it. The share $b$ goes past the coil.
 
 *Water at the mixing point:*
-$$ 18.8\,b + 7.6\,(1 - b) = 12.0 . $$
+$$ \qty{18.8}{}\,b + \qty{7.6}{}\,(1 - b) = \qty{12.0}{} . $$
 
 *Solve it:*
-$$ b = \frac{12.0 - 7.6}{18.8 - 7.6} = \frac{4.4}{11.2} = 0.393 . $$
+$$ b = \frac{\qty{12.0}{} - \qty{7.6}{}}{\qty{18.8}{} - \qty{7.6}{}} = \frac{\qty{4.4}{}}{\qty{11.2}{}} = \qty{0.393}{} . $$
 
 *Check with the line round the whole,* which we have not used. The coil takes $18.8 - 7.6 = 11.2$ g from each kilogram that it sees, and it sees 0.607 kg. That is 6.8 g. In the whole, $18.8 - 12.0 = 6.8$ g have gone. It agrees.
 :::

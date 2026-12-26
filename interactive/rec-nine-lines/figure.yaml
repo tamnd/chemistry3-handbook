@@ -1,7 +1,7 @@
 # T1, chapter 5. The ammonia loop opens line by line: 100 mol of fresh gas, 1 percent argon, 20 percent in each pass, 10 percent argon in the purge. The still picture is figs/T1/t1-05-loop-table.py.
 inputs:
   - key: line
-    label: {en: "Line", vi: "Dòng tính"}
+    label: {en: "Line", vi: "Bước"}
     min: 0
     max: 10
     step: 1
@@ -12,28 +12,28 @@ readout:
 say:
   l0:
     en: "Only the fresh gas is known: 24.75 mol of nitrogen, 74.25 mol of hydrogen and 1.00 mol of argon. Where do you begin?"
-    vi: "Mới chỉ biết dòng khí mới: 24,75 mol nitơ, 74,25 mol hiđro và 1,00 mol argon. Bạn bắt đầu từ đâu?"
+    vi: "Mới chỉ biết dòng khí mới: 24,75 mol nitơ, 74,25 mol hydrogen và 1,00 mol argon. Bạn bắt đầu từ đâu?"
   l1:
     en: "Round the whole plant. The argon leaves only with stream 6, and there it is 10 percent."
     vi: "Đường bao quanh cả nhà máy. Argon chỉ ra theo dòng 6, và ở đó nó chiếm 10 phần trăm."
   l2:
     en: "What is not argon in stream 6 is nitrogen and hydrogen."
-    vi: "Phần không phải argon trong dòng 6 là nitơ và hiđro."
+    vi: "Phần không phải argon trong dòng 6 là nitơ và hydrogen."
   l3:
     en: "The feed brought 99 mol of them, and 9 mol leave. The rest has reacted."
     vi: "Khí mới mang vào 99 mol hai khí này, và 9 mol đi ra. Phần còn lại đã phản ứng."
   l4:
     en: "Four moles of nitrogen and hydrogen give two moles of ammonia. The plant is solved, and nobody has asked for the recycle."
-    vi: "Bốn mol nitơ và hiđro cho hai mol amoniac. Cả nhà máy đã giải xong, mà chưa cần đến dòng tuần hoàn."
+    vi: "Bốn mol nitơ và hydrogen cho hai mol ammonia. Cả nhà máy đã giải xong, mà chưa cần đến dòng tuần hoàn."
   l5:
     en: "Now round the reactor. The 90 mol are a fifth of what enters."
     vi: "Giờ đến đường bao quanh thiết bị phản ứng. 90 mol là một phần năm lượng đi vào."
   l6:
     en: "Four fifths of the nitrogen and the hydrogen come out again."
-    vi: "Bốn phần năm lượng nitơ và hiđro lại đi ra."
+    vi: "Bốn phần năm lượng nitơ và hydrogen lại đi ra."
   l7:
     en: "The ammonia is parted from the rest. The split does not change the composition, so in stream 5 the argon is 10 percent too."
-    vi: "Amoniac được tách ra. Chỗ chia không làm đổi thành phần, nên trong dòng 5 argon cũng chiếm 10 phần trăm."
+    vi: "Ammonia được tách ra. Chỗ chia không làm đổi thành phần, nên trong dòng 5 argon cũng chiếm 10 phần trăm."
   l8:
     en: "At the split 10 mol leave, and the rest goes back. The largest stream comes nearly last."
     vi: "Tại chỗ chia, 10 mol đi ra, phần còn lại quay về. Dòng lớn nhất lại đến gần cuối cùng."

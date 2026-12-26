@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s2-03-lab-shapes-match from figs/S2/s2-03-lab-shapes-match.py, function lab_shapes_match; fig:bck-lab-shapes-match -->
-<metadata id="m3-figure">{"name": "s2-03-lab-shapes-match", "source": "figs/S2/s2-03-lab-shapes-match.py", "function": "lab_shapes_match", "labels": ["fig:bck-lab-shapes-match"], "sha256": "5cca3c886961f412cd88d2f2563db5e70fb4ebd8a982000221ad2f008480d704", "kind": "drawing", "sidecar": "e84c85461300c70b21441d6b794d0ecae1d8e05974abf8b6e824df9d013af9df", "alt": "On the left stand three empty clear boxes, one over the other: a round one, a long one, and a thin high one. On the right lie three blocks of ice in another order: a long one, a thin high one, and a round one. The space between them is free for lines."}</metadata>
+<metadata id="m3-figure">{"name": "s2-03-lab-shapes-match", "source": "figs/S2/s2-03-lab-shapes-match.py", "function": "lab_shapes_match", "labels": ["fig:bck-lab-shapes-match"], "sha256": "5cca3c886961f412cd88d2f2563db5e70fb4ebd8a982000221ad2f008480d704", "kind": "drawing", "sidecar": "144251dff322639f395770be935aebf8315886b283d669c720d7209968a6c727", "alt": "On the left stand three empty clear boxes, one over the other: a round one, a long one, and a thin high one. On the right lie three blocks of ice in another order: a long one, a thin high one, and a round one. The space between them is free for lines."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.18 1.98 L 138 1.98 L 138 209.96 L 2.18 209.96 Z M 2.18 1.98 "/>

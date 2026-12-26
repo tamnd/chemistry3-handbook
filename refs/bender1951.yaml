@@ -11,4 +11,5 @@ doi: 10.1021/ja01148a063
 open: false
 note: We know the title only.
 uses:
+  O3/01: "One of the five dates of the marked atom, by its title."
   O2/05: "Named in the notes as the paper of the heavy oxygen, by its title."

@@ -1,0 +1,8 @@
+"Temperature, °C": "Nhiệt độ, °C"
+"Enthalpy $h$, kJ/kg": "Enthalpy $h$, kJ/kg"
+"latent heat": "nhiệt ẩn"
+"dry": "hơi"
+"steam": "khô"
+"boiling": "nước"
+"water": "đang sôi"
+"Enthalpy against temperature from 10 to 180 degrees Celsius. The lower line, for the liquid, climbs steadily from 42 to 763 kilojoules for one kilogram. The upper line, for the steam, climbs only from 2519 to 2777. The gap between them is the latent heat: 2454 at 20 degrees, 2257 at 100 degrees and 2014 at 180 degrees.": "Enthalpy theo nhiệt độ từ 10 đến 180 độ Celsius. Đường dưới, của nước lỏng, đi lên đều đều từ 42 đến 763 kilôjun cho một kilôgam. Đường trên, của hơi nước, chỉ đi lên từ 2519 đến 2777. Khoảng cách giữa chúng là nhiệt ẩn: 2454 ở 20 độ, 2257 ở 100 độ và 2014 ở 180 độ."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i2-09-problem-passport from figs/I2/i2-09-problem-passport.py, function problem; fig:hsb-passport -->
-<metadata id="m3-figure">{"name": "i2-09-problem-passport", "source": "figs/I2/i2-09-problem-passport.py", "function": "problem", "labels": ["fig:hsb-passport"], "sha256": "bff82de3f206e277772b3f7d7b0acdd1aff4c13b4d2a8d917201bc5ebf58fef6", "kind": "structure", "alt": "Left the ion of mercury with four iodides at the corners of a tetrahedron, charge 2 minus. Right its passport. Filled in are the formula and four neighbours, tetrahedron. Oxidation number, d electrons, gap, spin, strongest constant and one ligand stays have a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-problem-passport", "source": "figs/I2/i2-09-problem-passport.py", "function": "problem", "labels": ["fig:hsb-passport"], "sha256": "fba7bac85027983f8b610d23be1acefe2ad21438c041d2c42c16c04d623348ae", "kind": "structure", "alt": "Left the ion of mercury with four iodides at the corners of a tetrahedron, charge 2 minus. Right its passport. Filled in are the formula and four neighbours, tetrahedron. Oxidation number, d electrons, gap, spin, strongest constant and one ligand stays have a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

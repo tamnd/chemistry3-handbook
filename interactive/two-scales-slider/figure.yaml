@@ -1,0 +1,46 @@
+# O3, chapter 4. Eleven acids, one at a time: what is left without the proton, and the pKa in water and in DMSO on two rulers. The numbers are those of
+# data/O3/three-scales. The still picture is figs/O3/o3-04-two-scales-slider.py.
+inputs:
+  - key: acid
+    label: {en: "Acid", vi: "Acid"}
+    min: 1
+    max: 11
+    step: 1
+    start: 4
+readout:
+  - key: water
+    label: {en: "pKₐ in water", vi: "pKₐ trong nước"}
+    digits: 1
+  - key: dmso
+    label: {en: "pKₐ in DMSO", vi: "pKₐ trong DMSO"}
+    digits: 1
+  - key: loss
+    label: {en: "Loss from water to DMSO, in units", vi: "Mất đi khi chuyển từ nước sang DMSO, đơn vị"}
+    digits: 1
+say:
+  sharp:
+    en: "The whole minus sits on one small oxygen atom. This anion loses the most when the water molecules are gone."
+    vi: "Toàn bộ điện tích âm nằm trên một nguyên tử oxygen nhỏ. Anion này mất nhiều nhất khi không còn các phân tử nước."
+  shared:
+    en: "The minus is shared, with a second oxygen atom or with a ring. The anion still loses, but less."
+    vi: "Điện tích âm được chia với một nguyên tử oxygen thứ hai hoặc với vòng. Anion vẫn mất, nhưng ít hơn."
+  wide:
+    en: "The minus is spread widely, or it sits on a large sulfur atom. Water did little for this anion, so it has little to lose."
+    vi: "Điện tích âm trải rộng, hoặc nằm trên nguyên tử sulfur lớn. Nước giúp anion này không nhiều, nên nó cũng mất ít."
+  neutral:
+    en: "This acid is a cation. What stays behind has no charge, so there is no anion that could lose its helpers."
+    vi: "Acid này là một cation. Phần còn lại không mang điện, nên không có anion nào để mất đi sự trợ giúp."
+# From the table of the chapter: 29.0 - 15.5 = 13.5, 18.0 - 9.994 = 8.006, 18.0 - 15 = 3.0, 3.8 - 4.603 = -0.803.
+checks:
+  - in: {acid: 1}
+    out: {water: 15.5, dmso: 29.0, loss: 13.5, say: sharp}
+  - in: {acid: 3}
+    out: {water: 12.37, dmso: 23.5, loss: 11.13, say: sharp}
+  - in: {acid: 4}
+    out: {water: 9.994, dmso: 18.0, loss: 8.006, say: shared}
+  - in: {acid: 9}
+    out: {water: 15, dmso: 18.0, loss: 3, say: wide}
+  - in: {acid: 10}
+    out: {water: 9.2, dmso: 10.5, loss: 1.3, say: neutral}
+  - in: {acid: 11}
+    out: {water: 4.603, dmso: 3.8, loss: -0.803, say: neutral}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-02-oxygen-changes-places from figs/O2/o2-02-oxygen-changes-places.py, function places; fig:add-oxygen-places -->
-<metadata id="m3-figure">{"name": "o2-02-oxygen-changes-places", "source": "figs/O2/o2-02-oxygen-changes-places.py", "function": "places", "labels": ["fig:add-oxygen-places"], "sha256": "90f5c6cea709415573eaa92bbcea0c6708a2da9880374b246d9758dc79527e93", "kind": "structure", "alt": "Acetone with a common oxygen atom and water with a heavy one, drawn as a full disc, are in balance with a hydrate that has one common OH group and one heavy OH group. The hydrate is in balance with acetone that has the heavy oxygen atom and common water. Under the hydrate stands: 1 in 500."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-oxygen-changes-places", "source": "figs/O2/o2-02-oxygen-changes-places.py", "function": "places", "labels": ["fig:add-oxygen-places"], "sha256": "3f54f3f651da912fd5f345e1b816a6a39945be4987d6655e0df5c66b8cbe1436", "kind": "structure", "alt": "Acetone with a common oxygen atom and water with a heavy one, drawn as a full disc, are in balance with a hydrate that has one common OH group and one heavy OH group. The hydrate is in balance with acetone that has the heavy oxygen atom and common water. Under the hydrate stands: 1 in 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure i2-10-opening-seven-glasses from figs/I2/i2-10-opening-seven-glasses.py, function opening; fig:stb-opening -->
-<metadata id="m3-figure">{"name": "i2-10-opening-seven-glasses", "source": "figs/I2/i2-10-opening-seven-glasses.py", "function": "opening", "labels": ["fig:stb-opening"], "sha256": "86321d0fb088c27d8c63826a40b85fdff97bce607d0576853fee3705a08fa53f", "kind": "drawing", "alt": "Seven glasses in a row. The liquid goes from a very pale blue on the left over sky blue to a strong blue with violet in it on the right. Below them stand the numbers 0, 0.5, 1.1, 1.6, 2.5, 3.4 and 4.0, the mean number of ammonia molecules for each copper ion."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-opening-seven-glasses", "source": "figs/I2/i2-10-opening-seven-glasses.py", "function": "opening", "labels": ["fig:stb-opening"], "sha256": "5554e0cec6be40073c0a82a04ef9d32d28b2fbdbba83e289c5217b17c62cfbde", "kind": "drawing", "alt": "Seven glasses in a row. The liquid goes from a very pale blue on the left over sky blue to a strong blue with violet in it on the right. Below them stand the numbers 0, 0.5, 1.1, 1.6, 2.5, 3.4 and 4.0, the mean number of ammonia molecules for each copper ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

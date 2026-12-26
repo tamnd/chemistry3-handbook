@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure i2-03-sheet-of-shapes from figs/I2/i2-03-sheet-of-shapes.py, function sheet_of_shapes; fig:cis-sheet -->
-<metadata id="m3-figure">{"name": "i2-03-sheet-of-shapes", "source": "figs/I2/i2-03-sheet-of-shapes.py", "function": "sheet_of_shapes", "labels": ["fig:cis-sheet"], "sha256": "eea9b716f2c1df26a01f4817dda77b8af409ea5127bfa0ab4d5c73e534431677", "kind": "drawing", "alt": "Three outlines to cut out. A net of eight triangles for the octahedron, a net of three squares and two triangles for the prism, and a flat hexagon. The corners have the numbers 1 to 6, and in the nets some numbers come more than once. Full lines are cut and broken lines are folded."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-sheet-of-shapes", "source": "figs/I2/i2-03-sheet-of-shapes.py", "function": "sheet_of_shapes", "labels": ["fig:cis-sheet"], "sha256": "edeed7b2a7fff2c0c38f6160037a00c0a44376fb2ef45453c325bd9de15126c6", "kind": "drawing", "alt": "Three outlines to cut out. A net of eight triangles for the octahedron, a net of three squares and two triangles for the prism, and a flat hexagon. The corners have the numbers 1 to 6, and in the nets some numbers come more than once. Full lines are cut and broken lines are folded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

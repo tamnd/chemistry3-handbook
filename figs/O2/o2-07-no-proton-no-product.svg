@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-07-no-proton-no-product from figs/O2/o2-07-no-proton-no-product.py, function draw; fig:ald-no-proton -->
-<metadata id="m3-figure">{"name": "o2-07-no-proton-no-product", "source": "figs/O2/o2-07-no-proton-no-product.py", "function": "draw", "labels": ["fig:ald-no-proton"], "sha256": "38c2110aa6116c80b2689e444a4a801565f3901c7a9b56849c9807fb7ceb00bb", "kind": "structure", "alt": "Three columns. Above, ethyl acetate, ethyl propanoate and ethyl 2-methylpropanoate. Below, an arrow and the 3-oxo ester of each, with a ring round the carbon atom between the two C=O groups. It has two H atoms in the first, one H atom and a methyl group in the second, and two methyl groups and no H atom in the third."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-no-proton-no-product", "source": "figs/O2/o2-07-no-proton-no-product.py", "function": "draw", "labels": ["fig:ald-no-proton"], "sha256": "0d37a1edd97145db78f22e1598e5222a30f68cee988542cfc702c51cd3ae4f86", "kind": "structure", "alt": "Three columns. Above, ethyl acetate, ethyl propanoate and ethyl 2-methylpropanoate. Below, an arrow and the 3-oxo ester of each, with a ring round the carbon atom between the two C=O groups. It has two H atoms in the first, one H atom and a methyl group in the second, and two methyl groups and no H atom in the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

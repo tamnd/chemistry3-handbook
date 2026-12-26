@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure o1-09-problem-three-e2 from figs/O1/o1-09-problem-three-e2.py, function judge; fig:eli-problem-judge -->
-<metadata id="m3-figure">{"name": "o1-09-problem-three-e2", "source": "figs/O1/o1-09-problem-three-e2.py", "function": "judge", "labels": ["fig:eli-problem-judge"], "sha256": "9cc6721c1373c88812342bac49d623fb861b9acfe8feea55bfb04b7d996ab745", "kind": "drawing", "alt": "Three drawings of 2-bromopropane with ethoxide, each with the products below. A: an arrow from the pair of the oxygen atom to H, one from the C-H bond to the C-C bond, one from the C-Br bond to Br. B: the first arrow goes from H to the oxygen atom; the two others are the same as in A. C: the first two arrows as in A and no third one; in the product the carbon atom with the double bond still holds Br."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-problem-three-e2", "source": "figs/O1/o1-09-problem-three-e2.py", "function": "judge", "labels": ["fig:eli-problem-judge"], "sha256": "942b6645e77c8db5e859f999dfbcb7dc8b24fb8bb55e4cee8e9102fed2d4dfe4", "kind": "drawing", "alt": "Three drawings of 2-bromopropane with ethoxide, each with the products below. A: an arrow from the pair of the oxygen atom to H, one from the C-H bond to the C-C bond, one from the C-Br bond to Br. B: the first arrow goes from H to the oxygen atom; the two others are the same as in A. C: the first two arrows as in A and no third one; in the product the carbon atom with the double bond still holds Br."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -96,7 +96,7 @@ One bromide was free from the beginning, and two more are free at the end. Toget
 
 This salt teaches the most important habit of the chapter. *Read the first number, and then read again.* If the value stands still, you have counted the ions of the salt. If it climbs, you have counted the ions of something that the salt is turning into. The points at the bottom of the valley climb as well. There are two salts with the formula $\ce{[PtCl2(NH3)2]}$ (Chapter 3 tells why). One of them begins at 1.17 and has 21.87 after three hours. Had they measured it only on the next day, the valley would be less deep, and the argument would have been weaker.
 
-How long a salt stays as it is has nothing to do with how well it is held in the end. In this volume those are two different numbers, one with a unit of time and one without. Chapter 7 is about the first.
+How long a salt stays as it is has nothing to do with how well it is held in the end. In this volume those are two different numbers, one with a unit of time and one without. Chapter 12 is about the first.
 
 ## Which salt decides? {#sec:wer-decide}
 

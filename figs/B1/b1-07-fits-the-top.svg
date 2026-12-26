@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b1-07-fits-the-top from figs/B1/b1-07-fits-the-top.py, function draw; fig:enz-fits-top -->
-<metadata id="m3-figure">{"name": "b1-07-fits-the-top", "source": "figs/B1/b1-07-fits-the-top.py", "function": "draw", "labels": ["fig:enz-fits-top"], "sha256": "e500bd61064019e2d8b2764877535203b5c2b51e2dc1035e1ee43d3f65814432", "kind": "graph", "alt": "Two pockets. The left one has a flat floor, and a straight stick fits it without a gap. Below it the profile goes down into a deep valley and then over a top as high as in water, so the climb is longer than that of the grey curve. The right pocket has a bent floor, and a bent stick fits it. Its profile has a shallow valley and a much lower top."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-fits-the-top", "source": "figs/B1/b1-07-fits-the-top.py", "function": "draw", "labels": ["fig:enz-fits-top"], "sha256": "7dd4add44a998202c4347959f479439f6be6d5d27c2ac50bfc5685ced7d0e891", "kind": "graph", "alt": "Two pockets. The left one has a flat floor, and a straight stick fits it without a gap. Below it the profile goes down into a deep valley and then over a top as high as in water, so the climb is longer than that of the grey curve. The right pocket has a bent floor, and a bent stick fits it. Its profile has a shallow valley and a much lower top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

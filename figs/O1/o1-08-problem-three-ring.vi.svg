@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="91.52pt" viewBox="0 0 311.12 91.52">
 <!-- figure o1-08-problem-three-ring from figs/O1/o1-08-problem-three-ring.py, function three_ring; fig:sub-problem-ring -->
-<metadata id="m3-figure">{"name": "o1-08-problem-three-ring", "source": "figs/O1/o1-08-problem-three-ring.py", "function": "three_ring", "labels": ["fig:sub-problem-ring"], "sha256": "ef00b92ec7a1be7e2f95a207b573b765e0edd49d3823a7441ef4c62d512b0065", "kind": "structure", "sidecar": "7bb2b7467cdc010ab1c7d6aba3ffc2dd96009564914e84961264c784bb74cb49", "alt": "Two chlorides. Left, chlorocyclopropane: a ring of three carbon atoms, one of them with chlorine. Right, 2-chloropropane: an open chain of three carbon atoms with chlorine at the middle one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-problem-three-ring", "source": "figs/O1/o1-08-problem-three-ring.py", "function": "three_ring", "labels": ["fig:sub-problem-ring"], "sha256": "35351b034d4b96d32b3244a2bbb89757405db2dbf14cb955cf466c8136a5f9aa", "kind": "structure", "sidecar": "7bb2b7467cdc010ab1c7d6aba3ffc2dd96009564914e84961264c784bb74cb49", "alt": "Two chlorides. Left, chlorocyclopropane: a ring of three carbon atoms, one of them with chlorine. Right, 2-chloropropane: an open chain of three carbon atoms with chlorine at the middle one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

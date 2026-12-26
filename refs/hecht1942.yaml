@@ -1,0 +1,16 @@
+key: hecht1942
+type: article
+authors: [Selig Hecht, Simon Shlaer, Maurice Henri Pirenne]
+title: "Energy, Quanta, and Vision"
+journal: The Journal of General Physiology
+volume: 25
+number: 6
+year: 1942
+pages: 819-840
+doi: 10.1085/jgp.25.6.819
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2142545/"
+accessed: 2026-12-25
+open: true
+note: "How few photons a person can see, and that at this limit the light trembles and not the eye. We read the summary at the head of the paper, and not the paper."
+uses:
+  A3/02: "The smallest flash that an eye can see, 54 to 148 photons, of which at most 5 to 14 are caught."

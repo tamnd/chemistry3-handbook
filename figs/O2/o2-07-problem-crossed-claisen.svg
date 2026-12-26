@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure o2-07-problem-crossed-claisen from figs/O2/o2-07-problem-crossed-claisen.py, function draw; fig:ald-problem-esters -->
-<metadata id="m3-figure">{"name": "o2-07-problem-crossed-claisen", "source": "figs/O2/o2-07-problem-crossed-claisen.py", "function": "draw", "labels": ["fig:ald-problem-esters"], "sha256": "0c94aaa35ed5a82ccf5e35f15643677226c5a5e0912a124d24ddd3392c1671c3", "kind": "structure", "alt": "Four fields with one ethyl ester each. Ethyl acetate, ethyl propanoate and ethyl 2,2-dimethylpropanoate have a ring round the carbon atom beside C=O; this carbon atom carries three methyl groups in the last one. Ethyl formate has only H beside its C=O and no ring."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-problem-crossed-claisen", "source": "figs/O2/o2-07-problem-crossed-claisen.py", "function": "draw", "labels": ["fig:ald-problem-esters"], "sha256": "0ef516fdb470098b4c81e9bf5097276679fd0bc1fb9a38cec75f813c9b3450fb", "kind": "structure", "alt": "Four fields with one ethyl ester each. Ethyl acetate, ethyl propanoate and ethyl 2,2-dimethylpropanoate have a ring round the carbon atom beside C=O; this carbon atom carries three methyl groups in the last one. Ethyl formate has only H beside its C=O and no ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

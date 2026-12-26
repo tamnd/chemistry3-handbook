@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-10-answer-ring-products from figs/O1/o1-10-answer-ring-products.py, function answer; fig:alk-answer-ring -->
-<metadata id="m3-figure">{"name": "o1-10-answer-ring-products", "source": "figs/O1/o1-10-answer-ring-products.py", "function": "answer", "labels": ["fig:alk-answer-ring"], "sha256": "2b7402a889d74459de611bddf930126405ab1cd088949c338f0917688c848a29", "kind": "structure", "alt": "Five products in two rows. HBr: 1-bromo-1-methylcyclohexane, no hand. Water with acid: 1-methylcyclohexan-1-ol, no hand. Bromine: 1,2-dibromo-1-methylcyclohexane, trans. Borane, then peroxide: 2-methylcyclohexan-1-ol, trans. Permanganate: 1-methylcyclohexane-1,2-diol, cis."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-answer-ring-products", "source": "figs/O1/o1-10-answer-ring-products.py", "function": "answer", "labels": ["fig:alk-answer-ring"], "sha256": "c90b7b5371a1386ca61d5b562d756dce5f85cd4cad6959a73c5de2e4e6f0d22d", "kind": "structure", "alt": "Five products in two rows. HBr: 1-bromo-1-methylcyclohexane, no hand. Water with acid: 1-methylcyclohexan-1-ol, no hand. Bromine: 1,2-dibromo-1-methylcyclohexane, trans. Borane, then peroxide: 2-methylcyclohexan-1-ol, trans. Permanganate: 1-methylcyclohexane-1,2-diol, cis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,13 @@
+key: greenlandice2008
+type: web
+title: "Greenland Ice Core ACT2 Toxic Heavy Metals Data"
+authors: [Joseph R. McConnell, Ross Edwards]
+publisher: "NOAA National Centers for Environmental Information"
+year: 2008
+doi: 10.25921/mrxw-zr73
+url: https://www.ncei.noaa.gov/pub/data/paleo/icecore/greenland/act2metals2008.txt
+accessed: 2026-12-24
+open: true
+note: "The terms ask for the citation of the paper, of the data set and of the day of reading."
+uses:
+  E2/10: "The lead in the ice of Greenland, one value for each year from 1772 to 2002."

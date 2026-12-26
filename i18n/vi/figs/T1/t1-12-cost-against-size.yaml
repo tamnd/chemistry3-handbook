@@ -1,0 +1,5 @@
+"size": "cỡ"
+"cost": "chi phí"
+"size, powers of ten": "cỡ, luỹ thừa của mười"
+"cost, powers of ten": "chi phí, luỹ thừa của mười"
+"Two graphs of cost against size, both measured in units of the first plant. On the left, with equal steps, the curve with the exponent 0.6 rises and gets flatter; it passes 1.52 at the size 2 and 3.98 at the size 10. On the right, with powers of ten from 1 to 100 on both axes, the same rule is a straight line. A pale band from the exponent 0.4 to 0.8 lies round it in both.": "Hai đồ thị của chi phí theo cỡ, cả hai đều tính theo nhà máy đầu tiên. Bên trái, các bước bằng nhau, đường cong với số mũ 0,6 đi lên và ngày càng thoải; nó đi qua 1,52 ở cỡ 2 và 3,98 ở cỡ 10. Bên phải, hai trục đều có thang luỹ thừa của mười từ 1 đến 100, cũng quy tắc ấy là một đường thẳng. Trong cả hai hình có một dải màu nhạt từ số mũ 0,4 đến 0,8 nằm quanh đường đó."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-07-cut-the-aldol from figs/O2/o2-07-cut-the-aldol.py, function draw; fig:ald-cut-aldol -->
-<metadata id="m3-figure">{"name": "o2-07-cut-the-aldol", "source": "figs/O2/o2-07-cut-the-aldol.py", "function": "draw", "labels": ["fig:ald-cut-aldol"], "sha256": "aecb65e400b743796ace09494f7d318c27a08b2915b493c72eedd8189f39c674", "kind": "structure", "alt": "Left, 3-hydroxypentanal with the letters alpha and beta at the two carbon atoms next to CHO; a dashed line cuts the bond between them. The side with the OH is blue and the side with CHO is orange. Right of an open double arrow stand propanal in blue, the taker, and ethanal in orange, the giver."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-cut-the-aldol", "source": "figs/O2/o2-07-cut-the-aldol.py", "function": "draw", "labels": ["fig:ald-cut-aldol"], "sha256": "5b3d40ff59023dfbae5cd36a94a5ba6d3b1f97389f0511fd70ee5a8a405c08a0", "kind": "structure", "alt": "Left, 3-hydroxypentanal with the letters alpha and beta at the two carbon atoms next to CHO; a dashed line cuts the bond between them. The side with the OH is blue and the side with CHO is orange. Right of an open double arrow stand propanal in blue, the taker, and ethanal in orange, the giver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

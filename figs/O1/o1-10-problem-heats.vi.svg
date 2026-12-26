@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure o1-10-problem-heats from figs/O1/o1-10-problem-heats.py, function heats; fig:alk-problem-heats -->
-<metadata id="m3-figure">{"name": "o1-10-problem-heats", "source": "figs/O1/o1-10-problem-heats.py", "function": "heats", "labels": ["fig:alk-problem-heats"], "sha256": "eca510026b1cf7e05e2d71924a424c5741c0171b8795522d8995a98cb7f3ece4", "kind": "graph", "sidecar": "f4314d04570e1a0de30014a1c0c67ded35850fbe743e42fe9523233f2c654edc", "alt": "A scale from 106 to 140 kilojoules per mole with one row for each number of alkyl groups. None: ethene 136.4. One: propene 125.1 and but-1-ene 125.0, one mark on the other. Two: (Z)-but-2-ene 117.9, 2-methylpropene 116.3 and (E)-but-2-ene 114.8. Three: empty. Four: 2,3-dimethylbut-2-ene 107.5. A dashed line with a question mark goes through all rows at 118.6."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-problem-heats", "source": "figs/O1/o1-10-problem-heats.py", "function": "heats", "labels": ["fig:alk-problem-heats"], "sha256": "b1fcad0750eb2216fc7670f2abc7cb7fe027f38da662ce21f3cb374a08536414", "kind": "graph", "sidecar": "f4314d04570e1a0de30014a1c0c67ded35850fbe743e42fe9523233f2c654edc", "alt": "A scale from 106 to 140 kilojoules per mole with one row for each number of alkyl groups. None: ethene 136.4. One: propene 125.1 and but-1-ene 125.0, one mark on the other. Two: (Z)-but-2-ene 117.9, 2-methylpropene 116.3 and (E)-but-2-ene 114.8. Three: empty. Four: 2,3-dimethylbut-2-ene 107.5. A dashed line with a question mark goes through all rows at 118.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

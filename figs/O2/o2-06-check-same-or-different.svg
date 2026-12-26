@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o2-06-check-same-or-different from figs/O2/o2-06-check-same-or-different.py, function pairs; fig:alp-check-same -->
-<metadata id="m3-figure">{"name": "o2-06-check-same-or-different", "source": "figs/O2/o2-06-check-same-or-different.py", "function": "pairs", "labels": ["fig:alp-check-same"], "sha256": "ad9ccb227c9be6e423de5d7f460342348d60fb195a7d3d3df438ed6342e00987", "kind": "drawing", "alt": "Four fields with two drawings each and a question mark between them. A: a methyl group with C=O and O minus, the double bond once up and once to the right. B: acetone, and the same skeleton with C=C and OH. C: acetone, and a chain of three carbon atoms with CHO at the end. D: a chain of five carbon atoms with two oxygen atoms, the minus once on the left one and once on the right one."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-check-same-or-different", "source": "figs/O2/o2-06-check-same-or-different.py", "function": "pairs", "labels": ["fig:alp-check-same"], "sha256": "153c040c6aced5210554cc7f5d211ec6da6bc28d06b8ae5020820fd9897d49e8", "kind": "drawing", "alt": "Four fields with two drawings each and a question mark between them. A: a methyl group with C=O and O minus, the double bond once up and once to the right. B: acetone, and the same skeleton with C=C and OH. C: acetone, and a chain of three carbon atoms with CHO at the end. D: a chain of five carbon atoms with two oxygen atoms, the minus once on the left one and once on the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

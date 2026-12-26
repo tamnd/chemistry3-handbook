@@ -1,0 +1,47 @@
+# F6, chapter 12. Six moments of the ammonia works on the Rhine, after the history pages of the firm. The dates are those of the chapter.
+# Both roads have the same width: no source that we read gives the two shares. The still picture is figs/F6/f6-12-two-roads-by-year.py.
+inputs:
+  - key: step
+    label: {en: "Moment", vi: "Thời điểm"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: works
+    label: {en: "Ammonia works that run", vi: "Số nhà máy amoniac đang chạy"}
+    unit: ""
+    digits: 0
+say:
+  s1:
+    en: "September 1913. The works at Oppau starts. All of its ammonia becomes fertiliser."
+    vi: "Tháng 9 năm 1913. Nhà máy ở Oppau bắt đầu chạy. Toàn bộ amoniac của nó trở thành phân bón."
+  s2:
+    en: "September 1914. The war is a few weeks old. Bosch promises saltpetre to the High Command."
+    vi: "Tháng 9 năm 1914. Chiến tranh mới được vài tuần. Bosch hứa cung cấp diêm tiêu cho Bộ Tư lệnh Tối cao."
+  s3:
+    en: "May 1915. The plant for saltpetre runs. Now there are two roads, and we do not know how much went on each of them."
+    vi: "Tháng 5 năm 1915. Xưởng diêm tiêu hoạt động. Giờ có hai con đường, và chúng ta không biết bao nhiêu đã đi theo mỗi đường."
+  s4:
+    en: "1916. A second works, at Leuna, begins to run."
+    vi: "Năm 1916. Nhà máy thứ hai, ở Leuna, bắt đầu chạy."
+  s5:
+    en: "November 1918. The war ends. The two works are still there."
+    vi: "Tháng 11 năm 1918. Chiến tranh kết thúc. Hai nhà máy vẫn còn đó."
+  s6:
+    en: "November 1919. France had wanted to close the works, as places of arms. After long talks they may go on."
+    vi: "Tháng 11 năm 1919. Pháp từng muốn đóng cửa hai nhà máy vì coi đó là nơi làm vũ khí. Sau những cuộc đàm phán dài, chúng được phép tiếp tục."
+# Counted by hand from the dates in the chapter.
+checks:
+  - in: {step: 1}
+    out: {works: 1, say: s1}
+  - in: {step: 2}
+    out: {works: 1, say: s2}
+  - in: {step: 3}
+    out: {works: 1, say: s3}
+  - in: {step: 4}
+    out: {works: 2, say: s4}
+  - in: {step: 5}
+    out: {works: 2, say: s5}
+  - in: {step: 6}
+    out: {works: 2, say: s6}

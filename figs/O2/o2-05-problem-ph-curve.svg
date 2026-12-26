@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure o2-05-problem-ph-curve from figs/O2/o2-05-problem-ph-curve.py, function curve; fig:acy-problem-curve -->
-<metadata id="m3-figure">{"name": "o2-05-problem-ph-curve", "source": "figs/O2/o2-05-problem-ph-curve.py", "function": "curve", "labels": ["fig:acy-problem-curve"], "sha256": "b3b686ef06a6550859500d1767e59b82f36bace2bfcb1bb65e0c43485c831aee", "kind": "graph", "alt": "A curve of the logarithm of the constant of hydrolysis against the pH, with a fine grid. It starts near minus 3.9 at pH 0, goes through minus 4.9 at pH 1, is flat near minus 6.9 between pH 4 and pH 5, goes through minus 4 at pH 9 and reaches plus 1 at pH 14."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-problem-ph-curve", "source": "figs/O2/o2-05-problem-ph-curve.py", "function": "curve", "labels": ["fig:acy-problem-curve"], "sha256": "eb3668355c100936bd51e2d7a219e1c52759b4fcfcc00e2a8b4c9f0cbffa800e", "kind": "graph", "alt": "A curve of the logarithm of the constant of hydrolysis against the pH, with a fine grid. It starts near minus 3.9 at pH 0, goes through minus 4.9 at pH 1, is flat near minus 6.9 between pH 4 and pH 5, goes through minus 4 at pH 9 and reaches plus 1 at pH 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

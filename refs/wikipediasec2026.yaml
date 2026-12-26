@@ -1,0 +1,11 @@
+key: wikipediasec2026
+type: web
+title: "Size-exclusion chromatography"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Size-exclusion_chromatography
+accessed: 2026-12-24
+open: true
+note: Lathe and Ruthven 1955 with starch, Porath and Flodin 1959 with dextran gels, Moore 1964 with crosslinked polystyrene.
+uses:
+  M1/03: "Who found the method, and in which order."

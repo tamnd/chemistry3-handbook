@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure i2-10-row-with-many-ligands from figs/I2/i2-10-row-with-many-ligands.py, function many; fig:stb-many -->
-<metadata id="m3-figure">{"name": "i2-10-row-with-many-ligands", "source": "figs/I2/i2-10-row-with-many-ligands.py", "function": "many", "labels": ["fig:stb-many"], "sha256": "06edc50ef0ff732f327b76f921ac3486fe951fd04d138d60aa638fe78abc6bfe", "kind": "graph", "alt": "Seven curves over the six metals. NTA, salicylate, citrate, glutamate and glycine climb to copper and fall to zinc. Sulfate and acetate stay between 1.4 and 2.4. The curve of glutamate has a gap at iron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-row-with-many-ligands", "source": "figs/I2/i2-10-row-with-many-ligands.py", "function": "many", "labels": ["fig:stb-many"], "sha256": "fac12c5a0d956edac0cb4b2b73bc8b2452c37cfe0ec6e157de58236640c75ec5", "kind": "graph", "alt": "Seven curves over the six metals. NTA, salicylate, citrate, glutamate and glycine climb to copper and fall to zinc. Sulfate and acetate stay between 1.4 and 2.4. The curve of glutamate has a gap at iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

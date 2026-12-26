@@ -1,0 +1,15 @@
+key: carbonell2005
+type: article
+authors: [T. Carbonell, E. Freire]
+title: "Binding thermodynamics of statins to HMG-CoA reductase"
+journal: Biochemistry
+volume: 44
+number: 35
+year: 2005
+pages: "11741-11748"
+doi: 10.1021/bi050905v
+accessed: 2026-12-24
+open: false
+note: "We read the abstract only. The constants of five statins lie between 2 and 250 nmol/L."
+uses:
+  B1/09: "The bar in the picture of three pairs."

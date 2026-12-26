@@ -1,0 +1,46 @@
+# O3, chapter 5. A bromide in 80 % ethanol opens to a cation, and chloride catches a part of the cations. The half point is k2 / k-1 of
+# the cation with two p-methoxy groups, from figs/O3/_o3_numbers.py. The second slider is invented: a trap that also attacks the bromide
+# itself. The still picture is figs/O3/o3-05-rate-same-product-new.py.
+inputs:
+  - key: c
+    label: {en: "Chloride, the trap", vi: "Nồng độ chloride, chất bẫy"}
+    unit: "mol/L"
+    min: 0
+    max: 0.05
+    step: 0.001
+    start: 0.008
+  - key: s
+    label: {en: "How strongly the trap also attacks the bromide itself (0 = not at all; invented)", vi: "Chất bẫy còn tấn công thẳng vào bromide mạnh đến đâu (0 = không hề; số tự đặt)"}
+    unit: "L/mol"
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+readout:
+  - key: rate
+    label: {en: "Speed of the bromide, without a trap = 100", vi: "Tốc độ mất bromide, khi không có bẫy = 100"}
+    unit: "%"
+    digits: 0
+  - key: caught
+    label: {en: "Share of the product that carries chloride", vi: "Phần sản phẩm mang chloride"}
+    unit: "%"
+    digits: 0
+say:
+  empty:
+    en: "No trap yet. Every cation meets the solvent."
+    vi: "Chưa có chất bẫy. Mọi cation đều gặp dung môi."
+  hidden:
+    en: "The speed stays and the product changes. So the trap met something that was no longer the bromide and not yet a product."
+    vi: "Tốc độ giữ nguyên còn sản phẩm thay đổi. Vậy chất bẫy đã gặp một thứ không còn là bromide mà cũng chưa là sản phẩm."
+  touched:
+    en: "The speed goes up as well. Part of the new product comes from the bromide itself, and it says nothing about a cation."
+    vi: "Tốc độ cũng tăng. Một phần sản phẩm mới sinh ra thẳng từ bromide, và phần đó không nói gì về cation."
+checks:
+  - in: {c: 0, s: 0}
+    out: {rate: 100, caught: 0, say: empty}
+  - in: {c: 0.008, s: 0}
+    out: {rate: 100, caught: 51.44389417991, say: hidden}
+  - in: {c: 0.05, s: 0}
+    out: {rate: 100, caught: 86.8795807644, say: hidden}
+  - in: {c: 0.05, s: 20}
+    out: {rate: 200, caught: 93.4397903822, say: touched}

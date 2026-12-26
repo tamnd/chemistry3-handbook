@@ -1,0 +1,11 @@
+key: webbookpropanal2026
+type: web
+title: "Propanal, and 2-propen-1-ol"
+publisher: NIST Chemistry WebBook, SRD 69
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C123386&Mask=1
+accessed: 2026-12-24
+open: true
+note: "Heats of formation of the gases: propanal -188.7 kJ/mol, with an error of 0.75; 2-propen-1-ol (page C107186) -123.6 kJ/mol, with an error of 1.5."
+uses:
+  O2/08: "The table in Section 8.2."

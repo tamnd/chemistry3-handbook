@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure f5-07-three-windows from figs/F5/f5-07-window.py, function windows; fig:fou-three-windows -->
-<metadata id="m3-figure">{"name": "f5-07-three-windows", "source": "figs/F5/f5-07-window.py", "function": "windows", "labels": ["fig:fou-three-windows"], "sha256": "a382245853fc94606145e05b38bf5064a9c9ca279c701d1871f909fd4acd6fed", "kind": "graph", "sidecar": "2e552928245cce337fc7591a5c00eb068467f81dc83953264292d8fbbadef889", "alt": "Three columns, box, triangle and Hann. Above, the weights from minus L to L: a rectangle, a triangle and a soft hill. Below, the line that each makes: narrow with large feet, wider with small feet, widest with hardly any feet."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-three-windows", "source": "figs/F5/f5-07-window.py", "function": "windows", "labels": ["fig:fou-three-windows"], "sha256": "b781279505b59e1d163e2917a919d0c43955a127982f5cc663e9aaf27040cab4", "kind": "graph", "sidecar": "2e552928245cce337fc7591a5c00eb068467f81dc83953264292d8fbbadef889", "alt": "Three columns, box, triangle and Hann. Above, the weights from minus L to L: a rectangle, a triangle and a soft hill. Below, the line that each makes: narrow with large feet, wider with small feet, widest with hardly any feet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

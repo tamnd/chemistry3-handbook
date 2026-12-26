@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="123.92pt" viewBox="0 0 386.72 123.92">
 <!-- figure i2-09-check-oxygen-or-sulfur from figs/I2/i2-09-check-oxygen-or-sulfur.py, function cysteine; fig:hsb-check-cysteine -->
-<metadata id="m3-figure">{"name": "i2-09-check-oxygen-or-sulfur", "source": "figs/I2/i2-09-check-oxygen-or-sulfur.py", "function": "cysteine", "labels": ["fig:hsb-check-cysteine"], "sha256": "9a8c349487c33ff4b43a268dc95bf05881c799c47aa4c5376376f3044808ead0", "kind": "drawing", "alt": "The molecule cysteine. A ring marks the sulfur atom with its hydrogen, another the nitrogen atom, a third the acid group with two oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-check-oxygen-or-sulfur", "source": "figs/I2/i2-09-check-oxygen-or-sulfur.py", "function": "cysteine", "labels": ["fig:hsb-check-cysteine"], "sha256": "c89fb0cd307a555403af4d5716893d32f4384344bc62784b68add552da5a630e", "kind": "drawing", "alt": "The molecule cysteine. A ring marks the sulfur atom with its hydrogen, another the nitrogen atom, a third the acid group with two oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

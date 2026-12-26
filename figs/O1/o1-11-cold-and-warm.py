@@ -1,11 +1,11 @@
-"""O1, Chapter 11, fig:cjg-cold-and-warm. The shares of the two products at four temperatures, from two open textbooks."""
+"""O1, Chapter 11, fig:cjg-cold-and-warm. The shares of the two products at four temperatures, from two books."""
 
 from _o1_11 import FAR, NEAR, SHARES_A, SHARES_B, page, tint, words
 
 from chb.figlib import FULL, figure
 
 H = 2.5
-ROWS = [(-15, "W", SHARES_B), (0, "M", SHARES_A), (0, "W", SHARES_B), (40, "M, W", SHARES_A), (60, "W", SHARES_B)]
+ROWS = [(-15, "W", SHARES_B), (0, "E", SHARES_A), (0, "W", SHARES_B), (40, "E, W", SHARES_A), (60, "W", SHARES_B)]
 assert SHARES_A[40] == SHARES_B[40]
 
 

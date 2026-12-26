@@ -1,0 +1,40 @@
+# O3, chapter 9. The two shapes of N-methylpiperidine, to turn. The ring is an ideal chair with bonds of 1.50 angstroms, N-CH3 is 1.46 and C-H is 1.09
+# angstroms, and all angles are those of a tetrahedron. The still picture is figs/O3/o3-09-amine-two-shapes.py.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape, A (1) or B (2)", vi: "Dạng, A (1) hay B (2)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: near
+    label: {en: "From the methyl carbon to the nearest H of the ring", vi: "Từ carbon của methyl đến H gần nhất của vòng"}
+    unit: "Å"
+    digits: 2
+say:
+  outward:
+    en: "The methyl group points outward and has more room. The lone pair is upright. This is the common shape."
+    vi: "Nhóm methyl hướng ra ngoài và có nhiều chỗ hơn. Cặp electron tự do đứng. Đây là dạng phổ biến."
+  upright:
+    en: "The methyl group is upright. Two upright H atoms of the ring stand close beside it. The lone pair points outward."
+    vi: "Nhóm methyl đứng. Hai nguyên tử H đứng của vòng ở sát bên nó. Cặp electron tự do hướng ra ngoài."
+# From the program of the still picture: 2.6568 and 2.4773 angstroms.
+checks:
+  - in: {shape: 1, turn: -30, tilt: 15}
+    out: {near: 2.65683395542, say: outward}
+  - in: {shape: 2, turn: 90, tilt: -90}
+    out: {near: 2.47727673061, say: upright}

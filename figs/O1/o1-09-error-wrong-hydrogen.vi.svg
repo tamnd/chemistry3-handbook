@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.3pt" height="136.87pt" viewBox="0 0 292.3 136.87">
 <!-- figure o1-09-error-wrong-hydrogen from figs/O1/o1-09-error-wrong-hydrogen.py, function wrong_hydrogen; fig:eli-wrong-hydrogen -->
-<metadata id="m3-figure">{"name": "o1-09-error-wrong-hydrogen", "source": "figs/O1/o1-09-error-wrong-hydrogen.py", "function": "wrong_hydrogen", "labels": ["fig:eli-wrong-hydrogen"], "sha256": "5629b8fda0ec2d08060bd3b35b1ca4dbc8fdca0e40a115b9a2215f7f61555372", "kind": "drawing", "sidecar": "787a1051e406b75242e42f666ddeb6044e5b035a2ee931e7b11b2938aeef178f", "alt": "2-Bromopropane two times. Left, with a cross: the hydrogen atom of the carbon atom with bromine is marked, and an arrow from its bond ends at a question mark. Right, with a check mark: a hydrogen atom of the methyl group beside it is marked, and an arrow from its bond goes to the bond between the two carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-error-wrong-hydrogen", "source": "figs/O1/o1-09-error-wrong-hydrogen.py", "function": "wrong_hydrogen", "labels": ["fig:eli-wrong-hydrogen"], "sha256": "e0c0f4e6b7df7952abd40dd21a4dd8c8a2a2d7dad6b06ea646a6c4c8af394aea", "kind": "drawing", "sidecar": "787a1051e406b75242e42f666ddeb6044e5b035a2ee931e7b11b2938aeef178f", "alt": "2-Bromopropane two times. Left, with a cross: the hydrogen atom of the carbon atom with bromine is marked, and an arrow from its bond ends at a question mark. Right, with a check mark: a hydrogen atom of the methyl group beside it is marked, and an arrow from its bond goes to the bond between the two carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

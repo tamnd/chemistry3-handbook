@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s2-03-problem-which-pot from figs/S2/s2-03-problem-which-pot.py, function problem_which_pot; fig:bck-problem-which-pot -->
-<metadata id="m3-figure">{"name": "s2-03-problem-which-pot", "source": "figs/S2/s2-03-problem-which-pot.py", "function": "problem_which_pot", "labels": ["fig:bck-problem-which-pot"], "sha256": "ecd0fc22d952ac3930c2d1b82d9618dd8a92ad9319fa7be8df07bd9b1a65dddf", "kind": "drawing", "sidecar": "a241ea267b9ebdbbc50c8bc8307af8e88305da37e04ca33c0c2a25aa3158e7d0", "alt": "Upper row, empty clear pots: A is a round bowl, B is a long box, C is a thin high cup, D is a pan like a heart. Lower row, ice: 1 is long, 2 is a heart, 3 is round, 4 is thin and high."}</metadata>
+<metadata id="m3-figure">{"name": "s2-03-problem-which-pot", "source": "figs/S2/s2-03-problem-which-pot.py", "function": "problem_which_pot", "labels": ["fig:bck-problem-which-pot"], "sha256": "ecd0fc22d952ac3930c2d1b82d9618dd8a92ad9319fa7be8df07bd9b1a65dddf", "kind": "drawing", "sidecar": "abcf20f14d7cb4deadfd36b2f5f4ac7b7651ca58bfe8b82a5ad332cbdc59d4cd", "alt": "Upper row, empty clear pots: A is a round bowl, B is a long box, C is a thin high cup, D is a pan like a heart. Lower row, ice: 1 is long, 2 is a heart, 3 is round, 4 is thin and high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

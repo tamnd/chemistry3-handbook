@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure i2-01-luteo-in-space from figs/I2/i2-01-luteo-in-space.py, function luteo_in_space; fig:wer-luteo -->
-<metadata id="m3-figure">{"name": "i2-01-luteo-in-space", "source": "figs/I2/i2-01-luteo-in-space.py", "function": "luteo_in_space", "labels": ["fig:wer-luteo"], "sha256": "5806f8f527a8d3f06291277df45629f751ee1a6e112d255665fe9fa4d437485a", "kind": "molecule-3d", "sidecar": "36e568f0ee0d5b05102899168c64d84c9795ce311386d2871cdab12905083d90", "alt": "A cobalt with six nitrogen atoms round it in space: above, below, and four in a ring. Beside it a table of the distances: 195.5 pm for the two above and below, 195.9 pm and 198.3 pm for the two pairs of the ring. The next atom that is not hydrogen is a chlorine at 431 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-luteo-in-space", "source": "figs/I2/i2-01-luteo-in-space.py", "function": "luteo_in_space", "labels": ["fig:wer-luteo"], "sha256": "d012acced83cd584ca49355e094db75686c80900eca8294dcdb07f52abd39c8b", "kind": "molecule-3d", "sidecar": "36e568f0ee0d5b05102899168c64d84c9795ce311386d2871cdab12905083d90", "alt": "A cobalt with six nitrogen atoms round it in space: above, below, and four in a ring. Beside it a table of the distances: 195.5 pm for the two above and below, 195.9 pm and 198.3 pm for the two pairs of the ring. The next atom that is not hydrogen is a chlorine at 431 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

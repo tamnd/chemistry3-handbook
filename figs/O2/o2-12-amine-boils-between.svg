@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-12-amine-boils-between from figs/O2/o2-12-amine-boils-between.py, function boils; fig:amn-boils-between -->
-<metadata id="m3-figure">{"name": "o2-12-amine-boils-between", "source": "figs/O2/o2-12-amine-boils-between.py", "function": "boils", "labels": ["fig:amn-boils-between"], "sha256": "adce9f2b67828dab74e75662ec4f405827b69c4bbf737da894917b305e2a0a69", "kind": "graph", "alt": "Two rows of dots over one axis of temperature in °C. First row: butane at 0, propan-1-amine at 49 and propan-1-ol at 97. Second row: pentane at 36, butan-1-amine at 78 and butan-1-ol at 117. An open dot above the rows is trimethylamine at 2, straight above butane."}</metadata>
+<metadata id="m3-figure">{"name": "o2-12-amine-boils-between", "source": "figs/O2/o2-12-amine-boils-between.py", "function": "boils", "labels": ["fig:amn-boils-between"], "sha256": "a7a5864f5d99bc054b45ab35b362172faae3dd729b087da66bfb9978800f5853", "kind": "graph", "alt": "Two rows of dots over one axis of temperature in °C. First row: butane at 0, propan-1-amine at 49 and propan-1-ol at 97. Second row: pentane at 36, butan-1-amine at 78 and butan-1-ol at 117. An open dot above the rows is trimethylamine at 2, straight above butane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-14-problem-way-in-the-map from figs/O1/o1-14-problem-way-in-the-map.py, function problem_way; fig:map-problem-way -->
-<metadata id="m3-figure">{"name": "o1-14-problem-way-in-the-map", "source": "figs/O1/o1-14-problem-way-in-the-map.py", "function": "problem_way", "labels": ["fig:map-problem-way"], "sha256": "5bc7eec4b094a64f03a385b030b196dc5e83f4bae3159c4a11e01d8805d67b74", "kind": "drawing", "sidecar": "0dcea0c7a34e54b16c0f0eaf1d1b3e960e10498ff70c6e309dfc8dd13d956603", "alt": "A way with four arrows. The first molecule is 2-methylpropane, and after it come four empty boxes. The arrows have the numbers 1, 11, 6 and 24."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-problem-way-in-the-map", "source": "figs/O1/o1-14-problem-way-in-the-map.py", "function": "problem_way", "labels": ["fig:map-problem-way"], "sha256": "929e62f9b3cd6051599098b2b9426d1b06971460b69c3519440de33bc2b101e1", "kind": "drawing", "sidecar": "0dcea0c7a34e54b16c0f0eaf1d1b3e960e10498ff70c6e309dfc8dd13d956603", "alt": "A way with four arrows. The first molecule is 2-methylpropane, and after it come four empty boxes. The arrows have the numbers 1, 11, 6 and 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

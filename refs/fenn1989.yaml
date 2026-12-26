@@ -1,0 +1,14 @@
+key: fenn1989
+type: article
+authors: [John B. Fenn, Matthias Mann, Chin Kai Meng, Shek Fu Wong, Craige M. Whitehouse]
+title: "Electrospray ionization for mass spectrometry of large biomolecules"
+journal: Science
+volume: 246
+number: 4926
+year: 1989
+pages: "64-71"
+doi: 10.1126/science.2675315
+open: false
+note: "Only the abstract was read."
+uses:
+  B1/13: "Proteins up to 130,000 g/mol weighed from a spray."

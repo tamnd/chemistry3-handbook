@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure s14-10-four-families from figs/S14/s14-10-four-families.py, function families; fig:ice-four-families -->
-<metadata id="m3-figure">{"name": "s14-10-four-families", "source": "figs/S14/s14-10-four-families.py", "function": "families", "labels": ["fig:ice-four-families"], "sha256": "cd65c6881dd46669ee068f9e10c0e329d07577920d99285b8be534bdbbe7ed4c", "kind": "graph", "sidecar": "bbf5f35ac885702a14a2848f8d97ec2a11fc15c6594a142b79a4b4fd3b9ee601", "alt": "A graph of the boiling points of sixteen molecules. The rows 2 to 5 of the periodic table go to the right. The line of carbon climbs all the way, from CH4 at -161 °C to SnH4 at -52. The lines of nitrogen, oxygen and fluorine climb from row 3 to row 5, but in row 2 they turn up: NH3 at -33, HF at 20, H2O at 100 °C."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-four-families", "source": "figs/S14/s14-10-four-families.py", "function": "families", "labels": ["fig:ice-four-families"], "sha256": "cd65c6881dd46669ee068f9e10c0e329d07577920d99285b8be534bdbbe7ed4c", "kind": "graph", "sidecar": "9c80eb7f2598a49e940f591f028e39335381cf377f0acbd81623d0c488131bdc", "alt": "A graph of the boiling points of sixteen molecules. The rows 2 to 5 of the periodic table go to the right. The line of carbon climbs all the way, from CH4 at -161 °C to SnH4 at -52. The lines of nitrogen, oxygen and fluorine climb from row 3 to row 5, but in row 2 they turn up: NH3 at -33, HF at 20, H2O at 100 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

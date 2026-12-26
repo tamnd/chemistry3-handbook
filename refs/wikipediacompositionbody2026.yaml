@@ -9,3 +9,4 @@ open: true
 note: "Table of the elements by mass and by atoms."
 uses:
   B1/01: "Atoms of the human body."
+  F6/12: "Nitrogen in a body of 70 kg."

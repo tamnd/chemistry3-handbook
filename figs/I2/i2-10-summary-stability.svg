@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-10-summary-stability from figs/I2/i2-10-summary-stability.py, function summary; fig:stb-summary -->
-<metadata id="m3-figure">{"name": "i2-10-summary-stability", "source": "figs/I2/i2-10-summary-stability.py", "function": "summary", "labels": ["fig:stb-summary"], "sha256": "9d47530933b151dc6d57744e8ec4b8b261e6e1218428f5253e88964ec4102301", "kind": "drawing", "alt": "Four boxes with arrows between them. The steps give the sums, the sums and the free ligand give the shares, the shares give the mean number, and the mean number together with the amounts gives the free ligand back."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-summary-stability", "source": "figs/I2/i2-10-summary-stability.py", "function": "summary", "labels": ["fig:stb-summary"], "sha256": "f51ca4ed3360a77e782568bf79d3e4535d81ade95069cc9502cd8cee3e94b10d", "kind": "drawing", "alt": "Four boxes with arrows between them. The steps give the sums, the sums and the free ligand give the shares, the shares give the mean number, and the mean number together with the amounts gives the free ligand back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ inputs:
     start: 5
 readout:
   - key: tau
-    label: {en: "Mean time, volume over flow", vi: "Thời gian trung bình, thể tích chia cho dòng"}
+    label: {en: "Mean time, volume over flow", vi: "Thời gian lưu trung bình, thể tích chia cho dòng"}
     unit: "min"
     digits: 1
   - key: left
@@ -29,13 +29,13 @@ readout:
 say:
   fast:
     en: "After 60 minutes 5 percent or less is left. Three mean times or more have passed."
-    vi: "Sau 60 phút còn 5 phần trăm hoặc ít hơn. Đã qua ít nhất ba lần thời gian trung bình."
+    vi: "Sau 60 phút còn 5 phần trăm hoặc ít hơn. Đã qua ít nhất ba lần thời gian lưu trung bình."
   middle:
     en: "After 60 minutes at least one mean time has passed, but not yet three. At most 37 percent of the salt is left."
-    vi: "Sau 60 phút đã qua ít nhất một lần thời gian trung bình, nhưng chưa đủ ba lần. Muối còn lại nhiều nhất 37 phần trăm."
+    vi: "Sau 60 phút đã qua ít nhất một lần thời gian lưu trung bình, nhưng chưa đủ ba lần. Muối còn lại nhiều nhất 37 phần trăm."
   slow:
     en: "Sixty minutes are less than one mean time. More than 37 percent of the salt is still in the tank."
-    vi: "Sáu mươi phút ngắn hơn một lần thời gian trung bình. Hơn 37 phần trăm muối vẫn còn trong bể."
+    vi: "Sáu mươi phút ngắn hơn một lần thời gian lưu trung bình. Hơn 37 phần trăm muối vẫn còn trong bể."
 # By hand: 100/5 = 20 min, exp(-3) = 0.0497871, and ln 20 = 2.9957323, so 299.57 L. 400/1 = 400 min, exp(-0.15) = 0.8607080.
 # 50/20 = 2.5 min, exp(-24) = 3.8e-11. 200/10 = 20 min again: twice of both, the same curve and twice the water.
 checks:

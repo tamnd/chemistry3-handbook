@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure b1-07-lab-apple-plates from figs/B1/b1-07-lab-apple-plates.py, function draw; fig:enz-lab-plates -->
-<metadata id="m3-figure">{"name": "b1-07-lab-apple-plates", "source": "figs/B1/b1-07-lab-apple-plates.py", "function": "draw", "labels": ["fig:enz-lab-plates"], "sha256": "c33d552d66a19a09d1429faed5dac5835cac0b6ddba76d1e22f6a00ab4dcb661", "kind": "drawing", "alt": "Five round white plates in a row with the letters A to E, each with one pale slice of apple. A, plain, takes nothing away. B lies in vinegar, which takes away the right pH. C has grains of salt on it, and what it takes away is not clear. D has a film of oil, which takes away some of the oxygen. E was in warm water, which perhaps takes away the fold."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-lab-apple-plates", "source": "figs/B1/b1-07-lab-apple-plates.py", "function": "draw", "labels": ["fig:enz-lab-plates"], "sha256": "f8e8e39324b40a2dfe6f2fa868f939ba02dfd0024ab6cff69a0edee2ace5e57d", "kind": "drawing", "alt": "Five round white plates in a row with the letters A to E, each with one pale slice of apple. A, plain, takes nothing away. B lies in vinegar, which takes away the right pH. C has grains of salt on it, and what it takes away is not clear. D has a film of oil, which takes away some of the oxygen. E was in warm water, which perhaps takes away the fold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure f5-07-opening-wavy-line from figs/F5/f5-07-opening.py, function opening; fig:fou-opening -->
-<metadata id="m3-figure">{"name": "f5-07-opening-wavy-line", "source": "figs/F5/f5-07-opening.py", "function": "opening", "labels": ["fig:fou-opening"], "sha256": "ce79f342ebdab04085bbda395f594f7d626a0f945fa0cf29c590ee43a880454f", "kind": "graph", "sidecar": "0bd2ba7f0ad02516341cf29e2f7cd57452f0db8c5251f104c13aa454d50fc0e5", "alt": "Above, a record of 1024 readings against the path difference from minus 648 to 648 micrometres: a high burst in the middle, and on both sides, drawn 40 times as high, ripples that die away. Below, the computed spectrum from 400 to 3900 waves per centimetre: a broad glow with two sharp gaps at 667 and 2349."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-opening-wavy-line", "source": "figs/F5/f5-07-opening.py", "function": "opening", "labels": ["fig:fou-opening"], "sha256": "aedfa6d9cc178c4120d701c2f8e9695de886bae11c2effa975dded7b3f8a4c04", "kind": "graph", "sidecar": "0bd2ba7f0ad02516341cf29e2f7cd57452f0db8c5251f104c13aa454d50fc0e5", "alt": "Above, a record of 1024 readings against the path difference from minus 648 to 648 micrometres: a high burst in the middle, and on both sides, drawn 40 times as high, ripples that die away. Below, the computed spectrum from 400 to 3900 waves per centimetre: a broad glow with two sharp gaps at 667 and 2349."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-03-one-hydrogen-less from figs/O2/o2-03-one-hydrogen-less.py, function one_less; fig:imi-one-less -->
-<metadata id="m3-figure">{"name": "o2-03-one-hydrogen-less", "source": "figs/O2/o2-03-one-hydrogen-less.py", "function": "one_less", "labels": ["fig:imi-one-less"], "sha256": "a61fe4f2f4c26776cbd8a4194d0427b76e7ab9ebd2e27fbb0a99ce53b1078f8f", "kind": "structure", "sidecar": "dd8d4f2249c679e29eed92c7598e5409fe244321bbdf4a0c0646ee920496714f", "alt": "Two iminium ions of acetone. Left: nitrogen has a plus sign, a double bond to carbon, a bond to R and a bond to a hydrogen atom, which has a dashed ring. Right: nitrogen has a plus sign and a double bond to carbon, and its two other bonds go into the ring of morpholine. It has no hydrogen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-one-hydrogen-less", "source": "figs/O2/o2-03-one-hydrogen-less.py", "function": "one_less", "labels": ["fig:imi-one-less"], "sha256": "1be5cb76387c5088255326dc6dc9177e603e0ea31b0f2b7abfc78856ce0f6497", "kind": "structure", "sidecar": "dd8d4f2249c679e29eed92c7598e5409fe244321bbdf4a0c0646ee920496714f", "alt": "Two iminium ions of acetone. Left: nitrogen has a plus sign, a double bond to carbon, a bond to R and a bond to a hydrogen atom, which has a dashed ring. Right: nitrogen has a plus sign and a double bond to carbon, and its two other bonds go into the ring of morpholine. It has no hydrogen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o2-07-last-step-pays from figs/O2/o2-07-last-step-pays.py, function pays; fig:ald-pays -->
-<metadata id="m3-figure">{"name": "o2-07-last-step-pays", "source": "figs/O2/o2-07-last-step-pays.py", "function": "pays", "labels": ["fig:ald-pays"], "sha256": "6f114e3ee38d725ca778cae73170efcc685be487146e55377facbb8449101006", "kind": "energy-profile", "alt": "A line of energy from left to right with four levels and dashed hills between them: two esters and ethoxide, the enolate, the four-bonded middle state, and the 3-oxo ester with ethoxide. These heights are dashed and have no numbers. Then a full line goes far down to the enolate of the product and ethanol: minus 30 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-last-step-pays", "source": "figs/O2/o2-07-last-step-pays.py", "function": "pays", "labels": ["fig:ald-pays"], "sha256": "5d36bbfca5ecd87f81de0545a19c272a329319a7cc4aadeda25778f05a7630f4", "kind": "energy-profile", "alt": "A line of energy from left to right with four levels and dashed hills between them: two esters and ethoxide, the enolate, the four-bonded middle state, and the 3-oxo ester with ethoxide. These heights are dashed and have no numbers. Then a full line goes far down to the enolate of the product and ethanol: minus 30 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,12 +1,16 @@
 ---
 title: Tập O1 trong một trang
 source: content/O2-organic-chemistry-ii/00-front/04-o2-one-page-of-o1.md
-source_hash: 9770f7c9
+source_hash: a9c2fd5c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trang này dành cho bạn nếu khoá hữu cơ đầu tiên của bạn dùng một cuốn sách khác, hoặc nếu bạn học khoá ấy đã khá lâu. Nó có năm điều của Tập O1 mà trang nào của tập này cũng dùng đến. Nếu bạn đã biết cả năm, hãy đi tiếp.
+Trang này dành cho bạn nếu khoá hữu cơ đầu tiên của bạn dùng một cuốn sách khác, hoặc nếu bạn học khoá ấy đã khá lâu. Nó có năm điều của Tập O1 mà trang nào của tập này cũng dùng đến (@fig:o2-one-page). Nếu bạn đã biết cả năm, hãy đi tiếp.
+
+::: figure fig:o2-one-page {fig=o2-00-one-page-of-o1 width=1}
+Năm điều của khoá học đầu tiên. Ngọn đồi được vẽ ra, không phải đo được. Các số của acid là số của bảng bên dưới.
+:::
 
 **1. Mỗi mũi tên là một cặp.** Mũi tên cong bắt đầu ở một cặp electron, tức là ở một cặp riêng hoặc một liên kết. Nó kết thúc ở chỗ mà cặp ấy nằm sau đó, tại một nguyên tử hoặc giữa hai nguyên tử. Nó không bao giờ bắt đầu ở một dấu cộng hay ở một nguyên tử hydrogen trần (@sec:psh-grammar). Nguyên tử carbon có nhiều nhất bốn liên kết, nên khi một cặp đi vào thì phải có một cặp đi ra (@sec:psh-fifth).
 

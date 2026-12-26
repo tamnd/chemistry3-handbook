@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure m1-04-polyester-of-a-jacket from figs/M1/m1-04-polyester-of-a-jacket.py, function pet; fig:stg-polyester-of-a-jacket -->
-<metadata id="m3-figure">{"name": "m1-04-polyester-of-a-jacket", "source": "figs/M1/m1-04-polyester-of-a-jacket.py", "function": "pet", "labels": ["fig:stg-polyester-of-a-jacket"], "sha256": "cc51afdb938c409c029562d766cec0e04892c1bf2cd3c72f078ea0b5ea990d62", "kind": "structure", "alt": "Top: terephthalic acid, a benzene ring with two acid groups on opposite sides, and ethane-1,2-diol, two carbon atoms with an OH group each. Bottom: the repeat unit of PET between two brackets: a C=O, the ring, a second C=O, an oxygen atom, two CH2 groups and an oxygen atom. A brace marks the unit from the acid, another one the unit from the diol."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-polyester-of-a-jacket", "source": "figs/M1/m1-04-polyester-of-a-jacket.py", "function": "pet", "labels": ["fig:stg-polyester-of-a-jacket"], "sha256": "9adf03fecd967539d9542d0c40c827ada0238427168185c8036289e77e9eb105", "kind": "structure", "alt": "Top: terephthalic acid, a benzene ring with two acid groups on opposite sides, and ethane-1,2-diol, two carbon atoms with an OH group each. Bottom: the repeat unit of PET between two brackets: a C=O, the ring, a second C=O, an oxygen atom, two CH2 groups and an oxygen atom. A brace marks the unit from the acid, another one the unit from the diol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

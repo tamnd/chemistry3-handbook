@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure o1-13-summary-one-oxygen from figs/O1/o1-13-summary-one-oxygen.py, function summary; fig:oxy-summary -->
-<metadata id="m3-figure">{"name": "o1-13-summary-one-oxygen", "source": "figs/O1/o1-13-summary-one-oxygen.py", "function": "summary", "labels": ["fig:oxy-summary"], "sha256": "5114be97f0c60366ace9aead95928d3a0366f2a1583d3467609d4cf1015e0807", "kind": "drawing", "sidecar": "e7225e37bc669a4f2aebf77ab806a66f8f4eeeaca1e62816d0a0dd454ad61b7a", "alt": "In the middle an alcohol. To the left, blue, the bond between carbon and oxygen stays: alkoxide with a strong base, ether with a base and then a partner, tosylate with tosyl chloride. To the top, teal, it becomes a double bond: aldehyde or ketone with an oxidant. To the right, red, it breaks: bromide, chloride, and alkene with acid and heat."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-summary-one-oxygen", "source": "figs/O1/o1-13-summary-one-oxygen.py", "function": "summary", "labels": ["fig:oxy-summary"], "sha256": "51a94f710707d355eb82bfdbc4afba80dffcc74f77a8fd0705feef7b17af0740", "kind": "drawing", "sidecar": "e7225e37bc669a4f2aebf77ab806a66f8f4eeeaca1e62816d0a0dd454ad61b7a", "alt": "In the middle an alcohol. To the left, blue, the bond between carbon and oxygen stays: alkoxide with a strong base, ether with a base and then a partner, tosylate with tosyl chloride. To the top, teal, it becomes a double bond: aldehyde or ketone with an oxidant. To the right, red, it breaks: bromide, chloride, and alkene with acid and heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

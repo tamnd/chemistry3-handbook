@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="115.48pt" viewBox="0 0 371.92 115.48">
 <!-- figure b1-07-three-views-brown-apple from figs/B1/b1-07-three-views-brown-apple.py, function views; fig:enz-three-views -->
-<metadata id="m3-figure">{"name": "b1-07-three-views-brown-apple", "source": "figs/B1/b1-07-three-views-brown-apple.py", "function": "views", "labels": ["fig:enz-three-views"], "sha256": "b908f7dfdfbcaaa199d194516f59bbfd9d138f0686f905e651c0b80241d9023b", "kind": "three-views", "alt": "Three views of a cut apple. What you see: half of an apple with a pale face, and the same half with a brown face after an hour. What the particles do: an enzyme with two copper atoms in its pocket, a flat ring with two O H groups, and a molecule of oxygen on the way in. What the symbols say: two molecules with a ring and two O H groups and one O2 give two rings with two C=O, and two molecules of water."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-three-views-brown-apple", "source": "figs/B1/b1-07-three-views-brown-apple.py", "function": "views", "labels": ["fig:enz-three-views"], "sha256": "52e9a121da25f7f4381d07fb77d1945c1103d7a8f08678b29defcd31f0612e35", "kind": "three-views", "alt": "Three views of a cut apple. What you see: half of an apple with a pale face, and the same half with a brown face after an hour. What the particles do: an enzyme with two copper atoms in its pocket, a flat ring with two O H groups, and a molecule of oxygen on the way in. What the symbols say: two molecules with a ring and two O H groups and one O2 give two rings with two C=O, and two molecules of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-01-cell-and-needle from figs/I2/i2-01-cell-and-needle.py, function cell_and_needle; fig:wer-cell -->
-<metadata id="m3-figure">{"name": "i2-01-cell-and-needle", "source": "figs/I2/i2-01-cell-and-needle.py", "function": "cell_and_needle", "labels": ["fig:wer-cell"], "sha256": "4457184797fa3d003c9084a5a3e58a11c7beccd4f2299b6015ce60f1df0c434d", "kind": "particles", "sidecar": "2f2ef4f3d4e27eb720b6121af7028c19b306e29397d524a420bc1d1210446dd0", "alt": "Three equal cells, each with two plates in the water and a dial above. In the first are four neutral pieces of sugar, and the needle stays at the left end. In the second are four plus and four minus pieces, and the needle goes to the middle. In the third are four large pieces with charge 3 plus and twelve minus pieces, and the needle goes far to the right."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-cell-and-needle", "source": "figs/I2/i2-01-cell-and-needle.py", "function": "cell_and_needle", "labels": ["fig:wer-cell"], "sha256": "cb5994fe3731f49c78dcc2dfd297f503efa15a796342b14ef1da10c7042c1b27", "kind": "particles", "sidecar": "2f2ef4f3d4e27eb720b6121af7028c19b306e29397d524a420bc1d1210446dd0", "alt": "Three equal cells, each with two plates in the water and a dial above. In the first are four neutral pieces of sugar, and the needle stays at the left end. In the second are four plus and four minus pieces, and the needle goes to the middle. In the third are four large pieces with charge 3 plus and twelve minus pieces, and the needle goes far to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -97,7 +97,7 @@ The account of the boiler as a table with three steps, for one mole of methane, 
 *Step 2, reaction at 25 °C.* $1 \times (-802.3) = -802.3$ kJ. The water leaves as a vapour, so we take this number and not the other one.
 
 *Step 3, going out.* We warm 1 mol of carbon dioxide, 2 mol of water, 0.40 mol of oxygen and 9.03 mol of nitrogen to 200 °C, with the table of @sec:enr-sea-level:
-$$ 1 \times 7.12 + 2 \times 5.98 + 0.40 \times 5.25 + 9.03 \times 5.12 = \qty{67.4}{kJ} . $$
+$$ 1 \times \qty{7.12}{} + 2 \times \qty{5.98}{} + \qty{0.40}{} \times \qty{5.25}{} + \qty{9.03}{} \times \qty{5.12}{} = \qty{67.4}{kJ} . $$
 
 *The sum* is $-802.3 + 67.4 = -734.9$ kJ. It is negative, so 734.9 kJ go *out* of the box, into the water.
 

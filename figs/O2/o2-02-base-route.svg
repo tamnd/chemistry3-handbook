@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o2-02-base-route from figs/O2/o2-02-base-route.py, function base_route; fig:add-base-route -->
-<metadata id="m3-figure">{"name": "o2-02-base-route", "source": "figs/O2/o2-02-base-route.py", "function": "base_route", "labels": ["fig:add-base-route"], "sha256": "900971b4fcbb1f7fe1caf424aaf542702dfab4b9d1664f27c58ce075a069a4e9", "kind": "mechanism", "alt": "Three states with the word base in the corner. First the lone pair of a hydroxide ion goes to the carbon atom of ethanal and the second line of C=O goes to oxygen: move A. Then the negative oxygen atom takes a proton from a water molecule. This proton has a grey ring. At the end the hydrate and a hydroxide ion are there. The oxygen atom that came in has a blue ring in all three states."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-base-route", "source": "figs/O2/o2-02-base-route.py", "function": "base_route", "labels": ["fig:add-base-route"], "sha256": "a96cb4f6e7d991a0116b85cd69dc64dc32dc1ebb2e7b5992349b6d7c73ba29f4", "kind": "mechanism", "alt": "Three states with the word base in the corner. First the lone pair of a hydroxide ion goes to the carbon atom of ethanal and the second line of C=O goes to oxygen: move A. Then the negative oxygen atom takes a proton from a water molecule. This proton has a grey ring. At the end the hydrate and a hydroxide ion are there. The oxygen atom that came in has a blue ring in all three states."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

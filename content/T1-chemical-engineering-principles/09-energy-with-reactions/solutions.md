@@ -226,7 +226,7 @@ For (c), count the hydrogen atoms before and after. For (e), draw a rectangle: w
 *(d)* Now $\dot Q$ gets an extra part, the lift times (methane out minus methane in). This is not zero, because methane reacts. A zero can be chosen for what is *kept*, and atoms are kept.
 
 *(e)* Warm the gases that come in from 25 to 200 °C, let them react there, and cool the products to 25 °C. This has to give the same as the reaction at 25 °C. So
-$$ \Delta_\mathrm{r}H(\qty{200}{\degree C}) = -802.3 + (7.12 + 2 \times 5.98) - (6.98 + 2 \times 5.25) = \qty{-800.7}{kJ/mol} . $$
+$$ \Delta_\mathrm{r}H(\qty{200}{\degree C}) = \qty{-802.3}{} + (\qty{7.12}{} + 2 \times \qty{5.98}{}) - (\qty{6.98}{} + 2 \times \qty{5.25}{}) = \qty{-800.7}{kJ/mol} . $$
 It hardly changes, because products and reactants need nearly the same heat to get warm.
 :::
 

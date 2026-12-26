@@ -1,0 +1,53 @@
+# A3, chapter 3. The critical level is 1.645 s/b as an amount, the detection limit twice this, and the limit of quantification 10 s/b, with the scatter s of
+# the blank and the slope b. The checks were computed in Python with the number 1.6448536269514722, which sf(z) = 0.05 gives. The still picture is
+# from-signal-to-amount in figs/A3/a3-03-amount.py. The value 5 in the sentences is a tenth of the guide value for manganese in data/A3/epa-secondary.
+inputs:
+  - key: scatter
+    label: {en: "Scatter of the blank, counts", vi: "Độ tản của mẫu trắng, số đếm"}
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 2
+  - key: slope
+    label: {en: "Slope, counts for 1 µg/L", vi: "Độ dốc, số đếm cho 1 µg/L"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 4
+readout:
+  - key: line
+    label: {en: "Line, as an amount", vi: "Vạch, tính ra lượng"}
+    unit: "µg/L"
+    digits: 2
+  - key: limit
+    label: {en: "Detection limit", vi: "Giới hạn phát hiện"}
+    unit: "µg/L"
+    digits: 1
+  - key: full
+    label: {en: "Limit of quantification", vi: "Giới hạn định lượng"}
+    unit: "µg/L"
+    digits: 1
+say:
+  low:
+    en: "The limit is below 5 µg/L, a tenth of the guide value for manganese in tap water."
+    vi: "Giới hạn dưới 5 µg/L, một phần mười của giá trị hướng dẫn cho mangan trong nước máy."
+  high:
+    en: "The limit is above 5 µg/L, a tenth of the guide value for manganese in tap water. Take less scatter or a steeper line."
+    vi: "Giới hạn trên 5 µg/L, một phần mười của giá trị hướng dẫn cho mangan trong nước máy. Hãy giảm độ tản hoặc chọn đường dốc hơn."
+checks:
+  - in: {scatter: 2, slope: 4}
+    out: {line: 0.8224268134757, limit: 1.644853626951, full: 5, say: low}
+  - in: {scatter: 2, slope: 2}
+    out: {line: 1.644853626951, limit: 3.289707253903, full: 10, say: low}
+  - in: {scatter: 1, slope: 4}
+    out: {line: 0.4112134067379, limit: 0.8224268134757, full: 2.5, say: low}
+  - in: {scatter: 5, slope: 1}
+    out: {line: 8.224268134757, limit: 16.44853626951, full: 50, say: high}
+  - in: {scatter: 0.5, slope: 8}
+    out: {line: 0.1028033516845, limit: 0.2056067033689, full: 0.625, say: low}
+  - in: {scatter: 3, slope: 2}
+    out: {line: 2.467280440427, limit: 4.934560880854, full: 15, say: low}
+  - in: {scatter: 3, slope: 1.5}
+    out: {line: 3.289707253903, limit: 6.579414507806, full: 20, say: high}
+  - in: {scatter: 5, slope: 8}
+    out: {line: 1.028033516845, limit: 2.056067033689, full: 6.25, say: low}

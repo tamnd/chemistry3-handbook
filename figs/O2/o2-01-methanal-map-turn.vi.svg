@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o2-01-methanal-map-turn from figs/O2/o2-01-methanal-map-turn.py, function turn; fig:mov-map-turn -->
-<metadata id="m3-figure">{"name": "o2-01-methanal-map-turn", "source": "figs/O2/o2-01-methanal-map-turn.py", "function": "turn", "labels": ["fig:mov-map-turn"], "sha256": "f36d75abf8cdd54017fe5f0036e7ea9fa44db22b2e3cc2259a859ac3eeef7935", "kind": "mechanism", "sidecar": "61a4617803e67189333a91fb8a31709b9da0cd57b7e8c9484d635835fd1210bb", "alt": "Three views of the skin of methanal. From the edge the molecule is flat, blue at the left end and red at the right end. Half from above, the carbon atom comes into view in the blue part. From straight above, the carbon atom lies open in the blue part, and nothing stands in front of it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-methanal-map-turn", "source": "figs/O2/o2-01-methanal-map-turn.py", "function": "turn", "labels": ["fig:mov-map-turn"], "sha256": "8a0718e1062a8fa699f6a6607c5852483b42ac1d47632529160b7e9dbc291b6f", "kind": "mechanism", "sidecar": "61a4617803e67189333a91fb8a31709b9da0cd57b7e8c9484d635835fd1210bb", "alt": "Three views of the skin of methanal. From the edge the molecule is flat, blue at the left end and red at the right end. Half from above, the carbon atom comes into view in the blue part. From straight above, the carbon atom lies open in the blue part, and nothing stands in front of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

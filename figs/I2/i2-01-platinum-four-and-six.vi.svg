@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-01-platinum-four-and-six from figs/I2/i2-01-platinum-four-and-six.py, function platinum_four_and_six; fig:wer-platinum -->
-<metadata id="m3-figure">{"name": "i2-01-platinum-four-and-six", "source": "figs/I2/i2-01-platinum-four-and-six.py", "function": "platinum_four_and_six", "labels": ["fig:wer-platinum"], "sha256": "cbb1f0419948fa19ffa4074217e5d777ab94ff5ce8871db283a05a612305b47b", "kind": "molecule-3d", "sidecar": "177e996fc2dcbb59bca9507ff36bc4f880b07659d99eec27044c4d3943e3c7ab", "alt": "Left, a platinum with four chlorine atoms in one flat ring, each at 230.8 pm, and the places above and below are empty. Right, a platinum with six chlorine atoms, four in the ring and one above and one below, each at 231.3 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-platinum-four-and-six", "source": "figs/I2/i2-01-platinum-four-and-six.py", "function": "platinum_four_and_six", "labels": ["fig:wer-platinum"], "sha256": "96d5462591d85e60f0cbc4bc8514617b2a63caf1cdee0860dbcfa053446aec0a", "kind": "molecule-3d", "sidecar": "177e996fc2dcbb59bca9507ff36bc4f880b07659d99eec27044c4d3943e3c7ab", "alt": "Left, a platinum with four chlorine atoms in one flat ring, each at 230.8 pm, and the places above and below are empty. Right, a platinum with six chlorine atoms, four in the ring and one above and one below, each at 231.3 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-09-charge-moves-the-class from figs/I2/i2-09-charge-moves-the-class.py, function charge; fig:hsb-charge -->
-<metadata id="m3-figure">{"name": "i2-09-charge-moves-the-class", "source": "figs/I2/i2-09-charge-moves-the-class.py", "function": "charge", "labels": ["fig:hsb-charge"], "sha256": "01e7adac33e96f990f1532cec10048e48346a630bc8f4f1c83e97cc248c522ce", "kind": "graph", "alt": "Two graphs with fluoride and chloride. Left iron: the line of iron 3+ falls from 6.04 to 1.48, the line of iron 2+ from 1.00 to 0.14. Right copper: the line of copper 2+ falls from 1.80 to 0.20, and copper 1+ has one mark at 3.10 for chloride."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-charge-moves-the-class", "source": "figs/I2/i2-09-charge-moves-the-class.py", "function": "charge", "labels": ["fig:hsb-charge"], "sha256": "f5e02f7d837ebebe3a8b8a10238ef88df24c801cc3267c5f6558373c0ba4ddad", "kind": "graph", "alt": "Two graphs with fluoride and chloride. Left iron: the line of iron 3+ falls from 6.04 to 1.48, the line of iron 2+ from 1.00 to 0.14. Right copper: the line of copper 2+ falls from 1.80 to 0.20, and copper 1+ has one mark at 3.10 for chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

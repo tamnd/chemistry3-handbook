@@ -1,0 +1,42 @@
+# E2, chapter 10. The wall of a lead pipe in four steps: water with phosphate, the switch to a water without it, half a year later, and phosphate again. The
+# thickness of the skin, the dots and the triangles are a drawing of the idea and no measurement. The still picture is figs/E2/e2-10-pipes.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: lead
+    label: {en: "Lead dots in the water", vi: "Số chấm chì trong nước"}
+    digits: 0
+  - key: salts
+    label: {en: "Phosphate in the water", vi: "Số phosphate trong nước"}
+    digits: 0
+  - key: open
+    label: {en: "Bare places, of 13", vi: "Số chỗ trần, trong 13 chỗ"}
+    digits: 0
+say:
+  whole:
+    en: "Step 1. The water has phosphate in it. The skin covers the whole wall."
+    vi: "Bước 1. Nước có phosphate. Lớp muối chì phủ kín thành ống."
+  thin:
+    en: "Step 2. The new water has no phosphate. The skin gets thinner, and the lead rises."
+    vi: "Bước 2. Nước mới không có phosphate. Lớp muối chì mỏng dần, và lượng chì tăng lên."
+  gaps:
+    en: "Step 3, half a year later. The skin has gaps, and flakes of it swim in the water."
+    vi: "Bước 3, nửa năm sau. Lớp muối chì đã thủng, và những mảnh vụn của nó trôi trong nước."
+  again:
+    en: "Step 4. Phosphate is back. A thin skin grows, and the lead falls, but not in a day."
+    vi: "Bước 4. Phosphate đã trở lại. Một lớp mỏng mọc lên, và lượng chì giảm, nhưng không phải trong một ngày."
+# By hand: the third row of numbers has a zero at the places 3, 4, 8, 9 and 12, so five places are bare.
+checks:
+  - in: {step: 1}
+    out: {lead: 1, salts: 7, open: 0, say: whole}
+  - in: {step: 2}
+    out: {lead: 5, salts: 0, open: 0, say: thin}
+  - in: {step: 3}
+    out: {lead: 13, salts: 0, open: 5, say: gaps}
+  - in: {step: 4}
+    out: {lead: 4, salts: 8, open: 0, say: again}

@@ -7,3 +7,6 @@ url: https://cccbdb.nist.gov/exprotbar2x.asp?casno=106978&ti=1
 accessed: 2026-12-23
 open: true
 note: "The energy of ethane and of butane against the turn angle, in steps of 15°. The curve of butane comes from Herrebout and co-authors 1995, and the one of ethane from a table of Gurvich, Veyts and Alcock 1989. The page of ethane has the heading ethane cation by mistake."
+uses:
+  O3/03: "The hills of six molecules with a turning methyl group, and the terms of the curve of butane."
+  P6/07: "The barrier of ethane, 1024 per centimetre or 12.2 kJ/mol. The page of ethane, with the vibration of 289 per centimetre and the constant of rotation, was read on 2026-12-24."

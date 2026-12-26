@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p4-09-follow-one-molecule from figs/P4/p4-09-follow-one-molecule.py, function follow; fig:alo-follow-one-molecule -->
-<metadata id="m3-figure">{"name": "p4-09-follow-one-molecule", "source": "figs/P4/p4-09-follow-one-molecule.py", "function": "follow", "labels": ["fig:alo-follow-one-molecule"], "sha256": "d2423b1562ff2411cc4cddad0dd574c0e2dc9bdef6a1733e080bf8d0700b5fd4", "kind": "graph", "sidecar": "7874410348abd68f1991729c2c0aa507876a65941deff47c7c86ece4b50eb0d5", "alt": "The energy of one invented molecule in time, in two panels, with a dashed line at the threshold. Above, in a thin gas, 10 hits in 125 nanoseconds, and it opens in the first short stay above the line. Below, in a dense gas, 66 hits in 9.7 nanoseconds, and it is above the line several times before it opens."}</metadata>
+<metadata id="m3-figure">{"name": "p4-09-follow-one-molecule", "source": "figs/P4/p4-09-follow-one-molecule.py", "function": "follow", "labels": ["fig:alo-follow-one-molecule"], "sha256": "d2423b1562ff2411cc4cddad0dd574c0e2dc9bdef6a1733e080bf8d0700b5fd4", "kind": "graph", "sidecar": "a4b2e79b05ca2acdf3c0d32bfd87a13f2aadad73ecdccfb6dfe2839ae680d1c3", "alt": "The energy of one invented molecule in time, in two panels, with a dashed line at the threshold. Above, in a thin gas, 10 hits in 125 nanoseconds, and it opens in the first short stay above the line. Below, in a dense gas, 66 hits in 9.7 nanoseconds, and it is above the line several times before it opens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

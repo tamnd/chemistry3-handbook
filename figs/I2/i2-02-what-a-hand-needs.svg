@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-02-what-a-hand-needs from figs/I2/i2-02-what-a-hand-needs.py, function what_a_hand_needs; fig:lig-blue -->
-<metadata id="m3-figure">{"name": "i2-02-what-a-hand-needs", "source": "figs/I2/i2-02-what-a-hand-needs.py", "function": "what_a_hand_needs", "labels": ["fig:lig-blue"], "sha256": "36075f0d8752896a6e7ff5db3701bf1e8c37ad91bfdbd6dda94b1fdb07426825", "kind": "three-views", "alt": "Three views. Left a glass with a blue solution. In the middle a copper ion with six water molecules in space: each one turns its oxygen to the copper and its two hydrogen atoms away; four are close, one stands further away in front and one behind. Two free water molecules at the edge lie in any direction. Right the formula, copper with six water and the charge 2 plus."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-what-a-hand-needs", "source": "figs/I2/i2-02-what-a-hand-needs.py", "function": "what_a_hand_needs", "labels": ["fig:lig-blue"], "sha256": "0dfdf2e77d0822c30623ddffef27fab1f32082689e7478ac2ba16193ac45cdb9", "kind": "three-views", "alt": "Three views. Left a glass with a blue solution. In the middle a copper ion with six water molecules in space: each one turns its oxygen to the copper and its two hydrogen atoms away; four are close, one stands further away in front and one behind. Two free water molecules at the edge lie in any direction. Right the formula, copper with six water and the charge 2 plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

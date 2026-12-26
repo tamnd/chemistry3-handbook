@@ -1,0 +1,12 @@
+key: friedrich2017
+type: book
+title: "One Hundred Years of Chemical Warfare: Research, Deployment, Consequences"
+authors: [Bretislav Friedrich, Dieter Hoffmann, Jürgen Renn, Florian Schmaltz, Martin Wolf]
+publisher: "Springer, Cham"
+year: 2017
+doi: 10.1007/978-3-319-51664-6
+accessed: 2026-12-24
+open: true
+note: "The five persons are the editors. An open book by historians. We used its preface for the number."
+uses:
+  F6/12: "At least 1,000 dead on 22 April 1915."

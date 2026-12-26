@@ -9,3 +9,4 @@ open: true
 note: "P 21/n, 293 K. It takes the places of the atoms from H.-L. Zhu and others, Acta Crystallographica E 59, 2003, pages m1048 to m1049, doi:10.1107/S1600536803023298."
 uses:
   I2/02: "A long diamine that holds two metal ions, one with each end."
+  I2/11: "A long chain that holds two metals instead of one."

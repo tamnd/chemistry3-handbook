@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-09-sheet-two-orders from figs/I2/i2-09-sheet-two-orders.py, function ten; fig:hsb-sheet -->
-<metadata id="m3-figure">{"name": "i2-09-sheet-two-orders", "source": "figs/I2/i2-09-sheet-two-orders.py", "function": "ten", "labels": ["fig:hsb-sheet"], "sha256": "5e6e6adfb061665b55d39ed35e24ef8d421d00f57e961ee2f7f98b0b72d37d21", "kind": "graph", "alt": "Ten small graphs with the letters A to H, J and K. In each the logarithm of the first constant of fluoride, chloride, bromide and iodide. C falls steeply, D rises steeply, F and H rise, B is flat, and the others fall a little. The table below has the numbers."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-sheet-two-orders", "source": "figs/I2/i2-09-sheet-two-orders.py", "function": "ten", "labels": ["fig:hsb-sheet"], "sha256": "62ad1fb5429daeb6b2edde1234c746aa0118678e3177f3b447cdcfe9116d24f8", "kind": "graph", "alt": "Ten small graphs with the letters A to H, J and K. In each the logarithm of the first constant of fluoride, chloride, bromide and iodide. C falls steeply, D rises steeply, F and H rise, B is flat, and the others fall a little. The table below has the numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

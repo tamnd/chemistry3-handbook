@@ -51,7 +51,7 @@ What an electrode looks like to an instrument that shakes it by a few millivolts
 
 ::: example ex:btv-ten-millivolts (How good is the line at 10 mV?)
 At 10 mV and 25 °C the whole equation with $\alpha = 0.5$ gives
-$$ \mathrm{e}^{0.1946} - \mathrm{e}^{-0.1946} = 1.2148 - 0.8232 = 0.392. $$
+$$ \mathrm{e}^{\qty{0.1946}{}} - \mathrm{e}^{-\qty{0.1946}{}} = \qty{1.2148}{} - \qty{0.8232}{} = \qty{0.392}{}. $$
 The line gives $38.92 \times 0.010 = 0.389$. It is too small by less than 1 percent.
 
 This luck has the same reason as in Chapter 3. In the difference of the two exponentials the squares cancel, if $\alpha$ is a half. With $\alpha = 0.3$ they do not cancel, and the line is wrong by 5 percent at 6 mV already. With $\alpha = 0.5$ it gets that bad only at 29 mV.

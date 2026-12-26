@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="87.92pt" viewBox="0 0 386.72 87.92">
 <!-- figure o1-13-check-where-it-stops from figs/O1/o1-13-check-where-it-stops.py, function check_where_it_stops; fig:oxy-check-stops -->
-<metadata id="m3-figure">{"name": "o1-13-check-where-it-stops", "source": "figs/O1/o1-13-check-where-it-stops.py", "function": "check_where_it_stops", "labels": ["fig:oxy-check-stops"], "sha256": "8484375c76f389172b4d4f333de0014fd0abf5065ea75b6ad3d7530ee8b178d8", "kind": "structure", "sidecar": "e581edfe50e8a297bbe44364fe6ebae1b6fc39a10a1ee3ffe48719f38e6b436c", "alt": "Four alcohols. 1: 2-methylpropan-1-ol. 2: cyclohexanol. 3: 2-methylbutan-2-ol. 4: propane-1,2-diol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-where-it-stops", "source": "figs/O1/o1-13-check-where-it-stops.py", "function": "check_where_it_stops", "labels": ["fig:oxy-check-stops"], "sha256": "7eb98a51d7623e4a88a44e10bcb2f4c99b2030fa3a00069bc386aa231a9f7465", "kind": "structure", "sidecar": "e581edfe50e8a297bbe44364fe6ebae1b6fc39a10a1ee3ffe48719f38e6b436c", "alt": "Four alcohols. 1: 2-methylpropan-1-ol. 2: cyclohexanol. 3: 2-methylbutan-2-ol. 4: propane-1,2-diol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
