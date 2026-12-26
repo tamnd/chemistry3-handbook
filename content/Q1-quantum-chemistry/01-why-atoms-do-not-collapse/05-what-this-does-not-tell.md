@@ -57,7 +57,7 @@ Our sum knows one number, $r$. A real electron in an atom is spread out, and it 
 Two atoms of a chair. Each of them has its lowest place. Why do they not sink into each other?
 :::
 
-The last point is not a small one. A pebble of three grams has some $10^{24}$ electrons. Each atom by itself is safe, as you know now. But why does the pebble as a whole not shrink? Why do two pebbles take twice the room of one? This is a new question, and two costs do not answer it. The answer needs the principle of Pauli (@law:orb-spin-pair in P1), and Elliott Lieb wrote a review of the whole proof in 1976 [@lieb1976]. Chapter 6 has the first half of it.
+The last point is not a small one. A pebble of three grams has some $10^{24}$ electrons. Each atom by itself is safe, as you know now. But why does the pebble as a whole not shrink? Why do two pebbles take twice the room of one? This is a new question, and two costs do not answer it. The answer needs the principle of Pauli (@law:orb-spin-pair), and Elliott Lieb wrote a review of the whole proof in 1976 [@lieb1976]. Chapter 6 has the first half of it.
 
 ::: check chk:what-this-does-not-tell
 1. Which results of this chapter hang on the factor $C$, and which do not?

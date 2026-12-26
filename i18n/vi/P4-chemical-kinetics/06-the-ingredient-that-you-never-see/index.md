@@ -1,7 +1,7 @@
 ---
 title: Thành phần bạn không bao giờ thấy
 source: content/P4-chemical-kinetics/06-the-ingredient-that-you-never-see/index.md
-source_hash: e028b474
+source_hash: d459d3c7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 2. Trong chuỗi ở câu 1, cho $k_2$ lớn gấp một trăm lần $k_1$. Bạn phải chờ phân tử C đầu tiên bao lâu, lâu hay chóng? Khi theo dõi C, bạn thấy hằng số nào?
 3. Giai đoạn sơ cấp là gì, và bạn nói được gì về phương trình tốc độ của nó?
 
-Đây là câu trả lời. Ở câu 1, đó là $k_1[\mathrm{A}] - k_2[\mathrm{B}]$: phần đến trừ đi phần đi (@def:req-consecutive ở F1, Chương 7). Ở câu 2, một B gần như vừa có mặt đã thành C, nên C đi theo giai đoạn đầu, và bạn thấy $k_1$ (@der:fas-slow-step ở P2, Chương 6). Ở câu 3, đó là một sự kiện duy nhất giữa các hạt ở vế trái của nó, và các bậc của nó là số của những hạt ấy (@def:fas-elementary-step ở P2). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:req-bookkeeping. Việc này mất mười lăm phút, và chương này dùng đến nó ở mọi trang.
+Đây là câu trả lời. Ở câu 1, đó là $k_1[\mathrm{A}] - k_2[\mathrm{B}]$: phần đến trừ đi phần đi (@def:req-consecutive, Chương 7). Ở câu 2, một B gần như vừa có mặt đã thành C, nên C đi theo giai đoạn đầu, và bạn thấy $k_1$ (@der:fas-slow-step, Chương 6). Ở câu 3, đó là một sự kiện duy nhất giữa các hạt ở vế trái của nó, và các bậc của nó là số của những hạt ấy (@def:fas-elementary-step). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:req-bookkeeping. Việc này mất mười lăm phút, và chương này dùng đến nó ở mọi trang.
 
 ## Dự đoán
 
