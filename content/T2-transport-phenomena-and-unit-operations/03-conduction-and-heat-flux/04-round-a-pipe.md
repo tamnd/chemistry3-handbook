@@ -64,7 +64,7 @@ When do you stop? The heat that you save has a price, and the foam has one. Go o
 Now make the pipe thin as a thread. A wire has a radius of 1 mm, and its surface is 40 K hotter than the air. A coat with $\lambda = 0.04$ W/(m K) holds heat back. But the coat also makes the surface larger, and a larger surface gives more heat to the air. For a thin wire the second effect wins at first.
 
 ::: figure fig:cdc-thin-wire-paradox {fig=t2-03-thin-wire-paradox width=1}
-Heat that leaves one metre of a thin warm wire, against the thickness of its coat. Up to 3 mm of coat the wire gives *more* heat than with no coat. Computed.
+Heat that leaves one metre of a thin warm wire, against the thickness of its coat. Up to 3 mm each layer of the coat makes the loss *larger*. After that it falls again, but slowly. Computed.
 :::
 
 The bare wire gives 2.5 W/m. With 3 mm of coat it gives 4.2 W/m, and only a coat of 5 cm brings it back to 2.5 W/m. The top of the curve is where the outer radius is $\lambda/h$, here 4 mm. In exercise @exr:cdc-thin-wire you find out why.
