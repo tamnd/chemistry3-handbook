@@ -1,0 +1,11 @@
+key: wikipediaglass2026
+type: web
+title: "Glass"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Glass
+accessed: 2026-12-25
+open: true
+note: Read in part, for the light that glass lets pass. Silicate glasses are generally opaque to infrared light, with an end of the transmission at 4 micrometres.
+uses:
+  P5/07: "Common glass lets no infrared light pass beyond 4 micrometres."

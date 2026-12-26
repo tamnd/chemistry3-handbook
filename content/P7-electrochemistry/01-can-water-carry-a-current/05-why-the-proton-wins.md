@@ -48,7 +48,7 @@ The systems are thin solutions of $\ce{HCl}$ and of $\ce{KCl}$ at 25 °C. Which 
 Two rows of ions before and after. The positive row moved by four places and the negative row by one, as in hydrochloric acid. Four plus charges and one minus charge crossed the middle, so the share of the positive ions is 0.8.
 :::
 
-The rows of @fig:mob-share-of-the-current show the count. In the middle of the box nothing is lost: what leaves a piece of liquid at one side comes in at the other. Only the two ends change. There the liquid gets thinner at one plate and stronger at the other. A battery that you charge too fast has this trouble, and Chapter 9 computes how soon the plate runs dry.
+The rows of @fig:mob-share-of-the-current show the count. In the middle of the box nothing is lost: what leaves a piece of liquid at one side comes in at the other. Only the two ends change. There the liquid gets thinner at one plate and stronger at the other. A battery that you charge too fast has this trouble, and Chapter 9 computes how much can arrive at a plate at most.
 
 ::: figure fig:mob-check-share {fig=p7-01-check-share width=1}
 The share of the positive ion in eight thin solutions at 25 °C, computed from the limiting conductivities. Question 1 at the end of this section uses it.

@@ -5,7 +5,7 @@ description: >-
 slug: polymer-chemistry
 level: undergraduate
 year: 3
-budget: 440                      # the plan expects 576 for the chapters and 686 in all; Chapters 3 and 4 are built and counted first (docs/plan/volumes/M1.md, Section 2.3)
+budget: 440                      # the plan expects 572 for the chapters and 682 in all; Chapters 3 and 4 are built and counted first (docs/plan/volumes/M1.md, Section 2.3)
 prerequisites: [O2, P3, P4]
 math3: []
 phys3: []

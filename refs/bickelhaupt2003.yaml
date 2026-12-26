@@ -1,0 +1,14 @@
+key: bickelhaupt2003
+type: article
+authors: [F. Matthias Bickelhaupt, Evert Jan Baerends]
+title: "The case for steric repulsion causing the staggered conformation of ethane"
+journal: Angewandte Chemie International Edition
+volume: 42
+number: 35
+pages: "4183-4188"
+year: 2003
+doi: 10.1002/anie.200350947
+open: false
+note: "Only the title was read. It has no abstract."
+uses:
+  O3/03: "The answer to the paper of 2001, from its title."

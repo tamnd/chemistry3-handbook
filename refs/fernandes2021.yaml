@@ -1,0 +1,15 @@
+key: fernandes2021
+type: article
+authors: [Anthony J. Fernandes, Armen Panossian, Bastien Michelet, Agnès Martin-Mingot, Frédéric R. Leroux, Sébastien Thibaudeau]
+title: "CF3-substituted carbocations: underexploited intermediates with great potential in modern synthetic chemistry"
+journal: Beilstein Journal of Organic Chemistry
+volume: 17
+year: 2021
+pages: "343-378"
+doi: 10.3762/bjoc.17.32
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7871035/
+accessed: 2026-12-24
+open: true
+note: "An open review (CC BY 4.0). Only its Table 1 with the text around it was read."
+uses:
+  O3/07: "Table 1: the constants for a plus beside the ring, in meta and in para, taken there from the papers of Brown and Okamoto and of McDaniel and Brown. Read on 2026-12-24."
