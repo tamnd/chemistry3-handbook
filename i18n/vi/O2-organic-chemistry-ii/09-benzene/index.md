@@ -14,7 +14,7 @@ Ba cái ống đứng trên một giá trong một phòng thí nghiệm ở Hoa 
 
 George Kistiakowsky và các cộng sự cho hơi của từng chất lỏng chảy qua một kim loại cùng với hydrogen. Hydrogen đi vào các liên kết đôi, vòng được lấp đầy, và nhiệt toả ra. Họ đo lượng nhiệt ấy, và đo rất cẩn thận. Đến nay người ta vẫn biết bài báo của họ vì thế, và ai hiệu chỉnh các phép đo cũ vẫn còn dùng nó.
 
-Chất lỏng thứ nhất cho 118,6 kilojoule trên mỗi mol. Chất thứ hai cho 229,6, gần gấp đôi (@fig:bnz-opening). Không ai ngạc nhiên. Hai liên kết đôi thì hai lần nhiệt.
+Chất lỏng thứ nhất cho 118,6 kilôjun trên mỗi mol. Chất thứ hai cho 229,6, gần gấp đôi (@fig:bnz-opening). Không ai ngạc nhiên. Hai liên kết đôi thì hai lần nhiệt.
 
 Chất lỏng thứ ba sẽ cho bao nhiêu? Hãy viết ra một con số rồi mới đọc tiếp.
 

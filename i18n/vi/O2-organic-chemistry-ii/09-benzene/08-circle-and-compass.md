@@ -29,7 +29,7 @@ Bạn cần hai tờ giấy kẻ ô, com-pa, thước kẻ, thước đo góc, b
 2. Đánh dấu điểm thấp nhất của hình tròn. Vòng nào cũng bắt đầu từ đây.
 3. Bắt đầu với *ba góc*. Đi quanh hình tròn, mỗi lần 120°. Đánh dấu các điểm và nối chúng bằng màu thứ nhất.
 4. *Bốn góc và năm góc* vào cùng hình tròn ấy, mỗi lần 90° và 72°, bằng màu thứ hai và màu thứ ba. Hình nào cũng bắt đầu từ điểm thấp nhất.
-5. Đo xem mỗi góc nằm *dưới* vạch mốc 0 bao xa, tính bằng centimét. Góc nằm trên vạch thì ghi dấu trừ. Chia cho 5. Đó là mức tính theo đơn vị β, vì bán kính là 2β.
+5. Đo xem mỗi góc nằm *dưới* vạch mốc 0 bao xa, tính bằng xentimét. Góc nằm trên vạch thì ghi dấu trừ. Chia cho 5. Đó là mức tính theo đơn vị β, vì bán kính là 2β.
 6. Lấy tờ thứ hai cho các vòng có sáu, bảy và tám góc, mỗi lần 60°, 51,4° và 45°.
 7. Ghi tất cả các mức vào một bảng, mỗi vòng một hàng. Cộng từng hàng. Tổng phải là bao nhiêu?
 8. **Cho electron vào.** Với mỗi vòng, đặt vào mỗi góc một electron, từ mức thấp nhất đi lên, mỗi mức hai electron. Những mức cao bằng nhau thì mỗi mức nhận một electron trước đã, rồi mới có mức nhận electron thứ hai. Cộng các số của tất cả electron. Đó là năng lượng của đám mây.

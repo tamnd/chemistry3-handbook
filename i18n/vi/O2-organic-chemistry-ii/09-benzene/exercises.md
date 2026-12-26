@@ -151,7 +151,7 @@ Hãy nhìn hình tròn một lần nữa.
 ::: exercise exr:bnz-one-gram {level=3 kind=estimation}
 Giữa một gam benzene và một gam các vòng có ba liên kết đôi riêng rẽ, năng lượng chênh nhau bao nhiêu?
 
-- *(a)* Hãy đoán trước: đủ để nhấc bạn lên một centimét, một mét, hay một trăm mét?
+- *(a)* Hãy đoán trước: đủ để nhấc bạn lên một xentimét, một mét, hay một trăm mét?
 - *(b)* Hãy tính nó, rồi tính độ cao.
 - *(c)* Trong một gam ấy có bao nhiêu phân tử, và mỗi phân tử được bao nhiêu?
 - *(d)* Khi một mol hơi benzene cháy thành $\ce{CO2}$ và nước lỏng, 3301 kJ toả ra. Như thế *ít hơn* bao nhiêu phần trăm so với các vòng tưởng tượng? Vậy benzene có phải là một "kho" năng lượng cộng hưởng không?

@@ -43,7 +43,7 @@ Trong naphthalene có bốn chỗ thuộc loại 1 và bốn chỗ thuộc loạ
 
 1. Cả phân tử nhanh gấp mấy lần benzene?
 2. Bao nhiêu phần số kẻ mới đến đi vào các chỗ loại 1?
-3. Ngọn đèo ở vị trí 1 thấp hơn ngọn đèo ở vị trí 2 bao nhiêu kilojoule trên mỗi mol? Các hệ số được đo ở 70 °C, nên hãy lấy $RT = 2{,}853$ kJ/mol.
+3. Ngọn đèo ở vị trí 1 thấp hơn ngọn đèo ở vị trí 2 bao nhiêu kilôjun trên mỗi mol? Các hệ số được đo ở 70 °C, nên hãy lấy $RT = 2{,}853$ kJ/mol.
 :::
 
 ## Hai ý cùng lúc
