@@ -1,0 +1,54 @@
+# O3, chapter 11. The rate constant of tert-butyl chloride at 25 degrees Celsius in ethanol with 0 to 100 percent of water by volume, from
+# Table I of figs/O3/_o3_numbers.py (NBS Circular 510), and Y = lg(k / k in 80 percent ethanol). Between two measured mixtures lg k stands
+# on a straight line. The second substance is a model: it has the slope m and the same rate as the chloride in 80 percent ethanol.
+# The still picture is figs/O3/o3-11-winstein-line.py.
+inputs:
+  - key: water
+    label: {en: "Water in the ethanol, percent by volume", vi: "Phần trăm thể tích nước trong ethanol"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 10
+  - key: m
+    label: {en: "<i>m</i> of a second substance (model)", vi: "<i>m</i> của chất thứ hai (mô hình)"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.4
+readout:
+  - key: y
+    label: {en: "Ionising power <i>Y</i>", vi: "Khả năng ion hoá <i>Y</i>"}
+    digits: 2
+  - key: judge
+    label: {en: "<i>tert</i>-Butyl chloride: rate against 80 % ethanol", vi: "<i>tert</i>-Butyl chloride: tốc độ so với ethanol 80 %"}
+    digits: 2
+  - key: second
+    label: {en: "Second substance: rate against 80 % ethanol", vi: "Chất thứ hai: tốc độ so với ethanol 80 %"}
+    digits: 2
+say:
+  start:
+    en: "This is 80 % ethanol. Here <i>Y</i> is 0 by agreement, and each substance has the factor 1."
+    vi: "Đây là ethanol 80 %. Theo quy ước, <i>Y</i> bằng 0 và mọi chất đều có hệ số 1."
+  less:
+    en: "Less water than in 80 % ethanol: <i>Y</i> is below 0. The substance with the larger <i>m</i> loses more speed."
+    vi: "Ít nước hơn ethanol 80 %: <i>Y</i> nhỏ hơn 0. Chất có <i>m</i> lớn hơn chậm đi nhiều hơn."
+  more:
+    en: "More water than in 80 % ethanol: <i>Y</i> is above 0. The substance with the larger <i>m</i> gains more speed."
+    vi: "Nhiều nước hơn ethanol 80 %: <i>Y</i> lớn hơn 0. Chất có <i>m</i> lớn hơn nhanh lên nhiều hơn."
+  gap:
+    en: "Between 60 and 100 % water the table has no measured point. Here the figure draws a straight line between the two."
+    vi: "Từ 60 đến 100 % nước, bảng không có điểm đo nào. Ở đây hình vẽ một đường thẳng nối hai điểm."
+checks:
+  - in: {water: 20, m: 0.4}
+    out: {y: 0.0, judge: 1.0, second: 1.0, say: start}
+  - in: {water: 0, m: 1}
+    out: {y: -1.978900236954, judge: 0.01049783549784, second: 0.01049783549784, say: less}
+  - in: {water: 10, m: 0.4}
+    out: {y: -0.7276258680913, judge: 0.1872294372294, second: 0.5116225203193, say: less}
+  - in: {water: 45, m: 0.6}
+    out: {y: 1.368562921384, judge: 23.36484591886, second: 6.6242658389, say: more}
+  - in: {water: 80, m: 0}
+    out: {y: 2.848879853868, judge: 706.1221808744, second: 1.0, say: gap}
+  - in: {water: 100, m: 0.4}
+    out: {y: 3.552841968658, judge: 3571.428571429, second: 26.37161868123, say: more}
