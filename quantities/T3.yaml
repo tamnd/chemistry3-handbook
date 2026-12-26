@@ -117,3 +117,28 @@
   dim: 1
   unit: 1
   home: T3
+- symbol: S
+  name: what a store holds
+  dim: M
+  unit: kg
+  home: T3/01-what-went-wrong
+- symbol: a
+  name: mass that goes into a store in one year
+  dim: M
+  unit: kg
+  home: T3/01-what-went-wrong
+- symbol: k
+  name: share of a store that escapes in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong
+- symbol: p
+  name: chance that a barrier fails in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong
+- symbol: c
+  name: chance of a common cause in one year
+  dim: 1
+  unit: 1
+  home: T3/01-what-went-wrong

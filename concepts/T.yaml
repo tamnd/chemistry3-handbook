@@ -674,7 +674,7 @@
   term:
     en: green chemistry
     vi: hoá học xanh
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/04-catch-it-or-do-not-make-it
   prerequisites: [hazard]
 - id: twelve-principles
   term:
@@ -682,7 +682,7 @@
     vi: mười hai nguyên tắc của hoá học xanh
   forms:
     en: [twelve principles]
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/05-twelve-questions
   prerequisites: [green-chemistry]
 - id: hazard-quotient
   term:
