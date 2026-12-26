@@ -1,1 +1,2 @@
 - Changed: P5 Chapter 10: the list of materials of the lab "Ring and touch" names the drinking glass. The text of the lab is the same.
+- Changed: P5 Chapter 13: the first mention of carbon monoxide in the text says that it kills and that a detector belongs in each home that burns something.
