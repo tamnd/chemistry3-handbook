@@ -1,5 +1,5 @@
 ---
-title: Đồ thị
+title: Phân tử là đồ thị
 source: content/F5-programming-and-data-for-chemists/11-graphs/index.md
 source_hash: 6fc274ca
 translator: agent:vi-2026-12
