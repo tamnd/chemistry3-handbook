@@ -41,7 +41,7 @@ Một xấp 500 tờ giấy cao 5,2 cm. Một tờ rộng 21,0 cm và dài 29,7 
 :::
 
 ::: exercise exr:gra-mixed-bag {level=2 kind=derivation}
-Một cái túi có đồng xu 2 g và đồng xu 5 g, và tất cả có 100 g. (a) Hỏi mỗi loại có bao nhiêu đồng, hãy cho ba câu trả lời khác nhau. (b) Vì sao một lần cân là chưa đủ? (c) Có người nói với bạn rằng có 32 đồng xu. Mỗi loại có bao nhiêu đồng? (d) Nếu không ai nói cho bạn, thì phép đo nào có thể cho bạn con số thứ hai này?
+Một cái túi có đồng xu 2 g và đồng xu 5 g, và tất cả có 100 g. (a) Hỏi mỗi loại có bao nhiêu đồng, hãy cho ba câu trả lời khác nhau. (b) Vì sao một lần cân là chưa đủ? (c) Có người nói với bạn rằng có 32 đồng xu. Mỗi loại có bao nhiêu đồng? (d) Nếu không ai nói cho bạn biết có bao nhiêu đồng xu, bạn có thể đo gì để tìm ra con số ấy?
 :::
 
 ::: exercise exr:gra-twelve-balls {level=2 kind=context views=true}

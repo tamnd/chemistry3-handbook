@@ -58,7 +58,7 @@ Danh sách nào đúng? Cả hai. Hãy dùng gam khi bạn muốn biết cơ th�
 
 ## Đi thêm một bước: cộng và trừ có khớp nhau không? {#sec:mlr-plus-and-minus}
 
-Nước trong chai không làm bạn bị điện giật. Trong đó có bao nhiêu điện tích dương thì có bấy nhiêu điện tích âm. Đây là một phép thử cho mọi cái nhãn.
+Chạm vào nước trong chai, bạn không thấy bị giật, vì trong đó có bao nhiêu điện tích dương thì có bấy nhiêu điện tích âm. Đây là một phép thử cho mọi cái nhãn.
 
 Một ion $\ce{Ca^2+}$ có hai điện tích, nên 1,50 mmol của nó mang theo 3,00 mmol điện tích dương. Hãy làm như thế với từng dòng rồi cộng lại:
 
