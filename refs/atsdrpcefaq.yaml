@@ -1,0 +1,11 @@
+key: atsdrpcefaq
+type: web
+title: "Tetrachloroethylene (PERC), ToxFAQs"
+publisher: "ATSDR"
+year: 2019
+url: "https://www.atsdr.cdc.gov/toxfaqs/tfacts18.pdf"
+accessed: 2026-12-24
+open: true
+note: "ATSDR is the Agency for Toxic Substances and Disease Registry in Atlanta. Read in full."
+uses:
+  E2/12: "At how many of the places on the national list tetrachloroethene was found."

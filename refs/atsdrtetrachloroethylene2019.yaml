@@ -9,3 +9,4 @@ open: true
 note: "ATSDR is the Agency for Toxic Substances and Disease Registry in Atlanta. Read in parts: the table of the physical and chemical properties."
 uses:
   E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."
+  E2/12: "The constant for organic carbon, for the retardation in sand."

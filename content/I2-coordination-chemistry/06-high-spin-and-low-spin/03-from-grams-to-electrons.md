@@ -56,7 +56,7 @@ The four dashed lines in @fig:spn-flat are at 1, 1.875, 3 and 4.375. Multiply ea
 *Step 5: take the mean of the squares.* For $n = 1$ it is 1. For $n = 2$ the strengths are 2, 0 and $-2$, and the mean is $8/3$. For $n = 3$ they are 3, 1, $-1$ and $-3$, and the mean is $20/4 = 5$. For 4 it is $40/5 = 8$, and for 5 it is $70/6 = 35/3$. Each of these is $n(n+2)/3$.
 
 *Step 6: put it together.*
-$$\chi_\mathrm{m}T = \frac{N_\mathrm{A}\mu_\mathrm{B}^2}{3k_\mathrm{B}}\,n(n+2) = 0.125\,n(n+2)\ \unit{K.cm^3/mol}.$$
+$$\chi_\mathrm{m}T = \frac{N_\mathrm{A}\mu_\mathrm{B}^2}{3k_\mathrm{B}}\,n(n+2) = \qty{0.125}{}\,n(n+2)\ \unit{K.cm^3/mol}.$$
 The number 0.125 comes from the constants of nature in the old units, and that it is so near to one eighth is an accident.
 :::
 
@@ -64,7 +64,7 @@ Chemists like to give the result as the strength of one magnet, in Bohr magneton
 
 ::: law law:spn-spin-only (The spin-only moment) {lean="none: it is used here as a rule to compare with measurements"}
 The *effective moment* of an ion is computed from a measured susceptibility by
-$$\mu_\mathrm{eff} = 2.828\,\sqrt{\chi_\mathrm{m}T},$$
+$$\mu_\mathrm{eff} = \qty{2.828}{}\,\sqrt{\chi_\mathrm{m}T},$$
 with $\chi_\mathrm{m}$ in $\unit{cm^3/mol}$ and $T$ in kelvin. The answer is in Bohr magnetons. If only the spins of $n$ single electrons are at work, it is the **spin-only moment**
 $$\mu_\mathrm{eff} = \sqrt{n(n+2)}.$$
 :::

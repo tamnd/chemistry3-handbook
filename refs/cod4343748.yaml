@@ -9,3 +9,4 @@ open: true
 note: "A cube with the edge 1016.6 pm, and the places of all atoms. One place in four of the hexacyanidoferrate is empty and has water in it. The entry takes them from Buser, Schwarzenbach, Petter and Ludi, Inorganic Chemistry 16, 1977, page 2704, doi 10.1021/ic50177a008."
 uses:
   I2/08: "Iron to carbon 191.8 to 192.3 pm in Prussian blue, for the row of six cyanides."
+  I2/13: "The distances in Prussian blue."

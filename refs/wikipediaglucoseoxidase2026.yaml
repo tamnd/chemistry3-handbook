@@ -9,3 +9,4 @@ open: true
 note: "Read for the CAS number 9001-37-0 and for the reaction of the enzyme with glucose."
 uses:
   O2/13: "That this enzyme takes the beta form only and still uses up all of the glucose."
+  A3/11: "That the enzyme takes electrons from glucose and passes them to oxygen or to an electrode."

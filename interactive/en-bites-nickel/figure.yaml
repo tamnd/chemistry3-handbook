@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: ask
-    label: {en: "Measure: 1 bond, 2 hand to hand, 3 bite, 4 next carbon", vi: "Đo: 1 liên kết, 2 giữa hai nguyên tử cho, 3 góc ở nickel, 4 carbon gần nhất"}
+    label: {en: "Measure: 1 bond, 2 hand to hand, 3 bite, 4 next carbon", vi: "Đo: 1 liên kết, 2 giữa hai nguyên tử cho, 3 góc cắn, 4 carbon gần nhất"}
     min: 1
     max: 4
     step: 1
@@ -29,16 +29,16 @@ readout:
 say:
   bond:
     en: "From nickel to one nitrogen. Turn the ion until you see all six nitrogen atoms at once."
-    vi: "Từ nickel đến một nguyên tử nitrogen. Hãy xoay ion cho đến khi thấy cả sáu nguyên tử nitrogen cùng lúc."
+    vi: "Từ nickel đến một nguyên tử nitơ. Hãy xoay ion cho đến khi thấy cả sáu nguyên tử nitơ cùng lúc."
   hands:
     en: "From one hand to the other. For a bite of 90 degrees it would have to be 302 pm."
-    vi: "Khoảng cách giữa hai nguyên tử cho của một phối tử. Muốn góc ở nickel là 90 độ thì khoảng cách này phải là 302 pm."
+    vi: "Từ \"tay\" này đến \"tay\" kia. Muốn góc cắn là 90 độ thì khoảng cách này phải là 302 pm."
   bite:
     en: "The bite. Look straight down on the ring of five. You see that it is less than a right angle."
-    vi: "Góc N-Ni-N của vòng. Hãy nhìn thẳng từ trên xuống vòng năm cạnh, bạn sẽ thấy nó nhỏ hơn góc vuông."
+    vi: "Góc cắn. Hãy nhìn thẳng từ trên xuống vòng năm, bạn sẽ thấy góc này nhỏ hơn góc vuông."
   carbon:
     en: "The next atoms after nitrogen. They are much further away and hold nothing."
-    vi: "Các nguyên tử gần nhất sau nitrogen. Chúng ở xa hơn nhiều và không liên kết với nickel."
+    vi: "Các nguyên tử gần nhất sau nitơ. Chúng ở xa hơn nhiều và không giữ gì cả."
 checks:
   - in: {ask: 1, turn: 0, tilt: 0}
     out: {value: 213.2, say: bond}

@@ -1,0 +1,42 @@
+# M1, chapter 6. Units with three equal arms. The loose share is ((1-p)/p)^3 above p = 1/2 and 1 below it. The still picture is figs/M1/m1-06-gel-share.py.
+inputs:
+  - key: done
+    label: {en: "Conversion, percent of the arms", vi: "Độ chuyển hoá, phần trăm số tay"}
+    min: 30
+    max: 100
+    step: 1
+    start: 55
+readout:
+  - key: net
+    label: {en: "Mass in the net, percent", vi: "Khối lượng trong lưới, phần trăm"}
+    digits: 1
+  - key: loose
+    label: {en: "Loose mass, percent", vi: "Khối lượng còn rời, phần trăm"}
+    digits: 1
+  - key: free
+    label: {en: "Arms that are still free, percent", vi: "Số tay còn trống, phần trăm"}
+    digits: 0
+say:
+  liquid:
+    en: "No net. All molecules are loose, and the sample flows."
+    vi: "Chưa có lưới. Mọi phân tử còn rời, và mẫu vẫn chảy."
+  point:
+    en: "The gel point. The net begins here with a share of zero."
+    vi: "Điểm gel. Lưới bắt đầu từ đây, với phần khối lượng bằng không."
+  both:
+    en: "One net, and loose molecules between its chains. A good solvent can wash them out."
+    vi: "Một tấm lưới, và những phân tử rời nằm giữa các mạch. Dung môi tốt rửa được chúng ra."
+  net:
+    en: "Nearly all of the mass is one molecule, and there are still free arms."
+    vi: "Gần như toàn bộ khối lượng là một phân tử, mà vẫn còn tay trống."
+checks:
+  - in: {done: 30}
+    out: {net: 0, loose: 100, free: 70, say: liquid}
+  - in: {done: 50}
+    out: {net: 0, loose: 100, free: 50, say: point}
+  - in: {done: 55}
+    out: {net: 45.22915101427502, loose: 54.77084898572498, free: 45, say: both}
+  - in: {done: 80}
+    out: {net: 98.4375, loose: 1.562499999999999, free: 20, say: both}
+  - in: {done: 100}
+    out: {net: 100, loose: 0, free: 0, say: net}

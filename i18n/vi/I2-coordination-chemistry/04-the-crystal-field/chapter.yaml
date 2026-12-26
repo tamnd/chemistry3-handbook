@@ -1,0 +1,11 @@
+title: Trường tinh thể
+budget: 42
+concepts: [crystal-field-splitting]
+figures: [i2-04-opening-blue-and-white, i2-04-three-views-blue-copper, i2-04-water-leaves-colour-leaves, i2-04-same-ion-other-neighbour, i2-04-check-what-changed, i2-04-metal-without-neighbours, i2-04-five-clouds-in-space, i2-04-aims-at-and-aims-between, i2-04-why-z-squared-counts-too, i2-04-sorted-two-and-three, i2-04-check-sort-two, i2-04-ball-of-charge, i2-04-why-the-mean-stays, i2-04-two-up-three-down, i2-04-add-the-electrons, i2-04-gap-in-three-units, i2-04-charges-come-near, i2-04-check-energy-of-d2, i2-04-cube-with-half-its-corners, i2-04-no-cloud-aims-well, i2-04-tetrahedron-turns-it-over, i2-04-cobalt-chloride-four, i2-04-pull-two-away, i2-04-square-in-four-levels, i2-04-nickel-cyanide-flat, i2-04-check-which-shape-which-levels, i2-04-model-against-measured, i2-04-what-holds-the-ligand, i2-04-list-of-faults, i2-04-check-model-or-fact, i2-04-error-split-orbital, i2-04-paper-clouds, i2-04-paper-lab-count, i2-04-problem-passport, i2-04-problem-three-level-drawings, i2-04-problem-cube, i2-04-problem-two-far-charges, i2-04-problem-three-stones, i2-04-answer-two-far-charges, i2-04-summary-three-fields]
+sources: [bethe1929, cod1518171, cod1527717, cod2106310, cod2107224, cod2204139, cod7061269, cod7061270, garcialastra2008, ibrahim2022, libretextscrystalfield2022, libretextslancashire2023, pubchem2026, raiguel2026, vanvleck1932, wagman1982, wildner2014]
+sims: []
+data: [gaps]
+source: content/I2-coordination-chemistry/04-the-crystal-field/chapter.yaml
+source_hash: 739c93a3
+translator: agent:vi-2026-12
+reviewed_by: ""

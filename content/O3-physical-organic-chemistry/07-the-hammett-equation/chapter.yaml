@@ -1,0 +1,7 @@
+title: The Hammett Equation
+budget: 46
+concepts: [linear-free-energy-relation, hammett-equation, substituent-constant, reaction-constant]
+figures: [o3-07-opening-nine-flasks, o3-07-far-side-of-the-ring, o3-07-ten-acids-in-order, o3-07-sigma-ruler, o3-07-why-meta-and-para-differ, o3-07-no-sigma-for-ortho, o3-07-check-sign-of-sigma, o3-07-hammett-line-of-the-esters, o3-07-three-views-hammett, o3-07-charge-builds-near-the-ring, o3-07-slope-as-a-question, o3-07-rho-ladder, o3-07-far-from-the-ring-less-slope, o3-07-acid-gives-zero, o3-07-amino-against-the-line, o3-07-check-read-a-slope, o3-07-benzyl-chlorides-with-water, o3-07-ring-holds-a-cation, o3-07-three-rulers, o3-07-phenols-two-rulers, o3-07-better-fit-is-no-proof, o3-07-check-which-ruler, o3-07-benzyl-chlorides-with-hydroxide, o3-07-two-ways-add, o3-07-two-steps-in-a-row, o3-07-check-up-or-down, o3-07-push-and-spread, o3-07-price-of-a-parameter, o3-07-drug-line, o3-07-milestone-sheet, o3-07-milestone-line, o3-07-misconception-sigma-of-a-group, o3-07-summary-sign-size-shape, o3-07-problem-sign-before-data, o3-07-problem-ortho-leaves, o3-07-problem-two-media, o3-07-problem-curved-plot, o3-07-problem-next-experiment, o3-07-answer-ortho-leaves, o3-07-history-hammett]
+sources: [roberts1977, pubchem2026, wikipediahammett2026, iupac2026, nbs1951, fernandes2021, swain1968, hansch1991, wikipediahansch2026, wikipedialouishammett2026, hammett1935, hammett1937, ingold1936, brown1958, mcdaniel1958]
+sims: []
+data: [O3/ethyl-benzoates, O3/benzyl-chlorides, O1/acids-o1]

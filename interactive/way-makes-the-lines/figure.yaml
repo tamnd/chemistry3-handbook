@@ -1,0 +1,44 @@
+# P5, chapter 12. The line R(1) of hydrogen chloride with its twin, seen through a signal that fades out softly at the way L.
+# The light behind the gas is mixed with the window L sinc(2uL)/(1 - (2uL)^2), and then made an absorbance. Only these two lines are in it.
+# The still picture is figs/P5/p5-12-way-makes-the-lines.py.
+inputs:
+  - key: way
+    label: {en: "Difference of the ways at the end", vi: "Hiệu hai quãng đường ở cuối"}
+    unit: "cm"
+    min: 0.4
+    max: 4.1
+    step: 0.1
+    start: 0.5
+readout:
+  - key: sharp
+    label: {en: "Resolution", vi: "Độ phân giải"}
+    unit: "cm⁻¹"
+    digits: 2
+  - key: readings
+    label: {en: "Readings", vi: "Số lần đọc"}
+    digits: 0
+say:
+  one:
+    en: "One flat hill. You could not even say that there are two kinds of chlorine."
+    vi: "Một ngọn đồi thấp. Bạn còn chẳng thể nói rằng có hai loại clo."
+  begin:
+    en: "A shoulder grows on the left, and then a second hill."
+    vi: "Bên trái nhô ra một cái vai, rồi thành ngọn đồi thứ hai."
+  two:
+    en: "Two lines, with a valley between them. They still get higher with each millimetre."
+    vi: "Hai vạch, giữa chúng có thung lũng. Thêm mỗi milimét, vạch lại cao lên."
+  thin:
+    en: "Two thin lines. The gas has not changed. Only the way of the mirror has."
+    vi: "Hai vạch mảnh. Khí vẫn thế. Chỉ quãng đường của gương là khác."
+# Computed in Python from the same rule.
+checks:
+  - in: {way: 0.4}
+    out: {sharp: 2.5, readings: 6319, top: 0.053533938850123884, say: one}
+  - in: {way: 0.5}
+    out: {sharp: 2.0, readings: 7899, top: 0.06405366100891527, say: one}
+  - in: {way: 1}
+    out: {sharp: 1.0, readings: 15798, top: 0.12450313078532767, say: begin}
+  - in: {way: 2}
+    out: {sharp: 0.5, readings: 31596, top: 0.23430159949610463, say: two}
+  - in: {way: 4}
+    out: {sharp: 0.25, readings: 63192, top: 0.40979085509348806, say: thin}

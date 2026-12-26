@@ -1,0 +1,11 @@
+key: usgsgroundwater1998
+type: web
+title: "General Facts and Concepts about Ground Water"
+publisher: "U.S. Geological Survey"
+year: 1998
+url: "https://pubs.usgs.gov/circ/circ1186/html/gen_facts.html"
+accessed: 2026-12-25
+open: true
+note: "A chapter of Circular 1186, Sustainability of Ground-Water Resources. Read for the speed of ground water."
+uses:
+  E2/12: "How fast and how slow ground water moves."

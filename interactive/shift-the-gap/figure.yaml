@@ -3,7 +3,7 @@
 # and 18,000 x 0.0119627 = 215 kJ/mol. The brightness and the words in the checks are from the Python program figs/I2/_i2_05.py.
 inputs:
   - key: gap
-    label: {en: "Gap of chromium, per centimetre", vi: "Độ tách mức của chromium, cm⁻¹"}
+    label: {en: "Gap of chromium, per centimetre", vi: "Khe của chromium, cm⁻¹"}
     min: 15500
     max: 19500
     step: 100
@@ -20,7 +20,7 @@ readout:
     unit: "nm"
     digits: 0
   - key: kj
-    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    label: {en: "The same gap", vi: "Cũng khe ấy"}
     unit: "kJ/mol"
     digits: 0
   - key: left

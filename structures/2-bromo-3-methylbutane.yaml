@@ -1,0 +1,14 @@
+id: 2-bromo-3-methylbutane
+name: 2-bromo-3-methylbutane
+formula: C5H11Br
+charge: 0
+smiles: "CC(Br)C(C)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-0.433, 1.25]

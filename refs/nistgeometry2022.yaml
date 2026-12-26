@@ -15,6 +15,7 @@ uses:
   I2/08: "The length of the free molecule of carbon monoxide, 112.8 pm."
   O2/09: "The six equal bonds of benzene, 139.7 pm."
   O3/02: "The shapes of ethane, ethene and cyclopropane, and the lengths of their C-H bonds."
+  O3/03: "The measured shapes of ethane, methanol, methylamine and three halogenated ethanes."
+  P5/06: "The bonds of water, 95.8 pm and 104.5 degrees, and of carbon dioxide, 116.2 pm."
   Q1/12: "The bond lengths of ethene, butadiene, benzene, naphthalene and azulene, and the twist of 18 degrees of 1,3-cyclohexadiene. Read on 2026-12-23."
   Q1/13: "The length and the angle of the bonds in water."
-  P5/06: "The bonds of water, 95.8 pm and 104.5 degrees, and of carbon dioxide, 116.2 pm."
