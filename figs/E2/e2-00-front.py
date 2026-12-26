@@ -153,7 +153,7 @@ def a_range(c):
 NICE = {"red-cabbage": "red cabbage", "coffee-filter": "coffee filters, white", "measuring-jug": "measuring jug", "pocket-scale": "pocket scale, 0.01 g",
         "safety-glasses": "safety glasses", "cloth": "white cotton cloth", "rain-water": "rain water", "syringe": "syringe, no needle", "hand-lens": "hand lens",
         "vinegar": "vinegar, 5 percent", "sand": "washed play sand", "cress-seeds": "cress seeds, for eating", "warm-water": "warm water", "paper": "paper",
-        "phone": "phone with a barometer"}
+        "phone": "phone with a barometer", "plastic-cup": "clear plastic cup"}
 
 
 def largest(amounts):
