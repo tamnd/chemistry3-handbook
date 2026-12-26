@@ -1,7 +1,7 @@
 ---
 title: Giúp nhóm OH rời đi
 source: content/O1-organic-chemistry-i/13-alcohols-ethers-and-epoxides/02-help-the-oh-to-leave.md
-source_hash: 4f0a5409
+source_hash: 2afcfd12
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Nhóm rời mang theo cặp electron của liên kết. Nó mang được cặp 
 ::: example ex:oxy-oh-stays (Vì sao OH ở lại?)
 *Hãy so sánh ba nhóm rời qua các acid mà chúng tạo ra khi nhận một proton: $\ce{HO-}$, $\ce{Cl-}$ và nước. Các acid ấy khác nhau bao nhiêu luỹ thừa của mười?*
 
-*Lời giải.* Acid của $\ce{HO-}$ là nước, có $\mathrm{p}K_\mathrm{a} = 14{,}0$. Acid của $\ce{Cl-}$ là $\ce{HCl}$, có −7,0. Đó là 21 luỹ thừa của mười. Bây giờ hãy đặt một proton lên nguyên tử oxygen *trước khi* nó rời đi. Khi ấy thứ ra đi không phải là $\ce{HO-}$ mà là một phân tử nước. Acid của nước là $\ce{H3O+}$, có 0,0. Một proton đã dời nhóm này đi 14 luỹ thừa của mười, tức hai phần ba quãng đến chloride.
+*Lời giải.* Acid của $\ce{HO-}$ là nước, có $\mathrm{p}K_\mathrm{a} = 14{,}0$. Acid của $\ce{Cl-}$ là $\ce{HCl}$, có khoảng −7. Đó là khoảng 21 luỹ thừa của mười. Bây giờ hãy đặt một proton lên nguyên tử oxygen *trước khi* nó rời đi. Khi ấy thứ ra đi không phải là $\ce{HO-}$ mà là một phân tử nước. Acid của nước là $\ce{H3O+}$, có 0,0. Một proton đã dời nhóm này đi 14 luỹ thừa của mười, tức hai phần ba quãng đến chloride.
 
 *Kiểm tra.* Ethanol với hydrogen bromide đúng là cho bromoethane, còn ethanol với natri bromide thì không. Chất phản ứng $\ce{Br-}$ giống nhau ở cả hai. Chỉ có proton là mới.
 :::

@@ -89,7 +89,7 @@ The benzyl cation has a ring of benzene at the charged carbon atom, and three pl
 A radical has seven electrons at its carbon atom, one too few. A cation has two too few. So the same neighbours should help a radical too, and less. The first column of @ex:hil-cation-cost shows it. The C−H bond gets weaker from methane (439) over primary (423) and secondary (413) to tertiary (404 kJ/mol): together 35, where the cations differ by 338. A double bond or a benzene ring next door does more for a radical, 67 and 63. The left part of @fig:hil-radical-and-anion-ladders has the ladder of the radicals beside that of the cations.
 
 ::: figure fig:hil-radical-and-anion-ladders {fig=o1-07-radical-and-anion-ladders width=1}
-Left: what a neighbour saves, for radicals (by the energy to break the C−H bond) and for cations, on one scale. Right: carbanions, by the acid strength of their C−H bond in water; the values for ethene and methane are estimates. Data: [@blanksby2003] and [@openstax2024].
+Left: what a neighbour saves, for radicals (by the energy to break the C−H bond) and for cations, on one scale. Right: carbanions, by the acid strength of their C−H bond in water; the values for ethene and methane are estimates. Data: [@blanksby2003], [@libretextsacetylide2026], [@wikipediacarbanion2026] and [@reich2024].
 :::
 
 ::: definition def:hil-carbanion (Carbanion)
@@ -98,12 +98,12 @@ A **carbanion** is an ion in which a carbon atom has three neighbours, a lone pa
 
 A carbanion lacks no electrons. Its carbon atom has a full eight, with one lone pair and a negative charge that carbon holds badly. What helps it, then? Something that takes the charge over, or holds the pair more tightly. A good measure is the acid strength of the C−H bond that leaves the carbanion behind. A small p$K_\mathrm{a}$ is a stable anion.
 
-- *The kind of orbital.* Methane has a p$K_\mathrm{a}$ of about 60, ethene 44 and ethyne 25 [@openstax2024]. The lone pair sits in an sp³, an sp² and an sp orbital. The more s there is in it, the nearer the pair is to the nucleus. From methane to ethyne this is 35 powers of ten, 200 kJ/mol.
-- *A neighbour that takes the charge.* In propan-2-one the carbon atom beside the C=O group has a p$K_\mathrm{a}$ of 19.3. The charge goes over to the oxygen atom, which carries it more easily. That is 41 powers of ten better than methane.
+- *The kind of orbital.* Methane has a p$K_\mathrm{a}$ of about 56 [@wikipediacarbanion2026], ethene 44 and ethyne 25 [@libretextsacetylide2026]. The lone pair sits in an sp³, an sp² and an sp orbital. The more s there is in it, the nearer the pair is to the nucleus. From methane to ethyne this is 31 powers of ten, about 180 kJ/mol.
+- *A neighbour that takes the charge.* In propan-2-one the carbon atom beside the C=O group has a p$K_\mathrm{a}$ of 19.3 [@reich2024]. The charge goes over to the oxygen atom, which carries it more easily. That is about 37 powers of ten better than methane.
 
 And methyl groups? Many books write the ladder of the cations upside down: methyl best, tertiary worst. The argument is that a methyl group pushes electrons to a place that has too many already. We looked for the measurement behind it. In the gas, the energy to take $\ce{H+}$ from an alkane was estimated from the ratio in which two products form; the NIST WebBook has the values [@linstrom2026; @depuy1989]. Methane needs $1744 \pm 3$ kJ/mol, ethane $1758 \pm 8$, and 2-methylpropane $1728 \pm 8$, for each of its two kinds of hydrogen atoms. So ethane is worse than methane, as the books say. But 2-methylpropane, with the most methyl groups, is *better* than methane. The simple ladder does not hold in the gas. In solution these anions take a proton from nearly everything, so their p$K_\mathrm{a}$ values are only estimates.
 
-So we do not build on that ladder. For carbanions remember the two bullets above. They are worth 16 to 41 powers of ten, and nobody doubts them.
+So we do not build on that ladder. For carbanions remember the two bullets above. They are worth 12 to 37 powers of ten, and nobody doubts them.
 
 Look at the four cations of @fig:hil-check-lowest-valley before you answer.
 
