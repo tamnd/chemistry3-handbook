@@ -1,0 +1,13 @@
+key: kjaer2022
+type: article
+authors: ["Kurt H. Kjær", "Mikkel Winther Pedersen", "Bianca De Sanctis", "others"]
+title: "A 2-million-year-old ecosystem in Greenland uncovered by environmental DNA"
+journal: "Nature"
+volume: "612"
+year: 2022
+pages: "283-291"
+doi: 10.1038/s41586-022-05453-y
+open: true
+note: "Under CC BY 4.0. Read in parts: the pages on the age, on the cold and on the state of the DNA."
+uses:
+  B3/05: "The oldest DNA read so far, and how much slower it falls apart at −17 °C."

@@ -1,0 +1,13 @@
+key: lindahl1993
+type: article
+authors: ["Tomas Lindahl"]
+title: "Instability and decay of the primary structure of DNA"
+journal: "Nature"
+volume: "362"
+year: 1993
+pages: "709-715"
+doi: 10.1038/362709a0
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/05: "The review of what water and oxygen do to DNA in a cell."

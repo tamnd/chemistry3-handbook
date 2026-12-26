@@ -11,3 +11,4 @@ open: true
 note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers."
 uses:
   B3/01: "Which cells hold a gene, as 751 students answered."
+  B3/05: "One student in four says that a change in DNA is a mutation only if it changes a protein."

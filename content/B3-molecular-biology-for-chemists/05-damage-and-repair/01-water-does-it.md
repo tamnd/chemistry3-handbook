@@ -57,10 +57,10 @@ How long you wait until one purine falls, in one letter, in a gene of 1431 pairs
 
 ## C becomes U {#sec:dmg-c-becomes-u}
 
-The second work of water leaves the letter on its sugar and changes what it says. C has an $\ce{NH2}$ group at C4. Water adds at this carbon. For a moment C4 has four single bonds, and then ammonia leaves.
+The second work of water leaves the letter on its sugar and changes what it says. C has an $\ce{NH2}$ group at C4. Water adds at this carbon. For a moment C4 has four single bonds. Two protons change their places, and then ammonia leaves.
 
 ::: figure fig:dmg-c-becomes-u {fig=b3-05-c-becomes-u width=1}
-From C to U in three pictures. Water adds to the C=N side of the ring at C4, a proton moves, and ammonia goes. The atoms that change are in colour.
+From C to U in three pictures. Water adds to the C=N side of the ring at C4, two protons move, and ammonia goes. The atoms that change are in colour.
 :::
 
 $$ \ce{C4H5N3O + H2O -> C4H4N2O2 + NH3} $$
@@ -69,7 +69,7 @@ Compare it with an ester or an amide. An atom with two pairs of its own comes, a
 
 How fast is this? A group in North Carolina heated solutions of the base C in closed tubes to between 90 and 200 °C, where one does not wait for centuries. From the line of their points they computed $\qty{1.6e-10}{s^{-1}}$ at 25 °C, for the base in water at pH 7 [@lewis2016]. In a single strand of DNA it was about half as fast. In a double strand it was more than a hundred times slower. Why would the helix protect a letter? The place where water must add lies inside, between two neighbours and beside its partner.
 
-Now count, as before. With the line of the paper, one C in a double strand waits longer than $4 \times 10^{11}$ seconds at 37 °C. A cell has about 2.5 thousand million C. So up to about 660 of them become U in a day. If the DNA lay open as a single strand, it would be a hundred times as many. So the helix does more than carry a message. It keeps the water out.
+Now count, as before. With the line of the paper, one C in a double strand waits longer than $3.3 \times 10^{11}$ seconds at 37 °C. A cell has about 2.5 thousand million C. So up to about 660 of them become U in a day. If the DNA lay open as a single strand, it would be a hundred times as many. So the helix does more than carry a message. It keeps the water out.
 
 ## What cold does {#sec:dmg-in-the-cold}
 
@@ -88,7 +88,7 @@ Did you guess 2 or 10? Many reactions in a kitchen slow down two or three times 
 
 The number for ice needs a warning. The law knows warm and cold, but it does not know that water freezes. In ice the molecules cannot move about freely, and between the crystals a little salty water may stay. So read 6300 as "thousands of times", and not as a measurement.
 
-::: figure fig:dmg-slide-temperature {fig=b3-05-slide-the-temperature width=1 interactive=slide-the-temperature}
+::: figure fig:dmg-slide-temperature {fig=b3-05-slide-the-temperature width=1 interactive=cold-slows-water}
 How many times slower C becomes U than at 37 °C. The line is computed with $\Delta H^\ddagger = \qty{98}{kJ/mol}$. Under 0 °C it is dashed, for nobody asked the law about ice.
 :::
 

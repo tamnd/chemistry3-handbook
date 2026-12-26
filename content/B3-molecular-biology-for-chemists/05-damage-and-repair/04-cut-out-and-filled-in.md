@@ -63,10 +63,10 @@ We do not have this enzyme. Among the mammals those with a placenta have lost it
 
 ::: check chk:dmg-which-repair
 ::: figure fig:dmg-check-which {fig=b3-05-check-which-repair width=1}
-Four damaged places, a to d, and three ways to mend, 1 to 3.
+Four damaged places, a to d, and three ways to mend, 1 to 3. The damage b lies in our skin, and c in a bacterium that stands in the light.
 :::
 
 1. Give each damaged place in @fig:dmg-check-which one way of repair. One way is used twice.
-2. Which of the three ways needs the other strand as a mould, and which does not?
+2. Which of the three ways need the other strand as a mould, and which does not?
 3. At place d the letter G stands opposite the damage. Which letter will the polymerase put in?
 :::
