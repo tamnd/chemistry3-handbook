@@ -18,7 +18,7 @@ $$ \texttt{TTTTTTAAAAAG} . $$
 
 It lies in an intron, one of the pieces that are cut out of the message before it is read as protein (@sec:tfp-gene-of-the-book).
 
-So we can say where the text will open, and we have not looked at a single molecule. But be careful with the word *where*. One weak step does not make a weak place. If one pair opens in the middle of a closed helix, the helix loses *two* stacks, one on each side, and the open strands must make a tight loop. That is dear. A place opens when a whole row of weak steps together pays for the loop. Small and short-lived openings happen everywhere, of course. Volume B1 calls this breathing (@sec:dna-melt).
+So we can say where the text will open, and we have not looked at a single molecule. But be careful with the word *where*. One weak step does not make a weak place. If one pair opens in the middle of a closed helix, the helix loses *two* stacks, one on each side, and the open strands must make a tight loop. That is dear. A place opens when a whole row of weak steps together pays for the loop. Small and short-lived openings happen everywhere. Volume B1 calls this breathing (@sec:dna-melt).
 
 ::: remark rem:dhm-ends (Ends are cheap)
 An end needs no loop. It has a neighbour on one side only. So a helix also opens from its ends, and it does so at temperatures where no loop is possible in the middle. A short helix *has* mostly ends. This is why the middle letter of twenty is safer than the first one.

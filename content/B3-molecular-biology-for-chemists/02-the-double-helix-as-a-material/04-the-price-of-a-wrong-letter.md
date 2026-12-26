@@ -7,7 +7,7 @@ The hydrogen bonds choose the partner. So much we have said, and now we ask how 
 ## What does a wrong pair look like? {#sec:dhm-wrong-pairs}
 
 ::: definition def:dhm-mismatch (Base mismatch) {lean="none: a definition, with nothing to prove"}
-A **base mismatch**, or a wrong pair, is a place in a double helix where the two bases that stand opposite each other are not A with T and not G with C.
+A **mismatch**, or a wrong pair, is a place in a double helix where the two bases that stand opposite each other are not A with T and not G with C.
 :::
 
 ::: figure fig:dhm-right-and-wrong {fig=b3-02-right-and-wrong-pairs width=1}

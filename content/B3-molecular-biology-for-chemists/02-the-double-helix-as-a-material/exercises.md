@@ -76,7 +76,7 @@ Formamide is $\ce{H-CO-NH2}$. Each mol/L of it in the water lowers the melting t
 
 1. Draw formamide. Which of its groups give a hydrogen bond, and which take one?
 2. Draw it beside the edge of an A that has lost its partner.
-3. Water can make these bonds too. So this alone cannot be the whole answer. What else could formamide do, if you think of the faces of the plates?
+3. Water can make these bonds too. So this by itself cannot be the whole answer. What else could formamide do, if you think of the faces of the plates?
 4. By how many degrees does the melting temperature fall in 2 mol/L of formamide? To which change of the salt does this correspond for a long DNA?
 :::
 
@@ -113,7 +113,7 @@ The sea has 0.47 mol of sodium and 0.053 mol of magnesium in a kilogram [@wikipe
 1. The cell has four times less of the single ions. How many degrees would this cost a short helix, by @law:dhm-salt?
 2. Compute the ratio of @sec:dhm-magnesium for both waters. Which ions decide?
 3. Why is the true difference smaller than your number from part 1?
-4. In a cell most of the DNA is not alone in the water. What else has positive charges and could do the work of salt?
+4. In a cell most of the DNA has company in the water. What else has positive charges and could do the work of salt?
 :::
 
 ## A long evening

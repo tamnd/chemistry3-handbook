@@ -41,7 +41,7 @@ The logarithm of a number below one is negative. So with less salt $\Delta S^\ci
 ::: example ex:dhm-salt (Twenty letters in four waters)
 **At which temperatures does the helix of AGCCTTTGTGAACCAACACC melt in 1, 0.15, 0.05 and 0.01 mol/L of salt, with 1 µmol/L of strands?** *First the sum over the steps, then the salt, then the formula.*
 
-*The sum.* The helix has $n = 19$ steps, one end with A and one end with C. The table gives $\Delta H^\circ = -646.0$ kJ/mol and $\Delta S^\circ = -1741.4$ J/(mol K) in 1 mol/L. (A program added them with one more digit. By hand you may get 0.2 more.)
+*The sum.* The helix has $n = 19$ steps, one end with A and one end with C. In 1 mol/L the table gives −646.0 kJ/mol for the enthalpy and −1741.4 J/(mol K) for the entropy. (A program added them with one more digit. By hand you may get 0.2 more.)
 
 *The strands.* They are two different ones, so $R\ln(C/4) = 8.314 \times \ln(2.5\times10^{-7}) = -126.4$ J/(mol K).
 

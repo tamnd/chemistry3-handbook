@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="226.87pt" viewBox="0 0 374.36 226.87">
 <!-- figure b3-01-equal-pairs from figs/B3/b3-01-equal-pairs.py, function equal_pairs; fig:tfp-equal-pairs -->
-<metadata id="m3-figure">{"name": "b3-01-equal-pairs", "source": "figs/B3/b3-01-equal-pairs.py", "function": "equal_pairs", "labels": ["fig:tfp-equal-pairs"], "sha256": "b52b040b4c38d21eebd5f156a3abc78952ac21ccb82e22e3276446261bc80acb", "kind": "graph", "alt": "A square graph with the share of A or G on the lower side and that of T or C on the other side. Eight points lie close to the line of equal shares: G and C of yeast, human, wheat and maize below 25 percent, A and T of maize, wheat, human and yeast above it. A dashed cross marks 25 and 25."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-equal-pairs", "source": "figs/B3/b3-01-equal-pairs.py", "function": "equal_pairs", "labels": ["fig:tfp-equal-pairs"], "sha256": "7150914d32abdf24261931fe6cc0f3e40dc4cbc982be31b01f8b8d5d29509a9a", "kind": "graph", "alt": "A square graph with the share of A or G on the lower side and that of T or C on the other side. Eight points lie close to the line of equal shares: G and C of yeast, human, wheat and maize below 25 percent, A and T of maize, wheat, human and yeast above it. A dashed cross marks 25 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
