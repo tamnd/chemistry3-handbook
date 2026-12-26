@@ -93,7 +93,7 @@ Hydrogen at 1.4 bohr with sets of growing size. Blue: one determinant. Purple: a
 
 The place where the blue points come to rest is the *limit* of the method. The rest that stays is 0.041 $E_\mathrm{h}$ for hydrogen, or 1.1 eV. No set of functions removes it, because it is not a fault of the functions. It comes from the first decision, the average cloud. The purple points use the same functions and drop this decision, and they go on down to the exact value.
 
-So you have two errors with two cures, and it pays to keep them apart. If the functions are too few, take more. If the average cloud is the trouble, more functions are money thrown away. Chapter 14 has a name for the second error, and it shows what it looks like.
+So you have two errors with two cures, and it pays to keep them apart. If the functions are too few, take more. If the average cloud is the trouble, more functions are money thrown away. The second error is the *correlation* that Chapter 8 weighed for helium. Chapter 14 weighs it for molecules and shows what it looks like.
 
 For our ion the same is true. The card gives −2.8607 $E_\mathrm{h}$. With a large set, one determinant gives −2.9329, and all arrangements in this set give −2.9775. Of the miss of 0.117 $E_\mathrm{h}$, the functions have 0.072 and the average cloud has 0.045.
 

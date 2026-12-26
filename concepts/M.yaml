@@ -181,7 +181,7 @@
     vi: sự polymer hoá sống
   forms:
     en: [living polymerizations]
-  home: M1/10-control
+  home: M1/10-control/01-nobody-dies
   prerequisites: [chain-growth-polymerization, dispersity]
 - id: dormant-chain
   term:
@@ -189,7 +189,7 @@
     vi: mạch ngủ
   forms:
     en: [dormant chains]
-  home: M1/10-control
+  home: M1/10-control/03-chains-that-sleep
   prerequisites: [living-polymerization, radical]
 - id: block-copolymer
   term:
@@ -197,7 +197,7 @@
     vi: copolymer khối
   forms:
     en: [block copolymers]
-  home: M1/10-control
+  home: M1/10-control/05-what-one-can-build
   prerequisites: [copolymer, living-polymerization]
 - id: tacticity
   term:
@@ -221,7 +221,7 @@
     vi: sự polymer hoá mở vòng
   forms:
     en: [ring-opening polymerizations]
-  home: M1/12-rings-that-open
+  home: M1/12-rings-that-open/01-same-formula-two-ways
   prerequisites: [chain-growth-polymerization, ring-strain, ceiling-temperature]
 - id: semicrystalline-polymer
   term:
@@ -229,7 +229,7 @@
     vi: polymer bán tinh thể
   forms:
     en: [semicrystalline polymers]
-  home: M1/13-hard-soft-and-stretchy
+  home: M1/13-hard-soft-and-stretchy/02-crystals-in-a-tangle
   prerequisites: [polymer, tacticity]
 - id: elastomer
   term:
@@ -237,7 +237,7 @@
     vi: chất đàn hồi
   forms:
     en: [elastomers]
-  home: M1/13-hard-soft-and-stretchy
+  home: M1/13-hard-soft-and-stretchy/04-stretch-and-come-back
   prerequisites: [polymer-network]
 - id: plasticizer
   term:
