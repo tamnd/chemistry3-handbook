@@ -1562,7 +1562,7 @@
     vi: năng lượng ion hoá thẳng đứng
   forms:
     en: [vertical ionization energies]
-  home: P5/11-knocking-electrons-out
+  home: P5/11-knocking-electrons-out/02-three-bands-of-nitrogen
   prerequisites: [ionization-energy, franck-condon-principle]
 - id: spectral-resolution
   term:
