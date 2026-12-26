@@ -1043,7 +1043,7 @@ clean-packs:
   words: {en: ["clean packs", "empty packs"], vi: ["bao bì sạch", "bao bì rỗng"]}
   kit: kitchen
   limits:
-    undergraduate: {amount: the packs of one week}
+    undergraduate: {amount: 40 pieces}
   buy: {en: "none: the packs of the home", vi: "không mua: bao bì có sẵn trong nhà"}
   disposal: {en: "the collections for paper, plastic and glass on the same day", vi: "bỏ vào nơi thu gom giấy, nhựa và thuỷ tinh ngay trong ngày"}
-  note: "Of food and paper goods only, washed and dry, for weighing. Metal, sharp edges, broken glass, spray cans and packs of cleaning products, medicines, paints and garden products stay out and are only counted. An adult puts whole glass on the scale. No plastic bag lies within reach of a small child, because a bag over the face stops the breath. Nobody cuts, presses or opens a pack for the lab."
+  note: "The packs of one week, 40 at most. Of food and paper goods only, washed and dry, for weighing. Metal, sharp edges, broken glass, spray cans and packs of cleaning products, medicines, paints and garden products stay out and are only counted. An adult puts whole glass on the scale. No plastic bag lies within reach of a small child, because a bag over the face stops the breath. Nobody cuts, presses or opens a pack for the lab."
