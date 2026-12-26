@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: h
-    label: {en: "Nitrogen: above the groups (1), below them (-1)", vi: "Nitrogen: trên ba nhóm (1), dưới ba nhóm (-1)"}
+    label: {en: "Nitrogen: above the groups (1), below them (-1)", vi: "Nitơ: phía trên ba nhóm (1), phía dưới ba nhóm (-1)"}
     min: -1
     max: 1
     step: 0.1
@@ -22,22 +22,22 @@ inputs:
     start: 15
 readout:
   - key: hill
-    label: {en: "Height on the hill", vi: "Độ cao trên đồi năng lượng"}
+    label: {en: "Height on the hill", vi: "Độ cao trên ngọn đồi"}
     unit: "kJ/mol"
     digits: 1
 say:
   up:
     en: "The nitrogen atom is above the three groups, and its pair points up. This is a valley."
-    vi: "Nguyên tử nitrogen nằm trên ba nhóm, và cặp electron của nó hướng lên. Đây là một thung lũng."
+    vi: "Nguyên tử nitơ nằm phía trên ba nhóm, và cặp electron của nó hướng lên. Đây là một thung lũng."
   way:
     en: "On the way. The pyramid gets flatter or steeper, and no bond breaks."
-    vi: "Đang trên đường. Hình chóp dẹt đi hoặc nhọn lên, và không liên kết nào đứt."
+    vi: "Đang trên đường. Hình chóp dẹt đi hoặc nhọn lên, và không liên kết nào bị cắt."
   flat:
     en: "All four atoms lie in one plane. The pair is half above and half below. This is the top of the hill."
-    vi: "Cả bốn nguyên tử nằm trên một mặt phẳng. Cặp electron nửa ở trên, nửa ở dưới. Đây là đỉnh đồi."
+    vi: "Cả bốn nguyên tử nằm trên một mặt phẳng. Cặp electron nửa ở trên, nửa ở dưới. Đây là đỉnh của ngọn đồi."
   down:
     en: "The pair has come out on the other side. With three equal groups this is the first molecule again, turned over."
-    vi: "Cặp electron đã ra ở phía bên kia. Với ba nhóm giống nhau, đây lại là phân tử ban đầu, chỉ lật ngược."
+    vi: "Cặp electron đã ra ở phía bên kia. Với ba nhóm giống nhau, đây lại là phân tử ban đầu, chỉ lộn ngược."
 checks:
   - in: {h: 1}
     out: {hill: 0.0, say: up}

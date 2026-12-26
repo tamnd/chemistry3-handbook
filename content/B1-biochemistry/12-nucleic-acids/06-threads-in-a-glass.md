@@ -18,6 +18,7 @@ An adult does all steps with the bottle of alcohol. The pictograms are flame (GH
 - *Safety glasses*, one pair for each person at the table, from before the bottle is opened until all is washed.
 - *Not for food.* Lay a slip "LAB, do not eat" beside the fruit and a slip "LAB, do not drink" beside the glasses and beside the cup of alcohol, for it looks like water. Nobody tastes anything, also not the rest of the fruit.
 - *No child under six years and no pet* is in the room until all is put away.
+- *A broken glass:* the adult picks up the pieces, with shoes on and with thick gloves or a thick cloth, and nobody else touches them.
 - *Throw away:* the adult pours the liquids down the sink with much water. Filter and fruit go into the bin. The adult washes glasses and fork with soap, and locks the bottle away. All wash their hands.
 - *In an eye:* rinse at once with running water, and take contact lenses out if that is easy. Somebody else calls the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
 - *Swallowed:* call the poison centre at once, and do not make the person vomit.

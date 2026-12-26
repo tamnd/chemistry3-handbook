@@ -424,7 +424,7 @@
     vi: hệ số truyền nhiệt
   forms:
     en: [heat transfer coefficients]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/01-the-film-gets-a-name
   prerequisites: [heat-flux, thermal-resistance]
 - id: mass-transfer-coefficient
   term:
@@ -432,7 +432,7 @@
     vi: hệ số truyền khối
   forms:
     en: [mass transfer coefficients]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/01-the-film-gets-a-name
   prerequisites: [stagnant-film]
 - id: reynolds-number
   term:
@@ -440,13 +440,13 @@
     vi: số Reynolds
   forms:
     en: [Reynolds numbers]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/02-smooth-or-wild
   prerequisites: [viscosity, dimensionless-number]
 - id: turbulent-flow
   term:
     en: turbulent flow
     vi: chảy rối
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/02-smooth-or-wild
   prerequisites: [reynolds-number, laminar-flow]
 - id: dimensionless-number
   term:
@@ -454,7 +454,7 @@
     vi: chuẩn số không thứ nguyên
   forms:
     en: [dimensionless numbers, pure number, pure numbers]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/03-pure-numbers
   prerequisites: [dimension-of-a-quantity]
 - id: transport-analogy
   term:
@@ -462,7 +462,7 @@
     vi: sự tương tự của ba dòng truyền
   forms:
     en: [transport analogy]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/04-one-curve-for-three-fluxes
   prerequisites: [heat-transfer-coefficient, mass-transfer-coefficient, dimensionless-number]
 - id: wet-bulb-temperature
   term:
@@ -470,7 +470,7 @@
     vi: nhiệt độ bầu ướt
   forms:
     en: [wet-bulb temperatures]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/04-one-curve-for-three-fluxes
   prerequisites: [relative-humidity, transport-analogy]
 - id: friction-factor
   term:
@@ -785,7 +785,7 @@
 - id: biogenic-carbon
   term:
     en: biogenic carbon
-    vi: cacbon có nguồn gốc sinh học
+    vi: carbon có nguồn gốc sinh học
   home: T3/07-carbon-that-grows
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
@@ -869,7 +869,7 @@
 - id: carbon-footprint
   term:
     en: carbon footprint
-    vi: dấu chân cacbon
+    vi: dấu chân carbon
   forms:
     en: [carbon footprints]
   home: T3/10-life-cycle-assessment
@@ -1097,7 +1097,7 @@
 - id: superphosphate
   term:
     en: superphosphate
-    vi: superphosphat
+    vi: superphosphate
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [contact-process]
 - id: phosphogypsum
@@ -1109,7 +1109,7 @@
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
-    vi: quá trình clorua
+    vi: quá trình chloride
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [recycle]
 - id: steam-cracking
@@ -1147,7 +1147,7 @@
 - id: btx
   term:
     en: BTX aromatics
-    vi: nhóm BTX (benzen, toluen, xylen)
+    vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
   home: T4/11-aromatics-dyes-and-intermediates
@@ -1155,7 +1155,7 @@
 - id: cumene-process
   term:
     en: cumene process
-    vi: quá trình cumen
+    vi: quá trình cumene
   home: T4/11-aromatics-dyes-and-intermediates
   prerequisites: [btx, co-product]
 - id: c1-chemistry

@@ -1,0 +1,2 @@
+- Safety: B1 Chapter 12: the lab "Threads in a glass" says who picks up a broken glass, in English and in Vietnamese.
+- Changed: the Vietnamese names of some terms of T3 and T4 (superphosphate, cumene, chloride, carbon, enthalpy) follow the names of the programme of 2018, as in the other volumes.

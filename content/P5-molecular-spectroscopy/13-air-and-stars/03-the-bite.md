@@ -16,7 +16,7 @@ At 900 cm⁻¹ the light of the ground gets out, and the satellite sees 288 K. A
 
 ## Taken, shared, sent {#sec:sky-taken-shared-sent}
 
-What happens to a packet of 667 cm⁻¹ that leaves the ground? It does not get far. In our model half of all such packets have met a molecule of carbon dioxide after three metres. The molecule takes the packet and bends.
+What happens to a packet of 667 cm⁻¹ that leaves the ground? It does not get far. In our model half of all such packets have met a molecule of carbon dioxide after four metres. The molecule takes the packet and bends.
 
 Now comes the step that decides everything. The molecule could send the packet away again. But it has neighbours. One of them bumps into it long before that, and then another one, billions of times in a second. One of these bumps takes the packet away and turns it into motion. The bend is over, and the air is a tiny bit warmer (@fig:sky-steps).
 
@@ -61,7 +61,7 @@ The function $\tau\mathrm{e}^{-\tau}$ is zero at $\tau = 0$, it is nearly zero f
 :::
 
 ::: figure fig:sky-last-stop {fig=p5-13-last-stop width=1}
-From which height does the light come? The curve shows what each layer adds at 727 cm⁻¹, calculated with our small model. The best height is at $\tau = 1$. Above it few molecules send, below it little light gets out. The part that counts is about 9 km thick, so "the height" is a round word.
+From which height does the light come? The curve shows what each layer adds at 727 cm⁻¹, calculated with our small model. The largest value is at 7.3 km. The place with $\tau = 1$ is close to it, at 6.9 km. The two are not equal, because the air gets colder on the way up and does not thin by equal factors. Above, few molecules send, and from below little light gets out. The part that counts is about 9 km thick, so "the height" is a round word.
 :::
 
 We will call this height the *last stop*. Think of a packet that is handed on from floor to floor. At the last stop it gets off and is not caught any more. The picture has a limit, and @fig:sky-last-stop shows it: the last stop is a broad band of heights and no line. A strip has many colours as well, and each of them has its own last stop. So the 227 K of our strip is a mean over warm and cold heights, and no thermometer at one height has to show it.
@@ -80,13 +80,13 @@ If the air had the same temperature at all heights, the bite would not be there,
 
 ## Where the bite is gone {#sec:sky-bite-is-gone}
 
-The high ice of Antarctica in September: the Sun has been away for months, and the ground is as cold as the air far above. The other satellite of the pair passed over it, and AIRS did as well (@fig:sky-bite-gone).
+The high ice of Antarctica at the beginning of September: the Sun was away for months and came back only some two weeks ago, low over the ice. The ground is still as cold as the air far above. The other satellite of the pair passed over it, and AIRS did as well (@fig:sky-bite-gone).
 
 ::: figure fig:sky-bite-gone {fig=p5-13-where-the-bite-turns-round width=1}
 Three places, thirteen strips each, as temperatures. Over Russia the bite is 56 degrees deep, over the snow of Canada 38. Over the ice of Antarctica (79.9° S, 125.6° E) it is not there. Open points: filled in by a calculation. The strips of the third place have slightly different edges [@chen2026prefire].
 :::
 
-All thirteen numbers lie between 206 and 210 K. The carbon dioxide is there as well, as much as everywhere. It catches the light of the ground at 667 as it does everywhere. But what it sends in its place is just as strong. If you had only this spectrum, you could not say that the air has carbon dioxide in it. *The bite does not show the gas. It shows the gas and a difference of temperatures.* That is the best proof that nobody holds a lid up there.
+All thirteen numbers lie between 205 and 211 K. The carbon dioxide is there as well, as much as everywhere. It catches the light of the ground at 667 as it does everywhere. But what it sends in its place is just as strong. If you had only this spectrum, you could not say that the air has carbon dioxide in it. *The bite does not show the gas. It shows the gas and a difference of temperatures.* That is the best proof that nobody holds a lid up there.
 
 ## No lid, no jar {#sec:sky-no-lid}
 

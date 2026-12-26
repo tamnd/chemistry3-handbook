@@ -18,4 +18,4 @@ def draw(c):
     base(c, f, "wavenumber, cm⁻¹", range(500, 1301, 100))
     side(c, f, "", (220, 240, 260, 280))
     say(c, 0.2, 5.8, "temperature, K")
-    says(c, 13.2, 5.8, "calculated from the strips, open: nothing measured")
+    says(c, 13.2, 5.8, "calculated from the strips, open: filled in")
