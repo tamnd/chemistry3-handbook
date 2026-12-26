@@ -1,0 +1,11 @@
+key: cccbdbairgases2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, NIST Standard Reference Database 101: ozone, nitrous oxide, tetrafluoromethane, carbon dioxide and methane, experimental data"
+publisher: "National Institute of Standards and Technology"
+year: 2022
+url: https://cccbdb.nist.gov/
+accessed: 2026-12-26
+open: true
+note: "The pages with the experimental data of O3, N2O, CF4, CO2 and CH4: the places of the bands in waves for each centimetre and the measured strength of each band in km/mol, with the papers that they come from. The database is edited by Russell D. Johnson III; release 22 is from May 2022."
+uses:
+  P5/13: "The places and the strengths of the bands of five gases of the air."

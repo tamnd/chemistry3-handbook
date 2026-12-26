@@ -1,0 +1,15 @@
+key: panuzzo2010
+type: article
+authors: [P. Panuzzo, N. Rangwala, A. Rykala, K. G. Isaak, J. Glenn, C. D. Wilson, R. Auld, M. Baes, M. J. Barlow, and others]
+title: "Probing the molecular interstellar medium of M82 with Herschel-SPIRE spectroscopy"
+journal: "Astronomy and Astrophysics"
+volume: "518"
+year: 2010
+pages: L37
+doi: 10.1051/0004-6361/201014558
+url: https://arxiv.org/abs/1005.1877
+accessed: 2026-12-26
+open: true
+note: "Read in the open copy at arXiv: the abstract, the part on the line fluxes with Table 1, and the conclusions. The table gives ten lines of carbon monoxide with their errors; the authors suggest an uncertainty of about 30 percent for a flux."
+uses:
+  P5/13: "Ten lines of carbon monoxide of the galaxy M82, and the temperature that the authors find."

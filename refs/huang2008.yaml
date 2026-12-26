@@ -1,0 +1,14 @@
+key: huang2008
+type: article
+authors: [Xianglei Huang, Wenze Yang, Norman G. Loeb, V. Ramaswamy]
+title: "Spectrally resolved fluxes derived from collocated AIRS and CERES measurements and their application in model evaluation: Clear sky over the tropical oceans"
+journal: "Journal of Geophysical Research: Atmospheres"
+volume: "113"
+number: "D9"
+year: 2008
+pages: 2007JD009219
+doi: 10.1029/2007jd009219
+open: false
+note: "Only the abstract was read. It says that the light at places which the instrument does not cover is predicted from the places that it does cover."
+uses:
+  P5/13: "That a part of the heat light is filled in by a calculation."

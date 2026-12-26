@@ -1,0 +1,11 @@
+key: wikipediarotationcurve2026
+type: web
+title: "Galaxy rotation curve"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Galaxy_rotation_curve
+accessed: 2026-12-27
+open: true
+note: "The part on the history: Vera Rubin and Kent Ford measured the speeds of galaxies that are seen from the edge, and most stars run round at nearly the same speed. The papers were not read. The year is the year of reading."
+uses:
+  P5/13: "That the outer parts of many galaxies turn with nearly the same speed as the inner ones."

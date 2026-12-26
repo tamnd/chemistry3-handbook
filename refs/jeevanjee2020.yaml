@@ -14,3 +14,4 @@ open: true
 note: "Read in an open copy: the parts on the band of CO2 and the table of its numbers."
 uses:
   E2/06: "The strength of the middle of the CO2 band, and how fast it falls to the sides, for our small model of the last layer."
+  P5/13: "How fast the strength of the CO2 band falls to its sides, for the small model of the last stop."

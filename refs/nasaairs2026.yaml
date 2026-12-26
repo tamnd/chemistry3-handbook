@@ -1,0 +1,11 @@
+key: nasaairs2026
+type: web
+title: "Aqua Earth-observing satellite mission: AIRS"
+publisher: "National Aeronautics and Space Administration"
+year: 2026
+url: https://aqua.nasa.gov/content/airs
+accessed: 2026-12-26
+open: true
+note: "The Atmospheric Infrared Sounder has 2378 infrared channels from 3.74 to 15.4 micrometres. The year is the year of reading."
+uses:
+  P5/13: "Which part of the spectrum the instrument measures."
