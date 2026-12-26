@@ -108,5 +108,5 @@ Now that you know the jobs, the names are easy to carry. Most of them say what t
 Table: The ten enzymes [@wikipediaglycolysis2026].
 
 ::: figure fig:gly-map {fig=b2-05-map-glycolysis width=0.97}
-The map of this volume with its first street in colour. At the end of it stand pyruvate and two loaded trays. In the next chapter a cell without oxygen has to empty them.
+The map of this volume with its first street in strong black. At the end of it stand pyruvate and two loaded trays. In the next chapter a cell without oxygen has to empty them.
 :::
