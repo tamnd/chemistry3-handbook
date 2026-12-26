@@ -56,7 +56,7 @@ The years are those of the papers or of the experiments, as our sources give the
 Do not read on before you have two verdicts.
 
 | Card | It looks at | It kills | The answer of the losing side |
-| ---- | ----- | ------ | --------------------------------------- |
+| ----- | -------- | -------------------------------- | ------------------------------ |
 | 1 | pass | none | "It is the other one that is unusual." |
 | 2 | valley | a single classical ion that is caught at once | "My forms change fast." |
 | 3 | passes | none; it takes the product away from B as a witness | "But the *exo* pass is still low." |

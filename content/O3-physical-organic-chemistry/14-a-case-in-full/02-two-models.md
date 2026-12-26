@@ -71,18 +71,10 @@ What helps: ask of each arrow "do the atoms move?" We found no study of learners
 Now the most important table of the chapter. It has no results in it. You write it *before* you look.
 
 ::: figure fig:nor-predictions {fig=o3-14-table-of-predictions width=1}
-Five tests and two models. The third column says what a result would rule out. No result is in the table yet.
+Five tests and two models. The last column says what a result would rule out. No result is in the table yet.
 :::
 
-| Test | Model A, two forms | Model B, one form |
-| --- | --- | --- |
-| rate of the *exo* ester | like that of a similar molecule without the cage | higher than that |
-| one hand at the start | no hand, if the forms change faster than they are caught | no hand at all, always |
-| spectrum in the greatest cold | two sets of lines as soon as the exchange is slow enough | one set of lines, at every temperature |
-| one heavy hydrogen | a large gap between C1 and C2, for one form becomes a little more common | a small gap |
-| distances | C6 close to one of the two, and an ordinary bond | C6 equally far from both, and long bonds |
-
-Do you see how A saves itself in some rows? "If the forms change fast enough" and "as soon as the exchange is slow enough" are doors through which a model can leave. That is not cheating. But each such door has a price. It says something about the *height of the pass*, and later we collect these heights.
+Do you see how A saves itself in some rows? "If the forms change fast" and "at some point" are doors through which a model can leave. That is not cheating. But each such door has a price. It says something about the *height of the pass*, and later we collect these heights.
 
 ::: example ex:nor-mirror (Does the lost hand decide?)
 One hand of the *exo* ester gives a product with no hand. What does it rule out?
