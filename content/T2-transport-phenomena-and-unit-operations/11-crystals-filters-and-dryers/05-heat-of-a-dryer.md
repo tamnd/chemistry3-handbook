@@ -12,7 +12,7 @@ A spin of five minutes takes most of the water out of a towel. The dryer beside 
 *Push.* The work is the pressure times the volume:
 $$ \qty{5.0e5}{Pa}\times\qty{1.0e-3}{m^3} = \qty{500}{J} . $$
 
-*Evaporate.* At 25 °C one kilogram of water takes 2442 kJ to become vapour (@eq:enf-cooling-steam). That is 0.68 kWh.
+*Evaporate.* At 25 °C one kilogram of water takes 2.44 MJ to become vapour, as you know from T1 (@sec:vap-boiling). That is 0.68 kWh.
 
 *Compare.* The second way costs about 5000 times as much energy.
 
@@ -32,9 +32,9 @@ A dryer heats air and lets it stream over the wet solid. The air brings the heat
 ::: example ex:scd-heat-account (Where the heat of a dryer goes)
 *The question.* Air of 20 °C with 50 percent relative humidity is heated to 80 °C. It passes the wet solid and leaves with 45 °C. The walls are well wrapped and lose nothing, and the wet solid comes in with 20 °C. How much heat goes in for each kilogram of water?
 
-*Basis.* 1 kg of dry air, with all energies counted as in T1.
+*Basis.* 1 kg of dry air, with all energies counted as in T1. For the water that this air carries we write $Y$. T1 calls it the humidity ratio $\omega$ (@def:vap-humidity-ratio), but in this chapter that letter belongs to the spinning drum.
 
-*In.* The air holds $Y = 0.0073$ kg of water for each kilogram of dry air (@def:vap-humidity-ratio). To warm it by 60 K takes
+*In.* The air comes with $Y = 0.0073$ kg of water. To warm it by 60 K takes
 $$ (1.006 + 0.0073\times 1.86)\,\frac{\mathrm{kJ}}{\mathrm{K}}\times\qty{60}{K} = \qty{61.2}{kJ} . $$
 
 *In the dryer* the air cools by 35 K and pays for the vapour with it. The energy balance gives $Y = 0.0215$ at the outlet. So 1 kg of air takes 0.0143 kg of water with it, and 1 kg of water needs 70 kg of air.
@@ -63,7 +63,7 @@ Five dryers as models: trays, a drum that turns, a belt, a spray, and a bed that
 
 All dryers of @fig:scd-five-dryers answer the same two questions. How does much surface meet much air? And how long may the solid stay? Trays are slow and gentle. A turning drum lifts grains and lets them fall through the air. A belt carries leaves or slices. A spray makes drops so small that each has its way behind it in seconds. In a floating bed the air comes from below and holds the grains up, and each grain has air all around it.
 
-One warning belongs to all of them. Dry solids make dust, and dust of sugar, flour or wood that hangs in the air can burn all at once. T1 tells of such an accident (@sec:mbl-sugar-dust).
+One warning belongs to all of them. Dry solids make dust, and dust of sugar, flour or wood that hangs in the air can burn all at once. T1 tells of such an accident (@sec:mbl-port-wentworth).
 
 ## The four steps, with their bill {#sec:scd-the-bill}
 
