@@ -1,0 +1,7 @@
+title: Viscosity and Momentum
+budget: 42
+concepts: [viscosity, shear-stress, shell-balance, laminar-flow, settling-velocity, shear-thinning]
+figures: []
+sims: []
+data: [T2/water-viscosity]
+sources: [argatov2023, binghamjackson1918, iapws2011, martin2003, nbs440, poisoncontrolbattery2026, wikipediabingham2026, wikipediadilatant2026, wikipediahagen2026, wikipediamilk2026, wikipediapitchdrop2026, wikipediapoiseuille2026, wikipediareynolds2026, wikipediareynoldsnumber2026, wikipediashearthinning2026, wikipediastokeslaw2026, wikipediaviscosities2026]
