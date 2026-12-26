@@ -6,7 +6,7 @@ Yeast eats sugar. Does it eat everything that looks like sugar to a chemist? And
 
 **Not yet tested by a person.** An AI agent wrote this lab from sources and from sums. What we expect does not come from a kitchen. No person has done this lab yet.
 
-::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
+::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, plastic-cup 4 pieces, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
 
 *The question.* What does yeast do with sugar, with starch, and with sugar and salt? Write down your guess first: which cup has the highest foam after an hour, and which one the lowest?
 

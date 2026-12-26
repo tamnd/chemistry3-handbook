@@ -659,6 +659,7 @@
 - id: atom-economy
   term:
     en: atom economy
+    vi: mức tiết kiệm nguyên tử
   home: T3/03-counting-atoms
   prerequisites: [chemical-equation, molar-mass]
 - id: life-cycle-assessment
@@ -669,3 +670,243 @@
     en: [life cycle assessments]
   home: T3/10-life-cycle-assessment
   prerequisites: []
+- id: green-chemistry
+  term:
+    en: green chemistry
+    vi: hoá học xanh
+  home: T3/01-what-went-wrong
+  prerequisites: [hazard]
+- id: twelve-principles
+  term:
+    en: twelve principles of green chemistry
+    vi: mười hai nguyên tắc của hoá học xanh
+  forms:
+    en: [twelve principles]
+  home: T3/01-what-went-wrong
+  prerequisites: [green-chemistry]
+- id: hazard-quotient
+  term:
+    en: hazard quotient
+    vi: thương số nguy hại
+  forms:
+    en: [hazard quotients]
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard, exposure]
+- id: inherent-safety
+  term:
+    en: inherent safety
+    vi: an toàn từ bản chất
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard, risk]
+- id: functional-substitution
+  term:
+    en: functional substitution
+    vi: thay thế theo chức năng
+  forms:
+    en: [functional substitutions]
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard]
+- id: reaction-mass-efficiency
+  term:
+    en: reaction mass efficiency
+    vi: hiệu suất khối lượng phản ứng
+  home: T3/03-counting-atoms
+  prerequisites: [atom-economy, yield]
+- id: e-factor
+  term:
+    en: E factor
+    vi: hệ số E
+  forms:
+    en: [E factors]
+  home: T3/03-counting-atoms
+  prerequisites: [atom-economy, yield]
+- id: process-mass-intensity
+  term:
+    en: process mass intensity
+    vi: cường độ khối lượng quy trình
+  forms:
+    en: [process mass intensities]
+  home: T3/03-counting-atoms
+  prerequisites: [e-factor]
+- id: hansen-parameters
+  term:
+    en: Hansen parameters
+    vi: tham số Hansen
+  forms:
+    en: [Hansen parameter]
+  home: T3/04-solvents
+  prerequisites: []
+- id: solvent-recovery
+  term:
+    en: solvent recovery
+    vi: thu hồi dung môi
+  home: T3/04-solvents
+  prerequisites: [recycle, e-factor]
+- id: solvent-guide
+  term:
+    en: solvent selection guide
+    vi: hướng dẫn chọn dung môi
+  forms:
+    en: [solvent selection guides, solvent guide, solvent guides]
+  home: T3/04-solvents
+  prerequisites: [hazard]
+- id: stoichiometric-reagent
+  term:
+    en: stoichiometric reagent
+    vi: tác nhân dùng theo tỉ lệ mol
+  forms:
+    en: [stoichiometric reagents]
+  home: T3/05-catalysts-before-reagents
+  prerequisites: [chemical-equation]
+- id: catalyst-loading
+  term:
+    en: catalyst loading
+    vi: lượng xúc tác
+  forms:
+    en: [catalyst loadings]
+  home: T3/05-catalysts-before-reagents
+  prerequisites: [catalyst, turnover-number]
+- id: process-energy
+  term:
+    en: energy for one kilogram of product
+    vi: năng lượng cho một kilôgam sản phẩm
+  home: T3/06-energy
+  prerequisites: [e-factor]
+- id: biomass-feedstock
+  term:
+    en: biomass feedstock
+    vi: nguyên liệu sinh khối
+  forms:
+    en: [biomass feedstocks]
+  home: T3/07-carbon-that-grows
+  prerequisites: []
+- id: biogenic-carbon
+  term:
+    en: biogenic carbon
+    vi: cacbon có nguồn gốc sinh học
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock, isotope]
+- id: platform-molecule
+  term:
+    en: platform molecule
+    vi: phân tử nền
+  forms:
+    en: [platform molecules]
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock]
+- id: land-use-change
+  term:
+    en: land use change
+    vi: thay đổi sử dụng đất
+  forms:
+    en: [land use changes]
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock]
+- id: design-for-degradation
+  term:
+    en: design for degradation
+    vi: thiết kế để phân huỷ
+  home: T3/08-designed-to-disappear
+  prerequisites: [persistence, half-life]
+- id: ready-biodegradability
+  term:
+    en: ready biodegradability
+    vi: khả năng phân huỷ sinh học nhanh
+  forms:
+    en: [readily biodegradable]
+  home: T3/08-designed-to-disappear
+  prerequisites: [design-for-degradation]
+- id: structural-alert
+  term:
+    en: structural alert
+    vi: dấu hiệu cảnh báo trong cấu trúc
+  forms:
+    en: [structural alerts]
+  home: T3/09-designed-to-be-less-toxic
+  prerequisites: [functional-group, hazard]
+- id: predictive-value
+  term:
+    en: predictive value of a test
+    vi: giá trị dự báo của phép thử
+  forms:
+    en: [predictive value, predictive values]
+  home: T3/09-designed-to-be-less-toxic
+  prerequisites: []
+- id: functional-unit
+  term:
+    en: functional unit
+    vi: đơn vị chức năng
+  forms:
+    en: [functional units]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-assessment]
+- id: system-boundary
+  term:
+    en: system boundary
+    vi: ranh giới hệ thống
+  forms:
+    en: [system boundaries]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-assessment, control-volume]
+- id: life-cycle-inventory
+  term:
+    en: life cycle inventory
+    vi: kiểm kê vòng đời
+  forms:
+    en: [life cycle inventories]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [functional-unit, system-boundary]
+- id: characterisation-factor
+  term:
+    en: characterisation factor
+    vi: hệ số đặc trưng
+  forms:
+    en: [characterisation factors]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-inventory]
+- id: carbon-footprint
+  term:
+    en: carbon footprint
+    vi: dấu chân cacbon
+  forms:
+    en: [carbon footprints]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [characterisation-factor]
+- id: sensitivity-analysis
+  term:
+    en: sensitivity analysis
+    vi: phân tích độ nhạy
+  forms:
+    en: [sensitivity analyses]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-inventory]
+- id: break-even-use
+  term:
+    en: break-even number of uses
+    vi: số lần dùng hoà vốn
+  forms:
+    en: [break-even numbers of uses]
+  home: T3/11-a-fair-comparison
+  prerequisites: [functional-unit]
+- id: allocation
+  term:
+    en: allocation
+    vi: phân bổ
+  forms:
+    en: [allocations]
+  home: T3/11-a-fair-comparison
+  prerequisites: [life-cycle-inventory]
+- id: regrettable-substitution
+  term:
+    en: regrettable substitution
+    vi: sự thay thế đáng tiếc
+  forms:
+    en: [regrettable substitutions]
+  home: T3/12-greenwash-and-rules
+  prerequisites: [functional-substitution]
+- id: greenwashing
+  term:
+    en: greenwashing
+    vi: tẩy xanh
+  home: T3/12-greenwash-and-rules
+  prerequisites: [carbon-footprint]

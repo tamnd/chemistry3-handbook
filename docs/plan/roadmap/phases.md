@@ -68,10 +68,10 @@ Total: 8 volumes, 5,662 pages.
 | 7 | F5 Programming and Data for Chemists | 720 | 35 | F1, F3 |
 | 8 | A1 Quantitative Analysis | 734 | 34 | P2, F2, F3 |
 | 9 | T1 Chemical Engineering Principles | 634 | 22 | P2, F1 |
-| 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
+| 10 | E2 Environmental Chemistry | 763 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 745 | 2 | S20, S21 |
 
-Total: 11 volumes, 7,141 pages.
+Total: 11 volumes, 7,464 pages.
 
 ### Phase 5: year 3
 

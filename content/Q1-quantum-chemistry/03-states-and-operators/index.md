@@ -32,7 +32,7 @@ After this chapter you can:
 3. Ten dice throws gave 1, 1, 2, 3, 3, 4, 5, 5, 6 and 6. What is their mean? Did any throw give it?
 4. What is the function of level 2 in a box of 1 nm, and where is its node?
 
-These are the answers. In question 1 it is $(3, 3)$. The arrow only got three times as long, so it is an eigenvector with the eigenvalue 3 (@def:eig-value). In question 2 the length is 1, for each angle (@der:wav-euler). In question 3 the mean is 3.6, and no die can show it. In question 4 it is $\sqrt 2\,\sin 2\pi x$, with $x$ in nanometres, and the node is in the middle, at 0.5 nm (@eq:box-height). If question 1 or 2 was hard, open F1 at @sec:eig-shadows or @sec:wav-which-way first. This chapter does with functions what F1 did with arrows.
+These are the answers. In question 1 it is $(3, 3)$. The arrow only got three times as long, so it is an eigenvector with the eigenvalue 3 (@def:eig-value). In question 2 the length is 1, for each angle (@der:wav-euler). In question 3 the mean is 3.6, and no die can show it. In question 4 it is $\sqrt 2\,\sin 2\pi x$, with $x$ in nanometres, and the node is in the middle, at 0.5 nm (@eq:box-height). If question 1 or 2 was hard, open @sec:eig-shadows or @sec:wav-which-way first. This chapter does with functions what F1 did with arrows.
 
 ## Predict
 

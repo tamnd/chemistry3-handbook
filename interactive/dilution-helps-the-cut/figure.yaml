@@ -1,0 +1,42 @@
+# B2, chapter 5, section 3. FBP = DHAP + GAP at rest with nothing else in the water: K = exp(-23.9 kJ/mol / RT) at 37 degrees Celsius, and the share x that is
+# cut follows from c x^2/(1 - x) = K for the amount c at the start. The checks solve this equation by halving, not by the formula of figure.js.
+# The still picture is figs/B2/b2-05-energy.py (b2-05-dilution-helps-the-cut).
+inputs:
+  - key: n
+    label: {en: "Amount at the start in mol/L, as a power of ten", vi: "Lượng ban đầu theo mol/L, lũy thừa của mười"}
+    min: -7
+    max: 0
+    step: 0.1
+    start: -2
+readout:
+  - key: c
+    label: {en: "Amount at the start", vi: "Lượng ban đầu"}
+    unit: "mmol/L"
+    digits: 4
+  - key: s
+    label: {en: "Share that is cut", vi: "Phần đã cắt"}
+    unit: "%"
+    digits: 1
+say:
+  thick:
+    en: "Much sugar in little water. The halves meet often, and most of the sugar is whole."
+    vi: "Nhiều đường trong ít nước. Hai nửa hay gặp nhau, và phần lớn đường còn nguyên."
+  middle:
+    en: "Whole sugar and halves are both here in good number. More water would cut more of it."
+    vi: "Đường nguyên và các nửa đều có đáng kể. Thêm nước thì nhiều đường bị cắt hơn."
+  thin:
+    en: "Little sugar in much water. A half seldom meets another half, so nearly all of the sugar stays cut."
+    vi: "Ít đường trong nhiều nước. Một nửa hiếm khi gặp nửa khác, nên gần như toàn bộ đường ở dạng đã cắt."
+checks:
+  - in: {n: 0}
+    out: {c: 1000.0, s: 0.9668127827038122, say: thick}
+  - in: {n: -2}
+    out: {c: 10.0, s: 9.254735092652755, say: thick}
+  - in: {n: -3}
+    out: {c: 1.0, s: 26.363268731574475, say: middle}
+  - in: {n: -4.5}
+    out: {c: 0.0316227766016838, s: 79.05896200451433, say: middle}
+  - in: {n: -6}
+    out: {c: 0.001, s: 98.96238487388263, say: thin}
+  - in: {n: -7}
+    out: {c: 9.999999999999999e-05, s: 99.8942751230564, say: thin}

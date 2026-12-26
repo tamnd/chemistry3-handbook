@@ -1,7 +1,7 @@
 ---
 title: Những nhiễu loạn nhỏ
 source: content/Q1-quantum-chemistry/09-small-disturbances/index.md
-source_hash: 29c7713b
+source_hash: 8d4997bd
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Vào một ngày đông khô ráo, một đứa trẻ cọ quả bóng bay vào tóc mình. Rồi quả bóng hạ xuống trên mấy mẩu giấy vụn ở mặt bàn. Không ai chạm vào giấy, cũng không ai truyền điện tích cho nó. Các mẩu giấy cựa mình, đứng dựng lên rồi nhảy.
 
 ::: figure fig:nud-opening {fig=q1-09-opening-paper-that-jumps width=1}
-Một quả bóng bay đã được cọ xát ở phía trên mấy mẩu giấy. Quả bóng có điện tích, giấy thì không, thế mà các mẩu giấy vẫn nhảy. Trang này không có bước nào để làm việc đó: bài thực hành cùng khung an toàn của nó ở Tập S13, @lab:ray-paper-jumps.
+Một quả bóng bay đã được cọ xát ở phía trên mấy mẩu giấy. Quả bóng có điện tích, giấy thì không, thế mà các mẩu giấy vẫn nhảy. Trang này không có bước nào để làm việc đó: bài thực hành cùng khung an toàn của nó ở @lab:ray-paper-jumps.
 :::
 
 Giấy được làm từ nguyên tử, và mỗi nguyên tử có bao nhiêu điện âm thì có bấy nhiêu điện dương. Vậy hãy nghĩ đến trường hợp nhỏ nhất. Một nguyên tử hydrogen (hiđro), tròn, có một electron và một proton, đến gần quả bóng. Nó làm gì?
