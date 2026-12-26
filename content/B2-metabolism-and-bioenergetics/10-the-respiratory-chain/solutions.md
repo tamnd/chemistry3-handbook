@@ -31,7 +31,7 @@ title: Solutions
 
 ::: answer chk:rsp-order
 1. L falls first and deepest. It stands next to oxygen. M falls last and least. It stands next to the food.
-2. At about 6. There the curve of L turns upwards.
+2. At about 6. There the curve of L begins to climb.
 3. L. Electrons go only to a carrier with a higher real potential, so the last one in the row has the highest.
 :::
 

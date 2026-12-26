@@ -7,7 +7,7 @@ title: Down the Ladder
 Take the ladder of Chapter 4 (@fig:nad-ladder), and look only at four of its rungs: NAD at −0.32 V, Q at +0.07 V, cytochrome *c* at +0.25 V and oxygen at +0.82 V [@wikipediahalfreactions2026; @sarewicz2021; @wikipediacytochromec2026]. Now set the machines *between* the rungs.
 
 ::: figure fig:rsp-ladder {fig=b2-10-ladder-with-pumps width=1}
-The chain on the ladder. Each large machine stands on a fall between two rungs. The red discs are the protons that it lifts across the wall for each pair of electrons.
+The chain on the ladder. Each large machine stands on a fall between two rungs. The orange plus signs are the protons that it lifts across the wall for each pair of electrons.
 :::
 
 This is the picture to remember (@fig:rsp-ladder). Complex I is the step from NADH to Q. Complex III is the step from Q to cytochrome *c*. Complex IV is the step from cytochrome *c* to oxygen. The order of the chain is the order on the ladder, and the *height* of a fall says how much work can come out of it.

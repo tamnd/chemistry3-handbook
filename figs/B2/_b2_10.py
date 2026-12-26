@@ -28,13 +28,14 @@ PRICE = 17.4                                       # kJ for a mole of charge
 assert [round(WORTH[k], 1) for k in ("I", "III", "IV")] == [75.3, 34.7, 110.0] and sum(LIFTED.values()) == sum(CHARGES.values()) == 10
 
 
-def wall(c, x0, x1, y0, y1, r=0.1):
-    """A membrane from the side: two rows of heads and oil between them."""
-    rect(c, x0, y0, x1, y1, tint(GREY, 0.9), layer=BACK)
+def wall(c, x0, x1, y0, y1, r=0.1, back=True):
+    """A membrane from the side: two rows of heads and oil between them. On a card it must not go to the back."""
+    where = {"layer": BACK} if back else {}
+    rect(c, x0, y0, x1, y1, tint(GREY, 0.9), **where)
     n = max(2, round((x1 - x0) / (2.3 * r)))
     for k in range(n):
         for y in (y0, y1):
-            c.circle((x0 + (k + 0.5) * (x1 - x0) / n, y), r, n=12, fill=tint(GREY, 0.55), color=GREY, width=0.4, layer=BACK)
+            c.circle((x0 + (k + 0.5) * (x1 - x0) / n, y), r, n=12, fill=tint(GREY, 0.55), color=GREY, width=0.4, **where)
 
 
 def machine(c, x0, y0, x1, y1, words="", light=0.8, r=0.22):
