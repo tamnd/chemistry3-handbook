@@ -11,6 +11,7 @@ doi: 10.1021/ed081p523
 open: false
 note: A survey of more than 600 students of biochemistry and physiology on bond breaking and ATP. We read only the abstract, in the ERIC database (EJ717021).
 uses:
+  B1/14: "The survey on breaking bonds."
   I1/02: The survey on bond breaking, as a warning at the steps that cost.
   I1/09: "The survey on bond breaking and ATP."
   O3/02: "A survey that finds the same idea with students of biochemistry."

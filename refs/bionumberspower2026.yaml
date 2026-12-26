@@ -1,0 +1,11 @@
+key: bionumberspower2026
+type: web
+title: "Cell Biology by the Numbers: What is the power consumption of a cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-power-consumption-of-a-cell/
+accessed: 2026-12-25
+open: true
+note: "About ten million ATP in a second for a small bacterium, 10 to 100 thousand million in an hour, and the cost of protein."
+uses:
+  B1/14: "The ATP of a bacterium in one second, and the price of a residue."

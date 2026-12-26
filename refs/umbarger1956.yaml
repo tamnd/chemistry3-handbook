@@ -1,0 +1,14 @@
+key: umbarger1956
+type: article
+authors: [H. Edwin Umbarger]
+title: "Evidence for a Negative-Feedback Mechanism in the Biosynthesis of Isoleucine"
+journal: Science
+volume: 123
+number: 3202
+year: 1956
+pages: "848"
+doi: 10.1126/science.123.3202.848
+open: false
+note: "We know it by its record and its title, and by the page on threonine ammonia-lyase."
+uses:
+  B1/14: "The first well-known feedback inhibition."
