@@ -9,5 +9,6 @@ open: true
 note: The file of CO, dated August 1997, by H. S. P. Müller, with 91 lines and an uncertainty for each. Its information page names the measurements of Winnewisser, Belov, Klaus and Schieder of 1997. The year is the year of reading.
 uses:
   P5/03: "The lines of the comb, for the length of the bond and for the heights of the teeth."
+  P5/10: "The place of the first line of carbon monoxide, in a problem on two clouds."
   P6/05: "The strengths of twelve lines at 300 K and seven sums over states, for the data lab. Read on 2026-12-24."
   Q1/04: The first eight lines of the turning CO molecule, for the length of its bond.

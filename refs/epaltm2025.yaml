@@ -1,0 +1,11 @@
+key: epaltm2025
+type: dataset
+authors: ["U.S. Environmental Protection Agency"]
+title: "EPA Long-Term Monitoring of Acidified Surface Waters (LTM), version 1.3"
+publisher: "U.S. Environmental Protection Agency"
+year: 2025
+doi: "10.23719/1518546"
+open: true
+note: "Public domain, 17 U.S.C. 105. The ions, the pH and the acid neutralizing capacity of lakes and streams from 1980 to 2024. The numbers that the book uses are in data/E2/epa-ponds."
+uses:
+  E2/07: "Two ponds in Maine, 400 m apart, from 1983 to 2024, and the pH and the buffer of 76 lakes."
