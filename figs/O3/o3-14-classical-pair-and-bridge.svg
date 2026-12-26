@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o3-14-classical-pair-and-bridge from figs/O3/o3-14-classical-pair-and-bridge.py, function classical_pair_and_bridge; fig:nor-three-drawings -->
-<metadata id="m3-figure">{"name": "o3-14-classical-pair-and-bridge", "source": "figs/O3/o3-14-classical-pair-and-bridge.py", "function": "classical_pair_and_bridge", "labels": ["fig:nor-three-drawings"], "sha256": "8adcff7534ae943cbbff0bccd34bb25872ccf01d8bebd41f9eb95e28e505698f", "kind": "structure", "alt": "Three drawings of the ion. Left, C6 is bonded to C1 and the plus sign is on C2. In the middle, C6 is bonded to C2 and the plus sign is on C1. On the right, C6 stands over the middle, with dotted lines to C1 and C2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-14-classical-pair-and-bridge", "source": "figs/O3/o3-14-classical-pair-and-bridge.py", "function": "classical_pair_and_bridge", "labels": ["fig:nor-three-drawings"], "sha256": "39486c2b6081e45142f266806b5586e33ad64459990ee54fb3ff9563f841acda", "kind": "structure", "alt": "Three drawings of the ion. Left, C6 is bonded to C1 and the plus sign is on C2. In the middle, C6 is bonded to C2 and the plus sign is on C1. On the right, C6 stands over the middle, with dotted lines to C1 and C2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,12 +112,12 @@
 <path fill="none" stroke-width="1.694" stroke="#1f2328" stroke-miterlimit="10" d="M 309.09 -58.85 L 285.57 -81.01 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="1.993" stroke="#0f6868" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 298.18 -106.81 L 312.13 -67.98 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="1.993" stroke="#0f6868" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 339.42 -103.72 L 312.13 -67.98 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="#ffffff" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 106.05 -123.03 C 106.05 -120.36 103.89 -118.21 101.23 -118.21 C 98.57 -118.21 96.41 -120.36 96.41 -123.03 C 96.41 -125.69 98.57 -127.85 101.23 -127.85 C 103.89 -127.85 106.05 -125.69 106.05 -123.03 Z M 106.05 -123.03 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="#ffffff" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 161.58 -123.05 C 161.58 -120.39 159.42 -118.23 156.76 -118.23 C 154.1 -118.23 151.94 -120.39 151.94 -123.05 C 151.94 -125.71 154.1 -127.87 156.76 -127.87 C 159.42 -127.87 161.58 -125.71 161.58 -123.05 Z M 161.58 -123.05 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 98.33 -123.03 L 104.12 -123.03 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 101.23 -125.91 L 101.23 -120.13 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 153.87 -123.05 L 159.65 -123.05 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 156.76 -125.95 L 156.76 -120.16 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="#ffffff" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 107.21 -124.61 C 107.21 -121.95 105.05 -119.8 102.39 -119.8 C 99.73 -119.8 97.57 -121.95 97.57 -124.61 C 97.57 -127.27 99.73 -129.43 102.39 -129.43 C 105.05 -129.43 107.21 -127.27 107.21 -124.61 Z M 107.21 -124.61 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="#ffffff" stroke-width="0.897" stroke="#1d4ed8" stroke-miterlimit="10" d="M 160.41 -124.64 C 160.41 -121.98 158.26 -119.82 155.6 -119.82 C 152.94 -119.82 150.78 -121.98 150.78 -124.64 C 150.78 -127.3 152.94 -129.46 155.6 -129.46 C 158.26 -129.46 160.41 -127.3 160.41 -124.64 Z M 160.41 -124.64 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 99.5 -124.61 L 105.28 -124.61 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 102.39 -127.5 L 102.39 -121.72 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 152.7 -124.64 L 158.49 -124.64 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 155.6 -127.53 L 155.6 -121.75 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="47.179" y="116.029"/>
 </g>

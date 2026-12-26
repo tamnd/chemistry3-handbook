@@ -12,6 +12,7 @@ import math
 import numpy as np
 from _o3 import CENTRE, GREY, IN, LINES, MODELS, OUT, POINT, POOR, RICH, STRUT, computed, cross, hook, kill, leave, measured, model, page, put, state, tag, tint, two
 from _o3_02_draw import axes, balls, bar, bond_letters, frame, level, lines, rise, words
+from _o3_03_draw import drop
 from _o3_14 import CAGE, facing
 from _o3_ideas import box, card, link, point
 
@@ -32,7 +33,7 @@ def turned(p, turn=TURN, tilt=TILT):
     return np.array([x, y * math.cos(b) - z * math.sin(b), y * math.sin(b) + z * math.cos(b)])
 
 
-def sticks(c, parts, gap=0.11):
+def strokes(c, parts, gap=0.11):
     """Straight lines on the page with a depth at each end; where two of them cross, the one behind has a gap."""
     holes = [[] for _ in parts]
     for a in range(len(parts)):
@@ -80,7 +81,7 @@ def cage(c, atoms, at, scale, turn=TURN, tilt=TILT, bonds=CAGE, dots=(), guests=
         parts.append((s[i], end, q[i][2], e[2], ink, width, "solid"))
         ends.append((end, text, ink))
     c.fixed = 1.0
-    sticks(c, parts)
+    strokes(c, parts)
     for end, text, ink in ends:
         bond_letters(c, end, text, 0.2, ink)
     for i, ink in spots:
@@ -120,6 +121,43 @@ def sign(c, x, y, r=0.17, colour=POOR):
     c.segment((x, y - 0.6 * r), (x, y + 0.6 * r), color=colour, width=1.2, layer=7)
 
 
+def grid(c, x, y, wide, table, high=0.6, head=0.6, line=0.4, inks=None, rule=True):
+    """A table with its left upper corner at (x, y). wide are the widths of the columns, table is a list of rows, and a cell is a string or
+    a list of lines. high is the height of a row, or one height for each row after the head; inks are the colours of the columns. Gives
+    the middle of each row."""
+    n = len(table)
+    high = [head] + (list(high) if isinstance(high, (list, tuple)) else [high] * (n - 1))
+    right = x + sum(wide)
+    c.rounded_rect(x, y - head, right, y, 0.05, fill=tint(GREY, 0.86), color=None, layer=FILL)
+    top, spots = y, []
+    for k, row in enumerate(table):
+        m = top - high[k] / 2
+        left = x
+        for j, cell in enumerate(row):
+            cell = [cell] if isinstance(cell, str) else cell
+            for i, t in enumerate(cell):
+                if t:
+                    words(c, left + 0.12, m + line * ((len(cell) - 1) / 2 - i), t, (inks or {}).get(j, "ink") if k or j else "ink", pos="right")
+            left += wide[j]
+        top -= high[k]
+        spots.append(m)
+        if rule:
+            c.segment((x, top), (right, top), color="muted" if k else GREY, width=0.5 if k else 0.9)
+    return spots
+
+
+def ring6(c, x, y, r, first=0, colour="ink"):
+    """Benzene as one of its two drawings: first is the bond with which the double lines begin."""
+    p = [(x + r * math.cos(math.radians(90 + 60 * k)), y + r * math.sin(math.radians(90 + 60 * k))) for k in range(6)]
+    for k in range(6):
+        a, b = np.array(p[k]), np.array(p[(k + 1) % 6])
+        c.segment(a, b, color=colour, width=1.7)
+        if k % 2 == first:
+            n = np.array([x, y]) - (a + b) / 2
+            n = 0.13 * n / np.linalg.norm(n)
+            c.segment(a + n + 0.14 * (b - a), b + n - 0.14 * (b - a), color=colour, width=1.7)
+
+
 def curve(c, at, xs, ys, room, colour="ink", width=1.6, dash="solid", layer=3):
     """A curve through the points, cut at the lower and the upper end of the room."""
     run = []
@@ -143,5 +181,5 @@ def hill(c, x0, x1, start, top, end, colour="ink", width=1.6, dash="solid", bend
 
 
 __all__ = ["A", "B", "BACK", "CENTRE", "ENDO", "EXO", "FILL", "FULL", "GREY", "HELP", "IN", "LINES", "MODELS", "OUT", "PASS", "POINT", "OPEN", "POOR", "RICH", "STRUT", "TILT", "TURN",
-           "VALLEY", "axes", "balls", "bar", "bond_letters", "box", "cage", "card", "computed", "cross", "curve", "elements", "figure", "frame", "hill", "hook", "ion", "kill", "leave",
-           "level", "lines", "link", "math", "measured", "model", "molecules", "np", "page", "point", "put", "rise", "sign", "state", "sticks", "tag", "tint", "turned", "two", "words"]
+           "VALLEY", "axes", "balls", "bar", "bond_letters", "box", "cage", "card", "computed", "cross", "curve", "drop", "elements", "figure", "frame", "grid", "hill", "hook", "ion", "kill", "leave",
+           "level", "lines", "link", "math", "measured", "model", "molecules", "np", "page", "point", "put", "rise", "ring6", "sign", "state", "strokes", "tag", "tint", "turned", "two", "words"]

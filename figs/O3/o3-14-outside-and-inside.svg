@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o3-14-outside-and-inside from figs/O3/o3-14-outside-and-inside.py, function outside_and_inside; fig:nor-exo-endo -->
-<metadata id="m3-figure">{"name": "o3-14-outside-and-inside", "source": "figs/O3/o3-14-outside-and-inside.py", "function": "outside_and_inside", "labels": ["fig:nor-exo-endo"], "sha256": "91da578301274fc691064e26a70996ee784bb580b39a6e8f58287b03feda9e48", "kind": "structure", "alt": "Two drawings of the same cage of seven carbon atoms with numbers. Left, the group X on C2 points up and out, on the side of the handle C7. Right, X points down under the cage, on the side of C6."}</metadata>
+<metadata id="m3-figure">{"name": "o3-14-outside-and-inside", "source": "figs/O3/o3-14-outside-and-inside.py", "function": "outside_and_inside", "labels": ["fig:nor-exo-endo"], "sha256": "d96e909d6eb96895a1f72ed7f608166f7a908d324fa6b7494bcd26aebac3737a", "kind": "structure", "alt": "Two drawings of the same cage of seven carbon atoms with numbers. Left, the group X on C2 points up and out, on the side of the handle C7. Right, X points down under the cage, on the side of C6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
