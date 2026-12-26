@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-04-two-ends-or-one from figs/M1/m1-04-two-ends-or-one.py, function two; fig:stg-two-ends-or-one -->
-<metadata id="m3-figure">{"name": "m1-04-two-ends-or-one", "source": "figs/M1/m1-04-two-ends-or-one.py", "function": "two", "labels": ["fig:stg-two-ends-or-one"], "sha256": "bee506e3f4ab06ec7331d55ebcb18031e6886e5d4d8cef4eb3678c94acd4c007", "kind": "particles", "alt": "Left column, one group each: a stroke with one full end meets a stroke with one open end. After the link the piece has two flat ends, and nothing more can join. Right column, two groups each: after the first link a full end and an open end are free. After the next link two ends are free again, and dots say that it goes on."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-two-ends-or-one", "source": "figs/M1/m1-04-two-ends-or-one.py", "function": "two", "labels": ["fig:stg-two-ends-or-one"], "sha256": "912d7b12e10fd3ccb83876dc4530df7bf5108c5c8f4fa5826e47687376a27b0e", "kind": "particles", "alt": "Left column, one group each: a stroke with one full end meets a stroke with one open end. After the link the piece has two flat ends, and nothing more can join. Right column, two groups each: after the first link a full end and an open end are free. After the next link two ends are free again, and dots say that it goes on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

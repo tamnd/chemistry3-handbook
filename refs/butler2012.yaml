@@ -1,0 +1,12 @@
+key: butler2012
+type: chapter
+authors: ["Thomas J. Butler", "Gene E. Likens"]
+title: "Acid Rain"
+booktitle: "Encyclopedia of Environmetrics"
+publisher: "Wiley"
+year: 2012
+doi: "10.1002/9780470057339.vaa003.pub2"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/07: "Rain far from people has a pH of 5.1 to 5.2, lower than the 5.6 of the sum."

@@ -1,0 +1,36 @@
+# M1, chapter 7. One life of a chain of polystyrene at 60 degrees Celsius, with the mean gap between two units, 1000 ms / 228, and the mean life, 42.4 ms.
+# The still picture is figs/M1/m1-07-life-of-one-radical.py.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: clock
+    label: {en: "Clock, in thousandths of a second", vi: "Đồng hồ, tính bằng phần nghìn giây"}
+    digits: 1
+  - key: units
+    label: {en: "Units in this chain", vi: "Số mắt xích của mạch này"}
+    digits: 0
+say:
+  born:
+    en: "A radical is born and starts a chain. The red dot is the electron without a partner."
+    vi: "Một gốc tự do ra đời và bắt đầu một mạch. Chấm đỏ là electron chưa có cặp."
+  grow:
+    en: "One more monomer, one more unit. The electron sits at the new end. In a real flask the gaps are not equal; this is their mean."
+    vi: "Thêm một monomer là thêm một mắt xích. Electron nằm ở đầu mới. Trong bình thật, các khoảng chờ không đều nhau; đây là giá trị trung bình."
+  dead:
+    en: "A second chain has come. The two electrons make one bond, and both lives are over."
+    vi: "Mạch thứ hai đã tới. Hai electron tạo thành một liên kết, và cả hai mạch thôi lớn lên."
+# By hand: 1000/228 = 4.386, 9 * 4.386 = 39.5.
+checks:
+  - in: {n: 0}
+    out: {clock: 0, units: 0, say: born}
+  - in: {n: 1}
+    out: {clock: 4.38596491228, units: 1, say: grow}
+  - in: {n: 9}
+    out: {clock: 39.4736842105, units: 9, say: grow}
+  - in: {n: 10}
+    out: {clock: 42.4, units: 9, say: dead}
