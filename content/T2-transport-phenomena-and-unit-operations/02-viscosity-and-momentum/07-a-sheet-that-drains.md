@@ -8,7 +8,7 @@ title: A sheet that drains
 
 How viscous is the syrup in your kitchen? You need no instrument for it. A plastic sheet, a scale and a clock are enough, because the film on the sheet knows the answer. Write down first how much syrup you expect on the sheet after one minute, in grams, and how much after four minutes.
 
-::: lab lab:vsc-draining-sheet (Weigh a film) {kind=home kit=kitchen,measuring adult=true materials="sugar 110 g, warm-water 90 mL, plastic-sheet 1 piece, plastic-cup 1 piece, paper 4 pieces, pocket-scale 1 piece, thermometer 1 piece, measuring-jug 1 piece"}
+::: lab lab:vsc-draining-sheet (Weigh a film) {kind=home kit=kitchen,measuring adult=true materials="sugar 110 g, warm-water 90 mL, water 2 L, plastic-sheet 1 piece, plastic-cup 1 piece, paper 4 pieces, pocket-scale 1 piece, thermometer 1 piece, measuring-jug 1 piece"}
 
 You need about one hour, and the syrup needs some hours before that to cool. A flat dish, a clothes peg, a ruler, a spoon, a few books, kitchen paper and a clock come from your home.
 
