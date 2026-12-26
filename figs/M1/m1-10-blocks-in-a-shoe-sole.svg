@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure m1-10-blocks-in-a-shoe-sole from figs/M1/m1-10-blocks-in-a-shoe-sole.py, function sole; fig:ctl-sole -->
-<metadata id="m3-figure">{"name": "m1-10-blocks-in-a-shoe-sole", "source": "figs/M1/m1-10-blocks-in-a-shoe-sole.py", "function": "sole", "labels": ["fig:ctl-sole"], "sha256": "f89b25c8618d4242b3dd54ed1d42eed1d64767599e4ad0aa45dd13b287b53004", "kind": "particles", "alt": "Left: one chain with four dark beads at each end and ten light beads between them. Right: a field with eight round balls of dark beads. Light, wavy pieces of chain run from ball to ball."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-blocks-in-a-shoe-sole", "source": "figs/M1/m1-10-blocks-in-a-shoe-sole.py", "function": "sole", "labels": ["fig:ctl-sole"], "sha256": "d6404afd9d55318228c280509358f6985ce2616173d8fe5247620e32ce5368fa", "kind": "particles", "alt": "Left: one chain with four dark beads at each end and ten light beads between them. Right: a field with eight round balls of dark beads. Light, wavy pieces of chain run from ball to ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ COLS = ((7.1, WAY, "the whole", "book"), (9.0, ENERGY, "what the", "program prin
 
 
 @figure("p6-00-chapter-graph", size=(FULL, 3.5), aspect="auto", kind="map",
-        alt="A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 to 3 to 4 to 5; 5 to 6, 7 and 8; 6 to 7 to 14; 8 to 9; 4 to 10 to 11; 3 to 12 and 13. "
+        alt="A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 to 3 to 4 to 5; 5 to 6, 7, 8 and 9; 6 to 7 to 14; 4 to 10 to 11; 3 to 12 and 13. "
             "Four columns on the right mark four ways: the whole book; what the program prints, with Chapters 1 to 5, 7 and 14; crystals and cold, with 1 to 5, 8, 9 and 13; liquids and chains, with 1 to 4 and 10 to 13.")
 def graph(c):
     for title, _ in PARTS:

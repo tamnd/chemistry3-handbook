@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure m1-03-problem-five-chains from figs/M1/m1-03-problem-five-chains.py, function five; fig:avg-problem-five -->
-<metadata id="m3-figure">{"name": "m1-03-problem-five-chains", "source": "figs/M1/m1-03-problem-five-chains.py", "function": "five", "labels": ["fig:avg-problem-five"], "sha256": "b42d7e38dc348a981c3cb64fbc68479c22ab81b6c3a6e88b0b500ffcb89998fd", "kind": "drawing", "alt": "Five chains of beads one below the other, with 1, 2, 3, 4 and 10 beads. A note says that one bead is 10 kilograms per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-five-chains", "source": "figs/M1/m1-03-problem-five-chains.py", "function": "five", "labels": ["fig:avg-problem-five"], "sha256": "38be3ef764b452dd2dfcf20db94846ca71eb3998982f49ecfac077fa195b3c8b", "kind": "drawing", "alt": "Five chains of beads one below the other, with 1, 2, 3, 4 and 10 beads. A note says that one bead is 10 kilograms per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

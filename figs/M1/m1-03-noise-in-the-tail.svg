@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-03-noise-in-the-tail from figs/M1/m1-03-noise-in-the-tail.py, function foot; fig:avg-noise -->
-<metadata id="m3-figure">{"name": "m1-03-noise-in-the-tail", "source": "figs/M1/m1-03-noise-in-the-tail.py", "function": "foot", "labels": ["fig:avg-noise"], "sha256": "d4fe8f9ba7a8a5ebd76b14907a1c1f39adf25448711693c147cb7bd83b3ee5a3", "kind": "graph", "alt": "The left foot of the hill, from 500 to 6000 grams per mole. The strips below 1750 are dark and low. A trembling line runs over them and into the baseline. Beside it is a small table: with the foot the averages are 16,800 and 50,000, without it 17,800 and 50,200."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-noise-in-the-tail", "source": "figs/M1/m1-03-noise-in-the-tail.py", "function": "foot", "labels": ["fig:avg-noise"], "sha256": "007572a7f7d3e01d452507e12209cdbfac32cbeb7f551a5dfe7f7f3c39b5ba6b", "kind": "graph", "alt": "The left foot of the hill, from 500 to 6000 grams per mole. The strips below 1750 are dark and low. A trembling line runs over them and into the baseline. Beside it is a small table: with the foot the averages are 16,800 and 50,000, without it 17,800 and 50,200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

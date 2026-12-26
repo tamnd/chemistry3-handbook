@@ -245,7 +245,7 @@
     vi: chất hoá dẻo
   forms:
     en: [plasticizers]
-  home: M1/14-the-life-of-a-plastic
+  home: M1/14-the-life-of-a-plastic/01-not-only-the-chain
   prerequisites: [polymer, dispersion-force]
 - id: chain-scission
   term:
@@ -253,7 +253,7 @@
     vi: sự cắt mạch
   forms:
     en: [chain scissions]
-  home: M1/14-the-life-of-a-plastic
+  home: M1/14-the-life-of-a-plastic/02-one-cut-for-each-chain
   prerequisites: [polymer, number-average-molar-mass]
 
 # M2 Solid State Chemistry

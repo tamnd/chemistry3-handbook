@@ -53,7 +53,7 @@ $$ \ce{C6H12O6 -> 2CH3CH(OH)COO- + 2H+}. $$
 Each ion with its charge. The two sides of @eq:fer-lactate have the same sum, so there is no room for an H⁺.
 :::
 
-Follow the H⁺ along the path. Step 6 of glycolysis sets two free for each glucose. The last step takes two up. So the last step makes the cell *less* acid, and not more.
+Follow the H⁺ along the path. For each glucose, steps 1 and 3 of glycolysis set one free each, and step 6 sets two free. Step 10 takes two up. So two are left over at pyruvate, and the last step takes these two up. The last step makes the cell *less* acid, and not more.
 
 And the sour muscle? Both lines are true at the same time (@fig:fer-where-acid). As long as ATP is made as fast as it is used, two lactate and two H⁺ appear for each glucose. Read the sum, and the acid comes with the lactate. Read the steps, and it comes from the ATP that is used. *Counting cannot tell you which step deserves the blame*, because in such a muscle neither goes without the other.
 

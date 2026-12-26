@@ -1,7 +1,7 @@
 ---
 title: Một danh sách có ánh sáng
 source: content/F6-history-of-chemistry-to-1945/05-three-people-one-gas/05-a-list-with-light-in-it.md
-source_hash: 70193406
+source_hash: 673cdb7b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Trong hai mươi năm, theo lời Davy, hầu như ai cũng tin như vậy [@dav
 Cái tên *oxygen* diễn tả một ý kiến. Nó sai, và nó ở lại. *Chlorine* diễn tả một sự vật.
 
 ::: remark rem:tpo-today-acids (Điều chúng ta biết ngày nay)
-Khí acid muriatic là hydrogen chloride (hiđro clorua), $\ce{HCl}$. Trong đó không có oxygen. Điều chung của các acid loại này là hydrogen mà chúng có thể trao đi, như Tập S13 kể. Chlorine là nguyên tố số 17, và Scheele là người đầu tiên mà chúng ta biết đã có nó trong một cái bình. Vậy một dược sĩ đã làm ra hai nguyên tố của chúng ta trước khi có ai biết chúng là gì.
+Khí acid muriatic là hydrogen chloride (hiđro clorua), $\ce{HCl}$. Trong đó không có oxygen. Điều chung của các acid loại này là hydrogen mà chúng có thể trao đi, như Tập S18 kể. Chlorine là nguyên tố số 17, và Scheele là người đầu tiên mà chúng ta biết đã có nó trong một cái bình. Vậy một dược sĩ đã làm ra hai nguyên tố của chúng ta trước khi có ai biết chúng là gì.
 :::
 
 ::: check chk:tpo-which-stay

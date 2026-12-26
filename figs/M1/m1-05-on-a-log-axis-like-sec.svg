@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-05-on-a-log-axis-like-sec from figs/M1/m1-05-on-a-log-axis-like-sec.py, function column; fig:flr-on-a-log-axis-like-sec -->
-<metadata id="m3-figure">{"name": "m1-05-on-a-log-axis-like-sec", "source": "figs/M1/m1-05-on-a-log-axis-like-sec.py", "function": "column", "labels": ["fig:flr-on-a-log-axis-like-sec"], "sha256": "4f31ec16f90c639807bcbab9e062fb2e8ed88a75c4e8636ade6afe61d36fc621", "kind": "graph", "alt": "The mass for each factor of ten in length, in percent, against the length from 1 to 10,000 units in factors of ten. Three hills of nearly the same shape and height stand side by side, with tops at 19, 99 and 399 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-on-a-log-axis-like-sec", "source": "figs/M1/m1-05-on-a-log-axis-like-sec.py", "function": "column", "labels": ["fig:flr-on-a-log-axis-like-sec"], "sha256": "0e313786c7efc284f8935756065c34d2df332498b589a345eda046136c646c22", "kind": "graph", "alt": "The mass for each factor of ten in length, in percent, against the length from 1 to 10,000 units in factors of ten. Three hills of nearly the same shape and height stand side by side, with tops at 19, 99 and 399 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

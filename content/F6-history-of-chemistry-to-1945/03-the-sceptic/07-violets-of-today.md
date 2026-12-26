@@ -8,7 +8,7 @@ What does a colour test see, and what does it not see? You do with red cabbage w
 
 *Your guess.* In five cups there are vinegar, lemon juice, water, baking soda in water, and milk. How many different colours will you get? ______ And which two cups will look alike? ______
 
-::: lab lab:scp-violets-of-today (Violets of today) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces"}
+::: lab lab:scp-violets-of-today (Violets of today) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces, plastic-cup 8 pieces"}
 
 You need about an hour, and half of it is waiting for the juice. You need seven clear plastic cups from the recycling box, a bowl in which the cabbage stands in the warm water, one more large cup for the juice, a teaspoon for each cup, a knife and a board, a pen, a tray, white paper to put under the cups, and a page for your notes. Plastic cups do not break, and so you take no glass. Two people do this together, and one of them is an adult.
 

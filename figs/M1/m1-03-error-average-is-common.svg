@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.32pt" height="180.07pt" viewBox="0 0 371.32 180.07">
 <!-- figure m1-03-error-average-is-common from figs/M1/m1-03-error-average-is-common.py, function common; fig:avg-error-common -->
-<metadata id="m3-figure">{"name": "m1-03-error-average-is-common", "source": "figs/M1/m1-03-error-average-is-common.py", "function": "common", "labels": ["fig:avg-error-common"], "sha256": "872359cb46412512146a1d9bc89bcb7767a3d289620c1c941a946e6cdc59c69b", "kind": "graph", "alt": "The number of chains against the molar mass on an ordinary axis from 0 to 100,000. The curve has its top at the left edge, near 2000 grams per mole, and falls all the way to the right. The number average at 18,310 and the mass average at 53,070 both stand on the falling slope, far from the top."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-error-average-is-common", "source": "figs/M1/m1-03-error-average-is-common.py", "function": "common", "labels": ["fig:avg-error-common"], "sha256": "c5ad8d1b02d3d80a3a7dfa258f2202692c74615e0350d8ffc73aa3af313aaaec", "kind": "graph", "alt": "The number of chains against the molar mass on an ordinary axis from 0 to 100,000. The curve has its top at the left edge, near 2000 grams per mole, and falls all the way to the right. The number average at 18,310 and the mass average at 53,070 both stand on the falling slope, far from the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

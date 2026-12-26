@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-01-chain-of-ethene from figs/M1/m1-01-chain-of-ethene.py, function two; fig:btl-chain-of-ethene -->
-<metadata id="m3-figure">{"name": "m1-01-chain-of-ethene", "source": "figs/M1/m1-01-chain-of-ethene.py", "function": "two", "labels": ["fig:btl-chain-of-ethene"], "sha256": "776441938a3616c1e4aa8cdb6dc560c430fc55a9c0387761f4ac62b70638ce71", "kind": "molecule-3d", "alt": "The same chain of 24 carbon atoms twice. Left it is a straight zigzag, 2.9 nanometres long. Right it is bent into a loop, and its two ends are much closer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-chain-of-ethene", "source": "figs/M1/m1-01-chain-of-ethene.py", "function": "two", "labels": ["fig:btl-chain-of-ethene"], "sha256": "8bbb5c256008fb29e40a1daf39c38f95602cffd0900d10be4e9672a28c618914", "kind": "molecule-3d", "alt": "The same chain of 24 carbon atoms twice. Left it is a straight zigzag, 2.9 nanometres long. Right it is bent into a loop, and its two ends are much closer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+- Added: The detailed plan of T4, "Industrial Chemistry": 14 chapters with their sections, worked numbers, figures, labs, data sets and sources. Computed are, among others, the ammonia at equilibrium against the table of 1923, the methane that a tonne of ammonia needs, and the products of a chlorine cell in a year.
+- Changed: The entry of T4 in the roadmap follows the plan. Soda crystals, test strips, a direct dye, a copper pigment and an electrolysis are out. Three home labs with labels, food colour and lukewarm water are in, and all other labs are on paper.
+- Fixed: The roadmap gave 19 GJ as the least energy for a tonne of ammonia. That is close to the heat the ammonia holds. The methane of the equation holds 20.6 GJ.

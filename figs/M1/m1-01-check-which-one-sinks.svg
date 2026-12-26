@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.11pt" height="129.67pt" viewBox="0 0 344.11 129.67">
 <!-- figure m1-01-check-which-one-sinks from figs/M1/m1-01-check-which-one-sinks.py, function which; fig:btl-check-which-one-sinks -->
-<metadata id="m3-figure">{"name": "m1-01-check-which-one-sinks", "source": "figs/M1/m1-01-check-which-one-sinks.py", "function": "which", "labels": ["fig:btl-check-which-one-sinks"], "sha256": "44bb353f846506235d1be1305f62ffd6e869175f4e8c17b29b8e2d70dc4cfedc", "kind": "apparatus", "alt": "Two bowls. In tap water piece X floats, and Y and Z lie on the bottom. In salt water X and Y float, and Z lies on the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-check-which-one-sinks", "source": "figs/M1/m1-01-check-which-one-sinks.py", "function": "which", "labels": ["fig:btl-check-which-one-sinks"], "sha256": "db8a7456521e7281bb477c3551813bb1da0abab1394d3c5e45ee58eb4bae8be7", "kind": "apparatus", "alt": "Two bowls. In tap water piece X floats, and Y and Z lie on the bottom. In salt water X and Y float, and Z lies on the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

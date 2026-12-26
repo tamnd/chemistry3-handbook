@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="206.18pt" viewBox="0 0 370.9 206.18">
 <!-- figure m1-06-problem-loose-mass from figs/M1/m1-06-problem-loose-mass.py, function problem_loose_mass; fig:gel-problem-loose-mass -->
-<metadata id="m3-figure">{"name": "m1-06-problem-loose-mass", "source": "figs/M1/m1-06-problem-loose-mass.py", "function": "problem_loose_mass", "labels": ["fig:gel-problem-loose-mass"], "sha256": "21740473a9acca404237dcebdea845ca3908190bbe34f6ab50f069ae32377b5f", "kind": "graph", "alt": "Loose share of the mass in percent against the conversion from 0.5 to 0.9. The curve falls from 100 percent at 0.5 to 30 percent at 0.6, 8 percent at 0.7 and 1.6 percent at 0.8."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-problem-loose-mass", "source": "figs/M1/m1-06-problem-loose-mass.py", "function": "problem_loose_mass", "labels": ["fig:gel-problem-loose-mass"], "sha256": "7d812f99b57f5c4f46108a417fe8611b6b506c63509b1ff56115e22a8dff4024", "kind": "graph", "alt": "Loose share of the mass in percent against the conversion from 0.5 to 0.9. The curve falls from 100 percent at 0.5 to 30 percent at 0.6, 8 percent at 0.7 and 1.6 percent at 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

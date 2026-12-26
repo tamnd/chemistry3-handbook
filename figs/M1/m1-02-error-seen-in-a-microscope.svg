@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-02-error-seen-in-a-microscope from figs/M1/m1-02-error-seen-in-a-microscope.py, function seen; fig:gnt-error-seen -->
-<metadata id="m3-figure">{"name": "m1-02-error-seen-in-a-microscope", "source": "figs/M1/m1-02-error-seen-in-a-microscope.py", "function": "seen", "labels": ["fig:gnt-error-seen"], "sha256": "11ed3b45a51dd630385bbfd04bc8ecfc131b299cd72083624e546d8e3fc7404d", "kind": "drawing", "alt": "Left, struck out: a microscope and beside it a round view with a chain of beads. Right, with a hook: three boxes, a small pressure, few ends and a thick liquid, and an arrow from them to a drawing of a chain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-error-seen-in-a-microscope", "source": "figs/M1/m1-02-error-seen-in-a-microscope.py", "function": "seen", "labels": ["fig:gnt-error-seen"], "sha256": "6befe1af843654db00b16b8d5f4da0d3283aaaed879082fd83e39fba9ee01f86", "kind": "drawing", "alt": "Left, struck out: a microscope and beside it a round view with a chain of beads. Right, with a hook: three boxes, a small pressure, few ends and a thick liquid, and an arrow from them to a drawing of a chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

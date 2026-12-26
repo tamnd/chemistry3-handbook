@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure m1-12-compost-needs-heat from figs/M1/m1-12-compost-needs-heat.py, function f; fig:rop-compost -->
-<metadata id="m3-figure">{"name": "m1-12-compost-needs-heat", "source": "figs/M1/m1-12-compost-needs-heat.py", "function": "f", "labels": ["fig:rop-compost"], "sha256": "358fd3f92778c0b00ed80434af671ec7957507975051b995c15e8485056e6b26", "kind": "graph", "alt": "Seven surroundings on a scale from 0 to 70 degrees Celsius: fresh water 21, soil 25 to 28, home compost 28, sea water 30, water without air 35, digester without air 52, industrial compost 58. Only the last two have a hook, the others have a cross."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-compost-needs-heat", "source": "figs/M1/m1-12-compost-needs-heat.py", "function": "f", "labels": ["fig:rop-compost"], "sha256": "c19e8293d2f2ce2176856dc62e4faf71c7d014d1d621b8805da46fd51bdf39f0", "kind": "graph", "alt": "Seven surroundings on a scale from 0 to 70 degrees Celsius: fresh water 21, soil 25 to 28, home compost 28, sea water 30, water without air 35, digester without air 52, industrial compost 58. Only the last two have a hook, the others have a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

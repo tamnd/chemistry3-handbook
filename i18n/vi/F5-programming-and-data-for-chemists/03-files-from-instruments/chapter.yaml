@@ -44,6 +44,6 @@ sims: []
 data: [F5/three-spectra, F5/frere-raw]
 sources: [eawagcaffeine, frere2023, horai2010, mcdonald1988, poisoncontrol2026, ziemann2016]
 source: content/F5-programming-and-data-for-chemists/03-files-from-instruments/chapter.yaml
-source_hash: 75a6ca2f
+source_hash: bf8b2a4f
 translator: agent:vi-2026-12
 reviewed_by: ""

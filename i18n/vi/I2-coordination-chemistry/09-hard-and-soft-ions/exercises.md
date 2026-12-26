@@ -114,7 +114,7 @@ Vàng được tìm thấy trong lòng đất ở dạng kim loại, còn sắt 
 :::
 
 ::: exercise exr:hsb-thiourea {level=2 kind=context}
-Trong F4, bạn đã gặp phân tử thiourea trên platinum(II) (@fig:cpx-thiourea). Nó có một nguyên tử lưu huỳnh và hai nguyên tử nitrogen (@fig:hsb-thiourea). F4 nói rằng nó bám vào platinum bằng lưu huỳnh.
+Trong F4, bạn đã gặp phân tử thiourea trên platinum(II) (@fig:cpx-thiourea). Nó có một nguyên tử lưu huỳnh và hai nguyên tử nitơ (@fig:hsb-thiourea). F4 nói rằng nó bám vào platinum bằng lưu huỳnh.
 
 1. Platinum(II) được coi là mềm. Quy tắc có đoán đúng nguyên tử ấy không?
 2. **Thí nghiệm nào quyết định được?** Hãy chọn một: màu của dung dịch; khối lượng của chất rắn; cấu trúc tinh thể bằng tia X; hằng số. Nói vì sao, và mỗi thí nghiệm còn lại bỏ ngỏ điều gì.

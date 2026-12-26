@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.53pt" height="64.87pt" viewBox="0 0 338.53 64.87">
 <!-- figure m1-01-the-code from figs/M1/m1-01-the-code.py, function code; fig:btl-the-code -->
-<metadata id="m3-figure">{"name": "m1-01-the-code", "source": "figs/M1/m1-01-the-code.py", "function": "code", "labels": ["fig:btl-the-code"], "sha256": "c666ba24360cc97ba58c881ba0de56ef0db576ac641fec85061f1a442fcf5b1a", "kind": "drawing", "alt": "Seven triangles in a row with the numbers 1 to 7. Under them stand PET, HDPE, PVC, LDPE, PP, PS and other."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-the-code", "source": "figs/M1/m1-01-the-code.py", "function": "code", "labels": ["fig:btl-the-code"], "sha256": "2bacf93a279deed5cc3ef87756ed5ebb744b1341d8352d82caffddebff71f57b", "kind": "drawing", "alt": "Seven triangles in a row with the numbers 1 to 7. Under them stand PET, HDPE, PVC, LDPE, PP, PS and other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
