@@ -1454,13 +1454,13 @@
     vi: nhánh của dải phổ
   forms:
     en: [branches of a band]
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/01-two-hills-and-a-hole
   prerequisites: [selection-rule, rotational-constant]
 - id: rotation-vibration-coupling
   term:
     en: rotation-vibration coupling
     vi: sự ghép quay-dao động
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/03-the-ruler-of-the-milestone
   prerequisites: [rotational-constant, morse-curve]
 - id: vibrational-coupling
   term:

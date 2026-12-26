@@ -1,0 +1,49 @@
+# P5, chapter 5. The two turning ladders of hydrogen chloride and their lines, one more with each step. The still picture is figs/P5/p5-05-build-the-band.py.
+inputs:
+  - key: n
+    label: {en: "Number of arrows", vi: "Số mũi tên"}
+    min: 1
+    max: 18
+    step: 1
+    start: 3
+readout:
+  - key: from
+    label: {en: "The newest arrow starts at <var>J</var>", vi: "Mũi tên mới nhất đi từ <var>J</var>"}
+    digits: 0
+  - key: to
+    label: {en: "It ends at <var>J</var>", vi: "Nó tới <var>J</var>"}
+    digits: 0
+  - key: place
+    label: {en: "Its line", vi: "Vạch của nó"}
+    unit: "cm⁻¹"
+    digits: 2
+  - key: high
+    label: {en: "Height at 298 K, the tallest line is 1", vi: "Chiều cao ở 298 K, vạch cao nhất là 1"}
+    digits: 2
+say:
+  first:
+    en: "One arrow, one line. The molecule shakes more and turns one step faster."
+    vi: "Một mũi tên, một vạch. Phân tử rung mạnh hơn và quay nhanh hơn một bậc."
+  hole:
+    en: "Solid arrows go one turn up, dashed ones go one turn down. Between them stays a hole, twice as wide as the other gaps."
+    vi: "Mũi tên liền tăng một bậc quay, mũi tên đứt giảm một bậc quay. Giữa chúng còn một khoảng trống, rộng gấp đôi các khoảng khác."
+  comb:
+    en: "Two combs grow away from the hole. Each new line stands about 20 waves in a centimetre beyond the last one of its side."
+    vi: "Hai chiếc lược mọc ra xa khoảng trống. Mỗi vạch mới cách vạch trước ở cùng phía khoảng 20 cm⁻¹."
+  full:
+    en: "The far lines are short, because few molecules turn so fast at 298 K. Look at the teeth: closer on the right, wider apart on the left."
+    vi: "Các vạch xa thì ngắn, vì ở 298 K ít phân tử quay nhanh như vậy. Hãy nhìn các vạch: bên phải sít hơn, bên trái thưa hơn."
+# From a second program in Python with the same four constants.
+checks:
+  - in: {n: 1}
+    out: {from: 0, to: 1, place: 2906.2520912, high: 0.44509135044502224, say: first}
+  - in: {n: 2}
+    out: {from: 1, to: 0, place: 2865.1011088, high: 0.39671307380173404, say: hole}
+  - in: {n: 3}
+    out: {from: 1, to: 2, place: 2925.9047296, high: 0.8102643605599008, say: hole}
+  - in: {n: 6}
+    out: {from: 3, to: 2, place: 2821.5735376, high: 0.7082478810939016, say: comb}
+  - in: {n: 13}
+    out: {from: 6, to: 7, place: 3014.4332816, high: 0.39076098057970177, say: full}
+  - in: {n: 18}
+    out: {from: 9, to: 8, place: 2677.7435152000003, high: 0.04034720497863728, say: full}
