@@ -8,3 +8,5 @@ url: https://book.bionumbers.org/how-much-energy-is-released-in-atp-hydrolysis/
 accessed: 2026-12-23
 open: true
 note: "The strengths of ATP, ADP and phosphate in bacteria, plants and muscle (Table 1), the Gibbs energy that follows from -37.6 kJ/mol, and -47 kJ/mol as a value reported for E. coli. Draft of the printed book."
+uses:
+  B1/14: "The range of the standard value of ATP, the phosphate in a bacterium, and the measured value in the cell."

@@ -1,0 +1,5 @@
+"0.1 mol/L": "0,1 mol/L"
+"voltage of the wall, mV": "điện thế của tường, mV"
+"charge of the wall, µC/cm²": "điện tích của tường, µC/cm²"
+"one on each nm²": "một trên mỗi nm²"
+"The charge in microcoulombs for each square centimetre against the voltage of the wall from -100 to 250 millivolts. Three curves go through zero, first as a straight line and then steeply upwards. They cross the grey line at 16 near 110, 170 and 220 millivolts, for 0.1, 0.01 and 0.001 moles in a litre.": "Điện tích tính bằng micrôculông trên mỗi xentimét vuông theo điện thế của tường từ −100 đến 250 milivôn. Ba đường cong đi qua mốc 0, lúc đầu là đường thẳng rồi vọt lên rất dốc. Chúng cắt đường xám ở 16 tại gần 110, 170 và 220 milivôn, cho 0,1, 0,01 và 0,001 mol trong một lít."

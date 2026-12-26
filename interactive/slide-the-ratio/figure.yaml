@@ -1,0 +1,61 @@
+# B1, chapter 14. A model of a cell: what ATP pays at 37 °C is 30.5 kJ/mol plus RT times the logarithm of ATP / (ADP x phosphate), with all in mol/L.
+# The table value for 25 °C is used, as on the page. The still picture is figs/B1/b1-14-coin.py, standard-and-real.
+inputs:
+  - key: power
+    label: {en: "ATP for one ADP, as a power of ten", vi: "Số ATP trên một ADP, viết theo lũy thừa của mười"}
+    min: -7
+    max: 3
+    step: 0.25
+    start: 1.25
+  - key: phosphate
+    label: {en: "Phosphate", vi: "Phosphat"}
+    min: 5
+    max: 40
+    step: 5
+    start: 20
+    unit: "mmol/L"
+readout:
+  - key: pays
+    label: {en: "What ATP pays", vi: "ATP trả được"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: away
+    label: {en: "Powers of ten away from the balance", vi: "Cách cân bằng mấy lũy thừa của mười"}
+    unit: ""
+    digits: 1
+say:
+  rest:
+    en: "A model of a cell. At rest: the ratio stands at the balance, and no work is possible."
+    vi: "Mô hình của một tế bào. Đứng yên: tỉ số nằm ở cân bằng, và không thể sinh công."
+  below:
+    en: "A model of a cell. Below the balance the reaction would run the other way, and ATP pays nothing."
+    vi: "Mô hình của một tế bào. Dưới mức cân bằng, phản ứng sẽ chạy theo chiều ngược lại, và ATP không trả được gì."
+  poor:
+    en: "A model of a cell. ATP pays less than the value of the table, and it has the same bonds as ever."
+    vi: "Mô hình của một tế bào. ATP trả ít hơn giá trị trong bảng, dù các liên kết của nó vẫn như cũ."
+  more:
+    en: "A model of a cell. ATP pays more than the value of the table, and less than in a growing bacterium."
+    vi: "Mô hình của một tế bào. ATP trả nhiều hơn giá trị trong bảng, nhưng ít hơn trong một vi khuẩn đang lớn."
+  cell:
+    en: "A model of a cell. In this band lie a growing bacterium with about 48 and a resting muscle with about 62 kJ/mol."
+    vi: "Mô hình của một tế bào. Trong dải này có vi khuẩn đang lớn với khoảng 48 và cơ đang nghỉ với khoảng 62 kJ/mol."
+# By another way: Python with its own model of the page.
+checks:
+  - in: {power: 1.25, phosphate: 20}
+    out: {pays: 48.0092623285, away: 8.0858845953, say: cell}
+  - in: {power: 1, phosphate: 20}
+    out: {pays: 46.5249082741, away: 7.8358845953, say: cell}
+  - in: {power: 3, phosphate: 5}
+    out: {pays: 61.9744214654, away: 10.4379445866, say: cell}
+  - in: {power: 0, phosphate: 20}
+    out: {pays: 40.5874920567, away: 6.8358845953, say: more}
+  - in: {power: -1.75, phosphate: 20}
+    out: {pays: 30.1970136762, away: 5.0858845953, say: poor}
+  - in: {power: -6.75, phosphate: 20}
+    out: {pays: 0.509932588935, away: 0.0858845952952, say: rest}
+  - in: {power: -7, phosphate: 40}
+    out: {pays: -2.76176184362, away: -0.465145400369, say: below}
+  - in: {power: -3, phosphate: 10}
+    out: {pays: 24.5625837826, away: 4.13691459096, say: poor}
+  - in: {power: 2, phosphate: 35}
+    out: {pays: 51.0193064399, away: 8.59284654661, say: cell}

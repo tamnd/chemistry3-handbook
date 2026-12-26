@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O1-organic-chemistry-i/12-radicals/notes.md
-source_hash: be61bc38
+source_hash: 58f12457
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Moses Gomberg đi tìm một phân tử có sáu vòng và tìm được một n
 
 Năm 1922, Helen Rafsky viết một luận án về các hợp chất có bromine ở đầu "sai" của mạch [@rafsky1922]. Mười một năm sau, Morris Kharasch và Frank Mayo tìm ra vì sao các chai cho những câu trả lời khác nhau [@kharaschmayo1933]. Họ không tin vào một kết quả đẹp duy nhất. Họ đóng kín các ống khi có không khí và khi không có, và mỗi lần chỉ thay đổi một điều. Chúng tôi chỉ mở được trang đầu của bài báo, và lấy các con số từ một trang viết sau này về Kharasch [@wikipediakharasch2026].
 
-Năm trang web về 2-methylpropane ở @sec:rad-printed cũng là lịch sử, một loại nhỏ. Có người đã đổi chỗ hai con số, và những người khác chép lại.
+Bốn trang web về 2-methylpropane ở @sec:rad-printed cũng là lịch sử, một loại nhỏ. Có người đã đổi chỗ hai con số, và những người khác chép lại.
 :::
 
 ## Ngày nay dùng ở đâu
@@ -35,6 +35,6 @@ Chúng tôi đã tìm những nghiên cứu về cách người học hiểu dâ
 ## Hãy trò chuyện
 
 1. Một hãng làm kem bôi mặt viết "có chất chống oxy hoá" lên hộp. Bản thân kem được lợi gì từ chúng? Bạn phải biết điều gì thì mới tin rằng làn da cũng được lợi?
-2. Bốn trang nói 65, và một trang nói 35. Khi nào thì nên tính theo số đông, và khi nào thì không?
+2. Bốn trang nói 65, và một bài giảng nói 36. Khi nào thì nên tính theo số đông, và khi nào thì không?
 3. Bình của tủ lạnh thì đóng kín. Làm sao khí của nó lên được tầng bình lưu? Ai có thể đã biết điều đó, và từ khi nào?
 4. Chai dầu thuỷ tinh trong suốt trông đẹp hơn trong tủ kính cửa hàng. Ai trả tiền khi dầu hỏng?

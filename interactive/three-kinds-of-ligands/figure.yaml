@@ -10,23 +10,23 @@ inputs:
     start: 0
 readout:
   - key: gap
-    label: {en: "Gap", vi: "Độ tách mức"}
+    label: {en: "Gap", vi: "Khe"}
     unit: "cm⁻¹"
     digits: 0
   - key: kj
-    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    label: {en: "The same gap", vi: "Cũng khe ấy"}
     unit: "kJ/mol"
     digits: 0
 say:
   donor:
     en: "The ligand has full clouds beside the bond. They push the lower shelf up, and the gap is smaller."
-    vi: "Phối tử có những đám mây đầy bên cạnh liên kết. Chúng đẩy mức dưới lên, và độ tách nhỏ đi."
+    vi: "Phối tử có những đám mây đầy bên cạnh liên kết. Chúng đẩy kệ dưới lên, và khe hẹp lại."
   none:
     en: "Nothing beside the bond. Only the push along the bond makes the gap, as with ammonia."
-    vi: "Không có gì bên cạnh liên kết. Chỉ lực đẩy dọc liên kết tạo ra độ tách, như với amoniac."
+    vi: "Không có gì bên cạnh liên kết. Chỉ lực đẩy dọc liên kết tạo ra khe, như với ammonia."
   acceptor:
     en: "The ligand has empty clouds beside the bond. They pull the lower shelf down, and the gap is larger."
-    vi: "Phối tử có những đám mây trống bên cạnh liên kết. Chúng kéo mức dưới xuống, và độ tách lớn hơn."
+    vi: "Phối tử có những đám mây trống bên cạnh liên kết. Chúng kéo kệ dưới xuống, và khe rộng ra."
 checks:
   - in: {pi: 0}
     out: {gap: 21600, kj: 258, say: none}

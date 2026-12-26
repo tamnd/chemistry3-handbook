@@ -13,7 +13,7 @@ Think of a pencil that stands on its tip, straight up. From the front, from the 
 Some molecules do the same. Their atoms could sit in the shape with the most moves, and they do not stay there. In this shape they are on a top and not in a valley. They leave it by themselves.
 
 ::: figure fig:brk-three-views {fig=f7-12-three-views-blue-solution width=1}
-A copper ion with six water molecules, three times. A blue solution in a closed flask with its label; one ion with two far neighbors and four near ones; and the two rows into which the upper pair of d levels falls. The color is that of the ion [@wikipediametalaquo2026]. In water nobody has settled the exact shape. The picture shows the shape that is common in crystals [@wikipediajahnteller2026].
+A copper ion with six water molecules, three times. A blue solution in a closed flask with its label; one ion with two far neighbours and four near ones; and the two rows into which the upper pair of d levels falls. The colour is that of the ion [@wikipediametalaquo2026]. In water nobody has settled the exact shape. The picture shows the shape that is common in crystals [@wikipediajahnteller2026].
 :::
 
 Nickel stands on one side of copper in the periodic table, and zinc on the other. Put each of the three into the same kind of crystal, with six water molecules round it. Nickel holds its six at almost one distance, and so does zinc. Copper holds two of them 23 pm farther away than two others. Why copper? You can find the answer with a list of electrons and one column of a table.

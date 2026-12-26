@@ -13,3 +13,4 @@ open: true
 note: "Read in parts, with the table of the countries."
 uses:
   E2/09: "The mean of the trihalomethanes in 26 countries, and the cases of a year with their range."
+  E2/14: "The cases of bladder cancer in a year that belong to the by-products, in 28 countries."

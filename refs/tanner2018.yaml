@@ -1,0 +1,16 @@
+key: tanner2018
+type: article
+authors: [Lukas Bahati Tanner, Alexander G. Goglia, Monica H. Wei, Talen Sehgal, Lance R. Parsons, Junyoung O. Park, Eileen White, Jared E. Toettcher, Joshua D. Rabinowitz]
+title: "Four key steps control glycolytic flux in mammalian cells"
+journal: Cell Systems
+volume: 7
+number: 1
+year: 2018
+pages: "49-62.e8"
+doi: 10.1016/j.cels.2018.06.003
+url: https://doi.org/10.1016/j.cels.2018.06.003
+accessed: 2026-12-25
+open: true
+note: "Only the abstract was read."
+uses:
+  B2/13: "Four steps share the control of glycolysis in two lines of cells."

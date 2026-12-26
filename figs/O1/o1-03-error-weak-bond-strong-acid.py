@@ -9,11 +9,11 @@ H = 2.95
 ONE = [(r"$\mathrm{CH_4}$", BOND["methyl-H"], PKA["methane"][0]), (r"$\mathrm{CH_2{=}CH_2}$", BOND["vinyl-H"], PKA["ethene"][0]),
        (r"$\mathrm{HC{\equiv}CH}$", BOND["ethynyl-H"], PKA["ethyne"][0])]
 COLUMN = [(r"$\mathrm{HF}$", 571, "$3.16$"), (r"$\mathrm{HI}$", 298, "below 0")]     # the energies are those of P2, Chapter 8
-assert [r[1:] for r in ONE] == [(439, 60), (463, 44), (558, 25)]
+assert [r[1:] for r in ONE] == [(439, 56), (463, 44), (558, 25)]
 
 
 @figure("o1-03-error-weak-bond-strong-acid", size=(FULL, H), kind="graph",
-        alt="Bars for the energy that tears off one hydrogen atom. Above: methane 439, ethene 463, ethyne 558 kJ/mol, and beside them the pKa falls: 60, 44, 25. "
+        alt="Bars for the energy that tears off one hydrogen atom. Above: methane 439, ethene 463, ethyne 558 kJ/mol, and beside them the pKa falls: 56, 44, 25. "
             "The strongest bond has the strongest acid. Below: HF 571 with pKa 3.16, and HI 298 with a pKa below 0. Here the weak bond has the strong acid.")
 def weak(c):
     page(c, FULL, H)
