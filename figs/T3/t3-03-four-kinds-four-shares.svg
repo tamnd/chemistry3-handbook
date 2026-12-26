@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-03-four-kinds-four-shares from figs/T3/t3-03-four-kinds-four-shares.py, function kinds; fig:cta-four-kinds -->
-<metadata id="m3-figure">{"name": "t3-03-four-kinds-four-shares", "source": "figs/T3/t3-03-four-kinds-four-shares.py", "function": "kinds", "labels": ["fig:cta-four-kinds"], "sha256": "99987d5c03a5a9143534e4d4d75d872863ed94df9ea5d013a7be82a336e6347f", "kind": "graph", "alt": "Four bars of the same length, one for all that goes in. Rearrangement, glucose to fructose: 100 percent stay in the product. Addition, fumaric acid and water to malic acid: 100. Elimination, malic acid to fumaric acid: 86.6. Substitution, acetic acid and ethanol to ethyl acetate: 83.0. The rest is hatched."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-four-kinds-four-shares", "source": "figs/T3/t3-03-four-kinds-four-shares.py", "function": "kinds", "labels": ["fig:cta-four-kinds"], "sha256": "72a30035c04c8d90851905efbbbbb67bb3e2d41509ae5a9b35a76dce67113e5e", "kind": "graph", "alt": "Four bars of the same length, one for all that goes in. Rearrangement, glucose to fructose: 100 percent stay in the product. Addition, fumaric acid and water to malic acid: 100. Elimination, malic acid to fumaric acid: 86.6. Substitution, acetic acid and ethanol to ethyl acetate: 83.0. The rest is hatched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

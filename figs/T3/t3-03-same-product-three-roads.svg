@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-03-same-product-three-roads from figs/T3/t3-03-same-product-three-roads.py, function roads; fig:cta-three-roads -->
-<metadata id="m3-figure">{"name": "t3-03-same-product-three-roads", "source": "figs/T3/t3-03-same-product-three-roads.py", "function": "roads", "labels": ["fig:cta-three-roads"], "sha256": "79483da6ee61585b294f8704d66ec8627c4909567ec1d583adb6bdae5b2b63f2", "kind": "graph", "alt": "Three bars for one product, ethyl acetate. From acetic acid and ethanol 83.0 percent of the mass end in the product and water leaves. From two ethanol 95.6 percent, and hydrogen leaves. From ethene and acetic acid 100 percent, and nothing leaves."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-same-product-three-roads", "source": "figs/T3/t3-03-same-product-three-roads.py", "function": "roads", "labels": ["fig:cta-three-roads"], "sha256": "1cdc7aff4a6a4b78b3be997eb81b5260e83c0d81359991c50e8f9cbb9e79fa30", "kind": "graph", "alt": "Three bars for one product, ethyl acetate. From acetic acid and ethanol 83.0 percent of the mass end in the product and water leaves. From two ethanol 95.6 percent, and hydrogen leaves. From ethene and acetic acid 100 percent, and nothing leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,10 +127,6 @@
 <path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -79.54 L 282.22 -74.47 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -75.2 L 286.56 -74.47 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <path fill="#acb5c0" stroke-width="0.697" stroke="#465b73" stroke-miterlimit="10" d="M 16.92 -132.58 L 287.3 -132.58 L 287.3 -117.73 L 16.92 -117.73 Z M 16.92 -132.58 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="none" stroke-width="0.697" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -132.58 L 287.3 -117.73 Z M 287.3 -132.58 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -128.27 L 287.3 -128.27 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -123.93 L 287.3 -123.93 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
-<path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 287.3 -119.62 L 287.3 -119.62 " transform="matrix(0.998, 0, 0, -0.998, -6.241, 2.611)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="14.507" y="27.815"/>
 <use xlink:href="#glyph-0-1" x="18.595" y="27.815"/>

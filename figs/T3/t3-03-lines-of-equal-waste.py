@@ -26,5 +26,5 @@ def lines(c):
             words(c, q[0] + 0.1, q[1] + 0.25, f"{e:g} kg", pos="right", colour=GONE)
     p = f.at(40, 95)
     dot(c, p)
-    words(c, p[0] + 0.25, p[1] - 0.35, ["the opening,", f"{e_of(0.40, 0.95):.2f} kg"], pos="right")
+    words(c, p[0] + 0.25, p[1] - 0.35, ["opening:", f"{e_of(0.40, 0.95):.2f} kg"], pos="right")
     says(c, 13.2, 0.3, "computed without excess")

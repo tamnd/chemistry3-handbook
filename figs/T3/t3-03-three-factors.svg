@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-03-three-factors from figs/T3/t3-03-three-factors.py, function factors; fig:cta-three-factors -->
-<metadata id="m3-figure">{"name": "t3-03-three-factors", "source": "figs/T3/t3-03-three-factors.py", "function": "factors", "labels": ["fig:cta-three-factors"], "sha256": "ade907af3929f4e000dfde48537cd778845b570c5a12c105e921e0f23ba3d6d3", "kind": "drawing", "alt": "Four bars under each other, each shorter than the one above, for the example with letters. All that goes in: 200 grams. Without the excess: 150. The atoms with a place in the product: 120. Without the lost molecules: 108. The part that is cut away each time is hatched, with 50, 30 and 12 grams."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-three-factors", "source": "figs/T3/t3-03-three-factors.py", "function": "factors", "labels": ["fig:cta-three-factors"], "sha256": "802cf99b13bbdb59c15eebba51f8a45ccb10714c5f947cffb2a643d04766cfdd", "kind": "drawing", "alt": "Four bars under each other, each shorter than the one above, for the example with letters. All that goes in: 200 grams. Without the excess: 150. The atoms with a place in the product: 120. Without the lost molecules: 108. The part that is cut away each time is hatched, with 50, 30 and 12 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

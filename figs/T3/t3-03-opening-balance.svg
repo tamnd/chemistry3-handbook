@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure t3-03-opening-balance from figs/T3/t3-03-opening-balance.py, function balance; no label -->
-<metadata id="m3-figure">{"name": "t3-03-opening-balance", "source": "figs/T3/t3-03-opening-balance.py", "function": "balance", "labels": [], "sha256": "050c769c7fad50d6179a5d30029345f05bdd4bfbaefa56d78d13cd71bfc42934", "kind": "drawing", "alt": "A balance with two pans. On the left pan, which hangs high, lie 20 squares of product, one kilogram. On the right pan, which hangs low, lies a heap of 32 and a half hatched squares, 1.63 kilograms of waste. A note on the pillar says that the yield is 95 percent."}</metadata>
+<!-- figure t3-03-opening-balance from figs/T3/t3-03-opening-balance.py, function balance; fig:cta-opening -->
+<metadata id="m3-figure">{"name": "t3-03-opening-balance", "source": "figs/T3/t3-03-opening-balance.py", "function": "balance", "labels": ["fig:cta-opening"], "sha256": "ba4fceac2889ea73920809926d5af94e9e5a0b4f6b748a53dac99452990be4f9", "kind": "drawing", "alt": "A balance with two pans. On the left pan, which hangs high, lie 20 squares of product, one kilogram. On the right pan, which hangs low, lies a heap of 32 and a half hatched squares, 1.63 kilograms of waste. A note on the pillar says that the yield is 95 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

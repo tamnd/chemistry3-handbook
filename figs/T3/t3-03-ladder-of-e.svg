@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure t3-03-ladder-of-e from figs/T3/t3-03-ladder-of-e.py, function ladder; fig:cta-ladder-of-e -->
-<metadata id="m3-figure">{"name": "t3-03-ladder-of-e", "source": "figs/T3/t3-03-ladder-of-e.py", "function": "ladder", "labels": ["fig:cta-ladder-of-e"], "sha256": "41679811fcfb6c50545a101b1a95e1302aa8ee6f633323860c4000cc66fe8bdb", "kind": "graph", "alt": "Four bars on a log scale of E from 0.01 to 1000. Oil refining: below 0.1, for 1 to 100 million tonnes a year. Bulk chemicals: below 1 to 5, for 10 000 to 1 million tonnes. Fine chemicals: 5 to above 50, for 100 to 10 000 tonnes. Medicines: 25 to above 100, for 10 to 1000 tonnes. Open ends have an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-ladder-of-e", "source": "figs/T3/t3-03-ladder-of-e.py", "function": "ladder", "labels": ["fig:cta-ladder-of-e"], "sha256": "b7c3ba6796b5e130878e8e77021e54bc520d78f15b322dabf4060edfff4ae76b", "kind": "graph", "alt": "Four bars on a log scale of E from 0.01 to 1000. Oil refining: below 0.1, for 1 to 100 million tonnes a year. Bulk chemicals: below 1 to 5, for 10 000 to 1 million tonnes. Fine chemicals: 5 to above 50, for 100 to 10 000 tonnes. Medicines: 25 to above 100, for 10 to 1000 tonnes. Open ends have an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -660,7 +660,7 @@
   term:
     en: atom economy
     vi: mức tiết kiệm nguyên tử
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/01-atoms-that-leave
   prerequisites: [chemical-equation, molar-mass]
 - id: life-cycle-assessment
   term:
@@ -710,7 +710,7 @@
   term:
     en: reaction mass efficiency
     vi: hiệu suất khối lượng phản ứng
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/02-yield-is-not-enough
   prerequisites: [atom-economy, yield]
 - id: e-factor
   term:
@@ -718,7 +718,7 @@
     vi: hệ số E
   forms:
     en: [E factors]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/03-the-heap
   prerequisites: [atom-economy, yield]
 - id: process-mass-intensity
   term:
@@ -726,7 +726,7 @@
     vi: cường độ khối lượng quy trình
   forms:
     en: [process mass intensities]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/04-what-did-you-count
   prerequisites: [e-factor]
 - id: hansen-parameters
   term:

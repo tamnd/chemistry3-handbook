@@ -21,6 +21,6 @@ def bin_(c):
         if p > 20:
             words(c, x + w / 2, y + 0.55, name)
         else:
-            words(c, x + w / 2, y - 0.4, ["raw", "materials"] if p == 8 else "rest", line=0.36)
+            words(c, x + w / 2 + (-0.25 if p == 8 else 0.1), y - 0.4, ["raw", "materials"] if p == 8 else ["rest", ""], line=0.36)
         x += w
     says(c, 13.2, 0.35, "counted in firms that make medicines")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure t3-03-what-is-in-the-bin from figs/T3/t3-03-what-is-in-the-bin.py, function bin_; fig:cta-in-the-bin -->
-<metadata id="m3-figure">{"name": "t3-03-what-is-in-the-bin", "source": "figs/T3/t3-03-what-is-in-the-bin.py", "function": "bin_", "labels": ["fig:cta-in-the-bin"], "sha256": "630a4b42f58abf8371a26a82122ddd3c91b90ad712c04ada0a788d96d5707fb3", "kind": "graph", "alt": "One long bar. Solvent 58 percent, water 28 percent, raw materials 8 percent, the rest 6 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-what-is-in-the-bin", "source": "figs/T3/t3-03-what-is-in-the-bin.py", "function": "bin_", "labels": ["fig:cta-in-the-bin"], "sha256": "1218a1320a19d121f1fa26428dfafa3cd8dcf4e9d6619fa636c2ce6b8d73a0bd", "kind": "graph", "alt": "One long bar. Solvent 58 percent, water 28 percent, raw materials 8 percent, the rest 6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,34 +125,34 @@
 <use xlink:href="#glyph-0-2" x="312.665" y="35.79"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="306.405" y="79.883"/>
-<use xlink:href="#glyph-0-12" x="309.723" y="79.883"/>
-<use xlink:href="#glyph-0-11" x="313.798" y="79.883"/>
+<use xlink:href="#glyph-0-13" x="299.78" y="79.883"/>
+<use xlink:href="#glyph-0-12" x="303.097" y="79.883"/>
+<use xlink:href="#glyph-0-11" x="307.173" y="79.883"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="296.649" y="89.384"/>
-<use xlink:href="#glyph-0-12" x="303.694" y="89.384"/>
-<use xlink:href="#glyph-0-9" x="307.77" y="89.384"/>
-<use xlink:href="#glyph-0-7" x="310.587" y="89.384"/>
-<use xlink:href="#glyph-0-13" x="314.574" y="89.384"/>
-<use xlink:href="#glyph-0-15" x="317.891" y="89.384"/>
-<use xlink:href="#glyph-0-12" x="320.308" y="89.384"/>
-<use xlink:href="#glyph-0-5" x="324.383" y="89.384"/>
-<use xlink:href="#glyph-0-3" x="326.737" y="89.384"/>
+<use xlink:href="#glyph-0-14" x="290.024" y="89.384"/>
+<use xlink:href="#glyph-0-12" x="297.069" y="89.384"/>
+<use xlink:href="#glyph-0-9" x="301.144" y="89.384"/>
+<use xlink:href="#glyph-0-7" x="303.962" y="89.384"/>
+<use xlink:href="#glyph-0-13" x="307.948" y="89.384"/>
+<use xlink:href="#glyph-0-15" x="311.266" y="89.384"/>
+<use xlink:href="#glyph-0-12" x="313.682" y="89.384"/>
+<use xlink:href="#glyph-0-5" x="317.758" y="89.384"/>
+<use xlink:href="#glyph-0-3" x="320.112" y="89.384"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="331.806" y="35.79"/>
 <use xlink:href="#glyph-0-2" x="335.952" y="35.79"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="329.955" y="84.647"/>
+<use xlink:href="#glyph-0-13" x="332.605" y="79.883"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="333.21" y="84.647"/>
+<use xlink:href="#glyph-0-7" x="335.86" y="79.883"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="337.187" y="84.647"/>
-<use xlink:href="#glyph-0-9" x="340.665" y="84.647"/>
+<use xlink:href="#glyph-0-3" x="339.837" y="79.883"/>
+<use xlink:href="#glyph-0-9" x="343.315" y="79.883"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-17" x="213.062" y="122.933"/>

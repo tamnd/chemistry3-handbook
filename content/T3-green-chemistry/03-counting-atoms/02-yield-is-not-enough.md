@@ -25,7 +25,7 @@ The bar of all that goes in, cut three times. First the excess, then the atoms w
 :::
 
 ::: definition def:cta-rme (Reaction mass efficiency) {lean="none: a definition, with nothing to prove"}
-The **reaction mass efficiency** is the mass of the product divided by the mass of all reagents that really went in, solvent and water not counted:
+The **reaction mass efficiency** is the mass of the product divided by the mass of all reagents that went in, solvent and water not counted:
 $$ \mathrm{RME} = \frac{m_\mathrm{P}}{m_\mathrm{in}}. $$ {#eq:cta-rme}
 :::
 

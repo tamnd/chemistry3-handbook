@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t3-03-cta-count-the-atoms from figs/T3/t3-03-cta-count-the-atoms.py, function seven; fig:cta-count-atoms -->
-<metadata id="m3-figure">{"name": "t3-03-cta-count-the-atoms", "source": "figs/T3/t3-03-cta-count-the-atoms.py", "function": "seven", "labels": ["fig:cta-count-atoms"], "sha256": "1528d2afb77c85d92f5719e510a3d775deeccfdae0a20e32199e6c0e98596121", "kind": "drawing", "alt": "Seven bars with their equations. The share in the product: ethene and acetic acid to ethyl acetate 100 percent; two ethanol to ethyl acetate and hydrogen 95.6; acetic acid and ethanol to ethyl acetate and water 83.0; citric acid and baking soda to sodium citrate 58.1; salt and limestone to soda 48.9; methane and water to hydrogen 15.5; water to hydrogen 11.2."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-cta-count-the-atoms", "source": "figs/T3/t3-03-cta-count-the-atoms.py", "function": "seven", "labels": ["fig:cta-count-atoms"], "sha256": "11ae14d0bca5df9a90eb19130b950ae550fec00891388a32d6331113972d8bec", "kind": "drawing", "alt": "Seven bars with their equations. The share in the product: ethene and acetic acid to ethyl acetate 100 percent; two ethanol to ethyl acetate and hydrogen 95.6; acetic acid and ethanol to ethyl acetate and water 83.0; citric acid and baking soda to sodium citrate 58.1; salt and limestone to soda 48.9; methane and water to hydrogen 15.5; water to hydrogen 11.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -136,9 +136,6 @@
 </g>
 </defs>
 <path fill="#acb5c0" stroke-width="0.697" stroke="#465b73" stroke-miterlimit="10" d="M 31.01 -31.35 L 310.51 -31.35 L 310.51 -21.49 L 31.01 -21.49 Z M 31.01 -31.35 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
-<path fill="none" stroke-width="0.697" stroke="#8f5b00" stroke-miterlimit="10" d="M 310.51 -31.35 L 310.51 -21.49 Z M 310.51 -31.35 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
-<path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 310.51 -26.96 L 310.51 -26.96 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
-<path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 310.51 -22.56 L 310.51 -22.56 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="#acb5c0" stroke-width="0.697" stroke="#465b73" stroke-miterlimit="10" d="M 31.01 -62.31 L 298.29 -62.31 L 298.29 -52.44 L 31.01 -52.44 Z M 31.01 -62.31 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="#e0d1b8" stroke-width="0.697" stroke="#8f5b00" stroke-miterlimit="10" d="M 298.29 -62.31 L 310.51 -62.31 L 310.51 -52.44 L 298.29 -52.44 Z M 298.29 -62.31 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="none" stroke-width="0.498" stroke="#8f5b00" stroke-miterlimit="10" d="M 302.69 -62.31 L 298.29 -57.91 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>

@@ -13,13 +13,13 @@ def lines(c):
     for i, e in enumerate(("E = 1.2", "E = 2.6", "E = 27.6")):
         x0 = 0.3 + 4.4 * i
         c.rounded_rect(x0 + 0.3, 4.6, x0 + 3.8, 5.8, 0.12, color="ink", width=1.1, fill=tint(GREY, 0.92))
-        words(c, x0 + 2.05, 5.2, "one batch")
+        words(c, x0 + 2.05, 6.4, "one batch")
         for k, (name, ink) in enumerate(parts):
-            x = x0 + 0.85 + 1.2 * k
+            x = x0 + 0.75 + 1.32 * k
             on = k <= i
             arrow(c, [(x, 4.6), (x, 3.25)], "gone", colour=ink if on else "#B8BCC4")
             words(c, x, 2.85, name, colour=ink if on else "#8A9099")
-        right = x0 + 1.4 + 1.2 * i
-        c.rounded_rect(x0 + 0.1, 2.45, right, 6.05, 0.2, color=LINE, width=1.7, dash="dotted")
+        right = x0 + 1.41 + 1.32 * i
+        c.rounded_rect(x0 + 0.05, 2.45, right, 6.05, 0.2, color=LINE, width=1.7, dash="dotted")
         words(c, x0 + 2.05, 1.7, e)
     says(c, 13.2, 0.4, "our round numbers; inside the line: counted")

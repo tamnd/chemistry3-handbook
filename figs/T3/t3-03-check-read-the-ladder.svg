@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-03-check-read-the-ladder from figs/T3/t3-03-check-read-the-ladder.py, function check; fig:cta-check-ladder -->
-<metadata id="m3-figure">{"name": "t3-03-check-read-the-ladder", "source": "figs/T3/t3-03-check-read-the-ladder.py", "function": "check", "labels": ["fig:cta-check-ladder"], "sha256": "822e8d4915c4261d275642fbdd2356d71f56e15200b2c1653fef8e19ca24c66a", "kind": "graph", "alt": "A map on two log scales, tonnes of product a year and E, without branches. Plant R is a dot at 1000 tonnes and an E of 20. Plant S is a square at 1 million tonnes and an E of 2."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-check-read-the-ladder", "source": "figs/T3/t3-03-check-read-the-ladder.py", "function": "check", "labels": ["fig:cta-check-ladder"], "sha256": "bfe142d2d5b6af642fb628d4c08b7765aad149ed750f3be12052bfddca185795", "kind": "graph", "alt": "A map on two log scales, tonnes of product a year and E, without branches. Plant R is a dot at 1000 tonnes and an E of 20. Plant S is a square at 1 million tonnes and an E of 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

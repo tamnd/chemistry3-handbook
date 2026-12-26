@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-03-check-point-on-the-map from figs/T3/t3-03-check-point-on-the-map.py, function check; fig:cta-check-map -->
-<metadata id="m3-figure">{"name": "t3-03-check-point-on-the-map", "source": "figs/T3/t3-03-check-point-on-the-map.py", "function": "check", "labels": ["fig:cta-check-map"], "sha256": "55c4311cde6c75b329787776a2da502ec1c600cb7c4e6862c623e3141f992b90", "kind": "graph", "alt": "The same map without lines. P is a dot at an atom economy of 45 and a yield of 90 percent. Q is a square at an atom economy of 85 and a yield of 55 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-03-check-point-on-the-map", "source": "figs/T3/t3-03-check-point-on-the-map.py", "function": "check", "labels": ["fig:cta-check-map"], "sha256": "582eff46a90bd44a37c9cf0f64b3c3ba9dcd02a425305ebce91333bf4ee20d7f", "kind": "graph", "alt": "The same map without lines. P is a dot at an atom economy of 45 and a yield of 90 percent. Q is a square at an atom economy of 85 and a yield of 55 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
