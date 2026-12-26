@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure m1-12-check-draw-the-end from figs/M1/m1-12-check-draw-the-end.py, function f; fig:rop-check-end -->
-<metadata id="m3-figure">{"name": "m1-12-check-draw-the-end", "source": "figs/M1/m1-12-check-draw-the-end.py", "function": "f", "labels": ["fig:rop-check-end"], "sha256": "56b63f82bfa34e839088ef971949845c34f130091757ca6c7dab2d04cccf38e8", "kind": "mechanism", "alt": "Left, the starter R-OH. Right, the ring of lactide with three marked bonds: a between the carbon atom of a C=O group and the oxygen atom of the ring, b between this oxygen atom and the CH group beside it, c between the same carbon atom and the other CH group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-check-draw-the-end", "source": "figs/M1/m1-12-check-draw-the-end.py", "function": "f", "labels": ["fig:rop-check-end"], "sha256": "e175e3bc4436a2fbf93f43f8605fb707907c7c27d03223ea141c1a993bed6d3f", "kind": "mechanism", "alt": "Left, the starter R-OH. Right, the ring of lactide with three marked bonds: a between the carbon atom of a C=O group and the oxygen atom of the ring, b between this oxygen atom and the CH group beside it, c between the same carbon atom and the other CH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

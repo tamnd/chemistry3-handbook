@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="188.72pt" viewBox="0 0 386.72 188.72">
 <!-- figure m1-12-strain-of-five-rings from figs/M1/m1-12-strain-of-five-rings.py, function f; fig:rop-strain-of-five -->
-<metadata id="m3-figure">{"name": "m1-12-strain-of-five-rings", "source": "figs/M1/m1-12-strain-of-five-rings.py", "function": "f", "labels": ["fig:rop-strain-of-five"], "sha256": "bb7e051a195dd5a2eb70096180ba8d75ff76baeaf032a5e7cf6a6650ddf4e79c", "kind": "graph", "alt": "Five bars over five rings with one double bond. Three carbon atoms 228, four 128, five 28.5, six 10.5 and eight 31.0 kilojoules for each mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-strain-of-five-rings", "source": "figs/M1/m1-12-strain-of-five-rings.py", "function": "f", "labels": ["fig:rop-strain-of-five"], "sha256": "8b2c843c7093c5badd98755d43744fd2f399816f0d572990484d4c1616c21a6d", "kind": "graph", "alt": "Five bars over five rings with one double bond. Three carbon atoms 228, four 128, five 28.5, six 10.5 and eight 31.0 kilojoules for each mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

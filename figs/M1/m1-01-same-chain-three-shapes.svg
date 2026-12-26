@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-01-same-chain-three-shapes from figs/M1/m1-01-same-chain-three-shapes.py, function shapes; fig:btl-same-chain-three-shapes -->
-<metadata id="m3-figure">{"name": "m1-01-same-chain-three-shapes", "source": "figs/M1/m1-01-same-chain-three-shapes.py", "function": "shapes", "labels": ["fig:btl-same-chain-three-shapes"], "sha256": "065e90d6563bb6edc0b81ab923cb4e4238b2bff53e3f58c5c2811ea5055a0c1c", "kind": "three-views", "alt": "Top: a bottle, a spool of thread and a roll of film. Below each a panel with chains. In the bottle they lie in two directions that cross. In the thread they all lie along the thread. In the film, seen from its edge, they lie flat in layers."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-same-chain-three-shapes", "source": "figs/M1/m1-01-same-chain-three-shapes.py", "function": "shapes", "labels": ["fig:btl-same-chain-three-shapes"], "sha256": "154e07bae5d7dca6a4e9fc614fc6f3c09e97bed1dcf8a854e7a938508986aa58", "kind": "three-views", "alt": "Top: a bottle, a spool of thread and a roll of film. Below each a panel with chains. In the bottle they lie in two directions that cross. In the thread they all lie along the thread. In the film, seen from its edge, they lie flat in layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

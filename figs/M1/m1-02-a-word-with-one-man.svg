@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-02-a-word-with-one-man from figs/M1/m1-02-a-word-with-one-man.py, function man; fig:gnt-one-man -->
-<metadata id="m3-figure">{"name": "m1-02-a-word-with-one-man", "source": "figs/M1/m1-02-a-word-with-one-man.py", "function": "man", "labels": ["fig:gnt-one-man"], "sha256": "0447b64438ae6c783fbdf8a002c4c815b9a715ecff326fd568a016e729426e35", "kind": "story", "alt": "Six speech bubbles in three rows. Left, in blue, what Staudinger says: it is one long molecule; the double bonds are gone and it is still large; the particles are large in every solvent. Right, in orange, the answers: clean your rubber; some other weak force; no molecule is larger than its box."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-a-word-with-one-man", "source": "figs/M1/m1-02-a-word-with-one-man.py", "function": "man", "labels": ["fig:gnt-one-man"], "sha256": "1859ff489c8e5b1d7a3c0dd2ca416e3b1227ecc50dfddcc0090ab2a1d94f80a4", "kind": "story", "alt": "Six speech bubbles in three rows. Left, in blue, what Staudinger says: it is one long molecule; the double bonds are gone and it is still large; the particles are large in every solvent. Right, in orange, the answers: clean your rubber; some other weak force; no molecule is larger than its box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

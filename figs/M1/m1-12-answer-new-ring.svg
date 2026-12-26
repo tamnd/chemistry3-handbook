@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure m1-12-answer-new-ring from figs/M1/m1-12-answer-new-ring.py, function f; fig:rop-answer-new-ring -->
-<metadata id="m3-figure">{"name": "m1-12-answer-new-ring", "source": "figs/M1/m1-12-answer-new-ring.py", "function": "f", "labels": ["fig:rop-answer-new-ring"], "sha256": "b04420279e58efa908d07757bffe2115c73fe77daa9703f77d506e0d005ba83a", "kind": "structure", "alt": "Left, the ring with a cut through each of its two double bonds. Middle, two equal pieces of four carbon atoms with a half of a double bond at each end. Right, the chain with a bracket round four carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-answer-new-ring", "source": "figs/M1/m1-12-answer-new-ring.py", "function": "f", "labels": ["fig:rop-answer-new-ring"], "sha256": "e86d307c191a029f38bb94657b785471cff536cbc71c517e88864e57e42f1e32", "kind": "structure", "alt": "Left, the ring with a cut through each of its two double bonds. Middle, two equal pieces of four carbon atoms with a half of a double bond at each end. Right, the chain with a bracket round four carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure m1-01-where-brackets-cut from figs/M1/m1-01-where-brackets-cut.py, function cuts; fig:btl-where-brackets-cut -->
-<metadata id="m3-figure">{"name": "m1-01-where-brackets-cut", "source": "figs/M1/m1-01-where-brackets-cut.py", "function": "cuts", "labels": ["fig:btl-where-brackets-cut"], "sha256": "5ceeee88b71aa0a6d019bd9058ae1013c9f6d91169246c1f9d6a293351d65477", "kind": "structure", "alt": "Three rows with the same piece of a PET chain. In the first row the brackets begin at an oxygen atom beside a carbonyl group. In the second row they cut between the two CH2 groups. In the third row they cut between a ring and a carbonyl group. Each bracket holds C10H8O4."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-where-brackets-cut", "source": "figs/M1/m1-01-where-brackets-cut.py", "function": "cuts", "labels": ["fig:btl-where-brackets-cut"], "sha256": "b1cd09a144d7bb69cf52817135c11ba261542fa600862d8a3ea2e46e105f44ff", "kind": "structure", "alt": "Three rows with the same piece of a PET chain. In the first row the brackets begin at an oxygen atom beside a carbonyl group. In the second row they cut between the two CH2 groups. In the third row they cut between a ring and a carbonyl group. Each bracket holds C10H8O4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

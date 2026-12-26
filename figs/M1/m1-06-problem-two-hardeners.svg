@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure m1-06-problem-two-hardeners from figs/M1/m1-06-problem-two-hardeners.py, function problem_two_hardeners; fig:gel-problem-two-hardeners -->
-<metadata id="m3-figure">{"name": "m1-06-problem-two-hardeners", "source": "figs/M1/m1-06-problem-two-hardeners.py", "function": "problem_two_hardeners", "labels": ["fig:gel-problem-two-hardeners"], "sha256": "c59201b9030877d2c5c439ff1d0edab94fb7a24d88259294f8e69cb3c910704d", "kind": "structure", "alt": "Two skeletal formulas. V has two carbon atoms between two NH2 groups. W is the same molecule, but at each nitrogen atom one hydrogen atom is replaced by a methyl group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-problem-two-hardeners", "source": "figs/M1/m1-06-problem-two-hardeners.py", "function": "problem_two_hardeners", "labels": ["fig:gel-problem-two-hardeners"], "sha256": "73790be445b11cf400a430c119267afe6fc8653722aa589ae8efb5a92cbfd58f", "kind": "structure", "alt": "Two skeletal formulas. V has two carbon atoms between two NH2 groups. W is the same molecule, but at each nitrogen atom one hydrogen atom is replaced by a methyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

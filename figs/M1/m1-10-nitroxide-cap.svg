@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure m1-10-nitroxide-cap from figs/M1/m1-10-nitroxide-cap.py, function nitroxide; fig:ctl-nitroxide -->
-<metadata id="m3-figure">{"name": "m1-10-nitroxide-cap", "source": "figs/M1/m1-10-nitroxide-cap.py", "function": "nitroxide", "labels": ["fig:ctl-nitroxide"], "sha256": "ab952b41ec9a332d4daeb3f3e5e7c2c8f8d14b77adfd32417d1577f31a0dc31a", "kind": "mechanism", "alt": "Left: the last unit of polystyrene with O-N at its end, and N in a ring of six with four methyl groups. Two half arrows open the C-O bond. Right: the chain with one electron at the carbon atom and the nitroxide with one at the oxygen atom, and two half arrows that close the bond."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-nitroxide-cap", "source": "figs/M1/m1-10-nitroxide-cap.py", "function": "nitroxide", "labels": ["fig:ctl-nitroxide"], "sha256": "f686847afa2113ba34f8aa143b8cb443eacc9746f4e1ef0c5467eb976cff31ae", "kind": "mechanism", "alt": "Left: the last unit of polystyrene with O-N at its end, and N in a ring of six with four methyl groups. Two half arrows open the C-O bond. Right: the chain with one electron at the carbon atom and the nitroxide with one at the oxygen atom, and two half arrows that close the bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

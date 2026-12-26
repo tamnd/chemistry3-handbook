@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure m1-01-from-monomer-to-unit from figs/M1/m1-01-from-monomer-to-unit.py, function ways; fig:btl-from-monomer-to-unit -->
-<metadata id="m3-figure">{"name": "m1-01-from-monomer-to-unit", "source": "figs/M1/m1-01-from-monomer-to-unit.py", "function": "ways", "labels": ["fig:btl-from-monomer-to-unit"], "sha256": "dd0d2b2006062add4998d983053464a966245717d92a3cd63544cb68337f17e0", "kind": "structure", "alt": "Top: ethene with its double bond, an arrow with the words nothing leaves, and the unit of two CH2 groups between brackets. Bottom: terephthalic acid plus ethane-1,2-diol, an arrow with the words water leaves, and the unit of PET between brackets."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-from-monomer-to-unit", "source": "figs/M1/m1-01-from-monomer-to-unit.py", "function": "ways", "labels": ["fig:btl-from-monomer-to-unit"], "sha256": "39bc170e93df39d14c357e5666fd4ba8778945e772f6a8b195dab5cf3b22ca5a", "kind": "structure", "alt": "Top: ethene with its double bond, an arrow with the words nothing leaves, and the unit of two CH2 groups between brackets. Bottom: terephthalic acid plus ethane-1,2-diol, an arrow with the words water leaves, and the unit of PET between brackets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

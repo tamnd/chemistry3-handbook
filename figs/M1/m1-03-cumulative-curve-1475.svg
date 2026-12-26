@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="216.07pt" viewBox="0 0 369.74 216.07">
 <!-- figure m1-03-cumulative-curve-1475 from figs/M1/m1-03-cumulative-curve-1475.py, function climb; fig:avg-cumulative -->
-<metadata id="m3-figure">{"name": "m1-03-cumulative-curve-1475", "source": "figs/M1/m1-03-cumulative-curve-1475.py", "function": "climb", "labels": ["fig:avg-cumulative"], "sha256": "0a189f310f233e9ca925af26101e06950ae14c7d6641c7dc33a546478c3e1411", "kind": "graph", "alt": "A graph of the percentage of the mass below a molar mass, against the molar mass on a logarithmic axis. Fifty-seven points rise from 0 at 630 grams per mole in the form of a long S to 100 at 740,000. A dashed line marks 50 percent at 29,500 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-cumulative-curve-1475", "source": "figs/M1/m1-03-cumulative-curve-1475.py", "function": "climb", "labels": ["fig:avg-cumulative"], "sha256": "7641206657ca1c9d21ff0866ae2705836e2bd781025a2783487d6485b1ed4b37", "kind": "graph", "alt": "A graph of the percentage of the mass below a molar mass, against the molar mass on a logarithmic axis. Fifty-seven points rise from 0 at 630 grams per mole in the form of a long S to 100 at 740,000. A dashed line marks 50 percent at 29,500 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="234.07pt" viewBox="0 0 376.2 234.07">
 <!-- figure m1-02-datalab-empty-plot from figs/M1/m1-02-datalab-empty-plot.py, function empty; fig:gnt-lab-axes -->
-<metadata id="m3-figure">{"name": "m1-02-datalab-empty-plot", "source": "figs/M1/m1-02-datalab-empty-plot.py", "function": "empty", "labels": ["fig:gnt-lab-axes"], "sha256": "71c07c7499688756c189019a4b08cfca45d887e98b69b1380e93c067073def28", "kind": "graph", "alt": "Empty axes with a fine grid: the limiting viscosity number from 0 to 600 millilitres per gram against the number of units from 0 to 800. Two points are drawn, at 79 units and 52.8 and at 780 units and 521."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-datalab-empty-plot", "source": "figs/M1/m1-02-datalab-empty-plot.py", "function": "empty", "labels": ["fig:gnt-lab-axes"], "sha256": "ef76e8fdd8ef5828af54b3101effa6a5c366049604e39499e3302c4544d7dce0", "kind": "graph", "alt": "Empty axes with a fine grid: the limiting viscosity number from 0 to 600 millilitres per gram against the number of units from 0 to 800. Two points are drawn, at 79 units and 52.8 and at 780 units and 521."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

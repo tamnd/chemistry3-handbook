@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure m1-01-code-is-not-recycled from figs/M1/m1-01-code-is-not-recycled.py, function share; fig:btl-code-is-not-recycled -->
-<metadata id="m3-figure">{"name": "m1-01-code-is-not-recycled", "source": "figs/M1/m1-01-code-is-not-recycled.py", "function": "share", "labels": ["fig:btl-code-is-not-recycled"], "sha256": "747de71496c4706c80dbeb487178195156cb834061b37654f9a3d67ab7120237", "kind": "graph", "alt": "A hundred small squares in five rows of twenty. Eight squares and half of a ninth are green: recycled. The others are grey."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-code-is-not-recycled", "source": "figs/M1/m1-01-code-is-not-recycled.py", "function": "share", "labels": ["fig:btl-code-is-not-recycled"], "sha256": "02983de2eede12b6553f946341513c0d40541d1d60aae99de838467149880a54", "kind": "graph", "alt": "A hundred small squares in five rows of twenty. Eight squares and half of a ninth are green: recycled. The others are grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

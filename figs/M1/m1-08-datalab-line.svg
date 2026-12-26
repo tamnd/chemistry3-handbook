@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-08-datalab-line from figs/M1/m1-08-datalab-line.py, function f; fig:cei-lab -->
-<metadata id="m3-figure">{"name": "m1-08-datalab-line", "source": "figs/M1/m1-08-datalab-line.py", "function": "f", "labels": ["fig:cei-lab"], "sha256": "79e09b4027a20548d3fd6f83bff137885a03fd7f0da6ae97a806832336c26283", "kind": "graph", "alt": "Empty squared paper. The lower scale is 1000 divided by the temperature, from 1.4 to 3.4. The upper scale has 400, 300, 200, 100 and 25 degrees Celsius. The side scale goes from minus 16 to 2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-datalab-line", "source": "figs/M1/m1-08-datalab-line.py", "function": "f", "labels": ["fig:cei-lab"], "sha256": "21c87819abfa567cb14caad9b10b5c7042c745b75098122e694c5517be5003bb", "kind": "graph", "alt": "Empty squared paper. The lower scale is 1000 divided by the temperature, from 1.4 to 3.4. The upper scale has 400, 300, 200, 100 and 25 degrees Celsius. The side scale goes from minus 16 to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

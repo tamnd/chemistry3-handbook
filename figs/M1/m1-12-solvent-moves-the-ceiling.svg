@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.97pt" height="115.27pt" viewBox="0 0 358.97 115.27">
 <!-- figure m1-12-solvent-moves-the-ceiling from figs/M1/m1-12-solvent-moves-the-ceiling.py, function f; fig:rop-solvent -->
-<metadata id="m3-figure">{"name": "m1-12-solvent-moves-the-ceiling", "source": "figs/M1/m1-12-solvent-moves-the-ceiling.py", "function": "f", "labels": ["fig:rop-solvent"], "sha256": "376fd0081e386ce79062ffde8093e63a1a282db8b974315718dc9d37b2e5a349", "kind": "graph", "alt": "Three bars on one scale from 0 to 400 degrees Celsius. The ceiling of L-lactide at 0.5 moles for each litre is 119 degrees in dimethylformamide, 138 in gamma-valerolactone and 343 in chlorobenzene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-solvent-moves-the-ceiling", "source": "figs/M1/m1-12-solvent-moves-the-ceiling.py", "function": "f", "labels": ["fig:rop-solvent"], "sha256": "a2f74994e0c32ee58b9e7b90662cb3671861b3056a4c7fa75dff95e778e526e4", "kind": "graph", "alt": "Three bars on one scale from 0 to 400 degrees Celsius. The ceiling of L-lactide at 0.5 moles for each litre is 119 degrees in dimethylformamide, 138 in gamma-valerolactone and 343 in chlorobenzene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

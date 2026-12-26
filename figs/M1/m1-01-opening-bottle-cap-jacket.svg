@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m1-01-opening-bottle-cap-jacket from figs/M1/m1-01-opening-bottle-cap-jacket.py, function opening; fig:btl-opening -->
-<metadata id="m3-figure">{"name": "m1-01-opening-bottle-cap-jacket", "source": "figs/M1/m1-01-opening-bottle-cap-jacket.py", "function": "opening", "labels": ["fig:btl-opening"], "sha256": "40f1bcac3adc15d52c9593d32da4f6360a3a6802e4b3c1ade6557a274dbeefbf", "kind": "drawing", "alt": "A table with three things: a clear drink bottle without its cap, a blue cap with ridges, and a brown fleece jacket. Words under them say clear and hard, a little waxy, and soft and warm."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-opening-bottle-cap-jacket", "source": "figs/M1/m1-01-opening-bottle-cap-jacket.py", "function": "opening", "labels": ["fig:btl-opening"], "sha256": "0365d1937dfd665781600318b1551ba58d9cacfa1ac9f640b44a465a8dcb4b0a", "kind": "drawing", "alt": "A table with three things: a clear drink bottle without its cap, a blue cap with ridges, and a brown fleece jacket. Words under them say clear and hard, a little waxy, and soft and warm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

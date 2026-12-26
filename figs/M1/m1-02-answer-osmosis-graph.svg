@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure m1-02-answer-osmosis-graph from figs/M1/m1-02-answer-osmosis-graph.py, function answer; fig:gnt-answer-osmosis -->
-<metadata id="m3-figure">{"name": "m1-02-answer-osmosis-graph", "source": "figs/M1/m1-02-answer-osmosis-graph.py", "function": "answer", "labels": ["fig:gnt-answer-osmosis"], "sha256": "a458994f8c63f5ad1cdfb196aef04dc6ff5a73cf1e9346b8a4f6b410beae1b9e", "kind": "graph", "alt": "The same four points with a straight line through them. The line meets the axis at 24.8, and this start gives 100,000 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-answer-osmosis-graph", "source": "figs/M1/m1-02-answer-osmosis-graph.py", "function": "answer", "labels": ["fig:gnt-answer-osmosis"], "sha256": "72b6937b9e1bc1212de059c2eb9ce92c693e3faae297da4cdcd2509a88034d2a", "kind": "graph", "alt": "The same four points with a straight line through them. The line meets the axis at 24.8, and this start gives 100,000 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
