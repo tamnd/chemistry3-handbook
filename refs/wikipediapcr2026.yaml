@@ -1,0 +1,11 @@
+key: wikipediapcr2026
+type: web
+title: "Polymerase chain reaction"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Polymerase_chain_reaction"
+accessed: 2026-12-27
+open: true
+note: "Read in parts."
+uses:
+  B3/12: "The paper of 1971 with two primers, the prize of 1993, and why a trace of foreign DNA misleads."

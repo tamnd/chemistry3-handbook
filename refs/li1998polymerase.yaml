@@ -1,0 +1,12 @@
+key: li1998polymerase
+type: article
+authors: ["Ying Li", "Sergey Korolev", "Gabriel Waksman"]
+title: "Crystal structures of open and closed forms of binary and ternary complexes of the large fragment of Thermus aquaticus DNA polymerase I: structural basis for nucleotide incorporation"
+journal: "The EMBO Journal"
+volume: "17"
+year: 1998
+pages: "7514-7525"
+doi: 10.1093/emboj/17.24.7514
+note: "Only the title was read. The distances in the book were measured in the coordinates of entry 3KTQ."
+uses:
+  B3/12: "The paper of the structure 3KTQ."

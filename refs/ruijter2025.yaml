@@ -1,0 +1,13 @@
+key: ruijter2025
+type: article
+authors: ["Jan M. Ruijter", "Maurice J. B. van den Hoff"]
+title: "Analysis of qPCR Data: From PCR Efficiency to Absolute Target Quantity"
+journal: "International Journal of Molecular Sciences"
+volume: "26"
+year: 2025
+pages: "11885"
+doi: 10.3390/ijms262411885
+open: true
+note: "Read. CC BY 4.0."
+uses:
+  B3/12: "Why a crossing point is not an amount, why growth ends, and ladders whose steps were 8 to 9.9 fold instead of 10."

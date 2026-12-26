@@ -1,0 +1,12 @@
+key: heineman2022
+type: article
+authors: ["Richard H. Heineman"]
+title: "Understanding Primers and Polymerase Chain Reaction by Using a Kinesthetic Paper Model"
+journal: "Journal of Microbiology & Biology Education"
+volume: "23"
+year: 2022
+doi: 10.1128/jmbe.00092-22
+open: true
+note: "Only the abstract was read. CC BY-NC-ND 4.0; nothing of it is copied."
+uses:
+  B3/12: "A paper model of the first two cycles, and the reason for it."
