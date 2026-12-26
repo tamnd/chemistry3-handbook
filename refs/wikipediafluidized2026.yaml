@@ -1,0 +1,11 @@
+key: wikipediafluidized2026
+type: web
+title: "Fluidized bed"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Fluidized_bed&oldid=1392634925
+accessed: 2026-12-27
+open: true
+note: "We read the version 1392634925, not the papers that it names."
+uses:
+  T2/06: "What a floating bed does, the pressure that stays flat, and Winkler in 1922."

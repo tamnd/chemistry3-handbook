@@ -13,3 +13,4 @@ uses:
   T1/08: "The table of water and steam, computed by our own program and compared with the test values of the release."
   T2/04: "The formulas behind the table of vapour pressures."
   T2/05: "The vapour pressure of water, for the wet cloth."
+  T2/06: "The vapour pressure and the density of water between 0 and 100 °C, computed by our own program."

@@ -1,0 +1,11 @@
+key: wikipediaslowfilter2026
+type: web
+title: "Slow sand filter"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Slow_sand_filter&oldid=1386975984
+accessed: 2026-12-27
+open: true
+note: "We read the version 1386975984, not the papers that it names."
+uses:
+  T2/06: "The load of a slow filter, 200 to 400 litres for each square metre in an hour, and the filter of 1804 in Paisley."
