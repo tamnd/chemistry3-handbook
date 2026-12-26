@@ -42,6 +42,17 @@ conventions:
   - "The word \"safe\" never stands without its question: safe for whom, at which dose, for how long."
   - "A verdict names its question: \"with this line and this unit A needs less than B\". T3 never writes that a real route, firm or product is green."
   - "A mass account from formulas has three good digits. The result of a life cycle account has one or two, with its range beside it."
+  - "A tonne is 1,000 kg. Each process of T4 has the same small table with the name \"One tonne of ...\": in, out, heat, carbon dioxide, year and source."
+  - "A number for the whole world in T4 has a year and a source, and the word capacity or made."
+  - "Fertilizer in T4: shops count nitrogen as N, phosphorus as P₂O₅ and potassium as K₂O, though the bag has neither oxide. The text gives both forms once and then says which one it uses."
+  - "In T4 heat is positive into the box, as in T1. A reaction that gives heat has a negative ΔH°. Each K stands with its equation."
+  - "In T4 an energy for each tonne has the lower heating value, with the water as a gas. The volume never mixes it with the higher one."
+  - "In T4 S is a selectivity and never an entropy. An entropy always stands as ΔS°."
+  - "In T4 a curve from an equation with chosen numbers has the word model under it. A measured point is a filled dot, an invented one an open ring."
+  - "A flow sheet of T4 has the boxes and arrows of T1. A cut-away picture of a plant has no scale of size from which one could build."
+  - "In T4 the word of the trade stands beside the name of the chemist once: caustic soda (sodium hydroxide), soda ash (sodium carbonate), ethylene (ethene)."
+  - "In T4 a co-product comes from the same equation, a by-product from a side reaction, and waste is what nobody takes."
+  - "T4 names a firm or a person when they are part of a history with a source. A number of deaths has its range and its source, no picture shows a body, and no problem computes how many would die."
 
 symbols:
   # T1 Chemical Engineering Principles
@@ -678,4 +689,119 @@ symbols:
     meaning: "break-even number of uses"
     concept: break-even-use
     volume: T3/11-a-fair-comparison
+    local: false
+  # T4 Industrial Chemistry
+  - latex: X_\mathrm{tot}
+    macro: ""
+    meaning: "conversion of the whole plant with its recycle; X is that of one pass"
+    concept: conversion
+    volume: T4/02-feedstocks-and-the-product-tree
+    local: false
+  - latex: e
+    macro: ""
+    meaning: "energy for one tonne of product, in gigajoules, with the lower heating value"
+    concept: energy-balance
+    volume: T4/02-feedstocks-and-the-product-tree
+    local: false
+  - latex: c
+    macro: ""
+    meaning: "carbon dioxide for one tonne of product, in tonnes"
+    concept: process-emission
+    volume: T4/02-feedstocks-and-the-product-tree
+    local: false
+  - latex: p^\circ
+    macro: ""
+    meaning: "standard pressure, 1 bar"
+    concept: ""
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: K
+    macro: ""
+    meaning: "equilibrium constant of the equation that stands beside it, no unit; the ratio y/x of T1 and T2 does not occur in T4"
+    concept: equilibrium-constant
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: \Delta H^\circ
+    macro: ""
+    meaning: "enthalpy of the reaction as written, positive when it takes heat"
+    concept: ""
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: \Delta S^\circ
+    macro: ""
+    meaning: "entropy of the reaction as written; S without a delta is a selectivity"
+    concept: ""
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: T_1
+    macro: ""
+    meaning: "turning temperature, ΔH° divided by ΔS°, at which K is 1; a rough guide without the heat capacities"
+    concept: ""
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: \mathrm{S/C}
+    macro: ""
+    meaning: "moles of steam for each mole of carbon in the feed; spoken as S to C"
+    concept: steam-reforming
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: \Delta T_\mathrm{ad}
+    macro: ""
+    meaning: "rise of the temperature when no heat leaves"
+    concept: energy-balance
+    volume: T4/03-hydrogen-and-synthesis-gas
+    local: false
+  - latex: \mathrm{LHV}
+    macro: ""
+    meaning: "lower heating value; the water leaves as a gas"
+    concept: heating-value
+    volume: T4/04-the-haber-bosch-process
+    local: false
+  - latex: r_\mathrm{f}
+    macro: ""
+    meaning: "rate of the reaction forward"
+    concept: optimum-temperature-line
+    volume: T4/04-the-haber-bosch-process
+    local: false
+  - latex: r_\mathrm{b}
+    macro: ""
+    meaning: "rate of the reaction back"
+    concept: optimum-temperature-line
+    volume: T4/04-the-haber-bosch-process
+    local: false
+  - latex: T_\mathrm{best}
+    macro: ""
+    meaning: "temperature with the highest rate at a given conversion; always below the line of equilibrium"
+    concept: optimum-temperature-line
+    volume: T4/04-the-haber-bosch-process
+    local: false
+  - latex: f_\mathrm{P}
+    macro: ""
+    meaning: "share of the unreacted gas that leaves with the purge"
+    concept: synthesis-loop
+    volume: T4/04-the-haber-bosch-process
+    local: false
+  - latex: U
+    macro: ""
+    meaning: "voltage of a cell; a heat transfer coefficient has this letter in T2 and does not occur in T4"
+    concept: chlor-alkali-process
+    volume: T4/07-salt-chlorine-and-soda
+    local: false
+  - latex: F
+    macro: ""
+    meaning: "constant of Faraday, 96,485 C/mol"
+    concept: electrolysis
+    volume: T4/07-salt-chlorine-and-soda
+    local: false
+  - latex: t_\mathrm{c}
+    macro: ""
+    meaning: "time in the hot tube of a furnace"
+    concept: quench
+    volume: T4/09-cracking
+    local: false
+  - latex: \mathrm{P/E}
+    macro: ""
+    meaning: "tonnes of propene for each tonne of ethene"
+    concept: cracking-severity
+    volume: T4/09-cracking
     local: false
