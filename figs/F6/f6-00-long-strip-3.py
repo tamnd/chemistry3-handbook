@@ -12,7 +12,7 @@ EUROPE = [
     (1777, "1777", "Scheele prints his book on air and fire", 5),
     (1789, "1789", "Lavoisier's Traité, with the plates of Marie-Anne Paulze Lavoisier", 5),
     (1791, "1791", "Kirwan gives up phlogiston", 4),
-    (1794, "1794", "Mrs Fulhame prints her Essay; Lavoisier is executed", 4),
+    (1794, "1794", "Mrs Fulhame prints her Essay; Lavoisier is executed", "4, 5"),
 ]
 OTHERS = [
     (1679, "1679", "Tavernier writes of steel from Golconda that goes to Persia", 1),

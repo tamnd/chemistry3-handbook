@@ -14,9 +14,9 @@ from _f6 import GREY, INK, SLIP, SOURCE, STRUT, canvas
 
 from chb.figlib import FULL, figure
 
-W, H = 2.54 * FULL, 3.55
+W, H = 2.54 * FULL, 3.6
 FIRST, LAST = -7000, 1945
-LEAD, GAP = 0.335, 0.10                                 # between two lines of one text, and between two texts, in centimetres
+LEAD, GAP = 0.33, 0.09                                 # between two lines of one text, and between two texts, in centimetres
 WIDE = 36                                               # letters in a line
 
 
@@ -25,7 +25,8 @@ def date(y):
 
 
 def lines(words, text, chapter):
-    out = textwrap.wrap(f"{words}: {text} ({chapter})", WIDE)
+    out = textwrap.wrap(f"{words}: {text}\u00a0({chapter})", WIDE, break_on_hyphens=False)
+    out = [t.replace("\u00a0", " ") for t in out]
     n = len(words) + 1
     first = out[0]
     assert len(first) >= n, words
@@ -69,18 +70,20 @@ def whole(c, first, last):
 def draw(c, first, last, ticks, europe, others):
     canvas(c, FULL, H)
     whole(c, first, last)
-    top, low, mid, half = 2.54 * H - 1.2, 0.08, W / 2, 0.62
+    top, low, mid, half = 2.54 * H - 1.12, 0.06, W / 2, 0.62
     c.text((0.1, top + 0.32), STRUT + r"\textbf{Europe}", pos="right", gap=0, color=SOURCE, size="footnotesize")
     c.text((W - 0.1, top + 0.32), STRUT + r"\textbf{Other places}", pos="left", gap=0, color=SLIP, size="footnotesize")
 
     def at(v):
         return top - 0.12 - (top - low - 0.24) * (v - first) / (last - first)
 
-    c.polygon([(mid - half, low), (mid + half, low), (mid + half, top), (mid - half, top)], color=GREY, fill="#F1F3F6", width=0.6)
+    c.polygon([(mid - half, low), (mid + half, low), (mid + half, top + 0.1), (mid - half, top + 0.1)], color=GREY, fill="#F1F3F6", width=0.6)
     for t in ticks:
         for a, b in ((-half, -half + 0.1), (half - 0.1, half)):
             c.segment((mid + a, at(t)), (mid + b, at(t)), color=GREY, width=0.8)
-        c.text((mid, at(t)), STRUT + date(t), pos="center", gap=0, color=GREY, size="footnotesize")
+        words = [str(abs(t)), "BCE"] if t < 0 else [str(t)]
+        for k, word in enumerate(words):
+            c.text((mid, at(t) - k * LEAD), STRUT + word, pos="center", gap=0, color=GREY, size="footnotesize")
     for events, side, colour in ((europe, -1, SOURCE), (others, 1, SLIP)):
         events = sorted(events, key=lambda e: e[0])
         texts = [lines(*e[1:]) for e in events]

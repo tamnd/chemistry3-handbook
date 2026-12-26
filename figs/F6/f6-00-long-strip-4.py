@@ -3,22 +3,22 @@
 from _f6_00 import FULL, H, draw, figure
 
 EUROPE = [
-    (1803, "1803", "John Dalton reads his first table of weights of atoms", 6),
+    (1803, "1803", "Dalton reads his first table of weights", 6),
     (1809, "1809", "Gay-Lussac: gases join in simple volumes", 6),
     (1811, "1811", "Avogadro: equal volumes, equal numbers", 6),
-    (1815, "1815", "a paper without a name: whole numbers", 6),
-    (1819, "1819", "Dulong and Petit measure heat", 6),
+    (1815, "1815", "Prout prints whole numbers, without his name", 6),
+    (1819, "1819", "Dulong and Petit", 6),
     (1822, "1822", "Stodart and Faraday copy the steel of India", 1),
-    (1848, "1848", "Pasteur sorts crystals by hand", 8),
-    (1856, "1856", "Perkin finds a violet at Easter", 10),
+    (1848, "1848", "Pasteur sorts crystals", 8),
+    (1856, "1856", "Perkin finds a violet", 10),
     (1858, "1858", "Couper and Kekulé join carbon to carbon", 8),
-    (1858.1, "1858", "Cannizzaro's letter on atoms", 7),
-    (1860, "3 to 5 September 1860", "the congress of Karlsruhe", 7),
+    (1858.1, "1858", "Cannizzaro's letter", 7),
+    (1860, "3 to 5 September 1860", "Karlsruhe", 7),
 ]
 OTHERS = [
     (1824, "about 1824", "enslaved people dig platinum in the Chocó, Colombia", 6),
     (1830, "1830", "saltpetre leaves the desert, and Crookes counts 1000 tons", 12),
-    (1860, "1860", "a commission in Calcutta asks how the growers of indigo are treated", 10),
+    (1860, "1860", "a commission in Calcutta asks about the growers of indigo", 10),
 ]
 
 

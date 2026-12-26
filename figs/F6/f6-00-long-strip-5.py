@@ -3,17 +3,17 @@
 from _f6_00 import FULL, H, draw, figure
 
 EUROPE = [
-    (1861, "1861", "Loschmidt prints his drawings of molecules", 8),
-    (1865, "1865", "Kekulé closes the ring of benzene", 8),
-    (1868, "1868", "red alizarin without the root", 10),
-    (1869, "1869", "Mendeleev prints a table", 9),
-    (1874, "1874", "van 't Hoff and Le Bel: four arms in space", 8),
-    (1874.1, "1874", "Julia Lermontova is a doctor of chemistry", 8),
+    (1861, "1861", "Loschmidt draws molecules", 8),
+    (1865, "1865", "Kekulé's ring", 8),
+    (1868, "1868", "the red of madder without the root", 10),
+    (1869, "1869", "Mendeleev's table", 9),
+    (1874, "1874", "van 't Hoff, Le Bel: arms in space", 8),
+    (1874.1, "1874", "Julia Lermontova is a doctor", 8),
     (1875, "1875", "gallium is found", 9),
-    (1886, "1886", "Moissan sets fluorine free", 5),
+    (1886, "1886", "Moissan and fluorine", 5),
     (1887, "1887", "Arrhenius: salts fall into ions", 11),
     (1897, "1897", "indigo from a works on the Rhine", 10),
-    (1898, "1898", "polonium and radium; Crookes warns of a hunger for wheat", 11),
+    (1898, "1898", "polonium and radium; Crookes warns of a lack of bread", "11, 12"),
     (1899, "29 July 1899", "The Hague: no shells with gas", 12),
 ]
 OTHERS = [

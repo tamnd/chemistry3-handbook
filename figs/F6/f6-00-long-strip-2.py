@@ -9,16 +9,16 @@ EUROPE = [
     (1576, "1576", "Tycho Brahe gets an island, and builds sixteen furnaces in a cellar", 2),
 ]
 OTHERS = [
-    (300, "about 300", "Zosimos writes in Egypt, and he quotes Maria", 2),
+    (300, "about 300", "Zosimos writes in Egypt and quotes Maria", 2),
     (320, "283 to 343", "Ge Hong, China", 2),
-    (815, "about 815", "Jabir ibn Hayyan dies, people tell, and many write under his name", 2),
-    (850, "about 850", "Greek books on medicine are translated in Baghdad", 2),
-    (950, "about 950", "Geng Xiansheng at a palace in the south of China", 2),
-    (987, "987", "Ibn al-Nadim, Baghdad, ends his catalogue of books", 2),
+    (815, "about 815", "Jabir ibn Hayyan dies, people tell", 2),
+    (850, "about 850", "Greek books become Arabic in Baghdad", 2),
+    (950, "about 950", "Geng Xiansheng at a palace in China", 2),
+    (987, "987", "Ibn al-Nadim's catalogue of books, Baghdad", 2),
     (1030, "about 1030", "al-Biruni weighs metals in water", 2),
-    (1121, "1121", "al-Khazini writes the Book of the Balance of Wisdom", 2),
+    (1121, "1121", "al-Khazini, Book of the Balance of Wisdom", 2),
     (1150, "12th century", "zinc is distilled at Zawar, India", 1),
-    (1500, "15th to 17th century", "copper is smelted in decorated pots in the Niari Basin, Congo", 1),
+    (1500, "15th to 17th century", "copper smelted in pots, Niari Basin, Congo", 1),
 ]
 
 
