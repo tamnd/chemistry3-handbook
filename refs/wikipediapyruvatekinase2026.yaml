@@ -1,0 +1,11 @@
+key: wikipediapyruvatekinase2026
+type: web
+title: "Pyruvate kinase"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Pyruvate_kinase"
+accessed: 2026-12-25
+open: true
+note: "Read: the sections on the reaction and on the mechanism in two steps, first the phosphate and then the proton."
+uses:
+  B2/05: "The two halves of step 10."
