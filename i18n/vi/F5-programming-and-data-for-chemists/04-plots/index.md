@@ -1,5 +1,5 @@
 ---
-title: Đồ thị
+title: Vẽ đồ thị
 source: content/F5-programming-and-data-for-chemists/04-plots/index.md
 source_hash: 3e7da1de
 translator: agent:vi-2026-12
