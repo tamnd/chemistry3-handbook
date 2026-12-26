@@ -1,0 +1,21 @@
+key: cederholm2022lactide
+type: article
+authors:
+  - "Linnea Cederholm"
+  - "Jakob Wohlert"
+  - "Peter Olsén"
+  - "Minna Hakkarainen"
+  - "Karin Odelius"
+title: "\"Like Recycles Like\": Selective Ring-Closing Depolymerization of Poly(L-Lactic Acid) to L-Lactide"
+journal: "Angewandte Chemie International Edition"
+volume: "61"
+number: "33"
+year: 2022
+pages: "e202204531"
+doi: "10.1002/anie.202204531"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9541399/"
+accessed: 2026-12-25
+open: true
+note: "Read in the copy of Europe PMC, with Figure 4 and the supporting information. Licence CC BY 4.0. The heats, the entropies and the ceilings at 0.5 mol/L are the words in Figure 4."
+uses:
+  M1/12: "How lactide is made, its ceilings in several solvents, and the way of polylactide back to the ring at 140 °C."
