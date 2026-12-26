@@ -8,7 +8,7 @@ These are the formulas and the numbers that come back in more than one chapter. 
 
 Read the last column first. The summaries of the chapters have more formulas than this table.
 
-**One chain and a crowd**
+### One chain and a crowd
 
 | Formula | Number | It holds when |
 | ---------------------------------- | -------------- | ------------------------------ |
@@ -19,7 +19,7 @@ Read the last column first. The summaries of the chapters have more formulas tha
 | $\Pi = \rho RT/M_\mathrm{n}$ | @eq:avg-osmosis | endlessly thin solutions |
 | $[\eta] = KM^a$ | @eq:gnt-power | one polymer in one solvent at one temperature, chains not too short |
 
-**Chains by steps**
+### Chains by steps
 
 | Formula | Number | It holds when |
 | ---------------------------------- | -------------- | ------------------------------ |
@@ -30,7 +30,7 @@ Read the last column first. The summaries of the chapters have more formulas tha
 | $\text{Đ} = 1 + p$ | @eq:flr-dispersity | as above |
 | $p_\mathrm{c} = 1/(f-1)$ | @eq:gel-critical | units with $f$ equal arms, no rings |
 
-**Chains from one end**
+### Chains from one end
 
 | Formula | Number | It holds when |
 | ---------------------------------- | -------------- | ------------------------------ |
@@ -44,7 +44,7 @@ Read the last column first. The summaries of the chapters have more formulas tha
 | $mm = 1 - 3\sigma(1-\sigma)$ | @eq:tac-site | the site chooses the side, and each choice is free |
 | $mm = P^2$ | @eq:tac-end | the last unit chooses, and each choice is free |
 
-**The finished plastic**
+### The finished plastic
 
 | Formula | Number | It holds when |
 | ---------------------------------- | -------------- | ------------------------------ |

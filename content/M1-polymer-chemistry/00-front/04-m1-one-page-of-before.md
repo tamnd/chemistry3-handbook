@@ -30,7 +30,7 @@ $$ T = \frac{\Delta H}{\Delta S} . $$
 
 Try it with a heat of −70 kJ/mol and an entropy of −104 J/(mol K), the numbers of styrene. The two are even at $70{,}000/104 = 673$ K, about 400 °C. Below it the chain can grow, and above it can only come apart, if there is a way. This is the ceiling of Chapter 8. Mind the units: heats come in kilojoules and entropies in joules. More mistakes in this book will come from that than from any theory.
 
-At equilibrium $\Delta G$ is zero for the mixture that is really there. The table has $\Delta G^\circ$ for a standard mixture, and from it one gets the equilibrium constant (@der:ext-k-from-g):
+At equilibrium $\Delta G$ is zero for the mixture that is there. The table has $\Delta G^\circ$ for a standard mixture, and from it one gets the equilibrium constant (@der:ext-k-from-g):
 
 $$ \Delta G^\circ = -RT\ln K . $$
 

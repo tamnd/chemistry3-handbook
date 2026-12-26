@@ -18,7 +18,7 @@ The atoms can be the same in all three flasks of @fig:m1-three-crowds, and the c
 - Measure the length of a chain that nobody can see, with a pressure, a clock or a burette.
 - Say which average a method gives, and why two honest methods give two numbers.
 - Compute why 95 percent of a reaction makes a lump, and 99.5 percent makes a thread.
-- Foretell when a mixture stops flowing, from the number of arms alone.
+- Foretell when a mixture stops flowing, from nothing but the number of arms.
 - Say why more starter gives shorter chains, and what holds a chain asleep.
 - Find the temperature above which a chain cannot grow, and say why a plastic lies calmly on the table above it.
 - Read from three signals which side the groups of a chain are on, and who decided it.

@@ -70,6 +70,6 @@ The stars tell you how long the way is. ★ needs one idea of the chapter, and �
 ## Numbers and units {#sec:m1-units}
 
 - A **molar mass** is in g/mol. Many papers write "molecular weight" and the unit dalton, and the number is the same.
-- A **length** of a chain is a number of units. For a polymer from one monomer this is the number of repeat units. In nylon 6,6 and in PET a repeat unit has two units, one from each monomer (@sec:stg-four-numbers).
+- A **length** of a chain counts its units. For a polymer from one monomer this is the number of repeat units. In nylon 6,6 and in PET a repeat unit has two units, one from each monomer (@sec:stg-four-numbers).
 - A **concentration of monomer** is in mol/L, and a **temperature** in °C in the text and in K in each formula.
 - An **uncertainty** stands after the sign ±. If there is none, the source gave none.
