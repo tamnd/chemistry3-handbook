@@ -1,0 +1,7 @@
+title: Distillation
+budget: 51
+concepts: [minimum-reflux, stage-efficiency, azeotrope]
+figures: [t2-09-opening-tower, t2-09-three-views-tray, t2-09-look-here-first, t2-09-tower-cut-open, t2-09-cold-top-hot-bottom, t2-09-check-label-the-tower, t2-09-box-round-the-top, t2-09-box-round-the-bottom, t2-09-feed-tray-five-ways, t2-09-feed-line-fan, t2-09-two-lines-meet, t2-09-one-corner-one-tray, t2-09-steps-frame-by-frame, t2-09-draw-the-steps, t2-09-feed-too-high-too-low, t2-09-history-mccabe-thiele, t2-09-check-count, t2-09-all-comes-back, t2-09-each-stage-times-alpha, t2-09-lines-touch, t2-09-steps-against-reflux, t2-09-purity-and-steps, t2-09-close-pairs, t2-09-heat-in-heat-out, t2-09-how-wide, t2-09-lowest-cost, t2-09-two-towers-share-heat, t2-09-real-tray, t2-09-real-steps, t2-09-weep-and-flood, t2-09-vacuum-for-tender-things, t2-09-curve-crosses, t2-09-hill-and-valley, t2-09-azeotrope-in-table-29, t2-09-ways-round, t2-09-crude-oil-tower, t2-09-error-first-one-then-other, t2-09-error-more-reflux-is-better, t2-09-error-tower-does-the-work, t2-09-milestone-sheet, t2-09-milestone-solution, t2-09-problem-broken-column, t2-09-summary-distillation]
+sims: []
+data: [P3/zawidzki-1900, T2/ethanol-water-2026]
+sources: [fenske1932, mccabethiele1925, nistbenzene2026, nisttoluene2026, susialbadajoz2026, underwood1949, wikipediaazeotrope2026, wikipediapetroleumrefining2026, wikipediasoudersbrown2026, young1903, zawidzki1900]
