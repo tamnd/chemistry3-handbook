@@ -34,11 +34,11 @@ How much lower must the top be for the 400 years to become a second? You need on
 In water at 25 °C half of the links are open after 400 years. The enzyme opens one in a second. How many times faster is this, and how much lower is the hill?
 
 *Solution.* A half-life $t_{1/2}$ belongs to the rate constant $k = \ln 2/t_{1/2}$ (@eq:fas-half-life). One year has \qty{3.16e7}{s}, so
-$$ k_\mathrm{un} = \frac{0.693}{400 \times \qty{3.16e7}{s}} = \qty{5.5e-11}{1/s} . $$
+$$ k_\mathrm{un} = \frac{\qty{0.693}{}}{400 \times \qty{3.16e7}{s}} = \qty{5.5e-11}{1/s} . $$
 The index "un" is short for *uncatalysed*, without the enzyme. One act in a second is $k_\mathrm{cat} = \qty{1}{1/s}$. The factor is
-$$ \frac{k_\mathrm{cat}}{k_\mathrm{un}} = \frac{1}{5.5 \times 10^{-11}} = 1.8 \times 10^{10} . $$
+$$ \frac{k_\mathrm{cat}}{k_\mathrm{un}} = \frac{1}{\qty{5.5e-11}{}} = \qty{1.8e10}{} . $$
 A hill that is lower by $\Delta$ makes a step $e^{\Delta/RT}$ times faster. So
-$$ \Delta = RT \ln (1.8 \times 10^{10}) = \qty{2.479}{kJ/mol} \times 23.6 = \qty{58.6}{kJ/mol} . $$
+$$ \Delta = RT \ln (\qty{1.8e10}{}) = \qty{2.479}{kJ/mol} \times \qty{23.6}{} = \qty{58.6}{kJ/mol} . $$
 
 *Check.* The other way: a factor of ten costs \qty{5.7}{kJ/mol} at this temperature. The factor $1.8 \times 10^{10}$ has a bit more than ten factors of ten, so the energy must be a bit more than \qty{57}{kJ/mol}. It is.
 :::
