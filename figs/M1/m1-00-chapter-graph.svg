@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.93pt" height="255.67pt" viewBox="0 0 373.93 255.67">
-<!-- figure m1-00-chapter-graph from figs/M1/m1-00-chapter-graph.py, function chapters_; no label -->
-<metadata id="m3-figure">{"name": "m1-00-chapter-graph", "source": "figs/M1/m1-00-chapter-graph.py", "function": "chapters_", "labels": [], "sha256": "4ccccb92caf4bef97ae252949a70700c6263045685776bc54193aae68ae2f265", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 and 13; 2 to 3; 3 to 4, 7, 11 and 13; 4 to 5 and 12; 5 to 6; 7 to 8, 9 and 10; 8 to 12 and 14; 11 to 13; 12 to 14; 13 to 14. Three columns on the right mark three ways: the whole book; for work with plastics, Chapters 1, 3, 4, 7, 13 and 14; towards soft matter and biology, Chapters 1 to 6, 10 and 13."}</metadata>
+<!-- figure m1-00-chapter-graph from figs/M1/m1-00-chapter-graph.py, function chapters_; fig:m1-chapter-graph -->
+<metadata id="m3-figure">{"name": "m1-00-chapter-graph", "source": "figs/M1/m1-00-chapter-graph.py", "function": "chapters_", "labels": ["fig:m1-chapter-graph"], "sha256": "4ccccb92caf4bef97ae252949a70700c6263045685776bc54193aae68ae2f265", "kind": "map", "alt": "A list of the fourteen chapters in four parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 2 and 13; 2 to 3; 3 to 4, 7, 11 and 13; 4 to 5 and 12; 5 to 6; 7 to 8, 9 and 10; 8 to 12 and 14; 11 to 13; 12 to 14; 13 to 14. Three columns on the right mark three ways: the whole book; for work with plastics, Chapters 1, 3, 4, 7, 13 and 14; towards soft matter and biology, Chapters 1 to 6, 10 and 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

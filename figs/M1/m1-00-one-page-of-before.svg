@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
-<!-- figure m1-00-one-page-of-before from figs/M1/m1-00-one-page-of-before.py, function before; no label -->
-<metadata id="m3-figure">{"name": "m1-00-one-page-of-before", "source": "figs/M1/m1-00-one-page-of-before.py", "function": "before", "labels": [], "sha256": "c944f7f45cf8b0447a00b867fa20cd9664e35df220590490d645465281c01c1e", "kind": "drawing", "alt": "Three pictures. First: a round partner sits at a carbonyl group, a square partner comes, and after the arrow the square sits there and the round one leaves. Second: a line of delta G against temperature that rises from below zero to above zero. Third: a bath with a tap above and an open drain below, and the level stands still."}</metadata>
+<!-- figure m1-00-one-page-of-before from figs/M1/m1-00-one-page-of-before.py, function before; fig:m1-one-page-of-before -->
+<metadata id="m3-figure">{"name": "m1-00-one-page-of-before", "source": "figs/M1/m1-00-one-page-of-before.py", "function": "before", "labels": ["fig:m1-one-page-of-before"], "sha256": "c944f7f45cf8b0447a00b867fa20cd9664e35df220590490d645465281c01c1e", "kind": "drawing", "alt": "Three pictures. First: a round partner sits at a carbonyl group, a square partner comes, and after the arrow the square sits there and the round one leaves. Second: a line of delta G against temperature that rises from below zero to above zero. Third: a bath with a tap above and an open drain below, and the level stands still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

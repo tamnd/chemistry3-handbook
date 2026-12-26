@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m1-00-three-crowds from figs/M1/m1-00-three-crowds.py, function crowds; no label -->
-<metadata id="m3-figure">{"name": "m1-00-three-crowds", "source": "figs/M1/m1-00-three-crowds.py", "function": "crowds", "labels": [], "sha256": "dc4f0b3e27e510c2e2abf350442520bd51efc68195726ca56036808d682d50cd", "kind": "particles", "alt": "Three boxes with 64 beads each. In the first, all beads are in short pieces of one to six. In the second, two long chains of 19 and 13 beads lie among 32 single beads. In the third, four chains of 8 beads each lie among 32 single beads, and each of these chains has a cap at one end."}</metadata>
+<!-- figure m1-00-three-crowds from figs/M1/m1-00-three-crowds.py, function crowds; fig:m1-three-crowds -->
+<metadata id="m3-figure">{"name": "m1-00-three-crowds", "source": "figs/M1/m1-00-three-crowds.py", "function": "crowds", "labels": ["fig:m1-three-crowds"], "sha256": "dc4f0b3e27e510c2e2abf350442520bd51efc68195726ca56036808d682d50cd", "kind": "particles", "alt": "Three boxes with 64 beads each. In the first, all beads are in short pieces of one to six. In the second, two long chains of 19 and 13 beads lie among 32 single beads. In the third, four chains of 8 beads each lie among 32 single beads, and each of these chains has a cap at one end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

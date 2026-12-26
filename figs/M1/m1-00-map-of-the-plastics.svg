@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure m1-00-map-of-the-plastics from figs/M1/m1-00-map-of-the-plastics.py, function table; no label -->
-<metadata id="m3-figure">{"name": "m1-00-map-of-the-plastics", "source": "figs/M1/m1-00-map-of-the-plastics.py", "function": "table", "labels": [], "sha256": "c0ba6b56eaf23133cabded6dcf9b2cec7816c150f89552be263c38cf4c82d668", "kind": "map", "alt": "A table with eleven rows. By steps: PET and nylon 6,6 in Chapter 4, and the glue with two parts in Chapter 6. With radicals: soft polyethylene, polystyrene and PVC in Chapter 7 and acrylic glass in Chapter 8. At a metal: stiff polyethylene and polypropylene in Chapter 11. From rings: nylon 6 and polylactide in Chapter 12. The last column: polystyrene, acrylic glass and PVC are a glass, the glue is a net, and all others can have crystals."}</metadata>
+<!-- figure m1-00-map-of-the-plastics from figs/M1/m1-00-map-of-the-plastics.py, function table; fig:m1-map-of-the-plastics -->
+<metadata id="m3-figure">{"name": "m1-00-map-of-the-plastics", "source": "figs/M1/m1-00-map-of-the-plastics.py", "function": "table", "labels": ["fig:m1-map-of-the-plastics"], "sha256": "c0ba6b56eaf23133cabded6dcf9b2cec7816c150f89552be263c38cf4c82d668", "kind": "map", "alt": "A table with eleven rows. By steps: PET and nylon 6,6 in Chapter 4, and the glue with two parts in Chapter 6. With radicals: soft polyethylene, polystyrene and PVC in Chapter 7 and acrylic glass in Chapter 8. At a metal: stiff polyethylene and polypropylene in Chapter 11. From rings: nylon 6 and polylactide in Chapter 12. The last column: polystyrene, acrylic glass and PVC are a glass, the glue is a net, and all others can have crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

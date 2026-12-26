@@ -36,7 +36,7 @@ When a chapter gets long, come back to its question. **How many chains are there
 | radicals (@sec:rdc-pairs) | a starter that breaks | two ends that meet, or a transfer | units over starts and transfers |
 | control (@sec:ctl-ratio) | a starter, all at once | nearly nothing | units used, over starters |
 | metal (@sec:tac-four-frames) | a site that lets go and begins again | the site lets go | units over chains that left |
-| rings (@sec:rop-starter-sets-length) | a starter, all at once | water, or a swap | units used, over starters |
+| rings (@sec:rop-starter-sets-length) | a starter, all at once | nearly nothing, but a trace of water starts more chains | units used, over starters |
 
 One cut in the middle of a chain adds one to the count. This is all that you need for the old age of a plastic (@sec:lif-one-cut).
 

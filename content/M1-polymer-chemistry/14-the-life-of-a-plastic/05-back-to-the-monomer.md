@@ -28,7 +28,7 @@ The second way sounds like the best of all. Why does not each plastic take it? B
 Five plastics, the way back to the monomer, what drives it, and what stands against it.
 :::
 
-**PET: by swapping.** Its links are esters. Water can cut them, and small alcohols can do it too: they take the place of the large alcohol that is the rest of the chain (Chapter 12 calls it cut and swap, @sec:rop-cut-and-swap). *Each* link of the backbone can be cut in the same way, and no other bond is touched. So one gets back just the pieces from which the chain was made. Several plants of this kind have been announced since 2021. They need more energy than melting [@wikipediapetrecycling2026]. There are also enzymes that cut this ester, and one of them comes from a bacterium that lives on PET.
+**PET: by swapping.** Its links are esters. Water can cut them, and small alcohols can do it too: they take the place of the large alcohol that is the rest of the chain (you saw such an exchange in @fig:stg-two-diol-ends and in @sec:flr-exchange). *Each* link of the backbone can be cut in the same way, and no other bond is touched. So one gets back just the pieces from which the chain was made. Several plants of this kind have been announced since 2021. They need more energy than melting [@wikipediapetrecycling2026]. There are also enzymes that cut this ester, and one of them comes from a bacterium that lives on PET.
 
 **Nylon 6: back into the ring.** This chain was made from a ring with seven members. The ring is nearly as good a place as the chain, so with a catalyst it can form again. One pulls the ring out, and the chain follows. Chemists found a new and milder catalyst for this in 2023 [@wikipedianylon62026].
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure m1-00-three-marks from figs/M1/m1-00-three-marks.py, function marks; no label -->
-<metadata id="m3-figure">{"name": "m1-00-three-marks", "source": "figs/M1/m1-00-three-marks.py", "function": "marks", "labels": [], "sha256": "d5940c2fc1a269e1a8666603032988787121f9f9a67f9c5d1062692aed3a2c7c", "kind": "graph", "alt": "Three small graphs. Measured: eight full dots rise in a nearly straight line, the thickening of a solution against the length of the chains. Computed: a smooth line that falls from left to right, the share of the chains of each length. Simulated: open rings that scatter around a falling course, the same share from 1000 digits."}</metadata>
+<!-- figure m1-00-three-marks from figs/M1/m1-00-three-marks.py, function marks; fig:m1-three-marks -->
+<metadata id="m3-figure">{"name": "m1-00-three-marks", "source": "figs/M1/m1-00-three-marks.py", "function": "marks", "labels": ["fig:m1-three-marks"], "sha256": "d5940c2fc1a269e1a8666603032988787121f9f9a67f9c5d1062692aed3a2c7c", "kind": "graph", "alt": "Three small graphs. Measured: eight full dots rise in a nearly straight line, the thickening of a solution against the length of the chains. Computed: a smooth line that falls from left to right, the share of the chains of each length. Simulated: open rings that scatter around a falling course, the same share from 1000 digits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

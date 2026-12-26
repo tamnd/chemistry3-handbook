@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.82pt" viewBox="0 0 378.1 172.82">
-<!-- figure m1-00-safety-page from figs/M1/m1-00-safety-page.py, function eight; no label -->
-<metadata id="m3-figure">{"name": "m1-00-safety-page", "source": "figs/M1/m1-00-safety-page.py", "function": "eight", "labels": [], "sha256": "92dd03e353159e3fea4ee4c775e5db28d1a1a8cc9ce68568f34e9023e70e2650", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person with a pair of scissors. Safety glasses. A bowl of water with a cup beside it, and the cup is crossed out. A pot over a flame, crossed out. A rubber band that hangs from a bar and carries a paper bag over a cushion. A hand with a rubber band and red spots on the skin. A sheet with a line for the poison centre and one for the emergency number."}</metadata>
+<!-- figure m1-00-safety-page from figs/M1/m1-00-safety-page.py, function eight; fig:m1-safety-page -->
+<metadata id="m3-figure">{"name": "m1-00-safety-page", "source": "figs/M1/m1-00-safety-page.py", "function": "eight", "labels": ["fig:m1-safety-page"], "sha256": "92dd03e353159e3fea4ee4c775e5db28d1a1a8cc9ce68568f34e9023e70e2650", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person with a pair of scissors. Safety glasses. A bowl of water with a cup beside it, and the cup is crossed out. A pot over a flame, crossed out. A rubber band that hangs from a bar and carries a paper bag over a cushion. A hand with a rubber band and red spots on the skin. A sheet with a line for the poison centre and one for the emergency number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
