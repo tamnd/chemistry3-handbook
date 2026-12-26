@@ -1,0 +1,13 @@
+key: steitz1993
+type: article
+authors: ["T. A. Steitz", "J. A. Steitz"]
+title: "A general two-metal-ion mechanism for catalytic RNA"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "90"
+year: 1993
+pages: "6498-6502"
+doi: 10.1073/pnas.90.14.6498
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/07: "Two ions 3.9 angstroms apart, proposed before anybody saw them in an intron."

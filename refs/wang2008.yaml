@@ -1,0 +1,13 @@
+key: wang2008
+type: article
+authors: ["Eric T. Wang", "Rickard Sandberg", "Shujun Luo", "Irina Khrebtukova", "Lu Zhang", "Christine Mayr", "Stephen F. Kingsmore", "Gary P. Schroth", "Christopher B. Burge"]
+title: "Alternative isoform regulation in human tissue transcriptomes"
+journal: "Nature"
+volume: "456"
+year: 2008
+pages: "470-476"
+doi: 10.1038/nature07509
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "How many human genes give more than one message."

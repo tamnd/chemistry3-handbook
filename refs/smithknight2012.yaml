@@ -8,6 +8,7 @@ year: 2012
 pages: "21-32"
 doi: 10.1534/genetics.111.137810
 open: true
-note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers."
+note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers. Also the question on a stop word in a message."
 uses:
   B3/01: "Which cells hold a gene, as 751 students answered."
+  B3/07: "Students who end a message at the stop word."
