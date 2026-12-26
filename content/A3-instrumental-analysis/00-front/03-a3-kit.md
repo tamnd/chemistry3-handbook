@@ -8,7 +8,7 @@ title: The kit and the rules
 
 ## What to buy, and what is there {#sec:a3-what-to-buy}
 
-Five chapters have a home lab with things on the table. Chapter 9 has a game with counters. The other labs need a pencil, some paper and time, or a file of open data.
+Six chapters have a home lab with things on the table, and Chapter 9 has a game with counters. The other labs need a pencil, some paper and time, or a file of open data.
 
 | Chapter | The question | What you need |
 | --- | --- | --- |
