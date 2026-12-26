@@ -391,13 +391,13 @@
     vi: sự chuyển nhóm phosphoryl
   forms:
     en: [phosphoryl transfers]
-  home: B2/03-atp
+  home: B2/03-atp/02-a-phosphate-changes-hands
   prerequisites: [atp]
 - id: phosphocreatine
   term:
     en: phosphocreatine
     vi: phosphocreatine
-  home: B2/03-atp
+  home: B2/03-atp/04-the-first-seconds
   prerequisites: [phosphoryl-transfer]
 - id: electron-carrier
   term:
