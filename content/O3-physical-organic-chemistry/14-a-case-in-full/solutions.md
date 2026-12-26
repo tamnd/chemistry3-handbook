@@ -34,8 +34,8 @@ title: Answers and Solutions
 
 ::: answer chk:nor-verdict
 1. For example: "At 5 K C1 and C2 are equal, and the crystal shows *how* they are equal, with C6 at the same distance from both."
-2. The 59 kJ/mol belong to the ion, and the 14.5 to the pass. At the pass the group has not left yet, and the bridge has only begun to help.
-3. "One of two esters is 350 times as fast, and both models explain it; a single classical ion that is caught at once is ruled out; A and B are left; nothing can be said about the ion itself." That is an honest verdict for 1965.
+2. The 59 kJ/mol are the gap between two *ions*, with the bridge and without it. The 14.5 are the gap between two *passes*. At the *endo* pass a part of the help is already there, and the group that leaves is held more strongly, so the gap between the passes is smaller.
+3. "One of two esters is 350 times as fast, and both models explain it; the same gap explains the product, so this is no second witness; a single classical ion that is caught at once is ruled out; A and B are left, for nobody has looked at the ion itself." That is an honest verdict for 1966.
 4. For example two lines for C1 and C2 in a spectrum at 1 K, or a crystal in which C6 is closer to one of the two. "I do not like it" is not on the list.
 :::
 
@@ -117,7 +117,7 @@ Write $k_\mathrm{c}$ into the equation of Eyring and do not put in numbers befor
 1. $k = (k_\mathrm{B}T/h)\,\mathrm{e}^{-\Delta G^\ddagger/RT} \ge \pi\Delta\nu/\sqrt2$. Take the logarithm and solve for $\Delta G^\ddagger$. The sign turns around, and you have @eq:nor-limit.
 2. $\ln(1/10\,\Delta\nu) = \ln(1/\Delta\nu) - \ln 10$. At 5 K it is 0.096 kJ/mol, and at 114 K it is 2.2.
 3. $\Delta G^\ddagger_\mathrm{max}/T = R\ln(\text{const} \cdot T)$. At 5 K it is 0.139 kJ/(mol K), and at 114 K it is 0.165. The temperature grew 23 times, and this quotient only 1.19 times.
-4. At 10 K with 250 Hz: $0.0831 \times \ln(2.08 \times 10^{11}/555) = 1.64$ kJ/mol. At 5 K with 2,500 Hz: 0.70. The second one rules out more. Half the temperature is worth more than ten times the gap.
+4. At 10 K with 2,500 Hz: $0.0831 \times \ln(2.08 \times 10^{11}/5550) = 1.45$ kJ/mol. At 5 K with 250 Hz: $0.0416 \times \ln(1.04 \times 10^{11}/555) = 0.79$ kJ/mol. The second one rules out more, although its gap is ten times smaller. Half the temperature is worth more than ten times the gap.
 :::
 
 ::: hint exr:nor-middle-must-be-lower
@@ -164,7 +164,7 @@ Look for the words "transition state" and "structure". Then look at the numbers 
 ::: solution exr:nor-two-titles
 1. The first. It speaks of the ionization, that is of rates, and it doubts the energy of the bridge.
 2. "Transition states" and "ionization" belong to the pass. "Intermediate cation", "structural study" and "cation" belong to the valley. The first title has both, and that is its point: he compares them.
-3. It is behind the pass. In the ion the bridge is worth 59 kJ/mol, and at the pass only about 15 of them can be seen.
+3. In the ion the bridge is worth 59 kJ/mol, and between the two passes only about 15 of them can be seen. A part of the rest is hidden because the *endo* pass has some of the help, too, and another part because the leaving group is held more strongly there.
 4. For it: the evidence of five methods agreed, and a reader wants to know it. Against it: a title cannot end a case, and for the crystal people worked thirty years more.
 :::
 

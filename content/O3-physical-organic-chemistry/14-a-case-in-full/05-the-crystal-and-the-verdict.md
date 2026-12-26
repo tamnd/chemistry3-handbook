@@ -22,12 +22,12 @@ Above, three distances in three molecules: the ion with its bridge, the ion with
 
 In norbornane C6 has one near partner, C1, and C2 is far away. In the ion both stand at the same distance, 182 pm (@fig:nor-distances). The computer finds no second valley: when C6 is pulled away from C2, the energy rises at each step. At 250 pm, the ordinary distance, the ion lies 52 kJ/mol higher.
 
-And the ion with the methyl group, which people count as an ordinary one? C6 has moved towards C1, but it has not gone all the way. So "classical" and "nonclassical" are not two boxes with a wall between them. A bridge can be lopsided.
+And the ion with the methyl group, which people count as an ordinary one? Compared with the bridged ion, C6 has gone back towards C1, but not all the way. So "classical" and "nonclassical" are not two boxes with a wall between them. A bridge can be lopsided.
 
 ::: example ex:nor-crystal (Can a crystal be fooled?)
 A crystal shows the mean over billions of ions and over hours. So a friend of model A may say: "Half of the ions are form one, the other half are form two. You see the mean, and it looks like a bridge." Is this a good objection?
 
-*What would the mean look like?* Take the form that model A needs, with C6 held at 250 pm from C2, and lay its mirror image over it. Then C6 is in two places that lie 72 pm apart, and C1 and C2 are in two places each, 53 pm apart. In the picture these three atoms would be drawn out, like a moving hand in a photograph. The other four atoms would hardly change.
+*What would the mean look like?* Take the form that model A needs, with C6 held at 250 pm from C2, and lay its mirror image over it. Then C6 is in two places that lie 72 pm apart, and C1 and C2 are in two places each, 53 pm apart. In the picture these three atoms would be drawn out, like a moving hand in a photograph. The other four atoms would move by 22 pm or less.
 
 *The second line of defence.* The crystal had *three* ions in different surroundings. In a mixture each of these places would prefer one of the forms, and hardly all three would be in balance to the same degree. All three had the same shape [@scholz2013].
 
@@ -36,7 +36,7 @@ A crystal shows the mean over billions of ions and over hours. So a friend of mo
 
 ## The answer to the clock {#sec:nor-answer-clock}
 
-And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, Schleyer and Henry Schaefer computed the two passes and the two valleys [@schreiner1997].
+And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, Schleyer and Henry Schaefer computed the two passes and the two forms of the ion [@schreiner1997]. In their model the group that leaves is a water molecule.
 
 *The valley.* The bridged ion lies 59 kJ/mol below the classical one. That is a deep valley, and no pair of forms has room in it.
 
@@ -44,7 +44,13 @@ And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, S
 
 *The reason.* On the *endo* side they found no crowding at the pass. The hydrogen atom on C6 even attracts the group that leaves. So in this molecule the hindrance of Brown is not there, and Winstein was right about the help.
 
-But look at the two numbers together! The bridge is worth 59 kJ/mol in the valley, and the clock showed no more than 15. At the pass the group has not yet left, so the bond from C6 has only begun to help. In 1983 Brown had asked in his title where the energy of the bridge was, if the rates show so little of it. That was a good question. The answer is "behind the pass". A clock could not show it to him.
+But look at the two numbers together! The bridge is worth 59 kJ/mol in the valley, and the clock showed no more than 15. In 1983 Brown had asked in his title where the energy of the bridge was, if the rates show so little of it. That was a good question, and the paper of 1997 answers it in two steps.
+
+*First step.* The ion at the *exo* pass is almost the bridged ion: only 5 kJ/mol are missing. But the ion at the *endo* pass is not the classical one either. It has already bent a part of the way, and this makes it 18 kJ/mol more stable. So the two ions at the passes differ by 31 kJ/mol and not by 59.
+
+*Second step.* On the *endo* side the group that leaves is held more strongly. This takes away another half, and 15.5 kJ/mol are left.
+
+A clock compares two passes. Neither of them is one of the two drawings, so a clock could not show him the energy of the bridge.
 
 A computer simulation of the whole reaction in ethanoic acid says the same. On the *exo* side the bridge forms while the group leaves. On the *endo* side it forms afterwards [@lee2024].
 
