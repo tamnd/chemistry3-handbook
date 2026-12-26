@@ -33,8 +33,12 @@ There is a second drawing, for people who like to build. Put the sources as side
 The four sources, each at a right angle to the way so far. The way grows from 0.60 to 0.72, to 0.78 and to 0.79 percent.
 :::
 
-::: law law:ubg-largest-rules (The largest source rules) {evidence=lab:ubg-one-tablet lean="none: a rule for work, made of the sum of squares and an estimate"}
+::: law law:ubg-largest-rules (The largest source rules) {evidence=lab:ubg-one-tablet}
 When the sources do not know of each other, the total is never smaller than the largest source. A single source that is less than a third of the largest one adds less than 6 percent to the total. So work on the largest source first. When another one has become the largest, work on that one.
+:::
+
+::: lean law:ubg-largest-rules
+**A computer checked this.** Lean checked the first two sentences of this law, for any number of sources. The total is never smaller than the largest source, and never larger than all sources added up. One more source of at most a third of the largest one adds less than 6 percent. That the total is the root of the sum of squares went in as it is, and this needs sources that do not know of each other. Which source you should work on first is advice, and no computer checked it.
 :::
 
 You will show the number in it yourself (@exr:ubg-a-third). The guide of the European laboratories has the same third in it: a source below it need not be studied in detail, unless there are many of them [@ellison2012]. Ten small sources together are not small.

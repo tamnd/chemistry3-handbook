@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o1-05-error-frozen from figs/O1/o1-05-error-frozen.py, function frozen; fig:trn-frozen -->
-<metadata id="m3-figure">{"name": "o1-05-error-frozen", "source": "figs/O1/o1-05-error-frozen.py", "function": "frozen", "labels": ["fig:trn-frozen"], "sha256": "ccea4b4ef416d653deed1e9a49cc5f72a3d687950b243f2e9486a9ed3da0a456", "kind": "drawing", "sidecar": "be1dbc2673ac92d6d5d05266aa54f0edf09ba58f871f823982501afca0ee4e9c", "alt": "On the left the usual zigzag drawing of hexane. On the right ten chains of six carbon atoms: 3 are stretched and 7 are bent in different ways."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-error-frozen", "source": "figs/O1/o1-05-error-frozen.py", "function": "frozen", "labels": ["fig:trn-frozen"], "sha256": "1be2e250a709951cebea6ed6ea5411a6aa4f4976f7bc7ee3cf9f8897d98380a9", "kind": "drawing", "sidecar": "be1dbc2673ac92d6d5d05266aa54f0edf09ba58f871f823982501afca0ee4e9c", "alt": "On the left the usual zigzag drawing of hexane. On the right ten chains of six carbon atoms: 3 are stretched and 7 are bent in different ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

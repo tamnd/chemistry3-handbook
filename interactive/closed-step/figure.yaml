@@ -1,0 +1,50 @@
+# B2, chapter 9. The level before a slow step, from the rate law of an enzyme. The still picture is figs/B2/b2-09-problem-unknown-fault.py.
+# All four enzymes are alike in this model, and the numbers are invented.
+inputs:
+  - key: strength
+    label: {en: "Strength that is left of enzyme 3", vi: "Khả năng còn lại của enzyme 3"}
+    unit: "%"
+    min: 12
+    max: 100
+    step: 1
+    start: 100
+  - key: flow
+    label: {en: "Flow, in percent of the greatest speed", vi: "Dòng chảy, theo phần trăm của tốc độ lớn nhất"}
+    unit: "%"
+    min: 2
+    max: 10
+    step: 1
+    start: 10
+readout:
+  - key: level
+    label: {en: "Level of argininosuccinate, in Km of the enzyme", vi: "Mức argininosuccinate, theo Km của enzyme"}
+    digits: 2
+  - key: times
+    label: {en: "Times the healthy level", vi: "Số lần so với mức khoẻ mạnh"}
+    digits: 1
+  - key: flow
+    label: {en: "Flow that comes through", vi: "Dòng chảy đi qua"}
+    unit: "%"
+    digits: 0
+say:
+  calm:
+    en: "The level before the weak step has hardly changed, and the flow is the same. From outside nobody would see that the enzyme is weaker."
+    vi: "Mức trước bước yếu hầu như không đổi, và dòng chảy vẫn như cũ. Từ bên ngoài không ai thấy enzyme đã yếu đi."
+  high:
+    en: "The level before the weak step is several times too high. This crowd keeps the flow the same, and the other levels do not change."
+    vi: "Mức trước bước yếu cao gấp nhiều lần. Đám đông này giữ cho dòng chảy không đổi, và các mức khác không thay đổi."
+  edge:
+    en: "The strength is hardly greater than the flow. A little less of the enzyme, and the level rises without an end. Then arginine gets nothing more and falls."
+    vi: "Khả năng của enzyme chỉ hơn dòng chảy một chút. Bớt enzyme đi chút nữa thì mức sẽ tăng mãi. Khi đó arginine không được tạo thêm và giảm xuống."
+# Computed with Python from S = J Km/(f Vmax - J).
+checks:
+  - in: {strength: 100, flow: 10}
+    out: {level: 0.1111111111, times: 1.0000000000, flow: 10.0000000000, say: calm}
+  - in: {strength: 50, flow: 10}
+    out: {level: 0.2500000000, times: 2.2500000000, flow: 10.0000000000, say: calm}
+  - in: {strength: 20, flow: 10}
+    out: {level: 1.0000000000, times: 9.0000000000, flow: 10.0000000000, say: high}
+  - in: {strength: 12, flow: 10}
+    out: {level: 5.0000000000, times: 45.0000000000, flow: 10.0000000000, say: edge}
+  - in: {strength: 20, flow: 2}
+    out: {level: 0.1111111111, times: 5.4444444444, flow: 2.0000000000, say: high}

@@ -1,0 +1,14 @@
+key: woodwell1967
+type: article
+authors: [George M. Woodwell, Charles F. Wurster, Peter A. Isaacson]
+title: "DDT Residues in an East Coast Estuary: A Case of Biological Concentration of a Persistent Insecticide"
+journal: "Science"
+volume: 156
+number: 3776
+year: 1967
+pages: "821-824"
+doi: 10.1126/science.156.3776.821
+open: false
+note: "Only the abstract was read: the lowest and the highest value of the marsh, and the sentence on three orders of magnitude."
+uses:
+  E2/11: "DDT from 0.04 to 75 parts in a million, from the plankton to a gull."

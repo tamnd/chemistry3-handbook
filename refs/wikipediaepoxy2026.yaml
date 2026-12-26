@@ -1,0 +1,11 @@
+key: wikipediaepoxy2026
+type: web
+title: "Epoxy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Epoxy
+accessed: 2026-12-25
+open: true
+note: "Read in the version with the number 1393159730. The curing gives off heat, and a large volume can get so hot that it catches fire."
+uses:
+  M1/06: "The warning about the heat."
