@@ -43,7 +43,7 @@ The two runs. In the first run one cup is bare and one wears two socks. In the s
 
 1. Read the temperature of both cups at once. This is the time zero.
 2. Read both cups every 5 minutes for half an hour. Lift the paper only for the reading. Hold the thermometer at half the height until its number stands still.
-3. Pour the water away. Do it all again with one dry sock on cup A and four dry socks on cup B.
+3. Pour the water away. Do it all again with one dry sock on the first cup, now cup C, and four dry socks on the other one, now cup D.
 
 | Time in min | 0 | 5 | 10 | 15 | 20 | 25 | 30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ The two runs. In the first run one cup is bare and one wears two socks. In the s
 
 ## What the model says {#sec:cdc-lab-find}
 
-The model has two resistances in a row. The air at the outside has $1/10 = 0.10$ m² K/W, and each sock has 2 mm of cloth with $0.002/0.05 = 0.04$ m² K/W. The water has one temperature, so it cools by @eq:cdc-one-hand. For the room we took 20 °C.
+The model has two resistances in a row. The air at the outside has $1/10 = 0.10$ m² K/W, and each sock has 2 mm of cloth with $0.002/0.05 = 0.04$ m² K/W. The water has one temperature, so it cools by @eq:cdc-one-hand. We took 0.022 m² for the surface of a cup with 250 g of water, and 20 °C for the room.
 
 In half an hour the bare cup falls by 7.9 K. One sock takes this to 5.9 K, two socks to 4.7 K, and four socks to 3.4 K. So the first sock saves 2.0 K, the second one 1.2 K, and the third and the fourth *together* 1.3 K. No sock is worse than another. Each one adds the same resistance, but it adds it to a sum that is larger already.
 
