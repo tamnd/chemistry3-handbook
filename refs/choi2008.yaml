@@ -1,0 +1,13 @@
+key: choi2008
+type: article
+authors: ["Paul J. Choi", "Long Cai", "Kirsten Frieda", "X. Sunney Xie"]
+title: "A stochastic single-molecule event triggers phenotype switching of a bacterial cell"
+journal: "Science"
+volume: "322"
+year: 2008
+pages: "442-446"
+doi: 10.1126/science.1161427
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/10: "One event with one molecule can turn a whole cell over."

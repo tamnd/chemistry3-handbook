@@ -1,0 +1,13 @@
+key: elf2007
+type: article
+authors: ["Johan Elf", "Gene-Wei Li", "X. Sunney Xie"]
+title: "Probing transcription factor dynamics at the single-molecule level in a living cell"
+journal: "Science"
+volume: "316"
+year: 2007
+pages: "1191-1194"
+doi: 10.1126/science.1141967
+open: true
+note: "Read in parts: a repressor is on other DNA for about 90 percent of the time, and one of them needs at most about six minutes to find its place."
+uses:
+  B3/10: "The way of a repressor to its place."

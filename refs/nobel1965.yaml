@@ -1,0 +1,11 @@
+key: nobel1965
+type: web
+title: "The Nobel Prize in Physiology or Medicine 1965"
+publisher: "Nobel Prize Outreach"
+year: 2026
+url: https://www.nobelprize.org/prizes/medicine/1965/summary/
+accessed: 2026-12-27
+open: true
+note: "To François Jacob, André Lwoff and Jacques Monod, for their discoveries concerning genetic control of enzyme and virus synthesis."
+uses:
+  B3/10: "The prize for the idea."

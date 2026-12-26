@@ -1,0 +1,11 @@
+key: pdb1efa
+type: web
+title: "Crystal structure of the Lac repressor dimer bound to operator and the anti-inducer ONPF, entry 1EFA"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: https://www.rcsb.org/structure/1EFA
+accessed: 2026-12-27
+open: true
+note: "2.6 angstrom. From C. E. Bell and M. Lewis, 2000. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B3/10: "The repressor on its place, drawn and measured from the coordinates."

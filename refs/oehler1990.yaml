@@ -1,0 +1,13 @@
+key: oehler1990
+type: article
+authors: ["Stefan Oehler", "Elisabeth R. Eismann", "Helmut Krämer", "Benno Müller-Hill"]
+title: "The three operators of the lac operon cooperate in repression"
+journal: "EMBO Journal"
+volume: "9"
+year: 1990
+pages: "973-979"
+doi: 10.1002/j.1460-2075.1990.tb08199.x
+open: true
+note: "Only the abstract was read: the loss of one extra place costs a factor of 2 to 3, the loss of both more than 50, and the main place holds the gene down about 20 times when it is the only one."
+uses:
+  B3/10: "How much the second place adds."

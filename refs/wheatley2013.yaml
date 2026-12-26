@@ -1,0 +1,13 @@
+key: wheatley2013
+type: article
+authors: ["Robert W. Wheatley", "Summie Lo", "Larisa J. Jancewicz", "Megan L. Dugdale", "Reuben E. Huber"]
+title: "Structural Explanation for Allolactose (lac Operon Inducer) Synthesis by lacZ β-Galactosidase and the Evolutionary Relationship between Allolactose Synthesis and the lac Repressor"
+journal: "Journal of Biological Chemistry"
+volume: "288"
+year: 2013
+pages: "12993-13005"
+doi: 10.1074/jbc.M113.455436
+open: true
+note: "Only the abstract was read: the enzyme that splits the milk sugar also turns a part of it into the signal."
+uses:
+  B3/10: "How the splitting enzyme makes the signal."

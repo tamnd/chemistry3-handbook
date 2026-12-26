@@ -1,0 +1,13 @@
+key: hammondweinberger2024
+type: article
+authors: ["Dena R. Hammond-Weinberger", "Christopher W. Lennon"]
+title: "Understanding operon architecture using LEGO bricks"
+journal: "Journal of Microbiology and Biology Education"
+volume: "25"
+year: 2024
+pages: "e00034-24"
+doi: 10.1128/jmbe.00034-24
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/10: "A model of toy bricks for the genes of this chapter."

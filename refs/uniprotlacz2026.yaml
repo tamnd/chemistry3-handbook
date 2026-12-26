@@ -1,0 +1,11 @@
+key: uniprotlacz2026
+type: dataset
+title: "Beta-galactosidase, Escherichia coli (P00722)"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P00722.txt
+accessed: 2026-12-27
+open: true
+note: "1024 amino acids. CC BY 4.0."
+uses:
+  B3/10: "The length of the gene of the splitting enzyme."

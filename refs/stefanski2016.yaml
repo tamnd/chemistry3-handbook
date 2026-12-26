@@ -1,0 +1,13 @@
+key: stefanski2016
+type: article
+authors: ["Katherine M. Stefanski", "Grant E. Gardner", "Rebecca L. Seipelt-Thiemann"]
+title: "Development of a Lac Operon Concept Inventory (LOCI)"
+journal: "CBE Life Sciences Education"
+volume: "15"
+year: 2016
+pages: "ar24"
+doi: 10.1187/cbe.15-07-0162
+open: true
+note: "Read in parts: the wrong answers of 115 students after teaching, with their shares."
+uses:
+  B3/10: "What students think that the repressor sits on, and what they think that switches it on."
