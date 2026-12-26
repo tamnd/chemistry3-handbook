@@ -10,3 +10,5 @@ pages: 458-467
 doi: 10.1021/ar200024c
 open: true
 note: "Open copy in PubMed Central, PMC3124811. The rate constants 62 L/(mol s) for the chain step of linoleate and 3.5 million for alpha-tocopherol at 37 degrees Celsius. Carbon radicals join oxygen as fast as they meet it."
+uses:
+  E3/07: "The two rate constants at 37 degrees Celsius."

@@ -1,0 +1,14 @@
+key: laverdura2020
+type: article
+authors: [Umberto Pasqual Laverdura, Leucio Rossi, Francesco Ferella, Claire Courson, Antonio Zarli, Rasha Alhajyoussef, Katia Gallucci]
+title: "Selective catalytic hydrogenation of vegetable oils on Lindlar catalyst"
+journal: ACS Omega
+volume: 5
+number: 36
+pages: 22901-22913
+year: 2020
+doi: 10.1021/acsomega.0c02280
+open: true
+note: "PMC7495778. The introduction gives the relative rates of oxidation of fatty acids with one, two and three double bonds as 1 to 40 to 100 and names an older source for it. We read only the introduction."
+uses:
+  E3/07: "How much faster oxygen reacts with a chain that has two or three double bonds."
