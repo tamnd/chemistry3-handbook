@@ -63,7 +63,7 @@ The high water loses more, and by a clear factor. On this both the model and com
 - *The film does not end at the rim.* A little still air sits over the opening, too. If this layer is 1 cm thick, the depths are not 1.5 and 7 but 2.5 and 8 cm, and the factor is 3.2.
 - *The air in the cup is not still.* The deep cup has a long way, and a slow draught can help there. By @ex:mfx-draught a speed of less than a millimetre in a second is enough.
 
-A strong draught over the cups does the opposite. It blows into the upper part of both cups and makes the film of the high water very thin. Then the factor can go above 4.7. So your factor tells you something about the air of your room. Write one sentence on it.
+A strong draught over the cups does the opposite. It blows into the upper part of both cups and makes the film of the high water thin. Then the factor can go above 4.7. So your factor tells you something about the air of your room. Write one sentence on it.
 
 ## It did not work? {#sec:mfx-lab-trouble}
 

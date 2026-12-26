@@ -43,7 +43,7 @@ The volume of a drop against the time. The wrong idea is a curve that loses the 
 
 **Why it feels right.** We say so ourselves: "a gas that stands still". And in the test with the 408 students, 37, 24 and 23 percent of three groups chose a sentence of this kind for a mixture that is even.
 
-**What is wrong.** Zero is a *difference*. The air walks down its slope and is carried up by the stream, and both go on all the time (@fig:mfx-error-flux-zero-no-motion). @mis:stw-then-they-stop is the same idea in a cup.
+**What is wrong.** Zero is a *difference*. The air walks down its slope and is carried up by the stream, and both go on all the time (@sec:mfx-air-has-a-slope, @fig:mfx-error-flux-zero-no-motion). @mis:stw-then-they-stop is the same idea in a cup.
 
 **A test.** If the air did nothing, it would have no slope. But at the water there is less air than at the rim.
 :::

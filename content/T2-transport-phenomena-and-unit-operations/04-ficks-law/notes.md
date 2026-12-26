@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-Small programs that belong to the project compute the profiles, the lives of the drops and the losses of the glasses. Pictures with single molecules are simulated with a fixed seed, and they say so. The still films of 1 mm of air and 0.1 mm of water, the sheet of plastic, the puddle and the liquid that boils at 78 °C have our own round numbers.
+Small programs that belong to the project compute the profiles, the lives of the drops and the losses of the glasses. Pictures with single molecules are simulated with a fixed seed, and they say so. The still films of 1 mm of air and 0.1 mm of water, the sheet of plastic, the puddle and the liquid that boils at 78 °C have our own round numbers. So have oxygen and ammonia in air, with $D$ = 2.0 and 2.5 × 10⁻⁵ m²/s in @fig:mfx-who-holds-back.
 
 These numbers are not ours. The $D$ of water vapour in air is a value from a review of 1972 that collects many measurements [@marreromason1972]. We turned it to 20 °C with the rule of the same review. The vapour pressures of water are computed from a standard for water and steam [@iapws2012]. The ratios of the three gases come from a large collection of Henry's constants [@sander2023]. For each gas it lists many values, and we took one of the measured ones. The coefficients of the gases in water stand in a general article [@wikipediadiffusivity2026].
 

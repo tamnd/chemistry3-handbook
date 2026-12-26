@@ -103,7 +103,7 @@ A leaf does it with holes. Its skin is waxy and lets hardly any water through. I
 A pore in the skin of a leaf, cut open. It is a short tube with still gas, and two gases cross it in opposite directions. A drawing, not to scale.
 :::
 
-A pore is a very short glass of Section 4.2. Both gases walk through the same film. For water the difference is large, from full air in the leaf to 50 percent outside: 0.48 mol/m³ at 20 °C. For carbon dioxide it is at most 0.017 mol/m³, all that the air has. With the two coefficients of 2.4 and 1.6 × 10⁻⁵ m²/s
+A pore is a short glass of Section 4.2. Both gases walk through the same film. For water the difference is large, from full air in the leaf to 50 percent outside: 0.48 mol/m³ at 20 °C. For carbon dioxide it is at most 0.017 mol/m³, all that the air has. With the two coefficients of 2.4 and 1.6 × 10⁻⁵ m²/s
 $$ \frac{J_\text{water}}{J_\text{carbon dioxide}} = \frac{2.4\times0.48}{1.6\times0.017} \approx 40 . $$
 So a leaf pays at least forty molecules of water for each molecule of carbon dioxide. No plant can bargain with the coin. It can only choose when to open the door.
 

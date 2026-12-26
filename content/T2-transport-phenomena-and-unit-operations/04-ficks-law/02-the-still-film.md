@@ -35,7 +35,7 @@ Half the film, twice the flux. The two sides have the same concentrations, and o
 Three things follow, and all three are worth a second look.
 
 - *Half the film gives twice the flux* (@fig:mfx-half-the-film). The way is half as long, so the slope is twice as steep. The square of the clock does not appear here. The clock tells how long the *first* molecules need, and a film that has been there for a while has them all along its way.
-- *Only the difference counts.* Damp air on one side and very damp air on the other give the same flux as dry and a little damp, if the difference is the same.
+- *Only the difference counts.* Damp air on one side and still damper air on the other give the same flux as dry and a little damp, if the difference is the same.
 - *A film does not care who comes.* Oxygen, vapour and perfume can cross it at the same time, each down its own slope.
 
 ## Two levels, one factor {#sec:mfx-two-levels}
