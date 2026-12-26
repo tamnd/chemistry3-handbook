@@ -38,7 +38,7 @@ The third line is the rule of Gibbs and Helmholtz in volts, and you know it as @
 
 ::: example ex:ent-whole-table (Four numbers out of thirteen)
 *The curve.* Let $x$ be the temperature minus 25 °C, in kelvins. The curve of second degree with the least sum of squares is
-$$ E^\circ = 222.37 - 0.6424\,x - 0.002822\,x^2 \quad\text{in mV}. $$
+$$ E^\circ = \qty{222.37}{} - \qty{0.6424}{}\,x - \qty{0.002822}{}\,x^2 \quad\text{in mV}. $$
 The index "fit" says that a value comes from this curve, and not from a table of heats.
 
 *Height at 25 °C.* $\Delta G^\circ_\text{fit} = -96{,}485\times0.22237 = \qty{-21.46}{kJ/mol}$.
