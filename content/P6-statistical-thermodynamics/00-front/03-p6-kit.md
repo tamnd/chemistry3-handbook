@@ -6,7 +6,7 @@ This is the cheapest kit of the series. You count, and for counting you need thi
 
 ## What to buy, and what is there {#sec:p6-what-to-buy}
 
-Three chapters have no home lab: Chapters 5, 6 and 14. A gas cannot be weighed and warmed on a kitchen table so that the result means something, and we did not want to pretend. For the other eleven @fig:p6-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list.
+Three chapters have no home lab: Chapters 5, 6 and 14. A gas cannot be weighed and warmed on a kitchen table so that the result means something, and we did not want to pretend. For the other eleven @fig:p6-kit-matrix shows which thing belongs to which chapter. The programs of the book read this list from the lab pages, so it is the same list. The last three rows come from the text of the lab with salt.
 
 ::: figure fig:p6-kit-matrix {fig=p6-00-kit-matrix width=1}
 What the home labs need. The numbers on top are the chapters, and a large dot says that the lab of this chapter uses the thing.
@@ -18,6 +18,7 @@ What the home labs need. The numbers on top are the chapters, and a large dot sa
 - **The beads** are about 200 pieces of glass or plastic, all of one size. Never take magnetic balls, beads that swell in water, or shot of lead. The same lab has a way with paper only.
 - **The salt** is table salt from a new packet, 175 g. It is for the one lab with water, in Chapter 8.
 - **The pocket scale** and the **thermometer** are for this lab, too. There is no mercury in the thermometer.
+- **Safety glasses, two plastic cups and a small box with a tight lid** belong to it as well. The cups and the box get a label, and they do not go back to the food.
 
 All other labs are data labs. They need a pencil, a calculator and an evening.
 
@@ -26,7 +27,7 @@ All other labs are data labs. They need a pencil, a calculator and an evening.
 @fig:p6-safety-page is the short form. The safety box of each lab adds its own rules, and the box comes first.
 
 ::: figure fig:p6-safety-page {fig=p6-00-safety-page width=1}
-The rules in eight pictures.
+Seven of the rules and the two numbers for the wall, in eight pictures. The eighth rule, glasses on, has no picture.
 :::
 
 1. **No child under six years and no animal is in the room.** Squares of paper, coins, dice and beads all fit into a small mouth, and a small child can choke on them.
