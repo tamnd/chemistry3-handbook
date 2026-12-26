@@ -72,7 +72,7 @@ How can so weak a push win at all? By patience. A random walk forgets where it g
 
 ## The drag tells the size {#sec:mob-drag}
 
-A steady speed means that two forces are equal. The field pushes with $|z_\mathrm{B}|eE$. The water drags. For a ball of the radius $r$ in a liquid with the viscosity $\eta_\mathrm{v}$ the drag is $6\pi\eta_\mathrm{v}rv$, the law of Stokes that you used in P4 for diffusion (@eq:cro-stokes-einstein). @fig:mob-drag-balance has both. Set them equal and use $v = uE$:
+A steady speed means that two forces are equal. The field pushes with $|z_\mathrm{B}|eE$. The water drags. For a ball of the radius $r$ in a liquid with the viscosity $\eta_\mathrm{v}$ the drag is $6\pi\eta_\mathrm{v}rv$, the law of Stokes that you used in P4 for diffusion @eq:cro-stokes-einstein. @fig:mob-drag-balance has both. Set them equal and use $v = uE$:
 $$ r = \frac{|z_\mathrm{B}|e}{6\pi\eta_\mathrm{v}u_\mathrm{B}}. $$ {#eq:mob-radius}
 
 ::: figure fig:mob-drag-balance {fig=p7-01-drag-balance width=0.9}
@@ -83,7 +83,7 @@ An ion at its steady speed. The push of the field and the drag of the water are 
 Which radius do $\ce{Na+}$, $\ce{K+}$ and $\ce{H+}$ have by their drag at 25 °C? The viscosity of water is $\qty{0.890e-3}{Pa s}$ [@iapws2011].
 
 *Sodium.* $u = \qty{5.28e-8}{m^2/(V s)}$, and
-$$ r = \frac{1.602\times10^{-19}}{6\pi \times 0.890\times10^{-3} \times 5.28\times10^{-8}} = \qty{1.81e-10}{m} = \qty{181}{pm}. $$
+$$ r = \frac{\qty{1.602e-19}{}}{6\pi \times \qty{0.890e-3}{} \times \qty{5.28e-8}{}} = \qty{1.81e-10}{m} = \qty{181}{pm}. $$
 
 *Potassium.* It is faster by $7.72/5.28 = 1.46$, so its radius is smaller by this factor: 124 pm.
 
@@ -127,7 +127,7 @@ For a negative ion the field points the other way, and with $|z_\mathrm{B}|$ the
 :::
 
 This is the relation of Einstein for ions. It turns a resistance into a speed of spreading. For $\ce{K+}$,
-$$ D = \frac{7.72\times10^{-8} \times 8.314 \times 298.15}{96{,}485} = \qty{1.98e-9}{m^2/s}. $$
+$$ D = \frac{\qty{7.72e-8}{} \times \qty{8.314}{} \times \qty{298.15}{}}{\qty{96485}{}} = \qty{1.98e-9}{m^2/s}. $$
 Here is the list for the ions that this volume uses, at 25 °C and in endlessly thin solutions.
 
 | Ion | $u$, $10^{-8}$ m²/(V s) | $D$, $10^{-9}$ m²/s | $r$ from the drag, pm |

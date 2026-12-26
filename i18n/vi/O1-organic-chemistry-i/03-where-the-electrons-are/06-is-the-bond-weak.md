@@ -1,7 +1,7 @@
 ---
 title: Có phải liên kết ấy yếu?
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/06-is-the-bond-weak.md
-source_hash: 49ff167b
+source_hash: e76af28f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Có hai ý nghĩ sai về acid rất khó bỏ. Cả hai nghe rất hợp lẽ, 
 ::: misconception mis:whe-weak-bond (Acid mạnh thì liên kết yếu)
 *"Proton rời đi, vậy liên kết của nó phải yếu. Liên kết càng yếu, acid càng mạnh."* Trong các cuộc phỏng vấn, những sinh viên đã học lên cao, khi xếp thứ tự các acid, thường dựa vào những mối nối kiểu này, nghe thì đúng mà lại sai [@mcclary2011]. (Chúng tôi chỉ đọc phần tóm tắt của bài.)
 
-Hãy thử ý nghĩ ấy với ba acid của @sec:whe-orbital. Năng lượng để giật ra một nguyên tử hydrogen là 439 kJ/mol với methane, 463 với ethene và 558 với ethyne [@blanksby2003]. Vậy trong ba chất, ethyne có liên kết *mạnh nhất*. Theo ý nghĩ trên, nó phải là acid yếu nhất. Nó lại là acid mạnh nhất, hơn methane 35 luỹ thừa của mười. Trong @fig:whe-weak-bond, các thanh cao lên mà $\mathrm{p}K_\mathrm{a}$ thì giảm xuống.
+Hãy thử ý nghĩ ấy với ba acid của @sec:whe-orbital. Năng lượng để giật ra một nguyên tử hydrogen là 439 kJ/mol với methane, 463 với ethene và 558 với ethyne [@blanksby2003]. Vậy trong ba chất, ethyne có liên kết *mạnh nhất*. Theo ý nghĩ trên, nó phải là acid yếu nhất. Nó lại là acid mạnh nhất, hơn methane 31 luỹ thừa của mười. Trong @fig:whe-weak-bond, các thanh cao lên mà $\mathrm{p}K_\mathrm{a}$ thì giảm xuống.
 
 Vì sao ý nghĩ ấy hỏng? Có hai cách cắt một liên kết. Khi liên kết bị giật đứt, mỗi nguyên tử lấy một electron của cặp. Các năng lượng ở trên là cho cách này. Còn khi một acid cho proton đi, *cả cặp* ở lại. Cái giá của nó phụ thuộc vào chỗ mà cặp ấy ở lại (@sec:whe-what-stays). Trong ethyne, đó là một chỗ tốt, và phần được lợi lớn hơn phần mà liên kết mạnh đòi trả.
 :::

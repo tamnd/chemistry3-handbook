@@ -52,8 +52,8 @@ figures:
   - o1-10-summary-additions
 sims: []
 data: [O1/heats-o1]
-sources: [chen2017, gross2016, rodriguez1999, douglas1955, douglas1955, kistiakowsky1935, linstrom2026, linstrom2026, linstrom2026, fda2024, fda2024, rafsky1922, rafsky1922, markownikoff1870, lewis2020, rafsky1922, finkenstaedtquinn2020, popova2018, kharasch1933, libretexts2026i, roberts1937, slebockatilk1985, brown1956, brown1979, brown1979, brown1979, brown1979, hughes2006, epaozone2026, pubchempermanganate2026, cameodiborane2026]
+sources: [chen2017, gross2016, rodriguez1999, douglas1955, douglas1955, kistiakowsky1935, linstrom2026, linstrom2026, linstrom2026, fda2024, fda2024, rafsky1922, rafsky1922, markownikoff1870, lewis2020, rafsky1922, finkenstaedtquinn2020, popova2018, kharasch1933, soderberg2022rearrangement, roberts1937, slebockatilk1985, brown1956, brown1979, brown1979, brown1979, brown1979, hughes2006, epaozone2026, pubchempermanganate2026, cameodiborane2026]
 source: content/O1-organic-chemistry-i/10-alkenes/chapter.yaml
-source_hash: 693cb384
+source_hash: 5d1c6cb8
 translator: agent:vi-2026-12
 reviewed_by: ""

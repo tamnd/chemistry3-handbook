@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/exercises.md
-source_hash: 09dabdaf
+source_hash: e13c3667
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Với mỗi ion, một hình vẽ được cho bằng lời. Hãy vẽ hình ấ
 1. Ion carbonate $\ce{CO3^2-}$, có một liên kết đôi và một dấu trừ ở mỗi oxygen trong hai nguyên tử oxygen.
 2. Ion propanoate $\ce{CH3CH2COO-}$, có dấu trừ ở một nguyên tử oxygen.
 3. Ion mà nitromethane, $\ce{CH3NO2}$, để lại khi một proton rời khỏi nguyên tử carbon của nó. Trong hình thứ nhất, dấu trừ ở carbon.
-4. Nitromethane có $\mathrm{p}K_\mathrm{a} = 10{,}21$, còn methane có khoảng 60. Hình nào của bạn giải thích chỗ khác nhau ấy?
+4. Nitromethane có $\mathrm{p}K_\mathrm{a} = 10{,}21$, còn methane có khoảng 56. Hình nào của bạn giải thích chỗ khác nhau ấy?
 5. Có người đo các liên kết C-O của sodium propanoate ở thể rắn. Trong nhóm $\ce{COO-}$, họ tìm thấy bao nhiêu độ dài khác nhau, và các hạt ở trước mặt họ trông ra sao?
 :::
 
@@ -34,7 +34,7 @@ Với mỗi cặp, hãy nói acid nào mạnh hơn và gấp bao nhiêu lần. R
 1. methanoic acid 3,74 và ethanoic acid 4,76
 2. phenol 9,99 và 4-methylphenol 10,27
 3. trifluoroethanoic acid 0,52 và ethanoic acid 4,76
-4. hydrogen cyanide 9,31 và nước 14,00
+4. hydrogen cyanide 9,21 và nước 14,00
 5. ethyne 25 và ethene 44
 
 Trong năm cặp, số lần của bạn ở cặp nào kém chắc chắn nhất?
@@ -191,12 +191,12 @@ Bảng của IUPAC không có giá trị cho diiodoethanoic acid, $\ce{CHI2COOH}
 :::
 
 ::: exercise exr:whe-sixty {level=3 kind=context}
-Các sách ghi cho methane một $\mathrm{p}K_\mathrm{a}$ khoảng 60.
+Theo một ước lượng, methane có $\mathrm{p}K_\mathrm{a}$ khoảng 56.
 
-1. Giả sử một biển lớn bằng tất cả các đại dương, có $1{,}3 \times 10^{21}$ L, chứa 1 mol/L methane ở pH 7. (Không thể có chuyện đó, vì methane hầu như không tan.) Nếu con số 60 đúng thì tại một lúc, trong cả biển có bao nhiêu ion methanide $\ce{CH3-}$?
+1. Giả sử một biển lớn bằng tất cả các đại dương, có $1{,}3 \times 10^{21}$ L, chứa 1 mol/L methane ở pH 7. (Không thể có chuyện đó, vì methane hầu như không tan.) Nếu con số 56 đúng thì tại một lúc, trong cả biển có bao nhiêu ion methanide $\ce{CH3-}$?
 2. Câu trả lời của bạn nói gì về câu "$\mathrm{p}K_\mathrm{a}$ của methane đã được đo trong nước"?
 3. Hãy nghĩ ra một cách để đi tới một con số như thế mà không cần nước. Bạn có các acid với 35, 40, 45 và cứ thế, và có cách để thấy base nào trong hai base đang giữ proton. Bạn làm gì, và sai số lẻn vào ở đâu?
-4. Con số 60 có thể sai năm đơn vị. Hãy nêu một câu của chương này dù thế vẫn đúng, và một câu mà bạn phải sửa.
+4. Con số 56 có thể sai năm đơn vị. Hãy nêu một câu của chương này dù thế vẫn đúng, và một câu mà bạn phải sửa.
 :::
 
 ::: exercise exr:whe-two-corners {level=3 kind=data}

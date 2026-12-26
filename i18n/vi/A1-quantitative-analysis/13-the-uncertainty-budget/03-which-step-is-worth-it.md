@@ -1,7 +1,7 @@
 ---
 title: Bước nào đáng làm cho tốt hơn
 source: content/A1-quantitative-analysis/13-the-uncertainty-budget/03-which-step-is-worth-it.md
-source_hash: f547affd
+source_hash: 57932af4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -37,8 +37,12 @@ Có một hình thứ hai, cho người thích lắp ghép. Hãy đặt các ngu
 Bốn nguồn, mỗi nguồn vuông góc với quãng đã đi được. Quãng ấy lớn dần từ 0,60 lên 0,72, lên 0,78 rồi 0,79 phần trăm.
 :::
 
-::: law law:ubg-largest-rules (Nguồn lớn nhất quyết định) {evidence=lab:ubg-one-tablet lean="none: một quy tắc làm việc, rút ra từ tổng các bình phương và một phép ước lượng"}
+::: law law:ubg-largest-rules (Nguồn lớn nhất quyết định) {evidence=lab:ubg-one-tablet}
 Khi các nguồn không biết gì về nhau, tổng không bao giờ nhỏ hơn nguồn lớn nhất. Một nguồn riêng lẻ nhỏ hơn một phần ba nguồn lớn nhất thì thêm vào tổng chưa đến 6 phần trăm. Vậy hãy làm việc với nguồn lớn nhất trước. Khi một nguồn khác đã trở thành lớn nhất, hãy chuyển sang nguồn ấy.
+:::
+
+::: lean law:ubg-largest-rules
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra hai câu đầu của quy tắc này, cho số lượng nguồn bất kì. Tổng không bao giờ nhỏ hơn nguồn lớn nhất, và không bao giờ lớn hơn tất cả các nguồn cộng thẳng lại. Thêm một nguồn không quá một phần ba nguồn lớn nhất thì tổng tăng chưa đến 6 phần trăm. Việc tổng là căn của tổng các bình phương thì đưa vào làm giả thiết, và nó cần các nguồn không biết gì về nhau. Nên làm việc với nguồn nào trước là một lời khuyên, và không máy tính nào kiểm tra điều đó.
 :::
 
 Bạn sẽ tự chứng tỏ con số trong định luật này (@exr:ubg-a-third). Bản hướng dẫn của các phòng thí nghiệm châu Âu có cùng cái một phần ba ấy: một nguồn nhỏ hơn mức này thì không cần xem xét chi tiết, trừ khi có nhiều nguồn như thế [@ellison2012]. Mười nguồn nhỏ gộp lại thì không nhỏ.

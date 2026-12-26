@@ -1,7 +1,7 @@
 ---
 title: Điện tích nào bền nhất?
 source: content/O1-organic-chemistry-i/07-the-energy-hill/04-which-charge-is-most-stable.md
-source_hash: 91bff747
+source_hash: 3211fddf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Cation benzyl có một vòng benzene ở nguyên tử carbon mang điện tích
 Gốc tự do có bảy electron ở nguyên tử carbon, thiếu một. Cation thì thiếu hai. Vậy cũng những láng giềng ấy phải giúp được cả gốc tự do, và giúp ít hơn. Cột thứ nhất của @ex:hil-cation-cost cho thấy điều đó. Liên kết C−H yếu dần từ methane (439) qua bậc một (423) và bậc hai (413) đến bậc ba (404 kJ/mol): tất cả là 35, trong khi các cation chênh nhau 338. Một liên kết đôi hay một vòng benzene bên cạnh giúp gốc tự do nhiều hơn, 67 và 63. Phần bên trái của @fig:hil-radical-and-anion-ladders có thang của các gốc bên cạnh thang của các cation.
 
 ::: figure fig:hil-radical-and-anion-ladders {fig=o1-07-radical-and-anion-ladders width=1}
-Bên trái: một láng giềng làm đỡ tốn bao nhiêu, với gốc tự do (theo năng lượng để phá liên kết C−H) và với cation, trên cùng một thang. Bên phải: các carbanion, theo độ mạnh acid của liên kết C−H trong nước; các giá trị của ethene và methane là ước lượng. Dữ liệu: [@blanksby2003] và [@openstax2024].
+Bên trái: một láng giềng làm đỡ tốn bao nhiêu, với gốc tự do (theo năng lượng để phá liên kết C−H) và với cation, trên cùng một thang. Bên phải: các carbanion, theo độ mạnh acid của liên kết C−H trong nước; các giá trị của ethene và methane là ước lượng. Dữ liệu: [@blanksby2003], [@libretextsacetylide2026], [@wikipediacarbanion2026] và [@reich2024].
 :::
 
 ::: definition def:hil-carbanion (Carbanion)
@@ -102,12 +102,12 @@ Bên trái: một láng giềng làm đỡ tốn bao nhiêu, với gốc tự do
 
 Carbanion không thiếu electron. Nguyên tử carbon của nó có đủ tám electron, với một cặp riêng và một điện tích âm mà carbon giữ rất kém. Vậy cái gì giúp được nó? Một thứ gì đó nhận lấy điện tích, hoặc giữ cặp electron chặt hơn. Một thước đo tốt là độ mạnh acid của liên kết C−H để lại carbanion ấy. p$K_\mathrm{a}$ nhỏ nghĩa là anion bền.
 
-- *Loại orbital.* Methane có p$K_\mathrm{a}$ khoảng 60, ethene 44 và ethyne 25 [@openstax2024]. Cặp riêng nằm trong orbital sp³, sp² và sp. Trong đó càng nhiều phần s thì cặp càng gần hạt nhân. Từ methane đến ethyne là 35 luỹ thừa của mười, 200 kJ/mol.
-- *Láng giềng nhận lấy điện tích.* Trong propan-2-one, nguyên tử carbon cạnh nhóm C=O có p$K_\mathrm{a}$ 19,3. Điện tích chuyển sang nguyên tử oxygen, nơi mang nó dễ hơn. So với methane là tốt hơn 41 luỹ thừa của mười.
+- *Loại orbital.* Methane có p$K_\mathrm{a}$ khoảng 56 [@wikipediacarbanion2026], ethene 44 và ethyne 25 [@libretextsacetylide2026]. Cặp riêng nằm trong orbital sp³, sp² và sp. Trong đó càng nhiều phần s thì cặp càng gần hạt nhân. Từ methane đến ethyne là 31 luỹ thừa của mười, khoảng 180 kJ/mol.
+- *Láng giềng nhận lấy điện tích.* Trong propan-2-one, nguyên tử carbon cạnh nhóm C=O có p$K_\mathrm{a}$ 19,3 [@reich2024]. Điện tích chuyển sang nguyên tử oxygen, nơi mang nó dễ hơn. So với methane là tốt hơn khoảng 37 luỹ thừa của mười.
 
 Còn các nhóm methyl? Nhiều sách viết ngược thang của các cation: methyl tốt nhất, bậc ba tệ nhất. Lí lẽ là nhóm methyl đẩy electron đến một chỗ vốn đã thừa. Chúng tôi đã tìm phép đo đứng đằng sau điều này. Ở thể khí, năng lượng để lấy $\ce{H+}$ khỏi một alkane được ước lượng từ tỉ số tạo thành của hai sản phẩm; NIST WebBook có các giá trị ấy [@linstrom2026; @depuy1989]. Methane cần $1744 \pm 3$ kJ/mol, ethane $1758 \pm 8$, và 2-methylpropane $1728 \pm 8$, cho mỗi loại trong hai loại nguyên tử hydrogen của nó. Vậy ethane kém hơn methane, như các sách nói. Nhưng 2-methylpropane, chất có nhiều nhóm methyl nhất, lại *tốt hơn* methane. Cái thang đơn giản không đúng ở thể khí. Trong dung dịch, các anion này lấy proton của gần như mọi thứ, nên các giá trị p$K_\mathrm{a}$ của chúng chỉ là ước lượng.
 
-Vì thế ta không dựa vào cái thang ấy. Với carbanion, hãy nhớ hai gạch đầu dòng ở trên. Chúng đáng giá từ 16 đến 41 luỹ thừa của mười, và không ai nghi ngờ chúng.
+Vì thế ta không dựa vào cái thang ấy. Với carbanion, hãy nhớ hai gạch đầu dòng ở trên. Chúng đáng giá từ 12 đến 37 luỹ thừa của mười, và không ai nghi ngờ chúng.
 
 Hãy nhìn bốn cation của @fig:hil-check-lowest-valley trước khi trả lời.
 

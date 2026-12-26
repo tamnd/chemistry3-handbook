@@ -6,13 +6,12 @@ from _o1_07 import GREY, HILL, WARM, page, tint
 
 from chb.figlib import WIDE, figure
 
-random.seed(4)
-
 
 @figure("o1-07-slow-step-counts", size=(WIDE, 2.0), kind="drawing",
         alt="Three rooms in a row, seen from above. The first is full of people and has a narrow door. The second has a wide door and holds one person. The third "
             "fills. An arrow goes through each door.")
 def doors(c):
+    random.seed(4) # each language gets the same picture
     page(c, WIDE, 2.0)
     lo, hi, mid = 0.75, 4.35, 2.55
     c.path([(3.9, lo), (0.2, lo), (0.2, hi), (3.9, hi)], color="ink", width=1.4)

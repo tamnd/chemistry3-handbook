@@ -24,7 +24,7 @@ The source is halved at time zero. The store follows, fast at first and then mor
 
 There is a formula for the curve. You do not need it to understand the chapter, but it saves you many lines of the table.
 
-::: derivation der:wdg-approach (The way to the new steady state) {lean="none: the solution of a linear equation, checked by steps in the text"}
+::: derivation der:wdg-approach (The way to the new steady state)
 Look at the *distance* to the new steady state, $d = m - m_\infty$, and not at the store itself.
 
 1. In a short time $\Delta t$ the store changes by $(S - m/\tau)\,\Delta t$. This is the law of the store.
@@ -32,6 +32,10 @@ Look at the *distance* to the new steady state, $d = m - m_\infty$, and not at t
 3. So in each short time the distance gets smaller by a fixed *share* of itself. This is the rule of a decay of first order, and you know its curve from P2: $d$ falls as $\mathrm{e}^{-t/\tau}$.
 4. Write $m_0$ for the store at the beginning. Then
 $$ m(t) = m_\infty + (m_0 - m_\infty)\,\mathrm{e}^{-t/\tau}. $$ {#eq:wdg-approach}
+:::
+
+::: lean der:wdg-approach
+**A computer checked this.** Lean checked both directions, for each residence time above zero. A store that obeys the law of the store follows @eq:wdg-approach at each time from the start on, and a store on this curve obeys the law. So there is no second curve with the same start. That the change in a short time becomes a rate at one moment went in as it is, and so did the source and the residence time that do not change after the start.
 :::
 
 Test it with the table. After one day the formula gives $50 + 50 \times 0.368 = 68.4$, and our steps gave 67.4. The steps are a little too fast, because we let a tenth of the *old* store leave during the whole step. With steps of a hundredth of a day you get 68.3.

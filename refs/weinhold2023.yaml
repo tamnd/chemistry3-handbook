@@ -1,0 +1,15 @@
+key: weinhold2023
+type: article
+authors: [Frank Weinhold]
+title: "'Noncovalent interaction': a chemical misnomer that inhibits proper understanding of hydrogen bonding, rotation barriers, and other topics"
+journal: Molecules
+volume: 28
+number: 9
+pages: "3776"
+year: 2023
+doi: 10.3390/molecules28093776
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10179974/
+open: true
+note: "CC BY 4.0. One side of the dispute, with computed loans between bonds and a computation in which the loans are forbidden."
+uses:
+  O3/03: "The size of one loan in ethane in both forms, the barrier without loans, and the computed shape of methylamine."
