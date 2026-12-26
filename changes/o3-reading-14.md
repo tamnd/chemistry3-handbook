@@ -1,0 +1,1 @@
+- Fixed: Organic Chemistry O3, Chapter 14: the reason why the rates show only 15 of the 59 kJ/mol of the bridge now follows the paper of 1997 (the ion at the *endo* pass already has a part of the help, and the leaving group is held more strongly there). One problem compared a colder sample with a smaller gap the wrong way round, and three sentences are more exact.

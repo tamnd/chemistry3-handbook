@@ -71,7 +71,7 @@ Ten coins of one kind. The numbers are invented. The bars show what one step of 
 - *A hollow* inside does the same, and you cannot stroke it off.
 - *Another metal with the same density* gives the right number for the wrong reason. This was the bar of @sec:alc-fails.
 
-If your density is *too large*, the coin has probably not hung free, or the scale was not at zero. If your ten results drift slowly in one direction, look at the water in the cup, which gets less with each coin.
+If your density is far *too small*, the coin has probably not hung free: it touched the bottom or the wall. If it is *too large*, a part of the coin was not under water, or the scale was not at zero. If your ten results drift slowly in one direction, look at the water in the cup, which gets less with each coin.
 
 ## Change one thing {#sec:alc-coin-change}
 

@@ -1,0 +1,1 @@
+- Fixed: P5 Chapter 13 after the second reading: the Sun over Antarctica in September, the way of a packet at 667 cm⁻¹, the crowd of carbon monoxide at 50 K, the factor 1.5 in the small model, one speed in the solutions, and labels in seven figures; five words in Volume I2 in Vietnamese.

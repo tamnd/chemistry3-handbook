@@ -29,10 +29,10 @@ def dentist(c):
         c.polygon([(x0 + 0.05, 4.75), (x0 + 6.43, 4.75), (x0 + 6.43, 5.75), (x0 + 0.05, 5.75)], color=None, fill=tint("#A16207", 0.72), layer=FILL)
         for y in (4.75, 5.75):
             c.path([(x0 + 0.05, y), (x0 + 6.43, y)], color="#A16207", width=1.6)
-        words(c, x0 + 0.3, 5.42, "nerve", "#713F12", pos="right")
+        words(c, x0 + 0.2, 5.55, "nerve", "#713F12", pos="right")
         tissue(c, x0 + 1.2, 3.65, n, colour)
         words(c, x0 + 3.24, 6.5, f"{name}, pH {ph}", colour)
         k = 5 if n > 1 else 1
         for i in range(k):
-            base(c, x0 + 1.2 + 1.02 * i, 5.12, True, 0.17)
+            base(c, x0 + 1.2 + 1.02 * i, 4.99, True, 0.17)
         lines(c, x0 + 3.24, 0.45, (f"{n} of {N} are free",), PAIR)

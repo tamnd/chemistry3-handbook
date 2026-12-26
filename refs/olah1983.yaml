@@ -1,0 +1,14 @@
+key: olah1983
+type: article
+authors: [George A. Olah, G. K. Surya Prakash, Martin Saunders]
+title: "Conclusion of the classical-nonclassical ion controversy based on the structural study of the 2-norbornyl cation"
+journal: Accounts of Chemical Research
+volume: 16
+number: 12
+year: 1983
+pages: 440-448
+doi: 10.1021/ar00096a003
+open: false
+note: "Not read. We use the title."
+uses:
+  O3/14: "The word \"conclusion\" in its title, in Section 5 and in a problem."

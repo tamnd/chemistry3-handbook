@@ -73,7 +73,7 @@ So **in a molecule with a centre, no vibration shows both in infrared and in Ram
 :::
 
 ::: lean der:see-mutual-exclusion
-**A computer checked this.** Lean checked the three lines as a statement on integrals. A vibration has one sign under $i$. Then its integral with $x$ or its integral with $x^2$ is zero. That light sees a vibration only when such an integral is not zero went in as it is. This is physics, and no proof can give it.
+**A computer checked this.** Lean checked the three lines as a statement on integrals. If a vibration has one sign under $i$, then its integral with $x$ or its integral with $x^2$ is zero. Two things went in as they are: a vibration has one such sign, and light sees it only when such an integral is not zero. The second one is physics, and no proof can give it.
 :::
 
 ::: figure fig:see-three-lines {fig=f7-09-exclusion-in-three-lines width=1}

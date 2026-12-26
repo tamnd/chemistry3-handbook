@@ -1,0 +1,1 @@
+- Fixed: The page budget of A3 in the catalogue and in the roadmap file is 676, as its closing counted it.

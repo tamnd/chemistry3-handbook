@@ -9,3 +9,4 @@ open: true
 note: "Read for the order of the steps in a mill for raw sugar, the share of dissolved matter in the syrup and the number of pans in the evaporator."
 uses:
   T1/01: The order of the steps in the mill, 65 percent in the syrup, five pans as a rule.
+  T2/11: "The seeds in the boiling pan and the water that is left on the crystals after the drum."

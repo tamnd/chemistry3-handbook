@@ -39,22 +39,22 @@ readout:
 say:
   full:
     en: "Ortho and meta together are more than 100 %. The figure keeps your ortho and cuts meta, and nothing is left for para."
-    vi: "Ortho và meta cộng lại hơn 100 %. Hình giữ nguyên phần ortho và cắt bớt phần meta, và không còn gì cho para."
+    vi: "Ortho và meta cộng lại hơn 100%. Hình giữ phần ortho của bạn và cắt bớt phần meta, và không còn gì cho para."
   even:
     en: "All five places are nearly alike. The guest does not choose, as if it were one more hydrogen atom."
-    vi: "Cả năm vị trí gần như giống nhau. Nhóm thế không chọn vị trí nào, như thể nó cũng là một nguyên tử hydrogen."
+    vi: "Cả năm chỗ gần như giống nhau. Vị khách không chọn chỗ nào, như thể nó chỉ là thêm một nguyên tử hydrogen."
   fast-near:
     en: "Fast, and ortho or para leads. This is a guest that helps, such as CH₃ or OCH₃."
-    vi: "Nhanh, và ortho hoặc para dẫn đầu. Đây là một nhóm thế giúp phản ứng, như CH₃ hoặc OCH₃."
+    vi: "Nhanh, và ortho hoặc para dẫn đầu. Đây là một vị khách giúp sức, như CH₃ hoặc OCH₃."
   slow-near:
     en: "Slow, and ortho or para leads. This is a halogen: it pulls at all places and helps at some."
-    vi: "Chậm, và ortho hoặc para dẫn đầu. Đây là một halogen: nó hút electron ở mọi vị trí và giúp ở một số vị trí."
+    vi: "Chậm, và ortho hoặc para dẫn đầu. Đây là một halogen: nó kéo electron ở mọi chỗ và giúp ở vài chỗ."
   slow-meta:
     en: "Slow, and meta leads. This is a guest that harms, and it harms least at meta."
-    vi: "Chậm, và meta dẫn đầu. Đây là một nhóm thế gây hại, và nó gây hại ít nhất ở meta."
+    vi: "Chậm, và meta dẫn đầu. Đây là một vị khách làm hại, và nó làm hại ít nhất ở meta."
   fast-meta:
     en: "Fast, and meta leads. No guest of this chapter does it: a guest that helps, helps most at ortho and para."
-    vi: "Nhanh, và meta dẫn đầu. Không nhóm thế nào trong chương này làm được: nhóm nào giúp thì giúp nhiều nhất ở ortho và para."
+    vi: "Nhanh, và meta dẫn đầu. Không vị khách nào trong chương này làm như thế: vị khách nào giúp thì giúp nhiều nhất ở ortho và para."
 # By hand with f = 6 r x / n. The first line is toluene with the speed 150 as a power of ten; the shares are rounded.
 checks:
   - in: {power: 2.17609125905568, ortho: 48, meta: 2}

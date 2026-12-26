@@ -98,7 +98,7 @@ Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
 A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
-A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
+A3|Instrumental Analysis|undergraduate|3|676|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
 A5|Mass Spectrometry|graduate||440|A3|||73,80,9
 A6|X-ray Crystallography and Diffraction|graduate||480|A3,F7|N8|E3|75
@@ -369,6 +369,7 @@ PAGES_FROM_DRAFTS = {
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
+ "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",
  "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
  "F6": "counted in the draft of the whole volume: 14 chapters 650, front matter 20, back matter with the index 29, solutions 66 (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
@@ -602,6 +603,11 @@ if __name__=="__main__":
                 print()
             print("Sections without a volume at a level, with the reason:\n")
             for (n,l),why in EXCEPTIONS.items(): print(f"- CA {n} {CAS[n]}, {l}: {why}")
+    elif cmd=="budgets":   # the volumes whose budget comes from built drafts, for levels.md
+        import re
+        print("| Volume | Pages | Of these, solutions | Where the number comes from |\n| --- | --- | --- | --- |")
+        for v in vols:
+            if (why:=PAGES_FROM_DRAFTS.get(v["code"])): print(f"| {link(v)} {v['title']} | {v['pages']} | {re.search(r'solutions (\d+)',why)[1]} | {why[0].upper()+why[1:]} |")
     elif cmd=="volumes":
         from collections import Counter
         by={v["code"]:v for v in vols}; ordr=order(vols)

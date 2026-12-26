@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t2-02-narrow-place from figs/T2/t2-02-pipe.py, function narrow; fig:vsc-narrow-place -->
-<metadata id="m3-figure">{"name": "t2-02-narrow-place", "source": "figs/T2/t2-02-pipe.py", "function": "narrow", "labels": ["fig:vsc-narrow-place"], "sha256": "5c790815145f2504ed9598dd880ce681e3ea7d0a08387e5d20b0d9fc28442fb3", "kind": "graph", "alt": "A pipe with a narrow place in the middle, one tenth of its length and half as wide. Below it the pressure along the pipe: it falls slowly by 18 %, then steeply by 64 % in the narrow place, then slowly by the last 18 %."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-narrow-place", "source": "figs/T2/t2-02-pipe.py", "function": "narrow", "labels": ["fig:vsc-narrow-place"], "sha256": "89a83904e26c516df005663986779c889d9ee56b44f10db776b226b02b0c03b5", "kind": "graph", "alt": "A pipe with a narrow place in the middle, one tenth of its length and half as wide. Below it the pressure along the pipe: it falls slowly by 18 %, then steeply by 64 % in the narrow place, then slowly by the last 18 %."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

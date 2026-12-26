@@ -64,17 +64,18 @@ So the four plus signs do not say which amount is wrong. They say how wide the d
 
 ## Another ruler {#sec:gly-another-ruler}
 
-The amounts are one half of the column, and the standard values are the other half. Take the values of the database [@beber2022] in place of those of the table, and leave the amounts as they are.
+The amounts are one half of the column, and the standard values are the other half. Take the set of 2011 [@li2011] in place of the values of the table, and leave the amounts as they are. This set holds for 37 °C and for the salts of a muscle cell.
 
 | Step | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | ------------ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Standard, database | −16.9 | 2.2 | −23.8 | 29.3 | 8.0 | 3.1 | −19.5 | 4.0 | −6.8 | −26.8 |
-| Its doubt, ± | 2.0 | 1.4 | 13.5 | 13.6 | 1.8 | 2.2 | 2.3 | 1.7 | 2.8 | 2.0 |
-| In the red cell | −34.1 | −2.4 | −28.4 | +5.2 | +2.9 | −4.5 | −0.5 | +0.4 | −7.5 | −18.1 |
+| Standard, set of 2011 | −19.2 | 2.8 | −15.6 | 24.6 | 7.6 | 2.6 | −21.6 | 6.4 | −4.5 | −27.2 |
+| In the red cell | −36.4 | −1.8 | −20.2 | +0.5 | +2.4 | −5.0 | −2.6 | +2.8 | −5.2 | −18.5 |
 
-Table: The ten steps with standard values from a database, in kJ/mol.
+Table: The ten steps with a second set of standard values, in kJ/mol.
 
-Now steps 7 and 9 have lost their plus sign, and step 4 has got one. But the doubt of step 4 is larger than its value. The sum for one glucose is −117 kJ/mol. *What has not changed?* The three gates are the same: steps 1, 3 and 10.
+The paper writes steps 5, 8 and 10 the other way round, so we turned their signs. It gives steps 6 and 7 as one reaction, −19.0 kJ/mol, and step 7 is what remains when you take step 6 away.
+
+Now steps 7 and 9 have lost their plus sign, and step 4 has got one. But +0.5 kJ/mol is only a factor of 1.2 in the quotient. The sum for one glucose is −112 kJ/mol. *What has not changed?* The three gates are the same: steps 1, 3 and 10.
 
 ## Your points {#sec:gly-numbers-points}
 
