@@ -1,0 +1,13 @@
+ester,partner,medium,celsius,k_L_per_mol_s
+ethyl benzoate,hydroxide,acetone with water,0,3.02e-4
+ethyl benzoate,hydroxide,acetone with water,15,1.27e-3
+ethyl benzoate,hydroxide,acetone with water,25,2.87e-3
+ethyl benzoate,hydroxide,acetone with water,40,9.56e-3
+ethyl 4-nitrobenzoate,hydroxide,acetone with water,0,3.58e-2
+ethyl 4-nitrobenzoate,hydroxide,acetone with water,15,1.21e-1
+ethyl 4-nitrobenzoate,hydroxide,acetone with water,25,2.44e-1
+ethyl 4-nitrobenzoate,hydroxide,acetone with water,40,6.87e-1
+ethyl benzoate,water with acid,acetone with water,80,2.09e-5
+ethyl benzoate,water with acid,acetone with water,100,9.44e-5
+ethyl benzoate,water with acid,acetone with water,121,3.95e-4
+ethyl benzoate,water with acid,acetone with water,139,1.28e-3

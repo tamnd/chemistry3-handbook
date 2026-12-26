@@ -1,0 +1,11 @@
+title: Điện áp nằm ở đâu?
+budget: 46
+concepts: [electrochemical-potential, liquid-junction-potential]
+figures: [p7-02-opening-pile, p7-02-frog-and-hooks, p7-02-pile-of-1800, p7-02-count-the-pairs, p7-02-time-line-pile, p7-02-staircase-of-a-cell, p7-02-three-views-border, p7-02-few-electrons, p7-02-move-the-steps, p7-02-check-where-flat, p7-02-zinc-comes-to-rest, p7-02-two-parts-one-sum, p7-02-slide-the-charge, p7-02-what-the-meter-compares, p7-02-parts-nobody-separates, p7-02-lonely-electrode, p7-02-rulers-side-by-side, p7-02-shift-the-zero, p7-02-silver-chloride-cut, p7-02-why-it-stays, p7-02-old-calomel, p7-02-three-electrodes, p7-02-two-waters-meet, p7-02-how-long-a-junction-lasts, p7-02-junction-sizes, p7-02-bridge-of-equal-runners, p7-02-stronger-bridge, p7-02-lab-stack-by-stack, p7-02-lab-load-line, p7-02-any-two-rungs, p7-02-wrong-zinc-has-volts, p7-02-no-reaction-below-zero, p7-02-problem-staircase, p7-02-summary-map]
+sims: []
+data: [P2/nbs-270]
+sources: [piccolino2006, wikipediagalvani2026, wikipediavoltaicpile2026, volta1800, wikipediadoublelayer2026, wikipediastandardhydrogen2026, bates1954, wikipediasilverchloride2026, wikipediasaturatedcalomel2026, mesmer1991, wikipedialiquidjunction2026, wikipediamolarconductivity2026, wagman1968, wikipediastandardpotentials2026, ozkaya2002, sanger1997, poisoncontrol2026]
+source: content/P7-electrochemistry/02-where-the-voltage-sits/chapter.yaml
+source_hash: fb38d010
+translator: agent:vi-2026-12
+reviewed_by: ""

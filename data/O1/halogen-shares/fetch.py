@@ -38,7 +38,7 @@ def check():
         (_, n, s), (place, m, t) = rows
         factor = (t / m) / (s / n)
         odd = alkane == "2-methylpropane" and halogen == "chlorine" and page in WRONG
-        low, high = {("chlorine", "secondary"): (3.4, 4.0), ("chlorine", "tertiary"): (4.5, 5.5), ("bromine", "secondary"): (80, 110), ("bromine", "tertiary"): (800, 1700)}[halogen, place]
+        low, high = {("chlorine", "secondary"): (3.6, 4.1), ("chlorine", "tertiary"): (4.5, 5.5), ("bromine", "secondary"): (80, 110), ("bromine", "tertiary"): (800, 1700)}[halogen, place]
         if (low <= factor <= high) == odd:
             fault(f"{alkane}, {halogen}, {page}: the factor for one {place} hydrogen atom is {factor:.1f}")
         print(f"{alkane:16} {halogen:9} {place:9} {factor:7.1f}  {page}{'  (as printed)' if odd else ''}")

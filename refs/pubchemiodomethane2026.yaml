@@ -1,0 +1,11 @@
+key: pubchemiodomethane2026
+type: web
+title: "PubChem, compound 6328, iodomethane"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/6328
+accessed: 2026-12-24
+open: true
+note: "Toxic if swallowed or inhaled (H301, H331), harmful in contact with skin (H312), suspected of causing cancer (H351)."
+uses:
+  O3/11: "The hazard of iodomethane at its first mention."

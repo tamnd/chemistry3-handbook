@@ -765,7 +765,7 @@
     vi: hiệu ứng lập thể electron
   forms:
     en: [stereoelectronic effects]
-  home: O3/03-conformation-and-hyperconjugation
+  home: O3/03-conformation-and-hyperconjugation/03-they-lend
   prerequisites: [hyperconjugation, conformation]
 - id: leveling-effect
   term:
@@ -819,7 +819,7 @@
     vi: thể tích hoạt hoá
   forms:
     en: [volumes of activation]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/03-pressure-asks-for-size
   prerequisites: [transition-state]
 - id: more-o-ferrall-jencks-diagram
   term:
@@ -827,7 +827,7 @@
     vi: "giản đồ More O'Ferrall-Jencks"
   forms:
     en: ["More O'Ferrall-Jencks diagrams"]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/04-a-map-with-two-roads
   prerequisites: [transition-state, hammond-postulate]
 - id: linear-free-energy-relation
   term:
@@ -925,7 +925,7 @@
     vi: cặp ion
   forms:
     en: [ion pairs]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/04-not-yet-free
   prerequisites: [carbocation]
 - id: ionizing-power
   term:
@@ -933,7 +933,7 @@
     vi: khả năng ion hoá của dung môi
   forms:
     en: [ionising power of a solvent]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/02-a-number-for-a-solvent
   prerequisites: [solvolysis]
 - id: specific-acid-catalysis
   term:

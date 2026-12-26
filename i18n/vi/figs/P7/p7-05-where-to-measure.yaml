@@ -1,0 +1,6 @@
+"molality, mol/kg": "nồng độ molan, mol/kg"
+"error, mV": "chỗ sai, mV"
+"the best place": "chỗ tốt nhất"
+"a trace of acid": "một vết acid"
+"a size not known": "cỡ ion không biết rõ"
+"Two errors in millivolts against the molality from 0.0002 to 0.1, in powers of ten. The error of a trace of acid falls from 0.5 to nearly zero. The error of an unknown size rises from nearly zero to 0.6. They cross near 0.002, at 0.04 millivolts.": "Hai chỗ sai tính bằng milivôn theo nồng độ molan từ 0,0002 đến 0,1, chia theo luỹ thừa của mười. Chỗ sai do một vết acid giảm từ 0,5 xuống gần 0. Chỗ sai do cỡ ion không biết rõ tăng từ gần 0 lên 0,6. Chúng cắt nhau gần 0,002, ở 0,04 milivôn."

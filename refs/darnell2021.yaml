@@ -1,0 +1,12 @@
+key: darnell2021
+type: article
+authors: [Astrid Darnell, Lauri Sikk, Ly Porosk, Ivo Leito]
+title: "Uncertainty of small enthalpy effects measured by isothermal calorimetric titration"
+journal: Journal of Chemical Metrology
+year: 2021
+url: https://www.acgpubs.org/uploads/articles/pdfs/20210608220110A3-57-JCM-JCM-2103-1994.pdf
+accessed: 2026-12-25
+open: true
+note: "Volume 15, issue 1, pages 25 to 37. It lists the constants of older studies beside its own heat."
+uses:
+  I2/11: "The heat and the constants of the crown 18-crown-6 with potassium in water."

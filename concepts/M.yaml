@@ -27,7 +27,7 @@
     vi: polymer
   forms:
     en: [polymers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule, covalent-bond]
 - id: monomer
   term:
@@ -35,7 +35,7 @@
     vi: monomer
   forms:
     en: [monomers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule]
 - id: limiting-viscosity-number
   term:
@@ -43,7 +43,7 @@
     vi: độ nhớt đặc trưng
   forms:
     en: [limiting viscosity numbers, intrinsic viscosity]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/04-thick-solutions
   prerequisites: [polymer, molar-mass]
 - id: number-average-molar-mass
   term:
@@ -97,7 +97,7 @@
     vi: phân bố Flory
   forms:
     en: [Flory distributions, distribution of Flory]
-  home: M1/05-the-flory-distribution
+  home: M1/05-the-flory-distribution/03-the-same-in-grams
   prerequisites: [carothers-equation, dispersity]
 - id: functionality
   term:

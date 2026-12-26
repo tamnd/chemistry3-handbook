@@ -10,12 +10,12 @@ BASES = [("ethanoate", r"$\mathrm{CH_3COO^-}$", "ethanoic acid"), ("ammonia", r"
          ("ethoxide", r"$\mathrm{CH_3CH_2O^-}$", "ethanol"), ("amide", r"$\mathrm{NH_2^-}$", "ammonia"), ("methanide", r"$\mathrm{CH_3^-}$", "methane")]
 P = lambda n: PKA[n][0]
 POWER = [round(math.log10(constant("ethyne", a))) for _, _, a in BASES]
-assert POWER == [-20, -16, -11, -9, 10, 35]
+assert POWER == [-20, -16, -11, -9, 10, 31]
 
 
 @figure("o1-03-base-chooser", size=(FULL, 2.7), kind="graph",
-        alt="Six bars for the values of the acids of six bases: ethanoate 4.76, ammonia 9.25, hydroxide 14.00, ethoxide 15.9, amide 35, methanide about 60. A line "
-            "stands at 25, the value of ethyne. The first four bars end below it, with constants of ten to the power of -20, -16, -11 and -9. The last two pass it, with 10 and 35.")
+        alt="Six bars for the values of the acids of six bases: ethanoate 4.76, ammonia 9.25, hydroxide 14.00, ethoxide 15.9, amide 35, methanide about 56. A line "
+            "stands at 25, the value of ethyne. The first four bars end below it, with constants of ten to the power of -20, -16, -11 and -9. The last two pass it, with 10 and 31.")
 def chooser(c):
     page(c, FULL, 2.7)
     def at(v):

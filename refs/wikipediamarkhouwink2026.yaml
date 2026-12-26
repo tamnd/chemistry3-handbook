@@ -1,0 +1,11 @@
+key: wikipediamarkhouwink2026
+type: web
+title: "Mark-Houwink equation"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Mark%E2%80%93Houwink_equation"
+accessed: 2026-12-25
+open: true
+note: "The powers for a coil (0.5 to 0.8) and for a stiff rod (2)."
+uses:
+  M1/02: "The power of the molar mass in the viscosity number of a coil and of a rod."

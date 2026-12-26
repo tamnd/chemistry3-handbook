@@ -1,7 +1,7 @@
 ---
 title: Những muối phân xử
 source: content/I2-coordination-chemistry/01-werner-against-jorgensen/04-the-salts-that-decide.md
-source_hash: 7804492a
+source_hash: 5cfb824e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Một bromide đã tự do từ đầu, và đến cuối có thêm hai bromide 
 
 Muối này dạy thói quen quan trọng nhất của chương. *Đọc con số đầu tiên, rồi đọc lại.* Nếu giá trị đứng yên, bạn đã đếm ion của muối. Nếu nó đi lên, bạn đã đếm ion của thứ mà muối đang biến thành. Các điểm ở đáy thung lũng cũng đi lên. Có hai muối cùng công thức $\ce{[PtCl2(NH3)2]}$ (Chương 3 kể vì sao). Một muối bắt đầu ở 1,17 và có 21,87 sau ba giờ. Giá như hôm sau họ mới đo, thung lũng đã nông hơn, và lập luận đã yếu hơn.
 
-Một muối giữ nguyên được bao lâu không liên quan gì đến việc rốt cuộc nó được giữ tốt đến mức nào. Trong tập này, đó là hai con số khác nhau, một số có đơn vị thời gian và một số thì không. Chương 7 nói về con số thứ nhất.
+Một muối giữ nguyên được bao lâu không liên quan gì đến việc rốt cuộc nó được giữ tốt đến mức nào. Trong tập này, đó là hai con số khác nhau, một số có đơn vị thời gian và một số thì không. Chương 12 nói về con số thứ nhất.
 
 ## Muối nào phân xử? {#sec:wer-decide}
 

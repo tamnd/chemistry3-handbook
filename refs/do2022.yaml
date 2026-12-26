@@ -1,0 +1,15 @@
+key: do2022
+type: article
+authors: ["Quyen N. Do", "Robert E. Lenkinski", "Gyula Tircso", "Zoltan Kovacs"]
+title: "How the Chemical Properties of GBCAs Influence Their Safety Profiles In Vivo"
+journal: "Molecules"
+volume: "27"
+number: 1
+year: 2022
+pages: "58"
+doi: "10.3390/molecules27010058"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC8746842): introduction, table 1, the part on dissociation."
+uses:
+  I2/13: "Constants and times of loss of the gadolinium complexes, the half-life in the body, the history of the disease in people with failing kidneys."

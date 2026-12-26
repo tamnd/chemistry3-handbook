@@ -1,0 +1,15 @@
+key: teshima2010
+type: article
+authors: [Minami Teshima, Yutaka Tsuji, John P. Richard]
+title: "Dynamics for Reactions of Ion Pairs in Aqueous Solution: Reactivity of Tosylate Anion Ion Paired with the Highly Destabilized 1-(4-Methylphenyl)-2,2,2-Trifluoroethyl Carbocation"
+journal: Journal of Physical Organic Chemistry
+volume: "23"
+number: "8"
+year: 2010
+pages: "730"
+doi: 10.1002/poc.1642
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2963475/
+open: true
+note: "Rate constants for the reaction with the solvent and for the exchange of marked oxygens, in equal volumes of trifluoroethanol and water at 25 °C, and the constants of the ion pair behind them. The open copy was read in part."
+uses:
+  O3/11: "The rate constants of an ion pair, and the share of the pairs that come back."

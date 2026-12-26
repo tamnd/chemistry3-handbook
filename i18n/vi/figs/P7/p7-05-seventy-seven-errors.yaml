@@ -1,0 +1,4 @@
+"molality, mol/kg (in each group: 0 °C left, 90 °C right)": "nồng độ molan, mol/kg (mỗi nhóm: 0 °C bên trái, 90 °C bên phải)"
+"prediction minus paper, mV": "dự đoán trừ bài báo, mV"
+"1.005 mV": "1,005 mV"
+"Seven groups of eleven dots, one group for each molality from 0.002 to 0.1. In each group the temperature rises from left to right. The errors stay below 0.25 millivolts up to 0.02. At 0.05 they are up to 0.4, at 0.07 up to 0.7, and at 0.1 up to 1.005, where one dot in a ring leaves the grey band.": "Bảy nhóm, mỗi nhóm mười một chấm, mỗi nhóm cho một nồng độ molan từ 0,002 đến 0,1. Trong mỗi nhóm, nhiệt độ tăng từ trái sang phải. Đến 0,02, các chỗ sai ở dưới 0,25 milivôn. Ở 0,05 chúng lên đến 0,4, ở 0,07 đến 0,7, và ở 0,1 đến 1,005, ở đó một chấm có vòng tròn rời khỏi dải xám."
