@@ -20,7 +20,7 @@ Twelve research volumes start from there and stand at December 2026: new kinds o
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| B1 | Biochemistry | undergraduate | 2 | O1, P2 | 500 | The Michaelis constant of invertase from the data of 1913 |
+| B1 | Biochemistry | undergraduate | 2 | O1, P2 | 654 | The Michaelis constant of invertase from the data of 1913 |
 | B2 | Metabolism and Bioenergetics | undergraduate | 3 | B1, P3 | 440 | The ATP yield of one glucose, about 30, from the proton balance |
 | B3 | Molecular Biology for Chemists | undergraduate | 3 | B1 | 420 | A gene read, copied and translated, with its error rate |
 | B4 | Chemical Biology | undergraduate | 4 | B3, O2 | 440 | A sugar labelled on a living cell by a reaction that life does not have |
@@ -65,7 +65,7 @@ prereqs: [O1, P2]
 math3: []
 phys3: []
 cas: [6]
-pages: 500
+pages: 654
 status: planned
 ```
 
