@@ -1,0 +1,2 @@
+- Added: the detailed plan of volume T3 "Green Chemistry", with twelve chapters, their figures, labs, data, sources, simulations and Lean statements.
+- Changed: the entry of T3 in the roadmap. Its labs now use tap water, washed sand, table salt, clean packs, paper and open data only, and the two routes to ibuprofen are an account of mass and energy without their steps.

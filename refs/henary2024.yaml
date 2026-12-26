@@ -10,3 +10,5 @@ pages: "281"
 doi: 10.3390/ph17030281
 open: true
 note: The van der Waals radii of hydrogen and fluorine, 1.20 and 1.47 angstrom. Free at PubMed Central, PMC10975950.
+uses:
+  O3/03: "The radii of hydrogen and fluorine, 1.20 and 1.47 angstroms."

@@ -1,0 +1,34 @@
+title: "Free Energy in a Cell"
+budget: 38
+concepts: [mass-action-ratio, biochemical-standard-state]
+figures:
+  - b2-02-opening-never-stops
+  - b2-02-three-views-uphill
+  - b2-02-where-is-the-mixture
+  - b2-02-standard-and-real-hill
+  - b2-02-check-which-way
+  - b2-02-what-stands-still
+  - b2-02-ph-tips-it
+  - b2-02-check-the-prime
+  - b2-02-two-side-by-side
+  - b2-02-shared-molecule
+  - b2-02-neighbour-pulls
+  - b2-02-pull-and-push
+  - b2-02-partner-or-pull
+  - b2-02-check-partner-or-pull
+  - b2-02-tub-and-jar
+  - b2-02-level-of-the-tub
+  - b2-02-cell-that-is-cut-off
+  - b2-02-check-steady-or-rest
+  - b2-02-ten-bars
+  - b2-02-how-sure-is-a-ratio
+  - b2-02-check-liar
+  - b2-02-map-four-steps
+  - b2-02-lab-three-boxes
+  - b2-02-lab-boxes-in-time
+  - b2-02-error-sign-decides
+  - b2-02-problem-three-in-a-row
+  - b2-02-summary-q-and-k
+sims: []
+data: [red-cell-steps]
+sources: [beber2022, equilibratorfaq2026, franovic2023, loertscher2014, wikipediaglutaminesynthetase2026, wikipediaglycolysis2026, wolfson2014]

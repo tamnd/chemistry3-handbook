@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o1-08-ladder-of-leavers from figs/O1/o1-08-ladder-of-leavers.py, function leavers; fig:sub-leavers -->
-<metadata id="m3-figure">{"name": "o1-08-ladder-of-leavers", "source": "figs/O1/o1-08-ladder-of-leavers.py", "function": "leavers", "labels": ["fig:sub-leavers"], "sha256": "a4e5b4e4cb74d4cbb3fcbae1750617a2ada7971234b1a39034c29f333b2a2ca5", "kind": "graph", "alt": "A scale of the pKa of the acid from minus 10 to 60. Iodide at minus 9, chloride at minus 7 and water at 0 stand in a dark zone: they leave in many reactions. Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 60 have an empty zone: not by themselves."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-ladder-of-leavers", "source": "figs/O1/o1-08-ladder-of-leavers.py", "function": "leavers", "labels": ["fig:sub-leavers"], "sha256": "4a7d26f59d157e4927cedb47194e659489c7fd80cb5c2bfd48316ad11dbcbed4", "kind": "graph", "alt": "A scale of the pKa of the acid from minus 10 to 60. Iodide at minus 9, chloride at minus 7 and water at 0 stand in a dark zone: they leave in many reactions. Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 56 have an empty zone: not by themselves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,8 +152,8 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 149.22 -68.52 L 149.22 -50.83 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
 <path fill="#1f2328" d="M 229.03 70.77 C 229.03 69.18 227.74 67.89 226.15 67.89 C 224.56 67.89 223.27 69.18 223.27 70.77 C 223.27 72.36 224.56 73.64 226.15 73.64 C 227.74 73.64 229.03 72.36 229.03 70.77 Z M 229.03 70.77 "/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 237.12 -68.52 L 237.12 -50.83 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
-<path fill="#1f2328" d="M 333.26 70.77 C 333.26 69.18 331.97 67.89 330.38 67.89 C 328.79 67.89 327.5 69.18 327.5 70.77 C 327.5 72.36 328.79 73.64 330.38 73.64 C 331.97 73.64 333.26 72.36 333.26 70.77 Z M 333.26 70.77 "/>
-<path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 341.8 -68.52 L 341.8 -50.83 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
+<path fill="#1f2328" d="M 316.58 70.77 C 316.58 69.18 315.29 67.89 313.7 67.89 C 312.11 67.89 310.82 69.18 310.82 70.77 C 310.82 72.36 312.11 73.64 313.7 73.64 C 315.29 73.64 316.58 72.36 316.58 70.77 Z M 316.58 70.77 "/>
+<path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 325.05 -68.52 L 325.05 -50.83 " transform="matrix(0.996, 0, 0, -0.996, -9.948, 2.545)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="36.079" y="17.739"/>
 <use xlink:href="#glyph-0-1" x="38.436" y="17.739"/>
@@ -297,16 +297,16 @@
 <use xlink:href="#glyph-2-0" x="231.985" y="44.382"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-18" x="320.434" y="47.755"/>
+<use xlink:href="#glyph-0-18" x="303.753" y="47.755"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-3-1" x="326.951" y="49.63"/>
+<use xlink:href="#glyph-3-1" x="310.27" y="49.63"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-17" x="330.215" y="47.755"/>
+<use xlink:href="#glyph-0-17" x="313.534" y="47.755"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="335.982" y="44.407"/>
+<use xlink:href="#glyph-2-0" x="319.301" y="44.407"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-22" x="91.55" y="110.921"/>

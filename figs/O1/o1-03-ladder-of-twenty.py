@@ -11,13 +11,13 @@ COLOUR = {"Cl": "#15803D", "O": "#BE123C", "S": "#B45309", "N": "#1D4ED8", "C": 
 ROWS = [("hydrogen chloride", r"$\mathrm{HCl}$", "Cl"), ("trichloroethanoic acid", r"$\mathrm{CCl_3COOH}$", "O"),
         ("chloroethanoic acid", r"$\mathrm{CH_2ClCOOH}$", "O"), ("anilinium", r"$\mathrm{C_6H_5NH_3^+}$", "N"),
         ("ethanoic acid", r"$\mathrm{CH_3COOH}$", "O"), ("carbon dioxide in water", r"$\mathrm{CO_2 + H_2O}$", "O"),
-        ("benzenethiol", r"$\mathrm{C_6H_5SH}$", "S"), ("4-nitrophenol", r"$\mathrm{O_2NC_6H_4OH}$", "O"), ("ammonium", r"$\mathrm{NH_4^+}$", "N"),
-        ("hydrogen cyanide", r"$\mathrm{HCN}$", "C"), ("phenol", r"$\mathrm{C_6H_5OH}$", "O"), ("ethanethiol", r"$\mathrm{CH_3CH_2SH}$", "S"),
+        ("benzenethiol", r"$\mathrm{C_6H_5SH}$", "S"), ("4-nitrophenol", r"$\mathrm{O_2NC_6H_4OH}$", "O"), ("hydrogen cyanide", r"$\mathrm{HCN}$", "C"),
+        ("ammonium", r"$\mathrm{NH_4^+}$", "N"), ("phenol", r"$\mathrm{C_6H_5OH}$", "O"), ("ethanethiol", r"$\mathrm{CH_3CH_2SH}$", "S"),
         ("methylammonium", r"$\mathrm{CH_3NH_3^+}$", "N"), ("water", r"$\mathrm{H_2O}$", "O"), ("ethanol", r"$\mathrm{CH_3CH_2OH}$", "O"),
         ("propan-2-one", r"$\mathrm{CH_3COCH_3}$", "C"), ("ethyne", r"$\mathrm{HCCH}$", "C"), ("ammonia", r"$\mathrm{NH_3}$", "N"),
         ("ethene", r"$\mathrm{CH_2CH_2}$", "C"), ("methane", r"$\mathrm{CH_4}$", "C")]
 V = [PKA[n][0] for n, _, _ in ROWS]
-assert V == sorted(V) and len(ROWS) == 20 and V[-1] - V[0] == 67
+assert V == sorted(V) and len(ROWS) == 20 and V[-1] - V[0] == 63
 
 
 @figure("o1-03-ladder-of-twenty", size=(FULL, H), kind="graph",

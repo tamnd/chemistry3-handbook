@@ -65,7 +65,9 @@ uses:
   O2/07: "The band of but-3-en-2-one at 210 nm (6570), as read for A2, and the hazard statements of ethanal (177), as read for O2/02."
   O3/01: "Hydroxide burns the skin and the eyes (sodium hydroxide, 14798)."
   O3/02: "Hazard lines of the hydrocarbons."
+  O3/03: "Hazard lines of ethane, propane, butane, methanol, methylamine and four halogenated ethanes, and the radius of chlorine, 1.75 angstroms. Read on 2026-12-25."
   O3/04: "The hazard statements of methanol (887), ethanol (702), 2-propanol (3776), 2-methylpropan-2-ol (6386), 2,2,2-trifluoroethanol (6409), phenol (996), 4-nitrophenol (980), benzenethiol (7969), hydrogen fluoride (14917), chloride (313), bromide (260) and iodide (24841), sulfuric (1118), nitric (944), methanesulfonic (6395), trifluoromethanesulfonic (62406), trifluoroacetic (6422), acetic (176) and benzoic acid (243), ammonia (222), acetone (180), acetonitrile (6342), cyclopentadiene (7612), toluene (1140), fluorene (6853), triphenylmethane (10614) and dimethyl sulfoxide (679). Read on 2026-12-24."
+  O3/06: "Hazards of maleic anhydride (7923), 2-chloro-2-methylpropane, sodium hydroxide, toluene (1140), ethanol (702), acetone (180) and 2,2,2-trifluoroethanol (6409). Maleic anhydride and the last four read on 2026-12-25."
   P1/07: The melting points of the elements 1 to 36.
   P1/08: The element pages with the covalent, metallic and van der Waals radii, densities, electron affinities, and the electronegativities of Pauling and Allen.
   P4/14: "What sulfuric acid (1118) does to skin and eyes, and the first help for the skin, on the page with a teacher. Read on 2026-12-23."

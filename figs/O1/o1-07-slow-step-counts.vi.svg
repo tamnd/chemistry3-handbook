@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure o1-07-slow-step-counts from figs/O1/o1-07-slow-step-counts.py, function doors; fig:hil-slow-step-counts -->
-<metadata id="m3-figure">{"name": "o1-07-slow-step-counts", "source": "figs/O1/o1-07-slow-step-counts.py", "function": "doors", "labels": ["fig:hil-slow-step-counts"], "sha256": "5c9a9525e49d46a7e32f7919a0674225199c542151fe44ca184f125a652578fe", "kind": "drawing", "sidecar": "9819185bf3620ac411bd66b15f5dc87eaf2537977469b15148ba920f341026fe", "alt": "Three rooms in a row, seen from above. The first is full of people and has a narrow door. The second has a wide door and holds one person. The third fills. An arrow goes through each door."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-slow-step-counts", "source": "figs/O1/o1-07-slow-step-counts.py", "function": "doors", "labels": ["fig:hil-slow-step-counts"], "sha256": "5607d02e5290c88e9bde9599ea756a60becd8679ed9dcd24252021f01bf57361", "kind": "drawing", "sidecar": "9819185bf3620ac411bd66b15f5dc87eaf2537977469b15148ba920f341026fe", "alt": "Three rooms in a row, seen from above. The first is full of people and has a narrow door. The second has a wide door and holds one person. The third fills. An arrow goes through each door."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

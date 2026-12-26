@@ -34,11 +34,11 @@ A meter that moves by 59 mV because of a nanogram is a good witness. But why 59,
 *The question.* A metal M stands in a solution of its ions $\ce{M^{z+}}$ with the activity $a$. How does its potential depend on $a$?
 
 *Who crosses.* The ion crosses this border, and the electron does not. So at rest the ion has the same electrochemical potential on both sides, by @law:sit-equal-at-rest:
-$$ \mu^\circ_\mathrm{water} + RT\ln a + zF\varphi_\mathrm{water} = \mu_\mathrm{metal} + zF\varphi_\mathrm{metal}. $$ {#eq:nst-two-sums}
-The pure metal has no concentration that could change. So $\mu_\mathrm{metal}$ is a constant.
+$$ \mu^\circ_\text{water} + RT\ln a + zF\varphi_\text{water} = \mu_\text{metal} + zF\varphi_\text{metal}. $$ {#eq:nst-two-sums}
+The pure metal has no concentration that could change. So $\mu_\text{metal}$ is a constant.
 
 *Solve for the step.*
-$$ \varphi_\mathrm{metal} - \varphi_\mathrm{water} = \frac{\mu^\circ_\mathrm{water} - \mu_\mathrm{metal}}{zF} + \frac{RT}{zF}\ln a. $$
+$$ \varphi_\text{metal} - \varphi_\text{water} = \frac{\mu^\circ_\text{water} - \mu_\text{metal}}{zF} + \frac{RT}{zF}\ln a. $$
 The first part is the unknown number of @sec:sit-not-apart. The second part is new, and we know everything in it.
 
 *Ask the meter.* The potential $E$ of the electrode is measured against a hydrogen electrode that nobody touches (@def:sit-hydrogen-scale). All its steps are constant, and so is the step where the copper wire meets our metal. Put every constant together into one, and call it $E^\circ$:

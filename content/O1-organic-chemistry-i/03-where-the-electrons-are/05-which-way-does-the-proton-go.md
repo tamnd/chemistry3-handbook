@@ -86,7 +86,7 @@ Water sets the limits. No acid that is much stronger than $\ce{H3O+}$ stays whol
 So in water the strongest acid that lasts is $\ce{H3O+}$, and the strongest base is $\ce{OH-}$. A base that is stronger needs a liquid with no proton to give at that price. Ethyne and amide, for example, can meet in liquid ammonia. There the limit is the amide ion itself. This is one of the reasons why organic chemists have so many bottles of solvents: the solvent decides which bases are possible.
 
 ::: pitfall pit:whe-two-waters (Two numbers for water)
-Some books print 14.00 for water, and others print 15.7. The second number is in one of the tables from which this chapter took a value [@libretextsalkynes2026]. Both describe the same water. They count it in two ways.
+Some books print 14.00 for water, and others print 15.7. The second number is common in books of organic chemistry. An article that prints both calls it wrong [@wikipediawaterproperties2026]. Both describe the same water. They count it in two ways.
 
 - In a solution water is not one of the dissolved substances, and its amount hardly changes. So it is left out of the constant: $K_\mathrm{a} = [\ce{H3O+}][\ce{OH-}] = 10^{-14.00}$. Then $\ce{H3O+}$ has the number 0.
 - You can also treat water as one more dissolved acid, with 55.3 mol in each litre, and divide by that: $10^{-14.00}/55.3 = 10^{-15.74}$. Then $\ce{H3O+}$ has −1.74.

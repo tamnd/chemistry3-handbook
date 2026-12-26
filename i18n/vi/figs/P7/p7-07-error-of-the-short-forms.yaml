@@ -1,0 +1,8 @@
+"overpotential $\\eta$, mV": "quá thế $\\eta$, mV"
+"error, percent of the current": "chỗ sai, theo phần trăm dòng điện"
+"29 mV": "29 mV"
+"78 mV": "78 mV"
+"the straight line": "đường thẳng"
+"one exponential": "một hàm mũ"
+"5 percent": "5 phần trăm"
+"The error in percent against the overpotential from 0 to 120 millivolts. The error of the straight line grows from zero and passes 5 percent at 29 millivolts. The error of one exponential comes down from above and passes 5 percent at 78 millivolts. Between them both lie above 5 percent.": "Chỗ sai tính bằng phần trăm theo quá thế từ 0 đến 120 milivôn. Chỗ sai của đường thẳng tăng từ 0 và vượt 5 phần trăm ở 29 milivôn. Chỗ sai của một hàm mũ đi từ trên xuống và qua 5 phần trăm ở 78 milivôn. Ở giữa, cả hai đều nằm trên 5 phần trăm."

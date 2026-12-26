@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/notes.md
-source_hash: bf4e93b2
+source_hash: 83f5557c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Chương 4 vẽ các mũi tên từ chỗ giàu đến chỗ nghèo. Trong Chư�
 
 ## Các sách khác
 
-Sách giáo khoa miễn phí của Flowers và các tác giả khác có một chương về acid và base bắt đầu sớm hơn chương này và đi chậm hơn [@flowers2019]. Các trang LibreTexts đã cho chúng tôi giá trị của những acid yếu nhất cũng đọc được miễn phí [@libretextsalkynes2026; @libretextsacids2026]. Chúng tôi không lấy bài tập nào từ đó.
+Sách giáo khoa miễn phí của Flowers và các tác giả khác có một chương về acid và base bắt đầu sớm hơn chương này và đi chậm hơn [@flowers2019]. Bảng của Hans Reich có nhiều acid hơn hẳn, trong nước và trong một chất lỏng khác, và nêu bài báo đầu tiên cho mỗi acid [@reich2024]. Bảng ấy cũng đọc được miễn phí. Chúng tôi không lấy bài tập nào từ đó.
 
 ## Hãy trò chuyện
 
