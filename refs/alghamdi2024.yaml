@@ -1,0 +1,16 @@
+key: alghamdi2024
+type: article
+authors: [M. M. Alghamdi, G. T. Russell]
+title: "On the Activation Energy of Termination in Radical Polymerization, as Studied at Low Conversion"
+journal: Polymers
+year: 2024
+volume: 16
+number: 22
+pages: "3225"
+doi: 10.3390/polym16223225
+url: https://www.mdpi.com/2073-4360/16/22/3225
+accessed: 2026-12-25
+open: true
+note: "The page was read. Licence CC BY 4.0. Table 1 has measured speeds and, computed from them, the constant of the end and the mean length. Table 4 has the measured change of the top of the mass curve with the temperature."
+uses:
+  M1/07: "The three monomers at 60 °C, the energies of the steps, and the measured points against the temperature."

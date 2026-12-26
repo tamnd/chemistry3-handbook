@@ -1,0 +1,12 @@
+key: palandri2004
+type: report
+authors: ["James L. Palandri", "Yousif K. Kharaka"]
+title: "A Compilation of Rate Parameters of Water-Mineral Interaction Kinetics for Application to Geochemical Modeling"
+publisher: "U.S. Geological Survey"
+number: "Open-File Report 2004-1068"
+year: 2004
+url: "https://pubs.usgs.gov/of/2004/1068/"
+open: true
+note: "Tables of the rates at which minerals dissolve far from a full solution. We read the rows of halite, gypsum, calcite, anorthite and albite for neutral water at 25 degrees Celsius."
+uses:
+  E2/07: "How fast salt, gypsum, limestone and two feldspars dissolve."
