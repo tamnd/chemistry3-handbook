@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t2-02-cold-and-warm-syrup from figs/T2/t2-02-plates.py, function warm; fig:vsc-cold-and-warm-syrup -->
-<metadata id="m3-figure">{"name": "t2-02-cold-and-warm-syrup", "source": "figs/T2/t2-02-plates.py", "function": "warm", "labels": ["fig:vsc-cold-and-warm-syrup"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "graph", "alt": "Viscosity from 0 to 40 °C with an upright axis in powers of ten. The dots of the syrup with 60 % sugar fall from 237 to 21 millipascal seconds. The line of the water falls from 1.8 to 0.65."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-cold-and-warm-syrup", "source": "figs/T2/t2-02-plates.py", "function": "warm", "labels": ["fig:vsc-cold-and-warm-syrup"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "graph", "alt": "Viscosity from 0 to 40 °C with an upright axis in powers of ten. The dots of the syrup with 60 % sugar fall from 237 to 21 millipascal seconds. The line of the water falls from 1.8 to 0.65."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

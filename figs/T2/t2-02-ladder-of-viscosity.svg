@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t2-02-ladder-of-viscosity from figs/T2/t2-02-plates.py, function ladder; fig:vsc-ladder-of-viscosity -->
-<metadata id="m3-figure">{"name": "t2-02-ladder-of-viscosity", "source": "figs/T2/t2-02-plates.py", "function": "ladder", "labels": ["fig:vsc-ladder-of-viscosity"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "graph", "alt": "A line with fourteen powers of ten for the viscosity in millipascal seconds. Air is at 0.018, water at 1, blood at 2 to 9, olive oil at 56, syrup with 60 % sugar at 59, honey at 2000 to 10,000 and pitch at 230 billion."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-ladder-of-viscosity", "source": "figs/T2/t2-02-plates.py", "function": "ladder", "labels": ["fig:vsc-ladder-of-viscosity"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "graph", "alt": "A line with fourteen powers of ten for the viscosity in millipascal seconds. Air is at 0.018, water at 1, blood at 2 to 9, olive oil at 56, syrup with 60 % sugar at 59, honey at 2000 to 10,000 and pitch at 230 billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-02-long-chains-line-up from figs/T2/t2-02-odd.py, function chains; fig:vsc-long-chains-line-up -->
-<metadata id="m3-figure">{"name": "t2-02-long-chains-line-up", "source": "figs/T2/t2-02-odd.py", "function": "chains", "labels": ["fig:vsc-long-chains-line-up"], "sha256": "c93827e5fa2316de3b32b89b4ab759a1ba20888346e50fe89dbeaeb8572651e6", "kind": "particles", "alt": "Two gaps between plates. On the left, at rest, long chains lie as coils that hook into each other. On the right, in a fast flow, the same chains are drawn out and lie side by side along the flow."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-long-chains-line-up", "source": "figs/T2/t2-02-odd.py", "function": "chains", "labels": ["fig:vsc-long-chains-line-up"], "sha256": "a696e16825424695d23236c6960b177cb858671bc7a5500919d58c5f7a9f788a", "kind": "particles", "alt": "Two gaps between plates. On the left, at rest, long chains lie as coils that hook into each other. On the right, in a fast flow, the same chains are drawn out and lie side by side along the flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t2-02-two-plates from figs/T2/t2-02-plates.py, function plates; fig:vsc-two-plates -->
-<metadata id="m3-figure">{"name": "t2-02-two-plates", "source": "figs/T2/t2-02-plates.py", "function": "plates", "labels": ["fig:vsc-two-plates"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "drawing", "alt": "Syrup between two plates. The upper plate is pulled to the right by a force. The arrows of the speed grow from zero at the lower plate to the speed of the plate at the top, and their heads lie on a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-two-plates", "source": "figs/T2/t2-02-plates.py", "function": "plates", "labels": ["fig:vsc-two-plates"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "drawing", "alt": "Syrup between two plates. The upper plate is pulled to the right by a force. The arrows of the speed grow from zero at the lower plate to the speed of the plate at the top, and their heads lie on a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

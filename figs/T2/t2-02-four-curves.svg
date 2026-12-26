@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure t2-02-four-curves from figs/T2/t2-02-odd.py, function curves; fig:vsc-four-curves -->
-<metadata id="m3-figure">{"name": "t2-02-four-curves", "source": "figs/T2/t2-02-odd.py", "function": "curves", "labels": ["fig:vsc-four-curves"], "sha256": "c93827e5fa2316de3b32b89b4ab759a1ba20888346e50fe89dbeaeb8572651e6", "kind": "graph", "alt": "Shear stress against shear rate for four invented liquids. A is a straight line through zero. B starts steep and gets flat. C starts flat and gets steep. D is a straight line that starts above zero."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-four-curves", "source": "figs/T2/t2-02-odd.py", "function": "curves", "labels": ["fig:vsc-four-curves"], "sha256": "a696e16825424695d23236c6960b177cb858671bc7a5500919d58c5f7a9f788a", "kind": "graph", "alt": "Shear stress against shear rate for four invented liquids. A is a straight line through zero. B starts steep and gets flat. C starts flat and gets steep. D is a straight line that starts above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

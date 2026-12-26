@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-pipe-profile from figs/T2/t2-02-pipe.py, function parabola; fig:vsc-pipe-profile -->
-<metadata id="m3-figure">{"name": "t2-02-pipe-profile", "source": "figs/T2/t2-02-pipe.py", "function": "parabola", "labels": ["fig:vsc-pipe-profile"], "sha256": "0bfd5f6bd0c7fb2a23a5dbe089e635d4238a4ce42c8996fec45bf67a699f2818", "kind": "graph", "alt": "The speed across a pipe from one wall to the other. It is a parabola with 0.64 metres in a second on the axis and zero at both walls. A dashed line at 0.32 is the mean."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-pipe-profile", "source": "figs/T2/t2-02-pipe.py", "function": "parabola", "labels": ["fig:vsc-pipe-profile"], "sha256": "5c790815145f2504ed9598dd880ce681e3ea7d0a08387e5d20b0d9fc28442fb3", "kind": "graph", "alt": "The speed across a pipe from one wall to the other. It is a parabola with 0.64 metres in a second on the axis and zero at both walls. A dashed line at 0.32 is the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -23,7 +23,7 @@ The derivation of the draining film is for a film that is long and thin. Close t
 ::: note {for=teachers}
 Two signs are in use for the law of Newton. We write the flux of momentum, with a minus sign, because the volume has three laws of one form. Books on mechanics write the stress on a face, without the minus sign. The numbers are the same. Let a class use one of them and say which.
 
-The letter for the shear stress has always the index s in this volume, since $\tau$ alone will be a time in later chapters. The word "thick" means two things in daily speech, and the first wrong idea of this chapter lives from it. It helps to forbid the word for one lesson and to say "dense" or "viscous".
+The letter for the shear stress has always the index s in this volume, since a bare $\tau$ will be a time in later chapters. The word "thick" means two things in daily speech, and the first wrong idea of this chapter lives from it. It helps to forbid the word for one lesson and to say "dense" or "viscous".
 
 The four powers of the pipe are often learned as a fact. Ask where they come from until the class can say "two from the area and two from the speed". Then the flat slit with its third power is no surprise.
 :::

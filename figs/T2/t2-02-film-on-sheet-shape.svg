@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-film-on-sheet-shape from figs/T2/t2-02-film.py, function shape; fig:vsc-film-on-sheet-shape -->
-<metadata id="m3-figure">{"name": "t2-02-film-on-sheet-shape", "source": "figs/T2/t2-02-film.py", "function": "shape", "labels": ["fig:vsc-film-on-sheet-shape"], "sha256": "4f9c4030091dfc3543db27159b8b99d837d484bcbc45abbf441609d180cc57f7", "kind": "graph", "alt": "Three sheets of 10 cm with a film of syrup after 30 seconds, 2 minutes and 8 minutes. Each film is thin at the top and thick at the bottom, like half a parabola on its side: 124, 62 and 31 micrometres at the lower edge."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-film-on-sheet-shape", "source": "figs/T2/t2-02-film.py", "function": "shape", "labels": ["fig:vsc-film-on-sheet-shape"], "sha256": "84a8451805409f710df3197fa7c1db4703a371b6fff67b70b3c802c1167eb606", "kind": "graph", "alt": "Three sheets of 10 cm with a film of syrup after 30 seconds, 2 minutes and 8 minutes. Each film is thin at the top and thick at the bottom, like half a parabola on its side: 124, 62 and 31 micrometres at the lower edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

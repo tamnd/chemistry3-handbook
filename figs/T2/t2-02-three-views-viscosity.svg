@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t2-02-three-views-viscosity from figs/T2/t2-02-plates.py, function views; fig:vsc-three-views-viscosity -->
-<metadata id="m3-figure">{"name": "t2-02-three-views-viscosity", "source": "figs/T2/t2-02-plates.py", "function": "views", "labels": ["fig:vsc-three-views-viscosity"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "three-views", "alt": "Three panels. What you see: a thread of syrup under a spoon. What the molecules do: layers beside the metal, slow at the metal and fast outside, with molecules that change over. What the curve says: the speed is zero at the metal and grows outwards, level at the free face."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-three-views-viscosity", "source": "figs/T2/t2-02-plates.py", "function": "views", "labels": ["fig:vsc-three-views-viscosity"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "three-views", "alt": "Three panels. What you see: a thread of syrup under a spoon. What the molecules do: layers beside the metal, slow at the metal and fast outside, with molecules that change over. What the curve says: the speed is zero at the metal and grows outwards, level at the free face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

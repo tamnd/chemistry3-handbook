@@ -53,7 +53,7 @@ $$ \delta = \frac{2.0}{1300\times9.81}\ \text{m} = \qty{0.16}{mm} . $$
 *Look back.* It has nothing to do with the viscosity. Below this thickness the paint does not run slowly. It does not run.
 :::
 
-So a good wall paint has two gifts. Under the brush the shear rate is high, and the paint gets thin and easy to spread. On the wall it is thick again and does not drip [@wikipediashearthinning2026]. With @eq:vsc-film-mean alone the painter of @fig:vsc-paint-and-runs would never win.
+So a good wall paint has two gifts. Under the brush the shear rate is high, and the paint gets thin and easy to spread. On the wall it is thick again and does not drip [@wikipediashearthinning2026]. With only @eq:vsc-film-mean the painter of @fig:vsc-paint-and-runs would never win.
 
 Look at the pipe once more. In the middle of a pipe the stress is zero (@eq:vsc-pipe-stress). A liquid with a start stress cannot flow there, so its core goes as one solid plug, and only a layer at the wall is sheared. That is how toothpaste comes out of the tube.
 

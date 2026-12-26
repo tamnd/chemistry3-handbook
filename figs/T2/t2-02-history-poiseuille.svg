@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-history-poiseuille from figs/T2/t2-02-pipe.py, function history; fig:vsc-history-poiseuille -->
-<metadata id="m3-figure">{"name": "t2-02-history-poiseuille", "source": "figs/T2/t2-02-pipe.py", "function": "history", "labels": ["fig:vsc-history-poiseuille"], "sha256": "0bfd5f6bd0c7fb2a23a5dbe089e635d4238a4ce42c8996fec45bf67a699f2818", "kind": "story", "alt": "Two columns. Gotthilf Hagen in Berlin sends water from a tank through a brass tube, 1839, and finds the power 4.12. Jean Poiseuille in Paris thinks of thin blood vessels and uses thin glass tubes, 1840 and 1846. Both lead to the same law."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-history-poiseuille", "source": "figs/T2/t2-02-pipe.py", "function": "history", "labels": ["fig:vsc-history-poiseuille"], "sha256": "5c790815145f2504ed9598dd880ce681e3ea7d0a08387e5d20b0d9fc28442fb3", "kind": "story", "alt": "Two columns. Gotthilf Hagen in Berlin sends water from a tank through a brass tube, 1839, and finds the power 4.12. Jean Poiseuille in Paris thinks of thin blood vessels and uses thin glass tubes, 1840 and 1846. Both lead to the same law."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,7 @@
 <path clip-rule="nonzero" d="M 261 65 L 368.21 65 L 368.21 135 L 261 135 Z M 261 65 "/>
 </clipPath>
 </defs>
-<path fill="#c7dbed" d="M 30.22 115.34 L 73.55 115.34 L 73.55 58.48 L 30.22 58.48 Z M 30.22 115.34 "/>
+<path fill="#c7dbed" d="M 30.22 120.76 L 73.55 120.76 L 73.55 58.48 L 30.22 58.48 Z M 30.22 120.76 "/>
 <path fill="#ad9976" stroke-width="0.996" stroke="#8a6d3b" stroke-miterlimit="10" d="M 78.55 -109.14 L 143.78 -109.14 L 143.78 -102.33 L 78.55 -102.33 Z M 78.55 -109.14 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 35.07 -42.55 L 35.07 -118.63 L 78.55 -118.63 L 78.55 -42.55 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="none" stroke-width="1.993" stroke="#1f6fb8" stroke-miterlimit="10" d="M 143.78 -105.59 C 143.78 -105.59 150.22 -104.83 151.91 -107.78 C 153.61 -110.72 155.99 -126.8 155.99 -126.8 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>

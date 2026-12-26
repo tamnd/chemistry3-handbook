@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-film-profile from figs/T2/t2-02-film.py, function profile; fig:vsc-film-profile -->
-<metadata id="m3-figure">{"name": "t2-02-film-profile", "source": "figs/T2/t2-02-film.py", "function": "profile", "labels": ["fig:vsc-film-profile"], "sha256": "4f9c4030091dfc3543db27159b8b99d837d484bcbc45abbf441609d180cc57f7", "kind": "graph", "alt": "The speed in a film of syrup of 1 mm against the way from the free face to the wall. It is 10.8 centimetres in a second at the face, where the curve is level, and zero at the wall. A dashed line at 7.2 is the mean."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-film-profile", "source": "figs/T2/t2-02-film.py", "function": "profile", "labels": ["fig:vsc-film-profile"], "sha256": "84a8451805409f710df3197fa7c1db4703a371b6fff67b70b3c802c1167eb606", "kind": "graph", "alt": "The speed in a film of syrup of 1 mm against the way from the free face to the wall. It is 10.8 centimetres in a second at the face, where the curve is level, and zero at the wall. A dashed line at 7.2 is the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

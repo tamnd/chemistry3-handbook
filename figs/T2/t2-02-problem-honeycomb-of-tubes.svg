@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t2-02-problem-honeycomb-of-tubes from figs/T2/t2-02-rest.py, function honeycomb; fig:vsc-problem-honeycomb-of-tubes -->
-<metadata id="m3-figure">{"name": "t2-02-problem-honeycomb-of-tubes", "source": "figs/T2/t2-02-rest.py", "function": "honeycomb", "labels": ["fig:vsc-problem-honeycomb-of-tubes"], "sha256": "17bac9712dcf1adeaaf001d001793d094c36f2b1263b9257d46897db25b0ac6f", "kind": "drawing", "alt": "Three groups of pipes cut across with the same open area: one pipe, four pipes of half the diameter, and sixteen pipes of a quarter of the diameter."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-problem-honeycomb-of-tubes", "source": "figs/T2/t2-02-rest.py", "function": "honeycomb", "labels": ["fig:vsc-problem-honeycomb-of-tubes"], "sha256": "a0c253b38e2b4c2fe6b02c93576e170c6138db6e2676b744487aafec02854eb8", "kind": "drawing", "alt": "Three groups of pipes cut across with the same open area: one pipe, four pipes of half the diameter, and sixteen pipes of a quarter of the diameter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -109,7 +109,7 @@ title: Answers
 - *(a)* The wall has 200 cm², like the sheet of @ex:vsc-drain, and there it was 1.51 g after 60 s. The time goes with one over the square of the mass: $60\times1.51^2 = 137$ s.
 - *(b)* A tenth of the mass needs a hundred times the time.
 - *(c)* The time is proportional to the viscosity: $160/58.5 = 2.7$.
-- *(d)* The density changes by some percent, and the viscosity by a factor. From 60 % to 50 % sugar alone it falls to a quarter. So a bottle is rinsed with a little warm water and not with patience.
+- *(d)* The density changes by some percent, and the viscosity by a factor. From 60 % to 50 % sugar it falls to a quarter. So a bottle is rinsed with a little warm water and not with patience.
 :::
 
 ::: answer exr:vsc-narrow-vessel

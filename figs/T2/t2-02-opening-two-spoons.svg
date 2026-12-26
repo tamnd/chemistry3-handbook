@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t2-02-opening-two-spoons from figs/T2/t2-02-plates.py, function spoons; fig:vsc-opening-two-spoons -->
-<metadata id="m3-figure">{"name": "t2-02-opening-two-spoons", "source": "figs/T2/t2-02-plates.py", "function": "spoons", "labels": ["fig:vsc-opening-two-spoons"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "drawing", "alt": "Two rows of five spoons at five moments. The spoon out of water has a thin jet at the start, one drop after a second, and is nearly bare after that. The spoon out of syrup has a thread, a thinner thread, and drops, and it still shines after ten minutes."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-opening-two-spoons", "source": "figs/T2/t2-02-plates.py", "function": "spoons", "labels": ["fig:vsc-opening-two-spoons"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "drawing", "alt": "Two rows of five spoons at five moments. The spoon out of water has a thin jet at the start, one drop after a second, and is nearly bare after that. The spoon out of syrup has a thread, a thinner thread, and drops, and it still shines after ten minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t2-02-sinking-times from figs/T2/t2-02-grain.py, function times; fig:vsc-sinking-times -->
-<metadata id="m3-figure">{"name": "t2-02-sinking-times", "source": "figs/T2/t2-02-grain.py", "function": "times", "labels": ["fig:vsc-sinking-times"], "sha256": "46bccbf0518d223ccf650a5f8a97988b3ca6318e0fc4f4631817e74a6770c92a", "kind": "graph", "alt": "The time for 10 centimetres against the size, with both axes in powers of ten. Three parallel falling lines: fat in milk at the top, sand in water in the middle, drops in air at the bottom. A grain of sand of 10 micrometres needs 18 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-sinking-times", "source": "figs/T2/t2-02-grain.py", "function": "times", "labels": ["fig:vsc-sinking-times"], "sha256": "ff351370461fdecf2e2af17b41921cca0b6335197addf23540a93b602bac4aa5", "kind": "graph", "alt": "The time for 10 centimetres against the size, with both axes in powers of ten. Three parallel falling lines: fat in milk at the top, sand in water in the middle, drops in air at the bottom. A grain of sand of 10 micrometres needs 18 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -89,9 +89,6 @@
 <path d="M 1.83 1.44 C 1.97 1.19 2.09 0.94 2.19 0.66 C 2.91 -1.06 3.31 -1.98 3.78 -2.98 C 3.95 -3.36 4.08 -3.52 4.5 -3.56 C 4.56 -3.61 4.56 -3.81 4.5 -3.86 C 4.33 -3.84 4.12 -3.84 3.88 -3.84 C 3.59 -3.84 3.33 -3.84 3.05 -3.86 C 3 -3.81 3 -3.61 3.05 -3.56 C 3.34 -3.53 3.62 -3.48 3.48 -3.16 L 2.59 -1.11 C 2.53 -0.97 2.45 -0.94 2.38 -1.12 L 1.58 -2.98 C 1.42 -3.36 1.38 -3.53 1.88 -3.56 C 1.94 -3.61 1.94 -3.81 1.88 -3.86 C 1.55 -3.84 1.19 -3.84 0.88 -3.84 C 0.56 -3.84 0.33 -3.84 0.14 -3.86 C 0.09 -3.81 0.09 -3.61 0.14 -3.56 C 0.5 -3.52 0.62 -3.44 0.84 -2.89 L 1.86 -0.53 C 1.94 -0.36 2.08 0.05 1.98 0.3 C 1.88 0.59 1.77 0.84 1.64 1.12 C 1.55 1.31 1.42 1.39 1.19 1.39 C 1.06 1.39 1.03 1.36 0.94 1.36 C 0.67 1.36 0.53 1.62 0.53 1.75 C 0.53 1.94 0.72 2.08 0.95 2.08 C 1.14 2.08 1.5 2 1.83 1.44 Z M 1.83 1.44 "/>
 </g>
 </g>
-<clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 35 2.09 L 205 2.09 L 205 108 L 35 108 Z M 35 2.09 "/>
-</clipPath>
 </defs>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 94.25 -183.57 L 94.25 -30.78 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.399" stroke="#c9ced6" stroke-miterlimit="10" d="M 181.17 -183.57 L 181.17 -30.78 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
@@ -107,11 +104,9 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.998, 0, 0, -0.998, 281.208, 185.954)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 50.8 -183.57 L 50.8 -28.43 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 46.143, 32.602)"/>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.993" stroke="#ca8a04" stroke-miterlimit="10" d="M 68.2 -19.9 L 181.17 -76.65 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
-</g>
+<path fill="none" stroke-width="1.993" stroke="#ca8a04" stroke-miterlimit="10" d="M 94.25 -33 L 181.17 -76.65 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="1.993" stroke="#8f5b00" stroke-miterlimit="10" d="M 59.5 -45.04 L 268.08 -149.81 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
-<path fill="none" stroke-width="1.993" stroke="#1f6fb8" stroke-miterlimit="10" d="M 59.5 -78.24 L 255.04 -176.46 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
+<path fill="none" stroke-width="1.993" stroke="#1f6fb8" stroke-miterlimit="10" d="M 59.5 -78.24 L 242 -169.91 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 50.8 -133.82 L 296.37 -133.82 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 50.8 -95.02 L 296.37 -95.02 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 50.8 -64.89 L 296.37 -64.89 " transform="matrix(0.998, 0, 0, -0.998, -4.577, 2.661)"/>
@@ -250,22 +245,22 @@
 <use xlink:href="#glyph-2-10" x="318.753" y="151.178"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-2-17" x="259.403" y="177.784"/>
-<use xlink:href="#glyph-2-10" x="263.933" y="177.784"/>
+<use xlink:href="#glyph-2-17" x="246.383" y="171.245"/>
+<use xlink:href="#glyph-2-10" x="250.913" y="171.245"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-2-9" x="267.201" y="177.784"/>
-<use xlink:href="#glyph-2-19" x="271.713" y="177.784"/>
-<use xlink:href="#glyph-2-0" x="276.359" y="177.784"/>
+<use xlink:href="#glyph-2-9" x="254.181" y="171.245"/>
+<use xlink:href="#glyph-2-19" x="258.693" y="171.245"/>
+<use xlink:href="#glyph-2-0" x="263.34" y="171.245"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-2-1" x="282.08" y="177.784"/>
-<use xlink:href="#glyph-2-4" x="284.506" y="177.784"/>
+<use xlink:href="#glyph-2-1" x="269.061" y="171.245"/>
+<use xlink:href="#glyph-2-4" x="271.487" y="171.245"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-2-14" x="291.597" y="177.784"/>
-<use xlink:href="#glyph-2-1" x="295.688" y="177.784"/>
-<use xlink:href="#glyph-2-10" x="298.114" y="177.784"/>
+<use xlink:href="#glyph-2-14" x="278.577" y="171.245"/>
+<use xlink:href="#glyph-2-1" x="282.669" y="171.245"/>
+<use xlink:href="#glyph-2-10" x="285.095" y="171.245"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-11" x="299.311" y="138.47"/>

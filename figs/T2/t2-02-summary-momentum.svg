@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t2-02-summary-momentum from figs/T2/t2-02-rest.py, function summary; fig:vsc-summary-momentum -->
-<metadata id="m3-figure">{"name": "t2-02-summary-momentum", "source": "figs/T2/t2-02-rest.py", "function": "summary", "labels": ["fig:vsc-summary-momentum"], "sha256": "17bac9712dcf1adeaaf001d001793d094c36f2b1263b9257d46897db25b0ac6f", "kind": "story", "alt": "Five small pictures in a row, each with an arrow of momentum. Two plates with a straight profile, a slice with an arrow in and a longer one out, a film on a wall, a pipe, and a grain that sinks. Under each stands what it teaches."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-summary-momentum", "source": "figs/T2/t2-02-rest.py", "function": "summary", "labels": ["fig:vsc-summary-momentum"], "sha256": "a0c253b38e2b4c2fe6b02c93576e170c6138db6e2676b744487aafec02854eb8", "kind": "story", "alt": "Five small pictures in a row, each with an arrow of momentum. Two plates with a straight profile, a slice with an arrow in and a longer one out, a film on a wall, a pipe, and a grain that sinks. Under each stands what it teaches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

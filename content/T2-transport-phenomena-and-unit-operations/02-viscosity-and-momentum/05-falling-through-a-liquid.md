@@ -60,9 +60,9 @@ A river runs into a lake. Gravel lies at the mouth, sand comes next, and silt go
 | silt | 10 µm | 3 hours |
 | clay | 1 µm | 13 days |
 
-The first line does not come from Stokes, as you will see in a moment. The last line holds only for water that is really still. No lake is.
+The first line does not come from Stokes, as you will see in a moment. The last line holds only for water that stands perfectly still. No lake does.
 
-Now to the milk. The milk of a cow has balls of fat with a mean size of 2 to 4 µm. After 12 to 24 hours a layer of cream stands on top. Dairies press the milk at high pressure through very narrow tubes. After this the balls have about 0.4 µm [@wikipediamilk2026]. What does the square say? Eight times smaller is 64 times slower. No cream comes in the time that a bottle lasts (@fig:vsc-cream-on-milk).
+Now to the milk. The milk of a cow has balls of fat with a mean size of 2 to 4 µm. After 12 to 24 hours a layer of cream stands on top. Dairies press the milk at high pressure through narrow tubes. After this the balls have about 0.4 µm [@wikipediamilk2026]. What does the square say? Eight times smaller is 64 times slower. No cream comes in the time that a bottle lasts (@fig:vsc-cream-on-milk).
 
 ::: figure fig:vsc-cream-on-milk {fig=t2-02-cream-on-milk width=1}
 Two glasses of milk after a day. With balls of 3 µm the fat is on its way up. With balls of 0.4 µm nearly nothing has happened. The balls are drawn far too large.

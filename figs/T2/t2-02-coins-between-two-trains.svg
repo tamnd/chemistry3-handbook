@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t2-02-coins-between-two-trains from figs/T2/t2-02-walks.py, function trains; fig:vsc-coins-between-two-trains -->
-<metadata id="m3-figure">{"name": "t2-02-coins-between-two-trains", "source": "figs/T2/t2-02-walks.py", "function": "trains", "labels": ["fig:vsc-coins-between-two-trains"], "sha256": "258204163d524c71bfc57a1078afc701e805420511bbe9c3b8d9c45416b07d54", "kind": "drawing", "alt": "Two trains side by side, seen from above. The fast one has a long arrow of 6 metres in a second, the slow one 4. People go over in both directions. The slow train is pushed on, the fast one is held back."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-coins-between-two-trains", "source": "figs/T2/t2-02-walks.py", "function": "trains", "labels": ["fig:vsc-coins-between-two-trains"], "sha256": "6f601fb7f22827cbd7cdb22a3ebfb445eb2f438c728f09a0aee681b75fc9c586", "kind": "drawing", "alt": "Two trains side by side, seen from above. The fast one has a long arrow of 6 metres in a second, the slow one 4. People go over in both directions. The slow train is pushed on, the fast one is held back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-cream-on-milk from figs/T2/t2-02-grain.py, function cream; fig:vsc-cream-on-milk -->
-<metadata id="m3-figure">{"name": "t2-02-cream-on-milk", "source": "figs/T2/t2-02-grain.py", "function": "cream", "labels": ["fig:vsc-cream-on-milk"], "sha256": "46bccbf0518d223ccf650a5f8a97988b3ca6318e0fc4f4631817e74a6770c92a", "kind": "particles", "alt": "Two glasses of milk after a day. In the left one, with balls of 3 micrometres, the lowest 3 centimetres are free of fat and the balls crowd at the top. In the right one, with balls of 0.4 micrometres, the fat is everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-cream-on-milk", "source": "figs/T2/t2-02-grain.py", "function": "cream", "labels": ["fig:vsc-cream-on-milk"], "sha256": "ff351370461fdecf2e2af17b41921cca0b6335197addf23540a93b602bac4aa5", "kind": "particles", "alt": "Two glasses of milk after a day. In the left one, with balls of 3 micrometres, the lowest 3 centimetres are free of fat and the balls crowd at the top. In the right one, with balls of 0.4 micrometres, the fat is everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

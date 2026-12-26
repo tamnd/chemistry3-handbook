@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-where-stokes-stops from figs/T2/t2-02-grain.py, function stops; fig:vsc-where-stokes-stops -->
-<metadata id="m3-figure">{"name": "t2-02-where-stokes-stops", "source": "figs/T2/t2-02-grain.py", "function": "stops", "labels": ["fig:vsc-where-stokes-stops"], "sha256": "46bccbf0518d223ccf650a5f8a97988b3ca6318e0fc4f4631817e74a6770c92a", "kind": "graph", "alt": "The drag divided by the drag of Stokes against the Reynolds number from 0.01 to 100 in powers of ten. The line stays at 1 up to about 0.1, is 1.15 at 1 and climbs to 4.5 at 100."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-where-stokes-stops", "source": "figs/T2/t2-02-grain.py", "function": "stops", "labels": ["fig:vsc-where-stokes-stops"], "sha256": "ff351370461fdecf2e2af17b41921cca0b6335197addf23540a93b602bac4aa5", "kind": "graph", "alt": "The drag divided by the drag of Stokes against the Reynolds number from 0.01 to 100 in powers of ten. The line stays at 1 up to about 0.1, is 1.15 at 1 and climbs to 4.5 at 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

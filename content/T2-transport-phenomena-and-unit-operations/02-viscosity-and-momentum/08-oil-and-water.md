@@ -18,7 +18,7 @@ Many things in chemistry go with $\mathrm e^{-E/RT}$. If the viscosity did it to
 2. Lay a line through the first and the last point. Compute its slope, and from this the energy $E = R\times\text{slope}$ in kJ/mol, with $R = 8.314$ J/(mol K).
 3. Now draw what is *left over*: the point minus the line, for each column. Take a scale on which a step of 0.05 is 1 cm.
 4. Do the left-over points jump up and down, as errors of a measurement do? Or do they have a form?
-5. Compute $E$ from the first two columns alone, and then from the last two alone.
+5. Compute $E$ from only the first two columns, and then from only the last two.
 6. Suppose somebody had measured only at 0 and 20 °C. What would the straight line foretell for 100 °C? How wrong is it?
 7. The syrup with 60 % sugar has 237, 58.9 and 21.2 mPa s at 0, 20 and 40 °C [@nbs440]. Compute its $E$ between 0 and 20 °C and between 20 and 40 °C.
 

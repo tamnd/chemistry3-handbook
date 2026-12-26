@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-film-gets-thin from figs/T2/t2-02-film.py, function thin; fig:vsc-film-gets-thin -->
-<metadata id="m3-figure">{"name": "t2-02-film-gets-thin", "source": "figs/T2/t2-02-film.py", "function": "thin", "labels": ["fig:vsc-film-gets-thin"], "sha256": "4f9c4030091dfc3543db27159b8b99d837d484bcbc45abbf441609d180cc57f7", "kind": "graph", "alt": "The mean thickness of the film on a sheet of 10 cm against the time from 0 to 10 minutes. The curve for syrup falls from more than 100 micrometres to 59 after one minute and 29 after four minutes. The curve for water lies near the bottom, at 9 after one minute."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-film-gets-thin", "source": "figs/T2/t2-02-film.py", "function": "thin", "labels": ["fig:vsc-film-gets-thin"], "sha256": "84a8451805409f710df3197fa7c1db4703a371b6fff67b70b3c802c1167eb606", "kind": "graph", "alt": "The mean thickness of the film on a sheet of 10 cm against the time from 0 to 10 minutes. The curve for syrup falls from more than 100 micrometres to 59 after one minute and 29 after four minutes. The curve for water lies near the bottom, at 9 after one minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

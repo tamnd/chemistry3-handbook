@@ -108,7 +108,7 @@ Between two plates lie two layers, one on top of the other: 1.0 mm of olive oil 
 - *(a)* Nothing is made inside. What does the balance say about the flux in the two layers?
 - *(b)* Find the shear stress. Which layer decides it?
 - *(c)* How fast is the place where the two liquids touch? Draw the profile.
-- *(d)* Oil on water runs through a pipe more easily than oil alone, if the water is at the wall. Explain it with your drawing.
+- *(d)* Oil on water runs through a pipe more easily than oil without water, if the water is at the wall. Explain it with your drawing.
 :::
 
 ## A long way

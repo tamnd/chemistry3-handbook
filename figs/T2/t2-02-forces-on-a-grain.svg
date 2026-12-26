@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-forces-on-a-grain from figs/T2/t2-02-grain.py, function forces; fig:vsc-forces-on-a-grain -->
-<metadata id="m3-figure">{"name": "t2-02-forces-on-a-grain", "source": "figs/T2/t2-02-grain.py", "function": "forces", "labels": ["fig:vsc-forces-on-a-grain"], "sha256": "46bccbf0518d223ccf650a5f8a97988b3ca6318e0fc4f4631817e74a6770c92a", "kind": "mechanism", "alt": "The same grain three times. At the start the weight points down and the lift, a shorter arrow, points up. A little later there is a drag as well. At the end lift and drag together are as long as the weight, and the speed stays the same."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-forces-on-a-grain", "source": "figs/T2/t2-02-grain.py", "function": "forces", "labels": ["fig:vsc-forces-on-a-grain"], "sha256": "ff351370461fdecf2e2af17b41921cca0b6335197addf23540a93b602bac4aa5", "kind": "mechanism", "alt": "The same grain three times. At the start the weight points down and the lift, a shorter arrow, points up. A little later there is a drag as well. At the end lift and drag together are as long as the weight, and the speed stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

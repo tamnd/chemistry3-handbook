@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-02-momentum-crosses-the-slice from figs/T2/t2-02-walks.py, function crosses; fig:vsc-momentum-crosses-the-slice -->
-<metadata id="m3-figure">{"name": "t2-02-momentum-crosses-the-slice", "source": "figs/T2/t2-02-walks.py", "function": "crosses", "labels": ["fig:vsc-momentum-crosses-the-slice"], "sha256": "258204163d524c71bfc57a1078afc701e805420511bbe9c3b8d9c45416b07d54", "kind": "particles", "alt": "A fast layer above a slow layer, both full of molecules. Two molecules go down and two go up. The ones from above carry long arrows to the right, the ones from below short arrows. A thick arrow says that momentum goes down."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-momentum-crosses-the-slice", "source": "figs/T2/t2-02-walks.py", "function": "crosses", "labels": ["fig:vsc-momentum-crosses-the-slice"], "sha256": "6f601fb7f22827cbd7cdb22a3ebfb445eb2f438c728f09a0aee681b75fc9c586", "kind": "particles", "alt": "A fast layer above a slow layer, both full of molecules. Two molecules go down and two go up. The ones from above carry long arrows to the right, the ones from below short arrows. A thick arrow says that momentum goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 title: Viscosity and Momentum
 budget: 42
 concepts: [viscosity, shear-stress, shell-balance, laminar-flow, settling-velocity, shear-thinning]
-figures: []
+figures: [t2-02-opening-two-spoons, t2-02-three-views-viscosity, t2-02-look-here-first, t2-02-two-plates, t2-02-ladder-of-viscosity, t2-02-stress-against-rate, t2-02-cold-and-warm-syrup, t2-02-coins-between-two-trains, t2-02-momentum-crosses-the-slice, t2-02-three-laws-first-card, t2-02-shell-in-four-lines, t2-02-check-which-way, t2-02-film-profile, t2-02-film-on-sheet-shape, t2-02-film-gets-thin, t2-02-paint-and-runs, t2-02-pipe-ring, t2-02-pipe-profile, t2-02-check-predict-pipe, t2-02-vsc-fourth-power, t2-02-narrow-place, t2-02-sixteen-thin-for-one, t2-02-history-poiseuille, t2-02-ring-of-dye, t2-02-forces-on-a-grain, t2-02-sinking-times, t2-02-sorting-by-water, t2-02-cream-on-milk, t2-02-where-stokes-stops, t2-02-four-curves, t2-02-long-chains-line-up, t2-02-starch-crowd, t2-02-lab-draining-sheet, t2-02-error-thick-is-heavy, t2-02-problem-honeycomb-of-tubes, t2-02-summary-momentum]
 sims: []
 data: [T2/water-viscosity]
 sources: [argatov2023, binghamjackson1918, iapws2011, martin2003, nbs440, poisoncontrolbattery2026, wikipediabingham2026, wikipediadilatant2026, wikipediahagen2026, wikipediamilk2026, wikipediapitchdrop2026, wikipediapoiseuille2026, wikipediareynolds2026, wikipediareynoldsnumber2026, wikipediashearthinning2026, wikipediastokeslaw2026, wikipediaviscosities2026]

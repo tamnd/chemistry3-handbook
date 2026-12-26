@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t2-02-check-which-way from figs/T2/t2-02-walks.py, function which; fig:vsc-check-which-way -->
-<metadata id="m3-figure">{"name": "t2-02-check-which-way", "source": "figs/T2/t2-02-walks.py", "function": "which", "labels": ["fig:vsc-check-which-way"], "sha256": "258204163d524c71bfc57a1078afc701e805420511bbe9c3b8d9c45416b07d54", "kind": "graph", "alt": "Three gaps between plates. In A the upper plate is fast and the lower one stands. In B both plates and the liquid have the same speed. In C the lower plate is fast and the upper one stands."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-check-which-way", "source": "figs/T2/t2-02-walks.py", "function": "which", "labels": ["fig:vsc-check-which-way"], "sha256": "6f601fb7f22827cbd7cdb22a3ebfb445eb2f438c728f09a0aee681b75fc9c586", "kind": "graph", "alt": "Three gaps between plates. In A the upper plate is fast and the lower one stands. In B both plates and the liquid have the same speed. In C the lower plate is fast and the upper one stands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

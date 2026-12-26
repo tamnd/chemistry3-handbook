@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-02-stress-against-rate from figs/T2/t2-02-plates.py, function rate; fig:vsc-stress-against-rate -->
-<metadata id="m3-figure">{"name": "t2-02-stress-against-rate", "source": "figs/T2/t2-02-plates.py", "function": "rate", "labels": ["fig:vsc-stress-against-rate"], "sha256": "f6c427c070c4f5b98ad24e13be6542a1b1075c7e8cde508c6877456a73663bd8", "kind": "graph", "alt": "Shear stress in pascals against the shear rate from 0 to 100 in 1/s. Three straight lines through zero. Olive oil reaches 5.6, syrup with 50 % sugar 1.6 and water 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-stress-against-rate", "source": "figs/T2/t2-02-plates.py", "function": "rate", "labels": ["fig:vsc-stress-against-rate"], "sha256": "264872bbfe84b6ea1f56f6fb4c06de41f2955ce8c4c103faa39a1a58f96af7b0", "kind": "graph", "alt": "Shear stress in pascals against the shear rate from 0 to 100 in 1/s. Three straight lines through zero. Olive oil reaches 5.6, syrup with 50 % sugar 1.6 and water 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
