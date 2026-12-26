@@ -1,7 +1,7 @@
 ---
 title: Một cái tên, nhiều bàn tay
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/03-one-name-many-hands.md
-source_hash: 4e6d0461
+source_hash: 542b49db
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

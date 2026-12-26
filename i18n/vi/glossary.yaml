@@ -7811,6 +7811,11 @@ entries:
     home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: crucial experiment
+    vi: thí nghiệm quyết định
+    home: F6
+    source: choice of this project
+    note: an experiment for which two theories predict different results. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
