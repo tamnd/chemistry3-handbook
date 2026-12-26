@@ -29,7 +29,7 @@ The passport of the iron(II) ion in water. On the right stand the question of ea
 3. **Leave a line open** when you have no number. An empty line is honest. A line with a guess in it that is not marked as a guess spoils the whole passport.
 4. **Read two lines together.** The gap and the spin explain each other. The last two do *not*: how strongly a ligand is held and how long it stays are two facts (@law:exg-two-axes).
 
-@sec:i2-passports has the passports of thirty complexes, with their open lines.
+@sec:i2-passports has the passports of forty-two complexes, with their open lines.
 
 ## How a chapter goes
 
