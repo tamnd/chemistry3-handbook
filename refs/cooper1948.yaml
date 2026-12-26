@@ -10,3 +10,4 @@ open: false
 note: "2-Chloro-2-methylpropane in ethanol with 10 to 60 % water, and other rates in mixtures. We read the scan. The numbers are in data/O1/solvent-1948."
 uses:
   O1/09: The rates of a tertiary halide in ethanol without a base, and the height of 103 kJ/mol from them.
+  O3/11: "The rates of two bromides in ethanol with water, for the slopes of the second and the third line."

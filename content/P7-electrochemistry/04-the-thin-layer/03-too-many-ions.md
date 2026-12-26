@@ -31,7 +31,7 @@ The border of a metal and salt water. Molecules of water stand at the metal. The
 :::
 
 It is a capacitor of the old kind. Its gap is 0.3 nm. With the permittivity of water, 78.4, it would have 230 µF/cm². With 20 µF/cm² in the books, something is off by a factor of ten. The gap cannot be so much wider. So the permittivity must be smaller. In a glass of water the molecules turn in the field, and that is where the 78 comes from. At the metal they are held and cannot turn freely (@fig:lay-water-that-cannot-turn). What is left is about 6 [@wikipediadoublelayer2026]:
-$$ C_\text{hard} = \frac{6 \times 8.854\times10^{-12}}{0.3\times10^{-9}} = \qty{0.18}{F/m^2} = 18\ \text{µF/cm}^2. $$ {#eq:lay-hard}
+$$ C_\text{hard} = \frac{6 \times \qty{8.854e-12}{}}{\qty{0.3e-9}{}} = \qty{0.18}{F/m^2} = 18\ \text{µF/cm}^2. $$ {#eq:lay-hard}
 
 ::: figure fig:lay-water-that-cannot-turn {fig=p7-04-water-that-cannot-turn width=1}
 Left: molecules in the middle of the water turn a little with the field, and their own fields weaken it. Right: molecules at the metal are held. They turn less, so the field stays strong.

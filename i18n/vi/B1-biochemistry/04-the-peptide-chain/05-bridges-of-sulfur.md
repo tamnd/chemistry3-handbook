@@ -1,7 +1,7 @@
 ---
 title: Những cây cầu lưu huỳnh
 source: content/B1-biochemistry/04-the-peptide-chain/05-bridges-of-sulfur.md
-source_hash: 21b35227
+source_hash: b37a08b1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Hai H ấy không bay đi mất. Một chất khác nhận chúng, và cuối c�
 **Liên kết disulfide** là liên kết S-S giữa hai nguyên tử lưu huỳnh của hai cysteine. Nó nối hai chỗ của một chuỗi, hoặc nối hai chuỗi. Nó dài khoảng 2,05 Å. Ta cũng gọi nó là *cây cầu*.
 :::
 
-Nó mạnh đến đâu? Kéo S rời khỏi S tốn khoảng 250 kJ/mol [@wikipediadisulfide2026]. Như vậy nó yếu hơn liên kết C-C với 330 kJ/mol, và mạnh gấp khoảng mười lần một liên kết hydrogen tốt. Nước ấm không mở được nó. Chỉ một phản ứng mới mở được liên kết S-S: phải có một chất khác mang electron đến.
+Nó mạnh đến đâu? Kéo S rời khỏi S tốn khoảng 250 kJ/mol [@wikipediadisulfide2026]. Như vậy nó yếu hơn liên kết C-C với 350 kJ/mol, và mạnh gấp khoảng mười lần một liên kết hydrogen tốt. Nước ấm không mở được nó. Chỉ một phản ứng mới mở được liên kết S-S: phải có một chất khác mang electron đến.
 
 ## Ba cây cầu trong insulin {#sec:pep-insulin}
 

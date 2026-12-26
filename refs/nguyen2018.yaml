@@ -1,0 +1,16 @@
+key: nguyen2018
+type: article
+authors: [M. N. Nguyen, A. Margaillan, Q. T. Pham, C. Bressy]
+title: "RAFT Polymerization of Tert-Butyldimethylsilyl Methacrylate: Kinetic Study and Determination of Rate Coefficients"
+journal: Polymers
+year: 2018
+volume: 10
+number: 2
+pages: "224"
+doi: 10.3390/polym10020224
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6414831/
+accessed: 2026-12-25
+open: true
+note: "The page was read. Licence CC BY 4.0. Table 1 has the conversion, the mass and the dispersity of six samples with a sulfur agent."
+uses:
+  M1/10: "Six measured masses of a controlled growth, against the masses that a count foretells."

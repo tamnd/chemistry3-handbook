@@ -64,14 +64,14 @@ The hexagon under six of its twelve kinds of moves. Marked atoms stay where they
 *Why may you use only six of the 24 moves?* The other moves carry the cloud to the same six atoms again. For the four rows of this set they give the same pattern three times more. The six turns are enough to tell these four rows from each other. In a smaller box two rows can become one, and then the shortcut would mix them.
 
 ::: figure fig:cmb-six-combinations {fig=f7-10-six-combinations width=1 interactive=six-combinations}
-The six combinations of benzene, with one color for each sign of the upper side. The gray lines are the places where the sign changes. Beside each picture stands its level.
+The six combinations of benzene, with one colour for each sign of the upper side. The grey lines are the places where the sign changes. Beside each picture stands its level.
 :::
 
 ## One, two, two, one {#sec:cmb-one-two-two-one}
 
-The rows give the shapes, and now a rule from outside gives the energies. Hückel's rule in its simplest form counts only neighbors in the ring. In Q1 it stands with its reasons and its limits (@law:huc-matrix). A cloud has the energy $\alpha$ when it stands by itself, and $\beta$, a negative number, for each neighbor that swings with it. For atom $k$ the rule reads: the sum of the two neighbors is $x$ times the number of the atom itself, and the energy is $\alpha + x\beta$.
+The rows give the shapes, and now a rule from outside gives the energies. Hückel's rule in its simplest form counts only neighbours in the ring. In Q1 it stands with its reasons and its limits (@law:huc-matrix). A cloud has the energy $\alpha$ when it stands by itself, and $\beta$, a negative number, for each neighbour that swings with it. For atom $k$ the rule reads: the sum of the two neighbours is $x$ times the number of the atom itself, and the energy is $\alpha + x\beta$.
 
-Try it. In (1, 1, 1, 1, 1, 1) each atom has two neighbors with 1, so $x = 2$. In (2, 1, −1, −2, −1, 1) atom 1 has 2, and its neighbors add up to $1 + 1 = 2$, so $x = 1$. Atom 2 has 1, and its neighbors give $2 - 1 = 1$, so $x = 1$ again. In (2, −1, −1, 2, −1, −1) atom 1 gives $-2 = -1\cdot2$, so $x = -1$. In the last row each atom sees two neighbors of the other sign, and $x = -2$.
+Try it. In (1, 1, 1, 1, 1, 1) each atom has two neighbours with 1, so $x = 2$. In (2, 1, −1, −2, −1, 1) atom 1 has 2, and its neighbours add up to $1 + 1 = 2$, so $x = 1$. Atom 2 has 1, and its neighbours give $2 - 1 = 1$, so $x = 1$ again. In (2, −1, −1, 2, −1, −1) atom 1 gives $-2 = -1\cdot2$, so $x = -1$. In the last row each atom sees two neighbours of the other sign, and $x = -2$.
 
 ::: figure fig:cmb-one-two-two-one {fig=f7-10-one-two-two-one width=1}
 The levels of benzene. The more often the sign changes round the ring, the higher the level. Six electrons fill the lower three orbitals.

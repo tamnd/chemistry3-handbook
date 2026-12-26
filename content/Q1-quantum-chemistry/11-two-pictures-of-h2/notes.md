@@ -28,7 +28,7 @@ The language of pairs lives in every drawing with lines. When a chemist moves an
 
 ## Where it goes
 
-Chapter 12 uses orbitals for dyes and rings, where a pair belongs to many atoms. Chapter 13 finds the best single determinant and calls its error by name. Chapter 14 adds configurations until nothing changes. The push between two closed molecules comes back in Volume Q7. The weights of drawings, resonance, are in Volumes P1 and O1.
+Chapter 12 uses orbitals for dyes and rings, where a pair belongs to many atoms. Chapter 13 finds the best single determinant and shows where it stops. Chapter 14 adds configurations until nothing changes. The push between two closed molecules comes back in Volume Q7. The weights of drawings, resonance, are in Volumes P1 and O1.
 
 ## Other books
 

@@ -1,0 +1,14 @@
+key: jencks1985
+type: article
+authors: [William P. Jencks]
+title: "A primer for the Bema Hapothle. An empirical approach to the characterization of changing transition-state structures"
+journal: "Chemical Reviews"
+volume: 85
+number: 6
+year: 1985
+pages: 511-527
+doi: 10.1021/cr00070a001
+open: false
+note: "We read the title only."
+uses:
+  O3/06: "The map as a tool for many kinds of reactions. Title only."

@@ -96,7 +96,7 @@ In the crystal $\ce{CuSO4.5H2O}$ the copper ions sit at two kinds of places. Eac
 
 (b) Compare them with the copper of @fig:brk-distances, which has 196.6, 208.6 and 220.0 pm. Which numbers are alike and which are not?
 
-(c) The two far neighbors are not water. Why is this crystal a worse witness for the theorem than the salts with six water molecules?
+(c) The two far neighbours are not water. Why is this crystal a worse witness for the theorem than the salts with six water molecules?
 
 (d) Another source gives 197 and 230 pm for copper with six water molecules, four short and two long [@wikipediametalaquo2026]. Compute the mean of the six.
 :::
@@ -148,7 +148,7 @@ In a long octahedron four ligands stand at the distance 4 and two at the distanc
 ::: exercise exr:brk-two-or-three-changed {level=2 kind=computation}
 In an octahedron some ligands are exchanged for others of one kind.
 
-(a) *Two* are changed. Either they stand opposite each other, or they are neighbors. Give the moves that are left and the number of ways for both cases.
+(a) *Two* are changed. Either they stand opposite each other, or they are neighbours. Give the moves that are left and the number of ways for both cases.
 
 (b) Test your numbers: how many ways are there to pick 2 places of 6?
 
@@ -178,7 +178,7 @@ An ion with the shape of a tetrahedron, with four equal atoms round a middle one
 
 (c) The half turn goes about $z$. In which rows are the arrows $x$, $y$ and $z$? How many infrared bands are allowed now?
 
-(d) The neighbors in the crystal pull only weakly at the ion. Where do you expect the bands to stand, and which ones do you expect to be faint?
+(d) The neighbours in the crystal pull only weakly at the ion. Where do you expect the bands to stand, and which ones do you expect to be faint?
 :::
 
 ::: exercise exr:brk-pencil-and-its-ring {level=3 kind=derivation}

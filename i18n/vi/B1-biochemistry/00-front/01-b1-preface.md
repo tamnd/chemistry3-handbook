@@ -1,12 +1,16 @@
 ---
 title: Lời nói đầu
 source: content/B1-biochemistry/00-front/01-b1-preface.md
-source_hash: 3d022171
+source_hash: 1d3db681
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn đập một quả trứng vào chảo. Phần trong suốt chảy như si-rô loãng. Vài phút sau, nó trắng và cứng lại, và làm nguội cách nào thì nó cũng không trong trở lại. Không ai cho thêm gì vào, và các nguyên tử của lòng trắng vẫn là những nguyên tử cũ. Mỗi phân tử lớn trong đó vẫn giữ nguyên các liên kết dọc theo chuỗi của mình. Cái đã thay đổi là hình dạng của các chuỗi, và cách chúng tác động lên nhau.
+Bạn đập một quả trứng vào chảo. Phần trong suốt chảy như si-rô loãng. Vài phút sau, nó trắng và cứng lại, và làm nguội cách nào thì nó cũng không trong trở lại. Không ai cho thêm gì vào, và các nguyên tử của lòng trắng vẫn là những nguyên tử cũ. Mỗi phân tử lớn trong đó vẫn giữ nguyên các liên kết dọc theo chuỗi của mình. Cái đã thay đổi là hình dạng của các chuỗi, và cách chúng tác động lên nhau (@fig:b1-one-egg).
+
+::: figure fig:b1-one-egg {fig=b1-00-one-egg width=1}
+Một quả trứng, trước khi nóng và sau khi nóng. Màu của chảo và của trứng là màu mà ta nhìn thấy. Những sợi trong hai thấu kính là dấu hiệu chỉ các chuỗi protein. Chúng ít hơn trong thật rất nhiều và không theo tỉ lệ.
+:::
 
 Cuốn sách này nói về những phân tử như thế. Cơ thể sống làm bằng chúng, và bánh mì, len, sữa, giấy cũng vậy. Môn này trông như chỉ dành cho những người thuộc được các danh sách dài: hai mươi amino acid, hàng trăm enzyme, hàng nghìn cái tên. Tập này bắt đầu từ đầu kia. Trước mỗi phân tử, nó hỏi ba câu. *Lực yếu nào giữ nó? Ở pH này nó mang điện tích gì? Nó làm việc nhanh đến đâu?* Câu trả lời thì bạn đã mang theo sẵn, vì đó là hoá học của Tập O1 và Tập P2.
 
@@ -43,4 +47,4 @@ Sách không có cách làm việc với vi khuẩn, virus, tế bào, máu hay 
 
 Một tác giả lập kế hoạch và dẫn dắt cuốn sách này. Các tác tử AI viết phần lớn lời văn, hình vẽ và chương trình, rồi những tác tử khác đọc và sửa từng chương. Bản tiếng Việt cũng do một tác tử AI viết, và hai tác tử khác đọc lại. Hình dạng của các protein lấy từ các tệp của Protein Data Bank, nơi những người đã đo chúng để lại cho mọi người dùng. Khoảng cách và góc trên các trang này được tính từ những tệp ấy. Con số nào lấy từ một bài báo thì có nguồn ở bên cạnh, và khi chúng tôi chỉ đọc được phần tóm tắt, lời văn nói rõ như thế.
 
-Có những việc chưa làm. Tập này còn là bản nháp, và các chương ra dần từng chương một. Chưa có người nào đọc nó từ trang đầu đến trang cuối. Chưa có người nào làm thử các bài thực hành ở nhà. Chưa có người nào được đào tạo về an toàn đọc các trang an toàn. Chưa có giáo viên nào xem các từ tiếng Việt. Nếu bạn làm một trong những việc ấy, hãy cho chúng tôi biết ở github.com/tamnd/chemistry3-handbook.
+Có những việc chưa làm. Tập này còn là bản nháp. Mười bốn chương đều đã viết xong, nhưng bản tiếng Việt ra dần từng chương một. Chưa có người nào đọc nó từ trang đầu đến trang cuối. Chưa có người nào làm thử các bài thực hành ở nhà. Chưa có người nào được đào tạo về an toàn đọc các trang an toàn. Chưa có giáo viên nào xem các từ tiếng Việt. Nếu bạn làm một trong những việc ấy, hãy cho chúng tôi biết ở github.com/tamnd/chemistry3-handbook.

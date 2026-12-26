@@ -1,5 +1,5 @@
 # F7, chapter 7. The twenty drawings of an octahedron with three red and three blue corners. The still picture is figs/F7/f7-07-three-and-three.py.
-# Red corners that are neighbors have a red line between them.
+# Red corners that are neighbours have a red line between them.
 uses: space
 inputs:
   - key: drawing

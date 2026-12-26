@@ -32,7 +32,7 @@ The enolate is flat at the alpha carbon, for the carbon atom is part of a double
 **How fast is the hand lost?** *Assume that one molecule in 100 gives its proton in each minute. That is a rate constant $k = \qty{0.010}{min^{-1}}$, a number for this example and not a measurement. When has the turning of the light fallen to one half?*
 
 *Solution.* Call the share of (*R*) molecules minus the share of (*S*) molecules the excess. At the start it is 1. Each molecule that becomes an enolate comes back as half *R* and half *S*, so it adds nothing to the excess any more. Only the molecules that have *never* been an enolate still count. Their share falls as $e^{-kt}$. The half-life is
-$$ t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{\qty{0.010}{min^{-1}}} = \qty{69}{min}. $$
+$$ t_{1/2} = \frac{\ln 2}{k} = \frac{\qty{0.693}{}}{\qty{0.010}{min^{-1}}} = \qty{69}{min}. $$
 
 *Check.* After 69 minutes half of the molecules have been an enolate at least one time, and they are 25 parts *R* and 25 parts *S*. The other 50 are still *R*. So there are 75 *R* and 25 *S*, the excess is 0.50, and the light turns half as much. Good.
 :::
