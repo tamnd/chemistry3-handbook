@@ -53,7 +53,7 @@ $$ f = \frac{1}{1 + \mathrm{e}^{\Delta\Delta G/RT}} \approx \mathrm{e}^{-\Delta\
 :::
 
 ::: figure fig:dhm-price-and-share {fig=b3-02-price-and-share interactive=slide-the-price width=1}
-The share of errors against the price of the wrong pair, on a logarithmic axis. The band shows what a wrong pair inside a helix costs. The marks at the bottom are what cells reach. On the screen you change the price and watch 200 places being filled.
+The share of errors against the price of the wrong pair, on a logarithmic axis. The band shows what a wrong pair inside a helix costs. The mark at the bottom is what a cell of *E. coli* reaches. On the screen you change the price and watch 200 places being filled.
 :::
 
 Now look at @fig:dhm-price-and-share and think of a text with a few million letters. One error in 59 letters makes it useless after one copy. A cell of *E. coli* has 4.6 million pairs, and it makes one lasting error in about 1000 generations [@niccum2018]. This is far less than one in a thousand million letters. To get even that from pairing in equilibrium, a wrong pair would have to cost 53 kJ/mol. No wrong pair does.
