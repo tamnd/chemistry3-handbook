@@ -59,7 +59,7 @@ In the second one we divided by $s$. This turns water into "what the air would h
 4. Add the two lines. The concentration at the boundary drops out.
 :::
 
-This is the wall with two layers from Chapter 3, with one new thing in it. You may not subtract $c_\mathrm{w}$ from $c_\mathrm{g}$. They are not in the same currency. First change the money, with the rate $s$, and then subtract.
+This is the wall with two layers from @sec:cdc-series, with one new thing in it. You may not subtract $c_\mathrm{w}$ from $c_\mathrm{g}$. They are not in the same currency. First change the money, with the rate $s$, and then subtract.
 
 ## Which side holds back? {#sec:mfx-who-holds-back}
 

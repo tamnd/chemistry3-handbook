@@ -48,7 +48,7 @@ The answers are these. In question 1 two molecules more stay in each second, and
 
 ## Where this chapter stands
 
-Chapter 1 counted walkers and found Fick's law for a thin mixture that stands still. Chapter 2 has the same kind of law for momentum, and Chapter 3 for heat. Here molecules come back, and they do two things that heat cannot do. They are themselves the stuff of the gas, so their walk can set the whole gas in motion. And at the boundary of two phases their concentration jumps. Chapter 5 then asks how thick a layer of still air is, when nobody has built one.
+Chapter 1 counted walkers and found Fick's law for a thin mixture that stands still. Newton's law (@law:vsc-newton) is of the same kind for momentum, and Fourier's law (@law:cdc-fourier) for heat. Here molecules come back, and they do two things that heat cannot do. They are themselves the stuff of the gas, so their walk can set the whole gas in motion. And at the boundary of two phases their concentration jumps. Chapter 5 then asks how thick a layer of still air is, when nobody has built one.
 
 ## Predict
 

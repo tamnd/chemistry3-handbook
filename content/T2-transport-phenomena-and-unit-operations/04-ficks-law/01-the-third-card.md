@@ -12,8 +12,8 @@ Each card has four entries: *what* crosses the slice, *which slope* belongs to i
 Three cards of one size. Momentum, heat and molecules cross the same slice, each down its own slope. Only the names change.
 :::
 
-- *Newton's card.* A fast layer of a fluid pulls the slow layer beside it. What crosses is momentum, down the slope of the speed. The number is the viscosity (Chapter 2).
-- *Fourier's card.* What crosses is heat, down the slope of the temperature. The number is the thermal conductivity (Chapter 3).
+- *Newton's card.* A fast layer of a fluid pulls the slow layer beside it. What crosses is momentum, down the slope of the speed. The number is the viscosity (@law:vsc-newton).
+- *Fourier's card.* What crosses is heat, down the slope of the temperature. The number is the thermal conductivity (@law:cdc-fourier).
 - *Fick's card.* What crosses are molecules, down the slope of their concentration. The number is the diffusion coefficient $D$ (@law:stw-fick).
 
 Is this only a nice picture, or is there more in it? Test it with numbers. Bring the three coefficients to one unit. The viscosity divided by the density, the thermal conductivity divided by the heat capacity of a cubic metre, and $D$ all have the unit m²/s. So each of them has a clock.

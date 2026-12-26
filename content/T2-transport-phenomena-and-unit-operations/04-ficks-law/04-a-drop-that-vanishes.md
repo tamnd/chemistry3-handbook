@@ -101,13 +101,13 @@ Now the opening question has an answer. The two drops on the leaf are 1 mm and 2
 ::: example ex:mfx-fall (Does the drop reach the floor?)
 Drops of 0.1 mm and of 10 µm leave a mouth or a spray bottle 2 m above the floor, at 20 °C and 50 percent. Which of them arrives?
 
-*The fall.* A small ball in air falls with a steady speed, $v = \rho g d^2/18\eta$ [@wikipediastokeslaw2026]. Air has the viscosity $\eta$ = 1.8 × 10⁻⁵ Pa s [@wikipediaviscosity2026]. For 0.1 mm
+*The fall.* A small ball in air falls with a steady speed, $v = \rho g d^2/18\eta$ (@law:vsc-stokes) [@wikipediastokeslaw2026]. Air has the viscosity $\eta$ = 1.8 × 10⁻⁵ Pa s [@wikipediaviscosity2026]. For 0.1 mm
 $$ v = \frac{998\times9.81\times(10^{-4})^2}{18\times1.8\times10^{-5}} = \qty{0.30}{m/s} , $$
 and 2 m take about 7 s. The cold drop lives 18 s. So it arrives, smaller than it was.
 
 *The small one.* A tenth of the size means a hundredth of the speed: 3 mm/s, or 11 minutes for 2 m. It lives 0.2 s. In this time it falls by less than a millimetre.
 
-*Look back.* The time to fall goes with one over the square of the size, and the life goes with the square. So the two curves cross steeply (@fig:mfx-fall-or-vanish). So the border between "arrives" and "never arrives" is sharp, and it lies near a tenth of a millimetre.
+*Look back.* The time to fall goes with one over the square of the size, and the life goes with the square. So the two curves cross steeply (@fig:mfx-fall-or-vanish). The border between "arrives" and "never arrives" is sharp, and it lies near a tenth of a millimetre.
 :::
 
 ::: figure fig:mfx-fall-or-vanish {fig=t2-04-fall-or-vanish width=1}

@@ -26,7 +26,7 @@ A **still film** is a layer of a fluid in which nothing flows, and which is so t
 $$ J = \frac{D\,(c_1 - c_2)}{\delta} = \frac{c_1 - c_2}{\delta/D} . $$ {#eq:mfx-film}
 :::
 
-Read the last form as you read a wall in Chapter 3. Above the line stands the difference that drives. Below it stands a *resistance*, $\delta/D$. It has the unit s/m. A film of air of 1 mm has $10^{-3}/(2.4\times10^{-5}) = 42$ s/m for water vapour. Two films in a row have the sum of both.
+Read the last form as you read a wall in @sec:cdc-resistance. Above the line stands the difference that drives. Below it stands a *resistance*, $\delta/D$. It has the unit s/m. A film of air of 1 mm has $10^{-3}/(2.4\times10^{-5}) = 42$ s/m for water vapour. Two films in a row have the sum of both.
 
 ::: figure fig:mfx-half-the-film {fig=t2-04-half-the-film width=1}
 Half the film, twice the flux. The two sides have the same concentrations, and only the way between them has changed.
