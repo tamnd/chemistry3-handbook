@@ -27,7 +27,7 @@ Good authors argued about how to say it [@robergs2004; @boning2005; @robergs2021
 :::
 
 ::: misconception mis:fer-pain-two-days-later (The ache two days after a run is lactic acid)
-In 1983 a group let people run on a level track and downhill. The runners on the level had more lactic acid in the blood, and they had no sore muscles afterwards. Those who ran downhill had no more of it than before, and *they* were sore [@schwane1983]. We could read only the summary of the paper. Its result is enough against the idea: in this test the acid and the ache did not go together.
+In 1983 a group let people run on a level track and downhill. The runners on the level had more lactic acid in the blood, and they had no sore muscles afterwards. Those who ran downhill had no more of it than before, and *they* were sore [@schwane1983]. We could read only the summary of the paper. Its result is enough against the idea: in this test the acid and the ache did not go together. The lactate itself does not wait in the muscle. It goes into the blood, and most of it is burned, as @sec:fer-it-travels shows.
 
 The true cause of the ache belongs in a book about muscles. This page gives no advice on training.
 :::

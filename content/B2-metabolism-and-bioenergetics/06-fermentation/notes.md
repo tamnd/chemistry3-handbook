@@ -26,11 +26,11 @@ A class will ask about drinks and about sport. The book gives no way to make a d
 
 ## Our numbers {#sec:fer-our-numbers}
 
-- **−74.0 and −25.1 kJ/mol** are the standard values at pH 7 and 25 °C that the volume uses for glycolysis and for the step to lactate. Other books have values that differ by one or two kJ/mol.
-- **2883 kJ/mol** is the Gibbs energy of glucose with oxygen that the volume uses. The value for ethanol, about 1326 kJ/mol, is computed on our side from the heat of combustion of 1367 kJ/mol in the NIST WebBook [@nistethanol2026] and from standard entropies. We took liquid ethanol. In water the value is a little different.
-- **30 ATP** is the number of Chapter 11 for good conditions. Yeast has fewer.
-- **Yeasts with air** are from one study [@malina2021]. We read it in parts.
-- **Lactate in the blood** and the share that is burned are from a review [@brooks2020]. Its author has argued for this view himself for a long time. We read it in parts.
+- The values −74.0 and −25.1 kJ/mol are the standard values at pH 7 and 25 °C that the volume uses for glycolysis and for the step to lactate. Other books have values that differ by one or two kJ/mol.
+- The value 2883 kJ/mol is the Gibbs energy of glucose with oxygen that the volume uses. The value for ethanol, about 1326 kJ/mol, is computed on our side from the heat of combustion of 1367 kJ/mol in the NIST WebBook [@nistethanol2026] and from standard entropies. We took liquid ethanol. In water the value is a little different.
+- The number of 30 ATP is the one of Chapter 11 for good conditions. Yeast has fewer.
+- The data on yeasts with air are from one study [@malina2021]. We read it in parts.
+- The lactate in the blood and the share that is burned are from a review [@brooks2020]. Its author has argued for this view himself for a long time. We read it in parts.
 - **Invented:** the muscle with 0.5 mmol of NAD⁺, the four cells with ten trays, the three cells of @fig:fer-check-work, the foam and the masses, the three fermentations of the data lab, and the red cell of @exr:fer-trays-per-day.
 
 ## One open question
