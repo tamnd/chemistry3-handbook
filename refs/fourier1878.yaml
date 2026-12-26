@@ -1,0 +1,12 @@
+key: fourier1878
+type: book
+authors: [Joseph Fourier]
+title: "The Analytical Theory of Heat"
+publisher: Cambridge University Press
+year: 1878
+url: https://archive.org/stream/analyticaltheory00fourrich/analyticaltheory00fourrich_djvu.txt
+accessed: 2026-12-26
+open: true
+note: "The English translation by Alexander Freeman of the book of 1822. In articles 107 to 110 a metal ring is heated at several places, and thermometers at equal distances test the theory. A note of the translator says that Fourier found the two constants of cast iron with a ring and a sphere. We read these pages in the text that a machine made from the scan, and not the whole book."
+uses:
+  T2/03: "The metal ring with which Fourier tested his law."

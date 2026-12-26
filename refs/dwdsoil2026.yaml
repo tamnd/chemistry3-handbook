@@ -1,0 +1,11 @@
+key: dwdsoil2026
+type: web
+title: "Climate Data Center: hourly station observations of soil temperature for Germany"
+publisher: Deutscher Wetterdienst
+year: 2026
+url: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/soil_temperature/recent/
+accessed: 2026-12-26
+open: true
+note: "The archive of the station 3987 (Potsdam) with the depths 5, 10, 20, 50 and 100 cm, and the description of the data. The hours are in UTC. The control of the rows in the recent folder is not finished. Licence CC BY 4.0."
+uses:
+  T2/03: "The hours of 3 August 2026 and the means of the months from December 2025 to November 2026, in data/T2/soil-temperatures."

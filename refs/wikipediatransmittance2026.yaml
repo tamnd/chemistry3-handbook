@@ -1,0 +1,11 @@
+key: wikipediatransmittance2026
+type: web
+title: "Thermal transmittance"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Thermal_transmittance
+accessed: 2026-12-26
+open: true
+note: "A worked wall has 0.13 m2 K/W for the air at the inner side and 0.04 at the outer side. A window with one pane has 5.7 W/(m2 K), and with two panes and the frame 3.3. We did not open the standards that the page cites. The year is the year of reading."
+uses:
+  T2/03: "The resistance of the air on both sides of a wall, and one pane as a check."
