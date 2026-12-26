@@ -1,0 +1,54 @@
+# B2, chapter 10, section 3. Two rounds of Q at Complex III, step by step. The picture shows who has which electron, and not how the molecules move.
+# The still picture is figs/B2/b2-10-q-goes-round.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: out
+    label: {en: "H⁺ let go outside", vi: "H⁺ thả ra phía ngoài"}
+    digits: 0
+  - key: taken
+    label: {en: "H⁺ taken from inside", vi: "H⁺ lấy từ phía trong"}
+    digits: 0
+  - key: cyt
+    label: {en: "Loaded cytochromes <i>c</i>", vi: "Số cytochrome <i>c</i> đã nạp"}
+    digits: 0
+  - key: used
+    label: {en: "QH₂ used up, net", vi: "QH₂ đã dùng, tính ròng"}
+    digits: 0
+say:
+  start:
+    en: "The machine is ready. An empty Q sits at the inner place."
+    vi: "Cỗ máy đã sẵn sàng. Một Q rỗng nằm ở chỗ phía trong."
+  comes:
+    en: "First round. A full QH₂ arrives at the outer place, with two electrons and two H⁺."
+    vi: "Vòng thứ nhất. Một QH₂ đầy đến chỗ phía ngoài, mang hai electron và hai H⁺."
+  splits:
+    en: "Two H⁺ go outside. One electron goes to a cytochrome c."
+    vi: "Hai H⁺ đi ra ngoài. Một electron sang cytochrome c."
+  crosses:
+    en: "The other electron crosses the wall. The Q at the inner place takes it and waits, half loaded."
+    vi: "Electron kia đi xuyên qua màng. Q ở chỗ phía trong nhận nó và chờ, mới nạp một nửa."
+  second:
+    en: "Second round. Another full QH₂ arrives at the outer place."
+    vi: "Vòng thứ hai. Một QH₂ đầy khác đến chỗ phía ngoài."
+  again:
+    en: "Again two H⁺ go outside, and one electron goes to a second cytochrome c."
+    vi: "Lại hai H⁺ đi ra ngoài, và một electron sang cytochrome c thứ hai."
+  full:
+    en: "The waiting Q gets its second electron and takes two H⁺ from inside. One full QH₂ is back. So only one was used, and four H⁺ stand outside."
+    vi: "Q đang chờ nhận electron thứ hai và lấy hai H⁺ từ phía trong. Một QH₂ đầy đã trở lại. Vậy chỉ dùng mất một, và bốn H⁺ đứng ở ngoài."
+# Counted by hand from the sum of the text: QH2 + 2 cyt c + 2 H+ inside give Q + 2 cyt c + 4 H+ outside.
+checks:
+  - in: {step: 0}
+    out: {out: 0, taken: 0, cyt: 0, used: 0, say: start}
+  - in: {step: 3}
+    out: {out: 2, taken: 0, cyt: 1, used: 1, say: crosses}
+  - in: {step: 5}
+    out: {out: 4, taken: 0, cyt: 2, used: 2, say: again}
+  - in: {step: 6}
+    out: {out: 4, taken: 2, cyt: 2, used: 1, say: full}
