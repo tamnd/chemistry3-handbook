@@ -59,7 +59,7 @@ $$ \frac{R\,T_0^2}{\Delta H} = \frac{8.314 \times 395.52^2}{18{,}000} = 72.3\ \t
 :::
 
 ::: figure fig:pik-hill-of-melting {fig=a3-14-hill-of-melting width=1 interactive=add-an-impurity}
-Hills computed from @eq:pik-half-melted for benzoic acid with 0.2 and 1 percent of strangers, a model with a perfect oven. The heat below 380 K is left out. In the web book you choose the share yourself.
+Hills computed from @eq:pik-half-melted for benzoic acid with 0.2 and 1 percent of strangers, a model with a perfect oven. The heat below 388 K is left out. In the web book you choose the share yourself.
 :::
 
 So a hill can be read backwards. Measure the temperature at several shares $F$, draw it against $1/F$, and you get a straight line. Its slope gives $x$, and its start at $1/F = 0$ gives $T_0$. You need the heat of melting for this, but no weighed standard of the stranger. That is rare in this volume.

@@ -53,7 +53,7 @@ A house has old pipes, and its tap water leaves brown stains. How much iron is i
 A row that cannot see so small an amount goes out at question 4. @fig:pik-amount-against-instrument gives a rough picture of where each instrument works.
 
 ::: figure fig:pik-amount-against-instrument {fig=a3-14-amount-against-instrument width=1}
-From a whole to a billionth of it. The bars are a rough guide of the writer and not a measurement. The dots are limits with a source: copper in a flame, in a hot tube and in a plasma, and caffeine in a liquid column.
+From a whole to a billionth of it. The bars are a rough guide of the writer and not a measurement. The dots are amounts with a source: copper that gives a good reading in a flame and in a hot tube, and the limits for copper in a plasma and for caffeine in a liquid column.
 :::
 
 Take two lessons from the picture. The bars are long. Most instruments work over a factor of a thousand or more, so your sample is seldom at an end. And there is much room at the *left*, where the amounts are large. A metal of 25 percent nickel or a salt with 1 percent of water does not need a machine that finds a billionth. Such a machine is even a bad choice there. Its sample must be thinned a million times, and each step brings an error.
