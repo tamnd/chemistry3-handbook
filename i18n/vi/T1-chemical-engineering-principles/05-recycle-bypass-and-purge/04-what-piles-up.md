@@ -1,7 +1,7 @@
 ---
 title: Thứ gì tích lại
 source: content/T1-chemical-engineering-principles/05-recycle-bypass-and-purge/04-what-piles-up.md
-source_hash: 7eeac3f7
+source_hash: c526028b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -68,10 +68,14 @@ Cùng một vòng, khi không có dòng xả và khi có một dòng xả lấy 
 
 Vì sao đường thứ hai trong @fig:rec-purge-opens lại cong? Lúc đầu có ít argon, nên argon đi ra cũng ít, và mỗi vòng lượng argon tăng gần 1 mol. Càng có nhiều thì càng ra nhiều. Đến cuối, 1 phần trong 40 của lượng argon đúng bằng 1 mol đi vào. Lúc ấy có 40 mol, và cứ giữ như thế. *Đây* mới là thứ đẩy ngược lại.
 
-::: theorem thm:rec-inert (Thứ không phản ứng thì ra theo dòng xả) {lean="none: bài áp dụng phép cân bằng của một chất, tích lại = vào - ra + tạo ra - tiêu hao, cho đường bao quanh nhà máy"}
+::: theorem thm:rec-inert (Thứ không phản ứng thì ra theo dòng xả)
 Một vòng tuần hoàn ở trạng thái dừng và có dòng xả lớn hơn 0. Một chất đi vào cùng nguyên liệu, không phản ứng và không có trong sản phẩm. Khi đó toàn bộ chất ấy đi ra theo dòng xả, và
 $$ \text{dòng xả} = \frac{\text{lượng chất ấy trong nguyên liệu}}{\text{phần của nó trong dòng xả}} . $$ {#eq:rec-inert}
 Không có dòng xả thì vòng không có trạng thái dừng đối với chất này.
+:::
+
+::: lean thm:rec-inert
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra thương ở @eq:rec-inert. Nó cũng theo dõi một vòng tuần hoàn từ vòng này sang vòng khác. Nếu ở mỗi vòng, một phần cố định của lượng đang có ra đi, thì vòng có đúng một lượng dừng với mỗi phần khác không, và không có lượng dừng nào khi phần ấy bằng không. Không có dòng xả thì chất ấy tăng thêm cùng một lượng ở mỗi vòng và vượt qua mọi giới hạn. Việc chất ấy không có lối ra nào khác thì đưa vào làm giả thiết.
 :::
 
 Trong vòng của ta, đó là $1{,}00/0{,}10 = 10{,}0$ mol, bước đầu tiên trong chín bước. Trong nhà máy đường, đó là hàng "chất khác": 1 t đi vào, và nó chiếm một phần tư của mật rỉ, nên có 4 t mật rỉ. Cũng phép tính ấy dùng được cho argon, cho chất bẩn và cho muối.

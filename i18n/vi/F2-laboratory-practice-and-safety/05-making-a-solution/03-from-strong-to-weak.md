@@ -66,7 +66,7 @@ Còn chút thừa trong cốc, 3 mL dung dịch còn tốt? Đổ trở lại ch
 
 Bây giờ ta đi xuống thấp hơn nữa. Bạn muốn 0,000150 mol/L, loãng hơn dung dịch gốc một nghìn lần. Nếu làm một bước thì bạn phải cho 0,1 mL vào bình 100 mL. Đó là hai giọt, và chẳng có pipette nào bạn đã gặp làm tốt việc ấy.
 
-Vậy hãy đi ba bước, mỗi bước lấy 10,00 mL pha thành 100,0 mL. Bình mới trở thành dung dịch gốc của bình sau, như trong @fig:mak-three-in-a-row. Các nồng độ là 0,150; 0,0150; 0,00150 và 0,000150 mol/L. Quy tắc chung có trong Tập P2, @eq:sol-serial.
+Vậy hãy đi ba bước, mỗi bước lấy 10,00 mL pha thành 100,0 mL. Bình mới trở thành dung dịch gốc của bình sau, như trong @fig:mak-three-in-a-row. Các nồng độ là 0,150; 0,0150; 0,00150 và 0,000150 mol/L. Quy tắc chung có trong @eq:sol-serial.
 
 ::: figure fig:mak-three-in-a-row {fig=f2-05-three-in-a-row width=1}
 Một dung dịch gốc và ba chiếc bình. Bình nào cũng là dung dịch gốc của bình kế tiếp. Các hộp to bằng nhau, và các chấm thay cho muối ở trong đó. Với dung dịch cuối cùng, bạn cần mười hộp mới gặp được một chấm.

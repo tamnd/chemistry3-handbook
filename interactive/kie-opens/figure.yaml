@@ -1,0 +1,51 @@
+# O3, chapter 8. A carbon atom with four neighbours and one with three, turned by hand. The hydrogen atom swings up and down. With the same energy the
+# width of a swing goes with 1/wavenumber: 14 degrees at 1,350 cm⁻¹ and 23.6 degrees at 800 cm⁻¹. The 14 degrees are chosen for the picture. The still
+# picture is figs/O3/o3-08-carbon-opens.py.
+uses: space
+inputs:
+  - key: push
+    label: {en: "Swing of the hydrogen atom, percent", vi: "Dao động của nguyên tử hydrogen, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 60
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: four
+    label: {en: "Four neighbours: H is pushed by", vi: "Bốn nhóm bên cạnh: H bị đẩy đi"}
+    unit: "°"
+    digits: 1
+  - key: three
+    label: {en: "Three neighbours: H is pushed by", vi: "Ba nhóm bên cạnh: H bị đẩy đi"}
+    unit: "°"
+    digits: 1
+say:
+  rest:
+    en: "Both hydrogen atoms are at rest. Turn the molecules: on the right there is room above and below the plane."
+    vi: "Cả hai nguyên tử hydrogen đứng yên. Hãy xoay các phân tử: ở bên phải có chỗ trống ở trên và ở dưới mặt phẳng."
+  up:
+    en: "The hydrogen atoms swing up. With the same energy the soft bend goes 1.7 times as far."
+    vi: "Các nguyên tử hydrogen dao động lên trên. Với cùng năng lượng, dao động uốn mềm đi xa gấp 1,7 lần."
+  down:
+    en: "The hydrogen atoms swing down. With the same energy the soft bend goes 1.7 times as far."
+    vi: "Các nguyên tử hydrogen dao động xuống dưới. Với cùng năng lượng, dao động uốn mềm đi xa gấp 1,7 lần."
+checks:
+  - in: {push: 60, turn: -20, tilt: 15}
+    out: {four: 8.4, three: 14.175, say: up}
+  - in: {push: 0, turn: -20, tilt: 15}
+    out: {four: 0, three: 0, say: rest}
+  - in: {push: 100, turn: 0, tilt: 0}
+    out: {four: 14, three: 23.625, say: up}
+  - in: {push: -100, turn: 90, tilt: 90}
+    out: {four: -14, three: -23.625, say: down}

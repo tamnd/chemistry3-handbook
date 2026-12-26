@@ -18,7 +18,7 @@ Muốn so sánh cho công bằng, người ta chia độ hấp thụ cho lượn
 Sáu dải trên một thang đo. Từ vạch này sang vạch kế tiếp, độ mạnh tăng mười lần. Các ô bên dưới cho khoảng thường gặp của bốn loại dải, và ranh giới của chúng không rõ nét [@haas2025].
 :::
 
-@fig:hue-strength phải dùng thang tăng mười lần một, nếu không thì phần lớn các điểm sẽ nằm sát số không. Bên trái là manganese(II) với nước, 0,037 [@xu2025]. Bên phải là chromate, 4800 [@nbs1955]. Hai số hơn kém nhau 130 000 lần. Cả hai đều là ion của những kim loại đứng cạnh nhau trong bảng tuần hoàn, và cả hai đều có oxygen vây quanh.
+@fig:hue-strength phải dùng thang tăng mười lần một, nếu không thì phần lớn các điểm sẽ nằm sát số 0. Bên trái là manganese(II) với nước, 0,037 [@xu2025]. Bên phải là chromate, 4800 [@nbs1955]. Hai số hơn kém nhau 130 000 lần. Cả hai đều là ion của những kim loại đứng cạnh nhau trong bảng tuần hoàn, và cả hai đều có oxygen vây quanh.
 
 0,037 nghĩa là gì? Hãy tưởng tượng một ống dài 10 cm chứa dung dịch có một mol manganese(II) trong mỗi lít. Khi đó, ở đỉnh của dải lớn nhất, độ hấp thụ là 0,37, và 43 % thứ ánh sáng ấy vẫn đi qua được. Với mắt ta, một dung dịch như thế gần như là nước. Còn với chromate thì chỉ một phần nghìn mol trong một lít, ở lớp dày 1 cm, đã chỉ cho một trong 60 000 gói đi qua.
 

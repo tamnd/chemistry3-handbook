@@ -1,7 +1,7 @@
 ---
 title: Sóng trong hộp
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/index.md
-source_hash: e06ab67e
+source_hash: f77257d5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Học xong chương này, bạn có thể:
 2. Hàm số $\sin(3x)$ có đạo hàm cấp hai. Đó là hàm nào, và ở đỉnh một ngọn đồi thì nó mang dấu gì?
 3. Diện tích dưới đường $\sin^2 x$ từ 0 đến $\pi$ bằng bao nhiêu?
 
-Đây là câu trả lời. Ở câu 1, ba nửa sóng dài 60 cm, nên bước sóng là 40 cm (@eq:orb-half-waves trong P1). Ở câu 2, đó là $-9\sin(3x)$. Ở đỉnh đồi nó âm, vì ở đó đường cong quay xuống (@eq:slo-second trong F1). Ở câu 3, đáp số là $\pi/2$. Bình phương của sin lúc trên một nửa, lúc dưới một nửa, hai bên bằng nhau, nên độ cao trung bình của nó là một nửa. Nếu câu 2 làm bạn lúng túng, hãy đọc lại @sec:slo-bend trong F1. Cả chương này sống nhờ một ý tưởng ấy.
+Đây là câu trả lời. Ở câu 1, ba nửa sóng dài 60 cm, nên bước sóng là 40 cm (@eq:orb-half-waves). Ở câu 2, đó là $-9\sin(3x)$. Ở đỉnh đồi nó âm, vì ở đó đường cong quay xuống (@eq:slo-second). Ở câu 3, đáp số là $\pi/2$. Bình phương của sin lúc trên một nửa, lúc dưới một nửa, hai bên bằng nhau, nên độ cao trung bình của nó là một nửa. Nếu câu 2 làm bạn lúng túng, hãy đọc lại @sec:slo-bend. Cả chương này sống nhờ một ý tưởng ấy.
 
 ## Dự đoán
 

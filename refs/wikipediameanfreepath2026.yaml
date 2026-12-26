@@ -9,3 +9,4 @@ open: true
 note: "Read in part, version 1378457484. The table of the way between two hits in air: 68 nm at normal pressure, and how it grows when the pressure falls. The papers that the page cites were not opened."
 uses:
   A3/10: "The way between two hits in air."
+  T2/01: "The way between two hits in air."

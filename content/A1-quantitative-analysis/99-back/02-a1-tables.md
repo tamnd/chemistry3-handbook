@@ -56,7 +56,7 @@ Multiply $K$ by the share, and you have the conditional constant (@sec:edt-condi
 
 ## Potentials {#sec:a1-table-potentials}
 
-They are counted against the hydrogen electrode, at 25 °C. The long ladder is in Volume P2, in @sec:ele-ladder-in-numbers.
+They are counted against the hydrogen electrode, at 25 °C. The long ladder is in @sec:ele-ladder-in-numbers.
 
 | Takes electrons and becomes | Potential, V | For which solution |
 | --- | --: | --- |
