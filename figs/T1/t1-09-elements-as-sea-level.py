@@ -19,7 +19,7 @@ def way(c):
         words(c, 1.25, y(v), str(v).replace("-", "−"), pos="left", gap=1.5)
     words(c, 1.6, y(0) + 0.3, "the elements: H₂, N₂, O₂, C (graphite)", pos="right", colour=WATER)
     things = (("ammonia", -45.90, "−46"), ("methane", -74.87, "−75"), ("propane", -104.7, "−105"), ("carbon monoxide", -110.53, "−111"),
-              ("water vapour", -241.83, "−242"), ("liquid water", -285.83, "−286"), ("carbon dioxide", -393.52, "−394"),
+              ("water vapour", -241.83, "−242"), ("liquid water{}", -285.83, "−286"), ("carbon dioxide", -393.52, "−394"),
               ("ethyne", 227, "+227"))
     for k, (name, v, t) in enumerate(things):
         x = 2.3 + 1.45 * k

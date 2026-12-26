@@ -1,0 +1,5 @@
+"Time, min": "Thời gian, phút"
+"Flow, L/min": "Lưu lượng, L/phút"
+"in": "vào"
+"out": "ra"
+"Two flows in litres a minute against the time from 0 to 40 minutes. The inflow is flat at 10. The outflow grows evenly from 0 to 20 and crosses the inflow at 20 minutes.": "Hai dòng, tính bằng lít một phút, theo thời gian từ 0 đến 40 phút. Dòng vào nằm ngang ở 10. Dòng ra tăng đều từ 0 đến 20 và cắt dòng vào lúc 20 phút."

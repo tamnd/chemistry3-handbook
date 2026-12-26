@@ -29,26 +29,26 @@ A young reader does this lab with an adult.
 1. Roll a ball of clay, about 2.5 cm wide. Cut each straw into two halves of about 8 cm.
 2. Make two marks with the pen on each half, at 3.75 cm and at 5.75 cm from the same end. Write a number from 1 to 6 near the other end.
 3. Roll six small balls of clay, about 1.5 cm wide. Push one on each half, so that it covers the outer mark.
-4. Press the halves into the ball, each about 1 cm deep, with the marked end inside. Put 1 and 6 up and down, 2 and 5 toward you and away from you, 3 and 4 right and left. Any two neighbors stand at a right angle. "Up" and "down" are only names: on the table the model rests on three straws.
+4. Press the halves into the ball, each about 1 cm deep, with the marked end inside. Put 1 and 6 up and down, 2 and 5 toward you and away from you, 3 and 4 right and left. Any two neighbours stand at a right angle. "Up" and "down" are only names: on the table the model rests on three straws.
 
 The small balls are the ligands. The middle of each one is now about 6 cm from the middle of the ball.
 
 **Measure the regular one.**
 
-5. Two small balls that do not lie opposite each other are neighbors. There are twelve such pairs. Measure from the middle of one small ball to the middle of the other. Write the twelve lengths down, each to half a centimeter.
+5. Two small balls that do not lie opposite each other are neighbours. There are twelve such pairs. Measure from the middle of one small ball to the middle of the other. Write the twelve lengths down, each to half a centimeter.
 
 **Take moves away.**
 
 6. Turn small balls 1 and 6 a little while you push them in, until they cover the inner marks. They are now 4 cm from the middle. Measure the twelve lengths again, and sort them into heaps of equal ones.
 7. Which moves are left? In how many other ways could you have pushed in two opposite small balls? Write both numbers down.
-8. Push all small balls back to the outer marks. Do the same for one small ball, then for two neighbors, then for three small balls that belong to one face.
+8. Push all small balls back to the outer marks. Do the same for one small ball, then for two neighbours, then for three small balls that belong to one face.
 
 | Small balls pushed in | twelve lengths, in heaps | moves left | ways |
 | ---------------- | ------------------------ | ---------- | ------ |
 | none | | 48 | 1 |
 | two opposite ones | | | |
 | one | | | |
-| two neighbors | | | |
+| two neighbours | | | |
 | three of one face | | | |
 
 9. Multiply the last two numbers in each line.
@@ -59,14 +59,14 @@ The small balls are the ligands. The middle of each one is now about 6 cm from t
 One half straw with its two marks, the model with all small balls outside, and the model with the small balls 1 and 6 pushed in.
 :::
 
-**What you should find.** The middle of the ball and two neighbors make a triangle with a right angle. So the length between two neighbors is the root of the sum of two squares. There are three lengths: $\sqrt{6^2 + 6^2} = 8.5$ cm, $\sqrt{6^2 + 4^2} = 7.2$ cm and $\sqrt{4^2 + 4^2} = 5.7$ cm.
+**What you should find.** The middle of the ball and two neighbours make a triangle with a right angle. So the length between two neighbours is the root of the sum of two squares. There are three lengths: $\sqrt{6^2 + 6^2} = 8.5$ cm, $\sqrt{6^2 + 4^2} = 7.2$ cm and $\sqrt{4^2 + 4^2} = 5.7$ cm.
 
 | Small balls pushed in | twelve lengths, in heaps | moves left | ways |
 | ---------------- | ------------------------ | ---------- | ------ |
 | none | 12 of 8.5 cm | 48 | 1 |
 | two opposite ones | 8 of 7.2 cm, 4 of 8.5 cm | 16 | 3 |
 | one | 4 of 7.2 cm, 8 of 8.5 cm | 8 | 6 |
-| two neighbors | 1 of 5.7 cm, 6 of 7.2 cm, 5 of 8.5 cm | 4 | 12 |
+| two neighbours | 1 of 5.7 cm, 6 of 7.2 cm, 5 of 8.5 cm | 4 | 12 |
 | three of one face | 3 of 5.7 cm, 6 of 7.2 cm, 3 of 8.5 cm | 6 | 8 |
 
 The product is 48 in each line. This is @prop:brk-number-of-ways.

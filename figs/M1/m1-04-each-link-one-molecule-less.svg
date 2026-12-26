@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure m1-04-each-link-one-molecule-less from figs/M1/m1-04-each-link-one-molecule-less.py, function less; fig:stg-each-link-one-molecule-less -->
-<metadata id="m3-figure">{"name": "m1-04-each-link-one-molecule-less", "source": "figs/M1/m1-04-each-link-one-molecule-less.py", "function": "less", "labels": ["fig:stg-each-link-one-molecule-less"], "sha256": "cb766c1113505d614c4f467cead00f996505f6466bbe9e77031b46e9a757f68d", "kind": "particles", "alt": "Four groups of twenty squares. Without a link there are twenty single squares. With five links there are fifteen pieces, with ten links ten pieces, and with fifteen links five chains. Under each group stand the number of links and the number of molecules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-each-link-one-molecule-less", "source": "figs/M1/m1-04-each-link-one-molecule-less.py", "function": "less", "labels": ["fig:stg-each-link-one-molecule-less"], "sha256": "d328ecc018e0606c54c7d1257dd845c24849503d0329a399d09f68aa672eca52", "kind": "particles", "alt": "Four groups of twenty squares. Without a link there are twenty single squares. With five links there are fifteen pieces, with ten links ten pieces, and with fifteen links five chains. Under each group stand the number of links and the number of molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

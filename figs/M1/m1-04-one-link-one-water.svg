@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure m1-04-one-link-one-water from figs/M1/m1-04-one-link-one-water.py, function link; fig:stg-one-link-one-water -->
-<metadata id="m3-figure">{"name": "m1-04-one-link-one-water", "source": "figs/M1/m1-04-one-link-one-water.py", "function": "link", "labels": ["fig:stg-one-link-one-water"], "sha256": "70a2ce19e067e950f679d77063cbd1f30f40a1d7c9fa1d918d13472c99ec96aa", "kind": "structure", "alt": "Top: hexanedioic acid, with an acid group at each end, and hexane-1,6-diamine, with an amine group at each end. The OH of one acid group and one hydrogen atom of the near amine group are marked. Bottom: the two are one molecule with an amide link in the middle, an acid group at the left end and an amine group at the right end, and one molecule of water has left."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-one-link-one-water", "source": "figs/M1/m1-04-one-link-one-water.py", "function": "link", "labels": ["fig:stg-one-link-one-water"], "sha256": "199ad6147b8f4fb59da4dd939f528854fd284415e792fe66158091873924a5df", "kind": "structure", "alt": "Top: hexanedioic acid, with an acid group at each end, and hexane-1,6-diamine, with an amine group at each end. The OH of one acid group and one hydrogen atom of the near amine group are marked. Bottom: the two are one molecule with an amide link in the middle, an acid group at the left end and an amine group at the right end, and one molecule of water has left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

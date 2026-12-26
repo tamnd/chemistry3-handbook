@@ -670,7 +670,7 @@
     vi: giới hạn định lượng
   forms:
     en: [limits of quantification]
-  home: A3/03-the-smallest-amount
+  home: A3/03-the-smallest-amount/04-what-to-write
   prerequisites: [detection-limit]
 - id: diffraction-grating
   term:
@@ -678,7 +678,7 @@
     vi: cách tử
   forms:
     en: [diffraction gratings, grating, gratings]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/01-waves-in-step
   prerequisites: [photon]
 - id: slit
   term:
@@ -686,7 +686,7 @@
     vi: khe
   forms:
     en: [slits]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/03-the-slit
   prerequisites: [diffraction-grating]
 - id: spectral-bandwidth
   term:
@@ -694,7 +694,7 @@
     vi: bề rộng dải phổ
   forms:
     en: [spectral bandwidths]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/03-the-slit
   prerequisites: [slit, diffraction-grating]
 - id: monochromator
   term:
@@ -702,7 +702,7 @@
     vi: bộ đơn sắc
   forms:
     en: [monochromators]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/05-the-same-parts-for-more-money
   prerequisites: [diffraction-grating, slit]
 - id: spectrometer
   term:
@@ -710,7 +710,7 @@
     vi: máy đo phổ
   forms:
     en: [spectrometers]
-  home: A3/04-build-a-spectrometer
+  home: A3/04-build-a-spectrometer/05-the-same-parts-for-more-money
   prerequisites: [diffraction-grating, slit, detector]
 - id: quantum-yield
   term:
@@ -814,7 +814,7 @@
     vi: sắc kí khí
   forms:
     en: [gas chromatograph, gas chromatographs]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/04-gas-or-liquid
   prerequisites: [chromatography, mobile-phase]
 - id: liquid-chromatography
   term:
@@ -822,7 +822,7 @@
     vi: sắc kí lỏng
   forms:
     en: [liquid chromatograph, liquid chromatographs]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/04-gas-or-liquid
   prerequisites: [chromatography, mobile-phase]
 - id: retention-time
   term:
@@ -830,7 +830,7 @@
     vi: thời gian lưu
   forms:
     en: [retention times]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/01-a-tube-and-a-clock
   prerequisites: [chromatography]
 - id: theoretical-plate
   term:
@@ -838,7 +838,7 @@
     vi: đĩa lí thuyết
   forms:
     en: [theoretical plates]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/02-why-peaks-get-wide
   prerequisites: [partition-coefficient, retention-time]
 - id: plate-number
   term:
@@ -846,13 +846,13 @@
     vi: số đĩa
   forms:
     en: [plate numbers]
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/02-why-peaks-get-wide
   prerequisites: [theoretical-plate]
 - id: peak-resolution
   term:
     en: resolution of two peaks
     vi: độ phân giải của hai pic
-  home: A3/09-gas-and-liquid-chromatography
+  home: A3/09-gas-and-liquid-chromatography/03-three-ways-to-a-gap
   prerequisites: [retention-time]
 - id: mass-spectrometer
   term:
@@ -902,7 +902,7 @@
     vi: điện cực chọn lọc ion
   forms:
     en: [ion-selective electrodes]
-  home: A3/11-electrodes-and-sensors
+  home: A3/11-electrodes-and-sensors/01-a-wall-that-compares
   prerequisites: [nernst-equation, membrane-potential]
 - id: selectivity-coefficient
   term:
@@ -910,7 +910,7 @@
     vi: hệ số chọn lọc
   forms:
     en: [selectivity coefficients]
-  home: A3/11-electrodes-and-sensors
+  home: A3/11-electrodes-and-sensors/04-the-other-ion
   prerequisites: [ion-selective-electrode]
 - id: sample-preparation
   term:
@@ -918,7 +918,7 @@
     vi: sự chuẩn bị mẫu
   forms:
     en: [preparation of a sample]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/01-the-long-way-to-the-vial
   prerequisites: [analyte, matrix-of-a-sample]
 - id: liquid-liquid-extraction
   term:
@@ -926,7 +926,7 @@
     vi: chiết lỏng-lỏng
   forms:
     en: [liquid-liquid extractions]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/03-one-large-or-three-small
   prerequisites: [partition-coefficient, extraction]
 - id: distribution-ratio
   term:
@@ -934,7 +934,7 @@
     vi: tỉ số phân bố
   forms:
     en: [distribution ratios]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/03-one-large-or-three-small
   prerequisites: [partition-coefficient]
 - id: solid-phase-extraction
   term:
@@ -942,7 +942,7 @@
     vi: chiết pha rắn
   forms:
     en: [solid-phase extractions]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/04-hold-it-and-let-it-go
   prerequisites: [stationary-phase, sample-preparation]
 - id: sample-contamination
   term:
@@ -950,13 +950,13 @@
     vi: sự nhiễm bẩn mẫu
   forms:
     en: [contaminated sample, contaminated samples]
-  home: A3/12-sample-preparation
+  home: A3/12-sample-preparation/05-where-the-iron-came-from
   prerequisites: [sample-preparation, blank]
 - id: robustness
   term:
     en: robustness
     vi: độ vững của phương pháp
-  home: A3/13-validation
+  home: A3/13-validation/04-shake-the-method
   prerequisites: [method-validation]
 - id: differential-scanning-calorimetry
   term:

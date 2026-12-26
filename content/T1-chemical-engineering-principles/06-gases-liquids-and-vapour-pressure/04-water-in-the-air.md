@@ -28,7 +28,7 @@ For an account you need a number that stays while the air is warmed, cooled or p
 
 ::: definition def:vap-humidity-ratio (Humidity ratio) {lean="none: a definition, with nothing to prove"}
 The **humidity ratio** $\omega$ of moist air is the mass of its water vapour divided by the mass of its dry air. With the whole pressure $p$ it is
-$$ \omega = \frac{m_\mathrm{w}}{m_\mathrm{dry}} = 0.622 \cdot \frac{p_\mathrm{w}}{p - p_\mathrm{w}} . $$ {#eq:vap-humidity-ratio}
+$$ \omega = \frac{m_\mathrm{w}}{m_\mathrm{dry}} = \qty{0.622}{} \cdot \frac{p_\mathrm{w}}{p - p_\mathrm{w}} . $$ {#eq:vap-humidity-ratio}
 :::
 
 *Where the 0.622 comes from.* In one volume the amounts are as the partial pressures: $n_\mathrm{w}/n_\mathrm{dry} = p_\mathrm{w}/(p - p_\mathrm{w})$. To come to the masses, multiply above by the molar mass of water and below by the one of dry air, and $18.02/28.97 = 0.622$.
@@ -41,10 +41,10 @@ The ratio is small, so people give it in grams for each kilogram of dry air. In 
 *The pressure of the water:* $p_\mathrm{w} = 0.60 \times \qty{3.17}{kPa} = \qty{1.90}{kPa}$.
 
 *For each kilogram of dry air:*
-$$ \omega = 0.622 \times \frac{1.90}{101.3 - 1.90} = 0.0119 = \qty{11.9}{g/kg} . $$
+$$ \omega = \qty{0.622}{} \times \frac{\qty{1.90}{}}{\qty{101.3}{} - \qty{1.90}{}} = \qty{0.0119}{} = \qty{11.9}{g/kg} . $$
 
 *In each cubic metre,* with the gas law for the water by itself:
-$$ \frac{p_\mathrm{w} M_\mathrm{w}}{RT} = \frac{1900 \times 18.02}{8.314 \times 298.15} = \qty{13.8}{g/m^3} . $$
+$$ \frac{p_\mathrm{w} M_\mathrm{w}}{RT} = \frac{1900 \times \qty{18.02}{}}{\qty{8.314}{} \times \qty{298.15}{}} = \qty{13.8}{g/m^3} . $$
 
 *Look back.* A cubic metre of this air has a mass of 1.18 kg, so 11.9 g for a kilogram and 13.8 g for a cubic metre fit together. A living room of 50 m³ has $50 \times 13.8 = 690$ g of water in its air. You could fill a bottle with it.
 :::
@@ -59,7 +59,7 @@ Now back to your prediction from the first page.
 *The question.* Air of 0 °C and 80 percent comes into a room and is warmed to 20 °C. What is its humidity now?
 
 *What stays?* The water and the dry air, and the whole pressure. So $p_\mathrm{w}$ stays, too.
-$$ p_\mathrm{w} = 0.80 \times \qty{0.611}{kPa} = \qty{0.489}{kPa}, \qquad \varphi = \frac{0.489}{2.34} = 0.21 . $$
+$$ p_\mathrm{w} = \qty{0.80}{} \times \qty{0.611}{kPa} = \qty{0.489}{kPa}, \qquad \varphi = \frac{\qty{0.489}{}}{\qty{2.34}{}} = \qty{0.21}{} . $$
 
 *The answer is 21 percent.* For each kilogram of dry air there are 3.0 g of water, before and after.
 

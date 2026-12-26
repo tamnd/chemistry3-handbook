@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure m1-04-error-one-chain-eats-all from figs/M1/m1-04-error-one-chain-eats-all.py, function eats; fig:stg-error-one-chain-eats-all -->
-<metadata id="m3-figure">{"name": "m1-04-error-one-chain-eats-all", "source": "figs/M1/m1-04-error-one-chain-eats-all.py", "function": "eats", "labels": ["fig:stg-error-one-chain-eats-all"], "sha256": "58b3072d2cbd943317a7221622c70d45d60c16730d2eda7150bd57bc97d3a685", "kind": "particles", "alt": "Left, with a cross: one chain of 21 squares and nineteen single squares. Right, with a hook: twenty pieces, the longest with five squares, many pairs and single ones. Under both: twenty links, mean 2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-error-one-chain-eats-all", "source": "figs/M1/m1-04-error-one-chain-eats-all.py", "function": "eats", "labels": ["fig:stg-error-one-chain-eats-all"], "sha256": "3276695c9269b4b5b68887c9e3c8eddba21b71569687226ea004bbe580e11c5a", "kind": "particles", "alt": "Left, with a cross: one chain of 21 squares and nineteen single squares. Right, with a hook: twenty pieces, the longest with five squares, many pairs and single ones. Under both: twenty links, mean 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

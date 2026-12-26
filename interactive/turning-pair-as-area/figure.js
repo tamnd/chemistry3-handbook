@@ -1,7 +1,7 @@
 /* P6, chapter 14: a ball with one dot for each open state of turning, to turn; see figure.yaml. */
 chbFigure("turning-pair-as-area", (function () {
   var S = chbSpace, W = 440, H = 270, WAY = "#1D4ED8", MANY = "#B45309", GREY = "#6B7280", ENERGY = "#BE123C", FACTOR = "#0F6868", SCALE = 280;
-  var PLANCK = 6.62607015e-34, BOLTZMANN = 1.380649e-23, MASS = 1.008 * 2.016 / 3.024 * 1.66053906660e-27, GOLD = Math.PI * (3 - Math.sqrt(5));
+  var PLANCK = 6.62607015e-34, BOLTZMANN = 1.380649e-23, MASS = 1.008 * 2.016 / 3.024 * 1.66053906892e-27, GOLD = Math.PI * (3 - Math.sqrt(5));
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },

@@ -1,0 +1,50 @@
+# E2, chapter 7. The pH of water that has nothing in it but carbon dioxide: h^2 = Ka KH p, with KH = 0.0345 mol/(L atm) and
+# Ka = 4.45e-7 at 25 degrees Celsius. The slider is the power of ten of the carbon dioxide in ppm. The still picture is
+# figs/E2/e2-07-rain-from-seven-to-five-six.py.
+inputs:
+  - key: e
+    label: {en: "CO₂ in ppm, as a power of ten", vi: "CO₂ theo ppm, dưới dạng lũy thừa của mười"}
+    min: 1
+    max: 6
+    step: 0.01
+    start: 2.63
+readout:
+  - key: ppm
+    label: {en: "CO₂ in the air", vi: "CO₂ trong không khí"}
+    unit: "ppm"
+    digits: 0
+  - key: ph
+    label: {en: "pH of the water", vi: "pH của nước"}
+    digits: 2
+  - key: h
+    label: {en: "Hydrogen ions in a litre", vi: "Ion hydrogen trong một lít"}
+    unit: "µmol"
+    digits: 2
+  - key: share
+    label: {en: "Of a hundred molecules of dissolved CO₂, split", vi: "Trong một trăm phân tử CO₂ đã tan, số phân tử đã tách"}
+    digits: 1
+say:
+  thin:
+    en: "Less of the gas than in any air of the last 800,000 years. The water is still a little sour."
+    vi: "Ít khí này hơn trong bất kỳ bầu không khí nào của 800.000 năm qua. Nước vẫn hơi chua."
+  air:
+    en: "Near the air of 1750 to 2025. The rain has a pH between 5.5 and 5.7."
+    vi: "Gần với không khí từ năm 1750 đến năm 2025. Nước mưa có pH từ 5,5 đến 5,7."
+  between:
+    en: "More than in any open air. One step of a power of ten moves the pH by one half."
+    vi: "Nhiều hơn trong mọi không khí ngoài trời. Mỗi bước một lũy thừa của mười làm pH đổi nửa đơn vị."
+  soil:
+    en: "The air between the grains of a soil. The water has five to ten times the hydrogen ions of rain."
+    vi: "Không khí giữa các hạt đất. Nước có số ion hydrogen gấp năm đến mười lần nước mưa."
+  soda:
+    en: "Nearly pure carbon dioxide, as over a drink with bubbles. Even here only one molecule in hundreds splits."
+    vi: "Gần như carbon dioxide tinh khiết, như phía trên một ly nước có ga. Ngay cả ở đây, trong hàng trăm phân tử chỉ có một phân tử tách ra."
+checks:
+  - in: {e: 2.63}
+    out: {ppm: 426.57951880159254, ph: 5.591910446972896, h: 2.5591135305807455, share: 14.813022060253962, say: air}
+  - in: {e: 1}
+    out: {ppm: 10, ph: 6.406910446972897, h: 0.3918226639693013, share: 53.177336030698704, say: thin}
+  - in: {e: 4.3}
+    out: {ppm: 19952.62314968879, ph: 4.7569104469728964, h: 17.50207550279672, share: 2.4795126087849515, say: soil}
+  - in: {e: 6}
+    out: {ppm: 1000000, ph: 3.9069104469728964, h: 123.90520570177834, share: 0.3578602845798397, say: soda}

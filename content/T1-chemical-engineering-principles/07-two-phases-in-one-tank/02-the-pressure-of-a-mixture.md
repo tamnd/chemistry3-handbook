@@ -56,7 +56,7 @@ Now you can say what happened in the snow. The vapour that leaves is richer in p
 *The question.* The liquid in a cartridge has 30 percent propane and 70 percent butane. It is kept at 0 °C, and gas leaves slowly at the top. What is the pressure at the beginning, and what is it when a fifth is left?
 
 *At the beginning:*
-$$ p = 0.30 \times 4.74 + 0.70 \times 1.03 = \qty{2.14}{bar} . $$
+$$ p = \qty{0.30}{} \times \qty{4.74}{} + \qty{0.70}{} \times \qty{1.03}{} = \qty{2.14}{bar} . $$
 The vapour has $0.30 \times 4.74/2.14 = 0.66$ of propane. Two of three molecules that leave are propane, though it was less than one of three in the liquid.
 
 *Later.* Each small bit that leaves carries away two parts of propane for one of butane, then a little less, and so on. You can follow it on paper in steps, and @lab:fls-cartridge does it. With tiny steps our program finds that only half a percent of propane is left when a fifth of the liquid is still there. The pressure has come down to 1.05 bar.

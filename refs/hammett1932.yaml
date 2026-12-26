@@ -1,0 +1,14 @@
+key: hammett1932
+type: article
+authors: [Louis P. Hammett, Alden J. Deyrup]
+title: "A series of simple basic indicators. I. The acidity functions of mixtures of sulfuric and perchloric acids with water"
+journal: Journal of the American Chemical Society
+volume: 54
+number: 7
+year: 1932
+pages: 2721-2739
+doi: 10.1021/ja01346a015
+open: false
+note: We know the title only.
+uses:
+  O3/04: "Named in the notes as the first paper on the function, by its title."

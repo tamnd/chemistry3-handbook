@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:apt-count
-1. Six drawings and two things: the red balls are neighbors, or they stand across. The eight turns leave 6 ($E$), 0 (each of the two $C_4$), 2 (the half turn $C_2$ about the middle), 2 (each half turn through two corners) and 2 (each half turn through the middles of two sides). The mean is $(6 + 0 + 2 + 4 + 4)/8 = 2$.
+1. Six drawings and two things: the red balls are neighbours, or they stand across. The eight turns leave 6 ($E$), 0 (each of the two $C_4$), 2 (the half turn $C_2$ about the middle), 2 (each half turn through two corners) and 2 (each half turn through the middles of two sides). The mean is $(6 + 0 + 2 + 4 + 4)/8 = 2$.
 2. The sum goes over all 24 turns, and there are six turns $C_4$. Each of them leaves one drawing.
 3. One, because each corner can be turned to the top. The turns leave 6, 0, 0, 2 and 2 drawings, and the mean is $(6 + 6\cdot2 + 3\cdot2)/24 = 1$.
 4. A count of things is whole. Look for a class that was counted once, and for a drawing that was missed.
@@ -92,7 +92,7 @@ title: Solutions
 
 (c) None. The two faces beside the edge change places, and so do the two at the opposite edge. The last two faces also change places. These are three pairs.
 
-(d) *Held at the two red faces:* nobody notices any quarter turn. *Held at two blue faces:* a quarter turn puts red in the place of blue, and one notices it. A half turn is not noticed. *Held at two corners:* each turn is noticed, because a ring of three would need one color. *Held at two edges:* it depends on the edge. If both faces beside it are blue, the two red faces change places, and nobody notices. If one of them is red, one sees it.
+(d) *Held at the two red faces:* nobody notices any quarter turn. *Held at two blue faces:* a quarter turn puts red in the place of blue, and one notices it. A half turn is not noticed. *Held at two corners:* each turn is noticed, because a ring of three would need one colour. *Held at two edges:* it depends on the edge. If both faces beside it are blue, the two red faces change places, and nobody notices. If one of them is red, one sees it.
 
 (e) For (a) draw a square from the front and a square from above. The axis is a line in the first drawing and a point in the second one. For (b) the outline of the cube is a hexagon with six equal sides, and three faces meet in its middle.
 :::
@@ -136,7 +136,7 @@ title: Solutions
 ::: solution exr:apt-a3b2c
 (a) $6!/(3!\,2!\,1!) = 720/12 = 60$.
 
-(b) $C_3$ has two rings of three, and only A is there three times. $C_4$ needs four of one color. $C_2'$ exchanges three pairs, and A and C are there an odd number of times. $C_2$ leaves two corners and exchanges two pairs. The corners that stay are A and C, in two ways. The pairs are AA and BB, in two ways: $2\times2 = 4$.
+(b) $C_3$ has two rings of three, and only A is there three times. $C_4$ needs four of one colour. $C_2'$ exchanges three pairs, and A and C are there an odd number of times. $C_2$ leaves two corners and exchanges two pairs. The corners that stay are A and C, in two ways. The pairs are AA and BB, in two ways: $2\times2 = 4$.
 
 (c) $(60 + 3\times4)/24 = 72/24 = 3$.
 
@@ -150,7 +150,7 @@ title: Solutions
 ::: solution exr:apt-bipyramid
 (a) $(20 + 2\times2 + 0)/6 = 4$, $(10 + 2\times1 + 3\times2)/6 = 3$ and $(30 + 0 + 3\times2)/6 = 6$.
 
-(b) A turn $C_3$ needs one color at the three places round the middle. In the first line these are the three A. B and C stand at the top and at the bottom, in two ways. A half turn exchanges top and bottom, keeps one place of the middle, and exchanges the two others. In the second line A is there twice and B three times. So the single place has a B, one pair is AA and the other one is BB. The pair AA is at the ends or in the middle: two ways.
+(b) A turn $C_3$ needs one colour at the three places round the middle. In the first line these are the three A. B and C stand at the top and at the bottom, in two ways. A half turn exchanges top and bottom, keeps one place of the middle, and exchanges the two others. In the second line A is there twice and B three times. So the single place has a B, one pair is AA and the other one is BB. The pair AA is at the ends or in the middle: two ways.
 
 (c) $(30 + 0 + 6 + 6 + 0 + 3\times6)/12 = 60/12 = 5$. With turns only there are six. So one of the five shapes is a pair of hands.
 
@@ -196,7 +196,7 @@ title: Solutions
 
 (c) $(256 + 8\times16 + 6\times16 + 6\times4 + 3\times16)/24 = 552/24 = 23$. The estimate of 10.7 is less than half of it.
 
-(d) Closer. With many colors, most drawings have no two equal faces in the right places, and only $E$ leaves them. For ten colors there are $10^6$ drawings, and $10^6/24 = 41\,667$. The true number is $43\,450$, which is about 4 % more (@exr:apt-cube-two-colors).
+(d) Closer. With many colours, most drawings have no two equal faces in the right places, and only $E$ leaves them. For ten colours there are $10^6$ drawings, and $10^6/24 = 41\,667$. The true number is $43\,450$, which is about 4 % more (@exr:apt-cube-two-colors).
 :::
 
 ::: answer exr:apt-group-and-subgroup
@@ -272,11 +272,11 @@ Hold the cube at two opposite faces, at two opposite corners and at the middles 
 :::
 
 ::: solution exr:apt-cube-two-colors
-(a) After the turn each face of a ring stands where the next one was. The drawing looks the same only if all faces of a ring have one color. Each ring may choose its color freely: two choices for each of $r$ rings.
+(a) After the turn each face of a ring stands where the next one was. The drawing looks the same only if all faces of a ring have one colour. Each ring may choose its colour freely: two choices for each of $r$ rings.
 
 (b) $E$: six rings of one. $C_3$: two rings of three. $C_2'$: three pairs. $C_4$: two single faces and a ring of four, together 3. $C_2$: two single faces and two pairs, together 4. The mean is $(64 + 8\cdot4 + 6\cdot8 + 6\cdot8 + 3\cdot16)/24 = 240/24 = 10$.
 
-(c) No red face: 1. One: 1. Two: 2, neighbors or opposite. Three: 2, as in fac and mer. Four, five and six are the same as two, one and none with the colors exchanged. The sum is $1 + 1 + 2 + 2 + 2 + 1 + 1 = 10$.
+(c) No red face: 1. One: 1. Two: 2, neighbours or opposite. Three: 2, as in fac and mer. Four, five and six are the same as two, one and none with the colours exchanged. The sum is $1 + 1 + 2 + 2 + 2 + 1 + 1 = 10$.
 
 (d) $(c^6 + 8c^2 + 12c^3 + 3c^4)/24$. For $c = 3$: $(729 + 72 + 324 + 243)/24 = 1368/24 = 57$.
 :::

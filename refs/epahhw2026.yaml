@@ -7,3 +7,5 @@ url: https://www.epa.gov/hw/household-hazardous-waste-hhw
 accessed: 2026-12-23
 open: true
 note: Last updated on 1 June 2026. Improper disposal includes the drain, the ground, storm sewers and sometimes the normal bin; original containers with their labels, never food containers; leftovers are never mixed with other products; empty containers can still be a hazard; many communities have collection programmes or days.
+uses:
+  E2/12: "Where a can of old solvent belongs."

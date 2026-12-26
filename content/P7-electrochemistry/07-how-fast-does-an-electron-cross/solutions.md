@@ -154,7 +154,7 @@ The second step needs an H on the metal. How many are there when the first step 
 
 (b) Both rows with 118 mV. Also the row with 30 mV, if the reading is good to a few millivolts.
 
-(c) The second step (@eq:btv-heyrovsky) is slow all the time. At a small push few places are taken, and their number grows by ten for each 59 mV: the slope is 39 mV. When nearly all places are taken, their number cannot grow, and only the hill of the slow step reacts to the push: 118 mV. Between 80 and 200 mV the metal fills with H.
+(c) The second step @eq:btv-heyrovsky is slow all the time. At a small push few places are taken, and their number grows by ten for each 59 mV: the slope is 39 mV. When nearly all places are taken, their number cannot grow, and only the hill of the slow step reacts to the push: 118 mV. Between 80 and 200 mV the metal fills with H.
 
 (d) Two stories give 119 mV. Ask him to measure how much H is on the metal, or how the current depends on it. On lead it should be little if the first step is slow, and much if the second step is slow and the places are full. Looking for a bend at a smaller push helps, too, if the current is still large enough to see there.
 :::

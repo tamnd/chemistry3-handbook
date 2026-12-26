@@ -1,0 +1,14 @@
+key: rivett2006
+type: article
+authors: [Michael O. Rivett, Steven W. Chapman, Richelle M. Allen-King, Stanley Feenstra, John A. Cherry]
+title: "Pump-and-Treat Remediation of Chlorinated Solvent Contamination at a Controlled Field-Experiment Site"
+journal: "Environmental Science & Technology"
+volume: 40
+number: 21
+year: 2006
+pages: "6770-6781"
+doi: 10.1021/es0602748
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "550 days of pumping at Borden, and the long tail of the curve."

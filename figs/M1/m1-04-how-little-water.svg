@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m1-04-how-little-water from figs/M1/m1-04-how-little-water.py, function dry; fig:stg-how-little-water -->
-<metadata id="m3-figure">{"name": "m1-04-how-little-water", "source": "figs/M1/m1-04-how-little-water.py", "function": "dry", "labels": ["fig:stg-how-little-water"], "sha256": "dd99b1f25fcd5b11acc6b7681d741dfadf8d20691978c504ae712a00a0ea14d3", "kind": "graph", "alt": "The water that is left for each unit, from 1 down to one millionth, against the mean length from 1 to 1000 units, both in factors of ten. Three straight lines fall by two factors of ten for one factor of ten in length, for the constants 4, 40 and 400. Each line begins on the left with a dot at 3, 7.3 and 21 units, the closed vessel."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-how-little-water", "source": "figs/M1/m1-04-how-little-water.py", "function": "dry", "labels": ["fig:stg-how-little-water"], "sha256": "a031966d2f419d844589097bc1cd5a27be70139366e2a4766d2d2b966dcc6a04", "kind": "graph", "alt": "The water that is left for each unit, from 1 down to one millionth, against the mean length from 1 to 1000 units, both in factors of ten. Three straight lines fall by two factors of ten for one factor of ten in length, for the constants 4, 40 and 400. Each line begins on the left with a dot at 3, 7.3 and 21 units, the closed vessel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

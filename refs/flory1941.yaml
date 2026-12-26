@@ -1,0 +1,14 @@
+key: flory1941
+type: article
+authors: [Paul J. Flory]
+title: "Molecular Size Distribution in Three Dimensional Polymers. I. Gelation"
+journal: Journal of the American Chemical Society
+volume: 63
+number: 11
+pages: 3083-3090
+year: 1941
+doi: 10.1021/ja01856a061
+open: false
+note: Only the record of the paper at Crossref was read, on 2026-12-25.
+uses:
+  M1/06: "The title only, in the history of the count of arms."

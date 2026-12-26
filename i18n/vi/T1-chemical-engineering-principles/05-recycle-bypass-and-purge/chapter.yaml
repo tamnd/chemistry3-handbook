@@ -1,0 +1,11 @@
+title: Dòng tuần hoàn, dòng đi tắt và dòng xả
+budget: 44
+concepts: [recycle, single-pass-conversion, purge, bypass]
+figures: [t1-05-opening-loop-with-widths, t1-05-three-views-loop, t1-05-look-here-first, t1-05-four-points-of-a-loop, t1-05-everyday-loops, t1-05-loop-of-the-mill, t1-05-check-name-the-points, t1-05-rounds-add-up, t1-05-thousand-molecules, t1-05-two-conversions, t1-05-why-not-more-in-one-pass, t1-05-check-two-conversions, t1-05-line-that-the-loop-does-not-cross, t1-05-free-count-of-the-loop, t1-05-loop-table, t1-05-mixing-point, t1-05-check-start-where, t1-05-argon-climbs, t1-05-argon-in-the-dots, t1-05-what-collects, t1-05-history-closed-loop-mill, t1-05-purge-opens, t1-05-check-will-it-pile-up, t1-05-four-curves-of-the-purge, t1-05-price-of-the-purge, t1-05-rescue-from-the-purge, t1-05-check-which-purge, t1-05-side-road, t1-05-side-road-as-a-lever, t1-05-three-roads-compared, t1-05-check-lever, t1-05-lab-salt-and-sand, t1-05-lab-salt-curve, t1-05-paper-lab-loop, t1-05-error-recycle-makes-product, t1-05-error-throwing-away-is-waste, t1-05-summary-loop, t1-05-problem-name-the-points, t1-05-problem-cooling-tower, t1-05-problem-aquarium, t1-05-problem-two-loops, t1-05-problem-argon-does-not-close]
+sims: []
+data: []
+sources: [alexandersson2003, mccarthy2011, nasaearthfacts2026, pitzer1984, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolsalt2026, wikipediaaquarium2026, wikipediacoolingtower2026, wikipediahaberprocess2026]
+source: content/T1-chemical-engineering-principles/05-recycle-bypass-and-purge/chapter.yaml
+source_hash: fc590bba
+translator: agent:vi-2026-12
+reviewed_by: ""

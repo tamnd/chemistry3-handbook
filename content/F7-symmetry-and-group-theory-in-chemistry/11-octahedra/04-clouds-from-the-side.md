@@ -9,7 +9,7 @@ So far each ligand had one cloud, and it looked at the metal. But a chloride ion
 Each of the six ligands has two clouds across its bond, at right angles to each other. That makes twelve. Clouds of this kind are called π clouds.
 
 ::: figure fig:oct-side-clouds {fig=f7-11-clouds-from-the-side width=1 interactive=clouds-from-the-side}
-Two clouds from the side on each of six ligands. Those that lie in one direction have one color of arrow.
+Two clouds from the side on each of six ligands. Those that lie in one direction have one colour of arrow.
 :::
 
 Which rows do they make? You need only one thing: which clouds are at their place after the move, and with which sign.

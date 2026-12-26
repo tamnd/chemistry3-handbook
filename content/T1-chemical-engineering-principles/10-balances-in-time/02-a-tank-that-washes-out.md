@@ -60,7 +60,7 @@ The curve of the tank. If the salt kept leaving as fast as in the first moment, 
 *And after an hour?* Three mean times: $\mathrm{e}^{-3} = 0.050$, so 100 g.
 
 *When is only 1 percent left?* Ask for the time:
-$$ t = \tau \ln 100 = \qty{20}{min} \times 4.61 = \qty{92}{min} . $$
+$$ t = \tau \ln 100 = \qty{20}{min} \times \qty{4.61}{} = \qty{92}{min} . $$
 
 *What does it cost in water?* $92 \times 5 = 460$ L. That is more than four and a half times the tank.
 
@@ -89,11 +89,11 @@ You want to rinse the same tank, and you have 200 L of clean water. There are tw
 *(b) With a flow.* The 200 L run in slowly while 200 L run off.
 
 *In steps:* each time four fifths of the salt stay. After ten times
-$$ 0.8^{10} = 0.107 , $$
+$$ \qty{0.8}{}^{10} = \qty{0.107}{} , $$
 so 10.7 percent.
 
 *With the flow:* 200 L are two mean times:
-$$ \mathrm{e}^{-2} = 0.135 , $$
+$$ \mathrm{e}^{-2} = \qty{0.135}{} , $$
 so 13.5 percent.
 
 The buckets win, with the same water. Why? The first bucket that you take out has no new water in it. In the flow some new water leaves at once.

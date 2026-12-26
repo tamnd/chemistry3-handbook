@@ -6,11 +6,11 @@ The numbers that the volume uses again and again, in one place, and then its rul
 
 ## Acids
 
-The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten (@sec:whe-meaning). The last column says how sure the value is. A value without a word comes from the table of the IUPAC data [@iupac2026] or from Volume P2, and the experts call it reliable or approximate, or they did not judge it. *Uncertain* is their own word. *Estimate* means that water cannot show the value at all: it comes from other solvents, and other books print other numbers [@libretextsalkynes2026].
+The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller number means a stronger acid, and one unit is a factor of ten (@sec:whe-meaning). The last column says how sure the value is. A value without a word comes from the table of the IUPAC data [@iupac2026] or from Volume P2, and the experts call it reliable or approximate, or they did not judge it. *Uncertain* is their own word. *Estimate* means that water cannot show the value at all: it comes from other solvents, and other books print other numbers. We took the estimates from [@reich2024], [@libretextsacetylide2026], [@wikipediaalkyne2026] and [@wikipediacarbanion2026], and the value of hydrogen cyanide from [@wikipediahydrogencyanide2026].
 
 | Acid | Formula | p$K_\mathrm{a}$ | How sure |
 | ---------------- | ---------- | ------- | ---------- |
-| hydrogen chloride | $\ce{HCl}$ | −7.0 | estimate |
+| hydrogen chloride | $\ce{HCl}$ | about −7 | estimate |
 | hydronium ion | $\ce{H3O+}$ | 0.0 |  |
 | trichloroethanoic acid | $\ce{CCl3COOH}$ | 0.51 |  |
 | trifluoroethanoic acid | $\ce{CF3COOH}$ | 0.52 |  |
@@ -26,8 +26,8 @@ The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller num
 | carbon dioxide in water | $\ce{CO2 + H2O}$ | 6.35 |  |
 | benzenethiol | $\ce{C6H5SH}$ | 6.62 |  |
 | 4-nitrophenol | $\ce{O2N-C6H4-OH}$ | 7.16 |  |
+| hydrogen cyanide | $\ce{HCN}$ | 9.21 |  |
 | ammonium ion | $\ce{NH4+}$ | 9.25 |  |
-| hydrogen cyanide | $\ce{HCN}$ | 9.31 |  |
 | phenol | $\ce{C6H5OH}$ | 9.99 |  |
 | ethanethiol | $\ce{CH3CH2SH}$ | 10.61 |  |
 | methylammonium ion | $\ce{CH3NH3+}$ | 10.66 |  |
@@ -40,7 +40,7 @@ The strength of an acid is its p$K_\mathrm{a}$ in water at 25 °C. A smaller num
 | ethyne | $\ce{HC#CH}$ | 25 | estimate |
 | ammonia | $\ce{NH3}$ | 35 | estimate |
 | ethene | $\ce{H2C=CH2}$ | 44 | estimate |
-| methane | $\ce{CH4}$ | about 60 | estimate |
+| methane | $\ce{CH4}$ | about 56 | estimate |
 
 ## Energies of bonds
 

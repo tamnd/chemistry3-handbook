@@ -1,0 +1,5 @@
+"Share of the feed that is vapour, your guess": "Phần nguyên liệu thành hơi, số bạn đoán"
+"Left side of the equation": "Vế trái của phương trình"
+"above zero: too little vapour": "trên 0: quá ít hơi"
+"below zero: too much vapour": "dưới 0: quá nhiều hơi"
+"The left side of the equation against the guess for the share of vapour, from 0 to 1. The curve falls all the way, from 0.24 on the left to minus 0.26 on the right, and crosses zero at 0.486. To the left of the crossing stands: too little vapour. To the right: too much vapour.": "Vế trái của phương trình theo số đoán cho phần hơi, từ 0 đến 1. Đường cong đi xuống suốt, từ 0,24 ở bên trái đến âm 0,26 ở bên phải, và cắt mức 0 ở 0,486. Bên trái chỗ cắt có ghi: quá ít hơi. Bên phải: quá nhiều hơi."

@@ -1,0 +1,14 @@
+key: roberts1938
+type: article
+authors: [Irving Roberts, Harold C. Urey]
+title: "A Study of the Esterification of Benzoic Acid with Methyl Alcohol Using Isotopic Oxygen"
+journal: "Journal of the American Chemical Society"
+volume: 60
+number: 10
+year: 1938
+pages: 2391-2393
+doi: 10.1021/ja01277a028
+open: false
+note: "Only the title was read."
+uses:
+  O3/01: "Named as the experiment with heavy oxygen on the way from acid to ester, by its title."

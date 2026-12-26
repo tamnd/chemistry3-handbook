@@ -1454,19 +1454,19 @@
     vi: nhánh của dải phổ
   forms:
     en: [branches of a band]
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/01-two-hills-and-a-hole
   prerequisites: [selection-rule, rotational-constant]
 - id: rotation-vibration-coupling
   term:
     en: rotation-vibration coupling
     vi: sự ghép quay-dao động
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/03-the-ruler-of-the-milestone
   prerequisites: [rotational-constant, morse-curve]
 - id: vibrational-coupling
   term:
     en: vibrational coupling
     vi: sự ghép dao động
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/02-springs-and-masses
   prerequisites: [normal-mode]
 - id: fermi-resonance
   term:
@@ -1474,7 +1474,7 @@
     vi: cộng hưởng Fermi
   forms:
     en: [Fermi resonances]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/04-when-two-dances-meet
   prerequisites: [vibrational-coupling, overtone]
 - id: combination-band
   term:
@@ -1482,7 +1482,7 @@
     vi: dải tổ hợp
   forms:
     en: [combination bands]
-  home: P5/06-many-atoms-many-dances
+  home: P5/06-many-atoms-many-dances/05-groups-and-the-whole
   prerequisites: [overtone, normal-mode]
 - id: raman-shift
   term:
@@ -1490,7 +1490,7 @@
     vi: độ dịch chuyển Raman
   forms:
     en: [Raman shifts, Raman spectrum]
-  home: P5/07-the-light-that-comes-back-changed
+  home: P5/07-the-light-that-comes-back-changed/01-a-small-change-of-colour
   prerequisites: [polarizability, photon]
 - id: franck-condon-principle
   term:
@@ -1528,25 +1528,25 @@
     vi: bề rộng vạch
   forms:
     en: [line widths]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [wavenumber]
 - id: lifetime-broadening
   term:
     en: lifetime broadening
     vi: sự mở rộng vạch do thời gian sống
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [line-width, uncertainty-principle, spontaneous-emission]
 - id: doppler-broadening
   term:
     en: Doppler broadening
     vi: sự mở rộng vạch Doppler
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/02-molecules-that-fly
   prerequisites: [line-width]
 - id: pressure-broadening
   term:
     en: pressure broadening
     vi: sự mở rộng vạch do áp suất
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/03-molecules-that-meet
   prerequisites: [line-width, collision-frequency]
 - id: saturated-line
   term:
@@ -1554,7 +1554,7 @@
     vi: vạch bão hoà
   forms:
     en: [saturated lines]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/04-narrower-than-the-machine
   prerequisites: [beer-lambert-law, line-width]
 - id: vertical-ionization-energy
   term:
@@ -1568,7 +1568,7 @@
   term:
     en: spectral resolution
     vi: độ phân giải phổ
-  home: P5/12-inside-the-instrument
+  home: P5/12-inside-the-instrument/04-resolution-costs-way
   prerequisites: [resolution, line-width]
 - id: thermal-radiation
   term:

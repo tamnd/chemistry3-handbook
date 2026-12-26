@@ -1,0 +1,11 @@
+key: epamdl2026
+type: web
+title: "Definition and Procedure for the Determination of the Method Detection Limit, Revision 2"
+publisher: "Code of Federal Regulations, Title 40, Part 136, Appendix B, at the Legal Information Institute"
+year: 2026
+url: "https://www.law.cornell.edu/cfr/text/40/appendix-B_to_part_136"
+accessed: 2026-12-25
+open: true
+note: "At least seven samples with a little of the substance and seven blanks, from three days. The scatter times the factor of Student for 99 percent. The larger of two values counts, and a new value within 0.5 to 2.0 times the old one is allowed to change nothing. Data in `data/A3/epa-t-values`."
+uses:
+  A3/03: "The definition of the limit, seven repeats, the factor 3.143, and the range from 0.5 to 2.0."

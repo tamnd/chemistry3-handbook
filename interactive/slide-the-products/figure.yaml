@@ -8,18 +8,18 @@ inputs:
     step: 1
     start: 83
   - key: brake
-    label: {en: "Products in the pocket: 0 is no, 1 is yes", vi: "Sản phẩm vào hốc: 0 là không, 1 là có"}
+    label: {en: "Products in the pocket: 0 is no, 1 is yes", vi: "Sản phẩm vào túi: 0 là không, 1 là có"}
     min: 0
     max: 1
     step: 1
     start: 1
 readout:
   - key: ten
-    label: {en: "Split after 10 minutes", vi: "Đã tách sau 10 phút"}
+    label: {en: "Split after 10 minutes", vi: "Đã bị cắt sau 10 phút"}
     unit: "%"
     digits: 1
   - key: ninety
-    label: {en: "Time until 90 percent is split", vi: "Thời gian để tách 90 phần trăm"}
+    label: {en: "Time until 90 percent is split", vi: "Thời gian cho đến khi 90 phần trăm bị cắt"}
     unit: {en: "min", vi: "phút"}
     digits: 0
   - key: later
@@ -29,13 +29,13 @@ readout:
 say:
   "off":
     en: "The products stay out of the pocket here. Read the first ten minutes, then switch the brake on."
-    vi: "Ở đây sản phẩm không vào hốc. Hãy đọc mười phút đầu, rồi bật phanh lên."
+    vi: "Ở đây sản phẩm không vào túi. Hãy đọc mười phút đầu, rồi bật phanh lên."
   "on":
     en: "The run and the dashed line begin together. The coloured space between them grows as the products pile up."
-    vi: "Đường chạy và đường đứt nét bắt đầu cùng nhau. Khoảng tô màu giữa chúng rộng dần khi sản phẩm tích lại."
+    vi: "Lần đo và nét đứt bắt đầu cùng nhau. Khoảng tô màu giữa chúng rộng dần khi sản phẩm tích lại."
   thick:
     en: "Much sugar holds the products out for a long time. The space opens late, but much product is made, so the delay is long."
-    vi: "Nhiều đường giữ sản phẩm ở ngoài hốc trong một thời gian dài. Khoảng hở mở ra muộn, nhưng sản phẩm sinh ra nhiều, nên thời gian chậm lại dài."
+    vi: "Nhiều đường giữ sản phẩm ở ngoài túi trong một thời gian dài. Khoảng hở mở ra muộn, nhưng sản phẩm sinh ra nhiều, nên thời gian chậm lại dài."
 # By another way: the time as a numerical integral of dP/r, and the share by Newton steps on that integral (Python).
 checks:
   - in: {sugar: 83, brake: 1}

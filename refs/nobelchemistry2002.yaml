@@ -1,0 +1,11 @@
+key: nobelchemistry2002
+type: web
+title: "Press release: The Nobel Prize in Chemistry 2002"
+publisher: "Nobel Prize Outreach"
+year: 2026
+url: "https://www.nobelprize.org/prizes/chemistry/2002/press-release/"
+accessed: 2026-12-24
+open: true
+note: "One half of the prize to John B. Fenn and Koichi Tanaka for soft ways to make ions of large molecules, the other half to Kurt Wüthrich."
+uses:
+  B1/13: "The spray that makes ions of proteins."
