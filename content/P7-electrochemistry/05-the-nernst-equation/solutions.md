@@ -95,7 +95,7 @@ $\lg K_\mathrm{sp} = (0.073 - 0.799)/0.05916 = -12.27$, so $K_\mathrm{sp} = 5.4\
 
 ::: solution exr:nst-hold-by-ammonia
 $\lg a = (0.250 - 0.799)/0.05916 = -9.28$, so $a = 5.2\times10^{-10}$. Nearly all silver is bound, 0.010 mol/L, and 0.98 mol/L of ammonia is left.
-$$ K = \frac{0.010}{5.2\times10^{-10}\times0.98^2} = 2.0\times10^{7} = 10^{7.30}. $$
+$$ K = \frac{\qty{0.010}{}}{\qty{5.2e-10}{}\times\qty{0.98}{}^2} = \qty{2.0e7}{} = 10^{\qty{7.30}{}}. $$
 Volume P2 has $10^{7.24}$. The difference of 0.06 in the logarithm is 3 mV at the strip.
 :::
 
@@ -164,7 +164,7 @@ The first error comes from $\ln(m + \delta) - \ln m$. For the second one use the
 *The size.* From @der:nst-why-a-line the part with the size is $\frac{2RT}{F}ABa\,m$ in thin acid. An error $\Delta a$ gives $\frac{2RT}{F}AB\,\Delta a\,m$.
 
 *The best place.* The derivative of the sum is zero at
-$$ m = \sqrt{\frac{\delta}{AB\,\Delta a}} = \sqrt{\frac{2\times10^{-6}}{1.175\times3.28\times0.1}} = 0.0023\ \text{mol/kg}. $$
+$$ m = \sqrt{\frac{\delta}{AB\,\Delta a}} = \sqrt{\frac{\qty{2e-6}{}}{\qty{1.175}{}\times\qty{3.28}{}\times\qty{0.1}{}}} = \qty{0.0023}{}\ \text{mol/kg}. $$
 There each part is 0.045 mV, together 0.09 mV.
 
 *Cleaner water.* With a tenth of $\delta$ the best place moves to 0.0007 mol/kg. Both parts fall by the factor $\sqrt{10}$, to 0.03 mV together. Ten times cleaner water makes $E^\circ$ only three times better.
