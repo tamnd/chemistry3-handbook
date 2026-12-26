@@ -14,7 +14,7 @@ Physics 3.0 gives the full theory of quantum mechanics (physics3:Q2, physics3:Q3
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 |---|---|---|---|---|---|---|
-| Q1 | Quantum Chemistry | undergraduate | year 3 | P2, F1 | 500 | A Hartree-Fock calculation by hand gives −1.1167 hartree for H₂ and −2.8607 hartree for HeH⁺ |
+| Q1 | Quantum Chemistry | undergraduate | year 3 | P2, F1 | 738 | A Hartree-Fock calculation by hand gives −1.1167 hartree for H₂ and −2.8607 hartree for HeH⁺ |
 | Q2 | Computational Chemistry | undergraduate | year 4 | P6, F5 | 440 | A computed study of one molecule that another person can repeat, with an error bar |
 | Q3 | Electronic Structure Theory | graduate | | Q2, F7 | 520 | CCSD(T) for water from your own code, equal to a published test to 10⁻⁸ hartree |
 | Q4 | Density Functional Theory | graduate | | Q3 | 460 | The helium atom in the local density approximation, −2.8348 hartree |
@@ -46,7 +46,7 @@ prereqs: [P2, F1]
 math3: [math3:A2, math3:N4]
 phys3: [physics3:Q1]
 cas: [65]
-pages: 500
+pages: 738
 status: planned
 ```
 

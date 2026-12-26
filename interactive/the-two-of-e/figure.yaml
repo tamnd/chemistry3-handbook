@@ -1,5 +1,5 @@
 # F7, chapter 11. One of the two combinations eg of the ligands with one of the five d orbitals. The still picture is figs/F7/f7-11-the-two-of-e.py.
-# The size of a ball follows its number, and its color is the sign. The overlap is counted in percent of the best one.
+# The size of a ball follows its number, and its colour is the sign. The overlap is counted in percent of the best one.
 uses: space
 inputs:
   - key: pattern

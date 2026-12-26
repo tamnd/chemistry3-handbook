@@ -1,0 +1,44 @@
+# A3, chapter 9, fig:clm-twice and ex:clm-twice-as-long. A tube of 150 mm gives a resolution of 1.0, the second peak at 6 minutes and needs 120 bar. The time, the pressure
+# and the distance grow with the length, the widths with its root, eq:clm-root. Model, no measured number. The still picture is figs/A3/a3-09-twice-as-long.py.
+inputs:
+  - key: length
+    label: {en: "Length of the column, mm", vi: "Chiều dài cột, mm"}
+    min: 50
+    max: 600
+    step: 50
+    start: 150
+readout:
+  - key: gap
+    label: {en: "Resolution", vi: "Độ phân giải"}
+    digits: 2
+  - key: time
+    label: {en: "Time of the second peak", vi: "Thời gian của đỉnh thứ hai"}
+    unit: min
+    digits: 0
+  - key: push
+    label: {en: "Pressure of the pump", vi: "Áp suất của bơm"}
+    unit: bar
+    digits: 0
+say:
+  short:
+    en: "A shorter tube. The wait is short, and the peaks stand in one another."
+    vi: "Cột ngắn hơn. Chờ ít hơn, nhưng hai đỉnh chồng lên nhau."
+  start:
+    en: "The tube of the example, with a resolution of 1.0. Stretch it."
+    vi: "Đây là cột trong ví dụ, độ phân giải 1,0. Hãy kéo dài nó."
+  long:
+    en: "The gap grows with the root of the length. The wait and the pressure grow with the length itself."
+    vi: "Khoảng cách tăng theo căn bậc hai của chiều dài. Thời gian chờ và áp suất tăng theo chính chiều dài."
+  four:
+    en: "Four times the tube, four times the wait and the pressure, and twice the gap."
+    vi: "Cột dài gấp bốn, chờ gấp bốn, áp suất gấp bốn, còn độ phân giải chỉ gấp đôi."
+# By hand: 300 mm is twice the tube: root of 2 = 1.414, 12 min, 240 bar. 600 mm: 2, 24 min, 480 bar.
+checks:
+  - in: {length: 150}
+    out: {gap: 1, time: 6, push: 120, say: start}
+  - in: {length: 300}
+    out: {gap: 1.4142135623730951, time: 12, push: 240, say: long}
+  - in: {length: 600}
+    out: {gap: 2, time: 24, push: 480, say: four}
+  - in: {length: 50}
+    out: {gap: 0.5773502691896257, time: 2, push: 40, say: short}

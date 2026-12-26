@@ -1,5 +1,5 @@
 # F7, chapter 10. The three patterns of the hydrogen atoms of ammonia after one of the six moves. The still picture is figs/F7/f7-10-three-from-three.py.
-# The gray numbers belong to the places and do not move. The size of a ball shows its number, and its color is the sign.
+# The grey numbers belong to the places and do not move. The size of a ball shows its number, and its colour is the sign.
 uses: space
 inputs:
   - key: pattern

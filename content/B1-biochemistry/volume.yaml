@@ -5,14 +5,14 @@ description: >-
 slug: biochemistry
 level: undergraduate
 year: 2
-budget: 500                      # the plan counts 570; Chapters 1 and 3 are built and counted first (docs/plan/volumes/B1.md, Section 2.3)
+budget: 654                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 556, front and back matter 36, index 2, solutions 60
 prerequisites: [O1, P2]
 math3: []
 phys3: []
 cas: [6]
 units: SI
 lean_lib: B1
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all fourteen chapters are written; no person has read the volume yet
 chapters:
   - 01-the-cell-as-a-chemist-sees-it
   - 02-water-weak-bonds-and-ph

@@ -1,0 +1,12 @@
+key: schwarzenbach1952
+type: article
+authors: [G. Schwarzenbach]
+title: "Der Chelateffekt"
+journal: Helvetica Chimica Acta
+year: 1952
+doi: 10.1002/hlca.19520350721
+accessed: 2026-12-25
+open: false
+note: "Not opened. Only the title and the year are used."
+uses:
+  I2/11: "The name of the effect."

@@ -1,0 +1,15 @@
+key: fischer2016
+type: article
+authors: [Alastair J. Fischer, Gemma Ghelardi]
+title: "The Precautionary Principle, Evidence-Based Medicine, and Decision Theory in Public Health Evaluation"
+journal: "Frontiers in Public Health"
+volume: 4
+year: 2016
+pages: "107"
+doi: 10.3389/fpubh.2016.00107
+accessed: 2026-12-25
+open: true
+license: CC BY 4.0
+note: "Read in parts. We take the words of the declaration of Rio from this paper."
+uses:
+  E2/14: "The words of the declaration of Rio about threats and measures."

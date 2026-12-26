@@ -2,7 +2,11 @@
 title: Preface
 ---
 
-Break an egg into a pan. The clear part runs like thin syrup. A few minutes later it is white and firm, and no way of cooling makes it clear again. Nobody added anything, and the atoms of the white are the same as before. Each large molecule in it has the same bonds along its chain. What changed is the shape of the chains and what they do to each other.
+Break an egg into a pan. The clear part runs like thin syrup. A few minutes later it is white and firm, and no way of cooling makes it clear again. Nobody added anything, and the atoms of the white are the same as before. Each large molecule in it has the same bonds along its chain. What changed is the shape of the chains and what they do to each other (@fig:b1-one-egg).
+
+::: figure fig:b1-one-egg {fig=b1-00-one-egg width=1}
+One egg, before the heat and after it. The colours of the pan and the egg are those that one sees. The threads in the lenses are signs for the chains of the proteins. They are far too few and not to scale.
+:::
 
 This is a book about such molecules. Living things are made of them, and so are bread, wool, milk and paper. They look like a subject for people who keep long lists in their heads: twenty amino acids, hundreds of enzymes, thousands of names. This volume begins at another end. It asks three questions of each molecule. *Which weak forces hold it? Which charge has it at this pH? How fast does it do its work?* You bring the answers with you, because they are the chemistry of Volumes O1 and P2.
 
@@ -39,4 +43,4 @@ It has no method for work with bacteria, viruses, cells, blood or genes. A subst
 
 One author plans and leads this book. AI agents write most of the text, the figures and the programs, and other agents read each chapter and repair it. The shapes of the proteins come from the files of the Protein Data Bank, where the people who measured them give them to everybody. Distances and angles on these pages are computed from those files. A number from a paper stands beside its source, and where we could read only the abstract, the text says it.
 
-Some things are not done. This volume is a draft, and its chapters come one by one. No person has read it from the first page to the last. No person has done its home labs. No person with training in safety has read its safety pages. If you do one of these things, we would like to hear from you, at github.com/tamnd/chemistry3-handbook.
+Some things are not done. This volume is a draft. All fourteen chapters are written, but no person has read it from the first page to the last. No person has done its home labs. No person with training in safety has read its safety pages. If you do one of these things, we would like to hear from you, at github.com/tamnd/chemistry3-handbook.
