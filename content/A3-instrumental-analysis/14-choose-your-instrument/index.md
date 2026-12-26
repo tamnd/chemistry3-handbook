@@ -47,7 +47,7 @@ These are the answers. For question 1: 1. For question 2: 13 percent, because sq
 
 ## Predict
 
-You may weigh an old coin, measure it with a ruler and hold a magnet to it. Nothing else is allowed. Can you tell if the coin is pure nickel?
+Suppose that somebody has weighed an old coin, measured it with a ruler and held a magnet to it. Nothing else is allowed. Do these three tell if the coin is pure nickel?
 
 - Yes, always. Weight and size give the density, and each metal has its own.
 - Yes for some coins and no for others.
