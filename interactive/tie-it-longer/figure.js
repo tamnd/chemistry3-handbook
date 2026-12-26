@@ -22,7 +22,7 @@ chbFigure("tie-it-longer", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], n, k, d = "", x, y, last = [330, 150];
       [-3, -2, -1, 0, 1].forEach(function (g) { out.push(line("grid", X, py(g), X + WIDE, py(g)), text("num", X - 6, py(g) + 4, g < 0 ? t.num(Math.pow(10, g), -g) : String(Math.pow(10, g)), "end")); });
       out.push(line("axis", X, Y, X + WIDE, Y), line("axis", X, Y, X, py(HIGH)), text("num", 10, 22, "mol/L", "start"));
-      out.push(text("num", X + WIDE, H - 14, vi ? "số carbon trong chuỗi" : "carbon atoms in the chain", "end"));
+      out.push(text("num", X + WIDE, H - 14, vi ? "số carbon trong mạch" : "carbon atoms in the chain", "end"));
       out.push('<line x1="' + X + '" y1="' + py(v.free).toFixed(1) + '" x2="' + (X + WIDE) + '" y2="' + py(v.free).toFixed(1) + '" stroke-width="2" stroke-dasharray="5 4" ' + ink("stroke", FREE) + "/>");
       for (n = 2; n <= 8; n++) {
         y = py(log10(REACH[n - 2]));
@@ -37,7 +37,7 @@ chbFigure("tie-it-longer", (function () {
       [[324, 153], last].forEach(function (p) { out.push('<circle cx="' + p[0] + '" cy="' + p[1] + '" r="9" ' + ink("fill", CHAIN) + '/><text x="' + p[0] + '" y="' + (p[1] + 4) + '" text-anchor="middle" font-size="12" fill="#ffffff">N</text>'); });
       out.push('<circle cx="334" cy="222" r="9" fill="none" stroke="#8A94A3" stroke-width="1.6" stroke-dasharray="3 3"/>');
       out.push(text("num", 350, 227, vi ? "chỗ trống" : "the free place", "start"));
-      out.push(text("num", W - 12, 40, vi ? "chuỗi: các chấm" : "the chain: dots", "end", " " + ink("fill", CHAIN)));
+      out.push(text("num", W - 12, 40, vi ? "mạch: các chấm" : "the chain: dots", "end", " " + ink("fill", CHAIN)));
       out.push(text("num", W - 12, 60, vi ? "phối tử tự do: nét đứt" : "a free ligand: dashes", "end", " " + ink("fill", FREE)));
       return out.join("");
     },
