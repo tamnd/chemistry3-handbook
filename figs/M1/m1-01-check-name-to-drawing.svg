@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.09pt" height="86.47pt" viewBox="0 0 350.09 86.47">
 <!-- figure m1-01-check-name-to-drawing from figs/M1/m1-01-check-name-to-drawing.py, function empty; fig:btl-check-name-to-drawing -->
-<metadata id="m3-figure">{"name": "m1-01-check-name-to-drawing", "source": "figs/M1/m1-01-check-name-to-drawing.py", "function": "empty", "labels": ["fig:btl-check-name-to-drawing"], "sha256": "6c96e2021e11ca7fb8bc763a1483cf3967c55883b5f42e4e8029c82b023b03cc", "kind": "structure", "alt": "Three empty pairs of brackets with an open bond at each side. The names under them are polytetrafluoroethylene, polypropylene and poly(4-methylstyrene)."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-check-name-to-drawing", "source": "figs/M1/m1-01-check-name-to-drawing.py", "function": "empty", "labels": ["fig:btl-check-name-to-drawing"], "sha256": "d94333ee1bf1986a2029050114be2a6ef29f205fde3111b15a5365cd25f0eb50", "kind": "structure", "alt": "Three empty pairs of brackets with an open bond at each side. The names under them are polytetrafluoroethylene, polypropylene and poly(4-methylstyrene)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

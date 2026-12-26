@@ -430,4 +430,9 @@ symbols:
     meaning: "share of the arms that sit on units with more than two arms"
     concept: gel-point
     volume: M1/06-networks-and-gels
+  - latex: q
+    macro: ""
+    meaning: "mean number of cuts for each chain"
+    concept: chain-scission
+    volume: M1/14-the-life-of-a-plastic
     local: true

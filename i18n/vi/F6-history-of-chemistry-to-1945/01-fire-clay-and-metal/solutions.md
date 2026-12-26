@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/solutions.md
-source_hash: 95ba692e
+source_hash: 8ed0ad9b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

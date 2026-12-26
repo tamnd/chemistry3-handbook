@@ -1,0 +1,33 @@
+code: F5
+title: Lập trình và dữ liệu cho người học hoá
+description: >-
+  Trên một cái nhãn có ghi Ca(OH)₂, và bạn thấy ngay là có hai H. Một chương trình thì thấy bảy kí tự xếp hàng, hết kí tự này đến kí tự khác. Nó làm thế nào mà biết được? Từ câu hỏi ấy, tập sách đi đến những việc lấp đầy ngày làm việc của một nhà hoá học: những tệp không nói mình là gì, những đồ thị nói dối, một đường cong mà máy tính đã khớp rất đẹp và rất sai, một pic to hay nhỏ là do đường bạn vẽ bên dưới nó, hai mươi phản ứng cùng một lúc, một cái chai có mười lăm dạng chất, một tế bào có ba mươi bản sao của một phân tử, và một bản ghi trong cơ sở dữ liệu mà ai đó đã gõ sai. Bạn viết những chương trình nhỏ bằng Go, lúc đầu bằng bút chì rồi sau đó bằng máy, và ở mỗi chương bạn học một thói quen giúp bắt được con số trông thì đúng mà không đúng. Cuối cùng, bạn lấy số liệu mở của một bài báo, dựng lại hình và hai hằng số của nó bằng một lệnh, rồi đưa thư mục ấy cho một người bạn, và máy tính của người ấy in ra đúng những chữ số ấy.
+slug: programming-and-data-for-chemists
+level: undergraduate
+year: 2
+budget: 720                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 610, front and back matter 38, index 2, solutions 70
+prerequisites: [F1, F3]
+math3: [C1]
+phys3: []
+cas: [65]
+units: SI
+lean_lib: F5
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-hello-water
+  - 02-tests
+  - 03-files-from-instruments
+  - 04-plots
+  - 05-fitting
+  - 06-peaks
+  - 07-spectra
+  - 08-many-reactions
+  - 09-equilibrium-by-computer
+  - 10-random-molecules
+  - 11-graphs
+  - 12-databases
+  - 13-one-command
+source: content/F5-programming-and-data-for-chemists/volume.yaml
+source_hash: b261f7e6
+translator: agent:vi-2026-12
+reviewed_by: ""

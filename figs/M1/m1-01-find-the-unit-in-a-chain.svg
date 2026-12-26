@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure m1-01-find-the-unit-in-a-chain from figs/M1/m1-01-find-the-unit-in-a-chain.py, function chain; fig:btl-find-the-unit -->
-<metadata id="m3-figure">{"name": "m1-01-find-the-unit-in-a-chain", "source": "figs/M1/m1-01-find-the-unit-in-a-chain.py", "function": "chain", "labels": ["fig:btl-find-the-unit"], "sha256": "128a77d12a590d3c83eae803e4379ea2b20e6d30673ce7a3c61ef0bae1a7315f", "kind": "structure", "alt": "A zigzag chain with twelve corners. A short branch sticks up at every second corner. A tinted window holds two corners, and one of them has its branch."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-find-the-unit-in-a-chain", "source": "figs/M1/m1-01-find-the-unit-in-a-chain.py", "function": "chain", "labels": ["fig:btl-find-the-unit"], "sha256": "3b3c322021fa0c8b8fe34251ec9b1b7fdfe0a0f6bbc25b8d2d5044acf8bb3f15", "kind": "structure", "alt": "A zigzag chain with twelve corners. A short branch sticks up at every second corner. A tinted window holds two corners, and one of them has its branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

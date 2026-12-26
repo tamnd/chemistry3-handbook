@@ -55,8 +55,8 @@ chbFigure("walk-the-ten-steps", (function () {
       var vi = t.lang === "vi", n = Math.round(v.n), out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', form = FORMS[n], k, paid = (n > 0 ? 1 : 0) + (n > 2 ? 1 : 0), made = m.net + paid, x = 232, len;
       if (form.length === 1) out += chain(98, 30, form[0], 34);
       else out += chain(50, 64, form[0], 42) + chain(156, 64, form[1], 42);
-      if (n === 4) out += text(50, 178, vi ? "dihydroxyacetone" : "dihydroxyacetone") + text(50, 193, "phosphate") + text(156, 178, "glyceraldehyde") + text(156, 193, "3-phosphate");
-      else out += text(98, form.length === 1 ? 232 : 186, NAMES[n]);
+      if (n === 4) out += text(55, 178, "dihydroxyacetone") + text(55, 193, "phosphate") + text(160, 178, "glyceraldehyde") + text(160, 193, "3-phosphate");
+      else out += text(102, form.length === 1 ? 232 : 186, NAMES[n]);
       out += text(98, 256, n === 0 ? (vi ? "trước bước 1" : "before step 1") : (vi ? "sau bước " : "after step ") + n);
       out += '<line class="axis" x1="216" y1="14" x2="216" y2="254"/>';
       out += text(x, 28, vi ? "carbon" : "carbon", "start");

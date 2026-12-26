@@ -50,7 +50,7 @@ You need paper, a pencil and a calculator. No substance is used, so you need no 
 
 - **A made ethanol,** 10 mmol of it. Six electrons for each carbon atom is the number of ethanol and of no other product in the list. So these cells make lactate, ethanol and CO₂, one of each from a glucose.
 - **C made hydrogen,** 41 mmol. No carbon is missing, but a third of the electrons is. The only product without carbon that carries electrons is H₂. A gas that nobody collected!
-- **B is a trap.** Four electrons for each carbon atom fit to acetic acid, 2.1 mmol, *and* to lactic acid, 1.4 mmol. The books cannot tell them apart, because both have the formula $(\ce{CH2O})_n$. When we made up the case, we took acetic acid. You could not know it.
+- **B is a trap.** Four electrons for each carbon atom fit acetic acid, 2.1 mmol, *and* lactic acid, 1.4 mmol. The books cannot tell them apart, because both have the formula $(\ce{CH2O})_n$. When we made up the case, we took acetic acid. You could not know it.
 
 And the doubt? In case B 2 percent more of the CO₂ change the missing carbon from 4.3 to 4.0. With 2 percent more of the ethanol the missing electrons fall from 17 to 14. A small hole is a difference of large numbers, and it suffers from the errors of all of them. In A and C the holes are large, and they stand.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m1-03-problem-three-peaks from figs/M1/m1-03-problem-three-peaks.py, function peaks; fig:avg-problem-three-peaks -->
-<metadata id="m3-figure">{"name": "m1-03-problem-three-peaks", "source": "figs/M1/m1-03-problem-three-peaks.py", "function": "peaks", "labels": ["fig:avg-problem-three-peaks"], "sha256": "93fd6c4d9f88225a5e3c9802ceeafbc6860b5cec5f17309f60a7cb039c3999fb", "kind": "graph", "alt": "A recorder trace against the counts from 30 to 42, with a tick at every half count. Three narrow peaks have their tops at 33.0, 36.5 and 39.5."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-three-peaks", "source": "figs/M1/m1-03-problem-three-peaks.py", "function": "peaks", "labels": ["fig:avg-problem-three-peaks"], "sha256": "1d38796697de44b2876076e62d4579f1dbd5343ed063b075f2cf898a7dd4bc19", "kind": "graph", "alt": "A recorder trace against the counts from 30 to 42, with a tick at every half count. Three narrow peaks have their tops at 33.0, 36.5 and 39.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

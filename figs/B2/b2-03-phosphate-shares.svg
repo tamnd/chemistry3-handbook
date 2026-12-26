@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure b2-03-phosphate-shares from figs/B2/b2-03-chain.py, function shares; fig:adp-phosphate-shares -->
-<metadata id="m3-figure">{"name": "b2-03-phosphate-shares", "source": "figs/B2/b2-03-chain.py", "function": "shares", "labels": ["fig:adp-phosphate-shares"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "structure", "alt": "Left: three drawings of the phosphate ion with one hydrogen, and arrows with two heads between them. The double bond stands at another oxygen each time, and the two minus signs at the other two. Right: one oxygen between two phosphorus atoms, with an arrow from it to each side."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-phosphate-shares", "source": "figs/B2/b2-03-chain.py", "function": "shares", "labels": ["fig:adp-phosphate-shares"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "structure", "alt": "Left: three drawings of the phosphate ion with one hydrogen, and arrows with two heads between them. The double bond stands at another oxygen each time, and the two minus signs at the other two. Right: one oxygen between two phosphorus atoms, with an arrow from it to each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

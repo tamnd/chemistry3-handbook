@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-06-net-with-weak-links from figs/M1/m1-06-net-with-weak-links.py, function net_with_weak_links; fig:gel-net-with-weak-links -->
-<metadata id="m3-figure">{"name": "m1-06-net-with-weak-links", "source": "figs/M1/m1-06-net-with-weak-links.py", "function": "net_with_weak_links", "labels": ["fig:gel-net-with-weak-links"], "sha256": "30f9c0a37bf315da4f9aa14c82f6e7dee6ac418459c339147d78539f99dfc6ec", "kind": "particles", "alt": "Three panels. A cured glue: four chains meet at one dot, a bond. Gelatine: three chains lie side by side along a part of their length with dotted lines between them. Alginate: two chains with minus signs hold a row of calcium ions between them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-net-with-weak-links", "source": "figs/M1/m1-06-net-with-weak-links.py", "function": "net_with_weak_links", "labels": ["fig:gel-net-with-weak-links"], "sha256": "d82e2e21d2f5d7e23911c31ef24b68a793d1393966c86b0cca7c05f689bda3b9", "kind": "particles", "alt": "Three panels. A cured glue: four chains meet at one dot, a bond. Gelatine: three chains lie side by side along a part of their length with dotted lines between them. Alginate: two chains with minus signs hold a row of calcium ions between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

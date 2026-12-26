@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m1-08-summary-two-signs from figs/M1/m1-08-summary-two-signs.py, function f; fig:cei-summary -->
-<metadata id="m3-figure">{"name": "m1-08-summary-two-signs", "source": "figs/M1/m1-08-summary-two-signs.py", "function": "f", "labels": ["fig:cei-summary"], "sha256": "3a230164ffab9cce38086c607f03415b0cd3ad387909e58d87a505df074d48b5", "kind": "map", "alt": "Boxes with arrows. Left above: heat, from the bonds, less when there is a crowd. Left below: freedom, nearly the same for all, more when the monomer is thin. Both lead to the ceiling. From there one arrow leads up to: colder, chains grow, and one down to: hotter, chains open. A note at the two ends says: only with a living end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-summary-two-signs", "source": "figs/M1/m1-08-summary-two-signs.py", "function": "f", "labels": ["fig:cei-summary"], "sha256": "854f9fd7ac2c0c028edfb1f5e01175c68ea1313a3a98178bd73ac1c8fd1cdc1c", "kind": "map", "alt": "Boxes with arrows. Left above: heat, from the bonds, less when there is a crowd. Left below: freedom, nearly the same for all, more when the monomer is thin. Both lead to the ceiling. From there one arrow leads up to: colder, chains grow, and one down to: hotter, chains open. A note at the two ends says: only with a living end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

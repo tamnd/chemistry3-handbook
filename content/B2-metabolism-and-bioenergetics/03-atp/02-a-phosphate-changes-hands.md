@@ -31,7 +31,7 @@ So of the 30.5 the new molecule keeps 13.8, and 16.7 are paid for being sure tha
 How does the group get across? The partner brings an oxygen atom with a free pair of electrons, for glucose the oxygen at the end of its carbon 6. This oxygen comes to the last phosphorus of ATP from one side. On the opposite side is the oxygen that links the phosphorus to ADP. The new bond grows while the old one gets long (@fig:adp-in-line). Three things in one line: the oxygen that comes, the phosphorus, and the oxygen that goes. The word for this is *in line*.
 
 ::: figure fig:adp-in-line {fig=b2-03-in-line-transfer width=1}
-One phosphoryl transfer. A curved arrow starts at the free pair of the oxygen that comes and ends at phosphorus. A second one starts at the bond to ADP and ends at the oxygen that goes. In the middle phosphorus has five partners. A magnesium ion holds the chain. The base B takes the H⁺.
+One phosphoryl transfer. A curved arrow starts at the free pair of the oxygen that comes and ends at phosphorus. A second one starts at the bond to ADP and ends at the oxygen that goes. In the middle phosphorus has five partners. A magnesium ion holds the chain. The base B takes the H⁺, and the pair of the O−H bond stays with the oxygen. The charges are left out in the middle.
 :::
 
 You know this dance from O1. When one group pushes another one off a carbon atom, it comes from behind, too (@sec:sub-from-behind). There is one difference. Carbon with five partners is only the top of a hill. Phosphorus is larger, and it can bear five partners more easily.

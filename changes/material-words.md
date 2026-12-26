@@ -1,0 +1,1 @@
+- Safety: The clear plastic cup and the drinking glass of the list of materials keep their limits and rules. Their names say the limit now, and a lab that only names a cup in its text is no fault any more. The labs written before the two entries came do this.

@@ -46,6 +46,6 @@ sims: []
 data: []
 sources: [goblogchacha2024, goblogrand2024, gorand2026, metropolis1953, poisoncontrolfirstaid2026, taniguchi2010, trcek2018, tversky1971]
 source: content/F5-programming-and-data-for-chemists/10-random-molecules/chapter.yaml
-source_hash: 706e0739
+source_hash: ba6fb413
 translator: agent:vi-2026-12
 reviewed_by: ""

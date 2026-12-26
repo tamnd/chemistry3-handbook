@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure m1-12-error-ring-stays-in-the-chain from figs/M1/m1-12-error-ring-stays-in-the-chain.py, function f; fig:rop-error-beads -->
-<metadata id="m3-figure">{"name": "m1-12-error-ring-stays-in-the-chain", "source": "figs/M1/m1-12-error-ring-stays-in-the-chain.py", "function": "f", "labels": ["fig:rop-error-beads"], "sha256": "330d516c87da43647a86939c73d11788f58c4968c97e76a033bf4eca607a23cc", "kind": "structure", "alt": "Above, with a cross, five closed rings of six dots hang on a line. Below, with a hook, the same thirty dots stand in one zigzag line; each group of six dots has opened between two of its dots and is joined to the next group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-error-ring-stays-in-the-chain", "source": "figs/M1/m1-12-error-ring-stays-in-the-chain.py", "function": "f", "labels": ["fig:rop-error-beads"], "sha256": "84aa52caeae696a9f848f46950516ba3068dfeade6e4e5c026638995007ba547", "kind": "structure", "alt": "Above, with a cross, five closed rings of six dots hang on a line. Below, with a hook, the same thirty dots stand in one zigzag line; each group of six dots has opened between two of its dots and is joined to the next group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

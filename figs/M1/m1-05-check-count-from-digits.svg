@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.25pt" height="17.93pt" viewBox="0 0 275.25 17.93">
 <!-- figure m1-05-check-count-from-digits from figs/M1/m1-05-check-count-from-digits.py, function row; fig:flr-check-count-from-digits -->
-<metadata id="m3-figure">{"name": "m1-05-check-count-from-digits", "source": "figs/M1/m1-05-check-count-from-digits.py", "function": "row", "labels": ["fig:flr-check-count-from-digits"], "sha256": "b1c350001f49f97d883a4fc9ec2aff093fe33a73b7d3b2a98d486ac6d1e8646e", "kind": "drawing", "alt": "One row of forty random digits: 7838207163 7398701484 4194654528 6944859016."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-check-count-from-digits", "source": "figs/M1/m1-05-check-count-from-digits.py", "function": "row", "labels": ["fig:flr-check-count-from-digits"], "sha256": "9742170feac531944a9f51f7e9b80815afaf5c1c8d8bfd593954e765ab7a705f", "kind": "drawing", "alt": "One row of forty random digits: 7838207163 7398701484 4194654528 6944859016."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

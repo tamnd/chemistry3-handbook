@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure m1-01-answer-which-unit from figs/M1/m1-01-answer-which-unit.py, function two; fig:btl-answer-which-unit -->
-<metadata id="m3-figure">{"name": "m1-01-answer-which-unit", "source": "figs/M1/m1-01-answer-which-unit.py", "function": "two", "labels": ["fig:btl-answer-which-unit"], "sha256": "809c9954c512928452e131815cd04acc367c23539cf3134e44f402ff70b2bb50", "kind": "structure", "alt": "Top: two copies of R in a row. At the place where they meet, two oxygen atoms are bonded to each other, marked with a red cross. Bottom: two copies of P. At the place where they meet, an oxygen atom is bonded to a CH2 group, marked with a green hook."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-answer-which-unit", "source": "figs/M1/m1-01-answer-which-unit.py", "function": "two", "labels": ["fig:btl-answer-which-unit"], "sha256": "fb265217839e898c8901dca72d172e8a1ab23b191f8588505aaaa71331d31e87", "kind": "structure", "alt": "Top: two copies of R in a row. At the place where they meet, two oxygen atoms are bonded to each other, marked with a red cross. Bottom: two copies of P. At the place where they meet, an oxygen atom is bonded to a CH2 group, marked with a green hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

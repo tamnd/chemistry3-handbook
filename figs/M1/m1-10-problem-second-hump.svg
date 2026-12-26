@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="148.87pt" viewBox="0 0 378.1 148.87">
 <!-- figure m1-10-problem-second-hump from figs/M1/m1-10-problem-second-hump.py, function hump; fig:ctl-problem-hump -->
-<metadata id="m3-figure">{"name": "m1-10-problem-second-hump", "source": "figs/M1/m1-10-problem-second-hump.py", "function": "hump", "labels": ["fig:ctl-problem-hump"], "sha256": "78ae086aadbb9e8f615767b3b6713f230b93d2a135fbea5fc64d129220fd84f5", "kind": "graph", "alt": "Mass against the logarithm of the chain mass from 2000 to 60,000 g/mol. A high peak at 10,000 and a small one at 20,000, a tenth as high."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-problem-second-hump", "source": "figs/M1/m1-10-problem-second-hump.py", "function": "hump", "labels": ["fig:ctl-problem-hump"], "sha256": "935211802409f3de7b39ed593e80cd391dc8e848da7435ee287970e8cc7a77f5", "kind": "graph", "alt": "Mass against the logarithm of the chain mass from 2000 to 60,000 g/mol. A high peak at 10,000 and a small one at 20,000, a tenth as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

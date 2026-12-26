@@ -44,6 +44,6 @@ sims: []
 data: []
 sources: [ciaaw2026, gospec2026, gostart2026, pea1986, pike2013, wikipediagolanguage2026, wikipediahelloworld2026, wikipediastackdatatype2026, wikipediautf82026]
 source: content/F5-programming-and-data-for-chemists/01-hello-water/chapter.yaml
-source_hash: 18683448
+source_hash: fec0a08c
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p6-00-two-books from figs/P6/p6-00-two-books.py, function books; fig:p6-two-books -->
-<metadata id="m3-figure">{"name": "p6-00-two-books", "source": "figs/P6/p6-00-two-books.py", "function": "books", "labels": ["fig:p6-two-books"], "sha256": "608c9be5eb0a94a47a6857a003bda41dfcf2feeee6d36159a3000ae3c736b207", "kind": "story", "alt": "Two books. The left one shows three ladders of levels, for H2, HD and D2, and the words levels of one molecule. The right one shows a thermometer, a gauge and the constant 3.28 at 296.8 K. Between them stands a bridge of small squares of paper, some of them with a mark, with the words count the ways."}</metadata>
+<metadata id="m3-figure">{"name": "p6-00-two-books", "source": "figs/P6/p6-00-two-books.py", "function": "books", "labels": ["fig:p6-two-books"], "sha256": "9cab06f0612e796d69b9b5c61a3ff2a0ecf70c377778a972553d4b8bac58eaee", "kind": "story", "alt": "Two books. The left one shows three ladders of levels, for H2, HD and D2, and the words levels of one molecule. The right one shows a thermometer, a gauge and the constant 3.28 at 296.8 K. Between them stands a bridge of small squares of paper, some of them with a mark, with the words count the ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

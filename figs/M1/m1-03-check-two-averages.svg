@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-03-check-two-averages from figs/M1/m1-03-check-two-averages.py, function check; fig:avg-check-two-averages -->
-<metadata id="m3-figure">{"name": "m1-03-check-two-averages", "source": "figs/M1/m1-03-check-two-averages.py", "function": "check", "labels": ["fig:avg-check-two-averages"], "sha256": "147a3327e9564bea05901a55583c2ffa6e4509dd4a15006b0701a0964a1a3ed5", "kind": "drawing", "alt": "A table with four rows for chains of 10, 10, 10 and 50 kilograms per mole, each drawn with one bead for each 10. The column of the masses is filled, and the column of the squares and both sums are empty."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-check-two-averages", "source": "figs/M1/m1-03-check-two-averages.py", "function": "check", "labels": ["fig:avg-check-two-averages"], "sha256": "297b8a2cc014d09efd703622ef4b18c69cd085fdd3f7bc117edc941ed43a8804", "kind": "drawing", "alt": "A table with four rows for chains of 10, 10, 10 and 50 kilograms per mole, each drawn with one bead for each 10. The column of the masses is filled, and the column of the squares and both sums are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

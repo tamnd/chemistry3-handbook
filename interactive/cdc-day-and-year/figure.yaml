@@ -1,0 +1,46 @@
+# T2, chapter 3. The wave in the ground: exp(-z) cos(2 pi turn - z), z = depth / delta, delta = sqrt(a P / pi) with a = 5e-7 m2/s (goes() and ground() in figs/T2/_t2_03.py).
+# `turn` is the part of the period since the warmest time above. The still picture is figs/T2/t2-03-day-and-year-in-the-ground.py.
+inputs:
+  - key: turn
+    label: {en: "Time since the warmest moment, as a part of the day or the year", vi: "Thời gian kể từ lúc ấm nhất, tính theo phần của ngày hoặc năm"}
+    min: 0
+    max: 1
+    step: 0.025
+    start: 0
+  - key: year
+    label: {en: "0 = the day, 1 = the year", vi: "0 = một ngày, 1 = một năm"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: delta
+    label: {en: "Depth with 37 % of the swing, in metres", vi: "Độ sâu còn 37 % dao động, tính bằng mét"}
+    digits: 3
+  - key: top
+    label: {en: "Change at the surface, in % of the swing", vi: "Thay đổi ở mặt đất, tính bằng % của dao động"}
+    digits: 3
+  - key: deep
+    label: {en: "Change in that depth, in % of the swing", vi: "Thay đổi ở độ sâu đó, tính bằng % của dao động"}
+    digits: 3
+say:
+  warm:
+    en: "The surface is warmer than its mean. Follow the curve down: somewhere the ground is colder than its mean."
+    vi: "Mặt đất ấm hơn mức trung bình. Hãy theo đường cong xuống dưới: có chỗ đất lạnh hơn mức trung bình."
+  cold:
+    en: "The surface is colder than its mean. Farther down the warm time is still on its way."
+    vi: "Mặt đất lạnh hơn mức trung bình. Ở dưới sâu, đợt ấm vẫn đang đi xuống."
+  turns:
+    en: "The surface goes through its mean. The ground below still has the last warm or cold time in it."
+    vi: "Mặt đất đang đi qua mức trung bình. Đất bên dưới vẫn còn giữ đợt ấm hoặc đợt lạnh vừa qua."
+checks:
+  - in: {turn: 0, year: 0}
+    out: {delta: 0.117264602857, top: 100, deep: 19.8766110346, say: warm}
+  - in: {turn: 0.25, year: 0}
+    out: {delta: 0.117264602857, top: 0, deep: 30.9559875653, say: turns}
+  - in: {turn: 0.5, year: 1}
+    out: {delta: 2.24118941725, top: -100, deep: -19.8766110346, say: cold}
+  - in: {turn: 0.875, year: 1}
+    out: {delta: 2.24118941725, top: 70.7106781187, deep: -7.83430227616, say: warm}
+  - in: {turn: 0.1, year: 0}
+    out: {delta: 0.117264602857, top: 80.9016994375, deep: 34.2759890786, say: warm}
