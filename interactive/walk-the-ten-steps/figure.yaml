@@ -1,0 +1,81 @@
+# B2, chapter 5, section 1. The molecules of glycolysis as open chains, with the number of each carbon atom in glucose. Beside them the four books for one
+# glucose: carbon atoms, electrons on trays, ATP paid and made, and the Gibbs energy that is spent so far in the red blood cell at 37 degrees Celsius
+# (Table C of the plan of B2, figs/B2/_b2_numbers.py; steps 6 to 10 run twice). The still picture is figs/B2/b2-05-chains.py (b2-05-ten-molecules).
+inputs:
+  - key: n
+    label: {en: "Steps done", vi: "Số bước đã xong"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: net
+    label: {en: "ATP made less ATP paid", vi: "ATP tạo ra trừ ATP đã trả"}
+    digits: 0
+  - key: trays
+    label: {en: "Loaded trays, NADH", vi: "Khay đã đầy, NADH"}
+    digits: 0
+  - key: chain
+    label: {en: "Phosphate groups on the chains", vi: "Nhóm phosphate trên các mạch"}
+    digits: 0
+  - key: g
+    label: {en: "Gibbs energy so far", vi: "Năng lượng Gibbs đến đây"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  after-0:
+    en: "Glucose with six carbon atoms, on the inside of the cell. All four books are still empty."
+    vi: "Glucose với sáu nguyên tử carbon, ở bên trong tế bào. Cả bốn quyển sổ còn trống."
+  after-1:
+    en: "ATP put a phosphate on carbon 6. The sugar cannot leave the cell any more."
+    vi: "ATP gắn một phosphate vào carbon 6. Đường không ra khỏi tế bào được nữa."
+  after-2:
+    en: "The C=O moved from carbon 1 to carbon 2. Now a cut gives two equal lengths."
+    vi: "Nhóm C=O chuyển từ carbon 1 sang carbon 2. Bây giờ một nhát cắt cho hai nửa dài bằng nhau."
+  after-3:
+    en: "A second ATP put a phosphate on carbon 1. Each half will have a handle."
+    vi: "ATP thứ hai gắn một phosphate vào carbon 1. Mỗi nửa sẽ có một tay cầm."
+  after-4:
+    en: "The bond between carbon 3 and carbon 4 is open. Six became three and three."
+    vi: "Liên kết giữa carbon 3 và carbon 4 đã mở. Sáu thành ba và ba."
+  after-5:
+    en: "The ketone became the aldehyde. From here on both halves are the same molecule, and each step runs twice."
+    vi: "Ketone đã thành aldehyde. Từ đây hai nửa là cùng một phân tử, và mỗi bước chạy hai lần."
+  after-6:
+    en: "Two NAD⁺ took the electrons, and two free phosphates came on from the water. ATP was not used for them."
+    vi: "Hai NAD⁺ nhận các electron, và hai phosphate tự do từ nước gắn vào. Việc này không dùng ATP."
+  after-7:
+    en: "Two phosphates went to ADP. The loan of the first act is paid back."
+    vi: "Hai phosphate chuyển sang ADP. Khoản vay của hồi một đã trả xong."
+  after-8:
+    en: "The last phosphate of each half moved one place up the chain. No book changed but the Gibbs energy."
+    vi: "Phosphate cuối cùng của mỗi nửa chuyển lên một vị trí trên mạch. Chỉ có sổ năng lượng Gibbs thay đổi."
+  after-9:
+    en: "Water left. The phosphate now sits on a molecule that is locked in a form with a double bond."
+    vi: "Nước đã rời đi. Phosphate bây giờ ở trên một phân tử bị khóa trong dạng có liên kết đôi."
+  after-10:
+    en: "Two more ATP. Run twice, this step has the deepest fall of all. For one glucose: 2 pyruvate, 2 NADH, and 2 ATP more than were paid."
+    vi: "Thêm hai ATP. Vì chạy hai lần, bước này xuống dốc nhiều nhất. Với một glucose: 2 pyruvate, 2 NADH, và 2 ATP nhiều hơn số đã trả."
+checks:
+  - in: {n: 0}
+    out: {net: 0, trays: 0, chain: 0, g: 0, say: after-0}
+  - in: {n: 1}
+    out: {net: -1, trays: 0, chain: 1, g: -33.925020507857866, say: after-1}
+  - in: {n: 2}
+    out: {net: -1, trays: 0, chain: 1, g: -36.84460207480793, say: after-2}
+  - in: {n: 3}
+    out: {net: -2, trays: 0, chain: 2, g: -55.651165465621574, say: after-3}
+  - in: {n: 4}
+    out: {net: -2, trays: 0, chain: 2, g: -55.89689357727089, say: after-4}
+  - in: {n: 5}
+    out: {net: -2, trays: 0, chain: 2, g: -53.48714317330098, say: after-5}
+  - in: {n: 6}
+    out: {net: -2, trays: 2, chain: 4, g: -56.07297285207006, say: after-6}
+  - in: {n: 7}
+    out: {net: 0, trays: 2, chain: 2, g: -55.8687233877985, say: after-7}
+  - in: {n: 8}
+    out: {net: 0, trays: 2, chain: 2, g: -54.21848271429824, say: after-8}
+  - in: {n: 9}
+    out: {net: 0, trays: 2, chain: 2, g: -51.98883647217216, say: after-9}
+  - in: {n: 10}
+    out: {net: 2, trays: 2, chain: 0, g: -97.96884138027522, say: after-10}
