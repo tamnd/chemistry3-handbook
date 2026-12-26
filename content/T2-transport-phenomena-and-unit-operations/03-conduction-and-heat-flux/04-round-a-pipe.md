@@ -38,7 +38,7 @@ A pipe is 6 cm wide, so $r_1 = 3$ cm. Its surface is 100 K hotter than the air o
 
 For one metre there are two resistances in a row. The foam has $\ln(r_2/r_1)/2\pi\lambda$, and the air at the outside has $1/(2\pi r_2h)$. With $r_2 = 5$ cm:
 $$ \frac{\ln(5/3)}{2\pi\times\qty{0.04}{W/(m.K)}} = \qty{2.03}{K.m/W} , $$
-$$ \frac{1}{2\pi\times\qty{0.05}{m}\times\qty{10}{W/(m^2.K)}} = \qty{0.32}{K.m/W} . $$
+$$ \frac{1}{2\pi\times\qty{0.05}{m}\times\qty{10}{W/(m^2 K)}} = \qty{0.32}{K.m/W} . $$
 The sum is 2.35 K m/W, and the loss is $100/2.35 = 43$ W/m.
 
 | Foam | Loss in W/m | Saved by this step |

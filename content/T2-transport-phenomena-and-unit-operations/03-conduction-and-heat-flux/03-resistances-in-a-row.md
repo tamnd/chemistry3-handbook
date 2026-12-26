@@ -50,10 +50,10 @@ This gives the staircase in @fig:cdc-staircase. Look at the wool. It is not the 
 Inside it is 20 °C and outside 0 °C. A pane has 4 mm of glass with $\lambda = 1.0$ W/(m K). A gap between two panes has about the resistance 0.18 m² K/W. This is a rounded value for a wide gap with air in it. How much goes through one pane, and how much through two?
 
 *One pane.* The resistances are 0.125 for the air inside, 0.004 for the glass and 0.040 for the air outside. The sum is 0.169 m² K/W, and
-$$ J_q = \frac{\qty{20}{K}}{\qty{0.169}{m^2.K/W}} = \qty{118}{W/m^2} . $$
+$$ J_q = \frac{\qty{20}{K}}{\qty{0.169}{m^2 K/W}} = \qty{118}{W/m^2} . $$
 
 *Two panes.* Now add the gap and the second glass: $0.169 + 0.18 + 0.004 = 0.353$ m² K/W. The flux is
-$$ J_q = \frac{\qty{20}{K}}{\qty{0.353}{m^2.K/W}} = \qty{57}{W/m^2} . $$
+$$ J_q = \frac{\qty{20}{K}}{\qty{0.353}{m^2 K/W}} = \qty{57}{W/m^2} . $$
 
 *Look back.* The answer to the question of the first page is 60 W/m², and the gap of air halved the loss. Now look at the glass. Of the 20 degrees it takes $0.004/0.169 = 2.4\,\%$, half a degree. If you made the pane twice as thick, you would save 2 % of the loss. The glass keeps the wind and the rain out. The air keeps the heat in.
 :::
@@ -94,7 +94,7 @@ With the wool outside, the boundary has 17 °C. With the wool inside it has 2.6 
 In an oven it is 200 °C, and in the kitchen it is 20 °C. The wool is hot, and its conductivity is then about 0.05 W/(m K). The air on the outside gives $1/10 = 0.10$ m² K/W. The inner face has nearly the temperature of the oven. The two sheets of steel have no resistance worth counting. How warm does the outside get, if the wool is 5 cm thick?
 
 The wool has $0.05/0.05 = 1.0$ m² K/W. So
-$$ J_q = \frac{\qty{180}{K}}{\qty{1.10}{m^2.K/W}} = \qty{164}{W/m^2} , $$
+$$ J_q = \frac{\qty{180}{K}}{\qty{1.10}{m^2 K/W}} = \qty{164}{W/m^2} , $$
 and the outer face has $20 + 164\times0.10 = 36$ °C.
 
 | Wool | Flux in W/m² | Outer face |

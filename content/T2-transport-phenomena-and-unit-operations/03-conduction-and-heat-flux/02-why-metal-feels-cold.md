@@ -39,7 +39,7 @@ $$ T_\mathrm{b} = \frac{1.0\times\qty{33}{\degreeCelsius} + 8.0\times\qty{20}{\d
 | aluminium | 24 | 20.5 °C |
 | stainless steel | 8.0 | 21.4 °C |
 | water | 1.6 | 25 °C |
-| wood | 0.52 | 28.5 °C |
+| wood | 0.52 | 28.6 °C |
 | wool cloth | 0.07 | 32.1 °C |
 
 *Look back.* The steel takes the skin down by nearly 12 degrees, the wood by less than 5, and the wool by one. This is what you call cold, neutral and warm. The skin is the thing whose temperature changes, and your nerves sit in the skin.

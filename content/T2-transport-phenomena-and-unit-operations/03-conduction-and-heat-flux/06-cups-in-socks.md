@@ -8,7 +8,7 @@ title: Cups in socks
 
 A cup of warm water stands in a cool room. You put a sock round it, and then a second one. Does the second sock save as much heat as the first? Write down your guess before you read on.
 
-::: lab lab:cdc-wrapped-jar (Warm water in one sock and in four) {kind=home kit=kitchen,measuring adult=true materials="warm-water 500 mL, plastic-cup 2 pieces, cloth 5 pieces, paper 2 pieces, thermometer 1 piece, pocket-scale 1 piece, measuring-jug 1 piece"}
+::: lab lab:cdc-wrapped-jar (Warm water in one sock and in four) {kind=home kit=kitchen,measuring adult=true materials="water 500 mL, warm-water 500 mL, plastic-cup 2 pieces, cloth 5 pieces, paper 2 pieces, thermometer 1 piece, pocket-scale 1 piece, measuring-jug 1 piece"}
 
 You need about an hour and a quarter for two runs. The cloth is five dry cotton socks of the same kind, wide enough for the cup. A tray and a clock come from your kitchen.
 
