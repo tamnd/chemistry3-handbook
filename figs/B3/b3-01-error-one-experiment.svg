@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-01-error-one-experiment from figs/B3/b3-01-error-one-experiment.py, function error_one_experiment; fig:tfp-error -->
-<metadata id="m3-figure">{"name": "b3-01-error-one-experiment", "source": "figs/B3/b3-01-error-one-experiment.py", "function": "error_one_experiment", "labels": ["fig:tfp-error"], "sha256": "c7aaac89ef61c635a1c9992103f9ccc7cb0c84a1fa23babf5ac8c3970e4b669e", "kind": "story", "alt": "Above, a red box: one experiment proved it. Below, four green boxes in a row for 1944, 1949, 1952 and 1953, and under each of them the doubt that it left. An arrow goes from each doubt to the next box."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-error-one-experiment", "source": "figs/B3/b3-01-error-one-experiment.py", "function": "error_one_experiment", "labels": ["fig:tfp-error"], "sha256": "52b1d4ec14c1966cc4536a64b1782de9b018037cb9c3a3f48a233f90d2e02f40", "kind": "story", "alt": "Above, a red box: one experiment proved it. Below, four green boxes in a row for 1944, 1949, 1952 and 1953, and under each of them the doubt that it left. An arrow goes from each doubt to the next box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

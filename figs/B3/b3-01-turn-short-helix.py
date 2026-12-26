@@ -44,11 +44,11 @@ def turn_short_helix(c):
     far = [math.hypot(p[0], p[2]) for s in "AB" for p in places(s, "P")]
     if len(far) != 22 or not 7.5 < min(far) < max(far) < 11.5:
         raise ValueError("the balls of the picture do not make a ring")
-    look(c, 3.6, 4.35, 0.185, False)
+    look(c, 3.6, 4.5, 0.175, False)
     look(c, 9.9, 4.6, 0.25, True)
     words(c, 3.6, 0.3, "from the side")
     words(c, 9.9, 0.3, "along the axis")
-    c.segment((0.3, 0.75), (0.3 + 1.85, 0.75), width=1.2)
+    c.segment((0.3, 0.75), (0.3 + 1.75, 0.75), width=1.2)
     words(c, 0.3, 0.42, "1 nm", "right")
-    c.segment((12.0 - 0.9, 0.95), (12.0 + 1.6 - 0.0, 0.95), width=1.2)
-    words(c, 12.35, 0.62, "1 nm")
+    c.segment((10.8, 0.75), (13.3, 0.75), width=1.2)
+    words(c, 12.9, 0.42, "1 nm")

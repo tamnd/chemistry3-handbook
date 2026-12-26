@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-01-time-line-of-the-gene from figs/B3/b3-01-time-line-of-the-gene.py, function time_line; fig:tfp-time-line -->
-<metadata id="m3-figure">{"name": "b3-01-time-line-of-the-gene", "source": "figs/B3/b3-01-time-line-of-the-gene.py", "function": "time_line", "labels": ["fig:tfp-time-line"], "sha256": "b1d06290fe0cabe5603554bde59c66fe23a182b5f2a9659cc542bbb80ba8f36a", "kind": "story", "alt": "A line of time from 1860 to 1960. Above it Mendel 1866, Johannsen 1909 and Wrinch 1936. Below it Miescher 1869 and Levene about 1910. The two sides meet in 1944, and the blender of 1952 and the helix of 1953 follow."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-time-line-of-the-gene", "source": "figs/B3/b3-01-time-line-of-the-gene.py", "function": "time_line", "labels": ["fig:tfp-time-line"], "sha256": "47db8b25cd704b8c9c5742f59dc0713b2c038bfa5e51f773caee043bbf2c78a0", "kind": "story", "alt": "A line of time from 1860 to 1960. Above it Mendel 1866, Johannsen 1909 and Wrinch 1936. Below it Miescher 1869 and Levene about 1910. The two sides meet in 1944, and the blender of 1952 and the helix of 1953 follow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

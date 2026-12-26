@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.27pt" viewBox="0 0 378.1 223.27">
 <!-- figure b3-01-which-bond-is-cut from figs/B3/b3-01-which-bond-is-cut.py, function which_bond_is_cut; fig:tfp-which-bond -->
-<metadata id="m3-figure">{"name": "b3-01-which-bond-is-cut", "source": "figs/B3/b3-01-which-bond-is-cut.py", "function": "which_bond_is_cut", "labels": ["fig:tfp-which-bond"], "sha256": "73cc95865dd21b811eef5a6609ef1481468a6e12d5c149d3f5df1dee071c1bd0", "kind": "structure", "alt": "Three plans with scissors. In a protein they open the bond between carbon and nitrogen. In RNA they open the bond from phosphorus to the oxygen of the next sugar, and an OH group stands beside the link. In DNA they open the bond from phosphorus to the oxygen of the sugar above, and there is no OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-which-bond-is-cut", "source": "figs/B3/b3-01-which-bond-is-cut.py", "function": "which_bond_is_cut", "labels": ["fig:tfp-which-bond"], "sha256": "a0cdb63ed6b266e30d103b156d7b69b49359a515d894fa53270010b7192dafdc", "kind": "structure", "alt": "Three plans with scissors. In a protein they open the bond between carbon and nitrogen. In RNA they open the bond from phosphorus to the oxygen of the next sugar, and an OH group stands beside the link. In DNA they open the bond from phosphorus to the oxygen of the sugar above, and there is no OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

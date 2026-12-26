@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="212.47pt" viewBox="0 0 369.12 212.47">
 <!-- figure b3-01-phage-in-parts from figs/B3/b3-01-phage-in-parts.py, function phage_in_parts; fig:tfp-phage -->
-<metadata id="m3-figure">{"name": "b3-01-phage-in-parts", "source": "figs/B3/b3-01-phage-in-parts.py", "function": "phage_in_parts", "labels": ["fig:tfp-phage"], "sha256": "112686f0e8a7e10fb4b06e7e1496490b9d25a72595e566d546a412fa9b36d5e0", "kind": "drawing", "alt": "A phage stands on a cell with six legs and a tail. Its head has six sides and holds a long thread. The coat is protein with sulfur and no phosphorus. The thread is DNA with phosphorus and no sulfur."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-phage-in-parts", "source": "figs/B3/b3-01-phage-in-parts.py", "function": "phage_in_parts", "labels": ["fig:tfp-phage"], "sha256": "cbd101f8694279f43fb6e41ce4b79e2f316a831c93e420c2d41f13ed57f53004", "kind": "drawing", "alt": "A phage stands on a cell with six legs and a tail. Its head has six sides and holds a long thread. The coat is protein with sulfur and no phosphorus. The thread is DNA with phosphorus and no sulfur."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

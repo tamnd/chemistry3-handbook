@@ -5,7 +5,7 @@ from _b3_01 import helix, panel, phage, scissors, words
 from _b3_strand import FILL
 from chb.figlib import FULL, figure
 
-ROWS = (("Which substance is needed?", "an enzyme takes one away", "is a trace left?", PROTEIN), ("Which one goes in?", "a label follows it", "some coats stay", PHOSPHORUS),
+ROWS = (("Which substance is needed?", "an enzyme cuts one", "is a trace left?", PROTEIN), ("Which one goes in?", "a label follows it", "some coats stay", PHOSPHORUS),
         ("Is its order free?", "count the four letters", "no order seen yet", DNA), ("Can it be copied?", "two strands in one shape", "how does a cell do it?", GREY))
 
 

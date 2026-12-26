@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.38pt" height="165.67pt" viewBox="0 0 375.38 165.67">
 <!-- figure b3-01-check-a-fifth-glass from figs/B3/b3-01-check-a-fifth-glass.py, function check_a_fifth_glass; fig:tfp-check-fifth -->
-<metadata id="m3-figure">{"name": "b3-01-check-a-fifth-glass", "source": "figs/B3/b3-01-check-a-fifth-glass.py", "function": "check_a_fifth_glass", "labels": ["fig:tfp-check-fifth"], "sha256": "a6194fbb06047a0edfc129b7f04c09fd117d58b911e2b59b31d685c081d05037", "kind": "drawing", "alt": "Two glasses. The fifth gets the enzymes for protein and the enzyme for RNA, and a question mark stands beside it. The sixth gets the extract for DNA after it was boiled, and a hook says that the liquid still works."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-check-a-fifth-glass", "source": "figs/B3/b3-01-check-a-fifth-glass.py", "function": "check_a_fifth_glass", "labels": ["fig:tfp-check-fifth"], "sha256": "9a299c3d6ee5f4eca47081487e5471a11d9e3795f53f691d27a201a93d155425", "kind": "drawing", "alt": "Two glasses. The fifth gets the enzymes for protein and the enzyme for RNA, and a question mark stands beside it. The sixth gets the extract for DNA after it was boiled, and a hook says that the liquid still works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-01-nitrogen-to-phosphorus from figs/B3/b3-01-nitrogen-to-phosphorus.py, function nitrogen_to_phosphorus; fig:tfp-ratio -->
-<metadata id="m3-figure">{"name": "b3-01-nitrogen-to-phosphorus", "source": "figs/B3/b3-01-nitrogen-to-phosphorus.py", "function": "nitrogen_to_phosphorus", "labels": ["fig:tfp-ratio"], "sha256": "a99a40749e3ea3fc1dd37cc09150e50bb04a7bcd06fbb396fd5573d1c865f6ae", "kind": "graph", "alt": "A line that rises from 1.67 for pure DNA through 1.69 at one percent of protein, 1.76 at five percent and 1.85 at ten percent to 2.07 at twenty percent."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-nitrogen-to-phosphorus", "source": "figs/B3/b3-01-nitrogen-to-phosphorus.py", "function": "nitrogen_to_phosphorus", "labels": ["fig:tfp-ratio"], "sha256": "e67cedb26dc12bfc09424d9132840cf0a08c2e6cd17fe0d11972f2810afadc62", "kind": "graph", "alt": "A line that rises from 1.67 for pure DNA through 1.69 at one percent of protein, 1.76 at five percent and 1.85 at ten percent to 2.07 at twenty percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

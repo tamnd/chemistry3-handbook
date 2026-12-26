@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-01-two-candidates from figs/B3/b3-01-two-candidates.py, function two_candidates; fig:tfp-two-candidates -->
-<metadata id="m3-figure">{"name": "b3-01-two-candidates", "source": "figs/B3/b3-01-two-candidates.py", "function": "two_candidates", "labels": ["fig:tfp-two-candidates"], "sha256": "b2dccdc1777961edbc3afeaad0c160bc258aa7ba87b41a5bacfb5a695bf20110", "kind": "structure", "alt": "Above a piece of protein: nitrogen, carbon and a carbon with a double bond to oxygen again and again, and on every third atom a side chain in another colour. Below a piece of DNA: sugar and phosphate again and again, and on every sugar one of four bases."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-two-candidates", "source": "figs/B3/b3-01-two-candidates.py", "function": "two_candidates", "labels": ["fig:tfp-two-candidates"], "sha256": "8e18e37cbd6d371e0bae3112cbdb74ba06c6adc06d59b23105fb31913df3da65", "kind": "structure", "alt": "Above a piece of protein: nitrogen, carbon and a carbon with a double bond to oxygen again and again, and on every third atom a side chain in another colour. Below a piece of DNA: sugar and phosphate again and again, and on every sugar one of four bases."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

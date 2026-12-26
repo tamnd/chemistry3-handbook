@@ -33,6 +33,6 @@ def equal_pairs(c):
     for j, row in enumerate((("percent", "A", "T", "G", "C"), *DATA)):
         y = 4.2 - 0.52 * j
         for i, w in enumerate(row):
-            words(c, 8.3 if i == 0 else 9.55 + 0.98 * i, y, w if isinstance(w, str) else f"{w:.1f}", "right" if i == 0 else "center", "mutedtext" if j == 0 else "ink")
+            words(c, 8.3 if i == 0 else 9.4 + 0.92 * i, y, w if isinstance(w, str) else f"{w:.1f}", "right" if i == 0 else "center", "mutedtext" if j == 0 else "ink")
         if j == 0:
             c.segment((8.3, y - 0.26), (13.4, y - 0.26), width=0.9)

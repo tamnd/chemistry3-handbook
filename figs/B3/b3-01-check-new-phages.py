@@ -17,6 +17,6 @@ def check_new_phages(c):
         phage(c, x + 1.55, 2.56, 1.45, coat=coat, thread=not coat)
         words(c, x + 1.55, 0.5, "a parent")
         c.arrow((x + 2.95, 2.6), (x + 3.65, 2.6), color=GREY, width=1.2)
-        for a, b in ((4.3, 3.7), (5.2, 3.9), (6.05, 3.7), (4.3, 2.35), (5.2, 2.55), (6.05, 2.35), (4.75, 1.05), (5.6, 1.05)):
-            phage(c, x + a, b, 0.6, small=True)
-        words(c, x + 5.15, 0.5, "new phages: a label?")
+        for a, b in ((4.2, 3.7), (5.02, 3.9), (5.84, 3.7), (4.2, 2.35), (5.02, 2.55), (5.84, 2.35), (4.6, 1.05), (5.44, 1.05)):
+            phage(c, x + a, b, 0.55, small=True)
+        words(c, x + 5.02, 0.5, "new phages")

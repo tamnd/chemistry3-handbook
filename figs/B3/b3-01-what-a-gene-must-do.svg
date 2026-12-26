@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-01-what-a-gene-must-do from figs/B3/b3-01-what-a-gene-must-do.py, function what_a_gene_must_do; fig:tfp-three-jobs -->
-<metadata id="m3-figure">{"name": "b3-01-what-a-gene-must-do", "source": "figs/B3/b3-01-what-a-gene-must-do.py", "function": "what_a_gene_must_do", "labels": ["fig:tfp-three-jobs"], "sha256": "63f66efbe4232fc9204cea152ede86695a4f5482b6b0dca7ebfec2d989185d74", "kind": "drawing", "alt": "Three panels. To last: a chain in warm water stays whole. To be copied: a chain with its mould gives a second chain. To come in many kinds: three chains with the same units in different orders. Below each panel stands what it asks of a molecule."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-what-a-gene-must-do", "source": "figs/B3/b3-01-what-a-gene-must-do.py", "function": "what_a_gene_must_do", "labels": ["fig:tfp-three-jobs"], "sha256": "27e314b19d5346552c15fcc11a7fe97e300509342d863e77c4739b135ea49c95", "kind": "drawing", "alt": "Three panels. To last: a chain in warm water stays whole. To be copied: a chain with its mould gives a second chain. To come in many kinds: three chains with the same units in different orders. Below each panel stands what it asks of a molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
