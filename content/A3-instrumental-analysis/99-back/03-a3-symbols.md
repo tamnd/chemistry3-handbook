@@ -20,7 +20,8 @@ Fourteen chapters share one alphabet. In most cases the unit tells you which job
 | | the result of a group for the first of two samples | Chapter 13 |
 | $d$ | the drift from one reading to the next | Chapter 2 |
 | | the distance of two slits | Chapter 4 |
-| $D$ | the distribution ratio between two liquids | Chapter 12 |
+| $D$ | how fast a substance wanders in a liquid or a gas | Chapter 9 |
+| | the distribution ratio between two liquids | Chapter 12 |
 | | the difference of two results | Chapter 13 |
 | $\delta$ | how far ink runs over an edge | Chapter 1 |
 | | the difference of the ways of two beams | Chapter 7 |
@@ -50,11 +51,13 @@ Fourteen chapters share one alphabet. In most cases the unit tells you which job
 | | the plates of a column | Chapter 9 |
 | $p$ | the length after which stripes repeat | Chapter 1 |
 | | the share of time on the move | Chapter 8 |
+| | the share of the grains that have the substance | Chapter 12 |
 | | pressure | Chapter 10 |
 | $q$ | the yield of a detector | Chapter 1 |
 | | the charge of an electron | Chapter 2 |
 | | the number for the swinging voltage of four rods | Chapter 10 |
 | $R$ | an electric resistance, in Chapter 11 with an index | Chapters 2 and 11 |
+| | the share of the light that a spot sends back | Chapter 8 |
 | | the resolution of a mass spectrometer | Chapter 10 |
 | | the gas constant | Chapters 11 and 14 |
 | | the recovery | Chapters 12 and 13 |
@@ -62,6 +65,9 @@ Fourteen chapters share one alphabet. In most cases the unit tells you which job
 | $s$ | a standard deviation | nearly everywhere |
 | | the light that a field with stripes sends | Chapter 1 |
 | | the share of stray light | Chapter 4 |
+| $S$ | *signal*, but only in $S/N$ | Chapter 2 |
+| | how strongly a layer throws light about | Chapter 8 |
+| | the slope of an electrode, in volts for one pH | Chapter 11 |
 | $T$ | temperature, in kelvin | Chapters 2, 6, 11 and 14 |
 | | transmittance | Chapter 1 |
 | | the tail of a peak, and the sum of two results | Chapter 13 |

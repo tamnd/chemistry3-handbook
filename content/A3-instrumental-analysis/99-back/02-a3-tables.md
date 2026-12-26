@@ -24,7 +24,7 @@ For the box of Chapter 4 with 500 slits in a millimetre and 300 mm from the film
 | --- | --: | --: | --: |
 | mercury, blue | 435.83 | 67.0 | 6.2 |
 | mercury, green | 546.07 | 85.2 | 5.9 |
-| mercury, yellow | 576.96 | 90.4 | 5.8 |
+| mercury, yellow | 576.96 | 90.4 | 5.9 |
 | mercury, yellow | 579.07 | 90.8 | 5.8 |
 | sodium, yellow | 589.3 | 92.5 | 5.8 |
 
