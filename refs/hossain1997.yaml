@@ -1,0 +1,15 @@
+key: hossain1997
+type: article
+authors: ["M. B. Hossain", "M. A. F. Jalal", "D. van der Helm"]
+title: "6-L-Alanineferrirubin, a Ferrichrome-type Siderophore from the Fungus Aspergillus ochraceous"
+journal: "Acta Crystallographica Section C"
+volume: "53"
+number: 6
+year: 1997
+pages: "716-718"
+doi: "10.1107/S0108270196015909"
+accessed: 2026-12-25
+open: false
+note: "Not read. The places of the atoms are from entry 2006192 of the Crystallography Open Database, which names this paper."
+uses:
+  I2/13: "Iron(III) with six oxygen atoms at 197 to 203 pm in the iron catcher of a fungus."

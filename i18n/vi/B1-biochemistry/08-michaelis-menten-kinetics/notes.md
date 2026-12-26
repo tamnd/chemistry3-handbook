@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-biochemistry/08-michaelis-menten-kinetics/notes.md
-source_hash: 8d17cc6c
+source_hash: 8e19c019
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Trong một tế bào thật, $K_\mathrm{M}$ là bao nhiêu? Ta đo nó trong �
 
 ## Từ đây đi tiếp
 
-Ở Chương 9, các phân tử khác chiếm chỗ của cơ chất, hoặc chiếm một chỗ thứ hai, và mỗi loại khách làm hai con số thay đổi theo cách riêng. Cái phanh $a$ của chương này là vị khách đầu tiên. Chương 10 cần những enzyme không được phép làm việc cùng một lúc. Những sơ đồ có nhiều bước hơn, và những gì thấy được trong các mili giây đầu tiên, thuộc về Tập B6. Cách khớp một đường cong và ý nghĩa của một sai số nằm ở Tập F3.
+Ở Chương 9, các phân tử khác chiếm chỗ của cơ chất, hoặc chiếm một chỗ thứ hai, và mỗi loại khách làm hai con số thay đổi theo cách riêng. Cái phanh $a$ của chương này là vị khách đầu tiên. Ở Chương 14, tế bào phải cho enzyme chạy mạnh lên hoặc yếu đi, và nó làm việc đó từ một chỗ khác trên enzyme. Những sơ đồ có nhiều bước hơn, và những gì thấy được trong các mili giây đầu tiên, thuộc về Tập B6. Cách khớp một đường cong và ý nghĩa của một sai số nằm ở Tập F3.
 
 ## Những cuốn sách khác
 

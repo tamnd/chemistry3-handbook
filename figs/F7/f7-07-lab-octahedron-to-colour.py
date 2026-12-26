@@ -22,7 +22,7 @@ def net():
 
 
 @figure("f7-07-lab-octahedron-to-colour", size=(FULL, 2.9), kind="drawing",
-        alt="At the left the net: a strip of six equal triangles, with one more triangle on its upper edge and one on its lower edge. The corners have numbers. At the upper edge of the strip they are 1, 2, 3, 1, at its lower edge 4, 6, 5, 4, the upper tip is 1 and the lower tip is 4. At the right the four closed bodies I to IV with their colored points.")
+        alt="At the left the net: a strip of six equal triangles, with one more triangle on its upper edge and one on its lower edge. The corners have numbers. At the upper edge of the strip they are 1, 2, 3, 1, at its lower edge 4, 6, 5, 4, the upper tip is 1 and the lower tip is 4. At the right the four closed bodies I to IV with their coloured points.")
 def lab(c):
     page(c, FULL, 2.9)
     faces = net()

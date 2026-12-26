@@ -10,3 +10,6 @@ pages: "168-183"
 doi: 10.1039/c3rp00132f
 open: false
 note: "Only the abstract was read. How students explain where the energy comes from, in general chemistry and in biochemistry."
+uses:
+  B2/02: "How students explain where energy comes from, in general chemistry and in biochemistry."
+  B2/01: "How students explain where energy comes from, in general chemistry and in biochemistry."

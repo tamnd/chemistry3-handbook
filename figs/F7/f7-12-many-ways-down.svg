@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f7-12-many-ways-down from figs/F7/f7-12-many-ways-down.py, function ways; fig:brk-many-ways -->
-<metadata id="m3-figure">{"name": "f7-12-many-ways-down", "source": "figs/F7/f7-12-many-ways-down.py", "function": "ways", "labels": ["fig:brk-many-ways"], "sha256": "ebd0ff630df41360858e75bff933fcb698a789c9d6e808ce48ee681ad029885e", "kind": "structure", "alt": "Five octahedra with some ligands of another color. One ligand: 8 moves, 6 ways. Two opposite ones: 16 moves, 3 ways. Two neighbors: 4 moves, 12 ways. Three at one face: 6 moves, 8 ways. Three in a row: 4 moves, 12 ways."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-many-ways-down", "source": "figs/F7/f7-12-many-ways-down.py", "function": "ways", "labels": ["fig:brk-many-ways"], "sha256": "5d79cd6d4d7bea12e9fae7a10e910282a1fe21bb212061a73e4f15ea11a51829", "kind": "structure", "alt": "Five octahedra with some ligands of another colour. One ligand: 8 moves, 6 ways. Two opposite ones: 16 moves, 3 ways. Two neighbours: 4 moves, 12 ways. Three at one face: 6 moves, 8 ways. Three in a row: 4 moves, 12 ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

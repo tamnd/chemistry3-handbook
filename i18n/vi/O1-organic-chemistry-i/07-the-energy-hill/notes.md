@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O1-organic-chemistry-i/07-the-energy-hill/notes.md
-source_hash: ddab7854
+source_hash: cc5017c5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Nếu thầy cô dựng chiếc hộp của @lab:hil-bean-box trong lớp, trư�
 - *Chiều cao và thời gian.* Mọi chu kì bán huỷ của chương này được tính bằng @eq:hil-from-height-to-k, cho phản ứng của một phân tử.
 - *Iodide và 2-iodooctane.* Bốn hằng số được chép từ Bảng II của bài báo năm 1935 [@hughes1935]. Chiều cao 75,4 kJ/mol là từ đường thẳng của chính chúng tôi.
 - *Các cation.* Mỗi giá trị của @ex:hil-cation-cost là năng lượng liên kết C−H ở 25 °C từ Bảng 1 của Blanksby và Ellison [@blanksby2003], cộng với năng lượng ion hoá từ NIST WebBook [@linstrom2026]. Với gốc methyl và gốc benzyl, WebBook có một giá trị đã được đánh giá. Với các gốc khác, nó liệt kê nhiều phép đo, và mỗi lần chúng tôi lấy một phép đo. Một hiệu chỉnh nhỏ cho nhiệt của electron được bỏ qua, và nó như nhau ở mọi dòng.
-- *Các carbanion.* Độ mạnh acid của ethyne, ethene, methane và của propan-2-one lấy từ một sách giáo khoa miễn phí [@openstax2024]. Các giá trị của ethene và methane là ước lượng. Các giá trị ở thể khí của methane, ethane và 2-methylpropane là enthalpy lấy từ WebBook.
+- *Các carbanion.* Độ mạnh acid của ethyne và ethene lấy từ một sách giáo khoa mở [@libretextsacetylide2026], của methane từ một bách khoa thư [@wikipediacarbanion2026], và của propan-2-one từ bảng của Reich [@reich2024]. Các giá trị của ethene và methane là ước lượng. Các giá trị ở thể khí của methane, ethane và 2-methylpropane là enthalpy lấy từ WebBook.
 - *Vòng.* Các con số của cyclohexane thuộc về Chương 5, cùng với nguồn của chúng.
 - *Vẽ chứ không đo.* Hình dạng của mọi đường nối giữa hai điểm được đánh dấu là vẽ thêm. Trong @fig:hil-early-and-late, các ngọn đồi đến từ mô hình hai parabol.
 

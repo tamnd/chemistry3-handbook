@@ -1,0 +1,14 @@
+key: asano1978
+type: article
+authors: [Tsutomu Asano, W. J. le Noble]
+title: "Activation and reaction volumes in solution"
+journal: "Chemical Reviews"
+volume: 78
+number: 4
+year: 1978
+pages: 407-489
+doi: 10.1021/cr60314a004
+open: false
+note: "We read the title only."
+uses:
+  O3/06: "A long review of volumes of activation. Title only."

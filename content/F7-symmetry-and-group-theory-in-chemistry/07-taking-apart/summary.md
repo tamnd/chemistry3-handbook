@@ -25,7 +25,7 @@ What do you do with a list of characters now? You take it apart. But where does 
 | $n_i = \frac1h\sum_R \chi(R)\,\chi_i(R)$ | how often a row is in a set | if a class is counted once; for rows with complex numbers one factor needs its conjugate |
 | $k\,\delta\,\chi_i/h$ | the trace of a wrong number in the results | if two numbers are wrong at once |
 | $\chi(R)\,\chi'(R)$ | the character of all products of two things | for the products of a thing with *itself*: some of them are the same |
-| number of things $= \frac1h\sum_R$ (drawings left by $R$) | counting colored bodies and isomers | if a color may be exchanged for another one |
+| number of things $= \frac1h\sum_R$ (drawings left by $R$) | counting coloured bodies and isomers | if a colour may be exchanged for another one |
 
 ## Signs
 

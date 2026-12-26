@@ -11,37 +11,37 @@ inputs:
     step: 1
     start: 2
   - key: p1
-    label: {en: "Place 1: water, ammonia, Cl, Br, OH, NCS, en, oxalate", vi: "Vị trí 1: nước, amonia, Cl, Br, OH, NCS, en, oxalate"}
+    label: {en: "Place 1: water, ammonia, Cl, Br, OH, NCS, en, oxalate", vi: "Chỗ 1: nước, ammonia, Cl, Br, OH, NCS, en, oxalate"}
     min: 1
     max: 8
     step: 1
     start: 3
   - key: p2
-    label: {en: "Place 2, partner of 1 for en and oxalate", vi: "Vị trí 2, đi đôi với 1 khi chọn en hoặc oxalate"}
+    label: {en: "Place 2, partner of 1 for en and oxalate", vi: "Chỗ 2, đi đôi với 1 khi chọn en hoặc oxalate"}
     min: 1
     max: 8
     step: 1
     start: 1
   - key: p3
-    label: {en: "Place 3", vi: "Vị trí 3"}
+    label: {en: "Place 3", vi: "Chỗ 3"}
     min: 1
     max: 8
     step: 1
     start: 1
   - key: p4
-    label: {en: "Place 4, partner of 3", vi: "Vị trí 4, đi đôi với 3"}
+    label: {en: "Place 4, partner of 3", vi: "Chỗ 4, đi đôi với 3"}
     min: 1
     max: 8
     step: 1
     start: 1
   - key: p5
-    label: {en: "Place 5", vi: "Vị trí 5"}
+    label: {en: "Place 5", vi: "Chỗ 5"}
     min: 1
     max: 8
     step: 1
     start: 1
   - key: p6
-    label: {en: "Place 6, partner of 5", vi: "Vị trí 6, đi đôi với 5"}
+    label: {en: "Place 6, partner of 5", vi: "Chỗ 6, đi đôi với 5"}
     min: 1
     max: 8
     step: 1
@@ -52,7 +52,7 @@ readout:
     unit: ""
     digits: 0
   - key: neighbours
-    label: {en: "Neighbours of the metal", vi: "Số nguyên tử cho quanh kim loại"}
+    label: {en: "Neighbours of the metal", vi: "Láng giềng của kim loại"}
     unit: ""
     digits: 0
   - key: charge

@@ -1,0 +1,46 @@
+# A3, chapter 9, fig:clm-gap-machine. The first peak stands at 2.5 minutes. The scatter of a peak is its time over the root of the plates, the width at the foot is
+# four times the scatter, and the resolution is eq:clm-gap. Model, no measured number. The still picture is figs/A3/a3-09-three-ways-to-a-gap.py.
+inputs:
+  - key: plates
+    label: {en: "Number of plates", vi: "Số đĩa lý thuyết"}
+    min: 2500
+    max: 40000
+    step: 2500
+    start: 10000
+  - key: second
+    label: {en: "Time of the second peak, minutes", vi: "Thời gian của đỉnh thứ hai, phút"}
+    min: 2.55
+    max: 3
+    step: 0.05
+    start: 2.6
+readout:
+  - key: gap
+    label: {en: "Resolution", vi: "Độ phân giải"}
+    digits: 2
+  - key: width
+    label: {en: "Width of the first peak at the foot", vi: "Độ rộng chân của đỉnh thứ nhất"}
+    unit: min
+    digits: 3
+  - key: need
+    label: {en: "Plates for a resolution of 1.5", vi: "Số đĩa cần cho độ phân giải 1,5"}
+    digits: 0
+say:
+  one:
+    en: "The two peaks stand in one another. A detector could take them for one."
+    vi: "Hai đỉnh nằm chồng lên nhau. Đầu dò có thể tưởng đó là một đỉnh."
+  half:
+    en: "You see two tops, and the valley does not reach the base line yet."
+    vi: "Bạn thấy hai đỉnh, nhưng thung lũng chưa chạm tới đường nền."
+  two:
+    en: "The valley comes down to the base line. Each area can be read."
+    vi: "Thung lũng đã xuống tới đường nền. Có thể đọc từng diện tích."
+# By hand: 10,000 plates, 2.5 and 2.6 min: scatters 0.025 and 0.026, widths 0.100 and 0.104, 2 x 0.1 / 0.204 = 0.980; 10,000 x (1.5 / 0.98039)^2 = 23,409.
+checks:
+  - in: {plates: 10000, second: 2.6}
+    out: {gap: 0.9803921568627451, width: 0.1, need: 23409, say: half}
+  - in: {plates: 40000, second: 2.6}
+    out: {gap: 1.9607843137254901, width: 0.05, need: 23409, say: two}
+  - in: {plates: 10000, second: 2.7}
+    out: {gap: 1.9230769230769231, width: 0.1, need: 6084, say: two}
+  - in: {plates: 2500, second: 2.6}
+    out: {gap: 0.49019607843137253, width: 0.2, need: 23409, say: one}

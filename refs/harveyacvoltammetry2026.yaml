@@ -1,0 +1,13 @@
+key: harveyacvoltammetry2026
+type: web
+authors:
+  - "David Harvey"
+title: "Analytical Chemistry 2.1, Section 11.4, Voltammetric and Amperometric Methods"
+publisher: "LibreTexts"
+year: 2026
+url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/11%3A_Electrochemical_Methods/11.04%3A_Voltammetric_and_Amperometric_Methods"
+accessed: 2026-12-25
+open: true
+note: "Licence CC BY-NC-SA 4.0: only facts are taken."
+uses:
+  A3/11: "The oxygen sensor of 1956 and how a helper carries electrons from the enzyme to the electrode."

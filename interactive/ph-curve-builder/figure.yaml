@@ -1,0 +1,57 @@
+# O3, chapter 12. The sum of three roads over the pH, k = k0 + kH [H+] + kOH [OH-], with an ion product of 1e-14. The still picture is
+# figs/O3/o3-12-ph-curve-builder.py. The three constants are a model.
+inputs:
+  - key: water
+    label: {en: "Water: lg of its constant in 1/s", vi: "Nước: lg của hằng số, theo 1/s"}
+    min: -12
+    max: -3
+    step: 0.5
+    start: -6
+  - key: acid
+    label: {en: "H⁺: lg of its constant in L/(mol s)", vi: "H⁺: lg của hằng số, theo L/(mol s)"}
+    min: -12
+    max: 0
+    step: 0.5
+    start: -2
+  - key: base
+    label: {en: "OH⁻: lg of its constant in L/(mol s)", vi: "OH⁻: lg của hằng số, theo L/(mol s)"}
+    min: -12
+    max: 3
+    step: 0.5
+    start: 0
+readout:
+  - key: slowest
+    label: {en: "Slowest between pH 0 and 14 at pH", vi: "Trong khoảng pH 0 đến 14, chậm nhất ở pH"}
+    unit: ""
+    digits: 2
+  - key: least
+    label: {en: "lg k there", vi: "lg k tại đó"}
+    unit: ""
+    digits: 2
+say:
+  three:
+    en: "A valley with a flat floor: H⁺ leads at the left, water in the middle, OH⁻ at the right."
+    vi: "Một thung lũng có đáy phẳng: H⁺ dẫn đầu ở bên trái, nước ở giữa, OH⁻ ở bên phải."
+  vee:
+    en: "A V: the road over water is nowhere the fastest."
+    vi: "Hình chữ V: con đường qua nước không nhanh nhất ở đâu cả."
+  left:
+    en: "An L: H⁺ leads at the left, water everywhere else. OH⁻ never leads."
+    vi: "Hình chữ L: H⁺ dẫn đầu ở bên trái, nước ở mọi chỗ còn lại. OH⁻ không bao giờ dẫn đầu."
+  right:
+    en: "Water leads at the left, OH⁻ at the right. H⁺ never leads."
+    vi: "Nước dẫn đầu ở bên trái, OH⁻ ở bên phải. H⁺ không bao giờ dẫn đầu."
+  one:
+    en: "One road leads at every pH from 0 to 14."
+    vi: "Một con đường dẫn đầu ở mọi pH từ 0 đến 14."
+# By hand: the slowest pH is (14 + lg kH - lg kOH) / 2. At the start 6, and k = 1e-6 + 2 sqrt(1e-2 * 1 * 1e-14) = 1.02e-6, lg -5.9914. With equal
+# constants it is 7. With kH = 1 and kOH = 1e-12 it is 13, k = k0 + 2e-13.
+checks:
+  - in: {water: -6, acid: -2, base: 0}
+    out: {slowest: 6, least: -5.99139982823808, say: three}
+  - in: {water: -12, acid: -1, base: -1}
+    out: {slowest: 7, least: -7.69894829015, say: vee}
+  - in: {water: -8, acid: 0, base: -12}
+    out: {slowest: 13, least: -7.99999131432, say: left}
+  - in: {water: -3, acid: -12, base: -12}
+    out: {slowest: 7, least: -3, say: one}

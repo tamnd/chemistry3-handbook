@@ -28,14 +28,14 @@ inputs:
     start: 14
 readout:
   - key: other
-    label: {en: "Corners with another color than at the left", vi: "Số đỉnh có màu khác với khối bên trái"}
+    label: {en: "Corners with another colour than at the left", vi: "Số đỉnh có màu khác với khối bên trái"}
     digits: 0
   - key: heap
     label: {en: "Drawings of this form among the 90", vi: "Số hình vẽ của dạng này trong 90 hình"}
     digits: 0
 say:
   same:
-    en: "Each corner has the same color as at the left. Form and mirror image are one and the same thing."
+    en: "Each corner has the same colour as at the left. Form and mirror image are one and the same thing."
     vi: "Mỗi đỉnh có cùng màu với khối bên trái. Dạng này và ảnh gương của nó là cùng một vật."
   more:
     en: "Some corners differ. Turn the right body by one more quarter."

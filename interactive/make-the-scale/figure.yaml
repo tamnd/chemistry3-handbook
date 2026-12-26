@@ -1,0 +1,54 @@
+# A3, chapter 11. Two readings in two buffers make the scale of a pH meter. The still picture is figs/A3/a3-11-two-buffers-one-line.py.
+# The cup always gives -88 mV. All readings are invented.
+inputs:
+  - key: four
+    label: {en: "Reading in the buffer of pH 4", vi: "Số đọc trong dung dịch đệm pH 4"}
+    unit: "mV"
+    min: 140
+    max: 190
+    step: 0.5
+    start: 177.5
+  - key: seven
+    label: {en: "Reading in the buffer of pH 7", vi: "Số đọc trong dung dịch đệm pH 7"}
+    unit: "mV"
+    min: -20
+    max: 20
+    step: 0.5
+    start: 0
+readout:
+  - key: slope
+    label: {en: "One unit of pH is", vi: "Một đơn vị pH ứng với"}
+    unit: "mV"
+    digits: 1
+  - key: share
+    label: {en: "Share of the perfect slope", vi: "Tỉ lệ so với độ dốc hoàn hảo"}
+    unit: "%"
+    digits: 0
+  - key: cup
+    label: {en: "pH that the cup is given", vi: "pH được gán cho cốc"}
+    digits: 2
+say:
+  good:
+    en: "The line has nearly the perfect slope. The cup never moved, but its pH moves with each of your two readings."
+    vi: "Đường thẳng có độ dốc gần bằng độ dốc hoàn hảo. Cốc không hề đổi, nhưng pH của nó đổi theo từng số đọc của bạn."
+  tired:
+    en: "The line is a little too flat. An old glass gives such a line, and the two buffers still correct for it."
+    vi: "Đường thẳng hơi quá thoải. Màng thuỷ tinh cũ cho đường như thế, và hai dung dịch đệm vẫn hiệu chỉnh được."
+  flat:
+    en: "The line is much too flat. Something is wrong with the glass or with a buffer."
+    vi: "Đường thẳng quá thoải. Có điều gì đó không ổn ở màng thuỷ tinh hoặc ở một dung dịch đệm."
+  steep:
+    en: "The line is steeper than nature allows at 25 °C. One of the two readings must be wrong."
+    vi: "Đường thẳng dốc hơn mức tự nhiên cho phép ở 25 °C. Một trong hai số đọc phải sai."
+# Computed with Python from the law of Nernst.
+checks:
+  - in: {four: 177.5, seven: 0}
+    out: {slope: 59.1666666667, share: 100.0123682579, cup: 8.4873239437, say: good}
+  - in: {four: 165, seven: 0}
+    out: {slope: 55.0000000000, share: 92.9692437327, cup: 8.6000000000, say: tired}
+  - in: {four: 140, seven: 10}
+    out: {slope: 43.3333333333, share: 73.2484950621, cup: 9.2615384615, say: flat}
+  - in: {four: 190, seven: -10}
+    out: {slope: 66.6666666667, share: 112.6899924033, cup: 8.1700000000, say: steep}
+  - in: {four: 185, seven: 8}
+    out: {slope: 59.0000000000, share: 99.7306432769, cup: 8.6271186441, say: good}

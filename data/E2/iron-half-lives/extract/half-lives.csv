@@ -1,0 +1,14 @@
+solvent,kind,half_life_hours,line_in_table
+hexachloroethane,ethane,0.013,Hexachloroethane
+tetrachloromethane,methane,0.02,Carbon tetrachloride
+tribromomethane,methane,0.041,Bromoform
+"1,1,1,2-tetrachloroethane",ethane,0.049,"1,1,1,2-Tetrachloroethane"
+"1,1,2,2-tetrachloroethane",ethane,0.053,"1,1,2,2-Tetrachloroethane"
+"1,1,1-trichloroethane",ethane,0.065,"1,1,1-Trichloroethane"
+tetrachloroethene,ethene,0.28,Tetrachloroethene
+trichloroethene,ethene,0.67,Trichloroethene
+trichloromethane,methane,1.49,Chloroform
+"1,1-dichloroethene",ethene,5.5,"1,1-Dichloroethene"
+"trans-1,2-dichloroethene",ethene,6.4,"trans-1,2-Dichloroethene"
+chloroethene,ethene,12.6,Vinyl chloride
+"cis-1,2-dichloroethene",ethene,19.7,"cis-1,2-Dichloroethene"
