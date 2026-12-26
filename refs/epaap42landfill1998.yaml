@@ -1,0 +1,11 @@
+key: epaap42landfill1998
+type: report
+title: "Compilation of Air Pollutant Emission Factors, AP-42, Section 2.4: Municipal Solid Waste Landfills"
+publisher: "U.S. Environmental Protection Agency"
+year: 1998
+url: "https://www.epa.gov/sites/default/files/2020-10/documents/c02s04.pdf"
+accessed: 2026-12-25
+open: true
+note: "The section of November 1998. Read for the equation of the methane, its constants and its errors."
+uses:
+  E2/12: "How the methane of a landfill is computed, with what constants, and how far off it was."

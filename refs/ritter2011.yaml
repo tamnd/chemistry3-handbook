@@ -1,0 +1,14 @@
+key: ritter2011
+type: article
+authors: [Roland Ritter, Martin Scheringer, Matthew MacLeod, Claudia Moeckel, Kevin C. Jones, Konrad Hungerbühler]
+title: "Intrinsic Human Elimination Half-Lives of Polychlorinated Biphenyls Derived from the Temporal Evolution of Cross-Sectional Biomonitoring Data from the United Kingdom"
+journal: "Environmental Health Perspectives"
+volume: 119
+number: 2
+year: 2011
+pages: "225-231"
+doi: 10.1289/ehp.1002211
+open: true
+note: "Only the abstract was read."
+uses:
+  E2/11: "The half-life of a PCB with six chlorine atoms in the human body."

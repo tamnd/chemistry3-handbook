@@ -1,0 +1,14 @@
+key: mackay1986
+type: article
+authors: [Douglas M. Mackay, D. L. Freyberg, Paul V. Roberts, John A. Cherry]
+title: "A natural gradient experiment on solute transport in a sand aquifer: 1. Approach and overview of plume movement"
+journal: "Water Resources Research"
+volume: 22
+number: 13
+year: 1986
+pages: "2017-2029"
+doi: 10.1029/WR022i013p02017
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "The test at Borden: 12 cubic metres of water with substances, and thousands of samples."

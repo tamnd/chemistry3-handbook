@@ -323,7 +323,7 @@ tea-bag:
 
 paper:
   name: {en: "sheets of paper", vi: "tờ giấy"}
-  words: {en: ["used paper", "baking paper"], vi: ["giấy đã dùng", "giấy nướng bánh"]}
+  words: {en: ["used paper", "baking paper", "toilet paper"], vi: ["giấy đã dùng", "giấy nướng bánh", "giấy vệ sinh"]}
   kit: kitchen
   limits:
     elementary: {amount: 10 pieces}

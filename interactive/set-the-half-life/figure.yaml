@@ -1,0 +1,53 @@
+# E2, chapter 11. The share that is left after a time, for a half-life that the reader sets: share = 100 * 0.5^(time/half). The dashed curves
+# have the mean half-lives of the study in Ronneby: PFOA 2.7 years, PFOS 3.4 and PFHxS 5.3. The still picture is figs/E2/e2-11-graphs.py (tap).
+inputs:
+  - key: half
+    label: {en: "Half-life, years", vi: "Chu kỳ bán rã, năm"}
+    min: 1
+    max: 15
+    step: 0.1
+    start: 3.4
+  - key: time
+    label: {en: "Time after the source was shut, years", vi: "Thời gian sau khi nguồn đã khoá, năm"}
+    min: 0
+    max: 30
+    step: 0.5
+    start: 10
+readout:
+  - key: share
+    label: {en: "Left", vi: "Còn lại"}
+    unit: "%"
+    digits: 1
+  - key: passed
+    label: {en: "Half-lives that have passed", vi: "Số chu kỳ bán rã đã qua"}
+    unit: ""
+    digits: 1
+say:
+  start:
+    en: "The source is shut now. All of it is still there. Move the time."
+    vi: "Nguồn vừa khoá. Tất cả vẫn còn đó. Hãy kéo thanh thời gian."
+  more:
+    en: "Less than one half-life has passed, so more than half is left. Clean water does not mean clean blood."
+    vi: "Chưa qua hết một chu kỳ bán rã, nên còn hơn một nửa. Nước đã sạch không có nghĩa là máu đã sạch."
+  less:
+    en: "Each mark at the lower edge is one more half-life, and each one takes half of what was left."
+    vi: "Mỗi vạch ở mép dưới là thêm một chu kỳ bán rã, và mỗi chu kỳ lấy đi một nửa phần còn lại."
+  little:
+    en: "Less than 5 percent is left. The curve comes ever closer to zero, and this formula never reaches it."
+    vi: "Còn chưa tới 5 phần trăm. Đường cong ngày càng gần số không, và công thức này không bao giờ chạm tới nó."
+# From another program, with 30 digits: 100 * exp(-ln 2 * time / half).
+checks:
+  - in: {half: 3.4, time: 0}
+    out: {share: 100, passed: 0, say: start}
+  - in: {half: 3.4, time: 10}
+    out: {share: 13.02020013313, passed: 2.941176470588, say: less}
+  - in: {half: 5.3, time: 10}
+    out: {share: 27.04075891076, passed: 1.88679245283, say: less}
+  - in: {half: 5.3, time: 3}
+    out: {share: 67.54693741238, passed: 0.5660377358491, say: more}
+  - in: {half: 2.7, time: 30}
+    out: {share: 0.0452087261859, passed: 11.11111111111, say: little}
+  - in: {half: 15, time: 15}
+    out: {share: 50, passed: 1, say: less}
+  - in: {half: 1, time: 30}
+    out: {share: 9.313225746155e-08, passed: 30, say: little}
