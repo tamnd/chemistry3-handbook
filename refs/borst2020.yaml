@@ -1,0 +1,15 @@
+key: borst2020
+type: article
+authors: [Piet Borst]
+title: "The malate-aspartate shuttle (Borst cycle): how it started and developed into a major metabolic pathway"
+journal: IUBMB Life
+volume: 72
+issue: 11
+pages: 2241-2259
+year: 2020
+doi: 10.1002/iub.2367
+accessed: 2026-12-25
+open: true
+note: "A review with a history. It gives the ratio of free NADH to NAD as about 0.001 in the cytosol and 0.1 in the mitochondrion. CC BY."
+uses:
+  B2/04: "The two ratios of NAD in two rooms of one cell."
