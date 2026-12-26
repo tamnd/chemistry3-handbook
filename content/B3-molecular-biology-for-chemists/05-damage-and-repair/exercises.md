@@ -17,7 +17,7 @@ Samples and strands without a source are invented for this page. Take 5000 lost 
 1. What energy has a mole of photons of 300 nm? And of 500 nm?
 2. What energy has *one* photon of 300 nm, in joules?
 3. A bond between carbon and hydrogen holds with 413 kJ/mol. From which wavelength on can a photon break it, by its energy?
-4. A lamp sends light of 500 nm, and it is ten times as bright as before. Can it now break a C–C bond? Say why.
+4. A lamp sends light of 500 nm, and it is ten times as bright as before. Can it now break a bond between two carbon atoms? Say why.
 :::
 
 ::: exercise exr:dmg-which-end {level=1 kind=context views=true}

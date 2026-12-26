@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-05-c-becomes-u from figs/B3/b3-05-c-becomes-u.py, function c_becomes_u; fig:dmg-c-becomes-u -->
-<metadata id="m3-figure">{"name": "b3-05-c-becomes-u", "source": "figs/B3/b3-05-c-becomes-u.py", "function": "c_becomes_u", "labels": ["fig:dmg-c-becomes-u"], "sha256": "3e4c15eb95760b94d260b9828a9cc401c6a029e5eeebc405993d53f80d20a654", "kind": "mechanism", "alt": "Three rings side by side. In the first a water molecule stands at carbon 4 of C, with one curved arrow from its oxygen to the carbon and one from the double bond to nitrogen 3. In the second carbon 4 bears an O with a minus and an NH3 with a plus. In the third stands U with a new C=O group, and ammonia is apart."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-c-becomes-u", "source": "figs/B3/b3-05-c-becomes-u.py", "function": "c_becomes_u", "labels": ["fig:dmg-c-becomes-u"], "sha256": "6d4036d7548af1dc122e995ed86e520ae5b2e8dfb4189e39961732a1d9c3382f", "kind": "mechanism", "alt": "Three rings side by side. In the first a water molecule stands at carbon 4 of C, with one curved arrow from its oxygen to the carbon and one from the double bond to nitrogen 3. In the second carbon 4 bears an O with a minus and an NH3 with a plus. In the third stands U with a new C=O group, and ammonia is apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

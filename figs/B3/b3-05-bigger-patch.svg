@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-05-bigger-patch from figs/B3/b3-05-bigger-patch.py, function bigger_patch; fig:dmg-bigger-patch -->
-<metadata id="m3-figure">{"name": "b3-05-bigger-patch", "source": "figs/B3/b3-05-bigger-patch.py", "function": "bigger_patch", "labels": ["fig:dmg-bigger-patch"], "sha256": "b206a10ef29305394f7afadaa396033e43e5dc92da7ed98f978488b0111db34d", "kind": "drawing", "alt": "Three rows. In the first a block of two T makes a bump in a long double strand, and two arrows cut the upper strand on both sides of it. In the second a piece of about thirty letters with the block in it is lifted out, and a gap is left. In the third a new green piece fills the gap."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-bigger-patch", "source": "figs/B3/b3-05-bigger-patch.py", "function": "bigger_patch", "labels": ["fig:dmg-bigger-patch"], "sha256": "71bd91fa27ed886c2eb4fe3b10bc02ececb9edc352c925864a592ebd12c8583a", "kind": "drawing", "alt": "Three rows. In the first a block of two T makes a bump in a long double strand, and two arrows cut the upper strand on both sides of it. In the second a piece of about thirty letters with the block in it is lifted out, and a gap is left. In the third a new green piece fills the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -79,7 +79,7 @@ One change in the second cell of the row of four, one in cell 14 of the last row
 :::
 
 ::: solution exr:dmg-a-family-tree
-1. The cells 5 to 8 are all daughters of the second cell in the row of four. So the change most likely came in this cell. Cell 14 is alone, and its sister 13 is sound. So its change came in the last row.
+1. The cells 5 to 8 are all daughters of the second cell in the row of four. So the change most likely came in this cell. The sister of cell 14, cell 13, is sound. So its change came in the last row.
 2. Two changes, and five changed cells.
 3. One change has the chance 1/36, and four of them together $(1/36)^4$. The first is $36^3 = 46{,}656$ times more likely.
 4. No. Eight changed cells may come from *one* early change in the row of two. One culture tells you the crowd and not the chance.

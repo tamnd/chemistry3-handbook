@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-05-check-methyl-c from figs/B3/b3-05-check-methyl-c.py, function check_methyl_c; fig:dmg-check-methyl-c -->
-<metadata id="m3-figure">{"name": "b3-05-check-methyl-c", "source": "figs/B3/b3-05-check-methyl-c.py", "function": "check_methyl_c", "labels": ["fig:dmg-check-methyl-c"], "sha256": "8cf2d3908be73f21152936405d4aabf2f002b9254adcbdd86c05b716a0b21af8", "kind": "structure", "alt": "Two flat rings, each on its sugar. The left one is the letter C with its NH2 group at carbon 4. The right one is the same with a CH3 group at carbon 5."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-check-methyl-c", "source": "figs/B3/b3-05-check-methyl-c.py", "function": "check_methyl_c", "labels": ["fig:dmg-check-methyl-c"], "sha256": "5a071f43a668631511b1975cb140abd7ef86a119e735e09297c9b5d8d984e22a", "kind": "structure", "alt": "Two flat rings, each on its sugar. The left one is the letter C with its NH2 group at carbon 4. The right one is the same with a CH3 group at carbon 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

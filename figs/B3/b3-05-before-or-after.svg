@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-05-before-or-after from figs/B3/b3-05-before-or-after.py, function before_or_after; fig:dmg-before-or-after -->
-<metadata id="m3-figure">{"name": "b3-05-before-or-after", "source": "figs/B3/b3-05-before-or-after.py", "function": "before_or_after", "labels": ["fig:dmg-before-or-after"], "sha256": "4ed8858e0aaeda463daccf46999cdc46573b84c0fa17e9bb4376c1c341037442", "kind": "drawing", "alt": "Two trees of cells, each from one cell to sixteen in five rows. In the upper tree one cell of the second row is red, and so are all its daughters: eight of sixteen in the last row. In the lower tree all cells are white until the last row, where three single cells are red."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-before-or-after", "source": "figs/B3/b3-05-before-or-after.py", "function": "before_or_after", "labels": ["fig:dmg-before-or-after"], "sha256": "bd96bb2791c8b4ce134ed4d1a53e260db7db168ff924f44fb263f43b6d0c9c7c", "kind": "drawing", "alt": "Two trees of cells, each from one cell to sixteen in five rows. In the upper tree one cell of the second row is red, and so are all its daughters: eight of sixteen in the last row. In the lower tree all cells are white until the last row, where three single cells are red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

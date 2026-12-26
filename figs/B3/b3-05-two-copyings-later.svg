@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-05-two-copyings-later from figs/B3/b3-05-two-copyings-later.py, function two_copyings_later; fig:dmg-two-copyings -->
-<metadata id="m3-figure">{"name": "b3-05-two-copyings-later", "source": "figs/B3/b3-05-two-copyings-later.py", "function": "two_copyings_later", "labels": ["fig:dmg-two-copyings"], "sha256": "28e165315810305098c3f719fefe2fef589524d6c172425fb8e0d7907564dbbb", "kind": "drawing", "alt": "Three duplexes of five pairs from top to bottom. In the first G, damaged and marked oG in red, stands opposite C. After the first copying it stands opposite a new A. After the second copying the A has a new T opposite, and the pair is T with A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-two-copyings-later", "source": "figs/B3/b3-05-two-copyings-later.py", "function": "two_copyings_later", "labels": ["fig:dmg-two-copyings"], "sha256": "e2f90033c24b50e88e8db6313234a53004729cdb664e495fc0789fe2e8d21bed", "kind": "drawing", "alt": "Three duplexes of five pairs from top to bottom. In the first G, damaged and marked oG in red, stands opposite C. After the first copying it stands opposite a new A. After the second copying the A has a new T opposite, and the pair is T with A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

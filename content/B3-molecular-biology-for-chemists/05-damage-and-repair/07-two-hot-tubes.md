@@ -49,7 +49,7 @@ The two hot tubes and the line through them. The open point at 25 °C is the val
 
 ## What these numbers cannot do {#sec:dmg-tubes-limits}
 
-*A line is a promise.* You measured between 90 and 130 °C and speak about 25 °C. This holds only if the same pass is used at both ends. Other papers found quite other slopes, from 12 to 29 kcal/mol [@lewis2016]. With the smallest of them the cold tube would run about thirty times faster. That is why the authors took so many tubes.
+*A line is a promise.* You measured between 90 and 130 °C and speak about 25 °C. This holds only if the same pass is used at both ends. Other papers found other slopes, from 12 to 29 kcal/mol [@lewis2016]. With the smallest of them the cold tube would run about thirty times faster. That is why the authors took so many tubes.
 
 *A base is not a cell.* Free C in clean water is the simplest case. In a cell there are salts, proteins, and repair.
 

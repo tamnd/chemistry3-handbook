@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure b3-05-check-the-partner from figs/B3/b3-05-check-the-partner.py, function check_the_partner; fig:dmg-check-partner -->
-<metadata id="m3-figure">{"name": "b3-05-check-the-partner", "source": "figs/B3/b3-05-check-the-partner.py", "function": "check_the_partner", "labels": ["fig:dmg-check-partner"], "sha256": "b8d710fee2b4127a3339a6989e0d434e7f7d5c47a6b3a330c1c5d9416d2f2476", "kind": "structure", "alt": "Two upright bars, X and Y. At X one arrow points to the bar and two point away from it. At Y one arrow points to the bar and one points away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-check-the-partner", "source": "figs/B3/b3-05-check-the-partner.py", "function": "check_the_partner", "labels": ["fig:dmg-check-partner"], "sha256": "07c71faec2058156dab12f647b3ab80ba4fbbe221182d0f22376d0f03093e15c", "kind": "structure", "alt": "Two upright bars, X and Y. At X one arrow points to the bar and two point away from it. At Y one arrow points to the bar and one points away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

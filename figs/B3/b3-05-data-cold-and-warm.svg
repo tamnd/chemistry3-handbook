@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-05-data-cold-and-warm from figs/B3/b3-05-data-cold-and-warm.py, function data_cold_and_warm; fig:dmg-data-cold-warm -->
-<metadata id="m3-figure">{"name": "b3-05-data-cold-and-warm", "source": "figs/B3/b3-05-data-cold-and-warm.py", "function": "data_cold_and_warm", "labels": ["fig:dmg-data-cold-warm"], "sha256": "73bc8f0ae6690d086dd98e94cbac1ea26c92334bedcd084e96f91d39bd743b45", "kind": "graph", "alt": "A falling straight line over 1000 divided by the temperature. Two filled points at 130 and 90 degrees Celsius lie on it on the left. On the right, at 25 degrees, the line ends a little under an open point."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-data-cold-and-warm", "source": "figs/B3/b3-05-data-cold-and-warm.py", "function": "data_cold_and_warm", "labels": ["fig:dmg-data-cold-warm"], "sha256": "5abf69d665cd2e24ff0356ce55883501d943c9884f29c6d92d59093241127242", "kind": "graph", "alt": "A falling straight line over 1000 divided by the temperature. Two filled points at 130 and 90 degrees Celsius lie on it on the left. On the right, at 25 degrees, the line ends a little under an open point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

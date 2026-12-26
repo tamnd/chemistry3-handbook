@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-05-two-t-joined from figs/B3/b3-05-two-t-joined.py, function two_t_joined; fig:dmg-two-t -->
-<metadata id="m3-figure">{"name": "b3-05-two-t-joined", "source": "figs/B3/b3-05-two-t-joined.py", "function": "two_t_joined", "labels": ["fig:dmg-two-t"], "sha256": "14ee00ebf1450f5ec1d62c8d3f80fe46ba9e32fc089688d5dc65cd49cd4f3520", "kind": "structure", "alt": "On the left two T stand face to face, each with a double bond between carbon 5 and carbon 6 drawn in red. An arrow with the word light leads to the right, where two red single bonds join carbon 5 to carbon 5 and carbon 6 to carbon 6 and make a ring of four."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-two-t-joined", "source": "figs/B3/b3-05-two-t-joined.py", "function": "two_t_joined", "labels": ["fig:dmg-two-t"], "sha256": "e182193665f2686e9a6950925fb92bf1c3bb87e8d136d9624f421eebbfd64f6b", "kind": "structure", "alt": "On the left two T stand face to face, each with a double bond between carbon 5 and carbon 6 drawn in red. An arrow with the word light leads to the right, where two red single bonds join carbon 5 to carbon 5 and carbon 6 to carbon 6 and make a ring of four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-05-five-kinds-of-damage from figs/B3/b3-05-five-kinds-of-damage.py, function five_kinds_of_damage; fig:dmg-five-kinds -->
-<metadata id="m3-figure">{"name": "b3-05-five-kinds-of-damage", "source": "figs/B3/b3-05-five-kinds-of-damage.py", "function": "five_kinds_of_damage", "labels": ["fig:dmg-five-kinds"], "sha256": "82b725e1187f58d1e4e0dda5c66293916070ce31f42f4a7232d01ff59c40c545", "kind": "structure", "alt": "Five panels. 1: a sugar without a letter. 2: the ring of U, with a red oxygen where C had its nitrogen. 3: G with a red oxygen at carbon 8. 4: two rings of T joined by two red bonds. 5: a strand that is cut between a sugar and a phosphate."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-five-kinds-of-damage", "source": "figs/B3/b3-05-five-kinds-of-damage.py", "function": "five_kinds_of_damage", "labels": ["fig:dmg-five-kinds"], "sha256": "9cb149ae90ba9b3bb772e7c72fe3531e230d7fde418f2502ff1c9de58ff01139", "kind": "structure", "alt": "Five panels. 1: a sugar without a letter. 2: the ring of U, with a red oxygen where C had its nitrogen. 3: G with a red oxygen at carbon 8. 4: two rings of T joined by two red bonds. 5: a strand that is cut between a sugar and a phosphate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

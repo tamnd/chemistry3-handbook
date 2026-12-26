@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure b3-05-problem-a-family-tree from figs/B3/b3-05-problem-a-family-tree.py, function problem_a_family_tree; no label -->
-<metadata id="m3-figure">{"name": "b3-05-problem-a-family-tree", "source": "figs/B3/b3-05-problem-a-family-tree.py", "function": "problem_a_family_tree", "labels": [], "sha256": "a045e249aefee0fd2f9929cd11200f4361acd2fc7c6affc86ddd50f18dbcf180", "kind": "drawing", "alt": "A tree of cells from one cell to sixteen in five rows. In the last row the cells 5 to 8 and the cell 14 are red. All other rows are drawn without colour and with question marks."}</metadata>
+<!-- figure b3-05-problem-a-family-tree from figs/B3/b3-05-problem-a-family-tree.py, function problem_a_family_tree; fig:dmg-problem-tree -->
+<metadata id="m3-figure">{"name": "b3-05-problem-a-family-tree", "source": "figs/B3/b3-05-problem-a-family-tree.py", "function": "problem_a_family_tree", "labels": ["fig:dmg-problem-tree"], "sha256": "538004c42791a4c935787eb2a5d05624f268793a0b6ee2d0e38a726bddfeef6a", "kind": "drawing", "alt": "A tree of cells from one cell to sixteen in five rows. In the last row the cells 5 to 8 and the cell 14 are red. All other rows are drawn without colour and with question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

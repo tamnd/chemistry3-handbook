@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="205.27pt" viewBox="0 0 365.77 205.27">
 <!-- figure b3-05-light-through-air-and-skin from figs/B3/b3-05-light-through-air-and-skin.py, function light_through_air_and_skin; fig:dmg-air-and-skin -->
-<metadata id="m3-figure">{"name": "b3-05-light-through-air-and-skin", "source": "figs/B3/b3-05-light-through-air-and-skin.py", "function": "light_through_air_and_skin", "labels": ["fig:dmg-air-and-skin"], "sha256": "d28903c06a11bc82ad605b58219784633e8f281b609a10e6f093449c49aef462", "kind": "spectrum", "alt": "Three arrows come down from the sun, for light of 260, 310 and 340 nanometres. The arrow of 260 ends in the layer of ozone. The one of 310 becomes thin in the ozone and ends in the outer layer of the skin. The one of 340 stays broad and ends deeper in the skin."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-light-through-air-and-skin", "source": "figs/B3/b3-05-light-through-air-and-skin.py", "function": "light_through_air_and_skin", "labels": ["fig:dmg-air-and-skin"], "sha256": "0eb44186d0ca045d8ab2375a38bdc97c21b9526f85abb5255ef62c505b9bae4a", "kind": "spectrum", "alt": "Three arrows come down from the sun, for light of 260, 310 and 340 nanometres. The arrow of 260 ends in the layer of ozone. The one of 310 becomes thin in the ozone and ends in the outer layer of the skin. The one of 340 stays broad and ends deeper in the skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

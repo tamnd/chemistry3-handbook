@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-05-three-views-lost-letter from figs/B3/b3-05-three-views-lost-letter.py, function three_views_lost_letter; fig:dmg-three-views -->
-<metadata id="m3-figure">{"name": "b3-05-three-views-lost-letter", "source": "figs/B3/b3-05-three-views-lost-letter.py", "function": "three_views_lost_letter", "labels": ["fig:dmg-three-views"], "sha256": "85ccc414b9288aa149ece60c41ac193100cd9116c9d905243a1398f46f371f84", "kind": "three-views", "alt": "Three panels. For the eye: a closed glass tube with a clear liquid. The molecule: a strand of five sugars, and the one in the middle has no letter; its letter G lies beside it. On paper: the rate constant 9 times 10 to the minus 12 per second, and the waiting time of 3400 years."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-three-views-lost-letter", "source": "figs/B3/b3-05-three-views-lost-letter.py", "function": "three_views_lost_letter", "labels": ["fig:dmg-three-views"], "sha256": "37df150bdfe20a2f7882dc590ef6899fd9a2faef15fc2e604daf8ffc1409b9c8", "kind": "three-views", "alt": "Three panels. For the eye: a closed glass tube with a clear liquid. The molecule: a strand of five sugars, and the one in the middle has no letter; its letter G lies beside it. On paper: the rate constant 9 times 10 to the minus 12 per second, and the waiting time of 3400 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

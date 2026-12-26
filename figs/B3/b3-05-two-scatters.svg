@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-05-two-scatters from figs/B3/b3-05-two-scatters.py, function two_scatters; fig:dmg-two-scatters -->
-<metadata id="m3-figure">{"name": "b3-05-two-scatters", "source": "figs/B3/b3-05-two-scatters.py", "function": "two_scatters", "labels": ["fig:dmg-two-scatters"], "sha256": "7a4047ba041fd63ece73c211b3c8346e16bba90f457462404bee60ad9deb3895", "kind": "graph", "alt": "Two rows of 20 columns with the same scale. In the first set five places are empty and three columns are high, up to 26. In the second set all columns are between 1 and 9."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-two-scatters", "source": "figs/B3/b3-05-two-scatters.py", "function": "two_scatters", "labels": ["fig:dmg-two-scatters"], "sha256": "78006fdfad5c4a1df5e512ae444b580ae00f72f774b72b356e9946f8ebb281e3", "kind": "graph", "alt": "Two rows of 20 columns with the same scale. In the first set five places are empty and three columns are high, up to 26. In the second set all columns are between 1 and 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-05-turn-the-kink from figs/B3/b3-05-turn-the-kink.py, function turn_the_kink; fig:dmg-turn-kink -->
-<metadata id="m3-figure">{"name": "b3-05-turn-the-kink", "source": "figs/B3/b3-05-turn-the-kink.py", "function": "turn_the_kink", "labels": ["fig:dmg-turn-kink"], "sha256": "971cda03925873bf69a5c7b981ef6a4f8df15b976ae7c5ce138457902f0b9d91", "kind": "molecule-3d", "alt": "On the left a double helix of twelve pairs. In one strand two neighbouring rings are red and tied together; opposite them in the middle two sound neighbours are green. On the right both couples from the edge: the red rings open like a book at 28 degrees, and the green ones lie nearly flat on one another at 10 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-turn-the-kink", "source": "figs/B3/b3-05-turn-the-kink.py", "function": "turn_the_kink", "labels": ["fig:dmg-turn-kink"], "sha256": "fe76c89056616497193233305be11f2ce1498d15c8316ca2a2e6c501b43228f3", "kind": "molecule-3d", "alt": "On the left a double helix of twelve pairs. In one strand two neighbouring rings are red and tied together; opposite them in the middle two sound neighbours are green. On the right both couples from the edge: the red rings open like a book at 28 degrees, and the green ones lie nearly flat on one another at 10 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ So by its energy a photon of 310 nm could break such a bond, and one of 450 nm c
 :::
 
 ::: figure fig:dmg-photon-bond {fig=b3-05-photon-against-bond width=1}
-Photons and one bond on the same line. Violet and blue light lie on the left of a C–C bond, and ultraviolet light on the right. Computed.
+Photons and one bond on the same line. Violet and blue light lie on the left of a bond between two carbon atoms, and ultraviolet light on the right. Computed.
 :::
 
 But energy is only the first of two questions. The second one is this: *does the letter take the photon at all?* A photon that flies through does nothing, whatever it carries. The letters of DNA take up light at 260 nm strongly, at 300 nm weakly and above 330 nm hardly at all. So blue light fails twice. It is too weak, and nobody takes it.
@@ -34,7 +34,7 @@ Two T that are neighbours on one strand, and the block that light makes of them.
 A **pyrimidine dimer** is a pair of neighbouring pyrimidines on one strand that light has joined by new bonds. Mostly it is two T, tied by a ring of four carbon atoms.
 :::
 
-Nothing came and nothing left. The block has the formula of two T. It is quick too: in a strand of T alone it takes about a picosecond [@wikipediapyrimidinedimer2026]. That is a moment in which the letters hardly move. So only those neighbours join that lie right when the photon comes. Most of the time they do not. In such a strand five of a hundred photons that are taken up make a block, and in DNA from cells about one of a thousand. The rest of the energy ends as heat.
+Nothing came and nothing left. The block has the formula of two T. It is quick too: in a strand that has only T it takes about a picosecond [@wikipediapyrimidinedimer2026]. That is a moment in which the letters hardly move. So only those neighbours join that lie right when the photon comes. Most of the time they do not. In such a strand five of a hundred photons that are taken up make a block, and in DNA from cells about one of a thousand. The rest of the energy ends as heat.
 
 Two such double bonds do not form this ring when you only warm them. With light they do. Why this is so is a question of the orbitals, and Volume P9 answers it.
 

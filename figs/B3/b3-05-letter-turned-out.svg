@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure b3-05-letter-turned-out from figs/B3/b3-05-letter-turned-out.py, function letter_turned_out; fig:dmg-turned-out -->
-<metadata id="m3-figure">{"name": "b3-05-letter-turned-out", "source": "figs/B3/b3-05-letter-turned-out.py", "function": "letter_turned_out", "labels": ["fig:dmg-turned-out"], "sha256": "c684e0734746020c248c2b6c2d9da75f81dc92936b5f26edc1062a85edfb9c3e", "kind": "drawing", "alt": "The ring of the letter U in the middle of a pocket. An asparagine holds its oxygen at carbon 4 and its hydrogen at nitrogen 3, at 2.9 angstroms each. A histidine and a glutamine hold its oxygen at carbon 2, at 2.7 and 3.0 angstroms. The ring of a tyrosine stands at carbon 5, 3.3 angstroms away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-letter-turned-out", "source": "figs/B3/b3-05-letter-turned-out.py", "function": "letter_turned_out", "labels": ["fig:dmg-turned-out"], "sha256": "fb5fb927c6fde5992b3986db6d85e62536c4b0e7d290794a3ad4dc3b2820281d", "kind": "drawing", "alt": "The ring of the letter U in the middle of a pocket. An asparagine holds its oxygen at carbon 4 and its hydrogen at nitrogen 3, at 2.9 angstroms each. A histidine and a glutamine hold its oxygen at carbon 2, at 2.7 and 3.0 angstroms. The ring of a tyrosine stands at carbon 5, 3.3 angstroms away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

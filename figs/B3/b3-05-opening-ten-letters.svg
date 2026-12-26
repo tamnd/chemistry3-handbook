@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-05-opening-ten-letters from figs/B3/b3-05-opening-ten-letters.py, function opening_ten_letters; fig:dmg-opening -->
-<metadata id="m3-figure">{"name": "b3-05-opening-ten-letters", "source": "figs/B3/b3-05-opening-ten-letters.py", "function": "opening_ten_letters", "labels": ["fig:dmg-opening"], "sha256": "4502b2b8d2a468e8e642d43bca0057faa4757fd251984d5ea52c4968eb337714", "kind": "drawing", "alt": "A person sits with a book. Lines lead from the person to a large round window with two strands of DNA. Ten long letters, A and G, have fallen from the strands and lie below, and ten sugars stand without a letter."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-opening-ten-letters", "source": "figs/B3/b3-05-opening-ten-letters.py", "function": "opening_ten_letters", "labels": ["fig:dmg-opening"], "sha256": "53c2801c1380a8af8afa8cc09b6b0482bd6fc85241b5af9f74b680397f297efb", "kind": "drawing", "alt": "A person sits with a book. Lines lead from the person to a large round window with two strands of DNA. Ten long letters, A and G, have fallen from the strands and lie below, and ten sugars stand without a letter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

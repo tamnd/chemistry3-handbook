@@ -12,7 +12,7 @@ import math
 import re
 
 import numpy as np
-from _b3 import STRUT, WRONG, tint
+from _b3 import STRUT, WRONG
 from _b3_strand import BONE, SUGAR, base, end, phosphate, sugar
 from chb.figlib import elements, molecules
 from chb.figlib.molecules import _write
@@ -143,23 +143,23 @@ class Mol:
         def tie(a, b):
             bonds[frozenset((a, b))] = bonds.get(frozenset((a, b)), 0) + 1
 
-        for start, end in arrows:
+        for start, goal in arrows:
             if start[0] == "bond":
                 a, b = start[1:]
                 if bonds.get(frozenset((a, b)), 0) < 1:
                     raise ValueError(f"no bond {a} {b}")
                 bonds[frozenset((a, b))] -= 1
-                (keep,) = [x for x in (a, b) if x in end[1:]]
+                (keep,) = [x for x in (a, b) if x in goal[1:]]
                 add(b if keep == a else a, 1)
-                if end[0] == "bond":
-                    (far,) = [x for x in end[1:] if x != keep]
+                if goal[0] == "bond":
+                    (far,) = [x for x in goal[1:] if x != keep]
                     tie(keep, far)
                     add(far, -1)
                 else:
                     add(keep, -1)
             else:
                 a = start[1]
-                (far,) = [x for x in end[1:] if x != a]
+                (far,) = [x for x in goal[1:] if x != a]
                 tie(a, far)
                 add(a, 1)
                 add(far, -1)
@@ -342,4 +342,4 @@ def tree(c, x, y, w, h, changed, rows=5, only_last=False):
     return sum(1 for g, _ in red if g == rows - 1)
 
 
-__all__ = ["ATOMS", "EDGES", "HOT", "PAIR", "Mol", "block", "comb", "tie", "curve", "frame", "group", "hold", "letter", "number", "sugar_ring", "tree", "turned", "words"]
+__all__ = ["ATOMS", "EDGES", "HOT", "PAIR", "Mol", "block", "comb", "curve", "frame", "group", "hold", "letter", "number", "sugar_ring", "tie", "tree", "turned", "words"]

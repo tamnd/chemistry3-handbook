@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-05-cut-out-and-filled-in from figs/B3/b3-05-cut-out-and-filled-in.py, function cut_out_and_filled_in; fig:dmg-cut-out -->
-<metadata id="m3-figure">{"name": "b3-05-cut-out-and-filled-in", "source": "figs/B3/b3-05-cut-out-and-filled-in.py", "function": "cut_out_and_filled_in", "labels": ["fig:dmg-cut-out"], "sha256": "16972261e3034e7b0a9b154b2daee7c67ccebdae86c115f1a2d4c0efd1036641", "kind": "drawing", "alt": "Four pictures of five pairs. In 1 the letter U has left its sugar in the upper strand. In 2 the strand is cut on the 5 prime side of the empty sugar. In 3 the new letter C stands in the gap and the empty sugar is outside. In 4 the strand is whole again."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-cut-out-and-filled-in", "source": "figs/B3/b3-05-cut-out-and-filled-in.py", "function": "cut_out_and_filled_in", "labels": ["fig:dmg-cut-out"], "sha256": "6badf52ebe1df634be19724c06076fd08a54001b6119be34f4fbded6c5d71be5", "kind": "drawing", "alt": "Four pictures of five pairs. In 1 the letter U has left its sugar in the upper strand. In 2 the strand is cut on the 5 prime side of the empty sugar. In 3 the new letter C stands in the gap and the empty sugar is outside. In 4 the strand is whole again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

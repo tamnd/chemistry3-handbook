@@ -41,7 +41,7 @@ The crystal has a trick. In it the letter cannot be cut off, for it is tied to t
 
 ## A bigger patch {#sec:dmg-bigger-patch}
 
-For two T in one block no such pocket will do. The bonds from base to sugar are in order, and the base cannot be turned out alone. Here other machines do not ask *which letter is wrong*. They ask *where the helix has a wrong shape*. They cut the strand on both sides of this place and take out a whole piece, in our cells about 30 letters long [@kim2022]. Polymerase and ligase then do what they always do.
+For two T in one block no such pocket will do. The bonds from base to sugar are in order, and the base cannot be turned out by itself. Here other machines do not ask *which letter is wrong*. They ask *where the helix has a wrong shape*. They cut the strand on both sides of this place and take out a whole piece, in our cells about 30 letters long [@kim2022]. Polymerase and ligase then do what they always do.
 
 ::: figure fig:dmg-bigger-patch {fig=b3-05-bigger-patch width=1}
 Repair of a block. The strand is cut on both sides, and a piece of about 30 letters goes out with the block in it. The gap is filled along the other strand.

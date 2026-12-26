@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-05-rate-and-count from figs/B3/b3-05-rate-and-count.py, function rate_and_count; fig:dmg-rate-and-count -->
-<metadata id="m3-figure">{"name": "b3-05-rate-and-count", "source": "figs/B3/b3-05-rate-and-count.py", "function": "rate_and_count", "labels": ["fig:dmg-rate-and-count"], "sha256": "45f5b7e0e577af845c38710cc7253f32c7f763a19b872cc508ca38fc9fc9a5a3", "kind": "graph", "alt": "Three bars on an axis of time that grows by factors of ten from one second to ten thousand years. One cell: 17 seconds. A gene of 1431 pairs: 2.4 years. One letter: 3400 years."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-rate-and-count", "source": "figs/B3/b3-05-rate-and-count.py", "function": "rate_and_count", "labels": ["fig:dmg-rate-and-count"], "sha256": "83f62427f779f9644737011844a128c31c6ded5485081b6b32e8dae68b4034e1", "kind": "graph", "alt": "Three bars on an axis of time that grows by factors of ten from one second to ten thousand years. One cell: 17 seconds. A gene of 1431 pairs: 2.4 years. One letter: 3400 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

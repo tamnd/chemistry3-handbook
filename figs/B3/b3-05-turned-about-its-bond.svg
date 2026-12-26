@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-05-turned-about-its-bond from figs/B3/b3-05-turned-about-its-bond.py, function turned_about_its_bond; fig:dmg-turned -->
-<metadata id="m3-figure">{"name": "b3-05-turned-about-its-bond", "source": "figs/B3/b3-05-turned-about-its-bond.py", "function": "turned_about_its_bond", "labels": ["fig:dmg-turned"], "sha256": "c0b3df47e101a8a3c591dd65729a38c3c28e492695307b59aff19d566ad058c4", "kind": "structure", "alt": "Two pairs. On the left 8-oxoguanine and C, held by three dotted hydrogen bonds. On the right the same letter has turned about the bond to its sugar and holds A by two hydrogen bonds with its oxygen at carbon 6 and its new hydrogen at nitrogen 7. An arrow bends around the bond to the sugar."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-turned-about-its-bond", "source": "figs/B3/b3-05-turned-about-its-bond.py", "function": "turned_about_its_bond", "labels": ["fig:dmg-turned"], "sha256": "39201004938ee99bc250c323b3f7782b1035c336f8a1b5e8445e3ecf6670b182", "kind": "structure", "alt": "Two pairs. On the left 8-oxoguanine and C, held by three dotted hydrogen bonds. On the right the same letter has turned about the bond to its sugar and holds A by two hydrogen bonds with its oxygen at carbon 6 and its new hydrogen at nitrogen 7. An arrow bends around the bond to the sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

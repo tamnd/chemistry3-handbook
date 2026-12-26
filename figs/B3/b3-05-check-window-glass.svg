@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="169.47pt" viewBox="0 0 376.2 169.47">
 <!-- figure b3-05-check-window-glass from figs/B3/b3-05-check-window-glass.py, function check_window_glass; fig:dmg-check-window -->
-<metadata id="m3-figure">{"name": "b3-05-check-window-glass", "source": "figs/B3/b3-05-check-window-glass.py", "function": "check_window_glass", "labels": ["fig:dmg-check-window"], "sha256": "3e089f802513b3196e091c2d51656f530bc5f4389b1e3e4f856f0154fbbaace9", "kind": "spectrum", "alt": "Three curves without names over wavelengths from 240 to 400 nanometres. Curve 1 is high at 260 and falls to nothing at about 320. Curve 2 begins at about 295 and climbs to the right. Curve 3 begins at about 310 and is high from 350 on."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-check-window-glass", "source": "figs/B3/b3-05-check-window-glass.py", "function": "check_window_glass", "labels": ["fig:dmg-check-window"], "sha256": "21f2907888cb02c04efe569d2e4eb3686db3303a8181a1945632ae14b58d5797", "kind": "spectrum", "alt": "Three curves without names over wavelengths from 240 to 400 nanometres. Curve 1 is high at 260 and falls to nothing at about 320. Curve 2 begins at about 295 and climbs to the right. Curve 3 begins at about 310 and is high from 350 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

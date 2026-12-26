@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-05-slide-the-temperature from figs/B3/b3-05-slide-the-temperature.py, function slide_the_temperature; fig:dmg-slide-temperature -->
-<metadata id="m3-figure">{"name": "b3-05-slide-the-temperature", "source": "figs/B3/b3-05-slide-the-temperature.py", "function": "slide_the_temperature", "labels": ["fig:dmg-slide-temperature"], "sha256": "ab08509552dc4de5a2aab4781a659c4972d74db555098ba7ed562974d06f3f3a", "kind": "graph", "alt": "A falling line over temperatures from minus 20 to 60 degrees Celsius. The scale counts how many times slower than at 37 degrees. Points: room at 20 degrees about 10, the fridge at 4 degrees about 100, ice at minus 20 degrees about 6300. Left of 0 degrees the line is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-slide-the-temperature", "source": "figs/B3/b3-05-slide-the-temperature.py", "function": "slide_the_temperature", "labels": ["fig:dmg-slide-temperature"], "sha256": "0c46d3f8fc3ed988fceb0f8c93415b7c720b9e4471dfe21689469521d97e462b", "kind": "graph", "alt": "A falling line over temperatures from minus 20 to 60 degrees Celsius. The scale counts how many times slower than at 37 degrees. Points: room at 20 degrees about 10, the fridge at 4 degrees about 100, ice at minus 20 degrees about 6300. Left of 0 degrees the line is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

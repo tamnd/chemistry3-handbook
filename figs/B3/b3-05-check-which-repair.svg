@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-05-check-which-repair from figs/B3/b3-05-check-which-repair.py, function check_which_repair; fig:dmg-check-which -->
-<metadata id="m3-figure">{"name": "b3-05-check-which-repair", "source": "figs/B3/b3-05-check-which-repair.py", "function": "check_which_repair", "labels": ["fig:dmg-check-which"], "sha256": "7e52a0882698e584b50b5fe368828bb4c1c7a37f7627d8a771635f52bebc82aa", "kind": "drawing", "alt": "Above, four damaged places a to d. a: a sugar without a letter opposite T. b: a block of two T with a bump, in our skin. c: the same block in a bacterium in light. d: a U in a red frame opposite G. Below, three ways of repair: 1 cuts out one letter, 2 cuts out a piece of about thirty letters, 3 opens the block with blue light."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-check-which-repair", "source": "figs/B3/b3-05-check-which-repair.py", "function": "check_which_repair", "labels": ["fig:dmg-check-which"], "sha256": "2a62df09083513d19570a163e8a5a6a97a91289f7e52c9704b690425a01f1855", "kind": "drawing", "alt": "Above, four damaged places a to d. a: a sugar without a letter opposite T. b: a block of two T with a bump, in our skin. c: the same block in a bacterium in light. d: a U in a red frame opposite G. Below, three ways of repair: 1 cuts out one letter, 2 cuts out a piece of about thirty letters, 3 opens the block with blue light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

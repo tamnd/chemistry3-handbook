@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-05-damage-is-not-yet-a-mutation from figs/B3/b3-05-damage-is-not-yet-a-mutation.py, function damage_is_not_yet_a_mutation; fig:dmg-not-yet -->
-<metadata id="m3-figure">{"name": "b3-05-damage-is-not-yet-a-mutation", "source": "figs/B3/b3-05-damage-is-not-yet-a-mutation.py", "function": "damage_is_not_yet_a_mutation", "labels": ["fig:dmg-not-yet"], "sha256": "4601881e6c98567770dfbe9ab012223fb944b2b67434e387e7693d2f2d686ffd", "kind": "drawing", "alt": "Three boxes in a row: a damaged letter, a wrong pair, and two sound letters with another text. Arrows for copying lead to the right. Arrows for repair lead back from the first two to the sound pair G with C. From the third box no arrow leads back."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-damage-is-not-yet-a-mutation", "source": "figs/B3/b3-05-damage-is-not-yet-a-mutation.py", "function": "damage_is_not_yet_a_mutation", "labels": ["fig:dmg-not-yet"], "sha256": "0879604a5bb5710b1e25d43b3eb3dc646c33e76d590206e087e42052e28596d2", "kind": "drawing", "alt": "Three boxes in a row: a damaged letter, a wrong pair, and two sound letters with another text. Arrows for copying lead to the right. Arrows for repair lead back from the first two to the sound pair G with C. From the third box no arrow leads back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

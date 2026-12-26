@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-05-why-t-and-not-u from figs/B3/b3-05-why-t-and-not-u.py, function why_t_and_not_u; fig:dmg-why-t -->
-<metadata id="m3-figure">{"name": "b3-05-why-t-and-not-u", "source": "figs/B3/b3-05-why-t-and-not-u.py", "function": "why_t_and_not_u", "labels": ["fig:dmg-why-t"], "sha256": "e0efedcb69f1ac67bffbd0021e526b19a3d0bcd1813198508ca89d915e96e1fc", "kind": "drawing", "alt": "Two strands side by side. On the left the strand reads G, A, T, U, A, T, C and one U stands out in a red frame. On the right the same strand is written with U for T, so it has three U, and a question mark stands at each of them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-why-t-and-not-u", "source": "figs/B3/b3-05-why-t-and-not-u.py", "function": "why_t_and_not_u", "labels": ["fig:dmg-why-t"], "sha256": "f05b03ae0f02b23eabe9054ade3344da0c8ea4177105db4f0fc86e909f57357d", "kind": "drawing", "alt": "Two strands side by side. On the left the strand reads G, A, T, U, A, T, C and one U stands out in a red frame. On the right the same strand is written with U for T, so it has three U, and a question mark stands at each of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
