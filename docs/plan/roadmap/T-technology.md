@@ -61,7 +61,7 @@ prereqs: [P2, F1]
 math3: []
 phys3: []
 cas: [48]
-pages: 420
+pages: 634
 status: planned
 ```
 
