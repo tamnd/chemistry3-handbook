@@ -146,7 +146,7 @@ $J = 9.95\times10^{-5}$ mol/(m² s). At the boundary the air has 1.99 and the wa
 ::: solution exr:mfx-wet-skin
 - *(a)* $\delta/D = 0.003/(2.5\times10^{-5}) = 120$ s/m. $J = (2.08 - 0.64)/120 = 0.012$ mol/(m² s). Times 43.7 kJ/mol this is 520 W. A person at rest makes about 100 W with the whole body. So wet skin gets cold soon, and then the flux falls.
 - *(b)* 6 g in an hour are $6/(18.0\times3600) = 9.3\times10^{-5}$ mol/(m² s). The whole resistance is $1.44/(9.3\times10^{-5}) = 15{,}600$ s/m. Without the 120 of the air there are nearly 15,500 for the skin, 130 times as much.
-- *(c)* On wet skin the air holds back alone. Half the film is twice the flux, and you feel cold. For dry skin the sum goes from 15,600 to 15,540 s/m. A fan does not dry you out from inside.
+- *(c)* On wet skin only the air holds back. Half the film is twice the flux, and you feel cold. For dry skin the sum goes from 15,600 to 15,540 s/m. A fan does not dry you out from inside.
 :::
 
 ::: answer exr:mfx-two-layers
