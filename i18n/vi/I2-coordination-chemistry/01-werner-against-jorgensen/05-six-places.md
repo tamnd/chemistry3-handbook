@@ -37,7 +37,7 @@ Hãy nhìn chloride trong @fig:wer-inside. Bên trong hay bên ngoài thì vẫn
 Werner có số ion, và ông có các khối lượng. Ông không có hình ảnh. Ngày nay, một chùm tia X đi qua tinh thể cho biết chỗ đứng của từng nguyên tử, và bạn có thể đặt thước lên đó mà đo. Vậy có đúng là sáu không?
 
 ::: figure fig:wer-luteo {fig=i2-01-luteo-in-space width=1 interactive=luteo-in-space}
-Nguyên tử cobalt của muối vàng với sáu nguyên tử nitơ của nó, lấy từ tinh thể (các nguyên tử hydrogen để ra ngoài). Trên màn hình, bạn xoay được nó, và cho một quả cầu lớn dần quanh cobalt đến khi có thứ mới lọt vào. Khoảng cách tính bằng picômét. Crystallography Open Database, bản ghi 2106540, năm 1978 [@cod2106540]. Bản ghi không cho nhiệt độ.
+Nguyên tử cobalt của muối vàng với sáu nguyên tử nitơ của nó (các nguyên tử hydrogen để ra ngoài). Các khoảng cách được đo trong tinh thể, còn các hướng được vẽ lý tưởng, vuông góc với nhau. Trên màn hình, bạn xoay được nó, và cho một quả cầu lớn dần quanh cobalt đến khi có thứ mới lọt vào. Khoảng cách tính bằng picômét. Crystallography Open Database, bản ghi 2106540, năm 1978 [@cod2106540]. Bản ghi không cho nhiệt độ.
 :::
 
 Sáu, và cả sáu ở khoảng cách gần như nhau: từ 195,5 đến 198,3 pm, với mọi nguyên tử cobalt trong tinh thể này. Trong hình vẽ thành mạch, chỉ ba trong sáu chạm vào kim loại, còn ba cái kia đứng xa hơn. Trong tinh thể không cái nào đứng xa hơn cả. Nếu không kể hydrogen của chính ammonia, nguyên tử tiếp theo đối với cobalt trong hình là một chlorine, cách 431 pm, xa hơn gấp đôi. (Một cobalt khác trong cùng tinh thể có chlorine gần nhất ở 409 pm.)

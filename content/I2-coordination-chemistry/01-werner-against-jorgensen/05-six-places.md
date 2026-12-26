@@ -33,7 +33,7 @@ How do you read a formula of this kind? Add up the charges outside first. $\ce{[
 Werner had the number of ions, and he had weights. He had no picture. Today a beam of X-rays through a crystal gives the place of each atom, and you can lay a ruler on it. So, are there six?
 
 ::: figure fig:wer-luteo {fig=i2-01-luteo-in-space width=1 interactive=luteo-in-space}
-The cobalt atom of the yellow salt with its six nitrogen atoms, from the crystal (the hydrogen atoms are left out). On the screen you can turn it, and let a sphere grow round the cobalt until something new comes in. Distances in picometres. Crystallography Open Database, record 2106540, of 1978 [@cod2106540]. The record gives no temperature.
+The cobalt atom of the yellow salt with its six nitrogen atoms (the hydrogen atoms are left out). The distances are measured in the crystal, and the directions are drawn ideal, at right angles. On the screen you can turn it, and let a sphere grow round the cobalt until something new comes in. Distances in picometres. Crystallography Open Database, record 2106540, of 1978 [@cod2106540]. The record gives no temperature.
 :::
 
 Six, and all six at nearly the same distance: between 195.5 and 198.3 pm, for all the cobalt atoms in this crystal. In the drawing of the chain only three of the six touch the metal, and the other three stand further out. In the crystal nobody stands further out. If you leave out the hydrogen of the ammonia itself, the next atom for the cobalt of the figure is a chlorine, 431 pm away, more than twice as far. (Another cobalt of the same crystal has its nearest chlorine at 409 pm.)
