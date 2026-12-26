@@ -81,7 +81,7 @@ Three people sit in a room with 50 m³ of air. Each one breathes out 0.018 m³ o
 *The mean time:* $\tau = 50/30 = 1.67$ h.
 
 *The end:* in come $3 \times 0.018 = 0.054$ m³/h. At rest as much must leave with the 30 m³/h of air. So the air has
-$$ \frac{\qty{0.054}{m^3/h}}{\qty{30}{m^3/h}} = 0.0018 $$
+$$ \frac{\qty{0.054}{m^3/h}}{\qty{30}{m^3/h}} = \qty{0.0018}{} $$
 more carbon dioxide than the air outside. That is 1800 ppm. With about 420 ppm outside the room comes to 2220 ppm.
 
 *When?* After three mean times, so after 5 hours, it is within 90 ppm of this. After the first hour it is at $420 + 1800 \times (1 - \mathrm{e}^{-0.6}) = 1230$ ppm.

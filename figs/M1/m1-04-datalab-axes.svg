@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-04-datalab-axes from figs/M1/m1-04-datalab-axes.py, function axes; fig:stg-datalab-axes -->
-<metadata id="m3-figure">{"name": "m1-04-datalab-axes", "source": "figs/M1/m1-04-datalab-axes.py", "function": "axes", "labels": ["fig:stg-datalab-axes"], "sha256": "f6a52dc3a42da2df018999b4d8e378fd52cf9677dd900194386218b1f8238439", "kind": "graph", "alt": "Empty axes with a grid: the time from 0 to 5 hours, and the mean length from 0 to 250 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-datalab-axes", "source": "figs/M1/m1-04-datalab-axes.py", "function": "axes", "labels": ["fig:stg-datalab-axes"], "sha256": "7d5d75fce884ed05545adf6c08fb5a49dfca9d830bb127c4b0c6f7be6b030772", "kind": "graph", "alt": "Empty axes with a grid: the time from 0 to 5 hours, and the mean length from 0 to 250 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

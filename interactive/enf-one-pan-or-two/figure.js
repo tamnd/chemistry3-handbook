@@ -36,7 +36,7 @@ chbFigure("enf-one-pan-or-two", (function () {
         out += band(x + w, end, p.each[i], last ? 0.18 : 0.35) + text((x + w + end) / 2, 158, kg(p.each[i]));
         x = end;
       });
-      out += text(8, 188, vi ? "hơi mới cho cùng lượng xi-rô, kg" : "fresh steam for the same syrup, kg", "start");
+      out += text(8, 188, vi ? "hơi mới cho cùng lượng si-rô, kg" : "fresh steam for the same syrup, kg", "start");
       [1, 2, 3, 4].forEach(function (k) {
         var f = pans(k).fresh, y = 192 + 20 * (k - 1), on = k === n;
         out += text(20, y + 14, String(k), "middle", on ? RED : "") + '<rect x="32" y="' + (y + 3) + '" width="' + (0.42 * f).toFixed(1) + '" height="14" fill="' + (on ? RED : INK) + '" fill-opacity="' + (on ? 0.6 : 0.25) + '"/>' + text(38 + 0.42 * f, y + 14, f.toFixed(0), "start", on ? RED : "");

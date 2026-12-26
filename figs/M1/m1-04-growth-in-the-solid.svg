@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure m1-04-growth-in-the-solid from figs/M1/m1-04-growth-in-the-solid.py, function solid; fig:stg-growth-in-the-solid -->
-<metadata id="m3-figure">{"name": "m1-04-growth-in-the-solid", "source": "figs/M1/m1-04-growth-in-the-solid.py", "function": "solid", "labels": ["fig:stg-growth-in-the-solid"], "sha256": "94b1eac2478672c88df1bd824c94032e3e05cb49a3c2aaa8c0ec13ef47baa3fd", "kind": "graph", "alt": "The number average in grams per mole, from 4000 to 14,000, against the time from 0 to 5 hours. Three series of five dots start at 5152. At 205 degrees Celsius they rise to 13,103, at 200 to 10,967 and at 190 to 8024. Each one rises fast in the first hour and slower later."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-growth-in-the-solid", "source": "figs/M1/m1-04-growth-in-the-solid.py", "function": "solid", "labels": ["fig:stg-growth-in-the-solid"], "sha256": "5920453073ceae785b8816b52b0b37ca4a81e371a904cec7e5af8dc2bd4ddc6e", "kind": "graph", "alt": "The number average in grams per mole, from 4000 to 14,000, against the time from 0 to 5 hours. Three series of five dots start at 5152. At 205 degrees Celsius they rise to 13,103, at 200 to 10,967 and at 190 to 8024. Each one rises fast in the first hour and slower later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
