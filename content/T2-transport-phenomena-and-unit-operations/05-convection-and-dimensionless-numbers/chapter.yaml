@@ -1,0 +1,7 @@
+title: Convection and Dimensionless Numbers
+budget: 42
+concepts: [heat-transfer-coefficient, mass-transfer-coefficient, reynolds-number, turbulent-flow, dimensionless-number, transport-analogy, wet-bulb-temperature]
+figures: [t2-05-opening-two-pots, t2-05-three-views-wall, t2-05-look-here-first, t2-05-film-as-if, t2-05-same-water-four-values-of-h, t2-05-ladder-of-h, t2-05-check-film, t2-05-history-reynolds, t2-05-dye-thread, t2-05-re-from-body-to-ship, t2-05-two-profiles, t2-05-quiet-layer, t2-05-thinner-with-speed, t2-05-six-pipes-many-curves, t2-05-six-pipes-one-curve, t2-05-count-and-divide, t2-05-ratios-as-races, t2-05-pr-and-sc, t2-05-cloud-around-the-line, t2-05-card-of-numbers, t2-05-check-same-number, t2-05-three-fluxes-one-pipe, t2-05-common-curve, t2-05-wet-and-dry-thermometer, t2-05-two-fluxes-balance, t2-05-wet-bulb, t2-05-where-the-analogy-fails, t2-05-seven-lines-of-growth, t2-05-choose-what-stays, t2-05-cooling-jacket-loses, t2-05-eddies-to-molecules, t2-05-test-that-tells, t2-05-lab-three-jars, t2-05-error-h-is-a-property, t2-05-error-turbulent-is-fast, t2-05-summary-numbers, t2-05-problem-points-to-one-line]
+sims: []
+data: [T2/smooth-pipes]
+sources: [bagmark2024, bionumbers2026, chiltoncolburn1934, iapws2012, jacobi2004, lienhard2024, marreromason1972, poisoncontrolbattery2026, reynolds1883, stantonpannell1914, wikipediadragcoefficient2026, wikipediareynoldsnumber2026, wikipediawetbulb2026, wikipediawindchill2026]

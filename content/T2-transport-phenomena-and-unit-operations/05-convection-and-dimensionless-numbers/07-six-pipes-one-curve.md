@@ -37,7 +37,7 @@ Cover this part until you have your own table.
 | --- | ---: | ---: | ---: | ---: |
 | A | 4,360 | 0.0392 | 0.0389 | +1 % |
 | B | 12,800 | 0.0299 | 0.0297 | +1 % |
-| C | 59,200 | 0.0202 | 0.0203 | +0 % |
+| C | 59,200 | 0.0202 | 0.0203 | 0 % |
 | D | 6,010 | 0.0367 | 0.0359 | +2 % |
 | E | 19,000 | 0.0270 | 0.0269 | +1 % |
 | F | 84,900 | 0.0190 | 0.0185 | +3 % |
@@ -45,7 +45,7 @@ Cover this part until you have your own table.
 | H | 17 | 3.64 | 3.76 | −3 % |
 | I | 122 | 0.51 | 0.52 | −4 % |
 
-The nine frictions lie between 0.05 Pa and 69 Pa, and no line goes through them. In the second drawing they lie on two lines. Rows H and I are smooth, and they are near $64/\mathrm{Re}$. The oil was the hardest to measure, because its viscosity changes much with each degree. Rows A to F miss the other line by at most 3 percent. Row G has $\mathrm{Re}$ = 268,000, beyond the range, and it lies 4 percent above the line. Farther out it gets worse. At 430,000, the largest value of the set, water lies 13 percent above it. A correlation that is used outside its range does not warn you.
+The nine frictions lie between 0.05 Pa and 69 Pa, and no line goes through them. In the second drawing they lie on two lines. Rows H and I are smooth, and they are near $64/\mathrm{Re}$. The two rows of oil miss it by 3 and 4 percent. Rows A to F miss the other line by at most 3 percent. Row G has $\mathrm{Re}$ = 268,000, beyond the range, and it lies 4 percent above the line. Farther out it gets worse. At 430,000, the largest value of the set, water lies 13 percent above it. A correlation that is used outside its range does not warn you.
 
 For the last question $\mathrm{Re}$ is 100,000, so $f$ = 0.0178 and $\tau_\mathrm s = \tfrac f8\rho\bar u^2$ = 8.9 Pa. Nobody in 1914 measured this pipe. The curve knows it, because it knows only one number.
 
