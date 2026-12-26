@@ -18,7 +18,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | linear range | the part in which twice the substance gives twice the signal | @sec:ins-straight-bent-flat | khoảng tuyến tính |
 | noise | what jumps in a reading when nothing in the sample changes | @sec:noi-words | nhiễu |
 | signal-to-noise ratio | how many times larger the signal is than the noise | @sec:noi-words | tỉ số tín hiệu trên nhiễu |
-| shot noise | the scatter of a count, because particles arrive when they like | @sec:noi-current | nhiễu hạt |
+| shot noise | the scatter of a count, because particles arrive when they like | @sec:noi-words | nhiễu hạt |
 | dark current | the current of a detector on which no light falls | @sec:noi-dark | dòng tối |
 | flicker noise | a slow noise that is larger the slower you look | @sec:noi-three-records | nhiễu nhấp nháy |
 | averaging | taking the mean of many readings, to make the noise smaller | @sec:noi-sixteen | phép lấy trung bình |
