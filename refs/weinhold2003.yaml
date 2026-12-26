@@ -1,0 +1,14 @@
+key: weinhold2003
+type: article
+authors: [Frank Weinhold]
+title: "Rebuttal to the Bickelhaupt-Baerends case for steric repulsion causing the staggered conformation of ethane"
+journal: Angewandte Chemie International Edition
+volume: 42
+number: 35
+pages: "4188-4194"
+year: 2003
+doi: 10.1002/anie.200351777
+open: false
+note: "Only the title was read."
+uses:
+  O3/03: "The answer to the answer, on the next page of the same journal."

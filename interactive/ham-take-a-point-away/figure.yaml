@@ -1,0 +1,53 @@
+# O3, chapter 7. The nine esters of Table B (data/O3/ethyl-benzoates) with their best line. The reader takes one point away, and the
+# line is fitted again. The still picture is figs/O3/o3-07-hammett-line-of-the-esters.py; the checks come from its numbers in Python.
+inputs:
+  - key: gone
+    label: {en: "Point that is taken away (0: none, 1 to 9 from the left)", vi: "Điểm được bỏ ra (0: không bỏ, 1 đến 9 từ trái sang)"}
+    min: 0
+    max: 9
+    step: 1
+    start: 0
+readout:
+  - key: slope
+    label: {en: "Slope ρ", vi: "Độ dốc ρ"}
+    digits: 2
+  - key: error
+    label: {en: "Standard error", vi: "Sai số chuẩn"}
+    digits: 2
+  - key: r2
+    label: {en: "R squared", vi: "R bình phương"}
+    digits: 3
+say:
+  all:
+    en: "All nine points are in the fit. Which one would move the line most?"
+    vi: "Cả chín điểm đều có trong phép khớp. Điểm nào làm đường thẳng đổi nhiều nhất?"
+  fluoro:
+    en: "The worst point is out. The slope hardly moves, but the error becomes less than half. This is no reason to leave the point out."
+    vi: "Điểm xa đường nhất đã được bỏ ra. Độ dốc gần như không đổi, nhưng sai số giảm hơn một nửa. Đây không phải là lý do để bỏ điểm này."
+  end:
+    en: "A point at the end of the line is out. The error of the slope grows, or the slope moves: the end points carry the line."
+    vi: "Một điểm ở đầu đường thẳng đã được bỏ ra. Sai số của độ dốc tăng, hoặc độ dốc đổi: các điểm ở hai đầu giữ đường thẳng."
+  middle:
+    en: "A point near the middle is out. The slope moves little."
+    vi: "Một điểm gần giữa đã được bỏ ra. Độ dốc đổi ít."
+checks:
+  - in: {gone: 0}
+    out: {slope: 2.481345, error: 0.114794, r2: 0.985239, say: all}
+  - in: {gone: 1}
+    out: {slope: 2.439969, error: 0.134157, r2: 0.982184, say: end}
+  - in: {gone: 2}
+    out: {slope: 2.490928, error: 0.132175, r2: 0.983387, say: middle}
+  - in: {gone: 3}
+    out: {slope: 2.468190, error: 0.126388, r2: 0.984511, say: middle}
+  - in: {gone: 4}
+    out: {slope: 2.468288, error: 0.122728, r2: 0.985383, say: middle}
+  - in: {gone: 5}
+    out: {slope: 2.514624, error: 0.055319, r2: 0.997105, say: fluoro}
+  - in: {gone: 6}
+    out: {slope: 2.480828, error: 0.124011, r2: 0.985229, say: middle}
+  - in: {gone: 7}
+    out: {slope: 2.506623, error: 0.114636, r2: 0.987606, say: middle}
+  - in: {gone: 8}
+    out: {slope: 2.500864, error: 0.145876, r2: 0.979994, say: end}
+  - in: {gone: 9}
+    out: {slope: 2.448489, error: 0.152803, r2: 0.977166, say: end}

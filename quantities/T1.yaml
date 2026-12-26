@@ -162,3 +162,63 @@
   dim: 1
   unit: 1
   home: T1/12-what-does-it-cost
+- symbol: i
+  name: number of a substance in a sum
+  dim: 1
+  unit: 1
+  home: T1/02-units-flow-and-composition
+- symbol: w
+  name: share of a substance in a stream
+  dim: 1
+  unit: 1
+  home: T1/03-the-balance
+- symbol: q
+  name: factor from one round to the next
+  dim: 1
+  unit: 1
+  home: T1/05-recycle-bypass-and-purge
+- symbol: k
+  name: how many times saltier the brine is than the feed
+  dim: 1
+  unit: 1
+  home: T1/05-recycle-bypass-and-purge
+- symbol: U
+  name: amount that the reaction uses up
+  dim: N
+  unit: mol
+  home: T1/05-recycle-bypass-and-purge
+- symbol: D
+  name: water that is thrown away
+  dim: M
+  unit: kg
+  home: T1/05-recycle-bypass-and-purge
+- symbol: w
+  name: share of a substance in a stream
+  dim: 1
+  unit: 1
+  home: T1/05-recycle-bypass-and-purge
+- symbol: w
+  name: share of a substance in a stream
+  dim: 1
+  unit: 1
+  home: T1/06-gases-liquids-and-vapour-pressure
+- symbol: i
+  name: number of a substance in a sum
+  dim: 1
+  unit: 1
+  home: T1/09-energy-with-reactions
+- symbol: q
+  name: how steep the line of the rounds is
+  dim: 1
+  unit: 1
+  home: T1/11-the-whole-flow-sheet
+- symbol: D
+  name: diameter of a tank
+  dim: L
+  unit: m
+  home: T1/12-what-does-it-cost
+- symbol: k
+  name: height of a tank divided by its diameter
+  dim: 1
+  unit: 1
+  home: T1/12-what-does-it-cost

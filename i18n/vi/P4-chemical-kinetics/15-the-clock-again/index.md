@@ -1,7 +1,7 @@
 ---
 title: Trở lại chiếc đồng hồ
 source: content/P4-chemical-kinetics/15-the-clock-again/index.md
-source_hash: 566d199b
+source_hash: 4741c1f4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Học xong chương này, bạn có thể:
 2. Một chất ẩn được tạo ra với tốc độ $v$ và có hai lối ra. Làm sao tìm được lượng của nó?
 3. Một hằng số lấy từ một lần khớp có độ không đảm bảo 2 phần trăm. Ba lần làm lại phân tán 15 phần trăm. Bạn báo con số nào trong hai con số ấy?
 
-Đây là các câu trả lời. Ở câu 1, giai đoạn chậm tạo ra iodine với tốc độ đều, và mỗi phân tử iodine dùng hết một phân tử vitamin C. Khi hết vitamin C, iodine ở lại, và tinh bột chuyển sang xanh lam (@der:fas-switching-time trong P2, Chương 6). Ở câu 2, bạn cho phần được tạo ra bằng phần mất đi (@def:nev-steady-state ở Chương 6). Ở câu 3, bạn báo 15 phần trăm. Độ phân tán giữa các lần chạy mới là sự thật lớn hơn, như Chương 3 đã thấy. Nếu câu 2 khó với bạn, hãy cầm bút chì đi lại năm dòng của @der:nev-whole. Chương này bắt đầu bằng đúng năm dòng ấy.
+Đây là các câu trả lời. Ở câu 1, giai đoạn chậm tạo ra iodine với tốc độ đều, và mỗi phân tử iodine dùng hết một phân tử vitamin C. Khi hết vitamin C, iodine ở lại, và tinh bột chuyển sang xanh lam (@der:fas-switching-time, Chương 6). Ở câu 2, bạn cho phần được tạo ra bằng phần mất đi (@def:nev-steady-state ở Chương 6). Ở câu 3, bạn báo 15 phần trăm. Độ phân tán giữa các lần chạy mới là sự thật lớn hơn, như Chương 3 đã thấy. Nếu câu 2 khó với bạn, hãy cầm bút chì đi lại năm dòng của @der:nev-whole. Chương này bắt đầu bằng đúng năm dòng ấy.
 
 ## Dự đoán
 

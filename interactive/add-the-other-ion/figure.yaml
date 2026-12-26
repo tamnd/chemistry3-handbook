@@ -1,0 +1,57 @@
+# A3, chapter 11. A glass that is made for hydrogen ions also feels sodium. The still picture is figs/A3/a3-11-sodium-error.py.
+# The rule of the selectivity coefficient, with activities taken as concentrations.
+inputs:
+  - key: ph
+    label: {en: "True pH", vi: "pH thật"}
+    min: 8
+    max: 14
+    step: 0.1
+    start: 13
+  - key: sodium
+    label: {en: "Sodium ions", vi: "Ion sodium"}
+    unit: "mol/L"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+  - key: power
+    label: {en: "Power of ten in K", vi: "Số mũ của mười trong K"}
+    min: -13
+    max: -10
+    step: 0.5
+    start: -12
+readout:
+  - key: shown
+    label: {en: "pH on the screen", vi: "pH trên màn hình"}
+    digits: 2
+  - key: below
+    label: {en: "Too low by", vi: "Thấp hơn"}
+    digits: 2
+  - key: ratio
+    label: {en: "Hydrogen ions reported, for each one there", vi: "Số ion hydrogen được báo cho mỗi ion có thật"}
+    digits: 1
+say:
+  none:
+    en: "No sodium is there, and the screen shows the true pH at every place of the line."
+    vi: "Không có sodium, và màn hình cho pH thật ở mọi điểm của đường thẳng."
+  hidden:
+    en: "The sodium is there, and the glass feels it. Two digits after the point do not show it."
+    vi: "Có sodium và màng thuỷ tinh cảm nhận được nó. Hai chữ số sau dấu phẩy không cho thấy điều đó."
+  bends:
+    en: "Here the line begins to bend. The glass counts sodium as hydrogen, so the pH comes out too low."
+    vi: "Ở đây đường bắt đầu cong. Màng thuỷ tinh đếm sodium như hydrogen, nên pH hiện ra quá thấp."
+  lies:
+    en: "Half or more of what the glass reports is sodium. A solution with many more hydrogen ions would hide it."
+    vi: "Một nửa hoặc hơn những gì màng thuỷ tinh báo là sodium. Một dung dịch có nhiều ion hydrogen hơn hẳn sẽ che lấp nó."
+# Computed with Python from the rule of the selectivity coefficient.
+checks:
+  - in: {ph: 13, sodium: 0, power: -12}
+    out: {shown: 13.0000000000, below: 0.0000000000, ratio: 1.0000000000, say: none}
+  - in: {ph: 13, sodium: 1, power: -12}
+    out: {shown: 11.9586073148, below: 1.0413926852, ratio: 11.0000000000, say: lies}
+  - in: {ph: 9, sodium: 1, power: -12}
+    out: {shown: 8.9995659225, below: 0.0004340775, ratio: 1.0010000000, say: hidden}
+  - in: {ph: 11.5, sodium: 0.5, power: -12}
+    out: {shown: 11.4362487322, below: 0.0637512678, ratio: 1.1581138830, say: bends}
+  - in: {ph: 14, sodium: 1, power: -10}
+    out: {shown: 9.9999565727, below: 4.0000434273, ratio: 10001.0000000000, say: lies}

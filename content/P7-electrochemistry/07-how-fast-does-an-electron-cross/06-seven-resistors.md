@@ -93,7 +93,7 @@ This is why the five resistors have 1000 ohm and not 100. With 100 ohm in each, 
 1. Compute the currents. Draw $U$ against $I$, as on the left of @fig:btv-lab-two-axes. Is it a straight line? Where does it point for zero current, and what was $U_0$?
 2. Draw $U$ against $\lg I$, as on the right. Is this one straight?
 3. If neither is straight, use the trick of @sec:btv-what-spoils. Leave out the group of 333 ohm for now, because it lies close to its neighbours. For each of the five other steps compute the slope $s = -\Delta U/\Delta\lg I$, and the mean of the two currents. Draw $s$ against this mean current (@fig:btv-lab-read-the-slope).
-4. Lay a ruler through the five points. At zero current it shows $b$. Its rise for each ampere, divided by 2.303, is $R_\ell$ (@eq:btv-local-slope).
+4. Lay a ruler through the five points. At zero current it shows $b$. Its rise for each ampere, divided by 2.303, is $R_\ell$ @eq:btv-local-slope.
 5. Now use the group of 333 ohm as a test. Start from the reading at 500 ohm and compute with your two numbers what $U$ should be at 333 ohm. Compare.
 
 ::: figure fig:btv-lab-two-axes {fig=p7-07-lab-two-axes width=1}

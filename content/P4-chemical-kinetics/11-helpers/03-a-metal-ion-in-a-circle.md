@@ -77,7 +77,7 @@ And the order in the metal? Twice as many boats carry twice as many people, what
 The rate against the metal, both axes in powers of ten. A circle with one ion has the slope one. If two ions must meet, the slope is two. If the metal hides in pairs, the slope falls to a half. Computed with invented constants.
 :::
 
-"But the metal takes no part, it is not in the equation." It takes a part in each turn. It is not in the equation because it comes back (@pit:cat-no-part in P2).
+"But the metal takes no part, it is not in the equation." It takes a part in each turn. It is not in the equation because it comes back (@pit:cat-no-part).
 
 ::: check chk:a-metal-ion-in-a-circle
 1. In @ex:hel-circle you make X ten times as large. How long is one turn now? What is the most you can reach with more X?

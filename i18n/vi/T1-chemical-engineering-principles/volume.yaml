@@ -5,7 +5,7 @@ description: >-
 slug: chemical-engineering-principles
 level: undergraduate
 year: 2
-budget: 420                      # con số trong danh mục; bản kế hoạch đếm được 514 và sẽ nhận số mới từ Chương 1 và Chương 3 đã dựng xong (bản kế hoạch, Section 2.3)
+budget: 634                      # đếm trong bản nháp của cả tập (bản kế hoạch, Section 2.3): các chương 540, phần đầu và phần cuối sách 36, bảng tra 2, lời giải 56
 prerequisites: [P2, F1]
 math3: []
 phys3: []
@@ -28,6 +28,6 @@ chapters:
   - 11-the-whole-flow-sheet
   - 12-what-does-it-cost
 source: content/T1-chemical-engineering-principles/volume.yaml
-source_hash: f831c6ec
+source_hash: 6b48a23a
 translator: agent:vi-2026-12
 reviewed_by: ""

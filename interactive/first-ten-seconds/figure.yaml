@@ -1,0 +1,53 @@
+# B2, chapter 3. An invented muscle with 42 mmol/L of creatine in all, 85 percent of it phosphocreatine at the start, and 8.2 mmol/L of ATP. The work
+# takes the same amount of phosphate groups in each second, creatine kinase is at rest (constant 166 at pH 7), and nothing else makes ATP.
+# The still picture is figs/B2/b2-03-store.py (b2-03-first-ten-seconds).
+inputs:
+  - key: use
+    label: {en: "Phosphate groups used in each second", vi: "Nhóm phosphate dùng trong mỗi giây"}
+    unit: "mmol/L"
+    min: 1
+    max: 5
+    step: 0.5
+    start: 3
+  - key: time
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "s"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+readout:
+  - key: pcr
+    label: {en: "Phosphocreatine", vi: "Phosphocreatine"}
+    unit: "mmol/L"
+    digits: 1
+  - key: atp
+    label: {en: "ATP", vi: "ATP"}
+    unit: "mmol/L"
+    digits: 2
+  - key: adp
+    label: {en: "Free ADP", vi: "ADP tự do"}
+    unit: "mmol/L"
+    digits: 2
+say:
+  pays:
+    en: "The store pays, and ATP hardly moves. Look at the free ADP."
+    vi: "Kho đang trả, và ATP hầu như không đổi. Hãy nhìn ADP tự do."
+  falls:
+    en: "The store is nearly empty, and now ATP falls."
+    vi: "Kho gần cạn, và bây giờ ATP giảm."
+  gone:
+    en: "In the model nothing is left. A real muscle gets slower long before."
+    vi: "Trong mô hình không còn gì. Cơ thật đã chậm lại từ lâu trước đó."
+# By another way: the quadratic equation for ATP, with 40 digits in Python.
+checks:
+  - in: {use: 3, time: 5}
+    out: {pcr: 20.741653728, atp: 8.158346272, adp: 0.050370950, say: pays}
+  - in: {use: 3, time: 0}
+    out: {pcr: 35.700000000, atp: 8.200000000, adp: 0.008717222, say: pays}
+  - in: {use: 3, time: 10}
+    out: {pcr: 5.978777685, atp: 7.921222315, adp: 0.287494907, say: pays}
+  - in: {use: 4, time: 9}
+    out: {pcr: 1.144305660, atp: 6.755694340, adp: 1.453022882, say: falls}
+  - in: {use: 5, time: 10}
+    out: {pcr: 0, atp: 0, adp: 8.208717222, say: gone}

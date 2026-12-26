@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-biochemistry/10-carbohydrates/notes.md
-source_hash: 400f89f6
+source_hash: 1227f39c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Sữa không có lactose được làm bằng enzyme cắt mối nối của lac
 
 ## Từ đây đi tiếp
 
-Chương 11 nhìn vào vách của tế bào, nơi lớp áo đường bắt đầu. Ở Chương 12, một loại đường năm carbon mang các chữ cái của DNA, và chỉ một nhóm OH thiếu đi làm nên khác biệt giữa hai họ. Chương 14 đi theo glucose vào trong tế bào, và ở đó nó bị tháo ra để lấy năng lượng. Làm sao dựng được trong bình đúng một mối nối đã chọn là một câu hỏi khó, và nó thuộc về Tập O11.
+Chương 11 nhìn vào lớp màng mỏng nằm dưới một bức vách bằng các chuỗi đường như thế. Ở Chương 12, một loại đường năm carbon mang các chữ cái của DNA, và chỉ một nhóm OH thiếu đi làm nên khác biệt giữa hai họ. Chương 14 đi theo glucose vào trong tế bào, và ở đó nó bị tháo ra để lấy năng lượng. Làm sao dựng được trong bình đúng một mối nối đã chọn là một câu hỏi khó, và nó thuộc về Tập O11.
 
 ## Những cuốn sách khác
 

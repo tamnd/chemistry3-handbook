@@ -147,7 +147,7 @@ Each step of a plan gives the share $p$.
 2-Bromopropane meets the cyanide ion. Exchange or loss of HBr? This volume has the share for ethoxide, 79 % of alkene at 55 °C, and no share for cyanide.
 
 1. Go through the five gates. Which gate can you not close?
-2. Use the $\mathrm{p}K_\mathrm{a}$ values of ethanol, 15.9, and of hydrogen cyanide, 9.31. In which direction does the share move, compared with ethoxide?
+2. Use the $\mathrm{p}K_\mathrm{a}$ values of ethanol, 15.9, and of hydrogen cyanide, 9.21. In which direction does the share move, compared with ethoxide?
 3. Write the answer in three parts: I expect, because, I would test it by.
 4. What would you measure, and at which moment, so that the number is the share of the two *ways* and not of what is left after a long time?
 :::

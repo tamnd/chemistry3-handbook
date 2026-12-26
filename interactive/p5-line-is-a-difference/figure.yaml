@@ -1,0 +1,46 @@
+# P5, chapter 1. Two levels and their one line. The still picture is figs/P5/p5-01-line-is-a-difference.py. The energies are invented.
+inputs:
+  - key: low
+    label: {en: "Lower level, cm⁻¹", vi: "Mức dưới, cm⁻¹"}
+    min: 0
+    max: 1500
+    step: 100
+    start: 1000
+  - key: high
+    label: {en: "Upper level, cm⁻¹", vi: "Mức trên, cm⁻¹"}
+    min: 2000
+    max: 3500
+    step: 100
+    start: 3000
+  - key: both
+    label: {en: "Both levels higher by, cm⁻¹", vi: "Nâng cả hai mức thêm, cm⁻¹"}
+    min: 0
+    max: 1000
+    step: 100
+    start: 0
+readout:
+  - key: line
+    label: {en: "Place of the line", vi: "Vị trí của vạch"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  first:
+    en: "The line stands at 2000. No level stands there. Lift both levels together and look at the line."
+    vi: "Vạch nằm ở 2000. Không có mức nào ở đó. Hãy nâng cả hai mức cùng lúc và nhìn vạch."
+  same:
+    en: "Other levels, but the same line at 2000. The spectrum does not know that the levels moved."
+    vi: "Các mức đã khác, nhưng vạch vẫn ở 2000. Phổ không biết rằng các mức đã dời chỗ."
+  moved:
+    en: "The distance of the two levels has changed, so the line has moved."
+    vi: "Khoảng cách giữa hai mức đã thay đổi, nên vạch dời chỗ."
+checks:
+  - in: {low: 1000, high: 3000, both: 0}
+    out: {line: 2000, say: first}
+  - in: {low: 500, high: 3000, both: 0}
+    out: {line: 2500, say: moved}
+  - in: {low: 1000, high: 3000, both: 700}
+    out: {line: 2000, say: same}
+  - in: {low: 0, high: 2000, both: 1000}
+    out: {line: 2000, say: first}
+  - in: {low: 1500, high: 3500, both: 1000}
+    out: {line: 2000, say: same}

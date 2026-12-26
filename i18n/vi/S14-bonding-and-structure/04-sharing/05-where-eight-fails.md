@@ -1,7 +1,7 @@
 ---
 title: Khi con số tám không đúng
 source: content/S14-bonding-and-structure/04-sharing/05-where-eight-fails.md
-source_hash: 3dae073f
+source_hash: 3619889d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sulfur hexafluoride, $\ce{SF6}$. Sáu vạch là mười hai electron quanh lưu
 
 Vì sao lưu huỳnh giữ được sáu hàng xóm, còn oxygen chỉ giữ hai? Một phần câu trả lời là chỗ. Lưu huỳnh ở chu kì ba, và nguyên tử của nó lớn hơn. Sáu nguyên tử fluorine đứng vừa quanh nó, nhưng không đứng vừa quanh một nguyên tử oxygen.
 
-Đừng coi số mười hai là một con số đo được. Điều đo được là sáu liên kết bằng nhau. Các electron trải ra trên chúng thế nào là một câu hỏi khó hơn, và @sec:lew-too-many trong tập P1 bàn về nó. Ở đây sáu vạch chỉ nói một điều: lưu huỳnh có sáu hàng xóm.
+Đừng coi số mười hai là một con số đo được. Điều đo được là sáu liên kết bằng nhau. Các electron trải ra trên chúng thế nào là một câu hỏi khó hơn, và @sec:lew-too-many bàn về nó. Ở đây sáu vạch chỉ nói một điều: lưu huỳnh có sáu hàng xóm.
 
 ## Một hình vẽ không đủ {#sec:shr-one-drawing}
 

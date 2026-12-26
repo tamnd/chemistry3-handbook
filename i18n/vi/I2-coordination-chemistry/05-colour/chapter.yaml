@@ -1,0 +1,11 @@
+title: Màu sắc
+budget: 44
+concepts: [spectrochemical-series, complementary-colour, selection-rule-d-d, charge-transfer-band]
+figures: [i2-05-opening-ruby-and-emerald, i2-05-white-light-and-a-glass, i2-05-bite-out-of-the-rainbow, i2-05-move-the-bite, i2-05-wheel-of-colours, i2-05-green-needs-two-bites, i2-05-check-what-colour, i2-05-titanium-one-electron, i2-05-titanium-band, i2-05-from-nm-to-kj, i2-05-why-bands-are-wide, i2-05-check-gap-of-vanadium, i2-05-six-chromium-ions, i2-05-row-of-ligands, i2-05-series-is-not-charge, i2-05-mix-of-ligands, i2-05-row-of-metals, i2-05-down-the-group, i2-05-check-order-four, i2-05-strength-on-a-scale, i2-05-spin-must-not-turn, i2-05-centre-forbids, i2-05-tetrahedron-has-no-centre, i2-05-electron-jumps-to-metal, i2-05-permanganate-has-no-d, i2-05-check-which-kind, i2-05-sites-of-ruby-and-emerald, i2-05-two-windows, i2-05-shift-the-gap, i2-05-warm-ruby, i2-05-same-distance-two-colours, i2-05-check-fourth-stone, i2-05-error-colour-taken, i2-05-seven-tubes, i2-05-phone-shows-three-lights, i2-05-glass-before-the-screen, i2-05-what-the-glass-takes, i2-05-sheet-titanium, i2-05-problem-three-greens, i2-05-problem-three-solutions, i2-05-problem-filter-of-a-lamp, i2-05-answer-three-solutions, i2-05-summary-band-to-colour]
+sources: [cod1000017, cod1539823, garcialastra2008, haas2025, lagatta2021, libretextscrystalfield2022, libretextslancashire2023, nbs1955, ntpcobalt2021, poisoncontrol2026, pubchem2026, raiguel2026, rossman2025, tsuchida1938, vernier2025, wagman1982, wikipediachrysoberyl2026, wikipediaferricchloride2026, wikipediairon2026, wikipediaruby2026, wyman2013, xu2025]
+sims: []
+data: [chromium-stones, gaps, spectra-1955]
+source: content/I2-coordination-chemistry/05-colour/chapter.yaml
+source_hash: fd09177d
+translator: agent:vi-2026-12
+reviewed_by: ""
