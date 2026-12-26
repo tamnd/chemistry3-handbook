@@ -20,7 +20,7 @@ chbFigure("ten-nickel-in-a-box", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], n = SET[v.mean - 1][0], row = [], i, k, j, x, y, a;
       n.forEach(function (c, q) { for (i = 0; i < c; i++) row.push(q); });
       out.push('<rect x="10" y="34" width="326" height="222" rx="10" fill="#94A3B8" fill-opacity="0.12" stroke="#94A3B8" stroke-width="1.2"/>');
-      out.push(word(14, 22, vi ? "10 ion niken, " + 10 * v.mean + " phân tử ammonia" : "10 nickel ions, " + 10 * v.mean + " ammonia molecules", "start"));
+      out.push(word(14, 22, vi ? "10 ion nickel, " + 10 * v.mean + " phân tử ammonia" : "10 nickel ions, " + 10 * v.mean + " ammonia molecules", "start"));
       for (i = 0; i < 10; i++) {
         k = row[ORDER[i]]; x = 44 + 64 * (i % 5); y = 92 + 106 * Math.floor(i / 5);
         out.push('<circle cx="' + x + '" cy="' + y + '" r="13" fill="#94A3B8" fill-opacity="0.35" stroke="#64748B" stroke-width="1.4"/>', word(x, y + 5, String(k), "middle", "font-weight:bold"));

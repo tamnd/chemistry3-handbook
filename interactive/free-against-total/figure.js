@@ -33,7 +33,7 @@ chbFigure("free-against-total", (function () {
         out.push(line("grid", X, py(g), X + WIDE, py(g)), text("num", X - 6, py(g) + 4, g ? t.num(g, 2) : "0", "end"), text("num", px(g), Y + 18, g ? t.num(g, 2) : "0"));
       });
       out.push(line("axis", X, Y, X + WIDE, Y), line("axis", X, Y, X, py(MOST)), line("grid", px(0), py(0), px(MOST), py(MOST)));
-      out.push(text("num", 10, 22, vi ? "tự do (mol/L)" : "free (mol/L)", "start"), text("num", X + WIDE, H - 10, vi ? "tổng ammonia (mol/L)" : "all ammonia (mol/L)", "end"));
+      out.push(text("num", 10, 22, vi ? "tự do (mol/L)" : "free (mol/L)", "start"), text("num", X + WIDE, H - 10, vi ? "toàn bộ ammonia (mol/L)" : "all ammonia (mol/L)", "end"));
       for (i = 1; i <= 50; i++) { a = MOST * i / 50; d += "L" + px(a).toFixed(1) + " " + py(solve(v.metal, a)).toFixed(1); }
       out.push('<path d="' + d + '" fill="none" stroke-width="2.4" ' + ink("stroke", "#0F6868") + "/>");
       out.push('<line x1="' + px(v.all).toFixed(1) + '" y1="' + py(v.all).toFixed(1) + '" x2="' + px(v.all).toFixed(1) + '" y2="' + py(m.free).toFixed(1) + '" stroke-width="2" stroke-dasharray="4 3" ' + ink("stroke", "#1D4ED8") + "/>");
