@@ -65,7 +65,7 @@ Why is this better than @eq:lif-cuts, if you want to compare two samples of diff
 :::
 
 ::: exercise exr:lif-my-week {level=3 kind=estimation}
-**The plastic of one week.** Look at the plastic that leaves your household in one week. Touch only clean and closed things. Guess the mass of each, or weigh it on a kitchen scale. Make a table: thing, number in the triangle, mass, days in use, and the way that it probably takes in your town. Compute your plastic for one year. The world makes about 460 million tonnes in a year for about 8 billion people. Which part of your share do you *not* see in the bin, and where is it?
+**The plastic of one week.** Look at the plastic that leaves your household in one week. Touch only clean and closed things. Leave everything that is sharp or broken, and each pack of a cleaner or a medicine, where it is, and only write it down. Guess the mass of each, or weigh it on a kitchen scale. Make a table: thing, number in the triangle, mass, days in use, and the way that it probably takes in your town. Compute your plastic for one year. The world makes about 460 million tonnes in a year for about 8 billion people. Which part of your share do you *not* see in the bin, and where is it?
 :::
 
 ::: exercise exr:lif-four-plastics {level=3 kind=context}
