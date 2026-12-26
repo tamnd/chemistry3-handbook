@@ -1,0 +1,11 @@
+key: nistsodium2026
+type: web
+title: "Handbook of Basic Atomic Spectroscopic Data: Persistent Lines of Neutral Sodium (Na I)"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm
+accessed: 2026-12-25
+open: true
+note: "The yellow line at 588.995 nm in air starts 16,973.368 cm-1 above the lowest state, and a lifted atom falls 0.616 hundred million times in a second. The year is the year of reading."
+uses:
+  P5/10: "The place and the life of the state behind the yellow line of sodium."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.57pt" height="86.47pt" viewBox="0 0 315.57 86.47">
 <!-- figure m1-04-check-what-conversion from figs/M1/m1-04-check-what-conversion.py, function three; fig:stg-check-what-conversion -->
-<metadata id="m3-figure">{"name": "m1-04-check-what-conversion", "source": "figs/M1/m1-04-check-what-conversion.py", "function": "three", "labels": ["fig:stg-check-what-conversion"], "sha256": "f5925ce253f8f297533cfd2bf34a6852dabd5c8573b3351f5cc3b204a63f819f", "kind": "graph", "alt": "One axis with the free ends in percent, from 20 on the left to 0.1 on the right, in equal factors. The marks are 20, 10, 5, 2, 1, 0.5, 0.25 and 0.1. The sample R stands at 10, S at 2 and T at 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-check-what-conversion", "source": "figs/M1/m1-04-check-what-conversion.py", "function": "three", "labels": ["fig:stg-check-what-conversion"], "sha256": "9b7ef10184e878112022902ca43fe7dddbff677b98332a637f3046c9d9c74f1d", "kind": "graph", "alt": "One axis with the free ends in percent, from 20 on the left to 0.1 on the right, in equal factors. The marks are 20, 10, 5, 2, 1, 0.5, 0.25 and 0.1. The sample R stands at 10, S at 2 and T at 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

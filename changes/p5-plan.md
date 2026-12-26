@@ -1,3 +1,0 @@
-- Added: The detailed plan of P5, "Molecular Spectroscopy": 14 chapters with their sections, worked numbers, figures, labs, data sets and sources. Computed are, among others, the bond of HCl from its measured band and the bite of carbon dioxide in the heat light of the Earth.
-- Changed: The entry of P5 in the roadmap and its row in the data labs follow the plan. The home labs use no fluorescent lamp, no alcohol and no light of the Sun.
-- Fixed: Several plans pointed to P5 for ions in water, radon, forces between molecules or the Boltzmann factor. They now name the volumes that teach these subjects.
