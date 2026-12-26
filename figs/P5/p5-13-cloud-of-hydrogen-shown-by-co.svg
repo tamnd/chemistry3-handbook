@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p5-13-cloud-of-hydrogen-shown-by-co from figs/P5/p5-13-cloud-of-hydrogen-shown-by-co.py, function draw; fig:sky-cloud -->
-<metadata id="m3-figure">{"name": "p5-13-cloud-of-hydrogen-shown-by-co", "source": "figs/P5/p5-13-cloud-of-hydrogen-shown-by-co.py", "function": "draw", "labels": ["fig:sky-cloud"], "sha256": "373fa64f2e75bb29ebb62e8eaab498b6d7e3089fe49e4471664ca58e0d1d8381", "kind": "particles", "alt": "Many small pairs of white balls lie in all directions in a dark blue frame. One pair in the middle has two different balls, a dark one and a red one, and a wave goes out from it to the right, to a dish."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-cloud-of-hydrogen-shown-by-co", "source": "figs/P5/p5-13-cloud-of-hydrogen-shown-by-co.py", "function": "draw", "labels": ["fig:sky-cloud"], "sha256": "c1478e0a791a2176493e873ce5323cfb259d0a0276181fe3b13b90b171b1be04", "kind": "particles", "alt": "Many small pairs of white balls lie in all directions in a dark blue frame. One pair in the middle has two different balls, a dark one and a red one, and a wave goes out from it to the right, to a dish."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -239,17 +239,17 @@
 <use xlink:href="#glyph-0-1" x="349.292" y="132.534"/>
 </g>
 <g fill="#9a3412">
-<use xlink:href="#glyph-0-7" x="291.046" y="67.956"/>
-<use xlink:href="#glyph-0-7" x="295.203" y="67.956"/>
-<use xlink:href="#glyph-0-8" x="299.36" y="67.956"/>
-<use xlink:href="#glyph-0-9" x="303.517" y="67.956"/>
-<use xlink:href="#glyph-0-10" x="305.483" y="67.956"/>
-<use xlink:href="#glyph-0-11" x="309.64" y="67.956"/>
+<use xlink:href="#glyph-0-7" x="289.689" y="47.777"/>
+<use xlink:href="#glyph-0-7" x="293.846" y="47.777"/>
+<use xlink:href="#glyph-0-8" x="298.003" y="47.777"/>
+<use xlink:href="#glyph-0-9" x="302.16" y="47.777"/>
+<use xlink:href="#glyph-0-10" x="304.127" y="47.777"/>
+<use xlink:href="#glyph-0-11" x="308.284" y="47.777"/>
 </g>
 <g fill="#9a3412">
-<use xlink:href="#glyph-0-12" x="316.032" y="67.956"/>
-<use xlink:href="#glyph-0-13" x="322.156" y="67.956"/>
-<use xlink:href="#glyph-0-14" x="328.681" y="67.956"/>
+<use xlink:href="#glyph-0-12" x="314.675" y="47.777"/>
+<use xlink:href="#glyph-0-13" x="320.799" y="47.777"/>
+<use xlink:href="#glyph-0-14" x="327.325" y="47.777"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="13.91" y="166.166"/>

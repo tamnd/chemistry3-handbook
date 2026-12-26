@@ -6,7 +6,7 @@ H = 3.1
 
 
 @figure("p5-13-ladder-at-four-temperatures", size=(FULL, H), kind="graph",
-        alt="Four ladders with the levels J 0 to 6. A dot is one of one hundred molecules. At 10 kelvin 25, 44, 24, 6 and 1 stand on the lowest five. At 20 kelvin the most are on J 1 and 2. At 50 kelvin they reach J 6. At 300 kelvin only 36 are in the picture, and 64 stand higher.")
+        alt="Four ladders with the levels J 0 to 6. A dot is one of one hundred molecules. At 10 kelvin 25, 43, 24, 6 and 1 stand on the lowest five. At 20 kelvin the most are on J 1 and 2. At 50 kelvin they reach J 6. At 300 kelvin only 36 are in the picture, and 64 stand higher.")
 def draw(c):
     page(c, FULL, H)
     y = lambda j: 1.05 + 0.82 * j                                     # noqa: E731
@@ -15,7 +15,7 @@ def draw(c):
         say(c, 0.2, y(j) + 0.1, f"$J={j}$", size="footnotesize")
         say(c, 1.2, y(j) + 0.1, f"{LEVEL[j]:.0f} K", size="footnotesize", color="mutedtext")
     for k, T in enumerate((10, 20, 50, 300)):
-        x = 2.1 + 2.8 * k
+        x = 2.2 + 2.8 * k
         n = [round(v) for v in crowd(T)]
         for j, m in enumerate(n):
             c.segment((x, y(j)), (x + 2.05, y(j)), color="muted", width=0.9)

@@ -29,7 +29,7 @@ def draw(c):
     c.segment((12.4, 3.4), (12.0, 3.4), width=1.0)
     c.segment((12.4, 3.4), (12.6, 2.0), width=1.2)
     say(c, 12.4, 1.6, "telescope", pos="center", size="footnotesize")
-    say(c, 10.65, 4.0, "115.27 GHz", size="footnotesize", color=WARM)
+    say(c, 10.6, 4.75, "115.27 GHz", size="footnotesize", color=WARM)
     say(c, 0.35, 0.35, "white pairs: hydrogen, silent")
     say(c, 5.9, 0.35, "coloured: carbon monoxide")
     says(c, 13.2, 0.35, "drawn")

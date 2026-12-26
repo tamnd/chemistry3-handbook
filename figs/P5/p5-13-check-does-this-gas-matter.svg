@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure p5-13-check-does-this-gas-matter from figs/P5/p5-13-check-does-this-gas-matter.py, function draw; fig:sky-check-gas -->
-<metadata id="m3-figure">{"name": "p5-13-check-does-this-gas-matter", "source": "figs/P5/p5-13-check-does-this-gas-matter.py", "function": "draw", "labels": ["fig:sky-check-gas"], "sha256": "777d39ea329b91699ec3d904a64cb4f8c36ecb4560fe71f4b2afaaa156037d2c", "kind": "drawing", "alt": "A table of four gases. W: two equal ends, shakes at 2330, the charge does not swing. X: a ball of seven atoms, 948, swings very strongly. Y: two unlike ends, 2886, swings strongly, and it turns below 300. Z: three atoms in a row, 589 and 1285, swings."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-check-does-this-gas-matter", "source": "figs/P5/p5-13-check-does-this-gas-matter.py", "function": "draw", "labels": ["fig:sky-check-gas"], "sha256": "f9ca0fd82b8ee85d24a9dc8853d5c94c91184a2f04fc833e9e0e7d337e2efcac", "kind": "drawing", "alt": "A table of four gases. W: two equal ends, shakes at 2330, the charge does not swing. X: a ball of seven atoms, 948, swings most strongly. Y: two unlike ends, 2886, swings strongly, and it turns below 300. Z: three atoms in a row, 589 and 1285, swings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -223,26 +223,22 @@
 <use xlink:href="#glyph-0-10" x="300.89" y="55.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="306.59" y="55.264"/>
+<use xlink:href="#glyph-0-9" x="306.59" y="55.264"/>
+<use xlink:href="#glyph-0-3" x="313.627" y="55.264"/>
+<use xlink:href="#glyph-0-10" x="318.116" y="55.264"/>
+<use xlink:href="#glyph-0-1" x="321.589" y="55.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="310.955" y="55.264"/>
-<use xlink:href="#glyph-0-25" x="314.936" y="55.264"/>
+<use xlink:href="#glyph-0-10" x="326.63" y="55.264"/>
+<use xlink:href="#glyph-0-1" x="330.104" y="55.264"/>
+<use xlink:href="#glyph-0-25" x="332.918" y="55.264"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="318.374" y="55.264"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="325.187" y="55.264"/>
-<use xlink:href="#glyph-0-1" x="328.661" y="55.264"/>
-<use xlink:href="#glyph-0-25" x="331.475" y="55.264"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="334.726" y="55.264"/>
-<use xlink:href="#glyph-0-15" x="339.215" y="55.264"/>
-<use xlink:href="#glyph-0-17" x="344.043" y="55.264"/>
-<use xlink:href="#glyph-0-8" x="348.496" y="55.264"/>
-<use xlink:href="#glyph-0-26" x="350.847" y="55.264"/>
+<use xlink:href="#glyph-0-3" x="336.169" y="55.264"/>
+<use xlink:href="#glyph-0-15" x="340.658" y="55.264"/>
+<use xlink:href="#glyph-0-17" x="345.486" y="55.264"/>
+<use xlink:href="#glyph-0-8" x="349.939" y="55.264"/>
+<use xlink:href="#glyph-0-26" x="352.29" y="55.264"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-27" x="22.25" y="72.722"/>

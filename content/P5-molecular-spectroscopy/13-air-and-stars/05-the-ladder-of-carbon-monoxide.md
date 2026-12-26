@@ -105,10 +105,10 @@ The space telescope Herschel looked at the galaxy M82, in which many stars are b
 Can one temperature explain all ten? Bring @eq:sky-line-light to one side. If you draw $\ln(F_J/\nu_J^4J)$ against the height of the level, a gas of one temperature gives a straight line, and it falls the more slowly the warmer the gas is. @fig:sky-m82 shows what came out.
 
 ::: figure fig:sky-m82 {fig=p5-13-data-ladder-of-a-galaxy width=1}
-Ten measured lines of carbon monoxide of the galaxy M82, from the table of the open paper [@panuzzo2010]. Bars: the errors of the table. The two straight lines are gases of 46 K and of 74 K, laid through the first four and through the last five points. The authors say that a flux may be wrong by 30 percent more, because the telescope did not see all of the galaxy at once.
+Ten measured lines of carbon monoxide of the galaxy M82, from the table of the open paper [@panuzzo2010]. Bars: the errors of the table. The two straight lines are gases of 46 K and of 75 K, laid through the first four and through the last five points. The authors say that a flux may be wrong by 30 percent more, because the telescope did not see all of the galaxy at once.
 :::
 
-The points bend. The first ones ask for 46 K, the last ones for 74 K. *There is no single temperature.* And even the 74 are too low. In a gas as thin as this one, the molecules in the high levels fall by themselves before the next bump comes. So the high floors are emptier than Boltzmann allows, and the gas looks colder than it is. The authors built this into a larger model, and they found warm gas of about 500 K beside the cold gas of about 30 K that was known already [@panuzzo2010]. We could not have read the 500 out of our drawing. We could read that something is wrong with the one temperature, and that is worth much.
+The points bend. The first ones ask for 46 K, the last ones for 75 K. *There is no single temperature.* And even the 75 are too low. In a gas as thin as this one, the molecules in the high levels fall by themselves before the next bump comes. So the high floors are emptier than Boltzmann allows, and the gas looks colder than it is. The authors built this into a larger model, and they found warm gas of about 500 K beside the cold gas of about 30 K that was known already [@panuzzo2010]. We could not have read the 500 out of our drawing. We could read that something is wrong with the one temperature, and that is worth much.
 
 ## How sure is each step? {#sec:sky-how-sure}
 
