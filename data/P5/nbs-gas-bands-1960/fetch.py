@@ -15,6 +15,8 @@ The checks:
   * the measured lines of carbon monoxide are within 0.03 of the values that the table calls calculated;
   * the lines of carbon monoxide lie on one smooth curve, and no line is more than 0.03 away from it;
   * each table goes up from row to row (the branch P of carbon monoxide starts with its lowest line);
+  * the lines of dinitrogen oxide and those of carbon dioxide lie on smooth curves, no line more than 0.04 away;
+  * the two lines of each pair of hydrogen bromide fit the average that the table prints;
   * a gap of the traced record is at each line of a table that lies in it.
 """
 
@@ -26,8 +28,8 @@ import urllib.request
 
 SCAN = "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph16.pdf"
 HERE = os.path.dirname(os.path.abspath(__file__))
-TABLES = {"co": 48, "c2h2": 36, "nh3": 50, "ch4": 19}
-NEAR = {"co": 0.25, "c2h2": 0.35, "nh3": 0.4, "ch4": 0.35}                # cm-1, how near the gap must be to the line
+TABLES = {"co": 48, "c2h2": 36, "nh3": 50, "ch4": 19, "co2": 37, "hbr": 24, "n2o": 23, "h2o": 24}
+NEAR = {"co": 0.25, "c2h2": 0.35, "nh3": 0.4, "ch4": 0.35, "hbr": 0.4, "n2o": 0.3, "h2o": 0.6}     # cm-1, how near the gap must be to the line
 faults = []
 
 
@@ -75,9 +77,13 @@ def check():
             fault(f"{name}: the two typings differ")
         if len(rows) != count:
             fault(f"{name}: {len(rows)} lines, and {count} are expected")
-        places = [float(r["observed_cm-1"]) for r in rows]
+        places = [float(r["calculated_cm-1" if name == "co2" else "observed_cm-1"]) for r in rows]
         if places != sorted(places):
             fault(f"{name}: the lines do not go up from row to row")
+        if name == "co2":                                                     # its table is of another band than its record
+            continue
+        if name == "hbr":                                                     # the last line is too weak for the record
+            places = places[:-1]
         found, spans = gaps(name)
         lost = [p for p in places if any(a < p < b for a, b in spans) and min(abs(p - g) for g in found) > NEAR[name]]
         if lost:
@@ -92,7 +98,17 @@ def check():
     for m, place in points:
         if abs(place - smooth(m)) > 0.03:
             fault(f"co: the line number {m} is {place - smooth(m):.3f} away from the smooth curve")
-    print(f"{sum(TABLES.values())} lines of four gases and five records looked at")
+    for r in table("extract", "hbr-lines"):
+        light, heavy = float(r["h79br_cm-1"]), float(r["h81br_cm-1"])
+        if not 0.3 < light - heavy < 0.5 or abs((light + heavy) / 2 - float(r["observed_cm-1"])) > 0.02:
+            fault(f"hbr: the pair {r['number']} does not fit its average")
+    for name, column in (("n2o", "observed_cm-1"), ("co2", "calculated_cm-1")):
+        points = [(-int(r["line"][1:]) if r["line"][0] == "P" else int(r["line"][1:]) + 1, float(r[column])) for r in table("extract", name + "-lines")]
+        smooth = curve(points)
+        for m, place in points:
+            if abs(place - smooth(m)) > 0.04:
+                fault(f"{name}: the line number {m} is {place - smooth(m):.3f} away from the smooth curve")
+    print(f"{sum(TABLES.values())} lines of eight gases and nine records looked at")
 
 
 def sha256(path):
