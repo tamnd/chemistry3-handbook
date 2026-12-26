@@ -150,7 +150,7 @@ For @exr:ket-two-ratios. Two acids at two times. All numbers are invented.
 :::
 
 ::: exercise exr:ket-one-gram-of-fat {level=3 kind=estimation}
-**One gram, two birds.** A ruby-throated hummingbird has about 3 g and can double this with fat before it crosses the Gulf of Mexico, about 800 km in 20 hours [@wikipediahummingbird2026]. For the godwit take the 220 g and the 11,680 km from the opening of this chapter.
+**One gram, two birds.** A ruby-throated hummingbird has about 3 g and can double this with fat before it crosses the Gulf of Mexico, about 800 km in 20 hours [@wikipediahummingbird2026]. For the godwit take the 220 g of fat of @ex:ket-bird-with-sugar and the 13,560 km from the opening of this chapter.
 
 - *(a)* Suppose that the hummingbird uses 2 g of fat. What is its power in watts, and how far does one gram carry it?
 - *(b)* How far does one gram of fat carry the godwit?

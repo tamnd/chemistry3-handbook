@@ -203,13 +203,13 @@ Power is energy divided by time. For (c) the mass changes on the way, because th
 :::
 
 ::: answer exr:ket-one-gram-of-fat
-About 1 W and 400 km for a gram, against 53 km for the godwit. For each kilogram of bird the small one needs about ten times as much.
+About 1 W and 400 km for a gram, against 62 km for the godwit. For each kilogram of bird the small one needs about eleven times as much.
 :::
 
 ::: solution exr:ket-one-gram-of-fat
 - *(a)* $2 \times 37 = 74$ kJ in $20 \times 3600 = 72\,000$ s is 1.0 W. One gram carries it 400 km.
-- *(b)* $11\,680/220 = 53$ km.
-- *(c)* Hummingbird: $74/800 = 0.093$ kJ for a kilometre. It starts with about 5 g and ends with 3 g, so take 4 g. That is 23 kJ for a kilometre and a kilogram. Godwit: $8140/11\,680 = 0.70$ kJ for a kilometre. It starts with 400 g and ends with 180 g, so take 290 g. That is 2.4 kJ. The small bird needs nearly ten times as much for each kilogram. So one cannot say that it is the better flyer because one gram brings it far. It *is* only a few grams.
+- *(b)* $13\,560/220 = 62$ km.
+- *(c)* Hummingbird: $74/800 = 0.093$ kJ for a kilometre. It starts with about 5 g and ends with 3 g, so take 4 g. That is 23 kJ for a kilometre and a kilogram. Godwit: $8140/13\,560 = 0.60$ kJ for a kilometre. It starts with 400 g and ends with 180 g, so take 290 g. That is 2.1 kJ. The small bird needs about eleven times as much for each kilogram. So one cannot say that it is the better flyer because one gram brings it far. It *is* only a few grams.
 - *(d)* The 2 g of fat. Nobody weighed this bird at the end. Wind can also make the way through the air shorter or longer, for both birds.
 :::
 
