@@ -1,0 +1,61 @@
+# F6, chapter 14. Who did what for penicillin in Oxford in 1940 and after it. The people and the tasks are those of the still picture
+# figs/F6/f6-14-line-of-thanks.py, and their sources stand in Section 3 of the chapter.
+inputs:
+  - key: hands
+    label: {en: "Take in one more", vi: "Thêm một người nữa"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: people
+    label: {en: "People with a name in the line", vi: "Số người có tên trong dòng"}
+    digits: 0
+  - key: named
+    label: {en: "Tasks with a name", vi: "Số việc đã có tên"}
+    digits: 0
+  - key: open
+    label: {en: "Tasks that still have nobody", vi: "Số việc chưa có ai"}
+    digits: 0
+say:
+  h0:
+    en: "Nine tasks and no name. Tasks come before names."
+    vi: "Chín việc và chưa có tên nào. Việc đi trước, tên đi sau."
+  h1:
+    en: "Alexander Fleming saw the mould in 1928 and kept it alive."
+    vi: "Alexander Fleming nhìn thấy nấm năm 1928 và giữ cho nó sống."
+  h2:
+    en: "Howard Florey led the group in Oxford."
+    vi: "Howard Florey dẫn dắt nhóm ở Oxford."
+  h3:
+    en: "With Ernst Chain the three of the prize are complete. Six of nine tasks still have nobody."
+    vi: "Có Ernst Chain là đủ ba người của giải thưởng. Sáu trong chín việc vẫn chưa có ai."
+  h4:
+    en: "Norman Heatley brings two new tasks, the vessels and the night with the mice. He helped to get the substance out as well."
+    vi: "Norman Heatley thêm hai việc mới là bình nuôi nấm và đêm canh chuột. Ông cũng góp phần tách chất ra."
+  h5:
+    en: "Margaret Jennings did experiments with animals."
+    vi: "Margaret Jennings làm thí nghiệm trên động vật."
+  h6:
+    en: "Mary Ethel Florey, a doctor, went from bed to bed with the medicine."
+    vi: "Mary Ethel Florey, một bác sĩ, mang thuốc đến từng giường bệnh."
+  h7:
+    en: "Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster and Patricia McKegney grew the mould."
+    vi: "Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster và Patricia McKegney nuôi nấm."
+  h8:
+    en: "A pottery burnt the vessels. We found no name, so the task stays in the line without one."
+    vi: "Một xưởng gốm nung các bình. Chúng tôi không tìm thấy tên ai, nên việc này ở lại trong dòng mà không có tên."
+# Counted by hand.
+checks:
+  - in: {hands: 0}
+    out: {people: 0, named: 0, open: 9, say: h0}
+  - in: {hands: 3}
+    out: {people: 3, named: 3, open: 6, say: h3}
+  - in: {hands: 4}
+    out: {people: 4, named: 5, open: 4, say: h4}
+  - in: {hands: 6}
+    out: {people: 6, named: 7, open: 2, say: h6}
+  - in: {hands: 7}
+    out: {people: 12, named: 8, open: 1, say: h7}
+  - in: {hands: 8}
+    out: {people: 12, named: 8, open: 1, say: h8}

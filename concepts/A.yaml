@@ -902,7 +902,7 @@
     vi: điện cực chọn lọc ion
   forms:
     en: [ion-selective electrodes]
-  home: A3/11-electrodes-and-sensors
+  home: A3/11-electrodes-and-sensors/01-a-wall-that-compares
   prerequisites: [nernst-equation, membrane-potential]
 - id: selectivity-coefficient
   term:
@@ -910,7 +910,7 @@
     vi: hệ số chọn lọc
   forms:
     en: [selectivity coefficients]
-  home: A3/11-electrodes-and-sensors
+  home: A3/11-electrodes-and-sensors/04-the-other-ion
   prerequisites: [ion-selective-electrode]
 - id: sample-preparation
   term:

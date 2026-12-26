@@ -1,0 +1,15 @@
+key: lichtenstein1978
+type: article
+authors: [Sarah Lichtenstein, Paul Slovic, Baruch Fischhoff, Mark Layman, Barbara Combs]
+title: "Judged frequency of lethal events"
+journal: "Journal of Experimental Psychology: Human Learning and Memory"
+volume: 4
+number: 6
+year: 1978
+pages: "551-578"
+doi: 10.1037/0278-7393.4.6.551
+accessed: 2026-12-25
+open: false
+note: "Read in parts in the archive of the University of Oregon. The values of Table 5 are typed into the figure program."
+uses:
+  E2/14: "What people guessed and what was counted, for seventeen causes of death."

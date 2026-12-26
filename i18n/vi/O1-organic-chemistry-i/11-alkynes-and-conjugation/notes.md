@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/notes.md
-source_hash: 9d2d863b
+source_hash: e45262b3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Chương 12 hỏi cái gì tấn công một dãy dài, và vì sao một chất
 
 ## Các sách khác
 
-Giáo trình của John McMurry được đọc miễn phí, và các Chương 9 và 14 của nó đi qua cùng vùng đất này với nhiều phản ứng hơn [@mcmurry2023a; @mcmurry2023h]. Các trang về diene trong bản đồ mở của giáo trình Wade có một bộ số thứ hai [@libretextswade2026]. Chúng tôi không lấy bài tập nào từ hai cuốn ấy.
+Bản đồ mở của giáo trình Wade được đọc miễn phí, và các Chương 10 và 16 của nó đi qua cùng vùng đất này với nhiều phản ứng hơn [@libretextsalkyneadd2026; @libretextswade2026]. Chúng tôi không lấy bài tập nào từ đó.
 
 Nhiều nhóm đã hỏi người học đọc những cơ chế như thế này ra sao. Kraft, Strickland và Bhattacharyya nghe mười sáu học viên sau đại học, và phần lớn họ đi tìm một trường hợp mà họ đã biết [@kraft2010]. Caspari và các đồng nghiệp thấy rằng một số sinh viên chọn một bước vì nó dẫn đến sản phẩm mà họ chờ đợi [@caspari2018]. Chúng tôi chỉ đọc phần tóm tắt. @mis:cjg-main-is-stable là một chỗ tốt để bạn tự bắt gặp mình làm như thế.
 
@@ -39,4 +39,4 @@ Nhiều nhóm đã hỏi người học đọc những cơ chế như thế này
 1. Một công ty bán một chất là sản phẩm của ngọn đồi thấp chứ không phải của thung lũng thấp. Trên bao bì phải ghi gì, và vì sao?
 2. "Tự nhiên bao giờ cũng chọn dạng bền nhất." Hãy tìm trong phòng bạn hai thứ nói ngược lại.
 3. Ta nói rằng ion bromide "tìm" một chỗ nghèo electron. Nó không có mắt và không có mong muốn. Khi nào một câu như thế giúp bạn, và khi nào nó dẫn bạn đến một câu trả lời sai?
-4. Hai giáo trình mở khác nhau 11 phần trong 100 và không nêu nguồn nào. Bạn sẽ làm gì nếu phải viết cuốn thứ ba?
+4. Hai giáo trình khác nhau 11 phần trong 100, và các trang in những con số ấy không nêu tên bài báo nào. Bạn sẽ làm gì nếu phải viết cuốn thứ ba?

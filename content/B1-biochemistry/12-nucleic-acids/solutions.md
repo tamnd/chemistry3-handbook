@@ -81,7 +81,7 @@ From T in DNA to U in RNA: the H atom at carbon 2′ becomes OH, and the $\ce{CH
 ::: solution exr:dna-short-test
 *(1)* At half of the rise the curves are at 20, 29 and 53 °C. *(2)* All three have eight pairs. ATACGTAT has two pairs of G with C, CGATATCG has four, and GGCCGGCC has eight. More G and C means better stacking and firmer pairs, so they melt in this order. *(3)* The steps are CG, GA, AT, TA, AT, TC (the row GA) and CG:
 
-$$ \Delta H^\circ = 2(-44.4) + 2(-34.3) + 2(-30.1) - 30.1 + 2(0.4) = -246.9\ \mathrm{kJ/mol}. $$
+$$ \Delta H^\circ = 2(-\qty{44.4}{}) + 2(-\qty{34.3}{}) + 2(-\qty{30.1}{}) - \qty{30.1}{} + 2(\qty{0.4}{}) = -\qty{246.9}{}\ \mathrm{kJ/mol}. $$
 
 In the same way $\Delta S^\circ = -696.7 - 5.8 = -702.5$ J/(mol K). Then $T_\mathrm{m} = 246{,}900/(702.5 + 114.9) = 302.1$ K, or 28.9 °C. *(4)* 18, 20 and 24. Two bonds more give 9 degrees, and then four bonds more give 24 degrees. The order is right, and the steps are not even. A count of bonds is a rough guide, since it does not see the neighbours.
 :::
