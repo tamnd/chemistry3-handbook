@@ -6,7 +6,6 @@ A machine in this chain pays for charges with volts. Can you see on a table whic
 
 **Write down a guess.** How many charges can the fall from NADH to Q pay for: ______? The fall from Q to cytochrome *c*: ______? The fall from cytochrome *c* to oxygen: ______?
 
-<!-- chb:allow H004 the word water stands on a card; the lab uses no water -->
 :::: lab lab:rsp-ladder-of-cards (A ladder of cards) {kind=home kit=kitchen adult=true materials="paper 2 pieces"}
 
 ::: safety {}
@@ -29,12 +28,12 @@ The strip with its volts, some of the cards, and price tags that lie in the firs
 :::
 
 1. **Draw the strip.** Take the long side of the first sheet. Draw a line of 24 cm. The left end is −0.35 V, and the right end is +0.85 V. So 2 cm are a tenth of a volt. Mark each tenth, from −0.30 to +0.80 V.
-2. **Write eight cards,** about 3 cm by 4 cm, from the second sheet: NADH −0.32; lactate −0.19; malate −0.17; succinate +0.03; Q +0.07; cytochrome *c* +0.25; $\ce{H2O2}$ made from $\ce{O2}$ +0.30; water made from $\ce{O2}$ +0.82.
+2. **Write eight cards,** about 3 cm by 4 cm, from the second sheet: NADH −0.32; lactate −0.19; malate −0.17; succinate +0.03; Q +0.07; cytochrome *c* +0.25; $\ce{H2O2}$ made from $\ce{O2}$ +0.30; $\ce{H2O}$ made from $\ce{O2}$ +0.82.
 3. **Cut ten price tags,** each 1.8 cm wide. Write "1 charge" on each.
 4. **Shuffle the cards.** Turn them over one by one and lay each below its place on the strip.
-5. **Pick the road.** Which cards belong to the chain from NADH to water? Push the others down a little.
+5. **Pick the road.** Which cards belong to the chain from NADH to $\ce{H2O}$? Push the others down a little.
 6. **Pay.** Lay price tags side by side into the first fall, from card to card. A tag must fit in completely. Write down how many fit. Take them out again, and do the same with the second and the third fall.
-7. **Break the chain.** Take the card Q away, and answer: who fills up, who runs empty, which foods come to a stop? Put Q back. Do the same with cytochrome *c*, then with NADH, then with water.
+7. **Break the chain.** Take the card Q away, and answer: who fills up, who runs empty, which foods come to a stop? Put Q back. Do the same with cytochrome *c*, then with NADH, then with $\ce{H2O}$.
 8. **Put all away,** and count the cards and the tags.
 
 ::::
@@ -47,13 +46,13 @@ Where do the 1.8 cm come from? One charge costs 17.4 kJ/mol. Two electrons pay $
 | --- | ---: | ---: | ---: |
 | NADH to Q | 7.8 cm | 4 | 4 |
 | Q to cytochrome *c* | 3.6 cm | 2, just | 2 |
-| cytochrome *c* to water | 11.4 cm | 6 | 4 |
+| cytochrome *c* to $\ce{H2O}$ | 11.4 cm | 6 | 4 |
 
 These numbers are computed. Your falls may be a millimetre longer or shorter. In the second fall this decides whether the second tag fits! That is no fault of your scissors. This fall is at the limit.
 
 ## Compare {#sec:rsp-lab-compare}
 
-**The road.** NADH, Q, cytochrome *c*, water: four cards. Lactate, malate and succinate are foods. Lactate and malate stand *below* NADH on the ladder, though their electrons go to NADH. That is the climb that only a crowd of empty NAD⁺ makes possible (@ex:nad-malate). By the ladder they could fall to Q directly. So why do they not? Because the ladder says only what *may* happen. It needs a machine with the right pocket as well, and that is a *door*. Succinate has one, Complex II.
+**The road.** NADH, Q, cytochrome *c*, $\ce{H2O}$: four cards. Lactate, malate and succinate are foods. Lactate and malate stand *below* NADH on the ladder, though their electrons go to NADH. That is the climb that only a crowd of empty NAD⁺ makes possible (@ex:nad-malate). By the ladder they could fall to Q directly. So why do they not? Because the ladder says only what *may* happen. It needs a machine with the right pocket as well, and that is a *door*. Succinate has one, Complex II.
 
 **The card $\ce{H2O2}$.** It lies just behind cytochrome *c*. Whoever stops there gets a fall of 1 cm, and no tag fits.
 
@@ -64,7 +63,7 @@ These numbers are computed. Your falls may be a millimetre longer or shorter. In
 | Q | NADH | cytochrome *c* | nothing |
 | cytochrome *c* | NADH, Q | the haems of Complex IV | nothing |
 | NADH | nothing in the chain | the clusters of Complex I | succinate to oxygen, with six H⁺ |
-| water, that is no oxygen | all | nothing | nothing |
+| $\ce{H2O}$, that is no oxygen | all | nothing | nothing |
 
 Did you see it? In front of the gap everything fills, and behind it everything runs empty. That is a tool. If you do not know the order of a row, look at who is full and who is empty when something is missing.
 

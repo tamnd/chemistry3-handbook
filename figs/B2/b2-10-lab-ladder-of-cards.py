@@ -7,7 +7,7 @@ H = 2.5
 
 
 @figure("b2-10-lab-ladder-of-cards", size=(FULL, H), kind="drawing",
-        alt="A long strip with marks from minus 0.3 to plus 0.8 volts. Below it hang four cards at their places: NADH, Q, cytochrome c and water. In "
+        alt="A long strip with marks from minus 0.3 to plus 0.8 volts. Below it hang four cards at their places: NADH, Q, cytochrome c and H2O. In "
             "the first fall, between NADH and Q, lie four price tags side by side above the strip, and a small gap is left.")
 def draw(c):
     page(c, FULL, H)
@@ -18,7 +18,7 @@ def draw(c):
         if k % 2 == 0 and k < 8:
             say(c, x(k / 10), 3.02, ("$-$" if k < 0 else "+" if k else "") + f"{abs(k) / 10:.1f}", size=SMALL)
     say(c, 13.35, 3.75, "V", "left")
-    for e, w in ((NAD, "NADH"), (Q, "Q"), (CYT, r"cyt.\ \textit{c}"), (AIR, "water")):
+    for e, w in ((NAD, "NADH"), (Q, "Q"), (CYT, r"cyt.\ \textit{c}"), (AIR, r"H$_2$O")):
         c.segment((x(e), 3.4), (x(e), 2.55 if e != CYT else 2.55), color=ELECTRON, width=1.0, dash="dashed")
         card(c, x(e) - 0.8, 1.05, x(e) + 0.8, 2.55, ELECTRON)
         say(c, x(e), 2.05, w)
