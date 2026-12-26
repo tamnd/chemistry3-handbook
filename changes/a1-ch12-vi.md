@@ -1,4 +1,0 @@
-- Added: A1 Chapter 12, "Electrodes in Use", in Vietnamese, with its 40 figures.
-- Fixed: A1 Chapter 12 named Chapter 10 for the additions with a straight line. It is Chapter 11.
-- Changed: A1 Chapter 12, one displayed equation writes its decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the three moving figures of A1 Chapter 12 are the words of the chapter.

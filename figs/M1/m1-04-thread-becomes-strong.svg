@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m1-04-thread-becomes-strong from figs/M1/m1-04-thread-becomes-strong.py, function thread; fig:stg-thread-becomes-strong -->
-<metadata id="m3-figure">{"name": "m1-04-thread-becomes-strong", "source": "figs/M1/m1-04-thread-becomes-strong.py", "function": "thread", "labels": ["fig:stg-thread-becomes-strong"], "sha256": "bf79a778919f271eacc39a91b8bc949a727a7e2def58b77cfa75a9c60d5b738a", "kind": "three-views", "alt": "Left: a short thick piece of thread with chains that bend in all directions. An arrow leads to the right: a long thin piece, in which the chains run along the thread and lie side by side."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-thread-becomes-strong", "source": "figs/M1/m1-04-thread-becomes-strong.py", "function": "thread", "labels": ["fig:stg-thread-becomes-strong"], "sha256": "5935d1f641b4b1b2bee23f09a7a89a4035700ff1fa53d4822cb7560c9fff491b", "kind": "three-views", "alt": "Left: a short thick piece of thread with chains that bend in all directions. An arrow leads to the right: a long thin piece, in which the chains run along the thread and lie side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

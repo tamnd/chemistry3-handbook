@@ -1,7 +1,7 @@
 # T1, chapter 7. A guess for the share of vapour in the tank at 20 °C and 4.2 bar. The still picture is figs/T1/t1-07-split-curve.py.
 inputs:
   - key: beta
-    label: {en: "Your guess: share of the feed that is vapour", vi: "Bạn đoán: phần dòng vào thành hơi"}
+    label: {en: "Your guess: share of the feed that is vapour", vi: "Bạn đoán: phần nguyên liệu thành hơi"}
     min: 0
     max: 1
     step: 0.01
@@ -22,7 +22,7 @@ say:
     vi: "Lớn hơn 0: quá ít hơi. Hãy tăng số bạn đoán."
   good:
     en: "Zero as well as this slider can do it. Both sums are 1, and about 49 percent of the feed is vapour."
-    vi: "Gần bằng 0 nhất mà thanh trượt này làm được. Cả hai tổng đều bằng 1, và khoảng 49 phần trăm dòng vào thành hơi."
+    vi: "Gần bằng 0 nhất mà thanh trượt này làm được. Cả hai tổng đều bằng 1, và khoảng 49 phần trăm nguyên liệu thành hơi."
   much:
     en: "Below zero: too much vapour. Go down with your guess."
     vi: "Nhỏ hơn 0: quá nhiều hơi. Hãy giảm số bạn đoán."

@@ -1,0 +1,12 @@
+key: phanthanh2025
+type: preprint
+authors: ["Hien Phan-Thanh", "Nguyen Nguyen-Duc", "Thuy Le-Quang", "Tobias C. Hinse", "Quang Nguyen-Luong"]
+title: "SPECTRUMMATE: A Low-cost Spectrometer for Small Telescopes"
+publisher: arXiv
+year: 2025
+url: https://arxiv.org/abs/2511.14094
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Read in parts: the design, the lamp, the calibration and the conclusion."
+uses:
+  A3/04: "The parts of an open spectrometer, how its scale was made, and the step where two pictures meet."

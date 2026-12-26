@@ -1,0 +1,15 @@
+key: fermi1931
+type: article
+title: "Über den Ramaneffekt des Kohlendioxyds"
+authors: [E. Fermi]
+journal: Zeitschrift für Physik
+year: 1931
+volume: 71
+number: "3-4"
+pages: "250-259"
+doi: 10.1007/BF01341712
+accessed: 2026-12-25
+open: false
+note: "Only the title and the record of the publisher were read."
+uses:
+  P5/06: "Fermi's paper on the two lines of carbon dioxide."

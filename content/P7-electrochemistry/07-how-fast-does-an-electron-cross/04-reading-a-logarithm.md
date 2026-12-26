@@ -38,7 +38,7 @@ At each end something waits (@fig:btv-what-spoils-a-line).
 *At the right end* it is a resistance. The meter does not touch the surface itself. Between the surface and the second wire there is liquid, and the current needs voltage there too. This part grows in proportion to $j$, and on an axis with powers of ten a proportional part bends the right end up. With 5 ohm cm² of liquid, 1 mA/cm² costs 5 mV and 10 mA/cm² costs 50 mV. The slope over this last factor of ten is then 163 mV in place of 118, and a person who does not know it reports $\alpha = 0.36$.
 
 There is a way to see the resistance. Do not draw one line through all points. Take the slope of each short step from point to point. For a pure Tafel line all these slopes are equal. With a resistance $R$ they grow in proportion to the current:
-$$ \frac{\Delta|\eta|}{\Delta\lg|j|} \approx b + 2.303\,R\,|j|. $$ {#eq:btv-local-slope}
+$$ \frac{\Delta|\eta|}{\Delta\lg|j|} \approx b + \qty{2.303}{}\,R\,|j|. $$ {#eq:btv-local-slope}
 Draw them against the current and go back to zero current. What you find there is $b$. The two labs of this chapter use this.
 
 *Further to the right* the supply ends. The ions do not come fast enough any more, and the voltage runs away (Chapter 9).

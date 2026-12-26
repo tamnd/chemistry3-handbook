@@ -70,7 +70,7 @@ The people in the control room have a gauge for the level. But it can see only t
 *What we know.* The flow in is 20,000 barrels a day. A barrel of oil is 0.159 m³. The liquid stands 4.1 m high at 9:51. We take it that nothing goes out until 12:59.
 
 *The flow in:*
-$$ \dot V = \frac{20{,}000 \times \qty{0.159}{m^3}}{\qty{24}{h}} = \qty{132.5}{m^3/h} . $$
+$$ \dot V = \frac{\qty{20000}{} \times \qty{0.159}{m^3}}{\qty{24}{h}} = \qty{132.5}{m^3/h} . $$
 
 *The tower* has the area $\frac{\pi}{4} \times (\qty{3.81}{m})^2 = \qty{11.4}{m^2}$. So the level rises by
 $$ \frac{\mathrm{d}h}{\mathrm{d}t} = \frac{\qty{132.5}{m^3/h}}{\qty{11.4}{m^2}} = \qty{11.6}{m/h} , $$

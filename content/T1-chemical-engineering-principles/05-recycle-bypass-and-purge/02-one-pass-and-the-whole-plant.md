@@ -16,7 +16,7 @@ The share of the gas that has reacted after each round, with one fifth in each p
 *The question.* In each pass 20 percent of the gas that enters the reactor reacts. All that has not reacted comes back. What share of a portion of fresh gas is used after 5 rounds, and after 10?
 
 *Do not count what reacts. Count what is left.* After one round 0.80 of the portion is left. After two rounds it is 0.80 of this: $0.80 \times 0.80 = 0.64$. After five rounds
-$$ 0.80^5 = 0.328 $$
+$$ \qty{0.80}{}^5 = \qty{0.328}{} $$
 is left, so 67.2 percent are used. After ten rounds $0.80^{10} = 0.107$ is left, and 89.3 percent are used.
 
 *Check with the parts.* What reacts in the rounds 1 to 5 is 20, 16, 12.8, 10.24 and 8.192 percent of the portion. The sum is 67.2 percent. It agrees, and we have not used it before.
@@ -63,7 +63,7 @@ Where does it come from? Let one mole of fresh feed come in, and call $n$ what e
 Try the two ends. With $r = 0$ nothing comes back, and the plant uses $X$, the share of one pass. With $r = 1$ all comes back, and the plant uses everything, however small $X$ is. A bad reactor in a tight loop uses all of its gas. What does it pay for that? The stream $n$ gets large. With $X = 0.2$ it is 5 times the feed, and with $X = 0.02$ it would be 50 times the feed. All pipes, pumps and heaters of the loop must be built for it.
 
 With $X = 0.2$ and $r = 0.975$ the plant uses
-$$ \frac{0.2}{1 - 0.8 \times 0.975} = \frac{0.2}{0.22} = 0.909 , $$
+$$ \frac{\qty{0.2}{}}{1 - \qty{0.8}{} \times \qty{0.975}{}} = \frac{\qty{0.2}{}}{\qty{0.22}{}} = \qty{0.909}{} , $$
 nine tenths. Here are the two numbers of the opening question.
 
 ## Why not more in one pass? {#sec:rec-why-not-more}

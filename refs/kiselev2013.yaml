@@ -1,0 +1,16 @@
+key: kiselev2013
+type: article
+authors: [Vladimir D. Kiselev]
+title: "High-Pressure Influence on the Rate of Diels-Alder Cycloaddition Reactions of Maleic Anhydride with Some Dienes"
+journal: International Journal of Chemical Kinetics
+volume: 45
+number: 9
+year: 2013
+pages: 613-622
+doi: 10.1002/kin.20800
+url: https://kpfu.ru/staff_files/F19484939/High_pressure_influence_on_the_rate_of_Diels_Alder_Cycloaddition_reaction_.pdf
+accessed: 2026-12-24
+open: true
+note: "Read in the copy on the pages of the author at Kazan Federal University. Rate constants in toluene up to about 260 MPa, volumes of activation and of reaction."
+uses:
+  O3/06: "Tables II and V: rate constants at three temperatures and at eight and seven pressures, the volumes of activation with their errors, the volume of reaction, and the small change of the van der Waals volume."

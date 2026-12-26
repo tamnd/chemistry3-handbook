@@ -8,10 +8,10 @@ A steel bottle of 50 L stands on a balance. It is filled with methane, up to a p
 *The question.* How much methane is in 50 L at 25 °C and 100 bar? The pressure is the whole one. You do this sum on paper. Filling such a bottle is the work of a trained person at a station that is built for it.
 
 *With the simple law:*
-$$ n = \frac{pV}{RT} = \frac{\qty{1.00e7}{Pa} \times \qty{0.0500}{m^3}}{8.314 \times 298.15} = \qty{202}{mol}, \qquad 202 \times \qty{16.04}{g/mol} = \qty{3.24}{kg} . $$
+$$ n = \frac{pV}{RT} = \frac{\qty{1.00e7}{Pa} \times \qty{0.0500}{m^3}}{\qty{8.314}{} \times \qty{298.15}{}} = \qty{202}{mol}, \qquad 202 \times \qty{16.04}{g/mol} = \qty{3.24}{kg} . $$
 
 *With measured numbers:* tables say that at this pressure and temperature methane fills only 0.852 of the volume that the simple law gives [@nistgasesz2026]. The same bottle therefore holds more:
-$$ n = \frac{202}{0.852} = \qty{237}{mol}, \qquad 237 \times \qty{16.04}{g/mol} = \qty{3.80}{kg} . $$
+$$ n = \frac{202}{\qty{0.852}{}} = \qty{237}{mol}, \qquad 237 \times \qty{16.04}{g/mol} = \qty{3.80}{kg} . $$
 
 *Look back.* The law is wrong by 17 percent here. For a flat tyre you would not notice. For somebody who sells gas by the meter and buys it by the balance, it is the whole profit.
 :::

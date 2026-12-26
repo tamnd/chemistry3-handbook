@@ -21,7 +21,7 @@ If a plant were made of thin tanks only, a double plant would cost 1.59 times as
 
 ::: remark rem:cos-size (The rule of 0.6)
 When two plants or two machines of the same kind differ in size only, their capital costs behave about as
-$$ \frac{C_2}{C_1} = \left(\frac{\text{size}_2}{\text{size}_1}\right)^{\alpha}, \qquad \alpha \approx 0.6 . $$ {#eq:cos-size}
+$$ \frac{C_2}{C_1} = \left(\frac{\text{size}_2}{\text{size}_1}\right)^{\alpha}, \qquad \alpha \approx \qty{0.6}{} . $$ {#eq:cos-size}
 This is a rule of thumb and no law. It comes from comparing bills and not from a balance.
 :::
 

@@ -17,7 +17,7 @@ def way(c):
     arrow(c, [(p["top"][0], 5.05), (p["top"][0], 5.75)], "gone")
     words(c, p["top"][0] + 0.25, 5.35, "smoke", pos="right", colour=SMOKE)
     arrow(c, [(0.35, p["left"][1]), (1.3, p["left"][1])], "mass")
-    words(c, 0.95, 1.2, "gas and air", colour=MASS)
+    words(c, 0.95, 1.2, "gas and air{}", colour=MASS)
     arrow(c, [(4.2, p["in"][1]), (3.2, p["in"][1])], colour=WATER)
     arrow(c, [(3.2, p["out"][1]), (4.2, p["out"][1])], colour=ENERGY)
     words(c, 3.75, p["in"][1] - 0.3, "cold", colour=WATER)

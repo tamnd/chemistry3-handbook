@@ -1,0 +1,12 @@
+key: londonrecord1926
+type: book
+authors: [University of London]
+title: "University of London: The Historical Record, 1836-1926"
+publisher: "University of London Press"
+year: 1926
+url: "https://www.british-history.ac.uk/no-series/london-university-graduates/v-xvii"
+accessed: 2026-12-24
+open: true
+note: "The introduction, in the text of British History Online."
+uses:
+  F6/14: "The supplemental charter of 1878."

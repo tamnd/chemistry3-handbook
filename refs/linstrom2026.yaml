@@ -25,6 +25,7 @@ uses:
   O2/10: "The hydrogen ion affinities of benzene and cyclohexene, the heats of formation of the four substances of the bromination, of chlorobenzene, iodobenzene, hydrogen iodide and iodine gas, and the heats for the first hydrogen on benzene and on cyclohexene. Read on 2026-12-23."
   O2/12: "The boiling points of butane, pentane, two amines, two alcohols and trimethylamine, the energies that a proton sets free with ammonia and the butylamines as gases, and the constant of trimethylamine over water. Read on 2026-12-24."
   O3/02: "Heats of formation of chains, branched alkanes, rings and radicals."
+  O3/04: "The heats of losing a proton as a gas for 19 acids, the heats of water at three ions, the heats of formation and the electron affinities of the halogens, the constants of methanol and 2-methylpropan-2-ol over water, and how relative acidities are measured. Our numbers are in data/O3/three-scales. Read on 2026-12-24."
   P1/05: The heats of formation of the atoms Cl and O at 298 K.
   P1/08: The electron affinities of B, C, O, F, Al, Si, P, S, Br and Ca.
   P1/09: The bond lengths of eleven molecules of two atoms from the constants of diatomic molecules by K. P. Huber and G. Herzberg, and the temperature at which the table of liquid sodium chloride starts, 1074 K. Also the electron affinities of chlorine (3.6127 eV) and of sodium (0.5480 eV, Patterson and co-authors 1974).

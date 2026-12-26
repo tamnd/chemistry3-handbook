@@ -33,7 +33,7 @@ title: Answers
 :::
 
 ::: answer chk:wfs-screw
-1. The share that leaves at the split. Ammonia and recycle go down a little, and the argon goes down much. More feed would move all bars up, a better catalyst would move the argon up, and more argon in the fresh gas would leave the ammonia nearly as it was.
+1. The share that leaves at the split. Ammonia and recycle go down a little, and the argon goes down much. More feed would move the first two bars up and leave the argon where it was, a better catalyst would move the argon up, and more argon in the fresh gas would leave the ammonia nearly as it was.
 2. One tenth more by the feed, and about one percent less by the reactor. Together the ammonia grows by nearly 9 percent.
 3. The purge. It carries 9 mol of reactants away, and these could be 4.5 mol of ammonia. A better reactor with 30 percent for one pass brings 1.8 mol.
 4. All streams grow by the same factor. A share is a part divided by the whole, and both have grown alike.

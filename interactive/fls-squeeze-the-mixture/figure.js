@@ -41,7 +41,8 @@ chbFigure("fls-squeeze-the-mixture", (function () {
       var nl = Math.round(N * (1 - m.b)), pl = Math.round(nl * m.x), ng = N - nl, pg = N / 2 - pl, cols = 6, step = (TR - TL) / cols, rows;
       if (m.say === "both") { nl = Math.max(1, Math.min(N - 1, nl)); pl = Math.min(nl, Math.round(nl * m.x)); ng = N - nl; pg = N / 2 - pl; }
       if (pg > ng) { pg = ng; pl = N / 2 - pg; }
-      var hl = nl ? 6 + 14 * Math.ceil(nl / cols) : 0, hg = ng ? Math.max(290 * m.b / v.p, 4 + 14 * Math.ceil(ng / cols)) : 0, top = FLOOR - hl - hg;
+      /* the piston only goes down when the pressure goes up: 87 high at the first drop, 80 at the last bubble */
+      var hl = nl ? 6 + 14 * Math.ceil(nl / cols) : 0, hg = m.say === "both" ? 80 + 7 * m.b - hl : ng ? 290 / v.p : 0, top = FLOOR - hl - hg;
       if (hl) { out += '<rect x="' + TL + '" y="' + (FLOOR - hl) + '" width="' + (TR - TL) + '" height="' + hl + '" fill="#3B82F6" fill-opacity="0.18"/>'; }
       mix(nl, pl).forEach(function (light, j) { var r = Math.floor(j / cols); out += molecule(TL + step * (j % cols + 0.5), FLOOR - 10 - 14 * r, light, (j * 37) % 30 - 15); });
       rows = Math.ceil(ng / cols);

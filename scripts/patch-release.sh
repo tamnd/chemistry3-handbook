@@ -4,6 +4,9 @@
 # Usage: scripts/patch-release.sh [--dry-run]
 #   --dry-run   say what it would release, and change nothing
 #
+# RELEASE_BASE is a branch or a commit on GitHub from which the release is made. Without it the release is made from main. It is for a day when CI
+# stops at one fault and main has moved on: the branch then holds the tested commit of main and the repair, and nothing else that is new.
+#
 # It needs git with the right to push, and gh with GH_TOKEN and GH_REPO. The token must be able to open a pull request.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -47,24 +50,30 @@ fi
 
 for attempt in 1 2 3; do
   git fetch --quiet --force --tags origin main # --force: the tag draft moves
+  base=origin/main
+  if [ -n "${RELEASE_BASE:-}" ]; then
+    git fetch --quiet origin "$RELEASE_BASE"
+    base="$(git rev-parse FETCH_HEAD)"
+    say "The release is made from $RELEASE_BASE at $base."
+  fi
   last="$(git tag --list 'v[0-9]*' --sort=-v:refname | head -n 1)"
   IFS=. read -r major minor patch <<<"${last#v}"
   version="$major.$minor.$((patch + 1))"
-  if git diff --quiet "$last" origin/main -- "${paths[@]}"; then
+  if git diff --quiet "$last" "$base" -- "${paths[@]}"; then
     say "Nothing new for readers since $last, so there is no release."
     exit 0
   fi
-  if ! git ls-tree --name-only origin/main changes/ | grep -qv '/README.md$'; then
+  if ! git ls-tree --name-only "$base" changes/ | grep -qv '/README.md$'; then
     say "No change note since $last, so there is no release."
     exit 0
   fi
   if [ "${1:-}" = "--dry-run" ]; then
-    say "The next release is v$version, from $(git rev-parse --short origin/main)."
+    say "The next release is v$version, from $(git rev-parse --short "$base")."
     exit 0
   fi
 
   branch="release-$version"
-  git switch --quiet --force-create "$branch" origin/main
+  git switch --quiet --force-create "$branch" "$base"
   python3 tools/changes.py join "$version"
   git add --all CHANGELOG.md changes
   git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \

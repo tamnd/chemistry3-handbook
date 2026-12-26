@@ -74,7 +74,7 @@ Until now every slope was between 0 and 1. Can it be different? Take the two pan
 *Way B.* Use the water first. It gives $m_2 = 384.6$ kg. Then the heat gives $m_1 = 358.6$ kg. Go on: 387.7, 355.2, 391.6. It jumps to and fro as well, and each time a little *more*. This way never comes to an end.
 
 *The jump.* Take the first two rounds of the bad way: $x_0 = 384.6$ gave 358.65, and $x_1 = 358.65$ gave 387.72. So
-$$ q = \frac{387.72 - 358.65}{358.65 - 384.6} = -1.12 , \qquad x^* = 358.65 + \frac{387.72 - 358.65}{1 + 1.12} = \qty{372.4}{kg} . $$
+$$ q = \frac{\qty{387.72}{} - \qty{358.65}{}}{\qty{358.65}{} - \qty{384.6}{}} = \qty{-1.12}{} , \qquad x^* = \qty{358.65}{} + \frac{\qty{387.72}{} - \qty{358.65}{}}{1 + \qty{1.12}{}} = \qty{372.4}{kg} . $$
 
 *Answer.* 372.4 kg in the first pan and 396.8 kg in the second. This is the result of Chapter 8, and it came out of rounds that run away.
 

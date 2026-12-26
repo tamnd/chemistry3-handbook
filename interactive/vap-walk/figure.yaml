@@ -35,16 +35,16 @@ readout:
 say:
   warm:
     en: "Warming: the road goes to the right at the same height. The grams stay, and the percentage falls."
-    vi: "Làm ấm: đường đi sang phải ở cùng độ cao. Số gam giữ nguyên, còn phần trăm giảm."
+    vi: "Làm ấm: con đường đi sang phải ở cùng độ cao. Số gam giữ nguyên, còn số phần trăm giảm."
   stay:
     en: "The end is the start. Move the third slider."
     vi: "Điểm cuối trùng điểm đầu. Hãy kéo thanh trượt thứ ba."
   cool:
     en: "Cooling without drops: the road goes to the left and does not reach the line of 100 percent."
-    vi: "Làm lạnh mà không có giọt nào: đường đi sang trái và chưa chạm đường 100 phần trăm."
+    vi: "Làm lạnh mà không có giọt nào: con đường đi sang trái và chưa chạm đường cong 100 phần trăm."
   drip:
     en: "The road met the line of 100 percent and turned down along it. The height that it lost is the water that left."
-    vi: "Đường đi đã gặp đường 100 phần trăm rồi rẽ xuống dọc theo nó. Độ cao mất đi chính là phần nước đã rời đi."
+    vi: "Con đường đã gặp đường cong 100 phần trăm rồi rẽ xuống theo đường cong ấy. Độ cao mất đi chính là phần nước đã rời đi."
 # By hand: 0.70 x 4.247 = 2.973 kPa and 622 x 2.973 / (101.325 - 2.973) = 18.8 g; at 10 °C 622 x 1.228 / 100.097 = 7.6 g; the difference is 11.2 g.
 checks:
   - in: {t: 30, f: 70, e: 10}

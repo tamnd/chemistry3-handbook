@@ -33,11 +33,11 @@ You cannot solve @eq:enr-flame for $T$ in one step, because the warming of each 
 *The smoke* is 1 mol of carbon dioxide, 2 mol of water and $2 \times 3.76 = 7.52$ mol of nitrogen.
 
 *First guess: 1500 °C.* From the table of @sec:enr-sea-level
-$$ 77.8 + 2 \times 61.4 + 7.52 \times 48.0 = \qty{562}{kJ} . $$
+$$ \qty{77.8}{} + 2 \times \qty{61.4}{} + \qty{7.52}{} \times \qty{48.0}{} = \qty{562}{kJ} . $$
 There are 802 kJ to be put somewhere, so the gas gets hotter than this.
 
 *Second guess: 2000 °C.*
-$$ 108.0 + 2 \times 87.0 + 7.52 \times 66.0 = \qty{778}{kJ} . $$
+$$ \qty{108.0}{} + 2 \times \qty{87.0}{} + \qty{7.52}{} \times \qty{66.0}{} = \qty{778}{kJ} . $$
 Still 24 kJ too little.
 
 *The rest.* The last 500 degrees took $778 - 562 = 216$ kJ, so one degree takes 0.43 kJ. For 24 kJ this is another 55 degrees, and the answer is about 2055 °C. A finer table gives 2053 °C.

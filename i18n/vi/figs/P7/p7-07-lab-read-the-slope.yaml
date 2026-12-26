@@ -1,0 +1,8 @@
+"mean current of the step, mA": "dòng điện trung bình của bước, mA"
+"slope of the step, mV for a factor of ten": "độ dốc của bước, mV cho một hệ số mười"
+"131 mV": "131 mV"
+"136 ohm": "136 ôm"
+"dashed: 120 mV": "nét đứt: 120 mV"
+"and 150 ohm": "và 150 ôm"
+"open rings: simulated": "vòng rỗng: mô phỏng"
+"The slope of each step in millivolts for a factor of ten, from 0 to 600, against the mean current from 0 to 1.4 milliamperes. Five open rings rise from 172 to 490 and lie close to a straight line that starts at 131. A dashed line, the inputs of the program, starts at 120 and is a little steeper.": "Độ dốc của mỗi bước, tính bằng milivôn cho một hệ số mười, từ 0 đến 600, theo dòng điện trung bình từ 0 đến 1,4 miliampe. Năm vòng rỗng tăng từ 172 đến 490 và nằm gần một đường thẳng bắt đầu ở 131. Một đường nét đứt, là các số đưa vào chương trình, bắt đầu ở 120 và dốc hơn một chút."

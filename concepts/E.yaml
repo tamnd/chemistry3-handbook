@@ -360,7 +360,7 @@
   term:
     en: weathering
     vi: phong hoá
-  home: E2/07-natural-water
+  home: E2/07-natural-water/03-water-eats-rock
   prerequisites: [acid, ion]
 - id: charge-balance
   term:
@@ -368,13 +368,13 @@
     vi: cân bằng điện tích của nước
   forms:
     en: [charge balance]
-  home: E2/07-natural-water
+  home: E2/07-natural-water/04-the-charges-must-balance
   prerequisites: [ion]
 - id: acid-rain
   term:
     en: acid rain
     vi: mưa acid
-  home: E2/07-natural-water
+  home: E2/07-natural-water/05-acid-rain-and-its-end
   prerequisites: [ph]
 - id: oxygen-demand
   term:

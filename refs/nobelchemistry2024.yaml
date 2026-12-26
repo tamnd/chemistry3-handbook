@@ -1,0 +1,11 @@
+key: nobelchemistry2024
+type: web
+title: "Press release: The Nobel Prize in Chemistry 2024"
+publisher: "Nobel Prize Outreach"
+year: 2026
+url: "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+accessed: 2026-12-24
+open: true
+note: "One half to David Baker, the other half to Demis Hassabis and John Jumper for the prediction of structures; predictions for nearly all 200 million known proteins."
+uses:
+  B1/13: "Shapes that a program predicts."

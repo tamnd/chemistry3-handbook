@@ -9,5 +9,6 @@ accessed: 2026-12-23
 open: true
 note: Read as the list of the common isotopes of all elements, with the mass of each isotope, its share of the atoms, and the standard atomic weight. The page says that its atomic weights are those of the review of 2013 by Meija and others. The last update was in January 2015, so some atomic weights are older than those of the tables of today.
 uses:
+  O3/01: "The share of heavy oxygen in nature, 0.205 percent."
   P6/07: "The masses of the isotopes of hydrogen, nitrogen and chlorine, and the shares of the two chlorines."
   Q1/04: "The masses of the isotopes in nine molecules."

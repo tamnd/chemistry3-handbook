@@ -14,7 +14,7 @@ On dry coasts people drink the sea. One old way to make sea water fresh is to he
 *What the table says.* At 31.2 kPa water boils at 70 °C (Chapter 6). So the brine cannot stay at 90 °C. It boils, and by boiling it cools down, until it has 70 °C.
 
 *How much?* The heat for the steam comes from the water itself. The tables of steam give for the liquid 377.0 kJ/kg at 90 °C and 293.0 at 70 °C, and one kilogram of steam of 70 °C needs 2333 kJ more than the liquid [@iapws2012]. So one kilogram of brine makes
-$$ \frac{377.0 - 293.0}{2333} = 0.036 . $$
+$$ \frac{\qty{377.0}{} - \qty{293.0}{}}{2333} = \qty{0.036}{} . $$
 That is 3.6 percent. Chapter 8 makes this account with care.
 
 *The salt.* It all stays in the liquid. From 1000 kg with 35.0 kg of salt, 964 kg are left. That is 36.3 g/kg.
@@ -46,7 +46,7 @@ Solid and liquid instead of liquid and vapour. The picture stays: two layers, tw
 *Nothing runs away.* All the salt is in the brine, so the brine weighs $35/100 = 0.35$ kg. The other 65 percent are ice.
 
 *The block.* Now the two layers are "the block" and "the brine that ran out". Let $f$ be the share of the block. The balance of the salt is
-$$ 35 = 5f + 100\,(1 - f), \qquad f = \frac{100 - 35}{100 - 5} = 0.68 . $$
+$$ 35 = 5f + 100\,(1 - f), \qquad f = \frac{100 - 35}{100 - 5} = \qty{0.68}{} . $$
 
 *Look back.* It is @eq:fls-arms again: one arm divided by the whole length. The block has 68 percent and not 65, because it took some brine along in its pockets. The salt in the block, 5 g/kg, is our round number. Measured blocks have more when they are young and less when they are old.
 :::
