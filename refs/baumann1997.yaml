@@ -1,0 +1,14 @@
+key: baumann1997
+type: article
+authors: ["Christoph G. Baumann", "Steven B. Smith", "Victor A. Bloomfield", "Carlos Bustamante"]
+title: "Ionic effects on the elasticity of single DNA molecules"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "94"
+issue: "12"
+year: 1997
+pages: "6185-6190"
+doi: 10.1073/pnas.94.12.6185
+open: true
+note: "Read on PubMed Central: the abstract and the results on the persistence length in salt."
+uses:
+  B3/02: "The stiffness of DNA in salt with single and with several charges."

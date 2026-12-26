@@ -648,7 +648,7 @@
   term:
     en: base stacking
     vi: sự xếp chồng base
-  home: B3/02-the-double-helix-as-a-material
+  home: B3/02-the-double-helix-as-a-material/01-a-stack-of-plates
   prerequisites: [base-pair]
 - id: base-mismatch
   term:
@@ -656,7 +656,7 @@
     vi: cặp base sai
   forms:
     en: [mismatches]
-  home: B3/02-the-double-helix-as-a-material
+  home: B3/02-the-double-helix-as-a-material/04-the-price-of-a-wrong-letter
   prerequisites: [base-pair]
 - id: dna-supercoiling
   term:

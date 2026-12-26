@@ -1,0 +1,14 @@
+key: niccum2018
+type: article
+authors: ["Brittany A. Niccum", "Heewook Lee", "Wazim MohammedIsmail", "Haixu Tang", "Patricia L. Foster"]
+title: "The spectrum of replication errors in the absence of error correction assayed across the whole genome of Escherichia coli"
+journal: "Genetics"
+volume: "209"
+issue: "4"
+year: 2018
+pages: "1043-1054"
+doi: 10.1534/genetics.117.300515
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/02: "How rarely a cell of E. coli makes an error: one in about 1000 generations."
