@@ -66,11 +66,11 @@ Two equal cells, joined against each other. For one mole of electrons the pair g
 :::
 
 Carry the substances from the one cell to the other. After a while there is no change in the substances at all. But we did get work:
-$$ F\,(E_\text{cold} - E_\text{warm}) = 96{,}485 \times \qty{6.53}{mV} = \qty{0.630}{kJ} $$
+$$ F\,(E_\text{cold} - E_\text{warm}) = \qty{96485}{} \times \qty{6.53}{mV} = \qty{0.630}{kJ} $$
 for each mole of electrons. So the pair is a heat engine. It has two baths and no fuel.
 
 And for a heat engine Carnot has a rule, whatever it is made of. It is @eq:one-carnot. If it runs so slowly that it can turn round at each moment, its share of work is $10/303.15 = 0.0330$. So the warm cell must take the heat
-$$ q = \frac{\qty{0.630}{kJ}}{0.0330} = \qty{19.1}{kJ} $$
+$$ q = \frac{\qty{0.630}{kJ}}{\qty{0.0330}{}} = \qty{19.1}{kJ} $$
 from its bath. It takes it at 303.15 K, and that is an entropy of 63.0 J/K.
 
 There is our number again. The warm cell runs *backward* and takes in 63.0 J/K. So the reaction that runs forward loses 63.0 J/K. No heat was measured. The second law does not leave the cell another choice.

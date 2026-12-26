@@ -1,1 +1,0 @@
-- Fixed: the word for wavenumber stood twice in the Vietnamese list of quantities.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-04-same-data-as-conversion from figs/M1/m1-04-same-data-as-conversion.py, function missing; fig:stg-same-data-as-conversion -->
-<metadata id="m3-figure">{"name": "m1-04-same-data-as-conversion", "source": "figs/M1/m1-04-same-data-as-conversion.py", "function": "missing", "labels": ["fig:stg-same-data-as-conversion"], "sha256": "c12eb9498a72e89be33201d626afa7e8b32fb6dd283501ed173a2dbdec3bae5e", "kind": "graph", "alt": "The missing links for a thousand units, from 0 to 20, against the time from 0 to 5 hours. Five dots fall: 17.7, 10.9, 8.9, 8.0 and 7.0."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-same-data-as-conversion", "source": "figs/M1/m1-04-same-data-as-conversion.py", "function": "missing", "labels": ["fig:stg-same-data-as-conversion"], "sha256": "07712ce75d80a3a127c4458c27d29011fb99c4b09ae0ab4cb984d865b4b40058", "kind": "graph", "alt": "The missing links for a thousand units, from 0 to 20, against the time from 0 to 5 hours. Five dots fall: 17.7, 10.9, 8.9, 8.0 and 7.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
