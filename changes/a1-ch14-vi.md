@@ -1,3 +1,0 @@
-- Added: A1 Chapter 14, "Quality", in Vietnamese, with its 45 figures.
-- Changed: A1 Chapter 14, the displayed equation of the mean with a memory writes its decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the three moving figures of A1 Chapter 14 are the words of the chapter.
