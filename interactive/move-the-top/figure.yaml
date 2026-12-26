@@ -1,0 +1,47 @@
+# P6, chapter 14. A valley with twenty open states and a top with its own number of open states, at 25 °C. The rate constant is
+# (kT/h) * (states/20) * exp(-height), with the height between the lowest states in kT. Hill and states are invented. The still picture is
+# figs/P6/p6-14-move-the-top.py.
+inputs:
+  - key: height
+    label: {en: "Height of the top, in kT", vi: "Độ cao của đỉnh, tính bằng kT"}
+    min: 5
+    max: 40
+    step: 1
+    start: 10
+  - key: states
+    label: {en: "Open states at the top", vi: "Số trạng thái mở ở đỉnh"}
+    min: 1
+    max: 20
+    step: 1
+    start: 4
+readout:
+  - key: power
+    label: {en: "Logarithm to base ten of the rate constant in 1/s", vi: "Lôgarit cơ số mười của hằng số tốc độ tính bằng 1/s"}
+    digits: 2
+  - key: same
+    label: {en: "Height with 4 states that gives the same rate, in kT", vi: "Độ cao cho cùng tốc độ khi đỉnh có 4 trạng thái, tính bằng kT"}
+    digits: 2
+say:
+  short:
+    en: "A molecule waits less than a second in the mean. Double the states, and look by how much the mark moves."
+    vi: "Trung bình một phân tử chờ chưa đến một giây. Hãy tăng gấp đôi số trạng thái và xem dấu dịch bao nhiêu."
+  clock:
+    en: "You could follow this change with a clock. One step of the height does more than doubling the states."
+    vi: "Bạn có thể theo dõi sự biến đổi này bằng đồng hồ. Một nấc độ cao tác dụng nhiều hơn việc tăng gấp đôi số trạng thái."
+  long:
+    en: "Now a molecule waits a quarter of an hour or longer in the mean. The states at the top still count, but the price rules."
+    vi: "Bây giờ trung bình một phân tử chờ một phần tư giờ hoặc lâu hơn. Số trạng thái ở đỉnh vẫn có phần, nhưng cái giá năng lượng quyết định."
+# By hand, first case: kT/h = 6.212e12 in a second, times 4/20 is 1.242e12, times exp(-10) = 4.54e-5 is 5.64e7. Its logarithm is 7.751.
+checks:
+  - in: {height: 10, states: 4}
+    out: {power: 7.75134724356, same: 10, say: short}
+  - in: {height: 10, states: 2}
+    out: {power: 7.45031724789, same: 10.6931471806, say: short}
+  - in: {height: 5, states: 20}
+    out: {power: 10.6217896574, same: 3.39056208757, say: short}
+  - in: {height: 25, states: 4}
+    out: {power: 1.23693001501, same: 25, say: short}
+  - in: {height: 40, states: 1}
+    out: {power: -5.87954720487, same: 41.3862943611, say: long}
+  - in: {height: 32, states: 10}
+    out: {power: -1.40519134964, same: 31.0837092681, say: clock}

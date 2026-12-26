@@ -1,7 +1,7 @@
 ---
 title: Phân tử lạ kéo nó xuống
 source: content/F2-laboratory-practice-and-safety/10-is-it-pure/02-a-stranger-lowers-it.md
-source_hash: 20f0f7a8
+source_hash: e5e54551
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

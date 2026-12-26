@@ -1,0 +1,15 @@
+key: oliveira2024
+type: article
+authors: ["Alexandre C. Oliveira", "Hugo A. L. Filipe", "Carlos F. G. C. Geraldes", "Gregory A. Voth", "Maria João Moreno", "Luís M. S. Loura"]
+title: "Interaction of MRI Contrast Agent [Gd(DOTA)]⁻ with Lipid Membranes: A Molecular Dynamics Study"
+journal: "Inorganic Chemistry"
+volume: "63"
+number: 24
+year: 2024
+pages: "10897-10914"
+doi: "10.1021/acs.inorgchem.4c00972"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC11186012). It reports the measured time of 244 ns and computes from it the time at 37 °C."
+uses:
+  I2/13: "How long the one water stays on gadolinium."

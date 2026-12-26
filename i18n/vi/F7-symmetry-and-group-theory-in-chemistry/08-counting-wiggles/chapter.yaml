@@ -1,0 +1,46 @@
+title: Đếm các kiểu rung
+budget: 38
+concepts: [degree-of-freedom]
+figures:
+  - f7-08-opening-three-bands-of-water
+  - f7-08-three-views-water-shakes
+  - f7-08-two-swings-one-rope
+  - f7-08-three-arrows-each
+  - f7-08-travel-turn-and-shake
+  - f7-08-straight-molecule-turns-twice
+  - f7-08-count-by-atoms
+  - f7-08-check-how-many-shakes
+  - f7-08-each-bond-its-own-band
+  - f7-08-half-turn-of-nine-arrows
+  - f7-08-big-matrix-with-empty-blocks
+  - f7-08-who-stays-times-what
+  - f7-08-tables-of-this-chapter
+  - f7-08-who-stays-in-ammonia
+  - f7-08-who-stays-in-sf6
+  - f7-08-check-who-stays
+  - f7-08-take-away-table
+  - f7-08-patterns-of-water
+  - f7-08-pattern-under-a-mirror
+  - f7-08-pair-that-mixes
+  - f7-08-ammonia-six-at-four
+  - f7-08-error-pair-counted-once
+  - f7-08-error-forgot-to-take-away
+  - f7-08-check-give-the-row
+  - f7-08-arrows-on-the-bonds
+  - f7-08-where-bands-lie
+  - f7-08-stretches-counted
+  - f7-08-six-angles-five-bends
+  - f7-08-bends-of-bf3
+  - f7-08-check-stretch-or-bend
+  - f7-08-what-the-count-says
+  - f7-08-same-row-may-mix
+  - f7-08-lab-arrows-on-water
+  - f7-08-problem-ethene-in-a-box
+  - f7-08-summary-count-wiggles
+sims: []
+data: [F7/fundamentals, F7/character-tables]
+sources: [cccbdbfundamentals2022, poisoncontrolfirstaid2026]
+source: content/F7-symmetry-and-group-theory-in-chemistry/08-counting-wiggles/chapter.yaml
+source_hash: a3be276b
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,43 @@
+# M1, chapter 5. The slider sets how many chains are drawn, each with the chance 0.9 for one more link. The draws come from a fixed start, so more chains only add to the
+# same sample. Upper picture: the last 40 chains. Lower picture: the share of each length up to 40 units, with the law p^(x-1)(1-p). Bars over 42 units and over 21 percent are cut.
+# The still picture is figs/M1/m1-05-sample-of-forty-chains.py.
+inputs:
+  - key: chains
+    label: {en: "Chains drawn", vi: "Số mạch đã rút"}
+    min: 10
+    max: 2000
+    step: 10
+    start: 40
+readout:
+  - key: mean
+    label: {en: "Number average, units", vi: "Trung bình theo số, mắt"}
+    digits: 2
+  - key: mass
+    label: {en: "Mass average, units", vi: "Trung bình theo khối lượng, mắt"}
+    digits: 2
+  - key: longest
+    label: {en: "Longest chain, units", vi: "Mạch dài nhất, mắt"}
+    digits: 0
+say:
+  few:
+    en: "The sample is small. Its bars jump, and one long chain more changes both averages."
+    vi: "Mẫu còn nhỏ. Các cột nhảy lung tung, và thêm một mạch dài là hai trung bình đổi ngay."
+  some:
+    en: "The bars come nearer to the curve."
+    vi: "Các cột tiến lại gần đường cong."
+  many:
+    en: "Each new chain still jumps, but the shares hardly move."
+    vi: "Mỗi mạch mới vẫn nhảy, mà các tỉ lệ gần như đứng yên."
+checks:
+  - in: {chains: 10}
+    out: {mean: 9.6, mass: 17.625, longest: 34, say: few}
+  - in: {chains: 40}
+    out: {mean: 10.15, mass: 19.177339901477833, longest: 38, say: few}
+  - in: {chains: 100}
+    out: {mean: 9.94, mass: 17.857142857142858, longest: 38, say: some}
+  - in: {chains: 400}
+    out: {mean: 10.03, mass: 18.23878364905284, longest: 56, say: some}
+  - in: {chains: 1000}
+    out: {mean: 10.242, mass: 19.993165397383322, longest: 67, say: many}
+  - in: {chains: 2000}
+    out: {mean: 10.208, mass: 19.696512539184955, longest: 70, say: many}

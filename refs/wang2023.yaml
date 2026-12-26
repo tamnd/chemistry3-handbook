@@ -1,0 +1,13 @@
+key: wang2023
+type: article
+authors: [X. Wang, D. Wu, X. Mu, W. Kang, G. Li, A. Huang, Y. Xie]
+title: "Porous Organic Polymers-Supported Zeigler-Natta Catalysts for Preparing Highly Isotactic Polypropylene with Broad Molecular Weight Distribution"
+journal: "Polymers"
+volume: "15"
+pages: "555"
+year: 2023
+doi: "10.3390/polym15030555"
+open: true
+note: "Read in part: Tables 3, 4 and 6 and the text about them. The word Zeigler stands so in the title. CC BY 4.0."
+uses:
+  M1/11: "Dispersities, melting points and shares from solid catalysts."

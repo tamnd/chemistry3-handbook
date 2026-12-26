@@ -1,0 +1,15 @@
+key: raman1928
+type: article
+title: "A New Type of Secondary Radiation"
+authors: [C. V. Raman, K. S. Krishnan]
+journal: Nature
+year: 1928
+volume: 121
+number: 3048
+pages: 501-502
+doi: 10.1038/121501c0
+accessed: 2026-12-25
+open: false
+note: Only the title and the record of the publisher at Crossref were read, not the letter.
+uses:
+  P5/07: "That Raman and Krishnan reported the changed light in 1928 (title only)."

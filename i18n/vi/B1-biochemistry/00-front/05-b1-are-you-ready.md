@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/B1-biochemistry/00-front/05-b1-are-you-ready.md
-source_hash: 936f6120
+source_hash: 6187e8e6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,4 +32,8 @@ Mười hai câu hỏi, chừng hai mươi phút, một tờ giấy. Sáu câu l
 11. Một nguyên tử carbon mang bốn nhóm khác nhau. Từ đó ta biết gì về ảnh trong gương của nó? (@sec:mir-image)
 12. Mũi tên cong bắt đầu từ đâu? (@sec:psh-tails)
 
-**Điểm của bạn.** Đúng từ mười câu trở lên, bạn sang Chương 1. Đúng sáu đến chín câu, hãy đọc những chỗ ghi ở các câu bạn sai rồi bắt đầu. Đúng ít hơn, trước hết hãy đọc các Chương 4, 5, 8 và 9 của Tập P2. Chúng là phần quan trọng nhất cho sách này.
+**Điểm của bạn.** Đúng từ mười câu trở lên, bạn sang Chương 1. Đúng sáu đến chín câu, hãy đọc những chỗ ghi ở các câu bạn sai rồi bắt đầu. Đúng ít hơn, trước hết hãy đọc các Chương 4, 5, 8 và 9 của Tập P2. Chúng là phần quan trọng nhất cho sách này. @fig:b1-week-plan chia các chỗ đọc ấy thành sáu buổi tối, mỗi buổi hai mục.
+
+::: figure fig:b1-week-plan {fig=b1-00-week-plan width=1}
+Sáu buổi tối trước Chương 1, cho bạn nào đúng được ít câu. Buổi nào cũng kết thúc bằng một việc nhỏ chỉ cần bút chì, không cần sách.
+:::

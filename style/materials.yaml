@@ -323,7 +323,7 @@ tea-bag:
 
 paper:
   name: {en: "sheets of paper", vi: "tờ giấy"}
-  words: {en: ["used paper", "baking paper"], vi: ["giấy đã dùng", "giấy nướng bánh"]}
+  words: {en: ["used paper", "baking paper", "toilet paper"], vi: ["giấy đã dùng", "giấy nướng bánh", "giấy vệ sinh"]}
   kit: kitchen
   limits:
     elementary: {amount: 10 pieces}
@@ -814,6 +814,16 @@ slice-of-bread:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food, after one day at most", vi: "thùng rác thực phẩm, sau nhiều nhất một ngày"}
   note: "It lies in the open for one day at most, on its own plate and out of the reach of small children and animals. Then it goes into the bin, also when it still looks good, because mould and germs do not always show. Nobody eats it, nobody smells at it, and no animal gets it."
+bread-in-a-bag:
+  name: {en: "slice of bread in a closed bag", vi: "lát bánh mì trong túi kín"}
+  words: {en: ["slice of bread in a closed bag", "slices of bread in closed bags"], vi: ["lát bánh mì trong túi kín"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 6 pieces}
+  adult: true
+  buy: {en: "a food shop, one fresh loaf inside its date, opened on the day of the start", vi: "cửa hàng thực phẩm, một ổ mới còn hạn, mở vào ngày bắt đầu"}
+  disposal: {en: "the waste bin, unopened, after 48 hours at most or at the first spot", vi: "thùng rác, không mở túi, sau nhiều nhất 48 giờ hoặc ngay khi thấy đốm đầu tiên"}
+  note: "One slice in each clear bag, closed on the first day and never opened again, and pressed only through the bag. The room has at most 25 °C, and no bag lies in the sun. Bags in a fridge or a freezer lie in a second closed box with a label that says it is no food, apart from food. Look for spots before each touch: one spot of mould ends the lab for all bags. Nobody eats it or smells at it, and no animal gets it. The empty bags and the full ones are kept away from children under six years, because a bag over the face stops the breath. Ask about wheat allergy first."
 drink-bottle:
   name: {en: "plastic bottle of a drink", vi: "chai nhựa đựng nước uống"}
   words: {en: ["plastic bottle of a drink", "bottle of a drink"], vi: ["chai nhựa đựng nước uống"]}
@@ -894,6 +904,46 @@ cucumber:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
   note: "An adult cuts it, because a knife cuts the skin. Used on the day it is cut, and thrown away at the end of the lab. Not for a person with an allergy to it."
+chocolate:
+  name: {en: "plain chocolate", vi: "sô-cô-la đen"}
+  words: {en: ["chocolate", "plain chocolate", "dark chocolate"], vi: ["sô-cô-la", "sô-cô-la đen"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 20 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "a waste bin with a lid that no animal can open; never the sink", vi: "thùng rác có nắp mà vật nuôi không mở được; không đổ vào bồn rửa"}
+  note: "Chocolate is a poison for dogs, cats and other animals, so no animal is in the room, and what stands overnight stands in a closed box. Ask about allergy to milk, nuts and soya first and read the label. It gets soft in a dry cup that stands in water of at most 50 °C, never on a stove or in a microwave oven. Nobody eats what was in a lab."
+gelatine:
+  name: {en: "gelatine", vi: "gelatin"}
+  words: {en: ["gelatine", "leaf of gelatine", "gelatine powder"], vi: ["gelatin", "lá gelatin", "bột gelatin"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food, on the next day", vi: "thùng rác thực phẩm, vào ngày hôm sau"}
+  note: "An adult dissolves it in water of at most 50 °C. A jelly is a good place for germs and looks like a dessert, so it stands one night at most, in a fridge, in a closed box with a label that says it is no food. When a spot is seen, the box goes into the bin unopened. Nobody eats it. It is made from pig, cow or fish: ask about allergy, and a reader who does not want to touch it leaves the lab out."
+pineapple:
+  name: {en: "pineapple", vi: "quả dứa"}
+  words: {en: ["pineapple", "fresh pineapple", "tinned pineapple"], vi: ["quả dứa", "dứa tươi", "dứa đóng hộp"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 50 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "An adult cuts the fruit and opens the tin, because the knife and the rim of the tin cut the skin. Fresh pineapple makes the skin and the mouth of some people itch or burn, so touch it with a spoon and wash the hands. Not for a person with an allergy to it. People with an allergy to latex often react to it too, so ask about both. What was in a lab is not eaten."
+mustard:
+  name: {en: "mustard", vi: "mù tạt"}
+  words: {en: ["mustard"], vi: ["mù tạt"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin, wiped up with paper", vi: "thùng rác, thấm bằng giấy"}
+  note: "Mustard from a jar for the table, no seeds and no powder. Never the oil of the seeds, and never warmed. It is an allergen: a person with this allergy is not in the room. It burns in an eye, so everybody wears safety glasses, and the hands are washed before they touch the face. Nobody eats what was in a lab."
 honey:
   name: {en: "honey", vi: "mật ong"}
   words: {en: ["honey"], vi: ["mật ong"]}
@@ -982,3 +1032,37 @@ card-counter:
   buy: {en: "cut from the thick card of an old box, or counters of thick card from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua quân đếm bằng bìa dày ở cửa hàng đồ chơi"}
   disposal: {en: "keep them in a closed box for the next lab, or the waste bin", vi: "cất trong hộp đậy kín cho lần sau, hoặc bỏ vào thùng rác"}
   note: "Pieces of thick card, 2 cm wide or more, with no metal in them. An adult cuts them with scissors on a table before the lab. A small part that can choke: no child under six years and no animal is in the room, and a counter never goes into the mouth. They are counted before and after the game."
+
+# The lab of M1 Chapter 1: pieces of packaging in tap water and in salt water (docs/plan/volumes/M1.md, Section 7.3)
+
+shop-plastic:
+  name: {en: "piece of clean shop plastic", vi: "mẩu nhựa bao bì sạch"}
+  words: {en: ["shop plastic", "piece of shop plastic", "pieces of shop plastic"], vi: ["mẩu nhựa bao bì", "mẩu nhựa bao bì sạch"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 8 pieces}
+  adult: true
+  buy: {en: "an empty, washed package of food or water with a printed code", vi: "hộp hoặc chai đựng thức ăn hay nước đã hết, đã rửa sạch, có in mã số"}
+  disposal: {en: "the bin for plastic, or the household waste; never a drain", vi: "thùng rác nhựa, hoặc rác sinh hoạt; không bao giờ cho vào cống"}
+  note: "Only stiff packaging that held food or water and has a printed code. No bottle of a cleaner, a medicine or an oil. No foam, no film and no bag, because a film can close the mouth of a child. An adult cuts the pieces with scissors, never with a blade, about as large as a coin and with round corners. A stiff cup of polystyrene splinters, so the adult wears safety glasses and nobody else stands near. A piece with a sharp edge goes into the bin. A small part that can choke: no child under six years and no animal is in the room, no piece goes into a mouth, and the pieces are counted before and after. The pieces go into tap water or salt water only. They are never heated, melted or burned, and no other liquid touches them. The package is not used for food again."
+
+# The home labs of T2: water, sugar, salt and sand in a cup that stands for some days (docs/plan/volumes/T2.md, Section 7)
+
+plastic-cup:
+  name: {en: "clear plastic cup", vi: "cốc nhựa trong"}
+  words: {en: ["clear plastic cup", "clear plastic cups", "thin plastic cup", "thin plastic cups"], vi: ["cốc nhựa trong", "cốc nhựa mỏng"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 8 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "wash it and keep it for the next lab, or the collection of plastic", vi: "rửa sạch rồi giữ lại cho lần sau, hoặc bỏ vào thùng gom nhựa tái chế"}
+  note: "Of 0.5 L at most, with a flat bottom. It holds tap water of at most 50 °C and only things of the kitchen kit. A cup that stands for more than one hour has a label \"lab, do not drink\" and stands where no child and no animal can reach it. It is not used for food or drink again. Nothing is heated in it, and it is never closed."
+drinking-glass:
+  name: {en: "drinking glass", vi: "cốc thuỷ tinh"}
+  words: {en: ["drinking glass", "drinking glasses"], vi: ["cốc thuỷ tinh"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 2 pieces}
+  buy: {en: "the kitchen", vi: "nhà bếp"}
+  disposal: {en: "wash it with soap and put it back", vi: "rửa bằng xà phòng rồi cất lại"}
+  note: "A clear plastic cup comes first, and a glass is for a reader who has none. Only water, sugar and salt go into it, and sand is for the plastic cup. It stands on a flat table away from the edge, and nobody carries it with water in it. Cold water never goes into a warm glass, and no water in it is warmer than 50 °C. When it breaks, an adult picks up the pieces with thick gloves or a brush and no child helps. The label is as for the plastic cup."

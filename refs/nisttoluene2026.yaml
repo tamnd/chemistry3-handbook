@@ -1,0 +1,11 @@
+key: nisttoluene2026
+type: web
+title: "Toluene, phase change data"
+publisher: "National Institute of Standards and Technology, NIST Chemistry WebBook"
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C108883&Units=SI&Mask=4
+accessed: 2026-12-25
+open: true
+note: "Read: the constants 4.07827, 1343.943 and −53.773 of the equation for the vapour pressure in bar and kelvin, from 308.52 to 384.66 K, which the page calculated from the data of Williamham, Taylor and others of 1945, and the heat of boiling at 25 °C, 37 ± 3 kJ/mol, a mean of nine values. The paper of 1945 was not opened."
+uses:
+  T2/08: "The vapour pressure and the heat of boiling of toluene, for the lens, the square and the operating line."
