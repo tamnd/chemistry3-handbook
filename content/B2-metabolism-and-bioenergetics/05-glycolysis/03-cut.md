@@ -40,6 +40,7 @@ The standard value of the cut is +23.9 kJ/mol. This is the worst number of the w
 The red cell has 0.031 mmol/L of fructose 1,6-bisphosphate, 0.14 of the ketone and 0.019 of the aldehyde. *What is the constant $K'$ of the cut at 37 °C? Does the reaction run in the cell?*
 
 *Solution.* With $\Delta G'^\circ = -RT \ln K'$ we get
+<!-- chb:allow N007 the energy is given in the example, from the table that it cites; the volume names no table of its own -->
 $$ K' = \mathrm{e}^{-23.9/2.579} = 9.4 \times 10^{-5}. $$
 Two molecules come from one, so the constant has a unit behind it: $\qty{9.4e-5}{mol/L}$. In the cell the quotient is
 $$ Q = \frac{(1.4 \times 10^{-4}) \times (1.9 \times 10^{-5})}{3.1 \times 10^{-5}} = \qty{8.6e-5}{mol/L}. $$

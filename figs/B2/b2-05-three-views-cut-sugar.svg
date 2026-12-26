@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b2-05-three-views-cut-sugar from figs/B2/b2-05-scenes.py, function three_views; fig:gly-three-views -->
-<metadata id="m3-figure">{"name": "b2-05-three-views-cut-sugar", "source": "figs/B2/b2-05-scenes.py", "function": "three_views", "labels": ["fig:gly-three-views"], "sha256": "8811795ab847ad953bc79212904f717a6cbb24af817534e0bf963ac352dffd00", "kind": "three-views", "alt": "Three fields. Left: round red cells with a pale middle in a drop. Middle: a chain of six carbon atoms, and under it two chains of three. Right: a stairway of the Gibbs energy that goes down with three deep steps."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-three-views-cut-sugar", "source": "figs/B2/b2-05-scenes.py", "function": "three_views", "labels": ["fig:gly-three-views"], "sha256": "39f8291738a87e8728797953c00dcd76d8371b68568fa8341b81a8704e80ec5d", "kind": "three-views", "alt": "Three fields. Left: round red cells with a pale middle in a drop. Middle: a chain of six carbon atoms, and under it two chains of three. Right: a stairway of the Gibbs energy that goes down with three deep steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

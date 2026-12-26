@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-05-phosphate-keeps-it-in from figs/B2/b2-05-scenes.py, function keeps_in; fig:gly-keeps-it-in -->
-<metadata id="m3-figure">{"name": "b2-05-phosphate-keeps-it-in", "source": "figs/B2/b2-05-scenes.py", "function": "keeps_in", "labels": ["fig:gly-keeps-it-in"], "sha256": "8811795ab847ad953bc79212904f717a6cbb24af817534e0bf963ac352dffd00", "kind": "particles", "alt": "Two cells side by side, each with a door in its wall. Left: glucose, drawn as hexagons, goes through the door in both directions. Right: inside the cell each hexagon has a purple phosphate disc with two minus signs, and an arrow to the door is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-phosphate-keeps-it-in", "source": "figs/B2/b2-05-scenes.py", "function": "keeps_in", "labels": ["fig:gly-keeps-it-in"], "sha256": "39f8291738a87e8728797953c00dcd76d8371b68568fa8341b81a8704e80ec5d", "kind": "particles", "alt": "Two cells side by side, each with a door in its wall. Left: glucose, drawn as hexagons, goes through the door in both directions. Right: inside the cell each hexagon has a purple phosphate disc with two minus signs, and an arrow to the door is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

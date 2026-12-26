@@ -49,10 +49,18 @@ title: Solutions
 ## First steps
 
 ::: answer exr:gly-job-of-a-step
+*(a)* Step 4. *(b)* Step 2. *(c)* Step 6. *(d)* Step 9. *(e)* Step 1.
+:::
+
+::: solution exr:gly-job-of-a-step
 *(a)* Step 4, the cut. Two halves can go the same way. *(b)* Step 2: the C=O moves to carbon 2. *(c)* Step 6. This is the phosphate from which the gain comes. *(d)* Step 9. The phosphate now sits on a locked enol. *(e)* Step 1. The ATP is not gone but lent: its phosphate comes back in step 10. And the sugar stays in the cell.
 :::
 
 ::: answer exr:gly-where-is-carbon-two
+*(a)* The piece from the upper half has it, on the middle carbon with the OH. *(b)* At the C=O. *(c)* One half. *(d)* No.
+:::
+
+::: solution exr:gly-where-is-carbon-two
 *(a)* The drawing from the lower half has the numbers 4, 5, 6 from the top, with no mark. The one from the upper half has 3, 2, 1. The mark is on the middle carbon, and an OH and an H hang on it.
 
 *(b)* In the middle, at the C=O.
@@ -63,6 +71,10 @@ title: Solutions
 :::
 
 ::: answer exr:gly-step-seven
+*(a)* +0.1 kJ/mol. *(b)* −0.9 kJ/mol. *(c)* The sign lies within the doubt of one digit.
+:::
+
+::: solution exr:gly-step-seven
 *(a)* $Q = (0.12 \times 1.85)/(0.001 \times 0.14) = 1586$, and $\ln Q = 7.37$. So $\Delta G = -18.9 + 2.579 \times 7.37 = +0.1$ kJ/mol.
 
 *(b)* $Q = 1057$, and $\Delta G = -18.9 + 17.96 = -0.9$ kJ/mol.
@@ -71,6 +83,10 @@ title: Solutions
 :::
 
 ::: answer exr:gly-net-equation
+*(a)* Six hydrogen atoms and two minus charges. *(b)* Four protons. *(c)* Yes, two protons are left.
+:::
+
+::: solution exr:gly-net-equation
 *(a)* Two pyruvate ions have $\ce{C6H6O6^2-}$. Six hydrogen atoms are missing, and there are two minus charges on the right and none on the left.
 
 *(b)* The two NADH hold two hydrogen atoms that NAD⁺ did not have. So four more must be there as protons:
@@ -83,6 +99,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 ## Two ideas at once
 
 ::: answer exr:gly-arrows-with-an-error
+*(a)* Arrow 3. *(b)* Five bonds, one too many. *(c)* From the bond between carbon 3 and carbon 4 to the place between carbon 2 and carbon 3. The oxygen of carbon 2 ends with the minus charge. *(d)* One colour fades, two come, and then all three stay.
+:::
+
+::: solution exr:gly-arrows-with-an-error
 *(a)* Arrow 3. It begins at the C=O of carbon 2 and goes to the bond between carbon 3 and carbon 4. It claims that the oxygen gives its electrons to the chain.
 
 *(b)* Carbon 3 would have five: two to carbon 4, and one each to carbon 2, to oxygen and to hydrogen. A carbon atom has room for four. No bond of the chain has opened, so there is no cut either.
@@ -93,6 +113,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 :::
 
 ::: answer exr:gly-fructose-comes-in
+*(a)* All three. *(b)* Two paid, four made. *(c)* Nothing was put on carbon 6. *(d)* Step 3 cannot stop this sugar.
+:::
+
+::: solution exr:gly-fructose-comes-in
 *(a)* It passes by all three. The first phosphate comes on in another reaction, and the C=O is on carbon 2 from the start, so nothing has to move. The way ends at the two trioses, below the cut of glucose.
 
 *(b)* Two are paid, one for fructose and one for glyceraldehyde. Four are made. The gain is two, as for glucose.
@@ -103,6 +127,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 :::
 
 ::: answer exr:gly-share-cut
+*(b)* 0.0097. *(c)* 0.990. *(d)* 0.19 mmol/L.
+:::
+
+::: solution exr:gly-share-cut
 *(a)* Of $c$ the part $cx$ is cut. There is $c(1 - x)$ left, and of each piece there is $cx$. So $K' = (cx)^2/\bigl(c(1 - x)\bigr) = cx^2/(1 - x)$.
 
 *(b)* $x \approx \sqrt{9.4 \times 10^{-5}} = 0.0097$, about one in a hundred.
@@ -113,6 +141,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 :::
 
 ::: answer exr:gly-another-cell
+*(a)* −20.9, −1.9, −15.2, +4.3 and −1.2 kJ/mol. *(b)* Step 4, by a factor of 5.3. *(c)* The ketone.
+:::
+
+::: solution exr:gly-another-cell
 *(a)* Step 1: $Q = 0.20$ and −20.9 kJ/mol. Step 2: $Q = 0.25$ and −1.9. Step 3: $Q = 0.67$ and −15.2. Step 4: $Q = 5.0 \times 10^{-4}$ mol/L and **+4.3**. Step 5: $Q = 0.033$ and −1.2.
 
 *(b)* Step 4, the cut. Its quotient is too large by $\mathrm{e}^{4.3/2.579} = 5.3$, at the least.
@@ -121,6 +153,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 :::
 
 ::: answer exr:gly-heavy-oxygen
+*(a)* A heavy one. *(b)* The bond between phosphorus and the bridge. Three come into ATP, and the last one is in the acid group. *(c)* In the COO⁻ group. *(d)* All four in ATP.
+:::
+
+::: solution exr:gly-heavy-oxygen
 *(a)* A heavy one. An oxygen of the free phosphate attacks the carbon, and it stays there as the bridge. The other three sit on the phosphorus.
 
 *(b)* The bond between the phosphorus and the bridge. The new ATP has the phosphorus with its three heavy oxygen atoms. The bridge stays behind and is now one of the two oxygen atoms of the acid group.
@@ -131,6 +167,10 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 :::
 
 ::: answer exr:gly-handle-not-wasted
+*(a)* The charge is −2 on both sides. *(b)* Three, for only step 3 is paid. *(c)* One ATP. *(d)* The unit, three ADP, three phosphates and two NAD⁺ give two pyruvate ions, three ATP, two NADH, one proton and two water.
+:::
+
+::: solution exr:gly-handle-not-wasted
 *(a)* $\ce{C6H10O5} + \ce{HPO4^2-} \to \ce{C6H11O6PO3^2-}$. The charge is −2 on both sides. There are 6 carbon, 11 hydrogen and 9 oxygen atoms on both sides.
 
 *(b)* Three. Four are made, and only the one of step 3 is paid. The handle on carbon 6 came from a free phosphate.
@@ -143,6 +183,10 @@ The charge is $-9 - 6 + 2 = -13$ on the left and $-2 - 12 + 1 = -13$ on the righ
 :::
 
 ::: answer exr:gly-glycerol
+*(a)* One paid, two made. *(b)* Two, and one half of a glucose loads one. *(c)* Two protons and one water are on the right, and the charge is −3 on both sides. *(d)* There are two trays to empty for each pyruvate, and not one.
+:::
+
+::: solution exr:gly-glycerol
 *(a)* One is paid, and two are made, in steps 7 and 10. The gain is one.
 
 *(b)* Two: one on the way to the ketone and one in step 6. One half of a glucose loads one. Glycerol has two hydrogen atoms more than a triose, so it has two more electrons to give.
@@ -155,6 +199,10 @@ The charge is $-3 - 2 + 2 = -3$ on the left and $-1 - 4 + 2 = -3$ on the right.
 :::
 
 ::: answer exr:gly-closed-door
+*(a)* Step 6. *(b)* −1.1 kJ/mol, so it can. *(c)* Full trays stop step 6 too. Measure the ratio of NAD⁺ to NADH.
+:::
+
+::: solution exr:gly-closed-door
 *(a)* Step 6. All substances before it have become more, and all behind it have become less. The border lies between glyceraldehyde 3-phosphate and 1,3-bisphosphoglycerate.
 
 *(b)* $Q = (1.0 \times 10^{-3} \times 5.0 \times 10^{-5})/(8.0 \times 10^{-4}) = 6.3 \times 10^{-5}$ mol/L. So $\Delta G = 23.9 + 2.579 \ln(6.3 \times 10^{-5}) = -1.1$ kJ/mol. It can still run forward. It runs only as fast as the pieces are used, and nobody uses them now.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b2-05-lab-carbon-cards from figs/B2/b2-05-chains.py, function cards; fig:gly-lab-cards -->
-<metadata id="m3-figure">{"name": "b2-05-lab-carbon-cards", "source": "figs/B2/b2-05-chains.py", "function": "cards", "labels": ["fig:gly-lab-cards"], "sha256": "d57199c4037d5cee4ed66d27354d094255dc4bf019c86fa6df8de69e33befa54", "kind": "drawing", "alt": "Left a table with six cards in a column, numbered 1 to 6, a slip with C=O beside card 1, a sheet ATP with two P discs, two free P discs, a sheet ADP, two empty trays and four e discs. Right an empty page with rows for the steps 1 and 2, 3 to 5, 6, 7 and 8, 9 and 10, and four columns."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-lab-carbon-cards", "source": "figs/B2/b2-05-chains.py", "function": "cards", "labels": ["fig:gly-lab-cards"], "sha256": "800101124524e7e2e39b78fe67210ddb874a643e3370aec4035ed068889db561", "kind": "drawing", "alt": "Left a table with six cards in a column, numbered 1 to 6, a slip with C=O beside card 1, a sheet ATP with two P discs, two free P discs, a sheet ADP, two empty trays and four e discs. Right an empty page with rows for the steps 1 and 2, 3 to 5, 6, 7 and 8, 9 and 10, and four columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

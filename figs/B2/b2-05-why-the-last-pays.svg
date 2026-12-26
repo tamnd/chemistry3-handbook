@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-05-why-the-last-pays from figs/B2/b2-05-energy.py, function last_pays; fig:gly-last-pays -->
-<metadata id="m3-figure">{"name": "b2-05-why-the-last-pays", "source": "figs/B2/b2-05-energy.py", "function": "last_pays", "labels": ["fig:gly-last-pays"], "sha256": "eac49764f75fd1715869bbe1d514fa9538bf1cb88c2e5331596b10f447193ff7", "kind": "energy-profile", "alt": "Three levels that go down to the right. Phosphoenolpyruvate at the top. After a fall of 13.8 kilojoules per mole the free enol with a phosphate. After a fall of 48.1 the ketone, pyruvate. A bar at the right shows the whole fall of 61.9, and beside it a shorter bar of 30.5 for one ATP."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-why-the-last-pays", "source": "figs/B2/b2-05-energy.py", "function": "last_pays", "labels": ["fig:gly-last-pays"], "sha256": "fadc61e57063d644e81c4228f7c36fd05ac9f63695cc51f3d3fb11d93ede8922", "kind": "energy-profile", "alt": "Three levels that go down to the right. Phosphoenolpyruvate at the top. After a fall of 13.8 kilojoules per mole the free enol with a phosphate. After a fall of 48.1 the ketone, pyruvate. A bar at the right shows the whole fall of 61.9, and beside it a shorter bar of 30.5 for one ATP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

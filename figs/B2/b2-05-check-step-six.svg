@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.83pt" height="176.47pt" viewBox="0 0 347.83 176.47">
 <!-- figure b2-05-check-step-six from figs/B2/b2-05-energy.py, function check_six; fig:gly-check-six -->
-<metadata id="m3-figure">{"name": "b2-05-check-step-six", "source": "figs/B2/b2-05-energy.py", "function": "check_six", "labels": ["fig:gly-check-six"], "sha256": "eac49764f75fd1715869bbe1d514fa9538bf1cb88c2e5331596b10f447193ff7", "kind": "graph", "alt": "Gas that has come against time, an invented curve. It rises fast, bends over and becomes nearly flat. At an arrow something is added, and the curve rises fast again and bends over later."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-check-step-six", "source": "figs/B2/b2-05-energy.py", "function": "check_six", "labels": ["fig:gly-check-six"], "sha256": "fadc61e57063d644e81c4228f7c36fd05ac9f63695cc51f3d3fb11d93ede8922", "kind": "graph", "alt": "Gas that has come against time, an invented curve. It rises fast, bends over and becomes nearly flat. At an arrow something is added, and the curve rises fast again and bends over later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

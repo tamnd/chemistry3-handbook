@@ -18,7 +18,7 @@ Take half an hour. You need another person, and one of you is an adult. You need
 
 - **Scissors:** a child cuts only beside an adult. Put the scissors away before you begin to play.
 - **Small parts:** there are 8 paper discs. A small child or an animal could choke on one. No child under six years and no animal is in the room until all is put away.
-- **Count** the discs before and after. If one is missing, look on the floor.
+- *Count* the discs before and after. If one is missing, look on the floor.
 - **Eyes:** paper needs no safety glasses. Nothing here can splash or spring.
 - **Throw away:** the paper goes to the paper recycling.
 - **If somebody chokes or cannot breathe,** call the emergency number of your country at once. If somebody has swallowed something and you are not sure, call the poison centre (@sec:b2-first-aid).
@@ -32,22 +32,22 @@ Take half an hour. You need another person, and one of you is an adult. You need
 - Two slips of paper. Write C=O on the front of each, and COO⁻ on the back.
 - Two larger sheets for the trays of NAD⁺, and one sheet with the word ADP.
 
-Lay the cards in a column, with 1 at the top. One slip lies beside card 1, with C=O up. Two of the P discs lie on a sheet with the word ATP. The other two lie free on the table, for they are in the water. The e discs wait beside you.
+Lay the cards in a column, with 1 at the top. One slip lies beside card 1, with C=O up. Two of the P discs lie on a sheet with the word ATP. The other two lie free on the table, for they swim free in the cell. The e discs wait beside you.
 
 **Play the steps.** After each one fill a row of the table in @fig:gly-lab-cards.
 
-1. A P disc goes from ATP to card 6.
+1. One P goes from ATP to card 6.
 2. The slip moves from card 1 to card 2.
-3. The second P disc goes from ATP to card 1.
+3. The second P goes from ATP to card 1.
 4. Push the column apart between card 3 and card 4. The second slip comes to card 4, with C=O up.
 5. Turn the upper half round, so that card 3 is at the top and card 1 at the bottom. Its slip moves from card 2 to card 3. Lay the two halves side by side. They must look alike now.
-6. In each half: two e discs go to a tray, a free P disc comes to the top card, and the slip is turned to COO⁻.
-7. In each half: the P disc of the top card goes to ADP.
-8. In each half: the other P disc moves from the bottom card to the middle one.
-9. In each half: one water leaves. Make a stroke on paper for it.
-10. In each half: the P disc goes to ADP.
+6. In each half: two e discs go to a tray, a free P comes to the top card, and the slip is turned to COO⁻.
+7. In each half: the P of the top card goes to ADP.
+8. In each half: the other P moves from the bottom card to the middle one.
+9. In each half: one H₂O leaves. Make a stroke on paper for it.
+10. In each half: the P goes to ADP.
 
-**Read the two halves** from the top to the bottom. The top is $\ce{COO-}$, the middle is C=O, and the bottom is $\ce{CH3}$.
+*Read the two halves* from the top to the bottom. The top is $\ce{COO-}$, the middle is C=O, and the bottom is $\ce{CH3}$.
 
 ::::
 

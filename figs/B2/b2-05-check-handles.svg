@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.72pt" height="118.87pt" viewBox="0 0 339.72 118.87">
 <!-- figure b2-05-check-handles from figs/B2/b2-05-chains.py, function check_handles; fig:gly-check-handles -->
-<metadata id="m3-figure">{"name": "b2-05-check-handles", "source": "figs/B2/b2-05-chains.py", "function": "check_handles", "labels": ["fig:gly-check-handles"], "sha256": "b21983b4a554ab5edca2fcf2ac34745362a6c2cc685cb32d1de8e18b613e1a3a", "kind": "structure", "alt": "Two chains of five carbon atoms with an arrow between them. Before, the C=O is on carbon 1. After, the C=O is on carbon 2 and carbon 1 carries an OH."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-check-handles", "source": "figs/B2/b2-05-chains.py", "function": "check_handles", "labels": ["fig:gly-check-handles"], "sha256": "800101124524e7e2e39b78fe67210ddb874a643e3370aec4035ed068889db561", "kind": "structure", "alt": "Two chains of five carbon atoms with an arrow between them. Before, the C=O is on carbon 1. After, the C=O is on carbon 2 and carbon 1 carries an OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

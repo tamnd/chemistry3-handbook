@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure b2-05-arrows-step-one from figs/B2/b2-05-arrows.py, function step_one; fig:gly-arrows-one -->
-<metadata id="m3-figure">{"name": "b2-05-arrows-step-one", "source": "figs/B2/b2-05-arrows.py", "function": "step_one", "labels": ["fig:gly-arrows-one"], "sha256": "7017e2dee4526ca049eec96767ab7ec4b265378b23a80160e094782799b7e084", "kind": "mechanism", "alt": "Above, carbon 6 with O and H, a base B, a purple disc for the last phosphate group and an O that binds it to ADP. Three arrows: from B to H, from the bond O to H to the purple disc, from the bond between the disc and the O of ADP to this O. Below, the purple disc sits on the O of carbon 6, B has the H, and the O of ADP has a minus charge."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-arrows-step-one", "source": "figs/B2/b2-05-arrows.py", "function": "step_one", "labels": ["fig:gly-arrows-one"], "sha256": "3ccdd6530b610ab398a6864b5e620911ad301563ce011adbf801ce29677f1444", "kind": "mechanism", "alt": "Above, carbon 6 with O and H, a base B, a purple disc for the last phosphate group and an O that binds it to ADP. Three arrows: from B to H, from the bond O to H to the purple disc, from the bond between the disc and the O of ADP to this O. Below, the purple disc sits on the O of carbon 6, B has the H, and the O of ADP has a minus charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,16 +82,16 @@
 </g>
 </defs>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 74.04 -54.06 L 55.79 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 78.6 -49.49 L 78.6 -33.14 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 144.88 -54.06 L 165.29 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 192.64 -54.06 L 174.42 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 78.6 -33.14 L 78.6 -49.49 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 165.29 -54.06 L 144.88 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 174.42 -54.06 L 192.64 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#e5e7eb" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 55.79 -54.06 C 55.79 -51.1 53.39 -48.7 50.43 -48.7 C 47.47 -48.7 45.07 -51.1 45.07 -54.06 C 45.07 -57.02 47.47 -59.42 50.43 -59.42 C 53.39 -59.42 55.79 -57.02 55.79 -54.06 Z M 55.79 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#86198f" stroke-width="0.797" stroke="#86198f" stroke-miterlimit="10" d="M 144.88 -54.06 C 144.88 -51.54 142.84 -49.49 140.32 -49.49 C 137.8 -49.49 135.75 -51.54 135.75 -54.06 C 135.75 -56.58 137.8 -58.62 140.32 -58.62 C 142.84 -58.62 144.88 -56.58 144.88 -54.06 Z M 144.88 -54.06 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#be123c" stroke-width="0.1" stroke="#be123c" stroke-miterlimit="10" d="M 48.28 -22 C 48.28 -21.56 47.92 -21.2 47.48 -21.2 C 47.04 -21.2 46.69 -21.56 46.69 -22 C 46.69 -22.44 47.04 -22.79 47.48 -22.79 C 47.92 -22.79 48.28 -22.44 48.28 -22 Z M 48.28 -22 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#be123c" stroke-width="0.1" stroke="#be123c" stroke-miterlimit="10" d="M 48.28 -19.05 C 48.28 -18.61 47.92 -18.26 47.48 -18.26 C 47.04 -18.26 46.69 -18.61 46.69 -19.05 C 46.69 -19.49 47.04 -19.84 47.48 -19.84 C 47.92 -19.84 48.28 -19.49 48.28 -19.05 Z M 48.28 -19.05 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#f0e3f2" stroke-width="0.996" stroke="#86198f" stroke-miterlimit="10" d="M 215.46 -61.31 L 216.14 -61.23 L 216.79 -60.94 L 217.36 -60.52 L 217.79 -59.98 L 218.05 -59.33 L 218.16 -58.62 L 218.16 -49.49 L 218.05 -48.81 L 217.79 -48.16 L 217.36 -47.6 L 216.79 -47.17 L 216.14 -46.91 L 215.46 -46.83 L 194 -46.83 L 193.3 -46.91 L 192.64 -47.17 L 192.11 -47.6 L 191.68 -48.16 L 191.4 -48.81 L 191.31 -49.49 L 191.31 -58.62 L 191.4 -59.33 L 191.68 -59.98 L 192.11 -60.52 L 192.64 -60.94 L 193.3 -61.23 L 194 -61.31 Z M 215.46 -61.31 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 74.04 -126.51 L 55.79 -126.51 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
-<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 192.64 -126.51 L 174.42 -126.51 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 174.42 -126.51 L 192.64 -126.51 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 55.25 -92.98 L 45.61 -92.98 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 83.17 -126.51 L 102.22 -126.51 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>
 <path fill="#e5e7eb" stroke-width="0.996" stroke="#1f2937" stroke-miterlimit="10" d="M 55.79 -126.51 C 55.79 -123.55 53.39 -121.15 50.43 -121.15 C 47.47 -121.15 45.07 -123.55 45.07 -126.51 C 45.07 -129.47 47.47 -131.87 50.43 -131.87 C 53.39 -131.87 55.79 -129.47 55.79 -126.51 Z M 55.79 -126.51 " transform="matrix(0.997, 0, 0, -0.997, -7.295, 2.548)"/>

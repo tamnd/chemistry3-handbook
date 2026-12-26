@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure b2-05-two-trioses-one-door from figs/B2/b2-05-chains.py, function one_door; fig:gly-one-door -->
-<metadata id="m3-figure">{"name": "b2-05-two-trioses-one-door", "source": "figs/B2/b2-05-chains.py", "function": "one_door", "labels": ["fig:gly-one-door"], "sha256": "b21983b4a554ab5edca2fcf2ac34745362a6c2cc685cb32d1de8e18b613e1a3a", "kind": "structure", "alt": "Four chains of three. The ketone with carbon 3 at the top, 2 and 1 with its phosphate; a double arrow with the number 5 to the aldehyde with the same numbers; beside it the aldehyde 4, 5, 6 of the lower half; after an equals sign one chain with the double numbers 3 and 4, 2 and 5, 1 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-two-trioses-one-door", "source": "figs/B2/b2-05-chains.py", "function": "one_door", "labels": ["fig:gly-one-door"], "sha256": "800101124524e7e2e39b78fe67210ddb874a643e3370aec4035ed068889db561", "kind": "structure", "alt": "Four chains of three. The ketone with carbon 3 at the top, 2 and 1 with its phosphate; a double arrow with the number 5 to the aldehyde with the same numbers; beside it the aldehyde 4, 5, 6 of the lower half; after an equals sign one chain with the double numbers 3 and 4, 2 and 5, 1 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

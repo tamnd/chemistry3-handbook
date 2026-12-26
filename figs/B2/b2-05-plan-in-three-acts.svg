@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b2-05-plan-in-three-acts from figs/B2/b2-05-chains.py, function acts; fig:gly-acts -->
-<metadata id="m3-figure">{"name": "b2-05-plan-in-three-acts", "source": "figs/B2/b2-05-chains.py", "function": "acts", "labels": ["fig:gly-acts"], "sha256": "d57199c4037d5cee4ed66d27354d094255dc4bf019c86fa6df8de69e33befa54", "kind": "drawing", "alt": "Three fields from left to right. Put on handles: a chain of six black discs gets a purple disc at each end, from two ATP. Cut: two chains of three with one purple disc each. Collect: each chain of three takes one more purple disc from the water, then four purple discs go to four ADP, and two loaded trays stand below."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-plan-in-three-acts", "source": "figs/B2/b2-05-chains.py", "function": "acts", "labels": ["fig:gly-acts"], "sha256": "800101124524e7e2e39b78fe67210ddb874a643e3370aec4035ed068889db561", "kind": "drawing", "alt": "Three fields from left to right. Put on handles: a chain of six black discs gets a purple disc at each end, from two ATP. Cut: two chains of three with one purple disc each. Collect: each chain of three takes one more purple disc from the water, then four purple discs go to four ADP, and two loaded trays stand below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

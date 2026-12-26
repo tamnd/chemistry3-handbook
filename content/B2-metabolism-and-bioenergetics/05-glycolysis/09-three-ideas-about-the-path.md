@@ -17,7 +17,7 @@ Four counted, two forgotten. *Left:* only the last act is on the page. *Right:* 
 ::: misconception mis:gly-each-negative (Each step needs a negative standard value)
 The cut has +23.9 kJ/mol. A friend says: "Then an ATP must push it." Look at the list of steps. Is there an ATP in step 4? What pushes it?
 
-Nothing pushes it. The standard value speaks about 1 mol/L of everything, and no cell looks like that. In the red cell the pieces are so thin that they seldom meet, and the value is a little below zero. A study with surveys and interviews says it in general: for biochemistry students have to go beyond standard energy changes and closed systems [@wolfson2014]. Ask of each number: at which concentrations? Then go back to @ex:gly-the-cut.
+Nothing pushes it. The standard value speaks about 1 mol/L of everything, and no cell looks like that. In the red cell the pieces are so thin that they seldom meet, and the value is a little below zero. A study with surveys and interviews says it in general: for biochemistry students have to go beyond standard energy changes and closed systems [@wolfson2014]. Ask of each number: at which concentrations? Then go back to @ex:gly-the-cut, and to the stairs in @sec:gly-add-the-steps.
 :::
 
 ::: misconception mis:gly-only-without-air (Glycolysis is only for cells without oxygen)
