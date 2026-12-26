@@ -1,7 +1,7 @@
 ---
 title: Gần như bằng nhau
 source: content/F5-programming-and-data-for-chemists/02-tests/02-nearly-the-same.md
-source_hash: ca8dfeae
+source_hash: 0689b551
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Sau một nghìn bước, tổng nhỏ hơn giá trị thật $1{,}4 \times 10^{
 Vậy chúng ta thôi hỏi hai số có bằng nhau không. Chúng ta hỏi chúng có gần nhau không.
 
 ::: definition def:tst-near (Gần) {lean="none: một định nghĩa, không có gì để chứng minh"}
-Số nhận được *got* gần số mong muốn *want*, nếu $|got - want| \le s \times |want|$. Số $s$ là một tỉ lệ, và nó tên là **dung sai** tương đối: phần chênh lệch mà bạn chấp nhận. Bạn định nó trước khi nhìn câu trả lời.
+Số nhận được *got* gần số mong muốn *want*, nếu $|\text{got} - \text{want}| \le s \times |\text{want}|$. Số $s$ là một tỉ lệ, và nó tên là **dung sai** tương đối: phần chênh lệch mà bạn chấp nhận. Bạn định nó trước khi nhìn câu trả lời.
 :::
 
 Trong Go, đó là một dòng. Hàm `math.Abs` cho một số bỏ dấu, tức là giá trị tuyệt đối:

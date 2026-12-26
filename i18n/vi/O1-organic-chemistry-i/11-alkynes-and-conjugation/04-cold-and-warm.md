@@ -1,7 +1,7 @@
 ---
 title: Lạnh và ấm
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/04-cold-and-warm.md
-source_hash: 87f8a88a
+source_hash: 9851c200
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,15 +20,15 @@ Các số ấy đếm dọc theo dãy bốn nguyên tử, và chúng không ph�
 
 ## Hai câu trả lời từ một bình {#sec:cjg-two-answers}
 
-Bạn đã đoán gì cho cái bình được làm ấm? @fig:cjg-cold-and-warm có các phần lấy từ hai giáo trình mở. Ta gọi chúng là cuốn thứ nhất [@mcmurry2023g; @mcmurry2023h] và cuốn thứ hai [@libretextswade2026].
+Bạn đã đoán gì cho cái bình được làm ấm? @fig:cjg-cold-and-warm có các phần lấy từ hai giáo trình. Cuốn thứ nhất là của Elsheimer. Chúng tôi không mở cuốn ấy. Các con số của nó nằm trong một hình vẽ ở Wikimedia Commons, và một bài của Wikipedia nêu tên cuốn sách cho các số đó [@commonsbutadiene2026; @wikipediakinetic2026]. Cuốn thứ hai là một bản đồ mở của giáo trình Wade [@libretextswade2026].
 
 ::: figure fig:cjg-cold-and-warm {fig=o1-11-cold-and-warm width=1}
-Phần của sản phẩm gần và sản phẩm xa, tính bằng phần trăm, ở bốn nhiệt độ. M là cuốn thứ nhất và W là cuốn thứ hai.
+Phần của sản phẩm gần và sản phẩm xa, tính bằng phần trăm, ở bốn nhiệt độ. E là cuốn thứ nhất và W là cuốn thứ hai.
 :::
 
-Ở 0 °C, phần lớn các phân tử là sản phẩm gần. Ở 40 °C, phần lớn là sản phẩm xa. Tỉ số đảo ngược. Và cuốn thứ nhất kể đúng thí nghiệm mà bạn vừa được hỏi: hỗn hợp làm ở 0 °C được đưa lên 40 °C khi hydrogen bromide vẫn còn trong đó. Nó biến thành hỗn hợp của 40 °C, 15 và 85.
+Ở 0 °C, phần lớn các phân tử là sản phẩm gần. Ở 40 °C, phần lớn là sản phẩm xa. Tỉ số đảo ngược. Còn cái bình mà bạn vừa được hỏi, được đổ đầy lúc lạnh rồi làm ấm, thì sao? Các phân tử của nó không giữ nguyên. Bài giảng của Đại học Alberta nói điều đó: khi ấm, 3-bromobut-1-ene có thể trở lại thành cation rồi thành 1-bromobut-2-ene [@albertadienes2013]. Vậy cái bình này tiến về phía hỗn hợp của 40 °C, 15 và 85.
 
-Hai cuốn sách không khớp nhau ở 0 °C. Một cuốn nói 71 và 29, cuốn kia nói 60 và 40. Không cuốn nào nêu tên bài báo mà các con số của nó đến từ đó. Phản ứng cộng này đã được Kharasch và các cộng sự đo năm 1936 [@kharasch1936], nhưng bài báo ấy không mở và chúng tôi không đọc được. Vì vậy hãy coi các con số ở 0 °C chỉ đúng đến khoảng 10 phần trong 100. Còn việc tỉ số đảo ngược thì không có gì phải nghi ngờ.
+Hai cuốn sách không khớp nhau ở 0 °C. Một cuốn nói 71 và 29, cuốn kia nói 60 và 40. Cả hình vẽ lẫn trang của cuốn thứ hai đều không nêu tên bài báo mà các con số đến từ đó. Phản ứng cộng này đã được Kharasch và các cộng sự đo năm 1936 [@kharasch1936], nhưng bài báo ấy không mở và chúng tôi không đọc được. Vì vậy hãy coi các con số ở 0 °C chỉ đúng đến khoảng 10 phần trong 100. Còn việc tỉ số đảo ngược thì không có gì phải nghi ngờ.
 
 Chính sự thay đổi trong cái bình đứng yên làm lộ bí mật. Nếu nhiệt độ chỉ làm cho ion bromide chọn khác đi, thì các phân tử đã xong trong lúc lạnh phải giữ nguyên. Chúng không giữ nguyên. Vậy phải có một lối quay về. Một phân tử của sản phẩm gần có thể mất lại ion bromide của mình, và khi đó lại có đúng cation ấy, với đúng hai chỗ nghèo ấy. Nó được thử lần thứ hai, rồi lần thứ ba.
 

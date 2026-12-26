@@ -9,3 +9,4 @@ open: true
 note: "P -1, 100 K. It takes the places of the atoms from A. J. Churchard, M. K. Cyrański and W. Grochala, Acta Crystallographica C 66, 2010, pages m263 to m265, doi:10.1107/S0108270110031598."
 uses:
   I2/02: "Four nitrogen atoms in one ring round nickel: distances and angles."
+  I2/11: "Cyclam on nickel, with its rings of five and six."

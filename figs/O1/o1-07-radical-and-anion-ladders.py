@@ -6,13 +6,13 @@ from chb.figlib import FULL, figure, levels
 
 RADICAL = {"methyl": 439, "primary": 423, "secondary": 413, "tertiary": 404, "benzyl": 376, "allyl": 372}
 CATION = {"methyl": 1388, "primary": 1206, "allyl": 1156, "secondary": 1124, "benzyl": 1075, "tertiary": 1050}
-ANION = (("methane, sp³", 60), ("ethene, sp²", 44), ("ethyne, sp", 25), ("beside C=O", 19.3))
+ANION = (("methane, sp³", 56), ("ethene, sp²", 44), ("ethyne, sp", 25), ("beside C=O", 19.3))
 assert RADICAL["methyl"] - RADICAL["tertiary"] == 35 and CATION["methyl"] - CATION["tertiary"] == 338
 
 
 @figure("o1-07-radical-and-anion-ladders", size=(FULL, 3.3), kind="graph",
         alt="Left: two columns on one scale of kilojoule per mole below methyl. The radicals lie close together, from 0 to 67 below. The cations spread from 0 to 338 below. "
-            "Right: four carbanions by the pKa of their C H bond: methane 60, ethene 44, ethyne 25, and beside a C O group 19.3.")
+            "Right: four carbanions by the pKa of their C H bond: methane 56, ethene 44, ethyne 25, and beside a C O group 19.3.")
 def ladders(c):
     page(c, FULL, 3.3)
     top = 7.0

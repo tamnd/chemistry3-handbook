@@ -1,0 +1,7 @@
+piece,from,to,who,observation,against_line,against_branch,against_circle
+A,1937,1937,Martius and Knoop,citrate turns into 2-oxoglutarate,0,0,0
+B,1936,1936,Stare and Baumann,a little of a four-carbon acid makes tissue take up several times the oxygen that burns the acid,1,0,0
+C,1906,1920,Thunberg; Batelli and Stern,"of more than 60 substances a few burn fast, among them five acids",0,0,0
+D,1937,1937,Krebs and Johnson,tissue makes citrate when oxaloacetate is added,0,1,0
+E,1937,1937,Krebs and Johnson,a little citrate does the same as a little succinate,1,0,0
+F,1936,1936,Stare and Baumann,the four-carbon acid that was added is found again afterwards,1,0,0

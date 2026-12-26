@@ -1,0 +1,11 @@
+key: wikipediahplc2026
+type: web
+title: "High-performance liquid chromatography"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/High-performance_liquid_chromatography
+accessed: 2026-12-25
+open: true
+note: "Read for the size of the columns and the grains, the pressure (up to about 600 atmospheres, and 1200 in newer systems) and the change of the mixture during a run."
+uses:
+  A3/09: "The size of the columns and grains, and the pressure."

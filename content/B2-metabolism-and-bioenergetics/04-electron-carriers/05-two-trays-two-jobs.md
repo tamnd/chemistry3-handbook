@@ -58,7 +58,7 @@ $$ \frac{[\text{NADPH}]}{[\text{NADP}^+]} = e^{\,2F \times 0.050/RT} = e^{\,2 \t
 3. The cell has 100 empty ones for each full one. What is $E$?
 :::
 
-::: figure fig:nad-check-real {fig=b2-04-check-real-potential width=0.9}
+::: figure fig:nad-check-real {fig=b2-04-check-real-potential width=0.97}
 For @chk:nad-real-potential. The potential of a carrier against the number of empty ones for each full one.
 :::
 

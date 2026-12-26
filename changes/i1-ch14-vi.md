@@ -1,3 +1,0 @@
-- Added: Chapter 14 of I1, "Elements in the world", in Vietnamese, with the Vietnamese labels of 38 figures. All chapters of I1 now have a Vietnamese text.
-- Changed: I1 Chapter 14, displayed equations write their numbers with `\qty`, and three moving figures use the Vietnamese words of the chapter. The values are the same.
-- Fixed: I1 Chapter 14, a solution named a seller of fertilizer where the question asks about a seller of batteries. The description of one picture put a place on the wrong side of the middle.

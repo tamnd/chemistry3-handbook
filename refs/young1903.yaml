@@ -8,3 +8,5 @@ url: https://archive.org/details/fractionaldistil00younuoft
 accessed: 2026-12-23
 open: true
 note: Page 5 has the place of the bulb of the thermometer, page 118 with Table 36 one distillation of 100 g of benzene with 100 g of toluene, page 150 the ratio of 2.5 for this pair, and page 152 the ratio of 1.33 for two pentanes. The book works with open flames and mercury, and nobody should copy that today.
+uses:
+  T2/08: "The factor of 2.5 for benzene and toluene, on page 150."

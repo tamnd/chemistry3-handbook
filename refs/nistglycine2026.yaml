@@ -1,0 +1,11 @@
+key: nistglycine2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Glycine"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C56406&Mask=2
+accessed: 2026-12-25
+open: true
+note: "The page has the mean of several measurements. The papers were not opened."
+uses:
+  B2/01: "The heat of burning of solid glycine, 975 kJ/mol with an uncertainty of 8."

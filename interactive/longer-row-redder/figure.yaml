@@ -1,0 +1,52 @@
+# P5, chapter 9. The line E = 1.913 eV + 8.603 eV/q through the measured chains of Kuhn (1949, Table I), and the free box with 2q electrons on a length of
+# 2q - 1 bonds of 0.123 nm. The colour is computed with one bell of 0.55 eV width at half height and the absorbance 1; a real band has steps. The still
+# picture is figs/P5/p5-09-longer-row-redder.py.
+inputs:
+  - key: row
+    label: {en: "Double bonds in one row", vi: "Số liên kết đôi trong một dãy"}
+    min: 2
+    max: 16
+    step: 1
+    start: 5
+readout:
+  - key: wave
+    label: {en: "Wavelength of the band, box with a gap", vi: "Bước sóng của dải, hộp có khe"}
+    unit: "nm"
+    digits: 0
+  - key: photon
+    label: {en: "Photon that is taken", vi: "Photon bị hấp thụ"}
+    unit: "eV"
+    digits: 2
+  - key: free
+    label: {en: "Wavelength from the free box", vi: "Bước sóng theo hộp tự do"}
+    unit: "nm"
+    digits: 0
+say:
+  none:
+    en: "The band is in the ultraviolet. No visible light is missing, or nearly none, and the solution has no colour."
+    vi: "Dải nằm ở vùng tử ngoại. Ánh sáng nhìn thấy không mất gì, hoặc gần như không mất gì, và dung dịch không có màu."
+  pale:
+    en: "The foot of the band reaches the violet. The solution is pale yellow."
+    vi: "Chân của dải chạm tới vùng tím. Dung dịch có màu vàng nhạt."
+  yellow:
+    en: "The band has come into the violet and blue. The solution is yellow."
+    vi: "Dải đã đi vào vùng tím và lam. Dung dịch có màu vàng."
+  orange:
+    en: "The band is in the blue and blue-green. The solution turns to orange. Each new double bond moves the band less than the one before."
+    vi: "Dải nằm ở vùng lam và lam lục. Dung dịch ngả sang màu cam. Mỗi liên kết đôi thêm vào dời dải ít hơn liên kết trước đó."
+  red:
+    en: "The band reaches the green. Violet comes back on its other side, and our bell with one hump makes a pink. A real band is wider, with several humps."
+    vi: "Dải chạm tới vùng lục. Ánh sáng tím trở lại ở phía bên kia, và đường chuông một đỉnh của ta cho màu hồng. Dải thật rộng hơn và có nhiều đỉnh."
+checks:
+  - in: {row: 5}
+    out: {wave: 341.215874064, photon: 3.6336, free: 367.321450417, say: none}
+  - in: {row: 2}
+    out: {wave: 199.507925014, photon: 6.2145, free: 89.78968788, say: none}
+  - in: {row: 7}
+    out: {wave: 394.602800764, photon: 3.142, free: 562.016935247, say: pale}
+  - in: {row: 9}
+    out: {wave: 432.168009295, photon: 2.868888889, free: 758.749116879, say: yellow}
+  - in: {row: 11}
+    out: {wave: 460.037171962, photon: 2.695090909, free: 956.455370893, say: orange}
+  - in: {row: 14}
+    out: {wave: 490.540850643, photon: 2.5275, free: 1253.959434183, say: red}

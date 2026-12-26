@@ -1,0 +1,46 @@
+# T2, chapter 8. The relative volatility is 2.5. Without a way back the feed is half and half, a half of it becomes vapour in each pot, and only the vapour goes on;
+# for one mole at the end the pots boil 1 + 2 + 4 + ... = 2^n - 1 moles. With a way back the first pot is so large that its liquid keeps 50 percent, and two of three
+# parts of the last vapour go back (R = 2), so the fire boils 3 moles for one. The still picture is figs/T2/t2-08-build-a-cascade.py.
+inputs:
+  - key: pots
+    label: {en: "Number of pots", vi: "Số nồi"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: back
+    label: {en: "Way back: 0 = closed, 1 = open", vi: "Đường về: 0 = đóng, 1 = mở"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: purity
+    label: {en: "A in the last vapour, in percent", vi: "Chất A trong hơi cuối cùng, tính bằng phần trăm"}
+    digits: 1
+  - key: bill
+    label: {en: "Moles that you boil for one mole of product", vi: "Số mol phải đun sôi để có một mol sản phẩm"}
+    digits: 0
+say:
+  one:
+    en: "One pot. Add a second one."
+    vi: "Một nồi. Hãy thêm nồi thứ hai."
+  chain:
+    en: "Purer, but each new pot doubles the bill, and all the leftovers stay in the pots."
+    vi: "Tinh khiết hơn, nhưng mỗi nồi mới làm chi phí tăng gấp đôi, và mọi phần còn lại nằm trong các nồi."
+  back:
+    en: "With the way back the bill stays at three moles, no matter how many pots you add."
+    vi: "Khi có đường về, chi phí vẫn là ba mol, dù bạn thêm bao nhiêu nồi."
+checks:
+  - in: {pots: 4, back: 0}
+    out: {purity: 87.7351319322, bill: 15, say: chain}
+  - in: {pots: 6, back: 1}
+    out: {purity: 96.9555389666, bill: 3, say: back}
+  - in: {pots: 1, back: 0}
+    out: {purity: 61.2574113277, bill: 1, say: one}
+  - in: {pots: 6, back: 0}
+    out: {purity: 95.4756199133, bill: 63, say: chain}
+  - in: {pots: 4, back: 1}
+    out: {purity: 92.8975628101, bill: 3, say: back}
+  - in: {pots: 1, back: 1}
+    out: {purity: 71.4285714286, bill: 3, say: back}

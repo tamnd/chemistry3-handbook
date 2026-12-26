@@ -1,1 +1,0 @@
-- Added: Chapter 6 of S2, "The Crying Can", in Vietnamese, with the Vietnamese labels of 18 figures.

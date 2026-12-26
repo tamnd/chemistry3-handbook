@@ -1,0 +1,15 @@
+key: phengsaart2022
+type: article
+authors: [Theerayut Phengsaart, Chaiwat Manositchaikul, Palot Srichonphaisarn, Onchanok Juntarasakul, Kreangkrai Maneeintr, Sanghee Jeon, Ilhwan Park, Carlito Baltazar Tabelin, Naoki Hiroyoshi, Mayumi Ito]
+title: "Reverse hybrid jig separation efficiency estimation of floating plastics using apparent specific gravity and concentration criterion"
+journal: Frontiers in Chemistry
+volume: 10
+year: 2022
+pages: "1014441"
+doi: 10.3389/fchem.2022.1014441
+url: https://doi.org/10.3389/fchem.2022.1014441
+accessed: 2026-12-24
+open: true
+note: "Read for the specific gravities of the pellets that float: polypropylene 0.90, low density polyethylene 0.92, high density polyethylene 0.96. The licence is CC BY 4.0."
+uses:
+  M1/01: "The densities of the three plastics that float in tap water."

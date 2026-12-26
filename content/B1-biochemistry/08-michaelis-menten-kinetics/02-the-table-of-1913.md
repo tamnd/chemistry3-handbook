@@ -103,7 +103,7 @@ With $a = 0$ this is @eq:mmk-integrated-simple again, as it must be.
 In the run with 83 mmol/L the share 0.575 has reacted after 90 min. Which $r_\mathrm{max}$ does this one sample give, if $K_\mathrm{M}$ is 16.4 mmol/L?
 
 *Solution.* The product is $P = 0.575 \times 83 = 47.7$ mmol/L. The first part of @eq:mmk-integrated is $47.7 \times (1 - 16.4 \times 0.0280) = 25.8$ mmol/L. The second part is $16.4 \times (1 + 0.0280 \times 83) \times \ln(1/0.425) = 16.4 \times 3.32 \times 0.856 = 46.6$ mmol/L. So
-$$ r_\mathrm{max} = \frac{25.8 + 46.6}{90} = \qty{0.80}{mmol/(L min)}. $$
+$$ r_\mathrm{max} = \frac{\qty{25.8}{} + \qty{46.6}{}}{90} = \qty{0.80}{mmol/(L min)}. $$
 
 *Check.* The mean rate of the first 90 minutes is $47.7/90 = 0.53$ mmol/(L min). The highest rate must be larger than that, and it is.
 :::

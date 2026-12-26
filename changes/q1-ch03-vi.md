@@ -1,3 +1,0 @@
-- Added: Q1 Chapter 3, "States and Operators", in Vietnamese, with its 42 figures.
-- Changed: Q1 Chapter 3, displayed equations write their numbers with `\qty`. The values are the same.
-- Fixed: the moving figures "squeeze-one-widen-other" and "travelling-wave" use the Vietnamese words of the chapter.

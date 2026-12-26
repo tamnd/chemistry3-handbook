@@ -1,0 +1,46 @@
+# O3, chapter 8. Two passes in a row at 25 °C. The spy sits on the second one. Its share of the whole time, with the light molecule, is
+# C = 1/(1 + exp(-d/RT)), where d is the height of the second pass against the first, and what is seen is 1 + C (K - 1), eq:kie-seen. The heights are a
+# model. The still picture is figs/O3/o3-08-hidden-behind-a-step.py.
+inputs:
+  - key: second
+    label: {en: "Height of the second pass against the first, kJ/mol", vi: "Độ cao của đèo thứ hai so với đèo thứ nhất, kJ/mol"}
+    min: -12
+    max: 12
+    step: 1
+    start: -10
+  - key: real
+    label: {en: "True effect of the second step", vi: "Hiệu ứng thật của bước thứ hai"}
+    min: 1.9
+    max: 8.9
+    step: 0.5
+    start: 6.9
+readout:
+  - key: share
+    label: {en: "Share of the second step in the whole time, with H", vi: "Phần của bước thứ hai trong toàn bộ thời gian, với H"}
+    digits: 2
+  - key: seen
+    label: {en: "Effect that you see", vi: "Hiệu ứng nhìn thấy"}
+    digits: 2
+say:
+  hidden:
+    en: "Nearly all the time goes by at the first pass. There H and D are alike, and the effect is hidden."
+    vi: "Hầu như toàn bộ thời gian trôi qua ở đèo thứ nhất. Ở đó H và D như nhau, và hiệu ứng bị che khuất."
+  part:
+    en: "Both passes take a part of the time. You see a part of the effect."
+    vi: "Cả hai đèo đều chiếm một phần thời gian. Ta thấy một phần của hiệu ứng."
+  full:
+    en: "Nearly all the time goes by at the second pass. You see nearly the whole effect."
+    vi: "Hầu như toàn bộ thời gian trôi qua ở đèo thứ hai. Ta thấy gần như toàn bộ hiệu ứng."
+checks:
+  - in: {second: -10, real: 6.9}
+    out: {share: 0.017396194, seen: 1.102637544, say: hidden}
+  - in: {second: 0, real: 6.9}
+    out: {share: 0.5, seen: 3.95, say: part}
+  - in: {second: 12, real: 6.9}
+    out: {share: 0.992160777, seen: 6.853748585, say: full}
+  - in: {second: -12, real: 1.9}
+    out: {share: 0.007839223, seen: 1.007055301, say: hidden}
+  - in: {second: 12, real: 8.9}
+    out: {share: 0.992160777, seen: 8.83807014, say: full}
+  - in: {second: -5, real: 3.4}
+    out: {share: 0.117431909, seen: 1.281836581, say: part}

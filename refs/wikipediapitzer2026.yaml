@@ -1,0 +1,11 @@
+key: wikipediapitzer2026
+type: web
+title: "Kenneth Pitzer"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Kenneth_Pitzer
+accessed: 2026-12-25
+open: true
+note: "Read for his work as a student on the turning of ethane."
+uses:
+  O3/03: "As a student he found that ethane does not turn freely."

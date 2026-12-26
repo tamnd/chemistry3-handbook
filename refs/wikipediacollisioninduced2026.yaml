@@ -1,0 +1,11 @@
+key: wikipediacollisioninduced2026
+type: web
+title: "Collision-induced absorption and emission"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Collision-induced_absorption_and_emission"
+accessed: 2026-12-25
+open: true
+note: "Molecules without a dipole take infrared light while they meet, in nearly all dense gases. For hydrogen and nitrogen the field of the quadrupole makes the strongest of the dipoles."
+uses:
+  P5/02: "Nitrogen that takes infrared light while two molecules meet."

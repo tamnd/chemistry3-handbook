@@ -1,0 +1,11 @@
+key: noaaoceandepth2026
+type: web
+title: "How deep is the ocean?"
+publisher: NOAA National Ocean Service
+year: 2026
+url: https://oceanservice.noaa.gov/facts/oceandepth.html
+accessed: 2026-12-24
+open: true
+note: "The Challenger Deep is about 10,935 m below the surface, and the average depth is about 3,682 m."
+uses:
+  O3/06: The depth of the deepest place in the sea.

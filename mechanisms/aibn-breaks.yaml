@@ -1,0 +1,13 @@
+# Both C-N bonds break evenly. One electron of each goes to its carbon atom, and the other two make the third bond of N2.
+id: aibn-breaks
+name: AIBN breaks into nitrogen and two radicals
+states:
+  - smiles: "[CH3:2][C:1]([CH3:3])([C:4]#[N:5])[N:6]=[N:7][C:8]([CH3:9])([CH3:10])[C:11]#[N:12]"
+    xy: {1: [0, 0], 2: [-0.1, 1], 3: [-0.1, -1], 4: [-1, 0], 5: [-1.95, 0], 6: [1.1, 0.36], 7: [2.05, -0.36], 8: [3.15, 0], 9: [3.25, 1], 10: [3.25, -1], 11: [4.15, 0], 12: [5.1, 0]}
+    arrows:
+      - {from: 1-6, to: 1, electrons: 1}
+      - {from: 1-6, to: 6-7, electrons: 1}
+      - {from: 7-8, to: 8, electrons: 1}
+      - {from: 7-8, to: 6-7, electrons: 1}
+  - smiles: "[CH3:2][C:1]([CH3:3])[C:4]#[N:5].[N:6]#[N:7].[CH3:9][C:8]([CH3:10])[C:11]#[N:12]"
+    xy: {1: [0, 0], 2: [-0.1, 1], 3: [-0.1, -1], 4: [-1, 0], 5: [-1.95, 0], 6: [1.35, 0], 7: [2.35, 0], 8: [3.7, 0], 9: [3.8, 1], 10: [3.8, -1], 11: [4.7, 0], 12: [5.65, 0]}
