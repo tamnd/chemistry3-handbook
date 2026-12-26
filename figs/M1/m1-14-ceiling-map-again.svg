@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure m1-14-ceiling-map-again from figs/M1/m1-14-ceiling-map-again.py, function ceilings; fig:lif-ceilings -->
-<metadata id="m3-figure">{"name": "m1-14-ceiling-map-again", "source": "figs/M1/m1-14-ceiling-map-again.py", "function": "ceilings", "labels": ["fig:lif-ceilings"], "sha256": "763486d3487370a855eb37138683ab3c24ecc25579913608dc5d0ae2c16699e4", "kind": "graph", "alt": "A line of temperature from 0 to 700 degrees Celsius with seven points: alpha-methylstyrene 66, isobutene 175, methyl methacrylate 198, styrene 395, isoprene 466, butadiene 585, ethene 610. On the left stands: the zip opens gladly. On the right: other bonds break first."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-ceiling-map-again", "source": "figs/M1/m1-14-ceiling-map-again.py", "function": "ceilings", "labels": ["fig:lif-ceilings"], "sha256": "af81f1c5090fc81e4b54e80b2f996d9c38090a7d05e60f86e0a33c87a421c47d", "kind": "graph", "alt": "A line of temperature from 0 to 700 degrees Celsius with seven points: alpha-methylstyrene 66, isobutene 175, methyl methacrylate 198, styrene 395, isoprene 466, butadiene 585, ethene 610. On the left stands: the zip opens easily. On the right: other bonds break first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -396,12 +396,12 @@
 <use xlink:href="#glyph-0-27" x="68.878" y="13.788"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-13" x="74.591" y="13.788"/>
-<use xlink:href="#glyph-0-11" x="79.055" y="13.788"/>
-<use xlink:href="#glyph-0-29" x="81.412" y="13.788"/>
-<use xlink:href="#glyph-0-32" x="85.492" y="13.788"/>
-<use xlink:href="#glyph-0-11" x="90.01" y="13.788"/>
-<use xlink:href="#glyph-0-26" x="92.366" y="13.788"/>
+<use xlink:href="#glyph-0-9" x="74.591" y="13.788"/>
+<use xlink:href="#glyph-0-29" x="78.582" y="13.788"/>
+<use xlink:href="#glyph-0-27" x="82.662" y="13.788"/>
+<use xlink:href="#glyph-0-10" x="86.144" y="13.788"/>
+<use xlink:href="#glyph-0-11" x="88.563" y="13.788"/>
+<use xlink:href="#glyph-0-26" x="90.92" y="13.788"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-14" x="271.47" y="13.788"/>

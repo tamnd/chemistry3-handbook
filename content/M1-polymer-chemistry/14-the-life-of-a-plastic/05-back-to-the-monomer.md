@@ -39,7 +39,7 @@ Five plastics, the way back to the monomer, what drives it, and what stands agai
 **Polyethylene: not this way.** All bonds of the backbone are alike: C$-$C, C$-$C, C$-$C. Heat breaks one here and one there, and the pieces have all lengths. You get a mixture of oils and gases. A plant can use it as one uses oil. But it is not ethene, and a bale of polyethylene does not give you a bale of polyethylene.
 
 ::: figure fig:lif-ceilings {fig=m1-14-ceiling-map-again width=1}
-Ceilings of some pure monomers, as in Chapter 8. On the left the zip opens gladly. On the right other bonds break first. The values are those of Chapter 8.
+Ceilings of some pure monomers, as in Chapter 8. On the left the zip opens easily. On the right other bonds break first. The values are those of Chapter 8.
 :::
 
 Lay the ceilings of Chapter 8 beside it (@fig:lif-ceilings). A low ceiling is a *weakness* when the thing is in use, for nobody wants a cup that opens before its time. And it is a *gift* when it comes to the end. The plastics that conquered the world, polyethylene and polypropylene, have the highest ceilings and only C$-$C bonds. They are so common *because* nothing opens them. And that is why they are so hard to take back.

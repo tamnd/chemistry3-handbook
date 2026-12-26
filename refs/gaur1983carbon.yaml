@@ -17,3 +17,4 @@ open: true
 note: "Read: Tables 17 and 41, for poly(cis-isoprene) and poly(alpha-methylstyrene)."
 uses:
   M1/08: "The entropy of the polymer at 298.15 K."
+  M1/99: "The list of the data at the end of the volume."
