@@ -20,8 +20,8 @@ def fault(text):
     print("fault: " + text)
 
 
-def bands(folder):
-    with open(os.path.join(HERE, folder, "bands.csv"), newline="", encoding="utf-8") as f:
+def bands():
+    with open(os.path.join(HERE, "extract", "bands.csv"), newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
@@ -31,13 +31,11 @@ def foretold(g):
 
 
 def check():
-    one, two = bands("extract"), bands("typed-again")
-    if len(one) != 7 or len(two) != 7:
-        fault("a table does not have seven rows")
-    for a, b in zip(one, two):
-        if any(a[k] != b[k] for k in ("generations", "experiment", "band_a", "band_b")):
-            fault("the two readings do not name the same sample")
-        g, p, q = float(a["generations"]), float(a["share_b_percent"]), float(b["share_b_percent"])
+    rows = bands()
+    if len(rows) != 7:
+        fault("the table does not have seven rows")
+    for a in rows:
+        g, p, q = float(a["generations"]), float(a["share_b_percent"]), float(a["heights_percent"])
         print(f"{g:.1f} generations: {a['band_b']} {p:.0f} and {q:.0f} percent, foretold {foretold(g):.1f}")
         if abs(p - q) > 3:
             fault("the two readings differ by more than 3 points")

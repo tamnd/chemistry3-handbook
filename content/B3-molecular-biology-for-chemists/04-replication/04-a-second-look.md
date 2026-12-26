@@ -28,7 +28,7 @@ One in 100,000 is good. For *E. coli* it still means 93 wrong letters in each co
 
 Its 3′ end does not lie where it should. The oxygen that must attack next is some tenths of an ångström away from its place. You remember from @sec:rpl-arrows that the three atoms must stand in a line. So the next step is slow: 200 times slower after a G opposite T, and up to 2500 times slower after other wrong pairs [@petruska1988]. *The enzyme does not notice the mistake. It stumbles over it.*
 
-And while it waits, something else can happen. A wrong pair at the end opens easily. The last few letters come off the template and swing over to a second place in the same enzyme, some 30 Å away [@freemont1988]. There, too, two metal ions stand, but here the partner is *water*. It cuts the last letter off. The end swings back, now one letter shorter, and the first place tries again.
+And while it waits, something else can happen. A wrong pair at the end opens easily. The last few letters come off the template and swing over to a second place in the same enzyme, some 30 Å away [@freemont1988; @pdb1kln]. There, too, two metal ions stand, but here the partner is *water*. It cuts the last letter off. The end swings back, now one letter shorter, and the first place tries again.
 
 ::: figure fig:rpl-end-changes-place {fig=b3-04-end-changes-place width=1}
 The end of the new strand in the place that adds and in the place that cuts. The two are 30 Å apart, as far as nine steps of the helix. A drawing.

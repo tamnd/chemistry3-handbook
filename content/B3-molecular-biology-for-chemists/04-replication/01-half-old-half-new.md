@@ -19,7 +19,7 @@ Let us be fair and write down the other plans, too.
 - *Mixed.* The helix is cut into short pieces, and old and new pieces are put together again. Each strand is a patchwork.
 
 ::: figure fig:rpl-three-plans {fig=b3-04-three-plans width=1}
-Three plans for a copy, after one and after two doublings. Dark is old, pale is new. Look at the row after one doubling: which two plans give the same mean?
+Three plans for a copy, after one and after two doublings. Dark is old, pale is new. Look at the row after one doubling: in which two plans do all helices have the same weight?
 :::
 
 All three give the right text in the end. The text cannot tell you which one is true. What you need is a label on the old atoms, one that can be weighed.

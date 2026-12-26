@@ -5,7 +5,7 @@ Matthew Meselson and Franklin W. Stahl, "The Replication of DNA in *Escherichia 
 ## Files
 
 - `extract/bands.csv`: the shares of two bands in seven of the pen tracings of Figure 4b, one line for each. The columns are the age of the sample in generations, the number of the experiment, the names of the left and of the right band, and the share of the right one in percent. A program followed the ink of the scan and laid two bells of equal width on a sloping floor through it.
-- `typed-again/bands.csv`: the same seven, read a second time by the heights of the two tops above the floor, on an enlarged picture. Both readings were made by a program and by the same writer. No person has read the tracings again.
+The last column is a second reading, by the heights of the two tops above the floor, on an enlarged picture. Both readings were made by a program and by the same writer. No person has read the tracings again.
 
 The samples of 0, 1.0 and 1.1 generations show one band and stand not in the table. The two samples that the authors mixed from others are left out too.
 

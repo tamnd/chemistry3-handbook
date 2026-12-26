@@ -69,7 +69,7 @@ No die in the house? Take these rolls, made by a program, and read them line by 
 
 *Your numbers will not be 12 and 2.* A die has no memory and no plan. In nine games of ten the first number lies between 7 and 17, and the second one between 0 and 5. In one game of eight not a single cross is left after the second gate. Do not think then that your gates are perfect. Small numbers jump. The printed rolls give 14 and 3 in the first round.
 
-*The hooks.* A gate keeps five of six. You expect 23 after the first gate and 19 after the second one. The printed rolls give 22 and 21, and one cross. So about a third of your good cards lies in the bin. That is the price of the second look (@sec:rpl-race).
+*The hooks.* A gate keeps five of six. You expect 23 after the first gate and 19 after the second one. So on average a third of your good cards lies in the bin. (The printed rolls are kinder, with 22 and 21.) That is the price of the second look (@sec:rpl-race).
 
 *Look at the pile at the end.* In the second round there are about 19 hooks and 2 crosses. At the start only 28 of 100 cards were right, and now it is 9 of 10. Two poor testers have done this.
 

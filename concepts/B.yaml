@@ -712,13 +712,13 @@
   term:
     en: DNA replication
     vi: sự sao chép DNA
-  home: B3/04-replication
+  home: B3/04-replication/01-half-old-half-new
   prerequisites: [double-helix]
 - id: semiconservative-replication
   term:
     en: semiconservative replication
     vi: sự sao chép bán bảo toàn
-  home: B3/04-replication
+  home: B3/04-replication/01-half-old-half-new
   prerequisites: [dna-replication, isotopic-labelling]
 - id: dna-polymerase
   term:
@@ -726,7 +726,7 @@
     vi: DNA polymerase
   forms:
     en: [DNA polymerases]
-  home: B3/04-replication
+  home: B3/04-replication/02-one-bond-two-magnesiums
   prerequisites: [dna-replication, enzyme]
 - id: primer
   term:
@@ -734,7 +734,7 @@
     vi: đoạn mồi
   forms:
     en: [primers]
-  home: B3/04-replication
+  home: B3/04-replication/02-one-bond-two-magnesiums
   prerequisites: [dna-polymerase]
 - id: replication-fork
   term:
@@ -742,19 +742,19 @@
     vi: chạc sao chép
   forms:
     en: [replication forks]
-  home: B3/04-replication
+  home: B3/04-replication/03-a-fork-with-two-lanes
   prerequisites: [dna-polymerase]
 - id: proofreading
   term:
     en: proofreading
     vi: sự đọc sửa
-  home: B3/04-replication
+  home: B3/04-replication/04-a-second-look
   prerequisites: [dna-polymerase, base-mismatch]
 - id: mismatch-repair
   term:
     en: mismatch repair
     vi: sự sửa cặp base sai
-  home: B3/04-replication
+  home: B3/04-replication/05-three-tests-in-a-row
   prerequisites: [proofreading]
 - id: mutation
   term:
