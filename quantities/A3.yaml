@@ -297,3 +297,99 @@
   dim: 1
   unit: rad
   home: A3/14-choose-your-instrument
+- symbol: a
+  name: phase of the first of two waves
+  dim: 1
+  unit: rad
+  home: A3/07-infrared-and-raman-instruments
+- symbol: S
+  name: sum of two waves
+  dim: 1
+  unit: 1
+  home: A3/07-infrared-and-raman-instruments
+- symbol: \alpha
+  name: how many times stronger one of two substances is held
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+- symbol: R
+  name: share of the light that a spot sends back
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+- symbol: S
+  name: how strongly a layer scatters light
+  dim: L^-1
+  unit: 1/m
+  home: A3/08-paper-and-thin-layers
+- symbol: p
+  name: share of the time that a substance is on the move
+  dim: 1
+  unit: 1
+  home: A3/09-gas-and-liquid-chromatography
+- symbol: R
+  name: resolution of a mass spectrometer
+  dim: 1
+  unit: 1
+  home: A3/10-mass-spectrometers
+- symbol: S
+  name: slope of an electrode for one pH
+  dim: L^2 M T^-3 I^-1
+  unit: V
+  home: A3/11-electrodes-and-sensors
+- symbol: I
+  name: electric current in the circuit of an electrode
+  dim: I
+  unit: A
+  home: A3/11-electrodes-and-sensors
+- symbol: E
+  name: voltage of an electrode
+  dim: L^2 M T^-3 I^-1
+  unit: V
+  home: A3/11-electrodes-and-sensors
+- symbol: R
+  name: recovery, the share that comes through
+  dim: 1
+  unit: 1
+  home: A3/12-sample-preparation
+- symbol: p
+  name: share of the grains that have the substance
+  dim: 1
+  unit: 1
+  home: A3/12-sample-preparation
+- symbol: D
+  name: difference of two results of one group
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: \delta
+  name: how much lower the afternoon reads
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: R
+  name: recovery, the share that comes through
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: T
+  name: tail of a peak; sum of two results of one group
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: E
+  name: effect of one switch
+  dim: 1
+  unit: 1
+  home: A3/13-validation
+- symbol: D
+  name: distance from a limit that a plan has to see
+  dim: 1
+  unit: 1
+  home: A3/14-choose-your-instrument
+- symbol: R_\mathrm{f}
+  name: retention factor, the share of the way of the front
+  dim: 1
+  unit: 1
+  home: A3/08-paper-and-thin-layers
+  chapters: [A3/09-gas-and-liquid-chromatography]
