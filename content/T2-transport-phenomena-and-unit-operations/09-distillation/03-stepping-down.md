@@ -48,7 +48,7 @@ Here are all twelve corners of our column. A computer has worked them out with t
 | 11 | 0.173 | 0.077 | |
 | 12 | 0.087 | 0.037 | boiler |
 
-The twelfth corner has 3.7 percent. That is below the 5 percent that we asked for, so the last step is a bit too long. If you want to compare designs, count it as a part of a step: from 0.077 you need to get to 0.050, and the step goes to 0.037. That is $0.027/0.040 = 0.67$ of a step. So our column needs **11.7 stages**. Nobody builds seven tenths of a stage. The number only says how near you are.
+The twelfth corner has 3.7 percent. That is below the 5 percent that we asked for, so the last step is a bit too long. If you want to compare designs, count it as a part of a step: from 0.077 you need to get to 0.050, and the step goes to 0.037. That is $0.027/0.040 = 0.67$ of a step. So our column needs *11.7 stages*. Nobody builds seven tenths of a stage. The number only says how near you are.
 
 The last stage is the *boiler*. Liquid runs in and vapour and liquid leave, and they agree. So a tower for 11.7 stages has 10.7 stages in its shell.
 

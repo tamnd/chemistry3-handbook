@@ -27,7 +27,7 @@ The same column with trays that go 60 percent of the way. The broken curve is wh
 ::: example ex:dst-trays (How many trays do we order?)
 Our column needs 11.7 stages. Trays do 60 percent of a stage. This number is a round one of ours, because we have measured no tower.
 
-The boiler is a stage by itself. There the liquid and the vapour stay together for a long time. So $11.7 - 1 = 10.7$ stages must stand in the shell. With 60 percent that is $10.7/0.60 = 17.8$. So we need **18 trays**.
+The boiler is a stage by itself. There the liquid and the vapour stay together for a long time. So $11.7 - 1 = 10.7$ stages must stand in the shell. With 60 percent that is $10.7/0.60 = 17.8$. So we need *18 trays*.
 
 *Look back.* The finer way, tray by tray on the diagram, gives 18.2, and then you would order 19. The two ways differ a little, because the length of a step is not the same everywhere. Neither of them knows the 60 percent to better than some percent. So a designer adds a few trays, and nobody calls that waste.
 :::

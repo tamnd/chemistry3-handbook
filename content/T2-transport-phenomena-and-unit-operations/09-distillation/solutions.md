@@ -11,7 +11,7 @@ title: Answers
 4. The lower one. At the top there is hardly any toluene, so the temperature there hardly moves.
 :::
 
-::: answer chk:two-lines
+::: answer chk:two-lines-and-a-feed
 1. Liquid from above, vapour to above, and the bottom product. The feed is in neither of the two boxes.
 2. $q = 0.75$. So $y = -3x + 1.6$. Test: at $x = 0.40$ it gives $y = 0.40$.
 3. $\dot n_\mathrm{L}'/\dot n_\mathrm{V}' = 1.5$ and $\dot n_\mathrm{L}' - \dot n_\mathrm{V}' = \dot n_\mathrm{B}$. So 3 moles of liquid fall and 2 moles of vapour climb for each mole of product.

@@ -9,7 +9,7 @@ We looked for a study that has asked learners about distillation columns and fou
 
 **Why it feels right.** The products are nearly pure, and one thinks of the tower as a wall between the two.
 
-**What is wrong.** Every floor holds both. On stage 8 of our column, two floors *below* the feed, the liquid still has 32 percent of benzene. On stage 3, three floors above it, there is 30 percent of toluene. The composition changes a bit from floor to floor, and there is no wall anywhere.
+**What is wrong.** Every floor holds both. On stage 8 of our column, two floors *below* the feed, the liquid still has 32 percent of benzene. On stage 3, three floors above it, there is 30 percent of toluene. The composition changes a bit from floor to floor, and there is no wall anywhere (@sec:dst-cold-top).
 
 **A test.** If the two were parted at the feed, the floors above and below would have nothing to do. Take them away, and see what the balance of the one floor that is left says.
 :::
@@ -23,7 +23,7 @@ On the left the idea: pure above and pure below. On the right our column, comput
 
 **Why it feels right.** The first half is true. With the same floors more reflux does make a purer product.
 
-**What is wrong.** Each mole that comes back must be boiled again. From $R = 5$ to $R = 10$ our column saves 0.7 of a stage, and the heat grows by a factor of 1.8. At the end of this road everything goes back, and nobody gets a product.
+**What is wrong.** Each mole that comes back must be boiled again. From $R = 5$ to $R = 10$ our column saves 0.7 of a stage, and the heat grows by a factor of 1.8. At the end of this road everything goes back, and nobody gets a product (@sec:dst-between).
 
 **A test.** Draw both curves on one sheet: the stages and the heat (@fig:dst-error-more-reflux-is-better). Where do you want to stand?
 :::
@@ -51,7 +51,7 @@ The same tower with heat and, some time later, without. The colour of each floor
 
 **Why it feels right.** On the drawing each corner stands beside a tray.
 
-**What is wrong.** On a tray the vapour leaves before it agrees with the liquid. Our 18 trays do the work of 10.7 stages, and the boiler is one more (@ex:dst-trays).
+**What is wrong.** On a tray the vapour leaves before it agrees with the liquid. Our 18 trays do the work of 10.7 stages, and the boiler is one more (@sec:dst-real-tray).
 
 **A test.** Which measurement would tell you that a tray *is* a stage? You would have to take the liquid and the vapour that leave it, and compare the pair with the curve.
 :::

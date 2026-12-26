@@ -56,7 +56,7 @@ Boiling liquid has $q = 1$, vapour has $q = 0$, and half vapour has $q = 0.5$. C
 ::: theorem thm:dst-feed-line (Feed line) {lean="none: balances over a model of a column, not a statement of mathematics alone"}
 In a column with the same flows on all floors of each part, the two operating lines meet on the straight line
 $$ y = \frac{q}{q - 1}\,x - \frac{x_\mathrm{F}}{q - 1} . $$ {#eq:dst-feed-line}
-This **feed line** starts at $(x_\mathrm{F}, x_\mathrm{F})$ on the diagonal. Its direction depends only on $q$. For $q = 1$ it is vertical.
+This *feed line* starts at $(x_\mathrm{F}, x_\mathrm{F})$ on the diagonal. Its direction depends only on $q$. For $q = 1$ it is vertical.
 :::
 
 ::: derivation der:dst-feed-line (Take one line from the other) {for=thm:dst-feed-line lean="none: the steps are balances of a model"}
@@ -102,7 +102,7 @@ Our column has $x_\mathrm{D} = 0.95$, $x_\mathrm{F} = 0.50$, $x_\mathrm{B} = 0.0
 
 When the feed brings vapour, the meeting point lies lower on the upper line, and so nearer to the curve. The steps between line and curve get smaller there. Vapour in the feed saves heat in the boiler, but it takes room away between the lines. We come back to this trade in @sec:dst-least-reflux.
 
-::: check chk:two-lines
+::: check chk:two-lines-and-a-feed
 1. Which streams go through the box round the bottom? Which stream of the tower is in neither of the two boxes?
 2. A feed has $x_\mathrm{F} = 0.40$ and a quarter of it is vapour. Write down its feed line.
 3. The lower line has the slope 1.5 and $x_\mathrm{B} = 0.02$. How many moles of liquid fall for each mole of bottom product?

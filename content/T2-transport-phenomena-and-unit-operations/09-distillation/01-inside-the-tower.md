@@ -17,7 +17,7 @@ At the top the vapour is nearly pure A. In the *condenser* cold water takes its 
 Somewhere in the middle the mixture comes in. This place is the *feed tray*. It cuts the tower into two halves with two different jobs.
 
 ::: definition def:dst-column-parts (The parts of a column) {lean="none: it names the parts of a machine"}
-The **upper part** of a column is the part above the feed. It washes B out of the rising vapour. The **lower part** is the part below the feed. It boils A out of the falling liquid. The molar flows are $\dot n_\mathrm{F}$ for the feed, $\dot n_\mathrm{D}$ for the top product and $\dot n_\mathrm{B}$ for the bottom product. Their mole fractions of A are $x_\mathrm{F}$, $x_\mathrm{D}$ and $x_\mathrm{B}$.
+The *upper part* of a column is the part above the feed. It washes B out of the rising vapour. The *lower part* is the part below the feed. It boils A out of the falling liquid. The molar flows are $\dot n_\mathrm{F}$ for the feed, $\dot n_\mathrm{D}$ for the top product and $\dot n_\mathrm{B}$ for the bottom product. Their mole fractions of A are $x_\mathrm{F}$, $x_\mathrm{D}$ and $x_\mathrm{B}$.
 :::
 
 A is always the more volatile substance, as in Chapter 8. Here it is benzene.

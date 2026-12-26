@@ -19,7 +19,7 @@ You know this staircase. It is the chain of boilings of Chapter 8 (@sec:eqs-chai
 ::: theorem thm:dst-fenske (The fewest stages) {lean="none: a product of factors in a model of a column"}
 In a column in which everything goes back and in which $\alpha$ is the same on all floors, the number of stages from $x_\mathrm{B}$ to $x_\mathrm{D}$ is
 $$ N_\mathrm{min} = \frac{1}{\ln\alpha}\,\ln\!\left(\frac{x_\mathrm{D}}{1 - x_\mathrm{D}}\cdot\frac{1 - x_\mathrm{B}}{x_\mathrm{B}}\right) . $$ {#eq:dst-fenske}
-The boiler is one of them. This is the **formula of Fenske**.
+The boiler is one of them. This is the *formula of Fenske*.
 :::
 
 ::: derivation der:dst-fenske (Multiply all the way up) {for=thm:dst-fenske lean="none: a product of factors in a model of a column"}
@@ -121,7 +121,7 @@ The feed is half and half and boils, and $\alpha = 2.5$. In each row $R$ is one 
 | 99.9 and 0.1 | 15.1 | 1.33 | 1.99 | 25.8 |
 | 99.99 and 0.01 | 20.1 | 1.33 | 2.00 | 34.0 |
 
-*Look back.* From 95 to 99.9 percent the number of stages goes from 11.7 to 25.8. So the tower must be **about twice as high**. The heat goes with $R + 1$, from 2.65 to 2.99, and that is only 13 percent more.
+*Look back.* From 95 to 99.9 percent the number of stages goes from 11.7 to 25.8. So the tower must be *about twice as high*. The heat goes with $R + 1$, from 2.65 to 2.99, and that is only 13 percent more.
 :::
 
 ::: figure fig:dst-purity-and-steps {fig=t2-09-purity-and-steps width=1}

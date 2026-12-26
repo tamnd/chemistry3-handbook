@@ -9,7 +9,7 @@ Up to now more floors always gave a purer product. For ethanol and water this is
 Here $\alpha$ is no constant any more. So the curve must be measured. In 2026 a group in Las Palmas published 43 points for ethanol and water at 101 kPa [@susialbadajoz2026]. We have put them into @fig:dst-curve-crosses.
 
 ::: figure fig:dst-curve-crosses {fig=t2-09-curve-crosses width=1}
-Ethanol and water at 101 kPa. The points are measured [@susialbadajoz2026]. On the right the upper corner, ten times as large. The curve meets the diagonal at $x = 0.90$ and goes on below it.
+Ethanol and water at 101 kPa. The points are measured [@susialbadajoz2026]. On the right the upper corner, enlarged. The curve meets the diagonal at $x = 0.90$ and goes on below it.
 :::
 
 At the left the curve is steep. The liquid with 1 percent of ethanol has a vapour with nearly 10 percent. There $\alpha$ is about 10. In the middle it is 1.9. At 80 percent it is 1.14, and at 90 percent the curve meets the diagonal. There $\alpha = 1$.
@@ -17,7 +17,7 @@ At the left the curve is steep. The liquid with 1 percent of ethanol has a vapou
 Now step upward from 5 percent with everything sent back, so with the largest steps that exist. After 6 stages you are at 80 percent. You reach 85 after 9 or 10 stages, 88 after 15, and 89 after 19 or 20. And 90 percent never comes. Each step is smaller than the one before, just as in the pinch. But this pinch does not go away with more reflux. It sits in the *curve*, and no line can move it.
 
 ::: definition def:dst-azeotrope (Azeotrope) {lean="none: a definition"}
-An [azeotrope]{.idx} is a liquid mixture whose vapour has the same composition as the liquid. At this place the curve meets the diagonal, and $\alpha = 1$.
+An **azeotrope** is a liquid mixture whose vapour has the same composition as the liquid. At this place the curve meets the diagonal, and $\alpha = 1$.
 :::
 
 You have met it in Volume P3, where the total pressure has a highest or a lowest point (@sec:mix-azeotrope). For a tower it is a wall. On the left of it ethanol is the more volatile one. On the right of it *water* is, and the order is turned round. A column can come near the wall from both sides. It cannot go through.

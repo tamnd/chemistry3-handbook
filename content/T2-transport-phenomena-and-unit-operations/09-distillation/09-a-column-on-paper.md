@@ -4,13 +4,13 @@ title: A column on paper
 
 This is the page to which the last two chapters have led. You get four sentences and an empty square. At the end you have a column. *Nobody has done this page yet with a clock beside it.* So we cannot tell you how long it takes. If you do it, you are the first.
 
-It is a lab with pencil and paper. Nobody boils anything.
+It is a lab with pencil and paper. Nobody boils anything. The two substances A and B are the pair of the whole chapter, and here they are only numbers.
 
 ::: lab lab:dst-a-column-on-paper (A column on one sheet) {kind=activity materials=none}
 
 You need squared paper, a sharp pencil, a ruler and a pocket calculator. Close the book on all pages but this one.
 
-**The task.** A boiling liquid with equal amounts of benzene and toluene comes in, 100 mol each minute. The top product shall have 95 percent of benzene and the bottom product 5 percent. On each stage the vapour is 2.5 times richer, in the sense of the relative volatility. To boil one mole takes 32 kJ, for both substances.
+**The task.** A boiling liquid with equal amounts of A and B comes in, 100 mol each minute. The top product shall have 95 percent of A and the bottom product 5 percent. On each stage the vapour is 2.5 times richer, in the sense of the relative volatility. To boil one mole takes 32 kJ, for both substances.
 
 **What we want to know.** The list does not stand in the order of the work.
 
