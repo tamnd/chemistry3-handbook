@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t2-02-pipe-ring from figs/T2/t2-02-pipe.py, function plug; fig:vsc-pipe-ring -->
-<metadata id="m3-figure">{"name": "t2-02-pipe-ring", "source": "figs/T2/t2-02-pipe.py", "function": "plug", "labels": ["fig:vsc-pipe-ring"], "sha256": "5c790815145f2504ed9598dd880ce681e3ea7d0a08387e5d20b0d9fc28442fb3", "kind": "mechanism", "alt": "A pipe cut along its axis, with a plug of liquid of the radius r inside. The pressure pushes on the left end, a smaller pressure on the right end, and arrows along the side of the plug point backwards. Beside it the pipe cut across."}</metadata>
+<metadata id="m3-figure">{"name": "t2-02-pipe-ring", "source": "figs/T2/t2-02-pipe.py", "function": "plug", "labels": ["fig:vsc-pipe-ring"], "sha256": "89a83904e26c516df005663986779c889d9ee56b44f10db776b226b02b0c03b5", "kind": "mechanism", "alt": "A pipe cut along its axis, with a plug of liquid of the radius r inside. The pressure pushes on the left end, a smaller pressure on the right end, and arrows along the side of the plug point backwards. Beside it the pipe cut across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

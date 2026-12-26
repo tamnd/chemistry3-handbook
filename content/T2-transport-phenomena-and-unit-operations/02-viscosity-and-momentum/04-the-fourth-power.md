@@ -68,11 +68,11 @@ A pipe with one tenth of its length narrowed to half the width, and the pressure
 ::: example ex:vsc-narrow-place (One narrow tenth)
 In one tenth of its length a pipe has half the width. How much of the flow is left with the same pressure? Give the resistance of a tenth of the wide pipe the number 1. The nine wide tenths have 9, and the narrow tenth has 16. Together this is 25 in place of 10. So the flow falls to $10/25 = 40$ %, and the narrow tenth takes $16/25 = 64$ % of the pressure.
 
-*Look back.* When something flows too little, look for the narrowest place first. All the other places together count less.
+*Look back.* When something flows too little, look for the narrowest place first. Here all the other places together count less than this one.
 :::
 
 ::: figure fig:vsc-sixteen-thin-for-one {fig=t2-02-sixteen-thin-for-one width=1}
-Sixteen pipes of half the width carry as much as one pipe of the full width. Together they have four times the area and four times the wall.
+Sixteen pipes of half the width carry as much as one pipe of the full width. Together they have four times the area and eight times the wall.
 :::
 
 Nature has both. A tree has thousands of thin tubes side by side in place of one wide one. It loses much of the flow, and it gains something else: when an air bubble blocks one tube, the others still work.

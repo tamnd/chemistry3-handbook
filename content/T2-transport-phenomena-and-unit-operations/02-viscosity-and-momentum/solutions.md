@@ -184,7 +184,7 @@ For (d) think of a room in which the air is stirred, so that dust is everywhere 
 :::
 
 ::: answer exr:vsc-dust-and-fog
-(a) 7 minutes, 1.9 hours and 12 hours. (b) 0.004, so Stokes holds. (c) The air carries dust up as well as down, and it is far faster than the fall of the small grains. The dust is mixed, and only near the floor does the fall decide. So it does not vanish at the time in (a), but gets less little by little. (d) In 12 hours falling cleans a layer as high as the room, and this is about 4 m³ in an hour. Any fan with more than that wins. (e) A drop of 10 µm falls 3 mm in a second. Air that rises with 1 cm/s lifts it. And without any wind it would need four days for one kilometre, and on its way it would come into drier air and be gone.
+(a) 7 minutes, 1.8 hours and 11 hours. (b) 0.004, so Stokes holds. (c) The air carries dust up as well as down, and it is far faster than the fall of the small grains. The dust is mixed, and only near the floor does the fall decide. So it does not vanish at the time in (a), but gets less little by little. (d) In 11 hours falling cleans a layer as high as the room, and this is about 4 m³ in an hour. Any fan with more than that wins. (e) A drop of 10 µm falls 3 mm in a second. Air that rises with 1 cm/s lifts it. And without any wind it would need four days for one kilometre, and on its way it would come into drier air and be gone.
 :::
 
 ::: hint exr:vsc-ring-in-ring

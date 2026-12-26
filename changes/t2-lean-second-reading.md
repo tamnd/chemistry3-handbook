@@ -1,0 +1,1 @@
+- Fixed: Three Lean boxes (T1 Chapters 8 and 11, F7 Chapter 9) say more exactly what the proof takes as given; T2 Chapter 2 has the right wall of sixteen thin pipes (eight times), two times for dust, and two clearer reasons.
