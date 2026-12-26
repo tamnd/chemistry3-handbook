@@ -1,0 +1,13 @@
+key: piovesan2019
+type: article
+authors: ["Allison Piovesan", "Francesca Antonaros", "Lorenza Vitale", "Pierluigi Strippoli", "Maria Chiara Pelleri", "Maria Caracausi"]
+title: "Human protein-coding genes and gene feature statistics in 2019"
+journal: "BMC Research Notes"
+volume: "12"
+year: 2019
+pages: "315"
+doi: 10.1186/s13104-019-4343-8
+open: true
+note: "Read: the abstract and the table of results."
+uses:
+  B3/07: "The shortest human introns."

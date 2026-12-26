@@ -1,0 +1,12 @@
+key: pdb4r0d
+type: dataset
+authors: ["Aaron R. Robart", "Russell T. Chan", "Jessica K. Peters", "Kanagalaghatta R. Rajashankar", "Navtej Toor"]
+title: "4R0D: Crystal structure of a eukaryotic group II intron lariat"
+publisher: Protein Data Bank
+year: 2014
+url: https://www.rcsb.org/structure/4R0D
+accessed: 2026-12-27
+open: true
+note: "The entry was read, and lengths were computed from the file. CC0."
+uses:
+  B3/07: "The places of an intron with its branch."

@@ -1,0 +1,13 @@
+key: berget1977
+type: article
+authors: ["Susan M. Berget", "Claire Moore", "Phillip A. Sharp"]
+title: "Spliced segments at the 5′ terminus of adenovirus 2 late mRNA"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "74"
+year: 1977
+pages: "3171-3175"
+doi: 10.1073/pnas.74.8.3171
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/07: "A message that is joined from pieces that lie apart in the gene."

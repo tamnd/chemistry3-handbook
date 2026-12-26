@@ -1,0 +1,13 @@
+key: ruskin1984
+type: article
+authors: ["Barbara Ruskin", "Adrian R. Krainer", "Tom Maniatis", "Michael R. Green"]
+title: "Excision of an intact intron as a novel lariat structure during pre-mRNA splicing in vitro"
+journal: "Cell"
+volume: "38"
+year: 1984
+pages: "317-331"
+doi: 10.1016/0092-8674(84)90553-1
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "How far the branch lies from the end of the intron."

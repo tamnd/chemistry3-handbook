@@ -6,7 +6,8 @@ year: 2026
 url: https://rest.ensembl.org/sequence/id/ENST00000381330?type=genomic
 accessed: 2026-12-26
 open: true
-note: "The 1431 letters of the gene of human insulin and the places of its exons. Ensembl puts no restriction on the use of its data."
+note: "The 1431 letters of the gene of human insulin and the places of its exons. Ensembl puts no restriction on the use of its data. The six messages of the gene are in data/B3/messages-of-insulin."
 uses:
   B3/00: "The gene of the book: data/B3/insulin-gene."
   B3/01: "The gene of insulin on one page, and its place on chromosome 11."
+  B3/07: "The two introns and the six messages of the gene."
