@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.6pt" height="133.27pt" viewBox="0 0 362.6 133.27">
 <!-- figure a3-01-digits-that-mean-nothing from figs/A3/a3-01-digits-that-mean-nothing.py, function digits; fig:ins-digits -->
-<metadata id="m3-figure">{"name": "a3-01-digits-that-mean-nothing", "source": "figs/A3/a3-01-digits-that-mean-nothing.py", "function": "digits", "labels": ["fig:ins-digits"], "sha256": "6eb8e5490eba1486d6bf6721b835b1320a4a6b1c671d1e6c78f83d1b150eca03", "kind": "drawing", "alt": "Left: three screens with 0.2134, 0.2201 and 0.2087. In each the digits 0.2 are dark and the other three are pale. Right: a line from 0.20 to 0.23 with three dots at these places, a mark at the mean 0.214 and a band of 0.006 on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-digits-that-mean-nothing", "source": "figs/A3/a3-01-digits-that-mean-nothing.py", "function": "digits", "labels": ["fig:ins-digits"], "sha256": "f1302517e38d908341dadc3b14d0fc7bfa88f20fd04bdf8f6ca5905efc13a918", "kind": "drawing", "alt": "Left: three screens with 0.2134, 0.2201 and 0.2087. In each the digits 0.2 are dark and the other three are pale. Right: a line from 0.20 to 0.23 with three dots at these places, a mark at the mean 0.214 and a band of 0.006 on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

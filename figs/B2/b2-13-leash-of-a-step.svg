@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-13-leash-of-a-step from figs/B2/b2-13-leash-of-a-step.py, function f; fig:trf-leash-of-a-step -->
-<metadata id="m3-figure">{"name": "b2-13-leash-of-a-step", "source": "figs/B2/b2-13-leash-of-a-step.py", "function": "f", "labels": ["fig:trf-leash-of-a-step"], "sha256": "3fc5dc5dee9f746ac242e68e281c5026809cf14f626854f50dc94cd4654fa323", "kind": "graph", "alt": "Left: a straight line that falls from 1 to 0 while Q over K prime grows from 0 to 1. Step 3 has a point at the upper left end, step 4 one near the lower right end. Right: for step 3 a long arrow forward and a tiny one back, for step 4 two arrows of nearly the same length."}</metadata>
+<metadata id="m3-figure">{"name": "b2-13-leash-of-a-step", "source": "figs/B2/b2-13-leash-of-a-step.py", "function": "f", "labels": ["fig:trf-leash-of-a-step"], "sha256": "6c9f0d03c2a4d7de1a82f133b481c2ada53a2aa88c8b61163667282a4ec39954", "kind": "graph", "alt": "Left: a straight line that falls from 1 to 0 while Q over K prime grows from 0 to 1. Step 3 has a point at the upper left end, step 4 one near the lower right end. Right: for step 3 a long arrow forward and a tiny one back, for step 4 two arrows of nearly the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

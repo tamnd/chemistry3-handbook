@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a3-01-open-spectrophotometer from figs/A3/a3-01-open-spectrophotometer.py, function inside; fig:ins-open -->
-<metadata id="m3-figure">{"name": "a3-01-open-spectrophotometer", "source": "figs/A3/a3-01-open-spectrophotometer.py", "function": "inside", "labels": ["fig:ins-open"], "sha256": "883e67d0328dfaa35f1674fde28ce7009e7de44fdeba83b7f3fc609dd8ce56b1", "kind": "apparatus", "alt": "An open box from above. A lamp at the lower left sends white light through a first slit to a grating at the upper right. The grating sends red, green and violet light down to the right in three directions, with violet the farthest to the right. Only the green one goes through a second slit, then through a cup and into a detector at the lower right. A round arrow at the grating shows that it can turn."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-open-spectrophotometer", "source": "figs/A3/a3-01-open-spectrophotometer.py", "function": "inside", "labels": ["fig:ins-open"], "sha256": "c6a9210f88222f6b1c2bfa698709ca564f5e0e0c7676d70ef67af44e6a6b5f0a", "kind": "apparatus", "alt": "An open box from above. A lamp at the lower left sends white light through a first slit to a grating at the upper right. The grating sends red, green and violet light down to the right in three directions, with violet the farthest to the right. Only the green one goes through a second slit, then through a cup and into a detector at the lower right. A round arrow at the grating shows that it can turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure b2-09-pairs-of-partners from figs/B2/b2-09-pairs-of-partners.py, function pairs_of_partners; fig:ure-pairs-of-partners -->
-<metadata id="m3-figure">{"name": "b2-09-pairs-of-partners", "source": "figs/B2/b2-09-pairs-of-partners.py", "function": "pairs_of_partners", "labels": ["fig:ure-pairs-of-partners"], "sha256": "b7cb4904321da075fb726c8e9c72715f1917bfab6bb5519bfcde491265aff428", "kind": "structure", "alt": "Three pairs of molecules. Alanine and pyruvate, glutamate and 2-oxoglutarate, aspartate and oxaloacetate. In each pair the left molecule has an NH3 group at the carbon atom beside the acid group, and the right one has a double-bonded O there. All else is the same."}</metadata>
+<metadata id="m3-figure">{"name": "b2-09-pairs-of-partners", "source": "figs/B2/b2-09-pairs-of-partners.py", "function": "pairs_of_partners", "labels": ["fig:ure-pairs-of-partners"], "sha256": "294808a754073636d646bef8b72e97019e2907cd7daf6007f11f2a087d2d1495", "kind": "structure", "alt": "Three pairs of molecules. Alanine and pyruvate, glutamate and 2-oxoglutarate, aspartate and oxaloacetate. In each pair the left molecule has an NH3 group at the carbon atom beside the acid group, and the right one has a double-bonded O there. All else is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

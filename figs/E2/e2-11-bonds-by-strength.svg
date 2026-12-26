@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e2-11-bonds-by-strength from figs/E2/e2-11-graphs.py, function bonds; fig:pop-bonds -->
-<metadata id="m3-figure">{"name": "e2-11-bonds-by-strength", "source": "figs/E2/e2-11-graphs.py", "function": "bonds", "labels": ["fig:pop-bonds"], "sha256": "75b62d8257c4836437c8d84b5da823f46b6f71679e4449d523af1b1bc5f95619", "kind": "graph", "alt": "Five bars for the energy of single bonds in kilojoules per mole. Carbon and fluorine 485, hydrogen and carbon 414, carbon and oxygen 358, carbon and carbon 347, carbon and chlorine 339."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-bonds-by-strength", "source": "figs/E2/e2-11-graphs.py", "function": "bonds", "labels": ["fig:pop-bonds"], "sha256": "b4e9efc6d941993a90b5f07f7642b3a4967cad3a85b82fb23575d7a3ced48141", "kind": "graph", "alt": "Five bars for the energy of single bonds in kilojoules per mole. Carbon and fluorine 485, hydrogen and carbon 414, carbon and oxygen 358, carbon and carbon 347, carbon and chlorine 339."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

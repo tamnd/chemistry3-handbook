@@ -1,0 +1,13 @@
+key: robart2014
+type: article
+authors: ["Aaron R. Robart", "Russell T. Chan", "Jessica K. Peters", "Kanagalaghatta R. Rajashankar", "Navtej Toor"]
+title: "Crystal structure of a eukaryotic group II intron lariat"
+journal: "Nature"
+volume: "514"
+year: 2014
+pages: "193-197"
+doi: 10.1038/nature13790
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "An intron as a lariat, in a crystal."

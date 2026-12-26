@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-words-for-a-report from figs/A3/a3-03-report.py, function report; fig:det-words -->
-<metadata id="m3-figure">{"name": "a3-03-words-for-a-report", "source": "figs/A3/a3-03-report.py", "function": "report", "labels": ["fig:det-words"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "drawing", "alt": "A table of five results and the words of the report. 7.3: 7.3 plus or minus 0.5 micrograms in a litre. 2.9: found, less than 5.0. 0.3: not detected, less than 1.6. Minus 0.4: not detected, less than 1.6. The bottle broke: not measured."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-words-for-a-report", "source": "figs/A3/a3-03-report.py", "function": "report", "labels": ["fig:det-words"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "drawing", "alt": "A table of five results and the words of the report. 7.3: 7.3 plus or minus 0.5 micrograms in a litre. 2.9: found, less than 5.0. 0.3: not detected, less than 1.6. Minus 0.4: not detected, less than 1.6. The bottle broke: not measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

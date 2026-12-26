@@ -1,0 +1,13 @@
+key: pan2008
+type: article
+authors: ["Qun Pan", "Ofer Shai", "Leo J. Lee", "Brendan J. Frey", "Benjamin J. Blencowe"]
+title: "Deep surveying of alternative splicing complexity in the human transcriptome by high-throughput sequencing"
+journal: "Nature Genetics"
+volume: "40"
+year: 2008
+pages: "1413-1415"
+doi: 10.1038/ng.259
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "A second count, with the same answer."

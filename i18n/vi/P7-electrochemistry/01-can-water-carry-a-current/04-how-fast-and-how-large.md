@@ -1,7 +1,7 @@
 ---
 title: Nhanh bao nhiêu, và lớn bao nhiêu?
 source: content/P7-electrochemistry/01-can-water-carry-a-current/04-how-fast-and-how-large.md
-source_hash: 82326e44
+source_hash: 13b72b95
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Một lực đẩy yếu đến thế thì làm sao thắng được? Nhờ kiê
 
 ## Lực cản cho biết kích thước {#sec:mob-drag}
 
-Tốc độ không đổi nghĩa là có hai lực bằng nhau. Điện trường đẩy với lực $|z_\mathrm{B}|eE$. Nước cản lại. Với một viên bi bán kính $r$ trong chất lỏng có độ nhớt $\eta_\mathrm{v}$, lực cản là $6\pi\eta_\mathrm{v}rv$, tức định luật Stokes mà bạn đã dùng trong P4 cho sự khuếch tán @eq:cro-stokes-einstein. @fig:mob-drag-balance có cả hai lực. Hãy cho chúng bằng nhau và dùng $v = uE$:
+Tốc độ không đổi nghĩa là có hai lực bằng nhau. Điện trường đẩy với lực $|z_\mathrm{B}|eE$. Nước cản lại. Với một viên bi bán kính $r$ trong chất lỏng có độ nhớt $\eta_\mathrm{v}$, lực cản là $6\pi\eta_\mathrm{v}rv$, tức định luật Stokes mà bạn đã dùng trong P4 cho sự khuếch tán, @eq:cro-stokes-einstein. @fig:mob-drag-balance có cả hai lực. Hãy cho chúng bằng nhau và dùng $v = uE$:
 $$ r = \frac{|z_\mathrm{B}|e}{6\pi\eta_\mathrm{v}u_\mathrm{B}}. $$ {#eq:mob-radius}
 
 ::: figure fig:mob-drag-balance {fig=p7-01-drag-balance width=0.9}

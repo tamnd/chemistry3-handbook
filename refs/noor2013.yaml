@@ -1,0 +1,16 @@
+key: noor2013
+type: article
+authors: [Elad Noor, Hulda S. Haraldsdóttir, Ron Milo, Ronan M. T. Fleming]
+title: "Consistent Estimation of Gibbs Energy Using Component Contributions"
+journal: PLoS Computational Biology
+volume: 9
+number: 7
+year: 2013
+pages: e1003098
+doi: 10.1371/journal.pcbi.1003098
+url: https://github.com/eladnoor/component-contribution/blob/master/data/TECRDB.tsv
+accessed: 2026-12-27
+open: true
+note: "We read the abstract, and the lines of the enzyme 6.3.1.2 in the file TECRDB.tsv, which the authors give with their program. It is a copy of the table of measured constants of NIST. The lines used are 54LEV/MEI and 72ROS/SLA, at pH 7 and 310.15 K."
+uses:
+  B2/02: "Two measured constants for the making of glutamine with ATP."

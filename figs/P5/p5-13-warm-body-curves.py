@@ -14,8 +14,8 @@ def draw(c):
         c.path([f(10 * k, warm(10 * k, T)) for k in range(1, 201)], color=colour, width=1.5, dash=dash)
         top = 1.961 * T
         c.segment(f(top, warm(top, T)), f(top, warm(top, T)) + (0, 0.18), color=colour, width=1.0)
-        up = -0.62 if T == 220 else 0.36 if T == 288 else 0.24
-        say(c, *(f(top, warm(top, T)) + (0, up)), f"{T} K: {top:.0f} cm⁻¹", color=colour, pos="center" if T == 220 else "right", size="small")
+        up = -0.68 if T == 220 else 0.36 if T == 288 else 0.24
+        say(c, *(f(500 if T == 220 else top, warm(top, T)) + (0, up)), f"{T} K: {top:.0f} cm⁻¹", color=colour, pos="center" if T == 220 else "right", size="small")
     base(c, f, "wavenumber, cm⁻¹", range(0, 1801, 200))
     side(c, f, "", (0, 100, 200, 300, 400))
     say(c, 0.2, 5.65, "light for each cm⁻¹, mW/m²")

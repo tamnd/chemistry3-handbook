@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p5-13-warm-body-curves from figs/P5/p5-13-warm-body-curves.py, function draw; fig:sky-warm-curves -->
-<metadata id="m3-figure">{"name": "p5-13-warm-body-curves", "source": "figs/P5/p5-13-warm-body-curves.py", "function": "draw", "labels": ["fig:sky-warm-curves"], "sha256": "27bdc17094d67cbceaf0db778952df21bbd349887fd4d44653231af76df9fb56", "kind": "spectrum", "alt": "Three hills one inside the other, for 288, 250 and 220 kelvin. The higher the temperature, the higher the hill, and the farther to the right is its top: at 431, 490 and 565 per centimetre. The curves never cross."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-warm-body-curves", "source": "figs/P5/p5-13-warm-body-curves.py", "function": "draw", "labels": ["fig:sky-warm-curves"], "sha256": "7f79e324b58f9751c8df681c85d1a56a012f9fc74a25dd7536750fa4b8a0a056", "kind": "spectrum", "alt": "Three hills one inside the other, for 288, 250 and 220 kelvin. The higher the temperature, the higher the hill, and the farther to the right is its top: at 431, 490 and 565 per centimetre. The curves never cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -198,24 +198,24 @@
 <use xlink:href="#glyph-0-9" x="167.918" y="63.953"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="76.08" y="109.042"/>
-<use xlink:href="#glyph-0-0" x="80.24" y="109.042"/>
-<use xlink:href="#glyph-0-10" x="84.401" y="109.042"/>
+<use xlink:href="#glyph-0-0" x="86.687" y="110.654"/>
+<use xlink:href="#glyph-0-0" x="90.848" y="110.654"/>
+<use xlink:href="#glyph-0-10" x="95.009" y="110.654"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-2" x="90.798" y="109.042"/>
-<use xlink:href="#glyph-0-3" x="96.498" y="109.042"/>
+<use xlink:href="#glyph-0-2" x="101.406" y="110.654"/>
+<use xlink:href="#glyph-0-3" x="107.105" y="110.654"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-11" x="100.846" y="109.042"/>
-<use xlink:href="#glyph-0-13" x="105.007" y="109.042"/>
-<use xlink:href="#glyph-0-14" x="109.167" y="109.042"/>
+<use xlink:href="#glyph-0-11" x="111.454" y="110.654"/>
+<use xlink:href="#glyph-0-13" x="115.614" y="110.654"/>
+<use xlink:href="#glyph-0-14" x="119.775" y="110.654"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-6" x="115.565" y="109.042"/>
-<use xlink:href="#glyph-0-7" x="119.394" y="109.042"/>
-<use xlink:href="#glyph-0-8" x="126.463" y="109.042"/>
-<use xlink:href="#glyph-0-9" x="129.209" y="109.042"/>
+<use xlink:href="#glyph-0-6" x="126.172" y="110.654"/>
+<use xlink:href="#glyph-0-7" x="130.002" y="110.654"/>
+<use xlink:href="#glyph-0-8" x="137.07" y="110.654"/>
+<use xlink:href="#glyph-0-9" x="139.817" y="110.654"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="35.351" y="145.9"/>

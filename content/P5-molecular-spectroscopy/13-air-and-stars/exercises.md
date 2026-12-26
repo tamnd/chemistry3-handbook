@@ -89,7 +89,7 @@ A cloud shows the first line of carbon monoxide at 115.2332 GHz and the second o
 
 - *(a)* The air presses on each square metre with 101,325 Pa, which is the weight of 10,330 kg. The mean molar mass of air is 29.0 g/mol. How many molecules of air are above one square metre?
 - *(b)* How many of them are carbon dioxide, with 426 in a million?
-- *(c)* In our model the optical depth in the middle of the band is 1100 for 420 ppm. How large is the mean shadow of one molecule? Compare it with a square whose side is 0.1 nm.
+- *(c)* In our model the optical depth in the middle of the band is 1100 for 420 ppm. It is 1.5 times the one of the way straight up, because light leaves on slanted ways, too. How large is the mean shadow of one molecule? Compare it with a square whose side is 0.1 nm.
 - *(d)* What is wrong with the sentence "so few molecules cannot catch the light"?
 :::
 

@@ -1,0 +1,11 @@
+key: wikipediaemc2026
+type: web
+title: "Equilibrium moisture content"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Equilibrium_moisture_content
+accessed: 2026-12-26
+open: true
+note: "The formula for wood with its constants, and the table for grains. The page gives the grains in percent and does not name the basis. The books that it cites were not opened."
+uses:
+  T2/11: "How much water stays in wood, corn and durum wheat at 21 °C."

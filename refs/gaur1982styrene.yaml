@@ -16,3 +16,4 @@ open: true
 note: "Read: Table 3, with the heat capacity, the enthalpy and the entropy of amorphous polystyrene from 0 to 600 K."
 uses:
   M1/08: "The entropy of the polymer at 298.15 K."
+  M1/99: "The list of the data at the end of the volume."

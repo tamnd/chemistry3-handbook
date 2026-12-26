@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-02-problem-drift-hour from figs/A3/a3-02-rest.py, function drift_hour; fig:noi-drift-hour -->
-<metadata id="m3-figure">{"name": "a3-02-problem-drift-hour", "source": "figs/A3/a3-02-rest.py", "function": "drift_hour", "labels": ["fig:noi-drift-hour"], "sha256": "3c8e6926a0ff46fee6252ad19afdb70ab30d66f53d0ceeb4b4937e1b8edf924d", "kind": "graph", "alt": "Readings in one hour. Seven hollow circles, the blanks, climb from 20 to 26. Between them in time, six full dots, the water, climb from 32.5 to 37.4."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-problem-drift-hour", "source": "figs/A3/a3-02-rest.py", "function": "drift_hour", "labels": ["fig:noi-drift-hour"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "alt": "Readings in one hour. Seven hollow circles, the blanks, climb from 20 to 26. Between them in time, six full dots, the water, climb from 32.5 to 37.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

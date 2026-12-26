@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-06-check-lactate from figs/B2/b2-06-travel.py, function without_arrows; fig:fer-check-lactate -->
-<metadata id="m3-figure">{"name": "b2-06-check-lactate", "source": "figs/B2/b2-06-travel.py", "function": "without_arrows", "labels": ["fig:fer-check-lactate"], "sha256": "3847dcb142787571fa5ae2329c0f013de5eff7a04d7cd9a1cac6cc66539226ab", "kind": "drawing", "alt": "Four cells around a band of blood: a muscle in a sprint, a red blood cell without mitochondria, a heart cell with mitochondria, and a liver cell. No arrows are drawn between the cells and the blood."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-check-lactate", "source": "figs/B2/b2-06-travel.py", "function": "without_arrows", "labels": ["fig:fer-check-lactate"], "sha256": "0fb379e042e97b0d37c48d7448bd3f66f63ddf9f579df0f2bbd75ff04538e7d3", "kind": "drawing", "alt": "Four cells around a band of blood: a muscle in a sprint, a red blood cell without mitochondria, a heart cell with mitochondria, and a liver cell. No arrows are drawn between the cells and the blood."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

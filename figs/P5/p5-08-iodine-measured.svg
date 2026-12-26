@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.5pt" height="231.69pt" viewBox="0 0 373.5 231.69">
 <!-- figure p5-08-iodine-measured from figs/P5/p5-08-iodine-measured.py, function draw; fig:fcp-iodine -->
-<metadata id="m3-figure">{"name": "p5-08-iodine-measured", "source": "figs/P5/p5-08-iodine-measured.py", "function": "draw", "labels": ["fig:fcp-iodine"], "sha256": "0ed89ed7064d0695d2c6a3178cb91151362ce3e3f3338a188c0ad1c4ea2ca893", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 580 to 500 nanometres, with the energy growing to the right. A row of about thirty bands climbs to a top near 533 nanometres and falls again. On the left the bands stand 95 per centimetre apart with smaller ones between them, on the right they crowd together until about 508 nanometres. The bands carry the numbers 18, 20, 25, 30, 35, 40, 45 and 50."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-iodine-measured", "source": "figs/P5/p5-08-iodine-measured.py", "function": "draw", "labels": ["fig:fcp-iodine"], "sha256": "333e8a2e7f1eb710a8aff6002c5f2cbc2efb87178ab9b367c8c792358cf13571", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 580 to 500 nanometres, with the energy growing to the right. A row of about thirty bands climbs to a top near 533 nanometres and falls again. On the left the bands stand 95 per centimetre apart with smaller ones between them, on the right they crowd together until about 508 nanometres. The bands carry the numbers 18, 20, 25, 30, 35, 40, 45 and 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

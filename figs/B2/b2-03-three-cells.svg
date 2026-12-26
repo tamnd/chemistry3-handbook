@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-03-three-cells from figs/B2/b2-03-cells.py, function cells; fig:adp-slide-three, fig:adp-three-cells -->
-<metadata id="m3-figure">{"name": "b2-03-three-cells", "source": "figs/B2/b2-03-cells.py", "function": "cells", "labels": ["fig:adp-slide-three", "fig:adp-three-cells"], "sha256": "7301898372f4529352f15d9ee248736ba7ac4e2a712f5b49d175116afa16d7bd", "kind": "graph", "alt": "Three bars that hang from zero. Each has a pale part of 30.5 kilojoules for one mole and a dark part below. E. coli reaches minus 47.9, the red blood cell minus 55.0, and the tired cell minus 44.2."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-three-cells", "source": "figs/B2/b2-03-cells.py", "function": "cells", "labels": ["fig:adp-slide-three", "fig:adp-three-cells"], "sha256": "e2649014b498c844d07272ec2aab77df7a8b5a5cc38ac98736a5a2d5e95165e5", "kind": "graph", "alt": "Three bars that hang from zero. Each has a pale part of 30.5 kilojoules for one mole and a dark part below. E. coli reaches minus 47.9, the red blood cell minus 55.0, and the tired cell minus 44.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

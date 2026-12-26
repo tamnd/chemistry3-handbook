@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p5-08-two-rows from figs/P5/p5-08-two-rows.py, function draw; fig:fcp-two-rows -->
-<metadata id="m3-figure">{"name": "p5-08-two-rows", "source": "figs/P5/p5-08-two-rows.py", "function": "draw", "labels": ["fig:fcp-two-rows"], "sha256": "f83fa4e05708f7e90b0aa3d4b22c5f80d9788674133eba1bbe0198d71d26573a", "kind": "spectrum", "alt": "The measured spectrum near 560 nanometres. Above the curve a comb with teeth at the tall bands, with the numbers 18 to 24. Below the curve a second comb with teeth at the smaller bands between them, with the numbers 19 to 26. Both combs have nearly the same distance of the teeth."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-two-rows", "source": "figs/P5/p5-08-two-rows.py", "function": "draw", "labels": ["fig:fcp-two-rows"], "sha256": "5f13c0fa877ff02e13ec11062ccea75d7305b5c48031718ac7fa5a6edc82a1cd", "kind": "spectrum", "alt": "The measured spectrum near 560 nanometres. Above the curve a comb with teeth at the tall bands, with the numbers 18 to 24. Below the curve a second comb with teeth at the smaller bands between them, with the numbers 19 to 26. Both combs have nearly the same distance of the teeth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

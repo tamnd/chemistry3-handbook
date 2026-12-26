@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p6-08-springs-that-cannot-start from figs/P6/p6-08-springs-that-cannot-start.py, function f; fig:qui-cannot-start -->
-<metadata id="m3-figure">{"name": "p6-08-springs-that-cannot-start", "source": "figs/P6/p6-08-springs-that-cannot-start.py", "function": "f", "labels": ["fig:qui-cannot-start"], "sha256": "c25c8a66e2a73411088601684d173da94c4660bf85b3d95b27c1653c2a6fc35b", "kind": "energy-profile", "alt": "Energies from 0 to 1400 kelvin. The ladder of lead has 28 narrow steps of 50. Its lowest eight levels hold 154, 131, 110, 93, 79, 67, 56 and 48 of a thousand springs. The ladder of diamond has two levels, at 0 with 987 and at 1300 with 13. The field of kT ends at 298."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-springs-that-cannot-start", "source": "figs/P6/p6-08-springs-that-cannot-start.py", "function": "f", "labels": ["fig:qui-cannot-start"], "sha256": "611d0532240a502267850c1432550650625a2c40c8ceb1163f15b8be3216819c", "kind": "energy-profile", "alt": "Energies from 0 to 1400 kelvin. The ladder of lead has 28 narrow steps of 50. Its lowest eight levels hold 154, 131, 110, 93, 79, 67, 56 and 48 of a thousand springs. The ladder of diamond has two levels, at 0 with 987 and at 1300 with 13. The field of kT ends at 298."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.7pt" height="189.82pt" viewBox="0 0 367.7 189.82">
 <!-- figure b2-03-long-wait-low-fall from figs/B2/b2-03-cells.py, function hill; fig:adp-long-wait -->
-<metadata id="m3-figure">{"name": "b2-03-long-wait-low-fall", "source": "figs/B2/b2-03-cells.py", "function": "hill", "labels": ["fig:adp-long-wait"], "sha256": "7301898372f4529352f15d9ee248736ba7ac4e2a712f5b49d175116afa16d7bd", "kind": "energy-profile", "alt": "Two hills between the same two ends. ATP with a partner stands high on the left, the products low on the right. The hill without an enzyme is high and dashed, the one with the enzyme is low. A red arrow measures the hill, a green one the fall between the ends."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-long-wait-low-fall", "source": "figs/B2/b2-03-cells.py", "function": "hill", "labels": ["fig:adp-long-wait"], "sha256": "e2649014b498c844d07272ec2aab77df7a8b5a5cc38ac98736a5a2d5e95165e5", "kind": "energy-profile", "alt": "Two hills between the same two ends. ATP with a partner stands high on the left, the products low on the right. The hill without an enzyme is high and dashed, the one with the enzyme is low. A red arrow measures the hill, a green one the fall between the ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

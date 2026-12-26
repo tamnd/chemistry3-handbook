@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-01-voltage-in-steps from figs/A3/a3-01-voltage-in-steps.py, function steps; fig:ins-voltage-steps -->
-<metadata id="m3-figure">{"name": "a3-01-voltage-in-steps", "source": "figs/A3/a3-01-voltage-in-steps.py", "function": "steps", "labels": ["fig:ins-voltage-steps"], "sha256": "261a3adf66bffccd8791387e7b273cadc8910a88374badc5043e5c81a39eac5c", "kind": "graph", "alt": "A smooth grey curve rises from 0 to nearly 1 volt in ten seconds. A blue staircase with eight steps goes with it, and each step has a number from 0 to 7 on the right. One step is 0.125 volts high."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-voltage-in-steps", "source": "figs/A3/a3-01-voltage-in-steps.py", "function": "steps", "labels": ["fig:ins-voltage-steps"], "sha256": "dd96c6e214949cfaa743f6454ffa9786e1a41a9f30594f06946a86a7bf2077a0", "kind": "graph", "alt": "A smooth grey curve rises from 0 to nearly 1 volt in ten seconds. A blue staircase with eight steps goes with it, and each step has a number from 0 to 7 on the right. One step is 0.125 volts high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

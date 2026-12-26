@@ -1,0 +1,14 @@
+key: schreiner1997
+type: article
+authors: [Peter R. Schreiner, Paul von Ragué Schleyer, Henry F. Schaefer]
+title: "Why the Classical and Nonclassical Norbornyl Cations Do Not Resemble the 2-endo- and 2-exo-Norbornyl Solvolysis Transition States"
+journal: Journal of Organic Chemistry
+volume: 62
+number: 13
+year: 1997
+pages: 4216-4228
+doi: 10.1021/jo9613388
+open: false
+note: "We read the abstract only: the two passes, the energy of the bridge, and the missing crowding on the endo side."
+uses:
+  O3/14: "The computed answer to the clock."

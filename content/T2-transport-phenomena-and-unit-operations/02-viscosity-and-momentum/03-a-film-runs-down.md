@@ -75,7 +75,7 @@ The mean is two thirds of this, 59 µm. On 200 cm² this is 1.2 cm³, and 1.5 g.
 The mean film on a sheet of 10 cm against the time, for syrup and for water. The curve falls fast at first and then hardly at all. On screen a slider moves the time.
 :::
 
-Here is the rest of the answer. The spoon still shines after ten minutes because each layer waits for the one outside of it, and the last layer sits at the wall, where nothing moves. With water the same law holds, and the film is seven times thinner. After a minute it is 9 µm on average. Then it dries, and syrup does not.
+Here is the rest of the answer. The spoon still shines after ten minutes because each loss makes the film thinner, and a thinner film runs slower. What is left lies close to the wall, where hardly anything moves. With water the same law holds, and the film is seven times thinner. After a minute it is 9 µm on average. Then it dries, and syrup does not.
 
 This law has uses. You will weigh such a film in @sec:vsc-lab-question and get the viscosity from it. And when a painter is unhappy, it is because of this law, too.
 
