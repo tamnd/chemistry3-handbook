@@ -1,5 +1,5 @@
 ---
-title: A Ladder of Strips
+title: Volts on Strips of Paper
 ---
 
 Can a ruler do the arithmetic of life? The ladder of this chapter is a picture with a scale. So each step on it is a length, and a length you can cut out and lay on the table.

@@ -1,0 +1,3 @@
+- Fixed: Two pairs of sections had the same name in two volumes. "A Ladder of Strips" in B2 Chapter 4 is now "Volts on Strips of Paper", and the first section of P5 Chapter 9 is now "What the Leaf Takes".
+- Fixed: One unit in B2 Chapter 7 was written with letters that the book font does not have.
+- Fixed: In the Vietnamese text of O2 Chapter 5, a reference to P2 names the volume once, not twice.

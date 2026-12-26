@@ -44,7 +44,7 @@ Why the last phosphate pays so well (standard values, with water as the taker). 
 :::
 
 ::: example ex:gly-the-pin (How strong is the spring?)
-Phosphoenolpyruvate + water → pyruvate + $\mathrm{P_i}$ has −61.9 kJ/mol [@wikipediaglycolysis2026]. *Which part of it is the turn from enol to ketone? Does this agree with what one knows of other enols?*
+Phosphoenolpyruvate + water → pyruvate + $\mathrm{P_i}$ has −61.9 kJ/mol [@bettendorff2026]. *Which part of it is the turn from enol to ketone? Does this agree with what one knows of other enols?*
 
 *Solution.* Split the reaction in two. First water takes the phosphate and leaves a free enol. If this seat is an ordinary one, it gives 13.8 kJ/mol. The rest is the turn:
 $$ -61.9 + 13.8 = \qty{-48.1}{kJ/mol}. $$
@@ -53,7 +53,7 @@ Now compare. At 25 °C a turn worth 48.1 kJ/mol means $K = \mathrm{e}^{48.1/2.47
 *Check.* The two sizes agree within a few kJ/mol. The seat on an enol is a little better than an ordinary one, so our 13.8 is a guess, and the true share of the turn is a little smaller.
 :::
 
-ADP takes the group and gets 30.5 of the 61.9 into the new ATP. The standard value of step 10 is what is left over: $-61.9 + 30.5 = -31.4$. (The table has −31.7, because its numbers come from more than one measurement.) So even after the pay there is a long way down. This last step does not run back in the cell.
+ADP takes the group and gets 30.5 of the 61.9 into the new ATP. The standard value of step 10 is what is left over: $-61.9 + 30.5 = -31.4$. (Our table of the ten steps has −31.7, for it comes from another source.) So even after the pay there is a long way down. This last step does not run back in the cell.
 
 Look back at steps 8 and 9. In numbers they are nearly nothing, +4.4 and +1.8 kJ/mol. They did not *make* energy. The fall from the acid with two OH groups to pyruvate was there all the time. The two steps put the phosphate on the one place where it has to wait for this fall.
 
