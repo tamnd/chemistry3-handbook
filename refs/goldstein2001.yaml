@@ -1,0 +1,15 @@
+key: goldstein2001
+type: article
+authors: [Bernard D. Goldstein]
+title: "The precautionary principle also applies to public health actions"
+journal: "American Journal of Public Health"
+volume: 91
+number: 9
+year: 2001
+pages: "1358-1361"
+doi: 10.2105/AJPH.91.9.1358
+accessed: 2026-12-25
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/14: "The wells of Bangladesh as a case in which a careful act did harm."

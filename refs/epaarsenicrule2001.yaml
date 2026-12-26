@@ -1,0 +1,11 @@
+key: epaarsenicrule2001
+type: report
+title: "National Primary Drinking Water Regulations; Arsenic and Clarifications to Compliance and New Source Contaminants Monitoring; Final Rule"
+publisher: "U.S. Environmental Protection Agency"
+year: 2001
+url: "https://www.govinfo.gov/content/pkg/FR-2001-01-22/pdf/01-1668.pdf"
+accessed: 2026-12-25
+open: true
+note: "66 FR 6976, 22 January 2001. Read in parts: the choice of the limit, the tables of costs, benefits and costs for a household, and the estimate of the risk."
+uses:
+  E2/14: "Four possible limits for arsenic, each with its costs and with the deaths avoided."

@@ -214,7 +214,7 @@
     vi: rủi ro
   forms:
     en: [risks]
-  home: E2/14-risk-and-decision
+  home: E2/14-risk-and-decision/01-how-much-for-how-long
   prerequisites: [hazard]
 - id: box-model
   term:
@@ -490,5 +490,5 @@
   term:
     en: precautionary principle
     vi: nguyên tắc phòng ngừa
-  home: E2/14-risk-and-decision
+  home: E2/14-risk-and-decision/05-when-nobody-knows
   prerequisites: [risk]

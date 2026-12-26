@@ -1,0 +1,53 @@
+# E2, chapter 14. The two invented measures of sec:jdg-move: x million in A save 40(1 - e^(-x/3)) lives, y million in B save
+# 25(1 - e^(-y/6)). The point is at the top when the two slopes differ by less than 0.1 lives for a million. The still picture is
+# figs/E2/e2-14-graphs.py (move).
+inputs:
+  - key: money
+    label: {en: "Money for both, in millions", vi: "Tiền cho cả hai, tính bằng triệu"}
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+  - key: share
+    label: {en: "Share for measure A, in percent", vi: "Phần cho biện pháp A, tính bằng phần trăm"}
+    min: 0
+    max: 100
+    step: 1
+    start: 30
+readout:
+  - key: lives
+    label: {en: "Lives saved by both", vi: "Số người được cứu nhờ cả hai"}
+    digits: 1
+  - key: nextA
+    label: {en: "0.1 million more for A would save", vi: "Thêm 0,1 triệu cho A sẽ cứu"}
+    digits: 2
+  - key: nextB
+    label: {en: "0.1 million more for B would save", vi: "Thêm 0,1 triệu cho B sẽ cứu"}
+    digits: 2
+say:
+  toA:
+    en: "The next bit of money does more in A. Move the share to the right."
+    vi: "Đồng tiền tiếp theo có ích hơn ở A. Hãy dời phần tiền sang bên phải."
+  toB:
+    en: "The next bit of money does more in B. Move the share to the left."
+    vi: "Đồng tiền tiếp theo có ích hơn ở B. Hãy dời phần tiền sang bên trái."
+  top:
+    en: "You are at the top. A small step to either side changes almost nothing."
+    vi: "Bạn đang ở đỉnh. Một bước nhỏ sang bên nào cũng gần như không đổi gì."
+  all:
+    en: "Even the last bit of money does more in A. With so little money, B gets none."
+    vi: "Ngay cả đồng tiền cuối cùng cũng có ích hơn ở A. Với ít tiền như vậy, B không nhận được gì."
+# Computed a second time by an own program with thirty digits and an own series for e^x.
+checks:
+  - in: {money: 10, share: 57}
+    out: {lives: 46.80781846444, nextA: 0.1961377033456, nextB: 0.2018042394097, say: top}
+  - in: {money: 10, share: 30}
+    out: {lives: 42.49974175528, nextA: 0.482420905364, nextB: 0.1286760641642, say: toA}
+  - in: {money: 10, share: 80}
+    out: {lives: 44.30737918674, nextA: 0.09111753932207, nextB: 0.2960805213769, say: toB}
+  - in: {money: 2, share: 100}
+    out: {lives: 19.4633152387, nextA: 0.6732726096473, nextB: 0.4132136544596, say: all}
+  - in: {money: 20, share: 0}
+    out: {lives: 24.10815016632, nextA: 1.31135598072, nextB: 0.01474098116018, say: toA}
+  - in: {money: 5, share: 79}
+    out: {lives: 33.29248493246, nextA: 0.3514791224752, nextB: 0.3468751033138, say: top}

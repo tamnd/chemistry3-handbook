@@ -1,0 +1,15 @@
+key: slovic1987
+type: article
+authors: [Paul Slovic]
+title: "Perception of risk"
+journal: "Science"
+volume: 236
+number: 4799
+year: 1987
+pages: "280-285"
+doi: 10.1126/science.3563507
+accessed: 2026-12-25
+open: false
+note: "We read the manuscript of the author in the archive of the University of Oregon, not the printed page."
+uses:
+  E2/14: "Dread and the unknown as the two axes on which people place a danger."

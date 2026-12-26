@@ -1,0 +1,10 @@
+key: nwslightningodds2026
+type: web
+title: "How Dangerous is Lightning?"
+publisher: "National Weather Service"
+year: 2026
+url: "https://www.weather.gov/safety/lightning-odds"
+accessed: 2026-12-25
+open: true
+uses:
+  E2/14: "The deaths by lightning in a year in the United States, and the number of people."

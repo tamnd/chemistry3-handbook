@@ -1,0 +1,10 @@
+key: epamortalityrisk2026
+type: web
+title: "Mortality Risk Valuation"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: "https://www.epa.gov/environmental-economics/mortality-risk-valuation"
+accessed: 2026-12-25
+open: true
+uses:
+  E2/14: "What the value of a statistical life means, and the number that the office uses."
