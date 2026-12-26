@@ -1,0 +1,11 @@
+key: pubchemhydrogen2026
+type: web
+title: "PubChem, compound 783, hydrogen"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/783
+accessed: 2026-12-24
+open: true
+note: "Extremely flammable gas (H220), gas under pressure (H280)."
+uses:
+  O3/09: "The hazard of hydrogen at its first mention."

@@ -1,0 +1,14 @@
+key: deturi1999
+type: article
+authors: [Vincent F. DeTuri, Kent M. Ervin]
+title: "Competitive Threshold Collision-Induced Dissociation: Gas-Phase Acidities and Bond Dissociation Energies for a Series of Alcohols"
+journal: Journal of Physical Chemistry A
+volume: 103
+number: 35
+year: 1999
+pages: 6911-6920
+doi: 10.1021/jp991459m
+open: false
+note: We know the title only.
+uses:
+  O3/04: "Four alcohols in one paper. The numbers were read in the NIST WebBook."

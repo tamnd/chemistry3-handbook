@@ -34,7 +34,7 @@ After this chapter you can:
 3. The place of a particle has the spread $\Delta x$. What is the smallest spread that its momentum can have?
 4. A gas takes in infrared light with a wavelength of 3.46 µm. What is the energy of one photon, in electronvolts?
 
-These are the answers. In question 1 the time is $2\pi\sqrt{m/k} = 0.31$ s. If the root is new to you, F1 has it (@der:eig-co2 and the lines after it). In question 2 the function bends away from the axis and sinks to zero. In question 3 it is $\hbar/(2\Delta x)$, from Chapter 3. In question 4 it is 0.358 eV (@eq:lin-photon in P1). The gas is hydrogen chloride, and you will meet this photon again.
+These are the answers. In question 1 the time is $2\pi\sqrt{m/k} = 0.31$ s. If the root is new to you, F1 has it (@der:eig-co2 and the lines after it). In question 2 the function bends away from the axis and sinks to zero. In question 3 it is $\hbar/(2\Delta x)$, from Chapter 3. In question 4 it is 0.358 eV (@eq:lin-photon). The gas is hydrogen chloride, and you will meet this photon again.
 
 ## Predict
 

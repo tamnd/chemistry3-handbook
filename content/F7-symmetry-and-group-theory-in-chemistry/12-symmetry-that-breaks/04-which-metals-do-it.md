@@ -45,9 +45,9 @@ The three distances from metal to oxygen in six crystals of one family. The holl
 
 *Second look.* Not one of the six is a perfect octahedron. Manganese is d⁵ and zinc is d¹⁰, and still their distances differ by 5 pm. This is not the theorem. The water molecules hold on to sulfate and ammonium ions, and these pull at them in three different ways. The crystal took the moves away before any electron could. *So the theorem does not meet a regular octahedron here.* It meets one that is a little bent already, and copper makes a large difference from a small one.
 
-*Third look.* Iron(II) is d⁶, with a weak effect. Its spread is 6.8 pm, the second largest. Is this the weak effect of $\mathrm{t_{2g}}$? Perhaps. But cobalt(II), d⁷, should show one too, and it has 4.0 pm, less than manganese with its 5.0. The neighbors in the crystal make spreads of this size without any help. One number that fits is no proof.
+*Third look.* Iron(II) is d⁶, with a weak effect. Its spread is 6.8 pm, the second largest. Is this the weak effect of $\mathrm{t_{2g}}$? Perhaps. But cobalt(II), d⁷, should show one too, and it has 4.0 pm, less than manganese with its 5.0. The neighbours in the crystal make spreads of this size without any help. One number that fits is no proof.
 
-*Fourth look.* Copper has not two far neighbors and four near ones. It has three different distances: 196.6, 208.6 and 220.0 pm. The theorem never promised two and four. It said that the regular shape is left. And three measured lengths can be a mean over many ions themselves (@sec:brk-mean). These numbers by themselves do not say it.
+*Fourth look.* Copper has not two far neighbours and four near ones. It has three different distances: 196.6, 208.6 and 220.0 pm. The theorem never promised two and four. It said that the regular shape is left. And three measured lengths can be a mean over many ions themselves (@sec:brk-mean). These numbers by themselves do not say it.
 
 ::: remark
 A second row tells the same. The difluorides of the metals from chromium to zinc are crystals in which six fluoride ions stand round each metal. Two of them are out of the row, with four short distances and two long ones. They are those of chromium(II) and copper(II) [@ceulemans2023]. These two are d⁴ and d⁹, and you had marked them before you saw a crystal.
@@ -83,7 +83,7 @@ Now look at the hollow marks in @fig:brk-distances. From manganese to nickel the
 The theorem holds in the same way for all three curves. Where their valleys lie, the slope and the spring decide.
 :::
 
-The blue salt of copper shows it. In $\ce{CuSO4.5H2O}$ there are two kinds of places for copper. In one kind the two far neighbors stand at 236 pm, in the other at 241 pm [@cod7061270]. The same metal, the same charge, the same crystal, and two different answers.
+The blue salt of copper shows it. In $\ce{CuSO4.5H2O}$ there are two kinds of places for copper. In one kind the two far neighbours stand at 236 pm, in the other at 241 pm [@cod7061270]. The same metal, the same charge, the same crystal, and two different answers.
 
 So ask five questions when you talk about such a thing, and ask the right one for each answer.
 

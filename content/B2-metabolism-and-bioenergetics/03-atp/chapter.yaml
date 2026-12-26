@@ -1,0 +1,35 @@
+title: "ATP"
+budget: 38
+concepts: [phosphoryl-transfer, phosphocreatine]
+figures:
+  - b2-03-opening-bond-riddle
+  - b2-03-three-views-atp
+  - b2-03-break-and-make-again
+  - b2-03-four-charges
+  - b2-03-turn-atp
+  - b2-03-phosphate-shares
+  - b2-03-water-around
+  - b2-03-check-which-reason
+  - b2-03-not-to-water
+  - b2-03-in-line-transfer
+  - b2-03-pocket-shuts-out-water
+  - b2-03-check-the-arrows
+  - b2-03-long-wait-low-fall
+  - b2-03-a-hundred-million
+  - b2-03-three-cells
+  - b2-03-check-tired-cell
+  - b2-03-store-and-coin
+  - b2-03-first-ten-seconds
+  - b2-03-check-the-store
+  - b2-03-price-list
+  - b2-03-why-the-middle
+  - b2-03-map-the-coin
+  - b2-03-data-doubts
+  - b2-03-error-energy-in-the-bond
+  - b2-03-summary-atp
+  - b2-03-problem-list-with-a-gap
+  - b2-03-problem-change-one-atom
+  - b2-03-problem-two-curves
+sims: []
+data: [phosphates, three-cells, atp-in-a-crystal]
+sources: [bennett2009, bettendorff2026, bionumbersatp2026, calbet2020, franovic2023, hallyang2026, kovalevsky2012, uminski2025, valkovic2017, wikipediaatp2026, wikipediaglycolysis2026, wikipediaphosphocreatine2026]

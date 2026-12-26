@@ -1,0 +1,55 @@
+# B2, chapter 13. The row of gates of the text: resistances 12, 3 and 3, and a start that stays at 180. The rate of each step grows in proportion to
+# its enzyme and to the drop across it. The still picture is figs/B2/b2-13-ten-times-the-enzyme.py.
+inputs:
+  - key: one
+    label: {en: "Enzyme of gate 1, times the start", vi: "Enzyme của cửa 1, gấp mấy lần lúc đầu"}
+    min: 0.25
+    max: 10
+    step: 0.25
+    start: 1
+  - key: two
+    label: {en: "Enzyme of gate 2, times the start", vi: "Enzyme của cửa 2, gấp mấy lần lúc đầu"}
+    min: 0.25
+    max: 10
+    step: 0.25
+    start: 1
+  - key: three
+    label: {en: "Enzyme of gate 3, times the start", vi: "Enzyme của cửa 3, gấp mấy lần lúc đầu"}
+    min: 0.25
+    max: 10
+    step: 0.25
+    start: 1
+readout:
+  - key: flux
+    label: {en: "Flux", vi: "Dòng chất"}
+    digits: 1
+  - key: c1
+    label: {en: "Share of gate 1", vi: "Phần của cửa 1"}
+    digits: 2
+  - key: c2
+    label: {en: "Share of gate 2", vi: "Phần của cửa 2"}
+    digits: 2
+  - key: c3
+    label: {en: "Share of gate 3", vi: "Phần của cửa 3"}
+    digits: 2
+say:
+  one:
+    en: "One gate has most of the control. More of this enzyme helps, and more of the others helps little."
+    vi: "Một cửa giữ phần lớn quyền điều khiển. Thêm enzyme này thì có ích, thêm các enzyme kia thì ít tác dụng."
+  shared:
+    en: "The control is shared. No single enzyme can bring much more flux."
+    vi: "Quyền điều khiển được chia ra. Không một enzyme nào có thể làm dòng chất tăng nhiều."
+# The numbers come from a second program (Python with fractions).
+checks:
+  - in: {one: 1, two: 1, three: 1}
+    out: {flux: 10, c1: 0.666666666667, c2: 0.166666666667, c3: 0.166666666667, say: one}
+  - in: {one: 2, two: 1, three: 1}
+    out: {flux: 15, c1: 0.5, c2: 0.25, c3: 0.25, say: shared}
+  - in: {one: 1, two: 2, three: 1}
+    out: {flux: 10.9090909091, c1: 0.727272727273, c2: 0.0909090909091, c3: 0.181818181818, say: one}
+  - in: {one: 10, two: 1, three: 1}
+    out: {flux: 25, c1: 0.166666666667, c2: 0.416666666667, c3: 0.416666666667, say: shared}
+  - in: {one: 1, two: 0.25, three: 1}
+    out: {flux: 6.66666666667, c1: 0.444444444444, c2: 0.444444444444, c3: 0.111111111111, say: shared}
+  - in: {one: 4, two: 1, three: 1}
+    out: {flux: 20, c1: 0.333333333333, c2: 0.333333333333, c3: 0.333333333333, say: shared}

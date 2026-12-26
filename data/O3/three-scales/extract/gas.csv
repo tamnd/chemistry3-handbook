@@ -1,0 +1,21 @@
+acid,id,heat_kJ_per_mol,error,from,also
+hydrogen iodide,C10034852,1315.24,0.084,"Pelaez, Blondel, et al., 2009",
+hydrogen bromide,C10035106,1353.69,0.21,"Blondel, Cacciani, et al., 1989",
+hydrogen chloride,C7647010,1394.9,,"Martin and Hepburn, 1998",
+benzoic acid,C65850,1423,9.2,"Fujio, McIver, et al., 1981",
+benzenethiol,C108985,1424,8.8,"Taft and Bordwell, 1988",
+acetic acid,C64197,1457,5.9,"Angel and Ervin, 2006","1456, 1459, 1459 and 1435.9"
+phenol,C108952,1462,10,mean of 6,
+cyclopentadiene,C542927,1481,9.2,"Bartmess, Scott, et al., 1979","1485 and 1495"
+"2,2,2-trifluoroethanol",C75898,1513,10,"Bartmess, Scott, et al., 1979",
+acetone,C67641,1543,8.8,"Brinkman, Berger, et al., 1993","1544, 1546 and 1538"
+hydrogen fluoride,C7664393,1555,5,mean of 6,
+acetonitrile,C75058,1560,8.8,"Bartmess, Scott, et al., 1979","1544, 1562, 1568 and 1534"
+2-methylpropan-2-ol,C75650,1568,4.2,"Ramond, Davico, et al., 2000","1567, 1573.2 and 1566"
+propan-2-ol,C67630,1569,4.2,"Ramond, Davico, et al., 2000","1571, 1576 and 1572"
+ethanol,C64175,1587,4.2,"Ramond, Davico, et al., 2000","1582, 1579 and 1586.2"
+methanol,C67561,1597,8,mean of 6,
+toluene,C108883,1599.7,1.9,"Gunion, Gilles, et al., 1992","1593, 1587, 1577 and 1609"
+ammonia,C7664417,1688.0,1.2,"Wickham-Jones, Ervin, et al., 1989",
+methane,C74828,1743.6,2.9,"Ellison, Engelking, et al., 1978","1749"
+water,,1635,,reich page 10,

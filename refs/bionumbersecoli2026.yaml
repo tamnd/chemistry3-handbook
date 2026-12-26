@@ -9,3 +9,4 @@ open: true
 note: "Size, volume and mass; the dry mass runs from 0.15 to 0.87 pg with the growth rate."
 uses:
   B1/01: "Size and mass of the model bacterium."
+  A3/04: "The length of a bacterium beside the lines of a film."

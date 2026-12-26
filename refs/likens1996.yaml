@@ -1,0 +1,14 @@
+key: likens1996
+type: article
+authors: ["G. E. Likens", "C. T. Driscoll", "D. C. Buso"]
+title: "Long-Term Effects of Acid Rain: Response and Recovery of a Forest Ecosystem"
+journal: "Science"
+volume: "272"
+number: "5259"
+year: 1996
+pages: "244-246"
+doi: "10.1126/science.272.5259.244"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/07: "The soil of a forest lost calcium by acid rain, and so its stream recovers late."

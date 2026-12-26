@@ -26,7 +26,7 @@ A wall is one way to keep an ion in its place. A net of threads is another, and 
 
 ## Equal products {#sec:wal-equal-products}
 
-Now follow the two small ions. Both may cross, and both are at rest. So each of them fits the voltage by itself (@eq:pot-balance-voltage). Use the short sign
+Now follow the two small ions. Both may cross, and both are at rest. So each of them fits the voltage by itself @eq:pot-balance-voltage. Use the short sign
 $$ u = \frac{F\,\Delta\varphi}{RT}, $$ {#eq:wal-u}
 the voltage counted in steps of $RT/F$, 25.7 mV at 25 °C. Then
 $$ c_{\ce{K}}^\mathrm{in} = c\,\mathrm{e}^{-u}, \qquad c_{\ce{Cl}}^\mathrm{in} = c\,\mathrm{e}^{u}. $$ {#eq:wal-two-ions}

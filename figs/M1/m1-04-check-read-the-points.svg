@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.59pt" height="208.87pt" viewBox="0 0 334.59 208.87">
 <!-- figure m1-04-check-read-the-points from figs/M1/m1-04-check-read-the-points.py, function read; fig:stg-check-read-the-points -->
-<metadata id="m3-figure">{"name": "m1-04-check-read-the-points", "source": "figs/M1/m1-04-check-read-the-points.py", "function": "read", "labels": ["fig:stg-check-read-the-points"], "sha256": "99358e67f7765d0d877f7eb6ba6a3374296db5e4c6198f4d61cf4a816e206376", "kind": "graph", "alt": "The free ends in percent on a scale in factors of ten, from 100 to 1, against the time from 0 to 24 hours. The batch L falls all the time, to 1 percent at 24 hours. The batch M falls at first in the same way and then stays near 2 percent. The batch N stops near 33 percent after a few hours."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-check-read-the-points", "source": "figs/M1/m1-04-check-read-the-points.py", "function": "read", "labels": ["fig:stg-check-read-the-points"], "sha256": "8e5fcab277ff00094a9d725683722f5e1cea3ecc9863d03c3a3a58bd0ab2ac25", "kind": "graph", "alt": "The free ends in percent on a scale in factors of ten, from 100 to 1, against the time from 0 to 24 hours. The batch L falls all the time, to 1 percent at 24 hours. The batch M falls at first in the same way and then stays near 2 percent. The batch N stops near 33 percent after a few hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

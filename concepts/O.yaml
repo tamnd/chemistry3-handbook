@@ -725,7 +725,7 @@
   term:
     en: isotopic labelling
     vi: phương pháp đánh dấu đồng vị
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/03-a-marked-atom
   prerequisites: [isotope]
 - id: crossover-experiment
   term:
@@ -733,7 +733,7 @@
     vi: thí nghiệm trao đổi chéo
   forms:
     en: [crossover experiments, crossover test, crossover tests]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/04-together-or-apart
   prerequisites: [isotopic-labelling, reaction-mechanism]
 - id: microscopic-reversibility
   term:
@@ -741,7 +741,7 @@
     vi: tính thuận nghịch vi mô
   forms:
     en: [principle of microscopic reversibility]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/05-the-way-back
   prerequisites: [transition-state, chemical-equilibrium]
 - id: bond-dissociation-energy
   term:
@@ -765,7 +765,7 @@
     vi: hiệu ứng lập thể electron
   forms:
     en: [stereoelectronic effects]
-  home: O3/03-conformation-and-hyperconjugation
+  home: O3/03-conformation-and-hyperconjugation/03-they-lend
   prerequisites: [hyperconjugation, conformation]
 - id: leveling-effect
   term:
@@ -773,7 +773,7 @@
     vi: hiệu ứng san bằng của dung môi
   forms:
     en: [levelling]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/01-what-water-hides
   prerequisites: [acid-constant]
 - id: acidity-function
   term:
@@ -781,7 +781,7 @@
     vi: hàm acid
   forms:
     en: [acidity functions]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acid-constant, ph]
 - id: superacid
   term:
@@ -789,7 +789,7 @@
     vi: siêu acid
   forms:
     en: [superacids]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acidity-function]
 - id: gas-phase-acidity
   term:
@@ -797,7 +797,7 @@
     vi: độ acid trong pha khí
   forms:
     en: [gas-phase acidities]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/03-one-proton-in-the-vacuum
   prerequisites: [acid-constant, enthalpy-of-formation]
 - id: saturation-kinetics
   term:
@@ -819,7 +819,7 @@
     vi: thể tích hoạt hoá
   forms:
     en: [volumes of activation]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/03-pressure-asks-for-size
   prerequisites: [transition-state]
 - id: more-o-ferrall-jencks-diagram
   term:
@@ -827,7 +827,7 @@
     vi: "giản đồ More O'Ferrall-Jencks"
   forms:
     en: ["More O'Ferrall-Jencks diagrams"]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/04-a-map-with-two-roads
   prerequisites: [transition-state, hammond-postulate]
 - id: linear-free-energy-relation
   term:
@@ -835,7 +835,7 @@
     vi: quan hệ tuyến tính năng lượng tự do
   forms:
     en: [linear free-energy relations]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [gibbs-energy, rate-constant]
 - id: hammett-equation
   term:
@@ -843,7 +843,7 @@
     vi: phương trình Hammett
   forms:
     en: ["Hammett's equation"]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [linear-free-energy-relation]
 - id: substituent-constant
   term:
@@ -851,7 +851,7 @@
     vi: hằng số nhóm thế
   forms:
     en: [substituent constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/01-acids-as-a-ruler
   prerequisites: [hammett-equation, acid-constant]
 - id: reaction-constant
   term:
@@ -859,7 +859,7 @@
     vi: hằng số phản ứng
   forms:
     en: [reaction constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [hammett-equation]
 - id: primary-isotope-effect
   term:
@@ -867,7 +867,7 @@
     vi: hiệu ứng đồng vị bậc một
   forms:
     en: [primary isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/01-the-energy-that-cold-leaves
   prerequisites: [isotope-effect, zero-point-energy]
 - id: secondary-isotope-effect
   term:
@@ -875,7 +875,7 @@
     vi: hiệu ứng đồng vị bậc hai
   forms:
     en: [secondary isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/03-the-spy-that-only-watches
   prerequisites: [isotope-effect]
 - id: solvent-isotope-effect
   term:
@@ -883,7 +883,7 @@
     vi: hiệu ứng đồng vị của dung môi
   forms:
     en: [solvent isotope effects]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/04-heavy-water
   prerequisites: [isotope-effect]
 - id: natural-abundance-isotope-effect
   term:
@@ -891,7 +891,7 @@
     vi: hiệu ứng đồng vị ở độ phổ biến tự nhiên
   forms:
     en: [isotope effects at natural abundance]
-  home: O3/08-isotopes-as-spies
+  home: O3/08-isotopes-as-spies/05-one-in-ninety
   prerequisites: [isotope-effect, isotopic-abundance]
 - id: curtin-hammett-principle
   term:
@@ -903,13 +903,13 @@
   term:
     en: nucleophilicity
     vi: tính nucleophile
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [nucleophile, rate-constant]
 - id: electrophilicity
   term:
     en: electrophilicity
     vi: tính electrophile
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [electrophile, rate-constant]
 - id: mayr-equation
   term:
@@ -917,7 +917,7 @@
     vi: phương trình Mayr
   forms:
     en: ["Mayr's equation"]
-  home: O3/10-nucleophiles-on-one-scale
+  home: O3/10-nucleophiles-on-one-scale/02-lines-that-run-side-by-side
   prerequisites: [nucleophilicity, electrophilicity]
 - id: ion-pair
   term:
@@ -925,7 +925,7 @@
     vi: cặp ion
   forms:
     en: [ion pairs]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/04-not-yet-free
   prerequisites: [carbocation]
 - id: ionizing-power
   term:
@@ -933,19 +933,19 @@
     vi: khả năng ion hoá của dung môi
   forms:
     en: [ionising power of a solvent]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/02-a-number-for-a-solvent
   prerequisites: [solvolysis]
 - id: specific-acid-catalysis
   term:
     en: specific acid catalysis
     vi: xúc tác acid đặc trưng
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/02-the-buffer-test
   prerequisites: [catalyst, ph]
 - id: general-acid-catalysis
   term:
     en: general acid catalysis
     vi: xúc tác acid tổng quát
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/02-the-buffer-test
   prerequisites: [specific-acid-catalysis]
 - id: bronsted-relation
   term:
@@ -953,7 +953,7 @@
     vi: hệ thức Brønsted
   forms:
     en: [Brønsted plot, Brønsted plots]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/03-bronsteds-line
   prerequisites: [general-acid-catalysis, linear-free-energy-relation]
 - id: effective-molarity
   term:
@@ -961,7 +961,7 @@
     vi: nồng độ mol hiệu dụng
   forms:
     en: [effective molarities]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/04-the-rope
   prerequisites: [rate-constant]
 - id: neighbouring-group-participation
   term:
@@ -969,7 +969,7 @@
     vi: sự tham gia của nhóm lân cận
   forms:
     en: [help of a neighbouring group]
-  home: O3/12-catalysis-by-acids-bases-and-neighbours
+  home: O3/12-catalysis-by-acids-bases-and-neighbours/04-the-rope
   prerequisites: [nucleophilic-substitution, effective-molarity]
 - id: potential-energy-surface
   term:
@@ -977,7 +977,7 @@
     vi: bề mặt thế năng
   forms:
     en: [potential energy surfaces]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
   prerequisites: [potential-energy-curve, transition-state]
 - id: reaction-trajectory
   term:
@@ -985,7 +985,7 @@
     vi: quỹ đạo của phản ứng
   forms:
     en: [trajectories of a reaction]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/01-a-map-and-a-ball
   prerequisites: [potential-energy-surface]
 - id: reaction-path-bifurcation
   term:
@@ -993,7 +993,7 @@
     vi: sự phân nhánh của đường phản ứng
   forms:
     en: [fork after the pass]
-  home: O3/13-dynamics-beyond-the-hill
+  home: O3/13-dynamics-beyond-the-hill/03-a-fork-after-the-pass
   prerequisites: [reaction-trajectory]
 - id: nonclassical-ion
   term:

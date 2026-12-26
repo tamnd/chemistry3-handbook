@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m1-04-who-joins-whom from figs/M1/m1-04-who-joins-whom.py, function crowds; fig:stg-who-joins-whom -->
-<metadata id="m3-figure">{"name": "m1-04-who-joins-whom", "source": "figs/M1/m1-04-who-joins-whom.py", "function": "crowds", "labels": ["fig:stg-who-joins-whom"], "sha256": "5eb54ca0b36059ddc4fab2c9e7e01148bef3134b42d3a1c7165e801ce564340e", "kind": "particles", "alt": "Four groups of one hundred squares. After 50 links nearly all pieces have one to three squares, and the longest has seven. After 80 links there are twenty chains, and the longest has 16 units. After 90 links there are ten chains and after 95 links five, the longest with 32 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-who-joins-whom", "source": "figs/M1/m1-04-who-joins-whom.py", "function": "crowds", "labels": ["fig:stg-who-joins-whom"], "sha256": "c520ed49960d4f2477558e200bcd294095c2aa87b3e233de77ecf6bffff3f6a2", "kind": "particles", "alt": "Four groups of one hundred squares. After 50 links nearly all pieces have one to three squares, and the longest has seven. After 80 links there are twenty chains, and the longest has 16 units. After 90 links there are ten chains and after 95 links five, the longest with 32 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

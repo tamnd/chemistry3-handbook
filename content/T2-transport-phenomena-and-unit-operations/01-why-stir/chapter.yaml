@@ -1,0 +1,7 @@
+title: Why Stir?
+budget: 40
+concepts: [random-walk, diffusion-coefficient, molar-flux, ficks-law, advection]
+figures: [t2-01-opening-striped-glass, t2-01-three-views-spreading, t2-01-look-here-first, t2-01-map-of-part-one, t2-01-fast-and-going-nowhere, t2-01-coin-walk, t2-01-crowd-after-steps, t2-01-squares-add-up, t2-01-width-against-root, t2-01-check-which-crowd, t2-01-clock-slider, t2-01-distance-against-time, t2-01-twice-the-way, t2-01-ladder-of-ways, t2-01-who-crosses-the-line, t2-01-same-rule-in-both-boxes, t2-01-slope-and-flux, t2-01-history-graham-fick, t2-01-slice-balance, t2-01-spread-by-hand, t2-01-profile-in-four-times, t2-01-check-where-is-the-flux, t2-01-free-path-in-gas-and-liquid, t2-01-cage-that-opens, t2-01-scale-of-d, t2-01-d-of-water-with-temperature, t2-01-spoon-folds, t2-01-folds-and-time, t2-01-flow-against-diffusion, t2-01-when-stirring-is-useless, t2-01-lab-striped-page, t2-01-error-they-want-to-go, t2-01-summary-why-stir, t2-01-problem-three-profiles, t2-01-problem-ink-in-a-river]
+sims: []
+data: [F1/water-diffusion]
+sources: [bionumbers2026, chi2005, dietrich2018, fick1855, fisher2011, gostingmorris1949, marreromason1972, miller2006, philibert2005, poisoncontrolbattery2026, wikipediaalveolus2026, wikipediacelegans2026, wikipediadiffusivity2026, wikipediameanfreepath2026]

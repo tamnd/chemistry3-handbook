@@ -1,0 +1,39 @@
+# P5, chapter 10. A wave with 10 swings in each unit of time falls as e to the power -t/life. The peak of its tones is 1/(pi life) wide at half height.
+# The still picture is figs/P5/p5-10-cut-the-wave.py.
+inputs:
+  - key: life
+    label: {en: "Life of the swing, units of time", vi: "Thời gian sống của dao động, đơn vị thời gian"}
+    min: 0.1
+    max: 2
+    step: 0.1
+    start: 0.5
+readout:
+  - key: swings
+    label: {en: "Swings in one life", vi: "Số dao động trong một thời gian sống"}
+    digits: 0
+  - key: width
+    label: {en: "Width at half height", vi: "Độ rộng ở nửa chiều cao"}
+    digits: 2
+say:
+  short:
+    en: "Hardly a swing or two, and it is over. The tone could be nearly anything near 10."
+    vi: "Mới lắc một hai cái đã tắt. Tần số có thể là gần như bất cứ số nào quanh 10."
+  middle:
+    en: "The wave lives a little longer, and the hill pulls in its sides. Its middle has not moved."
+    vi: "Sóng sống lâu hơn một chút, ngọn đồi thu hai sườn lại. Đỉnh vẫn đứng yên một chỗ."
+  long:
+    en: "Ten swings and more to count, and the tone gets sharp."
+    vi: "Đếm được từ mười dao động, tần số trở nên sắc nét."
+  longest:
+    en: "Twenty swings in one life. The hill is thin, but it still has a width. Which wave would have none?"
+    vi: "Hai mươi dao động trong một thời gian sống. Đồi đã mảnh, nhưng vẫn còn độ rộng. Sóng nào thì không có?"
+# Computed in Python from the same rule.
+checks:
+  - in: {life: 0.1}
+    out: {swings: 1.0, width: 3.183098861837907, say: short}
+  - in: {life: 0.5}
+    out: {swings: 5.0, width: 0.6366197723675814, say: middle}
+  - in: {life: 1}
+    out: {swings: 10, width: 0.3183098861837907, say: long}
+  - in: {life: 2}
+    out: {swings: 20, width: 0.15915494309189535, say: longest}

@@ -1,0 +1,2 @@
+- Fixed: the tables of quantities in F1, F4, F5, P1 to P4, O1, O2, A1, I1 and B1 give each letter the meaning of its chapter. They had printed, for example, r in P4 as "distance from the nucleus" and n in A1 Chapter 2 as "amount of substance". The new names have a Vietnamese form.
+- Changed: in F5 Chapters 2 and 4 the formulas write the words got, want, before, after, lo and hi as words and not as products of letters, in English and in Vietnamese.

@@ -87,7 +87,7 @@ A strand with its own copy needs one more thing. Such a helix looks the same whe
 **At which temperatures do CGCGCGCG and ATATATAT melt, both with 1 µmol/L of strands?** *Each strand pairs with a copy of itself.*
 
 *CGCGCGCG* has four steps CG and three steps GC, and two ends with C or G.
-$$ \begin{aligned} \Delta H^\circ &= 4(-44.4) + 3(-41.0) + 2(0.4) = -299.8\ \mathrm{kJ/mol}, \\ \Delta S^\circ &= 4(-113.8) + 3(-102.1) + 2(-11.7) - 5.8 = -790.7\ \mathrm{J/(mol\,K)}. \end{aligned} $$
+$$ \begin{aligned} \Delta H^\circ &= 4(-\qty{44.4}{}) + 3(-\qty{41.0}{}) + 2(\qty{0.4}{}) = -\qty{299.8}{}\ \mathrm{kJ/mol}, \\ \Delta S^\circ &= 4(-\qty{113.8}{}) + 3(-\qty{102.1}{}) + 2(-\qty{11.7}{}) - \qty{5.8}{} = -\qty{790.7}{}\ \mathrm{J/(mol\,K)}. \end{aligned} $$
 
 $R\ln(10^{-6}) = -114.9$ J/(mol K). So $T_\mathrm{m} = 299{,}800/905.6 = 331.1$ K, or 57.9 °C.
 
