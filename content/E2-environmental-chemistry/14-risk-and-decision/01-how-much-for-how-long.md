@@ -36,7 +36,7 @@ In Lower Linden a woman of 60 kg drinks 2 L of water in a day. Her son of 15 kg 
 A guess first. She drinks twice as much, so her dose is twice his?
 
 The sum.
-$$ \frac{11 \times 2}{60} = 0.37\ \mathrm{\mu g}\ \text{for each kg in a day}, \qquad \frac{11 \times 1}{15} = 0.73\ \mathrm{\mu g}\ \text{for each kg in a day}. $$
+$$ \frac{11 \times 2}{60} = 0.37\ \text{µg}\ \text{for each kg in a day}, \qquad \frac{11 \times 1}{15} = 0.73\ \text{µg}\ \text{for each kg in a day}. $$
 
 *What this means:* she swallows more, and he has the higher dose. Children drink more for each kilogram than adults do. A limit that is made for a grown man of 70 kg does not know this by itself. Somebody has to think of the child when the limit is made.
 :::
