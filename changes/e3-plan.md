@@ -1,0 +1,3 @@
+- Added: The detailed plan of E3, "Food Chemistry": 14 chapters with their sections, worked numbers, figures, labs, data sets and sources. Computed are, among others, the water activity of a jam, the area of the drops in a cream and the time at 72 °C that counts as much as 30 minutes at 63 °C.
+- Changed: The entry of E3 in the roadmap follows the plan. No home lab uses a pan, a stove, hot water or a food that ferments, and nothing of a lab is eaten, tasted or smelled at.
+- Fixed: The plan of F6 and the roadmap of shelf F pointed to E3 for poisonous metals, the ozone layer and the rate equations of the air. They now name E2 and E4.

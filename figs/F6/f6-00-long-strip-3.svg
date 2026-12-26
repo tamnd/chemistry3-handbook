@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.62pt" height="255.87pt" viewBox="0 0 343.62 255.87">
-<!-- figure f6-00-long-strip-3 from figs/F6/f6-00-long-strip-3.py, function strip; no label -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-3", "source": "figs/F6/f6-00-long-strip-3.py", "function": "strip", "labels": [], "sha256": "63425c8643c77351a144eb0de52766c03157c324229c9671c1b4c9211d67cec1", "kind": "story", "alt": "A time line that runs down, from 1600 to 1800, with Europe on the left and other places on the right. Left: 1630, 1661, 1662, 1673, 1756, 1774, 1777, 1789, 1791, 1794. Right: 1679, 18th century, 1798."}</metadata>
+<!-- figure f6-00-long-strip-3 from figs/F6/f6-00-long-strip-3.py, function strip; fig:f6-long-strip-3 -->
+<metadata id="m3-figure">{"name": "f6-00-long-strip-3", "source": "figs/F6/f6-00-long-strip-3.py", "function": "strip", "labels": ["fig:f6-long-strip-3"], "sha256": "63425c8643c77351a144eb0de52766c03157c324229c9671c1b4c9211d67cec1", "kind": "story", "alt": "A time line that runs down, from 1600 to 1800, with Europe on the left and other places on the right. Left: 1630, 1661, 1662, 1673, 1756, 1774, 1777, 1789, 1791, 1794. Right: 1679, 18th century, 1798."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

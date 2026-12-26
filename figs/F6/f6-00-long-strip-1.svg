@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.48pt" height="255.67pt" viewBox="0 0 366.48 255.67">
-<!-- figure f6-00-long-strip-1 from figs/F6/f6-00-long-strip-1.py, function strip; no label -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-1", "source": "figs/F6/f6-00-long-strip-1.py", "function": "strip", "labels": [], "sha256": "bac93ac50fa4d9245fb48b9889de14bac8b375c44f3963463175cda3ffaa89a7", "kind": "story", "alt": "A time line that runs down, from 7000 BCE to the first century, with Europe on the left and other places on the right. Left: about 5000 BCE, First century BCE. Right: 9000 to 8700 years ago, Fifth millennium BCE, about 3250 BCE, about 3000 BCE, 16th to 14th century BCE, about 1230 BCE, about 1000 BCE, about 430 and 380 BCE, about 300 BCE."}</metadata>
+<!-- figure f6-00-long-strip-1 from figs/F6/f6-00-long-strip-1.py, function strip; fig:f6-long-strip-1 -->
+<metadata id="m3-figure">{"name": "f6-00-long-strip-1", "source": "figs/F6/f6-00-long-strip-1.py", "function": "strip", "labels": ["fig:f6-long-strip-1"], "sha256": "bac93ac50fa4d9245fb48b9889de14bac8b375c44f3963463175cda3ffaa89a7", "kind": "story", "alt": "A time line that runs down, from 7000 BCE to the first century, with Europe on the left and other places on the right. Left: about 5000 BCE, First century BCE. Right: 9000 to 8700 years ago, Fifth millennium BCE, about 3250 BCE, about 3000 BCE, 16th to 14th century BCE, about 1230 BCE, about 1000 BCE, about 430 and 380 BCE, about 300 BCE."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

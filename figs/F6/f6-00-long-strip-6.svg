@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.56pt" height="255.87pt" viewBox="0 0 353.56 255.87">
-<!-- figure f6-00-long-strip-6 from figs/F6/f6-00-long-strip-6.py, function strip; no label -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-6", "source": "figs/F6/f6-00-long-strip-6.py", "function": "strip", "labels": [], "sha256": "747ce0a3201847e58d954544b2b6a4bc8c1fa027a0850a3c63995f79fa0809f4", "kind": "story", "alt": "A time line that runs down, from 1900 to 1945, with Europe on the left and other places on the right. Left: 1902, 1904, 1909, 1913, 22 April 1915, 1920, 1920, 17 June 1925, 1929, January 1939, 1939, 25 May 1940. Right: 1902, 1908, 1912, 1911, 21 August 1913, 1914, 1915, 1916, April 1930, 28 February 1935."}</metadata>
+<!-- figure f6-00-long-strip-6 from figs/F6/f6-00-long-strip-6.py, function strip; fig:f6-long-strip-6 -->
+<metadata id="m3-figure">{"name": "f6-00-long-strip-6", "source": "figs/F6/f6-00-long-strip-6.py", "function": "strip", "labels": ["fig:f6-long-strip-6"], "sha256": "747ce0a3201847e58d954544b2b6a4bc8c1fa027a0850a3c63995f79fa0809f4", "kind": "story", "alt": "A time line that runs down, from 1900 to 1945, with Europe on the left and other places on the right. Left: 1902, 1904, 1909, 1913, 22 April 1915, 1920, 1920, 17 June 1925, 1929, January 1939, 1939, 25 May 1940. Right: 1902, 1908, 1912, 1911, 21 August 1913, 1914, 1915, 1916, April 1930, 28 February 1935."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

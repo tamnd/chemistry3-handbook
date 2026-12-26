@@ -1,0 +1,50 @@
+# B2, chapter 3. ATP and two magnesium ions as they lie in a crystal of protein kinase A, entry 4DH3 of the Protein Data Bank
+# (data/B2/atp-in-a-crystal), in angstroms from the middle; the hydrogens and the protein are left out, and every bond is drawn as one line.
+# The span is the longest distance between two atoms of the lit part. The still picture is figs/B2/b2-03-space.py.
+uses: space
+inputs:
+  - key: part
+    label: {en: "Lit: 1 ring system and sugar, 2 phosphates, 3 magnesium", vi: "Phần được tô: 1 hệ vòng và đường, 2 các phosphate, 3 magnesi"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: atoms
+    label: {en: "Atoms in the lit part, without hydrogen", vi: "Số nguyên tử của phần được tô, không kể hydro"}
+    unit: ""
+    digits: 0
+  - key: span
+    label: {en: "Longest distance in it", vi: "Khoảng cách dài nhất trong đó"}
+    unit: "Å"
+    digits: 1
+say:
+  body:
+    en: "The ring system and the sugar. Nothing here changes when the last phosphate leaves."
+    vi: "Hệ vòng và đường. Không có gì ở đây thay đổi khi phosphate cuối rời đi."
+  chain:
+    en: "Three phosphorus atoms with their oxygen atoms. The four negative charges sit here."
+    vi: "Ba nguyên tử phosphorus cùng các oxygen của chúng. Bốn điện tích âm nằm ở đây."
+  metal:
+    en: "Two magnesium ions. The dashed lines lead to the nearest oxygen atoms of the chain."
+    vi: "Hai ion magnesi. Các đường đứt nét dẫn tới những oxygen gần nhất của chuỗi."
+# By another way: with Python from the rounded places; data/B2/atp-in-a-crystal/extract/atoms.csv gives the same to a thousandth of an angstrom.
+checks:
+  - in: {part: 1}
+    out: {atoms: 19, span: 8.906742502, say: body}
+  - in: {part: 2}
+    out: {atoms: 12, span: 6.9787256, say: chain}
+  - in: {part: 3}
+    out: {atoms: 2, span: 4.111575975, say: metal}

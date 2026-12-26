@@ -85,7 +85,7 @@ chbFigure("halves-of-an-alcohol", (function () {
         stroke([o[0] - long * u[0], o[1] - long * u[1]], [o[0] + long * u[0], o[1] + long * u[1]], k === n ? 2.6 : 1.4, "", "2 3");
       });
       text(112, 180, line.name.replace("1-3", "1,3"), "middle", 14);
-      text(112, 199, vi ? "vết cắt " + (n + 1) : "cut " + (n + 1), "middle", 13);
+      text(112, 199, vi ? "nhát cắt " + (n + 1) : "cut " + (n + 1), "middle", 13);
       text(232, 88, "⇒", "middle", 24);
       skeleton(M[c[1]], 320, 48, 27, function () { return TAKE; });
       text(320, 92, c[1], "middle", 13);
@@ -93,7 +93,7 @@ chbFigure("halves-of-an-alcohol", (function () {
       if (c[2] === "methyl") text(320, 152, "CH₃-MgBr", "middle", 15, GIVE);
       else if (c[2] === "hydride") text(320, 152, ":H⁻", "middle", 16, GIVE);
       else skeleton(M[c[2]], 308, 146, 27, function () { return GIVE; });
-      text(320, 180, c[2] === "hydride" ? (vi ? "một hydride nhẹ" : "a mild hydride") : vi ? "thuốc thử carbon-kim loại" : "a carbon-metal reagent", "middle", 13);
+      text(320, 180, c[2] === "hydride" ? (vi ? "một hydride dịu" : "a mild hydride") : vi ? "tác nhân carbon-kim loại" : "a carbon-metal reagent", "middle", 13);
       out.push(good ? '<path class="path a" fill="none" d="M424 100 L432 109 L447 86"/>' : '<path class="line" fill="none" style="stroke:#BE123C;stroke-width:3" d="M426 88 L444 108 M444 88 L426 108"/>');
       return out.join("");
     },

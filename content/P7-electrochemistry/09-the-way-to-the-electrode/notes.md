@@ -23,7 +23,7 @@ Nobody has done @lab:way-grid-on-paper on paper for this book yet. A program fil
 
 ## Other books
 
-Books write $C$, $c^\infty$ or $c_\mathrm{b}$ for our $c^*$, and many count in cm and mol/cm³. Then the numbers look strange, but the formulas are the same. Many books define the diffusion layer as $\sqrt{Dt}$, $2\sqrt{Dt}$ or $\sqrt{\pi Dt}$. All of them mean the same hollow. Ask which one before you compare a number. For the plot of $1/j$ against $1/\sqrt\omega$ look under "Koutecký and Levich". Chapter 10 lets the voltage run up and down in place of one step, and the hollow of this chapter makes a peak there. Volume P12 and Volume A7 use tiny electrodes as tools.
+Books write $C$, $c_\infty$ or $c_\mathrm{b}$ for our $c^*$, and many count in cm and mol/cm³. Then the numbers look strange, but the formulas are the same. Many books define the diffusion layer as $\sqrt{Dt}$, $2\sqrt{Dt}$ or $\sqrt{\pi Dt}$. All of them mean the same hollow. Ask which one before you compare a number. For the plot of $1/j$ against $1/\sqrt\omega$ look under "Koutecký and Levich". Chapter 10 lets the voltage run up and down in place of one step, and the hollow of this chapter makes a peak there. Volume P12 and Volume A7 use tiny electrodes as tools.
 
 ## Talk about it
 

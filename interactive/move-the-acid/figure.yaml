@@ -1,0 +1,41 @@
+# O3, chapter 12. The map of a proton and a bond with a round pass (A0 = 60, B0 = 75 kJ/mol, figs/O3/_o3_12_draw.py). A stronger acid pulls the
+# right side of the map down by its pull. A model. The still picture is figs/O3/o3-12-move-the-acid.py.
+inputs:
+  - key: pull
+    label: {en: "The acid gets stronger by, kJ/mol", vi: "Acid mạnh lên thêm, kJ/mol"}
+    min: -40
+    max: 40
+    step: 5
+    start: 0
+readout:
+  - key: proton
+    label: {en: "At the pass: the proton is over by", vi: "Tại đèo: proton đã sang được"}
+    unit: ""
+    digits: 2
+  - key: bond
+    label: {en: "The bond is broken by", vi: "Liên kết đã đứt được"}
+    unit: ""
+    digits: 2
+  - key: pass
+    label: {en: "Height of the pass, kJ/mol", vi: "Độ cao của đèo, kJ/mol"}
+    unit: ""
+    digits: 0
+say:
+  weak:
+    en: "A weaker acid: the bond must do more by itself before the proton is there."
+    vi: "Acid yếu hơn: liên kết phải tự đứt nhiều hơn trước khi proton sang."
+  middle:
+    en: "Both are half way at the pass."
+    vi: "Tại đèo, cả hai đều đi được một nửa."
+  strong:
+    en: "A stronger acid: the pass is lower and the bond is less broken. The proton is nearly where it was."
+    vi: "Acid mạnh hơn: đèo thấp hơn và liên kết đứt ít hơn. Proton gần như vẫn ở chỗ cũ."
+# By hand: s = -pull / 240 and t = pull / 300. For 40: s = -0.1667, t = 0.1333, so the proton has (1 + s + t) / 2 = 0.4833 and the bond
+# (1 + s - t) / 2 = 0.35. The height is 60 - 60 s^2 + 75 t^2 - 40 * 0.4833 = 40.3333.
+checks:
+  - in: {pull: 0}
+    out: {proton: 0.5, bond: 0.5, pass: 60, say: middle}
+  - in: {pull: 40}
+    out: {proton: 0.48333333333, bond: 0.35, pass: 40.33333333333, say: strong}
+  - in: {pull: -40}
+    out: {proton: 0.51666666667, bond: 0.65, pass: 80.33333333333, say: weak}

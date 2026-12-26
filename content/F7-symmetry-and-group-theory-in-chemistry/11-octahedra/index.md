@@ -13,7 +13,7 @@ You can sort them by eye. Three clover leaves look between the balls. Two shapes
 Now look at the heap of two. One is a clover leaf with four lobes, and they point at four balls. The other one has two long lobes, which point at two balls, and a ring round its waist. They do not look alike. And yet the table of the octahedron from Chapter 7 insists: *an electron in the one has the same energy as an electron in the other.* It does not say nearly the same. It says the same.
 
 ::: figure fig:oct-three-views {fig=f7-11-three-views-violet-solution width=1}
-A titanium ion with six water molecules, three times. A violet solution in a closed flask, one ion with its six neighbors, and the two rows of its d clouds. The color is that of the ion [@wikipediametalaquo2026].
+A titanium ion with six water molecules, three times. A violet solution in a closed flask, one ion with its six neighbours, and the two rows of its d clouds. The colour is that of the ion [@wikipediametalaquo2026].
 :::
 
 How can a table know this? It has never seen a d cloud. It knows only the 48 moves of the octahedron. In this chapter you will take the claim apart, until you can check it with six small numbers and a sum of squares.

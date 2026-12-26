@@ -20,7 +20,7 @@ One drawing of each ion is given in words. Draw it, and then draw all others tha
 1. The carbonate ion $\ce{CO3^2-}$, with one double bond and a minus on two oxygen atoms.
 2. The propanoate ion $\ce{CH3CH2COO-}$, with the minus on one oxygen atom.
 3. The ion that nitromethane, $\ce{CH3NO2}$, leaves when a proton goes from its carbon atom. In the first drawing the minus is on carbon.
-4. Nitromethane has $\mathrm{p}K_\mathrm{a} = 10.21$, and methane has about 60. Which of your drawings explains the difference?
+4. Nitromethane has $\mathrm{p}K_\mathrm{a} = 10.21$, and methane has about 56. Which of your drawings explains the difference?
 5. Someone measures the C-O bonds of solid sodium propanoate. How many different lengths does he find in the group $\ce{COO-}$, and what do the particles look like that he has in front of him?
 :::
 
@@ -30,7 +30,7 @@ For each pair, say which acid is stronger and by which factor. Then give the dif
 1. methanoic acid 3.74 and ethanoic acid 4.76
 2. phenol 9.99 and 4-methylphenol 10.27
 3. trifluoroethanoic acid 0.52 and ethanoic acid 4.76
-4. hydrogen cyanide 9.31 and water 14.00
+4. hydrogen cyanide 9.21 and water 14.00
 5. ethyne 25 and ethene 44
 
 For which of the five is your factor the least certain?
@@ -187,12 +187,12 @@ The table of IUPAC has no value for diiodoethanoic acid, $\ce{CHI2COOH}$, or for
 :::
 
 ::: exercise exr:whe-sixty {level=3 kind=context}
-Books give methane a $\mathrm{p}K_\mathrm{a}$ of about 60.
+An estimate gives methane a $\mathrm{p}K_\mathrm{a}$ of about 56.
 
-1. Suppose that a sea as large as all the oceans, with $1.3 \times 10^{21}$ L, held 1 mol/L of methane at pH 7. (It could not, for methane hardly dissolves.) How many methanide ions $\ce{CH3-}$ would there be in the whole sea at one moment, if the number 60 is right?
+1. Suppose that a sea as large as all the oceans, with $1.3 \times 10^{21}$ L, held 1 mol/L of methane at pH 7. (It could not, for methane hardly dissolves.) How many methanide ions $\ce{CH3-}$ would there be in the whole sea at one moment, if the number 56 is right?
 2. What does your answer say about the sentence "the $\mathrm{p}K_\mathrm{a}$ of methane was measured in water"?
 3. Think of a way to get at such a number without water. You have acids with 35, 40, 45 and so on, and a way to see which of two bases holds a proton. What do you do, and where do errors creep in?
-4. The number 60 could be wrong by five units. Name a statement of this chapter that stays right all the same, and one that you would have to change.
+4. The number 56 could be wrong by five units. Name a statement of this chapter that stays right all the same, and one that you would have to change.
 :::
 
 ::: exercise exr:whe-two-corners {level=3 kind=data}

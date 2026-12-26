@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.23pt" height="255.87pt" viewBox="0 0 350.23 255.87">
-<!-- figure f6-00-long-strip-4 from figs/F6/f6-00-long-strip-4.py, function strip; no label -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-4", "source": "figs/F6/f6-00-long-strip-4.py", "function": "strip", "labels": [], "sha256": "14c3ba9595e2a6a90b813bc2c1fbac01e97dcfacc4acd4ce14dd9bdbbbe6d836", "kind": "story", "alt": "A time line that runs down, from 1800 to 1860, with Europe on the left and other places on the right. Left: 1803, 1809, 1811, 1815, 1819, 1822, 1848, 1856, 1858, 1858, 3 to 5 September 1860. Right: about 1824, 1830, 1860."}</metadata>
+<!-- figure f6-00-long-strip-4 from figs/F6/f6-00-long-strip-4.py, function strip; fig:f6-long-strip-4 -->
+<metadata id="m3-figure">{"name": "f6-00-long-strip-4", "source": "figs/F6/f6-00-long-strip-4.py", "function": "strip", "labels": ["fig:f6-long-strip-4"], "sha256": "14c3ba9595e2a6a90b813bc2c1fbac01e97dcfacc4acd4ce14dd9bdbbbe6d836", "kind": "story", "alt": "A time line that runs down, from 1800 to 1860, with Europe on the left and other places on the right. Left: 1803, 1809, 1811, 1815, 1819, 1822, 1848, 1856, 1858, 1858, 3 to 5 September 1860. Right: about 1824, 1830, 1860."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -67,8 +67,8 @@ chbFigure("aldol-frame-slider", (function () {
         out.push('<path d="M' + [X(r[0]), Y(r[1])].map(t.f2).join(" ") + " Q" + [X(r[2]), Y(r[3]), x, y].map(t.f2).join(" ") + '" fill="none" stroke-width="2" ' + ink("stroke", TEAL) + "/>",
           '<path d="M' + t.f2(x) + " " + t.f2(y) + [2.65, -2.65].map(function (e) { return " L" + t.f2(x + 9 * Math.cos(u + e)) + " " + t.f2(y + 9 * Math.sin(u + e)); }).join("") + ' Z" ' + ink("fill", TEAL) + "/>");
       });
-      text((at[4][0] + at[5][0]) / 2 + 22, Math.max(at[4][1], at[5][1]) + 25, vi ? "phân tử cho" : "giver", GIVE, 14);
-      if (at[8]) text((at[8][0] + at[9][0]) / 2, Math.max(at[8][1], at[9][1]) + 25, vi ? "phân tử nhận" : "taker", TAKE, 14);
+      text((at[4][0] + at[5][0]) / 2 + 22, Math.max(at[4][1], at[5][1]) + 25, vi ? "bên cho" : "giver", GIVE, 14);
+      if (at[8]) text((at[8][0] + at[9][0]) / 2, Math.max(at[8][1], at[9][1]) + 25, vi ? "bên nhận" : "taker", TAKE, 14);
       return out.join("");
     },
   };

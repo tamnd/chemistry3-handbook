@@ -1,0 +1,13 @@
+key: nakayama2005
+type: article
+authors: [Y. Nakayama, T. Shiono]
+title: "Developments of Chiral Metallocenes as Polymerization Catalysts"
+journal: "Molecules"
+volume: "10"
+pages: "620-633"
+year: 2005
+doi: "10.3390/10060620"
+open: true
+note: "The introduction was read, for the rule of symmetry and pattern."
+uses:
+  M1/11: "A half turn gives isotactic chains, a mirror gives syndiotactic ones, simple metallocenes give atactic ones."

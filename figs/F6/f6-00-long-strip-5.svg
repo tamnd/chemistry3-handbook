@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.97pt" height="255.87pt" viewBox="0 0 350.97 255.87">
-<!-- figure f6-00-long-strip-5 from figs/F6/f6-00-long-strip-5.py, function strip; no label -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-5", "source": "figs/F6/f6-00-long-strip-5.py", "function": "strip", "labels": [], "sha256": "f1fcdd1130baadabe802cfcd267cdb61a1ceec9c2b41be3ffacd582a3e29f06b", "kind": "story", "alt": "A time line that runs down, from 1860 to 1900, with Europe on the left and other places on the right. Left: 1861, 1865, 1868, 1869, 1874, 1874, 1875, 1886, 1887, 1897, 1898, 29 July 1899. Right: 1879 to 1883, 1889, 1896."}</metadata>
+<!-- figure f6-00-long-strip-5 from figs/F6/f6-00-long-strip-5.py, function strip; fig:f6-long-strip-5 -->
+<metadata id="m3-figure">{"name": "f6-00-long-strip-5", "source": "figs/F6/f6-00-long-strip-5.py", "function": "strip", "labels": ["fig:f6-long-strip-5"], "sha256": "f1fcdd1130baadabe802cfcd267cdb61a1ceec9c2b41be3ffacd582a3e29f06b", "kind": "story", "alt": "A time line that runs down, from 1860 to 1900, with Europe on the left and other places on the right. Left: 1861, 1865, 1868, 1869, 1874, 1874, 1875, 1886, 1887, 1897, 1898, 29 July 1899. Right: 1879 to 1883, 1889, 1896."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

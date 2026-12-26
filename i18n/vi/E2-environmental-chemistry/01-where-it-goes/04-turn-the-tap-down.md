@@ -1,7 +1,7 @@
 ---
 title: Vặn nhỏ vòi lại
 source: content/E2-environmental-chemistry/01-where-it-goes/04-turn-the-tap-down.md
-source_hash: 23a8fc14
+source_hash: 89d93878
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nguồn giảm một nửa ở thời điểm 0. Lượng chứa đi theo, lúc 
 
 Có một công thức cho đường cong này. Bạn không cần nó để hiểu chương này, nhưng nó giúp bạn khỏi viết nhiều dòng của bảng.
 
-::: derivation der:wdg-approach (Đường tới trạng thái dừng mới) {lean="none: nghiệm của một phương trình tuyến tính, được kiểm tra bằng các bước trong bài"}
+::: derivation der:wdg-approach (Đường tới trạng thái dừng mới)
 Hãy nhìn vào *khoảng cách* tới trạng thái dừng mới, $d = m - m_\infty$, chứ đừng nhìn vào chính lượng chứa.
 
 1. Trong một thời gian ngắn $\Delta t$, lượng chứa thay đổi $(S - m/\tau)\,\Delta t$. Đó là định luật của lượng chứa.
@@ -36,6 +36,10 @@ Hãy nhìn vào *khoảng cách* tới trạng thái dừng mới, $d = m - m_\i
 3. Vậy trong mỗi khoảng thời gian ngắn, khoảng cách nhỏ đi một *tỉ lệ* cố định của chính nó. Đó là quy tắc của phản ứng bậc nhất, và bạn đã biết đường cong ấy từ Tập P2: $d$ giảm theo $\mathrm{e}^{-t/\tau}$.
 4. Gọi $m_0$ là lượng chứa lúc đầu. Khi đó
 $$ m(t) = m_\infty + (m_0 - m_\infty)\,\mathrm{e}^{-t/\tau}. $$ {#eq:wdg-approach}
+:::
+
+::: lean der:wdg-approach
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra cả hai chiều, với mọi thời gian lưu lớn hơn không. Một lượng chứa tuân theo định luật của lượng chứa thì đi theo @eq:wdg-approach ở mọi thời điểm kể từ lúc đầu, và một lượng chứa đi theo đường cong này thì tuân theo định luật. Vậy không có đường cong thứ hai với cùng điểm bắt đầu. Việc lượng thay đổi trong một khoảng thời gian ngắn trở thành tốc độ ở một thời điểm thì đưa vào làm giả thiết. Việc nguồn và thời gian lưu không thay đổi kể từ lúc đầu cũng vậy.
 :::
 
 Hãy thử công thức với bảng. Sau một ngày, công thức cho $50 + 50 \times 0{,}368 = 68{,}4$, còn các bước của ta cho 67,4. Các bước đi hơi nhanh, vì suốt cả một bước ta cứ cho một phần mười của lượng chứa *cũ* đi ra. Với bước một phần trăm ngày, bạn được 68,3.
