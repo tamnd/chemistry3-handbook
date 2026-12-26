@@ -1,11 +1,11 @@
 title: Bảng tuần hoàn
-budget: 44
+budget: 50
 concepts: [triad, forecast-by-neighbours]
 figures: [f6-09-opening-page-of-1869, f6-09-field-order, f6-09-look-here-first, f6-09-triads-1829, f6-09-printed-slip-1829, f6-09-check-triad, f6-09-triads-alone, f6-09-eight-by-eight, f6-09-octaves-tested, f6-09-table-that-turns, f6-09-volumes-of-meyer, f6-09-meyer-1870, f6-09-who-had-what, f6-09-check-close, f6-09-cards-of-1869, f6-09-wrong-places, f6-09-check-which-fact, f6-09-indium-two-ways, f6-09-tellurium-doubt, f6-09-doubts-and-gaps, f6-09-three-views-gap, f6-09-four-neighbours, f6-09-volume-of-the-gap, f6-09-check-other-gap, f6-09-gallium-found, f6-09-gallium-in-the-hand, f6-09-eight-forecasts, f6-09-never-found, f6-09-hits-and-misses, f6-09-empty-chair, f6-09-milestone-board, f6-09-lab-cards-sheet, f6-09-lab-cards-sheet-2, f6-09-lab-first-moves, f6-09-error-table-fell-out, f6-09-summary-table, f6-09-problem-beryllium]
 sims: []
 data: [mendeleev-1871, cards-1869, fifteen-forecasts, atomic-volumes-1897]
 sources: [babaev2009, ciaaw2026, dobereiner1829, encyclopediachancourtois2018, encyclopediadobereiner2018, encyclopediameyer2018, encyclopedianewlands2018, encyclopediaodling2018, girolami2019, hallpap2016, kaji2002, lindahallmeyer, mendeleev1869, mendeleev1897, newlands1864, newlands1864a, newlands1865, newlands1866, perey1939, pubchemelements2026, rscgallium, santos2014, scienceinschool2019, stewart2018, touret2006, weinert2020, wikipedialermontova2026, wikipedianewlands2026]
 source: content/F6-history-of-chemistry-to-1945/09-the-table/chapter.yaml
-source_hash: 3056b406
+source_hash: 5c5b8124
 translator: agent:vi-2026-12
 reviewed_by: ""

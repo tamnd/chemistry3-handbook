@@ -1,7 +1,7 @@
 ---
 title: Đám mây dày bao nhiêu?
 source: content/P7-electrochemistry/03-ions-are-never-alone/02-how-thick-is-the-cloud.md
-source_hash: a66b8fb8
+source_hash: 91e236fb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -56,9 +56,13 @@ $$ \lambda_\mathrm{D} = \sqrt{\frac{\varepsilon_\mathrm{r}\varepsilon_0RT}{2F^2\
 với $\rho$ là khối lượng riêng của nước. Nó thuộc về dung dịch chứ không thuộc về một ion.
 :::
 
-::: law law:com-cloud (Một ion trong đám mây của nó) {lean="none: định luật của một mô hình, cho dung dịch loãng"}
+::: law law:com-cloud (Một ion trong đám mây của nó)
 Trong dung dịch loãng, điện thế trung bình quanh một ion có số điện tích $z_\mathrm{B}$ là
 $$ \varphi(r) = \frac{z_\mathrm{B}e}{4\pi\varepsilon_\mathrm{r}\varepsilon_0\,r}\;\mathrm{e}^{-r/\lambda_\mathrm{D}}. $$ {#eq:com-cloud}
+:::
+
+::: lean law:com-cloud
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần toán học sau bốn bước. Hãy lấy bước 4 cho những lớp vỏ mỏng, với một điện tích tỉ lệ với điện thế. Đường cong của @eq:com-cloud tuân theo nó. Nếu điện thế còn tắt dần ở xa ion, và ở sát ion thì nó là điện thế của điện tích điểm trần, thì không có đường cong nào khác làm được như thế. Chính bốn bước ấy thì đưa vào làm giả thiết. Đó là những giả thiết về tự nhiên, và chúng chỉ tốt cho dung dịch loãng.
 :::
 
 Thừa số thứ nhất là ion trần. Thừa số thứ hai là đám mây, và nó cho biết bạn còn thấy bao nhiêu phần của ion. Ở một độ dài Debye còn 37 phần trăm, ở ba độ dài còn 5 phần trăm (@fig:com-screened-potential).
@@ -72,7 +76,7 @@ Thừa số thứ nhất là ion trần. Thừa số thứ hai là đám mây, v
 
 *Lời giải.* Lấy $\varepsilon_\mathrm{r} = 78{,}4$ và $\rho = \qty{997}{kg/m^3}$. Với 0,10 mol/kg, phần trên dưới dấu căn là $78{,}4 \times 8{,}854\times10^{-12} \times 8{,}314 \times 298{,}15 = 1{,}721\times10^{-6}$. Phần dưới là $2 \times 96485^2 \times 997 \times 0{,}10 = 1{,}856\times10^{12}$. Căn của tỉ số là $9{,}63\times10^{-10}$ m, tức 0,963 nm. Loãng hơn mười lần thì dày gấp $\sqrt{10} = 3{,}16$: 3,04 nm. Loãng hơn dung dịch đầu một nghìn lần thì được 30,4 nm.
 
-*Cách thứ hai.* A1 có dạng ngắn $\qty{0.304}{nm}/\sqrt{I}$ (@eq:act-thickness). Với 0,010 nó cho 3,04 nm.
+*Cách thứ hai.* A1 có dạng ngắn $\qty{0.304}{nm}/\sqrt{I}$ @eq:act-thickness. Với 0,010 nó cho 3,04 nm.
 :::
 
 Một phân tử nước rộng khoảng 0,3 nm. Vậy đám mây trong dung dịch 0,10 mol/kg dày ba phân tử, và khi muối chỉ còn một phần nghìn thì nó dày một trăm phân tử. @fig:com-cloud-to-scale cho thấy bốn đám mây. Hãy nhìn ion ở giữa: nó không thay đổi. Đám mây không phải tính chất của ion. Đó là việc mà *nước cùng với muối của nó* làm quanh bất kì điện tích nào.

@@ -20,7 +20,7 @@ That is the first thing to hold on to. A function speaks about *many* tries. It 
 Sixty dots, sorted into twenty strips, beside what the function says. On the web page you throw more electrons and see how slowly the bars come to the curve.
 :::
 
-How slowly do the bars come to the curve? If you expect 100 dots in a strip, you find 100 give or take 10. That is the rule of the square root, and it holds for coins and for electrons (@sec:cha-one-place in F1). For a picture that is ten times better you need a hundred times as many electrons.
+How slowly do the bars come to the curve? If you expect 100 dots in a strip, you find 100 give or take 10. That is the rule of the square root, and it holds for coins and for electrons (@sec:cha-one-place). For a picture that is ten times better you need a hundred times as many electrons.
 
 ::: figure fig:ope-three-views-one-electron {fig=q1-03-three-views-one-electron width=0.95}
 Three views of one electron behind two slits: what you see, one dot on a screen; what we compute with, a wave with stripes in its square; and the sign, an area that is a chance.

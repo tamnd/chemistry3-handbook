@@ -24,7 +24,7 @@ An electron in a flat box with hard walls has the functions and the levels
 $$ \psi_j = A\sin\frac{j\pi x}{L}, \qquad E_j = \frac{j^2h^2}{8m_\mathrm{e}L^2}, \qquad j = 1, 2, 3, \ldots $$ {#eq:box-levels}
 :::
 
-This is the **particle in a box**. The energies are those of @eq:orb-box in P1. So the equation passed its first test: it gives back what we put into it, for the case that we put in. The new thing is that we have the function, and we will use it all the time from now on.
+This is the **particle in a box**. The energies are those of @eq:orb-box. So the equation passed its first test: it gives back what we put into it, for the case that we put in. The new thing is that we have the function, and we will use it all the time from now on.
 
 ::: example ex:box-constant (One number for all boxes)
 For an electron the constant is

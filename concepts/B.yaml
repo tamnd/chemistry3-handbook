@@ -405,13 +405,13 @@
     vi: chất mang electron
   forms:
     en: [electron carriers]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/02-two-electrons-on-a-tray
   prerequisites: [electrode-potential]
 - id: nadh
   term:
     en: NADH
     vi: NADH
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/02-two-electrons-on-a-tray
   prerequisites: [electron-carrier, nucleotide]
 - id: flavin
   term:
@@ -419,7 +419,7 @@
     vi: flavin
   forms:
     en: [flavins]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/03-the-carrier-that-stays
   prerequisites: [electron-carrier]
 - id: iron-sulfur-cluster
   term:
@@ -427,19 +427,19 @@
     vi: cụm sắt-lưu huỳnh
   forms:
     en: [iron-sulfur clusters]
-  home: B2/04-electron-carriers
+  home: B2/04-electron-carriers/04-iron-sulfur-and-haem
   prerequisites: [electron-carrier]
 - id: glycolysis
   term:
     en: glycolysis
     vi: đường phân
-  home: B2/05-glycolysis
+  home: B2/05-glycolysis/01-the-plan
   prerequisites: [metabolic-pathway, atp, nadh]
 - id: substrate-level-phosphorylation
   term:
     en: substrate-level phosphorylation
     vi: sự phosphoryl hoá ở mức cơ chất
-  home: B2/05-glycolysis
+  home: B2/05-glycolysis/05-collect-atp
   prerequisites: [phosphoryl-transfer]
 - id: redox-balance
   term:
@@ -447,25 +447,25 @@
     vi: cân bằng oxi hoá khử của tế bào
   forms:
     en: [redox balances]
-  home: B2/06-fermentation
+  home: B2/06-fermentation/01-when-all-trays-are-full
   prerequisites: [nadh]
 - id: coenzyme-a
   term:
     en: coenzyme A
     vi: coenzyme A
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/01-the-handle-of-sulfur
   prerequisites: [enzyme]
 - id: citric-acid-cycle
   term:
     en: citric acid cycle
     vi: chu trình citric acid
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/03-eight-steps
   prerequisites: [coenzyme-a, nadh]
 - id: beta-oxidation
   term:
     en: β-oxidation
     vi: β-oxi hoá
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/02-cut-two-by-two
   prerequisites: [coenzyme-a, lipid]
 - id: ketone-body
   term:
@@ -473,7 +473,7 @@
     vi: thể ketone
   forms:
     en: [ketone bodies]
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/04-when-the-circle-is-crowded
   prerequisites: [beta-oxidation]
 - id: transamination
   term:
@@ -626,7 +626,7 @@
     vi: gen
   forms:
     en: [genes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [nucleic-acid]
 - id: bacteriophage
   term:
@@ -634,7 +634,7 @@
     vi: thực khuẩn thể
   forms:
     en: [bacteriophages]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/04-two-labels
   prerequisites: [nucleic-acid, protein]
 - id: genome
   term:
@@ -642,7 +642,7 @@
     vi: bộ gen
   forms:
     en: [genomes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [gene]
 - id: base-stacking
   term:

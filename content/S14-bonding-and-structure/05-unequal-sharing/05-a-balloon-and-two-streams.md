@@ -30,7 +30,7 @@ You do this with an adult. The adult fills the balloon, makes the holes and pour
 - **Away from electricity.** Sockets, chargers, phones and computers are not on this table and not below it.
 - **Not for food.** Write "lab, not food" on both cups and on the tub. Nothing of it goes back to the kitchen, and nobody tastes anything.
 - **If something goes wrong:** when a person cannot breathe or has trouble breathing, call the emergency number at once. When a piece of rubber hits an eye, get medical help. When oil gets into an eye, rinse with clean water. Write the emergency number of your country here before you start: ______
-- **Throw away:** the adult puts all balloons and all pieces into a bin with a lid. The oil goes from the tub into an old jar with a lid, and the closed jar goes into the same bin. Oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). So make such paper wet with water, close it in a bag, and put it into the bin away from anything hot. No oil goes into the sink. The water goes into the sink.
+- **Throw away:** the adult puts all balloons and all pieces into a bin with a lid. The oil goes from the tub into an old jar with a lid, and the closed jar goes into the same bin. Oily paper in a heap can get hot by itself (@sec:air-heap). So make such paper wet with water, close it in a bag, and put it into the bin away from anything hot. No oil goes into the sink. The water goes into the sink.
 
 :::
 

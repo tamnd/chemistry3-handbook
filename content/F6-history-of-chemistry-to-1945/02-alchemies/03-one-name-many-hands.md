@@ -4,13 +4,13 @@ title: One Name, Many Hands
 
 ## The man with three thousand books {#sec:alc-many-hands}
 
-Around the year 800, people tell, there lived a man in Kufa and in Baghdad (both in today's Iraq) with the name Jabir ibn Hayyan. He is the most famous alchemist of the Arabic world. When the historian Paul Kraus made a list of the works that carry his name, about 1942, the numbers on the list ran up to 2,982.
+Around the year 800, people tell, there lived a man in Kufa and in Baghdad (both in today's Iraq) with the name Jabir ibn Hayyan. He is the most famous alchemist of the Arabic world. When the historian Paul Kraus made a list of the works that carry his name, about 1942, the numbers on the list ran up to 2982.
 
-Compute what this means. A long working life has 40 years. 2,982 books in 40 years are 75 books in a year, one every five days, with no holiday and no illness.
+Compute what this means. A long working life has 40 years. 2982 books in 40 years are 75 books in a year, one every five days, with no holiday and no illness.
 
 So the name must stand for more than one man? Slowly. A later historian, Syed Nomanul Haq, looked at the list again. Kraus had left many numbers free for works that he expected. Without these gaps the list has a little over 500 titles. He had also counted each part of a large work as one book. And most of them are short: two or three leaves [@haq1990, pages 19 and 20].
 
-Compute again. 500 titles of 3 leaves are 1,500 leaves. In 40 years this is one leaf every ten days. One person can do that easily.
+Compute again. 500 titles of 3 leaves are 1500 leaves. In 40 years this is one leaf every ten days. One person can do that easily.
 
 ::: figure fig:alc-books-under-a-name {fig=f6-02-books-under-a-name width=1}
 How much stands under one name? The same list, counted in three ways, and what one writer would have to do in 40 years. Below it the time between the life that is told of Jabir and the first people whom we know to speak of him.

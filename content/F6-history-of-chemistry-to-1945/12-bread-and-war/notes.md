@@ -38,7 +38,7 @@ The works of 1913 has hundreds of successors, and the world still counts their a
 
 ## Where it goes
 
-How the reaction between nitrogen and hydrogen is brought to run belongs to T4 and T5, and the law on dangerous substances of today to F15. What becomes of the nitrogen in the ground is a question for E5. Hermann Staudinger comes back in Chapter 13 with a quarrel about long molecules. The chair without a card comes back in Chapter 14, where we count how many there are.
+How the reaction between nitrogen and hydrogen is brought to run belongs to T4 and T5, and the law on dangerous substances of today to F15. What becomes of the nitrogen in the ground is a question for E7. Hermann Staudinger comes back in Chapter 13 with a quarrel about long molecules. The chair without a card comes back in Chapter 14, where we count how many there are.
 
 ## Read on
 

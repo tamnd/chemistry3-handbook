@@ -1,0 +1,16 @@
+key: malina2021
+type: article
+authors: [Carl Malina, Rosemary Yu, Johan Björkeroth, Eduard J. Kerkhoven, Jens Nielsen]
+title: "Adaptations in metabolism and protein translation give rise to the Crabtree effect in yeast"
+journal: "Proceedings of the National Academy of Sciences of the United States of America"
+volume: 118
+number: 51
+year: 2021
+pages: "e2112836118"
+doi: 10.1073/pnas.2112836118
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8713813/
+accessed: 2026-12-26
+open: true
+note: "Read in parts: growth, yield of cells and the quotient of CO2 and O2 of four yeasts with air and much glucose, and the count of proteins."
+uses:
+  B2/06: "Yeasts with air and much sugar: speed, yield, and the room for proteins."

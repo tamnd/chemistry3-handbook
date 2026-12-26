@@ -6,7 +6,7 @@ Every method so far begins with two liquids that have not met. Then they must be
 
 ## At rest, and then not {#sec:jum-at-rest}
 
-At equilibrium a mixture looks dead, and it is not. A and B meet and become C, and as many C fall apart (@def:far-equilibrium in P2). Nothing changes in the sum. Now change the conditions suddenly, by a little: a bit warmer, a bit more pressure. The two rates change by different amounts. The old amounts no longer fit, and there is a *new* rest, close to the old one. The mixture moves toward it, by itself.
+At equilibrium a mixture looks dead, and it is not. A and B meet and become C, and as many C fall apart (@def:far-equilibrium). Nothing changes in the sum. Now change the conditions suddenly, by a little: a bit warmer, a bit more pressure. The two rates change by different amounts. The old amounts no longer fit, and there is a *new* rest, close to the old one. The mixture moves toward it, by itself.
 
 ::: figure fig:jum-push-and-watch {fig=p4-13-push-and-watch width=1}
 At rest, a push, and a new rest. The reaction begins everywhere at the same moment, because everything is mixed already. Nobody pours anything, and the push may be as quick as a flash. A drawing.
@@ -65,7 +65,7 @@ $$ \frac{1}{\tau} = k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}, $$
 with the concentrations at the new rest. The constants $k_1$ and $k_{-1}$ are those *after* the push, so at the new temperature or the new pressure. So $1/\tau$ against $[\mathrm{A}] + [\mathrm{B}]$ is a straight line. Its slope is $k_1$, and it starts at $k_{-1}$.
 :::
 
-Both ways, forward and back, are in one measured time. Many people find this odd at first. But both pull in the same direction: more A than at rest means more meetings, and less C than at rest means less falling apart. *Both help to close the gap, so their constants add.* You know this from @der:req-return in F1, where a mixture $\ce{A <=> B}$ comes home with $k_1 + k_{-1}$.
+Both ways, forward and back, are in one measured time. Many people find this odd at first. But both pull in the same direction: more A than at rest means more meetings, and less C than at rest means less falling apart. *Both help to close the gap, so their constants add.* You know this from @der:req-return, where a mixture $\ce{A <=> B}$ comes home with $k_1 + k_{-1}$.
 
 ::: figure fig:jum-relaxation-line {fig=p4-13-relaxation-line width=1}
 $1/\tau$ against the sum of A and B at rest, for the example. The slope gives the way forward. The start gives the way back. The three points are invented.

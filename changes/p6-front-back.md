@@ -1,0 +1,1 @@
+- Added: P6, the front matter and the back matter: a preface with two books that do not know each other, four ways through the book and one ruler for kT, the kit with a page of safety, a page for a reader who had the subject once, and the test at the start; then the answers, the tables with a page of random digits, the symbols, the words, and the pictures and data. Six figures.

@@ -65,7 +65,7 @@ For the solution of @exr:phg-magnesium. The full gain of five metals. The lighte
 2. $10 \times \dfrac{48.0}{111.7} = 4.30$ g of oxygen. This is $4.30/32.0 = 0.134$ mol, or 3.2 L. Of air it needs $3.24/0.21 = 15.4$ L. It is a large bucket.
 3. The cellar has $30{,}000 \times 0.21 = 6{,}300$ L of oxygen. The pad has taken $3.24/6{,}300 = 0.0005$, or a twentieth of one percent.
 4. One litre of air has 0.21 L of oxygen, or 0.0087 mol, or 0.28 g. This is enough for $0.28 \times 111.7/48.0 = 0.65$ g of iron.
-5. In the jar a fifth of the air goes away, and this can be seen with the eye. In the cellar nobody can find a loss of one part in 2,000 of the oxygen. A closed room makes a small thing large, if the room is small.
+5. In the jar a fifth of the air goes away, and this can be seen with the eye. In the cellar nobody can find a loss of one part in 2000 of the oxygen. A closed room makes a small thing large, if the room is small.
 :::
 
 ::: solution exr:phg-candle
@@ -129,7 +129,7 @@ Weigh in air each time. The metal and its phlogiston take the room $V$ together.
 ::: answer exr:phg-density
 1. Before, the room between the parts of the metal holds phlogiston of the mass $\varrho_\text{p}V$. Afterwards it holds air of the mass $\varrho_\text{air}V$, and air in air weighs nothing on a balance. So the bar has become heavier by $\Delta = (\varrho_\text{air} - \varrho_\text{p})V$, and $\varrho_\text{p} = \varrho_\text{air} - \Delta/V$.
 2. $\Delta/V = 214/160 = 1.34$ g/cm³, and $\varrho_\text{air} = 0.0012$ g/cm³. So $\varrho_\text{p} = -1.34$ g/cm³. A negative density is the "levity" in a number: each cubic centimetre must pull *up* with more than a gram.
-3. With $\varrho_\text{p} = 0$ the air must have 1.34 g/cm³, more than 1,100 times its real density. This is more than water (1.0) and much less than mercury (13.5). Guyton's balance would be right for people who live in syrup.
+3. With $\varrho_\text{p} = 0$ the air must have 1.34 g/cm³, more than 1100 times its real density. This is more than water (1.0) and much less than mercury (13.5). Guyton's balance would be right for people who live in syrup.
 4. $\dfrac{\Delta}{m} = \dfrac{0.0012}{7.3} = 0.00016$, or 0.016 percent. The gain of tin is up to 27 percent.
 5. $4{,}608 \times 0.00016 = 0.76$ grain, if *all* the tin had lost its phlogiston. The 10 grains are 13 times as much, and only a small part of his tin had changed. So the cork cannot be saved even with the smallest gain of the chapter.
 :::
@@ -177,7 +177,7 @@ One litre of air has 0.28 g of oxygen. A part of the load is the change that you
 2. A tenth of it is 0.014 g, and $0.014/640$ is 1 part in 46,000.
 3. The kitchen scale shows 1 part in 5,000, and one gram is seven times the whole effect. The scale for letters shows 1 part in 5,000, too, and its 0.1 g is nearly as large as the effect. A tenth of a grain in 12,000 grains is 1 part in 120,000. Only this one can do it.
 4. More room in the glass, so that there is more air. Or more air pressed into the same room. The second is dangerous, because a closed glass under pressure that is heated breaks into flying pieces. Boyle did the opposite and made the air thinner, and still one of his glasses broke. A closed vessel is not heated by anybody who wants to keep his eyes.
-5. He had left the vessel open, and new air came to the tin all the time. His tin took up 214 g, and $214/0.14$ is about 1,500. So the open pan showed the gain to a man with an ordinary balance, and it hid from him where the gain came from.
+5. He had left the vessel open, and new air came to the tin all the time. His tin took up 214 g, and $214/0.14$ is about 1500. So the open pan showed the gain to a man with an ordinary balance, and it hid from him where the gain came from.
 :::
 
 ::: hint exr:phg-word-oxygen

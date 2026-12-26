@@ -102,7 +102,7 @@ Paper and plates are the two smallest members of a family. In a column the silic
 One idea in four tools: something stands, something flows, and the molecules divide their time.
 :::
 
-In all of them a substance is late because it was held. You met a printed result of such an instrument in F1, @fig:are-chromatogram. The theory of columns belongs to A4.
+In all of them a substance is late because it was held. You met a printed result of such an instrument in @fig:are-chromatogram. The theory of columns belongs to A4.
 
 ::: check chk:is-it-finished
 1. Look at the four plates in @fig:tlc-check-is-it-finished. Which one says "not begun", which one "under way", which one "nothing left that I can see", and which one says that something else has been formed?

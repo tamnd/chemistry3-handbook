@@ -56,7 +56,7 @@ Hãy tự làm phần của bạn trước.
 
 *Vòng tròn lớn.* Một chương trình đã thả các vòng tròn hai nghìn lần (mô phỏng, chỗ nằm ngẫu nhiên và không chồng lên nhau). Trong ngần ấy lần, ribosome chỉ tìm được chỗ trống đúng một lần.
 
-*Vị khách.* Cũng theo cách ấy, chương trình tính xem tâm của một vòng tròn nhỏ có thể nằm ở đâu. Đó là 30 phần trăm những chỗ được tính. Vậy trong 40 lần thả của bạn, chúng tôi chờ đợi khoảng 12 lần có, và bất cứ số nào từ 6 đến 18 cũng là may rủi bình thường. Với một phân tử nước, phần trống là 77 phần trăm.
+*Vị khách.* Cũng theo cách ấy, chương trình tính xem tâm của một vòng tròn nhỏ có thể nằm ở đâu. Đó là 30 phần trăm những chỗ được tính. Vậy trong 40 lần thả của bạn, chúng tôi đoán khoảng 12 lần có, và bất cứ số nào từ 6 đến 18 cũng là may rủi bình thường. Với một phân tử nước, phần trống là 77 phần trăm.
 
 Đây là bài học của bài thực hành. *Chỗ trống có đó, nhưng nó nằm thành từng mẩu nhỏ.* Cũng một tờ giấy ấy mở 77 phần trăm cho nước, mở 30 phần trăm cho một protein và đóng cửa với ribosome.
 

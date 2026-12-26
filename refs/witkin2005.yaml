@@ -1,0 +1,13 @@
+key: witkin2005
+type: article
+authors: ["Evelyn M. Witkin"]
+title: "Remembering Rollin Hotchkiss (1911-2004)"
+journal: "Genetics"
+volume: "170"
+year: 2005
+pages: "1443-1447"
+doi: 10.1093/genetics/170.4.1443
+open: true
+note: "Read for the part on the purity of the DNA."
+uses:
+  B3/01: "The protein in the active DNA: at most 0.02 percent."

@@ -5,7 +5,7 @@ description: >-
 slug: statistical-thermodynamics
 level: undergraduate
 year: 3
-budget: 420                      # the number of the catalogue; the plan counts 694, and Chapters 2 and 5 are built and counted first (docs/plan/volumes/P6.md, Section 2.3)
+budget: 671                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 590, front and back matter 36, index 1, solutions 44
 prerequisites: [P3, Q1]
 math3: [P1]
 phys3: [T2]

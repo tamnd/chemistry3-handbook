@@ -1,0 +1,2 @@
+- Fixed: Section 3.3 of B2 has the title "ATP Is Far from Rest" and a file name of its own, so its label no longer stands twice in the volume.
+- Fixed: the lab with four cups in Chapter 6 of B2 lists its four plastic cups.

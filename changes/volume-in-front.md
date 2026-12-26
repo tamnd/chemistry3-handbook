@@ -1,0 +1,1 @@
+- Fixed: a reference named its volume twice also where the volume stood in front, as in "(F3, F3, Section 9.2)". 71 lines now name it once, in English and in Vietnamese. M1 Chapter 8 no longer says that the law of Hess is in P3; it is in P2.

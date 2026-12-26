@@ -1,7 +1,7 @@
 ---
 title: Vì sao nguyên tử không sụp vào trong
 source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/index.md
-source_hash: d9fd3f35
+source_hash: a958067f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Học xong chương này, bạn có thể:
 2. Một electron có động lượng $p$. Sóng của nó dài bao nhiêu? Còn nếu động lượng tăng gấp đôi?
 3. Một đường cong có điểm thấp nhất ở một chỗ nào đó. Tại đó độ dốc bằng bao nhiêu, và lệch sang phải một chút thì độ dốc thế nào?
 
-Đáp án như sau. Câu 1: năng lượng là $-1440/100 = -14{,}4$ eV, vì ta lấy số không khi hai điện tích ở rất xa nhau, và hai điện tích trái dấu thì hút nhau. Ở 50 pm, năng lượng là $-28{,}8$ eV (@mod:lin-bohr trong P1). Câu 2: bước sóng là $\lambda = h/p$, động lượng gấp đôi thì bước sóng còn một nửa (@eq:orb-de-broglie trong P1). Câu 3: độ dốc bằng không ở điểm thấp nhất, và dương ở bên phải điểm ấy (@sec:slo-flat trong F1). Nếu câu 3 khó với bạn, hãy đọc mục ấy của F1 trước khi vào Mục 3. Còn hai câu kia thì chương này sẽ nhắc lại đầy đủ.
+Đáp án như sau. Câu 1: năng lượng là $-1440/100 = -14{,}4$ eV, vì ta lấy số không khi hai điện tích ở rất xa nhau, và hai điện tích trái dấu thì hút nhau. Ở 50 pm, năng lượng là $-28{,}8$ eV (@mod:lin-bohr). Câu 2: bước sóng là $\lambda = h/p$, động lượng gấp đôi thì bước sóng còn một nửa (@eq:orb-de-broglie). Câu 3: độ dốc bằng không ở điểm thấp nhất, và dương ở bên phải điểm ấy (@sec:slo-flat). Nếu câu 3 khó với bạn, hãy đọc mục ấy của F1 trước khi vào Mục 3. Còn hai câu kia thì chương này sẽ nhắc lại đầy đủ.
 
 ## Dự đoán
 

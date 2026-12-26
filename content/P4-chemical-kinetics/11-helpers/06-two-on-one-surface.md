@@ -48,7 +48,7 @@ How do you think about this in terms of time? The surface waits for the partner 
 
 An order that changes its sign looks mad if you believe that a rate law is a list of things that help. It is not. It is an account of where the helper spends its time.
 
-Exhaust pipes know this problem. A cold catalyst is covered with carbon monoxide, and oxygen cannot land. When it gets warm enough, the monoxide leaves, places get free, and then it starts all at once (@sec:cat-two-guests in P2). And some enzymes know it too. With too much S, a second S can sit in the way of the first. Then the curve of Section 4 has a top as well.
+Exhaust pipes know this problem. A cold catalyst is covered with carbon monoxide, and oxygen cannot land. When it gets warm enough, the monoxide leaves, places get free, and then it starts all at once (@sec:cat-two-guests). And some enzymes know it too. With too much S, a second S can sit in the way of the first. Then the curve of Section 4 has a top as well.
 
 ## A product that stays {#sec:hel-product-stays}
 
