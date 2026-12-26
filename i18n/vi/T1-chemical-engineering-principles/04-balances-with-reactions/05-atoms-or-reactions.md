@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử hay phản ứng?
 source: content/T1-chemical-engineering-principles/04-balances-with-reactions/05-atoms-or-reactions.md
-source_hash: 19f4ec09
+source_hash: 499651e2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -55,10 +55,14 @@ Nếu cho mỗi phản ứng trong ba phản ứng một độ tiến triển, b
 
 Tập F1 có một quy tắc cho con số lớn nhất, và quy tắc ấy chỉ cần bảng nguyên tử (@sec:bal-independent). Với các dòng của một nhà máy, nó đọc như sau.
 
-::: theorem thm:rxb-count (Các nguyên tử cho phép bao nhiêu phản ứng mới) {lean="none: cách đếm phản ứng độc lập của Tập F1, dùng cho các dòng của một cái hộp"}
+::: theorem thm:rxb-count (Các nguyên tử cho phép bao nhiêu phản ứng mới)
 Gọi $n$ là số chất cắt qua đường bao hoặc được tạo ra bên trong, và $r$ là số hàng độc lập trong bảng nguyên tử của chúng. Khi đó giữa các chất ấy có nhiều nhất
 $$ n - r $$ {#eq:rxb-count}
 phản ứng độc lập.
+:::
+
+::: lean thm:rxb-count
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho mỗi bảng nguyên tử. Số phản ứng độc lập giữ nguyên mọi nguyên tử không bao giờ nhiều hơn $n - r$. Nó cũng kiểm tra rằng con số này đạt được: có $n - r$ danh sách số độc lập giữ nguyên mọi nguyên tử. Một danh sách như thế có chạy thành phản ứng trong cái hộp của bạn hay không là câu hỏi của hoá học, và không máy tính nào kiểm tra điều đó.
 :::
 
 *Độc lập* nghĩa là: không phải tổng của những phản ứng khác. Với cái hộp của ta, bảng là thế này.

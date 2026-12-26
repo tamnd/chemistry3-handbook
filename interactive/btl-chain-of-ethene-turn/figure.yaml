@@ -1,0 +1,39 @@
+# M1, chapter 1, fig:btl-chain-of-ethene. Twelve units of ethene as 24 carbon atoms without their hydrogen atoms: bonds of 0.154 nm, angles of 112 degrees,
+# each inner bond at 180 degrees or, when it is turned, at 60 or -60 degrees. No bond length and no angle changes. The still picture is figs/M1/m1-01-chain-of-ethene.py.
+uses: space
+inputs:
+  - key: bends
+    label: {en: "Bonds that have turned", vi: "Số liên kết đã xoay"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from another side, degrees", vi: "Nhìn từ phía khác, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+readout:
+  - key: ends
+    label: {en: "From end to end", vi: "Khoảng cách hai đầu mạch"}
+    unit: "nm"
+    digits: 2
+say:
+  straight:
+    en: "Stretched: no longer chain of 24 carbon atoms is possible with these angles. Turn one bond."
+    vi: "Mạch duỗi thẳng: với các góc này, mạch 24 nguyên tử carbon không thể dài hơn. Hãy xoay một liên kết."
+  bent:
+    en: "No bond is broken or longer than before, and yet the chain has another shape."
+    vi: "Không liên kết nào đứt hay dài ra, vậy mà mạch đã có hình dạng khác."
+  loop:
+    en: "A few turns make a loop. A real chain has a thousand such bonds."
+    vi: "Chỉ vài lần xoay là mạch cuộn lại. Một mạch thật có đến cả nghìn liên kết như thế."
+# 2.94: each of the 23 bonds goes 0.1277 nm forward, and the last atom lies 0.086 nm to the side; the others come from the same turns in figs/M1/_m1_ethene.py.
+checks:
+  - in: {bends: 0, turn: 0}
+    out: {ends: 2.94, say: straight}
+  - in: {bends: 3, turn: 60}
+    out: {ends: 1.94, say: bent}
+  - in: {bends: 7, turn: 0}
+    out: {ends: 0.67, say: loop}

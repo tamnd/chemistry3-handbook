@@ -40,6 +40,10 @@ $$Y = \frac{p}{p + p_{50}} . $$ {#eq:hbn-one-seat}
 *Check.* At $p = p_{50}$ it gives 1/2. At a tiny pressure it is nearly $p/p_{50}$, a straight line. At a high pressure it comes near to 1 and never reaches it. For $p$ equal to a half and to two times $p_{50}$ it gives 1/3 and 2/3, the 4 and the 8 of twelve seats in @fig:hbn-one-seat-counts.
 :::
 
+::: lean der:hbn-one-seat
+**A computer checked this.** Lean checked that the balance of coming and going holds when, and only when, $Y = p/(p + p_{50})$. It also checked that $Y$ grows with the pressure, never reaches 1, and is one half at $p_{50}$ and at no other pressure. The two rates went in as they are: one is proportional to $p$ and to the free seats, the other to the taken seats. Whether a real carrier behaves like this, only a measurement can say.
+:::
+
 You can get the same equation from the law of mass action (@law:far-mass-action). There $K = Y/((1 - Y)\,p)$, and $p_{50} = 1/K$. The half pressure is small when the seat holds well. So $p_{50}$ is a measure of the *hold*, but it runs the other way round: a low half pressure means a firm hold.
 
 ::: definition def:hbn-binding-curve (Binding curve) {lean="none: a definition, with nothing to prove"}

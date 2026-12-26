@@ -13,3 +13,4 @@ open: true
 note: A test with 18 items for students of biology. The answers were much like those that a similar test got 15 years earlier.
 uses:
   P3/11: How students answer questions about osmosis, for the section on wrong ideas.
+  T2/01: "What students answer about why particles spread, for the walls of the chapter."

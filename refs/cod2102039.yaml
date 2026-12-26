@@ -1,0 +1,11 @@
+key: cod2102039
+type: web
+title: "Crystallography Open Database, entry 2102039: chromium potassium alum"
+publisher: Crystallography Open Database
+year: 2000
+url: https://www.crystallography.net/cod/2102039.html
+accessed: 2026-12-25
+open: true
+note: "At 296 K. It takes the places of the atoms from S. C. Nyburg, J. W. Steed, S. Aleksovska and V. M. Petrusevski, Acta Crystallographica B 56, 2000, pages 204 to 209. The paper was not opened."
+uses:
+  I2/12: "The distance from chromium(III) to its six water molecules."

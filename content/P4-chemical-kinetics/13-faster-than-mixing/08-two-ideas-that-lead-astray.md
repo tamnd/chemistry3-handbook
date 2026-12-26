@@ -17,7 +17,7 @@ Left, the wrong idea: a hand that must be quicker than the runner. Right: what s
 ::: misconception mis:jum-forward-only (Does the return show the forward step only?)
 A push leaves too much of A and B, and they go home by joining to C. "So $1/\tau$ is the rate of joining." What is missing?
 
-The way back. While A and B join, C falls apart all the time, a little less often than at rest. The gap closes because joining is *faster* than at rest and falling apart is *slower* than at rest. Both differences help, and so both constants stand in the sum (@sec:jum-two-constants). You can see it at the start of the line. With hardly any A and B there is almost no joining, and the mixture still comes home, with $k_{-1}$. In @fig:jum-error-relaxation-is-forward, at a sum of 0.10 mmol/L, it comes home 11 times as fast as the forward step by itself would bring it. The same mistake is common with $\ce{A <=> B}$, where the constant of the approach is the sum too (@der:req-return in F1).
+The way back. While A and B join, C falls apart all the time, a little less often than at rest. The gap closes because joining is *faster* than at rest and falling apart is *slower* than at rest. Both differences help, and so both constants stand in the sum (@sec:jum-two-constants). You can see it at the start of the line. With hardly any A and B there is almost no joining, and the mixture still comes home, with $k_{-1}$. In @fig:jum-error-relaxation-is-forward, at a sum of 0.10 mmol/L, it comes home 11 times as fast as the forward step by itself would bring it. The same mistake is common with $\ce{A <=> B}$, where the constant of the approach is the sum too (@der:req-return).
 :::
 
 ::: figure fig:jum-error-relaxation-is-forward {fig=p4-13-error-relaxation-is-forward width=1}

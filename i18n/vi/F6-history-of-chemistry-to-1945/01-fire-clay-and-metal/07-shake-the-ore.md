@@ -1,7 +1,7 @@
 ---
 title: Lắc quặng
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/07-shake-the-ore.md
-source_hash: e97ed1ac
+source_hash: b0170eeb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Khi lựa thì bạn được gì và mất gì? Ở @sec:fcm-walk-to-river, m�
 
 *Dự đoán của bạn.* Bạn lắc cái cốc mười lần từ bên này sang bên kia. Các hạt to sẽ nằm ở đâu: ở trên, ở dưới đáy, hay ở khắp nơi? Khi lấy lớp trên cùng ra một lần, bạn sẽ có bao nhiêu trong 20 hạt to? ______
 
-::: lab lab:fcm-shake-the-ore (Lắc quặng) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, paper 1 piece"}
+::: lab lab:fcm-shake-the-ore (Lắc quặng) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, plastic-cup 1 piece, paper 1 piece"}
 
-Bạn cần khoảng 30 phút. Bạn cần 20 hạt đậu nành khô, 80 hạt đậu xanh khô, một cái cốc nhựa trong và hẹp, một cái khay có gờ, một cái thìa, hai cái đĩa nhỏ, giấy và bút chì. Không dùng đậu tây, vì đậu tây sống có chất độc. Cái cốc để hở ở trên, bên trong rộng khoảng 3 cm, có thành thẳng và đế phẳng, rộng. Một cái hộp gia vị đã hết và đã rửa sạch cũng dùng được. Trong một cái cốc rộng, các hạt đậu nằm mỏng đến mức không có lớp trên cùng nào. Đừng bao giờ lấy cốc thuỷ tinh, vì nó vỡ khi rơi.
+Bạn cần khoảng 30 phút. Bạn cần 20 hạt đậu nành khô, 80 hạt đậu xanh khô, một cái cốc nhựa trong và hẹp, một cái khay có gờ, một cái thìa, hai cái đĩa nhỏ, giấy và bút chì. Không dùng đậu tây, vì đậu tây sống có chất độc. Cái cốc để hở ở trên, bên trong rộng khoảng 3 cm, có thành thẳng và đế phẳng, rộng. Một cái hộp gia vị đã hết và đã rửa sạch cũng dùng được. Trong một cái cốc rộng, các hạt đậu nằm mỏng đến mức không có lớp trên cùng nào. Đừng bao giờ lấy cốc bằng thuỷ tinh, vì nó vỡ khi rơi.
 
 ::: safety
 - **Trẻ nhỏ:** một hạt đậu có thể làm tắc họng trẻ nhỏ, và nó nở ra khi bị ướt. Không có em nào dưới sáu tuổi trong phòng, kể cả chỉ để xem, và không có vật nuôi. Không hạt đậu nào được vào miệng, mũi hay tai.

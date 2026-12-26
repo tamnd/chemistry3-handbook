@@ -1,7 +1,7 @@
 ---
 title: Trong đó có bao nhiêu?
 source: content/F3-measurement-and-statistics-for-chemists/02-the-units-of-chemistry/03-how-much-is-in-it.md
-source_hash: 6576b477
+source_hash: a02ee5ad
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Dưới gạch phân số là *toàn bộ* hỗn hợp, kể cả B.
 
 Phần khối lượng có gam ở trên và gam ở dưới, nên không còn đơn vị nào. Si-rô có $w = 100/200 = 0{,}500$, và 50,0 phần trăm là một cách viết khác của con số này. Phần trăm chỉ có nghĩa là "nhân với 0,01", không hơn gì nữa. Đó không phải là đơn vị của đường, và nó không nói cái gì đã chia cho cái gì.
 
-Bây giờ hãy nhìn các ô khác. Người đầu bếp đã chia cho nước chứ không chia cho toàn bộ, và con số kiểu ấy có thể vượt quá 100 phần trăm. Người dược sĩ đã lấy gam chia cho mililít, nên ở đó thậm chí không được dùng dấu phần trăm. Vẫn còn lại một đơn vị, và câu trả lời trung thực là 62 g trong 100 mL, hay \qty{617}{g/L}. Đó là [nồng độ khối lượng]{.idx}. Thói quen cũ vẫn còn, và bạn vẫn gặp: một túi dịch truyền ghi "0,9 % sodium chloride" có 900 mg trong mỗi 100 mL [@dailymed2024]. Nhà hoá học thì đếm, với mol ở trên và mol ở dưới. Đó là [phần mol]{.idx}. Con số này nhỏ, vì một phân tử đường nặng gấp 19 lần một phân tử nước. Hai ô cuối cũng có mol ở trên. Một ô có một lít dung dịch ở dưới, và đó là nồng độ mol của Tập P2, @eq:sol-concentration. Ô kia có một kilôgam *nước*. Nó tên là [nồng độ molan]{.idx}, và bạn sẽ cần đến khi một dung dịch đông đặc hay sôi.
+Bây giờ hãy nhìn các ô khác. Người đầu bếp đã chia cho nước chứ không chia cho toàn bộ, và con số kiểu ấy có thể vượt quá 100 phần trăm. Người dược sĩ đã lấy gam chia cho mililít, nên ở đó thậm chí không được dùng dấu phần trăm. Vẫn còn lại một đơn vị, và câu trả lời trung thực là 62 g trong 100 mL, hay \qty{617}{g/L}. Đó là [nồng độ khối lượng]{.idx}. Thói quen cũ vẫn còn, và bạn vẫn gặp: một túi dịch truyền ghi "0,9 % sodium chloride" có 900 mg trong mỗi 100 mL [@dailymed2024]. Nhà hoá học thì đếm, với mol ở trên và mol ở dưới. Đó là [phần mol]{.idx}. Con số này nhỏ, vì một phân tử đường nặng gấp 19 lần một phân tử nước. Hai ô cuối cũng có mol ở trên. Một ô có một lít dung dịch ở dưới, và đó là nồng độ mol của @eq:sol-concentration. Ô kia có một kilôgam *nước*. Nó tên là [nồng độ molan]{.idx}, và bạn sẽ cần đến khi một dung dịch đông đặc hay sôi.
 
 Trên chai rượu vang bạn thấy cách thứ năm: "12 % vol". Ba chữ cái ấy nói cái gì ở trên và cái gì ở dưới: 12 mL cồn, đo riêng, trong 100 mL rượu. Đó là [phần thể tích]{.idx}. Có ba chữ ấy rồi thì dấu phần trăm đã có đủ những gì nó cần.
 
@@ -82,7 +82,7 @@ Một viên đường 4 g trong năm lượng nước, và phần khối lượn
 
 Một phần triệu là một viên đường trong một bể bốn tấn. Nghe như chẳng có gì. Nhưng một thìa canh nước ấy, 15 g, vẫn có 15 µg đường, và đó là $2{,}6\times10^{16}$ phân tử. Một ppm là ít hay nhiều thì tuỳ vào chất và vào câu hỏi, chứ không bao giờ tuỳ vào những số không.
 
-Với không khí thì câu trả lời tiện lợi không dùng được nữa. Lượng carbon dioxide trong không khí được ghi là 420 ppm [@williams2024], và ở đây các phần là *phân tử*: 420 trong một triệu phân tử không khí khô, như ở Tập P2, @sec:eqp-per-meg. Phân tử $\ce{CO2}$ có 44,01 g/mol, còn trung bình của không khí là 28,97 g/mol. Vì vậy tính theo khối lượng thì phần ấy lớn hơn:
+Với không khí thì câu trả lời tiện lợi không dùng được nữa. Lượng carbon dioxide trong không khí được ghi là 420 ppm [@williams2024], và ở đây các phần là *phân tử*: 420 trong một triệu phân tử không khí khô, như ở @sec:eqp-per-meg. Phân tử $\ce{CO2}$ có 44,01 g/mol, còn trung bình của không khí là 28,97 g/mol. Vì vậy tính theo khối lượng thì phần ấy lớn hơn:
 $$ 420\times\frac{\qty{44.01}{}}{\qty{28.97}{}} = 638\ \text{phần triệu của khối lượng}. $$
 Với helium thì ngược lại, vì helium nhẹ. @fig:usi-ppm-in-two-directions có cả hai. Ai lẫn lộn hai loại ppm thì với khí này sai một nửa, với khí kia sai bảy lần.
 

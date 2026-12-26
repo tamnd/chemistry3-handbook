@@ -214,7 +214,7 @@
     vi: rủi ro
   forms:
     en: [risks]
-  home: E2/14-risk-and-decision
+  home: E2/14-risk-and-decision/01-how-much-for-how-long
   prerequisites: [hazard]
 - id: box-model
   term:
@@ -432,19 +432,19 @@
     vi: chất ô nhiễm hữu cơ khó phân huỷ
   forms:
     en: [persistent organic pollutants]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/01-what-makes-a-molecule-last
   prerequisites: [persistence]
 - id: biomagnification
   term:
     en: biomagnification
     vi: khuếch đại sinh học
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/02-up-the-food-chain
   prerequisites: [octanol-water-ratio, persistence]
 - id: pfas
   term:
     en: PFAS
     vi: PFAS
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/04-pfas
   prerequisites: [persistence]
 - id: microplastic
   term:
@@ -452,7 +452,7 @@
     vi: vi nhựa
   forms:
     en: [microplastics]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/05-plastic
   prerequisites: [polymer]
 - id: plume
   term:
@@ -460,7 +460,7 @@
     vi: vệt ô nhiễm
   forms:
     en: [plumes]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/02-a-plume-goes-for-a-walk
   prerequisites: [mixture]
 - id: retardation-factor
   term:
@@ -468,7 +468,7 @@
     vi: hệ số trễ
   forms:
     en: [retardation factors]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/03-slower-than-the-water
   prerequisites: [plume, sorption]
 - id: reactive-barrier
   term:
@@ -476,7 +476,7 @@
     vi: tường phản ứng thấm
   forms:
     en: [reactive walls, permeable reactive barrier]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/04-a-wall-that-works-while-it-stands
   prerequisites: [plume, oxidation-number]
 - id: censored-data
   term:
@@ -490,5 +490,306 @@
   term:
     en: precautionary principle
     vi: nguyên tắc phòng ngừa
-  home: E2/14-risk-and-decision
+  home: E2/14-risk-and-decision/05-when-nobody-knows
+  prerequisites: [risk]
+- id: water-activity
+  term:
+    en: water activity
+    vi: hoạt độ nước
+  forms:
+    en: [water activities]
+  home: E3/01-water
+  prerequisites: [activity, vapour-pressure]
+- id: sorption-isotherm
+  term:
+    en: sorption isotherm
+    vi: đường đẳng nhiệt hấp phụ ẩm
+  forms:
+    en: [sorption isotherms, sorption curve]
+  home: E3/01-water
+  prerequisites: [water-activity, sorption]
+- id: starch
+  term:
+    en: starch
+    vi: tinh bột
+  home: E3/02-sugars-and-starch
+  prerequisites: [polysaccharide, glycosidic-bond]
+- id: gelatinization
+  term:
+    en: gelatinization
+    vi: sự hồ hoá tinh bột
+  forms:
+    en: [gelatinisation]
+  home: E3/02-sugars-and-starch
+  prerequisites: [starch]
+- id: retrogradation
+  term:
+    en: retrogradation
+    vi: sự thoái hoá tinh bột
+  home: E3/02-sugars-and-starch
+  prerequisites: [starch, gelatinization]
+- id: pectin
+  term:
+    en: pectin
+    vi: pectin
+  forms:
+    en: [pectins]
+  home: E3/02-sugars-and-starch
+  prerequisites: [polysaccharide]
+- id: triglyceride
+  term:
+    en: triglyceride
+    vi: triglyceride
+  forms:
+    en: [triglycerides]
+  home: E3/03-fats
+  prerequisites: [lipid]
+- id: solid-fat-content
+  term:
+    en: solid fat content
+    vi: hàm lượng chất béo rắn
+  forms:
+    en: [share of solid fat]
+  home: E3/03-fats
+  prerequisites: [triglyceride]
+- id: fat-polymorph
+  term:
+    en: crystal form of a fat
+    vi: dạng tinh thể của chất béo
+  forms:
+    en: [crystal forms of a fat]
+  home: E3/03-fats
+  prerequisites: [triglyceride]
+- id: protein-gel
+  term:
+    en: protein gel
+    vi: gel protein
+  forms:
+    en: [protein gels]
+  home: E3/04-proteins
+  prerequisites: [protein, denaturation]
+- id: casein-micelle
+  term:
+    en: casein micelle
+    vi: micelle casein
+  forms:
+    en: [casein micelles]
+  home: E3/04-proteins
+  prerequisites: [protein]
+- id: gluten
+  term:
+    en: gluten
+    vi: gluten
+  home: E3/04-proteins
+  prerequisites: [protein, polymer-network]
+- id: maillard-reaction
+  term:
+    en: Maillard reaction
+    vi: phản ứng Maillard
+  home: E3/05-browning
+  prerequisites: [imine]
+- id: amadori-product
+  term:
+    en: Amadori product
+    vi: sản phẩm Amadori
+  forms:
+    en: [Amadori products]
+  home: E3/05-browning
+  prerequisites: [maillard-reaction]
+- id: caramelization
+  term:
+    en: caramelization
+    vi: sự caramel hoá
+  forms:
+    en: [caramelisation]
+  home: E3/05-browning
+- id: enzymatic-browning
+  term:
+    en: enzymatic browning
+    vi: sự hoá nâu do enzyme
+  home: E3/06-enzymes-at-work
+  prerequisites: [enzyme]
+- id: blanching
+  term:
+    en: blanching
+    vi: sự chần
+  home: E3/06-enzymes-at-work
+  prerequisites: [enzyme, denaturation]
+- id: autoxidation
+  term:
+    en: autoxidation
+    vi: sự tự oxi hoá
+  home: E3/07-oil-and-air
+  prerequisites: [radical, chain-reaction, lipid]
+- id: peroxide-value
+  term:
+    en: peroxide value
+    vi: chỉ số peroxide
+  forms:
+    en: [peroxide values]
+  home: E3/07-oil-and-air
+  prerequisites: [autoxidation]
+- id: myoglobin
+  term:
+    en: myoglobin
+    vi: myoglobin
+  home: E3/08-colour
+  prerequisites: [protein]
+- id: anthocyanin
+  term:
+    en: anthocyanin
+    vi: anthocyanin
+  forms:
+    en: [anthocyanins]
+  home: E3/08-colour
+  prerequisites: [chromophore]
+- id: carotenoid
+  term:
+    en: carotenoid
+    vi: carotenoid
+  forms:
+    en: [carotenoids]
+  home: E3/08-colour
+  prerequisites: [chromophore]
+- id: flavour
+  term:
+    en: flavour
+    vi: hương vị
+  forms:
+    en: [flavours]
+  home: E3/09-flavour
+- id: odour-threshold
+  term:
+    en: odour threshold
+    vi: ngưỡng mùi
+  forms:
+    en: [odour thresholds]
+  home: E3/09-flavour
+  prerequisites: [flavour]
+- id: odour-activity-value
+  term:
+    en: odour activity value
+    vi: giá trị hoạt độ mùi
+  forms:
+    en: [odour activity values]
+  home: E3/09-flavour
+  prerequisites: [odour-threshold]
+- id: drop-coalescence
+  term:
+    en: joining of drops
+    vi: sự hợp nhất giọt
+  home: E3/10-foams-emulsions-and-gels
+  prerequisites: [emulsion, surface-tension]
+- id: overrun
+  term:
+    en: overrun
+    vi: độ nở
+  home: E3/10-foams-emulsions-and-gels
+- id: d-value
+  term:
+    en: decimal reduction time
+    vi: thời gian giảm mười lần
+  forms:
+    en: [decimal reduction times, D value]
+  home: E3/11-preserving
+  prerequisites: [half-life]
+- id: z-value
+  term:
+    en: z value
+    vi: giá trị z
+  forms:
+    en: [z values]
+  home: E3/11-preserving
+  prerequisites: [d-value]
+- id: f-value
+  term:
+    en: F value
+    vi: giá trị F
+  forms:
+    en: [F values]
+  home: E3/11-preserving
+  prerequisites: [z-value]
+- id: hurdle
+  term:
+    en: hurdle
+    vi: rào cản
+  forms:
+    en: [hurdles]
+  home: E3/11-preserving
+  prerequisites: [water-activity]
+- id: starter-culture
+  term:
+    en: starter culture
+    vi: giống khởi động
+  forms:
+    en: [starter cultures]
+  home: E3/12-fermentation
+  prerequisites: [fermentation]
+- id: microbial-succession
+  term:
+    en: succession of microbes
+    vi: sự kế tiếp của vi sinh vật
+  home: E3/12-fermentation
+  prerequisites: [fermentation]
+- id: food-additive
+  term:
+    en: food additive
+    vi: phụ gia thực phẩm
+  forms:
+    en: [food additives]
+  home: E3/13-additives-and-contaminants
+- id: acceptable-daily-intake
+  term:
+    en: acceptable daily intake
+    vi: lượng ăn vào hằng ngày chấp nhận được
+  forms:
+    en: [acceptable daily intakes]
+  home: E3/13-additives-and-contaminants
+  prerequisites: [risk]
+- id: contaminant
+  term:
+    en: contaminant
+    vi: chất nhiễm bẩn
+  forms:
+    en: [contaminants]
+  home: E3/13-additives-and-contaminants
+  prerequisites: [hazard]
+- id: vitamin
+  term:
+    en: vitamin
+    vi: vitamin
+  forms:
+    en: [vitamins]
+  home: E3/14-food-and-health
+- id: cohort-study
+  term:
+    en: cohort study
+    vi: nghiên cứu thuần tập
+  forms:
+    en: [cohort studies]
+  home: E3/14-food-and-health
+  prerequisites: [bias]
+- id: confounder
+  term:
+    en: confounder
+    vi: yếu tố gây nhiễu
+  forms:
+    en: [confounders]
+  home: E3/14-food-and-health
+  prerequisites: [cohort-study]
+- id: randomised-trial
+  term:
+    en: randomised trial
+    vi: thử nghiệm ngẫu nhiên có đối chứng
+  forms:
+    en: [randomised trials]
+  home: E3/14-food-and-health
+  prerequisites: [confounder]
+- id: relative-risk
+  term:
+    en: relative risk
+    vi: nguy cơ tương đối
+  forms:
+    en: [relative risks]
+  home: E3/14-food-and-health
   prerequisites: [risk]

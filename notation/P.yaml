@@ -513,6 +513,12 @@ symbols:
     concept: rate-of-reaction
     volume: P2/06-how-fast
     local: true
+  - latex: r
+    macro: ""
+    meaning: rate of reaction
+    concept: rate-of-reaction
+    volume: P4
+    local: true
   - latex: k
     macro: ""
     meaning: rate constant of a first-order reaction
@@ -1959,7 +1965,7 @@ symbols:
     concept: mixed-potential
     volume: P7/12-rust-and-its-map
     local: false
-  - latex: \Phi
+  - latex: W
     macro: ""
     meaning: work function of a metal
     concept: ""

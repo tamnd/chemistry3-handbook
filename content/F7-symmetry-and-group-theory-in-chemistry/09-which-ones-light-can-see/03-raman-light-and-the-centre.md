@@ -60,7 +60,7 @@ In four groups of the table the column "in both" is empty. What do they have in 
 Through the centre, $x$ becomes $-x$. But $x^2$ stays what it was, and so does $xy$.
 :::
 
-::: derivation der:see-mutual-exclusion (No vibration in both) {lean="none: three lines with signs; the lean role ties it to the infrared and the Raman rule later"}
+::: derivation der:see-mutual-exclusion (No vibration in both)
 *A molecule with a centre.*
 
 *Line 1.* The inversion turns $x$, $y$ and $z$ into $-x$, $-y$ and $-z$. So under $i$ the rows of infrared light have the sign −1. They are rows with u.
@@ -70,6 +70,10 @@ Through the centre, $x$ becomes $-x$. But $x^2$ stays what it was, and so does $
 *Line 3.* A vibration of such a molecule has one row, with one sign under $i$. It cannot be +1 and −1.
 
 So **in a molecule with a centre, no vibration shows both in infrared and in Raman light.** This is the **rule of mutual exclusion**.
+:::
+
+::: lean der:see-mutual-exclusion
+**A computer checked this.** Lean checked the three lines as a statement on integrals. A vibration has one sign under $i$. Then its integral with $x$ or its integral with $x^2$ is zero. That light sees a vibration only when such an integral is not zero went in as it is. This is physics, and no proof can give it.
 :::
 
 ::: figure fig:see-three-lines {fig=f7-09-exclusion-in-three-lines width=1}

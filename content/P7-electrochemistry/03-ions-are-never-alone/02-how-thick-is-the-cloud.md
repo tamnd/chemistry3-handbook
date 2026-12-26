@@ -52,9 +52,13 @@ $$ \lambda_\mathrm{D} = \sqrt{\frac{\varepsilon_\mathrm{r}\varepsilon_0RT}{2F^2\
 with the density $\rho$ of the water. It belongs to the solution and not to one ion.
 :::
 
-::: law law:com-cloud (An ion in its cloud) {lean="none: a law of a model, for thin solutions"}
+::: law law:com-cloud (An ion in its cloud)
 In a thin solution the mean potential around an ion with the charge number $z_\mathrm{B}$ is
 $$ \varphi(r) = \frac{z_\mathrm{B}e}{4\pi\varepsilon_\mathrm{r}\varepsilon_0\,r}\;\mathrm{e}^{-r/\lambda_\mathrm{D}}. $$ {#eq:com-cloud}
+:::
+
+::: lean law:com-cloud
+**A computer checked this.** Lean checked the mathematics after the four steps. Take step 4 for thin shells, with a charge that is proportional to the potential. The curve of @eq:com-cloud obeys it. If the potential also dies away far from the ion, and close to the ion it is the potential of the bare point charge, then no other curve does. The four steps themselves went in as they are. They are assumptions on nature, and they are good for thin solutions only.
 :::
 
 The first factor is the bare ion. The second is the cloud, and it says how much of the ion you still see. At one Debye length 37 percent are left, at three lengths 5 percent (@fig:com-screened-potential).
@@ -68,7 +72,7 @@ How thick is the cloud in table salt with 0.10, 0.010 and 0.00010 mol/kg at 25 Â
 
 *Solution.* Take $\varepsilon_\mathrm{r} = 78.4$ and $\rho = \qty{997}{kg/m^3}$. For 0.10 mol/kg the upper part under the root is $78.4 \times 8.854\times10^{-12} \times 8.314 \times 298.15 = 1.721\times10^{-6}$. The lower part is $2 \times 96485^2 \times 997 \times 0.10 = 1.856\times10^{12}$. The root of the ratio is $9.63\times10^{-10}$ m, or 0.963 nm. Ten times thinner gives $\sqrt{10} = 3.16$ times as much: 3.04 nm. A thousand times thinner than the first gives 30.4 nm.
 
-*Second way.* A1 has the short form $\qty{0.304}{nm}/\sqrt{I}$ (@eq:act-thickness). For 0.010 it gives 3.04 nm.
+*Second way.* A1 has the short form $\qty{0.304}{nm}/\sqrt{I}$ @eq:act-thickness. For 0.010 it gives 3.04 nm.
 :::
 
 A water molecule is about 0.3 nm wide. So the cloud in 0.10 mol/kg is three molecules thick, and with a thousandth of the salt it is a hundred. @fig:com-cloud-to-scale shows four of them. Watch the ion in the middle: it does not change. The cloud is no property of the ion. It is what the *water with its salt* does around any charge.

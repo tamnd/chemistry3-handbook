@@ -1,0 +1,59 @@
+# B2, chapter 3. ATP + H2O -> ADP + phosphate at 37 °C with the standard value −30.5 kJ/mol of 25 °C, as in the text. The quotient is in mol/L.
+# Rest is where the quotient is exp(30.5/RT) = 1.4 × 10^5 mol/L. The still picture is figs/B2/b2-03-cells.py (b2-03-three-cells).
+inputs:
+  - key: t
+    label: {en: "ATP", vi: "ATP"}
+    unit: "mmol/L"
+    min: 0.1
+    max: 30
+    step: 0.1
+    start: 9.6
+  - key: d
+    label: {en: "ADP", vi: "ADP"}
+    unit: "mmol/L"
+    min: 0.1
+    max: 30
+    step: 0.1
+    start: 0.6
+  - key: p
+    label: {en: "Phosphate", vi: "Phosphate"}
+    unit: "mmol/L"
+    min: 0.1
+    max: 30
+    step: 0.1
+    start: 20
+readout:
+  - key: power
+    label: {en: "Quotient, as a power of ten", vi: "Thương số, viết theo số mũ của 10"}
+    unit: ""
+    digits: 1
+  - key: away
+    label: {en: "Distance from rest, as a power of ten", vi: "Khoảng cách tới cân bằng, viết theo số mũ của 10"}
+    unit: ""
+    digits: 1
+  - key: g
+    label: {en: "Δ<var>G</var> of ATP", vi: "Δ<var>G</var> của ATP"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  deep:
+    en: "More than 50 kJ/mol. ADP and phosphate are rare here beside ATP."
+    vi: "Hơn 50 kJ/mol. Ở đây ADP và phosphate ít so với ATP."
+  good:
+    en: "Between 46 and 50 kJ/mol. A step that needs 46 still runs."
+    vi: "Từ 46 đến 50 kJ/mol. Một bước cần 46 vẫn chạy được."
+  tired:
+    en: "Less than 46 kJ/mol. A step that needs 46 stands still, and yet the cell is far from rest."
+    vi: "Dưới 46 kJ/mol. Một bước cần 46 đứng yên, dù tế bào vẫn còn xa cân bằng."
+# By another way: with 40 digits in Python.
+checks:
+  - in: {t: 9.6, d: 0.6, p: 20}
+    out: {power: -2.903089987, away: 8.039718759, g: -47.737812684, say: good}
+  - in: {t: 5, d: 5, p: 5}
+    out: {power: -2.301029996, away: 7.437658768, g: -44.162933021, say: tired}
+  - in: {t: 1.9, d: 0.1, p: 1}
+    out: {power: -4.278753601, away: 9.415382373, g: -55.906154623, say: deep}
+  - in: {t: 30, d: 0.1, p: 0.1}
+    out: {power: -6.477121255, away: 11.613750027, g: -68.959504673, say: deep}
+  - in: {t: 0.1, d: 30, p: 30}
+    out: {power: 0.954242509, away: 4.182386263, g: -24.833949789, say: tired}

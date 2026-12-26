@@ -1,7 +1,7 @@
 ---
 title: Mực nước đứng yên
 source: content/T1-chemical-engineering-principles/10-balances-in-time/03-a-level-that-comes-to-rest.md
-source_hash: 245b2d60
+source_hash: f5a36670
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -69,6 +69,10 @@ Giả sử một cái hộp như thế lúc đầu trống, và một dòng khô
 Một cái hộp lúc đầu trống. Dòng không đổi $\dot m_\mathrm{in}$ đi vào, và trong mỗi đơn vị thời gian, phần $1/\tau$ của lượng chứa ra đi. Khi đó
 $$ m = \dot m_\mathrm{in}\,\tau\,\left(1 - \mathrm{e}^{-t/\tau}\right) . $$ {#eq:tim-to-rest}
 Lượng chứa tiến đến $m_\infty = \dot m_\mathrm{in}\,\tau$. Sau ba lần thời gian lưu trung bình, nó chỉ còn cách giá trị ấy 5 phần trăm.
+:::
+
+::: lean thm:tim-to-rest
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng sổ cân bằng và đường cong ở @eq:tim-to-rest nói cùng một điều. Lượng chứa đến gần $\dot m_\mathrm{in}\,\tau$ bao nhiêu tuỳ ý, và từ ba lần thời gian lưu trung bình trở đi thì đã có hơn 95 phần trăm của nó. Việc dòng vào không đổi, và việc phần $1/\tau$ không thay đổi, thì đưa vào làm giả thiết.
 :::
 
 *Vì sao?* Phép cân bằng là $\mathrm{d}m/\mathrm{d}t = \dot m_\mathrm{in} - m/\tau$. Khi đứng yên nó bằng 0, vậy $m_\infty = \dot m_\mathrm{in}\,\tau$. Bây giờ đừng hỏi về lượng chứa, hãy hỏi về *khoảng cách* đến đích, $m_\infty - m$. Khoảng cách này vơi dần như muối trong bể của ta, với cùng $\tau$. Tập F1 có các bước ấy (@der:req-distance). Lúc đầu khoảng cách là toàn bộ $m_\infty$, và sau ba lần thời gian lưu trung bình thì còn 5 phần trăm.

@@ -1,0 +1,12 @@
+key: delamattercoins2026
+type: web
+authors: [Doug De La Matter]
+title: "Coins in a magnetic field"
+publisher: "Doug De La Matter"
+year: 2026
+url: "https://www.dougdelamatter.com/docs/physics/coindemo.pdf"
+accessed: 2026-12-26
+open: true
+note: "A page by a teacher of physics about five-cent coins of Canada. A magnet pulls the old ones of nickel and the new ones with steel, and not the ones with 75 percent copper. The page also heats coins; this part was not used."
+uses:
+  A3/14: "Which coins a magnet pulls."

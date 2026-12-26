@@ -1,0 +1,15 @@
+key: tsuji2006
+type: article
+authors: [Yutaka Tsuji, John P. Richard]
+title: "When Does an Intermediate Become a Transition State? Degenerate Isomerization Without Competing Racemization During Solvolysis of (S)-1-(3-Nitrophenyl)ethyl Tosylate"
+journal: Journal of the American Chemical Society
+volume: "128"
+number: "51"
+year: 2006
+pages: "17139"
+doi: 10.1021/ja066235d
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2546492/
+open: true
+note: "Loss of the hand and exchange of marked oxygens for two esters, in equal volumes of trifluoroethanol and water at 25 °C. The open copy was read in part."
+uses:
+  O3/11: "One ester that loses its hand in an ion pair, and one in which the oxygens change places without a pair."

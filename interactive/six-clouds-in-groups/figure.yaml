@@ -24,26 +24,26 @@ inputs:
     start: 20
 readout:
   - key: ligands
-    label: {en: "Ligands with a part in the sum", vi: "Số phối tử có phần trong tổng"}
+    label: {en: "Ligands with a part in the sum", vi: "Số phối tử có phần trong tổ hợp"}
     unit: ""
     digits: 0
   - key: overlap
-    label: {en: "Overlap of the sum, one ligand on the best axis as 1", vi: "Độ xen phủ của tổng, lấy một phối tử trên trục tốt nhất là 1"}
+    label: {en: "Overlap of the sum, one ligand on the best axis as 1", vi: "Độ xen phủ của tổ hợp, lấy một phối tử trên trục tốt nhất là 1"}
     unit: ""
     digits: 2
 say:
   one:
     en: "One round cloud, one sum: six times plus. This is a1g."
-    vi: "Một đám mây tròn, một tổng: sáu dấu cộng. Đây là a1g."
+    vi: "Một đám mây tròn, một tổ hợp: sáu dấu cộng. Đây là a1g."
   three:
     en: "Plus on one side and minus on the other. There are three such sums, one for each axis. This is t1u."
-    vi: "Dấu cộng ở một bên và dấu trừ ở bên kia. Có ba tổng như vậy, mỗi trục một tổng. Đây là t1u."
+    vi: "Dấu cộng ở một bên và dấu trừ ở bên kia. Có ba tổ hợp như vậy, mỗi trục một tổ hợp. Đây là t1u."
   two:
     en: "This d cloud aims at the ligands, and one sum has its signs. There are two such sums. This is eg."
-    vi: "Đám mây d này hướng vào các phối tử, và một tổng có cùng các dấu với nó. Có hai tổng như vậy. Đây là eg."
+    vi: "Đám mây d này nhắm vào các phối tử, và có một tổ hợp mang đúng các dấu của nó. Có hai tổ hợp như vậy. Đây là eg."
   none:
     en: "Each ligand sits where plus and minus of this cloud meet. None of the six sums is left for it. This is t2g."
-    vi: "Mỗi phối tử nằm ở chỗ dấu cộng và dấu trừ của đám mây này gặp nhau. Không còn tổng nào trong sáu tổng cho nó. Đây là t2g."
+    vi: "Mỗi phối tử nằm ở chỗ dấu cộng và dấu trừ của đám mây này gặp nhau. Trong sáu tổ hợp, không có cái nào cho nó. Đây là t2g."
 checks:
   - in: {cloud: 1, turn: -30, tilt: 20}
     out: {ligands: 6, overlap: 2.45, say: one}

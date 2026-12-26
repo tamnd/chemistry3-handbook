@@ -1,0 +1,16 @@
+id: 3-hydroxypentanoate
+name: 3-hydroxypentanoate ion
+formula: C5H9O3
+charge: -1
+smiles: "CCC(O)CC(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-2.273, 0.062]
+    - [-1.407, 0.562]
+    - [-0.541, 0.062]
+    - [-0.541, -0.938]
+    - [0.325, 0.562]
+    - [1.191, 0.062]
+    - [1.191, -0.938]
+    - [2.057, 0.562]

@@ -1,7 +1,7 @@
 ---
 title: Điện tích và pH
 source: content/B1-biochemistry/03-amino-acids/04-charge-and-ph.md
-source_hash: 24be7464
+source_hash: 114f3a9a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -77,6 +77,10 @@ Tăng pH thêm một bước nhỏ. Phần $1/(1 + 10^{\mathrm{pH} - \mathrm{p}K
 Vậy nhóm nào cũng làm $z$ giảm, và tổng giảm ở mọi bước, miễn là có ít nhất một nhóm. Một đường cong luôn đi xuống thì qua mỗi độ cao nhiều nhất một lần. Độ cao số không là một trong các độ cao ấy.
 
 Một chuỗi có đầu amino và đầu acid. Ở pH thấp điện tích của nó lớn hơn không, ở pH cao thì nhỏ hơn không. Vậy đường cong của nó có cắt, và cắt đúng một lần.
+:::
+
+::: lean der:ami-one-point
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho số nhóm bất kì. Có ít nhất một nhóm thì điện tích giảm ở mỗi bước lên một pH cao hơn, nên nó bằng không ở nhiều nhất một pH. Có ít nhất một nhóm dương và một nhóm âm thì có đúng một pH như thế. Việc mỗi nhóm theo phần riêng của nó và không cảm thấy các nhóm khác thì đưa vào làm giả thiết. Trong một chuỗi thật, các nhóm có cảm thấy nhau một chút.
 :::
 
 Phân tử chỉ có nhóm dương, hoặc chỉ có nhóm âm, thì không có điểm đẳng điện. Đường cong của nó đến gần số không mà không bao giờ tới.

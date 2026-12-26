@@ -1,5 +1,5 @@
 title: "Nucleic acid"
-budget: 40
+budget: 42
 concepts: [nucleotide, base-pair, double-helix, dna-melting, nucleic-acid]
 figures:
   - b1-12-opening-cross-of-spots
@@ -35,6 +35,6 @@ sims: []
 data: [B1/dodecamer, B1/dna-neighbours]
 sources: [bionumbersgenomes2026, drew1981, franklin1953, hurst2001, protozanova2004, santalucia1998, watson1953, wikipediaancientdna2026, wikipediachargaff2026, wikipediadna2026, wikipediadnaextraction2026, wikipediadnahelix2026, wikipediaecoli2026, wikipediahumangenome2026, wikipediahyperchromicity2026, wikipedianucquant2026, wikipedianucthermo2026, wikipediaphoto512026, wikipediapectin2026, wikipediaribozyme2026, wikipediarna2026, wikipediarnahydrolysis2026, wikipediatrna2026, wikipediauracil2026]
 source: content/B1-biochemistry/12-nucleic-acids/chapter.yaml
-source_hash: cfb936ad
+source_hash: c4f6f47a
 translator: agent:vi-2026-12
 reviewed_by: ""

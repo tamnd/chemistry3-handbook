@@ -1,0 +1,18 @@
+# The first two steps of an acetal in acid, for a comparison with an alkene that takes its proton in the slow step.
+id: acetal-first-the-proton
+name: 1,1-dimethoxyethane takes a proton, and then methanol leaves
+states:
+  - smiles: "[CH3:1][CH:2]([O:21][CH3:23])[O:41][CH3:43].[H:42][O+:51]([H:52])[H:53]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 21: [0.866, -0.5], 23: [1.732, 0], 41: [0, 1], 43: [0.866, 1.5], 42: [-1.2, 1.55], 51: [-2.05, 1.9], 52: [-2.2, 2.8], 53: [-2.85, 1.35]}
+    arrows:
+      - {from: 41, to: 41-42}
+      - {from: 42-51, to: 51}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]([O:21][CH3:23])[O+:41]([H:42])[CH3:43]"
+    leaves: [51, 52, 53]
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 21: [0.866, -0.5], 23: [1.732, 0], 41: [0, 1], 42: [-0.866, 1.5], 43: [0.866, 1.5]}
+    arrows:
+      - {from: 21, to: 2-21}
+      - {from: 2-41, to: 41}
+  - smiles: "[CH3:1][CH:2]=[O+:21][CH3:23].[O:41]([H:42])[CH3:43]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 21: [0.866, -0.5], 23: [1.732, 0], 41: [0.1, 1.45], 42: [-0.766, 1.95], 43: [0.966, 1.95]}

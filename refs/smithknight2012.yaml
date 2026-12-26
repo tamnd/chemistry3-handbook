@@ -1,0 +1,13 @@
+key: smithknight2012
+type: article
+authors: ["Michelle K. Smith", "Jennifer K. Knight"]
+title: "Using the Genetics Concept Assessment to Document Persistent Conceptual Difficulties in Undergraduate Genetics Courses"
+journal: "Genetics"
+volume: "191"
+year: 2012
+pages: "21-32"
+doi: 10.1534/genetics.111.137810
+open: true
+note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers."
+uses:
+  B3/01: "Which cells hold a gene, as 751 students answered."

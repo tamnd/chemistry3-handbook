@@ -1,0 +1,55 @@
+# O3, chapter 7. Two closed sets on three rulers: seven benzyl chlorides with water at 60 °C (data/O3/benzyl-chlorides) and the acid
+# strength of nine phenols (the acid numbers of the IUPAC list). No other set, no field to type in, and no word about a use. A guest without
+# a sigma minus of its own keeps its sigma. The still pictures are figs/O3/o3-07-three-rulers.py and o3-07-phenols-two-rulers.py.
+inputs:
+  - key: set
+    label: {en: "0: seven chlorides with water; 1: nine phenols as acids", vi: "0: bảy clorua với nước; 1: chín phenol là axit"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: ruler
+    label: {en: "Ruler: 0 for σ, 1 for σ⁺, 2 for σ⁻", vi: "Thước: 0 là σ, 1 là σ⁺, 2 là σ⁻"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: slope
+    label: {en: "Slope ρ", vi: "Độ dốc ρ"}
+    digits: 2
+  - key: error
+    label: {en: "Standard error", vi: "Sai số chuẩn"}
+    digits: 2
+  - key: r2
+    label: {en: "R squared", vi: "R bình phương"}
+    digits: 3
+say:
+  one:
+    en: "Para methyl stands far above the line. The other six lie near a line of their own."
+    vi: "Metyl ở vị trí para nằm cao hơn đường thẳng nhiều. Sáu điểm kia nằm gần một đường thẳng riêng."
+  reason:
+    en: "Nearer to the line, and there is a reason that does not come from the fit: a plus stands beside the ring, in one row with it."
+    vi: "Gần đường thẳng hơn, và có một lý do không đến từ phép khớp: một điện tích dương đứng cạnh vòng, cùng một hàng với vòng."
+  two:
+    en: "Para cyano and para nitro stand high above the line of the others."
+    vi: "Xyano và nitro ở vị trí para nằm cao hơn đường của các điểm khác."
+  reason2:
+    en: "All nine lie near one line. The reason: the minus of the oxygen atom stands in one row with the ring and these two guests."
+    vi: "Cả chín điểm nằm gần một đường thẳng. Lý do: điện tích âm của nguyên tử oxi đứng cùng một hàng với vòng và hai nhóm thế này."
+  wrong:
+    en: "This ruler has no reason here, whatever R squared says. The charge in this reaction has the other sign."
+    vi: "Ở đây thước này không có lý do nào, dù R bình phương nói gì. Điện tích trong phản ứng này có dấu ngược lại."
+checks:
+  - in: {set: 0, ruler: 0}
+    out: {slope: -1.960379, error: 0.320747, r2: 0.881952, say: one}
+  - in: {set: 0, ruler: 1}
+    out: {slope: -1.787416, error: 0.209078, r2: 0.935968, say: reason}
+  - in: {set: 0, ruler: 2}
+    out: {slope: -1.555601, error: 0.346669, r2: 0.801079, say: wrong}
+  - in: {set: 1, ruler: 0}
+    out: {slope: 3.114162, error: 0.406041, r2: 0.893653, say: two}
+  - in: {set: 1, ruler: 1}
+    out: {slope: 2.864564, error: 0.381928, r2: 0.889335, say: wrong}
+  - in: {set: 1, ruler: 2}
+    out: {slope: 2.281372, error: 0.030750, r2: 0.998730, say: reason2}

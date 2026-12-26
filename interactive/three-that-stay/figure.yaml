@@ -1,0 +1,49 @@
+# E2, chapter 11. Three molecules that stay, to turn: DDT, PCB-153 and PFOS. The places of the atoms are those of structures/ddt.yaml,
+# structures/pcb-153.yaml and structures/pfos.yaml, calculated shapes. The still picture is figs/E2/e2-11-molecules.py (look).
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 0 DDT, 1 PCB-153, 2 PFOS", vi: "Hiện: 0 DDT, 1 PCB-153, 2 PFOS"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -20
+    max: 20
+    step: 5
+    start: 15
+readout:
+  - key: halogen
+    label: {en: "Atoms of chlorine or fluorine", vi: "Số nguyên tử chlorine hoặc fluorine"}
+    unit: ""
+    digits: 0
+  - key: hydrogen
+    label: {en: "Atoms of hydrogen", vi: "Số nguyên tử hydrogen"}
+    unit: ""
+    digits: 0
+say:
+  ddt:
+    en: "DDT. In a soil of the temperate zone half of it is left after 2.3 to 17 years. Find the one hydrogen atom that sits between the two rings."
+    vi: "DDT. Trong đất vùng ôn đới, sau 2,3 đến 17 năm vẫn còn một nửa. Hãy tìm nguyên tử hydrogen duy nhất nằm giữa hai vòng."
+  pcb:
+    en: "PCB-153. In the human body half of it is left after about 14 years. Look at the two rings from the side. Is the molecule flat?"
+    vi: "PCB-153. Trong cơ thể người, sau khoảng 14 năm vẫn còn một nửa. Hãy nhìn hai vòng từ bên cạnh. Phân tử có phẳng không?"
+  pfos:
+    en: "PFOS. In the human body half of it is left after 3.4 years. Look along the chain. Where could something get hold of the carbon?"
+    vi: "PFOS. Trong cơ thể người, sau 3,4 năm vẫn còn một nửa. Hãy nhìn dọc theo mạch. Có chỗ nào để một thứ gì đó chạm được vào carbon không?"
+# By hand from the formulas C14H9Cl5, C12H4Cl6 and C8HF17O3S.
+checks:
+  - in: {pick: 0}
+    out: {halogen: 5, hydrogen: 9, say: ddt}
+  - in: {pick: 1}
+    out: {halogen: 6, hydrogen: 4, say: pcb}
+  - in: {pick: 2}
+    out: {halogen: 17, hydrogen: 1, say: pfos}

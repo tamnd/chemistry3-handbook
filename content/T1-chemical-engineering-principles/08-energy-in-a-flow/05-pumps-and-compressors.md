@@ -54,6 +54,10 @@ $$ c_p\,\mathrm{d}T = \frac{RT}{M}\,\frac{\mathrm{d}p}{p} , \qquad \frac{\mathrm
 On both sides stands a small change divided by the thing itself. The sum of such pieces is a logarithm (Volume F1). So $\ln(T_2/T_1) = \frac{R}{M c_p}\,\ln(p_2/p_1)$, and that is @eq:enf-power-law. The temperatures have to be in kelvins.
 :::
 
+::: lean der:enf-power-law
+**A computer checked this.** Lean checked both directions. If the small step holds at each pressure above zero, the temperature follows @eq:enf-power-law, and a gas on this curve obeys the small step. The small step went in as it is. It needs three things: no heat leaves, there is no friction, and $c_p$ does not change with the temperature.
+:::
+
 For air the exponent is $8.314/(28.97 \times 1.0045) = 0.286$, with $c_p$ in J/(g K). Test it: $293.15 \times 8^{0.286} = 531$ K, and that is 258 °C. The table says the same, so two different ways have led to one number.
 
 ::: figure fig:enf-end-temperature-of-air {fig=t1-08-end-temperature-of-air width=1}

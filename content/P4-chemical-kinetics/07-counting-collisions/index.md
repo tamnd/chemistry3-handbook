@@ -34,7 +34,7 @@ After this chapter you can:
 2. In a crowd of numbers, one half of them is 1 and the other half is 3. Is the mean of the squares equal to the square of the mean?
 3. What does "the barrier of a reaction is 50 kJ/mol" say about one meeting?
 
-The answers are these. In question 1 it is close to 500: P1 has 476 m/s at 300 K (P1, Chapter 13). In question 2 it is not. The mean is 2 and its square is 4, but the mean of 1 and 9 is 5. In this chapter you often need the mean of a product, and it is not the product of the means. In question 3 it says that a meeting with less energy than this, along the line of the two centres, does not lead to a reaction (P2, Chapter 6, @mod:fas-collision). If question 3 was hard, read that page first. We take it apart here.
+The answers are these. In question 1 it is close to 500: P1 has 476 m/s at 300 K (P1, Chapter 13). In question 2 it is not. The mean is 2 and its square is 4, but the mean of 1 and 9 is 5. In this chapter you often need the mean of a product, and it is not the product of the means. In question 3 it says that a meeting with less energy than this, along the line of the two centres, does not lead to a reaction (@mod:fas-collision). If question 3 was hard, read that page first. We take it apart here.
 
 ## Predict
 

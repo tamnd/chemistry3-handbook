@@ -33,7 +33,7 @@ The others follow in the same way.
 | 1 century | 127.2 |
 | the age of the Earth | 171.0 |
 
-Each factor of a thousand in the time costs 17.1 kJ/mol, three stairs of 5.7 (@sec:hil-factor in O1). If you know the half-life and not the mean wait, then $k = \ln 2/t_{1/2}$, and the height is $RT\ln(1/\ln 2) = 0.9$ kJ/mol larger. For a half-life of one hour it is 94.2 kJ/mol.
+Each factor of a thousand in the time costs 17.1 kJ/mol, three stairs of 5.7 (@sec:hil-factor). If you know the half-life and not the mean wait, then $k = \ln 2/t_{1/2}$, and the height is $RT\ln(1/\ln 2) = 0.9$ kJ/mol larger. For a half-life of one hour it is 94.2 kJ/mol.
 :::
 
 From one second to the age of the Earth it is less than 100 kJ/mol. This is the reason why a small mistake in a computed height is a large mistake in a rate. An error of 5.7 kJ/mol, small beside any bond, is a factor of ten.
