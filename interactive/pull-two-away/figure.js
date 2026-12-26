@@ -37,7 +37,7 @@ chbFigure("pull-two-away", (function () {
       rows.forEach(function (r, i) {
         var y = at[i], pair = rows.some(function (q) { return q !== r && Math.abs(q[1] - r[1]) < 0.01; }), x = pair ? (r[0] === "xy" || r[0] === "z²" ? X - 40 : X + 26) : X;
         for (var n = 0; n < r[2]; n += 1) { var a = x - 20 * r[2] + 40 * n + 2; out.push(line(a, y, a + 36, y, "stroke:" + r[3] + ";stroke-width:3.5")); }
-        out.push(line(X + 76, y, X + 92, lab[i], "stroke:#8A94A3;stroke-width:0.8"), word(X + 98, lab[i] + 5, r[0], "start", lit(r[3])), word(X + 192, lab[i] + 5, (r[1] < 0 ? "−" : "+") + Math.abs(r[1]).toFixed(2), "end", lit(r[3])));
+        out.push(line(X + 76, y, X + 92, lab[i], "stroke:#8A94A3;stroke-width:0.8"), word(X + 98, lab[i] + 5, r[0], "start", lit(r[3])), word(X + 192, lab[i] + 5, (r[1] < 0 ? "−" : "+") + (vi ? Math.abs(r[1]).toFixed(2).replace(".", ",") : Math.abs(r[1]).toFixed(2)), "end", lit(r[3])));
       });
       return out.join("");
     },
