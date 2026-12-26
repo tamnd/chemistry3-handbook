@@ -1,5 +1,5 @@
 title: Đồ thị
-budget: 50   # the pages of the built draft of 24 December 2026; the plan counted 42
+budget: 50
 concepts: [adjacency-list, ring-count]
 figures:
   - f5-11-opening-line-and-rings
@@ -46,6 +46,6 @@ sims: []
 data: []
 sources: [bento2020, morgan1965, opensmiles2016, weininger1988, wikipediacyclomaticnumber2026, wikipediagraphcanonization2026, wikipediathymol2026]
 source: content/F5-programming-and-data-for-chemists/11-graphs/chapter.yaml
-source_hash: d06a1244
+source_hash: a3ffdd18
 translator: agent:vi-2026-12
 reviewed_by: ""
