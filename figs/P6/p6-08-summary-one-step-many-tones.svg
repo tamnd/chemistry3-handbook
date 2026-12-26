@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p6-08-summary-one-step-many-tones from figs/P6/p6-08-summary-one-step-many-tones.py, function f; fig:qui-summary -->
-<metadata id="m3-figure">{"name": "p6-08-summary-one-step-many-tones", "source": "figs/P6/p6-08-summary-one-step-many-tones.py", "function": "f", "labels": ["fig:qui-summary"], "sha256": "0b95d1f135ccf2a117d9a6f0b148573d86478c7d1395b51d897a0c4fbb548e07", "kind": "map", "alt": "Four cards with arrows. All shakes awake: a flat line, 24.9 joules per kelvin and mole. One step for all: a curve that starts late, diamond with 1300 kelvin. All tones: a curve that starts with the third power, copper in the cold. Half a step at 0 kelvin: a valley with one level above its bottom."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-summary-one-step-many-tones", "source": "figs/P6/p6-08-summary-one-step-many-tones.py", "function": "f", "labels": ["fig:qui-summary"], "sha256": "2b48a46aac06647a57c47d394b35aeef024d62f1acd653e0149cb8b8bd2f8940", "kind": "map", "alt": "Four cards with arrows. All shakes awake: a flat line, 24.9 joules per kelvin and mole. One step for all: a curve that starts late, diamond with 1300 kelvin. All tones: a curve that starts with the third power, copper in the cold. Half a step at 0 kelvin: a valley with one level above its bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

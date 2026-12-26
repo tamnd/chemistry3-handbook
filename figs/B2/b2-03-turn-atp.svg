@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b2-03-turn-atp from figs/B2/b2-03-space.py, function space; fig:adp-turn-atp -->
-<metadata id="m3-figure">{"name": "b2-03-turn-atp", "source": "figs/B2/b2-03-space.py", "function": "space", "labels": ["fig:adp-turn-atp"], "sha256": "37f9f02efe90adcf25802db6b972fe5a28e3dbdd67a02aec737c503781176c26", "kind": "molecule-3d", "alt": "A model of balls and sticks. At the left a flat system of two rings with nitrogen atoms, in the middle a ring of five with oxygen, the sugar, and at the right three phosphorus atoms in a bent row with oxygen atoms around them, on a light patch. Two magnesium ions stand beside the chain, with dashed lines to oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-turn-atp", "source": "figs/B2/b2-03-space.py", "function": "space", "labels": ["fig:adp-turn-atp"], "sha256": "7747c41ea90414511e1ad308bf14c926aa4815ece7fb6a09dec8df6fa0806a40", "kind": "molecule-3d", "alt": "A model of balls and sticks. At the left a flat system of two rings with nitrogen atoms, in the middle a ring of five with oxygen, the sugar, and at the right three phosphorus atoms in a bent row with oxygen atoms around them, on a light patch. Two magnesium ions stand beside the chain, with dashed lines to oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

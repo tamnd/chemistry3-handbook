@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure b2-03-check-the-arrows from figs/B2/b2-03-transfer.py, function four; fig:adp-check-arrows -->
-<metadata id="m3-figure">{"name": "b2-03-check-the-arrows", "source": "figs/B2/b2-03-transfer.py", "function": "four", "labels": ["fig:adp-check-arrows"], "sha256": "13bb56810754bec259d24c8f4ab759e9df3dca271864511d5e7306e180509d39", "kind": "mechanism", "alt": "Four drawings, A to D, each with the partner R-O-H, a phosphate and ADP at the right. A: an arrow from phosphorus to the oxygen of the partner, and one from the bond to ADP to its oxygen. B: the partner stands above the bond to ADP, and its arrow ends at phosphorus. C: an arrow from the free pair of the partner at the left to phosphorus, and one from the bond to ADP to its oxygen. D: only the arrow from the free pair to phosphorus."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-check-the-arrows", "source": "figs/B2/b2-03-transfer.py", "function": "four", "labels": ["fig:adp-check-arrows"], "sha256": "1ee39987f43529d0c581ee7c45a243769a5e8b7c7e59f1d311b03b1eac3c3c8d", "kind": "mechanism", "alt": "Four drawings, A to D, each with the partner R-O-H, a phosphate and ADP at the right. A: an arrow from phosphorus to the oxygen of the partner, and one from the bond to ADP to its oxygen. B: the partner stands above the bond to ADP, and its arrow ends at phosphorus. C: an arrow from the free pair of the partner at the left to phosphorus, and one from the bond to ADP to its oxygen. D: only the arrow from the free pair to phosphorus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

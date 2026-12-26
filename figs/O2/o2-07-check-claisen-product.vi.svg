@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure o2-07-check-claisen-product from figs/O2/o2-07-check-claisen-product.py, function draw; fig:ald-check-claisen -->
-<metadata id="m3-figure">{"name": "o2-07-check-claisen-product", "source": "figs/O2/o2-07-check-claisen-product.py", "function": "draw", "labels": ["fig:ald-check-claisen"], "sha256": "8a1d455503b5d5d7157d296b1bce1da3466edeabf5db78cd3afe5654f6b7b43d", "kind": "structure", "sidecar": "128107d4e6c7b8d29fbb51ecab7aeeb42b1b183b3a7c943ab95b6cb458860a0a", "alt": "Three fields with one ethyl ester each. A: ethyl acetate with a CH3 beside the C=O. B: ethyl propanoate with a CH2 there. C: ethyl 2-methylpropanoate with a CH there that carries two methyl groups. Et is an ethyl group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-check-claisen-product", "source": "figs/O2/o2-07-check-claisen-product.py", "function": "draw", "labels": ["fig:ald-check-claisen"], "sha256": "a91d1e65011e1f9c4bc97cca97fc33c3168bbc7cc25e24ee1cd393e870a1398f", "kind": "structure", "sidecar": "128107d4e6c7b8d29fbb51ecab7aeeb42b1b183b3a7c943ab95b6cb458860a0a", "alt": "Three fields with one ethyl ester each. A: ethyl acetate with a CH3 beside the C=O. B: ethyl propanoate with a CH2 there. C: ethyl 2-methylpropanoate with a CH there that carries two methyl groups. Et is an ethyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-misconception-wall from figs/A3/a3-03-mistakes.py, function wall; fig:det-wall -->
-<metadata id="m3-figure">{"name": "a3-03-misconception-wall", "source": "figs/A3/a3-03-mistakes.py", "function": "wall", "labels": ["fig:det-wall"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "graph", "alt": "The chance in percent to call a glass a signal, against the amount of manganese from 0 to 3 micrograms in a litre. A smooth curve rises from 5 percent over 50 percent at 0.82 to 95 percent at 1.6 and then to nearly 100. A broken line shows the imagined wall: zero up to 1.6, then a jump to 100."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-misconception-wall", "source": "figs/A3/a3-03-mistakes.py", "function": "wall", "labels": ["fig:det-wall"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "graph", "alt": "The chance in percent to call a glass a signal, against the amount of manganese from 0 to 3 micrograms in a litre. A smooth curve rises from 5 percent over 50 percent at 0.82 to 95 percent at 1.6 and then to nearly 100. A broken line shows the imagined wall: zero up to 1.6, then a jump to 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure a3-13-known-amount-comes-back from figs/A3/a3-13-paper.py, function back; fig:vad-comes-back -->
-<metadata id="m3-figure">{"name": "a3-13-known-amount-comes-back", "source": "figs/A3/a3-13-paper.py", "function": "back", "labels": ["fig:vad-comes-back"], "sha256": "5e1379887ed85c0a68ab3a19c6a5fd3be6de118c11e88cbd26ca5050ccd3748f", "kind": "drawing", "alt": "Two flasks with the same tea. Nothing is added to the first one, and 10 milligrams in a litre of caffeine are added to the second one. Both go through all steps, drawn as a filter. The results are 27 and 36. Under them stands: 9 of 10 came back."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-known-amount-comes-back", "source": "figs/A3/a3-13-paper.py", "function": "back", "labels": ["fig:vad-comes-back"], "sha256": "b7d4edb37eee74b94852dcf09194923cd3e6ed23b6e56a0d9944b049a1eb11f3", "kind": "drawing", "alt": "Two flasks with the same tea. Nothing is added to the first one, and 10 milligrams in a litre of caffeine are added to the second one. Both go through all steps, drawn as a filter. The results are 27 and 36. Under them stands: 9 of 10 came back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

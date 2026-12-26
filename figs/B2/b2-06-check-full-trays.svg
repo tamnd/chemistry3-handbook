@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-06-check-full-trays from figs/B2/b2-06-trays.py, function four_cells; fig:fer-check-trays -->
-<metadata id="m3-figure">{"name": "b2-06-check-full-trays", "source": "figs/B2/b2-06-trays.py", "function": "four_cells", "labels": ["fig:fer-check-trays"], "sha256": "0d0e4c704dc4bbd8c49d9a57f09fa4688ded1f4379b6a134bc0e82942c11a41f", "kind": "drawing", "alt": "Four cells with ten trays each. A: two full, eight empty, four loaded and four emptied in a second. B: eight full, two empty, four loaded and three emptied. C: all ten full, none loaded and none emptied. D: four full, six empty, four loaded and none emptied."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-check-full-trays", "source": "figs/B2/b2-06-trays.py", "function": "four_cells", "labels": ["fig:fer-check-trays"], "sha256": "d8b89c84d19fe403a69151c643bfde81629e3f9a887ef2482dc2bacc5af18a09", "kind": "drawing", "alt": "Four cells with ten trays each. A: two full, eight empty, four loaded and four emptied in a second. B: eight full, two empty, four loaded and three emptied. C: all ten full, none loaded and none emptied. D: four full, six empty, four loaded and none emptied."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

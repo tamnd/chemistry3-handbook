@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure p5-08-opening-violet-bulb from figs/P5/p5-08-opening-violet-bulb.py, function draw; fig:fcp-opening -->
-<metadata id="m3-figure">{"name": "p5-08-opening-violet-bulb", "source": "figs/P5/p5-08-opening-violet-bulb.py", "function": "draw", "labels": ["fig:fcp-opening"], "sha256": "a1196819fc39c1d05fcc82ce425336ece8432897fc8602708520b1227f3b31b5", "kind": "drawing", "alt": "A lamp, a closed glass bulb filled with violet vapour, and a prism in a row. Behind the prism the light spreads into its colours. Below is the strip, large: red, orange and yellow are bright, the green part is dark and has many fine dark bands, and the blue is bright again."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-opening-violet-bulb", "source": "figs/P5/p5-08-opening-violet-bulb.py", "function": "draw", "labels": ["fig:fcp-opening"], "sha256": "7a5900ae3548f3f32f38410f71bb67a57ca0266ddc5af84ca43488172ca922d6", "kind": "drawing", "alt": "A lamp, a closed glass bulb filled with violet vapour, and a prism in a row. Behind the prism the light spreads into its colours. Below is the strip, large: red, orange and yellow are bright, the green part is dark and has many fine dark bands, and the blue is bright again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

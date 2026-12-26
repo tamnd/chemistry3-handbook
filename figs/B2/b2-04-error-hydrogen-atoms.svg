@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-04-error-hydrogen-atoms from figs/B2/b2-04-error-hydrogen-atoms.py, function draw; fig:nad-error -->
-<metadata id="m3-figure">{"name": "b2-04-error-hydrogen-atoms", "source": "figs/B2/b2-04-error-hydrogen-atoms.py", "function": "draw", "labels": ["fig:nad-error"], "sha256": "eb1cddd030a7a289e77d03368ff0088c8bf1afd918ac3c5646419806ef06f44c", "kind": "drawing", "alt": "Two panels. Left, with a red cross: a ring takes two hydrogen atoms, each with one blue dot. Right, with a green hook: the ring takes one H with two blue dots, and another H without a dot, with a plus, goes down into the water."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-error-hydrogen-atoms", "source": "figs/B2/b2-04-error-hydrogen-atoms.py", "function": "draw", "labels": ["fig:nad-error"], "sha256": "940b14540a956f84de17bac7ccae26583853549929d04b5a9e309d9faa0ee707", "kind": "drawing", "alt": "Two panels. Left, with a red cross: a ring takes two hydrogen atoms, each with one blue dot. Right, with a green hook: the ring takes one H with two blue dots, and another H without a dot, with a plus, goes down into the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

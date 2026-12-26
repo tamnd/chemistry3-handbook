@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-07-problem-two-media from figs/O3/o3-07-problem-two-media.py, function two_media; fig:ham-problem-media -->
-<metadata id="m3-figure">{"name": "o3-07-problem-two-media", "source": "figs/O3/o3-07-problem-two-media.py", "function": "two_media", "labels": ["fig:ham-problem-media"], "sha256": "b1fe872630bfa0aa0d1ffbf0e2a797b01216e79bce716e8ce74dfba434a8650f", "kind": "graph", "alt": "The logarithm of k against sigma. Circles for ethanol with water: from minus 3.94 for para OCH3 over minus 3.23 for no guest to minus 2.32 for meta Cl. Squares for acetone with water, higher: from minus 2.94 for para CH3 over minus 2.54 for no guest to minus 0.61 for para NO2. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-two-media", "source": "figs/O3/o3-07-problem-two-media.py", "function": "two_media", "labels": ["fig:ham-problem-media"], "sha256": "54ae38cc8ea30f838c0a53c5203a53a2cba25387b301262662a34ed664fa5b92", "kind": "graph", "alt": "The logarithm of k against sigma. Circles for ethanol with water: from minus 3.94 for para OCH3 over minus 3.23 for no guest to minus 2.32 for meta Cl. Squares for acetone with water, higher: from minus 2.94 for para CH3 over minus 2.54 for no guest to minus 0.61 for para NO2. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

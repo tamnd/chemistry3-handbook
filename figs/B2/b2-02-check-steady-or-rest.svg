@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-02-check-steady-or-rest from figs/B2/b2-02-flow.py, function steady; fig:fre-check-steady -->
-<metadata id="m3-figure">{"name": "b2-02-check-steady-or-rest", "source": "figs/B2/b2-02-flow.py", "function": "steady", "labels": ["fig:fre-check-steady"], "sha256": "1e12736b12ab2000f659679f438cbe7907f36e288d38601d6d849c60b658f2f9", "kind": "graph", "alt": "A graph of three levels against the time from 0 to 30 minutes, with a dashed line at 10. P stays at 4 all the time. Q stays at 6 until 10 minutes and then falls towards zero. R rises from 1 to 3 until 10 minutes and then falls."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-check-steady-or-rest", "source": "figs/B2/b2-02-flow.py", "function": "steady", "labels": ["fig:fre-check-steady"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "graph", "alt": "A graph of three levels against the time from 0 to 30 minutes, with a dashed line at 10. P stays at 4 all the time. Q stays at 6 until 10 minutes and then falls towards zero. R rises from 1 to 3 until 10 minutes and then falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

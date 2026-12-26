@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-12-three-views-crack from figs/O1/o1-12-three-views-crack.py, function three_views; fig:rad-three-views -->
-<metadata id="m3-figure">{"name": "o1-12-three-views-crack", "source": "figs/O1/o1-12-three-views-crack.py", "function": "three_views", "labels": ["fig:rad-three-views"], "sha256": "c4b651791a11284a2152978b5eadec17ecb022a38447fc03c35c8bf77427727d", "kind": "three-views", "alt": "Three views of a crack. What you see: a brown strip with a wedge of a crack in it. What the particles do: eight long wavy chains side by side, and four of them are cut, each at another place. What the symbols say: a bond between two atoms A and B with two hooks, and below it A and B apart with one dot each."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-three-views-crack", "source": "figs/O1/o1-12-three-views-crack.py", "function": "three_views", "labels": ["fig:rad-three-views"], "sha256": "6962f254f612fc45f3b9239163b01c64934f12d7f850ef685e15c92a39ee0ab5", "kind": "three-views", "alt": "Three views of a crack. What you see: a brown strip with a wedge of a crack in it. What the particles do: eight long wavy chains side by side, and four of them are cut, each at another place. What the symbols say: a bond between two atoms A and B with two hooks, and below it A and B apart with one dot each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

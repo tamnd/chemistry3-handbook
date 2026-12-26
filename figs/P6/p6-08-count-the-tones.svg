@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.41pt" height="247pt" viewBox="0 0 371.41 247">
 <!-- figure p6-08-count-the-tones from figs/P6/p6-08-count-the-tones.py, function f; fig:qui-count-tones -->
-<metadata id="m3-figure">{"name": "p6-08-count-the-tones", "source": "figs/P6/p6-08-count-the-tones.py", "function": "f", "labels": ["fig:qui-count-tones"], "sha256": "0f2dcd2f16da2a530c4dde2c40eec9d5db6d97ebdf71a23b4c79ae31c49c25b0", "kind": "graph", "alt": "Three axes for the half waves in three directions and a grid of points between them. A small eighth of a ball with filled points and one of twice the radius with light points."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-count-the-tones", "source": "figs/P6/p6-08-count-the-tones.py", "function": "f", "labels": ["fig:qui-count-tones"], "sha256": "cfaf57e531a2cd2454f3cbd983d1cec1228c57527e86b278b24efdf840cf9c05", "kind": "graph", "alt": "Three axes for the half waves in three directions and a grid of points between them. A small eighth of a ball with filled points and one of twice the radius with light points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

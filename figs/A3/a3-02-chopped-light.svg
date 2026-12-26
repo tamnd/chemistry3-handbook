@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-02-chopped-light from figs/A3/a3-02-smooth.py, function chopped; fig:noi-chop -->
-<metadata id="m3-figure">{"name": "a3-02-chopped-light", "source": "figs/A3/a3-02-smooth.py", "function": "chopped", "labels": ["fig:noi-chop"], "sha256": "5f32ff22bbf0e1210ded014ae401bd605e33bd191f0991d44b96e885f41062bd", "kind": "graph", "alt": "Above, a record that jumps up and down between light on and light off, twenty times, while the lower edge of it wanders in large slow waves. Blue dots mark light on, hollow grey ones light off. Below, on the same scale, twenty dots, one for each time that the light was on, lie nearly on one level, close to the true value 10."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-chopped-light", "source": "figs/A3/a3-02-smooth.py", "function": "chopped", "labels": ["fig:noi-chop"], "sha256": "3a982e977504980e799c967c911d0d187f60d0d66af27de046bf5029813d1dd2", "kind": "graph", "alt": "Above, a record that jumps up and down between light on and light off, twenty times, while the lower edge of it wanders in large slow waves. Blue dots mark light on, hollow grey ones light off. Below, on the same scale, twenty dots, one for each time that the light was on, lie nearly on one level, close to the true value 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

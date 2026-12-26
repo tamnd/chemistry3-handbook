@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p6-08-opening-page-of-1907 from figs/P6/p6-08-opening-page-of-1907.py, function f; fig:qui-opening -->
-<metadata id="m3-figure">{"name": "p6-08-opening-page-of-1907", "source": "figs/P6/p6-08-opening-page-of-1907.py", "function": "f", "labels": ["fig:qui-opening"], "sha256": "ba9e03122df899dfbca6224f3f175dc4af25024045830ee2e122f216fb60c5de", "kind": "drawing", "alt": "A page with twelve lines. The temperatures go from 222.4 to 1258.0 kelvin and the heats from 0.762 to 5.507 calories, which is 3.19 to 23.04 joules. The last column goes from 0.1679 to 0.9493, but its tenth number is 9.6638."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-opening-page-of-1907", "source": "figs/P6/p6-08-opening-page-of-1907.py", "function": "f", "labels": ["fig:qui-opening"], "sha256": "1f27aecf8219d34df245c5966b90830a3fe8f4a9bd9891ff55b806d6f6db471b", "kind": "drawing", "alt": "A page with twelve lines. The temperatures go from 222.4 to 1258.0 kelvin and the heats from 0.762 to 5.507 calories, which is 3.19 to 23.04 joules. The last column goes from 0.1679 to 0.9493, but its tenth number is 9.6638."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

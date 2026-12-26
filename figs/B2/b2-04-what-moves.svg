@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure b2-04-what-moves from figs/B2/b2-04-what-moves.py, function draw; fig:nad-what-moves -->
-<metadata id="m3-figure">{"name": "b2-04-what-moves", "source": "figs/B2/b2-04-what-moves.py", "function": "draw", "labels": ["fig:nad-what-moves"], "sha256": "16795867bf3e21c61de8e80d4e1dc8bd378a9e1cb958252d58d62cf84b5f8136", "kind": "mechanism", "alt": "Above, the ring of NAD plus with R on its nitrogen atom, lactate, and a ring with nitrogen that belongs to the enzyme. The nitrogen of the enzyme takes the hydrogen of the OH, the pair of this bond becomes the second bond of C=O, the blue pair of the C-H bond goes with its hydrogen to the ring, and two pairs move in the ring. Below, NADH with two hydrogen atoms at its carbon atom, and pyruvate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-what-moves", "source": "figs/B2/b2-04-what-moves.py", "function": "draw", "labels": ["fig:nad-what-moves"], "sha256": "2c531fbc0c14278accb1f211b1bc508bc6690081bbb9602f23341d5480fbac85", "kind": "mechanism", "alt": "Above, the ring of NAD plus with R on its nitrogen atom, lactate, and a ring with nitrogen that belongs to the enzyme. The nitrogen of the enzyme takes the hydrogen of the OH, the pair of this bond becomes the second bond of C=O, the blue pair of the C-H bond goes with its hydrogen to the ring, and two pairs move in the ring. Below, NADH with two hydrogen atoms at its carbon atom, and pyruvate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

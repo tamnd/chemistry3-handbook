@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.47pt" height="205.47pt" viewBox="0 0 364.47 205.47">
 <!-- figure a3-01-six-empty-readings from figs/A3/a3-01-six-empty-readings.py, function six; fig:ins-six-empty -->
-<metadata id="m3-figure">{"name": "a3-01-six-empty-readings", "source": "figs/A3/a3-01-six-empty-readings.py", "function": "six", "labels": ["fig:ins-six-empty"], "sha256": "76efb674372dea9d2febf904606a59eae3f5bb477d30c1e4f6841035373a7b05", "kind": "drawing", "alt": "Six small sketches of a record. Spectrophotometer: a low trembling line, then a high one. Flame: a trembling line at half height. Electrode in pure water: a line that wanders up and down. Mass spectrometer: some sticks at 18, 28 and 32 and small ones above. Balance: a line a little above zero. Phone: a dark grey square with the value 56."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-six-empty-readings", "source": "figs/A3/a3-01-six-empty-readings.py", "function": "six", "labels": ["fig:ins-six-empty"], "sha256": "b82edf14759cf26f985bc4c06e973c74e13cae90f0960d1c4c11f767b0c556bd", "kind": "drawing", "alt": "Six small sketches of a record. Spectrophotometer: a low trembling line, then a high one. Flame: a trembling line at half height. Electrode in pure water: a line that wanders up and down. Mass spectrometer: some sticks at 18, 28 and 32 and small ones above. Balance: a line a little above zero. Phone: a dark grey square with the value 56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

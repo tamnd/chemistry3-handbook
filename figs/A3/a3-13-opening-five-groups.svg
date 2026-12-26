@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure a3-13-opening-five-groups from figs/A3/a3-13-groups.py, function opening; fig:vad-opening -->
-<metadata id="m3-figure">{"name": "a3-13-opening-five-groups", "source": "figs/A3/a3-13-groups.py", "function": "opening", "labels": ["fig:vad-opening"], "sha256": "676f642f3693429fda3bcd35acc0e1acad39a59bb78f2cf83e80cf02f9168270", "kind": "graph", "alt": "One axis from 58 to 72 milligrams of quinine in a litre, with five dots for five groups of students: 62, 60, 65, 69 and 68. A question mark stands above the axis."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-opening-five-groups", "source": "figs/A3/a3-13-groups.py", "function": "opening", "labels": ["fig:vad-opening"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "alt": "One axis from 58 to 72 milligrams of quinine in a litre, with five dots for five groups of students: 62, 60, 65, 69 and 68. A question mark stands above the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

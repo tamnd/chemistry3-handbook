@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.62pt" viewBox="0 0 378.1 190.62">
 <!-- figure o3-07-slope-as-a-question from figs/O3/o3-07-slope-as-a-question.py, function slope_as_a_question; fig:ham-five-slopes -->
-<metadata id="m3-figure">{"name": "o3-07-slope-as-a-question", "source": "figs/O3/o3-07-slope-as-a-question.py", "function": "slope_as_a_question", "labels": ["fig:ham-five-slopes"], "sha256": "27b563b66d98ef2ae4c7a9d3a2e815c78b8eae82d70e63ddb6f41c472b6e741c", "kind": "graph", "alt": "A model: five lines through one point with the slopes plus 2.5, plus 1, 0, minus 1 and minus 4. Beside them the meaning. Plus 2.5: much more minus near the ring. Plus 1: more minus, as in the acids. 0: nothing changes there. Minus 1: a little less minus. Minus 4: a plus beside the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-slope-as-a-question", "source": "figs/O3/o3-07-slope-as-a-question.py", "function": "slope_as_a_question", "labels": ["fig:ham-five-slopes"], "sha256": "00da7b7a394711416b57bb063c3e0c9e26246a9a9df5caf4408f30d986d992be", "kind": "graph", "alt": "A model: five lines through one point with the slopes plus 2.5, plus 1, 0, minus 1 and minus 4. Beside them the meaning. Plus 2.5: much more minus near the ring. Plus 1: more minus, as in the acids. 0: nothing changes there. Minus 1: a little less minus. Minus 4: a plus beside the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

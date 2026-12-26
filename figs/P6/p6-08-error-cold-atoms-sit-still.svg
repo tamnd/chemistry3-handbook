@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-08-error-cold-atoms-sit-still from figs/P6/p6-08-error-cold-atoms-sit-still.py, function f; fig:qui-sit-still -->
-<metadata id="m3-figure">{"name": "p6-08-error-cold-atoms-sit-still", "source": "figs/P6/p6-08-error-cold-atoms-sit-still.py", "function": "f", "labels": ["fig:qui-sit-still"], "sha256": "a3890a61d4a1239db97a9cfa8add4123e02bccc039de8d649ef2f28173b95798", "kind": "drawing", "alt": "Left: twenty small sharp dots on a grid, crossed out. Right: the same grid with twenty soft round clouds, darkest in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-error-cold-atoms-sit-still", "source": "figs/P6/p6-08-error-cold-atoms-sit-still.py", "function": "f", "labels": ["fig:qui-sit-still"], "sha256": "0c8dba13085caa96ee45d1fea7fa3f430d0283bf9607f332544f5397edaca2c1", "kind": "drawing", "alt": "Left: twenty small sharp dots on a grid, crossed out. Right: the same grid with twenty soft round clouds, darkest in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

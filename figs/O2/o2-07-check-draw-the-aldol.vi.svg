@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o2-07-check-draw-the-aldol from figs/O2/o2-07-check-draw-the-aldol.py, function draw; fig:ald-check-draw -->
-<metadata id="m3-figure">{"name": "o2-07-check-draw-the-aldol", "source": "figs/O2/o2-07-check-draw-the-aldol.py", "function": "draw", "labels": ["fig:ald-check-draw"], "sha256": "db13c3cc1d75a17f9410b4a1dadb68c5de24ff274165e685bb8fbbbf582a42a7", "kind": "structure", "sidecar": "b81b670c31b6939aa29734a7074ffc8089489524c47029ac3d9c6345e67cf5b3", "alt": "Three fields with one aldehyde each. A: propanal, three carbon atoms in a row with CHO at the end. B: butanal, four in a row. C: 2-methylpropanal, a chain of three with a methyl branch at the carbon atom beside CHO."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-check-draw-the-aldol", "source": "figs/O2/o2-07-check-draw-the-aldol.py", "function": "draw", "labels": ["fig:ald-check-draw"], "sha256": "ec2ce54d41d67cf5b24d323d7112247ac974cce276c23a33f01db7d7f327a6a5", "kind": "structure", "sidecar": "b81b670c31b6939aa29734a7074ffc8089489524c47029ac3d9c6345e67cf5b3", "alt": "Three fields with one aldehyde each. A: propanal, three carbon atoms in a row with CHO at the end. B: butanal, four in a row. C: 2-methylpropanal, a chain of three with a methyl branch at the carbon atom beside CHO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

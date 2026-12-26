@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.93pt" height="171.09pt" viewBox="0 0 356.93 171.09">
 <!-- figure a3-02-mains-in-the-signal from figs/A3/a3-02-things.py, function mains; fig:noi-mains -->
-<metadata id="m3-figure">{"name": "a3-02-mains-in-the-signal", "source": "figs/A3/a3-02-things.py", "function": "mains", "labels": ["fig:noi-mains"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "graph", "alt": "A wave over 40 milliseconds around a level broken line. It goes up and down once in 20 milliseconds. The first 10 milliseconds, the upper half of the wave, are shaded orange. Below, two brackets show 10 milliseconds, with the words too short, and 20 milliseconds, with the words one full wave: the mean is zero."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-mains-in-the-signal", "source": "figs/A3/a3-02-things.py", "function": "mains", "labels": ["fig:noi-mains"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "graph", "alt": "A wave over 40 milliseconds around a level broken line. It goes up and down once in 20 milliseconds. The first 10 milliseconds, the upper half of the wave, are shaded orange. Below, two brackets show 10 milliseconds, with the words too short, and 20 milliseconds, with the words one full wave: the mean is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

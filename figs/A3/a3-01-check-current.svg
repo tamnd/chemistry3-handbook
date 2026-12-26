@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.79pt" height="133.27pt" viewBox="0 0 291.79 133.27">
 <!-- figure a3-01-check-current from figs/A3/a3-01-check-current.py, function current; fig:ins-check-current -->
-<metadata id="m3-figure">{"name": "a3-01-check-current", "source": "figs/A3/a3-01-check-current.py", "function": "current", "labels": ["fig:ins-check-current"], "sha256": "9b250a9299fe6806c0387facc7068761fd4490d770a37eeaa9f54ff444e9014e", "kind": "drawing", "alt": "Two rows. Above: a lamp shines on a diode, and the meter shows 42 nanoamperes. Below: the same with a grey glass between them that lets one half through, and the meter shows a question mark. A note says: 2 nanoamperes in the dark."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-check-current", "source": "figs/A3/a3-01-check-current.py", "function": "current", "labels": ["fig:ins-check-current"], "sha256": "4378ab2b84443b0fa6ca6eb8a263f42b58be4112f501557100b55b73b5398706", "kind": "drawing", "alt": "Two rows. Above: a lamp shines on a diode, and the meter shows 42 nanoamperes. Below: the same with a grey glass between them that lets one half through, and the meter shows a question mark. A note says: 2 nanoamperes in the dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

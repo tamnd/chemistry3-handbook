@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-07-three-rulers from figs/O3/o3-07-three-rulers.py, function three_rulers; fig:ham-three-rulers -->
-<metadata id="m3-figure">{"name": "o3-07-three-rulers", "source": "figs/O3/o3-07-three-rulers.py", "function": "three_rulers", "labels": ["fig:ham-three-rulers"], "sha256": "9bd237a52cb1e576f2a13f22d32154215b8a2235e6b8389729f7ced2edbfdc21", "kind": "graph", "alt": "Three scales over each other, each from minus 1.4 to 1.3. The upper one is sigma plus, the middle one sigma, the lower one sigma minus. Thin lines join the places of one para guest. From sigma to sigma plus NH2 moves from minus 0.66 to minus 1.3 and OCH3 from minus 0.27 to minus 0.78. From sigma to sigma minus CN moves from 0.62 to 0.88 and NO2 from 0.78 to 1.23. The others move little."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-three-rulers", "source": "figs/O3/o3-07-three-rulers.py", "function": "three_rulers", "labels": ["fig:ham-three-rulers"], "sha256": "1eb2a907e041f87f359b504d1641e3d09a23a046ecb2a84764d8b36fdb78b85c", "kind": "graph", "alt": "Three scales over each other, each from minus 1.4 to 1.3. The upper one is sigma plus, the middle one sigma, the lower one sigma minus. Thin lines join the places of one para guest. From sigma to sigma plus NH2 moves from minus 0.66 to minus 1.3 and OCH3 from minus 0.27 to minus 0.78. From sigma to sigma minus CN moves from 0.62 to 0.88 and NO2 from 0.78 to 1.23. The others move little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

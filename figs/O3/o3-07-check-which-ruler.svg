@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o3-07-check-which-ruler from figs/O3/o3-07-check-which-ruler.py, function check_ruler; fig:ham-check-ruler -->
-<metadata id="m3-figure">{"name": "o3-07-check-which-ruler", "source": "figs/O3/o3-07-check-which-ruler.py", "function": "check_ruler", "labels": ["fig:ham-check-ruler"], "sha256": "9cc2bb38812c537838d21b867fa0f82558047915b490d341f471e7bcbe8a3b27", "kind": "structure", "alt": "Four molecules with a guest G in para. A: a chloride whose chlorine leaves with the pair, so that a plus stays beside the ring. B: a phenol that gives its proton away. C: an acid with a CH2 group between the ring and the acid group, which gives its proton away. D: an ester of benzoic acid that hydroxide attacks."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-check-which-ruler", "source": "figs/O3/o3-07-check-which-ruler.py", "function": "check_ruler", "labels": ["fig:ham-check-ruler"], "sha256": "a0eb6bce5d45ffff58672b4527bab6440f82a95bf2532447e197955f3eeb1baf", "kind": "structure", "alt": "Four molecules with a guest G in para. A: a chloride whose chlorine leaves with the pair, so that a plus stays beside the ring. B: a phenol that gives its proton away. C: an acid with a CH2 group between the ring and the acid group, which gives its proton away. D: an ester of benzoic acid that hydroxide attacks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

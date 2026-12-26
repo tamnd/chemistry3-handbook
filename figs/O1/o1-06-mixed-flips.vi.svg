@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o1-06-mixed-flips from figs/O1/o1-06-mixed-flips.py, function flips; fig:mir-mix-flips -->
-<metadata id="m3-figure">{"name": "o1-06-mixed-flips", "source": "figs/O1/o1-06-mixed-flips.py", "function": "flips", "labels": ["fig:mir-mix-flips"], "sha256": "f2b2b8763b41e9bc27f0731e39751f32a103b83c8ea6381f433335c364d61f72", "kind": "drawing", "sidecar": "d554bdbc565f70631a67a6a5553876e38cc536140c401514888503e8713c0cd1", "alt": "Four chairs with chlorine and a methyl group on neighbour corners. The first one, before the flip, has chlorine upright and up and methyl upright and down. Of the three others, all in the other chair, A has chlorine upright and down and methyl upright and up, B has both groups outward, chlorine up and methyl down, and C has chlorine outward and methyl upright, both up."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-mixed-flips", "source": "figs/O1/o1-06-mixed-flips.py", "function": "flips", "labels": ["fig:mir-mix-flips"], "sha256": "063911e6ee39c973bf8114f68700a0f41f34670d6b75838004b2bc02f60f1fda", "kind": "drawing", "sidecar": "d554bdbc565f70631a67a6a5553876e38cc536140c401514888503e8713c0cd1", "alt": "Four chairs with chlorine and a methyl group on neighbour corners. The first one, before the flip, has chlorine upright and up and methyl upright and down. Of the three others, all in the other chair, A has chlorine upright and down and methyl upright and up, B has both groups outward, chlorine up and methyl down, and C has chlorine outward and methyl upright, both up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-13-map-gates from figs/B2/b2-13-map-gates.py, function f; fig:trf-map -->
-<metadata id="m3-figure">{"name": "b2-13-map-gates", "source": "figs/B2/b2-13-map-gates.py", "function": "f", "labels": ["fig:trf-map"], "sha256": "a6b21b816952d5149a1c0c04a215a685cbd19485b4f6a9c673d61e473fe0aa86", "kind": "map", "alt": "The map of metabolism of this volume. The streets of glycolysis, of the way back to glucose and of the store of glycogen are strong. Pairs of green bars, the gates, stand on them."}</metadata>
+<metadata id="m3-figure">{"name": "b2-13-map-gates", "source": "figs/B2/b2-13-map-gates.py", "function": "f", "labels": ["fig:trf-map"], "sha256": "de2aade742e422b94479ba92e75c0a0a32670f06df816c80df5bd4dff62c8f41", "kind": "map", "alt": "The map of metabolism of this volume. The streets of glycolysis, of the way back to glucose and of the store of glycogen are strong. Pairs of green bars, the gates, stand on them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

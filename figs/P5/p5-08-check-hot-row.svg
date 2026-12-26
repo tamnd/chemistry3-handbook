@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
 <!-- figure p5-08-check-hot-row from figs/P5/p5-08-check-hot-row.py, function draw; fig:fcp-check-hot -->
-<metadata id="m3-figure">{"name": "p5-08-check-hot-row", "source": "figs/P5/p5-08-check-hot-row.py", "function": "draw", "labels": ["fig:fcp-check-hot"], "sha256": "92bda7cf64a2b9d3ee202230c1df8d9177c38bf92105e0eea4ca64ea1e03ee49", "kind": "spectrum", "alt": "Six bands of iodine as sticks at 17,674, 17,765, 17,797, 17,854, 17,889 and 17,979 per centimetre. The sticks at 17,797, 17,889 and 17,979 have heights of about 2.0, 2.6 and 3.0, the other three 2.1, 2.2 and 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-check-hot-row", "source": "figs/P5/p5-08-check-hot-row.py", "function": "draw", "labels": ["fig:fcp-check-hot"], "sha256": "ef464db8af8df3d5e9a8885f46e8e182a9659856e5c8852ef49358d6b6f13900", "kind": "spectrum", "alt": "Six bands of iodine as sticks at 17,674, 17,765, 17,797, 17,854, 17,889 and 17,979 per centimetre. The sticks at 17,797, 17,889 and 17,979 have heights of about 2.0, 2.6 and 3.0, the other three 2.1, 2.2 and 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

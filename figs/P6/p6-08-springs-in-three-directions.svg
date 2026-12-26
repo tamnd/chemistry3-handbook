@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-08-springs-in-three-directions from figs/P6/p6-08-springs-in-three-directions.py, function f; fig:qui-three-springs -->
-<metadata id="m3-figure">{"name": "p6-08-springs-in-three-directions", "source": "figs/P6/p6-08-springs-in-three-directions.py", "function": "f", "labels": ["fig:qui-three-springs"], "sha256": "852783ae4f3b5f284d001511272e075226aa461c97127fd9e504600ab6b8c679", "kind": "drawing", "alt": "An atom in the middle and six neighbours, two on each of three axes that stand square to each other. A spring joins the atom with each neighbour, and each axis has its own colour. At the side the three shakes are drawn one by one."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-springs-in-three-directions", "source": "figs/P6/p6-08-springs-in-three-directions.py", "function": "f", "labels": ["fig:qui-three-springs"], "sha256": "19bb77b0c753d759af1562da2d7de5953e61cfe89966fd18e1f12fcc38bc0d6c", "kind": "drawing", "alt": "An atom in the middle and six neighbours, two on each of three axes that stand square to each other. A spring joins the atom with each neighbour, and each axis has its own colour. At the side the three shakes are drawn one by one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

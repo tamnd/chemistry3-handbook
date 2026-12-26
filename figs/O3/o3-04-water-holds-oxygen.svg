@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o3-04-water-holds-oxygen from figs/O3/o3-04-water-holds-oxygen.py, function held; fig:sup-water-oxygen -->
-<metadata id="m3-figure">{"name": "o3-04-water-holds-oxygen", "source": "figs/O3/o3-04-water-holds-oxygen.py", "function": "held", "labels": ["fig:sup-water-oxygen"], "sha256": "83e44407fb2ce4219479fc273f68282670838947a6bb78440fa0232647c2e79f", "kind": "molecule-3d", "alt": "On the left methoxide with three water molecules. A dashed line leads from one hydrogen atom of each to the oxygen atom with the minus. On the right the same ion alone."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-water-holds-oxygen", "source": "figs/O3/o3-04-water-holds-oxygen.py", "function": "held", "labels": ["fig:sup-water-oxygen"], "sha256": "50a5f5fc6db1f7747df3560bf926e1c6f020a60aa1e7441119edc64c45e4d192", "kind": "molecule-3d", "alt": "On the left methoxide with three water molecules. A dashed line leads from one hydrogen atom of each to the oxygen atom with the minus. On the right the same ion alone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

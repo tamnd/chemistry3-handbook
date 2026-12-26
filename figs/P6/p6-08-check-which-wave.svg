@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-08-check-which-wave from figs/P6/p6-08-check-which-wave.py, function f; fig:qui-check-wave -->
-<metadata id="m3-figure">{"name": "p6-08-check-which-wave", "source": "figs/P6/p6-08-check-which-wave.py", "function": "f", "labels": ["fig:qui-check-wave"], "sha256": "0ad6162e7f6178e8d6b38b8ab8e968de428c737a21ea492f03ca3648f394a7ce", "kind": "drawing", "text": "ticks", "alt": "Four rows of ten balls between two walls, with the names P, Q, S and U. The balls lie on 6, 1, 10 and 3 half waves."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-check-which-wave", "source": "figs/P6/p6-08-check-which-wave.py", "function": "f", "labels": ["fig:qui-check-wave"], "sha256": "3de8c3db720b254749b23950333be63964a6c73216b9c1b8b9729702236751ec", "kind": "drawing", "text": "ticks", "alt": "Four rows of ten balls between two walls, with the names P, Q, S and U. The balls lie on 6, 1, 10 and 3 half waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

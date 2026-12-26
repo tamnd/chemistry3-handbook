@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-02-why-the-root from figs/A3/a3-02-mean.py, function coin; fig:noi-coin -->
-<metadata id="m3-figure">{"name": "a3-02-why-the-root", "source": "figs/A3/a3-02-mean.py", "function": "coin", "labels": ["fig:noi-coin"], "sha256": "8fb0202f5e8495bd3c49c214635925cdb6cae7567c7018ca12fc25d8892efbf4", "kind": "graph", "alt": "Forty jagged grey walks start at zero and spread to the right over 100 steps, most of them between two blue curves that open like a lying bowl. The curves are the root of the number of steps, up and down: 5 at 25 steps, 10 at 100 steps. At the right end most walks lie between plus 10 and minus 10, and a few outside."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-why-the-root", "source": "figs/A3/a3-02-mean.py", "function": "coin", "labels": ["fig:noi-coin"], "sha256": "d59129ed801a5971fe3925a331fc4a917e35abe566d33d76c1b98a2327aca61e", "kind": "graph", "alt": "Forty jagged grey walks start at zero and spread to the right over 100 steps, most of them between two blue curves that open like a lying bowl. The curves are the root of the number of steps, up and down: 5 at 25 steps, 10 at 100 steps. At the right end most walks lie between plus 10 and minus 10, and a few outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

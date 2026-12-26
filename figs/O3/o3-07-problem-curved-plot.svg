@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o3-07-problem-curved-plot from figs/O3/o3-07-problem-curved-plot.py, function curved; fig:ham-problem-curved -->
-<metadata id="m3-figure">{"name": "o3-07-problem-curved-plot", "source": "figs/O3/o3-07-problem-curved-plot.py", "function": "curved", "labels": ["fig:ham-problem-curved"], "sha256": "4bfa4e493a5ae1974b5baa40f704f496ba7cfde92abe89a3de91df18ae9c80cc", "kind": "graph", "alt": "A model with eight points against sigma. Filled, meta: CH3 minus 0.07 and 0.25, OCH3 0.12 and minus 0.20, Cl 0.37 and minus 1.17, NO2 0.71 and minus 2.03. Open, para: OCH3 minus 0.27 and 2.38, CH3 minus 0.17 and 0.90, Cl 0.23 and minus 0.37, CF3 0.54 and minus 1.78."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-curved-plot", "source": "figs/O3/o3-07-problem-curved-plot.py", "function": "curved", "labels": ["fig:ham-problem-curved"], "sha256": "43a38e59b96db1f2e8dbb8a500cb10a0ceeec2f4c1ced803f77c42fc6cc33d04", "kind": "graph", "alt": "A model with eight points against sigma. Filled, meta: CH3 minus 0.07 and 0.25, OCH3 0.12 and minus 0.20, Cl 0.37 and minus 1.17, NO2 0.71 and minus 2.03. Open, para: OCH3 minus 0.27 and 2.38, CH3 minus 0.17 and 0.90, Cl 0.23 and minus 0.37, CF3 0.54 and minus 1.78."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

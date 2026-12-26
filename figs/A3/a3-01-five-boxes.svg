@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure a3-01-five-boxes from figs/A3/a3-01-five-boxes.py, function boxes; fig:ins-five-boxes -->
-<metadata id="m3-figure">{"name": "a3-01-five-boxes", "source": "figs/A3/a3-01-five-boxes.py", "function": "boxes", "labels": ["fig:ins-five-boxes"], "sha256": "7e21587024a8e84c3a4ec27352c2e1c7f6e07ac8ad2d096ac46eb680c71c4589", "kind": "drawing", "alt": "Five boxes in a row with arrows from left to right: source, sample, selector, detector, number. Under them stand the parts of a colour meter: a lamp, a cup with a blue liquid, a piece of coloured glass, a diode, and a screen with 0.41."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-five-boxes", "source": "figs/A3/a3-01-five-boxes.py", "function": "boxes", "labels": ["fig:ins-five-boxes"], "sha256": "63063cb005cc24482210d5aac9f5f9e1cf71cb2970c15668249c5c6141e65813", "kind": "drawing", "alt": "Five boxes in a row with arrows from left to right: source, sample, selector, detector, number. Under them stand the parts of a colour meter: a lamp, a cup with a blue liquid, a piece of coloured glass, a diode, and a screen with 0.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

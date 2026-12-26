@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-07-two-ways-add from figs/O3/o3-07-two-ways-add.py, function two_ways; fig:ham-two-ways -->
-<metadata id="m3-figure">{"name": "o3-07-two-ways-add", "source": "figs/O3/o3-07-two-ways-add.py", "function": "two_ways", "labels": ["fig:ham-two-ways"], "sha256": "3d8499d492aad6bf2f77e2ac7979fb7fd2e8f049cc3ec9b5e6b6ee52be11e119", "kind": "graph", "alt": "A model: two dashed lines that cross at zero, one with the slope minus 2 and one with plus 1. The solid curve of their sum follows the falling line at the left and the rising line at the right, and it opens upwards."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-two-ways-add", "source": "figs/O3/o3-07-two-ways-add.py", "function": "two_ways", "labels": ["fig:ham-two-ways"], "sha256": "2167b2c2e8dea1ed7f962ccaa9ec1bf2378f7a27c62fe4c4f0f1033b14e7fe82", "kind": "graph", "alt": "A model: two dashed lines that cross at zero, one with the slope minus 2 and one with plus 1. The solid curve of their sum follows the falling line at the left and the rising line at the right, and it opens upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

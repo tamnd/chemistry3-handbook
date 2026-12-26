@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.42pt" height="177.47pt" viewBox="0 0 356.42 177.47">
 <!-- figure a3-03-error-near-the-floor from figs/A3/a3-03-report.py, function error; fig:det-error-floor -->
-<metadata id="m3-figure">{"name": "a3-03-error-near-the-floor", "source": "figs/A3/a3-03-report.py", "function": "error", "labels": ["fig:det-error-floor"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "graph", "alt": "The scatter of one reading as a share of the amount, against the amount from 0 to 10 micrograms in a litre. The curve comes down from 100 percent at 0.5, is at 30 percent at the detection limit of 1.6, at 10 percent at 5.0, and at 5 percent at 10."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-error-near-the-floor", "source": "figs/A3/a3-03-report.py", "function": "error", "labels": ["fig:det-error-floor"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "graph", "alt": "The scatter of one reading as a share of the amount, against the amount from 0 to 10 micrograms in a litre. The curve comes down from 100 percent at 0.5, is at 30 percent at the detection limit of 1.6, at 10 percent at 5.0, and at 5 percent at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

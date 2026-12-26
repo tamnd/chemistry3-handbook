@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-12-three-ways-to-end from figs/O1/o1-12-three-ways-to-end.py, function three_ways_to_end; fig:rad-three-ways -->
-<metadata id="m3-figure">{"name": "o1-12-three-ways-to-end", "source": "figs/O1/o1-12-three-ways-to-end.py", "function": "three_ways_to_end", "labels": ["fig:rad-three-ways"], "sha256": "27c634c654b33d10543a85168f336aee5a2b889fb4bdaed78c2cf23ab5efb7d6", "kind": "mechanism", "sidecar": "6bc6a021bb5b4db2cf238961cdae784594cb45aedc9c465c5554d61cf105ad59", "alt": "Three rows with two radicals and two hooks that meet between them. Two chlorine atoms give a chlorine molecule. A methyl radical and a chlorine atom give chloromethane. Two methyl radicals give ethane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-three-ways-to-end", "source": "figs/O1/o1-12-three-ways-to-end.py", "function": "three_ways_to_end", "labels": ["fig:rad-three-ways"], "sha256": "e5b1cc0ad001d07d39cdcc50463bf2e7e2ec526b6b160b5394b3f0b32fc31ef2", "kind": "mechanism", "sidecar": "6bc6a021bb5b4db2cf238961cdae784594cb45aedc9c465c5554d61cf105ad59", "alt": "Three rows with two radicals and two hooks that meet between them. Two chlorine atoms give a chlorine molecule. A methyl radical and a chlorine atom give chloromethane. Two methyl radicals give ethane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

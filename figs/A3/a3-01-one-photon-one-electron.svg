@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure a3-01-one-photon-one-electron from figs/A3/a3-01-one-photon-one-electron.py, function moments; fig:ins-photon-electron -->
-<metadata id="m3-figure">{"name": "a3-01-one-photon-one-electron", "source": "figs/A3/a3-01-one-photon-one-electron.py", "function": "moments", "labels": ["fig:ins-photon-electron"], "sha256": "55950a849f952adfbef7fd4e3db8a302a1a2df633f6368223a6f3c7e05b8b713", "kind": "particles", "alt": "Three pictures of a crystal with four rows of atoms, joined by a wire outside. One: a photon arrives at a bond. Two: the bond has an open ring, a hole, and beside it a full blue dot, an electron. Three: the electron is at the right side, the hole at the left side, and an arrow in the wire shows a charge that goes round."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-one-photon-one-electron", "source": "figs/A3/a3-01-one-photon-one-electron.py", "function": "moments", "labels": ["fig:ins-photon-electron"], "sha256": "dcf9487e1275689a40437f0f2b3cffe5dc72468ec20918e56db7e04f38ee55a8", "kind": "particles", "alt": "Three pictures of a crystal with four rows of atoms, joined by a wire outside. One: a photon arrives at a bond. Two: the bond has an open ring, a hole, and beside it a full blue dot, an electron. Three: the electron is at the right side, the hole at the left side, and an arrow in the wire shows a charge that goes round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

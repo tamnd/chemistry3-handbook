@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure o1-05-problem-chairs-with-groups from figs/O1/o1-05-problem-chairs-with-groups.py, function menthols; fig:trn-problem-menthols -->
-<metadata id="m3-figure">{"name": "o1-05-problem-chairs-with-groups", "source": "figs/O1/o1-05-problem-chairs-with-groups.py", "function": "menthols", "labels": ["fig:trn-problem-menthols"], "sha256": "def04415bee611c3368702ea3a813d6ac475880121bddf818b6ff0cd72f6fe6e", "kind": "drawing", "sidecar": "dd4595b3a7754280580346b2a40732ffc150a4d9a3558a59dfd880a20dcc4e94", "alt": "Four chairs, each with an OH group, an isopropyl group on the next corner and a methyl group two corners away on the other side. A: all three outward. B: the OH group upright. C: the methyl group upright. D: OH and methyl upright."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-problem-chairs-with-groups", "source": "figs/O1/o1-05-problem-chairs-with-groups.py", "function": "menthols", "labels": ["fig:trn-problem-menthols"], "sha256": "9397b7fa1281e5b5556c145c5fc86a29fc01c668690cb48c797c1381793379df", "kind": "drawing", "sidecar": "dd4595b3a7754280580346b2a40732ffc150a4d9a3558a59dfd880a20dcc4e94", "alt": "Four chairs, each with an OH group, an isopropyl group on the next corner and a methyl group two corners away on the other side. A: all three outward. B: the OH group upright. C: the methyl group upright. D: OH and methyl upright."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
