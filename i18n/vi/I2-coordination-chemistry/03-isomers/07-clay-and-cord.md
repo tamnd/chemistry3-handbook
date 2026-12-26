@@ -14,7 +14,6 @@ reviewed_by: ""
 
 Trước hết hãy viết một lời dự đoán. Hai mô hình có cùng sáu cái tay và cùng ba cái cánh. Khi tôi đặt mô hình này lên mô hình kia, ______ trong ba cánh sẽ trùng.
 
-<!-- chb:allow H004 hạt đậu chỉ là cỡ của viên đất nặn, bài này không dùng đậu -->
 ::: lab lab:cis-clay-and-cord (Chong chóng bằng đất nặn và dây kẽm) {kind=home kit=models,pharmacy adult=true materials="clay 100 g, toothpicks 12 pieces, pipe-cleaner 2 pieces, safety-glasses 2 pieces"}
 
 Bạn làm bài này với một người lớn ngồi cùng bàn. Mất chừng một giờ. Bạn cần 100 g đất nặn, 12 cây tăm, 2 sợi dây kẽm nhung dài 30 cm, băng dính, thước kẻ, bút, một tờ giấy lót bàn và một cái cốc.
@@ -36,7 +35,7 @@ Bạn làm bài này với một người lớn ngồi cùng bàn. Mất chừng
 **Chuẩn bị.**
 
 1. Người lớn cắt mỗi sợi dây kẽm nhung thành ba đoạn 10 cm, bẻ gập 5 mm ở mỗi đầu và quấn băng dính. Bây giờ mỗi đoạn dài 9 cm.
-2. Vo hai viên đất nặn to 3 cm. Đó là hai kim loại. Vo thêm 12 viên bằng hạt đậu.
+2. Vo hai viên đất nặn to 3 cm. Đó là hai kim loại. Vo thêm 12 viên nhỏ, to chừng 8 mm.
 3. Dùng bút vạch một dấu trên mỗi cây tăm, cách một đầu 4,5 cm. Cắm đầu *kia* vào một viên nhỏ, để ở đó không còn đầu nhọn nào hở ra.
 
 **Mô hình thứ nhất.** @fig:cis-clay cho thấy bốn bước.

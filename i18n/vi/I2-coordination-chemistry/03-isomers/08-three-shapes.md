@@ -14,7 +14,6 @@ Trang này là trạm chính của Phần I. Ở đây, bạn dùng giấy để
 
 *Những cái chai chọn hình nào, và bạn chắc được đến đâu?* Trước hết hãy viết một lời dự đoán. Sau khi đếm với hai dấu, tôi sẽ chắc ______ phần trăm là hình bát diện.
 
-<!-- chb:allow H004 muối ở đây là các hợp chất trong lịch sử, bài này không dùng muối nào -->
 ::: lab lab:cis-three-shapes (Ba hình và hai dấu) {kind=activity materials=none}
 
 Bài này mất chừng 90 phút, làm một mình hoặc với một người nữa. Bạn cần ba tờ giấy, một bút chì, hai bút chì màu, thước kẻ, kéo và một ít băng dính.
@@ -42,7 +41,7 @@ Bài này mất chừng 90 phút, làm một mình hoặc với một người n
 | lăng trụ, ảnh trong gương tính là một | | |
 | bát diện | | |
 
-**3. Những cái chai.** Bây giờ hãy đọc xem đến năm 1913 các nhà hoá học đã tìm thấy gì. Với bốn phối tử một loại và hai phối tử loại khác: hai dạng, trong hơn hai mươi dãy muối cobalt, và chưa bao giờ có dạng thứ ba. Với ba và ba: người ta nêu một hợp chất, có hai dạng [@nobel1913]. Hãy viết sau mỗi hình: nó đòi nhiều hơn số đã tìm thấy, ít hơn, hay đúng bằng?
+**3. Những cái chai.** Bây giờ hãy đọc xem đến năm 1913 các nhà hoá học đã tìm thấy gì. Với bốn phối tử một loại và hai phối tử loại khác: hai dạng, trong hơn hai mươi dãy hợp chất cobalt, và chưa bao giờ có dạng thứ ba. Với ba và ba: người ta nêu một hợp chất, có hai dạng [@nobel1913]. Hãy viết sau mỗi hình: nó đòi nhiều hơn số đã tìm thấy, ít hơn, hay đúng bằng?
 
 **4. Chắc đến đâu?** Viết một câu bắt đầu bằng "Hình bát diện là", và một câu bắt đầu bằng "Vẫn có thể là". Rồi ghi một con số phần trăm. Bước này là ý chính của cả trang. Đừng đi tiếp khi chưa viết xong cả hai câu.
 
@@ -54,7 +53,7 @@ Bài này mất chừng 90 phút, làm một mình hoặc với một người n
 | lăng trụ | | |
 | bát diện | | |
 
-**6. Khép vụ án.** Hãy đọc: từ năm 1911 trở đi, các muối của ion có ba en đã được tách thành hai tay [@nobel1913]. Bây giờ hãy nhìn lại câu bạn viết ở bước 4 và viết lại nó.
+**6. Khép vụ án.** Hãy đọc: từ năm 1911 trở đi, các hợp chất của ion có ba en đã được tách thành hai tay [@nobel1913]. Bây giờ hãy nhìn lại câu bạn viết ở bước 4 và viết lại nó.
 
 :::
 

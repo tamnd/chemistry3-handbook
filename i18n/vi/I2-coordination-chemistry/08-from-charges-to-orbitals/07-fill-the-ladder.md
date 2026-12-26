@@ -14,7 +14,6 @@ reviewed_by: ""
 
 Hãy viết dự đoán trước. Bốn ion là $\ce{[Cr(NH3)6]^3+}$, $\ce{[Co(NH3)6]^3+}$, $\ce{[CoF6]^3-}$ và $\ce{[Ni(NH3)6]^2+}$. Ion có nhiều electron độc thân nhất sẽ là ______, và ion có ít nhất sẽ là ______.
 
-<!-- chb:allow H004 muối ở đây là các hợp chất đã được đo, bài này không dùng muối nào -->
 ::: lab lab:mlo-fill-the-ladder (Xếp electron lên thang) {kind=activity materials=none}
 
 Bài này mất khoảng 40 phút. Bạn làm một mình cũng được. Bạn cần hai tờ giấy, một cây bút chì, một cây thước, và một cái kéo nếu muốn.
@@ -35,7 +34,7 @@ Bài này mất khoảng 40 phút. Bạn làm một mình cũng được. Bạn 
 
 **Ion 1, chromium(III) với sáu ammonia.** Trước hết xếp các electron của sáu phối tử vào tầng dưới. Rồi đếm số electron d của chromium (nhóm 6) và xếp chúng lên trên, lúc đầu mỗi ô một mẩu, mũi tên nào cũng chỉ lên. Ghi kết quả vào bên phải tờ giấy.
 
-**Ion 2, cobalt(III) với sáu ammonia.** Giữ nguyên tầng dưới. Cobalt ở nhóm 9. Phép đo trên các muối của ion này cho thấy *không có* electron độc thân nào. Xếp phần trên theo cách nào thì khớp với điều đó?
+**Ion 2, cobalt(III) với sáu ammonia.** Giữ nguyên tầng dưới. Cobalt ở nhóm 9. Phép đo trên các hợp chất của ion này cho thấy *không có* electron độc thân nào. Xếp phần trên theo cách nào thì khớp với điều đó?
 
 **Ion 3, cobalt(III) với sáu fluoride.** Vẫn kim loại ấy với đúng số electron ấy, nhưng lần này phép đo cho thấy *bốn* electron độc thân. Hãy chuyển càng ít mẩu càng tốt.
 
