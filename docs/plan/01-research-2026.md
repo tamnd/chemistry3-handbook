@@ -67,8 +67,7 @@ A Commons photograph under CC BY-SA can stand in a chapter as a separate picture
 
 ### What this means for our books
 
-- Use OpenStax and Harvey as sources of exercises, data tables and figures at the undergraduate level, with credit. Do not copy their order of topics; our order comes from the prerequisites.
-- Prefer the retired first editions of OpenStax *Chemistry* where a figure is the same: CC BY 4.0 gives more freedom.
+- Do not use a book of OpenStax as a source: the publisher does not allow its books to be put into AI systems (rule of December 2026). Harvey can be a source of exercises, data tables and figures at the undergraduate level, with credit. Do not copy their order of topics; our order comes from the prerequisites.
 - Keep `licence`, `source`, `changed` and `date read` as fields for each borrowed item, and let the check fail when one is missing or when a CC BY-SA item is marked as changed without its own licence file.
 - Link to MIT OCW, Khan Academy, PhET and Chemguide at the end of a chapter; do not embed them.
 

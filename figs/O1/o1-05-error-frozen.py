@@ -1,5 +1,6 @@
 """O1, Chapter 5, fig:trn-frozen. One drawing of hexane, and ten molecules of hexane at one moment. Simulated with a fixed seed."""
 
+import copy
 import numpy as np
 from _o1_05 import SHARE, carbons, page, words
 
@@ -25,11 +26,12 @@ def flat(turns, turn):
         alt="On the left the usual zigzag drawing of hexane. On the right ten chains of six carbon atoms: "
             f"{STRAIGHT} are stretched and {10 - STRAIGHT} are bent in different ways.")
 def frozen(c):
+    draw = copy.deepcopy(DRAW) # each language gets the same picture
     page(c, FULL, H)
     c.path([(1.9, 3.1) + 0.5 * q for q in flat((180, 180, 180), 0)], color="ink", width=1.4)
     words(c, 1.9, 0.45, "the drawing")
     c.segment((4.1, 0.9), (4.1, 5.0), color="muted", width=0.7)
     for k, t in enumerate(TURNS):
         o = np.array([5.35 + 1.78 * (k % 5), 4.05 - 1.75 * (k // 5)])
-        c.path([o + 0.29 * q for q in flat(t, float(DRAW.uniform(-40, 40)))], color="ink", width=1.2)
+        c.path([o + 0.29 * q for q in flat(t, float(draw.uniform(-40, 40)))], color="ink", width=1.2)
     words(c, 8.9, 0.45, "ten molecules at one moment")

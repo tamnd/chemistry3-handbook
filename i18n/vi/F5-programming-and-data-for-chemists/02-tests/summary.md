@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F5-programming-and-data-for-chemists/02-tests/summary.md
-source_hash: d230cfff
+source_hash: 3b2b6adf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,9 +24,9 @@ Những câu hỏi này không chỉ dành cho chương trình. Trong phòng th�
 
 | Công thức | Dùng để làm gì | Khi nào không dùng được |
 | ------------------------ | ------------------------ | ------------------------ |
-| $\lvert got - want\rvert \le s \times \lvert want\rvert$ | hỏi một số tính ra có gần số mong muốn không | khi số mong muốn là 0; khi ấy bạn cần một độ lớn có đơn vị |
+| $\lvert\text{got} - \text{want}\rvert \le s \times \lvert\text{want}\rvert$ | hỏi một số tính ra có gần số mong muốn không | khi số mong muốn là 0; khi ấy bạn cần một độ lớn có đơn vị |
 | sai số của một tổng $\le n \times u \times S$, gần đúng | tổng của $n$ số dương có thể gom lại bao nhiêu sai số làm tròn | khi có những số mang dấu trừ và tổng trở nên nhỏ |
-| $f(before) = f(after)$ | kiểm thử một chương trình không có bảng đáp án | với một lỗi không làm $f$ thay đổi, như hai cái tên đổi chỗ |
+| $f(\text{before}) = f(\text{after})$ | kiểm thử một chương trình không có bảng đáp án | với một lỗi không làm $f$ thay đổi, như hai cái tên đổi chỗ |
 
 ## Kí hiệu
 

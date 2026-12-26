@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.07pt" height="73.52pt" viewBox="0 0 234.07 73.52">
+<!-- figure m1-12-problem-new-ring from figs/M1/m1-12-problem-new-ring.py, function f; fig:rop-problem-new-ring -->
+<metadata id="m3-figure">{"name": "m1-12-problem-new-ring", "source": "figs/M1/m1-12-problem-new-ring.py", "function": "f", "labels": ["fig:rop-problem-new-ring"], "sha256": "a4b26ffaeeb9cfd8c07c9238e44e1465e6a33de2a626ad3577a87ba9506127ff", "kind": "structure", "alt": "A ring of eight carbon atoms with two double bonds on opposite sides."}</metadata>
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 101 1.98 L 145 1.98 L 145 26 L 101 26 Z M 101 1.98 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 83 1.98 L 125 1.98 L 125 32 L 83 32 Z M 83 1.98 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 88 47 L 132 47 L 132 71.06 L 88 71.06 Z M 88 47 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 108 42 L 150 42 L 150 71.06 L 108 71.06 Z M 108 42 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 109 40 L 146 40 L 146 71.06 L 109 71.06 Z M 109 40 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 142.02 -30.76 L 131.39 -12.33 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 131.39 -12.33 L 110.84 -6.86 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 110.84 -6.86 L 92.44 -17.49 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</g>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 110.72 -11.11 L 96.18 -19.5 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 92.44 -17.49 L 86.94 -38.01 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 86.94 -38.01 L 97.57 -56.44 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 97.57 -56.44 L 118.12 -61.91 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 118.12 -61.91 L 136.52 -51.28 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</g>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 118.26 -57.66 L 132.78 -49.27 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</g>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 136.52 -51.28 L 142.02 -30.76 " transform="matrix(0.994, 0, 0, -0.994, 2.84, 2.544)"/>
+</svg>
