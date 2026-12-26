@@ -13,3 +13,4 @@ open: true
 note: "A computed model. Its table gives -79 mV at pH 7 for the pair FAD/FADH2 in Complex II, taken from an older paper that we did not open. CC BY. Only the table and its notes were read."
 uses:
   B2/04: "The potential of the flavin of Complex II."
+  B2/10: "The potential of the flavin in Complex II."

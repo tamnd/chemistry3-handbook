@@ -12,3 +12,4 @@ open: true
 note: "A computation. It has the distances between the clusters of Complex I and the times of the hops. CC BY."
 uses:
   B2/04: "The longest hop, the limit for a hop and the time for the whole chain."
+  B2/10: "The longest hop between two groups in Complex I, and the time of the whole way."
