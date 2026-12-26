@@ -1,0 +1,11 @@
+key: nisturea2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Urea"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C57136&Mask=2
+accessed: 2026-12-25
+open: true
+note: "The page has the mean of eight measurements of the burning. It also has the enthalpy of formation, -333.39 kJ/mol, by Johnson, 1975. The papers were not opened."
+uses:
+  B2/01: "The heat of burning of solid urea: 635 kJ/mol with an uncertainty of 8 as the mean of eight values, and 632 from the enthalpy of formation."
