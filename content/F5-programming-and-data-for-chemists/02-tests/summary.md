@@ -20,9 +20,9 @@ These questions do not belong to programs only. A new method in the laboratory g
 
 | Formula | What it is good for | When it fails |
 | ------------------------ | ------------------------ | ------------------------ |
-| $\lvert got - want\rvert \le s \times \lvert want\rvert$ | to ask if a computed number is near the wanted one | when the wanted number is 0; then you need a size with a unit |
+| $\lvert\text{got} - \text{want}\rvert \le s \times \lvert\text{want}\rvert$ | to ask if a computed number is near the wanted one | when the wanted number is 0; then you need a size with a unit |
 | error of a sum $\le n \times u \times S$, about | how much rounding a sum of $n$ positive numbers can collect | when some numbers have a minus sign and the sum gets small |
-| $f(before) = f(after)$ | to test a program without a table of answers | for a mistake that does not change $f$, such as two swapped names |
+| $f(\text{before}) = f(\text{after})$ | to test a program without a table of answers | for a mistake that does not change $f$, such as two swapped names |
 
 ## Symbols
 
