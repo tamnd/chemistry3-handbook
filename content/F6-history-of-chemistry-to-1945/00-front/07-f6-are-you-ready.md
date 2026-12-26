@@ -25,6 +25,6 @@ Twelve questions, a sheet of paper and a calculator, about twenty minutes. Nobod
 11. An atom with the mass number 226 and the proton number 88 sends out an alpha particle, with 4 and 2. Which two numbers are left? (@sec:dec-two-sums)
 12. After 10 days a quarter of a radioactive substance is left. What is its half-life? (@sec:dec-read-a-half-life)
 
-**Your score.** With eight or more, turn to Chapter 1. With five to seven, begin all the same, because Chapters 1 to 3 need little of this, and read the places of your wrong answers on the way. Question 3 comes back in Chapter 4, questions 5 and 6 in Chapter 7, question 8 in Chapter 8, question 10 in Chapter 9 and question 11 in Chapter 11. With fewer than five, take a week with Volume S15 first. Or read the way "Chemistry and the world" (@sec:f6-how-to-use), which needs percentages and little more.
+**Your score.** With eight or more, turn to Chapter 1. With five to seven, begin all the same, because Chapters 1 to 3 need little of this, and read the places of your wrong answers on the way. Question 3 comes back in Chapter 5, questions 5 and 6 in Chapter 7, question 8 in Chapter 8, question 10 in Chapter 9 and question 11 in Chapter 11. With fewer than five, take a week with Volume S15 first. Or read the way "Chemistry and the world" (@sec:f6-how-to-use), which needs percentages and little more.
 
 If you are afraid of history because you never could keep the dates in your head, there is no question on that. You will not need one.
