@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-opening. From a person to a wall that is some nanometres thick."""
 
-from _b2_10 import GREY, LABEL, OXYGEN, SMALL, WATER, folds, machine, mitochondrion, oval, oxygen, page, person, say, tint, two, wall, water
+from _b2_10 import GREY, LABEL, OXYGEN, SMALL, WATER, machine, mitochondrion, oval, page, person, say, tint, wall
 from chb.figlib import BACK, FULL, figure
 
 H = 2.7

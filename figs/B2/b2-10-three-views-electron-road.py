@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-three-views. What you see, what the particles do, what we write."""
 
-from _b2_10 import AIR, CYT, ELECTRON, GREY, NAD, OXYGEN, Q, SMALL, Scale, bend, card, cyt, electron, machine, page, person, say, volts, wall
+from _b2_10 import AIR, CYT, ELECTRON, GREY, NAD, OXYGEN, SMALL, Q, Scale, bend, card, electron, machine, page, person, say, volts, wall
 from chb.figlib import FULL, figure
 
 H = 2.7

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-10-bands-of-iron from figs/B2/b2-10-bands-of-iron.py, function draw; fig:rsp-bands -->
-<metadata id="m3-figure">{"name": "b2-10-bands-of-iron", "source": "figs/B2/b2-10-bands-of-iron.py", "function": "draw", "labels": ["fig:rsp-bands"], "sha256": "ae132bc957a2b0172c3efd35016520d41a5739460fe69d78703e6eb28b585ea0", "kind": "spectrum", "alt": "Two long strips with the colours of the spectrum from 500 to 640 nanometres. In the upper strip, for loaded cytochromes, stand three narrow dark bands, at 550, about 565 and 605 nanometres. In the lower strip, for empty cytochrome c, is only one broad and faint band near 530."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-bands-of-iron", "source": "figs/B2/b2-10-bands-of-iron.py", "function": "draw", "labels": ["fig:rsp-bands"], "sha256": "836771a446fb7d97444608653aad32ac7808f2a168306c8346086e5653cfecff", "kind": "spectrum", "alt": "Two long strips with the colours of the spectrum from 500 to 640 nanometres. In the upper strip, for loaded cytochromes, stand three narrow dark bands, at 550, about 565 and 605 nanometres. In the lower strip, for empty cytochrome c, is only one broad and faint band near 530."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

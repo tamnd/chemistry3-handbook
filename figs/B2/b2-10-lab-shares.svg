@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-10-lab-shares from figs/B2/b2-10-lab-shares.py, function draw; fig:rsp-lab-shares -->
-<metadata id="m3-figure">{"name": "b2-10-lab-shares", "source": "figs/B2/b2-10-lab-shares.py", "function": "draw", "labels": ["fig:rsp-lab-shares"], "sha256": "1fea5497a9c67282b7a1d26d83e6b8ebf846df8ae75afc65e0c01b971f462c38", "kind": "graph", "alt": "An empty graph. The upright scale is the loaded share from 0 to 100 percent. Four upright lines stand for the four states: no oxygen, just after a little oxygen, a little later, and a steady run with much oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-lab-shares", "source": "figs/B2/b2-10-lab-shares.py", "function": "draw", "labels": ["fig:rsp-lab-shares"], "sha256": "6cfd944dfb5fed499f5fc37d6ec04a5924a63612db571356af703c4a17f129a9", "kind": "graph", "alt": "An empty graph. The upright scale is the loaded share from 0 to 100 percent. Four upright lines stand for the four states: no oxygen, just after a little oxygen, a little later, and a steady run with much oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

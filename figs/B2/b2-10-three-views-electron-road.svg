@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-10-three-views-electron-road from figs/B2/b2-10-three-views-electron-road.py, function draw; fig:rsp-three-views -->
-<metadata id="m3-figure">{"name": "b2-10-three-views-electron-road", "source": "figs/B2/b2-10-three-views-electron-road.py", "function": "draw", "labels": ["fig:rsp-three-views"], "sha256": "9427e09cafbaa92aaadd6668cbc468e95f235f68c0da948925256499cb9de0bc", "kind": "three-views", "alt": "Three panels. What you see: a person who breathes, with arrows in and out. What the particles do: electrons hop through three machines in a wall and over two carriers between them to oxygen. What we write: a stairway in volts, from minus 0.32 over plus 0.07 and plus 0.25 to plus 0.82."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-three-views-electron-road", "source": "figs/B2/b2-10-three-views-electron-road.py", "function": "draw", "labels": ["fig:rsp-three-views"], "sha256": "3ff7280f621955f4cff7b59837dc667a4fadc43edf64244666fc5da42b24fa2d", "kind": "three-views", "alt": "Three panels. What you see: a person who breathes, with arrows in and out. What the particles do: electrons hop through three machines in a wall and over two carriers between them to oxygen. What we write: a stairway in volts, from minus 0.32 over plus 0.07 and plus 0.25 to plus 0.82."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-10-oxygen-pulse from figs/B2/b2-10-oxygen-pulse.py, function draw; fig:rsp-oxygen-pulse -->
-<metadata id="m3-figure">{"name": "b2-10-oxygen-pulse", "source": "figs/B2/b2-10-oxygen-pulse.py", "function": "draw", "labels": ["fig:rsp-oxygen-pulse"], "sha256": "bd7d8d091d990dfbd13c51f29372fedff9343dfc1980baa36a8bc074d5801766", "kind": "graph", "alt": "Loaded share in percent against time in mean hops. At time 0 all four curves are near 100. The last haem falls first and deepest, then cytochrome c, then Q, and NAD last and least. A grey area shows the oxygen, which runs out. After that the curves rise again to nearly 100."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-oxygen-pulse", "source": "figs/B2/b2-10-oxygen-pulse.py", "function": "draw", "labels": ["fig:rsp-oxygen-pulse"], "sha256": "e14c0805e55533646f345f71713586a1a107f44f6adc225848cc65ed943b33f3", "kind": "graph", "alt": "Loaded share in percent against time in mean hops. At time 0 all four curves are near 100. The last haem falls first and deepest, then cytochrome c, then Q, and NAD last and least. A grey area shows the oxygen, which runs out. After that the curves rise again to nearly 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

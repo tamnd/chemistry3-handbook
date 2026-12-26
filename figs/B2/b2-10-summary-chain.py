@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-summary. The whole chapter in one picture."""
 
-from _b2_10 import ELECTRON, FALLS, LIFTED, OXYGEN, PROTON, Q, SMALL, WATER, WORTH, bend, cyt, machine, mol, page, proton, say, tray, two, wall, water
+from _b2_10 import ELECTRON, FALLS, LIFTED, OXYGEN, PROTON, SMALL, WATER, WORTH, bend, cyt, machine, page, proton, say, tray, two, wall, water
 from chb.figlib import FULL, figure
 
 H = 3.2

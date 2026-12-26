@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-four-at-once. The pocket of Complex IV in three pictures."""
 
-from _b2_10 import IRON, OXYGEN, SMALL, ball, card, cyt, electron, lines, page, say, water
+from _b2_10 import IRON, OXYGEN, SMALL, ball, card, electron, lines, page, say
 from chb.figlib import FULL, figure
 
 H = 2.9

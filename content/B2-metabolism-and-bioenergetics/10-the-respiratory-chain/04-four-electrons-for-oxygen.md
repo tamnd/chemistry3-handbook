@@ -22,7 +22,7 @@ Cytochrome *c* stands at +0.25 V. What are the four electrons worth, pair by pai
 
 So nearly all the worth sits in the *second* half. A machine that let go after two electrons would throw away 210 of 220 kJ. And the first electron of all is worse still: to put a single electron on $\ce{O2}$ goes uphill [@shimada2023]. Oxygen is a guest who refuses the first bite and then eats the whole table.
 
-This is why your books do not burn, by the way. The start is hard. Most substances have their electrons in pairs, and one electron alone finds no welcome.
+This is why your books do not burn, by the way. The start is hard. Most substances have their electrons in pairs, and a single electron finds no welcome.
 
 ## The closed pocket {#sec:rsp-closed-pocket}
 
@@ -40,7 +40,7 @@ The pocket of Complex IV, with the books. Two electrons are ready when $\ce{O2}$
 2. **Given.** The next state that people have seen has no bond between the two oxygen atoms any more. $\ce{O2}$ has got all four electrons. The iron gave two and the copper one. The fourth probably came from an amino acid of the pocket, a tyrosine, but the review says that this is not proved [@shimada2023].
 3. **Filled again.** Four cytochromes *c* come, one after the other. Each brings an electron. For each of them one H⁺ goes from inside to the pocket, and another one is pumped out. Two molecules of water leave.
 
-Is that not a beautiful solution? The $\ce{O2}$ sees four electrons at one go. Cytochrome *c* sees a machine that takes one at a time. The pocket translates between them, as a flavin does between two and one (@sec:nad-flavin).
+Do you see the trick? The $\ce{O2}$ sees four electrons at one go. Cytochrome *c* sees a machine that takes one at a time. The pocket translates between them, as a flavin does between two and one (@sec:nad-flavin).
 
 The books of this machine are
 

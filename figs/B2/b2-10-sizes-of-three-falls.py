@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-three-falls. What each fall is worth for two electrons."""
 
-from _b2_10 import ELECTRON, F, LADDER, Q, WORTH, Plot, cyt, lines, mol, oxygen, page, rect, say, tint, two
+from _b2_10 import ELECTRON, LADDER, WORTH, F, Plot, Q, lines, page, rect, say, tint
 from chb.figlib import FULL, figure
 
 H = 2.6

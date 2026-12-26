@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-long-arm. The arm of Complex I that stands in the matrix, from the coordinates of 6ZK9."""
 
-from _b2_10 import ELECTRON, GREY, IRON, Q, SMALL, np, page, say, tint
+from _b2_10 import ELECTRON, GREY, IRON, SMALL, np, page, say, tint
 from _b2_10_space import arm
 from chb.figlib import BACK, FULL, figure
 

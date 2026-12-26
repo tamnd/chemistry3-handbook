@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-10-ten-protons from figs/B2/b2-10-ten-protons.py, function draw; fig:rsp-ten-protons -->
-<metadata id="m3-figure">{"name": "b2-10-ten-protons", "source": "figs/B2/b2-10-ten-protons.py", "function": "draw", "labels": ["fig:rsp-ten-protons"], "sha256": "64c9daa0baddca9e4b32e7ba7c2a22f02ce2fc2e9f60c12c208bfa3924f4d5e4", "kind": "graph", "alt": "A table with five lines. Complex I: four appear outside, four charges cross. Complex III: four appear outside, two charges cross. Complex IV: two appear outside, four charges cross. Complex II: none and none. All together from NADH: ten and ten. The numbers stand as small orange plus signs with a figure beside them."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-ten-protons", "source": "figs/B2/b2-10-ten-protons.py", "function": "draw", "labels": ["fig:rsp-ten-protons"], "sha256": "7bb397ef5103954efd0ff2ec66e0084fd189f0ff56cbee5b74d49337a45936f7", "kind": "graph", "alt": "A table with five lines. Complex I: four appear outside, four charges cross. Complex III: four appear outside, two charges cross. Complex IV: two appear outside, four charges cross. Complex II: none and none. All together from NADH: ten and ten. The numbers stand as small orange plus signs with a figure beside them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

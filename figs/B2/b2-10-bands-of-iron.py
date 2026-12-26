@@ -2,7 +2,7 @@
 
 import math
 
-from _b2_10 import SMALL, cyt, np, page, rect, say
+from _b2_10 import SMALL, np, page, rect, say
 from chb.figlib import FULL, figure
 
 H = 2.6

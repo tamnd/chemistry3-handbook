@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure b2-10-q-takes-two-and-two from figs/B2/b2-10-q-takes-two-and-two.py, function draw; fig:rsp-q-takes-two -->
-<metadata id="m3-figure">{"name": "b2-10-q-takes-two-and-two", "source": "figs/B2/b2-10-q-takes-two-and-two.py", "function": "draw", "labels": ["fig:rsp-q-takes-two"], "sha256": "ecb152ed320fdeb61bca4f0388a94760555a4a684da5e855f6fbc4cea9c6e907", "kind": "structure", "alt": "Left a ring of six carbon atoms with two oxygen atoms on double bonds, across from each other, two OCH3 groups, a CH3 and the letter R. An arrow with two electrons and two hydrogen ions leads to the full form at the right, with OH in both places and three double bonds in the ring. Below are an empty square and a square with two blue dots."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-q-takes-two-and-two", "source": "figs/B2/b2-10-q-takes-two-and-two.py", "function": "draw", "labels": ["fig:rsp-q-takes-two"], "sha256": "24787899c20b4a1e9696757a045992720c6920e4158c9e09ad9c0b6626ef65c1", "kind": "structure", "alt": "Left a ring of six carbon atoms with two oxygen atoms on double bonds, across from each other, two OCH3 groups, a CH3 and the letter R. An arrow with two electrons and two hydrogen ions leads to the full form at the right, with OH in both places and three double bonds in the ring. Below are an empty square and a square with two blue dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

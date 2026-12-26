@@ -24,7 +24,7 @@ On the screen a line goes down from left to right. The height is the oxygen that
 | 2, with food | 227 µmol/L | 167 µmol/L | 60 s |
 | 3, near the end | 167 µmol/L | 0 | 170 s |
 
-*What does piece 1 tell?* A line is never quite flat. The sensor itself uses a little oxygen, and something in the liquid always reacts. This slope must be subtracted from the next one.
+*What does piece 1 tell?* A line is never flat. The sensor itself uses a little oxygen, and something in the liquid always reacts. This slope must be subtracted from the next one.
 
 *Piece 2:* the slope is 60 µmol/L in a minute. Without the 3 of the first piece it is 57 µmol/L in a minute, or 0.95 µmol/L in a second. Each $\ce{O2}$ takes four electrons, so 3.8 µmol of electrons go down the chain in each litre and each second.
 

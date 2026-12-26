@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-q-goes-round. Two rounds of Q at Complex III."""
 
-from _b2_10 import ELECTRON, PROTON, Q, bend, cyt, electron, machine, page, proton, say, tray, wall
+from _b2_10 import ELECTRON, PROTON, bend, cyt, electron, machine, page, proton, say, tray, wall
 from chb.figlib import FULL, figure
 
 H = 3.2

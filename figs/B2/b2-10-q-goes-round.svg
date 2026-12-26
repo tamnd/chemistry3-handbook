@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-10-q-goes-round from figs/B2/b2-10-q-goes-round.py, function draw; fig:rsp-q-goes-round -->
-<metadata id="m3-figure">{"name": "b2-10-q-goes-round", "source": "figs/B2/b2-10-q-goes-round.py", "function": "draw", "labels": ["fig:rsp-q-goes-round"], "sha256": "dc50364d04c9fc346cd2670342140b1f9523e03c8cbe7d63f5571ab7768b2ba1", "kind": "drawing", "alt": "Two pictures of the same machine in a wall, outside above and inside below. In each one a full tray QH2 stands at the outer place and lets two hydrogen ions go outside. One of its electrons goes to a cytochrome c, the other one goes through the wall to the inner place. In round one an empty Q takes it and is half loaded. In round two the same Q gets its second electron and two hydrogen ions from inside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-q-goes-round", "source": "figs/B2/b2-10-q-goes-round.py", "function": "draw", "labels": ["fig:rsp-q-goes-round"], "sha256": "2775c6dedf74db6ac403d883db9b1505dc903153e19bd487b49e5e386ae96e42", "kind": "drawing", "alt": "Two pictures of the same machine in a wall, outside above and inside below. In each one a full tray QH2 stands at the outer place and lets two hydrogen ions go outside. One of its electrons goes to a cytochrome c, the other one goes through the wall to the inner place. In round one an empty Q takes it and is half loaded. In round two the same Q gets its second electron and two hydrogen ions from inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

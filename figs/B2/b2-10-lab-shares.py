@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-lab-shares. An empty graph for the table of the lab."""
 
-from _b2_10 import Plot, lines, oxygen, page
+from _b2_10 import Plot, lines, page
 from chb.figlib import FULL, figure
 
 H = 2.8

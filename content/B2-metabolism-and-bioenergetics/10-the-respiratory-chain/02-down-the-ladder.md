@@ -63,7 +63,7 @@ $$ \ce{Fe^3+ + e- <=> Fe^2+} . $$
 Cytochrome *c* as a thread with its haem. On the site you can turn it. Look for the edge of the haem that comes near the surface: there the electron gets in and out.
 :::
 
-Turn it in @fig:rsp-cytochrome-turn. The haem is wrapped in protein, but one of its edges reaches nearly to the surface. Why there? An electron can jump about 14 Å at most (@sec:nad-how-far). A haem in the very centre of a large ball would be out of reach. Cytochrome *c* must lay this edge against its partner, first at Complex III and then at Complex IV.
+Turn it in @fig:rsp-cytochrome-turn. The haem is wrapped in protein, but one of its edges reaches nearly to the surface. Why there? An electron can jump about 14 Å at most (@sec:nad-how-far). A haem in the middle of a large ball would be out of reach. Cytochrome *c* must lay this edge against its partner, first at Complex III and then at Complex IV.
 
 ## Where your breath ends {#sec:rsp-breath}
 
@@ -79,7 +79,7 @@ $$ \ce{O2 + 4 e- + 4 H+ -> 2 H2O} . $$ {#eq:rsp-oxygen}
 
 The $\ce{CO2}$ was made long before, in other rooms and by other enzymes, out of the carbon and oxygen atoms of food and of water (Chapter 7). When the oxygen of your breath comes into play, the carbon has already left. The two gases meet in the lung, on the way out and on the way in. Nowhere does one become the other.
 
-*Is that the last word on the marked atom?* Not quite. Water and $\ce{CO2}$ can make carbonic acid and fall apart again. In carbonic acid all oxygen atoms are bound to one carbon atom. So a marked atom can move from the water into a $\ce{CO2}$ afterwards. But then it comes from the *water*, and its way led through Complex IV first.
+*Is that the last word on the marked atom?* Not yet. Water and $\ce{CO2}$ can make carbonic acid and fall apart again. In carbonic acid all oxygen atoms are bound to one carbon atom. So a marked atom can move from the water into a $\ce{CO2}$ afterwards. But then it comes from the *water*, and its way led through Complex IV first.
 
 ::: check chk:rsp-falls
 @fig:rsp-check-falls has a chain that we invented, with three carriers X, Y and Z and a last taker.

@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-new-carrier. The ladder with a rung for the invented carrier W."""
 
-from _b2_10 import AIR, CYT, ELECTRON, LABEL, NAD, Q, SMALL, Scale, oxygen, page, say, volts, volts_axis, water
+from _b2_10 import AIR, CYT, ELECTRON, LABEL, NAD, SMALL, Q, Scale, page, say, volts, volts_axis
 from chb.figlib import FULL, figure
 
 H = 2.8

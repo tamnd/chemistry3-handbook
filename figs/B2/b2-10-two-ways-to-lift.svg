@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.39pt" height="209.61pt" viewBox="0 0 366.39 209.61">
 <!-- figure b2-10-two-ways-to-lift from figs/B2/b2-10-two-ways-to-lift.py, function draw; fig:rsp-two-ways -->
-<metadata id="m3-figure">{"name": "b2-10-two-ways-to-lift", "source": "figs/B2/b2-10-two-ways-to-lift.py", "function": "draw", "labels": ["fig:rsp-two-ways"], "sha256": "049f2f58c7cc7e34820f790299a25ec2a8c5657f78d75da70730c1edbc5c3cb1", "kind": "drawing", "alt": "Left, a square tray with two electrons takes two hydrogen ions at the inner side of the wall, crosses the oil, and gives them up at the outer side, where its electrons go on. Right, electrons run down through a machine in the wall, the machine turns, and a hydrogen ion goes through a channel from inside to outside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-two-ways-to-lift", "source": "figs/B2/b2-10-two-ways-to-lift.py", "function": "draw", "labels": ["fig:rsp-two-ways"], "sha256": "380bc1eb05dc7353d0d9ed9e0a9d87c58ed919a8b24cbb8ddb38f9877ad9d203", "kind": "drawing", "alt": "Left, a square tray with two electrons takes two hydrogen ions at the inner side of the wall, crosses the oil, and gives them up at the outer side, where its electrons go on. Right, electrons run down through a machine in the wall, the machine turns, and a hydrogen ion goes through a channel from inside to outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

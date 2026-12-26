@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-10-four-stations from figs/B2/b2-10-four-stations.py, function draw; fig:rsp-four-stations -->
-<metadata id="m3-figure">{"name": "b2-10-four-stations", "source": "figs/B2/b2-10-four-stations.py", "function": "draw", "labels": ["fig:rsp-four-stations"], "sha256": "d4cf89fcd856c63c78cfe04826ed6c71251671131cd7cbf01f058c4b4e76f067", "kind": "drawing", "alt": "A wall from left to right, outside above and inside below. Complex I has an arm that hangs into the inside. There NADH gives its electrons. Complex II sits low in the wall and takes them from succinate. Both send blue arrows to a square tray Q in the wall. From Q the way goes to Complex III, over the round cytochrome c on the outer face to Complex IV, and there to oxygen, which becomes water."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-four-stations", "source": "figs/B2/b2-10-four-stations.py", "function": "draw", "labels": ["fig:rsp-four-stations"], "sha256": "ba60023b43c71a9c5a7f02e6e87581fc5d66f1e33fe4e5c8f7feca363196d2e9", "kind": "drawing", "alt": "A wall from left to right, outside above and inside below. Complex I has an arm that hangs into the inside. There NADH gives its electrons. Complex II sits low in the wall and takes them from succinate. Both send blue arrows to a square tray Q in the wall. From Q the way goes to Complex III, over the round cytochrome c on the outer face to Complex IV, and there to oxygen, which becomes water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

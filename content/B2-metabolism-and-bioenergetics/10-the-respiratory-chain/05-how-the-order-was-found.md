@@ -33,7 +33,7 @@ In a chain of carriers at work,
 2. when oxygen comes to a chain that is wholly loaded, the carriers begin to empty one after the other, and the one next to oxygen is the first.
 :::
 
-The word *real* in the first line matters. A carrier can stand a little higher on the table than its neighbour in front, and the chain still runs. The cell moves the rungs by the shares (@eq:nad-real-potential).
+The word *real* in the first line matters. A carrier can stand a little higher on the table than its neighbour in front, and the chain still runs. The cell moves the rungs by the shares, @eq:nad-real-potential.
 
 ::: example ex:rsp-shares (From volts to shares)
 A carrier of one electron has $E^{\circ\prime}$ = +0.25 V. How large is its loaded share when its real potential is +0.25 V, and when it is 61.5 mV higher? Take 37 °C.

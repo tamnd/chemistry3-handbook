@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-ladder. The chain on the ladder of potentials, with the protons that each fall lifts."""
 
-from _b2_10 import AIR, CYT, ELECTRON, NAD, PROTON, Q, SMALL, Scale, machine, oxygen, page, proton, say, two, volts, volts_axis, water
+from _b2_10 import AIR, CYT, ELECTRON, NAD, PROTON, SMALL, Q, Scale, machine, page, proton, say, volts, volts_axis
 from chb.figlib import FULL, figure
 
 H = 3.4

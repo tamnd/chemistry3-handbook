@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-lab-cards. The strip with its volts, some of the cards, and price tags."""
 
-from _b2_10 import AIR, CYT, ELECTRON, NAD, PROTON, Q, SMALL, card, cyt, page, proton, rect, say, tint, volts, water
+from _b2_10 import AIR, CYT, ELECTRON, NAD, PROTON, SMALL, Q, card, page, proton, rect, say, tint, volts
 from chb.figlib import FULL, figure
 
 H = 2.5

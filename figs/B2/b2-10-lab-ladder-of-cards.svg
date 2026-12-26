@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-10-lab-ladder-of-cards from figs/B2/b2-10-lab-ladder-of-cards.py, function draw; fig:rsp-lab-cards -->
-<metadata id="m3-figure">{"name": "b2-10-lab-ladder-of-cards", "source": "figs/B2/b2-10-lab-ladder-of-cards.py", "function": "draw", "labels": ["fig:rsp-lab-cards"], "sha256": "9cc364433d908e86d3fdf8e658f8a85417a725caa699aa72596e2cca231e2b1b", "kind": "drawing", "alt": "A long strip with marks from minus 0.3 to plus 0.8 volts. Below it hang four cards at their places: NADH, Q, cytochrome c and water. In the first fall, between NADH and Q, lie four price tags side by side above the strip, and a small gap is left."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-lab-ladder-of-cards", "source": "figs/B2/b2-10-lab-ladder-of-cards.py", "function": "draw", "labels": ["fig:rsp-lab-cards"], "sha256": "34649a74bf57a3b34a6817539c71240e238b5195cf50159b5f428238c1055a1e", "kind": "drawing", "alt": "A long strip with marks from minus 0.3 to plus 0.8 volts. Below it hang four cards at their places: NADH, Q, cytochrome c and water. In the first fall, between NADH and Q, lie four price tags side by side above the strip, and a small gap is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

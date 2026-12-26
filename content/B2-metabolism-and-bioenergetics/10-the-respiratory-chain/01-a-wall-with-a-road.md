@@ -60,7 +60,7 @@ When $\ce{QH2}$ gives its electrons away, it lets the two H⁺ go. And nobody sa
 Cytochrome *c* is different again. It is a small protein. Its longest way through is 34 Å, and it has one haem [@bushnell1990]. It carries one electron and no H⁺, and it swims in the water of the narrow outer room.
 
 ::: remark rem:rsp-not-a-belt (No machines on a belt)
-The numbers I to IV sound like a factory: one of each in a row. In fact the numbers of copies differ. For each Complex I there are about one Complex II, three Complex III and seven Complex IV [@wikipediaoxphos2026]. Some of them stand together in groups, as electron microscopes show [@kampjut2022]. Others stand alone. The carriers Q and cytochrome *c* go to whichever partner they meet. So the *order* of the chain is not an order in space. Then what is it an order of? That is the subject of the next section.
+The numbers I to IV sound like a factory: one of each in a row. In fact the numbers of copies differ. For each Complex I there are about one Complex II, three Complex III and seven Complex IV [@wikipediaoxphos2026]. Some of them stand together in groups, as electron microscopes show [@kampjut2022]. Others stand by themselves. The carriers Q and cytochrome *c* go to whichever partner they meet. So the *order* of the chain is not an order in space. Then what is it an order of? That is the subject of the next section.
 :::
 
 ::: check chk:rsp-stations

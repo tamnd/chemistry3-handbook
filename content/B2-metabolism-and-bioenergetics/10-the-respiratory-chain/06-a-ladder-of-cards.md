@@ -48,11 +48,11 @@ Where do the 1.8 cm come from? One charge costs 17.4 kJ/mol. Two electrons pay $
 | Q to cytochrome *c* | 3.6 cm | 2, just | 2 |
 | cytochrome *c* to water | 11.4 cm | 6 | 4 |
 
-These numbers are computed. Your falls may be a millimetre longer or shorter. In the second fall this decides whether the second tag fits! That is no fault of your scissors. This fall really is at the limit.
+These numbers are computed. Your falls may be a millimetre longer or shorter. In the second fall this decides whether the second tag fits! That is no fault of your scissors. This fall is at the limit.
 
 ## Compare {#sec:rsp-lab-compare}
 
-**The road.** NADH, Q, cytochrome *c*, water: four cards. Lactate, malate and succinate are foods. Lactate and malate stand *below* NADH on the ladder, though their electrons go to NADH. That is the climb that only a crowd of empty NAD⁺ makes possible (@ex:nad-malate). By the ladder alone they could fall to Q directly. So why do they not? Because the ladder says only what *may* happen. It needs a machine with the right pocket as well, and that is a *door*. Succinate has one, Complex II.
+**The road.** NADH, Q, cytochrome *c*, water: four cards. Lactate, malate and succinate are foods. Lactate and malate stand *below* NADH on the ladder, though their electrons go to NADH. That is the climb that only a crowd of empty NAD⁺ makes possible (@ex:nad-malate). By the ladder they could fall to Q directly. So why do they not? Because the ladder says only what *may* happen. It needs a machine with the right pocket as well, and that is a *door*. Succinate has one, Complex II.
 
 **The card $\ce{H2O2}$.** It lies just behind cytochrome *c*. Whoever stops there gets a fall of 1 cm, and no tag fits.
 

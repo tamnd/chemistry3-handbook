@@ -223,7 +223,7 @@ What is $\Delta G$ of a reaction that runs to and fro much faster than all other
 **The pair that hides its order.**
 
 - *(a)* The exchange is so fast that it is always at equilibrium. At equilibrium $\Delta G = 0$, so the difference of the real potentials is 0.
-- *(b)* The share follows from $E - E^{\circ\prime}$ (@eq:rsp-share). Both terms are the same for F and C, so the shares are the same at each moment.
+- *(b)* The share follows from $E - E^{\circ\prime}$, @eq:rsp-share. Both terms are the same for F and C, so the shares are the same at each moment.
 - *(c)* C at 50 percent means $E = E^{\circ\prime}$ of C. For F, $E - E^{\circ\prime} = -20$ mV. The share is $1/(1 + 10^{-20/61.5}) = 0.68$.
 - *(d)* No. You know who holds its electron more firmly. That is a place on the ladder and not a place on the road. In the exchange electrons run both ways, and the small surplus towards oxygen does not show in the shares. One needs other means: the structure, which shows who touches the next machine, or something that slows the exchange down.
 

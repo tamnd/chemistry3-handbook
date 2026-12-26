@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.84pt" height="217.69pt" viewBox="0 0 368.84 217.69">
 <!-- figure b2-10-two-membranes from figs/B2/b2-10-two-membranes.py, function draw; fig:rsp-two-membranes -->
-<metadata id="m3-figure">{"name": "b2-10-two-membranes", "source": "figs/B2/b2-10-two-membranes.py", "function": "draw", "labels": ["fig:rsp-two-membranes"], "sha256": "6a137c08b31cded85035b9bd59e456cd781264eb143cea9c8147abe68ee33d11", "kind": "drawing", "alt": "Left, a long brown body with a smooth outer line and an inner line that goes in many folds. The room in the inner line is named inside, the matrix, and the narrow room between the lines is named outside. Right, a piece of the inner membrane from the side: two rows of heads with machines between them, outside above and inside below."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-two-membranes", "source": "figs/B2/b2-10-two-membranes.py", "function": "draw", "labels": ["fig:rsp-two-membranes"], "sha256": "7c895e8b587dec94470252829962841b26a8ef0775101a923881539d60b2c9aa", "kind": "drawing", "alt": "Left, a long brown body with a smooth outer line and an inner line that goes in many folds. The room in the inner line is named inside, the matrix, and the narrow room between the lines is named outside. Right, a piece of the inner membrane from the side: two rows of heads with machines between them, outside above and inside below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -34,7 +34,7 @@ After this chapter you can:
 2. Which of these carry one electron at a time, and which two: NADH, a flavin, an iron-sulfur cluster, cytochrome c?
 3. A sheet of lipids separates two rooms of water. Can an H⁺ walk through it?
 
-In question 1 it is $2 \times 96.485 \times 1.14 = 220$ kJ/mol (@eq:nad-volts-to-kilojoules). In question 2 NADH takes two, a cluster and cytochrome c take one, and a flavin can do both (@sec:nad-flavin). In question 3 the answer is: hardly. The middle of a bilayer (@def:lip-bilayer) is oil, and a charge does not like oil. This chapter needs just such a wall, and so does the next one.
+In question 1 it is $2 \times 96.485 \times 1.14 = 220$ kJ/mol, @eq:nad-volts-to-kilojoules. In question 2 NADH takes two, a cluster and cytochrome *c* take one, and a flavin can do both (@sec:nad-flavin). In question 3 the answer is: hardly. The middle of a bilayer (@def:lip-bilayer) is oil, and a charge does not like oil. This chapter needs just such a wall, and so does the next one.
 
 ## Predict
 

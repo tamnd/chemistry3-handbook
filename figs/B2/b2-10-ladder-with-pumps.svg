@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-10-ladder-with-pumps from figs/B2/b2-10-ladder-with-pumps.py, function draw; fig:rsp-ladder -->
-<metadata id="m3-figure">{"name": "b2-10-ladder-with-pumps", "source": "figs/B2/b2-10-ladder-with-pumps.py", "function": "draw", "labels": ["fig:rsp-ladder"], "sha256": "02830a27615177caf974b806c71de78cd3c246e197895e5712b8e7aab6c98c25", "kind": "graph", "alt": "An upright scale of volts, minus 0.4 at the top. Four rungs go down to the right: NADH at minus 0.32, Q at plus 0.07, cytochrome c at plus 0.25 and oxygen at plus 0.82. On each fall stands a machine: Complex I with four orange plus signs, Complex III with four and Complex IV with two."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-ladder-with-pumps", "source": "figs/B2/b2-10-ladder-with-pumps.py", "function": "draw", "labels": ["fig:rsp-ladder"], "sha256": "ea6df6902d96c6ef3fca9b247672859698f74c82f52804443040004fc9c748ae", "kind": "graph", "alt": "An upright scale of volts, minus 0.4 at the top. Four rungs go down to the right: NADH at minus 0.32, Q at plus 0.07, cytochrome c at plus 0.25 and oxygen at plus 0.82. On each fall stands a machine: Complex I with four orange plus signs, Complex III with four and Complex IV with two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ Now you do what people did with the true chain. You get a table with six carrier
 
 ::: lab lab:rsp-who-stands-where (Who stands where?) {kind=data data=half-reactions,B2/invented-pulse}
 
-The table is **invented for this page**. A small program made it (@sec:rsp-notes-model). It has six carriers in a row, and an error of about one percent on each number, as a careful instrument would have. The numbers are the *loaded* share in percent.
+The table is **invented for this page**. A small program made it, and the notes describe the program. It has six carriers in a row, and an error of about one percent on each number, as a careful instrument would have. The numbers are the *loaded* share in percent.
 
 | Carrier | No oxygen | Just after a little oxygen | A little later | Steady run with much oxygen |
 | :-: | ---: | ---: | ---: | ---: |

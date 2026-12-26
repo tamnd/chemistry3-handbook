@@ -26,13 +26,13 @@ A fall of an electron must drive the change between 2 and 3. An electron is a ch
 
 ## Two ways to do it {#sec:rsp-two-ways}
 
-The chain has two quite different answers. @fig:rsp-two-ways has them side by side.
+The chain has two answers, and they have little in common. @fig:rsp-two-ways has them side by side.
 
 ::: figure fig:rsp-two-ways {fig=b2-10-two-ways-to-lift width=1}
 Left, a carrier takes H⁺ on one side and gives it away on the other. Right, a protein changes its shape around an H⁺.
 :::
 
-**A carrier brings it.** Remember what Q does. It takes two H⁺ with its two electrons, and it lets them go when it gives the electrons away (@eq:rsp-q). Now let one machine fill Q near the *inner* face of the wall, and let another machine empty $\ce{QH2}$ near the *outer* face. Then each round brings two H⁺ across, and no gate is needed. The whole art lies in the *places*.
+**A carrier brings it.** Remember what Q does. It takes two H⁺ with its two electrons, and it lets them go when it gives the electrons away, @eq:rsp-q. Now let one machine fill Q near the *inner* face of the wall, and let another machine empty $\ce{QH2}$ near the *outer* face. Then each round brings two H⁺ across, and no gate is needed. The whole art lies in the *places*.
 
 **A protein changes its shape.** Complex I and Complex IV do it in this way. In Complex I the electrons run down a long arm that stands in the inner room. The H⁺ go through the other arm, which lies in the wall.
 
@@ -42,7 +42,7 @@ The arm of Complex I that stands in the matrix, as a thread through 3480 amino a
 
 @fig:rsp-long-arm is measured, not invented [@kampjut2020]. From the flavin to the seventh cluster it is seven hops: 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2 Å. All of them are shorter than 14 Å, the limit for such a hop [@martinmatyushov2017]. There is an eighth cluster on the other side of the flavin, 11.8 Å away, and it is not on the road.
 
-And where is the worth of the fall set free? The clusters stand at about −250 mV, and only the last one stands at −150 mV. Then comes Q. So the large drop comes at the very end, when Q takes the electrons [@kampjut2022]. The pumping places lie in the wall, up to 200 Å away from there! Something must carry the push over this distance. Most groups think that the protein opens and closes, and that charges in a long row shift from one to the next. How this goes in detail is still debated.
+And where is the worth of the fall set free? The clusters stand at about −250 mV, and only the last one stands at −150 mV. Then comes Q. So the large drop comes at the end, when Q takes the electrons [@kampjut2022]. The pumping places lie in the wall, up to 200 Å away from there! Something must carry the push over this distance. Most groups think that the protein opens and closes, and that charges in a long row shift from one to the next. How this goes in detail is still debated.
 
 ::: remark rem:rsp-open-question (A place where the book has to stop)
 For Complex IV there are two proposals, and they have been argued about for 30 years. They differ in the way that the pumped H⁺ takes through the protein. A review of 2023 says that the matter is under serious debate [@shimada2023]. So we tell you what goes in and what comes out, for that is measured. We do not draw a mechanism as if it were known.
@@ -114,7 +114,7 @@ Complex III pays for two and delivers four. Is that a gift?
 Now each line can pay.
 :::
 
-Look at the last column. Complexes I and III work close to the balance. They could nearly run backwards, and Complex I really does it when somebody pushes hard enough [@kampjut2022]. Complex IV has 40 kJ/mol left. So it runs in one direction only, and it pulls the whole chain with it. If you were to build a chain, would you not put the waste at the end, too?
+Look at the last column. Complexes I and III work close to the balance. They could nearly run backwards, and Complex I does so when somebody pushes hard enough [@kampjut2022]. Complex IV has 40 kJ/mol left. So it runs in one direction only, and it pulls the whole chain with it. If you were to build a chain, would you not put the waste at the end, too?
 
 ::: example ex:rsp-ten-protons (What the wall keeps)
 How large a part of the worth of NADH is held in the ten H⁺? And how large is it for succinate?
@@ -129,7 +129,7 @@ One warning belongs here. The falls are standard values, and the 17.4 kJ are a v
 ::: check chk:rsp-pumps
 @fig:rsp-check-pumps shows four pumps that somebody has drawn.
 
-1. Which of them would really pump?
+1. Which of them would pump?
 2. What does the one with two open gates do?
 3. A pump works well, and the electrons stop. What should its gates do?
 :::

@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-four-stations. The four machines, the two carriers and the ways of the electrons."""
 
-from _b2_10 import BODY, ELECTRON, OXYGEN, Q, WATER, cyt, machine, page, rect, say, tint, tray, two, wall, water
+from _b2_10 import BODY, ELECTRON, OXYGEN, WATER, cyt, machine, page, rect, say, tint, tray, two, wall, water
 from chb.figlib import FULL, figure
 
 H = 3.2

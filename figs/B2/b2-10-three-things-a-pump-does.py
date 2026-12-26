@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-three-things. A pump is a lock with two gates."""
 
-from _b2_10 import PROTON, lock, page, proton, say, two, wall
+from _b2_10 import PROTON, lock, page, proton, say, wall
 from chb.figlib import FULL, figure
 
 H = 2.8

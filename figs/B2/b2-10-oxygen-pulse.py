@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-oxygen-pulse. A model: a little oxygen comes to four loaded carriers."""
 
-from _b2_10 import ELECTRON, GREY, IRON, NAD, OXYGEN, Q, SMALL, Plot, lines, oxygen, page, pulse, rect, say, tint
+from _b2_10 import ELECTRON, GREY, IRON, OXYGEN, SMALL, Plot, lines, page, pulse, rect, say, tint
 from chb.figlib import BACK, FULL, figure
 
 H = 3.2

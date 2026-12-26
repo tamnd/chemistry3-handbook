@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-two-membranes. A mitochondrion, cut open, and a piece of its inner membrane."""
 
-from _b2_10 import LABEL, card, folds, lines, machine, mitochondrion, page, say, two, wall
+from _b2_10 import LABEL, card, lines, machine, mitochondrion, page, say, wall
 from chb.figlib import BACK, FULL, figure
 
 H = 3.1

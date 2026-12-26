@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-q-takes-two. The working end of ubiquinone, empty and full."""
 
-from _b2_10 import Q, electron, mol, page, proton, rest, say, tray
+from _b2_10 import electron, mol, page, proton, rest, say, tray
 from chb.figlib import FULL, figure
 
 H = 2.7

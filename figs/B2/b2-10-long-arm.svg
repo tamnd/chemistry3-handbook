@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-10-long-arm from figs/B2/b2-10-long-arm.py, function draw; fig:rsp-long-arm -->
-<metadata id="m3-figure">{"name": "b2-10-long-arm", "source": "figs/B2/b2-10-long-arm.py", "function": "draw", "labels": ["fig:rsp-long-arm"], "sha256": "f6ca565e9489593590f46389bf6a4c0a1f0badf514d2ad14c3d762e973844521", "kind": "structure", "alt": "A grey thread makes a cloud that is longer than it is high. In it a row of groups runs from the left to the lower right: the flavin and then seven orange clusters, joined by blue lines with the numbers 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2. One pale cluster stands aside behind the flavin, with the number 11.8."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-long-arm", "source": "figs/B2/b2-10-long-arm.py", "function": "draw", "labels": ["fig:rsp-long-arm"], "sha256": "cb5b8000a2cca69567b244aa6d958b322dcaf1f14f96ebb71f455c4762a2d39e", "kind": "structure", "alt": "A grey thread makes a cloud that is longer than it is high. In it a row of groups runs from the left to the lower right: the flavin and then seven orange clusters, joined by blue lines with the numbers 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2. One pale cluster stands aside behind the flavin, with the number 11.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

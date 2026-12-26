@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-10-summary-chain from figs/B2/b2-10-summary-chain.py, function draw; fig:rsp-summary -->
-<metadata id="m3-figure">{"name": "b2-10-summary-chain", "source": "figs/B2/b2-10-summary-chain.py", "function": "draw", "labels": ["fig:rsp-summary"], "sha256": "057017a64b0a69518269a56e816f915c07716b2ef968cb8ac74f89856f0b064e", "kind": "drawing", "alt": "A wall with outside above and inside below. Complex I, III and IV stand in it, and blue arrows lead from NADH over them and over the two swimming carriers, Q in the oil and cytochrome c on the outer face, to oxygen, which becomes water. Four, four and two orange hydrogen ions stand outside above the three machines. Below, a line gives the three falls: 0.39, 0.18 and 0.57 volts."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-summary-chain", "source": "figs/B2/b2-10-summary-chain.py", "function": "draw", "labels": ["fig:rsp-summary"], "sha256": "e89e515067037c88f1f45bbb8ceae7b283d0f04715f313aa4a664e690cd9006d", "kind": "drawing", "alt": "A wall with outside above and inside below. Complex I, III and IV stand in it, and blue arrows lead from NADH over them and over the two swimming carriers, Q in the oil and cytochrome c on the outer face, to oxygen, which becomes water. Four, four and two orange hydrogen ions stand outside above the three machines. Below, a line gives the three falls: 0.39, 0.18 and 0.57 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

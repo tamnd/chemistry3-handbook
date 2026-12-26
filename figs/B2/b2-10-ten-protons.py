@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-ten-protons. The protons for one pair of electrons, counted in two ways."""
 
-from _b2_10 import CHARGES, LIFTED, cross, page, proton, say, wall
+from _b2_10 import CHARGES, LIFTED, page, proton, say
 from chb.figlib import FULL, figure
 
 H = 2.6

@@ -1,6 +1,6 @@
 """B2, Chapter 10, fig:rsp-two-ways. A carrier that takes its protons along, and a pump of protein."""
 
-from _b2_10 import BODY, ELECTRON, PROTON, SMALL, bend, electron, machine, page, proton, rect, say, tray, two, wall
+from _b2_10 import BODY, ELECTRON, PROTON, SMALL, bend, electron, machine, page, proton, rect, say, tray, wall
 from chb.figlib import FULL, figure
 
 H = 3.0

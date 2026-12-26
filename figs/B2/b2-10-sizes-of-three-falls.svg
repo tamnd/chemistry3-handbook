@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-10-sizes-of-three-falls from figs/B2/b2-10-sizes-of-three-falls.py, function draw; fig:rsp-three-falls -->
-<metadata id="m3-figure">{"name": "b2-10-sizes-of-three-falls", "source": "figs/B2/b2-10-sizes-of-three-falls.py", "function": "draw", "labels": ["fig:rsp-three-falls"], "sha256": "44a704a077b3e211e8218f309975b6ea0c360b6e5a789ead0f77a8515baf243f", "kind": "graph", "alt": "Four bars in kilojoules per mole. Complex I from NADH to Q, 75.3. Complex III from Q to cytochrome c, 34.7. Complex IV from cytochrome c to oxygen, 110.0. Beside them, paler, Complex II from succinate to Q, 7.7."}</metadata>
+<metadata id="m3-figure">{"name": "b2-10-sizes-of-three-falls", "source": "figs/B2/b2-10-sizes-of-three-falls.py", "function": "draw", "labels": ["fig:rsp-three-falls"], "sha256": "6aad21628faafa5701d9472bcf3d94b6463401463300c70dfefaf9c146668cfa", "kind": "graph", "alt": "Four bars in kilojoules per mole. Complex I from NADH to Q, 75.3. Complex III from Q to cytochrome c, 34.7. Complex IV from cytochrome c to oxygen, 110.0. Beside them, paler, Complex II from succinate to Q, 7.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
