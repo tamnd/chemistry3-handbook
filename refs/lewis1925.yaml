@@ -1,0 +1,14 @@
+key: lewis1925
+type: article
+authors: [Gilbert N. Lewis]
+title: "A New Principle of Equilibrium"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 11
+number: 3
+year: 1925
+pages: 179-183
+doi: 10.1073/pnas.11.3.179
+open: true
+note: "Only the title was read. What the paper says is taken from the article on microscopic reversibility in Wikipedia."
+uses:
+  O3/01: "The general form of the principle of the way back, by its title."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-04-summary-three-limits from figs/M1/m1-04-summary-three-limits.py, function limits; fig:stg-summary-three-limits -->
-<metadata id="m3-figure">{"name": "m1-04-summary-three-limits", "source": "figs/M1/m1-04-summary-three-limits.py", "function": "limits", "labels": ["fig:stg-summary-three-limits"], "sha256": "df332f6ee805837caa5fcd0aab004e4e2789639dd49721b821a32461f50f84b9", "kind": "graph", "alt": "The free ends in percent from 100 to 0.1 against the time from 0.1 to 1000, both in factors of ten. One curve falls without a limit. The second one follows it and stops near 1 percent: the slip. The third one stops at 10 percent: the water."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-summary-three-limits", "source": "figs/M1/m1-04-summary-three-limits.py", "function": "limits", "labels": ["fig:stg-summary-three-limits"], "sha256": "424f71fad76cdadeadb5c99e2ed880b25a1e1166e596e98ac738428cb84fe78b", "kind": "graph", "alt": "The free ends in percent from 100 to 0.1 against the time from 0.1 to 1000, both in factors of ten. One curve falls without a limit. The second one follows it and stops near 1 percent: the slip. The third one stops at 10 percent: the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

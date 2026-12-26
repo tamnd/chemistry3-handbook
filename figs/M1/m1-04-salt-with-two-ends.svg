@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure m1-04-salt-with-two-ends from figs/M1/m1-04-salt-with-two-ends.py, function salt; fig:stg-salt-with-two-ends -->
-<metadata id="m3-figure">{"name": "m1-04-salt-with-two-ends", "source": "figs/M1/m1-04-salt-with-two-ends.py", "function": "salt", "labels": ["fig:stg-salt-with-two-ends"], "sha256": "1106e9b9234a031cbc9f1cb5a1e6fce510efefbd471f57cece3bb08c74ffe832", "kind": "structure", "alt": "Left: the ion of hexanedioic acid, a chain of six carbon atoms with a negative oxygen atom at each end. Right: the ion of hexane-1,6-diamine, a chain of six carbon atoms with a positive NH3 group at each end. Under them: two minus and two plus."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-salt-with-two-ends", "source": "figs/M1/m1-04-salt-with-two-ends.py", "function": "salt", "labels": ["fig:stg-salt-with-two-ends"], "sha256": "6aea6faa674165953e3a96f44025fc684735f2abdd1c7bc7c16a939262fa2da6", "kind": "structure", "alt": "Left: the ion of hexanedioic acid, a chain of six carbon atoms with a negative oxygen atom at each end. Right: the ion of hexane-1,6-diamine, a chain of six carbon atoms with a positive NH3 group at each end. Under them: two minus and two plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

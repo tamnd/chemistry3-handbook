@@ -1,7 +1,7 @@
 ---
 title: Một cú đẩy nhỏ
 source: content/P4-chemical-kinetics/13-faster-than-mixing/02-a-small-push.md
-source_hash: 9ed0a56d
+source_hash: 7c98bdd3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mọi phương pháp cho đến giờ đều bắt đầu với hai chất lỏn
 
 ## Đang nghỉ, rồi không nghỉ nữa {#sec:jum-at-rest}
 
-Ở trạng thái cân bằng, một hỗn hợp trông như đã chết, mà không phải thế. A và B gặp nhau rồi thành C, và cũng ngần ấy C rã ra (@def:far-equilibrium trong P2). Tính chung thì không có gì thay đổi. Bây giờ hãy thay đổi điều kiện một cách đột ngột, chỉ một chút: ấm hơn một tí, áp suất cao hơn một tí. Hai tốc độ thay đổi khác nhau. Các lượng cũ không còn khớp nữa, và có một *trạng thái nghỉ mới*, ở gần trạng thái cũ. Hỗn hợp tự nó đi về phía ấy.
+Ở trạng thái cân bằng, một hỗn hợp trông như đã chết, mà không phải thế. A và B gặp nhau rồi thành C, và cũng ngần ấy C rã ra (@def:far-equilibrium). Tính chung thì không có gì thay đổi. Bây giờ hãy thay đổi điều kiện một cách đột ngột, chỉ một chút: ấm hơn một tí, áp suất cao hơn một tí. Hai tốc độ thay đổi khác nhau. Các lượng cũ không còn khớp nữa, và có một *trạng thái nghỉ mới*, ở gần trạng thái cũ. Hỗn hợp tự nó đi về phía ấy.
 
 ::: figure fig:jum-push-and-watch {fig=p4-13-push-and-watch width=1}
 Đang nghỉ, một cú đẩy, và một trạng thái nghỉ mới. Phản ứng bắt đầu ở mọi nơi cùng một lúc, vì mọi thứ đã được trộn sẵn. Không ai rót gì, và cú đẩy có thể nhanh như một chớp sáng. Hình vẽ minh hoạ.
@@ -69,7 +69,7 @@ $$ \frac{1}{\tau} = k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}, $$
 trong đó các nồng độ là nồng độ ở trạng thái nghỉ mới. Các hằng số $k_1$ và $k_{-1}$ là các hằng số *sau* cú đẩy, tức là ở nhiệt độ mới hoặc áp suất mới. Vậy $1/\tau$ vẽ theo $[\mathrm{A}] + [\mathrm{B}]$ là một đường thẳng. Độ dốc của nó là $k_1$, và nó bắt đầu ở $k_{-1}$.
 :::
 
-Cả hai chiều, thuận và nghịch, đều nằm trong một thời gian đo được. Lúc đầu nhiều người thấy điều này lạ. Nhưng cả hai cùng kéo về một phía: A nhiều hơn lúc nghỉ thì gặp nhau nhiều hơn, còn C ít hơn lúc nghỉ thì rã ra ít hơn. *Cả hai cùng giúp khép khoảng cách lại, nên các hằng số của chúng cộng vào nhau.* Bạn đã biết điều này từ @der:req-return trong F1, nơi một hỗn hợp $\ce{A <=> B}$ trở về với $k_1 + k_{-1}$.
+Cả hai chiều, thuận và nghịch, đều nằm trong một thời gian đo được. Lúc đầu nhiều người thấy điều này lạ. Nhưng cả hai cùng kéo về một phía: A nhiều hơn lúc nghỉ thì gặp nhau nhiều hơn, còn C ít hơn lúc nghỉ thì rã ra ít hơn. *Cả hai cùng giúp khép khoảng cách lại, nên các hằng số của chúng cộng vào nhau.* Bạn đã biết điều này từ @der:req-return, nơi một hỗn hợp $\ce{A <=> B}$ trở về với $k_1 + k_{-1}$.
 
 ::: figure fig:jum-relaxation-line {fig=p4-13-relaxation-line width=1}
 $1/\tau$ theo tổng của A và B lúc nghỉ, cho ví dụ bên dưới. Độ dốc cho chiều thuận. Tung độ gốc cho chiều nghịch. Ba điểm này là tự đặt ra.

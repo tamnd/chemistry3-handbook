@@ -1,0 +1,13 @@
+key: singleton1995
+type: article
+authors: [Daniel A. Singleton, Allen A. Thomas]
+title: "High-Precision Simultaneous Determination of Multiple Small Kinetic Isotope Effects at Natural Abundance"
+journal: "Journal of the American Chemical Society"
+volume: 117
+year: 1995
+pages: "9357-9358"
+doi: 10.1021/ja00141a030
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/08: "For the history note: carbon-13 without marking. Only the title."

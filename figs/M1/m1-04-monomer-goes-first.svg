@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure m1-04-monomer-goes-first from figs/M1/m1-04-monomer-goes-first.py, function first; fig:stg-monomer-goes-first -->
-<metadata id="m3-figure">{"name": "m1-04-monomer-goes-first", "source": "figs/M1/m1-04-monomer-goes-first.py", "function": "first", "labels": ["fig:stg-monomer-goes-first"], "sha256": "fb689653792b33c2219c6695f63bd44bef01e718bc051fa18b6d347c99864ec1", "kind": "graph", "alt": "Two graphs with the same axis, the conversion from 0 to 100 percent. Left: the share of the units that are single molecules falls from 100 percent to 25 percent at half conversion and to 1 percent at 90 percent. Right: the mean length stays near the bottom, is 2 units at half conversion and 10 at 90 percent, and then turns up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-monomer-goes-first", "source": "figs/M1/m1-04-monomer-goes-first.py", "function": "first", "labels": ["fig:stg-monomer-goes-first"], "sha256": "90531f6516b5092f782fe42e17b75a32ef9838ecc5e280b510a8fc3eac7b2718", "kind": "graph", "alt": "Two graphs with the same axis, the conversion from 0 to 100 percent. Left: the share of the units that are single molecules falls from 100 percent to 25 percent at half conversion and to 1 percent at 90 percent. Right: the mean length stays near the bottom, is 2 units at half conversion and 10 at 90 percent, and then turns up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

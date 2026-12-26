@@ -1,0 +1,16 @@
+key: cardinale2020
+type: article
+authors: [Jean A. Cardinale, Dina L. Newman, L. Kate Wright]
+title: "An online interactive video vignette that helps students learn key concepts of fermentation and respiration"
+journal: "Journal of Microbiology & Biology Education"
+volume: 21
+number: 2
+year: 2020
+pages: "21.2.59"
+doi: 10.1128/jmbe.v21i2.1895
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7452716/
+accessed: 2026-12-26
+open: true
+note: "Read in parts: the results of the tests before and after the lesson. 194 students did both tests."
+uses:
+  B2/06: "How many students knew which way gives more ATP, before and after a lesson."

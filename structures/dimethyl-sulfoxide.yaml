@@ -1,0 +1,25 @@
+id: dimethyl-sulfoxide
+name: dimethyl sulfoxide
+formula: C2H6OS
+charge: 0
+smiles: "CS(=O)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.831, 1.342, -0.146]
+    - [0.182, 0, 0.521]
+    - [1.481, 0, -0.228]
+    - [-0.831, -1.342, -0.146]
+    - [-0.366, 2.294, 0.118]
+    - [-0.892, 1.258, -1.234]
+    - [-1.832, 1.295, 0.29]
+    - [-1.832, -1.295, 0.29]
+    - [-0.892, -1.258, -1.234]
+    - [-0.366, -2.294, 0.118]

@@ -9,3 +9,4 @@ open: true
 note: "The page has several measurements. The papers were not opened."
 uses:
   B2/01: "The heat of burning of liquid ethanol, 1367.6 kJ/mol with an uncertainty of 0.3, from Chao and Rossini, 1965."
+  B2/06: "The heat of combustion and the entropy of the liquid, for the energy that is left in ethanol."

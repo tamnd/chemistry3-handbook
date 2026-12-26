@@ -1,0 +1,90 @@
+# F6, chapter 14. Five people of the volume at four doors. The marks are those of the still picture figs/F6/f6-14-where-the-name-falls-out.py.
+# The sources of each line stand in the text of the chapter, Sections 1 to 3 and the exercises.
+inputs:
+  - key: person
+    label: {en: "Person", vi: "Người"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: door
+    label: {en: "Go to door", vi: "Đi tới cửa"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: full
+    label: {en: "Doors passed", vi: "Số cửa đã qua"}
+    digits: 0
+  - key: part
+    label: {en: "Doors passed only sometimes, or late", vi: "Số cửa khi qua khi không, hoặc muộn"}
+    digits: 0
+  - key: gone
+    label: {en: "Doors where the name is missing", vi: "Số cửa thiếu tên"}
+    digits: 0
+say:
+  p1d1:
+    en: "Boyle was called away, and he left directions with the Laborant. The work was done."
+    vi: "Boyle bị gọi đi, và ông để lại lời dặn cho người phụ việc. Công việc đã được làm."
+  p1d2:
+    en: "In the book of 1673 stands the job, the Laborant. No name is printed."
+    vi: "Trong cuốn sách năm 1673 chỉ có tên nghề là người phụ việc. Không có tên người."
+  p1d3:
+    en: "Nobody can copy a name that was never printed."
+    vi: "Không ai chép lại được một cái tên chưa từng được in."
+  p2d1:
+    en: "She does her experiments and thinks about what happens in burning."
+    vi: "Bà làm thí nghiệm và suy nghĩ về điều xảy ra khi cháy."
+  p2d2:
+    en: "Her book comes out in 1794, and her name stands on it: Mrs Fulhame."
+    vi: "Sách của bà ra đời năm 1794, và trên đó có tên bà: Mrs Fulhame."
+  p2d3:
+    en: "In 1810 an editor prints her book again. He writes that the lectures on chemistry do not have her ideas."
+    vi: "Năm 1810 một người biên tập in lại sách của bà. Ông viết rằng các bài giảng hóa học không có ý tưởng của bà."
+  p3d1:
+    en: "At home she builds a trough with a strip that slides. No university takes her as a student."
+    vi: "Ở nhà, bà làm một cái máng có thanh trượt. Không trường đại học nào nhận bà vào học."
+  p3d2:
+    en: "Lord Rayleigh sends her letter to Nature, and in 1891 it stands there under her name."
+    vi: "Lord Rayleigh gửi thư của bà cho tạp chí Nature, và năm 1891 thư được in với tên bà."
+  p3d3:
+    en: "Troughs with a sliding strip are called today after Langmuir and Blodgett. You find her name if you look for it."
+    vi: "Ngày nay loại máng có thanh trượt mang tên Langmuir và Blodgett. Nếu tìm thì bạn sẽ thấy tên bà."
+  p4d1:
+    en: "In Vienna she weighs lead from a uranium ore, together with Otto Hönigschmid."
+    vi: "Ở Vienna, bà cùng Otto Hönigschmid cân chì lấy từ quặng urani."
+  p4d2:
+    en: "Both names stand at the head of the paper of 1914."
+    vi: "Cả hai tên đều có ở đầu bài báo năm 1914."
+  p4d3:
+    en: "Richards leaves her out of his lecture. Soddy names her in his."
+    vi: "Richards bỏ sót tên bà trong bài giảng của mình. Soddy thì nêu tên bà."
+  p5d1:
+    en: "By early 1916 she has made the oil into something that a doctor can inject."
+    vi: "Đầu năm 1916, bà đã làm cho thứ dầu ấy trở thành dạng mà bác sĩ có thể tiêm."
+  p5d2:
+    en: "She dies on the last day of 1916. She could not print her work on the oil any more."
+    vi: "Bà mất vào ngày cuối cùng của năm 1916. Bà không còn kịp in công trình về thứ dầu ấy."
+  p5d3:
+    en: "Dean's papers do not name her. Hollmann does, once, in 1922."
+    vi: "Các bài báo của Dean không nêu tên bà. Hollmann thì có, một lần, năm 1922."
+  book:
+    en: "The last door is your schoolbook. Look, and write down what you find."
+    vi: "Cánh cửa cuối là cuốn sách giáo khoa của bạn. Hãy xem và ghi lại điều bạn thấy."
+# Counted by hand from the table in the still picture.
+checks:
+  - in: {person: 1, door: 1}
+    out: {full: 1, part: 0, gone: 0, say: p1d1}
+  - in: {person: 1, door: 3}
+    out: {full: 1, part: 0, gone: 2, say: p1d3}
+  - in: {person: 2, door: 3}
+    out: {full: 2, part: 1, gone: 0, say: p2d3}
+  - in: {person: 3, door: 2}
+    out: {full: 2, part: 0, gone: 0, say: p3d2}
+  - in: {person: 4, door: 4}
+    out: {full: 2, part: 1, gone: 0, say: book}
+  - in: {person: 5, door: 2}
+    out: {full: 1, part: 0, gone: 1, say: p5d2}
+  - in: {person: 5, door: 4}
+    out: {full: 1, part: 1, gone: 1, say: book}

@@ -1,0 +1,12 @@
+key: pdb193l
+type: dataset
+authors: [M. C. Vaney, S. Maignan, M. Ries-Kautt, A. Ducruix]
+title: "193L: The 1.33 A structure of tetragonal hen egg white lysozyme"
+publisher: Protein Data Bank
+year: 1995
+url: https://www.rcsb.org/structure/193L
+accessed: 2026-12-25
+open: true
+note: "The paper is Acta Crystallogr. D 52 (1996) 505 and was not read. The places are from the file. CC0."
+uses:
+  O3/12: "The empty pocket of lysozyme with Glu 35 and Asp 52."

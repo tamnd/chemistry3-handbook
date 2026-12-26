@@ -1,7 +1,7 @@
 ---
 title: Cả phân tử
 source: content/S14-bonding-and-structure/05-unequal-sharing/04-the-whole-molecule.md
-source_hash: e2b225b3
+source_hash: 687ef808
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Hai phân tử gãy khúc. Các mũi tên mảnh thuộc về các liên kết, 
 :::
 
 ::: informal (Trong sách này chúng tôi nói)
-*[Phân tử phân cực]{.idx}* là phân tử có một đầu dương và một đầu âm. *[Moment lưỡng cực]{.idx}* của nó cho biết hai đầu ấy mạnh đến đâu. Định nghĩa theo điện tích và khoảng cách nằm ở @def:sha-dipole của tập P1.
+*[Phân tử phân cực]{.idx}* là phân tử có một đầu dương và một đầu âm. *[Moment lưỡng cực]{.idx}* của nó cho biết hai đầu ấy mạnh đến đâu. Định nghĩa theo điện tích và khoảng cách nằm ở @def:sha-dipole.
 :::
 
 Vì sao một phân tử thẳng còn phân tử kia gãy khúc? Công thức Lewis của $\ce{SO2}$ có một cặp riêng ở nguyên tử giữa, còn của $\ce{CO2}$ thì không. Ở Chương 6, bạn học cách tìm hình dạng từ điều đó. Ở đây ta lấy các hình dạng đo được.

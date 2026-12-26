@@ -35,7 +35,7 @@ After this chapter you can:
 
 1. How many moles are 5.00 g of sodium chloride, with $M = \qty{58.44}{g/mol}$?
 2. A solution has 0.0250 mol in 200 mL. What is its concentration?
-3. 10.0 mL of a solution with 0.50 mol/L are filled up with water to 200 mL. What is the new concentration? If you have to guess, go back to @sec:sol-the-count-stays of P2 first.
+3. 10.0 mL of a solution with 0.50 mol/L are filled up with water to 200 mL. What is the new concentration? If you have to guess, go back to @sec:sol-the-count-stays first.
 4. A round tube is 12 mm wide inside. How large is the area of its opening, in cm²?
 
 The answers are 0.0856 mol; 0.125 mol/L; 0.025 mol/L; and $\pi \times 0.60^2 = 1.13$ cm².

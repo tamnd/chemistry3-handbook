@@ -1,1 +1,0 @@
-- Added: F5 Chapter 8, "Many Reactions", in Vietnamese, with its figures and the words of networks of reactions in the glossary.

@@ -1,3 +1,0 @@
-- Added: the frame of volume A3, Instrumental Analysis (`status: draft`), with 55 new concepts, its signs, conventions and quantities, 46 Vietnamese terms that are choices of this project and that no person has checked, the page of the kit and the rules, and the shared helpers for its figures with a program that works out the numbers of the plan again.
-- Safety: The kit page of volume A3 has rules for light (never the sun, a laser or a bare lamp), for cups beside a phone and for small parts, and a material row for counters of thick card. No person has reviewed them, and no person has done one of the labs.
-- Fixed: The plan of volume A3 names the excited atoms of its flame table as atoms for one atom in the ground level, and it gives the zinc line as 213.856 nm.

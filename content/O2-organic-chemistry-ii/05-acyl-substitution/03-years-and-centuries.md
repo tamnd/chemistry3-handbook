@@ -35,7 +35,7 @@ And the tablet? Aspirin is not in the table, but its cousin is. Phenyl acetate h
 
 *The half-life.* At a fixed pH the reaction is of the first order (@def:fas-half-life):
 
-$$ t_{1/2} = \frac{\ln 2}{k_\mathrm{h}} = \frac{0.693}{\qty{1.1e-8}{1/s}} = \qty{6.3e7}{s} $$
+$$ t_{1/2} = \frac{\ln 2}{k_\mathrm{h}} = \frac{\qty{0.693}{}}{\qty{1.1e-8}{1/s}} = \qty{6.3e7}{s} $$
 
 A year has \qty{3.16e7}{s}. So this is 2.0 years.
 

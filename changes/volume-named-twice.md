@@ -1,0 +1,1 @@
+- Fixed: a reference to another volume named the volume twice, as in "F2, Section 11.1 in volume F2". 208 references now name it once, in English and in Vietnamese.

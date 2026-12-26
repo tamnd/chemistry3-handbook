@@ -1,0 +1,42 @@
+# O3, chapter 10. Nine measured mixtures of water and ethanol as partners of the cation with E = -4.72. N and s of each mixture are in data/O3/mayr-numbers, the half-life is
+# ln 2 / 10^(s (N - 4.72)). Between the nine there is no number, so the slider has nine places. The still picture is figs/O3/o3-10-water-share-slider.py.
+inputs:
+  - key: mix
+    label: {en: "Liquid, from water to ethanol", vi: "Chất lỏng, từ nước đến ethanol"}
+    min: 1
+    max: 9
+    step: 1
+    start: 7
+readout:
+  - key: n
+    label: {en: "N of the liquid", vi: "N của chất lỏng"}
+    digits: 2
+  - key: s
+    label: {en: "Slope s of the liquid", vi: "Hệ số s của chất lỏng"}
+    digits: 2
+  - key: life
+    label: {en: "Half-life of the cation", vi: "Thời gian bán huỷ của cation"}
+    unit: "ms"
+    digits: 1
+say:
+  water:
+    en: "Pure water. The oxygen atoms are busy with their neighbours, and the cation lives longest here."
+    vi: "Nước nguyên chất. Các nguyên tử oxygen đang bận với hàng xóm, và cation sống lâu nhất ở đây."
+  mixed:
+    en: "A mixture. Each step towards ethanol makes the liquid a quicker partner for this cation."
+    vi: "Một hỗn hợp. Mỗi bước về phía ethanol làm chất lỏng phản ứng nhanh hơn với cation này."
+  ethanol:
+    en: "Ethanol without water. It takes the cation about a hundred times as fast as water does."
+    vi: "Ethanol không có nước. Nó bắt cation nhanh gấp khoảng một trăm lần so với nước."
+# By hand for water: 0.89 x 0.48 = 0.4272, k = 2.674 1/s, and 693.1/2.674 = 259 ms. For ethanol 0.90 x 2.72 = 2.448, k = 280.5 1/s, 2.47 ms.
+checks:
+  - in: {mix: 1}
+    out: {n: 5.2, s: 0.89, life: 259.1943085995062, say: water}
+  - in: {mix: 3}
+    out: {n: 5.54, s: 0.94, life: 117.49664367646933, say: mixed}
+  - in: {mix: 5}
+    out: {n: 5.96, s: 0.89, life: 54.604126115264734, say: mixed}
+  - in: {mix: 7}
+    out: {n: 6.68, s: 0.85, life: 14.95634453573156, say: mixed}
+  - in: {mix: 9}
+    out: {n: 7.44, s: 0.9, life: 2.4707309814179754, say: ethanol}

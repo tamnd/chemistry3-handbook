@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m1-04-opening-lump-or-thread from figs/M1/m1-04-opening-lump-or-thread.py, function lump; fig:stg-opening-lump-or-thread -->
-<metadata id="m3-figure">{"name": "m1-04-opening-lump-or-thread", "source": "figs/M1/m1-04-opening-lump-or-thread.py", "function": "lump", "labels": ["fig:stg-opening-lump-or-thread"], "sha256": "1268c3f3026b79fc541083575fae7ef6f573a40ab18bfe2d5a57353ede9bf109", "kind": "particles", "alt": "Two panels with bent lines. Left: 95 of 100 ends have joined, and there are fifty short lines. Below, a thread that is pulled from a lump has broken. Right: 99.5 of 100 ends have joined, and there are five long lines that fill the same space. Below, the thread holds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-opening-lump-or-thread", "source": "figs/M1/m1-04-opening-lump-or-thread.py", "function": "lump", "labels": ["fig:stg-opening-lump-or-thread"], "sha256": "e93636ef21ce6dd237e8c929bf4082e060a0a6b0012edff4b96272efc14cab44", "kind": "particles", "alt": "Two panels with bent lines. Left: 95 of 100 ends have joined, and there are fifty short lines. Below, a thread that is pulled from a lump has broken. Right: 99.5 of 100 ends have joined, and there are five long lines that fill the same space. Below, the thread holds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

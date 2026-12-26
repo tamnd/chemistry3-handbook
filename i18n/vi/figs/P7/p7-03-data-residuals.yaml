@@ -1,0 +1,7 @@
+"molality, mol/kg": "nồng độ molan, mol/kg"
+"error, percent": "chỗ sai, phần trăm"
+"$\\mathrm{HCl}$, 0.60 nm": "$\\mathrm{HCl}$, 0,60 nm"
+"$\\mathrm{NaCl}$, 0.47 nm": "$\\mathrm{NaCl}$, 0,47 nm"
+"$\\mathrm{KNO_3}$, 0.20 nm": "$\\mathrm{KNO_3}$, 0,20 nm"
+"1 percent": "1 phần trăm"
+"Errors in percent against the molality from 0.001 to 1, powers of ten. All three salts lie in the grey band from -1 to 1 up to 0.1. Then hydrochloric acid leaves it downwards at 0.15, potassium nitrate upwards at 0.22 and sodium chloride downwards at 0.39.": "Chỗ sai tính bằng phần trăm theo nồng độ molan từ 0,001 đến 1, thang luỹ thừa của mười. Đến 0,1 cả ba muối nằm trong dải xám từ −1 đến 1. Sau đó hydrochloric acid rời dải về phía dưới ở 0,15, potassium nitrate về phía trên ở 0,22 và sodium chloride về phía dưới ở 0,39."

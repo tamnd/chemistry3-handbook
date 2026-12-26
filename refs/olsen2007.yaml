@@ -1,0 +1,14 @@
+key: olsen2007
+type: article
+authors: [Geary W. Olsen, Jean M. Burris, David J. Ehresman, John W. Froehlich, Andrew M. Seacat, John L. Butenhoff, Larry R. Zobel]
+title: "Half-Life of Serum Elimination of Perfluorooctanesulfonate, Perfluorohexanesulfonate, and Perfluorooctanoate in Retired Fluorochemical Production Workers"
+journal: "Environmental Health Perspectives"
+volume: 115
+number: 9
+year: 2007
+pages: "1298-1305"
+doi: 10.1289/ehp.10009
+open: true
+note: "Read in full at PubMed Central, public domain. Table 1 has 26 persons; the numbers are in data/E2/pfas-half-lives."
+uses:
+  E2/11: "The half-lives of three PFAS in 26 retired workers, person by person."

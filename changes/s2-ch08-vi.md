@@ -1,1 +1,0 @@
-- Added: Chapter 8 of S2, "Six Arms", in Vietnamese, with the Vietnamese labels of 16 figures.

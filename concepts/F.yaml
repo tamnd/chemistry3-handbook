@@ -1714,12 +1714,12 @@
 - id: credit
   term:
     en: credit
-  home: F6/14-who-is-missing
+  home: F6/14-who-is-missing/01-how-a-name-falls-out
   prerequisites: [priority]
 - id: survival-of-sources
   term:
     en: survival of sources
-  home: F6/14-who-is-missing
+  home: F6/14-who-is-missing/04-the-archive-is-not-the-world
   prerequisites: [primary-source]
 - id: symmetry-operation
   term:

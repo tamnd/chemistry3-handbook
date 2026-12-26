@@ -1,7 +1,7 @@
 ---
 title: Hai dòng chảy
 source: content/S14-bonding-and-structure/05-unequal-sharing/05-a-balloon-and-two-streams.md
-source_hash: 14c9553b
+source_hash: 55402628
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Bạn làm bài này cùng một người lớn. Người lớn bơm bóng, ch�
 - **Tránh xa đồ điện.** Ổ cắm, bộ sạc, điện thoại và máy tính không ở trên bàn này và cũng không ở dưới bàn.
 - **Không phải đồ ăn.** Hãy ghi "đồ thí nghiệm, không phải đồ ăn" lên cả hai cốc và lên cái chậu. Không thứ gì trong đó quay lại bếp, và không ai nếm gì cả.
 - **Nếu có chuyện không ổn:** khi một người không thở được hoặc khó thở, hãy gọi số cấp cứu của nước bạn ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Khi một mảnh cao su bắn vào mắt, hãy nhờ y tế giúp. Khi dầu vào mắt, hãy rửa mắt bằng nước sạch. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
-- **Vứt bỏ:** người lớn bỏ mọi quả bóng và mọi mảnh bóng vào thùng rác có nắp. Dầu trong chậu được đổ vào một cái lọ cũ có nắp, và cái lọ đã đậy kín cũng vào thùng rác ấy. Giấy dính dầu chất thành đống có thể tự nóng lên (@sec:air-heap trong tập F2). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi, buộc kín, rồi bỏ vào thùng rác ở xa mọi thứ nóng. Không đổ dầu vào bồn rửa. Nước thì đổ vào bồn rửa.
+- **Vứt bỏ:** người lớn bỏ mọi quả bóng và mọi mảnh bóng vào thùng rác có nắp. Dầu trong chậu được đổ vào một cái lọ cũ có nắp, và cái lọ đã đậy kín cũng vào thùng rác ấy. Giấy dính dầu chất thành đống có thể tự nóng lên (@sec:air-heap). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào túi, buộc kín, rồi bỏ vào thùng rác ở xa mọi thứ nóng. Không đổ dầu vào bồn rửa. Nước thì đổ vào bồn rửa.
 
 :::
 

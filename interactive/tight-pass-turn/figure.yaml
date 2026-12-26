@@ -1,0 +1,39 @@
+# O3, chapter 6. The pass of hydroxide with bromomethane, turned by hand. The half bonds have the lengths of the rule in O1, chapter 8: 1.43 + 0.6 ln 2 and
+# 1.94 + 0.6 ln 2 angstroms. It is a rule for a picture and not a measurement. The still picture is figs/O3/o3-06-tight-pass-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Between your eye and the line of the half bonds", vi: "Giữa hướng nhìn và đường thẳng của hai nửa liên kết"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "You look from the side. Oxygen, carbon and bromine stand in one line, and the three hydrogen atoms fill the room between."
+    vi: "Bạn nhìn từ bên cạnh. Oxygen, carbon và bromine thẳng hàng, còn ba nguyên tử hydrogen chiếm chỗ ở giữa."
+  between:
+    en: "Turn on, until one partner stands in front of the other."
+    vi: "Xoay tiếp, cho đến khi chất này đứng trước chất kia."
+  along:
+    en: "You look along the line. A partner that comes a little from the side meets a hydrogen atom, or a narrow gap."
+    vi: "Bạn nhìn dọc theo đường thẳng. Chất nào đến hơi lệch sang bên sẽ gặp một nguyên tử hydrogen, hoặc một khe hẹp."
+# By hand: the angle is arccos(sin(turn) cos(tilt)), so 90 at turn 0, 0 at turn 90 and tilt 0, and arccos(0.5) = 60 at turn 30 and tilt 0.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: along}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: between}

@@ -36,7 +36,7 @@ After this chapter you can:
 2. The Gibbs energy of a reaction is $\Delta_\mathrm{r}G^\circ = \qty{5.7}{kJ/mol}$ at 25 °C. How large is its equilibrium constant?
 3. The enthalpy of a change is $\qty{50}{kJ/mol}$ and its entropy is $\qty{+100}{J/(K.mol)}$. What is its Gibbs energy at 300 K?
 
-The answers are these. In question 1 the share is $\mathrm{e}^{-60/2.479} = 3 \times 10^{-11}$, nearer to one in ten thousand million (@eq:fas-fraction-above in P2). In question 2 it is $K = \mathrm{e}^{-5.7/2.479} = 0.10$ (@eq:far-gibbs-constant in P2). In question 3 it is $50 - 300 \times 0.100 = 20$ kJ/mol. If question 2 was hard, read @der:far-k-gibbs first. This chapter uses it as its main tool.
+The answers are these. In question 1 the share is $\mathrm{e}^{-60/2.479} = 3 \times 10^{-11}$, nearer to one in ten thousand million (@eq:fas-fraction-above). In question 2 it is $K = \mathrm{e}^{-5.7/2.479} = 0.10$ (@eq:far-gibbs-constant). In question 3 it is $50 - 300 \times 0.100 = 20$ kJ/mol. If question 2 was hard, read @der:far-k-gibbs first. This chapter uses it as its main tool.
 
 ## Predict
 
