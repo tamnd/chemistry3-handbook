@@ -1,0 +1,14 @@
+# A model of the cut of ethyl acetate in base that the data rule out: the pair of hydroxide comes to the CH2 of the ethyl group from behind,
+# and in the same step the pair of the C-O bond leaves with the ion of the acid. It is drawn as one of several models that somebody can write.
+# Against it: heavy oxygen beside the ethyl group stays with the ethanol (refs/columbiaacyl2026.yaml, read, for ethyl propanoate).
+id: hydroxide-and-the-ethyl-group
+name: a model that is ruled out, hydroxide at the ethyl group of ethyl acetate
+states:
+  - smiles: "[H:1][O-:2].[CH3:3][C:4](=[O:5])[O:6][CH2:7][CH3:8]"
+    xy: {1: [3.95, 1.2], 2: [3.1, 0.8], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [0.866, -0.5], 7: [1.732, 0], 8: [2.4, -0.75]}
+    arrows:
+      - {from: 2, to: 2-7}
+      - {from: 6-7, to: 6}
+    then: "->"
+  - smiles: "[CH3:3][C:4](=[O:5])[O-:6].[H:1][O:2][CH2:7][CH3:8]"
+    xy: {3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [0.866, -0.5], 1: [2.0, -0.4], 2: [2.866, 0.1], 7: [3.73, -0.4], 8: [4.6, 0.1]}

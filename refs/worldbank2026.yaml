@@ -1,0 +1,12 @@
+key: worldbank2026
+type: dataset
+authors: [World Bank]
+title: "World Development Indicators: researchers and technicians in R&D, per million people"
+publisher: "World Bank"
+year: 2026
+url: "https://api.worldbank.org/v2/country/DEU;FRA;JPN;GBR;VNM;IND;KOR/indicator/SP.POP.TECH.RD.P6"
+accessed: 2026-12-24
+open: true
+note: "The second series is SP.POP.SCIE.RD.P6. Figures of the UNESCO Institute for Statistics, 2016 to 2018."
+uses:
+  F6/14: "How many technicians there are for one researcher today."
