@@ -63,7 +63,7 @@ Bây giờ ống nghiệm ribonuclease trở nên dễ hiểu. Ở đó protein 
 Lòng trắng có thể hoá trắng mà không cần chảo. Một thìa giấm cũng làm được, dù yếu hơn. Còn muối thì sao? Ba cách này không làm cùng một việc với chuỗi (@fig:fld-three-ways).
 
 - *Nhiệt* làm cho chuỗi tự do, luôn cựa quậy, ngày càng có lợi hơn so với chuỗi đã gấp. Bạn sẽ tính điều này ở @sec:fld-melting. Trong lòng trắng, protein đầu tiên mở ra ở khoảng 60 °C, còn ovalbumin cần 75 đến 85 °C [@akkouche2012; @wikipediaovalbumin2026].
-- *Acid* mang proton đến. Các nhóm COO⁻ nhận chúng và mất điện tích. Các cặp cộng trừ mất đi, và những dấu cộng còn lại đẩy nhau ngay trong một viên. Ở pH 2 đến 5, nhiều protein mở ra [@wikipediadenaturation2026]. Nếu pH dừng ở gần điểm có điện tích bằng không, thì ngay cả những viên còn gấp cũng có thể tụ lại, như casein trong sữa (@lab:ami-casein).
+- *Acid* mang proton đến. Các nhóm COO⁻ nhận chúng và mất điện tích. Các cặp cộng trừ mất đi, và những dấu cộng còn lại đẩy nhau ngay trong một viên. Ở pH 2 đến 5, nhiều protein mở ra [@wikipediadenaturation2026]. Nếu pH dừng ở gần điểm có điện tích bằng 0, thì ngay cả những viên còn gấp cũng có thể tụ lại, như casein trong sữa (@lab:ami-casein).
 - *Muối ăn* ít tác động đến bên trong viên. Các ion của nó tụ quanh những điện tích ở phía ngoài và làm lực đẩy yếu đi. Vì vậy những chuỗi vốn đã mở tìm thấy nhau sớm hơn. Chỉ riêng muối thì không làm quả trứng hoá trắng.
 
 ::: figure fig:fld-three-ways {fig=b1-05-three-ways-to-white width=1}
