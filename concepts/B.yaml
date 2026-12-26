@@ -626,7 +626,7 @@
     vi: gen
   forms:
     en: [genes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [nucleic-acid]
 - id: bacteriophage
   term:
@@ -634,7 +634,7 @@
     vi: thực khuẩn thể
   forms:
     en: [bacteriophages]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/04-two-labels
   prerequisites: [nucleic-acid, protein]
 - id: genome
   term:
@@ -642,7 +642,7 @@
     vi: bộ gen
   forms:
     en: [genomes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [gene]
 - id: base-stacking
   term:

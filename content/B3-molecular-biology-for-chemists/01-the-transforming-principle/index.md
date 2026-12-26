@@ -40,6 +40,6 @@ You also need the idea that an enzyme holds one kind of molecule and cuts one ki
 
 ## Predict
 
-A **bacteriophage** is a virus that attacks only bacteria. It has a coat of protein and a thread of DNA inside. Sulfur is only in the coat, and phosphorus only in the thread. Such a particle sits down on a bacterium, and half an hour later the cell is full of new particles.
+A [[bacteriophage>]] is a virus that attacks only bacteria. It has a coat of protein and a thread of DNA inside. Sulfur is only in the coat, and phosphorus only in the thread. Such a particle sits down on a bacterium, and half an hour later the cell is full of new particles.
 
 Which of the two elements do you expect *inside* the cell after five minutes: sulfur, phosphorus, both or none? Write down your guess with a reason. @sec:tfp-blender has the answer that was found in 1952.

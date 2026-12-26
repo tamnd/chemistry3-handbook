@@ -110,7 +110,7 @@ About 5 parts in 100 million; 4000; no.
 :::
 
 ::: solution exr:tfp-one-for-each-cell
-1. A million molecules weigh $10^6 \times 30{,}000/(6.02 \times 10^{23}) = \qty{5.0e-14}{g}$. Divided by $\qty{e-6}{g}$ of DNA this is $5 \times 10^{-8}$.
+1. A million molecules weigh $10^6 \times 30{,}000/(6.02 \times 10^{23}) = \qty{5.0e-14}{g}$. Divided by $\qty{1e-6}{g}$ of DNA this is $5 \times 10^{-8}$.
 2. 0.02 percent of a microgram is $\qty{2e-10}{g}$, or $4 \times 10^9$ molecules. For each of a million cells this makes 4000.
 3. No. A test of the elements sees one percent, and with much care a tenth of it. It is off by a factor of ten thousand and more.
 4. One that does not ask for purity. Destroy only the DNA, or follow only the DNA. Or make the DNA by yourself, from single letters, so that no cell was ever near it. Today the last one is done every day.

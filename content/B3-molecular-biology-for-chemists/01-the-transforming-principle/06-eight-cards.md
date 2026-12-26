@@ -1,5 +1,5 @@
 ---
-title: Cards of evidence
+title: Eight cards
 ---
 
 **Not yet tested by a person.** The numbers come from a program that tried all orders. No person has done this lab yet.
@@ -24,7 +24,7 @@ You need two sheets of paper, scissors, a pencil and a second person. The lab ta
 | 1 | It has phosphorus. |
 | 2 | It has nitrogen. |
 | 3 | It has no sulfur. |
-| 4 | When you shake its water with oil, it stays in the water. |
+| 4 | It does not dissolve in fat. |
 | 5 | Enzymes that cut protein do not stop it. |
 | 6 | The enzyme that cuts RNA does not stop it. |
 | 7 | After a day in weak base its chains are still long. |
