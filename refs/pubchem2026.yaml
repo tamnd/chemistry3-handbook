@@ -8,7 +8,6 @@ accessed: 2026-12-22
 open: true
 note: The table of the elements (electronegativity on the scale of Pauling) and properties of single compounds, as sodium chloride (compound 5234), sucrose (5988), octane (356), carbon monoxide (281), sodium bicarbonate (516892), iron (23925), copper (23978), aluminium (5359268), gold (23985), sodium hydroxide (14798), acetic acid (176), acetone (180), hydrogen fluoride (14917), sodium carbonate (10340), citric acid (311), silicon (5461123), ammonium nitrate (22985), calcium chloride (5284359) and Brilliant Blue FCF (19700), aspirin (2244), nitrous oxide (948), and lithium, sodium and potassium with water (3028194, 5360545, 5462222). Each record names the source of each value. The first aid is from the International Chemical Safety Cards of ILO and WHO in the records.
 uses:
-  A3/07: "The hazard statements of benzene (241) and formic acid (284). Read on 2026-12-25."
   A1/02: The hazard statements of sodium fluoride (5235) and hydrofluoric acid (14917), and how this acid goes through the skin. Read on 2026-12-23.
   A1/03: "Hazards and the behaviour in air of iodine (807), sodium hydroxide (14798), potassium dichromate (24502), potassium hydrogen phthalate (23676735), sodium carbonate (10340) and phenolphthalein. Read on 2026-12-23."
   A1/07: "The hazard statements of ammonium hydroxide (14923) and zinc sulfate (24424), and the uses of EDTA (6049) in food, in detergents and in blood tubes. Read on 2026-12-23."
@@ -23,6 +22,7 @@ uses:
   A2/07: The hazard statements of chloroform (6212) and chloroform-D (71583), read on 2026-12-23.
   A2/09: The hazard statements of N,N-dimethylformamide (6228), read on 2026-12-24.
   A2/11: "The hazard statements of thymol, carvacrol, three dimethylphenols, p-cymene, 3-methylbut-2-enoic acid and but-2-enoic acid. Read on 2026-12-24."
+  A3/07: "The hazard statements of benzene (241) and formic acid (284). Read on 2026-12-25."
   E1/12: The dissociation constant of aspirin, pKa 3.5, and the molar masses of aspirin and ibuprofen. Read on 2026-12-23.
   F2/02: Vapour pressures, flash points and limits of ethanol (702), ethyl acetate (8857), hexane (8058), diethyl ether (3283), salicylic acid (338), glycerol (753) and methanol (887), and the reported classes of ozone (24823), aspirin and sucrose.
   F2/05: The hazards of sulfuric acid (1118) and copper(II) sulfate (24462), and how sodium hydroxide, silver nitrate, hydrogen peroxide (784) and ascorbic acid (54670067) change with time. Read on 2026-12-23.
@@ -55,6 +55,8 @@ uses:
   I2/10: "The hazard statements of ammonia in water (14923, as read for A1/07), nickel sulfate (24586), cobalt(II) chloride (3032536) and copper(II) sulfate (24462), as read for I2/02 and I2/04. No new page was read."
   I2/11: "The hazard statements of ammonia in water (14923), ethane-1,2-diamine (3301) and nickel sulfate (24586), as read for A1/07 and I2/02, and those of methylamine (6329), read on 2026-12-25."
   I2/12: "The hazard statements of sodium cyanide (8929), read on 2026-12-25, and those of nickel sulfate (24586), cobalt(II) chloride (3032536) and copper(II) sulfate (24462), as read for I2/02 and I2/04."
+  I2/13: "The hazard statements of cisplatin (5460033), iron(II) sulfate (24393) and sulfuric acid (1118). Read on 2026-12-26."
+  M1/09: "The hazard statements of styrene (7501), methyl methacrylate (6658), maleic anhydride (7923), butyl acrylate (8846), acrylonitrile (7855), 1,3-butadiene (7845) and vinyl acetate (7904). Read on 2026-12-25."
   O1/02: The solubility of the alcohols C4 to C10 in water at 25 °C, the melting points of the acids with 18 carbon atoms and of triolein, the constants and the solubility of ibuprofen, the constant of the ion of atenolol, and the constant and the task of cholic acid (221493). Read on 2026-12-23.
   O1/03: The hazard statements of phenol (996), chloroethanoic acid (300), trichloroethanoic acid (6421), sodium ethoxide (2723922) and sodium amide (24533). Read on 2026-12-23.
   O1/06: The rotations of glucose, limonene, L-tartaric acid, quinine, L-alanine, penicillin G, escitalopram and strychnine, the melting points of maleic acid (444266) and fumaric acid (444972), and the records of the tartaric acids and of lactic acid. Read on 2026-12-23.
@@ -63,6 +65,7 @@ uses:
   O2/04: "The electronegativities of carbon, hydrogen, magnesium, lithium, boron, aluminium, phosphorus and the partners of carbon."
   O2/06: The hazard statements of bromoethane (6332), H225, H302, H332 and H351, and that of bromomethane (6323) as read for A2. Read on 2026-12-24.
   O2/07: "The band of but-3-en-2-one at 210 nm (6570), as read for A2, and the hazard statements of ethanal (177), as read for O2/02."
+  O3/02: "Hazard lines of the hydrocarbons."
   P1/07: The melting points of the elements 1 to 36.
   P1/08: The element pages with the covalent, metallic and van der Waals radii, densities, electron affinities, and the electronegativities of Pauling and Allen.
   P4/14: "What sulfuric acid (1118) does to skin and eyes, and the first help for the skin, on the page with a teacher. Read on 2026-12-23."
@@ -75,5 +78,3 @@ uses:
   S15/02: "The density of gold (23985), for the cubes from one atom to one mole."
   S15/03: The density of sucrose (5988), 1.5805 g/cm³, and the hazards of copper sulfate for the eyes and when swallowed. Read on 2026-12-23.
   S15/11: "The hazard statements of sodium hydroxide (14798). Read on 2026-12-24."
-  O3/02: "Hazard lines of the hydrocarbons."
-  I2/13: "The hazard statements of cisplatin (5460033), iron(II) sulfate (24393) and sulfuric acid (1118). Read on 2026-12-26."

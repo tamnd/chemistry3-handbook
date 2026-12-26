@@ -1,7 +1,7 @@
 ---
 title: Lời nói đầu
 source: content/O2-organic-chemistry-ii/00-front/01-o2-preface.md
-source_hash: c0bb20b7
+source_hash: b6c96d02
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Nửa sau của tập nói về các vòng. Hình vẽ của benzene có ba liê
 - Nói cái gì là thơm và cái gì không, bằng một phép đếm và bằng một phép đo.
 - Đoán trước chỗ của nhóm tiếp theo trên một vòng từ các hình vẽ của một cation.
 - Đọc cái vòng của một phân tử đường, và chỉ ra rằng aspirin và penicillin làm cùng hai động tác.
-- Lên kế hoạch cho một phân tử nhỏ trên giấy, đi từ cuối về đầu.
+- Nhìn một sản phẩm và thấy nó được ghép từ hai mảnh nào.
 
 ## Cột mốc
 

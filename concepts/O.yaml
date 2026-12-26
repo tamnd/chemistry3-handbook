@@ -803,7 +803,7 @@
   term:
     en: saturation kinetics
     vi: động học bão hoà
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/02-the-bend
   prerequisites: [pre-equilibrium, rate-law]
 - id: common-ion-rate-depression
   term:
@@ -811,7 +811,7 @@
     vi: sự giảm tốc độ do ion chung
   forms:
     en: [common ion effect on the rate]
-  home: O3/05-rate-laws-and-hidden-steps
+  home: O3/05-rate-laws-and-hidden-steps/04-the-common-ion
   prerequisites: [steady-state-approximation, carbocation]
 - id: volume-of-activation
   term:
