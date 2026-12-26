@@ -1,0 +1,7 @@
+entry,monomers_per_agent,starter_per_agent,conversion_percent,mn_measured_g_per_mol,dispersity
+4,150,0.6,97.1,24300,1.10
+5,100,0.4,96.9,17700,1.12
+6,50,0.2,99.3,9600,1.11
+7,25,0.1,97.5,5400,1.12
+8,50,0.1,91.0,9840,1.10
+9,50,0.05,71.2,7950,1.10

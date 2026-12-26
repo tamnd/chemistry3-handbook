@@ -19,7 +19,7 @@ There are three regions (@fig:lay-loop-of-platinum). Below about 0.4 V, hydrogen
 The voltage in this figure is measured against a hydrogen electrode *in the same acid*. Chapter 2 calls this another ruler (@sec:sit-rulers). In 0.1 mmol/L of acid its zero lies 237 mV below the usual one.
 
 To get the capacitance, use @eq:lay-scan. On the way up the layer takes the current $+Cv$, and on the way down $-Cv$. A small leak has the same sign both times. So take half of the difference, and the leak is gone. At the lowest place this is 0.042 µA:
-$$ C_\mathrm{d} = \frac{I}{vA} = \frac{0.042\times10^{-6}}{0.010\times0.08} = 52\times10^{-6}\ \mathrm{F/cm^2} = 52\ \text{µF/cm}^2. $$ {#eq:lay-measured}
+$$ C_\mathrm{d} = \frac{I}{vA} = \frac{\qty{0.042e-6}{}}{\qty{0.010}{}\times\qty{0.08}{}} = 52\times10^{-6}\ \mathrm{F/cm^2} = 52\ \text{µF/cm}^2. $$ {#eq:lay-measured}
 
 Why so slow? This water conducts badly. In front of such a small face it has about 37,000 ohm. That is $RC = \qty{0.15}{s}$, and at 10 mV/s the layer is 1.5 mV late. At 1 V/s it would be 150 mV late, and the dip would be a blur.
 

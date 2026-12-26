@@ -61,7 +61,7 @@ What the metal asks for, what the way gives, and the clock that runs through bot
 ## Close the book
 
 1. Draw a duck, and write the time and the state of the liquid beside five points of it.
-2. Explain the peak in two sentences without the word "voltage is right".
+2. Explain the peak in two sentences without the words "the voltage is right".
 3. You get two curves of one couple, at 0.1 and at 1 V/s. Which three tests do you make with a ruler?
 4. A duck has a distance of 90 mV. Which experiment do you make next, and what does each answer tell you?
 5. A second peak is missing. What do you say, and what do you try?

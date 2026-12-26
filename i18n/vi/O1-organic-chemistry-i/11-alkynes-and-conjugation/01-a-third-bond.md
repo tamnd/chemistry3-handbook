@@ -1,7 +1,7 @@
 ---
 title: Liên kết thứ ba
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/01-a-third-bond.md
-source_hash: 308e8109
+source_hash: f4971999
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Nếu nhìn dọc theo cái que, bạn thấy hai đám mây bao quanh nó ở m
 Ethane không có đám mây pi, ethene có một và ethyne có hai.
 :::
 
-Các cặp thêm vào làm gì với liên kết? Chúng kéo hai nguyên tử lại gần nhau hơn, và làm cho liên kết khó đứt hơn. @fig:cjg-lengths có các giá trị đo được [@mcmurry2023a].
+Các cặp thêm vào làm gì với liên kết? Chúng kéo hai nguyên tử lại gần nhau hơn, và làm cho liên kết khó đứt hơn. @fig:cjg-lengths có các độ dài [@nistgeometry2022] và độ bền [@blanksby2003] đo được.
 
 ::: figure fig:cjg-lengths {fig=o1-11-lengths-and-strengths width=1}
 Độ dài của liên kết giữa hai nguyên tử carbon, và năng lượng cần để làm đứt toàn bộ liên kết ấy.
@@ -38,18 +38,18 @@ Hãy nhìn từng bậc chứ không chỉ nhìn tổng. Làm đứt liên kết
 
 ## Một hydrogen mà base lấy được {#sec:cjg-end-hydrogen}
 
-Liên kết C-H không có tính acid. Câu này đúng với xăng và với sáp, và hầu như lúc nào bạn cũng dùng được nó. Hydrogen ở đầu một liên kết ba là ngoại lệ. Bảng sau so sánh bốn chất [@mcmurry2023e].
+Liên kết C-H không có tính acid. Câu này đúng với xăng và với sáp, và hầu như lúc nào bạn cũng dùng được nó. Hydrogen ở đầu một liên kết ba là ngoại lệ. Bảng sau so sánh bốn chất [@libretextsacetylide2026; @wikipediacarbanion2026; @wikipediaalkyne2026].
 
 | Chất | p$K_\mathrm{a}$ | Cái còn lại | Phần của s trong orbital chứa cặp electron |
 | --- | --- | --- | --- |
-| methane, $\ce{CH4}$ | khoảng 60 | $\ce{CH3-}$ | 25 % |
+| methane, $\ce{CH4}$ | khoảng 56 | $\ce{CH3-}$ | 25 % |
 | ethene, $\ce{CH2=CH2}$ | 44 | $\ce{CH2=CH-}$ | 33 % |
 | ammonia, $\ce{NH3}$ | 35 | $\ce{NH2-}$ | |
 | ethyne, $\ce{HC#CH}$ | 25 | $\ce{HC#C-}$ | 50 % |
 
-Những acid yếu như thế không đo được trong nước, vì vậy hãy coi các con số chỉ đúng đến một hoặc hai đơn vị.
+Những acid yếu như thế không đo được trong nước, vì vậy hãy coi các con số chỉ đúng đến vài đơn vị. Con số của methane là một ước lượng.
 
-Từ methane đến ethyne, hằng số tăng 35 luỹ thừa của mười. Vì sao? Khi ion hydrogen rời đi, cặp electron của nó ở lại trên carbon. Trong ethyne, cặp này ở trong một orbital có một nửa là orbital s, mà orbital s thì ở gần hạt nhân. Trong methane, phần ấy chỉ là một phần tư. Cặp electron càng gần hạt nhân thì nằm càng thấp, và càng dễ để nó lại đó.
+Từ methane đến ethyne, hằng số tăng khoảng 31 luỹ thừa của mười. Vì sao? Khi ion hydrogen rời đi, cặp electron của nó ở lại trên carbon. Trong ethyne, cặp này ở trong một orbital có một nửa là orbital s, mà orbital s thì ở gần hạt nhân. Trong methane, phần ấy chỉ là một phần tư. Cặp electron càng gần hạt nhân thì nằm càng thấp, và càng dễ để nó lại đó.
 
 Base vẫn phải đủ mạnh để lấy được ion hydrogen. Quy tắc là quy tắc bạn đã biết từ các acid trong nước: cặp acid và base sinh ra phải là cặp yếu hơn. Ion của ammonia, tức ion amide $\ce{NH2-}$, đủ mạnh (@fig:cjg-take-hydrogen). Ion hydroxide thì không.
 
@@ -69,7 +69,7 @@ Ion ethynide và bromoethane cho but-1-yne và một ion bromide.
 
 Hãy nhìn hai nguyên tử carbon vừa tìm thấy nhau. Trước giai đoạn này chúng thuộc về hai phân tử, và bây giờ giữa chúng có một liên kết. Điều này đáng để dừng lại một chút. Phần lớn các phản ứng trong tập này thay đổi thứ gắn trên một mạch carbon. Phản ứng này làm cho mạch dài ra, và nhà hoá học nào muốn dựng một phân tử lớn từ những phân tử nhỏ đều cần những bước như thế.
 
-Có một điều kiện. Ion ethynide không chỉ là một tác nhân nucleophile tốt, nó còn là một base mạnh. Với một bạn phản ứng chật chội, nó không đến được nguyên tử carbon từ phía sau, và khi đó nó lấy một ion hydrogen ở rìa phân tử. Kết quả là một alkene chứ không phải một mạch dài hơn. Trên thực tế chỉ bromide hoặc iodide bậc một mới dùng được [@mcmurry2023f].
+Có một điều kiện. Ion ethynide không chỉ là một tác nhân nucleophile tốt, nó còn là một base mạnh. Với một bạn phản ứng chật chội, nó không đến được nguyên tử carbon từ phía sau, và khi đó nó lấy một ion hydrogen ở rìa phân tử. Kết quả là một alkene chứ không phải một mạch dài hơn. Trên thực tế chỉ methyl halide hoặc một halide bậc một không chật chội mới dùng được [@libretextsacetylides2026].
 
 ::: example ex:cjg-pull-and-build
 **Kéo ra rồi dựng lên.** *Ion amide hay ion hydroxide có biến được ethyne thành ion của nó không? Và trên giấy, làm thế nào để đi từ ethyne đến hex-3-yne, $\ce{CH3CH2-C#C-CH2CH3}$?*

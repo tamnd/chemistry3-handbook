@@ -22,12 +22,12 @@ chapters:
   - 06-high-spin-and-low-spin
   - 07-the-energy-colour-leaves
   - 08-from-charges-to-orbitals
-  - 09-hard-and-soft
+  - 09-hard-and-soft-ions
   - 10-stability-constants
   - 11-the-chelate-effect
   - 12-ligands-that-come-and-go
   - 13-complexes-at-work
 source: content/I2-coordination-chemistry/volume.yaml
-source_hash: c488a0be
+source_hash: 192d9886
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: step
-    label: {en: "Step: 0 flat, 1 middle, 2 flat again", vi: "Bước: 0 phẳng, 1 ở giữa, 2 phẳng trở lại"}
+    label: {en: "Step: 0 flat, 1 middle, 2 flat again", vi: "Giai đoạn: 0 phẳng, 1 ở giữa, 2 phẳng trở lại"}
     min: 0
     max: 2
     step: 0.1
@@ -33,16 +33,16 @@ readout:
 say:
   flat:
     en: "Carbon, O, R and OR lie in one plane. There is free room above and below, and the partner comes from above."
-    vi: "Carbon, O, R và OR nằm trong một mặt phẳng. Phía trên và phía dưới còn chỗ trống, và nhóm mới đến từ phía trên."
+    vi: "Carbon, O, R và OR nằm trong một mặt phẳng. Phía trên và phía dưới còn chỗ trống, và bạn phản ứng đến từ phía trên."
   comes:
     en: "The partner comes nearer, and the three old neighbours bend away from it."
-    vi: "Nhóm mới đến gần hơn, và ba láng giềng cũ cong ra xa nó."
+    vi: "Bạn phản ứng đến gần hơn, và ba láng giềng cũ ngả ra xa nó."
   middle:
     en: "The tetrahedral middle. Four single bonds, equal angles, and a minus sign at the oxygen atom."
-    vi: "Trạng thái giữa dạng tứ diện. Bốn liên kết đơn, các góc bằng nhau, và dấu trừ ở nguyên tử oxygen."
+    vi: "Trung gian tứ diện. Bốn liên kết đơn, các góc bằng nhau, và dấu trừ ở nguyên tử oxygen."
   goes:
     en: "The pair comes back from the oxygen atom, and the old group OR goes away with its own pair."
-    vi: "Cặp electron từ nguyên tử oxygen quay về, và nhóm cũ OR rời đi cùng cặp electron của nó."
+    vi: "Cặp electron ở nguyên tử oxygen quay về, và nhóm cũ OR rời đi cùng cặp electron của mình."
   again:
     en: "Flat again. The place of OR belongs to OH now."
     vi: "Phẳng trở lại. Chỗ của OR bây giờ thuộc về OH."

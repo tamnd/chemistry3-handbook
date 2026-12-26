@@ -3,6 +3,7 @@
 import math
 
 from _b3 import STRUT, tint
+
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

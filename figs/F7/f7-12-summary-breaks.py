@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f7-12-summary-breaks", size=(FULL, 3.2), kind="drawing",
-        alt="Left, an octahedron with one ligand of another color, and a pair of levels that falls into two single ones. Right, two curves over a shift: one with a corner in the middle and a valley on each side, from equal levels that are unequally filled, and one that starts flat on a top and then goes down on both sides.")
+        alt="Left, an octahedron with one ligand of another colour, and a pair of levels that falls into two single ones. Right, two curves over a shift: one with a corner in the middle and a valley on each side, from equal levels that are unequally filled, and one that starts flat on a top and then goes down on both sides.")
 def two(c):
     page(c, FULL, 3.2)
     c.text((2.9, 7.7), "taken away", size="small", tick=True)
