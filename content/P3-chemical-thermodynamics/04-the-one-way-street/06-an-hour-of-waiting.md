@@ -81,7 +81,7 @@ One degree less at the end, and the sum for the water has nearly vanished. Did t
 
 **The hour.** If the water did part, the bottom and the top would drift away from each other. Look at your two columns. Warm water is lighter than cold water, and the surface touches the air, so a difference of a few tenths is possible. It comes from the room, and it does not grow to 50 °C.
 
-How long would you have to wait? An hour is no proof, and a year would not be one. But the sum of @ex:why-coffee-odds in volume P2 can be done with your 2.95 J/K. The chance is a decimal number that begins with about $10^{23}$ zeros.
+How long would you have to wait? An hour is no proof, and a year would not be one. But the sum of @ex:why-coffee-odds can be done with your 2.95 J/K. The chance is a decimal number that begins with about $10^{23}$ zeros.
 
 ## It did not work?
 

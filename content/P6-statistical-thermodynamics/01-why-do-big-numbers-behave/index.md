@@ -37,7 +37,7 @@ After this chapter you can:
 3. How large is the spread of the number of heads in 100 throws?
 4. A sample can be arranged in $W$ ways that are all equally likely. What is its entropy?
 
-The answers: 10 orders (@eq:cha-ways). For question 2 add the two logarithms, and you have 4.09. The spread in question 3 is $\tfrac12\sqrt{100} = 5$ (@eq:cha-spread). In question 4 it is $S = k\ln W$, where $k$ is the constant of Boltzmann (@eq:why-boltzmann in P2). If question 1 was hard, read @sec:cha-triangle first. If question 4 was hard, read @sec:why-log-of-ways.
+The answers: 10 orders (@eq:cha-ways). For question 2 add the two logarithms, and you have 4.09. The spread in question 3 is $\tfrac12\sqrt{100} = 5$ (@eq:cha-spread). In question 4 it is $S = k\ln W$, where $k$ is the constant of Boltzmann (@eq:why-boltzmann). If question 1 was hard, read @sec:cha-triangle first. If question 4 was hard, read @sec:why-log-of-ways.
 
 ## Predict
 

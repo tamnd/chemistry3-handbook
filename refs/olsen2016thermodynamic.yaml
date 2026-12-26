@@ -1,0 +1,19 @@
+key: olsen2016thermodynamic
+type: article
+authors:
+  - "Peter Olsén"
+  - "Karin Odelius"
+  - "Ann-Christine Albertsson"
+title: "Thermodynamic Presynthetic Considerations for Ring-Opening Polymerization"
+journal: "Biomacromolecules"
+volume: "17"
+number: "3"
+year: 2016
+pages: "699-709"
+doi: "10.1021/acs.biomac.5b01698"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793204/"
+accessed: 2026-12-25
+open: true
+note: "Read in the copy of Europe PMC. ACS AuthorChoice, free to read. The heats, entropies and ceilings are values that the review collects for 1 mol/L."
+uses:
+  M1/12: "The heat, the entropy and the ceiling of δ-valerolactone and of its relatives with a tail, and Carothers with the same ring."

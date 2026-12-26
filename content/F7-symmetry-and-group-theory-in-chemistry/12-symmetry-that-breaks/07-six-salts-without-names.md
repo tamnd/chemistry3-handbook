@@ -47,16 +47,16 @@ Each crystal has a metal ion with two positive charges and six water molecules r
 | copper | 9 | 23.4 | 208.4 | strong |
 | zinc | 10 | 5.0 | 209.3 | none |
 
-*Who is out of the row?* Copper, by its spread. It is more than three times the next one. Its mean lies between those of its two neighbors, and nobody would find copper there.
+*Who is out of the row?* Copper, by its spread. It is more than three times the next one. Its mean lies between those of its two neighbours, and nobody would find copper there.
 
 *The five others.* They go from 2.7 to 6.8 pm. This is what the surroundings in such a crystal can do without the theorem, as manganese and zinc show with 5.0 each.
 
-*Is iron a witness?* Its spread is the largest of the five. But the second weak case, cobalt, comes fourth, behind manganese and zinc. If the weak effect decided the order, both would be in front. So these data do not show a weak effect. They do not refute it either: it could be there and be smaller than the pull of the neighbors.
+*Is iron a witness?* Its spread is the largest of the five. But the second weak case, cobalt, comes fourth, behind manganese and zinc. If the weak effect decided the order, both would be in front. So these data do not show a weak effect. They do not refute it either: it could be there and be smaller than the pull of the neighbours.
 
 *The mean.* It falls from 218 to 206 pm from manganese to nickel. The nucleus gets one more charge at each step, and here the added electrons go into the shelf that points between the ligands. From nickel to zinc they go into the shelf that points at them, and the mean rises a little.
 
 ## Change one thing {#sec:brk-file-change}
 
-Suppose that somebody had published only the means. Then copper would be a metal like the others, and nobody would ask a question. Suppose that somebody had published only the spread of copper. Then you could not say if 23 pm is much. *One number needs a neighbor.* The five other salts turn it into a finding.
+Suppose that somebody had published only the means. Then copper would be a metal like the others, and nobody would ask a question. Suppose that somebody had published only the spread of copper. Then you could not say if 23 pm is much. *One number needs a neighbour.* The five other salts turn it into a finding.
 
 What would you measure next? One way is a crystal in which the surroundings are the same on all sides, so that nothing but the electrons can take the moves away. Another way is the same crystal at another temperature. The table does not have this: the six were measured at different temperatures, and two records do not say at which.

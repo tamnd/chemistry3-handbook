@@ -9,24 +9,24 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 25,325 |
+| undergraduate | 48 | 26,206 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 105,084 |
+| total | 248 | 105,965 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 7,439 |
-| [F Foundations and methods](F-foundations.md) | 16 | 7,777 |
+| [F Foundations and methods](F-foundations.md) | 16 | 8,052 |
 | [P Physical chemistry](P-physical.md) | 26 | 12,487 |
-| [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
+| [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,998 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,854 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,378 |
-| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
+| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,694 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,511 |
-| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,097 |
+| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,311 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
 ## Shelves by level
@@ -101,7 +101,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 778 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 6,773 pages)
+### Year 2 (11 volumes, 7,141 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -113,19 +113,19 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [A2](A-analytical.md#a2-structure-determination-by-spectroscopy) | Structure Determination by Spectroscopy | O1 |  |  | 440 |
 | [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 751 |
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |
-| [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 500 |
+| [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 654 |
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 440 |
-| [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 420 |
+| [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
-### Year 3 (15 volumes, 6,850 pages)
+### Year 3 (15 volumes, 7,363 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
-| [F7](F-foundations.md#f7-symmetry-and-group-theory-in-chemistry) | Symmetry and Group Theory in Chemistry | F1, P1 | A3 |  | 380 |
+| [F7](F-foundations.md#f7-symmetry-and-group-theory-in-chemistry) | Symmetry and Group Theory in Chemistry | F1, P1 | A3 |  | 655 |
 | [P5](P-physical.md#p5-molecular-spectroscopy) | Molecular Spectroscopy | Q1, F7 |  | E3 | 440 |
 | [P6](P-physical.md#p6-statistical-thermodynamics) | Statistical Thermodynamics | P3, Q1 | P1 | T2 | 420 |
 | [P7](P-physical.md#p7-electrochemistry) | Electrochemistry | P3, P4 |  | E1 | 653 |
-| [Q1](Q-quantum-computational.md#q1-quantum-chemistry) | Quantum Chemistry | P2, F1 | A2, N4 | Q1 | 500 |
+| [Q1](Q-quantum-computational.md#q1-quantum-chemistry) | Quantum Chemistry | P2, F1 | A2, N4 | Q1 | 738 |
 | [A3](A-analytical.md#a3-instrumental-analysis) | Instrumental Analysis | A1, A2 |  | E1 | 460 |
 | [I2](I-inorganic.md#i2-coordination-chemistry) | Coordination Chemistry | I1, F7 |  |  | 440 |
 | [O3](O-organic.md#o3-physical-organic-chemistry) | Physical Organic Chemistry | O2, P4 |  |  | 440 |

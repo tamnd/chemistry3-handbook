@@ -33,7 +33,7 @@ After this chapter you can:
 2. The function $\sin(3x)$ has a second derivative. Which one is it, and what is its sign at the top of a hill?
 3. How large is the area under $\sin^2 x$ from 0 to $\pi$?
 
-These are the answers. In question 1 three half waves are 60 cm, so the wave has 40 cm (@eq:orb-half-waves in P1). In question 2 it is $-9\sin(3x)$. At the top of a hill it is negative, because the curve turns downward there (@eq:slo-second in F1). In question 3 it is $\pi/2$. The square of a sine is as often above one half as below it, so its mean height is one half. If question 2 was hard, read @sec:slo-bend in F1 again. This chapter lives on that one idea.
+These are the answers. In question 1 three half waves are 60 cm, so the wave has 40 cm (@eq:orb-half-waves). In question 2 it is $-9\sin(3x)$. At the top of a hill it is negative, because the curve turns downward there (@eq:slo-second). In question 3 it is $\pi/2$. The square of a sine is as often above one half as below it, so its mean height is one half. If question 2 was hard, read @sec:slo-bend again. This chapter lives on that one idea.
 
 ## Predict
 

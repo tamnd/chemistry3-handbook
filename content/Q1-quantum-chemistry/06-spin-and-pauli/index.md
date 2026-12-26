@@ -36,7 +36,7 @@ After this chapter you can:
 3. Compute $\begin{vmatrix} 2 & 3 \\ 4 & 5 \end{vmatrix}$. What happens when you exchange the two rows?
 4. Which four numbers does an electron in an atom have?
 
-These are the answers. In question 1 the chances are the squares of the shares, 0.36 and 0.64 (Chapter 3). In question 2 the node is in the middle, with plus on one side and minus on the other (Chapter 2). In question 3 it is $2 \times 5 - 3 \times 4 = -2$, and with the rows exchanged it is $+2$ (@eq:eig-determinant in F1). Keep this change of sign in mind. In question 4 they are $n$, $\ell$, $m_\ell$ and $m_s$ (@sec:orb-two-in-one in P1).
+These are the answers. In question 1 the chances are the squares of the shares, 0.36 and 0.64 (Chapter 3). In question 2 the node is in the middle, with plus on one side and minus on the other (Chapter 2). In question 3 it is $2 \times 5 - 3 \times 4 = -2$, and with the rows exchanged it is $+2$ (@eq:eig-determinant). Keep this change of sign in mind. In question 4 they are $n$, $\ell$, $m_\ell$ and $m_s$ (@sec:orb-two-in-one).
 
 ## Predict
 

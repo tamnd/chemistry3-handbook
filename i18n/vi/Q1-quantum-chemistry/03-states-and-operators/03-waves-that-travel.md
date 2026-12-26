@@ -1,7 +1,7 @@
 ---
 title: Những sóng chạy đi
 source: content/Q1-quantum-chemistry/03-states-and-operators/03-waves-that-travel.md
-source_hash: 3d003393
+source_hash: baf05863
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Trong hộp, mọi thứ đều đứng. Nhưng các electron của hai cái khe
 
 ## Một hàm sin thì không xong {#sec:ope-sine-will-not-do}
 
-Lấy một electron có năng lượng 1 eV trên một cái sàn phẳng. Bước sóng của nó tính từ @eq:orb-de-broglie trong P1, và bằng 1,226 nm. Vậy hãy viết một hàm sin có bước sóng ấy. Độ cong chia cho độ cao của nó là đúng, và nó là nghiệm của phương trình sóng.
+Lấy một electron có năng lượng 1 eV trên một cái sàn phẳng. Bước sóng của nó tính từ @eq:orb-de-broglie, và bằng 1,226 nm. Vậy hãy viết một hàm sin có bước sóng ấy. Độ cong chia cho độ cao của nó là đúng, và nó là nghiệm của phương trình sóng.
 
 Bây giờ hãy bình phương nó. Bình phương có những ngọn đồi và những nút, và từ nút này sang nút kia là 0,61 nm. Thế có nghĩa là ở một số chỗ trong cái ống rỗng, không bao giờ gặp electron. Vì sao lại ở những chỗ ấy? Chỗ nào trong ống cũng giống chỗ nào. Hàm sóng của một electron bay tự do phải có bình phương *phẳng*.
 
@@ -22,7 +22,7 @@ F1 có một cặp như thế. Ở mỗi vị trí, $\cos^2 + \sin^2 = 1$. Vậy
 
 ## Một hàng kim đồng hồ {#sec:ope-clock-hands}
 
-Hai con số ở mỗi vị trí là một số phức (@def:wav-complex trong F1). Hãy vẽ nó như một cái kim đồng hồ: số thứ nhất hướng sang phải, số thứ hai hướng lên trên. Khi bạn đi dọc theo đường thẳng, cái kim quay, còn độ dài của nó không bao giờ đổi (@fig:ope-clock-hands-along-a-line). Hết một bước sóng, nó đã quay một vòng.
+Hai con số ở mỗi vị trí là một số phức (@def:wav-complex). Hãy vẽ nó như một cái kim đồng hồ: số thứ nhất hướng sang phải, số thứ hai hướng lên trên. Khi bạn đi dọc theo đường thẳng, cái kim quay, còn độ dài của nó không bao giờ đổi (@fig:ope-clock-hands-along-a-line). Hết một bước sóng, nó đã quay một vòng.
 
 ::: figure fig:ope-clock-hands-along-a-line {fig=q1-03-clock-hands-along-a-line width=1}
 Một sóng chạy, vào một thời điểm. Ở mỗi vị trí có một cái kim. Kim nào cũng dài bằng nhau, và mỗi kim quay thêm một chút so với kim ở bên trái nó.
@@ -55,7 +55,7 @@ $$ \hat p = -\mathrm{i}\hbar\,\frac{\mathrm{d}}{\mathrm{d}x}. $$ {#eq:ope-moment
 Các hàm riêng của nó là những sóng $\mathrm{e}^{\mathrm{i}kx}$, và các giá trị riêng là $\hbar k$.
 :::
 
-Ta đã đưa vào những gì? Chỉ có $p = h/\lambda$, hệ thức mà Davisson và Germer đã thử bằng một tinh thể nickel (@xp:orb-nickel trong P1). Còn lại chỉ là viết.
+Ta đã đưa vào những gì? Chỉ có $p = h/\lambda$, hệ thức mà Davisson và Germer đã thử bằng một tinh thể nickel (@xp:orb-nickel). Còn lại chỉ là viết.
 
 Nó có hợp với những gì ta đã có không? Năng lượng chuyển động là $p^2/2m$. Hãy cho $\hat p$ tác dụng hai lần: $(-\mathrm{i}\hbar)^2 = -\hbar^2$, nên $\hat p^2 = -\hbar^2\,\mathrm{d}^2/\mathrm{d}x^2$. Chia cho $2m_\mathrm{e}$, và đó chính là $\hat T$ của @eq:ope-hamiltonian. Cái dấu trừ trông thật lạ ở Chương 2 là bình phương của một chữ i.
 
@@ -91,7 +91,7 @@ Bây giờ bạn cũng biết cặp trạng thái trên cái vòng là gì. Ở 
 
 ## Cái kim quay theo thời gian {#sec:ope-time}
 
-Một hàng kim vào một thời điểm là một bức tranh. Khi nào thì nó chạy? Nó chạy khi mọi kim đều quay theo thời gian. Với photon, năng lượng quyết định tần số, $E = h\nu$ (@eq:lin-photon trong P1). Louis de Broglie lấy cùng quy tắc ấy cho electron. Vậy cái kim của một electron có năng lượng $E$ quay $E/h$ vòng trong một giây. Với 1 eV, đó là $2{,}42\times10^{14}$ vòng, và mỗi vòng mất 4,14 fs.
+Một hàng kim vào một thời điểm là một bức tranh. Khi nào thì nó chạy? Nó chạy khi mọi kim đều quay theo thời gian. Với photon, năng lượng quyết định tần số, $E = h\nu$ (@eq:lin-photon). Louis de Broglie lấy cùng quy tắc ấy cho electron. Vậy cái kim của một electron có năng lượng $E$ quay $E/h$ vòng trong một giây. Với 1 eV, đó là $2{,}42\times10^{14}$ vòng, và mỗi vòng mất 4,14 fs.
 
 Một cái kim quay cùng chiều kim đồng hồ theo thời gian và ngược chiều kim đồng hồ dọc theo $x$ là
 $$ \Psi = \mathrm{e}^{\mathrm{i}(kx - \omega t)}, \qquad E = \hbar\omega. $$ {#eq:ope-running-in-time}

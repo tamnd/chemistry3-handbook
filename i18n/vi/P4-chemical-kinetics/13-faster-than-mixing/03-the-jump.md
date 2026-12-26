@@ -1,12 +1,12 @@
 ---
 title: Cú nhảy
 source: content/P4-chemical-kinetics/13-faster-than-mixing/03-the-jump.md
-source_hash: 6afadaf0
+source_hash: 30654de3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Nước tinh khiết là chất lỏng đơn giản nhất mà chúng ta có, và nó mang một câu đố. Nó tách ra một chút, $\ce{H2O <=> H+ + OH-}$, rồi các ion kết hợp trở lại (@der:pro-water trong P2). Ai cũng biết ở đó có *bao nhiêu* ion. Chúng đến và đi *nhanh thế nào* thì không ai biết.
+Nước tinh khiết là chất lỏng đơn giản nhất mà chúng ta có, và nó mang một câu đố. Nó tách ra một chút, $\ce{H2O <=> H+ + OH-}$, rồi các ion kết hợp trở lại (@der:pro-water). Ai cũng biết ở đó có *bao nhiêu* ion. Chúng đến và đi *nhanh thế nào* thì không ai biết.
 
 ## Ba cách đẩy {#sec:jum-three-pushes}
 
@@ -16,7 +16,7 @@ Bạn có thể đẩy một hỗn hợp bằng gì? Bằng bất cứ thứ gì
 Ba cách đẩy. Nhiệt làm dời một cân bằng thu nhiệt hoặc toả nhiệt. Áp suất làm dời một cân bằng có thể tích thay đổi. Một điện trường mạnh kéo các ion rời nhau. Dưới mỗi cách đẩy là điều mà phản ứng phải có thì cách ấy mới có tác dụng.
 :::
 
-- **Nhiệt độ.** Chất lỏng ấm lên vài độ trong khoảng một phần triệu của một giây. Đó là *cú nhảy nhiệt độ*. Cân bằng dời đi nếu phản ứng có toả nhiệt hoặc thu nhiệt (@der:far-van-t-hoff trong P2).
+- **Nhiệt độ.** Chất lỏng ấm lên vài độ trong khoảng một phần triệu của một giây. Đó là *cú nhảy nhiệt độ*. Cân bằng dời đi nếu phản ứng có toả nhiệt hoặc thu nhiệt (@der:far-van-t-hoff).
 - **Áp suất.** Áp suất giảm đột ngột. Cân bằng dời đi nếu hai bên có thể tích khác nhau.
 - **Điện trường.** Một điện trường mạnh làm cho một chất điện li yếu tách ra thêm một chút. Khi điện trường mất đi, các ion lại kết hợp.
 
@@ -73,7 +73,7 @@ $$ k_1 = \frac{1}{\qty{36e-6}{s} \times \qty{2.0e-7}{mol/L}} = \qty{1.4e11}{L/(m
 
 Vậy câu trả lời cho câu hỏi ở phần mở đầu là 40 *micrôgiây*. Nếu bạn đã viết 40 miligiây thì có nhiều người giống bạn. Khó mà đoán được rằng ít ion như thế lại tìm thấy nhau sớm đến vậy.
 
-Con số này có lớn không? Trong nước, hai chất cần gặp nhau thật sự có một giới hạn gần $7{,}4 \times 10^{9}$. Các ion của nước nhanh gấp 19 lần. Các điện tích trái dấu hút nhau, và điều này giúp được một ít. Phần còn lại là cách đi lạ lùng của proton: không proton nào chạy hết cả quãng đường. Mỗi phân tử nước trong một hàng trao một proton cho phân tử bên cạnh, như một hàng người chuyền nhau những xô nước (@sec:pro-relay trong P2). *Lần gặp nào cũng được tính*, Eigen nói, và proton đi xuyên qua cả một chuỗi liên kết hydrogen [@eigen1967].
+Con số này có lớn không? Trong nước, hai chất cần gặp nhau thật sự có một giới hạn gần $7{,}4 \times 10^{9}$. Các ion của nước nhanh gấp 19 lần. Các điện tích trái dấu hút nhau, và điều này giúp được một ít. Phần còn lại là cách đi lạ lùng của proton: không proton nào chạy hết cả quãng đường. Mỗi phân tử nước trong một hàng trao một proton cho phân tử bên cạnh, như một hàng người chuyền nhau những xô nước (@sec:pro-relay). *Lần gặp nào cũng được tính*, Eigen nói, và proton đi xuyên qua cả một chuỗi liên kết hydrogen [@eigen1967].
 
 ::: figure fig:jum-water-in-the-jump {fig=p4-13-water-in-the-jump width=1}
 Hai nhịp trong cùng một thứ nước. Bên trái: một ion oxonium và một ion hydroxide cách nhau ba phân tử, và các proton ở giữa chúng nhảy sang. Bên phải: một phân tử nước cùng chiếc đồng hồ của nó, reo khoảng hai lần mỗi ngày. Hình vẽ minh hoạ.

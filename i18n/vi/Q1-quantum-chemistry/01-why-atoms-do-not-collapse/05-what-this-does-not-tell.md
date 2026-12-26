@@ -1,7 +1,7 @@
 ---
 title: Điều mà tổng này không nói
 source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/05-what-this-does-not-tell.md
-source_hash: bc97f4c9
+source_hash: 2d90bf63
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Tổng của ta chỉ biết một con số, là $r$. Electron thật trong nguy
 Hai nguyên tử trong một cái ghế. Nguyên tử nào cũng có điểm thấp nhất của mình. Vì sao chúng không lún vào nhau?
 :::
 
-Điểm cuối cùng không phải chuyện nhỏ. Một viên sỏi ba gam có chừng $10^{24}$ electron. Từng nguyên tử thì an toàn, bạn đã biết rồi. Nhưng vì sao cả viên sỏi không co lại? Vì sao hai viên sỏi chiếm chỗ gấp đôi một viên? Đó là một câu hỏi mới, và hai khoản không trả lời được. Muốn trả lời thì cần nguyên lí Pauli (@law:orb-spin-pair trong P1), và năm 1976 Elliott Lieb đã viết một bài tổng quan về toàn bộ chứng minh [@lieb1976]. Chương 6 có nửa đầu của câu trả lời.
+Điểm cuối cùng không phải chuyện nhỏ. Một viên sỏi ba gam có chừng $10^{24}$ electron. Từng nguyên tử thì an toàn, bạn đã biết rồi. Nhưng vì sao cả viên sỏi không co lại? Vì sao hai viên sỏi chiếm chỗ gấp đôi một viên? Đó là một câu hỏi mới, và hai khoản không trả lời được. Muốn trả lời thì cần nguyên lí Pauli (@law:orb-spin-pair), và năm 1976 Elliott Lieb đã viết một bài tổng quan về toàn bộ chứng minh [@lieb1976]. Chương 6 có nửa đầu của câu trả lời.
 
 ::: check chk:what-this-does-not-tell
 1. Trong chương này, những kết quả nào phụ thuộc hệ số $C$, và những kết quả nào không?

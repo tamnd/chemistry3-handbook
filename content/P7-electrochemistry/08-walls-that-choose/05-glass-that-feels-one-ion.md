@@ -19,7 +19,7 @@ The skin of the glass, a sketch. The net of silicon and oxygen has places with a
 Where the glass touches water, its skin takes up water and becomes a gel. This gel is only about 10 nm thick, and there is one on each face, with dry glass between them [@wikipediaglasselectrode2026]. It has fixed minus charges, oxygen atoms with one bond to silicon. An $\ce{H+}$ from the water can sit down on such a place, and it can leave again. So $\ce{H+}$ crosses the border between water and skin, and at this border it comes to rest. You know what follows: a voltage, for each of the two faces.
 
 ::: law law:wal-selectivity (A wall that prefers one ion) {lean="none: the exchange balance of two ions on the places of a skin"}
-A glass has a skin with places for $\ce{H+}$. $\ce{Na+}$ can take them as well, but less easily. The voltage of the glass, sample minus a constant, is
+A glass has a skin with places for $\ce{H+}$. $\ce{Na+}$ can take them as well, but less easily. The voltage between the glass and the sample is
 $$ \Delta\varphi = \text{const} + \frac{RT}{F}\ln\bigl(a_{\ce{H}} + k\,a_{\ce{Na}}\bigr), $$ {#eq:wal-selectivity}
 where $a$ is an activity in the sample and $\Delta\varphi$ is the potential inside the glass minus that of the sample. The number $k$ is the *selectivity* of the glass for sodium against $\ce{H+}$. In our examples it is $10^{-11}$ or $10^{-12}$.
 :::

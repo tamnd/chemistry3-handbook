@@ -38,7 +38,7 @@ $$ \frac{s_1 + s_2 + s_3}{\sqrt3}, \qquad \frac{2s_1 - s_2 - s_3}{\sqrt6}, \qqua
 :::
 
 ::: figure fig:cmb-three-from-three {fig=f7-10-three-from-three width=1 interactive=three-from-three}
-The three combinations of the hydrogen atoms of ammonia. The size of a ball is its share, and its color is the sign. The first belongs to $\mathrm{a_1}$, and the two others are the pair $\mathrm{e}$.
+The three combinations of the hydrogen atoms of ammonia. The size of a ball is its share, and its colour is the sign. The first belongs to $\mathrm{a_1}$, and the two others are the pair $\mathrm{e}$.
 :::
 
 ::: figure fig:cmb-another-atom {fig=f7-10-start-from-another-atom width=1}

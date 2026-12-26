@@ -36,6 +36,14 @@ conventions:
   - "Carriers have one shape in every figure of B2: ATP is a triangle with three full corners, ADP one with two; NADH is a round tray with two dots, NAD⁺ an empty one; FADH₂ and QH₂ are square trays; H⁺ is a small plus in a circle. The helper figs/B2/_b2.py has them."
   - "Four colours stand for the four books of B2, each with a sign: carbon black, electrons blue, protons orange, Gibbs energy green."
 
+  - "In B3 every sequence is written from 5′ to 3′ and from left to right. When a page writes the second strand below, that strand runs the other way, and both ends of both strands are marked."
+  - "A gene is printed as the strand that has the letters of the message, with T for U. The machine reads the other strand."
+  - "Position 1 is the first letter of the message in the gene of insulin with its introns. A position in the message without introns has the words \"of the message\"."
+  - "A base pair has a middle dot, A·T and G·C. The hyphen is for a bond along the strand."
+  - "In B3 a letter is a nucleotide and a word is a codon. The picture of a text has limits, and Chapter 8 names them."
+  - "Each error rate of B3 stands twice: as a share for one letter, and as a count of errors in one text of a named length."
+  - "The four letters have one shape and one colour in every figure of B3: A and G are long, C and T short, A and T have two teeth, G and C three. The sugar is a small pentagon and the phosphate a circle with a minus. The helper figs/B3/_b3_strand.py has them."
+
 symbols:
   # B1 Biochemistry
   - latex: 'N'
@@ -290,4 +298,89 @@ symbols:
     meaning: "flux control coefficient of step i"
     concept: flux-control-coefficient
     volume: B2/13-traffic-lights
+
+  # B3 Molecular Biology for Chemists
+  - latex: 'f'
+    macro: ""
+    meaning: "share of errors: wrong ones divided by all, a pure number"
+    concept: proofreading
+    volume: B3/02-the-double-helix-as-a-material
+    local: false
+  - latex: '\Delta\Delta G'
+    macro: ""
+    meaning: "difference of two Gibbs energies: the wrong partner minus the right one, so it is positive when the wrong one is worse"
+    concept: base-mismatch
+    volume: B3/02-the-double-helix-as-a-material
+    local: false
+  - latex: 'Lk'
+    macro: ""
+    meaning: "linking number: how often the two strands of a closed ring go round each other, a whole number"
+    concept: linking-number
+    volume: B3/03-packing-two-metres
+    local: false
+  - latex: 'Tw'
+    macro: ""
+    meaning: "twist: turns of the two strands around the axis of the helix"
+    concept: dna-supercoiling
+    volume: B3/03-packing-two-metres
+    local: false
+  - latex: 'Wr'
+    macro: ""
+    meaning: "writhe: turns of the axis in space"
+    concept: dna-supercoiling
+    volume: B3/03-packing-two-metres
+    local: false
+  - latex: '\Delta Lk/Lk_0'
+    macro: ""
+    meaning: "share of missing turns (negative) or of turns too many (positive); most papers call it σ"
+    concept: dna-supercoiling
+    volume: B3/03-packing-two-metres
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: "new mutations for one letter and one copying"
+    concept: mutation
+    volume: B3/04-replication
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "speed of a machine: letters or amino acids in a second"
+    concept: dna-polymerase
+    volume: B3/04-replication
+    local: false
+  - latex: 'K_\mathrm{R}'
+    macro: ""
+    meaning: "dissociation constant of a repressor from its place on DNA"
+    concept: repressor
+    volume: B3/10-switches
+    local: false
+  - latex: 'w_i'
+    macro: ""
+    meaning: "weight of state i; the empty state has the weight 1"
+    concept: boltzmann-factor
+    volume: B3/10-switches
+    local: false
+  - latex: 'p_i'
+    macro: ""
+    meaning: "share of the time in state i: its weight divided by the sum of all weights"
+    concept: partition-function
+    volume: B3/10-switches
+    local: false
+  - latex: 'y'
+    macro: ""
+    meaning: "yield of one cycle of a PCR, from 0 to 1; many papers write E for it or for 1 + y"
+    concept: polymerase-chain-reaction
+    volume: B3/12-pcr
+    local: false
+  - latex: 'C_q'
+    macro: ""
+    meaning: "cycle in which the curve of a PCR crosses its threshold; the same as C with an index t in many papers"
+    concept: quantification-cycle
+    volume: B3/12-pcr
+    local: false
+  - latex: 'c'
+    macro: ""
+    meaning: "coverage: letters read divided by the letters of the text"
+    concept: sequencing-coverage
+    volume: B3/13-sequencing
     local: false

@@ -1,0 +1,16 @@
+key: robergs2004
+type: article
+authors: [Robert A. Robergs, Farzenah Ghiasvand, Daryl Parker]
+title: "Biochemistry of exercise-induced metabolic acidosis"
+journal: "American Journal of Physiology. Regulatory, Integrative and Comparative Physiology"
+volume: 287
+number: 3
+year: 2004
+pages: "R502-R516"
+doi: 10.1152/ajpregu.00114.2004
+url: https://doi.org/10.1152/ajpregu.00114.2004
+accessed: 2026-12-26
+open: false
+note: "Only the abstract was read, at Europe PMC. It says that there is no biochemical support for the idea that lactate production causes acidosis."
+uses:
+  B2/06: "One side of the quarrel about the source of the acid."

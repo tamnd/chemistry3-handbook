@@ -1,0 +1,38 @@
+# T2, chapter 8. Raoult's law for benzene and toluene at 1.01325 bar: x = (p - p_B) / (p_A - p_B) and y = x p_A / p, with the Antoine constants of the NIST WebBook
+# (figs/T2/_t2_numbers.py; for benzene they are used some 30 K above their range). The still picture is figs/T2/t2-08-lens-to-diagram.py.
+inputs:
+  - key: t
+    label: {en: "Temperature at which the mixture boils, in °C", vi: "Nhiệt độ sôi của hỗn hợp, tính bằng °C"}
+    min: 80.5
+    max: 110.5
+    step: 0.5
+    start: 92
+readout:
+  - key: x
+    label: {en: "Benzene in the liquid, in percent", vi: "Benzen trong chất lỏng, tính bằng phần trăm"}
+    digits: 1
+  - key: y
+    label: {en: "Benzene in the vapour, in percent", vi: "Benzen trong hơi, tính bằng phần trăm"}
+    digits: 1
+  - key: alpha
+    label: {en: "Relative volatility", vi: "Độ bay hơi tương đối"}
+    digits: 2
+say:
+  toluene:
+    en: "Nearly all of the liquid is toluene, and still the vapour has more than twice as much benzene."
+    vi: "Chất lỏng gần như toàn là toluen, vậy mà trong hơi có nhiều benzen hơn gấp hai lần."
+  middle:
+    en: "Here the horizontal line is long, and the point lies far above the diagonal."
+    vi: "Ở đây đoạn nằm ngang dài, và điểm nằm cao hơn nhiều so với đường chéo."
+  benzene:
+    en: "Nearly all of the liquid is benzene. The line gets short, and the point comes back to the diagonal."
+    vi: "Chất lỏng gần như toàn là benzen. Đoạn ngang ngắn lại, và điểm trở về gần đường chéo."
+checks:
+  - in: {t: 92}
+    out: {x: 50.4006288805, y: 71.6924997458, alpha: 2.49236944342, say: middle}
+  - in: {t: 80.5}
+    out: {x: 98.0260378979, y: 99.2304360368, alpha: 2.5965550723, say: benzene}
+  - in: {t: 110.5}
+    out: {x: 0.260099346766, y: 0.608497633957, alpha: 2.34768220675, say: toluene}
+  - in: {t: 100}
+    out: {x: 25.6568538321, y: 45.5773141741, alpha: 2.42664526517, say: middle}

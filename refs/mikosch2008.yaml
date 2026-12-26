@@ -1,0 +1,14 @@
+key: mikosch2008
+type: article
+authors: [J. Mikosch, S. Trippel, C. Eichhorn, R. Otto, U. Lourderaj, J. X. Zhang, W. L. Hase, M. Weidemüller, R. Wester]
+title: "Imaging Nucleophilic Substitution Dynamics"
+journal: Science
+volume: 319
+number: 5860
+year: 2008
+pages: 183-186
+doi: 10.1126/science.1150238
+open: false
+note: "Crossed beams of chloride and iodomethane with a camera. We read the abstract."
+uses:
+  O3/13: "The first report of the turn before the exchange. We read the abstract only; the numbers are from the review of the same group, mikosch2010."
