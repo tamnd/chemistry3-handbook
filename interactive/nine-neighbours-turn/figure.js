@@ -38,7 +38,7 @@ chbFigure("nine-neighbours-turn", (function () {
         ball(a, ATOMS[i][0] === "C" ? 3.5 : 10, hue(i), ATOMS[i][0] === "C" ? "" : ATOMS[i][0], i === v.at - 1);
       });
       ball(mid, 16, "#475569", "Gd", false);
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all) + '<text class="num" x="12" y="20" fill="' + hue(v.at - 1) + '">Gd–' + ATOMS[v.at - 1][0] + " " + t.num(m.far, 1) + " pm</text>";
+      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all) + '<text class="num" x="12" y="20" fill="' + hue(v.at - 1) + '">Gd-' + ATOMS[v.at - 1][0] + " " + t.num(m.far, 1) + " pm</text>";
     },
   };
 })());
