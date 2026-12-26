@@ -1,0 +1,11 @@
+key: pubchemmethylpiperidine2026
+type: web
+title: "PubChem, compound 12291, 1-methylpiperidine"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/12291
+accessed: 2026-12-24
+open: true
+note: "Highly flammable liquid and vapour (H225), severe burns of skin and eyes (H314), harmful or toxic if swallowed or on the skin."
+uses:
+  O3/09: "The hazard of N-methylpiperidine at its first mention."
