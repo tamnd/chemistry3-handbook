@@ -1,0 +1,8 @@
+"number of tiers": "số tầng"
+"part of all chains in the last tier": "phần của mọi chuỗi nằm ở tầng cuối"
+"12 tiers: 2048": "12 tầng: 2048"
+"one tier more:": "thêm một tầng:"
+"twice as many": "gấp đôi"
+"one half": "một nửa"
+"outer chains": "chuỗi ngoài"
+"Two graphs over the number of tiers from 1 to 12. In the upper one, with a scale in steps of ten, the dots of the outer chains lie on a straight line from 1 to 2048. In the lower one the part of all chains that lies in the last tier begins at 1, falls to 0.67 with two tiers and 0.57 with three, and stays near one half.": "Hai đồ thị theo số tầng từ 1 đến 12. Ở đồ thị trên, thang đo tăng theo từng bậc mười, các chấm của số chuỗi ngoài nằm trên một đường thẳng từ 1 đến 2048. Ở đồ thị dưới, phần của mọi chuỗi nằm ở tầng cuối bắt đầu từ 1, giảm còn 0,67 khi có hai tầng và 0,57 khi có ba tầng, rồi ở gần một nửa."
