@@ -1,7 +1,7 @@
 ---
 title: Hoa violet của ngày nay
 source: content/F6-history-of-chemistry-to-1945/03-the-sceptic/07-violets-of-today.md
-source_hash: cc6e4652
+source_hash: 291525d5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một phép thử bằng màu thấy được gì, và không thấy được g�
 
 *Bạn đoán.* Trong năm cái cốc có giấm, nước chanh, nước, baking soda hoà trong nước, và sữa. Bạn sẽ được bao nhiêu màu khác nhau? ______ Và hai cốc nào sẽ trông giống nhau? ______
 
-::: lab lab:scp-violets-of-today (Hoa violet của ngày nay) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces"}
+::: lab lab:scp-violets-of-today (Hoa violet của ngày nay) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces, plastic-cup 8 pieces"}
 
 Bạn cần khoảng một giờ, và nửa giờ trong đó là đợi nước bắp cải. Bạn cần bảy cốc nhựa trong lấy từ thùng đồ tái chế, một cái tô để ngâm bắp cải trong nước ấm, thêm một cốc lớn đựng nước bắp cải, mỗi cốc một thìa cà phê, một con dao và một cái thớt, một cây bút, một cái khay, giấy trắng để lót dưới các cốc, và một trang giấy để ghi chép. Cốc nhựa không vỡ, vì thế đừng dùng cốc thuỷ tinh. Bài này do hai người cùng làm, và một trong hai người là người lớn.
 
@@ -26,7 +26,7 @@ Bạn cần khoảng một giờ, và nửa giờ trong đó là đợi nước 
 - **Ai làm:** từ sáu tuổi trở lên, cùng một người lớn ngồi ở bàn suốt buổi.
 - **Vết bẩn:** nước bắp cải làm ố vải. Nếu đổ ra, lau bằng khăn ướt.
 - **Đổ bỏ:** đổ tất cả vào bồn rửa trong lúc vòi nước chảy. Bắp cải và phần chanh còn lại bỏ vào rác thực phẩm. Rửa tay bằng xà phòng.
-- **Nếu có chuyện không ổn:** hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Số cấp cứu được gọi trước khi có người không thở được, ngã quỵ, co giật hoặc gọi mãi không tỉnh [@poisoncontrolfirstaid2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
+- **Nếu có chuyện không ổn:** hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Nếu có người không thở được, ngã quỵ, co giật hoặc gọi mãi không tỉnh thì gọi số cấp cứu trước tiên [@poisoncontrolfirstaid2026]. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi cả hai số vào đây trước khi bắt đầu. Cấp cứu: ______ Trung tâm chống độc: ______
 :::
 
 1. Người lớn cắt 100 g bắp cải tím thành miếng nhỏ và rót 250 mL nước ấm lên trên, trong cái tô. Khuấy, rồi đợi nửa giờ. Rót nước bắp cải qua giấy lọc cà phê vào cốc lớn.
