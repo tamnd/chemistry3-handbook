@@ -1,0 +1,9 @@
+fabric,made_from,surface_days,surface_spread_days,seafloor_days,seafloor_spread_days,carbon_dioxide_percent,carbon_dioxide_spread_percent
+lyocell,cellulose,26.3,8.8,25.0,10.6,76.0,2.7
+modal,cellulose,29.8,6.7,25.0,10.6,81.4,2.0
+viscose,cellulose,23.8,3.8,22.2,7.5,82.2,1.2
+organic cotton,cellulose,30.8,11.7,41.7,7.0,81.2,0.0
+cotton,cellulose,39.7,8.1,29.8,10.3,,
+PLA,plastic,,,,,-0.2,2.0
+PET,plastic,,,,,-0.3,2.0
+polypropylene,plastic,,,,,-0.8,0.3

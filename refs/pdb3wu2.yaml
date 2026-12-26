@@ -1,0 +1,11 @@
+key: pdb3wu2
+type: web
+title: "Crystal structure analysis of Photosystem II complex, entry 3WU2"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/3WU2"
+accessed: 2026-12-25
+open: true
+note: "X-ray, 1.90 angstrom, from Thermosynechococcus vulcanus. From Y. Umena and others, Nature 473, 2011, pages 55 to 60, which was not opened. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B2/12: "The places of the four manganese ions, the calcium ion and the five oxygen atoms, computed from the coordinates of the first copy."

@@ -1,0 +1,14 @@
+key: taube1952
+type: article
+authors: [Henry Taube]
+title: "Rates and Mechanisms of Substitution in Inorganic Complexes in Solution"
+journal: Chemical Reviews
+volume: 50
+number: 1
+year: 1952
+pages: "69-126"
+doi: 10.1021/cr60155a003
+open: false
+note: "Title only. What it says is told after Taube's own lecture of 1983."
+uses:
+  I2/12: "Title only. The rule for the slow ions is told after the lecture of 1983."

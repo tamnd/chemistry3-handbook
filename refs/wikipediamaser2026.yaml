@@ -1,0 +1,11 @@
+key: wikipediamaser2026
+type: web
+title: "Maser"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Maser"
+accessed: 2026-12-25
+open: true
+note: "The first ammonia maser at Columbia University in 1953, with ammonia molecules in the upper state, at about 24.0 GHz, and the idea of Basov and Prokhorov in 1952."
+uses:
+  P5/01: "Who built the first maser, when, and at which frequency."

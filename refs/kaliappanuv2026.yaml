@@ -1,0 +1,12 @@
+key: kaliappanuv2026
+type: web
+authors: [Krishna P. Kaliappan]
+title: "Ultraviolet Spectroscopy, slides of the course CH-521 on interpretive molecular spectroscopy"
+publisher: "copy on the site of DAV University"
+year: 2026
+url: "https://davuniversity.org/images/files/study-material/CHE510B_UV-Visible%20Spectroscopy%20notes.pdf"
+accessed: 2026-12-24
+open: true
+note: "The table of rows of double bonds: cyclohexa-1,3-diene 256 nm in hexane. The slides have no year; 2026 is the year in which we read them."
+uses:
+  A2/05: "The band of cyclohexa-1,3-diene in Section 5.6."
