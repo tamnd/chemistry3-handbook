@@ -1,0 +1,12 @@
+key: collegedefrance2011
+type: report
+authors: [Collège de France]
+title: "The Letter 6. Academic year 2010-2011, with a special report on chemistry at the Collège de France"
+publisher: Collège de France
+year: 2011
+url: https://www.college-de-france.fr/media/en-publications/UPL2798753636020820039_Letter6.pdf
+accessed: 2026-12-27
+open: true
+note: "Read in parts. The special report on chemistry has the short lives of Charles Moureu and Charles Dufraisse: a tear gas that went bad, oxygen as the cause, and the substances that they named antioxygens."
+uses:
+  E3/07: "How the first antioxidants were found, in work on a tear gas."
