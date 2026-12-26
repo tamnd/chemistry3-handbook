@@ -1,7 +1,7 @@
 ---
 title: Trạng thái và toán tử
 source: content/Q1-quantum-chemistry/03-states-and-operators/index.md
-source_hash: ced8eefd
+source_hash: 155acd60
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Học xong chương này, bạn có thể:
 3. Mười lần gieo xúc xắc cho 1, 1, 2, 3, 3, 4, 5, 5, 6 và 6. Trung bình là bao nhiêu? Có lần gieo nào ra số ấy không?
 4. Hàm sóng của mức 2 trong hộp 1 nm là hàm nào, và nút của nó ở đâu?
 
-Đây là câu trả lời. Ở câu 1, đó là $(3; 3)$. Mũi tên chỉ dài ra gấp ba, nên nó là một vectơ riêng có giá trị riêng 3 (@def:eig-value trong F1). Ở câu 2, độ dài là 1, với góc nào cũng thế (@der:wav-euler trong F1). Ở câu 3, trung bình là 3,6, và không con xúc xắc nào ra được số ấy. Ở câu 4, đó là $\sqrt 2\,\sin 2\pi x$, với $x$ tính bằng nanômét, và nút ở chính giữa, tại 0,5 nm (@eq:box-height). Nếu câu 1 hay câu 2 khó với bạn, trước hết hãy mở F1 ở @sec:eig-shadows hoặc @sec:wav-which-way. F1 đã làm gì với các mũi tên thì chương này làm như thế với các hàm số.
+Đây là câu trả lời. Ở câu 1, đó là $(3; 3)$. Mũi tên chỉ dài ra gấp ba, nên nó là một vectơ riêng có giá trị riêng 3 (@def:eig-value). Ở câu 2, độ dài là 1, với góc nào cũng thế (@der:wav-euler). Ở câu 3, trung bình là 3,6, và không con xúc xắc nào ra được số ấy. Ở câu 4, đó là $\sqrt 2\,\sin 2\pi x$, với $x$ tính bằng nanômét, và nút ở chính giữa, tại 0,5 nm (@eq:box-height). Nếu câu 1 hay câu 2 khó với bạn, trước hết hãy mở F1 ở @sec:eig-shadows hoặc @sec:wav-which-way. F1 đã làm gì với các mũi tên thì chương này làm như thế với các hàm số.
 
 ## Dự đoán
 

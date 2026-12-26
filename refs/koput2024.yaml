@@ -1,0 +1,17 @@
+key: koput2024
+type: article
+authors:
+  - "Jacek Koput"
+title: "Toward Accurate Ab Initio Ground-State Potential Energy and Electric Dipole Moment Functions of Carbon Monoxide"
+journal: "Journal of Chemical Theory and Computation"
+volume: "20"
+number: "20"
+year: 2024
+pages: "9041-9047"
+doi: "10.1021/acs.jctc.4c01082"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500290/"
+accessed: 2026-12-25
+open: true
+note: "The text was read. License CC BY 4.0."
+uses:
+  P5/04: "The dipole of carbon monoxide in its shaking states, its direction, and the energy that breaks the molecule."

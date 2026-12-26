@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.49pt" height="125.11pt" viewBox="0 0 358.49 125.11">
 <!-- figure f7-07-prism-for-a-list from figs/F7/f7-07-prism-for-a-list.py, function prism; fig:apt-prism -->
-<metadata id="m3-figure">{"name": "f7-07-prism-for-a-list", "source": "figs/F7/f7-07-prism-for-a-list.py", "function": "prism", "labels": ["fig:apt-prism"], "sha256": "ee647c4ce870862c535ade295ed50c728891cdec520f33af14e81a9264d4e645", "kind": "drawing", "alt": "At the left a white ray goes into a glass prism, and six colored rays leave it. At the right the list 12, 0, 2 goes into a box with a sum sign, and three rows leave it: three times A1, once A2 and four times E."}</metadata>
+<metadata id="m3-figure">{"name": "f7-07-prism-for-a-list", "source": "figs/F7/f7-07-prism-for-a-list.py", "function": "prism", "labels": ["fig:apt-prism"], "sha256": "d9f32ce169ebfa843759e650835c6f2fbc6a233b5c8cb87eb9cacd1462475b0e", "kind": "drawing", "alt": "At the left a white ray goes into a glass prism, and six coloured rays leave it. At the right the list 12, 0, 2 goes into a box with a sum sign, and three rows leave it: three times A1, once A2 and four times E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

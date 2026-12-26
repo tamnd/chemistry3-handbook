@@ -1,7 +1,7 @@
 ---
 title: Một giai đoạn hay nhiều giai đoạn?
 source: content/P4-chemical-kinetics/04-one-step-or-many/index.md
-source_hash: cfc51b75
+source_hash: 04b27ca0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Sau chương này bạn có thể:
 3. Hãy viết hằng số cân bằng theo nồng độ cho $\ce{H2 + I2 <=> 2HI}$.
 4. Một bảng có ba hàng. Bạn cộng hai hàng đầu với nhau và được hàng thứ ba. Trong ba hàng có bao nhiêu hàng độc lập?
 
-Đây là câu trả lời. Ở câu 1, giai đoạn sơ cấp là một biến đổi trong một sự kiện duy nhất. Chất trung gian do một giai đoạn tạo ra và bị một giai đoạn sau dùng hết (@def:fas-elementary-step và @def:fas-intermediate ở P2, Chương 6). Ở câu 2, đó là khi B nhiều gấp ba lần A, vì khi ấy $0{,}30\,[\mathrm{A}] = 0{,}10\,[\mathrm{B}]$ (F1, Chương 7). Ở câu 3, đó là $K = [\ce{HI}]^2/([\ce{H2}][\ce{I2}])$ (P2, Chương 5). Ở câu 4, có hai hàng độc lập, vì hàng thứ ba không nói thêm điều gì mới (F1, Chương 3). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:fas-one-event.
+Đây là câu trả lời. Ở câu 1, giai đoạn sơ cấp là một biến đổi trong một sự kiện duy nhất. Chất trung gian do một giai đoạn tạo ra và bị một giai đoạn sau dùng hết (@def:fas-elementary-step và @def:fas-intermediate, Chương 6). Ở câu 2, đó là khi B nhiều gấp ba lần A, vì khi ấy $0{,}30\,[\mathrm{A}] = 0{,}10\,[\mathrm{B}]$ (F1, Chương 7). Ở câu 3, đó là $K = [\ce{HI}]^2/([\ce{H2}][\ce{I2}])$ (P2, Chương 5). Ở câu 4, có hai hàng độc lập, vì hàng thứ ba không nói thêm điều gì mới (F1, Chương 3). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:fas-one-event.
 
 ## Dự đoán
 

@@ -1,0 +1,12 @@
+key: pdb1cts
+type: dataset
+authors: [S. Remington, G. Wiegand, R. Huber]
+title: "1CTS: Crystallographic refinement and atomic models of two different forms of citrate synthase at 2.7 and 1.7 angstroms resolution"
+publisher: Protein Data Bank
+year: 1984
+url: https://www.rcsb.org/structure/1CTS
+accessed: 2026-12-25
+open: true
+note: "Citrate synthase from the heart of a pig, with citrate, open, 2.7 angstrom. The paper of 1982, doi 10.1016/0022-2836(82)90452-1, was not opened. CC0."
+uses:
+  B2/07: "One of the two shapes of the enzyme in Section 7.2, with our own measurement."

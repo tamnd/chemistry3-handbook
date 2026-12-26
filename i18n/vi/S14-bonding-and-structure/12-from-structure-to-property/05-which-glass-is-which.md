@@ -1,7 +1,7 @@
 ---
 title: Cốc nào là chất nào?
 source: content/S14-bonding-and-structure/12-from-structure-to-property/05-which-glass-is-which.md
-source_hash: 59cac748
+source_hash: ce727452
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bạn nhìn, khuấy một nhúm vào nước và một nhúm vào dầu ăn, r�
 - **Vật nhỏ:** đếm pin, kẹp giấy, đèn LED và điện trở trước khi bắt đầu và đếm lại lúc cuối. Nếu có người đã nuốt một trong những thứ ấy, hoặc có thể đã nuốt, hãy gọi số cấp cứu ngay lập tức và đến bệnh viện, kể cả khi người ấy thấy khoẻ. Nếu đếm lại mà thiếu một thứ, cũng làm như vậy.
 - **Dầu ăn đổ ra sàn thì trơn.** Lau ngay bằng giấy lau bếp.
 - **Đồ thí nghiệm, không phải đồ ăn.** Ghi câu ấy lên tờ giấy, lên cốc và lên thìa. Không thứ nào trong số đó trở về bếp nữa, và phần chất rắn còn lại không được cho trở lại vào gói.
-- **Vứt bỏ:** chất rắn khô bỏ vào thùng rác. Lau cát và dầu ăn bằng giấy lau bếp. Giấy thấm dầu chất thành đống có thể tự nóng lên (@sec:air-heap trong tập F2). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào một cái túi buộc kín, rồi bỏ vào thùng rác, xa mọi vật nóng. Nước có tinh bột, đường hoặc các muối thì đổ xuống bồn rửa với thật nhiều nước. Rửa tay.
+- **Vứt bỏ:** chất rắn khô bỏ vào thùng rác. Lau cát và dầu ăn bằng giấy lau bếp. Giấy thấm dầu chất thành đống có thể tự nóng lên (@sec:air-heap). Vì vậy hãy làm ướt giấy ấy bằng nước, cho vào một cái túi buộc kín, rồi bỏ vào thùng rác, xa mọi vật nóng. Nước có tinh bột, đường hoặc các muối thì đổ xuống bồn rửa với thật nhiều nước. Rửa tay.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nếu có người ăn hoặc uống thứ trong cốc,** hãy gọi trung tâm chống độc của nước bạn, kể cả khi người ấy thấy khoẻ. Ghi số của họ vào đây trước khi bắt đầu: ______ Nếu người ấy khó đánh thức, bị co giật hoặc khó thở, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
 

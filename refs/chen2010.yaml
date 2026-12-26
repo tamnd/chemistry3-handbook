@@ -1,0 +1,12 @@
+key: chen2010
+type: web
+authors: [Wei Chen, Christoph Tegenkamp, Herbert Pfnür, Thomas Bredow]
+title: "Color centers in NaCl by hybrid functionals"
+publisher: "arXiv, 1006.3935"
+year: 2010
+url: https://arxiv.org/abs/1006.3935
+accessed: 2026-12-25
+open: true
+note: "A computation on a crystal of salt with a missing chloride ion. It names the measured gap of 8.5 eV and the measured band at 465 nm. We did not open the older papers behind these two numbers."
+uses:
+  P5/09: "The gap of a crystal of salt and the band of an electron in the place of a missing ion."

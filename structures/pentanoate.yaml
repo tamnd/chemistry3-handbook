@@ -1,0 +1,15 @@
+id: pentanoate
+name: pentanoate ion
+formula: C5H9O2
+charge: -1
+smiles: "CCCCC(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-2.351, -0.071]
+    - [-1.485, 0.429]
+    - [-0.619, -0.071]
+    - [0.247, 0.429]
+    - [1.113, -0.071]
+    - [1.113, -1.071]
+    - [1.979, 0.429]

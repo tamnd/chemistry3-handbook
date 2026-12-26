@@ -1,0 +1,12 @@
+key: mikosch2010
+type: article
+authors: [Jochen Mikosch, Matthias Weidemüller, Roland Wester]
+title: "On the dynamics of chemical reactions of negative ions"
+journal: arXiv
+year: 2010
+url: https://arxiv.org/abs/1006.3851
+accessed: 2026-12-25
+open: true
+note: "A review by the group that built the camera. Figure 6 has the two images of iodide at 0.39 and 1.9 eV with circles of equal speed."
+uses:
+  O3/13: "The two images, the share of about 10 percent, the turn of 360 degrees, the machine, and the submerged pass. We read our numbers for the circles from Figure 6."

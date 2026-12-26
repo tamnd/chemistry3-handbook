@@ -1,0 +1,16 @@
+key: stei2016
+type: article
+authors: [Martin Stei, Eduardo Carrascosa, Martin A. Kainz, Aditya H. Kelkar, Jennifer Meyer, István Szabó, Gábor Czakó, Roland Wester]
+title: "Influence of the leaving group on the dynamics of a gas-phase SN2 reaction"
+journal: Nature Chemistry
+volume: 8
+number: 2
+year: 2016
+pages: 151-156
+doi: 10.1038/nchem.2400
+url: https://arxiv.org/abs/1710.07786
+accessed: 2026-12-25
+open: true
+note: "The text was read in the open manuscript, arXiv 1710.07786."
+uses:
+  O3/13: "The energy of 0.55 eV that chloride with iodomethane sets free."

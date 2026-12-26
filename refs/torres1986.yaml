@@ -1,0 +1,16 @@
+key: torres1986
+type: article
+authors: [N. V. Torres, F. Mateo, E. Meléndez-Hevia, H. Kacser]
+title: "Kinetics of metabolic pathways. A system in vitro to study the control of flux"
+journal: Biochemical Journal
+volume: 234
+number: 1
+year: 1986
+pages: "169-174"
+doi: 10.1042/bj2340169
+url: https://doi.org/10.1042/bj2340169
+accessed: 2026-12-25
+open: false
+note: "Only the abstract was read."
+uses:
+  B2/13: "That the shares of three enzymes add up to one in a measured path."
