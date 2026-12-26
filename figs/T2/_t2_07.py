@@ -4,7 +4,7 @@ import csv
 import math
 from pathlib import Path
 
-from _t2 import GREY, HEAT, RIGHT, STILL, WRONG, box, cross, flux, hatch, hook, link, page, says, words
+from _t2 import GREY, HEAT, RIGHT, STILL, WRONG, box, cross, flux, hatch, hook, link, page, says, tint, words
 from _t2_01 import graph, rect
 from _t2_03 import cup, thermometer
 from _t2_numbers import CONDUCTIVITY, H_PIPE, WATER, log_mean
@@ -13,8 +13,8 @@ from chb.figlib import BACK, FILL, FULL, MARK, figure
 
 __all__ = ["BACK", "COLD", "CONDUCTIVITY", "FILL", "FOUR", "FULL", "GREY", "HEAT", "H_PIPE", "MARK", "MILK", "RIGHT", "SHELL", "STEEL", "STILL", "WATER",
            "WRONG", "arrow", "box", "cascade", "chance", "co_flow", "composite", "cost", "counter", "cross", "cup", "deg", "figure", "flux",
-           "graph", "hatch", "hook", "ladder", "link", "log_mean", "measured", "page", "portions", "profile", "rect", "says", "scaled", "stream", "thermometer",
-           "whole", "words"]
+           "graph", "hatch", "hook", "ladder", "lines", "link", "oval", "log_mean", "measured", "page", "portions", "profile", "rect", "says", "scaled", "stream", "thermometer",
+           "tint", "whole", "words"]
 
 COLD = "#1F6FB8"                                                    # the cold stream
 STEEL, SHELL = "#6B7280", "#9CA3AF"
@@ -178,3 +178,21 @@ def chance(c, x, y, w, h, start, end, word=""):
 def ladder(x0, x1, lo, hi, value):
     """The place of a value on a logarithmic ladder from lo to hi."""
     return x0 + (x1 - x0) * math.log(value / lo) / math.log(hi / lo)
+
+
+def lines(c, g, points, against=True, width=2.2, at=(0.35, 0.55), heads=True):
+    """The hot and the cold line along the wall in the frame g, each with an arrow head in the direction of its stream."""
+    for which, colour, back in ((1, HEAT, False), (2, COLD, against)):
+        way = [g(p[0], p[which]) for p in points]
+        way = way[::-1] if back else way
+        c.path(way, color=colour, width=width)
+        if heads:
+            for s in at:
+                i = int(s * (len(way) - 1))
+                c.arrow(way[i], way[i + 6], color=colour, width=width)
+
+
+def oval(c, at, a, b, colour, k=0.8, width=1.0, layer=FILL, fill=None):
+    """An ellipse with the half axes a and b."""
+    pts = [(at[0] + a * math.cos(math.pi * i / 36), at[1] + b * math.sin(math.pi * i / 36)) for i in range(72)]
+    c.polygon(pts, fill=fill or tint(colour, k), color=colour, width=width, layer=layer)

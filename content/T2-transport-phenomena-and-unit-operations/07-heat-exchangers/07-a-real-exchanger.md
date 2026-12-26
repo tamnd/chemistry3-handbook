@@ -2,7 +2,7 @@
 title: A real exchanger
 ---
 
-A house needs fresh air, and in winter the used air takes the heat of the house along when it leaves. A box with thin sheets lets the two streams of air pass each other in counter-flow. A research group in Italy measured such a box and gave the numbers to everybody [@siegele2019]. Is the box as good as our formula says?
+A house needs fresh air, and in winter the used air takes the heat of the house along when it leaves. A box with thin sheets lets the two streams of air pass each other in counter-flow. A research group measured such a box and gave the numbers to everybody [@siegele2019]. Is the box as good as our formula says?
 
 ::: lab lab:hxr-real-steps (How many units has this box?) {kind=data data=T2/heat-exchangers}
 
