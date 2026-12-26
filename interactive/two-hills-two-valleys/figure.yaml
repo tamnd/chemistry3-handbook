@@ -1,0 +1,62 @@
+# O3, chapter 9. Two shapes with a fast door between them. The shares come from the two valleys, the products from the two passes:
+# part of B = 1/(1 + e^(D/RT)), with D = how much higher the valley or the pass of B lies, at 298.15 K. Heights are in kJ/mol from one zero. The
+# still picture is figs/O3/o3-09-two-hills-one-fast-valley.py.
+inputs:
+  - key: valleyA
+    label: {en: "Valley A, kJ/mol", vi: "Thung lũng A, kJ/mol"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+  - key: valleyB
+    label: {en: "Valley B, kJ/mol", vi: "Thung lũng B, kJ/mol"}
+    min: 0
+    max: 12
+    step: 1
+    start: 6
+  - key: passA
+    label: {en: "Pass A, kJ/mol", vi: "Đèo A, kJ/mol"}
+    min: 62
+    max: 86
+    step: 1
+    start: 80
+  - key: passB
+    label: {en: "Pass B, kJ/mol", vi: "Đèo B, kJ/mol"}
+    min: 62
+    max: 86
+    step: 1
+    start: 74
+readout:
+  - key: share
+    label: {en: "Share of shape B", vi: "Phần của dạng B"}
+    unit: "%"
+    digits: 1
+  - key: made
+    label: {en: "Part of the product that is P_B", vi: "Phần sản phẩm là P_B"}
+    unit: "%"
+    digits: 1
+say:
+  level:
+    en: "The two passes are equally high, so the products are 1 to 1. Move a valley: nothing happens to them."
+    vi: "Hai đèo cao bằng nhau nên hai sản phẩm là 1 : 1. Hãy dời một thung lũng: sản phẩm không đổi."
+  even:
+    en: "The two shapes are equally common. The products follow the passes."
+    vi: "Hai dạng nhiều như nhau. Sản phẩm đi theo hai đèo."
+  common:
+    en: "The common shape makes more product here. Now move only the valleys and watch the bar of the products."
+    vi: "Ở đây dạng phổ biến tạo nhiều sản phẩm hơn. Bây giờ chỉ dời hai thung lũng và nhìn thanh sản phẩm."
+  rare:
+    en: "The rare shape makes more product here. Now move only the valleys and watch the bar of the products."
+    vi: "Ở đây dạng hiếm tạo nhiều sản phẩm hơn. Bây giờ chỉ dời hai thung lũng và nhìn thanh sản phẩm."
+# By hand, first case: 6/2.479 = 2.420 and e^2.420 = 11.25, so the share is 1/12.25 = 8.2 % and the product 1 - 0.082 = 91.8 %.
+checks:
+  - in: {valleyA: 0, valleyB: 6, passA: 80, passB: 74}
+    out: {share: 8.16323078982, made: 91.8367692102, say: rare}
+  - in: {valleyA: 0, valleyB: 0, passA: 80, passB: 74}
+    out: {share: 50, made: 91.8367692102, say: even}
+  - in: {valleyA: 0, valleyB: 12, passA: 80, passB: 80}
+    out: {share: 0.783922284391, made: 50, say: level}
+  - in: {valleyA: 2, valleyB: 8, passA: 70, passB: 76}
+    out: {share: 8.16323078982, made: 8.16323078982, say: common}
+  - in: {valleyA: 5, valleyB: 3, passA: 62, passB: 86}
+    out: {share: 69.1425245615, made: 0.00624244609241, say: rare}
