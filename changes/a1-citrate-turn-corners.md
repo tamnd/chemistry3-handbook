@@ -1,2 +1,0 @@
-- Fixed: A1, the moving figure of the citrate molecule in Chapter 4 stays in its frame when it is turned and tilted to the end. The strip of seven verbs in the Vietnamese drawings of Chapters 8, 9 and 10 ends with "trả lời", as in the text.
-- Fixed: the table of symbols in the Vietnamese books of A1 and P1 now has Vietnamese names for all quantities. 83 names of A1, P1 and F6 were still missing, and the table printed them in English.

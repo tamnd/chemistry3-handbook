@@ -807,6 +807,10 @@ rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid
 slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
 slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
 effective molarity: nồng độ mol hiệu dụng
+rate constant from the common shape to its product: hằng số tốc độ từ dạng phổ biến tới sản phẩm của nó
+rate constant from the rare shape to its product: hằng số tốc độ từ dạng hiếm tới sản phẩm của nó
+rate constant from the rare shape to the common one: hằng số tốc độ từ dạng hiếm sang dạng phổ biến
+rate constant of the loss of all shapes together: hằng số tốc độ mất đi của mọi dạng cộng lại
 
 # P6 Chapter 13
 
@@ -843,6 +847,10 @@ rate constant of two growing chains that end: hằng số tốc độ tắt mạ
 rate constant of the transfer of a chain: hằng số tốc độ chuyển mạch
 share of the small radicals that start a chain: tỉ lệ gốc tự do nhỏ khơi mào được một mạch
 units that join for each start: số đơn vị nối vào cho mỗi lần khơi mào
+mean life of a growing chain: thời gian sống trung bình của một mạch đang phát triển
+transfer constant: hằng số chuyển mạch
+share of the ends that hand over a hydrogen atom: tỉ lệ lần tắt mạch có trao một nguyên tử hydrogen
+chance that a growing chain takes one more unit: xác suất một mạch đang phát triển nối thêm một đơn vị
 ceiling temperature: nhiệt độ trần
 reactivity ratio of an end of the first kind: tỉ số hoạt tính của đầu mạch loại một
 reactivity ratio of an end of the second kind: tỉ số hoạt tính của đầu mạch loại hai
@@ -881,3 +889,8 @@ exponent of the cost of a size: số mũ của chi phí theo cỡ
 good gas lost with the purge for each mole of argon: lượng khí tốt mất theo dòng xả cho mỗi mol argon
 price of pumping divided by the price of gas: giá bơm chia cho giá khí
 sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mol khí
+# B1 Biochemistry
+
+energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
+energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs
