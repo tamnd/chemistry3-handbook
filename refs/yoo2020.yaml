@@ -1,0 +1,14 @@
+key: yoo2020
+type: article
+authors: ["Ji Hyun Yoo", "Ji Won Kim", "Hae In Yong", "Ki Ho Baek", "Hyun Jung Lee", "Cheorun Jo"]
+title: "Effects of Searing Cooking on Sensory and Physicochemical Properties of Beef Steak"
+journal: "Food Science of Animal Resources"
+volume: "40"
+year: 2020
+pages: "44"
+doi: 10.5851/kosfa.2019.e80
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY-NC. Read in the copy of Europe PMC. Single numbers only. The numbers of R. H. Locker and G. J. Daines (1974) are taken from this paper, and we did not open the older one."
+uses:
+  E3/04: "Two groups of steaks, seared and not, weighed before and after."

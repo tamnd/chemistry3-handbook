@@ -1,0 +1,14 @@
+key: dilorenzo2025
+type: article
+authors: ["Emilia Di Lorenzo", "Francesca Romano", "Lidia Ciriaco", "Nunzia Iaccarino", "Luana Izzo", "Antonio Randazzo", "Pellegrino Musto", "Ernesto Di Maio"]
+title: "Periodic cooking of eggs"
+journal: "Communications Engineering"
+volume: "4"
+year: 2025
+pages: "5"
+doi: 10.1038/s44172-024-00334-w
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY-NC-ND. Read in the copy of Europe PMC: the introduction, the model and its table of numbers. We took single numbers and drew our own curves. The scale of the diffusion of heat in its text (10^-5 m2/s) does not agree with its own table, from which 1.4 x 10^-7 m2/s follows."
+uses:
+  E3/04: "How fast white and yolk set at each temperature, and how fast heat goes through an egg."

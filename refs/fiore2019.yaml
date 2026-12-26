@@ -1,0 +1,14 @@
+key: fiore2019
+type: article
+authors: ["Maria Carola Fiore", "Francesco Mercati", "Alfio Spina", "Sebastiano Blangiforti", "Gianfranco Venora", "Matteo Dell'Acqua", "Antonio Lupini", "Giovanni Preiti", "Michele Monti", "Mario Enrico Pè", "Francesco Sunseri"]
+title: "High-Throughput Genotype, Morphology, and Quality Traits Evaluation for the Assessment of Genetic Diversity of Wheat Landraces from Sicily"
+journal: "Plants"
+volume: "8"
+year: 2019
+pages: "116"
+doi: 10.3390/plants8050116
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY. Read in part: Table 1 and the methods for gluten. The numbers are in data/E3/gluten-of-wheat."
+uses:
+  E3/04: "Protein, wet gluten and dry gluten of 32 wheats."

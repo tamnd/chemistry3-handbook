@@ -1,0 +1,14 @@
+key: kuang2023
+type: article
+authors: ["Jian Kuang", "Pascaline Hamon", "Valérie Lechevalier", "Rémi Saurel"]
+title: "Thermal Behavior of Pea and Egg White Protein Mixtures"
+journal: "Foods"
+volume: "12"
+year: 2023
+pages: "2528"
+doi: 10.3390/foods12132528
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY. Read in part: the numbers for egg white without pea protein."
+uses:
+  E3/04: "The temperatures at which the proteins of egg white unfold and at which egg white sets."

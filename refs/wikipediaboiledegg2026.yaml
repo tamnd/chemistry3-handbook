@@ -1,0 +1,11 @@
+key: wikipediaboiledegg2026
+type: web
+title: "Boiled egg"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Boiled_egg
+accessed: 2026-12-27
+open: true
+note: "Read for the temperatures at which white and yolk get thick and firm."
+uses:
+  E3/04: "The steps of white and yolk between 55 and 85 °C."
