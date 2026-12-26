@@ -35,7 +35,7 @@ Ten H⁺ stand on the other side of the wall, and nothing has made ATP yet. Chap
 
 ## Other books {#sec:rsp-books}
 
-B1 has the walls and the haem. P7 has the cells in which one measures a potential, and the electrode of @sec:rsp-electrode. T11 has more on chains of steps in which one step holds up the others.
+B1 has the walls and the haem. P7 has the cells in which one measures a potential, and the electrode of @sec:rsp-electrode.
 
 ## Talk about it {#sec:rsp-talk}
 
