@@ -4,14 +4,14 @@ from _b1_00 import materials
 from chb.figlib import FULL, figure, tint
 
 STUFF = materials()
-PLAIN = {"water", "warm-water"}
+PLAIN = {"water", "warm-water", "paper"}
 GROUPS = [("from the kitchen and the drawer", [
               ("milk", ("milk",), "350 mL"), (r"vinegar, 5~\%", ("vinegar",), "120 mL"), ("red cabbage", ("red-cabbage",), "150 g"), ("salt", ("salt",), "18 g"), ("egg", ("egg",), "1"),
               ("apple", (7,), "300 g"), ("banana", (10,), "400 g"), ("strawberries", (12,), "100 g"), ("oil", ("vegetable-oil",), "15 mL"), ("yeast and sugar", ("yeast", "sugar"), "14 g, 20 g"),
-              ("coffee filters", ("coffee-filter",), "4"), ("ice; plain hand soap", ("ice", "soap"), "200 g; 1 g"), ("paper", ("paper",), "a few sheets")]),
+              ("coffee filters", ("coffee-filter",), "4"), ("ice; plain hand soap", ("ice", "soap"), "200 g; 1 g")]),
           ("from the pharmacy and other shops", [
               ("safety glasses", ("safety-glasses",), "a pair each"), ("thermometer", ("thermometer",), "1"), ("pocket scale, 0.01 g", ("pocket-scale",), "1"),
-              ("syringe, no needle", ("syringe",), "1"), ("iodine; vitamin C; gloves", ("iodine-tincture", "vitamin-c", "gloves"), "a drop; 1; a pair"),
+              ("syringe, no needle", ("syringe",), "1"), ("iodine; vitamin C; gloves", ("iodine-tincture", "vitamin-c", "gloves"), "3 drops; 1; a pair"),
               (r"rubbing alcohol, 70~\%", ("rubbing-alcohol",), "50 mL")])]
 SHOWN = {name for _, rows in GROUPS for _, names, _ in rows for name in names if isinstance(name, str)}
 assert SHOWN | PLAIN | {"fruit"} == set(STUFF), (SHOWN | PLAIN | {"fruit"}) ^ set(STUFF)
@@ -20,7 +20,7 @@ DX, DY = 0.46, 0.387
 
 
 @figure("b1-00-kit-matrix", size=(FULL, 3.6), aspect="auto", kind="map",
-        alt="A table of dots with nineteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 7, 10, 11, 12 and 14, the thermometer in 3, 7, 11 and 14, the pocket scale in 3, the syringe in 2. "
+        alt="A table of dots with eighteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 7, 10, 11, 12 and 14, the thermometer in 3, 7, 11 and 14, the pocket scale in 3, the syringe in 2. "
             "Milk serves in 2 and 3, vinegar in 2, 3, 5 and 7, red cabbage in 2 and 11, salt in 5, 7, 11 and 12, an egg in 5, an apple and oil in 7, a banana, iodine, vitamin C and gloves in 10, strawberries, ice, soap and alcohol in 12, "
             "yeast and sugar in 14. Chapters 1, 4, 6, 8, 9 and 13 have no dot.")
 def matrix(c):
