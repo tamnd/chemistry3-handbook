@@ -30,7 +30,7 @@ This is the most useful line of the chapter. Read it from the right to the left.
 How many kJ/mol does a factor of a million need at 25 °C? How many hydrogen bonds is this?
 
 *Solution.* From @eq:enz-factor
-$$ \Delta\Delta G = RT \ln 10^6 = \qty{2.479}{kJ/mol} \times 13.8 = \qty{34.2}{kJ/mol} . $$
+$$ \Delta\Delta G = RT \ln 10^6 = \qty{2.479}{kJ/mol} \times \qty{13.8}{} = \qty{34.2}{kJ/mol} . $$
 A hydrogen bond is worth 6 to \qty{30}{kJ/mol}. So between two and six of them are enough, if they are there *at the top* and not in the valley.
 
 *Check.* A factor of ten is \qty{5.7}{kJ/mol}, and six of these are \qty{34.2}{kJ/mol}.
@@ -77,7 +77,7 @@ The same paper says how firmly the enzyme holds the top. The constant is below \
 A reaction has a hill of \qty{80}{kJ/mol}. You have no enzyme but a stove. By what factor does the reaction get faster from 25 to 37 °C? What temperature do you need for a factor of a million?
 
 *Solution.* We take the hill as the energy of activation $E_\mathrm{a}$ in the equation of Arrhenius (@eq:fas-arrhenius-two-point). From \qty{298.15}{K} to \qty{310.15}{K} it gives
-$$ \exp\left[\frac{80\,000}{8.314}\left(\frac{1}{298.15} - \frac{1}{310.15}\right)\right] = 3.5 . $$
+$$ \exp\left[\frac{80\,000}{\qty{8.314}{}}\left(\frac{1}{\qty{298.15}{}} - \frac{1}{\qty{310.15}{}}\right)\right] = \qty{3.5}{} . $$
 For a million the bracket with the two temperatures must be $\ln 10^6 \times 8.314/80\,000 = \qty{1.436e-3}{1/K}$. So $1/T = 3.354 \times 10^{-3} - 1.436 \times 10^{-3} = \qty{1.918e-3}{1/K}$, and $T = \qty{521}{K}$, which is 248 °C.
 
 *Check.* A rule of the kitchen says "ten degrees more, two to four times faster". Twelve degrees and 3.5 times fit this rule.
