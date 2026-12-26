@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b2-03-water-around from figs/B2/b2-03-chain.py, function around; fig:adp-water-around -->
-<metadata id="m3-figure">{"name": "b2-03-water-around", "source": "figs/B2/b2-03-chain.py", "function": "around", "labels": ["fig:adp-water-around"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "particles", "alt": "Left, before: a row of three phosphates with four minus signs and one layer of water molecules around it, their hydrogen atoms towards the ions. Right, after: a row of two phosphates with three minus signs and a single phosphate with two, each with a layer of water of its own."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-water-around", "source": "figs/B2/b2-03-chain.py", "function": "around", "labels": ["fig:adp-water-around"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "particles", "alt": "Left, before: a row of three phosphates with four minus signs and one layer of water molecules around it, their hydrogen atoms towards the ions. Right, after: a row of two phosphates with three minus signs and a single phosphate with two, each with a layer of water of its own."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
