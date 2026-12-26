@@ -27,7 +27,7 @@ $$ \frac{1}{A}\frac{\mathrm dV}{\mathrm dt} = \frac{\Delta p}{\eta\left(r_\mathr
 
 Here $r_\mathrm{c}$ is the *resistance of the cake*, in metres for each kilogram. $R_\mathrm{cl}$ is the resistance of the cloth. The line is a model with one measured number for each solid. It says that a cake is a bed of grains that everybody shares fairly, and that its flow is slow.
 
-How large is $r_\mathrm{c}$? In 2019 a group in England filtered two mineral powders of nearly the same grain size. They found $5.9\times10^{10}$ m/kg for calcium carbonate and $7.4\times10^{11}$ m/kg for talc [@mahdi2019]. That is a factor of twelve. The grains of talc are flat like scales, and they lie on each other like leaves. So nobody computes $r_\mathrm{c}$ from the grain size alone. One measures it.
+How large is $r_\mathrm{c}$? In 2019 a group in England filtered two mineral powders of nearly the same grain size. They found $5.9\times10^{10}$ m/kg for calcium carbonate and $7.4\times10^{11}$ m/kg for talc [@mahdi2019]. That is a factor of twelve. The grains of talc are flat like scales, and they lie on each other like leaves. So nobody computes $r_\mathrm{c}$ from the grain size. One measures it.
 
 ::: theorem thm:scd-filtration (The time of a cake) {lean="none: one integral of a linear function"}
 At a constant pressure difference, and with a constant $r_\mathrm{c}$, the volume $V$ of filtrate needs the time

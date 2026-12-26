@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t2-11-vacuum-pan from figs/T2/t2-11-vacuum-pan.py, function views; fig:scd-vacuum-pan -->
-<metadata id="m3-figure">{"name": "t2-11-vacuum-pan", "source": "figs/T2/t2-11-vacuum-pan.py", "function": "views", "labels": ["fig:scd-vacuum-pan"], "sha256": "313057c2b9f2f50939f3606afb09d8d14e5abb67e39d2bc2ae1d25a7e599196c", "kind": "apparatus", "alt": "A tall round vessel, cut open, with a person beside it. Steam goes into a coil near the bottom. Crystals swim in the syrup. Vapour leaves above, goes through a condenser with cold water, and a pump takes the rest of the air."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-vacuum-pan", "source": "figs/T2/t2-11-vacuum-pan.py", "function": "views", "labels": ["fig:scd-vacuum-pan"], "sha256": "8e67a94a5c3412bf86195e8f817daba135fcbe3eb01842946eda63a3a0bef8bf", "kind": "apparatus", "alt": "A tall round vessel, cut open, with a person beside it. Steam goes into a coil near the bottom. Crystals swim in the syrup. Vapour leaves above, goes through a condenser with cold water, and a pump takes the rest of the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,6 +141,7 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.017" stroke="#9d174d" stroke-miterlimit="10" d="M 4.53 0 L 1.68 1.04 L 2.64 0 L 1.68 -1.04 Z M 4.53 0 " transform="matrix(0, 0.997, 0.997, 0, 122.672, 223.817)"/>
 </g>
+<path fill="none" stroke-width="0.598" stroke="#9d174d" stroke-miterlimit="10" d="M 60.07 -206.08 L 94.25 -206.08 L 124.33 -217.02 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="none" stroke-width="2.59" stroke="#6b7280" stroke-miterlimit="10" d="M 127.05 -22.85 L 127.05 -11.91 L 258.33 -11.91 L 258.33 -36.54 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 176.29 -11.91 L 191.9 -11.91 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="#1f2328" d="M 189.39 14.42 L 186.64 13.41 L 187.57 14.42 L 186.64 15.42 Z M 189.39 14.42 "/>
@@ -188,27 +189,27 @@
 <use xlink:href="#glyph-0-6" x="43.616" y="154.292"/>
 </g>
 <g fill="#9d174d">
-<use xlink:href="#glyph-0-7" x="134.732" y="227.913"/>
-<use xlink:href="#glyph-0-8" x="138.558" y="227.913"/>
+<use xlink:href="#glyph-0-7" x="17.504" y="204.739"/>
+<use xlink:href="#glyph-0-8" x="21.331" y="204.739"/>
 </g>
 <g fill="#9d174d">
-<use xlink:href="#glyph-0-9" x="142.018" y="227.913"/>
-<use xlink:href="#glyph-0-0" x="146.622" y="227.913"/>
-<use xlink:href="#glyph-0-1" x="150.108" y="227.913"/>
-<use xlink:href="#glyph-0-3" x="152.933" y="227.913"/>
-<use xlink:href="#glyph-0-10" x="157.018" y="227.913"/>
-<use xlink:href="#glyph-0-0" x="159.378" y="227.913"/>
+<use xlink:href="#glyph-0-9" x="24.79" y="204.739"/>
+<use xlink:href="#glyph-0-0" x="29.394" y="204.739"/>
+<use xlink:href="#glyph-0-1" x="32.88" y="204.739"/>
+<use xlink:href="#glyph-0-3" x="35.705" y="204.739"/>
+<use xlink:href="#glyph-0-10" x="39.79" y="204.739"/>
+<use xlink:href="#glyph-0-0" x="42.15" y="204.739"/>
 </g>
 <g fill="#9d174d">
-<use xlink:href="#glyph-0-5" x="165.099" y="227.913"/>
-<use xlink:href="#glyph-0-6" x="167.522" y="227.913"/>
+<use xlink:href="#glyph-0-5" x="17.504" y="215.648"/>
+<use xlink:href="#glyph-0-6" x="19.927" y="215.648"/>
 </g>
 <g fill="#9d174d">
-<use xlink:href="#glyph-0-0" x="174.602" y="227.913"/>
-<use xlink:href="#glyph-0-9" x="178.088" y="227.913"/>
-<use xlink:href="#glyph-0-8" x="182.692" y="227.913"/>
-<use xlink:href="#glyph-0-11" x="186.017" y="227.913"/>
-<use xlink:href="#glyph-0-12" x="190.764" y="227.913"/>
+<use xlink:href="#glyph-0-0" x="27.007" y="215.648"/>
+<use xlink:href="#glyph-0-9" x="30.493" y="215.648"/>
+<use xlink:href="#glyph-0-8" x="35.097" y="215.648"/>
+<use xlink:href="#glyph-0-11" x="38.423" y="215.648"/>
+<use xlink:href="#glyph-0-12" x="43.169" y="215.648"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-13" x="169.766" y="27.512"/>

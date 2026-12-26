@@ -17,7 +17,7 @@ def views(c):
     for x, name in ((2.2, "what you see"), (6.75, "between the grains"), (11.2, "what the scale says")):
         words(c, x, 6.9, name)
     c.circle((2.2, 3.7), 1.75, color="ink", width=1.4)
-    c.circle((2.2, 3.7), 1.65, color=None, fill=tint(SAND, 0.72))
+    c.circle((2.2, 3.7), 1.65, color=None, fill=tint(SAND, 0.72), layer=BACK)
     for x, y, r in ((1.7, 4.3, 0.75), (2.35, 4.1, 0.6), (2.9, 3.0, 0.55), (1.6, 2.9, 0.4)):
         c.circle((x, y), r, color=None, fill=tint(SAND, 0.15), layer=FILL)
     words(c, 2.2, 1.5, "dark is wet, pale is dry")

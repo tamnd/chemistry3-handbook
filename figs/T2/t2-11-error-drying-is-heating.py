@@ -27,6 +27,7 @@ def views(c):
     for t, _, m in rows:
         dot(c, h(t, m - end), WATER, r=0.08)
     half = next(i for i, r in enumerate(rows) if r[1] > 40)
-    c.segment(h(rows[half][0], 0), g(rows[half][0], 54), color=GREY, width=0.7, dash="dashed", layer=BACK)
-    words(c, 10.0, h(0, 2.4)[1], ["the skin passes 40 °C", f"when {100 * (1 - (rows[half][2] - end) / (rows[0][2] - end)):.0f} % of this", "water has gone"], pos="right")
-    says(c, 13.2, 0.3, "measured, one slice")
+    c.segment(h(rows[half][0], 0), h(rows[half][0], 5.6), color=GREY, width=0.7, dash="dashed", layer=BACK)
+    c.segment(g(rows[half][0], 18), g(rows[half][0], 54), color=GREY, width=0.7, dash="dashed", layer=BACK)
+    words(c, 10.0, h(0, 2.4)[1], ["the skin passes 40 °C", f"when {100 * (1 - (rows[half][2] - end) / (rows[0][2] - end)):.0f} \\% of this", "water has gone"], pos="right")
+    says(c, 13.2, 0.3, "measured on one slice")

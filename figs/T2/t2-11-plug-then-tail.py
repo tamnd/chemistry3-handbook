@@ -17,7 +17,7 @@ def views(c):
     for n, ink in ((1, WRONG), (5, STILL), (20, WATER)):
         c.path([g(i / 60, left_in_cake(i / 60, n)) for i in range(181)], color=ink, width=2.0)
     words(c, *g(1.1, 0.46), "one cell: all is mixed", pos="right", colour=WRONG)
-    words(c, *g(1.42, 0.13), "five cells", pos="right", colour=STILL)
+    words(c, *g(1.36, 0.178), "five cells", colour=STILL)
     words(c, 9.9, 5.6, ["twenty cells push", "nearly like a cork"], pos="right", colour=WATER)
     c.path([(9.85, 5.6), (6.0, 5.6), g(0.62, left_in_cake(0.62, 20))], color=tint(WATER, 0.4), width=0.6)
     words(c, 9.9, 3.9, ["dashed: a", "perfect cork"], pos="right", colour="mutedtext")

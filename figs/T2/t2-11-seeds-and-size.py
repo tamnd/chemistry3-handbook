@@ -15,7 +15,7 @@ from chb.figlib import FULL, figure
 def views(c):
     page(c, FULL, 3.0)
     g = graph(c, (1.5, 1.4, 9.4, 6.4), (-3.1, -0.9), (0, 1.1), [], [], "share of seed in the final mass", "width at the end by the width of the seeds")
-    for k, t in ((-3, "0.1 %"), (-2, "1 %"), (-1, "10 %")):
+    for k, t in ((-3, "0.1 \\%"), (-2, "1 \\%"), (-1, "10 \\%")):
         c.segment(g(k, 0), g(k, 1.1), color=tint(GREY, 0.6), width=0.5, layer=BACK)
         words(c, g(k, 0)[0], 1.1, t)
     for v in (1, 2, 5, 10):

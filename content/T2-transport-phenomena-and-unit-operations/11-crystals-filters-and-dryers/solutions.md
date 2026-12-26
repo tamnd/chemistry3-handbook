@@ -39,6 +39,10 @@ title: Answers
 ## The problems
 
 ::: answer exr:scd-size-from-seeds
+0.37 mm; 4.6 kg; 0.30 mm.
+:::
+
+::: solution exr:scd-size-from-seeds
 *(a)* The final mass is 50 times the mass of the seeds. The width grows by $50^{1/3} = 3.68$, to 0.37 mm.
 
 *(b)* The width has to grow by a factor of 6, so the mass grows by $6^3 = 216$. The seeds are $1000/216 = 4.6$ kg.
@@ -47,6 +51,10 @@ title: Answers
 :::
 
 ::: answer exr:scd-three-times-the-juice
+80 and 180 minutes; 100 minutes; 5 L.
+:::
+
+::: solution exr:scd-three-times-the-juice
 *(a)* Twice the volume needs four times the time, 80 minutes. Three times the volume needs nine times the time, 180 minutes.
 
 *(b)* $180 - 80 = 100$ minutes. That is five times as long as the first 10 L took.
@@ -55,6 +63,10 @@ title: Answers
 :::
 
 ::: answer exr:scd-read-the-bend
+The bend is at 3 h with $X_\mathrm{c} = 0.35$, and $X^*$ is about 0.05. The speeds are 1.5 and 0.21 kg/h.
+:::
+
+::: solution exr:scd-read-the-bend
 *Curve.* Up to 3 h the water falls by 1.5 kg in each hour, and then by less. So the bend is at 3 h, with 3.5 kg on 10 kg of cloth: $X_\mathrm{c} = 0.35$. The curve runs out at about 0.5 kg, so $X^*$ is about 0.05.
 
 *Symbols.* Before the bend it is 1.5 kg/h. Between 6 and 8 hours it is $(1.17 - 0.75)/2 = 0.21$ kg/h, a seventh of that.
@@ -63,6 +75,10 @@ title: Answers
 :::
 
 ::: answer exr:scd-wood-in-the-year
+About 1.2 kg of water; to about 9 percent; the salt melts, and the wood only swells.
+:::
+
+::: solution exr:scd-wood-in-the-year
 *(a)* From 6.2 to 16.0 percent it is 9.8 percent of 12 kg, or 1.2 kg of water. The table gets heavier by more than a litre of water, and wider too.
 
 *(b)* To about 9 percent of the dry mass. Then the boards have nothing to give and nothing to take in such a room.
@@ -71,6 +87,10 @@ title: Answers
 :::
 
 ::: answer exr:scd-hundred-kilograms
+119, 92, 12.5 and 0.014 kWh.
+:::
+
+::: solution exr:scd-hundred-kilograms
 *(a)* 430 MJ, or 119 kWh. (One kilowatt hour is 3.6 MJ.)
 
 *(b)* 330 MJ, or 92 kWh.
@@ -81,12 +101,20 @@ title: Answers
 :::
 
 ::: answer exr:scd-spoon-of-sugar
+About 20,000 crystals, and "between ten and forty thousand" is honest.
+:::
+
+::: solution exr:scd-spoon-of-sugar
 Take cubes of 0.5 mm. One of them has $1590\times(0.5\times10^{-3})^3 = 2.0\times10^{-7}$ kg, or 0.2 mg. So 4 g are about 20,000 crystals.
 
 If your guess of the width is a quarter too small, your count is $(4/3)^3 = 2.4$ times too large. The cube punishes each error in the width three times over. An honest answer is "between ten and forty thousand".
 :::
 
 ::: answer exr:scd-thin-cakes
+Three runs, with 710 s in all. The term of the cloth does not change.
+:::
+
+::: solution exr:scd-thin-cakes
 *(a)* Each run gives $V/n$ and takes $a(V/n)^2 + bV/n + t_\mathrm{c}$. Now multiply by $n$.
 
 *(b)*
@@ -104,6 +132,10 @@ Three runs are the best, and two are nearly as good. Between 2 and 3 the cost ha
 :::
 
 ::: answer exr:scd-cracked-cake
+75 percent; 40 L; half of the salt.
+:::
+
+::: solution exr:scd-cracked-cake
 *(a)* Only 2.5 L do any work. So 2.5 L of the salt water have left, and 75 percent is still there.
 
 *(b)* 40 L. Three quarters of it are wasted.
@@ -112,6 +144,10 @@ Three runs are the best, and two are nearly as good. Between 2 and 3 the cost ha
 :::
 
 ::: answer exr:scd-a-wetter-day
+3.3 h and 9.0 h. The smaller speed costs 4.9 h, the larger $X^*$ 0.8 h. In the air of the wet day 0.10 is never reached.
+:::
+
+::: solution exr:scd-a-wetter-day
 *(a)* On the dry day $m_\mathrm{s}/(A w_0) = 2/(3\times 0.100) = 6.67$ h. The first part takes $6.67\times 0.35 = 2.3$ h, and the second part
 $$ \qty{6.67}{h}\times 0.19\,\ln\frac{0.19}{0.09} = \qty{0.95}{h} . $$
 Together that is 3.3 h. On the wet day the same quotient is 16.7 h. The two parts are 5.8 h and $16.7\times 0.13\,\ln(0.13/0.03) = 3.2$ h, together 9.0 h.
@@ -122,6 +158,10 @@ Together that is 3.3 h. On the wet day the same quotient is 16.7 h. The two part
 :::
 
 ::: answer exr:scd-wind-or-patience
+K is held back by the air and needs the fan. M is held back by its inside and needs the knife.
+:::
+
+::: solution exr:scd-wind-or-patience
 *Curve.* For K half is gone after 2 h and after 4 h, a factor of 2. For M it is gone after 2 h and after 8 h, a factor of 4.
 
 *Symbols.* $m_\mathrm{s}/(A\,w_0)$ goes with the thickness, because twice the thickness is twice the mass on the same area. That is K, and its resistance is the air. $L^2/2D$ goes with the square. That is M, and its resistance is the inside.
@@ -132,6 +172,10 @@ The fan is for K, and the knife is for M. A knife helps K too, but only because 
 :::
 
 ::: answer exr:scd-press-first
+622 MJ; 236 MJ; 45 kJ of work save 386 MJ.
+:::
+
+::: solution exr:scd-press-first
 *(a)* $100\times(1.50 - 0.05) = 145$ kg of water, and $145\times 4.29 = 622$ MJ.
 
 *(b)* $100\times(0.60 - 0.05) = 55$ kg, and 236 MJ.
@@ -142,6 +186,10 @@ The fan is for K, and the knife is for M. A knife helps K too, but only because 
 :::
 
 ::: answer exr:scd-a-cake-that-packs
+F is the hard cake. For G, $n$ is about 0.8.
+:::
+
+::: solution exr:scd-a-cake-that-packs
 *(a)* Slurry F. Twice the pressure gives half the time each time.
 
 *(b)* The time for one volume goes with $r_\mathrm{c}/\Delta p$, so with $\Delta p^{\,n-1}$. For G each doubling gives a factor of about 0.87. From 50 to 400 kPa it is $26/40 = 0.65$ for a factor of 8. So $n - 1 = \ln 0.65/\ln 8 = -0.21$, and $n$ is about 0.8.

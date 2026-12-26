@@ -27,8 +27,8 @@ def views(c):
     band((4.6, top - one * vapour / 2), (9.0, 4.55), vapour, HEAT, 0.55)
     band((4.6, top - one * vapour - one * gone / 2), (9.0, 1.55), gone, GREY, 0.6)
     words(c, 2.5, m, ["heater:", "4.29 MJ"])
-    words(c, 9.2, 4.55, ["the vapour takes 2.45 MJ:", "57 % do the job"], pos="right", colour=HEAT)
-    words(c, 9.2, 1.55, ["warm air takes 1.84 MJ:", "43 % leave through the pipe"], pos="right", colour="mutedtext")
+    words(c, 9.2, 4.55, ["the vapour takes 2.45 MJ:", "57 \\% do the job"], pos="right", colour=HEAT)
+    words(c, 9.2, 1.55, ["warm air takes 1.84 MJ:", "43 \\% leave through the pipe"], pos="right", colour="mutedtext")
     c.segment((0.5, 0.45), (0.5, 0.45 + one), color="ink", width=1.0)
     for y in (0.45, 0.45 + one):
         c.segment((0.42, y), (0.58, y), color="ink", width=1.0)

@@ -37,7 +37,7 @@ The straight forecast and the curve, for the sand in the opening question. The c
 
 **Why it feels right.** A clean sieve does it, because nothing stays in it.
 
-**What is wrong.** The second litre has to pass through all that the first one has left. When the cake does the work, two litres take 40 minutes and not 20 (@thm:scd-filtration).
+**What is wrong.** The second litre has to pass through all that the first one has left. When the cake does the work, two litres take 40 minutes and not 20 (@sec:scd-cake-law).
 
 **A test.** Make coffee with a paper filter for one cup and for four cups, and look at the clock. Then say why the coffee also swells and packs.
 :::

@@ -27,5 +27,5 @@ def views(c):
     c.polygon([(10.2, 5.13), (10.32, 4.92), (10.08, 4.92)], fill=SAND, color=SAND, width=0.5, layer=MARK)
     words(c, 10.4, 5.0, "durum wheat", pos="right", colour=SAND)
     words(c, *g(73, 21.5), ["table salt", "melts away"], pos="left", colour="mutedtext")
-    words(c, *g(4, 1.2), "table salt takes nothing", pos="right", colour="mutedtext")
+    words(c, *g(22, 1.2), "table salt takes nothing", pos="right", colour="mutedtext")
     c.text((13.2, 0.3), "points measured, lines computed", pos="left", color="mutedtext", gap=0)

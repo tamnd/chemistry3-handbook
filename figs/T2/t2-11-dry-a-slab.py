@@ -21,7 +21,7 @@ def views(c):
         if clocks > 0.3:
             words(c, *g(0.05, slab(0.05, clocks, 30) + 0.05), name, pos="right", colour=WATER)
     words(c, *g(0.80, 0.98), "0.02", colour=WATER)
-    words(c, *g(0.55, 0.9), "0.1", colour=WATER)
+    words(c, *g(0.5, 0.86), "0.1", colour=WATER)
     words(c, 9.8, 5.6, ["The numbers are times,", "in clocks:"], pos="right")
     c.text((9.8, 4.7), "$t_L = L^2/2D$", pos="right")
     words(c, 9.8, 3.6, ["The skin is dry at once.", "The closed side waits."], pos="right", colour="mutedtext")

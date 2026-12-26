@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t2-11-inside-the-band from figs/T2/t2-11-inside-the-band.py, function views; fig:scd-inside-the-band -->
-<metadata id="m3-figure">{"name": "t2-11-inside-the-band", "source": "figs/T2/t2-11-inside-the-band.py", "function": "views", "labels": ["fig:scd-inside-the-band"], "sha256": "89b701bb349738f0717dfc397a29dfdc48a95d206692b408f40ee262035a2dc2", "kind": "phase-map", "alt": "Dissolved solid against the temperature. A solid line climbs to the right, and a dashed line runs above it. One path from hot to cold stays between the two lines. The other one crosses the dashed line and then falls down to the solid one."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-inside-the-band", "source": "figs/T2/t2-11-inside-the-band.py", "function": "views", "labels": ["fig:scd-inside-the-band"], "sha256": "55f25429b52f2c28f0ff1fd66c433e65db87a8d6302849a7869785221765c555", "kind": "phase-map", "alt": "Dissolved solid against the temperature. A solid line climbs to the right, and a dashed line runs above it. One path from hot to cold stays between the two lines. The other one crosses the dashed line and then falls down to the solid one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,17 +174,17 @@
 <use xlink:href="#glyph-1-11" x="81.328" y="25.262"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="250.337" y="61.01"/>
-<use xlink:href="#glyph-1-0" x="253.829" y="61.01"/>
-<use xlink:href="#glyph-1-5" x="256.658" y="61.01"/>
-<use xlink:href="#glyph-1-4" x="260.749" y="61.01"/>
-<use xlink:href="#glyph-1-0" x="264.08" y="61.01"/>
-<use xlink:href="#glyph-1-16" x="266.909" y="61.01"/>
+<use xlink:href="#glyph-1-12" x="255.064" y="101.428"/>
+<use xlink:href="#glyph-1-0" x="258.555" y="101.428"/>
+<use xlink:href="#glyph-1-5" x="261.385" y="101.428"/>
+<use xlink:href="#glyph-1-4" x="265.476" y="101.428"/>
+<use xlink:href="#glyph-1-0" x="268.806" y="101.428"/>
+<use xlink:href="#glyph-1-16" x="271.636" y="101.428"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="271.117" y="61.01"/>
-<use xlink:href="#glyph-1-13" x="275.934" y="61.01"/>
-<use xlink:href="#glyph-1-0" x="280.446" y="61.01"/>
+<use xlink:href="#glyph-1-17" x="275.843" y="101.428"/>
+<use xlink:href="#glyph-1-13" x="280.66" y="101.428"/>
+<use xlink:href="#glyph-1-0" x="285.172" y="101.428"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-1-18" x="148.21" y="70.577"/>

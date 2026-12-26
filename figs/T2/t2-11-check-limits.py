@@ -22,4 +22,4 @@ def views(c):
         c.path([g(0, 1)] + [g(t / 4, h(t / 4)) for t in range(1, 57)], color=WATER, width=1.9)
         if ks:
             words(c, *g(5.6, 0.62), "weak wind", pos="right", colour="mutedtext")
-            words(c, *g(0.35, 0.09), "strong", pos="right", colour=WATER)
+            words(c, *g(4.15, 0.25), "strong", colour=WATER)

@@ -39,7 +39,7 @@ def views(c):
     c.path([(x + 0.93, 3.8), (x + 0.93, 4.6)], color=GREY, width=1.1, arrow="->")
     m = (xs[3], 3.55)
     c.circle(m, 1.1, color="ink", width=1.6, dash="dotted")
-    c.circle(m, 1.03, color=None, fill=tint(SUGAR, 0.75))
+    c.circle(m, 1.03, color=None, fill=tint(SUGAR, 0.75), layer=BACK)
     c.circle(m, 0.72, color=SUGAR, width=0.8, fill="#FFFFFF", layer=FILL)
     c.arc(m, 0.42, 30, 300, color="ink", width=1.2, arrow="->")
     for a in (20, 110, 200, 290):

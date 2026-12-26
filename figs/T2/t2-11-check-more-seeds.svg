@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure t2-11-check-more-seeds from figs/T2/t2-11-check-more-seeds.py, function views; fig:scd-check-more-seeds -->
-<metadata id="m3-figure">{"name": "t2-11-check-more-seeds", "source": "figs/T2/t2-11-check-more-seeds.py", "function": "views", "labels": ["fig:scd-check-more-seeds"], "sha256": "16349e863b2ebfd17cb0f5d0ea23dceeac1a4a94e41cf8035e8684f4fa52bf84", "kind": "drawing", "alt": "Four crystals in a row, drawn to one scale, with the letters A to D: 10 millimetres is not shown, the widths are 2.15, 1, 0.46 and 0.10 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-check-more-seeds", "source": "figs/T2/t2-11-check-more-seeds.py", "function": "views", "labels": ["fig:scd-check-more-seeds"], "sha256": "5e29c845b37b976b4d3f9bb2c84e701765c450925987e330a0d5b3b15f2aa6ca", "kind": "drawing", "alt": "Four crystals in a row, drawn to one scale, with the letters A to D and the widths 2.15, 1.00, 0.46 and 0.10 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

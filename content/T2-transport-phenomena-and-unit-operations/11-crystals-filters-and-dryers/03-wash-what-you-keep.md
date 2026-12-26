@@ -66,7 +66,7 @@ The last line gives $c_2 = 2c_3$, the middle one $c_1 = 3c_3$, and the first one
 *Look back.* The water did not grow. It only worked three times. This is an ideal stage as in Chapter 8, with a solid in the place of the heavy liquid.
 :::
 
-In sugar mills the washing has the same idea. The encyclopedia of 1911 describes how the crystals in the drum were washed first with a thin syrup, and then with a thick one of the purest sugar [@britannicasugar1911]. Water alone would dissolve a part of the crystals. A syrup that is already full of sugar cannot.
+In sugar mills the washing has the same idea. The encyclopedia of 1911 describes how the crystals in the drum were washed first with a thin syrup, and then with a thick one of the purest sugar [@britannicasugar1911]. Pure water would dissolve a part of the crystals. A syrup that is already full of sugar cannot.
 
 ::: check chk:wash-what-you-keep
 1. A cake holds 2 L of old liquid. You stir it up with 2 L of water and filter again, three times. How much of the dirt is left?

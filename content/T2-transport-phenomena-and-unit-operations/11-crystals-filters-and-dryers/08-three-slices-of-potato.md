@@ -2,7 +2,7 @@
 title: Three slices of potato
 ---
 
-A crop that dries is a crop that keeps. How thick may you cut it? The clock says that twice the thickness needs four times the time. The wet surface says that it needs twice the time. Here are three slices that were really dried.
+A crop that dries is a crop that keeps. How thick may you cut it? The clock says that twice the thickness needs four times the time. The wet surface says that it needs twice the time. Here are three slices from a real dryer.
 
 ::: lab lab:scd-potato (Thickness or its square?) {kind=data data=T2/potato-slices}
 
@@ -45,6 +45,6 @@ Later they part. Half of the water was gone after 70, 124 and 175 minutes, and n
 
 So the honest answer is *neither*. The time for the first half goes nearly with the thickness, as it does when the air sets the speed. Later the slice of 10 mm falls behind, but it never comes near the square.
 
-What did we leave out? A piece of 15 by 30 by 40 mm is no wide slab. It dries through its edges too, and so the thick piece has shorter ways than its thickness says. The slices shrink while they dry. And from the first hour on their skins were no longer wholly wet. One slice for each thickness is also not much. If a second potato gave a tenth more or less, nobody would wonder.
+What did we leave out? A piece of 15 by 30 by 40 mm is no wide slab. It dries through its edges too, and so the thick piece has shorter ways than its thickness says. The slices shrink while they dry. And there was no flat part at all. The authors write that the speed had its largest value after a short time of warming up, and that it fell from then on [@boutelba2018]. One slice for each thickness is also not much. If a second potato gave a tenth more or less, nobody would wonder.
 
 Keep two things. A clock with a square is right for the *inside* and only for it. And a table like this one is better than a rule, if it is about your potato.

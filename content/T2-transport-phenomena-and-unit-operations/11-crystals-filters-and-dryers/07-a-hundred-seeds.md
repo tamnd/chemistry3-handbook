@@ -4,7 +4,7 @@ title: A hundred seeds
 
 A factory cannot look at each crystal. It shakes a sample through a tower of sieves and gets a table: so many of this size, so many of that. In this lab you let such a table grow, by hand.
 
-::: lab lab:scd-size-of-seeds (A table that grows) {kind=paper materials="squared-paper 1 piece, paper 1 piece"}
+::: lab lab:scd-size-of-seeds (A table that grows) {kind=activity materials=none}
 
 **The start.** A hundred seeds fall into ten classes. The numbers are invented.
 

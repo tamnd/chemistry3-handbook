@@ -60,7 +60,7 @@ So one gram holds 1.2 million of them.
 :::
 
 ::: figure fig:scd-seeds-and-size {fig=t2-11-seeds-and-size width=1 interactive=scd-seeds-and-size}
-The width at the end for each share of seed. On an axis with powers of ten it is a straight line with the slope one third. On screen you choose the share and the width of the seeds.
+The width at the end for each share of seed. On axes with powers of ten it is a straight line: a thousand times less seed gives ten times the width. On screen you choose the share and the width of the seeds.
 :::
 
 ## Slow at first {#sec:scd-slow-at-first}

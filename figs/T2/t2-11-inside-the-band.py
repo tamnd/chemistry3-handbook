@@ -24,7 +24,7 @@ def views(c):
     c.path([g(*start), g(52, start[1] - 0.03), g(47, start[1] - 0.07), g(41, sat(41) + 0.06), g(33, sat(33) + 0.015)], color="ink", width=1.6, arrow="->")
     assert start[1] - 0.03 > top(52)
     dot(c, g(*start), "ink")
-    words(c, *g(69, start[1] + 0.115), "start, hot", pos="right")
+    words(c, *g(70, sat(70) - 0.09), "start, hot", pos="right")
     words(c, *g(50.5, start[1] + 0.05), "births", pos="center", colour=WRONG)
     words(c, 10.2, g(0, sat(75))[1] - 0.1, ["limit of", "solubility"], pos="right", colour=WATER)
     words(c, 10.2, g(0, top(75))[1] + 0.1, ["births", "begin"], pos="right", colour=WRONG)

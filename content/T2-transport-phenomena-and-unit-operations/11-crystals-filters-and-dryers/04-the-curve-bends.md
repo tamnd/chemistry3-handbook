@@ -10,7 +10,7 @@ As long as the surface is wet, the heap behaves like a puddle. Vapour leaves the
 
 Evaporation costs heat, and the surface gets it from the air. So the wet solid stays cool. It takes the wet-bulb temperature that you met in Chapter 5, like any other wet cloth.
 
-There is a measurement that shows both. In 2018 a group in Algeria and France hung slices of potato in a stream of air of 51 °C and weighed them every half hour. The slices were 5, 10 and 15 mm thick [@boutelba2018]. In the first hour each of them lost about 0.8 kg of water on a square metre, the thick ones and the thin one. And after half an hour in air of 51 °C their surfaces had 25 or 26 °C.
+There is a measurement that shows both. In 2018 a group in Algeria and France hung slices of potato in a stream of air of 51 °C and weighed them every half hour. The slices were 5, 10 and 15 mm thick [@boutelba2018]. In the first hour each of them lost about 0.8 kg of water on a square metre, the thick ones and the thin one. And after half an hour in air of 51 °C their surfaces had 25 or 26 °C. A potato is a hard case, because its skin does not stay wet for long: the drying slowed down a little within this hour, and much more after it. Wet sand or a wet towel keeps the first part for much longer.
 
 So in this first part "which resistance?" has a clear answer: the air. More wind helps, warmer and drier air helps, and thinner slices do not make the surface dry any faster.
 
@@ -45,7 +45,7 @@ So the critical moisture is no constant of a solid. It depends on the grains, on
 A potato has no ways between grains. Its water sits in cells and has to walk to the skin by diffusion. Here you can draw the inside.
 
 ::: figure fig:scd-dry-a-slab {fig=t2-11-dry-a-slab width=1 interactive=scd-dry-a-slab}
-The water inside a slab that dries on its upper side only. The skin dries first, and the middle knows nothing of it for a long time. A model with one diffusion coefficient. On screen you choose the time and the wind.
+The water inside a slab that dries on its upper side only. The skin dries first, and the middle knows nothing of it for a long time. A model with one diffusion coefficient. The number at each line is the time, counted in clocks. On screen you choose the time and the wind.
 :::
 
 The clock of Chapter 1 rules this second part: $t_L = L^2/2D$. Which distance? It is the thickness if the solid dries on one side, and *half* the thickness if it dries on both sides. Twice as thick a slice needs four times the time, and no wind in the world helps.

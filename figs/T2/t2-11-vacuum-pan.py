@@ -29,7 +29,8 @@ def views(c):
     c.arrow((0.9, 2.75), (x0 + 0.3, 2.75), color=HEAT, width=1.6)
     words(c, 0.4, 3.15, "steam in", pos="right", colour=HEAT)
     c.arrow((m, 0.85), (m, 0.3), color=SUGAR, width=1.5)
-    words(c, m + 0.3, 0.45, "crystals in syrup", pos="right", colour=SUGAR)
+    words(c, 0.4, 1.1, ["crystals", "in syrup"], pos="right", colour=SUGAR)
+    c.path([(1.95, 1.1), (3.2, 1.1), (m - 0.1, 0.7)], color=SUGAR, width=0.6)
     # the way of the vapour
     c.path([(m, 7.8), (m, 8.2), (9.2, 8.2), (9.2, 7.3)], color=GREY, width=2.6)
     c.arrow((6.2, 8.2), (6.9, 8.2), color="ink", width=1.4)

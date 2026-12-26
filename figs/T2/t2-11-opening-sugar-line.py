@@ -18,8 +18,8 @@ def views(c):
     JUICE, SOLID = 1000, 150
     syrup, boiled = SOLID / 0.65, SOLID / 0.90
     assert [round(v) for v in (JUICE - syrup, syrup - boiled)] == [769, 64]
-    under_it = (("juice", "1000 kg", "85 % water"), ("syrup", "231 kg", "35 % water"), ("crystals in syrup", "167 kg", "10 % water"),
-                ("wet sugar", "76 kg", "1 % water"), ("dry sugar", "75 kg", "0.1 % water"))
+    under_it = (("juice", "1000 kg", "85 \\% water"), ("syrup", "231 kg", "35 \\% water"), ("crystals in syrup", "167 kg", "10 \\% water"),
+                ("wet sugar", "76 kg", "1 \\% water"), ("dry sugar", "75 kg", "0.1 \\% water"))
     y = 2.9
     # the jug
     glass(c, 0.55, y, 1.2, 1.9)
@@ -37,14 +37,14 @@ def views(c):
     # the drum
     m = (xs[3], y + 0.85)
     c.circle(m, 0.85, color="ink", width=1.6, dash="dotted")
-    c.circle(m, 0.80, color=None, fill=tint(SUGAR, 0.65))
+    c.circle(m, 0.80, color=None, fill=tint(SUGAR, 0.65), layer=BACK)
     c.circle(m, 0.52, color=SUGAR, width=0.8, fill="#FFFFFF", layer=FILL)
     c.arc(m, 0.3, 30, 300, color="ink", width=1.1, arrow="->")
     for a in (20, 110, 200, 290):
         p = math.radians(a)
         c.arrow((m[0] + 0.88 * math.cos(p), m[1] + 0.88 * math.sin(p)), (m[0] + 0.88 * math.cos(p) - 0.32 * math.sin(p), m[1] + 0.88 * math.sin(p) + 0.32 * math.cos(p)), color=STILL, width=1.1)
     # the dryer
-    c.polygon([(xs[4] - 0.95, y + 0.75), (xs[4] + 0.95, y + 0.35), (xs[4] + 0.95, y + 1.25), (xs[4] - 0.95, y + 1.65)], fill=tint(GREY, 0.85), color="ink", width=1.2)
+    c.polygon([(xs[4] - 0.95, y + 0.75), (xs[4] + 0.95, y + 0.35), (xs[4] + 0.95, y + 1.25), (xs[4] - 0.95, y + 1.65)], fill=tint(GREY, 0.85), color="ink", width=1.2, layer=BACK)
     for i in range(7):
         crystal(c, xs[4] - 0.75 + 0.25 * i, y + 0.88 - 0.052 * i, 0.17, i)
     flux(c, (xs[4] + 0.85, y + 0.95), (xs[4] - 0.8, y + 1.3), "heat")

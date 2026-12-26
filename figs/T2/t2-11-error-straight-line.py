@@ -19,5 +19,5 @@ def views(c):
     cross(c, *g(20, 0), r=0.17)
     words(c, *g(20.6, 5.7), "the curve bends, and the end comes long after", pos="right", colour=WATER)
     assert 2.9 < OPENING.water(20) < 3.0
-    words(c, *g(8.2, 3.0), ["the straight", "forecast"], pos="right", colour=WRONG)
-    says(c, 13.2, 0.3, "computed, the bend is invented")
+    words(c, *g(6.6, 3.0), ["the straight", "forecast"], pos="right", colour=WRONG)
+    says(c, 13.2, 0.3, "computed for an invented bend")
