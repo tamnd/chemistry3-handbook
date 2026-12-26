@@ -47,7 +47,7 @@ Các bảng năm 1929 dùng đơn vị cũ của phòng thí nghiệm, và ngày
 41,5 phần triệu thì trên cân là bao nhiêu? Với cái ống ở hình đầu chương, lực kéo bằng 1,06 gam. Từ trường giảm một nửa thì lực kéo chỉ còn một phần tư, vì lực kéo tỉ lệ với bình phương của từ trường.
 
 ::: figure fig:spn-eleven {fig=i2-06-one-gram-of-eleven-salts width=1}
-Lực kéo lên một gam của mười một muối ở gần nhiệt độ phòng [@ict1929]. Bảng không ghi nhiệt độ cho các muối của chromium, của đồng, và cho ba muối bị đẩy ra. Các thanh ở bên trái số không được vẽ đúng tỉ lệ, vì thế bạn khó mà nhìn thấy chúng.
+Lực kéo lên một gam của mười một muối ở gần nhiệt độ phòng [@ict1929]. Bảng không ghi nhiệt độ cho các muối của chromium, của đồng, và cho ba muối bị đẩy ra. Các thanh ở bên trái số 0 được vẽ đúng tỉ lệ, vì thế bạn khó mà nhìn thấy chúng.
 :::
 
 @fig:spn-eleven đặt mười một muối lên cùng một trục. Ba muối bị đẩy ra. Kẽm(II) có mười electron d, tức là năm cặp đầy đủ, nên không có gì lạ. Hai muối kia mới đáng chú ý: cobalt(III) với sáu ammonia, và sắt(II) với sáu cyanide (phần ghi chú của chương có một dòng về cyanide). Cả hai đều có sáu electron d, chỉ hơn số chỗ một electron, nên một cặp là đủ. Vậy mà chúng có đến ba cặp.

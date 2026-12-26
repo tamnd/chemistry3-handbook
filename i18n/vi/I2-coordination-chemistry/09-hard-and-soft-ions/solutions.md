@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:hsb-oxygen-or-sulfur
 1. Lưu huỳnh cho thuỷ ngân(II), oxygen cho sắt(III).
-2. Nickel(II) ở nhóm giữa, nên quy tắc không trả lời. Đoán nitrogen hoặc lưu huỳnh là hợp lí, còn "tôi không biết" thì hay hơn.
+2. Nickel(II) ở nhóm giữa, nên quy tắc không trả lời. Đoán nitơ hoặc lưu huỳnh là hợp lí, còn "tôi không biết" thì hay hơn.
 3. Không. Câu ấy nói rằng thuỷ ngân cư xử như thuỷ ngân. Nhiệt của các liên kết của nó sẽ là chỗ bắt đầu cho một lí do.
 4. Hỏi một hằng số với phân tử chỉ có lưu huỳnh, và một hằng số với phân tử chỉ có oxygen, cả hai ở cùng một lực ion. Hoặc hỏi cấu trúc tinh thể của kim loại ấy với cysteine.
 :::
@@ -122,7 +122,7 @@ Số dãy có 8 mặt ngửa bằng số cách chọn 2 trong 10 lần tung đ�
 :::
 
 ::: answer exr:hsb-coin
-1. $45 + 10 + 1 = 56$ dãy trong 1024, khoảng 5,5%. Vậy 8 trên 10 tốt hơn phần lớn các đồng xu, nhưng không tốt hơn nhiều.
+1. $45 + 10 + 1 = 56$ dãy trong 1024, khoảng 5,5 phần trăm. Vậy 8 trên 10 tốt hơn phần lớn các đồng xu, nhưng không tốt hơn nhiều.
 2. Một lần trong 512 lần.
 3. Sáu trên chín: sáu kim loại cứng.
 4. Nhôm, chromium và sắt(III) đúng, bạc, thuỷ ngân và cadmium cũng đúng. Manganese(II), magnesium và calcium sai. Lại sáu trên chín. Vậy quy tắc tốt hơn là chỉ dùng điện tích. Thắng một đồng xu là một cái xà thấp. Câu hỏi luôn là: bạn đã cho nó thi với đối thủ rẻ tiền nào?

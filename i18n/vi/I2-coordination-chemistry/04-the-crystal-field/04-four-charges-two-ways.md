@@ -97,7 +97,7 @@ Bây giờ đến hình vuông. Hãy bắt đầu từ hình bát diện rồi c
 - Những đám mây nằm bẹt trong mặt phẳng vẫn có đủ bốn điện tích của mình. So với *trung bình* thì chúng đi lên.
 
 ::: figure fig:cfs-pull {fig=i2-04-pull-two-away width=1 interactive=pull-two-away}
-Năm mức khi hai điện tích đi xa dần theo z. Ở mép trái, cả sáu đứng ở khoảng cách 1. Trung bình được giữ ở số không. Cột "đã đi hẳn" là các giá trị cho hình vuông. Tính với điện tích điểm và một đám mây của nickel(II); đây là mô hình, không phải số đo.
+Năm mức khi hai điện tích đi xa dần theo z. Ở mép trái, cả sáu đứng ở khoảng cách 1. Trung bình được giữ ở số 0. Cột "đã đi hẳn" là các giá trị cho hình vuông. Tính với điện tích điểm và một đám mây của nickel(II); đây là mô hình, không phải số đo.
 :::
 
 Hai cái kệ đã thành bốn mức. Hãy theo cặp màu tím từ bên trái. Nó tách ra ngay lập tức, vì $\mathrm{d}_{z^2}$ và $\mathrm{d}_{x^2-y^2}$ chỉ bằng nhau chừng nào z còn giống x và y. Khi hai điện tích ở xa gấp 1,13 lần những cái kia thì $\mathrm{d}_{z^2}$ đã xuống thấp hơn $\mathrm{d}_{xy}$.

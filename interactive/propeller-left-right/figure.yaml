@@ -23,7 +23,7 @@ inputs:
     start: 30
 readout:
   - key: atoms
-    label: {en: "Nitrogen atoms that fit, of 6", vi: "Số nguyên tử nitrogen trùng khít, trên 6"}
+    label: {en: "Nitrogen atoms that fit, of 6", vi: "Số nguyên tử nitơ trùng khít, trên 6"}
     unit: ""
     digits: 0
   - key: blades
@@ -39,7 +39,7 @@ say:
     vi: "Một cánh trùng khít, còn hai cánh kia nằm ngang qua chỗ trống."
   wrong:
     en: "All six nitrogen atoms fit, and no blade does. The blades go to the wrong side."
-    vi: "Cả sáu nguyên tử nitrogen đều trùng khít mà không cánh nào trùng. Các cánh đi về phía ngược lại."
+    vi: "Cả sáu nguyên tử nitơ đều trùng khít mà không cánh nào trùng. Các cánh đi về phía ngược lại."
   none:
     en: "Not yet. Turn the ion on the right until green rings appear."
     vi: "Chưa trùng khít. Hãy xoay ion bên phải cho đến khi hiện các vòng xanh lục."
