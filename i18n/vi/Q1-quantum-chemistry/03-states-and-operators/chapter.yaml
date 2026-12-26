@@ -1,10 +1,10 @@
 title: Trạng thái và toán tử
-budget: 48
+budget: 50
 concepts: [operator, expectation-value, orthogonality, stationary-state, commutator, uncertainty-principle]
 figures: [q1-03-one-dot-many-dots, q1-03-throw-the-electron, q1-03-three-views-one-electron, q1-03-average-is-a-balance, q1-03-average-of-nowhere, q1-03-spread-as-a-width, q1-03-check-average, q1-03-machine-for-functions, q1-03-turn-or-stretch, q1-03-matrix-and-operator, q1-03-two-functions-at-right-angles, q1-03-check-own-function, q1-03-clock-hands-along-a-line, q1-03-travelling-wave, q1-03-real-wave-stands, q1-03-sharp-energy-stands-still, q1-03-table-of-operators, q1-03-check-clock, q1-03-hands-of-two-states, q1-03-cloud-that-swings, q1-03-one-energy-each-time, q1-03-share-as-an-area, q1-03-parabola-in-parts, q1-03-sum-of-ten-functions, q1-03-measure-and-after, q1-03-check-shares, q1-03-order-matters, q1-03-order-of-x-and-p, q1-03-narrow-needs-many, q1-03-squeeze-one-widen-other, q1-03-products-of-the-box, q1-03-momentum-of-hydrogen, q1-03-check-not-the-instrument, q1-03-rules-page, q1-03-lab-draws-sheet, q1-03-error-average-as-value, q1-03-error-state-moves-because-it-must, q1-03-error-uncertainty-is-dirt, q1-03-problem-screens, q1-03-problem-quantum-beat, q1-03-opening-dots-of-electrons, q1-03-summary-states]
 data: [hydrogen-momentum]
 sources: [davisson1927, fein2019, goldstein2025, goulielmakis2010, hilgevoord2016, itano1993, kramida2024, lohmann1981, mccarthy1991, tonomura1989, zhu2012]
 source: content/Q1-quantum-chemistry/03-states-and-operators/chapter.yaml
-source_hash: 2bfb9ed8
+source_hash: 1a66fad3
 translator: agent:vi-2026-12
 reviewed_by: ""

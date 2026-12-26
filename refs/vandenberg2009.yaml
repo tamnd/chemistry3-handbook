@@ -1,0 +1,14 @@
+key: vandenberg2009
+type: article
+authors: [Henk van den Berg]
+title: "Global Status of DDT and Its Alternatives for Use in Vector Control to Prevent Disease"
+journal: "Environmental Health Perspectives"
+volume: 117
+number: 11
+year: 2009
+pages: "1656-1663"
+doi: 10.1289/ehp.0900785
+open: true
+note: "Read in full at PubMed Central, public domain."
+uses:
+  E2/11: "Who used DDT against malaria in 2009, and the resistance of the mosquitoes."

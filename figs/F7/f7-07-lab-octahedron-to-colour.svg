@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f7-07-lab-octahedron-to-colour from figs/F7/f7-07-lab-octahedron-to-colour.py, function lab; fig:apt-lab-net -->
-<metadata id="m3-figure">{"name": "f7-07-lab-octahedron-to-colour", "source": "figs/F7/f7-07-lab-octahedron-to-colour.py", "function": "lab", "labels": ["fig:apt-lab-net"], "sha256": "9d91da92ae854481509db5c99d9a02606a17546b63e650f8b65560d3ecd31492", "kind": "drawing", "alt": "At the left the net: a strip of six equal triangles, with one more triangle on its upper edge and one on its lower edge. The corners have numbers. At the upper edge of the strip they are 1, 2, 3, 1, at its lower edge 4, 6, 5, 4, the upper tip is 1 and the lower tip is 4. At the right the four closed bodies I to IV with their colored points."}</metadata>
+<metadata id="m3-figure">{"name": "f7-07-lab-octahedron-to-colour", "source": "figs/F7/f7-07-lab-octahedron-to-colour.py", "function": "lab", "labels": ["fig:apt-lab-net"], "sha256": "60645e741861409b06f61922577d4823880dc384c466a419da453adb1fa82252", "kind": "drawing", "alt": "At the left the net: a strip of six equal triangles, with one more triangle on its upper edge and one on its lower edge. The corners have numbers. At the upper edge of the strip they are 1, 2, 3, 1, at its lower edge 4, 6, 5, 4, the upper tip is 1 and the lower tip is 4. At the right the four closed bodies I to IV with their coloured points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
