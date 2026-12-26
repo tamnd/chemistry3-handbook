@@ -1,0 +1,13 @@
+key: cobb2016
+type: article
+authors: ["Matthew Cobb"]
+title: "A Speculative History of DNA: What If Oswald Avery Had Died in 1934?"
+journal: "PLOS Biology"
+volume: "14"
+year: 2016
+pages: "e2001197"
+doi: 10.1371/journal.pbio.2001197
+open: true
+note: "Read. CC BY. An essay that also tells the history as it was."
+uses:
+  B3/01: "How slowly the new idea was accepted, and what the experiment of 1952 left open."

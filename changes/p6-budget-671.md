@@ -1,0 +1,1 @@
+- Changed: The page budget of P6 is counted in the draft of the whole volume: 671 pages, of which 590 are the fourteen chapters, 37 the front matter, the back matter and the index, and 44 the solutions.
