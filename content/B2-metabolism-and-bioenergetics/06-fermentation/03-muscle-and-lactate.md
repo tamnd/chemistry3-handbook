@@ -30,9 +30,7 @@ The two ATP hold $2 \times 30.5 = 61$ kJ/mol of what would fall otherwise. Witho
 *Check.* The electrons: 24 in the glucose, and $2 \times 12$ in the lactate. The carbon: 6 and $2 \times 3$. No tray is left over.
 :::
 
-::: aside
-In this book we write −25.1 kJ/mol for the last step. Then its constant at 25 °C is $K' = e^{25.1/2.479} = 2.5 \times 10^4$. Do not read from it that a cell holds only lactate and no pyruvate. The quotient has the trays in it as well. With a thousand empty trays for each loaded one, the two sides are at rest with a few tens of lactate for one pyruvate.
-:::
+*A side note.* In this book we write −25.1 kJ/mol for the last step. Then its constant at 25 °C is $K' = e^{25.1/2.479} = 2.5 \times 10^4$. Do not read from it that a cell holds only lactate and no pyruvate. The quotient has the trays in it as well. With a thousand empty trays for each loaded one, the two sides are at rest with a few tens of lactate for one pyruvate.
 
 ## Count the H⁺ {#sec:fer-count-protons}
 

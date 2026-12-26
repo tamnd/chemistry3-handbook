@@ -31,12 +31,12 @@ You need paper, a pencil and a calculator. No substance is used, so you need no 
 | CO₂ | 44.01 | 1 | 0 |
 | hydrogen, H₂ | 2.016 | 0 | 2 |
 
-1. **Guess first.** In which of the three cases is the hole largest?
-2. **Turn** each mass into mmol.
-3. **Add up the carbon** and compare with the 60 mmol that went in.
-4. **Add up the electrons** and compare with the 240 mmol that went in.
-5. **Divide** the missing electrons by the missing carbon. Which product fits? How many mmol of it are there?
-6. **Doubt.** Take the largest mass of case B 2 percent higher. How much do the two missing numbers change?
+1. Guess first. In which of the three cases is the hole largest?
+2. Turn each mass into mmol.
+3. Add up the carbon and compare with the 60 mmol that went in.
+4. Add up the electrons and compare with the 240 mmol that went in.
+5. Divide the missing electrons by the missing carbon. Which product fits? How many mmol of it are there?
+6. Doubt. Take the largest mass of case B 2 percent higher. How much do the two missing numbers change?
 
 :::
 

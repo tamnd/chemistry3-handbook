@@ -6,7 +6,7 @@ Yeast eats sugar. Does it eat everything that looks like sugar to a chemist? And
 
 **Not yet tested by a person.** An AI agent wrote this lab from sources and from sums. What we expect does not come from a kitchen. No person has done this lab yet.
 
-::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,measuring adult=true materials="water 600 mL, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
+::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
 
 *The question.* What does yeast do with sugar, with starch, and with sugar and salt? Write down your guess first: which cup has the highest foam after an hour, and which one the lowest?
 
@@ -21,7 +21,7 @@ The dangers are gas in a closed vessel, an allergy, salt water, and cups that lo
 - *Warm water.* It comes from the tap with at most 40 °C, and the adult pours it. No kettle and no stove.
 - *Batteries.* A scale and a thermometer can have a button battery, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed.
 - *Who is there.* An adult is there from the first to the last step. No child under six years and no animal is in the room until all is put away.
-- *The same day.* Pour all four cups into the sink with much water. Nothing is kept. Wash the cups, the spoons, the tray, the table and your hands with soap.
+- *Throw away the same day.* All four cups go down the sink with much water, and the empty packets go into the bin. Nothing is kept. Wash the cups, the spoons, the tray, the table and your hands with soap.
 - *In an eye:* rinse at once with much running water, and somebody calls while you rinse [@poisoncontrol2026]. What else to do stands in @sec:b2-first-aid.
 :::
 
@@ -29,7 +29,7 @@ You need four clear plastic cups of the same shape that hold at least 400 mL, a 
 
 1. Write the four labels and put the cups on the tray (@fig:fer-lab-cups). Cup 1 gets water only. Cup 2 gets sugar, cup 3 starch, and cup 4 sugar and salt.
 2. Weigh what goes into the cups while they are dry: 10 g of sugar into cup 2, 10 g of starch into cup 3, 10 g of sugar and 5 g of salt into cup 4.
-3. The adult pours 150 mL of warm water into each cup. It has between 35 and 40 °C. Write down the temperature. Stir each cup with its own spoon.
+3. The adult pours 125 mL of warm water into each cup. It has between 35 and 40 °C. Write down the temperature. Stir each cup with its own spoon.
 4. Weigh 5 g of yeast into each cup, from a low height. Stir each one for half a minute.
 5. Dry the outside, take the spoons out and weigh each cup. Write down four masses and the time. This is minute 0.
 6. Every *ten minutes* hold the ruler outside beside each cup and measure how high the foam stands above the water. Go on for one hour. If the foam comes near the rim, stir it down, write "stirred" and go on.
