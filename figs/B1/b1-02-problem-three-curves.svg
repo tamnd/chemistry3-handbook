@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.82pt" height="212.47pt" viewBox="0 0 334.82 212.47">
 <!-- figure b1-02-problem-three-curves from figs/B1/b1-02-graphs.py, function three_curves; fig:wat-problem-ranges -->
-<metadata id="m3-figure">{"name": "b1-02-problem-three-curves", "source": "figs/B1/b1-02-graphs.py", "function": "three_curves", "labels": ["fig:wat-problem-ranges"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the energy from minus 28 to 4 kJ/mol against the distance from 0.3 to 2 nm. Curve P comes from below the frame and is still far under a dotted line at 2 nm. Curve Q runs from minus 6 to nearly 0 and crosses the dotted line at 0.7 nm. Curve R is steep at 0.34 nm, has a shallow valley at 0.38 nm and is zero from 0.8 nm on. The dotted line lies at minus 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-problem-three-curves", "source": "figs/B1/b1-02-graphs.py", "function": "three_curves", "labels": ["fig:wat-problem-ranges"], "sha256": "551b0e8fb7c0015545f3bdbe439939203f4d66637a181b639fb093e9362cadce", "kind": "graph", "alt": "A graph with the energy from minus 28 to 4 kJ/mol against the distance from 0.3 to 2 nm. Curve P comes from below the frame and is still far under a dotted line at 2 nm. Curve Q runs from minus 6 to nearly 0 and crosses the dotted line at 0.7 nm. Curve R is steep at 0.34 nm, has a shallow valley at 0.38 nm and is zero from 0.8 nm on. The dotted line lies at minus 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

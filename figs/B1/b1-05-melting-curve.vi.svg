@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-05-melting-curve from figs/B1/b1-05-melting-curve.py, function draw; fig:fld-melt -->
-<metadata id="m3-figure">{"name": "b1-05-melting-curve", "source": "figs/B1/b1-05-melting-curve.py", "function": "draw", "labels": ["fig:fld-melt"], "sha256": "454d6b8ffa738b3955d0c1bec5d3c2840f1158cea41bb9ac619c03ef1a9b29e9", "kind": "graph", "sidecar": "ad10b7ea2e0657c6e1cab08557ac6bbdb3ba131420433dbf9e97d5144e74b90b", "alt": "A graph of the open share of ribonuclease in percent against the temperature from 315 to 355 K. The curve lies near zero up to 325 K, climbs steeply, passes 50 percent at 335 K and is near 100 from 345 K on. Two marks show 10 percent at 330.9 K and 90 percent at 339.4 K."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-melting-curve", "source": "figs/B1/b1-05-melting-curve.py", "function": "draw", "labels": ["fig:fld-melt"], "sha256": "454d6b8ffa738b3955d0c1bec5d3c2840f1158cea41bb9ac619c03ef1a9b29e9", "kind": "graph", "sidecar": "adaa441e9e609d6d440115edee9946abb4ca8f6dac27202b3badb1cc8fffa9ad", "alt": "A graph of the open share of ribonuclease in percent against the temperature from 315 to 355 K. The curve lies near zero up to 325 K, climbs steeply, passes 50 percent at 335 K and is near 100 from 345 K on. Two marks show 10 percent at 330.9 K and 90 percent at 339.4 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
