@@ -42,7 +42,7 @@ For a round pipe these are the borders:
 | 2100 to 4000 | now the one, now the other |
 | above about 4000 | turbulent, in all common pipes |
 
-The borders are found by measuring. The lower one is quite safe. The upper one depends on care. In 1914 Stanton and Pannell sent air and water through a tube of 3.6 mm. With a common mouth the flow could stay smooth up to about 3000. With a mouth like a bell it stayed smooth up to 16,000 [@stantonpannell1914]. So above 2100 the smooth flow is like a pencil on its tip. It can stand, and a small push ends it.
+The borders are found by measuring. The lower one is safe. The upper one depends on care. In 1914 Stanton and Pannell sent air and water through a tube of 3.6 mm. With a common mouth the flow could stay smooth up to about 3000. With a mouth like a bell it stayed smooth up to 16,000 [@stantonpannell1914]. So above 2100 the smooth flow is like a pencil on its tip. It can stand, and a small push ends it.
 
 ::: example ex:cnv-tap (Water in a tap)
 Cold water runs with 0.50 m/s through a pipe of 15 mm. Is it smooth?

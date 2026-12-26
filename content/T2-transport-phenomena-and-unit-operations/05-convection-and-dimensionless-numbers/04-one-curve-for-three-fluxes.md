@@ -30,7 +30,7 @@ Our pipe shows it. From the friction, $f/8$ = 0.0033. From the heat, $j$ = 0.003
 A gauge at the pipe of @ex:cnv-one-pipe says that the wall holds the water back with $\tau_\mathrm s$ = 2.1 Pa. What is $h$?
 
 First the friction factor: $f/8 = \tau_\mathrm s/(\rho\bar u^2) = 2.1/(998\times0.80^2)$ = 0.0033. Then @eq:cnv-analogy, solved for $h$:
-$$ h = \frac f8\,\rho c_p\bar u\,\mathrm{Pr}^{-2/3} = 0.0033\times998\times4180\times0.80\times0.273 = \qty{3000}{W/(m^2.K)} . $$
+$$ h = \frac f8\,\rho c_p\bar u\,\mathrm{Pr}^{-2/3} = 0.0033\times998\times4180\times0.80\times0.273 = \qty{3000}{W/(m^2 K)} . $$
 
 *Look back.* The curve for heat gave 2900. Nobody has warmed the pipe.
 :::

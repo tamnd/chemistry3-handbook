@@ -57,9 +57,8 @@ Cover this part until you have your own three times.
 
 In the model $\tau$ is 62 minutes in air, 5.8 minutes in still water and 4.2 minutes in moved water. From air to water it falls ten times. From still to moved it falls by less than a third, although the spoon works hard.
 
-Three resistances stand in a row (@tbl:cnv-lab-rows): the film inside, the plastic wall and the film outside.
+Three resistances stand in a row, as the table shows: the film inside, the plastic wall and the film outside.
 
-::: table tbl:cnv-lab-rows
 | Resistance of 1 m² in 10⁻³ m² K/W | In air | In still water | In moved water |
 | --- | ---: | ---: | ---: |
 | inside, with $h$ = 500 | 2.0 | 2.0 | 2.0 |
@@ -67,8 +66,7 @@ Three resistances stand in a row (@tbl:cnv-lab-rows): the film inside, the plast
 | outside, with $h$ = 10, 500 and 2000 | 100 | 2.0 | 0.5 |
 | together | 103 | 5.3 | 3.8 |
 
-: The three resistances of the cup with the round values of our model.
-:::
+The values are the round ones of our model.
 
 In air the outside is 97 percent of the whole. So the first step into the water takes away nearly everything that held the heat back. After that the inside and the wall are the largest, and a spoon in the bowl does not reach them. *Stirring helps where the largest resistance is, and nowhere else.*
 

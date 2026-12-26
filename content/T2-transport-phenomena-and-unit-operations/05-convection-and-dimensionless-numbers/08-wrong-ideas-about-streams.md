@@ -25,7 +25,7 @@ On the left the wrong idea: one label on the bottle. On the right the same water
 
 **What is wrong.** Speed is one of four things in $\mathrm{Re}$. Syrup with 60 percent sugar that runs with 2 m/s through a pipe of 25 mm has $\mathrm{Re}$ = 1100 and is smooth. Water that creeps with 0.2 m/s through the same pipe has 5000 and is turbulent (@fig:cnv-error-turbulent-is-fast).
 
-**A test.** Pour honey from a jar, slowly and then with the jar tipped far over. The rod stays as smooth as glass. Then open a water tap by the same steps.
+**A test.** Pour honey from a jar, slowly and then with the jar tipped far over. The rod stays as smooth as glass. Then open a water tap by the same steps. @sec:cnv-reynolds has the number that sorts them.
 :::
 
 ::: figure fig:cnv-error-turbulent-is-fast {fig=t2-05-error-turbulent-is-fast width=1}

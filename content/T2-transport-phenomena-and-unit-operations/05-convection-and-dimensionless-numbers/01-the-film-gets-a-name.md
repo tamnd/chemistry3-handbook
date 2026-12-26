@@ -16,7 +16,7 @@ Its unit is W/(m² K).
 
 This is no law of nature. It is a division, and it always works. A law would say how large $h$ is, and that is the work of the next three sections. One warning on the sign: Volume T1 writes $h$ for the enthalpy of one kilogram. In this volume $h$ is always the heat transfer coefficient.
 
-For molecules we do the same. The flux is now a number of moles, and the difference is one of concentration.
+For molecules we do the same. The flux now counts moles, and the difference is one of concentration.
 
 ::: definition def:cnv-mass-transfer-coefficient (Mass transfer coefficient) {lean="none: a definition"}
 The **mass transfer coefficient** $k$ is the molar flux for each unit of difference in concentration between the surface and the fluid far from it:
@@ -39,7 +39,7 @@ No such film lies on the wall. The real temperature falls along a bent line, ste
 
 ::: example ex:cnv-film-and-back (From a coefficient to a film and back)
 Air at a window inside a room has $h$ = 8 W/(m² K), and $\lambda$ = 0.026 W/(m K) for still air. The film is
-$$ \delta = \frac{\qty{0.026}{W/(m.K)}}{\qty{8}{W/(m^2.K)}} = \qty{0.0033}{m} , $$
+$$ \delta = \frac{\qty{0.026}{W/(m.K)}}{\qty{8}{W/(m^2 K)}} = \qty{0.0033}{m} , $$
 about 3 mm. In a pipe with water at 0.8 m/s, $h$ is 2900 W/(m² K) and $\lambda$ = 0.60 W/(m K). There the film is 0.21 mm.
 
 Now go back. The bottom of a pot gives 6 W to each square centimetre of soup, that is 60,000 W/m², and it is 30 °C warmer than the soup. So $h = 60000/30$ = 2000 W/(m² K). Soup is mostly water, and the film is 0.3 mm.

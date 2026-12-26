@@ -42,6 +42,10 @@ title: Answers
 ## First steps
 
 ::: answer exr:cnv-five-flows
+*(a)* 0.028, smooth. *(b)* 1000, smooth. *(c)* 19,000, turbulent. *(d)* 2400, in between. *(e)* 20,000, turbulent.
+:::
+
+::: solution exr:cnv-five-flows
 - *(a)* 0.028. As smooth as a flow can be.
 - *(b)* 1000. Smooth.
 - *(c)* 19,000. Turbulent.
@@ -50,6 +54,10 @@ title: Answers
 :::
 
 ::: answer exr:cnv-film-from-h
+*(a)* 1.2 mm. *(b)* 2.6 mm. *(c)* 2.8 mm. *(d)* 6000 W/(m² K) and 30 kW. *(e)* 26 µm.
+:::
+
+::: solution exr:cnv-film-from-h
 - *(a)* 0.60/500 = 1.2 mm.
 - *(b)* 0.0257/10 = 2.6 mm.
 - *(c)* 0.14/50 = 2.8 mm.
@@ -58,18 +66,30 @@ title: Answers
 :::
 
 ::: answer exr:cnv-falling-ball
+*(a)* Two. *(b)* $F/(\rho u^2d^2)$. *(c)* One number is left, so $F$ is a fixed number times $\eta ud$.
+:::
+
+::: solution exr:cnv-falling-ball
 - *(a)* Five quantities, three units, so two numbers.
 - *(b)* $F/(\rho u^2d^2)$. A newton is kg m/s², and $\rho u^2d^2$ has the same unit.
 - *(c)* Now there are four quantities, $F$, $d$, $u$ and $\eta$, and one number, $F/(\eta ud)$. A rule with only one number says that this number is a constant. So $F$ grows with $\eta$, with $u$ and with $d$, each to the first power. The counting does not give the constant. Theory gives $3\pi$, and with it you have the ball of @eq:cro-stokes-einstein.
 :::
 
 ::: answer exr:cnv-cloth-from-chart
+K has 30 percent, L 50, M 50 and N 10. At 100 percent both thermometers show the same. The cloth stops where the heat that comes is equal to the heat that the vapour takes.
+:::
+
+::: solution exr:cnv-cloth-from-chart
 - *Curve:* K has 30 percent, L has 50, M has 50 and N has 10. A reading that is wrong by 3 percent is fine.
 - *Symbols:* at 100 percent. Then $\omega_\mathrm w = \omega$ for $T_\mathrm w = T$, and both thermometers show the temperature of the air.
 - *Particles:* the colder the cloth is, the more heat the air gives it, and the fewer molecules leave. At 20.4 °C the two are equal. The cloth stays cold *because* water goes on leaving.
 :::
 
 ::: answer exr:cnv-race-in-a-strip
+*(a)* 10 s. *(b)* 240 s. *(c)* The stream wins, and the strip shows too little. *(d)* 2.4 s, and the molecules win.
+:::
+
+::: solution exr:cnv-race-in-a-strip
 - *(a)* 10 cm at 1.0 cm/s: 10 s.
 - *(b)* $L^2/2D = (0.5\times10^{-3})^2/(1.04\times10^{-9})$ = 240 s.
 - *(c)* The stream wins by a factor of 24. Most of the molecules leave the strip without ever meeting the wall, and the strip shows far too little.
@@ -79,6 +99,10 @@ title: Answers
 ## Two ideas at once
 
 ::: answer exr:cnv-air-and-water
+*(b)* 50. *(c)* 15 times. *(d)* The water, 3.6 times as strongly.
+:::
+
+::: solution exr:cnv-air-and-water
 - *(a)* In $h = 0.023\,\mathrm{Re}^{0.8}\,\mathrm{Pr}^{1/3}\lambda/d$ the factor with $\mathrm{Re}$ and $d$ is the same for both, and it falls out of the ratio.
 - *(b)* $(0.60/0.0257)\times(7.0/0.71)^{1/3} = 23.3\times2.14$ = 50.
 - *(c)* $\mathrm{Re}$ is the same, so the speeds go like $\eta/\rho$: $1.52\times10^{-5}/1.00\times10^{-6}$ = 15 times.
@@ -86,6 +110,10 @@ title: Answers
 :::
 
 ::: answer exr:cnv-two-tanks-cool
+*(b)* 3.0 min and 30 min. *(c)* 2.8 min and 28 min. *(d)* Everything takes 50 times as long.
+:::
+
+::: solution exr:cnv-two-tanks-cool
 - *(a)* The water gives off $hA\,(T - T_\mathrm{out})$ in a second and loses $\rho c_pV$ joules for each degree. So the difference falls by the share $hA/(\rho c_pV)$ in each second. One over this share is the mean time.
 - *(b)* For 1 L the wall is 0.0461 m²: $998\times4180\times0.0010/(500\times0.0461)$ = 181 s, or 3.0 min. For 1000 L it is ten times as long, 30 min.
 - *(c)* The difference falls from 50 °C to 20 °C, and $\ln(50/20)$ = 0.92. That gives 2.8 min and 28 min.
@@ -93,6 +121,10 @@ title: Answers
 :::
 
 ::: answer exr:cnv-dry-with-friction
+*(a)* 0.0025. *(b)* 0.035 m/s. *(c)* 1.1 kg. *(d)* 1.8 kg.
+:::
+
+::: solution exr:cnv-dry-with-friction
 - *(a)* $f/8 = 0.30/(1.20\times10^2)$ = 0.0025.
 - *(b)* $k = 0.0025\times10\times0.61^{-2/3}$ = 0.035 m/s.
 - *(c)* The difference is half of 17.3 g/m³, that is 8.6 g/m³. The flux is $0.035\times8.6$ = 0.30 g for each square metre in a second, or 1.1 kg in an hour.
@@ -100,12 +132,20 @@ title: Answers
 :::
 
 ::: answer exr:cnv-points-to-one-line
+All six lie within 3 percent of the line. Set 3 lies farthest to the right, because its pipe is the widest.
+:::
+
+::: solution exr:cnv-points-to-one-line
 - *Symbols:* set 1 has $\mathrm{Re}$ = 18,700 and 27,500 with $f$ = 0.0267 and 0.0240. Set 2 has 11,700 and 31,700 with 0.0302 and 0.0241. Set 3 has 85,000 and 114,000 with 0.0190 and 0.0176. All six lie within 3 percent of the line.
 - *Curve:* set 3 lies farthest to the right. Its stream is slower than the fastest one of set 2, but its pipe is more than four times as wide.
 - *Particles:* the eddies are the same, measured with the width of the pipe as a ruler, and the quiet layer is the same share of the width. The molecules, the speed and the size are not the same.
 :::
 
 ::: answer exr:cnv-wind-chill
+*(a)* It makes it thinner. *(b)* 2 °C. *(c)* In air of 2 °C a dry pipe does not freeze. *(d)* No.
+:::
+
+::: solution exr:cnv-wind-chill
 - *(a)* It makes the film thinner. Warm skin loses heat faster, and so it feels as in colder air at rest.
 - *(b)* 2 °C. It has no heat of its own to lose. The wind only brings it to the temperature of the air sooner.
 - *(c)* The pipe gets as cold as the air, faster than without wind, but never colder [@wikipediawindchill2026]. In air of 2 °C a dry pipe does not freeze.
@@ -113,6 +153,10 @@ title: Answers
 :::
 
 ::: answer exr:cnv-which-resistance
+*(a)* 3 times. *(b)* 2.5 percent. *(c)* Which part of the whole resistance the film is.
+:::
+
+::: solution exr:cnv-which-resistance
 - *(a)* By the factor 3, if the sheet is at its wet-bulb temperature. Heat and vapour both cross the film of air, and nothing else holds them back.
 - *(b)* Before: $1/8 + 0.10/0.040 + 1/10$ = 2.73 m² K/W. After: $0.125 + 2.5 + 0.033$ = 2.66. The loss grows by 2.5 percent.
 - *(c)* In the sheet the film is the whole resistance, and in the wall it is 4 percent of it.

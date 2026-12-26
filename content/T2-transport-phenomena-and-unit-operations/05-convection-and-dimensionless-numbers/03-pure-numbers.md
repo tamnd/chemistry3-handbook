@@ -30,7 +30,7 @@ The friction $\tau_\mathrm s$ depends on four things: $\rho$, $\bar u$, $d$ and 
 A rule between $n$ quantities, whose units are built from $r$ independent basic units, can be written as a rule between $n - r$ pure numbers.
 :::
 
-*Why this is so.* Try a product of powers of the $n$ quantities. Its unit is a product of powers of the basic units, and each of these powers must be zero. That is one equation for each basic unit, so $r$ equations for $n$ unknown powers. Volume F1 has counted what is left when $r$ independent equations bind $n$ unknowns: $n - r$ free directions (@eq:bal-free). Each free direction is a pure number. That *every* true rule can be written with them alone follows from the being with the other ruler: what changes with the ruler cannot be in the rule on its own.
+*Why this is so.* Try a product of powers of the $n$ quantities. Its unit is a product of powers of the basic units, and each of these powers must be zero. That is one equation for each basic unit, so $r$ equations for $n$ unknown powers. Volume F1 has counted what is left when $r$ independent equations bind $n$ unknowns: $n - r$ free directions (@eq:bal-free). Each free direction is a pure number. That *every* true rule can be written with nothing else follows from the being with the other ruler: what changes with the ruler cannot be in the rule on its own.
 
 A word of care. "Independent" is needed. If two basic units come only as a pair, they count as one.
 
@@ -48,10 +48,10 @@ You can choose the three numbers in many ways. Good ones have a meaning.
 
 The first is $\mathrm{Re}$. The second belongs to the fluid. It compares how fast the push spreads with how fast heat spreads, $\eta/\rho$ with $a = \lambda/(\rho c_p)$. For molecules $D$ stands in the place of $a$:
 $$ \mathrm{Pr} = \frac{\eta/\rho}{a} = \frac{\eta c_p}{\lambda} , \qquad \mathrm{Sc} = \frac{\eta/\rho}{D} . $$ {#eq:cnv-prandtl}
-They are the **Prandtl number** and the **Schmidt number**. The third has the answer in it.
+They are the *Prandtl number* and the *Schmidt number*. The third has the answer in it.
 
 ::: definition def:cnv-nusselt-sherwood (Nusselt number and Sherwood number) {lean="none: a definition"}
-The **Nusselt number** of a wall with the length $L$ and its brother for molecules, the **Sherwood number**, are
+The *Nusselt number* of a wall with the length $L$ and its brother for molecules, the *Sherwood number*, are
 $$ \mathrm{Nu} = \frac{hL}{\lambda} = \frac{L}{\delta} , \qquad \mathrm{Sh} = \frac{kL}{D} = \frac{L}{\delta} , $$ {#eq:cnv-nusselt}
 each with its own film $\delta$ and with the conductivity or the diffusion coefficient *of the fluid*. For a pipe $L$ is $d$.
 :::
@@ -85,7 +85,7 @@ Water of 20 °C runs with 0.80 m/s through a smooth pipe of 25 mm. How well does
 
 First the kind of flow: $\mathrm{Re} = 998\times0.80\times0.025/0.00100$ = 20,000. It is turbulent. Then the curve:
 $$ \mathrm{Nu} = 0.023\times20000^{0.8}\times7.0^{1/3} = 121 , $$
-$$ h = \frac{\mathrm{Nu}\,\lambda}{d} = \frac{121\times\qty{0.60}{W/(m.K)}}{\qty{0.025}{m}} = \qty{2900}{W/(m^2.K)} . $$
+$$ h = \frac{\mathrm{Nu}\,\lambda}{d} = \frac{121\times\qty{0.60}{W/(m.K)}}{\qty{0.025}{m}} = \qty{2900}{W/(m^2 K)} . $$
 The film is 25 mm divided by 121, or 0.21 mm.
 
 *Look back.* The newer formula gives 3500. That is 21 percent more. Both are right within their spread. If a machine works only with 2900 and not with 2300, it is not safe to build it.
@@ -93,7 +93,7 @@ The film is 25 mm divided by 121, or 0.21 mm.
 
 ::: example ex:cnv-water-and-air (The same number, another fluid)
 Now blow air through the same pipe with the same $\mathrm{Re}$ = 20,000. For this the air needs 12 m/s. The flow has the same eddies in the same places. Only $\mathrm{Pr}$ is another, 0.71:
-$$ \mathrm{Nu} = 0.023\times20000^{0.8}\times0.71^{1/3} = 57 , \qquad h = \frac{57\times0.0257}{0.025} = \qty{58}{W/(m^2.K)} . $$
+$$ \mathrm{Nu} = 0.023\times20000^{0.8}\times0.71^{1/3} = 57 , \qquad h = \frac{57\times0.0257}{0.025} = \qty{58}{W/(m^2 K)} . $$
 
 *Look back.* The film in air is 0.44 mm, only twice as thick as in water. But $h$ is 50 times smaller. Most of this comes from the conductivity, which is 23 times smaller in air. This is why a car radiator has thin fins on the side of the air and none on the side of the water.
 :::

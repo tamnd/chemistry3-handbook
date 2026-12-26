@@ -6,14 +6,14 @@ A recipe works in a jar on the table. Now somebody builds the same jar ten times
 
 ## Three rules for a stirred tank {#sec:cnv-stirred-tank}
 
-Take a round tank with a stirrer in its middle. The stirrer has the diameter $D_\mathrm s$ and makes $N$ turns in a second. How much power does it need? Count: power, $\rho$, $\eta$, $N$ and $D_\mathrm s$ are five quantities, and kg, m and s are three units. So there are two pure numbers. The one is a Reynolds number, $\rho N D_\mathrm s^2/\eta$. The other is the **power number**
+Take a round tank with a stirrer in its middle. The stirrer has the diameter $D_\mathrm s$ and makes $N$ turns in a second. How much power does it need? Count: power, $\rho$, $\eta$, $N$ and $D_\mathrm s$ are five quantities, and kg, m and s are three units. So there are two pure numbers. The one is a Reynolds number, $\rho N D_\mathrm s^2/\eta$. The other is the *power number*
 $$ N_\mathrm p = \frac{P}{\rho N^3 D_\mathrm s^5} . $$ {#eq:cnv-power-number}
 
 In the wild flow of a tank with baffles, which are flat strips along the wall, $N_\mathrm p$ no longer depends on the Reynolds number. For a common stirrer with flat blades it is about 5, our round number. This gives the first rule. With a fixed shape the volume grows with $D_\mathrm s^3$, so the power for each litre grows with $N^3D_\mathrm s^2$.
 
 The second rule is about the tip of a blade. Its speed is $\pi N D_\mathrm s$.
 
-The third rule is about time. The **mixing time** $t_\mathrm m$ is the time after which a drop of dye is spread through the tank to 95 percent. Measurements in tanks with baffles, as high as they are wide, lie near this correlation [@bagmark2024]:
+The third rule is about time. The *mixing time* $t_\mathrm m$ is the time after which a drop of dye is spread through the tank to 95 percent. Measurements in tanks with baffles, as high as they are wide, lie near this correlation [@bagmark2024]:
 $$ N\,t_\mathrm m = \frac{5.2}{N_\mathrm p^{1/3}}\left(\frac{T}{D_\mathrm s}\right)^2 . $$ {#eq:cnv-mixing-time}
 Here $T$ is the width of the tank and no temperature. The right side has only pure numbers. So for one shape a tank is mixed after a fixed *number of turns*, whatever its size. In a test of the thesis from which we took the formula, it gave 3.7 s where the measurement gave 3.4 s, and 7.5 s where it gave 7.1 s.
 
