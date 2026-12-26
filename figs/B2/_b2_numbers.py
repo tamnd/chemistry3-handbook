@@ -29,14 +29,14 @@ LADDER = {"acetate / acetaldehyde": (-0.58, 2), "H+ / H2": (-0.41, 2), "NADP+ / 
           "cytochrome c": (0.254, 1), "O2 / H2O2": (0.30, 2), "O2 / H2O": (0.82, 4), "P680+ / P680": (1.3, 1)}
 
 # Table E: one glucose. Carriers in the order NADH outside, NADH inside, QH2; ATP or GTP made at once
-GLUCOSE_H, GLUCOSE_G = -2803.0, -2878.0
+GLUCOSE_H, GLUCOSE_G = -2805.0, -2883.0
 CARRIERS, AT_ONCE = (2, 8, 2), 4
 
 # Table F: protons that cross for two electrons, and those that a phosphate costs at the carrier
 FROM_NADH, FROM_QH2, CARRIER, TEETH = 10, 6, 1, 8
 
 # Table G: kJ/mol, g/mol, and the moles of O2 and CO2 for one mole
-FUELS = {"glucose": (2803.0, 180.16, 6, 6), "palmitic acid": (9978.0, 256.42, 23, 16)}
+FUELS = {"glucose": (2805.0, 180.16, 6, 6), "palmitic acid": (9978.0, 256.42, 23, 16)}
 LABEL = {"fat": 37.0, "carbohydrate": 17.0, "protein": 17.0}      # kJ/g on a food label
 DAY, OXYGEN_HEAT = 10000.0, 460.0                                 # the example day in kJ, and the heat for one mole of O2 in kJ
 
@@ -109,7 +109,7 @@ def check():
     assert [round(p / per_atp(t), 2) for t in (8, 10) for p in (FROM_NADH, FROM_QH2)] == [2.73, 1.64, 2.31, 1.38]
     assert [round(yield_of_glucose(g, small_costs=s), 1) for s in (False, True) for g in (True, False)] == [34.5, 32.4, 33.5, 31.8]
     assert [round(yield_of_glucose(small_costs=True, leak=k), 1) for k in (0.1, 0.2, 0.3)] == [30.5, 27.6, 24.6]
-    assert [round(per_gram(f), 1) for f in FUELS] == [15.6, 38.9] and [round(v[0] / v[2]) for v in FUELS.values()] == [467, 434]
+    assert [round(per_gram(f), 1) for f in FUELS] == [15.6, 38.9] and [round(v[0] / v[2]) for v in FUELS.values()] == [468, 434]
     assert (round(1e6 * DAY / 1000 / 86400), round(DAY / OXYGEN_HEAT, 1)) == (116, 21.7)
     return "the tables of the plan agree"
 

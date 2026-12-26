@@ -7,4 +7,5 @@ accessed: 2026-12-23
 open: true
 note: "For the energy of a single bond between two carbon atoms, 347 kJ/mol. The page gives no year. Licence CC BY-NC-SA 4.0."
 uses:
+  E2/11: "The energy of five single bonds of carbon, from the values in kilocalories."
   M1/08: "The mean bond energies of the double and the single bond between two carbon atoms, for the first guess of the heat of growth, and the bonds of nitrogen, carbon dioxide and ethyne in a problem."

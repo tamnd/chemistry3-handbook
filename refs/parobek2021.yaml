@@ -9,6 +9,7 @@ year: 2021
 pages: 697-714
 doi: 10.1039/d1rp00037c
 open: false
-note: "Interviews with 16 students of general chemistry about energy profiles. We read the abstract."
+note: "Interviews with 16 students of general chemistry about energy profiles. We read the abstract only."
 uses:
+  O3/06: "That a study asked how students read the points and the trends of an energy profile. We read the abstract only."
   O3/13: "That the meaning which students give to the axis changes what they conclude about the rate. We read the abstract only."

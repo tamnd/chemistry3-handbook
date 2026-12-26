@@ -26,7 +26,7 @@ Chapter 12 asks what attacks a long row, and why a carrot pigment can catch sing
 
 ## Other books
 
-The textbook of John McMurry is free to read, and its Chapters 9 and 14 go over the same ground with more reactions [@mcmurry2023a; @mcmurry2023h]. The pages about dienes in the open map of the textbook of Wade have a second set of numbers [@libretextswade2026]. We took no problem from either.
+The open map of the textbook of Wade is free to read, and its Chapters 10 and 16 go over the same ground with more reactions [@libretextsalkyneadd2026; @libretextswade2026]. We took no problem from it.
 
 Several groups have asked how students read such mechanisms. Kraft, Strickland and Bhattacharyya listened to sixteen graduate students, and most of them looked for a case that they knew [@kraft2010]. Caspari and her colleagues found that some students choose a step because it leads to the product that they expect [@caspari2018]. We read the abstracts only. @mis:cjg-main-is-stable is a good place to catch yourself at this.
 
@@ -35,4 +35,4 @@ Several groups have asked how students read such mechanisms. Kraft, Strickland a
 1. A company sells a substance that is the product of the low hill, and not that of the low valley. What has to be written on the packet, and why?
 2. "Nature always chooses the most stable form." Find two things in your room that speak against it.
 3. We say that the bromide ion "looks for" a place that is poor in electrons. It has no eyes and no wishes. When does such a sentence help you, and when does it lead you to a wrong answer?
-4. Two open textbooks differ by 11 in 100 and name no source. What would you do if you had to write the third book?
+4. Two textbooks differ by 11 in 100, and the pages that print their numbers name no paper. What would you do if you had to write the third book?

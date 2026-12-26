@@ -16,10 +16,10 @@ inputs:
     start: 2
 readout:
   - key: power
-    label: {en: "Number of the base minus number of the C−H acid", vi: "Chỉ số của base trừ chỉ số của acid C−H"}
+    label: {en: "Number of the base minus number of the C−H acid", vi: "Số pKₐ của acid tương ứng với base trừ số pKₐ của acid C−H"}
     digits: 2
   - key: share
-    label: {en: "Share of enolate", vi: "Tỉ lệ enolate"}
+    label: {en: "Share of enolate", vi: "Phần enolate"}
     unit: "%"
     digits: 4
 say:
@@ -28,10 +28,10 @@ say:
     vi: "Proton đi xuống rất xa. Gần như toàn bộ acid C−H đã thành enolate."
   part:
     en: "The two numbers are near each other. Both forms are there in amounts that you can see."
-    vi: "Hai chỉ số gần nhau. Cả hai dạng đều có mặt với lượng thấy được."
+    vi: "Hai con số gần nhau. Cả hai dạng đều có mặt với lượng thấy được."
   trace:
     en: "The proton would have to go up. Only a trace is an enolate, and it is made again when something catches it."
-    vi: "Proton phải đi lên. Chỉ có một lượng vết enolate, và nó được tạo lại mỗi khi có chất bắt lấy nó."
+    vi: "Proton phải đi lên. Chỉ có một vết enolate, và nó được tạo lại mỗi khi có chất bắt lấy nó."
 # The number of the base minus the number of the acid, and the share: for ethoxide and the amide base r = 10^(difference / 2), for hydroxide
 # r = 0.1 * 10^difference, and the share r / (1 + r). A second program computed all twelve pairs.
 checks:

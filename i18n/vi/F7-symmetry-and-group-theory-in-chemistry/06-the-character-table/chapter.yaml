@@ -1,0 +1,50 @@
+title: Bảng đặc biểu
+budget: 46
+concepts: [irreducible-representation, character-table]
+figures:
+  - f7-06-opening-page-of-a-book
+  - f7-06-three-views-ammonia-table
+  - f7-06-ways-to-behave
+  - f7-06-arrow-wheel-and-pair
+  - f7-06-wheel-in-a-mirror
+  - f7-06-numbers-of-the-three
+  - f7-06-error-table-is-about-the-molecule
+  - f7-06-check-give-the-number
+  - f7-06-mean-of-an-arrow
+  - f7-06-what-survives-the-mean
+  - f7-06-order-of-the-sum-only
+  - f7-06-proof-in-four-lines
+  - f7-06-mean-of-a-row-of-signs
+  - f7-06-check-does-it-survive
+  - f7-06-first-row-second-row
+  - f7-06-third-row-from-xy
+  - f7-06-right-angle-sums
+  - f7-06-rows-as-arrows
+  - f7-06-no-fourth-row
+  - f7-06-six-is-one-one-four
+  - f7-06-thirty-six-places
+  - f7-06-proved-or-checked
+  - f7-06-error-characters-by-heart
+  - f7-06-check-missing-number
+  - f7-06-moves-on-the-water-plane
+  - f7-06-four-signs-of-water
+  - f7-06-c2h-from-two-signs
+  - f7-06-check-which-row
+  - f7-06-names-of-rows
+  - f7-06-g-and-u
+  - f7-06-columns-of-a-printed-table
+  - f7-06-squares-in-a-table
+  - f7-06-d2h-eight-rows
+  - f7-06-two-books-two-axes
+  - f7-06-linear-molecule-in-d2h
+  - f7-06-optional-any-matrix
+  - f7-06-lab-six-dots
+  - f7-06-problem-table-of-a-card
+  - f7-06-summary-build-a-table
+sims: []
+data: [F7/character-tables]
+sources: [poisoncontrolfirstaid2026, schutte1997, mactutorfrobenius2026, cccbdbxef42022]
+source: content/F7-symmetry-and-group-theory-in-chemistry/06-the-character-table/chapter.yaml
+source_hash: b1a4704d
+translator: agent:vi-2026-12
+reviewed_by: ""

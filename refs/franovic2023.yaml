@@ -1,0 +1,14 @@
+key: franovic2023
+type: article
+authors: [Clare G.-C. Franovic, Nicholas R. Williams, Keenan Noyes, Michael W. Klymkowsky, Melanie M. Cooper]
+title: "How Do Instructors Explain The Mechanism by which ATP Drives Unfavorable Processes?"
+journal: CBE Life Sciences Education
+volume: 22
+number: 4
+year: 2023
+pages: "ar50"
+doi: 10.1187/cbe.23-05-0071
+open: false
+note: "Only the abstract was read. How college teachers of biology, chemistry and biochemistry explain a coupled reaction."
+uses:
+  B2/02: "How teachers explain what ATP does in a coupled reaction."

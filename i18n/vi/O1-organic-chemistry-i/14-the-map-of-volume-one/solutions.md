@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/14-the-map-of-volume-one/solutions.md
-source_hash: 64907ebe
+source_hash: ea879305
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -198,7 +198,7 @@ Trong hai bạn phản ứng, bạn nào là base yếu hơn?
 
 ::: solution exr:map-no-answer
 1. Một cặp giàu, hai chỗ nhận (nguyên tử carbon và một nguyên tử hydrogen bên cạnh nó), một nhóm rời tốt, một hình dạng đủ thoáng. Tất cả những điều này cho cả hai lối đi qua. Đèo nào thấp hơn, và thấp hơn bao nhiêu, thì nhìn hình vẽ ta không nói được.
-2. Hai acid khác nhau 6,6 đơn vị, nên cyanide giữ một proton yếu hơn ethoxide $10^{6{,}6}$ lần. Vì thế lối lấy proton hẳn phải mất nhiều hơn lối đến carbon. Vậy phần của lượt trao đổi hẳn phải cao hơn 21% của ethoxide. Cao hơn bao nhiêu thì không con số nào của tập này nói cho bạn.
+2. Hai acid khác nhau 6,7 đơn vị, nên cyanide giữ một proton yếu hơn ethoxide $10^{6{,}7}$ lần. Vì thế lối lấy proton hẳn phải mất nhiều hơn lối đến carbon. Vậy phần của lượt trao đổi hẳn phải cao hơn 21% của ethoxide. Cao hơn bao nhiêu thì không con số nào của tập này nói cho bạn.
 3. "Tôi chờ đợi" có thể là "phần lớn là nitrile" nếu bạn dạn, nhưng khi đó hãy viết "tôi đoán" bên cạnh.
 4. Hãy đếm cả hai sản phẩm thật sớm, khi phần lớn bromide vẫn còn, rồi đếm thêm một lần sau đó. Nếu phần ấy như nhau cả hai lần, thì không sản phẩm nào thay đổi về sau, và phần ấy thuộc về hai lối. Propene là chất khí, nên hãy đếm trước khi nó bay đi, hoặc đếm bromide còn lại và nitrile rồi tính ra phần kia.
 :::

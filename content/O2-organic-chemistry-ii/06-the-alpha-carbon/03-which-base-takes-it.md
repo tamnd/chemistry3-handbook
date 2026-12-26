@@ -69,7 +69,7 @@ Choose one of three bases and one of four C−H acids. You see the two numbers, 
 
 With hydroxide in water the sum is a little different, for water is the solvent, and there is far more of it than of anything else. So water does not appear in the constant, as in @sec:pro-constant, and the acid number of water is 14.0:
 
-$$ \frac{[\text{enolate}]}{[\text{ketone}]} = 10^{\,14.0 - \mathrm{p}K_\mathrm{a}} \times [\ce{OH-}], \qquad [\ce{OH-}] \text{ in mol/L}. $$ {#eq:alp-in-water}
+$$ \frac{[\text{enolate}]}{[\text{ketone}]} = 10^{\,\qty{14.0}{} - \mathrm{p}K_\mathrm{a}} \times [\ce{OH-}], \qquad [\ce{OH-}] \text{ in mol/L}. $$ {#eq:alp-in-water}
 
 For ethanal in water with \qty{0.1}{mol/L} of hydroxide this is $10^{-2.7} \times 0.1 = 2 \times 10^{-4}$. One molecule out of 5000 is an enolate. For acetone it is $5 \times 10^{-7}$, one in two million.
 

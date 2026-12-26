@@ -39,7 +39,7 @@ And the thinner foil, 25 µm, on the way out:
 
 1. **Predict.** The thin foil has 25/55 of the thickness. When will its back side be felt, compared with the thick one: 2.2 times earlier, or 4.8 times?
 2. Draw all three rows on paper with powers of ten on both axes. Draw a line with the slope −0.5 beside them.
-3. Compute the power of the time (@eq:way-power) for each pair of neighbours in each row.
+3. Compute the power of the time @eq:way-power for each pair of neighbours in each row.
 4. In which range is the power between −0.45 and −0.55? How many times longer is the end of this range than its start?
 5. Compute $I\sqrt t$ for the thick foil on the way out. From its flat part and $Q = \qty{166}{mC}$ find $D$ as in @ex:way-foil-of-55.
 6. Between which times does the power pass through −1, for the thick foil and for the thin one? Compare with your prediction.
