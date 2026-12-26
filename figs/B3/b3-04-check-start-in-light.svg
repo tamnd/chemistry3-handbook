@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-04-check-start-in-light from figs/B3/b3-04-check-start-in-light.py, function check; fig:rpl-check-light -->
-<metadata id="m3-figure">{"name": "b3-04-check-start-in-light", "source": "figs/B3/b3-04-check-start-in-light.py", "function": "check", "labels": ["fig:rpl-check-light"], "sha256": "07bf72305d835cb1922d020cb9a0bab4b5a6c08a8a2d6ce1f3f7ae4570e6be1e", "kind": "spectrum", "alt": "Four tubes. a: one band in the middle. b: two equal bands, in the middle and at the heavy place. c: two equal bands, at the light and at the heavy place. d: two equal bands, at the light place and in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-check-start-in-light", "source": "figs/B3/b3-04-check-start-in-light.py", "function": "check", "labels": ["fig:rpl-check-light"], "sha256": "018288bd0a83bea79e6b9abd525a2d13bb6de2b826d86854b1071589173bf4d6", "kind": "spectrum", "alt": "Four tubes. a: one band in the middle. b: two equal bands, in the middle and at the heavy place. c: two equal bands, at the light and at the heavy place. d: two equal bands, at the light place and in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

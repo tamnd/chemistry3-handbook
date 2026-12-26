@@ -160,6 +160,10 @@ The bond between phosphorus and the 3′ oxygen breaks; a letter with one phosph
 
 ## A long evening
 
+::: hint exr:rpl-gain-formula
+Each end has two roads, and its share is one rate divided by the sum of both. Then write $c$ with the help of $L$ and put it into $P$.
+:::
+
 ::: answer exr:rpl-gain-formula
 $P = 0.019$ at a loss of 5 percent and 0.001 at 50 percent.
 :::
@@ -170,6 +174,10 @@ $P = 0.019$ at a loss of 5 percent and 0.001 at 50 percent.
 $$ P = \frac{1/s}{1/s + L/(1 - L)} = \frac{1 - L}{1 - L + sL} . $$
 3. $0.95/(0.95 + 50) = 0.019$, and $0.5/(0.5 + 500) = 0.0010$.
 4. All of the choice comes from $s$, from the stumbling of the wrong end. The cutting place turns lost time into a cut. *A clock is enough, nobody has to read.* The fraying of a wrong end, which makes $k_\mathrm{w}$ larger than $k_\mathrm{r}$, comes on top and gives the same purity for a smaller loss.
+:::
+
+::: hint exr:rpl-price-in-atp
+One copy of *E. coli* has 9.28 million new letters. Count two ATP for each letter that is cut, and two for each letter that is built in.
 :::
 
 ::: answer exr:rpl-price-in-atp
@@ -183,6 +191,10 @@ $$ P = \frac{1/s}{1/s + L/(1 - L)} = \frac{1 - L}{1 - L + sL} . $$
 4. It is low. For 5 percent more ATP in one of the many tasks of a cell, the errors fall 4000 times. If only one error in a hundred kills, then four errors in each copy cost 4 percent of all daughters, and in the next round there are four more. The loss would soon be larger than the price.
 :::
 
+::: hint exr:rpl-seventy
+Divide first by the children, then by the pairs, and at the end by the copyings.
+:::
+
 ::: answer exr:rpl-seventy
 70 changes; about $1.1 \times 10^{-10}$.
 :::
@@ -192,6 +204,10 @@ $$ P = \frac{1/s}{1/s + L/(1 - L)} = \frac{1 - L}{1 - L + sL} . $$
 2. $70.3/(6.2 \times 10^9 \times 100) = 1.1 \times 10^{-10}$.
 3. *E. coli* has $2.1 \times 10^{-10}$. The two are alike to a factor of two. But the 100 was invented, so this says only that the size is right.
 4. The cells that lead to a sperm cell divide many more times than those that lead to an egg cell. And not every change comes from copying: some come from damage that was not repaired in time (Chapter 5). A mean over both is not a rate of the machine.
+:::
+
+::: hint exr:rpl-no-goal
+The share depends only on the product $eN$. For a third you need an $eN$ a little above 1, for $2.718^{-1} = 0.37$.
 :::
 
 ::: answer exr:rpl-no-goal
@@ -204,6 +220,10 @@ $$ P = \frac{1/s}{1/s + L/(1 - L)} = \frac{1 - L}{1 - L + sL} . $$
 3. A third means $eN$ about 1.1. So $e = 1.1/(6 \times 10^9) = 1.8 \times 10^{-10}$.
 4. A copy without good enzymes has perhaps one error in a hundred letters. Then texts of some hundred letters can last, and longer ones dissolve in errors. Length and care had to grow together.
 5. No. Without any mistake nothing new would come, and all living things would still be the first one. And the last factor costs more than it brings. "As good as is useful" is a better guess than "perfect".
+:::
+
+::: hint exr:rpl-one-in-ten
+In a round, nine of ten helices become two. A strand is never lost, so count the heavy strands and look where each of them sits.
 :::
 
 ::: answer exr:rpl-one-in-ten

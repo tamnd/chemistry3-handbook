@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-04-road-of-one-letter from figs/B3/b3-04-road-of-one-letter.py, function road_of_one_letter; fig:rpl-road -->
-<metadata id="m3-figure">{"name": "b3-04-road-of-one-letter", "source": "figs/B3/b3-04-road-of-one-letter.py", "function": "road_of_one_letter", "labels": ["fig:rpl-road"], "sha256": "2542befca4c7150249f637ab30d3da41c3cfac7e3c8ae0e1d96587dbf8918a35", "kind": "energy-profile", "alt": "Two roads over hills, from the left to the right: bind, close, join, open. The road of the right letter goes down into a hole and over one middle hill. The dashed road of a wrong letter lies in a shallower hole and has a higher hill."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-road-of-one-letter", "source": "figs/B3/b3-04-road-of-one-letter.py", "function": "road_of_one_letter", "labels": ["fig:rpl-road"], "sha256": "ab1d636a98608a9adfe98cc47e46306eece0c4fe36bfb96283d3d3e84b9006a3", "kind": "energy-profile", "alt": "Two roads over hills, from the left to the right: bind, close, join, open. The road of the right letter goes down into a hole and over one middle hill. The dashed road of a wrong letter lies in a shallower hole and has a higher hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

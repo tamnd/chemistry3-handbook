@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-04-bands-of-1958 from figs/B3/b3-04-bands-of-1958.py, function bands; fig:rpl-bands -->
-<metadata id="m3-figure">{"name": "b3-04-bands-of-1958", "source": "figs/B3/b3-04-bands-of-1958.py", "function": "bands", "labels": ["fig:rpl-bands"], "sha256": "71c7ee9cac8eccb844a7bdfb8662f28876ada28ac467535170360c5983d8ca0d", "kind": "spectrum", "alt": "Five tubes. At the start one band at the heavy place. After one doubling one band in the middle. After two, three and four doublings a middle band that gets paler, with 50, 25 and 12.5 percent, and a light band that gets darker."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-bands-of-1958", "source": "figs/B3/b3-04-bands-of-1958.py", "function": "bands", "labels": ["fig:rpl-bands"], "sha256": "d723fbf03a66dd0c20dc902514ade15ba7f6f94d2853f030354575a79ba77b58", "kind": "spectrum", "alt": "Five tubes. At the start one band at the heavy place. After one doubling one band in the middle. After two, three and four doublings a middle band that gets paler, with 50, 25 and 12.5 percent, and a light band that gets darker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

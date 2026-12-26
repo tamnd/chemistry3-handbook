@@ -29,7 +29,7 @@ In school books the bands of 1958 are perfect lines, one after one generation an
 3. **The other five.** The share of the middle band should be $2^{1-g}$. Compute it for 1.5, 1.9, 2.5, 3.0 and 4.1.
 4. **Draw.** Put the computed shares as a curve on paper with squares, and the measured ones as points.
 5. **The time is not exact.** The paper gives the times with one digit after the point. By how much does the computed share change between 1.85 and 1.95 generations?
-6. **Other plans.** For the plan *mixed*, how many bands would each sample have? Is there a sample that alone rules this plan out?
+6. **Other plans.** For the plan *mixed*, how many bands would each sample have? Is there one sample that is enough to rule this plan out?
 :::
 
 ## Compare {#sec:rpl-data-compare}

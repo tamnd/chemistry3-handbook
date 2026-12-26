@@ -4,7 +4,7 @@ title: Three gates and a die
 
 **Not yet tested by a person.** The numbers come from a program that played the game 20,000 times. No person has done this lab yet.
 
-::: lab lab:rpl-three-gates (Three gates and a die) {kind=activity materials="paper 4 pieces, dice" kit=kitchen adult=true}
+::: lab lab:rpl-three-gates (Three gates and a die) {kind=activity materials="paper 4 pieces, dice 1 piece" kit=kitchen adult=true}
 
 **The question.** A hundred cards come out of a machine, and 72 of them are wrong. Two bad testers stand in a row. How many wrong cards get past both? I expect ______.
 

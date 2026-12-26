@@ -1,6 +1,7 @@
 """B3, Chapter 4, fig:rpl-road. The road of one letter as a sketch: bind, close, join, open. No height is a measured value. The dashed road of a wrong letter has a shallower hole and a higher hill."""
 
 import math
+from itertools import pairwise
 
 from _b3 import RIGHT, WRONG, page
 from _b3_01 import words
@@ -13,7 +14,7 @@ BAD = [(0, 0), (1, -0.35), (1.9, 0.15), (2.9, -0.25), (4.1, 2.3), (5.3, -1.5), (
 def road(points):
     """A smooth way with a flat place at each point."""
     way = []
-    for (a, u), (b, v) in zip(points, points[1:], strict=False):
+    for (a, u), (b, v) in pairwise(points):
         way += [(a + (b - a) * k / 16, u + (v - u) * (1 - math.cos(math.pi * k / 16)) / 2) for k in range(16)]
     return [*way, points[-1]]
 

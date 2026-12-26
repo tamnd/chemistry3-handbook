@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-04-three-plans from figs/B3/b3-04-three-plans.py, function three_plans; fig:rpl-three-plans -->
-<metadata id="m3-figure">{"name": "b3-04-three-plans", "source": "figs/B3/b3-04-three-plans.py", "function": "three_plans", "labels": ["fig:rpl-three-plans"], "sha256": "08c01ec60240311893542e9e96373614203f93445cc69ee19d0740ec68df0aff", "kind": "drawing", "alt": "Three columns and three rows of helices as pairs of bars. Whole: after one doubling one dark and one pale helix, after two one dark and three pale. Half: two helices with one dark and one pale bar, then two such and two pale. Mixed: every bar is a patchwork, half dark and then a quarter dark."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-three-plans", "source": "figs/B3/b3-04-three-plans.py", "function": "three_plans", "labels": ["fig:rpl-three-plans"], "sha256": "b15da3792fa7b11ca3a0769400ab8091758cb9187dd4a4099e37b26253dcc119", "kind": "drawing", "alt": "Three columns and three rows of helices as pairs of bars. Whole: after one doubling one dark and one pale helix, after two one dark and three pale. Half: two helices with one dark and one pale bar, then two such and two pale. Mixed: every bar is a patchwork, half dark and then a quarter dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

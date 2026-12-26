@@ -76,7 +76,7 @@ The primers in a cell are RNA, and all of them are taken out again. That looks l
 1. The first letter of a primer has no neighbour at its 5′ side that holds it in place. What does this mean for its errors?
 2. How does it help that the first letters are of another kind than the rest?
 3. Name the atom by which an enzyme can tell a letter of RNA from one of DNA (@sec:dna-rna-breaks).
-4. In a long chromosome that is not a ring, the last primer sits at the very tip of a strand. What is the trouble when it is taken out?
+4. In a long chromosome that is not a ring, the last primer sits right at the tip of a strand. What is the trouble when it is taken out?
 :::
 
 ::: exercise exr:rpl-poor-food {level=2 kind=data}
@@ -120,7 +120,7 @@ A right end goes on with the rate $k$ and is cut with the rate $k_\mathrm{r}$. A
 2. Take $k_\mathrm{r} = k_\mathrm{w} = c$, so that the cutting place makes no difference at all between right and wrong. Show that
 $$ P = \frac{1 - L}{1 - L + sL} . $$
 3. With $s = 1000$, how small is $P$ when you accept a loss of 5 percent? And 50 percent?
-4. What does it tell you that this works without a cutting place that knows what is right?
+4. What does it tell you that this works although the cutting place treats right and wrong ends alike?
 :::
 
 ::: exercise exr:rpl-price-in-atp {level=3 kind=estimation}
@@ -158,5 +158,5 @@ In each round of a culture one helix in ten is not copied, by chance, and the ot
 2. Show that the heavy helices are $0.1^n$ units.
 3. Count the heavy *strands*, and show that the middle band has $2(1 - 0.1^n)$ units.
 4. Compute the three shares after one and after two rounds.
-5. After the first round the heavy band is not quite gone. Does this speak for the plan *whole*? What else would you have to see?
+5. After the first round the heavy band has not fully gone. Does this speak for the plan *whole*? What else would you have to see?
 :::

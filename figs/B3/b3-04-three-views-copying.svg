@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-04-three-views-copying from figs/B3/b3-04-three-views-copying.py, function three_views; fig:rpl-three-views -->
-<metadata id="m3-figure">{"name": "b3-04-three-views-copying", "source": "figs/B3/b3-04-three-views-copying.py", "function": "three_views", "labels": ["fig:rpl-three-views"], "sha256": "cb3b2f17ddbe5765e2d3547aa078c21e96220964c7bec57d05db7e154f602409", "kind": "three-views", "alt": "Three panels. For the eye: a tube with two bands of DNA. The molecules: two double helices, each with one dark and one pale strand. On paper: three gates let one in 100,000, one in 100 and one in 1000 pass, and the product is ten to the power minus ten."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-three-views-copying", "source": "figs/B3/b3-04-three-views-copying.py", "function": "three_views", "labels": ["fig:rpl-three-views"], "sha256": "60a77f1ada1323ce1ccd360079c0688d110db9177da77e70a99e629b51dd9679", "kind": "three-views", "alt": "Three panels. For the eye: a tube with two bands of DNA. The molecules: two double helices, each with one dark and one pale strand. On paper: three gates let one in 100,000, one in 100 and one in 1000 pass, and the product is ten to the power minus ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

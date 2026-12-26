@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="176.47pt" viewBox="0 0 376.34 176.47">
 <!-- figure b3-04-a-letter-with-three-phosphates from figs/B3/b3-04-a-letter-with-three-phosphates.py, function letters; fig:rpl-letters -->
-<metadata id="m3-figure">{"name": "b3-04-a-letter-with-three-phosphates", "source": "figs/B3/b3-04-a-letter-with-three-phosphates.py", "function": "letters", "labels": ["fig:rpl-letters"], "sha256": "24246c021cfe706c612254b09785ffad9f8ba6705eb928df3f7388420833c6ca", "kind": "structure", "alt": "Four signs. Each has three circles with P in a row, a pentagon for the sugar and a block for the base: A, C, G and T. The circle next to the sugar has a teal colour and stays. The two others have a red edge and leave."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-a-letter-with-three-phosphates", "source": "figs/B3/b3-04-a-letter-with-three-phosphates.py", "function": "letters", "labels": ["fig:rpl-letters"], "sha256": "22368f08dfd0f151cfc66a2a74aea2b75d32bdafc167f7c147c039dbf030b7ed", "kind": "structure", "alt": "Four signs. Each has three circles with P in a row, a pentagon for the sugar and a block for the base: A, C, G and T. The circle next to the sugar has a teal colour and stays. The two others have a red edge and leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

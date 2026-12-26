@@ -56,7 +56,7 @@ The ring in @fig:rpl-ring has two halves with 366 amino acids each. Its hole is 
 The pieces on the lagging strand still need some work. Each begins with RNA, and between one piece and the next the chain is broken.
 
 ::: figure fig:rpl-pieces {fig=b3-04-pieces-and-seams width=1}
-From pieces to a strand. The RNA of the older piece goes out while DNA goes in from behind. Then only one bond is missing, and [[DNA ligase>]] makes it.
+From pieces to a strand. The RNA of the older piece goes out while DNA goes in from behind. Then only one bond is missing, and a DNA ligase makes it.
 :::
 
 A second polymerase comes from behind. In front it cuts out the RNA letter by letter, and at its back it fills in DNA. When it is done, one single bond is missing. There is a 3′ OH group on one side and a 5′ phosphate on the other, and they are neighbours. This last bond is made by an enzyme called DNA ligase. It is the tailor of the cell, and in Chapter 11 you will meet it in a test tube.

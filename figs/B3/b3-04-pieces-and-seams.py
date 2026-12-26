@@ -2,7 +2,7 @@
 
 from _b3 import RNA, WRONG, page, tint
 from _b3_01 import words
-from _b3_04 import HOLD, NEW, OLD, bar, grow, teeth
+from _b3_04 import HOLD, OLD, bar, grow, teeth
 from _b3_strand import end
 from chb.figlib import FULL, figure
 

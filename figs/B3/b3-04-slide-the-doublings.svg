@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-04-slide-the-doublings from figs/B3/b3-04-slide-the-doublings.py, function slide; fig:rpl-slide -->
-<metadata id="m3-figure">{"name": "b3-04-slide-the-doublings", "source": "figs/B3/b3-04-slide-the-doublings.py", "function": "slide", "labels": ["fig:rpl-slide"], "sha256": "8a9616f8c476660af0cf1b93a79c09c0b2899c4968c85bd2a45050ebee83533d", "kind": "graph", "alt": "Three curves against 0 to 5 generations. Heavy falls from 100 percent to nothing at one generation. The middle kind climbs to 100 percent at one generation and then falls to a half with each further one. Light begins at one and climbs. Beside the graph a tube shows the two bands at 1.5 generations."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-slide-the-doublings", "source": "figs/B3/b3-04-slide-the-doublings.py", "function": "slide", "labels": ["fig:rpl-slide"], "sha256": "6abe24879c50a64dbe936a686c4e8ed40c94b4c84d699fbf5223dfc4bd33d2ef", "kind": "graph", "alt": "Three curves against 0 to 5 generations. Heavy falls from 100 percent to nothing at one generation. The middle kind climbs to 100 percent at one generation and then falls to a half with each further one. Light begins at one and climbs. Beside the graph a tube shows the two bands at 1.5 generations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,11 +236,11 @@
 <use xlink:href="#glyph-0-18" x="157.716" y="45.067"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-25" x="156.312" y="50.716"/>
-<use xlink:href="#glyph-0-13" x="158.671" y="50.716"/>
-<use xlink:href="#glyph-0-7" x="161.092" y="50.716"/>
-<use xlink:href="#glyph-0-19" x="165.559" y="50.716"/>
-<use xlink:href="#glyph-0-12" x="170.366" y="50.716"/>
+<use xlink:href="#glyph-0-25" x="182.411" y="40.858"/>
+<use xlink:href="#glyph-0-13" x="184.77" y="40.858"/>
+<use xlink:href="#glyph-0-7" x="187.191" y="40.858"/>
+<use xlink:href="#glyph-0-19" x="191.659" y="40.858"/>
+<use xlink:href="#glyph-0-12" x="196.466" y="40.858"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-25" x="327.457" y="67.918"/>

@@ -2,6 +2,6 @@ title: "Replication"
 budget: 42
 concepts: [dna-replication, semiconservative-replication, dna-polymerase, primer, replication-fork, proofreading, mismatch-repair]
 figures: [b3-04-opening-a-hundred-copies, b3-04-three-views-copying, b3-04-three-plans, b3-04-bands-of-1958, b3-04-slide-the-doublings, b3-04-check-start-in-light, b3-04-a-letter-with-three-phosphates, b3-04-two-magnesiums, b3-04-turn-the-working-place, b3-04-why-only-three-prime, b3-04-road-of-one-letter, b3-04-check-the-arrows, b3-04-fork, b3-04-ring-on-a-thread, b3-04-pieces-and-seams, b3-04-who-does-what, b3-04-check-the-ends-of-a-fork, b3-04-right-and-wrong-in-the-pocket, b3-04-end-changes-place, b3-04-race-of-two-rates, b3-04-gain-and-loss, b3-04-check-a-faster-pair-of-scissors, b3-04-three-tests, b3-04-which-strand-is-new, b3-04-one-test-taken-away, b3-04-check-two-tests, b3-04-paper-gates, b3-04-data-bands-again, b3-04-error-perfect-reader, b3-04-problem-wrong-fork, b3-04-summary-copying]
-sources: [batra2006, fijalkowska2012, freemont1988, georgescu2008, jonsson2017, meselson1958, moran1997, newman2016, niccum2018, petruska1988, watson1953, wikipediachromosome112026, wikipediamismatchrepair2026, wikipediaokazaki2026, wikipediareplication2026]
+sources: [batra2006, fijalkowska2012, freemont1988, georgescu2008, jonsson2017, meselson1958, moran1997, newman2016, niccum2018, pdb1kln, petruska1988, watson1953, wikipediachromosome112026, wikipediamismatchrepair2026, wikipediaokazaki2026, wikipediareplication2026]
 sims: []
 data: [bands-of-1958, copying-machines]

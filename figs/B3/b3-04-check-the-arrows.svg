@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.47pt" viewBox="0 0 378.1 158.47">
 <!-- figure b3-04-check-the-arrows from figs/B3/b3-04-check-the-arrows.py, function check_arrows; fig:rpl-check-arrows -->
-<metadata id="m3-figure">{"name": "b3-04-check-the-arrows", "source": "figs/B3/b3-04-check-the-arrows.py", "function": "check_arrows", "labels": ["fig:rpl-check-arrows"], "sha256": "eb84dd1a7387418534b55e55c5378a8411f252b696c648650e6f76462b0f9680", "kind": "mechanism", "alt": "The step that adds a letter with three curved arrows. Arrow a goes from the hydrogen ion to a base below. Arrow b goes from the free pair of the oxygen at the end of the strand to phosphorus. Arrow c goes from the bond between phosphorus and oxygen to the oxygen that leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-check-the-arrows", "source": "figs/B3/b3-04-check-the-arrows.py", "function": "check_arrows", "labels": ["fig:rpl-check-arrows"], "sha256": "2307e71466c7ea5439999f43924145dc815716712b3e8b1d52069c32b30cc629", "kind": "mechanism", "alt": "The step that adds a letter with three curved arrows. Arrow a goes from the hydrogen ion to a base below. Arrow b goes from the free pair of the oxygen at the end of the strand to phosphorus. Arrow c goes from the bond between phosphorus and oxygen to the oxygen that leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
