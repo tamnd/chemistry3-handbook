@@ -37,7 +37,7 @@ A pipe asks for $H = 15 + 0.05\,\dot V^2$, in metres with $\dot V$ in m³/h. At 
 | --- | ---: | ---: | ---: | ---: | ---: |
 | pump A | 20 | 19 | 16 | 11 | 4 |
 | pump B | 40 | 38 | 32 | 22 | 8 |
-| pump C | 60 | 50 | 20 | – | – |
+| pump C | 60 | 50 | 20 | none | none |
 
 - *(a)* Draw the three curves and the curve of the pipe on one sheet.
 - *(b)* Which flow does each pump give?
@@ -82,7 +82,7 @@ A sand filter works slowly, so only the first part of @eq:pum-ergun counts. The 
 ::: exercise exr:pum-mixed-grains {level=2 kind=context}
 Two beds have the same height. One has balls of 5 mm. In the other the holes between the same balls are filled with sand of 0.5 mm.
 
-- *(a)* The balls alone have $\varepsilon = 0.40$. The sand that fills the holes has $\varepsilon = 0.40$ in its own room. How large is the share of the empty room in the second bed?
+- *(a)* Without sand the balls have $\varepsilon = 0.40$. The sand that fills the holes has $\varepsilon = 0.40$ in its own room. How large is the share of the empty room in the second bed?
 - *(b)* Which size of grain counts now in @eq:pum-ergun, roughly? By which power of ten does the pressure rise for a slow flow?
 - *(c)* A road is built on a layer of stones. Why does the builder wash the sand out of the stones first?
 :::
@@ -143,7 +143,7 @@ Water shall carry sand up an upright pipe of 100 mm.
 
 - *(a)* Compute with Stokes' law how fast a grain of 0.5 mm sinks in still water. Test Re. Why must the answer be wrong, and in which direction?
 - *(b)* The drag of a grain up to a Reynolds number of some hundred is Stokes' drag times $1 + 0.15\,\mathrm{Re}^{0.687}$ (@sec:vsc-stokes-stops). Find the speed by trying.
-- *(c)* Which flow in L/s is needed at least? What would you really take, and why?
+- *(c)* Which flow in L/s is needed at least? What would you take in practice, and why?
 - *(d)* A grain of 1 mm sinks with 0.16 m/s. Compare the growth with the square of the size.
 :::
 

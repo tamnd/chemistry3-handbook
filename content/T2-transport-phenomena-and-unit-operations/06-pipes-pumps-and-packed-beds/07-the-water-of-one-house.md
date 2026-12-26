@@ -6,11 +6,11 @@ title: The water of one house
 
 What does it cost to lift the water of your house? It is a lab with paper and pencil. Nobody opens a pipe, a pump or a meter box. All that you need stands on the water bill, or you can count it on the stairs.
 
-::: lab lab:pum-one-house (What does it cost to lift my water?) {kind=activity materials=none}
+::: lab lab:pum-one-house (What does it cost to lift my water?) {kind=data data=T2/pipe-friction}
 
 **Guess first.** Write down a guess: of all the energy that your water takes in a year, which share is for lifting it, and which for heating it?
 
-**Collect.** Fill the left column of the sheet (@fig:pum-data-lab-one-house).
+**Collect.** Fill the right column of the sheet (@fig:pum-data-lab-one-house).
 
 1. Count the floors from the street to your tap. Take 3 m for each floor. This is the height $z$.
 2. Read on the water bill how many cubic metres your home used in a year. If you have no bill, take 40 m³ for each person.

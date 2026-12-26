@@ -92,7 +92,7 @@ In 1944 Lewis Moody, a professor of hydraulics in Princeton, drew the curves for
 
 ::: check chk:one-chart-one
 1. Oil and water flow through two pipes and have the same Reynolds number. Both pipes are polished. What do you know about their friction factors?
-2. The flow through a very rough pipe is doubled, and $f$ stays the same. By how much does the pressure rise?
+2. The flow through a pipe with a rough wall is doubled, far to the right in the chart,, and $f$ stays the same. By how much does the pressure rise?
 3. Two pipes of the same steel have 20 mm and 200 mm. Which one has the larger friction factor on its flat part?
 :::
 

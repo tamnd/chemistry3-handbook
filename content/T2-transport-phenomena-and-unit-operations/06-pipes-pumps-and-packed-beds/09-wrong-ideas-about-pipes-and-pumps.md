@@ -9,7 +9,7 @@ Four ideas sit in the way of this chapter. There is a test on ideas about flow f
 
 **Why it feels right.** The needles do get lower along the pipe, and at the open tap the gauge shows nothing.
 
-**What is wrong.** Pressure is only one of three purses. In a pipe that goes down it can *rise* along the way, although water flows and rubs. Behind a narrow place a part of it comes back. What is really spent is the energy that friction turns into warmth (@sec:pum-three-purses).
+**What is wrong.** Pressure is only one of three purses. In a pipe that goes down it can *rise* along the way, although water flows and rubs. Behind a narrow place a part of it comes back. What is spent is the energy that friction turns into warmth (@sec:pum-three-purses).
 
 **A test.** Water runs down through an upright pipe that is wide. A gauge sits at the top and one at the bottom. Which one shows more?
 :::

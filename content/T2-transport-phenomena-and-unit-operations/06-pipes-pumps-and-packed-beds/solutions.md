@@ -168,7 +168,7 @@ The rule: *when the pipe asks for much head, put them one after the other, and w
 ::: solution exr:pum-three-tanks
 - *(b)* All three have the same $\Delta p$ between the main and the outlet. $\Delta p = f\,\dfrac Ld\cdot\tfrac12\rho\bar u^2$ and $\bar u\propto\dot V/d^2$ give $\Delta p\propto L\dot V^2/d^5$.
 - *(c)* With $d$ in millimetres and $L$ in metres the three roots are 566, 699 and 579. The shares are 31, 38 and 31 %. A and C are nearly equal: a pipe that is ten times as long gives the same flow if it is 1.6 times as wide.
-- *(d)* If the pressure in the main really stays, A and C do not notice. In a house it does not stay. The pipe before the main has friction, too. So the shower changes when somebody opens a tap.
+- *(d)* If the pressure in the main stays, A and C do not notice. In a house it does not stay. The pipe before the main has friction, too. So the shower changes when somebody opens a tap.
 :::
 
 ::: answer exr:pum-sugar-in-air
@@ -177,7 +177,7 @@ The rule: *when the pipe asks for much head, put them one after the other, and w
 
 ::: solution exr:pum-sugar-in-air
 - *(a)* $\dfrac{0.42^3}{150\times0.58}\times\dfrac{1590\times9.81\times(0.5\times10^{-3})^2}{1.8\times10^{-5}} = 0.18$ m/s.
-- *(b)* The second part is about 0.11 of the first, so it is not quite small. The short rule is too high by 11 %.
+- *(b)* The second part is about 0.11 of the first, so it is not small enough to forget. The short rule is too high by 11 %.
 - *(c)* The weight: $0.58\times1590\times9.81\times0.20 = 1810$ Pa.
 - *(d)* The pressure stays nearly the same. But the smaller the grains, the more they cling to each other in comparison with their weight. Powdered sugar makes lumps and channels, and the air runs through the channels.
 :::

@@ -45,7 +45,7 @@ A pump gives $H_\mathrm{p} = 32 - 0.08\,\dot V^2$, in metres with $\dot V$ in m�
 
 *Power.* The water gets $\rho gH\dot V = 998\times9.81\times24\times10/3600 = 650$ W. If the efficiency is 65 %, the shaft takes 1000 W.
 
-*Look back.* Neither the pump nor the pipe alone decided this flow. A sign on the pump that says "10 m³/h" is only true for this one pipe.
+*Look back.* The pump and the pipe decided this flow together. A sign on the pump that says "10 m³/h" is only true for this one pipe.
 :::
 
 ::: figure fig:pum-check-new-point {fig=t2-06-check-new-point width=1}

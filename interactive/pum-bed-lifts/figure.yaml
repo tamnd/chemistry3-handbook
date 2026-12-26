@@ -1,0 +1,39 @@
+# T2, chapter 6. A bed of sand of 0.5 mm, 1 m high, 0.42 of it empty, with water of 20 °C from below.
+# While the bed lies, the pressure is that of the equation of Ergun. When it would carry more than the weight (9.40 kPa), the bed rises,
+# and its height is found from the empty share at which Ergun gives the weight. The number of grains stays the same.
+# The still picture is figs/T2/t2-06-bed-lifts (in t2-06-beds.py). The grains in the picture are far too large.
+inputs:
+  - key: u
+    label: {en: "Speed of the water in mm/s", vi: "Tốc độ của nước, mm/s"}
+    min: 0
+    max: 8
+    step: 0.1
+    start: 2
+readout:
+  - key: push
+    label: {en: "Pressure below in kPa", vi: "Áp suất ở đáy, kPa"}
+    digits: 2
+  - key: height
+    label: {en: "Height of the bed in m", vi: "Chiều cao lớp hạt, m"}
+    digits: 2
+say:
+  lies:
+    en: "The bed lies still. More speed, more pressure."
+    vi: "Lớp hạt nằm yên. Tốc độ tăng thì áp suất tăng."
+  begins:
+    en: "The push is now as large as the weight. The grains begin to move."
+    vi: "Lực đẩy vừa bằng trọng lượng. Các hạt bắt đầu động đậy."
+  floats:
+    en: "The bed floats. The pressure stays, and the bed grows."
+    vi: "Lớp hạt lơ lửng. Áp suất giữ nguyên, còn lớp hạt cao lên."
+checks:
+  - in: {u: 0}
+    out: {push: 0, height: 1, say: lies}
+  - in: {u: 2}
+    out: {push: 5.566775618183784, height: 1, say: lies}
+  - in: {u: 3.4}
+    out: {push: 9.398411640000003, height: 1.004048770270677, say: begins}
+  - in: {u: 6}
+    out: {push: 9.398411640000003, height: 1.1457787105764488, say: floats}
+  - in: {u: 8}
+    out: {push: 9.398411640000003, height: 1.2441367021938021, say: floats}

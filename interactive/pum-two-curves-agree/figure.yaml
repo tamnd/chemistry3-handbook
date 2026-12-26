@@ -1,0 +1,42 @@
+# T2, chapter 6. The pump gives the head 32 - 0.08 V^2 in metres, with V in m³/h. The pipe asks for z + C V^2.
+# z is the height of the tank, and C is larger when the valve is more closed. The dot is where the two agree: V^2 = (32 - z)/(0.08 + C).
+# The numbers are invented round numbers. The still picture is figs/T2/t2-06-two-curves-agree (in t2-06-pump.py).
+inputs:
+  - key: z
+    label: {en: "Height of the tank in m", vi: "Độ cao của bể, m"}
+    min: 0
+    max: 30
+    step: 1
+    start: 12
+  - key: c
+    label: {en: "C of the pipe, larger with a closing valve", vi: "C của ống, tăng khi khép van"}
+    min: 0.04
+    max: 0.6
+    step: 0.02
+    start: 0.12
+readout:
+  - key: flow
+    label: {en: "Flow in m³/h", vi: "Lưu lượng, m³/h"}
+    digits: 1
+  - key: head
+    label: {en: "Head in m", vi: "Cột áp, m"}
+    digits: 1
+say:
+  agree:
+    en: "The pump gives as much as the pipe asks for. Only this flow can last."
+    vi: "Bơm cho đúng bằng mức ống đòi hỏi. Chỉ lưu lượng này giữ được lâu dài."
+  high:
+    en: "The tank is nearly as high as the pump can lift. Little water comes."
+    vi: "Bể cao gần bằng mức bơm đưa lên được. Nước đến rất ít."
+  valve:
+    en: "The valve is nearly closed. Most of the friction is in it."
+    vi: "Van gần như đóng. Phần lớn ma sát nằm ở van."
+checks:
+  - in: {z: 12, c: 0.12}
+    out: {flow: 10, head: 24, say: agree}
+  - in: {z: 0, c: 0.12}
+    out: {flow: 12.649110640673518, head: 19.2, say: agree}
+  - in: {z: 30, c: 0.12}
+    out: {flow: 3.1622776601683795, head: 31.2, say: high}
+  - in: {z: 12, c: 0.42}
+    out: {flow: 6.324555320336759, head: 28.8, say: valve}
