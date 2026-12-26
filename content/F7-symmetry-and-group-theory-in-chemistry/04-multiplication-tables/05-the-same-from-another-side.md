@@ -78,6 +78,10 @@ $$ \text{size of the class} = \frac{h}{n} . $$
 It divides $h$, because $n$ times the size is $h$.
 :::
 
+::: lean der:mtb-class-size
+**A computer checked this.** Lean checked this for every finite group. Take the size of the class of $R$, and multiply it by the number of moves that change places with $R$. The result is the order of the group, so the size of the class divides it.
+:::
+
 Test it. $\sigma_1$ changes places with $E$ and with itself, so $n = 2$ and the class has $6/2 = 3$ moves. $C_3$ changes places with the three turns, so the class has $6/3 = 2$.
 
 Now a surprise from @sec:mtb-order-counts comes back. We counted 18 boxes in which the order does not matter. Go through them row by row: the row of $R$ has $n$ of them. Add the $n$ over one class. There are $h/n$ moves in it, and each gives $n$, so *each class gives exactly $h$ boxes*, whether it is small or large. Ammonia has three classes and six moves, and $3 \times 6 = 18$. You can turn this round. Somebody shows you a table without names, and you count the boxes that agree when you fold it. Divide by the order, and you have the number of classes. For the four moves of water all 16 boxes agree, and $16/4 = 4$: each move is a class by itself.

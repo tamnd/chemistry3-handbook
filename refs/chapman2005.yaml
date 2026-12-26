@@ -1,0 +1,13 @@
+key: chapman2005
+type: article
+authors: [Steven W. Chapman, Beth L. Parker]
+title: "Plume persistence due to aquitard back diffusion following dense nonaqueous phase liquid source removal or isolation"
+journal: "Water Resources Research"
+volume: 41
+number: 12
+year: 2005
+doi: 10.1029/2005WR004224
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "A source that was shut in, and wells that stayed above the limit because clay gives back what it took."

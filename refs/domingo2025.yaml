@@ -1,0 +1,15 @@
+key: domingo2025
+type: article
+authors: ["Jose L. Domingo", "Richard C. Semelka"]
+title: "Gadolinium toxicity: mechanisms, clinical manifestations, and nanoparticle role"
+journal: "Archives of Toxicology"
+volume: "99"
+number: 10
+year: 2025
+pages: "3897"
+doi: "10.1007/s00204-025-04124-x"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC12454587): the passages on the free ion and on calcium."
+uses:
+  I2/13: "Free gadolinium(III) has nearly the radius of calcium(II) and disturbs its work."

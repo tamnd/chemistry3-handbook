@@ -1,0 +1,11 @@
+key: pubchemmethanol2026
+type: web
+title: "PubChem, compound 887, methanol"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/887
+accessed: 2026-12-25
+open: true
+note: "Toxic if swallowed, in contact with skin or if inhaled (H301, H311, H331). Poisoning can cause blindness and death."
+uses:
+  O3/11: "The hazard of methanol at its first mention."

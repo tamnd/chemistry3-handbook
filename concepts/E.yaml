@@ -360,7 +360,7 @@
   term:
     en: weathering
     vi: phong hoá
-  home: E2/07-natural-water
+  home: E2/07-natural-water/03-water-eats-rock
   prerequisites: [acid, ion]
 - id: charge-balance
   term:
@@ -368,13 +368,13 @@
     vi: cân bằng điện tích của nước
   forms:
     en: [charge balance]
-  home: E2/07-natural-water
+  home: E2/07-natural-water/04-the-charges-must-balance
   prerequisites: [ion]
 - id: acid-rain
   term:
     en: acid rain
     vi: mưa acid
-  home: E2/07-natural-water
+  home: E2/07-natural-water/05-acid-rain-and-its-end
   prerequisites: [ph]
 - id: oxygen-demand
   term:
@@ -432,19 +432,19 @@
     vi: chất ô nhiễm hữu cơ khó phân huỷ
   forms:
     en: [persistent organic pollutants]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/01-what-makes-a-molecule-last
   prerequisites: [persistence]
 - id: biomagnification
   term:
     en: biomagnification
     vi: khuếch đại sinh học
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/02-up-the-food-chain
   prerequisites: [octanol-water-ratio, persistence]
 - id: pfas
   term:
     en: PFAS
     vi: PFAS
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/04-pfas
   prerequisites: [persistence]
 - id: microplastic
   term:
@@ -452,7 +452,7 @@
     vi: vi nhựa
   forms:
     en: [microplastics]
-  home: E2/11-pesticides-plastics-and-persistent-molecules
+  home: E2/11-pesticides-plastics-and-persistent-molecules/05-plastic
   prerequisites: [polymer]
 - id: plume
   term:
@@ -460,7 +460,7 @@
     vi: vệt ô nhiễm
   forms:
     en: [plumes]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/02-a-plume-goes-for-a-walk
   prerequisites: [mixture]
 - id: retardation-factor
   term:
@@ -468,7 +468,7 @@
     vi: hệ số trễ
   forms:
     en: [retardation factors]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/03-slower-than-the-water
   prerequisites: [plume, sorption]
 - id: reactive-barrier
   term:
@@ -476,7 +476,7 @@
     vi: tường phản ứng thấm
   forms:
     en: [reactive walls, permeable reactive barrier]
-  home: E2/12-waste-and-repair
+  home: E2/12-waste-and-repair/04-a-wall-that-works-while-it-stands
   prerequisites: [plume, oxidation-number]
 - id: censored-data
   term:

@@ -11,3 +11,4 @@ open: true
 note: "Used only for its Table 1: rate constants of the exchange of one water on nine ions, which the authors take from a review of Helm and Merbach of 2005 (10.1021/cr030726o). Nobody has opened that review for this book. Licence CC BY 4.0."
 uses:
   I2/02: "One water stays on chromium(III) for days on average: about 4.8 days, from the constant in Table 1."
+  I2/12: "The constants of water exchange of nine ions at 298 K (Table 1)."

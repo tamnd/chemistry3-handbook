@@ -1,0 +1,13 @@
+key: parobek2021
+type: article
+authors: [Alexander P. Parobek, Patrick M. Chaffin, Marcy H. Towns]
+title: "Location-thinking, value-thinking, and graphical forms: combining analytical frameworks to analyze inferences made by students when interpreting the points and trends on a reaction coordinate diagram"
+journal: Chemistry Education Research and Practice
+volume: 22
+year: 2021
+pages: 697-714
+doi: 10.1039/d1rp00037c
+open: false
+note: "Interviews with 16 students of general chemistry about energy profiles. We read the abstract only."
+uses:
+  O3/06: "That a study asked how students read the points and the trends of an energy profile. We read the abstract only."

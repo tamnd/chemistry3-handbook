@@ -1,0 +1,13 @@
+key: brown1958
+type: article
+authors: [Herbert C. Brown, Yoshio Okamoto]
+title: "Electrophilic substituent constants"
+journal: Journal of the American Chemical Society
+volume: 80
+year: 1958
+pages: "4979-4987"
+doi: 10.1021/ja01551a055
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/07: "The paper of the constants for a plus beside the ring. Only the title; the numbers come from the table in fernandes2021."

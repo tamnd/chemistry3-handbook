@@ -7,13 +7,13 @@ from chb.figlib import FULL, figure
 
 # iodide: the table of LibreTexts, Morsch 11.3; hydrogen fluoride: Chapter 8 of P2; the others Table A of the volume
 LEAVE = (("I^-", -9.0, "-9"), ("Cl^-", PKA["hydrogen chloride"][0], "-7"), ("H_2O", PKA["oxonium"][0], "0"), ("F^-", 3.16, "3.16"), ("HO^-", PKA["water"][0], "14.00"),
-         ("H_2N^-", PKA["ammonia"][0], "35"), ("H_3C^-", PKA["methane"][0], "60"))
+         ("H_2N^-", PKA["ammonia"][0], "35"), ("H_3C^-", PKA["methane"][0], "56"))
 assert all(abs(float(t) - v) < 1e-9 for _, v, t in LEAVE)
 
 
 @figure("o1-08-ladder-of-leavers", size=(FULL, 1.75), kind="graph",
         alt="A scale of the pKa of the acid from minus 10 to 60. Iodide at minus 9, chloride at minus 7 and water at 0 stand in a dark zone: they leave in many reactions. "
-            "Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 60 have an empty zone: not by themselves.")
+            "Fluoride at 3.16 stands in a pale zone: seldom. Hydroxide at 14, amide at 35 and methanide at 56 have an empty zone: not by themselves.")
 def leavers(c):
     page(c, FULL, 1.75)
     X = lambda v: 1.35 + 11.1 * (v + 10) / 70

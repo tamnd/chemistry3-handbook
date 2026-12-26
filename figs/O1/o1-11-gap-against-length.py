@@ -10,7 +10,7 @@ H = 3.1
 
 
 @figure("o1-11-gap-against-length", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Wavelength in nanometres from 200 to 500 against the number of double bonds from 1 to 12. Three points at 217, 258 and 290 for two to four, four "
+        alt="Wavelength in nanometres from 200 to 500 against the number of double bonds from 1 to 12. Three points at 217, 258 and 304 for two to four, four "
             "points from 310 to 397 for four to seven, and beta-carotene at 451 for eleven. A line through the four points comes to 456 at eleven.")
 def gap(c):
     page(c, FULL, H)
@@ -32,6 +32,6 @@ def gap(c):
     for points, colour in ((PLAIN, NEAR), (ENDS, FIRST), (CAROTENE, FAR)):
         for n, nm in points.items():
             c.circle(f(n, nm), 0.12, fill=colour, color="ink", width=0.5)
-    words(c, f(4.35, 288)[0], f(4, 285)[1], "plain chains", NEAR, "right")
+    words(c, f(3.3, 250)[0], f(3, 247)[1], "plain chains", NEAR, "right")
     words(c, f(7.2, 385)[0], f(4, 380)[1], "with a methyl group at each end", FIRST, "right")
     words(c, f(11, 0)[0], f(11, 428)[1], "β-carotene", "ink")

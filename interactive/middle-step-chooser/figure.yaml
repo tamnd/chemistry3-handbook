@@ -1,0 +1,46 @@
+# O3, chapter 3. A model with invented numbers: the hill of ethane, 12.5 kJ/mol, and the two levels of an ethane that does not lend, which every
+# rule puts somewhere else. The still picture is figs/O3/o3-03-middle-step-chooser.py.
+inputs:
+  - key: gap
+    label: {en: "Ethane without loans, gap form, kJ/mol", vi: "Etan không cho mượn, dạng xen kẽ, kJ/mol"}
+    min: 0
+    max: 80
+    step: 1
+    start: 64
+  - key: top
+    label: {en: "Ethane without loans, on top, kJ/mol", vi: "Etan không cho mượn, dạng che khuất, kJ/mol"}
+    min: 13
+    max: 80
+    step: 1
+    start: 56
+readout:
+  - key: push
+    label: {en: "Push", vi: "Phần đẩy"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: loan
+    label: {en: "Lost loan", vi: "Phần cho mượn bị mất"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: sum
+    label: {en: "Sum", vi: "Tổng"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  loan:
+    en: "By this rule the push speaks for the top, and the lost loan is more than the whole hill."
+    vi: "Theo quy tắc này, phần đẩy lại ủng hộ dạng che khuất, và phần cho mượn bị mất lớn hơn cả đồi."
+  both:
+    en: "By this rule the hill has two parts of the same sign."
+    vi: "Theo quy tắc này, đồi gồm hai phần cùng dấu."
+  push:
+    en: "By this rule nothing of the loan is lost, and the push is the whole hill or more."
+    vi: "Theo quy tắc này, không có phần cho mượn nào bị mất, và phần đẩy bằng cả đồi hoặc lớn hơn."
+# By hand, as in the example: 56 - 64 = -8 and 64 - (56 - 12.5) = 20.5; 39 - 30 = 9 and 30 - (39 - 12.5) = 3.5.
+checks:
+  - in: {gap: 64, top: 56}
+    out: {push: -8, loan: 20.5, sum: 12.5, say: loan}
+  - in: {gap: 30, top: 39}
+    out: {push: 9, loan: 3.5, sum: 12.5, say: both}
+  - in: {gap: 20, top: 33}
+    out: {push: 13, loan: -0.5, sum: 12.5, say: push}

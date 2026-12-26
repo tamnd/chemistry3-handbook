@@ -1490,7 +1490,7 @@
     vi: độ dịch chuyển Raman
   forms:
     en: [Raman shifts, Raman spectrum]
-  home: P5/07-the-light-that-comes-back-changed
+  home: P5/07-the-light-that-comes-back-changed/01-a-small-change-of-colour
   prerequisites: [polarizability, photon]
 - id: franck-condon-principle
   term:
@@ -1528,25 +1528,25 @@
     vi: bề rộng vạch
   forms:
     en: [line widths]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [wavenumber]
 - id: lifetime-broadening
   term:
     en: lifetime broadening
     vi: sự mở rộng vạch do thời gian sống
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/01-a-short-note-is-wide
   prerequisites: [line-width, uncertainty-principle, spontaneous-emission]
 - id: doppler-broadening
   term:
     en: Doppler broadening
     vi: sự mở rộng vạch Doppler
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/02-molecules-that-fly
   prerequisites: [line-width]
 - id: pressure-broadening
   term:
     en: pressure broadening
     vi: sự mở rộng vạch do áp suất
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/03-molecules-that-meet
   prerequisites: [line-width, collision-frequency]
 - id: saturated-line
   term:
@@ -1554,7 +1554,7 @@
     vi: vạch bão hoà
   forms:
     en: [saturated lines]
-  home: P5/10-how-wide-is-a-line
+  home: P5/10-how-wide-is-a-line/04-narrower-than-the-machine
   prerequisites: [beer-lambert-law, line-width]
 - id: vertical-ionization-energy
   term:

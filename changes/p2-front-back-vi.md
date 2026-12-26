@@ -1,2 +1,0 @@
-- Added: the front pages and the back pages of P2, "General Chemistry: Reactions and Energy", in Vietnamese, with the Vietnamese title of the volume and the labels of six figures.
-- Changed: the page budgets of the thirteen Vietnamese chapters of P2 are the pages counted in the built draft of 24 December 2026.

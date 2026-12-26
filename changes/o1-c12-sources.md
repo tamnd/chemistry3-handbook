@@ -1,0 +1,1 @@
+- Changed: Chapter 12 of O1 no longer rests on a textbook whose publisher does not allow this use. An open lecture of Yale now gives the shares for propane and 2-methylpropane, the lab compares two sources for propane, and the exercise about shares and rates is new.

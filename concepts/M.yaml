@@ -27,7 +27,7 @@
     vi: polymer
   forms:
     en: [polymers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule, covalent-bond]
 - id: monomer
   term:
@@ -35,7 +35,7 @@
     vi: monomer
   forms:
     en: [monomers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule]
 - id: limiting-viscosity-number
   term:
@@ -43,7 +43,7 @@
     vi: độ nhớt đặc trưng
   forms:
     en: [limiting viscosity numbers, intrinsic viscosity]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/04-thick-solutions
   prerequisites: [polymer, molar-mass]
 - id: number-average-molar-mass
   term:
@@ -97,7 +97,7 @@
     vi: phân bố Flory
   forms:
     en: [Flory distributions, distribution of Flory]
-  home: M1/05-the-flory-distribution
+  home: M1/05-the-flory-distribution/03-the-same-in-grams
   prerequisites: [carothers-equation, dispersity]
 - id: functionality
   term:
@@ -127,7 +127,7 @@
   term:
     en: chain-growth polymerization
     vi: sự polymer hoá dây chuyền
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/01-four-steps-one-electron
   prerequisites: [polymer, monomer]
 - id: radical-initiator
   term:
@@ -135,7 +135,7 @@
     vi: chất khơi mào gốc tự do
   forms:
     en: [radical initiators]
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/01-four-steps-one-electron
   prerequisites: [radical, chain-reaction]
 - id: chain-transfer
   term:
@@ -143,7 +143,7 @@
     vi: sự chuyển mạch
   forms:
     en: [chain transfers]
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/05-the-electron-moves-on
   prerequisites: [chain-growth-polymerization, radical]
 - id: ceiling-temperature
   term:

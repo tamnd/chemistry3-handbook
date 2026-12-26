@@ -1,0 +1,53 @@
+# O3, chapter 7. A model: two ways side by side, or two steps in a row, each with a straight line of its own. Both are equal at sigma 0. The
+# plot of the whole reaction follows the faster way, or the slower step. The still picture is figs/O3/o3-07-two-ways-add.py.
+inputs:
+  - key: one
+    label: {en: "Slope of the first line", vi: "Độ dốc của đường thứ nhất"}
+    min: -4
+    max: 4
+    step: 0.5
+    start: -2
+  - key: two
+    label: {en: "Slope of the second line", vi: "Độ dốc của đường thứ hai"}
+    min: -4
+    max: 4
+    step: 0.5
+    start: 1
+  - key: row
+    label: {en: "0: two ways side by side; 1: two steps in a row", vi: "0: hai con đường song song; 1: hai bước nối tiếp"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Slope of the plot at σ = −0.6", vi: "Độ dốc của đồ thị tại σ = −0,6"}
+    digits: 2
+  - key: right
+    label: {en: "Slope of the plot at σ = +0.6", vi: "Độ dốc của đồ thị tại σ = +0,6"}
+    digits: 2
+say:
+  up:
+    en: "Side by side: the rates add, and the higher line decides. The plot bends upwards."
+    vi: "Song song: các tốc độ cộng lại, và đường cao hơn quyết định. Đồ thị cong lên."
+  down:
+    en: "In a row: the waiting times add, and the lower line decides. The plot bends downwards."
+    vi: "Nối tiếp: các thời gian chờ cộng lại, và đường thấp hơn quyết định. Đồ thị cong xuống."
+  line:
+    en: "Two equal slopes give no bend. From this plot nobody could see that there are two."
+    vi: "Hai độ dốc bằng nhau không tạo ra chỗ cong. Từ đồ thị này không ai thấy được là có hai."
+checks:
+  - in: {one: -2, two: 1, row: 0}
+    out: {left: -1.953195, right: 0.953195, say: up}
+  - in: {one: 2, two: -1, row: 1}
+    out: {left: 1.953195, right: -0.953195, say: down}
+  - in: {one: 1, two: 1, row: 0}
+    out: {left: 1.000000, right: 1.000000, say: line}
+  - in: {one: -3, two: -3, row: 1}
+    out: {left: -3.000000, right: -3.000000, say: line}
+  - in: {one: -4, two: 4, row: 0}
+    out: {left: -3.999873, right: 3.999873, say: up}
+  - in: {one: 4, two: -4, row: 1}
+    out: {left: 3.999873, right: -3.999873, say: down}
+  - in: {one: 3, two: 0.5, row: 1}
+    out: {left: 2.923366, right: 0.576634, say: down}

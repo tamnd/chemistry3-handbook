@@ -1,0 +1,11 @@
+title: Phối tử và tên gọi
+budget: 36
+concepts: [ligand, donor-atom, denticity, bridging-ligand]
+figures: [i2-02-opening-label-of-a-bottle, i2-02-what-a-hand-needs, i2-02-free-pair-meets-metal, i2-02-ten-molecules-mark-donors, i2-02-ammonium-has-no-hand, i2-02-strong-donor-is-small-question, i2-02-check-which-atom, i2-02-hands-of-ligands, i2-02-en-bites-nickel, i2-02-bite-against-chain, i2-02-rings-of-four-to-seven, i2-02-oxalate-and-acac, i2-02-edta-six-hands, i2-02-cannot-reach, i2-02-check-count-neighbours, i2-02-one-oxygen-two-metals, i2-02-hexol-parts, i2-02-cyanide-with-two-ends, i2-02-chloride-in-a-chain, i2-02-check-find-the-mu, i2-02-name-with-colours, i2-02-kappa-says-where, i2-02-old-names-new-names, i2-02-build-a-name, i2-02-check-name-to-drawing, i2-02-cards-that-bite, i2-02-bite-result, i2-02-summary-ligand-map, i2-02-problem-shampoo, i2-02-error-two-hands-two-metals, i2-02-problem-three-bridges, i2-02-answer-bridges]
+sources: [cod1525674, cod1541970, cod2016055, cod2017857, cod2100664, cod2104880, cod2200710, cod2201443, cod2203000, cod2300357, cod4509867, cod7052006, cod7704756, cod7710003, cod9009874, libretexts2026h, mejiarodriguez2023, pubchem2026, sreenivasulu2019, wikipediabridgingligand2026, wikipediachelation2026, wikipediacitricacid2026, wikipediacobaltchloride2026, wikipediaedta2026, wikipediaetidronicacid2026, wikipediahexol2026, wikipediaredbook2026, wikipediareinecke2026, wikipediathiocyanate2026, yesiloglu2021]
+sims: []
+data: [chelate-bite]
+source: content/I2-coordination-chemistry/02-ligands-and-names/chapter.yaml
+source_hash: 90f01432
+translator: agent:vi-2026-12
+reviewed_by: ""

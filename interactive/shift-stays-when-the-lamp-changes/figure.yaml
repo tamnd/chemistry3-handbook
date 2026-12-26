@@ -1,0 +1,57 @@
+# P5, chapter 7. Light of the wavelength nm loses the energy of one step, given as a wavenumber. The same lines stand on a scale
+# of wavenumbers and on a scale of nanometres. Wavelengths are taken as in empty space. The still picture is
+# figs/P5/p5-07-shift-stays-when-the-lamp-changes.py.
+inputs:
+  - key: nm
+    label: {en: "Lamp, nm", vi: "Đèn, nm"}
+    min: 400
+    max: 700
+    step: 1
+    start: 436
+  - key: step
+    label: {en: "Step of the molecule, cm⁻¹", vi: "Bậc của phân tử, cm⁻¹"}
+    min: 0
+    max: 3500
+    step: 10
+    start: 2330
+readout:
+  - key: lamp
+    label: {en: "Lamp", vi: "Đèn"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: line
+    label: {en: "New line", vi: "Vạch mới"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: out
+    label: {en: "New line", vi: "Vạch mới"}
+    unit: "nm"
+    digits: 1
+  - key: far
+    label: {en: "Distance in nanometres", vi: "Khoảng cách tính bằng nanômét"}
+    unit: "nm"
+    digits: 1
+say:
+  same:
+    en: "No step. The light keeps its colour: this is Rayleigh light."
+    vi: "Không có bậc nào. Ánh sáng giữ nguyên màu: đó là ánh sáng Rayleigh."
+  seen:
+    en: "Move the lamp. The upper arrow keeps its length, and the lower one does not."
+    vi: "Hãy đổi đèn. Mũi tên trên giữ nguyên độ dài, còn mũi tên dưới thì không."
+  dark:
+    en: "The new line has more than 750 nm. No eye sees it, but a camera can."
+    vi: "Vạch mới dài hơn 750 nm. Mắt không thấy được, nhưng máy ảnh thì có thể."
+# From Python, twice: with wavenumbers, and with the energies of the photons in joule.
+checks:
+  - in: {nm: 436, step: 2330}
+    out: {lamp: 22935.77981651376, line: 20605.77981651376, out: 485.3007306224761, far: 49.300730622476124, say: seen}
+  - in: {nm: 405, step: 2330}
+    out: {lamp: 24691.35802469136, line: 22361.35802469136, out: 447.200030917533, far: 42.20003091753301, say: seen}
+  - in: {nm: 532, step: 1550}
+    out: {lamp: 18796.992481203008, line: 17246.992481203008, out: 579.8112343876016, far: 47.811234387601644, say: seen}
+  - in: {nm: 700, step: 3500}
+    out: {lamp: 14285.714285714286, line: 10785.714285714286, out: 927.1523178807946, far: 227.1523178807946, say: dark}
+  - in: {nm: 500, step: 0}
+    out: {lamp: 20000.0, line: 20000.0, out: 500.0, far: 0.0, say: same}
+  - in: {nm: 633, step: 1000}
+    out: {lamp: 15797.788309636651, line: 14797.788309636651, out: 675.7766627522152, far: 42.7766627522152, say: seen}

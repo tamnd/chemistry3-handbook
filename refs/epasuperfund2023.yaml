@@ -1,0 +1,11 @@
+key: epasuperfund2023
+type: report
+title: "Superfund Remedy Report, 17th Edition"
+publisher: "U.S. Environmental Protection Agency"
+year: 2023
+url: "https://www.epa.gov/system/files/documents/2025-04/100003149.pdf"
+accessed: 2026-12-25
+open: true
+note: "EPA-542-R-23-001. Read in parts: what was chosen for ground water in the fiscal years 2018 to 2020."
+uses:
+  E2/12: "How often each kind of repair was chosen for ground water."

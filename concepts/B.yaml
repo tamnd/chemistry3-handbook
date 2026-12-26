@@ -361,3 +361,261 @@
     vi: sự lên men
   home: B1/14-the-paths-of-energy
   prerequisites: [metabolic-pathway]
+- id: respiratory-quotient
+  term:
+    en: respiratory quotient
+    vi: hệ số hô hấp
+  forms:
+    en: [respiratory quotients]
+  home: B2/01-a-calorie-on-the-table/04-the-gas-tells-the-fuel
+  prerequisites: [metabolic-pathway]
+- id: mass-action-ratio
+  term:
+    en: mass action ratio
+    vi: tỉ số tác dụng khối lượng
+  forms:
+    en: [mass action ratios]
+  home: B2/02-free-energy-in-a-cell/01-two-numbers-decide
+  prerequisites: [equilibrium-constant]
+- id: biochemical-standard-state
+  term:
+    en: biochemical standard state
+    vi: trạng thái chuẩn sinh hoá
+  forms:
+    en: [biochemical standard states]
+  home: B2/02-free-energy-in-a-cell/02-what-the-prime-means
+  prerequisites: [gibbs-energy, ph]
+- id: phosphoryl-transfer
+  term:
+    en: phosphoryl transfer
+    vi: sự chuyển nhóm phosphoryl
+  forms:
+    en: [phosphoryl transfers]
+  home: B2/03-atp
+  prerequisites: [atp]
+- id: phosphocreatine
+  term:
+    en: phosphocreatine
+    vi: phosphocreatine
+  home: B2/03-atp
+  prerequisites: [phosphoryl-transfer]
+- id: electron-carrier
+  term:
+    en: electron carrier
+    vi: chất mang electron
+  forms:
+    en: [electron carriers]
+  home: B2/04-electron-carriers
+  prerequisites: [electrode-potential]
+- id: nadh
+  term:
+    en: NADH
+    vi: NADH
+  home: B2/04-electron-carriers
+  prerequisites: [electron-carrier, nucleotide]
+- id: flavin
+  term:
+    en: flavin
+    vi: flavin
+  forms:
+    en: [flavins]
+  home: B2/04-electron-carriers
+  prerequisites: [electron-carrier]
+- id: iron-sulfur-cluster
+  term:
+    en: iron-sulfur cluster
+    vi: cụm sắt-lưu huỳnh
+  forms:
+    en: [iron-sulfur clusters]
+  home: B2/04-electron-carriers
+  prerequisites: [electron-carrier]
+- id: glycolysis
+  term:
+    en: glycolysis
+    vi: đường phân
+  home: B2/05-glycolysis
+  prerequisites: [metabolic-pathway, atp, nadh]
+- id: substrate-level-phosphorylation
+  term:
+    en: substrate-level phosphorylation
+    vi: sự phosphoryl hoá ở mức cơ chất
+  home: B2/05-glycolysis
+  prerequisites: [phosphoryl-transfer]
+- id: redox-balance
+  term:
+    en: redox balance
+    vi: cân bằng oxi hoá khử của tế bào
+  forms:
+    en: [redox balances]
+  home: B2/06-fermentation
+  prerequisites: [nadh]
+- id: coenzyme-a
+  term:
+    en: coenzyme A
+    vi: coenzyme A
+  home: B2/07-the-citric-acid-cycle
+  prerequisites: [enzyme]
+- id: citric-acid-cycle
+  term:
+    en: citric acid cycle
+    vi: chu trình citric acid
+  home: B2/07-the-citric-acid-cycle
+  prerequisites: [coenzyme-a, nadh]
+- id: beta-oxidation
+  term:
+    en: β-oxidation
+    vi: β-oxi hoá
+  home: B2/08-fats-and-ketones
+  prerequisites: [coenzyme-a, lipid]
+- id: ketone-body
+  term:
+    en: ketone body
+    vi: thể ketone
+  forms:
+    en: [ketone bodies]
+  home: B2/08-fats-and-ketones
+  prerequisites: [beta-oxidation]
+- id: transamination
+  term:
+    en: transamination
+    vi: sự chuyển nhóm amino
+  forms:
+    en: [transaminations]
+  home: B2/09-nitrogen
+  prerequisites: [amino-acid]
+- id: urea-cycle
+  term:
+    en: urea cycle
+    vi: chu trình urea
+  home: B2/09-nitrogen
+  prerequisites: [transamination]
+- id: mitochondrion
+  term:
+    en: mitochondrion
+    vi: ti thể
+  forms:
+    en: [mitochondria]
+  home: B2/10-the-respiratory-chain
+  prerequisites: [lipid-bilayer]
+- id: respiratory-chain
+  term:
+    en: respiratory chain
+    vi: chuỗi hô hấp
+  forms:
+    en: [respiratory chains]
+  home: B2/10-the-respiratory-chain
+  prerequisites: [mitochondrion, electron-carrier]
+- id: proton-pump
+  term:
+    en: proton pump
+    vi: bơm proton
+  forms:
+    en: [proton pumps]
+  home: B2/10-the-respiratory-chain
+  prerequisites: [respiratory-chain]
+- id: chemiosmosis
+  term:
+    en: chemiosmosis
+    vi: hoá thẩm
+  home: B2/11-mitchell-and-the-turning-enzyme
+  prerequisites: [proton-pump]
+- id: proton-motive-force
+  term:
+    en: proton motive force
+    vi: lực đẩy proton
+  forms:
+    en: [proton motive forces]
+  home: B2/11-mitchell-and-the-turning-enzyme
+  prerequisites: [proton-pump, membrane-potential, ph]
+- id: atp-synthase
+  term:
+    en: ATP synthase
+    vi: ATP synthase
+  forms:
+    en: [ATP synthases]
+  home: B2/11-mitchell-and-the-turning-enzyme
+  prerequisites: [proton-motive-force, atp]
+- id: p-o-ratio
+  term:
+    en: P/O ratio
+    vi: tỉ số P/O
+  forms:
+    en: [P/O ratios]
+  home: B2/11-mitchell-and-the-turning-enzyme
+  prerequisites: [atp-synthase]
+- id: uncoupling
+  term:
+    en: uncoupling
+    vi: sự tách rời hai quá trình
+  home: B2/11-mitchell-and-the-turning-enzyme
+  prerequisites: [proton-motive-force]
+- id: chlorophyll
+  term:
+    en: chlorophyll
+    vi: chlorophyll
+  forms:
+    en: [chlorophylls]
+  home: B2/12-photosynthesis
+  prerequisites: [photon]
+- id: photosystem
+  term:
+    en: photosystem
+    vi: quang hệ
+  forms:
+    en: [photosystems]
+  home: B2/12-photosynthesis
+  prerequisites: [chlorophyll]
+- id: z-scheme
+  term:
+    en: Z-scheme
+    vi: sơ đồ Z
+  home: B2/12-photosynthesis
+  prerequisites: [photosystem, electrode-potential]
+- id: carbon-fixation
+  term:
+    en: carbon fixation
+    vi: sự cố định carbon
+  home: B2/12-photosynthesis
+  prerequisites: [metabolic-pathway]
+- id: calvin-cycle
+  term:
+    en: Calvin cycle
+    vi: chu trình Calvin
+  home: B2/12-photosynthesis
+  prerequisites: [carbon-fixation]
+- id: photorespiration
+  term:
+    en: photorespiration
+    vi: hô hấp sáng
+  home: B2/12-photosynthesis
+  prerequisites: [carbon-fixation]
+- id: metabolic-flux
+  term:
+    en: flux of a pathway
+    vi: thông lượng của con đường chuyển hoá
+  forms:
+    en: [fluxes of a pathway, fluxes of pathways]
+  home: B2/13-traffic-lights
+  prerequisites: [metabolic-pathway, steady-state]
+- id: gluconeogenesis
+  term:
+    en: gluconeogenesis
+    vi: sự tân tạo glucose
+  home: B2/13-traffic-lights
+  prerequisites: [glycolysis]
+- id: flux-control-coefficient
+  term:
+    en: flux control coefficient
+    vi: hệ số kiểm soát thông lượng
+  forms:
+    en: [flux control coefficients]
+  home: B2/13-traffic-lights
+  prerequisites: [metabolic-flux]
+- id: insulin-action
+  term:
+    en: action of insulin
+    vi: tác dụng của insulin
+  forms:
+    en: [actions of insulin]
+  home: B2/14-the-whole-body
+  prerequisites: [gluconeogenesis]

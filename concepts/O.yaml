@@ -725,7 +725,7 @@
   term:
     en: isotopic labelling
     vi: phương pháp đánh dấu đồng vị
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/03-a-marked-atom
   prerequisites: [isotope]
 - id: crossover-experiment
   term:
@@ -733,7 +733,7 @@
     vi: thí nghiệm trao đổi chéo
   forms:
     en: [crossover experiments, crossover test, crossover tests]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/04-together-or-apart
   prerequisites: [isotopic-labelling, reaction-mechanism]
 - id: microscopic-reversibility
   term:
@@ -741,7 +741,7 @@
     vi: tính thuận nghịch vi mô
   forms:
     en: [principle of microscopic reversibility]
-  home: O3/01-what-counts-as-evidence
+  home: O3/01-what-counts-as-evidence/05-the-way-back
   prerequisites: [transition-state, chemical-equilibrium]
 - id: bond-dissociation-energy
   term:
@@ -765,7 +765,7 @@
     vi: hiệu ứng lập thể electron
   forms:
     en: [stereoelectronic effects]
-  home: O3/03-conformation-and-hyperconjugation
+  home: O3/03-conformation-and-hyperconjugation/03-they-lend
   prerequisites: [hyperconjugation, conformation]
 - id: leveling-effect
   term:
@@ -773,7 +773,7 @@
     vi: hiệu ứng san bằng của dung môi
   forms:
     en: [levelling]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/01-what-water-hides
   prerequisites: [acid-constant]
 - id: acidity-function
   term:
@@ -781,7 +781,7 @@
     vi: hàm acid
   forms:
     en: [acidity functions]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acid-constant, ph]
 - id: superacid
   term:
@@ -789,7 +789,7 @@
     vi: siêu acid
   forms:
     en: [superacids]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/05-stronger-than-sulfuric-acid
   prerequisites: [acidity-function]
 - id: gas-phase-acidity
   term:
@@ -797,7 +797,7 @@
     vi: độ acid trong pha khí
   forms:
     en: [gas-phase acidities]
-  home: O3/04-acidity-in-any-solvent
+  home: O3/04-acidity-in-any-solvent/03-one-proton-in-the-vacuum
   prerequisites: [acid-constant, enthalpy-of-formation]
 - id: saturation-kinetics
   term:
@@ -819,7 +819,7 @@
     vi: thể tích hoạt hoá
   forms:
     en: [volumes of activation]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/03-pressure-asks-for-size
   prerequisites: [transition-state]
 - id: more-o-ferrall-jencks-diagram
   term:
@@ -827,7 +827,7 @@
     vi: "giản đồ More O'Ferrall-Jencks"
   forms:
     en: ["More O'Ferrall-Jencks diagrams"]
-  home: O3/06-transition-states
+  home: O3/06-transition-states/04-a-map-with-two-roads
   prerequisites: [transition-state, hammond-postulate]
 - id: linear-free-energy-relation
   term:
@@ -835,7 +835,7 @@
     vi: quan hệ tuyến tính năng lượng tự do
   forms:
     en: [linear free-energy relations]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [gibbs-energy, rate-constant]
 - id: hammett-equation
   term:
@@ -843,7 +843,7 @@
     vi: phương trình Hammett
   forms:
     en: ["Hammett's equation"]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [linear-free-energy-relation]
 - id: substituent-constant
   term:
@@ -851,7 +851,7 @@
     vi: hằng số nhóm thế
   forms:
     en: [substituent constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/01-acids-as-a-ruler
   prerequisites: [hammett-equation, acid-constant]
 - id: reaction-constant
   term:
@@ -859,7 +859,7 @@
     vi: hằng số phản ứng
   forms:
     en: [reaction constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [hammett-equation]
 - id: primary-isotope-effect
   term:
@@ -925,7 +925,7 @@
     vi: cặp ion
   forms:
     en: [ion pairs]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/04-not-yet-free
   prerequisites: [carbocation]
 - id: ionizing-power
   term:
@@ -933,7 +933,7 @@
     vi: khả năng ion hoá của dung môi
   forms:
     en: [ionising power of a solvent]
-  home: O3/11-solvents-and-ion-pairs
+  home: O3/11-solvents-and-ion-pairs/02-a-number-for-a-solvent
   prerequisites: [solvolysis]
 - id: specific-acid-catalysis
   term:

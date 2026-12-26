@@ -9,3 +9,5 @@ pages: 508-512
 doi: 10.1039/tf9343000508
 open: false
 note: "Only the title was read. What the paper found is taken from the list of references of Ashenhurst 2022."
+uses:
+  O3/01: "The first cut of an ester in water with heavy oxygen, by its title and as told by Ashenhurst."
