@@ -44,7 +44,7 @@ Brown wanted to see the hindrance by itself. How do you test if something stands
 The *endo* ester from the side. The group must leave downwards and out, past the hydrogen atom on C6 that points into the cage. On the right two methyl groups sit on C6. The leaving group is drawn as one ball. In the reader you turn the molecules.
 :::
 
-In 1966 he published a test together with Paul Schleyer [@brown1966]. Two methyl groups on C6 press on the leaving group already at the start. If the group only gets free when it leaves, this pressure is released, and the ester should be *faster*. From the strain at the start the two authors computed a factor of 420. They measured an ester that is 18.5 times *slower* than *endo*-norbornyl without the methyl groups.
+In 1966 he published a test together with Paul Schleyer and three others [@brown1966]. Two methyl groups on C6 press on the leaving group already at the start. If the group only gets free when it leaves, this pressure is released, and the ester should be *faster*. From the strain at the start they computed a factor of 420. They measured an ester that is 18.5 times *slower* than *endo*-norbornyl without the methyl groups.
 
 So the pressure is not released at the pass. It becomes worse there. The hindrance on the inside is real, and in this molecule it is large. That was good work: a prediction with a number, and a result that could have gone against its authors.
 
