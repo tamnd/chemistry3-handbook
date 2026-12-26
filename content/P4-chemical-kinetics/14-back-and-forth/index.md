@@ -37,7 +37,7 @@ The chapter gives no way to make such a mixture, and that is on purpose. These m
 2. In a chain one carrier makes two. What happens to the number of carriers in time?
 3. You know how fast a number changes *now*. How do you guess its value a small moment later?
 
-The answers are these. In question 1 it does nothing that you could see: the slope is zero there, and every way leads up (@sec:ext-one-minimum in P3, Chapter 12). In question 2 it grows by the same factor in each step of time, so it seems to do nothing and then runs away (@law:whl-growth in Chapter 10). In question 3 you take the old value and add the speed times the step. Then you start again from the new value. F1 does this in its Chapter 13. If question 1 was hard, read @sec:ext-valley first. This chapter leans on it.
+The answers are these. In question 1 it does nothing that you could see: the slope is zero there, and every way leads up (@sec:ext-one-minimum, Chapter 12). In question 2 it grows by the same factor in each step of time, so it seems to do nothing and then runs away (@law:whl-growth in Chapter 10). In question 3 you take the old value and add the speed times the step. Then you start again from the new value. F1 does this in its Chapter 13. If question 1 was hard, read @sec:ext-valley first. This chapter leans on it.
 
 ## Predict
 

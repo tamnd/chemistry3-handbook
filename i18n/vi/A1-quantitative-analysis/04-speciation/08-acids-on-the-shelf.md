@@ -1,7 +1,7 @@
 ---
 title: Những acid trên kệ
 source: content/A1-quantitative-analysis/04-speciation/08-acids-on-the-shelf.md
-source_hash: 6ec435b7
+source_hash: 472a3176
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Sau nước cốt chanh, nước cola là thứ chua nhất trong danh sách, v�
 
 **Các tỉ phần.** Nước cốt chanh ở pH 2,3 có 87 và 13 phần trăm, và một phần còn lại là 0,04. Rượu sherry có 30, 64 và 6 phần trăm. Nước cola có 37 và 63 phần trăm.
 
-**Thứ giấm ấy.** Nồng độ là $50/60{,}05 = 0{,}83$ mol/L, và dòng ấy cho pH 2,42. Đây là đầu chua của danh sách. Ở pH 3,40, có 4,2 phần trăm acid đã phân li, nên nó mang $0{,}042 \times 0{,}83 = 0{,}035$ mol/L điện tích âm. $\ce{H3O+}$ chỉ cho 0,0004 mol/L điện tích dương. Vậy chừng 0,035 mol/L điện tích dương phải đến từ một ion khác. Cân bằng điện tích biết rằng ion ấy có ở đó, nhưng không biết tên nó. Tập F1 đã gặp cùng câu đố này với một quả chanh và tìm thấy potassium trong các bảng (F1, @sec:num-potassium). Hay là giấm ấy loãng hơn bạn nghĩ nhiều? Muốn có pH 3,40 mà không có ion nào khác, nó phải có ít hơn 0,01 mol/L, và không ai lại bán thứ đó với tên là giấm.
+**Thứ giấm ấy.** Nồng độ là $50/60{,}05 = 0{,}83$ mol/L, và dòng ấy cho pH 2,42. Đây là đầu chua của danh sách. Ở pH 3,40, có 4,2 phần trăm acid đã phân li, nên nó mang $0{,}042 \times 0{,}83 = 0{,}035$ mol/L điện tích âm. $\ce{H3O+}$ chỉ cho 0,0004 mol/L điện tích dương. Vậy chừng 0,035 mol/L điện tích dương phải đến từ một ion khác. Cân bằng điện tích biết rằng ion ấy có ở đó, nhưng không biết tên nó. Tập F1 đã gặp cùng câu đố này với một quả chanh và tìm thấy potassium trong các bảng (@sec:num-potassium). Hay là giấm ấy loãng hơn bạn nghĩ nhiều? Muốn có pH 3,40 mà không có ion nào khác, nó phải có ít hơn 0,01 mol/L, và không ai lại bán thứ đó với tên là giấm.
 
 ## Thay đổi một điều {#sec:spc-shelf-change}
 

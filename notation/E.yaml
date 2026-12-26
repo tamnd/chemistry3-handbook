@@ -31,6 +31,14 @@ conventions:
   - "The four boxes of E2 have one colour and one sign each in the whole volume: air a cloud, water a wave, soil a hatch, living things a leaf. A source is an arrow with a full head, a sink an arrow with an open head."
   - "In E2 the constant of Henry's law has the form of P2, concentration over pressure, and a large value means that the gas goes into the water. In P3 the same sign is a pressure and goes the other way."
   - "The Dobson unit DU, BOD_5, PM_2.5 and PM_10 stand upright. The letter H is the scale height in E2, S is a source and never an entropy, and F stands only in the forcing Delta F."
+  - "In E3 a claim about a food names an amount, a time and a temperature, or says which of the three is not known."
+  - "In E3 percent is by mass, if nothing else is said, and a water content says whether it is per 100 g of food or per 100 g of dry matter. The letter w is grams of water per 100 g of dry matter."
+  - "In E3 survivors of microbes use the logarithm to base ten and rates of reactions the natural one. D = 2.303/k joins the two, and D always has its temperature as an index."
+  - "In E3 a gas has 24.79 L/mol, at 25 °C and 1 bar."
+  - "In E3 a curve from an equation with chosen numbers has the word model under it. A measured point is a filled dot, an invented one an open ring. Drawn as an idea means that only the shape counts."
+  - "In E3 water is blue, sugar and starch are ochre, fat is yellow, protein is red, and air is white with a grey line. A letter or a pattern repeats the colour each time."
+  - "In E3 energy is in kJ, with kcal in brackets where a label or a paper has it."
+
 
 symbols:
   # E1 Chemistry of Everyday Things
@@ -285,4 +293,130 @@ symbols:
     meaning: detection limit as a concentration
     concept: detection-limit
     volume: E2/13-measuring-a-trace
+    local: true
+  - latex: a_\mathrm{w}
+    macro: ""
+    meaning: water activity, the pressure of the water vapour above the food divided by that above pure water
+    concept: water-activity
+    volume: E3
+    local: false
+  - latex: p_0
+    macro: ""
+    meaning: vapour pressure of pure water at the same temperature
+    concept: vapour-pressure
+    volume: E3/01-water
+    local: true
+  - latex: x_\mathrm{w}
+    macro: ""
+    meaning: mole fraction of water, of what is dissolved and not of fat or fibre
+    concept: ""
+    volume: E3/01-water
+    local: true
+  - latex: k_\mathrm{N}
+    macro: ""
+    meaning: constant of Norrish for one solute, a fitted number
+    concept: ""
+    volume: E3/01-water
+    local: true
+  - latex: w_0
+    macro: ""
+    meaning: water in the first layer, in g per 100 g of dry matter
+    concept: sorption-isotherm
+    volume: E3/01-water
+    local: true
+  - latex: C_\mathrm{G}
+    macro: ""
+    meaning: constant of the GAB curve for the first layer
+    concept: sorption-isotherm
+    volume: E3/01-water
+    local: true
+  - latex: K_\mathrm{G}
+    macro: ""
+    meaning: constant of the GAB curve for the later layers
+    concept: sorption-isotherm
+    volume: E3/01-water
+    local: true
+  - latex: T_\mathrm{g}
+    macro: ""
+    meaning: glass transition temperature
+    concept: ""
+    volume: E3
+    local: false
+  - latex: E_\mathrm{a}
+    macro: ""
+    meaning: "activation energy; for browning a fitted number for a sum of steps"
+    concept: activation-energy
+    volume: E3
+    local: false
+  - latex: Q_{10}
+    macro: ""
+    meaning: factor by which a rate grows for a rise of 10 °C
+    concept: ""
+    volume: E3
+    local: false
+  - latex: t_\mathrm{lag}
+    macro: ""
+    meaning: time until the chain of an oil runs freely
+    concept: autoxidation
+    volume: E3/07-oil-and-air
+    local: true
+  - latex: R_\mathrm{i}
+    macro: ""
+    meaning: rate at which new radicals start
+    concept: autoxidation
+    volume: E3/07-oil-and-air
+    local: true
+  - latex: c_\mathrm{T}
+    macro: ""
+    meaning: odour threshold as a concentration
+    concept: odour-threshold
+    volume: E3/09-flavour
+    local: true
+  - latex: \gamma
+    macro: ""
+    meaning: interface tension
+    concept: surface-tension
+    volume: E3/10-foams-emulsions-and-gels
+    local: true
+  - latex: \varphi
+    macro: ""
+    meaning: share of the volume that is drops
+    concept: emulsion
+    volume: E3/10-foams-emulsions-and-gels
+    local: true
+  - latex: \eta
+    macro: ""
+    meaning: viscosity
+    concept: ""
+    volume: E3/10-foams-emulsions-and-gels
+    local: true
+  - latex: N
+    macro: ""
+    meaning: "number of living microbes; N_0 is the number at the start"
+    concept: ""
+    volume: E3/11-preserving
+    local: true
+  - latex: D
+    macro: ""
+    meaning: decimal reduction time, with the temperature as an index
+    concept: d-value
+    volume: E3/11-preserving
+    local: true
+  - latex: z
+    macro: ""
+    meaning: rise of temperature that makes D ten times smaller
+    concept: z-value
+    volume: E3/11-preserving
+    local: true
+  - latex: F
+    macro: ""
+    meaning: time at a reference temperature with the same effect
+    concept: f-value
+    volume: E3/11-preserving
+    local: true
+  - latex: \mathrm{RR}
+    macro: ""
+    meaning: relative risk
+    concept: relative-risk
+    volume: E3/14-food-and-health
     local: true

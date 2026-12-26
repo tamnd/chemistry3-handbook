@@ -1,11 +1,11 @@
 key: wikipediatim2026
 type: web
 title: "Triosephosphate isomerase"
-publisher: Wikipedia
+publisher: "Wikipedia"
 year: 2026
-url: https://en.wikipedia.org/wiki/Triosephosphate_isomerase
-accessed: 2026-12-24
+url: "https://en.wikipedia.org/wiki/Triosephosphate_isomerase"
+accessed: 2026-12-25
 open: true
-note: "The enzyme turns a ketone into an aldehyde through an enol with two OH groups. CC BY-SA 4.0."
+note: "Read: the sections on the mechanism and on the rate. The double form of two OH groups stands between the two trioses, and the rate is limited by diffusion."
 uses:
-  O2/06: "One sentence in the notes."
+  B2/05: "The two trioses that become one kind."

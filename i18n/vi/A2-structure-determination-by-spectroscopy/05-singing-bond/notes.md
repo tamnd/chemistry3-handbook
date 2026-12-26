@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A2-structure-determination-by-spectroscopy/05-singing-bond/notes.md
-source_hash: 0e2c1471
+source_hash: 0d1edb50
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Chương 6 gọi nhân chứng thứ ba, các nguyên tử carbon. Nó đếm s�
 
 ## Những cuốn sách khác
 
-Giáo trình mở của McMurry nói thêm về các dãy liên kết đôi và ánh sáng tử ngoại [@mcmurry2023i]. Nếu bạn muốn xem một trăm phổ chứ không phải mười ba, hãy vào bộ sưu tập mở mà các phổ của chúng tôi lấy ra từ đó [@chemotionir2026]. Hãy chọn một chất, che tên nó đi, rồi đọc.
+Bản đồ mở của giáo trình Wade nói thêm về các dãy liên kết đôi và ánh sáng tử ngoại [@libretextsuv2026]. Nếu bạn muốn xem một trăm phổ chứ không phải mười ba, hãy vào bộ sưu tập mở mà các phổ của chúng tôi lấy ra từ đó [@chemotionir2026]. Hãy chọn một chất, che tên nó đi, rồi đọc.
 
 ## Cùng trao đổi
 

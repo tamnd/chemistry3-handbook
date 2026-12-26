@@ -11,7 +11,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình v�
 ## Những bước đầu tiên
 
 ::: exercise exr:mlo-fits-or-not {level=1 kind=context}
-Với mỗi cặp, hãy cho biết độ xen phủ có bằng không hay không. Trước hết hãy vẽ các đám mây cùng dấu của chúng.
+Với mỗi cặp, hãy cho biết độ xen phủ có bằng 0 hay không. Trước hết hãy vẽ các đám mây cùng dấu của chúng.
 
 1. Một phối tử trên *x* có đám mây tròn, và $\mathrm{p}_x$ của kim loại.
 2. Cũng phối tử ấy, và $\mathrm{p}_y$.

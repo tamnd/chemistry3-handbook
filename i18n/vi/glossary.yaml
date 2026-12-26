@@ -7235,6 +7235,166 @@ entries:
     vi: đánh giá vòng đời
     home: T3
     source: university textbooks
+  - en: green chemistry
+    vi: hoá học xanh
+    home: T3
+    source: choice of this project
+    note: "the design of a substance and of its making so that less harm and less waste come into the world at all. No textbook was opened for this term yet"
+  - en: twelve principles of green chemistry
+    vi: mười hai nguyên tắc của hoá học xanh
+    home: T3
+    source: choice of this project
+    note: "the list of Anastas and Warner, in the words of the US EPA. No textbook was opened for this term yet"
+  - en: hazard quotient
+    vi: thương số nguy hại
+    home: T3
+    source: choice of this project
+    note: "an exposure divided by the limit for it. No textbook was opened for this term yet"
+  - en: inherent safety
+    vi: an toàn từ bản chất
+    home: T3
+    source: choice of this project
+    note: "what is not there cannot leak. No textbook was opened for this term yet"
+  - en: functional substitution
+    vi: thay thế theo chức năng
+    home: T3
+    source: choice of this project
+    note: "first the job, then the substance for it. No textbook was opened for this term yet"
+  - en: reaction mass efficiency
+    vi: hiệu suất khối lượng phản ứng
+    home: T3
+    source: choice of this project
+    note: "product divided by the reagents that were put in, without the solvent. No textbook was opened for this term yet"
+  - en: E factor
+    vi: hệ số E
+    home: T3
+    source: choice of this project
+    note: "kilograms of waste for one kilogram of product. No textbook was opened for this term yet"
+  - en: process mass intensity
+    vi: cường độ khối lượng quy trình
+    home: T3
+    source: choice of this project
+    note: "all that goes in for one kilogram of product. No textbook was opened for this term yet"
+  - en: Hansen parameters
+    vi: tham số Hansen
+    home: T3
+    source: choice of this project
+    note: "three numbers that place a liquid on a map of what dissolves what. No textbook was opened for this term yet"
+  - en: solvent recovery
+    vi: thu hồi dung môi
+    home: T3
+    source: choice of this project
+    note: "the share of a solvent that comes back and serves again. No textbook was opened for this term yet"
+  - en: solvent selection guide
+    vi: hướng dẫn chọn dung môi
+    home: T3
+    source: choice of this project
+    note: "a list with colours that firms made for their own chemists. No textbook was opened for this term yet"
+  - en: stoichiometric reagent
+    vi: tác nhân dùng theo tỉ lệ mol
+    home: T3
+    source: choice of this project
+    note: "a reagent that is used up with each mole of product; the short form tác nhân tỉ lượng also stands in books. No textbook was opened for this term yet"
+  - en: catalyst loading
+    vi: lượng xúc tác
+    home: T3
+    source: choice of this project
+    note: "the amount of catalyst for one mole of the substance that changes. No textbook was opened for this term yet"
+  - en: energy for one kilogram of product
+    vi: năng lượng cho một kilôgam sản phẩm
+    home: T3
+    source: choice of this project
+    note: "heat and electricity of all steps, with the drying and the separation. No textbook was opened for this term yet"
+  - en: biomass feedstock
+    vi: nguyên liệu sinh khối
+    home: T3
+    source: choice of this project
+    note: "a raw material that grew a short time ago. No textbook was opened for this term yet"
+  - en: biogenic carbon
+    vi: cacbon có nguồn gốc sinh học
+    home: T3
+    source: choice of this project
+    note: "carbon that a plant took from the air a short time ago. No textbook was opened for this term yet"
+  - en: platform molecule
+    vi: phân tử nền
+    home: T3
+    source: choice of this project
+    note: "a small molecule from which many others can be made. No textbook was opened for this term yet"
+  - en: land use change
+    vi: thay đổi sử dụng đất
+    home: T3
+    source: choice of this project
+    note: "what was on the field before, and what moved to another field. No textbook was opened for this term yet"
+  - en: design for degradation
+    vi: thiết kế để phân huỷ
+    home: T3
+    source: choice of this project
+    note: "a molecule that does its job and then falls into harmless pieces. No textbook was opened for this term yet"
+  - en: ready biodegradability
+    vi: khả năng phân huỷ sinh học nhanh
+    home: T3
+    source: choice of this project
+    note: "the result of a test with fixed rules in 28 days. No textbook was opened for this term yet"
+  - en: structural alert
+    vi: dấu hiệu cảnh báo trong cấu trúc
+    home: T3
+    source: choice of this project
+    note: "a part of a formula that says: ask. No textbook was opened for this term yet"
+  - en: predictive value of a test
+    vi: giá trị dự báo của phép thử
+    home: T3
+    source: choice of this project
+    note: "the share of the alarms that are right. No textbook was opened for this term yet"
+  - en: functional unit
+    vi: đơn vị chức năng
+    home: T3
+    source: choice of this project
+    note: "the service for which two things are compared. No textbook was opened for this term yet"
+  - en: system boundary
+    vi: ranh giới hệ thống
+    home: T3
+    source: choice of this project
+    note: "the line round all that is counted. No textbook was opened for this term yet"
+  - en: life cycle inventory
+    vi: kiểm kê vòng đời
+    home: T3
+    source: choice of this project
+    note: "the table of all that comes in and goes out. No textbook was opened for this term yet"
+  - en: characterisation factor
+    vi: hệ số đặc trưng
+    home: T3
+    source: choice of this project
+    note: "how much one kilogram of a substance counts for one kind of harm. No textbook was opened for this term yet"
+  - en: carbon footprint
+    vi: dấu chân cacbon
+    home: T3
+    source: choice of this project
+    note: "the climate number of one service, and of nothing else. No textbook was opened for this term yet"
+  - en: sensitivity analysis
+    vi: phân tích độ nhạy
+    home: T3
+    source: choice of this project
+    note: "which input moves the result most. No textbook was opened for this term yet"
+  - en: break-even number of uses
+    vi: số lần dùng hoà vốn
+    home: T3
+    source: choice of this project
+    note: "how often a heavy thing must serve before it needs less than a light one. No textbook was opened for this term yet"
+  - en: allocation
+    vi: phân bổ
+    home: T3
+    source: choice of this project
+    note: "a rule that divides one account between two products. No textbook was opened for this term yet"
+  - en: regrettable substitution
+    vi: sự thay thế đáng tiếc
+    home: T3
+    source: choice of this project
+    note: "a substitute that has the fault of the old substance or a new one. No textbook was opened for this term yet"
+  - en: greenwashing
+    vi: tẩy xanh
+    home: T3
+    source: choice of this project
+    note: "a claim on the environment that says more than its account. No textbook was opened for this term yet"
   # Q1 Quantum Chemistry
   - en: Schrödinger equation
     vi: phương trình Schrödinger
@@ -8646,7 +8806,7 @@ entries:
     source: choice of this project
     note: "eddies of many sizes mix the fluid. No textbook was opened for this term yet"
   - en: dimensionless number
-    vi: số không thứ nguyên
+    vi: chuẩn số không thứ nguyên
     home: T2
     source: choice of this project
     note: "a number without a unit that two sizes of a thing can share. No textbook was opened for this term yet"
@@ -8775,3 +8935,490 @@ entries:
     home: T2
     source: choice of this project
     note: "what comes out of a bed against time. No textbook was opened for this term yet"
+
+
+  - en: gene
+    vi: gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"gien\" is an older spelling"
+  - en: bacteriophage
+    vi: thực khuẩn thể
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genome
+    vi: bộ gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"hệ gen\" is in use too"
+  - en: base stacking
+    vi: sự xếp chồng base
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mismatch
+    vi: cặp base sai
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; two bases that stand opposite each other and are no pair of the helix"
+  - en: supercoiling
+    vi: sự siêu xoắn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: linking number
+    vi: số liên kết vòng
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a whole number that counts how often two rings go round each other"
+  - en: topoisomerase
+    vi: topoisomerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: histone
+    vi: histone
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nucleosome
+    vi: nucleosome
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chromatin
+    vi: chất nhiễm sắc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA methylation
+    vi: sự methyl hoá DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA replication
+    vi: sự sao chép DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"tái bản DNA\" and \"nhân đôi DNA\" are in use too"
+  - en: semiconservative replication
+    vi: sự sao chép bán bảo toàn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA polymerase
+    vi: DNA polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: primer
+    vi: đoạn mồi
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a short strand with which a copy begins"
+  - en: replication fork
+    vi: chạc sao chép
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: proofreading
+    vi: sự đọc sửa
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of a polymerase that cuts off a wrong letter"
+  - en: mismatch repair
+    vi: sự sửa cặp base sai
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mutation
+    vi: đột biến
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA damage
+    vi: tổn thương DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pyrimidine dimer
+    vi: dimer pyrimidine
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: base excision repair
+    vi: sự sửa chữa cắt bỏ base
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transcription
+    vi: sự phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: messenger RNA
+    vi: RNA thông tin
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: RNA polymerase
+    vi: RNA polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: promoter
+    vi: vùng khởi động
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; of a gene; \"promoter\" is in use too"
+  - en: transcription factor
+    vi: yếu tố phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intron
+    vi: intron
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: exon
+    vi: exon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: RNA splicing
+    vi: sự cắt nối RNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ribozyme
+    vi: ribozyme
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: spliceosome
+    vi: thể cắt nối
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: alternative splicing
+    vi: sự cắt nối thay thế
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genetic code
+    vi: mã di truyền
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: codon
+    vi: codon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"bộ ba mã hoá\" is in use too"
+  - en: reading frame
+    vi: khung đọc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transfer RNA
+    vi: RNA vận chuyển
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: translation of a message
+    vi: sự dịch mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; the making of a protein; \"translation\" in geometry is another word"
+  - en: ribosome
+    vi: ribosome
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: peptidyl transferase centre
+    vi: trung tâm peptidyl transferase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic proofreading
+    vi: sự đọc sửa động học
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a second chance to fall off that is paid with energy"
+  - en: gene regulation
+    vi: sự điều hoà gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: repressor
+    vi: protein ức chế phiên mã
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: operon
+    vi: operon
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: restriction enzyme
+    vi: enzyme giới hạn
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"enzyme cắt giới hạn\" is in use too"
+  - en: DNA ligase
+    vi: DNA ligase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: recombinant DNA
+    vi: DNA tái tổ hợp
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polymerase chain reaction
+    vi: phản ứng chuỗi polymerase
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quantification cycle
+    vi: chu kì định lượng
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: DNA sequencing
+    vi: sự giải trình tự DNA
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sequencing read
+    vi: đoạn đọc
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; a piece of text that a machine gives out"
+  - en: sequencing coverage
+    vi: độ phủ khi giải trình tự
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: CRISPR
+    vi: CRISPR
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Cas9
+    vi: Cas9
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: genome editing
+    vi: sự chỉnh sửa bộ gen
+    home: B3
+    source: choice of this project
+    note: "no textbook was opened for this term yet; \"chỉnh sửa gen\" is in use too"
+  - en: water activity
+    vi: hoạt độ nước
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sorption isotherm
+    vi: đường đẳng nhiệt hấp phụ ẩm
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: starch
+    vi: tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gelatinization
+    vi: sự hồ hoá tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: retrogradation
+    vi: sự thoái hoá tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pectin
+    vi: pectin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: triglyceride
+    vi: triglyceride
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solid fat content
+    vi: hàm lượng chất béo rắn
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: crystal form of a fat
+    vi: dạng tinh thể của chất béo
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: protein gel
+    vi: gel protein
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: casein micelle
+    vi: micelle casein
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gluten
+    vi: gluten
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maillard reaction
+    vi: phản ứng Maillard
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Amadori product
+    vi: sản phẩm Amadori
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: caramelization
+    vi: sự caramel hoá
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enzymatic browning
+    vi: sự hoá nâu do enzyme
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: blanching
+    vi: sự chần
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: autoxidation
+    vi: sự tự oxi hoá
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: peroxide value
+    vi: chỉ số peroxide
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: myoglobin
+    vi: myoglobin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: anthocyanin
+    vi: anthocyanin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: carotenoid
+    vi: carotenoid
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flavour
+    vi: hương vị
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: odour threshold
+    vi: ngưỡng mùi
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: odour activity value
+    vi: giá trị hoạt độ mùi
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: joining of drops
+    vi: sự hợp nhất giọt
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: overrun
+    vi: độ nở
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: decimal reduction time
+    vi: thời gian giảm mười lần
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: z value
+    vi: giá trị z
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: F value
+    vi: giá trị F
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hurdle
+    vi: rào cản
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: starter culture
+    vi: giống khởi động
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: succession of microbes
+    vi: sự kế tiếp của vi sinh vật
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: food additive
+    vi: phụ gia thực phẩm
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: acceptable daily intake
+    vi: lượng ăn vào hằng ngày chấp nhận được
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: contaminant
+    vi: chất nhiễm bẩn
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vitamin
+    vi: vitamin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cohort study
+    vi: nghiên cứu thuần tập
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: confounder
+    vi: yếu tố gây nhiễu
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: randomised trial
+    vi: thử nghiệm ngẫu nhiên có đối chứng
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relative risk
+    vi: nguy cơ tương đối
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

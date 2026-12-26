@@ -32,7 +32,7 @@ Both sides have the same time $t$ and the same pure number. So the same flux on 
 
 ::: example ex:cdc-touch (A hand on five materials)
 The skin has 33 °C, and all things have 20 °C. Take $e = 1.0$ for skin, 24 for aluminium, 8.0 for stainless steel, 1.6 for water, 0.52 for wood and 0.07 for wool, in kJ/(m² K s^½) [@wikipediathermaleffusivity2026]. For steel:
-$$ T_\mathrm{b} = \frac{1.0\times\qty{33}{\degreeCelsius} + 8.0\times\qty{20}{\degreeCelsius}}{1.0 + 8.0} = \qty{21.4}{\degreeCelsius} . $$
+$$ T_\mathrm{b} = \frac{1.0\times\qty{33}{°C} + 8.0\times\qty{20}{°C}}{1.0 + 8.0} = \qty{21.4}{°C} . $$
 
 | Thing of 20 °C | $e$ | Boundary |
 | --- | ---: | ---: |

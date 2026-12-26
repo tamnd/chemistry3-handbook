@@ -1,0 +1,15 @@
+key: he2021
+type: article
+authors: [Quanfu He, Zheng Fang, Ofir Shoshanim, Steven S. Brown, Yinon Rudich]
+title: "Scattering and absorption cross sections of atmospheric gases in the ultraviolet-visible wavelength range (307-725 nm)"
+journal: Atmospheric Chemistry and Physics
+volume: 21
+year: 2021
+pages: 14927-14940
+doi: 10.5194/acp-21-14927-2021
+url: https://acp.copernicus.org/articles/21/14927/2021/
+accessed: 2026-12-25
+open: true
+note: "How strongly single gases scatter light, measured at five wavelengths and more. We read the abstract and the table of oxygen. Licence CC BY 4.0."
+uses:
+  P5/09: "Five measured values of oxygen beside the fourth power of the wavenumber."

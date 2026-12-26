@@ -44,7 +44,7 @@ chbFigure("iron-swells", (function () {
         var p = S.place(a[1], o);
         out.push({ z: 50, svg: '<circle cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(7 * p.f) + '" fill="none" stroke="var(--ink, #1a1a1a)" stroke-width="1.3" stroke-dasharray="2.5 2.5"/>' });
       });
-      [["Fe", 34, vi ? "sắt" : "iron"], ["N", 128, vi ? "nitơ" : "nitrogen"], ["C", 242, vi ? "cacbon" : "carbon"], ["S", 346, vi ? "lưu huỳnh" : "sulfur"]].forEach(function (k) {
+      [["Fe", 34, vi ? "sắt" : "iron"], ["N", 128, vi ? "nitơ" : "nitrogen"], ["C", 242, vi ? "carbon" : "carbon"], ["S", 346, vi ? "lưu huỳnh" : "sulfur"]].forEach(function (k) {
         out.push({ z: 60, svg: '<circle cx="' + k[1] + '" cy="359" r="' + Math.min(9, SIZE[k[0]]) + '" fill="' + HUE[k[0]][1] + '" stroke="' + HUE[k[0]][0] + '" stroke-width="1.5"/>' + word(k[1] + 14, 363, k[2], "start") });
       });
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out);

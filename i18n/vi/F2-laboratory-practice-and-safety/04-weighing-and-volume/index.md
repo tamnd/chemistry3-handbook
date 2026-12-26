@@ -1,7 +1,7 @@
 ---
 title: Cân và đong
 source: content/F2-laboratory-practice-and-safety/04-weighing-and-volume/index.md
-source_hash: 4b0589bf
+source_hash: 90e84de3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Sau chương này bạn có thể:
 1. 50,0 mL nước nặng bao nhiêu, nếu khối lượng riêng của nước là 0,998 g/mL?
 2. Một ống tròn có bề rộng bên trong là \qty{10}{mm}. Trong \qty{1}{mm} chiều cao của ống có bao nhiêu nước?
 3. Khối lượng 20 g có sai số 0,5 g. Như thế là bao nhiêu phần trăm?
-4. Hai số đọc có sai số không liên quan gì đến nhau, điển hình là 3 mg và 4 mg. Sai số điển hình của hiệu hai số ấy lớn bao nhiêu? Tập F3, @sec:the-mean-of-many, cho biết các sai số như thế cộng lại ra sao.
+4. Hai số đọc có sai số không liên quan gì đến nhau, điển hình là 3 mg và 4 mg. Sai số điển hình của hiệu hai số ấy lớn bao nhiêu? @sec:the-mean-of-many cho biết các sai số như thế cộng lại ra sao.
 
 Các câu trả lời là thế này. Câu đầu là 49,9 g. Câu thứ hai là một cái đĩa 78,5 mm² nhân với 1 mm, tức là 0,079 mL. Câu thứ ba là 2,5 phần trăm. Câu cuối là 5 mg, vì phải cộng các bình phương: $\sqrt{3^2 + 4^2} = 5$.
 

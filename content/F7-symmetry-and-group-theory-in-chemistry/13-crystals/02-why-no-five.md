@@ -40,7 +40,7 @@ From order 7 on you see it without any numbers. Seven arrows round a point are s
 
 The argument with the shortest step is good for the eyes. There is a second one that is even shorter, and it uses what you built in Chapter 5. It also works in space, without a change.
 
-::: derivation der:wlp-only-five-orders (Only five orders) {lean="none: the lean role ties it later"}
+::: derivation der:wlp-only-five-orders (Only five orders)
 Take a turn that brings a flat lattice onto itself. Write it as a matrix, but not in centimetres along $x$ and $y$. Use the two steps $\mathbf a$ and $\mathbf b$ as the axes. The first column says where $\mathbf a$ goes (@der:mtx-columns). It goes to a step of the lattice, and each step is $m\,\mathbf a + n\,\mathbf b$ with whole numbers. The same is true for the second column. So **all four numbers of the matrix are whole**, and the sum of the diagonal is a whole number.
 
 In centimetres the same turn by the angle $\theta$ has the sum $2\cos\theta$. The sum of the diagonal does not depend on the axes (@der:mtx-trace-stays). So
@@ -55,6 +55,10 @@ A cosine lies between −1 and 1. There are only five whole numbers between −2
 : The turns that a lattice allows.
 
 This is the **crystallographic restriction**. A lattice allows turns of order 1, 2, 3, 4 and 6, and no others.
+:::
+
+::: lean der:wlp-only-five-orders
+**A computer checked this.** Lean checked that $2\cos\theta$ is a whole number between −2 and 2, and that the order of the turn is 1, 2, 3, 4 or 6. One thing went in as it is: in the steps of the lattice the turn has a matrix of whole numbers, and with other axes this matrix is the turn by the angle $\theta$.
 :::
 
 ::: figure fig:wlp-whole {fig=f7-13-whole-numbers-in-the-matrix width=1}

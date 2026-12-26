@@ -35,7 +35,7 @@ Bạn làm bài này với một người lớn ngồi cùng bàn. Mất chừng
 **Chuẩn bị.**
 
 1. Người lớn cắt mỗi sợi dây kẽm nhung thành ba đoạn 10 cm, bẻ gập 5 mm ở mỗi đầu và quấn băng dính. Bây giờ mỗi đoạn dài 9 cm.
-2. Vo hai viên đất nặn to 3 cm. Đó là hai kim loại. Vo thêm 12 viên bằng hạt đậu.
+2. Vo hai viên đất nặn to 3 cm. Đó là hai kim loại. Vo thêm 12 viên nhỏ, to chừng 8 mm.
 3. Dùng bút vạch một dấu trên mỗi cây tăm, cách một đầu 4,5 cm. Cắm đầu *kia* vào một viên nhỏ, để ở đó không còn đầu nhọn nào hở ra.
 
 **Mô hình thứ nhất.** @fig:cis-clay cho thấy bốn bước.

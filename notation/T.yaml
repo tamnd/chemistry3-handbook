@@ -34,6 +34,14 @@ conventions:
   - "Each equation of a transport has one of three words: a law with its limits, a correlation with its range and its spread, or a model."
   - "A stage diagram has x to the right and y upward, both from 0 to 1 and of the same length. x and y are the more volatile substance or the one that is washed out. The steps begin at the top product, and stage 1 is the top."
   - "A correlation gives two good digits and a count of stages one decimal. Stages are rounded up only in the last line."
+  - "One box, one line, one heap. In T3 a process is a box with the dotted line of T1. The product leaves to the right in blue-grey, and what leaves for good is a heap of ochre squares with hatching, below the box. Product and heap have the same scale of mass, and a ruler says how much one square is."
+  - "Each account of T3 stands for 1 kg of the final product, unless the text names another thing. From Chapter 10 on it stands for a service, and the service is written under the picture."
+  - "Each E and each PMI has beside it what was counted, as \"with water\" or \"solvent lost only\". A share is never shown without a mass."
+  - "Green is no colour for good. No figure of T3 uses green for \"better\", and none has a leaf or a smiling globe as a mark."
+  - "From Chapter 10 of T3 on a number can have a fourth word, modelled, with the factors that were used."
+  - "The word \"safe\" never stands without its question: safe for whom, at which dose, for how long."
+  - "A verdict names its question: \"with this line and this unit A needs less than B\". T3 never writes that a real route, firm or product is green."
+  - "A mass account from formulas has three good digits. The result of a life cycle account has one or two, with its range beside it."
 
 symbols:
   # T1 Chemical Engineering Principles
@@ -500,4 +508,174 @@ symbols:
     meaning: "least work of a separation, for the amount that the text names"
     concept: minimum-work-of-separation
     volume: T2/12-membranes-and-adsorbers
+    local: false
+
+  # T3 Green Chemistry
+  - latex: M
+    macro: ""
+    meaning: "molar mass; the sum over all that goes in is written $\\sum M_\\mathrm{in}$, with each formula as often as the equation has it"
+    concept: molar-mass
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: \mathrm{AE}
+    macro: ""
+    meaning: "atom economy, the product divided by all formulas that go in; between 0 and 1, printed in percent"
+    concept: atom-economy
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: Y
+    macro: ""
+    meaning: "yield of the product from the limiting reagent"
+    concept: yield
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: \mathrm{RME}
+    macro: ""
+    meaning: "reaction mass efficiency, without solvent; the text says so each time"
+    concept: reaction-mass-efficiency
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: E
+    macro: ""
+    meaning: "E factor, kilograms of waste for one kilogram of product; an energy never stands as E in T3"
+    concept: e-factor
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: \mathrm{PMI}
+    macro: ""
+    meaning: "process mass intensity, which is E + 1 when both count the same things"
+    concept: process-mass-intensity
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: m_\mathrm{waste}
+    macro: ""
+    meaning: "mass of all that is not the product"
+    concept: e-factor
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: m_\mathrm{product}
+    macro: ""
+    meaning: "mass of the product"
+    concept: e-factor
+    volume: T3/03-counting-atoms
+    local: false
+  - latex: r
+    macro: ""
+    meaning: "share of a solvent or a catalyst that comes back"
+    concept: solvent-recovery
+    volume: T3/04-solvents
+    local: false
+  - latex: R_a
+    macro: ""
+    meaning: "distance of two liquids in the room of Hansen, in the root of a megapascal"
+    concept: hansen-parameters
+    volume: T3/04-solvents
+    local: true
+  - latex: \mathrm{TON}
+    macro: ""
+    meaning: "turnover number of a catalyst"
+    concept: turnover-number
+    volume: T3/05-catalysts-before-reagents
+    local: false
+  - latex: \mathrm{TOF}
+    macro: ""
+    meaning: "turnover number for each hour"
+    concept: turnover-number
+    volume: T3/05-catalysts-before-reagents
+    local: false
+  - latex: Q
+    macro: ""
+    meaning: "heat for one kilogram of product, positive into the box"
+    concept: process-energy
+    volume: T3/06-energy
+    local: false
+  - latex: W
+    macro: ""
+    meaning: "work or electricity for one kilogram of product, positive into the box"
+    concept: process-energy
+    volume: T3/06-energy
+    local: false
+  - latex: \Phi
+    macro: ""
+    meaning: "quantum yield"
+    concept: quantum-yield
+    volume: T3/06-energy
+    local: false
+  - latex: h
+    macro: ""
+    meaning: "area of farm land that gives one tonne in each year; the word stands beside it"
+    concept: biomass-feedstock
+    volume: T3/07-carbon-that-grows
+    local: true
+  - latex: t_{1/2}
+    macro: ""
+    meaning: "half-life, always with the place and the temperature"
+    concept: half-life
+    volume: T3/08-designed-to-disappear
+    local: false
+  - latex: \mathrm{HQ}
+    macro: ""
+    meaning: "hazard quotient, an exposure divided by its limit"
+    concept: hazard-quotient
+    volume: T3/02-hazard-and-exposure
+    local: false
+  - latex: s
+    macro: ""
+    meaning: "share of the harmful substances that a test finds; the text says \"finds\""
+    concept: predictive-value
+    volume: T3/09-designed-to-be-less-toxic
+    local: true
+  - latex: c
+    macro: ""
+    meaning: "share of the harmless substances that a test clears; the text says \"clears\""
+    concept: predictive-value
+    volume: T3/09-designed-to-be-less-toxic
+    local: true
+  - latex: \mathbf{A}
+    macro: ""
+    meaning: "table of the processes, one column for each process and one row for each thing that is made"
+    concept: life-cycle-inventory
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: \mathbf{x}
+    macro: ""
+    meaning: "how much each process runs"
+    concept: life-cycle-inventory
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: \mathbf{d}
+    macro: ""
+    meaning: "what is asked for"
+    concept: functional-unit
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: g_i
+    macro: ""
+    meaning: "mass of the substance i that leaves"
+    concept: life-cycle-inventory
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: q_i
+    macro: ""
+    meaning: "factor of the substance i for one kind of harm"
+    concept: characterisation-factor
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: I
+    macro: ""
+    meaning: "impact, the sum of each mass times its factor; for climate in kilograms that count like carbon dioxide"
+    concept: carbon-footprint
+    volume: T3/10-life-cycle-assessment
+    local: false
+  - latex: n_\mathrm{use}
+    macro: ""
+    meaning: "number of uses of one thing"
+    concept: break-even-use
+    volume: T3/11-a-fair-comparison
+    local: false
+  - latex: n^*
+    macro: ""
+    meaning: "break-even number of uses"
+    concept: break-even-use
+    volume: T3/11-a-fair-comparison
     local: false

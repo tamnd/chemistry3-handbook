@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-structure-determination-by-spectroscopy/05-singing-bond/solutions.md
-source_hash: 26cee162
+source_hash: 70c1c2f0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -166,7 +166,7 @@ Pent-3-en-2-one, gần 220 nm. C=O của nó cũng nằm thấp hơn trong vùng
 :::
 
 ::: solution exr:ifr-one-hill
-1. Trong pent-3-en-2-one, C=C và C=O đứng cạnh nhau thành một dãy hai liên kết. But-3-en-2-one có dải ở 219, và phân tử ở đây có thêm một $\ce{CH3}$ ở cuối dãy, nên hãy dự đoán nó gần 220 hoặc cao hơn một chút. Trong pent-4-en-2-one có một $\ce{CH2}$ đứng giữa hai liên kết.
+1. Trong pent-3-en-2-one, C=C và C=O đứng cạnh nhau thành một dãy hai liên kết. But-3-en-2-one có dải ở 210 nm, và phân tử ở đây có thêm một $\ce{CH3}$ ở cuối dãy. Với hai nhóm như thế, trong 4-methylpent-3-en-2-one, dải nằm ở 236 nm [@libretextsuv2026]. Vậy hãy dự đoán nó ở giữa hai số ấy, gần 220. Trong pent-4-en-2-one có một $\ce{CH2}$ đứng giữa hai liên kết.
 2. Ở pent-3-en-2-one. C=O thuộc về một dãy, nên hình vẽ có liên kết đơn C-O nặng cân hơn, và lò xo mềm hơn.
 3. Có thể chai này chưa bao giờ tinh khiết đến phân tử cuối cùng: một phần trăm của một chất có dải mạnh đã đủ thành ngọn đồi nhỏ. Hoặc là theo thời gian liên kết đôi đã dời chỗ, và bây giờ một số phân tử là cyclohexa-1,3-diene. Đường cong của một chai mới cùng nhà sản xuất phân biệt được hai cách ấy. Muốn nói có bao nhiêu thì bạn cần biết dải mạnh đến đâu.
 :::

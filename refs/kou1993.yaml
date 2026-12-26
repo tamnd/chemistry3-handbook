@@ -1,0 +1,19 @@
+key: kou1993
+type: article
+authors:
+  - "Linhong Kou"
+  - "Daniel Labrie"
+  - "Petr Chylek"
+title: "Refractive indices of water and ice in the 0.65- to 2.5-µm spectral range"
+journal: "Applied Optics"
+volume: "32"
+number: "19"
+year: 1993
+pages: "3531-3540"
+doi: "10.1364/ao.32.003531"
+url: "https://omlc.org/spectra/water/data/kou93b.txt"
+accessed: 2026-12-25
+open: false
+note: "The table of the values on the pages of the Oregon Medical Laser Center was read, and not the paper. We use single values and keep no copy of the table."
+uses:
+  P5/04: "The absorption of pure water at 750 and 800 nm and the places of its bands at 976 and 1453 nm."
