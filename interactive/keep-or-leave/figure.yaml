@@ -1,0 +1,55 @@
+# B3, chapter 7. Three exons that may stay or go. The gene is invented; its exons have 120, 60, 75, 61 and 150 letters, 466 in all. The still picture is figs/B3/b3-07-keep-or-leave.py.
+inputs:
+  - key: two
+    label: {en: "Exon 2: 1 stays, 0 goes", vi: "Exon 2: 1 giữ, 0 bỏ"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: three
+    label: {en: "Exon 3: 1 stays, 0 goes", vi: "Exon 3: 1 giữ, 0 bỏ"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: four
+    label: {en: "Exon 4: 1 stays, 0 goes", vi: "Exon 4: 1 giữ, 0 bỏ"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: number
+    label: {en: "Message, number 1 to 8", vi: "Bản tin số, từ 1 đến 8"}
+    digits: 0
+  - key: letters
+    label: {en: "Letters in the message", vi: "Số chữ trong bản tin"}
+    digits: 0
+  - key: rest
+    label: {en: "Letters lost, rest of the division by 3", vi: "Số chữ bị bỏ, phần dư khi chia cho 3"}
+    digits: 0
+say:
+  all:
+    en: "All five exons stay. Now take one out. How many different messages can you make?"
+    vi: "Cả năm exon đều ở lại. Giờ hãy bỏ một exon. Bạn tạo được bao nhiêu bản tin khác nhau?"
+  one:
+    en: "This exon has a length that three divides. The message lost a piece, and the words of three behind it stay the same."
+    vi: "Độ dài của exon này chia hết cho ba. Bản tin mất một đoạn, còn các từ ba chữ phía sau vẫn như cũ."
+  none:
+    en: "Two exons are gone, and three divides the length of each. Behind the seam the words of three are the old ones."
+    vi: "Hai exon đã bị bỏ, và độ dài mỗi exon đều chia hết cho ba. Sau mối nối, các từ ba chữ vẫn là từ cũ."
+  shift:
+    en: "Exon 4 has 61 letters, and three does not divide 61. Without it every word of three behind the seam is another one."
+    vi: "Exon 4 có 61 chữ, và 61 không chia hết cho ba. Thiếu nó, mọi từ ba chữ sau mối nối đều thành từ khác."
+# By hand: 466 - 60 = 406; 466 - 61 = 405; 466 - 60 - 75 = 331; 466 - 196 = 270.
+checks:
+  - in: {two: 1, three: 1, four: 1}
+    out: {number: 1, letters: 466, rest: 0, say: all}
+  - in: {two: 0, three: 1, four: 1}
+    out: {number: 2, letters: 406, rest: 0, say: one}
+  - in: {two: 1, three: 1, four: 0}
+    out: {number: 5, letters: 405, rest: 1, say: shift}
+  - in: {two: 0, three: 0, four: 1}
+    out: {number: 4, letters: 331, rest: 0, say: none}
+  - in: {two: 0, three: 0, four: 0}
+    out: {number: 8, letters: 270, rest: 1, say: shift}
