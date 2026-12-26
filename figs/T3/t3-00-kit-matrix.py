@@ -10,7 +10,7 @@ GROUPS = [("for the labs on paper and with data", [
               ("paper cards", {1, 3, 4, 5, 8}, "a few; 10; 12; 16; 12"), ("paper slips and dice", {9}, "100 and 2"), ("scissors", {1, 3, 4, 5, 8, 9}, "1")]),
           ("for the four labs at home", [
               ("table salt", {3, 4}, "10 g; 30 g"), ("washed play sand from a shop", {3, 4}, "100 g; 300 g"), ("cold tap water", {3, 4}, "100 mL; 400 mL"),
-              ("clear plastic jars", {3, 4}, "1; 6"), ("wide plastic dish", {3, 4}, "1; 2"), ("paper coffee filter", {3}, "1"), ("safety glasses", {3, 4}, "1"),
+              ("clear plastic jars", {3, 4}, "1; 6"), ("wide plastic dish", {3, 4}, "1; 2"), ("paper coffee filter", {3}, "1"), ("safety glasses", {3, 4}, "1 for each person"),
               ("pocket scale or kitchen scale", {3, 4, 10}, "1"), ("clean and empty packs", {10}, "of one week"), ("a bag that you use anyway", {11}, "1")])]
 assert set().union(*(ch for _, ch, _ in GROUPS[1][1])) == {3, 4, 10, 11}
 for _, rows in GROUPS:

@@ -8,13 +8,14 @@ The kit is small. All twelve chapters have a lab with paper and a pencil or with
 
 ## What to buy, and what is there {#sec:t3-what-to-buy}
 
-@fig:t3-kit-matrix shows which thing belongs to which chapter. Most homes have all of it but the sand and perhaps the scale.
+@fig:t3-kit-matrix shows which thing belongs to which chapter. Most homes have all of it but the sand, the safety glasses and perhaps the scale.
 
 ::: figure fig:t3-kit-matrix {fig=t3-00-kit-matrix width=1}
 What the labs need. The numbers on top are the chapters, and a large dot says that a lab of this chapter uses the thing. The column on the right is the amount. Where numbers stand with a semicolon between them, they belong to the chapters with a dot, from left to right.
 :::
 
 - **The sand** is washed play sand from a shop, with grains that you can see. It is no fine powder, no sand from a building site and no sand from a beach or a sandpit.
+- **The safety glasses** are real ones, one pair for each person at the table. Glasses for reading do not take their place, because they are open at the sides.
 - **The scale** is a pocket scale or a kitchen scale that shows 0.1 g and runs on a battery. For the packs of Chapter 10 a kitchen scale that shows 1 g is enough.
 - **The jars** are of clear plastic with a wide mouth, at most half a litre each. They never held a cleaning product, a medicine or a garden product. After the lab nobody uses them for food again.
 - **The packs** come from food and paper goods of the home. They are empty, washed and dry.
@@ -24,10 +25,10 @@ What the labs need. The numbers on top are the chapters, and a large dot says th
 
 Read the rules once with the people who will sit at the table with you. The safety box of each lab adds its own.
 
-1. **Nothing is tasted, eaten or drunk.** Salt water looks like water, and much salt at once is a poison. Ten to thirty grams, a few spoons, are dangerous for a small child [@poisoncontrolsalt2026]. So you weigh out the salt and put its packet away before the lab begins.
+1. **Nothing is tasted, eaten or drunk.** Salt water looks like water, and much salt at once is a poison [@poisoncontrolsalt2026]. Even a spoon or two can be dangerous for a small child. So you weigh out the salt and put its packet away before the lab begins.
 2. **A label on each jar and each dish.** It says "lab, do not drink". A dish that dries for days stands where no child and no animal can reach it.
 3. **The water is cold and comes from the tap.** Nothing is heated. A dish dries in the air of the room and never on a stove, in an oven, in a microwave or on a heater, because plastic melts and salt water spits.
-4. **The sand is poured slowly and near the jar, with safety glasses on.** Nobody blows at it, because its dust is bad for the lungs. Wear the glasses too when you scrape dry salt out of a dish.
+4. **The sand is poured slowly and near the jar, with safety glasses on.** It is wetted before it is stirred. Nobody blows at it, because its dust is bad for the lungs. Wear the glasses too when you scrape dry salt out of a dish.
 5. **Sand never goes down a sink,** because it blocks the pipe.
 6. **Spilled water is wiped up at once,** because a wet floor is slippery and the scale does not like water.
 7. **The lid of the battery stays closed.** A scale can have a button battery in it, and one that sticks in the throat does severe damage within two hours [@poisoncontrolbattery2026]. A scale with a loose lid is not used. After the lab the scale goes where no small child can reach it.
@@ -49,7 +50,7 @@ This volume is about how things are made, and yet no page tells you how to make 
 ## If something goes wrong {#sec:t3-first-aid}
 
 - **Call the emergency number at once** if somebody chokes, has trouble breathing, does not wake up or has a fit [@poisoncontrolfirstaid2026].
-- **Somebody has drunk salt water or eaten salt from a lab:** call the poison centre at once, and do not make the person vomit [@poisoncontrolsalt2026].
+- **Somebody has drunk salt water or eaten salt from a lab:** call the poison centre at once, and do not make the person vomit, with salt water least of all. If the person is awake and breathes well, give water to drink [@poisoncontrolsalt2026].
 - **Somebody has swallowed a button battery,** or perhaps has: call the emergency number or the poison centre at once, and do not wait for a sign. Do not make the person vomit [@poisoncontrolbattery2026].
 - **Sand or salt in an eye:** do not rub. Rinse the eye with clean water. If it still hurts afterwards or sees worse, go to a doctor on the same day. If something sticks in the eye, nobody pulls it out, and you get medical help at once [@nhseye2026].
 - **A cut:** press a clean cloth on it until the bleeding stops, rinse it with clean water and cover it. If glass is in the cut, leave it there, do not press on it, and get medical help at once. A large or deep cut, or one that does not stop bleeding, needs help at once too [@nhscuts2026].
