@@ -205,7 +205,7 @@
     vi: độ điều hoà lập thể
   forms:
     en: [tacticities]
-  home: M1/11-metals-that-knit
+  home: M1/11-metals-that-knit/01-on-which-side
   prerequisites: [polymer, stereocentre]
 - id: coordination-polymerization
   term:
@@ -213,7 +213,7 @@
     vi: sự polymer hoá phối trí
   forms:
     en: [coordination polymerizations]
-  home: M1/11-metals-that-knit
+  home: M1/11-metals-that-knit/04-four-frames-of-an-insertion
   prerequisites: [chain-growth-polymerization, tacticity, catalyst]
 - id: ring-opening-polymerization
   term:

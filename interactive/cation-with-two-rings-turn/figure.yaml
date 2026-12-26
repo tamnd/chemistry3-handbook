@@ -1,0 +1,45 @@
+# O3, chapter 10. The diphenylmethyl cation to turn, with the places of structures/diphenylmethyl-cation.yaml (a force field). The readout is the angle between the
+# line of sight and the plane of the middle carbon atom: 90 degrees is a look at the open side. The still picture is figs/O3/o3-10-cation-with-two-rings-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -25
+readout:
+  - key: view
+    label: {en: "Angle between your view and the plane of the middle carbon atom", vi: "Góc giữa hướng nhìn và mặt phẳng của nguyên tử carbon ở giữa"}
+    unit: "°"
+    digits: 0
+say:
+  open:
+    en: "You look at an open side of the middle carbon atom. A partner comes from your side or from the other one, and both are the same."
+    vi: "Bạn đang nhìn vào một phía thoáng của nguyên tử carbon ở giữa. Chất phản ứng đi tới từ phía bạn hoặc từ phía đối diện, và hai phía như nhau."
+  between:
+    en: "Look at the two rings. Do they lie in one plane?"
+    vi: "Hãy nhìn hai vòng. Chúng có nằm trong cùng một mặt phẳng không?"
+  edge:
+    en: "You look along the plane of the middle carbon atom. In this plane two rings and a hydrogen atom are in the way, and you see the rings turned like the blades of a propeller."
+    vi: "Bạn đang nhìn dọc theo mặt phẳng của nguyên tử carbon ở giữa. Trong mặt phẳng này có hai vòng và một nguyên tử hydrogen chắn đường, và hai vòng nghiêng như cánh chong chóng."
+# The angle is the inverse sine of |cos(turn) cos(tilt)|: 90 at (0, 0), 30 at (60, 0), 0 at (90, any), 60 at (-180, -30).
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {view: 90.0, say: open}
+  - in: {turn: 20, tilt: -25}
+    out: {view: 58.3916694177, say: open}
+  - in: {turn: 60, tilt: 0}
+    out: {view: 30.0, say: between}
+  - in: {turn: 90, tilt: 40}
+    out: {view: 0.0, say: edge}
+  - in: {turn: 0, tilt: 90}
+    out: {view: 0.0, say: edge}
+  - in: {turn: -180, tilt: -30}
+    out: {view: 60.0, say: open}

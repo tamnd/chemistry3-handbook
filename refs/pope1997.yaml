@@ -1,0 +1,18 @@
+key: pope1997
+type: article
+authors:
+  - "Robin M. Pope"
+  - "Edward S. Fry"
+title: "Absorption spectrum (380-700 nm) of pure water. II. Integrating cavity measurements"
+journal: "Applied Optics"
+volume: "36"
+number: "33"
+year: 1997
+pages: "8710-8723"
+doi: "10.1364/ao.36.008710"
+url: "https://omlc.org/spectra/water/data/pope97.txt"
+accessed: 2026-12-25
+open: false
+note: "The abstract and the table of the values on the pages of the Oregon Medical Laser Center were read, and not the paper. We use single values and keep no copy of the table."
+uses:
+  P5/04: "The absorption of pure water between 400 and 725 nm."

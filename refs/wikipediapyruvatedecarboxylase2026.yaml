@@ -1,0 +1,11 @@
+key: wikipediapyruvatedecarboxylase2026
+type: web
+title: "Pyruvate decarboxylase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Pyruvate_decarboxylase
+accessed: 2026-12-26
+open: true
+note: "The enzyme, its helper thiamine pyrophosphate and the steps. CC BY-SA 4.0."
+uses:
+  B2/06: "How the enzyme takes CO2 off pyruvate."

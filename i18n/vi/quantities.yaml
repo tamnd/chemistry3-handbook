@@ -1095,7 +1095,34 @@ exponent of the cost of a size: số mũ của chi phí theo cỡ
 good gas lost with the purge for each mole of argon: lượng khí tốt mất theo dòng xả cho mỗi mol argon
 price of pumping divided by the price of gas: giá bơm chia cho giá khí
 sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mol khí
+number of a substance in a sum: số thứ tự của một chất trong một tổng
+share of a substance in a stream: phần của một chất trong một dòng
+factor from one round to the next: hệ số từ vòng này sang vòng sau
+how many times saltier the brine is than the feed: nước muối mặn gấp mấy lần nước vào
+amount that the reaction uses up: lượng chất mà phản ứng dùng hết
+water that is thrown away: lượng nước bỏ đi
+how steep the line of the rounds is: độ dốc của đường nối các vòng
+diameter of a tank: đường kính của bồn
+height of a tank divided by its diameter: chiều cao của bồn chia cho đường kính
+
 # B1 Biochemistry
 
 energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
 energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+
+# B3 Molecular Biology for Chemists
+
+share of errors: tỉ lệ lỗi
+difference of two Gibbs energies, wrong minus right: hiệu hai năng lượng Gibbs, sai trừ đúng
+linking number: số liên kết vòng
+twist: số vòng xoắn quanh trục
+writhe: số vòng uốn của trục
+share of missing or added turns: tỉ lệ số vòng thiếu hoặc thừa
+mutations for a letter and a copying: số đột biến trên một chữ cái và một lần sao chép
+speed of a machine: tốc độ của một bộ máy phân tử
+dissociation constant of a repressor from its place: hằng số phân li của protein ức chế khỏi vị trí gắn
+weight of a state: trọng số của một trạng thái
+share of the time in a state: tỉ lệ thời gian ở một trạng thái
+yield of one cycle of a PCR: hiệu suất một chu kì PCR
+quantification cycle: chu kì định lượng
+sequencing coverage: độ phủ khi giải trình tự

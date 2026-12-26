@@ -1,7 +1,7 @@
 ---
 title: Thuốc nhuộm là một cái hộp
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/03-a-dye-as-a-box.md
-source_hash: 56c547e5
+source_hash: 5b46ab81
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ L = N \times 139\ \mathrm{pm}, \qquad N = 6, 8, 10, 12. $$ {#eq:box-dye-lengt
 
 ## Bước nhảy nhỏ nhất {#sec:box-jump}
 
-Mỗi mức chứa được hai electron (@sec:orb-two-in-one trong P1). $N$ electron lấp đầy các mức từ 1 đến $N/2$. Bước nhảy nhỏ nhất đi từ đó lên mức kế tiếp (@fig:box-two-in-each-level).
+Mỗi mức chứa được hai electron (@sec:orb-two-in-one). $N$ electron lấp đầy các mức từ 1 đến $N/2$. Bước nhảy nhỏ nhất đi từ đó lên mức kế tiếp (@fig:box-two-in-each-level).
 
 ::: figure fig:box-two-in-each-level {fig=q1-02-two-in-each-level width=0.9}
 Các electron của thuốc nhuộm đầu tiên và thuốc nhuộm cuối cùng trên các mức của hộp chúng, vẽ trên cùng một thang năng lượng. Mũi tên là bước nhảy nhỏ nhất. Trong hộp dài hơn có nhiều mức đầy hơn, thế mà bước nhảy còn chưa bằng một nửa.
