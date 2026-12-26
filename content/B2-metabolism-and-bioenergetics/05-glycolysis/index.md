@@ -7,7 +7,7 @@ A red blood cell carries oxygen all its life and burns nothing with it. It has n
 The work is done by ten enzymes, one after the other. None of them touches oxygen. And the first thing that they do looks foolish: they *spend* ATP, one and then a second one. Later they get four back [@wikipediaglycolysis2026]. *Why pay at all?*
 
 ::: figure fig:gly-opening {fig=b2-05-opening-cell-without-power-house width=0.97}
-A cell without a power house. Glucose comes in by a door, and pyruvate goes out. In between two ATP are paid and four are made. The oxygen that the cell carries takes no part. (A drawing, not to scale.)
+A cell without a power house. Glucose comes in by a door, and pyruvate goes out. (A real red cell first turns most of its pyruvate into lactate, and Chapter 6 says why.) In between two ATP are paid and four are made. The oxygen that the cell carries takes no part. (A drawing, not to scale.)
 :::
 
 You may have met this path as a list of ten names that had to be learned for a test. Names are a bad way in. In this chapter you first see what each step is *for*. Then you draw what the electrons do. The names come along with the molecules, and at the end you keep the four books of the whole path: carbon, electrons, phosphate with protons, and Gibbs energy.
