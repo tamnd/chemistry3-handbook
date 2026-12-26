@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-14-angles-of-a-crystal from figs/A3/a3-14-angles-of-a-crystal.py, function angles_of_a_crystal; fig:pik-angles-of-a-crystal -->
-<metadata id="m3-figure">{"name": "a3-14-angles-of-a-crystal", "source": "figs/A3/a3-14-angles-of-a-crystal.py", "function": "angles_of_a_crystal", "labels": ["fig:pik-angles-of-a-crystal"], "sha256": "47afc1649b13c21156a23d26294f58af72c15a814d6eced64611214230817e7c", "kind": "spectrum", "alt": "Six upright lines of equal height on an axis of twice the angle from 20 to 70 degrees, at 27.37, 31.70, 45.45, 53.87, 56.47 and 66.23 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-angles-of-a-crystal", "source": "figs/A3/a3-14-angles-of-a-crystal.py", "function": "angles_of_a_crystal", "labels": ["fig:pik-angles-of-a-crystal"], "sha256": "1c7c6e118bf825bba5326e94e80cee35f33834baedbc4bc29d15cc0d7c3ac0b9", "kind": "spectrum", "alt": "Six upright lines of equal height on an axis of twice the angle from 20 to 70 degrees, at 27.37, 31.70, 45.45, 53.87, 56.47 and 66.23 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

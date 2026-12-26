@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a3-14-case-coin-by-weight from figs/A3/a3-14-case-coin-by-weight.py, function case_coin_by_weight; fig:pik-case-coin-by-weight -->
-<metadata id="m3-figure">{"name": "a3-14-case-coin-by-weight", "source": "figs/A3/a3-14-case-coin-by-weight.py", "function": "case_coin_by_weight", "labels": ["fig:pik-case-coin-by-weight"], "sha256": "9fc1ef488ddbb2698e847403f0137354fb509b4f3fd0c6888c8d3dcb4b37b32d", "kind": "graph", "alt": "An axis of density from 6.5 to 9.5 grams per cubic centimetre. Lines stand at iron 7.87, nickel 8.90, the alloy 8.93 and copper 8.96. A dot at 7.26 with a bar from 6.84 to 7.68 is what the kitchen finds for a coin of the alloy. A dashed arrow goes from the dot to the line of the alloy."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-case-coin-by-weight", "source": "figs/A3/a3-14-case-coin-by-weight.py", "function": "case_coin_by_weight", "labels": ["fig:pik-case-coin-by-weight"], "sha256": "fa54889a556b7d7ff8f6eb1b327a871aa4165314f3577399b5f999cdc8f7ace8", "kind": "graph", "alt": "An axis of density from 6.5 to 9.5 grams per cubic centimetre. Lines stand at iron 7.87, nickel 8.90, the alloy 8.93 and copper 8.96. A dot at 7.26 with a bar from 6.84 to 7.68 is what the kitchen finds for a coin of the alloy. A dashed arrow goes from the dot to the line of the alloy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -231,31 +231,31 @@
 <use xlink:href="#glyph-0-0" x="340.776" y="32.539"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-7" x="109.99" y="62.726"/>
-<use xlink:href="#glyph-0-19" x="113.976" y="62.726"/>
-<use xlink:href="#glyph-0-19" x="117.292" y="62.726"/>
+<use xlink:href="#glyph-0-7" x="199.578" y="62.726"/>
+<use xlink:href="#glyph-0-19" x="203.563" y="62.726"/>
+<use xlink:href="#glyph-0-19" x="206.88" y="62.726"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-20" x="120.546" y="62.726"/>
-<use xlink:href="#glyph-0-19" x="125.039" y="62.726"/>
+<use xlink:href="#glyph-0-20" x="210.134" y="62.726"/>
+<use xlink:href="#glyph-0-19" x="214.627" y="62.726"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-20" x="130.576" y="62.726"/>
-<use xlink:href="#glyph-0-27" x="135.069" y="62.726"/>
+<use xlink:href="#glyph-0-20" x="220.163" y="62.726"/>
+<use xlink:href="#glyph-0-27" x="224.657" y="62.726"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-11" x="140.061" y="62.726"/>
-<use xlink:href="#glyph-0-28" x="142.879" y="62.726"/>
-<use xlink:href="#glyph-0-7" x="147.675" y="62.726"/>
+<use xlink:href="#glyph-0-11" x="229.649" y="62.726"/>
+<use xlink:href="#glyph-0-28" x="232.466" y="62.726"/>
+<use xlink:href="#glyph-0-7" x="237.263" y="62.726"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-9" x="153.889" y="62.726"/>
-<use xlink:href="#glyph-0-28" x="157.366" y="62.726"/>
-<use xlink:href="#glyph-0-24" x="162.162" y="62.726"/>
-<use xlink:href="#glyph-0-26" x="166.237" y="62.726"/>
+<use xlink:href="#glyph-0-9" x="243.477" y="62.726"/>
+<use xlink:href="#glyph-0-28" x="246.954" y="62.726"/>
+<use xlink:href="#glyph-0-24" x="251.75" y="62.726"/>
+<use xlink:href="#glyph-0-26" x="255.824" y="62.726"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-7" x="170.926" y="62.726"/>
+<use xlink:href="#glyph-0-7" x="260.514" y="62.726"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-21" x="70.314" y="105.482"/>

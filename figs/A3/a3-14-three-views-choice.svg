@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a3-14-three-views-choice from figs/A3/a3-14-three-views-choice.py, function three_views_choice; fig:pik-three-views-choice -->
-<metadata id="m3-figure">{"name": "a3-14-three-views-choice", "source": "figs/A3/a3-14-three-views-choice.py", "function": "three_views_choice", "labels": ["fig:pik-three-views-choice"], "sha256": "956d529751ed82f223d182ef7117df106f9ab894c41f24b6e1732ff0473776dd", "kind": "three-views", "alt": "Three frames. (a) On the table: a cup of tea. (b) In the sample: a few full blue circles among many orange squares with a line. (c) On paper: a list of eight instruments, seven are crossed out and one has a hook."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-three-views-choice", "source": "figs/A3/a3-14-three-views-choice.py", "function": "three_views_choice", "labels": ["fig:pik-three-views-choice"], "sha256": "ef3981ba08e016019e0b13a578d6eb5f2bddb7585f4f0fc75b67984fea75eb3d", "kind": "three-views", "alt": "Three frames. (a) On the table: a cup of tea. (b) In the sample: a few full blue circles among many orange squares with a line. (c) On paper: a list of eight instruments, seven are crossed out and one has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -139,13 +139,13 @@
 <path fill="none" stroke-width="0.697" stroke="#b45309" stroke-miterlimit="10" d="M 227.34 -129.63 L 235.65 -121.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="1.793" stroke="#0f6868" stroke-miterlimit="10" d="M 268.36 -94.65 L 271.88 -98.31 L 277.77 -90.54 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="#d9a05b" d="M 41.18 116.24 L 80.04 116.24 L 88.44 78.48 L 32.79 78.48 Z M 41.18 116.24 "/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 302.15 -19.87 L 335.4 -18.25 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 284.15 -34.92 L 353.4 -33.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 302.15 -50.01 L 335.4 -48.39 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 285.54 -65.06 L 352.01 -63.44 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 291.07 -80.14 L 346.48 -78.52 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 295.23 -110.24 L 342.32 -108.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="1.196" stroke="#be123c" stroke-miterlimit="10" d="M 296.62 -125.32 L 340.93 -123.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 302.15 -23.64 L 335.4 -13.95 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 284.15 -38.69 L 353.4 -29.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 302.15 -53.77 L 335.4 -44.08 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 285.54 -68.83 L 352.01 -59.16 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 291.07 -83.91 L 346.48 -74.21 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 295.23 -114.01 L 342.32 -104.35 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 296.62 -129.09 L 340.93 -119.4 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="37.39" y="154.735"/>
 </g>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a3-14-five-numbers from figs/A3/a3-14-five-numbers.py, function five_numbers; fig:pik-five-numbers -->
-<metadata id="m3-figure">{"name": "a3-14-five-numbers", "source": "figs/A3/a3-14-five-numbers.py", "function": "five_numbers", "labels": ["fig:pik-five-numbers"], "sha256": "5e392774f4088f0163b7ca05201634a2c840ab1e7a626883bc8eed6c44e16447", "kind": "drawing", "alt": "A table with five rows, one for each of the five questions, and a column for each of the tea, the coin and the tonic water."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-five-numbers", "source": "figs/A3/a3-14-five-numbers.py", "function": "five_numbers", "labels": ["fig:pik-five-numbers"], "sha256": "58c94296b98f54f9ae2cea0e09d327bd0f407bceb0da4dc4506c3c49ef1751b7", "kind": "drawing", "alt": "A table with five rows, one for each of the five questions, and a column for each of the tea, the coin and the tonic water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

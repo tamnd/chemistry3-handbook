@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-14-what-melting-does-not-see from figs/A3/a3-14-what-melting-does-not-see.py, function what_melting_does_not_see; fig:pik-what-melting-does-not-see -->
-<metadata id="m3-figure">{"name": "a3-14-what-melting-does-not-see", "source": "figs/A3/a3-14-what-melting-does-not-see.py", "function": "what_melting_does_not_see", "labels": ["fig:pik-what-melting-does-not-see"], "sha256": "3356dd4bde4c4a700fe14c2cd5ad63e3fec4c62908877d3c7c045fee1134ac34", "kind": "particles", "alt": "Two cups with a melting solid. On the left orange squares are spread in the melt between the crystals, and the hill beside it leans to the left. On the right a hatched grain of sand lies on the bottom, the melt is clean, and the hill beside it is sharp."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-what-melting-does-not-see", "source": "figs/A3/a3-14-what-melting-does-not-see.py", "function": "what_melting_does_not_see", "labels": ["fig:pik-what-melting-does-not-see"], "sha256": "47df6183062990ba3ccb53b803eeb5c934696ec3d25a43ee14f52df8b3b09036", "kind": "particles", "alt": "Two cups with a melting solid. On the left orange squares are spread in the melt between the crystals, and the hill beside it leans to the left. On the right a hatched grain of sand lies on the bottom, the melt is clean, and the hill beside it is sharp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

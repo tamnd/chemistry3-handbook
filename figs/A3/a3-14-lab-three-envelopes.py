@@ -14,7 +14,7 @@ def lab_three_envelopes(c):
         x, y = 0.3 + 0.35 * k, 3.95 - 1.35 * k
         rect(c, x, y, x + 2.2, y + 1.4, tint("#A16207", 0.8 - 0.05 * k), "#A16207", layer=2 + k)
         c.path([(x, y + 1.4), (x + 1.1, y + 0.75), (x + 2.2, y + 1.4)], color="#A16207", width=1.0, layer=2 + k)
-        c.text((x + 1.1, y + 0.38), str(k + 1), pos="center", gap=0, layer=6)
+        c.text((x + 1.1, y + 0.38), str(k + 1), pos="center", gap=0)
     for k, n in enumerate((14, 8, 6, 4, 2, 1)):
         x = 4.0 + 1.62 * k
         for j in range(n):

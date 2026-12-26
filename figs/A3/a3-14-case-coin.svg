@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a3-14-case-coin from figs/A3/a3-14-case-coin.py, function case_coin; fig:pik-case-coin -->
-<metadata id="m3-figure">{"name": "a3-14-case-coin", "source": "figs/A3/a3-14-case-coin.py", "function": "case_coin", "labels": ["fig:pik-case-coin"], "sha256": "bbc2c51dde129295b379c68ef653a5e4a11e99caa48f85924708504cb9cc05e8", "kind": "apparatus", "alt": "Left: a coin lies on a small window in the top of a closed box. In the box a tube sends X-rays up to the coin, and other X-rays come back to a detector. Right: a line of energy with two rows. A coin of nickel has one line at 7.44 kiloelectronvolts. A coin of steel with a skin of chromium has lines at 5.40 and 6.38."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-case-coin", "source": "figs/A3/a3-14-case-coin.py", "function": "case_coin", "labels": ["fig:pik-case-coin"], "sha256": "a83a8f767a51e37cc6406351cb76be213cea12ca6d37081f0d22c568db069534", "kind": "apparatus", "alt": "Left: a coin lies on a small window in the top of a closed box. In the box a tube sends X-rays up to the coin, and other X-rays come back to a detector. Right: a line of energy with two rows. A coin of nickel has one line at 7.44 kiloelectronvolts. A coin of steel with a skin of chromium has lines at 5.40 and 6.38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,6 +1,6 @@
 """A3, Chapter 14: plan on a page."""
 
-from _a3_14 import ANALYTE, INK, model, page, table
+from _a3_14 import ANALYTE, INK, page, table
 from chb.figlib import FULL, figure
 
 
@@ -20,5 +20,4 @@ def plan_on_a_page(c):
         ["4  Stays", ["the glow; the cheaper lamp without a glow", "would count other substances too"]],
         ["5  The way", ["1 part in 25, a blank, five standards,", "and one drink with a known addition"]],
         ["6  The budget", ["one group 3.2 mg/L, from the scatter of five groups;", "four groups: 1.6 mg/L, and this is less than 1.7"]],
-        ["7  The price", ["20 points, 5 hours, a trained person for the lamp", "and the acid"]]], head=False, first="all", colours={(k, 0): ANALYTE for k in range(7)}, row=0.72)
-    model(c, 13.0, 0.5, "price: a model")
+        ["7  The price", ["20 points and 5 hours in the model,", "a trained person for the lamp and the acid"]]], head=False, first="all", colours={(k, 0): ANALYTE for k in range(7)}, row=0.72)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a3-14-case-tea-budget from figs/A3/a3-14-case-tea-budget.py, function case_tea_budget; fig:pik-case-tea-budget -->
-<metadata id="m3-figure">{"name": "a3-14-case-tea-budget", "source": "figs/A3/a3-14-case-tea-budget.py", "function": "case_tea_budget", "labels": ["fig:pik-case-tea-budget"], "sha256": "eb22cc647cb3b8c3d61c2d7d379d8e8c90094780549c04c4992fd5c9814dc45c", "kind": "graph", "alt": "Bars of errors in percent. Volume of the cup 1, small part 1, line of standards 2, area 1, and from one cup to the next 12.7. Below stand two totals: 2.6 percent for this cup, and 9.4 percent for the mean of two cups."}</metadata>
+<metadata id="m3-figure">{"name": "a3-14-case-tea-budget", "source": "figs/A3/a3-14-case-tea-budget.py", "function": "case_tea_budget", "labels": ["fig:pik-case-tea-budget"], "sha256": "c5e4deb78901185a722c394759d6219da520f421464a9480553be500837a04e3", "kind": "graph", "alt": "Bars of errors in percent. Volume of the cup 1, small part 1, line of standards 2, area 1, and from one cup to the next 12.7. Below stand two totals: 2.6 percent for this cup, and 9.4 percent for the mean of two cups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
