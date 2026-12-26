@@ -1,0 +1,2 @@
+- Safety: A wide plastic dish for salt water that dries in the air of a room may be used from the high school level on, one piece for one run. The limit for the undergraduate level stays at four.
+- Fixed: The salt lab of S15 Chapter 8 names its plastic plate in its list of materials, in English and in Vietnamese.

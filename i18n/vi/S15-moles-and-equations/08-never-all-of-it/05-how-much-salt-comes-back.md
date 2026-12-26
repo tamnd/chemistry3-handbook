@@ -1,7 +1,7 @@
 ---
 title: Bao nhiêu muối quay về?
 source: content/S15-moles-and-equations/08-never-all-of-it/05-how-much-salt-comes-back.md
-source_hash: b8ef5a56
+source_hash: b4573eb2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hãy viết hai lời đoán trước khi bắt đầu. Đống muối của tô
 Muối đi qua những chặng nào. Đây là hình vẽ, vì chưa có ai làm bài này. Nước tự bay đi, trong không khí của căn phòng.
 :::
 
-::: lab lab:yld-salt-back (Bao nhiêu muối quay về?) {kind=home kit=kitchen,measuring,pharmacy materials="salt 10 g, water 50 mL, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:yld-salt-back (Bao nhiêu muối quay về?) {kind=home kit=kitchen,measuring,pharmacy materials="salt 10 g, water 50 mL, coffee-filter 1 piece, plastic-dish 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Bạn cần hai cái cốc, một cái thìa, một tờ giấy lọc cà phê, một cái khay và một tờ giấy khô. Bạn cũng cần một cái đĩa nhựa nhẹ, rộng, phẳng và có gờ, và một cái cân bỏ túi có độ chia 0,01 g. Ngày đầu hãy dành ra nửa giờ. Sau đó cái đĩa đứng yên nhiều ngày, và cuối cùng bạn lại cần nửa giờ nữa.
 
