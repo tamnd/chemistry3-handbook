@@ -1,1 +1,0 @@
-- Fixed: In 19 more moving figures, in eleven volumes, a label left the picture at some places of the sliders between the ends. All labels now stay inside. A molecule that is turned moves a little, or becomes smaller, only when it would leave the picture.

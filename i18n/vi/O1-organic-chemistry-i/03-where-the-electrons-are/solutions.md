@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/solutions.md
-source_hash: fbdca6b0
+source_hash: 83f1aab6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:whe-holders
 1. A: ethanethiol, nhờ nguyên tử, vì lưu huỳnh to hơn và giữ cặp electron trong một chỗ rộng hơn. B: 2,2,2-trifluoroethanol, nhờ sức kéo của ba nguyên tử fluorine. C: 4-methylphenol, nhờ chia sẻ, vì O-H của nó ở trên vòng; trong phân tử kia có hai nguyên tử carbon đứng giữa. D: ethyne, nhờ orbital có một nửa là s. E: methanol, nhờ nguyên tử, vì proton đầu tiên của nó rời đi từ oxygen, còn proton của methylamine rời đi từ nitơ.
-2. Orbital và sức kéo. Cặp electron của ion cyanide ở trong một orbital có một nửa là s, như trong ethyne. Và nguyên tử nitơ bên cạnh kéo các electron của ba liên kết. Hai thứ ấy cùng nhau đưa giá trị từ khoảng 60 xuống 9,31.
+2. Orbital và sức kéo. Cặp electron của ion cyanide ở trong một orbital có một nửa là s, như trong ethyne. Và nguyên tử nitơ bên cạnh kéo các electron của ba liên kết. Hai thứ ấy cùng nhau đưa giá trị từ khoảng 56 xuống 9,21.
 3. Hiệu là $9{,}99 - 6{,}62 = 3{,}37$, vậy số lần là $10^{3{,}37}$, khoảng 2300.
 4. Hãy đảo lại. Acid yếu thì có base mạnh. Ethoxide giữ proton rất chắc, và lấy proton của nhiều phân tử khác.
 5. Không. Chênh nhau có 1,3 lần. Bốn thứ này giải thích những chỗ khác nhau cỡ cả đơn vị. Với những chỗ nhỏ, nhiều lí do nhỏ cùng có tiếng nói, và nước là một trong số đó.
@@ -42,7 +42,7 @@ reviewed_by: ""
 
 ::: answer chk:whe-direction
 1. Acid cũ là phenol và acid mới là ion ammonium. Vậy $K = 10^{9{,}25 - 9{,}99} = 10^{-0{,}74} = 0{,}182$. Cân bằng nghiêng về phía phenol và ammonia. Với lượng bằng nhau, khoảng 30 phần trăm số proton chuyển sang, vì $\sqrt{0{,}182} = 0{,}43$ và $0{,}43/1{,}43 = 0{,}30$.
-2. Ion amide và ion methanide. Acid của chúng có 35 và khoảng 60, cả hai đều cao hơn 19,3. Ethoxide thiếu 3,4 đơn vị, nên nó chỉ tạo ra được một ít ion mà thôi.
+2. Ion amide và ion methanide. Acid của chúng có 35 và khoảng 56, cả hai đều cao hơn 19,3. Ethoxide thiếu 3,4 đơn vị, nên nó chỉ tạo ra được một ít ion mà thôi.
 3. Không lít nào. Cả hai acid đứng trên $\ce{H3O+}$ ở cái thang, và trong một dung dịch loãng như thế này, cả hai cho nước hầu như hết proton của mình. Mỗi lít có 0,1 mol $\ce{H3O+}$, và pH của cả hai là khoảng 1.
 4. Cả hai. Bạn ấy tính nước như một acid hoà tan với 55,3 mol/L, nên trong hằng số có nồng độ của nước. Hằng số của bạn thì bỏ nước ra ngoài. $10^{-9{,}3}$ chia cho 55 là $10^{-11}$. Chỉ có trộn lẫn hai cách mới là sai.
 5. Không. Lúc nào cô cũng có một ion cho khoảng một trăm phân tử. Nếu bước tiếp theo dùng hết ion ấy, cân bằng tạo ra một ion mới, và cuối cùng cả lượng chất có thể đi theo đường đó. Thứ mà bước này cần là thời gian.
@@ -82,7 +82,7 @@ reviewed_by: ""
 1. Methanoic acid, 10 lần, 5,8 kJ/mol
 2. Phenol, 1,9 lần, 1,6 kJ/mol
 3. Trifluoroethanoic acid, 17 000 lần, 24,2 kJ/mol
-4. Hydrogen cyanide, 49 000 lần, 26,8 kJ/mol
+4. Hydrogen cyanide, 62 000 lần, 27,4 kJ/mol
 5. Ethyne, $10^{19}$ lần, 108 kJ/mol. Con số này kém chắc chắn nhất.
 :::
 
@@ -92,7 +92,7 @@ Số lần là mười luỹ thừa của hiệu, còn năng lượng là 5,71 k
 1. $4{,}76 - 3{,}74 = 1{,}02$, vậy $10^{1{,}02} = 10{,}5$ và $5{,}71 \times 1{,}02 = 5{,}8$.
 2. $10{,}27 - 9{,}99 = 0{,}28$, vậy $10^{0{,}28} = 1{,}9$ và 1,6.
 3. $4{,}76 - 0{,}52 = 4{,}24$, vậy $10^{4{,}24} = 1{,}7 \times 10^4$ và 24,2.
-4. $14{,}00 - 9{,}31 = 4{,}69$, vậy $10^{4{,}69} = 4{,}9 \times 10^4$ và 26,8.
+4. $14{,}00 - 9{,}21 = 4{,}79$, vậy $10^{4{,}79} = 6{,}2 \times 10^4$ và 27,4.
 5. $44 - 25 = 19$, vậy $10^{19}$ và 108.
 
 Hai giá trị của cặp cuối không đo trong nước. Nếu một trong hai sai một đơn vị thì số lần sai mười lần. Riêng *thứ tự* thì chắc chắn.
@@ -227,7 +227,7 @@ Cho @exr:whe-medicine. Chất thuốc, ion sau bước thứ nhất với liên 
 ::::
 
 ::: answer exr:whe-strange-molecule
-1. $\mathrm{H_b}$, $\mathrm{H_c}$, $\mathrm{H_a}$, $\mathrm{H_d}$: propanoic acid 4,88; phenol 9,99; ethyne 25; methane khoảng 60
+1. $\mathrm{H_b}$, $\mathrm{H_c}$, $\mathrm{H_a}$, $\mathrm{H_d}$: propanoic acid 4,88; phenol 9,99; ethyne 25; methane khoảng 56
 2. Điện tích là −1, rồi −2, rồi −3.
 3. Bước thứ nhất, vì carbon dioxide bay ra thành khí.
 4. $2 \times 10^{-4}$
@@ -281,17 +281,17 @@ Phần của các ion là $10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}}$. Một mol
 :::
 
 ::: answer exr:whe-sixty
-1. $8 \times 10^{-9}$ ion, tức là không có ion nào
+1. $8 \times 10^{-5}$ ion, tức là không có ion nào
 2. Câu ấy không thể đúng.
 3. Trèo một cái thang trong các chất lỏng không có nước, từng bước ngắn một. Mỗi bước thêm vào sai số của nó.
-4. Chẳng hạn, "methane là acid yếu hơn ammonia" vẫn đúng, còn "giữa methane và nước có 46 luỹ thừa của mười" thì phải sửa.
+4. Chẳng hạn, "methane là acid yếu hơn ammonia" vẫn đúng, còn "giữa methane và nước có 42 luỹ thừa của mười" thì phải sửa.
 :::
 
 ::: solution exr:whe-sixty
-1. Biển ấy có $1{,}3 \times 10^{21} \times 6{,}0 \times 10^{23} = 8 \times 10^{44}$ phân tử methane. Phần của các ion là $10^{7 - 60} = 10^{-53}$. Tích là $8 \times 10^{-9}$. Bạn cần khoảng một trăm triệu biển như thế thì tại một lúc nào đó mới tìm thấy một ion.
+1. Biển ấy có $1{,}3 \times 10^{21} \times 6{,}0 \times 10^{23} = 8 \times 10^{44}$ phân tử methane. Phần của các ion là $10^{7 - 56} = 10^{-49}$. Tích là $8 \times 10^{-5}$. Bạn cần hơn mười nghìn biển như thế thì tại một lúc nào đó mới tìm thấy một ion.
 2. Không ai đo được một thứ không có ở đó. Con số ấy chưa bao giờ được đo trong nước. Nó là một giá trị mà ta *chờ đợi* ở nước, tính ra từ những số liệu khác.
 3. Lấy một base từ acid có 35 rồi đưa cho nó acid có 40, trong một chất lỏng không có proton nào để cho với giá ấy. Nếu bạn thấy được hai bên chia nhau proton ra sao, bạn có hiệu của hai con số. Rồi so 40 với 45, và cứ thế đi lên tới methane. Mỗi lần so chỉ làm được nếu hai chất ở gần nhau, vì nếu không, một bên sẽ nhỏ quá không thấy được. Các sai số cộng dồn dọc đường. Và cái thang ấy thuộc về chất lỏng của riêng nó. Bước sang nước ở chân thang là một nguồn sai số nữa. Người ta cũng có thể đi vòng qua thể khí, với năng lượng của các liên kết và của các ion.
-4. Ammonia có 35, và cả 55 lẫn 65 đều cao hơn nhiều. Vậy thứ tự của ba acid trong @sec:whe-orbital vẫn giữ. Mọi câu có đếm số luỹ thừa của mười, như "67 luỹ thừa của mười giữa methane và hydrogen chloride", sẽ đổi đi năm.
+4. Ammonia có 35, và cả 51 lẫn 61 đều cao hơn nhiều. Vậy thứ tự của ba acid trong @sec:whe-orbital vẫn giữ. Mọi câu có đếm số luỹ thừa của mười, như "63 luỹ thừa của mười giữa methane và hydrogen chloride", sẽ đổi đi năm.
 :::
 
 ::: hint exr:whe-two-corners

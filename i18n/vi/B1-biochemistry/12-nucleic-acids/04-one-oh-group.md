@@ -1,7 +1,7 @@
 ---
 title: Một nhóm OH
 source: content/B1-biochemistry/12-nucleic-acids/04-one-oh-group.md
-source_hash: 8812c523
+source_hash: 2d9398f9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Một chuỗi tự ghép đôi với mình. Bên trái là một mạch RNA có 
 
 @fig:dna-rna-folds cho thấy cách vẽ một cuộn gấp như thế trên giấy. Mỗi thân có hai đoạn chạy ngược chiều nhau, như trong DNA, và A ghép với U. Những RNA nhỏ gọi là *RNA vận chuyển* có 76 đến 90 mắt xích và luôn theo sơ đồ bốn thân này [@wikipediatrna2026]. Trong không gian, sơ đồ còn gập thêm một lần nữa, giống chữ L.
 
-Một cuộn gấp thì có những chỗ riêng, và ở những chỗ ấy có thể có việc được làm. Các nhóm OH giúp ở đây, vì chúng cho và nhận được cả liên kết hydrogen lẫn proton. Một số RNA làm phản ứng nhanh lên như enzyme, và người ta gọi chúng là *ribozyme*. Việc lớn nhất thuộc loại này diễn ra trong mọi tế bào. Cỗ máy nối các amino acid thành protein, *ribosome*, có RNA ở đúng chỗ liên kết peptide hình thành [@wikipediaribozyme2026]. Vậy câu "enzyme là protein" ở Chương 8 có một ngoại lệ, và đó là một ngoại lệ lâu đời và quan trọng.
+Một cuộn gấp thì có những chỗ riêng, và ở những chỗ ấy có thể có việc được làm. Các nhóm OH giúp ở đây, vì chúng cho và nhận được cả liên kết hydrogen lẫn proton. Một số RNA làm phản ứng nhanh lên như enzyme, và người ta gọi chúng là *ribozyme*. Việc lớn nhất thuộc loại này diễn ra trong mọi tế bào. Cỗ máy nối các amino acid thành protein, *ribosome*, có RNA ở đúng chỗ liên kết peptide hình thành [@wikipediaribozyme2026]. Vậy không phải enzyme nào cũng là protein. Chương 7 đã nói điều này trong một dòng, và đây là trường hợp quan trọng nhất.
 
 ::: remark rem:dna-three-letters (Ba chữ, một amino acid)
 Một chuỗi chữ có thể gọi tên một chuỗi amino acid. Cứ *ba* chữ liền nhau gọi tên một trong hai mươi loại. Vì sao là ba? Với hai chữ thì có $4 \times 4 = 16$ từ, quá ít cho hai mươi loại. Với ba chữ thì có 64, thừa đủ. Tế bào đọc các từ ấy thế nào, Tập B3 sẽ kể. Ở đây chúng ta ở lại với phân tử.

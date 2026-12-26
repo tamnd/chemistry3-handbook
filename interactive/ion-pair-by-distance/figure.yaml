@@ -1,0 +1,53 @@
+# O3, chapter 11. Two ions with single charges at the distance r in a smooth liquid: 1389.35 / (permittivity x r in angstroms) in kJ/mol, and
+# RT = 2.479 kJ/mol at 25 degrees Celsius. The four permittivities are those of figs/O3/_o3_11.py; the list is fixed. Each ion and each solvent
+# molecule is a ball of 3 angstroms across, chosen for the drawing. The still picture is figs/O3/o3-11-three-kinds-of-pairs.py.
+inputs:
+  - key: liquid
+    label: {en: "The liquid: 1 acetic acid, 2 ethanol, 3 methanol, 4 water", vi: "Dung môi: 1 acid acetic, 2 ethanol, 3 methanol, 4 nước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: r
+    label: {en: "Distance between the two charges", vi: "Khoảng cách giữa hai điện tích"}
+    unit: "Å"
+    min: 3
+    max: 30
+    step: 0.5
+    start: 3
+readout:
+  - key: energy
+    label: {en: "Energy to part the pair", vi: "Năng lượng để tách cặp ion"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: ratio
+    label: {en: "The same, in units of <i>RT</i>", vi: "Cũng năng lượng đó, tính theo <i>RT</i>"}
+    digits: 1
+say:
+  contact:
+    en: "No molecule of the solvent fits between the ions. This is a contact pair."
+    vi: "Không phân tử dung môi nào lọt vào giữa hai ion. Đây là cặp ion tiếp xúc."
+  one:
+    en: "One molecule of the solvent fits between the ions. This is a separated pair."
+    vi: "Một phân tử dung môi lọt vào giữa hai ion. Đây là cặp ion bị dung môi ngăn cách."
+  held:
+    en: "Two or more molecules of the solvent fit between the ions, and the pull is still larger than <i>RT</i>. The two still belong together."
+    vi: "Hai hoặc nhiều phân tử dung môi đã lọt vào giữa hai ion, nhưng lực hút vẫn lớn hơn <i>RT</i>. Hai ion vẫn còn thuộc về nhau."
+  free:
+    en: "The pull is smaller than <i>RT</i>. The pushes of the crowd decide, and the ions are free."
+    vi: "Lực hút nhỏ hơn <i>RT</i>. Va chạm của các phân tử xung quanh quyết định, và hai ion đã tự do."
+checks:
+  - in: {liquid: 2, r: 5}
+    out: {energy: 11.43497942387, ratio: 4.61273877526, say: contact}
+  - in: {liquid: 2, r: 7}
+    out: {energy: 8.16784244562, ratio: 3.2948134109, say: one}
+  - in: {liquid: 2, r: 20}
+    out: {energy: 2.858744855967, ratio: 1.153184693815, say: held}
+  - in: {liquid: 2, r: 24}
+    out: {energy: 2.382287379973, ratio: 0.9609872448457, say: free}
+  - in: {liquid: 4, r: 9}
+    out: {energy: 1.969033446712, ratio: 0.7942853758419, say: free}
+  - in: {liquid: 1, r: 3}
+    out: {energy: 74.09866666667, ratio: 29.89054726368, say: contact}
+  - in: {liquid: 3, r: 17.5}
+    out: {energy: 2.427872433377, ratio: 0.9793757294784, say: free}

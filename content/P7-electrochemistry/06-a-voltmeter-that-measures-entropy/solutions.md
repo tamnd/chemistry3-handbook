@@ -96,7 +96,7 @@ $0.65/1.229 = 53$ percent, and $0.65/1.481 = 44$ percent.
 
 ::: solution exr:ent-entropy-of-chloride
 $\Delta S^\circ = S(\ce{Ag}) + S(\ce{H+}) + S(\ce{Cl-}) - S(\tfrac12\ce{H2}) - S(\ce{AgCl})$. With $S(\ce{H+}) = 0$ by agreement:
-$$ S(\ce{Cl-}) = -62.0 + 65.3 + 96.2 - 42.6 = \qty{56.9}{J/(K.mol)}. $$
+$$ S(\ce{Cl-}) = \qty{-62.0}{} + \qty{65.3}{} + \qty{96.2}{} - \qty{42.6}{} = \qty{56.9}{J/(K.mol)}. $$
 The uncertainty of the voltmeter goes straight in: 56.9 ± 0.5. The tables have 56.5.
 :::
 
@@ -167,7 +167,7 @@ The slope between the two readings is $b + cd$ plus the error of the readings ov
 *Two errors.* The readings differ by $bd + cd^2$, so the slope that you compute is $b + cd$. It is wrong by $cd$. The errors of the readings add $\sqrt2\,\varepsilon/d$. The sum is $\sqrt2\,\varepsilon/d + |c|\,d$.
 
 *The best place* is where both parts are equal:
-$$ d = \sqrt{\frac{\sqrt2\,\varepsilon}{|c|}} = \sqrt{\frac{0.0707}{0.00282}} = \qty{5.0}{K}. $$
+$$ d = \sqrt{\frac{\sqrt2\,\varepsilon}{|c|}} = \sqrt{\frac{\qty{0.0707}{}}{\qty{0.00282}{}}} = \qty{5.0}{K}. $$
 There the error is $2\times0.0141 = 0.028$ mV/K, and this is 2.7 J/(K mol).
 
 *Both sides.* From $25 - d$ and $25 + d$ the terms with $c$ cancel, because $(+d)^2 = (-d)^2$. Only $\sqrt2\,\varepsilon/(2d)$ is left. You can take $d = \qty{25}{K}$ and get 0.0014 mV/K, or 0.14 J/(K mol). That is twenty times better, with the same two instruments. (At such a distance the next term of the curve begins to count.)

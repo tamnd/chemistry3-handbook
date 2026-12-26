@@ -1,11 +1,12 @@
 key: nistethanol2026
 type: web
-title: "Ethanol, in the NIST Chemistry WebBook, NIST Standard Reference Database Number 69"
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Ethanol"
 publisher: National Institute of Standards and Technology
 year: 2026
 url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=2
-accessed: 2026-12-26
+accessed: 2026-12-25
 open: true
-note: "The heat of combustion of the liquid, -1367 kJ/mol, and its entropy."
+note: "The page has several measurements. The papers were not opened."
 uses:
-  B2/06: "The energy that is left in ethanol."
+  B2/01: "The heat of burning of liquid ethanol, 1367.6 kJ/mol with an uncertainty of 0.3, from Chao and Rossini, 1965."
+  B2/06: "The heat of combustion and the entropy of the liquid, for the energy that is left in ethanol."

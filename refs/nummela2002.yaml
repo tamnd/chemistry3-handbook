@@ -1,0 +1,14 @@
+key: nummela2002
+type: article
+authors: [Jeremiah A. Nummela, Barry K. Carpenter]
+title: "Nonstatistical Dynamics in Deep Potential Wells: A Quasiclassical Trajectory Study of Methyl Loss from the Acetone Radical Cation"
+journal: Journal of the American Chemical Society
+volume: 124
+number: 29
+year: 2002
+pages: 8512-8513
+doi: 10.1021/ja026230q
+open: false
+note: "Computed trajectories. We read the abstract."
+uses:
+  O3/13: "Why the ion remembers: the bending of the chain swings on. We read the abstract only."

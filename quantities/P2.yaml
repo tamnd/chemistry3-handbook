@@ -460,3 +460,23 @@
   dim: T
   unit: s
   home: P2/13-one-glass-of-sea-water
+- symbol: t
+  name: free number of the solutions of a balance
+  dim: 1
+  unit: 1
+  home: P2/01-what-does-an-equation-promise
+- symbol: c
+  name: number in front of the third substance of an equation
+  dim: 1
+  unit: 1
+  home: P2/01-what-does-an-equation-promise
+- symbol: S
+  name: amount of soot
+  dim: N
+  unit: mol
+  home: P2/01-what-does-an-equation-promise
+- symbol: D
+  name: height of a step in a record
+  dim: 1
+  unit: 1
+  home: P2/13-one-glass-of-sea-water
