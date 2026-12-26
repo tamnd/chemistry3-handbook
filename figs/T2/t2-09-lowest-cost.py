@@ -29,4 +29,4 @@ def views(c):
     c.path([g(BEST, 0), p], color=GREY, width=0.8, dash="dashed")
     words(c, *g(1.36, 3.65), ["lowest near 1.3"], pos="right")
     words(c, *g(0.95, 2.4), "wall", colour="#8F5B00")
-    says(c, 13.2, 7.7, "computed, with invented prices")
+    says(c, 13.2, 7.7, "computed with invented prices")

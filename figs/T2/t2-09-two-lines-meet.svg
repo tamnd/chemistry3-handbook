@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure t2-09-two-lines-meet from figs/T2/t2-09-two-lines-meet.py, function views; fig:dst-two-lines-meet -->
-<metadata id="m3-figure">{"name": "t2-09-two-lines-meet", "source": "figs/T2/t2-09-two-lines-meet.py", "function": "views", "labels": ["fig:dst-two-lines-meet"], "sha256": "870a702e8a13d91ff90ee602df8d4c59971054b5e5a7fe303dc825ab7eb3c9a7", "kind": "graph", "alt": "The square with the curve and the diagonal. The upper line goes from 0.95 on the diagonal down to 0.500 and 0.670. The steeper lower line goes from 0.05 on the diagonal up to the same point. A dashed line stands upright over the feed."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-two-lines-meet", "source": "figs/T2/t2-09-two-lines-meet.py", "function": "views", "labels": ["fig:dst-two-lines-meet"], "sha256": "8af5a9d658417b0d6831e9bf6ccf1fcb395726f5f71c7db615cd44a11f2d1a8b", "kind": "graph", "alt": "The square with the curve and the diagonal. The upper line goes from 0.95 on the diagonal down to 0.500 and 0.670. The steeper lower line goes from 0.05 on the diagonal up to the same point. A dashed line stands upright over the feed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -507,10 +507,10 @@
 <use xlink:href="#glyph-2-20" x="325.097" y="181.312"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-2-26" x="49.932" y="152.949"/>
-<use xlink:href="#glyph-2-20" x="54.095" y="152.949"/>
-<use xlink:href="#glyph-2-21" x="56.064" y="152.949"/>
-<use xlink:href="#glyph-2-27" x="60.228" y="152.949"/>
-<use xlink:href="#glyph-2-22" x="64.391" y="152.949"/>
+<use xlink:href="#glyph-2-26" x="47.299" y="124.983"/>
+<use xlink:href="#glyph-2-20" x="51.462" y="124.983"/>
+<use xlink:href="#glyph-2-21" x="53.432" y="124.983"/>
+<use xlink:href="#glyph-2-27" x="57.595" y="124.983"/>
+<use xlink:href="#glyph-2-22" x="61.758" y="124.983"/>
 </g>
 </svg>

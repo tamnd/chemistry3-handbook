@@ -45,5 +45,5 @@ def views(c):
             dot(c, h(*p), MOLECULES)
     c.path([h(CROSS, a), h(CROSS, CROSS)], color=WRONG, width=1.2, dash="dashed")
     words(c, *h(CROSS + 0.002, 0.857), "0.90", pos="right", colour=WRONG)
-    words(c, 10.8, 1.8, "the corner, enlarged", colour="mutedtext")
+    words(c, 10.8, 1.75, "the corner, enlarged", colour="mutedtext")
     says(c, 13.2, 7.7, "measured")

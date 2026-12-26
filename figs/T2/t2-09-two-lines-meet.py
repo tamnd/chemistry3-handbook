@@ -24,4 +24,4 @@ def views(c):
     words(c, 9.4, 4.85, "$x = 0.500$", pos="right")
     words(c, 9.4, 3.6, f"slope {OUR.slope:.2f}", pos="right")
     words(c, 8.5, 2.5, ["They meet at", f"$x = {OUR.meet[0]:.3f}$ and $y = {OUR.meet[1]:.3f}$."], pos="right")
-    words(c, *g(0.03, OUR.top(0) - 0.055), f"{OUR.top(0):.3f}", pos="right", colour=GREY)
+    words(c, *g(0.015, OUR.top(0) + 0.105), f"{OUR.top(0):.3f}", pos="right", colour=GREY)
