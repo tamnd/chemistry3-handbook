@@ -22,15 +22,15 @@ You need three sheets of paper, a ruler, a pencil and scissors. The lab takes ha
 
 :::
 
-1. **Draw** three strips with squares of 1.5 cm: one with 16 squares, one with 12 and one with 18. One square is one carbon atom. Write "acid" on the right end of each strip and number the squares from there (@fig:ket-lab-strip). Cut the strips out.
+1. **Strips.** Draw three strips with squares of 1.5 cm: one with 16 squares, one with 12 and one with 18. One square is one carbon atom. Write "acid" on the right end of each strip and number the squares from there (@fig:ket-lab-strip). Cut the strips out.
 2. **Handles.** Cut three pieces as large as a thumb and write "CoA" on them.
 3. **Guess.** How many cuts will the strip of 16 need? How many ATP will it give? Write both down.
 4. **Pay.** Lay the first handle at the right end of the strip of 16. Write "−2" on a sheet for the books.
 5. **One round.** Cut between square 2 and square 3. Put the pair aside. Draw one square and one circle on the sheet, for the two trays. Move the handle to the new right end.
-6. **Go on** until only two squares are left. This last pair needs no cut. Put it aside too.
-7. **Count** the cuts, the pairs, the drawn squares and the drawn circles. The ATP are 1.5 for each square, 2.5 for each circle, 10 for each pair, and −2 for the handle.
+6. **All rounds.** Go on until only two squares are left. This last pair needs no cut. Put it aside too.
+7. **Count.** Write down the cuts, the pairs, the drawn squares and the drawn circles. The ATP are 1.5 for each square, 2.5 for each circle, 10 for each pair, and −2 for the handle.
 8. **The other two.** Do the same with the strips of 12 and of 18.
-9. **Draw** the three results as points, with the number of carbon atoms from left to right and the ATP upward. Lay the ruler along them. *Now read off* what a chain of 14 will give. Then compute it.
+9. **Points.** Draw the three results as points, with the number of carbon atoms from left to right and the ATP upward. Lay the ruler along them. *Now read off* what a chain of 14 will give. Then compute it.
 
 ::::
 

@@ -28,7 +28,7 @@ All acids are taken as liquids, and all numbers come from one group [@nistfattya
 2. **The slope.** Take the first and the last number. How many kJ/mol comes with each $\ce{CH2}$?
 3. **Predict.** Use your line to say what the acids with 10, 14 and 18 carbon atoms give. Write the three numbers down before you read on.
 4. **ATP.** With @eq:ket-atp-of-a-chain each $\ce{CH2}$ gives 7 ATP. Take 30.5 kJ/mol for one ATP. Which share of the heat is this?
-5. **Compare** with your first idea. Does the share depend on the length of the chain?
+5. **Look back.** What was your first idea? Does the share depend on the length of the chain?
 
 :::
 
