@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="212.27pt" viewBox="0 0 371.1 212.27">
 <!-- figure e2-02-ten-half-lives from figs/E2/e2-02-ladders.py, function ten_lives; fig:mvl-ten-half-lives -->
-<metadata id="m3-figure">{"name": "e2-02-ten-half-lives", "source": "figs/E2/e2-02-ladders.py", "function": "ten_lives", "labels": ["fig:mvl-ten-half-lives"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "What is left in percent, in powers of ten, against the time from 0 to 10 years. Four straight lines fall from 100 percent. For 22 days the line reaches one part in a million after 1.2 years. For 365 days 0.1 percent is left after ten years, for 837 days 5 percent, and for 6087 days 66 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-ten-half-lives", "source": "figs/E2/e2-02-ladders.py", "function": "ten_lives", "labels": ["fig:mvl-ten-half-lives"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "What is left in percent, in powers of ten, against the time from 0 to 10 years. Four straight lines fall from 100 percent. For 22 days the line reaches one part in a million after 1.2 years. For 365 days 0.1 percent is left after ten years, for 837 days 5 percent, and for 6087 days 66 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

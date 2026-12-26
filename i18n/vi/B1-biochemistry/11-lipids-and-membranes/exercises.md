@@ -103,7 +103,7 @@ Cho @exr:lip-raisin. Ba cái cốc, mỗi cốc có một quả nho khô, lúc b
 1. Hãy đặt một liên kết đôi *cis* vào giữa mỗi đuôi. Vẽ cả hai phân tử bằng kí hiệu. Thiếu đi bao nhiêu nguyên tử hydrogen, và khối lượng mol thay đổi bao nhiêu?
 2. Theo bảng, tấm màng mới cứng lại ở nhiệt độ nào, và như vậy thấp hơn bao nhiêu độ?
 3. Giờ hãy cho các liên kết đôi là *trans*. So với câu 2, nhiệt độ đi về phía nào? Hãy nêu lí do từ hình dạng.
-4. Hãy đặt chỗ gập ở gần cuối đuôi, không đặt ở giữa. Bạn chờ một tác động lớn hơn hay nhỏ hơn? Hãy nói vì sao.
+4. Hãy đặt chỗ gập ở gần cuối đuôi, không đặt ở giữa. Theo bạn, tác động sẽ lớn hơn hay nhỏ hơn? Hãy nói vì sao.
 :::
 
 ::: exercise exr:lip-wrong-value {level=2 kind=data}

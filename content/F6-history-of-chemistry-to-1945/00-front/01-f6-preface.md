@@ -10,7 +10,7 @@ Is that important? The chemistry is the same. But a person who has once compared
 
 ## What this book is
 
-It is a history of chemistry from a dirty beer pot, about 5,000 years old, to penicillin. It is also a book of problems. In each chapter you stand on one day, with the numbers that lay on the table on that day and with the ideas that people had. You do the sum yourself. You get their answer, which is sometimes wrong, and you see that a clever person could not get another one from those facts. Then one more fact arrives.
+It is a history of chemistry from a dirty beer pot, about 5000 years old, to penicillin. It is also a book of problems. In each chapter you stand on one day, with the numbers that lay on the table on that day and with the ideas that people had. You do the sum yourself. You get their answer, which is sometimes wrong, and you see that a clever person could not get another one from those facts. Then one more fact arrives.
 
 You need the chemistry of the school volumes for it, and no history. The book does not ask you to learn dates by heart. It asks four things again and again: What was seen? What was only thought? Who did it, and who else was in the room? And who says so?
 

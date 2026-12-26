@@ -1,5 +1,5 @@
 title: "Noise"
-budget: 42
+budget: 40
 concepts: [noise, signal-to-noise-ratio, shot-noise, flicker-noise, dark-current, drift, averaging]
 figures:
   - a3-02-opening-last-digit

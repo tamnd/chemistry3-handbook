@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o2-07-fat-grows-by-two from figs/O2/o2-07-fat-grows-by-two.py, function grows; fig:ald-fat-grows -->
-<metadata id="m3-figure">{"name": "o2-07-fat-grows-by-two", "source": "figs/O2/o2-07-fat-grows-by-two.py", "function": "grows", "labels": ["fig:ald-fat-grows"], "sha256": "428c4362d8555359d45c6e9e3979cee4ead539220f66312902001d880a25d7a2", "kind": "drawing", "sidecar": "e4582747ea4f832a8c400ae0585d995f29835618bfdedcaf1cf0b7afdaf00e84", "alt": "Eight rows of balls. The start has two balls. After each round the chain has two balls more, and the two new ones are orange: 2, 4, 6, 8, 10, 12, 14 and 16 carbon atoms after 0 to 7 rounds. At the right stands the number of carbon dioxide molecules that left, 0 to 7."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-fat-grows-by-two", "source": "figs/O2/o2-07-fat-grows-by-two.py", "function": "grows", "labels": ["fig:ald-fat-grows"], "sha256": "4e87e0a41300092ec0892ba79b40fa4e1e62202d5ccce5a2792f0f4ab52579d5", "kind": "drawing", "sidecar": "e4582747ea4f832a8c400ae0585d995f29835618bfdedcaf1cf0b7afdaf00e84", "alt": "Eight rows of balls. The start has two balls. After each round the chain has two balls more, and the two new ones are orange: 2, 4, 6, 8, 10, 12, 14 and 16 carbon atoms after 0 to 7 rounds. At the right stands the number of carbon dioxide molecules that left, 0 to 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-03-check-over-the-line from figs/A3/a3-03-blanks.py, function check; fig:det-check-line -->
-<metadata id="m3-figure">{"name": "a3-03-check-over-the-line", "source": "figs/A3/a3-03-blanks.py", "function": "check", "labels": ["fig:det-check-line"], "sha256": "2344ebe2e4ff71b71da9a5af010f792f30d6e03d10e360063cdd363cc1e5cc83", "kind": "graph", "alt": "Four panels A to D with eight dots each. A broken line is the mean of the blanks and a full line the critical level. A: all dots lie about the broken line. B: one dot lies above the full line and the others about the broken line. C: seven of eight dots lie above the full line. D: all eight dots lie above the broken line, and three of them above the full line."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-check-over-the-line", "source": "figs/A3/a3-03-blanks.py", "function": "check", "labels": ["fig:det-check-line"], "sha256": "ebd699a3242a5c9fc1d0bc27061acc9b3d6e0581fd40b8cbb1410d2a27392e08", "kind": "graph", "alt": "Four panels A to D with eight dots each. A broken line is the mean of the blanks and a full line the critical level. A: all dots lie about the broken line. B: one dot lies above the full line and the others about the broken line. C: seven of eight dots lie above the full line. D: all eight dots lie above the broken line, and three of them above the full line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

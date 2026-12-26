@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure i2-03-problem-which-hand from figs/I2/i2-03-problem-which-hand.py, function problem_which_hand; fig:cis-problem-hand -->
-<metadata id="m3-figure">{"name": "i2-03-problem-which-hand", "source": "figs/I2/i2-03-problem-which-hand.py", "function": "problem_which_hand", "labels": ["fig:cis-problem-hand"], "sha256": "0cc1394289a835e5ee05644878a7308e01cfeeaa20e54b675a6a8b53980312d4", "kind": "molecule-3d", "text": "ticks", "sidecar": "c64a193bde74b2574f5062fbc0a70994be4acadbfa5477c8a67d6e4da1aefa9e", "alt": "Four ions seen along the axis, in one grey colour. In S and U the three blades run from near to far against the clock, in T with the clock. V has two blades that run with the clock, and its last two places hold chloride."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-problem-which-hand", "source": "figs/I2/i2-03-problem-which-hand.py", "function": "problem_which_hand", "labels": ["fig:cis-problem-hand"], "sha256": "f99c86c5233b7da03bc7c78e7356637c56ae952d9dab35b306136296188e8c16", "kind": "molecule-3d", "text": "ticks", "sidecar": "c64a193bde74b2574f5062fbc0a70994be4acadbfa5477c8a67d6e4da1aefa9e", "alt": "Four ions seen along the axis, in one grey colour. In S and U the three blades run from near to far against the clock, in T with the clock. V has two blades that run with the clock, and its last two places hold chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.13pt" height="162.07pt" viewBox="0 0 295.13 162.07">
 <!-- figure o1-07-check-pass-or-valley from figs/O1/o1-07-check-pass-or-valley.py, function check; fig:hil-check-pass-or-valley -->
-<metadata id="m3-figure">{"name": "o1-07-check-pass-or-valley", "source": "figs/O1/o1-07-check-pass-or-valley.py", "function": "check", "labels": ["fig:hil-check-pass-or-valley"], "sha256": "a57019cfe2d3cf3d6d4d916c042bb1dd526d2102ca3beaefacf01662d7522184", "kind": "energy-profile", "alt": "A profile with the letters A to E. A is the low start, B a top, C a dip that lies higher than A, D a second and higher top, and E the lowest place at the end."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-check-pass-or-valley", "source": "figs/O1/o1-07-check-pass-or-valley.py", "function": "check", "labels": ["fig:hil-check-pass-or-valley"], "sha256": "e10bfabc6772c8b9a06c31f71d849fc576934688a46aebbb906e7bec41749a49", "kind": "energy-profile", "alt": "A profile with the letters A to E. A is the low start, B a top, C a dip that lies higher than A, D a second and higher top, and E the lowest place at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

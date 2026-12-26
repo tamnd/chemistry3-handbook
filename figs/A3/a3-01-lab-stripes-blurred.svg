@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure a3-01-lab-stripes-blurred from figs/A3/a3-01-lab-stripes-blurred.py, function blur; fig:ins-lab-blur -->
-<metadata id="m3-figure">{"name": "a3-01-lab-stripes-blurred", "source": "figs/A3/a3-01-lab-stripes-blurred.py", "function": "blur", "labels": ["fig:ins-lab-blur"], "sha256": "d27bd4613239e5e9b0aac42ad47b0a26bd20b33e03b4f4e294575c1430bcfea1", "kind": "drawing", "alt": "Three squares. Left: sharp stripes with the values 56 and 230. Middle: a program takes the mean of these values, and an even grey with 143 comes out. Right: the lens blurs the stripes and adds their light, and a brighter grey with 173 comes out."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-lab-stripes-blurred", "source": "figs/A3/a3-01-lab-stripes-blurred.py", "function": "blur", "labels": ["fig:ins-lab-blur"], "sha256": "f4bf81300f13765ddc3b59f87ff4ca642832f145b90277ac639971ea89326ce7", "kind": "drawing", "alt": "Three squares. Left: sharp stripes with the values 56 and 230. Middle: a program takes the mean of these values, and an even grey with 143 comes out. Right: the lens blurs the stripes and adds their light, and a brighter grey with 173 comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

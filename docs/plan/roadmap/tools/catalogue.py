@@ -43,7 +43,7 @@ F2|Laboratory Practice and Safety|undergraduate|1|758|S23|||47
 F3|Measurement and Statistics for Chemists|undergraduate|1|698|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
 F5|Programming and Data for Chemists|undergraduate|2|720|F1,F3|C1||65
-F6|History of Chemistry to 1945|undergraduate|2|745|S20,S21||F7|20
+F6|History of Chemistry to 1945|undergraduate|2|765|S20,S21||F7|20
 F7|Symmetry and Group Theory in Chemistry|undergraduate|3|655|F1,P1|A3||65,75
 F8|Chemometrics and Experimental Design|graduate||400|F5,A3|C5||79,80
 F9|Cheminformatics|graduate||420|F5,O2|D3||20,21
@@ -98,7 +98,7 @@ Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
 A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
-A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
+A3|Instrumental Analysis|undergraduate|3|676|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
 A5|Mass Spectrometry|graduate||440|A3|||73,80,9
 A6|X-ray Crystallography and Diffraction|graduate||480|A3,F7|N8|E3|75
@@ -177,7 +177,7 @@ B24|Radiopharmaceuticals and Molecular Imaging|research||400|B11,I8,P10|||8,63
 B25|Antimicrobials, Resistance and Vaccines|research||420|B11,B13,B14|||1,10,15
 B26|Peptide Hormones, Metabolism and Obesity Medicines|research||400|B9,B11,B13|||2,13,14
 B27|The Chemistry of Venoms, Oceans and Unusual Life|research||380|B14,B15,O10|||12,26,4
-M1|Polymer Chemistry|undergraduate|3|440|O2,P3,P4|||35
+M1|Polymer Chemistry|undergraduate|3|624|O2,P3,P4|||35
 M2|Solid State Chemistry|undergraduate|4|440|I2,P3|A3||75,78
 M3|Materials Chemistry|undergraduate|4|460|M1,M2|||76,57,66
 M4|Physical Chemistry of Polymers|graduate||460|M1,P6||C4|35,36
@@ -202,7 +202,7 @@ M22|Carbon Nanostructures and On-Surface Synthesis|research||400|M5,O7,P13|||25,
 M23|High-Entropy and Metastable Materials|research||400|M8,P18|||55,56,57
 M24|Low-Carbon Cement, Glass and Ceramics|research||380|M7|||57,58
 E1|Chemistry of Everyday Things|undergraduate|1|711|S20,S22|||62,46
-E2|Environmental Chemistry|undergraduate|2|440|P2|||59,61
+E2|Environmental Chemistry|undergraduate|2|763|P2|||59,61
 E3|Food Chemistry|undergraduate|3|420|B1|||17
 E4|Geochemistry|undergraduate|4|420|I1,P3|||53
 E5|Atmospheric Chemistry|graduate||440|E2,P4||B6|59,53
@@ -369,12 +369,15 @@ PAGES_FROM_DRAFTS = {
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
+ "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",
  "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
- "F6": "from two built chapters: Chapters 5 and 9 have 98 pages where the plan had 86, so 14 chapters 659, solutions 50, index 3, front and back matter 32; to be counted once more when seven chapters are on main (docs/plan/volumes/F6.md, section 2.3).",
+ "F6": "counted in the draft of the whole volume: 14 chapters 650, front matter 20, back matter with the index 29, solutions 66 (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "T2": "from two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
+ "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
+ "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [
@@ -600,6 +603,11 @@ if __name__=="__main__":
                 print()
             print("Sections without a volume at a level, with the reason:\n")
             for (n,l),why in EXCEPTIONS.items(): print(f"- CA {n} {CAS[n]}, {l}: {why}")
+    elif cmd=="budgets":   # the volumes whose budget comes from built drafts, for levels.md
+        import re
+        print("| Volume | Pages | Of these, solutions | Where the number comes from |\n| --- | --- | --- | --- |")
+        for v in vols:
+            if (why:=PAGES_FROM_DRAFTS.get(v["code"])): print(f"| {link(v)} {v['title']} | {v['pages']} | {re.search(r'solutions (\d+)',why)[1]} | {why[0].upper()+why[1:]} |")
     elif cmd=="volumes":
         from collections import Counter
         by={v["code"]:v for v in vols}; ordr=order(vols)

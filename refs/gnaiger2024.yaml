@@ -1,0 +1,15 @@
+key: gnaiger2024
+type: article
+authors: [Erich Gnaiger]
+title: "Complex II ambiguities - FADH2 in the electron transfer system"
+journal: Journal of Biological Chemistry
+volume: 300
+issue: 1
+pages: 105470
+year: 2024
+doi: 10.1016/j.jbc.2023.105470
+accessed: 2026-12-25
+open: true
+note: "A review. It lists 312 publications of 2001 to October 2023 whose pictures show FADH2 as a carrier that comes to Complex II from outside, and it shows examples from textbooks. A correction of 2024 (10.1016/j.jbc.2024.108009) exists; its text could not be opened. CC BY-NC-ND, so only facts are used."
+uses:
+  B2/04: "How often FADH2 is drawn as a carrier that swims."

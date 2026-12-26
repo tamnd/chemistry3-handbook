@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m1-02-two-methods-one-number from figs/M1/m1-02-two-methods-one-number.py, function two; fig:gnt-two-methods -->
-<metadata id="m3-figure">{"name": "m1-02-two-methods-one-number", "source": "figs/M1/m1-02-two-methods-one-number.py", "function": "two", "labels": ["fig:gnt-two-methods"], "sha256": "c66c01a823710372dc71fe91b36aaa0b89bddfb67dd531926cfdc23dcb4b945d", "kind": "graph", "alt": "A graph of the molar mass from the osmotic pressure against the molar mass from the ends, both up to 18,000 grams per mole. Five points lie on or beside the line of equal values: 5700, 7900, 8200, 11,700 and 15,800 on the upright axis. A dashed line for pairs is twice as steep, and no point is near it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-two-methods-one-number", "source": "figs/M1/m1-02-two-methods-one-number.py", "function": "two", "labels": ["fig:gnt-two-methods"], "sha256": "d9363649c9c8f276897a57881e1cab1e68d348c85b368a3253de4fed45429a8d", "kind": "graph", "alt": "A graph of the molar mass from the osmotic pressure against the molar mass from the ends, both up to 18,000 grams per mole. Five points lie on or beside the line of equal values: 5700, 7900, 8200, 11,700 and 15,800 on the upright axis. A dashed line for pairs is twice as steep, and no point is near it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-02-lab-twenty-means from figs/A3/a3-02-rest.py, function lab_graph; fig:noi-lab-graph -->
-<metadata id="m3-figure">{"name": "a3-02-lab-twenty-means", "source": "figs/A3/a3-02-rest.py", "function": "lab_graph", "labels": ["fig:noi-lab-graph"], "sha256": "3c8e6926a0ff46fee6252ad19afdb70ab30d66f53d0ceeb4b4937e1b8edf924d", "kind": "graph", "alt": "An empty graph for your own points: picture 1 to 20 below, value of the square minus the mean of all twenty at the side, from minus 8 to plus 8. Twenty faint grey rings show a simulated afternoon: they scatter by about 2 and sink from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-lab-twenty-means", "source": "figs/A3/a3-02-rest.py", "function": "lab_graph", "labels": ["fig:noi-lab-graph"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "alt": "An empty graph for your own points: picture 1 to 20 below, value of the square minus the mean of all twenty at the side, from minus 8 to plus 8. Twenty faint grey rings show a simulated afternoon: they scatter by about 2 and sink from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,3 +11,4 @@ open: true
 note: "Read in part: the tables of masses and of the ratios at three temperatures. CC BY-NC-ND, so only numbers are quoted."
 uses:
   M1/09: "Ten points of styrene and methyl methacrylate at 90 °C, and the ratios at 70, 80 and 90 °C."
+  M1/99: "A number in the tables at the end of the volume."

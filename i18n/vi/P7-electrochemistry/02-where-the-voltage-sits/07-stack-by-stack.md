@@ -47,7 +47,7 @@ Một người lớn ở lại bên bàn từ bước đầu tiên đến bướ
 - Bốn lá kẽm và bốn lá đồng, rộng khoảng 1 cm và dài 8 cm.
 - Hai tờ giấy lọc cà phê, kéo và thước.
 - Một điện trở 100 ôm, một đồng hồ vạn năng với hai dây của nó, và hai sợi dây có kẹp.
-- Một cái kẹp gỗ và một cái đĩa nhựa khô, đĩa này sẽ không đựng đồ ăn nữa.
+- Một cái kẹp gỗ và một cái đĩa ăn khô bằng nhựa, đĩa này sẽ không đựng đồ ăn nữa.
 - Nước, 50 mL, và 1,5 g muối ăn. Đó là một phần tư thìa cà phê.
 - Một cốc đong, một cái thìa nhựa và một cái khăn khô.
 - Kính bảo hộ và găng tay cho mỗi người, và một miếng bọt biển ướt có mặt nhám.

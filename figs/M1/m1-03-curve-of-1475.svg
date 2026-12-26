@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="216.07pt" viewBox="0 0 369.74 216.07">
 <!-- figure m1-03-curve-of-1475 from figs/M1/m1-03-curve-of-1475.py, function curve; fig:avg-curve -->
-<metadata id="m3-figure">{"name": "m1-03-curve-of-1475", "source": "figs/M1/m1-03-curve-of-1475.py", "function": "curve", "labels": ["fig:avg-curve"], "sha256": "db7403e253e4fe3d0fdddc4c10a7034e23078c4274825a2b2b2a98ee9d4ae8bd", "kind": "graph", "alt": "Fifty-six strips over a logarithmic axis of the molar mass form a hill that leans. Its top is at 26,700 grams per mole. A blue line with a disc marks the number average at 18,310, left of the top, and an orange line with a diamond the mass average at 53,070, right of the top."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-curve-of-1475", "source": "figs/M1/m1-03-curve-of-1475.py", "function": "curve", "labels": ["fig:avg-curve"], "sha256": "281795248e30c7c3058c3c80391da07556cd3ba58cd4886aa365086e37a6ca5d", "kind": "graph", "alt": "Fifty-six strips over a logarithmic axis of the molar mass form a hill that leans. Its top is at 26,700 grams per mole. A blue line with a disc marks the number average at 18,310, left of the top, and an orange line with a diamond the mass average at 53,070, right of the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

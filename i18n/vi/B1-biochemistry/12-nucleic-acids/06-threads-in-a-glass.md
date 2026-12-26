@@ -1,7 +1,7 @@
 ---
 title: Những sợi chỉ trong cốc
 source: content/B1-biochemistry/12-nucleic-acids/06-threads-in-a-glass.md
-source_hash: 9f005ce2
+source_hash: 4b5bf58a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,7 @@ Một người lớn làm mọi bước có chai cồn. Các hình đồ cảnh 
 - *Kính bảo hộ*, mỗi người ở bàn một cái, đeo từ trước khi mở chai cho đến khi mọi thứ đã rửa xong.
 - *Không phải thức ăn.* Đặt một mảnh giấy ghi "THÍ NGHIỆM, không được ăn" bên cạnh dâu và một mảnh ghi "THÍ NGHIỆM, không được uống" bên cạnh các cốc và bên cạnh cốc cồn, vì cồn trông giống nước. Không ai nếm bất cứ thứ gì, kể cả phần dâu còn lại.
 - *Không có trẻ dưới sáu tuổi và không có con vật nào* ở trong phòng cho đến khi mọi thứ đã cất đi.
+- *Cốc vỡ:* người lớn nhặt mảnh vỡ, chân đi giày và tay đeo găng dày hoặc dùng một miếng vải dày, và không ai khác chạm vào.
 - *Bỏ đi:* người lớn đổ các chất lỏng vào bồn rửa cùng với nhiều nước. Giấy lọc và dâu cho vào thùng rác. Người lớn rửa cốc và nĩa bằng xà phòng, rồi cất chai vào chỗ có khoá. Mọi người rửa tay.
 - *Vào mắt:* rửa ngay dưới nước đang chảy, và tháo kính áp tròng ra nếu tháo được dễ dàng. Một người khác gọi trung tâm chống độc trong khi bạn vẫn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu bạn ở một mình thì trước hết rửa 15 đến 20 phút rồi mới gọi.
 - *Nuốt phải:* gọi trung tâm chống độc ngay, và không gây nôn.

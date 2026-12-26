@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure a3-01-check-straight-or-not from figs/A3/a3-01-check-straight-or-not.py, function points; fig:ins-check-straight -->
-<metadata id="m3-figure">{"name": "a3-01-check-straight-or-not", "source": "figs/A3/a3-01-check-straight-or-not.py", "function": "points", "labels": ["fig:ins-check-straight"], "sha256": "0f10a13f2e26ffddc078b919fc66bf81357a4cce9d261ee80e0dd9912bd8b8bc", "kind": "graph", "alt": "Eight points of a reading against a concentration in milligrams in a litre: 2 and 0.13, 4 and 0.23, 6 and 0.34, 8 and 0.44, 10 and 0.55, 12 and 0.60, 16 and 0.67, 20 and 0.67."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-check-straight-or-not", "source": "figs/A3/a3-01-check-straight-or-not.py", "function": "points", "labels": ["fig:ins-check-straight"], "sha256": "1f210f5ce5d3b3e6c7027db338d772844708636642ced6e172ced277f27d5a84", "kind": "graph", "alt": "Eight points of a reading against a concentration in milligrams in a litre: 2 and 0.13, 4 and 0.23, 6 and 0.34, 8 and 0.44, 10 and 0.55, 12 and 0.60, 16 and 0.67, 20 and 0.67."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

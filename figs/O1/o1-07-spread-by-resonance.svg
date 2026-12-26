@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-07-spread-by-resonance from figs/O1/o1-07-spread-by-resonance.py, function spread; fig:hil-spread-by-resonance -->
-<metadata id="m3-figure">{"name": "o1-07-spread-by-resonance", "source": "figs/O1/o1-07-spread-by-resonance.py", "function": "spread", "labels": ["fig:hil-spread-by-resonance"], "sha256": "57ed95116eadc6764d26a33a5fed2ad8bd2905e97fcf114989d1100d0600fa66", "kind": "mechanism", "alt": "Above: two drawings of the allyl cation with the plus at one end and at the other end, and a curved arrow from the double bond. Below: four drawings of the benzyl cation. The plus stands at the carbon atom beside the ring, and at three places of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-spread-by-resonance", "source": "figs/O1/o1-07-spread-by-resonance.py", "function": "spread", "labels": ["fig:hil-spread-by-resonance"], "sha256": "87085192ff0b30bb6d7cd6f7c835a4ba451150b0569d9c5cd820e214dd6bbcb2", "kind": "mechanism", "alt": "Above: two drawings of the allyl cation with the plus at one end and at the other end, and a curved arrow from the double bond. Below: four drawings of the benzyl cation. The plus stands at the carbon atom beside the ring, and at three places of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

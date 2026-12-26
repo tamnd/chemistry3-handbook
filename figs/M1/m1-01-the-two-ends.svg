@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure m1-01-the-two-ends from figs/M1/m1-01-the-two-ends.py, function ends; fig:btl-the-two-ends -->
-<metadata id="m3-figure">{"name": "m1-01-the-two-ends", "source": "figs/M1/m1-01-the-two-ends.py", "function": "ends", "labels": ["fig:btl-the-two-ends"], "sha256": "c9648fba56c469a3679eeb8e3b5e716b8a069b50025eee604511b3edd991c435", "kind": "structure", "alt": "The repeat unit of PET between brackets with the number 104. At the open bond on the left stands H, and at the open bond on the right stands OH, both in colour."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-the-two-ends", "source": "figs/M1/m1-01-the-two-ends.py", "function": "ends", "labels": ["fig:btl-the-two-ends"], "sha256": "4000f139fce52dfe50524370efbb0c8d4697ec6ddb9eb607efb8492bac4449a7", "kind": "structure", "alt": "The repeat unit of PET between brackets with the number 104. At the open bond on the left stands H, and at the open bond on the right stands OH, both in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

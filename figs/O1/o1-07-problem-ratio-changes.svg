@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.16pt" height="111.67pt" viewBox="0 0 288.16 111.67">
 <!-- figure o1-07-problem-ratio-changes from figs/O1/o1-07-problem-ratio-changes.py, function shares; fig:hil-problem-ratio -->
-<metadata id="m3-figure">{"name": "o1-07-problem-ratio-changes", "source": "figs/O1/o1-07-problem-ratio-changes.py", "function": "shares", "labels": ["fig:hil-problem-ratio"], "sha256": "0842b7724562ba0448c69efe2b2ad68dac9809b92d395ecaa951443dfe120a36", "kind": "graph", "alt": "Two bars, each cut into two parts. At 0 degrees 96 percent of product B and 4 percent of product C, at 100 degrees 88 and 12 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-problem-ratio-changes", "source": "figs/O1/o1-07-problem-ratio-changes.py", "function": "shares", "labels": ["fig:hil-problem-ratio"], "sha256": "d1c66bbb5ac442b4ca8b9215c2b8cacaf64b75b04bc0092a724cc19e017126a7", "kind": "graph", "alt": "Two bars, each cut into two parts. At 0 degrees 96 percent of product B and 4 percent of product C, at 100 degrees 88 and 12 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

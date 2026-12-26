@@ -45,6 +45,6 @@ Close the book and answer them a day from now. The section in brackets has the a
 1. Why does more sugar not help a cell whose trays are full? (@sec:fer-small-stock)
 2. Which two carbon atoms of glucose are in the bubbles, and why these? (@sec:fer-tray-emptied)
 3. Why can no fermentation give only CO₂? (@sec:fer-somebody)
-4. In which step on the way from sugar to lactate does an H⁺ go in, and in which one does it come out? (@sec:fer-count-protons)
+4. Which steps on the way from sugar to lactate set an H⁺ free, and which ones take one up? (@sec:fer-count-protons)
 5. Name three reasons to ferment. Which one holds even with oxygen? (@sec:fer-why-pay)
 6. What must a heart cell have so that it can use lactate? (@sec:fer-it-travels)

@@ -4,7 +4,7 @@ chbFigure("shares-against-free-ammonia", (function () {
   var INK = ["#64748B", "#0E7490", "#15803D", "#A16207", "#C2410C", "#BE123C", "#7C3AED"];
   var LOGS = [[2.795, 2.24, 1.73, 1.19, 0.75, 0.03], [2.11, 1.63, 1.05, 0.76, 0.18, -0.62],
     [4.311753861055754, 3.6693168805661123, 3.040602340114073, 2.30362797638389, -0.4621809049267259], [2.37, 2.44, 2.5, 2.15]];
-  var NAME = { en: ["nickel(II)", "cobalt(II)", "copper(II)", "zinc(II)"], vi: ["niken(II)", "coban(II)", "đồng(II)", "kẽm(II)"] };
+  var NAME = { en: ["nickel(II)", "cobalt(II)", "copper(II)", "zinc(II)"], vi: ["nickel(II)", "cobalt(II)", "đồng(II)", "kẽm(II)"] };
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, anchor, extra) { return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '"' + (extra || "") + ">" + s + "</text>"; }

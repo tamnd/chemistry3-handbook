@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure o3-07-summary-sign-size-shape from figs/O3/o3-07-summary-sign-size-shape.py, function summary; fig:ham-summary -->
-<metadata id="m3-figure">{"name": "o3-07-summary-sign-size-shape", "source": "figs/O3/o3-07-summary-sign-size-shape.py", "function": "summary", "labels": ["fig:ham-summary"], "sha256": "f0b19b69f940f2216407098febe17c044a5cd59d7cb774c11d174483391c9ebf", "kind": "map", "alt": "Three cards. Sign: a rising and a falling line, the question whether the place gets richer or poorer, and still open is by how much. Size: a steep and a flat line, the question how much charge and how near, and still open is which of the two. Shape: a valley and a hill, the question whether there is one story or two, and still open is which mechanism."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-summary-sign-size-shape", "source": "figs/O3/o3-07-summary-sign-size-shape.py", "function": "summary", "labels": ["fig:ham-summary"], "sha256": "c9ec4007a4f0d0b2f613bc3e7538351f2f3069bc182cc87aaa8816dad9bd317a", "kind": "map", "alt": "Three cards. Sign: a rising and a falling line, the question whether the place gets richer or poorer, and still open is by how much. Size: a steep and a flat line, the question how much charge and how near, and still open is which of the two. Shape: a valley and a hill, the question whether there is one story or two, and still open is which mechanism."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o2-08-two-hills-again from figs/O2/o2-08-two-hills-again.py, function hills; fig:mic-two-hills -->
-<metadata id="m3-figure">{"name": "o2-08-two-hills-again", "source": "figs/O2/o2-08-two-hills-again.py", "function": "hills", "labels": ["fig:mic-two-hills"], "sha256": "14d381ec6e372b6a444b5fde73c57de6b949379b4bd2d0ff069ad0a19b1ea486", "kind": "energy-profile", "alt": "An energy profile with the enone and its partner in the middle, drawn and not measured. To the left a low hill leads to a valley of middle depth, the near product. To the right a higher hill leads to the deepest valley, the far product. An arrow from the near valley back over the low hill says the way back."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-two-hills-again", "source": "figs/O2/o2-08-two-hills-again.py", "function": "hills", "labels": ["fig:mic-two-hills"], "sha256": "97d1e1101b604bb1a72209b62721337b023b64141c1098dfc5bfb1ec6b7ce4c1", "kind": "energy-profile", "alt": "An energy profile with the enone and its partner in the middle, drawn and not measured. To the left a low hill leads to a valley of middle depth, the near product. To the right a higher hill leads to the deepest valley, the far product. An arrow from the near valley back over the low hill says the way back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

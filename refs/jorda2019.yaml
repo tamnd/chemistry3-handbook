@@ -14,3 +14,4 @@ open: true
 note: "Licence CC BY 4.0. The row of the PET without anything added: the three temperatures and the two heats of the second heating, the heat of 140.1 J/g for a pure crystal, and the fall of the stiffness at the transition."
 uses:
   M1/13: "The numbers of the heat-flow curve of PET and of its example. The line is drawn by us."
+  M1/99: "The two temperatures of ten plastics, on the map at the end of the volume."

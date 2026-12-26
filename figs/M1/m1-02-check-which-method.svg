@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure m1-02-check-which-method from figs/M1/m1-02-check-which-method.py, function check; fig:gnt-check-method -->
-<metadata id="m3-figure">{"name": "m1-02-check-which-method", "source": "figs/M1/m1-02-check-which-method.py", "function": "check", "labels": ["fig:gnt-check-method"], "sha256": "f3c5fb69321941cdc8e3115457e101c9fbdaf59a332f2bc8f93d02661816611c", "kind": "particles", "alt": "Three cards with a drawn chain: a short one with 2000 grams per mole and 5 grams of the sample, a longer one with 50,000, and a very long one with 400,000 grams per mole, with 10 grams each."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-check-which-method", "source": "figs/M1/m1-02-check-which-method.py", "function": "check", "labels": ["fig:gnt-check-method"], "sha256": "4aa01c80023a078cb6859058e1560185d334070a5ffd4438a0b5df4a3540d5b6", "kind": "particles", "alt": "Three cards with a drawn chain: a short one with 2000 grams per mole and 5 grams of the sample, a longer one with 50,000, and a very long one with 400,000 grams per mole, with 10 grams each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

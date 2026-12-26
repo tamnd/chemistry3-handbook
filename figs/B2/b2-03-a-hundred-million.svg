@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-03-a-hundred-million from figs/B2/b2-03-cells.py, function line; fig:adp-hundred-million -->
-<metadata id="m3-figure">{"name": "b2-03-a-hundred-million", "source": "figs/B2/b2-03-cells.py", "function": "line", "labels": ["fig:adp-hundred-million"], "sha256": "7301898372f4529352f15d9ee248736ba7ac4e2a712f5b49d175116afa16d7bd", "kind": "graph", "alt": "A line of powers of ten from ten to the minus five to ten to the six. Three marks stand on the left: the red blood cell at 7.6 times ten to the minus five, E. coli at 1.2 times ten to the minus three, the tired cell at five times ten to the minus three. The standard mixture is at 1, and rest is at 1.4 times ten to the five."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-a-hundred-million", "source": "figs/B2/b2-03-cells.py", "function": "line", "labels": ["fig:adp-hundred-million"], "sha256": "e2649014b498c844d07272ec2aab77df7a8b5a5cc38ac98736a5a2d5e95165e5", "kind": "graph", "alt": "A line of powers of ten from ten to the minus five to ten to the six. Three marks stand on the left: the red blood cell at 7.6 times ten to the minus five, E. coli at 1.2 times ten to the minus three, the tired cell at five times ten to the minus three. The standard mixture is at 1, and rest is at 1.4 times ten to the five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

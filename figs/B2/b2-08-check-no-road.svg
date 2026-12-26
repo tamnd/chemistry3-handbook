@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b2-08-check-no-road from figs/B2/b2-08-road.py, function check; fig:ket-check-no-road -->
-<metadata id="m3-figure">{"name": "b2-08-check-no-road", "source": "figs/B2/b2-08-road.py", "function": "check", "labels": ["fig:ket-check-no-road"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "map", "alt": "A circle in the middle. Four molecules arrive: A an acetyl group with two carbon atoms, B a propionyl group with three, C pyruvate with three, D malate with four."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-check-no-road", "source": "figs/B2/b2-08-road.py", "function": "check", "labels": ["fig:ket-check-no-road"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "map", "alt": "A circle in the middle. Four molecules arrive: A an acetyl group with two carbon atoms, B a propionyl group with three, C pyruvate with three, D malate with four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

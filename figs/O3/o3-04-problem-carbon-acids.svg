@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o3-04-problem-carbon-acids from figs/O3/o3-04-problem-carbon-acids.py, function six; fig:sup-problem-carbon -->
-<metadata id="m3-figure">{"name": "o3-04-problem-carbon-acids", "source": "figs/O3/o3-04-problem-carbon-acids.py", "function": "six", "labels": ["fig:sup-problem-carbon"], "sha256": "48753feb86c42087c401811b47c4d55bb94fdb739b394ad57a432418955c43ef", "kind": "graph", "alt": "Six points, pKa in DMSO against pKa in water, with a line of equal numbers. Cyclopentadiene 15 and 18.0, acetone 19.3 and 26.5, phenylacetylene 23 and 28.8, acetonitrile 25 and 31.3, triphenylmethane 32 and 30.6, toluene 41 and 43."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-problem-carbon-acids", "source": "figs/O3/o3-04-problem-carbon-acids.py", "function": "six", "labels": ["fig:sup-problem-carbon"], "sha256": "f9f53a52bcbba7decc20ef44fcb9d7c9abf02e42a930b8e2ebd8ec0282940aca", "kind": "graph", "alt": "Six points, pKa in DMSO against pKa in water, with a line of equal numbers. Cyclopentadiene 15 and 18.0, acetone 19.3 and 26.5, phenylacetylene 23 and 28.8, acetonitrile 25 and 31.3, triphenylmethane 32 and 30.6, toluene 41 and 43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

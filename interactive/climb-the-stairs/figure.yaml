@@ -1,0 +1,63 @@
+# B2, chapter 5, section 6. Each step has its Gibbs energy from the standard value and the concentrations of the red blood cell (Table C of the plan of B2,
+# figs/B2/_b2_numbers.py), at 37 degrees Celsius. The sliders change only NAD+ to NADH (r = 10^n) and ATP to ADP (a). All other concentrations stay, which a
+# real cell would not do. Steps 6 to 10 run twice. Red: a step of more than +2.5 kJ/mol for one run. The still picture is figs/B2/b2-05-energy.py.
+inputs:
+  - key: n
+    label: {en: "NAD⁺ for one NADH, as a power of ten", vi: "Số NAD⁺ cho một NADH, theo lũy thừa của mười"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 3
+  - key: a
+    label: {en: "ATP for one ADP", vi: "Số ATP cho một ADP"}
+    min: 1
+    max: 40
+    step: 0.2
+    start: 13.2
+readout:
+  - key: r
+    label: {en: "NAD⁺ for one NADH", vi: "Số NAD⁺ cho một NADH"}
+    digits: 0
+  - key: six
+    label: {en: "Step 6, one run", vi: "Bước 6, một lần chạy"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: seven
+    label: {en: "Step 7, one run", vi: "Bước 7, một lần chạy"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: g
+    label: {en: "The whole path", vi: "Cả con đường"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  runs:
+    en: "The path runs. No step is more than 2.5 kJ/mol uphill, and so small a plus sign can come from the measurement."
+    vi: "Con đường chạy được. Không bước nào lên dốc quá 2,5 kJ/mol, và một dấu cộng nhỏ như thế có thể do phép đo."
+  hungry:
+    en: "Many ADP wait here. Steps 1 and 3 fall less deep, steps 7 and 10 fall deeper, and these two run twice. So the whole fall is deeper."
+    vi: "Có nhiều ADP đang chờ. Bước 1 và bước 3 xuống dốc ít hơn, bước 7 và bước 10 xuống dốc nhiều hơn, và hai bước này chạy hai lần. Vì vậy cả con đường xuống sâu hơn."
+  trays:
+    en: "Too many trays are full. Step 6 goes uphill, and with these concentrations the path stops there, although the whole still falls."
+    vi: "Quá nhiều khay đã đầy. Bước 6 lên dốc, và với các nồng độ này con đường dừng lại ở đó, dù cả con đường vẫn xuống dốc."
+  full:
+    en: "Nearly all ADP is ATP already. Step 7 goes uphill, because it finds few ADP."
+    vi: "Gần như mọi ADP đã thành ATP. Bước 7 lên dốc vì còn ít ADP."
+  both:
+    en: "Full trays and few ADP. Steps 6 and 7 both go uphill."
+    vi: "Khay đã đầy và còn ít ADP. Cả bước 6 và bước 7 đều lên dốc."
+checks:
+  - in: {n: 3, a: 13.2}
+    out: {r: 1000.0, six: -1.2929148393845402, seven: 0.09933540727650701, g: -97.97442002999378, say: runs}
+  - in: {n: 2, a: 13.2}
+    out: {r: 100.0, six: 4.644831755211074, seven: 0.09933540727650701, g: -86.09892684080255, say: trays}
+  - in: {n: 3, a: 40}
+    out: {r: 1000.0, six: -1.2929148393845402, seven: 2.958277621111839, g: -92.25653560232311, say: full}
+  - in: {n: 1, a: 40}
+    out: {r: 10.0, six: 10.582578349806688, seven: 2.958277621111839, g: -68.50554922394065, say: both}
+  - in: {n: 3, a: 2}
+    out: {r: 1000.0, six: -1.2929148393845402, seven: -4.766908805108711, g: -107.70690845476422, say: hungry}
+  - in: {n: 0, a: 1}
+    out: {r: 1.0, six: 16.5203249444023, seven: -6.554348636733647, g: -75.65530855044041, say: trays}
+  - in: {n: 4, a: 1}
+    out: {r: 10000.0, six: -7.230661433980154, seven: -6.554348636733647, g: -123.15728130720531, say: hungry}

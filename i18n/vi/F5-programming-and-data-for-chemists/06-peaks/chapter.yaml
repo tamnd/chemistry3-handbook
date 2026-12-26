@@ -49,6 +49,6 @@ sims: []
 data: [F5/liquid-chromatogram]
 sources: [enmark2026, fischer2023, forssen2026, ohaver2026, wikipediaexgaussian2026]
 source: content/F5-programming-and-data-for-chemists/06-peaks/chapter.yaml
-source_hash: f2e80f97
+source_hash: 8cb6a8d3
 translator: agent:vi-2026-12
 reviewed_by: ""

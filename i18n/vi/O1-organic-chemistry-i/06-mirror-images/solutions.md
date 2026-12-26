@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/06-mirror-images/solutions.md
-source_hash: a5d6e51d
+source_hash: 3d1925f3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -138,7 +138,7 @@ a. $66{,}5 \times 1{,}0 \times 0{,}100 = +6{,}65$°. b. Một mol đường ăn 
 :::
 
 ::: answer exr:mir-chlorides-1937
-Với 53,8°, các lượng dư là 21,6; 63,2; 66,0; 72,9 và 87,5%. Với 60°, lượng dư nào cũng nhỏ đi.
+Với 53,8°, các lượng dư là 21,6; 63,2; 66,0; 72,9 và 87,5%. Với 60°, lượng dư nào cũng nhỏ đi. Với các giới hạn của năm 1953, mẫu tốt nhất có từ 35 đến 43%.
 :::
 
 ::: solution exr:mir-chlorides-1937
@@ -153,6 +153,8 @@ Với 53,8° là tay tinh khiết:
 | −47,1° | 87,5% | 93,8 và 6,2 |
 
 Ở mẫu thứ ba, tay quay phải còn dư, còn ở các mẫu khác thì tay quay trái còn dư. Nếu tay tinh khiết có 60°, bạn chia cho một số lớn hơn, và lượng dư nào cũng nhỏ đi. Mẫu tốt nhất giảm từ 87,5% xuống 78,5%.
+
+Với 133° thì lượng dư là $47{,}1/133 = 35\,\%$, còn với 109° là $47{,}1/109 = 43\,\%$. Vậy trong mẫu chloride tốt nhất của năm 1937, cứ 100 phân tử thì khoảng 70 phân tử thuộc tay còn dư, không phải 94. Mọi lượng dư trong bảng đều lớn hơn sự thật hơn hai lần. @sec:sub-sn1-hand cho thấy điều đó làm gì với một kết quả nổi tiếng.
 :::
 
 ## Cho một buổi tối dài

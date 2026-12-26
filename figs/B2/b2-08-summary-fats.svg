@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-08-summary-fats from figs/B2/b2-08-road.py, function summary; fig:ket-summary -->
-<metadata id="m3-figure">{"name": "b2-08-summary-fats", "source": "figs/B2/b2-08-road.py", "function": "summary", "labels": ["fig:ket-summary"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "mechanism", "alt": "Five panels. Store: a short bar for wet glycogen and a long one for fat tissue. Four acts: a chain with a cut beside its second C=O, a square and a round tray. Count: seven cuts, eight pairs, 106 ATP. Travellers: from the liver to the brain, and a cross on the way back in the liver. No road back: two carbon atoms go into a circle and two leave."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-summary-fats", "source": "figs/B2/b2-08-road.py", "function": "summary", "labels": ["fig:ket-summary"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "mechanism", "alt": "Five panels. Store: a short bar for wet glycogen and a long one for fat tissue. Four acts: a chain with a cut beside its second C=O, a square and a round tray. Count: seven cuts, eight pairs, 106 ATP. Travellers: from the liver to the brain, and a cross on the way back in the liver. No road back: two carbon atoms go into a circle and two leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

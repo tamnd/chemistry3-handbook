@@ -28,7 +28,7 @@ Thung lũng đây rồi. Ở đáy là $\ce{[PtCl4(NH3)2]}$ với 3,52 lúc đ�
 
 Còn thuyết mạch? Với hai muối ở đáy, nó gặp khó. Cả hai đều có ammonia, ở cuối mỗi mạch ammonia có một nguyên tử chlorine, và nguyên tử chlorine ở cuối mạch thì lỏng. Thuyết mạch cần một hoặc hai ion chloride ở đây. Cây kim gần như không tìm thấy gì.
 
-Bạn có thấy điều này đáng giá hơn hẳn một con số đúng nữa hay không? Một thung lũng có *hình dạng*. Muốn có một số không ở giữa dãy những chất dẫn điện tốt, phải có một thuyết trong đó gốc acid đi vào bên trong và mang theo điện tích của mình.
+Bạn có thấy điều này đáng giá hơn hẳn một con số đúng nữa hay không? Một thung lũng có *hình dạng*. Muốn có một số 0 ở giữa dãy những chất dẫn điện tốt, phải có một thuyết trong đó gốc acid đi vào bên trong và mang theo điện tích của mình.
 
 ## Ba ammonia, ba nitrite {#sec:wer-three}
 
@@ -42,7 +42,7 @@ Bạn có thấy điều này đáng giá hơn hẳn một con số đúng nữa
 Một muối, ba hình vẽ. Bên trái là mạch do Werner suy ra, ở giữa là mạch do Jørgensen viết, bên phải là dấu ngoặc. Dưới mỗi hình là số ion mà nó dự đoán, và giá trị µ tương ứng trong 500 lít.
 :::
 
-Vậy hình thứ nhất đòi con số gần 100, hình thứ hai gần 240, và hình thứ ba đòi số không. Không có hai hình nào nói giống nhau. Đây chính là muối mà ta tìm từ đầu chương.
+Vậy hình thứ nhất đòi con số gần 100, hình thứ hai gần 240, và hình thứ ba đòi số 0. Không có hai hình nào nói giống nhau. Đây chính là muối mà ta tìm từ đầu chương.
 
 ::: figure fig:wer-needle {fig=i2-01-needle-of-the-third-salt width=1}
 Câu trả lời. Trong 500 lít, muối này có 7,43. Các dải xám cho thấy muối có hai ion và muối có ba ion nằm ở đâu khi cùng độ loãng. Số liệu năm 1893.
@@ -67,7 +67,7 @@ Werner và Miolati gọi kết quả này là bằng chứng quyết định [@w
 Jørgensen làm gì? Ông làm điều một nhà hoá học giỏi sẽ làm: đi tìm một muối nói ngược lại đối thủ. Ông lấy một muối cobalt cũng có ba ammonia, với một nước và ba nguyên tử chlorine. Khi muối vừa tan trong nước lạnh, silver nitrate lấy được 2,90 trong ba nguyên tử chlorine [@jorgensen1894, p. 188]. "Tôi không thấy," ông viết, "làm sao thuyết của Werner có thể hoà hợp với điều này" [@jorgensen1894]. Theo dấu ngoặc thì bên trong phải có chỗ cho hai nguyên tử chlorine, và chúng phải ở lại. Đó là một đòn đánh công bằng, và chúng tôi chuyển nó cho bạn ở @exr:wer-jorgensen-answers. Về độ dẫn điện, bài báo năm 1894 của ông không nói một lời.
 
 ::: pitfall
-"Cây kim chỉ số không, vậy là muối không tan." Hãy xem bài báo: muối đã ở trong dung dịch, một mol trong 500 lít. Dung dịch không có ion chẳng có gì lạ. Ngày nào nước đường cũng như thế.
+"Cây kim chỉ số 0, vậy là muối không tan." Hãy xem bài báo: muối đã ở trong dung dịch, một mol trong 500 lít. Dung dịch không có ion chẳng có gì lạ. Ngày nào nước đường cũng như thế.
 :::
 
 ## Một dung dịch đổi ý {#sec:wer-green}

@@ -1,7 +1,7 @@
 ---
 title: Vẫn thế, nhìn từ phía khác
 source: content/F7-symmetry-and-group-theory-in-chemistry/04-multiplication-tables/05-the-same-from-another-side.md
-source_hash: c256b5a7
+source_hash: 66923450
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,6 +80,10 @@ Lấy một phép $R$ trong một nhóm có $h$ phép, và cho $Q$ chạy qua t�
 *Đếm.* Lớp của $R$ có bao nhiêu phép thì có bấy nhiêu hàng:
 $$ \text{số phép của lớp} = \frac{h}{n} . $$
 Số ấy là ước của $h$, vì $n$ nhân với nó thì bằng $h$.
+:::
+
+::: lean der:mtb-class-size
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho mọi nhóm hữu hạn. Lấy số phép trong lớp của $R$ nhân với số phép đổi chỗ được với $R$. Kết quả là bậc của nhóm, nên số phép của lớp là ước của nó.
 :::
 
 Hãy thử xem. $\sigma_1$ đổi chỗ được với $E$ và với chính nó, nên $n = 2$ và lớp có $6/2 = 3$ phép. $C_3$ đổi chỗ được với ba phép quay, nên lớp có $6/3 = 2$ phép.

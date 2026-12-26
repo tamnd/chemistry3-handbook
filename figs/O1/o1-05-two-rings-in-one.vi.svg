@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-05-two-rings-in-one from figs/O1/o1-05-two-rings-in-one.py, function two_rings; fig:trn-decalins -->
-<metadata id="m3-figure">{"name": "o1-05-two-rings-in-one", "source": "figs/O1/o1-05-two-rings-in-one.py", "function": "two_rings", "labels": ["fig:trn-decalins"], "sha256": "f6bb45bbeb581d61c813ea01feb898daf8111fab55463f644396859d800a4344", "kind": "structure", "sidecar": "afef5f3dc2341b70717dbac1b23fec668c26b4c641c0630dd73df2a954f96fae", "alt": "Two molecules of two chairs that share one bond. In trans-decalin the two hydrogen atoms at the shared bond stand on opposite sides and the molecule is flat and long. In cis-decalin they stand on one side and the two rings make an angle, as a roof does."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-two-rings-in-one", "source": "figs/O1/o1-05-two-rings-in-one.py", "function": "two_rings", "labels": ["fig:trn-decalins"], "sha256": "1f76ebdf8f5115ea5f7ce204442ceff7571ecb79ef1d2989241ea498d126b076", "kind": "structure", "sidecar": "afef5f3dc2341b70717dbac1b23fec668c26b4c641c0630dd73df2a954f96fae", "alt": "Two molecules of two chairs that share one bond. In trans-decalin the two hydrogen atoms at the shared bond stand on opposite sides and the molecule is flat and long. In cis-decalin they stand on one side and the two rings make an angle, as a roof does."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

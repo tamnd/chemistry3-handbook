@@ -1,7 +1,7 @@
 ---
 title: Ba ý nghĩ sai về nhóm acyl
 source: content/O2-organic-chemistry-ii/05-acyl-substitution/06-out-while-the-other-comes-in.md
-source_hash: 1d980c6f
+source_hash: c9ae238f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bên trái, bị gạch chéo: hai mũi tên, còn C=O chỉ đứng nhìn. Bên
 ::: misconception mis:acy-stable-is-uphill (Bền nghĩa là phải lên dốc)
 Len nằm trong ngăn kéo bốn mươi năm. Vậy muốn mở các liên kết của nó, có phải đưa năng lượng vào không?
 
-Không. Mở một liên kết như thế trong nước *giải phóng* 8 đến 16 kJ/mol [@wikipediapeptide2026]. Len vẫn nguyên vì ngọn đèo cao (@sec:acy-high-pass). "Nó không phản ứng" có thể có nghĩa là "nó không xuống dốc được" hoặc "nó không vượt qua được". Chỉ trường hợp thứ hai mới thay đổi được nhờ một chất xúc tác. Một enzyme mở protein cho thấy ở đây là trường hợp nào: nó giúp được, mà kẻ giúp việc thì không thể làm cho bất cứ thứ gì đi lên dốc. Sự lẫn lộn giữa xa và nhanh này cũng có trong Tập P2, @sec:cat-one-side.
+Không. Mở một liên kết như thế trong nước *giải phóng* 8 đến 16 kJ/mol [@wikipediapeptide2026]. Len vẫn nguyên vì ngọn đèo cao (@sec:acy-high-pass). "Nó không phản ứng" có thể có nghĩa là "nó không xuống dốc được" hoặc "nó không vượt qua được". Chỉ trường hợp thứ hai mới thay đổi được nhờ một chất xúc tác. Một enzyme mở protein cho thấy ở đây là trường hợp nào: nó giúp được, mà kẻ giúp việc thì không thể làm cho bất cứ thứ gì đi lên dốc. Sự lẫn lộn giữa xa và nhanh này cũng có trong @sec:cat-one-side.
 :::
 
 ::: misconception mis:acy-acid-is-used-up (Acid bị dùng hết)

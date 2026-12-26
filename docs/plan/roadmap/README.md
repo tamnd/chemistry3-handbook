@@ -145,4 +145,4 @@ state: 2026-12              # graduate and research only: the month the survey o
 7. a volume plan without all its parts, eight chapters and eight planned figures;
 8. a generated part that differs from the output of the script.
 
-The Python prototypes run these checks in this folder: `python3 tools/catalogue.py check` (2 to 6), `python3 tools/check_shelves.py` (1 and 7, with the style rules) and `python3 tools/regen.py --check` (8). The other commands of the catalogue print the generated parts: `volumes`, `paths`, `graph`, `phases`, `coverage`, `order`, `table` and `yaml`. The tools read the sister catalogues from `MATH3_ROADMAP` and `PHYSICS3_ROADMAP`.
+The Python prototypes run these checks in this folder: `python3 tools/catalogue.py check` (2 to 6), `python3 tools/check_shelves.py` (1 and 7, with the style rules) and `python3 tools/regen.py --check` (8). The other commands of the catalogue print the generated parts: `volumes`, `budgets`, `paths`, `graph`, `phases`, `coverage`, `order`, `table` and `yaml`. The tools read the sister catalogues from `MATH3_ROADMAP` and `PHYSICS3_ROADMAP`.

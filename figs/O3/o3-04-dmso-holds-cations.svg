@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure o3-04-dmso-holds-cations from figs/O3/o3-04-dmso-holds-cations.py, function two_ions; fig:sup-dmso-cations -->
-<metadata id="m3-figure">{"name": "o3-04-dmso-holds-cations", "source": "figs/O3/o3-04-dmso-holds-cations.py", "function": "two_ions", "labels": ["fig:sup-dmso-cations"], "sha256": "36f7bfe02d2eaa3a236fd75143b028f003199c496da34a77b50984b9692a8df8", "kind": "molecule-3d", "alt": "Two pictures of balls and sticks. On the left four molecules of dimethyl sulfoxide turn their oxygen atoms to a sodium ion and stand near. On the right three molecules stand around a chloride ion with their methyl groups toward it and their oxygen atoms turned away."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-dmso-holds-cations", "source": "figs/O3/o3-04-dmso-holds-cations.py", "function": "two_ions", "labels": ["fig:sup-dmso-cations"], "sha256": "3334844d90920f07f537cac5ae5357c83a53274466442d4430a83e2e17dd988f", "kind": "molecule-3d", "alt": "Two pictures of balls and sticks. On the left four molecules of dimethyl sulfoxide turn their oxygen atoms to a sodium ion and stand near. On the right three molecules stand around a chloride ion with their methyl groups toward it and their oxygen atoms turned away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-13-first-day from figs/A3/a3-13-machine.py, function doors; fig:vad-first-day -->
-<metadata id="m3-figure">{"name": "a3-13-first-day", "source": "figs/A3/a3-13-machine.py", "function": "doors", "labels": ["fig:vad-first-day"], "sha256": "00ee427367ba3eab660972f6f791edee02c9ad5243f64f926a05edd502e613d5", "kind": "drawing", "alt": "A box with a machine at the left, and three doors to its right, one after the other. Over the doors stand three questions: is it here, does it run, does it do our work. Under them stand the names installation, operation and performance qualification, and an example for each."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-first-day", "source": "figs/A3/a3-13-machine.py", "function": "doors", "labels": ["fig:vad-first-day"], "sha256": "e6ff731e919b292f37791fb924479fec809dd6c0fa96647187846de1290788bc", "kind": "drawing", "alt": "A box with a machine at the left, and three doors to its right, one after the other. Over the doors stand three questions: is it here, does it run, does it do our work. Under them stand the names installation, operation and performance qualification, and an example for each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

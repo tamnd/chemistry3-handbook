@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o3-07-price-of-a-parameter from figs/O3/o3-07-price-of-a-parameter.py, function price; fig:ham-price -->
-<metadata id="m3-figure">{"name": "o3-07-price-of-a-parameter", "source": "figs/O3/o3-07-price-of-a-parameter.py", "function": "price", "labels": ["fig:ham-price"], "sha256": "411d59ed11e7b358f7d055819c62b3769837ad95cdabaf9a1c02f9d0d8634b96", "kind": "graph", "alt": "A graph of R squared against the number of random lists from 1 to 8. The mean of 2,000 games climbs in equal steps of one eighth, from 0.125 with one list to 1 with eight. A bar at each point shows where the middle half of the games lies."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-price-of-a-parameter", "source": "figs/O3/o3-07-price-of-a-parameter.py", "function": "price", "labels": ["fig:ham-price"], "sha256": "9b104c935b6f707cb5a82df0502d32e59cecdb5339b5d31cdae3d11b69b156a9", "kind": "graph", "alt": "A graph of R squared against the number of random lists from 1 to 8. The mean of 2,000 games climbs in equal steps of one eighth, from 0.125 with one list to 1 with eight. A bar at each point shows where the middle half of the games lies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

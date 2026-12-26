@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-01-value-against-light from figs/A3/a3-01-value-against-light.py, function curve; fig:ins-value-light -->
-<metadata id="m3-figure">{"name": "a3-01-value-against-light", "source": "figs/A3/a3-01-value-against-light.py", "function": "curve", "labels": ["fig:ins-value-light"], "sha256": "b90c0b867b5e178ff978b62ba626bdadd24a260ebb47c06490dfb74765a8c771", "kind": "graph", "alt": "A curve that rises steeply and then bends to the right, above a dashed straight line. Across: the share of light in percent. Up: the value from 0 to 255. Two points are marked: 22 percent has the value 128, and 50 percent has 188."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-value-against-light", "source": "figs/A3/a3-01-value-against-light.py", "function": "curve", "labels": ["fig:ins-value-light"], "sha256": "98edd74027d636abcc02333630bf8ded9c4add272d5ef8fa3bff7f4b793b0521", "kind": "graph", "alt": "A curve that rises steeply and then bends to the right, above a dashed straight line. Across: the share of light in percent. Up: the value from 0 to 255. Two points are marked: 22 percent has the value 128, and 50 percent has 188."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

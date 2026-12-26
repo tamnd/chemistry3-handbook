@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure m1-12-summary-three-openings from figs/M1/m1-12-summary-three-openings.py, function f; fig:rop-summary -->
-<metadata id="m3-figure">{"name": "m1-12-summary-three-openings", "source": "figs/M1/m1-12-summary-three-openings.py", "function": "f", "labels": ["fig:rop-summary"], "sha256": "12531b57dca32120ec15c064d44cda2df3ce96ae69b4b6ac084f0ce6b0726f7b", "kind": "structure", "alt": "Three panels. Caprolactam opens at the bond between the C=O carbon and the nitrogen atom and gives nylon 6. L-Lactide opens at the bond between the C=O carbon and an oxygen atom of the ring and gives polylactide. Cyclooctene opens at the double bond and gives a chain that keeps a double bond in each unit."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-summary-three-openings", "source": "figs/M1/m1-12-summary-three-openings.py", "function": "f", "labels": ["fig:rop-summary"], "sha256": "3e2b38b5fadb8bcc2092593f73a0bcecaf01708005dcead4db31f54893313637", "kind": "structure", "alt": "Three panels. Caprolactam opens at the bond between the C=O carbon and the nitrogen atom and gives nylon 6. L-Lactide opens at the bond between the C=O carbon and an oxygen atom of the ring and gives polylactide. Cyclooctene opens at the double bond and gives a chain that keeps a double bond in each unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

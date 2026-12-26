@@ -189,7 +189,7 @@ Và trong trường hợp thành công cũng đừng nói quá. Một *lăng tr�
 1. Ảnh trong gương làm ánh sáng quay cùng một góc về phía kia.
 2. $0{,}60 \times 100 - 0{,}40 \times 100 = +20$. Cũng có thể nói: 40 phần trăm Λ bù cho 40 phần trăm Δ, và còn thừa 20 phần trăm Λ.
 3. Gọi $x$ là phần của Λ. Khi đó $100x - 100(1 - x) = -30$, vậy $200x = 70$ và $x = 0{,}35$.
-4. Trong tinh thể này, có một ion Λ thì có một ion Δ. Dung dịch chứa hai tay với phần bằng nhau, và góc bằng không.
+4. Trong tinh thể này, có một ion Λ thì có một ion Δ. Dung dịch chứa hai tay với phần bằng nhau, và góc bằng 0.
 :::
 
 ## Cho một buổi tối dài

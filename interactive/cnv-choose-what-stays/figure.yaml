@@ -1,0 +1,46 @@
+# T2, chapter 5. A tank of the same shape, k times as long, in fully turbulent flow: power for each litre as n^3 k^2, tip as n k, Re as n k^2,
+# mixing time as 1/n (function grow in figs/T2/_t2_05.py). The still picture is figs/T2/t2-05-choose-what-stays.py.
+inputs:
+  - key: keep
+    label: {en: "What stays: 0 = power per litre, 1 = speed of the tip, 2 = Reynolds number, 3 = mixing time", vi: "Giữ nguyên: 0 = công suất mỗi lít, 1 = tốc độ đầu cánh, 2 = số Reynolds, 3 = thời gian trộn"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: size
+    label: {en: "How many times as long", vi: "Dài gấp mấy lần"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 10
+readout:
+  - key: litres
+    label: {en: "Volume, against the small tank", vi: "Thể tích, so với bình nhỏ"}
+    digits: 0
+  - key: turns
+    label: {en: "Turns in a second, against the small tank", vi: "Số vòng mỗi giây, so với bình nhỏ"}
+    digits: 3
+say:
+  power:
+    en: "The same power for each litre. The mixing gets slower, but the motor stays payable."
+    vi: "Cùng công suất cho mỗi lít. Trộn chậm hơn, nhưng động cơ vẫn trả nổi."
+  tip:
+    en: "The same speed of the tip. It is gentle for cells, and the large tank mixes slowly."
+    vi: "Cùng tốc độ đầu cánh. Êm cho tế bào, và bình lớn trộn chậm."
+  number:
+    en: "The same Reynolds number. The blades hardly turn, and nobody mixes a large tank in this way."
+    vi: "Cùng số Reynolds. Cánh gần như không quay, và không ai trộn bình lớn theo cách này."
+  time:
+    en: "The same mixing time. The power for each litre grows with the square of the length."
+    vi: "Cùng thời gian trộn. Công suất mỗi lít tăng theo bình phương của chiều dài."
+checks:
+  - in: {keep: 0, size: 10}
+    out: {litres: 1000, power: 1, tip: 2.15443469, number: 21.5443469, time: 4.641588834, turns: 0.215443469, say: power}
+  - in: {keep: 0, size: 3}
+    out: {litres: 27, power: 1, tip: 1.44224957, number: 4.326748711, time: 2.080083823, turns: 0.4807498568, say: power}
+  - in: {keep: 1, size: 10}
+    out: {litres: 1000, power: 0.1, tip: 1, number: 10, time: 10, turns: 0.1, say: tip}
+  - in: {keep: 2, size: 10}
+    out: {litres: 1000, power: 0.0001, tip: 0.1, number: 1, time: 100, turns: 0.01, say: number}
+  - in: {keep: 3, size: 10}
+    out: {litres: 1000, power: 100, tip: 10, number: 100, time: 1, turns: 1, say: time}

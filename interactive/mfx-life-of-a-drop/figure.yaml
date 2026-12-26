@@ -1,0 +1,51 @@
+# T2, chapter 4. The life of a drop is d^2/b, with b at the temperature at which the heat from the air pays for the vapour (figs/T2/_t2_04.py).
+# Still air of 20 °C. The slider `tens` is the power of ten of the first width in metres. The still picture is figs/T2/t2-04-life-of-a-drop.py.
+inputs:
+  - key: tens
+    label: {en: "First width, as a power of ten of a metre", vi: "Bề rộng lúc đầu, theo lũy thừa mười của mét"}
+    min: -5
+    max: -2.5
+    step: 0.05
+    start: -3
+  - key: moist
+    label: {en: "Moisture of the air in percent", vi: "Độ ẩm của không khí, phần trăm"}
+    min: 0
+    max: 95
+    step: 5
+    start: 50
+readout:
+  - key: width
+    label: {en: "First width in millimetres", vi: "Bề rộng lúc đầu, tính bằng milimét"}
+    digits: 3
+  - key: life
+    label: {en: "Life in seconds", vi: "Đời sống, tính bằng giây"}
+    digits: 1
+  - key: temp
+    label: {en: "The drop cools to, in °C", vi: "Giọt lạnh tới, °C"}
+    digits: 1
+say:
+  blink:
+    en: "Gone in less than a second."
+    vi: "Biến mất trong chưa đầy một giây."
+  fall:
+    en: "Gone in less than a minute. A drop like this can vanish on its way to the floor."
+    vi: "Biến mất trong chưa đầy một phút. Giọt như thế có thể biến mất trước khi chạm sàn."
+  wait:
+    en: "Minutes to two hours. You can watch it shrink."
+    vi: "Từ vài phút đến hai giờ. Bạn có thể nhìn nó nhỏ dần."
+  long:
+    en: "More than two hours. Ten times the width is a hundred times the life."
+    vi: "Hơn hai giờ. Rộng gấp mười thì sống lâu gấp một trăm."
+checks:
+  - in: {tens: -3, moist: 50}
+    out: {width: 1, life: 1788.17449218, temp: 13.2946217719, say: wait}
+  - in: {tens: -5, moist: 0}
+    out: {width: 0.01, life: 0.0781890343702, temp: 4.66487480684, say: blink}
+  - in: {tens: -4, moist: 50}
+    out: {width: 0.1, life: 17.8817449218, temp: 13.2946217719, say: fall}
+  - in: {tens: -5, moist: 50}
+    out: {width: 0.01, life: 0.178817449218, temp: 13.2946217719, say: blink}
+  - in: {tens: -2.5, moist: 95}
+    out: {width: 3.16227766017, life: 198379.046849, temp: 19.3955820184, say: long}
+  - in: {tens: -3, moist: 90}
+    out: {width: 1, life: 9812.12859928, temp: 18.7780035507, say: long}

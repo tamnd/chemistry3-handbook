@@ -1,7 +1,7 @@
 ---
 title: Bảng số của năm 1913
 source: content/B1-biochemistry/08-michaelis-menten-kinetics/02-the-table-of-1913.md
-source_hash: ba27ea97
+source_hash: ff8a698a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Mười hai cái túi, lúc sớm và lúc muộn trong cùng một lần đo (t
 Michaelis và Menten đo cả chuyện này. Họ cho glucose hoặc fructose vào ống ngay từ đầu và xem phản ứng chậm đi bao nhiêu. Hai sản phẩm chiếm chỗ với các hằng số 91 và 58,8 mmol/L [@johnson2011]. Ở đây số lớn nghĩa là khách ngồi không chặt: cần khoảng chừng ấy để lấp một nửa số túi mà nếu không có nó thì sẽ trống. Và vì hai thứ luôn ra với lượng $P$ bằng nhau, một con số là đủ cho cả hai:
 $$ a = \frac{1}{\qty{58.8}{mmol/L}} + \frac{1}{\qty{91}{mmol/L}} = \qty{0.0280}{L/mmol}. $$
 
-::: derivation der:mmk-with-products (Định luật có phanh) {lean="none: một phép đếm chỗ, như trong @der:mmk-law"}
+::: derivation der:mmk-with-products (Định luật có phanh)
 Bây giờ một cái túi hoặc trống, hoặc chứa S, hoặc bị một sản phẩm chiếm. Gọi phần trống là $e$. Phần chứa S là $e[\mathrm{S}]/K_\mathrm{M}$, như trước. Phần chứa một sản phẩm là $e\,a[\mathrm{P}]$. Ba phần cộng lại bằng một:
 $$ e\left(1 + \frac{[\mathrm{S}]}{K_\mathrm{M}} + a[\mathrm{P}]\right) = 1. $$
 Tốc độ là $r_\mathrm{max}$ nhân với phần chứa S. Nhân cả tử lẫn mẫu với $K_\mathrm{M}$:
@@ -93,7 +93,7 @@ Hãy đọc nó: tốc độ cao nhất vẫn thế, còn $K_\mathrm{M}$ *có v�
 Hai lần đo khi có và khi không có cái phanh của sản phẩm, tính với cùng hai con số. Trong dung dịch loãng cũng như trong dung dịch đặc hơn, cái phanh lộ ra muộn. Hãy bật rồi tắt nó và nhìn mười phút đầu, ở đó gần như chẳng có gì xảy ra.
 :::
 
-::: derivation der:mmk-integrated (Công thức cho cả một lần đo) {lean="none: một tích phân một biến, làm ngay tại đây và được một chương trình kiểm tra bằng những bước nhỏ"}
+::: derivation der:mmk-integrated (Công thức cho cả một lần đo)
 Đặt $[\mathrm{S}] = [\mathrm{S}]_0 - P$ vào @eq:mmk-with-products rồi nghịch đảo. Thời gian cho một bước nhỏ $\mathrm{d}P$ là
 $$ r_\mathrm{max}\,\mathrm{d}t = \left(1 + K_\mathrm{M}\,\frac{1 + aP}{[\mathrm{S}]_0 - P}\right)\mathrm{d}P. $$
 Tách phân số ra. Vì $1 + aP = (1 + a[\mathrm{S}]_0) - a([\mathrm{S}]_0 - P)$, nó bằng
@@ -101,6 +101,10 @@ $$ \frac{1 + aP}{[\mathrm{S}]_0 - P} = \frac{1 + a[\mathrm{S}]_0}{[\mathrm{S}]_0
 Bây giờ mỗi phần đều cộng được từ không đến $P$:
 $$ r_\mathrm{max}\,t = P\,(1 - K_\mathrm{M}a) + K_\mathrm{M}\,(1 + a[\mathrm{S}]_0)\ln\frac{[\mathrm{S}]_0}{[\mathrm{S}]_0 - P}. $$ {#eq:mmk-integrated}
 Với $a = 0$, đây lại là @eq:mmk-integrated-simple, và phải như thế mới đúng.
+:::
+
+::: lean der:mmk-integrated
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng mỗi lần đo bắt đầu không có sản phẩm và đi theo @eq:mmk-with-products đều tuân theo công thức này, chừng nào còn cơ chất. Ở mỗi thời điểm chỉ có một lượng sản phẩm khớp với công thức. Nó cũng kiểm tra ba phần trong @der:mmk-with-products. Việc sản phẩm ngồi vào cùng một túi, và việc $a$ và $K_\mathrm{M}$ giữ nguyên trong lúc đo, thì đưa vào làm giả thiết.
 :::
 
 ::: example ex:mmk-one-row (Tính tay cho một mẫu)

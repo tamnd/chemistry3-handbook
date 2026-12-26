@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-02-cell-that-is-cut-off from figs/B2/b2-02-flow.py, function cut; fig:fre-cut-off -->
-<metadata id="m3-figure">{"name": "b2-02-cell-that-is-cut-off", "source": "figs/B2/b2-02-flow.py", "function": "cut", "labels": ["fig:fre-cut-off"], "sha256": "1e12736b12ab2000f659679f438cbe7907f36e288d38601d6d849c60b658f2f9", "kind": "graph", "alt": "Two plots under each other against the time from minus 5 to 20 minutes. Above: A 0.55, B 0.13 and C 0.10 millimoles per litre stand still until time 0, then A falls to 0.22, B to 0.11 and C rises to 0.44. Below: the two values of delta G stand at minus 2.0 and minus 4.2 kilojoules per mole and go to zero after the cut."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-cell-that-is-cut-off", "source": "figs/B2/b2-02-flow.py", "function": "cut", "labels": ["fig:fre-cut-off"], "sha256": "a651181dec89b1f832bafb2b20f5c01d9f2a1c1e1789ca720855ff1dba844c3f", "kind": "graph", "alt": "Two plots under each other against the time from minus 5 to 20 minutes. Above: A 0.55, B 0.13 and C 0.10 millimoles per litre stand still until time 0, then A falls to 0.22, B to 0.11 and C rises to 0.44. Below: the two values of delta G stand at minus 2.0 and minus 4.2 kilojoules per mole and go to zero after the cut."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,29 @@
+code: T3
+title: Green Chemistry
+description: >-
+  Beside each thing that a factory makes stands a second heap, and nobody puts a price on it. This volume draws that heap and weighs it. You count which atoms of a reaction reach the product, how much solvent is lost, how much heat a drying step eats, and how long a molecule stays in a river. You ask what a catalyst saves and what it costs, whether carbon from a field is better than carbon from a well, and how many alarms of a good test are false. Then you draw a line round a whole life, from the well to the bin, and you find out that a cotton bag, a paper cup and a medicine can win or lose with the place of the line. The volume makes nothing: each synthesis in it is an account and never a recipe. At the end you read a claim on a pack, you know which number is missing, and you can say with this line and this unit A needs less than B, and what would turn it over.
+slug: green-chemistry
+level: undergraduate
+year: 3
+budget: 380                      # the number of the catalogue; the plan counts 504 and gets a new number from the built Chapters 3 and 10 (plan, Section 2.3)
+prerequisites: [O2, P3, E2]
+math3: []
+phys3: []
+cas: [21, 60]
+units: SI
+lean_lib: T3
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-went-wrong
+  - 02-hazard-and-exposure
+  - 03-counting-atoms
+  - 04-solvents
+  - 05-catalysts-before-reagents
+  - 06-energy
+  - 07-carbon-that-grows
+  - 08-designed-to-disappear
+  - 09-designed-to-be-less-toxic
+  - 10-life-cycle-assessment
+  - 11-a-fair-comparison
+  - 12-greenwash-and-rules

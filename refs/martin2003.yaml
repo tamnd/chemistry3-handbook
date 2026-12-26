@@ -1,0 +1,13 @@
+key: martin2003
+type: article
+authors: [J. Martin, J. Mitchell, T. Newell]
+title: "Development of a concept inventory for fluid mechanics"
+journal: "33rd Annual Frontiers in Education, 2003"
+volume: 1
+year: 2003
+pages: "T3D_23-T3D_28"
+doi: 10.1109/fie.2003.1263340
+open: false
+note: Only the title was read, in the record of Crossref, so no sentence rests on it.
+uses:
+  T2/02: "Named as a test on ideas about flow that was not opened."

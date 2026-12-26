@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-05-answer-find-p from figs/M1/m1-05-answer-find-p.py, function answer; fig:flr-answer-find-p -->
-<metadata id="m3-figure">{"name": "m1-05-answer-find-p", "source": "figs/M1/m1-05-answer-find-p.py", "function": "answer", "labels": ["fig:flr-answer-find-p"], "sha256": "ad6cb124d16398d597c9d00bf3f5855864bd941cbd4bb9ee0f3bd9eba3c9bcae", "kind": "graph", "alt": "The line of the problem. Two dots stand on it, at 4 percent and one unit, and at 0.4 percent and 57 units. A step of 56 units to the right and a factor of ten down joins them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-answer-find-p", "source": "figs/M1/m1-05-answer-find-p.py", "function": "answer", "labels": ["fig:flr-answer-find-p"], "sha256": "4a35148caf45240ea6785f2e7f3bfb5d75fa92c28be3658a29cdba078b3d358d", "kind": "graph", "alt": "The line of the problem. Two dots stand on it, at 4 percent and one unit, and at 0.4 percent and 57 units. A step of 56 units to the right and a factor of ten down joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

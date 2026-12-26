@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-02-more-carbon-holds-more from figs/E2/e2-02-ladders.py, function carbon; fig:mvl-more-carbon -->
-<metadata id="m3-figure">{"name": "e2-02-more-carbon-holds-more", "source": "figs/E2/e2-02-ladders.py", "function": "carbon", "labels": ["fig:mvl-more-carbon"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "alt": "Kd against the share of organic carbon, both in powers of ten. Two straight lines that rise side by side. The line of DDT goes from 151 at 0.1 percent to 45,000 at 30 percent, the line of benzene from 0.07 to 21. Marks show a sand, a field and a peat."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-more-carbon-holds-more", "source": "figs/E2/e2-02-ladders.py", "function": "carbon", "labels": ["fig:mvl-more-carbon"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "alt": "Kd against the share of organic carbon, both in powers of ten. Two straight lines that rise side by side. The line of DDT goes from 151 at 0.1 percent to 45,000 at 30 percent, the line of benzene from 0.07 to 21. Marks show a sand, a field and a peat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

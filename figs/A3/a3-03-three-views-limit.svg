@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-three-views-limit from figs/A3/a3-03-blanks.py, function views; fig:det-three-views -->
-<metadata id="m3-figure">{"name": "a3-03-three-views-limit", "source": "figs/A3/a3-03-blanks.py", "function": "views", "labels": ["fig:det-three-views"], "sha256": "2344ebe2e4ff71b71da9a5af010f792f30d6e03d10e360063cdd363cc1e5cc83", "kind": "three-views", "alt": "Three panels. Seen: a row of three cups of water, all of which look the same, with the words: which one? Particles: many small grey rings, the water, and among them three full blue dots, the trace. Symbols: two bell curves that overlap for the most part, a grey one called nothing and a blue one called a little."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-three-views-limit", "source": "figs/A3/a3-03-blanks.py", "function": "views", "labels": ["fig:det-three-views"], "sha256": "ebd699a3242a5c9fc1d0bc27061acc9b3d6e0581fd40b8cbb1410d2a27392e08", "kind": "three-views", "alt": "Three panels. Seen: a row of three cups of water, all of which look the same, with the words: which one? Particles: many small grey rings, the water, and among them three full blue dots, the trace. Symbols: two bell curves that overlap for the most part, a grey one called nothing and a blue one called a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

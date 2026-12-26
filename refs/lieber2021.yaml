@@ -1,0 +1,15 @@
+key: lieber2021
+type: article
+authors: [Christian Lieber, Stefanos Melekidis, Rainer Koch, Hans-Jörg Bauer]
+title: "Insights into the evaporation characteristics of saliva droplets and aerosols: Levitation experiments and numerical modeling"
+journal: Journal of Aerosol Science
+volume: 154
+year: 2021
+pages: "105760"
+doi: 10.1016/j.jaerosci.2021.105760
+url: https://doi.org/10.1016/j.jaerosci.2021.105760
+accessed: 2026-12-26
+open: true
+note: "Read in part: drops of saliva dry to about 20 percent of their first diameter, at 20 to 29 °C and a relative humidity from 6 to 65 percent."
+uses:
+  T2/04: "What stays of a small drop when its water is gone."

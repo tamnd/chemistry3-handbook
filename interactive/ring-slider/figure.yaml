@@ -30,7 +30,7 @@ readout:
 say:
   pure:
     en: "The density of pure gold. Tungsten has it too."
-    vi: "Đây là khối lượng riêng của vàng nguyên chất. Tungsten cũng có số ấy."
+    vi: "Đây là khối lượng riêng của vàng tinh khiết. Tungsten cũng có số ấy."
   none:
     en: "No gold is in this ring."
     vi: "Chiếc nhẫn này không có vàng."

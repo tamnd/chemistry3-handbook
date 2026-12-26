@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-12-three-fronts from figs/E2/e2-12-graphs.py, function fronts; fig:wst-three-fronts -->
-<metadata id="m3-figure">{"name": "e2-12-three-fronts", "source": "figs/E2/e2-12-graphs.py", "function": "fronts", "labels": ["fig:wst-three-fronts"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Concentration against distance from the leak after one year, from 0 to 80 metres. The curve of the salt falls from one to zero around 53 metres, the one of the solvent around 33 metres, and DDT stays as a thin line at zero."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-three-fronts", "source": "figs/E2/e2-12-graphs.py", "function": "fronts", "labels": ["fig:wst-three-fronts"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Concentration against distance from the leak after one year, from 0 to 80 metres. The curve of the salt falls from one to zero around 53 metres, the one of the solvent around 33 metres, and DDT stays as a thin line at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

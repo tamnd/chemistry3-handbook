@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure o1-07-profile-with-names from figs/O1/o1-07-profile-with-names.py, function names; fig:hil-profile-with-names -->
-<metadata id="m3-figure">{"name": "o1-07-profile-with-names", "source": "figs/O1/o1-07-profile-with-names.py", "function": "names", "labels": ["fig:hil-profile-with-names"], "sha256": "534e781970e58f9c761f7048c7f6611bb00a468d1c7015b0aa997547898fab4d", "kind": "energy-profile", "alt": "A profile from a valley at 0 over a pass at 43 to a valley at 21 kilojoule per mole. Three arrows: the height from the start, 43 up, the drop or rise from start to end, 21 up, and the height from the end, 22 up."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-profile-with-names", "source": "figs/O1/o1-07-profile-with-names.py", "function": "names", "labels": ["fig:hil-profile-with-names"], "sha256": "a94ac18a4d332877e27848edc1bc5cefbd2beba702039a62c427234415933b76", "kind": "energy-profile", "alt": "A profile from a valley at 0 over a pass at 43 to a valley at 21 kilojoule per mole. Three arrows: the height from the start, 43 up, the drop or rise from start to end, 21 up, and the height from the end, 22 up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediaviscosity2026
+type: web
+title: "Viscosity"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Viscosity
+accessed: 2026-12-26
+open: true
+note: "Read in part: the viscosity of air at 25 °C and 1 bar, 18.5 µPa s. The page names no source for this number."
+uses:
+  T2/04: "The viscosity of air, for the fall of a small drop."

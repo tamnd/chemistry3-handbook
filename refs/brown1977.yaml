@@ -1,0 +1,11 @@
+key: brown1977
+type: book
+authors: [Herbert C. Brown]
+title: "The Nonclassical Ion Problem"
+publisher: Plenum Press
+year: 1977
+doi: 10.1007/978-1-4613-4118-5
+open: false
+note: "Not read. With comments by Paul von Ragué Schleyer."
+uses:
+  O3/14: "Named in the history."

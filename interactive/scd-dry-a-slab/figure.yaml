@@ -1,0 +1,51 @@
+# T2, chapter 11. The water inside a slab that dries on one side. The time counts in clocks L^2/2D, and the wind is the resistance of the inside by that of the air.
+# A sum of 24 waves with the roots of b tan(b) = wind. The still picture is figs/T2/t2-11-dry-a-slab.py.
+inputs:
+  - key: time
+    label: {en: "Time, in clocks of the slab", vi: "Thời gian, tính bằng số đồng hồ của tấm"}
+    min: 0.02
+    max: 3
+    step: 0.02
+    start: 0.4
+  - key: wind
+    label: {en: "Wind: how much harder the inside is than the air", vi: "Gió: bên trong cản gấp mấy lần không khí"}
+    min: 0.1
+    max: 30
+    step: 0.1
+    start: 30
+readout:
+  - key: left
+    label: {en: "Left in the whole slab", vi: "Còn lại trong cả tấm"}
+    unit: "%"
+    digits: 1
+  - key: skin
+    label: {en: "Left at the skin", vi: "Còn lại ở mặt khô"}
+    unit: "%"
+    digits: 1
+  - key: closed
+    label: {en: "Left at the closed side", vi: "Còn lại ở mặt kín"}
+    unit: "%"
+    digits: 1
+say:
+  air:
+    en: "The skin is still wet. The air holds back, and more wind helps."
+    vi: "Mặt ngoài còn ướt. Không khí đang cản, thêm gió thì khô nhanh hơn."
+  inside:
+    en: "The skin is dry, and the water waits inside. More wind hardly helps."
+    vi: "Mặt ngoài đã khô, nước còn chờ ở bên trong. Thêm gió hầu như không giúp gì."
+  done:
+    en: "Nearly done. Less than 5 percent of the water that can leave is left."
+    vi: "Gần xong. Còn chưa tới 5 phần trăm lượng nước có thể ra."
+checks:
+  - in: {time: 0.4, wind: 30}
+    out: {left: 52.7685024992, skin: 4.15225361402, closed: 79.4499820256, say: inside}
+  - in: {time: 0.02, wind: 30}
+    out: {left: 91.4528711584, skin: 17.9001151181, closed: 99.9999999999, say: inside}
+  - in: {time: 0.4, wind: 0.1}
+    out: {left: 98.0653491738, skin: 95.1419854869, closed: 99.3998501592, say: air}
+  - in: {time: 3, wind: 30}
+    out: {left: 2.60919453165, skin: 0.200987026679, closed: 3.97150139283, say: done}
+  - in: {time: 1, wind: 1}
+    out: {left: 68.1104565447, skin: 50.4521927896, closed: 77.2526383424, say: air}
+  - in: {time: 3, wind: 0.1}
+    out: {left: 86.4725893484, skin: 83.6655810028, closed: 87.8829175468, say: air}

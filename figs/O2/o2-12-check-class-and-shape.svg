@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure o2-12-check-class-and-shape from figs/O2/o2-12-check-class-and-shape.py, function shapes; fig:amn-check-class -->
-<metadata id="m3-figure">{"name": "o2-12-check-class-and-shape", "source": "figs/O2/o2-12-check-class-and-shape.py", "function": "shapes", "labels": ["fig:amn-check-class"], "sha256": "c74b0de9fe896116767e99191447c0ec41bcc1b924d9d4e761ac96a3025cc8a5", "kind": "structure", "alt": "Five skeletal formulas with letters. A: a chain of four carbon atoms with NH2 at its end. B: a nitrogen atom with three chains of three. C: a chain of three on an NH group beside a C=O with a methyl group. D: a ring of six with NH and O at opposite places. E: NH2 on a carbon atom with three methyl groups."}</metadata>
+<metadata id="m3-figure">{"name": "o2-12-check-class-and-shape", "source": "figs/O2/o2-12-check-class-and-shape.py", "function": "shapes", "labels": ["fig:amn-check-class"], "sha256": "65c8fe6b1e721b7710bc14dc0362f730dbe25e67a6db301fd0ee70f57d0b21fb", "kind": "structure", "alt": "Five skeletal formulas with letters. A: a chain of four carbon atoms with NH2 at its end. B: a nitrogen atom with three chains of three. C: a chain of three on an NH group beside a C=O with a methyl group. D: a ring of six with NH and O at opposite places. E: NH2 on a carbon atom with three methyl groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

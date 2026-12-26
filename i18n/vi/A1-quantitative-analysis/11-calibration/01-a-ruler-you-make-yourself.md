@@ -1,7 +1,7 @@
 ---
 title: Một cái thước do bạn tự làm
 source: content/A1-quantitative-analysis/11-calibration/01-a-ruler-you-make-yourself.md
-source_hash: 74622fa6
+source_hash: 022b9abc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Có một sai số giống nhau ở cả hai cách, và đó là sai số tệ n
 
 ## Đặt các cốc ở đâu {#sec:cal-where}
 
-Tập F3 đã cho độ không đảm bảo đo của một giá trị đọc ngược (F3, @sec:fit-read-back). Với các chữ của chương này thì nó là
+Tập F3 đã cho độ không đảm bảo đo của một giá trị đọc ngược (@sec:fit-read-back). Với các chữ của chương này thì nó là
 $$ u(c) = \frac{s}{B}\sqrt{\frac{1}{M} + \frac{1}{N} + \frac{(c - \bar{c})^2}{S_{cc}}} . $$ {#eq:cal-read-back}
 Ở đây $N$ là số điểm trên đường thẳng, $M$ là số lần đo mẫu, $\bar{c}$ là nồng độ trung bình của các mẫu chuẩn, và $S_{cc} = \sum_i (c_i - \bar{c})^2$ nói các mẫu chuẩn trải ra rộng đến đâu. Bạn chọn ba trong số các đại lượng này trước khi làm cốc đầu tiên, và @fig:cal-place cho thấy lựa chọn của bạn làm gì.
 
@@ -93,7 +93,7 @@ Hai mẫu trên một đường thẳng. Mẫu nằm giữa các cốc thì an t
 
 Bạn làm gì với một mẫu quá đậm? Bạn pha loãng nó, với một hệ số mà bạn biết, cho đến khi nó nằm giữa các cốc. Rồi bạn nhân kết quả với hệ số ấy.
 
-Bao nhiêu cốc? Với một phương pháp mới, bản hướng dẫn cho dược phẩm đòi ít nhất năm nồng độ trải trên cả khoảng [@fdaq2r22024]. Nếu đường là thẳng thì hai cốc cũng đủ cho độ dốc, nhưng hai điểm thì lúc nào cũng nằm trên một đường thẳng. Mọi cốc ngoài hai cốc ấy có một việc duy nhất: cho đường thẳng một cơ hội để hỏng. Vậy hãy trải chúng đều ra khi bạn còn đang hỏi nó có thẳng không. Khi đã biết là thẳng, hãy đặt nhiều cốc hơn ở hai đầu (F3, @sec:fit-ends-hide).
+Bao nhiêu cốc? Với một phương pháp mới, bản hướng dẫn cho dược phẩm đòi ít nhất năm nồng độ trải trên cả khoảng [@fdaq2r22024]. Nếu đường là thẳng thì hai cốc cũng đủ cho độ dốc, nhưng hai điểm thì lúc nào cũng nằm trên một đường thẳng. Mọi cốc ngoài hai cốc ấy có một việc duy nhất: cho đường thẳng một cơ hội để hỏng. Vậy hãy trải chúng đều ra khi bạn còn đang hỏi nó có thẳng không. Khi đã biết là thẳng, hãy đặt nhiều cốc hơn ở hai đầu (@sec:fit-ends-hide).
 
 ::: check chk:cal-plans
 @fig:cal-check-plans cho thấy ba kế hoạch cho cùng một công việc. Mẫu sẽ có khoảng 6 mg/L, và chưa ai biết đường có thẳng hay không.

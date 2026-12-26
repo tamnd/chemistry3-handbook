@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-02-noise-against-count from figs/A3/a3-02-rain.py, function share; fig:noi-against-count -->
-<metadata id="m3-figure">{"name": "a3-02-noise-against-count", "source": "figs/A3/a3-02-rain.py", "function": "share", "labels": ["fig:noi-against-count"], "sha256": "8ea31e633951bf696bf4fbc2c7ce5ce7784b6c685b29698ef2e83aa5bed62c73", "kind": "graph", "alt": "The share of the trembling in percent, from 100 down to 0.01, against the count from 1 to 100 million, both axes in powers of ten. A straight line falls. Dots stand at 100 counts with 10 percent, at 10,000 with 1 percent and at a million with 0.1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-noise-against-count", "source": "figs/A3/a3-02-rain.py", "function": "share", "labels": ["fig:noi-against-count"], "sha256": "2829f68b8dccc999e0e70c3c4518f02e8c9fcaf230dd1b3e884f14ec17c9b5a8", "kind": "graph", "alt": "The share of the trembling in percent, from 100 down to 0.01, against the count from 1 to 100 million, both axes in powers of ten. A straight line falls. Dots stand at 100 counts with 10 percent, at 10,000 with 1 percent and at a million with 0.1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

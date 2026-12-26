@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-06-error-all-ends-first from figs/M1/m1-06-error-all-ends-first.py, function error_all_ends_first; fig:gel-error-all-ends-first -->
-<metadata id="m3-figure">{"name": "m1-06-error-all-ends-first", "source": "figs/M1/m1-06-error-all-ends-first.py", "function": "error_all_ends_first", "labels": ["fig:gel-error-all-ends-first"], "sha256": "9ca2d1c451866fa1e16b18efefc9f082ce4393cb3a102a53f2682b79c0697489", "kind": "graph", "alt": "Two graphs of the share of the mass in the net against the conversion. Left, crossed out: zero up to 100 percent, and then a step up. Right: zero up to 58 percent, and then a steep climb that is nearly at the top at 80 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-error-all-ends-first", "source": "figs/M1/m1-06-error-all-ends-first.py", "function": "error_all_ends_first", "labels": ["fig:gel-error-all-ends-first"], "sha256": "6d113184a7355df0c43c2d83734ec5c4b96f5b67ffa19515d738dda6c3c94701", "kind": "graph", "alt": "Two graphs of the share of the mass in the net against the conversion. Left, crossed out: zero up to 100 percent, and then a step up. Right: zero up to 58 percent, and then a steep climb that is nearly at the top at 80 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

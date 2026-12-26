@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure m1-12-pairs-change-partners from figs/M1/m1-12-pairs-change-partners.py, function f; fig:rop-pairs -->
-<metadata id="m3-figure">{"name": "m1-12-pairs-change-partners", "source": "figs/M1/m1-12-pairs-change-partners.py", "function": "f", "labels": ["fig:rop-pairs"], "sha256": "68aae64d102975d7fca2ea7f9f9c69c31abcd9de689ab2351151ef84c604b63b", "kind": "mechanism", "alt": "Left, two molecules with a double bond: one with two blue halves, one with two orange halves. An arrow in both directions. Right, two molecules, each with one blue and one orange half."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-pairs-change-partners", "source": "figs/M1/m1-12-pairs-change-partners.py", "function": "f", "labels": ["fig:rop-pairs"], "sha256": "8544a271c7b20618b27b57d0bce1417ffbdd6e5a219fe9ecd4834cc406d2e213", "kind": "mechanism", "alt": "Left, two molecules with a double bond: one with two blue halves, one with two orange halves. An arrow in both directions. Right, two molecules, each with one blue and one orange half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-05-check-warm-climate from figs/B1/b1-05-check-warm-climate.py, function draw; fig:fld-check-climate -->
-<metadata id="m3-figure">{"name": "b1-05-check-warm-climate", "source": "figs/B1/b1-05-check-warm-climate.py", "function": "draw", "labels": ["fig:fld-check-climate"], "sha256": "da4ec9523d8a240874ef183cac1b175304e8ae4b1258cb1d8d3ac3adfcf0335c", "kind": "graph", "sidecar": "601b86ca27ebe31baa5609c76835f49da3b695918bb30e8f3cc3d2c127ac7e5e", "alt": "Two melting curves against the temperature from 20 to 110 degrees Celsius. Curve a passes 50 percent at 50 degrees and has 97 percent at 60 degrees. Curve b passes 50 percent at 85 degrees and lies at zero at 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-check-warm-climate", "source": "figs/B1/b1-05-check-warm-climate.py", "function": "draw", "labels": ["fig:fld-check-climate"], "sha256": "da4ec9523d8a240874ef183cac1b175304e8ae4b1258cb1d8d3ac3adfcf0335c", "kind": "graph", "sidecar": "78f4eaf291cf6e27d6fc7e65b35a05a5821534769be9e1bb425ab15170f4afbf", "alt": "Two melting curves against the temperature from 20 to 110 degrees Celsius. Curve a passes 50 percent at 50 degrees and has 97 percent at 60 degrees. Curve b passes 50 percent at 85 degrees and lies at zero at 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

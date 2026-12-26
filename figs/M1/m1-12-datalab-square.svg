@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.65pt" height="213.67pt" viewBox="0 0 369.65 213.67">
 <!-- figure m1-12-datalab-square from figs/M1/m1-12-datalab-square.py, function f; fig:rop-lab -->
-<metadata id="m3-figure">{"name": "m1-12-datalab-square", "source": "figs/M1/m1-12-datalab-square.py", "function": "f", "labels": ["fig:rop-lab"], "sha256": "fe0209b05a25ded1281d42a4a83354d3f9f8fa98fe2d8c475ad6411185ae0b06", "kind": "graph", "alt": "Empty squared paper. The lower scale is the heat that the ring gives off, from 10 to 22 kilojoules for each mole. The scale at the side is the ceiling, from 0 to 180 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-datalab-square", "source": "figs/M1/m1-12-datalab-square.py", "function": "f", "labels": ["fig:rop-lab"], "sha256": "014a8be7cb95c2cef2ce2a9b33dcea7bcdedab2d24d03e90acc77dc9036f7bb7", "kind": "graph", "alt": "Empty squared paper. The lower scale is the heat that the ring gives off, from 10 to 22 kilojoules for each mole. The scale at the side is the ceiling, from 0 to 180 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

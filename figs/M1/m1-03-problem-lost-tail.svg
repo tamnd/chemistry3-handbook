@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.71pt" height="187.27pt" viewBox="0 0 369.71 187.27">
 <!-- figure m1-03-problem-lost-tail from figs/M1/m1-03-problem-lost-tail.py, function tail; fig:avg-problem-lost-tail -->
-<metadata id="m3-figure">{"name": "m1-03-problem-lost-tail", "source": "figs/M1/m1-03-problem-lost-tail.py", "function": "tail", "labels": ["fig:avg-problem-lost-tail"], "sha256": "79de0c56e517583654ff765eb8dc7cdc3e49861b9f2fb542efca5c264e835bff", "kind": "graph", "alt": "The hill of the measured curve on a logarithmic axis of the molar mass. The part to the right of 145,000 grams per mole is white with a dashed outline: these chains stayed in the filter. They are 6.3 percent of the mass."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-lost-tail", "source": "figs/M1/m1-03-problem-lost-tail.py", "function": "tail", "labels": ["fig:avg-problem-lost-tail"], "sha256": "2002755705463a862f45267d4242b4395e3f64293cfd866a9ca2a36c1d291050", "kind": "graph", "alt": "The hill of the measured curve on a logarithmic axis of the molar mass. The part to the right of 145,000 grams per mole is white with a dashed outline: these chains stayed in the filter. They are 6.3 percent of the mass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

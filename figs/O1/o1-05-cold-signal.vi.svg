@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-05-cold-signal from figs/O1/o1-05-cold-signal.py, function cold_signal; fig:trn-cold-signal -->
-<metadata id="m3-figure">{"name": "o1-05-cold-signal", "source": "figs/O1/o1-05-cold-signal.py", "function": "cold_signal", "labels": ["fig:trn-cold-signal"], "sha256": "b3ef69f6c6484d9ffbc16da5ebc3ccfe6fcc4ec8d23c32f91b125f5f1b6e90ad", "kind": "spectrum", "sidecar": "04c9d676a3c82e9f1d4ef571934015d698fd2e00ae8bbf391874dca2d5703ea5", "alt": "Two drawings of signals. In the warm there is one signal. In the cold there is one tall signal of area 164 and, to its right, a signal of area 1 that you see only in a part that is drawn fifty times higher."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-cold-signal", "source": "figs/O1/o1-05-cold-signal.py", "function": "cold_signal", "labels": ["fig:trn-cold-signal"], "sha256": "d6b87400bc05c265fa70f11b0e3659154cba641d88529dd43c26bb74226b8e4f", "kind": "spectrum", "sidecar": "04c9d676a3c82e9f1d4ef571934015d698fd2e00ae8bbf391874dca2d5703ea5", "alt": "Two drawings of signals. In the warm there is one signal. In the cold there is one tall signal of area 164 and, to its right, a signal of area 1 that you see only in a part that is drawn fifty times higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

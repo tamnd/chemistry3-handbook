@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-08-a-floor-in-place-of-a-ceiling from figs/M1/m1-08-a-floor-in-place-of-a-ceiling.py, function f; fig:cei-floor -->
-<metadata id="m3-figure">{"name": "m1-08-a-floor-in-place-of-a-ceiling", "source": "figs/M1/m1-08-a-floor-in-place-of-a-ceiling.py", "function": "f", "labels": ["fig:cei-floor"], "sha256": "6c46a2ce041eadd0effe5d31f2c693f54842eda30b84760978d895e32d63c69e", "kind": "graph", "alt": "Two graphs of the change of the Gibbs energy against temperature. Left, styrene: the line climbs from minus 42 and crosses zero at 400 degrees Celsius. Right, sulfur: the line falls from about 6 and crosses zero at 159 degrees. The area below zero is marked: chains grow there."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-a-floor-in-place-of-a-ceiling", "source": "figs/M1/m1-08-a-floor-in-place-of-a-ceiling.py", "function": "f", "labels": ["fig:cei-floor"], "sha256": "84b4b58fd0f364f3ae9dea2b56f09cba245891629c7f05e3be178659cc9547a0", "kind": "graph", "alt": "Two graphs of the change of the Gibbs energy against temperature. Left, styrene: the line climbs from minus 42 and crosses zero at 400 degrees Celsius. Right, sulfur: the line falls from about 6 and crosses zero at 159 degrees. The area below zero is marked: chains grow there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,3 +9,4 @@ open: true
 note: "The entropies of four liquids at 298.15 K, one page for each substance."
 uses:
   M1/08: "The entropy of four liquid monomers, and the heat capacity of liquid styrene."
+  M1/99: "The list of the data at the end of the volume."

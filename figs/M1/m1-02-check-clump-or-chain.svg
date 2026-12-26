@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.13pt" height="93.67pt" viewBox="0 0 375.13 93.67">
 <!-- figure m1-02-check-clump-or-chain from figs/M1/m1-02-check-clump-or-chain.py, function check; fig:gnt-check-clump -->
-<metadata id="m3-figure">{"name": "m1-02-check-clump-or-chain", "source": "figs/M1/m1-02-check-clump-or-chain.py", "function": "check", "labels": ["fig:gnt-check-clump"], "sha256": "63dea98ab7fc1008274e782a04282492e901f0fa3133e76eca8447948a2bc469", "kind": "story", "alt": "Four cards. 1: in another solvent the particles are ten times smaller. 2: the solution is thick. 3: all double bonds are gone and the particles are as large as before. 4: the substance makes no crystals."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-check-clump-or-chain", "source": "figs/M1/m1-02-check-clump-or-chain.py", "function": "check", "labels": ["fig:gnt-check-clump"], "sha256": "5eda1f365106681b46fe7f53dae730f092de4998f107484b1ecddd83932003a7", "kind": "story", "alt": "Four cards. 1: in another solvent the particles are ten times smaller. 2: the solution is thick. 3: all double bonds are gone and the particles are as large as before. 4: the substance makes no crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -7,3 +7,5 @@ url: https://medlineplus.gov/latexallergy.html
 accessed: 2026-12-23
 open: true
 note: Balloons are on the list of common things with latex. A reaction can start in minutes. A rash and asthma are possible, and in rare cases a severe reaction.
+uses:
+  M1/00: "Latex as an allergen, on the page with the kit and the rules."

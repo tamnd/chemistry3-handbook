@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="226.87pt" viewBox="0 0 374.36 226.87">
 <!-- figure b3-01-equal-pairs from figs/B3/b3-01-equal-pairs.py, function equal_pairs; fig:tfp-equal-pairs -->
-<metadata id="m3-figure">{"name": "b3-01-equal-pairs", "source": "figs/B3/b3-01-equal-pairs.py", "function": "equal_pairs", "labels": ["fig:tfp-equal-pairs"], "sha256": "7150914d32abdf24261931fe6cc0f3e40dc4cbc982be31b01f8b8d5d29509a9a", "kind": "graph", "alt": "A square graph with the share of A or G on the lower side and that of T or C on the other side. Eight points lie close to the line of equal shares: G and C of yeast, human, wheat and maize below 25 percent, A and T of maize, wheat, human and yeast above it. A dashed cross marks 25 and 25."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-equal-pairs", "source": "figs/B3/b3-01-equal-pairs.py", "function": "equal_pairs", "labels": ["fig:tfp-equal-pairs"], "sha256": "3e2c2d0274b3d101a443b7cc727c21e10a82331108aac28067fc74f3a7b96d2d", "kind": "graph", "alt": "A square graph with the share of A or G on the lower side and that of T or C on the other side. Eight points lie close to the line of equal shares: G and C of yeast, human, wheat and maize below 25 percent, A and T of maize, wheat, human and yeast above it. A dashed cross marks 25 and 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -263,43 +263,43 @@
 <use xlink:href="#glyph-0-9" x="115.22" y="156.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="147.662" y="95.961"/>
-<use xlink:href="#glyph-0-21" x="154.734" y="95.961"/>
-<use xlink:href="#glyph-0-22" x="158.824" y="95.961"/>
-<use xlink:href="#glyph-0-23" x="161.25" y="95.961"/>
-<use xlink:href="#glyph-0-6" x="165.045" y="95.961"/>
+<use xlink:href="#glyph-0-20" x="127.044" y="79.095"/>
+<use xlink:href="#glyph-0-21" x="134.116" y="79.095"/>
+<use xlink:href="#glyph-0-22" x="138.206" y="79.095"/>
+<use xlink:href="#glyph-0-23" x="140.632" y="79.095"/>
+<use xlink:href="#glyph-0-6" x="144.427" y="79.095"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="113.167" y="130.287"/>
-<use xlink:href="#glyph-0-21" x="120.238" y="130.287"/>
-<use xlink:href="#glyph-0-22" x="124.329" y="130.287"/>
-<use xlink:href="#glyph-0-23" x="126.754" y="130.287"/>
-<use xlink:href="#glyph-0-6" x="130.55" y="130.287"/>
+<use xlink:href="#glyph-0-20" x="76.883" y="117.213"/>
+<use xlink:href="#glyph-0-21" x="83.954" y="117.213"/>
+<use xlink:href="#glyph-0-22" x="88.045" y="117.213"/>
+<use xlink:href="#glyph-0-23" x="90.471" y="117.213"/>
+<use xlink:href="#glyph-0-6" x="94.266" y="117.213"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="114.67" y="83.764"/>
-<use xlink:href="#glyph-0-18" x="121.357" y="83.764"/>
-<use xlink:href="#glyph-0-6" x="126.172" y="83.764"/>
-<use xlink:href="#glyph-0-21" x="130.174" y="83.764"/>
-<use xlink:href="#glyph-0-10" x="134.264" y="83.764"/>
+<use xlink:href="#glyph-0-24" x="151.963" y="96.839"/>
+<use xlink:href="#glyph-0-18" x="158.65" y="96.839"/>
+<use xlink:href="#glyph-0-6" x="163.466" y="96.839"/>
+<use xlink:href="#glyph-0-21" x="167.467" y="96.839"/>
+<use xlink:href="#glyph-0-10" x="171.557" y="96.839"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="74.996" y="120.638"/>
-<use xlink:href="#glyph-0-18" x="81.682" y="120.638"/>
-<use xlink:href="#glyph-0-6" x="86.498" y="120.638"/>
-<use xlink:href="#glyph-0-21" x="90.499" y="120.638"/>
-<use xlink:href="#glyph-0-10" x="94.59" y="120.638"/>
+<use xlink:href="#glyph-0-24" x="112.289" y="133.711"/>
+<use xlink:href="#glyph-0-18" x="118.976" y="133.711"/>
+<use xlink:href="#glyph-0-6" x="123.791" y="133.711"/>
+<use xlink:href="#glyph-0-21" x="127.793" y="133.711"/>
+<use xlink:href="#glyph-0-10" x="131.883" y="133.711"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="186.46" y="42.704"/>
+<use xlink:href="#glyph-0-25" x="152.101" y="37.27"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="191.007" y="42.704"/>
+<use xlink:href="#glyph-0-6" x="156.649" y="37.27"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="194.999" y="42.704"/>
-<use xlink:href="#glyph-0-26" x="199.089" y="42.704"/>
-<use xlink:href="#glyph-0-10" x="202.58" y="42.704"/>
+<use xlink:href="#glyph-0-21" x="160.641" y="37.27"/>
+<use xlink:href="#glyph-0-26" x="164.731" y="37.27"/>
+<use xlink:href="#glyph-0-10" x="168.222" y="37.27"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-25" x="77.794" y="178.281"/>

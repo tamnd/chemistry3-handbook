@@ -10,7 +10,7 @@ You tap a glass, and an app on a telephone shows which tones are in the sound. T
 
 Write your forecast before you start: the peak moves by ______ Hz, and it gets ______ times as wide.
 
-::: lab lab:wid-ring-and-touch (Ring and touch) {kind=home kit=kitchen,pharmacy adult=true materials="paper 1 piece, safety-glasses 2 pieces"}
+::: lab lab:wid-ring-and-touch (Ring and touch) {kind=home kit=kitchen,pharmacy adult=true materials="drinking-glass 1 piece, paper 1 piece, safety-glasses 2 pieces"}
 
 You need a plain drinking glass with a thick wall, a wooden spoon, a towel, safety glasses, paper and a pencil. You also need a telephone with a free app that shows the spectrum of a sound. The app must have a scale in hertz, and it is best if it can hold the picture still. It needs the microphone and nothing else, so say no when it asks for more. The work takes half an hour.
 

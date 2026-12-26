@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.51pt" height="111.67pt" viewBox="0 0 287.51 111.67">
 <!-- figure m1-01-check-read-a-package from figs/M1/m1-01-check-read-a-package.py, function tray; fig:btl-check-read-a-package -->
-<metadata id="m3-figure">{"name": "m1-01-check-read-a-package", "source": "figs/M1/m1-01-check-read-a-package.py", "function": "tray", "labels": ["fig:btl-check-read-a-package"], "sha256": "a88794040c73db2f8d36bd915853ab4b9af74f903fb94eb02bb7c3c80d399962", "kind": "drawing", "alt": "The bottom of a tray with round corners and a rim. In its middle stands a triangle with the number 5 and the letters PP."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-check-read-a-package", "source": "figs/M1/m1-01-check-read-a-package.py", "function": "tray", "labels": ["fig:btl-check-read-a-package"], "sha256": "e93f008b0cc1f278b1431e26a0f7ed5cd5c23867fc193a95e324d58928a262ed", "kind": "drawing", "alt": "The bottom of a tray with round corners and a rim. In its middle stands a triangle with the number 5 and the letters PP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

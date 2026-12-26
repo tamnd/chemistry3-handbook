@@ -1,7 +1,7 @@
 ---
 title: Bốn điện tích, hai cách đứng
 source: content/I2-coordination-chemistry/04-the-crystal-field/04-four-charges-two-ways.md
-source_hash: f0028799
+source_hash: fe78ffac
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Vậy không cái nào nhắm trúng. Nhóm ba lệch 35,3° và nhóm hai lệc
 
 Nhỏ hơn bao nhiêu? Năm đám mây được dựng từ các bình phương như $x^2 - y^2$. Khả năng gặp electron ở một chỗ thì đi theo bình phương của biểu thức ấy, nên các luỹ thừa bậc bốn $x^4$, $y^4$ và $z^4$ xuất hiện. Ta chỉ cần có thế.
 
-::: derivation der:cfs-four-ninths (Từ sáu điện tích trên trục đến bốn điện tích ở đỉnh) {lean="none: một tổng trên vài hướng, tính bằng tay"}
+::: derivation der:cfs-four-ninths (Từ sáu điện tích trên trục đến bốn điện tích ở đỉnh)
 *Bước 1: mỗi hướng một con số.* Một điện tích đứng theo hướng $(x, y, z)$, tức là đường thẳng có độ dài 1 kẻ từ kim loại. Với hướng ấy, lấy
 $$q = x^4 + y^4 + z^4 - \tfrac{3}{5}.$$
 
@@ -47,6 +47,10 @@ $$q = x^4 + y^4 + z^4 - \tfrac{3}{5}.$$
 $$-\tfrac{16}{15} : \tfrac{12}{5} = -\tfrac{4}{9} = -\qty{0.444}{}.$$
 
 *Bước 6: cả khối lập phương.* Tám đỉnh cho gấp đôi, $-\tfrac89 = -0{,}889$.
+:::
+
+::: lean der:cfs-four-ninths
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra các phép cộng từ bước 3 đến bước 6: $\tfrac{12}{5}$, $-\tfrac{16}{15}$, và các tỉ số $-\tfrac49$ và $-\tfrac89$. Việc con số $q$ thay cho sức đẩy của một điện tích lên năm đám mây thì đưa vào làm giả thiết. Giá trị trung bình $\tfrac35$ của bước 2 cũng vậy.
 :::
 
 Còn một con đường thứ hai dẫn đến cùng những con số ấy, dài hơn và không cần mẹo: lấy từng đám mây trong năm cái, cộng lực đẩy của từng điện tích lên nó, rồi so sánh. Chúng tôi đã làm việc này bằng máy tính cho chương này. Kết quả là −0,444 và −0,889.
@@ -97,7 +101,7 @@ Bây giờ đến hình vuông. Hãy bắt đầu từ hình bát diện rồi c
 - Những đám mây nằm bẹt trong mặt phẳng vẫn có đủ bốn điện tích của mình. So với *trung bình* thì chúng đi lên.
 
 ::: figure fig:cfs-pull {fig=i2-04-pull-two-away width=1 interactive=pull-two-away}
-Năm mức khi hai điện tích đi xa dần theo z. Ở mép trái, cả sáu đứng ở khoảng cách 1. Trung bình được giữ ở số không. Cột "đã đi hẳn" là các giá trị cho hình vuông. Tính với điện tích điểm và một đám mây của nickel(II); đây là mô hình, không phải số đo.
+Năm mức khi hai điện tích đi xa dần theo z. Ở mép trái, cả sáu đứng ở khoảng cách 1. Trung bình được giữ ở số 0. Cột "đã đi hẳn" là các giá trị cho hình vuông. Tính với điện tích điểm và một đám mây của nickel(II); đây là mô hình, không phải số đo.
 :::
 
 Hai cái kệ đã thành bốn mức. Hãy theo cặp màu tím từ bên trái. Nó tách ra ngay lập tức, vì $\mathrm{d}_{z^2}$ và $\mathrm{d}_{x^2-y^2}$ chỉ bằng nhau chừng nào z còn giống x và y. Khi hai điện tích ở xa gấp 1,13 lần những cái kia thì $\mathrm{d}_{z^2}$ đã xuống thấp hơn $\mathrm{d}_{xy}$.
