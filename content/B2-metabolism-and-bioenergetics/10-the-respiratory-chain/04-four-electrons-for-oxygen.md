@@ -46,7 +46,7 @@ The books of this machine are
 
 $$ 4\,\text{cyt}\,c\,(\ce{Fe^2+}) + \ce{O2} + 8\,\ce{H+}_\text{inside} \longrightarrow 4\,\text{cyt}\,c\,(\ce{Fe^3+}) + 2\,\ce{H2O} + 4\,\ce{H+}_\text{outside} . $$ {#eq:rsp-four}
 
-Of the eight H⁺ from inside, four end in water and four go through the wall.
+Of the eight H⁺ from inside, four end in water and four go through the wall [@wikipediaoxidase2026].
 
 ## One electron too early {#sec:rsp-superoxide}
 

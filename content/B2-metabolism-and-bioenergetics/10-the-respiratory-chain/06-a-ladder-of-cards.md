@@ -32,7 +32,7 @@ The strip with its volts, some of the cards, and price tags that lie in the firs
 3. **Cut ten price tags,** each 1.8 cm wide. Write "1 charge" on each.
 4. **Shuffle the cards.** Turn them over one by one and lay each below its place on the strip.
 5. **Pick the road.** Which cards belong to the chain from NADH to water? Push the others down a little.
-6. **Pay.** Lay price tags side by side into each fall, from card to card. A tag must fit in completely. Write down how many fit.
+6. **Pay.** Lay price tags side by side into the first fall, from card to card. A tag must fit in completely. Write down how many fit. Take them out again, and do the same with the second and the third fall.
 7. **Break the chain.** Take the card Q away, and answer: who fills up, who runs empty, which foods come to a stop? Put Q back. Do the same with cytochrome *c*, then with NADH, then with water.
 8. **Put all away,** and count the cards and the tags.
 

@@ -46,12 +46,12 @@ At +0.25 V the exponent is 0, and the share is 1/2. At 61.5 mV more it is 1, and
 :::
 
 ::: remark rem:rsp-shares-caution (When shares mislead)
-The share follows from the real potential *and* from the carrier's own $E^{\circ\prime}$. So the shares need not fall evenly along the chain. If one carrier has an unusually high $E^{\circ\prime}$, it can be fuller than its neighbour in front. And if food comes in slowly, the first carrier can be emptier than the second one. In our own little program (@fig:rsp-oxygen-pulse) this happens as soon as we choke the food. In most tables the shares do fall towards oxygen, and then they give the order quickly. A careful person looks at the pulse as well.
+The share follows from the real potential *and* from the carrier's own $E^{\circ\prime}$. So the shares need not fall evenly along the chain. If one carrier has an unusually high $E^{\circ\prime}$, it can be fuller than its neighbour in front. In most tables the shares do fall towards oxygen, and then they give the order quickly. A careful person looks at the pulse as well.
 :::
 
 ## A pulse of oxygen {#sec:rsp-pulse}
 
-Now to the prediction at the start of the chapter. We have written a small program for it. It has four carriers in a row, each with room for one electron. An electron hops to the next carrier if that one is empty. The speeds are invented. We tried five other sets of speeds. The curves moved, and the order in which the carriers begin to fall stayed the same.
+Now to the prediction at the start of the chapter. We have written a small program for it. It has four carriers in a row, each with room for one electron. An electron hops to the next carrier if that one is empty. The speeds are invented. We tried six other sets of speeds. The curves moved, and the order in which the carriers begin to fall stayed the same.
 
 ::: figure fig:rsp-oxygen-pulse {fig=b2-10-oxygen-pulse width=1 interactive=oxygen-pulse}
 A model. Four carriers are loaded, and at time 0 a little oxygen comes in. Time is counted in mean hops. The grey area shows the oxygen that is left. On the site you choose the time and the amount of oxygen.

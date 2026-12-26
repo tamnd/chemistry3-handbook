@@ -40,7 +40,7 @@ Left, a carrier takes H⁺ on one side and gives it away on the other. Right, a 
 The arm of Complex I that stands in the matrix, as a thread through 3480 amino acids (6ZK9, from sheep). In it the flavin and the clusters. The numbers are the hops in Å, from edge to edge. The arm in the wall is not in this file.
 :::
 
-@fig:rsp-long-arm is measured, not invented [@kampjut2020]. From the flavin to the seventh cluster it is seven hops: 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2 Å. All of them are shorter than 14 Å. There is an eighth cluster on the other side of the flavin, 11.8 Å away, and it is not on the road.
+@fig:rsp-long-arm is measured, not invented [@kampjut2020]. From the flavin to the seventh cluster it is seven hops: 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2 Å. All of them are shorter than 14 Å, the limit for such a hop [@martinmatyushov2017]. There is an eighth cluster on the other side of the flavin, 11.8 Å away, and it is not on the road.
 
 And where is the worth of the fall set free? The clusters stand at about −250 mV, and only the last one stands at −150 mV. Then comes Q. So the large drop comes at the very end, when Q takes the electrons [@kampjut2022]. The pumping places lie in the wall, up to 200 Å away from there! Something must carry the push over this distance. Most groups think that the protein opens and closes, and that charges in a long row shift from one to the next. How this goes in detail is still debated.
 
