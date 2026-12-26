@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-08-straight-start-flat-end from figs/B1/b1-08-straight-start-flat-end.py, function draw; fig:mmk-two-ends -->
-<metadata id="m3-figure">{"name": "b1-08-straight-start-flat-end", "source": "figs/B1/b1-08-straight-start-flat-end.py", "function": "draw", "labels": ["fig:mmk-two-ends"], "sha256": "58af5742e1184531872562aba5fc5e7aac8beb9568f8cc7c35b59739e4fc9713", "kind": "graph", "sidecar": "32b1956a3b808d05697d8ee8e56dad1585f178f51a4074cc5074dd387bf63de7", "alt": "Rate against substrate. A slanted dashed line from zero and a level dashed line at the top cross above K M. The curve stays below both and passes K M at half of the height."}</metadata>
+<metadata id="m3-figure">{"name": "b1-08-straight-start-flat-end", "source": "figs/B1/b1-08-straight-start-flat-end.py", "function": "draw", "labels": ["fig:mmk-two-ends"], "sha256": "58af5742e1184531872562aba5fc5e7aac8beb9568f8cc7c35b59739e4fc9713", "kind": "graph", "sidecar": "8920c1b285c19d63fd82e1dd3b1ac805f702a155d656fcc201a64bf07697d740", "alt": "Rate against substrate. A slanted dashed line from zero and a level dashed line at the top cross above K M. The curve stays below both and passes K M at half of the height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

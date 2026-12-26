@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure m1-03-summary-two-averages from figs/M1/m1-03-summary-two-averages.py, function summary; fig:avg-summary -->
-<metadata id="m3-figure">{"name": "m1-03-summary-two-averages", "source": "figs/M1/m1-03-summary-two-averages.py", "function": "summary", "labels": ["fig:avg-summary"], "sha256": "4f7c5518028bf5c3db93f9e23bb26dcb5551818ce6e783b51a1acb6d0d381819", "kind": "drawing", "alt": "Two panels. Left the number average: each chain has one vote, the formula, the example of three chains with 20 kilograms per mole, measured by osmotic pressure, by counting ends and by the column, upset by tiny molecules. Right the mass average: each gram has one vote, 30 kilograms per mole, measured by scattered light and by the column, upset by giant molecules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-summary-two-averages", "source": "figs/M1/m1-03-summary-two-averages.py", "function": "summary", "labels": ["fig:avg-summary"], "sha256": "a922843035700bfe7b4ba1eded73ffdaf729a09c1ef4c494459058458f2e43f2", "kind": "drawing", "alt": "Two panels. Left the number average: each chain has one vote, the formula, the example of three chains with 20 kilograms per mole, measured by osmotic pressure, by counting ends and by the column, upset by tiny molecules. Right the mass average: each gram has one vote, 30 kilograms per mole, measured by scattered light and by the column, upset by giant molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

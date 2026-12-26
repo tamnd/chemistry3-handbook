@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m1-08-opening-zip-and-rope from figs/M1/m1-08-opening-zip-and-rope.py, function f; fig:cei-opening -->
-<metadata id="m3-figure">{"name": "m1-08-opening-zip-and-rope", "source": "figs/M1/m1-08-opening-zip-and-rope.py", "function": "f", "labels": ["fig:cei-opening"], "sha256": "f25f5441fe6e44fe87ae9e85072f8784d311b1c430058e16d6ef60058539d485", "kind": "drawing", "alt": "Two panels. Left: a zip whose slider has moved a part of the way; behind it single balls lie free. Right: a rope of strands that has torn at two places into three pieces of different length."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-opening-zip-and-rope", "source": "figs/M1/m1-08-opening-zip-and-rope.py", "function": "f", "labels": ["fig:cei-opening"], "sha256": "85c09b742f88eab811fb2ab383ca8774bae6c2dbf6720493090bd66556a0752d", "kind": "drawing", "alt": "Two panels. Left: a zip whose slider has moved a part of the way; behind it single balls lie free. Right: a rope of strands that has torn at two places into three pieces of different length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

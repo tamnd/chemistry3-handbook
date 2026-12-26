@@ -53,7 +53,7 @@ On this gel the rung of 50 kDa stands at 26.2 mm and the rung of 25 kDa at 34.8 
 
 *Solution.* The logarithms of the rungs are $\log_{10} 50 = 1.699$ and $\log_{10} 25 = 1.398$. The line falls by $0.301$ in $8.6$ mm, which is $0.035$ for each millimetre. Our band stands $7.8$ mm below the rung of 50 kDa. So
 
-$$ \log_{10} M = 1.699 - 7.8 \times 0.035 = 1.426, \qquad M = 10^{1.426} = 26.7 \ \text{kDa}. $$
+$$ \log_{10} M = \qty{1.699}{} - \qty{7.8}{} \times \qty{0.035}{} = \qty{1.426}{}, \qquad M = 10^{\qty{1.426}{}} = \qty{26.7}{} \ \text{kDa}. $$
 
 *Check.* The band stands a little above the rung of 25 kDa, so its mass must be a little more than 25 kDa. It is protein B, for which we have written 26.6 kDa. The last digit comes from the rounded distances.
 :::

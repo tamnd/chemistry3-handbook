@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi {#sec:dna-measure-question}
 
-Mục 1BNA là một danh sách vị trí của các nguyên tử. Từ hai nguyên tử của mỗi cặp, bạn có thể tìm ra bề rộng, độ cao của một bậc và góc xoay. Hãy đoán trước. Mười hai cặp có giống các bậc của một cầu thang tốt, bậc nào cũng xoay cùng một góc không? Tôi chờ đợi góc nhỏ nhất và góc lớn nhất chênh nhau ______ độ.
+Mục 1BNA là một danh sách vị trí của các nguyên tử. Từ hai nguyên tử của mỗi cặp, bạn có thể tìm ra bề rộng, độ cao của một bậc và góc xoay. Hãy đoán trước. Mười hai cặp có giống các bậc của một cầu thang tốt, bậc nào cũng xoay cùng một góc không? Tôi đoán góc nhỏ nhất và góc lớn nhất chênh nhau ______ độ.
 
 ::: lab lab:dna-b-dodecamer (Đo một cái vít) {kind=data data=B1/dodecamer}
 

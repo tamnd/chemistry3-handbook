@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Eight chapters of this volume are in Vietnamese so far, and nobody who teaches in Vietnamese has checked these words. Where the column says "none yet", nobody has fixed a word. What you do not find here is in the index, or it belongs to Volume F1 or F3.
+Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. All thirteen chapters of this volume are in Vietnamese, and nobody who teaches in Vietnamese has checked these words. What you do not find here is in the index, or it belongs to Volume F1 or F3.
 
 ## First programs {#sec:f5-words-first}
 
@@ -26,21 +26,21 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | false minimum | a valley that is not the lowest one | @def:cur-false-minimum | cực tiểu giả |
 | overfitting | a model that follows the noise too | @def:cur-overfitting | quá khớp |
 | bootstrap | an uncertainty from drawing your own runs again and again | @def:cur-bootstrap | bootstrap |
-| baseline | the signal that would be there without the peak | @def:pks-baseline | none yet |
-| perpendicular drop | a cut straight down from the valley between two peaks | @def:pks-perpendicular-drop | none yet |
-| peak asymmetry | the back half of a peak over its front half | @def:pks-asymmetry | none yet |
-| discrete Fourier transform | asks a row of readings how much of each turning is in it | @def:fou-dft | none yet |
-| interferogram | the light at the detector while a mirror moves | @def:fou-interferogram | none yet |
+| baseline | the signal that would be there without the peak | @def:pks-baseline | đường nền |
+| perpendicular drop | a cut straight down from the valley between two peaks | @def:pks-perpendicular-drop | đường hạ thẳng đứng |
+| peak asymmetry | the back half of a peak over its front half | @def:pks-asymmetry | độ bất đối xứng của pic |
+| discrete Fourier transform | asks a row of readings how much of each turning is in it | @def:fou-dft | biến đổi Fourier rời rạc |
+| interferogram | the light at the detector while a mirror moves | @def:fou-interferogram | giao thoa đồ |
 | aliasing | a fast wave that looks slow, because you look too seldom | @sec:fou-step | sự chồng phổ |
-| window function | weights that let a record end softly | @sec:fou-three-windows | none yet |
-| smoothing | each reading asks its neighbours, and pays with sharpness | @sec:fou-neighbours | none yet |
+| window function | weights that let a record end softly | @sec:fou-three-windows | hàm cửa sổ |
+| smoothing | each reading asks its neighbours, and pays with sharpness | @sec:fou-neighbours | làm trơn |
 
 ## Models in time and at rest {#sec:f5-words-models}
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| implicit method | a step that uses the slope at the place where it lands | @sec:mny-from-the-end | none yet |
-| step size control | a program that chooses the length of its next step | @sec:mny-two-halves | none yet |
+| implicit method | a step that uses the slope at the place where it lands | @sec:mny-from-the-end | phương pháp ẩn |
+| step size control | a program that chooses the length of its next step | @sec:mny-two-halves | điều khiển độ dài bước |
 | component | one of the few stones from which all species are written | @def:eqc-component | cấu tử |
 | pseudorandom number | looks like chance and comes from a rule | @def:rnd-pseudorandom | số giả ngẫu nhiên |
 | seed | the number with which this rule begins | @def:rnd-seed | hạt giống |
@@ -51,9 +51,9 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| table of neighbours | says for each atom who is joined to it | @sec:gph-neighbours | none yet |
-| ring count | bonds minus atoms plus pieces | @thm:gph-ring-count | none yet |
+| table of neighbours | says for each atom who is joined to it | @sec:gph-neighbours | bảng láng giềng |
+| ring count | bonds minus atoms plus pieces | @thm:gph-ring-count | số vòng |
 | application programming interface | the questions that a server answers to a program | @def:dbs-api | giao diện lập trình ứng dụng |
-| provenance | the way of a number, from the first file to the last digit | @def:onc-provenance | none yet |
-| version control | keeps each state of a folder, with a sentence for each step | @sec:onc-beads | none yet |
-| checksum | a short number that changes when one sign of a file changes | @def:onc-checksum | none yet |
+| provenance | the way of a number, from the first file to the last digit | @def:onc-provenance | lai lịch |
+| version control | keeps each state of a folder, with a sentence for each step | @sec:onc-beads | quản lí phiên bản |
+| checksum | a short number that changes when one sign of a file changes | @def:onc-checksum | tổng kiểm tra |

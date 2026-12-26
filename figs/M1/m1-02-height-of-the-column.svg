@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="212.47pt" viewBox="0 0 369.74 212.47">
 <!-- figure m1-02-height-of-the-column from figs/M1/m1-02-height-of-the-column.py, function column; fig:gnt-column -->
-<metadata id="m3-figure">{"name": "m1-02-height-of-the-column", "source": "figs/M1/m1-02-height-of-the-column.py", "function": "column", "labels": ["fig:gnt-column"], "sha256": "f5d2a5042a9e8784bb457a86d2d463bc1430e923911776d81dc32b0015587b77", "kind": "graph", "alt": "A graph with two logarithmic axes: the height of a column of water against the molar mass, for 10 grams in a litre. A straight line falls from 25 metres at 100 grams per mole to 2.5 millimetres at a million. Marks: sugar, 7.4 metres; chains of 22,800, 11 centimetres; chains of 225,000, 1.1 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-height-of-the-column", "source": "figs/M1/m1-02-height-of-the-column.py", "function": "column", "labels": ["fig:gnt-column"], "sha256": "9f803c64c89a619d5002e103f1ae664df7df3d49a4a53cf8f2830812beb97471", "kind": "graph", "alt": "A graph with two logarithmic axes: the height of a column of water against the molar mass, for 10 grams in a litre. A straight line falls from 25 metres at 100 grams per mole to 2.5 millimetres at a million. Marks: sugar, 7.4 metres; chains of 22,800, 11 centimetres; chains of 225,000, 1.1 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

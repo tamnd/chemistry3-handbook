@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-05-error-chance-means-any from figs/M1/m1-05-error-chance-means-any.py, function any_chance; fig:flr-error-chance-means-any -->
-<metadata id="m3-figure">{"name": "m1-05-error-chance-means-any", "source": "figs/M1/m1-05-error-chance-means-any.py", "function": "any_chance", "labels": ["fig:flr-error-chance-means-any"], "sha256": "44d889806183a17bd8c518b9ac42a54918daf42577cbd22d15f52b72019a3baa", "kind": "graph", "alt": "Three bar charts of the share of the chains with 1 to 20 units, with the curve of the law. For 30 chains the bars jump far above and below the curve. For 1000 chains they are near it, and for 100,000 chains the tops lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-error-chance-means-any", "source": "figs/M1/m1-05-error-chance-means-any.py", "function": "any_chance", "labels": ["fig:flr-error-chance-means-any"], "sha256": "88aafc324f62755d2c2139d439282401325bd3c97ee9fd608e82d26e68711d4a", "kind": "graph", "alt": "Three bar charts of the share of the chains with 1 to 20 units, with the curve of the law. For 30 chains the bars jump far above and below the curve. For 1000 chains they are near it, and for 100,000 chains the tops lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-03-check-which-average from figs/M1/m1-03-check-which-average.py, function which; fig:avg-check-which -->
-<metadata id="m3-figure">{"name": "m1-03-check-which-average", "source": "figs/M1/m1-03-check-which-average.py", "function": "which", "labels": ["fig:avg-check-which"], "sha256": "fe5619ce28c5b5aee055e7bed1b3c094188866d3d47fe358d9ef26196d458292", "kind": "apparatus", "alt": "Five cards with small sketches. 1: the height of a liquid above a wall that holds the chains back. 2: the light that a solution sends to the side. 3: the number of ends in a gram. 4: where the chains stand in a turning cell when nothing moves any more. 5: the time in which a solution runs through a narrow tube."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-check-which-average", "source": "figs/M1/m1-03-check-which-average.py", "function": "which", "labels": ["fig:avg-check-which"], "sha256": "9520dd6e894b0b306c47c8958175a8eab9aa0c86f894e66e30253d32dbf44990", "kind": "apparatus", "alt": "Five cards with small sketches. 1: the height of a liquid above a wall that holds the chains back. 2: the light that a solution sends to the side. 3: the number of ends in a gram. 4: where the chains stand in a turning cell when nothing moves any more. 5: the time in which a solution runs through a narrow tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

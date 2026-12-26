@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="256.87pt" viewBox="0 0 373.62 256.87">
 <!-- figure m1-05-longer-than-the-mean from figs/M1/m1-05-longer-than-the-mean.py, function beyond; fig:flr-longer-than-the-mean -->
-<metadata id="m3-figure">{"name": "m1-05-longer-than-the-mean", "source": "figs/M1/m1-05-longer-than-the-mean.py", "function": "beyond", "labels": ["fig:flr-longer-than-the-mean"], "sha256": "4cdd512529d7c0a121841912311d5c562c433e4ff6be82dc5259470cd226a747", "kind": "graph", "alt": "The two curves for 98 percent one above the other. The part to the right of 50 units is filled. It is 36 percent of the area under the curve of the chains and 73 percent of the area under the curve of the mass."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-longer-than-the-mean", "source": "figs/M1/m1-05-longer-than-the-mean.py", "function": "beyond", "labels": ["fig:flr-longer-than-the-mean"], "sha256": "9a9de111afe12c45de968a0043f4a193fdad2a4d49315f42e847b36bc291127d", "kind": "graph", "alt": "The two curves for 98 percent one above the other. The part to the right of 50 units is filled. It is 36 percent of the area under the curve of the chains and 73 percent of the area under the curve of the mass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

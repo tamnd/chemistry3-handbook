@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-08-check-sign-of-both from figs/M1/m1-08-check-sign-of-both.py, function f; fig:cei-check-signs -->
-<metadata id="m3-figure">{"name": "m1-08-check-sign-of-both", "source": "figs/M1/m1-08-check-sign-of-both.py", "function": "f", "labels": ["fig:cei-check-signs"], "sha256": "dc5cef2dbcef34173e331678568630eff71e534edc47b57317c05b8f3729b79a", "kind": "drawing", "alt": "A table with four rows. Row 1: heat change negative, entropy change negative. Row 2: negative and positive. Row 3: positive and negative. Row 4: both positive. The last column, when does it go, is empty."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-check-sign-of-both", "source": "figs/M1/m1-08-check-sign-of-both.py", "function": "f", "labels": ["fig:cei-check-signs"], "sha256": "43e9d59512daf1c8d22923d16d72eb272af335d33e63441ddbb61f4006e73cc1", "kind": "drawing", "alt": "A table with four rows. Row 1: heat change negative, entropy change negative. Row 2: negative and positive. Row 3: positive and negative. Row 4: both positive. The last column, when does it go, is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

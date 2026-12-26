@@ -1,0 +1,14 @@
+key: argatov2023
+type: article
+authors: [Ivan Argatov, Nedim Krcic, Vitaly Kocherbitov]
+title: "Sedimentation of a starch microsphere: What is usually missed and why?"
+journal: Heliyon
+volume: 9
+number: "10"
+year: 2023
+pages: e20257
+doi: 10.1016/j.heliyon.2023.e20257
+open: true
+note: "Open paper (CC BY). Equations 13 to 15 were read: the fit of Schiller and Naumann, its range from 0.1 to 1000, and Stokes' law as its limit."
+uses:
+  T2/02: "The fit of Schiller and Naumann for the drag on a ball."

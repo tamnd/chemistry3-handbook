@@ -14,3 +14,4 @@ open: true
 note: "A review under CC BY. We read the parts on the charges of ATP, the reasons for its fall, Table 2 and the part on hexokinase."
 uses:
   B2/03: "The list of phosphates with their standard values, the reasons for the fall of ATP, and the enzyme that closes over glucose."
+  B2/05: "The standard value of phosphoenolpyruvate with water."

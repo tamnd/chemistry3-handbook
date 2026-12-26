@@ -48,6 +48,6 @@ sims: []
 data: [P2/daniels-johnston-1921, P4/frere-enzyme]
 sources: [anscombe1973, daniels1921, frere2023, nhsburns2026, poisoncontrolbattery2026, spiess2010]
 source: content/F5-programming-and-data-for-chemists/05-fitting/chapter.yaml
-source_hash: 8e2601f6
+source_hash: 380b79c9
 translator: agent:vi-2026-12
 reviewed_by: ""

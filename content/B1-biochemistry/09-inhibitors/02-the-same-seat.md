@@ -28,7 +28,7 @@ The highest rate has not changed at all. With the products of invertase we wrote
 Invertase has $K_\mathrm{M}$ = 16.7 mmol/L, and for fructose $K_\mathrm{I}$ = 58.8 mmol/L. A tube has 83.3 mmol/L of sucrose. How much slower does it start with 83.3 mmol/L of fructose in it?
 
 *Solution.* Without fructose the share of the highest rate is $83.3/(83.3 + 16.7) = 0.833$. With it the apparent constant is
-$$ K_\mathrm{M,app} = 16.7 \times \left(1 + \frac{83.3}{58.8}\right) = \qty{40.4}{mmol/L}, $$
+$$ K_\mathrm{M,app} = \qty{16.7}{} \times \left(1 + \frac{\qty{83.3}{}}{\qty{58.8}{}}\right) = \qty{40.4}{mmol/L}, $$
 and the share is $83.3/(83.3 + 40.4) = 0.673$. So the tube without fructose starts $0.833/0.673 = 1.24$ times as fast.
 
 *Check.* With a ruler on their curves the authors found 1.26. The constant 58.8 is a mean from several such tubes, so 1.24 and 1.26 are as near as one may hope. The same sum for glucose, with 91 mmol/L, gives 1.15, and they found 1.18.

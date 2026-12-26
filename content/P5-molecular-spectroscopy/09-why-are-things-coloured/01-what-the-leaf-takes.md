@@ -1,5 +1,5 @@
 ---
-title: What Is Left
+title: What the Leaf Takes
 ---
 
 A leaf lies in white light. It looks green. What has it done with the light?

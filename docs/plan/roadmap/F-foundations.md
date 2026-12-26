@@ -233,7 +233,7 @@ prereqs: [S20, S21]
 math3: []
 phys3: [physics3:F7]
 cas: [20]
-pages: 745
+pages: 750
 status: planned
 ```
 

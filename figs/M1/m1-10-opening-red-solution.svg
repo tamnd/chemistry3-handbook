@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-10-opening-red-solution from figs/M1/m1-10-opening-red-solution.py, function opening; fig:ctl-opening -->
-<metadata id="m3-figure">{"name": "m1-10-opening-red-solution", "source": "figs/M1/m1-10-opening-red-solution.py", "function": "opening", "labels": ["fig:ctl-opening"], "sha256": "052dba2778e9f3dca59f9a720ab122e5f331d728db21db2da1ad9b5cb948d332", "kind": "drawing", "alt": "Three closed vessels with a red liquid. After the first growth short chains with bright ends are in it. After a long rest the picture is the same. After more monomer the liquid stands higher and the same number of chains is twice as long."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-opening-red-solution", "source": "figs/M1/m1-10-opening-red-solution.py", "function": "opening", "labels": ["fig:ctl-opening"], "sha256": "d44a0bf4acb30f5894dd717be50a948f0e26d0b24351360a6f6de8cb39a661c7", "kind": "drawing", "alt": "Three closed vessels with a red liquid. After the first growth short chains with bright ends are in it. After a long rest the picture is the same. After more monomer the liquid stands higher and the same number of chains is twice as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.55pt" height="237.67pt" viewBox="0 0 368.55 237.67">
 <!-- figure o3-12-proton-on-the-map from figs/O3/o3-12-proton-on-the-map.py, function proton_on_the_map; fig:nbr-proton-map -->
-<metadata id="m3-figure">{"name": "o3-12-proton-on-the-map", "source": "figs/O3/o3-12-proton-on-the-map.py", "function": "proton_on_the_map", "labels": ["fig:nbr-proton-map"], "sha256": "8aca6dee2544f8f89f109eadd6f8558b35419333c671b0a7b5b4eb8ff8682aec", "kind": "graph", "alt": "A square map with lines of equal height. The road goes from the lower left corner to the upper right one over a pass in the middle. The pass of the stronger acid, an open point, lies lower on the map: the bond is less broken, and the proton is over as far as before."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-proton-on-the-map", "source": "figs/O3/o3-12-proton-on-the-map.py", "function": "proton_on_the_map", "labels": ["fig:nbr-proton-map"], "sha256": "3990b59a280253f690280b65418a801b8e1a74feacd5055d63c736640f5d76af", "kind": "graph", "alt": "A square map with lines of equal height. The road goes from the lower left corner to the upper right one over a pass in the middle. The pass of the stronger acid, an open point, lies lower on the map: the bond is less broken, and the proton is over as far as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
