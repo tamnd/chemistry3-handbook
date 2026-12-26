@@ -137,7 +137,7 @@ Water thins much faster with the height than air does, because it freezes out. S
 - *(a)* Find the height of the last stop from $n_0\sigma H$.
 - *(b)* How far does it climb when the gas doubles?
 - *(c)* Compute this for $H$ = 8 km and for $H$ = 2 km, and the change of the temperature with 6.5 degrees for each kilometre.
-- *(d)* Water has an optical depth of 100 at some colour. At which height is its last stop, for $H$ = 2 km? Why does this say that the last stops of water, for most colours, lie in the lower air?
+- *(d)* Water has an optical depth of 100 at some colour. At which height is its last stop, for $H$ = 2 km? Where would it be for $H$ = 8 km? Which light is warmer, the one of water or the one of an equally black gas that is mixed evenly?
 :::
 
 ::: exercise exr:sky-hill-over-the-pole {level=3 kind=context}

@@ -4,7 +4,7 @@ title: Who Takes Part?
 
 ## One in two thousand {#sec:sky-one-in-two-thousand}
 
-Take one hundred molecules of dry air. Seventy-eight are nitrogen, twenty-one are oxygen, and one is an atom of argon [@noaa1976]. That makes one hundred, and carbon dioxide has not come yet. You need a crowd of about 2350 molecules to meet one of it, for in 2025 its share was 425.6 in a million [@noaaaggi2026]. Water comes on top, sometimes four in a hundred, sometimes none (@fig:sky-one-hundred).
+Take one hundred molecules of dry air. Seventy-eight are nitrogen, twenty-one are oxygen, and one is an atom of argon [@noaa1976]. That makes one hundred, and carbon dioxide has not come yet. You need a crowd of about 2350 molecules to meet one of it, for in 2025 its share was 425.6 in a million [@noaaaggi2026]. Water comes on top, sometimes four in a hundred, sometimes almost none (@fig:sky-one-hundred).
 
 ::: figure fig:sky-one-hundred {fig=p5-13-air-in-one-hundred-parts width=1}
 One hundred molecules of dry air. The small dot on the right is the share of carbon dioxide in the same scale: one twenty-third of one molecule.
@@ -29,7 +29,7 @@ So 99.9 of 100 molecules of dry air let the heat light of the Earth pass as a wi
 *Ozone, methane and nitrous oxide* have dances of their own (@fig:sky-who).
 
 ::: figure fig:sky-who {fig=p5-13-who-takes-part width=1}
-Six gases and their part in the game. The strength is the area of the band in km/mol. It says how much shadow a mole of the gas throws, added up over the band [@cccbdbairgases2022]. The shares are for dry air near the ground.
+Seven gases and their part in the game. The strength is the area of the band in km/mol. It says how much shadow a mole of the gas throws, added up over the band [@cccbdbairgases2022]. The shares are for dry air near the ground.
 :::
 
 ## The place counts as well {#sec:sky-place-counts}
