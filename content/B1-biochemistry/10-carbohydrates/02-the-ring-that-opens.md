@@ -50,7 +50,7 @@ The end value is not in the middle between the two starts. It lies nearer to β.
 **What share of glucose in water is α?** *Pure α turns by +112.2, pure β by +18.7 and the mixture by +52.6.*
 
 *The idea.* Each molecule adds its part to the turn. With the share $x$ of α the mixture has
-$$ 112.2\,x + 18.7\,(1 - x) = 52.6 . $$
+$$ \qty{112.2}{}\,x + \qty{18.7}{}\,(1 - x) = \qty{52.6}{} . $$
 
 *Solve.* $x = (52.6 - 18.7)/(112.2 - 18.7) = 33.9/93.5 = 0.363$. So 36.3 percent is α and 63.7 percent is β. The flat form wins, with about two thirds.
 

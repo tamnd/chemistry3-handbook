@@ -1,0 +1,14 @@
+key: halpern1982
+type: article
+authors: [Jack Halpern]
+title: "Mechanism and Stereoselectivity of Asymmetric Hydrogenation"
+journal: "Science"
+volume: 217
+number: 4558
+pages: 401-407
+year: 1982
+doi: 10.1126/science.217.4558.401
+open: false
+note: "Only the abstract was read."
+uses:
+  O3/09: "The sentence that the choice comes from the reactivity of the rare complex and not from the preferred binding."
