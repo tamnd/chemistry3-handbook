@@ -1,0 +1,12 @@
+key: nadp2026
+type: dataset
+authors: ["National Atmospheric Deposition Program (NRSP-3)"]
+title: "National Trends Network: yearly grids of the pH and the sulfate of rain in the United States, 1985 to 2025"
+publisher: "NADP Program Office, Wisconsin State Laboratory of Hygiene, 465 Henry Mall, Madison, WI 53706"
+year: 2026
+url: "https://nadp.slh.wisc.edu/maps-data/ntn-gradient-maps/"
+accessed: 2026-12-24
+open: true
+note: "In the public domain, as the page of the conditions says. The program asks to be named as the source and to get a copy or a note of a publication. We read single points out of the grids. They are filled in between the stations by calculation. The numbers are in data/E2/nadp-rain."
+uses:
+  E2/07: "The pH and the sulfate of the rain at eight places from 1985 to 2025, and two maps of the pH."
