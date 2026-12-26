@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.92pt" height="183.67pt" viewBox="0 0 350.92 183.67">
 <!-- figure m1-05-dispersity-goes-to-two from figs/M1/m1-05-dispersity-goes-to-two.py, function rise; fig:flr-dispersity-goes-to-two -->
-<metadata id="m3-figure">{"name": "m1-05-dispersity-goes-to-two", "source": "figs/M1/m1-05-dispersity-goes-to-two.py", "function": "rise", "labels": ["fig:flr-dispersity-goes-to-two"], "sha256": "8c4f08532b5c0d2d460310d8595cd24a1a8fe18aa34d51de5502b11f59c450b3", "kind": "graph", "alt": "The dispersity from 1 to 2 against the conversion from 0 to 100 percent. It is a straight line from 1 to 2. Marks stand at 50 percent with 1.5, at 90 percent with 1.9 and at 98 percent with 1.98."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-dispersity-goes-to-two", "source": "figs/M1/m1-05-dispersity-goes-to-two.py", "function": "rise", "labels": ["fig:flr-dispersity-goes-to-two"], "sha256": "41dd96eac20f70c22673afd54f146a149b4bfa2ed1489eac660b32353b181377", "kind": "graph", "alt": "The dispersity from 1 to 2 against the conversion from 0 to 100 percent. It is a straight line from 1 to 2. Marks stand at 50 percent with 1.5, at 90 percent with 1.9 and at 98 percent with 1.98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

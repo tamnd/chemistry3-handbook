@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-02-count-with-a-membrane from figs/M1/m1-02-count-with-a-membrane.py, function membrane; fig:gnt-membrane -->
-<metadata id="m3-figure">{"name": "m1-02-count-with-a-membrane", "source": "figs/M1/m1-02-count-with-a-membrane.py", "function": "membrane", "labels": ["fig:gnt-membrane"], "sha256": "1add14434e2f556b626d1ef04d6beca4a2673618fe2b075f47298d87f363de3b", "kind": "apparatus", "alt": "A closed vessel with a dashed wall in the middle. Left is pure solvent, right a solution with four chains. A narrow tube stands on each half. The liquid stands higher in the right tube, and the difference is marked h."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-count-with-a-membrane", "source": "figs/M1/m1-02-count-with-a-membrane.py", "function": "membrane", "labels": ["fig:gnt-membrane"], "sha256": "b82b817e410b1f93b31bffacd4a38fd1952f4418f5d2c958eeb8c8a38a34c5c3", "kind": "apparatus", "alt": "A closed vessel with a dashed wall in the middle. Left is pure solvent, right a solution with four chains. A narrow tube stands on each half. The liquid stands higher in the right tube, and the difference is marked h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

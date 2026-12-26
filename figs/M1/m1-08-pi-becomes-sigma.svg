@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-08-pi-becomes-sigma from figs/M1/m1-08-pi-becomes-sigma.py, function f; fig:cei-pi-becomes-sigma -->
-<metadata id="m3-figure">{"name": "m1-08-pi-becomes-sigma", "source": "figs/M1/m1-08-pi-becomes-sigma.py", "function": "f", "labels": ["fig:cei-pi-becomes-sigma"], "sha256": "409b9f0de49ac45bfeb1cf9b39923103e11a567ff876db1119353a6f87d6d8a3", "kind": "energy-profile", "alt": "A ladder of energy. From the level of the double bond a dashed arrow goes up by 264 to the opened double bond. A second arrow goes down by 347 to the level of the chain, which lies 83 below the start."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-pi-becomes-sigma", "source": "figs/M1/m1-08-pi-becomes-sigma.py", "function": "f", "labels": ["fig:cei-pi-becomes-sigma"], "sha256": "126483efb57a2812fef4a126809b56df72fe90f7927dde9c1b3453f298fe2317", "kind": "energy-profile", "alt": "A ladder of energy. From the level of the double bond a dashed arrow goes up by 264 to the opened double bond. A second arrow goes down by 347 to the level of the chain, which lies 83 below the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

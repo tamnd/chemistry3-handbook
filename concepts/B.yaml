@@ -433,13 +433,13 @@
   term:
     en: glycolysis
     vi: đường phân
-  home: B2/05-glycolysis
+  home: B2/05-glycolysis/01-the-plan
   prerequisites: [metabolic-pathway, atp, nadh]
 - id: substrate-level-phosphorylation
   term:
     en: substrate-level phosphorylation
     vi: sự phosphoryl hoá ở mức cơ chất
-  home: B2/05-glycolysis
+  home: B2/05-glycolysis/05-collect-atp
   prerequisites: [phosphoryl-transfer]
 - id: redox-balance
   term:

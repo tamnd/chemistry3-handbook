@@ -34,7 +34,7 @@ Bài này mất khoảng 40 phút. Bạn làm một mình cũng được. Bạn 
 
 **Ion 1, chromium(III) với sáu ammonia.** Trước hết xếp các electron của sáu phối tử vào tầng dưới. Rồi đếm số electron d của chromium (nhóm 6) và xếp chúng lên trên, lúc đầu mỗi ô một mẩu, mũi tên nào cũng chỉ lên. Ghi kết quả vào bên phải tờ giấy.
 
-**Ion 2, cobalt(III) với sáu ammonia.** Giữ nguyên tầng dưới. Cobalt ở nhóm 9. Phép đo trên các muối của ion này cho thấy *không có* electron độc thân nào. Xếp phần trên theo cách nào thì khớp với điều đó?
+**Ion 2, cobalt(III) với sáu ammonia.** Giữ nguyên tầng dưới. Cobalt ở nhóm 9. Phép đo trên các hợp chất của ion này cho thấy *không có* electron độc thân nào. Xếp phần trên theo cách nào thì khớp với điều đó?
 
 **Ion 3, cobalt(III) với sáu fluoride.** Vẫn kim loại ấy với đúng số electron ấy, nhưng lần này phép đo cho thấy *bốn* electron độc thân. Hãy chuyển càng ít mẩu càng tốt.
 

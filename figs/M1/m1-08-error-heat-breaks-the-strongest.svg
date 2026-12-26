@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-08-error-heat-breaks-the-strongest from figs/M1/m1-08-error-heat-breaks-the-strongest.py, function f; fig:cei-error-strongest -->
-<metadata id="m3-figure">{"name": "m1-08-error-heat-breaks-the-strongest", "source": "figs/M1/m1-08-error-heat-breaks-the-strongest.py", "function": "f", "labels": ["fig:cei-error-strongest"], "sha256": "a09c81622fa6812f0935bfba5731b51e2e3ee987a70fb61e407dc7dc86fd93b4", "kind": "energy-profile", "alt": "Two ladders with the same scale. Left, marked wrong: a whole chain below and two pieces far above, 347 kilojoules higher. Right, marked right: a chain with a living end below and the same chain one unit shorter with a free monomer, only 54 kilojoules higher."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-error-heat-breaks-the-strongest", "source": "figs/M1/m1-08-error-heat-breaks-the-strongest.py", "function": "f", "labels": ["fig:cei-error-strongest"], "sha256": "350597a1ae756ad5c08529cf47a70040b8cb7de612a34246c47b13ccd38d9dfd", "kind": "energy-profile", "alt": "Two ladders with the same scale. Left, marked wrong: a whole chain below and two pieces far above, 347 kilojoules higher. Right, marked right: a chain with a living end below and the same chain one unit shorter with a free monomer, only 54 kilojoules higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-two-narrow-ones-become-one from figs/M1/m1-05-two-narrow-ones-become-one.py, function two; fig:flr-two-narrow-ones-become-one -->
-<metadata id="m3-figure">{"name": "m1-05-two-narrow-ones-become-one", "source": "figs/M1/m1-05-two-narrow-ones-become-one.py", "function": "two", "labels": ["fig:flr-two-narrow-ones-become-one"], "sha256": "990e3e3042c9940eb288e3fc39a511ddb6c1c1d7b79ba3659c90415249522bb5", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 300 units. At the start two narrow hills stand at 30 and at 90 units. After one exchange for every two chains they are low, and mass has gone between and beside them. After eight exchanges for each chain the dots lie on the curve of the law with its top at 60 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-two-narrow-ones-become-one", "source": "figs/M1/m1-05-two-narrow-ones-become-one.py", "function": "two", "labels": ["fig:flr-two-narrow-ones-become-one"], "sha256": "824c379019073bcc8910b41448410d2a2cef5b7a31f9bb89a8d237a95a742a67", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 300 units. At the start two narrow hills stand at 30 and at 90 units. After one exchange for every two chains they are low, and mass has gone between and beside them. After eight exchanges for each chain the dots lie on the curve of the law with its top at 60 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

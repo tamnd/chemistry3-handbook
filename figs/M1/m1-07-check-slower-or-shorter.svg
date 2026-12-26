@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="156.07pt" viewBox="0 0 378.1 156.07">
 <!-- figure m1-07-check-slower-or-shorter from figs/M1/m1-07-check-slower-or-shorter.py, function slower_check; fig:rdc-check-slower -->
-<metadata id="m3-figure">{"name": "m1-07-check-slower-or-shorter", "source": "figs/M1/m1-07-check-slower-or-shorter.py", "function": "slower_check", "labels": ["fig:rdc-check-slower"], "sha256": "db07575d0feff6c6c70b76de7958f7ffe093c8e4485efd2ea61495861f7789c3", "kind": "graph", "alt": "Left: conversion against time. The curve of flask P lies on the grey one. The curve of flask Q starts late and is then parallel to the grey one. Right: the shares of the lengths. The hump of P lies at smaller lengths than the grey hump."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-check-slower-or-shorter", "source": "figs/M1/m1-07-check-slower-or-shorter.py", "function": "slower_check", "labels": ["fig:rdc-check-slower"], "sha256": "c781a7ffc7c4691e19f318c0f79417739709cc3b81f138b464d47ebae44b6828", "kind": "graph", "alt": "Left: conversion against time. The curve of flask P lies on the grey one. The curve of flask Q starts late and is then parallel to the grey one. Right: the shares of the lengths. The hump of P lies at smaller lengths than the grey hump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

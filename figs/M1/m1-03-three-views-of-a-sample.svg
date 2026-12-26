@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-03-three-views-of-a-sample from figs/M1/m1-03-three-views-of-a-sample.py, function views; fig:avg-three-views -->
-<metadata id="m3-figure">{"name": "m1-03-three-views-of-a-sample", "source": "figs/M1/m1-03-three-views-of-a-sample.py", "function": "views", "labels": ["fig:avg-three-views"], "sha256": "b478f9cbb2fc77b8ac511aa8156d35f227f12a126d2f8d39b0b634ae939b0bb0", "kind": "three-views", "alt": "Three panels. Left: a hand full of white pellets. Middle: forty chains as threads, sorted by length. A few are long, and most are so short that one hardly sees them. Right: the measured hill of the mass against the molar mass, with its top near 27,000 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-three-views-of-a-sample", "source": "figs/M1/m1-03-three-views-of-a-sample.py", "function": "views", "labels": ["fig:avg-three-views"], "sha256": "a156965a5ce63790c936ca761f4fa4b29cc2949b54ccab929f38f18072938293", "kind": "three-views", "alt": "Three panels. Left: a hand full of white pellets. Middle: forty chains as threads, sorted by length. A few are long, and most are so short that one hardly sees them. Right: the measured hill of the mass against the molar mass, with its top near 27,000 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

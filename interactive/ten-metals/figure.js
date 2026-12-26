@@ -5,16 +5,16 @@ chbFigure("ten-metals", (function () {
   var HUE = { H: "#0F6868", M: "#64748B", S: "#7C3AED" };
   var HAL = ["F", "Cl", "Br", "I"];
   // element, charge, class, the values for F, Cl, Br, I (null: the table has none), the places of the uncertain ones, name in English and Vietnamese, poisonous
-  var LIST = [["Cr", "³⁺", "H", [5.2, 0.11, -2.02, -4.74], [2, 3], "chromium(III)", "crom(III)", 0],
+  var LIST = [["Cr", "³⁺", "H", [5.2, 0.11, -2.02, -4.74], [2, 3], "chromium(III)", "chromium(III)", 0],
     ["Fe", "³⁺", "H", [6.04, 1.48, null, null], [], "iron(III)", "sắt(III)", 0],
     ["Cu", "²⁺", "M", [1.8, 0.2, null, null], [], "copper(II)", "đồng(II)", 0],
-    ["Mn", "²⁺", "H", [1.6, 0.1, null, null], [], "manganese(II)", "mangan(II)", 0],
-    ["Ni", "²⁺", "M", [1.4, 0.41, 0.5, null], [2], "nickel(II)", "niken(II)", 0],
+    ["Mn", "²⁺", "H", [1.6, 0.1, null, null], [], "manganese(II)", "manganese(II)", 0],
+    ["Ni", "²⁺", "M", [1.4, 0.41, 0.5, null], [2], "nickel(II)", "nickel(II)", 0],
     ["Zn", "²⁺", "M", [1.3, 0.4, -0.07, -2.04], [3], "zinc(II)", "kẽm(II)", 0],
     ["Pb", "²⁺", "M", [1.85, 1.55, 1.7, 2.0], [], "lead(II)", "chì(II)", 1],
-    ["Cd", "²⁺", "S", [1.2, 1.98, 2.15, 2.28], [], "cadmium(II)", "cađimi(II)", 1],
+    ["Cd", "²⁺", "S", [1.2, 1.98, 2.15, 2.28], [], "cadmium(II)", "cadmium(II)", 1],
     ["Ag", "⁺", "S", [0.4, 3.31, 4.6, 6.6], [], "silver(I)", "bạc(I)", 0],
-    ["Hg", "²⁺", "S", [1.57, 7.3, 9.61, 13.41], [], "mercury(II)", "thủy ngân(II)", 1]];
+    ["Hg", "²⁺", "S", [1.57, 7.3, 9.61, 13.41], [], "mercury(II)", "thuỷ ngân(II)", 1]];
 
   function px(k) { return X0 + (X1 - X0) * (k + 0.5) / 4; }
   function py(v) { return LOW - (LOW - TOP) * (v - MIN) / (MAX - MIN); }
@@ -49,7 +49,7 @@ chbFigure("ten-metals", (function () {
         var r = LIST[q[0] - 1], y = 58 + 104 * q[1], hue = HUE[r[2]], x = 346;
         out.push(line(x, y - 18, x + 40, y - 18, "stroke:" + hue + ";stroke-width:" + (q[1] ? "1.8;stroke-dasharray:6 4" : 3)));
         out.push(word(x, y + 4, r[0] + r[1], "start", "font-weight:bold;" + lit(hue)), word(x, y + 24, vi ? r[6] : r[5], "start"));
-        out.push(word(x, y + 44, vi ? { H: "cứng", M: "ở giữa", S: "mềm" }[r[2]] : { H: "hard", M: "middle", S: "soft" }[r[2]], "start", lit(hue)));
+        out.push(word(x, y + 44, vi ? { H: "cứng", M: "giữa", S: "mềm" }[r[2]] : { H: "hard", M: "middle", S: "soft" }[r[2]], "start", lit(hue)));
         if (r[7]) out.push(word(x, y + 64, vi ? "độc" : "poisonous", "start", lit("#BE123C")));
       });
       return out.join("");

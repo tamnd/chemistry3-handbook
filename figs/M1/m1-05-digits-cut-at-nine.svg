@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-05-digits-cut-at-nine from figs/M1/m1-05-digits-cut-at-nine.py, function cuts; fig:flr-digits-cut-at-nine -->
-<metadata id="m3-figure">{"name": "m1-05-digits-cut-at-nine", "source": "figs/M1/m1-05-digits-cut-at-nine.py", "function": "cuts", "labels": ["fig:flr-digits-cut-at-nine"], "sha256": "fbdc8c7d77afb13ac6d37332a18ab8df0f0bf18c008c81b8c0deb3996bb6c6d7", "kind": "drawing", "alt": "Two rows of thirty random digits each. A line stands after each 9. Above each finished chain is its length: 8, 17, 7, 2, 4, 1 and 2 units in the order of the digits, and so on to the end of the second row."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-digits-cut-at-nine", "source": "figs/M1/m1-05-digits-cut-at-nine.py", "function": "cuts", "labels": ["fig:flr-digits-cut-at-nine"], "sha256": "fd1a47bcc25d70cc682c8ed58fe81f51051a8e0964e69e29abb78aa496cca2f0", "kind": "drawing", "alt": "Two rows of thirty random digits each. A line stands after each 9. Above each finished chain is its length: 8, 17, 7, 2, 4, 1 and 2 units in the order of the digits, and so on to the end of the second row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

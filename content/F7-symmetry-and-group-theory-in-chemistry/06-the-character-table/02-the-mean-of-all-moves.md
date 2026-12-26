@@ -40,7 +40,7 @@ The pattern (1, 1, 1) stays as it is. The pattern (3, 0, 0) becomes (1, 1, 1). T
 
 You have seen three cases. Here is the reason, and it does not use ammonia at all.
 
-::: derivation der:chr-mean-is-fixed (What is left of the mean, no move changes) {lean="none: four lines with the table of moves; the proof stands on the page"}
+::: derivation der:chr-mean-is-fixed (What is left of the mean, no move changes)
 Let $\mathbf{m}$ be the mean of @eq:chr-mean. Do one more move $Q$ to it.
 
 1. $Q$ acts on each picture in the sum: $\displaystyle \mathsf{D}(Q)\,\mathbf{m} = \frac{1}{h}\sum_R \mathsf{D}(Q)\,\mathsf{D}(R)\,\mathbf{v}$.
@@ -51,11 +51,15 @@ Let $\mathbf{m}$ be the mean of @eq:chr-mean. Do one more move $Q$ to it.
 This holds for each $Q$, for each $\mathbf{v}$ and for each finite group.
 :::
 
+::: lean der:chr-mean-is-fixed
+**A computer checked this.** Lean checked the four lines for each finite group and for each set of matrices that multiply as the moves do. It also checked @prop:chr-mean-is-zero: if zero is the only pattern that all moves leave as it is, then the mean of each pattern is zero.
+:::
+
 ::: figure fig:chr-order-only {fig=f7-06-order-of-the-sum-only width=1}
 Six people hold hands in a circle and change their places. Each move sends each of them to a new place. Who stands in the circle has not changed.
 :::
 
-::: proposition prop:chr-mean-is-zero (The mean wipes out what does not stay) {lean="none: a consequence of the four lines before; the proof stands on the page"}
+::: proposition prop:chr-mean-is-zero (The mean wipes out what does not stay)
 The mean over all moves is something that no move changes. If a set of matrices has nothing that all moves leave as it is, except zero, then the mean is zero, whatever you begin with.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.27pt" viewBox="0 0 378.1 198.27">
 <!-- figure m1-03-sort-the-crowd from figs/M1/m1-03-sort-the-crowd.py, function crowd; fig:avg-sort -->
-<metadata id="m3-figure">{"name": "m1-03-sort-the-crowd", "source": "figs/M1/m1-03-sort-the-crowd.py", "function": "crowd", "labels": ["fig:avg-sort"], "sha256": "c94b6ff3ba944e5f3bf2ed18f571deaaea7045df475bbf440ecc34e2fdf04dbe", "kind": "particles", "alt": "A lying column with 36 dots in three groups of rows, after 45 steps. All twelve large chains have left at the right end. Some of the middle ones have left. The small ones are spread over the middle of the column. Below is a graph of how many left in each ten steps."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-sort-the-crowd", "source": "figs/M1/m1-03-sort-the-crowd.py", "function": "crowd", "labels": ["fig:avg-sort"], "sha256": "6e49b5b59f949b742a39b79fd774bd184862ee8c3cd202b86bd8e9d9cf38abba", "kind": "particles", "alt": "A lying column with 36 dots in three groups of rows, after 45 steps. All twelve large chains have left at the right end. Some of the middle ones have left. The small ones are spread over the middle of the column. Below is a graph of how many left in each ten steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure m1-12-hands-of-lactide from figs/M1/m1-12-hands-of-lactide.py, function f; fig:rop-hands -->
-<metadata id="m3-figure">{"name": "m1-12-hands-of-lactide", "source": "figs/M1/m1-12-hands-of-lactide.py", "function": "f", "labels": ["fig:rop-hands"], "sha256": "e82175bcafef9b417946bd2d1659c6c47ca0babe29bcf585a2cab9a4a4abc2b0", "kind": "mechanism", "alt": "Three rings of lactide with wedges. L,L-lactide gives a row of L units, D,D-lactide a row of D units, and meso-lactide gives pairs of one L and one D, whose order may change."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-hands-of-lactide", "source": "figs/M1/m1-12-hands-of-lactide.py", "function": "f", "labels": ["fig:rop-hands"], "sha256": "bc6982f59e9b77e2ea42d7ed38abcd57371b079b1d3c4297be7e94a944090a09", "kind": "mechanism", "alt": "Three rings of lactide with wedges. L,L-lactide gives a row of L units, D,D-lactide a row of D units, and meso-lactide gives pairs of one L and one D, whose order may change."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

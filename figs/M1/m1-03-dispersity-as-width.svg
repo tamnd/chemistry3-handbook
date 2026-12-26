@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.21pt" height="190.87pt" viewBox="0 0 342.21 190.87">
 <!-- figure m1-03-dispersity-as-width from figs/M1/m1-03-dispersity-as-width.py, function width; fig:avg-width -->
-<metadata id="m3-figure">{"name": "m1-03-dispersity-as-width", "source": "figs/M1/m1-03-dispersity-as-width.py", "function": "width", "labels": ["fig:avg-width"], "sha256": "b796e6a56d2c65a66999ecae77cf43652f760264df1cd567ebac211b3b493ca9", "kind": "graph", "alt": "Four small graphs of the number of chains against the molar mass, all with the number average 20,000 grams per mole. For a dispersity of 1.0 there is a single line at 20,000. For 1.1 there is a hill round it. For 2 and for 2.9 the curve falls from the left edge and has no hill, and it has a long tail to the right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-dispersity-as-width", "source": "figs/M1/m1-03-dispersity-as-width.py", "function": "width", "labels": ["fig:avg-width"], "sha256": "5be447b77d54f9126be3172ef7e383d750e733b76c09bd8dc2a6d3e350792461", "kind": "graph", "alt": "Four small graphs of the number of chains against the molar mass, all with the number average 20,000 grams per mole. For a dispersity of 1.0 there is a single line at 20,000. For 1.1 there is a hill round it. For 2 and for 2.9 the curve falls from the left edge and has no hill, and it has a long tail to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

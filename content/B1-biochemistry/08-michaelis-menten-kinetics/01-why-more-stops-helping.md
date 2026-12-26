@@ -27,7 +27,7 @@ An enzyme has one pocket for one substrate. In a steady state, at the start of a
 $$ r = r_\mathrm{max}\,\frac{[\mathrm{S}]}{K_\mathrm{M} + [\mathrm{S}]}. $$ {#eq:mmk-law}
 :::
 
-::: derivation der:mmk-law (Where it comes from) {lean="none: the same steps as in @der:cat-saturation"}
+::: derivation der:mmk-law (Where it comes from)
 Let $f$ be the share of the pockets that are full. *Filling:* a substrate finds an empty pocket at the rate $k_1[\mathrm{S}]$ for each empty enzyme, and the empty share is $1 - f$. *Emptying:* the substrate goes back out with $k_{-1}$, or it reacts with $k_\mathrm{cat}$.
 
 A moment after the start both are equal. This is the steady state:
@@ -35,6 +35,10 @@ $$ k_1[\mathrm{S}]\,(1 - f) = (k_{-1} + k_\mathrm{cat})\,f. $$
 Divide by $k_1$ and give the three constants one name, $K_\mathrm{M} = (k_{-1} + k_\mathrm{cat})/k_1$. Then $[\mathrm{S}](1 - f) = K_\mathrm{M}f$, and
 $$ f = \frac{[\mathrm{S}]}{K_\mathrm{M} + [\mathrm{S}]}. $$ {#eq:mmk-full-share}
 Each full enzyme acts $k_\mathrm{cat}$ times in a second. So $r = k_\mathrm{cat}[\mathrm{E}]_0\,f$, and the largest value, with $f = 1$, is $r_\mathrm{max} = k_\mathrm{cat}[\mathrm{E}]_0$.
+:::
+
+::: lean der:mmk-law
+**A computer checked this.** Lean checked the algebra: filling and emptying are equal when, and only when, the share of the full pockets is $[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])$ with this $K_\mathrm{M}$. That the two are equal a moment after the start went in as it is. This is an assumption on the enzyme.
 :::
 
 Read the law as a sentence: *the rate is the highest rate times the share of the pockets that are full.* All the rest is a matter of when it holds. The three conditions stand in the theorem, and @sec:when-the-law-fails breaks each of them.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-03-size-not-mass from figs/M1/m1-03-size-not-mass.py, function shapes; fig:avg-size-not-mass -->
-<metadata id="m3-figure">{"name": "m1-03-size-not-mass", "source": "figs/M1/m1-03-size-not-mass.py", "function": "shapes", "labels": ["fig:avg-size-not-mass"], "sha256": "69cc05b7904b47c741325e08b3140a52ad1e2e4a4c82207b62f8b3e7fa086f02", "kind": "particles", "alt": "Left: a chain of 24 beads that wanders and fills a wide dashed circle. Middle: 24 beads as a bush with a short backbone and eight branches, in a circle of about two thirds of the width. Right: a graph of what leaves the column, first the straight chain and later the bush."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-size-not-mass", "source": "figs/M1/m1-03-size-not-mass.py", "function": "shapes", "labels": ["fig:avg-size-not-mass"], "sha256": "3e7a6540768efc2e27507a0c7aee1823f2298f9257bce7cb36e2578e4cca00f4", "kind": "particles", "alt": "Left: a chain of 24 beads that wanders and fills a wide dashed circle. Middle: 24 beads as a bush with a short backbone and eight branches, in a circle of about two thirds of the width. Right: a graph of what leaves the column, first the straight chain and later the bush."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

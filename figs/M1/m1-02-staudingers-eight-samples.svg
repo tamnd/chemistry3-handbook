@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure m1-02-staudingers-eight-samples from figs/M1/m1-02-staudingers-eight-samples.py, function eight; fig:gnt-eight-samples -->
-<metadata id="m3-figure">{"name": "m1-02-staudingers-eight-samples", "source": "figs/M1/m1-02-staudingers-eight-samples.py", "function": "eight", "labels": ["fig:gnt-eight-samples"], "sha256": "9d5f03b295c8f86ed949b23abde47a53eccc02dea7850dfb5d3caf07d90bf615", "kind": "graph", "alt": "A graph of the limiting viscosity number, up to 600 millilitres per gram, against the number of units, up to 850. Eight points: seven lie on or near a straight line through zero that ends at 780 units and 521. One open point at 145 units lies below the line, at 66.5."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-staudingers-eight-samples", "source": "figs/M1/m1-02-staudingers-eight-samples.py", "function": "eight", "labels": ["fig:gnt-eight-samples"], "sha256": "f6a5000233eb42cd518889cfe88cc20debf0b28eb862067105bd572ff5de5ef1", "kind": "graph", "alt": "A graph of the limiting viscosity number, up to 600 millilitres per gram, against the number of units, up to 850. Eight points: seven lie on or near a straight line through zero that ends at 780 units and 521. One open point at 145 units lies below the line, at 66.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

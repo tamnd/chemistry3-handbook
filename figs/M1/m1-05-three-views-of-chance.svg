@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-05-three-views-of-chance from figs/M1/m1-05-three-views-of-chance.py, function views; fig:flr-three-views-of-chance -->
-<metadata id="m3-figure">{"name": "m1-05-three-views-of-chance", "source": "figs/M1/m1-05-three-views-of-chance.py", "function": "views", "labels": ["fig:flr-three-views-of-chance"], "sha256": "574406a737481c062a220b9e013e37e774d31959e1bf251b3e47551b2c14bf61", "kind": "three-views", "alt": "Three panels. What you see: a thread on a reel. What you imagine: rows of squares, chains of many lengths. What you write: a graph of the number of chains against the length, a curve that falls from the left end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-three-views-of-chance", "source": "figs/M1/m1-05-three-views-of-chance.py", "function": "views", "labels": ["fig:flr-three-views-of-chance"], "sha256": "3ad1176fcdf2feee9e99443a0fef93b61bf4fa5ab0c4bc0891c37dea5a414718", "kind": "three-views", "alt": "Three panels. What you see: a thread on a reel. What you imagine: rows of squares, chains of many lengths. What you write: a graph of the number of chains against the length, a curve that falls from the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

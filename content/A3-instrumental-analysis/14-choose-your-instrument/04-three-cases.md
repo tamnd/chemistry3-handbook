@@ -80,7 +80,7 @@ So the report must say what was looked at: "The *skin* of this coin is nickel. N
 
 The third person has a bottle of tonic water. The label says 65 mg of quinine in a litre. (We made up this label. It is a model.) He asks if the label is right.
 
-Quinine is a molecule that glows, and little else in the drink does. You have met the way: make the drink 25 times thinner, add acid, and read the blue glow (@sec:glw-tonic). A liquid column could do it as well, with more work and at a higher price. So the glow it is.
+Quinine is a molecule that glows, and little else in the drink does. You have met the way. In a laboratory the drink is made 25 times thinner, it gets some acid, and an instrument reads the blue glow (@sec:glw-tonic). A liquid column could do it as well, with more work and at a higher price. So the glow it is.
 
 ::: figure fig:pik-case-tonic {fig=a3-14-case-tonic width=1}
 The way of the tonic water: one part of the drink in 25 parts, the glow, the line of standards, and back by the factor of 25.

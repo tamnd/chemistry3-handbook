@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-03-ask-the-chains-ask-the-grams from figs/M1/m1-03-ask-the-chains-ask-the-grams.py, function ask; fig:avg-ask -->
-<metadata id="m3-figure">{"name": "m1-03-ask-the-chains-ask-the-grams", "source": "figs/M1/m1-03-ask-the-chains-ask-the-grams.py", "function": "ask", "labels": ["fig:avg-ask"], "sha256": "25d1597e26e6bee48201e634ceed03c2bdd06329650c0413babb8b924b91b819", "kind": "particles", "alt": "Two panels with the same three chains. On the left each chain has one speech balloon: 10, 10 and 40, so the mean is 60 divided by 3, which is 20. On the right each bead has a balloon: four say 10 and eight say 40, so the mean is 360 divided by 12, which is 30."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-ask-the-chains-ask-the-grams", "source": "figs/M1/m1-03-ask-the-chains-ask-the-grams.py", "function": "ask", "labels": ["fig:avg-ask"], "sha256": "783a22191828f93070192a320e433db93ff54f7339164f192a517dbdb8683a4f", "kind": "particles", "alt": "Two panels with the same three chains. On the left each chain has one speech balloon: 10, 10 and 40, so the mean is 60 divided by 3, which is 20. On the right each bead has a balloon: four say 10 and eight say 40, so the mean is 360 divided by 12, which is 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

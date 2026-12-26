@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy lấy lời dự đoán của bạn ra. Độ xen phủ của đám mây tròn với lá cỏ nằm giữa các trục bằng không. Không phải là nhỏ, mà đúng bằng không, vì phần cộng và phần trừ bằng nhau. Chính con số không này là lí do để có một cái kệ dưới.
+Hãy lấy lời dự đoán của bạn ra. Độ xen phủ của đám mây tròn với lá cỏ nằm giữa các trục bằng 0. Không phải là nhỏ, mà đúng bằng 0, vì phần cộng và phần trừ bằng nhau. Chính con số 0 này là lí do để có một cái kệ dưới.
 
 Còn cuộc thi? Fluoride thua, dù nó bám chặt. Dọc theo liên kết, nó đẩy kệ trên lên nhiều hơn ammonia. Nhưng nó có những đám mây đầy bên cạnh liên kết, và chúng đẩy cả kệ dưới lên. Carbon monoxide thì có những đám mây trống, và chúng kéo kệ dưới xuống. Chỗ sai của các điện tích là chúng nhìn vào kích thước và điện tích của phối tử, mà không bao giờ nhìn đến các đám mây của nó.
 
@@ -14,7 +14,7 @@ Còn cuộc thi? Fluoride thua, dù nó bám chặt. Dọc theo liên kết, nó
 Cả cái thang đến $\mathrm{e_g^*}$, với ba electron d. Các mũi tên cho biết kệ dưới đi về phía nào.
 :::
 
-- *Có khớp không?* Hai đám mây chỉ trộn với nhau khi chúng có cùng đối xứng. Nếu không, độ xen phủ bằng không ở mọi khoảng cách.
+- *Có khớp không?* Hai đám mây chỉ trộn với nhau khi chúng có cùng đối xứng. Nếu không, độ xen phủ bằng 0 ở mọi khoảng cách.
 - *Sáu phối tử, sáu tổ hợp.* Một tổ hợp khớp với s, ba khớp với p, hai khớp với $\mathrm{d}_{x^2-y^2}$ và $\mathrm{d}_{z^2}$. Ba đám mây d không có bạn ghép.
 - *Chín với sáu là mười lăm.* Sóng không bao giờ mất đi. Vẽ thang nào cũng hãy đếm lại.
 - *Tầng dưới đầy.* Mười hai electron của các phối tử vào trước, rồi mới đến các electron d của kim loại.

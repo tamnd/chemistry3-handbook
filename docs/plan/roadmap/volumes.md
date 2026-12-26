@@ -9,15 +9,15 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 26,457 |
+| undergraduate | 48 | 26,800 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 106,216 |
+| total | 248 | 106,559 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 7,439 |
-| [F Foundations and methods](F-foundations.md) | 16 | 8,052 |
+| [F Foundations and methods](F-foundations.md) | 16 | 8,072 |
 | [P Physical chemistry](P-physical.md) | 26 | 12,738 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,998 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,854 |
@@ -25,7 +25,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O Organic chemistry](O-organic.md) | 21 | 9,378 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,694 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
-| [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,511 |
+| [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,834 |
 | [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,311 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
@@ -101,12 +101,12 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 778 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 7,141 pages)
+### Year 2 (11 volumes, 7,484 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [F5](F-foundations.md#f5-programming-and-data-for-chemists) | Programming and Data for Chemists | F1, F3 | C1 |  | 720 |
-| [F6](F-foundations.md#f6-history-of-chemistry-to-1945) | History of Chemistry to 1945 | S20, S21 |  | F7 | 745 |
+| [F6](F-foundations.md#f6-history-of-chemistry-to-1945) | History of Chemistry to 1945 | S20, S21 |  | F7 | 765 |
 | [P3](P-physical.md#p3-chemical-thermodynamics) | Chemical Thermodynamics | P2, F1 | N2 | T1 | 772 |
 | [P4](P-physical.md#p4-chemical-kinetics) | Chemical Kinetics | P2, F1 | N4 |  | 751 |
 | [A1](A-analytical.md#a1-quantitative-analysis) | Quantitative Analysis | P2, F2, F3 |  |  | 734 |
@@ -114,7 +114,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 751 |
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |
 | [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 654 |
-| [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 440 |
+| [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 763 |
 | [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
 ### Year 3 (15 volumes, 7,614 pages)
