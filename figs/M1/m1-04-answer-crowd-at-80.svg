@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-04-answer-crowd-at-80 from figs/M1/m1-04-answer-crowd-at-80.py, function answer; fig:stg-answer-crowd-at-80 -->
-<metadata id="m3-figure">{"name": "m1-04-answer-crowd-at-80", "source": "figs/M1/m1-04-answer-crowd-at-80.py", "function": "answer", "labels": ["fig:stg-answer-crowd-at-80"], "sha256": "dd3df45f62a05042bc2ea96f9d61d84c47e95a3b18b453e279cd84e6dfeddf3c", "kind": "particles", "alt": "Eight rows of squares under each other: 13, 11, 8, 3, 2, 1, 1 and 1 units. A dashed line stands at 5 units, the mean."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-answer-crowd-at-80", "source": "figs/M1/m1-04-answer-crowd-at-80.py", "function": "answer", "labels": ["fig:stg-answer-crowd-at-80"], "sha256": "e7d4acba0d1cc0b6b6cc687d75dcd5141d8b1515f746255d2e0ca1c6a37b1c93", "kind": "particles", "alt": "Eight rows of squares under each other: 13, 11, 8, 3, 2, 1, 1 and 1 units. A dashed line stands at 5 units, the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

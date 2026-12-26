@@ -1,0 +1,35 @@
+# T2, chapter 1. A cup of 80 mm with sugar water that is folded n times. The layer is 80 mm / 2^n, and the time is the clock (layer)^2 / (2 D) with
+# D = 5.2e-10 m2/s for sugar. The square has as many dark bands as the cup has layers, up to 64. The still picture is figs/T2/t2-01-folds-and-time.py.
+inputs:
+  - key: folds
+    label: {en: "Number of folds", vi: "Số lần gấp"}
+    min: 0
+    max: 14
+    step: 1
+    start: 3
+readout:
+  - key: layer
+    label: {en: "Thickness of a layer in millimetres", vi: "Bề dày một lớp, tính bằng milimét"}
+    digits: 3
+  - key: time
+    label: {en: "Time of the clock in seconds", vi: "Thời gian của đồng hồ, tính bằng giây"}
+    digits: 2
+say:
+  weeks:
+    en: "The coin still needs days to weeks. Fold again."
+    vi: "Đồng xu vẫn cần nhiều ngày đến nhiều tuần. Hãy gấp tiếp."
+  hours:
+    en: "The coin needs minutes to hours. Fold again."
+    vi: "Đồng xu cần vài phút đến vài giờ. Hãy gấp tiếp."
+  breath:
+    en: "Now the coin needs seconds. The spoon can stop."
+    vi: "Giờ đồng xu chỉ cần vài giây. Thìa có thể dừng."
+checks:
+  - in: {folds: 0}
+    out: {layer: 80, time: 6153846.15385, say: weeks}
+  - in: {folds: 5}
+    out: {layer: 2.5, time: 6009.61538462, say: hours}
+  - in: {folds: 14}
+    out: {layer: 0.0048828125, time: 0.0229248633752, say: breath}
+  - in: {folds: 10}
+    out: {layer: 0.078125, time: 5.86876502404, say: breath}
