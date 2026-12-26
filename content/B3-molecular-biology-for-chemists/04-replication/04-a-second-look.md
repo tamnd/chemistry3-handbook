@@ -47,7 +47,7 @@ Now a puzzle. Does the second place look at the letter and ask whether it is rig
 Because every end has two roads, and they race. It can go *on*, by taking the next letter. Or it can be *cut*. A right end goes on so fast that it is hardly ever cut. A wrong end stumbles, and it frays as well, so it is mostly cut.
 
 ::: figure fig:rpl-race {fig=b3-04-race-of-two-rates width=1}
-Two ends and two roads. The width of an arrow stands for the rate. The numbers are round ones that we chose.
+Two ends and two roads. The width of an arrow stands for the share of the ends that take this road. The numbers are round ones that we chose.
 :::
 
 ::: example ex:rpl-race (Who wins the race?)
