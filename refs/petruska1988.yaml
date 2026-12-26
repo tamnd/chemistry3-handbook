@@ -1,0 +1,13 @@
+key: petruska1988
+type: article
+authors: ["John Petruska", "Myron F. Goodman", "Michael S. Boosalis", "Lawrence C. Sowers", "Chaejoon Cheong", "Ignacio Tinoco"]
+title: "Comparison between DNA melting thermodynamics and DNA polymerase fidelity"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "85"
+year: 1988
+pages: "6252-6256"
+doi: 10.1073/pnas.85.17.6252
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/04: "How little a wrong pair costs in water, and how much slower a wrong end grows."

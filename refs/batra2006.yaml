@@ -1,0 +1,13 @@
+key: batra2006
+type: article
+authors: ["Vinod K. Batra", "William A. Beard", "David D. Shock", "Joseph M. Krahn", "Lars C. Pedersen", "Samuel H. Wilson"]
+title: "Magnesium-Induced Assembly of a Complete DNA Polymerase Catalytic Complex"
+journal: "Structure"
+volume: "14"
+year: 2006
+pages: "757-766"
+doi: 10.1016/j.str.2006.01.011
+open: true
+note: "Read in parts. The places of the atoms are from the entry 2FMS of the Protein Data Bank."
+uses:
+  B3/04: "The working place with two magnesium ions, in data/B3/copying-machines."

@@ -1,0 +1,13 @@
+key: freemont1988
+type: article
+authors: ["P. S. Freemont", "J. M. Friedman", "L. S. Beese", "M. R. Sanderson", "T. A. Steitz"]
+title: "Cocrystal structure of an editing complex of Klenow fragment with DNA"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "85"
+year: 1988
+pages: "8924-8928"
+doi: 10.1073/pnas.85.23.8924
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/04: "The place that cuts is some 30 angstrom from the place that adds."

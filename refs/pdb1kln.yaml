@@ -1,0 +1,11 @@
+key: pdb1kln
+type: web
+title: "DNA polymerase I Klenow fragment bound to duplex DNA, entry 1KLN"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/1KLN"
+accessed: 2026-12-27
+open: true
+note: "The structure file of L. S. Beese, V. Derbyshire and T. A. Steitz, 1993. We computed one distance. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B3/04: "The distance from the place that adds to the place that cuts."

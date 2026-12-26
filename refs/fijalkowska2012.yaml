@@ -1,0 +1,13 @@
+key: fijalkowska2012
+type: article
+authors: ["Iwona J. Fijalkowska", "Roel M. Schaaper", "Piotr Jonczyk"]
+title: "DNA replication fidelity in Escherichia coli: a multi-DNA polymerase affair"
+journal: "FEMS Microbiology Reviews"
+volume: "36"
+year: 2012
+pages: "1105-1121"
+doi: 10.1111/j.1574-6976.2012.00338.x
+open: true
+note: "A review, read in parts."
+uses:
+  B3/04: "The three steps and their shares, the parts of the fork, the speed, and the marks of the old strand."

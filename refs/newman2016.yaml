@@ -1,0 +1,13 @@
+key: newman2016
+type: article
+authors: ["Dina L. Newman", "Christopher W. Snyder", "J. Nick Fisk", "L. Kate Wright"]
+title: "Development of the Central Dogma Concept Inventory (CDCI) Assessment Tool"
+journal: "CBE-Life Sciences Education"
+volume: "15"
+year: 2016
+pages: "ar9"
+doi: 10.1187/cbe.15-06-0124
+open: true
+note: "Read in parts."
+uses:
+  B3/04: "How students use the word copied for two processes."

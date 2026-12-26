@@ -1,0 +1,11 @@
+key: wikipediamismatchrepair2026
+type: web
+title: "DNA mismatch repair"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/DNA_mismatch_repair"
+accessed: 2026-12-27
+open: true
+note: "Read in parts. CC BY-SA 4.0. Its sources were not opened."
+uses:
+  B3/04: "How the repair finds the new strand."

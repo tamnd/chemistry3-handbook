@@ -1,0 +1,13 @@
+key: georgescu2008
+type: article
+authors: ["Roxana E. Georgescu", "Seung-Sup Kim", "Olga Yurieva", "John Kuriyan", "Xiang-Peng Kong", "Mike O'Donnell"]
+title: "Structure of a Sliding Clamp on DNA"
+journal: "Cell"
+volume: "132"
+year: 2008
+pages: "43-54"
+doi: 10.1016/j.cell.2007.11.045
+open: true
+note: "Read in parts. The places of the atoms are from the entry 3BEP of the Protein Data Bank."
+uses:
+  B3/04: "The ring round the thread, in data/B3/copying-machines."

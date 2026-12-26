@@ -1,0 +1,13 @@
+key: niccum2018
+type: article
+authors: ["Brittany A. Niccum", "Heewook Lee", "Wazim MohammedIsmail", "Haixu Tang", "Patricia L. Foster"]
+title: "The Spectrum of Replication Errors in the Absence of Error Correction Assayed Across the Whole Genome of Escherichia coli"
+journal: "Genetics"
+volume: "209"
+year: 2018
+pages: "1043-1054"
+doi: 10.1534/genetics.117.300515
+open: true
+note: "The abstract and Table 1 were read."
+uses:
+  B3/04: "The rates of change with one test or two taken away."

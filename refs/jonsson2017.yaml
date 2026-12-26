@@ -1,0 +1,13 @@
+key: jonsson2017
+type: article
+authors: ["Hákon Jónsson", "Patrick Sulem", "Birte Kehr", "and 25 others"]
+title: "Parental influence on human germline de novo mutations in 1,548 trios from Iceland"
+journal: "Nature"
+volume: "549"
+year: 2017
+pages: "519-522"
+doi: 10.1038/nature24018
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/04: "108,778 new changes in 1548 children."

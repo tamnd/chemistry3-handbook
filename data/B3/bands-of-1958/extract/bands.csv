@@ -1,0 +1,8 @@
+generations,experiment,band_a,band_b,share_b_percent
+0.3,1,half,heavy,62
+0.7,1,half,heavy,25
+1.5,1,light,half,65
+1.9,1,light,half,48
+2.5,2,light,half,40
+3.0,2,light,half,28
+4.1,2,light,half,14
