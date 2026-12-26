@@ -1,0 +1,58 @@
+# B2, chapter 9. The exchange of an amino group in two halves. The still picture is figs/B2/b2-09-helper-with-an-aldehyde.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: held
+    label: {en: "N atoms on the helper beside its ring", vi: "Số nguyên tử N trên phân tử trợ giúp, ngoài vòng"}
+    digits: 0
+  - key: tied
+    label: {en: "Partners tied to the helper", vi: "Số phân tử đang gắn với phân tử trợ giúp"}
+    digits: 0
+  - key: free
+    label: {en: "Molecules of ammonia set free", vi: "Số phân tử ammonia được giải phóng"}
+    digits: 0
+say:
+  start:
+    en: "Alanine comes with an amino group. The helper has an empty hand, an aldehyde."
+    vi: "Alanine đến với một nhóm amino. Phân tử trợ giúp có một bàn tay trống, là nhóm aldehyde."
+  tie:
+    en: "Tie. The N of alanine and the C of the aldehyde make a C=N, and water leaves. Alanine hangs on the helper."
+    vi: "Buộc. N của alanine và C của aldehyde tạo thành C=N, và nước rời đi. Alanine được gắn vào phân tử trợ giúp."
+  loosen:
+    en: "Loosen. The carbon atom of alanine gives its H away as a proton. The ring takes the two electrons of the bond."
+    vi: "Nới lỏng. Nguyên tử carbon của alanine nhường H dưới dạng proton. Vòng nhận hai electron của liên kết đó."
+  over:
+    en: "Move over. A proton comes back to the other side of the N. The double bond now belongs to the old alanine."
+    vi: "Chuyển chỗ. Một proton quay lại ở phía bên kia của N. Liên kết đôi giờ thuộc về phân tử alanine cũ."
+  half:
+    en: "Open. Water cuts the C=N. The =O goes to the old alanine, which is now pyruvate. The N stays with the helper. This is the first half."
+    vi: "Mở. Nước cắt C=N. Nhóm =O thuộc về phân tử alanine cũ, giờ là pyruvate. N ở lại với phân tử trợ giúp. Đây là nửa thứ nhất."
+  back1:
+    en: "A new partner has come, 2-oxoglutarate. Its =O and the N of the helper make a C=N, and water leaves."
+    vi: "Một phân tử mới đã đến, 2-oxoglutarate. Nhóm =O của nó và N của phân tử trợ giúp tạo thành C=N, và nước rời đi."
+  back2:
+    en: "A proton leaves the helper, and the ring holds the two electrons again."
+    vi: "Một proton rời phân tử trợ giúp, và vòng lại giữ hai electron."
+  back3:
+    en: "A proton comes to the carbon atom of the new partner. The double bond is on the side of the helper."
+    vi: "Một proton đến nguyên tử carbon của phân tử mới. Liên kết đôi nằm ở phía phân tử trợ giúp."
+  end:
+    en: "Water opens the C=N. The new partner leaves as glutamate, and the helper is as it was at the start. No ammonia was free at any step."
+    vi: "Nước mở C=N. Phân tử mới rời đi thành glutamate, và phân tử trợ giúp trở lại như lúc đầu. Không có ammonia tự do ở bước nào."
+# Counted by hand from the steps in the text.
+checks:
+  - in: {step: 0}
+    out: {held: 0.0000000000, tied: 0.0000000000, free: 0.0000000000, say: start}
+  - in: {step: 1}
+    out: {held: 1.0000000000, tied: 1.0000000000, free: 0.0000000000, say: tie}
+  - in: {step: 4}
+    out: {held: 1.0000000000, tied: 0.0000000000, free: 0.0000000000, say: half}
+  - in: {step: 6}
+    out: {held: 1.0000000000, tied: 1.0000000000, free: 0.0000000000, say: back2}
+  - in: {step: 8}
+    out: {held: 0.0000000000, tied: 0.0000000000, free: 0.0000000000, say: end}
