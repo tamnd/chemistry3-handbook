@@ -1,0 +1,79 @@
+# B2 Metabolism and Bioenergetics (quantities/README.md)
+#
+# B2 takes the letters of P1, P2, P7 and B1 for amounts, energies, constants, concentrations and the reaction quotient. The entries here are the signs that are new in B2 or that have another meaning than in those volumes (docs/plan/volumes/B2.md, Section 1). The pages give a voltage in mV or V and a flux in µmol/s. The writer of a chapter adds its own.
+
+- symbol: \mathrm{RQ}
+  name: respiratory quotient
+  dim: 1
+  unit: 1
+  home: B2/01-a-calorie-on-the-table
+- symbol: K'
+  name: equilibrium constant at pH 7
+  dim: 1
+  unit: 1
+  home: B2/02-free-energy-in-a-cell
+- symbol: E^{\circ\prime}
+  name: standard redox potential at pH 7
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: B2/04-electron-carriers
+- symbol: E
+  name: redox potential in a cell
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: B2/04-electron-carriers
+- symbol: \Delta E
+  name: difference of two redox potentials
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: B2/04-electron-carriers
+- symbol: n
+  name: number of electrons moved
+  dim: 1
+  unit: 1
+  home: B2/04-electron-carriers
+- symbol: F
+  name: Faraday constant
+  dim: I T N^-1
+  unit: C/mol
+  home: B2/04-electron-carriers
+- symbol: \Delta\psi
+  name: voltage across the inner membrane
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: B2/11-mitchell-and-the-turning-enzyme
+- symbol: \Delta\mathrm{pH}
+  name: difference of the pH across the membrane
+  dim: 1
+  unit: 1
+  home: B2/11-mitchell-and-the-turning-enzyme
+- symbol: \Delta p
+  name: proton motive force
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: B2/11-mitchell-and-the-turning-enzyme
+- symbol: N_c
+  name: number of teeth of the ring
+  dim: 1
+  unit: 1
+  home: B2/11-mitchell-and-the-turning-enzyme
+- symbol: \mathrm{P/O}
+  name: P/O ratio
+  dim: 1
+  unit: 1
+  home: B2/11-mitchell-and-the-turning-enzyme
+- symbol: h\nu
+  name: energy of one photon
+  dim: M L^2 T^-2
+  unit: J
+  home: B2/12-photosynthesis
+- symbol: J
+  name: flux of a pathway
+  dim: N T^-1
+  unit: mol/s
+  home: B2/13-traffic-lights
+- symbol: C_i
+  name: flux control coefficient
+  dim: 1
+  unit: 1
+  home: B2/13-traffic-lights

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure o2-04-ladder-of-carbon-acids from figs/O2/o2-04-ladder-of-carbon-acids.py, function ladder; fig:gri-carbon-acids -->
-<metadata id="m3-figure">{"name": "o2-04-ladder-of-carbon-acids", "source": "figs/O2/o2-04-ladder-of-carbon-acids.py", "function": "ladder", "labels": ["fig:gri-carbon-acids"], "sha256": "3e3b2a0b756fe4f685df2a51f1cae7a5354e297bb819def89f396cc096539723", "kind": "graph", "alt": "A ladder with an axis of pKa from 10 to 65. The steps are methane at about 56, ammonia at 35, acetone at 19.3, ethanol at 15.93 and water at 14.00. An arrow from the step of methane leads down past all others with the words: takes a proton from each of them."}</metadata>
+<metadata id="m3-figure">{"name": "o2-04-ladder-of-carbon-acids", "source": "figs/O2/o2-04-ladder-of-carbon-acids.py", "function": "ladder", "labels": ["fig:gri-carbon-acids"], "sha256": "53f95307493f3ca713a7a83408587878d294f6f8424a9a25e7e22d014aeffd1b", "kind": "graph", "alt": "A ladder with an axis of pKa from 10 to 65. The steps are methane at about 56, ammonia at 35, acetone at 19.3, ethanol at 15.93 and water at 14.00. An arrow from the step of methane leads down past all others with the words: takes a proton from each of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

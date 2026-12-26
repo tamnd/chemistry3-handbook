@@ -28,12 +28,16 @@ Two points are enough for a straight line. And after two rounds you have two poi
 Two rounds give two points. The line through them crosses the line of equal numbers at the end of all rounds.
 :::
 
-::: theorem thm:wfs-jump (The jump) {lean="none: the text finds the crossing of two straight lines, and a problem of this chapter shows it once more with letters"}
+::: theorem thm:wfs-jump (The jump)
 Two guesses $x_0$ and $x_1$ came back as $g_0$ and $g_1$. The line through these two points has the slope
 $$ q = \frac{g_1 - g_0}{x_1 - x_0} , $$
 and if $q$ is not 1, it crosses the line of equal numbers at
 $$ x^* = x_1 + \frac{g_1 - x_1}{1 - q} . $$ {#eq:wfs-jump}
 If the rule of the plant is a straight line, then $x^*$ is its fixed point, and the jump is exact. The two guesses must be different.
+:::
+
+::: lean thm:wfs-jump
+**A computer checked this.** Lean checked where the line through two different guesses crosses the line of equal numbers: at $x^*$ and nowhere else, if $q$ is not 1. It also checked that the jump lands on the fixed point when the rule of the plant is a straight line. The rule of a real plant is often bent. Then the jump is only a new guess. It is often a better one, but this proof does not say so.
 :::
 
 You know this formula already, in another coat. $g_1 - x_1$ is the change of the last round. The jump says: go this step, and add at once all the steps that would follow. With $q = 0.5$ this makes the step twice as long, and with $q = 0.975$ it makes it 40 times as long.
@@ -74,7 +78,7 @@ Until now every slope was between 0 and 1. Can it be different? Take the two pan
 *Way B.* Use the water first. It gives $m_2 = 384.6$ kg. Then the heat gives $m_1 = 358.6$ kg. Go on: 387.7, 355.2, 391.6. It jumps to and fro as well, and each time a little *more*. This way never comes to an end.
 
 *The jump.* Take the first two rounds of the bad way: $x_0 = 384.6$ gave 358.65, and $x_1 = 358.65$ gave 387.72. So
-$$ q = \frac{387.72 - 358.65}{358.65 - 384.6} = -1.12 , \qquad x^* = 358.65 + \frac{387.72 - 358.65}{1 + 1.12} = \qty{372.4}{kg} . $$
+$$ q = \frac{\qty{387.72}{} - \qty{358.65}{}}{\qty{358.65}{} - \qty{384.6}{}} = \qty{-1.12}{} , \qquad x^* = \qty{358.65}{} + \frac{\qty{387.72}{} - \qty{358.65}{}}{1 + \qty{1.12}{}} = \qty{372.4}{kg} . $$
 
 *Answer.* 372.4 kg in the first pan and 396.8 kg in the second. This is the result of Chapter 8, and it came out of rounds that run away.
 

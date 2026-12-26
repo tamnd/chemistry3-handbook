@@ -1,0 +1,14 @@
+# Third act of the ring of six: hydroxide leaves from the enolate (move L), and a C=C stands beside the C=O.
+# Evidence: the general article on the Robinson annulation (en.wikipedia.org/wiki/Robinson_annulation), read. Arrows only: this record has no conditions.
+id: ring-act-three-water
+name: the ring loses hydroxide
+states:
+  - smiles: "[C:1]12([OH:11])[CH:2]([CH2:7][CH2:8][CH2:9][CH2:10]1)[CH2:3][CH2:4][C:5]([O-:15])=[CH:6]2"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.0, -1.5], 3: [0.866, 1], 4: [1.732, 0.5], 5: [1.732, -0.5], 15: [2.598, -1], 6: [0.866, -1]}
+    arrows:
+      - {from: 15, to: 5-15}
+      - {from: 5-6, to: 1-6}
+      - {from: 1-11, to: 11}
+    then: "->"
+  - smiles: "[C:1]12=[CH:6][C:5](=[O:15])[CH2:4][CH2:3][CH:2]1[CH2:7][CH2:8][CH2:9][CH2:10]2.[OH-:11]"
+    xy: {7: [-0.866, 1], 8: [-1.732, 0.5], 9: [-1.732, -0.5], 10: [-0.866, -1], 1: [0, -0.5], 2: [0, 0.5], 11: [0.0, -2.2], 3: [0.866, 1], 4: [1.732, 0.5], 5: [1.732, -0.5], 15: [2.598, -1], 6: [0.866, -1]}

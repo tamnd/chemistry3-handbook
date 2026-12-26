@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-02-summary-from-peak-to-formula from figs/A2/a2-02-summary-from-peak-to-formula.py, function summary; fig:mas-summary -->
-<metadata id="m3-figure">{"name": "a2-02-summary-from-peak-to-formula", "source": "figs/A2/a2-02-summary-from-peak-to-formula.py", "function": "summary", "labels": ["fig:mas-summary"], "sha256": "88686bed32f9ebf7ba64b367dc987177ffbb5cba402adfcd737f161dc01cbfba", "kind": "story", "sidecar": "8bc90af18f8080c94b503a127e614ae222ff00766e1c9a76cbfdf8ffbac680d4", "alt": "Four boxes in a row joined by arrows: the last group of peaks; is it whole, with gaps and odd or even; four decimals and a net; is D whole and what does the peak one unit higher say. From each box an arrow goes down to a grey struck out note. The last arrow leads to a box: one formula, or a short list for the next witness."}</metadata>
+<metadata id="m3-figure">{"name": "a2-02-summary-from-peak-to-formula", "source": "figs/A2/a2-02-summary-from-peak-to-formula.py", "function": "summary", "labels": ["fig:mas-summary"], "sha256": "88686bed32f9ebf7ba64b367dc987177ffbb5cba402adfcd737f161dc01cbfba", "kind": "story", "sidecar": "34d3a379681abe32f13d56f93a9216a740b09e9442b5dd399f4d4c2014565463", "alt": "Four boxes in a row joined by arrows: the last group of peaks; is it whole, with gaps and odd or even; four decimals and a net; is D whole and what does the peak one unit higher say. From each box an arrow goes down to a grey struck out note. The last arrow leads to a box: one formula, or a short list for the next witness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

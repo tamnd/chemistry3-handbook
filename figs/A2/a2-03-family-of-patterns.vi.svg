@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="252.07pt" viewBox="0 0 377.62 252.07">
 <!-- figure a2-03-family-of-patterns from figs/A2/a2-03-family-of-patterns.py, function family_of_patterns; fig:twp-family -->
-<metadata id="m3-figure">{"name": "a2-03-family-of-patterns", "source": "figs/A2/a2-03-family-of-patterns.py", "function": "family_of_patterns", "labels": ["fig:twp-family"], "sha256": "73834414560d1809adfda82920cf283d1b1a67d959048e1c6765eac849db1f16", "kind": "spectrum", "sidecar": "0a12abbed53403e5c1a2236b6c4c8ea34004f55aa703a663334afe9697f49f1f", "alt": "A grid with three columns for no, one and two bromine atoms and four rows for no to three chlorine atoms. Each field has the pattern with the heights above the bars. The first field has a single bar of 100. Chlorine three has 100, 96, 31 and 3, and bromine one has 100 and 97."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-family-of-patterns", "source": "figs/A2/a2-03-family-of-patterns.py", "function": "family_of_patterns", "labels": ["fig:twp-family"], "sha256": "0202bf0bd6aa707eba49faea0ea5c8e54827c1fd91290c8a7fd2403cbff88598", "kind": "spectrum", "sidecar": "0a12abbed53403e5c1a2236b6c4c8ea34004f55aa703a663334afe9697f49f1f", "alt": "A grid with three columns for no, one and two bromine atoms and four rows for no to three chlorine atoms. Each field has the pattern with the heights above the bars. The first field has a single bar of 100. Chlorine three has 100, 96, 31 and 3, and bromine one has 100 and 97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

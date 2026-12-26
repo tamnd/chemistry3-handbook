@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-laboratory-practice-and-safety/04-weighing-and-volume/solutions.md
-source_hash: c64cd066
+source_hash: df469ae1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -210,7 +210,7 @@ Một ống đong 100 mL có thể sai 0,35 mL [@hughes1959]. Nó chỉ cần đ
 Đủ chắc: độ chệch 2,5 g gần gấp ba sai số điển hình của trung bình. Sai số ấy sẽ bằng một phần mười độ chệch sau khoảng 120 lần đổ. Sau đó mà đổ thêm thì vô ích.
 :::
 ::: hint exr:wei-how-many-pours
-Trung bình của $N$ lần đổ phân tán $s/\sqrt{N}$ (Tập F3, @law:sca-mean-of-many). Hãy so nó với khoảng cách từ trung bình đến 99,7 g.
+Trung bình của $N$ lần đổ phân tán $s/\sqrt{N}$ (@law:sca-mean-of-many). Hãy so nó với khoảng cách từ trung bình đến 99,7 g.
 :::
 ::: solution exr:wei-how-many-pours
 Độ chệch là $99{,}7 - 97{,}2 = 2{,}5$ g. Trung bình của mười lần đổ có sai số điển hình là $2{,}7/\sqrt{10} = 0{,}85$ g. Vậy độ chệch gấp 2,9 lần sai số này. Nếu một cái ca không bị lệch thì trong một trăm lần thử, mỗi lần đổ mười lượt, chỉ khoảng hai lần trung bình trượt xa đến thế. Chương 7 của Tập F3 chỉ cách tìm ra một con số như vậy.

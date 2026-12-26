@@ -15,24 +15,24 @@ inputs:
     start: 35
 readout:
   - key: count
-    label: {en: "Small tanks that fill the large one", vi: "Số bể nhỏ chứa đầy bể lớn"}
+    label: {en: "Small tanks that fill the large one", vi: "Số bồn nhỏ đổ đầy bồn lớn"}
     digits: 0
   - key: large
-    label: {en: "Sheets of the large tank", vi: "Số tấm của bể lớn"}
+    label: {en: "Sheets of the large tank", vi: "Số tấm của bồn lớn"}
     digits: 0
   - key: small
-    label: {en: "Sheets of all small tanks", vi: "Số tấm của tất cả bể nhỏ"}
+    label: {en: "Sheets of all small tanks", vi: "Số tấm của tất cả bồn nhỏ"}
     digits: 0
 say:
   one:
     en: "Both are the same tank: 6 sheets."
-    vi: "Hai bên là cùng một bể: 6 tấm."
+    vi: "Hai bên là cùng một bồn: 6 tấm."
   two:
     en: "Twice as wide and high: 8 times the volume, 4 times the wall. Each litre has half the wall."
-    vi: "Rộng và cao gấp đôi: thể tích gấp 8, vách gấp 4. Mỗi lít chỉ cần một nửa vách."
+    vi: "Rộng và cao gấp đôi: thể tích gấp 8, vỏ gấp 4. Mỗi lít chỉ cần một nửa phần vỏ."
   more:
     en: "The volume grows with the cube of the size, the wall only with its square. The larger the tank, the less wall for each litre."
-    vi: "Thể tích tăng theo lập phương của kích thước, vách chỉ tăng theo bình phương. Bể càng lớn, vách cho mỗi lít càng ít."
+    vi: "Thể tích tăng theo lập phương của kích thước, vỏ chỉ tăng theo bình phương. Bồn càng lớn, phần vỏ cho mỗi lít càng ít."
 # By hand: 2^3 = 8 tanks, 6 x 2^2 = 24 sheets, 6 x 8 = 48 sheets.
 checks:
   - in: {size: 2, turn: 35}

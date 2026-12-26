@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.39pt" height="169.27pt" viewBox="0 0 331.39 169.27">
 <!-- figure i1-08-problem-carbon-dioxide-ice from figs/I1/i1-08-problems.py, function four_steps; fig:sil-problem-what-lets-go -->
-<metadata id="m3-figure">{"name": "i1-08-problem-carbon-dioxide-ice", "source": "figs/I1/i1-08-problems.py", "function": "four_steps", "labels": ["fig:sil-problem-what-lets-go"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "energy-profile", "alt": "Four steps up on one scale from a solid to its gas, for one mole. Dry ice to molecules of carbon dioxide 25 kJ/mol, quartz to molecules of silicon dioxide 589, diamond to carbon atoms 715, white tin to tin atoms 302."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-carbon-dioxide-ice", "source": "figs/I1/i1-08-problems.py", "function": "four_steps", "labels": ["fig:sil-problem-what-lets-go"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "energy-profile", "alt": "Four steps up on one scale from a solid to its gas, for one mole. Dry ice to molecules of carbon dioxide 25 kJ/mol, quartz to molecules of silicon dioxide 589, diamond to carbon atoms 715, white tin to tin atoms 302."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

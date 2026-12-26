@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-02-lab-hunt-table from figs/F5/f5-02-break.py, function hunt_table; fig:tst-lab-table -->
-<metadata id="m3-figure">{"name": "f5-02-lab-hunt-table", "source": "figs/F5/f5-02-break.py", "function": "hunt_table", "labels": ["fig:tst-lab-table"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "An empty table for the laboratory. The first column is for the test, then come eight narrow columns a to h, then a column for the right copy, which must stay green. The first line is filled in: H2O, green for all."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-lab-hunt-table", "source": "figs/F5/f5-02-break.py", "function": "hunt_table", "labels": ["fig:tst-lab-table"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "alt": "An empty table for the laboratory. The first column is for the test, then come eight narrow columns a to h, then a column for the right copy, which must stay green. The first line is filled in: H2O, green for all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

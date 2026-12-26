@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-10-two-tables-two-numbers from figs/I2/i2-10-two-tables-two-numbers.py, function tables; fig:stb-two-tables -->
-<metadata id="m3-figure">{"name": "i2-10-two-tables-two-numbers", "source": "figs/I2/i2-10-two-tables-two-numbers.py", "function": "tables", "labels": ["fig:stb-two-tables"], "sha256": "906960326d0af41203c326eacdee24089a14eb633be3814de1846a5ca0a27779", "kind": "graph", "alt": "Two long bars, each of three blocks. The upper one is 7.66 and 6.40 and 4.55 long, in all 18.61. The lower one is 7.32, 6.18 and 4.10 long, in all 17.6."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-two-tables-two-numbers", "source": "figs/I2/i2-10-two-tables-two-numbers.py", "function": "tables", "labels": ["fig:stb-two-tables"], "sha256": "f7767d4d41a293bb3eabc82524e30c7dc0de8fd8058a43bcc40885a31b4dc32e", "kind": "graph", "alt": "Two long bars, each of three blocks. The upper one is 7.66 and 6.40 and 4.55 long, in all 18.61. The lower one is 7.32, 6.18 and 4.10 long, in all 17.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

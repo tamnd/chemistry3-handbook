@@ -26,8 +26,8 @@ chbFigure("rec-follow-one-through-the-loop", (function () {
       out += '<circle cx="256" cy="224" r="6" fill="' + NEW + '" fill-opacity="0.75"/>' + text(268, 228, vi ? "vừa phản ứng ở vòng này" : "reacted in this round", "start");
       out += '<circle cx="256" cy="244" r="6" fill="' + GREEN + '" fill-opacity="0.45"/>' + text(268, 248, vi ? "đã phản ứng từ trước" : "reacted before", "start");
       out += line("M244 100H332M396 100H456M456 100V46H276V94M272 88L276 95L280 88", null, 1.6) + '<rect class="axis" x="332" y="80" width="64" height="40"/>' + text(364, 104, vi ? "phản ứng" : "react");
-      out += line("M426 100V152M422 145L426 152L430 145", GREEN) + text(420, 170, vi ? "amoniac" : "ammonia");
-      out += text(366, 36, vi ? "quay lại" : "comes back");
+      out += line("M426 100V152M422 145L426 152L430 145", GREEN) + text(420, 170, vi ? "ammonia" : "ammonia");
+      out += text(366, 36, vi ? "quay về" : "comes back");
       var back = n > 0 && n < LUCK, made = n >= LUCK;
       out += '<circle cx="' + (made ? 426 : back ? 320 : 254) + '" cy="' + (made ? 132 : back ? 46 : 100) + '" r="6" fill="' + ROUND + '"/>';
       return out + text(256, 186, vi ? (made ? "phân tử đánh dấu: phản ứng ở vòng 7" : "phân tử đánh dấu: còn trong vòng") : made ? "the marked one: it reacted in round 7" : "the marked one: still on its way", "start", ";fill:" + ROUND);

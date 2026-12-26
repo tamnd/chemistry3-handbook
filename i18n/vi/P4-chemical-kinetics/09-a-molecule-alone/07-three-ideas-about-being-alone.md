@@ -1,7 +1,7 @@
 ---
 title: Ba ý nghĩ về việc ở một mình
 source: content/P4-chemical-kinetics/09-a-molecule-alone/07-three-ideas-about-being-alone.md
-source_hash: 5608967d
+source_hash: b5fd177d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Chúng tôi không tìm được nghiên cứu nào về ý nghĩ này.
 
 **Điều đúng trong đó.** M không bị dùng hết, và nhiều M hơn có thể nghĩa là tốc độ lớn hơn. Khi dùng từ này theo nghĩa rộng, có người cũng gọi nó như thế.
 
-**Điều sai.** Một chất xúc tác mở ra *một con đường khác* có đèo thấp hơn (@def:cat-catalyst ở P2). M không mở con đường nào khác và không hạ thấp cái gì. Nó mang năng lượng đi, mang năng lượng đến. Nó làm việc này mà không cần chút hoá học nào, và helium cũng làm được. Và khi đã có đủ M, thêm nữa cũng chẳng được gì.
+**Điều sai.** Một chất xúc tác mở ra *một con đường khác* có đèo thấp hơn (@def:cat-catalyst). M không mở con đường nào khác và không hạ thấp cái gì. Nó mang năng lượng đi, mang năng lượng đến. Nó làm việc này mà không cần chút hoá học nào, và helium cũng làm được. Và khi đã có đủ M, thêm nữa cũng chẳng được gì.
 
 **Một phép thử.** M có rời giai đoạn với đúng năng lượng mà nó mang đến không? Sau một lần ghép lại, nó bay đi nhanh hơn (@sec:alo-nowhere).
 

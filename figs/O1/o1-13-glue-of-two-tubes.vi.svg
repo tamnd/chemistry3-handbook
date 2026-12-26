@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-13-glue-of-two-tubes from figs/O1/o1-13-glue-of-two-tubes.py, function glue; fig:oxy-glue -->
-<metadata id="m3-figure">{"name": "o1-13-glue-of-two-tubes", "source": "figs/O1/o1-13-glue-of-two-tubes.py", "function": "glue", "labels": ["fig:oxy-glue"], "sha256": "41cba4dbbb550873986fc4f16bddb9150c5f15b528f8760ac89e5a1ab41a2740", "kind": "particles", "sidecar": "4c91dab53dc90c10b58b32854c291f2c72c00a0827b39ae0e26175ec8317cfa3", "alt": "Left: in tube 1 three wavy chains with a small ring of three at each end. In tube 2 short molecules with two blue knots, the groups NH2. Right: a net. Each blue knot holds up to two chains, and at the edge two rings are still closed."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-glue-of-two-tubes", "source": "figs/O1/o1-13-glue-of-two-tubes.py", "function": "glue", "labels": ["fig:oxy-glue"], "sha256": "b49d2479d8604aca9480947ce7f115b955d5b759c4420b3ebee44eaf83fcb769", "kind": "particles", "sidecar": "4c91dab53dc90c10b58b32854c291f2c72c00a0827b39ae0e26175ec8317cfa3", "alt": "Left: in tube 1 three wavy chains with a small ring of three at each end. In tube 2 short molecules with two blue knots, the groups NH2. Right: a net. Each blue knot holds up to two chains, and at the edge two rings are still closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

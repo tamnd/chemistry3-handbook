@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s1-05-three-rows from figs/S1/s1-05-three-rows.py, function three_rows; fig:clr-three-rows -->
-<metadata id="m3-figure">{"name": "s1-05-three-rows", "source": "figs/S1/s1-05-three-rows.py", "function": "three_rows", "labels": ["fig:clr-three-rows"], "sha256": "4113b373e160d06c1a0124958b1ea596d6e54a7bb2ce9a10dde47ad3bf43ff60", "kind": "drawing", "alt": "Three rows with the words clear, cloudy and dark. Clear: a drinking glass and a window. Cloudy: baking paper on a picture of a cat, and a lampshade. Dark: a wooden door and a boot."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-three-rows", "source": "figs/S1/s1-05-three-rows.py", "function": "three_rows", "labels": ["fig:clr-three-rows"], "sha256": "8b97f55efa5f017eef02fbe08e2b0283003765fac1a36771b6612bb81acb08e1", "kind": "drawing", "alt": "Three rows with the words clear, cloudy and dark. Clear: a drinking glass and a window. Cloudy: baking paper on a picture of a cat, and a lampshade. Dark: a wooden door and a boot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o2-02-problem-judge-three from figs/O2/o2-02-problem-judge-three.py, function judge; fig:add-problem-judge -->
-<metadata id="m3-figure">{"name": "o2-02-problem-judge-three", "source": "figs/O2/o2-02-problem-judge-three.py", "function": "judge", "labels": ["fig:add-problem-judge"], "sha256": "e763f75ef6b5590baed11be71465916ae70bb275255d46c71c8b18f461cb1386", "kind": "mechanism", "alt": "Three frames with the word acid. A: a hydroxide ion gives a pair to the carbon atom of acetone. B: a water molecule gives a pair to the carbon atom of acetone with a proton on its oxygen atom. C: a water molecule gives a pair to the oxygen atom of acetone with a proton."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-problem-judge-three", "source": "figs/O2/o2-02-problem-judge-three.py", "function": "judge", "labels": ["fig:add-problem-judge"], "sha256": "598036b5fe86d809aea222c0e1df9327af63328d8a6c4061ae5cd0fd1b819722", "kind": "mechanism", "alt": "Three frames with the word acid. A: a hydroxide ion gives a pair to the carbon atom of acetone. B: a water molecule gives a pair to the carbon atom of acetone with a proton on its oxygen atom. C: a water molecule gives a pair to the oxygen atom of acetone with a proton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

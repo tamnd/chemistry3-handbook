@@ -1,0 +1,11 @@
+key: pubchemiodine2026
+type: web
+title: "PubChem, compound 807, iodine"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/807
+accessed: 2026-12-25
+open: true
+note: "GHS classification: H312 harmful in contact with skin, H332 harmful if inhaled."
+uses:
+  P5/04: "Iodine is harmful to breathe and on the skin, at its first mention."

@@ -1,0 +1,15 @@
+key: gutow2005
+type: article
+title: "Halide (Cl⁻) Quenching of Quinine Sulfate Fluorescence: A Time-Resolved Fluorescence Experiment for Physical Chemistry"
+authors: [J. H. Gutow]
+journal: Journal of Chemical Education
+year: 2005
+volume: 82
+issue: 2
+pages: "302"
+doi: 10.1021/ed082p302
+accessed: 2026-12-24
+open: false
+note: "Read in the copy of a course at Colorado State University."
+uses:
+  A3/05: "How fast chloride ions put the glow of quinine out."

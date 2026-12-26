@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure b1-11-stiff-in-the-cold from figs/B1/b1-11-stiff-in-the-cold.py, function f; fig:lip-stiff -->
-<metadata id="m3-figure">{"name": "b1-11-stiff-in-the-cold", "source": "figs/B1/b1-11-stiff-in-the-cold.py", "function": "f", "labels": ["fig:lip-stiff"], "sha256": "49e157657256262d133659872f1b028ce9a6e0749a4d44e0c9fe5a1b52684d6d", "kind": "graph", "alt": "The order of the tails against temperature from 0 to 80 °C, without numbers on the upright scale. The curve of a sheet of one lipid stays high, falls suddenly at 41 °C and stays low. The curve of a mixed sheet with cholesterol falls slowly and has no jump. Left four signs with straight tails that stand close, right four signs with wavy tails and more room."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-stiff-in-the-cold", "source": "figs/B1/b1-11-stiff-in-the-cold.py", "function": "f", "labels": ["fig:lip-stiff"], "sha256": "bf2518f1a2db690b43b49983bb2bfe52631107e7ca97bcc63271e0db7549cccd", "kind": "graph", "alt": "The order of the tails against temperature from 0 to 80 °C, without numbers on the upright scale. The curve of a sheet of one lipid stays high, falls suddenly at 41 °C and stays low. The curve of a mixed sheet with cholesterol falls slowly and has no jump. Left four signs with straight tails that stand close, right four signs with wavy tails and more room."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

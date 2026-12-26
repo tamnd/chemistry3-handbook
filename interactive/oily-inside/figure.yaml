@@ -22,7 +22,7 @@ inputs:
     start: 0
 readout:
   - key: oily
-    label: {en: "Oily ones among them", vi: "Số mạch bên kị nước trong đó"}
+    label: {en: "Oily ones among them", vi: "Số mạch bên như dầu trong đó"}
     digits: 0
   - key: lot
     label: {en: "Expected if the places were given by lot", vi: "Số dự kiến nếu các vị trí được bốc thăm"}
@@ -33,16 +33,16 @@ say:
     vi: "Chỉ có đường đi của chuỗi. Phần giữa trông như trống rỗng, nhưng không phải vậy. Hãy vẽ lần lượt từng mạch bên."
   oily:
     en: "The last side chain drawn is oily, and so are most of the others. Watch how the heap in the middle grows."
-    vi: "Mạch bên cuối cùng kị nước, giống phần lớn các mạch trước nó. Hãy xem đống ở giữa lớn dần."
+    vi: "Mạch bên cuối cùng là một mạch như dầu, giống phần lớn các mạch trước nó. Hãy xem đống ở giữa lớn dần."
   lysine:
     en: "Lysine 27 is not oily at its end. Its plus lies beside the minus of aspartate 52, so it can stay inside."
-    vi: "Lysine 27 không kị nước ở đầu mút. Điện tích dương của nó nằm cạnh điện tích âm của aspartat 52, nên nó ở được bên trong."
+    vi: "Lysine 27 không như dầu ở đầu mút. Điện tích dương của nó nằm cạnh điện tích âm của aspartate 52, nên nó ở được bên trong."
   glutamine:
     en: "Glutamine 41 is the second one in the middle that is not oily. Before and after it come oily ones."
-    vi: "Glutamine 41 là mạch thứ hai ở giữa không kị nước. Trước và sau nó đều là mạch kị nước."
+    vi: "Glutamine 41 là mạch thứ hai ở giữa không như dầu. Trước và sau nó đều là mạch như dầu."
   all:
     en: "The 17 innermost side chains, and 15 of them are oily. Turn the molecule: the heap fills the space inside the path from every side."
-    vi: "17 mạch bên trong cùng, và 15 mạch trong số đó kị nước. Hãy xoay phân tử: nhìn từ phía nào, đống này cũng lấp đầy khoảng trống bên trong."
+    vi: "17 mạch bên trong cùng, và 15 mạch trong số đó như dầu. Hãy xoay phân tử: nhìn từ phía nào, đống này cũng lấp đầy khoảng trống bên trong."
 # By hand: 15 of 17, 28/76 of the number drawn.
 checks:
   - in: {count: 17, turn: 0, tilt: 0}

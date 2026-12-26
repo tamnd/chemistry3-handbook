@@ -131,7 +131,7 @@ A bar of metal has the volume $V$. When it becomes a calx, its weight in air ris
 2. Put in the bar of Brun: $\Delta = 214$ g and $V = 160$ cm³. What sign has the result, and what does it mean?
 3. Keep phlogiston at zero weight instead, and let the *air* be as dense as you need. How dense must it be? Is this more or less than water, and more or less than mercury?
 4. For which gain would the theory have been safe? Give the largest gain in percent that air of 1.2 g/L can explain for tin, with 7.3 g in each cubic centimetre.
-5. Lavoisier had 8 ounces of tin, which are 4,608 grains. How many grains can the air explain there? Compare with the 10 grains that he found.
+5. Lavoisier had 8 ounces of tin, which are 4608 grains. How many grains can the air explain there? Compare with the 10 grains that he found.
 :::
 
 ::: exercise exr:phg-defend (Defend it against the closed glass) {level=3 kind=context views=true}

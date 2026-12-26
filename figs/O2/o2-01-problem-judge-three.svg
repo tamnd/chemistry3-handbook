@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure o2-01-problem-judge-three from figs/O2/o2-01-problem-judge-three.py, function judge; fig:mov-problem-judge -->
-<metadata id="m3-figure">{"name": "o2-01-problem-judge-three", "source": "figs/O2/o2-01-problem-judge-three.py", "function": "judge", "labels": ["fig:mov-problem-judge"], "sha256": "df92b42621efb065a5423df98461f88346de525e3df9b289a66d39cdea5d6307", "kind": "mechanism", "alt": "Ammonia and acetone three times. A: a curved arrow from the carbon atom of C=O to nitrogen, and one from the double bond to oxygen. B: an arrow from the lone pair of nitrogen to carbon, and one from the double bond to oxygen. C: an arrow from the lone pair of nitrogen to carbon, and one from the bond between carbon and a CH3 group to this CH3 group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-judge-three", "source": "figs/O2/o2-01-problem-judge-three.py", "function": "judge", "labels": ["fig:mov-problem-judge"], "sha256": "dd326dc40309ef22c18c9c7d2c13d6750dbbc40c9dd3f05e485bd1e5679e6d46", "kind": "mechanism", "alt": "Ammonia and acetone three times. A: a curved arrow from the carbon atom of C=O to nitrogen, and one from the double bond to oxygen. B: an arrow from the lone pair of nitrogen to carbon, and one from the double bond to oxygen. C: an arrow from the lone pair of nitrogen to carbon, and one from the bond between carbon and a CH3 group to this CH3 group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

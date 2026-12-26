@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-03-problem-three-films from figs/S14/s14-03-problem-three-films.py, function three_films; fig:brg-problem-three-films -->
-<metadata id="m3-figure">{"name": "s14-03-problem-three-films", "source": "figs/S14/s14-03-problem-three-films.py", "function": "three_films", "labels": ["fig:brg-problem-three-films"], "sha256": "f8bebc13a8d53406873f95c2aacf19be1dc3225f61bd3951e7f080405f0bf118", "kind": "spectrum", "sidecar": "2fb2b48bd3c386a582f68bad30785245f4e66c10874aca7d9c4f978cf4e30e50", "alt": "Three dark strips over one scale from 0 to 90 centimetres, with the lamp at 0. The first red picture of film A stands a little over 33 centimetres, that of B a little over 81, that of C a little over 19."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-problem-three-films", "source": "figs/S14/s14-03-problem-three-films.py", "function": "three_films", "labels": ["fig:brg-problem-three-films"], "sha256": "f8bebc13a8d53406873f95c2aacf19be1dc3225f61bd3951e7f080405f0bf118", "kind": "spectrum", "sidecar": "9e251f4e5dcebd52ac4ffb22e2cdbe934b016f65b1d2269ea2c5a75b09d8a844", "alt": "Three dark strips over one scale from 0 to 90 centimetres, with the lamp at 0. The first red picture of film A stands a little over 33 centimetres, that of B a little over 81, that of C a little over 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

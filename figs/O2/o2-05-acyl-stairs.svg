@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-05-acyl-stairs from figs/O2/o2-05-acyl-stairs.py, function stairs; fig:acy-stairs -->
-<metadata id="m3-figure">{"name": "o2-05-acyl-stairs", "source": "figs/O2/o2-05-acyl-stairs.py", "function": "stairs", "labels": ["fig:acy-stairs"], "sha256": "91af3055b71aefb26229a920f32498c65b59b7dfce78f35e3527071cbec9233f", "kind": "structure", "alt": "Three fields. Left, the start: a thioester, R-CO-SR. Middle: a carbon atom with four single bonds, to R, to O minus, to SR with the number 10.6 and to OR with the number 16. A ring marks SR, the group with the lower number. Right, the end: an ester, R-CO-OR. Below stands: down the ladder."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-acyl-stairs", "source": "figs/O2/o2-05-acyl-stairs.py", "function": "stairs", "labels": ["fig:acy-stairs"], "sha256": "ebc3937ea67e995d078f7e9993da17742c919d676335c2a2af079594da2cb580", "kind": "structure", "alt": "Three fields. Left, the start: a thioester, R-CO-SR. Middle: a carbon atom with four single bonds, to R, to O minus, to SR with the number 10.6 and to OR with the number 16. A ring marks SR, the group with the lower number. Right, the end: an ester, R-CO-OR. Below stands: down the ladder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

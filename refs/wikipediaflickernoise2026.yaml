@@ -1,0 +1,11 @@
+key: wikipediaflickernoise2026
+type: web
+title: "Flicker noise"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Flicker_noise"
+accessed: 2026-12-25
+open: true
+note: "Read for this: noise that is larger the lower the frequency is, that averaging does not help against it at the lowest frequencies, and that chopping moves the signal away from it."
+uses:
+  A3/02: "Slow noise, and light that is chopped."

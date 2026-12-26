@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-09-problem-three-drawings from figs/I2/i2-09-problem-three-drawings.py, function three; fig:hsb-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-09-problem-three-drawings", "source": "figs/I2/i2-09-problem-three-drawings.py", "function": "three", "labels": ["fig:hsb-three-drawings"], "sha256": "5e3ab45cb77b08d4b6a389b34125485d7acdf2e30dfe2e0e6bdf7c6903438784", "kind": "graph", "alt": "Three graphs with fluoride, chloride, bromide and iodide. P falls steeply, and its axis has no numbers. Q rises from 0.4 to 6.6. R stays between 1.5 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-problem-three-drawings", "source": "figs/I2/i2-09-problem-three-drawings.py", "function": "three", "labels": ["fig:hsb-three-drawings"], "sha256": "364758229821a457bcf265ea41737a7de2110b331f57cb01f51be5a7c153cc65", "kind": "graph", "alt": "Three graphs with fluoride, chloride, bromide and iodide. P falls steeply, and its axis has no numbers. Q rises from 0.4 to 6.6. R stays between 1.5 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

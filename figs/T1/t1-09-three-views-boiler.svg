@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t1-09-three-views-boiler from figs/T1/t1-09-three-views-boiler.py, function way; fig:enr-three-views-boiler -->
-<metadata id="m3-figure">{"name": "t1-09-three-views-boiler", "source": "figs/T1/t1-09-three-views-boiler.py", "function": "way", "labels": ["fig:enr-three-views-boiler"], "sha256": "b6a2596715722dd745588aea83a5aa9f66fd904c492de0b5ea5578f70c8a01be", "kind": "three-views", "alt": "Three views of a boiler. What you see: a box with flames, gas and air go in, smoke goes out by a pipe, and cold water comes out warm. What the molecules do: one methane and two oxygen become one carbon dioxide and two water, and two nitrogen stay as they are. What the account says: the gas and the air stand high, the smoke stands lower, and the difference is the heat for the water."}</metadata>
+<metadata id="m3-figure">{"name": "t1-09-three-views-boiler", "source": "figs/T1/t1-09-three-views-boiler.py", "function": "way", "labels": ["fig:enr-three-views-boiler"], "sha256": "9a9860c249cff3a70ab010002eadf9357905eaed377fa1c344a24c42035da29b", "kind": "three-views", "alt": "Three views of a boiler. What you see: a box with flames, gas and air go in, smoke goes out by a pipe, and cold water comes out warm. What the molecules do: one methane and two oxygen become one carbon dioxide and two water, and two nitrogen stay as they are. What the account says: the gas and the air stand high, the smoke stands lower, and the difference is the heat for the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

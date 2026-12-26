@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure o1-09-answer-one-heavy-atom from figs/O1/o1-09-answer-one-heavy-atom.py, function answer_heavy; fig:eli-answer-heavy -->
-<metadata id="m3-figure">{"name": "o1-09-answer-one-heavy-atom", "source": "figs/O1/o1-09-answer-one-heavy-atom.py", "function": "answer_heavy", "labels": ["fig:eli-answer-heavy"], "sha256": "aa82b326a70866b2c35fb636439202e03a0580548491ced04f3897848c0aa963", "kind": "structure", "alt": "Four Newman circles with Br at the top and CH3 at the lower right in front. P with H at the bottom behind: Z, keeps D. P with D at the bottom: E, no D. Q with H at the bottom: E, keeps D. Q with D at the bottom: Z, no D."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-answer-one-heavy-atom", "source": "figs/O1/o1-09-answer-one-heavy-atom.py", "function": "answer_heavy", "labels": ["fig:eli-answer-heavy"], "sha256": "41abb7d0c813328565136708c363f579d5a49d051c9b20f01408e3a638fc0e1b", "kind": "structure", "alt": "Four Newman circles with Br at the top and CH3 at the lower right in front. P with H at the bottom behind: Z, keeps D. P with D at the bottom: E, no D. Q with H at the bottom: E, keeps D. Q with D at the bottom: Z, no D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

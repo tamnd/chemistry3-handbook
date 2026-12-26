@@ -1,0 +1,15 @@
+key: johnson1928
+type: article
+authors:
+  - "J. B. Johnson"
+title: "Thermal Agitation of Electricity in Conductors"
+journal: "Physical Review"
+volume: "32"
+number: "1"
+year: 1928
+pages: "97-109"
+doi: "10.1103/PhysRev.32.97"
+open: false
+note: "We read the summary in the register OpenAlex, and not the paper."
+uses:
+  A3/02: "Who measured the noise of a warm conductor, and that it depends on the resistance and on the temperature."

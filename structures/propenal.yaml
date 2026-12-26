@@ -1,0 +1,23 @@
+id: propenal
+name: propenal
+formula: C3H4O
+charge: 0
+smiles: "C=CC=O"
+layout:
+  by: hand
+  xy:
+    - [-1.299, -0.25]
+    - [-0.433, 0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry of trans-propenal, page casno=107028: the table of places in angstroms'
+  xyz:
+    - [1.2291, 1.2662, 0]
+    - [0, 0.72, 0]
+    - [-0.1496, -0.7423, 0]
+    - [-1.2313, -1.3044, 0]
+    - [1.3716, 2.3428, 0]
+    - [2.1072, 0.6273, 0]
+    - [-0.9066, 1.3142, 0]
+    - [0.8007, -1.312, 0]

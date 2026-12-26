@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-07-two-mirrors from figs/F5/f5-07-mirror.py, function mirrors; fig:fou-two-mirrors -->
-<metadata id="m3-figure">{"name": "f5-07-two-mirrors", "source": "figs/F5/f5-07-mirror.py", "function": "mirrors", "labels": ["fig:fou-two-mirrors"], "sha256": "1240af893c2c9f7966cd31d63decad72dfc366bd0b1d57d2e5c21da3ffb14486", "kind": "apparatus", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "The instrument from above. A lamp on the left sends a beam to a slanted plate in the middle. One half goes up to a mirror that stands still. The other half goes on to the right, to a mirror that is moved from its dashed place by the distance d. Both come back to the plate and go down together, through the sample, to the detector."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-two-mirrors", "source": "figs/F5/f5-07-mirror.py", "function": "mirrors", "labels": ["fig:fou-two-mirrors"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "apparatus", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "The instrument from above. A lamp on the left sends a beam to a slanted plate in the middle. One half goes up to a mirror that stands still. The other half goes on to the right, to a mirror that is moved from its dashed place by the distance d. Both come back to the plate and go down together, through the sample, to the detector."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

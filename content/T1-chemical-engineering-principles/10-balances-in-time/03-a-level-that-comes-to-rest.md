@@ -67,6 +67,10 @@ $$ m = \dot m_\mathrm{in}\,\tau\,\left(1 - \mathrm{e}^{-t/\tau}\right) . $$ {#eq
 The content goes to $m_\infty = \dot m_\mathrm{in}\,\tau$. After three mean times it is within 5 percent of it.
 :::
 
+::: lean thm:tim-to-rest
+**A computer checked this.** Lean checked that the account and the curve of @eq:tim-to-rest say the same. The content comes as near to $\dot m_\mathrm{in}\,\tau$ as you like, and from three mean times on more than 95 percent of it are there. That the flow is steady, and that the share $1/\tau$ does not change, went in as it is.
+:::
+
 *Why?* The account is $\mathrm{d}m/\mathrm{d}t = \dot m_\mathrm{in} - m/\tau$. At rest it is zero, so $m_\infty = \dot m_\mathrm{in}\,\tau$. Now do not ask for the content but for the *distance* to the end, $m_\infty - m$. This distance washes out like the salt in our tank, with the same $\tau$. Volume F1 has the steps (@der:req-distance). At the start the distance is all of $m_\infty$, and after three mean times 5 percent of it are left.
 
 So you need two questions and no calculus. *Where does it end?* Flow times mean time. *When is it there?* After about three mean times. Everything else is the same curve each time (@fig:tim-start-of-a-leaking-tank).
@@ -81,7 +85,7 @@ Three people sit in a room with 50 m³ of air. Each one breathes out 0.018 m³ o
 *The mean time:* $\tau = 50/30 = 1.67$ h.
 
 *The end:* in come $3 \times 0.018 = 0.054$ m³/h. At rest as much must leave with the 30 m³/h of air. So the air has
-$$ \frac{\qty{0.054}{m^3/h}}{\qty{30}{m^3/h}} = 0.0018 $$
+$$ \frac{\qty{0.054}{m^3/h}}{\qty{30}{m^3/h}} = \qty{0.0018}{} $$
 more carbon dioxide than the air outside. That is 1800 ppm. With about 420 ppm outside the room comes to 2220 ppm.
 
 *When?* After three mean times, so after 5 hours, it is within 90 ppm of this. After the first hour it is at $420 + 1800 \times (1 - \mathrm{e}^{-0.6}) = 1230$ ppm.

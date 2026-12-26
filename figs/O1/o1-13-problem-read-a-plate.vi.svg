@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="205.27pt" viewBox="0 0 301.76 205.27">
 <!-- figure o1-13-problem-read-a-plate from figs/O1/o1-13-problem-read-a-plate.py, function read_a_plate; fig:oxy-problem-plate -->
-<metadata id="m3-figure">{"name": "o1-13-problem-read-a-plate", "source": "figs/O1/o1-13-problem-read-a-plate.py", "function": "read_a_plate", "labels": ["fig:oxy-problem-plate"], "sha256": "29de9b44239998f6b2e8898997f03d0b321aeabf0a7210112e253110dbbca1e7", "kind": "apparatus", "sidecar": "9d814971e0303d16950f612d2e6c57fb3503c2379aa4829946b4211f52f063d3", "alt": "A plate with a scale from 0 at the start to 60 millimetres at the front. Lane 1 has a spot at 15 millimetres and lane 2 a spot at 39. Lane 3 has a small spot at 15, a large one at 39 and a weak one at 5."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-problem-read-a-plate", "source": "figs/O1/o1-13-problem-read-a-plate.py", "function": "read_a_plate", "labels": ["fig:oxy-problem-plate"], "sha256": "9c8c035c6d52d104dbd1416235d3668e6535d6520a59529db82c0f9be22a7306", "kind": "apparatus", "sidecar": "9d814971e0303d16950f612d2e6c57fb3503c2379aa4829946b4211f52f063d3", "alt": "A plate with a scale from 0 at the start to 60 millimetres at the front. Lane 1 has a spot at 15 millimetres and lane 2 a spot at 39. Lane 3 has a small spot at 15, a large one at 39 and a weak one at 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,57 @@
+# P5, chapter 3. Four small molecules with their three axes, to turn. The still picture is figs/P5/p5-03-four-shapes.py, with the same lengths and the same kinds of lines.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Molecule: 1 CO₂, 2 NH₃, 3 CH₄, 4 H₂O", vi: "Phân tử: 1 CO₂, 2 NH₃, 3 CH₄, 4 H₂O"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+readout:
+  - key: a
+    label: {en: "Smallest moment", vi: "Mômen nhỏ nhất"}
+    unit: "u Å²"
+    digits: 2
+  - key: b
+    label: {en: "Middle one", vi: "Mômen ở giữa"}
+    unit: "u Å²"
+    digits: 2
+  - key: c
+    label: {en: "Largest moment", vi: "Mômen lớn nhất"}
+    unit: "u Å²"
+    digits: 2
+say:
+  stick:
+    en: "A stick. All atoms lie on the dashed axis, so the moment around it is zero. The other two are equal."
+    vi: "Một cây gậy. Mọi nguyên tử nằm trên trục nét gạch, nên mômen quanh trục này bằng không. Hai mômen kia bằng nhau."
+  top:
+    en: "A top. Look along the dashed axis: a third of a turn brings the molecule back to itself."
+    vi: "Một con quay. Hãy nhìn dọc theo trục nét gạch: xoay một phần ba vòng là phân tử trùng với chính nó."
+  ball:
+    en: "A ball for all turning: three equal moments, although the molecule looks like a pyramid."
+    vi: "Khi quay, nó như một quả cầu: ba mômen bằng nhau, dù phân tử trông như một hình chóp."
+  crooked:
+    en: "Three different moments. No turn of less than a half brings the molecule back to itself."
+    vi: "Ba mômen khác nhau. Không phép xoay nào nhỏ hơn nửa vòng đưa phân tử về trùng với chính nó."
+# From a second program in Python, _p5_03_shapes.py, which was written before this one.
+checks:
+  - in: {n: 1, turn: 25, tilt: 20}
+    out: {a: 0.0, b: 43.04551417152, c: 43.04551417152, say: stick}
+  - in: {n: 2, turn: -90, tilt: 90}
+    out: {a: 1.6897673928175843, b: 1.6897673928175845, c: 2.657518809531052, say: top}
+  - in: {n: 3, turn: 0, tilt: 0}
+    out: {a: 3.175506167658854, b: 3.175506167658854, c: 3.175506167658854, say: ball}
+  - in: {n: 4, turn: 180, tilt: -90}
+    out: {a: 0.6157606299110565, b: 1.1565333965930038, c: 1.77229402650406, say: crooked}

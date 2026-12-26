@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-07-there-and-back from figs/F5/f5-07-eight.py, function there; fig:fou-there-and-back -->
-<metadata id="m3-figure">{"name": "f5-07-there-and-back", "source": "figs/F5/f5-07-eight.py", "function": "there", "labels": ["fig:fou-there-and-back"], "sha256": "a00d3a045dd1df822a16ee6ea1a73bd3ff322f0e3f94ea19f3623ef988afc00a", "kind": "drawing", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "Three small graphs in a row. Eight readings, an arrow with the word Forward, eight numbers, an arrow with the word Back, and the same eight readings again."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-there-and-back", "source": "figs/F5/f5-07-eight.py", "function": "there", "labels": ["fig:fou-there-and-back"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "drawing", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "Three small graphs in a row. Eight readings, an arrow with the word Forward, eight numbers, an arrow with the word Back, and the same eight readings again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

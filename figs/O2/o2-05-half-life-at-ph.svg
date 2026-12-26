@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.05pt" height="198.07pt" viewBox="0 0 377.05 198.07">
 <!-- figure o2-05-half-life-at-ph from figs/O2/o2-05-half-life-at-ph.py, function bars; fig:acy-half-life-at-ph -->
-<metadata id="m3-figure">{"name": "o2-05-half-life-at-ph", "source": "figs/O2/o2-05-half-life-at-ph.py", "function": "bars", "labels": ["fig:acy-half-life-at-ph"], "sha256": "6295cad8f7dcb5f848bc15eb61ae7b465aed6854a2fb8c36df45d1f025ec8332", "kind": "graph", "alt": "A line for the pH from 0 to 14 with a mark at 7. Below it two bars on a line with powers of ten from one minute to one million years: ethyl acetate ends at 2.0 years and acetamide at 3,960 years."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-half-life-at-ph", "source": "figs/O2/o2-05-half-life-at-ph.py", "function": "bars", "labels": ["fig:acy-half-life-at-ph"], "sha256": "3d5c3611f664c70eeb0a92acbd793f1b7d0b41f9982d706dad5f3cd4aba22bad", "kind": "graph", "alt": "A line for the pH from 0 to 14 with a mark at 7. Below it two bars on a line with powers of ten from one minute to one million years: ethyl acetate ends at 2.0 years and acetamide at 3,960 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

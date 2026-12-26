@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure o2-03-imine-carries-a-group from figs/O2/o2-03-imine-carries-a-group.py, function carries; fig:imi-carries -->
-<metadata id="m3-figure">{"name": "o2-03-imine-carries-a-group", "source": "figs/O2/o2-03-imine-carries-a-group.py", "function": "carries", "labels": ["fig:imi-carries"], "sha256": "5013d8d367039b8cba284dc4202484d5731257f67084a9f4ea7523d5d57c96d6", "kind": "mechanism", "alt": "Four drawings, with a ring that has a phosphate group in each. First, the ring with an aldehyde group, and an amino acid beside it. They give the second: an imine with the double bond at the side of the ring. In the third the double bond is on the other side of nitrogen, at the carbon atom of the amino acid. Water gives the fourth: the ring with a CH2-NH2 group, and a keto acid."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-imine-carries-a-group", "source": "figs/O2/o2-03-imine-carries-a-group.py", "function": "carries", "labels": ["fig:imi-carries"], "sha256": "459402f256d04115358e9a5f7ebea9541ae1122ca0a9935f0684ed17f3823067", "kind": "mechanism", "alt": "Four drawings, with a ring that has a phosphate group in each. First, the ring with an aldehyde group, and an amino acid beside it. They give the second: an imine with the double bond at the side of the ring. In the third the double bond is on the other side of nitrogen, at the carbon atom of the amino acid. Water gives the fourth: the ring with a CH2-NH2 group, and a keto acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

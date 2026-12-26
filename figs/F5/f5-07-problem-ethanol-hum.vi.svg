@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure f5-07-problem-ethanol-hum from figs/F5/f5-07-problems.py, function ethanol; fig:fou-problem-ethanol -->
-<metadata id="m3-figure">{"name": "f5-07-problem-ethanol-hum", "source": "figs/F5/f5-07-problems.py", "function": "ethanol", "labels": ["fig:fou-problem-ethanol"], "sha256": "2245fc341f4267be0d861e8807fe8eaf81b7c5e1c124f400485288f99d1222fc", "kind": "graph", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Sizes of the transform between minus 450 and minus 395 turns per second. Dots, close together, make four lines about 7 apart, the two in the middle three times as high as the outer ones. Five open rings, 12 apart, lie on one broad low hill."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-problem-ethanol-hum", "source": "figs/F5/f5-07-problems.py", "function": "ethanol", "labels": ["fig:fou-problem-ethanol"], "sha256": "a2ed4d9838d8d8888bae88efdb09dd084bba7556ff72a38ceef9a851c63bc231", "kind": "graph", "sidecar": "91dfc8f9b3eb8144c49fcaa9c7bd1c9648939f40cc0799b91df42ad642bc1310", "alt": "Sizes of the transform between minus 450 and minus 395 turns per second. Dots, close together, make four lines about 7 apart, the two in the middle three times as high as the outer ones. Five open rings, 12 apart, lie on one broad low hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

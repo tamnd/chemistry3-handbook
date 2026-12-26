@@ -32,7 +32,7 @@ chbFigure("cos-purge", (function () {
       out += curve(function (q) { var c = cost(q, v); return c.lost + c.pump; }, "#1a1a1a", 2.8);
       out += line(x(m.best), Y0, x(m.best), y(m.sum), GREY, 1.2) + '<circle cx="' + x(m.best).toFixed(1) + '" cy="' + y(m.sum).toFixed(1) + '" r="5.5" fill="#1a1a1a"/>';
       out += text(x(m.best), y(m.sum) - 13, t.num(m.sum, 1), "middle");
-      return out + text(X1, 16, vi ? "tổng" : "sum", "end") + text(X1 - (vi ? 44 : 38), 16, vi ? "tiền bơm" : "pumping", "end", BLUE) + text(X1 - (vi ? 112 : 104), 16, vi ? "khí mất" : "lost gas", "end", RED);
+      return out + text(X1, 16, vi ? "tổng" : "sum", "end") + text(X1 - (vi ? 44 : 38), 16, vi ? "tiền bơm" : "pumping", "end", BLUE) + text(X1 - (vi ? 112 : 104), 16, vi ? "tiền khí mất" : "lost gas", "end", RED);
     },
   };
 })());

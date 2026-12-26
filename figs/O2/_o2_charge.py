@@ -29,23 +29,23 @@ SKIN = 1.2
 STEPS = (0.02, 0.05, 0.10, 0.16, 0.24)   # charge over distance, in e/angstrom; the same steps on both sides
 
 
-def _calculated(name):
-    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data/O1/charges-o1/extract/charges.csv")
+def _calculated(name, data="O1/charges-o1"):
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", data, "extract", "charges.csv")
     with open(path, encoding="utf-8") as f:
         rows = [r for r in csv.DictReader(f) if r["molecule"] == name]
     if not rows:
-        raise KeyError(f"data/O1/charges-o1 has no molecule {name}")
+        raise KeyError(f"data/{data} has no molecule {name}")
     return rows
 
 
-def charges(name):
-    """The calculated charges of a molecule, {number of the atom: charge in e}, from data/O1/charges-o1."""
-    return {int(r["atom"]): float(r["charge_e"]) for r in _calculated(name)}
+def charges(name, data="O1/charges-o1"):
+    """The calculated charges of a molecule, {number of the atom: charge in e}, from data/O1/charges-o1 or another folder of data/."""
+    return {int(r["atom"]): float(r["charge_e"]) for r in _calculated(name, data)}
 
 
-def places(name):
+def places(name, data="O1/charges-o1"):
     """The places of the same atoms, in angstroms, in the same order."""
-    return [[float(r[k]) for k in "xyz"] for r in _calculated(name)]
+    return [[float(r[k]) for k in "xyz"] for r in _calculated(name, data)]
 
 
 def _contours(x, y, f):

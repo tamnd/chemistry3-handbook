@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure a2-10-check-hsqc from figs/A2/a2-10-check-hsqc.py, function table; fig:crs-check-hsqc -->
-<metadata id="m3-figure">{"name": "a2-10-check-hsqc", "source": "figs/A2/a2-10-check-hsqc.py", "function": "table", "labels": ["fig:crs-check-hsqc"], "sha256": "ec18291b27aa340f363d6ffc709e4bf3e54456b687c8bc9492cda31b43204816", "kind": "drawing", "sidecar": "6e64e6adec3a6048c945d0fdcf75ed2b817ae26e3409a6468a36c4161efdb3d8", "alt": "Left the list of four carbon lines: 171.1, 60.4, 21.0 and 14.2. Right a table with the columns proton, hydrogen atoms and carbon. Row 1: 4.12, 2H, and a gap 1. Row 2: 2.04, 3H, 21.0. Row 3: 1.26, a gap 2, and 14.2."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-check-hsqc", "source": "figs/A2/a2-10-check-hsqc.py", "function": "table", "labels": ["fig:crs-check-hsqc"], "sha256": "85de97e339af96d1e64603ef6a42b6dbb0f09c4e3348e5cf08aba40c1b255b00", "kind": "drawing", "sidecar": "6e64e6adec3a6048c945d0fdcf75ed2b817ae26e3409a6468a36c4161efdb3d8", "alt": "Left the list of four carbon lines: 171.1, 60.4, 21.0 and 14.2. Right a table with the columns proton, hydrogen atoms and carbon. Row 1: 4.12, 2H, and a gap 1. Row 2: 2.04, 3H, 21.0. Row 3: 1.26, a gap 2, and 14.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-05-three-views-old-tablet from figs/O2/o2-05-three-views-old-tablet.py, function three; fig:acy-three-views -->
-<metadata id="m3-figure">{"name": "o2-05-three-views-old-tablet", "source": "figs/O2/o2-05-three-views-old-tablet.py", "function": "three", "labels": ["fig:acy-three-views"], "sha256": "451f15bc54c16119ff853e20410536d4f75177e71f1716c0523be5086ef5dc54", "kind": "three-views", "alt": "Three fields. Left, what you notice: an open bottle of tablets, and three wavy lines go up from it with the words smell of vinegar. Middle, what the molecules do: a water molecule stands above the C=O of an ester, and a straight grey dashed line shows its way to the carbon atom; the group OR at this carbon atom is marked. Right, what a chemist writes: CH3CO-OR and H2O give CH3CO-OH and HO-R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-three-views-old-tablet", "source": "figs/O2/o2-05-three-views-old-tablet.py", "function": "three", "labels": ["fig:acy-three-views"], "sha256": "643f049483b5033813cd91afd79c8dbded84c853bd8ebb9b92de7a2694ddad3d", "kind": "three-views", "alt": "Three fields. Left, what you notice: an open bottle of tablets, and three wavy lines go up from it with the words smell of vinegar. Middle, what the molecules do: a water molecule stands above the C=O of an ester, and a straight grey dashed line shows its way to the carbon atom; the group OR at this carbon atom is marked. Right, what a chemist writes: CH3CO-OR and H2O give CH3CO-OH and HO-R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

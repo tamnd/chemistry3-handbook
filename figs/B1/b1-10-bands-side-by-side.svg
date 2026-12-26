@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-10-bands-side-by-side from figs/B1/b1-10-bands-side-by-side.py, function f; fig:swe-bands -->
-<metadata id="m3-figure">{"name": "b1-10-bands-side-by-side", "source": "figs/B1/b1-10-bands-side-by-side.py", "function": "f", "labels": ["fig:swe-bands"], "sha256": "157b06a6fa7dafa33f123ec1f12e4cf1796014c847a94a5148fbcb81e04531d6", "kind": "molecule-3d", "alt": "Two straight chains of five glucose rings each, one above the other, as sticks with red oxygen atoms. In each chain every second ring is turned over. Dotted blue-green lines join neighbouring rings inside each chain on both sides of the link. Dotted red violet lines join the CH2OH group of one chain and an OH group of the other one."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-bands-side-by-side", "source": "figs/B1/b1-10-bands-side-by-side.py", "function": "f", "labels": ["fig:swe-bands"], "sha256": "56eed436b362d50c670d375743dabe109365bdf471e193ac302c285cf44a3127", "kind": "molecule-3d", "alt": "Two straight chains of five glucose rings each, one above the other, as sticks with red oxygen atoms. In each chain every second ring is turned over. Dotted blue-green lines join neighbouring rings inside each chain on both sides of the link. Dotted red violet lines join the CH2OH group of one chain and an OH group of the other one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

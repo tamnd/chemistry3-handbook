@@ -27,7 +27,7 @@ Vinegar on an apple is not warm, and still the cut stays white for longer. What 
 Go back to the triad. Histidine can take the H of serine only if its nitrogen has a *free* pair. In acid the ring already has a proton and is positive. Then it can take no other, and act 1 does not begin. You can compute which share of the histidine is ready. In a chain its $\mathrm{p}K_\mathrm{a}$ is 6.54 [@thurlkill2006]. At pH 7.2 it is free in 82 percent of the enzymes, at pH 6 in 22 percent and at pH 5 in 3 percent.
 
 Many enzymes need a second group *with* its proton at the same time. Then the rate falls on the other side too, when this proton goes (@fig:enz-bell). Let an invented enzyme need a histidine without a proton (6.54) and a lysine with one (10.40). The share of enzymes with both is
-$$ s = \frac{1}{1 + 10^{6.54 - \mathrm{pH}}} \times \frac{1}{1 + 10^{\mathrm{pH} - 10.40}} . $$ {#eq:enz-bell}
+$$ s = \frac{1}{1 + 10^{\qty{6.54}{} - \mathrm{pH}}} \times \frac{1}{1 + 10^{\mathrm{pH} - \qty{10.40}{}}} . $$ {#eq:enz-bell}
 
 ::: figure fig:enz-bell {fig=b1-07-ph-bell width=1}
 The share of enzymes that have histidine without its proton (rising line) and lysine with its proton (falling line), and the product of the two. For an enzyme invented for this page, with the values of a group in a chain. Computed.

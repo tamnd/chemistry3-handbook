@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-07-look-here-first from figs/A2/a2-07-look-here-first.py, function look; fig:shi-look-here-first -->
-<metadata id="m3-figure">{"name": "a2-07-look-here-first", "source": "figs/A2/a2-07-look-here-first.py", "function": "look", "labels": ["fig:shi-look-here-first"], "sha256": "d9f1da4aa119abfc4d4b4b8b704552fa417b8a6d1bc687259cec193622f465cd", "kind": "particles", "sidecar": "60bf7e8cb1e2e6d8b30a6b7765a86e3a345ace780abef0640ad05ddda64d6264", "alt": "On the left a proton sits in the middle of a dark thick cloud. On the right a proton sits in a thin pale cloud, and beside it stands a large atom, with arrows that lead from the cloud to the atom."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-look-here-first", "source": "figs/A2/a2-07-look-here-first.py", "function": "look", "labels": ["fig:shi-look-here-first"], "sha256": "c650036aede18b6a4462b461e837edffbec12786f48a1c60799a3f55d515436d", "kind": "particles", "sidecar": "60bf7e8cb1e2e6d8b30a6b7765a86e3a345ace780abef0640ad05ddda64d6264", "alt": "On the left a proton sits in the middle of a dark thick cloud. On the right a proton sits in a thin pale cloud, and beside it stands a large atom, with arrows that lead from the cloud to the atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,66 @@
+# B1, chapter 13. A gel while it runs. Ladder and six proteins are invented for the page. At the end the logarithm of the mass falls by 0.035 for each
+# millimetre, and before that each band has gone the same share of its way. Two bands with less than 1 mm between them make one line. The still picture
+# is figs/B1/b1-13-gel.py, ladder-line.
+inputs:
+  - key: run
+    label: {en: "How far the run is", vi: "Đã chạy được"}
+    min: 0
+    max: 100
+    step: 5
+    start: 40
+    unit: "%"
+  - key: lane
+    label: {en: "Lane to look at", vi: "Làn cần xem"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: band
+    label: {en: "Way of T from the start line", vi: "Quãng đường của T tính từ vạch xuất phát"}
+    unit: "mm"
+    digits: 1
+  - key: gap
+    label: {en: "From the 250 rung to the 10 rung", vi: "Từ bậc 250 đến bậc 10"}
+    unit: "mm"
+    digits: 1
+  - key: lines
+    label: {en: "Lines that you can tell apart in this lane", vi: "Số vạch phân biệt được trong làn này"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The rungs of the ladder still stand close together. Computed, with invented proteins."
+    vi: "Các bậc của thang còn đứng sát nhau. Hình tính toán, với các protein nghĩ ra."
+  going:
+    en: "The longer the run, the farther the lines move apart. Computed, with invented proteins."
+    vi: "Chạy càng lâu, các vạch càng xa nhau. Hình tính toán, với các protein nghĩ ra."
+  end:
+    en: "The run is over. T with 30.0 and D with 31.2 kg/mol stand half a millimetre apart, and you see one line."
+    vi: "Đã chạy xong. T với 30,0 và D với 31,2 kg/mol cách nhau nửa milimét, và bạn chỉ thấy một vạch."
+  hidden:
+    en: "The run is over. T is in this lane, but it is less than 2 percent of the protein here, and its line is too pale to see."
+    vi: "Đã chạy xong. T có trong làn này, nhưng chưa đến 2 phần trăm lượng protein ở đây, và vạch của nó quá nhạt để nhìn thấy."
+  one:
+    en: "One line, and still two proteins: T and a little of D. Other proteins are there in traces that no one sees here."
+    vi: "Một vạch mà vẫn là hai protein: T và một ít D. Các protein khác chỉ còn lượng vết, ở đây không nhìn thấy."
+# By another way: Python with its own model of the page.
+checks:
+  - in: {run: 0, lane: 1}
+    out: {band: 0, gap: 0, lines: 1, say: start}
+  - in: {run: 20, lane: 1}
+    out: {band: 6.50216425874, gap: 7.98822862098, lines: 2, say: start}
+  - in: {run: 60, lane: 1}
+    out: {band: 19.5064927762, gap: 23.9646858629, lines: 4, say: going}
+  - in: {run: 100, lane: 1}
+    out: {band: 32.5108212937, gap: 39.9411431049, lines: 4, say: hidden}
+  - in: {run: 100, lane: 2}
+    out: {band: 32.5108212937, gap: 39.9411431049, lines: 4, say: hidden}
+  - in: {run: 100, lane: 3}
+    out: {band: 32.5108212937, gap: 39.9411431049, lines: 4, say: end}
+  - in: {run: 100, lane: 4}
+    out: {band: 32.5108212937, gap: 39.9411431049, lines: 2, say: end}
+  - in: {run: 100, lane: 5}
+    out: {band: 32.5108212937, gap: 39.9411431049, lines: 1, say: one}
+  - in: {run: 40, lane: 3}
+    out: {band: 13.0043285175, gap: 15.976457242, lines: 2, say: going}

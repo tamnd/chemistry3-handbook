@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-problem-cluster from figs/A2/a2-03-problem-cluster.py, function problem_cluster; fig:twp-cluster -->
-<metadata id="m3-figure">{"name": "a2-03-problem-cluster", "source": "figs/A2/a2-03-problem-cluster.py", "function": "problem_cluster", "labels": ["fig:twp-cluster"], "sha256": "3ed17f63f7ee49a0b0e9eae5bfeb43824b159870f5e316ede7470d7792e706db", "kind": "spectrum", "sidecar": "b16cc83c2d35f3aa90c761e407d43967acfc21438bdfff0ee2d9d977e8273e65", "alt": "Four groups of bars with their heights. At 97 and 99: 35.2 and 11.1. At 126, 128 and 130: 13.4, 17.9 and 4.1. At 141 and 143: 3.6 and 3.5. At 176, 177, 178, 179 and 180: 77.2, 1.4, 100, 0.2 and 22.6."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-problem-cluster", "source": "figs/A2/a2-03-problem-cluster.py", "function": "problem_cluster", "labels": ["fig:twp-cluster"], "sha256": "b10b3b1e0c2cc72e3283476dc871a128fc4346557322428ee88fc15363beb281", "kind": "spectrum", "sidecar": "b16cc83c2d35f3aa90c761e407d43967acfc21438bdfff0ee2d9d977e8273e65", "alt": "Four groups of bars with their heights. At 97 and 99: 35.2 and 11.1. At 126, 128 and 130: 13.4, 17.9 and 4.1. At 141 and 143: 3.6 and 3.5. At 176, 177, 178, 179 and 180: 77.2, 1.4, 100, 0.2 and 22.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

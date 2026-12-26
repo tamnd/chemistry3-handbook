@@ -10,3 +10,6 @@ pages: 375-391
 doi: 10.1039/c7rp00126f
 open: false
 note: 768 students find a rate law from data. We read the abstract.
+uses:
+  O3/01: "768 students who find a rate law from data, for the first wrong idea."
+  O3/05: "That a study with 768 students exists; the abstract."

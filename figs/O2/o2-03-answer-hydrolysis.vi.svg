@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o2-03-answer-hydrolysis from figs/O2/o2-03-answer-hydrolysis.py, function answer; fig:imi-answer-back -->
-<metadata id="m3-figure">{"name": "o2-03-answer-hydrolysis", "source": "figs/O2/o2-03-answer-hydrolysis.py", "function": "answer", "labels": ["fig:imi-answer-back"], "sha256": "2edaee91dfde4cde905840be9d57782e8f909601afb069c095dbf98b3579c68c", "kind": "mechanism", "sidecar": "46de8194f872aeef487eb84169255c5e7fda97341ed0d5b8f1b50c82efb82c7e", "alt": "Six frames in order: D, the imine takes a proton. B with the letter A of the move: water attacks. E: a water molecule carries a proton from oxygen to nitrogen. A with the letter L of the move: the amine leaves. C: the amine takes the last proton. The last frame has benzaldehyde and the ion of the amine."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-answer-hydrolysis", "source": "figs/O2/o2-03-answer-hydrolysis.py", "function": "answer", "labels": ["fig:imi-answer-back"], "sha256": "9c5d4da607cd71961caaffaf365d309ab7e019b1411911ca0fbc59d7db674ad9", "kind": "mechanism", "sidecar": "46de8194f872aeef487eb84169255c5e7fda97341ed0d5b8f1b50c82efb82c7e", "alt": "Six frames in order: D, the imine takes a proton. B with the letter A of the move: water attacks. E: a water molecule carries a proton from oxygen to nitrogen. A with the letter L of the move: the amine leaves. C: the amine takes the last proton. The last frame has benzaldehyde and the ion of the amine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

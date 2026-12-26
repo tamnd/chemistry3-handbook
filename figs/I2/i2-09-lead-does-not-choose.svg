@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i2-09-lead-does-not-choose from figs/I2/i2-09-lead-does-not-choose.py, function lead; fig:hsb-lead -->
-<metadata id="m3-figure">{"name": "i2-09-lead-does-not-choose", "source": "figs/I2/i2-09-lead-does-not-choose.py", "function": "lead", "labels": ["fig:hsb-lead"], "sha256": "405c738ea67ae0f7935727c700f0b64202baf3a8e25ae7adbe7140258d9c4886", "kind": "graph", "alt": "Three graphs of log K1 for fluoride, chloride, bromide and iodide. In each a grey line of mercury(II) rises steeply, and the line of lead(II) is almost flat near 1.5. The step from fluoride to chloride is minus 0.30 in the first, plus 0.35 in the second and plus 0.61 in the third table."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-lead-does-not-choose", "source": "figs/I2/i2-09-lead-does-not-choose.py", "function": "lead", "labels": ["fig:hsb-lead"], "sha256": "5c8375ab267e513c65b0aa1d9e1d63805908cc5faad5ba8daea8b750a9962463", "kind": "graph", "alt": "Three graphs of log K1 for fluoride, chloride, bromide and iodide. In each a grey line of mercury(II) rises steeply, and the line of lead(II) is almost flat near 1.5. The step from fluoride to chloride is minus 0.30 in the first, plus 0.35 in the second and plus 0.61 in the third table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

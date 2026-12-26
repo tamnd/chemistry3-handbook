@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.39pt" height="111.67pt" viewBox="0 0 358.39 111.67">
 <!-- figure b1-10-check-which-relative from figs/B1/b1-10-check-which-relative.py, function f; fig:swe-which-relative -->
-<metadata id="m3-figure">{"name": "b1-10-check-which-relative", "source": "figs/B1/b1-10-check-which-relative.py", "function": "f", "labels": ["fig:swe-which-relative"], "sha256": "46b4c44a41fda61e00a79cfcdf5cbd069d0d13c0da66cb2b2809233b094008e2", "kind": "structure", "alt": "Three chairs with the letters A, B and C. In A one OH group is upright, at carbon 4. In B one OH group is upright, at carbon 3. In C two OH groups are upright, at carbon 1 and carbon 2. All other groups point outward. The carbon atom with two oxygen atoms has a green disc."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-check-which-relative", "source": "figs/B1/b1-10-check-which-relative.py", "function": "f", "labels": ["fig:swe-which-relative"], "sha256": "8d4293f8c24128a0c73fc5d9a109ad6e4510f0b1e66f83fcf30dedf3b0410ee6", "kind": "structure", "alt": "Three chairs with the letters A, B and C. In A one OH group is upright, at carbon 4. In B one OH group is upright, at carbon 3. In C two OH groups are upright, at carbon 1 and carbon 2. All other groups point outward. The carbon atom with two oxygen atoms has a green disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

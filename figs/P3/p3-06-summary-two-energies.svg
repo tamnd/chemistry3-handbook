@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure p3-06-summary-two-energies from figs/P3/p3-06-summary-two-energies.py, function way; fig:gib-summary-two-energies -->
-<metadata id="m3-figure">{"name": "p3-06-summary-two-energies", "source": "figs/P3/p3-06-summary-two-energies.py", "function": "way", "labels": ["fig:gib-summary-two-energies"], "sha256": "460219271d8fb05e776d2fe9ae73d99398abaf02587664c8952cb31e6396a78f", "kind": "drawing", "alt": "A map. At the top: system and room together gain entropy. From there to two energies: G falls at constant pressure, A falls at constant volume. Both lead to the most work. Then to the slopes of G: minus S with the temperature, V with the pressure. From the slopes to three ends: two orders give one number, the lowest line wins, and the slope of G over T is H."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-summary-two-energies", "source": "figs/P3/p3-06-summary-two-energies.py", "function": "way", "labels": ["fig:gib-summary-two-energies"], "sha256": "074a77a54c03e3a5c5b680bd6190eb10e15d1d5fa5193be16dcac12d491e40a5", "kind": "drawing", "alt": "A map. At the top: system and room together gain entropy. From there to two energies: G falls at constant pressure, A falls at constant volume. Both lead to the most work. Then to the slopes of G: minus S with the temperature, V with the pressure. From the slopes to three ends: two orders give one number, the lowest line wins, and the slope of G over T is H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

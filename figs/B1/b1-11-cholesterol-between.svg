@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure b1-11-cholesterol-between from figs/B1/b1-11-cholesterol-between.py, function f; fig:lip-cholesterol -->
-<metadata id="m3-figure">{"name": "b1-11-cholesterol-between", "source": "figs/B1/b1-11-cholesterol-between.py", "function": "f", "labels": ["fig:lip-cholesterol"], "sha256": "4d062c49ba6ece4ae3c5eebc3ee31e3e46d0f2d4d677d7f426b8eaf5e8656143", "kind": "structure", "alt": "Three formulas side by side with the water above. Left and right a phospholipid with its head at the top and two tails that hang down, the outer one bent. Between them cholesterol: its OH group is at the height of the ester groups, its four rings lie beside the upper part of the tails, and its short tail points down."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-cholesterol-between", "source": "figs/B1/b1-11-cholesterol-between.py", "function": "f", "labels": ["fig:lip-cholesterol"], "sha256": "fdbe87535d50eb2fabe5e298898b170a879b7a18da62081169405cfa3107f5f5", "kind": "structure", "alt": "Three formulas side by side with the water above. Left and right a phospholipid with its head at the top and two tails that hang down, the outer one bent. Between them cholesterol: its OH group is at the height of the ester groups, its four rings lie beside the upper part of the tails, and its short tail points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

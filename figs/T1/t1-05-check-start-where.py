@@ -20,7 +20,7 @@ def way(c):
         y0 = 6.1 - 2.98 * k
         card(c, 0.1, y0, 13.35, y0 + 2.83)
         words(c, 0.5, y0 + 2.45, name, size="large")
-        loop(c, y0 + 1.05, up=1.05, down=0.45, numbers=(), names=False, thin=True, h=0.7, w=1.15, boxes=("react", "part"),
+        loop(c, y0 + 1.05, up=1.05, down=0.45, numbers=(), names=False, thin=True, h=0.7, w=1.5, boxes=("react", "part"),
              x={"in": 0.4, "mix": 1.7, "react": 3.2, "part": 5.2, "split": 6.7, "out": 7.9})
         for j, lines in enumerate(facts):
             words(c, 8.5, y0 + 2.05 - 1.2 * j, [t for t in lines if t], pos="right")

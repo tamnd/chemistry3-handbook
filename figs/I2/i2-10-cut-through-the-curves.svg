@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-10-cut-through-the-curves from figs/I2/i2-10-cut-through-the-curves.py, function cut; fig:stb-cut -->
-<metadata id="m3-figure">{"name": "i2-10-cut-through-the-curves", "source": "figs/I2/i2-10-cut-through-the-curves.py", "function": "cut", "labels": ["fig:stb-cut"], "sha256": "91e67ab411d062b70fad4d4467381f7d25967b180104a5b177d2f32a934b9f7a", "kind": "graph", "alt": "Five columns of 100 percent, each cut into the shares of the ions with 0 to 6 ammonia. In the first column the ions with 0 and 1 ammonia are common, in the last those with 3, 4 and 5."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-cut-through-the-curves", "source": "figs/I2/i2-10-cut-through-the-curves.py", "function": "cut", "labels": ["fig:stb-cut"], "sha256": "ff58d425d9ddcd4472ec07c6af3d51fd83bb6812395199adfb805057eb29c020", "kind": "graph", "alt": "Five columns of 100 percent, each cut into the shares of the ions with 0 to 6 ammonia. In the first column the ions with 0 and 1 ammonia are common, in the last those with 3, 4 and 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

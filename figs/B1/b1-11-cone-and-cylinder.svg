@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-11-cone-and-cylinder from figs/B1/b1-11-cone-and-cylinder.py, function f; fig:lip-cone -->
-<metadata id="m3-figure">{"name": "b1-11-cone-and-cylinder", "source": "figs/B1/b1-11-cone-and-cylinder.py", "function": "f", "labels": ["fig:lip-cone"], "sha256": "5a0c4b6610f17a9289ce79630fd89730dd844f29a052f97ff1582d99966c8546", "kind": "drawing", "alt": "Two halves. Left: a molecule with one tail, a round box with a cone in it that fills one third, and twelve cones side by side that close to a ball. Right: a molecule with two tails, a box with a shape that fills 0.65 of it, and two rows of such shapes that make a flat sheet."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-cone-and-cylinder", "source": "figs/B1/b1-11-cone-and-cylinder.py", "function": "f", "labels": ["fig:lip-cone"], "sha256": "e0e1081ee32c74c21cf21f402c5654791d0d52725bb00b1ab43232db8b27befe", "kind": "drawing", "alt": "Two halves. Left: a molecule with one tail, a round box with a cone in it that fills one third, and twelve cones side by side that close to a ball. Right: a molecule with two tails, a box with a shape that fills 0.65 of it, and two rows of such shapes that make a flat sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

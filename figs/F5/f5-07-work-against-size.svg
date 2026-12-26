@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.33pt" height="169.27pt" viewBox="0 0 316.33 169.27">
 <!-- figure f5-07-work-against-size from figs/F5/f5-07-fast.py, function work; fig:fou-work -->
-<metadata id="m3-figure">{"name": "f5-07-work-against-size", "source": "figs/F5/f5-07-fast.py", "function": "work", "labels": ["fig:fou-work"], "sha256": "9cc66eaef42d20d1904211edafef98fce1adcdd977ca82c95df6934ba39b3e06", "kind": "graph", "alt": "Products against readings, both scales in powers of ten. The plain way climbs from 64 at 8 readings to a million millions at a million readings. The fast way climbs from 24 to 20 million."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-work-against-size", "source": "figs/F5/f5-07-fast.py", "function": "work", "labels": ["fig:fou-work"], "sha256": "21e83662b3ce5b6f8e543172fc0a85e95126a6a157dffa2dac29f6d24a1348fa", "kind": "graph", "alt": "Products against readings, both scales in powers of ten. The plain way climbs from 64 at 8 readings to a million millions at a million readings. The fast way climbs from 24 to 20 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

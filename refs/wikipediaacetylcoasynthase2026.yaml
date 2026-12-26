@@ -1,0 +1,11 @@
+key: wikipediaacetylcoasynthase2026
+type: web
+title: "CO-methylating acetyl-CoA synthase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/CO-methylating_acetyl-CoA_synthase
+accessed: 2026-12-26
+open: true
+note: "The enzyme holds nickel, and its reaction can go in both directions. The year is the year of reading."
+uses:
+  B2/07: "The enzyme with nickel that splits the acetyl group."

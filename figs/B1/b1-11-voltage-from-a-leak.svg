@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b1-11-voltage-from-a-leak from figs/B1/b1-11-voltage-from-a-leak.py, function f; fig:lip-voltage -->
-<metadata id="m3-figure">{"name": "b1-11-voltage-from-a-leak", "source": "figs/B1/b1-11-voltage-from-a-leak.py", "function": "f", "labels": ["fig:lip-voltage"], "sha256": "6889604eb73f7ddaffd729a6b03cf39a34947936a963e8e70df0f159de139f8d", "kind": "drawing", "alt": "Three pictures of a sheet with one channel, outside above and inside below. First: eight potassium ions inside, one outside, 0 millivolts. Second: two ions have gone out and stay close to the sheet, two minus signs are left inside close to the sheet, and the arrow out is longer than the arrow in. Third: four plus outside, four minus inside, two arrows of the same length, minus 86 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-voltage-from-a-leak", "source": "figs/B1/b1-11-voltage-from-a-leak.py", "function": "f", "labels": ["fig:lip-voltage"], "sha256": "1e364cd1cb86bd5dd25c887a14b7135ac338edd8a4d3f3a73a6440ed628b83af", "kind": "drawing", "alt": "Three pictures of a sheet with one channel, outside above and inside below. First: eight potassium ions inside, one outside, 0 millivolts. Second: two ions have gone out and stay close to the sheet, two minus signs are left inside close to the sheet, and the arrow out is longer than the arrow in. Third: four plus outside, four minus inside, two arrows of the same length, minus 86 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

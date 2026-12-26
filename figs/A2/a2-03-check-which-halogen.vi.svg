@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure a2-03-check-which-halogen from figs/A2/a2-03-check-which-halogen.py, function check_which_halogen; fig:twp-check-halogen -->
-<metadata id="m3-figure">{"name": "a2-03-check-which-halogen", "source": "figs/A2/a2-03-check-which-halogen.py", "function": "check_which_halogen", "labels": ["fig:twp-check-halogen"], "sha256": "ce355dc6881703f558efd3b624cbb6c068531e43449dc7bf86c7cf5844985c46", "kind": "spectrum", "sidecar": "4042b9e8f1a07703f12944de63a248621af42d5c139f72ff9564e3fd0159b12f", "alt": "Four pairs of bars. A at 64 and 66 with 100 to 32. B at 129 and 131 with nearly equal heights. C at 60 and 62 with 100 to 5. D at 27 and 29 with 85 to 100."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-check-which-halogen", "source": "figs/A2/a2-03-check-which-halogen.py", "function": "check_which_halogen", "labels": ["fig:twp-check-halogen"], "sha256": "18345e9ed3106223bf21942555a00a85542f8fc8583ea9e1b29bba40fbf2d31b", "kind": "spectrum", "sidecar": "4042b9e8f1a07703f12944de63a248621af42d5c139f72ff9564e3fd0159b12f", "alt": "Four pairs of bars. A at 64 and 66 with 100 to 32. B at 129 and 131 with nearly equal heights. C at 60 and 62 with 100 to 5. D at 27 and 29 with 85 to 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Một bình, hai câu trả lời
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/07-one-flask-two-answers.md
-source_hash: 4f0c9090
+source_hash: b5db091b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,20 +10,20 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Bạn có sáu tỉ lệ từ hai cuốn sách, ở bốn nhiệt độ. Hai lí thuyết đơn giản đối đầu với nhau. Một bên nói rằng chỉ có các ngọn đồi được tính, ở mọi nhiệt độ. Bên kia nói rằng chỉ có các thung lũng được tính. Trong sáu con số, mỗi lí thuyết nói đúng những số nào? Và bạn chờ đợi điều gì ở −80 °C, nơi không cuốn sách nào có con số?
+Bạn có sáu tỉ lệ từ hai cuốn sách, ở bốn nhiệt độ. Hai lí thuyết đơn giản đối đầu với nhau. Một bên nói rằng chỉ có các ngọn đồi được tính, ở mọi nhiệt độ. Bên kia nói rằng chỉ có các thung lũng được tính. Trong sáu con số, mỗi lí thuyết nói đúng những số nào? Và bạn chờ đợi điều gì ở −80 °C, nơi bảng không có con số?
 
 Trước hết hãy viết ra một dự đoán: ở nhiệt độ nào lí thuyết thứ nhất thất bại?
 
 ::: lab lab:cjg-one-flask-two-answers (Đồi hay thung lũng?) {kind=data data=O1/diene-shares}
 
-**Bảng số liệu.** Buta-1,3-diene và một phân tử hydrogen bromide, phần của hai sản phẩm tính bằng phần trăm. M là cuốn sách thứ nhất [@mcmurry2023h] và W là cuốn thứ hai [@libretextswade2026].
+**Bảng số liệu.** Buta-1,3-diene và một phân tử hydrogen bromide, phần của hai sản phẩm tính bằng phần trăm. E là cuốn sách thứ nhất, với các con số chúng tôi lấy từ một hình vẽ [@commonsbutadiene2026], và W là cuốn thứ hai [@libretextswade2026].
 
 | Sách | Nhiệt độ tính bằng °C | Sản phẩm gần | Sản phẩm xa |
 | --- | ---: | ---: | ---: |
 | W | −15 | 70 | 30 |
-| M | 0 | 71 | 29 |
+| E | 0 | 71 | 29 |
 | W | 0 | 60 | 40 |
-| M | 40 | 15 | 85 |
+| E | 40 | 15 | 85 |
 | W | 40 | 15 | 85 |
 | W | 60 | 10 | 90 |
 
@@ -46,9 +46,9 @@ Hãy làm xong bảng của bạn trước khi đọc tiếp.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | không có | −80 | \qty{1.606}{} | | 78 % | | |
 | W | −15 | \qty{2.146}{} | \qty{1.82}{} | 72 % | 11 % | 70 % |
-| M | 0 | \qty{2.271}{} | \qty{2.03}{} | lấy từ đây | 12 % | 71 % |
+| E | 0 | \qty{2.271}{} | \qty{2.03}{} | lấy từ đây | 12 % | 71 % |
 | W | 0 | \qty{2.271}{} | \qty{0.92}{} | 71 % | 12 % | 60 % |
-| M, W | 40 | \qty{2.604}{} | \qty{-4.52}{} | 69 % | lấy từ đây | 15 % |
+| E, W | 40 | \qty{2.604}{} | \qty{-4.52}{} | 69 % | lấy từ đây | 15 % |
 | W | 60 | \qty{2.770}{} | \qty{-6.09}{} | 68 % | 16 % | 10 % |
 
 @fig:cjg-lab-differences vẽ cả hai lí thuyết.
@@ -57,7 +57,7 @@ Hãy làm xong bảng của bạn trước khi đọc tiếp.
 Hai lí thuyết dưới dạng đường cong, và sáu phần đo được. Ở 40 °C cả hai cuốn sách có cùng một phần, nên vòng của cuốn thứ hai nằm quanh chấm của cuốn thứ nhất.
 :::
 
-- **Hai nhóm.** Ba giá trị đầu của $D$ là số dương, từ 0,9 đến 2,0. Ba giá trị cuối là số âm. Không một con số nào, và không một lí thuyết nào, làm được cả hai. Sự thay đổi đến ở giữa 0 và 40 °C, và bảng không nói được cho bạn là ở đâu. Nó còn phụ thuộc vào việc bình đã đứng bao lâu, và không cuốn nào nói điều đó.
+- **Hai nhóm.** Ba giá trị đầu của $D$ là số dương, từ 0,9 đến 2,0. Ba giá trị cuối là số âm. Không một con số nào, và không một lí thuyết nào, làm được cả hai. Sự thay đổi đến ở giữa 0 và 40 °C, và bảng không nói được cho bạn là ở đâu. Nó còn phụ thuộc vào việc bình đã đứng bao lâu, và không nguồn nào nói điều đó.
 - **Một mình các ngọn đồi không đảo được tỉ số.** Hãy nhìn cột thứ ba từ bên phải. Ngay cả ở 60 °C, sản phẩm gần vẫn sẽ dẫn trước với 68 trên 32. Ngọn đồi thấp hơn vẫn cứ là ngọn thấp hơn.
 - **Thung lũng ở 60 °C.** Lí thuyết nói 16 %, còn cuốn sách có 10 %. Một hiệu chỉ do nhiệt sẽ làm phần của sản phẩm gần *tăng* theo nhiệt độ, còn các con số thì giảm. Có lẽ cái bình ở 40 °C chưa yên hẳn. Có lẽ các con số đã được làm tròn, hoặc đến từ hai bài báo khác nhau. Chúng tôi không phân định được.
 - **Hai cuốn sách ở 0 °C.** Chúng khác nhau 11 phần trong 100. Vậy một cuốn thứ ba với số 65 sẽ không làm ai ngạc nhiên, và bảng này không bác bỏ được một lí thuyết đúng đến 10 phần.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.88pt" height="246.01pt" viewBox="0 0 369.88 246.01">
 <!-- figure s1-05-slide-a-sheet from figs/S1/s1-05-slide-a-sheet.py, function slide_a_sheet; fig:clr-slide-a-sheet -->
-<metadata id="m3-figure">{"name": "s1-05-slide-a-sheet", "source": "figs/S1/s1-05-slide-a-sheet.py", "function": "slide_a_sheet", "labels": ["fig:clr-slide-a-sheet"], "sha256": "81439a48934018a71f685853df836c986200d966e4927fafd251a163cabac24c", "kind": "drawing", "alt": "The same picture of a cat five times, each with a sheet on it. Plastic: the cat is bright. Baking paper: the cat is pale. Kitchen paper: it is paler. Writing paper: there is only a trace of it. Card: there is no cat."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-slide-a-sheet", "source": "figs/S1/s1-05-slide-a-sheet.py", "function": "slide_a_sheet", "labels": ["fig:clr-slide-a-sheet"], "sha256": "38c4414c90d2459d6d70b4f03a17b1781fe6e8cab7dcf750a55735221e3bbd04", "kind": "drawing", "alt": "The same picture of a cat five times, each with a sheet on it. Plastic: the cat is bright. Baking paper: the cat is pale. Kitchen paper: it is paler. Writing paper: there is only a trace of it. Card: there is no cat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

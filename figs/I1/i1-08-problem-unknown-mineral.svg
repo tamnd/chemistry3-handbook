@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.77pt" height="205.27pt" viewBox="0 0 297.77 205.27">
 <!-- figure i1-08-problem-unknown-mineral from figs/I1/i1-08-problems.py, function unknown; fig:sil-problem-unknown -->
-<metadata id="m3-figure">{"name": "i1-08-problem-unknown-mineral", "source": "figs/I1/i1-08-problems.py", "function": "unknown", "labels": ["fig:sil-problem-unknown"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "crystal", "alt": "A crystal from above: six rings, each of four triangles that share corners, with a dot in each triangle. Between the rings lie balls marked M. There are as many balls as triangles."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-unknown-mineral", "source": "figs/I1/i1-08-problems.py", "function": "unknown", "labels": ["fig:sil-problem-unknown"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "crystal", "alt": "A crystal from above: six rings, each of four triangles that share corners, with a dot in each triangle. Between the rings lie balls marked M. There are as many balls as triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

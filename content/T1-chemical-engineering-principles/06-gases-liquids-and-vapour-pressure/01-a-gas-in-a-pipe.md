@@ -21,7 +21,7 @@ For a thin gas $Z = 1$. The gas constant is $R = \qty{8.314}{J/(mol K)}$, and th
 *Where it comes from.* In the time $t$ the amount $n$ passes, and it fills the volume $V$. For a thin gas $pV = nRT$ (@eq:gas-ideal). Divide both sides by $t$. On the left stands $V/t$, which is $\dot V$, and on the right $n/t$, which is $\dot n$. The number $Z$ waits until @sec:vap-meet-z. Until then it is 1, and you need not write it.
 
 Test it with the two meters. Both have about 1.00 bar, which is 100,000 Pa.
-$$ \text{cold: } \frac{100{,}000 \times 500}{8.314 \times 288.15} = \qty{20900}{mol/h}, \qquad \text{hot: } \frac{100{,}000 \times 604}{8.314 \times 348.15} = \qty{20900}{mol/h} . $$
+$$ \text{cold: } \frac{\qty{100000}{} \times 500}{\qty{8.314}{} \times \qty{288.15}{}} = \qty{20900}{mol/h}, \qquad \text{hot: } \frac{\qty{100000}{} \times 604}{\qty{8.314}{} \times \qty{348.15}{}} = \qty{20900}{mol/h} . $$
 The amounts agree. No window is open.
 
 ## From one weather to another {#sec:vap-two-states}
@@ -37,7 +37,7 @@ You need not learn this by heart. Ask twice: *does it make the gas larger or sma
 *Look at the pressure first.* It becomes 8.00 times as large, so the gas needs an eighth of the room: 12.5 m³/h.
 
 *Then the temperature.* From 293.15 to 308.15 K it grows by a factor of 1.051:
-$$ \dot V_2 = \qty{100}{m^3/h} \times \frac{308.15}{293.15} \times \frac{1.00}{8.00} = \qty{13.1}{m^3/h} . $$
+$$ \dot V_2 = \qty{100}{m^3/h} \times \frac{\qty{308.15}{}}{\qty{293.15}{}} \times \frac{\qty{1.00}{}}{\qty{8.00}{}} = \qty{13.1}{m^3/h} . $$
 
 *Look back.* The pressure does most of the work, and 15 degrees change 5 percent. With degrees Celsius in place of kelvin the factor would have been $35/20 = 1.75$. That is how a wrong sum looks: a small step in temperature, a large step in volume.
 :::

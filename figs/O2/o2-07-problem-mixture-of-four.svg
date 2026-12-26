@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="154.87pt" viewBox="0 0 339.92 154.87">
 <!-- figure o2-07-problem-mixture-of-four from figs/O2/o2-07-problem-mixture-of-four.py, function draw; fig:ald-problem-spots -->
-<metadata id="m3-figure">{"name": "o2-07-problem-mixture-of-four", "source": "figs/O2/o2-07-problem-mixture-of-four.py", "function": "draw", "labels": ["fig:ald-problem-spots"], "sha256": "0e0e2ca82611bb4b5b064506e972d8bdf78999fb6d71eba0e40e1a003a176852", "kind": "drawing", "alt": "A narrow plate with a starting line near its foot and four round spots above each other. Beside them stand the molar masses, from the top: 116.2, 102.1, 102.1 and 88.1 grams per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-problem-mixture-of-four", "source": "figs/O2/o2-07-problem-mixture-of-four.py", "function": "draw", "labels": ["fig:ald-problem-spots"], "sha256": "f13483f5b32ebcd51ee90878d06aa3eff16b2a4f69cfd9ecbd032c41bc0b7da3", "kind": "drawing", "alt": "A narrow plate with a starting line near its foot and four round spots above each other. Beside them stand the molar masses, from the top: 116.2, 102.1, 102.1 and 88.1 grams per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

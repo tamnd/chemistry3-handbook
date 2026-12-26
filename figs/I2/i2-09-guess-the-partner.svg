@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="122.47pt" viewBox="0 0 373.4 122.47">
 <!-- figure i2-09-guess-the-partner from figs/I2/i2-09-guess-the-partner.py, function guess; fig:hsb-guess -->
-<metadata id="m3-figure">{"name": "i2-09-guess-the-partner", "source": "figs/I2/i2-09-guess-the-partner.py", "function": "guess", "labels": ["fig:hsb-guess"], "sha256": "5a8267a9a93c31e823d579443b79bb1bd94ecf478570f10617559b77982e3f5e", "kind": "drawing", "alt": "Three cards. Aluminium: only a number for fluoride, 7.00, and the ore has oxygen. Zinc: the step from fluoride to chloride is minus 0.90, and the ore has sulfur. Mercury: the step is plus 5.73, the ore has sulfur, and it is poisonous."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-guess-the-partner", "source": "figs/I2/i2-09-guess-the-partner.py", "function": "guess", "labels": ["fig:hsb-guess"], "sha256": "7e73650fad21264e0976e98c7f1c887aef2d12440745fb29aaf677c13fa7e842", "kind": "drawing", "alt": "Three cards. Aluminium: only a number for fluoride, 7.00, and the ore has oxygen. Zinc: the step from fluoride to chloride is minus 0.90, and the ore has sulfur. Mercury: the step is plus 5.73, the ore has sulfur, and it is poisonous."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

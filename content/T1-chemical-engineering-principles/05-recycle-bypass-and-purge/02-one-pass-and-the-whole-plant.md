@@ -16,7 +16,7 @@ The share of the gas that has reacted after each round, with one fifth in each p
 *The question.* In each pass 20 percent of the gas that enters the reactor reacts. All that has not reacted comes back. What share of a portion of fresh gas is used after 5 rounds, and after 10?
 
 *Do not count what reacts. Count what is left.* After one round 0.80 of the portion is left. After two rounds it is 0.80 of this: $0.80 \times 0.80 = 0.64$. After five rounds
-$$ 0.80^5 = 0.328 $$
+$$ \qty{0.80}{}^5 = \qty{0.328}{} $$
 is left, so 67.2 percent are used. After ten rounds $0.80^{10} = 0.107$ is left, and 89.3 percent are used.
 
 *Check with the parts.* What reacts in the rounds 1 to 5 is 20, 16, 12.8, 10.24 and 8.192 percent of the portion. The sum is 67.2 percent. It agrees, and we have not used it before.
@@ -52,10 +52,14 @@ An article in Wikipedia gives about 15 percent for a pass in ammonia plants, and
 
 So far everything came back. Let a part leave the loop in each round. Of the gas that has not reacted, the share $r$ comes back, and the rest is gone. For example $r = 0.975$ means that 1 part of 40 leaves.
 
-::: theorem thm:rec-rounds (What the whole plant uses) {lean="none: the text solves one short equation, and a problem of this chapter finds the same as a sum of rounds"}
+::: theorem thm:rec-rounds (What the whole plant uses)
 A plant is steady. In each pass the share $X$ of what enters the reactor reacts, with $0 < X \leq 1$, and the share $r$ of the rest comes back, with $0 \leq r \leq 1$. Then the plant uses
 $$ X_\mathrm{plant} = \frac{X}{1 - (1 - X)\,r} $$ {#eq:rec-rounds}
 of its fresh feed.
+:::
+
+::: lean thm:rec-rounds
+**A computer checked this.** Lean checked that the steady loop has exactly one stream into the reactor, and that the plant then uses the share of @eq:rec-rounds. The sum of what reacts in all the rounds, one after the other, gives the same number. That the shares $X$ and $r$ are the same in each round went in as it is.
 :::
 
 Where does it come from? Let one mole of fresh feed come in, and call $n$ what enters the reactor. This is the fresh mole and what comes back: $n = 1 + r\,(1 - X)\,n$. So $n = 1/(1 - (1 - X)\,r)$. In the reactor $Xn$ is used, and that is @eq:rec-rounds.
@@ -63,7 +67,7 @@ Where does it come from? Let one mole of fresh feed come in, and call $n$ what e
 Try the two ends. With $r = 0$ nothing comes back, and the plant uses $X$, the share of one pass. With $r = 1$ all comes back, and the plant uses everything, however small $X$ is. A bad reactor in a tight loop uses all of its gas. What does it pay for that? The stream $n$ gets large. With $X = 0.2$ it is 5 times the feed, and with $X = 0.02$ it would be 50 times the feed. All pipes, pumps and heaters of the loop must be built for it.
 
 With $X = 0.2$ and $r = 0.975$ the plant uses
-$$ \frac{0.2}{1 - 0.8 \times 0.975} = \frac{0.2}{0.22} = 0.909 , $$
+$$ \frac{\qty{0.2}{}}{1 - \qty{0.8}{} \times \qty{0.975}{}} = \frac{\qty{0.2}{}}{\qty{0.22}{}} = \qty{0.909}{} , $$
 nine tenths. Here are the two numbers of the opening question.
 
 ## Why not more in one pass? {#sec:rec-why-not-more}

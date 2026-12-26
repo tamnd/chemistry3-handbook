@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o2-02-cation-with-help from figs/O2/o2-02-cation-with-help.py, function cation; fig:add-cation -->
-<metadata id="m3-figure">{"name": "o2-02-cation-with-help", "source": "figs/O2/o2-02-cation-with-help.py", "function": "cation", "labels": ["fig:add-cation"], "sha256": "b78792135497ac962f7e615d820aa1d5b289a9a72a78b4f149aebc881a619105", "kind": "mechanism", "sidecar": "b639b5d49990dfd078cae39d8e818d8433f395ed2098612c5bf728491cf86e6f", "alt": "Two drawings of the cation that is left when water has gone, with a double headed arrow between them. Left: the carbon atom has the positive charge and only three bonds, and a curved arrow goes from a lone pair of the oxygen atom to the bond between them. Right: C=O with the positive charge at the oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-cation-with-help", "source": "figs/O2/o2-02-cation-with-help.py", "function": "cation", "labels": ["fig:add-cation"], "sha256": "b0f58dd00a41df0b32fb25d0516d4a8b20b1d23fb66b39c96202ef6b328c4aed", "kind": "mechanism", "sidecar": "b639b5d49990dfd078cae39d8e818d8433f395ed2098612c5bf728491cf86e6f", "alt": "Two drawings of the cation that is left when water has gone, with a double headed arrow between them. Left: the carbon atom has the positive charge and only three bonds, and a curved arrow goes from a lone pair of the oxygen atom to the bond between them. Right: C=O with the positive charge at the oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

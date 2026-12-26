@@ -1,0 +1,11 @@
+key: wikipedialasersafety2026
+type: web
+title: "Laser safety"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Laser_safety
+accessed: 2026-12-25
+open: true
+note: "Read for harm to the eye that is faster than a blink, for invisible light, and for the interlock that turns a laser off when its case is opened."
+uses:
+  A3/07: "Why the lasers in an instrument stay behind a closed lid."

@@ -1,0 +1,11 @@
+key: usdawheat1932
+type: report
+title: "World Wheat Prospects, WH-70, 20 February 1932"
+publisher: "U.S. Department of Agriculture, Bureau of Agricultural Economics"
+year: 1932
+url: https://esmis.nal.usda.gov/sites/default/release-files/t148fh12j/bg257j40p/sq87bx876/WORLDWHEATPROSPECTS-02-20-1932.pdf
+accessed: 2026-12-24
+open: true
+note: "973 million bushels for export and carry-over in the United States, Canada, Argentina and Australia, with the stocks in the ports of the United Kingdom and the wheat at sea."
+uses:
+  F6/12: "The stocks of wheat on 1 February 1931, pages 10 and 11."

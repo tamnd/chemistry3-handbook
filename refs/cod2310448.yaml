@@ -6,6 +6,8 @@ year: 1967
 url: https://www.crystallography.net/cod/2310448.html
 accessed: 2026-12-24
 open: true
-note: "No temperature is given. It takes the places of the atoms from H. Montgomery, R. V. Chastain, J. J. Natt, A. M. Witkowska and E. C. Lingafelter, Acta Crystallographica 22, 1967, pages 775 to 780. The paper was not opened."
+note: "No temperature is given. It takes the places of the atoms from H. Montgomery, R. V. Chastain, J. J. Natt, A. M. Witkowska and E. C. Lingafelter, Acta Crystallographica 22, 1967, pages 775 to 780. P 1 21/c 1 or a setting of it. The paper was not opened."
 uses:
   F7/12: "The distances from iron to its six water molecules."
+  I2/07: "Six water at 208.7, 213.5 and 215.5 pm from iron, computed from the cell."
+  I2/12: "The distances from iron(II) to its six water molecules."

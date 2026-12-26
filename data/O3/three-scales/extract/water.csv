@@ -1,0 +1,25 @@
+acid,formula,pKa,kind,record
+benzoic acid,C6H5COOH,4.205,measured,serjeant3388
+acetic acid,CH3COOH,4.757,measured,serjeant2043
+benzenethiol,C6H5SH,6.615,measured,serjeant2842
+4-nitrophenol,O2NC6H4OH,7.156,measured,serjeant2998
+phenol,C6H5OH,9.994,measured,serjeant2825
+"2,2,2-trifluoroethanol",CF3CH2OH,12.37,measured,serjeant2063
+water,H2O,14.00,measured,book
+cyclopentadiene,C5H6,15,approximate,reich page 9
+methanol,CH3OH,15.5,uncertain,serjeant2004
+ethanol,CH3CH2OH,15.93,uncertain,serjeant2046
+2-methylpropan-2-ol,(CH3)3COH,19.2,uncertain,serjeant2333
+acetone,CH3COCH3,19.3,approximate,reich page 9
+acetonitrile,CH3CN,25,approximate,reich page 9
+phenylacetylene,C6H5CCH,23,approximate,reich page 9
+triphenylmethane,(C6H5)3CH,32,approximate,reich page 9
+toluene,C6H5CH3,41,approximate,reich page 9
+anilinium ion,C6H5NH3+,4.603,measured,perrin387
+ammonium ion,NH4+,9.2,approximate,reich page 9
+hydrogen fluoride,HF,3.2,approximate,reich page 9
+methanesulfonic acid,CH3SO3H,-2.6,approximate,reich page 9
+hydrogen chloride,HCl,-7.3,approximate,reich page 9
+hydrogen bromide,HBr,-9.8,approximate,reich page 9
+hydrogen iodide,HI,-10.3,approximate,reich page 9
+benzoic acid with one more proton,C6H5C(OH)2+,-7.8,approximate,reich page 9

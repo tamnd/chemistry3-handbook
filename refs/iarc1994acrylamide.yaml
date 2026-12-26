@@ -7,3 +7,5 @@ url: "https://inchem.org/documents/iarc/vol60/m60-11.html"
 accessed: 2026-12-24
 open: true
 note: "Group 2A: acrylamide is probably carcinogenic to humans. Evidence in humans inadequate, in animals sufficient."
+uses:
+  B1/13: "Why nobody touches the liquid of a gel."

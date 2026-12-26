@@ -25,11 +25,15 @@ You know another set of four from Volume F4, where an arrow makes a bond, breaks
 
 ## Three ways through
 
-- **All of it:** Chapters 1 to 15 in their order.
+- **All of it:** Chapters 1 to 14 in their order.
 - **Biology soon:** Chapters 1, 2, 3, 5, 6, 7, 12, 13 and 14.
 - **The ring first:** Chapters 9, 10 and 11, then 1 and the rest. This is for a reader whose course begins with benzene.
 
-Three lines of chapters hang together. Chapters 1 to 5 are about the attack on the carbon atom. Chapters 6, 7 and 8 are about the carbon atom beside it, and Chapter 7 needs Chapter 5 too. Chapters 9, 10 and 11 are about the ring.
+Three lines of chapters hang together (@fig:o2-chapter-graph). Chapters 1 to 5 are about the attack on the carbon atom. Chapters 6, 7 and 8 are about the carbon atom beside it, and Chapter 7 needs Chapter 5 too. Chapters 9, 10 and 11 are about the ring.
+
+::: figure fig:o2-chapter-graph {fig=o2-00-chapter-graph width=1}
+What stands before what. An arrow says that the second chapter uses the first. Read against the arrows to see what you need for a chapter.
+:::
 
 ## How a chapter goes
 

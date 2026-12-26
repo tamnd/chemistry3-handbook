@@ -1,0 +1,44 @@
+# B2, chapter 10, section 4. Cytochrome c with its haem, to turn. The places are those of entry 1HRC of the Protein Data Bank (data/B2/chain-in-pieces),
+# rounded to 0.1 Å and turned as in the still picture figs/B2/b2-10-cytochrome-c-to-turn.py. The thread goes through the CA atoms of 104 amino acids.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    unit: "°"
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: angle
+    label: {en: "Angle between the bare edge and you", vi: "Góc giữa mép để trần và bạn"}
+    unit: "°"
+    digits: 0
+say:
+  front:
+    en: "The bare edge looks at you. Here the thread leaves a gap, and here an electron can come and go."
+    vi: "Mép để trần quay về phía bạn. Ở đây sợi chừa một khe hở, và electron có thể đến và đi qua chỗ này."
+  side:
+    en: "You see the bare edge from the side. The thread lies around the rest of the haem."
+    vi: "Bạn nhìn mép để trần từ bên cạnh. Sợi quấn quanh phần còn lại của haem."
+  behind:
+    en: "The bare edge is on the far side. From here the thread stands between you and the haem."
+    vi: "Mép để trần ở phía xa. Từ đây sợi nằm chắn giữa bạn và haem."
+# Computed a second time in Python with two turning matrices. The way from Fe (1.2, -3.2, 4.2) to CBC (-0.6, -6.2, 10.2) is (-1.8, -3.0, 6.0), with
+# the length 6.946 Å, and at the start the angle is that whose cosine is 6.0 / 6.946, thus 30.2°.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 30.24625565345472, say: front}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 74.97974333348618, say: side}
+  - in: {turn: -90, tilt: 40}
+    out: {angle: 118.43558479656033, say: behind}
+  - in: {turn: 180, tilt: 0}
+    out: {angle: 149.7537443465453, say: behind}

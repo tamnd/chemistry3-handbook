@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o1-09-problem-shares from figs/O1/o1-09-problem-shares.py, function problem_shares; fig:eli-problem-shares -->
-<metadata id="m3-figure">{"name": "o1-09-problem-shares", "source": "figs/O1/o1-09-problem-shares.py", "function": "problem_shares", "labels": ["fig:eli-problem-shares"], "sha256": "8e677aaaa6788a9edcf3cd79a2ddc267ea51981010fb5fb6e5bc03439eee919b", "kind": "graph", "sidecar": "a02a0a2452f7f9b41f1397146785a683daf3cf0fbdf7464009bf4d709707fad2", "alt": "Pairs of bars for four bromides, SN2 and E2. 2-Bromopropane 0.058 and 0.237, 2-bromobutane 0.075 and 0.347, 2-bromopentane 0.067 and 0.276, 3-bromopentane 0.054 and 0.401."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-problem-shares", "source": "figs/O1/o1-09-problem-shares.py", "function": "problem_shares", "labels": ["fig:eli-problem-shares"], "sha256": "8317cfe5cfdb3b16f66f751aafe148f1d0539cdb5981bad64d11a230040f20a5", "kind": "graph", "sidecar": "a02a0a2452f7f9b41f1397146785a683daf3cf0fbdf7464009bf4d709707fad2", "alt": "Pairs of bars for four bromides, SN2 and E2. 2-Bromopropane 0.058 and 0.237, 2-bromobutane 0.075 and 0.347, 2-bromopentane 0.067 and 0.276, 3-bromopentane 0.054 and 0.401."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

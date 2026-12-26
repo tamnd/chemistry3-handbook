@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.19pt" viewBox="0 0 378.1 168.19">
 <!-- figure i2-09-answer-charge-and-fluoride from figs/I2/i2-09-answer-charge-and-fluoride.py, function charge; fig:hsb-answer-charge -->
-<metadata id="m3-figure">{"name": "i2-09-answer-charge-and-fluoride", "source": "figs/I2/i2-09-answer-charge-and-fluoride.py", "function": "charge", "labels": ["fig:hsb-answer-charge"], "sha256": "30aebbb21efeff2cc7f0a052b887a6cbdae7453f0362804a1529fe6d6cdcf787", "kind": "graph", "alt": "Dots over the charge. Charge 1: sodium minus 0.20 and silver 0.40. Charge 2: ten ions between 1.04 and 2.05, and tin far above at 4.49. Charge 3: chromium 5.20, iron 6.04, aluminium 7.00. The means are 0.10, 1.53 without tin, and 6.08."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-answer-charge-and-fluoride", "source": "figs/I2/i2-09-answer-charge-and-fluoride.py", "function": "charge", "labels": ["fig:hsb-answer-charge"], "sha256": "4d6c04a841788da07c31334470267b59beb187d7b3f73aede9f876d63cc2776b", "kind": "graph", "alt": "Dots over the charge. Charge 1: sodium minus 0.20 and silver 0.40. Charge 2: ten ions between 1.04 and 2.05, and tin far above at 4.49. Charge 3: chromium 5.20, iron 6.04, aluminium 7.00. The means are 0.10, 1.53 without tin, and 6.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

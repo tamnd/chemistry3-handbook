@@ -112,10 +112,45 @@
   dim: 1
   unit: 1
   home: M1/07-joining-by-chains
+- symbol: \tau
+  name: mean life of a growing chain
+  dim: T
+  unit: s
+  home: M1/07-joining-by-chains
+- symbol: C
+  name: transfer constant
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: \lambda
+  name: share of the ends that hand over a hydrogen atom
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: q
+  name: chance that a growing chain takes one more unit
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: X_{\mathrm{n},0}
+  name: mean length of the chains of the same flask without caps
+  dim: 1
+  unit: 1
+  home: M1/10-control
 - symbol: T_\mathrm{c}
   name: ceiling temperature
   dim: Θ
   unit: K
+  home: M1/08-heat-and-the-ceiling
+- symbol: k_\mathrm{dp}
+  name: rate constant of a unit that leaves the living end of a chain
+  dim: T^-1
+  unit: 1/s
+  home: M1/08-heat-and-the-ceiling
+- symbol: c_\mathrm{pure}
+  name: concentration of the pure liquid monomer
+  dim: L^-3 N
+  unit: mol/m^3
   home: M1/08-heat-and-the-ceiling
 - symbol: r_1
   name: reactivity ratio of an end of the first kind
@@ -152,3 +187,48 @@
   dim: Θ
   unit: K
   home: M1/13-hard-soft-and-stretchy
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \rho_\mathrm{c}
+  name: density of the pure crystal
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \rho_\mathrm{a}
+  name: density of the pure tangle
+  dim: M L^-3
+  unit: kg/m^3
+  home: M1/13-hard-soft-and-stretchy
+- symbol: w_\mathrm{c}
+  name: share of the mass that is crystal
+  dim: 1
+  unit: 1
+  home: M1/13-hard-soft-and-stretchy
+- symbol: \varphi
+  name: share of the volume that is crystal
+  dim: 1
+  unit: 1
+  home: M1/13-hard-soft-and-stretchy
+- symbol: T_\infty
+  name: glass transition temperature of endless chains
+  dim: Θ
+  unit: K
+  home: M1/13-hard-soft-and-stretchy
+- symbol: K
+  name: strength of the chain ends in the glass transition
+  dim: Θ M N^-1
+  unit: K kg/mol
+  home: M1/13-hard-soft-and-stretchy
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: M1/13-hard-soft-and-stretchy
+- symbol: q
+  name: mean number of cuts for each chain
+  dim: 1
+  unit: 1
+  home: M1/14-the-life-of-a-plastic

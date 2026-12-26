@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-03-finger-press from figs/S1/s1-03-finger-press.py, function finger_press; fig:fee-finger-press -->
-<metadata id="m3-figure">{"name": "s1-03-finger-press", "source": "figs/S1/s1-03-finger-press.py", "function": "finger_press", "labels": ["fig:fee-finger-press"], "sha256": "c9e0770e0e97af014688179f5e60138bdf125263141691db25965cc2b49c563d", "kind": "drawing", "alt": "Three cards. A finger presses on a cushion of cloth and makes a deep dent. The same finger presses on a loaf of bread and makes a small dent. It presses on a board of wood, and the board stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-finger-press", "source": "figs/S1/s1-03-finger-press.py", "function": "finger_press", "labels": ["fig:fee-finger-press"], "sha256": "30678df2fd019f59d9385570be733bff1789bb215d84a605f6220d58e82e704b", "kind": "drawing", "alt": "Three cards. A finger presses on a cushion of cloth and makes a deep dent. The same finger presses on a loaf of bread and makes a small dent. It presses on a board of wood, and the board stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

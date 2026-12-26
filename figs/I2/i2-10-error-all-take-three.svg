@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-10-error-all-take-three from figs/I2/i2-10-error-all-take-three.py, function error; fig:stb-error-three -->
-<metadata id="m3-figure">{"name": "i2-10-error-all-take-three", "source": "figs/I2/i2-10-error-all-take-three.py", "function": "error", "labels": ["fig:stb-error-three"], "sha256": "437ef50ff34c3e92694f3fee7f105f9bbbb103370bde66c188e2f5c175a46c41", "kind": "particles", "alt": "Left, with a cross: ten ions that all hold three dots. Right, with a hook: ten ions that hold one to five dots, four of them three. Both sides have thirty dots."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-error-all-take-three", "source": "figs/I2/i2-10-error-all-take-three.py", "function": "error", "labels": ["fig:stb-error-three"], "sha256": "a92421288d0106a63e299e08c93dc7646b0fdb10944977d306fff527f59bd419", "kind": "particles", "alt": "Left, with a cross: ten ions that all hold three dots. Right, with a hook: ten ions that hold one to five dots, four of them three. Both sides have thirty dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

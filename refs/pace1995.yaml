@@ -1,0 +1,14 @@
+key: pace1995
+type: article
+authors: [C. Nick Pace, Felix Vajdos, Lanette Fee, Gerald Grimsley, Theronica Gray]
+title: "How to measure and predict the molar absorption coefficient of a protein"
+journal: Protein Science
+volume: 4
+number: 11
+year: 1995
+pages: "2411-2423"
+doi: 10.1002/pro.5560041120
+open: false
+note: "Only the abstract was read."
+uses:
+  B1/13: "The three numbers for light at 280 nm."

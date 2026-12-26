@@ -29,7 +29,7 @@ If time is short, take the first two sections, water, and the section on methane
 
 ## Where it goes
 
-Chapter 11 puts six neighbors around an atom with d clouds and uses the patterns of the octahedron. Chapter 12 looks at vibrations and electrons together. Volume Q1 has the energies: Chapter 12 for rings and chains, and Chapter 13 for whole molecules. In organic chemistry the same signs decide which rings can close in a reaction. Volume O7 has this.
+Chapter 11 puts six neighbours around an atom with d clouds and uses the patterns of the octahedron. Chapter 12 looks at vibrations and electrons together. Volume Q1 has the energies: Chapter 12 for rings and chains, and Chapter 13 for whole molecules. In organic chemistry the same signs decide which rings can close in a reaction. Volume O7 has this.
 
 ## Talk about it
 

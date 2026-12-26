@@ -99,7 +99,7 @@ title: Answers
 *(b)* The gas has the same length, 150. The other part has 915 at 2000 hours and 218 at 8400.
 
 *(c)* In $h$ hours the plant makes $41.7\,h$ tonnes, so the cost of a tonne in dollars is
-$$ 150 + \frac{76.2 \times 10^6}{41.7\,h} = 150 + \frac{1.83 \times 10^6}{h} . $$
+$$ 150 + \frac{\qty{76.2}{} \times 10^6}{\qty{41.7}{}\,h} = 150 + \frac{\qty{1.83}{} \times 10^6}{h} . $$
 
 *(d)* $350 = 1.83 \times 10^6/h$, so $h = 5230$ hours.
 

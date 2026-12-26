@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-07-check-eight from figs/F5/f5-07-eight.py, function check; fig:fou-check-eight -->
-<metadata id="m3-figure">{"name": "f5-07-check-eight", "source": "figs/F5/f5-07-eight.py", "function": "check", "labels": ["fig:fou-check-eight"], "sha256": "a00d3a045dd1df822a16ee6ea1a73bd3ff322f0e3f94ea19f3623ef988afc00a", "kind": "graph", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "Eight dots, joined by a thin line: 2, 0, minus 2, 0, 2, 0, minus 2, 0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-check-eight", "source": "figs/F5/f5-07-eight.py", "function": "check", "labels": ["fig:fou-check-eight"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "graph", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "Eight dots, joined by a thin line: 2, 0, minus 2, 0, 2, 0, minus 2, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

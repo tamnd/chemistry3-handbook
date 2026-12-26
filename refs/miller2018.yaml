@@ -1,0 +1,16 @@
+key: miller2018
+type: article
+authors: [David I. Miller, Kyle M. Nolla, Alice H. Eagly, David H. Uttal]
+title: "The Development of Children's Gender-Science Stereotypes: A Meta-analysis of 5 Decades of U.S. Draw-A-Scientist Studies"
+journal: "Child Development"
+volume: 89
+number: 6
+pages: 1943-1955
+doi: 10.1111/cdev.13039
+year: 2018
+url: "https://d-miller.github.io/assets/MillerDAST.pdf"
+accessed: 2026-12-24
+open: true
+note: "Read in the copy on the page of the first author."
+uses:
+  F6/14: "Children draw a scientist: 78 studies."

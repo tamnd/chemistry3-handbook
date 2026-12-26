@@ -1,0 +1,4 @@
+place,latitude,longitude,time_utc,file,column
+land,63.0,43.4,2024-09-07T23:44Z,OLR_AIRS_SAT1_clearsky.nc,2
+cold,60.3,-96.2,2024-12-07T09:10Z,OLR_AIRS_SAT1_clearsky.nc,3
+plateau,-79.9,125.6,2024-09-07T07:59Z,OLR_AIRS_SAT2_clearsky.nc,69

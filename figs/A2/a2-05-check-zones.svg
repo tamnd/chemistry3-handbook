@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="252.07pt" viewBox="0 0 373.94 252.07">
 <!-- figure a2-05-check-zones from figs/A2/a2-05-check-zones.py, function zones; fig:ifr-check-zones -->
-<metadata id="m3-figure">{"name": "a2-05-check-zones", "source": "figs/A2/a2-05-check-zones.py", "function": "zones", "labels": ["fig:ifr-check-zones"], "sha256": "967248cb672132676cefdbe1a72015e5a4728a80ee46d7206356e905ba6009b9", "kind": "spectrum", "alt": "Three infrared curves with the numbers 1 to 3. The first has a wide valley near 3350 and many valleys at the right. The second has one narrow valley near 2250. The third has narrow valleys above 3000, at 1630 and 1500, and two deep ones near 900 and 700."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-check-zones", "source": "figs/A2/a2-05-check-zones.py", "function": "zones", "labels": ["fig:ifr-check-zones"], "sha256": "9e6fdacd524a587d19515dfb41da50c406450038bfe157a59add8db2fff49215", "kind": "spectrum", "alt": "Three infrared curves with the numbers 1 to 3. The first has a wide valley near 3350 and many valleys at the right. The second has one narrow valley near 2250. The third has narrow valleys above 3000, at 1630 and 1500, and two deep ones near 900 and 700."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

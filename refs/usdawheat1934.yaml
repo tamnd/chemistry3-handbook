@@ -1,0 +1,11 @@
+key: usdawheat1934
+type: report
+title: "World Wheat Prospects, WH-103, 24 November 1934"
+publisher: "U.S. Department of Agriculture, Bureau of Agricultural Economics"
+year: 1934
+url: https://esmis.nal.usda.gov/sites/default/release-files/t148fh12j/pz50h0274/x059cb54z/WORLDWHEATPROSPECTS-11-24-1934.pdf
+accessed: 2026-12-24
+open: true
+note: "260 million acres, without Russia and China."
+uses:
+  F6/12: "The acres of wheat in the crop year 1930 to 1931, page 9."

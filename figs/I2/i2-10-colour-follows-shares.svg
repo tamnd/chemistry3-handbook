@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure i2-10-colour-follows-shares from figs/I2/i2-10-colour-follows-shares.py, function light; fig:stb-colour-follows -->
-<metadata id="m3-figure">{"name": "i2-10-colour-follows-shares", "source": "figs/I2/i2-10-colour-follows-shares.py", "function": "light", "labels": ["fig:stb-colour-follows"], "sha256": "38afaf90689c4dc910ebd009dcac94b73b84aa7233aca60d9b1ac35fafb566a6", "kind": "graph", "alt": "Seven rows of points between 520 and 700 nm, each with a line near them. With no ammonia the points are low and climb towards the red. With more ammonia they lie higher, and the top moves to about 590 nm."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-colour-follows-shares", "source": "figs/I2/i2-10-colour-follows-shares.py", "function": "light", "labels": ["fig:stb-colour-follows"], "sha256": "235c6e75735a9785755bd287141fe78b9dce85bd14383c486126844f8c0595ad", "kind": "graph", "alt": "Seven rows of points between 520 and 700 nm, each with a line near them. With no ammonia the points are low and climb towards the red. With more ammonia they lie higher, and the top moves to about 590 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a2-02-problem-lie-sticks from figs/A2/a2-02-problem-lie-sticks.py, function lie; fig:mas-lie -->
-<metadata id="m3-figure">{"name": "a2-02-problem-lie-sticks", "source": "figs/A2/a2-02-problem-lie-sticks.py", "function": "lie", "labels": ["fig:mas-lie"], "sha256": "cd4e1ad66580f4719225de3903dda87a642578c7321642393f16fcd4bdc6410d", "kind": "spectrum", "sidecar": "282e102c3d9f8f70f8bf189a411ed6a35f4cae073009c7e4fe9a2f34a6a5d09d", "alt": "Four cards. C6H6 with the last tall bar at 78. C2H5NO with the last tall bar at 59. C7H9N with the last tall bar at 108. C4H8N2O with the last tall bar at 100. On each card a small bar stands one unit higher."}</metadata>
+<metadata id="m3-figure">{"name": "a2-02-problem-lie-sticks", "source": "figs/A2/a2-02-problem-lie-sticks.py", "function": "lie", "labels": ["fig:mas-lie"], "sha256": "cd4e1ad66580f4719225de3903dda87a642578c7321642393f16fcd4bdc6410d", "kind": "spectrum", "sidecar": "ac02ee6736fc998cf510ebfac7219f9b277b53f8b78919285b844182af6975c1", "alt": "Four cards. C6H6 with the last tall bar at 78. C2H5NO with the last tall bar at 59. C7H9N with the last tall bar at 108. C4H8N2O with the last tall bar at 100. On each card a small bar stands one unit higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

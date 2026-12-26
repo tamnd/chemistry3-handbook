@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="126.07pt" viewBox="0 0 376.2 126.07">
 <!-- figure i2-09-donors-by-class from figs/I2/i2-09-donors-by-class.py, function donors; fig:hsb-donors -->
-<metadata id="m3-figure">{"name": "i2-09-donors-by-class", "source": "figs/I2/i2-09-donors-by-class.py", "function": "donors", "labels": ["fig:hsb-donors"], "sha256": "172028eb31b1a1ddd7d4d52b52db1f4ca445212089251d4721bfe089e4b8a56e", "kind": "periodic-table", "alt": "A piece of the periodic table with groups 15, 16 and 17. Nitrogen, oxygen and fluorine are hard. Chlorine and bromine are in the middle. Phosphorus, sulfur and iodine are soft. An arrow downwards says softer. On the right stand examples: water, ammonia and fluoride, chloride and bromide, and the sulfur in egg and iodide."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-donors-by-class", "source": "figs/I2/i2-09-donors-by-class.py", "function": "donors", "labels": ["fig:hsb-donors"], "sha256": "76442d4e827975cc8e79600780c8aee80011a7142ba6a54edfa509f8b4ee9002", "kind": "periodic-table", "alt": "A piece of the periodic table with groups 15, 16 and 17. Nitrogen, oxygen and fluorine are hard. Chlorine and bromine are in the middle. Phosphorus, sulfur and iodine are soft. An arrow downwards says softer. On the right stand examples: water, ammonia and fluoride, chloride and bromide, and the sulfur in egg and iodide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

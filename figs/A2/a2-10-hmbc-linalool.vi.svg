@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a2-10-hmbc-linalool from figs/A2/a2-10-hmbc-linalool.py, function hmbc; fig:crs-hmbc-linalool -->
-<metadata id="m3-figure">{"name": "a2-10-hmbc-linalool", "source": "figs/A2/a2-10-hmbc-linalool.py", "function": "hmbc", "labels": ["fig:crs-hmbc-linalool"], "sha256": "653ad40c9bb747fe41a16281f76c29c7a83ce671d430b043f947f749ce345adb", "kind": "spectrum", "sidecar": "9b11bedd472bc6431bf0c16d05362a919447406b53514c506d1426d3d8d0411a", "alt": "The measured HMBC map of linalool, with the proton spectrum on top and the carbon letters at the left. A shaded band lies over the row of E at 73.5 ppm. In it stand spots under a, b, d, e, h and i. Under the signal i at 1.28 stand tall spots at A, E and F and a column of small ones over the whole height. Under c stand spots at H, J, I and F."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-hmbc-linalool", "source": "figs/A2/a2-10-hmbc-linalool.py", "function": "hmbc", "labels": ["fig:crs-hmbc-linalool"], "sha256": "caf9c0dd283cad3d2f7f3e909331479fc043e11fb1a1c64833bbfc1c989ae9a3", "kind": "spectrum", "sidecar": "9b11bedd472bc6431bf0c16d05362a919447406b53514c506d1426d3d8d0411a", "alt": "The measured HMBC map of linalool, with the proton spectrum on top and the carbon letters at the left. A shaded band lies over the row of E at 73.5 ppm. In it stand spots under a, b, d, e, h and i. Under the signal i at 1.28 stand tall spots at A, E and F and a column of small ones over the whole height. Under c stand spots at H, J, I and F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

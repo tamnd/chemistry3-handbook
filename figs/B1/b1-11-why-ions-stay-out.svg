@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-11-why-ions-stay-out from figs/B1/b1-11-why-ions-stay-out.py, function f; fig:lip-ion-out -->
-<metadata id="m3-figure">{"name": "b1-11-why-ions-stay-out", "source": "figs/B1/b1-11-why-ions-stay-out.py", "function": "f", "labels": ["fig:lip-ion-out"], "sha256": "6f1c17faba8f6fe43cd2476f62e9dde97b7bec38b3389e5884496b62cf791978", "kind": "drawing", "alt": "Two pieces of a sheet. Left: an ion with a plus stands in the water above the heads with six water molecules around it, and beside it an ochre molecule without water slips between the tails. Right: an ion in the middle of the sheet. Four heads of the upper layer have moved down to it, a funnel of water reaches it, and the sheet has a dent."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-why-ions-stay-out", "source": "figs/B1/b1-11-why-ions-stay-out.py", "function": "f", "labels": ["fig:lip-ion-out"], "sha256": "aead92f0150afcf53f2967b772e123aedcbbed28ece07afd834beb11bc22a4d9", "kind": "drawing", "alt": "Two pieces of a sheet. Left: an ion with a plus stands in the water above the heads with six water molecules around it, and beside it an ochre molecule without water slips between the tails. Right: an ion in the middle of the sheet. Four heads of the upper layer have moved down to it, a funnel of water reaches it, and the sheet has a dent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

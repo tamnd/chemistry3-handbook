@@ -1,0 +1,11 @@
+key: pubchemocs2026
+type: web
+title: "Carbonyl Sulfide, compound summary, hazard classification"
+publisher: PubChem, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/10039
+accessed: 2026-12-25
+open: true
+note: "We read only the part on the GHS classification: extremely flammable gas (H220), fatal if inhaled (H330)."
+uses:
+  P5/06: "Carbonyl sulfide burns and can kill if it is inhaled, beside the problem that uses its two lines."

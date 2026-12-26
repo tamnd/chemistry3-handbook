@@ -1,0 +1,5 @@
+"Time, min": "Thời gian, phút"
+"Salt, percent of the start": "Muối, phần trăm so với lúc đầu"
+"46 min": "46 phút"
+"a tenth": "một phần mười"
+"The salt in percent of the start on a logarithmic scale from 100 to 0.1 against the time from 0 to 150 minutes. The points lie on a straight line: 100 percent at 0, 10 percent at 46 minutes, 1 percent at 92 and 0.1 percent at 138 minutes. Steps are drawn, each one a tenth down and 46 minutes to the right.": "Đồ thị muối, tính bằng phần trăm so với lúc đầu, trên thang logarit từ 100 đến 0,1, theo thời gian từ 0 đến 150 phút. Các điểm nằm trên một đường thẳng: 100 phần trăm lúc 0, 10 phần trăm lúc 46 phút, 1 phần trăm lúc 92 và 0,1 phần trăm lúc 138 phút. Trên hình có các bậc, mỗi bậc xuống còn một phần mười và sang phải 46 phút."

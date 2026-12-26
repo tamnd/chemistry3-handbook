@@ -1,0 +1,16 @@
+key: mcgonigle2018
+type: article
+authors: ["Andrew J. S. McGonigle", "Thomas C. Wilkes", "Tom D. Pering", "Jon R. Willmott", "Joseph M. Cook", "Forrest M. Mims", "Alfio V. Parisi"]
+title: "Smartphone Spectrometers"
+journal: Sensors
+volume: 18
+number: 1
+year: 2018
+pages: "223"
+doi: 10.3390/s18010223
+url: https://www.mdpi.com/1424-8220/18/1/223
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. A review, read in parts: the designs with a grating that light goes through, and the discussion."
+uses:
+  A3/04: "What the first spectrometer on a phone could tell apart, and why nanometres for a pixel say little."

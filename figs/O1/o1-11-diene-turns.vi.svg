@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o1-11-diene-turns from figs/O1/o1-11-diene-turns.py, function turns; fig:cjg-diene-turns -->
-<metadata id="m3-figure">{"name": "o1-11-diene-turns", "source": "figs/O1/o1-11-diene-turns.py", "function": "turns", "labels": ["fig:cjg-diene-turns"], "sha256": "806a63c7a15e3b424e09907097bbda438d0ddcd840d0f536fbe86445ef612793", "kind": "molecule-3d", "sidecar": "040df782d1c10128e77ad005178c92d8ca4a5349c7ec9ef5ac9b659389d4ec0f", "alt": "Buta-1,3-diene three times. At 180 degrees the molecule is a flat zigzag and the two clouds stand side by side, and a third cloud over the middle bond joins them. At 90 degrees one half stands across the other and the clouds cross, with nothing over the middle bond. At 0 degrees it is flat again and joined, with both ends on one side."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-diene-turns", "source": "figs/O1/o1-11-diene-turns.py", "function": "turns", "labels": ["fig:cjg-diene-turns"], "sha256": "6c4aa512a79c8ac44b2398479b43292052f734c0fe7e2e1f2551ef864b715977", "kind": "molecule-3d", "sidecar": "040df782d1c10128e77ad005178c92d8ca4a5349c7ec9ef5ac9b659389d4ec0f", "alt": "Buta-1,3-diene three times. At 180 degrees the molecule is a flat zigzag and the two clouds stand side by side, and a third cloud over the middle bond joins them. At 90 degrees one half stands across the other and the clouds cross, with nothing over the middle bond. At 0 degrees it is flat again and joined, with both ends on one side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

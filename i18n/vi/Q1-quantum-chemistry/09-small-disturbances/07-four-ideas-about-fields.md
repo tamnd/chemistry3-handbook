@@ -1,7 +1,7 @@
 ---
 title: Bốn ý nghĩ về những thay đổi nhỏ
 source: content/Q1-quantum-chemistry/09-small-disturbances/07-four-ideas-about-fields.md
-source_hash: 20757d04
+source_hash: 74ca768d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Bậc một lớn, bậc hai nhỏ, và ta có thể quên nó đi. Có phải t
 ::: misconception mis:nud-first-order-cloud (Bậc một đã biết đám mây mới)
 Một chương trình cho năng lượng của một hộp nghiêng ở bậc một, và con số đúng đến 0,3 phần trăm. Vậy electron hẳn đã đi về phía thấp, và con số có chứa điều này. Có đúng thế không?
 
-Không. Bậc một là trung bình trên đám mây *cũ*, và đám mây ấy ở bên trái cũng nhiều như ở bên phải (@fig:nud-error-moves). Việc dời về phía thấp đáng giá 1,15 meV, và đó chính là phần mà con số còn thiếu (@ex:nud-tilted-floor trong @sec:nud-tilt).
+Không. Bậc một là trung bình trên đám mây *cũ*, và đám mây ấy ở bên trái cũng nhiều như ở bên phải (@fig:nud-error-moves). Việc dời về phía thấp đáng giá 1,15 meV, và đó chính là phần mà con số còn thiếu (@ex:nud-tilted-floor trong @sec:nud-one-neighbour).
 :::
 
 ::: figure fig:nud-error-moves {fig=q1-09-error-first-order-moves-the-cloud width=1}

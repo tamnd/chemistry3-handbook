@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.88pt" height="183.67pt" viewBox="0 0 373.88 183.67">
 <!-- figure i2-01-formula-misleads from figs/I2/i2-01-formula-misleads.py, function formula_misleads; fig:wer-misleads -->
-<metadata id="m3-figure">{"name": "i2-01-formula-misleads", "source": "figs/I2/i2-01-formula-misleads.py", "function": "formula_misleads", "labels": ["fig:wer-misleads"], "sha256": "eef15c53fa1e078641b57bb73bae05b72491c17b148d06831589e8e321b6e66c", "kind": "structure", "sidecar": "dbe35782f2f886915e7d53bef8fde8cfa748e81ebd19ffbe4a97020b332e5574", "alt": "Left, marked wrong: a cobalt with five chlorine round it and three caesium ions. Right, marked measured: a cobalt with four chlorine in brackets with the charge 2 minus, 226.8 pm, and beside it a fifth chloride by itself among three caesium ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-formula-misleads", "source": "figs/I2/i2-01-formula-misleads.py", "function": "formula_misleads", "labels": ["fig:wer-misleads"], "sha256": "0f6b50c589fc5b4754cd7ec1d062c8bb269cdc2ba514f7c3611ab8d08f3873e7", "kind": "structure", "sidecar": "dbe35782f2f886915e7d53bef8fde8cfa748e81ebd19ffbe4a97020b332e5574", "alt": "Left, marked wrong: a cobalt with five chlorine round it and three caesium ions. Right, marked measured: a cobalt with four chlorine in brackets with the charge 2 minus, 226.8 pm, and beside it a fifth chloride by itself among three caesium ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

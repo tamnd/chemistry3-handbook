@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o2-01-check-draw-the-pair from figs/O2/o2-01-check-draw-the-pair.py, function pairs; fig:mov-check-pair -->
-<metadata id="m3-figure">{"name": "o2-01-check-draw-the-pair", "source": "figs/O2/o2-01-check-draw-the-pair.py", "function": "pairs", "labels": ["fig:mov-check-pair"], "sha256": "fceb8c8fb9bf77aa844b8f153a750d1784732310de925d776adf24785d0ee09c", "kind": "mechanism", "sidecar": "62e7221aeed212257b4f24ffb24538e3e3562e0e70810657bfb14f0d335e4026", "alt": "Three pairs of molecules, each with one curved arrow. A: from the lone pair of the hydroxide ion to the carbon atom of C=O in ethanal. B: from the pair of a hydride ion to the carbon atom of C=O in pentan-3-one. C: from the lone pair of ammonia to the carbon atom of methanal."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-check-draw-the-pair", "source": "figs/O2/o2-01-check-draw-the-pair.py", "function": "pairs", "labels": ["fig:mov-check-pair"], "sha256": "61529995cac13414d2cb3a746b945569f3f4fd5b12d2acb3db1c62691fe2020f", "kind": "mechanism", "sidecar": "62e7221aeed212257b4f24ffb24538e3e3562e0e70810657bfb14f0d335e4026", "alt": "Three pairs of molecules, each with one curved arrow. A: from the lone pair of the hydroxide ion to the carbon atom of C=O in ethanal. B: from the pair of a hydride ion to the carbon atom of C=O in pentan-3-one. C: from the lone pair of ammonia to the carbon atom of methanal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

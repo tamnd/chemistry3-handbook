@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-13-oxidation-slider from figs/O1/o1-13-oxidation-slider.py, function oxidation_slider; fig:oxy-slider -->
-<metadata id="m3-figure">{"name": "o1-13-oxidation-slider", "source": "figs/O1/o1-13-oxidation-slider.py", "function": "oxidation_slider", "labels": ["fig:oxy-slider"], "sha256": "e494aca22999f654729eab0c52a8fd2984a511aa8304f15f71740bc6235ec1e5", "kind": "drawing", "alt": "A chart with four rows over the number of electrons that a molecule has given: 0, 2, 4 and 6. Methanol goes over methanal and methanoic acid to carbon dioxide. Ethanol goes over ethanal to ethanoic acid. Propan-2-ol goes to propanone. 2-Methylpropan-2-ol stays at 0. In each box is the oxidation number of the carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-oxidation-slider", "source": "figs/O1/o1-13-oxidation-slider.py", "function": "oxidation_slider", "labels": ["fig:oxy-slider"], "sha256": "8de1ac4e1e2bfeff39f54119b95b855b8884b48445ef095fa336c1d7b6ac2999", "kind": "drawing", "alt": "A chart with four rows over the number of electrons that a molecule has given: 0, 2, 4 and 6. Methanol goes over methanal and methanoic acid to carbon dioxide. Ethanol goes over ethanal to ethanoic acid. Propan-2-ol goes to propanone. 2-Methylpropan-2-ol stays at 0. In each box is the oxidation number of the carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

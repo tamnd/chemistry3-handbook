@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure i2-02-strong-donor-is-small-question from figs/I2/i2-02-strong-donor-is-small-question.py, function strong_donor_is_small_question; fig:lig-strong -->
-<metadata id="m3-figure">{"name": "i2-02-strong-donor-is-small-question", "source": "figs/I2/i2-02-strong-donor-is-small-question.py", "function": "strong_donor_is_small_question", "labels": ["fig:lig-strong"], "sha256": "346b0868b274fca5bfa7f778ff1acdce1c568d0119562307de1539afb7c3a2cc", "kind": "story", "alt": "A table with five meanings of a strong ligand. Few metal ions stay free: the constant, Chapter 10. It opens a wide gap: the gap from the colour, Chapter 4. It leaves slowly: the time of stay, Chapter 12. It goes well with a hard or a soft metal: two constants compared, Chapter 9. It closes a ring: the gain over two single hands, Chapter 11."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-strong-donor-is-small-question", "source": "figs/I2/i2-02-strong-donor-is-small-question.py", "function": "strong_donor_is_small_question", "labels": ["fig:lig-strong"], "sha256": "720177fdc70621645cd1c1b41ad572408c0b07672bcf69aae7a88a9eda6aabc4", "kind": "story", "alt": "A table with five meanings of a strong ligand. Few metal ions stay free: the constant, Chapter 10. It opens a wide gap: the gap from the colour, Chapter 4. It leaves slowly: the time of stay, Chapter 12. It goes well with a hard or a soft metal: two constants compared, Chapter 9. It closes a ring: the gain over two single hands, Chapter 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

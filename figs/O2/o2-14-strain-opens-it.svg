@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure o2-14-strain-opens-it from figs/O2/o2-14-strain-opens-it.py, function two_roads; fig:ser-strain -->
-<metadata id="m3-figure">{"name": "o2-14-strain-opens-it", "source": "figs/O2/o2-14-strain-opens-it.py", "function": "two_roads", "labels": ["fig:ser-strain"], "sha256": "67da5818b9ee0773b0cbca57c37eadc7bbfaa0a946bfb848a2d924a42a9a23cc", "kind": "energy-profile", "alt": "Energy against the way of the reaction, without numbers. A brown road starts low at an open amide, goes over a high hill and ends lower. A teal road starts much higher at a beta-lactam, goes over a low hill and ends at the same height as the first. Double arrows show the two hills."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-strain-opens-it", "source": "figs/O2/o2-14-strain-opens-it.py", "function": "two_roads", "labels": ["fig:ser-strain"], "sha256": "8cad970f677a25f02b758174eaaabb563a04bd1cc5ffead9641d83244231ce22", "kind": "energy-profile", "alt": "Energy against the way of the reaction, without numbers. A brown road starts low at an open amide, goes over a high hill and ends lower. A teal road starts much higher at a beta-lactam, goes over a low hill and ends at the same height as the first. Double arrows show the two hills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

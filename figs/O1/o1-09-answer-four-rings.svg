@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure o1-09-answer-four-rings from figs/O1/o1-09-answer-four-rings.py, function answer_rings; fig:eli-answer-rings -->
-<metadata id="m3-figure">{"name": "o1-09-answer-four-rings", "source": "figs/O1/o1-09-answer-four-rings.py", "function": "answer_rings", "labels": ["fig:eli-answer-rings"], "sha256": "49f4d6fcadc67b5aa5ebb40e39ec83cfa87b64371b5b0750118be0f473e82dc2", "kind": "structure", "alt": "Four chairs, A to D, each with the tert-butyl group in a flat place. In A and C the bromine atom is flat, and no hydrogen atom stands opposite to it: slow. In B and D the bromine atom stands upright, and an upright hydrogen atom on each neighbour points the other way: fast. In D one of these neighbours carries the tert-butyl group."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-answer-four-rings", "source": "figs/O1/o1-09-answer-four-rings.py", "function": "answer_rings", "labels": ["fig:eli-answer-rings"], "sha256": "d20b93161acc887500ba6908aa3e546aba28f33e9d877e4c8794558a64dc1d93", "kind": "structure", "alt": "Four chairs, A to D, each with the tert-butyl group in a flat place. In A and C the bromine atom is flat, and no hydrogen atom stands opposite to it: slow. In B and D the bromine atom stands upright, and an upright hydrogen atom on each neighbour points the other way: fast. In D one of these neighbours carries the tert-butyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

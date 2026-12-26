@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure b1-07-check-arrow-missing from figs/B1/b1-07-check-arrow-missing.py, function draw; fig:enz-check-arrow -->
-<metadata id="m3-figure">{"name": "b1-07-check-arrow-missing", "source": "figs/B1/b1-07-check-arrow-missing.py", "function": "draw", "labels": ["fig:enz-check-arrow"], "sha256": "237c8e4bba5939f358799ccc8216faa9012588fcbef58914334e35eb3dcb7338", "kind": "mechanism", "alt": "The pocket with the ester on serine and a molecule of water, whose oxygen is marked with a star. Three curved arrows are drawn: from the pair of the ring nitrogen to an H of water, from this O-H bond to the oxygen, and from a pair of the oxygen to the carbon."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-check-arrow-missing", "source": "figs/B1/b1-07-check-arrow-missing.py", "function": "draw", "labels": ["fig:enz-check-arrow"], "sha256": "0daafce9bb0754ae5c35e57370c88d2dffae1c4647e7fcb672ee1b7f71bded0f", "kind": "mechanism", "alt": "The pocket with the ester on serine and a molecule of water, whose oxygen is marked with a star. Three curved arrows are drawn: from the pair of the ring nitrogen to an H of water, from this O-H bond to the oxygen, and from a pair of the oxygen to the carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

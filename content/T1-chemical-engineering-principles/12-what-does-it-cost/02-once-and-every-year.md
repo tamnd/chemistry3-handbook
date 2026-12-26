@@ -40,10 +40,14 @@ How much? "100 million over ten years, that is 10 million a year." This is too l
 
 After the third payment nothing is left. And how do you find the 40.21?
 
-::: theorem thm:cos-yearly-share (The yearly share) {lean="none: the text gives the idea, and a problem of this chapter derives it as the sum of a geometric series"}
+::: theorem thm:cos-yearly-share (The yearly share)
 A sum $C$ is lent at the yearly rate $i$ and paid back in $N$ equal payments, one at the end of each year. Each payment is
 $$ C \cdot \frac{i}{1 - (1+i)^{-N}} . $$ {#eq:cos-yearly-share}
 For $i = 0$ it is $C/N$.
+:::
+
+::: lean thm:cos-yearly-share
+**A computer checked this.** Lean followed the debt from year to year. After $N$ equal payments it is zero when, and only when, the payment is the one of @eq:cos-yearly-share. For $i = 0$ it is $C/N$. That the yearly rate and the payment stay the same for all years went in as it is.
 :::
 
 *Where it comes from.* A payment that comes after one year is worth less today, because money of today could grow by the factor $1+i$ until then. So a payment $P$ after one year counts as $P/(1+i)$ today, after two years as $P/(1+i)^2$, and so on. All $N$ of them together must be worth $C$ today. This is a sum in which each term is the last one times $1/(1+i)$, and @exr:cos-derive-share adds it up.

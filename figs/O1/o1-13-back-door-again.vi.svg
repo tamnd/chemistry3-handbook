@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o1-13-back-door-again from figs/O1/o1-13-back-door-again.py, function back_door; fig:oxy-back-door -->
-<metadata id="m3-figure">{"name": "o1-13-back-door-again", "source": "figs/O1/o1-13-back-door-again.py", "function": "back_door", "labels": ["fig:oxy-back-door"], "sha256": "62ea24375f2e2538cbb62417359c366e5561ee9c79b5285e696c2110aa3fcc23", "kind": "structure", "sidecar": "a37dcbe574eec213d13bf359b958d133a940e5e91453fb047eaeca06c62e365f", "alt": "Top: 1,2-epoxycyclohexane and water give trans-cyclohexane-1,2-diol. Bottom: the same seen from the side. The oxygen atom of the epoxide lies on top of the ring, water comes from below, and in the product one OH points up and the other one points down."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-back-door-again", "source": "figs/O1/o1-13-back-door-again.py", "function": "back_door", "labels": ["fig:oxy-back-door"], "sha256": "ba43e3acf25c77fd32ba49fae51e632a9ac0e18bce8ab9cbf43467af65380e92", "kind": "structure", "sidecar": "a37dcbe574eec213d13bf359b958d133a940e5e91453fb047eaeca06c62e365f", "alt": "Top: 1,2-epoxycyclohexane and water give trans-cyclohexane-1,2-diol. Bottom: the same seen from the side. The oxygen atom of the epoxide lies on top of the ring, water comes from below, and in the product one OH points up and the other one points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

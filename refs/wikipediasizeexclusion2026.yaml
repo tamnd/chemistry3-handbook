@@ -1,0 +1,11 @@
+key: wikipediasizeexclusion2026
+type: web
+title: "Size-exclusion chromatography"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Size-exclusion_chromatography"
+accessed: 2026-12-24
+open: true
+note: "Small molecules enter the pores of the beads and come out later than large ones."
+uses:
+  B1/13: "Why the small ones take longer."

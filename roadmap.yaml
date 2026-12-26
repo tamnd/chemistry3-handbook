@@ -195,7 +195,7 @@ volumes:
     shelf: S
     level: high
     grades: [10]
-    budget: 470
+    budget: 465
     prerequisites: [S13]
     math3: [S15]
     phys3: []
@@ -387,7 +387,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 2
-    budget: 745
+    budget: 750
     prerequisites: [S20, S21]
     math3: []
     phys3: [F7]
@@ -399,7 +399,7 @@ volumes:
     shelf: F
     level: undergraduate
     year: 3
-    budget: 380
+    budget: 655
     prerequisites: [F1, P1]
     math3: [A3]
     phys3: []
@@ -579,7 +579,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 420
+    budget: 671
     prerequisites: [P3, Q1]
     math3: [P1]
     phys3: [T2]
@@ -591,7 +591,7 @@ volumes:
     shelf: P
     level: undergraduate
     year: 3
-    budget: 420
+    budget: 653
     prerequisites: [P3, P4]
     math3: []
     phys3: [E1]
@@ -831,7 +831,7 @@ volumes:
     shelf: Q
     level: undergraduate
     year: 3
-    budget: 500
+    budget: 738
     prerequisites: [P2, F1]
     math3: [A2, N4]
     phys3: [Q1]
@@ -1655,7 +1655,7 @@ volumes:
     shelf: B
     level: undergraduate
     year: 2
-    budget: 500
+    budget: 654
     prerequisites: [O1, P2]
     math3: []
     phys3: []
@@ -2262,7 +2262,7 @@ volumes:
     shelf: E
     level: undergraduate
     year: 2
-    budget: 440
+    budget: 763
     prerequisites: [P2]
     math3: []
     phys3: []
@@ -2490,7 +2490,7 @@ volumes:
     shelf: T
     level: undergraduate
     year: 2
-    budget: 420
+    budget: 634
     prerequisites: [P2, F1]
     math3: []
     phys3: []
@@ -2502,7 +2502,7 @@ volumes:
     shelf: T
     level: undergraduate
     year: 3
-    budget: 460
+    budget: 577
     prerequisites: [T1, P3]
     math3: [N4]
     phys3: []

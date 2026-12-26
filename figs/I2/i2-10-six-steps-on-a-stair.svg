@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-10-six-steps-on-a-stair from figs/I2/i2-10-six-steps-on-a-stair.py, function stair; fig:stb-stair -->
-<metadata id="m3-figure">{"name": "i2-10-six-steps-on-a-stair", "source": "figs/I2/i2-10-six-steps-on-a-stair.py", "function": "stair", "labels": ["fig:stb-stair"], "sha256": "91e15b4173baa633aab0ac58c357f12ea26ca939d4f6cb9a797887bc57cb8ce5", "kind": "graph", "alt": "A stair that goes down from left to right with seven treads, for zero to six ammonia. The steps are 16.2, 13.0, 10.0, 6.9, 4.4 and 0.2 kJ/mol high. The last step can hardly be seen."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-six-steps-on-a-stair", "source": "figs/I2/i2-10-six-steps-on-a-stair.py", "function": "stair", "labels": ["fig:stb-stair"], "sha256": "d939379f29205a62079e4ffeb2c0f74bd9a2633eb25ef944b3313f8779ee42c6", "kind": "graph", "alt": "A stair that goes down from left to right with seven treads, for zero to six ammonia. The steps are 16.2, 13.0, 10.0, 6.9, 4.4 and 0.2 kJ/mol high. The last step can hardly be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

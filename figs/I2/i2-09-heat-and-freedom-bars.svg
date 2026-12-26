@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-09-heat-and-freedom-bars from figs/I2/i2-09-heat-and-freedom-bars.py, function shares; fig:hsb-shares -->
-<metadata id="m3-figure">{"name": "i2-09-heat-and-freedom-bars", "source": "figs/I2/i2-09-heat-and-freedom-bars.py", "function": "shares", "labels": ["fig:hsb-shares"], "sha256": "65e4e28cf375a135a59306ad23e6198f8803993f584597808c80089910acf5dd", "kind": "graph", "alt": "Bars for five pairs. Magnesium, aluminium and iron(III) with fluoride: the bar of heat goes backwards, by 13.0, 4.6 and 10.0, and the bar of freedom forwards, by 24.7, 44.6 and 44.5. Mercury with chloride: heat 23.0, freedom 18.7. Mercury with iodide: heat 71.5, freedom 5.0."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-heat-and-freedom-bars", "source": "figs/I2/i2-09-heat-and-freedom-bars.py", "function": "shares", "labels": ["fig:hsb-shares"], "sha256": "027a1d60a232e76b0002f70aa1dffddb47fa6a1b633d5e46f86ebebfb7496b88", "kind": "graph", "alt": "Bars for five pairs. Magnesium, aluminium and iron(III) with fluoride: the bar of heat goes backwards, by 13.0, 4.6 and 10.0, and the bar of freedom forwards, by 24.7, 44.6 and 44.5. Mercury with chloride: heat 23.0, freedom 18.7. Mercury with iodide: heat 71.5, freedom 5.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

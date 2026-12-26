@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-09-three-views-black-silver from figs/I2/i2-09-three-views-black-silver.py, function views; fig:hsb-three-views -->
-<metadata id="m3-figure">{"name": "i2-09-three-views-black-silver", "source": "figs/I2/i2-09-three-views-black-silver.py", "function": "views", "labels": ["fig:hsb-three-views"], "sha256": "6be404b617d13834f698d831eafcee15bf3f3e7e6db9c2adb74abf5ae8979f77", "kind": "three-views", "alt": "Three frames. What you see: a silver spoon with a black bowl. What the particles do: rows of grey silver atoms, and on them a thin layer of silver ions and yellow sulfide ions. What the symbols say: two silver chloride and one hydrogen sulfide ion give silver sulfide, two chloride ions and one hydrogen ion, with a constant of about ten to the power 16.7."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-three-views-black-silver", "source": "figs/I2/i2-09-three-views-black-silver.py", "function": "views", "labels": ["fig:hsb-three-views"], "sha256": "d6d37c051786955b12b105eb42710ad5b7ee7310a5a8c79a6bd9cb8ec28a607d", "kind": "three-views", "alt": "Three frames. What you see: a silver spoon with a black bowl. What the particles do: rows of grey silver atoms, and on them a thin layer of silver ions and yellow sulfide ions. What the symbols say: two silver chloride and one hydrogen sulfide ion give silver sulfide, two chloride ions and one hydrogen ion, with a constant of about ten to the power 16.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

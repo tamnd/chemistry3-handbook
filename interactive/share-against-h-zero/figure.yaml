@@ -1,0 +1,44 @@
+# O3, chapter 4. The share of benzoic acid that has taken up one more proton, against the acidity function H0. The curve is 1/(1 + 10^(H0 + 7.8)); the
+# number -7.8 is the pKa of benzoic acid with one more proton (data/O3/three-scales). The still picture is figs/O3/o3-04-share-against-h-zero.py.
+inputs:
+  - key: h
+    label: {en: "H₀ of the liquid", vi: "H₀ của chất lỏng"}
+    min: -12
+    max: -4
+    step: 0.1
+    start: -9
+readout:
+  - key: share
+    label: {en: "Molecules with one more proton", vi: "Phần phân tử nhận thêm proton"}
+    unit: "%"
+    digits: 1
+  - key: ratio
+    label: {en: "With the proton, for each one without", vi: "Số phân tử có thêm proton trên mỗi phân tử không có"}
+    digits: 2
+say:
+  none:
+    en: "Nearly all molecules are as they were. Too few carry the proton to measure them well."
+    vi: "Hầu hết phân tử vẫn như cũ. Quá ít phân tử mang proton để đo cho tốt."
+  swing:
+    en: "Both forms are there in numbers that you can count. Only in this part of the scale is benzoic acid a good indicator."
+    vi: "Cả hai dạng đều có mặt với lượng đo được. Chỉ trong đoạn này của thang, benzoic acid mới là chất chỉ thị tốt."
+  half:
+    en: "One half and one half. Here H₀ is equal to the pKₐ of benzoic acid with one more proton."
+    vi: "Mỗi dạng một nửa. Ở đây H₀ bằng pKₐ của benzoic acid đã nhận thêm proton."
+  all:
+    en: "Nearly all molecules carry the proton. For a liquid of this strength you need a weaker base as indicator."
+    vi: "Hầu hết phân tử đã mang proton. Với chất lỏng mạnh thế này, bạn cần một base yếu hơn làm chất chỉ thị."
+# Worked out by hand: 10^1.2 = 15.849 and 15.849/16.849 = 0.94065; one unit away 10/11 and 1/11; two units away 100/101 and 1/101.
+checks:
+  - in: {h: -9}
+    out: {share: 94.06490568972323, ratio: 15.848931924611142, say: swing}
+  - in: {h: -7.8}
+    out: {share: 50, ratio: 1, say: half}
+  - in: {h: -6.8}
+    out: {share: 9.09090909090909, ratio: 0.1, say: swing}
+  - in: {h: -5.8}
+    out: {share: 0.9900990099009901, ratio: 0.01, say: none}
+  - in: {h: -9.8}
+    out: {share: 99.00990099009901, ratio: 100, say: all}
+  - in: {h: -12}
+    out: {share: 99.99369082463726, ratio: 15848.93192461114, say: all}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.18pt" height="135.97pt" viewBox="0 0 325.18 135.97">
 <!-- figure i1-11-check-which-colour from figs/I1/i1-11-colours-and-gaps.py, function which_colour; fig:hal-check-which-colour -->
-<metadata id="m3-figure">{"name": "i1-11-check-which-colour", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "which_colour", "labels": ["fig:hal-check-which-colour"], "sha256": "25dd80bea47b21e5f8def1d41b79f752b809018675ababfc1d54d1598e89508f", "kind": "spectrum", "alt": "The band of an invented gas over the wavelength from 350 to 700 nm. Its top is at 480 nm. Under it is the strip of colours from violet to red."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-check-which-colour", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "which_colour", "labels": ["fig:hal-check-which-colour"], "sha256": "d34e9e444124760326fbc2849d27ecb5df28470e10c548732a420c32e0a3b78b", "kind": "spectrum", "alt": "The band of an invented gas over the wavelength from 350 to 700 nm. Its top is at 480 nm. Under it is the strip of colours from violet to red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

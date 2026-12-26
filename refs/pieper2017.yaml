@@ -1,0 +1,15 @@
+key: pieper2017
+type: article
+authors: [Kelsey J. Pieper, Min Tang, Marc A. Edwards]
+title: "Flint water crisis caused by interrupted corrosion control: Investigating \"ground zero\" home"
+journal: "Environmental Science & Technology"
+volume: 51
+number: 4
+year: 2017
+pages: "2007-2014"
+doi: 10.1021/acs.est.6b04034
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/10: "The lead in the water of the first house, and what loosened it."

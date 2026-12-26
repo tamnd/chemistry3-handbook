@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.15pt" height="118.87pt" viewBox="0 0 356.15 118.87">
 <!-- figure f5-02-red-lamp-text from figs/F5/f5-02-lamps.py, function red_text; fig:tst-red-lamp -->
-<metadata id="m3-figure">{"name": "f5-02-red-lamp-text", "source": "figs/F5/f5-02-lamps.py", "function": "red_text", "labels": ["fig:tst-red-lamp"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "drawing", "alt": "Two messages of a failed test. The poor one says: test failed. The good one says: Ca(OH)2, got Ca 1, H 2, O 1, want Ca 1, H 2, O 2. The good one names the input, what came out and what was wanted, and the eye goes to the O."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-red-lamp-text", "source": "figs/F5/f5-02-lamps.py", "function": "red_text", "labels": ["fig:tst-red-lamp"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "drawing", "alt": "Two messages of a failed test. The poor one says: test failed. The good one says: Ca(OH)2, got Ca 1, H 2, O 1, want Ca 1, H 2, O 2. The good one names the input, what came out and what was wanted, and the eye goes to the O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

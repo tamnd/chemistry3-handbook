@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-07-answer-smell-of-cinnamon from figs/O2/o2-07-answer-smell-of-cinnamon.py, function draw; fig:ald-answer-cinnamon -->
-<metadata id="m3-figure">{"name": "o2-07-answer-smell-of-cinnamon", "source": "figs/O2/o2-07-answer-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-answer-cinnamon"], "sha256": "48fd5242da89a27c11e191f128db2b0c9bab3278cfbf7b589512c9b18b3d4030", "kind": "structure", "alt": "Left, cinnamaldehyde with a dashed line through its C=C bond. The benzene ring and the carbon atom next to it, beta, are blue; the other two carbon atoms, alpha and CHO, are orange. Right of an open double arrow stand benzaldehyde in blue, the taker, and ethanal in orange, the giver."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-answer-smell-of-cinnamon", "source": "figs/O2/o2-07-answer-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-answer-cinnamon"], "sha256": "cf17eb88f094958a9bed7dd0b6749e229deb514e4b49a9dba7b918df67d57b4c", "kind": "structure", "alt": "Left, cinnamaldehyde with a dashed line through its C=C bond. The benzene ring and the carbon atom next to it, beta, are blue; the other two carbon atoms, alpha and CHO, are orange. Right of an open double arrow stand benzaldehyde in blue, the taker, and ethanal in orange, the giver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

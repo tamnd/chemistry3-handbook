@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.51pt" height="241.27pt" viewBox="0 0 325.51 241.27">
 <!-- figure o2-02-lab-steric-or-pull from figs/O2/o2-02-lab-steric-or-pull.py, function bars; fig:add-lab-bars -->
-<metadata id="m3-figure">{"name": "o2-02-lab-steric-or-pull", "source": "figs/O2/o2-02-lab-steric-or-pull.py", "function": "bars", "labels": ["fig:add-lab-bars"], "sha256": "70e0d06e7559c4347720fead9bdf4fec8126332cc412c267d8c028aa800c8321", "kind": "graph", "sidecar": "62ce506ed2c71b5c31fd76e70c04bc102b4c951369692b3ce26cbf409d7b372e", "alt": "Two groups of four bars. Left, with groups that get larger: ethanal -0.5, propanal +0.4, 2-methylpropanal +1.7, 2,2-dimethylpropanal +3.6 kJ/mol. Right, with groups that pull: acetone +15.4, butane-2,3-dione -1.7, pyruvic acid -0.8, the pyruvate ion +7.0 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-lab-steric-or-pull", "source": "figs/O2/o2-02-lab-steric-or-pull.py", "function": "bars", "labels": ["fig:add-lab-bars"], "sha256": "8cf861841a2fa93416dad97695d73296a9b1fa0b6788e72570bb242998a29529", "kind": "graph", "sidecar": "62ce506ed2c71b5c31fd76e70c04bc102b4c951369692b3ce26cbf409d7b372e", "alt": "Two groups of four bars. Left, with groups that get larger: ethanal -0.5, propanal +0.4, 2-methylpropanal +1.7, 2,2-dimethylpropanal +3.6 kJ/mol. Right, with groups that pull: acetone +15.4, butane-2,3-dione -1.7, pyruvic acid -0.8, the pyruvate ion +7.0 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

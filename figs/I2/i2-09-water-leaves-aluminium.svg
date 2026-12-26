@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-09-water-leaves-aluminium from figs/I2/i2-09-water-leaves-aluminium.py, function leaves; fig:hsb-water-leaves -->
-<metadata id="m3-figure">{"name": "i2-09-water-leaves-aluminium", "source": "figs/I2/i2-09-water-leaves-aluminium.py", "function": "leaves", "labels": ["fig:hsb-water-leaves"], "sha256": "1d880579356f11a962c2593332715b8a2f52d0c7eeb4a7dce6d48b5298085acb", "kind": "drawing", "alt": "Two pictures. Before: an aluminium ion with six water molecules whose oxygen looks at it, and a fluoride ion with five water molecules whose hydrogen looks at it. After: aluminium with five water molecules and the fluoride beside it, the fluoride with three, and three molecules of water that are free."}</metadata>
+<metadata id="m3-figure">{"name": "i2-09-water-leaves-aluminium", "source": "figs/I2/i2-09-water-leaves-aluminium.py", "function": "leaves", "labels": ["fig:hsb-water-leaves"], "sha256": "f92c4c15ec9a65bfe3f1420c54ac28cac67fa0c87900a13f765752c70fec6acb", "kind": "drawing", "alt": "Two pictures. Before: an aluminium ion with six water molecules whose oxygen looks at it, and a fluoride ion with five water molecules whose hydrogen looks at it. After: aluminium with five water molecules and the fluoride beside it, the fluoride with three, and three molecules of water that are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

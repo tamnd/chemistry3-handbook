@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.48pt" height="151.74pt" viewBox="0 0 378.48 151.74">
 <!-- figure i1-04-urey-lines from figs/I1/i1-04-twice-as-heavy.py, function urey; fig:hyd-urey-lines -->
-<metadata id="m3-figure">{"name": "i1-04-urey-lines", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "urey", "labels": ["fig:hyd-urey-lines"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "spectrum", "sidecar": "d9ab7d888732b145c8f6b13fe5b46ca03e8ce8a5076defceec0c1f1bdbc08706", "alt": "A piece of the spectrum from 655.95 to 656.45 nm. At the top a photographic plate with a broad dark line at 656.28 nm and a thin faint line 0.179 nm to the left of it. Under it the same two lines as peaks, a high one for H and a small one for D. The small one is drawn much too strong."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-urey-lines", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "urey", "labels": ["fig:hyd-urey-lines"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "spectrum", "sidecar": "83235b83ca3a530ff7783f4bcb17673d654027ac73ebeab388a974a8d8415146", "alt": "A piece of the spectrum from 655.95 to 656.45 nm. At the top a photographic plate with a broad dark line at 656.28 nm and a thin faint line 0.179 nm to the left of it. Under it the same two lines as peaks, a high one for H and a small one for D. The small one is drawn much too strong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

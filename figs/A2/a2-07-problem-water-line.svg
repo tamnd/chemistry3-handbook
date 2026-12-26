@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.67pt" viewBox="0 0 378.1 212.67">
 <!-- figure a2-07-problem-water-line from figs/A2/a2-07-problem-water-line.py, function water; fig:shi-water-line -->
-<metadata id="m3-figure">{"name": "a2-07-problem-water-line", "source": "figs/A2/a2-07-problem-water-line.py", "function": "water", "labels": ["fig:shi-water-line"], "sha256": "fff052a145ad81ce9a431bfff41e619a7b462a4613df3801ecaaaa6dffb9cf6b", "kind": "spectrum", "alt": "Two sheets from 8 to 1.5 ppm. On both stand signals at 7.05 with area 4, at 3.33, at 2.50 without a number, and at 2.25 with area 6. The one at 3.33 has the area 1 on Monday and the area 5 a week later."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-problem-water-line", "source": "figs/A2/a2-07-problem-water-line.py", "function": "water", "labels": ["fig:shi-water-line"], "sha256": "c8c19d2b11eb5f93f5f8aed90fa216af78bc9ec6943c182a7582c3302c0ff1e3", "kind": "spectrum", "alt": "Two sheets from 8 to 1.5 ppm. On both stand signals at 7.05 with area 4, at 3.33, at 2.50 without a number, and at 2.25 with area 6. The one at 3.33 has the area 1 on Monday and the area 5 a week later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

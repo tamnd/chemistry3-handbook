@@ -30,21 +30,25 @@ A meter that moves by 59 mV because of a nanogram is a good witness. But why 59,
 
 ## One step, one law {#sec:nst-one-step}
 
-::: derivation der:nst-from-one-border (The law of Nernst from one border) {lean="none: one use of the law of equal values at rest"}
+::: derivation der:nst-from-one-border (The law of Nernst from one border)
 *The question.* A metal M stands in a solution of its ions $\ce{M^{z+}}$ with the activity $a$. How does its potential depend on $a$?
 
 *Who crosses.* The ion crosses this border, and the electron does not. So at rest the ion has the same electrochemical potential on both sides, by @law:sit-equal-at-rest:
-$$ \mu^\circ_\mathrm{water} + RT\ln a + zF\varphi_\mathrm{water} = \mu_\mathrm{metal} + zF\varphi_\mathrm{metal}. $$ {#eq:nst-two-sums}
-The pure metal has no concentration that could change. So $\mu_\mathrm{metal}$ is a constant.
+$$ \mu^\circ_\text{water} + RT\ln a + zF\varphi_\text{water} = \mu_\text{metal} + zF\varphi_\text{metal}. $$ {#eq:nst-two-sums}
+The pure metal has no concentration that could change. So $\mu_\text{metal}$ is a constant.
 
 *Solve for the step.*
-$$ \varphi_\mathrm{metal} - \varphi_\mathrm{water} = \frac{\mu^\circ_\mathrm{water} - \mu_\mathrm{metal}}{zF} + \frac{RT}{zF}\ln a. $$
+$$ \varphi_\text{metal} - \varphi_\text{water} = \frac{\mu^\circ_\text{water} - \mu_\text{metal}}{zF} + \frac{RT}{zF}\ln a. $$
 The first part is the unknown number of @sec:sit-not-apart. The second part is new, and we know everything in it.
 
 *Ask the meter.* The potential $E$ of the electrode is measured against a hydrogen electrode that nobody touches (@def:sit-hydrogen-scale). All its steps are constant, and so is the step where the copper wire meets our metal. Put every constant together into one, and call it $E^\circ$:
 $$ E = E^\circ + \frac{RT}{zF}\ln a. $$ {#eq:nst-metal}
 
 *Read it.* $E^\circ$ is the potential at $a = 1$, because there the logarithm is zero. We cannot compute it, for it holds the parts that nobody can take apart. We can measure it, and @sec:nst-line-to-zero does so.
+:::
+
+::: lean der:nst-from-one-border
+**A computer checked this.** Lean checked that equal electrochemical potentials on both sides and the formula for the step say the same, for each charge number that is not zero. It also checked that only the quotient of two activities counts: from $a_1$ to $a_2$ the potential changes by $(RT/zF)\ln(a_2/a_1)$. That the two sides are equal at rest went in as it is, and so did the constant steps in $E^\circ$.
 :::
 
 In the traffic nine of ten ions had to go before the potential moved by 59 mV. Here you see why it is a *factor* and not an amount that counts. An ion has $RT\ln a$ as its chemical part. A tenth of the ions means the same loss each time, $RT\ln10 = \qty{5.7}{kJ/mol}$. The charge part must make up for it, and that is a fixed number of volts.

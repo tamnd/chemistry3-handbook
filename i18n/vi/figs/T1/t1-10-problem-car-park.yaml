@@ -1,0 +1,3 @@
+"Time of day, h": "Giờ trong ngày"
+"Cars in the car park": "Số xe trong bãi"
+"The number of cars in a car park against the time of day from 6 to 21 o'clock. It is zero until 7 o'clock and climbs evenly to 200 at 9 o'clock. It is flat until 15 o'clock. Then it falls to 60 at 17 o'clock and to zero at 20 o'clock.": "Đồ thị số xe trong một bãi đỗ xe theo giờ trong ngày, từ 6 đến 21 giờ. Số xe là 0 đến 7 giờ rồi tăng đều lên 200 lúc 9 giờ. Đường này nằm ngang đến 15 giờ. Sau đó số xe giảm xuống 60 lúc 17 giờ và về 0 lúc 20 giờ."

@@ -1,0 +1,11 @@
+key: wikipediatrypsin2026
+type: web
+title: "Trypsin"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Trypsin"
+accessed: 2026-12-24
+open: true
+note: "Trypsin cuts a chain on the acid side of lysine and arginine, but not before proline."
+uses:
+  B1/13: "Where trypsin cuts."

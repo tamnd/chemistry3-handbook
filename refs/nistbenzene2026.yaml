@@ -1,0 +1,11 @@
+key: nistbenzene2026
+type: web
+title: "Benzene, phase change data"
+publisher: "National Institute of Standards and Technology, NIST Chemistry WebBook"
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C71432&Units=SI&Mask=4
+accessed: 2026-12-25
+open: true
+note: "Read: the constants 4.01814, 1203.835 and −53.226 of the equation for the vapour pressure in bar and kelvin, from 287.70 to 354.07 K, which the page calculated from the data of Williamham, Taylor and others of 1945, and the heat of boiling at 25 °C. The paper of 1945 was not opened."
+uses:
+  T2/08: "The vapour pressure and the heat of boiling of benzene, for the lens, the square and the operating line."

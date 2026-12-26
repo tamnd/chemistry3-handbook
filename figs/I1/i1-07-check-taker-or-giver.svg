@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure i1-07-check-taker-or-giver from figs/I1/i1-07-an-empty-place.py, function takers; fig:bor-check-taker -->
-<metadata id="m3-figure">{"name": "i1-07-check-taker-or-giver", "source": "figs/I1/i1-07-an-empty-place.py", "function": "takers", "labels": ["fig:bor-check-taker"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "structure", "alt": "Six species drawn with letters, lines for bonds, and two dots for each lone pair. BCl3 and AlCl3: three lines, three lone pairs on each chlorine, none on the middle atom. NH3: three lines and one pair on nitrogen. H2O: two pairs on oxygen. CH4: four lines and no pair. F minus: four pairs."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-check-taker-or-giver", "source": "figs/I1/i1-07-an-empty-place.py", "function": "takers", "labels": ["fig:bor-check-taker"], "sha256": "527a6bc58c2233d7ede6ea479881a4f1595a8bcf35f56812dbe0f34b2a59f84f", "kind": "structure", "alt": "Six species drawn with letters, lines for bonds, and two dots for each lone pair. BCl3 and AlCl3: three lines, three lone pairs on each chlorine, none on the middle atom. NH3: three lines and one pair on nitrogen. H2O: two pairs on oxygen. CH4: four lines and no pair. F minus: four pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.21pt" height="223.27pt" viewBox="0 0 372.21 223.27">
 <!-- figure b1-11-check-which-is-lipid from figs/B1/b1-11-check-which-is-lipid.py, function f; fig:lip-which-is-lipid -->
-<metadata id="m3-figure">{"name": "b1-11-check-which-is-lipid", "source": "figs/B1/b1-11-check-which-is-lipid.py", "function": "f", "labels": ["fig:lip-which-is-lipid"], "sha256": "d6cd752d8a013daa74bb90e28743b58f9f996466ff3420af1ac8c158e68c132c", "kind": "structure", "alt": "Four formulas in boxes. A: two long chains of carbon atoms joined by one ester group. B: two long chains, one of them bent, on glycerol, which also has a phosphate group with a minus and a nitrogen atom with a plus. C: a ring of five carbon atoms and one oxygen atom with five OH groups. D: three long chains on glycerol, each with an ester group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-check-which-is-lipid", "source": "figs/B1/b1-11-check-which-is-lipid.py", "function": "f", "labels": ["fig:lip-which-is-lipid"], "sha256": "7939a91806845dad33e34df1c00de863313b77be833d6ed05d7dbeeb95cf22ca", "kind": "structure", "alt": "Four formulas in boxes. A: two long chains of carbon atoms joined by one ester group. B: two long chains, one of them bent, on glycerol, which also has a phosphate group with a minus and a nitrogen atom with a plus. C: a ring of five carbon atoms and one oxygen atom with five OH groups. D: three long chains on glycerol, each with an ester group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

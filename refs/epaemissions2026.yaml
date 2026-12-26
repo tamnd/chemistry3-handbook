@@ -1,0 +1,12 @@
+key: epaemissions2026
+type: dataset
+authors: ["U.S. Environmental Protection Agency"]
+title: "Air Pollutant Emissions Trends Data"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: "https://www.epa.gov/air-emissions-inventories/air-pollutant-emissions-trends-data"
+accessed: 2026-12-24
+open: true
+note: "The file national_tier1_caps_04sep2026.xlsx, national totals from 1970 to 2025. Public domain. The numbers are in data/E2/us-sulfur."
+uses:
+  E2/07: "The sulfur dioxide and the nitrogen oxides of the United States from 1970 to 2025."

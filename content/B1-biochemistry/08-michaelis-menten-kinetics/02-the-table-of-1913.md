@@ -76,7 +76,7 @@ Twelve pockets early and late in one run (computed for 83 mmol/L; the places are
 Michaelis and Menten measured this too. They put glucose or fructose into the tube at the start and saw how much slower it was. The two products take seats with the constants 91 and 58.8 mmol/L [@johnson2011]. Large numbers here mean loose guests: one needs about that much to fill half of the pockets that would be empty otherwise. And since both come in equal amounts $P$, one number is enough for the two:
 $$ a = \frac{1}{\qty{58.8}{mmol/L}} + \frac{1}{\qty{91}{mmol/L}} = \qty{0.0280}{L/mmol}. $$
 
-::: derivation der:mmk-with-products (The law with a brake) {lean="none: a count of seats, as in @der:mmk-law"}
+::: derivation der:mmk-with-products (The law with a brake)
 A pocket is now empty, full of S, or taken by a product. Let the empty share be $e$. The share with S is $e[\mathrm{S}]/K_\mathrm{M}$, as before. The share with a product is $e\,a[\mathrm{P}]$. The three add up to one:
 $$ e\left(1 + \frac{[\mathrm{S}]}{K_\mathrm{M}} + a[\mathrm{P}]\right) = 1. $$
 The rate is $r_\mathrm{max}$ times the share with S. Multiply above and below by $K_\mathrm{M}$:
@@ -89,7 +89,7 @@ Read it: the highest rate stays, and $K_\mathrm{M}$ *seems* larger, by the facto
 Two runs with the brake of the products and without it, computed with the same two numbers. In the thin solution and in the thicker one the brake shows late. Switch it on and off and look at the first ten minutes, where nearly nothing happens.
 :::
 
-::: derivation der:mmk-integrated (The formula for a whole run) {lean="none: an integral of one variable, done here and checked by small steps in a program"}
+::: derivation der:mmk-integrated (The formula for a whole run)
 Put $[\mathrm{S}] = [\mathrm{S}]_0 - P$ into @eq:mmk-with-products and turn it over. The time for a small step $\mathrm{d}P$ is
 $$ r_\mathrm{max}\,\mathrm{d}t = \left(1 + K_\mathrm{M}\,\frac{1 + aP}{[\mathrm{S}]_0 - P}\right)\mathrm{d}P. $$
 Split the fraction. Since $1 + aP = (1 + a[\mathrm{S}]_0) - a([\mathrm{S}]_0 - P)$, it is
@@ -99,11 +99,15 @@ $$ r_\mathrm{max}\,t = P\,(1 - K_\mathrm{M}a) + K_\mathrm{M}\,(1 + a[\mathrm{S}]
 With $a = 0$ this is @eq:mmk-integrated-simple again, as it must be.
 :::
 
+::: lean der:mmk-integrated
+**A computer checked this.** Lean checked that each run that starts without products and follows @eq:mmk-with-products obeys this formula, as long as substrate is left. At each time only one amount of product fits the formula. It also checked the three shares of @der:mmk-with-products. That the products sit in the same pocket, and that $a$ and $K_\mathrm{M}$ stay the same during the run, went in as it is.
+:::
+
 ::: example ex:mmk-one-row (One sample by hand)
 In the run with 83 mmol/L the share 0.575 has reacted after 90 min. Which $r_\mathrm{max}$ does this one sample give, if $K_\mathrm{M}$ is 16.4 mmol/L?
 
 *Solution.* The product is $P = 0.575 \times 83 = 47.7$ mmol/L. The first part of @eq:mmk-integrated is $47.7 \times (1 - 16.4 \times 0.0280) = 25.8$ mmol/L. The second part is $16.4 \times (1 + 0.0280 \times 83) \times \ln(1/0.425) = 16.4 \times 3.32 \times 0.856 = 46.6$ mmol/L. So
-$$ r_\mathrm{max} = \frac{25.8 + 46.6}{90} = \qty{0.80}{mmol/(L min)}. $$
+$$ r_\mathrm{max} = \frac{\qty{25.8}{} + \qty{46.6}{}}{90} = \qty{0.80}{mmol/(L min)}. $$
 
 *Check.* The mean rate of the first 90 minutes is $47.7/90 = 0.53$ mmol/(L min). The highest rate must be larger than that, and it is.
 :::

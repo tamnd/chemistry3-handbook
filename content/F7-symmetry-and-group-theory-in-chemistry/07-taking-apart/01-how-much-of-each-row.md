@@ -21,7 +21,7 @@ This is honest work, and for a small table it is quick. You ask which single row
 
 Begin with the first row, because Chapter 6 has done nearly all the work for it. The mean over all moves keeps what no move changes and wipes out the rest. So look at the mean of the *matrices* of a set, and ask for its sum of the diagonal.
 
-::: derivation der:apt-count-of-ones (The mean of the characters counts what stays) {lean="none: three lines from the lemma of the mean"}
+::: derivation der:apt-count-of-ones (The mean of the characters counts what stays)
 Take a set of matrices $\mathsf{D}(R)$ for a group with $h$ moves, and call their mean $\mathsf{M} = \frac1h \sum_R \mathsf{D}(R)$.
 
 **What does $\mathsf{M}$ do?** It carries each pattern $\mathbf{v}$ to its mean. By @der:chr-mean-is-fixed no move changes this mean. If no move changes $\mathbf{v}$ to begin with, all members of the mean are $\mathbf{v}$, and $\mathsf{M}\mathbf{v} = \mathbf{v}$.
@@ -32,6 +32,10 @@ Take a set of matrices $\mathsf{D}(R)$ for a group with $h$ moves, and call thei
 $$ n = \frac1h \sum_R \chi(R) . $$ {#eq:apt-ones}
 
 The number of patterns that no move changes is the mean of the characters.
+:::
+
+::: lean der:apt-count-of-ones
+**A computer checked this.** Lean checked this for each finite group that acts on patterns with a finite number of directions. The number of independent patterns that no move changes is the sum of the characters of all moves, divided by $h$. The sum goes over the moves, and not over the classes.
 :::
 
 *This is proved, for each group with a finite number of moves.* Nothing in it was checked by example. Notice one thing more: $n$ counts directions, and a count is whole. For the twelve arrows of ammonia the mean is $(12 + 2 \cdot 0 + 3 \cdot 2)/6 = 3$. Three patterns stay as they are under all six moves, and you found $a = 3$ by looking.

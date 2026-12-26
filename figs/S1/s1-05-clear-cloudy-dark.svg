@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-05-clear-cloudy-dark from figs/S1/s1-05-clear-cloudy-dark.py, function clear_cloudy_dark; fig:clr-three-words -->
-<metadata id="m3-figure">{"name": "s1-05-clear-cloudy-dark", "source": "figs/S1/s1-05-clear-cloudy-dark.py", "function": "clear_cloudy_dark", "labels": ["fig:clr-three-words"], "sha256": "1540478dbe39c16747dcf2c2919d2558ebf02558abe59cefe853025cff608609", "kind": "drawing", "alt": "Three pictures, each with the same picture of a cat and a sheet on it. One: a clear sheet, and the whole cat is there, with the word clear. Two: baking paper, and the cat is pale, with the word cloudy. Three: a white card, and no cat is there, with the word dark."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-clear-cloudy-dark", "source": "figs/S1/s1-05-clear-cloudy-dark.py", "function": "clear_cloudy_dark", "labels": ["fig:clr-three-words"], "sha256": "6806896b8ee7ecbbd0a98e7a77cae00d9ada7dc4b604b9bf37285282c6774ee1", "kind": "drawing", "alt": "Three pictures, each with the same picture of a cat and a sheet on it. One: a clear sheet, and the whole cat is there, with the word clear. Two: baking paper, and the cat is pale, with the word cloudy. Three: a white card, and no cat is there, with the word dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

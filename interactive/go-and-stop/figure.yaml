@@ -1,0 +1,54 @@
+# A3, chapter 8, fig:ppr-share. A model: a colour that floats for the share p of its time stands at p times the way of the front, eq:ppr-share. No measured number.
+# The still picture is figs/A3/a3-08-share-of-time.py.
+inputs:
+  - key: blue
+    label: {en: "Share of the time in the water, blue", vi: "Phần thời gian ở trong nước, màu xanh"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.4
+  - key: ochre
+    label: {en: "Share of the time in the water, ochre", vi: "Phần thời gian ở trong nước, màu vàng đất"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.8
+  - key: front
+    label: {en: "Way of the front, mm", vi: "Quãng đường của mép nước, mm"}
+    min: 10
+    max: 80
+    step: 5
+    start: 60
+readout:
+  - key: first
+    label: {en: "Way of the blue spot", vi: "Quãng đường của vết xanh"}
+    unit: "mm"
+    digits: 1
+  - key: second
+    label: {en: "Way of the ochre spot", vi: "Quãng đường của vết vàng đất"}
+    unit: "mm"
+    digits: 1
+  - key: gap
+    label: {en: "From the one spot to the other", vi: "Khoảng cách giữa hai vết"}
+    unit: "mm"
+    digits: 1
+say:
+  same:
+    en: "Both colours have the same share. One spot lies on the other, however far the water goes."
+    vi: "Hai màu có cùng một phần thời gian. Vết này nằm trên vết kia, dù nước đi xa đến đâu."
+  near:
+    en: "The shares are not the same, but the spots still touch. Let the water go on."
+    vi: "Hai phần thời gian khác nhau, nhưng hai vết còn chạm nhau. Hãy để nước đi tiếp."
+  apart:
+    en: "Two spots with white paper between them. The gap grows with the way of the front."
+    vi: "Hai vết với giấy trắng ở giữa. Khoảng cách tăng theo quãng đường của mép nước."
+# By hand: 0.4 x 60 = 24, 0.8 x 60 = 48, 48 - 24 = 24. The spots are drawn 6 mm high, so they touch below 6 mm.
+checks:
+  - in: {blue: 0.4, ochre: 0.8, front: 60}
+    out: {first: 24, second: 48, gap: 24, say: apart}
+  - in: {blue: 0.5, ochre: 0.6, front: 40}
+    out: {first: 20, second: 24, gap: 4, say: near}
+  - in: {blue: 0.7, ochre: 0.7, front: 80}
+    out: {first: 56, second: 56, gap: 0, say: same}
+  - in: {blue: 1, ochre: 0, front: 10}
+    out: {first: 10, second: 0, gap: 10, say: apart}

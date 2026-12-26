@@ -18,6 +18,7 @@ Each square of a grid is dark (+1) or light (-1). Two neighbours that agree have
 
 ## Checks
 
+- `fetch.py --check` needs no other package. It counts all of `ways.csv`, `four-by-four.csv` and `heat-by-size.csv` again, and the sides 2, 3 and 4 and the sheet without end of `mean-mark-by-size.csv`. The sides 6 and 8 and the three large grids are only counted again by `fetch.py --all`, which needs numpy and some minutes.
 - The count square by square and the count way by way give the same mean mark for 4 x 4, to all five digits.
 - The heat capacity from the closed formula and from the count way by way agree for 4 x 4.
 - The mean mark of the three large grids is 0.909, 0.416 and 0.018. The formula for the grid without end gives 0.911 at 2.0 and 0 at 3.5.

@@ -48,6 +48,10 @@ A tank is stirred well and keeps its volume. Clean water flows in. At the start 
 $$ c = c_0\,\mathrm{e}^{-t/\tau} , \qquad \tau = \frac{V}{\dot V} . $$ {#eq:tim-washout}
 :::
 
+::: lean thm:tim-washout
+**A computer checked this.** Lean checked that the account of the salt and the curve of @eq:tim-washout say the same at each time from the start on. So no other curve does it. That the tank is stirred well and keeps its volume went in as it is.
+:::
+
 *Why is this so?* Divide @eq:tim-wash by $V$. You get $\mathrm{d}c/\mathrm{d}t = -c/\tau$. This is the rule of a first-order reaction with $k = 1/\tau$, and Volume F1 has solved it in five steps (@der:req-first). You can also check it by putting it back. The slope of $c_0\,\mathrm{e}^{-t/\tau}$ is $-\frac{1}{\tau}\,c_0\,\mathrm{e}^{-t/\tau}$, so it is $-c/\tau$, just as the account wants it. And at $t = 0$ it gives $c_0$. No other curve does both (@der:req-one-solution).
 
 ::: figure fig:tim-washout-curve {fig=t1-10-washout-curve width=1}
@@ -60,7 +64,7 @@ The curve of the tank. If the salt kept leaving as fast as in the first moment, 
 *And after an hour?* Three mean times: $\mathrm{e}^{-3} = 0.050$, so 100 g.
 
 *When is only 1 percent left?* Ask for the time:
-$$ t = \tau \ln 100 = \qty{20}{min} \times 4.61 = \qty{92}{min} . $$
+$$ t = \tau \ln 100 = \qty{20}{min} \times \qty{4.61}{} = \qty{92}{min} . $$
 
 *What does it cost in water?* $92 \times 5 = 460$ L. That is more than four and a half times the tank.
 
@@ -89,11 +93,11 @@ You want to rinse the same tank, and you have 200 L of clean water. There are tw
 *(b) With a flow.* The 200 L run in slowly while 200 L run off.
 
 *In steps:* each time four fifths of the salt stay. After ten times
-$$ 0.8^{10} = 0.107 , $$
+$$ \qty{0.8}{}^{10} = \qty{0.107}{} , $$
 so 10.7 percent.
 
 *With the flow:* 200 L are two mean times:
-$$ \mathrm{e}^{-2} = 0.135 , $$
+$$ \mathrm{e}^{-2} = \qty{0.135}{} , $$
 so 13.5 percent.
 
 The buckets win, with the same water. Why? The first bucket that you take out has no new water in it. In the flow some new water leaves at once.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f5-07-burst-in-the-middle from figs/F5/f5-07-mirror.py, function burst; fig:fou-burst -->
-<metadata id="m3-figure">{"name": "f5-07-burst-in-the-middle", "source": "figs/F5/f5-07-mirror.py", "function": "burst", "labels": ["fig:fou-burst"], "sha256": "1240af893c2c9f7966cd31d63decad72dfc366bd0b1d57d2e5c21da3ffb14486", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Seven waves with 620 to 2450 swings per centimetre, one above the other, from minus 28 to 28 micrometres of path difference. All have a crest at zero, marked with a dashed line. Below them their sum: a high burst at zero and small swings elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-burst-in-the-middle", "source": "figs/F5/f5-07-mirror.py", "function": "burst", "labels": ["fig:fou-burst"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "sidecar": "e24c6646a13110423d604b3833447a5286a60a0a9ec584dcff4b67b888bfcdf5", "alt": "Seven waves with 620 to 2450 swings per centimetre, one above the other, from minus 28 to 28 micrometres of path difference. All have a crest at zero, marked with a dashed line. Below them their sum: a high burst at zero and small swings elsewhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Bộ dụng cụ và trang an toàn
 source: content/O2-organic-chemistry-ii/00-front/03-o2-kit.md
-source_hash: 89b7c81e
+source_hash: b186b9d9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,11 @@ Bạn không phải mua bộ dụng cụ nào. Ba chương có một bài thực
 | 12 | con cá và quả chanh | một miếng cá sống nhỏ, nước cốt chanh, nước |
 | 13 | hai cái đĩa nhỏ | mật ong, đường, nước ấm từ vòi |
 
-Các quy tắc sau đúng cho cả ba bài.
+Các quy tắc sau đúng cho cả ba bài, và @fig:o2-safety-page vẽ chúng thành hình.
+
+::: figure fig:o2-safety-page {fig=o2-00-safety-page width=1}
+Sáu quy tắc cho bàn bếp. Các số là số của danh sách bên dưới, và danh sách ấy nêu lí do.
+:::
 
 1. **Hỏi về dị ứng trước đã.** Các loại hạt, cá, mật ong, gia vị và dưa chuột làm một số người phát bệnh, và với vài người trong số họ, chỉ cần mùi ở trong phòng cũng đủ. Nếu một người ở bàn hay ở trong nhà bị dị ứng với một trong các thức ăn này, thức ăn ấy không được vào phòng.
 2. **Không thứ gì của bài thực hành là thức ăn.** Thứ đã dùng trong bài thực hành thì sau đó không ai ăn nữa. Cốc và đĩa mang một cái nhãn: "BÀI THỰC HÀNH, KHÔNG ĂN".

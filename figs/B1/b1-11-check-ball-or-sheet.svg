@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure b1-11-check-ball-or-sheet from figs/B1/b1-11-check-ball-or-sheet.py, function f; fig:lip-ball-or-sheet -->
-<metadata id="m3-figure">{"name": "b1-11-check-ball-or-sheet", "source": "figs/B1/b1-11-check-ball-or-sheet.py", "function": "f", "labels": ["fig:lip-ball-or-sheet"], "sha256": "7c7c5e852cb282f5ca71284da17cf5f9c4461eef3a42093ef636edc00a2bddb4", "kind": "drawing", "alt": "Four signs in boxes. A: one tail, head 0.65 square nanometres. B: one tail, head 0.45. C: two tails, head 0.65. D: two tails, head 0.38."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-check-ball-or-sheet", "source": "figs/B1/b1-11-check-ball-or-sheet.py", "function": "f", "labels": ["fig:lip-ball-or-sheet"], "sha256": "fe5bff7f6f59c6efb09f95c8a5b65b9d18efcaf699af30ca53a54860f23db958", "kind": "drawing", "alt": "Four signs in boxes. A: one tail, head 0.65 square nanometres. B: one tail, head 0.45. C: two tails, head 0.65. D: two tails, head 0.38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

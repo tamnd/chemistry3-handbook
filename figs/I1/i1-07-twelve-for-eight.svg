@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-07-twelve-for-eight from figs/I1/i1-07-two-electrons-short.py, function twelve; fig:bor-twelve-for-eight -->
-<metadata id="m3-figure">{"name": "i1-07-twelve-for-eight", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "twelve", "labels": ["fig:bor-twelve-for-eight"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "structure", "alt": "Diborane drawn flat with letters. Four hydrogen atoms at the ends have a full line and two blue dots on it. Two hydrogen atoms in the middle have two broken lines each, to both boron atoms, with a question mark on each line. On the right a box with four more blue dots and the words 4 electrons for 4 links."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-twelve-for-eight", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "twelve", "labels": ["fig:bor-twelve-for-eight"], "sha256": "97302726377fc72afc1662c690c7d1b847436039694f60250b1f68ae0a011cdf", "kind": "structure", "alt": "Diborane drawn flat with letters. Four hydrogen atoms at the ends have a full line and two blue dots on it. Two hydrogen atoms in the middle have two broken lines each, to both boron atoms, with a question mark on each line. On the right a box with four more blue dots and the words 4 electrons for 4 links."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

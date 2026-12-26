@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.55pt" height="183.67pt" viewBox="0 0 350.55 183.67">
 <!-- figure i1-11-misconception-chlorine-in-salt from figs/I1/i1-11-chlorine-in-water.py, function chlorine_in_salt; fig:hal-misconception-chlorine-in-salt -->
-<metadata id="m3-figure">{"name": "i1-11-misconception-chlorine-in-salt", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "chlorine_in_salt", "labels": ["fig:hal-misconception-chlorine-in-salt"], "sha256": "ab779e944e3a052b426d9d387e85b1ac85b53b6964d3c660e3069fc976406abc", "kind": "particles", "alt": "Left, crossed out: a white crystal of salt with pairs of chlorine atoms hidden in it. Right: a layer of the crystal, sodium and chloride ions in turn. Each chloride ion has 18 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-misconception-chlorine-in-salt", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "chlorine_in_salt", "labels": ["fig:hal-misconception-chlorine-in-salt"], "sha256": "9f29997198212040c6971858677a07f45b6b767471a746f9dfbaba6d9b28c186", "kind": "particles", "alt": "Left, crossed out: a white crystal of salt with pairs of chlorine atoms hidden in it. Right: a layer of the crystal, sodium and chloride ions in turn. Each chloride ion has 18 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

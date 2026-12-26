@@ -1,0 +1,39 @@
+title: "Glycolysis"
+budget: 44
+concepts: [glycolysis, substrate-level-phosphorylation]
+figures:
+  - b2-05-opening-cell-without-power-house
+  - b2-05-three-views-cut-sugar
+  - b2-05-the-one-move
+  - b2-05-plan-in-three-acts
+  - b2-05-ten-molecules
+  - b2-05-check-what-for
+  - b2-05-phosphate-keeps-it-in
+  - b2-05-arrows-step-one
+  - b2-05-move-the-carbonyl
+  - b2-05-why-move-it
+  - b2-05-check-handles
+  - b2-05-arrows-of-the-cut
+  - b2-05-aldolase-lysine
+  - b2-05-dilution-helps-the-cut
+  - b2-05-two-trioses-one-door
+  - b2-05-check-the-cut
+  - b2-05-sulfur-holds-it
+  - b2-05-split-the-fall
+  - b2-05-check-step-six
+  - b2-05-pay-day-one
+  - b2-05-water-leaves
+  - b2-05-why-the-last-pays
+  - b2-05-check-pay-day
+  - b2-05-stairs-two-ways
+  - b2-05-data-four-above-zero
+  - b2-05-check-the-stairs
+  - b2-05-map-glycolysis
+  - b2-05-lab-carbon-cards
+  - b2-05-error-four-atp
+  - b2-05-problem-one-wrong-arrow
+  - b2-05-problem-other-sugars
+  - b2-05-summary-ten-steps
+sims: []
+data: [red-cell-steps]
+sources: [beber2022, greinert2021, uhl2021, wikipediaaldolase2026, wikipediaenolase2026, wikipediafructolysis2026, wikipediagapdh2026, wikipediaglycerol3phosphate2026, wikipediaglycogenolysis2026, wikipediaglycolysis2026, wikipediaredbloodcell2026, wikipediatim2026, wolfson2014]

@@ -1,0 +1,55 @@
+# A3, chapter 7. A model of one Raman line at 992 per cm on a glow. Photons of the line: 10 (1064/nm)^4. Photons of the glow under it: 1000 g exp(-(nm - 532)/60).
+# The noise is the square root of all photons. The still picture, figs/A3/a3-07-choose-the-laser.py, has g = 4.
+inputs:
+  - key: laser
+    label: {en: "Laser: 1 is 532 nm, 2 is 633, 3 is 785, 4 is 1064", vi: "Laser: 1 là 532 nm, 2 là 633, 3 là 785, 4 là 1064"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: glow
+    label: {en: "How strongly the sample glows", vi: "Mẫu phát sáng mạnh đến đâu"}
+    min: 0
+    max: 10
+    step: 1
+    start: 4
+readout:
+  - key: place
+    label: {en: "Place of the line", vi: "Vị trí của vạch"}
+    unit: "nm"
+    digits: 1
+  - key: line
+    label: {en: "Photons of the line", vi: "Số photon của vạch"}
+    unit: ""
+    digits: 0
+  - key: shine
+    label: {en: "Photons of the glow", vi: "Số photon của ánh phát sáng"}
+    unit: ""
+    digits: 0
+  - key: over
+    label: {en: "Line over its noise", vi: "Vạch so với nhiễu của nó"}
+    unit: ""
+    digits: 1
+say:
+  best:
+    en: "With this sample no other laser of the four lets the line stand out better."
+    vi: "Với mẫu này, không laser nào khác trong bốn laser làm vạch nổi rõ hơn."
+  glow:
+    en: "The glow is the trouble. A laser with a longer wavelength loses light of the line and still wins."
+    vi: "Ánh phát sáng là điều gây khó. Laser có bước sóng dài hơn làm mất ánh sáng của vạch mà vẫn thắng."
+  faint:
+    en: "The glow is small here, but so is the line. A laser with a shorter wavelength gives more light."
+    vi: "Ở đây ánh phát sáng nhỏ, nhưng vạch cũng nhỏ. Laser có bước sóng ngắn hơn cho nhiều ánh sáng hơn."
+checks:
+  - in: {laser: 1, glow: 0}
+    out: {place: 561.6402, line: 160, shine: 0, over: 12.6491, say: best}
+  - in: {laser: 1, glow: 4}
+    out: {place: 561.6402, line: 160, shine: 4000, over: 2.4807, say: glow}
+  - in: {laser: 2, glow: 1}
+    out: {place: 675.4115, line: 79.8273, shine: 185.7538, over: 4.8984, say: best}
+  - in: {laser: 3, glow: 4}
+    out: {place: 851.2918, line: 33.7511, shine: 58.9909, over: 3.5047, say: best}
+  - in: {laser: 4, glow: 0}
+    out: {place: 1189.5562, line: 10, shine: 0, over: 3.1623, say: faint}
+  - in: {laser: 4, glow: 10}
+    out: {place: 1189.5562, line: 10, shine: 1.4101, over: 2.9604, say: best}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f5-07-check-smooth from figs/F5/f5-07-smooth.py, function check; fig:fou-check-smooth -->
-<metadata id="m3-figure">{"name": "f5-07-check-smooth", "source": "figs/F5/f5-07-smooth.py", "function": "check", "labels": ["fig:fou-check-smooth"], "sha256": "d1f18014f3e5c82c795a748ccf8b0f702cf8ee04362db07a271fdf1b18df2029", "kind": "graph", "sidecar": "8876964e52db4d59930a3b6bc431e3f3c251f91add1b981847f33965f9d5448e", "alt": "Left, a noisy peak as dots. Then three smoothed curves with the same scale. A: smooth, half as high as the peak and wide. B: high and still rough. C: smooth, higher than A, with shallow dips on both sides of the peak."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-check-smooth", "source": "figs/F5/f5-07-smooth.py", "function": "check", "labels": ["fig:fou-check-smooth"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "sidecar": "8876964e52db4d59930a3b6bc431e3f3c251f91add1b981847f33965f9d5448e", "alt": "Left, a noisy peak as dots. Then three smoothed curves with the same scale. A: smooth, half as high as the peak and wide. B: high and still rough. C: smooth, higher than A, with shallow dips on both sides of the peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

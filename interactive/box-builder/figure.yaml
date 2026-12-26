@@ -1,0 +1,59 @@
+# A3, chapter 4. The place of a colour is x = L tan(theta) with sin(theta) = lambda/d (eq:grt-scale), on a scale of 130 mm. One millimetre at 550 nm is worth
+# d cos(theta)^3 / L. The checks were computed in Python. The still picture is box-builder in figs/A3/a3-04-box.py.
+inputs:
+  - key: length
+    label: {en: "Length of the box, mm", vi: "Chiều dài hộp, mm"}
+    min: 150
+    max: 600
+    step: 10
+    start: 300
+  - key: lines
+    label: {en: "Slits in 1 mm of film", vi: "Số khe trong 1 mm màng"}
+    min: 300
+    max: 1000
+    step: 100
+    start: 500
+readout:
+  - key: blue
+    label: {en: "Place of 450 nm", vi: "Vị trí của 450 nm"}
+    unit: "mm"
+    digits: 0
+  - key: red
+    label: {en: "Place of 650 nm", vi: "Vị trí của 650 nm"}
+    unit: "mm"
+    digits: 0
+  - key: worth
+    label: {en: "One millimetre is worth", vi: "Một milimét ứng với"}
+    unit: "nm"
+    digits: 1
+say:
+  fits:
+    en: "Blue and red both stand on the scale."
+    vi: "Màu xanh lam và màu đỏ đều nằm trên thước."
+  part:
+    en: "Blue stands on the scale, but the red falls beside it."
+    vi: "Màu xanh lam nằm trên thước, nhưng màu đỏ rơi ra ngoài."
+  none:
+    en: "Blue and red both fall beside the scale. Take a shorter box or a film with fewer slits."
+    vi: "Màu xanh lam và màu đỏ đều rơi ra ngoài thước. Hãy chọn hộp ngắn hơn hoặc màng có ít khe hơn."
+checks:
+  - in: {length: 300, lines: 500}
+    out: {blue: 69.27633078176, red: 103.0967061434, worth: 5.924900043658, say: fits}
+  - in: {length: 450, lines: 500}
+    out: {blue: 103.9144961726, red: 154.645059215, worth: 3.949933362439, say: part}
+  - in: {length: 600, lines: 500}
+    out: {blue: 138.5526615635, red: 206.1934122867, worth: 2.962450021829, say: none}
+  - in: {length: 200, lines: 1000}
+    out: {blue: 100.7806519721, red: 171.0674406895, worth: 2.912636732305, say: part}
+  - in: {length: 150, lines: 300}
+    out: {blue: 20.43708932183, red: 29.82249521629, worth: 21.32092721084, say: fits}
+  - in: {length: 600, lines: 1000}
+    out: {blue: 302.3419559162, red: 513.2023220686, worth: 0.9708789107685, say: none}
+  - in: {length: 600, lines: 300}
+    out: {blue: 81.74835728733, red: 119.2899808652, worth: 5.33023180271, say: fits}
+  - in: {length: 150, lines: 1000}
+    out: {blue: 75.58548897904, red: 128.3005805172, worth: 3.883515643074, say: fits}
+  - in: {length: 370, lines: 500}
+    out: {blue: 85.44080796417, red: 127.1526042435, worth: 4.803973008372, say: fits}
+  - in: {length: 380, lines: 500}
+    out: {blue: 87.75001899022, red: 130.5891611149, worth: 4.677552666046, say: part}

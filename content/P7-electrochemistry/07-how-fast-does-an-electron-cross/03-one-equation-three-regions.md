@@ -31,9 +31,13 @@ One curve and its three regions, on an axis with powers of ten. On the left the 
 
 Close to rest the two exponents are small numbers, and for a small $x$ the curve $\mathrm{e}^x$ is almost the line $1 + x$.
 
-::: derivation der:btv-small (The straight part) {lean="none: a series that is cut after its first term"}
+::: derivation der:btv-small (The straight part)
 $$ j \approx j_0\left[1 + \frac{(1-\alpha)F\eta}{RT} - 1 + \frac{\alpha F\eta}{RT}\right] = \frac{j_0F}{RT}\,\eta. $$ {#eq:btv-small}
 The two ones cancel, and so does $\alpha$.
+:::
+
+::: lean der:btv-small
+**A computer checked this.** Lean checked that the curve of Butler and Volmer has the slope $j_0F/RT$ at $\eta = 0$, for each $\alpha$. So the straight line touches the curve at rest. How far from rest the line is good enough is not in this proof. The table shows it.
 :::
 
 Here is the resistance that you were looking for on the first page. The current goes with the voltage, as in a wire. But it is only there while $\eta$ is small.
@@ -51,7 +55,7 @@ What an electrode looks like to an instrument that shakes it by a few millivolts
 
 ::: example ex:btv-ten-millivolts (How good is the line at 10 mV?)
 At 10 mV and 25 °C the whole equation with $\alpha = 0.5$ gives
-$$ \mathrm{e}^{0.1946} - \mathrm{e}^{-0.1946} = 1.2148 - 0.8232 = 0.392. $$
+$$ \mathrm{e}^{\qty{0.1946}{}} - \mathrm{e}^{-\qty{0.1946}{}} = \qty{1.2148}{} - \qty{0.8232}{} = \qty{0.392}{}. $$
 The line gives $38.92 \times 0.010 = 0.389$. It is too small by less than 1 percent.
 
 This luck has the same reason as in Chapter 3. In the difference of the two exponentials the squares cancel, if $\alpha$ is a half. With $\alpha = 0.3$ they do not cancel, and the line is wrong by 5 percent at 6 mV already. With $\alpha = 0.5$ it gets that bad only at 29 mV.

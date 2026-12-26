@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-10-problem-three-drawings from figs/I2/i2-10-problem-three-drawings.py, function three; fig:stb-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-10-problem-three-drawings", "source": "figs/I2/i2-10-problem-three-drawings.py", "function": "three", "labels": ["fig:stb-three-drawings"], "sha256": "b9168b5ccd95d48c855256c6749ec17968c1cb398be75f901c4f527e2befd11a", "kind": "graph", "alt": "Three small graphs P, Q and R with four curves each, for 0, 1, 2 and 3 ligands. In P neighbouring hills cross at 80 percent. In Q each curve is at 100 percent for a while and then jumps to 0, and the next jumps up. In R the hills overlap and cross below 50 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-problem-three-drawings", "source": "figs/I2/i2-10-problem-three-drawings.py", "function": "three", "labels": ["fig:stb-three-drawings"], "sha256": "5f3920916367f01226ea599e24c0b27dd1ae824330813e9ab31edc42e94b96e2", "kind": "graph", "alt": "Three small graphs P, Q and R with four curves each, for 0, 1, 2 and 3 ligands. In P neighbouring hills cross at 80 percent. In Q each curve is at 100 percent for a while and then jumps to 0, and the next jumps up. In R the hills overlap and cross below 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

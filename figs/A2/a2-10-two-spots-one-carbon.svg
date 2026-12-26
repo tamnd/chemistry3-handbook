@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure a2-10-two-spots-one-carbon from figs/A2/a2-10-two-spots-one-carbon.py, function two_spots; fig:crs-two-spots -->
-<metadata id="m3-figure">{"name": "a2-10-two-spots-one-carbon", "source": "figs/A2/a2-10-two-spots-one-carbon.py", "function": "two_spots", "labels": ["fig:crs-two-spots"], "sha256": "b18e804d6f2052baaccc48f8cfc57ceef4f8f5ab13f7356c10f56c227ac95b66", "kind": "spectrum", "alt": "Left a cut from the measured HSQC map of linalool: at the carbon shift 111.6 stand two groups of lines, at 5.22 and at 5.07 ppm, and nothing between them. Right the end CH=CH2 of the molecule with all atoms: b points away from the side of the hydrogen atom a, and d is on the same side as a. Both sit on the carbon atom D."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-two-spots-one-carbon", "source": "figs/A2/a2-10-two-spots-one-carbon.py", "function": "two_spots", "labels": ["fig:crs-two-spots"], "sha256": "6069e1c96232751b127c60d32365f020d67c64be6e0c01ac2d404f4025dc1a4c", "kind": "spectrum", "alt": "Left a cut from the measured HSQC map of linalool: at the carbon shift 111.6 stand two groups of lines, at 5.22 and at 5.07 ppm, and nothing between them. Right the end CH=CH2 of the molecule with all atoms: b points away from the side of the hydrogen atom a, and d is on the same side as a. Both sit on the carbon atom D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

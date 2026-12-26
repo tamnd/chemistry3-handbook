@@ -1,0 +1,55 @@
+# A3, chapter 5. The map of a glow of two substances, a model. Q has the measured light out of quinine in acid (velapoldi1980) and two
+# hills of light in that are both set to 100 %. R is invented: a bell around 335 nm in and 410 nm out. The still picture is
+# figs/A3/a3-05-map-of-a-glow.py, and its helper _a3_05.py has the same functions.
+inputs:
+  - key: into
+    label: {en: "Light in (nm)", vi: "Ánh sáng vào (nm)"}
+    min: 230
+    max: 400
+    step: 5
+    start: 350
+  - key: from
+    label: {en: "Light out (nm)", vi: "Ánh sáng ra (nm)"}
+    min: 380
+    max: 560
+    step: 10
+    start: 450
+readout:
+  - key: q
+    label: {en: "Glow of Q, of its highest", vi: "Huỳnh quang của Q, so với mức cao nhất"}
+    unit: "%"
+    digits: 1
+  - key: r
+    label: {en: "Glow of R, of its highest", vi: "Huỳnh quang của R, so với mức cao nhất"}
+    unit: "%"
+    digits: 1
+say:
+  lamp:
+    en: "The two wavelengths are nearly the same. The detector sees scattered light of the lamp."
+    vi: "Hai bước sóng gần như bằng nhau. Đầu dò nhìn thấy ánh sáng tán xạ của đèn."
+  dark:
+    en: "Both are dark here. A pair without light tells you nothing."
+    vi: "Ở đây cả hai đều tối. Một cặp không có ánh sáng thì không cho biết gì."
+  mixed:
+    en: "Both shine here. The detector cannot tell one from the other."
+    vi: "Ở đây cả hai cùng phát sáng. Đầu dò không phân biệt được chất này với chất kia."
+  q:
+    en: "Here Q shines nearly without R. This is a good pair for Q."
+    vi: "Ở đây Q phát sáng mà gần như không có R. Đây là cặp tốt cho Q."
+  r:
+    en: "Here R shines nearly without Q. This is a good pair for R."
+    vi: "Ở đây R phát sáng mà gần như không có Q. Đây là cặp tốt cho R."
+# By hand for R at 350 and 450 nm: exp(-0.5 x (15/18)^2) x exp(-0.5 x (40/22)^2) = 0.707 x 0.192 = 0.135.
+checks:
+  - in: {into: 350, from: 450}
+    out: {q: 98.69121, r: 13.531974977513919, say: mixed}
+  - in: {into: 365, from: 470}
+    out: {q: 58.43058, r: 0.6048789235374654, say: q}
+  - in: {into: 250, from: 450}
+    out: {q: 99.9, r: 0.00027536481649632465, say: q}
+  - in: {into: 335, from: 380}
+    out: {q: 1.083, r: 39.46515457334271, say: r}
+  - in: {into: 400, from: 400}
+    out: {q: 0.2346, r: 0.13289481510492593, say: lamp}
+  - in: {into: 400, from: 560}
+    out: {q: 0.16008, r: 1.1850000628617315e-11, say: dark}

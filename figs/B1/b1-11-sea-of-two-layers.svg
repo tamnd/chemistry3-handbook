@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure b1-11-sea-of-two-layers from figs/B1/b1-11-sea-of-two-layers.py, function f; fig:lip-sea -->
-<metadata id="m3-figure">{"name": "b1-11-sea-of-two-layers", "source": "figs/B1/b1-11-sea-of-two-layers.py", "function": "f", "labels": ["fig:lip-sea"], "sha256": "bf7049fb55e462879b59084fdddaebdbf9dfebe1081e51344d493a3397f3d20d", "kind": "drawing", "alt": "Five pictures of a piece of a sheet from the side, one after the other. One lipid of the upper layer is red. It stands at place 2, then 3, 5, 4 and 6 of the upper layer, and it is never in the lower layer. Below, an arrow for the time."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-sea-of-two-layers", "source": "figs/B1/b1-11-sea-of-two-layers.py", "function": "f", "labels": ["fig:lip-sea"], "sha256": "7cc3d1d8730085a4e8529a08c91c411e1b9a1662e495083832f9354baf80212c", "kind": "drawing", "alt": "Five pictures of a piece of a sheet from the side, one after the other. One lipid of the upper layer is red. It stands at place 2, then 3, 5, 4 and 6 of the upper layer, and it is never in the lower layer. Below, an arrow for the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
