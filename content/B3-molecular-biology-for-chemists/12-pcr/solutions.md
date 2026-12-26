@@ -19,8 +19,8 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:pcr-which-arrow
-1. In row 1. Only there both arrows sit on opposite strands and point at each other.
-2. In row 2, where the arrows sit on opposite strands and point away from each other, and in the same way in row 3, where both sit on one strand. In both, each arrow copies its old pattern once in a cycle. In row 4 one arrow points with its 5′ end; the enzyme cannot write there at all, and only the other one adds up.
+1. In rows 1 and 4. There the arrows sit on opposite strands and point at each other. In row 4 the copy is only longer.
+2. In row 2 the arrows point away from each other. In row 3 both sit on the same strand and point the same way. So no new strand has a place for the other primer, and only the old strands are patterns, once in each cycle.
 3. This word has the letters of the *upper* strand, as the right primer has. Both would sit on the lower strand and point the same way. Copies add up and do not double.
 :::
 

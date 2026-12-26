@@ -1,0 +1,50 @@
+# B3, chapter 12. The entry 3KTQ of the Protein Data Bank: polymerase, primer, pattern and the next letter. The still picture is figs/B3/b3-12-turn-the-hot-enzyme.py.
+# The distance from C3' of the primer to the first phosphorus of the letter, 3.4 angstroms, and the 3.8 between the two metals were measured in the entry.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 10
+  - key: show
+    label: {en: "Show: 0 all, 1 strands, 2 the next letter", vi: "Hiện: 0 tất cả, 1 hai mạch, 2 chữ kế tiếp"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the double strand", vi: "Góc giữa hướng nhìn và mạch kép"}
+    unit: "°"
+    digits: 0
+say:
+  groove:
+    en: "The double strand lies in a groove, with the enzyme around it like a half-closed hand. The primer grows upward."
+    vi: "Mạch kép nằm trong một rãnh, enzyme ôm quanh nó như bàn tay khép hờ. Mồi dài ra về phía trên."
+  above:
+    en: "Now you look along the double strand. The enzyme holds it from three sides."
+    vi: "Giờ bạn nhìn dọc theo mạch kép. Enzyme giữ nó từ ba phía."
+  strands:
+    en: "Twelve pairs, and a thirteenth in green: the letter that has just come in and is not bound yet."
+    vi: "Mười hai cặp, và cặp thứ mười ba màu xanh lục: chữ vừa vào và chưa được nối."
+  letter:
+    en: "The next letter close up. From the end of the primer to its first phosphorus it is 3.4 Å, and the two metal ions sit beside the phosphates."
+    vi: "Chữ kế tiếp nhìn gần. Từ đầu mồi đến phosphorus thứ nhất của nó là 3,4 Å, và hai ion kim loại nằm cạnh các nhóm phosphate."
+# The angle is 90 minus the size of the tilt; done again by hand.
+checks:
+  - in: {turn: 20, tilt: 10, show: 0}
+    out: {along: 80, say: groove}
+  - in: {turn: 0, tilt: 70, show: 0}
+    out: {along: 20, say: above}
+  - in: {turn: 90, tilt: -30, show: 1}
+    out: {along: 60, say: strands}
+  - in: {turn: 0, tilt: 0, show: 2}
+    out: {along: 90, say: letter}

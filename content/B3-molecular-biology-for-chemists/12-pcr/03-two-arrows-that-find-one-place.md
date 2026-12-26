@@ -57,7 +57,7 @@ So the length says which text was in the glass: the gene or its message. A prime
 :::
 
 ::: figure fig:pcr-arrows-on-gene {fig=b3-12-arrows-on-our-gene width=1}
-The two primers on the gene and on the message, drawn to the same scale. Dark pieces are exons. Between the primers lie 1024 pairs of the gene, and 237 of the message.
+The two primers on the gene and on the message, drawn to the same scale. Boxes are exons, and they are dark where the text for the protein is. Between the primers lie 1024 pairs of the gene, and 237 of the message.
 :::
 
 ::: figure fig:pcr-check-arrow {fig=b3-12-check-which-arrow width=1}
@@ -66,7 +66,7 @@ Four pairs of arrows on the same piece of DNA. In each one the half arrowhead ma
 
 ::: check chk:pcr-which-arrow
 1. In which rows of @fig:pcr-check-arrow does the number of copies double?
-2. In one row the copies only add up, and do not double. Which one, and why?
+2. In the other rows the copies only add up, cycle by cycle. Take one of these rows and say why.
 3. A friend writes the left primer as GTACCAGCATCTGCTCCCT, just as it stands in the gene. What goes wrong in the glass?
 :::
 
