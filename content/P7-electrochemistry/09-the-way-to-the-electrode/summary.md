@@ -16,7 +16,7 @@ From three ways to one ceiling. The thick frames are the two laws that you use m
 6. The current falls with one over the root of the time (@law:way-cottrell). The charge grows with the root.
 7. A flow sets an end to the hollow. The current is then $zFDc^*/\delta$ at most, whatever the voltage (@def:way-limiting-current).
 8. A turning disc makes the same layer each time. Four times the speed gives twice the limit (@law:way-rotating-disc).
-9. The wait for the crossing and the wait for the way add up (@eq:way-two-waits). Stirring shortens only the second one.
+9. The wait for the crossing and the wait for the way add up @eq:way-two-waits. Stirring shortens only the second one.
 10. A tiny disc collects from all sides. Its current soon stays, even in still liquid.
 11. A lack of the partner at the metal costs voltage: 18 mV at half of the limit for one electron, and without end at the limit itself.
 12. In real data the root can come late and go early. Look at the power between neighbouring points, and ask whether the law may hold at that time at all.

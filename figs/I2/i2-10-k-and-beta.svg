@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-10-k-and-beta from figs/I2/i2-10-k-and-beta.py, function sums; fig:stb-k-and-beta -->
-<metadata id="m3-figure">{"name": "i2-10-k-and-beta", "source": "figs/I2/i2-10-k-and-beta.py", "function": "sums", "labels": ["fig:stb-k-and-beta"], "sha256": "ee257845aee1fdfa88d6f047aab94ab98e2dc8389095c6ae994bbd3980e8b0d4", "kind": "drawing", "alt": "Four floors, Ni, NiL, NiL2 and NiL3. Three arrows K1, K2 and K3 go from each floor to the next. Beside them three arrows beta1, beta2 and beta3 all start at the ground floor and end at the first, second and third floor."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-k-and-beta", "source": "figs/I2/i2-10-k-and-beta.py", "function": "sums", "labels": ["fig:stb-k-and-beta"], "sha256": "af7e020143e558b9ff71984a8c93203f16325ee3744d560351759acdfcb601a1", "kind": "drawing", "alt": "Four floors, Ni, NiL, NiL2 and NiL3. Three arrows K1, K2 and K3 go from each floor to the next. Beside them three arrows beta1, beta2 and beta3 all start at the ground floor and end at the first, second and third floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

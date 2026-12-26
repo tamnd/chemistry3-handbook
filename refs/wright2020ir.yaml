@@ -1,0 +1,17 @@
+key: wright2020ir
+type: article
+authors:
+  - "Lyniesha Chanell Wright"
+  - "Maria Theresa Oliver-Hoyo"
+title: "Student assumptions and mental models encountered in IR spectroscopy instruction"
+journal: "Chemistry Education Research and Practice"
+volume: "21"
+number: "1"
+year: 2020
+pages: "426-437"
+doi: "10.1039/c9rp00113a"
+open: false
+note: "Only the abstract was read. It names the pictures that students of organic chemistry have of a molecule in infrared light, among them molecules as moving, molecules as standing still, and energy from outside or from inside."
+uses:
+  P5/06: "Models of students in which bonds move, and models in which molecules stand still. The abstract only."
+  P5/07: "Models of students in which a molecule stands still. The abstract only."

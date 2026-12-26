@@ -1,7 +1,7 @@
 ---
 title: Con đường đến với chim cánh cụt
 source: content/E2-environmental-chemistry/02-will-it-move-will-it-last/06-the-road-to-the-penguins.md
-source_hash: 4aca3dc6
+source_hash: d240e371
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,6 +22,10 @@ Gọi nồng độ trong nước là $c$. Khi đó hai nồng độ kia suy ra t
 Hãy cộng cả ba. Ẩn số $c$ có mặt trong mọi số hạng, nên nó biến mất khỏi *phần*:
 $$ \text{phần của không khí} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\mathrm{a} + V_\mathrm{w} + K_\mathrm{d}M_\mathrm{s}}, $$ {#eq:mvl-shares}
 và với hai hộp kia cũng như vậy. Bạn không cần biết đã cho vào bao nhiêu. Bạn đã đổi mỗi hộp lấy lượng nước chứa được bằng ấy, như trong @sec:mvl-size-counts.
+:::
+
+::: lean der:mvl-three-boxes
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần của không khí đúng như công thức ở đây. Nó cũng kiểm tra điều đó cho số hộp bất kì: tổng lượng biến mất khỏi mỗi phần, và các phần cộng lại bằng 1. Việc mỗi hộp chứa một lượng tỉ lệ với $c$ thì đưa vào làm giả thiết. Điều này cần một căn phòng kín và đủ thời gian.
 :::
 
 ::: example ex:mvl-small-world (DDT và benzene trong thế giới nhỏ)

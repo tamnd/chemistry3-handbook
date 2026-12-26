@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/O1-organic-chemistry-i/04-curved-arrows/exercises.md
-source_hash: 2a6c353a
+source_hash: 068651e5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -194,7 +194,7 @@ Methanol, $\ce{CH3OH}$, có sáu nguyên tử. Có bao nhiêu mũi tên đơn l�
 1. Có bao nhiêu cặp electron có thể làm đuôi?
 2. Chứng tỏ rằng không cặp nào đi được đến một nguyên tử chưa có phần trong cặp ấy.
 3. Bây giờ hãy đếm những mũi tên còn lại. Có mấy loại khác nhau, nếu ba nguyên tử hydrogen ở carbon tính là một loại?
-4. Với những loại nào trong đó thì cặp electron đi đến một ngôi nhà tốt? Hãy dùng $\mathrm{p}K_\mathrm{a}$ của acid ứng với mỗi cặp mới. Methane có khoảng 60, methanol khoảng 15,5 và nước 14,00.
+4. Với những loại nào trong đó thì cặp electron đi đến một ngôi nhà tốt? Hãy dùng $\mathrm{p}K_\mathrm{a}$ của acid ứng với mỗi cặp mới. Methane có khoảng 56, methanol khoảng 15,5 và nước 14,00.
 5. Đặt một proton của một acid mạnh cạnh phân tử. Bây giờ mũi tên mới nào vẽ được, và nó làm liên kết C-O thay đổi ra sao?
 :::
 

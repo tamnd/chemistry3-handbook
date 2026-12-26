@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-05-check-which-way from figs/O2/o2-05-check-which-way.py, function aims; fig:acy-check-way -->
-<metadata id="m3-figure">{"name": "o2-05-check-which-way", "source": "figs/O2/o2-05-check-which-way.py", "function": "aims", "labels": ["fig:acy-check-way"], "sha256": "e64ad92855dfd229f1bef1acbecadc8fc74a6ba3bad21b9719e41532501f3b44", "kind": "structure", "alt": "Four rows. One: acetic acid and ethanol in the flask; the aim is much of the ester. Two: ethyl acetate; the aim is all of the alcohol out of it. Three: ethyl acetate; the aim is the acid itself and not its salt. Four: ethyl acetate and methanol; the aim is another alcohol part in the ester."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-check-which-way", "source": "figs/O2/o2-05-check-which-way.py", "function": "aims", "labels": ["fig:acy-check-way"], "sha256": "519e13a7ba983ff547a8c3514706f0630aeb014d20c5d906a74f040eb537db4b", "kind": "structure", "alt": "Four rows. One: acetic acid and ethanol in the flask; the aim is much of the ester. Two: ethyl acetate; the aim is all of the alcohol out of it. Three: ethyl acetate; the aim is the acid itself and not its salt. Four: ethyl acetate and methanol; the aim is another alcohol part in the ester."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

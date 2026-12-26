@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="253.52pt" viewBox="0 0 386.72 253.52">
 <!-- figure o2-07-claisen-frames from figs/O2/o2-07-claisen-frames.py, function frames; fig:ald-claisen-frames -->
-<metadata id="m3-figure">{"name": "o2-07-claisen-frames", "source": "figs/O2/o2-07-claisen-frames.py", "function": "frames", "labels": ["fig:ald-claisen-frames"], "sha256": "0ef0c1048677543647828f0b800548421b6065a2be3a9a5f82801ff76ad4a0dd", "kind": "mechanism", "alt": "Four fields. 1: ethoxide takes a proton from the alpha carbon of an orange ethyl acetate. 2: the enolate attacks the C=O carbon of a blue ethyl acetate. 3: the blue carbon atom has four single bonds and an O minus; the pair comes back down and ethoxide leaves. 4: ethyl 3-oxobutanoate with an H atom between its two C=O groups; ethoxide takes this proton. The new bond is thick."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-claisen-frames", "source": "figs/O2/o2-07-claisen-frames.py", "function": "frames", "labels": ["fig:ald-claisen-frames"], "sha256": "4b15b88078209cdec4bc3e8c8939427be3403787725aaf4d75b9d386dcc59bc2", "kind": "mechanism", "alt": "Four fields. 1: ethoxide takes a proton from the alpha carbon of an orange ethyl acetate. 2: the enolate attacks the C=O carbon of a blue ethyl acetate. 3: the blue carbon atom has four single bonds and an O minus; the pair comes back down and ethoxide leaves. 4: ethyl 3-oxobutanoate with an H atom between its two C=O groups; ethoxide takes this proton. The new bond is thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

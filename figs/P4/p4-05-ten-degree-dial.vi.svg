@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-05-ten-degree-dial from figs/P4/p4-05-ten-degree-dial.py, function dial; fig:war-ten-degree-dial -->
-<metadata id="m3-figure">{"name": "p4-05-ten-degree-dial", "source": "figs/P4/p4-05-ten-degree-dial.py", "function": "dial", "labels": ["fig:war-ten-degree-dial"], "sha256": "659b830b4ff5489ef15298644bedf5652f1ae4a6ddec51e6cdf73be9e5277413", "kind": "graph", "sidecar": "340b131c02e31f367c18190478a56b8ff57ace1f883c799c92475f7a41a820ab", "alt": "Left, a curve of the constant against the temperature with a step from 25 to 35 degrees; its height doubles. Right, two bars, 1 and 2.00, for a barrier of 53 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-ten-degree-dial", "source": "figs/P4/p4-05-ten-degree-dial.py", "function": "dial", "labels": ["fig:war-ten-degree-dial"], "sha256": "659b830b4ff5489ef15298644bedf5652f1ae4a6ddec51e6cdf73be9e5277413", "kind": "graph", "sidecar": "5a1170cb1763f82665c65ba0772a16ec422c7316c217539cb16b9f8e514d7505", "alt": "Left, a curve of the constant against the temperature with a step from 25 to 35 degrees; its height doubles. Right, two bars, 1 and 2.00, for a barrier of 53 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

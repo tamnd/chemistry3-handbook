@@ -1,0 +1,2 @@
+- Added: seven statements have a box that says what the proof assistant Lean checked and what it took as given: the crossing of the added portions and the rule of the largest source (Volume A1), the curve of a carrier with one seat (Volume B1), the way to a new steady state and the shares of three boxes (Volume E2), the order of a subgroup and the size of a class (Volume F7). The four boxes of A1 and E2 are in the Vietnamese book too.
+- Changed: the plans of A1, B1, E2, F7 and O1 say which statements for Lean are done, and why seven others are left out.

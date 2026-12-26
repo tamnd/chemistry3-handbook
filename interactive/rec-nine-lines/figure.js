@@ -38,7 +38,7 @@ chbFigure("rec-nine-lines", (function () {
       var sums = [["", ""], ["1.00 / 0.10 = 10.0 mol", "1,00 / 0,10 = 10,0 mol"], ["10.0 − 1.0 = 9.0 mol", "10,0 − 1,0 = 9,0 mol"], ["99.0 − 9.0 = 90.0 mol", "99,0 − 9,0 = 90,0 mol"], ["90.0 / 2 = 45.0 mol", "90,0 / 2 = 45,0 mol"],
         ["90.0 / 0.20 = 450 mol", "90,0 / 0,20 = 450 mol"], ["450 − 90 = 360 mol", "450 − 90 = 360 mol"], ["360 / 0.90 = 400 mol", "360 / 0,90 = 400 mol"], ["400 − 10 = 390 mol", "400 − 10 = 390 mol"], ["90.0 / 99.0 = 90.9 percent", "90,0 / 99,0 = 90,9 %"],
         ["99 + 351 = 450 mol,   1 + 39 = 40 mol", "99 + 351 = 450 mol,   1 + 39 = 40 mol"]];
-      var names = [["the sheet is empty", "tờ giấy còn trống"], ["purge", "dòng xả"], ["N₂ and H₂ in the purge", "N₂ và H₂ trong dòng xả"], ["used up", "đã phản ứng"], ["ammonia", "amoniac"], ["N₂ and H₂ before the reactor", "N₂ và H₂ trước thiết bị phản ứng"], ["left after the reactor", "còn lại sau thiết bị phản ứng"], ["stream 5", "dòng 5"],
+      var names = [["the sheet is empty", "tờ giấy còn trống"], ["purge", "dòng xả"], ["N₂ and H₂ in the purge", "N₂ và H₂ trong dòng xả"], ["used up", "đã phản ứng"], ["ammonia", "ammonia"], ["N₂ and H₂ before the reactor", "N₂ và H₂ trước thiết bị phản ứng"], ["left after the reactor", "còn lại sau thiết bị phản ứng"], ["stream 5", "dòng 5"],
         ["recycle", "dòng tuần hoàn"], ["the plant uses", "cả nhà máy dùng được"], ["check at the mixing point", "kiểm tra tại điểm trộn"]];
       out += text(240, 232, (s && s < 10 ? s + ". " : "") + names[s][vi ? 1 : 0]) + text(240, 256, sums[s][vi ? 1 : 0], "middle", bold + ";fill:" + (s === 10 ? GREEN : LINE));
       return out;

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-07-ask-each-frequency from figs/F5/f5-07-eight.py, function ask_each; fig:fou-ask-each -->
-<metadata id="m3-figure">{"name": "f5-07-ask-each-frequency", "source": "figs/F5/f5-07-eight.py", "function": "ask_each", "labels": ["fig:fou-ask-each"], "sha256": "a00d3a045dd1df822a16ee6ea1a73bd3ff322f0e3f94ea19f3623ef988afc00a", "kind": "graph", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "The same three rows for a wave with three turns. The products are 1.5, minus 0.25, 0, minus 0.25, 1.5, minus 0.25, 0, minus 0.25. Four of them lie below zero. Sum 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-ask-each-frequency", "source": "figs/F5/f5-07-eight.py", "function": "ask_each", "labels": ["fig:fou-ask-each"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "graph", "sidecar": "6d67a97603557991198c365d90d6c7c91b23a8363dae818ec92f8d0a8283459e", "alt": "The same three rows for a wave with three turns. The products are 1.5, minus 0.25, 0, minus 0.25, 1.5, minus 0.25, 0, minus 0.25. Four of them lie below zero. Sum 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

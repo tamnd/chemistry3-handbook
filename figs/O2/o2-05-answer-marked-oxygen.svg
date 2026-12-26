@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-05-answer-marked-oxygen from figs/O2/o2-05-answer-marked-oxygen.py, function answer; fig:acy-answer-mark -->
-<metadata id="m3-figure">{"name": "o2-05-answer-marked-oxygen", "source": "figs/O2/o2-05-answer-marked-oxygen.py", "function": "answer", "labels": ["fig:acy-answer-mark"], "sha256": "c14c91c1a970f1240494772b5a38c19c8efa078735060c07eb24f0d873dd25b7", "kind": "mechanism", "alt": "Upper row: the marked ester and hydroxide, a middle with the mark at the oxygen atom with the minus sign, and a second middle in which the proton sits at the marked oxygen atom. Lower row: from the first middle the OCH3 group leaves, and a benzoate ion with the mark is left. From the second middle the marked OH leaves, and an ester without the mark is left, with a marked hydroxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-answer-marked-oxygen", "source": "figs/O2/o2-05-answer-marked-oxygen.py", "function": "answer", "labels": ["fig:acy-answer-mark"], "sha256": "2db4f76ffcec06d23855732cdfb76cccf2eabb0e62e01e7a2bb0c85d392048e6", "kind": "mechanism", "alt": "Upper row: the marked ester and hydroxide, a middle with the mark at the oxygen atom with the minus sign, and a second middle in which the proton sits at the marked oxygen atom. Lower row: from the first middle the OCH3 group leaves, and a benzoate ion with the mark is left. From the second middle the marked OH leaves, and an ester without the mark is left, with a marked hydroxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

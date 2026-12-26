@@ -1,0 +1,15 @@
+key: driscoll2013
+type: article
+authors: [Charles T. Driscoll, Robert P. Mason, Hing Man Chan, Daniel J. Jacob, Nicola Pirrone]
+title: "Mercury as a global pollutant: Sources, pathways, and effects"
+journal: "Environmental Science & Technology"
+volume: 47
+number: 10
+year: 2013
+pages: "4967-4983"
+doi: 10.1021/es305071v
+accessed: 2026-12-24
+open: true
+note: "Read in parts, in PubMed Central."
+uses:
+  E2/10: "Which microbes put the carbon on mercury, and where the mercury of the air ends."

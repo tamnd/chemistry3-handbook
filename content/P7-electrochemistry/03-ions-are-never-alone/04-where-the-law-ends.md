@@ -31,7 +31,7 @@ What is $\gamma_\pm$ of hydrochloric acid at 0.10 mol/kg?
 
 *With a size of 0.50 nm.* $\ln\gamma = -0.715/(2\times1.463) = -0.244$, so $\gamma = 0.783$.
 
-*Rule of Davies* (@eq:act-davies). $\lg\gamma = -0.509\,(0.316/1.316 - 0.030) = -0.107$, so $\gamma = 0.782$.
+*Rule of Davies* @eq:act-davies. $\lg\gamma = -0.509\,(0.316/1.316 - 0.030) = -0.107$, so $\gamma = 0.782$.
 
 *Table.* 0.797 [@hamer1972]. The cell of the opening gives $\mathrm{e}^{-11.67/51.39} = 0.797$, too.
 

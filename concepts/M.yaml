@@ -27,7 +27,7 @@
     vi: polymer
   forms:
     en: [polymers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule, covalent-bond]
 - id: monomer
   term:
@@ -35,7 +35,7 @@
     vi: monomer
   forms:
     en: [monomers]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/01-clumps-or-chains
   prerequisites: [molecule]
 - id: limiting-viscosity-number
   term:
@@ -43,7 +43,7 @@
     vi: độ nhớt đặc trưng
   forms:
     en: [limiting viscosity numbers, intrinsic viscosity]
-  home: M1/02-the-fight-over-giant-molecules
+  home: M1/02-the-fight-over-giant-molecules/04-thick-solutions
   prerequisites: [polymer, molar-mass]
 - id: number-average-molar-mass
   term:
@@ -51,7 +51,7 @@
     vi: khối lượng mol trung bình số
   forms:
     en: [number-average molar masses, number average]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass, amount-of-substance]
 - id: mass-average-molar-mass
   term:
@@ -59,7 +59,7 @@
     vi: khối lượng mol trung bình khối
   forms:
     en: [mass-average molar masses, mass average, weight-average molar mass]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [number-average-molar-mass]
 - id: dispersity
   term:
@@ -67,7 +67,7 @@
     vi: độ đa phân tán
   forms:
     en: [dispersities]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/01-three-chains
   prerequisites: [polymer, molar-mass]
 - id: size-exclusion-chromatography
   term:
@@ -75,7 +75,7 @@
     vi: sắc kí loại trừ theo kích thước
   forms:
     en: [gel permeation chromatography]
-  home: M1/03-counting-chains
+  home: M1/03-counting-chains/03-sorted-by-size
   prerequisites: [chromatography, number-average-molar-mass]
 - id: step-growth-polymerization
   term:
@@ -97,7 +97,7 @@
     vi: phân bố Flory
   forms:
     en: [Flory distributions, distribution of Flory]
-  home: M1/05-the-flory-distribution
+  home: M1/05-the-flory-distribution/03-the-same-in-grams
   prerequisites: [carothers-equation, dispersity]
 - id: functionality
   term:
@@ -127,7 +127,7 @@
   term:
     en: chain-growth polymerization
     vi: sự polymer hoá dây chuyền
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/01-four-steps-one-electron
   prerequisites: [polymer, monomer]
 - id: radical-initiator
   term:
@@ -135,7 +135,7 @@
     vi: chất khơi mào gốc tự do
   forms:
     en: [radical initiators]
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/01-four-steps-one-electron
   prerequisites: [radical, chain-reaction]
 - id: chain-transfer
   term:
@@ -143,7 +143,7 @@
     vi: sự chuyển mạch
   forms:
     en: [chain transfers]
-  home: M1/07-joining-by-chains
+  home: M1/07-joining-by-chains/05-the-electron-moves-on
   prerequisites: [chain-growth-polymerization, radical]
 - id: ceiling-temperature
   term:
@@ -151,13 +151,13 @@
     vi: nhiệt độ trần
   forms:
     en: [ceiling temperatures]
-  home: M1/08-heat-and-the-ceiling
+  home: M1/08-heat-and-the-ceiling/03-the-ceiling
   prerequisites: [chain-growth-polymerization, gibbs-energy, entropy]
 - id: depolymerization
   term:
     en: depolymerization
     vi: sự giải trùng hợp
-  home: M1/08-heat-and-the-ceiling
+  home: M1/08-heat-and-the-ceiling/05-zip-or-tear
   prerequisites: [polymer, ceiling-temperature]
 - id: copolymer
   term:
@@ -165,7 +165,7 @@
     vi: copolymer
   forms:
     en: [copolymers]
-  home: M1/09-two-monomers-at-once
+  home: M1/09-two-monomers-at-once/01-four-ways-to-grow
   prerequisites: [polymer, monomer]
 - id: reactivity-ratio
   term:
@@ -173,7 +173,7 @@
     vi: tỉ số hoạt tính
   forms:
     en: [reactivity ratios]
-  home: M1/09-two-monomers-at-once
+  home: M1/09-two-monomers-at-once/01-four-ways-to-grow
   prerequisites: [copolymer, chain-growth-polymerization, rate-law]
 - id: living-polymerization
   term:

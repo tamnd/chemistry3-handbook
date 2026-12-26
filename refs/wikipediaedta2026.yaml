@@ -9,3 +9,4 @@ open: true
 note: "Read for the uses and for the number of neighbours of iron with this ligand."
 uses:
   I2/02: "A sequestering agent in shampoos, which keeps them stable in air; the iron(III) complex with one water has seven neighbours."
+  I2/11: "What EDTA is used for."

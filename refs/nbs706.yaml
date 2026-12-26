@@ -1,0 +1,13 @@
+key: nbs706
+type: report
+authors: ["National Institute of Standards and Technology"]
+title: "Certificate, Standard Reference Material 706: Polystyrene (Broad Molecular Weight Distribution)"
+publisher: "National Institute of Standards and Technology"
+number: "17 April 1995"
+year: 1995
+url: "https://tsapps.nist.gov/srmext/certificates/archives/706.pdf"
+accessed: 2026-12-24
+open: true
+note: "Mass average by light 257,800 and by sedimentation equilibrium 288,100 g/mol, number average by osmotic pressure 136,500 g/mol, and the weight of a pellet. A work of the government of the United States."
+uses:
+  M1/03: "Two methods for one mass average that do not agree, and the pellet whose chains are counted."

@@ -1,0 +1,11 @@
+key: pubchemsodiumhydroxide2026
+type: web
+title: "PubChem, compound 14798, sodium hydroxide"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/14798
+accessed: 2026-12-25
+open: true
+note: "Causes severe skin burns and eye damage (H314)."
+uses:
+  O3/11: "The hazard of sodium hydroxide at its first mention."

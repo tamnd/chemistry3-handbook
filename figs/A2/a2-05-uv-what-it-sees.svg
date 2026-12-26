@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a2-05-uv-what-it-sees from figs/A2/a2-05-uv-what-it-sees.py, function energy; fig:ifr-uv-what-it-sees -->
-<metadata id="m3-figure">{"name": "a2-05-uv-what-it-sees", "source": "figs/A2/a2-05-uv-what-it-sees.py", "function": "energy", "labels": ["fig:ifr-uv-what-it-sees"], "sha256": "413f07f6e7a14a411308570ea8e536ac02a2c684ea4b7229ff2bffed164fdbc3", "kind": "graph", "alt": "An axis of energy from 0 to 600 kilojoules per mole. The infrared is a narrow strip near zero with the packet of 1715 at 20.5. The visible light goes from 171 to 299, the ultraviolet from there to 598. Two marks stand at 331 for a C-C bond and at 416 for a C-H bond."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-uv-what-it-sees", "source": "figs/A2/a2-05-uv-what-it-sees.py", "function": "energy", "labels": ["fig:ifr-uv-what-it-sees"], "sha256": "62a511f029237cefe0143782b3f38c3b55d1794cda2d92b0d2162d1ac628d894", "kind": "graph", "alt": "An axis of energy from 0 to 600 kilojoules per mole. The infrared is a narrow strip near zero with the packet of 1715 at 20.5. The visible light goes from 171 to 299, the ultraviolet from there to 598. Two marks stand at 331 for a C-C bond and at 416 for a C-H bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

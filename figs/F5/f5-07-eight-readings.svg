@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-eight-readings from figs/F5/f5-07-eight.py, function eight; fig:fou-eight-readings -->
-<metadata id="m3-figure">{"name": "f5-07-eight-readings", "source": "figs/F5/f5-07-eight.py", "function": "eight", "labels": ["fig:fou-eight-readings"], "sha256": "5704db191250f7f6c4dfbe5a3376d36e21a151189df622cb46b480f9b75d9e1d", "kind": "drawing", "alt": "Eight readings enter a box with the word transform on the left. On the right eight numbers come out, one for each question from 0 to 7 turns: 0, 4, 0, 2, 0, 2, 0, 4. The last three are pale, because they repeat the numbers for 3, 2 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-eight-readings", "source": "figs/F5/f5-07-eight.py", "function": "eight", "labels": ["fig:fou-eight-readings"], "sha256": "90f9fdf6fdc2f24f5c4955b2b2d5cf2787bc796a04aba36ef193c6ee8b8f0c78", "kind": "drawing", "alt": "Eight readings enter a box with the word transform on the left. On the right eight numbers come out, one for each question from 0 to 7 turns: 0, 4, 0, 2, 0, 2, 0, 4. The last three are pale, because they repeat the numbers for 3, 2 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
