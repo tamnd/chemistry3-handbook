@@ -765,7 +765,7 @@
     vi: hiệu ứng lập thể electron
   forms:
     en: [stereoelectronic effects]
-  home: O3/03-conformation-and-hyperconjugation
+  home: O3/03-conformation-and-hyperconjugation/03-they-lend
   prerequisites: [hyperconjugation, conformation]
 - id: leveling-effect
   term:
