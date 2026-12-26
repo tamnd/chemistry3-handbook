@@ -1962,7 +1962,7 @@ volumes:
     shelf: M
     level: undergraduate
     year: 3
-    budget: 440
+    budget: 624
     prerequisites: [O2, P3, P4]
     math3: []
     phys3: []

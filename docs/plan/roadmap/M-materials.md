@@ -16,7 +16,7 @@ The borders are these. Surfaces, micelles and colloid forces are in P8, diffract
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| M1 | Polymer Chemistry | undergraduate | 3 | O2, P3, P4 | 440 | Chain length and dispersity from conversion, and molar masses from a real chromatogram |
+| M1 | Polymer Chemistry | undergraduate | 3 | O2, P3, P4 | 624 | Chain length and dispersity from conversion, and molar masses from a real chromatogram |
 | M2 | Solid State Chemistry | undergraduate | 4 | I2, P3 | 440 | The density and lattice enthalpy of salt from its cell edge |
 | M3 | Materials Chemistry | undergraduate | 4 | M1, M2 | 460 | Three parts matched to materials by index and map, and a band gap from a diode |
 | M4 | Physical Chemistry of Polymers | graduate | | M1, P6, physics3:C4 | 460 | The modulus of a rubber and the critical χ from the theory |
@@ -56,7 +56,7 @@ prereqs: [O2, P3, P4]
 math3: []
 phys3: []
 cas: [35]
-pages: 440
+pages: 624
 status: planned
 ```
 

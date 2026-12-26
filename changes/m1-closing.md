@@ -2,3 +2,4 @@
 - Fixed: Volume M1, Chapter 14: the page on the old lamp cord says what comes first, and the fall of the dispersity from 3 to 2.3 names the shape of the crowd.
 - Fixed: Volume M1, Chapter 9 sends the reader to Volume M4 for the crystals of copolymers.
 - Fixed: Volume M1: two references between the chapters led to the wrong place.
+- Changed: The page budget of Volume M1 is 624 pages, counted in the built draft of the whole volume.
