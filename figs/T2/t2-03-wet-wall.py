@@ -21,7 +21,6 @@ from _t2_03 import (
     under,
     words,
 )
-)
 
 DEW = 12                                                            # °C, for air of 20 °C with 60 % of the vapour that it can hold
 
