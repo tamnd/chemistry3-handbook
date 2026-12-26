@@ -544,6 +544,36 @@ symbols:
     concept: transfer-unit
     volume: T2/10-absorption-and-extraction
     local: true
+  - latex: a_\mathrm{p}
+    macro: ""
+    meaning: "wet surface of the packing in one cubic metre of tower"
+    concept: ""
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: k_\mathrm{o}
+    macro: ""
+    meaning: "overall mass transfer coefficient, with the films of the gas and of the liquid in it, seen from the gas"
+    concept: ""
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: k_\mathrm{g}, k_\mathrm{w}
+    macro: ""
+    meaning: "mass transfer coefficients of the film of gas and of the film of liquid"
+    concept: ""
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: y^*
+    macro: ""
+    meaning: "share that a gas would have at rest with the liquid beside it"
+    concept: ""
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: \kappa
+    macro: ""
+    meaning: "concentration in the solvent divided by the concentration in the water, at rest; F2 writes K"
+    concept: ""
+    volume: T2/10-absorption-and-extraction
+    local: true
   - latex: r_\mathrm{c}
     macro: ""
     meaning: "resistance of a filter cake with one kilogram of solid on one square metre"
