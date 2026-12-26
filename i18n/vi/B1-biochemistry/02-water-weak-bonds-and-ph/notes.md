@@ -22,7 +22,7 @@ Một nanômét vuông dầu đáng giá bao nhiêu khi có một *điện tích
 
 ## Từ đây đi tiếp
 
-Chương 3 lấy công thức về phần để tính điện tích của cả một amino acid. Con số 10 kJ/mol cho mỗi nanômét vuông trở lại ở Chương 5, nơi một chuỗi cuộn gấp, và ở Chương 11, nơi một tấm lipid khép kín lại. Histidine làm việc trong haemoglobin ở Chương 6 và trong một enzyme ở Chương 7. Muối làm gì với các điện tích trong nước, và pH có nghĩa gì trong một dung dịch muối đặc, là chuyện của P3. Đo một $\mathrm{p}K_\mathrm{a}$ bằng buret thế nào là chuyện của A1. Những giọt và hạt nhỏ *không* nhập vào nhau, như trong sữa, thuộc về P13.
+Chương 3 lấy công thức về phần để tính điện tích của cả một amino acid. Con số 10 kJ/mol cho mỗi nanômét vuông trở lại ở Chương 5, nơi một chuỗi cuộn gấp, và ở Chương 11, nơi một tấm lipid khép kín lại. Histidine làm việc trong haemoglobin ở Chương 6 và trong một enzyme ở Chương 7. Muối làm gì với các điện tích trong nước, và pH có nghĩa gì trong một dung dịch muối đặc, là chuyện của P3. Đo một $\mathrm{p}K_\mathrm{a}$ bằng burette thế nào là chuyện của A1. Những giọt và hạt nhỏ *không* nhập vào nhau, như trong sữa, thuộc về P13.
 
 ## Những cuốn sách khác
 

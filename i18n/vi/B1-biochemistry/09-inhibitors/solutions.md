@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:look-like-the-top
 1. Phần 1 là cái tay cầm, tức nhóm phosphate, và cơ chất có cùng cái tay cầm ấy. Phần 3 bắt chước giai đoạn ngắn ngủi. Cả hai đều phẳng, và ở cả hai có một điện tích âm trải trên các nguyên tử oxygen.
-2. Enzyme làm việc bằng cách lấy một ion hydrogen từ carbon bên cạnh nhóm C=O rồi trả nó lại ở một chỗ khác. Ở đầu phẳng của phosphoglycolate, nơi carbon này là một oxygen thứ hai, nên không có gì để lấy.
+2. Enzyme làm việc bằng cách lấy một ion hydrogen từ carbon bên cạnh nhóm C=O rồi trả nó lại ở một chỗ khác. Ở đầu phẳng của phosphoglycolate, chỗ của carbon này là một oxygen thứ hai, nên không có gì để lấy.
 3. Có. Nó ngồi ở chỗ của cơ chất và không tạo liên kết. $K_\mathrm{I}$ của nó có thể nhỏ, và khi đó cơ chất phải thừa ra vô cùng nhiều.
 4. Ba lần của mười lần, $3 \times 5{,}7 = 17{,}1$ kJ/mol.
 :::
