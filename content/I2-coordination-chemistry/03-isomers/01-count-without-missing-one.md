@@ -102,6 +102,10 @@ The sum is $15 + 6 + 9 + 0 + 18 = 48$, and $48/24 = 2$.
 *The hexagon.* It has 12 turns: six in its plane and six that turn it over. For four A and two B the sum is 36, and $36/12 = 3$. All agrees with the list.
 :::
 
+::: lean der:cis-count-of-forms
+**A computer checked this.** Lean checked the rule of counting for each finite set of turns that is a group, and for each finite list of arrangements. Then it counted for itself. The octahedron has 24 turns, and the flat hexagon has 12. Four A and two B have 2 forms on the octahedron and 3 on the hexagon. Six different ligands have 30 forms on the octahedron.
+:::
+
 In these numbers a form and its mirror image are two, because no turn makes one into the other. If you want them as one, let the mirror images take part, as 24 more moves, and divide by 48.
 
 The way of @der:cis-count-of-forms is good for large numbers. The tree is better for understanding, and the list is better when somebody doubts you. All three agree.

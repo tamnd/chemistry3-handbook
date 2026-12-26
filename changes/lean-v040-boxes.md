@@ -1,0 +1,3 @@
+- Added: 28 sections have a box that says what the proof assistant Lean checked and what it took as given: ten in Volume T1, six in P7, six in F7, three in B1, two in I2 and one in E2. The boxes of T1, B1 and I2, and four of P7, are in the Vietnamese book too, and so is the box of B1 on a carrier with one seat.
+- Changed: the plans of these six volumes say which statements for Lean are done.
+- Changed: the theorem on a temperature that changes (Volume T1, Chapter 10) says why it has no proof in Lean.
