@@ -1,0 +1,209 @@
+# T2 Transport Phenomena and Unit Operations (quantities/README.md)
+#
+# T2 takes the letters of T1 and P3 for flows, pressures and temperatures. The entries here are the signs that are new in T2 or that have another meaning than in those volumes (docs/plan/volumes/T2.md, Section 1). The writer of a chapter adds its own.
+
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: T2/01-why-stir
+- symbol: L
+  name: length that matters
+  dim: L
+  unit: m
+  home: T2/01-why-stir
+- symbol: t_L
+  name: time of the diffusion clock
+  dim: T
+  unit: s
+  home: T2/01-why-stir
+- symbol: J
+  name: molar flux
+  dim: N L^-2 T^-1
+  unit: mol/(m^2 s)
+  home: T2/01-why-stir
+- symbol: \mathrm{Pe}
+  name: flow against diffusion, a pure number
+  dim: 1
+  unit: 1
+  home: T2/01-why-stir
+- symbol: \tau_\mathrm{s}
+  name: shear stress
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T2/02-viscosity-and-momentum
+- symbol: \eta
+  name: viscosity
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: T2/02-viscosity-and-momentum
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: T2/02-viscosity-and-momentum
+- symbol: u
+  name: speed of the fluid at one place
+  dim: L T^-1
+  unit: m/s
+  home: T2/02-viscosity-and-momentum
+- symbol: \bar u
+  name: mean speed in a pipe
+  dim: L T^-1
+  unit: m/s
+  home: T2/02-viscosity-and-momentum
+- symbol: u_0
+  name: speed as if the vessel were empty
+  dim: L T^-1
+  unit: m/s
+  home: T2/02-viscosity-and-momentum
+- symbol: J_q
+  name: heat flux
+  dim: M T^-3
+  unit: W/m^2
+  home: T2/03-conduction-and-heat-flux
+- symbol: \lambda
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: T2/03-conduction-and-heat-flux
+- symbol: a
+  name: thermal diffusivity
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: T2/03-conduction-and-heat-flux
+- symbol: R_\mathrm{th}
+  name: thermal resistance of one square metre
+  dim: M^-1 T^3 Θ
+  unit: m^2 K/W
+  home: T2/03-conduction-and-heat-flux
+- symbol: \delta
+  name: thickness of a still film
+  dim: L
+  unit: m
+  home: T2/04-ficks-law
+- symbol: h
+  name: heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: k
+  name: mass transfer coefficient
+  dim: L T^-1
+  unit: m/s
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: \mathrm{Re}
+  name: inertia against viscosity, a pure number
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: \mathrm{Pr}
+  name: spreading of momentum against that of heat, a pure number
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: \mathrm{Sc}
+  name: spreading of momentum against that of molecules, a pure number
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: \mathrm{Nu}
+  name: length against the still film for heat, a pure number
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: \mathrm{Sh}
+  name: length against the still film for molecules, a pure number
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: j
+  name: common curve of heat and molecules
+  dim: 1
+  unit: 1
+  home: T2/05-convection-and-dimensionless-numbers
+- symbol: f
+  name: friction factor
+  dim: 1
+  unit: 1
+  home: T2/06-pipes-pumps-and-packed-beds
+- symbol: H_\mathrm{p}
+  name: head of a pump
+  dim: L
+  unit: m
+  home: T2/06-pipes-pumps-and-packed-beds
+- symbol: \varepsilon
+  name: share of a bed that is empty room
+  dim: 1
+  unit: 1
+  home: T2/06-pipes-pumps-and-packed-beds
+- symbol: U
+  name: overall heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: T2/07-heat-exchangers
+- symbol: \Delta T_\mathrm{lm}
+  name: logarithmic mean difference of temperature
+  dim: Θ
+  unit: K
+  home: T2/07-heat-exchangers
+- symbol: E
+  name: effectiveness of an exchanger
+  dim: 1
+  unit: 1
+  home: T2/07-heat-exchangers
+- symbol: N_\mathrm{tu}
+  name: number of transfer units
+  dim: 1
+  unit: 1
+  home: T2/07-heat-exchangers
+- symbol: \alpha
+  name: relative volatility
+  dim: 1
+  unit: 1
+  home: T2/08-equilibrium-stages
+- symbol: N
+  name: number of equilibrium stages
+  dim: 1
+  unit: 1
+  home: T2/08-equilibrium-stages
+- symbol: R
+  name: reflux ratio
+  dim: 1
+  unit: 1
+  home: T2/08-equilibrium-stages
+- symbol: q
+  name: share of the feed that joins the liquid
+  dim: 1
+  unit: 1
+  home: T2/09-distillation
+- symbol: \Phi
+  name: wash factor
+  dim: 1
+  unit: 1
+  home: T2/10-absorption-and-extraction
+- symbol: H_\mathrm{tu}
+  name: height of one transfer unit
+  dim: L
+  unit: m
+  home: T2/10-absorption-and-extraction
+- symbol: r_\mathrm{c}
+  name: resistance of a filter cake for its mass on one square metre
+  dim: L M^-1
+  unit: m/kg
+  home: T2/11-crystals-filters-and-dryers
+- symbol: X
+  name: water in a solid for each kilogram of dry solid
+  dim: 1
+  unit: 1
+  home: T2/11-crystals-filters-and-dryers
+- symbol: \Pi
+  name: osmotic pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T2/12-membranes-and-adsorbers
+- symbol: W_\mathrm{min}
+  name: least work of a separation
+  dim: M L^2 T^-2
+  unit: J
+  home: T2/12-membranes-and-adsorbers

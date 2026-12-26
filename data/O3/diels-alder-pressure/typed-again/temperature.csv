@@ -1,0 +1,7 @@
+reaction,celsius,k_L_per_mol_s
+II,15,1.09e-2
+II,25,1.92e-2
+II,40,4.10e-2
+III,60,7.11e-6
+III,70,1.50e-5
+III,80,3.00e-5
