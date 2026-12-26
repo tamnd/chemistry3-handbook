@@ -8,7 +8,7 @@ You have an electrode, a liquid and a meter. You measure ten currents and ten vo
 
 In 1905 the Swiss chemist Julius Tafel described how hydrogen comes off at metals such as mercury and lead. He found that the overpotential goes with the logarithm of the current [@tafel1905]. This was 25 years before anybody had an equation for the hill. He had a rule from measurements, with two numbers and no reason.
 
-The way to use it is a drawing. Put $\lg|j|$ on the horizontal axis and $|\eta|$ on the vertical one. Far from rest the points lie on a line (@eq:btv-tafel).
+The way to use it is a drawing. Put $\lg|j|$ on the horizontal axis and $|\eta|$ on the vertical one. Far from rest the points lie on a line @eq:btv-tafel.
 
 - The *slope* is $b$. From $b$ you get $\alpha$.
 - The place where the line reaches $\eta = 0$ is $\lg j_0$. At this place the measured curve is long gone. It bends down to zero current, and only the ruler goes on.

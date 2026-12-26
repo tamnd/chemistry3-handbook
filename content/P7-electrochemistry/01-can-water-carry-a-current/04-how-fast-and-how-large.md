@@ -72,7 +72,7 @@ How can so weak a push win at all? By patience. A random walk forgets where it g
 
 ## The drag tells the size {#sec:mob-drag}
 
-A steady speed means that two forces are equal. The field pushes with $|z_\mathrm{B}|eE$. The water drags. For a ball of the radius $r$ in a liquid with the viscosity $\eta_\mathrm{v}$ the drag is $6\pi\eta_\mathrm{v}rv$, the law of Stokes that you used in P4 for diffusion (@eq:cro-stokes-einstein). @fig:mob-drag-balance has both. Set them equal and use $v = uE$:
+A steady speed means that two forces are equal. The field pushes with $|z_\mathrm{B}|eE$. The water drags. For a ball of the radius $r$ in a liquid with the viscosity $\eta_\mathrm{v}$ the drag is $6\pi\eta_\mathrm{v}rv$, the law of Stokes that you used in P4 for diffusion @eq:cro-stokes-einstein. @fig:mob-drag-balance has both. Set them equal and use $v = uE$:
 $$ r = \frac{|z_\mathrm{B}|e}{6\pi\eta_\mathrm{v}u_\mathrm{B}}. $$ {#eq:mob-radius}
 
 ::: figure fig:mob-drag-balance {fig=p7-01-drag-balance width=0.9}
