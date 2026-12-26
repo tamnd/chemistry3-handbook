@@ -17,19 +17,19 @@ inputs:
     start: 35
 readout:
   - key: open
-    label: {en: "Angle of your eye to the plane of the ring", vi: "Góc giữa hướng nhìn và mặt phẳng vòng"}
+    label: {en: "Angle of your eye to the plane of the ring", vi: "Góc giữa mắt bạn và mặt phẳng của vòng"}
     unit: "°"
     digits: 0
 say:
   face:
     en: "From the front. The oxygen atom of serine, the ring and an oxygen atom of aspartate stand in one row. Each dashed line is a hydrogen bond, and the hydrogen atoms are not drawn."
-    vi: "Nhìn từ phía trước. Nguyên tử oxygen của serine, vòng và một nguyên tử oxygen của aspartate đứng thành một hàng. Mỗi đường đứt nét là một liên kết hydrogen; các nguyên tử hydrogen không được vẽ."
+    vi: "Nhìn từ phía trước. Nguyên tử oxygen của serine, vòng và một nguyên tử oxygen của aspartate đứng trên một hàng. Mỗi nét đứt là một liên kết hydrogen, và các nguyên tử hydrogen không được vẽ."
   edge:
     en: "You look at the ring from its edge, and it is a stick now. Both oxygen atoms at the dashed lines are near its plane, 17 and 60 pm beside it."
-    vi: "Bạn đang nhìn vòng từ cạnh, và nó chỉ còn là một thanh mảnh. Cả hai nguyên tử oxygen ở đầu các đường đứt nét đều gần mặt phẳng vòng, chỉ lệch 17 và 60 pm."
+    vi: "Bạn nhìn vòng từ cạnh của nó, và bây giờ nó là một cái que. Cả hai nguyên tử oxygen ở các nét đứt đều gần mặt phẳng của vòng, chỉ lệch 17 và 60 pm."
   way:
     en: "The two dashed lines keep their lengths while you turn. Go on until the ring is widest, and then until it is a stick."
-    vi: "Hai đường đứt nét giữ nguyên độ dài khi bạn xoay. Hãy xoay tiếp cho đến khi vòng mở rộng nhất, rồi cho đến khi nó chỉ còn là một thanh mảnh."
+    vi: "Hai nét đứt giữ nguyên độ dài khi bạn xoay. Hãy xoay tiếp cho đến khi vòng rộng nhất, rồi cho đến khi nó là một cái que."
 # The angle is asin(|cos turn cos tilt|), computed in Python.
 checks:
   - in: {turn: 0, tilt: 0}
