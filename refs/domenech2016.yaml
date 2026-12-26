@@ -1,0 +1,15 @@
+key: domenech2016
+type: article
+authors: [J. L. Doménech, B. J. Drouin, J. Cernicharo, V. J. Herrero, I. Tanarro]
+title: "The High-Resolution Infrared Spectrum of HCl+"
+journal: The Astrophysical Journal Letters
+volume: 833
+number: 2
+pages: L32
+year: 2016
+doi: 10.3847/2041-8213/833/2/L32
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5331965/
+open: true
+note: "Read in the version of the authors: the text and the table of the constants. The two lowest states of the ion lie about 643 per centimetre apart, the first step of the vibration is 2568.2 per centimetre, and the rotational constants are 293443.8 MHz for v = 0 and 283806.3 MHz for v = 1."
+uses:
+  P5/11: "The distance of the two lines of hydrogen chloride, about 643 per centimetre, the first step of the ion, and its length, which we computed from the two rotational constants, 131.5 pm."

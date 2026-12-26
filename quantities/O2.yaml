@@ -57,3 +57,43 @@
   dim: I T
   unit: C
   home: O2/01-one-group-four-moves
+- symbol: r
+  name: distance from a charge
+  dim: L
+  unit: m
+  home: O2/01-one-group-four-moves
+- symbol: p
+  name: charge on carbon in a model of points
+  dim: 1
+  unit: 1
+  home: O2/01-one-group-four-moves
+- symbol: d
+  name: concentration of the aldol
+  dim: N L^-3
+  unit: mol/m^3
+  home: O2/07-aldol-and-claisen
+- symbol: r
+  name: ratio of the acetal to the ethanal
+  dim: 1
+  unit: 1
+  home: O2/02-addition
+- symbol: p
+  name: part of the rate that grows with the acid
+  dim: T^-1
+  unit: s^-1
+  home: O2/02-addition
+- symbol: d
+  name: distance of the pH from the acid strength
+  dim: 1
+  unit: 1
+  home: O2/12-amines
+- symbol: p
+  name: number of aldehydes in a mixture
+  dim: 1
+  unit: 1
+  home: O2/07-aldol-and-claisen
+- symbol: d
+  name: diameter of a bead
+  dim: L
+  unit: m
+  home: O2/14-peptides-and-acyl-transfer

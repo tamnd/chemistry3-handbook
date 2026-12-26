@@ -28,19 +28,19 @@ readout:
     unit: ""
     digits: 1
   - key: single
-    label: {en: "Single electrons on one iron, mean", vi: "Số electron đơn độc trên một sắt, trung bình"}
+    label: {en: "Single electrons on one iron, mean", vi: "Số electron độc thân trên một sắt, trung bình"}
     unit: ""
     digits: 1
 say:
   low:
     en: "Low spin: no single electron. The six nitrogen atoms sit close to the iron."
-    vi: "Spin thấp: không có electron đơn độc. Sáu nguyên tử nitơ ở gần sắt."
+    vi: "Spin thấp: không có electron độc thân. Sáu nguyên tử nitơ ở gần sắt."
   mixed:
     en: "A mixture of both kinds. The picture shows the mean place of each atom, not one molecule."
     vi: "Hỗn hợp của hai loại. Hình cho thấy vị trí trung bình của mỗi nguyên tử, không phải một phân tử."
   high:
     en: "High spin: four single electrons. Each nitrogen atom sits 15 to 22 pm farther out."
-    vi: "Spin cao: bốn electron đơn độc. Mỗi nguyên tử nitơ ở xa hơn từ 15 đến 22 pm."
+    vi: "Spin cao: bốn electron độc thân. Mỗi nguyên tử nitơ ở xa hơn từ 15 đến 22 pm."
 checks:
   - in: {share: 0, turn: 30, tilt: 10}
     out: {mean: 197.0, single: 0, say: low}

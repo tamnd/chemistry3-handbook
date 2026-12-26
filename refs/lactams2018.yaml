@@ -1,0 +1,19 @@
+key: lactams2018
+type: article
+authors:
+  - "Tatyana Ageyeva"
+  - "Ilya Sibikin"
+  - "József Karger-Kocsis"
+title: "Polymers and Related Composites via Anionic Ring-Opening Polymerization of Lactams: Recent Developments and Future Trends"
+journal: "Polymers"
+volume: "10"
+number: "4"
+year: 2018
+pages: "357"
+doi: "10.3390/polym10040357"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6414955/"
+accessed: 2026-12-25
+open: true
+note: "Read in the copy of Europe PMC. Licence CC BY 4.0."
+uses:
+  M1/12: "The heat that caprolactam gives off when its ring opens."

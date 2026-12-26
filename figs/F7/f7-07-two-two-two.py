@@ -12,7 +12,7 @@ def pairs(word):
 
 
 @figure("f7-07-two-two-two", size=(FULL, 3.2), kind="drawing",
-        alt="Six octahedra with two red, two blue and two green corners. In the first each color stands opposite itself. In the next three only one color does: red, blue or green. In the last two no color does. A broken orange line stands between these two, and each is the mirror picture of the other.")
+        alt="Six octahedra with two red, two blue and two green corners. In the first each colour stands opposite itself. In the next three only one colour does: red, blue or green. In the last two no colour does. A broken orange line stands between these two, and each is the mirror picture of the other.")
 def six(c):
     page(c, FULL, 3.2)
     found = heaps("RRBBGG")

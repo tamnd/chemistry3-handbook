@@ -1,0 +1,38 @@
+# P5, chapter 1. Three ladders of carbon monoxide in one window. The still picture is figs/P5/p5-01-ladder-in-a-ladder.py. The steps of shaking and of
+# turning come from the constants of huberherzberg2026 (data/Q1/diatomic-constants), with the turning of the lowest shaking state. The lifted state and
+# the energy that takes an electron come from nistwebbookco2026. The shaking steps are drawn up to the fortieth.
+inputs:
+  - key: zoom
+    label: {en: "Closer by this many factors of ten", vi: "Phóng to thêm bấy nhiêu lần mười"}
+    min: 0
+    max: 4.2
+    step: 0.1
+    start: 0
+readout:
+  - key: times
+    label: {en: "Closer", vi: "Phóng to"}
+    unit: {en: "times", vi: "lần"}
+    digits: 0
+  - key: top
+    label: {en: "Height of the window", vi: "Chiều cao của khung"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  electrons:
+    en: "You see the two states of the electrons. The other two ladders are here too, but their steps are too close for the eye."
+    vi: "Bạn thấy hai trạng thái của electron. Hai cái thang kia cũng ở đây, nhưng các bậc quá sát nhau nên mắt không tách được."
+  shaking:
+    en: "Now the steps of the shaking come apart. The lifted state of the electrons is far above the window."
+    vi: "Bây giờ các bậc của dao động tách ra. Trạng thái electron bị kích thích nằm cao hơn khung rất nhiều."
+  turning:
+    en: "Now the steps of the turning come apart. They get wider from step to step."
+    vi: "Bây giờ các bậc của chuyển động quay tách ra. Khoảng cách giữa hai bậc rộng dần khi lên cao."
+checks:
+  - in: {zoom: 0}
+    out: {times: 1, top: 180000, say: electrons}
+  - in: {zoom: 1.5}
+    out: {times: 31.622776601683793, top: 5692.099788303083, say: shaking}
+  - in: {zoom: 3}
+    out: {times: 1000, top: 180, say: turning}
+  - in: {zoom: 4.2}
+    out: {times: 15848.93192461114, top: 11.357232200643475, say: turning}

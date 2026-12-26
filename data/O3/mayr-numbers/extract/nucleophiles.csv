@@ -1,0 +1,31 @@
+page,class,partner,in,N,sN,stars,paper
+51,4,(Z)-but-2-ene,dichloromethane,-2.44,1.09,2,10.1021/ja010890y
+31,4,styrene,dichloromethane,0.78,0.95,5,10.1021/ja010890y
+41,4,methylenecyclopentane,dichloromethane,2.82,0.90,5,10.1021/ja010890y
+101,53,water,water,5.20,0.89,3,10.1021/ja031828z
+320,53,10 % ethanol,itself,5.38,0.91,3,10.1021/ja031828z
+319,53,20 % ethanol,itself,5.54,0.94,3,10.1021/ja031828z
+318,53,40 % ethanol,itself,5.81,0.90,3,10.1021/ja031828z
+317,53,50 % ethanol,itself,5.96,0.89,3,10.1021/ja031828z
+316,53,60 % ethanol,itself,6.28,0.87,3,10.1021/ja031828z
+315,53,80 % ethanol,itself,6.68,0.85,3,10.1021/ja031828z
+314,53,90 % ethanol,itself,7.03,0.86,3,10.1021/ja031828z
+313,53,ethanol,itself,7.44,0.90,3,10.1021/ja031828z
+312,53,methanol,itself,7.54,0.92,3,10.1021/ja031828z
+368,39,chloride,water,10.10,0.60,1,10.1021/ja045562n
+367,39,chloride,50 % ethanol,11.80,0.60,1,10.1021/ja045562n
+363,39,chloride,methanol,12.90,0.60,1,10.1021/ja045562n
+366,39,chloride,80 % ethanol,13.00,0.60,1,10.1021/ja045562n
+365,39,chloride,ethanol,14.70,0.60,1,10.1021/ja045562n
+379,39,bromide,water,11.70,0.60,1,10.1021/ja045562n
+906,39,fluoride,water,7.70,0.66,1,10.1021/jo300141z
+103,51,hydroxide,water,10.47,0.61,3,10.1021/ja021010y
+107,51,"2,2,2-trifluoroethoxide",water,12.66,0.59,3,10.1021/ja021010y
+1513,122,4-methylphenoxide,water,14.30,0.55,3,10.1021/acs.joc.9b01485
+479,41,ammonia,water,9.48,0.59,3,10.1021/jo062586z
+108,41,propan-1-amine,water,13.33,0.56,3,10.1021/ja021010y
+482,41,propan-2-amine,water,12.00,0.56,3,10.1021/jo062586z
+483,41,2-methylpropan-2-amine,water,10.48,0.65,3,10.1021/jo062586z
+111,41,propan-1-amine,dimethyl sulfoxide,15.70,0.64,3,10.1021/ja021010y
+518,41,DABCO,acetonitrile,18.80,0.70,3,10.1002/anie.200701489
+451,43,4-(dimethylamino)pyridine,acetonitrile,15.51,0.62,3,10.1021/jp3049247

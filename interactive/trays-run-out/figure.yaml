@@ -1,0 +1,53 @@
+# B2, chapter 6. An invented muscle with 0.5 mmol of empty trays (NAD+) in one kilogram. One mmol of glucose goes through glycolysis in each second and
+# loads two trays, and a share of the loaded trays is emptied again. When no empty tray is left, the path stops.
+# The still picture is figs/B2/b2-06-trays.py (b2-06-trays-run-out).
+inputs:
+  - key: back
+    label: {en: "Trays that come back empty", vi: "Phần khay trở về rỗng"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+  - key: time
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "s"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 0.25
+readout:
+  - key: empty
+    label: {en: "Empty trays", vi: "Khay rỗng"}
+    unit: "mmol/kg"
+    digits: 3
+  - key: sugar
+    label: {en: "Glucose used so far", vi: "Glucose đã dùng"}
+    unit: "mmol/kg"
+    digits: 2
+  - key: atp
+    label: {en: "ATP won so far", vi: "ATP đã thu được"}
+    unit: "mmol/kg"
+    digits: 2
+say:
+  falls:
+    en: "The path runs, and the stock of empty trays falls."
+    vi: "Con đường đang chạy, và số khay rỗng giảm."
+  stop:
+    en: "No empty tray is left. The path stands still, and no more ATP comes."
+    vi: "Không còn khay rỗng. Con đường đứng yên, và không có thêm ATP."
+  level:
+    en: "Each tray comes back. The stock stays level, and the path can go on."
+    vi: "Mọi khay đều trở về. Số khay không đổi, và con đường chạy tiếp được."
+# By another way: exact fractions in Python, in steps of a thousandth of a second.
+checks:
+  - in: {back: 50, time: 0.25}
+    out: {empty: 0.25, sugar: 0.25, atp: 0.5, say: falls}
+  - in: {back: 0, time: 0.25}
+    out: {empty: 0, sugar: 0.25, atp: 0.5, say: stop}
+  - in: {back: 90, time: 2}
+    out: {empty: 0.1, sugar: 2, atp: 4, say: falls}
+  - in: {back: 90, time: 3}
+    out: {empty: 0, sugar: 2.5, atp: 5, say: stop}
+  - in: {back: 100, time: 3}
+    out: {empty: 0.5, sugar: 3, atp: 6, say: level}

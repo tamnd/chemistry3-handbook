@@ -1,0 +1,51 @@
+# M1, chapter 2. A substance with a chosen molar mass is dissolved in a litre of water behind a wall that lets only water through. The osmotic
+# pressure lifts a column of water: height = (grams per litre) R T / (molar mass, density of water, g), at 25 °C. The sum is for ideal, thin
+# solutions. The still picture is figs/M1/m1-02-height-of-the-column.py.
+inputs:
+  - key: sort
+    label: {en: "Which substance (1 is sugar, 9 has the longest chains)", vi: "Chất thứ mấy (1 là đường, 9 có mạch dài nhất)"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: grams
+    label: {en: "Grams in a litre", vi: "Số gam trong một lít"}
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: mass
+    label: {en: "Molar mass, in g/mol", vi: "Khối lượng mol, g/mol"}
+    digits: 0
+  - key: pressure
+    label: {en: "Osmotic pressure, in Pa", vi: "Áp suất thẩm thấu, Pa"}
+    digits: 0
+  - key: height
+    label: {en: "Height of the column, in cm", vi: "Chiều cao cột nước, cm"}
+    digits: 1
+say:
+  sugar:
+    en: "This is table sugar, small molecules and many of them. Now choose a longer chain. Up or down?"
+    vi: "Đây là đường ăn, phân tử nhỏ và rất nhiều. Hãy chọn mạch dài hơn. Cột nước lên hay xuống?"
+  tall:
+    en: "The column is still higher than a hand is wide. Any ruler can read it."
+    vi: "Cột nước vẫn cao hơn bề rộng bàn tay. Thước nào cũng đọc được."
+  low:
+    en: "The same grams, but few particles. The column is low, and you can still read it."
+    vi: "Vẫn chừng ấy gam nhưng ít hạt hơn. Cột nước thấp, và vẫn còn đọc được."
+  thin:
+    en: "Less than half a centimetre. Now a small slip of the eye is a large slip in the molar mass."
+    vi: "Chưa tới nửa xentimét. Giờ mắt đọc lệch một chút là khối lượng mol sai đi nhiều."
+# Computed in Python with the same order of the operations.
+checks:
+  - in: {sort: 1, grams: 10}
+    out: {mass: 342.3, pressure: 72420.59683192229, height: 740.7066874929703, say: sugar}
+  - in: {sort: 5, grams: 10}
+    out: {mass: 22800, pressure: 1087.261855068728, height: 11.120346453019463, say: tall}
+  - in: {sort: 8, grams: 10}
+    out: {mass: 225000, pressure: 110.17586798029777, height: 1.126861773905972, say: low}
+  - in: {sort: 9, grams: 10}
+    out: {mass: 1000000, pressure: 24.789570295567, height: 0.25354389912884373, say: thin}
+  - in: {sort: 3, grams: 1}
+    out: {mass: 3000, pressure: 826.3190098522332, height: 8.45146330429479, say: low}
