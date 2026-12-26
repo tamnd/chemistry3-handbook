@@ -10,7 +10,7 @@ How can anybody know all this? The carriers are too small to see, and they sit i
 What a spectroscope shows. Top, loaded cytochromes: narrow dark bands at 550, about 565 and 605 nm. Bottom, empty cytochrome *c*: one broad and faint band at about 530 nm. The places are from the sources, and the widths and the darkness are our drawing.
 :::
 
-In 1884 Charles MacMunn described such bands in the tissues of animals. Few people believed him, and the matter was forgotten. In the 1920s David Keilin found the bands again. Until then he had worked on insects and parasites. He called the pigments *cytochromes*, the colours of the cell. He sorted them by the place of the band that lies farthest in the red: *a* at 605 nm, *b* at about 565 nm, *c* at 550 nm [@wikipediacytochrome2026]. We still use his letters. (The empty form of cytochrome *c* has its band at 529 nm and nothing sharp at 550 [@sebastiani2025].)
+In 1884 Charles MacMunn described such bands in the tissues of animals. His discovery was misunderstood, and then it was forgotten [@wikipediakeilin2026]. In the 1920s David Keilin found the bands again. Until then he had worked on insects and parasites. He called the pigments *cytochromes*, the colours of the cell. He sorted them by the place of the band that lies farthest in the red: *a* at 605 nm, *b* at about 565 nm, *c* at 550 nm [@wikipediacytochrome2026]. We still use his letters. (The empty form of cytochrome *c* has its band at 529 nm and nothing sharp at 550 [@sebastiani2025].)
 
 Later he told how he saw what the bands are *for*. One day he had a suspension of yeast in a tube before his spectroscope. He had just shaken it, and the four bands that he knew so well were not there. He wanted to put the tube away. Before he could do it, the four bands suddenly came back. He did it again and again. With each shaking in air the bands went away, and after a few seconds of standing they were there again [@goldhor1966].
 
@@ -33,7 +33,7 @@ In a chain of carriers at work,
 2. when oxygen comes to a chain that is wholly loaded, the carriers begin to empty one after the other, and the one next to oxygen is the first.
 :::
 
-The word *real* in the first line matters. A carrier can stand a little higher on the table than its neighbour in front, and the chain still runs. The cell moves the rungs by the shares (@eq:nad-real-potential). In Complex I one of the clusters lies in such a dip.
+The word *real* in the first line matters. A carrier can stand a little higher on the table than its neighbour in front, and the chain still runs. The cell moves the rungs by the shares (@eq:nad-real-potential).
 
 ::: example ex:rsp-shares (From volts to shares)
 A carrier of one electron has $E^{\circ\prime}$ = +0.25 V. How large is its loaded share when its real potential is +0.25 V, and when it is 61.5 mV higher? Take 37 °C.
@@ -51,7 +51,7 @@ The share follows from the real potential *and* from the carrier's own $E^{\circ
 
 ## A pulse of oxygen {#sec:rsp-pulse}
 
-Now to the prediction at the start of the chapter. We have written a small program for it. It has four carriers in a row, each with room for one electron. An electron hops to the next carrier if that one is empty. The speeds are invented. The shape of the curves does not depend much on them.
+Now to the prediction at the start of the chapter. We have written a small program for it. It has four carriers in a row, each with room for one electron. An electron hops to the next carrier if that one is empty. The speeds are invented. With other speeds the curves move, but the order in which the carriers begin to fall stays the same.
 
 ::: figure fig:rsp-oxygen-pulse {fig=b2-10-oxygen-pulse width=1 interactive=oxygen-pulse}
 A model. Four carriers are loaded, and at time 0 a little oxygen comes in. Time is counted in mean hops. The grey area shows the oxygen that is left. On the site you choose the time and the amount of oxygen.

@@ -40,7 +40,7 @@ Left, a carrier takes H⁺ on one side and gives it away on the other. Right, a 
 The arm of Complex I that stands in the matrix, as a thread through 3480 amino acids (6ZK9, from sheep). In it the flavin and the clusters. The numbers are the hops in Å, from edge to edge. The arm in the wall is not in this file.
 :::
 
-@fig:rsp-long-arm is measured, not invented [@kampjut2020]. From the flavin over seven clusters it is six hops and then one more: 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2 Å. All of them are shorter than 14 Å. There is an eighth cluster on the other side of the flavin, 11.8 Å away, and it is not on the road.
+@fig:rsp-long-arm is measured, not invented [@kampjut2020]. From the flavin to the seventh cluster it is seven hops: 5.8, 10.7, 10.2, 8.3, 13.3, 9.1 and 10.2 Å. All of them are shorter than 14 Å. There is an eighth cluster on the other side of the flavin, 11.8 Å away, and it is not on the road.
 
 And where is the worth of the fall set free? The clusters stand at about −250 mV, and only the last one stands at −150 mV. Then comes Q. So the large drop comes at the very end, when Q takes the electrons [@kampjut2022]. The pumping places lie in the wall, up to 200 Å away from there! Something must carry the push over this distance. Most groups think that the protein opens and closes, and that charges in a long row shift from one to the next. How this goes in detail is still debated.
 
@@ -62,7 +62,7 @@ Two rounds of Q at Complex III. In each round one $\ce{QH2}$ gives two H⁺ to t
 
 Now add it up. Two $\ce{QH2}$ went in and one came back. So the sum has only one:
 
-$$ \ce{QH2 + 2 \text{cyt }c\,(Fe^3+) + 2 H+ \text{(inside)} -> Q + 2 \text{cyt }c\,(Fe^2+) + 4 H+ \text{(outside)}} . $$ {#eq:rsp-three}
+$$ \ce{QH2} + 2\,\text{cyt}\,c\,(\ce{Fe^3+}) + 2\,\ce{H+}_\text{inside} \longrightarrow \ce{Q} + 2\,\text{cyt}\,c\,(\ce{Fe^2+}) + 4\,\ce{H+}_\text{outside} . $$ {#eq:rsp-three}
 
 Four H⁺ outside for one $\ce{QH2}$! Without the second round there would be two [@wikipediaoxphos2026]. The trick costs a detour of one electron, and it doubles the harvest.
 
@@ -81,7 +81,7 @@ The protons for one pair of electrons. One column counts H⁺ that appear outsid
 
 That makes ten for each NADH. A pair that comes in from succinate misses Complex I, so it gets six. These numbers are measured, and they are the ones that most reviews use today [@wikipediaoxphos2026]. The books of the whole chain are
 
-$$ \ce{NADH + H+ + 1/2 O2 + 10 H+ \text{(inside)} -> NAD+ + H2O + 10 H+ \text{(outside)}} . $$ {#eq:rsp-books}
+$$ \ce{NADH} + \ce{H+} + \tfrac{1}{2}\,\ce{O2} + 10\,\ce{H+}_\text{inside} \longrightarrow \ce{NAD+} + \ce{H2O} + 10\,\ce{H+}_\text{outside} . $$ {#eq:rsp-books}
 
 ::: figure fig:rsp-map {fig=b2-10-map-chain width=1}
 The map of the volume, with the streets of this chapter. Ten H⁺ stand outside for each NADH.

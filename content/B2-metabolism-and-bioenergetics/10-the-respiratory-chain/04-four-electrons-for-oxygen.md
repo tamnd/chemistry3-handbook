@@ -44,7 +44,7 @@ Is that not a beautiful solution? The $\ce{O2}$ sees four electrons at one go. C
 
 The books of this machine are
 
-$$ \ce{4 \text{cyt }c\,(Fe^2+) + O2 + 8 H+ \text{(inside)} -> 4 \text{cyt }c\,(Fe^3+) + 2 H2O + 4 H+ \text{(outside)}} . $$ {#eq:rsp-four}
+$$ 4\,\text{cyt}\,c\,(\ce{Fe^2+}) + \ce{O2} + 8\,\ce{H+}_\text{inside} \longrightarrow 4\,\text{cyt}\,c\,(\ce{Fe^3+}) + 2\,\ce{H2O} + 4\,\ce{H+}_\text{outside} . $$ {#eq:rsp-four}
 
 Of the eight H⁺ from inside, four end in water and four go through the wall.
 
