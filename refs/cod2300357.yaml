@@ -9,3 +9,4 @@ open: true
 note: "P 63 2 2, 293 K. It takes the places of the atoms from P. Macchi, H.-B. Bürgi, A. S. Chimpri, J. Hauser and Z. Gál, Journal of Applied Crystallography 44, 2011, pages 763 to 771, doi:10.1107/S0021889811016232."
 uses:
   I2/02: "The bites of three en on nickel(II), and the places of the atoms in the model that turns."
+  I2/11: "The distance from nickel to the nitrogen atoms of three en."

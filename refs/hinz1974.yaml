@@ -1,0 +1,12 @@
+key: hinz1974
+type: article
+authors: [Frederick P. Hinz, Dale W. Margerum]
+title: "Ligand solvation and the macrocyclic effect. Nickel(II)-tetramine complexes"
+journal: Inorganic Chemistry
+year: 1974
+doi: 10.1021/ic50142a032
+accessed: 2026-12-25
+open: false
+note: "Not opened. Its numbers are taken from the thesis of Bhavan."
+uses:
+  I2/11: "The first measured heat of the ring against the chain."

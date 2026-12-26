@@ -1,0 +1,6 @@
+"temperature in °C": "nhiệt độ, °C"
+"conductivity in S/m": "độ dẫn điện, S/m"
+"0.01 mol/kg": "0,01 mol/kg"
+"0.1 mol/kg": "0,1 mol/kg"
+"1 mol/kg": "1 mol/kg"
+"The conductivity in siemens per metre against the temperature from 0 to 50 degrees Celsius, on a scale with powers of ten. Three rows of points rise slowly and stay almost parallel. At 25 degrees they are at 0.14, 1.28 and 10.9 for 0.01, 0.1 and 1 mole of potassium chloride in a kilogram of water.": "Độ dẫn điện tính bằng siemens trên mét theo nhiệt độ từ 0 đến 50 độ C, trên một thang luỹ thừa của mười. Ba dãy điểm tăng chậm và gần như song song. Ở 25 độ, chúng ở 0,14; 1,28 và 10,9 cho 0,01; 0,1 và 1 mol potassium chloride trong một kilôgam nước."

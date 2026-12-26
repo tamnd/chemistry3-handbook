@@ -1490,7 +1490,7 @@
     vi: độ dịch chuyển Raman
   forms:
     en: [Raman shifts, Raman spectrum]
-  home: P5/07-the-light-that-comes-back-changed
+  home: P5/07-the-light-that-comes-back-changed/01-a-small-change-of-colour
   prerequisites: [polarizability, photon]
 - id: franck-condon-principle
   term:

@@ -1,0 +1,15 @@
+key: rasetti1929
+type: article
+title: "On the Raman Effect in Diatomic Gases"
+authors: [F. Rasetti]
+journal: Proceedings of the National Academy of Sciences of the United States of America
+year: 1929
+volume: 15
+number: 3
+pages: 234-237
+doi: 10.1073/pnas.15.3.234
+accessed: 2026-12-25
+open: true
+note: Read whole in a scan of the Internet Archive as machine text; the table of page 236 was compared with the image of the page. The shifts of oxygen, nitrogen and carbon monoxide, the two lines of the lamp, the two days of exposure and the error of ten wavenumbers.
+uses:
+  P5/07: "The table of the lines of oxygen, nitrogen and carbon monoxide, and how long the plates stood in the light."

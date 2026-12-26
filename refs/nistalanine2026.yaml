@@ -1,0 +1,11 @@
+key: nistalanine2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Alanine"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C56417&Mask=2
+accessed: 2026-12-25
+open: true
+note: "The page has four measurements from 1904 to 1984. The two latest ones agree. The papers were not opened."
+uses:
+  B2/01: "The heat of burning of solid alanine, 1621 kJ/mol with an uncertainty of 1.7."

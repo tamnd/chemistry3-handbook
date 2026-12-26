@@ -97,7 +97,7 @@
     vi: phân bố Flory
   forms:
     en: [Flory distributions, distribution of Flory]
-  home: M1/05-the-flory-distribution
+  home: M1/05-the-flory-distribution/03-the-same-in-grams
   prerequisites: [carothers-equation, dispersity]
 - id: functionality
   term:

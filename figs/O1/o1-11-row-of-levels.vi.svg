@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.02pt" height="205.27pt" viewBox="0 0 370.02 205.27">
 <!-- figure o1-11-row-of-levels from figs/O1/o1-11-row-of-levels.py, function levels; fig:cjg-levels -->
-<metadata id="m3-figure">{"name": "o1-11-row-of-levels", "source": "figs/O1/o1-11-row-of-levels.py", "function": "levels", "labels": ["fig:cjg-levels"], "sha256": "44a145605a232dc74d7018d2d88747ce1a4c8f3eff42d76a07000521f42cfdd9", "kind": "graph", "sidecar": "0559357d4f6eda8ced4eb26bbe8124f623ecb74751e8866cc51c462ef92f136c", "alt": "Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 413 for four and 265 for eleven. A strip from 171 to 299 marks the light that eyes see. Only the last empty level lies in it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-row-of-levels", "source": "figs/O1/o1-11-row-of-levels.py", "function": "levels", "labels": ["fig:cjg-levels"], "sha256": "2ad8003c848b20cae5f44f20cc56efe85bf530e85c4eb611e347091bed159881", "kind": "graph", "sidecar": "e06d4d87898c7294f5f5ef733d23e4692fec7924ff0469916190bc0b181a8dc3", "alt": "Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 394 for four and 265 for eleven. A strip from 171 to 299 marks the light that eyes see. Only the last empty level lies in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,11 +174,11 @@
 <path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 168.24 -161.29 L 168.24 -52.76 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
 <path fill="#be123c" stroke-width="0.857" stroke="#be123c" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0, -0.996, -0.996, 0, 158.016, 57.126)"/>
 <path fill="none" stroke-width="2.192" stroke="#1f2328" stroke-miterlimit="10" d="M 223.83 -163.48 L 261.75 -163.48 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
-<path fill="none" stroke-width="2.192" stroke="#0f6868" stroke-miterlimit="10" d="M 223.83 -61.03 L 261.75 -61.03 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
+<path fill="none" stroke-width="2.192" stroke="#0f6868" stroke-miterlimit="10" d="M 223.83 -65.76 L 261.75 -65.76 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 239.82 -163.48 C 239.82 -162.13 238.72 -161.04 237.38 -161.04 C 236.03 -161.04 234.94 -162.13 234.94 -163.48 C 234.94 -164.82 236.03 -165.91 237.38 -165.91 C 238.72 -165.91 239.82 -164.82 239.82 -163.48 Z M 239.82 -163.48 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 250.64 -163.48 C 250.64 -162.13 249.55 -161.04 248.2 -161.04 C 246.86 -161.04 245.77 -162.13 245.77 -163.48 C 245.77 -164.82 246.86 -165.91 248.2 -165.91 C 249.55 -165.91 250.64 -164.82 250.64 -163.48 Z M 250.64 -163.48 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
-<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 254.98 -161.29 L 254.98 -65.46 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
-<path fill="#be123c" stroke-width="0.857" stroke="#be123c" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0, -0.996, -0.996, 0, 244.45, 69.78)"/>
+<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 254.98 -161.29 L 254.98 -70.19 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
+<path fill="#be123c" stroke-width="0.857" stroke="#be123c" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0, -0.996, -0.996, 0, 244.45, 74.498)"/>
 <path fill="none" stroke-width="2.192" stroke="#1f2328" stroke-miterlimit="10" d="M 310.57 -163.48 L 348.5 -163.48 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
 <path fill="none" stroke-width="2.192" stroke="#0f6868" stroke-miterlimit="10" d="M 310.57 -97.6 L 348.5 -97.6 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 326.56 -163.48 C 326.56 -162.13 325.46 -161.04 324.12 -161.04 C 322.77 -161.04 321.68 -162.13 321.68 -163.48 C 321.68 -164.82 322.77 -165.91 324.12 -165.91 C 325.46 -165.91 326.56 -164.82 326.56 -163.48 Z M 326.56 -163.48 " transform="matrix(0.996, 0, 0, -0.996, -9.626, 2.547)"/>
@@ -274,9 +274,9 @@
 <use xlink:href="#glyph-1-5" x="152.111" y="193.36"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-6" x="250.205" y="142.884"/>
-<use xlink:href="#glyph-1-1" x="254.36" y="142.884"/>
-<use xlink:href="#glyph-1-9" x="258.515" y="142.884"/>
+<use xlink:href="#glyph-1-9" x="250.205" y="142.884"/>
+<use xlink:href="#glyph-1-10" x="254.36" y="142.884"/>
+<use xlink:href="#glyph-1-6" x="258.515" y="142.884"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="211.278" y="181.158"/>
@@ -298,9 +298,9 @@
 <use xlink:href="#glyph-0-12" x="251.178" y="181.158"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-2" x="219.005" y="193.36"/>
-<use xlink:href="#glyph-1-10" x="223.159" y="193.36"/>
-<use xlink:href="#glyph-1-11" x="227.314" y="193.36"/>
+<use xlink:href="#glyph-1-9" x="219.005" y="193.36"/>
+<use xlink:href="#glyph-1-11" x="223.159" y="193.36"/>
+<use xlink:href="#glyph-1-6" x="227.314" y="193.36"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-4" x="233.702" y="193.36"/>

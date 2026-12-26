@@ -1,0 +1,11 @@
+step,goes_in,comes_out,standard_kJ_per_mol,page_cell_kJ_per_mol,runs_for_one_glucose
+1,glucose + ATP,glucose 6-phosphate + ADP,-16.7,-34,1
+2,glucose 6-phosphate,fructose 6-phosphate,1.67,-2.9,1
+3,fructose 6-phosphate + ATP,"fructose 1,6-bisphosphate + ADP",-14.2,-19,1
+4,"fructose 1,6-bisphosphate",dihydroxyacetone phosphate + glyceraldehyde 3-phosphate,23.9,-0.23,1
+5,dihydroxyacetone phosphate,glyceraldehyde 3-phosphate,7.56,2.4,1
+6,glyceraldehyde 3-phosphate + phosphate + NAD+,"1,3-bisphosphoglycerate + NADH",6.30,-1.29,2
+7,"1,3-bisphosphoglycerate + ADP",3-phosphoglycerate + ATP,-18.9,0.09,2
+8,3-phosphoglycerate,2-phosphoglycerate,4.4,0.83,2
+9,2-phosphoglycerate,phosphoenolpyruvate + water,1.8,1.1,2
+10,phosphoenolpyruvate + ADP,pyruvate + ATP,-31.7,-23.0,2

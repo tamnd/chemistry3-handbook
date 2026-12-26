@@ -1,0 +1,7 @@
+"current in mA": "dòng điện, mA"
+"time in s": "thời gian, s"
+"a steady voltage": "điện áp không đổi"
+"time in ms": "thời gian, ms"
+"a thousand waves": "một nghìn sóng"
+"in a second": "trong một giây"
+"Two graphs of the current against the time for a voltage of 0.1 volt. Above, a steady voltage: the current starts at 0.2 milliamperes and falls to almost nothing in 0.2 seconds. Below, a voltage that swings a thousand times in a second: the current swings between plus and minus 0.2 milliamperes and does not fade.": "Hai đồ thị của dòng điện theo thời gian với điện áp 0,1 vôn. Ở trên, điện áp không đổi: dòng điện bắt đầu ở 0,2 miliampe và giảm gần hết trong 0,2 giây. Ở dưới, điện áp dao động một nghìn lần mỗi giây: dòng điện dao động giữa cộng và trừ 0,2 miliampe và không tàn đi."

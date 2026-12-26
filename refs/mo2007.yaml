@@ -10,3 +10,5 @@ year: 2007
 doi: 10.1021/ar068073w
 open: false
 note: Only the abstract was read. The authors find in a computation that the crowding makes the largest part of the hill of ethane.
+uses:
+  O3/03: "The push as the main part of the hill of ethane; the abstract."

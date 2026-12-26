@@ -1,0 +1,59 @@
+# I2, chapter 13. How much of the platinum complex is closed, how much has one water, and how much of this water has lost an H+, against chloride and pH.
+# K1 = 5.3e-3 and pKa = 7.0 as in the section. The end of the matter is computed, not the time that it takes. The checks go another way, from the ratios of neighbours.
+inputs:
+  - key: u
+    label: {en: "Chloride in mmol/L, as a power of ten", vi: "Chloride, mmol/L, lũy thừa của mười"}
+    min: -1
+    max: 3
+    step: 0.1
+    start: 2
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 6
+    max: 8.5
+    step: 0.1
+    start: 7.4
+readout:
+  - key: cl
+    label: {en: "Chloride", vi: "Chloride"}
+    unit: "mmol/L"
+    digits: 1
+  - key: closed
+    label: {en: "Two chlorides, closed", vi: "Hai chloride, đóng"}
+    unit: "%"
+    digits: 0
+  - key: water
+    label: {en: "One water", vi: "Một nước"}
+    unit: "%"
+    digits: 0
+  - key: oh
+    label: {en: "The water has lost an H⁺", vi: "Nước đã mất một H⁺"}
+    unit: "%"
+    digits: 0
+say:
+  closed:
+    en: "Most of the platinum is closed. There is so much chloride that a place that opens is soon taken again."
+    vi: "Phần lớn platinum đang đóng. Chloride nhiều đến mức chỗ nào vừa mở ra thì sớm bị chiếm lại."
+  both:
+    en: "Closed and open forms stand side by side, and neither is rare."
+    vi: "Dạng đóng và dạng mở cùng có mặt, và không dạng nào hiếm."
+  open:
+    en: "Most of the platinum has lost a chloride. This is where it would end. To get there takes many hours."
+    vi: "Phần lớn platinum đã mất một chloride. Đây là trạng thái cuối. Để đến được đó cần nhiều giờ."
+checks:
+  - in: {u: 2, ph: 7.4}
+    out: {cl: 100.0, closed: 84.30779224267778, water: 4.468312988861922, oh: 11.22389476846029, say: closed}
+  - in: {u: 0.6, ph: 7.4}
+    out: {cl: 3.9810717055349722, closed: 17.619984987610202, water: 23.4574826433037, oh: 58.92253236908609, say: open}
+  - in: {u: -1, ph: 8.5}
+    out: {cl: 0.1, closed: 0.05780322897993222, water: 3.063571135936407, oh: 96.87862563508365, say: open}
+  - in: {u: 3, ph: 6}
+    out: {cl: 1000.0, closed: 99.42037918932623, water: 0.526928009703429, oh: 0.0526928009703429, say: closed}
+  - in: {u: 1, ph: 7}
+    out: {cl: 10.0, closed: 48.543689320388346, water: 25.728155339805824, oh: 25.728155339805824, say: both}
+  - in: {u: -1, ph: 6}
+    out: {cl: 0.1, closed: 1.6863406408094437, water: 89.3760539629005, oh: 8.937605396290051, say: open}
+  - in: {u: 3, ph: 8.5}
+    out: {cl: 1000.0, closed: 85.25870829201908, water: 0.4518711539477011, oh: 14.289420554033217, say: closed}
+  - in: {u: 0, ph: 7.4}
+    out: {cl: 1.0, closed: 5.098659549978673, water: 27.022895614886966, oh: 67.87844483513436, say: open}

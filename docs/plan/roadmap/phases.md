@@ -81,7 +81,7 @@ Total: 11 volumes, 6,773 pages.
 | 2 | Q1 Quantum Chemistry | 500 | 79 | P2, F1 |
 | 3 | I2 Coordination Chemistry | 440 | 58 | I1, F7 |
 | 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
-| 5 | P7 Electrochemistry | 420 | 42 | P3, P4 |
+| 5 | P7 Electrochemistry | 653 | 42 | P3, P4 |
 | 6 | P6 Statistical Thermodynamics | 420 | 37 | P3, Q1 |
 | 7 | M1 Polymer Chemistry | 440 | 35 | O2, P3, P4 |
 | 8 | P5 Molecular Spectroscopy | 440 | 33 | Q1, F7 |
@@ -93,7 +93,7 @@ Total: 11 volumes, 6,773 pages.
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
 | 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 6,617 pages.
+Total: 15 volumes, 6,850 pages.
 
 ### Phase 6: year 4
 
