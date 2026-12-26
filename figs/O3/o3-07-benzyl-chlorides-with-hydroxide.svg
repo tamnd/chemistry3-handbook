@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure o3-07-benzyl-chlorides-with-hydroxide from figs/O3/o3-07-benzyl-chlorides-with-hydroxide.py, function benzyl_hydroxide; fig:ham-benzyl-hydroxide -->
-<metadata id="m3-figure">{"name": "o3-07-benzyl-chlorides-with-hydroxide", "source": "figs/O3/o3-07-benzyl-chlorides-with-hydroxide.py", "function": "benzyl_hydroxide", "labels": ["fig:ham-benzyl-hydroxide"], "sha256": "95cbe0d034bb22b026389c4c6613f5bc17599cc612948c022f53a6d5d12fc31e", "kind": "graph", "alt": "A graph against sigma for seven benzyl chlorides with hydroxide. Para CH3 stands high at the left, at 0.27. The points fall to meta Br, the lowest, at 0.39 and minus 0.27, and rise again to para CN at 0.62 and 0.14. They lie on no straight line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-benzyl-chlorides-with-hydroxide", "source": "figs/O3/o3-07-benzyl-chlorides-with-hydroxide.py", "function": "benzyl_hydroxide", "labels": ["fig:ham-benzyl-hydroxide"], "sha256": "f75f4c869becc9d991303a72daecfd6749424aa24ed7d4658d2bdbdcfca95115", "kind": "graph", "alt": "A graph against sigma for seven benzyl chlorides with hydroxide. Para CH3 stands high at the left, at 0.27. The points fall to meta Br, the lowest, at 0.39 and minus 0.27, and rise again to para CN at 0.62 and 0.14. They lie on no straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

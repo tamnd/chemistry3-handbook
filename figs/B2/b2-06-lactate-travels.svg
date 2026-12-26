@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.61pt" height="193.4pt" viewBox="0 0 347.61 193.4">
 <!-- figure b2-06-lactate-travels from figs/B2/b2-06-travel.py, function travels; fig:fer-travels -->
-<metadata id="m3-figure">{"name": "b2-06-lactate-travels", "source": "figs/B2/b2-06-travel.py", "function": "travels", "labels": ["fig:fer-travels"], "sha256": "655ca6d547b4bb94fc2dc2e973228650b564b85e803ece765d53311f84065c9a", "kind": "drawing", "alt": "A band of blood in the middle. Above it on the left a muscle in a sprint gives lactate to the blood. Above on the right the heart takes lactate and oxygen and gives off carbon dioxide and water. Below, the liver takes lactate from the blood, and glucose goes back through the blood to the muscle."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-lactate-travels", "source": "figs/B2/b2-06-travel.py", "function": "travels", "labels": ["fig:fer-travels"], "sha256": "0fb379e042e97b0d37c48d7448bd3f66f63ddf9f579df0f2bbd75ff04538e7d3", "kind": "drawing", "alt": "A band of blood in the middle. Above it on the left a muscle in a sprint gives lactate to the blood. Above on the right the heart takes lactate and oxygen and gives off carbon dioxide and water. Below, the liver takes lactate from the blood, and glucose goes back through the blood to the muscle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

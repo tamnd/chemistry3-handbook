@@ -1,0 +1,12 @@
+key: mactutorfourier1997
+type: web
+authors: [J. J. O'Connor, E. F. Robertson]
+title: "Jean Baptiste Joseph Fourier"
+publisher: "MacTutor, University of St Andrews"
+year: 1997
+url: https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/
+accessed: 2026-12-26
+open: true
+note: "The paper on heat in solid bodies was read in Paris on 21 December 1807, met with doubts, won the prize for 1811, and came out as a book in 1822."
+uses:
+  T2/03: "The dates of the paper, the prize and the book."

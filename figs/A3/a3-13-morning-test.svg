@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure a3-13-morning-test from figs/A3/a3-13-machine.py, function morning; fig:vad-morning-test -->
-<metadata id="m3-figure">{"name": "a3-13-morning-test", "source": "figs/A3/a3-13-machine.py", "function": "morning", "labels": ["fig:vad-morning-test"], "sha256": "00ee427367ba3eab660972f6f791edee02c9ad5243f64f926a05edd502e613d5", "kind": "graph", "alt": "A peak of a chromatogram with its top at 3.40 minutes. An arrow at half of the height marks the width of 0.160 minutes. Near the foot, at a twentieth of the height, the width has two parts, a of 0.15 and b of 0.24 minutes. Four cards at the right say: time 3.40 minutes, plates 2,502, tail 1.3, areas of six injections."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-morning-test", "source": "figs/A3/a3-13-machine.py", "function": "morning", "labels": ["fig:vad-morning-test"], "sha256": "e6ff731e919b292f37791fb924479fec809dd6c0fa96647187846de1290788bc", "kind": "graph", "alt": "A peak of a chromatogram with its top at 3.40 minutes. An arrow at half of the height marks the width of 0.160 minutes. Near the foot, at a twentieth of the height, the width has two parts, a of 0.15 and b of 0.24 minutes. Four cards at the right say: time 3.40 minutes, plates 2,502, tail 1.3, areas of six injections."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-02-error-sign-decides from figs/B2/b2-02-true.py, function wrong; fig:fre-error-sign -->
-<metadata id="m3-figure">{"name": "b2-02-error-sign-decides", "source": "figs/B2/b2-02-true.py", "function": "wrong", "labels": ["fig:fre-error-sign"], "sha256": "ff3ebba549d9e15800502acf9a36624fd109566f77b7ebb25daf39cf3aa2787a", "kind": "graph", "alt": "Ten numbered points. To the right the standard value from minus 35 to 30, upward the real value from minus 40 to 10 kilojoules per mole. Two fields are shaded, left below and right above. Steps 1, 3 and 10 are full grey points inside them. Steps 2, 4 and 6 are full red points outside. Steps 5, 7, 8 and 9 are empty circles a little above zero."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-error-sign-decides", "source": "figs/B2/b2-02-true.py", "function": "wrong", "labels": ["fig:fre-error-sign"], "sha256": "1981badd1ffe2c830f4aaa35c32645ef130432a06e2752aef9860dd0eb60b402", "kind": "graph", "alt": "Ten numbered points. To the right the standard value from minus 35 to 30, upward the real value from minus 40 to 10 kilojoules per mole. Two fields are shaded, left below and right above. Steps 1, 3 and 10 are full grey points inside them. Steps 2, 4 and 6 are full red points outside. Steps 5, 7, 8 and 9 are empty circles a little above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

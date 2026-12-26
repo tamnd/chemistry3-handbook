@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-08-area-from-zero from figs/P6/p6-08-area-from-zero.py, function f; fig:qui-area -->
-<metadata id="m3-figure">{"name": "p6-08-area-from-zero", "source": "figs/P6/p6-08-area-from-zero.py", "function": "f", "labels": ["fig:qui-area"], "sha256": "b860cd69eca4ed1281ab0a554188d252588e05d9656a013419a9e3569040eece", "kind": "graph", "alt": "The heat of copper divided by the temperature, from 0 to 10 kelvin. A flat strip of the height 0.695 belongs to the electrons. Above it a field grows with the square and belongs to the atoms. Dots of measurements follow its edge."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-area-from-zero", "source": "figs/P6/p6-08-area-from-zero.py", "function": "f", "labels": ["fig:qui-area"], "sha256": "ae135faebcc411456ef75bcc8b5cea84bb769fde30a9d14c46b601e67f2a4b47", "kind": "graph", "alt": "The heat of copper divided by the temperature, from 0 to 10 kelvin. A flat strip of the height 0.695 belongs to the electrons. Above it a field grows with the square and belongs to the atoms. Dots of measurements follow its edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

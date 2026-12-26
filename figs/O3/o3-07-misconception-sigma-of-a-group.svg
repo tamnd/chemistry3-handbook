@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure o3-07-misconception-sigma-of-a-group from figs/O3/o3-07-misconception-sigma-of-a-group.py, function one_sigma; fig:ham-wrong-one-sigma -->
-<metadata id="m3-figure">{"name": "o3-07-misconception-sigma-of-a-group", "source": "figs/O3/o3-07-misconception-sigma-of-a-group.py", "function": "one_sigma", "labels": ["fig:ham-wrong-one-sigma"], "sha256": "f381914dde68d0bd682132a9821555d5c84edccc70f855764b63b90a7dd7d237", "kind": "graph", "alt": "Three bars for the methoxy group. From meta in the acid plus 0.12, to the right. From para in the acid minus 0.27, to the left. From para beside a plus minus 0.78, three times as far to the left."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-misconception-sigma-of-a-group", "source": "figs/O3/o3-07-misconception-sigma-of-a-group.py", "function": "one_sigma", "labels": ["fig:ham-wrong-one-sigma"], "sha256": "a3d4469b3d7bb24fd366f68bb67957dea595839e0d78985f04a855d715d9dd43", "kind": "graph", "alt": "Three bars for the methoxy group. From meta in the acid plus 0.12, to the right. From para in the acid minus 0.27, to the left. From para beside a plus minus 0.78, three times as far to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

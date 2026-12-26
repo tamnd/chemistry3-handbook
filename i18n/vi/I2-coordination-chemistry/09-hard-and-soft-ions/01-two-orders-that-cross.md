@@ -85,7 +85,7 @@ $$s = \log K_1(\ce{Cl}) - \log K_1(\ce{F})$$
 Nếu $s$ âm, kim loại giữ fluoride chặt hơn. Nếu $s$ dương, nó giữ chloride chặt hơn. Với sắt(III), bước ấy là $1{,}48 - 6{,}04 = -4{,}56$, còn với thuỷ ngân(II) là $7{,}30 - 1{,}57 = +5{,}73$.
 
 ::: figure fig:hsb-slope {fig=i2-09-slope-sorts-the-metals width=1}
-Mười hai ion kim loại trên một đường, xếp theo bước từ fluoride sang chloride. Bên trái số không, kim loại giữ fluoride chặt hơn, bên phải số không thì giữ chloride. Không chỗ trống nào trong hàng nói rằng "đến đây là hết một lớp".
+Mười hai ion kim loại trên một đường, xếp theo bước từ fluoride sang chloride. Bên trái số 0, kim loại giữ fluoride chặt hơn, bên phải số 0 thì giữ chloride. Không chỗ trống nào trong hàng nói rằng "đến đây là hết một lớp".
 :::
 
 Chúng đứng đó. Ở đầu bên trái là các ion có điện tích 3+. Ở đầu bên phải là bạc và thuỷ ngân, và gần đó có cadmium. Ở giữa, năm ion có điện tích 2+ đứng sát nhau, từ đồng đến kẽm. Cả năm giữ fluoride chặt hơn một chút, từ 8 đến 40 lần.

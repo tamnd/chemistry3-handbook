@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure o2-08-sheet-empty from figs/O2/o2-08-sheet-empty.py, function empty; fig:mic-sheet-empty -->
-<metadata id="m3-figure">{"name": "o2-08-sheet-empty", "source": "figs/O2/o2-08-sheet-empty.py", "function": "empty", "labels": ["fig:mic-sheet-empty"], "sha256": "8f25d347ef5f8e811c2e8eba4cfea47fda758442afd6e4e698dace51b5a64a22", "kind": "structure", "alt": "A sheet with 24 numbered places in three columns of eight. Each place has a start and a partner in its first line, and an arrow, a product and an empty yellow box in its second line. Left are the places 1 to 8, from aldehyde and water to hydride and ketone; in the middle 9 to 16, from a carbon-metal reagent to amide and water; right 17 to 24, from ketone and enol to diester, base and enone."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-sheet-empty", "source": "figs/O2/o2-08-sheet-empty.py", "function": "empty", "labels": ["fig:mic-sheet-empty"], "sha256": "9fbc4545015ce80e415b48b924ffc3c6cda44c3329d83bedcaf3144302ae44ab", "kind": "structure", "alt": "A sheet with 24 numbered places in three columns of eight. Each place has a start and a partner in its first line, and an arrow, a product and an empty yellow box in its second line. Left are the places 1 to 8, from aldehyde and water to hydride and ketone; in the middle 9 to 16, from a carbon-metal reagent to amide and water; right 17 to 24, from ketone and enol to diester, base and enone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: kampjut2022
+type: article
+authors: [Domen Kampjut, Leonid A. Sazanov]
+title: "Structure of respiratory complex I: An emerging blueprint for the mechanism"
+journal: Current Opinion in Structural Biology
+volume: 74
+pages: "102350"
+year: 2022
+doi: "10.1016/j.sbi.2022.102350"
+accessed: 2026-12-26
+open: true
+note: "A review. CC BY."
+uses:
+  B2/10: "Complex I: its parts, the potentials along the row of clusters, and four protons for one NADH."

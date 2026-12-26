@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-08-move-the-step from figs/P6/p6-08-move-the-step.py, function f; fig:qui-move-step -->
-<metadata id="m3-figure">{"name": "p6-08-move-the-step", "source": "figs/P6/p6-08-move-the-step.py", "function": "f", "labels": ["fig:qui-move-step"], "sha256": "1bae516c222d8477eff9996faff20851172a94d00411bfc992ffdd8aacf66e90", "kind": "graph", "alt": "The twelve heats of diamond with three computed curves. The step of 900 kelvin gives a curve that lies above the points, the one of 1800 kelvin a curve that lies below them. The one of 1300 kelvin goes through them."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-move-the-step", "source": "figs/P6/p6-08-move-the-step.py", "function": "f", "labels": ["fig:qui-move-step"], "sha256": "a1eeafe08cd860275a82785c1408ae3d1012ba781e96af5ed16787054303a400", "kind": "graph", "alt": "The twelve heats of diamond with three computed curves. The step of 900 kelvin gives a curve that lies above the points, the one of 1800 kelvin a curve that lies below them. The one of 1300 kelvin goes through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

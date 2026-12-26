@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.79pt" height="158.47pt" viewBox="0 0 294.79 158.47">
 <!-- figure a3-01-answer-open-box from figs/A3/a3-01-answer-open-box.py, function box; fig:ins-answer-open-box -->
-<metadata id="m3-figure">{"name": "a3-01-answer-open-box", "source": "figs/A3/a3-01-answer-open-box.py", "function": "box", "labels": ["fig:ins-answer-open-box"], "sha256": "e4237c210709f4afac492093c20c4c7c83598b17b054beaf1dcc4aaec433436d", "kind": "apparatus", "alt": "The same open box with names: the lamp is the source, the cup the sample, the diode the detector, and the screen gives the number. An arrow from the cup to the diode has the words: selector, only light that turns aside."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-answer-open-box", "source": "figs/A3/a3-01-answer-open-box.py", "function": "box", "labels": ["fig:ins-answer-open-box"], "sha256": "c2da8bf96f28fc7342badab6839338543cd76bf1d6254b1315e3b936044761bf", "kind": "apparatus", "alt": "The same open box with names: the lamp is the source, the cup the sample, the diode the detector, and the screen gives the number. An arrow from the cup to the diode has the words: selector, only light that turns aside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

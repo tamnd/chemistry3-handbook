@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="248.67pt" viewBox="0 0 371.64 248.67">
 <!-- figure e2-12-half-lives-on-iron from figs/E2/e2-12-graphs.py, function iron; fig:wst-iron-half-lives -->
-<metadata id="m3-figure">{"name": "e2-12-half-lives-on-iron", "source": "figs/E2/e2-12-graphs.py", "function": "iron", "labels": ["fig:wst-iron-half-lives"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Half-lives of thirteen solvents beside iron on a scale of powers of ten from 0.01 to 100 hours, sorted from fast to slow. The six fastest, with three or more halogen atoms on methane or ethane, are below 0.1 hours. Tetrachloroethene is at 0.28, trichloroethene at 0.67, trichloromethane at 1.49, 1,1-dichloroethene at 5.5, trans-1,2-dichloroethene at 6.4, vinyl chloride at 12.6 and cis-1,2-dichloroethene at 19.7."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-half-lives-on-iron", "source": "figs/E2/e2-12-graphs.py", "function": "iron", "labels": ["fig:wst-iron-half-lives"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Half-lives of thirteen solvents beside iron on a scale of powers of ten from 0.01 to 100 hours, sorted from fast to slow. The six fastest, with three or more halogen atoms on methane or ethane, are below 0.1 hours. Tetrachloroethene is at 0.28, trichloroethene at 0.67, trichloromethane at 1.49, 1,1-dichloroethene at 5.5, trans-1,2-dichloroethene at 6.4, vinyl chloride at 12.6 and cis-1,2-dichloroethene at 19.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,15 @@
+key: underwood1949
+type: article
+authors: [A. J. V. Underwood]
+title: "Fractional Distillation of Multicomponent Mixtures"
+journal: Industrial and Engineering Chemistry
+volume: 41
+issue: 12
+year: 1949
+pages: 2844-2847
+doi: 10.1021/ie50480a044
+url: https://doi.org/10.1021/ie50480a044
+open: false
+note: "Not opened. The name, the title, the year and the pages come from the record of the open index OpenAlex. Nothing else is taken from it."
+uses:
+  T2/09: "The name behind a formula for the least reflux of many substances."

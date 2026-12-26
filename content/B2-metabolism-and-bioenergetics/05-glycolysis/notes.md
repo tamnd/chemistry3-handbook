@@ -24,7 +24,7 @@ The numbers of the red cell are from tubes of long ago. If somebody asks how hig
 
 - *Amounts and standard values* of the red cell are from one page, and the page has them from a textbook that we have not read [@wikipediaglycolysis2026]. We computed the values in the cell again. They agree with the page within 0.2 kJ/mol.
 - *NAD⁺ to NADH* is not in the table of amounts. The page says that the ratio is about 1000, and we use this number.
-- *The other ruler* is the database eQuilibrator, at pH 7.0, pMg 3.0, 0.25 mol/L of ions and 25 °C [@beber2022]. For the whole path it gives −93.2 ± 4.8 kJ/mol. The steps added up give the same.
+- *The other ruler* is Table 4 of a paper of 2011, for pH 7, 37 °C, 0.18 mol/L of ions and 0.8 mmol/L of magnesium [@li2011]. The paper gives no doubt for a single value. For the whole path the steps add up to −88.45 kJ/mol.
 - **25 or 37 °C.** The standard values are for 25 °C. We put 37 °C into $RT$ and leave the standard values as they are. This is a small error beside the doubts of the amounts.
 - **Invented:** the sugars and the paths of the checks, the other cell of @exr:gly-another-cell, the cell of @exr:gly-closed-door, and the use of glucose in @exr:gly-all-red-cells.
 

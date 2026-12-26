@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.8pt" height="184.87pt" viewBox="0 0 368.8 184.87">
 <!-- figure m1-06-answer-loose-mass from figs/M1/m1-06-answer-loose-mass.py, function answer_loose_mass; fig:gel-answer-loose-mass -->
-<metadata id="m3-figure">{"name": "m1-06-answer-loose-mass", "source": "figs/M1/m1-06-answer-loose-mass.py", "function": "answer_loose_mass", "labels": ["fig:gel-answer-loose-mass"], "sha256": "2be2595ec1c206ac65320399d276cd29af15f077e8e5833cd4606d60a70b5aa8", "kind": "graph", "alt": "The curve of the loose share, with two dotted ways. From 20 percent the way goes to 0.63 on the lower axis, and from 2 percent it goes to 0.79."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-answer-loose-mass", "source": "figs/M1/m1-06-answer-loose-mass.py", "function": "answer_loose_mass", "labels": ["fig:gel-answer-loose-mass"], "sha256": "dd5193f292e97ea1ab8691b9828f36e1879f2b7499325d44334ae71632c7aa4a", "kind": "graph", "alt": "The curve of the loose share, with two dotted ways. From 20 percent the way goes to 0.63 on the lower axis, and from 2 percent it goes to 0.79."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

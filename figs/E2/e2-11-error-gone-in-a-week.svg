@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-11-error-gone-in-a-week from figs/E2/e2-11-story.py, function error; fig:pop-error -->
-<metadata id="m3-figure">{"name": "e2-11-error-gone-in-a-week", "source": "figs/E2/e2-11-story.py", "function": "error", "labels": ["fig:pop-error"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "drawing", "alt": "Left, struck out: a bag, an arrow with seven days, and an empty place. Right two rows for the same bag. In the sea: a bag, an arrow with three months, an empty place. In the soil: a bag, an arrow with 27 months, and the bag is still there."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-error-gone-in-a-week", "source": "figs/E2/e2-11-story.py", "function": "error", "labels": ["fig:pop-error"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "drawing", "alt": "Left, struck out: a bag, an arrow with seven days, and an empty place. Right two rows for the same bag. In the sea: a bag, an arrow with three months, an empty place. In the soil: a bag, an arrow with 27 months, and the bag is still there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

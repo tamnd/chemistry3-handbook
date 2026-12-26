@@ -1,0 +1,45 @@
+# T2, chapter 4. The drift factor ln((1 - y2)/(1 - y1))/(y1 - y2) for water under a room of 20 °C (figs/T2/_t2_04.py).
+# The vapour pressure is the equation of Wagner and Pruss, as in the figures. The still picture is figs/T2/t2-04-drift-factor.py.
+inputs:
+  - key: temp
+    label: {en: "Water in °C", vi: "Nhiệt độ của nước, °C"}
+    min: 20
+    max: 98
+    step: 1
+    start: 60
+  - key: moist
+    label: {en: "Moisture of the room in percent, at 20 °C", vi: "Độ ẩm của phòng, phần trăm, ở 20 °C"}
+    min: 0
+    max: 90
+    step: 10
+    start: 0
+readout:
+  - key: share
+    label: {en: "Share of the vapour at the water", vi: "Tỉ phần hơi sát mặt nước"}
+    digits: 3
+  - key: factor
+    label: {en: "Drift factor", vi: "Hệ số trôi"}
+    digits: 2
+say:
+  simple:
+    en: "The simple law is good here. The line is straight."
+    vi: "Ở đây định luật đơn giản là đủ. Đường này thẳng."
+  some:
+    en: "The stream of the gas helps the vapour. Near the water the line gets flatter."
+    vi: "Dòng khí giúp hơi đi lên. Gần mặt nước đường này thoải hơn."
+  much:
+    en: "Near the water there is hardly any air left. The stream carries most of the vapour."
+    vi: "Gần mặt nước hầu như không còn không khí. Dòng khí mang đi phần lớn hơi nước."
+checks:
+  - in: {temp: 60, moist: 0}
+    out: {share: 0.196865359207, factor: 1.11361850431, say: some}
+  - in: {temp: 20, moist: 0}
+    out: {share: 0.0230860472403, factor: 1.01172381276, say: simple}
+  - in: {temp: 20, moist: 90}
+    out: {share: 0.0230860472403, factor: 1.02242400675, say: simple}
+  - in: {temp: 80, moist: 50}
+    out: {share: 0.467957407029, factor: 1.35714734662, say: some}
+  - in: {temp: 95, moist: 0}
+    out: {share: 0.835025760254, factor: 2.15797646707, say: much}
+  - in: {temp: 98, moist: 90}
+    out: {share: 0.931559086376, factor: 2.92143365852, say: much}

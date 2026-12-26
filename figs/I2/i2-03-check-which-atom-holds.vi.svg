@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i2-03-check-which-atom-holds from figs/I2/i2-03-check-which-atom-holds.py, function check_which_atom_holds; fig:cis-check-atom -->
-<metadata id="m3-figure">{"name": "i2-03-check-which-atom-holds", "source": "figs/I2/i2-03-check-which-atom-holds.py", "function": "check_which_atom_holds", "labels": ["fig:cis-check-atom"], "sha256": "bce13e178c65e78b89fd02d84e88ee59c2bd42a2fb008f8ff6cb8226765907a5", "kind": "structure", "sidecar": "44242b05344a42b95464525d4623e1d6b16d5db9ee868346fd4364022411394a", "alt": "Two ions. In both three grey balls without letters stand for the nitrite. On the left the ball next to cobalt is 193 from it, and two other balls are 123 from this ball. On the right the ball next to cobalt is 191 from it, the next one follows after 129, and the last after 120."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-which-atom-holds", "source": "figs/I2/i2-03-check-which-atom-holds.py", "function": "check_which_atom_holds", "labels": ["fig:cis-check-atom"], "sha256": "d901ca84dafa5cf9852aedc51e464eae6407febe32363a220008bfc87093df40", "kind": "structure", "sidecar": "44242b05344a42b95464525d4623e1d6b16d5db9ee868346fd4364022411394a", "alt": "Two ions. In both three grey balls without letters stand for the nitrite. On the left the ball next to cobalt is 193 from it, and two other balls are 123 from this ball. On the right the ball next to cobalt is 191 from it, the next one follows after 129, and the last after 120."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

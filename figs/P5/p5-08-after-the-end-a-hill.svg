@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.77pt" height="218.74pt" viewBox="0 0 374.77 218.74">
 <!-- figure p5-08-after-the-end-a-hill from figs/P5/p5-08-after-the-end-a-hill.py, function draw; fig:fcp-after-the-end -->
-<metadata id="m3-figure">{"name": "p5-08-after-the-end-a-hill", "source": "figs/P5/p5-08-after-the-end-a-hill.py", "function": "draw", "labels": ["fig:fcp-after-the-end"], "sha256": "89f01509edc6becaf0f4aa679b956519a0c4b6f53b433b01e49e6e176656de96", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 520 to 480 nanometres. On the left are teeth that get closer and smaller until they are gone near 505 nanometres. A dashed line at 498.9 nanometres marks the end of the ladder. To its right the curve goes on without steps and falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-after-the-end-a-hill", "source": "figs/P5/p5-08-after-the-end-a-hill.py", "function": "draw", "labels": ["fig:fcp-after-the-end"], "sha256": "1f9a49c6f9f1a69cf9a0a1d5eb64fdab1827b073c175be9a06c3f2f417155306", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 520 to 480 nanometres. On the left are teeth that get closer and smaller until they are gone near 505 nanometres. A dashed line at 498.9 nanometres marks the end of the ladder. To its right the curve goes on without steps and falls slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-07-milestone-line from figs/O3/o3-07-milestone-line.py, function milestone_line; fig:ham-milestone-line -->
-<metadata id="m3-figure">{"name": "o3-07-milestone-line", "source": "figs/O3/o3-07-milestone-line.py", "function": "milestone_line", "labels": ["fig:ham-milestone-line"], "sha256": "d939efa26036ada613448d2baf07229be594dc444b9633667adc4e04c498d0e8", "kind": "graph", "alt": "The nine esters against sigma with the line of the slope 2.48. Rings mark para F, above the line, and meta Cl, below it. An open point far to the left at minus 0.66 and minus 1.53 is the amino ester, close to the line drawn on."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-milestone-line", "source": "figs/O3/o3-07-milestone-line.py", "function": "milestone_line", "labels": ["fig:ham-milestone-line"], "sha256": "2d52a81ed85fa4e234d00ed7cc46fa4b2780e46408cbcda1aa5efdd73260fe69", "kind": "graph", "alt": "The nine esters against sigma with the line of the slope 2.48. Rings mark para F, above the line, and meta Cl, below it. An open point far to the left at minus 0.66 and minus 1.53 is the amino ester, close to the line drawn on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

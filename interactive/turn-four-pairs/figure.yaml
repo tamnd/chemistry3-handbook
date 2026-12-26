@@ -1,0 +1,50 @@
+# B3, chapter 2. The plates have the mean measures of the helix, 3.32 angstroms and 34.3 degrees; their outline is the hull of the flat atoms of A with T and of G with C.
+# The phosphates sit 9 angstroms from the axis. The still picture is figs/B3/b3-02-a-stack-of-plates.py, made by the same rules in figs/B3/_b3_02.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 14
+  - key: show
+    label: {en: "Show: 0 all, 1 only the plates", vi: "Hiện: 0 tất cả, 1 chỉ các tấm"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the axis", vi: "Góc giữa hướng nhìn và trục"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "From the side you look at the edges. Each plate lies on the next one, and there is no gap between them."
+    vi: "Nhìn từ bên, bạn thấy các mép. Tấm này nằm trên tấm kia, và giữa chúng không có khe hở."
+  plates:
+    en: "Only the plates. They hold on to each other with their faces, and each one is turned by 34 degrees against the last."
+    vi: "Chỉ có các tấm. Chúng giữ nhau bằng mặt phẳng, và mỗi tấm xoay 34 độ so với tấm trước."
+  between:
+    en: "Now you see a face and the edges. The hydrogen bonds lie inside the plate, and the faces touch the neighbours."
+    vi: "Giờ bạn thấy một mặt và các mép. Liên kết hydrogen nằm trong tấm, còn các mặt chạm vào tấm bên cạnh."
+  above:
+    en: "Along the axis the four plates make a fan. From the first to the last the turn is 103 degrees."
+    vi: "Nhìn dọc theo trục, bốn tấm xòe ra như chiếc quạt. Từ tấm đầu đến tấm cuối là 103 độ."
+# The angle is 90 minus the size of the tilt; done again by hand.
+checks:
+  - in: {turn: 20, tilt: 14, show: 0}
+    out: {along: 76.0, say: side}
+  - in: {turn: -60, tilt: 0, show: 1}
+    out: {along: 90.0, say: plates}
+  - in: {turn: 20, tilt: 40, show: 0}
+    out: {along: 50.0, say: between}
+  - in: {turn: 90, tilt: -90, show: 1}
+    out: {along: 0.0, say: above}

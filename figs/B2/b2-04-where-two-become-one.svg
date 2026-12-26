@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-04-where-two-become-one from figs/B2/b2-04-where-two-become-one.py, function draw; fig:nad-two-become-one -->
-<metadata id="m3-figure">{"name": "b2-04-where-two-become-one", "source": "figs/B2/b2-04-where-two-become-one.py", "function": "draw", "labels": ["fig:nad-two-become-one"], "sha256": "3171ec7ec33a51f23606ec27ecf9688b797f95011d556168362520765e69d6a7", "kind": "drawing", "alt": "From left to right. A round tray NADH with two blue dots gives both at once to a square tray, the flavin. From there a row of seven diamonds leads on, the clusters. One dot is on the third diamond and one still on the flavin, and thin arrows go from diamond to diamond. At the end is the next carrier."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-where-two-become-one", "source": "figs/B2/b2-04-where-two-become-one.py", "function": "draw", "labels": ["fig:nad-two-become-one"], "sha256": "b3d7ef5a7bd111a734852f5b404c8233e3aebc62aef69a53cd2487c44e533084", "kind": "drawing", "alt": "From left to right. A round tray NADH with two blue dots gives both at once to a square tray, the flavin. From there a row of seven diamonds leads on, the clusters. One dot is on the third diamond and one still on the flavin, and thin arrows go from diamond to diamond. At the end is the next carrier."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

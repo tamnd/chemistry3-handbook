@@ -1,0 +1,21 @@
+# Citation
+
+- Computed for Chemistry 3.0 in December 2026 with PySCF and geomeTRIC on a computer with free programs.
+
+## How it was computed
+
+Second-order perturbation theory (MP2) with frozen inner shells, on closed shells, for one molecule in a vacuum. The basis is def2-SVP; the bridged ion was computed once more with the larger basis def2-TZVP. The first places came from a simple force field with a *classical* ion, and the computer found the bridge by itself. For `scan.csv` the distance C2-C6 was held at seven values and everything else was free. The energies are those of the electrons, without the energy of the vibrations.
+
+## Files
+
+| File | What it holds |
+| --- | --- |
+| `extract/places.csv` | the places of all atoms in Å; atoms 1 to 7 are C1 to C7, and in `methyl` atom 8 is the carbon atom of the methyl group |
+| `extract/distances.csv` | five distances between carbon atoms in Å |
+| `extract/scan.csv` | the energy above the bridged ion while C2-C6 is held |
+
+`bridged` is the 2-norbornyl cation, `methyl` the ion with a methyl group on C2, `norbornane` the molecule without a charge, and `held-250` the ion with C2-C6 held at 2.50 Å.
+
+## Uncertainty
+
+The larger basis changes the distances of the bridge by 0.011 Å or less (1.818 to 1.829 Å, and 1.399 to 1.394 Å). We did not compute the vibrations. The scan shows no second valley, and its last value, 52 kJ/mol at 2.50 Å, is of the size of the 59 kJ/mol that `schreiner1997` gives for the classical ion with a better method. An energy of MP2 is good to about 10 kJ/mol here, and this is our estimate. The measured distances of the crystal of 2013 stand in a paper that we could not open.

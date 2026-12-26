@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure e2-11-label-with-four-questions from figs/E2/e2-11-story.py, function label; fig:pop-label -->
-<metadata id="m3-figure">{"name": "e2-11-label-with-four-questions", "source": "figs/E2/e2-11-story.py", "function": "label", "labels": ["fig:pop-label"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "drawing", "alt": "Two invented labels. The left one says only: 100 percent biodegradable, friendly to nature. The right one says: Where, in an industrial composting plant. How warm, at 58 degrees Celsius. How long, within 12 weeks. How far, 90 percent of the carbon becomes carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-label-with-four-questions", "source": "figs/E2/e2-11-story.py", "function": "label", "labels": ["fig:pop-label"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "drawing", "alt": "Two invented labels. The left one says only: 100 percent biodegradable, friendly to nature. The right one says: Where, in an industrial composting plant. How warm, at 58 degrees Celsius. How long, within 12 weeks. How far, 90 percent of the carbon becomes carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

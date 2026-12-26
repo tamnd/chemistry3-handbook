@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-02-check-which-noise from figs/A3/a3-02-things.py, function which; fig:noi-check-which -->
-<metadata id="m3-figure">{"name": "a3-02-check-which-noise", "source": "figs/A3/a3-02-things.py", "function": "which", "labels": ["fig:noi-check-which"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "graph", "alt": "Four records, A to D. A is a regular wave with eight equal hills. B falls steadily from high to low. C is a dense fur around one level. D swells and sinks slowly without a rule."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-check-which-noise", "source": "figs/A3/a3-02-things.py", "function": "which", "labels": ["fig:noi-check-which"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "graph", "alt": "Four records, A to D. A is a regular wave with eight equal hills. B falls steadily from high to low. C is a dense fur around one level. D swells and sinks slowly without a rule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

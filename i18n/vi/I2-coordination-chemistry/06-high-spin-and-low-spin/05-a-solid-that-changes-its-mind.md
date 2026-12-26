@@ -82,7 +82,7 @@ Hai phía của bản tính toán cho $\ce{[Fe(\text{Mebik})2(NCS)2]}$, trong đ
 ::: example ex:spn-half-and-half (Khi hai bên bằng nhau)
 *Câu hỏi.* Với chất rắn trong @fig:spn-why-warm, nhiệt của biến đổi là 22,2 kJ/mol và entropy là 85,3 J/(K mol). Ở nhiệt độ nào thì một nửa số ion có spin cao?
 
-*Ý chính.* Khi năng lượng Gibbs của biến đổi bằng không thì không bên nào thắng. Lúc đó $T = \Delta H / \Delta S$.
+*Ý chính.* Khi năng lượng Gibbs của biến đổi bằng 0 thì không bên nào thắng. Lúc đó $T = \Delta H / \Delta S$.
 
 *Tính.* $22\,200 / 85{,}3 = 260$ K.
 

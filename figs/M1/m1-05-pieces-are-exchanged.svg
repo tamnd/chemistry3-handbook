@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure m1-05-pieces-are-exchanged from figs/M1/m1-05-pieces-are-exchanged.py, function swap; fig:flr-pieces-are-exchanged -->
-<metadata id="m3-figure">{"name": "m1-05-pieces-are-exchanged", "source": "figs/M1/m1-05-pieces-are-exchanged.py", "function": "swap", "labels": ["fig:flr-pieces-are-exchanged"], "sha256": "9075383afd76d9450176f8bb4a2ca97a07a000f6aca8ff28906d182b4bb0035f", "kind": "particles", "alt": "Top: a chain of ten strokes in one colour, and below it a chain of five strokes in another colour with an open end. An arrow goes from the open end to the link after the fourth stroke of the long chain. Bottom: a chain of four strokes with an open end, and a chain of eleven strokes, five in the second colour and six in the first one."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-pieces-are-exchanged", "source": "figs/M1/m1-05-pieces-are-exchanged.py", "function": "swap", "labels": ["fig:flr-pieces-are-exchanged"], "sha256": "21f6580b3c9d0b530303ddb5c749a4141db6d8e6785553e299966f0cda8f6cdd", "kind": "particles", "alt": "Top: a chain of ten strokes in one colour, and below it a chain of five strokes in another colour with an open end. An arrow goes from the open end to the link after the fourth stroke of the long chain. Bottom: a chain of four strokes with an open end, and a chain of eleven strokes, five in the second colour and six in the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

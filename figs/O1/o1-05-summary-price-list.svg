@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o1-05-summary-price-list from figs/O1/o1-05-summary-price-list.py, function price_list; fig:trn-summary -->
-<metadata id="m3-figure">{"name": "o1-05-summary-price-list", "source": "figs/O1/o1-05-summary-price-list.py", "function": "price_list", "labels": ["fig:trn-summary"], "sha256": "24d0b74cc1df647920e5b172dc77d4797039c26b929b6a9577df028cabc4aaf6", "kind": "drawing", "alt": "Lying bars of nine prices in kilojoules per mole: gauche pair 3.8, H hides H 4.2, CH3 hides H 5.9, upright CH3 7.3, CH3 hides CH3 10.7, eclipsed ethane 12.5, upright tert-butyl 20.5, twist form 21, hill of the flip 43."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-summary-price-list", "source": "figs/O1/o1-05-summary-price-list.py", "function": "price_list", "labels": ["fig:trn-summary"], "sha256": "3e69deffdd87be6660447015c1b7cb7bf2e8f9fd48ec23eba47b48a99e7c35a7", "kind": "drawing", "alt": "Lying bars of nine prices in kilojoules per mole: gauche pair 3.8, H hides H 4.2, CH3 hides H 5.9, upright CH3 7.3, CH3 hides CH3 10.7, eclipsed ethane 12.5, upright tert-butyl 20.5, twist form 21, hill of the flip 43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

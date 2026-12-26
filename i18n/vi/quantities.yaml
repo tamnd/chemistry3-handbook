@@ -901,6 +901,7 @@ share of monomer 1 in the chain that forms now: tỉ lệ monomer 1 trong đoạ
 chance of the hand that the catalyst prefers: xác suất một đơn vị có chiều mà chất xúc tác ưu tiên
 glass transition temperature: nhiệt độ chuyển thuỷ tinh
 melting temperature of the crystals in a polymer: nhiệt độ nóng chảy của các tinh thể trong polymer
+mean number of cuts for each chain: số lần cắt trung bình trên một mạch
 
 # B2 Metabolism and Bioenergetics
 
@@ -1095,6 +1096,14 @@ exponent of the cost of a size: số mũ của chi phí theo cỡ
 good gas lost with the purge for each mole of argon: lượng khí tốt mất theo dòng xả cho mỗi mol argon
 price of pumping divided by the price of gas: giá bơm chia cho giá khí
 sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mol khí
+# T2 Chapter 11
+
+resistance of a filter cloth: trở lực của vải lọc
+solid that each cubic metre of filtrate leaves on the cloth: lượng chất rắn mà mỗi mét khối nước lọc để lại trên vải
+water that leaves one square metre of a drying solid in a time: lượng nước rời một mét vuông chất rắn đang khô trong một đơn vị thời gian
+drying speed while the surface is wet: tốc độ sấy khi bề mặt còn ướt
+water content at which the drying slows down: độ ẩm mà từ đó sự sấy chậm lại
+water content that a solid keeps in the air: độ ẩm mà chất rắn giữ lại trong không khí
 number of a substance in a sum: số thứ tự của một chất trong một tổng
 share of a substance in a stream: phần của một chất trong một dòng
 factor from one round to the next: hệ số từ vòng này sang vòng sau
@@ -1109,6 +1118,7 @@ height of a tank divided by its diameter: chiều cao của bồn chia cho đư�
 
 energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
 energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+
 
 # B3 Molecular Biology for Chemists
 
@@ -1144,6 +1154,45 @@ share of the harmful substances that a test finds: tỉ lệ chất có hại m�
 share of the harmless substances that a test clears: tỉ lệ chất không có hại mà phép thử loại ra đúng
 mass of a substance that leaves: khối lượng của một chất thoát ra
 factor of a substance for one kind of harm: hệ số của một chất đối với một loại tác hại
-impact on the climate as a mass of carbon dioxide: tác động đến khí hậu tính bằng khối lượng cacbon đioxit
+impact on the climate as a mass of carbon dioxide: tác động đến khí hậu tính bằng khối lượng carbon dioxide
 number of uses: số lần sử dụng
 break-even number of uses: số lần dùng hoà vốn
+
+# E3 Food Chemistry
+water activity: hoạt độ nước
+vapour pressure of pure water: áp suất hơi của nước tinh khiết
+mole fraction of water: phần mol của nước
+constant of Norrish: hằng số Norrish
+water in the first layer: lượng nước trong lớp đầu tiên
+first constant of the GAB curve: hằng số thứ nhất của đường GAB
+second constant of the GAB curve: hằng số thứ hai của đường GAB
+factor for 10 °C: hệ số nhiệt cho 10 °C
+lag time: thời gian trễ
+rate of the start of radicals: tốc độ sinh gốc tự do mới
+odour threshold: ngưỡng mùi
+interface tension: sức căng mặt phân cách
+volume share of the drops: phần thể tích của các giọt
+number of living microbes: số vi sinh vật còn sống
+decimal reduction time: thời gian giảm mười lần
+z value: giá trị z
+F value: giá trị F
+relative risk: nguy cơ tương đối
+
+# T4 Industrial Chemistry
+conversion of the whole plant: độ chuyển hoá của cả nhà máy
+energy for each tonne of product: năng lượng cho mỗi tấn sản phẩm
+carbon dioxide for each tonne of product: carbon dioxide cho mỗi tấn sản phẩm
+standard pressure: áp suất chuẩn
+standard reaction enthalpy: enthalpy phản ứng chuẩn
+standard reaction entropy: entropi phản ứng chuẩn
+turning temperature: nhiệt độ đổi chiều
+steam to carbon ratio: tỉ số hơi nước trên carbon
+adiabatic temperature rise: độ tăng nhiệt độ đoạn nhiệt
+lower heating value: nhiệt trị thấp
+rate forward: tốc độ phản ứng thuận
+rate back: tốc độ phản ứng nghịch
+temperature of the highest rate: nhiệt độ cho tốc độ lớn nhất
+purged share: phần khí xả bỏ
+cell voltage: điện áp của bình điện phân
+contact time: thời gian lưu trong ống nóng
+propene to ethene ratio: tỉ số propen trên eten

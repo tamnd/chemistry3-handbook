@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-08-neighbours-shake-together from figs/P6/p6-08-neighbours-shake-together.py, function f; fig:qui-together -->
-<metadata id="m3-figure">{"name": "p6-08-neighbours-shake-together", "source": "figs/P6/p6-08-neighbours-shake-together.py", "function": "f", "labels": ["fig:qui-together"], "sha256": "b62146e74f1530972da4f6c42d35dc5eb2dbae91a78b5ad254c01f825e2469a9", "kind": "drawing", "alt": "Two rows of ten balls and eleven springs between two walls. Above, all balls have moved to the right, and the springs between them have nearly their old length. Below, neighbours have moved in opposite ways, and long and short springs follow each other."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-neighbours-shake-together", "source": "figs/P6/p6-08-neighbours-shake-together.py", "function": "f", "labels": ["fig:qui-together"], "sha256": "b35e3d17530660c64a5184083bde64c4204179173cf7407f792c33f582f9e113", "kind": "drawing", "alt": "Two rows of ten balls and eleven springs between two walls. Above, all balls have moved to the right, and the springs between them have nearly their old length. Below, neighbours have moved in opposite ways, and long and short springs follow each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

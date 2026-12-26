@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-12-ceilings-of-ring-polymers from figs/M1/m1-12-ceilings-of-ring-polymers.py, function f; fig:rop-ceilings -->
-<metadata id="m3-figure">{"name": "m1-12-ceilings-of-ring-polymers", "source": "figs/M1/m1-12-ceilings-of-ring-polymers.py", "function": "f", "labels": ["fig:rop-ceilings"], "sha256": "9bf609ba70d3aed64ffce5a3d37c87afb4581b4c623d2e63ac90e2e747fb8c00", "kind": "graph", "alt": "Bars on a scale from 0 to 700 degrees Celsius. Relatives of cyclopentene from 50 to 100. Cyclooctene with a fused ring of four 335, with a fused ring of five 614, with a ring of five that has two oxygen atoms 646, the same with one methyl group 675, with two methyl groups 376."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ceilings-of-ring-polymers", "source": "figs/M1/m1-12-ceilings-of-ring-polymers.py", "function": "f", "labels": ["fig:rop-ceilings"], "sha256": "38531fdec46c714a19ca45ed75b623baad8019c0940a576df574b3f53fbb693f", "kind": "graph", "alt": "Bars on a scale from 0 to 700 degrees Celsius. Relatives of cyclopentene from 50 to 100. Cyclooctene with a fused ring of four 335, with a fused ring of five 614, with a ring of five that has two oxygen atoms 646, the same with one methyl group 675, with two methyl groups 376."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

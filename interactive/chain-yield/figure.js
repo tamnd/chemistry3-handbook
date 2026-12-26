@@ -28,13 +28,13 @@ chbFigure("chain-yield", (function () {
         out.push('<circle r="6.6" cx="' + (28 + 18.5 * (k % 10)) + '" cy="' + (36 + 18.5 * Math.floor(k / 10)) + '" stroke-width="1.3" ' +
           (k < n ? 'fill="' + TEAL + '" fill-opacity="0.75" ' + ink("stroke", TEAL) : 'fill="none" ' + ink("stroke", BROWN)) + "/>");
       }
-      out.push(text("lab", 111, 232, vi ? t.num(n, 0) + " trên 100 chuỗi còn tốt" : t.num(n, 0) + " of 100 chains are good"));
-      out.push(text("num", 111, 250, vi ? "mỗi chấm là một chuỗi" : "one dot is one chain"));
+      out.push(text("lab", 111, 232, vi ? t.num(n, 0) + " trên 100 mạch còn tốt" : t.num(n, 0) + " of 100 chains are good"));
+      out.push(text("num", 111, 250, vi ? "mỗi chấm là một mạch" : "one dot is one chain"));
       [0, 50, 100].forEach(function (s) {
         out.push(line("grid", X, py(s), X + WIDE, py(s)), text("num", X - 6, py(s) + 4, t.num(s, 0), "end"), line("axis", px(s), Y, px(s), Y + 4), text("num", px(s), Y + 17, t.num(s, 0)));
       });
       out.push(line("axis", X, Y, X + WIDE, Y), line("axis", X, Y, X, py(104)));
-      out.push(text("lab", X + WIDE / 2, Y + 36, vi ? "số bước" : "number of steps"), text("lab", X - 24, 22, vi ? "% chuỗi tốt" : "% good chains", "start"));
+      out.push(text("lab", X + WIDE / 2, Y + 36, vi ? "số bước" : "number of steps"), text("lab", X - 24, 22, vi ? "% mạch tốt" : "% good chains", "start"));
       for (k = 0; k <= 100; k++) path.push(t.f2(px(k)) + "," + t.f2(py(good(v.y, k))));
       out.push('<polyline fill="none" stroke-width="2.4" ' + ink("stroke", TEAL) + ' points="' + path.join(" ") + '"/>');
       out.push(bar(px(v.n), Y, px(v.n), py(m.good), BROWN, 1, ' stroke-dasharray="3 3"'), bar(X, py(m.good), px(v.n), py(m.good), BROWN, 1, ' stroke-dasharray="3 3"'));

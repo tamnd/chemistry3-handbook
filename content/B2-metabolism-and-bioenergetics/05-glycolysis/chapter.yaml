@@ -36,4 +36,4 @@ figures:
   - b2-05-summary-ten-steps
 sims: []
 data: [red-cell-steps]
-sources: [beber2022, greinert2021, uhl2021, wikipediaaldolase2026, wikipediaenolase2026, wikipediafructolysis2026, wikipediagapdh2026, wikipediaglycerol3phosphate2026, wikipediaglycogenolysis2026, wikipediaglycolysis2026, wikipediaredbloodcell2026, wikipediatim2026, wolfson2014]
+sources: [greinert2021, li2011, uhl2021, wikipediaaldolase2026, wikipediaenolase2026, wikipediafructolysis2026, wikipediagapdh2026, wikipediaglycerol3phosphate2026, wikipediaglycogenolysis2026, wikipediaglycolysis2026, wikipediaredbloodcell2026, wikipediatim2026, wolfson2014]

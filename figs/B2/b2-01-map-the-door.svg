@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="248.47pt" viewBox="0 0 377.11 248.47">
 <!-- figure b2-01-map-the-door from figs/B2/b2-01-lab.py, function door; fig:nut-map -->
-<metadata id="m3-figure">{"name": "b2-01-map-the-door", "source": "figs/B2/b2-01-lab.py", "function": "door", "labels": ["fig:nut-map"], "sha256": "5a80397452cdca12f6c2d623682433020ad7e46c96f607e753e014495bbf0e0b", "kind": "drawing", "alt": "The map of this volume with all its streets in grey: protein, sugar and fat on the left and on top, the circle and the chain in the mitochondrion, the leaf on the left. Only the boxes of protein, sugar and fat have colour."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-map-the-door", "source": "figs/B2/b2-01-lab.py", "function": "door", "labels": ["fig:nut-map"], "sha256": "a322440f2c3037bd7676bba742f154d31e783f68ed3eef9cc325aa15e7ff0cb9", "kind": "drawing", "alt": "The map of this volume with all its streets in grey: protein, sugar and fat on the left and on top, the circle and the chain in the mitochondrion, the leaf on the left. Only the boxes of protein, sugar and fat have colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

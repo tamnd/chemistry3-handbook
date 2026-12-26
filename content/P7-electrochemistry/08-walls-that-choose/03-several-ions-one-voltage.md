@@ -55,10 +55,14 @@ and that of a minus ion with one charge
 $$ J = P\,u\,\frac{c^\mathrm{in}\,\mathrm{e}^{-u} - c^\mathrm{out}}{1 - \mathrm{e}^{-u}}. $$ {#eq:wal-flux-minus}
 You need not know them by heart. Test them in place of that. For $u \to 0$ the fraction $u/(1-\mathrm{e}^{-u})$ goes to 1, and @eq:wal-permeability is back. And the flux of a plus ion is zero when $\mathrm{e}^{u} = c^\mathrm{out}/c^\mathrm{in}$, which is @eq:pot-balance-voltage. Both ends are right. @exr:wal-flux-in-a-field derives what lies between.
 
-::: law law:wal-goldman (The equation of Goldman) {lean="none: a model with a constant field and independent ions"}
+::: law law:wal-goldman (The equation of Goldman)
 A wall lets $\ce{K+}$, $\ce{Na+}$ and $\ce{Cl-}$ through with the permeabilities $P_{\ce{K}}$, $P_{\ce{Na}}$ and $P_{\ce{Cl}}$. No net current crosses it. Then
 $$ \Delta\varphi = \frac{RT}{F}\ln\frac{P_{\ce{K}}c_{\ce{K}}^\mathrm{out} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{out} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{in}}{P_{\ce{K}}c_{\ce{K}}^\mathrm{in} + P_{\ce{Na}}c_{\ce{Na}}^\mathrm{in} + P_{\ce{Cl}}c_{\ce{Cl}}^\mathrm{out}}. $$ {#eq:wal-goldman}
 It holds for ions with one charge that do not disturb each other, in a wall with a constant field.
+:::
+
+::: lean law:wal-goldman
+**A computer checked this.** Lean put the three fluxes of a constant field into the sum. The sum is zero at the voltage of @eq:wal-goldman and at no other voltage. It also checked that with two plus ions and no chloride this voltage lies between the two balance voltages. The fluxes went in as they are. They belong to a model of the wall that nobody has seen from the inside.
 :::
 
 ::: derivation der:wal-goldman (From the fluxes to the equation) {lean="none: algebra on the fluxes of the model"}

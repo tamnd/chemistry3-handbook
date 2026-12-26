@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.03pt" height="144.07pt" viewBox="0 0 344.03 144.07">
 <!-- figure b2-05-check-the-cut from figs/B2/b2-05-chains.py, function check_cut; fig:gly-check-the-cut -->
-<metadata id="m3-figure">{"name": "b2-05-check-the-cut", "source": "figs/B2/b2-05-chains.py", "function": "check_cut", "labels": ["fig:gly-check-the-cut"], "sha256": "800101124524e7e2e39b78fe67210ddb874a643e3370aec4035ed068889db561", "kind": "structure", "alt": "A chain of seven carbon atoms with the numbers 1 to 7. The C=O is on carbon 2. Carbon 1 and carbons 3 to 7 carry an OH."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-check-the-cut", "source": "figs/B2/b2-05-chains.py", "function": "check_cut", "labels": ["fig:gly-check-the-cut"], "sha256": "14a80c24c7a8b3ef4ccb938fe3c722e6d07e95228d6e1ea9c7fa14d0e033f7dd", "kind": "structure", "alt": "A chain of seven carbon atoms with the numbers 1 to 7. The C=O is on carbon 2. Carbon 1 and carbons 3 to 7 carry an OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

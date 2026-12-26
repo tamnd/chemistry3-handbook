@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure a3-01-what-goes-into-a-blank from figs/A3/a3-01-what-goes-into-a-blank.py, function blank; fig:ins-into-blank -->
-<metadata id="m3-figure">{"name": "a3-01-what-goes-into-a-blank", "source": "figs/A3/a3-01-what-goes-into-a-blank.py", "function": "blank", "labels": ["fig:ins-into-blank"], "sha256": "833697fa9b3c42ed75df0b306daef37d7e1932f73191e16398f7cfff21102418", "kind": "drawing", "alt": "Two cups with the same water. The left one is the sample: it holds full blue dots, the substance, and squares, the salt. The right one is the blank: it holds the same squares and no dots. A list between them: the same cup, the same water, the same salt, the same steps have a tick; the substance has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-what-goes-into-a-blank", "source": "figs/A3/a3-01-what-goes-into-a-blank.py", "function": "blank", "labels": ["fig:ins-into-blank"], "sha256": "2ed381720d4847445f507eb1498d100423935b377f6e0638c2b9bd776ee516b7", "kind": "drawing", "alt": "Two cups with the same water. The left one is the sample: it holds full blue dots, the substance, and squares, the salt. The right one is the blank: it holds the same squares and no dots. A list between them: the same cup, the same water, the same salt, the same steps have a tick; the substance has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

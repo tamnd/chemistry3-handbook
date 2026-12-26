@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="248.47pt" viewBox="0 0 377.11 248.47">
 <!-- figure b2-06-map-fermentation from figs/B2/b2-06-travel.py, function where; fig:fer-map -->
-<metadata id="m3-figure">{"name": "b2-06-map-fermentation", "source": "figs/B2/b2-06-travel.py", "function": "where", "labels": ["fig:fer-map"], "sha256": "3847dcb142787571fa5ae2329c0f013de5eff7a04d7cd9a1cac6cc66539226ab", "kind": "drawing", "alt": "The map of metabolism. The street from pyruvate to lactate and alcohol is strong, the two streets of glycolysis are dark, and all others are pale. The mark of the reader is at pyruvate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-map-fermentation", "source": "figs/B2/b2-06-travel.py", "function": "where", "labels": ["fig:fer-map"], "sha256": "0fb379e042e97b0d37c48d7448bd3f66f63ddf9f579df0f2bbd75ff04538e7d3", "kind": "drawing", "alt": "The map of metabolism. The street from pyruvate to lactate and alcohol is strong, the two streets of glycolysis are dark, and all others are pale. The mark of the reader is at pyruvate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

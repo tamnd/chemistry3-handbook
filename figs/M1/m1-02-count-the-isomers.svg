@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.73pt" height="122.47pt" viewBox="0 0 359.73 122.47">
 <!-- figure m1-02-count-the-isomers from figs/M1/m1-02-count-the-isomers.py, function count; fig:gnt-problem-places -->
-<metadata id="m3-figure">{"name": "m1-02-count-the-isomers", "source": "figs/M1/m1-02-count-the-isomers.py", "function": "count", "labels": ["fig:gnt-problem-places"], "sha256": "c59d220bbd11bfdeffda08fb9fc2a55b6ea96ddcb0b60efcb3aca1cc797e2092", "kind": "drawing", "alt": "A row of nine boxes with the numbers 1 to 8 and 1000. Boxes 1 to 8 hold short names such as Gly, Ala and Leu, and one of them has a list below it that says: 20 pieces to choose from. Dots stand between box 8 and box 1000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-count-the-isomers", "source": "figs/M1/m1-02-count-the-isomers.py", "function": "count", "labels": ["fig:gnt-problem-places"], "sha256": "21047ff2b414e12c72c7c5d147b3297f4b2f1225bac3dc83ed9c55cc1f2d32ae", "kind": "drawing", "alt": "A row of nine boxes with the numbers 1 to 8 and 1000. Boxes 1 to 8 hold short names such as Gly, Ala and Leu, and one of them has a list below it that says: 20 pieces to choose from. Dots stand between box 8 and box 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

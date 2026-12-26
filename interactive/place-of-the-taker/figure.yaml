@@ -2,28 +2,28 @@
 # one drawing of the ion. The list has the five free places of the ring and no other guest. The still picture is figs/O2/o2-11-place-of-the-taker.py.
 inputs:
   - key: place
-    label: {en: "Place of the nitro group", vi: "Vị trí của nhóm nitro"}
+    label: {en: "Place of the nitro group", vi: "Chỗ của nhóm nitro"}
     min: 2
     max: 6
     step: 1
     start: 4
 readout:
   - key: drawings
-    label: {en: "Drawings of the ion", vi: "Số công thức của ion"}
+    label: {en: "Drawings of the ion", vi: "Số hình vẽ của ion"}
     digits: 0
   - key: taken
-    label: {en: "With the pair in the nitro group", vi: "Số công thức có cặp electron nằm ở nhóm nitro"}
+    label: {en: "With the pair in the nitro group", vi: "Số hình có cặp electron ở nhóm nitro"}
     digits: 0
 say:
   opposite:
     en: "Opposite. The minus stands under the nitro group, and the pair goes on to the oxygen atom. The exchange goes well."
-    vi: "Vị trí đối diện. Dấu trừ ở ngay nguyên tử carbon mang nhóm nitro, và cặp electron đi tiếp đến nguyên tử oxygen. Phản ứng thế xảy ra tốt."
+    vi: "Đối diện. Dấu trừ đứng dưới nhóm nitro, và cặp electron đi tiếp đến nguyên tử oxygen. Việc đổi khách trôi chảy."
   beside:
     en: "Beside. The minus stands under the nitro group, and the pair goes on to the oxygen atom. The exchange goes well."
-    vi: "Vị trí ngay bên cạnh. Dấu trừ ở ngay nguyên tử carbon mang nhóm nitro, và cặp electron đi tiếp đến nguyên tử oxygen. Phản ứng thế xảy ra tốt."
+    vi: "Bên cạnh. Dấu trừ đứng dưới nhóm nitro, và cặp electron đi tiếp đến nguyên tử oxygen. Việc đổi khách trôi chảy."
   apart:
     en: "Two places away. The minus never stands under the nitro group, so the pair can not go into it. The exchange hardly goes at all."
-    vi: "Cách hai vị trí. Dấu trừ không bao giờ ở nguyên tử carbon mang nhóm nitro, nên cặp electron không đi vào nhóm này được. Phản ứng thế hầu như không xảy ra."
+    vi: "Cách hai chỗ. Dấu trừ không bao giờ đứng dưới nhóm nitro, nên cặp electron không vào nhóm này được. Việc đổi khách hầu như không xảy ra."
 # Counted by hand in the drawings of Section 11.1: the minus stands on 2, 4 and 6, and a nitro group on one of these places gives a fourth drawing.
 checks:
   - in: {place: 2}

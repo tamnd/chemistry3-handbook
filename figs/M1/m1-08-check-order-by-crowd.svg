@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure m1-08-check-order-by-crowd from figs/M1/m1-08-check-order-by-crowd.py, function f; fig:cei-check-order -->
-<metadata id="m3-figure">{"name": "m1-08-check-order-by-crowd", "source": "figs/M1/m1-08-check-order-by-crowd.py", "function": "f", "labels": ["fig:cei-check-order"], "sha256": "ce594b8fde7cb8ad033e8280f416bc35b1088bd88565845cc2086fafb6cbcf05", "kind": "structure", "alt": "Two pairs of formulas. Pair 1: propene and 2-methylpropene. Pair 2: methyl acrylate and methyl methacrylate."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-check-order-by-crowd", "source": "figs/M1/m1-08-check-order-by-crowd.py", "function": "f", "labels": ["fig:cei-check-order"], "sha256": "da5a8bc437f07340650685f8c136a47530de76c4159dd7e4aeb5525237f26774", "kind": "structure", "alt": "Two pairs of formulas. Pair 1: propene and 2-methylpropene. Pair 2: methyl acrylate and methyl methacrylate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

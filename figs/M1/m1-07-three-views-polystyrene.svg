@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure m1-07-three-views-polystyrene from figs/M1/m1-07-three-views-polystyrene.py, function views; fig:rdc-three-views -->
-<metadata id="m3-figure">{"name": "m1-07-three-views-polystyrene", "source": "figs/M1/m1-07-three-views-polystyrene.py", "function": "views", "labels": ["fig:rdc-three-views"], "sha256": "f509c6a34f80d909be15776ad7dae85af8fc02e5511d8964bfcded73dda2ae99", "kind": "three-views", "alt": "Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with six rings, one at every second carbon atom, and a wavy line at both ends. Right the unit CH2 and CH with a ring, between two brackets, with the letter n."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-three-views-polystyrene", "source": "figs/M1/m1-07-three-views-polystyrene.py", "function": "views", "labels": ["fig:rdc-three-views"], "sha256": "75ae8e5d461a00466f0732fe6ec89a88bbe4aec688929e97cb9afe2cf6951a75", "kind": "three-views", "alt": "Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with six rings, one at every second carbon atom, and a wavy line at both ends. Right the unit CH2 and CH with a ring, between two brackets, with the letter n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

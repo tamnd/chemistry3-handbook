@@ -46,6 +46,6 @@ sims: []
 data: [P4/frere-enzyme]
 sources: [backblaze2025, ccby2026, ccbysa2026, cczero2026, choosealicense2026, fips180, frere2023, gospec2026, mitlicense2026, sandve2013, taschuk2017, trisovic2022, vines2014, wikipediabirthday2026, wikipediadoi2026, wikipediagit2026, wikipediasha2026, wilson2017]
 source: content/F5-programming-and-data-for-chemists/13-one-command/chapter.yaml
-source_hash: 7ec124c0
+source_hash: "92965105"
 translator: agent:vi-2026-12
 reviewed_by: ""

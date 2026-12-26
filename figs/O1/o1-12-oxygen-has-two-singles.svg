@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o1-12-oxygen-has-two-singles from figs/O1/o1-12-oxygen-has-two-singles.py, function oxygen_singles; fig:rad-oxygen-singles -->
-<metadata id="m3-figure">{"name": "o1-12-oxygen-has-two-singles", "source": "figs/O1/o1-12-oxygen-has-two-singles.py", "function": "oxygen_singles", "labels": ["fig:rad-oxygen-singles"], "sha256": "b2293019e25a85e632ec377234c0af6825a11e941c14035a789429dbc256187b", "kind": "mechanism", "alt": "Above, a molecule of oxygen drawn with one bond and one single electron on each atom, and rings round the two single electrons. Below, two hooks: a methyl radical and one oxygen atom each give one electron. The product has a bond from carbon to oxygen, and one single electron is left on the outer oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-oxygen-has-two-singles", "source": "figs/O1/o1-12-oxygen-has-two-singles.py", "function": "oxygen_singles", "labels": ["fig:rad-oxygen-singles"], "sha256": "f4f36e12af57fcfb4197b9bf84b5228a28eb7069acffbf64f79711c857b8273e", "kind": "mechanism", "alt": "Above, a molecule of oxygen drawn with one bond and one single electron on each atom, and rings round the two single electrons. Below, two hooks: a methyl radical and one oxygen atom each give one electron. The product has a bond from carbon to oxygen, and one single electron is left on the outer oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

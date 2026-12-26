@@ -69,9 +69,9 @@ Total: 8 volumes, 5,662 pages.
 | 8 | A1 Quantitative Analysis | 734 | 34 | P2, F2, F3 |
 | 9 | T1 Chemical Engineering Principles | 634 | 22 | P2, F1 |
 | 10 | E2 Environmental Chemistry | 763 | 12 | P2 |
-| 11 | F6 History of Chemistry to 1945 | 745 | 2 | S20, S21 |
+| 11 | F6 History of Chemistry to 1945 | 765 | 2 | S20, S21 |
 
-Total: 11 volumes, 7,464 pages.
+Total: 11 volumes, 7,484 pages.
 
 ### Phase 5: year 3
 
@@ -83,17 +83,17 @@ Total: 11 volumes, 7,464 pages.
 | 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
 | 5 | P7 Electrochemistry | 653 | 42 | P3, P4 |
 | 6 | P6 Statistical Thermodynamics | 671 | 37 | P3, Q1 |
-| 7 | M1 Polymer Chemistry | 440 | 35 | O2, P3, P4 |
+| 7 | M1 Polymer Chemistry | 624 | 35 | O2, P3, P4 |
 | 8 | P5 Molecular Spectroscopy | 440 | 33 | Q1, F7 |
 | 9 | B2 Metabolism and Bioenergetics | 440 | 23 | B1, P3 |
-| 10 | A3 Instrumental Analysis | 460 | 22 | A1, A2 |
+| 10 | A3 Instrumental Analysis | 676 | 22 | A1, A2 |
 | 11 | B3 Molecular Biology for Chemists | 420 | 22 | B1 |
 | 12 | T2 Transport Phenomena and Unit Operations | 577 | 15 | T1, P3 |
 | 13 | T4 Industrial Chemistry | 440 | 15 | T1, I1, O2 |
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
 | 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 7,614 pages.
+Total: 15 volumes, 8,014 pages.
 
 ### Phase 6: year 4
 

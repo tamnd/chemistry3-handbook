@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure a3-02-mean-of-sixteen from figs/A3/a3-02-mean.py, function sixteen; fig:noi-sixteen -->
-<metadata id="m3-figure">{"name": "a3-02-mean-of-sixteen", "source": "figs/A3/a3-02-mean.py", "function": "sixteen", "labels": ["fig:noi-sixteen"], "sha256": "8fb0202f5e8495bd3c49c214635925cdb6cae7567c7018ca12fc25d8892efbf4", "kind": "graph", "alt": "Two graphs with the same upright scale from 85 to 115. Left, 256 single readings fill a broad band around 100 that reaches from about 88 to 112. Right, sixteen dots, each the mean of sixteen readings, lie in a narrow band around 100. A bracket at the left has the length 8 and is called plus and minus 4, a bracket at the right has the length 2 and is called plus and minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-mean-of-sixteen", "source": "figs/A3/a3-02-mean.py", "function": "sixteen", "labels": ["fig:noi-sixteen"], "sha256": "d59129ed801a5971fe3925a331fc4a917e35abe566d33d76c1b98a2327aca61e", "kind": "graph", "alt": "Two graphs with the same upright scale from 85 to 115. Left, 256 single readings fill a broad band around 100 that reaches from about 88 to 112. Right, sixteen dots, each the mean of sixteen readings, lie in a narrow band around 100. A bracket at the left has the length 8 and is called plus and minus 4, a bracket at the right has the length 2 and is called plus and minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

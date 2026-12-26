@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-12-thickness-of-the-wall from figs/E2/e2-12-graphs.py, function thick; fig:wst-thickness -->
-<metadata id="m3-figure">{"name": "e2-12-thickness-of-the-wall", "source": "figs/E2/e2-12-graphs.py", "function": "thick", "labels": ["fig:wst-thickness"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Share of the solvent that is left against the way through the iron, from 0 to 14 centimetres. The curve halves every 1.2 centimetres: 50, 25, 12.5 percent. At 12 centimetres, the thickness of the wall, one thousandth is left."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-thickness-of-the-wall", "source": "figs/E2/e2-12-graphs.py", "function": "thick", "labels": ["fig:wst-thickness"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Share of the solvent that is left against the way through the iron, from 0 to 14 centimetres. The curve halves every 1.2 centimetres: 50, 25, 12.5 percent. At 12 centimetres, the thickness of the wall, one thousandth is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

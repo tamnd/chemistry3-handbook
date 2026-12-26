@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p5-08-cold-and-warm-iodine from figs/P5/p5-08-cold-and-warm-iodine.py, function draw; fig:fcp-cold-warm -->
-<metadata id="m3-figure">{"name": "p5-08-cold-and-warm-iodine", "source": "figs/P5/p5-08-cold-and-warm-iodine.py", "function": "draw", "labels": ["fig:fcp-cold-warm"], "sha256": "0bc0670e313805cb36ea4d8422381b17f7e85e4ba7c06fbc739c882299cf1a97", "kind": "spectrum", "alt": "Two computed spectra of iodine near 560 nanometres, one above the other. Above, at 200 kelvin: a row of tall bands, and the small bands between them are low. Below, at 400 kelvin: the bands between are nearly as tall as the others, and the whole curve is less empty between the bands."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-cold-and-warm-iodine", "source": "figs/P5/p5-08-cold-and-warm-iodine.py", "function": "draw", "labels": ["fig:fcp-cold-warm"], "sha256": "a27b67b6be3769c576af08e6f4661fee0cfe2468457cd8174b3c0257090ed471", "kind": "spectrum", "alt": "Two computed spectra of iodine near 560 nanometres, one above the other. Above, at 200 kelvin: a row of tall bands, and the small bands between them are low. Below, at 400 kelvin: the bands between are nearly as tall as the others, and the whole curve is less empty between the bands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

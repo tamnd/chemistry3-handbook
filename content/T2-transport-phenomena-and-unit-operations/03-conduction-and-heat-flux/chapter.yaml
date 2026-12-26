@@ -1,0 +1,7 @@
+title: Conduction and Heat Flux
+budget: 38
+concepts: [heat-flux, thermal-conductivity, thermal-resistance, thermal-diffusivity]
+figures: [t2-03-opening-hand-on-a-door, t2-03-three-things-one-temperature, t2-03-three-views-heat, t2-03-look-here-first, t2-03-shaking-goes-on, t2-03-three-laws-second-card, t2-03-ladder-of-conductivity, t2-03-check-slab, t2-03-hand-meets-steel, t2-03-boundary-temperature, t2-03-metal-in-a-sauna, t2-03-row-of-resistances, t2-03-cdc-staircase, t2-03-one-pane-two-panes, t2-03-where-the-window-holds, t2-03-wet-wall, t2-03-oven-wall-cut, t2-03-check-largest-resistance, t2-03-ring-area-grows, t2-03-profile-in-a-shell, t2-03-lagging-helps-less, t2-03-thin-wire-paradox, t2-03-warm-front, t2-03-same-clock-two-names, t2-03-day-and-year-in-the-ground, t2-03-one-temperature-or-many, t2-03-history-fourier, t2-03-lab-wrapped-jar, t2-03-jar-in-cloth-both-ways, t2-03-error-cold-comes-in, t2-03-error-heat-rises, t2-03-problem-three-walls, t2-03-summary-heat]
+sims: []
+data: [T2/soil-temperatures]
+sources: [dolo2018, dwdsoil2026, fourier1878, mactutorfourier1997, poisoncontrolbattery2026, prince2012, wikipediathermalconductivities2026, wikipediathermaldiffusivity2026, wikipediathermaleffusivity2026, wikipediatransmittance2026]

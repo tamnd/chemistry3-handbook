@@ -68,7 +68,7 @@ What does the light do? Think before you read. Sucrose turns it by +66.5. Glucos
 **From plus to minus.** *In solutions of 10 %, sucrose turns by +66.5, glucose at rest by +52.7 and fructose at rest by −90.7 [@nbs1918]. All sucrose is cut. What does the dial show?*
 
 *Solution.* From each molecule of sucrose come one glucose and one fructose. The two have the same mass, so half of the mixture is glucose:
-$$ [\alpha] = \frac{52.7 + (-90.7)}{2} = -19.0. $$
+$$ [\alpha] = \frac{\qty{52.7}{} + (\qty{-90.7}{})}{2} = \qty{-19.0}{}. $$
 The plus has become a minus.
 
 *A small thing that is easy to forget.* Water has gone in. From $\ce{C12H22O11}$ with 342.3 g/mol come two sugars with 180.2 g/mol each, so 100 g of sucrose give 105.3 g of the mixture. The angle in the same tube is therefore 5 % larger in size than you would think. For each gram of sucrose that you had at the start it is $-19.0 \times 1.053 = -20.0$.

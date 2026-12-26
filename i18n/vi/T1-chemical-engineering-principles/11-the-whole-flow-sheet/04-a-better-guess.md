@@ -1,7 +1,7 @@
 ---
 title: Một số đoán tốt hơn
 source: content/T1-chemical-engineering-principles/11-the-whole-flow-sheet/04-a-better-guess.md
-source_hash: 9e1b30c1
+source_hash: 5b7eebd1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,12 +32,16 @@ Hai điểm là đủ cho một đường thẳng. Mà sau hai vòng thì bạn 
 Hai vòng cho hai điểm. Đường thẳng qua hai điểm ấy cắt đường hai số bằng nhau ở đích của mọi vòng.
 :::
 
-::: theorem thm:wfs-jump (Bước nhảy) {lean="none: bài tìm giao điểm của hai đường thẳng, và một bài tập của chương chứng tỏ lại điều đó bằng chữ"}
+::: theorem thm:wfs-jump (Bước nhảy)
 Hai số đoán $x_0$ và $x_1$ cho hai số quay về là $g_0$ và $g_1$. Đường thẳng qua hai điểm này có độ dốc
 $$ q = \frac{g_1 - g_0}{x_1 - x_0} , $$
 và nếu $q$ khác 1 thì nó cắt đường hai số bằng nhau tại
 $$ x^* = x_1 + \frac{g_1 - x_1}{1 - q} . $$ {#eq:wfs-jump}
 Nếu quy tắc của nhà máy là một đường thẳng thì $x^*$ là điểm bất động của nó, và bước nhảy đúng chính xác. Hai số đoán phải khác nhau.
+:::
+
+::: lean thm:wfs-jump
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra đường thẳng qua hai số đoán khác nhau cắt đường hai số bằng nhau ở đâu: tại $x^*$ và không ở chỗ nào khác, nếu $q$ khác 1. Nó cũng kiểm tra rằng bước nhảy rơi đúng vào điểm bất động khi quy tắc của nhà máy là một đường thẳng. Quy tắc của một nhà máy thật thường cong. Khi ấy bước nhảy chỉ là một số đoán mới. Nó thường tốt hơn, nhưng chứng minh này không nói điều đó.
 :::
 
 Bạn đã biết công thức này rồi, chỉ là nó mặc áo khác. $g_1 - x_1$ là mức thay đổi của vòng cuối. Bước nhảy bảo: hãy đi bước ấy, rồi cộng luôn mọi bước sẽ đến sau. Với $q = 0{,}5$, bước dài gấp đôi. Với $q = 0{,}975$, bước dài gấp 40 lần.

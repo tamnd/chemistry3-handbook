@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="141.92pt" viewBox="0 0 310.41 141.92">
 <!-- figure o3-07-far-side-of-the-ring from figs/O3/o3-07-far-side-of-the-ring.py, function far_side; fig:ham-far-side -->
-<metadata id="m3-figure">{"name": "o3-07-far-side-of-the-ring", "source": "figs/O3/o3-07-far-side-of-the-ring.py", "function": "far_side", "labels": ["fig:ham-far-side"], "sha256": "d47b3fcb235c7273bdca7df715211ed1fc19f3715d0ffd518a0ce835f49ca0f3", "kind": "structure", "alt": "Ethyl 4-nitrobenzoate. A coloured band runs from the nitrogen atom over three bonds of the ring to the carbon atom of the C=O group, with the numbers 1 to 5 at the bonds. A hydroxide ion comes to this carbon atom from below."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-far-side-of-the-ring", "source": "figs/O3/o3-07-far-side-of-the-ring.py", "function": "far_side", "labels": ["fig:ham-far-side"], "sha256": "1141e41d15a8be01bab2830d61f4200c31e326bab60cd6d77840e6dd9a8ed02d", "kind": "structure", "alt": "Ethyl 4-nitrobenzoate. A coloured band runs from the nitrogen atom over three bonds of the ring to the carbon atom of the C=O group, with the numbers 1 to 5 at the bonds. A hydroxide ion comes to this carbon atom from below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -23,7 +23,7 @@ A phosphate buffer has 10 mmol/L in all, and its pH is 7.40. It gets 1.0 mmol/L 
 
 *Solution.* From @ex:wat-phosphate, 61 percent is $\ce{HPO4^2-}$. That is 6.1 mmol/L, and 3.9 mmol/L is $\ce{H2PO4-}$. The acid turns 1.0 mmol/L of the first into the second, so 5.1 and 4.9 are left.
 
-$$ \mathrm{pH} = 7.2 + \log \frac{5.1}{4.9} = 7.22 $$
+$$ \mathrm{pH} = \qty{7.2}{} + \log \frac{\qty{5.1}{}}{\qty{4.9}{}} = \qty{7.22}{} $$
 
 *Check.* The two forms are now nearly equal, so the pH must be close to the $\mathrm{p}K_\mathrm{a}$ of 7.2. How many of the new protons stay free? At pH 7.22 there are 60 nmol/L, and before there were 40. So 20 nmol/L of 1.0 mmol/L stay free: one in 50,000.
 :::

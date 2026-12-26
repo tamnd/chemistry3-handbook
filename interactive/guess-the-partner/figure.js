@@ -4,7 +4,7 @@ chbFigure("guess-the-partner", (function () {
   var W = 460, H = 280;
   var HUE = { H: "#0F6868", M: "#64748B", S: "#7C3AED" }, SIDE = { H: 1, M: 2, S: 3 };
   // element, charge as text and as number, class, log K1 with F and with Cl (null: none in the table), ore (1 oxygen, 2 both, 3 sulfur), names, mark: 1 poisonous, 2 second table, 3 comes with zinc
-  var LIST = [["Mg", "²⁺", 2, "H", 2.05, null, 1, "magnesium(II)", "magie(II)", 0], ["Ca", "²⁺", 2, "H", 1.04, null, 1, "calcium(II)", "canxi(II)", 0],
+  var LIST = [["Mg", "²⁺", 2, "H", 2.05, null, 1, "magnesium(II)", "magnesium(II)", 0], ["Ca", "²⁺", 2, "H", 1.04, null, 1, "calcium(II)", "calcium(II)", 0],
     ["Al", "³⁺", 3, "H", 7.0, null, 1, "aluminium(III)", "nhôm(III)", 0], ["Cr", "³⁺", 3, "H", 5.2, 0.11, 1, "chromium(III)", "chromium(III)", 0],
     ["Mn", "²⁺", 2, "H", 1.6, 0.1, 1, "manganese(II)", "manganese(II)", 0], ["Fe", "³⁺", 3, "H", 6.04, 1.48, 1, "iron(III)", "sắt(III)", 0],
     ["Fe", "²⁺", 2, "M", 1.0, 0.14, 1, "iron(II)", "sắt(II)", 2], ["Co", "²⁺", 2, "M", 1.5, 0.54, 2, "cobalt(II)", "cobalt(II)", 0],

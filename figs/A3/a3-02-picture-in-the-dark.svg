@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure a3-02-picture-in-the-dark from figs/A3/a3-02-rain.py, function dark; fig:noi-dark-picture -->
-<metadata id="m3-figure">{"name": "a3-02-picture-in-the-dark", "source": "figs/A3/a3-02-rain.py", "function": "dark", "labels": ["fig:noi-dark-picture"], "sha256": "8ea31e633951bf696bf4fbc2c7ce5ce7784b6c685b29698ef2e83aa5bed62c73", "kind": "drawing", "alt": "The same picture of a cup on a table, three times. With 5 photons in the brightest points it is a storm of grains, and the cup is hard to see. With 100 photons the cup is clear, and its light side is spotted. With 10,000 photons it is even."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-picture-in-the-dark", "source": "figs/A3/a3-02-rain.py", "function": "dark", "labels": ["fig:noi-dark-picture"], "sha256": "2829f68b8dccc999e0e70c3c4518f02e8c9fcaf230dd1b3e884f14ec17c9b5a8", "kind": "drawing", "alt": "The same picture of a cup on a table, three times. With 5 photons in the brightest points it is a storm of grains, and the cup is hard to see. With 100 photons the cup is clear, and its light side is spotted. With 10,000 photons it is even."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

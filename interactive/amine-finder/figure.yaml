@@ -8,14 +8,14 @@ inputs:
     step: 1
     start: 1
   - key: atom
-    label: {en: "Nitrogen atom", vi: "Nguyên tử nitrogen"}
+    label: {en: "Nitrogen atom", vi: "Nguyên tử nitơ"}
     min: 1
     max: 5
     step: 1
     start: 1
 readout:
   - key: count
-    label: {en: "Nitrogen atoms in the molecule", vi: "Số nguyên tử nitrogen trong phân tử"}
+    label: {en: "Nitrogen atoms in the molecule", vi: "Số nguyên tử nitơ trong phân tử"}
     digits: 0
   - key: shown
     label: {en: "The one in the ring of colour", vi: "Nguyên tử đang được khoanh màu"}
@@ -23,7 +23,7 @@ readout:
 say:
   free:
     en: "The pair is free. Three single bonds and no neighbour that borrows it: this atom takes a proton at pH 7."
-    vi: "Cặp electron tự do. Ba liên kết đơn và không có hàng xóm nào mượn nó: nguyên tử này nhận proton ở pH 7."
+    vi: "Cặp electron tự do. Ba liên kết đơn và không có láng giềng nào mượn nó: nguyên tử này nhận proton ở pH 7."
   plane:
     en: "The pair lies in the plane of the ring. No cloud needs it, but it is held tightly. At pH 7 most of these atoms have no proton."
     vi: "Cặp electron nằm trong mặt phẳng của vòng. Không đám mây nào cần nó, nhưng nó bị giữ chặt. Ở pH 7, phần lớn các nguyên tử này không mang proton."
@@ -32,7 +32,7 @@ say:
     vi: "Cặp electron là một phần đám mây của vòng. Nó đang bận, và nguyên tử này không phải chỗ cho proton."
   lent:
     en: "The pair is busy with the C=O beside it. This atom is a part of an amide and hardly a base."
-    vi: "Cặp electron đang bận với nhóm C=O bên cạnh. Nguyên tử này thuộc về một amide và hầu như không phải là base."
+    vi: "Cặp electron bận với C=O bên cạnh. Nguyên tử này thuộc về một amide và hầu như không phải là base."
 checks:
   - in: {mol: 1, atom: 1}
     out: {count: 4, shown: 1, say: cloud}

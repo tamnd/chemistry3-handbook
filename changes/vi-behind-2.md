@@ -1,0 +1,4 @@
+- Added: the front pages, the back pages and the volume file of F5 in Vietnamese, with the words of six figures.
+- Added: the volume file of A2 in Vietnamese, "Xác định cấu trúc bằng phổ". Two pages of credits (F4, P1) now use the same name.
+- Changed: thirteen Vietnamese files of P3, O1, O2, I2 and F5 follow their English files again.
+- Fixed: the words page of F5 said "none yet" for fourteen Vietnamese words that the chapters now have, and the credits page of F5 named Volume A2 where Volume A1 makes the measurement.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="190.05pt" viewBox="0 0 368.18 190.05">
 <!-- figure p6-08-one-peak-or-all-tones from figs/P6/p6-08-one-peak-or-all-tones.py, function f; fig:qui-peak -->
-<metadata id="m3-figure">{"name": "p6-08-one-peak-or-all-tones", "source": "figs/P6/p6-08-one-peak-or-all-tones.py", "function": "f", "labels": ["fig:qui-peak"], "sha256": "88b3a9d844196d7f4e3e524fe5a78f945b5e7e9553f0ac6453ef0f96377f31e5", "kind": "graph", "alt": "Two panels with the step from 0 to 400 kelvin. Left: a single narrow peak at 236. Right: a number that grows with the square and drops to zero at 313."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-one-peak-or-all-tones", "source": "figs/P6/p6-08-one-peak-or-all-tones.py", "function": "f", "labels": ["fig:qui-peak"], "sha256": "6841a3400557321547b5c9a35bdd799e9dcc3169009e5493f49ff67a7dbe6d2d", "kind": "graph", "alt": "Two panels with the step from 0 to 400 kelvin. Left: a single narrow peak at 236. Right: a number that grows with the square and drops to zero at 313."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

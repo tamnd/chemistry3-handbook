@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o3-04-two-scales-slider from figs/O3/o3-04-two-scales-slider.py, function two; fig:sup-two-scales -->
-<metadata id="m3-figure">{"name": "o3-04-two-scales-slider", "source": "figs/O3/o3-04-two-scales-slider.py", "function": "two", "labels": ["fig:sup-two-scales"], "sha256": "945c92de2a1bfbde42341fb724889f5770cce0a1bac30238150414ff7b8239e2", "kind": "structure", "alt": "On the left the anion of phenol. On the right two level rulers from 0 to 32. Phenol stands at 10.0 on the ruler of water and at 18.0 on the ruler of DMSO, and a slanted line joins the two points."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-two-scales-slider", "source": "figs/O3/o3-04-two-scales-slider.py", "function": "two", "labels": ["fig:sup-two-scales"], "sha256": "9167a6bd5a5643557eaecadacfa37bf343eb691ac68ec082bc65657707855a34", "kind": "structure", "alt": "On the left the anion of phenol. On the right two level rulers from 0 to 32. Phenol stands at 10.0 on the ruler of water and at 18.0 on the ruler of DMSO, and a slanted line joins the two points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

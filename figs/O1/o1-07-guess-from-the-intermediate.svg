@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure o1-07-guess-from-the-intermediate from figs/O1/o1-07-guess-from-the-intermediate.py, function chain; fig:hil-guess-from-the-intermediate -->
-<metadata id="m3-figure">{"name": "o1-07-guess-from-the-intermediate", "source": "figs/O1/o1-07-guess-from-the-intermediate.py", "function": "chain", "labels": ["fig:hil-guess-from-the-intermediate"], "sha256": "e26b382daf953f1e1f7bd6b8f8ce6a8bc6a37787d95c1669078b4b0023a6e513", "kind": "drawing", "alt": "Four boxes in a row with arrows: the cation costs less, its valley lies lower, the pass lies lower, the bromide reacts faster. Under each arrow stands a doubt: Is it true in water, too? Is the pass a late one? Is this the only way?"}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-guess-from-the-intermediate", "source": "figs/O1/o1-07-guess-from-the-intermediate.py", "function": "chain", "labels": ["fig:hil-guess-from-the-intermediate"], "sha256": "20fc364b77f60c9582bb02c2bc5fa72f698be93313a900552f5844f0f51401c6", "kind": "drawing", "alt": "Four boxes in a row with arrows: the cation costs less, its valley lies lower, the pass lies lower, the bromide reacts faster. Under each arrow stands a doubt: Is it true in water, too? Is the pass a late one? Is this the only way?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

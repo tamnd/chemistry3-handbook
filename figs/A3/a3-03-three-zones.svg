@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure a3-03-three-zones from figs/A3/a3-03-report.py, function zones; fig:det-zones -->
-<metadata id="m3-figure">{"name": "a3-03-three-zones", "source": "figs/A3/a3-03-report.py", "function": "zones", "labels": ["fig:det-zones"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "drawing", "alt": "A scale of readings from zero to 8 micrograms in a litre in three zones. Below 0.82: not detected, less than 1.6. From 0.82 to 5.0: found, the number is rough. Above 5.0: a number with its uncertainty."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-three-zones", "source": "figs/A3/a3-03-report.py", "function": "zones", "labels": ["fig:det-zones"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "drawing", "alt": "A scale of readings from zero to 8 micrograms in a litre in three zones. Below 0.82: not detected, less than 1.6. From 0.82 to 5.0: found, the number is rough. Above 5.0: a number with its uncertainty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

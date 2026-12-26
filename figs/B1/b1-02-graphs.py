@@ -245,7 +245,7 @@ def three_curves(c):
 
 
 @figure("b1-02-lab-milk-against-water", size=(0.85 * FULL, 2.6), kind="graph",
-        alt="A graph with the number of drops from 0 to 30 for three people. Open rings for the water lie at 4, 5 and 3. Open rings for the milk lie "
+        alt="A graph with the number of drops from 0 to 30 for three people. Open rings for the water lie at 4, 5 and 3. Open squares for the milk lie "
             "at 19, 25 and 17.")
 def lab_example(c):
     page(c, 0.85 * FULL, 2.6)

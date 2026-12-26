@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure b1-02-problem-soap-side from figs/B1/b1-02-oil.py, function sides; fig:wat-problem-sides -->
-<metadata id="m3-figure">{"name": "b1-02-problem-soap-side", "source": "figs/B1/b1-02-oil.py", "function": "sides", "labels": ["fig:wat-problem-sides"], "sha256": "a344b01dbfc207c8f60448d73582273e8be229ff959cde462728f185eac60cf8", "kind": "structure", "alt": "Three line drawings. a: a chain of sixteen carbon atoms, and the last one carries two oxygen atoms and a minus charge. b: a ring of five carbon atoms and one oxygen, with five OH groups. c: four rings side by side with a branched tail of eight carbon atoms and a single OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-problem-soap-side", "source": "figs/B1/b1-02-oil.py", "function": "sides", "labels": ["fig:wat-problem-sides"], "sha256": "2763a4f2ad42787b7981f9874b4f2b9aa89ef9d462556de062ef47fe934b38ab", "kind": "structure", "alt": "Three line drawings. a: a chain of sixteen carbon atoms, and the last one carries two oxygen atoms and a minus charge. b: a ring of five carbon atoms and one oxygen, with five OH groups. c: four rings side by side with a branched tail of eight carbon atoms and a single OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

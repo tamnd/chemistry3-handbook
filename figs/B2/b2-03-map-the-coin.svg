@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="248.47pt" viewBox="0 0 377.11 248.47">
 <!-- figure b2-03-map-the-coin from figs/B2/b2-03-list.py, function the_map; fig:adp-map -->
-<metadata id="m3-figure">{"name": "b2-03-map-the-coin", "source": "figs/B2/b2-03-list.py", "function": "the_map", "labels": ["fig:adp-map"], "sha256": "6a66680743336a3d0ef6eb91f26937d95bb820da7556b0ccf0f528c1b60e15cc", "kind": "map", "alt": "The map of the volume. Signs of ATP stand beside the streets where it is made: glycolysis, the citric acid cycle and the ATP synthase. Signs of ADP stand where ATP is used: at the start of glycolysis, at the store of glycogen, at urea, at the fatty acids, on the way back to sugar and in the leaf."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-map-the-coin", "source": "figs/B2/b2-03-list.py", "function": "the_map", "labels": ["fig:adp-map"], "sha256": "578ad7db9c382256557f6a33ad43c6055bd3c549f7a4946171837f0eeccda433", "kind": "map", "alt": "The map of the volume. Signs of ATP stand beside the streets where it is made: glycolysis, the citric acid cycle and the ATP synthase. Signs of ADP stand where ATP is used: at the start of glycolysis, at the store of glycogen, at urea, at the fatty acids, on the way back to sugar and in the leaf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure m1-12-lactam-opens from figs/M1/m1-12-lactam-opens.py, function f; fig:rop-lactam-opens -->
-<metadata id="m3-figure">{"name": "m1-12-lactam-opens", "source": "figs/M1/m1-12-lactam-opens.py", "function": "f", "labels": ["fig:rop-lactam-opens"], "sha256": "c67e05cab4c2f58b62b981cdafb99c08763e51b7b029140e8bda9e90de01ff5c", "kind": "mechanism", "alt": "Four states. First, the nitrogen atom of an amine attacks the carbon atom of the C=O group of the ring of seven. Second, this carbon atom has four single bonds, and a hydrogen atom goes over to the nitrogen atom of the ring. Third, the C=O group forms again and the bond to the nitrogen atom of the ring breaks. Fourth, the ring is open, and there is an NH2 group at the new end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-lactam-opens", "source": "figs/M1/m1-12-lactam-opens.py", "function": "f", "labels": ["fig:rop-lactam-opens"], "sha256": "ac4269404ddd6a01f0ef3ea38547f6aafb8df49a00b0b474604f97e7636e8670", "kind": "mechanism", "alt": "Four states. First, the nitrogen atom of an amine attacks the carbon atom of the C=O group of the ring of seven. Second, this carbon atom has four single bonds, and a hydrogen atom goes over to the nitrogen atom of the ring. Third, the C=O group forms again and the bond to the nitrogen atom of the ring breaks. Fourth, the ring is open, and there is an NH2 group at the new end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

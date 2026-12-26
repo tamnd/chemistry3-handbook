@@ -1,0 +1,14 @@
+key: smithcui1996
+type: article
+authors: ["Steven B. Smith", "Yujia Cui", "Carlos Bustamante"]
+title: "Overstretching B-DNA: the elastic response of individual double-stranded and single-stranded DNA molecules"
+journal: "Science"
+volume: "271"
+issue: "5250"
+year: 1996
+pages: "795-799"
+doi: 10.1126/science.271.5250.795
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/02: "A single thread of DNA pulled with 65 pN, and the softness of one strand."

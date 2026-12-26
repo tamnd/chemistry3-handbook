@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure a3-02-summary-shrinks-or-grows from figs/A3/a3-02-rest.py, function summary; fig:noi-summary -->
-<metadata id="m3-figure">{"name": "a3-02-summary-shrinks-or-grows", "source": "figs/A3/a3-02-rest.py", "function": "summary", "labels": ["fig:noi-summary"], "sha256": "3c8e6926a0ff46fee6252ad19afdb70ab30d66f53d0ceeb4b4937e1b8edf924d", "kind": "graph", "alt": "A table of four rows. Fur, the count noise: the mean of many readings shrinks it, as one through the root of n. Waves, the slow noise: hardly any use. A walk, the drift: it grows. A regular wave, the mains: it vanishes if you take whole waves. In each row stands a small record, and at the right a small curve of the error against the number of readings."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-summary-shrinks-or-grows", "source": "figs/A3/a3-02-rest.py", "function": "summary", "labels": ["fig:noi-summary"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "alt": "A table of four rows. Fur, the count noise: the mean of many readings shrinks it, as one through the root of n. Waves, the slow noise: hardly any use. A walk, the drift: it grows. A regular wave, the mains: it vanishes if you take whole waves. In each row stands a small record, and at the right a small curve of the error against the number of readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

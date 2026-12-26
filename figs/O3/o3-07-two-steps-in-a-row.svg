@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-07-two-steps-in-a-row from figs/O3/o3-07-two-steps-in-a-row.py, function two_steps; fig:ham-in-a-row -->
-<metadata id="m3-figure">{"name": "o3-07-two-steps-in-a-row", "source": "figs/O3/o3-07-two-steps-in-a-row.py", "function": "two_steps", "labels": ["fig:ham-in-a-row"], "sha256": "e872783f9c79c485ed6c83b9c1011804a3f387305c3ef7feb219cf264e3bdfcb", "kind": "graph", "alt": "A model: two dashed lines that cross at zero, one with the slope plus 2 and one with minus 1. The solid curve follows the rising line at the left and the falling line at the right, and it opens downwards."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-two-steps-in-a-row", "source": "figs/O3/o3-07-two-steps-in-a-row.py", "function": "two_steps", "labels": ["fig:ham-in-a-row"], "sha256": "2639dc18964a0f0959a7af5e0143b74f123160a7ea6079d734e6ca595ca265de", "kind": "graph", "alt": "A model: two dashed lines that cross at zero, one with the slope plus 2 and one with minus 1. The solid curve follows the rising line at the left and the falling line at the right, and it opens downwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

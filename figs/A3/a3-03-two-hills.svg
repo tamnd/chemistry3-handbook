@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-03-two-hills from figs/A3/a3-03-mistakes.py, function hills; fig:det-two-hills -->
-<metadata id="m3-figure">{"name": "a3-03-two-hills", "source": "figs/A3/a3-03-mistakes.py", "function": "hills", "labels": ["fig:det-two-hills"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "graph", "alt": "Two bell curves over the reading in counts, a grey one at 40 and a blue one at 44, and an upright line at 43.3. The part of the grey one above the line is hatched: 5 percent false alarms. The part of the blue one below the line is dotted: 36 percent misses."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-two-hills", "source": "figs/A3/a3-03-mistakes.py", "function": "hills", "labels": ["fig:det-two-hills"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "graph", "alt": "Two bell curves over the reading in counts, a grey one at 40 and a blue one at 44, and an upright line at 43.3. The part of the grey one above the line is hatched: 5 percent false alarms. The part of the blue one below the line is dotted: 36 percent misses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

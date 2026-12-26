@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="245.98pt" viewBox="0 0 378.1 245.98">
 <!-- figure o3-07-check-up-or-down from figs/O3/o3-07-check-up-or-down.py, function check_up_or_down; fig:ham-check-bend -->
-<metadata id="m3-figure">{"name": "o3-07-check-up-or-down", "source": "figs/O3/o3-07-check-up-or-down.py", "function": "check_up_or_down", "labels": ["fig:ham-check-bend"], "sha256": "1d56e5c2defcb03728f98c5917e058ee390dda05a82bd7568fb4644d244d91ab", "kind": "graph", "alt": "A model: four plots without lines, filled points for meta and open ones for para guests. A: all points on one curve that rises and then falls. B: all points on one curve that falls and then rises. C: the filled points fall on a straight line, and three open points at the left stand high above it. D: the points rise on a straight line, and the last one, an open one, stands high above it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-check-up-or-down", "source": "figs/O3/o3-07-check-up-or-down.py", "function": "check_up_or_down", "labels": ["fig:ham-check-bend"], "sha256": "7365c50367d1ac448e2b07f91b04ddaf916e46166ed769a314db52aa24a47ffe", "kind": "graph", "alt": "A model: four plots without lines, filled points for meta and open ones for para guests. A: all points on one curve that rises and then falls. B: all points on one curve that falls and then rises. C: the filled points fall on a straight line, and three open points at the left stand high above it. D: the points rise on a straight line, and the last one, an open one, stands high above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

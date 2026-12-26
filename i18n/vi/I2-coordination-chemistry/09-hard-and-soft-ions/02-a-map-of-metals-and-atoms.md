@@ -15,7 +15,7 @@ Năm 1958, ba nhà hoá học Ahrland, Chatt và Davies nói đến các ion kim
 ::: definition def:hsb-hard-soft (Cứng và mềm, lớp a và lớp b) {lean="none: lời mô tả một thứ tự trong một bảng, với một nhóm giữa không có mép rõ"}
 Một ion kim loại được gọi là *cứng*, hay thuộc lớp a, nếu các hằng số của nó trong nước giảm dần từ fluoride đến iodide. Nó được gọi là *mềm*, hay thuộc lớp b, nếu các hằng số ấy tăng dần. Những ion có bước nhỏ, về phía nào cũng được, thuộc *nhóm giữa*.
 
-Một nguyên tử cho được gọi là cứng nếu các kim loại cứng giữ nó chặt hơn những người họ hàng nặng hơn trong cùng nhóm. Fluorine, oxygen và nitrogen là cứng, còn iodine, lưu huỳnh và phosphorus là mềm. Chlorine và bromine đứng ở khoảng giữa.
+Một nguyên tử cho được gọi là cứng nếu các kim loại cứng giữ nó chặt hơn những người họ hàng nặng hơn trong cùng nhóm. Fluorine, oxygen và nitơ là cứng, còn iodine, lưu huỳnh và phosphorus là mềm. Chlorine và bromine đứng ở khoảng giữa.
 
 Trong sách, cả thứ tự này mang tên **acid và base cứng, mềm**, viết tắt theo tiếng Anh là HSAB: ion kim loại là acid, kẻ nhận một cặp electron, còn nguyên tử cho là base, kẻ mang cặp electron đến.
 :::
@@ -64,7 +64,7 @@ Halide trong nước là một thế giới nhỏ. Lòng đất thì rộng lớ
 Trong quặng chính, cái gì giữ kim loại: oxygen (O), lưu huỳnh (S), có cả hai loại quặng (O S), hoặc không gì cả (0). Vàng được tìm thấy ở dạng kim loại. Cadmium không có quặng riêng và đi kèm kẽm sulfide.
 :::
 
-Hãy so bản đồ này với @fig:hsb-metals. Sắt, manganese, chromium, nhôm, magnesium và calcium được tìm thấy cùng oxygen. (Với hai kim loại cuối, đó là oxygen của một carbonate.) Bạc, thuỷ ngân và cadmium đi với lưu huỳnh. Ở nhóm giữa thì có đủ mọi kiểu: thiếc với oxygen; đồng, kẽm và chì với lưu huỳnh; nickel và cobalt với cả hai [@handbookcassiterite; @handbookgalena; @usgsnickel2025; @usgscobalt2025; @usgscadmium2025]. Trong số nickel đã biết, 54% nằm trong đá có oxygen và 35% nằm trong đá có sulfide.
+Hãy so bản đồ này với @fig:hsb-metals. Sắt, manganese, chromium, nhôm, magnesium và calcium được tìm thấy cùng oxygen. (Với hai kim loại cuối, đó là oxygen của một carbonate.) Bạc, thuỷ ngân và cadmium đi với lưu huỳnh. Ở nhóm giữa thì có đủ mọi kiểu: thiếc với oxygen; đồng, kẽm và chì với lưu huỳnh; nickel và cobalt với cả hai [@handbookcassiterite; @handbookgalena; @usgsnickel2025; @usgscobalt2025; @usgscadmium2025]. Trong số nickel đã biết, 54 phần trăm nằm trong đá có oxygen và 35 phần trăm nằm trong đá có sulfide.
 
 Đây là một bản đồ của đá, mà đá thì có lịch sử. Nhiệt, nước, thời gian và không khí đều đã góp phần. Ta có thể hỏi bảng hằng số một con số sạch hơn. Hãy lấy oxide của một kim loại, để nó đổi oxygen lấy lưu huỳnh, rồi viết logarit của hằng số:
 
@@ -108,7 +108,7 @@ Cho @chk:hsb-oxygen-or-sulfur. Cysteine, một trong hai mươi viên gạch c�
 :::
 
 ::: check chk:hsb-oxygen-or-sulfur
-Phân tử trong @fig:hsb-check-cysteine có một nguyên tử lưu huỳnh, một nguyên tử nitrogen và các nguyên tử oxygen. Nó là một phần của nhiều protein.
+Phân tử trong @fig:hsb-check-cysteine có một nguyên tử lưu huỳnh, một nguyên tử nitơ và các nguyên tử oxygen. Nó là một phần của nhiều protein.
 
 1. Bạn đoán nguyên tử nào cho thuỷ ngân(II)? Nguyên tử nào cho sắt(III)?
 2. Bạn đoán nguyên tử nào cho nickel(II), và bạn chắc đến đâu?

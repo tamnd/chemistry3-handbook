@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.87pt" viewBox="0 0 378.1 237.87">
 <!-- figure o1-05-two-groups-table from figs/O1/o1-05-two-groups-table.py, function two_groups; fig:trn-table -->
-<metadata id="m3-figure">{"name": "o1-05-two-groups-table", "source": "figs/O1/o1-05-two-groups-table.py", "function": "two_groups", "labels": ["fig:trn-table"], "sha256": "f84ede9dc181da3766ad394b33c8802bd0c9fc409e15aad25056375cb80d7b3e", "kind": "drawing", "alt": "A table with three rows, 1,2 and 1,3 and 1,4, and two columns, cis and trans. Both groups can be outward in 1,2 trans, 1,3 cis and 1,4 trans. In 1,2 cis, 1,3 trans and 1,4 cis one group is outward and one upright in each chair."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-two-groups-table", "source": "figs/O1/o1-05-two-groups-table.py", "function": "two_groups", "labels": ["fig:trn-table"], "sha256": "82a5467077574505ab1bc1d15e67a54f3f77c432031f2d6816143a7a6db914ff", "kind": "drawing", "alt": "A table with three rows, 1,2 and 1,3 and 1,4, and two columns, cis and trans. Both groups can be outward in 1,2 trans, 1,3 cis and 1,4 trans. In 1,2 cis, 1,3 trans and 1,4 cis one group is outward and one upright in each chair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

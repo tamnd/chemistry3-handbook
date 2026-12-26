@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p6-08-twelve-points-one-number from figs/P6/p6-08-twelve-points-one-number.py, function f; fig:qui-twelve-points -->
-<metadata id="m3-figure">{"name": "p6-08-twelve-points-one-number", "source": "figs/P6/p6-08-twelve-points-one-number.py", "function": "f", "labels": ["fig:qui-twelve-points"], "sha256": "4cdc47df095eae30da71be93c1fd4bb172c081dd32c5f1a6a6ae0f4876012044", "kind": "graph", "alt": "Temperature from 0 to 1400 kelvin, heat from 0 to 26. The computed line leaves zero near 100 kelvin and rises steeply through 6.6 at 306 and 15.2 at 520 to 23 at 1258. The twelve dots lie near it. The coldest one, 3.2 at 222 kelvin, lies above the line."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-twelve-points-one-number", "source": "figs/P6/p6-08-twelve-points-one-number.py", "function": "f", "labels": ["fig:qui-twelve-points"], "sha256": "3732a82f23c9fde4804ef963f5e2277929d9436ce4e570c496c1e14f7eaa4608", "kind": "graph", "alt": "Temperature from 0 to 1400 kelvin, heat from 0 to 26. The computed line leaves zero near 100 kelvin and rises steeply through 6.6 at 306 and 15.2 at 520 to 23 at 1258. The twelve dots lie near it. The coldest one, 3.2 at 222 kelvin, lies above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

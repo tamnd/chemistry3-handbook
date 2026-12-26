@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-02-dark-current-with-heat from figs/A3/a3-02-things.py, function dark; fig:noi-dark-cold -->
-<metadata id="m3-figure">{"name": "a3-02-dark-current-with-heat", "source": "figs/A3/a3-02-things.py", "function": "dark", "labels": ["fig:noi-dark-cold"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "graph", "alt": "Two groups of 60 dots, one reading each in the dark. At 20 degrees Celsius they lie around 900 electrons, from about 830 to 970. At minus 20 degrees they lie around 27 electrons, in a flat band just above zero."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-dark-current-with-heat", "source": "figs/A3/a3-02-things.py", "function": "dark", "labels": ["fig:noi-dark-cold"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "graph", "alt": "Two groups of 60 dots, one reading each in the dark. At 20 degrees Celsius they lie around 900 electrons, from about 830 to 970. At minus 20 degrees they lie around 27 electrons, in a flat band just above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.8pt" height="201.67pt" viewBox="0 0 369.8 201.67">
 <!-- figure m1-02-limit-of-the-titration from figs/M1/m1-02-limit-of-the-titration.py, function trumpet; fig:gnt-limit -->
-<metadata id="m3-figure">{"name": "m1-02-limit-of-the-titration", "source": "figs/M1/m1-02-limit-of-the-titration.py", "function": "trumpet", "labels": ["fig:gnt-limit"], "sha256": "59ab435bb4b8a33970f93284d67124aa19187d061a42babc76cccf728b4dcd78", "kind": "graph", "alt": "A graph with two logarithmic axes: the reported molar mass against the true one, from 1000 to 300,000 grams per mole. A straight blue line lies in an orange band. The band is as thin as the line up to 10,000 and then opens like a trumpet: at 100,000 it goes from 77,000 to 143,000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-limit-of-the-titration", "source": "figs/M1/m1-02-limit-of-the-titration.py", "function": "trumpet", "labels": ["fig:gnt-limit"], "sha256": "f2da0068cbe3f6560fddb26c109b80bd19119aab7bdd7710b4c7738605f1e34f", "kind": "graph", "alt": "A graph with two logarithmic axes: the reported molar mass against the true one, from 1000 to 300,000 grams per mole. A straight blue line lies in an orange band. The band is as thin as the line up to 10,000 and then opens like a trumpet: at 100,000 it goes from 77,000 to 143,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

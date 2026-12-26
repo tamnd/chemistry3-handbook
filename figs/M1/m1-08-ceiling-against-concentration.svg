@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.43pt" height="192.07pt" viewBox="0 0 361.43 192.07">
 <!-- figure m1-08-ceiling-against-concentration from figs/M1/m1-08-ceiling-against-concentration.py, function f; fig:cei-against-concentration -->
-<metadata id="m3-figure">{"name": "m1-08-ceiling-against-concentration", "source": "figs/M1/m1-08-ceiling-against-concentration.py", "function": "f", "labels": ["fig:cei-against-concentration"], "sha256": "8471b877404b717fd3d3dcf227e701c103b5349b9760af9e5e68729a03150a7c", "kind": "graph", "alt": "Ceiling temperature against the concentration of the monomer, from 0.001 to 10 moles per litre in steps of ten. The line climbs from 118 over 164, 223 and 301 to 400 degrees Celsius for the pure liquid. Under the line chains can grow, over it they open."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-ceiling-against-concentration", "source": "figs/M1/m1-08-ceiling-against-concentration.py", "function": "f", "labels": ["fig:cei-against-concentration"], "sha256": "3fae466959b1b07d562ea8ad27974debf31950666ffad091fcc858445e04bdc0", "kind": "graph", "alt": "Ceiling temperature against the concentration of the monomer, from 0.001 to 10 moles per litre in steps of ten. The line climbs from 118 over 164, 223 and 301 to 400 degrees Celsius for the pure liquid. Under the line chains can grow, over it they open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

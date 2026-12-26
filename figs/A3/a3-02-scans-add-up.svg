@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-02-scans-add-up from figs/A3/a3-02-mean.py, function scans; fig:noi-scans -->
-<metadata id="m3-figure">{"name": "a3-02-scans-add-up", "source": "figs/A3/a3-02-mean.py", "function": "scans", "labels": ["fig:noi-scans"], "sha256": "8fb0202f5e8495bd3c49c214635925cdb6cae7567c7018ca12fc25d8892efbf4", "kind": "spectrum", "alt": "Four lines under each other with the same scale: after 1, 4, 16 and 64 scans. In the first line a thick fur hides everything. In the second one a bump in the middle can be guessed. In the third it stands out, and in the fourth a calm hill stands on a nearly level line. The number at the right is the signal-to-noise ratio: 1, 2, 4 and 8."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-scans-add-up", "source": "figs/A3/a3-02-mean.py", "function": "scans", "labels": ["fig:noi-scans"], "sha256": "d59129ed801a5971fe3925a331fc4a917e35abe566d33d76c1b98a2327aca61e", "kind": "spectrum", "alt": "Four lines under each other with the same scale: after 1, 4, 16 and 64 scans. In the first line a thick fur hides everything. In the second one a bump in the middle can be guessed. In the third it stands out, and in the fourth a calm hill stands on a nearly level line. The number at the right is the signal-to-noise ratio: 1, 2, 4 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

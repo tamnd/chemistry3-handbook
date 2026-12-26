@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.79pt" height="158.47pt" viewBox="0 0 294.79 158.47">
 <!-- figure a3-01-problem-open-box from figs/A3/a3-01-problem-open-box.py, function box; fig:ins-problem-open-box -->
-<metadata id="m3-figure">{"name": "a3-01-problem-open-box", "source": "figs/A3/a3-01-problem-open-box.py", "function": "box", "labels": ["fig:ins-problem-open-box"], "sha256": "fabde725c364908b1254ce0ac01c479426170dbacc200bb93dc5b76a85276f26", "kind": "apparatus", "alt": "An open box from above. A lamp on the left sends a band of light through a round cup to a black end on the right. A diode stands beside the cup, at a right angle to the band. Two wires go from it to a converter, and from there one goes to a screen with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-problem-open-box", "source": "figs/A3/a3-01-problem-open-box.py", "function": "box", "labels": ["fig:ins-problem-open-box"], "sha256": "552990c1ca7bfa2cb6d8e5b95ca109acab42e73c731f7a163a427609c805f374", "kind": "apparatus", "alt": "An open box from above. A lamp on the left sends a band of light through a round cup to a black end on the right. A diode stands beside the cup, at a right angle to the band. Two wires go from it to a converter, and from there one goes to a screen with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

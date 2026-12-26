@@ -30,7 +30,7 @@ No person has done @lab:cop-two-ratios-from-points yet. All numbers on its page 
 
 ## Where it goes
 
-In Chapter 10 the ends stay alive, and one can write a block of A and then a block of B on purpose. Volume M2 asks when chains with two kinds of units crystallize, and Volume M4 why two sorts of chains part from each other. The same square diagram for vapour and liquid is in Volume P3.
+In Chapter 10 the ends stay alive, and one can write a block of A and then a block of B on purpose. Volume M4 asks when chains with two kinds of units crystallize, and why two sorts of chains part from each other. The same square diagram for vapour and liquid is in Volume P3.
 
 ## Other books
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.07pt" height="134.61pt" viewBox="0 0 357.07 134.61">
 <!-- figure a3-01-half-is-not-half from figs/A3/a3-01-half-is-not-half.py, function half; fig:ins-half -->
-<metadata id="m3-figure">{"name": "a3-01-half-is-not-half", "source": "figs/A3/a3-01-half-is-not-half.py", "function": "half", "labels": ["fig:ins-half"], "sha256": "6b2dc3e1d63f678870c8840fedaa5534ed7550fb0215b92817a9474cbaafed54", "kind": "drawing", "alt": "Two rows of eight grey cards from black to white. In the upper row the light grows in equal steps, and the second card is already a middle grey. In the lower row the value grows in equal steps, and the greys look evenly spaced."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-half-is-not-half", "source": "figs/A3/a3-01-half-is-not-half.py", "function": "half", "labels": ["fig:ins-half"], "sha256": "374b72c194415c4ef78c691ec2779e29a83ccd4d8d8d99c91ce4755326082455", "kind": "drawing", "alt": "Two rows of eight grey cards from black to white. In the upper row the light grows in equal steps, and the second card is already a middle grey. In the lower row the value grows in equal steps, and the greys look evenly spaced."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

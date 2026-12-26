@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m1-05-flory-1936 from figs/M1/m1-05-flory-1936.py, function thought; fig:flr-flory-1936 -->
-<metadata id="m3-figure">{"name": "m1-05-flory-1936", "source": "figs/M1/m1-05-flory-1936.py", "function": "thought", "labels": ["fig:flr-flory-1936"], "sha256": "af2cb63d478e2317b8c9fed5cd4707a8466b0b1c4b816ff949931df88e0ba77f", "kind": "story", "alt": "Two panels. Left, with the title a chance for each length: three chains of 2, 6 and 12 squares with different signs p 2, p 6 and p 12 at their ends. Right, with the title one chance for all: the same three chains, and each one has the same p at its end. Below: 1934, Flory comes to DuPont, and 1936, the paper."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-flory-1936", "source": "figs/M1/m1-05-flory-1936.py", "function": "thought", "labels": ["fig:flr-flory-1936"], "sha256": "9a429969a255d6aeebfc09e2937a242c9432b3af41240c239465f7da5992d771", "kind": "story", "alt": "Two panels. Left, with the title a chance for each length: three chains of 2, 6 and 12 squares with different signs p 2, p 6 and p 12 at their ends. Right, with the title one chance for all: the same three chains, and each one has the same p at its end. Below: 1934, Flory comes to DuPont, and 1936, the paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

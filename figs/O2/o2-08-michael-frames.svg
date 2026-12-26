@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-08-michael-frames from figs/O2/o2-08-michael-frames.py, function michael; fig:mic-michael -->
-<metadata id="m3-figure">{"name": "o2-08-michael-frames", "source": "figs/O2/o2-08-michael-frames.py", "function": "michael", "labels": ["fig:mic-michael"], "sha256": "4b03f3db9695458d9eabab66596ac18c2a27bb21d4480d183f0926b2d051b77e", "kind": "mechanism", "alt": "Four fields. 1, with the letter H: ethoxide takes a proton from the CH2 group of diethyl propanedioate. 2, with the letter E: the pair of the enolate, orange, goes to the CH2 end of but-3-en-2-one, blue, and the pairs of the enone move to its oxygen atom. 3: a thick new bond joins the orange and the blue part, and the new enolate takes a proton from ethanol. 4: the product with three C=O groups."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-michael-frames", "source": "figs/O2/o2-08-michael-frames.py", "function": "michael", "labels": ["fig:mic-michael"], "sha256": "d019dcad69587b6ce7ee234799788c412b0288736c9300922da1719fef4a5390", "kind": "mechanism", "alt": "Four fields. 1, with the letter H: ethoxide takes a proton from the CH2 group of diethyl propanedioate. 2, with the letter E: the pair of the enolate, orange, goes to the CH2 end of but-3-en-2-one, blue, and the pairs of the enone move to its oxygen atom. 3: a thick new bond joins the orange and the blue part, and the new enolate takes a proton from ethanol. 4: the product with three C=O groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

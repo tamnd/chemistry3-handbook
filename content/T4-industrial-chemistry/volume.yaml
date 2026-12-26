@@ -1,0 +1,31 @@
+code: T4
+title: Industrial Chemistry
+description: >-
+  Look round the room you sit in. The paint, the bottle, the shirt and half of the nitrogen in your own protein were once inside a plant that you have never seen. This volume takes you through these plants. You follow a nitrogen atom from the air to a plate and a carbon atom from a gas field to a bottle. You find out why a cold reaction is run hot, why nobody can make chlorine without caustic soda, why the furnace must be left after a fraction of a second, and what is done with a hill of gypsum that nobody asked for. For each product you draw up the same small account: what goes in, what comes out, how much energy, how much carbon dioxide. The volume tells no one how to make anything. It shows how such a plant thinks, what it leaves behind, and what the people on the other side of the fence have the right to know.
+slug: industrial-chemistry
+level: undergraduate
+year: 3
+budget: 440                      # the number of the catalogue; the plan needs more and gets a new number from the built Chapters 3 and 4 (plan, Section 2.3)
+prerequisites: [T1, I1, O2]
+math3: []
+phys3: []
+cas: [45, 49]
+units: SI
+lean_lib: T4
+thermo: nbs270
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-from-coal-tar-to-colour
+  - 02-feedstocks-and-the-product-tree
+  - 03-hydrogen-and-synthesis-gas
+  - 04-the-haber-bosch-process
+  - 05-nitric-acid-and-fertilizer
+  - 06-sulfuric-acid
+  - 07-salt-chlorine-and-soda
+  - 08-phosphorus-potash-and-titanium-white
+  - 09-cracking
+  - 10-from-alkenes-to-everything
+  - 11-aromatics-dyes-and-intermediates
+  - 12-methanol-and-acetic-acid
+  - 13-industry-as-an-ecosystem
+  - 14-living-beside-a-plant

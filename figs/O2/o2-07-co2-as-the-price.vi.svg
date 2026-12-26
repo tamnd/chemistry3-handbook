@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-07-co2-as-the-price from figs/O2/o2-07-co2-as-the-price.py, function price; fig:ald-price -->
-<metadata id="m3-figure">{"name": "o2-07-co2-as-the-price", "source": "figs/O2/o2-07-co2-as-the-price.py", "function": "price", "labels": ["fig:ald-price"], "sha256": "804a90625d9d0b1b38016807040b0364c16564d29326c7e5dbc0026f46a7238b", "kind": "energy-profile", "sidecar": "47f70f4d3babe92b913c2381d4dffb972f7fd5096089f42e79bbae6721bd22ab", "alt": "Two pictures with one axis of energy. Left, two acetyl groups and, 28 kJ/mol higher, the chain with four carbon atoms. Right, an acetyl and a malonyl group and, 4 kJ/mol lower, the chain with four carbon atoms and carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-co2-as-the-price", "source": "figs/O2/o2-07-co2-as-the-price.py", "function": "price", "labels": ["fig:ald-price"], "sha256": "74381c9d848785032d19b0e08b07162f7844753560fac9749da10cd552b94244", "kind": "energy-profile", "sidecar": "47f70f4d3babe92b913c2381d4dffb972f7fd5096089f42e79bbae6721bd22ab", "alt": "Two pictures with one axis of energy. Left, two acetyl groups and, 28 kJ/mol higher, the chain with four carbon atoms. Right, an acetyl and a malonyl group and, 4 kJ/mol lower, the chain with four carbon atoms and carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

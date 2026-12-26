@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e2-12-where-waste-goes from figs/E2/e2-12-graphs.py, function ways; fig:wst-where -->
-<metadata id="m3-figure">{"name": "e2-12-where-waste-goes", "source": "figs/E2/e2-12-graphs.py", "function": "ways", "labels": ["fig:wst-where"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Two bars of the same length. 1960: 94 percent buried, 6 percent recycled. 2018: 50.0 percent buried, 11.8 burnt, 23.6 recycled, 8.5 compost, 6.1 food in other ways."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-where-waste-goes", "source": "figs/E2/e2-12-graphs.py", "function": "ways", "labels": ["fig:wst-where"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Two bars of the same length. 1960: 94 percent buried, 6 percent recycled. 2018: 50.0 percent buried, 11.8 burnt, 23.6 recycled, 8.5 compost, 6.1 food in other ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

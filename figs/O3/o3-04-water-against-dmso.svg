@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure o3-04-water-against-dmso from figs/O3/o3-04-water-against-dmso.py, function points; fig:sup-water-dmso -->
-<metadata id="m3-figure">{"name": "o3-04-water-against-dmso", "source": "figs/O3/o3-04-water-against-dmso.py", "function": "points", "labels": ["fig:sup-water-dmso"], "sha256": "6829b6d98bc66fcd1adad516ebd4450c0a202692eb58c27d0c7ea6ad336c148f", "kind": "graph", "alt": "Eleven points: pKa in DMSO against pKa in water, with a thin line of equal numbers. Methanol, ethanol and trifluoroethanol stand 11 to 14 units above the line, phenol, acetic acid and benzoic acid 7 to 8, 4-nitrophenol, benzenethiol and cyclopentadiene 3 to 4, and the two cations on the line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-water-against-dmso", "source": "figs/O3/o3-04-water-against-dmso.py", "function": "points", "labels": ["fig:sup-water-dmso"], "sha256": "41549046e233ac75c3f430817dc13b68408ccef3bf9f7a5a5350bd13352c04e8", "kind": "graph", "alt": "Eleven points: pKa in DMSO against pKa in water, with a thin line of equal numbers. Methanol, ethanol and trifluoroethanol stand 11 to 14 units above the line, phenol, acetic acid and benzoic acid 7 to 8, 4-nitrophenol, benzenethiol and cyclopentadiene 3 to 4, and the two cations on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

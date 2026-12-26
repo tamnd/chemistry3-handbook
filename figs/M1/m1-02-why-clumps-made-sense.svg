@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m1-02-why-clumps-made-sense from figs/M1/m1-02-why-clumps-made-sense.py, function sense; fig:gnt-why-clumps -->
-<metadata id="m3-figure">{"name": "m1-02-why-clumps-made-sense", "source": "figs/M1/m1-02-why-clumps-made-sense.py", "function": "sense", "labels": ["fig:gnt-why-clumps"], "sha256": "fccb60a3d60cd38cbbb00f74d6131fdfe1c02e836109ecb4a7424c547de56c3c", "kind": "story", "alt": "A table with four facts and the answer of the clump and of the chain to each: large particles in a solution, no crystals, a small box in the X-rays, and a freezing point that hardly falls. Each picture has an answer in each row."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-why-clumps-made-sense", "source": "figs/M1/m1-02-why-clumps-made-sense.py", "function": "sense", "labels": ["fig:gnt-why-clumps"], "sha256": "6d0a9e68c0e35047356cdf2edeba81ee106290e1f22977e15a4fe41f7b84284a", "kind": "story", "alt": "A table with four facts and the answer of the clump and of the chain to each: large particles in a solution, no crystals, a small box in the X-rays, and a freezing point that hardly falls. Each picture has an answer in each row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

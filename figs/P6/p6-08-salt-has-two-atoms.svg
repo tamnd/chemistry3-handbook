@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-08-salt-has-two-atoms from figs/P6/p6-08-salt-has-two-atoms.py, function f; fig:qui-salt-six -->
-<metadata id="m3-figure">{"name": "p6-08-salt-has-two-atoms", "source": "figs/P6/p6-08-salt-has-two-atoms.py", "function": "f", "labels": ["fig:qui-salt-six"], "sha256": "2d8803fdd812372041f2a9ae7806738e1efe292eb21ae9c6094f273510caa5f8", "kind": "drawing", "alt": "Left: a layer of salt with small sodium and large chloride by turns, and a ring around one pair. Right: the pair drawn large, each ion with three double arrows in three directions, six in all."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-salt-has-two-atoms", "source": "figs/P6/p6-08-salt-has-two-atoms.py", "function": "f", "labels": ["fig:qui-salt-six"], "sha256": "3360c50eeea477fd30b9d53e7f3c19748bb83c41a33f4b4e8b08fdcb083785ac", "kind": "drawing", "alt": "Left: a layer of salt with small sodium and large chloride by turns, and a ring around one pair. Right: the pair drawn large, each ion with three double arrows in three directions, six in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
