@@ -1,1 +1,0 @@
-- Fixed: In four moving figures of O1 (`ring-with-a-lock`, `bridge-turn`, `diene-turns`, `flat-six-atoms-turn`) a label left the picture at some places of the sliders. All labels now stay inside.
