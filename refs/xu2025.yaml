@@ -13,3 +13,4 @@ open: true
 note: "The weak bands of manganese(II) in water at 304, 336, 357, 401, 433 and 530 nm, and a straight line of absorbance against the mass in one litre at 401 nm in a layer of 100 mm: slope 0.00668 for 1 g/L. Licence CC BY-NC-ND 4.0, so the book cites single numbers."
 uses:
   I2/05: "The strength of the largest band of manganese(II) with water, 0.037 L/(mol cm), computed from the slope."
+  P5/09: "The weakest colour of the chapter, manganese(II) with water."

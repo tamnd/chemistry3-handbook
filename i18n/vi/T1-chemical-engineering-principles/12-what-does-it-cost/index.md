@@ -1,7 +1,7 @@
 ---
 title: Tốn bao nhiêu tiền?
 source: content/T1-chemical-engineering-principles/12-what-does-it-cost/index.md
-source_hash: 3dcb1cb6
+source_hash: 37973970
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Sau chương này, bạn có thể:
 3. Một khối lập phương có cạnh 1 m. Bạn làm cạnh dài gấp đôi. Thể tích và diện tích bề mặt của nó thay đổi thế nào?
 4. $2^{0{,}5}$ khoảng bao nhiêu? $2^{0{,}6}$ lớn hơn hay nhỏ hơn?
 
-Đây là các câu trả lời. Câu 1: 10 mol, chỉ cần một đường bao quanh cả nhà máy. Câu 2: 407 kg mỗi giờ. Câu 3: thể tích lớn gấp 8 lần và bề mặt gấp 4 lần. Câu 4: 1,41, còn $2^{0{,}6} = 1{,}52$ thì lớn hơn một chút. Vòng tuần hoàn nằm ở Chương 5, các nồi ở @sec:enf-second-pan, còn luỹ thừa có số mũ không nguyên ở Chương 5 của Tập F1. Nếu bạn chưa đọc về vòng tuần hoàn, hãy bỏ qua từ @sec:cos-loop-again đến @sec:cos-flat-valley. Phần còn lại của chương không cần đến chúng.
+Đây là các câu trả lời. Câu 1: 10 mol, chỉ cần một đường bao quanh cả nhà máy. Câu 2: 407 kg mỗi giờ. Câu 3: thể tích lớn gấp 8 lần và bề mặt gấp 4 lần. Câu 4: 1,41, còn $2^{0{,}6} = 1{,}52$ thì lớn hơn một chút. Vòng tuần hoàn nằm ở Chương 5, các nồi ở @sec:enf-second-pan, còn luỹ thừa có số mũ không nguyên ở Chương 2 của Tập F1 (@sec:lgs-between). Nếu bạn chưa đọc về vòng tuần hoàn, hãy bỏ qua từ @sec:cos-loop-again đến @sec:cos-flat-valley. Phần còn lại của chương không cần đến chúng.
 
 > **Nhiệt của một nhiên liệu.** Khi 1 kmol methane cháy, 802 MJ nhiệt được giải phóng nếu nước đi ra ở thể hơi. Nếu nước hoá lỏng, bạn được 890 MJ. Số thứ nhất là nhiệt trị thấp, số thứ hai là nhiệt trị cao, còn gọi là nhiệt trị *toàn phần*. Người ta bán khí theo số cao. Chương 9 giải thích vì sao. Ở đây bạn chỉ cần một điều: một gigajun khí là một lượng khí, và nó có một cái giá.
 

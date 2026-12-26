@@ -1,11 +1,11 @@
 title: Đọc một nhà máy
-budget: 36
+budget: 38
 concepts: [flow-sheet, unit-operation, control-volume]
 figures: [t1-01-opening-mill, t1-01-map-of-the-volume, t1-01-photo-with-outlines, t1-01-coffee-machine-two-ways, t1-01-look-here-first, t1-01-coffee-numbers, t1-01-where-are-forty-grams, t1-01-three-views-evaporator, t1-01-parts-of-a-flow-sheet, t1-01-text-to-drawing, t1-01-good-and-bad-sheet, t1-01-check-find-the-fault, t1-01-five-families, t1-01-same-box-other-name, t1-01-parting-by-a-difference, t1-01-family-tree-of-units, t1-01-check-families, t1-01-real-signs, t1-01-dotted-line, t1-01-line-to-move, t1-01-line-through-a-stream, t1-01-three-lines-round-a-kettle, t1-01-check-what-crosses, t1-01-mill-flow-sheet, t1-01-fibre-goes-to-the-boiler, t1-01-round-again, t1-01-mill-with-colours, t1-01-what-the-sheet-hides, t1-01-history-rillieux, t1-01-lab-kitchen-plant, t1-01-error-sheet-is-a-map, t1-01-summary-reading, t1-01-problem-waterworks, t1-01-problem-dairy]
 sims: []
 data: []
 sources: [epasugarcane1997, inventrillieux2026, parishesrillieux2026, wikipediadomesticwater2026, wikipediaunitoperation2026, wikipediawaterpurification2026]
 source: content/T1-chemical-engineering-principles/01-reading-a-plant/chapter.yaml
-source_hash: 11516f4b
+source_hash: fd918869
 translator: agent:vi-2026-12
 reviewed_by: ""

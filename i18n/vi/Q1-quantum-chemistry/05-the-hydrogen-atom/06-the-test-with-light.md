@@ -1,12 +1,12 @@
 ---
 title: Phép thử bằng ánh sáng
 source: content/Q1-quantum-chemistry/05-the-hydrogen-atom/06-the-test-with-light.md
-source_hash: 5ab9da0e
+source_hash: eb058427
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bây giờ đến hàng còn trống. Khi electron rơi từ một mức cao xuống một mức thấp hơn, một photon mang phần chênh lệch đi (@eq:lin-jump trong P1). Các vạch nhìn thấy được đều kết thúc ở mức $n = 2$ (@fig:hat-three-views-hydrogen-line). Vậy vạch đỏ có năng lượng
+Bây giờ đến hàng còn trống. Khi electron rơi từ một mức cao xuống một mức thấp hơn, một photon mang phần chênh lệch đi (@eq:lin-jump). Các vạch nhìn thấy được đều kết thúc ở mức $n = 2$ (@fig:hat-three-views-hydrogen-line). Vậy vạch đỏ có năng lượng
 $$ E_3 - E_2 = \qty{13.606}{eV}\times\left(\frac14 - \frac19\right) = \qty{1.8897}{eV}, $$
 và bước sóng của nó là $1239{,}84/1{,}8897 = 656{,}11$ nm. Bước sóng đo được là 656,46 nm.
 

@@ -1,0 +1,11 @@
+key: wikipediagene2026
+type: web
+title: "Gene"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Gene"
+accessed: 2026-12-26
+open: true
+note: "Read in parts: the two meanings of the word and its history."
+uses:
+  B3/01: "What the word gene has meant."

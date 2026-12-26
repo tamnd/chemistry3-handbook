@@ -1,7 +1,7 @@
 ---
 title: Thêm một mol nữa
 source: content/P3-chemical-thermodynamics/07-what-pushes-matter/01-one-more-mole.md
-source_hash: 334aa18c
+source_hash: 9e8a5319
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Hãy nhìn một cốc nước đường lớn trên bàn, ở nhiệt độ c�
 ## Mỗi chất một số hạng {#sec:pot-open-account}
 
 ::: derivation der:pot-open-account (Năng lượng Gibbs của một hệ có ranh giới mở) {lean="none: vi phân toàn phần của F1, Chương 6, với một cái tên cho mỗi độ dốc"}
-Trạng thái của một hỗn hợp A và B được xác định bởi nhiệt độ, áp suất và hai lượng chất. Vậy $G$ là hàm của bốn biến, $G(T, p, n_\mathrm{A}, n_\mathrm{B})$. Khi cả bốn cùng thay đổi một chút, độ biến thiên là tổng của bốn độ dốc, mỗi độ dốc nhân với bước nhỏ của riêng nó (@der:var-total ở tập F1):
+Trạng thái của một hỗn hợp A và B được xác định bởi nhiệt độ, áp suất và hai lượng chất. Vậy $G$ là hàm của bốn biến, $G(T, p, n_\mathrm{A}, n_\mathrm{B})$. Khi cả bốn cùng thay đổi một chút, độ biến thiên là tổng của bốn độ dốc, mỗi độ dốc nhân với bước nhỏ của riêng nó (@der:var-total):
 $$ \mathrm{d}G = \left(\frac{\partial G}{\partial T}\right)_{p,n}\mathrm{d}T + \left(\frac{\partial G}{\partial p}\right)_{T,n}\mathrm{d}p + \left(\frac{\partial G}{\partial n_\mathrm{A}}\right)_{T,p,n_\mathrm{B}}\mathrm{d}n_\mathrm{A} + \left(\frac{\partial G}{\partial n_\mathrm{B}}\right)_{T,p,n_\mathrm{A}}\mathrm{d}n_\mathrm{B}. $$
 Hai độ dốc đầu được lấy khi giữ nguyên cả hai lượng chất. Đó là một hệ kín, và Chương 6 đã tìm ra chúng rồi: đó là $-S$ và $V$. Hai độ dốc cuối thì mới. Mỗi độ dốc hỏi $G$ tăng bao nhiêu khi thêm một chút của một chất và giữ nguyên mọi thứ khác. Ta đặt tên cho chúng là $\mu_\mathrm{A}$ và $\mu_\mathrm{B}$. Khi ấy
 $$ \mathrm{d}G = -S\,\mathrm{d}T + V\,\mathrm{d}p + \mu_\mathrm{A}\,\mathrm{d}n_\mathrm{A} + \mu_\mathrm{B}\,\mathrm{d}n_\mathrm{B}. $$

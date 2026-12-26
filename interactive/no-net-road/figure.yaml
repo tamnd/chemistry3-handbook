@@ -1,0 +1,69 @@
+# B2, chapter 8. A count of molecules, invented numbers. Six helpers (oxaloacetate, 4 carbon atoms) at the start. An acetyl group brings 2 carbon atoms, and 2 leave
+# as CO2, so it adds 0 helpers. One pyruvate makes one helper (it takes one CO2 with it). One glucose takes two helpers (two CO2 leave, not drawn).
+# With no helper the circle stands still. The still picture is figs/B2/b2-08-road.py (b2-08-no-net-road).
+inputs:
+  - key: t
+    label: {en: "Acetyl groups from fat", vi: "Nhóm acetyl từ chất béo"}
+    min: 0
+    max: 20
+    step: 1
+    start: 8
+  - key: f
+    label: {en: "Pyruvate that fills the circle", vi: "Pyruvate lấp đầy chu trình"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: g
+    label: {en: "Glucose to make", vi: "Glucose cần làm"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: h
+    label: {en: "Helpers", vi: "Chất giúp việc"}
+    digits: 0
+  - key: b
+    label: {en: "Helpers that the acetyl groups added", vi: "Chất giúp việc do nhóm acetyl thêm vào"}
+    digits: 0
+  - key: c
+    label: {en: "CO₂ from the acetyl groups", vi: "CO₂ từ các nhóm acetyl"}
+    digits: 0
+  - key: u
+    label: {en: "Glucose made", vi: "Glucose làm ra"}
+    digits: 0
+say:
+  start:
+    en: "Six helpers wait. Send acetyl groups in, and count the helpers again."
+    vi: "Sáu chất giúp việc đang chờ. Cho nhóm acetyl vào, rồi đếm lại chất giúp việc."
+  turn:
+    en: "Each acetyl group brings two carbon atoms, and two leave. Six helpers stay six."
+    vi: "Mỗi nhóm acetyl mang vào hai nguyên tử carbon, và hai nguyên tử đi ra. Sáu chất giúp việc vẫn là sáu."
+  fill:
+    en: "Each pyruvate makes one new helper. The acetyl groups make none."
+    vi: "Mỗi pyruvate tạo một chất giúp việc mới. Các nhóm acetyl không tạo thêm chất nào."
+  sugar:
+    en: "Each glucose took two helpers. No acetyl group brings them back."
+    vi: "Mỗi glucose đã lấy đi hai chất giúp việc. Không nhóm acetyl nào đưa chúng trở lại."
+  short:
+    en: "One helper is left. That is not enough for one more glucose."
+    vi: "Còn một chất giúp việc. Như vậy không đủ cho thêm một glucose."
+  stop:
+    en: "No helper is left. The circle stands still, and the acetyl groups wait."
+    vi: "Không còn chất giúp việc nào. Chu trình đứng yên, và các nhóm acetyl phải chờ."
+checks:
+  - in: {t: 8, f: 0, g: 0}
+    out: {h: 6.0, c: 16.0, b: 0.0, u: 0.0, say: turn}
+  - in: {t: 0, f: 0, g: 0}
+    out: {h: 6.0, c: 0.0, b: 0.0, u: 0.0, say: start}
+  - in: {t: 20, f: 0, g: 2}
+    out: {h: 2.0, c: 40.0, b: 0.0, u: 2.0, say: sugar}
+  - in: {t: 20, f: 6, g: 0}
+    out: {h: 12.0, c: 40.0, b: 0.0, u: 0.0, say: fill}
+  - in: {t: 20, f: 0, g: 3}
+    out: {h: 0.0, c: 0.0, b: 0.0, u: 3.0, say: stop}
+  - in: {t: 5, f: 1, g: 6}
+    out: {h: 1.0, c: 10.0, b: 0.0, u: 3.0, say: short}
+  - in: {t: 20, f: 6, g: 6}
+    out: {h: 0.0, c: 0.0, b: 0.0, u: 6.0, say: stop}

@@ -82,7 +82,7 @@ The time $x^2/D$ for water at 25 °C against the way. Each mark is a factor of t
 
 ## What the units cannot see {#sec:uni-cannot-see}
 
-We took $C = 1$. The units did not say so, for a pure number has no unit. In volume F2, @ex:bat-a-day-or-a-second uses $t = x^2/(2D)$. That fits a way along one line. For a molecule that may go in all three directions of space the 2 becomes a 6. All three pass the test of the units. So take our 12 hours as "hours, and not seconds or years", and not as a time to set a clock by.
+We took $C = 1$. The units did not say so, for a pure number has no unit. @ex:bat-a-day-or-a-second uses $t = x^2/(2D)$. That fits a way along one line. For a molecule that may go in all three directions of space the 2 becomes a 6. All three pass the test of the units. So take our 12 hours as "hours, and not seconds or years", and not as a time to set a clock by.
 
 There is a second limit, and it is in the first line of the derivation. We assumed that nothing else plays a part. If the glass is warm on one side, the water flows, and the molecule rides along. Then a speed comes in, and with a speed there is another way to make a time: $x$ divided by the speed. The units give you the formula only when you give them the right list.
 

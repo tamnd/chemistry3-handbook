@@ -513,6 +513,12 @@ symbols:
     concept: rate-of-reaction
     volume: P2/06-how-fast
     local: true
+  - latex: r
+    macro: ""
+    meaning: rate of reaction
+    concept: rate-of-reaction
+    volume: P4
+    local: true
   - latex: k
     macro: ""
     meaning: rate constant of a first-order reaction

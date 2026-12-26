@@ -1,0 +1,15 @@
+id: n-2-sulfanylethyl-ethanamide
+name: N-(2-sulfanylethyl)ethanamide
+formula: C4H9NOS
+charge: 0
+smiles: "CC(=O)NCCS"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-1.979, -0.429]
+    - [-1.113, 0.071]
+    - [-1.113, 1.071]
+    - [-0.247, -0.429]
+    - [0.619, 0.071]
+    - [1.485, -0.429]
+    - [2.351, 0.071]

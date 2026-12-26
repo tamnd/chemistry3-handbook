@@ -45,7 +45,7 @@ $$Y = \frac{p}{p + p_{50}} . $$ {#eq:hbn-one-seat}
 :::
 
 ::: lean der:hbn-one-seat
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng phần đi vào và phần đi ra bằng nhau khi và chỉ khi $Y = p/(p + p_{50})$. Nó cũng kiểm tra rằng $Y$ tăng theo áp suất, không bao giờ đạt đến 1, và bằng một nửa tại $p_{50}$ và không ở áp suất nào khác. Hai tốc độ thì đưa vào làm giả thiết: một tốc độ tỉ lệ với $p$ và với số chỗ còn trống, tốc độ kia tỉ lệ với số chỗ đã có khách. Một chất chuyên chở thật có làm như thế hay không thì chỉ phép đo mới nói được.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra rằng phần đi vào và phần đi ra cân bằng khi và chỉ khi $Y = p/(p + p_{50})$. Nó cũng kiểm tra rằng $Y$ tăng theo áp suất, không bao giờ tới 1, và bằng một nửa tại $p_{50}$ chứ không ở áp suất nào khác. Hai tốc độ được đưa vào nguyên như thế: một tốc độ tỉ lệ với $p$ và với số chỗ trống, tốc độ kia tỉ lệ với số chỗ đã có khách. Một chất chở thật có như vậy hay không thì chỉ phép đo mới nói được.
 :::
 
 Bạn có thể đi tới cùng phương trình ấy từ định luật tác dụng khối lượng (@law:far-mass-action). Khi đó $K = Y/((1 - Y)\,p)$, và $p_{50} = 1/K$. Chỗ ngồi giữ khách càng tốt thì áp suất nửa đầy càng nhỏ. Vậy $p_{50}$ là thước đo *độ giữ chặt*, nhưng nó chạy ngược chiều: áp suất nửa đầy thấp nghĩa là giữ chặt.

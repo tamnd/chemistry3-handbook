@@ -1,0 +1,13 @@
+key: westheimer1961
+type: article
+authors: [F. H. Westheimer]
+title: "The Magnitude of the Primary Kinetic Isotope Effect for Compounds of Hydrogen and Deuterium"
+journal: "Chemical Reviews"
+volume: 61
+year: 1961
+pages: "265-273"
+doi: 10.1021/cr60211a004
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/08: "For the history note. Only the title."

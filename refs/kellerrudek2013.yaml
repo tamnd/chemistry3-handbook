@@ -14,3 +14,4 @@ open: true
 note: "The atlas itself was used, for the band of fluorine by R. K. Steunenberg and R. C. Vogel (1956), from 210 to 500 nm, and for the values of bromine that the Jet Propulsion Laboratory recommends (2011), from 510 to 650 nm and at 420 nm. The atlas asks for this citation. Of the paper only the title page was read."
 uses:
   I1/11: "The band of fluorine with its top at 284.5 nm, and the long foot of bromine."
+  P5/08: "The file of iodine vapour from 400 to 700 nm by Saiz-Lopez and others (2004), read on 2026-12-25 from the copy of the atlas at Zenodo, state of 24 June 2013."

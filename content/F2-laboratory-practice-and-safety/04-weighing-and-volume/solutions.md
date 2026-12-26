@@ -206,7 +206,7 @@ A cylinder of 100 mL may be wrong by 0.35 mL [@hughes1959]. It takes one reading
 Sure enough: the lean of 2.5 g is almost three times the typical error of the mean. It would be a tenth of the lean after about 120 pours. More pours after that are of no use.
 :::
 ::: hint exr:wei-how-many-pours
-The mean of $N$ pours scatters by $s/\sqrt{N}$ (F3, @law:sca-mean-of-many). Compare this with the distance between the mean and 99.7 g.
+The mean of $N$ pours scatters by $s/\sqrt{N}$ (@law:sca-mean-of-many). Compare this with the distance between the mean and 99.7 g.
 :::
 ::: solution exr:wei-how-many-pours
 The lean is $99.7 - 97.2 = 2.5$ g. The mean of ten pours has a typical error of $2.7/\sqrt{10} = 0.85$ g. So the lean is 2.9 times this error. If a jug had no lean, ten pours would miss by so much only about twice in a hundred times. F3, Chapter 7, shows how to find such a number.

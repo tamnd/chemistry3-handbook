@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-biochemistry/01-the-cell-as-a-chemist-sees-it/notes.md
-source_hash: 337807be
+source_hash: 40f8d65b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Năm 2001, R. John Ellis đặt tên cho bài viết của mình về sự chậ
 
 ## Từ đây đi tiếp
 
-Khoảng cách 6,7 nm trở lại ở Chương 7, nơi một enzyme chờ phân tử tiếp theo của mình. Chương 2 xây một hệ đệm cho 34 proton tự do, còn Chương 14 đi theo glutamate và những phân tử nhỏ khác. Trong Tập B2, chính tế bào này có bảng cân đối năng lượng đầy đủ. Tế bào chia thành phòng thế nào và đường sá của nó được xây ra sao thì sách sinh học kể. Vật lí của chuyển động trong đám đông nằm ở *Physics 3.0*, Tập B3.
+Chương 2 xây một hệ đệm cho 34 proton tự do, còn Chương 14 đi theo glutamate và những phân tử nhỏ khác. Trong Tập B2, chính tế bào này có bảng cân đối năng lượng đầy đủ. Tế bào chia thành phòng thế nào và đường sá của nó được xây ra sao thì sách sinh học kể. Vật lí của chuyển động trong đám đông nằm ở *Physics 3.0*, Tập B3.
 
 ## Sách khác
 

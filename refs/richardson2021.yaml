@@ -1,0 +1,14 @@
+key: richardson2021
+type: article
+authors: [Katherine H. Richardson, John J. Wright, Mantas Šimėnas, Jacqueline Thiemann, Ana M. Esteves, Gemma McGuire, William K. Myers, John J. L. Morton, Michael Hippler, Marc M. Nowaczyk, Guy T. Hanke, Maxie M. Roessler]
+title: "Functional basis of electron transport within photosynthetic complex I"
+journal: Nature Communications
+volume: 12
+pages: 5387
+year: 2021
+doi: 10.1038/s41467-021-25527-1
+accessed: 2026-12-25
+open: true
+note: "Potentials of three clusters in one protein, measured in films of the protein. CC BY."
+uses:
+  B2/04: "Three clusters of one kind in one protein with different potentials."

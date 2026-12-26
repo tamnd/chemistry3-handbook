@@ -1,0 +1,15 @@
+key: calbet2020
+type: article
+authors: [Jose A. L. Calbet, Saúl Martín-Rodríguez, Marcos Martin-Rincon, David Morales-Alamo]
+title: "An integrative approach to the regulation of mitochondrial respiration during exercise: Focus on high-intensity exercise"
+journal: Redox Biology
+volume: 35
+year: 2020
+pages: "101478"
+doi: 10.1016/j.redox.2020.101478
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7284910/
+accessed: 2026-12-25
+open: true
+note: "A review under CC BY. We read the part on the first seconds of a sprint."
+uses:
+  B2/03: "How much more ATP the hardest work uses than rest does, and how soon the phosphocreatine of a sprint is used up."

@@ -1,0 +1,11 @@
+molecule,kind,steps,origin_cm,area_cm
+CO,dipole,1,2143.271,1.032e-17
+CO,dipole,2,4260.062,7.66e-20
+CO,dipole,3,6350.439,4.60e-22
+CO,dipole,4,8414.469,1.64e-24
+CO,quadrupole,1,2143.271,1.386e-26
+CO,quadrupole,2,4260.062,1.12e-29
+HCl,dipole,1,2885.976,6.274e-18
+HCl,dipole,2,5667.983,1.531e-19
+HCl,dipole,3,8346.777,1.152e-21
+HCl,dipole,4,10922.827,4.43e-24
