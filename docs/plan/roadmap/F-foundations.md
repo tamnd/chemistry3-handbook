@@ -491,7 +491,7 @@ state: 2026-12
 
 **Lean.** Only the small quantitative arguments: the box model of a gas with constant emission has one steady state, equal to emission times lifetime, and approaches it as an exponential; the layer lines of a helix come from a Fourier series; a chlorine cycle is catalytic because the net reaction does not contain chlorine. Lean says nothing about who deserves credit. For that you need archives, dates and fair judgement.
 
-**Links.** Uses F6, B1 and Q1; physics3:F14 tells the sibling story. The science of the ozone layer is in E3, batteries in M9, polyolefins in M11, superheavy elements in I12, frameworks in M13, and handedness in X5.
+**Links.** Uses F6, B1 and Q1; physics3:F14 tells the sibling story. The science of the ozone layer is in E2, batteries in M9, polyolefins in M11, superheavy elements in I12, frameworks in M13, and handedness in X5.
 
 ### F13 Doing Research in Chemistry
 
@@ -673,7 +673,7 @@ state: 2026-12
 | CIP descriptors R, S, E, Z (the naming rule) | F4, 11 | O1, X5 |
 | SMILES and InChI, first contact | F4, 12 | F5, F9 |
 | Formula parsing and tests of code | F5, 1 and 2 | F9, T1 |
-| Stiff rate equations in practice | F5, 8 | P4, E3, P17 |
+| Stiff rate equations in practice | F5, 8 | P4, E4, P17 |
 | Peak integration and baselines | F5, 6 | A3 |
 | Phlogiston and the chemical revolution | F6, 4 and 5 | S6, F11 |
 | The Karlsruhe congress and atomic weights | F6, 6 and 7 | S20, P1 |
@@ -697,7 +697,7 @@ state: 2026-12
 | Molecular shape and the full Hamiltonian | F11, 6 | Q1, X9 |
 | Reduction and emergence in chemistry | F11, 7 and 8 | F12 |
 | The instrument revolution | F12, 2 | A2, A3 |
-| CFC history and the Montreal Protocol | F12, 11 | E3 |
+| CFC history and the Montreal Protocol | F12, 11 | E2 |
 | Preregistration and controls in chemistry | F13, 4 and 5 | F16, X8 |
 | Proof of identity for a new compound | F13, 8 | O4, A2 |
 | Johnstone's triangle | F14, 1 | F16 |
