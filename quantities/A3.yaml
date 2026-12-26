@@ -22,7 +22,7 @@
   dim: T^-1
   unit: Hz
   home: A3/02-noise
-- symbol: s_\mathrm{st}
+- symbol: s
   name: share of stray light in the light of the detector
   dim: 1
   unit: 1
@@ -44,11 +44,6 @@
   home: A3/04-build-a-spectrometer
 - symbol: x
   name: place on the scale of a spectrometer
-  dim: L
-  unit: m
-  home: A3/04-build-a-spectrometer
-- symbol: w_\mathrm{s}
-  name: width of a slit
   dim: L
   unit: m
   home: A3/04-build-a-spectrometer
