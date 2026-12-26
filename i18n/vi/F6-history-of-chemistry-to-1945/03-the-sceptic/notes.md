@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-history-of-chemistry-to-1945/03-the-sceptic/notes.md
-source_hash: f27a62ed
+source_hash: adc648a3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một chất màu nói "acid" hay "không phải acid" đến nay vẫn là phé
 
 ## Chương này dẫn đến đâu
 
-Ở Chương 4, có người đốt kim loại rồi cân, và kết quả lạ đến nỗi người ta gán cho một chất một trọng lượng nhỏ hơn 0. Ở Chương 5, cái đĩa cân thứ ba cuối cùng cũng có mặt: ba người có không khí trong tay, và một trong ba lập một danh sách những vật đơn giản. Ở Chương 6, vị khách không có mặt trong khu vườn sẽ đến, đó là nguyên tử. Chất chỉ thị có nhà ở S10, còn nguyên tố ở S8. Chiếc lá làm ra đường như thế nào thì C12 sẽ kể.
+Ở Chương 4, có người đốt kim loại rồi cân, và kết quả lạ đến nỗi người ta gán cho một chất một trọng lượng nhỏ hơn 0. Ở Chương 5, cái đĩa cân thứ ba cuối cùng cũng có mặt: ba người có không khí trong tay, và một trong ba lập một danh sách những vật đơn giản. Ở Chương 6, vị khách không có mặt trong khu vườn sẽ đến, đó là nguyên tử. Chất chỉ thị có nhà ở S10, còn nguyên tố ở S8. Chiếc lá làm ra đường như thế nào thì B2 sẽ kể.
 
 ## Đọc thêm ở đâu
 
