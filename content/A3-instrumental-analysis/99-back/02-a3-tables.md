@@ -79,7 +79,7 @@ Atoms in the upper level for one atom in the lower level, computed from the rule
 
 ## Four standards on one column {#sec:a3-table-furan}
 
-Four solutions of one furan, each injected once. We read the numbers from the open files of a group in Aachen [@fischer2023]. The plates are computed from the time and the width (@sec:clm-ten).
+Four solutions of one furan, each injected once. (Why nobody takes such a substance lightly stands in @sec:clm-when.) We read the numbers from the open files of a group in Aachen [@fischer2023]. The plates are computed from the time and the width (@sec:clm-ten).
 
 | Concentration in mg/mL | 0.10 | 0.25 | 0.50 | 1.00 |
 | --- | --: | --: | --: | --: |
