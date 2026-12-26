@@ -1,0 +1,12 @@
+key: bagmark2024
+type: thesis
+authors: [Gustav Bågmark]
+title: "Mixing Time Prediction in Stirred Tanks Using Empirical Methods and Computational Fluid Dynamics"
+publisher: Lund University
+year: 2024
+url: https://lup.lub.lu.se/student-papers/record/9162472
+accessed: 2026-12-25
+open: true
+note: "A thesis for a master's degree. It prints the correlation of Grenville for the mixing time of a tank with baffles, and compares it with own measurements: 3.7 s against 3.4 s, and 7.5 s against 7.1 s."
+uses:
+  T2/05: "The correlation for the mixing time of a stirred tank and two tests of it."

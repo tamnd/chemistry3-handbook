@@ -1,0 +1,11 @@
+key: jacobi2004
+type: article
+authors: [A. Jacobi, J. Martin, J. Mitchell, T. Newell]
+title: "Work in Progress: A Concept Inventory for Heat Transfer"
+journal: 34th Annual Frontiers in Education, 2004
+year: 2004
+doi: 10.1109/fie.2004.1408538
+open: false
+note: Only the title was read, in the record of Crossref, so no sentence rests on it.
+uses:
+  T2/05: "Named in the notes as a paper that was not opened."

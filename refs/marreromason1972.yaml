@@ -13,3 +13,4 @@ open: true
 note: Read in part. The recommended rule for air and water vapour, D in cm²/s at 1 atm = 1.87 × 10^-6 T^2.072 from 282 to 450 K, and the text on the limits of error.
 uses:
   T2/01: "The diffusion coefficient of water vapour in air and how it grows with the temperature."
+  T2/05: "The diffusion coefficient of water vapour in air, for the wet cloth."

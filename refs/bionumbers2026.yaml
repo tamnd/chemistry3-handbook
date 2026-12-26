@@ -9,3 +9,4 @@ open: true
 note: The value 520 µm²/s, taken from a table in Steven Vogel, Life's Devices, 1989. The page names a second source with 500 µm²/s.
 uses:
   T2/01: "The diffusion coefficient of sugar in water."
+  T2/05: "The diffusion coefficient of sugar in water, for the smallest eddies."

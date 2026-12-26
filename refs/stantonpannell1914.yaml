@@ -1,0 +1,14 @@
+key: stantonpannell1914
+type: article
+authors: [Thomas Edward Stanton, J. R. Pannell]
+title: "Similarity of Motion in Relation to the Surface Friction of Fluids"
+journal: Philosophical Transactions of the Royal Society of London, Series A
+volume: 214
+year: 1914
+pages: 199-224
+url: https://archive.org/details/philtrans06099318
+accessed: 2026-12-25
+open: true
+note: "Read in full as a scan. Friction at the wall of smooth brass and steel pipes with water, air and a thick oil. The sudden change of the flow comes at a Reynolds number of about 2500. The points of four pipes lie within about 2 percent of one curve. The pipe with a bell at its mouth kept a smooth flow to 16,000. The ratio of the mean speed to the speed in the middle goes from 0.5 to 0.81."
+uses:
+  T2/05: "The 74 measured points of the friction in six pipes, in data/T2/smooth-pipes, and the speeds in the middle of the pipe."

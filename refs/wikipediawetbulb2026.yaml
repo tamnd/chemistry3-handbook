@@ -1,0 +1,11 @@
+key: wikipediawetbulb2026
+type: web
+title: "Wet-bulb temperature"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Wet-bulb_temperature
+accessed: 2026-12-25
+open: true
+note: "What a wet-bulb thermometer is, and that it is the lowest temperature that a wet surface in moving air can reach."
+uses:
+  T2/05: "The two thermometers, one of them with a wet sleeve."
