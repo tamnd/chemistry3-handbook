@@ -112,6 +112,26 @@
   dim: 1
   unit: 1
   home: M1/07-joining-by-chains
+- symbol: \tau
+  name: mean life of a growing chain
+  dim: T
+  unit: s
+  home: M1/07-joining-by-chains
+- symbol: C
+  name: transfer constant
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: \lambda
+  name: share of the ends that hand over a hydrogen atom
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
+- symbol: q
+  name: chance that a growing chain takes one more unit
+  dim: 1
+  unit: 1
+  home: M1/07-joining-by-chains
 - symbol: T_\mathrm{c}
   name: ceiling temperature
   dim: Θ

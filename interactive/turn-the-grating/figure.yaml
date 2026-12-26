@@ -1,0 +1,47 @@
+# A3, chapter 4. A grating with 1,200 lines in a millimetre between two ways that stay 30 degrees apart. Turned by the angle phi it sends m lambda = 2 d cos(15) sin(phi)
+# through the second slit; the guest is the order m = 2. The checks were computed in Python. The still picture is turn-the-grating in figs/A3/a3-04-machine.py.
+inputs:
+  - key: turn
+    label: {en: "Turn of the grating, degrees", vi: "Góc xoay của cách tử, độ"}
+    min: 12
+    max: 30
+    step: 0.1
+    start: 20
+readout:
+  - key: colour
+    label: {en: "Goes out through the slit", vi: "Ra khỏi khe"}
+    unit: "nm"
+    digits: 0
+  - key: guest
+    label: {en: "Guest of the second order", vi: "Khách từ bậc hai"}
+    unit: "nm"
+    digits: 0
+say:
+  below:
+    en: "What goes out is ultraviolet. Your eye sees nothing."
+    vi: "Tia ra là tia tử ngoại. Mắt bạn không thấy gì."
+  seen:
+    en: "What goes out is light that you can see, with an ultraviolet guest."
+    vi: "Tia ra là ánh sáng bạn thấy được, kèm một vị khách tử ngoại."
+  above:
+    en: "What goes out is infrared or the last red, and your eye hardly sees it. Near 800 nm the guest is violet light."
+    vi: "Tia ra là hồng ngoại hoặc phần đỏ cuối cùng, mắt bạn hầu như không thấy. Gần 800 nm, vị khách là ánh sáng tím."
+checks:
+  - in: {turn: 12}
+    out: {colour: 334.7121195805, guest: 167.3560597903, say: below}
+  - in: {turn: 14.3}
+    out: {colour: 397.6378757613, guest: 198.8189378807, say: below}
+  - in: {turn: 14.4}
+    out: {colour: 400.3599745824, guest: 200.1799872912, say: seen}
+  - in: {turn: 18}
+    out: {colour: 497.4791593816, guest: 248.7395796908, say: seen}
+  - in: {turn: 20}
+    out: {colour: 550.6101492489, guest: 275.3050746245, say: seen}
+  - in: {turn: 21.9}
+    out: {colour: 600.4642201338, guest: 300.2321100669, say: seen}
+  - in: {turn: 25.7}
+    out: {colour: 698.1375160133, guest: 349.0687580067, say: seen}
+  - in: {turn: 25.8}
+    out: {colour: 700.6682654799, guest: 350.3341327399, say: above}
+  - in: {turn: 30}
+    out: {colour: 804.9381885742, guest: 402.4690942871, say: above}

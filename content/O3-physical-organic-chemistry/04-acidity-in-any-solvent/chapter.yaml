@@ -1,0 +1,7 @@
+title: Acidity in Any Solvent
+budget: 42
+concepts: [leveling-effect, acidity-function, superacid, gas-phase-acidity]
+figures: [o3-04-opening-ladder-upside-down, o3-04-three-views-acid-in-solvent, o3-04-strong-acids-look-equal, o3-04-window-of-water, o3-04-window-of-each-solvent, o3-04-check-inside-the-window, o3-04-dmso-holds-cations, o3-04-water-holds-oxygen, o3-04-water-against-dmso, o3-04-spread-anion-loses-less, o3-04-two-scales-slider, o3-04-which-base-is-enough, o3-04-check-mixed-tables, o3-04-proton-in-a-vacuum, o3-04-gas-ladder, o3-04-bigger-alkyl-spreads-charge, o3-04-how-the-gas-ladder-is-built, o3-04-error-bars-of-the-ladder, o3-04-check-gas-or-water, o3-04-acid-cycle, o3-04-solvent-turns-the-order, o3-04-three-costs-of-an-acid, o3-04-half-solvated, o3-04-solvent-shell-turn, o3-04-check-the-cycle, o3-04-danger-of-strong-acid, o3-04-indicators-overlap, o3-04-h-zero-scale, o3-04-share-against-h-zero, o3-04-why-an-anion-that-does-nothing, o3-04-cations-that-stay, o3-04-check-ph-or-h-zero, o3-04-data-lab-sheet, o3-04-data-lab-order-of-acids, o3-04-misconception-one-number, o3-04-summary-three-places, o3-04-problem-carbon-acids, o3-04-problem-missing-side, o3-04-answer-missing-side]
+sources: [bordwell1988, deturi1999, hammett1932, iupac2026, linstrom2026, njsulfuricacid2016, nobelchemistry1994, pubchem2026, reich2024, trummal2016, wikipediadmso2026, wikipediahammettacidity2026, wikipedialeveling2026, wikipediapka2026, wikipediasuperacid2026, wikipediawca2026]
+sims: []
+data: [O3/three-scales]
