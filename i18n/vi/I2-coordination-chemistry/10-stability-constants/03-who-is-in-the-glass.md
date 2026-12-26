@@ -82,6 +82,7 @@ Số ammonia trung bình trên nickel(II), cobalt(II), đồng(II) và kẽm(II)
 
 Hãy lấy ra bảy con số bạn viết ở đầu chương. Mười ion nickel giữ ba mươi phân tử ammonia, nên $\bar n = 3$. Điều này xảy ra khi có 0,034 mol/L ammonia tự do. Trong 100 ion, đây là số ion mang từ 0 đến 6 phân tử:
 
+<!-- chb:allow I001 các số thập phân có dấu phẩy, bảy số giống hệt bản tiếng Anh -->
 $$0{,}2 \quad 4{,}0 \quad 24{,}0 \quad 43{,}9 \quad 23{,}2 \quad 4{,}5 \quad 0{,}2$$
 
 Vậy trong mười ion nickel, chừng bốn ion có đúng ba.
