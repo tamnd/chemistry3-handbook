@@ -3,12 +3,12 @@ title: Distillation
 ---
 
 ::: figure fig:dst-opening-tower {fig=t2-09-opening-tower width=1}
-A tower of steel with fifteen round doors, and the same tower cut open. The person shows how large it is. A drawing with our own round sizes, and no plan of a real plant.
+On the left towers of a real plant, with ladders, platforms and round doors. On the right our own drawing of one tower with fifteen doors, and a person beside it. Its sizes are round numbers and no plan of a real plant.
 :::
 
 A steel tower stands beside a road. It is as high as a house with eight floors and so narrow that two people could reach round it. A ladder goes up on the outside. And there are fifteen round doors, one above the other, each closed with a ring of bolts (@fig:dst-opening-tower).
 
-A person can crawl through such a door. But why should anybody want to get in at fifteen different heights? What is behind each door?
+When the tower is cold, empty and full of fresh air, a trained person can crawl through such a door. But why should anybody want to get in at fifteen different heights? What is behind each door?
 
 Something is there that must be looked at, cleaned and sometimes changed. And it is there again and again, all the way up.
 

@@ -1,0 +1,11 @@
+key: wikipediasoudersbrown2026
+type: web
+title: "Souders–Brown equation"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Souders%E2%80%93Brown_equation
+accessed: 2026-12-26
+open: true
+note: "Read: the formula for the highest speed of the vapour, the factor of 0.107 m/s for a vessel with a mesh that catches drops, and the rule to take half of it for a rough size without a mesh."
+uses:
+  T2/09: "The formula for the highest speed of the vapour, and its factor."

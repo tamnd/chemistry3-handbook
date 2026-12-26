@@ -103,7 +103,7 @@ Our column has $x_\mathrm{D} = 0.95$, $x_\mathrm{F} = 0.50$, $x_\mathrm{B} = 0.0
 When the feed brings vapour, the meeting point lies lower on the upper line, and so nearer to the curve. The steps between line and curve get smaller there. Vapour in the feed saves heat in the boiler, but it takes room away between the lines. We come back to this trade in @sec:dst-least-reflux.
 
 ::: check chk:two-lines
-1. Which streams go through the box round the bottom? Which of them is missing in the equation of the upper line?
+1. Which streams go through the box round the bottom? Which stream of the tower is in neither of the two boxes?
 2. A feed has $x_\mathrm{F} = 0.40$ and a quarter of it is vapour. Write down its feed line.
 3. The lower line has the slope 1.5 and $x_\mathrm{B} = 0.02$. How many moles of liquid fall for each mole of bottom product?
 4. Somebody draws a lower line that is flatter than the diagonal. What would this say about the bottom product?

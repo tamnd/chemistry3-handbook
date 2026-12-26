@@ -60,7 +60,7 @@ One more thing: the curve is steep on the left and gentle on the right. A mistak
 
 ## Use the same heat twice {#sec:dst-twice}
 
-If no heat is used up, why not use it again? The heat of the condenser is only too *cold* to boil the same tower. So raise the pressure in one of two towers (@fig:dst-two-towers-share-heat). At about 3 bar benzene boils near 120 °C. The vapour at the top of this tower can boil the liquid at the bottom of a second one that runs at 1 bar, near 109 °C. Each tower gets half of the feed. Fresh heat goes only into the first one, and the bill falls by nearly a half.
+If no heat is used up, why not use it again? The heat of the condenser is only too *cold* to boil the same tower. So raise the pressure in one of two towers (@fig:dst-two-towers-share-heat). At about 3 bar benzene boils near 120 °C. The vapour at the top of this tower can boil the liquid at the bottom of a second one that runs at 1 bar, near 109 °C. Each tower gets half of the feed. Fresh heat goes only into the first one, and the bill falls by nearly a half. The towers in the photograph of @fig:dst-opening-tower belong to a plant of this kind, as its photographer writes.
 
 ::: figure fig:dst-two-towers-share-heat {fig=t2-09-two-towers-share-heat width=1}
 Two towers share one stream of heat. The condenser of the first is the boiler of the second. The temperatures are computed for our pair at 3 bar and at 1 bar.

@@ -580,7 +580,7 @@
   term:
     en: minimum reflux
     vi: hồi lưu tối thiểu
-  home: T2/09-distillation
+  home: T2/09-distillation/04-two-edges
   prerequisites: [operating-line, reflux-ratio]
 - id: stage-efficiency
   term:
@@ -588,7 +588,7 @@
     vi: hiệu suất bậc
   forms:
     en: [stage efficiencies]
-  home: T2/09-distillation
+  home: T2/09-distillation/06-a-tray-is-not-a-stage
   prerequisites: [equilibrium-stage]
 - id: azeotrope
   term:
@@ -596,7 +596,7 @@
     vi: hỗn hợp đẳng phí
   forms:
     en: [azeotropes]
-  home: T2/09-distillation
+  home: T2/09-distillation/07-where-the-curve-crosses
   prerequisites: [vapour-liquid-diagram, relative-volatility]
 - id: gas-absorption
   term:
