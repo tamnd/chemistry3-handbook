@@ -4,7 +4,7 @@ title: A Wall with a Road
 
 ## A bag in a bag {#sec:rsp-two-membranes}
 
-Where do the full trays of the last chapters go? Glycolysis filled its trays in the open water of the cell. The citric acid cycle and the breakdown of fat filled theirs in a room of its own. This room has a name, and most of your cells have hundreds of it.
+Where do the full trays of the last chapters go? Glycolysis filled its trays in the open water of the cell. The citric acid cycle and the breakdown of fat filled theirs in a room of its own. This room has a name, and most of your cells have many of it.
 
 ::: definition def:rsp-mitochondrion (Mitochondrion) {lean="none: a definition, with nothing to prove"}
 A **mitochondrion** is a small body inside a cell, with two membranes. The outer one is smooth and lets small molecules through. The inner one lies in many folds and holds nearly everything back. The room within the inner membrane is the *matrix*.

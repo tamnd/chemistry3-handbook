@@ -6,9 +6,9 @@ title: The Respiratory Chain
 Where the air ends. From a person to a cell, from the cell to one of its small bodies, and from there to a wall that is a few nanometres thick.
 :::
 
-All the oxygen that you breathe goes to one place. It is not the lung, for the lung only lets it in. It is not the blood, for the blood only carries it. The place is a small pocket in a large protein, and each cell with this machine has thousands of copies. There the oxygen becomes water.
+All the oxygen that you breathe goes to one place. It is not the lung, for the lung only lets it in. It is not the blood, for the blood only carries it. The place is a small pocket in a large protein, and most of your cells have many copies of it. There the oxygen becomes water.
 
-To do this, the pocket needs electrons: four for each molecule of oxygen. How many is that for a whole person? In Chapter 1 we invented a person who uses 21.7 mol of oxygen in a day. Now do the sum of an electrician. It gives a current of about a hundred *amperes*. That is more than the fuse of a flat will stand!
+To do this, the pocket needs electrons: four for each molecule of oxygen. How many is that for a whole person? In Chapter 1 we invented a person who uses 21.7 mol of oxygen in a day. Now do the sum of an electrician. It gives a current of about a hundred *amperes*. That is far more than a fuse at home will stand!
 
 So a current of a hundred amperes flows in this person, day and night. There is no wire, no metal and no spark. The distance is a few nanometres, and the voltage is about one volt.
 
