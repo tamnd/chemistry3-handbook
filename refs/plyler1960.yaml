@@ -11,4 +11,6 @@ open: true
 note: Measured lines and printed records of gases, for the calibration of infrared machines. The report was read; its tables of carbon monoxide, ethyne, ammonia and methane were typed two times by a program, and five of its records were traced.
 uses:
   P5/01: "The measured lines and the traced records of carbon monoxide, carbon dioxide, ethyne, ammonia and methane (data/P5/nbs-gas-bands-1960)."
+  P5/05: "The 38 places of the lines of hydrogen chloride (data/P5/hcl-band-1960), and lines of carbon monoxide, methane and ammonia."
   P5/06: "The record of the umbrella band of ammonia, and the lines of the two sum bands of carbon dioxide near 3,700 per centimetre."
+  P5/12: "The places of the lines of hydrogen chloride, from which the raw signals are computed."

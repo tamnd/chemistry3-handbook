@@ -6,7 +6,8 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Glycolysis"
 accessed: 2026-12-25
 open: true
-note: "The page took its tables from Garrett and Grisham, Biochemistry, 2005, pages 582 to 584. We read the page and not the book. Revision 1393221998 of 25 December 2026."
+note: "The table of standard and real Gibbs energies of the ten steps in a red blood cell, the three controlled enzymes, and the history with Pasteur and Buchner. The page took its tables from Garrett and Grisham, Biochemistry, 2005, pages 582 to 584. We read the page and not the book. Revision 1393221998 of 25 December 2026."
 uses:
+  B1/14: "The ten steps twice, the brakes on three of them, and the history."
   B2/02: "The concentrations in a red blood cell and the standard values of the single steps."
   B2/05: "The concentrations in a red blood cell, the ten standard values, and the history with yeast juice."

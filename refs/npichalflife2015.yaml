@@ -1,0 +1,11 @@
+key: npichalflife2015
+type: web
+title: "Pesticide Half-life Fact Sheet"
+publisher: "National Pesticide Information Center"
+year: 2015
+url: "https://npic.orst.edu/factsheets/half-life.html"
+accessed: 2026-12-24
+open: true
+note: "Authors: Hanson, Bond, Buhl and Stone. We use the part on permethrin."
+uses:
+  E2/11: "The half-life of permethrin in soil and in the mud of a pond."
