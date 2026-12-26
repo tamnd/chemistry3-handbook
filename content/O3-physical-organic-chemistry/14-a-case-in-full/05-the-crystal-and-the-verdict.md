@@ -36,7 +36,7 @@ A crystal shows the mean over billions of ions and over hours. So a friend of mo
 
 ## The answer to the clock {#sec:nor-answer-clock}
 
-And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, Schleyer and Henry Schaefer computed the two passes and the two forms of the ion [@schreiner1997]. In their model the group that leaves is a water molecule, so that the computer has less to do.
+And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, Schleyer and Henry Schaefer computed the two passes and the two forms of the ion [@schreiner1997]. In their model the group that leaves is a water molecule.
 
 *The valley.* The bridged ion lies 59 kJ/mol below the classical one. That is a deep valley, and no pair of forms has room in it.
 
