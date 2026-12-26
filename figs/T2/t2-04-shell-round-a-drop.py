@@ -17,11 +17,9 @@ def views(c):
         c.circle(m, r, color=GREY, width=1.0, dash="dashed")
     for k in range(12):
         a = math.pi * (k + 0.5) / 6
-        if k in (0, 11):
-            continue
         flux(c, (m[0] + 0.85 * math.cos(a), m[1] + 0.85 * math.sin(a)), (m[0] + 3.3 * math.cos(a), m[1] + 3.3 * math.sin(a)), "molecules", width=1.0)
     # the two windows, drawn beside it with the rays that go through both
-    eye = (7.6, 3.65)
+    eye = (7.75, 3.65)
     near, far = 0.55, 1.1
     rays = [(9.4, near), (11.2, far)]
     for s in (1, -1):

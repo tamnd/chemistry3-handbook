@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t2-04-look-here-first from figs/T2/t2-04-look-here-first.py, function views; fig:mfx-look-here-first -->
-<metadata id="m3-figure">{"name": "t2-04-look-here-first", "source": "figs/T2/t2-04-look-here-first.py", "function": "views", "labels": ["fig:mfx-look-here-first"], "sha256": "14678cfe25bb38da0e552606b7ab9e73bf2b4803f972c6507b563706deaf49a3", "kind": "drawing", "alt": "A still layer between a wet side and a dry side. One arrow of molecules goes through it. Above it a straight line falls from the wet to the dry side."}</metadata>
+<metadata id="m3-figure">{"name": "t2-04-look-here-first", "source": "figs/T2/t2-04-look-here-first.py", "function": "views", "labels": ["fig:mfx-look-here-first"], "sha256": "5108c5c22b0a14bef96285fc4a301a7b8ee886441eabe2460baffbb3fbebec65", "kind": "drawing", "alt": "A still layer between a wet side and a dry side. One arrow of molecules goes through it. Above it a straight line falls from the wet to the dry side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,18 +154,18 @@
 <use xlink:href="#glyph-0-6" x="198.966" y="20.491"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-2" x="220.774" y="53.969"/>
-<use xlink:href="#glyph-0-10" x="223.605" y="53.969"/>
-<use xlink:href="#glyph-0-1" x="228.425" y="53.969"/>
+<use xlink:href="#glyph-0-2" x="162.908" y="72.691"/>
+<use xlink:href="#glyph-0-10" x="165.739" y="72.691"/>
+<use xlink:href="#glyph-0-1" x="170.559" y="72.691"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-3" x="234.67" y="53.969"/>
-<use xlink:href="#glyph-0-9" x="238.163" y="53.969"/>
-<use xlink:href="#glyph-0-11" x="240.529" y="53.969"/>
-<use xlink:href="#glyph-0-12" x="245.044" y="53.969"/>
+<use xlink:href="#glyph-0-3" x="176.803" y="72.691"/>
+<use xlink:href="#glyph-0-9" x="180.297" y="72.691"/>
+<use xlink:href="#glyph-0-11" x="182.662" y="72.691"/>
+<use xlink:href="#glyph-0-12" x="187.178" y="72.691"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-1" x="249.756" y="53.969"/>
+<use xlink:href="#glyph-0-1" x="191.89" y="72.691"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="179.92" y="145.714"/>

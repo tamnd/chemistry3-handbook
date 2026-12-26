@@ -32,5 +32,5 @@ def views(c):
     words(c, 9.7, g(0, 20)[1], "the air", pos="right", colour=ROOM)
     words(c, 9.7, g(0, 13.3)[1], "13.3 °C", pos="right")
     words(c, *g(9.5, 17.2), "more heat goes out than in", pos="right")
-    words(c, *g(15, 14.2), "both are equal", pos="right")
+    words(c, *g(17, 14.7), "both are equal", pos="right")
     says(c, 13.2, 0.4, "computed")

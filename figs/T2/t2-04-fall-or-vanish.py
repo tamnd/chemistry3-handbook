@@ -28,6 +28,6 @@ def views(c):
     c.circle(g(math.log10(CROSS), math.log10(fall(CROSS))), 0.14, color=SUGAR, width=1.6, layer=MARK)
     words(c, 9.8, g(0, math.log10(fall(3e-4)))[1], "time to fall 2 m", pos="right", colour=MOMENTUM)
     words(c, 9.8, g(0, math.log10(life(3e-4)))[1], "life of the drop", pos="right", colour=MOLECULES)
-    words(c, *g(-4.55, 0.45), "vanishes first", pos="center")
-    words(c, *g(-3.85, 2.55), "arrives first", pos="center")
+    words(c, *g(-4.62, 1.25), "vanishes first", pos="center")
+    words(c, *g(-3.72, 1.0), "arrives first", pos="center")
     says(c, 13.2, 0.4, "computed")

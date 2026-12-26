@@ -24,7 +24,7 @@ def views(c):
     c.path([g(i / 80, f(cool, i / 80)) for i in range(81)], color=WATER, width=2.0)
     words(c, *g(0.58, 0.36), "water of 80 °C", pos="right", colour=HEAT)
     words(c, *g(0.08, 0.055), "water of 20 °C", pos="right", colour=WATER)
-    words(c, *g(0.05, 0.27), ["dashed: without", "the drift"], pos="right", colour="mutedtext")
+    words(c, *g(0.05, 0.2), ["dashed: without", "the drift"], pos="right", colour="mutedtext")
     words(c, 9.4, 5.2, ["Near the water the", "stream carries much,", "and the line is flat."], pos="right")
     words(c, 9.4, 3.1, ["Near the rim the", "vapour has to walk,", "and the line is steep."], pos="right")
     says(c, 13.2, 0.4, "computed")

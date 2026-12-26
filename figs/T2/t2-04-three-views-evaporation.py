@@ -5,7 +5,7 @@ from _t2_04 import ROOM, drop, graph, math, random, rect
 
 from chb.figlib import FULL, figure
 
-SIDE = 13                                                          # steps from the water to the upper edge of the picture
+SIDE = 7                                                           # steps from the water to the upper edge of the picture
 
 
 def ways(rng, n):
@@ -21,14 +21,14 @@ def ways(rng, n):
     return out
 
 
-RUNS = ways(random.Random(29), 26)
+RUNS = ways(random.Random(5435), 14)
 GONE = [r for r in RUNS if r[-1][1] >= SIDE]
-assert 1 <= len(GONE) <= 4
+assert len(GONE) == 2
 
 
 @figure("t2-04-three-views-evaporation", size=(FULL, 2.95), kind="three-views",
         alt="Three panels. What you see: a drop on a leaf. What the molecules do: many short ways that begin at the water and end "
-            "in it again, and three that get away through the top. What the curve says: the vapour falls steeply near the drop and "
+            "in it again, and two that get away through the top. What the curve says: the vapour falls steeply near the drop and "
             "slowly farther out.")
 def views(c):
     page(c, FULL, 2.95)
@@ -46,7 +46,7 @@ def views(c):
     for i, run in enumerate(RUNS):
         away = run in GONE
         left, right = min(p[0] for p in run) * s, max(p[0] for p in run) * s
-        x0 = 4.85 - left + (3.8 - (right - left)) * ((i * 0.618) % 1)
+        x0 = 4.85 - left + (3.8 - (right - left)) * ((i * 0.618 + 0.25) % 1)
         colour = MOLECULES if away else tint(GREY, 0.35)
         pts = [(x0 + s * x, 1.95 + s * min(max(y, 0), SIDE)) for x, y in run]
         c.path(pts, color=colour, width=1.5 if away else 0.7, arrow="->" if away else None, layer=MARK if away else MAIN)

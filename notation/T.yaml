@@ -345,6 +345,54 @@ symbols:
     concept: stagnant-film
     volume: T2/04-ficks-law
     local: false
+  - latex: c_\mathrm{t}
+    macro: ""
+    meaning: "concentration of all molecules of a gas together"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: b
+    macro: ""
+    meaning: "rate at which the square of the diameter of a drop falls"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: s
+    macro: ""
+    meaning: "solubility ratio: concentration in the water over concentration in the air, at rest"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: r_\mathrm{d}
+    macro: ""
+    meaning: "radius of a drop"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: L_\mathrm{v}
+    macro: ""
+    meaning: "heat that one mole needs to evaporate"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: \delta_\mathrm{g}, \delta_\mathrm{w}
+    macro: ""
+    meaning: "thickness of the film of gas and of the film of water"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: D_\mathrm{g}, D_\mathrm{w}
+    macro: ""
+    meaning: "diffusion coefficient in the gas and in the water"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
+  - latex: c_\mathrm{g}', c_\mathrm{w}'
+    macro: ""
+    meaning: "concentration at the boundary, on the side of the gas and of the water"
+    concept: ""
+    volume: T2/04-ficks-law
+    local: true
   - latex: h
     macro: ""
     meaning: "heat transfer coefficient; the enthalpy of one kilogram, which T1 writes as $h$, stands here only as $\\Delta_\\mathrm{vap}h$ or as $c_p\\,\\Delta T$"
