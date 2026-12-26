@@ -1,0 +1,16 @@
+key: kalisz2024
+type: article
+authors: [Oktawia Kalisz, Aleksandra Jaworska, Sylwia Studzińska, Szymon Bocian]
+title: "Elimination of Toxic Solvents from Analytical Methods in Food Analysis: Caffeine Determination in Tea as an Example"
+journal: Foods
+volume: 13
+number: 8
+year: 2024
+pages: "1189"
+doi: 10.3390/foods13081189
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11048749/
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Text file read. The recovery of 97.87 percent is from caffeine in water that went through the whole preparation, not from tea leaves."
+uses:
+  A3/13: "What a method for caffeine in tea was tested for, and on what its recovery was measured."

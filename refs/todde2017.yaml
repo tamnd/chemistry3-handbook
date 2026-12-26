@@ -1,0 +1,15 @@
+key: todde2017
+type: article
+authors: [S. Todde, P. Kolenc Peitl, P. Elsinga, J. Koziorowski, V. Ferrari, E. M. Ocak, O. Hjelstuen, M. Patt, T. L. Mindt, M. Behe]
+title: Guidance on validation and qualification of processes and operations involving radiopharmaceuticals
+journal: EJNMMI Radiopharmacy and Chemistry
+volume: 2
+year: 2017
+pages: "8"
+doi: 10.1186/s41181-017-0025-9
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5824699/
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Read in parts: the definitions of installation, operational and performance qualification."
+uses:
+  A3/13: "The three steps in which a new machine is accepted."

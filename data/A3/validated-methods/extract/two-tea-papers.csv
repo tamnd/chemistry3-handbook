@@ -1,0 +1,12 @@
+paper,what,value,unit
+ayakdas2025,R2 of the line,0.9995,
+ayakdas2025,scatter of two infusions,12.73,percent
+ayakdas2025,limit of detection,0.13,mg/L
+ayakdas2025,limit of quantification,0.40,mg/L
+ayakdas2025,recovery of a known amount,,not done
+ayakdas2025,small changes of the method,,not done
+kalisz2024,R2 of the line,0.9998,
+kalisz2024,recovery from caffeine in water,97.87,percent
+kalisz2024,uncertainty of the recovery,0.65,percent
+kalisz2024,limit of detection,0.06,ug/mL
+kalisz2024,limit of quantification,0.125,ug/mL
