@@ -41,7 +41,7 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 - *What stands in a plan before the experiment, and how do you report it?* Volume F13 is about this.
 - *Why did many results not come out a second time?* Volume X8 studies it.
 - *What do the constants of Chapter 8 mean?* Volume P4 finds them, and says how little a good fit proves.
-- *Where does the pH of Chapter 9 come from?* Volume A2 measures it.
+- *Where does the pH of Chapter 9 come from?* Volume A1 measures it.
 - *Can a program compute the molecule itself?* That is Volume Q2, and the walk downhill of Chapter 5 comes back there.
 - *And more Go?* The pages of the language have a tour that you can take in the browser. The last pages of Chapter 13 name the words that we left out.
 
