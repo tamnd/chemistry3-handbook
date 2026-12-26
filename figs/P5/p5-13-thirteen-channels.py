@@ -13,7 +13,7 @@ def draw(c):
     steps(c, f, strips("land"))
     bodies(c, f, (220, 240, 260, 280), width=0.9, colour="ink")
     for T in (220, 240, 260, 280):
-        say(c, *(f(430, warm(465, T)) + (0.05, 0.2)), f"{T} K", size="footnotesize", color="mutedtext")
+        say(c, *(f(430, warm(465, T)) + (0.05, 0.27 if T == 280 else 0.2)), f"{T} K", size="footnotesize", color="mutedtext")
     base(c, f, "wavenumber, cm⁻¹", range(500, 1301, 100))
     side(c, f, "", (0, 100, 200, 300, 400))
     say(c, 0.2, 6.65, "light for each cm⁻¹, mW/m²")

@@ -56,7 +56,7 @@ Until now we asked only: ground or no ground? But inside the black part the last
 
 Read each line from left to right. *Everywhere* the last stop climbs. On the flanks, at 60 to 80, it climbs into colder air, and less light leaves. At 40 it climbs through air that has one temperature, and nothing changes. In the middle it climbs in the high air, where it gets warmer with the height, and a little *more* light leaves.
 
-So the person with the black window is right about a piece of the band from about 20 to 40 cm⁻¹ on each side. In the very middle the effect even goes the other way. All that counts happens on the flanks, and the flanks move on (@fig:sky-change-amount).
+So the person with the black window is right about a piece of the band from about 20 to 40 cm⁻¹ on each side. Exactly in the middle the effect even goes the other way. All that counts happens on the flanks, and the flanks move on (@fig:sky-change-amount).
 
 ::: figure fig:sky-change-amount {fig=p5-13-change-the-amount width=1 interactive=change-the-amount}
 The temperature of the last stop around 667 cm⁻¹ for a mean day, with 420 ppm. In the moving figure you choose the amount: the bite does not get deeper, it gets wider. Calculated with a small model that has only carbon dioxide in it, no water, no ozone and no clouds.

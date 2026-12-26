@@ -3,7 +3,7 @@ title: Air and Stars
 ---
 
 ::: figure fig:sky-opening {fig=p5-13-opening-looking-down-looking-up width=1}
-Above: the heat light of the Earth over the north of Russia in a night in September 2024, in thirteen strips [@chen2026prefire]. The four pale strips on the left are filled in by a calculation. Below: the lines of cold carbon monoxide, calculated for a cloud of 10 K.
+Above: the heat light of the Earth over the north of Russia in a night in September 2024, in thirteen strips [@chen2026prefire]. The four pale strips on the left are filled in by a calculation. Below: the lines of cold carbon monoxide, calculated for a cloud of 10 K. (Carbon monoxide is a poison that nobody can see or smell. Here it is only a drawing.)
 :::
 
 A satellite looks down. It is night in the north of Russia, the sky is clear, and nobody has a lamp. But the ground shines, and the instrument sees it well. Only at one place of the spectrum a piece is missing. It lies around 667 cm⁻¹, and there the light is as weak as if it came from a land at 47 degrees below zero.

@@ -4,7 +4,7 @@ title: The Bite
 
 ## Three colours, three heights {#sec:sky-three-heights}
 
-Stand in thick fog. You see your friend beside you, but not the house across the street. What do you see in the place of the house? Fog, and it is the fog that is some steps in front of you. The fog behind it is there as well, but its light does not reach you.
+Think of thick fog. In it you see your friend beside you, but not the house across the street. What do you see in the place of the house? Fog, and it is the fog that is some steps in front of you. The fog behind it is there as well, but its light does not reach you.
 
 A satellite that looks down at 667 cm⁻¹ looks into fog. At 900 it looks through clear air (@fig:sky-where-from).
 
@@ -18,7 +18,7 @@ At 900 cm⁻¹ the light of the ground gets out, and the satellite sees 288 K. A
 
 What happens to a packet of 667 cm⁻¹ that leaves the ground? It does not get far. In our model half of all such packets have met a molecule of carbon dioxide after three metres. The molecule takes the packet and bends.
 
-Now comes the step that decides everything. The molecule could send the packet away again. But it is not alone. A neighbour bumps into it long before that, and then another one, billions of times in a second. One of these bumps takes the packet away and turns it into motion. The bend is over, and the air is a tiny bit warmer (@fig:sky-steps).
+Now comes the step that decides everything. The molecule could send the packet away again. But it has neighbours. One of them bumps into it long before that, and then another one, billions of times in a second. One of these bumps takes the packet away and turns it into motion. The bend is over, and the air is a tiny bit warmer (@fig:sky-steps).
 
 And the other way round? In air of 250 K some molecules of carbon dioxide are always bending, because a hard bump has made them. How many there are, only the factor of Boltzmann says: the *temperature of the air*. A few of them lose their packet as light before a bump takes it back. This light goes in all directions, and it knows nothing of the light that came in.
 

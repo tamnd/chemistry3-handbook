@@ -100,7 +100,7 @@ For @chk:sky-coming-or-going. Three invented clouds. The mark below is 20 MHz lo
 
 ## Ten lines of a galaxy {#sec:sky-ten-lines}
 
-The space telescope Herschel looked at the galaxy M82, in which very many stars are being born, and it saw ten lines of carbon monoxide at once, from $J$ = 4 up to $J$ = 13 [@panuzzo2010]. A gas of 10 K could never show the thirteenth floor. It lies 503 K high.
+The space telescope Herschel looked at the galaxy M82, in which many stars are being born, and it saw ten lines of carbon monoxide at once, from $J$ = 4 up to $J$ = 13 [@panuzzo2010]. A gas of 10 K could never show the thirteenth floor. It lies 503 K high.
 
 Can one temperature explain all ten? Bring @eq:sky-line-light to one side. If you draw $\ln(F_J/\nu_J^4J)$ against the height of the level, a gas of one temperature gives a straight line, and it falls the more slowly the warmer the gas is. @fig:sky-m82 shows what came out.
 

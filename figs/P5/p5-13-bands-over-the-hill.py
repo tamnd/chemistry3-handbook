@@ -1,6 +1,6 @@
 """P5, Chapter 13, fig:sky-bands-over-hill. The light of a body of 288 K, and the places of the bands under it."""
 
-from _p5_13 import BITE, COOL, FULL, RIGHT, SHAKE, WARM, Frame, base, figure, page, say, says, tint, warm
+from _p5_13 import BACK, BITE, COOL, FULL, RIGHT, SHAKE, WARM, Frame, base, figure, page, say, says, tint, warm
 
 H = 3.2
 
@@ -12,7 +12,7 @@ def draw(c):
     f = Frame(c, (0, 2600), (0, 450), (2.6, 4.1, 12.9, 7.1))
     g = Frame(c, (0, 2600), (0, 4), (2.6, 1.25, 12.9, 3.75))
     a, b = f(800, 0)[0], f(1250, 0)[0]
-    c.polygon([(a, 1.25), (b, 1.25), (b, 7.1), (a, 7.1)], color=None, fill=tint(RIGHT, 0.88), layer=-1)
+    c.polygon([(a, 1.25), (b, 1.25), (b, 7.1), (a, 7.1)], color=None, fill=tint(RIGHT, 0.88), layer=BACK)
     c.path([f(10 * k, warm(10 * k, 288)) for k in range(1, 261)], color=WARM, width=1.6)
     c.segment(f(0, 0), f(2600, 0), width=0.8)
     say(c, (a + b) / 2, 7.35, "the window", pos="center", color=RIGHT)

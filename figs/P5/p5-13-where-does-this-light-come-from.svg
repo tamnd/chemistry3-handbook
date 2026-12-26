@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.72pt" height="236.65pt" viewBox="0 0 363.72 236.65">
 <!-- figure p5-13-where-does-this-light-come-from from figs/P5/p5-13-where-does-this-light-come-from.py, function draw; fig:sky-where-from -->
-<metadata id="m3-figure">{"name": "p5-13-where-does-this-light-come-from", "source": "figs/P5/p5-13-where-does-this-light-come-from.py", "function": "draw", "labels": ["fig:sky-where-from"], "sha256": "d53675ac9fcee2b44d25be2f0c443762e15ee5e4be8ca7bd6eb24d3d23e8a3c8", "kind": "three-views", "alt": "Three parts side by side. Left, the calculated heat light with a bite around 667, and three marks at 667, 727 and 900 per centimetre. In the middle, a column of air from 0 to 26 kilometres. The light at 900 starts at the ground with 288 kelvin, the one at 727 at 7 kilometres with 243 kelvin, and the one at 667 at 24 kilometres with 220 kelvin. Right, the molecules: at 900 nobody takes the light, at 727 a few, at 667 every one."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-where-does-this-light-come-from", "source": "figs/P5/p5-13-where-does-this-light-come-from.py", "function": "draw", "labels": ["fig:sky-where-from"], "sha256": "d550b60b3356ba7e6aecad8e05760112339e7ff3c0c2cbfc0fe630223aaea9d2", "kind": "three-views", "alt": "Three parts side by side. Left, the calculated heat light with a bite around 667, and three marks at 667, 727 and 900 per centimetre. In the middle, a column of air from 0 to 26 kilometres. The light at 900 starts at the ground with 288 kelvin, the one at 727 at 7 kilometres with 243 kelvin, and the one at 667 at 24 kilometres with 220 kelvin. Right, the molecules: at 900 nobody takes the light, at 727 a few, at 667 every one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -147,6 +147,19 @@
 <path clip-rule="nonzero" d="M 313 64 L 353.36 64 L 353.36 105 L 313 105 Z M 313 64 "/>
 </clipPath>
 </defs>
+<path fill="#b2c3f2" d="M 158.73 199.95 L 241.95 199.95 L 241.95 187.92 L 158.73 187.92 Z M 158.73 199.95 "/>
+<path fill="#c2cff5" d="M 158.73 187.92 L 241.95 187.92 L 241.95 175.92 L 158.73 175.92 Z M 158.73 187.92 "/>
+<path fill="#cfd9f7" d="M 158.73 175.92 L 241.95 175.92 L 241.95 163.92 L 158.73 163.92 Z M 158.73 175.92 "/>
+<path fill="#d8e1f8" d="M 158.73 163.92 L 241.95 163.92 L 241.95 151.92 L 158.73 151.92 Z M 158.73 163.92 "/>
+<path fill="#e0e7fa" d="M 158.73 151.92 L 241.95 151.92 L 241.95 139.92 L 158.73 139.92 Z M 158.73 151.92 "/>
+<path fill="#e6ebfb" d="M 158.73 139.92 L 241.95 139.92 L 241.95 127.91 L 158.73 127.91 Z M 158.73 139.92 "/>
+<path fill="#eaeffb" d="M 158.73 127.91 L 241.95 127.91 L 241.95 115.91 L 158.73 115.91 Z M 158.73 127.91 "/>
+<path fill="#eef2fc" d="M 158.73 115.91 L 241.95 115.91 L 241.95 103.91 L 158.73 103.91 Z M 158.73 115.91 "/>
+<path fill="#f1f4fd" d="M 158.73 103.91 L 241.95 103.91 L 241.95 91.91 L 158.73 91.91 Z M 158.73 103.91 "/>
+<path fill="#f3f5fd" d="M 158.73 91.91 L 241.95 91.91 L 241.95 79.91 L 158.73 79.91 Z M 158.73 91.91 "/>
+<path fill="#f5f7fd" d="M 158.73 79.91 L 241.95 79.91 L 241.95 67.91 L 158.73 67.91 Z M 158.73 79.91 "/>
+<path fill="#f6f8fd" d="M 158.73 67.91 L 241.95 67.91 L 241.95 55.91 L 158.73 55.91 Z M 158.73 67.91 "/>
+<path fill="#f7f9fe" d="M 158.73 55.91 L 241.95 55.91 L 241.95 43.91 L 158.73 43.91 Z M 158.73 55.91 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 14.34 -49.66 L 14.91 -49.61 L 15.48 -49.55 L 16.07 -49.52 L 16.64 -49.47 L 17.21 -49.44 L 17.77 -49.41 L 19.47 -49.32 L 20.07 -49.32 L 20.64 -49.29 L 22.34 -49.29 L 22.9 -49.32 L 23.47 -49.32 L 24.04 -49.35 L 24.63 -49.38 L 25.2 -49.41 L 25.77 -49.44 L 26.9 -49.49 L 27.47 -49.55 L 28.03 -55.42 L 28.6 -62.73 L 29.2 -69.82 L 29.76 -76.65 L 30.33 -83.25 L 30.9 -89.63 L 31.46 -95.76 L 32.03 -101.68 L 32.6 -107.35 L 33.17 -112.76 L 33.76 -118.01 L 34.33 -123 L 34.9 -127.76 L 35.46 -132.32 L 36.03 -136.66 L 36.6 -140.8 L 37.16 -144.74 L 37.73 -146.61 L 38.33 -146.81 L 38.89 -147.01 L 39.46 -147.2 L 40.02 -147.4 L 41.16 -147.8 L 41.73 -148 L 42.29 -148.2 L 42.89 -148.4 L 43.45 -148.59 L 44.02 -148.79 L 44.59 -149.02 L 45.72 -149.42 L 46.29 -149.61 L 46.86 -149.7 L 47.45 -149.36 L 48.02 -149.05 L 49.15 -148.37 L 49.72 -148 L 50.29 -147.66 L 50.85 -147.88 L 51.42 -148.65 L 52.02 -149.42 L 52.58 -150.15 L 53.15 -150.92 L 54.28 -152.39 L 54.85 -152.7 L 55.42 -152.93 L 55.98 -153.13 L 56.58 -153.36 L 57.15 -153.55 L 57.71 -153.75 L 58.28 -153.98 L 59.42 -154.38 L 59.98 -154.61 L 60.55 -154.8 L 61.14 -155 L 61.71 -155.23 L 62.28 -155.43 L 62.85 -155.62 L 63.41 -155.85 L 63.98 -154.52 L 64.54 -151.23 L 65.14 -147.74 L 65.71 -144.03 L 66.27 -140.09 L 66.84 -135.92 L 67.41 -131.5 L 67.98 -126.82 L 68.54 -121.86 L 69.11 -116.62 L 69.7 -111.06 L 70.27 -105.22 L 70.84 -99.04 L 71.41 -92.53 L 71.97 -85.64 L 72.54 -78.41 L 73.11 -70.78 L 73.68 -64.66 L 74.27 -64.94 L 74.84 -65.25 L 75.4 -65.54 L 75.97 -65.85 L 76.53 -66.16 L 77.1 -66.44 L 78.24 -67.07 L 78.83 -67.38 L 80.53 -68.32 L 81.1 -68.63 L 82.23 -69.25 L 82.8 -69.59 L 83.4 -69.9 L 83.96 -70.21 L 84.53 -70.56 L 85.1 -70.87 L 85.67 -71.21 L 86.23 -71.52 L 86.8 -71.86 L 87.36 -72.2 L 87.96 -72.51 L 88.53 -72.85 L 90.23 -73.87 L 90.79 -74.19 L 91.36 -74.52 L 91.93 -74.86 L 92.52 -75.2 L 93.09 -75.57 L 93.66 -75.91 L 95.93 -77.27 L 96.49 -77.64 L 97.09 -77.98 L 97.66 -78.32 L 98.22 -78.69 L 98.79 -79.03 L 99.36 -79.4 L 99.92 -79.74 L 100.49 -80.08 L 101.06 -80.45 L 101.65 -80.82 L 102.22 -81.16 L 102.78 -81.52 L 103.35 -81.86 L 103.92 -82.23 L 104.49 -82.6 L 105.05 -82.94 L 105.65 -83.31 L 106.22 -83.68 L 106.78 -84.02 L 107.92 -84.76 L 108.48 -85.13 L 109.05 -85.46 L 109.62 -85.84 L 110.21 -86.2 L 111.35 -86.94 L 111.91 -87.31 L 112.48 -87.68 L 113.05 -88.02 L 114.18 -88.75 L 114.77 -89.12 L 115.34 -89.49 L 115.91 -89.86 L 118.18 -91.33 L 118.75 -91.7 L 119.34 -92.07 L 121.04 -93.17 L 121.61 -93.55 L 122.18 -93.91 L 122.74 -94.28 L 123.31 -94.65 L 123.91 -95.02 L 124.47 -95.39 L 125.04 -95.76 L 126.74 -96.86 L 127.31 -97.23 L 127.87 -97.6 L 128.47 -97.97 L 129.6 -98.7 L 130.17 -99.07 L 132.44 -100.54 L 133.03 -100.92 L 134.17 -101.65 " transform="matrix(0.999, 0, 0, -0.999, -1.25, 2.553)"/>
 </g>
@@ -181,19 +194,6 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.275" stroke="#6b7280" stroke-miterlimit="10" d="M 333.41 -83.59 L 339.65 -79.94 " transform="matrix(0.999, 0, 0, -0.999, -1.25, 2.553)"/>
 </g>
-<path fill="#b2c3f2" d="M 158.73 199.95 L 241.95 199.95 L 241.95 187.92 L 158.73 187.92 Z M 158.73 199.95 "/>
-<path fill="#c2cff5" d="M 158.73 187.92 L 241.95 187.92 L 241.95 175.92 L 158.73 175.92 Z M 158.73 187.92 "/>
-<path fill="#cfd9f7" d="M 158.73 175.92 L 241.95 175.92 L 241.95 163.92 L 158.73 163.92 Z M 158.73 175.92 "/>
-<path fill="#d8e1f8" d="M 158.73 163.92 L 241.95 163.92 L 241.95 151.92 L 158.73 151.92 Z M 158.73 163.92 "/>
-<path fill="#e0e7fa" d="M 158.73 151.92 L 241.95 151.92 L 241.95 139.92 L 158.73 139.92 Z M 158.73 151.92 "/>
-<path fill="#e6ebfb" d="M 158.73 139.92 L 241.95 139.92 L 241.95 127.91 L 158.73 127.91 Z M 158.73 139.92 "/>
-<path fill="#eaeffb" d="M 158.73 127.91 L 241.95 127.91 L 241.95 115.91 L 158.73 115.91 Z M 158.73 127.91 "/>
-<path fill="#eef2fc" d="M 158.73 115.91 L 241.95 115.91 L 241.95 103.91 L 158.73 103.91 Z M 158.73 115.91 "/>
-<path fill="#f1f4fd" d="M 158.73 103.91 L 241.95 103.91 L 241.95 91.91 L 158.73 91.91 Z M 158.73 103.91 "/>
-<path fill="#f3f5fd" d="M 158.73 91.91 L 241.95 91.91 L 241.95 79.91 L 158.73 79.91 Z M 158.73 91.91 "/>
-<path fill="#f5f7fd" d="M 158.73 79.91 L 241.95 79.91 L 241.95 67.91 L 158.73 67.91 Z M 158.73 79.91 "/>
-<path fill="#f6f8fd" d="M 158.73 67.91 L 241.95 67.91 L 241.95 55.91 L 158.73 55.91 Z M 158.73 67.91 "/>
-<path fill="#f7f9fe" d="M 158.73 55.91 L 241.95 55.91 L 241.95 43.91 L 158.73 43.91 Z M 158.73 55.91 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 31.46 -199.16 L 31.46 -196.19 " transform="matrix(0.999, 0, 0, -0.999, -1.25, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 59.98 -199.16 L 59.98 -196.19 " transform="matrix(0.999, 0, 0, -0.999, -1.25, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 88.53 -199.16 L 88.53 -196.19 " transform="matrix(0.999, 0, 0, -0.999, -1.25, 2.553)"/>

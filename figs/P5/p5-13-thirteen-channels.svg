@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p5-13-thirteen-channels from figs/P5/p5-13-thirteen-channels.py, function draw; fig:sky-thirteen-strips -->
-<metadata id="m3-figure">{"name": "p5-13-thirteen-channels", "source": "figs/P5/p5-13-thirteen-channels.py", "function": "draw", "labels": ["fig:sky-thirteen-strips"], "sha256": "c353aa99f817f08e63a09eb08c95f09a1beba87d6bbf17c2561720e0acd7a51c", "kind": "spectrum", "alt": "Thirteen steps between 540 and 1320 per centimetre and thin falling curves for warm bodies of 220, 240, 260 and 280 kelvin. The steps from 790 to 990 and the one at 1130 follow the curve for 280 kelvin. The steps from 625 to 700 reach only the curve between 220 and 240. The four steps on the left are hatched."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-thirteen-channels", "source": "figs/P5/p5-13-thirteen-channels.py", "function": "draw", "labels": ["fig:sky-thirteen-strips"], "sha256": "f43401034a9a211cd1ee3f39dbae8f5bfdf8cb55a464716fada4c7e6790297ce", "kind": "spectrum", "alt": "Thirteen steps between 540 and 1320 per centimetre and thin falling curves for warm bodies of 220, 240, 260 and 280 kelvin. The steps from 790 to 990 and the one at 1130 follow the curve for 280 kelvin. The steps from 625 to 700 reach only the curve between 220 and 240. The four steps on the left are hatched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -256,12 +256,12 @@
 <use xlink:href="#glyph-0-2" x="55.477" y="54.32"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="40.767" y="30.291"/>
-<use xlink:href="#glyph-0-5" x="44.925" y="30.291"/>
-<use xlink:href="#glyph-0-1" x="49.083" y="30.291"/>
+<use xlink:href="#glyph-0-0" x="40.767" y="28.397"/>
+<use xlink:href="#glyph-0-5" x="44.925" y="28.397"/>
+<use xlink:href="#glyph-0-1" x="49.083" y="28.397"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="55.477" y="30.291"/>
+<use xlink:href="#glyph-0-2" x="55.477" y="28.397"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="54.891" y="174.382"/>

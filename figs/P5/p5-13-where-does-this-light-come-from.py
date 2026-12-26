@@ -1,6 +1,6 @@
 """P5, Chapter 13, fig:sky-where-from. Three places of the spectrum, three heights, three pictures."""
 
-from _p5_13 import BAND, BITE, COOL, FULL, WARM, Frame, base, co2, figure, math, page, photon, say, says, stop, tint, warm
+from _p5_13 import BACK, BAND, BITE, COOL, FULL, WARM, Frame, base, co2, figure, math, page, photon, say, says, stop, tint, warm
 
 H = 3.5
 
@@ -19,7 +19,7 @@ def draw(c):
     say(c, 10.0, 8.35, "what happens there")
     y = lambda z: 1.3 + 6.0 * z / 26                                  # noqa: E731
     for k in range(13):
-        c.polygon([(6.0, y(2 * k)), (9.2, y(2 * k)), (9.2, y(2 * k + 2)), (6.0, y(2 * k + 2))], color=None, fill=tint(COOL, 0.98 - 0.32 * math.exp(-2 * k / 8)), layer=-1)
+        c.polygon([(6.0, y(2 * k)), (9.2, y(2 * k)), (9.2, y(2 * k + 2)), (6.0, y(2 * k + 2))], color=None, fill=tint(COOL, 0.98 - 0.32 * math.exp(-2 * k / 8)), layer=BACK)
     c.segment((6.0, y(0)), (9.2, y(0)), width=2.0)
     say(c, 7.6, y(0) - 0.25, "ground", pos="center", size="footnotesize")
     c.arrow((9.2, y(0)), (9.2, y(26) + 0.3), width=0.8)

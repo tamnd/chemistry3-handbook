@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:sky-does-this-gas-matter
 1. W. Its two ends are equal, so its charge does not swing. It is nitrogen.
-2. X. It is sulfur hexafluoride. Its band is very strong, and it stands in the middle of the window, where the ground sends much light and nobody else takes it.
+2. X. It is sulfur hexafluoride. Its band is strong, and it stands in the middle of the window, where the ground sends much light and nobody else takes it.
 3. Y is hydrogen chloride. At 2886 cm⁻¹ a body of 288 K sends nearly no light, and in the far turning lines the water of the air is there already.
 4. W, with 78 of 100 molecules. It changes nothing. Z is nitrous oxide.
 :::
@@ -33,7 +33,7 @@ title: Solutions
 ::: answer chk:sky-coming-or-going
 1. A. Its line stands at a higher frequency than the one of the table.
 2. It goes away. The line stands 40 MHz lower, and $299{,}792 \cdot 40/115{,}271 = 104$ km/s.
-3. Parts of the cloud come and other parts go, for example because it turns or is stirred. Or two clouds stand one behind the other. (A warmer gas has wider lines too, but the motion of heat alone makes less than 1 km/s, far too little to be seen here.)
+3. Parts of the cloud come and other parts go, for example because it turns or is stirred. Or two clouds stand one behind the other. (A warmer gas has wider lines too, but the motion of heat by itself makes less than 1 km/s, far too little to be seen here.)
 :::
 
 ## First steps
@@ -93,7 +93,7 @@ title: Solutions
 
 ::: solution exr:sky-speed-of-a-cloud
 - *(a)* Both lines give 98.8 km/s. Both are too low, so the cloud goes away.
-- *(b)* One line alone could be the line of another molecule that stands still. Two lines that are shifted by the same share, one at twice the frequency of the other, tell you that it is carbon monoxide.
+- *(b)* A single line could be the line of another molecule that stands still. Two lines that are shifted by the same share, one at twice the frequency of the other, tell you that it is carbon monoxide.
 - *(c)* The two lines cannot decide this. Both frequencies are proportional to $\tilde B$, so a smaller $\tilde B$ would shift them by the same share as well. Other things help. Other molecules of the same cloud have the same speed, and different clouds have different speeds, on both sides of zero.
 - *(d)* Nothing that we could see. The shift counts only the motion along our line.
 :::
