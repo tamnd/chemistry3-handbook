@@ -921,6 +921,12 @@ flux control coefficient: hệ số kiểm soát thông lượng
 
 rate constant of a unit that leaves the living end of a chain: hằng số tốc độ một mắt xích rời khỏi đầu sống của mạch
 concentration of the pure liquid monomer: nồng độ của monomer lỏng nguyên chất
+density of the pure crystal: khối lượng riêng của tinh thể thuần
+density of the pure tangle: khối lượng riêng của phần vô định hình thuần
+share of the mass that is crystal: tỉ lệ khối lượng ở dạng tinh thể
+share of the volume that is crystal: tỉ lệ thể tích ở dạng tinh thể
+glass transition temperature of endless chains: nhiệt độ chuyển thuỷ tinh của mạch dài vô hạn
+strength of the chain ends in the glass transition: mức ảnh hưởng của đầu mạch lên nhiệt độ chuyển thuỷ tinh
 
 # Letters that hold in one chapter, for the tables of the thirteen volumes
 
