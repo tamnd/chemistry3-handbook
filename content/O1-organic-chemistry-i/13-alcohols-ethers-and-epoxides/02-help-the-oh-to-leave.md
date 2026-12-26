@@ -17,7 +17,7 @@ A leaving group takes the pair of the bond with it. The better it can bear this 
 ::: example ex:oxy-oh-stays (Why does OH stay?)
 *Compare three leaving groups by the acids that they form with a proton: $\ce{HO-}$, $\ce{Cl-}$ and water. By how many powers of ten do the acids differ?*
 
-*Solution.* The partner of $\ce{HO-}$ is water, with $\mathrm{p}K_\mathrm{a} = 14.0$. The partner of $\ce{Cl-}$ is $\ce{HCl}$, with −7.0. That is 21 powers of ten. Now put a proton on the oxygen atom *before* it leaves. Then what goes is not $\ce{HO-}$ but a molecule of water. Its partner is $\ce{H3O+}$, with 0.0. One proton has moved the group by 14 powers of ten, two thirds of the way to chloride.
+*Solution.* The partner of $\ce{HO-}$ is water, with $\mathrm{p}K_\mathrm{a} = 14.0$. The partner of $\ce{Cl-}$ is $\ce{HCl}$, with about −7. That is about 21 powers of ten. Now put a proton on the oxygen atom *before* it leaves. Then what goes is not $\ce{HO-}$ but a molecule of water. Its partner is $\ce{H3O+}$, with 0.0. One proton has moved the group by 14 powers of ten, two thirds of the way to chloride.
 
 *Check.* Ethanol with hydrogen bromide does give bromoethane, and ethanol with sodium bromide does not. The partner $\ce{Br-}$ is the same in both. Only the proton is new.
 :::

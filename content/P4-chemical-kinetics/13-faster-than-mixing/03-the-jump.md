@@ -2,7 +2,7 @@
 title: The jump
 ---
 
-Pure water is the simplest liquid that we have, and it carries a riddle. It splits a little, $\ce{H2O <=> H+ + OH-}$, and the ions join again (@der:pro-water in P2). Everybody knew how *many* ions there are. How *fast* they come and go nobody knew.
+Pure water is the simplest liquid that we have, and it carries a riddle. It splits a little, $\ce{H2O <=> H+ + OH-}$, and the ions join again (@der:pro-water). Everybody knew how *many* ions there are. How *fast* they come and go nobody knew.
 
 ## Three pushes {#sec:jum-three-pushes}
 
@@ -12,7 +12,7 @@ What can you push a mixture with? Anything that moves its equilibrium, if you ca
 Three pushes. Heat moves an equilibrium that takes up or gives off heat. Pressure moves one whose volume changes. A strong electric field pulls ions apart. Under each push stands what the reaction must have, so that the push works.
 :::
 
-- **Temperature.** The liquid gets a few degrees warmer in about a millionth of a second. This is the *temperature jump*. The equilibrium moves if the reaction has a heat (@der:far-van-t-hoff in P2).
+- **Temperature.** The liquid gets a few degrees warmer in about a millionth of a second. This is the *temperature jump*. The equilibrium moves if the reaction has a heat (@der:far-van-t-hoff).
 - **Pressure.** A pressure falls suddenly. The equilibrium moves if the two sides have different volumes.
 - **Field.** A strong electric field makes a weak electrolyte split a little more. When the field goes away, the ions join again.
 
@@ -69,7 +69,7 @@ $$ k_1 = \frac{1}{\qty{36e-6}{s} \times \qty{2.0e-7}{mol/L}} = \qty{1.4e11}{L/(m
 
 So the answer to the question on the first page is 40 *microseconds*. If you wrote 40 milliseconds, you were in good company. It is hard to guess that so few ions find each other so soon.
 
-Is this number large? In water two partners that need a proper meeting have a limit near $7.4 \times 10^{9}$. The ions of water are 19 times as fast. Opposite charges pull each other, and this helps a little. The rest is the strange way in which a proton travels: no single proton runs the whole way. Each water molecule in a row hands one on to its neighbour, like a row of people with buckets (@sec:pro-relay in P2). *Each meeting counts*, says Eigen, and the proton goes through a whole chain of hydrogen bonds [@eigen1967].
+Is this number large? In water two partners that need a proper meeting have a limit near $7.4 \times 10^{9}$. The ions of water are 19 times as fast. Opposite charges pull each other, and this helps a little. The rest is the strange way in which a proton travels: no single proton runs the whole way. Each water molecule in a row hands one on to its neighbour, like a row of people with buckets (@sec:pro-relay). *Each meeting counts*, says Eigen, and the proton goes through a whole chain of hydrogen bonds [@eigen1967].
 
 ::: figure fig:jum-water-in-the-jump {fig=p4-13-water-in-the-jump width=1}
 Two rhythms in the same water. Left: an oxonium ion and a hydroxide ion are three molecules apart, and the protons between them hop. Right: one water molecule and its clock, which rings about twice a day. A drawing.

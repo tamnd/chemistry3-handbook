@@ -1,0 +1,63 @@
+# E2, chapter 12. The invented yard of ex:wst-walk seen from above. v = K i / gaps, with 0.30 of gaps for every soil, a year of 365 days,
+# and the retardation factor 1.62 of ex:wst-slower (1.85 kg/L, Kd = 0.0004 times 10^2.4 L/kg). The slider of the soil is the logarithm of
+# the conductivity in m/s. In truth the gaps and the holding change with the soil too. The width of a tongue is drawn, not computed. The
+# still picture is figs/E2/e2-12-graphs.py (years).
+inputs:
+  - key: slope
+    label: {en: "Fall of the water table, metres in 1000 m", vi: "Độ hạ của mực nước ngầm, mét trên 1000 m"}
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+  - key: soil
+    label: {en: "Conductivity of the soil in m/s, as a logarithm", vi: "Độ dẫn nước của đất theo m/s, tính bằng logarit"}
+    min: -6
+    max: -3
+    step: 0.1
+    start: -4
+  - key: years
+    label: {en: "Years since the leak", vi: "Số năm từ lúc rò rỉ"}
+    min: 1
+    max: 50
+    step: 1
+    start: 10
+readout:
+  - key: speed
+    label: {en: "Speed of the water", vi: "Tốc độ của nước"}
+    unit: {en: "m in a year", vi: "m mỗi năm"}
+    digits: 1
+  - key: water
+    label: {en: "Way of the water", vi: "Quãng đường của nước"}
+    unit: "km"
+    digits: 2
+  - key: solvent
+    label: {en: "Way of the solvent", vi: "Quãng đường của dung môi"}
+    unit: "km"
+    digits: 2
+say:
+  near:
+    en: "The front of the solvent is still less than 100 m from the leak."
+    vi: "Mép trước của dung môi vẫn cách chỗ rò rỉ chưa tới 100 m."
+  way:
+    en: "Both are on the way, and the solvent is behind. Which slider changes the gap between them most?"
+    vi: "Cả hai đang trên đường, và dung môi đi sau. Thanh trượt nào làm khoảng cách giữa chúng đổi nhiều nhất?"
+  water:
+    en: "The water from the day of the leak has passed the village. The solvent has not come there yet."
+    vi: "Nước của ngày rò rỉ đã qua làng. Dung môi thì chưa tới đó."
+  both:
+    en: "Both have come as far as the village. Now go back: in which year could a well halfway have shown it?"
+    vi: "Cả hai đã đi xa tới tận làng. Bây giờ hãy quay lại: một giếng ở giữa đường có thể cho thấy điều đó từ năm nào?"
+# The ways were computed a second time by an own program that adds up the days one by one.
+checks:
+  - in: {slope: 5, soil: -4, years: 10}
+    out: {speed: 52.56, water: 0.5256, solvent: 0.324524843850743, say: way}
+  - in: {slope: 5, soil: -4, years: 50}
+    out: {speed: 52.56, water: 2.628, solvent: 1.62262421925371, say: water}
+  - in: {slope: 5, soil: -4, years: 2}
+    out: {speed: 52.56, water: 0.10512, solvent: 0.0649049687701486, say: near}
+  - in: {slope: 20, soil: -3, years: 1}
+    out: {speed: 2102.4, water: 2.1024, solvent: 1.29809937540297, say: water}
+  - in: {slope: 10, soil: -3.8, years: 30}
+    out: {speed: 166.603972391512, water: 4.99811917174536, solvent: 3.08602329482129, say: both}
+  - in: {slope: 8, soil: -4, years: 45}
+    out: {speed: 84.096, water: 3.78432, solvent: 2.33657887572535, say: both}

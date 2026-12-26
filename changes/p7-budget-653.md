@@ -1,0 +1,1 @@
+- Changed: The page budget of P7 is counted in the draft of the whole volume: 653 pages, of which 568 are the fourteen chapters, 43 the front matter, the back matter and the index, and 42 the solutions.

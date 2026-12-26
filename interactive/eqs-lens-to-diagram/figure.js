@@ -25,7 +25,7 @@ chbFigure("eqs-lens-to-diagram", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var p = pair(v.t);
-      return { x: 100 * p[0], y: 100 * p[1], alpha: p[1] / (1 - p[1]) * (1 - p[0]) / p[0], say: p[0] < 0.2 ? "toluene" : p[0] > 0.8 ? "benzene" : "middle" };
+      return { x: 100 * p[0], y: 100 * p[1], alpha: p[1] / (1 - p[1]) * (1 - p[0]) / p[0], say: p[0] < 0.12 ? "toluene" : p[0] > 0.88 ? "benzene" : "middle" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", x = m.x / 100, y = m.y / 100, h = up(v.t), out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k;

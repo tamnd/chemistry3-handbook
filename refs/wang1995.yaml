@@ -1,0 +1,16 @@
+key: wang1995
+type: article
+authors: [J.-S. Wang, K. Matyjaszewski]
+title: "Controlled/\"living\" radical polymerization. Atom transfer radical polymerization in the presence of transition-metal complexes"
+journal: Journal of the American Chemical Society
+year: 1995
+volume: 117
+number: 20
+pages: "5614-5615"
+doi: 10.1021/ja00125a035
+url: https://doi.org/10.1021/ja00125a035
+accessed: 2026-12-25
+open: false
+note: "Title and data of the journal only. The paper is not open, and we have not read it."
+uses:
+  M1/10: "The date of the halogen cap with copper."

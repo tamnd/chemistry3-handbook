@@ -341,3 +341,48 @@
   unit: 1
   home: P1/10-dots-that-predict
   chapters: [P1/10-dots-that-predict]
+- symbol: r
+  name: radius of a grain
+  dim: L
+  unit: m
+  home: P1/01-who-has-seen-an-atom
+- symbol: d
+  name: distance of a walker from the start
+  dim: L
+  unit: m
+  home: P1/01-who-has-seen-an-atom
+- symbol: \theta
+  name: angle between the way so far and the next step
+  dim: 1
+  unit: rad
+  home: P1/01-who-has-seen-an-atom
+- symbol: n
+  name: number of steps or throws
+  dim: 1
+  unit: 1
+  home: P1/01-who-has-seen-an-atom
+- symbol: D
+  name: density of the dots
+  dim: 1
+  unit: 1
+  home: P1/06-an-electron-is-not-a-planet
+- symbol: \theta
+  name: angle through which a ray is bent
+  dim: 1
+  unit: rad
+  home: P1/04-what-is-inside
+- symbol: d
+  name: distance between the plates
+  dim: L
+  unit: m
+  home: P1/04-what-is-inside
+- symbol: d
+  name: distance between two rows of atoms
+  dim: L
+  unit: m
+  home: P1/06-an-electron-is-not-a-planet
+- symbol: \theta
+  name: angle between two directions of a beam
+  dim: 1
+  unit: rad
+  home: P1/06-an-electron-is-not-a-planet

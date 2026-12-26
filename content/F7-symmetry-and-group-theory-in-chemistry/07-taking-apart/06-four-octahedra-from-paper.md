@@ -27,7 +27,7 @@ A young reader does this lab with an adult.
 
 1. Draw the net of @fig:apt-lab-net four times, two on each sheet. All eight triangles have three equal sides of 5 cm. Do not cut yet.
 2. Write the numbers into the corners of the triangles, as in the drawing. The same number stands in several triangles, because these corners meet in one point of the body.
-3. Color a spot of about 1 cm in each corner of each triangle. Take the colors from this table:
+3. Colour a spot of about 1 cm in each corner of each triangle. Take the colours from this table:
 
 | Body | 1 | 6 | 2 | 5 | 3 | 4 |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -36,17 +36,17 @@ A young reader does this lab with an adult.
 | III | red | blue | blue | green | green | red |
 | IV | red | blue | blue | green | red | green |
 
-4. Cut out the nets. Fold along all lines with the colors outside, and close each body with tape. Test it: at each point of the body all corners have one number and one color, and the numbers of two opposite points add up to 7.
+4. Cut out the nets. Fold along all lines with the colours outside, and close each body with tape. Test it: at each point of the body all corners have one number and one colour, and the numbers of two opposite points add up to 7.
 
 **Which ones are the same?**
 
 5. Lay the four bodies in front of you. Before you touch them again, write down which ones you believe to be the same thing.
-6. Take III in one hand and IV in the other. Turn IV until its colors stand as those of III do. Try it for three minutes. Write down how many of the six points agree at best.
-7. Now look at the colors with one change: green counts as blue. Which bodies are the same now?
+6. Take III in one hand and IV in the other. Turn IV until its colours stand as those of III do. Try it for three minutes. Write down how many of the six points agree at best.
+7. Now look at the colours with one change: green counts as blue. Which bodies are the same now?
 
 **Count with your hand.**
 
-8. Take body I and forget the colors. Hold the points 1 and 6 between two fingers, and make a quarter turn. Write down where each number goes. Which *pairs* of numbers land on themselves? The two may change places.
+8. Take body I and forget the colours. Hold the points 1 and 6 between two fingers, and make a quarter turn. Write down where each number goes. Which *pairs* of numbers land on themselves? The two may change places.
 9. Do the same for a half turn about the same two points.
 10. Hold the middle of the edge between 1 and 2 and the middle of the opposite edge, and make a half turn.
 11. Hold the middle of the face 1, 2, 3 and the middle of the opposite face, and turn by 120°.
@@ -66,11 +66,11 @@ A young reader does this lab with an adult.
 The net with its eight triangles and the numbers in the corners. At the right the four finished bodies.
 :::
 
-**What you should find.** No two of the four bodies are the same. In body I each color stands opposite itself, in body II only red does, and in III and IV no color does.
+**What you should find.** No two of the four bodies are the same. In body I each colour stands opposite itself, in body II only red does, and in III and IV no colour does.
 
 III and IV are the pair of hands. You can bring four of their six points together, and the two others are then exchanged. More is not possible: five cannot agree without the sixth.
 
-If green counts as blue, there are two things left. I and II have the red points opposite each other. III and IV have them side by side, and now a turn makes them equal. The two hands came from the third color.
+If green counts as blue, there are two things left. I and II have the red points opposite each other. III and IV have them side by side, and now a turn makes them equal. The two hands came from the third colour.
 
 The table gives this:
 
@@ -88,6 +88,6 @@ The sum is 48, and the mean is 2. This is the number of things that you have in 
 
 **How exact is it?** Nothing is measured here. A count is right or wrong. The weak place is step 6: that *you* have not found a turn in three minutes does not prove that there is none. The proof is the count in @ex:apt-hands-counted.
 
-**It did not work?** If two colors meet in one point, a corner of the net has a wrong number. If III and IV *can* be made equal, compare the numbers of both with the table. Perhaps one net was folded with the colors inside: that makes the other hand.
+**It did not work?** If two colours meet in one point, a corner of the net has a wrong number. If III and IV *can* be made equal, compare the numbers of both with the table. Perhaps one net was folded with the colours inside: that makes the other hand.
 
-**Change one thing.** In body III, exchange the colors of the points 3 and 4. Which body do you get? Now exchange the colors of 2 and 5 in body II. Say first if this makes something new.
+**Change one thing.** In body III, exchange the colours of the points 3 and 4. Which body do you get? Now exchange the colours of 2 and 5 in body II. Say first if this makes something new.

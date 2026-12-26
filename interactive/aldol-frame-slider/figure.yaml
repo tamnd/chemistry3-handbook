@@ -2,7 +2,7 @@
 # mechanisms/two-ethanal-aldol-in-base.yaml. The still picture is figs/O2/o2-07-aldol-frames.py.
 inputs:
   - key: step
-    label: {en: "The step", vi: "Bước số"}
+    label: {en: "The step", vi: "Khung số"}
     min: 1
     max: 4
     step: 1
@@ -12,7 +12,7 @@ readout:
     label: {en: "Charge of the whole field", vi: "Điện tích của cả khung"}
     digits: 0
   - key: chain
-    label: {en: "Carbon atoms joined to the giver, with its own", vi: "Số nguyên tử carbon trong mạch của phân tử cho"}
+    label: {en: "Carbon atoms joined to the giver, with its own", vi: "Số nguyên tử carbon trong mạch của bên cho"}
     digits: 0
   - key: arrows
     label: {en: "Pairs of electrons that move next", vi: "Số cặp electron di chuyển tiếp theo"}
@@ -20,16 +20,16 @@ readout:
 say:
   s1:
     en: "Step 1, move H. The base takes a proton from the alpha carbon of the giver."
-    vi: "Bước 1, bước đi H. Base lấy một proton từ carbon alpha của phân tử cho."
+    vi: "Khung 1, động tác H. Base lấy một proton từ carbon alpha của bên cho."
   s2:
     en: "Step 2, move E. The enolate attacks the C=O carbon atom of a second molecule, the taker."
-    vi: "Bước 2, bước đi E. Enolate tấn công nguyên tử carbon của C=O ở phân tử thứ hai, phân tử nhận."
+    vi: "Khung 2, động tác E. Enolate tấn công nguyên tử carbon của C=O ở phân tử thứ hai, bên nhận."
   s3:
     en: "Step 3. The new bond, drawn thick, joins two chains of two into one of four. Water gives a proton to the oxygen atom."
-    vi: "Bước 3. Liên kết mới, vẽ nét đậm, nối hai mạch hai carbon thành một mạch bốn carbon. Nước đưa một proton cho nguyên tử oxygen."
+    vi: "Khung 3. Liên kết mới, vẽ nét đậm, nối hai mạch hai carbon thành một mạch bốn carbon. Nước cho một proton vào nguyên tử oxygen."
   s4:
     en: "The end: 3-hydroxybutanal, and the base is there again. Go back with the slider: each step can also run backwards."
-    vi: "Kết thúc: 3-hydroxybutanal, và base lại có mặt như lúc đầu. Hãy kéo thanh trượt trở lại: mỗi bước cũng có thể đi ngược."
+    vi: "Kết thúc: 3-hydroxybutanal, và base lại có mặt như lúc đầu. Hãy kéo thanh trượt trở lại: mỗi giai đoạn cũng có thể đi ngược."
 # Counted by hand in the four fields of the still picture.
 checks:
   - in: {step: 1}

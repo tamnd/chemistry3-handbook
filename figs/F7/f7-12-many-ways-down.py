@@ -10,7 +10,7 @@ CASES = ((0,), (0, 1), (0, 4), (0, 2, 4), (0, 1, 4))
 
 
 @figure("f7-12-many-ways-down", size=(FULL, 2.4), kind="structure",
-        alt="Five octahedra with some ligands of another color. One ligand: 8 moves, 6 ways. Two opposite ones: 16 moves, 3 ways. Two neighbors: 4 moves, 12 ways. Three at one face: 6 moves, 8 ways. Three in a row: 4 moves, 12 ways.")
+        alt="Five octahedra with some ligands of another colour. One ligand: 8 moves, 6 ways. Two opposite ones: 16 moves, 3 ways. Two neighbours: 4 moves, 12 ways. Three at one face: 6 moves, 8 ways. Three in a row: 4 moves, 12 ways.")
 def ways(c):
     page(c, FULL, 2.4)
     c.text((0.15, 1.35), "moves", pos="right", gap=0, size="small", color=TURN, tick=True)

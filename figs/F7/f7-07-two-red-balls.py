@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("f7-07-two-red-balls", size=(FULL, 2.9), kind="drawing",
-        alt="Fifteen small octahedra. In a frame at the left are three that have their two red corners opposite each other: up and down, left and right, front and back. In a second frame are the twelve others, whose red corners are neighbors.")
+        alt="Fifteen small octahedra. In a frame at the left are three that have their two red corners opposite each other: up and down, left and right, front and back. In a second frame are the twelve others, whose red corners are neighbours.")
 def fifteen(c):
     page(c, FULL, 2.9)
     opposite, side = sorted(heaps("RRBBBB"), key=len)

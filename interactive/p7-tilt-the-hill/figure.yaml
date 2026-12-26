@@ -25,7 +25,7 @@ readout:
 say:
   rest:
     en: "At rest the climb is the same from both sides, for each value of <var>α</var>. Both ways have the same rate."
-    vi: "Khi nghỉ, độ cao phải leo từ hai bên bằng nhau, với mọi giá trị của <var>α</var>. Hai chiều có tốc độ bằng nhau."
+    vi: "Lúc nghỉ, độ cao phải leo từ hai bên bằng nhau, với mọi giá trị của <var>α</var>. Hai chiều có tốc độ bằng nhau."
   plus:
     en: "The left side goes down, and the top goes down by a part of it. The climb from the right is lower now, so the voltage helps the oxidation."
     vi: "Bên trái hạ xuống, và đỉnh hạ xuống một phần của đoạn đó. Độ cao phải leo từ bên phải bây giờ thấp hơn, nên điện áp giúp sự oxi hoá."

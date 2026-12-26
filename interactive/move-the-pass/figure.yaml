@@ -1,0 +1,55 @@
+# O3, chapter 6. The map of an elimination with model heights in kJ/mol: x is the part of C-H that is broken, y the part of C-X.
+# E = G10 x (1 - y) + G01 (1 - x) y + G11 x y + 80 x (1 - x) + 80 y (1 - y), with G10 = 150 - e, G01 = 150 - d and G11 = -20 - d - e.
+# The pass is the point where both slopes are zero: x = 23/48 - d/240 + e/480 and y = 23/48 + d/480 - e/240.
+# The still picture is figs/O3/o3-06-move-the-pass.py, and Land in figs/O3/_o3_06.py is the same model.
+inputs:
+  - key: d
+    label: {en: "Better leaving group: the upper edge is lower by", vi: "Nhóm rời đi tốt hơn: cạnh trên hạ xuống"}
+    unit: "kJ/mol"
+    min: 0
+    max: 60
+    step: 5
+    start: 0
+  - key: e
+    label: {en: "Stronger base: the right edge is lower by", vi: "Base mạnh hơn: cạnh phải hạ xuống"}
+    unit: "kJ/mol"
+    min: 0
+    max: 60
+    step: 5
+    start: 0
+readout:
+  - key: x
+    label: {en: "C-H broken on the pass", vi: "C-H đã đứt trên đèo"}
+    unit: "%"
+    digits: 0
+  - key: y
+    label: {en: "C-X broken on the pass", vi: "C-X đã đứt trên đèo"}
+    unit: "%"
+    digits: 0
+  - key: high
+    label: {en: "Height of the pass, model", vi: "Độ cao của đèo, mô hình"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  start:
+    en: "Both bonds keep step."
+    vi: "Hai liên kết đứt cùng nhịp."
+  cation:
+    en: "The ring has gone toward the cation. C-X is ahead, and C-H is less broken than before."
+    vi: "Vòng tròn đã đi về phía cation. C-X đi trước, còn C-H đứt ít hơn lúc đầu."
+  carbanion:
+    en: "The ring has gone toward the carbanion. C-H is ahead, and C-X is less broken than before."
+    vi: "Vòng tròn đã đi về phía carbanion. C-H đi trước, còn C-X đứt ít hơn lúc đầu."
+  early:
+    en: "Both bonds keep step, and the ring is nearer to the start. The pass is lower and earlier."
+    vi: "Hai liên kết đứt cùng nhịp, và vòng tròn gần điểm đầu hơn. Đèo thấp hơn và đến sớm hơn."
+# By hand: 100 * 23/48 = 47.9167; with d = 60 the pass is at 22.9167 and 60.4167 percent. The heights come from the formula above.
+checks:
+  - in: {d: 0, e: 0}
+    out: {x: 47.9166666667, y: 47.9166666667, high: 110.20833333, say: start}
+  - in: {d: 60, e: 0}
+    out: {x: 22.9166666667, y: 60.4166666667, high: 77.70833333, say: cation}
+  - in: {d: 0, e: 60}
+    out: {x: 60.4166666667, y: 22.9166666667, high: 77.70833333, say: carbanion}
+  - in: {d: 60, e: 60}
+    out: {x: 35.4166666667, y: 35.4166666667, high: 60.20833333, say: early}

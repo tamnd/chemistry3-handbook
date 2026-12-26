@@ -1,0 +1,14 @@
+key: wackett2024
+type: article
+authors: [Lawrence P. Wackett, Serina L. Robinson]
+title: "A prescription for engineering PFAS biodegradation"
+journal: "Biochemical Journal"
+volume: 481
+number: 23
+year: 2024
+pages: "1757-1770"
+doi: 10.1042/bcj20240283
+open: true
+note: "Read in part at PubMed Central."
+uses:
+  E2/11: "The bond or the tool: why microbes hardly break PFAS."

@@ -2,7 +2,7 @@
 title: A map in place of a hill
 ---
 
-You know the picture of a reaction as a hill. A curve goes up from the left and down to the right, and the height at the top is the price of the reaction (@sec:fas-energy-profile in P2, @def:hil-energy-profile in O1). It is a good picture. But look at its lower axis. In most books it says "way of the reaction" or "progress", and it has no numbers. What is it that goes from left to right there?
+You know the picture of a reaction as a hill. A curve goes up from the left and down to the right, and the height at the top is the price of the reaction (@sec:fas-energy-profile, @def:hil-energy-profile). It is a good picture. But look at its lower axis. In most books it says "way of the reaction" or "progress", and it has no numbers. What is it that goes from left to right there?
 
 A molecule has no "progress". It has atoms, and the atoms have places. So let us begin with the atoms.
 
