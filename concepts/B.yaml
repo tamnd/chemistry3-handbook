@@ -453,13 +453,13 @@
   term:
     en: coenzyme A
     vi: coenzyme A
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/01-the-handle-of-sulfur
   prerequisites: [enzyme]
 - id: citric-acid-cycle
   term:
     en: citric acid cycle
     vi: chu trình citric acid
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/03-eight-steps
   prerequisites: [coenzyme-a, nadh]
 - id: beta-oxidation
   term:
