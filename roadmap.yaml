@@ -1047,7 +1047,7 @@ volumes:
     shelf: A
     level: undergraduate
     year: 3
-    budget: 460
+    budget: 676
     prerequisites: [A1, A2]
     math3: []
     phys3: [E1]
