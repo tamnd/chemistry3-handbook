@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-10-three-caps-one-pattern from figs/M1/m1-10-three-caps-one-pattern.py, function table; fig:ctl-three-caps -->
-<metadata id="m3-figure">{"name": "m1-10-three-caps-one-pattern", "source": "figs/M1/m1-10-three-caps-one-pattern.py", "function": "table", "labels": ["fig:ctl-three-caps"], "sha256": "3eb21b31c319137a72619c496ba181edf24f878d51d50ff712117bc70cb75383", "kind": "drawing", "alt": "A table with three rows: a nitroxide, a halogen atom and a sulfur group. Warmth opens the first, a copper ion the second, another growing chain the third. The cap goes free into the liquid, to the copper ion or to the other chain. What stays in the product is the cap, bromine and traces of metal, or a sulfur group with colour."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-three-caps-one-pattern", "source": "figs/M1/m1-10-three-caps-one-pattern.py", "function": "table", "labels": ["fig:ctl-three-caps"], "sha256": "1d28910b8c9f22aaeb4e2b9574fadb76529f214bffe6ad525189b6742e8b0e51", "kind": "drawing", "alt": "A table with three rows: a nitroxide, a halogen atom and a sulfur group. Warmth opens the first, a copper ion the second, another growing chain the third. The cap goes free into the liquid, to the copper ion or to the other chain. What stays in the product is the cap, bromine and traces of metal, or a sulfur group with colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

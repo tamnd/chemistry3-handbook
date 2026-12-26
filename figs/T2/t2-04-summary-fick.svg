@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t2-04-summary-fick from figs/T2/t2-04-summary-fick.py, function views; fig:mfx-summary-fick -->
-<metadata id="m3-figure">{"name": "t2-04-summary-fick", "source": "figs/T2/t2-04-summary-fick.py", "function": "views", "labels": ["fig:mfx-summary-fick"], "sha256": "30ad03bab4b1839be24c44a1700403c0eb4fc6c2d49108e4c27bd1fd7c494642", "kind": "three-views", "alt": "Four panels. The film: a straight line falls through a still layer. The drift: one arrow of the walk and one of the stream. The ball: a drop with two shells and arrows outwards. The jump: a line that has a step at the boundary of air and water."}</metadata>
+<metadata id="m3-figure">{"name": "t2-04-summary-fick", "source": "figs/T2/t2-04-summary-fick.py", "function": "views", "labels": ["fig:mfx-summary-fick"], "sha256": "6e5afb3886328e29c70352c81df096ed6f39837f6222c5a2f485aa9760a9f26b", "kind": "three-views", "alt": "Four panels. The film: a straight line falls through a still layer. The drift: one arrow of the walk and one of the stream. The ball: a drop with two shells and arrows outwards. The jump: a line that has a step at the boundary of air and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -282,22 +282,22 @@
 <use xlink:href="#glyph-1-6" x="113.262" y="113.229"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-0-15" x="229.855" y="62.952"/>
-<use xlink:href="#glyph-0-11" x="236.533" y="62.952"/>
-<use xlink:href="#glyph-0-4" x="240.618" y="62.952"/>
-<use xlink:href="#glyph-0-16" x="242.978" y="62.952"/>
-<use xlink:href="#glyph-0-17" x="247.555" y="62.952"/>
+<use xlink:href="#glyph-0-15" x="206.681" y="62.952"/>
+<use xlink:href="#glyph-0-11" x="213.359" y="62.952"/>
+<use xlink:href="#glyph-0-4" x="217.444" y="62.952"/>
+<use xlink:href="#glyph-0-16" x="219.804" y="62.952"/>
+<use xlink:href="#glyph-0-17" x="224.381" y="62.952"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-18" x="299.665" y="71.148"/>
-<use xlink:href="#glyph-0-11" x="303.491" y="71.148"/>
-<use xlink:href="#glyph-0-7" x="307.576" y="71.148"/>
-<use xlink:href="#glyph-0-7" x="310.902" y="71.148"/>
-<use xlink:href="#glyph-0-8" x="314.227" y="71.148"/>
-<use xlink:href="#glyph-0-2" x="316.65" y="71.148"/>
+<use xlink:href="#glyph-0-18" x="325.581" y="71.148"/>
+<use xlink:href="#glyph-0-11" x="329.407" y="71.148"/>
+<use xlink:href="#glyph-0-7" x="333.492" y="71.148"/>
+<use xlink:href="#glyph-0-7" x="336.818" y="71.148"/>
+<use xlink:href="#glyph-0-8" x="340.143" y="71.148"/>
+<use xlink:href="#glyph-0-2" x="342.566" y="71.148"/>
 </g>
 <g fill="#465b73">
-<use xlink:href="#glyph-0-6" x="320.708" y="71.148"/>
+<use xlink:href="#glyph-0-6" x="346.624" y="71.148"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="241.554" y="113.229"/>

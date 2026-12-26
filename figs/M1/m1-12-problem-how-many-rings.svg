@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.07pt" height="109.52pt" viewBox="0 0 234.07 109.52">
 <!-- figure m1-12-problem-how-many-rings from figs/M1/m1-12-problem-how-many-rings.py, function f; fig:rop-problem-rings -->
-<metadata id="m3-figure">{"name": "m1-12-problem-how-many-rings", "source": "figs/M1/m1-12-problem-how-many-rings.py", "function": "f", "labels": ["fig:rop-problem-rings"], "sha256": "c186304468dd7c77e6cb10a2fc0654e2aa95bb9ee849aa162f7604f0b2796bf2", "kind": "structure", "alt": "The ring from two acids: six atoms, two ester groups on opposite sides. The upper carbon atom between them has the group R and the lower one the group R prime."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-problem-how-many-rings", "source": "figs/M1/m1-12-problem-how-many-rings.py", "function": "f", "labels": ["fig:rop-problem-rings"], "sha256": "e3b0cd48dbe7a49ea1e3ec29d13f0f415823a44f3ab503f9ba3cb89cf1e88e86", "kind": "structure", "alt": "The ring from two acids: six atoms, two ester groups on opposite sides. The upper carbon atom between them has the group R and the lower one the group R prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-04-two-films from figs/T2/t2-04-two-films.py, function views; fig:mfx-two-films -->
-<metadata id="m3-figure">{"name": "t2-04-two-films", "source": "figs/T2/t2-04-two-films.py", "function": "views", "labels": ["fig:mfx-two-films"], "sha256": "032bfebe048f0c3799b7e94c45d778ec955f0d76834a7f2723f8309d571b78b5", "kind": "graph", "alt": "A film of air and a film of water side by side. The concentration is level in the room, falls along a straight line through the film of air, jumps up to twice its value at the boundary, falls along a straight line through the film of water and is level again."}</metadata>
+<metadata id="m3-figure">{"name": "t2-04-two-films", "source": "figs/T2/t2-04-two-films.py", "function": "views", "labels": ["fig:mfx-two-films"], "sha256": "b09e19db61bdfa3eca7bd63e30d9bde70b6c913c9f9b96ea1b06e687aa94d515", "kind": "graph", "alt": "A film of air and a film of water side by side. The concentration is level in the room, falls along a straight line through the film of air, jumps up to twice its value at the boundary, falls along a straight line through the film of water and is level again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,13 +125,13 @@
 <use xlink:href="#glyph-1-1" x="311.189" y="119.492"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="160.452" y="104.844"/>
+<use xlink:href="#glyph-0-1" x="165.683" y="115.165"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="163.85" y="101.489"/>
+<use xlink:href="#glyph-2-0" x="169.081" y="111.81"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="163.367" y="106.722"/>
+<use xlink:href="#glyph-1-0" x="168.598" y="117.043"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="186.116" y="50.553"/>

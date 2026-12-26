@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure m1-08-entropy-nearly-the-same from figs/M1/m1-08-entropy-nearly-the-same.py, function f; fig:cei-entropy-same -->
-<metadata id="m3-figure">{"name": "m1-08-entropy-nearly-the-same", "source": "figs/M1/m1-08-entropy-nearly-the-same.py", "function": "f", "labels": ["fig:cei-entropy-same"], "sha256": "9ace0623b2bac0a007da063cc867885dc6e99293716d5d38a67b4389f1c620ed", "kind": "graph", "alt": "Four monomers in rows. The heat, as an open mark, goes from 0.53 for alpha-methylstyrene over 0.78 for methyl methacrylate and 1 for styrene to 1.05 for isoprene. The entropy, as a full mark, stays between 0.95 and 1.15."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-entropy-nearly-the-same", "source": "figs/M1/m1-08-entropy-nearly-the-same.py", "function": "f", "labels": ["fig:cei-entropy-same"], "sha256": "feff5d1c95c0f32fc15301f73b147aa6d18f02087978041c1418eea0239c18b1", "kind": "graph", "alt": "Four monomers in rows. The heat, as an open mark, goes from 0.53 for alpha-methylstyrene over 0.78 for methyl methacrylate and 1 for styrene to 1.05 for isoprene. The entropy, as a full mark, stays between 0.95 and 1.15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

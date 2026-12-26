@@ -51,10 +51,14 @@ If you gave each of the three an extent, you would have three unknown numbers fo
 
 Volume F1 has a rule for the largest number, and it needs only the table of the atoms (@sec:bal-independent). For the streams of a plant it reads like this.
 
-::: theorem thm:rxb-count (How many new reactions the atoms allow) {lean="none: the count of the independent reactions from Volume F1, used for the streams of a box"}
+::: theorem thm:rxb-count (How many new reactions the atoms allow)
 Let $n$ substances cross the line or are made inside it, and let $r$ be the number of independent rows in the table of their atoms. Then at most
 $$ n - r $$ {#eq:rxb-count}
 reactions between them are independent.
+:::
+
+::: lean thm:rxb-count
+**A computer checked this.** Lean checked this for each table of atoms. Independent reactions that keep all atoms are never more than $n - r$. It also checked that the number is reached: there are $n - r$ independent lists of numbers that keep all atoms. Whether such a list runs as a reaction in your box is a question for chemistry, and no computer checked it.
 :::
 
 *Independent* means: not a sum of the others. For our box the table is this one.

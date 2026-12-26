@@ -35,7 +35,7 @@ Ion hexol và ảnh của nó trong gương. Vị trí các nguyên tử lấy t
 Ba cánh trên một hình bát diện: đó là một chong chóng, và nó phải có hai tay. Ion này được biết đến từ thời Jørgensen. Năm 1914, Werner tách muối của nó thành hai tay, và tên bài báo nói rõ vì sao ông làm việc ấy: "về hoạt tính quang học của các hợp chất không có carbon" [@werner1914; @wikipediahexol2026]. Người ta biết đến nó như hợp chất có tay đầu tiên được làm ra mà không có carbon [@wikipediaalfredwerner2026].
 
 ::: figure fig:cis-hexol-counts {fig=i2-03-hexol-counts width=1}
-Đếm các nguyên tử của ion hexol. Dòng của carbon ghi số không, và số không ấy là tất cả ý nghĩa của muối này.
+Đếm các nguyên tử của ion hexol. Dòng của carbon ghi số 0, và số 0 ấy là tất cả ý nghĩa của muối này.
 :::
 
 ::: example ex:cis-hexol-passport (Các nguyên tử của hexol)

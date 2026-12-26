@@ -65,7 +65,7 @@ Một vòng xoay của lá cỏ trên tờ 1. Trên các vạch nó trúng bốn
 - *Hình vuông.* Trong mặt phẳng xy thì như trước, 4 và 0. Trong hai mặt phẳng còn lại, lá cỏ nằm trên các vạch chỉ trúng 2. Các thuỳ của đám mây 2 không trúng lần nào, còn cái vòng vẫn chạm vào 2.
 - *Khối lập phương.* Đầu của thuỳ đứng cách điện tích gần nhất 5,7 cm, và đầu của thuỳ nằm ngang cách nó 4,1 cm. Không thuỳ nào trúng. Thuỳ nằm ngang đến gần hơn, và nó thuộc về $\mathrm{d}_{xy}$.
 
-Còn câu đố trong phần dự đoán? Có sáu tư thế mà chỉ có năm orbital. Ba tư thế "ở giữa" là ba orbital khác nhau. Ba tư thế "trên các vạch" thì không độc lập với nhau: cộng ba hàm của chúng lại, bạn được số không. Vì vậy chúng chỉ tính là hai, và một trong hai được viết thành đám mây 2 (@sec:cfs-z-squared).
+Còn câu đố trong phần dự đoán? Có sáu tư thế mà chỉ có năm orbital. Ba tư thế "ở giữa" là ba orbital khác nhau. Ba tư thế "trên các vạch" thì không độc lập với nhau: cộng ba hàm của chúng lại, bạn được số 0. Vì vậy chúng chỉ tính là hai, và một trong hai được viết thành đám mây 2 (@sec:cfs-z-squared).
 
 ## Thay đổi một điều {#sec:cfs-paper-change}
 

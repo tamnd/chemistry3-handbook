@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m1-07-three-energies-make-one from figs/M1/m1-07-three-energies-make-one.py, function energies; fig:rdc-three-energies -->
-<metadata id="m3-figure">{"name": "m1-07-three-energies-make-one", "source": "figs/M1/m1-07-three-energies-make-one.py", "function": "energies", "labels": ["fig:rdc-three-energies"], "sha256": "8a388a07baf7c4ca40be1a1c17857b914a447358d73dbc684b31e30624f570e7", "kind": "graph", "alt": "Two rows of bars that go up and down one after the other. For the speed: plus 32.5, plus 68.0, minus 12.5 gives 88.0. For the length: plus 32.5, minus 68.0, minus 12.5 gives minus 48.0."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-three-energies-make-one", "source": "figs/M1/m1-07-three-energies-make-one.py", "function": "energies", "labels": ["fig:rdc-three-energies"], "sha256": "23ca2c7b12f3db043a48be650f0fc3463374d9d9e103a949433436567bf3c46e", "kind": "graph", "alt": "Two rows of bars that go up and down one after the other. For the speed: plus 32.5, plus 68.0, minus 12.5 gives 88.0. For the length: plus 32.5, minus 68.0, minus 12.5 gives minus 48.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

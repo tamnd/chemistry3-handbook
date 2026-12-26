@@ -10,11 +10,20 @@ You do not need a tank or a hospital to find a ligand at work. Three packages at
 
 Write your guess first: on ______ of three.
 
+These are the words to look for:
+
+| On the label | What it is |
+| --- | --- |
+| iron(II) gluconate, ferrous gluconate, E 579 | a metal with its ligand |
+| calcium disodium EDTA, E 385; on soap also disodium or tetrasodium EDTA | a claw with six hands |
+| citric acid, citrate, E 330, E 331 | a small claw with oxygen |
+| etidronate, or a word that ends in "phosphonate" | a claw with oxygen on phosphorus |
+
 ::: lab lab:wrk-read-three-labels (Three closed packages) {kind=activity materials=none}
 
 **Not yet tested by a person.** The time is a guess: about 25 minutes, by yourself or with a second person who looks for the small print.
 
-Find three packages. One: a jar or a can of black olives. Two: a shampoo or a piece of soap in its paper. Three: a food that keeps for months, such as a jar of mayonnaise, a can of beans or a can of fish. If you have no olives, take a second food.
+Find three packages. One: a jar or a can of black olives. Two: a shampoo or a piece of soap in its paper. Three: a food that keeps for months, such as a jar of mayonnaise or a can of fish. If you have no olives, take a second food.
 
 ::: safety
 
@@ -27,18 +36,11 @@ Find three packages. One: a jar or a can of black olives. Two: a shampoo or a pi
 
 :::
 
-**Step 1.** Read the list of ingredients of each package from the first word to the last. Copy each word from the table that you find, with the letters that stand on the package.
+**Step 1.** Read the list of ingredients of each package from the first word to the last. Copy each word from the table above that you find, with the letters that stand on the package.
 
 ::: figure fig:wrk-labels {fig=i2-13-three-labels width=1}
 What to look for. The names are the ones that stand on packages in Europe and in English-speaking countries. The three packages are drawn and belong to no brand.
 :::
-
-| On the label | What it is |
-| --- | --- |
-| iron(II) gluconate, ferrous gluconate, E 579 | a metal with its ligand |
-| calcium disodium EDTA, E 385; on soap also disodium or tetrasodium EDTA | a claw with six hands |
-| citric acid, citrate, E 330, E 331 | a small claw with oxygen |
-| etidronate, or a word that ends in "phosphonate" | a claw with oxygen on phosphorus |
 
 **Step 2.** For each word that you found write three things: which *metal* is meant, which *atoms* hold it, and what the metal would do if nobody held it.
 

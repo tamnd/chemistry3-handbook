@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-13-problem-mixed-family from figs/B1/b1-13-mass.py, function mixed; fig:wgh-problem-family -->
-<metadata id="m3-figure">{"name": "b1-13-problem-mixed-family", "source": "figs/B1/b1-13-mass.py", "function": "mixed", "labels": ["fig:wgh-problem-family"], "sha256": "b4060ff9341a4d668f90966068a5a61e6596c5879e16e3cb530b0e2106848ea0", "kind": "spectrum", "alt": "A spectrum with eight narrow peaks of similar height at m/z 1305.4, 1357.5, 1364.6, 1419.2, 1429.6, 1486.7, 1501.0 and 1561.0."}</metadata>
+<metadata id="m3-figure">{"name": "b1-13-problem-mixed-family", "source": "figs/B1/b1-13-mass.py", "function": "mixed", "labels": ["fig:wgh-problem-family"], "sha256": "8af2d7e0503f22b067421f950590638dd80d01024fdc8eb0c040ebcac6e356b1", "kind": "spectrum", "alt": "A spectrum with eight narrow peaks of similar height at m/z 1305.4, 1357.5, 1364.6, 1419.2, 1429.6, 1486.7, 1501.0 and 1561.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-06-lab-twenty-trees from figs/M1/m1-06-lab-twenty-trees.py, function lab_twenty_trees; fig:gel-lab-twenty-trees -->
-<metadata id="m3-figure">{"name": "m1-06-lab-twenty-trees", "source": "figs/M1/m1-06-lab-twenty-trees.py", "function": "lab_twenty_trees", "labels": ["fig:gel-lab-twenty-trees"], "sha256": "dceb0d997c0f38a8124ae6a2ccda0638128a196a728d6359cce1629652c6f510", "kind": "graph", "alt": "Two graphs with bars for the generations 1 to 4. Left, p = 0.3: 20, 17, 10 and 7 dots, near the marks of the count at 20, 18, 10.8 and 6.5. Right, p = 0.7: 20, 42, 57 and 77 dots, near the marks at 20, 42, 58.8 and 82.3."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-lab-twenty-trees", "source": "figs/M1/m1-06-lab-twenty-trees.py", "function": "lab_twenty_trees", "labels": ["fig:gel-lab-twenty-trees"], "sha256": "63c8f926d1903008508b3b6a2e25abf2000e91f2479186cb7798dae31f8e169b", "kind": "graph", "alt": "Two graphs with bars for the generations 1 to 4. Left, p = 0.3: 20, 17, 10 and 7 dots, near the marks of the count at 20, 18, 10.8 and 6.5. Right, p = 0.7: 20, 42, 57 and 77 dots, near the marks at 20, 42, 58.8 and 82.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

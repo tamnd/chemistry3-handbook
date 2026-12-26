@@ -30,7 +30,7 @@ chbFigure("pay-the-gap-or-the-pair", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], high = LOW - B - 6 - K * v.gap;
-      [[122, SPREAD, vi ? "trải ra" : "spread out", m.say === "high"], [352, TOGETHER, vi ? "ghép ở dưới" : "together below", m.say === "low"]].forEach(function (c) {
+      [[122, SPREAD, vi ? "toả ra" : "spread out", m.say === "high"], [352, TOGETHER, vi ? "ở chung bên dưới" : "together below", m.say === "low"]].forEach(function (c) {
         var row = c[1][v.n - 4], b = bill(row, v), x = c[0];
         out.push('<rect x="' + (x - 108) + '" y="8" width="216" height="' + (H - 16) + '" rx="8" style="fill:none;stroke:' + (c[3] ? GOOD : "#CBD0D8") + ";stroke-width:" + (c[3] ? 3 : 1.2) + '"/>');
         out.push(shelf(x, LOW, row.slice(0, 3), BETWEEN), shelf(x, high, row.slice(3), AIMS));

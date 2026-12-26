@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-03-check-one-strip from figs/M1/m1-03-check-one-strip.py, function check; fig:avg-check-strip -->
-<metadata id="m3-figure">{"name": "m1-03-check-one-strip", "source": "figs/M1/m1-03-check-one-strip.py", "function": "check", "labels": ["fig:avg-check-strip"], "sha256": "769fd2742dc411b3b49ad9a58cfe3fa36b3788e4746d59df7b02a87ee48814c6", "kind": "graph", "alt": "Left: a table with four lines. Below log M 3 there is 0 percent of the mass, below 4 there are 30, below 5 there are 70 and below 6 there are 100. Right: the same four points in a graph, joined by straight lines."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-check-one-strip", "source": "figs/M1/m1-03-check-one-strip.py", "function": "check", "labels": ["fig:avg-check-strip"], "sha256": "43fac861572a6fdb0d1eaceba40e4394fed9c179cf0d13514c3d31eea8e5a95a", "kind": "graph", "alt": "Left: a table with four lines. Below log M 3 there is 0 percent of the mass, below 4 there are 30, below 5 there are 70 and below 6 there are 100. Right: the same four points in a graph, joined by straight lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

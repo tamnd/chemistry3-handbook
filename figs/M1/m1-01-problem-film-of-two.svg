@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.19pt" height="90.07pt" viewBox="0 0 334.19 90.07">
 <!-- figure m1-01-problem-film-of-two from figs/M1/m1-01-problem-film-of-two.py, function film; fig:btl-problem-film-of-two -->
-<metadata id="m3-figure">{"name": "m1-01-problem-film-of-two", "source": "figs/M1/m1-01-problem-film-of-two.py", "function": "film", "labels": ["fig:btl-problem-film-of-two"], "sha256": "56af08c8d287a8a5ddf22fc4ffcb902177fcfe8c41ea51e70fa389af4219b094", "kind": "apparatus", "alt": "Two layers on top of each other, seen from the edge. The thin upper layer is PET, 12 micrometres. The thicker lower layer is soft polyethylene, x micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-problem-film-of-two", "source": "figs/M1/m1-01-problem-film-of-two.py", "function": "film", "labels": ["fig:btl-problem-film-of-two"], "sha256": "cd4d74f8eb1561a691287f553f61700ed11796b12e0ed9e7e76bd87e074e0d8e", "kind": "apparatus", "alt": "Two layers on top of each other, seen from the edge. The thin upper layer is PET, 12 micrometres. The thicker lower layer is soft polyethylene, x micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

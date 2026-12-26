@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.76pt" height="205.27pt" viewBox="0 0 371.76 205.27">
 <!-- figure m1-10-runners-start-together from figs/M1/m1-10-runners-start-together.py, function runners; fig:ctl-runners -->
-<metadata id="m3-figure">{"name": "m1-10-runners-start-together", "source": "figs/M1/m1-10-runners-start-together.py", "function": "runners", "labels": ["fig:ctl-runners"], "sha256": "15326858612eb64a3b92309fedfbed9b82d61b7f335189b3f56489c9dae63979", "kind": "story", "alt": "Two roads with milestones from 0 to 40 and sixty runners on each. Above, after one shot, they stand in a narrow heap round 10 miles. Below, with an open gate, they are spread from 0 to 40 miles, most of them near the gate. A dashed line at 10 shows the same mean."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-runners-start-together", "source": "figs/M1/m1-10-runners-start-together.py", "function": "runners", "labels": ["fig:ctl-runners"], "sha256": "e6907b2a9f8997ccba0696876b98ff650d452b456388b907e1ad9e06207086ab", "kind": "story", "alt": "Two roads with milestones from 0 to 40 and sixty runners on each. Above, after one shot, they stand in a narrow heap round 10 miles. Below, with an open gate, they are spread from 0 to 40 miles, most of them near the gate. A dashed line at 10 shows the same mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

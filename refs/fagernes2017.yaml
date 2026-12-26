@@ -1,0 +1,16 @@
+key: fagernes2017
+type: article
+authors: [Cathrine E. Fagernes, Kåre-Olav Stensløkken, Åsmund K. Røhr, Michael Berenbrink, Stian Ellefsen, Göran E. Nilsson]
+title: "Extreme anoxia tolerance in crucian carp and goldfish through neofunctionalization of duplicated genes creating a new ethanol-producing pyruvate decarboxylase pathway"
+journal: "Scientific Reports"
+volume: 7
+number: 1
+year: 2017
+pages: "7884"
+doi: 10.1038/s41598-017-07385-4
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5554223/
+accessed: 2026-12-26
+open: true
+note: "Read in parts: how long the fishes live without oxygen, where they make ethanol, and how it leaves."
+uses:
+  B2/06: "Two fishes that make ethanol under the ice."

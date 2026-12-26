@@ -16,7 +16,7 @@ Five boilings, each time from the first trace of vapour. Up to the curve is a bo
 
 There is a short formula, too. Each boiling makes the ratio of A to B larger by the factor $\alpha$. After $n$ of them the ratio is $\alpha^n$ times as large.
 
-This answers the first question of the prediction. The ratio begins at 1. After five steps it is $2.5^5 = 97.7$, and that means a mole fraction of $97.7/98.7 = 0.990$. So **five** was right. After seven steps it is 0.998. It never becomes 1, but it comes as near as you like.
+This answers the first question of the prediction. The ratio begins at 1. After five steps it is $2.5^5 = 97.7$, and that means a mole fraction of $97.7/98.7 = 0.990$. So *five* was right. After seven steps it is 0.998. It never becomes 1, but it comes as near as you like.
 
 ## And how much of it? {#sec:eqs-and-how-much}
 

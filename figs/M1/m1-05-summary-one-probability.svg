@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure m1-05-summary-one-probability from figs/M1/m1-05-summary-one-probability.py, function one; fig:flr-summary-one-probability -->
-<metadata id="m3-figure">{"name": "m1-05-summary-one-probability", "source": "figs/M1/m1-05-summary-one-probability.py", "function": "one", "labels": ["fig:flr-summary-one-probability"], "sha256": "499cb65739e3fb0396038d89ed2ddd7a9c57428678e863f91d9b624ce984cd3d", "kind": "graph", "alt": "Top: a row of squares; at each square the chain goes on with the chance p, or it stops with the chance one minus p. Bottom left: the share of the chains for 95 percent falls from its top at one unit, with a dashed line at the number average of 20 units. Bottom right: the share of the mass has its top at 20 units, and a dashed line stands at the mass average of 39 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-summary-one-probability", "source": "figs/M1/m1-05-summary-one-probability.py", "function": "one", "labels": ["fig:flr-summary-one-probability"], "sha256": "b42d752daffea6667f436e25b149b8dd0eda0f41514836461c82b27a82dff96b", "kind": "graph", "alt": "Top: a row of squares; at each square the chain goes on with the chance p, or it stops with the chance one minus p. Bottom left: the share of the chains for 95 percent falls from its top at one unit, with a dashed line at the number average of 20 units. Bottom right: the share of the mass has its top at 20 units, and a dashed line stands at the mass average of 39 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -157,7 +157,7 @@ Write $Q$ before and after, and divide. The logarithm of a product is a sum, so 
 1. The quotient changes by the factor $\dfrac{2d}{d} \cdot \dfrac{a}{a-d} = \dfrac{2}{1-x}$. So $\Delta G$ changes by $RT[\ln 2 - \ln(1-x)]$.
 2. $x = 0.14/1.85 = 0.076$. This gives $2.579 \times (0.693 + 0.079) = 1.79 + 0.20 = 2.0$ kJ/mol. The lost ATP counts only one ninth as much as the ADP.
 3. Phosphate goes from 1.00 to 1.14 mmol/L, and this adds $2.579 \times \ln 1.14 = 0.34$. The sum is 2.3, so $\Delta G$ goes from −55.0 to −52.6 kJ/mol.
-4. Both count the same if $1 - x = 1/2$. Then ATP would be only twice the ADP. The cells of the table have 13 to 17 times more ATP than ADP, so this is a cell in trouble.
+4. Both count the same if $1 - x = 1/2$. Then ATP would be only twice the ADP. The two real cells of the table have 13 to 17 times more ATP than ADP, so this is a cell in trouble.
 :::
 
 ::: hint exr:adp-lift-a-weight
@@ -173,7 +173,7 @@ Work is force times way. For question 3 turn this around. For question 5 begin w
 2. $55\,000/(6.022 \times 10^{23}) = 9.1 \times 10^{-20}$ J.
 3. $9.1 \times 10^{-20}/(8 \times 10^{-9}) = 1.1 \times 10^{-11}$ N, or 11 piconewtons. A true motor cannot reach it, because this is the limit without any loss.
 4. $55.0/2.579 = 21$. A motor with a fuel of about 1 $RT$ would be kicked back as often as it steps forward.
-5. 50 g are 0.099 mol, and this is 4.9 kJ. 60 kg need 589 J for a metre, so it is 8.4 m without any loss. This is two or three floors. With losses it is less. Everybody can climb more than that without a rest, so ATP must be made again while one climbs.
+5. 50 g are 0.099 mol, and this is 4.9 kJ. 60 kg need 589 J for a metre, so it is 8.4 m without any loss. This is two or three floors. With losses it is less. Many people can climb more than that without a rest, so ATP must be made again while one climbs.
 :::
 
 ::: hint exr:adp-why-it-waits

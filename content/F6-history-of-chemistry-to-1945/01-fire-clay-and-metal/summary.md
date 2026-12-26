@@ -25,7 +25,7 @@ From the stone to the metal, with the people at each step and with what each ste
 | "fired at 1000 °C" | one method, one number | ask for the range and for the sign behind it |
 | "they drank it at feasts" | a guess beside a fact | take the sentence apart |
 | "the ore became 12 times richer" | half of the story | ask for the recovery |
-| "zinc was made here 2,400 years ago" | the date of the mine and not of the furnace | ask which thing has been dated |
+| "zinc was made here 2400 years ago" | the date of the mine and not of the furnace | ask which thing has been dated |
 | "a camp of slaves" | the guess of an earlier visitor | look at the rubbish: food, clothes, tools |
 | "an old text says so" | a text that is younger than the thing by many centuries | ask when the writer lived, and whom he had asked |
 

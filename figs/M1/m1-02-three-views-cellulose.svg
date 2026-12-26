@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-02-three-views-cellulose from figs/M1/m1-02-three-views-cellulose.py, function views; fig:gnt-three-views -->
-<metadata id="m3-figure">{"name": "m1-02-three-views-cellulose", "source": "figs/M1/m1-02-three-views-cellulose.py", "function": "views", "labels": ["fig:gnt-three-views"], "sha256": "85095507f9407cae68249dc4a5d5e43e18c18f38cfc2c05e8e842efd2a7f9f6e", "kind": "three-views", "alt": "Three panels. Left: a white tuft of cotton on a stalk. Middle: five rings in a row, tied by oxygen atoms, and the row goes on at both sides. Right: one ring with an oxygen atom between two brackets with the letter x."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-three-views-cellulose", "source": "figs/M1/m1-02-three-views-cellulose.py", "function": "views", "labels": ["fig:gnt-three-views"], "sha256": "e06a959da5213fbd68dc9dea9f871513a628a1d4a1e048b283d87f6c939a425c", "kind": "three-views", "alt": "Three panels. Left: a white tuft of cotton on a stalk. Middle: five rings in a row, tied by oxygen atoms, and the row goes on at both sides. Right: one ring with an oxygen atom between two brackets with the letter x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

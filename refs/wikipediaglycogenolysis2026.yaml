@@ -1,0 +1,11 @@
+key: wikipediaglycogenolysis2026
+type: web
+title: "Glycogenolysis"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Glycogenolysis"
+accessed: 2026-12-25
+open: true
+note: "Read: glycogen is cut with a phosphate to glucose 1-phosphate, which another enzyme turns into glucose 6-phosphate. CC BY-SA 4.0."
+uses:
+  B2/05: "A handle that costs no ATP."

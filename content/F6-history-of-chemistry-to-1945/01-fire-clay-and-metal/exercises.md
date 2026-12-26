@@ -85,7 +85,7 @@ Two villages make copper. Village A has an ore with 5 percent of malachite and a
 :::
 
 ::: exercise exr:fcm-beer-before-bread (Who says so?) {level=2 kind=context}
-"Beer came before bread. People became farmers because they wanted to drink." You can hear this on many tours through a brewery. Here are three finds: burnt crumbs of something like bread at Shubayqa in Jordan, 14,600 to 11,600 years old, at least 4,000 years older than farming there [@arranzotaegui2018]; a beer from rice at Qiaotou in China, about 9,000 years old [@wang2021qiaotou]; the beer with barley of Mijiaya, about 5,000 years old.
+"Beer came before bread. People became farmers because they wanted to drink." You can hear this on many tours through a brewery. Here are three finds: burnt crumbs of something like bread at Shubayqa in Jordan, 14,600 to 11,600 years old, at least 4000 years older than farming there [@arranzotaegui2018]; a beer from rice at Qiaotou in China, about 9000 years old [@wang2021qiaotou]; the beer with barley of Mijiaya, about 5000 years old.
 
 1. Order the finds by age. Do they support the sentence?
 2. Do they show that it is wrong? Think of what a beer leaves behind and of what a burnt crust leaves behind.

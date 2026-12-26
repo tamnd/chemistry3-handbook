@@ -1,7 +1,7 @@
 ---
 title: Một phương trình, ba vùng
 source: content/P7-electrochemistry/07-how-fast-does-an-electron-cross/03-one-equation-three-regions.md
-source_hash: eaa94364
+source_hash: 231773f2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,9 +35,13 @@ Một đường cong và ba vùng của nó, trên một trục luỹ thừa c�
 
 Gần lúc nghỉ, hai số mũ là những số nhỏ, và với $x$ nhỏ thì đường cong $\mathrm{e}^x$ gần như là đường thẳng $1 + x$.
 
-::: derivation der:btv-small (Phần thẳng) {lean="none: một chuỗi bị cắt sau số hạng đầu"}
+::: derivation der:btv-small (Phần thẳng)
 $$ j \approx j_0\left[1 + \frac{(1-\alpha)F\eta}{RT} - 1 + \frac{\alpha F\eta}{RT}\right] = \frac{j_0F}{RT}\,\eta. $$ {#eq:btv-small}
 Hai số 1 triệt tiêu nhau, và $\alpha$ cũng vậy.
+:::
+
+::: lean der:btv-small
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng đường cong Butler-Volmer có độ dốc $j_0F/RT$ tại $\eta = 0$, với mỗi $\alpha$. Vậy đường thẳng chạm vào đường cong ở chỗ nghỉ. Ra xa chỗ nghỉ đến đâu thì đường thẳng còn đủ tốt, chứng minh này không nói. Bảng cho thấy điều đó.
 :::
 
 Đây rồi, cái điện trở mà bạn tìm ở trang đầu. Dòng điện đi theo điện áp, như trong một sợi dây. Nhưng nó chỉ có đó khi $\eta$ còn nhỏ.
