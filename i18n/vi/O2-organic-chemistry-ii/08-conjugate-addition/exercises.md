@@ -19,7 +19,7 @@ Vẽ từng phân tử và đánh dấu các nguyên tử carbon nghèo của n�
 2. Cyclohex-3-en-1-one.
 3. 4-Methylpent-3-en-2-one, $\ce{(CH3)2C=CH-CO-CH3}$.
 4. Ethyl propenoate, $\ce{CH2=CH-CO2CH2CH3}$.
-5. Phân tử nào trong bốn phân tử không có đầu xa? Phân tử nào có đầu xa chật chội nhất? Ở phân tử nào lực kéo yếu nhất?
+5. Phân tử nào trong bốn phân tử không có đầu xa? Phân tử nào có đầu xa chật chội nhất? Ở phân tử nào sức kéo yếu nhất?
 :::
 
 ::: exercise exr:mic-four-products {level=1 kind=context}

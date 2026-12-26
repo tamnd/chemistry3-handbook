@@ -3,7 +3,7 @@
 # is left open. The still picture is figs/O2/o2-08-two-counts-in-time.py.
 inputs:
   - key: back
-    label: {en: "Constant of the way back from the near product", vi: "Hằng số của đường quay lại từ sản phẩm gần"}
+    label: {en: "Constant of the way back from the near product", vi: "Hằng số của đường về từ sản phẩm gần"}
     min: 0
     max: 1
     step: 0.01
@@ -26,16 +26,16 @@ readout:
 say:
   early:
     en: "Both products grow, and the near one is ahead: its way is ten times as fast."
-    vi: "Cả hai sản phẩm đều tăng, và sản phẩm gần dẫn trước: con đường của nó nhanh gấp mười lần."
+    vi: "Cả hai sản phẩm đều tăng, và sản phẩm gần dẫn trước: lối của nó nhanh gấp mười."
   back:
     en: "The near product has passed its top. Its molecules fall apart again, and now and then one goes to the far end."
-    vi: "Sản phẩm gần đã qua đỉnh. Các phân tử của nó lại tách ra, và thỉnh thoảng một phân tử đi tới đầu xa."
+    vi: "Sản phẩm gần đã qua đỉnh. Các phân tử của nó lại tách ra, và thỉnh thoảng một phân tử đi đến đầu xa."
   far:
     en: "Behind the crossing. The far product is ahead, for hardly anything comes back from there."
-    vi: "Đã qua điểm cắt. Sản phẩm xa dẫn trước, vì hầu như không có gì quay lại từ đó."
+    vi: "Đã qua chỗ cắt nhau. Sản phẩm xa dẫn trước, vì hầu như không có gì trở lại từ đó."
   stay:
     en: "No way back from the near product: what is near stays near, and the lines do not cross in this picture."
-    vi: "Không có đường quay lại từ sản phẩm gần: cái gì ở gần thì ở lại gần, và hai đường không cắt nhau trong hình này."
+    vi: "Không có đường về từ sản phẩm gần: cái gì ở gần thì ở lại gần, và trong hình này hai đường không cắt nhau."
 # From a second program in Python, which multiplies the matrix of the four constants instead of solving for its roots.
 checks:
   - in: {back: 0.1, time: -1}

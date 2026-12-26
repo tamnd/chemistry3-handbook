@@ -59,7 +59,7 @@ C1 và C3; chỉ C1; C2 và C4; C1 và C3.
 2. Chỉ C1. Liên kết C=C đứng giữa C3 và C4, cách C=O một $\ce{CH2}$.
 3. C2, là carbon của C=O, và C4.
 4. C1, là carbon của nhóm ester, và C3, là $\ce{CH2}$ ở đầu mạch.
-5. Số 2 không có đầu xa. Số 3 có đầu xa chật chội nhất, với hai nhóm $\ce{CH3}$. Lực kéo yếu nhất ở số 4, vì nguyên tử oxygen thứ hai tiếp electron cho carbon của C=O.
+5. Số 2 không có đầu xa. Số 3 có đầu xa chật chội nhất, với hai nhóm $\ce{CH3}$. Sức kéo yếu nhất ở số 4, vì nguyên tử oxygen thứ hai tiếp electron cho carbon của C=O.
 :::
 
 ::: answer exr:mic-four-products

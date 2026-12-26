@@ -22,7 +22,7 @@ Sản phẩm cuối của propenal và glutathione đo được trong nước ti
 
 ## Các bản đồ điện tích đến từ đâu
 
-Hai bản đồ trong @fig:mic-plus-moves được tính bằng chương trình miễn phí PySCF [@sun2026], theo cách của tập O1. Chúng cho biết một điện tích sẽ chịu lực kéo ra sao trên lớp da của phân tử. Chỗ của các nguyên tử trong propenal là số đo [@cccbdbpropenal2022]. Trong phép tính, momen lưỡng cực của propenal là 3,46 D, còn số đo là 3,12 D. Vậy màu của propenal đậm hơn khoảng một phần mười, và nó thuộc về một phân tử ở xa mọi phân tử khác. Nguyên tử carbon ở đầu xa có một số âm trong cả hai phân tử. Nhưng tính cả hai nguyên tử hydrogen của nó thì đầu xa có −0,20 điện tích nguyên tố trong propene và −0,02 trong propenal. Đó là sự khác nhau mà bạn thấy trên bản đồ.
+Hai bản đồ trong @fig:mic-plus-moves được tính bằng chương trình miễn phí PySCF [@sun2026], theo cách của tập O1. Chúng cho biết một điện tích sẽ chịu sức kéo ra sao trên lớp da của phân tử. Chỗ của các nguyên tử trong propenal là số đo [@cccbdbpropenal2022]. Trong phép tính, momen lưỡng cực của propenal là 3,46 D, còn số đo là 3,12 D. Vậy màu của propenal đậm hơn khoảng một phần mười, và nó thuộc về một phân tử ở xa mọi phân tử khác. Nguyên tử carbon ở đầu xa có một số âm trong cả hai phân tử. Nhưng tính cả hai nguyên tử hydrogen của nó thì đầu xa có −0,20 điện tích nguyên tố trong propene và −0,02 trong propenal. Đó là sự khác nhau mà bạn thấy trên bản đồ.
 
 ## Chương này dẫn đến đâu
 

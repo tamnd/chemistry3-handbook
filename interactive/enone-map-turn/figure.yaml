@@ -17,7 +17,7 @@ inputs:
     start: 0
 readout:
   - key: propene
-    label: {en: "Red on the skin that you see: propene", vi: "Phần đỏ trên bề mặt nhìn thấy: propene"}
+    label: {en: "Red on the skin that you see: propene", vi: "Phần màu đỏ trên lớp da mà bạn thấy: propene"}
     unit: "%"
     digits: 0
   - key: propenal
@@ -27,16 +27,16 @@ readout:
 say:
   face:
     en: "You look at the flat side. Compare the ends with the C=C: in propene it lies in red, and in propenal it does not."
-    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Hãy so sánh hai đầu có C=C: ở propene, C=C nằm trong phần đỏ, còn ở propenal thì không."
+    vi: "Bạn nhìn vào mặt phẳng rộng. Hãy so sánh các đầu có C=C: ở propene nó nằm trong màu đỏ, và ở propenal thì không."
   far:
     en: "You look at the far end. In propenal it is blue: here a partner with a pair is drawn in."
-    vi: "Bạn đang nhìn vào đầu xa. Ở propenal đầu này màu xanh: một tiểu phân có cặp electron bị hút vào đây."
+    vi: "Bạn nhìn vào đầu xa. Ở propenal nó màu lam: ở đây một bạn phản ứng có cặp electron bị kéo vào."
   near:
     en: "You look at the other end: a CH₃ group in propene, and the red oxygen atom in propenal."
-    vi: "Bạn đang nhìn vào đầu kia: nhóm CH₃ ở propene, và nguyên tử oxygen màu đỏ ở propenal."
+    vi: "Bạn nhìn vào đầu kia: một nhóm CH₃ ở propene, và nguyên tử oxygen màu đỏ ở propenal."
   between:
     en: "You look from a slant. Turn on, until you see the flat side or one of the ends."
-    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi thấy mặt phẳng hoặc một đầu của phân tử."
+    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi thấy mặt phẳng rộng hoặc một trong hai đầu."
 # The part of the visible skin with a potential below -0.02 e/angstrom, counted on a grid of 0.15 angstrom by a second program in Python.
 checks:
   - in: {turn: 0, tilt: 0}

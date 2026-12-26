@@ -39,7 +39,7 @@ Dấu cộng đã đi được *hai* nguyên tử carbon. Nó có thể đứng 
 Bây giờ mùi cay từ cái chảo đã có đích đến thứ hai. Một enone có *hai* nguyên tử carbon nghèo: carbon của C=O, mà ta gọi là *carbon gần*, và carbon beta, mà ta gọi là *carbon xa* (@fig:mic-two-doors). Carbon alpha nằm giữa hai nguyên tử ấy thì không nghèo. Nếu bạn chỉ giữ một câu của mục này, hãy giữ câu ấy.
 
 ::: figure fig:mic-two-doors {fig=o2-08-two-doors-one-hall width=1}
-Hai cánh cửa vào một gian phòng. Lực kéo của nguyên tử oxygen đến carbon gần một cách trực tiếp, và đến carbon xa qua dãy các đám mây π. Ở giữa không có cửa nào.
+Hai cánh cửa vào một gian phòng. Sức kéo của nguyên tử oxygen đến carbon gần một cách trực tiếp, và đến carbon xa qua dãy các đám mây π. Ở giữa không có cửa nào.
 :::
 
 ## Một phép đo có đồng ý không? {#sec:mic-dipole}
@@ -62,7 +62,7 @@ Vài phần trăm nghe không nhiều. Carbon gần có nhiều hơn hẳn. Hãy
 
 ## Những phân tử nào có đầu xa? {#sec:mic-who-has-it}
 
-Lực kéo chỉ đi qua được một dãy các orbital p. Vì thế C=C phải đứng ngay cạnh C=O. Đặt thêm một $\ce{CH2}$ vào giữa thì dãy bị cắt. Phân tử khi ấy có một C=O và một alkene không biết gì về nhau.
+Sức kéo chỉ đi qua được một dãy các orbital p. Vì thế C=C phải đứng ngay cạnh C=O. Đặt thêm một $\ce{CH2}$ vào giữa thì dãy bị cắt. Phân tử khi ấy có một C=O và một alkene không biết gì về nhau.
 
 Các nhóm carbonyl khác có thể đóng vai của ketone. Một ester có C=C bên cạnh cũng có đầu xa, nhưng yếu hơn, vì nguyên tử oxygen thứ hai đã nuôi carbon của C=O (@sec:acy-free-pair). Với amide thì còn yếu hơn nữa. Một bài tổng quan về nhiều bạn phản ứng như thế cho thiol đưa ra thứ tự aldehyde, ketone, ester, amide [@jackson2017]. Bạn đã gặp thứ tự này: đó là thứ tự mà C=O nhận một cặp electron trong Chương 5. Cửa gần kéo mạnh bao nhiêu thì cửa xa mở rộng bấy nhiêu.
 
