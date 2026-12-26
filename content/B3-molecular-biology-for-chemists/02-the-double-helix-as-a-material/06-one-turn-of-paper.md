@@ -46,7 +46,7 @@ You need a sheet of strong paper, a ruler, a pencil, scissors and a second perso
 The flat ladder with its measures, the ladder after half a turn, and the ladder after one turn. The heights are computed.
 :::
 
-*The heights.* They should be about 21.5, 21.0, 19.3, 16.2 and 10.4 cm. Yours may differ by a centimetre, for paper bends where it is weak.
+*The heights.* They should be about 21.5, 21.0, 19.3, 16.2 and 10.3 cm. Yours may differ by a centimetre, for paper bends where it is weak.
 
 *How to compute them.* A rail does not get longer or shorter. After a part $t$ of a turn it has gone around a cylinder with a radius of 3 cm by $2\pi \times 3 \times t$. By the theorem of Pythagoras the height is $\sqrt{21.5^2 - (18.85\,t)^2}$ cm.
 
