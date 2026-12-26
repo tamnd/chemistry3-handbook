@@ -65,7 +65,7 @@ The melting temperature of the twenty pairs against the salt, on a logarithmic a
 
 In @fig:dhm-melting-and-salt equal *factors* make equal steps. It makes the same difference whether you go from 1 to 0.1 or from 0.1 to 0.01. For long helices the slope is steeper, about 16.6 degrees for each factor of ten [@wikipediahyperchromicity2026]. SantaLucia finds 11.7 for short ones and 16.2 for long ones [@santalucia1998]. A short helix has ends, and near an end there is less charge to hide.
 
-And here is an answer that we still owe. Why should the salt change a *stacking* that has no charge in it? In the experiment with the cut strand the stacking got better with more salt, by 1.5 to 1.8 kJ/mol from 0.015 to 0.1 mol/L [@yakovchuk2006]. When two plates close up, the phosphates beside them come closer too. You cannot have the faces without the charges. The number that we call stacking has both in it.
+And here is an answer that we still owe. Why should the salt change a *stacking* that has no charge in it? In the experiment with the cut strand the stacking got better with more salt, by about 1.7 kJ/mol from 0.015 to 0.1 mol/L [@yakovchuk2006]. When two plates close up, the phosphates beside them come closer too. You cannot have the faces without the charges. The number that we call stacking has both in it.
 
 ## Two charges on one ion {#sec:dhm-magnesium}
 
@@ -75,7 +75,7 @@ Single ions make a loose cloud. An ion with two charges is held more tightly and
 
 So far all positive ions had one charge. Magnesium has two. It is drawn to a phosphate twice as strongly, and it can stand between two of them. A little of it does the work of much sodium. A group around Richard Owczarzy measured many helices in mixed salts and gives a simple test [@owczarzy2008]. Take the root of the magnesium concentration and divide it by the concentration of the single ions, both in mol/L. Below 0.22 you may forget the magnesium. Above it the magnesium has the larger say.
 
-Try it with the sea: $\sqrt{0.053}/0.47 = 0.49$. There is nine times more sodium than magnesium in sea water, and yet the magnesium decides. Our formula with $\ln c$ knows nothing of this. *Ask which ions are in the glass before you use the formula.*
+Try it with the sea: $\sqrt{0.053}/0.47 = 0.49$ [@wikipediaseawater2026]. There is nine times more sodium than magnesium in sea water, and yet the magnesium decides. Our formula with $\ln c$ knows nothing of this. *Ask which ions are in the glass before you use the formula.*
 
 ::: check chk:dhm-two-salts
 ::: figure fig:dhm-check-salts {fig=b3-02-check-two-salts width=1}
