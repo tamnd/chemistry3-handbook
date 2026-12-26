@@ -1,7 +1,7 @@
 ---
 title: Trông giống cái đỉnh
 source: content/B1-biochemistry/09-inhibitors/05-look-like-the-top.md
-source_hash: 340b6976
+source_hash: 58137522
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Không bản sao nào hoàn hảo. Cái đỉnh thật có những liên kết n
 
 ## Một enzyme của đường và bản sao cho nó {#sec:inh-sugar-copy}
 
-Khi tế bào tháo rời một phân tử đường, có hai mảnh ba carbon đi ra, và một enzyme biến mảnh này thành mảnh kia. Nó tên là *triose phosphate isomerase*, và Chương 14 sẽ cần đến nó. Cơ chất của nó có một phosphate ở một đầu, là một cái tay cầm tốt, và một nhóm C=O ở đầu kia. Enzyme lấy một ion hydrogen từ carbon bên cạnh nhóm C=O này. Trong một khoảnh khắc, hai carbon cùng các oxygen của chúng nằm phẳng, với một điện tích âm trải trên chúng. Rồi ion hydrogen trở lại, ở một chỗ khác.
+Khi tế bào tháo rời một phân tử đường, có hai mảnh ba carbon đi ra, và một enzyme biến mảnh này thành mảnh kia. Nó tên là *triose phosphate isomerase*. Cơ chất của nó có một phosphate ở một đầu, là một cái tay cầm tốt, và một nhóm C=O ở đầu kia. Enzyme lấy một ion hydrogen từ carbon bên cạnh nhóm C=O này. Trong một khoảnh khắc, hai carbon cùng các oxygen của chúng nằm phẳng, với một điện tích âm trải trên chúng. Rồi ion hydrogen trở lại, ở một chỗ khác.
 
 Bây giờ hãy lấy *phosphoglycolate*. Nó có cùng cái tay cầm phosphate, và ở đầu kia có một carbon mang hai oxygen, phẳng, với một điện tích âm trải trên chúng. Bạn thấy cả hai trong @fig:inh-check-copy. Nó không có hydrogen nào cho enzyme lấy. Vậy nó ngồi đó và không làm gì.
 
