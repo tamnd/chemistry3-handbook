@@ -97,3 +97,172 @@
   dim: 1
   unit: 1
   home: F5/11-graphs
+- symbol: n
+  name: number of atoms of one element in a formula
+  dim: 1
+  unit: 1
+  home: F5/01-hello-water
+- symbol: d
+  name: digit of a number
+  dim: 1
+  unit: 1
+  home: F5/01-hello-water
+- symbol: i
+  name: index of an element in a formula
+  dim: 1
+  unit: 1
+  home: F5/01-hello-water
+- symbol: n
+  name: number of additions
+  dim: 1
+  unit: 1
+  home: F5/02-tests
+- symbol: S
+  name: sum of many numbers
+  dim: 1
+  unit: 1
+  home: F5/02-tests
+  chapters: [F5/03-files-from-instruments]
+- symbol: I
+  name: measured intensity of a spot
+  dim: 1
+  unit: 1
+  home: F5/02-tests
+- symbol: p
+  name: place on an axis of a plot
+  dim: 1
+  unit: 1
+  home: F5/04-plots
+- symbol: V
+  name: highest rate of an enzyme
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: F5/05-fitting
+- symbol: K_\mathrm{M}
+  name: concentration at half the highest rate
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/05-fitting
+- symbol: \rho
+  name: how strongly two numbers of a fit are tied
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: E
+  name: height of a signal at the end
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: q
+  name: concentration of the substance Q
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/08-many-reactions
+- symbol: H
+  name: number of hydrogen atoms in a molecule
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
+- symbol: n
+  name: number of readings
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+  chapters: [F5/04-plots]
+- symbol: d
+  name: difference of two readings
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+  chapters: [F5/04-plots]
+- symbol: i
+  name: index of a reading
+  dim: 1
+  unit: 1
+  home: F5/03-files-from-instruments
+  chapters: [F5/05-fitting]
+- symbol: V
+  name: quantity that stays the same on a closed path
+  dim: 1
+  unit: 1
+  home: F5/08-many-reactions
+- symbol: I
+  name: ionic strength
+  dim: N L^-3
+  unit: mol/m^3
+  home: F5/09-equilibrium-by-computer
+- symbol: q
+  name: share that is counted in many trials
+  dim: 1
+  unit: 1
+  home: F5/10-random-molecules
+- symbol: n
+  name: number of runs
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: r
+  name: how closely points follow a straight line
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: w
+  name: part of one row of numbers that another row does not explain
+  dim: 1
+  unit: 1
+  home: F5/05-fitting
+- symbol: d
+  name: distance between two peaks
+  dim: T
+  unit: s
+  home: F5/06-peaks
+- symbol: w
+  name: width of a peak
+  dim: T
+  unit: s
+  home: F5/06-peaks
+- symbol: S
+  name: height of a signal
+  dim: 1
+  unit: 1
+  home: F5/06-peaks
+- symbol: n
+  name: index of a reading
+  dim: 1
+  unit: 1
+  home: F5/07-spectra
+- symbol: w
+  name: factor of a window for one reading
+  dim: 1
+  unit: 1
+  home: F5/07-spectra
+- symbol: n
+  name: index of a step
+  dim: 1
+  unit: 1
+  home: F5/08-many-reactions
+- symbol: w
+  name: factor of a substance in a sum that no reaction changes
+  dim: 1
+  unit: 1
+  home: F5/08-many-reactions
+- symbol: n
+  name: number of trials
+  dim: 1
+  unit: 1
+  home: F5/10-random-molecules
+- symbol: n
+  name: number of atoms in a molecule
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
+- symbol: n
+  name: place of a digit in a number
+  dim: 1
+  unit: 1
+  home: F5/12-databases
+- symbol: n
+  name: number of steps in a history
+  dim: 1
+  unit: 1
+  home: F5/13-one-command
