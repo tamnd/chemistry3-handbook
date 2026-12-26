@@ -1,0 +1,21 @@
+# A second model that the data rule out for simple esters: hydroxide takes a proton of the CH3 beside the C=O, and then ethoxide leaves and
+# CH2=C=O is left, which would take up water. The first step does happen as a dead end; the second one is the model.
+# Against it: ethyl benzoate has no such proton and is cut all the same (refs/roberts1977.yaml).
+id: hydroxide-takes-a-proton-of-ethyl-acetate
+name: a model that is ruled out, hydroxide takes a proton of ethyl acetate and ethoxide leaves
+states:
+  - smiles: "[H:1][O-:2].[H:9][CH2:3][C:4](=[O:5])[O:6][CH2:7][CH3:8]"
+    xy: {1: [-3.75, 0.75], 2: [-2.95, 0.35], 9: [-1.732, 0], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [0.866, -0.5], 7: [1.732, 0], 8: [2.598, -0.5]}
+    arrows:
+      - {from: 2, to: 2-9}
+      - {from: 3-9, to: 3-4}
+      - {from: 4-5, to: 5}
+    then: "<=>"
+  - smiles: "[H:1][O:2][H:9].[CH2:3]=[C:4]([O-:5])[O:6][CH2:7][CH3:8]"
+    xy: {1: [-3.9, 0.5], 2: [-3.0, 0.1], 9: [-2.3, 0.8], 3: [-0.866, -0.5], 4: [0, 0], 5: [0, 1], 6: [0.866, -0.5], 7: [1.732, 0], 8: [2.598, -0.5]}
+    arrows:
+      - {from: 5, to: 4-5}
+      - {from: 4-6, to: 6}
+    then: "->"
+  - smiles: "[H:1][O:2][H:9].[CH2:3]=[C:4]=[O:5].[O-:6][CH2:7][CH3:8]"
+    xy: {1: [-3.9, 0.5], 2: [-3.0, 0.1], 9: [-2.3, 0.8], 3: [-1, 0], 4: [0, 0], 5: [1, 0], 6: [2.2, 0.1], 7: [3.066, 0.6], 8: [3.93, 0.1]}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure m1-04-scale-that-opens-the-end from figs/M1/m1-04-scale-that-opens-the-end.py, function scale; fig:stg-scale-that-opens-the-end -->
-<metadata id="m3-figure">{"name": "m1-04-scale-that-opens-the-end", "source": "figs/M1/m1-04-scale-that-opens-the-end.py", "function": "scale", "labels": ["fig:stg-scale-that-opens-the-end"], "sha256": "006a8e23e90023d0cfe292abf10b055646e40098fc6522c42c5af46311c8a529", "kind": "graph", "alt": "The mean length from 1 to 1000 units against the free ends from 100 percent on the left to 0.1 percent on the right. Both scales go in factors of ten. The graph is a straight line that rises. Marks stand at 10 units for 10 percent, 20 units for 5 percent, 200 units for 0.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-scale-that-opens-the-end", "source": "figs/M1/m1-04-scale-that-opens-the-end.py", "function": "scale", "labels": ["fig:stg-scale-that-opens-the-end"], "sha256": "02a1713548abd2c96669eaa7cd2992c579ebbd11fe1a23e69c1589290b391786", "kind": "graph", "alt": "The mean length from 1 to 1000 units against the free ends from 100 percent on the left to 0.1 percent on the right. Both scales go in factors of ten. The graph is a straight line that rises. Marks stand at 10 units for 10 percent, 20 units for 5 percent, 200 units for 0.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
