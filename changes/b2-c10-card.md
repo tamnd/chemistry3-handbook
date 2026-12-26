@@ -1,0 +1,1 @@
+- Fixed: B2 Chapter 10, the paper lab with the ladder of cards: the last card has the formula H2O on it and not the word, because the lab uses no water.
