@@ -1,0 +1,47 @@
+# I2, chapter 13. The two forms of the platinum square, to turn. The lengths are measured (Pt-Cl 232 pm, Pt-N 204 pm), the right angles are ideal.
+# The checks take the distances from the theorem of Pythagoras (cis) and from the straight line (trans); figure.js takes them from the places in space.
+uses: space
+inputs:
+  - key: form
+    label: {en: "Form: 1 cis, 2 trans", vi: "Dạng: 1 cis, 2 trans"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: cl
+    label: {en: "From one chloride to the other", vi: "Từ chloride này đến chloride kia"}
+    unit: "pm"
+    digits: 0
+  - key: n
+    label: {en: "From one nitrogen to the other", vi: "Từ nitrogen này đến nitrogen kia"}
+    unit: "pm"
+    digits: 0
+say:
+  cis:
+    en: "The two chlorides are neighbours. Turn the square as you like: they stay side by side."
+    vi: "Hai chloride là hàng xóm. Xoay hình vuông thế nào cũng được: chúng vẫn ở cạnh nhau."
+  trans:
+    en: "The two chlorides stand opposite. No turn makes the other form of it. For that a ligand would have to leave."
+    vi: "Hai chloride đứng đối diện nhau. Không cách xoay nào biến nó thành dạng kia. Muốn vậy, một phối tử phải rời đi."
+checks:
+  - in: {form: 1, turn: 20, tilt: 15}
+    out: {cl: 328.0975464705581, n: 288.4995667241114, say: cis}
+  - in: {form: 2, turn: 20, tilt: 15}
+    out: {cl: 464.0, n: 408.0, say: trans}
+  - in: {form: 1, turn: -180, tilt: 90}
+    out: {cl: 328.0975464705581, n: 288.4995667241114, say: cis}
+  - in: {form: 2, turn: 90, tilt: -90}
+    out: {cl: 464.0, n: 408.0, say: trans}

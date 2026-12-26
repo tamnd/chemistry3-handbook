@@ -8,7 +8,7 @@ inputs:
     step: 0.2
     start: 7
   - key: rmax
-    label: {en: "Highest rate, mmol/(L min)", vi: "Tốc độ cao nhất, mmol/(L phút)"}
+    label: {en: "Highest rate, mmol/(L min)", vi: "Tốc độ cao nhất, mmol/(L min)"}
     min: 0.4
     max: 1.2
     step: 0.004
@@ -26,7 +26,7 @@ say:
     vi: "Các đường cong lệch khỏi phần lớn các mẫu. Những đoạn thẳng ngắn là độ lệch."
   near:
     en: "Some runs fit and others do not. Look which ones lie off: the thin solutions or the thick ones."
-    vi: "Có loạt đo khớp, có loạt không. Hãy xem loạt nào bị lệch: dung dịch loãng hay dung dịch đặc."
+    vi: "Có lần đo khớp, có lần không. Hãy xem lần nào bị lệch: dung dịch loãng hay dung dịch đặc."
   valley:
     en: "You are in the valley. Move both sliders together, up or down, and the sum changes only a little."
     vi: "Bạn đang ở trong thung lũng. Kéo cả hai thanh cùng lên hoặc cùng xuống, tổng chỉ thay đổi chút ít."

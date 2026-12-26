@@ -1,0 +1,35 @@
+code: P7
+title: Điện hoá học
+description: >-
+  Hai lá kim loại trong một cốc giấm cho nửa vôn hoặc hơn. Nửa vôn ấy nằm ở đâu trong cốc? Câu trả lời là một lớp mỏng hơn một con virus. Bạn đi theo điện tích suốt một mạch kín, từ electron trong dây đến ion đi qua nước, mỗi giờ được vài xentimét. Bạn dự đoán sức điện động của một pin, đúng đến một milivôn, từ một định luật và một đám mây ion, rồi bạn đọc một năng lượng, một entropy và một tốc độ trên một vôn kế. Nửa sau đòi một dòng điện: một electron vượt qua nhanh thế nào, bạn đồng hành của nó đến đó bằng cách nào, và làm sao một đường cong cho thấy bên nào trong hai bên là chậm. Cuối tập, bạn đọc được bản đồ của gỉ sắt và những mất mát của một pin nhiên liệu, và bạn biết điều gì vôn kế không nói được. Bài học khó của môn này có mặt ở mọi phần: điện áp nói pin có thể làm gì, chỉ dòng điện mới nói nó đang làm gì.
+slug: electrochemistry
+level: undergraduate
+year: 3
+budget: 420                      # con số trong danh mục; bản kế hoạch đếm được 678 và sẽ nhận số mới từ Chương 3 và Chương 7 đã dựng xong (bản kế hoạch, Section 2.3)
+prerequisites: [P3, P4]
+math3: []
+phys3: [E1]
+cas: [72]
+units: SI
+lean_lib: P7
+thermo: codata
+status: draft                    # khung của tập; các chương đến lần lượt
+chapters:
+  - 01-can-water-carry-a-current
+  - 02-where-the-voltage-sits
+  - 03-ions-are-never-alone
+  - 04-the-thin-layer
+  - 05-the-nernst-equation
+  - 06-a-voltmeter-that-measures-entropy
+  - 07-how-fast-does-an-electron-cross
+  - 08-walls-that-choose
+  - 09-the-way-to-the-electrode
+  - 10-the-curve-with-two-peaks
+  - 11-listening-to-an-electrode
+  - 12-rust-and-its-map
+  - 13-boxes-of-charge
+  - 14-the-absolute-question
+source: content/P7-electrochemistry/volume.yaml
+source_hash: 5a1acbcd
+translator: agent:vi-2026-12
+reviewed_by: ""

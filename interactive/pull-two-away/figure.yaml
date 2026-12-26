@@ -36,7 +36,7 @@ say:
     vi: "Mỗi nhóm mức tách ra. Những orbital có z trong tên đi xuống, những orbital nằm trong mặt phẳng đi lên. Tổng vẫn bằng không."
   crossed:
     en: "Now xy stands above z². The highest gap has not changed at all: it is still exactly one gap of the octahedron."
-    vi: "Bây giờ xy đã ở trên z². Khoảng cách giữa hai mức cao nhất vẫn bằng đúng một độ tách của bát diện."
+    vi: "Bây giờ xy đã ở trên z². Khoảng cách giữa hai mức cao nhất vẫn bằng đúng một khe của bát diện."
   flat:
     en: "Almost a square. With this cloud z² lies lowest, but the order of the lower ones depends on the metal."
     vi: "Gần như là hình vuông. Với đám mây này z² nằm thấp nhất, nhưng thứ tự của các mức thấp phụ thuộc vào kim loại."

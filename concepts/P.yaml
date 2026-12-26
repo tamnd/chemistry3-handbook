@@ -1454,13 +1454,13 @@
     vi: nhánh của dải phổ
   forms:
     en: [branches of a band]
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/01-two-hills-and-a-hole
   prerequisites: [selection-rule, rotational-constant]
 - id: rotation-vibration-coupling
   term:
     en: rotation-vibration coupling
     vi: sự ghép quay-dao động
-  home: P5/05-shake-and-spin-together
+  home: P5/05-shake-and-spin-together/03-the-ruler-of-the-milestone
   prerequisites: [rotational-constant, morse-curve]
 - id: vibrational-coupling
   term:
@@ -1490,7 +1490,7 @@
     vi: độ dịch chuyển Raman
   forms:
     en: [Raman shifts, Raman spectrum]
-  home: P5/07-the-light-that-comes-back-changed
+  home: P5/07-the-light-that-comes-back-changed/01-a-small-change-of-colour
   prerequisites: [polarizability, photon]
 - id: franck-condon-principle
   term:
@@ -1568,7 +1568,7 @@
   term:
     en: spectral resolution
     vi: độ phân giải phổ
-  home: P5/12-inside-the-instrument
+  home: P5/12-inside-the-instrument/04-resolution-costs-way
   prerequisites: [resolution, line-width]
 - id: thermal-radiation
   term:

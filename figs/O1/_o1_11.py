@@ -17,10 +17,10 @@ FIRST, SECOND = "#0F6868", "#BE123C"          # the two clouds of a triple bond
 NEAR, FAR = "#1D4ED8", "#B45309"              # the product with bromine near the new hydrogen, and the one with it far away
 ORANGE, OIL, OILY, WATER = "#E8710A", "#F4E6A6", "#F2A03D", "#D9ECF5"
 
-# Length in pm and strength in kJ/mol of the bond between two carbon atoms: OpenStax, Section 1.10
-CARBONS = {"ethane": (153, 377), "ethene": (134, 728), "ethyne": (120, 965)}
+# Length in pm (NIST, experimental geometries) and strength in kJ/mol (Blanksby and Ellison 2003) of the bond between two carbon atoms
+CARBONS = {"ethane": (154, 377), "ethene": (134, 728), "ethyne": (120, 965)}
 
-# Shares of the near and the far product of buta-1,3-diene with hydrogen bromide, in percent, from two open textbooks
+# Shares of the near and the far product of buta-1,3-diene with hydrogen bromide, in percent: A from a drawing on Commons, B from the open map of Wade
 SHARES_A = {0: (71, 29), 40: (15, 85)}
 SHARES_B = {-15: (70, 30), 0: (60, 40), 40: (15, 85), 60: (10, 90)}
 
@@ -106,8 +106,8 @@ def per_mole(nm):
 
 
 # Wavelength in nm of the strongest uptake by the number of double bonds in the row.
-# PLAIN: OpenStax, Section 14.8. ENDS: with a methyl group at each end, Christensen and others 2008, Table 1.
-PLAIN = {2: 217, 3: 258, 4: 290}
+# PLAIN: Section 16.10 of the open map of Wade, and Wikipedia for four double bonds. ENDS: with a methyl group at each end, Christensen and others 2008, Table 1.
+PLAIN = {2: 217, 3: 258, 4: 304}
 ENDS = {4: 309.7, 5: 341.7, 6: 370.7, 7: 396.9}
 CAROTENE = {11: 451}
 _x, _y = [1 / n for n in ENDS], [1e7 / v for v in ENDS.values()]

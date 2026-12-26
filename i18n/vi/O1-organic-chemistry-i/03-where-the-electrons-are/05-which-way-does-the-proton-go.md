@@ -1,7 +1,7 @@
 ---
 title: Proton đi về phía nào?
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/05-which-way-does-the-proton-go.md
-source_hash: 691bd7bc
+source_hash: 002543c9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -90,7 +90,7 @@ Nước đặt ra giới hạn. Không acid nào mạnh hơn $\ce{H3O+}$ nhiều
 Vậy trong nước, acid mạnh nhất còn tồn tại là $\ce{H3O+}$, và base mạnh nhất là $\ce{OH-}$. Base nào mạnh hơn thì cần một chất lỏng không có proton để cho với giá ấy. Ví dụ, ethyne và amide có thể gặp nhau trong ammonia lỏng. Ở đó giới hạn là chính ion amide. Đây là một trong những lí do các nhà hoá học hữu cơ có nhiều chai dung môi đến thế: dung môi quyết định có thể dùng những base nào.
 
 ::: pitfall pit:whe-two-waters (Hai con số cho nước)
-Có sách in 14,00 cho nước, có sách in 15,7. Con số thứ hai nằm trong một bảng mà chương này đã lấy một giá trị [@libretextsalkynes2026]. Cả hai tả cùng một thứ nước. Chúng đếm nước theo hai cách.
+Có sách in 14,00 cho nước, có sách in 15,7. Con số thứ hai thường gặp trong các sách hoá học hữu cơ. Một bài viết in cả hai số gọi nó là sai [@wikipediawaterproperties2026]. Cả hai tả cùng một thứ nước. Chúng đếm nước theo hai cách.
 
 - Trong dung dịch, nước không phải là một trong các chất tan, và lượng của nó hầu như không đổi. Vì vậy ta không tính nó vào hằng số: $K_\mathrm{a} = [\ce{H3O+}][\ce{OH-}] = 10^{-14{,}00}$. Khi ấy $\ce{H3O+}$ có con số 0.
 - Bạn cũng có thể coi nước là thêm một acid tan, với 55,3 mol trong mỗi lít, rồi chia cho số ấy: $10^{-14{,}00}/55{,}3 = 10^{-15{,}74}$. Khi ấy $\ce{H3O+}$ có −1,74.
