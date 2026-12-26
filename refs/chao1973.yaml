@@ -1,0 +1,15 @@
+key: chao1973
+type: article
+authors: [J. Chao, R. C. Wilhoit, B. J. Zwolinski]
+title: "Ideal gas thermodynamic properties of ethane and propane"
+journal: Journal of Physical and Chemical Reference Data
+volume: 2
+number: 2
+pages: "427-438"
+year: 1973
+doi: 10.1063/1.3253123
+url: https://srd.nist.gov/jpcrdreprint/1.3253123.pdf
+open: true
+note: "Tables 4 and 12 list the barriers of ethane and propane that were reported until 1973, and the text has the measured entropy of ethane. The papers behind them were not opened."
+uses:
+  O3/03: "The reported barriers from 1932 to 1973, the measured entropy of ethane at 184.1 K, and the vibrations and moments for the computation of it."

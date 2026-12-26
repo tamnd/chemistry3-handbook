@@ -10,4 +10,5 @@ doi: 10.1038/261566a0
 open: false
 note: "Errors of measurement tie an enthalpy to its entropy and draw a line where the chemistry has none. We read the abstract."
 uses:
+  O3/06: "The test of a compensation: enthalpy against the height at the mean temperature. We read the abstract only."
   P4/08: "Two short quotes and the test, from the abstract."

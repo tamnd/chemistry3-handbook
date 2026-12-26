@@ -1,7 +1,7 @@
 ---
 title: Một lần hay hai lần
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/02-once-or-twice.md
-source_hash: bc5991ad
+source_hash: 6e9fb861
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,11 +18,11 @@ Propyne với hydrogen, hydrogen bromide và bromine. Ở giữa là sản phẩ
 
 Hãy lấy hàng của hydrogen bromide. Phân tử thứ nhất cho 2-bromopropene, phân tử thứ hai cho 2,2-dibromopropane. Cả hai lần nguyên tử hydrogen đều đến đầu mạch, còn bromine đến giữa. Đó là quy tắc ở Chương 10: hydrogen đến nguyên tử carbon đã có sẵn nhiều hydrogen hơn. Vì thế hai nguyên tử bromine ở trên cùng một nguyên tử carbon chứ không cạnh nhau.
 
-Với chính bromine thì không ai phải chọn chỗ, vì hai phần giống nhau. Phân tử thứ nhất cho một liên kết đôi, mỗi nguyên tử carbon có một nguyên tử bromine. Chúng thường đứng ở hai phía đối nhau, và đó là dạng *E* [@mcmurry2023b]. Phân tử bromine thứ hai cho bốn nguyên tử bromine trên hai nguyên tử carbon.
+Với chính bromine thì không ai phải chọn chỗ, vì hai phần giống nhau. Phân tử thứ nhất cho một liên kết đôi, mỗi nguyên tử carbon có một nguyên tử bromine. Chúng thường đứng ở hai phía đối nhau, và đó là dạng *E* [@libretextsalkyneadd2026]. Phân tử bromine thứ hai cho bốn nguyên tử bromine trên hai nguyên tử carbon.
 
-Nếu bạn dùng một mol hydrogen bromide cho mỗi mol alkyne, bạn thường dừng được ở bromoalkene. Nếu dùng nhiều hơn hẳn, bạn có dibromide [@mcmurry2023b].
+Nếu bạn dùng một mol hydrogen bromide cho mỗi mol alkyne, bạn thường dừng được ở bromoalkene. Nếu dùng nhiều hơn hẳn, bạn có dibromide [@libretextsalkyneadd2026].
 
-Các giai đoạn diễn ra thế nào? Bạn sẽ chờ đợi một carbocation, như với alkene, và nhiều sách vẽ như thế. Nhưng khi đó điện tích dương phải ở trên một nguyên tử carbon vẫn thuộc một liên kết đôi, và một ion như vậy khó tạo ra hơn nhiều. Chính cuốn giáo trình ấy nói rằng nhiều phản ứng cộng vào alkyne đi theo những lối khác, và những lối đó không đơn giản. Vậy hãy dùng quy tắc để biết chỗ, và đừng quá tin vào một hình vẽ con đường.
+Các giai đoạn diễn ra thế nào? Bạn sẽ chờ đợi một carbocation, như với alkene, và nhiều sách vẽ như thế. Nhưng khi đó điện tích dương phải ở trên một nguyên tử carbon vẫn thuộc một liên kết đôi, và một ion như vậy khó tạo ra hơn nhiều. Một giáo trình mở nói rằng các phản ứng cộng vào alkyne phụ thuộc vào dung môi và chất xúc tác nhiều hơn so với alkene, và một số trong đó có thể diễn ra mà không có ion tự do [@libretextsalkyneadd2026]. Vậy hãy dùng quy tắc để biết chỗ, và đừng quá tin vào một hình vẽ con đường.
 
 ## Cùng phía hay khác phía {#sec:cjg-same-side}
 
@@ -30,13 +30,13 @@ Một mình hydrogen không cộng vào alkyne với tốc độ dùng được.
 
 Hai nguyên tử hydrogen đến từ cùng một bề mặt. Vì vậy chúng đến cùng một phía của cái que, và phần còn lại của mạch bị gập sang phía kia. Sản phẩm là alkene *Z*.
 
-Có một cách thứ hai, không cần bề mặt nào. Natri trong ammonia lỏng cho alkyne các electron, mỗi lần một electron, còn ammonia cho các ion hydrogen. Giữa các giai đoạn này, hạt trung gian vẫn xoay được hai đầu của mình. Nó chọn dạng mà hai đầu mạch ở xa nhau, và vì vậy sản phẩm là alkene *E* [@mcmurry2023d]. @fig:cjg-same-side có cả hai cách.
+Có một cách thứ hai, không cần bề mặt nào. Natri trong ammonia lỏng cho alkyne các electron, mỗi lần một electron, còn ammonia cho các ion hydrogen. Giữa các giai đoạn này, hạt trung gian vẫn xoay được hai đầu của mình. Nó chọn dạng mà hai đầu mạch ở xa nhau, và vì vậy sản phẩm là alkene *E* [@libretextsalkynered2026]. @fig:cjg-same-side có cả hai cách.
 
 ::: figure fig:cjg-same-side {fig=o1-11-same-side-or-other width=1}
 Hex-3-yne có thêm hai nguyên tử hydrogen. Trên kim loại đã mệt, cả hai đến cùng một phía; với natri trong ammonia lỏng, chúng đến hai phía đối nhau.
 :::
 
-Vậy nhà hoá học có một liên kết ba trong tay thì chọn được giữa hai alkene chỉ khác nhau ở dạng. Một cách làm vitamin A trong nhà máy dùng bước này: một kim loại đã mệt biến liên kết ba thành liên kết đôi *Z*, rồi nhiệt biến nó thành dạng *E* cần có [@mcmurry2023d].
+Vậy nhà hoá học có một liên kết ba trong tay thì chọn được giữa hai alkene chỉ khác nhau ở dạng. Một cách làm vitamin A trong nhà máy dùng bước này: ở một chỗ trong mạch, một kim loại đã mệt biến liên kết ba thành liên kết đôi rồi dừng lại ở đó [@wikipedialindlar2026].
 
 Cùng với mục trước, bây giờ bạn có một bộ đồ để dựng phân tử. Một bromide bên trái, một bromide bên phải, rồi chọn *Z*, *E* hoặc không có alkene nào. Hãy thử trong @fig:cjg-builder.
 
@@ -58,7 +58,7 @@ $$ \ce{C2H4 + H2 -> C2H6}: \quad \Delta H = \qty{-84.0}{} - \qty{52.4}{} = \qty{
 *Kiểm tra.* Tổng là −311,4 kJ/mol. Từ ethyne đến ethane trong một cú nhảy là $-84{,}0 - 227{,}4 = -311{,}4$ kJ/mol, đúng như thế.
 :::
 
-Bước thứ nhất cho nhiều hơn bước thứ hai 38,6 kJ/mol. Trong cả hai bước, một phân tử hydrogen bị tách và hai liên kết C-H được tạo ra. Liên kết bị bỏ đi trước là liên kết yếu hơn, và việc ấy tốn ít hơn. Nếu chỉ có thế thì bước thứ nhất phải cho nhiều hơn $351 - 237 = 114$ kJ/mol. Nó chỉ cho một phần ba của số ấy, vì các liên kết C-H không giống hệt nhau: liên kết C-H của ethyne bền nhất, và chúng yếu đi khi liên kết ba mở ra [@mcmurry2023a]. @fig:cjg-two-heats cho thấy cái cầu thang.
+Bước thứ nhất cho nhiều hơn bước thứ hai 38,6 kJ/mol. Trong cả hai bước, một phân tử hydrogen bị tách và hai liên kết C-H được tạo ra. Liên kết bị bỏ đi trước là liên kết yếu hơn, và việc ấy tốn ít hơn. Nếu chỉ có thế thì bước thứ nhất phải cho nhiều hơn $351 - 237 = 114$ kJ/mol. Nó chỉ cho một phần ba của số ấy, vì các liên kết C-H không giống hệt nhau: liên kết C-H của ethyne bền nhất, và chúng yếu đi khi liên kết ba mở ra [@blanksby2003]. @fig:cjg-two-heats cho thấy cái cầu thang.
 
 ::: figure fig:cjg-two-heats {fig=o1-11-two-heats-of-ethyne width=1}
 Hai bước từ ethyne đến ethane, và bên cạnh là một bước của but-1-ene.
@@ -68,7 +68,7 @@ Hai bước từ ethyne đến ethane, và bên cạnh là một bước của b
 
 ## Nước đem lại một bất ngờ {#sec:cjg-water}
 
-Nước cũng cộng được, với một muối thuỷ ngân làm chất xúc tác [@mcmurry2023c]. Những muối ấy độc. Từ propyne bạn chờ đợi prop-1-en-2-ol, có $\ce{OH}$ trên nguyên tử carbon ở giữa và một liên kết đôi bên cạnh. Một hợp chất có nhóm $\ce{OH}$ trên một liên kết đôi được gọi là **enol**. Nhưng nhìn vào bình, bạn lại thấy propanone, thành phần chính của nhiều loại nước tẩy sơn móng tay. Enol đâu rồi?
+Nước cũng cộng được, với một acid mạnh và một muối thuỷ ngân làm chất xúc tác [@libretextsalkynewater2026]. Những muối ấy độc. Từ propyne bạn chờ đợi prop-1-en-2-ol, có $\ce{OH}$ trên nguyên tử carbon ở giữa và một liên kết đôi bên cạnh. Một hợp chất có nhóm $\ce{OH}$ trên một liên kết đôi được gọi là **enol**. Nhưng nhìn vào bình, bạn lại thấy propanone, thành phần chính của nhiều loại nước tẩy sơn móng tay. Enol đâu rồi?
 
 Nó đã có mặt trong một thời gian ngắn. Rồi một ion hydrogen đến nguyên tử carbon ở đầu mút, và một ion khác rời nguyên tử oxygen, như trong @fig:cjg-water.
 
@@ -78,7 +78,7 @@ Từ propyne đến propanone. Enol nhận một ion hydrogen ở carbon và m�
 
 Enol và ketone không phải là hai hình vẽ của một phân tử. Một nguyên tử hydrogen đã đổi chỗ, nên đó là hai chất, và giữa chúng có một cân bằng thật với hai mũi tên, $\rightleftharpoons$. Cân bằng nằm hẳn về phía ketone. Lí do chủ yếu là liên kết C=O, đáng giá hơn liên kết C=C rất nhiều.
 
-Một alkyne có liên kết ba ở đầu mạch cho một methyl ketone. Nếu liên kết ba ở bên trong mạch và hai bên khác nhau, nước có thể đặt oxygen của mình ở bên nào cũng được, và bạn có hai ketone trộn với nhau. Với một cặp tác nhân khác, borane rồi hydrogen peroxide, oxygen đến nguyên tử carbon ở đầu mút, và bạn có một aldehyde [@mcmurry2023c]. Ketone và aldehyde làm được gì thì chiếm một phần lớn của Tập O2.
+Một alkyne có liên kết ba ở đầu mạch cho một methyl ketone. Nếu liên kết ba ở bên trong mạch và hai bên khác nhau, nước có thể đặt oxygen của mình ở bên nào cũng được, và bạn có hai ketone trộn với nhau [@libretextsalkynewater2026]. Với một cặp tác nhân khác, borane rồi hydrogen peroxide, oxygen đến nguyên tử carbon ở đầu mút, và bạn có một aldehyde [@libretextsalkyneborane2026]. Ketone và aldehyde làm được gì thì chiếm một phần lớn của Tập O2.
 
 ::: check chk:cjg-once-twice
 1. Hãy nhìn @fig:cjg-check-two. Với mỗi sản phẩm, hãy nói propyne đã gặp bạn phản ứng nào, và bao nhiêu phân tử của nó.

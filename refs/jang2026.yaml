@@ -1,0 +1,14 @@
+key: jang2026
+type: article
+authors: [Hee Ryeong Jang, Myeongjoo Son]
+title: "Polymer Types, Concentrations, and Analytical Methods for Microplastics and Nanoplastics in Human Blood"
+journal: Toxics
+volume: 14
+number: 11
+year: 2026
+pages: "993"
+doi: 10.3390/toxics14110993
+open: true
+note: "Read in part at PubMed Central. Licence CC BY. The 10 false finds of 22 are from a paper that this review cites; we did not open that paper."
+uses:
+  E2/11: "False finds of polyethylene in blood of the placenta."

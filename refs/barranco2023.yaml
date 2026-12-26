@@ -1,0 +1,13 @@
+key: barranco2023
+type: article
+authors: [R. Barranco-García, A. García-Peñas, E. Blázquez-Blázquez, J. A. Ressia, L. M. Quinzani, E. M. Vallés, J. M. Gómez-Elvira, E. Pérez, M. L. Cerrada]
+title: "Polypropylene Nanocomposites Attained by In Situ Polymerization Using SBA-15 Particles as Support for Metallocene Catalysts: Effect of Molecular Weight and Tacticity on Crystalline Details, Phase Transitions and Rheological Behavior"
+journal: "Molecules"
+volume: "28"
+pages: "4261"
+year: 2023
+doi: "10.3390/molecules28114261"
+open: true
+note: "Read in part: Tables 1 to 3 and the text about them. CC BY 4.0."
+uses:
+  M1/11: "The shares mm, mr, rr and mmmm of nine samples, their dispersities and melting points."

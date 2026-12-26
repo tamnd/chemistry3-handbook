@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/T1-chemical-engineering-principles/05-recycle-bypass-and-purge/notes.md
-source_hash: 66107b40
+source_hash: dc10c2e4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
 ## Các con số của chúng tôi
 
-Vòng ammonia là do chúng tôi đặt ra. Nó nằm ở Mục 6 trong bản kế hoạch của tập này, và các Chương 4, 9, 11 cũng dùng lại nó. Chúng tôi chọn số tròn: 100 mol khí mới, 20 phần trăm trong một lượt, 1 phần trăm argon. Con số 20 phần trăm cỡ bằng ở một nhà máy thật. Còn 1 phần trăm argon thì nhiều hơn phần mà nitơ lấy từ không khí mang theo: khí thật còn có một ít methane, và methane tích lại cùng argon. Đây không phải là số liệu của nhà máy nào cả. Một nhà máy thật còn mất khí ở những chỗ khác, và nó không lấy được *hết* ammonia ra khỏi vòng. Chúng tôi cố ý bỏ qua những điều ấy.
+Vòng ammonia là do chúng tôi đặt ra. Các Chương 9, 11 và 12 cũng dùng lại nó. Chúng tôi chọn số tròn: 100 mol khí mới, 20 phần trăm trong một lượt, 1 phần trăm argon. Con số 20 phần trăm cỡ bằng ở một nhà máy thật. Còn 1 phần trăm argon thì nhiều hơn phần mà nitơ lấy từ không khí mang theo: khí thật còn có một ít methane, và methane tích lại cùng argon. Đây không phải là số liệu của nhà máy nào cả. Một nhà máy thật còn mất khí ở những chỗ khác, và nó không lấy được *hết* ammonia ra khỏi vòng. Chúng tôi cố ý bỏ qua những điều ấy.
 
 Vòng nước muối, hồ bơi, tiệm sữa, không khí và chậu nước ngâm chân cũng là số của chúng tôi. Hệ số 0,7 g cho mỗi gam muối được tính từ các bảng khối lượng riêng của nước muối ở 20 °C [@pitzer1984]. Chưa có ai đổ đầy cái chai ấy. Các số đo trong phần thí nghiệm là do máy tính bịa ra, và trên hình có ghi rõ như vậy.
 

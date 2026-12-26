@@ -1,7 +1,7 @@
 ---
 title: Dòng tuần hoàn, dòng đi tắt và dòng xả
 source: content/T1-chemical-engineering-principles/05-recycle-bypass-and-purge/index.md
-source_hash: 54da7f2a
+source_hash: 0543c757
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Học xong chương này, bạn có thể:
 
 Đây là các câu trả lời. Câu 1: không, vì dòng ấy nằm trọn bên trong. Chương 3 đã vẽ đường bao này. Câu 2: 0,40, tức là 40 phần trăm. Chương 4 gọi phần này là [[conversion>|độ chuyển hoá]], kí hiệu là $X$: lượng đã dùng, chia cho lượng đi vào. Câu 3: 2. Nếu bạn chưa biết điều này, hãy đọc khung sau.
 
-> **Một tổng không bao giờ dừng.** Lấy $S = 1 + q + q^2 + q^3 + \dots$ với $q$ nằm giữa 0 và 1. Nhân nó với $q$: $qS = q + q^2 + q^3 + \dots$. Đây vẫn là tổng ấy, chỉ thiếu số hạng đầu. Vậy $S - qS = 1$, và $S = 1/(1-q)$. Với $q = \tfrac12$ thì tổng bằng 2. Tổng này không có số hạng cuối cùng, thế mà vẫn có một giá trị, vì các số hạng nhỏ đi đủ nhanh. Chương 5 của Tập F1 nói thêm về những tổng như vậy.
+> **Một tổng không bao giờ dừng.** Lấy $S = 1 + q + q^2 + q^3 + \dots$ với $q$ nằm giữa 0 và 1. Nhân nó với $q$: $qS = q + q^2 + q^3 + \dots$. Đây vẫn là tổng ấy, chỉ thiếu số hạng đầu. Vậy $S - qS = 1$, và $S = 1/(1-q)$. Với $q = \tfrac12$ thì tổng bằng 2. Tổng này không có số hạng cuối cùng, thế mà vẫn có một giá trị, vì các số hạng nhỏ đi đủ nhanh. Chương 12 của Tập F1 dựng cả những đường cong từ các tổng có thêm mãi số hạng (@sec:apx-taylor).
 
 ## Dự đoán
 

@@ -9,11 +9,11 @@ inputs:
     start: 1
 readout:
   - key: small
-    label: {en: "Smallest gap", vi: "Độ tách nhỏ nhất"}
+    label: {en: "Smallest gap", vi: "Khe nhỏ nhất"}
     unit: "cm⁻¹"
     digits: 0
   - key: large
-    label: {en: "Largest gap", vi: "Độ tách lớn nhất"}
+    label: {en: "Largest gap", vi: "Khe lớn nhất"}
     unit: "cm⁻¹"
     digits: 0
   - key: ratio
@@ -29,10 +29,10 @@ say:
     vi: "Kim loại khác, các con số khác. Thứ tự vẫn vậy: fluoride, ammonia, cyanide."
   nickel:
     en: "A metal with the charge 2+: all gaps are small. Water, ammonia, en stand in the same order as on chromium."
-    vi: "Kim loại có điện tích 2+: mọi độ tách đều nhỏ. Nước, ammonia, en vẫn theo thứ tự như trên chromium."
+    vi: "Kim loại có điện tích 2+: khe nào cũng nhỏ. Nước, ammonia, en vẫn theo thứ tự như trên chromium."
   four:
     en: "Four ligands in place of six, and only halides: the smallest gaps of the chapter. Iodide, bromide, chloride."
-    vi: "Bốn phối tử thay vì sáu và chỉ có halide: các độ tách nhỏ nhất của chương. Iodide, bromide, chloride."
+    vi: "Bốn phối tử thay vì sáu và chỉ có halide: những khe nhỏ nhất của cả chương. Iodide, bromide, chloride."
 checks:
   - in: {metal: 1}
     out: {small: 13000, large: 26600, ratio: 2.05, say: chromium}

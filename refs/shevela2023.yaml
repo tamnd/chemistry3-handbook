@@ -1,0 +1,16 @@
+key: shevela2023
+type: article
+authors: [Dmitry Shevela, Jan F. Kern, Govindjee Govindjee, Johannes Messinger]
+title: "Solar energy conversion by photosystem II: principles and structures"
+journal: "Photosynthesis Research"
+volume: 156
+number: 3
+year: 2023
+pages: "279-307"
+doi: 10.1007/s11120-022-00991-y
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10203033/
+accessed: 2026-12-25
+open: true
+note: "Read in part in the archive PMC: the parting of the charges, the potential of the hole, and the flashes of 1969. The papers that it cites were not opened."
+uses:
+  B2/12: "The times of the first steps, the potential of P680, and the O₂ after each flash."

@@ -1,0 +1,16 @@
+key: sorensen2019
+type: article
+authors: [Charlotte S. Sørensen, Magnus Kjaergaard]
+title: "Effective concentrations enforced by intrinsically disordered linkers are governed by polymer physics"
+journal: Proceedings of the National Academy of Sciences
+volume: 116
+number: 46
+year: 2019
+pages: 23124-23131
+doi: 10.1073/pnas.1904813116
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6859346/
+accessed: 2026-12-25
+open: true
+note: "Measured effective concentrations at the two ends of soft protein chains of 20 to 120 units; for the uncharged chain they fall with the power -1.46 of the length."
+uses:
+  O3/12: "The law of the long soft chain."
