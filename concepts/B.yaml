@@ -465,7 +465,7 @@
   term:
     en: β-oxidation
     vi: β-oxi hoá
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/02-cut-two-by-two
   prerequisites: [coenzyme-a, lipid]
 - id: ketone-body
   term:
@@ -473,7 +473,7 @@
     vi: thể ketone
   forms:
     en: [ketone bodies]
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/04-when-the-circle-is-crowded
   prerequisites: [beta-oxidation]
 - id: transamination
   term:
