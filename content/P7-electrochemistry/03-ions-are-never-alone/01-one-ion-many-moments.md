@@ -12,13 +12,13 @@ Two things act on a chloride ion near your sodium ion. The charge pulls it in. T
 Three waters around one plus ion. Left: only the pull. Right: only the heat. Middle: both. The surplus of minus is small, and it is largest near the ion. A drawing with invented places.
 :::
 
-Who is stronger? P4 has a yardstick for this. It is the distance at which the energy of two single charges in water is as large as $RT$ (@eq:cro-reach). We keep its sign $r_\mathrm{c}$, and we take one digit more:
+Who is stronger? P4 has a yardstick for this. It is the distance at which the energy of two single charges in water is as large as $RT$ @eq:cro-reach. We keep its sign $r_\mathrm{c}$, and we take one digit more:
 $$ r_\mathrm{c} = \frac{e^2}{4\pi\varepsilon_\mathrm{r}\varepsilon_0k_\mathrm{B}T} = \qty{0.715}{nm}. $$ {#eq:com-reach}
 Many books write $l_\mathrm{B}$ for it. At a distance $r$ the energy of the pair is $r_\mathrm{c}/r$, counted in units of $k_\mathrm{B}T$.
 
 Take 0.010 mol/L of table salt. There are $1.2\times10^{25}$ ions in a cubic metre, so each one has a cube with an edge of 4.4 nm to itself. At this distance the pull is worth $0.715/4.4 = 0.16$ of $k_\mathrm{B}T$. By the rule of chances, a minus ion is there $\mathrm{e}^{0.16} = 1.18$ times as often as without the pull. A plus ion is there $\mathrm{e}^{-0.16} = 0.85$ times as often. The heat wins, and the pull bends the dice a little.
 
-It is the rule that holds the air above a hill. Gravity pulls each molecule down, the heat spreads them, and the air gets thinner with the height (@eq:pot-barometric). Around an ion the "height" is the distance, and there are two kinds of air. One gets denser near the ion and the other gets thinner.
+It is the rule that holds the air above a hill. Gravity pulls each molecule down, the heat spreads them, and the air gets thinner with the height @eq:pot-barometric. Around an ion the "height" is the distance, and there are two kinds of air. One gets denser near the ion and the other gets thinner.
 
 ## Count what is there {#sec:com-count}
 

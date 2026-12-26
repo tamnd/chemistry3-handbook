@@ -36,6 +36,10 @@ A sample holds the concentration $c_0$ of a substance. The signal is proportiona
 3. It is zero when $k\,(c_0 + x) = 0$. Since $k$ is not zero, $x = -c_0$.
 :::
 
+::: lean der:cal-crossing
+**A computer checked this.** Lean checked that the line meets the axis at $-c_0$ and nowhere else, for each slope $k$ that is not zero. It also checked that two portions with different additions are enough: their two signals give $c_0$, and $k$ is not needed. That the signal is proportional to the total concentration, with the same $k$ in all portions, went in as it is. Only your experiment can test that.
+:::
+
 @fig:cal-additions-slider lets you see it. You make the soup thicker, the line gets flatter and flatter, and the crossing does not move.
 
 ::: figure fig:cal-additions-slider {fig=a1-11-additions-slider interactive=additions-slider width=1}

@@ -1,0 +1,29 @@
+code: T2
+title: Transport Phenomena and Unit Operations
+description: >-
+  A molecule in a room is faster than a jet, and yet the smell of coffee needs the wind to reach the next room. This volume explains why, and it puts numbers on it. Speed, heat and molecules cross a thin layer by one rule, so you learn the rule once and use it three times: for syrup on a spoon, for a wall in winter and for a drop on a leaf. Then the fluid begins to move, and one measured curve tells about all three. The second part turns the rule into pipes, pumps and heat exchangers. The third part takes mixtures apart, with a tower full of steps, with a wash, with crystals and with a skin that lets water pass and holds the salt back. You design a column with a pencil and a ruler, and you find the least work that any machine must pay. The volume explains machines and does not build one. Its best gift is a question that you ask before each calculation: how long does this way take?
+slug: transport-phenomena-and-unit-operations
+level: undergraduate
+year: 3
+budget: 577                      # from the built Chapters 1 and 8; the parts stand in the plan, Section 2.3
+prerequisites: [T1, P3]
+math3: []
+phys3: []
+cas: [48]
+units: SI
+lean_lib: T2
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-stir
+  - 02-viscosity-and-momentum
+  - 03-conduction-and-heat-flux
+  - 04-ficks-law
+  - 05-convection-and-dimensionless-numbers
+  - 06-pipes-pumps-and-packed-beds
+  - 07-heat-exchangers
+  - 08-equilibrium-stages
+  - 09-distillation
+  - 10-absorption-and-extraction
+  - 11-crystals-filters-and-dryers
+  - 12-membranes-and-adsorbers

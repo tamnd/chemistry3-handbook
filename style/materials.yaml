@@ -323,7 +323,7 @@ tea-bag:
 
 paper:
   name: {en: "sheets of paper", vi: "tờ giấy"}
-  words: {en: ["used paper", "baking paper"], vi: ["giấy đã dùng", "giấy nướng bánh"]}
+  words: {en: ["used paper", "baking paper", "toilet paper"], vi: ["giấy đã dùng", "giấy nướng bánh", "giấy vệ sinh"]}
   kit: kitchen
   limits:
     elementary: {amount: 10 pieces}
@@ -982,3 +982,24 @@ card-counter:
   buy: {en: "cut from the thick card of an old box, or counters of thick card from a shop for toys", vi: "cắt từ bìa dày của hộp cũ, hoặc mua quân đếm bằng bìa dày ở cửa hàng đồ chơi"}
   disposal: {en: "keep them in a closed box for the next lab, or the waste bin", vi: "cất trong hộp đậy kín cho lần sau, hoặc bỏ vào thùng rác"}
   note: "Pieces of thick card, 2 cm wide or more, with no metal in them. An adult cuts them with scissors on a table before the lab. A small part that can choke: no child under six years and no animal is in the room, and a counter never goes into the mouth. They are counted before and after the game."
+
+# The home labs of T2: water, sugar, salt and sand in a cup that stands for some days (docs/plan/volumes/T2.md, Section 7)
+
+plastic-cup:
+  name: {en: "clear plastic cup", vi: "cốc nhựa trong"}
+  words: {en: ["clear plastic cup", "clear plastic cups", "thin plastic cup", "thin plastic cups"], vi: ["cốc nhựa trong", "cốc nhựa mỏng"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 8 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "wash it and keep it for the next lab, or the collection of plastic", vi: "rửa sạch rồi giữ lại cho lần sau, hoặc bỏ vào thùng gom nhựa tái chế"}
+  note: "Of 0.5 L at most, with a flat bottom. It holds tap water of at most 50 °C and only things of the kitchen kit. A cup that stands for more than one hour has a label \"lab, do not drink\" and stands where no child and no animal can reach it. It is not used for food or drink again. Nothing is heated in it, and it is never closed."
+drinking-glass:
+  name: {en: "drinking glass", vi: "cốc thuỷ tinh"}
+  words: {en: ["drinking glass", "drinking glasses"], vi: ["cốc thuỷ tinh"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 2 pieces}
+  buy: {en: "the kitchen", vi: "nhà bếp"}
+  disposal: {en: "wash it with soap and put it back", vi: "rửa bằng xà phòng rồi cất lại"}
+  note: "A clear plastic cup comes first, and a glass is for a reader who has none. Only water, sugar and salt go into it, and sand is for the plastic cup. It stands on a flat table away from the edge, and nobody carries it with water in it. Cold water never goes into a warm glass, and no water in it is warmer than 50 °C. When it breaks, an adult picks up the pieces with thick gloves or a brush and no child helps. The label is as for the plastic cup."

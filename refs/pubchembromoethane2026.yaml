@@ -1,0 +1,11 @@
+key: pubchembromoethane2026
+type: web
+title: "PubChem, compound 6332, bromoethane"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/6332
+accessed: 2026-12-24
+open: true
+note: "Highly flammable liquid and vapour (H225), harmful if swallowed or inhaled (H302, H332), suspected of causing cancer (H351)."
+uses:
+  O3/11: "The hazard of bromoethane at its first mention."

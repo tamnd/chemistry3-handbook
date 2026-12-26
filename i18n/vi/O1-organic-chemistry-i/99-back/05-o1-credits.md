@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh, dữ liệu và từ đây đi tiếp
 source: content/O1-organic-chemistry-i/99-back/05-o1-credits.md
-source_hash: 8a0ef079
+source_hash: cda5a85d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,13 +38,13 @@ Các bài thực hành với dữ liệu và nhiều hình dùng số đo của 
 | `boiling-o1` | nhiệt độ sôi của các phân tử nhỏ | [@linstrom2026] |
 | `bond-energies-o1` | **do tính ra**: năng lượng liên kết trung bình | từ [@wagman1968] |
 | `charges-o1` | **do tính ra**: bản đồ điện tích của 22 phân tử | một phép tính của sách này bằng PySCF [@sun2026] |
-| `diene-shares` | hai sản phẩm từ một diene, khi lạnh và khi ấm | [@mcmurry2023h; @libretextswade2026] |
+| `diene-shares` | hai sản phẩm từ một diene, khi lạnh và khi ấm | [@commonsbutadiene2026; @libretextswade2026] |
 | `elimination-1948` | phần của các alkene từ bromide với ethoxide | [@dhar1948; @dhar1948secondary; @dhar1948tertiary; @cooper1948temperature] |
 | `families-nist` | nhiệt độ sôi của các họ phân tử | [@linstrom2026] |
 | `fat-chains` | các mạch trong chất béo và dầu | [@usdafdc2025] |
 | `gas-heats-o1` | nhiệt tạo thành của các khí | [@linstrom2026] |
 | `halogen-heats` | năng lượng của các liên kết trong phản ứng của halogen | [@nisthalomethanes2026; @blanksby2003] |
-| `halogen-shares` | sản phẩm của alkane với chlorine và bromine | bảy sách giáo khoa mở và trang khoá học, có ghi tên ở Chương 12 |
+| `halogen-shares` | sản phẩm của alkane với chlorine và bromine | sáu trang mở của sách giáo khoa và khoá học cùng một bài giảng mở, có ghi tên ở Chương 12 |
 | `heats-o1` | nhiệt tạo thành và nhiệt hydrogen hoá | [@linstrom2026] |
 | `hughes-1935` | một phản ứng dưới hai đồng hồ | [@hughes1935] |
 | `hydroxide-1946` | một bromide chật chỗ với hydroxide nhiều dần | [@dostrovsky1946d] |

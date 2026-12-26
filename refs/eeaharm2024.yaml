@@ -1,0 +1,11 @@
+key: eeaharm2024
+type: web
+title: "Harm to human health from air pollution in Europe: burden of disease status, 2024"
+publisher: "European Environment Agency"
+year: 2024
+url: "https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-2024"
+accessed: 2026-12-25
+open: true
+note: "The page was read, not the tables behind it."
+uses:
+  E2/14: "239,000 deaths in the European Union in 2022 that belong to fine dust above the guideline."

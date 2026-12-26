@@ -341,25 +341,25 @@
     vi: con đường chuyển hoá
   forms:
     en: [pathways]
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/01-a-map-of-the-city
   prerequisites: [enzyme]
 - id: atp
   term:
     en: ATP
     vi: ATP
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/03-what-atp-does
   prerequisites: [nucleotide, gibbs-energy]
 - id: feedback-inhibition
   term:
     en: feedback inhibition
     vi: ức chế ngược
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/04-who-steers
   prerequisites: [enzyme-inhibitor, metabolic-pathway]
 - id: fermentation
   term:
     en: fermentation
     vi: sự lên men
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/05-without-air
   prerequisites: [metabolic-pathway]
 - id: respiratory-quotient
   term:
@@ -367,7 +367,7 @@
     vi: hệ số hô hấp
   forms:
     en: [respiratory quotients]
-  home: B2/01-a-calorie-on-the-table
+  home: B2/01-a-calorie-on-the-table/04-the-gas-tells-the-fuel
   prerequisites: [metabolic-pathway]
 - id: mass-action-ratio
   term:
@@ -375,7 +375,7 @@
     vi: tỉ số tác dụng khối lượng
   forms:
     en: [mass action ratios]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/01-two-numbers-decide
   prerequisites: [equilibrium-constant]
 - id: biochemical-standard-state
   term:
@@ -383,7 +383,7 @@
     vi: trạng thái chuẩn sinh hoá
   forms:
     en: [biochemical standard states]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/02-what-the-prime-means
   prerequisites: [gibbs-energy, ph]
 - id: phosphoryl-transfer
   term:
@@ -481,13 +481,13 @@
     vi: sự chuyển nhóm amino
   forms:
     en: [transaminations]
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/01-an-amino-group-changes-hands
   prerequisites: [amino-acid]
 - id: urea-cycle
   term:
     en: urea cycle
     vi: chu trình urea
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/03-the-first-circle
   prerequisites: [transamination]
 - id: mitochondrion
   term:

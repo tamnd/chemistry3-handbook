@@ -18,7 +18,7 @@ Let a piece of lithium metal be the other electrode. Then the cell compares two 
 *One lithium moves* from the metal into the host, and one electron goes round. At rest the price of the atom in the two homes is balanced by the volts:
 $$ FE = \mu_\mathrm{metal} - \mu_\mathrm{host}(x). $$ {#eq:pwr-host-price}
 
-*A room is taken or free.* So we have a mixture of guests and empty rooms, and we can use the model of @sec:mix-regular. The slope of its $G$ is the price of one more guest (@eq:mix-first-slope):
+*A room is taken or free.* So we have a mixture of guests and empty rooms, and we can use the model of @sec:mix-regular. The slope of its $G$ is the price of one more guest @eq:mix-first-slope:
 $$ \mu_\mathrm{host} = \mu^* + RT\ln\frac{x}{1-x} + \Omega\,(1 - 2x). $$
 
 *Put it in,* and call the constant part $E^*$:

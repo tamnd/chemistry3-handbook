@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/O1-organic-chemistry-i/14-the-map-of-volume-one/exercises.md
-source_hash: 7dcb1a79
+source_hash: dbbdc128
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -151,7 +151,7 @@ Mỗi bước của một kế hoạch cho phần $p$.
 2-Bromopropane gặp ion cyanide. Trao đổi hay mất HBr? Tập này có phần cho ethoxide, 79% alkene ở 55 °C, và không có phần nào cho cyanide.
 
 1. Hãy đi qua năm cổng. Cổng nào bạn không đóng được?
-2. Hãy dùng $\mathrm{p}K_\mathrm{a}$ của ethanol, 15,9, và của hydrogen cyanide, 9,31. So với ethoxide, phần dời về phía nào?
+2. Hãy dùng $\mathrm{p}K_\mathrm{a}$ của ethanol, 15,9, và của hydrogen cyanide, 9,21. So với ethoxide, phần dời về phía nào?
 3. Viết câu trả lời trong ba phần: tôi chờ đợi, vì, tôi sẽ thử điều đó bằng.
 4. Bạn sẽ đo cái gì, và vào lúc nào, để con số là phần của hai *lối* chứ không phải phần của những gì còn lại sau một thời gian dài?
 :::

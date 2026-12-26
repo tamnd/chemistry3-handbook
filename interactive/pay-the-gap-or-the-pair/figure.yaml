@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 6
   - key: gap
-    label: {en: "Price of a step up", vi: "Giá của một bậc lên"}
+    label: {en: "Price of a step up", vi: "Giá của một bước lên"}
     min: 1
     max: 16
     step: 1
@@ -23,23 +23,23 @@ inputs:
     start: 7
 readout:
   - key: spread
-    label: {en: "Cost, spread out", vi: "Tổng giá khi trải ra"}
+    label: {en: "Cost, spread out", vi: "Tổng tiền khi toả ra"}
     unit: ""
     digits: 0
   - key: together
-    label: {en: "Cost, together below", vi: "Tổng giá khi ghép ở dưới"}
+    label: {en: "Cost, together below", vi: "Tổng tiền khi ở chung bên dưới"}
     unit: ""
     digits: 0
 say:
   high:
     en: "A step costs less than a pair. The electrons spread out: this is high spin."
-    vi: "Một bậc rẻ hơn một cặp. Các electron trải ra: đây là spin cao."
+    vi: "Một bước rẻ hơn một cặp. Các electron toả ra: đây là spin cao."
   low:
     en: "A pair costs less than a step. The electrons stay together below: this is low spin."
-    vi: "Một cặp rẻ hơn một bậc. Các electron ghép ở dưới: đây là spin thấp."
+    vi: "Một cặp rẻ hơn một bước. Các electron ở chung bên dưới: đây là spin thấp."
   same:
     en: "A step and a pair cost the same. Neither way wins."
-    vi: "Một bậc và một cặp có giá bằng nhau. Không cách nào thắng."
+    vi: "Một bước và một cặp giá bằng nhau. Không cách nào thắng."
 checks:
   - in: {n: 6, gap: 4, pair: 7}
     out: {spread: 15, together: 21, say: high}

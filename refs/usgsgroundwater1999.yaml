@@ -1,0 +1,11 @@
+key: usgsgroundwater1999
+type: web
+title: "Ground Water: How Ground Water Occurs"
+publisher: "U.S. Geological Survey"
+year: 1999
+url: "https://pubs.usgs.gov/gip/gw/how_a.html"
+accessed: 2026-12-25
+open: true
+note: "A pamphlet for everybody. Read in full."
+uses:
+  E2/12: "That ground water lies between grains, and the belief in rivers and lakes under the ground."

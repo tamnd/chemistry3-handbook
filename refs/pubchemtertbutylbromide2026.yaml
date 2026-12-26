@@ -1,0 +1,11 @@
+key: pubchemtertbutylbromide2026
+type: web
+title: "PubChem, compound 10485, tert-butyl bromide"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/10485
+accessed: 2026-12-24
+open: true
+note: "Highly flammable liquid and vapour (H225)."
+uses:
+  O3/11: "The hazard of tert-butyl bromide at its first mention."

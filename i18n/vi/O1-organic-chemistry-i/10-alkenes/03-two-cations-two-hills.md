@@ -1,7 +1,7 @@
 ---
 title: Hai cation, hai ngọn đồi
 source: content/O1-organic-chemistry-i/10-alkenes/03-two-cations-two-hills.md
-source_hash: 6dbcd7e7
+source_hash: 0e89b98a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -90,19 +90,19 @@ Trong luận án còn một điều không khớp. Khi bà trộn propene và hy
 
 ## Điện tích dời chỗ {#sec:alk-moves}
 
-3-Methylbut-1-ene nhận hydrogen chloride. Bạn biết phải làm gì. Proton đến cuối mạch, dấu cộng ở nguyên tử carbon thứ hai, và chloride đi đến đó. Sản phẩm là 2-chloro-3-methylbutane. Nó có sinh ra, nhưng một phần đáng kể của sản phẩm là một chất khác: 2-chloro-*2*-methylbutane [@libretexts2026i]. Nguyên tử chlorine nằm ở một nguyên tử carbon chưa bao giờ có liên kết đôi. Nó đến đó bằng cách nào?
+3-Methylbut-1-ene nhận hydrogen bromide. Bạn biết phải làm gì. Proton đến cuối mạch, dấu cộng ở nguyên tử carbon thứ hai, và bromide đi đến đó. Sản phẩm phải là 2-bromo-3-methylbutane. Nhưng một sách giáo khoa mở nói rằng chất ấy sinh ra rất ít hoặc không sinh ra. Phần lớn sản phẩm là một chất khác: 2-bromo-*2*-methylbutane [@soderberg2022rearrangement]. Nguyên tử bromine nằm ở một nguyên tử carbon chưa bao giờ có liên kết đôi. Nó đến đó bằng cách nào?
 
 Hãy nhìn cation ở trạng thái thứ hai của @fig:alk-hydrogen-moves. Dấu cộng ở một nguyên tử carbon bậc hai. Láng giềng của nó mang hai nhóm $\ce{CH3}$ và một nguyên tử hydrogen. Nếu nguyên tử hydrogen này đi sang *cùng với cặp electron của mình*, nó lấp chỗ nghèo. Bây giờ láng giềng trở nên nghèo. Nhưng láng giềng có ba nhóm alkyl. Cation bậc hai đã thành cation bậc ba.
 
 ::: figure fig:alk-hydrogen-moves {fig=o1-10-hydrogen-moves-over width=1}
-Một nguyên tử hydrogen dời sang nguyên tử carbon bên cạnh và mang theo cặp electron của mình. Sau đó cation có năng lượng thấp hơn. Ion chloride có thể đến trước hoặc sau việc này.
+Một nguyên tử hydrogen dời sang nguyên tử carbon bên cạnh và mang theo cặp electron của mình. Sau đó cation có năng lượng thấp hơn. Ion bromide có thể đến trước hoặc sau việc này.
 :::
 
 ::: definition def:alk-rearrangement (Sự chuyển vị) {lean="none: một định nghĩa, không có gì để chứng minh"}
 Trong một **sự chuyển vị**, một nguyên tử hay một nhóm dời sang chỗ khác trong cùng một phân tử. Khi ở cạnh một cation, nó mang theo cặp electron của mình, và dấu cộng chuyển sang nguyên tử mà nó vừa rời đi.
 :::
 
-Bây giờ lúc nào cũng có hai khả năng, và chúng chạy đua. Ion chloride có thể đến ngay, hoặc nguyên tử hydrogen có thể dời chỗ trước. Vậy bạn được cả hai sản phẩm, và chúng tôi không tìm được tỉ số đo được nào để in ra. Khi đoán trước một phản ứng cộng qua cation, lần nào bạn cũng hãy nhìn các láng giềng. Có láng giềng nào là chỗ tốt hơn cho dấu cộng không? Nếu có, hãy nói "cả hai", và gọi tên cả hai.
+Bây giờ lúc nào cũng có hai khả năng, và chúng chạy đua. Ion bromide có thể đến ngay, hoặc nguyên tử hydrogen có thể dời chỗ trước. Với alkene này, phần lớn các lần là việc dời chỗ thắng. Chúng tôi không tìm được tỉ số đo được nào để in ra. Khi đoán trước một phản ứng cộng qua cation, lần nào bạn cũng hãy nhìn các láng giềng. Có láng giềng nào là chỗ tốt hơn cho dấu cộng không? Nếu có, hãy gọi tên cả hai sản phẩm, và nói rằng sản phẩm thứ hai có thể là sản phẩm chính.
 
 ::: check chk:alk-where-h-goes
 Sáu alkene trong @fig:alk-check-where nhận hydrogen bromide qua một cation. Hãy đánh dấu nguyên tử carbon nhận proton. Với chất nào bạn không quyết định được, và với chất nào bạn chờ đợi một sự chuyển vị?

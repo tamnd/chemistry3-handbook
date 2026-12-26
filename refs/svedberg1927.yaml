@@ -1,0 +1,13 @@
+key: svedberg1927
+type: report
+authors: [The Svedberg]
+title: "The Ultracentrifuge. Nobel Lecture, 19 May 1927"
+publisher: "Nobel Foundation"
+year: 1927
+pages: "67-83"
+url: "https://www.nobelprize.org/uploads/2018/06/svedberg-lecture.pdf"
+accessed: 2026-12-25
+open: true
+note: "Read as the text of the file. Page 79 has the two values for haemoglobin. The page numbers are those of the print."
+uses:
+  M1/02: "How fast the machine turned, and the molecular weight of haemoglobin by two ways."
