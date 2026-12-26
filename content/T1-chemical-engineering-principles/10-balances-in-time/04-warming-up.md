@@ -64,7 +64,7 @@ Take a house that loses 0.2 kW for each degree. Outside it is 0 °C. If its heat
 *If it is off for 8 hours:* the temperature falls to $20 \times \mathrm{e}^{-8/50} = 17.0$ °C. In eight hours it has lost only 3 degrees.
 
 *In the morning* the heating gives 8 kW, all it can. At rest that would be 40 °C inside. So the house is on its way from 17 to 40 °C, and it passes 20 °C after
-$$ \qty{50}{h} \times \ln\frac{40-17.0}{40-20} = \qty{6.9}{h} . $$
+$$ \qty{50}{h} \times \ln\frac{40-\qty{17.0}{}}{40-20} = \qty{6.9}{h} . $$
 
 *The bill:* $6.9 \times 8 = 55$ kWh. With the heating always on it would have been $14.9 \times 4 = 60$ kWh in the same time.
 
