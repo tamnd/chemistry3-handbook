@@ -1,0 +1,60 @@
+# I2, chapter 13. Gadolinium(III) with a ring ligand and one water, from a measured crystal (Crystallography Open Database, entry 7049067), without hydrogen.
+# The checks take the angle from the height over the metal and the way to the side; figure.js takes it from the cosine.
+uses: space
+inputs:
+  - key: at
+    label: {en: "Neighbour: 1 the water, 2 to 5 oxygen, 6 to 9 nitrogen", vi: "Hàng xóm: 1 là nước, 2 đến 5 là oxygen, 6 đến 9 là nitrogen"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: far
+    label: {en: "Distance from the metal", vi: "Khoảng cách đến kim loại"}
+    unit: "pm"
+    digits: 1
+  - key: angle
+    label: {en: "Angle at the metal, away from the water", vi: "Góc tại kim loại, tính từ phân tử nước"}
+    unit: "°"
+    digits: 0
+say:
+  water:
+    en: "This is the window. One water sits here, a little farther away than the oxygens of the arms, and it changes."
+    vi: "Đây là ô cửa sổ. Một phân tử nước ở đây, xa hơn một chút so với các oxygen của các cánh tay, và nó thay đổi."
+  arm:
+    en: "An oxygen at the end of an arm. The four of them stand round the window and are the nearest neighbours."
+    vi: "Một oxygen ở đầu một cánh tay. Bốn oxygen như vậy đứng quanh ô cửa sổ và là những hàng xóm gần nhất."
+  ring:
+    en: "A nitrogen of the ring. The four of them close the other side, away from the water."
+    vi: "Một nitrogen của vòng. Bốn nitrogen như vậy đóng kín phía bên kia, phía xa nước."
+checks:
+  - in: {at: 1, turn: 20, tilt: 15}
+    out: {far: 245.51, angle: 0.0, say: water}
+  - in: {at: 2, turn: -180, tilt: -90}
+    out: {far: 236.97478578954346, angle: 74.5097240924903, say: arm}
+  - in: {at: 3, turn: 180, tilt: 90}
+    out: {far: 237.32748365918343, angle: 73.47347141948528, say: arm}
+  - in: {at: 4, turn: 0, tilt: 0}
+    out: {far: 237.67670079332555, angle: 69.2207963244501, say: arm}
+  - in: {at: 5, turn: 45, tilt: 30}
+    out: {far: 236.42547134350815, angle: 72.77029468619783, say: arm}
+  - in: {at: 6, turn: 90, tilt: -45}
+    out: {far: 268.37566692977214, angle: 129.61687922764895, say: ring}
+  - in: {at: 7, turn: -60, tilt: 10}
+    out: {far: 264.5920068709559, angle: 125.76126284190656, say: ring}
+  - in: {at: 8, turn: 10, tilt: 5}
+    out: {far: 266.04061362882175, angle: 125.61897949988311, say: ring}
+  - in: {at: 9, turn: 175, tilt: -85}
+    out: {far: 264.5222132449371, angle: 129.57953674494948, say: ring}

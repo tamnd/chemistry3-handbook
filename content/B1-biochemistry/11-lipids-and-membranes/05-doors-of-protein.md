@@ -67,7 +67,7 @@ $E$ is the voltage of the inside against the outside, and $z$ is the charge of t
 ::: example ex:lip-voltage (Potassium of a cell)
 **What voltage do 100 mmol/L of K⁺ inside and 4 mmol/L outside make at 37 °C, when only K⁺ can pass?** *The concentrations are typical of a mammal's cell and of blood [@bionumbersions2026].*
 
-$$ E = \frac{8.314 \times 310.15}{1 \times 96485} \times \ln \frac{4}{100} = 0.02673 \times (-3.22) = \qty{-0.086}{V} . $$
+$$ E = \frac{\qty{8.314}{} \times \qty{310.15}{}}{1 \times 96485} \times \ln \frac{4}{100} = \qty{0.02673}{} \times (-\qty{3.22}{}) = \qty{-0.086}{V} . $$
 
 That is −86 mV. The sign is right: K⁺ has left, and the inside is negative.
 

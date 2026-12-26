@@ -1,0 +1,14 @@
+key: schulz2025
+type: article
+authors: [Viola Maria Schulz, Claudia Scherr, Stephan Baumgartner, Alexander Tournier]
+title: "A versatile Lepidium sativum bioassay for use in ecotoxicological studies"
+journal: "Scientific Reports"
+volume: 15
+number: 1
+year: 2025
+pages: "32653"
+doi: 10.1038/s41598-025-17215-7
+open: true
+note: "The parts on table salt were read at PubMed Central. Licence CC BY."
+uses:
+  E2/12: "Up to which concentration of table salt cress still comes up."

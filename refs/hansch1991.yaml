@@ -1,0 +1,13 @@
+key: hansch1991
+type: article
+authors: [Corwin Hansch, A. Leo, R. W. Taft]
+title: "A survey of Hammett substituent constants and resonance and field parameters"
+journal: Chemical Reviews
+volume: 91
+year: 1991
+pages: "165-195"
+doi: 10.1021/cr00002a004
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/07: "The large survey of the constants. Only the title."

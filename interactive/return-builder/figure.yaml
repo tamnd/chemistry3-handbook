@@ -1,0 +1,56 @@
+# O3, chapter 11. A model of return: bonds open with 5e-5 per second. Of the pairs, the share home comes back to RX, and of those the share lost
+# has lost its hand. The product forms with 5e-5 (1 - home), and the turning of light fades with 5e-5 (1 - home + home x lost).
+# The start is the example of the chapter: 2e-5 and 5e-5 per second. The still picture is figs/O3/o3-11-road-with-three-stops.py.
+inputs:
+  - key: home
+    label: {en: "Pairs that come home as RX", vi: "Phần cặp ion quay về thành RX"}
+    unit: "%"
+    min: 0
+    max: 90
+    step: 5
+    start: 60
+  - key: lost
+    label: {en: "Of the pairs that come home, those that have lost the hand", vi: "Trong số quay về, phần đã mất tính thuận tay"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 10
+    start: 100
+readout:
+  - key: kp
+    label: {en: "<i>k</i><sub>p</sub>, the product forms", vi: "<i>k</i><sub>p</sub>, sản phẩm tạo thành"}
+    unit: "10⁻⁵ /s"
+    digits: 1
+  - key: kh
+    label: {en: "<i>k</i><sub>h</sub>, the turning of light fades", vi: "<i>k</i><sub>h</sub>, độ quay cực giảm dần"}
+    unit: "10⁻⁵ /s"
+    digits: 1
+  - key: ratio
+    label: {en: "<i>k</i><sub>h</sub> / <i>k</i><sub>p</sub>", vi: "<i>k</i><sub>h</sub> / <i>k</i><sub>p</sub>"}
+    digits: 2
+say:
+  none:
+    en: "No pair comes home. The two curves are one, as without a pair."
+    vi: "Không cặp ion nào quay về. Hai đường trùng nhau, như khi không có cặp ion."
+  hidden:
+    en: "Pairs come home, and each keeps its hand. The two curves are one again: this clue is blind to such a return."
+    vi: "Có cặp ion quay về, và cặp nào cũng giữ nguyên tính thuận tay. Hai đường lại trùng nhau: dấu hiệu này không thấy được kiểu quay về đó."
+  some:
+    en: "The turning of light fades faster than the product forms. That is the first clue to a pair."
+    vi: "Độ quay cực giảm nhanh hơn sản phẩm tạo thành. Đó là dấu hiệu đầu tiên của cặp ion."
+  most:
+    en: "The turning of light fades more than twice as fast as the product forms. More pairs come home without their hand than go on to the product."
+    vi: "Độ quay cực giảm nhanh gấp hơn hai lần sản phẩm tạo thành. Số cặp quay về và mất tính tay nhiều hơn số cặp đi tiếp thành sản phẩm."
+checks:
+  - in: {home: 60, lost: 100}
+    out: {kp: 2.0, kh: 5.0, ratio: 2.5, say: most}
+  - in: {home: 0, lost: 100}
+    out: {kp: 5.0, kh: 5.0, ratio: 1.0, say: none}
+  - in: {home: 60, lost: 0}
+    out: {kp: 2.0, kh: 2.0, ratio: 1.0, say: hidden}
+  - in: {home: 60, lost: 50}
+    out: {kp: 2.0, kh: 3.5, ratio: 1.75, say: some}
+  - in: {home: 90, lost: 100}
+    out: {kp: 0.5, kh: 5.0, ratio: 10.0, say: most}
+  - in: {home: 35, lost: 70}
+    out: {kp: 3.25, kh: 4.475, ratio: 1.376923076923, say: some}

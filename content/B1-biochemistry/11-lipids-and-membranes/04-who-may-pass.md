@@ -84,7 +84,7 @@ Left: an ion with its water at the edge of the sheet, and an oily molecule that 
 
 How large is the price? A simple sum takes the ion as a charged ball with radius $R$ and oil and water as two smooth materials. They weaken the field of a charge by the factors 2 and 78. The energy of the charge $z$ in a material with the factor $\varepsilon$ is $69.5\, z^2/(\varepsilon R)$ in kJ/mol, with $R$ in nanometres. Take the round number $R = 0.2$ nm. The way from water into oil costs
 
-$$ \frac{69.5}{0.2} \left( \frac{1}{2} - \frac{1}{78} \right) \approx \qty{170}{kJ/mol} . $$
+$$ \frac{\qty{69.5}{}}{\qty{0.2}{}} \left( \frac{1}{2} - \frac{1}{78} \right) \approx \qty{170}{kJ/mol} . $$
 
 This is 68 times $RT$, and $\mathrm{e}^{-68}$ is about $10^{-30}$. Our small ball would wait for its first ion for millions of years.
 

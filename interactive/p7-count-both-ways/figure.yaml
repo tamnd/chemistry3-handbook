@@ -3,7 +3,7 @@
 # alpha = 0.5 at 25 °C: into the metal exp(F push / 2RT) times, out of it exp(-F push / 2RT) times. The counts are means, so they can have parts.
 inputs:
   - key: n
-    label: {en: "Crossings each way at rest, fast electrode", vi: "Số lần qua mỗi chiều khi nghỉ, điện cực nhanh"}
+    label: {en: "Crossings each way at rest, fast electrode", vi: "Số lần qua mỗi chiều lúc nghỉ, điện cực nhanh"}
     min: 1
     max: 8
     step: 1
@@ -24,7 +24,7 @@ readout:
 say:
   rest:
     en: "At rest the two counts are equal at each electrode. Both meters show zero, and no meter tells you which electrode is the fast one."
-    vi: "Khi nghỉ, hai số đếm ở mỗi điện cực bằng nhau. Cả hai đồng hồ chỉ số không, và không đồng hồ nào cho biết điện cực nào nhanh."
+    vi: "Lúc nghỉ, hai số đếm ở mỗi điện cực bằng nhau. Cả hai đồng hồ chỉ 0, và không đồng hồ nào cho biết điện cực nào nhanh."
   into:
     en: "The same push on both. More electrons go into the metal than out: an oxidation. The fast electrode gives more current. A pale arrow is a part of a crossing, because the counts are means."
     vi: "Cả hai điện cực bị đẩy như nhau. Số electron vào kim loại nhiều hơn số ra: sự oxi hoá. Điện cực nhanh cho dòng điện lớn hơn. Mũi tên nhạt là một phần của một lần qua, vì các số đếm là số trung bình."

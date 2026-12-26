@@ -258,3 +258,113 @@
   dim: 1
   unit: 1
   home: P3/04-the-one-way-street
+- symbol: r
+  name: reading of a thermometer
+  dim: Θ
+  unit: K
+  home: P3/01-what-a-thermometer-tells
+- symbol: x
+  name: first variable of a function
+  dim: 1
+  unit: 1
+  home: P3/01-what-a-thermometer-tells
+- symbol: y
+  name: second variable of a function
+  dim: 1
+  unit: 1
+  home: P3/01-what-a-thermometer-tells
+- symbol: a
+  name: slope of a function with its first variable
+  dim: 1
+  unit: 1
+  home: P3/01-what-a-thermometer-tells
+- symbol: b
+  name: slope of a function with its second variable
+  dim: 1
+  unit: 1
+  home: P3/01-what-a-thermometer-tells
+- symbol: A
+  name: area of a piston
+  dim: L^2
+  unit: m^2
+  home: P3/02-where-did-the-energy-go
+- symbol: \gamma
+  name: factor of the electrons in the heat capacity of a metal
+  dim: M L^2 T^-2 Θ^-2 N^-1
+  unit: J/(mol K^2)
+  home: P3/05-down-to-zero
+- symbol: \lambda
+  name: length divided by the length without a pull
+  dim: 1
+  unit: 1
+  home: P3/06-two-energies
+- symbol: f
+  name: pull of a piece of rubber
+  dim: M L T^-2
+  unit: N
+  home: P3/06-two-energies
+- symbol: Z
+  name: any quantity that doubles with the system
+  dim: 1
+  unit: 1
+  home: P3/07-what-pushes-matter
+- symbol: \omega
+  name: acentric factor
+  dim: 1
+  unit: 1
+  home: P3/08-gases-that-do-not-behave
+- symbol: i
+  name: index of a substance in a mixture
+  dim: 1
+  unit: 1
+  home: P3/08-gases-that-do-not-behave
+- symbol: K_\mathrm{b}
+  name: rise of the boiling point for one mole in a kilogram of solvent
+  dim: Θ M N^-1
+  unit: K kg/mol
+  home: P3/11-salt-on-the-road
+- symbol: \nu
+  name: number of ions from one unit of a salt
+  dim: 1
+  unit: 1
+  home: P3/11-salt-on-the-road
+- symbol: r
+  name: rate at which a thermometer changes its reading
+  dim: Θ T^-1
+  unit: K/s
+  home: P3/03-the-heat-tables
+- symbol: Z
+  name: growth of the volume in boiling divided by the volume of an ideal gas
+  dim: 1
+  unit: 1
+  home: P3/09-ice-water-steam
+- symbol: r
+  name: radius of a drop
+  dim: L
+  unit: m
+  home: P3/07-what-pushes-matter
+- symbol: r
+  name: distance between two molecules
+  dim: L
+  unit: m
+  home: P3/08-gases-that-do-not-behave
+- symbol: r
+  name: moles of water in one kilogram
+  dim: 1
+  unit: 1
+  home: P3/10-the-mixing-problem
+- symbol: r
+  name: share of the water that is taken out
+  dim: 1
+  unit: 1
+  home: P3/11-salt-on-the-road
+- symbol: r
+  name: pressure of water vapour divided by the pressure of hydrogen
+  dim: 1
+  unit: 1
+  home: P3/12-the-balance-point
+- symbol: r
+  name: ratio of two concentrations
+  dim: 1
+  unit: 1
+  home: P3/14-one-reaction-pulls-another

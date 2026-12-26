@@ -9,3 +9,4 @@ open: true
 note: "Rates of two substitutions in several solvents, and the rules of Hughes and Ingold. The papers behind the tables were not opened."
 uses:
   P4/12: "Two tables of rates in several solvents, and the three kinds of step."
+  O3/11: "The rule of Hughes and Ingold for the kinds of step."

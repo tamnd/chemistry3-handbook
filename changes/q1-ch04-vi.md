@@ -1,4 +1,0 @@
-- Added: Q1 Chapter 4, "Molecules that Vibrate and Turn", in Vietnamese, with its 38 figures.
-- Changed: Q1 Chapter 4, displayed equations write their numbers with `\qty`. The values are the same.
-- Fixed: the moving figures "climb-the-ladder", "swap-the-isotope", "turn-the-ball" and "warm-the-molecules" use the Vietnamese words of the chapter.
-- Fixed: five figures of Q1 Chapter 4 write the thousands on their axes in the form that each language needs.

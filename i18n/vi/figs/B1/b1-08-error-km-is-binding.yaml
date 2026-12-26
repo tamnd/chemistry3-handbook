@@ -1,0 +1,6 @@
+"substrate in mmol/L": "cơ chất, mmol/L"
+"enzyme 1": "enzyme 1"
+"enzyme 2": "enzyme 2"
+"rate, in percent of the highest": "tốc độ, phần trăm của mức cao nhất"
+"full pockets, if it only held": "túi đầy, nếu nó chỉ giữ"
+"Two graphs against the substrate from 0 to 0.5 millimoles per litre. Left, the rates of enzyme 1 and enzyme 2 lie on one curve. Right, the share of pockets that would be full by holding only: enzyme 2 is nearly full at once, enzyme 1 fills slowly.": "Hai đồ thị theo cơ chất từ 0 đến 0,5 milimol trên lít. Bên trái, tốc độ của enzyme 1 và enzyme 2 nằm trên cùng một đường cong. Bên phải là phần số túi sẽ đầy nếu chỉ có việc giữ: enzyme 2 gần như đầy ngay, enzyme 1 đầy dần."

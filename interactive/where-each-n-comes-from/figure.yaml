@@ -1,0 +1,51 @@
+# B2, chapter 9. The two nitrogen atoms of urea on their ways. The still picture is figs/B2/b2-09-the-first-circle.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: nitrogen
+    label: {en: "New N atoms on the end of ornithine", vi: "Số N mới ở phần cuối của ornithine"}
+    digits: 0
+  - key: carbon
+    label: {en: "New C atoms on the end of ornithine", vi: "Số C mới ở phần cuối của ornithine"}
+    digits: 0
+  - key: paid
+    label: {en: "Phosphate bonds paid so far", vi: "Số liên kết phosphate đã trả"}
+    digits: 0
+say:
+  start:
+    en: "Ornithine is at the start. Only the end of the molecule is drawn, and R is the rest."
+    vi: "Ornithine ở điểm bắt đầu. Chỉ phần cuối của phân tử được vẽ, và R là phần còn lại."
+  parcel:
+    en: "Free ammonium and hydrogencarbonate make a parcel with one N and one C. Two ATP are paid."
+    vi: "Ammonium tự do và hydrogencarbonate tạo thành một gói có một N và một C. Đã trả hai ATP."
+  over:
+    en: "The parcel is on ornithine, and phosphate has left. This is citrulline. Its first new N came from free ammonium."
+    vi: "Gói đã gắn vào ornithine, và phosphate đã rời đi. Đây là citrulline. N mới thứ nhất đến từ ammonium tự do."
+  second:
+    en: "Aspartate is tied on by its N. One ATP became AMP, and that is two bonds. The second N was never free ammonia."
+    vi: "Aspartate được gắn vào qua N của nó. Một ATP đã thành AMP, tức là hai liên kết. N thứ hai chưa bao giờ là ammonia tự do."
+  tear:
+    en: "The carbon part of aspartate has left as fumarate, and its N has stayed. This is arginine."
+    vi: "Phần carbon của aspartate đã rời đi thành fumarate, còn N của nó ở lại. Đây là arginine."
+  cut:
+    en: "Water has cut the end off. Urea has one N from each road, and ornithine is back."
+    vi: "Nước đã cắt phần cuối. Urea có một N từ mỗi con đường, và ornithine đã trở lại."
+# Counted by hand from the five steps in the text.
+checks:
+  - in: {step: 0}
+    out: {nitrogen: 0.0000000000, carbon: 0.0000000000, paid: 0.0000000000, say: start}
+  - in: {step: 1}
+    out: {nitrogen: 0.0000000000, carbon: 0.0000000000, paid: 2.0000000000, say: parcel}
+  - in: {step: 2}
+    out: {nitrogen: 1.0000000000, carbon: 1.0000000000, paid: 2.0000000000, say: over}
+  - in: {step: 3}
+    out: {nitrogen: 2.0000000000, carbon: 1.0000000000, paid: 4.0000000000, say: second}
+  - in: {step: 4}
+    out: {nitrogen: 2.0000000000, carbon: 1.0000000000, paid: 4.0000000000, say: tear}
+  - in: {step: 5}
+    out: {nitrogen: 0.0000000000, carbon: 0.0000000000, paid: 4.0000000000, say: cut}

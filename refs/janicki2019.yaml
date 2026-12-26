@@ -1,0 +1,15 @@
+key: janicki2019
+type: article
+authors: ["Rafał Janicki", "Anna Mondry"]
+title: "Structural and thermodynamic aspects of hydration of Gd(III) systems"
+journal: "Dalton Transactions"
+volume: "48"
+number: 10
+year: 2019
+pages: "3380-3391"
+doi: "10.1039/c8dt04869j"
+accessed: 2026-12-25
+open: false
+note: "Not read. The places of the atoms are from entry 7049067 of the Crystallography Open Database, which names this paper."
+uses:
+  I2/13: "The ion of gadolinium with its ring and one water, measured at 100 K."
