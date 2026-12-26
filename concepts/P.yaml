@@ -1496,7 +1496,7 @@
   term:
     en: Franck-Condon principle
     vi: nguyên lí Franck-Condon
-  home: P5/08-frozen-nuclei
+  home: P5/08-frozen-nuclei/01-the-slow-and-the-fast
   prerequisites: [born-oppenheimer-approximation, transition-dipole, potential-energy-curve]
 - id: vibrational-progression
   term:
@@ -1504,7 +1504,7 @@
     vi: dãy dao động
   forms:
     en: [vibrational progressions]
-  home: P5/08-frozen-nuclei
+  home: P5/08-frozen-nuclei/02-the-overlap-decides
   prerequisites: [franck-condon-principle]
 - id: oscillator-strength
   term:
