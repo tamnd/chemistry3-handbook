@@ -14,7 +14,7 @@ The chapter on one page: the tray that comes round, the two ways to empty it, th
 - *Alcohol:* CO₂ leaves first, and it comes from C3 and C4. Then ethanal takes the hydride (@sec:fer-gas-leaves, @sec:fer-tray-emptied).
 - *Lactate:* one step, and no gas (@sec:fer-one-step).
 - *From sugar to lactate no H⁺ appears.* It appears when the ATP is used, one for each lactate (@ex:fer-no-proton).
-- *Two ATP against about thirty.* All of them are made before pyruvate or after it, and none in the last step (@sec:fer-what-gives-what).
+- *Two ATP against about thirty.* The two of fermentation are made on the way to pyruvate. The last step, from pyruvate to lactate or to ethanol, makes none (@sec:fer-what-gives-what).
 - *A little oxygen changes much.* With one sugar in ten burned, the need falls from 30 to 12.5 (@sec:fer-a-little-oxygen).
 - *Lactate is a fuel.* It has 94 percent of what the glucose can give, and the heart burns it (@sec:fer-still-in-it, @sec:fer-it-travels).
 
