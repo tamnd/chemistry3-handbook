@@ -98,7 +98,7 @@ Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
 A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
-A3|Instrumental Analysis|undergraduate|3|676|A1,A2||E1|79,80,73
+A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
 A5|Mass Spectrometry|graduate||440|A3|||73,80,9
 A6|X-ray Crystallography and Diffraction|graduate||480|A3,F7|N8|E3|75
@@ -601,6 +601,11 @@ if __name__=="__main__":
                 print()
             print("Sections without a volume at a level, with the reason:\n")
             for (n,l),why in EXCEPTIONS.items(): print(f"- CA {n} {CAS[n]}, {l}: {why}")
+    elif cmd=="budgets":   # the volumes whose budget comes from built drafts, for levels.md
+        import re
+        print("| Volume | Pages | Of these, solutions | Where the number comes from |\n| --- | --- | --- | --- |")
+        for v in vols:
+            if (why:=PAGES_FROM_DRAFTS.get(v["code"])): print(f"| {link(v)} {v['title']} | {v['pages']} | {re.search(r'solutions (\d+)',why)[1]} | {why[0].upper()+why[1:]} |")
     elif cmd=="volumes":
         from collections import Counter
         by={v["code"]:v for v in vols}; ordr=order(vols)
