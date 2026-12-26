@@ -1,5 +1,5 @@
 ---
-title: Wrong ideas about drying
+title: Wrong ideas about drops and gases
 ---
 
 Four ideas get in the way of this chapter. For the last one there is a test with 408 students [@fisher2011]. For the first three we have no count, and we write them down because the numbers of this chapter speak against them.
