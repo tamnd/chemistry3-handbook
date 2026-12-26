@@ -24,9 +24,14 @@
   date: 2026-12-24
 - file: content/F6-history-of-chemistry-to-1945/12-bread-and-war/notes.md
   classes: [chemical-weapons]
-  hash: 1237c874
-  pull: 2249
-  date: 2026-12-24
+  hash: 6bc3b409
+  pull: 2539
+  date: 2026-12-27
+- file: content/F6-history-of-chemistry-to-1945/99-back/03-f6-people.md
+  classes: [chemical-weapons]
+  hash: 20ebc5ef
+  pull: 2539
+  date: 2026-12-27
 - file: data/F6/people/extract/12-bread-and-war.csv
   classes: [chemical-weapons]
   hash: fef5e55d
