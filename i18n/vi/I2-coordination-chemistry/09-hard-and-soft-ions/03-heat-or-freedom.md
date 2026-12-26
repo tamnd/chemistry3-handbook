@@ -108,7 +108,7 @@ Từ fluoride đến iodide, sức đẩy tăng 67,6 kJ/mol. Nhiệt mang về 7
 
 Hai cặp, cặp nào cũng mạnh, một cặp nhờ nhiệt và một cặp nhờ tự do. Nếu chỉ thấy các hằng số ở 25 °C, không ai phân biệt được chúng. Có cách nào nhìn từ bên ngoài mà biết không?
 
-Có, và chỉ cần một cái bếp. Bước toả nhiệt yếu đi trong nước ấm, còn bước thu nhiệt mạnh lên. Nếu nhiệt của bước không đổi từ 0 đến 60 °C, các hằng số thay đổi như sau:
+Có, và chỉ cần làm cho nước ấm lên. Bước toả nhiệt yếu đi trong nước ấm, còn bước thu nhiệt mạnh lên. Nếu nhiệt của bước không đổi từ 0 đến 60 °C, các hằng số thay đổi như sau:
 
 | Cặp | 0 °C | 25 °C | 60 °C |
 | --- | --- | --- | --- |
