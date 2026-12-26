@@ -1,0 +1,41 @@
+# O3, chapter 1. Equal amounts of a dark and a light reactant; a share of the pairs parts and joins by chance: mixed = share / 2, dark = light = 50 - share / 4,
+# all in percent. The still picture is figs/O3/o3-01-twenty-five-fifty-twenty-five.py.
+inputs:
+  - key: share
+    label: {en: "Share of the pairs that part", vi: "Phần các cặp đã rời nhau"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: dark
+    label: {en: "Dark products", vi: "Sản phẩm tối"}
+    unit: "%"
+    digits: 2
+  - key: mixed
+    label: {en: "Mixed products", vi: "Sản phẩm lẫn"}
+    unit: "%"
+    digits: 1
+  - key: light
+    label: {en: "Light products", vi: "Sản phẩm sáng"}
+    unit: "%"
+    digits: 2
+say:
+  together:
+    en: "No pair parts for long enough to meet a stranger. There is no mixed product."
+    vi: "Không cặp nào rời nhau đủ lâu để gặp nửa lạ. Không có sản phẩm lẫn."
+  between:
+    en: "In between. Two stories give these bars: some pairs part, or all part and some find the old partner."
+    vi: "Ở khoảng giữa. Có hai câu chuyện cho các cột này: một phần các cặp rời nhau, hoặc tất cả rời nhau và một số gặp lại nửa cũ."
+  chance:
+    en: "All pairs part, and chance joins them: a quarter, a half, a quarter."
+    vi: "Mọi cặp đều rời nhau và ghép lại ngẫu nhiên: một phần tư, một nửa, một phần tư."
+# By hand: the share 60 gives 30 mixed and 35 on each side, as in the text.
+checks:
+  - in: {share: 0}
+    out: {dark: 50, mixed: 0, light: 50, say: together}
+  - in: {share: 60}
+    out: {dark: 35, mixed: 30, light: 35, say: between}
+  - in: {share: 100}
+    out: {dark: 25, mixed: 50, light: 25, say: chance}

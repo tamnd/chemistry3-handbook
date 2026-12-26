@@ -13,10 +13,10 @@ readout:
     unit: "%"
     digits: 1
   - key: acts
-    label: {en: "Acts in this time (24 without any waiting)", vi: "Số lần phản ứng trong thời gian này (24 nếu không phải chờ)"}
+    label: {en: "Acts in this time (24 without any waiting)", vi: "Số lượt trong thời gian này (24 nếu không phải chờ)"}
     digits: 1
   - key: wait
-    label: {en: "Length of one gap, in acts", vi: "Độ dài một khoảng chờ, tính theo số lần phản ứng"}
+    label: {en: "Length of one gap, in acts", vi: "Độ dài một khoảng chờ, tính theo số lượt"}
     digits: 2
 say:
   low:
