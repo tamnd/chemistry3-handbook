@@ -1,0 +1,13 @@
+key: hammett1935
+type: article
+authors: [Louis P. Hammett]
+title: "Some relations between reaction rates and equilibrium constants"
+journal: Chemical Reviews
+volume: 17
+year: 1935
+pages: "125-136"
+doi: 10.1021/cr60056a010
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/07: "For the history note: one of the two papers to which the equation is usually dated. Only the title."

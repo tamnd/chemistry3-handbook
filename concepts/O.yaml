@@ -835,7 +835,7 @@
     vi: quan hệ tuyến tính năng lượng tự do
   forms:
     en: [linear free-energy relations]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [gibbs-energy, rate-constant]
 - id: hammett-equation
   term:
@@ -843,7 +843,7 @@
     vi: phương trình Hammett
   forms:
     en: ["Hammett's equation"]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [linear-free-energy-relation]
 - id: substituent-constant
   term:
@@ -851,7 +851,7 @@
     vi: hằng số nhóm thế
   forms:
     en: [substituent constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/01-acids-as-a-ruler
   prerequisites: [hammett-equation, acid-constant]
 - id: reaction-constant
   term:
@@ -859,7 +859,7 @@
     vi: hằng số phản ứng
   forms:
     en: [reaction constants]
-  home: O3/07-the-hammett-equation
+  home: O3/07-the-hammett-equation/02-the-same-ruler-for-rates
   prerequisites: [hammett-equation]
 - id: primary-isotope-effect
   term:
