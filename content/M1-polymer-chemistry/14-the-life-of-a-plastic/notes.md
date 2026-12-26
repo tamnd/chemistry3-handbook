@@ -14,7 +14,7 @@ For a long time the makers of plastic asked only how to make chains, and how to 
 - *Cuts and joints.* Radicals in polyethylene do not only cut chains. Two of them can join, and then the plastic gets links. Which of the two wins depends on the plastic and on the oxygen. We left it out.
 - *Not only by chance.* They come more often at the surface, in the loose parts between the crystals, and at links that are weaker than others. For a whole peg the number $q$ is a mean over a ruined skin and a good inside.
 - *The numbers of the world.* The study of 2017 ends in 2015. For later years we used an open table that goes back to a report of 2022, and we did not open that report. We do not know why the two shares of recycling differ so much, and the text says so.
-- *The small samples of the lab.* The paper sent about one kilogram through a small machine. A plant has other screws, dries better and mixes in new plastic. Do not carry the numbers over to your bottle.
+- *The small samples of the lab.* The paper used a laboratory machine with screws 16 millimetres wide [@strakova2026]. A plant has other machines and often mixes in new plastic. Do not carry the numbers over to your bottle.
 - *A place where the paper disagrees with itself.* The lab shows it. The dispersity in one graph of the paper is also not the quotient of the two averages in another one. We used only the averages.
 
 ## Where it is used today
