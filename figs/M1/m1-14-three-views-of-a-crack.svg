@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-14-three-views-of-a-crack from figs/M1/m1-14-three-views-of-a-crack.py, function three_views; fig:lif-three-views -->
-<metadata id="m3-figure">{"name": "m1-14-three-views-of-a-crack", "source": "figs/M1/m1-14-three-views-of-a-crack.py", "function": "three_views", "labels": ["fig:lif-three-views"], "sha256": "5fd19e3906edef424197602e95d2387fed2543ee59593ed0ef9d7ab1487ab5ff", "kind": "three-views", "alt": "Three panels. What you see: a pale surface with a dark crack line. What the particles do: wavy chains cross the gap in the inside, and at the crack they end on both sides. How we write it: a zigzag chain with one bond cut in two."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-three-views-of-a-crack", "source": "figs/M1/m1-14-three-views-of-a-crack.py", "function": "three_views", "labels": ["fig:lif-three-views"], "sha256": "d0379a478cc1bbf983ce720f8c81e793f89c9e0cf908bb81a1efd64b5933ac95", "kind": "three-views", "alt": "Three panels. What you see: a pale surface with a dark crack line. What the particles do: wavy chains cross the gap in the inside, and at the crack they end on both sides. How we write it: a zigzag chain with one bond cut in two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

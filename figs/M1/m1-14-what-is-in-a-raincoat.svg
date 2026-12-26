@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.55pt" height="176.47pt" viewBox="0 0 368.55 176.47">
 <!-- figure m1-14-what-is-in-a-raincoat from figs/M1/m1-14-what-is-in-a-raincoat.py, function raincoat; fig:lif-raincoat -->
-<metadata id="m3-figure">{"name": "m1-14-what-is-in-a-raincoat", "source": "figs/M1/m1-14-what-is-in-a-raincoat.py", "function": "raincoat", "labels": ["fig:lif-raincoat"], "sha256": "dd7845fb3ffacca21a0846f4008c02eec286aa4a397657545a74e17aa14cf373", "kind": "drawing", "alt": "Table with bars. Chain of PVC: long bar, holds the sleeve together. Plasticizer: a bar of about half that length, makes it bend, without it the sleeve gets stiff and cracks. Stabilizer: a thin bar, stops radicals and acid, without it the chains are cut. Colour: a thin bar, gives the colour, without it the sleeve is pale."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-what-is-in-a-raincoat", "source": "figs/M1/m1-14-what-is-in-a-raincoat.py", "function": "raincoat", "labels": ["fig:lif-raincoat"], "sha256": "0122986ce826d5d998424d48e78dd8a6124157bf7119ae48e380b9bc08fbea16", "kind": "drawing", "alt": "Table with bars. Chain of PVC: long bar, holds the sleeve together. Plasticizer: a bar of about half that length, makes it bend, without it the sleeve gets stiff and cracks. Stabilizer: a thin bar, stops radicals and acid, without it the chains are cut. Colour: a thin bar, gives the colour, without it the sleeve is pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

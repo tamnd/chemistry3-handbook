@@ -25,10 +25,9 @@ def three_views(c):
             worm(c, 4.85, 8.6, y, seed=j + 3)
         else:
             gap = 0.1 + 0.1 * (j - 1)
-            worm(c, 4.85, 6.75 - gap, y, seed=j + 3)
-            worm(c, 6.75 + gap, 8.6, y, seed=j + 30)
-            for x in (6.75 - gap, 6.75 + gap):
-                dot(c, (x, y), colour=WRONG, r=0.05)
+            ends = worm(c, 4.85, 6.75 - gap, y, seed=j + 3)[-1], worm(c, 6.75 + gap, 8.6, y, seed=j + 30)[0]
+            for p in ends:
+                dot(c, p, colour=WRONG, r=0.05)
     pts = [(9.55 + 0.42 * j, 2.75 + (0.24 if j % 2 else 0)) for j in range(9)]
     c.path(pts[:5], color="ink", width=1.3)
     c.path([(a + 0.1, b) for a, b in pts[5:]], color="ink", width=1.3)

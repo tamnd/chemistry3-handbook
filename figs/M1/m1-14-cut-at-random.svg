@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.5pt" viewBox="0 0 378.1 194.5">
 <!-- figure m1-14-cut-at-random from figs/M1/m1-14-cut-at-random.py, function ten_chains; fig:lif-cut-at-random -->
-<metadata id="m3-figure">{"name": "m1-14-cut-at-random", "source": "figs/M1/m1-14-cut-at-random.py", "function": "ten_chains", "labels": ["fig:lif-cut-at-random"], "sha256": "987b74d16ec7f660fb887be525e88a9dc401055529c98851986e1043b01e04eb", "kind": "particles", "alt": "Ten rows of forty beads. Ten cuts lie at random places. Four rows are whole, three rows have one cut, two rows have two cuts and one row has three."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-cut-at-random", "source": "figs/M1/m1-14-cut-at-random.py", "function": "ten_chains", "labels": ["fig:lif-cut-at-random"], "sha256": "95cd17404b1323ea51943c96367d931ec28efb1fac85ded62c0ba4ae475dc3a2", "kind": "particles", "alt": "Ten rows of forty beads. Ten cuts lie at random places. Four rows are whole, three rows have one cut, two rows have two cuts and one row has three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

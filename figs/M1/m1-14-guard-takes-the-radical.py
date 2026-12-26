@@ -1,6 +1,6 @@
 """M1, Chapter 14: a phenol gives a hydrogen atom to a peroxide radical."""
 
-from _m1_14 import page, scheme, way, words
+from _m1_14 import lines, page, scheme, way, words
 
 from chb.figlib import FULL, figure
 
@@ -15,9 +15,9 @@ H = 3.0
 def guard(c):
     page(c, FULL, H)
     name = "peroxyl-radical-and-hindered-phenol"
-    d, at = scheme(c, name, 1, 0.45, 4.0, bond=0.72, rest=(1,), glow=(3,))
+    d, at = scheme(c, name, 1, 0.3, 4.0, bond=0.7, rest=(1,), glow=(3,))
     x = way(c, d.box[2] + 0.2, 4.0, 0.8)
-    e, to = scheme(c, name, 2, x + 0.35, 4.0, bond=0.72, rest=(1,), glow=(5,))
-    words(c, (d.box[0] + d.box[2]) / 2, 0.95, "a peroxide radical on a chain meets the guard")
-    words(c, (e.box[0] + e.box[2]) / 2, 0.95, "the guard is a tame radical now")
+    e, to = scheme(c, name, 2, x + 0.25, 4.0, bond=0.7, rest=(1,), glow=(5,))
+    lines(c, (d.box[0] + d.box[2]) / 2, 1.15, ("a peroxide radical", "meets the guard"))
+    lines(c, (e.box[0] + e.box[2]) / 2, 1.15, ("the guard is", "a tame radical now"))
     words(c, 6.73, 0.3, "the wave: here the chain goes on", "mutedtext")

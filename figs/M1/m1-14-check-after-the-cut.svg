@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-14-check-after-the-cut from figs/M1/m1-14-check-after-the-cut.py, function three_samples; fig:lif-check-after -->
-<metadata id="m3-figure">{"name": "m1-14-check-after-the-cut", "source": "figs/M1/m1-14-check-after-the-cut.py", "function": "three_samples", "labels": ["fig:lif-check-after"], "sha256": "27e29421a0f3524c99cfd791b25c0681c968d7ac17fae80b8a7d27f06b55d0a7", "kind": "graph", "alt": "Three panels with a logarithmic axis of the molar mass, each with the same grey hill. P: the right slope of the hill is gone and the middle is higher, the left side is as before. Q: the hill has the same shape and lies farther left. R: the hill is a bit lower and stands at the same place."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-check-after-the-cut", "source": "figs/M1/m1-14-check-after-the-cut.py", "function": "three_samples", "labels": ["fig:lif-check-after"], "sha256": "7c8c32462b3d3a8422d5017b2c75da5ab72b980e6005082afc565a57b5defbf3", "kind": "graph", "alt": "Three panels with a logarithmic axis of the molar mass, each with the same grey hill. P: the right slope of the hill is gone and the middle is higher, the left side is as before. Q: the hill has the same shape and lies farther left. R: the hill is a bit lower and stands at the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

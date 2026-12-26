@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-14-one-cut-per-chain from figs/M1/m1-14-one-cut-per-chain.py, function averages; fig:lif-one-cut-per-chain -->
-<metadata id="m3-figure">{"name": "m1-14-one-cut-per-chain", "source": "figs/M1/m1-14-one-cut-per-chain.py", "function": "averages", "labels": ["fig:lif-one-cut-per-chain"], "sha256": "0083c393fc655aa73efc91fdef3ef5c9571145f61a411c5f650c52576601eb62", "kind": "graph", "alt": "Two graphs against the cuts for each chain from 0 to 10. Left: the number average falls from 100 to 9 percent, the same for all samples; the mass averages of the samples with Đ 1, 2 and 3 fall too. Right: Đ starts at 1, 2 and 3 and comes near 2 for all three."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-one-cut-per-chain", "source": "figs/M1/m1-14-one-cut-per-chain.py", "function": "averages", "labels": ["fig:lif-one-cut-per-chain"], "sha256": "622adc42ec4f0af7f109dcf6a22ea4c5c530f4addce8f1c2079a02c5bc6ddf96", "kind": "graph", "alt": "Two graphs against the cuts for each chain from 0 to 10. Left: the number average falls from 100 to 9 percent, the same for all samples; the mass averages of the samples with Đ 1, 2 and 3 fall too. Right: Đ starts at 1, 2 and 3 and comes near 2 for all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -430,15 +430,15 @@
 <use xlink:href="#glyph-1-11" x="345.617" y="47.14"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="329.467" y="185.464"/>
-<use xlink:href="#glyph-1-5" x="333.294" y="185.464"/>
-<use xlink:href="#glyph-1-25" x="337.801" y="185.464"/>
-<use xlink:href="#glyph-1-26" x="344.865" y="185.464"/>
-<use xlink:href="#glyph-1-1" x="349.506" y="185.464"/>
-<use xlink:href="#glyph-1-2" x="354.254" y="185.464"/>
-<use xlink:href="#glyph-1-7" x="357.08" y="185.464"/>
+<use xlink:href="#glyph-1-0" x="329.467" y="24.072"/>
+<use xlink:href="#glyph-1-5" x="333.294" y="24.072"/>
+<use xlink:href="#glyph-1-25" x="337.801" y="24.072"/>
+<use xlink:href="#glyph-1-26" x="344.865" y="24.072"/>
+<use xlink:href="#glyph-1-1" x="349.506" y="24.072"/>
+<use xlink:href="#glyph-1-2" x="354.254" y="24.072"/>
+<use xlink:href="#glyph-1-7" x="357.08" y="24.072"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-27" x="361.14" y="185.464"/>
+<use xlink:href="#glyph-1-27" x="361.14" y="24.072"/>
 </g>
 </svg>

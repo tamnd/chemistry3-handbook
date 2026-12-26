@@ -16,6 +16,7 @@ For a long time the makers of plastic asked only how to make chains, and how to 
 - *The numbers of the world.* The study of 2017 ends in 2015. For later years we used an open table that goes back to a report of 2022, and we did not open that report. We do not know why the two shares of recycling differ so much, and the text says so.
 - *The small samples of the lab.* The paper used a laboratory machine with screws 16 millimetres wide [@strakova2026]. A plant has other machines and often mixes in new plastic. Do not carry the numbers over to your bottle.
 - *A place where the paper disagrees with itself.* The lab shows it. The dispersity in one graph of the paper is also not the quotient of the two averages in another one. We used only the averages.
+- *Without a source.* The 200 J for melting a gram of polyethylene, the slower attack of water on an amide, the brown specks of PVC in PET, and the shares and helpers of single things (hose, chair, pipe, brick, coat) are rounded general knowledge.
 
 ## Where it is used today
 

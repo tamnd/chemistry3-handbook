@@ -39,7 +39,7 @@ Here $q = 1305 \times 0.001 = 1.305$, and $M_\mathrm{n}' = 18310/2.305 = \qty{79
 *Look back.* Take a sample with chains ten times shorter. The same share of broken bonds gives $q = 0.13$, and the average falls by 12 percent only. Long chains suffer more, because they have more places where they can break.
 :::
 
-::: figure fig:lif-cut-at-random {fig=m1-14-cut-at-random width=1}
+::: figure fig:lif-cut-at-random {fig=m1-14-cut-at-random interactive=cut-at-random width=1}
 Ten chains of 40 beads. Chance chooses the places of the cuts. On the screen you choose how many cuts there are. Printed: ten cuts, that is $q = 1$ in the mean, but not one for each chain.
 :::
 
@@ -62,7 +62,7 @@ $$ M_\mathrm{w}' = 2\,M_\mathrm{n}\; \frac{\mathrm{e}^{-q} - 1 + q}{q^2} . $$ {#
 
 @fig:lif-one-cut-per-chain shows this case and two others.
 
-::: figure fig:lif-one-cut-per-chain {fig=m1-14-one-cut-per-chain width=1}
+::: figure fig:lif-one-cut-per-chain {fig=m1-14-one-cut-per-chain interactive=one-cut-per-chain width=1}
 Both averages and Đ against the cuts for each chain, for samples that begin with Đ = 1, 2 and 3. On the screen you move the cuts from 0 to 10. Computed.
 :::
 

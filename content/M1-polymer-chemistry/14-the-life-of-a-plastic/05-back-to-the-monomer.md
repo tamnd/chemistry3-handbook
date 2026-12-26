@@ -22,7 +22,7 @@ The first way costs the least. It keeps nearly all the work that somebody once p
 
 ## Who can go back? {#sec:lif-who-can}
 
-The second way sounds like the best of all. Why does not each plastic take it? Because "take it apart to its monomers" is a question to the *chemistry*, and four plastics give four answers.
+The second way sounds like the best of all. Why does not each plastic take it? Because "take it apart to its monomers" is a question to the *chemistry*, and five plastics give five answers.
 
 ::: figure fig:lif-who {fig=m1-14-who-can-go-back width=1}
 Five plastics, the way back to the monomer, what drives it, and what stands against it.

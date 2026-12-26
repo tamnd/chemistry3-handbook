@@ -26,4 +26,4 @@ def averages(c):
     words(c, *f(3.4, 1.4), "black: $M_\\mathrm{n}$", "ink", "right")
     words(c, *g(3.2, 2.75), "one cut for each chain", "mutedtext", "right")
     c.segment(g(3.1, 2.75), g(1.1, 2.75), color="muted", width=0.7)
-    says(c, 13.2, 0.3, "computed")
+    says(c, 13.2, 6.27, "computed")

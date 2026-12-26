@@ -12,8 +12,8 @@ H = 3.2
              "one piece ends with COOH and the other one with HO. Below the same for polylactide.")
 def water(c):
     page(c, FULL, H)
-    for y, name, left, right in ((5.95, "PET", ("P", "CO", "O", "C", "C"), None), (2.35, "polylactide", ("CM", "CO", "O", "CM", "CO"), None)):
-        words(c, 0.2, y + 1.55, name, "ink", "right")
+    for y, name, left, right in ((5.95, "PET", ("P", "CO", "O", "C", "C"), None), (2.05, "polylactide", ("CM", "CO", "O", "CM", "CO"), None)):
+        words(c, 0.2, y + (1.55 if name == "PET" else 1.9), name, "ink", "right")
         up = name == "PET"
         cut = 1
         d, at = piece(c, left, 0.75, y, bond=0.62, up=up)
@@ -32,4 +32,4 @@ def water(c):
         n = len(left) - cut - 2
         g, tq = piece(c, left[cut + 2:], e.box[2] + 0.95, y, bond=0.62, up=True, ends=("OH", ""))
         dots(c, tq(n), 1)
-    words(c, 9.9, 0.3, "an acid end and an alcohol end", "mutedtext")
+    words(c, 9.9, 0.25, "an acid end and an alcohol end", "mutedtext")

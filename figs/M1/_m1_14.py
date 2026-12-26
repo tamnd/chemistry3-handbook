@@ -14,6 +14,7 @@ import numpy as np
 from _m1 import CAP, CRYSTAL, GREY, LOOSE, ONE, RADICAL, RIGHT, STRUT, THREE, TWO, WRONG, bead, box, cross, hook, link, page, says, tint, walk
 from _m1_04 import dots, piece
 from _m1_07 import arrow, dot, graph, lines, panel, scheme, sheet, wave, way, words
+from _m1_numbers import CEILING
 
 from chb.figlib import BACK, MARK
 from chb.figlib.tikz import FILL
@@ -63,7 +64,7 @@ def pieces(cuts):
 @functools.cache
 def peg(q, seed=14, many=40000, units=1426):
     """The averages in g/mol of 40,000 chains of polypropylene whose lengths follow the curve of Flory, with 1426 units in the mean, after q cuts for
-    each chain at random bonds of the backbone. The summers of the problem are q = 0, 0.12 and 2.1: this is our choice and no measurement."""
+    each chain at random bonds of the backbone. The summers of the problem are q = 0, 0.13 and 2.09: this is our choice and no measurement."""
     dice = random.Random(seed)
     chains = [max(1, int(dice.expovariate(1 / units)) + 1) for _ in range(many)]
     out, rate = [], q / (2 * units)
@@ -80,7 +81,7 @@ def peg(q, seed=14, many=40000, units=1426):
     return sum(m) / len(m), sum(v * v for v in m) / sum(m)
 
 
-SUMMERS = ((0, "new"), (0.12, "one summer"), (2.1, "two summers"))
+SUMMERS = ((0, "new"), (0.13, "one summer"), (2.09, "two summers"))
 
 
 # ------------------------------------------------------------------------------------------ the data
@@ -165,6 +166,6 @@ def scissors(c, x, y, size=0.3, colour=WRONG):
         c.segment((x + s - 0.18 * size, y - size), (x + s + 0.18 * size, y + size), color=colour, width=1.3, layer=MARK)
 
 
-__all__ = ["BACK", "BEADS", "CAP", "CHAINS", "CRYSTAL", "FILL", "GREY", "LIVES", "LOOSE", "MARK", "ONE", "RADICAL", "RIGHT", "STRUT", "SUMMERS", "THREE", "TWO", "USES",
+__all__ = ["BACK", "BEADS", "CAP", "CEILING", "CHAINS", "CRYSTAL", "FILL", "GREY", "LIVES", "LOOSE", "MARK", "ONE", "RADICAL", "RIGHT", "STRUT", "SUMMERS", "THREE", "TWO", "USES",
            "WORLD", "WRONG", "YEARS", "after", "arrow", "bar", "bead", "beads", "box", "cross", "dot", "dots", "graph", "hill", "hook", "lines", "link", "lots", "page", "panel",
            "peg", "piece", "pieces", "ring", "rounds", "says", "scheme", "scissors", "sheet", "stream", "tangle", "tint", "walk", "wave", "way", "words", "worm"]

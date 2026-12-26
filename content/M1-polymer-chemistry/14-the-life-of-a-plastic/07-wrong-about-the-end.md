@@ -21,7 +21,7 @@ Struck out: a bag that turns into nothing. Right: a bag that turns into pieces, 
 ::: misconception mis:lif-recycled-is-new (Recycled means as good as new)
 *"PET is PET. A bottle can become a bottle for ever."*
 
-By melting it becomes a plastic with the same formula and shorter chains. After four rounds in one laboratory half of the length was gone (@sec:lif-screw, @lab:lif-four-rounds, @fig:lif-error-new). It can be mended, or one opens the chain and makes it again. Both cost something, and neither happens by itself.
+By melting it becomes a plastic with the same formula and shorter chains. After four rounds in one laboratory nearly half of the length was gone (@sec:lif-screw, @lab:lif-four-rounds, @fig:lif-error-new). It can be mended, or one opens the chain and makes it again. Both cost something, and neither happens by itself.
 
 *Better:* ask how long the chains are, and not only what they are made of.
 :::

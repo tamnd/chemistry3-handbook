@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-14-curves-after-cuts from figs/M1/m1-14-curves-after-cuts.py, function curves; fig:lif-curves-after-cuts -->
-<metadata id="m3-figure">{"name": "m1-14-curves-after-cuts", "source": "figs/M1/m1-14-curves-after-cuts.py", "function": "curves", "labels": ["fig:lif-curves-after-cuts"], "sha256": "e2a37b8a7116aa5ca978a05d46abadb51c057311d779316f5311b2ab54b1d4c7", "kind": "graph", "alt": "Four hills of the same shape on a logarithmic axis of the molar mass, in units of the first number average. The hill without cuts has its top at 2, after one cut at 1, after three cuts at one half, after ten cuts near 0.18."}</metadata>
+<metadata id="m3-figure">{"name": "m1-14-curves-after-cuts", "source": "figs/M1/m1-14-curves-after-cuts.py", "function": "curves", "labels": ["fig:lif-curves-after-cuts"], "sha256": "33e0ccda6355ee3a4582eb408089e8c4ca4af13858f5a941ddc2fba66d8ed8d4", "kind": "graph", "alt": "Four hills of the same shape on a logarithmic axis of the molar mass, in units of the first number average. The hill without cuts has its top at 2, after one cut at 1, after three cuts at one half, after ten cuts near 0.18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

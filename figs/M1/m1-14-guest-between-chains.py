@@ -15,7 +15,6 @@ H = 2.5
              "left, and some circles are outside with arrows.")
 def guests(c):
     page(c, FULL, H)
-    places = [(0.35 + 0.42 * k, -0.02) for k in range(9)]
     for k, t in enumerate(("stiff", "soft", "stiff again, years later")):
         x = 0.2 + 4.45 * k
         panel(c, x, 0.75, x + 4.15, 5.3, k=0.97)
