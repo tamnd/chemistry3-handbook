@@ -1,0 +1,20 @@
+# The proton goes to the end of the chain. Then a hydrogen atom moves with its pair to the poor carbon atom next door, and a better
+# cation is left. The bromide ion comes to it.
+id: 3-methylbut-1-ene-and-hydrogen-bromide
+name: 3-methylbut-1-ene and hydrogen bromide, with a move
+states:
+  - smiles: "[CH3:1][C:2]([H:9])([CH3:3])[CH:4]=[CH2:5].[H:6][Br:7]"
+    xy: {1: [-1, 0], 2: [0, 0], 9: [0, 1], 3: [0, -1], 4: [1, 0], 5: [1.866, -0.5], 6: [2.0, 0.75], 7: [3.0, 0.75]}
+    arrows:
+      - {from: 4-5, to: 5-6}
+      - {from: 6-7, to: 7}
+  - smiles: "[CH3:1][C:2]([H:9])([CH3:3])[CH+:4][CH2:5][H:6].[Br-:7]"
+    xy: {1: [-1, 0], 2: [0, 0], 9: [0, 1], 3: [0, -1], 4: [1, 0], 5: [1.866, -0.5], 6: [2.732, 0], 7: [2.4, 1.4]}
+    arrows:
+      - {from: 2-9, to: 4-9}
+  - smiles: "[CH3:1][C+:2]([CH3:3])[CH:4]([H:9])[CH2:5][H:6].[Br-:7]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 3: [-0.5, -0.866], 4: [1, 0], 9: [1, 1], 5: [1.866, -0.5], 6: [2.732, 0], 7: [0.2, 2.0]}
+    arrows:
+      - {from: 7, to: 2-7}
+  - smiles: "[CH3:1][C:2]([Br:7])([CH3:3])[CH:4]([H:9])[CH2:5][H:6]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, -1], 7: [0, 1], 4: [1, 0], 9: [1, 1], 5: [1.866, -0.5], 6: [2.732, 0]}

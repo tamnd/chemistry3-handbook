@@ -14,7 +14,7 @@ The highest full level and the lowest empty level for rows of two, three, four a
 
 You can think of a string. A long string has a low note, and the next note above it is close. An electron in a long row has more room, and its levels lie closer together. This is a picture and not a proof. The levels come out of an equation in Volume Q1.
 
-The wavelengths are measured: 217 nm for buta-1,3-diene, 258 nm for hexa-1,3,5-triene and 290 nm for octa-1,3,5,7-tetraene [@mcmurry2023i]. All three are in the ultraviolet, so all three substances are colourless to us. In energy these are 551, 464 and 413 kJ for each mole of photons. The eye begins to see at about 400 nm, and that is 299 kJ/mol.
+The wavelengths are measured: 217 nm for buta-1,3-diene and 258 nm for hexa-1,3,5-triene [@libretextsuv2026], and 304 nm for octa-1,3,5,7-tetraene [@wikipediaconjugated2026]. The second source has 252 nm for the triene, so take these numbers as good to some nanometres. All three are in the ultraviolet, so all three substances are colourless to us. In energy these are 551, 464 and 394 kJ for each mole of photons. The eye begins to see at about 400 nm, and that is 299 kJ/mol.
 
 How long must the row be? @fig:cjg-gap has more points. The four in the middle are chains with a methyl group at each end, with four to seven double bonds [@christensen2008].
 

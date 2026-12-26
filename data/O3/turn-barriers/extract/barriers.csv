@@ -1,0 +1,7 @@
+molecule,pairs_in_line,barrier_kJ_mol,barrier_per_cm,source_on_the_page
+methanol,1,4.46,373,"1984Her/Mes:42 E Herbst, JK Messer, FC DeLucia ""A new Analysis and Additional Measurements of the millimeter and Submillimeter Spectrum of Methanol"" J. Mol. Spect. 108, 42-57, 1984 V3=373.08395, V6=-0.80 cm -1"
+methylamine,2,8.27,691,the page names none
+ethane,3,12.25,1024,"Gurvich Gurvich, L.V.; Veyts, I. V.; Alcock, C. B., Thermodynamic Properties of Individual Substances, Fouth Edition, Hemisphere Pub. Co., New York, 1989 V3=1024 cm -1"
+1-1-1-trifluoroethane,3,13.60,1137,the page names none
+hexafluoroethane,3,16.57,1385,"JANAF Chase, M.W., Jr.; Davies, C.A.; Downey, J.R., Jr.; Frurip, D.J.; McDonald, R.A.; Syverud, A.N., JANAF Thermochemical Tables (Third Edition), J. Phys. Chem. Ref. Data,Suppl. 1, 1985, 14, 1. V3=16.6 +- 3 kJ mol -1 , Ired = 7.32E-39 gm cm 2"
+1-1-1-trichloroethane,3,23.01,1924,"1971Dur/Cra:479 JR Durig, SM Craven, KK Lau, J Bragin ""LOW-FREQUENCY VIBRATIONS OF MOLECULAR SOLIDS .10. CH3CCL3, CD3CCL3, CH3CCL2H, AND CH3CF3"" J. Chem. Phys. 54(2) 479, 1971 V3=1923.7 cm -1 from solid"

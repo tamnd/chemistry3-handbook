@@ -1,0 +1,14 @@
+key: gillham1994
+type: article
+authors: [Robert W. Gillham, Stephanie F. O'Hannesin]
+title: "Enhanced Degradation of Halogenated Aliphatics by Zero-Valent Iron"
+journal: "Ground Water"
+volume: 32
+number: 6
+year: 1994
+pages: "958-967"
+doi: 10.1111/j.1745-6584.1994.tb00935.x
+open: false
+note: "Only the abstract was read. Its half-lives were read one by one in Table 2-1 of gavaskar2000."
+uses:
+  E2/12: "Fourteen solvents on iron: which fall apart, how fast, and that iron gives the electrons."
