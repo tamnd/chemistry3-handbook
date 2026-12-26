@@ -1,0 +1,12 @@
+key: phreeqcsit2026
+type: dataset
+authors: [D. L. Parkhurst, C. A. J. Appelo]
+title: "sit.dat, a database of the program PHREEQC, version 3"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://github.com/usgs-coupled/phreeqc3
+accessed: 2026-12-25
+open: true
+note: "Constants of complexes in water at an ionic strength of 0, taken from the ThermoChimie table, as the file stood on 25 December 2026. Most lines name the older source of the number."
+uses:
+  I2/11: "Acids with two arms on calcium, magnesium and nickel, and a third set of constants for ammonia and en."

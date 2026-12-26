@@ -1,0 +1,11 @@
+key: epawastefacts2026
+type: web
+title: "National Overview: Facts and Figures on Materials, Wastes and Recycling"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: "https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/national-overview-facts-and-figures-materials"
+accessed: 2026-12-25
+open: true
+note: "Read in full. The numbers are for 2018, in short tons. The year is the year of reading."
+uses:
+  E2/12: "Where the household waste of the United States went in 1960 and in 2018."

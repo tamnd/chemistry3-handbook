@@ -1,0 +1,11 @@
+title: Vôn kế đo được entropy
+budget: 36
+concepts: [thermoneutral-voltage]
+figures: [p7-06-opening-two-readings, p7-06-slope-of-g, p7-06-volts-to-joules, p7-06-two-cells-engine, p7-06-tilt-the-lines, p7-06-entropy-before-after, p7-06-ions-order-water, p7-06-check-which-slope, p7-06-table-of-one-cell, p7-06-what-is-left-over, p7-06-points-far-apart, p7-06-how-sure, p7-06-against-the-tables, p7-06-check-how-sure, p7-06-four-cells-four-bars, p7-06-lead-takes-heat, p7-06-no-heat-voltage, p7-06-check-cold-or-warm, p7-06-where-the-heat-is-made, p7-06-heat-with-current, p7-06-slow-and-fast, p7-06-fuel-cell-heat, p7-06-ends-left-out, p7-06-entropy-with-temperature, p7-06-wrong-all-the-heat, p7-06-problem-two-lines, p7-06-summary-map]
+sims: []
+data: [P2/bates-bower-1954, P2/nbs-270]
+sources: [bates1954, wagman1968, wagman1969]
+source: content/P7-electrochemistry/06-a-voltmeter-that-measures-entropy/chapter.yaml
+source_hash: e9c5221c
+translator: agent:vi-2026-12
+reviewed_by: ""

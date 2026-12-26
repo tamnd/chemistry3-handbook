@@ -1,6 +1,7 @@
 """O1, Chapter 5, fig:trn-shares. A thousand molecules of butane at one moment, one dot for each, in the three valleys; and
 one molecule followed through many moments. The rule of both pictures is the share e^{-E/RT} / sum (Metropolis steps)."""
 
+import copy
 import numpy as np
 from _o1_05 import CENTRE, COLD, DEAR, RT, SHARE, butane_prices, page, ph, words
 
@@ -42,11 +43,12 @@ assert COUNT == [147, 703, 150] and round(PART, 2) == 0.69 and abs(COUNT[1] / 10
             "at 180 degrees, and about the same smaller number in each of the two valleys at 60 and 300 degrees. On the right the turn "
             "angle of one molecule at 240 moments: it stays near 180 degrees, then jumps to 60 or 300 and comes back.")
 def shares_not_shapes(c):
+    draw = copy.deepcopy(rng) # each language gets the same picture
     page(c, FULL, H)
     f = ph.Frame(c, (0, 360), (0, 34), box=(0.6, 1.35, 6.5, 6.4))
     f.axes("", "", xticks=range(0, 361, 60), yticks=[], over=0.0)
     f.curve(butane_prices, color=COLD)
-    kick = rng.gamma(1.0, 1.0, 1000)
+    kick = draw.gamma(1.0, 1.0, 1000)
     for a, up in zip(crowd, kick, strict=True):
         p = f(a, butane_prices(a) + 0.7 + 3.4 * up)
         c.circle(p, 0.035, n=8, color=None, fill=CENTRE if 120 <= a < 240 else DEAR)

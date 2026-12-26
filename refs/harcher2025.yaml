@@ -13,3 +13,4 @@ open: true
 note: "Read as the text file of Europe PMC (CC BY 4.0). Table 1 has the ten amounts of five groups of students in two drinks (data/A3/tonic-water-groups). Light in at 350 nm, light out at 450 nm, dilution 1 to 25. Adding known amounts to one drink gave 57 ± 26 mg/L with two repeats."
 uses:
   A3/05: "Table 1, the curve of standards, and the result by known additions."
+  A3/13: "Table 1, the ten results of five groups for two drinks; the limit for quinine in the United States; the single test with known additions."

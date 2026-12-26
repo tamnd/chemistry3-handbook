@@ -1,0 +1,11 @@
+key: wikipediaionassociation2026
+type: web
+title: "Ion association"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ion_association
+accessed: 2026-12-24
+open: true
+note: "Three kinds of ion pairs: contact, solvent-shared and solvent-separated, with magnesium sulfate in seawater as an example. The papers that the page cites were not opened."
+uses:
+  O3/11: "The names of the three kinds of pairs."

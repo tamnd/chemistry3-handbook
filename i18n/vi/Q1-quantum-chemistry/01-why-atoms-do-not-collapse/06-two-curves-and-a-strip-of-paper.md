@@ -1,7 +1,7 @@
 ---
 title: Hai đồ thị và một dải giấy
 source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/06-two-curves-and-a-strip-of-paper.md
-source_hash: f18e96f6
+source_hash: ab767491
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Hãy tự vẽ trước. Đây là các tổng, tính bằng electronvolt.
 
 **Kích thước.** Hai chấm thấp nhất của hydrogen nằm ở 50 và 60 pm, và giữa chúng đồ thị gần như nằm ngang. Từ hình vẽ, bạn nói được "giữa 48 và 58 pm". Công thức cho 52,9. Với $\ce{He+}$, bạn tìm được 24 đến 29 pm, và công thức cho 26,5.
 
-**Năng lượng.** Bạn có để ý rằng năng lượng dễ đọc hơn kích thước nhiều không? Từ 45 đến 65 pm, tổng của hydrogen chỉ thay đổi 0,5 eV. Đó không phải tại cây bút chì của bạn. Quanh điểm thấp nhất, đường cong nào cũng gần như nằm ngang, nên sai về kích thước hầu như không làm sai năng lượng. Chương 5 dùng điều này: đoán hình dạng đám mây chưa khéo, bạn vẫn được một năng lượng tốt.
+**Năng lượng.** Bạn có để ý rằng năng lượng dễ đọc hơn kích thước nhiều không? Từ 45 đến 65 pm, tổng của hydrogen chỉ thay đổi 0,5 eV. Đó không phải tại cây bút chì của bạn. Quanh điểm thấp nhất, đường cong nào cũng gần như nằm ngang, nên sai về kích thước hầu như không làm sai năng lượng. Chương 7 dùng điều này: đoán hình dạng đám mây chưa khéo, bạn vẫn được một năng lượng tốt.
 
 ::: example ex:col-lab-flat (Nằm ngang đến mức nào?)
 Bạn đọc 58 pm thay cho 52,9, tức là lớn hơn chừng 10 phần trăm. Năng lượng của bạn sai bao nhiêu?

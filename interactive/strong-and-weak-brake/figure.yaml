@@ -1,0 +1,63 @@
+# B1, chapter 14. The small model of the page: P is made at the rate 2 / (1 + P^h) and used at the rate k P. At the start k = 1 and P = 1, and at time 2
+# the use changes. With h = 0 there is no brake. All units belong to the model. The still picture is figs/B1/b1-14-steer.py, with-and-without-brake.
+inputs:
+  - key: use
+    label: {en: "Use after time 2, k", vi: "Mức dùng sau thời điểm 2, k"}
+    min: 0.25
+    max: 2
+    step: 0.25
+    start: 0.5
+  - key: brake
+    label: {en: "Brake, h", vi: "Phanh, h"}
+    min: 0
+    max: 8
+    step: 1
+    start: 4
+readout:
+  - key: level
+    label: {en: "P at rest", vi: "P khi đã yên"}
+    unit: ""
+    digits: 2
+  - key: flow
+    label: {en: "Flow at rest", vi: "Dòng khi đã yên"}
+    unit: ""
+    digits: 2
+  - key: without
+    label: {en: "P at rest without a brake", vi: "P khi đã yên nếu không có phanh"}
+    unit: ""
+    digits: 2
+say:
+  same:
+    en: "The use has not changed, so nothing moves. Change k."
+    vi: "Mức dùng không đổi, nên không có gì thay đổi. Hãy đổi k."
+  free:
+    en: "No brake. The flow stays at 1, and the level of P takes the whole change."
+    vi: "Không có phanh. Dòng vẫn là 1, và mức P gánh toàn bộ thay đổi."
+  less:
+    en: "The use has fallen. P rises, the brake works more, and less is made."
+    vi: "Mức dùng đã giảm. P tăng lên, phanh hãm mạnh hơn, và lượng tạo ra ít đi."
+  more:
+    en: "The use has risen. P falls, the brake works less, and more is made."
+    vi: "Mức dùng đã tăng. P giảm xuống, phanh hãm yếu đi, và lượng tạo ra nhiều hơn."
+# By another way: Python with its own model of the page.
+checks:
+  - in: {use: 0.5, brake: 4}
+    out: {level: 1.22633935309, flow: 0.613169676544, without: 2, say: less}
+  - in: {use: 0.5, brake: 0}
+    out: {level: 2, flow: 1, without: 2, say: free}
+  - in: {use: 0.5, brake: 1}
+    out: {level: 1.56155281281, flow: 0.780776406404, without: 2, say: less}
+  - in: {use: 0.5, brake: 2}
+    out: {level: 1.37879670013, flow: 0.689398350065, without: 2, say: less}
+  - in: {use: 2, brake: 4}
+    out: {level: 0.754877666247, flow: 1.50975533249, without: 0.5, say: more}
+  - in: {use: 2, brake: 8}
+    out: {level: 0.82430056323, flow: 1.64860112646, without: 0.5, say: more}
+  - in: {use: 0.25, brake: 8}
+    out: {level: 1.23663159518, flow: 0.309157898794, without: 4, say: less}
+  - in: {use: 1, brake: 3}
+    out: {level: 1, flow: 1, without: 1, say: same}
+  - in: {use: 1.75, brake: 0}
+    out: {level: 0.571428571429, flow: 1, without: 0.571428571429, say: free}
+  - in: {use: 2, brake: 1}
+    out: {level: 0.61803398875, flow: 1.2360679775, without: 0.5, say: more}
