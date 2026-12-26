@@ -1,0 +1,11 @@
+key: wikipediawormlikechain2026
+type: web
+title: "Worm-like chain"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Worm-like_chain
+accessed: 2026-12-27
+open: true
+note: "Read for the mean square distance of the two ends of a stiff thread, and for the fit to the DNA of phage lambda."
+uses:
+  B3/02: "The rule for the size of a coil."

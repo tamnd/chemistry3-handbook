@@ -1,0 +1,14 @@
+key: blake1996
+type: article
+authors: ["R. D. Blake", "Scott G. Delcourt"]
+title: "Thermodynamic effects of formamide on DNA stability"
+journal: "Nucleic Acids Research"
+volume: "24"
+issue: "11"
+year: 1996
+pages: "2095-2103"
+doi: 10.1093/nar/24.11.2095
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/02: "By how much formamide lowers the melting temperature."
