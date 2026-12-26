@@ -29,7 +29,7 @@ Here is all that you get. The first row is measured, at 0.001 mol/kg [@bates1954
 **Your work.** With a calculator, take two temperatures. With a spreadsheet, take all of them.
 
 1. Show with @eq:nst-common-cell that two rows of one temperature differ by
-$$ E(m) - E(0.001) = -\frac{2RT}{F}\left[\ln\frac{m}{0.001} + \ln\gamma_\pm(m) - \ln\gamma_\pm(0.001)\right]. $$
+$$ E(m) - E(\qty{0.001}{}) = -\frac{2RT}{F}\left[\ln\frac{m}{\qty{0.001}{}} + \ln\gamma_\pm(m) - \ln\gamma_\pm(\qty{0.001}{})\right]. $$
 2. Take $a = \qty{0.50}{nm}$. Compute $\ln\gamma_\pm$ for 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.07 and 0.1 mol/kg.
 3. Predict the seven voltages of each temperature. Write them down with two decimals of a millivolt.
 4. Compute $E^\circ$ for your temperatures, too.
