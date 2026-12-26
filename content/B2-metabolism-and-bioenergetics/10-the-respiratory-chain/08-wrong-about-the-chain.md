@@ -27,5 +27,5 @@ NADH brings a hydride, and with it at most one H⁺ comes free. Yet ten H⁺ go 
 
 They come from the water inside. NADH pays with *electrons*. With this money the machines lift H⁺ that were there all the time. The H⁺ of NADH goes into the same water as all others, and nobody can say later which one it was.
 
-*A better sentence:* the electrons of NADH pay, and the protons come from the water inside, @eq:rsp-books.
+*A better sentence:* the electrons of NADH pay, and the protons come from the water inside. @sec:rsp-ten has the books.
 :::

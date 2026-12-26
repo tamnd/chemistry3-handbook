@@ -34,10 +34,10 @@ Four stations in one wall. NADH comes to Complex I, and succinate comes to Compl
 
 Look at @fig:rsp-four-stations, and follow the electrons.
 
-- **Complex I** takes a hydride from NADH. It hands the two electrons to Q, over a flavin and a row of iron-sulfur clusters (@ex:nad-stepping-stones) [@wikipediacomplexi2026].
-- **Complex II** takes two electrons from succinate and hands them to Q as well. It is the enzyme of the citric acid cycle that you know from Chapter 7. It stands with one foot in the cycle and with the other in the chain.
-- **Complex III** takes electrons from the full Q and puts them on cytochrome *c*, one on each.
-- **Complex IV** collects electrons from cytochrome *c*, and gives four of them to an $\ce{O2}$.
+- *Complex I* takes a hydride from NADH. It hands the two electrons to Q, over a flavin and a row of iron-sulfur clusters (@ex:nad-stepping-stones) [@wikipediacomplexi2026].
+- *Complex II* takes two electrons from succinate and hands them to Q as well. It is the enzyme of the citric acid cycle that you know from Chapter 7. It stands with one foot in the cycle and with the other in the chain.
+- *Complex III* takes electrons from the full Q and puts them on cytochrome *c*, one on each.
+- *Complex IV* collects electrons from cytochrome *c*, and gives four of them to an $\ce{O2}$.
 
 Do you see the shape? It is not a chain with one beginning. It is a river with several springs. All of them flow into Q. Some enzymes of the breakdown of fat pour their electrons in there, too (Chapter 8).
 

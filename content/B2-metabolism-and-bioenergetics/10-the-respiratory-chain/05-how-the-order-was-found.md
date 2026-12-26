@@ -59,7 +59,7 @@ A model. Four carriers are loaded, and at time 0 a little oxygen comes in. Time 
 
 Read @fig:rsp-oxygen-pulse from the left.
 
-- The **last haem** falls first. It is the one that touches oxygen.
+- The *last haem* falls first. It is the one that touches oxygen.
 - Then cytochrome *c* falls, then Q, and NAD last and least. Each one can only give when the next one has room.
 - Then for a while nothing changes: a *steady run*. The nearer to oxygen, the emptier is the carrier.
 - At about 9 the oxygen is used up. Now the carriers fill again. And who is full first? Again the last haem! It can no longer give, and its neighbours still push.

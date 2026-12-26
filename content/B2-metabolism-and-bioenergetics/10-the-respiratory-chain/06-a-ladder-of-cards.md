@@ -6,6 +6,7 @@ A machine in this chain pays for charges with volts. Can you see on a table whic
 
 **Write down a guess.** How many charges can the fall from NADH to Q pay for: ______? The fall from Q to cytochrome *c*: ______? The fall from cytochrome *c* to oxygen: ______?
 
+<!-- chb:allow H004 the word water stands on a card; the lab uses no water -->
 :::: lab lab:rsp-ladder-of-cards (A ladder of cards) {kind=home kit=kitchen adult=true materials="paper 2 pieces"}
 
 ::: safety {}
