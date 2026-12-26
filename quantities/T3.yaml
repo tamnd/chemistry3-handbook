@@ -1,0 +1,119 @@
+# T3 Green Chemistry (quantities/README.md)
+#
+# T3 takes the amounts and yields of P1, the hill and the half-life of P2 and the flows of T1. The entries here are the signs that are new in T3 or that have another meaning than in those volumes (docs/plan/volumes/T3.md, Section 1). The pages give an energy in megajoules for one kilogram, with kWh beside it, an area in hectares, and a climate number in kilograms that count like carbon dioxide. The distance of two liquids in Chapter 4 has the root of a pressure as its unit; the writer of that chapter adds it. The writer of a chapter adds its own.
+
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: T3
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: T3
+- symbol: \mathrm{AE}
+  name: atom economy
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: Y
+  name: yield
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: \mathrm{RME}
+  name: reaction mass efficiency
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: E
+  name: waste for each kilogram of product
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: \mathrm{PMI}
+  name: all that goes in for each kilogram of product
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: r
+  name: share that comes back
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: \mathrm{TON}
+  name: turnover number
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: \mathrm{TOF}
+  name: turnover number for each unit of time
+  dim: T^-1
+  unit: 1/s
+  home: T3
+- symbol: Q
+  name: heat for each kilogram of product
+  dim: L^2 T^-2
+  unit: J/kg
+  home: T3
+- symbol: W
+  name: work for each kilogram of product
+  dim: L^2 T^-2
+  unit: J/kg
+  home: T3
+- symbol: \Phi
+  name: quantum yield
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: h
+  name: area that gives one tonne in each year
+  dim: L^2 T M^-1
+  unit: m^2 s/kg
+  home: T3/07-carbon-that-grows
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: T3
+- symbol: \mathrm{HQ}
+  name: exposure divided by its limit
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: s
+  name: share of the harmful substances that a test finds
+  dim: 1
+  unit: 1
+  home: T3/09-designed-to-be-less-toxic
+- symbol: c
+  name: share of the harmless substances that a test clears
+  dim: 1
+  unit: 1
+  home: T3/09-designed-to-be-less-toxic
+- symbol: g_i
+  name: mass of a substance that leaves
+  dim: M
+  unit: kg
+  home: T3/10-life-cycle-assessment
+- symbol: q_i
+  name: factor of a substance for one kind of harm
+  dim: 1
+  unit: 1
+  home: T3/10-life-cycle-assessment
+- symbol: I
+  name: impact on the climate as a mass of carbon dioxide
+  dim: M
+  unit: kg
+  home: T3
+- symbol: n_\mathrm{use}
+  name: number of uses
+  dim: 1
+  unit: 1
+  home: T3
+- symbol: n^*
+  name: break-even number of uses
+  dim: 1
+  unit: 1
+  home: T3
