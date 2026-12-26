@@ -71,7 +71,7 @@ $D$ on one line in powers of ten. Gases sit close together near $10^{-5}$ m²/s,
 | --- | --- | --- | --- | --- |
 | gas | 0.1 µm | a hit now and then | 10⁻⁵ | 0.05 s |
 | liquid | 0.3 nm | the cage | 10⁻⁹ | 8 min |
-| solid | 0.3 nm | no empty place | 10⁻¹¹ to 10⁻³⁴ | from a day to never |
+| solid | 0.3 nm | no empty place | 10⁻¹¹ to 10⁻³⁴ | from half a day to never |
 
 These are the numbers to keep in your head: *minus five, minus nine, and far below* (@fig:stw-scale-of-d). With them you can guess the clock for things that stand in no table.
 

@@ -74,4 +74,4 @@ Compare the two numbers: three days without a spoon, and some seconds or minutes
 
 ## Change one thing {#sec:stw-lab-change}
 
-Do it again with 10 g of sugar in place of 20 g. What does the clock say about the climb? Write it down before you begin. Fick's law has the same $D$ for thin and for less thin sugar water, so the climb should hardly change. What changes is the bend, and so the edge that you can see. If your two lines differ, which of the two reasons would you blame, and how could you find out?
+Do it again with 10 g of sugar in place of 20 g. What does the clock say about the climb? Write it down before you begin. For thin sugar water the clock has one $D$, whatever the amount, so the climb should hardly change. But you change two more things. The bend gets weaker, and so the edge that you see is another one. And 20 g make a thicker syrup than 10 g, where the molecules are slower. If your two lines differ, which of the two reasons would you blame, and how could you find out?

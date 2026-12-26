@@ -52,7 +52,7 @@ This straight line is the **operating line**. It goes through the point $(x_\mat
 4. Set $x = x_\mathrm{D}$. Then $y = x_\mathrm{D}(R + 1)/(R + 1) = x_\mathrm{D}$. So the line crosses the diagonal there.
 :::
 
-*When may the flows be the same on all floors?* On each floor some vapour becomes liquid, and its heat turns some liquid into vapour. If one mole of B gives as much heat as one mole of A needs, then the numbers of moles do not change. For our pair the heats of boiling at 25 °C are 33.9 kJ/mol for benzene and 37 kJ/mol for toluene [@nistbenzene2026; @nisttoluene2026]. That is a difference of 9 percent, and so the line is a good model and not an exact one.
+*When may the flows be the same on all floors?* On each floor some vapour becomes liquid, and its heat turns some liquid into vapour. If one mole of B gives as much heat as one mole of A needs, then the numbers of moles do not change. For our pair the heats of boiling at 25 °C are 33.9 kJ/mol for benzene and 37 kJ/mol for toluene [@nistbenzene2026; @nisttoluene2026]. That is a difference of about 9 percent, and the table gives the 37 only to within 3. So the line is a good model and not an exact one.
 
 ::: figure fig:eqs-line-from-a-balance {fig=t2-08-line-from-a-balance width=1}
 The line for $R = 2$ and $x_\mathrm{D} = 0.95$, with the two points that you need to draw it: one on the diagonal at $x_\mathrm{D}$, one on the left edge at $x_\mathrm{D}/(R + 1)$.

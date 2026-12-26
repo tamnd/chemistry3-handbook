@@ -130,7 +130,7 @@ You have $r$ volumes of water for one shirt and want to use them in two parts, $
 :::
 
 ::: exercise exr:eqs-plate-and-stage {level=3 kind=context}
-Three pieces of equipment, with invented numbers. A tower with 20 trays does the work of 14 stages. A tower of 6 m that is filled with rings does the work of 12 stages. A thin tube of 25 m does the work of 90 000 stages.
+Three pieces of equipment, with invented numbers. A tower with 20 trays does the work of 14 stages. A tower of 6 m that is filled with rings does the work of 12 stages. A thin tube of 25 m does the work of 90,000 stages.
 
 - *(a)* In which of the three can you point at a stage?
 - *(b)* What does one tray do? How long is the piece of the second tower and of the tube that does the work of one stage?

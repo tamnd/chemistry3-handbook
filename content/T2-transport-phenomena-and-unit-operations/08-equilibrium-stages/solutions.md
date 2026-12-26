@@ -192,7 +192,7 @@ Ask at each of the three: is there a floor where two streams part? Then compute 
 
 ::: solution exr:eqs-plate-and-stage
 - *(a)* A tray is a thing, but it does less than a stage. In the two others there is not even a tray.
-- *(b)* $14/20 = 0.7$; $6/12 = 0.5$ m; $25/90\,000 = 0.28$ mm.
+- *(b)* $14/20 = 0.7$; $6/12 = 0.5$ m; $25/90{,}000 = 0.28$ mm.
 - *(c)* The tower takes a stream of feed all day and gives a stream of product. The tube gets a tiny sample, waits until it has come out, and tells what was in it.
 - *(d)* One possible rule: a *tray* is a floor that you can touch. A *stage* is the model in which two streams leave in agreement. A *plate* of a tube is the length that does the work of one stage in the sums.
 :::

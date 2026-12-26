@@ -79,5 +79,5 @@ A packed column, full of rings or saddles, stands between the two. It has no flo
 1. You have two volumes of water for each shirt. What stays after one wash, after two washes in two parts, and after two tubs in counter-flow?
 2. Why does the counter-flow not help with a single shirt?
 3. In @fig:eqs-buckets-against-the-shirt, which stream leaves the first tub, and how soapy is it?
-4. A tube of 30 m has 100 000 plates. How long is one plate? Can you see it?
+4. A tube of 30 m has 100,000 plates. How long is one plate? Can you see it?
 :::
