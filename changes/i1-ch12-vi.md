@@ -1,2 +1,0 @@
-- Added: Chapter 12 of I1, "The noble gases", in Vietnamese, with the Vietnamese labels of 39 figures.
-- Changed: I1 Chapter 12, displayed equations write their numbers with `\qty`, and four moving figures use the Vietnamese words of the chapter. The values are the same.
