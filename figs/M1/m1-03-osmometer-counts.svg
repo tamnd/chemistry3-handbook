@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-03-osmometer-counts from figs/M1/m1-03-osmometer-counts.py, function osmometers; fig:avg-osmometer -->
-<metadata id="m3-figure">{"name": "m1-03-osmometer-counts", "source": "figs/M1/m1-03-osmometer-counts.py", "function": "osmometers", "labels": ["fig:avg-osmometer"], "sha256": "33a3138f4509ae2ad757d0fc4748247b8d478f48edcfb1ed63337aabcde24f1c", "kind": "apparatus", "alt": "Two vessels, each with a wall with fine holes. Left of the wall is pure solvent, right of it a solution with a pipe on top. In the first there are 8 small coils and the liquid in the pipe stands high. In the second there are 2 large coils and it stands a quarter as high."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-osmometer-counts", "source": "figs/M1/m1-03-osmometer-counts.py", "function": "osmometers", "labels": ["fig:avg-osmometer"], "sha256": "9e649b2e3ecab3424f34ed27164f28521a8f0616efaa444776c4fa220abd8481", "kind": "apparatus", "alt": "Two vessels, each with a wall with fine holes. Left of the wall is pure solvent, right of it a solution with a pipe on top. In the first there are 8 small coils and the liquid in the pipe stands high. In the second there are 2 large coils and it stands a quarter as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

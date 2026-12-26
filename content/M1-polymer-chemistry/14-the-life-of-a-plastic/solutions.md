@@ -121,7 +121,7 @@ One kilocalorie is 4.184 kJ. A way back costs at least what the way forth gave.
 :::
 
 ::: solution exr:lif-make-or-melt
-$25.4 \times 4.184 = \qty{106}{kJ}$ for a mole of units, and $106/28.05 = \qty{3.8}{kJ}$ for a gram. This heat was given off when the chain was made, and it must be paid when it is taken apart. Warming takes $105 \times 2.2 = \qty{231}{J}$ and melting about 200 J, together 0.43 kJ. So taking the chain apart needs about nine times the heat of melting it. The chemistry stands behind the order in @rule:lif-three-ways: the first way is cheap. The number does not say what the way from the oil to ethene costs, and that is what the first way really saves. It does not say what sorting, washing and driving costs. And it does not say that ethene would come out at all.
+$25.4 \times 4.184 = \qty{106}{kJ}$ for a mole of units, and $106/28.05 = \qty{3.8}{kJ}$ for a gram. This heat was given off when the chain was made, and it must be paid when it is taken apart. Warming takes $105 \times 2.2 = \qty{231}{J}$ and melting about 200 J, together 0.43 kJ. So taking the chain apart needs about nine times the heat of melting it. The chemistry stands behind the order in @law:lif-three-ways: the first way is cheap. The number does not say what the way from the oil to ethene costs, and that is what the first way saves. It does not say what sorting, washing and driving costs. And it does not say that ethene would come out at all.
 :::
 
 ::: hint exr:lif-count-the-chains
@@ -129,5 +129,5 @@ First moles, then chains. A sensible mean lies between 10,000 and 100,000 g/mol.
 :::
 
 ::: solution exr:lif-count-the-chains
-With 20,000 g/mol: $\num{4.6e14}\,\mathrm{g} / (\qty{20000}{g/mol}) = \qty{2.3e10}{mol}$, or $1.4 \times 10^{34}$ chains. For 8 billion people and 365 days this is $4.7 \times 10^{21}$ chains for each person on each day. If the mean was 100,000 g/mol, it would be a fifth of it. After one cut for each chain there are twice as many, $2.8 \times 10^{34}$, and the plastic is *not* heavier (up to the few oxygen atoms or water molecules that went into the ends). A year of the whole industry, and the sun doubles the number without a single new gram.
+With 20,000 g/mol: $\qty{4.6e14}{g} / (\qty{20000}{g/mol}) = \qty{2.3e10}{mol}$, or $1.4 \times 10^{34}$ chains. For 8 billion people and 365 days this is $4.7 \times 10^{21}$ chains for each person on each day. If the mean was 100,000 g/mol, it would be a fifth of it. After one cut for each chain there are twice as many, $2.8 \times 10^{34}$, and the plastic is *not* heavier (up to the few oxygen atoms or water molecules that went into the ends). A year of the whole industry, and the sun doubles the number without a single new gram.
 :::

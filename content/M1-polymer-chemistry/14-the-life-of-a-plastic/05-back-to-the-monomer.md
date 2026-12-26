@@ -6,7 +6,7 @@ title: Back to the Monomer
 
 ## Three ways {#sec:lif-three-ways}
 
-::: law rule:lif-three-ways (Three ways for a used plastic) {lean="none: a sorting of the ways by what is left of the chain"}
+::: law law:lif-three-ways (Three ways for a used plastic) {lean="none: a sorting of the ways by what is left of the chain"}
 1. **The chain stays.** The plastic is melted and gets a new shape. The chains are a bit shorter, and all helpers and all dirt go with them.
 2. **The chain is opened.** It is taken apart to its monomers. They are cleaned, and a new chain is made from them.
 3. **The carbon is burnt.** The chain becomes CO₂ and water, and some of the heat is used.
@@ -28,7 +28,7 @@ The second way sounds like the best of all. Why does not each plastic take it? B
 Five plastics, the way back to the monomer, what drives it, and what stands against it.
 :::
 
-**PET: by swapping.** Its links are esters. Water can cut them, and small alcohols can do it too: they take the place of the large alcohol that is the rest of the chain (Chapter 12 calls it cut and swap). *Each* link of the backbone can be cut in the same way, and no other bond is touched. So one gets back just the pieces from which the chain was made. Several plants of this kind have been announced since 2021. They need more energy than melting [@wikipediapetrecycling2026]. There are also enzymes that cut this ester, and one of them comes from a bacterium that lives on PET.
+**PET: by swapping.** Its links are esters. Water can cut them, and small alcohols can do it too: they take the place of the large alcohol that is the rest of the chain (Chapter 12 calls it cut and swap, @sec:rop-cut-and-swap). *Each* link of the backbone can be cut in the same way, and no other bond is touched. So one gets back just the pieces from which the chain was made. Several plants of this kind have been announced since 2021. They need more energy than melting [@wikipediapetrecycling2026]. There are also enzymes that cut this ester, and one of them comes from a bacterium that lives on PET.
 
 **Nylon 6: back into the ring.** This chain was made from a ring with seven members. The ring is nearly as good a place as the chain, so with a catalyst it can form again. One pulls the ring out, and the chain follows. Chemists found a new and milder catalyst for this in 2023 [@wikipedianylon62026].
 
@@ -48,7 +48,7 @@ You could now make a wish: a chain that holds for as long as I use it, and that 
 
 ## Nets stay nets {#sec:lif-nets}
 
-A tyre does not melt. Chapter 6 told you why: all its chains are one molecule. Heat makes the pieces between the links dance more, but none of them can leave. So the first way is closed. You can grind a tyre and use the crumbs as a filler. You can burn it. You cannot press a new tyre from it.
+A tyre does not melt. Chapter 6 told you why (@sec:gel-melt-or-not): all its chains are one molecule. Heat makes the pieces between the links dance more, but none of them can leave. So the first way is closed. You can grind a tyre and use the crumbs as a filler. You can burn it. You cannot press a new tyre from it.
 
 ::: figure fig:lif-nets {fig=m1-14-nets-stay-nets width=1}
 Above: links that stay. Warm or cold, the net keeps its shape. Below: links that change their partners when it is warm. The number of the links is always the same, and still the net can flow. Drawn.
@@ -80,4 +80,4 @@ Five reports about used plastic.
 
 Go back to the peg. At the beginning you had a white powder on your finger and no word for it. Now you can say: a guard was used up, a circle of radicals turned, each chain got one or two cuts, and the longest were hit first. The formula did not change, because a formula does not count chains.
 
-That was the question of the whole volume. The chapters before this one gave each part of the answer: a mean that hides a crowd, a last percent of ends, a radical that lives for a moment, a ceiling, a net, a hand. A plastic is never only a formula. It is a number of chains with a history. If you ask for both, you know more about the thing on your table than its label does.
+That was the question of the whole volume. The chapters before this one gave each part of the answer: a mean that hides a crowd, a last percent of ends, a radical that lives for a moment, a ceiling, a net, a hand. A plastic is never only a formula. It is a crowd of chains with a history. If you ask for both, you know more about the thing on your table than its label does.

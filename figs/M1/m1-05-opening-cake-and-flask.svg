@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-05-opening-cake-and-flask from figs/M1/m1-05-opening-cake-and-flask.py, function opening; fig:flr-opening-cake-and-flask -->
-<metadata id="m3-figure">{"name": "m1-05-opening-cake-and-flask", "source": "figs/M1/m1-05-opening-cake-and-flask.py", "function": "opening", "labels": ["fig:flr-opening-cake-and-flask"], "sha256": "881d61232acf26b63e953dfdf78b16162b4d038edc1adb35bac07bed60c67264", "kind": "drawing", "alt": "Left: a birthday cake with candles, and below it a bar chart of the ages in a town. The bars go up and down without a rule, and the bar at 37 years has a question mark. Right: a flask with many chains, and below it the chart of the lengths of the chains. The bars fall in a smooth curve, and the bar at 37 units has the number 3.7 times ten to the 17."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-opening-cake-and-flask", "source": "figs/M1/m1-05-opening-cake-and-flask.py", "function": "opening", "labels": ["fig:flr-opening-cake-and-flask"], "sha256": "1a6e5fd26a3cdd3ed01c27f67d419ba1b4695174f4dab7d61ea0b1a66ab60aeb", "kind": "drawing", "alt": "Left: a birthday cake with candles, and below it a bar chart of the ages in a town. The bars go up and down without a rule, and the bar at 37 years has a question mark. Right: a flask with many chains, and below it the chart of the lengths of the chains. The bars fall in a smooth curve, and the bar at 37 units has the number 3.7 times ten to the 17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

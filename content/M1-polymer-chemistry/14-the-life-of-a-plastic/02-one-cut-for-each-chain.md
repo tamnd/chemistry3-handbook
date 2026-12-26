@@ -53,7 +53,7 @@ But a sample of chains that are all equal gets *wider*. From one length you make
 
 So one kind of sample comes down and the other kind goes up. Where do they meet? Follow a chain after many cuts from one of its ends. After each unit comes a bond, and it is whole with some chance $p$ and cut with the chance $1 - p$. The same chance stands at each bond, and it does not remember anything. You know this lottery. In Chapter 5 it made the curve of Flory, where Đ is near 2. There chains grew by it. Here they fall apart by it, and the crowd cannot know in which direction it came.
 
-::: law rule:lif-towards-two (Towards two) {lean="none: the lottery of Flory, run backwards"}
+::: law law:lif-towards-two (Towards two) {lean="none: the lottery of Flory, run backwards"}
 Cuts at random places bring Đ towards 2, from above and from below. A crowd with the curve of Flory keeps this curve: it only gets shorter, and both averages fall by the same factor $1 + q$.
 :::
 
@@ -74,7 +74,7 @@ The mass curve of a Flory crowd after 0, 1, 3 and 10 cuts for each chain. The sh
 
 ## Why it breaks so early {#sec:lif-so-early}
 
-What holds a peg together? Not the bonds along the chains only. A plastic holds because long chains are tangled. Each chain is held by its neighbours at several places, and if you pull at it, the force goes through all these knots (Chapter 13). A chain that is too short for a few knots slips out. It carries nothing.
+What holds a peg together? Not the bonds along the chains only. A plastic holds because long chains are tangled. Each chain is held by its neighbours at several places, and if you pull at it, the force goes through all these knots (Chapter 13, @sec:hrd-length). A chain that is too short for a few knots slips out. It carries nothing.
 
 So the strength does not hang on the *mean* chain. It hangs on the long ones. And who is hit first? The chance that a chain with the molar mass $M$ has got at least one cut is
 $$ 1 - \mathrm{e}^{-qM/M_\mathrm{n}} . $$ {#eq:lif-hit}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="256.87pt" viewBox="0 0 373.62 256.87">
 <!-- figure m1-05-number-above-mass from figs/M1/m1-05-number-above-mass.py, function both; fig:flr-number-above-mass -->
-<metadata id="m3-figure">{"name": "m1-05-number-above-mass", "source": "figs/M1/m1-05-number-above-mass.py", "function": "both", "labels": ["fig:flr-number-above-mass"], "sha256": "cbcd290599c5aa2aedb080d854725fd052f75006facace6e7338ee46d7736bc3", "kind": "graph", "alt": "Two graphs one above the other with the same axis of lengths from 0 to 300 units, for 98 percent. Above: the share of the chains begins at its top of 2 percent and falls. Below: the share of the mass begins near zero, has its top of 0.74 percent at 50 units and falls slowly. A dashed line at 50 units goes through both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-number-above-mass", "source": "figs/M1/m1-05-number-above-mass.py", "function": "both", "labels": ["fig:flr-number-above-mass"], "sha256": "001cb419ba0dc287f1fbe6358701ae2110d045147365378c6d6df1773b52b264", "kind": "graph", "alt": "Two graphs one above the other with the same axis of lengths from 0 to 300 units, for 98 percent. Above: the share of the chains begins at its top of 2 percent and falls. Below: the share of the mass begins near zero, has its top of 0.74 percent at 50 units and falls slowly. A dashed line at 50 units goes through both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

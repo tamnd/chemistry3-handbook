@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-02-few-large-many-small from figs/M1/m1-02-few-large-many-small.py, function few; fig:gnt-few-many -->
-<metadata id="m3-figure">{"name": "m1-02-few-large-many-small", "source": "figs/M1/m1-02-few-large-many-small.py", "function": "few", "labels": ["fig:gnt-few-many"], "sha256": "3d6cf8e60df9ca70e7eeff0e525923aa2c38ce4c3c3a06236e4ea0f6b2376a65", "kind": "particles", "alt": "Two boxes of the same size. The left one holds sixty single rings, and many small arrows push at its right wall. The right one holds the same sixty pieces tied to two chains, and one arrow pushes at the wall."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-few-large-many-small", "source": "figs/M1/m1-02-few-large-many-small.py", "function": "few", "labels": ["fig:gnt-few-many"], "sha256": "033010937a3e093c6a776befbb0debad2c8e7b63be7bcda2c6298203958b3e79", "kind": "particles", "alt": "Two boxes of the same size. The left one holds sixty single rings, and many small arrows push at its right wall. The right one holds the same sixty pieces tied to two chains, and one arrow pushes at the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

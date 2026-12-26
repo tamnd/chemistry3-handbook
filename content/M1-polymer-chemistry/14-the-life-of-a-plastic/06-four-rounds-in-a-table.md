@@ -18,7 +18,7 @@ A bottle maker asks for the viscosity, and you want to know the cuts. Can you tu
 
 ::: lab lab:lif-four-rounds (Cuts from a viscosity) {kind=data data=M1/pet-four-rounds materials=none}
 
-The limiting viscosity number goes with a power of the molar mass: $[\eta] = K M^a$ (Chapter 2).
+The limiting viscosity number goes with a power of the molar mass: $[\eta] = K M^a$ (Chapter 2, @sec:gnt-eight-samples).
 
 1. *Guess first.* The viscosity number falls by 38 percent. Has the number average fallen by less, by the same, or by more?
 2. Compute the cuts for each chain from the number average, $q = M_\mathrm{n,0}/M_\mathrm{n} - 1$, for each round.

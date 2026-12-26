@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m1-10-problem-bent-line from figs/M1/m1-10-problem-bent-line.py, function bent; fig:ctl-problem-bent -->
-<metadata id="m3-figure">{"name": "m1-10-problem-bent-line", "source": "figs/M1/m1-10-problem-bent-line.py", "function": "bent", "labels": ["fig:ctl-problem-bent"], "sha256": "b89e68ef7f58fb96f72a08ece84001864059e3e213f6f5046f902e15d21f52c9", "kind": "graph", "alt": "Left: the logarithm of the monomer ratio against the time in hours. Points on a line up to 0.8 at 2 hours, then on a line with half the slope up to 1.6 at 6 hours. Right: the mean length against the conversion, points on a straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-problem-bent-line", "source": "figs/M1/m1-10-problem-bent-line.py", "function": "bent", "labels": ["fig:ctl-problem-bent"], "sha256": "a14e93a78ca544770cb8e76fe88d2337508d5830c7108d985218f77c4b6da970", "kind": "graph", "alt": "Left: the logarithm of the monomer ratio against the time in hours. Points on a line up to 0.8 at 2 hours, then on a line with half the slope up to 1.6 at 6 hours. Right: the mean length against the conversion, points on a straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

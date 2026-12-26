@@ -73,7 +73,7 @@ Why is this better than @eq:lif-cuts, if you want to compare two samples of diff
 :::
 
 ::: exercise exr:lif-make-or-melt {level=3 kind=computation}
-**Take apart or melt?** When ethene gas becomes solid polyethylene, 25.4 kcal of heat are given off for each mole of units (28.05 g) [@roberts1950heats]. How many kJ is that for one gram? So how much heat must one at least put in to turn a gram of polyethylene back into ethene? To warm it from 25 to 130 °C one needs about 2.2 J for each gram and degree, which is the mean of the measured values that we continue [@nbs1475], and to melt the crystals roughly 200 J for each gram. Compare the two. What does this say about the first two ways of @rule:lif-three-ways? What does it *not* say?
+**Take apart or melt?** When ethene gas becomes solid polyethylene, 25.4 kcal of heat are given off for each mole of units (28.05 g) [@roberts1950heats]. How many kJ is that for one gram? So how much heat must one at least put in to turn a gram of polyethylene back into ethene? To warm it from 25 to 130 °C one needs about 2.2 J for each gram and degree, which is the mean of the measured values that we continue [@nbs1475], and to melt the crystals roughly 200 J for each gram. Compare the two. What does this say about the first two ways of @law:lif-three-ways? What does it *not* say?
 :::
 
 ::: exercise exr:lif-count-the-chains {level=3 kind=estimation}

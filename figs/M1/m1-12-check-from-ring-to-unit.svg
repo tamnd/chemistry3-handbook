@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure m1-12-check-from-ring-to-unit from figs/M1/m1-12-check-from-ring-to-unit.py, function f; fig:rop-check-unit -->
-<metadata id="m3-figure">{"name": "m1-12-check-from-ring-to-unit", "source": "figs/M1/m1-12-check-from-ring-to-unit.py", "function": "f", "labels": ["fig:rop-check-unit"], "sha256": "93aa9d43dfecac937d481cd26f3dbd331872a382ddede38ef73647647d2e3008", "kind": "mechanism", "alt": "Left, a ring of seven carbon atoms with one double bond. A: a unit of seven carbon atoms with a half of a double bond at each end. B: a unit of seven CH2 groups with single bonds only."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-check-from-ring-to-unit", "source": "figs/M1/m1-12-check-from-ring-to-unit.py", "function": "f", "labels": ["fig:rop-check-unit"], "sha256": "68742059237605e474c21513855035ad55ac267f91fcbc4a19d43b5983c8fd34", "kind": "mechanism", "alt": "Left, a ring of seven carbon atoms with one double bond. A: a unit of seven carbon atoms with a half of a double bond at each end. B: a unit of seven CH2 groups with single bonds only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

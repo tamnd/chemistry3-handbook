@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.98pt" height="122.47pt" viewBox="0 0 374.98 122.47">
 <!-- figure m1-03-three-chains-on-a-table from figs/M1/m1-03-three-chains-on-a-table.py, function three; fig:avg-three-chains -->
-<metadata id="m3-figure">{"name": "m1-03-three-chains-on-a-table", "source": "figs/M1/m1-03-three-chains-on-a-table.py", "function": "three", "labels": ["fig:avg-three-chains"], "sha256": "880027221d4a5b58851cbcb146cf735046a2343b20b99177079d5141397deded", "kind": "particles", "alt": "A table with three chains of beads. Two have two beads and are marked 10 kilograms per mole. One has eight beads and is marked 40 kilograms per mole. A single bead beside them stands for 5 kilograms per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-three-chains-on-a-table", "source": "figs/M1/m1-03-three-chains-on-a-table.py", "function": "three", "labels": ["fig:avg-three-chains"], "sha256": "e8f6f9abf5f533742497ab6fa35b07f94696d661be073a98bc09715a1112d2a8", "kind": "particles", "alt": "A table with three chains of beads. Two have two beads and are marked 10 kilograms per mole. One has eight beads and is marked 40 kilograms per mole. A single bead beside them stands for 5 kilograms per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

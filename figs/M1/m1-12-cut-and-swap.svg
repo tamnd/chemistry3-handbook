@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure m1-12-cut-and-swap from figs/M1/m1-12-cut-and-swap.py, function f; fig:rop-cut-and-swap -->
-<metadata id="m3-figure">{"name": "m1-12-cut-and-swap", "source": "figs/M1/m1-12-cut-and-swap.py", "function": "f", "labels": ["fig:rop-cut-and-swap"], "sha256": "656b86956b4de375b8d8fa97d66dcc4b7e36a48cfbb61e2f7d01164321ef6d07", "kind": "mechanism", "alt": "Above left, the ring of cyclooctene with a cut through its double bond. Above right, the ring as a straight piece of eight carbon atoms with a half of a double bond at each end. Below, two such pieces in a chain, with a double bond between them and a bracket round one piece."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-cut-and-swap", "source": "figs/M1/m1-12-cut-and-swap.py", "function": "f", "labels": ["fig:rop-cut-and-swap"], "sha256": "970caab2f83a170ad5ad740fb98abbc9386584b8fa7f09bda831816ab6ba026d", "kind": "mechanism", "alt": "Above left, the ring of cyclooctene with a cut through its double bond. Above right, the ring as a straight piece of eight carbon atoms with a half of a double bond at each end. Below, two such pieces in a chain, with a double bond between them and a bracket round one piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

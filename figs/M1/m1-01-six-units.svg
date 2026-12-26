@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure m1-01-six-units from figs/M1/m1-01-six-units.py, function six; fig:btl-six-units -->
-<metadata id="m3-figure">{"name": "m1-01-six-units", "source": "figs/M1/m1-01-six-units.py", "function": "six", "labels": ["fig:btl-six-units"], "sha256": "ec29f793d3d07af176ebbbbd287fe2639948c9fae1e0f4f9980a4f2cafe9820f", "kind": "structure", "alt": "Six repeat units between brackets. Top: polyethylene with two carbon atoms, polypropylene with a methyl branch, poly(vinyl chloride) with a chlorine atom, polystyrene with a ring. Bottom: poly(ethylene terephthalate) and polycarbonate, which have rings and oxygen atoms in the chain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-six-units", "source": "figs/M1/m1-01-six-units.py", "function": "six", "labels": ["fig:btl-six-units"], "sha256": "82361e23172ffb84854fad9dd7e198516da9f0c7a136c6bf505fbe151f38fc28", "kind": "structure", "alt": "Six repeat units between brackets. Top: polyethylene with two carbon atoms, polypropylene with a methyl branch, poly(vinyl chloride) with a chlorine atom, polystyrene with a ring. Bottom: poly(ethylene terephthalate) and polycarbonate, which have rings and oxygen atoms in the chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

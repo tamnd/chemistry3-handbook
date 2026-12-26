@@ -25,7 +25,7 @@ Four things in the sleeve of a raincoat, what each one does, and what happens wh
 
 ## Guests between the chains {#sec:lif-guests}
 
-Why is PVC stiff? Its chains carry chlorine atoms, and so they have small plus and minus ends that hold on to the next chain. Below the glass transition nothing moves (Chapter 13). Now put small molecules between the chains, molecules that like the chains and move easily themselves. They keep the chains apart, and they bring free ends with them. The glass transition falls below the temperature of the room, and the stiff stuff becomes a sleeve.
+Why is PVC stiff? Its chains carry chlorine atoms, and so they have small plus and minus ends that hold on to the next chain. Below the glass transition nothing moves (Chapter 13, @sec:hrd-what-stops). Now put small molecules between the chains, molecules that like the chains and move easily themselves. They keep the chains apart, and they bring free ends with them. The glass transition falls below the temperature of the room, and the stiff stuff becomes a sleeve.
 
 ::: definition def:lif-plasticizer (Plasticizer) {lean="none: a definition"}
 A **plasticizer** is a substance of small molecules that is mixed into a plastic, moves between the chains and lowers its glass transition. It is not bonded to the chains.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.1pt" height="165.67pt" viewBox="0 0 357.1 165.67">
 <!-- figure m1-10-error-control-is-faster from figs/M1/m1-10-error-control-is-faster.py, function faster; fig:ctl-error-faster -->
-<metadata id="m3-figure">{"name": "m1-10-error-control-is-faster", "source": "figs/M1/m1-10-error-control-is-faster.py", "function": "faster", "labels": ["fig:ctl-error-faster"], "sha256": "c13ee463daaa3cff7df18369ff560e7a0ee193810da48901d2d364bedae0f344", "kind": "graph", "alt": "Conversion against the time from 0 to 12 hours. The growth without control reaches one half after 1.1 hours, the controlled one after 5.7 hours. A dashed curve that rises even faster is struck out."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-error-control-is-faster", "source": "figs/M1/m1-10-error-control-is-faster.py", "function": "faster", "labels": ["fig:ctl-error-faster"], "sha256": "27c8b42ab8a8c2276cbd4ce95ae494bc9be34a7cc447f083728ac92aa4cb3c00", "kind": "graph", "alt": "Conversion against the time from 0 to 12 hours. The growth without control reaches one half after 1.1 hours, the controlled one after 5.7 hours. A dashed curve that rises even faster is struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
