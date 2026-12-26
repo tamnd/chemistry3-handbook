@@ -1,3 +1,0 @@
-- Added: The detailed plan of volume O3, Physical Organic Chemistry, with the signs, the shared tables with their sources, fourteen chapters, the figures, the labs, the data sets and the list of what nobody has checked.
-- Fixed: The milestone of O3 in the roadmap said that a nitro group speeds the ester about 90 times. It is 104 times for ethyl para-nitrobenzoate against ethyl benzoate in 85 percent ethanol at 30 °C, and the entry now names the substances, the solvent and the temperature.
-- Changed: The labs of O3 in the roadmap. The clock with vitamin C is a link to P2 and P4, and the phenyl esters are a page to read without instructions.
