@@ -1,0 +1,43 @@
+title: Pipes, Pumps and Packed Beds
+budget: 42
+concepts: [friction-factor, pump-curve, cavitation, packed-bed, fluidized-bed]
+figures:
+  - t2-06-opening-tenth-floor
+  - t2-06-three-views-pipe
+  - t2-06-look-here-first
+  - t2-06-needles-along-a-pipe
+  - t2-06-three-purses
+  - t2-06-line-of-pressure
+  - t2-06-check-which-needle
+  - t2-06-friction-chart
+  - t2-06-walk-through-the-chart
+  - t2-06-roughness-under-a-lens
+  - t2-06-rough-pipes
+  - t2-06-width-and-loss
+  - t2-06-price-of-a-pipe
+  - t2-06-bends-and-valves
+  - t2-06-inside-a-pump
+  - t2-06-pump-curve-measured
+  - t2-06-two-curves-agree
+  - t2-06-check-new-point
+  - t2-06-valve-or-slower
+  - t2-06-two-pumps
+  - t2-06-straw-of-ten-metres
+  - t2-06-suction-with-temperature
+  - t2-06-pump-stands-below
+  - t2-06-bubbles-collapse
+  - t2-06-grains-and-ways
+  - t2-06-ergun-two-parts
+  - t2-06-small-grain-large-price
+  - t2-06-void-matters
+  - t2-06-bed-lifts
+  - t2-06-bed-like-a-liquid
+  - t2-06-history-first-fluid-bed
+  - t2-06-data-lab-one-house
+  - t2-06-error-pressure-used-up
+  - t2-06-error-pump-sucks
+  - t2-06-problem-three-tanks
+  - t2-06-summary-flow
+sims: []
+data: [T2/pipe-friction]
+sources: [baloni2025, epanet2020, iapws2012, josephyang2008, martin2003, nikuradse1950, wikipediaaffinity2026, wikipediacavitation2026, wikipediacentrifugal2026, wikipediaergun2026, wikipediafcc2026, wikipediafluidized2026, wikipediafrictionformulae2026, wikipediamoodychart2026, wikipedianikuradse2026, wikipedianpsh2026, wikipediarapidfilter2026, wikipediaslowfilter2026, wikipediatorricelli2026]

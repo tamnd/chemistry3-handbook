@@ -73,6 +73,6 @@ For the second question below. Water flows from left to right through a level pi
 
 ::: check chk:pressure-has-a-price
 1. All taps are closed. The gauge in the cellar shows 4.0 bar. What does a gauge show 12 m higher?
-2. In @fig:pum-check-which-needle all three parts have the same length. Between which two gauges is the difference greatest?
+2. In @fig:pum-check-which-needle all three parts have the same length. Between which two neighbours is the difference greatest?
 3. Water runs down inside an upright pipe, with the same speed everywhere. Two gauges, one above the other, show the same pressure. How large is the friction for each metre?
 :::
