@@ -1,0 +1,53 @@
+# O3, chapter 10. One of six cations and one of seven partners, both lists fixed: lg k = s (N + E) and the half-life, with 1 mol/L of a dissolved partner. The numbers are those of
+# data/O3/mayr-numbers. From lg k = 9 on a dissolved partner is near the limit of diffusion. The still picture is figs/O3/o3-10-pick-a-pair.py.
+inputs:
+  - key: partner
+    label: {en: "Partner, from slow to quick", vi: "Chất phản ứng, từ chậm đến nhanh"}
+    min: 1
+    max: 7
+    step: 1
+    start: 2
+  - key: cation
+    label: {en: "Cation, from hot to calm", vi: "Cation, từ hoạt động đến trầm"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: sum
+    label: {en: "N + E", vi: "N + E"}
+    digits: 2
+  - key: lgk
+    label: {en: "lg k = s (N + E)", vi: "lg k = s (N + E)"}
+    digits: 2
+say:
+  limit:
+    en: "The equation gives a number that no liquid allows. The two cannot react faster than they can meet, so do not trust this constant."
+    vi: "Phương trình cho một con số mà không chất lỏng nào cho phép. Hai chất không thể phản ứng nhanh hơn tốc độ gặp nhau, nên đừng tin hằng số này."
+  once:
+    en: "Over before you can look. This is a rate in a thin solution, and it says nothing about safety."
+    vi: "Xong trước khi bạn kịp nhìn. Đây là tốc độ trong dung dịch loãng, và nó không nói gì về an toàn."
+  wait:
+    en: "You can wait for this one: seconds, minutes or hours. It is a rate in a thin solution, and it says nothing about safety."
+    vi: "Phản ứng này chờ được: vài giây, vài phút hoặc vài giờ. Đây là tốc độ trong dung dịch loãng, và nó không nói gì về an toàn."
+  never:
+    en: "Nobody will wait for this one. But a slow rate is no permission, and it says nothing about safety."
+    vi: "Không ai chờ phản ứng này. Nhưng tốc độ chậm không phải là sự cho phép, và nó không nói gì về an toàn."
+# From the table of the chapter: styrene 0.95 (0.78 + 0) = 0.741 and 0.95 (0.78 - 5.53) = -4.5125; (Z)-but-2-ene 1.09 (-2.44 - 5.53) = -8.6873.
+checks:
+  - in: {partner: 2, cation: 3}
+    out: {sum: 0.78, lgk: 0.741, say: once}
+  - in: {partner: 2, cation: 6}
+    out: {sum: -4.75, lgk: -4.5125, say: wait}
+  - in: {partner: 1, cation: 6}
+    out: {sum: -7.97, lgk: -8.6873, say: never}
+  - in: {partner: 4, cation: 5}
+    out: {sum: 0.48, lgk: 0.4272, say: once}
+  - in: {partner: 6, cation: 1}
+    out: {sum: 18.47, lgk: 11.082, say: limit}
+  - in: {partner: 7, cation: 5}
+    out: {sum: 8.61, lgk: 4.8216, say: once}
+  - in: {partner: 5, cation: 1}
+    out: {sum: 12.15, lgk: 10.3275, say: once}
+  - in: {partner: 1, cation: 5}
+    out: {sum: -7.16, lgk: -7.8044, say: never}

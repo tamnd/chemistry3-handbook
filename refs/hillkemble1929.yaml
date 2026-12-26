@@ -1,0 +1,15 @@
+key: hillkemble1929
+type: article
+title: "On the Raman Effect in Gases"
+authors: [E. L. Hill, E. C. Kemble]
+journal: Proceedings of the National Academy of Sciences of the United States of America
+year: 1929
+volume: 15
+number: 5
+pages: 387-392
+doi: 10.1073/pnas.15.5.387
+accessed: 2026-12-25
+open: true
+note: Only the title and the record at Crossref were read. Rasetti uses this theory in his second paper.
+uses:
+  P5/07: "That a theory of the turning lines was there in 1929 (title only)."

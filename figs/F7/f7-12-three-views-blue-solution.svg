@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f7-12-three-views-blue-solution from figs/F7/f7-12-three-views-blue-solution.py, function views; fig:brk-three-views -->
-<metadata id="m3-figure">{"name": "f7-12-three-views-blue-solution", "source": "figs/F7/f7-12-three-views-blue-solution.py", "function": "views", "labels": ["fig:brk-three-views"], "sha256": "e1d69a8e324b33973d1eaa853a6d3b199f133a315d1ca205310aa047a7a62625", "kind": "three-views", "alt": "Three views of one ion. What you see: a closed flask with a blue solution and a label. What the particles do: a copper ion in the middle with six water molecules, four of them near and two of them farther away, above and below. What the symbols say: the pair eg has fallen into two levels, with x squared minus y squared above and one electron in it, and z squared below with two electrons."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-three-views-blue-solution", "source": "figs/F7/f7-12-three-views-blue-solution.py", "function": "views", "labels": ["fig:brk-three-views"], "sha256": "0cb68fbf040c38a784b247078a69639f35c375839c380d69eaab871bade808b6", "kind": "three-views", "alt": "Three views of one ion. What you see: a closed flask with a blue solution and a label. What the particles do: a copper ion in the middle with six water molecules, four of them near and two of them farther away, above and below. What the symbols say: the pair eg has fallen into two levels, with x squared minus y squared above and one electron in it, and z squared below with two electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

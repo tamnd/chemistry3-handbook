@@ -1,0 +1,16 @@
+key: evans1981
+type: article
+authors: [P. R. Evans, G. W. Farrants, P. J. Hudson]
+title: "Phosphofructokinase: structure and control"
+journal: Philosophical Transactions of the Royal Society of London, Series B
+volume: 293
+number: 1063
+year: 1981
+pages: "53-62"
+doi: 10.1098/rstb.1981.0059
+url: https://www.rcsb.org/structure/4PFK
+accessed: 2026-12-25
+open: true
+note: "The places are in entry 4PFK of the Protein Data Bank, which was read. The paper was not."
+uses:
+  B2/13: "The enzyme with fructose 6-phosphate and with ADP in two kinds of places."

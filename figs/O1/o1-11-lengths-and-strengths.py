@@ -6,11 +6,11 @@ from chb.figlib import FULL, figure
 
 H = 2.35
 INKS = ("#6B7280", "#0F6868", "#BE123C")
-BONDS = [("ethane", 153, 377), ("ethene", 134, 728), ("ethyne", 120, 965)]
+BONDS = [("ethane", 154, 377), ("ethene", 134, 728), ("ethyne", 120, 965)]
 
 
 @figure("o1-11-lengths-and-strengths", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Three rows. Ethane: a bond of 153 picometres, 377 kilojoules per mole. Ethene: 134 picometres, 728. Ethyne: 120 picometres, "
+        alt="Three rows. Ethane: a bond of 154 picometres, 377 kilojoules per mole. Ethene: 134 picometres, 728. Ethyne: 120 picometres, "
             "965. The bar of the strength is cut into the first bond of 377, a second step of 351 and a third step of 237.")
 def lengths(c):
     page(c, FULL, H)
