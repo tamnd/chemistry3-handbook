@@ -12,7 +12,7 @@ Hằng số là một con số, mà trong đó giấu hai thứ khác nhau. Đã
 
 Hãy đo nhiệt của bước $\ce{M + X -> MX}$ trong nước bằng một nhiệt kế tốt. Với nhôm(III) và fluoride, bạn sẽ thấy nước *lạnh đi*. Bước này thu vào 4,6 kJ/mol. Vậy mà hằng số của nó là mười triệu.
 
-::: derivation der:hsb-from-heat-and-entropy (Từ một hằng số và một lượng nhiệt đến entropy) {lean="none: one definition of the Gibbs energy, solved for the entropy"}
+::: derivation der:hsb-from-heat-and-entropy (Từ một hằng số và một lượng nhiệt đến entropy) {lean="none: một định nghĩa của năng lượng Gibbs, giải ra cho entropy"}
 Ta biết $\log K_1$ và nhiệt $\Delta H^\circ$ của bước này ở $T = \qty{298.15}{K}$, cả hai ở cùng một lực ion.
 
 *Trước hết* là năng lượng Gibbs, tính từ hằng số: $\Delta G^\circ = -RT \ln K_1 = -5{,}708 \times \log K_1$ kJ/mol.

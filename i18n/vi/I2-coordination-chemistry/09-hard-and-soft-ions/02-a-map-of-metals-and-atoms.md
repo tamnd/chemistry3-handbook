@@ -12,7 +12,7 @@ Bạn đã xếp mười hai ion bằng một con số. Bây giờ hãy đặt t
 
 Năm 1958, ba nhà hoá học Ahrland, Chatt và Davies nói đến các ion kim loại *lớp a* và *lớp b* [@ahrland1958]. Đó là những cái tên tốt, vì chúng không nói gì ngoài việc có hai nhóm. Năm năm sau, Ralph Pearson đặt cho hai nhóm những cái tên mà ngày nay ai cũng dùng, *cứng* và *mềm*, và xếp thêm rất nhiều chất vào hai cái hộp ấy [@pearson1963]. (Với cả hai bài báo, chúng tôi mới chỉ đọc nhan đề, và kể lại chuyện này theo một bài báo năm 2026 [@alvarado2026].)
 
-::: definition def:hsb-hard-soft (Cứng và mềm, lớp a và lớp b) {lean="none: a description of an order in a table, with a middle that has no sharp edge"}
+::: definition def:hsb-hard-soft (Cứng và mềm, lớp a và lớp b) {lean="none: lời mô tả một thứ tự trong một bảng, với một nhóm giữa không có mép rõ"}
 Một ion kim loại được gọi là *cứng*, hay thuộc lớp a, nếu các hằng số của nó trong nước giảm dần từ fluoride đến iodide. Nó được gọi là *mềm*, hay thuộc lớp b, nếu các hằng số ấy tăng dần. Những ion có bước nhỏ, về phía nào cũng được, thuộc *nhóm giữa*.
 
 Một nguyên tử cho được gọi là cứng nếu các kim loại cứng giữ nó chặt hơn những người họ hàng nặng hơn trong cùng nhóm. Fluorine, oxygen và nitrogen là cứng, còn iodine, lưu huỳnh và phosphorus là mềm. Chlorine và bromine đứng ở khoảng giữa.
@@ -97,7 +97,7 @@ Bây giờ có thể dùng quy tắc vào đúng việc mà nó làm tốt, mộ
 Mười sáu ion kim loại và những gì chương này biết về chúng. Trên màn hình, bạn chọn một ion, đoán, rồi mở ra xem bước từ fluoride sang chloride và quặng chính. Hình in cho thấy ba ion trong số đó.
 :::
 
-::: law law:hsb-ask-for-numbers (Hãy đoán, rồi hỏi một con số) {lean="none: advice for work, no statement about numbers"}
+::: law law:hsb-ask-for-numbers (Hãy đoán, rồi hỏi một con số) {lean="none: một lời khuyên cho công việc, không phải một mệnh đề về con số"}
 Kim loại cứng thường đi với nguyên tử cho cứng, kim loại mềm thường đi với nguyên tử cho mềm. Hãy dùng điều này để đoán. Sau đó hãy hỏi một hằng số, và hãy tin hằng số.
 :::
 
