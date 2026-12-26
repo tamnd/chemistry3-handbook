@@ -20,3 +20,4 @@ open: false
 note: "Only the abstract was read. The numbers come from the database refractiveindex.info (CC0); see data/A2/liquid-films."
 uses:
   A2/05: "The computed spectra of films of ethanol, propan-2-ol, octane, ethanenitrile and ethenylbenzene."
+  P5/04: "The band of the O-H in liquid ethanol, 3336 per centimetre."

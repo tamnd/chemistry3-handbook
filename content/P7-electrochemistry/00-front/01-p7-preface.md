@@ -46,6 +46,6 @@ One author plans and leads this series. AI agents wrote most of the text, the fi
 - A number that we made up for a problem or a figure has the word "invented" beside it.
 - The agent for safety does only this. No person with training in safety has read its pages yet.
 
-**What is not done yet.** No person has read this book as a whole. An AI agent has laid its fourteen chapters side by side, and it looked for signs and numbers that disagree. No person has done one of its home labs, and each of their pages says so. Of some papers we read only the summary, and of a few old ones only the title. The notes of the chapter say which. If you do a lab, you may be the first. Tell us what happened.
+**What is not done yet.** No person has read this book as a whole. An AI agent has laid its fourteen chapters side by side, and it looked for signs and numbers that disagree. The pages with the solutions were not part of that reading. No person has done one of its home labs, and each of their pages says so. Of some papers we read only the summary, and of a few old ones only the title. The notes of the chapter say which. If you do a lab, you may be the first. Tell us what happened.
 
 The book will have mistakes. Please report each one at github.com/tamnd/chemistry3-handbook. The list of changes names every correction.

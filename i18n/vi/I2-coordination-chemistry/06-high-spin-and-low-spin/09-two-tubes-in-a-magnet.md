@@ -16,7 +16,7 @@ reviewed_by: ""
 
 ::: safety {ghs=GHS07,GHS08,GHS09}
 
-- **Nickel.** Bản ghi của nickel(II) sulfate nói: có hại nếu nuốt phải hoặc hít phải (H302, H332), gây kích ứng da (H315), gây dị ứng da, và bụi gây dị ứng hoặc hen (H317, H334), bị nghi gây khuyết tật di truyền (H341), có thể gây ung thư khi hít phải (H350i), có thể gây hại cho thai nhi (H360D), gây tổn thương cho các cơ quan khi tiếp xúc lâu ngày (H372), độc với sinh vật trong nước với ảnh hưởng kéo dài (H410) [@pubchem2026]. Các hợp chất nickel tan được khác cũng phải được đối xử như vậy.
+- **Nickel.** Bản ghi của nickel(II) sulfate nói: có hại nếu nuốt phải hoặc hít phải (H302, H332), gây kích ứng da (H315), gây dị ứng da, và bụi gây dị ứng hoặc hen (H317, H334), bị nghi gây khuyết tật di truyền (H341), có thể gây ung thư khi hít phải (H350i), có thể gây hại cho thai nhi (H360D), gây tổn thương cho các cơ quan khi tiếp xúc lâu ngày (H372), rất độc đối với sinh vật thuỷ sinh với ảnh hưởng kéo dài (H410) [@pubchem2026]. Các hợp chất nickel tan được khác cũng phải được đối xử như vậy.
 - **Các ống luôn đóng kín.** Chỉ người có chuyên môn mới nạp, mở và đổ chúng, và họ làm theo quy trình viết sẵn của phòng thí nghiệm mình. Trang này không thay cho quy trình ấy.
 - **Nam châm của máy hoạt động cả ngày lẫn đêm.** Nó hút đồ bằng sắt với một lực có thể làm người bị thương. Người mang máy tạo nhịp tim hoặc thiết bị cấy trong người thì đứng ngoài vạch kẻ. Ai được đến gần là do người của phòng thí nghiệm nói.
 - **Vỡ thuỷ tinh hoặc đổ dung dịch:** mọi người lùi lại và gọi người có chuyên môn. Không ai chạm vào.

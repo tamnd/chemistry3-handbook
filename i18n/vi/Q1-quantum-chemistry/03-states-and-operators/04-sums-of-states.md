@@ -1,7 +1,7 @@
 ---
 title: Tổng của các trạng thái
 source: content/Q1-quantum-chemistry/03-states-and-operators/04-sums-of-states.md
-source_hash: dc5d41be
+source_hash: d3f0ad7b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các mức thì đứng yên. Nhưng trên đời vẫn có chuyện xảy ra: m
 
 ## Hai cái kim, hai tốc độ {#sec:ope-two-hands}
 
-Định luật về thời gian có một tính chất mà bạn đã biết từ các sợi dây. Nếu hai hàm tuân theo nó thì tổng của chúng cũng tuân theo nó (@def:wav-superposition trong F1). Vậy không có gì cấm một trạng thái gồm một nửa là mức 1 và một nửa là mức 2.
+Định luật về thời gian có một tính chất mà bạn đã biết từ các sợi dây. Nếu hai hàm tuân theo nó thì tổng của chúng cũng tuân theo nó (@def:wav-superposition). Vậy không có gì cấm một trạng thái gồm một nửa là mức 1 và một nửa là mức 2.
 
 Lấy cái hộp 1 nm và cộng hai mức với phần bằng nhau:
 $$ \Psi = \frac{1}{\sqrt2}\left(\psi_1\,\mathrm{e}^{-\mathrm{i}E_1t/\hbar} + \psi_2\,\mathrm{e}^{-\mathrm{i}E_2t/\hbar}\right). $$ {#eq:ope-sum-of-two}

@@ -1,0 +1,16 @@
+key: kamaya2002
+type: article
+authors: [Hideyuki Kamaya, Joseph Silk]
+title: "Observing baryonic dark matter with ALMA"
+journal: Monthly Notices of the Royal Astronomical Society
+volume: 335
+number: 3
+year: 2002
+pages: L62-L66
+doi: 10.1046/j.1365-8711.2002.05853.x
+url: https://arxiv.org/abs/astro-ph/0207349
+accessed: 2026-12-25
+open: true
+note: "The arXiv version was read. It quotes the dipole of HD, about 0.000585 D, from the intensity of the pure rotational spectrum by Trefler and Gush, 1968."
+uses:
+  P5/02: "The dipole of HD, about 0.0006 D, quoted from the measurement of Trefler and Gush."

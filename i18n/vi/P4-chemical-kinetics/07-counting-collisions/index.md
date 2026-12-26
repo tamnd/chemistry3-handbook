@@ -1,7 +1,7 @@
 ---
 title: Đếm va chạm
 source: content/P4-chemical-kinetics/07-counting-collisions/index.md
-source_hash: b0c15a2b
+source_hash: 74f2173f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 2. Trong một đám đông các con số, một nửa là 1 và nửa kia là 3. Trung bình của các bình phương có bằng bình phương của trung bình không?
 3. Câu "rào của một phản ứng là 50 kJ/mol" nói gì về một cuộc gặp?
 
-Đây là câu trả lời. Ở câu 1, nó gần 500: P1 có 476 m/s ở 300 K (P1, Chương 13). Ở câu 2 thì không. Trung bình là 2 và bình phương của nó là 4, nhưng trung bình của 1 và 9 là 5. Trong chương này bạn hay cần trung bình của một tích, và nó không phải là tích của các trung bình. Ở câu 3, nó nói rằng một cuộc gặp có ít năng lượng hơn thế, tính dọc theo đường nối hai tâm, thì không dẫn đến phản ứng (P2, Chương 6, @mod:fas-collision). Nếu câu 3 khó với bạn, trước hết hãy đọc trang ấy. Ở đây chúng ta tháo rời nó ra.
+Đây là câu trả lời. Ở câu 1, nó gần 500: P1 có 476 m/s ở 300 K (P1, Chương 13). Ở câu 2 thì không. Trung bình là 2 và bình phương của nó là 4, nhưng trung bình của 1 và 9 là 5. Trong chương này bạn hay cần trung bình của một tích, và nó không phải là tích của các trung bình. Ở câu 3, nó nói rằng một cuộc gặp có ít năng lượng hơn thế, tính dọc theo đường nối hai tâm, thì không dẫn đến phản ứng (@mod:fas-collision). Nếu câu 3 khó với bạn, trước hết hãy đọc trang ấy. Ở đây chúng ta tháo rời nó ra.
 
 ## Dự đoán
 

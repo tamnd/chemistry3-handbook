@@ -91,7 +91,7 @@ The first steps of $\ce{HCl}$ and $\ce{DCl}$. The ring shows where a perfect spr
 
 ## Who shakes at room temperature? {#sec:vib-who-shakes}
 
-At 0 K all molecules are on the lowest rung. What does a warm room do? Two levels with the distance $\Delta E$ share the molecules in the ratio $\mathrm{e}^{-\Delta E/(k_\mathrm{B}T)}$ (@eq:cha-boltzmann in F1). At 25 °C $k_\mathrm{B}T$ is worth 207 cm⁻¹.
+At 0 K all molecules are on the lowest rung. What does a warm room do? Two levels with the distance $\Delta E$ share the molecules in the ratio $\mathrm{e}^{-\Delta E/(k_\mathrm{B}T)}$ (@eq:cha-boltzmann). At 25 °C $k_\mathrm{B}T$ is worth 207 cm⁻¹.
 
 ::: example ex:vib-who-shakes (Hydrogen chloride and iodine)
 For $\ce{HCl}$ the first step is 2886 cm⁻¹:

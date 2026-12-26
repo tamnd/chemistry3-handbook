@@ -1,0 +1,15 @@
+key: murphy2015
+type: article
+authors: [Jesse R. Murphy, Stefano Donini, T. Joseph Kappock]
+title: "An active site-tail interaction in the structure of hexahistidine-tagged Thermoplasma acidophilum citrate synthase"
+journal: "Acta Crystallographica Section F"
+volume: 71
+number: 10
+year: 2015
+pages: "1292-1299"
+doi: 10.1107/s2053230x15015939
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4601594/
+open: true
+note: "Read for the aspartate and the histidine that make the enol of acetyl coenzyme A. CC BY."
+uses:
+  B2/07: "Which groups of the enzyme take and give the H+ of the join."

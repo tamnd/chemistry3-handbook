@@ -1,0 +1,2 @@
+- Added: the back pages of B1 (tables, a card of the twenty amino acids, words, pictures and data), and six figures for its front pages: one egg before and after the heat, a protein drawn in three ways, the graph of the chapters, the four families, the table of the kit and a plan for six evenings.
+- Fixed: a few sentences of B1 that pointed to the wrong chapter, and the strength of a C-C bond in Chapters 4 and 5, which is now the 350 kJ/mol of Chapter 2.
