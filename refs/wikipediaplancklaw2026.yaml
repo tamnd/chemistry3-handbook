@@ -1,0 +1,11 @@
+key: wikipediaplancklaw2026
+type: web
+title: "Planck's law"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Planck%27s_law
+accessed: 2026-12-27
+open: true
+note: "Read in part, revision 1390148999: the history of the year 1900. The older law of Wien failed at long waves, Rubens told Planck of it, and Planck found a formula within a few days, before 19 October. The year is the year of reading. The works that the page cites were not opened."
+uses:
+  P5/13: "The story of the measurements at long waves in 1900."
