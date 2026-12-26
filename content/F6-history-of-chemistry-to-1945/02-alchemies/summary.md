@@ -23,9 +23,9 @@ Work, test, name, hope, and what stayed. Under each word stands the question tha
 | --- | --- | --- |
 | "it has the density of gold" | gold, tungsten, or a mixture with a hollow | ask what else has this density |
 | "Maria invented the water bath" | a word of the fourteenth century | ask which text says so, and how old it is |
-| "Jabir wrote 3,000 books" | a list with gaps, on which chapters count as books | ask what was counted |
+| "Jabir wrote 3000 books" | a list with gaps, on which chapters count as books | ask what was counted |
 | "the emperor died of the elixir" | a report from a later dynasty | ask who says so, and whether the others say it too |
-| "ancient wisdom, proved for 2,000 years" | the story of the one who lived long | ask how many took it, and what became of all of them |
+| "ancient wisdom, proved for 2000 years" | the story of the one who lived long | ask how many took it, and what became of all of them |
 | "they were only after gold" | one box out of four | look for the vessels, the medicines and the dyes |
 | "an Arab, Greek or Indian master says" | a name that was put there later | look for a word with a birthday |
 

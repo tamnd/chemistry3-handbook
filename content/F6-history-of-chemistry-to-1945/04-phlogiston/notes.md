@@ -38,7 +38,7 @@ A sample that hangs on a balance in a hot oven is an ordinary instrument now, an
 
 ## Where it goes
 
-Chapter 5 opens with the gas that everybody needed here, and with three people who had it. The names of 1787 are in volume F4. What *does* go out of the metal is told in volume S20. Why a candle burns at all, step by step, is in volume P11. And in Chapter 6 a teacher gives each element a weight.
+Chapter 5 opens with the gas that everybody needed here, and with three people who had it. The names of 1787 are in volume F4. What *does* go out of the metal is told in volume S19. Why a candle burns at all, step by step, is in volumes S4 and T9. And in Chapter 6 a teacher gives each element a weight.
 
 ## Read on
 

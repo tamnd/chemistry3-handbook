@@ -67,7 +67,7 @@ For @chk:nmt-chance. All the ways to pick three of six, and one of them is marke
 
 ## Bedpans {#sec:nmt-bedpans}
 
-Florey reminded his people of a number, tells the same encyclopedia page: a human being weighs 3,000 times as much as a mouse [@wikipediapenicillinhistory2026]. If a sick person needs that much more of the powder, where should it come from?
+Florey reminded his people of a number, tells the same encyclopedia page: a human being weighs 3000 times as much as a mouse [@wikipediapenicillinhistory2026]. If a sick person needs that much more of the powder, where should it come from?
 
 The mould grows only where there is air, so it makes a skin on top of a shallow liquid. You do not need a deep pot. You need *surface*. So the laboratory began to look like a kitchen after a flood. They used bottles, tins, milk churns and bedpans from the hospital. The bedpan was the best: flat, with a lid, and with an opening at the side. There were not enough of them in the war. So Heatley drew a better one, and a pottery made it by the hundred [@uarpenicillin2026; @wikipediaheatley2026].
 
