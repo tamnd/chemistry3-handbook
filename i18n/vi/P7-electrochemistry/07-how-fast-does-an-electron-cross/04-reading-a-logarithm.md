@@ -1,7 +1,7 @@
 ---
 title: Đọc một logarit
 source: content/P7-electrochemistry/07-how-fast-does-an-electron-cross/04-reading-a-logarithm.md
-source_hash: d676ea20
+source_hash: 588ba9ab
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Bạn có một điện cực, một chất lỏng và một cái đồng hồ. 
 
 Năm 1905, nhà hoá học Thuỵ Sĩ Julius Tafel mô tả hydrogen thoát ra như thế nào ở những kim loại như thuỷ ngân và chì. Ông thấy rằng quá thế đi theo logarit của dòng điện [@tafel1905]. Đó là 25 năm trước khi có ai viết được phương trình cho ngọn đồi. Ông có một quy tắc rút ra từ các phép đo, có hai con số mà không có lí do.
 
-Cách dùng nó là một hình vẽ. Đặt $\lg|j|$ lên trục ngang và $|\eta|$ lên trục đứng. Xa lúc nghỉ, các điểm nằm trên một đường thẳng (@eq:btv-tafel).
+Cách dùng nó là một hình vẽ. Đặt $\lg|j|$ lên trục ngang và $|\eta|$ lên trục đứng. Xa lúc nghỉ, các điểm nằm trên một đường thẳng @eq:btv-tafel.
 
 - *Độ dốc* là $b$. Từ $b$ bạn có $\alpha$.
 - Chỗ đường thẳng chạm $\eta = 0$ là $\lg j_0$. Ở chỗ này, đường cong đo được đã bỏ đi từ lâu. Nó cong xuống dòng điện 0, và chỉ còn cây thước đi tiếp.

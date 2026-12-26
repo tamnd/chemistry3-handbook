@@ -13,3 +13,4 @@ open: true
 note: "A review with a potential of 70 mV at pH 7 for ubiquinone. Other papers use 100 mV. CC BY-NC-ND. Only the parts on the potentials were read."
 uses:
   B2/04: "The potential of ubiquinone."
+  B2/10: "The potential of ubiquinone."

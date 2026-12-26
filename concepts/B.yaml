@@ -495,7 +495,7 @@
     vi: ti thể
   forms:
     en: [mitochondria]
-  home: B2/10-the-respiratory-chain
+  home: B2/10-the-respiratory-chain/01-a-wall-with-a-road
   prerequisites: [lipid-bilayer]
 - id: respiratory-chain
   term:
@@ -503,7 +503,7 @@
     vi: chuỗi hô hấp
   forms:
     en: [respiratory chains]
-  home: B2/10-the-respiratory-chain
+  home: B2/10-the-respiratory-chain/01-a-wall-with-a-road
   prerequisites: [mitochondrion, electron-carrier]
 - id: proton-pump
   term:
@@ -511,7 +511,7 @@
     vi: bơm proton
   forms:
     en: [proton pumps]
-  home: B2/10-the-respiratory-chain
+  home: B2/10-the-respiratory-chain/03-lift-a-proton
   prerequisites: [respiratory-chain]
 - id: chemiosmosis
   term:

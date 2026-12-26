@@ -1,0 +1,11 @@
+key: wikipediathermaleffusivity2026
+type: web
+title: "Thermal effusivity"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Thermal_effusivity
+accessed: 2026-12-26
+open: true
+note: "The temperature where two bodies touch, and a table in kJ/(m2 K s^0.5): skin 1.0, wool 0.07, pine 0.36 to 0.66, water 1.6, stainless steel 7.23, aluminium 23.7. We did not open the works that the page cites. The year is the year of reading."
+uses:
+  T2/03: "The number for skin and for wool, and the check of the others."

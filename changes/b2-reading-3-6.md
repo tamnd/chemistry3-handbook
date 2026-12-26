@@ -1,0 +1,1 @@
+- Fixed: after the second reading of Chapters 3 and 6 of B2: the picture of the phosphoryl transfer has the arrow of the O-H bond, the path of the H⁺ from sugar to lactate names all its steps, the lab with four cups says which scale it needs, and some sentences are more exact.
