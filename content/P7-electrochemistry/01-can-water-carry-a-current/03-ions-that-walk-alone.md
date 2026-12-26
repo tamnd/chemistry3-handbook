@@ -93,7 +93,7 @@ What is $\Lambda^\circ$ of ethanoic acid at 25 °C?
 *By bricks.* $\lambda^\circ(\ce{H+}) + \lambda^\circ(\ce{CH3COO-}) = 350 + 40.8 = 390.8$, in $10^{-4}$ S m²/mol.
 
 *A second way, without any single ion.* Take three strong substances at 18 °C, each with a line that a ruler can follow. Hydrochloric acid has the $\ce{H+}$ that we want, and a chloride that we do not want. Sodium ethanoate has the right negative ion, and a sodium too many. Table salt has exactly the two that are too many. So
-$$ \Lambda^\circ = 379.0 + 78.1 - 109.0 = 348.1. $$
+$$ \Lambda^\circ = \qty{379.0}{} + \qty{78.1}{} - \qty{109.0}{} = \qty{348.1}{}. $$
 The table has 347.0, in brackets, because the authors computed it. Our two numbers differ from each other by 43, and there the temperature speaks: seven degrees.
 :::
 

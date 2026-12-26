@@ -1,0 +1,15 @@
+key: rodrigues2021
+type: article
+authors: [Daniela Rodrigues Silva, Lucas de Azevedo Santos, Trevor A. Hamlin, Célia Fonseca Guerra, Matheus P. Freitas, F. Matthias Bickelhaupt]
+title: "The gauche effect in XCH2CH2X revisited"
+journal: ChemPhysChem
+volume: 22
+number: 7
+pages: "641-648"
+year: 2021
+doi: 10.1002/cphc.202100090
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8048458/
+open: true
+note: "CC BY 4.0. The four ethanes with two equal halogens, computed and cut into parts."
+uses:
+  O3/03: "Only fluorine prefers the gauche form; the loan and the push in the four molecules."

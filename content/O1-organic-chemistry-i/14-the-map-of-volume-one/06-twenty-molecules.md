@@ -55,7 +55,7 @@ One card of the twenty, with its answer in three strips.
 The products are drawn in @fig:map-answers-one and @fig:map-answers-two. The table says which gate decides, and where the matter stands in this volume.
 
 ::: figure fig:map-answers-one {fig=o1-14-answer-pictures-one-to-ten width=1}
-The products of cards 1 to 10. Both hands come in equal parts on card 1 for the first chloride, on card 8, on card 9 from (*Z*), and on card 10.
+The products of cards 1 to 10. Both hands come in equal parts on card 1 for the first bromide, on card 8, on card 9 from (*Z*), and on card 10.
 :::
 
 ::: figure fig:map-answers-two {fig=o1-14-answer-pictures-eleven-to-twenty width=1}
@@ -64,7 +64,7 @@ The products of cards 11 to 20. Two of them have a hand, 3-bromobut-1-ene on car
 
 | Card | What comes out, and why | Gate | Chapter |
 | ---- | ------------------------------------------------ | ------------ | ------ |
-| 1 | Two chlorides. The proton goes to the end and leaves a cation beside a branched carbon atom. A hydrogen atom moves over with its pair, and the plus sign gets a better place. Some cations are caught before it happens, and some after. | charges | 10 |
+| 1 | Two bromides, and the one with the moved hydrogen atom is the main one. The proton goes to the end and leaves a cation beside a branched carbon atom. The hydrogen atom there moves over with its pair, and the plus sign gets a better place. Few cations are caught before it happens [@soderberg2022rearrangement]. | charges | 10 |
 | 2 | The (*S*) sulfide. Sulfur is a rich pair and a weak base, so it goes to carbon. It comes from behind, and the centre turns. | shape | 8 |
 | 3 | Mostly 2-methylpropan-2-ol, with some 2-methylpropene. The carbon atom is shut from behind, so bromide leaves first. The cation is caught by water or loses a proton. | charges | 8, 9 |
 | 4 | Two alkenes. The inner one has about 70 %, for its pass is lower. No ether to speak of. | hill | 9 |

@@ -1,0 +1,14 @@
+key: royer2023
+type: article
+authors: [Sarah-Jeanne Royer, Francesco Greco, Michaela Kogler, Dimitri D. Deheyn]
+title: "Not so biodegradable: Polylactic acid and cellulose/plastic blend textiles lack fast biodegradation in marine waters"
+journal: "PLOS ONE"
+volume: 18
+number: 5
+year: 2023
+pages: "e0284681"
+doi: 10.1371/journal.pone.0284681
+open: true
+note: "Read in full. Licence CC BY 4.0. One of the four authors works for a company that makes fibres from cellulose; the paper declares no competing interests. The numbers are in data/E2/cloth-in-the-sea."
+uses:
+  E2/11: "Cloth of five materials in the sea, and the carbon dioxide from it in 28 days."

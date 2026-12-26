@@ -6,11 +6,11 @@ from chb.figlib import FULL, figure
 
 H = 2.9
 ROWS = [(n, nm) for n, nm in (*sorted(PLAIN.items()), *CAROTENE.items())]
-assert [round(per_mole(nm)) for _, nm in ROWS] == [551, 464, 413, 265] and [round(per_mole(v)) for v in (400, 700)] == [299, 171]
+assert [round(per_mole(nm)) for _, nm in ROWS] == [551, 464, 394, 265] and [round(per_mole(v)) for v in (400, 700)] == [299, 171]
 
 
 @figure("o1-11-row-of-levels", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 413 for "
+        alt="Four pairs of levels, a full one below and an empty one above. The step is 551 kilojoules per mole for two double bonds, 464 for three, 394 for "
             "four and 265 for eleven. A strip from 171 to 299 marks the light that eyes see. Only the last empty level lies in it.")
 def levels(c):
     page(c, FULL, H)

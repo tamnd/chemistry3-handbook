@@ -223,7 +223,7 @@ symbols:
     local: false
   - latex: e
     macro: ""
-    meaning: "share of the small radicals that start a chain; many books write f. The base of the exponential is upright"
+    meaning: "share of the small radicals that start a chain; many books write f. The excess of one hand in O1 has the same letter, and the base of the exponential is upright"
     concept: radical-initiator
     volume: M1/07-joining-by-chains
     local: false
@@ -323,3 +323,45 @@ symbols:
     concept: semicrystalline-polymer
     volume: M1/13-hard-soft-and-stretchy
     local: false
+  - latex: N_{>x}
+    macro: ""
+    meaning: "share of the chains that are longer than x units"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: w_{>x}
+    macro: ""
+    meaning: "share of the mass that sits in chains longer than x units"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "side of the square whose area is the sum of the walk from one unit"
+    concept: flory-distribution
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: b
+    macro: ""
+    meaning: "mean number of units in the branch behind a link"
+    concept: gel-point
+    volume: M1/06-networks-and-gels
+    local: true
+  - latex: u
+    macro: ""
+    meaning: "chance that the way through an arm comes to an end"
+    concept: gel-point
+    volume: M1/06-networks-and-gels
+    local: true
+  - latex: w_\mathrm{sol}
+    macro: ""
+    meaning: "share of the mass that is not in the net"
+    concept: polymer-network
+    volume: M1/06-networks-and-gels
+    local: true
+  - latex: \rho
+    macro: ""
+    meaning: "share of the arms that sit on units with more than two arms"
+    concept: gel-point
+    volume: M1/06-networks-and-gels
+    local: true
