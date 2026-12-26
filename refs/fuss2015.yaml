@@ -1,0 +1,14 @@
+key: fuss2015
+type: article
+authors: ["Colin B. Fuss", "Charles T. Driscoll", "John L. Campbell"]
+title: "Recovery from chronic and snowmelt acidification: Long-term trends in stream and soil water chemistry at the Hubbard Brook Experimental Forest, New Hampshire, USA"
+journal: "Journal of Geophysical Research: Biogeosciences"
+volume: "120"
+number: "11"
+year: 2015
+pages: "2360-2374"
+doi: "10.1002/2015JG003063"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/07: "How slowly the stream of Hubbard Brook gets less sour."
