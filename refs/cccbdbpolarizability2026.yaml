@@ -9,3 +9,4 @@ open: true
 note: A list of polarizabilities in cubic ångström, each with a short label of its source. The collections behind the labels were not opened. The value of hydrogen, 0.667, is that of the theory to all its digits.
 uses:
   Q1/09: The polarizabilities of ten atoms in the data set soft-atoms, and those of N, N2 and H2.
+  P5/07: "The polarizabilities of H, H2, He and N2."

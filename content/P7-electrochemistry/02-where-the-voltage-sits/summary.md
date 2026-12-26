@@ -26,7 +26,7 @@ Where volts can sit, and what you can learn about each place. The thick frames a
 | $\tilde\mu_\mathrm{B} = \mu_\mathrm{B} + z_\mathrm{B}F\varphi$ | @eq:sit-sum | always, as the split of one sum into two names |
 | $\tilde\mu_\mathrm{B}^{\,1} = \tilde\mu_\mathrm{B}^{\,2}$ | @eq:sit-equal | at rest, for a particle that can cross |
 | change of a step $= \frac{RT}{zF}\ln\frac{c_\text{new}}{c_\text{old}}$ | @eq:sit-change | a metal in a thin solution of its ions |
-| $E = -(\tilde\mu_\mathrm{e}^\mathrm{right} - \tilde\mu_\mathrm{e}^\mathrm{left})/F$ | @eq:sit-meter | two wires of one metal at one temperature |
+| $E = -(\tilde\mu_\mathrm{e}^\text{right} - \tilde\mu_\mathrm{e}^\text{left})/F$ | @eq:sit-meter | two wires of one metal at one temperature |
 | $E_\text{hydrogen} = E_\text{reference} + E_\text{of the reference}$ | @eq:sit-ruler | one temperature, and the junctions left out |
 | $E = E^\circ - \frac{RT}{F}\ln\frac{c(\ce{Cl-})}{c^\circ}$ | @eq:sit-chloride | silver chloride in a thin solution of chloride |
 | $\varphi_2 - \varphi_1 = (t_- - t_+)\frac{RT}{F}\ln\frac{c_2}{c_1}$ | @eq:sit-junction | one salt with ions of one charge, no current |

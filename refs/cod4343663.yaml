@@ -1,0 +1,11 @@
+key: cod4343663
+type: web
+title: "Crystallography Open Database, entry 4343663: a hydrate of iron(III) with six water molecules round the metal"
+publisher: Crystallography Open Database
+year: 1977
+url: https://www.crystallography.net/cod/4343663.html
+accessed: 2026-12-25
+open: true
+note: "No temperature is given. It takes the places of the atoms from N. J. Hair and J. K. Beattie, Inorganic Chemistry 16, 1977, pages 245 to 250. The paper was not opened."
+uses:
+  I2/12: "The distances from iron(III) to its six water molecules."

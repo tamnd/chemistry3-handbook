@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử hydrogen nào?
 source: content/O1-organic-chemistry-i/12-radicals/03-which-hydrogen.md
-source_hash: 308775ed
+source_hash: 96d41383
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Từ các alkane khác cũng ra gần những con số ấy, và một giáo tr�
 
 *Lời giải.* Các tích là $9 \times 1 = 9$ và $1 \times 5 = 5$, tổng là 14. Như thế có $9/14 = 64\ \%$ 1-chloro-2-methylpropane và $5/14 = 36\ \%$ 2-chloro-2-methylpropane.
 
-*Kiểm tra.* Đo được 65 và 35 [@openstaxhalogenation2024]. Hydrogen bậc ba là hydrogen ra đi dễ nhất, vậy mà chloride *bậc một* lại là sản phẩm chính. Chín cái chậm thắng một cái nhanh.
+*Kiểm tra.* Một bài giảng ở Yale cho 64 và 36 là phần của hai sản phẩm [@mcbride2011]. Bài giảng không nêu thí nghiệm nào, nên các số ấy có thể đến từ cùng một phép tính như của chúng ta. Hydrogen bậc ba là hydrogen ra đi dễ nhất, vậy mà chloride *bậc một* lại là sản phẩm chính. Chín cái chậm thắng một cái nhanh.
 :::
 
 @fig:rad-share-area vẽ một tổng như thế thành hình. Bề ngang của mỗi khối là số hydrogen, chiều cao là tốc độ của mỗi hydrogen, và diện tích là phần.
@@ -98,15 +98,15 @@ Một vòng benzene ở ngay bên cạnh cũng làm như thế, và ở đó li�
 
 ## Một trang không thể đúng {#sec:rad-printed}
 
-Chúng tôi tìm phần của các sản phẩm từ 2-methylpropane và chlorine trên năm trang mở cho sinh viên. Bốn trang in 35 % chloride bậc một và 65 % chloride bậc ba [@reusch2023; @clark2024; @morsch2019; @potsdamradicals2026]. Một trang in ngược lại [@openstaxhalogenation2024]. Ai đúng?
+Chúng tôi tìm phần của các sản phẩm từ 2-methylpropane và chlorine trên bốn trang mở cho sinh viên và trong một bài giảng mở. Bốn trang ấy in 35 % chloride bậc một và 65 % chloride bậc ba [@reusch2023; @clark2024; @morsch2019; @potsdamradicals2026]. Bài giảng thì ngược lại, với 64 % và 36 % [@mcbride2011]. Ai đúng?
 
-Ở đây bạn không có khí và không có đèn, nhưng bạn có @eq:rad-rate. Hãy tin lời bốn trang kia. Khi ấy hydrogen bậc ba có 65 %, và mỗi hydrogen trong chín cái còn lại có $35/9 = 3{,}9\ \%$. Tốc độ sẽ là $65/3{,}9 = 16{,}7$. Nhưng chính các trang ấy, hoặc các trang bên cạnh, nói rằng một hydrogen bậc ba ra đi dễ hơn một hydrogen bậc một khoảng năm lần. Cũng phép tính ấy cho trang thứ năm ra $35/(65/9) = 4{,}8$. @fig:rad-printed đặt cả hai cạnh phép tính với tốc độ 5.
+Ở đây bạn không có khí và không có đèn, nhưng bạn có @eq:rad-rate. Hãy tin lời bốn trang ấy. Khi ấy hydrogen bậc ba có 65 %, và mỗi hydrogen trong chín cái còn lại có $35/9 = 3{,}9\ \%$. Tốc độ sẽ là $65/3{,}9 = 16{,}7$. Nhưng chính các trang ấy, hoặc các trang bên cạnh, nói rằng một hydrogen bậc ba ra đi dễ hơn một hydrogen bậc một khoảng năm lần. Cũng phép tính ấy cho bài giảng ra $36/(64/9) = 5{,}1$. @fig:rad-printed đặt cả hai cạnh phép tính với tốc độ 5.
 
 ::: figure fig:rad-printed {fig=o1-12-a-printed-exchange width=1}
 Hai cách in một phép đo, và phép tính với các tốc độ 1 và 5. Cột cuối có tốc độ của hydrogen duy nhất ở giữa, suy ra từ mỗi hàng.
 :::
 
-Vậy hai con số đã bị đổi chỗ trên bốn trang ấy. Các trang có cùng những từ, và có vẻ một trang đã là khuôn cho các trang khác. Bốn chọi một ở đây không phải là một cuộc bỏ phiếu. Một dòng tính nặng hơn bốn trang nói cùng một điều. Nói cho thật thà: chúng tôi chưa mở bài báo có phép đo đầu tiên. Điều chúng tôi nói được là 65 % chloride bậc ba không hợp với tốc độ 5, còn 35 % thì hợp.
+Vậy hai con số đã bị đổi chỗ trên bốn trang ấy. Các trang có cùng những từ, và có vẻ một trang đã là khuôn cho các trang khác. Bốn chọi một ở đây không phải là một cuộc bỏ phiếu. Một dòng tính nặng hơn bốn trang nói cùng một điều. Nói cho thật thà: chúng tôi chưa mở bài báo có phép đo đầu tiên. Điều chúng tôi nói được là 65 % chloride bậc ba không hợp với tốc độ 5, còn 36 % thì hợp.
 
 ::: check chk:rad-main-bromide
 1. @fig:rad-check-bromide có bốn phân tử. Với một nguyên tử bromine, sản phẩm chính trong mỗi trường hợp là gì?

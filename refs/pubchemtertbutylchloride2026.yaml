@@ -9,3 +9,4 @@ open: true
 note: "Highly flammable liquid and vapour (H225), boiling point 50.9 °C, may cause irritation."
 uses:
   O3/05: "The hazard of tert-butyl chloride at its first mention."
+  O3/11: "The hazard of tert-butyl chloride at its first mention."

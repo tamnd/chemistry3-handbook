@@ -1,0 +1,13 @@
+key: gotfryd2005
+type: article
+authors: ["Leszek Gotfryd"]
+title: "Solvent extraction of nickel(II) sulphate contaminants"
+journal: "Physicochemical Problems of Mineral Processing"
+volume: "39"
+year: 2005
+pages: "117-128"
+accessed: 2026-12-25
+open: true
+note: "Read in part: abstract, table 4, conclusions. Address: https://www.journalssystem.com/ppmp/pdf-79381-15446?filename=Solvent+extraction+of.pdf"
+uses:
+  I2/13: "The pH at which half of a metal is in the oil, for three extractants."
