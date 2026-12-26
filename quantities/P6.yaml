@@ -439,3 +439,8 @@
   dim: 1
   unit: 1
   home: P6/13-neighbours-on-a-grid
+- symbol: \Phi
+  name: traffic through one unit of area in one second
+  dim: L^-2 T^-1
+  unit: 1/(m^2 s)
+  home: P6/14-rates-from-counting

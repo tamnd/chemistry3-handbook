@@ -1,0 +1,15 @@
+key: spiegel2026
+type: article
+authors: ["Maciej Spiegel", "Marcin Mączyński"]
+title: "When Can a Computed Pt(II) Substitution Rate Be Trusted? A DFT Framework with Four Reliability Diagnostics Applied to Cisplatin"
+journal: "International Journal of Molecular Sciences"
+volume: "27"
+number: 21
+year: 2026
+pages: "9887"
+doi: "10.3390/ijms27219887"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC13764145): the passages with the measured rate constants that it reports from others."
+uses:
+  I2/13: "The measured rate constant of the first exchange at 25 °C, and other measurements beside it."

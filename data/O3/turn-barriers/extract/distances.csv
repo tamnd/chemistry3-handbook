@@ -1,0 +1,6 @@
+molecule,end_1,end_2,middle_bond_angstrom,nearest_in_the_gap_form_angstrom,nearest_on_top_angstrom
+methanol,H,H,1.427,2.323,2.113
+ethane,H,H,1.536,2.529,2.315
+1-1-1-trifluoroethane,H,F,1.494,2.657,2.411
+hexafluoroethane,F,F,1.560,2.740,2.441
+1-1-1-trichloroethane,H,Cl,1.550,2.915,2.606

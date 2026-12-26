@@ -13,7 +13,7 @@ One question, "who can cross?", and three answers. Each has its own condition an
 3. A few nanometres of wall turn a small voltage into a field that air could not bear.
 4. When one ion cannot cross and the others can, the others come to rest. The product of the plus and the minus ion is then equal on both sides (@def:wal-donnan-equilibrium).
 5. The voltage of a gel depends on the ratio of its fixed charges to the salt outside. Much salt hides the charges. This is also why an exchange membrane stops choosing in strong salt.
-6. When several ions cross and none of them can come to rest, the voltage is the one at which their flows carry no charge together (@eq:wal-zero-current).
+6. When several ions cross and none of them can come to rest, the voltage is the one at which their flows carry no charge together @eq:wal-zero-current.
 7. In the equation of Goldman each ion counts with its permeability *times* its concentration. A leak of a hundredth can move the voltage by a tenth.
 8. Rest is not equilibrium. The leaks go on, and a pump pays for them.
 9. A signal of a nerve is a wall that changes its choice. The concentrations hardly notice.

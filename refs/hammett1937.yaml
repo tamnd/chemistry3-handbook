@@ -1,0 +1,13 @@
+key: hammett1937
+type: article
+authors: [Louis P. Hammett]
+title: "The effect of structure upon the reactions of organic compounds. Benzene derivatives"
+journal: Journal of the American Chemical Society
+volume: 59
+year: 1937
+pages: "96-103"
+doi: 10.1021/ja01280a022
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/07: "For the history note: one of the two papers to which the equation is usually dated. Only the title."

@@ -1,0 +1,1 @@
+- Changed: Chapter 11 of O1 no longer rests on a textbook whose publisher does not allow this use. Its numbers now come from the papers and from other open pages. The p$K_\mathrm{a}$ of methane is now about 56, the bond of ethane 154 pm, and the tetraene takes up light at 304 nm.

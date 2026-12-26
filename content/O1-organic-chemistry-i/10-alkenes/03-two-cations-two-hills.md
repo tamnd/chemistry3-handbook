@@ -86,19 +86,19 @@ Something else in the dissertation did not fit. When she mixed propene and hydro
 
 ## The charge that moves {#sec:alk-moves}
 
-3-Methylbut-1-ene takes up hydrogen chloride. You know what to do. The proton goes to the end, the plus sign is on the second carbon atom, and chloride goes there. The product is 2-chloro-3-methylbutane. It forms, but a substantial part of the product is something else: 2-chloro-*2*-methylbutane [@libretexts2026i]. The chlorine sits on a carbon atom that never had a double bond. How did it get there?
+3-Methylbut-1-ene takes up hydrogen bromide. You know what to do. The proton goes to the end, the plus sign is on the second carbon atom, and bromide goes there. The product should be 2-bromo-3-methylbutane. But an open textbook says that little or none of it forms. Most of the product is something else: 2-bromo-*2*-methylbutane [@soderberg2022rearrangement]. The bromine sits on a carbon atom that never had a double bond. How did it get there?
 
 Look at the cation in the second state of @fig:alk-hydrogen-moves. The plus sign is on a secondary carbon atom. Its neighbour carries two groups $\ce{CH3}$ and one hydrogen atom. If this hydrogen atom goes over *with its pair*, it fills the poor place. Now the neighbour is poor. But the neighbour has three alkyl groups. The secondary cation has become a tertiary one.
 
 ::: figure fig:alk-hydrogen-moves {fig=o1-10-hydrogen-moves-over width=1}
-A hydrogen atom moves to the next carbon atom and takes its pair along. The cation is lower in energy afterwards. The chloride ion can come before or after.
+A hydrogen atom moves to the next carbon atom and takes its pair along. The cation is lower in energy afterwards. The bromide ion can come before or after.
 :::
 
 ::: definition def:alk-rearrangement (Rearrangement) {lean="none: a definition, with nothing to prove"}
 In a **rearrangement** an atom or a group moves to another place in the same molecule. Beside a cation it takes its pair along, and the plus sign goes to the atom that it has left.
 :::
 
-There are always two possibilities now, and they race. The chloride ion can come at once, or the hydrogen atom can move first. So you get both products, and we have found no measured ratio that we could print. When you foretell an addition over a cation, look at the neighbours each time. Is there one that would be a better place for the plus sign? Then say "both", and name both.
+There are always two possibilities now, and they race. The bromide ion can come at once, or the hydrogen atom can move first. With this alkene the move wins most of the time. We have found no measured ratio that we could print. When you foretell an addition over a cation, look at the neighbours each time. Is there one that would be a better place for the plus sign? Then name both products, and say that the second one can be the main one.
 
 ::: check chk:alk-where-h-goes
 Six alkenes in @fig:alk-check-where take up hydrogen bromide over a cation. Mark the carbon atom that gets the proton. For which one can you not decide, and for which one do you expect a rearrangement?

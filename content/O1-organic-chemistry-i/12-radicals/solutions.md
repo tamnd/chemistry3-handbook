@@ -21,7 +21,7 @@ title: Solutions
 ::: answer chk:rad-main-bromide
 1. A gives 2-bromobutane, and B gives 2-bromo-2-methylbutane. C gives 1-bromo-2,2-dimethylpropane. In D the bromine sits on the carbon atom beside the ring.
 2. C. All its twelve hydrogen atoms are alike, so there is only one product with one bromine atom.
-3. For the first one. Bromine takes the tertiary hydrogen of 2-methylpropane nearly every time. The second chemist can use chlorine, and then about 65 % of the product with one chlorine atom is the right one, but 35 % is not, and somebody has to separate them.
+3. For the first one. Bromine takes the tertiary hydrogen of 2-methylpropane nearly every time. The second chemist can use chlorine, and then about 64 % of the product with one chlorine atom is the right one, but 36 % is not, and somebody has to separate them.
 4. A step that goes so far down has a pass near its start, so fluorine hardly feels which hydrogen it takes. Expect shares near pure chance, 75 % and 25 %.
 :::
 
@@ -108,14 +108,14 @@ Step 5 is a turn by its count: one radical in, one radical out. But the count do
 :::
 
 ::: answer exr:rad-shares-to-rates
-1. 4.8, 4.7, 16.5 and 24 %. 2. Yes: 43 % for nine, so 4.8 % for each. 3. 3.5 and 5.0. 4. They were probably computed and not measured.
+1. 4.0 and 5.1. 2. 23 %. 3. 8.3 %. Yes, yours is 2.8 times as large. 4. 75, 17 and 8 %. A rate holds only for its temperature.
 :::
 
 ::: solution exr:rad-shares-to-rates
-1. $29/6 = 4.83$, $14/3 = 4.67$, $33/2 = 16.5$ and $24/1 = 24$.
-2. The two values differ by 0.16. A change of half a percent in the 14 moves the second one by 0.17, so they agree. Together it is $43/9 = 4.78\ \%$.
-3. $16.5/4.78 = 3.45$ and $24/4.78 = 5.02$.
-4. With the rates 1, 3.5 and 5 the sum is $9 + 7 + 5 = 21$, and the shares are $6/21 = 29$, $3/21 = 14$, $7/21 = 33$ and $5/21 = 24\ \%$. All four fit to the last digit. Real measurements seldom do that. So this row is the answer of a problem in that book and not a test of the rule. If you count it as evidence, you count the rule twice.
+1. Propane: $(57/2)/(43/6) = 3.98$ for a secondary hydrogen. 2-Methylpropane: $36/(64/9) = 5.06$ for a tertiary one.
+2. The products of number and rate are $9 \times 1 = 9$, $2 \times 3.98 = 7.96$ and $1 \times 5.06 = 5.06$, with the sum 22.0. So the tertiary chloride has $5.06/22.0 = 23\ \%$.
+3. One of twelve hydrogens is tertiary, and $1/12 = 8.3\ \%$. Your share is $23/8.3 = 2.8$ times as large. This agrees with "about three times". It is a weak test, because a word like "about" lets many numbers pass.
+4. Then only the number counts: $9/12 = 75$, $2/12 = 17$ and $1/12 = 8\ \%$. When it is hot enough, nearly every hit takes a hydrogen, wherever it sits. So a table of rates is good only near the temperature at which it was measured. The lecture does not say which temperature belongs to its numbers.
 :::
 
 ::: answer exr:rad-brown-glass

@@ -1,0 +1,42 @@
+# O3, chapter 3. Butane from the end of its middle bond, and the energy of the gas against the angle of the two methyl groups. The curve has the
+# six terms of the fit to measurements in NIST CCCBDB (data/O1/turning-curves): 242, 43, 1146, 40, -6, -36 per cm, each times
+# (1 - cos n(180 - angle)) / 2. The still picture is figs/O3/o3-03-butane-forms-turn.py.
+inputs:
+  - key: angle
+    label: {en: "Angle between the methyl groups, degrees", vi: "Góc giữa hai nhóm metyl, độ"}
+    min: 0
+    max: 360
+    step: 2
+    start: 180
+readout:
+  - key: energy
+    label: {en: "Energy above the anti form", vi: "Năng lượng cao hơn dạng anti"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: hundred
+    label: {en: "Molecules at this angle at 298 K, for each 100 at 180°", vi: "Số phân tử ở góc này tại 298 K, ứng với mỗi 100 phân tử ở 180°"}
+    unit: ""
+    digits: 1
+say:
+  anti:
+    en: "The anti form, the lowest one: the two methyl groups are as far apart as they can be."
+    vi: "Dạng anti, dạng thấp nhất: hai nhóm metyl ở xa nhau nhất có thể."
+  gauche:
+    en: "A gauche form: a second valley, a little higher. There are two of them, one on each side."
+    vi: "Một dạng gauche: thung lũng thứ hai, cao hơn một chút. Có hai dạng như vậy, mỗi bên một dạng."
+  top:
+    en: "On top: every bond behind stands near a bond in front."
+    vi: "Trên đỉnh: mỗi liên kết phía sau ở gần ngay sau một liên kết phía trước."
+  between:
+    en: "On a slope. Molecules pass here, and few of them are here at any moment."
+    vi: "Trên sườn đồi. Các phân tử đi qua đây, và ở mỗi thời điểm chỉ có ít phân tử ở đây."
+# By hand: at 0 degrees the odd terms count in full, (242 + 1146 - 6) x 0.0119627 = 16.53; 298 K: R T = 2.4777 kJ/mol.
+checks:
+  - in: {angle: 180}
+    out: {energy: 0, hundred: 100, say: anti}
+  - in: {angle: 0}
+    out: {energy: 16.53239611999, hundred: 0.12652944856856, say: top}
+  - in: {angle: 62}
+    out: {energy: 2.83082096979443, hundred: 31.901565039438, say: gauche}
+  - in: {angle: 150}
+    out: {energy: 7.03838473035234, hundred: 5.83858584738007, say: between}
