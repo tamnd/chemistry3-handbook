@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a3-03-lab-line-of-drops from figs/A3/a3-03-lab.py, function drops; fig:det-lab-line -->
-<metadata id="m3-figure">{"name": "a3-03-lab-line-of-drops", "source": "figs/A3/a3-03-lab.py", "function": "drops", "labels": ["fig:det-lab-line"], "sha256": "6a73ce8c407b94eaeea5a2c406d4196d9747d81d5a77949ba792f55c48d42e61", "kind": "graph", "alt": "An empty graph with a grid. Across: drops of food colour in a litre from 0 to 4. Up: the light that is missing, from 0 to 20 percent. A faint broken line goes from zero to 18 percent at 4 drops."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-lab-line-of-drops", "source": "figs/A3/a3-03-lab.py", "function": "drops", "labels": ["fig:det-lab-line"], "sha256": "3d65866b178f8eb7398cfd3f31562ef27ca42d0836c256c6340ba96fce69ffca", "kind": "graph", "alt": "An empty graph with a grid. Across: drops of food colour in a litre from 0 to 4. Up: the light that is missing, from 0 to 20 percent. A faint broken line goes from zero to 18 percent at 4 drops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

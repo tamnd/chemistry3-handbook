@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.9pt" height="212.47pt" viewBox="0 0 366.9 212.47">
 <!-- figure b3-01-summary-evidence from figs/B3/b3-01-summary-evidence.py, function summary_evidence; fig:tfp-summary -->
-<metadata id="m3-figure">{"name": "b3-01-summary-evidence", "source": "figs/B3/b3-01-summary-evidence.py", "function": "summary_evidence", "labels": ["fig:tfp-summary"], "sha256": "9f690d1748edd058e1b835c451c80c5f23ed1d74c3da9ca3a6923d1ce644e99c", "kind": "drawing", "alt": "Four rows. An enzyme asks which substance is needed, a label asks which one goes in, a count of the letters asks whether the order is free, and the shape with two strands asks whether it can be copied. Beside each stands the doubt that is left."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-summary-evidence", "source": "figs/B3/b3-01-summary-evidence.py", "function": "summary_evidence", "labels": ["fig:tfp-summary"], "sha256": "ba00a3cc193b57e4691aec18ad088ac8fd522f4e532f33f491c7641f466f78ac", "kind": "drawing", "alt": "Four rows. An enzyme asks which substance is needed, a label asks which one goes in, a count of the letters asks whether the order is free, and the shape with two strands asks whether it can be copied. Beside each stands the doubt that is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

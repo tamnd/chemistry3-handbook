@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-02-kaw-ladder from figs/E2/e2-02-ladders.py, function ladder; fig:mvl-kaw-ladder -->
-<metadata id="m3-figure">{"name": "e2-02-kaw-ladder", "source": "figs/E2/e2-02-ladders.py", "function": "ladder", "labels": ["fig:mvl-kaw-ladder"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "A scale of powers of ten from 10 to the minus 7 to 100, for the ratio of air and water. 22 substances stand on it. At the left nitric acid and hydrogen peroxide, then ethanoic acid, phenol, ethanol, DDT, ammonia and propanone. In the middle naphthalene and sulfur dioxide. At the right benzene, mercury, carbon dioxide, methane and oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-kaw-ladder", "source": "figs/E2/e2-02-ladders.py", "function": "ladder", "labels": ["fig:mvl-kaw-ladder"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "A scale of powers of ten from 10 to the minus 7 to 100, for the ratio of air and water. 22 substances stand on it. At the left nitric acid and hydrogen peroxide, then ethanoic acid, phenol, ethanol, DDT, ammonia and propanone. In the middle naphthalene and sulfur dioxide. At the right benzene, mercury, carbon dioxide, methane and oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

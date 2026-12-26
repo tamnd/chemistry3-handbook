@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p6-08-problem-unknown-crystal from figs/P6/p6-08-problem-unknown-crystal.py, function f; fig:qui-unknown -->
-<metadata id="m3-figure">{"name": "p6-08-problem-unknown-crystal", "source": "figs/P6/p6-08-problem-unknown-crystal.py", "function": "f", "labels": ["fig:qui-unknown"], "sha256": "1092bfa20ec0934176a5290660e5a35adbe5e7884734f66462f449cb7afa4f03", "kind": "graph", "alt": "Temperature from 5 to 2000 kelvin by powers of ten, heat from 0 to 55. Open rings rise from 0 to 12.5 at 20 kelvin, make a landing near 25 between 60 and 90, and rise again over 37 at 200 to nearly 50."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-problem-unknown-crystal", "source": "figs/P6/p6-08-problem-unknown-crystal.py", "function": "f", "labels": ["fig:qui-unknown"], "sha256": "842be3ce73568d8055aa46f06595396c3dda2635334037940d0b2aa5bddf60b5", "kind": "graph", "alt": "Temperature from 5 to 2000 kelvin by powers of ten, heat from 0 to 55. Open rings rise from 0 to 12.5 at 20 kelvin, make a landing near 25 between 60 and 90, and rise again over 37 at 200 to nearly 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,32 @@
+# T2, chapter 5. Re = u d / nu with d = 15 mm and nu = 1.002e-3 / 998 m2/s, water of 20 C (figs/T2/_t2_numbers.py). How the thread is
+# drawn is a rule of ours, the same as in the still picture figs/T2/t2-05-dye-thread.py. The limits 2100 and 4000 are those of the text.
+inputs:
+  - key: speed
+    label: {en: "Mean speed in metres per second", vi: "Tốc độ trung bình, tính bằng mét trên giây"}
+    min: 0.02
+    max: 0.6
+    step: 0.01
+    start: 0.05
+readout:
+  - key: re
+    label: {en: "Reynolds number", vi: "Số Reynolds"}
+    digits: 0
+say:
+  smooth:
+    en: "Smooth. The thread stays one straight line to the end of the pipe."
+    vi: "Chảy tầng. Sợi màu vẫn là một đường thẳng cho đến cuối ống."
+  between:
+    en: "In between. Wild places come and go, and quiet water lies between them."
+    vi: "Ở giữa. Những chỗ rối đến rồi đi, và giữa chúng là nước yên."
+  wild:
+    en: "Turbulent. The thread breaks after a short way, and the colour fills the pipe."
+    vi: "Chảy rối. Sợi màu vỡ ra sau một quãng ngắn, và màu lấp đầy ống."
+checks:
+  - in: {speed: 0.02}
+    out: {re: 298.802395210, say: smooth}
+  - in: {speed: 0.14}
+    out: {re: 2091.61676647, say: smooth}
+  - in: {speed: 0.2}
+    out: {re: 2988.02395210, say: between}
+  - in: {speed: 0.53}
+    out: {re: 7918.26347305, say: wild}

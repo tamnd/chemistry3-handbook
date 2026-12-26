@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure a3-01-count-the-photons from figs/A3/a3-01-count-the-photons.py, function count; fig:ins-count -->
-<metadata id="m3-figure">{"name": "a3-01-count-the-photons", "source": "figs/A3/a3-01-count-the-photons.py", "function": "count", "labels": ["fig:ins-count"], "sha256": "024a48e3eeaf618dd1650d600f9271285161318bc86173a1a4c5e308e501b2fe", "kind": "graph", "alt": "A straight line through zero. Across: the wavelength from 0 to 800 nanometres. Up: photons each second in one microwatt, in units of ten to the twelfth. Four points: 2.01 at 400, 2.52 at 500, 3.02 at 600 and 3.52 at 700 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-count-the-photons", "source": "figs/A3/a3-01-count-the-photons.py", "function": "count", "labels": ["fig:ins-count"], "sha256": "eb995f5cf29c61a0c7cb2c043886d98c2ce729e1714ef85dcc924fe32316e33d", "kind": "graph", "alt": "A straight line through zero. Across: the wavelength from 0 to 800 nanometres. Up: photons each second in one microwatt, in units of ten to the twelfth. Four points: 2.01 at 400, 2.52 at 500, 3.02 at 600 and 3.52 at 700 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

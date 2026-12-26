@@ -35,7 +35,7 @@ So the chains are a small matter, and something else is a large one. What is it?
 *Butan-1-amine has 10.66 and aniline has 4.60. By which factor does the one hold a proton better than the other?*
 
 *The step.* The difference is $10.66 - 4.60 = 6.06$. A unit of p$K_\mathrm{a}$ is a factor of ten, so
-$$ 10^{6.06} = \qty{1.1e6}{}. $$
+$$ 10^{\qty{6.06}{}} = \qty{1.1e6}{}. $$
 
 *In energy.* One unit is worth 5.7 kJ/mol at 25 °C, so this is 35 kJ/mol. That is no large energy. It is about a tenth of a C−C bond. But in a balance small energies become large factors.
 

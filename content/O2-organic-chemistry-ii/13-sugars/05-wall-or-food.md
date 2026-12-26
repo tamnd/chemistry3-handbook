@@ -27,7 +27,7 @@ Chains of cellulose side by side. The dotted lines are hydrogen bonds. One of th
 :::
 
 A chain in cotton has between 800 and 10,000 units [@wikipediacellulose2026]. In our model one unit is 5.5 Å long. So the longest chain stretches over
-$$ 10\,000 \times 5.5 \text{ Å} = 5.5 \times 10^{-6} \text{ m,} $$
+$$ 10\,000 \times \qty{5.5}{Å} = \qty{5.5e-6}{m}, $$
 about 5 thousandths of a millimetre. That is long enough to lie beside a neighbour for thousands of hydrogen bonds. Water can break one of them, and the next ones still hold. This is why glucose dissolves, and a cotton shirt does not, although a shirt is glucose from collar to hem. It is also why paper comes apart when it is wet: there the fibres are short, and only the places *between* the fibres have to give way.
 
 Cellulose is the most abundant chain molecule on Earth. Cotton is nine tenths cellulose, and wood is nearly a half [@wikipediacellulose2026].

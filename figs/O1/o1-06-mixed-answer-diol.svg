@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.06pt" height="234.07pt" viewBox="0 0 376.06 234.07">
 <!-- figure o1-06-mixed-answer-diol from figs/O1/o1-06-mixed-answer-diol.py, function diol; fig:mir-mix-diol -->
-<metadata id="m3-figure">{"name": "o1-06-mixed-answer-diol", "source": "figs/O1/o1-06-mixed-answer-diol.py", "function": "diol", "labels": ["fig:mir-mix-diol"], "sha256": "dc9c1a3e6bc0e4955cf15e3647293e370e7a9e4a2d8546d13d259ebff1ec7984", "kind": "drawing", "alt": "Six circles along the bond between the two centres. Upper row, the meso form: at 60 and 300 degrees between the methyl groups the OH groups are near, and the two circles are mirror images; at 180 degrees each group stands opposite its twin. Lower row, the (2R,3R) form: the OH groups are near at 60 and at 180 degrees and far at 300."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-mixed-answer-diol", "source": "figs/O1/o1-06-mixed-answer-diol.py", "function": "diol", "labels": ["fig:mir-mix-diol"], "sha256": "1410beaeaf31475879c62c58ccc2f8d921761d37fed4d078430a212423a8eb5b", "kind": "drawing", "alt": "Six circles along the bond between the two centres. Upper row, the meso form: at 60 and 300 degrees between the methyl groups the OH groups are near, and the two circles are mirror images; at 180 degrees each group stands opposite its twin. Lower row, the (2R,3R) form: the OH groups are near at 60 and at 180 degrees and far at 300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

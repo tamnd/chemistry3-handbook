@@ -30,7 +30,7 @@ def draw(c):
         z, T = stop(420, nu - BAND)
         w = warm(nu, T)
         c.circle(f(nu, w), 0.09, color=colour, width=0.8, fill=colour)
-        say(c, *(f(nu, w) + ((0.0, 0.3) if nu != 667 else (0.0, -0.3))), name, pos="center", color=colour, size="small")
+        say(c, *(f(nu, w) + ((0.0, 0.3) if nu != 727 else (0.45, 0.0))), name, pos="center", color=colour, size="small")
         x = 6.45 + 0.75 * (2 - k)
         photon(c, (x, y(z) + 0.05), (x, y(26) + 0.42), colour, waves=max(2, round(6 * (1 - z / 26))), height=0.08)
         c.circle((x, y(z)), 0.08, color=colour, width=0.8, fill=colour)

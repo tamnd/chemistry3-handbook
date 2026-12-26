@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure o3-04-bigger-alkyl-spreads-charge from figs/O3/o3-04-bigger-alkyl-spreads-charge.py, function two; fig:sup-bigger -->
-<metadata id="m3-figure">{"name": "o3-04-bigger-alkyl-spreads-charge", "source": "figs/O3/o3-04-bigger-alkyl-spreads-charge.py", "function": "two", "labels": ["fig:sup-bigger"], "sha256": "53cf8a9cdb21f37e412a894725de8f81dc9ad4c75f8a41a71c8dffe431dbe194", "kind": "structure", "alt": "Two anions in the gas. In methoxide the clouds of three bonds near the oxygen atom are moved a little away from the minus. In the anion of tert-butanol the clouds of twelve bonds are moved, the near ones more than the far ones. Dotted lines show the clouds without the minus."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-bigger-alkyl-spreads-charge", "source": "figs/O3/o3-04-bigger-alkyl-spreads-charge.py", "function": "two", "labels": ["fig:sup-bigger"], "sha256": "b2abab223ba4071c134e4be935eb13c52aecb86db63268db92c778ce509f92d0", "kind": "structure", "alt": "Two anions in the gas. In methoxide the clouds of three bonds near the oxygen atom are moved a little away from the minus. In the anion of tert-butanol the clouds of twelve bonds are moved, the near ones more than the far ones. Dotted lines show the clouds without the minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.02pt" height="213.38pt" viewBox="0 0 367.02 213.38">
 <!-- figure o3-04-solvent-turns-the-order from figs/O3/o3-04-solvent-turns-the-order.py, function turned; fig:sup-turns -->
-<metadata id="m3-figure">{"name": "o3-04-solvent-turns-the-order", "source": "figs/O3/o3-04-solvent-turns-the-order.py", "function": "turned", "labels": ["fig:sup-turns"], "sha256": "622ad1456195222c44715e9319fbcfbdf00b035a40aae1c212d26eee03b65470", "kind": "graph", "alt": "Three columns. In the gas methoxide lies 26 kJ/mol above the anion of tert-butanol. In DMSO it lies 18 below, in water 21 below. The dashed ways from the gas to a liquid are cut, because they are much longer than the picture."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-solvent-turns-the-order", "source": "figs/O3/o3-04-solvent-turns-the-order.py", "function": "turned", "labels": ["fig:sup-turns"], "sha256": "8ced6891d76529fc85f4873c4aa828814bc0b630c6abf1f3730c2dae760fd1a9", "kind": "graph", "alt": "Three columns. In the gas methoxide lies 26 kJ/mol above the anion of tert-butanol. In DMSO it lies 18 below, in water 21 below. The dashed ways from the gas to a liquid are cut, because they are much longer than the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

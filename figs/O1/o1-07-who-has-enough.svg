@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297pt" height="183.67pt" viewBox="0 0 297 183.67">
 <!-- figure o1-07-who-has-enough from figs/O1/o1-07-who-has-enough.py, function tail; fig:hil-who-has-enough -->
-<metadata id="m3-figure">{"name": "o1-07-who-has-enough", "source": "figs/O1/o1-07-who-has-enough.py", "function": "tail", "labels": ["fig:hil-who-has-enough"], "sha256": "5e3fc3f0c5a731bb2bc466d0eec2882f6d0c7229e319b19c55f20dd541575238", "kind": "graph", "alt": "A graph of the share of the tries against the energy from 0 to 120 kilojoule per mole. The axis upwards goes down in steps of a thousand from 1 to ten to the minus 21. Both lines fall. At 50 the warmer one is 1.9 times as high, at 100 it is 3.7 times as high."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-who-has-enough", "source": "figs/O1/o1-07-who-has-enough.py", "function": "tail", "labels": ["fig:hil-who-has-enough"], "sha256": "1f05900a1ad9a0e55da87ddcb7e8b657455d898996ddf18c2eaba454938018f5", "kind": "graph", "alt": "A graph of the share of the tries against the energy from 0 to 120 kilojoule per mole. The axis upwards goes down in steps of a thousand from 1 to ten to the minus 21. Both lines fall. At 50 the warmer one is 1.9 times as high, at 100 it is 3.7 times as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

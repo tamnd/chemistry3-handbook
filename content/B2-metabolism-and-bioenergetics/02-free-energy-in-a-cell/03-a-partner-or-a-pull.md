@@ -6,9 +6,9 @@ There are two honest ways to run a step that goes uphill in the table. The first
 
 ## The first way: share a molecule {#sec:fre-shared-molecule}
 
-Ammonia in a cell is a thing that has to be put somewhere safe. The cell hangs it on glutamate, an amino acid, and makes glutamine out of it. The books of the volume on amino acids know both of them. In the table this goes far uphill. A value from the database eQuilibrator for pH 7 and 25 °C is $+14.8 \pm 2.8$ kJ/mol [@beber2022]:
+Ammonia in a cell is a thing that has to be put somewhere safe. The cell hangs it on glutamate, an amino acid, and makes glutamine out of it. The books of the volume on amino acids know both of them. In the table this goes far uphill. Two laboratories measured the whole reaction with ATP at pH 7 and 37 °C, and without the share of ATP some +12 kJ/mol remain from the one and +16 from the other [@noor2013]. We take the middle:
 
-$$ \text{glutamate} + \ce{NH3} \to \text{glutamine} + \ce{H2O} \qquad \Delta G^{\circ\prime} = +14.8\ \text{kJ/mol}. $$ {#eq:fre-glutamine}
+$$ \text{glutamate} + \ce{NH3} \to \text{glutamine} + \ce{H2O} \qquad \Delta G^{\circ\prime} = +14.1\ \text{kJ/mol}. $$ {#eq:fre-glutamine}
 
 The cell uses ATP for it. And now comes the sentence that sounds so good and explains nothing: "ATP splits, and the energy drives the reaction." How? Think of two reactions in one beaker (@fig:fre-side-by-side). In the one, water takes a phosphate from ATP. In the other, glutamate and ammonia should join. The first one gives off heat, and the beaker gets a little warmer. The second one notices nothing. No molecule of the one has ever met a molecule of the other. Each of them goes to its own place of rest, as if the beaker were two beakers.
 
@@ -30,16 +30,16 @@ How glutamate gets its ammonia. The phosphate goes from ATP to glutamate, and th
 *Why may we then add the two lines of the book?* Because the Gibbs energy forgets the path. The start is the same and the end is the same, whether you go through glutamyl phosphate or not. It is the rule of @sec:nut-same-ends once more, now with $G$.
 
 ::: example ex:fre-partner (Glutamine with ATP and without)
-The joining of ammonia to glutamate has +14.8 kJ/mol, and ATP with water has −30.5 kJ/mol, both at pH 7 and 25 °C. What are the two constants, with ATP and without it?
+The joining of ammonia to glutamate has +14.1 kJ/mol, and ATP with water has −30.5 kJ/mol, both at pH 7. What are the two constants at 37 °C, with ATP and without it?
 
-*Without ATP:* $K' = e^{-14.8/2.479} = 0.0026$. At rest there is next to no glutamine.
+*Without ATP:* $K' = e^{-14.1/2.579} = 0.0042$. At rest there is next to no glutamine.
 
-*With ATP:* the sum is $14.8 - 30.5 = -15.7$ kJ/mol, and water drops out:
-$$ \text{glutamate} + \ce{NH3} + \text{ATP} \to \text{glutamine} + \text{ADP} + \text{phosphate}, \qquad K' = e^{15.7/2.479} = 560. $$
+*With ATP:* the sum is $14.1 - 30.5 = -16.4$ kJ/mol, and water drops out:
+$$ \text{glutamate} + \ce{NH3} + \text{ATP} \to \text{glutamine} + \text{ADP} + \text{phosphate}, \qquad K' = e^{16.4/2.579} = 580. $$
 
-The place of rest has moved by a factor of $560/0.0026$, about 220,000.
+The place of rest has moved by a factor of $580/0.0042$, about 140,000.
 
-*How sure?* A doubt of 2.8 kJ/mol is a factor of 3 in each constant. The signs are safe, and the digits 5 and 6 are not.
+*How sure?* The two laboratories found 270 and 1233 for the constant with ATP, and 580 lies between them. That is a doubt of 2 kJ/mol, or a factor of 2 in each constant. The signs are safe, and the digits 5 and 8 are not.
 :::
 
 What has changed is the *equation*. On the right there are now ADP and phosphate as well. It is another reaction, with another constant. This is the mark of the first way.

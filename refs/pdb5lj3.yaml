@@ -1,0 +1,12 @@
+key: pdb5lj3
+type: dataset
+authors: ["Wojciech P. Galej", "Max E. Wilkinson", "Sebastian M. Fica", "Chris Oubridge", "Andrew J. Newman", "Kiyoshi Nagai"]
+title: "5LJ3: Structure of the core of the yeast spliceosome immediately after branching"
+publisher: Protein Data Bank
+year: 2016
+url: https://www.rcsb.org/structure/5LJ3
+accessed: 2026-12-27
+open: true
+note: "The entry was read, and lengths were computed from the file. CC0."
+uses:
+  B3/07: "The RNA around the two ions, and how far away the protein is."

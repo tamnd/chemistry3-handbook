@@ -63,10 +63,10 @@ $$ M_\mathrm{w}' = 2\,M_\mathrm{n}\; \frac{\mathrm{e}^{-q} - 1 + q}{q^2} . $$ {#
 @fig:lif-one-cut-per-chain shows this case and two others.
 
 ::: figure fig:lif-one-cut-per-chain {fig=m1-14-one-cut-per-chain interactive=one-cut-per-chain width=1}
-Both averages and Đ against the cuts for each chain, for samples that begin with Đ = 1, 2 and 3. On the screen you move the cuts from 0 to 10. Computed.
+Both averages and Đ against the cuts for each chain, for samples that begin with Đ = 1, 2 and 3. The wide one has the hill shape that chemists call a Schulz distribution. On the screen you move the cuts from 0 to 10. Computed.
 :::
 
-Now to your guess. The number average falls from 20,000 to 10,000 g/mol, for every sample there is. And Đ goes from 3 to 2.3, *down*. If you had started with equal chains, it would have gone up from 1 to 1.47. So an old plastic does not get "more mixed". All old plastics get more alike.
+Now to your guess. The number average falls from 20,000 to 10,000 g/mol, for every sample there is. And Đ goes from 3 to 2.3, *down*. (This second number needs the shape of the first crowd. Ours is the one that the caption names. Another wide crowd with a Đ of 3 can end at 2.1.) If you had started with equal chains, it would have gone up from 1 to 1.47. So an old plastic does not get "more mixed". All old plastics get more alike.
 
 ::: figure fig:lif-curves-after-cuts {fig=m1-14-curves-after-cuts width=1}
 The mass curve of a Flory crowd after 0, 1, 3 and 10 cuts for each chain. The shape stays, and the hill moves to the left. Computed.

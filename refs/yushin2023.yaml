@@ -1,0 +1,14 @@
+key: yushin2023
+type: article
+authors: ["I. I. Yushin", "V. M. Golyshev", "D. V. Pyshnyi", "A. A. Lomzov"]
+title: "Application of the weighted histogram method for calculating the thermodynamic parameters of the formation of oligodeoxyribonucleotide duplexes"
+journal: "Vavilov Journal of Genetics and Breeding"
+volume: "27"
+issue: "7"
+year: 2023
+pages: "807-814"
+doi: 10.18699/vjgb-23-93
+open: true
+note: "Read on PubMed Central for Table 1, the measured values of 21 short helices. The article has the licence CC BY 4.0."
+uses:
+  B3/02: "The measured short helices in data/B3/short-helices."

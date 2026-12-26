@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.41pt" height="165.67pt" viewBox="0 0 373.41 165.67">
 <!-- figure o2-08-problem-time-curves from figs/O2/o2-08-problem-time-curves.py, function two; fig:mic-problem-curves -->
-<metadata id="m3-figure">{"name": "o2-08-problem-time-curves", "source": "figs/O2/o2-08-problem-time-curves.py", "function": "two", "labels": ["fig:mic-problem-curves"], "sha256": "5bcef465480d118023079bed4f9fa65d8e9926a2c80c4e04a41a4fb7b8b1a7a9", "kind": "graph", "alt": "Two graphs of the share in per cent against time from 0.1 to 100, with equal steps for equal factors. Partner X: the orange line of the near product climbs to about 70 per cent and falls to nearly zero, and the blue dashed line of the far product climbs to 98 per cent. Partner Y: the orange line climbs to 91 per cent and stays, and the blue dashed line stays at 9 per cent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-problem-time-curves", "source": "figs/O2/o2-08-problem-time-curves.py", "function": "two", "labels": ["fig:mic-problem-curves"], "sha256": "2060af15e642c0f64b06e4eec4c31821a98e5e9f6678847c1f734dc011bd5dcd", "kind": "graph", "alt": "Two graphs of the share in per cent against time from 0.1 to 100, with equal steps for equal factors. Partner X: the orange line of the near product climbs to about 70 per cent and falls to nearly zero, and the blue dashed line of the far product climbs to 98 per cent. Partner Y: the orange line climbs to 91 per cent and stays, and the blue dashed line stays at 9 per cent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

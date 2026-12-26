@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure a3-01-problem-response from figs/A3/a3-01-problem-response.py, function response; fig:ins-problem-response -->
-<metadata id="m3-figure">{"name": "a3-01-problem-response", "source": "figs/A3/a3-01-problem-response.py", "function": "response", "labels": ["fig:ins-problem-response"], "sha256": "a158c883e02f73b965c631a5fcab20d0d65d1f47ae13694dcec1526e86619a2e", "kind": "graph", "alt": "A curve of the reading against the concentration from 0 to 60 milligrams in a litre, on squared paper. It passes 0.42 at 10 and 0.81 at 20, bends, and is nearly level at 1.2 from 45 on. Three dashed level lines have the names A at 0.42, B at 1.07 and C at 1.20."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-problem-response", "source": "figs/A3/a3-01-problem-response.py", "function": "response", "labels": ["fig:ins-problem-response"], "sha256": "3d5c309157bc29869f94a082ea7c2d2391b4470a2746edb623a3a92ce580044d", "kind": "graph", "alt": "A curve of the reading against the concentration from 0 to 60 milligrams in a litre, on squared paper. It passes 0.42 at 10 and 0.81 at 20, bends, and is nearly level at 1.2 from 45 on. Three dashed level lines have the names A at 0.42, B at 1.07 and C at 1.20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

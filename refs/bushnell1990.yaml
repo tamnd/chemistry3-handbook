@@ -1,0 +1,15 @@
+key: bushnell1990
+type: article
+authors: [G. W. Bushnell, G. V. Louie, G. D. Brayer]
+title: "High-resolution three-dimensional structure of horse heart cytochrome c"
+journal: Journal of Molecular Biology
+volume: 214
+pages: "585-595"
+year: 1990
+doi: "10.1016/0022-2836(90)90200-6"
+url: https://www.rcsb.org/structure/1HRC
+accessed: 2026-12-26
+open: true
+note: "The places of the atoms are in entry 1HRC of the Protein Data Bank, which was read. The paper was not."
+uses:
+  B2/10: "Cytochrome c with its haem, with our own measurement of the distances."

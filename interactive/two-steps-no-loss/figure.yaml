@@ -1,0 +1,46 @@
+# B3, chapter 7. The two steps of splicing with twelve letters: exon 1 has three, the intron six and exon 2 three. The still picture is figs/B3/b3-07-two-steps-no-loss.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: discs
+    label: {en: "Phosphates that hold two sugars", vi: "Số phosphate giữ hai phân tử đường"}
+    digits: 0
+  - key: ends
+    label: {en: "Free 3′-OH groups", vi: "Số nhóm 3′-OH tự do"}
+    digits: 0
+  - key: pieces
+    label: {en: "Pieces", vi: "Số mảnh"}
+    digits: 0
+say:
+  before:
+    en: "One chain with twelve letters. Count the discs before you go on."
+    vi: "Một chuỗi mười hai chữ. Hãy đếm các đĩa tròn trước khi đi tiếp."
+  first:
+    en: "The OH group at 2′ of the A attacks the phosphate at the first border. The dashed bond opens."
+    vi: "Nhóm OH ở 2′ của chữ A tấn công phosphate ở ranh giới đầu. Liên kết nét đứt mở ra."
+  loop:
+    en: "Two pieces, and still eleven discs. One disc has changed one of its partners."
+    vi: "Hai mảnh, mà vẫn mười một đĩa. Một đĩa đã đổi một bạn ghép."
+  second:
+    en: "The free OH group at 3′ of the first exon attacks the phosphate at the second border."
+    vi: "Nhóm OH tự do ở 3′ của exon đầu tấn công phosphate ở ranh giới thứ hai."
+  done:
+    en: "The seam is closed and the intron is a loop with a tail. Eleven discs were there, and eleven are there now."
+    vi: "Mối nối đã khép, còn intron là một cái thòng lọng có đuôi. Trước có mười một đĩa, giờ vẫn mười một."
+# Counted by hand in the still picture: 5 in the message and 5 + 1 in the lariat.
+checks:
+  - in: {step: 0}
+    out: {discs: 11, ends: 1, pieces: 1, say: before}
+  - in: {step: 1}
+    out: {discs: 11, ends: 1, pieces: 1, say: first}
+  - in: {step: 2}
+    out: {discs: 11, ends: 2, pieces: 2, say: loop}
+  - in: {step: 3}
+    out: {discs: 11, ends: 2, pieces: 2, say: second}
+  - in: {step: 4}
+    out: {discs: 11, ends: 2, pieces: 2, say: done}

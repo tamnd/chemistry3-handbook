@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o3-07-acid-gives-zero from figs/O3/o3-07-acid-gives-zero.py, function acid_gives_zero; fig:ham-acid-zero -->
-<metadata id="m3-figure">{"name": "o3-07-acid-gives-zero", "source": "figs/O3/o3-07-acid-gives-zero.py", "function": "acid_gives_zero", "labels": ["fig:ham-acid-zero"], "sha256": "3544eb8fc2a06783170c85277aefbc0fa1b1bb5355a3218b964d91a961429c4b", "kind": "graph", "alt": "Two sets of esters against sigma. With hydroxide nine full points rise steeply along a line with the slope 2.48. With acid five square points from para CH3 to meta NO2 stay on a flat line at zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-acid-gives-zero", "source": "figs/O3/o3-07-acid-gives-zero.py", "function": "acid_gives_zero", "labels": ["fig:ham-acid-zero"], "sha256": "909083a55233d7f06aec4d5e857cbbd683379a79491ad20d81306b97c847836d", "kind": "graph", "alt": "Two sets of esters against sigma. With hydroxide nine full points rise steeply along a line with the slope 2.48. With acid five square points from para CH3 to meta NO2 stay on a flat line at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

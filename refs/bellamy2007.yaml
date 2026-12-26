@@ -1,0 +1,13 @@
+key: bellamy2007
+type: article
+authors: ["Stuart R. W. Bellamy", "Kuakarun Krusong", "Geoff S. Baldwin"]
+title: "A rapid reaction analysis of uracil DNA glycosylase indicates an active mechanism of base flipping"
+journal: "Nucleic Acids Research"
+volume: "35"
+year: 2007
+pages: "1478-1487"
+doi: 10.1093/nar/gkm018
+open: true
+note: "Read in parts: the abstract and the discussion."
+uses:
+  B3/05: "The enzyme for U turns the letter out and does not wait until it comes out by itself."

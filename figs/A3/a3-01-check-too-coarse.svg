@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure a3-01-check-too-coarse from figs/A3/a3-01-check-too-coarse.py, function coarse; fig:ins-check-coarse -->
-<metadata id="m3-figure">{"name": "a3-01-check-too-coarse", "source": "figs/A3/a3-01-check-too-coarse.py", "function": "coarse", "labels": ["fig:ins-check-coarse"], "sha256": "73d0d267a8a2b73f84b89d45c46210f98be0508358e451993e257aaaf0f61d23", "kind": "graph", "alt": "Three graphs of the same wave, named A, B and C. In A the staircase has steps of middle size, in B no steps can be seen, and in C the steps are twice as high as in A."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-check-too-coarse", "source": "figs/A3/a3-01-check-too-coarse.py", "function": "coarse", "labels": ["fig:ins-check-coarse"], "sha256": "5cfe4abf9edf5a8ad4ad6ece337625ae24d677d621703a8f7babf48855bd970b", "kind": "graph", "alt": "Three graphs of the same wave, named A, B and C. In A the staircase has steps of middle size, in B no steps can be seen, and in C the steps are twice as high as in A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

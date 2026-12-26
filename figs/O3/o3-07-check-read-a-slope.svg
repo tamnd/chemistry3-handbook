@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.39pt" viewBox="0 0 378.1 165.39">
 <!-- figure o3-07-check-read-a-slope from figs/O3/o3-07-check-read-a-slope.py, function check_read_a_slope; fig:ham-check-slope -->
-<metadata id="m3-figure">{"name": "o3-07-check-read-a-slope", "source": "figs/O3/o3-07-check-read-a-slope.py", "function": "check_read_a_slope", "labels": ["fig:ham-check-slope"], "sha256": "2fe42cb2ea2276b9a760f4fbd7777c2277462f1291037ab0b585a53465d400f4", "kind": "graph", "alt": "A model: three plots of the logarithm of the relative rate against sigma, all from minus 0.4 to 0.8 and from minus 1 to 2. In plot A the points rise from minus 0.8 to 1.6. In plot B they fall from 0.6 to minus 0.9 at 0.6. In plot C they rise a little, from minus 0.1 to 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-check-read-a-slope", "source": "figs/O3/o3-07-check-read-a-slope.py", "function": "check_read_a_slope", "labels": ["fig:ham-check-slope"], "sha256": "119b2c1193e10010dbee0cab1aaaaf1dff546d80a1fdf9cf4f262efb51d44c9e", "kind": "graph", "alt": "A model: three plots of the logarithm of the relative rate against sigma, all from minus 0.4 to 0.8 and from minus 1 to 2. In plot A the points rise from minus 0.8 to 1.6. In plot B they fall from 0.6 to minus 0.9 at 0.6. In plot C they rise a little, from minus 0.1 to 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

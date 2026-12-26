@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-03-lab-blank-sheet from figs/A3/a3-03-lab.py, function blanks; fig:det-lab-sheet -->
-<metadata id="m3-figure">{"name": "a3-03-lab-blank-sheet", "source": "figs/A3/a3-03-lab.py", "function": "blanks", "labels": ["fig:det-lab-sheet"], "sha256": "6a73ce8c407b94eaeea5a2c406d4196d9747d81d5a77949ba792f55c48d42e61", "kind": "drawing", "alt": "A sheet with two blocks of ten lines for the blanks 1 to 20 and the columns: cup 0, strip, ratio, percent. Line 1 has the computed example 205, 211, 0.937 and 99.4. All other fields are empty."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-lab-blank-sheet", "source": "figs/A3/a3-03-lab.py", "function": "blanks", "labels": ["fig:det-lab-sheet"], "sha256": "3d65866b178f8eb7398cfd3f31562ef27ca42d0836c256c6340ba96fce69ffca", "kind": "drawing", "alt": "A sheet with two blocks of ten lines for the blanks 1 to 20 and the columns: cup 0, strip, ratio, percent. Line 1 has the computed example 205, 211, 0.937 and 99.4. All other fields are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

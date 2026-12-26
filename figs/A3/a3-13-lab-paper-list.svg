@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure a3-13-lab-paper-list from figs/A3/a3-13-paper.py, function listing; fig:vad-lab-list -->
-<metadata id="m3-figure">{"name": "a3-13-lab-paper-list", "source": "figs/A3/a3-13-paper.py", "function": "listing", "labels": ["fig:vad-lab-list"], "sha256": "df190a2625287441d597217170b7719e405338dcb9b06d56e63a2492783998eb", "kind": "graph", "alt": "An empty table. The rows are the eight tests: selectivity, linear range, limit of detection, trueness, recovery, repeatability, reproducibility, robustness. The columns are: number in the paper, on which sample, does it touch my question."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-lab-paper-list", "source": "figs/A3/a3-13-paper.py", "function": "listing", "labels": ["fig:vad-lab-list"], "sha256": "b7d4edb37eee74b94852dcf09194923cd3e6ed23b6e56a0d9944b049a1eb11f3", "kind": "graph", "alt": "An empty table. The rows are the eight tests: selectivity, linear range, limit of detection, trueness, recovery, repeatability, reproducibility, robustness. The columns are: number in the paper, on which sample, does it touch my question."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

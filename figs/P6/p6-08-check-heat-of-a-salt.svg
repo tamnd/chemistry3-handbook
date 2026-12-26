@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p6-08-check-heat-of-a-salt from figs/P6/p6-08-check-heat-of-a-salt.py, function f; fig:qui-check-salts -->
-<metadata id="m3-figure">{"name": "p6-08-check-heat-of-a-salt", "source": "figs/P6/p6-08-check-heat-of-a-salt.py", "function": "f", "labels": ["fig:qui-check-salts"], "sha256": "a5b4e5aa48a894f204a490cb63d1e1a120342562226772898488b0434db472e3", "kind": "drawing", "alt": "Three cards: silver chloride with two balls, calcium fluoride with three, magnesium oxide with two. Under each one are empty fields for the atoms, the shakes and the heat."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-check-heat-of-a-salt", "source": "figs/P6/p6-08-check-heat-of-a-salt.py", "function": "f", "labels": ["fig:qui-check-salts"], "sha256": "0f613f6b5552f2485889a254e0b6f14879216792b58b3faa35b4a9fbbcdd0157", "kind": "drawing", "alt": "Three cards: silver chloride with two balls, calcium fluoride with three, magnesium oxide with two. Under each one are empty fields for the atoms, the shakes and the heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

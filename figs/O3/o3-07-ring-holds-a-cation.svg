@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o3-07-ring-holds-a-cation from figs/O3/o3-07-ring-holds-a-cation.py, function ring_plus; fig:ham-ring-plus -->
-<metadata id="m3-figure">{"name": "o3-07-ring-holds-a-cation", "source": "figs/O3/o3-07-ring-holds-a-cation.py", "function": "ring_plus", "labels": ["fig:ham-ring-plus"], "sha256": "cdd654994e002dffcce9a4cce744b050bcb94102ee3b0843cee3eb835afe6046", "kind": "structure", "alt": "Upper row: four forms of a cation with double arrows between them. The plus stands on the carbon atom beside the ring, then on an ortho atom, on the para atom and on the other ortho atom. In the first three a curved arrow shows how a pair of the ring moves. Lower row: benzoic acid. Its C=O carbon has four bonds already."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-ring-holds-a-cation", "source": "figs/O3/o3-07-ring-holds-a-cation.py", "function": "ring_plus", "labels": ["fig:ham-ring-plus"], "sha256": "706d9402558198cb2d0ab790f7847de0aa5f446f290e348ec6f7fc00e548153b", "kind": "structure", "alt": "Upper row: four forms of a cation with double arrows between them. The plus stands on the carbon atom beside the ring, then on an ortho atom, on the para atom and on the other ortho atom. In the first three a curved arrow shows how a pair of the ring moves. Lower row: benzoic acid. Its C=O carbon has four bonds already."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

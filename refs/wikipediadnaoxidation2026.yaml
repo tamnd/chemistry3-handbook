@@ -1,0 +1,11 @@
+key: wikipediadnaoxidation2026
+type: web
+title: "DNA oxidation"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/DNA_oxidation"
+accessed: 2026-12-27
+open: true
+note: "For the number of 8-oxoguanines in a cell of a mammal."
+uses:
+  B3/05: "How many oG a cell holds at one time."

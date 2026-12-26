@@ -8,7 +8,7 @@ Now the satellite may go on without us. Turn round. Between the stars there are 
 
 Nearly all of this gas is hydrogen, $\ce{H2}$. And hydrogen says nothing. It has two equal ends, so it has no dipole, and in the cold it has no other way to give light. You know this from the nitrogen of the air: whoever does not take part is dark.
 
-But there is a talker in the crowd. The second most common molecule in such a cloud, far behind hydrogen, is carbon monoxide, $\ce{CO}$ [@wikipediamolecularcloud2026]. (On Earth it is a poison that nobody can see or smell. Here it is only a line on paper.) Its two ends are not equal. It has a small dipole, and each time it turns a step slower, it sends a packet of radio light. In the clouds the hydrogen bumps into it and keeps it turning (@fig:sky-cloud). So astronomers follow the lines of carbon monoxide when they want to see the hydrogen.
+But there is a talker in the crowd. The second most common molecule in such a cloud, far behind hydrogen, is carbon monoxide, $\ce{CO}$ [@wikipediamolecularcloud2026]. (On Earth it is a poison. Nobody can see or smell it, and it kills. A detector belongs in each home that burns something, for heat or for cooking [@epaco2026]. Here it is only a line on paper.) Its two ends are not equal. It has a small dipole, and when it falls by itself to a slower turn, it sends a packet of radio light. In the clouds the hydrogen bumps into it and keeps it turning (@fig:sky-cloud). So astronomers follow the lines of carbon monoxide when they want to see the hydrogen.
 
 ::: figure fig:sky-cloud {fig=p5-13-cloud-of-hydrogen-shown-by-co width=1}
 A piece of a cold cloud, much too crowded in the drawing. The pairs of white balls are hydrogen: they turn, but no light comes from them. The one molecule with two different ends speaks for all.
@@ -38,7 +38,7 @@ Compare the floors $J$ = 6 and $J$ = 1. They have 13 and 3 states, and they lie 
 $$ \frac{13}{3}\,\mathrm{e}^{-110.6/T} $$
 in $J$ = 6. At 10 K this is 0.00007, at 20 K 0.02, and at 50 K 0.5.
 
-*What this means:* between 10 and 50 K the first line of the comb hardly changes, and the sixth one appears out of nothing. If a telescope sees the line from $J$ = 6 to 5 at all, the gas is not cold.
+*What this means:* between 10 and 50 K the crowd in $J$ = 1 falls from 43 to 15 of one hundred molecules, and the one in $J$ = 6 grows from almost nothing to 7. If a telescope sees the line from $J$ = 6 to 5 at all, the gas is not cold.
 :::
 
 To get a number, you need two lines and the strength of each. A line that starts at $J$ carries the more light, the more molecules sit in $J$, the faster they fall, and the larger the packet is. For a turning stick these things together give a simple rule. The light $F_J$ of the line from $J$ to $J-1$ goes with
@@ -108,7 +108,7 @@ Can one temperature explain all ten? Bring @eq:sky-line-light to one side. If yo
 Ten measured lines of carbon monoxide of the galaxy M82, from the table of the open paper [@panuzzo2010]. Bars: the errors of the table. The two straight lines are gases of 46 K and of 75 K, laid through the first four and through the last five points. The authors say that a flux may be wrong by 30 percent more, because the telescope did not see all of the galaxy at once.
 :::
 
-The points bend. The first ones ask for 46 K, the last ones for 75 K. *There is no single temperature.* And even the 75 are too low. In a gas as thin as this one, the molecules in the high levels fall by themselves before the next bump comes. So the high floors are emptier than Boltzmann allows, and the gas looks colder than it is. The authors built this into a larger model, and they found warm gas of about 500 K beside the cold gas of about 30 K that was known already [@panuzzo2010]. We could not have read the 500 out of our drawing. We could read that something is wrong with the one temperature, and that is worth much.
+The points bend. The first ones ask for 46 K, the last ones for 75 K. *There is no single temperature.* If each flux is wrong by 30 percent in its own way, the first number is uncertain by about 8 degrees and the second one by about 10, and the two still differ. And even the 75 are too low. In a gas as thin as this one, the molecules in the high levels fall by themselves before the next bump comes. So the high floors are emptier than Boltzmann allows, and the gas looks colder than it is. The authors built this into a larger model, and they found warm gas of about 500 K beside the cold gas of about 30 K that was known already [@panuzzo2010]. We could not have read the 500 out of our drawing. We could read that something is wrong with the one temperature, and that is worth much.
 
 ## How sure is each step? {#sec:sky-how-sure}
 

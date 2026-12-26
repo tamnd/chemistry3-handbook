@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.19pt" height="214.51pt" viewBox="0 0 372.19 214.51">
 <!-- figure p6-08-lowest-step-has-energy from figs/P6/p6-08-lowest-step-has-energy.py, function f; fig:qui-lowest-step -->
-<metadata id="m3-figure">{"name": "p6-08-lowest-step-has-energy", "source": "figs/P6/p6-08-lowest-step-has-energy.py", "function": "f", "labels": ["fig:qui-lowest-step"], "sha256": "38bcfe368823caa6cddafa33130091c760f462b12d1a86986a5b76dfaa71ed37", "kind": "energy-profile", "alt": "A valley with four levels at a half, three halves, five halves and seven halves of a step above its bottom. On the lowest level lies a hill of light colour that is highest in the middle and reaches a little beyond the walls of the valley."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-lowest-step-has-energy", "source": "figs/P6/p6-08-lowest-step-has-energy.py", "function": "f", "labels": ["fig:qui-lowest-step"], "sha256": "7b4dac0b2b35f161057b89fb637b6ce2ea9d9020f734dd60c48379982ced50d9", "kind": "energy-profile", "alt": "A valley with four levels at a half, three halves, five halves and seven halves of a step above its bottom. On the lowest level lies a hill of light colour that is highest in the middle and reaches a little beyond the walls of the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

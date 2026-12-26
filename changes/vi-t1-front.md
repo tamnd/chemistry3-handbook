@@ -1,0 +1,3 @@
+- Added: the front pages and the back pages of T1 in Vietnamese, with the words of their six drawings. All twelve chapters were there already.
+- Fixed: the page "How to use this book" of T1 no longer promises a column "It holds when" in the summaries, because no summary has one.
+- Changed: thirteen Vietnamese files and `volume.yaml` of P7 follow the last change of the English ones: page budgets, and equation numbers without a second pair of brackets.

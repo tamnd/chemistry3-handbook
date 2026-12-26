@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o3-07-problem-sign-before-data from figs/O3/o3-07-problem-sign-before-data.py, function problem_sign; fig:ham-problem-sign -->
-<metadata id="m3-figure">{"name": "o3-07-problem-sign-before-data", "source": "figs/O3/o3-07-problem-sign-before-data.py", "function": "problem_sign", "labels": ["fig:ham-problem-sign"], "sha256": "303811d1366e2c27cfed691199634572c29224e3e2e469ac7089726d485a2d31", "kind": "structure", "alt": "Four molecules with a guest G. A: an aniline and an acyl chloride, the nitrogen atom coloured. B: the ion of an aniline, which gives a proton to water, the NH3 plus group coloured. C: a phenol, which gives a proton to water, the OH group coloured. D: a chloride between two rings, which loses its chlorine, the chlorine coloured."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-sign-before-data", "source": "figs/O3/o3-07-problem-sign-before-data.py", "function": "problem_sign", "labels": ["fig:ham-problem-sign"], "sha256": "fc53c99ebc9e6f23dc3db40112eb00b8ba019dbf6f5063de6dd60a30e7b0ea4e", "kind": "structure", "alt": "Four molecules with a guest G. A: an aniline and an acyl chloride, the nitrogen atom coloured. B: the ion of an aniline, which gives a proton to water, the NH3 plus group coloured. C: a phenol, which gives a proton to water, the OH group coloured. D: a chloride between two rings, which loses its chlorine, the chlorine coloured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

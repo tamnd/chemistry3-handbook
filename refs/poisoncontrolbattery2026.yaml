@@ -30,6 +30,7 @@ uses:
   F6/10: "The button battery of a kitchen thermometer, in the lab with tea and cloth."
   I1/02: "The button battery of the scale, in the lab with salt crystals."
   I1/06: The button battery of the scale, in the lab with an eggshell.
+  M1/00: "A battery that somebody has swallowed, on the page with the kit and the rules."
   M1/01: "The button battery of the kitchen scale, in the lab with two bowls."
   P3/02: "The button battery of the scale and of the thermometer, in the lab with sand."
   P3/05: "The two hours after which a swallowed button battery has done severe damage."
@@ -56,5 +57,9 @@ uses:
   T2/01: "The button battery of the scale and of the thermometer, in the lab with the striped page."
   T2/02: "The button batteries of the scale and the thermometer, in the lab with a sheet that drains."
   T2/03: "The button battery of the scale and of the thermometer, in the lab with cups in socks."
+  T2/04: "The button battery of the scale, in the lab with two glasses."
+  T2/05: "The button battery of the thermometer, in the lab with one cup in three places."
   T2/08: "The button battery of the scale, in the lab with two cloths."
+  T2/11: "The button battery of the scale and the thermometer, in the lab with two bowls."
   T3/00: "The button battery of the scale, on the kit page."
+  T3/03: "The button battery of the scale, in the lab with salt and sand."

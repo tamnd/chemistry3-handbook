@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure o3-04-three-costs-of-an-acid from figs/O3/o3-04-three-costs-of-an-acid.py, function bars; fig:sup-costs -->
-<metadata id="m3-figure">{"name": "o3-04-three-costs-of-an-acid", "source": "figs/O3/o3-04-three-costs-of-an-acid.py", "function": "bars", "labels": ["fig:sup-costs"], "sha256": "c2bcd530be87eb7aa70409f6fd6c2ef9f61e86f31a5a519d4974b07af66613f1", "kind": "graph", "alt": "Four groups of bars in kJ/mol, measured from hydrogen iodide. HF: bond 272, electron -33, water -159, left 77. HCl: bond 133, electron -53, water -62, left 17. HBr: bond 68, electron -29, water -35, left 3. HI: four times zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-three-costs-of-an-acid", "source": "figs/O3/o3-04-three-costs-of-an-acid.py", "function": "bars", "labels": ["fig:sup-costs"], "sha256": "66dcaf43ed524da15e6a5661866c7c517d6e473af7c29c559ddb63e72aa9069c", "kind": "graph", "alt": "Four groups of bars in kJ/mol, measured from hydrogen iodide. HF: bond 272, electron -33, water -159, left 77. HCl: bond 133, electron -53, water -62, left 17. HBr: bond 68, electron -29, water -35, left 3. HI: four times zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

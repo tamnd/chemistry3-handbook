@@ -1,0 +1,11 @@
+step,row_of_table_4,value_in_the_paper_kJ_per_mol,how_we_used_it,standard_kJ_per_mol
+1,GLK,-19.22,as it stands,-19.22
+2,PGI,2.78,as it stands,2.78
+3,PFK,-15.62,as it stands,-15.62
+4,FBA,24.64,as it stands,24.64
+5,TPI,-7.57,turned round,7.57
+6,GAP,2.60,as it stands,2.60
+7,PGK,-19.00,steps 6 and 7 together; less step 6,-21.60
+8,PGYM,-6.35,turned round,6.35
+9,ENO,-4.47,as it stands,-4.47
+10,PYK,27.18,turned round,-27.18

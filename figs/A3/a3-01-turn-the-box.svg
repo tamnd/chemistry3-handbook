@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-01-turn-the-box from figs/A3/a3-01-turn-the-box.py, function space; fig:ins-turn -->
-<metadata id="m3-figure">{"name": "a3-01-turn-the-box", "source": "figs/A3/a3-01-turn-the-box.py", "function": "space", "labels": ["fig:ins-turn"], "sha256": "6a79a1eebd4583aa98aa6b4765a66cd882c4ddf4d90f45371d0894a7fb904a25", "kind": "apparatus", "alt": "The parts of a spectrometer in space on a flat plate: a lamp at the left, a wall with a slit, a grating at the back, a second wall with a slit, a cup and a detector in front. White light goes from the lamp to the grating, and green light from there through the cup to the detector."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-turn-the-box", "source": "figs/A3/a3-01-turn-the-box.py", "function": "space", "labels": ["fig:ins-turn"], "sha256": "1bf74dd94d17c565aefbf3bca0b8c3c7d3518ea99d6bbecfac1c65228b7b2182", "kind": "apparatus", "alt": "The parts of a spectrometer in space on a flat plate: a lamp at the left, a wall with a slit, a grating at the back, a second wall with a slit, a cup and a detector in front. White light goes from the lamp to the grating, and green light from there through the cup to the detector."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

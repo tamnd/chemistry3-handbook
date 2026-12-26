@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure o1-07-problem-judge-profile from figs/O1/o1-07-problem-judge-profile.py, function three; fig:hil-problem-judge -->
-<metadata id="m3-figure">{"name": "o1-07-problem-judge-profile", "source": "figs/O1/o1-07-problem-judge-profile.py", "function": "three", "labels": ["fig:hil-problem-judge"], "sha256": "cb895e8ab22e2fb172600cddda6abf9e1444253b7e3b9d455b24a1a5d897feb9", "kind": "energy-profile", "alt": "Three profiles. a: one pass, with the name of the cation on its top. b: two passes with the cation in the valley between them, the first pass higher. c: the same with the second pass higher."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-problem-judge-profile", "source": "figs/O1/o1-07-problem-judge-profile.py", "function": "three", "labels": ["fig:hil-problem-judge"], "sha256": "8b1206c80d316eae1eab1b69d96589f08784f0322fb6803ad81455735b6d880f", "kind": "energy-profile", "alt": "Three profiles. a: one pass, with the name of the cation on its top. b: two passes with the cation in the valley between them, the first pass higher. c: the same with the second pass higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

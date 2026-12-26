@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o3-04-summary-three-places from figs/O3/o3-04-summary-three-places.py, function table; fig:sup-summary -->
-<metadata id="m3-figure">{"name": "o3-04-summary-three-places", "source": "figs/O3/o3-04-summary-three-places.py", "function": "table", "labels": ["fig:sup-summary"], "sha256": "ce954f28b9e91c43791e8e124d7e237d94bd0af0aea47a7a50bc970b170fe048", "kind": "structure", "alt": "A table of four acids and three places. Acetic acid: 4.8, 12.6, 1457. Phenol: 10.0, 18.0, 1462. Methanol: 15.5, 29.0, 1597. tert-Butanol: 19.2, 32.2, 1568. A bar in each cell is as long as the distance from the best of the four. In the gas methanol has the longest bar, in the liquids tert-butanol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-summary-three-places", "source": "figs/O3/o3-04-summary-three-places.py", "function": "table", "labels": ["fig:sup-summary"], "sha256": "3ee58416ca2e49312b0bc49e3dc687d0a89f9a0d506987b534e412d2a577f80f", "kind": "structure", "alt": "A table of four acids and three places. Acetic acid: 4.8, 12.6, 1457. Phenol: 10.0, 18.0, 1462. Methanol: 15.5, 29.0, 1597. tert-Butanol: 19.2, 32.2, 1568. A bar in each cell is as long as the distance from the best of the four. In the gas methanol has the longest bar, in the liquids tert-butanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

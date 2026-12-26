@@ -78,7 +78,7 @@ Take the window of @ex:cdc-window.
 A water pipe in the ground must not freeze. Use the numbers of @lab:cdc-ground.
 
 - *(a)* The mean temperatures of January are −0.7 °C at 20 cm and 0.6 °C at 50 cm. In which depth is it 0 °C?
-- *(b)* That was a mild winter. Now think of a hard one: at the surface the temperature swings by 10 K round a mean of 2 °C, with a period of 28 days. Take $a = 1\times10^{-6}$ m²/s. How large is $\delta$?
+- *(b)* That was the mean of a whole month. Now think of a hard frost: at the surface the temperature swings by 10 K round a mean of 2 °C, with a period of 28 days. Take $a = 1\times10^{-6}$ m²/s. How large is $\delta$?
 - *(c)* In which depth does this swing just reach 0 °C?
 - *(d)* Real frost does not go so deep. What does the water in the ground do when it freezes, and why does this slow the frost down?
 :::

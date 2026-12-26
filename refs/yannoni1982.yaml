@@ -1,0 +1,14 @@
+key: yannoni1982
+type: article
+authors: [Costantino S. Yannoni, Volker Macho, Philip C. Myhre]
+title: "Resolved carbon-13 NMR spectra of carbonium ions at cryogenic temperatures. The norbornyl cation at 5 K"
+journal: Journal of the American Chemical Society
+volume: 104
+number: 25
+year: 1982
+pages: 7380-7381
+doi: 10.1021/ja00389a108
+open: false
+note: "Not read. The title gives the temperature; the result is told after Wikipedia."
+uses:
+  O3/14: "The spectrum at 5 K."

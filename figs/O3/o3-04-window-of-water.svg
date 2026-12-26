@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure o3-04-window-of-water from figs/O3/o3-04-window-of-water.py, function window; fig:sup-window-of-water -->
-<metadata id="m3-figure">{"name": "o3-04-window-of-water", "source": "figs/O3/o3-04-window-of-water.py", "function": "window", "labels": ["fig:sup-window-of-water"], "sha256": "2386e664b74610422f15569762e1f187beef0f0e71bd8a7c43cb848255f1b230", "kind": "graph", "alt": "A ruler of pKa from -12 to 42 with a light field from 0 to 14. HF, acetic acid, the ammonium ion and phenol stand inside. HCl, HBr and HI stand left of the wall at 0, nitric acid just outside it. Methanol, tert-butanol and toluene stand right of the wall at 14."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-window-of-water", "source": "figs/O3/o3-04-window-of-water.py", "function": "window", "labels": ["fig:sup-window-of-water"], "sha256": "5ff4348e19767021e8f7e2c02218dc593ef0f2d8bbea07da381d6c739fd39cf7", "kind": "graph", "alt": "A ruler of pKa from -12 to 42 with a light field from 0 to 14. HF, acetic acid, the ammonium ion and phenol stand inside. HCl, HBr and HI stand left of the wall at 0, nitric acid just outside it. Methanol, tert-butanol and toluene stand right of the wall at 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

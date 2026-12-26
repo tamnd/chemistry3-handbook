@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure o3-07-hammett-line-of-the-esters from figs/O3/o3-07-hammett-line-of-the-esters.py, function hammett_line; fig:ham-line -->
-<metadata id="m3-figure">{"name": "o3-07-hammett-line-of-the-esters", "source": "figs/O3/o3-07-hammett-line-of-the-esters.py", "function": "hammett_line", "labels": ["fig:ham-line"], "sha256": "8efe4d1b5409bf0b4b102c2a6cf3e824532b698c42f588b77b9d3c0953a8ae9f", "kind": "graph", "alt": "A graph of the logarithm of the relative rate against sigma for nine ethyl benzoates with hydroxide. The points rise from para OCH3 at minus 0.27 and minus 0.67 to para NO2 at 0.77 and 2.02. A straight line with the slope 2.48 goes through them, with a narrow grey band around it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-hammett-line-of-the-esters", "source": "figs/O3/o3-07-hammett-line-of-the-esters.py", "function": "hammett_line", "labels": ["fig:ham-line"], "sha256": "457ed0df2dd6eeb0076a76391d3e65b61224d5a3bea2b218021c0c4909278816", "kind": "graph", "alt": "A graph of the logarithm of the relative rate against sigma for nine ethyl benzoates with hydroxide. The points rise from para OCH3 at minus 0.27 and minus 0.67 to para NO2 at 0.77 and 2.02. A straight line with the slope 2.48 goes through them, with a narrow grey band around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

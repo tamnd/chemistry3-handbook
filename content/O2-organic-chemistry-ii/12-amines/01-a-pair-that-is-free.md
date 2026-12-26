@@ -46,7 +46,7 @@ Now the pyramid does something that a carbon atom never does. It turns inside ou
 *Guess first.* Is it nearer to a second, to a millionth of a second, or to a thousand millionth?
 
 *The tertiary amine.* The rule is @eq:hil-from-height-to-k:
-$$ k = \qty{6.21e12}{1/s} \times e^{-29.3/2.479} = \qty{4.6e7}{1/s}. $$
+$$ k = \qty{6.21e12}{1/s} \times e^{-\qty{29.3}{}/\qty{2.479}{}} = \qty{4.6e7}{1/s}. $$
 So one molecule turns about 46 million times in a second.
 
 *Ammonia.* The same rule gives $\qty{3.6e8}{1/s}$. The observed number is 30 billion, $\qty{3e10}{1/s}$. That is about 80 times more.

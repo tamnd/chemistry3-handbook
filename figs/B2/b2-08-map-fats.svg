@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="248.47pt" viewBox="0 0 377.11 248.47">
 <!-- figure b2-08-map-fats from figs/B2/b2-08-road.py, function the_map; fig:ket-map -->
-<metadata id="m3-figure">{"name": "b2-08-map-fats", "source": "figs/B2/b2-08-road.py", "function": "the_map", "labels": ["fig:ket-map"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "map", "alt": "The map of metabolism. The street from fatty acids to the acetyl group and the street from there to the ketone bodies are in strong colour. The streets of the earlier chapters are thin and dark, all others are pale. No arrow leads from the acetyl group back to pyruvate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-map-fats", "source": "figs/B2/b2-08-road.py", "function": "the_map", "labels": ["fig:ket-map"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "map", "alt": "The map of metabolism. The street from fatty acids to the acetyl group and the street from there to the ketone bodies are in strong colour. The streets of the earlier chapters are thin and dark, all others are pale. No arrow leads from the acetyl group back to pyruvate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

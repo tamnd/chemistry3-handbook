@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-02-opening-never-stops from figs/B2/b2-02-numbers.py, function opening; fig:fre-opening -->
-<metadata id="m3-figure">{"name": "b2-02-opening-never-stops", "source": "figs/B2/b2-02-numbers.py", "function": "opening", "labels": ["fig:fre-opening"], "sha256": "bb1012eff9e0feeb4f419bf39ebbe7c5c10430cdcbe8a0d377fc8eda0e5d3d43", "kind": "story", "alt": "Left: a flask with nine molecules, six of glucose 6-phosphate and three of fructose 6-phosphate. Words: at rest, one third. Right: a red blood cell with fourteen molecules, twelve and two. An arrow goes into the cell and one goes out. Words: it goes on, one seventh."}</metadata>
+<metadata id="m3-figure">{"name": "b2-02-opening-never-stops", "source": "figs/B2/b2-02-numbers.py", "function": "opening", "labels": ["fig:fre-opening"], "sha256": "874fe0ab5d05beef08c0136b3a584a1a6c916c5fff8ac7557adccedb98bc8851", "kind": "story", "alt": "Left: a flask with nine molecules, six of glucose 6-phosphate and three of fructose 6-phosphate. Words: at rest, one third. Right: a red blood cell with fourteen molecules, twelve and two. An arrow goes into the cell and one goes out. Words: it goes on, one seventh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

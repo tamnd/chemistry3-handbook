@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure o1-07-problem-match-profiles from figs/O1/o1-07-problem-match-profiles.py, function match; fig:hil-problem-match -->
-<metadata id="m3-figure">{"name": "o1-07-problem-match-profiles", "source": "figs/O1/o1-07-problem-match-profiles.py", "function": "match", "labels": ["fig:hil-problem-match"], "sha256": "b3166333d4d5e4d9b1abf00341e3e3bfe0750fbed72bda272b12bec5868c429c", "kind": "energy-profile", "alt": "Four profiles on the same scale. a: two passes with a small valley between them and an end below the start. b: one pass and an end above the start. c: a high pass and an end far below the start. d: one pass and an end as high as the start."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-problem-match-profiles", "source": "figs/O1/o1-07-problem-match-profiles.py", "function": "match", "labels": ["fig:hil-problem-match"], "sha256": "7cc83cc23043f47c1633f44180ba8490d1715fc5f213d0f8ed622868d4d5d0e5", "kind": "energy-profile", "alt": "Four profiles on the same scale. a: two passes with a small valley between them and an end below the start. b: one pass and an end above the start. c: a high pass and an end far below the start. d: one pass and an end as high as the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

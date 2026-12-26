@@ -7,6 +7,7 @@ year: 2025
 url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-soda-ash.pdf
 accessed: 2026-12-24
 open: true
-note: "Average unit value of natural soda ash in the United States in 2024, an estimate, in dollars per metric ton."
+note: "Average unit value of natural soda ash in the United States in 2024, an estimate, in dollars per metric ton. Read again on 27 December 2026: about 49 million tonnes of synthetic soda ash in the world in 2024 (an estimate) and 24 million from mines; synthetic soda from salt and limestone costs more and makes environmental wastes; glass takes 45 percent of the use in the United States."
 uses:
   T1/12: "One mark on the ruler of prices, an estimate for 2024."
+  T3/03: "How much soda is made from salt and limestone, and that this makes waste."

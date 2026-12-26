@@ -1,0 +1,39 @@
+# B3, chapter 5. How many times slower C becomes U than at 37 degrees, from the equation of Eyring with an enthalpy of activation of 97.9 kJ/mol
+# (23.4 kcal/mol, a number of a paper of 2016; data/B3/cold-and-warm). The still picture is figs/B3/b3-05-slide-the-temperature.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -20
+    max: 60
+    step: 1
+    start: 37
+readout:
+  - key: slower
+    label: {en: "Times slower than at 37 °C", vi: "Chậm hơn ở 37 °C bao nhiêu lần"}
+    digits: 1
+  - key: day
+    label: {en: "Days for the change of one day at 37 °C", vi: "Số ngày cho lượng biến đổi của một ngày ở 37 °C"}
+    digits: 1
+say:
+  body:
+    en: "This is the body. Go down in steps of ten degrees and look at the factor each time."
+    vi: "Đây là nhiệt độ cơ thể. Hãy giảm từng mười độ một và xem hệ số mỗi lần."
+  warm:
+    en: "Warmer than the body, and the change is faster. A factor smaller than 1 means faster."
+    vi: "Nóng hơn cơ thể thì biến đổi nhanh hơn. Hệ số nhỏ hơn 1 nghĩa là nhanh hơn."
+  cool:
+    en: "Ten degrees less make it about four times slower here."
+    vi: "Ở vùng này, giảm mười độ làm nó chậm đi khoảng bốn lần."
+  ice:
+    en: "Water is ice here. The law does not know it, so read the number as an order of size."
+    vi: "Ở đây nước đã đóng băng. Định luật không biết điều đó, nên chỉ hãy đọc con số như một bậc độ lớn."
+# By the program data/B3/cold-and-warm/fetch.py: 103 at 4 degrees, 6322 at -20; 1 at 37 by definition.
+checks:
+  - in: {t: 37}
+    out: {slower: 1, say: body}
+  - in: {t: 4}
+    out: {slower: 102.83691894029498, say: cool}
+  - in: {t: -20}
+    out: {slower: 6321.694422288007, say: ice}
+  - in: {t: 60}
+    out: {slower: 0.06769973973114361, say: warm}

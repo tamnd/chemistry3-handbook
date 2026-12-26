@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-08-error-fat-becomes-sugar from figs/B2/b2-08-road.py, function error; fig:ket-error -->
-<metadata id="m3-figure">{"name": "b2-08-error-fat-becomes-sugar", "source": "figs/B2/b2-08-road.py", "function": "error", "labels": ["fig:ket-error"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "map", "alt": "Left, a box with fat, an arrow to a box with glucose, and a cross on the arrow. Right, the count: two carbon atoms go into a circle, two leave as carbon dioxide, and none is left for glucose."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-error-fat-becomes-sugar", "source": "figs/B2/b2-08-road.py", "function": "error", "labels": ["fig:ket-error"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "map", "alt": "Left, a box with fat, an arrow to a box with glucose, and a cross on the arrow. Right, the count: two carbon atoms go into a circle, two leave as carbon dioxide, and none is left for glucose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

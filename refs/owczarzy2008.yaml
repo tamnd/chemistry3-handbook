@@ -1,0 +1,14 @@
+key: owczarzy2008
+type: article
+authors: ["Richard Owczarzy", "Bernardo G. Moreira", "Yong You", "Mark A. Behlke", "Joseph A. Walder"]
+title: "Predicting stability of DNA duplexes in solutions containing magnesium and monovalent cations"
+journal: "Biochemistry"
+volume: "47"
+issue: "19"
+year: 2008
+pages: "5336-5353"
+doi: 10.1021/bi702363u
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/02: "When magnesium and when sodium decides about the melting."

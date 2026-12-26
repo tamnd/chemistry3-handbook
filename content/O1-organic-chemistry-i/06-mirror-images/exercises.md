@@ -83,7 +83,7 @@ a. A solution has 10.0 g of table sugar in 100 mL. Calculate its angle in a tube
 :::
 
 ::: exercise exr:mir-chlorides-1937 {level=2 kind=data}
-@fig:mir-problem-1937 has the angles of five samples of (1-chloroethyl)benzene, called 1-phenylethyl chloride in the paper, which three chemists used in 1937 [@hughes1937phenyl]. They did not know the pure hand. The best sample that anybody had made turned light by 53.8° in the same tube. Read the five angles and calculate the excess and the shares, as if 53.8° were the pure hand. Then suppose that the pure hand has 60°. Do your excesses get larger or smaller?
+@fig:mir-problem-1937 has the angles of five samples of (1-chloroethyl)benzene, called 1-phenylethyl chloride in the paper, which three chemists used in 1937 [@hughes1937phenyl]. They did not know the pure hand. The best sample that anybody had made turned light by 53.8° in the same tube. Read the five angles and calculate the excess and the shares, as if 53.8° were the pure hand. Then suppose that the pure hand has 60°. Do your excesses get larger or smaller? In 1953 two chemists found that the pure hand has between 109° and 133° [@burwell1953]. What is the excess of the best of the five samples now?
 :::
 
 ::: figure fig:mir-problem-1937 {fig=o1-06-problem-angles-1937 width=0.95}

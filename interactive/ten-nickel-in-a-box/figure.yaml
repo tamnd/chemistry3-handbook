@@ -3,18 +3,18 @@
 # figs/I2/i2-10-ten-nickel-in-a-box.py. A model: the water is left out.
 inputs:
   - key: mean
-    label: {en: "Ammonia for each nickel ion, in the mean", vi: "Số ammonia trung bình cho mỗi ion niken"}
+    label: {en: "Ammonia for each nickel ion, in the mean", vi: "Số ammonia trung bình cho mỗi ion nickel"}
     min: 1
     max: 5
     step: 1
     start: 3
 readout:
   - key: held
-    label: {en: "Ammonia molecules that are held", vi: "Số phân tử ammonia được giữ"}
+    label: {en: "Ammonia molecules that are held", vi: "Số phân tử ammonia bị giữ"}
     unit: ""
     digits: 0
   - key: whole
-    label: {en: "Ions of the ten with exactly the mean number", vi: "Số ion trong mười ion có đúng số trung bình"}
+    label: {en: "Ions of the ten with exactly the mean number", vi: "Số ion trong mười ion mang đúng số trung bình"}
     unit: ""
     digits: 0
   - key: exact
@@ -28,13 +28,13 @@ readout:
 say:
   three:
     en: "Thirty molecules on ten ions, and only four of the ten have three."
-    vi: "Ba mươi phân tử trên mười ion, mà chỉ bốn trong mười ion có ba."
+    vi: "Ba mươi phân tử trên mười ion, mà chỉ bốn trong mười ion mang đúng ba."
   spread:
     en: "The ions stand round the mean on both sides."
     vi: "Các ion nằm quanh số trung bình ở cả hai phía."
   top:
     en: "Near the end there is less room to spread, for no ion holds seven."
-    vi: "Gần cuối dãy thì chỗ để phân tán ít hơn, vì không ion nào giữ được bảy."
+    vi: "Gần cuối dãy thì có ít chỗ để trải ra hơn, vì không ion nào giữ được bảy."
 # Computed in Python with figs/I2/_i2_10.py.
 checks:
   - in: {mean: 1}

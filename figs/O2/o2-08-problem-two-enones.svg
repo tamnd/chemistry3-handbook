@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="109.52pt" viewBox="0 0 348.56 109.52">
 <!-- figure o2-08-problem-two-enones from figs/O2/o2-08-problem-two-enones.py, function two; fig:mic-problem-two-enones -->
-<metadata id="m3-figure">{"name": "o2-08-problem-two-enones", "source": "figs/O2/o2-08-problem-two-enones.py", "function": "two", "labels": ["fig:mic-problem-two-enones"], "sha256": "dfbf457a6f22d40f0ab8c7d24cf3cb27dce0d26bced0db708580f2e42611c92f", "kind": "structure", "alt": "Left, CH3-CH=CH-CO-CH3 with the two parts of the chain on opposite sides of the C=C. Right, (CH3)2C=CH-CO-CH3."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-problem-two-enones", "source": "figs/O2/o2-08-problem-two-enones.py", "function": "two", "labels": ["fig:mic-problem-two-enones"], "sha256": "3a18f15939748def4495f85130ec30022d9f2bd846c31f22ded84b1894789f07", "kind": "structure", "alt": "Left, CH3-CH=CH-CO-CH3 with the two parts of the chain on opposite sides of the C=C. Right, (CH3)2C=CH-CO-CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,14 +5,14 @@ description: >-
 slug: polymer-chemistry
 level: undergraduate
 year: 3
-budget: 440                      # the plan expects 572 for the chapters and 682 in all; Chapters 3 and 4 are built and counted first (docs/plan/volumes/M1.md, Section 2.3)
+budget: 624                      # chapters 522, front matter 18, back matter 26, solutions 56 and index 2, all counted in a built draft
 prerequisites: [O2, P3, P4]
 math3: []
 phys3: []
 cas: [35]
 units: SI
 lean_lib: M1
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 chapters:
   - 01-the-bottle-the-bag-and-the-jacket
   - 02-the-fight-over-giant-molecules

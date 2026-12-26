@@ -1,0 +1,13 @@
+key: lewis2016
+type: article
+authors: ["Charles A. Lewis Jr.", "Jesse Crayle", "Shuntai Zhou", "Ronald Swanstrom", "Richard Wolfenden"]
+title: "Cytosine deamination and the precipitous decline of spontaneous mutation during Earth's history"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "113"
+year: 2016
+pages: "8194-8199"
+doi: 10.1073/pnas.1607580113
+open: true
+note: "Free to read, without an open licence. Read in parts: the methods, the table of rate constants, and the values that it quotes from other papers. We copied single numbers and no table."
+uses:
+  B3/05: "How fast C turns into U in warm water, and what follows for 25 °C."

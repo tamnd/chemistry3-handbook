@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-08-what-stops-at-zero from figs/P6/p6-08-what-stops-at-zero.py, function f; fig:qui-what-stops -->
-<metadata id="m3-figure">{"name": "p6-08-what-stops-at-zero", "source": "figs/P6/p6-08-what-stops-at-zero.py", "function": "f", "labels": ["fig:qui-what-stops"], "sha256": "684b6b0676d04704142b74756c5f68058511294d7b7200d662c714109630a380", "kind": "map", "alt": "Two columns with four cards each. Goes to zero: the choice of levels, the entropy of the shaking, the heat for one degree, the warmth that comes out. Stays: half a step for each tone, the width of each place, the speed in the lowest state, the distances in the crystal."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-what-stops-at-zero", "source": "figs/P6/p6-08-what-stops-at-zero.py", "function": "f", "labels": ["fig:qui-what-stops"], "sha256": "bff11fe52a91892e0e7ff515054895b38cf47e41310452b52a5748fae2201351", "kind": "map", "alt": "Two columns with four cards each. Goes to zero: the choice of levels, the entropy of the shaking, the heat for one degree, the warmth that comes out. Stays: half a step for each tone, the width of each place, the speed in the lowest state, the distances in the crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

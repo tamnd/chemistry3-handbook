@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure o2-08-ring-in-three-acts from figs/O2/o2-08-ring-in-three-acts.py, function acts; fig:mic-ring -->
-<metadata id="m3-figure">{"name": "o2-08-ring-in-three-acts", "source": "figs/O2/o2-08-ring-in-three-acts.py", "function": "acts", "labels": ["fig:mic-ring"], "sha256": "a4f8a0fd624c8b830b6a7d5f9c893ad5161e8c11be8c098e3a365bce222e6838", "kind": "mechanism", "alt": "Six fields in three columns, one for each act. Six carbon atoms have the numbers 1 to 6 in all fields. First act, H and E: the enolate of cyclohexanone attacks the far end of but-3-en-2-one with C2, and a thick bond joins C2 and C3. Second act, H and E: the enolate at the end of the chain attacks C1 with C6, and a ring of six closes. Third act, H and L: hydroxide leaves from C1, and a double bond joins C1 and C6."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-ring-in-three-acts", "source": "figs/O2/o2-08-ring-in-three-acts.py", "function": "acts", "labels": ["fig:mic-ring"], "sha256": "9929f0c62a680aed037648f7896aa009b9e15190bfed5cf28c5b7b61e24afdba", "kind": "mechanism", "alt": "Six fields in three columns, one for each act. Six carbon atoms have the numbers 1 to 6 in all fields. First act, H and E: the enolate of cyclohexanone attacks the far end of but-3-en-2-one with C2, and a thick bond joins C2 and C3. Second act, H and E: the enolate at the end of the chain attacks C1 with C6, and a ring of six closes. Third act, H and L: hydroxide leaves from C1, and a double bond joins C1 and C6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

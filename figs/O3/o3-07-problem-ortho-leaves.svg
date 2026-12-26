@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o3-07-problem-ortho-leaves from figs/O3/o3-07-problem-ortho-leaves.py, function ortho_leaves; fig:ham-problem-ortho -->
-<metadata id="m3-figure">{"name": "o3-07-problem-ortho-leaves", "source": "figs/O3/o3-07-problem-ortho-leaves.py", "function": "ortho_leaves", "labels": ["fig:ham-problem-ortho"], "sha256": "d414428c6ec488cbc2ced3b1d471c5df75e3bb028e027c979c71def5e0ac1925", "kind": "graph", "alt": "The line of the nine esters with the slope 2.48, and four squares for ortho guests on the para ruler. CH3 at minus 0.17 and minus 0.71, below the line. F at 0.06 and 0.75, above it. Cl at 0.22 and 0.51, a little below it. NO2 at 0.77 and 1.05, far below it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-ortho-leaves", "source": "figs/O3/o3-07-problem-ortho-leaves.py", "function": "ortho_leaves", "labels": ["fig:ham-problem-ortho"], "sha256": "0bf0a23e500c8198049860a878f9b064e9342ee751971d864123ccb365a172fa", "kind": "graph", "alt": "The line of the nine esters with the slope 2.48, and four squares for ortho guests on the para ruler. CH3 at minus 0.17 and minus 0.71, below the line. F at 0.06 and 0.75, above it. Cl at 0.22 and 0.51, a little below it. NO2 at 0.77 and 1.05, far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

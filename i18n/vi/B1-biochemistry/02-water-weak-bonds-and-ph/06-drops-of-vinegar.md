@@ -26,7 +26,7 @@ Hãy dành một giờ. Một nửa thời gian là để chờ.
 - **Không làm nếu dị ứng với sữa.** Ai dị ứng với sữa thì không tham gia và không rửa cốc.
 - **Mặc và đeo:** mọi người ngồi ở bàn đều đeo kính bảo hộ, vì giấm làm xót mắt. Hãy tháo kính áp tròng nếu tháo dễ dàng. Nước bắp cải làm ố vải.
 - **Một người lớn** thái bắp cải và rót nước ấm. Nước không bao giờ nóng quá 50 °C, vì nước nóng hơn làm bỏng da. Bạn chỉ bắt đầu khi nước bắp cải đã nguội.
-- **Chỉ dùng giấm ăn 5 phần trăm trở xuống.** Tinh dấm và giấm để lau chùi thì mạnh hơn, có thể làm hại da và mắt.
+- **Chỉ dùng giấm ăn 5 phần trăm trở xuống.** Giấm đậm đặc và giấm để lau chùi thì mạnh hơn, có thể làm hại da và mắt.
 - **Không cho chất tẩy rửa nào vào cốc nào, cũng không dùng nó thay giấm.** Một số chất tẩy rửa gặp giấm thì sinh ra khí độc.
 - **Không phải đồ ăn.** Lọ và các cốc mang nhãn "THỰC HÀNH, không được ăn". Không ai nếm gì, và sữa đã dùng không trở lại tủ lạnh.
 - **Ống tiêm** không có kim. Đó là ống mới hoặc ống từ trước chỉ dùng để thực hành, và sau này không bao giờ dùng nó cho thuốc.

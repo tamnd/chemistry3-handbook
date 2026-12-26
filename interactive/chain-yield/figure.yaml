@@ -15,26 +15,26 @@ inputs:
     start: 50
 readout:
   - key: good
-    label: {en: "Chains without a fault", vi: "Chuỗi không có lỗi"}
+    label: {en: "Chains without a fault", vi: "Mạch không có lỗi"}
     unit: "%"
     digits: 1
   - key: bad
-    label: {en: "Chains with a fault", vi: "Chuỗi có lỗi"}
+    label: {en: "Chains with a fault", vi: "Mạch có lỗi"}
     unit: "%"
     digits: 1
 say:
   most:
     en: "Most chains are good. Now add steps and leave the yield as it is."
-    vi: "Phần lớn các chuỗi đều tốt. Bây giờ hãy thêm bước và giữ nguyên hiệu suất."
+    vi: "Phần lớn các mạch là tốt. Bây giờ hãy thêm bước và giữ nguyên hiệu suất."
   half:
     en: "About half of the chains are good. A small push on the yield moves many dots here."
-    vi: "Khoảng một nửa số chuỗi là tốt. Ở đây, chỉ cần chỉnh hiệu suất một chút là nhiều chấm thay đổi."
+    vi: "Khoảng một nửa số mạch là tốt. Ở đây, chỉ cần chỉnh hiệu suất một chút là nhiều chấm thay đổi."
   few:
     en: "Few chains are good. The others have a fault, and they look nearly like the good ones. That makes them hard to take out."
-    vi: "Ít chuỗi còn tốt. Các chuỗi khác có lỗi mà trông gần giống chuỗi tốt, nên rất khó tách ra."
+    vi: "Ít mạch còn tốt. Các mạch kia có một lỗi mà trông gần giống mạch tốt, nên khó lấy chúng ra."
   none:
     en: "Hardly one chain in a hundred is good. A yield that is fine for one step is not enough for this many steps."
-    vi: "Trong một trăm chuỗi hầu như không còn chuỗi nào tốt. Hiệu suất đủ tốt cho một bước lại không đủ cho nhiều bước như thế này."
+    vi: "Trong một trăm mạch hầu như không còn mạch nào tốt. Một hiệu suất đủ tốt cho một bước thì không đủ cho nhiều bước như thế này."
 # Computed in Python with the logarithm.
 checks:
   - in: {y: 99, n: 50}

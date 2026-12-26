@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-02-rain-on-two-roofs from figs/A3/a3-02-rain.py, function roofs; fig:noi-two-roofs -->
-<metadata id="m3-figure">{"name": "a3-02-rain-on-two-roofs", "source": "figs/A3/a3-02-rain.py", "function": "roofs", "labels": ["fig:noi-two-roofs"], "sha256": "8ea31e633951bf696bf4fbc2c7ce5ce7784b6c685b29698ef2e83aa5bed62c73", "kind": "drawing", "alt": "Two equal squares side by side, each a roof from above. Blue dots, the drops of one minute, lie on them at places of chance, with bare patches and with crowds. Below the left one stands 97 drops, below the right one 108 drops."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-rain-on-two-roofs", "source": "figs/A3/a3-02-rain.py", "function": "roofs", "labels": ["fig:noi-two-roofs"], "sha256": "2829f68b8dccc999e0e70c3c4518f02e8c9fcaf230dd1b3e884f14ec17c9b5a8", "kind": "drawing", "alt": "Two equal squares side by side, each a roof from above. Blue dots, the drops of one minute, lie on them at places of chance, with bare patches and with crowds. Below the left one stands 97 drops, below the right one 108 drops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

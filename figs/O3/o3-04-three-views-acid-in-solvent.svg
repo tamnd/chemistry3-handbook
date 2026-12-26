@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure o3-04-three-views-acid-in-solvent from figs/O3/o3-04-three-views-acid-in-solvent.py, function views; fig:sup-three-views -->
-<metadata id="m3-figure">{"name": "o3-04-three-views-acid-in-solvent", "source": "figs/O3/o3-04-three-views-acid-in-solvent.py", "function": "views", "labels": ["fig:sup-three-views"], "sha256": "cf318c7f2a1d0f016f1bc4e375e6c4af09ab458a0e04b0de6e7532794181b677", "kind": "three-views", "alt": "Three pictures side by side, each with water above and dimethyl sulfoxide below. Two vials with a clear liquid. In water an ion H3O+ and a chloride ion with three water molecules; in dimethyl sulfoxide a proton on the oxygen atom of the solvent and a chloride ion alone. The equations with their two numbers."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-three-views-acid-in-solvent", "source": "figs/O3/o3-04-three-views-acid-in-solvent.py", "function": "views", "labels": ["fig:sup-three-views"], "sha256": "7dfa4b7d58e5e64e12208eae63f0dfbff2fe84699642af2cbb4b5104c533b329", "kind": "three-views", "alt": "Three pictures side by side, each with water above and dimethyl sulfoxide below. Two vials with a clear liquid. In water an ion H3O+ and a chloride ion with three water molecules; in dimethyl sulfoxide a proton on the oxygen atom of the solvent and a chloride ion alone. The equations with their two numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

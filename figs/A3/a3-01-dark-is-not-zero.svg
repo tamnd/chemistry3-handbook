@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.38pt" height="176.47pt" viewBox="0 0 368.38 176.47">
 <!-- figure a3-01-dark-is-not-zero from figs/A3/a3-01-dark-is-not-zero.py, function dark; fig:ins-dark -->
-<metadata id="m3-figure">{"name": "a3-01-dark-is-not-zero", "source": "figs/A3/a3-01-dark-is-not-zero.py", "function": "dark", "labels": ["fig:ins-dark"], "sha256": "530775bce13db62fbf999f6543230a07d672ee88cfc41968cceb8bc73693d26a", "kind": "graph", "alt": "A trembling line against the time in minutes. For five minutes with the shutter shut it stands near 2.0 nanoamperes and not at zero. Then the shutter opens and it stands near 3.5. A long arrow marks the height in the dark, a shorter one the step that belongs to the light. A model."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-dark-is-not-zero", "source": "figs/A3/a3-01-dark-is-not-zero.py", "function": "dark", "labels": ["fig:ins-dark"], "sha256": "6ae4b177c94fa19a5756675fddb34a99410d6b58911a9df32faa3d68c12ac5cd", "kind": "graph", "alt": "A trembling line against the time in minutes. For five minutes with the shutter shut it stands near 2.0 nanoamperes and not at zero. Then the shutter opens and it stands near 3.5. A long arrow marks the height in the dark, a shorter one the step that belongs to the light. A model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

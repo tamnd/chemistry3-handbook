@@ -1,0 +1,7 @@
+title: Fick's Law
+budget: 42
+concepts: [stagnant-film, stefan-flow, interface-equilibrium]
+figures: [t2-04-opening-two-drops, t2-04-three-views-evaporation, t2-04-look-here-first, t2-04-three-laws-side-by-side, t2-04-where-the-analogy-ends, t2-04-moving-stair, t2-04-film-straight-line, t2-04-half-the-film, t2-04-glass-with-two-levels, t2-04-check-steady, t2-04-plastic-wrap, t2-04-air-stands-still, t2-04-straight-and-bent-profile, t2-04-drift-factor, t2-04-loss-against-depth, t2-04-history-stefan, t2-04-shell-round-a-drop, t2-04-profile-round-a-drop, t2-04-square-law, t2-04-drop-gets-cold, t2-04-life-of-a-drop, t2-04-fall-or-vanish, t2-04-cloud-of-a-sneeze, t2-04-jump-at-the-boundary, t2-04-no-jump-in-potential, t2-04-two-films, t2-04-who-holds-back, t2-04-bubble-and-foam, t2-04-leaf-pores, t2-04-check-jump, t2-04-lab-two-glasses, t2-04-data-lab-drops, t2-04-error-volume-law, t2-04-error-flux-zero-no-motion, t2-04-problem-two-layers, t2-04-summary-fick]
+sims: []
+data: [T2/drops]
+sources: [canpolat2006, chang1999, fick1855, fisher2011, iapws2012, lewiswhitman1924, lieber2021, marreromason1972, niimura2019, poisoncontrolbattery2026, sander2023, wikipediadiffusivity2026, wikipediajosefstefan2026, wikipediastefantube2026, wikipediastokeslaw2026, wikipediastoma2026, wikipediathermalconductivities2026, wikipediaviscosity2026]

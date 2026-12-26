@@ -51,7 +51,7 @@ Cái túi trong ví dụ. Không ai mở nó ra, mà chúng ta vẫn biết bên
 
 ## Hãy nhìn độ chia của cân {#sec:gra-scale-step}
 
-Vì sao chúng ta cân 100 hạt mà không cân một hạt? Hãy đặt một hạt lên cân và xem chuyện gì xảy ra.
+Vì sao chúng ta cân 100 hạt mà không cân một hạt? Hãy đặt một hạt lên cái cân ở hình mở đầu và xem chuyện gì xảy ra.
 
 ::: example ex:gra-one-grain-on-a-scale (Một hạt trên cân: hãy tìm chỗ sai)
 Một bạn đọc có cái cân nhà bếp chỉ hiện gam nguyên. Bạn ấy đặt một hạt gạo lên, và cân hiện 0 g. Bạn ấy viết: "Một hạt gạo không có khối lượng. Vậy tôi cần $1000 / 0$ hạt cho một túi, và máy tính báo *lỗi*. Quy tắc này sai."

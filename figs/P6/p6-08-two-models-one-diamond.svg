@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-08-two-models-one-diamond from figs/P6/p6-08-two-models-one-diamond.py, function f; fig:qui-two-models -->
-<metadata id="m3-figure">{"name": "p6-08-two-models-one-diamond", "source": "figs/P6/p6-08-two-models-one-diamond.py", "function": "f", "labels": ["fig:qui-two-models"], "sha256": "4abdc4c2898eef07632102f0cd13620523d14b57c10d82793d92f62768a0bc7b", "kind": "graph", "alt": "Left: heat of diamond from 0 to 1300 kelvin with twelve dots and two curves that lie close together. Right: the cold end from 50 to 300 kelvin by powers of ten. There the curve of one step falls far below the one of all tones."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-two-models-one-diamond", "source": "figs/P6/p6-08-two-models-one-diamond.py", "function": "f", "labels": ["fig:qui-two-models"], "sha256": "43af20f2fcc24dba7f8b0a83d5fee878ff45d8df54c07ab5d09df815e7a9043a", "kind": "graph", "alt": "Left: heat of diamond from 0 to 1300 kelvin with twelve dots and two curves that lie close together. Right: the cold end from 50 to 300 kelvin by powers of ten. There the curve of one step falls far below the one of all tones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

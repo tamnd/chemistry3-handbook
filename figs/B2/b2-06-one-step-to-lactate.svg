@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure b2-06-one-step-to-lactate from figs/B2/b2-06-lactate.py, function one_step; fig:fer-one-step -->
-<metadata id="m3-figure">{"name": "b2-06-one-step-to-lactate", "source": "figs/B2/b2-06-lactate.py", "function": "one_step", "labels": ["fig:fer-one-step"], "sha256": "b2990bafd076c870d0ae0716b2926920b5850b6a79dc5e1cab23b2471490a867", "kind": "mechanism", "alt": "The same move as for ethanal, now with pyruvate. A full tray gives its hydrogen with the pair to the middle carbon of pyruvate, the double bond opens to the oxygen, and the oxygen takes a proton. On the right the empty tray and lactate, which still has its charged end."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-one-step-to-lactate", "source": "figs/B2/b2-06-lactate.py", "function": "one_step", "labels": ["fig:fer-one-step"], "sha256": "48582c761bfb48696ed98d76a1dc77f9a2545fc6794b4f6972581203e9f37a7c", "kind": "mechanism", "alt": "The same move as for ethanal, now with pyruvate. A full tray gives its hydrogen with the pair to the middle carbon of pyruvate, the double bond opens to the oxygen, and the oxygen takes a proton. On the right the empty tray and lactate, which still has its charged end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

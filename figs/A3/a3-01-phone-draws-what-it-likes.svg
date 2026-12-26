@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure a3-01-phone-draws-what-it-likes from figs/A3/a3-01-phone-draws-what-it-likes.py, function phone; fig:ins-phone-draws -->
-<metadata id="m3-figure">{"name": "a3-01-phone-draws-what-it-likes", "source": "figs/A3/a3-01-phone-draws-what-it-likes.py", "function": "phone", "labels": ["fig:ins-phone-draws"], "sha256": "8cc0bf663599c111cad0332ee4819d698e4780abe0c659e18b313a5b76c2d226", "kind": "drawing", "alt": "Four columns. Brightness: the phone makes a dark scene brighter; a white field in each picture helps. White: it makes a yellow light look white; the same light for all pictures helps. Edges: it draws each edge stronger; you read the middle of a field. Grain: it smooths and adds several pictures; no filter and the mean of a field help."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-phone-draws-what-it-likes", "source": "figs/A3/a3-01-phone-draws-what-it-likes.py", "function": "phone", "labels": ["fig:ins-phone-draws"], "sha256": "268eeead026731ac2cd9f6a0954aa38285225afe14ed832cb379996ece89cd06", "kind": "drawing", "alt": "Four columns. Brightness: the phone makes a dark scene brighter; a white field in each picture helps. White: it makes a yellow light look white; the same light for all pictures helps. Edges: it draws each edge stronger; you read the middle of a field. Grain: it smooths and adds several pictures; no filter and the mean of a field help."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

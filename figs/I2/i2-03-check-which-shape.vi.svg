@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure i2-03-check-which-shape from figs/I2/i2-03-check-which-shape.py, function check_which_shape; fig:cis-check-shape -->
-<metadata id="m3-figure">{"name": "i2-03-check-which-shape", "source": "figs/I2/i2-03-check-which-shape.py", "function": "check_which_shape", "labels": ["fig:cis-check-shape"], "sha256": "1a6d2fba5fda7cf91f5355a178aed95171e61c088423ce8c5adf7784bc208bb7", "kind": "structure", "sidecar": "bb7550451bb8c2227ffb9b58ad23dca49edea6aaa40f52836420cc845fa8cb04", "alt": "A table with four rows. P: four A and two B, 3 forms found. Q: two ligands with two hands and two B, 3 forms found. R: three A, two B and one C, 5 forms found. S: two of each, 5 forms found. The columns for hexagon, prism and octahedron are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-check-which-shape", "source": "figs/I2/i2-03-check-which-shape.py", "function": "check_which_shape", "labels": ["fig:cis-check-shape"], "sha256": "8e16c3e9063909d9ad6e5a91e4b1244fdcd78dcd631bd0aa521b5a6a2f59e2da", "kind": "structure", "sidecar": "bb7550451bb8c2227ffb9b58ad23dca49edea6aaa40f52836420cc845fa8cb04", "alt": "A table with four rows. P: four A and two B, 3 forms found. Q: two ligands with two hands and two B, 3 forms found. R: three A, two B and one C, 5 forms found. S: two of each, 5 forms found. The columns for hexagon, prism and octahedron are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

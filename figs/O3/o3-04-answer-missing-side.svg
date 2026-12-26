@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.35pt" height="176.47pt" viewBox="0 0 368.35 176.47">
 <!-- figure o3-04-answer-missing-side from figs/O3/o3-04-answer-missing-side.py, function cycle; fig:sup-answer-missing -->
-<metadata id="m3-figure">{"name": "o3-04-answer-missing-side", "source": "figs/O3/o3-04-answer-missing-side.py", "function": "cycle", "labels": ["fig:sup-answer-missing"], "sha256": "697b1c057132e7a1833a072149f6a796ba150456aaaef50344ed819a2ef9b17a", "kind": "graph", "alt": "The square of four states for HCl with its numbers. In the gas +1372.8 kJ/mol, in water -41.7 kJ/mol, and the two upright ways together -1414.5 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-answer-missing-side", "source": "figs/O3/o3-04-answer-missing-side.py", "function": "cycle", "labels": ["fig:sup-answer-missing"], "sha256": "5badd16ee8c447883179bc20e130b8338d1ed4fe7018dd0f1b2e350b30bf80d0", "kind": "graph", "alt": "The square of four states for HCl with its numbers. In the gas +1372.8 kJ/mol, in water -41.7 kJ/mol, and the two upright ways together -1414.5 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

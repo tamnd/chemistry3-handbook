@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-04-h-zero-scale from figs/O3/o3-04-h-zero-scale.py, function scale; fig:sup-h-scale -->
-<metadata id="m3-figure">{"name": "o3-04-h-zero-scale", "source": "figs/O3/o3-04-h-zero-scale.py", "function": "scale", "labels": ["fig:sup-h-scale"], "sha256": "472a56835bfed1c9ef58de6698c952adeffe6c4d5a7dec8c7100477b74c12c43", "kind": "graph", "alt": "A ruler of the acidity function from -30 to 4. Thin acids in water stand at 0 to 4, where it is the pH. Pure liquids: trifluoroacetic acid -2.7, phosphoric acid -4.7, nitric acid -6.3, methanesulfonic acid -7.9, sulfuric acid -11.9, triflic acid -13.7. The strongest end at about -28. Below -11.9 is the field of superacids."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-h-zero-scale", "source": "figs/O3/o3-04-h-zero-scale.py", "function": "scale", "labels": ["fig:sup-h-scale"], "sha256": "1ae9de0db678c32aca21baa93cbc7180d19aaf17297e4116ce4cba29ffdffa26", "kind": "graph", "alt": "A ruler of the acidity function from -30 to 4. Thin acids in water stand at 0 to 4, where it is the pH. Pure liquids: trifluoroacetic acid -2.7, phosphoric acid -4.7, nitric acid -6.3, methanesulfonic acid -7.9, sulfuric acid -11.9, triflic acid -13.7. The strongest end at about -28. Below -11.9 is the field of superacids."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

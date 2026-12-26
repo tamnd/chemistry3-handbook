@@ -1,0 +1,14 @@
+key: kimsey2018
+type: article
+authors: ["Isaac J. Kimsey", "Eric S. Szymanski", "Walter J. Zahurancik", "Anisha Shakya", "Yi Xue", "Chia-Chieh Chu", "Bharathwaj Sathyamoorthy", "Zucai Suo", "Hashim M. Al-Hashimi"]
+title: "Dynamic basis for dG·dT misincorporation via tautomerization and ionization"
+journal: "Nature"
+volume: "554"
+issue: "7691"
+year: 2018
+pages: "195-201"
+doi: 10.1038/nature25487
+open: true
+note: "Read on PubMed Central: the abstract and the first page."
+uses:
+  B3/02: "How often a pair of G with T has the form of a right pair."

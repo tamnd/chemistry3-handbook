@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p6-08-isotopes-in-a-crystal from figs/P6/p6-08-isotopes-in-a-crystal.py, function f; fig:qui-isotopes -->
-<metadata id="m3-figure">{"name": "p6-08-isotopes-in-a-crystal", "source": "figs/P6/p6-08-isotopes-in-a-crystal.py", "function": "f", "labels": ["fig:qui-isotopes"], "sha256": "8079c162041c7aaf9c64f8a3d807dbd2a04156b0c99b0c3341854a327589ade4", "kind": "energy-profile", "alt": "Left: a valley that is steep on the left and flat on the right, with a higher level for carbon 12 and a lower one for carbon 13. The middle of the higher level lies farther to the right. Right: two square pieces of crystal of five by five atoms, the one of carbon 12 a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-isotopes-in-a-crystal", "source": "figs/P6/p6-08-isotopes-in-a-crystal.py", "function": "f", "labels": ["fig:qui-isotopes"], "sha256": "1fbefe6fc2be4d6f1011d10c18b0cc4ad8f9f952de4e900b8e33a54b052ddc76", "kind": "energy-profile", "alt": "Left: a valley that is steep on the left and flat on the right, with a higher level for carbon 12 and a lower one for carbon 13. The middle of the higher level lies farther to the right. Right: two square pieces of crystal of five by five atoms, the one of carbon 12 a little larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

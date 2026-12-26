@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="123.92pt" viewBox="0 0 386.72 123.92">
 <!-- figure o3-07-check-sign-of-sigma from figs/O3/o3-07-check-sign-of-sigma.py, function check_sign; fig:ham-check-sign -->
-<metadata id="m3-figure">{"name": "o3-07-check-sign-of-sigma", "source": "figs/O3/o3-07-check-sign-of-sigma.py", "function": "check_sign", "labels": ["fig:ham-check-sign"], "sha256": "d2ccc11c2e1b0a1abf55f228a64d09dbaa5db539710655c36602df76715155bc", "kind": "structure", "alt": "Four benzoic acids with the acid group above. A has Cl in meta, B has CH3 in para, C has NO2 in para and D has OCH3 in para."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-check-sign-of-sigma", "source": "figs/O3/o3-07-check-sign-of-sigma.py", "function": "check_sign", "labels": ["fig:ham-check-sign"], "sha256": "69c85f9a80e78bed12fd591360b649a62384da248335f2a4c590c56adef0b7db", "kind": "structure", "alt": "Four benzoic acids with the acid group above. A has Cl in meta, B has CH3 in para, C has NO2 in para and D has OCH3 in para."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

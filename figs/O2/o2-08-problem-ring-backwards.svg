@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.3pt" height="131.12pt" viewBox="0 0 291.3 131.12">
 <!-- figure o2-08-problem-ring-backwards from figs/O2/o2-08-problem-ring-backwards.py, function ring; fig:mic-problem-ring -->
-<metadata id="m3-figure">{"name": "o2-08-problem-ring-backwards", "source": "figs/O2/o2-08-problem-ring-backwards.py", "function": "ring", "labels": ["fig:mic-problem-ring"], "sha256": "2d4e75fb2d42d7b0ba8ae924b4cd2097fc31080c5449027d4d6cccbcacffb638", "kind": "structure", "alt": "A ring of six carbon atoms with a C=O at the top. The C=C begins at the next carbon atom. The carbon atom at its other end has a CH3 group, and the one after it has the group CO-CH3."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-problem-ring-backwards", "source": "figs/O2/o2-08-problem-ring-backwards.py", "function": "ring", "labels": ["fig:mic-problem-ring"], "sha256": "a46223c34b1509ddebe7500b4dfcb73fa89ac7b64dcca6106b6308edae8d97ce", "kind": "structure", "alt": "A ring of six carbon atoms with a C=O at the top. The C=C begins at the next carbon atom. The carbon atom at its other end has a CH3 group, and the one after it has the group CO-CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

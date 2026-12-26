@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o2-07-check-cut-three from figs/O2/o2-07-check-cut-three.py, function draw; fig:ald-check-cut -->
-<metadata id="m3-figure">{"name": "o2-07-check-cut-three", "source": "figs/O2/o2-07-check-cut-three.py", "function": "draw", "labels": ["fig:ald-check-cut"], "sha256": "f5b08fc3dd224a8c277df531d9535ec1fc311aec48bc847f08fb5efc5c82b554", "kind": "structure", "sidecar": "142ead1d3d299b6c0ad82aaa36cf12e43934b5e00289b6ea3b7261bc1203adf1", "alt": "Three fields. A: an aldehyde with four carbon atoms in a row, a methyl branch beside CHO and an OH at the next carbon atom. B: a ketone with a C=C beside the C=O and two methyl groups at the far end of the C=C. C: an aldehyde with an OH at the second carbon atom from CHO, and three methyl groups at the next one."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-check-cut-three", "source": "figs/O2/o2-07-check-cut-three.py", "function": "draw", "labels": ["fig:ald-check-cut"], "sha256": "8e2507951c5d4fc8b43e78c16fea43721d8a651427f99e9c3dd7b1a7e9cde075", "kind": "structure", "sidecar": "142ead1d3d299b6c0ad82aaa36cf12e43934b5e00289b6ea3b7261bc1203adf1", "alt": "Three fields. A: an aldehyde with four carbon atoms in a row, a methyl branch beside CHO and an OH at the next carbon atom. B: a ketone with a C=C beside the C=O and two methyl groups at the far end of the C=C. C: an aldehyde with an OH at the second carbon atom from CHO, and three methyl groups at the next one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

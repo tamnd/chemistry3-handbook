@@ -1,0 +1,14 @@
+key: allawi1997
+type: article
+authors: ["Hatim T. Allawi", "John SantaLucia"]
+title: "Thermodynamics and NMR of internal G·T mismatches in DNA"
+journal: "Biochemistry"
+volume: "36"
+issue: "34"
+year: 1997
+pages: "10581-10594"
+doi: 10.1021/bi962590c
+open: false
+note: "Only the abstract was read, with the best and the worst neighbours of a pair G with T."
+uses:
+  B3/02: "What a pair of G with T is worth among its neighbours."
