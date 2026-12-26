@@ -17,3 +17,4 @@ open: true
 note: "Read in the copy of Europe PMC. ACS AuthorChoice, free to read. The heats, entropies and ceilings are values that the review collects for 1 mol/L."
 uses:
   M1/12: "The heat, the entropy and the ceiling of δ-valerolactone and of its relatives with a tail, and Carothers with the same ring."
+  M1/99: "The list of the data at the end of the volume."

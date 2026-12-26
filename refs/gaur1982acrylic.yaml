@@ -18,3 +18,4 @@ open: true
 note: "Read: Table 4, for poly(methyl methacrylate)."
 uses:
   M1/08: "The entropy of the polymer at 298.15 K."
+  M1/99: "The list of the data at the end of the volume."

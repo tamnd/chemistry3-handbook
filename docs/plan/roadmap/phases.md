@@ -83,7 +83,7 @@ Total: 11 volumes, 7,484 pages.
 | 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
 | 5 | P7 Electrochemistry | 653 | 42 | P3, P4 |
 | 6 | P6 Statistical Thermodynamics | 671 | 37 | P3, Q1 |
-| 7 | M1 Polymer Chemistry | 440 | 35 | O2, P3, P4 |
+| 7 | M1 Polymer Chemistry | 624 | 35 | O2, P3, P4 |
 | 8 | P5 Molecular Spectroscopy | 440 | 33 | Q1, F7 |
 | 9 | B2 Metabolism and Bioenergetics | 440 | 23 | B1, P3 |
 | 10 | A3 Instrumental Analysis | 676 | 22 | A1, A2 |
@@ -93,7 +93,7 @@ Total: 11 volumes, 7,484 pages.
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
 | 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 7,830 pages.
+Total: 15 volumes, 8,014 pages.
 
 ### Phase 6: year 4
 

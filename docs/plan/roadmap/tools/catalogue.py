@@ -177,7 +177,7 @@ B24|Radiopharmaceuticals and Molecular Imaging|research||400|B11,I8,P10|||8,63
 B25|Antimicrobials, Resistance and Vaccines|research||420|B11,B13,B14|||1,10,15
 B26|Peptide Hormones, Metabolism and Obesity Medicines|research||400|B9,B11,B13|||2,13,14
 B27|The Chemistry of Venoms, Oceans and Unusual Life|research||380|B14,B15,O10|||12,26,4
-M1|Polymer Chemistry|undergraduate|3|440|O2,P3,P4|||35
+M1|Polymer Chemistry|undergraduate|3|624|O2,P3,P4|||35
 M2|Solid State Chemistry|undergraduate|4|440|I2,P3|A3||75,78
 M3|Materials Chemistry|undergraduate|4|460|M1,M2|||76,57,66
 M4|Physical Chemistry of Polymers|graduate||460|M1,P6||C4|35,36
@@ -377,6 +377,7 @@ PAGES_FROM_DRAFTS = {
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
+ "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [
