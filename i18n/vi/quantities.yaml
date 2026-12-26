@@ -1078,8 +1078,6 @@ number of rings in a chain: số vòng trong một mạch
 number of oxygen atoms without hydrogen: số nguyên tử oxygen không mang hydrogen
 number of fluorine atoms in a molecule: số nguyên tử fluorine trong một phân tử
 molar mass of the proton: khối lượng mol của proton
-energy by which the pocket makes the substrate more stable: năng lượng mà hốc liên kết làm cơ chất bền thêm
-energy by which the pocket makes the top of the hill more stable: năng lượng mà hốc liên kết làm đỉnh đồi bền thêm
 difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs
 
 # T1 Chapter 12
@@ -1094,4 +1092,3 @@ sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mo
 
 energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
 energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
-difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs
