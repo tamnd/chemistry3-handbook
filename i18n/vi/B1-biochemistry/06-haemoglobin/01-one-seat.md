@@ -1,7 +1,7 @@
 ---
 title: Một chỗ ngồi
 source: content/B1-biochemistry/06-haemoglobin/01-one-seat.md
-source_hash: ec13c3e6
+source_hash: eecf29e9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,6 +42,10 @@ Giải tìm $Y$:
 $$Y = \frac{p}{p + p_{50}} . $$ {#eq:hbn-one-seat}
 
 *Kiểm tra.* Tại $p = p_{50}$, nó cho 1/2. Ở áp suất rất nhỏ, nó gần bằng $p/p_{50}$, một đường thẳng. Ở áp suất cao, nó tiến gần 1 mà không bao giờ tới. Khi $p$ bằng một nửa và bằng hai lần $p_{50}$, nó cho 1/3 và 2/3, đúng là 4 và 8 trên mười hai chỗ ở @fig:hbn-one-seat-counts.
+:::
+
+::: lean der:hbn-one-seat
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra rằng phần đi vào và phần đi ra cân bằng khi và chỉ khi $Y = p/(p + p_{50})$. Nó cũng kiểm tra rằng $Y$ tăng theo áp suất, không bao giờ tới 1, và bằng một nửa tại $p_{50}$ chứ không ở áp suất nào khác. Hai tốc độ được đưa vào nguyên như thế: một tốc độ tỉ lệ với $p$ và với số chỗ trống, tốc độ kia tỉ lệ với số chỗ đã có khách. Một chất chở thật có như vậy hay không thì chỉ phép đo mới nói được.
 :::
 
 Bạn có thể đi tới cùng phương trình ấy từ định luật tác dụng khối lượng (@law:far-mass-action). Khi đó $K = Y/((1 - Y)\,p)$, và $p_{50} = 1/K$. Chỗ ngồi giữ khách càng tốt thì áp suất nửa đầy càng nhỏ. Vậy $p_{50}$ là thước đo *độ giữ chặt*, nhưng nó chạy ngược chiều: áp suất nửa đầy thấp nghĩa là giữ chặt.

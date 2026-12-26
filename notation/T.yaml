@@ -27,6 +27,13 @@ conventions:
   - "A table of streams has three good digits. A sum is made with the digits of the program and rounded at the end."
   - "Each number of a plant has one of three words: our round numbers, measured (who and when), claimed (who says so)."
   - "SI units, with hours, days, litres and bar beside them. American units stand only in a report that is quoted, with the change of units in the same line. A price has its currency, its year and its source."
+  - "Three fluxes, three colours. In T2 momentum is blue-grey, heat is red and molecules are green. A plain arrow, a wavy arrow and an arrow made of dots repeat the three colours. What stands still or holds back is ochre with hatching. Where T2 draws a flow sheet, it uses the four colours of T1, and the caption says \"flow sheet\"."
+  - "A flux is positive in the direction of the axis and goes from much to little. The three laws of Newton, Fourier and Fick are drawn with the same slice at the same size."
+  - "The clock comes first. Before a transport is computed, the text asks how long the way takes, and a result that disagrees with the clock is wrong."
+  - "A still film is a way to write a number. The text says \"as if a still film lay on the wall\", and no figure shows its edge without these words."
+  - "Each equation of a transport has one of three words: a law with its limits, a correlation with its range and its spread, or a model."
+  - "A stage diagram has x to the right and y upward, both from 0 to 1 and of the same length. x and y are the more volatile substance or the one that is washed out. The steps begin at the top product, and stage 1 is the top."
+  - "A correlation gives two good digits and a count of stages one decimal. Stages are rounded up only in the last line."
 
 symbols:
   # T1 Chemical Engineering Principles
@@ -240,3 +247,257 @@ symbols:
     concept: ""
     volume: T1/12-what-does-it-cost
     local: true
+
+  # T2 Transport Phenomena and Unit Operations
+  - latex: D
+    macro: ""
+    meaning: "diffusion coefficient of a substance in a mixture; it has no other meaning in T2"
+    concept: diffusion-coefficient
+    volume: T2/01-why-stir
+    local: false
+  - latex: L
+    macro: ""
+    meaning: "the length that matters; the text always says which one"
+    concept: ""
+    volume: T2/01-why-stir
+    local: false
+  - latex: t_L
+    macro: ""
+    meaning: "the time in which the mean square of the way in one direction reaches $L^2$, which is $L^2/2D$; a mean and not an end"
+    concept: ""
+    volume: T2/01-why-stir
+    local: false
+  - latex: J
+    macro: ""
+    meaning: "molar flux; its direction is said in words"
+    concept: molar-flux
+    volume: T2/01-why-stir
+    local: false
+  - latex: \mathrm{Pe}
+    macro: ""
+    meaning: "how many times faster the flow is than diffusion over the length that matters"
+    concept: ""
+    volume: T2/01-why-stir
+    local: false
+  - latex: \tau_\mathrm{s}
+    macro: ""
+    meaning: "shear stress, which is a flux of momentum; the index s always stands"
+    concept: shear-stress
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: \eta
+    macro: ""
+    meaning: "viscosity"
+    concept: viscosity
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: \rho
+    macro: ""
+    meaning: "density"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: u
+    macro: ""
+    meaning: "speed of the fluid at one place"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: \bar u
+    macro: ""
+    meaning: "mean speed in a pipe"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: u_0
+    macro: ""
+    meaning: "speed through the vessel as if it were empty"
+    concept: ""
+    volume: T2/02-viscosity-and-momentum
+    local: false
+  - latex: J_q
+    macro: ""
+    meaning: "heat flux; the whole flow of heat is $\\dot Q$"
+    concept: heat-flux
+    volume: T2/03-conduction-and-heat-flux
+    local: false
+  - latex: \lambda
+    macro: ""
+    meaning: "thermal conductivity; no wavelength and no molar conductivity occurs in T2"
+    concept: thermal-conductivity
+    volume: T2/03-conduction-and-heat-flux
+    local: false
+  - latex: a
+    macro: ""
+    meaning: "thermal diffusivity $\\lambda/(\\rho c_p)$, the partner of $D$"
+    concept: thermal-diffusivity
+    volume: T2/03-conduction-and-heat-flux
+    local: false
+  - latex: R_\mathrm{th}
+    macro: ""
+    meaning: "thermal resistance of one square metre"
+    concept: thermal-resistance
+    volume: T2/03-conduction-and-heat-flux
+    local: false
+  - latex: \delta
+    macro: ""
+    meaning: "thickness of a still film; a number that is worked out and not a thing that one can see"
+    concept: stagnant-film
+    volume: T2/04-ficks-law
+    local: false
+  - latex: h
+    macro: ""
+    meaning: "heat transfer coefficient; the enthalpy of one kilogram, which T1 writes as $h$, stands here only as $\\Delta_\\mathrm{vap}h$ or as $c_p\\,\\Delta T$"
+    concept: heat-transfer-coefficient
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: k
+    macro: ""
+    meaning: "mass transfer coefficient"
+    concept: mass-transfer-coefficient
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: \mathrm{Re}
+    macro: ""
+    meaning: "inertia against viscosity in a flow"
+    concept: reynolds-number
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: \mathrm{Pr}
+    macro: ""
+    meaning: "how many times faster momentum spreads than heat"
+    concept: ""
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: \mathrm{Sc}
+    macro: ""
+    meaning: "how many times faster momentum spreads than molecules"
+    concept: ""
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: \mathrm{Nu}
+    macro: ""
+    meaning: "how many times thicker the pipe is than the still film for heat"
+    concept: ""
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: \mathrm{Sh}
+    macro: ""
+    meaning: "how many times thicker the pipe is than the still film for molecules"
+    concept: ""
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: false
+  - latex: j
+    macro: ""
+    meaning: "the common curve of heat and molecules"
+    concept: transport-analogy
+    volume: T2/05-convection-and-dimensionless-numbers
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "friction factor, the one that is $64/\\mathrm{Re}$ in a smooth flow; many books use one that is four times smaller"
+    concept: friction-factor
+    volume: T2/06-pipes-pumps-and-packed-beds
+    local: false
+  - latex: H_\mathrm{p}
+    macro: ""
+    meaning: "head of a pump, in metres of the fluid"
+    concept: pump-curve
+    volume: T2/06-pipes-pumps-and-packed-beds
+    local: true
+  - latex: \varepsilon
+    macro: ""
+    meaning: "share of a bed that is empty room"
+    concept: packed-bed
+    volume: T2/06-pipes-pumps-and-packed-beds
+    local: false
+  - latex: U
+    macro: ""
+    meaning: "overall heat transfer coefficient; no internal energy occurs in T2"
+    concept: overall-heat-transfer-coefficient
+    volume: T2/07-heat-exchangers
+    local: false
+  - latex: \Delta T_\mathrm{lm}
+    macro: ""
+    meaning: "logarithmic mean of the two differences of temperature at the ends of an exchanger"
+    concept: log-mean-temperature-difference
+    volume: T2/07-heat-exchangers
+    local: false
+  - latex: E
+    macro: ""
+    meaning: "share of the heat that an endless exchanger would hand over"
+    concept: ""
+    volume: T2/07-heat-exchangers
+    local: true
+  - latex: N_\mathrm{tu}
+    macro: ""
+    meaning: "number of transfer units, of heat in Chapter 7 and of molecules in Chapter 10"
+    concept: transfer-unit
+    volume: T2/07-heat-exchangers
+    local: false
+  - latex: K
+    macro: ""
+    meaning: "mole fraction in the vapour or gas divided by that in the liquid"
+    concept: ""
+    volume: T2/08-equilibrium-stages
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: "relative volatility; it has no other meaning in T2"
+    concept: relative-volatility
+    volume: T2/08-equilibrium-stages
+    local: false
+  - latex: N
+    macro: ""
+    meaning: "number of stages at equilibrium, with the still at the bottom as one"
+    concept: equilibrium-stage
+    volume: T2/08-equilibrium-stages
+    local: false
+  - latex: R
+    macro: ""
+    meaning: "reflux ratio, the liquid that goes back divided by the product; in Chapters 4 and 12 the gas constant"
+    concept: reflux-ratio
+    volume: T2/08-equilibrium-stages
+    local: false
+  - latex: q
+    macro: ""
+    meaning: "share of the feed that joins the liquid"
+    concept: ""
+    volume: T2/09-distillation
+    local: true
+  - latex: \Phi
+    macro: ""
+    meaning: "wash factor $\\dot n_\\mathrm{L}/(K\\dot n_\\mathrm{G})$; above 1 the liquid can take all"
+    concept: gas-absorption
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: H_\mathrm{tu}
+    macro: ""
+    meaning: "height of one transfer unit"
+    concept: transfer-unit
+    volume: T2/10-absorption-and-extraction
+    local: true
+  - latex: r_\mathrm{c}
+    macro: ""
+    meaning: "resistance of a filter cake with one kilogram of solid on one square metre"
+    concept: filter-cake
+    volume: T2/11-crystals-filters-and-dryers
+    local: true
+  - latex: X
+    macro: ""
+    meaning: "water in a solid, in kilograms for each kilogram of dry solid; $X$ is a conversion in T1"
+    concept: drying-curve
+    volume: T2/11-crystals-filters-and-dryers
+    local: true
+  - latex: \Pi
+    macro: ""
+    meaning: "osmotic pressure"
+    concept: osmotic-pressure
+    volume: T2/12-membranes-and-adsorbers
+    local: false
+  - latex: W_\mathrm{min}
+    macro: ""
+    meaning: "least work of a separation, for the amount that the text names"
+    concept: minimum-work-of-separation
+    volume: T2/12-membranes-and-adsorbers
+    local: false

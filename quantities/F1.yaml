@@ -377,3 +377,43 @@
   dim: 1
   unit: 1
   home: F1/13-when-algebra-fails
+- symbol: H
+  name: amount of a gas that dissolves in a litre for each bar
+  dim: T^2 N L^-2 M^-1
+  unit: mol/(m^3 Pa)
+  home: F1/01-numbers-with-units
+- symbol: K
+  name: fall of the freezing point for one mole in a kilogram of water
+  dim: Θ M N^-1
+  unit: K kg/mol
+  home: F1/01-numbers-with-units
+- symbol: I
+  name: intensity of light
+  dim: M T^-3
+  unit: W/m^2
+  home: F1/02-powers-and-logarithms
+- symbol: w
+  name: factor of a substance in a sum that no reaction changes
+  dim: 1
+  unit: 1
+  home: F1/03-balancing-as-algebra
+- symbol: S
+  name: sum of the strips under a curve
+  dim: 1
+  unit: 1
+  home: F1/05-areas
+- symbol: \theta
+  name: time in the gas
+  dim: T
+  unit: s
+  home: F1/07-rate-equations
+- symbol: w
+  name: square root that gives the acidity of water with an acid or a base
+  dim: N L^-3
+  unit: mol/m^3
+  home: F1/04-slopes
+- symbol: S
+  name: amount of acid in the paper of Wilhelmy
+  dim: 1
+  unit: 1
+  home: F1/07-rate-equations

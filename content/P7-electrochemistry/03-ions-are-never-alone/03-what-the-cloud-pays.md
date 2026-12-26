@@ -23,7 +23,7 @@ $$ w = \tfrac12\,z_\mathrm{B}e\cdot\left(-\frac{z_\mathrm{B}e}{4\pi\varepsilon_\
 The chemical potential of an ion that counts for less is lower by $RT\ln\gamma_\mathrm{B}$. We say that the cloud is the *only* reason for it. Then $\ln\gamma_\mathrm{B} = w/(k_\mathrm{B}T)$, and with the yardstick $r_\mathrm{c}$ of @eq:com-reach
 $$ \ln\gamma_\mathrm{B} = -z_\mathrm{B}^2\,\frac{r_\mathrm{c}}{2\lambda_\mathrm{D}}. $$ {#eq:com-two-lengths}
 The length in the lower part goes with $1/\sqrt{I_m}$, so the whole goes with $\sqrt{I_m}$. With the number for water at 25 °C and the logarithm to the base ten,
-$$ \lg\gamma_\mathrm{B} = -A\,z_\mathrm{B}^2\sqrt{I_m}, \qquad A = 0.510. $$ {#eq:com-limiting}
+$$ \lg\gamma_\mathrm{B} = -A\,z_\mathrm{B}^2\sqrt{I_m}, \qquad A = \qty{0.510}{}. $$ {#eq:com-limiting}
 Here $I_m$ is the number in mol/kg.
 :::
 
