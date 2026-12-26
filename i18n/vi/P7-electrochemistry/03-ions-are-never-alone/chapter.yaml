@@ -1,0 +1,11 @@
+title: Ion không bao giờ một mình
+budget: 42
+concepts: [debye-huckel-theory, debye-length]
+figures: [p7-03-opening-missing-acid, p7-03-pull-and-heat, p7-03-count-the-cloud, p7-03-many-pictures, p7-03-three-views-cloud, p7-03-check-what-is-a-cloud, p7-03-path-of-the-derivation, p7-03-law-of-the-field, p7-03-screened-potential, p7-03-cloud-to-scale, p7-03-cloud-dial, p7-03-shells-and-sum, p7-03-exponential-made-straight, p7-03-root-or-cube, p7-03-charge-step-by-step, p7-03-half-of-two-lengths, p7-03-charges-two-and-three, p7-03-limit-tested, p7-03-time-line-1923, p7-03-add-a-size, p7-03-size-that-moves, p7-03-four-formulas, p7-03-which-formula-when, p7-03-silver-chloride-in-strange-salt, p7-03-add-strange-salt, p7-03-drag-of-the-cloud, p7-03-two-brakes, p7-03-lag-time, p7-03-paper-dice-sheet, p7-03-lab-dice-result, p7-03-data-three-salts, p7-03-data-residuals, p7-03-wrong-swarm, p7-03-problem-shells, p7-03-summary-map]
+sims: []
+data: [A1/hamer-wu-nacl, P2/bates-bower-1954, P7/ions-1920, P7/kcl-standard]
+sources: [bates1954, hamer1972, fowle1920, iapws2011, lewis1907, wikipediadebyehuckel2026, wikipediadebyefalkenhagen2026, wikipediadebyelength2026, wikipediaionicradius2026]
+source: content/P7-electrochemistry/03-ions-are-never-alone/chapter.yaml
+source_hash: d1a48bf0
+translator: agent:vi-2026-12
+reviewed_by: ""
