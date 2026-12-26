@@ -807,6 +807,10 @@ rate constant with a weak acid as the catalyst: hằng số tốc độ khi acid
 slope of the line of Brønsted for acids: độ dốc của đường Brønsted cho acid
 slope of the line of Brønsted for bases: độ dốc của đường Brønsted cho base
 effective molarity: nồng độ mol hiệu dụng
+rate constant from the common shape to its product: hằng số tốc độ từ dạng phổ biến tới sản phẩm của nó
+rate constant from the rare shape to its product: hằng số tốc độ từ dạng hiếm tới sản phẩm của nó
+rate constant from the rare shape to the common one: hằng số tốc độ từ dạng hiếm sang dạng phổ biến
+rate constant of the loss of all shapes together: hằng số tốc độ mất đi của mọi dạng cộng lại
 
 # P6 Chapter 13
 
@@ -843,6 +847,10 @@ rate constant of two growing chains that end: hằng số tốc độ tắt mạ
 rate constant of the transfer of a chain: hằng số tốc độ chuyển mạch
 share of the small radicals that start a chain: tỉ lệ gốc tự do nhỏ khơi mào được một mạch
 units that join for each start: số đơn vị nối vào cho mỗi lần khơi mào
+mean life of a growing chain: thời gian sống trung bình của một mạch đang phát triển
+transfer constant: hằng số chuyển mạch
+share of the ends that hand over a hydrogen atom: tỉ lệ lần tắt mạch có trao một nguyên tử hydrogen
+chance that a growing chain takes one more unit: xác suất một mạch đang phát triển nối thêm một đơn vị
 ceiling temperature: nhiệt độ trần
 reactivity ratio of an end of the first kind: tỉ số hoạt tính của đầu mạch loại một
 reactivity ratio of an end of the second kind: tỉ số hoạt tính của đầu mạch loại hai
@@ -851,6 +859,24 @@ share of monomer 1 in the chain that forms now: tỉ lệ monomer 1 trong đoạ
 chance of the hand that the catalyst prefers: xác suất một đơn vị có chiều mà chất xúc tác ưu tiên
 glass transition temperature: nhiệt độ chuyển thuỷ tinh
 melting temperature of the crystals in a polymer: nhiệt độ nóng chảy của các tinh thể trong polymer
+
+# B2 Metabolism and Bioenergetics
+
+respiratory quotient: hệ số hô hấp
+equilibrium constant at pH 7: hằng số cân bằng ở pH 7
+standard redox potential at pH 7: thế oxi hoá khử chuẩn ở pH 7
+redox potential in a cell: thế oxi hoá khử trong tế bào
+difference of two redox potentials: hiệu hai thế oxi hoá khử
+number of electrons moved: số electron được chuyển
+Faraday constant: hằng số Faraday
+voltage across the inner membrane: hiệu điện thế qua màng trong
+difference of the pH across the membrane: hiệu pH qua màng
+proton motive force: lực đẩy proton
+number of teeth of the ring: số răng của vòng quay
+P/O ratio: tỉ số P/O
+flux of a pathway: thông lượng của con đường chuyển hoá
+flux control coefficient: hệ số kiểm soát thông lượng
+
 rate constant of a unit that leaves the living end of a chain: hằng số tốc độ một mắt xích rời khỏi đầu sống của mạch
 concentration of the pure liquid monomer: nồng độ của monomer lỏng nguyên chất
 
@@ -862,3 +888,8 @@ exponent of the cost of a size: số mũ của chi phí theo cỡ
 good gas lost with the purge for each mole of argon: lượng khí tốt mất theo dòng xả cho mỗi mol argon
 price of pumping divided by the price of gas: giá bơm chia cho giá khí
 sum of two costs, in moles of gas: tổng của hai khoản chi, tính bằng mol khí
+# B1 Biochemistry
+
+energy by which the pocket makes the substrate more stable: năng lượng mà túi dùng để giữ cơ chất
+energy by which the pocket makes the top of the hill more stable: năng lượng mà túi dùng để giữ đỉnh của ngọn đồi
+difference between two differences of Gibbs energy: hiệu của hai hiệu năng lượng Gibbs
