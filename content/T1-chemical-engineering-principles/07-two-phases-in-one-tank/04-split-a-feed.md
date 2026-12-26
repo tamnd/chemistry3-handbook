@@ -58,7 +58,7 @@ The left side falls from left to right, without any hill or valley. That is wort
 *The ratios,* from @eq:fls-k-line: $K = 8.36/4.2 = 1.990$ for propane and $K = 2.08/4.2 = 0.495$ for butane.
 
 *First guess,* $\beta = 0.50$. The left side is
-$$ \frac{0.50 \times 0.990}{1 + 0.50 \times 0.990} + \frac{0.50 \times (-0.505)}{1 - 0.50 \times 0.505} = 0.3312 - 0.3376 = -0.0064 . $$
+$$ \frac{\qty{0.50}{} \times \qty{0.990}{}}{1 + \qty{0.50}{} \times \qty{0.990}{}} + \frac{\qty{0.50}{} \times (-\qty{0.505}{})}{1 - \qty{0.50}{} \times \qty{0.505}{}} = \qty{0.3312}{} - \qty{0.3376}{} = -\qty{0.0064}{} . $$
 Too much vapour, but only a little.
 
 *Next guesses.* At 0.40 it is $+0.0385$. So the answer lies between, and much nearer to 0.50. The line between the two guesses crosses zero at 0.486. There the left side is zero to three digits. So 48.6 percent of the feed is vapour.

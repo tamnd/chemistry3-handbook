@@ -1,0 +1,11 @@
+key: njmethanol2016
+type: web
+title: "Hazardous Substance Fact Sheet: Methyl Alcohol"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1222.pdf
+accessed: 2026-12-25
+open: true
+note: "Revision of April 2016. It can harm the sight and lead to blindness."
+uses:
+  P5/06: "The hazard of methanol."

@@ -1,0 +1,53 @@
+# P5, chapter 6. Two equal balls on equal springs, with a middle spring between them. The first ball is pulled out and let go. x is
+# the middle spring divided by an outer one, and the time is counted in swings of one ball by itself. The dance in step has the
+# frequency 1, the other one the root of 1 + 2x. The still picture is figs/P5/p5-06-strength-of-the-coupling.py.
+inputs:
+  - key: x
+    label: {en: "Middle spring divided by outer spring", vi: "Lò xo giữa chia cho lò xo ngoài"}
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.1
+  - key: t
+    label: {en: "Time in swings of one ball", vi: "Thời gian, tính bằng số lần dao động của một quả cầu"}
+    min: 0
+    max: 12
+    step: 0.1
+    start: 0
+readout:
+  - key: fast
+    label: {en: "Frequency against each other (in step = 1)", vi: "Tần số khi ngược nhau (cùng nhịp = 1)"}
+    unit: ""
+    digits: 3
+  - key: one
+    label: {en: "First ball, part of the pull", vi: "Quả cầu thứ nhất, so với lúc kéo"}
+    unit: "%"
+    digits: 0
+  - key: two
+    label: {en: "Second ball, part of the pull", vi: "Quả cầu thứ hai, so với lúc kéo"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "No middle spring. Both dances have one frequency, and the second ball stays at rest."
+    vi: "Không có lò xo giữa. Hai điệu múa có cùng tần số, và quả cầu thứ hai đứng yên."
+  weak:
+    en: "A weak middle spring. The two frequencies are near each other, and the swing goes slowly from ball to ball."
+    vi: "Lò xo giữa yếu. Hai tần số gần nhau, và dao động chuyển chậm từ quả cầu này sang quả cầu kia."
+  strong:
+    en: "A strong middle spring. The two frequencies are far from each other, and both balls move almost from the start."
+    vi: "Lò xo giữa mạnh. Hai tần số xa nhau, và cả hai quả cầu chuyển động gần như ngay từ đầu."
+# From Python: the closed form, tested against the same motion in 200,000 small steps (difference less than two millionths).
+checks:
+  - in: {x: 0.0, t: 3.3}
+    out: {fast: 1.0, one: -30.901699437494667, two: 0.0, say: none}
+  - in: {x: 0.1, t: 0.0}
+    out: {fast: 1.0954451150103321, one: 100.0, two: 0.0, say: weak}
+  - in: {x: 0.1, t: 5.2}
+    out: {fast: 1.0954451150103321, one: -1.0968956316893708, two: 31.998595069184233, say: weak}
+  - in: {x: 0.2, t: 2.7}
+    out: {fast: 1.1832159566199232, one: 1.5796890495829246, two: -32.48138848707774, say: weak}
+  - in: {x: 0.5, t: 1.2}
+    out: {fast: 1.4142135623730951, one: -0.8768427222645259, two: 31.778542159759297, say: strong}
+  - in: {x: 1.0, t: 11.9}
+    out: {fast: 1.7320508075688772, one: 2.2079611567709434, two: 78.69373828072342, say: strong}

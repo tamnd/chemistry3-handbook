@@ -1,0 +1,81 @@
+# P5, chapter 6. The three dances of water and the four of carbon dioxide, to turn. The motions are computed from the springs of the
+# text (figs/P5/_p5_06.py); they are the usual size in the lowest state (root of the mean square), drawn 10, 15 or 30 times too large.
+# The places are measured, and 1337 is the middle of two lines. The thin picture is the molecule at rest. The still picture is
+# figs/P5/p5-06-dances-of-water-and-co2.py.
+uses: space
+inputs:
+  - key: dance
+    label: {en: "Dance (1 to 3 water, 4 to 7 carbon dioxide)", vi: "Điệu múa (1 đến 3: nước, 4 đến 7: carbon dioxide)"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+  - key: swing
+    label: {en: "Place in the swing (%)", vi: "Vị trí trong dao động (%)"}
+    min: -100
+    max: 100
+    step: 10
+    start: 100
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: place
+    label: {en: "Place in cm⁻¹", vi: "Vị trí tính bằng cm⁻¹"}
+    unit: ""
+    digits: 0
+  - key: way
+    label: {en: "Largest true way of an atom", vi: "Quãng đi thật lớn nhất của một nguyên tử"}
+    unit: "pm"
+    digits: 1
+  - key: times
+    label: {en: "Drawn too large, times", vi: "Vẽ lớn gấp mấy lần"}
+    unit: ""
+    digits: 0
+say:
+  w1:
+    en: "Water, in step. Both bonds get longer and shorter together."
+    vi: "Nước, cùng nhịp. Hai liên kết cùng dài ra rồi cùng ngắn lại."
+  w2:
+    en: "Water, the bend. The angle opens and closes."
+    vi: "Nước, điệu múa gập. Góc mở ra rồi khép lại."
+  w3:
+    en: "Water, against each other. One bond gets longer while the other gets shorter."
+    vi: "Nước, ngược nhau. Một liên kết dài ra trong khi liên kết kia ngắn lại."
+  c1:
+    en: "Carbon dioxide, in step. The carbon atom stays at rest."
+    vi: "Carbon dioxide, cùng nhịp. Nguyên tử carbon đứng yên."
+  c2:
+    en: "Carbon dioxide, the bend, up and down. Turn dance 6 and find this one again."
+    vi: "Carbon dioxide, điệu múa gập, lên và xuống. Hãy xoay điệu múa số 6 để gặp lại điệu này."
+  c2b:
+    en: "Carbon dioxide, the same bend, to you and away. Tilt it by 90 degrees, and it looks like dance 5."
+    vi: "Carbon dioxide, vẫn điệu múa gập, về phía bạn rồi ra xa. Nghiêng 90 độ thì nó trông như điệu múa số 5."
+  c3:
+    en: "Carbon dioxide, against each other. The carbon atom goes one way and both oxygen atoms go the other way."
+    vi: "Carbon dioxide, ngược nhau. Nguyên tử carbon đi một phía, cả hai nguyên tử oxygen đi phía kia."
+# From Python (_p5_06.py): the ways of the atoms come from the masses and the table of springs.
+checks:
+  - in: {dance: 1, swing: 100, turn: 20, tilt: 10}
+    out: {place: 3657, way: 4.669686292764538, times: 10, say: w1}
+  - in: {dance: 2, swing: -50, turn: 0, tilt: 0}
+    out: {place: 1595, way: 7.001694759070086, times: 10, say: w2}
+  - in: {dance: 3, swing: 0, turn: 90, tilt: 90}
+    out: {place: 3756, way: 4.543303910328582, times: 10, say: w3}
+  - in: {dance: 4, swing: 100, turn: 0, tilt: 0}
+    out: {place: 1337, way: 1.9854726743260025, times: 30, say: c1}
+  - in: {dance: 5, swing: 100, turn: -90, tilt: 90}
+    out: {place: 667, way: 3.9124057549070517, times: 15, say: c2}
+  - in: {dance: 6, swing: 100, turn: 0, tilt: 90}
+    out: {place: 667, way: 3.9124057549070517, times: 15, say: c2b}
+  - in: {dance: 7, swing: 30, turn: 45, tilt: -45}
+    out: {place: 2349, way: 2.085608468762093, times: 30, say: c3}

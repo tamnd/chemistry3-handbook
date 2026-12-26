@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
 <!-- figure m1-04-check-which-end from figs/M1/m1-04-check-which-end.py, function which; fig:stg-check-which-end -->
-<metadata id="m3-figure">{"name": "m1-04-check-which-end", "source": "figs/M1/m1-04-check-which-end.py", "function": "which", "labels": ["fig:stg-check-which-end"], "sha256": "fa3fa0927fe14f1d85719b565e65810415e9dea91c9b267fb0b2864bc93fb577", "kind": "particles", "alt": "Three panels X, Y and Z with three chains each. In X all chain ends are full. In Y all chain ends are open. In Z each chain has a crossed square at one end or at both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-check-which-end", "source": "figs/M1/m1-04-check-which-end.py", "function": "which", "labels": ["fig:stg-check-which-end"], "sha256": "c6681fa152987b081e6fa69f99172958501dbff9cdc36b5d8f3ea3be7b0cd60b", "kind": "particles", "alt": "Three panels X, Y and Z with three chains each. In X all chain ends are full. In Y all chain ends are open. In Z each chain has a crossed square at one end or at both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
