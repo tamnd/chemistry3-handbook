@@ -18,7 +18,7 @@ What is $K_\mathrm{M}$ in a real cell? We measure it in a tube with clean water,
 
 ## Where it goes
 
-In Chapter 9 other molecules take the seat, or a second seat, and each kind of guest changes the two numbers in its own way. The brake $a$ of this chapter is the first of them. Chapter 10 needs enzymes that must not work all at once. Schemes with more steps, and what one sees in the first milliseconds, belong to Volume B6. How to fit a curve and what an error means is in Volume F3.
+In Chapter 9 other molecules take the seat, or a second seat, and each kind of guest changes the two numbers in its own way. The brake $a$ of this chapter is the first of them. In Chapter 14 a cell must turn an enzyme up and down, and it does so from another seat. Schemes with more steps, and what one sees in the first milliseconds, belong to Volume B6. How to fit a curve and what an error means is in Volume F3.
 
 ## Other books
 

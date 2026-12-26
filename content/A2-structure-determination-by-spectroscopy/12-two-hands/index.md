@@ -38,7 +38,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need three things. The first is the hand of a molecule, with its [[enantiomers>]], its [[diastereomers>]] and the turning of light (O1 Chapter 6, @sec:mir-three-things). The second is the area of a proton signal (Chapter 7). The third is the comb of two hydrogens that talk to each other (Chapter 8).
+You need three things. The first is the hand of a molecule, with its [[enantiomers>]], its [[diastereomers>]] and the turning of light (@sec:mir-three-things). The second is the area of a proton signal (Chapter 7). The third is the comb of two hydrogens that talk to each other (Chapter 8).
 
 1. A sample has 90 molecules of one hand and 10 of the other in every hundred. What is its excess?
 2. Which two of these are mirror images: (2*R*,3*R*), (2*R*,3*S*), (2*S*,3*S*)?

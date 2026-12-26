@@ -1,7 +1,7 @@
 ---
 title: Xuyên qua tường
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/05-through-the-wall.md
-source_hash: a8d75269
+source_hash: 1edae87d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Cái đuôi trong tường, với ba độ cao của tường so với năng lư
 
 Vậy đuôi của electron dài chừng một nguyên tử (@fig:box-tail-in-the-wall). Đó là cỡ độ dài của hoá học, và không phải do tình cờ. Vì thế mà nguyên tử cảm thấy hàng xóm ở khoảng cách một liên kết, còn xa gấp ba thì hầu như không.
 
-Trong $\kappa$ có một căn bậc hai. Tường cao hơn năng lượng gấp bốn thì đuôi chỉ ngắn đi một nửa. Khối lượng cũng nằm dưới dấu căn. Proton có khối lượng gấp 1836 lần electron, nên đuôi của nó ngắn hơn 43 lần. Thế mà trong một số phản ứng, proton vẫn đi xuyên qua được một ngọn đồi mỏng (@sec:pas-tunnel trong P4).
+Trong $\kappa$ có một căn bậc hai. Tường cao hơn năng lượng gấp bốn thì đuôi chỉ ngắn đi một nửa. Khối lượng cũng nằm dưới dấu căn. Proton có khối lượng gấp 1836 lần electron, nên đuôi của nó ngắn hơn 43 lần. Thế mà trong một số phản ứng, proton vẫn đi xuyên qua được một ngọn đồi mỏng (@sec:pas-tunnel).
 
 ## Bức tường có mặt bên kia {#sec:box-far-side}
 

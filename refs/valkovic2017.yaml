@@ -1,0 +1,15 @@
+key: valkovic2017
+type: article
+authors: [Ladislav Valkovič, Marek Chmelík, Martin Krššák]
+title: "In-vivo 31P-MRS of skeletal muscle and liver: A way for non-invasive assessment of their metabolism"
+journal: Analytical Biochemistry
+volume: 529
+year: 2017
+pages: "193-215"
+doi: 10.1016/j.ab.2017.01.018
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5478074/
+accessed: 2026-12-25
+open: true
+note: "A review under CC BY. We read the parts on muscle at rest and at work."
+uses:
+  B2/03: "ATP and creatine in a muscle at rest, the constant of creatine kinase, and what a muscle at work shows in a magnet."

@@ -1,0 +1,16 @@
+key: bettendorff2026
+type: article
+authors: [Lucien Bettendorff, Pierre Wins]
+title: "Energy-Rich Molecules and Group Transfer Potentials in Energetic Coupling Reactions"
+journal: Molecules
+volume: 31
+number: 2
+year: 2026
+pages: "242"
+doi: 10.3390/molecules31020242
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12843986/
+accessed: 2026-12-25
+open: true
+note: "A review under CC BY. We read the parts on the charges of ATP, the reasons for its fall, Table 2 and the part on hexokinase."
+uses:
+  B2/03: "The list of phosphates with their standard values, the reasons for the fall of ATP, and the enzyme that closes over glucose."

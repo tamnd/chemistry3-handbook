@@ -85,7 +85,7 @@ So a ceiling temperature without its concentration is half a number. The same re
 
 ## A straight line {#sec:cei-a-straight-line}
 
-@eq:cei-monomer-left has the form of a line. Put $1/T$ on the axis below and $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure})$ on the axis at the side. The slope is $\Delta H/R$, and the line meets the side axis at $-\Delta S/R$. You have seen such a line for equilibrium constants (@der:far-van-t-hoff in P2, Chapter 5).
+@eq:cei-monomer-left has the form of a line. Put $1/T$ on the axis below and $\ln([\mathrm{M}]_\mathrm{eq}/c_\mathrm{pure})$ on the axis at the side. The slope is $\Delta H/R$, and the line meets the side axis at $-\Delta S/R$. You have seen such a line for equilibrium constants (@der:far-van-t-hoff, Chapter 5).
 
 ::: figure fig:cei-line {fig=m1-08-dainton-ivin-line width=1}
 The logarithm of the monomer that is left against $1/T$, for the numbers of styrene. It falls when it gets colder, to the right. Where it reaches zero, the pure liquid is at its ceiling. Computed from @eq:cei-monomer-left.
@@ -101,7 +101,7 @@ Ten units and one living end in the pure liquid at five temperatures, with the n
 
 Must growth always have a ceiling? Only if it gives off heat and costs freedom. Turn both signs round, and you get a *floor*: below it nothing grows, and above it chains form.
 
-You have met one. Liquid sulfur is thin and yellow a little above its melting point. It consists of rings with eight atoms. At 159 °C it becomes brown and as stiff as cold honey, since the rings open and join to long chains (@mod:sul-ring-chain in I1, Chapter 10). To open the rings *costs* heat, 16.0 kJ for one mole of them. And a chain bends in more ways than a tight ring, so here the entropy goes up, by 37.0 J/(mol K).
+You have met one. Liquid sulfur is thin and yellow a little above its melting point. It consists of rings with eight atoms. At 159 °C it becomes brown and as stiff as cold honey, since the rings open and join to long chains (@mod:sul-ring-chain, Chapter 10). To open the rings *costs* heat, 16.0 kJ for one mole of them. And a chain bends in more ways than a tight ring, so here the entropy goes up, by 37.0 J/(mol K).
 
 ::: figure fig:cei-floor {fig=m1-08-a-floor-in-place-of-a-ceiling width=1}
 A ceiling and a floor. Left, the numbers of styrene: $\Delta G$ is negative when it is cold. Right, those of sulfur: $\Delta G$ is negative when it is hot. Below the zero line chains grow. Computed from the two pairs of numbers.
