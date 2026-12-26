@@ -1,0 +1,19 @@
+key: scott2025
+type: article
+authors:
+  - "J. Thad Scott"
+  - "Jason M. Taylor"
+  - "Isabelle M. Andersen"
+  - "Alexa K. Hoke"
+  - "Patrick T. Kelly"
+title: "Reducing Nitrogen Inputs Can Rapidly Reverse Eutrophication in Shallow Phosphorus-Rich Lakes"
+journal: "Environmental Science & Technology"
+volume: 59
+number: 42
+year: 2025
+pages: "22576-22586"
+doi: 10.1021/acs.est.5c05392
+open: true
+note: "Twelve large tubes in three lakes in Mississippi: the nitrogen was stopped, the phosphorus went on, and the algae became fewer."
+uses:
+  E2/08: "The other side of the quarrel about nitrogen."

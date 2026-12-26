@@ -1,0 +1,47 @@
+# S15, chapter 9. The label of the bottle, turned from milligrams into millimoles line by line. The list on the right is in the order of
+# the numbers. The still picture is figs/S15/s15-09-label-to-moles.py.
+inputs:
+  - key: lines
+    label: {en: "Lines turned", vi: "Số dòng đã đổi"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: mg
+    label: {en: "Last line, mass", vi: "Dòng vừa đổi, khối lượng"}
+    unit: "mg"
+    digits: 0
+  - key: molar
+    label: {en: "Molar mass", vi: "Khối lượng mol"}
+    unit: "g/mol"
+    digits: 2
+  - key: mmol
+    label: {en: "Last line, number", vi: "Dòng vừa đổi, số mol"}
+    unit: "mmol"
+    digits: 2
+say:
+  start:
+    en: "The first line is turned. Say before you go on: which ion will be the last in the list of numbers?"
+    vi: "Dòng đầu đã đổi xong. Trước khi đi tiếp, hãy đoán: ion nào sẽ đứng cuối trong danh sách số mol?"
+  turned:
+    en: "Divide the milligrams by the molar mass, and the answer is in millimoles. Turn the next line."
+    vi: "Chia số miligam cho khối lượng mol, kết quả tính bằng milimol. Hãy đổi dòng tiếp theo."
+  passed:
+    en: "This line has less mass than a line above it on the label, but more ions. It passes at least one line."
+    vi: "Dòng này có khối lượng nhỏ hơn một dòng ở phía trên nó trên nhãn, nhưng số ion lại nhiều hơn. Nó vượt lên ít nhất một dòng."
+  all:
+    en: "All lines are turned. Sulfate was the third by mass, and it is the sixth by number."
+    vi: "Đã đổi xong mọi dòng. Ion sulfate đứng thứ ba theo khối lượng, nhưng đứng thứ sáu theo số mol."
+# By hand: 244/61.02 = 4.00; 60/40.08 = 1.50; 48/96.06 = 0.50; 23/22.99 = 1.00; 20/35.45 = 0.56; 18/24.31 = 0.74; 4/39.10 = 0.10 mmol.
+checks:
+  - in: {lines: 1}
+    out: {mg: 244, molar: 61.02, mmol: 4, say: start}
+  - in: {lines: 3}
+    out: {mg: 48, molar: 96.06, mmol: 0.5, say: turned}
+  - in: {lines: 4}
+    out: {mg: 23, molar: 22.99, mmol: 1, say: passed}
+  - in: {lines: 6}
+    out: {mg: 18, molar: 24.31, mmol: 0.74, say: passed}
+  - in: {lines: 7}
+    out: {mg: 4, molar: 39.1, mmol: 0.1, say: all}

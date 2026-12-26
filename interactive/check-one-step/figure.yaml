@@ -1,0 +1,59 @@
+# F7, chapter 14. One step from a form, with the pivot that you choose. The still picture is figs/F7/f7-14-check-one-step.py.
+# The checks: the angle between the atoms 2 and 3 from their places, computed in Python.
+uses: space
+inputs:
+  - key: pivot
+    label: {en: "Which atom stays (1: atom 1, 2: atom 4, 3: atom 5)", vi: "Nguyên tử nào đứng yên (1: nguyên tử 1, 2: nguyên tử 4, 3: nguyên tử 5)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "How far on the way, percent", vi: "Đã đi bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: axis
+    label: {en: "Angle between 2 and 3, degrees", vi: "Góc giữa 2 và 3, độ"}
+    digits: 0
+say:
+  rest:
+    en: "The form before the step. Decide first which atoms will stand on the axis, and then move the slider."
+    vi: "Dạng trước bước này. Trước hết hãy đoán nguyên tử nào sẽ ở trên trục, rồi mới kéo thanh trượt."
+  way:
+    en: "The pair 2 and 3 closes, and another pair opens."
+    vi: "Cặp 2 và 3 khép lại, và một cặp khác mở ra."
+  end:
+    en: "The step is done. Look for the two atoms that now stand in one line with P."
+    vi: "Bước đã xong. Hãy tìm hai nguyên tử nay thẳng hàng với P."
+checks:
+  - in: {pivot: 1, step: 0, turn: -24, tilt: 16}
+    out: {axis: 180, say: rest}
+  - in: {pivot: 1, step: 50, turn: -24, tilt: 16}
+    out: {axis: 150, say: way}
+  - in: {pivot: 1, step: 100, turn: -24, tilt: 16}
+    out: {axis: 120, say: end}
+  - in: {pivot: 2, step: 0, turn: -24, tilt: 16}
+    out: {axis: 180, say: rest}
+  - in: {pivot: 2, step: 30, turn: -24, tilt: 16}
+    out: {axis: 162, say: way}
+  - in: {pivot: 2, step: 100, turn: -24, tilt: 16}
+    out: {axis: 120, say: end}
+  - in: {pivot: 3, step: 50, turn: -24, tilt: 16}
+    out: {axis: 150, say: way}
+  - in: {pivot: 3, step: 100, turn: -24, tilt: 16}
+    out: {axis: 120, say: end}

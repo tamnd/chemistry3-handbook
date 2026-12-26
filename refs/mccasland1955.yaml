@@ -1,0 +1,15 @@
+key: mccasland1955
+type: article
+authors: [G. E. McCasland, Stephen Proskow]
+title: "A Compound Whose Molecule Is Superposable on Its Mirror Image but Contains No Plane or Center of Symmetry"
+journal: Journal of the American Chemical Society
+volume: "77"
+issue: "17"
+pages: "4688-4689"
+year: 1955
+doi: 10.1021/ja01622a087
+url: https://doi.org/10.1021/ja01622a087
+open: false
+note: "We know only the title and the data of the publisher; the paper was not opened."
+uses:
+  F7/03: "The first molecule made as a proof that the test by a mirror plane is not enough."

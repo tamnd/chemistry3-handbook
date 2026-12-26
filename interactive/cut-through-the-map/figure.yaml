@@ -4,7 +4,7 @@
 # over the whole plane at z: the share of the electron in a thin slice, for one bohr of thickness.
 inputs:
   - key: z
-    label: {en: "Place of the line, from the middle (bohr)", vi: "Vị trí của đường, tính từ giữa (bohr)"}
+    label: {en: "Place of the line, from the middle (bohr)", vi: "Vị trí của đường cắt, tính từ chính giữa (bohr)"}
     min: 0
     max: 4
     step: 0.1
@@ -15,7 +15,7 @@ readout:
     unit: ""
     digits: 3
   - key: half
-    label: {en: "Half of each atom, the same", vi: "Nửa mỗi nguyên tử, cũng vậy"}
+    label: {en: "Half of each atom, the same", vi: "Một nửa của mỗi nguyên tử, cũng như vậy"}
     unit: ""
     digits: 3
 say:
@@ -27,7 +27,7 @@ say:
     vi: "Ở đây hai bên bằng nhau. Hãy so hai đường cong: một đường cao hơn ở trục, đường kia cao hơn ở phía ngoài."
   less:
     en: "From here outwards the sum has less. This charge is what the middle has gained."
-    vi: "Từ đây ra ngoài, tổng có ít hơn. Phần này chính là phần mà chính giữa đã nhận thêm."
+    vi: "Từ đây ra ngoài, tổng có ít hơn. Điện tích này chính là phần mà chỗ giữa đã nhận thêm."
 # The checks come from another sum of the density over the plane, in Python, with the rule of Gauss in nine parts.
 checks:
   - in: {z: 0}

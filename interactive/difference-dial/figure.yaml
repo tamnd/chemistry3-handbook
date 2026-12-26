@@ -2,7 +2,7 @@
 # model is dn/dt = 1 + phi n. The still picture is figs/P4/p4-10-difference-dial.py. All numbers are invented and have no unit.
 inputs:
   - key: branches
-    label: {en: "Branches for each carrier", vi: "Số lần rẽ nhánh của mỗi hạt mang"}
+    label: {en: "Branches for each carrier", vi: "Số nhánh của mỗi hạt mang"}
     min: 0
     max: 3
     step: 0.1
@@ -15,7 +15,7 @@ inputs:
     start: 2
 readout:
   - key: phi
-    label: {en: "Difference <var>φ</var>", vi: "Hiệu số <var>φ</var>"}
+    label: {en: "Difference <var>φ</var>", vi: "Hiệu <var>φ</var>"}
     digits: 1
   - key: ten
     label: {en: "Carriers after 10 units of time", vi: "Số hạt mang sau 10 đơn vị thời gian"}
@@ -23,16 +23,16 @@ readout:
 say:
   calm:
     en: "The ends win. The number of carriers settles at {level}."
-    vi: "Các bước kết thúc thắng. Số hạt mang dừng ở mức {level}."
+    vi: "Các lần kết thúc thắng. Số hạt mang dừng ở mức {level}."
   near:
     en: "The ends still win, and the number settles at {level}. But the border is near."
-    vi: "Các bước kết thúc vẫn thắng, và số hạt mang dừng ở mức {level}. Nhưng ranh giới đã gần."
+    vi: "Các lần kết thúc vẫn thắng, và số hạt mang dừng ở mức {level}. Nhưng ranh giới đã gần."
   border:
     en: "This is the border. The number grows by one in each unit of time and finds no level."
-    vi: "Đây là ranh giới. Số hạt mang tăng thêm một trong mỗi đơn vị thời gian và không có mức dừng."
+    vi: "Đây là ranh giới. Số hạt mang tăng thêm một trong mỗi đơn vị thời gian và không có mức nào."
   away:
     en: "The branches win. There is no level, and the number runs away."
-    vi: "Các nhánh thắng. Không có mức dừng, và số hạt mang tăng vọt."
+    vi: "Các nhánh thắng. Không có mức nào, và số hạt mang tăng vọt."
 # By hand at phi = -0.1: (1 - exp(-1))/0.1 = 6.32 at the time 10, and the level is 10.
 checks:
   - in: {branches: 1, ends: 2}

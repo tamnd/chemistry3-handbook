@@ -1,0 +1,11 @@
+key: pubchemquinine2026
+type: web
+title: "Quinine, Compound Summary CID 3034034"
+publisher: "PubChem, National Library of Medicine (US)"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/3034034
+accessed: 2026-12-24
+open: true
+note: "Two values of pK, 5.07 and 9.7, from the Hazardous Substances Data Bank. The year is the year of reading."
+uses:
+  A3/05: "In strong acid both nitrogen atoms of quinine carry a proton."

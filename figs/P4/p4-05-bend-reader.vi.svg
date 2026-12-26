@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.37pt" height="197.22pt" viewBox="0 0 376.37 197.22">
 <!-- figure p4-05-bend-reader from figs/P4/p4-05-bend-reader.py, function reader; fig:war-bend-reader -->
-<metadata id="m3-figure">{"name": "p4-05-bend-reader", "source": "figs/P4/p4-05-bend-reader.py", "function": "reader", "labels": ["fig:war-bend-reader"], "sha256": "82d71be6238bc685df248f43ad6b188bba19ebff35db0f099e84340546a2023d", "kind": "graph", "sidecar": "c86fe17b45416462954d352443338d1d3a079bc434b73741feae191128ea7479", "alt": "Two graphs with the same two thin lines, 40 and 100 kilojoules per mole. Side by side the thick line runs above both and has the slope 96 in the warm and 42 in the cold. In a row it runs below both and has 44 in the warm and 98 in the cold."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-bend-reader", "source": "figs/P4/p4-05-bend-reader.py", "function": "reader", "labels": ["fig:war-bend-reader"], "sha256": "82d71be6238bc685df248f43ad6b188bba19ebff35db0f099e84340546a2023d", "kind": "graph", "sidecar": "db0a7df265232cf146a596a9c2a74de5afa02a8a175c6549ba0da31746b6ceb1", "alt": "Two graphs with the same two thin lines, 40 and 100 kilojoules per mole. Side by side the thick line runs above both and has the slope 96 in the warm and 42 in the cold. In a row it runs below both and has 44 in the warm and 98 in the cold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

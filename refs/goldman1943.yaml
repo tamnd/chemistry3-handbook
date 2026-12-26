@@ -1,0 +1,16 @@
+key: goldman1943
+type: article
+authors: [David E. Goldman]
+title: "Potential, impedance, and rectification in membranes"
+journal: The Journal of General Physiology
+volume: 27
+number: 1
+year: 1943
+pages: "37-60"
+doi: 10.1085/jgp.27.1.37
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2142582/
+accessed: 2026-12-24
+open: true
+note: Only the abstract was read. It says that the assumption of a constant field gave better results than the one of microscopic electroneutrality.
+uses:
+  P7/08: "The assumption of a constant field in a wall."

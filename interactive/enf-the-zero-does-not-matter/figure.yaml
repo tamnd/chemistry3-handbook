@@ -1,7 +1,7 @@
 # T1, chapter 8. The zero of the enthalpy of water slides. The still picture is figs/T1/t1-08-the-zero-does-not-matter.py.
 inputs:
   - key: zero
-    label: {en: "Temperature with zero enthalpy", vi: "Nhiệt độ có enthalpy bằng 0"}
+    label: {en: "Temperature with zero enthalpy", vi: "Nhiệt độ có enthalpy bằng không"}
     unit: "°C"
     min: 0
     max: 100
@@ -23,13 +23,13 @@ readout:
 say:
   book:
     en: "This is the zero of this book. The dashed line and the red line are one line."
-    vi: "Đây là mốc 0 của sách này. Đường gạch và đường đỏ trùng nhau."
+    vi: "Đây là mốc 0 của sách này. Đường nét đứt và đường đỏ trùng nhau."
   small:
     en: "Each number in the table is smaller now. But the step from 40 to 60 °C is as high as before."
     vi: "Giờ mọi số trong bảng đều nhỏ hơn. Nhưng bậc từ 40 đến 60 °C vẫn cao như trước."
   below:
     en: "Now the water of 40 °C has an enthalpy below zero. That is no trouble, because an account uses only differences."
-    vi: "Giờ nước 40 °C có enthalpy âm. Điều đó không sao, vì sổ năng lượng chỉ dùng hiệu số."
+    vi: "Giờ nước 40 °C có enthalpy âm. Điều đó không sao, vì cuốn sổ chỉ dùng hiệu số."
 # By hand, with 4.18 kJ/(kg K): 4.18 x 40 = 167.2; 4.18 x 60 = 250.8; the step is 4.18 x 20 = 83.6 for each zero.
 checks:
   - in: {zero: 0}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.45pt" height="253.26pt" viewBox="0 0 370.45 253.26">
 <!-- figure a2-05-seven-carbonyls from figs/A2/a2-05-seven-carbonyls.py, function seven; fig:ifr-seven-carbonyls -->
-<metadata id="m3-figure">{"name": "a2-05-seven-carbonyls", "source": "figs/A2/a2-05-seven-carbonyls.py", "function": "seven", "labels": ["fig:ifr-seven-carbonyls"], "sha256": "badb055fdb326aea011f9427dcbdceaefe692d37e85bbcc10de34cf25ca913d9", "kind": "spectrum", "alt": "Seven measured curves from 1850 to 1600 under one another, with the letters A to G. The deep valley moves from the left in A to the right in G: 1762, 1727, 1720 and 1664, 1703, 1701 and 1677, 1676, 1669."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-seven-carbonyls", "source": "figs/A2/a2-05-seven-carbonyls.py", "function": "seven", "labels": ["fig:ifr-seven-carbonyls"], "sha256": "0d38e20c0f55adf78f10d08746df3706a571afc94453459b0778ffcac3961f15", "kind": "spectrum", "alt": "Seven measured curves from 1850 to 1600 under one another, with the letters A to G. The deep valley moves from the left in A to the right in G: 1762, 1727, 1720 and 1664, 1703, 1701 and 1677, 1676, 1669."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

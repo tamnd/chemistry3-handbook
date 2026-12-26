@@ -1,0 +1,11 @@
+key: wikipediaionchannel2026
+type: web
+title: "Ion channel"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ion_channel
+accessed: 2026-12-24
+open: true
+note: "A million ions or more pass in a second, downhill and without another source of energy."
+uses:
+  B1/11: "The speed of a channel."

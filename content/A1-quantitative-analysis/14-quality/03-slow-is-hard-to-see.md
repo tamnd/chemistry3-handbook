@@ -57,7 +57,7 @@ When does our kilogram have nine in a row? At the beginning of September 1986. B
 There is a third way to look, and it uses all points at once. Take the mean of the last results. This makes the scatter small and leaves the shift as it is. But which results? Yesterday should count more than last year.
 
 So let each new result have a fifth of the vote, and let the past keep the rest (@fig:qua-memory):
-$$ z_\text{new} = 0.2\,x + 0.8\,z_\text{old}. $$ {#eq:qua-memory}
+$$ z_\text{new} = \qty{0.2}{}\,x + \qty{0.8}{}\,z_\text{old}. $$ {#eq:qua-memory}
 It starts at the middle, $z = \bar{x}$. Yesterday's result then has a weight of $0.2 \times 0.8 = 0.16$, the one of two days ago 0.128, and so on. After two weeks nearly nothing of a result is left. Statisticians call it the exponentially weighted moving average, and we call it the mean with a memory.
 
 ::: figure fig:qua-memory {fig=a1-14-mean-with-a-memory width=1}

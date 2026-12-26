@@ -62,7 +62,7 @@ $$ \Delta p = \frac{j\pi\hbar}{L}. $$ {#eq:ope-box-momentum-spread}
 
 ::: example ex:ope-product (Three products)
 Multiply the two. The length of the box drops out. For levels 1, 2 and 3
-$$ \pi \times 0.18076 = \qty{0.568}{}, \qquad 2\pi \times 0.26583 = \qty{1.670}{}, \qquad 3\pi \times 0.27876 = \qty{2.627}{}, $$
+$$ \pi \times \qty{0.18076}{} = \qty{0.568}{}, \qquad 2\pi \times \qty{0.26583}{} = \qty{1.670}{}, \qquad 3\pi \times \qty{0.27876}{} = \qty{2.627}{}, $$
 each times $\hbar$. A long box and a short one have the same three numbers. If you press the box, one spread gets smaller and the other one larger.
 :::
 

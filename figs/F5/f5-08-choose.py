@@ -46,7 +46,7 @@ def halves(c):
 
 
 @figure("f5-08-steps-get-longer", size=(FULL, 2.4), kind="graph",
-        alt="The length of a step against time, with powers of ten on both axes. The dots of the steps that the program chose climb from a billionth of a second to about 5,000 seconds. The line of the longest safe step of the other method falls to 0.0002 seconds and stays there.")
+        alt="The length of a step against time, with powers of ten on both axes. The dots of the steps that the program chose begin at a few millionths of a second, dip a little, and then climb to about 5,000 seconds. The line of the longest safe step of the other method falls to 0.0002 seconds and stays there.")
 def longer(c):
     page(c, FULL, 2.4)
     a = Axes(c, (1.4, 1.2, 9.6, 5.3), (1e-9, 4e5), (1e-10, 1e5), powers(-9, 3, 3), powers(-9, 3, 3), "time in s", "length of the step in s", True, True)

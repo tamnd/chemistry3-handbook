@@ -41,7 +41,7 @@ chbFigure("run-the-chain", (function () {
       out.push(line("grid", 14, 158, 450, 158));
       out.push(text("lab", 84, 190, vi ? "hạt mang" : "carrier", "end"), atom(116, 186, who, t));
       out.push('<circle r="2.6" ' + ink("fill", "#86198F") + ' cx="' + t.f2(116 + 0.72 * (r + 5)) + '" cy="' + t.f2(186 - 0.72 * (r + 5)) + '"/>');
-      out.push(text("lab", 146, 190, v.half === 12 ? (vi ? "không còn chất nào để gặp" : "no partner is left") : v.half % 2 ? (vi ? "tiếp theo: bước 3, gặp Br₂" : "next: step 3, it meets Br₂") : (vi ? "tiếp theo: bước 2, gặp H₂" : "next: step 2, it meets H₂"), "start"));
+      out.push(text("lab", 146, 190, v.half === 12 ? (vi ? "không còn chất nào để gặp" : "no partner is left") : v.half % 2 ? (vi ? "tiếp theo: giai đoạn 3, gặp Br₂" : "next: step 3, it meets Br₂") : (vi ? "tiếp theo: giai đoạn 2, gặp H₂" : "next: step 2, it meets H₂"), "start"));
       return out.join("");
     },
   };

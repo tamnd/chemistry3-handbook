@@ -107,7 +107,7 @@ How many blue shirts can be dyed with one tonne of indigo?
 "Mauve became a fashion because Queen Victoria and the Empress Eugénie wore it." You find this sentence on many pages, and an encyclopedia has a form of it too [@wikipediaperkin2026].
 
 1. What are the two claims in this sentence? Which of them would be easy to check, and where?
-2. Perkin, who was there, names two other things in his lectures: clamps for cotton, and the printers in France [@gardner1915, page 154; @jubilee1906, page 11]. Does this contradict the queen?
+2. Perkin, who was there, names two other things in his lectures: clamps for cotton, and the printers in France [@gardner1915, page 154] [@jubilee1906, page 11]. Does this contradict the queen?
 3. A dress of 1858 was dyed violet. Name two dyes besides Perkin's that could be in it. (Look at @sec:dye-violet-thread and @sec:dye-red-warning.)
 4. Write the sentence again so that it says no more than you know.
 :::

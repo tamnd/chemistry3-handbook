@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure a2-05-spring-slider from figs/A2/a2-05-spring-slider.py, function slider; fig:ifr-spring-slider -->
-<metadata id="m3-figure">{"name": "a2-05-spring-slider", "source": "figs/A2/a2-05-spring-slider.py", "function": "slider", "labels": ["fig:ifr-spring-slider"], "sha256": "e405fc1fbaa0a08282245c80ff82bcf4be1f5a3839f49bf2ef55e365ed7cfb4e", "kind": "drawing", "alt": "A ball C and a ball O with a spring of 1200 newtons per metre between them. Below, an axis of wavenumbers from 4000 to 600 with a mark at 1724."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-spring-slider", "source": "figs/A2/a2-05-spring-slider.py", "function": "slider", "labels": ["fig:ifr-spring-slider"], "sha256": "71309f94539efbfe758d7490bc34a3250d39816d171a76074b13dcdf8b133614", "kind": "drawing", "alt": "A ball C and a ball O with a spring of 1200 newtons per metre between them. Below, an axis of wavenumbers from 4000 to 600 with a mark at 1724."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

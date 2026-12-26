@@ -1,0 +1,50 @@
+# F6, chapter 4. A closed glass with tin on a balance, at three moments, for each of two opinions.
+# Ten grains are the gain that Lavoisier found in 1774. The still picture is figs/F6/f6-04-open-or-closed-vessel.py.
+inputs:
+  - key: who
+    label: {en: "Who is right? 0 for fire through the glass, 1 for air from the glass", vi: "Ai đúng? 0 là lửa qua thủy tinh, 1 là không khí trong bình"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: step
+    label: {en: "Moment", vi: "Thời điểm"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: more
+    label: {en: "More than at the start", vi: "Nặng thêm so với lúc đầu"}
+    unit: "grains"
+    digits: 0
+say:
+  start:
+    en: "The glass is closed, the tin is in it, and the balance is at rest. Both opinions agree so far."
+    vi: "Bình đã kín, thiếc ở bên trong, và cân đứng yên. Đến đây hai ý kiến vẫn giống nhau."
+  fire:
+    en: "If fire has come in through the glass, the closed glass must be heavier now. This is the moment that decides."
+    vi: "Nếu lửa đã đi qua thủy tinh, bình kín bây giờ phải nặng hơn. Đây là thời điểm quyết định."
+  air:
+    en: "If the tin has taken a part of the air, everything is still inside. The balance must stay at rest. Lavoisier saw this in 1774."
+    vi: "Nếu thiếc đã lấy một phần không khí thì mọi thứ vẫn ở trong bình. Cân phải đứng yên. Lavoisier đã thấy điều này năm 1774."
+  late:
+    en: "The glass is open, and it is heavier. Boyle had only this moment, and here you cannot see who is right."
+    vi: "Bình đã mở và nặng hơn. Boyle chỉ có thời điểm này, và ở đây bạn không thể thấy ai đúng."
+  rush:
+    en: "The neck is open, and outer air rushes into the place of the lost air. Only now the balance moves."
+    vi: "Cổ bình đã mở, không khí bên ngoài tràn vào chỗ của phần khí đã mất. Đến lúc này cân mới lệch."
+# Worked out by hand: the ten grains come in at the second moment or at the third.
+checks:
+  - in: {who: 0, step: 0}
+    out: {more: 0, say: start}
+  - in: {who: 0, step: 1}
+    out: {more: 10, say: fire}
+  - in: {who: 0, step: 2}
+    out: {more: 10, say: late}
+  - in: {who: 1, step: 0}
+    out: {more: 0, say: start}
+  - in: {who: 1, step: 1}
+    out: {more: 0, say: air}
+  - in: {who: 1, step: 2}
+    out: {more: 10, say: rush}

@@ -1,0 +1,15 @@
+key: sigmund2022
+type: article
+authors: [Lukas M. Sigmund, Rouven Maier, Lutz Greb]
+title: "The inversion of tetrahedral p-block element compounds: general trends and the relation to the second-order Jahn-Teller effect"
+year: 2022
+journal: Chemical Science
+volume: 13
+number: 2
+pages: "510-521"
+doi: 10.1039/d1sc05395g
+accessed: 2026-12-24
+open: true
+note: "Read in part, for the sentence in the conclusions that phosphines can serve as chiral ligands and amines cannot."
+uses:
+  F7/14: "Molecules with three groups on phosphorus keep their hand."

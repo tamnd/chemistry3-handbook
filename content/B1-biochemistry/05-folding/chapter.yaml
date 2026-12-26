@@ -1,0 +1,36 @@
+title: "Folding"
+budget: 38
+concepts: [protein, denaturation, protein-folding]
+figures:
+  - b1-05-opening-egg-and-tube
+  - b1-05-three-views-egg-white
+  - b1-05-what-stays-what-goes
+  - b1-05-field-unfold-then-stick
+  - b1-05-three-ways-to-white
+  - b1-05-check-what-broke
+  - b1-05-ribonuclease-in-space
+  - b1-05-anfinsen-in-four
+  - b1-05-hundred-and-five
+  - b1-05-activity-that-returns
+  - b1-05-check-what-it-shows
+  - b1-05-small-balance
+  - b1-05-oily-inside
+  - b1-05-share-against-stability
+  - b1-05-two-states-breathe
+  - b1-05-melting-curve
+  - b1-05-slide-the-stability
+  - b1-05-check-warm-climate
+  - b1-05-count-against-time
+  - b1-05-folding-funnel
+  - b1-05-little-lattice-chain
+  - b1-05-helpers-of-folding
+  - b1-05-confidence-colours
+  - b1-05-lab-four-cups
+  - b1-05-lab-melt-by-hand
+  - b1-05-error-solid-thing
+  - b1-05-problem-hidden-charge
+  - b1-05-problem-cold
+  - b1-05-summary-folding
+sims: []
+data: [ribonuclease-bridges]
+sources: []

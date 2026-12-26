@@ -1,0 +1,13 @@
+key: martinsynge1941
+type: article
+authors: [A. J. P. Martin, R. L. M. Synge]
+title: "A new form of chromatogram employing two liquid phases"
+journal: Biochemical Journal
+volume: 35
+number: 12
+year: 1941
+pages: "1358-1368"
+doi: 10.1042/bj0351358
+note: "Only the entry at Crossref was read, not the paper. What the paper did is taken from the Nobel lecture of Martin and from the article on the theoretical plate in Wikipedia."
+uses:
+  A3/08: "The paper that brought the plate to chromatography, in Section 8.3 and in the history."

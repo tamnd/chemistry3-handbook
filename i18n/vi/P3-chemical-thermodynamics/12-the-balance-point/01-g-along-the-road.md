@@ -1,7 +1,7 @@
 ---
 title: G dọc con đường
 source: content/P3-chemical-thermodynamics/12-the-balance-point/01-g-along-the-road.md
-source_hash: 8423226a
+source_hash: a474b5f1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Câu hỏi "phản ứng đi theo chiều nào?" bây giờ là một câu hỏi
 
 Mặt đất là năng lượng Gibbs của tất cả những gì ở trong xi lanh. Ta viết nó là $G_\mathrm{sys}$, tính bằng kilôjun, để không ai tưởng đó là giá trị cho mỗi mol. Chương 7 có phương trình cho độ biến thiên của nó khi các lượng chất thay đổi.
 
-::: derivation der:ext-slope (Độ dốc của năng lượng Gibbs dọc một phản ứng) {lean="none: độ biến thiên của G theo các lượng chất, đặt lên một con đường"}
+::: derivation der:ext-slope (Độ dốc của năng lượng Gibbs dọc một phản ứng)
 Hệ kín, nhiệt độ và áp suất của nó không đổi. Trong hệ chỉ có thể xảy ra một phản ứng. Công duy nhất là công của áp suất.
 
 *Bước 1.* Bắt đầu từ @eq:pot-dg. Vì $\mathrm{d}T = 0$ và $\mathrm{d}p = 0$, chỉ còn các số hạng có lượng chất:
@@ -48,6 +48,10 @@ $$ \mathrm{d}G_\mathrm{sys} = \Bigl(\sum_\mathrm{B}\nu_\mathrm{B}\,\mu_\mathrm{B
 $$ \Delta G = \left(\frac{\partial G_\mathrm{sys}}{\partial \xi}\right)_{T,p} = \sum_\mathrm{B}\nu_\mathrm{B}\,\mu_\mathrm{B}. $$ {#eq:ext-slope}
 
 *Bước 5.* Một hệ kín ở nhiệt độ và áp suất không đổi chỉ có thể tự làm $G$ của nó giảm (Chương 6). Vậy $\Delta G\,\mathrm{d}\xi < 0$ với mọi bước xảy ra. Ở chỗ $\Delta G$ âm, $\mathrm{d}\xi$ dương và phản ứng đi sang phải. Ở chỗ $\Delta G$ dương, nó đi sang trái. Ở chỗ $\Delta G$ bằng không, không có bước nhỏ nào theo chiều nào làm $G_\mathrm{sys}$ giảm.
+:::
+
+::: lean der:ext-slope
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:ext-slope cho một hỗn hợp khí lí tưởng, với số chất bất kì, khi chưa khí nào hết. Các cái giá trong hỗn hợp thay đổi dọc con đường, và Lean thấy rằng tất cả những thay đổi ấy cộng lại không thêm gì. Với các hỗn hợp khác, nó không kiểm tra gì. Ở đó, độ dốc dựa vào @eq:pot-dg, như ở bước 1.
 :::
 
 Với phản ứng của chúng ta, tổng này có bốn số hạng:

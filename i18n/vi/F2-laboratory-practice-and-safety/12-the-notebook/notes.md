@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F2-laboratory-practice-and-safety/12-the-notebook/notes.md
-source_hash: b4386291
+source_hash: 1121e1b2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Chúng tôi cũng không biết sẽ có ích đến đâu nếu tuần nào cũ
 
 ## Từ đây đi tiếp
 
-Chương nào của tập này cũng có một bài thực hành cần một trang sổ, và @lab:cry-three-parts là bài hay để bắt đầu. Chương 13 thêm một dòng dễ bị quên: những thứ còn thừa đã đi đâu. Sai số của một con số lớn đến đâu, và viết nó ra thế nào, là chuyện của Tập F3. Tệp máy tính thay cho giấy thì đến ở Tập F5 và Tập F12, còn bản báo cáo ở Tập F7. Trong Tập A12, cả một phòng thí nghiệm làm việc theo những quy trình viết sẵn, và có người từ bên ngoài đến kiểm tra xem họ có làm đúng như giấy viết không.
+Chương nào của tập này cũng có một bài thực hành cần một trang sổ, và @lab:cry-three-parts là bài hay để bắt đầu. Chương 13 thêm một dòng dễ bị quên: những thứ còn thừa đã đi đâu. Sai số của một con số lớn đến đâu, và viết nó ra thế nào, là chuyện của Tập F3. Tệp máy tính thay cho giấy thì đến ở Tập F5 và Tập F13, còn bản báo cáo ở Tập F13. Có những phòng thí nghiệm làm mọi việc theo những quy trình viết sẵn, và có người từ bên ngoài đến kiểm tra xem họ có làm đúng như giấy viết không.
 
 ## Những cuốn sách khác
 

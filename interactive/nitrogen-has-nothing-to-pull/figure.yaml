@@ -1,0 +1,57 @@
+# F7, chapter 9. Nitrogen and hydrogen chloride, each with a bond that gets longer and shorter. The still picture is figs/F7/f7-09-nitrogen-has-nothing-to-pull.py.
+# The checks: charge times place for two ends, with the charges 0 and 0 or -1 and +1 that stay the same, computed in Python.
+uses: space
+inputs:
+  - key: molecule
+    label: {en: "Molecule (1 nitrogen, 2 hydrogen chloride)", vi: "Phân tử (1 nitrogen, 2 hydro chloride)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: stretch
+    label: {en: "Bond longer or shorter, percent", vi: "Liên kết dài hơn hay ngắn hơn, phần trăm"}
+    min: -30
+    max: 30
+    step: 5
+    start: 20
+readout:
+  - key: bond
+    label: {en: "Bond, percent of its length at rest", vi: "Liên kết, phần trăm của độ dài khi đứng yên"}
+    digits: 0
+  - key: dip
+    label: {en: "Dipole arrow, percent of hydrogen chloride at rest", vi: "Mũi tên lưỡng cực, phần trăm của hydro chloride khi đứng yên"}
+    digits: 0
+  - key: change
+    label: {en: "Change of the arrow", vi: "Mức đổi của mũi tên"}
+    digits: 0
+say:
+  equal:
+    en: "Both ends are the same nitrogen atom. No end is more negative than the other, however long the bond is. There is no arrow and no band."
+    vi: "Hai đầu là hai nguyên tử nitrogen như nhau. Dù liên kết dài bao nhiêu, không đầu nào âm hơn đầu kia. Không có mũi tên và không có vạch."
+  still:
+    en: "Hydrogen chloride at rest has a dipole arrow already. But light does not ask for the arrow. It asks whether the arrow changes. Move the second slider."
+    vi: "Hydro chloride khi đứng yên đã có một mũi tên lưỡng cực. Nhưng ánh sáng không hỏi có mũi tên hay không. Nó hỏi mũi tên có đổi hay không. Hãy kéo thanh trượt thứ hai."
+  band:
+    en: "The arrow has changed with the bond. In this model the charges stay as they are. In the real molecule they change a little too. Infrared light can drive this vibration."
+    vi: "Mũi tên đã đổi theo liên kết. Trong mô hình này các điện tích giữ nguyên. Trong phân tử thật chúng cũng đổi một chút. Ánh sáng hồng ngoại có thể đẩy dao động này."
+checks:
+  - in: {molecule: 1, stretch: 0}
+    out: {bond: 100, dip: 0, change: 0, say: equal}
+  - in: {molecule: 1, stretch: 30}
+    out: {bond: 130, dip: 0, change: 0, say: equal}
+  - in: {molecule: 1, stretch: -20}
+    out: {bond: 80, dip: 0, change: 0, say: equal}
+  - in: {molecule: 1, stretch: 15}
+    out: {bond: 115, dip: 0, change: 0, say: equal}
+  - in: {molecule: 2, stretch: 0}
+    out: {bond: 100, dip: 100, change: 0, say: still}
+  - in: {molecule: 2, stretch: 30}
+    out: {bond: 130, dip: 130, change: 30, say: band}
+  - in: {molecule: 2, stretch: -20}
+    out: {bond: 80, dip: 80, change: -20, say: band}
+  - in: {molecule: 2, stretch: 5}
+    out: {bond: 105, dip: 105, change: 5, say: band}
+  - in: {molecule: 2, stretch: -30}
+    out: {bond: 70, dip: 70, change: -30, say: band}
+  - in: {molecule: 1, stretch: -30}
+    out: {bond: 70, dip: 0, change: 0, say: equal}

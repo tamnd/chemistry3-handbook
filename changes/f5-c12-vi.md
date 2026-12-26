@@ -1,1 +1,0 @@
-- Added: F5 Chapter 12, "Databases", in Vietnamese, with its figures and the words of databases in the glossary.

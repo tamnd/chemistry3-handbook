@@ -4,7 +4,7 @@ title: Eight numbers
 
 An instrument read a voltage eight times, at equal steps, and here is what it wrote:
 
-$$ 1.5, \quad 0.354, \quad 0, \quad -0.354, \quad -1.5, \quad -0.354, \quad 0, \quad 0.354. $$
+$$ \qty{1.5}{} \qquad \qty{0.354}{} \qquad \qty{0}{} \qquad \qty{-0.354}{} \qquad \qty{-1.5}{} \qquad \qty{-0.354}{} \qquad \qty{0}{} \qquad \qty{0.354}{} $$
 
 Somebody tells you that two waves are hidden in it. Which ones? If you draw the points, you see something that goes down and comes up again. It is no clean wave, because the ends are too sharp and the middle is too flat. Looking harder does not help. We need a way to ask.
 

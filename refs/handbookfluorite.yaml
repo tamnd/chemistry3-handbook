@@ -1,0 +1,11 @@
+key: handbookfluorite
+type: web
+title: "Fluorite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/fluorite.pdf
+accessed: 2026-12-24
+open: true
+note: "The point group is 4/m -3 2/m, the largest of the cube."
+uses:
+  F7/03: "The crystal class of fluorite, for the check with four crystals."

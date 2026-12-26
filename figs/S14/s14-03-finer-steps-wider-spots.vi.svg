@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-03-finer-steps-wider-spots from figs/S14/s14-03-finer-steps-wider-spots.py, function finer_steps; fig:brg-finer-steps-wider-spots -->
-<metadata id="m3-figure">{"name": "s14-03-finer-steps-wider-spots", "source": "figs/S14/s14-03-finer-steps-wider-spots.py", "function": "finer_steps", "labels": ["fig:brg-finer-steps-wider-spots"], "sha256": "807143c69b95056661e1ef68210afd73fdd19f929435a5772511954daf8e8e37", "kind": "graph", "sidecar": "e08fc590d84eb79eb02fa6c19fc64f8e55b442de5ed2f2a131bb7a90031e0784", "alt": "Three half circles, each with a film at the bottom and red light that comes from below. With steps of 4000 nanometres there are thirteen spots, close together, the first at 9 degrees. With 2000 nanometres there are seven, the first at 18 degrees. With 1000 nanometres there are three, the first at 39 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-finer-steps-wider-spots", "source": "figs/S14/s14-03-finer-steps-wider-spots.py", "function": "finer_steps", "labels": ["fig:brg-finer-steps-wider-spots"], "sha256": "807143c69b95056661e1ef68210afd73fdd19f929435a5772511954daf8e8e37", "kind": "graph", "sidecar": "ac64c16b92b20ef1ceafe5762847317571a157ca27722e0ce39159243a37d0a1", "alt": "Three half circles, each with a film at the bottom and red light that comes from below. With steps of 4000 nanometres there are thirteen spots, close together, the first at 9 degrees. With 2000 nanometres there are seven, the first at 18 degrees. With 1000 nanometres there are three, the first at 39 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

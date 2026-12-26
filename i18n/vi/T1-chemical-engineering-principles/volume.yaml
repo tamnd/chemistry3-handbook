@@ -1,0 +1,33 @@
+code: T1
+title: Nguyên lí kĩ thuật hoá học
+description: >-
+  Một nhà máy trông như một mê cung đường ống. Đọc xong tập này, bạn đọc được mê cung ấy, vì cả tập chỉ xoay quanh một định luật: cái gì đi vào thì phải đi ra, hoặc ở lại bên trong. Bạn vẽ một đường khép kín quanh một phần của thế giới, đếm những gì cắt qua nó, và trước khi tính thì đếm xem câu hỏi ấy có trả lời được không. Một lát bánh mì đang khô đi, một chiếc máy pha cà phê, một nhà máy đường mía, và nhà máy ammonia, nơi phần lớn lượng khí được cho chạy lại thêm vòng nữa, tất cả đều theo cùng một định luật. Phần thứ hai làm như thế với khí thực và với hai pha trong một bể. Phần thứ ba làm với năng lượng, với hơi nước và với thời gian. Phần thứ tư khép kín cả một nhà máy bằng một chương trình máy tính, và hỏi ai trả tiền. Tập này đọc các nhà máy, chứ không xây và không vận hành nhà máy nào. Món quà lớn nhất của nó là một thói quen: khi có người đưa ra một con số, ta đem nó so với một phép cân bằng mà chưa ai dùng tới.
+slug: chemical-engineering-principles
+level: undergraduate
+year: 2
+budget: 420                      # con số trong danh mục; bản kế hoạch đếm được 514 và sẽ nhận số mới từ Chương 1 và Chương 3 đã dựng xong (bản kế hoạch, Section 2.3)
+prerequisites: [P2, F1]
+math3: []
+phys3: []
+cas: [48]
+units: SI
+lean_lib: T1
+thermo: codata
+status: draft                    # khung của tập; các chương đến lần lượt
+chapters:
+  - 01-reading-a-plant
+  - 02-units-flow-and-composition
+  - 03-the-balance
+  - 04-balances-with-reactions
+  - 05-recycle-bypass-and-purge
+  - 06-gases-liquids-and-vapour-pressure
+  - 07-two-phases-in-one-tank
+  - 08-energy-in-a-flow
+  - 09-energy-with-reactions
+  - 10-balances-in-time
+  - 11-the-whole-flow-sheet
+  - 12-what-does-it-cost
+source: content/T1-chemical-engineering-principles/volume.yaml
+source_hash: f831c6ec
+translator: agent:vi-2026-12
+reviewed_by: ""

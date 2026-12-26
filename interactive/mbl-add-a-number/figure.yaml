@@ -1,7 +1,7 @@
 # T1, chapter 3. Locks are unknown numbers, keys are equations that say something new. The still picture is figs/T1/t1-03-locks-and-keys.py.
 inputs:
   - key: unknown
-    label: {en: "Numbers you do not know", vi: "Số chưa biết"}
+    label: {en: "Numbers you do not know", vi: "Số ẩn"}
     min: 1
     max: 6
     step: 1
@@ -14,17 +14,17 @@ inputs:
     start: 2
 readout:
   - key: free
-    label: {en: "What is still free, f", vi: "Bậc tự do, f"}
+    label: {en: "What is still free, f", vi: "Số còn tự do, f"}
 say:
   missing:
     en: "Some locks have no key. Somebody has to give you more numbers, or you choose a basis. Each new number takes one lock away."
-    vi: "Có ổ khóa chưa có chìa. Cần thêm số liệu, hoặc bạn chọn cơ sở tính. Mỗi con số mới bớt đi một ổ khóa."
+    vi: "Có ổ khoá chưa có chìa. Cần thêm số liệu, hoặc bạn chọn cơ sở tính toán. Mỗi con số mới bớt đi một ổ khoá."
   fits:
     en: "Each lock has its key. The task has one answer, and you can start."
-    vi: "Mỗi ổ khóa có một chìa. Bài toán có một đáp số, và bạn có thể bắt đầu tính."
+    vi: "Mỗi ổ khoá có một chìa. Bài toán có một đáp số, và bạn có thể bắt đầu tính."
   many:
     en: "Each lock is open, and a key is left over. Do not throw it away: it tests your answer, because two measurements hardly ever agree to the last digit."
-    vi: "Mọi ổ khóa đều mở, và còn thừa chìa. Đừng bỏ nó: hãy dùng nó để thử đáp số, vì hai phép đo hiếm khi khớp đến chữ số cuối."
+    vi: "Mọi ổ khoá đều mở, và còn thừa chìa. Đừng bỏ nó: hãy dùng nó để kiểm tra đáp số, vì hai phép đo hiếm khi khớp đến chữ số cuối."
 checks:
   - in: {unknown: 4, fresh: 2}
     out: {free: 2, say: missing}

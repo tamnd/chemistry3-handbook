@@ -1,0 +1,62 @@
+# F7, chapter 8. The three vibrations of water, moved by hand. The still picture is figs/F7/f7-08-patterns-of-water.py.
+# The checks: two lengths and an angle of the moved points, minus those at rest. The patterns come from the spring model in figs/F7/_f7_08.py.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern (1, 2 or 3)", vi: "Kiểu dao động (1, 2 hay 3)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: swing
+    label: {en: "How far the atoms have gone, percent", vi: "Các nguyên tử đã đi bao xa, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 0
+readout:
+  - key: one
+    label: {en: "Bond O-H1 is longer by, Å", vi: "Liên kết O-H1 dài thêm, Å"}
+    digits: 3
+  - key: two
+    label: {en: "Bond O-H2 is longer by, Å", vi: "Liên kết O-H2 dài thêm, Å"}
+    digits: 3
+  - key: bend
+    label: {en: "The angle is larger by, degrees", vi: "Góc lớn thêm, độ"}
+    digits: 1
+say:
+  rest:
+    en: "All atoms are in their rings. Move the second slider to both sides."
+    vi: "Mọi nguyên tử ở trong vòng của mình. Hãy kéo thanh trượt thứ hai về cả hai phía."
+  bend:
+    en: "The angle changes much and the bonds little. Left and right do the same: row A₁."
+    vi: "Góc đổi nhiều còn liên kết đổi ít. Bên trái và bên phải làm như nhau: hàng A₁."
+  both:
+    en: "Both bonds change by the same amount. Left and right do the same: row A₁ again."
+    vi: "Hai liên kết đổi cùng một lượng. Bên trái và bên phải làm như nhau: lại là hàng A₁."
+  against:
+    en: "One bond gets longer and the other one shorter. A mirror between the hydrogen atoms would turn the pattern round: row B₂."
+    vi: "Một liên kết dài ra và liên kết kia ngắn lại. Gương ở giữa hai nguyên tử hydrogen làm đảo kiểu này: hàng B₂."
+checks:
+  - in: {pattern: 1, swing: 0}
+    out: {one: 0, two: 0, bend: 0, say: rest}
+  - in: {pattern: 1, swing: 100}
+    out: {one: 0.033294220725, two: 0.033294220725, bend: -31.35791149435, say: bend}
+  - in: {pattern: 1, swing: -100}
+    out: {one: 0.040210079054, two: 0.040210079054, bend: 31.13512476265, say: bend}
+  - in: {pattern: 1, swing: 50}
+    out: {one: 0.007540867909, two: 0.007540867909, bend: -15.94843919024, say: bend}
+  - in: {pattern: 2, swing: 100}
+    out: {one: -0.261737888136, two: -0.261737888136, bend: 3.107496383584, say: both}
+  - in: {pattern: 2, swing: -50}
+    out: {one: 0.131037850509, two: 0.131037850509, bend: -0.993256683701, say: both}
+  - in: {pattern: 2, swing: 20}
+    out: {one: -0.052390905111, two: -0.052390905111, bend: 0.477771142327, say: both}
+  - in: {pattern: 3, swing: 100}
+    out: {one: 0.269790901814, two: -0.269527975094, bend: -0.556823745599, say: against}
+  - in: {pattern: 3, swing: -100}
+    out: {one: -0.269527975094, two: 0.269790901814, bend: -0.556823745599, say: against}
+  - in: {pattern: 3, swing: 30}
+    out: {one: 0.080918979403, two: -0.080897033007, bend: -0.046487003839, say: against}
+  - in: {pattern: 3, swing: 0}
+    out: {one: 0, two: 0, bend: 0, say: rest}

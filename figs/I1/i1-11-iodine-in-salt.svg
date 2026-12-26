@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.46pt" height="194.47pt" viewBox="0 0 351.46 194.47">
 <!-- figure i1-11-iodine-in-salt from figs/I1/i1-11-neighbours.py, function in_salt; fig:hal-iodine-in-salt -->
-<metadata id="m3-figure">{"name": "i1-11-iodine-in-salt", "source": "figs/I1/i1-11-neighbours.py", "function": "in_salt", "labels": ["fig:hal-iodine-in-salt"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "particles", "alt": "Left, a packet with an invented label: salt with iodine, 25 mg iodine in 1 kg. One gram of it holds 25 millionths of a gram of iodine. Right, a layer of a crystal of sodium and chloride ions, with one iodide ion in it. The note says: one iodine on about 87,000 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-iodine-in-salt", "source": "figs/I1/i1-11-neighbours.py", "function": "in_salt", "labels": ["fig:hal-iodine-in-salt"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "particles", "alt": "Left, a packet with an invented label: salt with iodine, 25 mg iodine in 1 kg. One gram of it holds 25 millionths of a gram of iodine. Right, a layer of a crystal of sodium and chloride ions, with one iodide ion in it. The note says: one iodine on about 87,000 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

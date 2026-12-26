@@ -1,0 +1,13 @@
+key: harveyac21emission
+type: web
+authors:
+  - "David Harvey"
+title: "Analytical Chemistry 2.1, Section 10.7: Atomic Emission Spectroscopy"
+publisher: "LibreTexts"
+year: 2026
+url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/10%3A_Spectroscopic_Methods/10.07%3A_Atomic_Emission_Spectroscopy"
+accessed: 2026-12-24
+open: true
+note: "Licence CC BY-NC-SA 4.0: only single numbers are taken, in our own words. The year is the year of reading."
+uses:
+  A3/06: "The plasma, its temperature, and how many readings an instrument makes in an hour."

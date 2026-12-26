@@ -1,0 +1,61 @@
+# E2, chapter 6. The last layer of the CO2 band: the small model behind the table of sec:ghg-last-layer and fig:ghg-last-layer.
+# The still picture is figs/E2/e2-06-sides-of-the-band.py. The light is that of 667 per centimetre at the temperature of the last layer.
+inputs:
+  - key: ppm
+    label: {en: "CO₂ in the air, ppm", vi: "CO₂ trong không khí, ppm"}
+    min: 140
+    max: 1120
+    step: 20
+    start: 280
+  - key: d
+    label: {en: "Distance from the middle of the band, in 1/cm", vi: "Khoảng cách đến giữa dải, tính bằng 1/cm"}
+    min: 0
+    max: 90
+    step: 5
+    start: 60
+readout:
+  - key: z
+    label: {en: "Height of the last layer", vi: "Độ cao của lớp cuối cùng"}
+    unit: "km"
+    digits: 1
+  - key: t
+    label: {en: "Temperature there", vi: "Nhiệt độ ở đó"}
+    unit: "K"
+    digits: 0
+  - key: light
+    label: {en: "Light it sends, in percent of the light of the ground", vi: "Ánh sáng nó phát ra, bằng phần trăm ánh sáng của mặt đất"}
+    unit: ""
+    digits: 0
+say:
+  ground:
+    en: "Here the air is clear, and the light of the ground gets out to space. Take more CO₂ and look at what happens."
+    vi: "Ở chỗ này không khí trong suốt, và ánh sáng của mặt đất thoát ra vũ trụ. Hãy tăng CO₂ và xem điều gì xảy ra."
+  flank:
+    en: "This is a side of the band. More CO₂ lifts the last layer into colder air, and it sends less light."
+    vi: "Đây là sườn của dải. Thêm CO₂ thì lớp cuối cùng lên cao hơn, vào không khí lạnh hơn, và nó phát ra ít ánh sáng hơn."
+  level:
+    en: "Between 11 and 20 km the air is equally cold everywhere. The last layer climbs with more CO₂, and its light stays the same."
+    vi: "Từ 11 đến 20 km không khí lạnh như nhau ở mọi độ cao. Thêm CO₂ thì lớp cuối cùng lên cao hơn, nhưng ánh sáng của nó không đổi."
+  middle:
+    en: "Near the middle of the band the last layer lies above 20 km, where higher means warmer. More CO₂ sends a little more light here."
+    vi: "Gần giữa dải, lớp cuối cùng nằm trên 20 km, nơi càng lên cao càng ấm. Ở đây thêm CO₂ thì ánh sáng phát ra tăng một chút."
+# Counted with the program of the still picture, which searches the height by halving, and not with the closed form of figure.js.
+checks:
+  - in: {ppm: 280, d: 60}
+    out: {z: 5.457850827, t: 252.673969625, light: 61.793981575, say: flank}
+  - in: {ppm: 560, d: 60}
+    out: {z: 7.937079278, t: 236.558984694, light: 47.458757417, say: flank}
+  - in: {ppm: 280, d: 80}
+    out: {z: 0.000000000, t: 288.150000000, light: 100.000000000, say: ground}
+  - in: {ppm: 560, d: 80}
+    out: {z: 1.393213555, t: 279.094111891, light: 89.417169491, say: flank}
+  - in: {ppm: 280, d: 40}
+    out: {z: 11.384457360, t: 216.650000000, light: 32.511727408, say: level}
+  - in: {ppm: 560, d: 40}
+    out: {z: 13.581035596, t: 216.650000000, light: 32.511727408, say: level}
+  - in: {ppm: 280, d: 0}
+    out: {z: 22.420461159, t: 219.070461159, light: 34.163142949, say: middle}
+  - in: {ppm: 560, d: 0}
+    out: {z: 24.652877976, t: 221.302877976, light: 35.727125890, say: middle}
+  - in: {ppm: 1120, d: 60}
+    out: {z: 10.258188041, t: 221.471777731, light: 35.847047587, say: flank}

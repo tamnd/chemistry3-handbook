@@ -1,0 +1,13 @@
+key: bjerrum1932
+type: article
+authors: [J. Bjerrum]
+title: "Untersuchungen über Kupferammoniakverbindungen II. Die Komplexitätskonstante des Pentamminkuprikomplexes und die Absorptionsspektren der Amminkupriionen"
+journal: Det Kgl. Danske Videnskabernes Selskab, Mathematisk-fysiske Meddelelser
+volume: 11
+number: 10
+year: 1932
+url: https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2010-19/mfm-11-10.pdf
+open: true
+note: "In German. Read on 2026-12-24 for tables 24 and 26, figure 7 and page 19 with the value of Job."
+uses:
+  I2/10: "The light through solutions of copper with ammonia, the spectra of the single ions, the fifth step, and the error of one jump."

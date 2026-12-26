@@ -1,7 +1,7 @@
 ---
 title: Mililít của ai?
 source: content/P3-chemical-thermodynamics/07-what-pushes-matter/04-whose-millilitres.md
-source_hash: 185d023e
+source_hash: a2ea0496
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Một mol muối thêm bao nhiêu vào thể tích của một lượng nước 
 
 Hãy nhìn lại @fig:pot-two-partial-volumes. Ở chỗ cồn đi xuống thì nước đi lên. Ở chỗ cồn gần như đứng yên thì nước giảm nhanh. Có phải ngẫu nhiên không? Những dòng sau đây nói là không, và chúng đúng với mọi đại lượng là một tổng đơn giản.
 
-::: derivation der:pot-gibbs-duhem (Định luật Gibbs-Duhem) {lean="none: hai dạng của cùng một độ biến thiên nhỏ, so từng số hạng"}
+::: derivation der:pot-gibbs-duhem (Định luật Gibbs-Duhem)
 Tổng đơn giản là $G = \sum_\mathrm{B} n_\mathrm{B}\mu_\mathrm{B}$. Hãy thay đổi trạng thái một chút, theo cách nào cũng được. Cả hai thừa số đều có thể thay đổi, nên theo quy tắc đạo hàm của tích
 $$ \mathrm{d}G = \sum_\mathrm{B}\mu_\mathrm{B}\,\mathrm{d}n_\mathrm{B} + \sum_\mathrm{B}n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B}. $$
 Cũng độ biến thiên nhỏ ấy là @eq:pot-dg:
@@ -103,6 +103,10 @@ $$ S\,\mathrm{d}T - V\,\mathrm{d}p + \sum_\mathrm{B}n_\mathrm{B}\,\mathrm{d}\mu_
 Ở nhiệt độ và áp suất không đổi, với hai chất thì còn lại
 $$ n_\mathrm{A}\,\mathrm{d}\mu_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0. $$
 Với thể tích, các bước cũng y như vậy, chỉ đặt $V_\mathrm{B}$ vào chỗ của $\mu_\mathrm{B}$. Ở $T$ và $p$ không đổi, $\mathrm{d}V = \sum V_\mathrm{B}\,\mathrm{d}n_\mathrm{B}$, nên $n_\mathrm{A}\,\mathrm{d}V_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}V_\mathrm{B} = 0$.
+:::
+
+::: lean der:pot-gibbs-duhem
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:pot-gibbs-duhem cho số chất bất kì. Nhiệt độ, áp suất và mọi lượng chất có thể thay đổi cùng một lúc. Nó dùng tổng đơn giản và @eq:pot-dg, và không dùng gì khác về các chất.
 :::
 
 Nói bằng lời: ở nhiệt độ và áp suất không đổi, các cái giá trong một hỗn hợp không thể cùng thay đổi tuỳ ý. Nếu một giá tăng thì giá kia phải giảm, và chất nào có ít hơn thì giá của nó phải đi xa hơn. Mỗi $\mathrm{d}\mu$ được nhân với lượng chất của nó.

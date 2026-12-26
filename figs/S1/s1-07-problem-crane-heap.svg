@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-07-problem-crane-heap from figs/S1/s1-07-problem-crane-heap.py, function problem_crane_heap; fig:stk-problem-crane-heap -->
-<metadata id="m3-figure">{"name": "s1-07-problem-crane-heap", "source": "figs/S1/s1-07-problem-crane-heap.py", "function": "problem_crane_heap", "labels": ["fig:stk-problem-crane-heap"], "sha256": "0b6b7800f64eb832a08eff2332f1f3d28167ba35298cfc1bb71ce674f8f80ceb", "kind": "drawing", "alt": "Eight things. Above: a grey metal chair, a book, a can with a square sign, a tyre. Below: a pillow, a can with a round sign, a grey metal bucket, a pan."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-problem-crane-heap", "source": "figs/S1/s1-07-problem-crane-heap.py", "function": "problem_crane_heap", "labels": ["fig:stk-problem-crane-heap"], "sha256": "840fc89938833e2558bd1ce098813dede7d05f5bc6cecc43bc64143892b53fd9", "kind": "drawing", "alt": "Eight things. Above: a grey metal chair, a book, a can with a square sign, a tyre. Below: a pillow, a can with a round sign, a grey metal bucket, a pan."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.24 1.98 L 365.58 1.98 L 365.58 173.96 L 2.24 173.96 Z M 2.24 1.98 "/>

@@ -1,0 +1,12 @@
+key: acharyya2026
+type: web
+authors: [Muktish Acharyya, Yurij Holovatch, Ferenc Iglói]
+title: "100 Glorious Years of the Ising Model"
+publisher: "arXiv, 2601.11671"
+year: 2026
+url: https://arxiv.org/abs/2601.11671
+accessed: 2026-12-24
+open: true
+note: "A review with the life of Ernst Ising and a list of the uses of his model."
+uses:
+  P6/13: "The life of Ernst Ising."

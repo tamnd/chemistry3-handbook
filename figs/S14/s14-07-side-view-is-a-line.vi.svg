@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure s14-07-side-view-is-a-line from figs/S14/s14-07-side-view-is-a-line.py, function side; fig:rng-side-view -->
-<metadata id="m3-figure">{"name": "s14-07-side-view-is-a-line", "source": "figs/S14/s14-07-side-view-is-a-line.py", "function": "side", "labels": ["fig:rng-side-view"], "sha256": "1119bf9661d8956b08b36ce987ce0da06ff5b5bff41cac958b0d720ee7a2f685", "kind": "molecule-3d", "sidecar": "5ad0e944cab0068fdd4e75222f5fa0aedfb67bd9aee6e04fe5b05603b518c49f", "alt": "Two rings of six carbon atoms from the side. Left, the atoms of benzene lie on one straight line. Right, those of cyclohexane stand on two levels, and an arrow between two dashed lines says 46 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-side-view-is-a-line", "source": "figs/S14/s14-07-side-view-is-a-line.py", "function": "side", "labels": ["fig:rng-side-view"], "sha256": "aad158faf57d8cd4426d228f288a37c77dcf3c7041159becf05bc825166b6997", "kind": "molecule-3d", "sidecar": "5ad0e944cab0068fdd4e75222f5fa0aedfb67bd9aee6e04fe5b05603b518c49f", "alt": "Two rings of six carbon atoms from the side. Left, the atoms of benzene lie on one straight line. Right, those of cyclohexane stand on two levels, and an arrow between two dashed lines says 46 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -95,11 +95,11 @@ How much lithium goes to work each day? The battery tells you. On many phones, o
 A battery has $4000$ mAh, which is 4 ampere hours, and 3.85 volts. How much energy is that, and how much lithium moves?
 
 *Energy.* Ampere hours times volts are watt hours:
-$$ 4.00 \times 3.85 = 15.4. $$
+$$ \qty{4.00}{} \times \qty{3.85}{} = \qty{15.4}{}. $$
 One watt for one hour is 3600 joules, so 15.4 Wh are $15.4 \times 3600 = 55{,}440$ joules, or 55 kJ.
 
 *Lithium.* One ampere for one hour is 3600 coulombs of charge. So the charge is $4.00 \times 3600 = 14{,}400$ coulombs. One electron has $\const[4]{e}$:
-$$ \frac{14{,}400\ \text{C}}{\const[4]{e}} = 8.99 \times 10^{22}. $$
+$$ \frac{\qty{14{,}400}{C}}{\const[4]{e}} = \qty{8.99e22}{}. $$
 As many electrons go round, and as many lithium ions cross over. The Avogadro constant, $\const[4]{N_A}$, says how many particles are in a mole, and a mole of lithium weighs 6.94 g. So this is 0.1492 mol, and its mass is $0.1492 \times 6.94 = 1.04$ g.
 
 About *one gram* of lithium goes over in the day and comes back at night. @fig:led-one-gram-of-lithium puts this gram beside the rooms that it needs.

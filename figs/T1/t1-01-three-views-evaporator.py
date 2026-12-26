@@ -33,7 +33,7 @@ def way(c):
     # the box
     s = Sheet(c)
     s.unit("pan", 6.2, 3.4, ["boil", "down"], w=1.6, h=1.3)
-    s.go(1, (4.3, 3.4), "pan", "juice", where=(4.75, 3.95, "center"))
+    s.go(1, (4.3, 3.4), "pan", "juice", where=(4.6, 3.95, "center"))
     s.go(2, "pan", (6.2, 5.5), "steam", out="top", kind="gone", where=(6.45, 5.3, "right"))
     s.go(3, "pan", (8.1, 3.4), "syrup", where=(7.7, 3.95, "center"))
     s.go(None, (6.2, 1.5), "pan", into="bottom", kind="energy")

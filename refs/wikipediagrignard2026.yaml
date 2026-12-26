@@ -1,0 +1,11 @@
+key: wikipediagrignard2026
+type: web
+title: "Victor Grignard"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Victor_Grignard
+accessed: 2026-12-24
+open: true
+note: "Read for his life and the prize of 1912."
+uses:
+  O2/04: "The story of 1900."

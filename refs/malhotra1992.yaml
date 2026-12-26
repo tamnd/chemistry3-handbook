@@ -1,0 +1,15 @@
+key: malhotra1992
+type: article
+authors: [K. T. Malhotra, R. A. Nicholas]
+title: "Substitution of lysine 213 with arginine in penicillin-binding protein 5 of Escherichia coli abolishes D-alanine carboxypeptidase activity without affecting penicillin binding"
+journal: Journal of Biological Chemistry
+volume: 267
+number: 16
+year: 1992
+pages: "11386-11391"
+doi: 10.1016/S0021-9258(19)49922-5
+accessed: 2026-12-24
+open: true
+note: "We read the abstract only. The half life of 9.1 minutes comes from there."
+uses:
+  B1/09: "How long the bond holds."

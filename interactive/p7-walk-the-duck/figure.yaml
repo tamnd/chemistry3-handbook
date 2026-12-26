@@ -1,0 +1,68 @@
+# P7, chapter 10. The partner of the chapter (1 mmol/L, D = 7e-10 m²/s, one electron, 0.1 V/s, 25 °C). Left the voltammogram with the point of the scan, right the partner and the
+# product beside the metal at the same moment, as parts of the full concentration. The second slider reads the partner at one place. The still picture is figs/P7/p7-10-walk-the-duck.py.
+inputs:
+  - key: t
+    label: {en: "Time since the start (s)", vi: "Thời gian từ lúc bắt đầu (s)"}
+    min: 0
+    max: 8
+    step: 0.25
+    start: 2.25
+  - key: x
+    label: {en: "Read at this distance (µm)", vi: "Đọc ở khoảng cách này (µm)"}
+    min: 0
+    max: 150
+    step: 10
+    start: 30
+readout:
+  - key: mv
+    label: {en: "Potential past the middle", vi: "Điện thế tính từ điểm giữa"}
+    unit: mV
+    digits: 0
+  - key: j
+    label: {en: "Current density", vi: "Mật độ dòng điện"}
+    unit: "µA/cm²"
+    digits: 0
+  - key: metal
+    label: {en: "Partner at the metal, part of the full one", vi: "Chất phản ứng sát kim loại, so với lúc đầu"}
+    digits: 2
+  - key: here
+    label: {en: "Partner at your distance", vi: "Chất phản ứng ở khoảng cách đã chọn"}
+    digits: 2
+say:
+  wait:
+    en: "The metal still asks for almost nothing. The liquid is full up to the metal, and no current flows."
+    vi: "Kim loại hầu như chưa đòi gì. Chất lỏng còn đầy cho đến sát kim loại, và chưa có dòng điện."
+  climb:
+    en: "The metal asks for more and more. The partner at the metal gets rare, the slope is steep, and the current climbs."
+    vi: "Kim loại đòi ngày càng nhiều. Chất phản ứng sát kim loại ít dần, độ dốc lớn, và dòng điện tăng."
+  peak:
+    en: "The peak. About three quarters of the partner at the metal are gone. From now on the hollow grows longer faster than the lack grows deeper."
+    vi: "Đỉnh thứ nhất. Khoảng ba phần tư chất phản ứng sát kim loại đã hết. Từ đây vùng vơi dài ra nhanh hơn mức sâu thêm của nó."
+  tail:
+    en: "At the metal hardly anything is left, so more volts bring nothing. The hollow only gets longer, and the current falls."
+    vi: "Sát kim loại hầu như không còn gì, nên thêm điện áp cũng không được gì. Vùng vơi chỉ dài ra, và dòng điện giảm."
+  still:
+    en: "The scan has turned, but the metal still asks for the partner. The current goes on falling until it is zero. A cloud of product stands beside the metal."
+    vi: "Điện thế đã quay đầu, nhưng kim loại vẫn còn đòi chất phản ứng. Dòng điện tiếp tục giảm cho đến khi bằng không. Một đám sản phẩm đứng cạnh kim loại."
+  back:
+    en: "Now the metal takes the product back. The product has a hill at some distance: from there it walks to both sides. The current has the other sign."
+    vi: "Bây giờ kim loại lấy lại sản phẩm. Sản phẩm có một chỗ cao nhất ở cách kim loại một đoạn: từ đó nó đi về cả hai phía. Dòng điện có dấu ngược lại."
+  end:
+    en: "The metal is full of the partner again, but the liquid is not as it was. Some product is still far out. Who starts again at once starts with this liquid."
+    vi: "Sát kim loại lại đầy chất phản ứng, nhưng chất lỏng không như lúc đầu. Một ít sản phẩm vẫn còn ở xa. Ai quét lại ngay thì bắt đầu với chất lỏng này."
+# computed again in Python: the steps as one set of linear equations, the share at the metal from the potential itself, the profile by Simpson's rule
+checks:
+  - in: {t: 0, x: 30}
+    out: {mv: -200.0, j: 0.978523134231282, metal: 1.0, here: 1.0, say: wait}
+  - in: {t: 1, x: 0}
+    out: {mv: -100.0, j: 10.009325671043802, metal: 0.9800069401885717, here: 0.9800069401885717, say: wait}
+  - in: {t: 2.25, x: 30}
+    out: {mv: 25.0, j: 224.22979589546065, metal: 0.2742742615504117, here: 0.8518182198479591, say: peak}
+  - in: {t: 4, x: 60}
+    out: {mv: 200.0, j: 104.39493579249326, metal: 0.0004160250801225063, here: 0.7484543198122807, say: tail}
+  - in: {t: 5.5, x: 150}
+    out: {mv: 50.0, j: 17.858336781190424, metal: 0.12498063362860601, here: 0.9672538576165687, say: still}
+  - in: {t: 6.25, x: 30}
+    out: {mv: -25.0, j: -154.04217432957276, metal: 0.7257257384495883, here: 0.4521223339835313, say: back}
+  - in: {t: 8, x: 40}
+    out: {mv: -200.0, j: -45.620138419057, metal: 0.9995839749198775, here: 0.7796759770253991, say: end}

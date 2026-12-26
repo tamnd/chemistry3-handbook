@@ -1,0 +1,85 @@
+# F7, chapter 13. The oxygen atoms round one screw axis of ice, and a copy that you mirror, turn and push. The still picture is figs/F7/f7-13-ice-and-its-moves.py.
+# The checks: the largest distance from a moved atom to the nearest place, for the twelve atoms round the axis in one cell, computed in Python from the coordinates of the entry COD 1538173.
+uses: space
+inputs:
+  - key: mirror
+    label: {en: "First a mirror through the axis (0 no, 1 yes)", vi: "Trước hết soi gương qua trục (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: by
+    label: {en: "Turn the copy, degrees", vi: "Quay bản sao, độ"}
+    min: 0
+    max: 180
+    step: 10
+    start: 60
+  - key: up
+    label: {en: "Push it along the axis, percent of c", vi: "Đẩy nó dọc trục, phần trăm của c"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: push
+    label: {en: "Push, Å", vi: "Đẩy, Å"}
+    digits: 2
+  - key: gap
+    label: {en: "Largest distance of a ring from an atom, Å", vi: "Khoảng cách lớn nhất từ một vòng đến một nguyên tử, Å"}
+    digits: 2
+say:
+  start:
+    en: "The rings lie round the oxygen atoms. Turn them by 60 degrees."
+    vi: "Các vòng nằm quanh các nguyên tử oxygen. Hãy quay chúng 60 độ."
+  fits:
+    en: "Each ring lies round an atom. This is a move of ice."
+    vi: "Mỗi vòng nằm quanh một nguyên tử. Đây là một phép của băng."
+  needs:
+    en: "The rings stand at the right side of the axis, but at a wrong height. Half of c is missing."
+    vi: "Các vòng đã đứng đúng phía quanh trục, nhưng sai độ cao. Còn thiếu một nửa c."
+  wrong:
+    en: "The rings do not fit."
+    vi: "Các vòng không khớp."
+checks:
+  - in: {mirror: 0, by: 0, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0, say: start}
+  - in: {mirror: 0, by: 60, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0.908, say: needs}
+  - in: {mirror: 0, by: 60, up: 50, turn: 20, tilt: 20}
+    out: {push: 3.673, gap: 0, say: fits}
+  - in: {mirror: 0, by: 120, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0, say: fits}
+  - in: {mirror: 0, by: 180, up: 50, turn: 20, tilt: 20}
+    out: {push: 3.673, gap: 0, say: fits}
+  - in: {mirror: 0, by: 180, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0.908, say: needs}
+  - in: {mirror: 1, by: 0, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0.908, say: needs}
+  - in: {mirror: 1, by: 0, up: 50, turn: 20, tilt: 20}
+    out: {push: 3.673, gap: 0, say: fits}
+  - in: {mirror: 1, by: 60, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 0, say: fits}
+  - in: {mirror: 0, by: 30, up: 50, turn: 20, tilt: 20}
+    out: {push: 3.673, gap: 1.346656359196, say: wrong}
+  - in: {mirror: 0, by: 60, up: 25, turn: 20, tilt: 20}
+    out: {push: 1.8365, gap: 1.8365, say: wrong}
+  - in: {mirror: 1, by: 20, up: 0, turn: 20, tilt: 20}
+    out: {push: 0, gap: 1.280931743856, say: wrong}
+  - in: {mirror: 0, by: 120, up: 100, turn: 20, tilt: 20}
+    out: {push: 7.346, gap: 0, say: fits}
+  - in: {mirror: 1, by: 120, up: 50, turn: 20, tilt: 20}
+    out: {push: 3.673, gap: 0, say: fits}
+  - in: {mirror: 1, by: 90, up: 70, turn: 20, tilt: 20}
+    out: {push: 5.1422, gap: 1.868844827631, say: wrong}

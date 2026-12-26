@@ -1,0 +1,14 @@
+key: reed2003
+type: article
+authors: [Christopher A. Reed, Kee-Chan Kim, Evgenii S. Stoyanov, Daniel Stasko, Fook S. Tham, Leonard J. Mueller, Peter D. W. Boyd]
+title: "Isolating Benzenium Ion Salts"
+journal: "Journal of the American Chemical Society"
+volume: 125
+number: "7"
+year: 2003
+pages: "1796-1804"
+doi: 10.1021/ja027336o
+open: false
+note: "Salts of the ion of benzene with one more proton, and of ions with methyl groups, that can be kept in a bottle. We read the abstract."
+uses:
+  O2/10: "The arenium ion can be kept as a salt, and X-rays show its shape."

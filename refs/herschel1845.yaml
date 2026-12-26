@@ -1,0 +1,14 @@
+key: herschel1845
+type: article
+title: "On a Case of Superficial Colour Presented by a Homogeneous Liquid Internally Colourless"
+authors: [J. F. W. Herschel]
+journal: Philosophical Transactions of the Royal Society of London
+year: 1845
+volume: 135
+pages: "143-145"
+doi: 10.1098/rstl.1845.0004
+accessed: 2026-12-24
+open: true
+note: "Read in the copy of the Internet Archive."
+uses:
+  A3/05: "The first description of the blue surface of a solution of quinine."

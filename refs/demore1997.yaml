@@ -1,0 +1,19 @@
+key: demore1997
+type: report
+authors:
+  - "W. B. DeMore"
+  - "S. P. Sander"
+  - "D. M. Golden"
+  - "R. F. Hampson"
+  - "M. J. Kurylo"
+  - "others"
+title: "Chemical Kinetics and Photochemical Data for Use in Stratospheric Modeling. Evaluation Number 12"
+publisher: Jet Propulsion Laboratory
+number: "JPL Publication 97-4"
+year: 1997
+url: https://ntrs.nasa.gov/citations/19970037557
+accessed: 2026-12-24
+open: true
+note: "Tables 1, 2, 42 and 43 and Appendix 1 were read in parts. Later evaluations exist, and we did not compare with them."
+uses:
+  E2/04: "The rate constants of oxygen atoms, chlorine and nitrogen monoxide with ozone, the light that a CFC takes, and the heats of formation of the pieces."

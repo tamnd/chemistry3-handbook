@@ -1,0 +1,14 @@
+key: reeves2021
+type: article
+authors: [Matthew G. Reeves, Elodie Tailleur, Peter A. Wood, Mathieu Marchivie, Guillaume Chastanet, Philippe Guionneau, Simon Parsons]
+title: "Mapping the cooperativity pathways in spin crossover complexes"
+journal: Chemical Science
+volume: 12
+number: 3
+year: 2021
+pages: "1007 to 1015"
+doi: 10.1039/d0sc05819j
+open: true
+note: "Open article."
+uses:
+  I2/06: "The statement that heat favours low spin in the cold and entropy favours high spin in the warm."

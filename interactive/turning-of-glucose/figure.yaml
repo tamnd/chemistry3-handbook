@@ -1,0 +1,53 @@
+# O2, chapter 13. The dial of glucose in water at 20 °C, computed: the share of α goes to its end with one constant, and the dial is the mixture of the two forms.
+# Values of the text: α at +112.2, β at +18.7, the end at +52.7 and the constant 0.0146 per minute, from Isbell and Pigman (1937). The still picture is
+# figs/O2/o2-13-turning-of-glucose.py.
+inputs:
+  - key: start
+    label: {en: "Share of α at the start, %", vi: "Phần α lúc đầu, %"}
+    min: 0
+    max: 100
+    step: 1
+    start: 100
+  - key: time
+    label: {en: "Time, minutes", vi: "Thời gian, phút"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: dial
+    label: {en: "The dial (specific rotation)", vi: "Số đọc trên mặt chia độ (độ quay cực riêng)"}
+    digits: 1
+  - key: alpha
+    label: {en: "α now", vi: "α lúc này"}
+    unit: "%"
+    digits: 1
+  - key: beta
+    label: {en: "β now", vi: "β lúc này"}
+    unit: "%"
+    digits: 1
+say:
+  still:
+    en: "Computed for glucose in water at 20 °C. This mixture is already the one at the end, so the dial does not move. The molecules go on opening and closing."
+    vi: "Tính cho glucose trong nước ở 20 °C. Hỗn hợp này đã giống hỗn hợp lúc cuối, nên mặt chia độ đứng yên. Các phân tử vẫn tiếp tục mở và đóng vòng."
+  falls:
+    en: "Computed for glucose in water at 20 °C. There is more α than at the end, so α turns into β faster than β into α, and the dial runs back."
+    vi: "Tính cho glucose trong nước ở 20 °C. Có nhiều α hơn lúc cuối, nên α chuyển thành β nhanh hơn chiều ngược lại, và số đọc giảm dần."
+  climbs:
+    en: "Computed for glucose in water at 20 °C. There is less α than at the end, so β turns into α faster than α into β, and the dial climbs."
+    vi: "Tính cho glucose trong nước ở 20 °C. Có ít α hơn lúc cuối, nên β chuyển thành α nhanh hơn chiều ngược lại, và số đọc tăng dần."
+  end:
+    en: "Computed for glucose in water at 20 °C. The dial is within half a degree of its end, and nobody can tell any more what went into the glass."
+    vi: "Tính cho glucose trong nước ở 20 °C. Số đọc chỉ còn cách giá trị cuối chưa đến nửa độ, và không ai biết được nữa lúc đầu đã cho dạng nào vào cốc."
+# By hand: x = 34.0/93.5 + (x0 - 34.0/93.5) e^(-0.0146 t), and the dial is 18.7 + 93.5 x.
+checks:
+  - in: {start: 100, time: 0}
+    out: {dial: 112.2, alpha: 100, beta: 0, say: falls}
+  - in: {start: 0, time: 0}
+    out: {dial: 18.7, alpha: 0, beta: 100, say: climbs}
+  - in: {start: 100, time: 100}
+    out: {dial: 66.51805834642064, alpha: 51.14230839189374, beta: 48.85769160810626, say: falls}
+  - in: {start: 0, time: 360}
+    out: {dial: 52.522651663113336, alpha: 36.17395899798218, beta: 63.82604100201781, say: end}
+  - in: {start: 36, time: 0}
+    out: {dial: 52.36, alpha: 36, beta: 64, say: still}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure b1-10-summary-sugars from figs/B1/b1-10-summary-sugars.py, function f; fig:swe-summary -->
-<metadata id="m3-figure">{"name": "b1-10-summary-sugars", "source": "figs/B1/b1-10-summary-sugars.py", "function": "f", "labels": ["fig:swe-summary"], "sha256": "a14bb8ef26aa145e76f5a3d01c251bb4a8d432c760ac29271ce673eea7afdbd3", "kind": "story", "alt": "Four panels in a row. One: the ring of beta-D-glucose as a chair, all groups flat. Two: the end of a ring with the OH group flat, called beta, and with the OH group down, called alpha, with a double arrow between them. Three: two flat rings with a brown oxygen atom between them. Four: a chain of small hexagons as a coil with the letter alpha, and one as a straight band with the letter beta."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-summary-sugars", "source": "figs/B1/b1-10-summary-sugars.py", "function": "f", "labels": ["fig:swe-summary"], "sha256": "87da30733d91b4974016e70e81bfb004317619ac72d5ae4b708fde74967fe0c7", "kind": "story", "alt": "Four panels in a row. One: the ring of beta-D-glucose as a chair, all groups flat. Two: the end of a ring with the OH group flat, called beta, and with the OH group down, called alpha, with a double arrow between them. Three: two flat rings with a brown oxygen atom between them. Four: a chain of small hexagons as a coil with the letter alpha, and one as a straight band with the letter beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

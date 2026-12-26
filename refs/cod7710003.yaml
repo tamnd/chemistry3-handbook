@@ -1,0 +1,11 @@
+key: cod7710003
+type: web
+title: "Crystallography Open Database, entry 7710003: tris(ethane-1,2-diamine)manganese(II) sulfate"
+publisher: Crystallography Open Database
+year: 2022
+url: https://www.crystallography.net/cod/7710003.html
+accessed: 2026-12-24
+open: true
+note: "P -3 c 1, 150 K. It takes the places of the atoms from C. Wu, K. Gao, Z.-S. Yao and J. Tao, Dalton Transactions, 2022, doi:10.1039/D2DT00506A."
+uses:
+  I2/02: "The bites of three en on manganese(II)."

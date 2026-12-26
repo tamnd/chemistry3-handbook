@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure o2-06-problem-exchange-count from figs/O2/o2-06-problem-exchange-count.py, function fading; fig:alp-problem-fading -->
-<metadata id="m3-figure">{"name": "o2-06-problem-exchange-count", "source": "figs/O2/o2-06-problem-exchange-count.py", "function": "fading", "labels": ["fig:alp-problem-fading"], "sha256": "5fe9821175f2050b5d95825ade91e11e370611a8405515f9ec0da32dab681975", "kind": "spectrum", "alt": "Two spectra with the larger shift on the left. Above: three lines at 2.4 with the area 2, one line at 2.1 with the area 3, six lines at 1.6 with the area 2, three lines at 0.9 with the area 3, and a low line of the water at 4.8. Below: nothing at 2.4 and 2.1, four lines at 1.6 with the area 2, the three lines at 0.9 as before, and a tall line of the water."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-problem-exchange-count", "source": "figs/O2/o2-06-problem-exchange-count.py", "function": "fading", "labels": ["fig:alp-problem-fading"], "sha256": "762bc8fbf933a29d108c2352baff33c69ea87588d203382bab4d924028dfd836", "kind": "spectrum", "alt": "Two spectra with the larger shift on the left. Above: three lines at 2.4 with the area 2, one line at 2.1 with the area 3, six lines at 1.6 with the area 2, three lines at 0.9 with the area 3, and a low line of the water at 4.8. Below: nothing at 2.4 and 2.1, four lines at 1.6 with the area 2, the three lines at 0.9 as before, and a tall line of the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

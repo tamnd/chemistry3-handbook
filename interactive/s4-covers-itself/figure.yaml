@@ -1,0 +1,71 @@
+# F7, chapter 3. The paper with four flaps, its picture in a mirror that lies flat, and a turn about the upright axis. The still picture is figs/F7/f7-03-s4-covers-itself.py.
+# The turn by a quarter and the flat mirror together are the move S4. The paper has the box S4 of Chapter 3.
+uses: space
+inputs:
+  - key: flat
+    label: {en: "Paper (0 the paper, 1 its picture in a flat mirror)", vi: "Tờ giấy (0 tờ giấy, 1 ảnh của nó trong gương nằm ngang)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: by
+    label: {en: "Turn it by, degrees", vi: "Quay nó một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 24
+readout:
+  - key: miss
+    label: {en: "Flaps that come to an empty place", vi: "Số cánh giấy rơi vào chỗ trống"}
+    digits: 0
+say:
+  start:
+    en: "The start. The red lines mark the places of the flaps. Now take the mirror picture."
+    vi: "Lúc bắt đầu. Các đường đỏ đánh dấu chỗ của các cánh giấy. Bây giờ hãy lấy ảnh gương."
+  half:
+    en: "The half turn fits. It is a turn, so it tells nothing about a hand."
+    vi: "Nửa vòng quay thì khớp. Nó là phép quay, nên không cho biết gì về tay."
+  wrong:
+    en: "Turned by this angle the paper does not cover itself."
+    vi: "Quay một góc như vậy thì tờ giấy không phủ lên chính nó."
+  picture:
+    en: "This is the mirror picture. Each flap that was up is down now. Turn the picture until it fits."
+    vi: "Đây là ảnh gương. Cánh nào chỉ lên thì bây giờ chỉ xuống. Hãy quay ảnh đến khi nó khớp."
+  both:
+    en: "The mirror picture covers the paper. So the paper has no hand, and it has no mirror and no centre either."
+    vi: "Ảnh gương phủ lên đúng tờ giấy. Vậy tờ giấy không có tay, dù nó cũng không có gương và không có tâm."
+checks:
+  - in: {flat: 0, by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {flat: 0, by: 90, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {flat: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: half}
+  - in: {flat: 0, by: 45, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {flat: 0, by: 360, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {flat: 1, by: 0, turn: 0, tilt: 0}
+    out: {miss: 4, say: picture}
+  - in: {flat: 1, by: 90, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {flat: 1, by: 180, turn: 0, tilt: 0}
+    out: {miss: 4, say: picture}
+  - in: {flat: 1, by: 270, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {flat: 1, by: 45, turn: 0, tilt: 0}
+    out: {miss: 4, say: picture}
+  - in: {flat: 1, by: 360, turn: 0, tilt: 0}
+    out: {miss: 4, say: picture}

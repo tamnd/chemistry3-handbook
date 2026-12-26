@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-08-problem-judge-graphite from figs/I1/i1-08-problems.py, function judge; fig:sil-problem-judge -->
-<metadata id="m3-figure">{"name": "i1-08-problem-judge-graphite", "source": "figs/I1/i1-08-problems.py", "function": "judge", "labels": ["fig:sil-problem-judge"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "crystal", "alt": "Three drawings of four sheets of graphite from the side. 1: sticks stand between the atoms of neighbouring sheets. 2: the sheets lie as close to each other as the atoms in one sheet. 3: the sheets are far apart, and single round atoms lie between them."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-judge-graphite", "source": "figs/I1/i1-08-problems.py", "function": "judge", "labels": ["fig:sil-problem-judge"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "crystal", "alt": "Three drawings of four sheets of graphite from the side. 1: sticks stand between the atoms of neighbouring sheets. 2: the sheets lie as close to each other as the atoms in one sheet. 3: the sheets are far apart, and single round atoms lie between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.75pt" height="230.08pt" viewBox="0 0 356.75 230.08">
 <!-- figure b1-10-glycogen-tree from figs/B1/b1-10-glycogen-tree.py, function f; fig:swe-tree -->
-<metadata id="m3-figure">{"name": "b1-10-glycogen-tree", "source": "figs/B1/b1-10-glycogen-tree.py", "function": "f", "labels": ["fig:swe-tree"], "sha256": "671fa265bc21931bcf5465a6c620d67d3dcd58631c6d79a26a20638a6f9a91f8", "kind": "drawing", "alt": "A round tree, seen from above. From a grey ball in the middle one line goes out. It carries two lines, each of these two more, and so on, up to six tiers. The 32 lines of the last tier are green and end in dots on a circle. A list at the right gives the number of chains in each tier: 1, 2, 4, 8, 16 and 32, together 63."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-glycogen-tree", "source": "figs/B1/b1-10-glycogen-tree.py", "function": "f", "labels": ["fig:swe-tree"], "sha256": "be63021ec8958d650930c8830d2c37035c2112d448e10ff514be49ef193f6ab9", "kind": "drawing", "alt": "A round tree, seen from above. From a grey ball in the middle one line goes out. It carries two lines, each of these two more, and so on, up to six tiers. The 32 lines of the last tier are green and end in dots on a circle. A list at the right gives the number of chains in each tier: 1, 2, 4, 8, 16 and 32, together 63."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

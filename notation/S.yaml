@@ -185,7 +185,7 @@ symbols:
     macro: ""
     meaning: number of things, as coins, grains or molecules
     concept: ""
-    volume: S15/01-counting-by-weighing
+    volume: S15/01-a-scale-that-counts
     local: false
   - latex: n
     macro: ""

@@ -10,21 +10,21 @@ inputs:
     start: 2
 readout:
   - key: typical
-    label: {en: "Typical distance from the points, in thousandths", vi: "Khoảng cách điển hình tới các điểm, theo phần nghìn"}
+    label: {en: "Typical distance from the points, in thousandths", vi: "Khoảng cách điển hình đến các điểm, tính bằng phần nghìn"}
     digits: 1
   - key: worst
-    label: {en: "Largest distance, in thousandths", vi: "Khoảng cách lớn nhất, theo phần nghìn"}
+    label: {en: "Largest distance, in thousandths", vi: "Khoảng cách lớn nhất, tính bằng phần nghìn"}
     digits: 1
 say:
   low:
     en: "The brake is too strong. The line stays under the points."
-    vi: "Phanh quá mạnh. Đường cong nằm dưới các điểm."
+    vi: "Phanh quá mạnh. Đường cong ở phía dưới các điểm."
   good:
     en: "The line meets the points. Try the numbers beside this one: can you tell them apart?"
     vi: "Đường cong gặp các điểm. Hãy thử những số bên cạnh số này: bạn có phân biệt được chúng không?"
   high:
     en: "The brake is too weak. The line runs above the points, most of all at the end."
-    vi: "Phanh quá yếu. Đường cong nằm trên các điểm, nhất là ở cuối."
+    vi: "Phanh quá yếu. Đường cong ở phía trên các điểm, nhất là ở cuối."
 # The checks come from another program (Python), with the same steps of 0.25 min.
 checks:
   - in: {ten: 2}

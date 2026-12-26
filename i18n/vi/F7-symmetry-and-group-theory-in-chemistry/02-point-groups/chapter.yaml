@@ -1,0 +1,46 @@
+title: Nhóm điểm
+budget: 40
+concepts: [point-group, principal-axis]
+figures:
+  - f7-02-opening-drawer-of-models
+  - f7-02-three-views-benzene
+  - f7-02-one-question-at-a-time
+  - f7-02-line-or-cube-first
+  - f7-02-find-the-main-axis
+  - f7-02-check-first-question
+  - f7-02-box-poor
+  - f7-02-box-c-n
+  - f7-02-box-c-n-v
+  - f7-02-v-h-and-d
+  - f7-02-box-c-n-h
+  - f7-02-check-one-axis
+  - f7-02-axes-across-bf3
+  - f7-02-axes-across-hidden
+  - f7-02-look-along-the-axis
+  - f7-02-ethane-turned-by-degrees
+  - f7-02-n-h-or-n-d
+  - f7-02-check-axes-across
+  - f7-02-methane-in-a-cube
+  - f7-02-sf6-in-a-cube
+  - f7-02-count-24-count-48
+  - f7-02-ball-of-sixty
+  - f7-02-line-molecules
+  - f7-02-check-which-cube
+  - f7-02-one-chlorine-two-chlorine
+  - f7-02-moves-that-are-lost
+  - f7-02-forty-in-their-boxes
+  - f7-02-near-is-not-exact
+  - f7-02-data-found-by-model
+  - f7-02-error-flat-drawing
+  - f7-02-error-stopped-at-the-first-axis
+  - f7-02-lab-build-and-mark
+  - f7-02-lab-snowflake-folds
+  - f7-02-problem-kitchen-page
+  - f7-02-summary-six-questions
+sims: []
+data: []
+sources: [markut2023, cccbdb2022, carter1968, cod9013164, ncibenzene2024, poisoncontrolfirstaid2026]
+source: content/F7-symmetry-and-group-theory-in-chemistry/02-point-groups/chapter.yaml
+source_hash: f8a2fa16
+translator: agent:vi-2026-12
+reviewed_by: ""

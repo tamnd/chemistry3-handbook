@@ -12,7 +12,7 @@ Mười hai chấm trên hai tấm thẻ cho ra 8 và 8. Không ai đếm sai c�
 - *Hoá trị.* Đó là số cặp chung của một nguyên tử: thường là 4 với C, 3 với N, 2 với O, và 1 với H và F (@def:shr-valence).
 - *Bốn bước.* Đếm, nối, điền bên ngoài, điền ở giữa. Sau đó đếm lại hình vẽ (@mod:shr-four-steps).
 - *Ai giữ ai.* Hình vẽ cho thấy điều này, và không nói gì về hình dạng. Một công thức có thể thuộc về hai phân tử (@sec:shr-one-formula-two-molecules).
-- *Hai cặp và ba cặp.* Càng nhiều cặp thì liên kết càng ngắn và càng đắt. Giữa hai nguyên tử carbon, các giá là 3,43; 6,11 và 8,40 eV, nên hai cặp rẻ hơn hai lần một cặp. Với những nguyên tử khác, các bậc giá lại khác (@sec:two-pairs-three-pairs).
+- *Hai cặp và ba cặp.* Càng nhiều cặp thì liên kết càng ngắn và càng đắt. Giữa hai nguyên tử carbon, các giá là 3,43; 6,11 và 8,40 eV, nên giá của hai cặp chưa bằng hai lần giá của một cặp. Với những nguyên tử khác, các bậc giá lại khác (@sec:two-pairs-three-pairs).
 - *Cả hai từ một phía.* Một cặp có thể chỉ do một nguyên tử mang đến. Khi đã thành liên kết, nó không nhớ chuyện ấy (@sec:both-from-one).
 - *Quy tắc tám electron* là một số đếm thường hay đúng. Nó không đúng khi số electron lẻ, với boron có sáu, và với những nguyên tử lớn như lưu huỳnh có sáu hàng xóm. Với ozone, một hình vẽ không đủ (@sec:where-eight-fails).
 

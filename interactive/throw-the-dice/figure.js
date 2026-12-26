@@ -55,7 +55,7 @@ chbFigure("throw-the-dice", (function () {
       }
       out.push('<path class="axis" d="M' + X0 + " " + Y0 + "H" + X1 + '"/>');
       for (k = -Math.floor(end / tick); k <= end / tick + 1e-9; k++) { out.push('<path class="tick" d="M' + f2(X(k * tick)) + " " + Y0 + 'v4"/>'); text(X(k * tick), Y0 + 16, t.num(k * tick, tick % 1 ? 2 : 0), Math.abs(k * tick) < end ? "middle" : k < 0 ? "start" : "end", "", "num"); }
-      text((X0 + X1) / 2, H - 14, vi ? "sai số của kết quả, phần trăm" : "error of the result, in percent", "middle");
+      text((X0 + X1) / 2, H - 14, vi ? "sai lệch của kết quả, phần trăm" : "error of the result, in percent", "middle");
       return out.join("");
     },
   };

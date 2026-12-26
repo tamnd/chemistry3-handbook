@@ -12,3 +12,4 @@ open: true
 note: "Read in parts: the introduction with the definitions and symbols, and the rows of about 45 substances. Licence CC BY 4.0. The rows of 26 substances are in data/E2/henry-constants."
 uses:
   E2/02: "The constants of Henry's law of 26 substances at 25 degrees Celsius and how they change with the temperature, and the warning that 'a large constant' means nothing until the kind of constant is named."
+  E2/07: "The solubility of CO2 in water at 25 degrees Celsius."

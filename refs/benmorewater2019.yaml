@@ -1,0 +1,16 @@
+key: benmorewater2019
+type: article
+authors: [C. J. Benmore, L. C. Gallington, E. Soignard]
+title: Intermediate range order in supercooled water
+journal: Molecular Physics
+volume: 117
+issue: 18
+year: 2019
+pages: "2470-2476"
+doi: 10.1080/00268976.2019.1567853
+url: https://doi.org/10.6084/m9.figshare.7798250
+accessed: 2026-12-24
+open: true
+note: The address leads to the numbers on figshare (version 1, 4 March 2019, licence CC BY 4.0), which we read, with the abstract. X-rays of the Advanced Photon Source, liquid and supercooled water from 292.8 to 244.2 K. The abstract says that the first shell of the oxygen atoms stays unchanged upon supercooling and that the second peak grows strongly. The paper itself was not read.
+uses:
+  P6/11: "The measured pair distribution function and structure factor of the oxygen atoms of water at 14 temperatures (data/P6/water-oo-2019)."

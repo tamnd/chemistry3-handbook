@@ -1,0 +1,56 @@
+# I2, chapter 3. The ion [Co(en)3]3+ from the record 2200710 of the Crystallography Open Database, as in data/I2/complex-distances/extract/places.csv, with
+# the axis of the three blades toward the reader. The hydrogen atoms are left out. The mirror image is computed. An atom counts as covered when it is
+# less than 60 pm from an atom of the same kind of the left ion. The checks come from a second program in another language, over all turns and tilts.
+uses: space
+inputs:
+  - key: image
+    label: {en: "On the right: 1 the same ion, 2 its mirror image", vi: "Bên phải: 1 cùng ion đó, 2 ảnh của nó trong gương"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 60
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: atoms
+    label: {en: "Nitrogen atoms that fit, of 6", vi: "Số nguyên tử nitrogen trùng khít, trên 6"}
+    unit: ""
+    digits: 0
+  - key: blades
+    label: {en: "Blades that fit, of 3", vi: "Số cánh trùng khít, trên 3"}
+    unit: ""
+    digits: 0
+say:
+  all:
+    en: "Everything fits. The two are the same ion."
+    vi: "Tất cả đều trùng khít. Hai mô hình là cùng một ion."
+  one:
+    en: "One blade fits, and the two others lie across empty places."
+    vi: "Một cánh trùng khít, còn hai cánh kia nằm ngang qua chỗ trống."
+  wrong:
+    en: "All six nitrogen atoms fit, and no blade does. The blades go to the wrong side."
+    vi: "Cả sáu nguyên tử nitrogen đều trùng khít mà không cánh nào trùng. Các cánh đi về phía ngược lại."
+  none:
+    en: "Not yet. Turn the ion on the right until green rings appear."
+    vi: "Chưa trùng khít. Hãy xoay ion bên phải cho đến khi hiện các vòng xanh lục."
+checks:
+  - in: {image: 1, turn: 0, tilt: 0}
+    out: {atoms: 6, blades: 3, say: all}
+  - in: {image: 2, turn: 0, tilt: 0}
+    out: {atoms: 6, blades: 0, say: wrong}
+  - in: {image: 2, turn: 180, tilt: 65}
+    out: {atoms: 6, blades: 1, say: one}
+  - in: {image: 2, turn: -90, tilt: 0}
+    out: {atoms: 2, blades: 0, say: none}
+  - in: {image: 2, turn: -90, tilt: 45}
+    out: {atoms: 0, blades: 0, say: none}

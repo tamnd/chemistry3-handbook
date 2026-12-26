@@ -1,0 +1,14 @@
+key: barkjohn2021
+type: article
+authors: ["Karoline K. Barkjohn", "Brett Gantt", "Andrea L. Clements"]
+title: "Development and application of a United States-wide correction for PM2.5 data collected with the PurpleAir sensor"
+journal: "Atmospheric Measurement Techniques"
+volume: 14
+number: 6
+year: 2021
+pages: "4617-4637"
+doi: 10.5194/amt-14-4617-2021
+open: true
+note: "CC BY 4.0. Raw sensors read about 40 percent too much; the correction with humidity takes the error from 8 to 3 µg/m³. The data, https://doi.org/10.23719/1522388, are in the public domain; a part is in data/E2/cheap-sensor."
+uses:
+  E2/13: "What a cheap sensor of fine particles says beside a public station, and how it is corrected."

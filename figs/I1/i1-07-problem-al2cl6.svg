@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.39pt" height="169.27pt" viewBox="0 0 331.39 169.27">
 <!-- figure i1-07-problem-al2cl6 from figs/I1/i1-07-problems.py, function aluminium; fig:bor-problem-al2cl6 -->
-<metadata id="m3-figure">{"name": "i1-07-problem-al2cl6", "source": "figs/I1/i1-07-problems.py", "function": "aluminium", "labels": ["fig:bor-problem-al2cl6"], "sha256": "d292a4dc153b845a13a038024bdc76ff5af04834248ec518c8b6dd49b8043eab", "kind": "molecule-3d", "alt": "Two views of a molecule of two aluminium and six chlorine atoms. From the front: two aluminium atoms side by side, one chlorine atom over and one under the middle, each joined to both, and two chlorine atoms at each end. Along the line of the aluminium atoms: one aluminium atom, with chlorine above, below, left and right in a cross."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-problem-al2cl6", "source": "figs/I1/i1-07-problems.py", "function": "aluminium", "labels": ["fig:bor-problem-al2cl6"], "sha256": "2306dc1980b9f9a83ba819be020f6fb158a55969686aa821d6da2f7213b3850e", "kind": "molecule-3d", "alt": "Two views of a molecule of two aluminium and six chlorine atoms. From the front: two aluminium atoms side by side, one chlorine atom over and one under the middle, each joined to both, and two chlorine atoms at each end. Along the line of the aluminium atoms: one aluminium atom, with chlorine above, below, left and right in a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

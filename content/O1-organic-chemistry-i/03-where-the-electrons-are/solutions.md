@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:whe-holders
 1. A: ethanethiol, by the atom, for sulfur is larger and holds the pair in more room. B: 2,2,2-trifluoroethanol, by the pull of three fluorine atoms. C: 4-methylphenol, by the sharing, for its O-H is on the ring; in the other molecule two carbon atoms stand between. D: ethyne, by the orbital with half an s. E: methanol, by the atom, for its first proton leaves from oxygen and that of methylamine from nitrogen.
-2. The orbital and the pull. The pair of the cyanide ion is in an orbital with half an s, as in ethyne. And the nitrogen atom next to it pulls at the electrons of three bonds. The two together bring the value from about 60 to 9.31.
+2. The orbital and the pull. The pair of the cyanide ion is in an orbital with half an s, as in ethyne. And the nitrogen atom next to it pulls at the electrons of three bonds. The two together bring the value from about 56 to 9.21.
 3. The difference is $9.99 - 6.62 = 3.37$, so the factor is $10^{3.37}$, about 2300.
 4. Turn it round. A weak acid has a strong base. Ethoxide holds a proton well, and it takes protons from many other molecules.
 5. No. The difference is a factor of 1.3. The four holders explain differences of whole units. For small ones many little reasons count at once, and the water is one of them.
@@ -38,7 +38,7 @@ title: Solutions
 
 ::: answer chk:whe-direction
 1. The old acid is phenol and the new one is the ammonium ion. So $K = 10^{9.25 - 9.99} = 10^{-0.74} = 0.182$. The balance leans to the side of phenol and ammonia. From equal amounts about 30 percent of the protons go over, for $\sqrt{0.182} = 0.43$ and $0.43/1.43 = 0.30$.
-2. The amide ion and the methanide ion. Their acids have 35 and about 60, and both numbers are higher than 19.3. Ethoxide is 3.4 units short, so it makes a little of the ion and no more.
+2. The amide ion and the methanide ion. Their acids have 35 and about 56, and both numbers are higher than 19.3. Ethoxide is 3.4 units short, so it makes a little of the ion and no more.
 3. Neither. Both acids stand above $\ce{H3O+}$ on the ladder, and in a solution as thin as this one both give practically all their protons to water. Each litre has 0.1 mol of $\ce{H3O+}$, and the pH is about 1 in both.
 4. Both. The friend counts water as a dissolved acid with 55.3 mol/L, so the constant has the concentration of water in it. Yours leaves water out. $10^{-9.3}$ divided by 55 is $10^{-11}$. Only a mixture of the two ways is wrong.
 5. No. She gets one ion for about a hundred molecules at each moment. If the next step uses it up, the balance makes a new one, and in the end all of the substance can go that way. What the step needs is time.
@@ -78,7 +78,7 @@ title: Solutions
 1. Methanoic acid, 10, 5.8 kJ/mol
 2. Phenol, 1.9, 1.6 kJ/mol
 3. Trifluoroethanoic acid, 17,000, 24.2 kJ/mol
-4. Hydrogen cyanide, 49,000, 26.8 kJ/mol
+4. Hydrogen cyanide, 62,000, 27.4 kJ/mol
 5. Ethyne, $10^{19}$, 108 kJ/mol. This factor is the least certain one.
 :::
 
@@ -88,7 +88,7 @@ The factor is ten to the power of the difference, and the energy is 5.71 kJ/mol 
 1. $4.76 - 3.74 = 1.02$, so $10^{1.02} = 10.5$ and $5.71 \times 1.02 = 5.8$.
 2. $10.27 - 9.99 = 0.28$, so $10^{0.28} = 1.9$ and 1.6.
 3. $4.76 - 0.52 = 4.24$, so $10^{4.24} = 1.7 \times 10^4$ and 24.2.
-4. $14.00 - 9.31 = 4.69$, so $10^{4.69} = 4.9 \times 10^4$ and 26.8.
+4. $14.00 - 9.21 = 4.79$, so $10^{4.79} = 6.2 \times 10^4$ and 27.4.
 5. $44 - 25 = 19$, so $10^{19}$ and 108.
 
 The two values of the last pair were not measured in water. If one of them is wrong by one unit, the factor is wrong by ten. The *order* is safe.
@@ -223,7 +223,7 @@ For @exr:whe-medicine. The medicine, the ion after the first step with its hydro
 ::::
 
 ::: answer exr:whe-strange-molecule
-1. $\mathrm{H_b}$, $\mathrm{H_c}$, $\mathrm{H_a}$, $\mathrm{H_d}$: propanoic acid 4.88, phenol 9.99, ethyne 25, methane about 60
+1. $\mathrm{H_b}$, $\mathrm{H_c}$, $\mathrm{H_a}$, $\mathrm{H_d}$: propanoic acid 4.88, phenol 9.99, ethyne 25, methane about 56
 2. The charge is −1, then −2, then −3.
 3. The first, for carbon dioxide leaves as a gas.
 4. $2 \times 10^{-4}$
@@ -277,17 +277,17 @@ The share of ions is $10^{\mathrm{pH} - \mathrm{p}K_\mathrm{a}}$. One mole is $6
 :::
 
 ::: answer exr:whe-sixty
-1. $8 \times 10^{-9}$ ions, so none
+1. $8 \times 10^{-5}$ ions, so none
 2. It cannot be true.
 3. Climb a ladder in liquids without water, one short step after another. Each step adds its error.
-4. For example, "methane is a weaker acid than ammonia" stays right, and "46 powers of ten lie between methane and water" would change.
+4. For example, "methane is a weaker acid than ammonia" stays right, and "42 powers of ten lie between methane and water" would change.
 :::
 
 ::: solution exr:whe-sixty
-1. The sea has $1.3 \times 10^{21} \times 6.0 \times 10^{23} = 8 \times 10^{44}$ molecules of methane. The share of ions is $10^{7 - 60} = 10^{-53}$. The product is $8 \times 10^{-9}$. You would need about a hundred million such seas to find one ion at a given moment.
+1. The sea has $1.3 \times 10^{21} \times 6.0 \times 10^{23} = 8 \times 10^{44}$ molecules of methane. The share of ions is $10^{7 - 56} = 10^{-49}$. The product is $8 \times 10^{-5}$. You would need more than ten thousand such seas to find one ion at a given moment.
 2. Nobody can measure a thing that is not there. The number was never measured in water. It is a value that one would *expect* for water, reckoned from other data.
 3. Take a base from the acid with 35 and give it the acid with 40 in a liquid that has no proton to give at this price. If you can see how the proton is shared between the two, you have the difference of the two numbers. Then compare 40 with 45, and so on up to methane. Each comparison works only if the two are close, for otherwise one side is too small to see. The errors add up along the way. And the ladder belongs to its own liquid. The step to water at its foot is one more source of error. One can also go through the gas, with energies of bonds and of ions.
-4. Ammonia has 35, and 55 or 65 are both much higher. So the order of the three acids in @sec:whe-orbital stays. All sentences with a count of powers of ten, such as "67 powers of ten between methane and hydrogen chloride", would change by five.
+4. Ammonia has 35, and 51 or 61 are both much higher. So the order of the three acids in @sec:whe-orbital stays. All sentences with a count of powers of ten, such as "63 powers of ten between methane and hydrogen chloride", would change by five.
 :::
 
 ::: hint exr:whe-two-corners

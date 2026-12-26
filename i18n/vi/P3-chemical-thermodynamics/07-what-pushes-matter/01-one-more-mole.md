@@ -1,7 +1,7 @@
 ---
 title: Thêm một mol nữa
 source: content/P3-chemical-thermodynamics/07-what-pushes-matter/01-one-more-mole.md
-source_hash: 764446d2
+source_hash: 334aa18c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Ba số hạng của một phương trình. Trong mỗi số hạng, một đạ
 
 Nếu bạn biết hai cái giá, thì cả năng lượng Gibbs của hỗn hợp là bao nhiêu? Bạn có thể sợ một tích phân khó, vì các cái giá thay đổi trong lúc bạn trộn. Có một lối đi vòng, và lối ấy không cần phép tính nào khó hơn một độ dốc không đổi. Ý tưởng nằm ở @fig:pot-add-in-one-ratio.
 
-::: derivation der:pot-plain-sum (Năng lượng Gibbs là một tổng đơn giản) {lean="none: một độ biến thiên nhỏ với độ dốc không đổi, cộng dồn lại"}
+::: derivation der:pot-plain-sum (Năng lượng Gibbs là một tổng đơn giản)
 Ta tạo ra hỗn hợp trong tưởng tượng, và luôn theo một tỉ lệ. Một chiếc cốc rỗng có nhiệt độ $T$ và áp suất $p$. Từng giọt một được cho vào cốc, và mỗi giọt đều có thành phần của hỗn hợp cuối cùng, với các phần mol $x_\mathrm{A}$ và $x_\mathrm{B}$. Nếu tổng lượng chất tăng thêm $\mathrm{d}n$ thì $\mathrm{d}n_\mathrm{A} = x_\mathrm{A}\,\mathrm{d}n$ và $\mathrm{d}n_\mathrm{B} = x_\mathrm{B}\,\mathrm{d}n$.
 
 Trên đường đi này, các cái giá ra sao? $\mu_\mathrm{B}$ không phụ thuộc vào việc có bao nhiêu hỗn hợp. Để thấy điều đó, hãy nghĩ đến hai cốc giống nhau được đổ chung thành một. $G$ lớn gấp đôi, và mọi lượng chất cũng vậy. Độ dốc là một độ biến thiên của $G$ chia cho một độ biến thiên của $n$, nên thừa số 2 triệt tiêu. Vậy $\mu_\mathrm{B}$ phụ thuộc vào nhiệt độ, áp suất và tỉ lệ giữa các chất, ngoài ra không phụ thuộc vào gì nữa. Cả ba đều không đổi trong lúc ta rót. Theo @eq:pot-dg, với $\mathrm{d}T = 0$ và $\mathrm{d}p = 0$,
@@ -72,6 +72,10 @@ $$ \mathrm{d}G = \mu_\mathrm{A}x_\mathrm{A}\,\mathrm{d}n + \mu_\mathrm{B}x_\math
 Biểu thức trong ngoặc không đổi. Cốc rỗng có $G = 0$. Vậy tổng của tất cả các bước, từ 0 đến $n$, là biểu thức trong ngoặc nhân với $n$. Mà $n x_\mathrm{A}$ chính là $n_\mathrm{A}$, nên
 $$ G = n_\mathrm{A}\mu_\mathrm{A} + n_\mathrm{B}\mu_\mathrm{B}. $$ {#eq:pot-sum}
 $G$ là một hàm trạng thái. Nó không nhớ chiếc cốc đã được đổ đầy bằng cách nào. Vậy kết quả đúng với mọi cách tạo ra hỗn hợp, kể cả khi tất cả nước được rót vào trước.
+:::
+
+::: lean der:pot-plain-sum
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:pot-sum cho số chất bất kì, không chỉ cho hai chất. Nó cũng kiểm tra rằng với cùng một hỗn hợp, các cái giá trong cốc lớn và trong cốc nhỏ như nhau. Có hai điều được đưa vào. Khi mọi lượng chất cùng đi một bước nhỏ, @eq:pot-dg cho độ biến thiên của $G$. Và hỗn hợp nhiều gấp đôi thì năng lượng Gibbs gấp đôi, với các thừa số khác cũng thế. Với một giọt sương mù thì điều này hỏng, vì bề mặt của nó cũng được tính vào.
 :::
 
 ::: figure fig:pot-add-in-one-ratio {fig=p3-07-add-in-one-ratio width=1}

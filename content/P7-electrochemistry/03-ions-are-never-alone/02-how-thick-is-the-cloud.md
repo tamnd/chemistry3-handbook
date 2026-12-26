@@ -68,7 +68,7 @@ How thick is the cloud in table salt with 0.10, 0.010 and 0.00010 mol/kg at 25 Â
 
 *Solution.* Take $\varepsilon_\mathrm{r} = 78.4$ and $\rho = \qty{997}{kg/m^3}$. For 0.10 mol/kg the upper part under the root is $78.4 \times 8.854\times10^{-12} \times 8.314 \times 298.15 = 1.721\times10^{-6}$. The lower part is $2 \times 96485^2 \times 997 \times 0.10 = 1.856\times10^{12}$. The root of the ratio is $9.63\times10^{-10}$ m, or 0.963 nm. Ten times thinner gives $\sqrt{10} = 3.16$ times as much: 3.04 nm. A thousand times thinner than the first gives 30.4 nm.
 
-*Second way.* A1 has the short form $\qty{0.304}{nm}/\sqrt{I}$ (@eq:act-thickness). For 0.010 it gives 3.04 nm.
+*Second way.* A1 has the short form $\qty{0.304}{nm}/\sqrt{I}$ @eq:act-thickness. For 0.010 it gives 3.04 nm.
 :::
 
 A water molecule is about 0.3 nm wide. So the cloud in 0.10 mol/kg is three molecules thick, and with a thousandth of the salt it is a hundred. @fig:com-cloud-to-scale shows four of them. Watch the ion in the middle: it does not change. The cloud is no property of the ion. It is what the *water with its salt* does around any charge.

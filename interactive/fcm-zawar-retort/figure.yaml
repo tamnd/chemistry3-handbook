@@ -31,13 +31,13 @@ say:
     vi: "Kín mọi phía. Chỉ có một lối ra, và lối đó đi xuống qua tấm ngăn."
   inside:
     en: "Ore and charcoal fill the body. The vapour of the metal can go only down, into the cool room, and there it turns to metal."
-    vi: "Quặng và than củi nằm đầy thân bình. Hơi kim loại chỉ có thể đi xuống, vào phòng mát, và ở đó nó trở thành kim loại."
+    vi: "Quặng và than củi nằm đầy thân bình. Hơi kim loại chỉ có thể đi xuống, vào gian mát, và ở đó nó trở thành kim loại."
   behind:
     en: "The cut is on the other side now. Turn the vessel to look in."
     vi: "Vết cắt giờ ở phía bên kia. Hãy xoay bình để nhìn vào trong."
   under:
     en: "You look up from the cool room. The mouth of the neck is all that this room sees of the vessel."
-    vi: "Bạn đang nhìn từ phòng mát lên. Phòng này chỉ thấy miệng của cổ bình."
+    vi: "Bạn đang nhìn từ gian mát lên. Gian này chỉ thấy miệng của cổ bình."
 # By hand: 180 of 360 degrees are 50 percent, 120 of 360 are 33.3 percent.
 checks:
   - in: {open: 0, turn: 0, tilt: 10}

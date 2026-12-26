@@ -1,0 +1,16 @@
+key: koshland1958
+type: article
+authors: [Daniel E. Koshland]
+title: "Application of a Theory of Enzyme Specificity to Protein Synthesis"
+journal: Proceedings of the National Academy of Sciences
+volume: 44
+number: 2
+year: 1958
+pages: 98-104
+doi: 10.1073/pnas.44.2.98
+url: https://doi.org/10.1073/pnas.44.2.98
+accessed: 2026-12-24
+open: true
+note: "Only the title and the data of the paper were read. What the chapter says about it is from Wikipedia, \"Enzyme\"."
+uses:
+  B1/07: "The year and the place of the induced fit."

@@ -1,0 +1,35 @@
+name_on_the_page,name_today,kind,weight_of_the_molecule
+Hydrogen,hydrogen,free,2
+Oxygen,oxygen,free,32
+"Oxygen, electrised",ozone,free,128
+Sulphur below 1000°,sulfur vapour below 1000 °C,free,192
+Sulphur above 1000°,sulfur vapour above 1000 °C,free,64
+Phosphorus,phosphorus vapour,free,124
+Chlorine,chlorine,free,71
+Bromine,bromine vapour,free,160
+Iodine,iodine vapour,free,254
+Nitrogen,nitrogen,free,28
+Arsenic,arsenic vapour,free,300
+Mercury,mercury vapour,free,200
+Hydrochloric Acid,hydrogen chloride,compound,36.5
+Hydrobromic Acid,hydrogen bromide,compound,81
+Hydriodic Acid,hydrogen iodide,compound,128
+Water,water,compound,18
+Ammonia,ammonia,compound,17
+Arseniuretted Hyd.,arsenic hydride,compound,78
+Phosphuretted Hyd.,phosphorus hydride,compound,35
+Calomel,mercury(I) chloride,compound,235.5
+Corrosive Sublimate,mercury(II) chloride,compound,271
+Arsenic Trichloride,arsenic(III) chloride,compound,181.5
+Protochloride of Phosphorus,phosphorus(III) chloride,compound,138.5
+Perchloride of Iron,iron(III) chloride,compound,325
+Protoxide of Nitrogen,dinitrogen monoxide,compound,44
+Binoxide of Nitrogen,nitrogen monoxide,compound,30
+Carbonic Oxide,carbon monoxide,compound,28
+Carbonic Acid,carbon dioxide,compound,44
+Ethylene,ethene,compound,28
+Propylene,propene,compound,42
+"Acetic Acid, hydrated",acetic acid,compound,60
+"Acetic Acid, anhydrous",acetic anhydride,compound,102
+Alcohol,ethanol,compound,46
+Ether,diethyl ether,compound,74

@@ -14,3 +14,4 @@ open: false
 note: "The entry 1UBQ of the Protein Data Bank was read, and not the paper. The data of the archive are free (CC0 1.0)."
 uses:
   B1/04: "All lengths and angles of ubiquitin are computed from this entry."
+  B1/05: "The core of ubiquitin and the spread of its atoms are computed from this entry."

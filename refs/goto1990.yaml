@@ -13,3 +13,4 @@ note: Only the abstract was read, and the file of the crystal in the Crystallogr
 uses:
   F5/12: "The cell of ice and its temperature, for the first record that a program asks for."
   S14/10: The places of the oxygen atoms in ice, in data/F1/cod-1538173-ice.
+  F7/13: The cell of ice, its space group and its 24 moves.

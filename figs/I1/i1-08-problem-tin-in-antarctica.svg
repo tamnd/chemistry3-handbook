@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.19pt" height="181.57pt" viewBox="0 0 327.19 181.57">
 <!-- figure i1-08-problem-tin-in-antarctica from figs/I1/i1-08-problems.py, function hut; fig:sil-problem-hut -->
-<metadata id="m3-figure">{"name": "i1-08-problem-tin-in-antarctica", "source": "figs/I1/i1-08-problems.py", "function": "hut", "labels": ["fig:sil-problem-hut"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "graph", "alt": "The temperature in a hut over the twelve months of an invented year. The warmest month is January with minus 4 degrees Celsius. From May to September the curve lies between minus 30 and minus 40. A broken line at 13.2 degrees lies far above the whole curve."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-problem-tin-in-antarctica", "source": "figs/I1/i1-08-problems.py", "function": "hut", "labels": ["fig:sil-problem-hut"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "graph", "alt": "The temperature in a hut over the twelve months of an invented year. The warmest month is January with minus 4 degrees Celsius. From May to September the curve lies between minus 30 and minus 40. A broken line at 13.2 degrees lies far above the whole curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

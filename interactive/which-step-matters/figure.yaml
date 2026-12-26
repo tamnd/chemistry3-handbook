@@ -2,7 +2,7 @@
 # The numbers of figure.js are the results of 25 runs in Python; the Go program 08-weigh gives the same to 0.01. The still picture is figs/F5/f5-08-air.py.
 inputs:
   - key: j
-    label: {en: "Number of the step in the list", vi: "Số thứ tự của phản ứng trong danh sách"}
+    label: {en: "Number of the step in the list", vi: "Số thứ tự của giai đoạn trong danh sách"}
     min: 1
     max: 24
     step: 1
@@ -23,7 +23,7 @@ readout:
 say:
   none:
     en: "Nothing moves. This step is already so fast that it only waits for the step before it."
-    vi: "Không gì thay đổi. Phản ứng này đã nhanh đến mức chỉ còn chờ phản ứng trước nó."
+    vi: "Không gì thay đổi. Giai đoạn này đã nhanh đến mức chỉ còn chờ giai đoạn trước nó."
   little:
     en: "The three traces change by less than 2 percent for 10 percent more of the constant."
     vi: "Ba chất vết thay đổi chưa đến 2 phần trăm khi hằng số tăng 10 phần trăm."
@@ -32,7 +32,7 @@ say:
     vi: "HO thay đổi từ 2 phần trăm trở lên. Sai số của hằng số này lộ ra ngay."
   elsewhere:
     en: "HO hardly notices, but HCHO does. Which step matters depends on what you ask."
-    vi: "HO hầu như không đổi, nhưng HCHO thì có. Phản ứng nào quan trọng là tuỳ câu hỏi của bạn."
+    vi: "HO hầu như không đổi, nhưng HCHO thì có. Giai đoạn nào quan trọng là tuỳ câu hỏi của bạn."
 checks:
   - in: {j: 1}
     out: {o3: -0.2340000000, ho: 5.7237000000, hcho: -0.4287000000, say: much}

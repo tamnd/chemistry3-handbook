@@ -19,7 +19,8 @@ assert round(REST[26]) == 80 and round(100 * REST[26] / (676 * RY), 1) == 0.9
             "faster and faster.")
 def iron(c):
     page(c, WIDE, 3.6)
-    f = graph(c, (0, 700), (0, 10000), (1.5, 5.3, 10.3, 8.2), (0, 200, 400, 600), (0, 5000, 10000), "", "energy in eV")
+    f = graph(c, (0, 700), (0, 10000), (1.5, 5.3, 10.3, 8.2), (0, 200, 400, 600), (), "", "energy in eV")
+    f.axes("", "", xticks=(), yticks=(0, 5000, 10000), yticklabels=["0", "5{,}000", "10{,}000"], grid=True)
     c.segment(f(0, 0), f(700, 700 * RY), color=GREY, width=1.3)
     c.points([f(z * z, e) for z, e in LAST.items()], color="ink", r=2.6)
     c.text(f(676, LAST[26]), "iron", pos="above left", gap=4, size="footnotesize")

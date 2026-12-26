@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="204.68pt" viewBox="0 0 369.82 204.68">
 <!-- figure f5-07-summary-spectra from figs/F5/f5-07-problems.py, function summary; fig:fou-summary -->
-<metadata id="m3-figure">{"name": "f5-07-summary-spectra", "source": "figs/F5/f5-07-problems.py", "function": "summary", "labels": ["fig:fou-summary"], "sha256": "58b0f71d7011b0d91be1b3898ac2d963b0b98e28cee8f99cd39740d3fd7df2ea", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. How long: a record cut at both ends; buys narrow lines, costs time. How often: a wave with dots on it; buys a longer axis, costs readings. How soft: a record that fades; buys small feet, costs width. How smooth: a noisy curve with a smooth one; buys less noise, costs lower and wider peaks."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-summary-spectra", "source": "figs/F5/f5-07-problems.py", "function": "summary", "labels": ["fig:fou-summary"], "sha256": "a2ed4d9838d8d8888bae88efdb09dd084bba7556ff72a38ceef9a851c63bc231", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. How long: a record cut at both ends; buys narrow lines, costs time. How often: a wave with dots on it; buys a longer axis, costs readings. How soft: a record that fades; buys small feet, costs width. How smooth: a noisy curve with a smooth one; buys less noise, costs lower and wider peaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

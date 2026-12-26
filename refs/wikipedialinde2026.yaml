@@ -1,0 +1,11 @@
+key: wikipedialinde2026
+type: web
+title: "Linde plc"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Linde_plc
+accessed: 2026-12-24
+open: true
+note: "Read for the first years: liquid air, the patent of 1902 for parting it, and the plant at Hoellriegelskreuth near Munich in 1903. We have not seen the patent. The year is the year of reading."
+uses:
+  T1/07: "When air was first parted by boiling it against liquid that runs down."

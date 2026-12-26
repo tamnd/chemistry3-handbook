@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="248.67pt" viewBox="0 0 372.49 248.67">
 <!-- figure a2-05-how-light-is-lost from figs/A2/a2-05-how-light-is-lost.py, function lost; fig:ifr-how-light-is-lost -->
-<metadata id="m3-figure">{"name": "a2-05-how-light-is-lost", "source": "figs/A2/a2-05-how-light-is-lost.py", "function": "lost", "labels": ["fig:ifr-how-light-is-lost"], "sha256": "3f1e7529349b583b9cb1bfe6d55db4cbc28fa1c3d5ab1c385ee6dded23ca6926", "kind": "graph", "alt": "Three waves come from the left to a grey layer. The upper and the lower one leave it as they came, the middle one leaves it nearly flat. Below, a curve at 100 per cent with one deep valley at the note of the middle wave."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-how-light-is-lost", "source": "figs/A2/a2-05-how-light-is-lost.py", "function": "lost", "labels": ["fig:ifr-how-light-is-lost"], "sha256": "6538980892ab4452851bf018ae856dd01b16df5f1b5a602b2fba5dcb6819c946", "kind": "graph", "alt": "Three waves come from the left to a grey layer. The upper and the lower one leave it as they came, the middle one leaves it nearly flat. Below, a curve at 100 per cent with one deep valley at the note of the middle wave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,57 @@
+# F7, chapter 8. Ammonia from above under each of its six moves, with rings at the atoms that stay. The still picture is figs/F7/f7-08-who-stays-in-ammonia.py.
+# The checks: the atoms that a matrix of the move leaves in their places, and the trace of the matrix.
+uses: space
+inputs:
+  - key: move
+    label: {en: "Move (1 is E, 2 and 3 are turns, 4 to 6 are mirrors)", vi: "Phép (1 là E, 2 và 3 là phép quay, 4 đến 6 là gương)"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: go
+    label: {en: "How much of the move is done, percent", vi: "Đã làm bao nhiêu của phép, phần trăm"}
+    min: 0
+    max: 100
+    step: 10
+    start: 100
+readout:
+  - key: stay
+    label: {en: "Atoms that stay", vi: "Số nguyên tử ở lại"}
+    digits: 0
+  - key: times
+    label: {en: "Number of the move", vi: "Số của phép"}
+    digits: 0
+  - key: all
+    label: {en: "Product", vi: "Tích"}
+    digits: 0
+say:
+  same:
+    en: "The move E does nothing. All four atoms stay, and the product is 12."
+    vi: "Phép E không làm gì. Cả bốn nguyên tử ở lại, và tích là 12."
+  turned:
+    en: "Each hydrogen atom goes to the place of the next one. Only the nitrogen atom stays, and the number of the move is 0."
+    vi: "Mỗi nguyên tử hydrogen đi tới chỗ của nguyên tử kế tiếp. Chỉ nguyên tử nitrogen ở lại, và số của phép là 0."
+  mirror:
+    en: "Two hydrogen atoms change places. The nitrogen atom and the hydrogen atom on the mirror stay. All three mirrors give the same numbers: they are one class."
+    vi: "Hai nguyên tử hydrogen đổi chỗ. Nguyên tử nitrogen và nguyên tử hydrogen nằm trên gương ở lại. Cả ba gương cho cùng các số: chúng là một lớp."
+checks:
+  - in: {move: 1, go: 100}
+    out: {stay: 4, times: 3, all: 12, say: same}
+  - in: {move: 2, go: 0}
+    out: {stay: 1, times: 0, all: 0, say: turned}
+  - in: {move: 2, go: 100}
+    out: {stay: 1, times: 0, all: 0, say: turned}
+  - in: {move: 3, go: 100}
+    out: {stay: 1, times: 0, all: 0, say: turned}
+  - in: {move: 4, go: 50}
+    out: {stay: 2, times: 1, all: 2, say: mirror}
+  - in: {move: 5, go: 0}
+    out: {stay: 2, times: 1, all: 2, say: mirror}
+  - in: {move: 5, go: 100}
+    out: {stay: 2, times: 1, all: 2, say: mirror}
+  - in: {move: 6, go: 100}
+    out: {stay: 2, times: 1, all: 2, say: mirror}
+  - in: {move: 5, go: 30}
+    out: {stay: 2, times: 1, all: 2, say: mirror}
+  - in: {move: 6, go: 30}
+    out: {stay: 2, times: 1, all: 2, say: mirror}

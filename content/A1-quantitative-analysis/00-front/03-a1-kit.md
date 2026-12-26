@@ -2,7 +2,7 @@
 title: The kit and the rules
 ---
 
-**No child under six years and no animal is in the room during a home lab.** A small child can choke on a bean, a coin or the cap of a syringe, and a cup from a lab looks like a drink. This rule holds also for a brother or a sister who only looks on.
+**No child under six years and no animal is in the room during a home lab.** A small child can choke on a bean, a coin, a die or the cap of a syringe, and a cup from a lab looks like a drink. This rule holds also for a brother or a sister who only looks on.
 
 ## What to buy, and what is there {#sec:a1-what-to-buy}
 
@@ -54,7 +54,7 @@ Each lab page says what to do with its things. In short:
 
 - **Into the sink, while the water runs:** the coloured waters, the tea, the salt, and the cups of Chapter 5, one after another.
 - **Into the bin:** the beans, the sand, the three powders of Chapter 3, paper, gloves. Sand blocks a pipe, and salt harms the plants in a garden.
-- **Into a box with the word "lab" on it, out of the reach of small children:** the scale, the syringe, the food colour and the closed packets.
+- **Into a box with the word "lab" on it, out of the reach of small children:** the scale, the syringe, the die, the food colour and the closed packets.
 - **An old button battery** goes to a place that collects them, never into the bin. Put tape over both sides, and keep it where no child can reach it until then.
 
 ## The pages that are only for reading {#sec:a1-supervised-pages}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.51pt" height="190.87pt" viewBox="0 0 297.51 190.87">
 <!-- figure p4-05-problem-shelf-life from figs/P4/p4-05-problem-shelf-life.py, function shelf; fig:war-problem-shelf-life -->
-<metadata id="m3-figure">{"name": "p4-05-problem-shelf-life", "source": "figs/P4/p4-05-problem-shelf-life.py", "function": "shelf", "labels": ["fig:war-problem-shelf-life"], "sha256": "a4f619c4db8566ecceff85f9c478fadd4ab5a6ea2bb32ca5198d934bd6a5be2f", "kind": "graph", "sidecar": "81b994f76c2b19c73e16fa996050d9e55d42c0c4cb5ea288a2123aaf0b8f70c7", "alt": "The time to the same loss, on a logarithmic axis from 50 to 2000 days, against the temperature from 45 down to 15 degrees. One dot at 40 degrees and 90 days. Three lines fan out from it to 20 degrees, for 75, 85 and 95 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-problem-shelf-life", "source": "figs/P4/p4-05-problem-shelf-life.py", "function": "shelf", "labels": ["fig:war-problem-shelf-life"], "sha256": "a4f619c4db8566ecceff85f9c478fadd4ab5a6ea2bb32ca5198d934bd6a5be2f", "kind": "graph", "sidecar": "d90bb666136aa763b226a15e543df7f5bad1b67c90c6d9d1af2c0697b549d821", "alt": "The time to the same loss, on a logarithmic axis from 50 to 2000 days, against the temperature from 45 down to 15 degrees. One dot at 40 degrees and 90 days. Three lines fan out from it to 20 degrees, for 75, 85 and 95 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

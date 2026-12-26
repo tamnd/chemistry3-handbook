@@ -1,0 +1,16 @@
+key: jackson2017
+type: article
+authors: [Paul A. Jackson, John C. Widen, Daniel A. Harki, Kay M. Brummond]
+title: "Covalent modifiers: a chemical perspective on the reactivity of α,β-unsaturated carbonyls with thiols via hetero-Michael addition reactions"
+journal: "Journal of Medicinal Chemistry"
+volume: 60
+number: 3
+year: 2017
+pages: "839-885"
+doi: 10.1021/acs.jmedchem.6b00788
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5308545/
+accessed: 2026-12-24
+open: true
+note: "Rate constants of enals with glutathione at pH 7.4, equilibrium constants of benzenethiol with three ring enones, the order of the carbonyl groups, and medicines that hold on to a cysteine. We read the parts that we use."
+uses:
+  O2/08: "Sections 8.1 and 8.2, the first wrong idea and the notes."

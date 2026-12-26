@@ -1,0 +1,14 @@
+key: masselot2022
+type: article
+authors: ["Pierre Masselot", "Francesco Sera", "Rochelle Schneider", "Haidong Kan", "Éric Lavigne", "and others"]
+title: "Differential Mortality Risks Associated With PM2.5 Components: A Multi-Country, Multi-City Study"
+journal: "Epidemiology"
+volume: 33
+number: 2
+year: 2022
+pages: "167-175"
+doi: 10.1097/EDE.0000000000001455
+open: true
+note: "Daily deaths in 210 places of 16 countries. More ammonium in the dust went with a larger risk, more nitrate with a smaller one."
+uses:
+  E2/05: "One side of the quarrel which part of the dust does the harm."

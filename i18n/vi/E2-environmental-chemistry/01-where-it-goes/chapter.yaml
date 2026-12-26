@@ -1,0 +1,10 @@
+title: Nó đi về đâu?
+budget: 36
+concepts: [box-model, residence-time, mixing-ratio]
+figures: [e2-01-opening-a-drop-arrives, e2-01-look-here-first, e2-01-four-boxes, e2-01-check-which-box, e2-01-one-in-a-million, e2-01-ppb-to-tonnes, e2-01-three-views-a-box, e2-01-tap-and-drain, e2-01-water-in-the-air, e2-01-five-residence-times, e2-01-check-stay, e2-01-methane-account, e2-01-the-same-door, e2-01-loss-is-a-share, e2-01-too-full-too-empty, e2-01-check-crossing, e2-01-tap-turned-down, e2-01-box-with-a-tap, e2-01-what-is-left, e2-01-three-stops, e2-01-source-steady-store-grows, e2-01-mercury-chimney-to-tuna, e2-01-two-tubs, e2-01-the-gap-in-a-budget, e2-01-lab-wash-out, e2-01-error-store-follows-flow, e2-01-summary-store-and-flow, e2-01-problem-lake]
+data: [methane-budget, greenhouse-index]
+sources: [friedlingstein2026, geyman2025, noaaaggi2026, noaach42026, poisoncontrolbattery2026, saunois2025, sterman2007, streets2017, sweeney2000, textor2006, turner2017, vanderent2017, wmo2022]
+source: content/E2-environmental-chemistry/01-where-it-goes/chapter.yaml
+source_hash: 02d12e0e
+translator: agent:vi-2026-12
+reviewed_by: ""

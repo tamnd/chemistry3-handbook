@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="170.72pt" viewBox="0 0 348.56 170.72">
 <!-- figure i1-11-hole-filled from figs/I1/i1-11-neighbours.py, function hole_filled; fig:hal-hole-filled -->
-<metadata id="m3-figure">{"name": "i1-11-hole-filled", "source": "figs/I1/i1-11-neighbours.py", "function": "hole_filled", "labels": ["fig:hal-hole-filled"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "molecule-3d", "alt": "Three ions side by side: perchlorate, perbromate and periodate. In each, four equal oxygen atoms stand round the middle atom at the corners of a tetrahedron. The one in the middle is new since 1968."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-hole-filled", "source": "figs/I1/i1-11-neighbours.py", "function": "hole_filled", "labels": ["fig:hal-hole-filled"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "molecule-3d", "alt": "Three ions side by side: perchlorate, perbromate and periodate. In each, four equal oxygen atoms stand round the middle atom at the corners of a tetrahedron. The one in the middle is new since 1968."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

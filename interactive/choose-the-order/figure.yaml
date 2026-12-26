@@ -1,0 +1,76 @@
+# B1, chapter 13. Four sieves in an order that the reader chooses. Six proteins, invented for the page. A sieve keeps 88 % of a protein that is like T in
+# its property and 2 % of one that is not. Volumes, salt and days follow the rules of the page. The still picture is figs/B1/b1-13-sieves.py, soup-after-each-sieve.
+inputs:
+  - key: first
+    label: {en: "First sieve", vi: "Sàng thứ nhất"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Second sieve", vi: "Sàng thứ hai"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: third
+    label: {en: "Third sieve", vi: "Sàng thứ ba"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: step
+    label: {en: "Sieves done", vi: "Số sàng đã qua"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: all
+    label: {en: "All protein that is left", vi: "Tổng lượng protein còn lại"}
+    unit: "mg"
+    digits: 1
+  - key: share
+    label: {en: "T in it", vi: "Phần của T"}
+    unit: "%"
+    digits: 1
+  - key: days
+    label: {en: "Days of work", vi: "Số ngày làm việc"}
+    unit: ""
+    digits: 0
+say:
+  soup:
+    en: "The soup, invented for this page. Only 0.6 percent of the protein is T."
+    vi: "Nồi súp do chúng tôi nghĩ ra cho trang này. Chỉ 0,6 phần trăm protein là T."
+  going:
+    en: "Less than half of the protein is T. Go on."
+    vi: "T chưa được một nửa lượng protein. Hãy tiếp tục."
+  half:
+    en: "At least half of the protein is T now."
+    vi: "Bây giờ T đã chiếm ít nhất một nửa lượng protein."
+  done:
+    en: "Each order of the four sieves ends with the same 20 mg. The days are not the same. Invented rules, no real protein."
+    vi: "Thứ tự nào của bốn sàng cũng cho 20 mg như nhau ở cuối. Số ngày thì khác. Các quy tắc là nghĩ ra, không phải protein thật."
+  twice:
+    en: "You have used one sieve twice. Choose three different numbers. The figure stops before the second use."
+    vi: "Bạn đã dùng một sàng hai lần. Hãy chọn ba số khác nhau. Hình dừng lại trước lần dùng thứ hai."
+# By another way: Python with its own model of the page.
+checks:
+  - in: {first: 1, second: 2, third: 3, step: 0}
+    out: {all: 5000, share: 0.6, days: 0, say: soup}
+  - in: {first: 1, second: 2, third: 3, step: 2}
+    out: {all: 742.46, share: 3.12905745764, days: 2, say: going}
+  - in: {first: 1, second: 2, third: 3, step: 3}
+    out: {all: 34.82872, share: 58.6991425467, days: 3, say: half}
+  - in: {first: 1, second: 2, third: 3, step: 4}
+    out: {all: 19.9798384, share: 90.0450766409, days: 4, say: done}
+  - in: {first: 4, second: 1, third: 2, step: 1}
+    out: {all: 2000.6, share: 1.31960411876, days: 100, say: going}
+  - in: {first: 4, second: 1, third: 2, step: 4}
+    out: {all: 19.9798384, share: 90.0450766409, days: 103, say: done}
+  - in: {first: 3, second: 4, third: 2, step: 2}
+    out: {all: 62.716, share: 37.0431787742, days: 2, say: going}
+  - in: {first: 2, second: 2, third: 1, step: 4}
+    out: {all: 1914.6, share: 1.37887809464, days: 2, say: twice}
+  - in: {first: 1, second: 3, third: 1, step: 4}
+    out: {all: 55.836, share: 41.6075650118, days: 2, say: twice}

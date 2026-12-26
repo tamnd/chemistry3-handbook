@@ -1,0 +1,11 @@
+key: meyer1864
+type: book
+authors: [Lothar Meyer]
+title: "Die modernen Theorien der Chemie und ihre Bedeutung für die chemische Statik"
+publisher: Maruschke and Berendt, Breslau
+year: 1864
+url: https://archive.org/details/b22371333
+open: true
+note: "In German. Read in the scanned text: sections 31, 70 and 71, with the vapours that fall apart in the heat (pages 105 to 107). The pages were not seen as pictures."
+uses:
+  F6/07: "The vapours of the salts of ammonia, and who explained them."

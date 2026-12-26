@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-zeros-at-the-end from figs/F5/f5-07-window.py, function zeros; fig:fou-zeros -->
-<metadata id="m3-figure">{"name": "f5-07-zeros-at-the-end", "source": "figs/F5/f5-07-window.py", "function": "zeros", "labels": ["fig:fou-zeros"], "sha256": "248b1354396f0ccf94b708f0a0192333f372b7d6dc65aac368610dab2c97cd01", "kind": "graph", "alt": "Two pictures of one hill, made of two lines that stand too close. Left, few dots joined by straight lines, a pointed roof. Right, eight times as many dots on a round curve. Both show one hill of the same width."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-zeros-at-the-end", "source": "figs/F5/f5-07-window.py", "function": "zeros", "labels": ["fig:fou-zeros"], "sha256": "b781279505b59e1d163e2917a919d0c43955a127982f5cc663e9aaf27040cab4", "kind": "graph", "alt": "Two pictures of one hill, made of two lines that stand too close. Left, few dots joined by straight lines, a pointed roof. Right, eight times as many dots on a round curve. Both show one hill of the same width."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

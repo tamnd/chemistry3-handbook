@@ -9,6 +9,14 @@ chbFigure("gas-surface", (function () {
   function at(t, v, z) { return [(t - 300) / 100, 1.5 * z / TOP - 0.75, -(v - 20) / 10]; }
   function mix(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + part + "%, var(--ink, #1a1a1a))"; }
 
+  // How much smaller the picture must be so that every number at the edge stays inside. pts has [x, y, z, half width, half height] with the last two on the page; room has the free way left, right, up and down.
+  function fit(pts, o, room) {
+    return pts.reduce(function (s, a) {
+      var p = S.place(a, o, true), x = p.x - o.cx, y = p.y - o.cy;
+      return Math.min(s, (room[0] - a[3]) / Math.max(-x, 1), (room[1] - a[3]) / Math.max(x, 1), (room[2] - a[4]) / Math.max(-y, 1), (room[3] - a[4]) / Math.max(y, 1));
+    }, 1);
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -19,6 +27,7 @@ chbFigure("gas-surface", (function () {
     },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 6, scale: 86 }, all = [], vi = t.lang === "vi", i, j;
+      o.scale *= fit([at(200, 33, 0), at(300, 33, 0), at(400, 33, 0), at(180, 10, 0), at(180, 20, 0), at(180, 30, 0), at(400, 30, TOP)].map(function (q) { return q.concat(18, 14); }), o, [210, 210, 166, 160]);
       function place(a, b, z) { return S.place(at(a, b, z), o, true); }
       function pts(q) { return q.map(function (r) { return t.f2(r.x) + "," + t.f2(r.y); }).join(" "); }
       function flat(a, b, look) { return '<line x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '" ' + look + "/>"; }

@@ -14,7 +14,7 @@ A **polysaccharide** is a long chain of linked monosaccharides, with or without 
 **What does a chain of 1000 glucose units weigh?** *Glucose has 180.16 g/mol and water 18.02 g/mol.*
 
 *Count the water.* For each link one molecule of water has left. A chain of 1000 units without branches has 999 links. So the molar mass is
-$$ 1000 \times 180.156 - 999 \times 18.015 = 162{,}159 \text{ g/mol,} $$
+$$ 1000 \times \qty{180.156}{} - 999 \times \qty{18.015}{} = 162\,159 \text{ g/mol,} $$
 or about 162,200 g/mol.
 
 *A shorter way.* One unit in the chain has $180.156 - 18.015 = 162.141$ g/mol. For $n$ units take $n \times 162.141$ and add one water, 18.0, for the two ends. For a long chain the last step makes no difference.

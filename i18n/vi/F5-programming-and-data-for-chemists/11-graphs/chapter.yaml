@@ -1,0 +1,51 @@
+title: Đồ thị
+budget: 50   # the pages of the built draft of 24 December 2026; the plan counted 42
+concepts: [adjacency-list, ring-count]
+figures:
+  - f5-11-opening-line-and-rings
+  - f5-11-three-views-caffeine
+  - f5-11-drawing-graph-table
+  - f5-11-two-lists-side-by-side
+  - f5-11-neighbours-of-each
+  - f5-11-bond-written-twice
+  - f5-11-check-table
+  - f5-11-branch-on-the-pile
+  - f5-11-digit-waits
+  - f5-11-six-signs
+  - f5-11-read-the-line
+  - f5-11-signs-it-refuses
+  - f5-11-check-line
+  - f5-11-usual-bonds
+  - f5-11-add-the-hydrogens
+  - f5-11-flat-lines-small-letters
+  - f5-11-check-hydrogens
+  - f5-11-walk-over-all-atoms
+  - f5-11-take-bonds-away
+  - f5-11-one-subtraction
+  - f5-11-two-pieces
+  - f5-11-ring-or-chain-bond
+  - f5-11-three-rings-in-the-eye
+  - f5-11-cage-counts-three
+  - f5-11-turn-cholesterol
+  - f5-11-error-program-sees-shape
+  - f5-11-check-rings
+  - f5-11-four-lines-one-molecule
+  - f5-11-work-grows
+  - f5-11-numbers-that-spread
+  - f5-11-same-numbers-other-molecule
+  - f5-11-same-formula-other-graph
+  - f5-11-error-one-line-one-molecule
+  - f5-11-check-same
+  - f5-11-lab-line-to-model
+  - f5-11-lab-string-and-rings
+  - f5-11-problem-broken-line
+  - f5-11-problem-sugar
+  - f5-11-answer-sugar
+  - f5-11-summary-graphs
+sims: []
+data: []
+sources: [bento2020, morgan1965, opensmiles2016, weininger1988, wikipediacyclomaticnumber2026, wikipediagraphcanonization2026, wikipediathymol2026]
+source: content/F5-programming-and-data-for-chemists/11-graphs/chapter.yaml
+source_hash: d06a1244
+translator: agent:vi-2026-12
+reviewed_by: ""

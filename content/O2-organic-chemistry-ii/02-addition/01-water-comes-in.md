@@ -71,7 +71,7 @@ Three constants, 2,000 and 1.2 and 0.0020: in each step a hydrogen atom is repla
 **The same three as heights.** *How far below or above the C=O form does each hydrate lie at 25 °C?*
 
 *Solution.* With $\Delta G^\circ = -RT\ln K_\mathrm{h}$ and $RT = \qty{2.479}{kJ/mol}$ you get
-$$ -2.479 \times \ln 2{,}000 = \qty{-18.8}{kJ/mol}, \quad -2.479 \times \ln 1.2 = \qty{-0.5}{kJ/mol}, \quad -2.479 \times \ln 0.0020 = \qty{+15.4}{kJ/mol}. $$
+$$ -\qty{2.479}{} \times \ln \qty{2000}{} = \qty{-18.8}{kJ/mol}, \quad -\qty{2.479}{} \times \ln \qty{1.2}{} = \qty{-0.5}{kJ/mol}, \quad -\qty{2.479}{} \times \ln \qty{0.0020}{} = \qty{+15.4}{kJ/mol}. $$
 
 The first methyl group lifts the hydrate by 18.4 kJ/mol against the C=O form, and the second one by 15.9 kJ/mol.
 

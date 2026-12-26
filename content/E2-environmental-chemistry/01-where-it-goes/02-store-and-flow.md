@@ -44,7 +44,7 @@ Turn the question round. The [[residence-time>|residence time]] of water in the 
 A guess first: nine days are one fortieth of a year, so it must be one fortieth of a metre, 25 mm.
 
 The sum: from $\tau = m/S$ follows $m = S\tau$, and this is
-$$ m = \frac{1000\ \text{mm}}{365\ \text{d}} \times 8.9\ \text{d} = 24\ \text{mm}. $$
+$$ m = \frac{1000\ \text{mm}}{365\ \text{d}} \times \qty{8.9}{}\ \text{d} = 24\ \text{mm}. $$
 
 *What this means:* all the water in all the air is as deep as a finger is wide, and a bit more. A cloudburst of 100 mm in one day is four times as much as stood above the place. The rest was carried there by the wind.
 :::

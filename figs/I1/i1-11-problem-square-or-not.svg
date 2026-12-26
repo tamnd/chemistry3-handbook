@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="145.52pt" viewBox="0 0 367.27 145.52">
 <!-- figure i1-11-problem-square-or-not from figs/I1/i1-11-neighbours.py, function square_or_not; fig:hal-problem-square-or-not -->
-<metadata id="m3-figure">{"name": "i1-11-problem-square-or-not", "source": "figs/I1/i1-11-neighbours.py", "function": "square_or_not", "labels": ["fig:hal-problem-square-or-not"], "sha256": "18dd814c529d4389421ed60ec86dfe44427bcb9f571e5ab0cc4fc8aacc9a09a9", "kind": "structure", "alt": "Four outlines with a middle atom and white balls round it. A: two balls, straight. B: four balls at the corners of a square. C: two balls, bent. D: five balls, a pyramid on a square."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-problem-square-or-not", "source": "figs/I1/i1-11-neighbours.py", "function": "square_or_not", "labels": ["fig:hal-problem-square-or-not"], "sha256": "dd47c0734c4bb613c0f4ad382063fca433975c2456d9865dd33e7205bbc6d556", "kind": "structure", "alt": "Four outlines with a middle atom and white balls round it. A: two balls, straight. B: four balls at the corners of a square. C: two balls, bent. D: five balls, a pyramid on a square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

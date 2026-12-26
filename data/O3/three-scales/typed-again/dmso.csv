@@ -1,0 +1,30 @@
+acid,pKa,page
+hydrogen bromide,0.9,7
+methanesulfonic acid,1.6,7
+hydrogen chloride,1.8,7
+anilinium ion,3.8,6
+benzenethiol,10.3,7
+ammonium ion,10.5,7
+4-nitrophenol,10.8,7
+benzoic acid,11.1,7
+acetic acid,12.6,7
+hydrogen fluoride,15,7
+4-chlorophenol,16.7,7
+phenol,18.0,7
+cyclopentadiene,18.0,3
+4-methylphenol,18.9,7
+4-methoxyphenol,19.1,7
+"2,2,2-trifluoroethanol",23.5,7
+fluorene,22.6,3
+acetone,26.5,1
+methanol,29.0,7
+phenylacetylene,28.8,2
+ethanol,29.8,7
+propan-2-ol,30.3,7
+triphenylmethane,30.6,3
+acetonitrile,31.3,2
+water,31.4,7
+2-methylpropan-2-ol,32.2,7
+ammonia,41,7
+toluene,43,3
+methane,56,3

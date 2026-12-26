@@ -176,7 +176,7 @@ def viet_nam(c):
 
 
 @figure("i1-14-check-critical", size=(4.5, 2.8), kind="graph",
-        alt="An empty map with two axes. To the right the supply fails more easily, upward it is harder to replace. Place A is at the bottom left, B at the bottom right, C to the right at middle height and D at the top left.")
+        alt="An empty map with two axes. To the right the supply fails more easily, upward it is harder to replace. Place A is at the bottom left, B at the bottom right, C at a middle height and left of the middle, and D at the top left.")
 def check(c):
     page(c, 4.5, 2.8)
     f = frame(c, (0, 10), (0, 10), (1.2, 1.0, 10.6, 6.2))

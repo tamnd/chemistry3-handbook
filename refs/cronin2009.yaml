@@ -1,0 +1,13 @@
+key: cronin2009
+type: article
+authors: [Matthew A. Cronin, Cleotilde Gonzalez, John D. Sterman]
+title: "Why don't well-educated adults understand accumulation? A challenge to researchers, educators, and citizens"
+journal: Organizational Behavior and Human Decision Processes
+volume: 108
+number: 1
+year: 2009
+pages: 116-130
+doi: 10.1016/j.obhdp.2008.03.003
+note: "The manuscript on the page of one of the authors (web.mit.edu/jsterman) was read, and the printed version was not. First experiment, 173 students of two universities: 96 and 95 percent right about the flows, 44 and 31 percent right about the content."
+uses:
+  T1/10: "How many people draw the content with the shape of the inflow."

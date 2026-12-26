@@ -60,7 +60,7 @@ The sheet to copy. The order of the fields is the order of the work. The budget 
 Do not read on before you have a sentence of your own. A wrong one is fine.
 
 **The thiosulfate.** For the first run
-$$ c = \frac{6 \times \qty{0.2552}{g} \times 0.999954}{\qty{294.185}{g/mol} \times \qty{26.01}{mL}} = \qty{0.20010}{mol/L}. $$
+$$ c = \frac{6 \times \qty{0.2552}{g} \times \qty{0.999954}{}}{\qty{294.185}{g/mol} \times \qty{26.01}{mL}} = \qty{0.20010}{mol/L}. $$
 The three runs give 0.20010, 0.19992 and 0.20027 mol/L (@fig:ubg-standardisations). The mean is 0.20010, and the standard deviation is 0.09 percent. Each portion is above 250 mg, as the certificate asks.
 
 ::: figure fig:ubg-standardisations {fig=a1-13-three-standardisations width=1}
@@ -70,7 +70,7 @@ Three standardisations and their mean. The grey band is one standard deviation t
 **The iodine.** $c = 0.20010 \times 24.96/(2 \times 50.00) = 0.04994$ mol/L.
 
 **The tablets.** The first one used $22.42 - 0.06 = 22.36$ mL. So
-$$ m = \qty{22.36}{mL} \times \qty{0.04994}{mol/L} \times \frac{250.0}{100.0} \times \qty{176.12}{g/mol} = \qty{491.7}{mg}. $$
+$$ m = \qty{22.36}{mL} \times \qty{0.04994}{mol/L} \times \frac{\qty{250.0}{}}{\qty{100.0}{}} \times \qty{176.12}{g/mol} = \qty{491.7}{mg}. $$
 All five are 491.7, 500.5, 497.6, 490.8 and 499.4 mg (@fig:ubg-five-tablets). The mean is 496.0 mg. The standard deviation is 4.5 mg, or 0.90 percent, and the mean itself scatters with $0.90/\sqrt{5} = 0.40$ percent.
 
 If your last digit is another one, you have rounded on the way. Keep all digits in the calculator until the end.

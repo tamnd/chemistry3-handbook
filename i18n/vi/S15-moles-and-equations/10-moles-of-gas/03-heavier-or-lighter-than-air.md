@@ -1,7 +1,7 @@
 ---
 title: Nặng hơn hay nhẹ hơn không khí
 source: content/S15-moles-and-equations/10-moles-of-gas/03-heavier-or-lighter-than-air.md
-source_hash: 463a8177
+source_hash: 14205059
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy lấy hai khối lập phương bằng nhau, một khối chứa một ch�
 
 Nhưng không khí là một hỗn hợp. Một mol không khí nặng bao nhiêu? Trong 100 phân tử không khí khô có khoảng 78 N₂, 21 O₂ và 1 Ar. Vậy hãy lấy trung bình, và mỗi khí có mặt bao nhiêu lần thì tính bấy nhiêu lần.
 
-$$ 0.78 \times 28.02 + 0.21 \times 32.00 + 0.01 \times 39.95 = 21.86 + 6.72 + 0.40 = 28.98 $$
+$$ \qty{0.78}{} \times \qty{28.02}{} + \qty{0.21}{} \times \qty{32.00}{} + \qty{0.01}{} \times \qty{39.95}{} = \qty{21.86}{} + \qty{6.72}{} + \qty{0.40}{} = \qty{28.98}{} $$
 
 ::: figure fig:lit-mean-of-air {fig=s15-10-mean-of-air width=0.95}
 Phần của mỗi khí trong khối lượng một mol không khí. Tổng là khoảng 29,0 g. Số 28,97 đến từ những con số dài hơn, và nó tính cả carbon dioxide [@williams2024].

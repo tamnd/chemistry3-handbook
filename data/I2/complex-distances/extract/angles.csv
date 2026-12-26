@@ -1,0 +1,13 @@
+record,state,what,degrees
+2006152,no lamp,O-N-O in NO2,119.7
+2006152,no lamp,Co-N-O,120.2
+2100829,before the lamp,O-N-O in NO2,120.1
+2100829,before the lamp,Co-N-O,119.9
+2100830,after 40 minutes,O-N-O in NO2,120.1
+2100830,after 40 minutes,Co-N-O,120.0
+2100830,after 40 minutes,Co-O-N,140.1
+2100830,after 40 minutes,O-N-O in ONO,117.0
+2100831,after 150 minutes,O-N-O in NO2,117.1
+2100831,after 150 minutes,Co-N-O,121.5
+2100831,after 150 minutes,Co-O-N,142.9
+2100831,after 150 minutes,O-N-O in ONO,118.9

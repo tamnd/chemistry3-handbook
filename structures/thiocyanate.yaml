@@ -1,0 +1,11 @@
+id: thiocyanate
+name: thiocyanate ion
+formula: CNS
+charge: -1
+smiles: "[S-]C#N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1, 0]
+    - [0, 0]
+    - [1, 0]

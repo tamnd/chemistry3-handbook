@@ -1,0 +1,43 @@
+# S15, chapter 1. Grains of rice of 0.020 g on a scale with steps of 0.1 g, and what the display says about the number of grains in a
+# bag of 1 kg. The still picture is figs/S15/s15-01-weigh-a-handful.py.
+inputs:
+  - key: grains
+    label: {en: "Grains on the scale", vi: "Số hạt trên cân"}
+    min: 1
+    max: 200
+    step: 1
+    start: 1
+readout:
+  - key: shown
+    label: {en: "The scale shows", vi: "Cân hiện"}
+    unit: "g"
+    digits: 1
+  - key: low
+    label: {en: "Grains in 1 kg, at least", vi: "Số hạt trong 1 kg, ít nhất"}
+    unit: ""
+    digits: 0
+  - key: high
+    label: {en: "Grains in 1 kg, at most", vi: "Số hạt trong 1 kg, nhiều nhất"}
+    unit: ""
+    digits: 0
+say:
+  blind:
+    en: "The scale shows 0.0 g. It does not see so few grains, and the bag can have any number above {low}."
+    vi: "Cân hiện 0,0 g. Ít hạt như vậy thì cân không thấy được, và túi có thể có bất kì số hạt nào trên {low}."
+  wide:
+    en: "The scale sees the grains, but its step is large beside {shown} g. The band is wide."
+    vi: "Cân đã thấy các hạt, nhưng độ chia của cân lớn so với {shown} g. Dải số hạt còn rộng."
+  good:
+    en: "Now the step of the scale is small beside {shown} g. The band is narrow, and 50,000 is inside."
+    vi: "Bây giờ độ chia của cân nhỏ so với {shown} g. Dải số hạt hẹp, và 50 000 nằm trong dải."
+# By hand: 10 grains show 0.2 g, so 10 000/0.25 = 40 000 and 10 000/0.15 = 66 667; 100 grains show 2.0 g: 48 780 and 51 282.
+# 1 grain shows 0.0 g: at least 1000/0.05 = 20 000, and no upper end. 40 grains show 0.8 g: 40 000/0.85 = 47 059, 40 000/0.75 = 53 333.
+checks:
+  - in: {grains: 1}
+    out: {shown: 0, low: 20000, say: blind}
+  - in: {grains: 10}
+    out: {shown: 0.2, low: 40000, high: 66667, say: wide}
+  - in: {grains: 40}
+    out: {shown: 0.8, low: 47059, high: 53333, say: wide}
+  - in: {grains: 100}
+    out: {shown: 2, low: 48780, high: 51282, say: good}

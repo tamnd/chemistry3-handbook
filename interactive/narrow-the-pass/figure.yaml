@@ -2,7 +2,7 @@
 # same size would be, R ln(width/10 m). An invented pass. The still picture is figs/P4/p4-08-narrow-the-pass.py: 20 m.
 inputs:
   - key: w
-    label: {en: "Width of the pass (m)", vi: "Bề rộng của đèo (m)"}
+    label: {en: "Width of the pass (m)", vi: "Độ rộng của đèo (m)"}
     min: 1
     max: 40
     step: 1

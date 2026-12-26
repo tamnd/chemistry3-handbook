@@ -18,7 +18,7 @@ readout:
     label: {en: "Highest <var>x</var> from now on (it was 2.00)", vi: "<var>x</var> cao nhất từ nay về sau (trước là 2,00)"}
     digits: 2
   - key: period
-    label: {en: "Time for one round (it was 6.61)", vi: "Thời gian một vòng (trước là 6,61)"}
+    label: {en: "Time for one round (it was 6.61)", vi: "Thời gian một lượt (trước là 6,61)"}
     digits: 2
 say:
   larger:

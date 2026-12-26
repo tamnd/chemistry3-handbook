@@ -132,7 +132,7 @@ title: Solutions
 *(a)* Your guess stands on your paper. Do not change it.
 
 *(b)* $H_{11} = 1 + 4 \times 0.6090 = 3.436$, $H_{33} = 9 + 4 \times 0.3333 = 10.333$ and $H_{13} = -1.654$. The middle is 6.885 and half of the gap is 3.449. So
-$$ \frac{E}{E_1} = 6.885 - \sqrt{3.449^2 + 1.654^2} = 3.060. $$
+$$ \frac{E}{E_1} = \qty{6.885}{} - \sqrt{\qty{3.449}{}^2 + \qty{1.654}{}^2} = \qty{3.060}{}. $$
 State 2 is odd about the middle, and the bump is even. Its coupling to both states is zero.
 
 *(c)* The first row gives $c_3 = \frac{3.436 - 3.060}{1.654}\,c_1 = 0.227\,c_1$, and normalized (0.975, 0.222). At the middle the function is $\sqrt2\,(0.975 - 0.222) = 1.065$. At 0.29 it is $\sqrt2\,(0.975 \times 0.790 + 0.222 \times 0.397) = 1.214$. The cloud there is 1.47, and in the middle it is 1.14. So B is right: two hills with a shallow dip.

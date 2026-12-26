@@ -81,7 +81,7 @@ The needle of a scanning tunnelling microscope over a row of atoms. The tails of
 To leave a metal an electron needs some 4 to 5 eV. Take 4.5 eV for the height of the wall above its energy. Then, with @eq:box-decay,
 $$ \kappa = \sqrt{\qty{26.25}{1/(eV.nm^2)} \times \qty{4.5}{eV}} = \qty{10.87}{nm^{-1}}, \qquad \frac1\kappa = 92\ \mathrm{pm}. $$
 The needle goes up by 0.1 nm. The current goes with the square of the function, so it falls to
-$$ \mathrm{e}^{-2 \times 10.87 \times 0.1} = \qty{0.114}{} $$
+$$ \mathrm{e}^{-2 \times \qty{10.87}{} \times \qty{0.1}{}} = \qty{0.114}{} $$
 of what it was. The step of one atomic layer of a metal is about 0.2 nm high. On it the current changes by a factor of 77.
 :::
 

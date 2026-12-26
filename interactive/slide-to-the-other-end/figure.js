@@ -46,7 +46,7 @@ chbFigure("slide-to-the-other-end", (function () {
       out.push(f.curve(lg, -2, 2, "#86198F", 2.2), line("ref", f.X(v.p), f.Y(-4), f.X(v.p), f.Y(lg(v.p))), dot(f.X(v.p), f.Y(lg(v.p)), 4.4, "#86198F"));
       out.push(text("lab", 310, 40, vi ? "trong 100 phân tử HOI" : "of 100 molecules of HOI", "start"));
       out.push(box(310, 52, 130 * (1 - m.back / 100), 22, "#0F6868", 0.55), box(310 + 130 * (1 - m.back / 100), 52, 130 * m.back / 100, 22, "#BE123C", 0.55));
-      out.push(text("lab", 310, 92, (vi ? "đi tới " : "forward ") + t.num(100 - m.back, 0), "start", " " + ink("fill", "#0F6868")), text("lab", 440, 92, (vi ? "quay lại " : "back ") + t.num(m.back, 0), "end", " " + ink("fill", "#BE123C")));
+      out.push(text("lab", 310, 92, (vi ? "đi tới " : "forward ") + t.num(100 - m.back, 0), "start", " " + ink("fill", "#0F6868")), text("lab", 440, 92, (vi ? "quay về " : "back ") + t.num(m.back, 0), "end", " " + ink("fill", "#BE123C")));
       [["H₂O₂", m.op, "#1D4ED8", 134], ["I⁻", m.oi, "#B45309", 168]].forEach(function (r) {
         out.push(box(310, r[3], 44 * r[1], 14, r[2], 0.55), line("axis", 310, r[3] - 3, 310, r[3] + 17), text("num", 316 + 44 * r[1], r[3] + 11, r[0] + ": " + t.num(r[1], 2), "start"));
       });

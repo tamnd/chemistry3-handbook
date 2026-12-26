@@ -1,0 +1,21 @@
+guest,place,ring,pKa,record,constant,assessment,paper
+OCH3,across,benzoic acid,4.496,serjeant4006,pKa1,reliable,B91
+OCH3,across,aniline,5.34,perrin569,pKaH1,approximate,B66
+CH3,across,benzoic acid,4.373,serjeant3984,pKa1,reliable,B91
+CH3,across,aniline,5.08,perrin584,pKaH1,approximate,B66
+CH3,two steps,benzoic acid,4.254,serjeant3983,pKa1,reliable,B91
+CH3,two steps,aniline,4.72,perrin583,pKaH1,approximate,B65
+H,none,benzoic acid,4.204,serjeant3388,pKa1,reliable,B91
+H,none,aniline,4.603,perrin387,pKaH1,reliable,B66
+F,across,benzoic acid,4.153,serjeant3552,pKa1,reliable,F18
+F,across,aniline,4.65,perrin541,pKaH1,approximate,B66
+I,across,benzoic acid,3.997,serjeant3550,pKa1,reliable,B91
+I,across,aniline,3.78,perrin560,pKaH1,approximate,B66
+Cl,across,benzoic acid,3.988,serjeant3541,pKa1,reliable,B91
+Cl,across,aniline,3.982,perrin_supp4315,pKaH1,reliable,B58
+NO2,two steps,benzoic acid,3.462,serjeant3575,pKa1,reliable,B91
+NO2,two steps,aniline,2.466,perrin596,pKaH1,reliable,F14
+NO2,across,benzoic acid,3.426,serjeant3576,pKa1,reliable,B91
+NO2,across,aniline,1.019,perrin_supp4530,pKaH1,reliable,B58
+NH2,across,benzoic acid,4.874,perrin3010,pKa1,reliable,D31
+NH2,across,aniline,6.16,perrin399,pKaH1,approximate,W35

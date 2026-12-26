@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a2-07-summary-two-readings from figs/A2/a2-07-summary-two-readings.py, function summary; fig:shi-summary -->
-<metadata id="m3-figure">{"name": "a2-07-summary-two-readings", "source": "figs/A2/a2-07-summary-two-readings.py", "function": "summary", "labels": ["fig:shi-summary"], "sha256": "deda1dccf382dc54f5ad50b1fe0f87952db956ccfc395c7c33d9ddf35eda7301", "kind": "spectrum", "sidecar": "475ec6714cb216da5afdf7c4105ae8262f72c85ee15d6b95428a9df34ae28401", "alt": "In the middle a sheet with one filled signal at 3.7 ppm. A line leads from its place on the axis to a box on the left: place, who is next to me. A line leads from its area to a box on the right: area, how many are we."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-summary-two-readings", "source": "figs/A2/a2-07-summary-two-readings.py", "function": "summary", "labels": ["fig:shi-summary"], "sha256": "b60f725b0e23d88261835dc74563748b996ee94bd57006b5209bd738274e2837", "kind": "spectrum", "sidecar": "475ec6714cb216da5afdf7c4105ae8262f72c85ee15d6b95428a9df34ae28401", "alt": "In the middle a sheet with one filled signal at 3.7 ppm. A line leads from its place on the axis to a box on the left: place, who is next to me. A line leads from its area to a box on the right: area, how many are we."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-03-problem-soft-or-hard from figs/S1/s1-03-problem-soft-or-hard.py, function soft_or_hard; fig:fee-problem-soft-or-hard -->
-<metadata id="m3-figure">{"name": "s1-03-problem-soft-or-hard", "source": "figs/S1/s1-03-problem-soft-or-hard.py", "function": "soft_or_hard", "labels": ["fig:fee-problem-soft-or-hard"], "sha256": "918d2d1792dac4c06b251bc323be15a201078d09c8a047aa3c77af50f7d93bd0", "kind": "drawing", "alt": "Six cards in two rows: a towel, a stone and a pan of metal. Under them a shirt, a plate of pottery and a yellow sponge."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-problem-soft-or-hard", "source": "figs/S1/s1-03-problem-soft-or-hard.py", "function": "soft_or_hard", "labels": ["fig:fee-problem-soft-or-hard"], "sha256": "041d3557d86d77b459b35cefcae45a3981c276ff04c2f7d2ba15faf69914d691", "kind": "drawing", "alt": "Six cards in two rows: a towel, a stone and a pan of metal. Under them a shirt, a plate of pottery and a yellow sponge."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 1.99 L 139 1.99 L 139 112 L 2 112 Z M 2 1.99 "/>

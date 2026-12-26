@@ -1,0 +1,12 @@
+key: buckingham2017
+type: web
+authors: [David T. W. Buckingham, John J. Neumeier, V. Hugo Schmidt]
+title: "Anisotropic Dielectric Relaxation in Single Crystal H2O Ice Ih from 80-250 K"
+publisher: arXiv, 1704.03186
+year: 2017
+url: https://arxiv.org/abs/1704.03186
+accessed: 2026-12-24
+open: true
+note: "How long the molecules of very pure ice need to turn round, from an electric measurement down to 102 K, with the activation energies. From a group in Montana."
+uses:
+  P6/09: "Eight times for one turn between 145 and 102 K, the 20 hours of one measurement, and the hill of 0.256 eV."

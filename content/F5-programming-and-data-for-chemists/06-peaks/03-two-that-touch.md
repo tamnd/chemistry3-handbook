@@ -106,7 +106,7 @@ There is a way that needs no valley. It needs knowledge instead. Say you ran eac
 
 Take two bells with one width, with their tops $2\sigma$ apart. This is $R_\mathrm{s}$ = 0.5. At the top of the first one the signal is 102.7, and at the top of the second one it is 33.5. A bell has fallen to $\mathrm{e}^{-2}$ = 0.1353 of its height when you are $2\sigma$ away. So each top holds its own height and 0.1353 of the other one:
 
-$$ h_1 + 0.1353\,h_2 = 102.7, \qquad 0.1353\,h_1 + h_2 = 33.5. $$
+$$ h_1 + \qty{0.1353}{}\,h_2 = \qty{102.7}{}, \qquad \qty{0.1353}{}\,h_1 + h_2 = \qty{33.5}{}. $$
 
 Take 0.1353 times the first line away from the second. On the left there remains $(1 - 0.0183)\,h_2$, and on the right $33.5 - 13.9 = 19.6$. So $h_2$ = 20.0, and then $h_1 = 102.7 - 2.7 = 100.0$. If you had read the height at the second top and believed it, you would have had 33.5 in place of 20.
 

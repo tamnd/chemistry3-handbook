@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.06pt" height="158.94pt" viewBox="0 0 365.06 158.94">
 <!-- figure i1-04-data-heavy from figs/I1/i1-04-twice-as-heavy.py, function data_heavy; fig:hyd-data-heavy -->
-<metadata id="m3-figure">{"name": "i1-04-data-heavy", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "data_heavy", "labels": ["fig:hyd-data-heavy"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "graph", "sidecar": "d9ab7d888732b145c8f6b13fe5b46ca03e8ce8a5076defceec0c1f1bdbc08706", "alt": "Six ratios, heavy water over common water, on one line from 1.00 to 1.14. Mass 1.1117, density 1.1076, melting point 1.0140, boiling point 1.0038, heat to evaporate 1.0316, heat to warm by one degree 1.1203. A dashed line marks the ratio of the masses. Mass, density and the heat to warm lie near it, and the three others near 1."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-data-heavy", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "data_heavy", "labels": ["fig:hyd-data-heavy"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "graph", "sidecar": "83235b83ca3a530ff7783f4bcb17673d654027ac73ebeab388a974a8d8415146", "alt": "Six ratios, heavy water over common water, on one line from 1.00 to 1.14. Mass 1.1117, density 1.1076, melting point 1.0140, boiling point 1.0038, heat to evaporate 1.0316, heat to warm by one degree 1.1203. A dashed line marks the ratio of the masses. Mass, density and the heat to warm lie near it, and the three others near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

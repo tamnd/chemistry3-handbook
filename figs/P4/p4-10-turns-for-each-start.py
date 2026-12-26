@@ -22,12 +22,12 @@ def loops(c, x, y, n, colour=FORWARD):
 def turns(c):
     page(c, FULL, 2.3)
     for y, n, words in ((4.95, 3, "3 turns"), (3.1, 12, "12 turns"), (1.25, 15, "about 200 turns: the other 185 do not fit here")):
-        c.rounded_rect(0.1, y - 0.33, 1.35, y + 0.33, 0.1, color=HIDDEN, fill=tint(HIDDEN, 0.88), width=0.9)
-        c.text((0.72, y), "start", pos="center", color=HIDDEN)
-        x = loops(c, 1.85, y, n)
-        c.text((1.6, y + 0.62), words, pos="right", gap=0)
+        c.rounded_rect(0.05, y - 0.33, 1.65, y + 0.33, 0.1, color=HIDDEN, fill=tint(HIDDEN, 0.88), width=0.9)
+        c.text((0.85, y), "start", pos="center", color=HIDDEN)
+        x = loops(c, 2.15, y, n)
+        c.text((1.9, y + 0.62), words, pos="right", gap=0)
         if n < 15:
-            c.rounded_rect(x - 0.1, y - 0.33, x + 0.95, y + 0.33, 0.1, color=GREY, fill=tint(GREY, 0.88), width=0.9)
-            c.text((x + 0.42, y), "end", pos="center", color=GREY)
+            c.rounded_rect(x - 0.1, y - 0.33, x + 1.45, y + 0.33, 0.1, color=GREY, fill=tint(GREY, 0.88), width=0.9)
+            c.text((x + 0.67, y), "end", pos="center", color=GREY)
         else:
             c.arrow((x - 0.15, y), (13.3, y), color=FORWARD, width=1.4)

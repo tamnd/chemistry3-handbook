@@ -20,7 +20,7 @@ chbFigure("tpo-who-knew", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", when = WHEN[vi ? "vi" : "en"];
       function words(p, q, text, more) { out.push('<text class="lab" x="' + t.f2(p) + '" y="' + t.f2(q) + '" ' + (more || "") + ">" + text + "</text>"); }
       function mark(p, q, level, hex) {
-        if (level === 0) out.push('<line class="ax" x1="' + (p - 5) + '" y1="' + q + '" x2="' + (p + 5) + '" y2="' + q + '"/>');
+        if (level === 0) out.push('<line class="axis" x1="' + (p - 5) + '" y1="' + q + '" x2="' + (p + 5) + '" y2="' + q + '"/>');
         else if (level === 3) out.push('<rect x="' + (p - 10) + '" y="' + (q - 10) + '" width="20" height="20" ' + ink("fill", hex) + "/>");
         else out.push('<circle cx="' + p + '" cy="' + q + '" r="10" stroke-width="2.4" ' + (level === 1 ? 'fill="none" ' + ink("stroke", hex) : ink("fill", hex)) + "/>");
       }
@@ -34,14 +34,14 @@ chbFigure("tpo-who-knew", (function () {
           if (PRINT[i][k]) out.push('<line x1="' + (x(i) - 10) + '" y1="' + (ROW[k] + 15) + '" x2="' + (x(i) + 10) + '" y2="' + (ROW[k] + 15) + '" stroke-width="2.6" ' + ink("stroke", d[2]) + "/>");
         }
       });
-      out.push('<line class="ax" x1="' + (x(0) - 14) + '" y1="190" x2="' + (x(6) + 14) + '" y2="190"/>');
-      [[2, vi ? "đã có khí" : "had the gas"], [1, vi ? "đã nghe kể" : "had heard of it"], [3, vi ? "đã in: khí đi đâu khi cháy" : "said in print where it goes in a fire"]].forEach(function (e, i) {
+      out.push('<line class="axis" x1="' + (x(0) - 14) + '" y1="190" x2="' + (x(6) + 14) + '" y2="190"/>');
+      [[2, vi ? "đã có chất khí" : "had the gas"], [1, vi ? "đã nghe kể" : "had heard of it"], [3, vi ? "đã in: nó đi đâu khi cháy" : "said in print where it goes in a fire"]].forEach(function (e, i) {
         var p = [18, 150, 18][i], q = [BASE + 8, BASE + 8, BASE + 38][i];
         mark(p, q, e[0], "#6B7280");
         words(p + 17, q + 5, e[1]);
       });
       out.push('<line x1="292" y1="' + (BASE + 8) + '" x2="312" y2="' + (BASE + 8) + '" stroke-width="2.6" ' + ink("stroke", "#6B7280") + "/>");
-      words(319, BASE + 13, vi ? "báo cáo đã công bố" : "own report is out");
+      words(319, BASE + 13, vi ? "bài riêng đã công bố" : "own report is out");
       return out.join("");
     },
   };

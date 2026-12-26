@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-quantitative-analysis/09-precipitates-and-gravimetry/notes.md
-source_hash: fdb664f7
+source_hash: 4903f9c5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một trong các chất rắn của nó có câu chuyện riêng. Lưu huỳnh t
 
 ## Chương này dẫn đến đâu
 
-Chương 10 bắt đầu với các dụng cụ đo, và với đường dựng từ các dung dịch đã biết mà phân tích khối lượng không cần đến. Chương 12 đặt một sợi dây bạc vào cái bình của @sec:grv-ends và đọc pAg. Mầm của một tinh thể ra đời như thế nào, và vì sao phần lớn các mầm chết đi, thì thuộc về Tập P9.
+Chương 10 bắt đầu với các dụng cụ đo, và với đường dựng từ các dung dịch đã biết mà phân tích khối lượng không cần đến. Chương 12 đặt một sợi dây bạc vào cái bình của @sec:grv-ends và đọc pAg. Mầm của một tinh thể ra đời như thế nào, và vì sao phần lớn các mầm chết đi, thì thuộc về Tập M5.
 
 ## Những cuốn sách khác
 

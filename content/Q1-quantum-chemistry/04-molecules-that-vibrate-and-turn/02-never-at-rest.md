@@ -59,7 +59,7 @@ One valley and two lowest levels. The valley is 458 kJ/mol deep for both. The he
 
 ::: example ex:vib-hydrogen-at-zero (What breaks $\ce{D2}$?)
 From the constants of the two molecules, with the small correction of @sec:vib-first-correction, the lowest levels lie 25.96 kJ/mol above the bottom for $\ce{H2}$ and 18.45 kJ/mol for $\ce{D2}$. Both start in the same valley and end at the same place, two free atoms. So $\ce{D2}$ needs
-$$ 25.96 - 18.45 = \qty{7.51}{kJ/mol} $$
+$$ \qty{25.96}{} - \qty{18.45}{} = \qty{7.51}{kJ/mol} $$
 more. To break $\ce{H2}$ from its lowest state costs 432.07 kJ/mol [@liu2009]. For $\ce{D2}$ we expect 439.6.
 
 Is it true? A table that was made from the heats of real gases at 25 °C has 435.9 kJ/mol for $\ce{H2}$ and 443.3 for $\ce{D2}$ [@wagman1982]. The difference is 7.4.
@@ -95,9 +95,9 @@ At 0 K all molecules are on the lowest rung. What does a warm room do? Two level
 
 ::: example ex:vib-who-shakes (Hydrogen chloride and iodine)
 For $\ce{HCl}$ the first step is 2886 cm⁻¹:
-$$ \mathrm{e}^{-2886/207.2} = \qty{8.9e-7}{} . $$
+$$ \mathrm{e}^{-2886/\qty{207.2}{}} = \qty{8.9e-7}{} . $$
 One molecule in a million is on the second rung. For $\ce{I2}$ the step is 213.3 cm⁻¹:
-$$ \mathrm{e}^{-213.3/207.2} = \qty{0.357}{} . $$
+$$ \mathrm{e}^{-\qty{213.3}{}/\qty{207.2}{}} = \qty{0.357}{} . $$
 For each 100 molecules on the lowest rung, 36 are on the second. The rungs above it hold some too. In all, 36 % of the iodine molecules shake more than they must.
 :::
 

@@ -71,7 +71,7 @@ def three_views(c):
     c.arrow((6.45, 2.25), (6.95, 2.05), width=1.4)
     c.text((6.5, 0.8), "\\strut one of them changes", size=FINE)
     row(c, 9.0, 2.75, "2 B -> B + C", pitch=0.3)
-    row(c, 9.0, 2.0, "constant 3e7", pitch=0.3, color=CHOSEN)
+    c.text((10.8, 2.0), "\\strut constant 3e7", color=CHOSEN)
     c.text((10.8, 0.8), "\\strut one line of a list", size=FINE)
 
 

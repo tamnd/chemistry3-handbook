@@ -1,0 +1,16 @@
+key: radzicka1995
+type: article
+authors: [Anna Radzicka, Richard Wolfenden]
+title: "A Proficient Enzyme"
+journal: Science
+volume: 267
+number: 5194
+year: 1995
+pages: 90-93
+doi: 10.1126/science.7809611
+url: https://doi.org/10.1126/science.7809611
+accessed: 2026-12-24
+open: true
+note: "The summary was read, the paper was not: half-times of 78 million years for orotic acid and 130,000 years for a phosphate in neutral water at room temperature, a factor of 10^17 for the enzyme, and a transition state held with a constant below 5 x 10^-24 mol/L."
+uses:
+  B1/07: "The slowest half-lives in water and the factor of 10^17."

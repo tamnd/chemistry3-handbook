@@ -1,0 +1,14 @@
+key: yamada2022
+type: article
+authors: [Yosuke Yamada, Xueying Zhang, Mary E. T. Henderson, Hiroyuki Sagayama, Herman Pontzer, et al.]
+title: "Variation in human water turnover associated with environmental and lifestyle factors"
+journal: Science
+volume: 378
+year: 2022
+pages: 909-915
+doi: 10.1126/science.abm8668
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9764345/
+open: true
+note: "Read in part, in the version of the authors. In adults of 18 to 40 years 9.9 percent of the water of the body, with a spread of 3.0, are exchanged in a day."
+uses:
+  T1/10: "The mean time of the water in the body."

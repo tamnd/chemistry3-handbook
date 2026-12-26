@@ -1,0 +1,14 @@
+key: settle1980
+type: article
+authors: ["Dorothy M. Settle", "Clair C. Patterson"]
+title: "Lead in albacore: guide to lead pollution in Americans"
+journal: "Science"
+volume: 207
+number: 4436
+year: 1980
+pages: "1167-1176"
+doi: 10.1126/science.6986654
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/13: "Lead in canned tuna that nobody saw for decades, because the analyses were wrong."

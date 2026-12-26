@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-06-field-saturation from figs/B1/b1-06-field-saturation.py, function f; fig:hbn-field -->
-<metadata id="m3-figure">{"name": "b1-06-field-saturation", "source": "figs/B1/b1-06-field-saturation.py", "function": "f", "labels": ["fig:hbn-field"], "sha256": "69228bcbf677f49c7ddb6ee1dcbbfb753b94870bee84df4dc700e082ba11cb76", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals, for one seat with a half pressure of 3.55 kilopascals. The curve is bent from the start. Dots stand at 2.7 kilopascals with 0.43, at 5.3 with 0.60 and at 13.3 with 0.79. Beside the graph the deliveries: 0.19 at rest and 0.36 in hard work."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-field-saturation", "source": "figs/B1/b1-06-field-saturation.py", "function": "f", "labels": ["fig:hbn-field"], "sha256": "c346fdf8aff1ce4cb84b38a09551d634fb4dad85113cf615bfe586256201ed95", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals, for one seat with a half pressure of 3.55 kilopascals. The curve is bent from the start. Dots stand at 2.7 kilopascals with 0.43, at 5.3 with 0.60 and at 13.3 with 0.79. Beside the graph the deliveries: 0.19 at rest and 0.36 in hard work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

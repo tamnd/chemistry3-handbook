@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p3-06-which-energy from figs/P3/p3-06-which-energy.py, function walls; fig:gib-which-energy -->
-<metadata id="m3-figure">{"name": "p3-06-which-energy", "source": "figs/P3/p3-06-which-energy.py", "function": "walls", "labels": ["fig:gib-which-energy"], "sha256": "d4efcac3a92ef23d5ce89316968595732a3c71cfdd8afb355343ec57f633302b", "kind": "drawing", "alt": "Four vessels in two rows. Upper row, no heat passes: a rigid vessel, U and V are held and S rises; a vessel with a piston, H and p are held and S rises. Lower row, in a bath: a rigid vessel, T and V are held and A falls; a vessel with a piston, T and p are held and G falls."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-which-energy", "source": "figs/P3/p3-06-which-energy.py", "function": "walls", "labels": ["fig:gib-which-energy"], "sha256": "f371c49bffc574482d16b89664d27605499b0018985e5f497609610588ffd9b9", "kind": "drawing", "alt": "Four vessels in two rows. Upper row, no heat passes: a rigid vessel, U and V are held and S rises; a vessel with a piston, H and p are held and S rises. Lower row, in a bath: a rigid vessel, T and V are held and A falls; a vessel with a piston, T and p are held and G falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

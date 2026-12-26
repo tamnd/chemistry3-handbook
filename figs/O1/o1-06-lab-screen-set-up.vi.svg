@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="208.87pt" viewBox="0 0 339.92 208.87">
 <!-- figure o1-06-lab-screen-set-up from figs/O1/o1-06-lab-screen-set-up.py, function set_up; fig:mir-lab-set-up -->
-<metadata id="m3-figure">{"name": "o1-06-lab-screen-set-up", "source": "figs/O1/o1-06-lab-screen-set-up.py", "function": "set_up", "labels": ["fig:mir-lab-set-up"], "sha256": "8e2f31b93db2828993eaf00da930bd191c2b6870c0ca2bbe6b8418d919738f70", "kind": "apparatus", "sidecar": "e297ee234b4d830868905da85b1b6173dedf663b0e971baf418df9374c7f361c", "alt": "From the side: a screen lies flat in a closed clear bag. A straight glass with syrup stands on it. A card with a film lies over the glass, and an eye looks straight down. From above: a card with a circle of degrees, the round film in the middle and an arrow at its edge, turned with the clock from zero."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-lab-screen-set-up", "source": "figs/O1/o1-06-lab-screen-set-up.py", "function": "set_up", "labels": ["fig:mir-lab-set-up"], "sha256": "8e2f31b93db2828993eaf00da930bd191c2b6870c0ca2bbe6b8418d919738f70", "kind": "apparatus", "sidecar": "a1921e94072fe372936cb7f4f9e960f45c44c4341894716575a2efc4e9706dd9", "alt": "From the side: a screen lies flat in a closed clear bag. A straight glass with syrup stands on it. A card with a film lies over the glass, and an eye looks straight down. From above: a card with a circle of degrees, the round film in the middle and an arrow at its edge, turned with the clock from zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

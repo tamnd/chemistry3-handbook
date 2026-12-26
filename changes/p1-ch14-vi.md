@@ -1,2 +1,0 @@
-- Added: P1 Chapter 14, Sticky Molecules, in Vietnamese, with its 44 figures.
-- Changed: P1 Chapter 14, displayed equations write their decimals with `\qty`. The values are the same.

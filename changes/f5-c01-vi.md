@@ -1,2 +1,0 @@
-- Added: F5 Chapter 1, "Hello, Water", in Vietnamese, with its 38 figures and the first words of programming in the glossary.
-- Changed: in F5 Chapter 1 the displayed equations write their decimals with `\qty`. The values are the same.

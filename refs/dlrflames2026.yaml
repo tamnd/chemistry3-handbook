@@ -7,3 +7,5 @@ url: https://www.dlr.de/en/vt/research-transfer/research-services/creation-of-va
 accessed: 2026-12-23
 open: true
 note: "The temperature of 22 flat flames of methane in air, measured with laser light 15 mm above a burner that water cools. For the mixture with no gas left over: 1790 K to 2100 K, and the hotter the more gas flows."
+uses:
+  T1/09: "Measured flames beside the account that loses no heat."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure b1-06-delivery-bars from figs/B1/b1-06-delivery-bars.py, function f; fig:hbn-delivery-bars -->
-<metadata id="m3-figure">{"name": "b1-06-delivery-bars", "source": "figs/B1/b1-06-delivery-bars.py", "function": "f", "labels": ["fig:hbn-delivery-bars"], "sha256": "cf6e626a326b057a6971e319551fb25631c7db08d39895265f6cee204d8702f7", "kind": "graph", "alt": "Bars for what 100 seats deliver. Myoglobin: 3 at rest and 8 in hard work. The best carrier with one seat: 22 and 38. Blood: 23 and 65."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-delivery-bars", "source": "figs/B1/b1-06-delivery-bars.py", "function": "f", "labels": ["fig:hbn-delivery-bars"], "sha256": "06f585b3f56b5e4c4c09025d72883f0e8b010d2d4c4f7f804b8229d2acd120af", "kind": "graph", "alt": "Bars for what 100 seats deliver. Myoglobin: 3 at rest and 8 in hard work. The best carrier with one seat: 22 and 38. Blood: 23 and 65."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.87pt" viewBox="0 0 378.1 201.87">
 <!-- figure a2-07-inside-and-outside from figs/A2/a2-07-inside-and-outside.py, function inside; fig:shi-inside-and-outside -->
-<metadata id="m3-figure">{"name": "a2-07-inside-and-outside", "source": "figs/A2/a2-07-inside-and-outside.py", "function": "inside", "labels": ["fig:shi-inside-and-outside"], "sha256": "b044ff1dc65d221f95f18f5c151f3673d135fa9e6dadf3ec8a01c62b3dd8e680", "kind": "structure", "alt": "On the left the large ring of eighteen carbon atoms, with twelve hydrogens outside in blue and six inside in red. On the right a sheet from 10 to minus 4 ppm: a tall signal of the twelve outer hydrogens at 9.25 and one of the six inner ones at minus 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-inside-and-outside", "source": "figs/A2/a2-07-inside-and-outside.py", "function": "inside", "labels": ["fig:shi-inside-and-outside"], "sha256": "784aad29d94a592447d81522bc2d8795957b3759e806e6d9651ef3f3df1ec3d4", "kind": "structure", "alt": "On the left the large ring of eighteen carbon atoms, with twelve hydrogens outside in blue and six inside in red. On the right a sheet from 10 to minus 4 ppm: a tall signal of the twelve outer hydrogens at 9.25 and one of the six inner ones at minus 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

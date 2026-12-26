@@ -1,7 +1,7 @@
 /* F3, chapter 12: the ruler of the hydrogen delta, with a zoom on the standard water. The values are in figure.yaml. */
 chbFigure("delta-ruler", (function () {
   var W = 400, H = 200, LIGHT = "#4C7391", MEAN = "#5B3E8C", OTHER = "#8A5A00", HEAVY = "#B3471B";
-  var X0 = 14, X1 = 386, Y = 158;
+  var X0 = 18, X1 = 382, Y = 158;
   var BANDS = [
     { lo: -904.5, hi: 818.6, y: 24, c: MEAN, name: "table" }, { lo: -813, hi: -56, y: 50, c: HEAVY, name: "cylinder" },
     { lo: -495, hi: 129, y: 76, c: LIGHT, name: "waters" }, { lo: -198.3, hi: 12.4, y: 102, c: LIGHT, name: "rivers" }];

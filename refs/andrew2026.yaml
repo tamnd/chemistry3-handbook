@@ -1,0 +1,14 @@
+key: andrew2026
+type: dataset
+authors: [Robbie M. Andrew]
+title: "Global CO2 emissions from cement production"
+publisher: Zenodo
+number: version 260830
+year: 2026
+doi: 10.5281/zenodo.22178444
+url: https://zenodo.org/records/22178444
+accessed: 2026-12-24
+open: true
+note: "Under CC BY 4.0. The carbon dioxide from the stone, country by country and year by year, in thousand tonnes. The data set is renewed often; this is the version of 30 August 2026."
+uses:
+  T1/04: "The carbon dioxide from the stone of fourteen countries and of the world in 2024."

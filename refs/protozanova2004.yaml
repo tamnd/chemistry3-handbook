@@ -1,0 +1,12 @@
+key: protozanova2004
+type: article
+authors: ["Ekaterina Protozanova", "Peter Yakovchuk", "Maxim D. Frank-Kamenetskii"]
+title: "Stacked-Unstacked Equilibrium at the Nick Site of DNA"
+journal: "Journal of Molecular Biology"
+volume: "342"
+year: 2004
+pages: "775-785"
+doi: 10.1016/j.jmb.2004.07.075
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/12: "The paper that the page with the stacking of the steps names."

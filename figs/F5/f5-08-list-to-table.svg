@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.7pt" height="122.22pt" viewBox="0 0 359.7 122.22">
 <!-- figure f5-08-list-to-table from figs/F5/f5-08-list.py, function list_to_table; fig:mny-table -->
-<metadata id="m3-figure">{"name": "f5-08-list-to-table", "source": "figs/F5/f5-08-list.py", "function": "list_to_table", "labels": ["fig:mny-table"], "sha256": "02fd690cf742bde01832337c3569464834523b6d45e7da7f25a2733774e22bc0", "kind": "drawing", "alt": "On the left three lines of text: A to B, 2 B to B and C, B and C to A and C. On the right a table with one row for each line. The rows are minus 1, plus 1, 0, then 0, minus 1, plus 1, then plus 1, minus 1, 0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-list-to-table", "source": "figs/F5/f5-08-list.py", "function": "list_to_table", "labels": ["fig:mny-table"], "sha256": "c8e80add69e5fa528d1b2f5394b678636396e5288be4c4d0859df1ff4a4804c3", "kind": "drawing", "alt": "On the left three lines of text: A to B, 2 B to B and C, B and C to A and C. On the right a table with one row for each line. The rows are minus 1, plus 1, 0, then 0, minus 1, plus 1, then plus 1, minus 1, 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

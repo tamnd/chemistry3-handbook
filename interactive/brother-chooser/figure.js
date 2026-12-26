@@ -33,6 +33,16 @@ chbFigure("brother-chooser", (function () {
     return 1 + near(m, i).reduce(function (most, j) { return j === before || !carbon(m, j) ? most : Math.max(most, reach(m, j, i)); }, 0);
   }
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -42,11 +52,13 @@ chbFigure("brother-chooser", (function () {
         chain: Math.max.apply(null, m.atoms.map(function (a, i) { return carbon(m, i) ? reach(m, i, -1) : 0; })) };
     },
     draw: function (v, m, t) {
-      var one = M[v.show - 1], o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 100, scale: SCALE }, pieces = S.molecule(one, o, t.f2);
+      var one = M[v.show - 1], o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 100, scale: SCALE }, pieces;
+      fit(one.atoms.map(function (a, i) { return a.slice(1).concat(i === holder(one) ? 0.57 : 0.48); }), o, [2, W - 2, 2, 206]);
+      pieces = S.molecule(one, o, t.f2);
       function ring(i, r, width) {
         var a = one.atoms[i], p = S.place([a[1], a[2], a[3]], o);
         pieces.push({ z: p.z + 0.01, svg: '<circle fill="none" stroke-width="' + width + '" ' + ink("stroke", MARK) + ' cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) +
-          '" r="' + t.f2(r * SCALE * p.f) + '"/>' });
+          '" r="' + t.f2(r * o.scale * p.f) + '"/>' });
       }
       ring(holder(one), 0.52, 4);
       touching(one).forEach(function (i) { ring(i, 0.46, 1.5); });

@@ -1,0 +1,55 @@
+# O2, chapter 14. The share of chains without a fault after n steps that all have the same yield: 100 (y/100)^n. One dot is one of a hundred chains, and the number
+# of full dots is rounded. The still picture is figs/O2/o2-14-chain-yield.py.
+inputs:
+  - key: y
+    label: {en: "Yield of one step, %", vi: "Hiệu suất của một bước, %"}
+    min: 80
+    max: 100
+    step: 0.1
+    start: 99
+  - key: n
+    label: {en: "Number of steps", vi: "Số bước"}
+    min: 1
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: good
+    label: {en: "Chains without a fault", vi: "Chuỗi không có lỗi"}
+    unit: "%"
+    digits: 1
+  - key: bad
+    label: {en: "Chains with a fault", vi: "Chuỗi có lỗi"}
+    unit: "%"
+    digits: 1
+say:
+  most:
+    en: "Most chains are good. Now add steps and leave the yield as it is."
+    vi: "Phần lớn các chuỗi đều tốt. Bây giờ hãy thêm bước và giữ nguyên hiệu suất."
+  half:
+    en: "About half of the chains are good. A small push on the yield moves many dots here."
+    vi: "Khoảng một nửa số chuỗi là tốt. Ở đây, chỉ cần chỉnh hiệu suất một chút là nhiều chấm thay đổi."
+  few:
+    en: "Few chains are good. The others have a fault, and they look nearly like the good ones. That makes them hard to take out."
+    vi: "Ít chuỗi còn tốt. Các chuỗi khác có lỗi mà trông gần giống chuỗi tốt, nên rất khó tách ra."
+  none:
+    en: "Hardly one chain in a hundred is good. A yield that is fine for one step is not enough for this many steps."
+    vi: "Trong một trăm chuỗi hầu như không còn chuỗi nào tốt. Hiệu suất đủ tốt cho một bước lại không đủ cho nhiều bước như thế này."
+# Computed in Python with the logarithm.
+checks:
+  - in: {y: 99, n: 50}
+    out: {good: 60.5006067138, bad: 39.4993932862, say: half}
+  - in: {y: 90, n: 50}
+    out: {good: 0.515377520732, bad: 99.4846224793, say: none}
+  - in: {y: 99.5, n: 50}
+    out: {good: 77.8312557069, bad: 22.1687442931, say: most}
+  - in: {y: 99.3, n: 100}
+    out: {good: 49.5364465356, bad: 50.4635534644, say: half}
+  - in: {y: 99.4, n: 100}
+    out: {good: 54.7820701532, bad: 45.2179298468, say: half}
+  - in: {y: 100, n: 100}
+    out: {good: 100.0, bad: 0.0, say: most}
+  - in: {y: 80, n: 20}
+    out: {good: 1.15292150461, bad: 98.8470784954, say: none}
+  - in: {y: 95, n: 10}
+    out: {good: 59.8736939238, bad: 40.1263060762, say: half}

@@ -11,7 +11,7 @@ First the height. On the best surface that we could read, the pass of $\ce{H3}$ 
 But no molecule sits on the floor of its valley. A bond swings even in its lowest state, and this costs energy (@fig:pas-hydrogen-atom-comes). In $\ce{H2}$ the lowest swing costs 26.3 kJ/mol. At the pass the old swing is gone. Three weaker ones have taken its place: both outer atoms move away from the middle and back, and the row bends, in two directions. Together they cost 23.0 kJ/mol.
 
 So the lowest state at the pass lies
-$$ E_0 = 40.2 + 23.0 - 26.3 = \qty{36.8}{kJ/mol} $$
+$$ E_0 = \qty{40.2}{} + \qty{23.0}{} - \qty{26.3}{} = \qty{36.8}{kJ/mol} $$
 above the lowest state of the valley (with the numbers before rounding). The molecule pays 3 kJ/mol less than the map says, because its bond is already loose at the pass.
 
 ::: figure fig:pas-hydrogen-atom-comes {fig=p4-08-hydrogen-atom-comes width=1}
@@ -44,7 +44,7 @@ Read it as a volume. The two count as "together" in a box with an edge of 0.12 n
 *6. The height.* $\mathrm{e}^{-36.8/2.494} = 3.9 \times 10^{-7}$.
 
 The product is
-$$ k = 6.25\times10^{12} \times 2 \times 1.86\times10^{-24} \times 5.7 \times 1.03 \times 3.9\times10^{-7} = \qty{5.3e-17}{cm^3/s}, $$
+$$ k = \qty{6.25e12}{} \times 2 \times \qty{1.86e-24}{} \times \qty{5.7}{} \times \qty{1.03}{} \times \qty{3.9e-7}{} = \qty{5.3e-17}{cm^3/s}, $$
 per pair of partners. For one mole of pairs multiply by $6.02 \times 10^{20}$: this is $\qty{3.2e4}{L/(mol.s)}$.
 :::
 

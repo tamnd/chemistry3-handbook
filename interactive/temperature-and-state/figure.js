@@ -34,8 +34,8 @@ chbFigure("temperature-and-state", (function () {
     },
     draw: function (v, m, t) {
       var lang = t.lang === "vi" ? "vi" : "en", y = 170 - 110 * (v.t + 250) / 450, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
-      out.push('<rect class="line" fill="none" x="26" y="50" width="12" height="122" rx="6"/>', '<circle class="fill-b" cx="32" cy="178" r="11"/>');
-      out.push('<rect class="fill-b" x="30" y="' + t.f2(y) + '" width="4" height="' + t.f2(178 - y) + '"/>', text("num", 32, 40, t.num(v.t, 0) + " °C"));
+      out.push('<rect class="line" fill="none" x="26" y="50" width="12" height="122" rx="6"/>', '<circle class="fill-ink" cx="32" cy="178" r="11"/>');
+      out.push('<rect class="fill-ink" x="30" y="' + t.f2(y) + '" width="4" height="' + t.f2(178 - y) + '"/>', text("num", 32, 40, t.num(v.t, 0) + " °C"));
       SET.forEach(function (s, i) {
         var x = 104 + 82 * i, how = state(s, v.t);
         out.push(jar(x, s, how), text("lab", x, 188, s[lang]), text("num", x, 204, WORD[lang][how]));

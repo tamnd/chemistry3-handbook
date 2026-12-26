@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p4-05-where-two-comes-from from figs/P4/p4-05-where-two-comes-from.py, function where; fig:war-where-two -->
-<metadata id="m3-figure">{"name": "p4-05-where-two-comes-from", "source": "figs/P4/p4-05-where-two-comes-from.py", "function": "where", "labels": ["fig:war-where-two"], "sha256": "59d4f5b2648880f009a329d4cd1e4b6e2489bc5a0dd07846a4dcdc32c05e4c01", "kind": "graph", "sidecar": "49211131b731d9800c588b385b07a58960020471699c846d4a2d4e142a02a028", "alt": "The half-life at 25 degrees on a logarithmic axis against the barrier from 40 to 140 kilojoules per mole. A straight line climbs from a millionth of a second to a thousand years. A band from one second to one month cuts out the barriers from 75 to 112. Below the band: too fast to watch. Above: nothing seems to happen."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-where-two-comes-from", "source": "figs/P4/p4-05-where-two-comes-from.py", "function": "where", "labels": ["fig:war-where-two"], "sha256": "59d4f5b2648880f009a329d4cd1e4b6e2489bc5a0dd07846a4dcdc32c05e4c01", "kind": "graph", "sidecar": "11aa89b6bcfc55be590dec177e0f458748e8f10e5f73597f4a42b83b02629459", "alt": "The half-life at 25 degrees on a logarithmic axis against the barrier from 40 to 140 kilojoules per mole. A straight line climbs from a millionth of a second to a thousand years. A band from one second to one month cuts out the barriers from 75 to 112. Below the band: too fast to watch. Above: nothing seems to happen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

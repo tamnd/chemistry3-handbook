@@ -1,0 +1,13 @@
+key: flores2026
+type: dataset
+authors: [Eibar Flores, Sridevi Krishnamurthi, Killian Stokes-Rodriguez, Julie Cathrine Guldahl, Charifa Hakim, Simon Clark]
+title: "Half-Cell Open-Circuit Voltage of Several Lithium-Ion Battery Active Materials Measured under Various Electrochemical Protocols"
+publisher: Zenodo
+year: 2026
+doi: 10.5281/zenodo.19677094
+url: https://zenodo.org/records/19677094
+open: true
+accessed: 2026-12-24
+note: "Data set, version 2, licence CC BY 4.0. Three files were opened: graphite, LiFePO4 and NMC111 against lithium metal at a current of one fiftieth of the charge per hour."
+uses:
+  P7/13: "The voltage of three hosts against lithium metal, and the charge that graphite returns."

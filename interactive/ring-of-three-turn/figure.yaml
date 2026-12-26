@@ -36,13 +36,13 @@ readout:
 say:
   line:
     en: "Straight bonds: the angle at the oxygen atom is 63°, far from the 108° of the ring of five."
-    vi: "Liên kết thẳng: góc tại nguyên tử oxygen là 63°, kém xa 108° của vòng năm cạnh."
+    vi: "Liên kết thẳng: góc tại nguyên tử oxygen là 63°, kém xa 108° của vòng năm."
   less:
     en: "The bonds bend a little, and the angle where they leave the atom opens."
     vi: "Liên kết hơi cong, và góc tại chỗ rời nguyên tử mở ra."
   good:
     en: "Now the bonds leave the atom nearly as in the ring of five. The price: they do not lie on the line between the atoms."
-    vi: "Giờ hai liên kết rời nguyên tử gần giống như trong vòng năm cạnh. Cái giá: chúng không nằm trên đường nối hai nguyên tử."
+    vi: "Giờ hai liên kết rời nguyên tử gần giống như trong vòng năm. Cái giá: chúng không nằm trên đường nối hai nguyên tử."
   more:
     en: "More bend than the oxygen atom needs."
     vi: "Cong nhiều hơn mức nguyên tử oxygen cần."

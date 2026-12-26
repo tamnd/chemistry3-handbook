@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.2pt" height="104.47pt" viewBox="0 0 250.2 104.47">
+<!-- figure q1-13-check-two-kinds-of-terms from figs/Q1/q1-13-check-two-kinds-of-terms.py, function four; fig:scf-check-terms -->
+<metadata id="m3-figure">{"name": "q1-13-check-two-kinds-of-terms", "source": "figs/Q1/q1-13-check-two-kinds-of-terms.py", "function": "four", "labels": ["fig:scf-check-terms"], "sha256": "4bdaf60b0ab1533c4f530a238aa26f046c50e35ec0bba799275ead817b08dae0", "kind": "drawing", "sidecar": "dd47c0a5e1e748fefcafe89988aa6e0475dff5eb975fb95fa7802c693e1bd56f", "alt": "Three orbitals as short lines at three heights. The lowest one, a, has two electrons with opposite spins, up and down. The next one, b, has one electron with spin up. The highest one, c, has one electron with spin up."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 3.14 -3.86 C 2.91 -3.89 2.78 -3.92 2.42 -3.92 C 1.47 -3.92 0.17 -2.52 0.17 -1.11 C 0.17 -0.61 0.3 0.09 1.05 0.09 C 1.52 0.09 2.02 -0.41 2.55 -1.2 L 2.56 -1.17 L 2.45 -0.8 C 2.39 -0.59 2.36 -0.42 2.36 -0.31 C 2.36 -0.14 2.42 0.09 2.73 0.09 C 3.28 0.09 3.64 -0.27 3.88 -0.78 C 3.83 -0.86 3.78 -0.92 3.67 -0.92 C 3.42 -0.59 3.25 -0.45 3.17 -0.45 C 3.14 -0.45 3.06 -0.47 3.06 -0.58 C 3.06 -0.66 3.11 -0.91 3.16 -1.08 L 3.77 -3.84 C 3.7 -3.84 3.66 -3.84 3.59 -3.84 C 3.42 -3.84 3.28 -3.83 3.14 -3.86 Z M 2.69 -1.95 C 2.25 -1.16 1.56 -0.41 1.28 -0.41 C 0.98 -0.41 0.89 -0.77 0.89 -1.27 C 0.89 -2.2 1.62 -3.64 2.45 -3.64 C 2.64 -3.64 2.84 -3.58 3 -3.47 C 3 -3.47 2.92 -2.53 2.69 -1.95 Z M 2.69 -1.95 "/>
+</g>
+<g id="glyph-0-1">
+<path d="M 1.84 -5.2 C 1.97 -5.78 2.06 -6.14 2.06 -6.14 C 2.06 -6.2 2.05 -6.23 1.97 -6.23 C 1.72 -6.14 1.08 -6.02 0.72 -6 L 0.69 -5.78 C 0.69 -5.75 0.7 -5.73 0.73 -5.73 L 1.02 -5.72 C 1.12 -5.72 1.2 -5.67 1.2 -5.47 C 1.2 -5.38 1.17 -5.22 1.14 -5.02 L 0.22 -0.95 C 0.09 -0.39 0.33 0.09 1.12 0.09 C 1.41 0.09 1.75 -0.03 2.06 -0.23 C 2.88 -0.8 3.69 -1.94 3.69 -2.86 C 3.69 -3.47 3.56 -3.92 2.75 -3.92 C 2.14 -3.92 1.69 -3.36 1.38 -2.98 L 1.36 -3 Z M 2.97 -2.69 C 2.97 -1.39 1.84 -0.22 1.17 -0.22 C 0.84 -0.22 0.8 -0.58 0.94 -1.17 L 1.23 -2.47 C 1.66 -2.95 2.06 -3.5 2.48 -3.5 C 2.75 -3.5 2.97 -3.3 2.97 -2.69 Z M 2.97 -2.69 "/>
+</g>
+<g id="glyph-0-2">
+<path d="M 1.3 0.09 C 1.94 0.09 2.53 -0.38 2.95 -0.97 C 2.92 -1.06 2.84 -1.12 2.75 -1.12 C 2.41 -0.73 2.05 -0.44 1.58 -0.44 C 1.42 -0.44 1.27 -0.47 1.14 -0.64 C 1 -0.81 0.91 -0.98 0.91 -1.53 C 0.91 -2.86 1.53 -3.64 2.22 -3.64 C 2.34 -3.64 2.59 -3.59 2.59 -3.3 C 2.59 -3.25 2.58 -3.17 2.55 -3.12 C 2.53 -3.09 2.5 -3 2.5 -2.94 C 2.5 -2.8 2.59 -2.66 2.75 -2.66 C 2.98 -2.66 3.22 -2.84 3.22 -3.06 C 3.22 -3.41 3.19 -3.92 2.22 -3.92 C 1.86 -3.92 1.28 -3.69 0.91 -3.3 C 0.47 -2.81 0.17 -2.12 0.17 -1.33 C 0.17 -1.03 0.23 -0.64 0.45 -0.34 C 0.64 -0.08 0.94 0.09 1.3 0.09 Z M 1.3 0.09 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 99.33 -87.62 L 164.53 -87.62 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 99.33 -53.72 L 164.53 -53.72 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 99.33 -30.25 L 164.53 -30.25 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="none" stroke-width="1.096" stroke="#111827" stroke-miterlimit="10" d="M 125.41 -85.41 L 125.41 -74.25 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="#111827" stroke-width="0.889" stroke="#111827" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.995, -0.995, 0, 116.949, 78.494)"/>
+<path fill="none" stroke-width="1.096" stroke="#111827" stroke-miterlimit="10" d="M 138.45 -71.07 L 138.45 -82.23 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="#111827" stroke-width="0.889" stroke="#111827" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.995, 0.995, 0, 129.923, 82.277)"/>
+<path fill="none" stroke-width="1.096" stroke="#111827" stroke-miterlimit="10" d="M 131.93 -51.51 L 131.93 -40.34 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="#111827" stroke-width="0.889" stroke="#111827" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.995, -0.995, 0, 123.436, 44.762)"/>
+<path fill="none" stroke-width="1.096" stroke="#111827" stroke-miterlimit="10" d="M 131.93 -28.04 L 131.93 -16.87 " transform="matrix(0.995, 0, 0, -0.995, -7.825, 2.543)"/>
+<path fill="#111827" stroke-width="0.889" stroke="#111827" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0, -0.995, -0.995, 0, 123.436, 21.409)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="78.597" y="91.635"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="78.686" y="59.058"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-2" x="78.927" y="34.55"/>
+</g>
+</svg>

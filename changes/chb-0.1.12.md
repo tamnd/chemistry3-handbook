@@ -1,1 +1,0 @@
-- Changed: The checks use chb 0.1.12. A fault that is already on main no longer makes a pull request red when the pull request does not change its volume. On main and before a release every fault counts.

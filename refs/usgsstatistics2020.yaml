@@ -1,0 +1,12 @@
+key: usgsstatistics2020
+type: report
+title: "Statistical Methods in Water Resources"
+publisher: "U.S. Geological Survey"
+number: "Techniques and Methods 4-A3"
+year: 2020
+url: https://pubs.usgs.gov/tm/04/a03/tm4a3.pdf
+accessed: 2026-12-24
+open: true
+note: "Section 12.7 was read, on trends in data with values below a limit."
+uses:
+  E2/13: "How to look for a trend when the limit has changed."

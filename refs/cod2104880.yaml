@@ -1,0 +1,11 @@
+key: cod2104880
+type: web
+title: "Crystallography Open Database, entry 2104880: tris(ethane-1,2-diamine)zinc(II) sulfate"
+publisher: Crystallography Open Database
+year: 2011
+url: https://www.crystallography.net/cod/2104880.html
+accessed: 2026-12-24
+open: true
+note: "P -3 1 c, 140 K. It takes the places of the atoms from S. Smeets, P. Parois, H.-B. Bürgi and M. Lutz, Acta Crystallographica B 67, 2011, pages 53 to 62, doi:10.1107/S0108768110054571."
+uses:
+  I2/02: "The bites of three en on zinc(II)."

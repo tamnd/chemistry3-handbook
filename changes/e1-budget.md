@@ -1,1 +1,0 @@
-- Changed: The page budget of E1 is counted in the draft of the whole volume: 711 pages, of which 610 are the fourteen chapters, 41 the front matter, the back matter and the index, and 60 the solutions.

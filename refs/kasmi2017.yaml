@@ -1,0 +1,16 @@
+key: kasmi2017
+type: article
+authors: [Nejib Kasmi, Mustapha Majdoub, George Z. Papageorgiou, Dimitris S. Achilias, Dimitrios N. Bikiaris]
+title: "Solid-State Polymerization of Poly(ethylene furanoate) Biobased Polyester, I: Effect of Catalyst Type on Molecular Weight Increase"
+journal: Polymers
+volume: "9"
+issue: "11"
+pages: "607"
+year: 2017
+doi: 10.3390/polym9110607
+url: https://www.mdpi.com/2073-4360/9/11/607
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0. Table 1 has the number average of a furan polyester after 0 to 5 hours in the hot solid, computed from a viscosity. The numbers are in data/M1/polyester-in-the-solid."
+uses:
+  M1/04: "Table 1: measured chain lengths against time, and the reason why the line bends."

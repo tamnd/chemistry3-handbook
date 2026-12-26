@@ -1,0 +1,11 @@
+key: cod7231661
+type: web
+title: "Crystallography Open Database, entry 7231661: ammonium zinc(II) sulfate hexahydrate"
+publisher: Crystallography Open Database
+year: 2018
+url: https://www.crystallography.net/cod/7231661.html
+accessed: 2026-12-24
+open: true
+note: "295 K. It takes the places of the atoms from A. Pérez-Benítez and S. Bernès, RSC Advances 8, 2018, page 34921, doi:10.1039/C8RA05162C. The paper was not opened."
+uses:
+  F7/12: "The distances from zinc to its six water molecules."

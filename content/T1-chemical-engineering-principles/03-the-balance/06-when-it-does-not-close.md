@@ -37,7 +37,7 @@ Three days in one plant. Each point is a gap, and each bar shows how far the met
 *The question.* A refinery works on 700,000 tonnes of sugar in a year. It loses one part in ten thousand as dust and spilled sugar. How much is this, and does the balance show it?
 
 *The loss.* One part in ten thousand of 700,000 t is
-$$ \frac{\qty{700000}{t}}{10{,}000} = \qty{70}{t} $$
+$$ \frac{\qty{700000}{t}}{\qty{10000}{}} = \qty{70}{t} $$
 in a year. In a day it is about 190 kg.
 
 *The meters.* With an error of 1 percent, "in" is uncertain by 7000 t. The error is a hundred times larger than the loss.

@@ -1,0 +1,54 @@
+# A3, chapter 7. One colour in an interferometer: the mirror goes back, the second wave comes late, and the light on the detector follows
+# law:ift-one-colour, 50 (1 + cos 2 pi x / wave) percent with x = 2 mirror. The still picture is figs/A3/a3-07-mirror-by-hand.py.
+inputs:
+  - key: mirror
+    label: {en: "Way of the mirror, micrometres", vi: "Quãng đường của gương, micrômét"}
+    min: 0
+    max: 10
+    step: 0.25
+    start: 1.25
+  - key: wave
+    label: {en: "Wavelength of the light, micrometres", vi: "Bước sóng của ánh sáng, micrômét"}
+    min: 4
+    max: 12
+    step: 1
+    start: 10
+readout:
+  - key: path
+    label: {en: "Path difference", vi: "Hiệu đường đi"}
+    unit: "µm"
+    digits: 1
+  - key: late
+    label: {en: "The second wave is late by", vi: "Sóng thứ hai trễ"}
+    unit: {en: "waves", vi: "bước sóng"}
+    digits: 2
+  - key: light
+    label: {en: "Light on the detector", vi: "Ánh sáng tới đầu dò"}
+    unit: "%"
+    digits: 0
+say:
+  equal:
+    en: "Both ways are equally long. The two waves are in step, and all the light arrives."
+    vi: "Hai đường đi dài bằng nhau. Hai sóng cùng nhịp, và toàn bộ ánh sáng tới nơi."
+  whole:
+    en: "The second wave is late by a whole number of waves. Nobody can see this from the light: it is as bright as at the start."
+    vi: "Sóng thứ hai trễ một số nguyên bước sóng. Nhìn ánh sáng thì không ai nhận ra: nó sáng như lúc đầu."
+  half:
+    en: "Crest meets trough. The detector is dark, and the light goes back to the lamp."
+    vi: "Đỉnh gặp đáy. Đầu dò tối, và ánh sáng quay về phía đèn."
+  between:
+    en: "The waves are neither in step nor against each other. A part of the light arrives."
+    vi: "Hai sóng không cùng nhịp mà cũng không ngược nhau. Một phần ánh sáng tới nơi."
+checks:
+  - in: {mirror: 0, wave: 10}
+    out: {path: 0, late: 0, light: 100, say: equal}
+  - in: {mirror: 2.5, wave: 10}
+    out: {path: 5, late: 0.5, light: 0, say: half}
+  - in: {mirror: 5, wave: 10}
+    out: {path: 10, late: 1, light: 100, say: whole}
+  - in: {mirror: 1.25, wave: 10}
+    out: {path: 2.5, late: 0.25, light: 50, say: between}
+  - in: {mirror: 10, wave: 8}
+    out: {path: 20, late: 2.5, light: 0, say: half}
+  - in: {mirror: 1, wave: 12}
+    out: {path: 2, late: 0.166667, light: 75, say: between}

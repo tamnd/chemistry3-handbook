@@ -1,0 +1,12 @@
+key: curie1904
+type: book
+authors: [Marie Curie]
+title: "Radio-active Substances"
+publisher: "Chemical News, London"
+year: 1904
+url: "https://archive.org/details/radioactivesubst00curi"
+accessed: 2026-12-24
+open: true
+note: "The thesis of 1903 in English, second edition, reprinted from the Chemical News. The tables of the weighings and of the rays on pages 27 and 28 were checked against the pictures of the pages; the French thesis and the notebooks were not seen."
+uses:
+  F6/11: "The ore, the way of the parting, the weights of the salt and the rays of the fractions."

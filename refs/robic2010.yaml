@@ -1,0 +1,16 @@
+key: robic2010
+type: article
+authors: [Srebrenka Robic]
+title: "Mathematics, Thermodynamics, and Modeling to Address Ten Common Misconceptions about Protein Structure, Folding, and Stability"
+journal: CBE Life Sciences Education
+volume: "9"
+number: "3"
+year: 2010
+pages: "189-195"
+doi: "10.1187/cbe.10-03-0018"
+url: https://doi.org/10.1187/cbe.10-03-0018
+accessed: 2026-12-24
+open: false
+note: "The abstract was read, and not the paper."
+uses:
+  B1/05: "The wrong idea that a folded protein stays folded."

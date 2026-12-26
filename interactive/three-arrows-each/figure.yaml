@@ -1,0 +1,76 @@
+# F7, chapter 8. Water with nine arrows, of which one moves its atom. The still picture is figs/F7/f7-08-three-arrows-each.py.
+# The checks are lengths and the angle of three points, computed in Python with a cross product.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Arrow number (1 to 3 on O, 4 to 6 on H1, 7 to 9 on H2)", vi: "Mũi tên số (1 đến 3 ở O, 4 đến 6 ở H1, 7 đến 9 ở H2)"}
+    min: 1
+    max: 9
+    step: 1
+    start: 5
+  - key: step
+    label: {en: "Step along this arrow, hundredths of an angstrom", vi: "Bước dọc mũi tên này, phần trăm angstrom"}
+    min: -40
+    max: 40
+    step: 5
+    start: 20
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 18
+readout:
+  - key: one
+    label: {en: "Bond O-H1, Å", vi: "Liên kết O-H1, Å"}
+    digits: 3
+  - key: two
+    label: {en: "Bond O-H2, Å", vi: "Liên kết O-H2, Å"}
+    digits: 3
+  - key: bend
+    label: {en: "Angle, degrees", vi: "Góc, độ"}
+    digits: 1
+say:
+  rest:
+    en: "The molecule at rest. Nine arrows wait. Move the second slider."
+    vi: "Phân tử đứng yên. Chín mũi tên đang chờ. Hãy kéo thanh trượt thứ hai."
+  oxygen:
+    en: "Only the oxygen atom has moved. Both bonds can feel it, because both begin there."
+    vi: "Chỉ nguyên tử oxygen đã đi. Cả hai liên kết đều có thể thấy điều đó, vì cả hai bắt đầu ở đó."
+  left:
+    en: "Only H1 has moved. The bond O-H2 has kept its length. One arrow of the nine is no pattern of the whole molecule yet."
+    vi: "Chỉ H1 đã đi. Liên kết O-H2 giữ nguyên độ dài. Một mũi tên trong chín mũi tên chưa phải là một kiểu chuyển động của cả phân tử."
+  right:
+    en: "Only H2 has moved. The bond O-H1 has kept its length. Mix the nine arrows, and you get every movement of water."
+    vi: "Chỉ H2 đã đi. Liên kết O-H1 giữ nguyên độ dài. Trộn chín mũi tên lại, bạn được mọi chuyển động của nước."
+checks:
+  - in: {which: 1, step: 0, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: rest}
+  - in: {which: 1, step: 20, turn: 28, tilt: 18}
+    out: {one: 0.978649232361, two: 0.978649232361, bend: 101.415136839856, say: oxygen}
+  - in: {which: 2, step: 30, turn: 28, tilt: 18}
+    out: {one: 1.209212272515, two: 0.743851006587, bend: 98.925614839708, say: oxygen}
+  - in: {which: 3, step: -30, turn: 28, tilt: 18}
+    out: {one: 0.809811286659, two: 0.809811286659, bend: 138.546736104995, say: oxygen}
+  - in: {which: 4, step: 40, turn: 28, tilt: 18}
+    out: {one: 1.038149469007, two: 0.957994947795, bend: 103.345058979909, say: left}
+  - in: {which: 5, step: -20, turn: 28, tilt: 18}
+    out: {one: 1.122815354366, two: 0.957994947795, bend: 110.74666987237, say: left}
+  - in: {which: 5, step: 40, turn: 28, tilt: 18}
+    out: {one: 0.686901972628, two: 0.957994947795, bend: 83.595371874167, say: left}
+  - in: {which: 6, step: 10, turn: 28, tilt: 18}
+    out: {one: 0.900241256553, two: 0.957994947795, bend: 109.523350608416, say: left}
+  - in: {which: 7, step: -40, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 1.038149469007, bend: 103.345058979909, say: right}
+  - in: {which: 8, step: 40, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 1.297564765243, bend: 115.365455181555, say: right}
+  - in: {which: 9, step: -30, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 1.166067888247, bend: 92.748944735529, say: right}
+  - in: {which: 9, step: 0, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: rest}

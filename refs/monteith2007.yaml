@@ -1,0 +1,13 @@
+key: monteith2007
+type: article
+authors: ["Donald T. Monteith", "John L. Stoddard", "Christopher D. Evans", "Heleen A. de Wit", "Martin Forsius", "Tore Høgåsen", "Anders Wilander", "Brit Lisa Skjelkvåle", "Dean S. Jeffries", "Jussi Vuorenmaa", "Bill Keller", "Jiří Kopáček", "Josef Vesely"]
+title: "Dissolved organic carbon trends resulting from changes in atmospheric deposition chemistry"
+journal: Nature
+volume: 450
+pages: 537-540
+year: 2007
+doi: 10.1038/nature06316
+open: false
+note: "We read the abstract only: 522 lakes and streams in North America and northern Europe, 1990 to 2004."
+uses:
+  E2/07: "Why lakes that lose their acid can become browner."

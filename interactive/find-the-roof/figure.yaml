@@ -1,0 +1,47 @@
+# A3, chapter 1, section 4. Two peaks of 0.5 V and 0.02 V go through an amplifier, and the box behind it reads 1 V at most. The reader
+# chooses the gain. The noise comes from a fixed list and does not grow with the gain, for it arises behind the amplifier. Invented numbers.
+# The still picture is figs/A3/a3-01-find-the-roof.py.
+inputs:
+  - key: g
+    label: {en: "Gain", vi: "Độ khuếch đại"}
+    min: 1
+    max: 40
+    step: 1
+    start: 1
+readout:
+  - key: real
+    label: {en: "Large peak, as it should be", vi: "Đỉnh lớn, đúng ra phải là"}
+    unit: "V"
+    digits: 2
+  - key: shown
+    label: {en: "Large peak, on the screen", vi: "Đỉnh lớn, trên màn hình"}
+    unit: "V"
+    digits: 2
+  - key: small
+    label: {en: "Small peak", vi: "Đỉnh nhỏ"}
+    unit: "V"
+    digits: 2
+say:
+  whole:
+    en: "The large peak is whole. The small one is lost in the noise."
+    vi: "Đỉnh lớn còn nguyên. Đỉnh nhỏ chìm trong nhiễu."
+  touch:
+    en: "The large peak just touches the roof."
+    vi: "Đỉnh lớn vừa chạm mái."
+  flat:
+    en: "The large peak has a flat top. The small one begins to show."
+    vi: "Đỉnh lớn có ngọn phẳng. Đỉnh nhỏ bắt đầu hiện ra."
+  clear:
+    en: "The small peak is clear. Of the large one you know only that it is higher than the roof."
+    vi: "Đỉnh nhỏ hiện rõ. Về đỉnh lớn, bạn chỉ biết rằng nó cao hơn mái."
+checks:
+  - in: {g: 1}
+    out: {real: 0.5, shown: 0.5, small: 0.02, say: whole}
+  - in: {g: 2}
+    out: {real: 1, shown: 1, small: 0.04, say: touch}
+  - in: {g: 5}
+    out: {real: 2.5, shown: 1, small: 0.1, say: flat}
+  - in: {g: 20}
+    out: {real: 10, shown: 1, small: 0.4, say: clear}
+  - in: {g: 40}
+    out: {real: 20, shown: 1, small: 0.8, say: clear}

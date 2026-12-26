@@ -1,2 +1,0 @@
-- Added: Chapter 12 of F4, "Lines for Computers", in Vietnamese, with the Vietnamese labels of 50 figures.
-- Fixed: two sums in F4 Chapter 12 write their numbers in the form that each language can set in its own way, in English and in Vietnamese.

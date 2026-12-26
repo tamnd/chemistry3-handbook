@@ -1,0 +1,57 @@
+# P7, chapter 11. Where on the half circle is the point for one frequency? 5.0 and 25.7 ohm cm², 20 µF/cm². The slider is the power of ten of
+# the frequency. The still picture is figs/P7/p7-11-walk-the-half-circle.py.
+inputs:
+  - key: lg
+    label: {en: "Frequency, as a power of ten of a hertz", vi: "Tần số, là luỹ thừa của mười tính bằng hertz"}
+    min: 0
+    max: 5
+    step: 0.05
+    start: 2.5
+readout:
+  - key: nu
+    label: {en: "Frequency", vi: "Tần số"}
+    unit: Hz
+    digits: 0
+  - key: level
+    label: {en: "Z′", vi: "Z′"}
+    unit: "ohm cm²"
+    digits: 1
+  - key: up
+    label: {en: "−Z″", vi: "−Z″"}
+    unit: "ohm cm²"
+    digits: 1
+  - key: layer
+    label: {en: "Height of the layer current, as a part of both heights together", vi: "Độ cao dòng của lớp điện so với tổng hai độ cao"}
+    unit: "%"
+    digits: 0
+say:
+  slow:
+    en: "A slow wave. Nearly all of the current goes over the border, and the point hardly moves any more."
+    vi: "Sóng chậm. Gần như toàn bộ dòng đi qua ranh giới, và điểm hầu như không nhúc nhích nữa."
+  arc:
+    en: "In between. The layer and the step share the current."
+    vi: "Ở khoảng giữa. Lớp điện và bước phản ứng chia nhau dòng."
+  top:
+    en: "Close to the top. The layer and the step take equally much."
+    vi: "Gần đỉnh. Lớp điện và bước phản ứng nhận phần bằng nhau."
+  fast:
+    en: "A fast wave. The layer takes nearly all of the current, and only the liquid is left to see."
+    vi: "Sóng nhanh. Lớp điện nhận gần hết dòng, và chỉ còn thấy chất lỏng."
+# By hand for the start: 316.2 Hz gives x = 6.2832 times 316.2 times 5.14e-4 = 1.0213, so 5 + 25.7 / 2.0430 = 17.58.
+checks:
+  - in: {lg: 2.5}
+    out: {nu: 316.22776601683796, level: 17.579515252104557, up: 12.847152914212392, size: 21.773577898456026, layer: 50.5262932216624, say: top}
+  - in: {lg: 0}
+    out: {nu: 1, level: 30.699731950767315, up: 0.0829987555904387, size: 30.69984414687464, layer: 0.3219160783848705, say: slow}
+  - in: {lg: 5}
+    out: {nu: 100000, level: 5.000246401294298, up: 0.07957670858906106, size: 5.000879575255382, layer: 99.69131584241914, say: fast}
+  - in: {lg: 1.5}
+    out: {nu: 31.622776601683793, level: 30.43471490570234, up: 2.5975855601294935, size: 30.545364986091972, layer: 9.266401675794153, say: arc}
+  - in: {lg: 2}
+    out: {nu: 100, level: 28.272652980973625, up: 7.516036511233935, size: 29.254635725312976, layer: 24.411680507337604, say: arc}
+  - in: {lg: 3}
+    out: {nu: 1000, level: 7.248461069329149, up: 7.261533743051143, size: 10.26011989087119, layer: 76.35686334547671, say: arc}
+  - in: {lg: 3.5}
+    out: {nu: 3162.2776601683795, level: 5.2440636498772175, up: 2.4925626845985427, size: 5.806295919139556, layer: 91.0815865943214, say: fast}
+  - in: {lg: 1}
+    out: {nu: 10, level: 30.673222725959256, up: 0.8291314253132388, size: 30.684426853319998, layer: 3.128519906498301, say: slow}

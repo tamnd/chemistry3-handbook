@@ -1,0 +1,57 @@
+# O2, chapter 10. The reader chooses one of five guests on the ring and the place of the newcomer E, and sees the drawings of the ion. The list has these
+# five guests and no free choice, and the newcomer is always the letter E. The still picture is figs/O2/o2-10-guest-chooser.py.
+inputs:
+  - key: guest
+    label: {en: "Guest: 1 CH₃, 2 OCH₃, 3 Cl, 4 CO₂CH₃, 5 N(CH₃)₃⁺", vi: "Nhóm thế có sẵn: 1 CH₃, 2 OCH₃, 3 Cl, 4 CO₂CH₃, 5 N(CH₃)₃⁺"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: place
+    label: {en: "Place of E: 1 ortho, 2 meta, 3 para", vi: "Vị trí của E: 1 ortho, 2 meta, 3 para"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: drawings
+    label: {en: "Drawings of the ion", vi: "Số công thức của ion"}
+    digits: 0
+  - key: under
+    label: {en: "With the plus under the guest", vi: "Số công thức có dấu cộng ở nguyên tử carbon mang nhóm thế"}
+    digits: 0
+say:
+  push:
+    en: "Helps. The plus stands under the methyl group, and the group pushes electrons to it."
+    vi: "Giúp. Dấu cộng ở ngay nguyên tử carbon mang nhóm methyl, và nhóm này đẩy electron về phía đó."
+  pair:
+    en: "Helps. The plus stands under oxygen, and oxygen puts a pair into it. That is the fourth drawing, and it is the best one."
+    vi: "Giúp. Dấu cộng ở ngay nguyên tử carbon mang oxygen, và oxygen cho một cặp electron vào đó. Đó là công thức thứ tư, cũng là công thức tốt nhất."
+  mixed:
+    en: "Helps with a pair, and pulls at the same time. So this place is better than meta, but slower than a place of benzene."
+    vi: "Giúp bằng một cặp electron, đồng thời hút electron. Vì vậy vị trí này tốt hơn meta, nhưng vẫn chậm hơn một vị trí của benzene."
+  harm:
+    en: "Harms. The plus stands beside a guest that is poor itself. Of the drawings, the framed one is the worst."
+    vi: "Gây hại. Dấu cộng ở ngay cạnh một nhóm vốn đã nghèo electron. Trong các công thức, công thức có khung là xấu nhất."
+  apart:
+    en: "The plus never stands under this guest, so the guest cannot give its help here."
+    vi: "Dấu cộng không bao giờ ở nguyên tử carbon mang nhóm thế này, nên nhóm không giúp được ở đây."
+  spared:
+    en: "The plus never stands under this guest, so the guest does the least harm here. This is the least bad place."
+    vi: "Dấu cộng không bao giờ ở nguyên tử carbon mang nhóm thế này, nên nhóm gây hại ít nhất ở đây. Đây là vị trí ít xấu nhất."
+# Counted by hand in the nine drawings of each guest in Section 10.3.
+checks:
+  - in: {guest: 1, place: 1}
+    out: {drawings: 3, under: 1, say: push}
+  - in: {guest: 1, place: 2}
+    out: {drawings: 3, under: 0, say: apart}
+  - in: {guest: 2, place: 3}
+    out: {drawings: 4, under: 1, say: pair}
+  - in: {guest: 2, place: 2}
+    out: {drawings: 3, under: 0, say: apart}
+  - in: {guest: 3, place: 1}
+    out: {drawings: 4, under: 1, say: mixed}
+  - in: {guest: 4, place: 3}
+    out: {drawings: 3, under: 1, say: harm}
+  - in: {guest: 5, place: 2}
+    out: {drawings: 3, under: 0, say: spared}

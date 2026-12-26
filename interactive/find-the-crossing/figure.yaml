@@ -1,0 +1,57 @@
+# P7, chapter 12. Which line changes the loss, and which one only the voltage? The lines are invented: iron gives 1 µA/cm² at -0.610 V and ten
+# times as much for each 0.118 V. The still picture is figs/P7/p7-12-find-the-crossing.py.
+inputs:
+  - key: ceiling
+    label: {en: "Ceiling of oxygen, µA/cm²", vi: "Trần của oxygen, µA/cm²"}
+    min: 2
+    max: 200
+    step: 0.4
+    start: 21.6
+  - key: eager
+    label: {en: "Iron line: powers of ten more", vi: "Đường của sắt: nhiều hơn mấy luỹ thừa của mười"}
+    min: -1
+    max: 1
+    step: 0.1
+    start: 0
+readout:
+  - key: e
+    label: {en: "Potential of the crossing", vi: "Thế tại giao điểm"}
+    unit: V
+    digits: 3
+  - key: j
+    label: {en: "Current density of the loss", vi: "Mật độ dòng của phần sắt mất đi"}
+    unit: "µA/cm²"
+    digits: 1
+  - key: loss
+    label: {en: "Loss in a year", vi: "Hao mòn trong một năm"}
+    unit: "µm"
+    digits: 0
+say:
+  start:
+    en: "This is the crossing of the text. Move one slider at a time."
+    vi: "Đây là giao điểm trong bài. Hãy kéo từng thanh trượt một."
+  oxygen:
+    en: "The ceiling of oxygen changed. The loss changed with it, by the same factor, and the voltage moved a little."
+    vi: "Trần của oxygen đã đổi. Hao mòn đổi theo cùng một tỉ lệ, còn thế chỉ dịch đi một ít."
+  iron:
+    en: "Only the iron line moved. The voltage is another one, and the loss is the same as before."
+    vi: "Chỉ có đường của sắt dịch đi. Thế đã khác, còn hao mòn vẫn như cũ."
+  both:
+    en: "Both lines moved. The loss follows the oxygen, and the voltage follows both."
+    vi: "Cả hai đường đều dịch đi. Hao mòn đi theo oxygen, còn thế đi theo cả hai."
+# By hand for the start: lg 21.6 = 1.3345, and -0.610 + 0.118 times 1.3345 is -0.4525.
+checks:
+  - in: {ceiling: 21.6, eager: 0}
+    out: {e: -0.452534457364, j: 21.6, loss: 250.56, say: start}
+  - in: {ceiling: 10.8, eager: 0}
+    out: {e: -0.488055996853, j: 10.8, loss: 125.28, say: oxygen}
+  - in: {ceiling: 21.6, eager: 1}
+    out: {e: -0.570534457364, j: 21.6, loss: 250.56, say: iron}
+  - in: {ceiling: 200, eager: -1}
+    out: {e: -0.220478460512, j: 200, loss: 2320, say: both}
+  - in: {ceiling: 2, eager: 1}
+    out: {e: -0.692478460512, j: 2, loss: 23.2, say: both}
+  - in: {ceiling: 2, eager: -1}
+    out: {e: -0.456478460512, j: 2, loss: 23.2, say: both}
+  - in: {ceiling: 200, eager: 1}
+    out: {e: -0.456478460512, j: 200, loss: 2320, say: both}

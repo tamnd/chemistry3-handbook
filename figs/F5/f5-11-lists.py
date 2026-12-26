@@ -23,9 +23,9 @@ def two_lists(c):
     at = put(layout(ACETONE, SOLVENT), (2.2, 2.5), 1.2)
     net(c, ACETONE, at, r=0.32, numbers=tags(ACETONE, at), inks={2: CHOSEN})
     c.text((6.4, 5.05), STRUT + "list of atoms", color=RAW)
-    c.text((10.9, 5.05), STRUT + "list of bonds", color=RAW)
+    c.text((10.95, 5.05), STRUT + "list of bonds", color=RAW)
     table.Table(c, [[str(k), s] for k, s in enumerate(ACETONE.atoms, 1)], head=["number", "symbol"], widths=[1.5, 1.6], height=0.72, at=(4.85, 4.6))
-    t = table.Table(c, [[str(a), str(b), str(o)] for a, b, o in ACETONE.bonds], head=["atom", "atom", "order"], widths=[1.4, 1.4, 1.5], height=0.72, at=(8.75, 4.6))
+    t = table.Table(c, [[str(a), str(b), str(o)] for a, b, o in ACETONE.bonds], head=["atom", "atom", "order"], widths=[1.75, 1.75, 1.2], height=0.72, at=(8.6, 4.6))
     for k, (a, b, _) in enumerate(ACETONE.bonds):
         t.tint(row=k, col=(a, b).index(2))
 

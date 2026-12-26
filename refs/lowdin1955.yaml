@@ -1,0 +1,15 @@
+key: lowdin1955
+type: article
+authors: [Per-Olov Löwdin]
+title: "Quantum Theory of Many-Particle Systems. III. Extension of the Hartree-Fock Scheme to Include Degenerate Systems and Correlation Effects"
+journal: Physical Review
+volume: 97
+pages: "1509-1520"
+year: 1955
+doi: 10.1103/PhysRev.97.1509
+url: https://doi.org/10.1103/PhysRev.97.1509
+accessed: 2026-12-24
+open: false
+note: "Not read by us: only the title and the record at Crossref. Other works name it for the definition of the correlation energy."
+uses:
+  Q1/14: "Only the title, in the note on the history of the name."

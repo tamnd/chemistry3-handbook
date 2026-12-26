@@ -1,0 +1,12 @@
+key: crookes1899
+type: book
+title: "The Wheat Problem, Based on Remarks Made in the Presidential Address to the British Association at Bristol in 1898"
+authors: [William Crookes]
+publisher: "John Murray, London"
+year: 1899
+url: https://archive.org/details/wheatproblembase00croorich
+accessed: 2026-12-24
+open: true
+note: "The pages 3, 8, 9, 11 to 13, 33, 41, 45 and 46 were compared with the picture of the scan, and the other pages with its machine-read text."
+uses:
+  F6/12: "The address, its tables, and the reply of Atkinson."

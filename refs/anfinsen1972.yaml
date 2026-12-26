@@ -1,0 +1,12 @@
+key: anfinsen1972
+type: web
+authors: [Christian B. Anfinsen]
+title: "Studies on the principles that govern the folding of protein chains. Nobel Lecture, December 11, 1972"
+publisher: The Nobel Foundation
+year: 1972
+url: https://www.nobelprize.org/uploads/2018/06/anfinsen-lecture.pdf
+accessed: 2026-12-24
+open: true
+note: "Nobel lecture of 11 December 1972, read in the copy of the Nobel Foundation."
+uses:
+  B1/05: "The opening and closing of ribonuclease, the scrambled protein and the thermodynamic hypothesis."

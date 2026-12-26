@@ -1,0 +1,11 @@
+key: dwdcdc2026
+type: web
+title: "Climate Data Center: hourly station observations of moisture for Germany"
+publisher: Deutscher Wetterdienst
+year: 2026
+url: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/hourly/moisture/recent/
+accessed: 2026-12-24
+open: true
+note: "The archives of the stations 3987 (Potsdam) and 4271 (Warnemünde) and the description of the data. The hours are in UTC. The rows of the recent folder have the quality mark 3, automatic control and correction, and the service says that their control is not finished. Licence CC BY 4.0."
+uses:
+  T1/06: "The day of 12 August 2026 at two stations, in data/T1/two-stations."

@@ -74,7 +74,7 @@ Phản ứng nằm sau lời cảnh báo, và những gì đứng ở hai vế c
 :::
 
 ::: pitfall pit:fro-never-mix (Không phải thí nghiệm)
-**Không bao giờ được thử điều này.** Chlorine làm hại mắt và phổi, và ở nhà không có cửa sổ nào làm cho nó an toàn. Thuốc tẩy không được gặp một sản phẩm nào khác, kể cả giấm, chất tẩy cặn vôi, nước tẩy bồn cầu và mọi thứ có ammonia (amoniac). Mỗi lần chỉ một sản phẩm, lấy từ chính chai của nó, và xả sạch rồi mới dùng sản phẩm tiếp theo (@pit:lau-one-bleach). Nếu không khí trong phòng trở nên khó chịu, hãy ra ngoài ngay và đưa những người khác ra cùng. Sau đó, từ bên ngoài, gọi trung tâm chống độc hoặc số cấp cứu. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
+**Không bao giờ được thử điều này.** Chlorine làm hại mắt và phổi, và ở nhà không có cửa sổ nào làm cho nó an toàn. Thuốc tẩy không được gặp một sản phẩm nào khác, kể cả giấm, chất tẩy cặn vôi, nước tẩy bồn cầu và mọi thứ có ammonia (amoniac). Mỗi lần chỉ một sản phẩm, lấy từ chính chai của nó, và xả sạch rồi mới dùng sản phẩm tiếp theo (@pit:lau-one-bleach). Nếu không khí trong phòng trở nên khó chịu, hãy ra ngoài ngay và đưa những người khác ra cùng. Sau đó, từ bên ngoài, gọi trung tâm chống độc hoặc số cấp cứu. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 :::
 
 Những người ngày nào cũng làm việc với các sản phẩm này cũng đã bị hại. Trong một nhà hàng ở bang New Jersey, có người mở máy rửa bát, và hơi khói bốc ra. Một sản phẩm chống cặn vôi và một loại thuốc tẩy đã gặp nhau trong máy. Người ấy bị hen, và đã qua đời [@njbleach2026].

@@ -1,0 +1,43 @@
+# O3, chapter 6. A hill -a x^2 and a valley b x^2 get the same tilt, -s x. The top of the hill goes to -s/(2a), the bottom of the valley to s/(2b).
+# The still picture is figs/O3/o3-06-two-parabolas.py.
+inputs:
+  - key: s
+    label: {en: "Tilt, down to the right", vi: "Độ nghiêng, dốc xuống bên phải"}
+    min: -2
+    max: 2
+    step: 0.1
+    start: 1
+  - key: a
+    label: {en: "How sharp the hill is", vi: "Đồi nhọn đến mức nào"}
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 1
+  - key: b
+    label: {en: "How narrow the valley is", vi: "Thung lũng hẹp đến mức nào"}
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: top
+    label: {en: "Way of the hilltop along the road", vi: "Đỉnh đồi dời đi dọc theo đường"}
+    digits: 2
+  - key: bottom
+    label: {en: "Way of the valley floor across the road", vi: "Đáy thung lũng dời đi ngang đường"}
+    digits: 2
+say:
+  level:
+    en: "No tilt. Hilltop and valley floor stand at their old places."
+    vi: "Không nghiêng. Đỉnh đồi và đáy thung lũng ở nguyên chỗ cũ."
+  opposite:
+    en: "The same tilt, and they go to opposite sides. The hilltop goes up the tilt, and the valley floor goes down the tilt."
+    vi: "Cùng một độ nghiêng mà chúng đi về hai phía. Đỉnh đồi đi về phía được nâng lên, còn đáy thung lũng đi về phía bị hạ xuống."
+# By hand: -1/(2*1) = -0.5 and 1/(2*0.5) = 1.
+checks:
+  - in: {s: 1, a: 1, b: 0.5}
+    out: {top: -0.5, bottom: 1, say: opposite}
+  - in: {s: -2, a: 0.5, b: 2}
+    out: {top: 2, bottom: -0.5, say: opposite}
+  - in: {s: 0, a: 1, b: 1}
+    out: {top: 0, bottom: 0, say: level}

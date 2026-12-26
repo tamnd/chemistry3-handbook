@@ -1,0 +1,15 @@
+key: persson2018
+type: article
+authors: [I. Persson]
+title: "Structure of Methanol Solvated Iodozinc(II) Complexes in Solution"
+journal: Journal of Solution Chemistry
+volume: 47
+pages: 560-567
+year: 2018
+doi: 10.1007/s10953-018-0737-9
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5871641/
+accessed: 2026-12-24
+open: true
+note: "Licence CC BY 4.0. Table 1 collects the constants of zinc with iodide in eight solvents from older papers."
+uses:
+  I2/09: "Zinc and iodide in eight solvents."

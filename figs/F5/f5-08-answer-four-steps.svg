@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-08-answer-four-steps from figs/F5/f5-08-lab.py, function answer_four; fig:mny-answer-four -->
-<metadata id="m3-figure">{"name": "f5-08-answer-four-steps", "source": "figs/F5/f5-08-lab.py", "function": "answer_four", "labels": ["fig:mny-answer-four"], "sha256": "2eea2074ad78c2c8da7ef1147fe64d6beef3c2835b54e55c1dab6f9c53557fca", "kind": "graph", "alt": "For the solution. The amounts of the four-step list over 10 seconds, from 1 of A and 1 of B. B falls almost to zero, A stops near 0.44, C climbs to 0.45 and vanishes again, D climbs to 0.11, and E climbs to 0.43."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-answer-four-steps", "source": "figs/F5/f5-08-lab.py", "function": "answer_four", "labels": ["fig:mny-answer-four"], "sha256": "e52395fdce5e5b14c2e1d576eff31ba6d0100610e3e344c8214d8a2ad587010b", "kind": "graph", "alt": "For the solution. The amounts of the four-step list over 10 seconds, from 1 of A and 1 of B. B falls almost to zero, A stops near 0.44, C climbs to 0.45 and vanishes again, D climbs to 0.11, and E climbs to 0.43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

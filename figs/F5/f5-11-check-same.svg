@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure f5-11-check-same from figs/F5/f5-11-same.py, function check; fig:gph-check-same -->
-<metadata id="m3-figure">{"name": "f5-11-check-same", "source": "figs/F5/f5-11-same.py", "function": "check", "labels": ["fig:gph-check-same"], "sha256": "0a51ac4048a35067ce4e5abd0eabca84dd1e0736cb48b78d1282285ea88de62f", "kind": "drawing", "alt": "Three pairs of drawings of points and lines. A: a chain with a branch at its left end, and a chain with a branch at its right end, five carbons each. B: a chain of five with a branch at the second carbon, and a chain of five with a branch at the third. C: a ring of six with a methyl group and an OH group, one corner between them, and the same ring with the two groups on the other side."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-check-same", "source": "figs/F5/f5-11-same.py", "function": "check", "labels": ["fig:gph-check-same"], "sha256": "a361b1564a2b97983ac537ee734c633a79bf0dfb1f241dab74668b37c8247d86", "kind": "drawing", "alt": "Three pairs of drawings of points and lines. A: a chain with a branch at its left end, and a chain with a branch at its right end, five carbons each. B: a chain of five with a branch at the second carbon, and a chain of five with a branch at the third. C: a ring of six with a methyl group and an OH group, one corner between them, and the same ring with the two groups on the other side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

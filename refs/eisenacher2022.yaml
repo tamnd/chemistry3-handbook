@@ -1,0 +1,15 @@
+key: eisenacher2022
+type: article
+authors: [M. Eisenacher, M. Venschott, D. Dylong, W. F. Hoelderich, J. Schütz, W. Bonrath]
+title: "Upgrading bio-based acetone to diacetone alcohol by aldol reaction using Amberlyst A26-OH as catalyst"
+journal: "Reaction Kinetics, Mechanisms and Catalysis"
+volume: 135
+number: 2
+year: 2022
+pages: "971-986"
+doi: 10.1007/s11144-022-02168-z
+url: https://d-nb.info/1252195044/34
+open: true
+note: "The balance between acetone and its aldol at several temperatures: 20.2 % at 0 °C. Licence CC BY 4.0. Read in the copy of the German National Library."
+uses:
+  O2/07: "The constant of acetone in Section 7.1."

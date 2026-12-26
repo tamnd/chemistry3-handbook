@@ -1,0 +1,26 @@
+id: cyclopentadienide
+name: cyclopentadienide ion
+formula: C5H5
+charge: -1
+smiles: "[CH-]1C=CC=C1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.851, 0]
+    - [0.263, 0.809]
+    - [-0.688, 0.5]
+    - [-0.688, -0.5]
+    - [0.263, -0.809]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [0, 1.176, 0]
+    - [1.172, 0.339, 0]
+    - [0.726, -0.927, 0]
+    - [-0.726, -0.927, 0]
+    - [-1.172, 0.339, 0]
+    - [0, 2.253, 0]
+    - [2.194, 0.678, 0]
+    - [1.333, -1.819, 0]
+    - [-1.333, -1.819, 0]
+    - [-2.194, 0.678, 0]

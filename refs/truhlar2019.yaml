@@ -11,3 +11,5 @@ url: https://www.osti.gov/biblio/1531182
 accessed: 2026-12-23
 open: true
 note: We read the abstract only, on the pages of OSTI. It says that the experiments tell how the cloud changes when an electron leaves, and that localized and delocalized orbitals can give the same total density. The quoted sentence is its last one.
+uses:
+  Q1/14: "That such experiments show functions between two states and not the orbitals of a determinant."

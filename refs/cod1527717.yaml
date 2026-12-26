@@ -9,3 +9,4 @@ open: true
 note: "C 1 2/c 1; the entry gives no temperature. From F. K. Larsen, R. G. Hazell and S. E. Rasmussen, 1969, pages 61 to 69 of volume 23."
 uses:
   I2/04: "The flat ion with four carbon atoms at 186 pm from nickel."
+  I2/08: "Nickel to carbon 185.9 and 186.1 pm and carbon to nitrogen 114.5 to 116.4 pm, for the row of six cyanides."

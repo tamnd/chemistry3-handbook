@@ -61,7 +61,7 @@ Dành cho @exr:fro-back-to-the-line. Manganese ở pH 0 với bốn dạng của
 :::
 
 ::: exercise exr:fro-salt-label {level=2 kind=context}
-**Đọc nhãn.** Hãy xem một gói muối iodine trong bếp nhà bạn hoặc ở cửa hàng. Dòng chữ nhỏ ghi potassium iodate (kali iotat), $\ce{KIO3}$, hoặc potassium iodide (kali iotua), $\ce{KI}$.
+**Đọc nhãn.** Hãy xem một gói muối iodine (muối i-ốt) trong bếp nhà bạn hoặc ở cửa hàng. Dòng chữ nhỏ ghi potassium iodate (kali iotat), $\ce{KIO3}$, hoặc potassium iodide (kali iotua), $\ce{KI}$.
 
 (a) Số oxi hoá của iodine trong mỗi chất là bao nhiêu?
 

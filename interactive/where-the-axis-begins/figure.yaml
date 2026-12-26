@@ -9,18 +9,18 @@ inputs:
     start: 86
 readout:
   - key: drawn
-    label: {en: "Bar 'ours' is so many times as high as bar A", vi: "Cột 'ours' cao gấp mấy lần cột A"}
+    label: {en: "Bar 'ours' is so many times as high as bar A", vi: "Cột 'của chúng tôi' cao gấp mấy lần cột A"}
     digits: 2
   - key: number
-    label: {en: "Number of 'ours' divided by number of A", vi: "Số của 'ours' chia cho số của A"}
+    label: {en: "Number of 'ours' divided by number of A", vi: "Số của 'của chúng tôi' chia cho số của A"}
     digits: 2
 say:
   cut:
     en: "This is the axis on the pack. The picture says 3.5 times, and the numbers say 1.06 times."
-    vi: "Đây là trục trên bao bì. Hình nói 3,5 lần, còn các con số nói 1,06 lần."
+    vi: "Đây là trục trên gói hàng. Hình nói 3,5 lần, còn các con số nói 1,06 lần."
   between:
     en: "The numbers over the bars have not changed. Only the picture has."
-    vi: "Các con số trên đầu cột không đổi. Chỉ có hình là đổi."
+    vi: "Các con số ở phía trên mỗi cột không đổi. Chỉ có hình là đổi."
   whole:
     en: "The axis begins at 0. Now the heights of the bars compare as the numbers do."
     vi: "Trục bắt đầu từ 0. Bây giờ chiều cao các cột so với nhau giống như các con số."

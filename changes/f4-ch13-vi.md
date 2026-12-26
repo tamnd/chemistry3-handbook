@@ -1,1 +1,0 @@
-- Added: Chapter 13 of F4, "Names in the World", in Vietnamese, with the Vietnamese labels of 45 figures and three interactive figures. All thirteen chapters of F4 are in Vietnamese now.

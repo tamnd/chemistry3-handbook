@@ -1,0 +1,16 @@
+key: gutte1971
+type: article
+authors: [Bernd Gutte, R. B. Merrifield]
+title: "The Synthesis of Ribonuclease A"
+journal: Journal of Biological Chemistry
+volume: 246
+number: 6
+year: 1971
+pages: 1922-1941
+doi: 10.1016/S0021-9258(18)62396-8
+url: https://doi.org/10.1016/S0021-9258(18)62396-8
+accessed: 2026-12-24
+open: true
+note: "The abstract was read and not the paper: the product had 78 percent of the activity of the natural enzyme. The abstract gives no yield for the whole way."
+uses:
+  O2/14: "How well the made enzyme worked."

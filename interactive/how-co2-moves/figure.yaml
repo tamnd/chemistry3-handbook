@@ -1,0 +1,53 @@
+# E2, chapter 6. How N2 and CO2 swing (fig:ghg-co2-moves). One swing has 24 parts. The atoms move so that the middle of the mass stays in its place.
+# The still picture is figs/E2/e2-06-n2-stays-dark.py.
+inputs:
+  - key: swing
+    label: {en: "Way to swing, 1 to 4", vi: "Kiểu dao động, từ 1 đến 4"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: time
+    label: {en: "Time, in parts of one swing", vi: "Thời gian, tính bằng phần của một dao động"}
+    min: 0
+    max: 24
+    step: 1
+    start: 6
+readout:
+  - key: apart
+    label: {en: "Plus and minus lie apart, in percent of a bond", vi: "Khoảng cách giữa dương và âm, phần trăm của liên kết"}
+    unit: ""
+    digits: 0
+say:
+  nitrogen:
+    en: "Two equal atoms. However long the bond is, plus and minus have the same middle. Nitrogen lets the light pass."
+    vi: "Hai nguyên tử giống nhau. Dù liên kết dài hay ngắn, điện tích dương và âm vẫn chung một tâm. Nitrogen để ánh sáng đi qua."
+  even:
+    en: "Both sides do the same, so the two polar bonds still cancel. This swing takes no infrared light."
+    vi: "Hai bên chuyển động như nhau, nên hai liên kết phân cực vẫn triệt tiêu nhau. Dao động này không hấp thụ ánh sáng hồng ngoại."
+  rest:
+    en: "For a moment the molecule passes through its place of rest, and the arrow is zero. Go on with the time."
+    vi: "Trong khoảnh khắc này phân tử đi qua vị trí cân bằng, và mũi tên bằng không. Hãy cho thời gian đi tiếp."
+  bend:
+    en: "The carbon is out of the line, and the arrow points from the minus to the plus. It turns round twelve parts later. This is the swing that takes the light of the ground."
+    vi: "Carbon lệch khỏi đường thẳng, và mũi tên chỉ từ điện tích âm đến điện tích dương. Mười hai phần sau nó đổi chiều. Đây là dao động hấp thụ ánh sáng của mặt đất."
+  side:
+    en: "One bond is longer than the other, so they no longer cancel. This swing takes light too, but at a beat where the ground sends hardly any."
+    vi: "Một liên kết dài hơn liên kết kia, nên chúng không còn triệt tiêu nhau. Dao động này cũng hấp thụ ánh sáng, nhưng ở nhịp mà mặt đất hầu như không phát ra."
+# By hand: the bend has C up by 0.40 of a bond and both O down by 0.40 x 12/32 = 0.15, so 0.55 at the most. The other one has 0.24 + 0.09 = 0.33.
+# Two parts of 24 are 30 degrees, with the sine 1/2.
+checks:
+  - in: {swing: 1, time: 6}
+    out: {apart: 0, say: nitrogen}
+  - in: {swing: 2, time: 5}
+    out: {apart: 0, say: even}
+  - in: {swing: 3, time: 6}
+    out: {apart: 55, say: bend}
+  - in: {swing: 3, time: 14}
+    out: {apart: 27.5, say: bend}
+  - in: {swing: 3, time: 12}
+    out: {apart: 0, say: rest}
+  - in: {swing: 4, time: 18}
+    out: {apart: 33, say: side}
+  - in: {swing: 4, time: 2}
+    out: {apart: 16.5, say: side}

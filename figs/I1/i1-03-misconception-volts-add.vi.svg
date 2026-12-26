@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.9pt" height="172.87pt" viewBox="0 0 349.9 172.87">
 <!-- figure i1-03-misconception-volts-add from figs/I1/i1-03-a-line-of-numbers.py, function volts_add; fig:fro-volts-add -->
-<metadata id="m3-figure">{"name": "i1-03-misconception-volts-add", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "volts_add", "labels": ["fig:fro-volts-add"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "909ad028b19c47dbf4e89a8b8a3bb416d6ac34bcc61e4aeff657425b2ba118aa", "alt": "Two cards for the step from iron(III) to iron. Left, crossed out: 0.769 minus 0.409 is 0.360 volts. Right, with a tick: one electron times 0.769 and two electrons times minus 0.409 are minus 0.049, divided by three electrons minus 0.016 volts."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-misconception-volts-add", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "volts_add", "labels": ["fig:fro-volts-add"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "039f4565e933943b63ed63bb4be2be9dbc099980122d94c54696f1a93b17138a", "alt": "Two cards for the step from iron(III) to iron. Left, crossed out: 0.769 minus 0.409 is 0.360 volts. Right, with a tick: one electron times 0.769 and two electrons times minus 0.409 are minus 0.049, divided by three electrons minus 0.016 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

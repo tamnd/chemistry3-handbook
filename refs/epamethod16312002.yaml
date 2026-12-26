@@ -1,0 +1,12 @@
+key: epamethod16312002
+type: report
+title: "Method 1631, Revision E: Mercury in Water by Oxidation, Purge and Trap, and Cold Vapor Atomic Fluorescence Spectrometry"
+publisher: "U.S. Environmental Protection Agency"
+number: "EPA-821-R-02-019"
+year: 2002
+url: https://www.epa.gov/sites/default/files/2015-08/documents/method_1631e_2002.pdf
+accessed: 2026-12-24
+open: true
+note: "Read for the detection limit of 0.2 ng/L, the lowest level for a number of 0.5 ng/L, and the rule for the field blank."
+uses:
+  E2/13: "Two limits of one method, and what sets them."

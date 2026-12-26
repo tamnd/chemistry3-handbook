@@ -1,0 +1,11 @@
+key: wikipediaamine2026
+type: web
+title: "Amine"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Amine
+accessed: 2026-12-24
+open: true
+note: "The angles at the nitrogen atom, about 109 degrees, the hill of about 7 kcal/mol for the turn of the umbrella, and the uses of amines. The papers that the page cites were not opened."
+uses:
+  O2/12: "The shape, the hill of the turn, and what amines are used for."

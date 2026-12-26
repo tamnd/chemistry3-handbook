@@ -1,0 +1,12 @@
+key: vanegas2024
+type: dataset
+authors: [Diana Vanegas]
+title: "Electrochemistry Boot Camp CV Data"
+publisher: Zenodo
+year: 2024
+url: https://zenodo.org/records/11179882
+accessed: 2026-12-24
+open: true
+note: "Data set, licence CC BY 4.0. The rows that the book uses are in data/P7/ferrocyanide-voltammograms."
+uses:
+  P7/10: "Voltammograms of ferrocyanide at five speeds, for the data lab."

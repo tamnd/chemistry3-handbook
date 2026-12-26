@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure a2-05-ring-strain from figs/A2/a2-05-ring-strain.py, function strain; fig:ifr-ring-strain -->
-<metadata id="m3-figure">{"name": "a2-05-ring-strain", "source": "figs/A2/a2-05-ring-strain.py", "function": "strain", "labels": ["fig:ifr-ring-strain"], "sha256": "047eae477a9403f647a741ca410abd8d4a1dc4e0d0283e95e0e18f1acf75f621", "kind": "graph", "alt": "Three points that rise from left to right: a ring of six at 1720, a ring of five at 1750, a ring of four at 1775. At each point stands the formula of the ring with its C=O."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-ring-strain", "source": "figs/A2/a2-05-ring-strain.py", "function": "strain", "labels": ["fig:ifr-ring-strain"], "sha256": "56d45bc960f9469171663ab8e13cff48bfea0dd7e8dd781e1a43f274906c662f", "kind": "graph", "alt": "Three points that rise from left to right: a ring of six at 1720, a ring of five at 1750, a ring of four at 1775. At each point stands the formula of the ring with its C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

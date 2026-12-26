@@ -1,0 +1,65 @@
+# F7, chapter 9. Carbon dioxide in its three patterns with the dipole arrow at each moment. The still picture is figs/F7/f7-09-at-rest-or-in-motion.py.
+# The checks: the dipole moment as charge times place with +2 on C and -1 on each O, two lengths and an angle, from vectors in Python.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern (1 both bonds together, 2 one longer and one shorter, 3 the bend)", vi: "Kiểu (1 hai liên kết cùng nhau, 2 một dài một ngắn, 3 uốn)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: swing
+    label: {en: "How far the atoms have gone, percent", vi: "Các nguyên tử đã đi bao xa, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 60
+readout:
+  - key: left
+    label: {en: "Left bond, Å", vi: "Liên kết trái, Å"}
+    digits: 2
+  - key: right
+    label: {en: "Right bond, Å", vi: "Liên kết phải, Å"}
+    digits: 2
+  - key: bend
+    label: {en: "Angle, degrees", vi: "Góc, độ"}
+    digits: 0
+  - key: along
+    label: {en: "Dipole arrow to the right, percent", vi: "Mũi tên lưỡng cực sang phải, phần trăm"}
+    digits: 0
+  - key: up
+    label: {en: "Dipole arrow upward, percent", vi: "Mũi tên lưỡng cực lên trên, phần trăm"}
+    digits: 0
+say:
+  rest:
+    en: "The molecule at rest. The ring says that it has no dipole moment. This holds for all three patterns."
+    vi: "Phân tử đứng yên. Vòng tròn cho biết nó không có moment lưỡng cực. Điều này đúng cho cả ba kiểu."
+  dark:
+    en: "Both bonds have the same length at each moment. The arrow stays zero, so infrared light finds nothing to pull."
+    vi: "Hai liên kết dài như nhau ở mọi lúc. Mũi tên vẫn bằng không, nên ánh sáng hồng ngoại không có gì để kéo."
+  band:
+    en: "The two oxygen atoms and the carbon atom do not cancel any more. The arrow changes during the swing, and infrared light can drive it."
+    vi: "Hai nguyên tử oxygen và nguyên tử carbon không còn triệt tiêu nhau. Mũi tên đổi trong lúc dao động, và ánh sáng hồng ngoại có thể đẩy nó."
+checks:
+  - in: {pattern: 1, swing: 0}
+    out: {left: 1.16, right: 1.16, bend: 180, along: 0, up: 0, say: rest}
+  - in: {pattern: 1, swing: 100}
+    out: {left: 1.43, right: 1.43, bend: 180, along: 0, up: 0, say: dark}
+  - in: {pattern: 1, swing: -60}
+    out: {left: 0.998, right: 0.998, bend: 180, along: 0, up: 0, say: dark}
+  - in: {pattern: 2, swing: 100}
+    out: {left: 1.53125, right: 0.78875, bend: 180, along: 100, up: 0, say: band}
+  - in: {pattern: 2, swing: -100}
+    out: {left: 0.78875, right: 1.53125, bend: 180, along: -100, up: 0, say: band}
+  - in: {pattern: 2, swing: 30}
+    out: {left: 1.271375, right: 1.048625, bend: 180, along: 30, up: 0, say: band}
+  - in: {pattern: 2, swing: 0}
+    out: {left: 1.16, right: 1.16, bend: 180, along: 0, up: 0, say: rest}
+  - in: {pattern: 3, swing: 100}
+    out: {left: 1.217960000369, right: 1.217960000369, bend: 144.506176316708, along: 0, up: 100, say: band}
+  - in: {pattern: 3, swing: -70}
+    out: {left: 1.188753555463, right: 1.188753555463, bend: 154.745033954337, along: 0, up: -70, say: band}
+  - in: {pattern: 3, swing: 20}
+    out: {left: 1.162373891009, right: 1.162373891009, bend: 172.675145020995, along: 0, up: 20, say: band}
+  - in: {pattern: 3, swing: 0}
+    out: {left: 1.16, right: 1.16, bend: 180, along: 0, up: 0, say: rest}

@@ -1,0 +1,14 @@
+key: matar2015
+type: article
+authors: [Samir Matar, Philippe Guionneau, Guillaume Chastanet]
+title: "Multiscale Experimental and Theoretical Investigations of Spin Crossover FeII Complexes: Examples of [Fe(phen)2(NCS)2] and [Fe(PM-BiA)2(NCS)2]"
+journal: International Journal of Molecular Sciences
+volume: 16
+number: 2
+year: 2015
+pages: "4007 to 4027"
+doi: 10.3390/ijms16024007
+open: true
+note: "CC BY 4.0."
+uses:
+  I2/06: "Another heat for [Fe(phen)2(NCS)2], about 11 kJ/mol."

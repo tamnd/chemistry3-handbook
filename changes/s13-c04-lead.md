@@ -1,1 +1,0 @@
-- Fixed: the two kinds of lead in S13, Chapter 4, have the numbers of an open source, 207.2 and 206.6. The figure and the note on the history follow it.

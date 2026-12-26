@@ -1,0 +1,57 @@
+# O3, chapter 4. The methoxide ion with none to four water molecules round its oxygen atom. The places are a model built by hand: H...O 1.7 angstroms, three
+# molecules at 110 degrees to the C-O bond and the fourth on the line of the bond. The heats are those of methoxide in data/O3/three-scales/extract/waters.csv, measured in
+# the gas (100, 80.3, 61.9 and 46.0 kJ/mol). The still picture is figs/O3/o3-04-solvent-shell-turn.py.
+uses: space
+inputs:
+  - key: n
+    label: {en: "Water molecules", vi: "Số phân tử nước"}
+    min: 0
+    max: 4
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 95
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 45
+readout:
+  - key: last
+    label: {en: "Heat that the last one set free, in the gas", vi: "Nhiệt phân tử cuối cùng toả ra, trong pha khí"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: sum
+    label: {en: "All of them together", vi: "Tất cả cộng lại"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  bare:
+    en: "The bare ion. Its minus sits on one oxygen atom, and nothing holds it. So it is in the gas."
+    vi: "Ion trần. Điện tích âm nằm trên một nguyên tử oxygen và không có gì giữ nó. Trong pha khí là như vậy."
+  some:
+    en: "Each water molecule points one hydrogen atom at the oxygen atom. Each one that joins sets less heat free than the one before."
+    vi: "Mỗi phân tử nước hướng một nguyên tử hydrogen về phía nguyên tử oxygen. Phân tử đến sau toả ít nhiệt hơn phân tử đến trước."
+  three:
+    en: "Three water molecules. Turn the ion and look for the side where a fourth one finds room. Then set the number to 4."
+    vi: "Ba phân tử nước. Hãy xoay ion và tìm phía còn chỗ cho phân tử thứ tư. Sau đó đặt số phân tử là 4."
+  four:
+    en: "In this model the fourth one stands on the side away from the carbon atom. It sets 46 kJ/mol free, nearly the 44 that it gets in plain water."
+    vi: "Trong mô hình này, phân tử thứ tư đứng ở phía đối diện nguyên tử carbon. Nó toả 46 kJ/mol, gần bằng 44 kJ/mol khi hoà vào nước thường."
+# The sums by hand: 100 + 80.3 = 180.3, + 61.9 = 242.2, + 46.0 = 288.2.
+checks:
+  - in: {n: 0, turn: 0, tilt: 0}
+    out: {last: 0, sum: 0, say: bare}
+  - in: {n: 1, turn: 90, tilt: -90}
+    out: {last: 100, sum: 100, say: some}
+  - in: {n: 2, turn: 20, tilt: 10}
+    out: {last: 80.3, sum: 180.3, say: some}
+  - in: {n: 3, turn: 95, tilt: 45}
+    out: {last: 61.9, sum: 242.2, say: three}
+  - in: {n: 4, turn: -180, tilt: 90}
+    out: {last: 46, sum: 288.2, say: four}

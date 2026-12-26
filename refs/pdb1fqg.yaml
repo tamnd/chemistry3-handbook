@@ -1,0 +1,12 @@
+key: pdb1fqg
+type: dataset
+authors: [N. C. Strynadka, H. Adachi, S. E. Jensen, K. Johns, A. Sielecki, C. Betzel, K. Sutoh, M. N. James]
+title: "1FQG: Molecular structure of the acyl-enzyme intermediate in TEM-1 beta-lactamase"
+publisher: Protein Data Bank
+year: 2000
+url: https://www.rcsb.org/structure/1FQG
+accessed: 2026-12-24
+open: true
+note: "The paper is strynadka1992. In this enzyme a glutamate has been changed to an asparagine, so that the opened penicillin stays on the serine. CC0."
+uses:
+  O2/14: "One link of 262 in the other form."

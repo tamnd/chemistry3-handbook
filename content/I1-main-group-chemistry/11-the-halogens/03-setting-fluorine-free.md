@@ -16,7 +16,7 @@ Chloride, at 1.360 V, has several substances above it. Fluoride has none in this
 
 ::: example ex:hal-no-taker (How hopeless is it?)
 Let ozone, the next one below, try to take an electron from fluoride. The voltage would be $2.075 - 2.889 = \qty{-0.814}{V}$. For each electron the constant of the equilibrium is $10^{E/0.05916}$ (@eq:ele-log-k), so
-$$ 10^{-0.814/0.05916} = 10^{-13.8}. $$
+$$ 10^{-\qty{0.814}{}/\qty{0.05916}{}} = 10^{-\qty{13.8}{}}. $$
 Fluorine goes the other way. It can take electrons from every ion in the list, and even from water. That is why nobody has ever seen a solution of fluorine in water.
 :::
 

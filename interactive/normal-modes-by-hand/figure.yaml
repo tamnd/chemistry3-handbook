@@ -1,0 +1,67 @@
+# P5, chapter 6. Both H atoms of water are pulled out of their places and let go, and the energy is shared by the three dances.
+# The springs are those of the text: 767.0, -9.43 and 70.26 N/m, bond 95.8 pm, angle 104.5 degrees. The model knows only the three
+# places and the table that turns bonds into dances. The still picture is figs/P5/p5-06-normal-modes-by-hand.py.
+inputs:
+  - key: left
+    label: {en: "Left bond pulled out (pm)", vi: "Kéo dài liên kết trái (pm)"}
+    min: -10
+    max: 10
+    step: 2
+    start: 10
+  - key: right
+    label: {en: "Right bond pulled out (pm)", vi: "Kéo dài liên kết phải (pm)"}
+    min: -10
+    max: 10
+    step: 2
+    start: 0
+  - key: open
+    label: {en: "Angle opened (degrees)", vi: "Mở rộng góc (độ)"}
+    min: -10
+    max: 10
+    step: 2
+    start: 0
+readout:
+  - key: step
+    label: {en: "Energy in the dance in step", vi: "Năng lượng trong điệu múa cùng nhịp"}
+    unit: "%"
+    digits: 1
+  - key: against
+    label: {en: "Energy in the dance against each other", vi: "Năng lượng trong điệu múa ngược nhau"}
+    unit: "%"
+    digits: 1
+  - key: bend
+    label: {en: "Energy in the bend", vi: "Năng lượng trong điệu múa gập"}
+    unit: "%"
+    digits: 1
+say:
+  rest:
+    en: "Nothing is pulled, so nothing moves. Choose a pull."
+    vi: "Không kéo gì nên không có gì chuyển động. Hãy chọn một cách kéo."
+  step:
+    en: "One dance: in step. Both bonds keep one beat for the whole time."
+    vi: "Một điệu múa: cùng nhịp. Cả hai liên kết giữ một nhịp suốt thời gian."
+  against:
+    en: "One dance: against each other. One bond gets longer while the other gets shorter, in one beat."
+    vi: "Một điệu múa: ngược nhau. Một liên kết dài ra trong khi liên kết kia ngắn lại, theo một nhịp."
+  bend:
+    en: "One dance: the bend. The angle swings and the bonds have almost nothing to do."
+    vi: "Một điệu múa: gập. Góc dao động, còn các liên kết hầu như không làm gì."
+  mix:
+    en: "More than one dance. Each has its own beat, so the curves of the bonds do not keep their height."
+    vi: "Nhiều hơn một điệu múa. Mỗi điệu có nhịp riêng, nên đường cong của các liên kết không giữ nguyên độ cao."
+# From Python, with the energy of the springs: the part of each dance is put into the table of springs, not into its place in cm-1.
+checks:
+  - in: {left: 10, right: 0, open: 0}
+    out: {bend: 0.04736416881111544, step: 49.33790310628668, against: 50.61473272490219, say: mix}
+  - in: {left: 10, right: 10, open: 0}
+    out: {bend: 0.09590748703915317, step: 99.90409251296089, against: 0.0, say: step}
+  - in: {left: 10, right: -10, open: 0}
+    out: {bend: 0.0, step: 0.0, against: 99.99999999999996, say: against}
+  - in: {left: 0, right: 0, open: 10}
+    out: {bend: 99.90409251296093, step: 0.09590748703915315, against: 0.0, say: bend}
+  - in: {left: 6, right: 4, open: -8}
+    out: {bend: 21.622938945187844, step: 75.3909340743172, against: 2.9861269804949635, say: mix}
+  - in: {left: -4, right: 2, open: 6}
+    out: {bend: 30.41949003609377, step: 7.637165501074918, against: 61.94334446283129, say: mix}
+  - in: {left: 0, right: 0, open: 0}
+    out: {bend: 0.0, step: 0.0, against: 0.0, say: rest}

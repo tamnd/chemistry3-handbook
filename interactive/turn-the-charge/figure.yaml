@@ -27,13 +27,13 @@ readout:
 say:
   best:
     en: "This is the lowest sum. Here one more small turn of the size costs as much as it saves."
-    vi: "Đây là tổng thấp nhất. Tại đây, đổi kích thước thêm một chút thì mất bao nhiêu cũng được lại bấy nhiêu."
+    vi: "Đây là tổng thấp nhất. Ở đây, vặn kích thước thêm một chút thì tốn bao nhiêu cũng bớt được bấy nhiêu."
   narrow:
     en: "The cloud is too narrow. If it gets wider, motion and push get cheaper by more than the pull loses."
     vi: "Đám mây quá hẹp. Nếu nó rộng ra, phần chuyển động và lực đẩy giảm nhiều hơn phần lực hút mất đi."
   wide:
     en: "The cloud is too wide. The electrons are far from the nucleus, and the pull loses more than the others save."
-    vi: "Đám mây quá rộng. Electron ở xa hạt nhân, và phần lực hút mất nhiều hơn phần hai chi phí kia tiết kiệm được."
+    vi: "Đám mây quá rộng. Các electron ở xa hạt nhân, và phần lực hút mất đi nhiều hơn phần hai khoản kia bớt được."
 checks:
   - in: {zeta: 2}
     out: {motion: 4, pull: -8, push: 1.25, sum: -2.75, say: narrow}

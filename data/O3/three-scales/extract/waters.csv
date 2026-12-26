@@ -1,0 +1,20 @@
+ion,water_number,heat_kJ_per_mol,from
+hydroxide,1,113,mean of 3
+hydroxide,2,73.6,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,3,67.8,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,4,50.2,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,5,48.1,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,6,46.9,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,7,43.5,"Meot-Ner (Mautner) and Speller, 1986"
+hydroxide,8,41,"Meot-Ner (Mautner) and Speller, 1986"
+methoxide,1,100,"Meot-Ner(Mautner), 1986"
+methoxide,2,80.3,"Meot-Ner(Mautner), 1986"
+methoxide,3,61.9,"Meot-Ner(Mautner), 1986"
+methoxide,4,46.0,"Meot-Ner(Mautner), 1986"
+chloride,1,60,mean of 11
+chloride,2,53,mean of 7
+chloride,3,48,mean of 7
+chloride,4,44,"Hiraoka, Mizuse, et al., 1988, 2"
+chloride,5,40,"Hiraoka, Mizuse, et al., 1988, 2"
+chloride,6,37,"Hiraoka, Mizuse, et al., 1988, 2"
+chloride,7,34,"Hiraoka, Mizuse, et al., 1988, 2"

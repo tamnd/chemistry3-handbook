@@ -26,7 +26,7 @@ Where the mass of one picogram is. The upper bar is the whole cell. The lower ba
 The cell has 0.70 pg of water. How many molecules is this?
 
 *Solution.* A picogram is $10^{-12}$ g. One mole of water has 18.0 g.
-$$ N = \frac{0.70 \times 10^{-12}\ \text{g}}{18.0\ \text{g/mol}} \times \const{N_A} = 2.3 \times 10^{10}. $$
+$$ N = \frac{\qty{0.70}{} \times 10^{-12}\ \text{g}}{\qty{18.0}{}\ \text{g/mol}} \times \const{N_A} = \qty{2.3}{} \times 10^{10}. $$
 
 *Check.* Water has 55 mol/L, and 0.70 fL of it is $0.70 \times 10^{-15}$ L. The product with $N_\mathrm{A}$ is $2.3 \times 10^{10}$ again. This is about three molecules of water for each person on Earth, in a thing that no eye can see.
 :::
@@ -35,7 +35,7 @@ $$ N = \frac{0.70 \times 10^{-12}\ \text{g}}{18.0\ \text{g/mol}} \times \const{N
 The cell has 0.165 pg of protein, and one mole of a mean protein has 33,000 g. How many proteins are there, and how many molecules of water for each?
 
 *Solution.*
-$$ N = \frac{0.165 \times 10^{-12}\ \text{g}}{33000\ \text{g/mol}} \times \const{N_A} = 3.0 \times 10^{6}. $$
+$$ N = \frac{\qty{0.165}{} \times 10^{-12}\ \text{g}}{33000\ \text{g/mol}} \times \const{N_A} = \qty{3.0}{} \times 10^{6}. $$
 Three million proteins. For each of them there are $2.34 \times 10^{10}/(3.01 \times 10^{6}) = 7800$ molecules of water.
 
 *Check.* A second way starts from one measured number. A litre of a bacterium has 0.19 to 0.24 kg of protein. With 1 fL this gives between 2 and 4 million molecules, says the book that collected such measurements [@bionumbersproteins2026]. Our 3 million are in the middle.
@@ -69,7 +69,7 @@ A *ribosome* is the machine that builds proteins. It is made of about fifty prot
 Glutamate has a concentration of about 100 mmol/L inside the cell. How many molecules is this, and how many for each protein?
 
 *Solution.* The room inside is $0.9 \times 10^{-15}$ L. So
-$$ N = c\,V N_\mathrm{A} = 0.100 \times 0.9 \times 10^{-15} \times 6.02 \times 10^{23} = 5.4 \times 10^{7}. $$
+$$ N = c\,V N_\mathrm{A} = \qty{0.100}{} \times \qty{0.9}{} \times 10^{-15} \times \qty{6.02}{} \times 10^{23} = \qty{5.4}{} \times 10^{7}. $$
 These are 54 million molecules, 18 for each protein.
 
 *Check.* All 54 million together weigh $0.100 \times 0.9 \times 10^{-15} \times 146 = 1.3 \times 10^{-14}$ g. This is 13 fg, or 4 percent of the dry mass. It fits into the 12 percent of other things.

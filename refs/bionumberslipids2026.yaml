@@ -1,0 +1,11 @@
+key: bionumberslipids2026
+type: web
+title: "Cell Biology by the Numbers: What lipids are most abundant in membranes?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-lipids-are-most-abundant-in-membranes/
+accessed: 2026-12-24
+open: true
+note: "Proteins take up about half of the area of a membrane."
+uses:
+  B1/11: "The share of the proteins in the area."

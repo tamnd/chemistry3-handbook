@@ -1,0 +1,11 @@
+key: handbookhematite
+type: web
+title: "Hematite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/hematite.pdf
+accessed: 2026-12-24
+open: true
+note: "Iron(III) oxide."
+uses:
+  I2/09: "Iron is found with oxygen."

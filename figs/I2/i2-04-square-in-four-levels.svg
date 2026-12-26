@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-04-square-in-four-levels from figs/I2/i2-04-square-in-four-levels.py, function square_in_four_levels; fig:cfs-square -->
-<metadata id="m3-figure">{"name": "i2-04-square-in-four-levels", "source": "figs/I2/i2-04-square-in-four-levels.py", "function": "square_in_four_levels", "labels": ["fig:cfs-square"], "sha256": "43af8f95f2e347b4bbca0f0dc1bb81ad94001338dd806ac4f383854fc16c9b39", "kind": "energy-profile", "alt": "Left the two shelves of the octahedron, plus 0.6 and minus 0.4. Right the four levels of a square: x squared minus y squared alone at the top at plus 2.0, xy at plus 1.0, then xz and yz together at minus 0.9, and z squared at minus 1.2. The distance between the two upper ones is the gap of the octahedron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-square-in-four-levels", "source": "figs/I2/i2-04-square-in-four-levels.py", "function": "square_in_four_levels", "labels": ["fig:cfs-square"], "sha256": "9ae9570045948e58532bbf97fa68b2b797f0e6ffba846e20bbd61854cf48ff5a", "kind": "energy-profile", "alt": "Left the two shelves of the octahedron, plus 0.6 and minus 0.4. Right the four levels of a square: x squared minus y squared alone at the top at plus 2.0, xy at plus 1.0, then xz and yz together at minus 0.9, and z squared at minus 1.2. The distance between the two upper ones is the gap of the octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

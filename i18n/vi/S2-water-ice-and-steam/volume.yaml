@@ -1,0 +1,30 @@
+code: S2
+title: Nước, nước đá và hơi nước
+description: >-
+  Ăn sáng xong, trong sân có một vũng nước. Ăn trưa xong thì không thấy nó nữa. Ai lấy mất nó? Trong quyển sách này, em đi theo một giọt nước: bay lên không khí, đọng xuống một chiếc lon lạnh, vào một khối nước đá rồi trở lại. Em vẽ những ngôi sao bằng nước, làm một đám mây trên chiếc thìa và đếm các giọt nước. Sách dành cho trẻ từ sáu đến tám tuổi. Người lớn đọc to cho trẻ nghe, và ở mỗi cặp trang có một lời nhắn giúp người lớn.
+slug: water-ice-and-steam
+level: elementary
+grades: [1, 2]
+budget: 309
+status: draft
+prerequisites: []
+math3: []
+phys3: []
+cas: []
+units: SI
+chapters:
+  - 01-the-lost-puddle
+  - 02-ice-in-your-hand
+  - 03-back-to-ice
+  - 04-ice-boats
+  - 05-steam-and-clouds
+  - 06-the-crying-can
+  - 07-rain-in-a-box
+  - 08-six-arms
+  - 09-drops-and-skins
+  - 10-water-everywhere
+  - 11-the-long-journey
+source: content/S2-water-ice-and-steam/volume.yaml
+source_hash: 0bab250c
+translator: agent:vi-2026-12
+reviewed_by: ""

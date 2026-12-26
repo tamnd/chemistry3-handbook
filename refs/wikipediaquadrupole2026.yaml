@@ -1,0 +1,11 @@
+key: wikipediaquadrupole2026
+type: web
+title: "Quadrupole mass analyzer"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Quadrupole_mass_analyzer
+accessed: 2026-12-25
+open: true
+note: "Read in part. The four rods, and a cell with argon, helium or nitrogen at about a thousandth of a torr. The papers that the page cites were not opened."
+uses:
+  A3/10: "The pressure and the gas in the cell between two sets of rods."

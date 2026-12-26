@@ -1,0 +1,55 @@
+# M1, chapter 9. A chain grows by lot from a mixture with as many A as B. The end decides which wheel is turned (def:cop-reactivity-ratio).
+# Three fixed model pairs without names: 1 is (4, 1/4), 2 is (0.1, 0.1), 3 is (1, 1). The lots are a fixed list, the same for each pair.
+# The still picture is figs/M1/m1-09-which-goes-next.py.
+inputs:
+  - key: pair
+    label: {en: "Pair of model monomers", vi: "Cặp monome mô hình"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: step
+    label: {en: "Growth steps", vi: "Số bước lớn lên"}
+    min: 0
+    max: 24
+    step: 1
+    start: 6
+readout:
+  - key: next
+    label: {en: "Chance that the next unit is A", vi: "Khả năng mắt xích kế tiếp là A"}
+    unit: "%"
+    digits: 0
+  - key: units
+    label: {en: "A in the chain", vi: "Số A trong mạch"}
+    digits: 0
+  - key: runs
+    label: {en: "Pieces of one kind", vi: "Số đoạn cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The chain has one unit, A. Nothing has grown yet. Look at the end and guess what comes."
+    vi: "Mạch có một mắt xích A. Chưa có gì lớn lên. Hãy nhìn đầu mạch và đoán xem cái gì tới."
+  same:
+    en: "Both ends take A in 80 of 100 cases. The wheel is the same whatever stands at the end, so the chain has no memory."
+    vi: "Cả hai đầu mạch đều lấy A trong 80 trên 100 trường hợp. Bánh xe không đổi dù đầu mạch là gì, nên mạch không có trí nhớ."
+  other:
+    en: "Each end takes the other kind in 91 of 100 cases. After each step the wheel is a new one, and A and B stand in turn."
+    vi: "Mỗi đầu mạch lấy loại kia trong 91 trên 100 trường hợp. Sau mỗi bước bánh xe đổi khác, và A với B đứng xen kẽ."
+  equal:
+    en: "Both ends take A and B equally often. The chain looks like throws of a coin."
+    vi: "Cả hai đầu mạch lấy A và B như nhau. Mạch trông như những lần tung đồng xu."
+checks:
+  - in: {pair: 2, step: 0}
+    out: {next: 9.0909, units: 1, runs: 1, say: start}
+  - in: {pair: 1, step: 0}
+    out: {next: 80, units: 1, runs: 1, say: start}
+  - in: {pair: 1, step: 24}
+    out: {next: 80, units: 21, runs: 9, say: same}
+  - in: {pair: 2, step: 6}
+    out: {next: 9.0909, units: 4, runs: 7, say: other}
+  - in: {pair: 2, step: 24}
+    out: {next: 90.9091, units: 13, runs: 22, say: other}
+  - in: {pair: 3, step: 12}
+    out: {next: 50, units: 9, runs: 7, say: equal}
+  - in: {pair: 3, step: 24}
+    out: {next: 50, units: 13, runs: 12, say: equal}

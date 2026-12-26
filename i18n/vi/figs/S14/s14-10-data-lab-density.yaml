@@ -1,0 +1,3 @@
+"temperature in °C": "nhiệt độ, °C"
+"missing to 1000 kg/m$^3$ (0 is at the top: higher means denser)": "còn thiếu so với 1000 kg/m$^3$ (0 ở trên cùng: cao hơn là đặc hơn)"
+"Empty axes with a fine grid. Temperature from 0 to 10 °C to the right. Up the side what is missing to 1000 kilograms per cubic metre, with 0 at the top and 0.30 at the bottom, so that a denser water has a higher point. One point is drawn: 0.098 at 1 °C.": "Hai trục trống trên một lưới ô nhỏ. Nhiệt độ từ 0 đến 10 °C đi sang phải. Trục đứng là phần còn thiếu so với 1000 kilôgam trên mét khối, 0 ở trên cùng và 0,30 ở dưới cùng, nên nước đặc hơn có điểm cao hơn. Đã vẽ sẵn một điểm: 0,098 ở 1 °C."

@@ -1,0 +1,15 @@
+id: acetylacetonate
+name: acetylacetonate ion
+formula: C5H7O2
+charge: -1
+smiles: "CC(=O)C=C(C)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.571]
+    - [-0.866, -0.071]
+    - [-0.866, 0.929]
+    - [0, -0.571]
+    - [0.866, -0.071]
+    - [1.732, -0.571]
+    - [0.866, 0.929]

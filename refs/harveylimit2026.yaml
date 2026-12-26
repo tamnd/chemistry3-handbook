@@ -11,3 +11,4 @@ open: true
 note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: nothing is copied. Three times the scatter of the blank for detection, ten times for a number, and the two kinds of wrong answers."
 uses:
   A1/11: "Ten times the scatter of the blank for a number."
+  A3/03: "Three times the scatter to detect, ten times for a number."

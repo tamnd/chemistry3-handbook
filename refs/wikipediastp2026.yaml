@@ -1,0 +1,11 @@
+key: wikipediastp2026
+type: web
+title: "Standard temperature and pressure"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Standard_temperature_and_pressure
+accessed: 2026-12-24
+open: true
+note: "0 °C and 100 kPa since 1982 (IUPAC), 0 °C and 101.325 kPa before; 15 °C and 101.325 kPa in ISO 13443 for natural gas. Molar volumes 22.711, 22.414 and 23.645 L/mol. We read this article and not the standards."
+uses:
+  T1/06: "Three agreements for the normal cubic metre, and the volume of a mole in each."

@@ -1,0 +1,11 @@
+key: wikipediaexchange2026
+type: web
+title: Exchange current density
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Exchange_current_density&oldid=1388903609
+accessed: 2026-12-24
+open: true
+note: "The version 1388903609 was read. Its table gives the exchange current density of proton reduction in sulfuric acid with 1 mol/kg on thirteen metals. We did not open the sources behind the table."
+uses:
+  P7/07: "The ladder of thirteen metals."

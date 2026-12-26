@@ -1,0 +1,45 @@
+# T1, chapter 7. A piston comes down on propane and butane, half of each, at 20 °C. The still picture is figs/T1/t1-07-lens-of-pressure.py.
+inputs:
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "bar"
+    min: 2
+    max: 7
+    step: 0.1
+    start: 2.5
+readout:
+  - key: gas
+    label: {en: "Vapour, percent of all molecules", vi: "Phần hơi, phần trăm số phân tử"}
+    digits: 0
+  - key: inliquid
+    label: {en: "Propane in the liquid, percent (0 when there is no liquid)", vi: "Propane trong lớp lỏng, phần trăm (0 khi chưa có chất lỏng)"}
+    digits: 0
+  - key: invapour
+    label: {en: "Propane in the vapour, percent (0 when there is no vapour)", vi: "Propane trong lớp hơi, phần trăm (0 khi hết hơi)"}
+    digits: 0
+say:
+  vapour:
+    en: "All is vapour. The point is below the lens. The first drop comes at 3.33 bar."
+    vi: "Tất cả là hơi. Điểm nằm dưới thấu kính. Giọt lỏng đầu tiên xuất hiện ở 3,33 bar."
+  both:
+    en: "Two layers. The ends of the level line are the shares in the liquid and in the vapour."
+    vi: "Có hai lớp. Hai đầu đoạn nằm ngang là tỉ lệ propane trong chất lỏng và trong hơi."
+  liquid:
+    en: "All is liquid. The last bubble went away at 5.22 bar, and more pressure changes little."
+    vi: "Tất cả là chất lỏng. Bọt hơi cuối cùng biến mất ở 5,22 bar, và nén thêm thì hầu như không đổi gì."
+# By hand, at 4.2 bar: x = (4.2 - 2.08)/(8.36 - 2.08) = 0.3376, y = 0.3376 x 8.36/4.2 = 0.6719, vapour = (0.5 - 0.3376)/(0.6719 - 0.3376) = 0.486.
+checks:
+  - in: {p: 2}
+    out: {gas: 100, inliquid: 0, invapour: 50, say: vapour}
+  - in: {p: 3.3}
+    out: {gas: 100, inliquid: 0, invapour: 50, say: vapour}
+  - in: {p: 3.4}
+    out: {gas: 94.51368524, inliquid: 21.01910828, invapour: 51.68227801, say: both}
+  - in: {p: 4.2}
+    out: {gas: 48.57583454, inliquid: 33.75796178, invapour: 67.19441917, say: both}
+  - in: {p: 5.2}
+    out: {gas: 1.054852321, inliquid: 49.68152866, invapour: 79.87261146, say: both}
+  - in: {p: 5.3}
+    out: {gas: 0, inliquid: 50, invapour: 0, say: liquid}
+  - in: {p: 7}
+    out: {gas: 0, inliquid: 50, invapour: 0, say: liquid}

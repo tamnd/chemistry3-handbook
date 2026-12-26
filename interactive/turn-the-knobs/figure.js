@@ -26,7 +26,7 @@ chbFigure("turn-the-knobs", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", k, y, at = [m.one, m.two];
       out.push(tick(LEFT, TOP - 4, LEFT, LOW), tick(LEFT, LOW, RIGHT + 4, LOW));
       for (k = 0; k <= 80; k += 20) out.push(tick(LEFT - 4, Y(k), LEFT, Y(k)), word(LEFT - 8, Y(k) + 4, String(k), "end"), tick(X(k), LOW, X(k), LOW + 4), word(X(k), LOW + 18, String(k)));
-      out.push(word(LEFT + 6, 14, vi ? "tìm thấy, sau khi sửa, µmol/L" : "found, after the correction, µmol/L", "start"), word(RIGHT, LOW + 38, vi ? "có thật, µmol/L" : "what is there, µmol/L", "end"));
+      out.push(word(LEFT + 6, 14, vi ? "tìm được, sau khi hiệu chỉnh, µmol/L" : "found, after the correction, µmol/L", "start"), word(RIGHT, LOW + 38, vi ? "cái có ở đó, µmol/L" : "what is there, µmol/L", "end"));
       out.push(path([[0, 0], [90, 90]], LINE, 1.6, true));
       out.push(path([[0, m.sample], [m.sample, m.sample], [m.sample, 0]], DOT, 1.8), word(RIGHT + 12, Y(m.sample) + 4, (vi ? "mẫu: " : "sample: ") + t.num(m.sample, 1), "start", DOT));
       for (k = 0; k < 2; k++) {
@@ -34,7 +34,7 @@ chbFigure("turn-the-knobs", (function () {
         out.push(path([[KNOWN[k], KNOWN[k]], [KNOWN[k], at[k]]], GAP, 2));
         out.push('<rect x="' + (X(KNOWN[k]) - 5).toFixed(1) + '" y="' + (y - 5).toFixed(1) + '" width="10" height="10" style="' + ink("fill", CONTROL) + '"/>');
       }
-      out.push(word(RIGHT + 12, LOW - 24, vi ? "hai mẫu kiểm tra" : "two controls", "start", CONTROL), '<rect x="' + (RIGHT - 4) + '" y="' + (LOW - 33) + '" width="10" height="10" style="' + ink("fill", CONTROL) + '"/>');
+      out.push(word(RIGHT + 12, LOW - 24, vi ? "hai mẫu kiểm soát" : "two controls", "start", CONTROL), '<rect x="' + (RIGHT - 4) + '" y="' + (LOW - 33) + '" width="10" height="10" style="' + ink("fill", CONTROL) + '"/>');
       return out.join("");
     },
   };

@@ -1,0 +1,8 @@
+"today": "hôm nay"
+"5 days ago": "5 ngày trước"
+"10 days ago": "10 ngày trước"
+"all older days": "mọi ngày cũ hơn"
+"together: 0.04": "gộp lại: 0,04"
+"$z_\\mathrm{new} = 0.2\\,x + 0.8\\,z_\\mathrm{old}$": "$z_\\text{mới} = 0{,}2\\,x + 0{,}8\\,z_\\text{cũ}$"
+"each bar is 0.8 times the one to its right": "mỗi thanh bằng 0,8 lần thanh ở bên phải nó"
+"Fourteen bars in the order of the days, today on the right. Today has 0.20 of the vote, yesterday 0.16, then 0.13, 0.10, 0.08 and so on, down to 0.01 thirteen days ago. An arrow says that all older days together have 0.04.": "Mười bốn thanh theo thứ tự các ngày, hôm nay ở bên phải. Hôm nay có 0,20 lá phiếu, hôm qua có 0,16, rồi 0,13; 0,10; 0,08 và cứ thế, xuống đến 0,01 ở mười ba ngày trước. Một mũi tên nói rằng mọi ngày cũ hơn gộp lại có 0,04."

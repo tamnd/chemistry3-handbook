@@ -1,0 +1,60 @@
+# P7, chapter 10. The computed voltammogram of a fast couple (D = 7e-10 m²/s, one electron, 25 °C) for a scan speed and a concentration. The two dashed marks stand at the peaks of
+# the first curve and never move. The still picture is figs/P7/p7-10-change-the-speed.py.
+inputs:
+  - key: v
+    label: {en: "Scan speed (V/s)", vi: "Tốc độ quét (V/s)"}
+    min: 0.1
+    max: 1.6
+    step: 0.1
+    start: 0.4
+  - key: c
+    label: {en: "Partner (mmol/L)", vi: "Chất phản ứng (mmol/L)"}
+    min: 0.5
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: j
+    label: {en: "First peak", vi: "Đỉnh thứ nhất"}
+    unit: "µA/cm²"
+    digits: 0
+  - key: wide
+    label: {en: "Distance of the two peaks", vi: "Khoảng cách giữa hai đỉnh"}
+    unit: mV
+    digits: 0
+  - key: part
+    label: {en: "Peak divided by concentration and by the root of the speed", vi: "Đỉnh chia cho nồng độ và cho căn bậc hai của tốc độ"}
+    digits: 0
+  - key: len
+    label: {en: "Length of the hollow at the peak", vi: "Bề dài của vùng vơi lúc có đỉnh"}
+    unit: "µm"
+    digits: 1
+say:
+  first:
+    en: "This is the curve of the chapter. Make the scan four times faster: the peak gets two times as high and stays at its place."
+    vi: "Đây là đường cong của chương. Hãy quét nhanh gấp bốn: đỉnh cao gấp đôi và vẫn đứng ở chỗ cũ."
+  fast:
+    en: "A faster scan has a higher peak, by the root of the speed. The hollow had less time, so it is shorter and steeper. The two marks do not move."
+    vi: "Quét nhanh hơn thì đỉnh cao hơn, theo căn bậc hai của tốc độ. Vùng vơi có ít thời gian hơn, nên ngắn hơn và dốc hơn. Hai vạch không di chuyển."
+  more:
+    en: "Only the concentration has changed. The whole curve is stretched in the same ratio. The hollow is as long as before."
+    vi: "Chỉ có nồng độ thay đổi. Cả đường cong được kéo cao theo cùng một tỉ số. Vùng vơi vẫn dài như trước."
+  both:
+    en: "Speed and concentration both change the height. Divide by both, and the same number is left each time. The two marks do not move."
+    vi: "Tốc độ và nồng độ đều làm đổi chiều cao. Hãy chia cho cả hai, và lần nào cũng còn lại cùng một số. Hai vạch không di chuyển."
+# computed again in Python: all steps as one set of linear equations, the top of the parabola from its coefficients, the length from the slope at the metal
+checks:
+  - in: {v: 0.1, c: 1}
+    out: {j: 224.68463080153643, wide: 58.150090101758636, part: 710.5151885668788, len: 22.601255082144053, say: first}
+  - in: {v: 0.4, c: 1}
+    out: {j: 449.36926160307286, wide: 58.150090101758636, part: 710.5151885668788, len: 11.300627541072027, say: fast}
+  - in: {v: 1.6, c: 1}
+    out: {j: 898.7385232061457, wide: 58.150090101758636, part: 710.5151885668788, len: 5.650313770536013, say: fast}
+  - in: {v: 0.1, c: 2}
+    out: {j: 449.36926160307286, wide: 58.150090101758636, part: 710.5151885668788, len: 22.601255082144053, say: more}
+  - in: {v: 0.1, c: 0.5}
+    out: {j: 112.34231540076821, wide: 58.150090101758636, part: 710.5151885668788, len: 22.601255082144053, say: more}
+  - in: {v: 1.6, c: 2}
+    out: {j: 1797.4770464122914, wide: 58.150090101758636, part: 710.5151885668788, len: 5.650313770536013, say: both}
+  - in: {v: 0.9, c: 1.5}
+    out: {j: 1011.0808386069139, wide: 58.150090101758636, part: 710.5151885668788, len: 7.533751694048019, say: both}

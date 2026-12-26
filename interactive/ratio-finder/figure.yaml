@@ -1,0 +1,49 @@
+# S15, chapter 5. The four steps from a slip to a formula, for four slips, with the number to multiply by. The still picture, for rust, is
+# figs/S15/s15-05-ratio-finder.py.
+inputs:
+  - key: slip
+    label: {en: "Slip: 1 dish A, 2 rust, 3 black oxide, 4 hard powder", vi: "Phiếu: 1 đĩa A, 2 gỉ sắt, 3 oxide đen, 4 bột cứng"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: times
+    label: {en: "Multiply by", vi: "Nhân với"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: first
+    label: {en: "First element", vi: "Nguyên tố thứ nhất"}
+    unit: ""
+    digits: 2
+  - key: second
+    label: {en: "Second element", vi: "Nguyên tố thứ hai"}
+    unit: ""
+    digits: 2
+say:
+  open:
+    en: "Not all numbers are whole. Do not round them. Try another number to multiply by."
+    vi: "Chưa phải mọi số đều nguyên. Đừng làm tròn. Hãy thử nhân với số khác."
+  found:
+    en: "All numbers are whole, and no smaller set is whole. This is the simplest formula."
+    vi: "Mọi số đều nguyên, và không có bộ số nguyên nào nhỏ hơn. Đây là công thức đơn giản nhất."
+  large:
+    en: "All numbers are whole, but a smaller number to multiply by was enough."
+    vi: "Mọi số đều nguyên, nhưng nhân với một số nhỏ hơn là đủ."
+# By hand: rust 69.9/55.85 = 1.2516 and 30.1/16.00 = 1.8813, ratio 1.503. Black oxide 72.4/55.85 = 1.2963 and 27.6/16.00 = 1.7250, ratio
+# 1.3307, times 3 it is 3.99. Dish A: 3.331, 6.647 and 3.331, ratio 2.00. Hard powder: 52.9/26.98 = 1.9607, 47.1/16.00 = 2.9438, 1.501.
+checks:
+  - in: {slip: 1, times: 1}
+    out: {first: 1, second: 2, third: 1, say: found}
+  - in: {slip: 2, times: 1}
+    out: {first: 1, second: 1.5, say: open}
+  - in: {slip: 2, times: 2}
+    out: {first: 2, second: 3.01, say: found}
+  - in: {slip: 3, times: 2}
+    out: {first: 2, second: 2.66, say: open}
+  - in: {slip: 3, times: 3}
+    out: {first: 3, second: 3.99, say: found}
+  - in: {slip: 4, times: 4}
+    out: {first: 4, second: 6.01, say: large}

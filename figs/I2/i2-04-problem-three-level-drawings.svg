@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-04-problem-three-level-drawings from figs/I2/i2-04-problem-three-level-drawings.py, function problem_three_level_drawings; fig:cfs-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-04-problem-three-level-drawings", "source": "figs/I2/i2-04-problem-three-level-drawings.py", "function": "problem_three_level_drawings", "labels": ["fig:cfs-three-drawings"], "sha256": "5691f74a9fb2bcce4d5c0f1f9b9facbc7984ecd2ccac47ffdc10a092ec3b5315", "kind": "energy-profile", "alt": "Three drawings of levels with a dashed line for the mean. J: three levels above the line at two parts and two below it at three parts. K: two levels above and three below. L: three levels above and two below, at the same distance from the line."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-problem-three-level-drawings", "source": "figs/I2/i2-04-problem-three-level-drawings.py", "function": "problem_three_level_drawings", "labels": ["fig:cfs-three-drawings"], "sha256": "e4f2d9b9a0fd387a33c0d560c88849f394656f684dfa8e9a38fb28ae5273d01f", "kind": "energy-profile", "alt": "Three drawings of levels with a dashed line for the mean. J: three levels above the line at two parts and two below it at three parts. K: two levels above and three below. L: three levels above and two below, at the same distance from the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

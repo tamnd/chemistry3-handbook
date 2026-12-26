@@ -1,0 +1,11 @@
+key: wikipediaglutamate2026
+type: web
+title: "Glutamate (neurotransmitter)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Glutamate_(neurotransmitter)
+accessed: 2026-12-24
+open: true
+note: "An estimate that glutamate works at more than nine out of ten of the synapses in the human brain. The papers that the page cites were not opened."
+uses:
+  O2/12: "How many gaps between nerves in the brain use glutamate."

@@ -15,7 +15,7 @@ inputs:
     start: 0
 readout:
   - key: back
-    label: {en: "HOI that goes back (percent)", vi: "HOI quay lại (phần trăm)"}
+    label: {en: "HOI that goes back (percent)", vi: "HOI quay về (phần trăm)"}
     digits: 1
   - key: op
     label: {en: "Order in peroxide", vi: "Bậc theo peroxide"}
@@ -29,7 +29,7 @@ readout:
 say:
   first:
     en: "The first end. The peroxide counts in full, as in the law of 2025."
-    vi: "Đầu thứ nhất. Peroxide tính đủ, như trong định luật năm 2025."
+    vi: "Đầu thứ nhất. Peroxide được tính đủ, như trong định luật năm 2025."
   middle:
     en: "In the middle. No order is a whole number: the fork is not decided."
     vi: "Ở giữa. Không bậc nào là số nguyên: ngã rẽ chưa ngả hẳn về bên nào."

@@ -1,0 +1,15 @@
+key: arrhenius1896
+type: article
+authors:
+  - "Svante Arrhenius"
+title: "On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground"
+journal: "Philosophical Magazine"
+volume: "41"
+number: "251"
+year: 1896
+pages: "237-276"
+doi: "10.1080/14786449608620846"
+open: true
+note: "Read in parts, in a scan: the beginning, the tables of the results, and the end."
+uses:
+  E2/06: "The first computation, by hand: 5 to 6 degrees for a doubling."

@@ -15,7 +15,7 @@ def way(c):
     y = 2.95
     for x, large in ((0.0, True), (6.9, False)):
         s = Sheet(c)
-        s.unit("warm", x + 1.9, y, "warm", w=1.15)
+        s.unit("warm", x + 1.9, y, "warm", w=1.5)
         s.unit("settle", x + 4.65, y, "settle", w=1.15)
         s.go(1, (x + 0.05, y), "warm", at=0.3)
         s.go(2, (x + 1.9, y + 2.2), "warm", into="top", at=0.25)

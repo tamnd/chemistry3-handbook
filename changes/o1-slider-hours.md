@@ -1,1 +1,0 @@
-- Fixed: O1 Chapter 11, the moving figure of the two controls shows its hours with two decimals, so that a warm flask no longer says "0.0 h".

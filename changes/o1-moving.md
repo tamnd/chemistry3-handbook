@@ -1,1 +1,0 @@
-- Added: O1 Chapters 4 and 14 have seven moving figures: the product from the arrow, eight arrows to refuse, the pair and its place in space, six molecules on the path with five gates, the chain that closes a ring, a walk on the map, and the twenty cards in a mixed order.

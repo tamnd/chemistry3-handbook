@@ -7,4 +7,6 @@ year: 1929
 url: https://archive.org/details/international-critical-tables_1929_6
 accessed: 2026-12-24
 open: true
-note: "Read as page images, pages 357 to 360: magnetic susceptibilities of salts of metals of the first long row, for one gram, with the temperature. The row of nickel sulfate at 77 and 170 K does not fit the other rows of nickel."
+note: "Read as page images, pages 356 to 360: magnetic susceptibilities of salts, for one gram, with the temperature. Two rows of nickel sulfate with seven water (77 and 170 K) and one row of gadolinium ethylsulfate (20 K) do not fit the other rows of the same salts."
+uses:
+  I2/06: "The pull per gram of fourteen salts at up to five temperatures, and of salts without single electrons."

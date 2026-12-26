@@ -1,7 +1,7 @@
 ---
 title: Đèo và thung lũng
 source: content/O1-organic-chemistry-i/07-the-energy-hill/03-passes-and-valleys.md
-source_hash: 7759b17b
+source_hash: 3788a1d8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -93,6 +93,10 @@ $$ \text{tốc độ} = \frac{k_1 k_2}{k_{-1} + k_2}\,[\mathrm{S}] = k\,[\mathrm
 Có hai thời gian đợi, và chúng cộng lại. Thời gian thứ nhất là của đèo thứ nhất. Thời gian thứ hai là gì? Cho I nằm cao hơn S một khoảng $G_\mathrm{I}$, và hai đèo nằm cao hơn S những khoảng $G_1$ và $G_2$. Mỗi hằng số trong ba hằng số là số lần thử nhân với $e^{-\text{chiều cao}/RT}$, với các chiều cao $G_1$, $G_1 - G_\mathrm{I}$ và $G_2 - G_\mathrm{I}$. Trong $k_1k_2/k_{-1}$, chiều cao là $G_1 + (G_2 - G_\mathrm{I}) - (G_1 - G_\mathrm{I}) = G_2$. Độ sâu của thung lũng đã mất đi. Vậy
 $$ \frac{1}{k} = \frac{1}{k(G_1)} + \frac{1}{k(G_2)}, $$ {#eq:hil-waits-add}
 trong đó $k(G)$ là hằng số của một ngọn đồi cao $G$, *tính từ điểm đầu*.
+:::
+
+::: lean der:hil-heights-add
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-waits-add cho hai đèo và một thung lũng cao bao nhiêu cũng được. Độ cao của thung lũng triệt tiêu mất. Có hai điều được đưa vào nguyên như thế: chất trung gian không dồn lại, và mọi đèo có số lần thử như nhau. Khi thung lũng nằm thấp hơn điểm đầu thì điều thứ nhất không đúng, và phương trình không nói gì.
 :::
 
 Quy tắc thật ngắn: tính mỗi đèo từ điểm đầu, và đèo cao nhất quyết định. Quy tắc này đúng chừng nào các thung lũng trên đường còn nằm cao hơn điểm đầu, để không có gì dồn lại trong đó. Với hai đèo ở 93 và 87 kJ/mol, đèo thứ hai cộng thêm $e^{-6/2{,}479}$, tức 9 phần trăm, vào thời gian đợi. Với 93 và 70 thì nó cộng thêm một phần vạn, và sẽ không ai nhận ra rằng có một đèo thứ hai.

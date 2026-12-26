@@ -1,0 +1,13 @@
+key: gutlich2013
+type: article
+authors: [Philipp Gütlich, Ana B. Gaspar, Yann Garcia]
+title: "Spin state switching in iron coordination compounds"
+journal: Beilstein Journal of Organic Chemistry
+volume: 9
+year: 2013
+pages: "342 to 391"
+doi: 10.3762/bjoc.9.39
+open: true
+note: "CC BY 2.0. A review of iron complexes that change their number of single electrons by warming, light and pressure."
+uses:
+  I2/06: "The iron complex of propyltetrazole: colours, bands, the temperature of the jump, and the change by light, found in 1984. The rule for the second and third row of metals."

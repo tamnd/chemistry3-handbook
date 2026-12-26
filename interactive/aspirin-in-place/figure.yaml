@@ -1,0 +1,45 @@
+# B1, chapter 9. Serine 530 of a human cyclooxygenase with the acetyl group of aspirin on it, from the crystal 5F19, to turn. The still picture is
+# figs/B1/b1-09-aspirin-in-place.py.
+uses: space
+inputs:
+  - key: mark
+    label: {en: "Marked neighbour", vi: "Láng giềng được đánh dấu"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+readout:
+  - key: length
+    label: {en: "Marked distance", vi: "Khoảng cách được đánh dấu"}
+    unit: "nm"
+    digits: 2
+say:
+  bridge:
+    en: "Tyrosine 385. Its OH group is near enough for a hydrogen bond to the oxygen of the acetyl group."
+    vi: "Tyrosine 385. Nhóm OH của nó đủ gần để tạo liên kết hydrogen với oxygen của nhóm acetyl."
+  wall:
+    en: "Valine 344 lies against the CH3 end of the acetyl group. There is no room left between them."
+    vi: "Valine 344 nằm sát đầu CH3 của nhóm acetyl. Giữa chúng không còn chỗ trống."
+  ring:
+    en: "Phenylalanine 381. The edge of its ring stands beside the oxygen of the acetyl group."
+    vi: "Phenylalanine 381. Cạnh vòng của nó đứng bên oxygen của nhóm acetyl."
+# From the places in the data file, before any turn (Python).
+checks:
+  - in: {mark: 1, turn: 0, tilt: 0}
+    out: {length: 0.31, say: bridge}
+  - in: {mark: 2, turn: 0, tilt: 0}
+    out: {length: 0.36, say: wall}
+  - in: {mark: 3, turn: 90, tilt: -40}
+    out: {length: 0.38, say: ring}

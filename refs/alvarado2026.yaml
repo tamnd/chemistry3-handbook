@@ -1,0 +1,15 @@
+key: alvarado2026
+type: article
+authors: [R. Alvarado, D. Esteban-Gómez, C. Platas-Iglesias]
+title: "Revisiting Pearson's HSAB Principle: The Hardness of Cations and Anions from Atomic Polarizabilities"
+journal: Inorganic Chemistry
+volume: 65
+pages: 26963-26973
+year: 2026
+doi: 10.1021/acs.inorgchem.6c03966
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13799665/
+accessed: 2026-12-24
+open: true
+note: "Licence CC BY 4.0. Read: the abstract, the introduction with the history of the two classes, and the tables of computed polarizabilities and of the hardness of Pearson and Parr."
+uses:
+  I2/09: "The polarizabilities of the ions, the hardness in electronvolts, and the history of the two classes."

@@ -18,7 +18,7 @@ So $\Delta G^\ddagger$ is a rate constant in other clothes. No information is ad
 
 ::: example ex:pas-heights-and-times (A ruler with two sides)
 What are the heights for some times that you know? Let a molecule wait for 1 second on average, so $k = 1$ per second. At 25 °C, $RT = \qty{2.479}{kJ/mol}$, and
-$$ \Delta G^\ddagger = \qty{2.479}{kJ/mol} \times \ln\left(6.21\times10^{12}\right) = 2.479 \times 29.46 = \qty{73.0}{kJ/mol}. $$
+$$ \Delta G^\ddagger = \qty{2.479}{kJ/mol} \times \ln\left(\qty{6.21e12}{}\right) = \qty{2.479}{} \times \qty{29.46}{} = \qty{73.0}{kJ/mol}. $$
 The others follow in the same way.
 
 | Mean wait, $1/k$ | $\Delta G^\ddagger$ at 25 °C, kJ/mol |
@@ -123,7 +123,7 @@ One table and two lines. Left, $\ln k$; right, $\ln(k/T)$. Both look straight. T
 
 ::: example ex:pas-factor (What is a normal factor A?)
 A step has no entropy of activation: the pass has as much room as the valley. What is its $A$ at 25 °C?
-$$ A = \mathrm{e}\,\frac{k_\mathrm{B}T}{h} = 2.718 \times \qty{6.21e12}{1/s} = \qty{1.7e13}{1/s}. $$
+$$ A = \mathrm{e}\,\frac{k_\mathrm{B}T}{h} = \qty{2.718}{} \times \qty{6.21e12}{1/s} = \qty{1.7e13}{1/s}. $$
 This is why so many factors of steps with one molecule are near $10^{13}$ per second. The gas of 1921 has $4.8 \times 10^{13}$. That is 2.7 times as much, so its pass is a little wider than its valley: $R\ln 2.7 = 8$ J/(K mol), as before. (This gas falls apart in more than one step, so its height belongs to no single pass. @sec:the-line-of-1921 says more.)
 :::
 

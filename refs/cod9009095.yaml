@@ -1,0 +1,11 @@
+key: cod9009095
+type: web
+title: "Crystallography Open Database, entry 9009095: chromium difluoride, CrF2"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9009095.html
+accessed: 2026-12-24
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures 1, second edition, 1963. No temperature in the record."
+uses:
+  I2/07: "Six fluoride round chromium: 2 at 197.8, 2 at 201.2 and 2 at 242.7 pm, computed from the cell."

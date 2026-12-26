@@ -194,7 +194,7 @@ Which of the two partners is the weaker base?
 
 ::: solution exr:map-no-answer
 1. A rich pair, two places (the carbon atom and a hydrogen atom beside it), a good leaving group, a shape that is open enough. All of these let both ways through. Which pass is lower and by how much, we cannot say from the drawing.
-2. The acids differ by 6.6 units, so cyanide holds a proton $10^{6.6}$ times more weakly than ethoxide. The way that takes a proton should lose more by this than the way to carbon. So the share of the exchange should be higher than the 21 % for ethoxide. How much higher, no number of this volume tells you.
+2. The acids differ by 6.7 units, so cyanide holds a proton $10^{6.7}$ times more weakly than ethoxide. The way that takes a proton should lose more by this than the way to carbon. So the share of the exchange should be higher than the 21 % for ethoxide. How much higher, no number of this volume tells you.
 3. "I expect" can be "mostly the nitrile" if you are brave, but then write "I guess" beside it.
 4. Count both products early, while most of the bromide is still there, and once more later. If the share is the same both times, no product changes afterwards, and the share belongs to the two ways. Propene is a gas, so count it before it leaves, or count what is left of the bromide and the nitrile and compute the rest.
 :::

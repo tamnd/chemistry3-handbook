@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 1
   - key: open
-    label: {en: "Open strips", vi: "Số ô đã mở"}
+    label: {en: "Open strips", vi: "Số dải đã mở"}
     unit: ""
     min: 0
     max: 3
@@ -24,13 +24,13 @@ readout:
 say:
   open0:
     en: "Write your five lines and draw your product. Then open the first strip."
-    vi: "Hãy viết năm dòng của bạn và vẽ sản phẩm. Sau đó mới mở ô thứ nhất."
+    vi: "Hãy viết năm dòng của bạn và vẽ sản phẩm. Sau đó mới mở dải thứ nhất."
   open1:
     en: "Was it your gate too? If not, read the card once more and change your drawing before the next strip."
-    vi: "Đó có phải cổng bạn đã chọn không? Nếu không, hãy đọc lại thẻ và sửa hình vẽ trước khi mở ô tiếp theo."
+    vi: "Đó có phải cổng bạn đã chọn không? Nếu không, hãy đọc lại thẻ và sửa hình vẽ trước khi mở dải tiếp theo."
   open2:
     en: "Compare it with your drawing: the place, the hand and the shares."
-    vi: "Hãy so sánh với hình vẽ của bạn: vị trí, cấu hình và tỉ lệ."
+    vi: "Hãy so sánh với hình vẽ của bạn: vị trí, tay và các phần."
   open3:
     en: "This is the reason in short. The table says in which chapter the long one stands."
     vi: "Đây là lí do viết gọn. Bảng trong mục này cho biết chương nào giải thích đầy đủ."

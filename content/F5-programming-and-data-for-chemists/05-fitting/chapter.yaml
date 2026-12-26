@@ -1,5 +1,5 @@
 title: "Fitting"
-budget: 52
+budget: 54
 concepts: [nonlinear-fit, starting-values, false-minimum, overfitting, bootstrap]
 figures:
   - f5-05-opening-two-outputs

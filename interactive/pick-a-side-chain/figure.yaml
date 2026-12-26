@@ -26,7 +26,7 @@ readout:
     label: {en: "Atoms in the side chain", vi: "Số nguyên tử trong mạch bên"}
     digits: 0
   - key: arm
-    label: {en: "From the α carbon to the farthest of them", vi: "Từ cacbon α đến nguyên tử xa nhất trong số đó"}
+    label: {en: "From the α carbon to the farthest of them", vi: "Từ carbon α đến nguyên tử xa nhất trong số đó"}
     unit: "Å"
     digits: 1
   - key: size
@@ -36,10 +36,10 @@ readout:
 say:
   none:
     en: "Glycine. The side chain is one hydrogen atom, so there are two H on the α carbon and no left or right hand."
-    vi: "Glycine. Mạch bên chỉ là một nguyên tử hydrogen, nên cacbon α có hai H và phân tử không có dạng tay trái hay tay phải."
+    vi: "Glycine. Mạch bên chỉ là một nguyên tử hydrogen, nên carbon α có hai H và phân tử không có dạng tay trái hay tay phải."
   oily:
     en: "An oily side chain. Look at its atoms: carbon, hydrogen, in methionine a sulfur, in tryptophan one NH. Water can hold hardly any of it."
-    vi: "Mạch bên kị nước. Hãy nhìn các nguyên tử: cacbon, hydrogen, ở methionine có một lưu huỳnh, ở tryptophan có một nhóm NH. Nước hầu như không giữ được nó."
+    vi: "Mạch bên kị nước. Hãy nhìn các nguyên tử: carbon, hydrogen, ở methionine có một lưu huỳnh, ở tryptophan có một nhóm NH. Nước hầu như không giữ được nó."
   ring:
     en: "Proline. The side chain turns back and holds on to the nitrogen, so the two form a ring of five atoms. Find the ring."
     vi: "Proline. Mạch bên quay ngược lại và nối với nitơ, nên hai phần tạo thành một vòng năm nguyên tử. Hãy tìm vòng đó."

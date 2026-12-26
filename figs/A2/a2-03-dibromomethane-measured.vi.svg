@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.72pt" height="194.47pt" viewBox="0 0 375.72 194.47">
 <!-- figure a2-03-dibromomethane-measured from figs/A2/a2-03-dibromomethane-measured.py, function dibromomethane_measured; fig:twp-dibromomethane -->
-<metadata id="m3-figure">{"name": "a2-03-dibromomethane-measured", "source": "figs/A2/a2-03-dibromomethane-measured.py", "function": "dibromomethane_measured", "labels": ["fig:twp-dibromomethane"], "sha256": "35b4d846151ae03ae60f141a0e5c2b150d5096391b35c52a5c81cc2614e658e6", "kind": "spectrum", "sidecar": "cf8bbffd74738ec619d1a593a9c0c2692eb1a6059e718ea2e8c778a3d9d177e1", "alt": "The measured mass spectrum of dibromomethane from 70 to 180. Bars at 172, 174 and 176 with 52, 100 and 53, at 93 and 95 with 80 and 77, and small ones at 79, 81 and 91. Rings for the computed heights lie on the tops of the bars. Only the ring at 176 lies a little lower than its bar."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-dibromomethane-measured", "source": "figs/A2/a2-03-dibromomethane-measured.py", "function": "dibromomethane_measured", "labels": ["fig:twp-dibromomethane"], "sha256": "aa403a926b596385ce4d1b2a7cb815657dc369952fae4682b05e6a436dec82dc", "kind": "spectrum", "sidecar": "cf8bbffd74738ec619d1a593a9c0c2692eb1a6059e718ea2e8c778a3d9d177e1", "alt": "The measured mass spectrum of dibromomethane from 70 to 180. Bars at 172, 174 and 176 with 52, 100 and 53, at 93 and 95 with 80 and 77, and small ones at 79, 81 and 91. Rings for the computed heights lie on the tops of the bars. Only the ring at 176 lies a little lower than its bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,4 +1,0 @@
-- Added: Vietnamese text of P1 Chapter 4, "What Is Inside?" ("Bên trong có gì?"), with all sections, both labs, the problems, the solutions, the summary, the notes and the words of the 43 figures.
-- Changed: P1 Chapter 4, English: the numbers in some displayed equations carry a mark for the decimal sign, so that each language prints its own; no value changed.
-- Changed: P1 Chapter 4: the moving figure "pattern builder" names the elements in English (chlorine, bromine) in the English edition.
-- Changed: P1 Chapters 1 and 2 in Vietnamese: some twenty sentences are clearer after a second reading.

@@ -1,0 +1,11 @@
+key: noaamicroplastics2026
+type: web
+title: "What are microplastics?"
+publisher: "National Oceanic and Atmospheric Administration"
+year: 2026
+url: "https://oceanservice.noaa.gov/facts/microplastics.html"
+accessed: 2026-12-24
+open: true
+note: "The page of the National Ocean Service. The year is the year of reading."
+uses:
+  E2/11: "The limit of 5 mm for the word microplastic."

@@ -10,3 +10,5 @@ pages: 3431-3441
 doi: 10.1021/acs.jchemed.1c00660
 open: false
 note: "Texts of second-semester students about resonance. They mostly described how the drawings are made and not what they mean, and many linked resonance with stability in too general a way. We read the abstract only."
+uses:
+  O2/09: "Students tell how the drawings with the double arrow are made and not what they mean."

@@ -1,0 +1,20 @@
+key: montzka2018
+type: article
+authors:
+  - "Stephen A. Montzka"
+  - "Geoff S. Dutton"
+  - "Pengfei Yu"
+  - "Eric Ray"
+  - "Robert W. Portmann"
+  - "others"
+title: "An unexpected and persistent increase in global emissions of ozone-depleting CFC-11"
+journal: Nature
+volume: 557
+number: 7705
+year: 2018
+pages: "413-417"
+doi: 10.1038/s41586-018-0106-2
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The fall of CFC-11 slowed by about half after 2012, and what this means for its emissions."

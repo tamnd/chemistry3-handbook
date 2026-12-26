@@ -1,0 +1,15 @@
+key: korich1990
+type: article
+authors: [Dick G. Korich, Jan R. Mead, M. S. Madore, Norval A. Sinclair, Charles R. Sterling]
+title: "Effects of ozone, chlorine dioxide, chlorine, and monochloramine on *Cryptosporidium parvum* oocyst viability"
+journal: "Applied and Environmental Microbiology"
+volume: 56
+number: 5
+year: 1990
+pages: "1423-1428"
+doi: 10.1128/aem.56.5.1423-1428.1990
+accessed: 2026-12-24
+open: true
+note: "We read the summary, not the paper."
+uses:
+  E2/09: "What it took to stop a parasite with four means, in a laboratory."

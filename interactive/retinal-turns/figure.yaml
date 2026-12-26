@@ -10,29 +10,29 @@ inputs:
     start: 180
 readout:
   - key: length
-    label: {en: "From the ring to the end of the chain", vi: "Từ vòng đến cuối mạch"}
+    label: {en: "From the ring to the end of the chain", vi: "Từ vòng đến đầu mút của mạch"}
     unit: "Å"
     digits: 1
   - key: more
-    label: {en: "More than in the dark", vi: "Tăng so với trong bóng tối"}
+    label: {en: "More than in the dark", vi: "Dài hơn trong bóng tối"}
     unit: "Å"
     digits: 1
 say:
   dark:
     en: "The form of the crystal, in the dark. The chain is bent, and it is twisted at this bond."
-    vi: "Dạng trong tinh thể, trong bóng tối. Mạch bị gập và bị xoắn ở liên kết này."
+    vi: "Dạng trong tinh thể, trong bóng tối. Mạch cong, và nó bị xoắn ở liên kết này."
   near:
     en: "Still near the bent form. In the dark the double bond holds the chain here."
-    vi: "Vẫn gần dạng gập. Trong bóng tối, liên kết đôi giữ mạch ở đây."
+    vi: "Vẫn còn gần dạng cong. Trong bóng tối, liên kết đôi giữ mạch ở đây."
   between:
     en: "Between the two forms. No molecule stays here. The light brings the energy to come through."
-    vi: "Ở giữa hai dạng. Không phân tử nào dừng lại ở đây. Ánh sáng mang năng lượng để đi qua."
+    vi: "Ở giữa hai dạng. Không phân tử nào ở lại đây. Ánh sáng mang năng lượng đến để đi qua."
   far:
     en: "Near the straight form. The end of the chain pushes away from the ring."
-    vi: "Gần dạng thẳng. Đầu cuối mạch bị đẩy ra xa vòng."
+    vi: "Gần dạng thẳng. Đầu mút của mạch đẩy ra xa vòng."
   light:
     en: "The straight form, all-trans, if nothing else moves. The chain is longer, and in the pocket it pushes on the protein."
-    vi: "Dạng thẳng, all-trans, nếu không có gì khác chuyển động. Mạch dài hơn, và trong khoang nó đẩy vào protein."
+    vi: "Dạng thẳng, toàn trans, nếu không có gì khác chuyển động. Mạch dài hơn, và trong cái túi, nó đẩy vào protein."
 # By hand: the places of the atoms C12 to C15 turned about the axis C11-C12 with the formula of Rodrigues, and then the distance from C6 to C15.
 # At 41 degrees it is almost the distance of the crystal, 10.0149, where the angle is 40.8 degrees.
 checks:

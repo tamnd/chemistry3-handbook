@@ -1,0 +1,59 @@
+# E2, chapter 5. The box over a city, eq:smg-box, with the round numbers of ex:smg-lid: a city of 20 km, and 1 microgram from each square metre in a
+# second. The reader moves the lid and the wind. The still picture is figs/E2/e2-05-pictures.py (box).
+inputs:
+  - key: lid
+    label: {en: "Height of the lid", vi: "Độ cao của chiếc nắp"}
+    unit: "m"
+    min: 100
+    max: 1500
+    step: 50
+    start: 1000
+  - key: wind
+    label: {en: "Speed of the wind", vi: "Tốc độ gió"}
+    unit: "m/s"
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 2
+readout:
+  - key: dirt
+    label: {en: "Concentration in the box", vi: "Nồng độ trong hộp"}
+    unit: "µg/m³"
+    digits: 1
+  - key: hours
+    label: {en: "Time of the air over the city", vi: "Thời gian không khí ở trên thành phố"}
+    unit: "h"
+    digits: 1
+say:
+  begin:
+    en: "This is a day with a high lid. Now change one thing only."
+    vi: "Đây là một ngày có chiếc nắp ở cao. Bây giờ hãy chỉ đổi một thứ."
+  low:
+    en: "The same smoke has less room. A lid at half the height doubles the concentration."
+    vi: "Cùng lượng khói ấy có ít chỗ hơn. Nắp hạ xuống một nửa thì nồng độ tăng gấp đôi."
+  calm:
+    en: "The air stays longer over the city and takes up more smoke. Half the wind doubles the concentration."
+    vi: "Không khí ở lại trên thành phố lâu hơn và nhận nhiều khói hơn. Gió giảm một nửa thì nồng độ tăng gấp đôi."
+  both:
+    en: "A low lid and little wind: the two factors multiply. Winter smog has both."
+    vi: "Nắp thấp và ít gió: hai hệ số nhân với nhau. Khói mù mùa đông có cả hai."
+  open:
+    en: "There is more room or more wind, and the air is as good as at the start or better."
+    vi: "Có nhiều chỗ hơn hoặc nhiều gió hơn, và không khí tốt như lúc đầu hoặc tốt hơn."
+  against:
+    en: "One thing makes the air better and the other one makes it worse. The worse one wins here."
+    vi: "Một thứ làm không khí tốt hơn, thứ kia làm nó xấu đi. Ở đây thứ làm xấu đi thắng."
+# Computed by hand from c = q x / (u h): the first two are the numbers of ex:smg-lid.
+checks:
+  - in: {lid: 1000, wind: 2}
+    out: {dirt: 10, hours: 2.7777777777777777, say: begin}
+  - in: {lid: 200, wind: 2}
+    out: {dirt: 50, hours: 2.7777777777777777, say: low}
+  - in: {lid: 1000, wind: 1}
+    out: {dirt: 20, hours: 5.555555555555555, say: calm}
+  - in: {lid: 100, wind: 0.5}
+    out: {dirt: 400, hours: 11.11111111111111, say: both}
+  - in: {lid: 1500, wind: 5}
+    out: {dirt: 2.6666666666666665, hours: 1.1111111111111112, say: open}
+  - in: {lid: 200, wind: 5}
+    out: {dirt: 20, hours: 1.1111111111111112, say: against}

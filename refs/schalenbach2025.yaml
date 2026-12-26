@@ -1,0 +1,14 @@
+key: schalenbach2025
+type: article
+authors: [Maximilian Schalenbach, Hermann Tempel, Rüdiger-A. Eichel]
+title: "Capacitance Measurements for Evaluating Electrochemical Double-Layer Models and Potentials of Zero Charge: A Reassessment"
+journal: ChemPhysChem
+volume: 26
+number: 14
+year: 2025
+pages: e202401088
+doi: 10.1002/cphc.202401088
+open: true
+note: "Measurements on gold that ask whether a valley in the capacitance shows the cloud. Read at PubMed Central, PMC12276039, licence CC BY 4.0."
+uses:
+  P7/04: "The warning that oxygen and hydrogen can make a valley that is no cloud."

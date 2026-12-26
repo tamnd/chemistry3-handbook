@@ -1,2 +1,0 @@
-- Added: P1 Chapter 12, The Magnet and the Liquid Oxygen, in Vietnamese, with its 39 figures.
-- Changed: P1 Chapter 12, displayed equations write their decimals with `\qty`. The values are the same.

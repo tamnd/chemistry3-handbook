@@ -1,0 +1,11 @@
+key: cod2204095
+type: web
+title: "Crystallography Open Database, entry 2204095: hexacarbonylchromium(0)"
+publisher: Crystallography Open Database
+year: 2004
+url: https://www.crystallography.net/cod/2204095.html
+accessed: 2026-12-24
+open: true
+note: "P n m a, 11 K. From B. N. Figgis and A. N. Sobolev, Acta Crystallographica E 60, 2004, pages i93 to i94, doi 10.1107/S1600536804016174."
+uses:
+  I2/08: "Chromium to carbon 191.2 to 192.0 pm and carbon to oxygen 114.0 to 114.3 pm, computed from the record."

@@ -25,6 +25,14 @@ chbFigure("flat-six-atoms-turn", (function () {
       '" transform="rotate(' + f2(t) + " " + f2(c.x) + " " + f2(c.y) + ')" fill="#BE123C" fill-opacity="0.3" stroke="#BE123C" stroke-width="1"/>' };
   }
 
+  // How much smaller the picture must be so that every ball stays inside. pts has [x, y, z, radius]; room has the free way left, right, up and down.
+  function fit(pts, o, room) {
+    return pts.reduce(function (s, a) {
+      var p = S.place(a, o), r = o.scale * p.f * a[3], x = p.x - o.cx, y = p.y - o.cy;
+      return Math.min(s, room[0] / Math.max(r - x, 1), room[1] / Math.max(r + x, 1), room[2] / Math.max(r - y, 1), room[3] / Math.max(r + y, 1));
+    }, 1);
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -34,6 +42,7 @@ chbFigure("flat-six-atoms-turn", (function () {
     },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 50 };
+      o.scale *= fit(pick(v).atoms.map(function (a) { return a.slice(1).concat(0.36); }), o, [208, 208, 123, 123]);
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(S.molecule(pick(v), o, t.f2).concat([egg(1, o, t.f2), egg(-1, o, t.f2)]));
     },
   };

@@ -12,7 +12,7 @@ $$ -\frac{\hbar^2}{2m_\mathrm{e}}\,u'' + \left[-\frac{Ze^2}{4\pi\varepsilon_0\,r
 Look at it. It is the wave equation of Chapter 2, one bend and one potential energy, on a line that starts at $r = 0$. There $u$ must be zero, because $u$ is $r$ times $R$, and $R$ has a finite height. So the nucleus acts as a hard wall for $u$. On the other side there is no wall at all. The potential energy comes up to zero slowly and never gets there.
 
 In numbers, with eV and nm, the equation is
-$$ \text{bend of } u = 26.25\,\bigl(V_\ell(r) - E\bigr)\,u, \qquad V_\ell(r) = -\frac{1.440\,Z}{r} + \frac{0.0381\,\ell(\ell+1)}{r^2}. $$ {#eq:hat-line-numbers}
+$$ \text{bend of } u = \qty{26.25}{}\,\bigl(V_\ell(r) - E\bigr)\,u, \qquad V_\ell(r) = -\frac{\qty{1.440}{}\,Z}{r} + \frac{\qty{0.0381}{}\,\ell(\ell+1)}{r^2}. $$ {#eq:hat-line-numbers}
 
 The square of $u$ has a meaning, too. The chance of finding the electron between the distances $r$ and $r + \mathrm{d}r$ is $u^2\,\mathrm{d}r$. The factor $r^2$ in it is the room of the shell. So the area under $u^2$ must be one, as in the box.
 
@@ -46,7 +46,7 @@ The length $a_0 = 4\pi\varepsilon_0\hbar^2/m_\mathrm{e}e^2$ is the **Bohr radius
 
 ::: example ex:hat-test-one-s (The three terms in numbers)
 Take $Z = 1$. In eV and nm we have $\hbar^2/m_\mathrm{e} = 0.076200$ eV nm² and $e^2/4\pi\varepsilon_0 = 1.439964$ eV nm. So
-$$ a_0 = \frac{0.076200}{1.439964} = 0.052918\ \mathrm{nm}, \qquad E = -\frac{0.076200}{2 \times 0.052918^2} = -13.606\ \mathrm{eV}. $$
+$$ a_0 = \frac{\qty{0.076200}{}}{\qty{1.439964}{}} = \qty{0.052918}{nm}, \qquad E = -\frac{\qty{0.076200}{}}{2 \times \qty{0.052918}{}^2} = -\qty{13.606}{eV}. $$
 Now check the sum of the three terms of @eq:hat-three-terms at some distances, in eV:
 
 | $r$, pm | From the bend, $+1/r$ | From the bend, constant | Pull | Sum |
@@ -93,7 +93,7 @@ Is a sum that never ends allowed? The equation has such solutions, one for each 
 
 ::: law law:hat-levels (The levels of one electron and one nucleus) {evidence=lab:hat-the-heavy-line lean="none: the derivation is in the text"}
 An electron around a nucleus with the charge number $Z$ that stands still has the energies
-$$ E_n = -\frac{m_\mathrm{e}e^4}{2(4\pi\varepsilon_0)^2\hbar^2}\cdot\frac{Z^2}{n^2} = -13.606\ \mathrm{eV}\times\frac{Z^2}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:hat-levels}
+$$ E_n = -\frac{m_\mathrm{e}e^4}{2(4\pi\varepsilon_0)^2\hbar^2}\cdot\frac{Z^2}{n^2} = -\qty{13.606}{eV}\times\frac{Z^2}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:hat-levels}
 For each $n$ the number $\ell$ goes from 0 to $n - 1$. The energy does not depend on $\ell$ and not on $m_\ell$.
 :::
 

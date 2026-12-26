@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-13-folder-from-the-drawer from figs/F5/f5-13-folder.py, function drawer; fig:onc-drawer -->
-<metadata id="m3-figure">{"name": "f5-13-folder-from-the-drawer", "source": "figs/F5/f5-13-folder.py", "function": "drawer", "labels": ["fig:onc-drawer"], "sha256": "93416fad328a06e3c48d9ba8f4b01250460d5fdcc330e48133c1dc34633de39c", "kind": "drawing", "alt": "Two folders with the same work. The left one has five entries: final, final2, final_new_really, plot (copy), and a table with only a date as its name. The right one has a page README and three folders: data with what was measured, programs with what a person wrote, and made with what a program makes."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-folder-from-the-drawer", "source": "figs/F5/f5-13-folder.py", "function": "drawer", "labels": ["fig:onc-drawer"], "sha256": "87b012546d2ee61b98807ad8cdbf1189a87aed7f8465cf887e462df94037c486", "kind": "drawing", "alt": "Two folders with the same work. The left one has five entries: final, final2, final_new_really, plot (copy), and a table with only a date as its name. The right one has a page README and three folders: data with what was measured, programs with what a person wrote, and made with what a program makes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

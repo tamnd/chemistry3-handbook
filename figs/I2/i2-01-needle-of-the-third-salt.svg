@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure i2-01-needle-of-the-third-salt from figs/I2/i2-01-needle-of-the-third-salt.py, function needle_of_the_third_salt; fig:wer-needle -->
-<metadata id="m3-figure">{"name": "i2-01-needle-of-the-third-salt", "source": "figs/I2/i2-01-needle-of-the-third-salt.py", "function": "needle_of_the_third_salt", "labels": ["fig:wer-needle"], "sha256": "8cfc3264eef486ba966a20d514f58aac056ff4f724057cef4be689121ffe65f8", "kind": "graph", "alt": "The axis of the molar conductivity from 0 to 300 for 500 litres. A grey band for salts with two ions goes from 97 to 103.5, one for salts with three ions from 224.6 to 244.7. The measured salt stands at 7.43, close to zero and far from both bands."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-needle-of-the-third-salt", "source": "figs/I2/i2-01-needle-of-the-third-salt.py", "function": "needle_of_the_third_salt", "labels": ["fig:wer-needle"], "sha256": "146f5bbf52a19a4ed135377c4011fe481af9c73e667e82ef5feba61626581285", "kind": "graph", "alt": "The axis of the molar conductivity from 0 to 300 for 500 litres. A grey band for salts with two ions goes from 97 to 103.5, one for salts with three ions from 224.6 to 244.7. The measured salt stands at 7.43, close to zero and far from both bands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

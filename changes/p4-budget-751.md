@@ -1,1 +1,0 @@
-- Changed: The page budget of P4 is counted in the draft of the whole volume: 751 pages, of which 652 are the fifteen chapters, 41 the front matter, the back matter and the index, and 58 the solutions.

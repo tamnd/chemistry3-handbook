@@ -1,0 +1,18 @@
+id: hydrogen-l-glutamate-zwitterion
+name: hydrogen L-glutamate ion with the proton on nitrogen
+formula: C5H8NO4
+charge: -1
+smiles: "[O-]C(=O)CC[C@H]([NH3+])C(=O)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.685, 0.35]
+    - [1.819, -0.15]
+    - [1.819, -1.15]
+    - [0.953, 0.35]
+    - [0.087, -0.15]
+    - [-0.779, 0.35]
+    - [-0.779, 1.35]
+    - [-1.645, -0.15]
+    - [-1.645, -1.15]
+    - [-2.511, 0.35]

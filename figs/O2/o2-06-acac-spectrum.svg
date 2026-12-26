@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o2-06-acac-spectrum from figs/O2/o2-06-acac-spectrum.py, function spectrum; fig:alp-spectrum -->
-<metadata id="m3-figure">{"name": "o2-06-acac-spectrum", "source": "figs/O2/o2-06-acac-spectrum.py", "function": "spectrum", "labels": ["fig:alp-spectrum"], "sha256": "56d238b7ae8a2d4bba29723074afb91db154a074be97b2be6b8fb781eb4e82b2", "kind": "spectrum", "alt": "A spectrum with the larger shift on the left, from 16 to 0 ppm. The enol has blue lines: a low one at 15.3 for OH, one at 5.3 for CH and a tall one at 1.8 for two CH3 groups. The keto form has brown lines: a small one at 3.4 for CH2 and one at 2.0 for two CH3 groups."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-acac-spectrum", "source": "figs/O2/o2-06-acac-spectrum.py", "function": "spectrum", "labels": ["fig:alp-spectrum"], "sha256": "977c79bb58ada10a83dee57ebf94b8182be455b368898865bea6c168e2b69c01", "kind": "spectrum", "alt": "A spectrum with the larger shift on the left, from 16 to 0 ppm. The enol has blue lines: a low one at 15.3 for OH, one at 5.3 for CH and a tall one at 1.8 for two CH3 groups. The keto form has brown lines: a small one at 3.4 for CH2 and one at 2.0 for two CH3 groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-08-opening-storm-and-calm from figs/F5/f5-08-list.py, function opening; fig:mny-opening -->
-<metadata id="m3-figure">{"name": "f5-08-opening-storm-and-calm", "source": "figs/F5/f5-08-list.py", "function": "opening", "labels": ["fig:mny-opening"], "sha256": "02fd690cf742bde01832337c3569464834523b6d45e7da7f25a2733774e22bc0", "kind": "graph", "alt": "The amount of B in one invented reaction, computed twice. On the left it swings up and down in a dark band that grows, falls below zero and shoots out of the picture at about 9.4 seconds. On the right, on a time axis with powers of ten, it rises to about 0.00004 and then falls smoothly until 400,000 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-opening-storm-and-calm", "source": "figs/F5/f5-08-list.py", "function": "opening", "labels": ["fig:mny-opening"], "sha256": "c8e80add69e5fa528d1b2f5394b678636396e5288be4c4d0859df1ff4a4804c3", "kind": "graph", "alt": "The amount of B in one invented reaction, computed twice. On the left it swings up and down in a dark band that grows, falls below zero and shoots out of the picture at about 9.4 seconds. On the right, on a time axis with powers of ten, it rises to about 0.00004 and then falls smoothly until 400,000 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

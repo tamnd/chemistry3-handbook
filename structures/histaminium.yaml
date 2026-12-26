@@ -1,0 +1,16 @@
+id: histaminium
+name: histamine with one proton
+formula: C5H10N3
+charge: 1
+smiles: "[NH3+]CCc1c[nH]cn1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.407, 0.65]
+    - [-1.407, 0.65]
+    - [-0.907, -0.217]
+    - [0.093, -0.217]
+    - [0.681, -1.026]
+    - [1.632, -0.717]
+    - [1.632, 0.283]
+    - [0.681, 0.593]

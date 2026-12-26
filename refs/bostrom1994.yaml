@@ -1,0 +1,18 @@
+key: bostrom1994
+type: article
+authors:
+  - "Ann Bostrom"
+  - "M. Granger Morgan"
+  - "Baruch Fischhoff"
+  - "Daniel Read"
+title: "What Do People Know About Global Climate Change? 1. Mental Models"
+journal: Risk Analysis
+volume: 14
+number: 6
+year: 1994
+pages: "959-970"
+doi: 10.1111/j.1539-6924.1994.tb00065.x
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The same wrong idea among grown people."

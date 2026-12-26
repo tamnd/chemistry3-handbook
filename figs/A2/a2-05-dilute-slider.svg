@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a2-05-dilute-slider from figs/A2/a2-05-dilute-slider.py, function dilute; fig:ifr-dilute-slider -->
-<metadata id="m3-figure">{"name": "a2-05-dilute-slider", "source": "figs/A2/a2-05-dilute-slider.py", "function": "dilute", "labels": ["fig:ifr-dilute-slider"], "sha256": "ab4578ac5d9207b895572b9a0ade59b624acd1e6319fef6f3b7508282f6caa21", "kind": "spectrum", "alt": "Three curves from 3800 to 3000. Not thinned: a wide deep valley at 3340 and a tiny one at 3640. Thirty times thinner: both are there. A thousand times thinner: a deep narrow valley at 3640, and the wide one is nearly gone."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-dilute-slider", "source": "figs/A2/a2-05-dilute-slider.py", "function": "dilute", "labels": ["fig:ifr-dilute-slider"], "sha256": "b0766cbce1d48e2c7de80d7e0b1b329ffa8db4c0b8d67de22efd2c70494f158f", "kind": "spectrum", "alt": "Three curves from 3800 to 3000. Not thinned: a wide deep valley at 3340 and a tiny one at 3640. Thirty times thinner: both are there. A thousand times thinner: a deep narrow valley at 3640, and the wide one is nearly gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,7 +42,7 @@ chbFigure("plan-the-run", (function () {
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       function lg(x) { return Math.log(x) / Math.LN10; }
       var xs = [0.5, 1, 2, 5, 10, 20].map(lg), f = plane(out, [24, 34, 424, 178], xs, [0, 3], vi ? "tỉ số hai lần chờ" : "ratio of the two waits", "", t, 0, function (x) { var r = Math.pow(10, x); return t.num(r, r < 0.9 ? 1 : 0); }, function () { return ""; });
-      [[1, 2.1, "#BE123C", vi ? "peroxide không tính" : "peroxide does not count"], [m.ratio, 0.9, "#0F6868", vi ? "peroxide tính đủ" : "peroxide counts in full"]].forEach(function (r) {
+      [[1, 2.1, "#BE123C", vi ? "peroxide không được tính" : "peroxide does not count"], [m.ratio, 0.9, "#0F6868", vi ? "peroxide được tính đủ" : "peroxide counts in full"]].forEach(function (r) {
         var a = Math.max(xs[0], lg(r[0] / m.half)), b = Math.min(xs[5], lg(r[0] * m.half)), y = f.Y(r[1]);
         out.push(line("", f.X(a), y, f.X(b), y, ' stroke-width="6" stroke-opacity="0.45" ' + ink("stroke", r[2])), line("", f.X(lg(r[0])), f.Y(0), f.X(lg(r[0])), f.Y(3), ' stroke-width="1" ' + ink("stroke", r[2])), dot(f.X(lg(r[0])), y, 4.4, r[2]));
         out.push(text("lab", f.X(b) + 8 > 300 ? f.X(a) - 8 : f.X(b) + 8, y + 4, r[3], f.X(b) + 8 > 300 ? "end" : "start", " " + ink("fill", r[2])));

@@ -1,0 +1,51 @@
+# P7, chapter 9. The pencil grid of the chapter: the metal at place 0 stays empty, and each box gets half of what its two neighbours held. With the second slider
+# a part of the particles stays in its box. The curve is the exact law of diffusion for the same spreading. The still picture is figs/P7/p7-09-walk-the-row.py.
+inputs:
+  - key: n
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 24
+    step: 1
+    start: 4
+  - key: stay
+    label: {en: "Part that stays in its box", vi: "Phần ở lại trong hộp"}
+    min: 0
+    max: 0.5
+    step: 0.5
+    start: 0
+readout:
+  - key: first
+    label: {en: "Left in box 1", vi: "Còn lại trong hộp 1"}
+    digits: 3
+  - key: half
+    label: {en: "Here a box is half full (boxes from the metal)", vi: "Chỗ hộp còn đầy một nửa (số hộp tính từ kim loại)"}
+    digits: 2
+  - key: law
+    label: {en: "The same place by the exact law", vi: "Cũng chỗ đó theo định luật chính xác"}
+    digits: 2
+say:
+  start:
+    en: "Nothing has jumped yet. All boxes are full up to the metal. Go one step forward."
+    vi: "Chưa có hạt nào nhảy. Mọi hộp đều đầy cho đến sát kim loại. Hãy tiến một bước."
+  walk:
+    en: "Each box is the mean of its two neighbours before. The hollow grows, but slower and slower: four times the steps bring the half-full place only two times as far."
+    vi: "Mỗi hộp là trung bình của hai hộp bên cạnh ở bước trước. Vùng vơi rộng ra, nhưng ngày càng chậm: số bước gấp bốn chỉ đưa chỗ còn một nửa đi xa gấp đôi."
+  lazy:
+    en: "Now half of the particles stay where they are in each step. The hollow has the same shape and needs two times the steps. The boxes follow the curve better, without the stairs in pairs."
+    vi: "Bây giờ ở mỗi bước có một nửa số hạt đứng yên. Vùng vơi có cùng hình dạng nhưng cần số bước gấp đôi. Các hộp bám sát đường cong hơn, không còn những bậc thang đi từng cặp."
+# computed again in Python by counting the ways of a walker that does not touch the metal (mirror images), and the exact place by halving
+checks:
+  - in: {n: 0, stay: 0}
+    out: {first: 1.0, half: 0.5, law: 0.0, say: start}
+  - in: {n: 1, stay: 0}
+    out: {first: 0.5, half: 1.0, law: 0.6744897501960816, say: walk}
+  - in: {n: 4, stay: 0}
+    out: {first: 0.375, half: 1.5, law: 1.3489795003921632, say: walk}
+  - in: {n: 16, stay: 0}
+    out: {first: 0.196380615234375, half: 2.7393356643356643, law: 2.6979590007843264, say: walk}
+  - in: {n: 24, stay: 0}
+    out: {first: 0.1611802577972412, half: 3.352918741867456, law: 3.30431144943538, say: walk}
+  - in: {n: 8, stay: 0.5}
+    out: {first: 0.370941162109375, half: 1.4349033319621554, law: 1.3489795003921632, say: lazy}
+  - in: {n: 24, stay: 0.5}
+    out: {first: 0.2245503453184341, half: 2.386093928795758, law: 2.3365010330481066, say: lazy}

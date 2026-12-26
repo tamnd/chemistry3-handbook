@@ -1,0 +1,23 @@
+key: joos2013
+type: article
+authors:
+  - "F. Joos"
+  - "R. Roth"
+  - "J. S. Fuglestvedt"
+  - "G. P. Peters"
+  - "I. G. Enting"
+  - "W. von Bloh"
+  - "V. Brovkin"
+  - "E. J. Burke"
+  - "and others"
+title: "Carbon dioxide and climate impulse response functions for the computation of greenhouse gas metrics: a multi-model analysis"
+journal: "Atmospheric Chemistry and Physics"
+volume: "13"
+number: "5"
+year: 2013
+pages: "2793-2825"
+doi: "10.5194/acp-13-2793-2013"
+open: true
+note: "Free to read. Only the abstract was read."
+uses:
+  E2/06: "Of a pulse of 100 GtC a quarter is still in the air after a thousand years."

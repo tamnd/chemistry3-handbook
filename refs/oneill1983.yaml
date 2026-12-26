@@ -1,0 +1,14 @@
+key: oneill1983
+type: article
+authors: ["H. St. C. O'Neill", A. Navrotsky]
+title: "Simple spinels: crystallographic parameters, cation radii, lattice energies, and cation distribution"
+journal: American Mineralogist
+volume: 68
+pages: 181-194
+year: 1983
+url: http://www.minsocam.org/ammin/AM68/AM68_181.pdf
+accessed: 2026-12-24
+open: true
+note: "Table 1 has the spinels with the place of their ions, Table 2 the radii in both kinds of holes."
+uses:
+  I2/07: "Which spinels are normal and which are inverse, and the sentence that crystal field theory foretells the wrong place in about half of the cases."

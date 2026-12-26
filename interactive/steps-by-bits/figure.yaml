@@ -1,0 +1,44 @@
+# A3, chapter 1, section 3. One slow wave on a range from 0 to 2 V and the stairs that a converter makes of it. The reader chooses the
+# number of bits. The step is the range divided by 2 to the power of the bits, and the converter gives the nearest level.
+# The still picture is figs/A3/a3-01-steps-by-bits.py.
+inputs:
+  - key: n
+    label: {en: "Bits of the converter", vi: "Số bit của bộ chuyển đổi"}
+    min: 2
+    max: 12
+    step: 1
+    start: 3
+readout:
+  - key: levels
+    label: {en: "Steps on the whole range", vi: "Số bậc trên cả thang đo"}
+    digits: 0
+  - key: step
+    label: {en: "One step", vi: "Một bậc"}
+    unit: "mV"
+    digits: 2
+  - key: error
+    label: {en: "Largest error of the stairs", vi: "Sai số lớn nhất của các bậc thang"}
+    unit: "mV"
+    digits: 2
+say:
+  rough:
+    en: "You can count the stairs. Two voltages that differ by less than a step often get the same number."
+    vi: "Bạn đếm được các bậc. Hai điện áp khác nhau ít hơn một bậc thường nhận cùng một con số."
+  teeth:
+    en: "The stairs are small teeth now. Each bit more cuts every step in two."
+    vi: "Các bậc bây giờ là những chiếc răng nhỏ. Mỗi bit thêm vào chia đôi từng bậc."
+  smooth:
+    en: "Your eye sees no stairs any more, but they are still there."
+    vi: "Mắt bạn không còn thấy các bậc nữa, nhưng chúng vẫn ở đó."
+# By hand: 2 V / 2^3 = 0.25 V, 2 V / 2^6 = 31.25 mV, 2 V / 2^12 = 0.48828125 mV.
+checks:
+  - in: {n: 2}
+    out: {levels: 4, step: 500, error: 250, say: rough}
+  - in: {n: 3}
+    out: {levels: 8, step: 250, error: 125, say: rough}
+  - in: {n: 6}
+    out: {levels: 64, step: 31.25, error: 15.625, say: teeth}
+  - in: {n: 10}
+    out: {levels: 1024, step: 1.953125, error: 0.9765625, say: smooth}
+  - in: {n: 12}
+    out: {levels: 4096, step: 0.48828125, error: 0.244140625, say: smooth}

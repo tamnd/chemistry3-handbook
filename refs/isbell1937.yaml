@@ -14,3 +14,4 @@ open: true
 note: "Table 2 has the shares of the two forms for 13 sugars, Table 3 the turn at the start and the end, and Table 10 the readings of glucose against time. The three tables were read in the scan."
 uses:
   B1/10: "The turn of light by the two forms of glucose at the start and at the end, and the half-life at 20 °C."
+  O2/13: "The turn of fresh and old solutions of glucose, mannose and galactose, the shares of the two forms, 63 readings of the dial, and the remark that brass tubes speed the dial up. The readings are in data/O2/glucose-dial."

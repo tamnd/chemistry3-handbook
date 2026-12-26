@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure f5-07-error-smooth-is-better from figs/F5/f5-07-smooth.py, function error; fig:fou-error-smooth -->
-<metadata id="m3-figure">{"name": "f5-07-error-smooth-is-better", "source": "figs/F5/f5-07-smooth.py", "function": "error", "labels": ["fig:fou-error-smooth"], "sha256": "5e92db2d9f0a4d501e097c0cddb5ed81a5e6bdf093bfdc371862329bd6787acc", "kind": "graph", "alt": "Left: noisy dots, and the true curve goes through the middle of them. Right: the mean of 21 points, a smooth orange curve with a cross. Its top is at half the height of the true curve, and it is far too wide."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-error-smooth-is-better", "source": "figs/F5/f5-07-smooth.py", "function": "error", "labels": ["fig:fou-error-smooth"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "alt": "Left: noisy dots, and the true curve goes through the middle of them. Right: the mean of 21 points, a smooth orange curve with a cross. Its top is at half the height of the true curve, and it is far too wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

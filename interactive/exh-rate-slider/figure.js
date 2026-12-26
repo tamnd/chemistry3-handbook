@@ -27,9 +27,9 @@ chbFigure("exh-rate-slider", (function () {
       [d / 2, -d / 2].forEach(function (h) {
         out.push('<line x1="' + t.f2(x(h)) + '" y1="18" x2="' + t.f2(x(h)) + '" y2="' + Y0 + '" stroke-width="1.2" stroke-dasharray="5 4" ' + ink("stroke", GREY) + "/>");
       });
-      out.push('<line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/>');
+      out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/>');
       [150, 100, 50, 0, -50, -100, -150].forEach(function (h) {
-        out.push('<line class="ax" x1="' + t.f2(x(h)) + '" y1="' + Y0 + '" x2="' + t.f2(x(h)) + '" y2="' + (Y0 + 5) + '"/>');
+        out.push('<line class="axis" x1="' + t.f2(x(h)) + '" y1="' + Y0 + '" x2="' + t.f2(x(h)) + '" y2="' + (Y0 + 5) + '"/>');
         out.push('<text class="num" x="' + t.f2(x(h)) + '" y="' + (Y0 + 19) + '" text-anchor="middle">' + String(h).replace("-", "\u2212") + "</text>");
       });
       out.push('<text class="lab" x="' + W / 2 + '" y="' + (H - 6) + '" text-anchor="middle">' +

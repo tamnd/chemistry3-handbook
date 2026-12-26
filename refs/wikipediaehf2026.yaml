@@ -1,0 +1,11 @@
+key: wikipediaehf2026
+type: web
+title: "Extremely high frequency"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Extremely_high_frequency
+accessed: 2026-12-25
+open: true
+note: "That oxygen takes radio waves near 60 GHz, and that satellites measure the temperature of the upper air there. The year is the year of reading."
+uses:
+  P5/03: "Oxygen near 60 GHz and the thermometer in a satellite."

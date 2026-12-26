@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-06-problem-two-sides from figs/O2/o2-06-problem-two-sides.py, function two; fig:alp-problem-two-sides -->
-<metadata id="m3-figure">{"name": "o2-06-problem-two-sides", "source": "figs/O2/o2-06-problem-two-sides.py", "function": "two", "labels": ["fig:alp-problem-two-sides"], "sha256": "7af518c3f221ec865dda806bf23306781ae537dcbe964aa6fc5eab6c8843ff38", "kind": "structure", "alt": "A ring of five carbon atoms with C=O at the top. The carbon atom at the left of C=O has a methyl group on a wedge and an H atom behind the page. The carbon atom at the right of C=O has two H atoms. Beside the molecule stands the letter B with a lone pair and a minus, a base."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-problem-two-sides", "source": "figs/O2/o2-06-problem-two-sides.py", "function": "two", "labels": ["fig:alp-problem-two-sides"], "sha256": "5ad72bffd48cf50adf67e2b2e784a7cc2431a9d2231484f226e1cacaefe08f5b", "kind": "structure", "alt": "A ring of five carbon atoms with C=O at the top. The carbon atom at the left of C=O has a methyl group on a wedge and an H atom behind the page. The carbon atom at the right of C=O has two H atoms. Beside the molecule stands the letter B with a lone pair and a minus, a base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: epabod2012
+type: web
+title: "5.2 Dissolved Oxygen and Biochemical Oxygen Demand"
+publisher: "U.S. Environmental Protection Agency, archived page"
+year: 2012
+url: "https://archive.epa.gov/water/archive/web/html/vms52.html"
+accessed: 2026-12-24
+open: true
+note: "How BOD is measured in the dark at 20 degrees for five days, and why the early morning of a hot day is the danger for fish."
+uses:
+  E2/08: "The bottle in the dark, and the hour before sunrise."

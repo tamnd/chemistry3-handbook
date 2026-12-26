@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-13-one-character-all-signs from figs/F5/f5-13-sums.py, function one; fig:onc-one-character -->
-<metadata id="m3-figure">{"name": "f5-13-one-character-all-signs", "source": "figs/F5/f5-13-sums.py", "function": "one", "labels": ["fig:onc-one-character"], "sha256": "939e9f485892589abc50dcbf176682e72eb8abb8461e7868b0ff145838925c52", "kind": "drawing", "alt": "Two short texts, H 2 with the letter O and H 2 with a zero, each with an arrow to its 64 signs. The first row begins with 04efabdc and the second with fecf1550. Only the few signs that are equal at the same place have a coloured box."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-one-character-all-signs", "source": "figs/F5/f5-13-sums.py", "function": "one", "labels": ["fig:onc-one-character"], "sha256": "56c2cc5789989c4195d722311406920dc700488ba4ab16a157cab84e29f94e33", "kind": "drawing", "alt": "Two short texts, H 2 with the letter O and H 2 with a zero, each with an arrow to its 64 signs. The first row begins with 04efabdc and the second with fecf1550. Only the few signs that are equal at the same place have a coloured box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: epamould2026
+type: web
+title: "A Brief Guide to Mold, Moisture and Your Home"
+publisher: U.S. Environmental Protection Agency
+year: 2026
+url: https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home
+accessed: 2026-12-24
+open: true
+note: "Keep indoor humidity below 60 percent, ideally between 30 and 50 percent; condensation on windows, walls or pipes can be a sign of high humidity. The year is the year of reading."
+uses:
+  T1/06: "The advice on the humidity in a home."

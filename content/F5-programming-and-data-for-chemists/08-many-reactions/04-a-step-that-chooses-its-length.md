@@ -15,7 +15,7 @@ A decay with $kh = 1.2$, from the end. The green ring is as far below the two ha
 The long step leaves $1/2.2 = 0.455$. The two halves leave $1/1.6^2 = 0.391$. They differ by 0.064, so at least one of them is wrong by about that much. That is the first thing the program learns.
 
 The second thing is a present. The error of this method grows with the square of the step. So one half step has a quarter of the error, and two of them have a half. If the two halves have half the error of the long step, then the way from the long step to the halves is as long as the way from the halves to the right answer. So go as far again:
-$$ 0.391 - 0.064 = 0.327. $$
+$$ \qty{0.391}{} - \qty{0.064}{} = \qty{0.327}{}. $$
 The right answer is 0.301. This number is nearer than both, and it cost no new step. You will work out why in @exr:mny-one-and-two.
 
 ```go file=examples/F5/network/follow.go region=halves

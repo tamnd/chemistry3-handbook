@@ -1,0 +1,16 @@
+key: klink2000
+type: article
+authors: [Tony A. Klink, Kenneth J. Woycechowsky, Kimberly M. Taylor, Ronald T. Raines]
+title: "Contribution of disulfide bonds to the conformational stability and catalytic activity of ribonuclease A"
+journal: "European Journal of Biochemistry"
+volume: "267"
+number: "2"
+year: 2000
+pages: "566-572"
+doi: "10.1046/j.1432-1327.2000.01037.x"
+url: https://bif.wisc.edu/wp-content/uploads/sites/1013/2017/11/Klink2000b.pdf
+accessed: 2026-12-24
+open: true
+note: "Read in the copy on the pages of the laboratory at the University of Wisconsin. Measured with a calorimeter at pH 6.0."
+uses:
+  B1/05: "The melting temperature, the heat and the heat capacity of ribonuclease and of four copies with one bridge less."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.02pt" height="194.47pt" viewBox="0 0 373.02 194.47">
 <!-- figure b1-06-blood-curve-measured from figs/B1/b1-06-blood-curve-measured.py, function f; fig:hbn-blood-measured -->
-<metadata id="m3-figure">{"name": "b1-06-blood-curve-measured", "source": "figs/B1/b1-06-blood-curve-measured.py", "function": "f", "labels": ["fig:hbn-blood-measured"], "sha256": "c4100edf6ecfe7ddf3e679fe63e76fd9b2e6f2191ae3295e10d12ab1d1474492", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. A thick red S curve with a pale band round it crosses one half at 3.6 kilopascals. A thin grey curve of one seat crosses it there. Before that point the S curve is lower, and after it the S curve is higher."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-blood-curve-measured", "source": "figs/B1/b1-06-blood-curve-measured.py", "function": "f", "labels": ["fig:hbn-blood-measured"], "sha256": "860f10ce7bbfd8de257caa0a8488f440e8076f766a8be157ea6c3327ef3ba29b", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. A thick red S curve with a pale band round it crosses one half at 3.6 kilopascals. A thin grey curve of one seat crosses it there. Before that point the S curve is lower, and after it the S curve is higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

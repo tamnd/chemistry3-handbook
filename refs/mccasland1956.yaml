@@ -1,0 +1,15 @@
+key: mccasland1956
+type: article
+authors: [G. E. McCasland, Stephen Proskow]
+title: "The Conditions for Optical Inactivity. Synthesis of an Image-Superposable Molecule which Contains No Plane or Center of Symmetry"
+journal: Journal of the American Chemical Society
+volume: "78"
+issue: "21"
+pages: "5646-5652"
+year: 1956
+doi: 10.1021/ja01602a050
+url: https://doi.org/10.1021/ja01602a050
+open: false
+note: "We know only the title and the data of the publisher; the paper was not opened."
+uses:
+  F7/03: "The full report on the molecule with an improper axis of order 4."

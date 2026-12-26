@@ -2,7 +2,7 @@
 
 Each file here was made for this book. Its first line begins with `# invented` (a person made the numbers up, with a known fault or none) or with `# computed` (a program made them, and the row names the program and its seed). No file here was measured. Measured data stand in `data/`, each set with its own source, licence and checksum, and the programs read them from there.
 
-The licence of all files in this table is CC BY 4.0, as for the text of the book (`LICENSE`).
+The licence of all files in this table is CC BY-NC-SA 4.0, as for the text of the book (`LICENSE`).
 
 `SHA256SUMS` has the checksum of each file. The test in `examples/F5/data_test.go` fails when a file has no row here, no checksum, another checksum, or a first line without one of the two words.
 

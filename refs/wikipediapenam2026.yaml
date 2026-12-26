@@ -1,0 +1,11 @@
+key: wikipediapenam2026
+type: web
+title: "Penam"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Penam
+accessed: 2026-12-24
+open: true
+note: "The core of penicillin: the nitrogen atom is not flat, the bond to the C=O is 1.406 angstrom long and the C=O bond 1.205. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "The lengths of a bent amide."

@@ -31,11 +31,11 @@ The band is the honest part. When two ways through the same table give 5 and 7, 
 ::: example ex:crd-weight-of-the-gap (How heavy is nobody?)
 *Along the row.* From zinc to arsenic there are three steps, because two places are empty. The first empty place is one step from zinc:
 
-$$ 65.2 + \frac{75 - 65.2}{3} = 68.5. $$
+$$ \qty{65.2}{} + \frac{75 - \qty{65.2}{}}{3} = \qty{68.5}{}. $$
 
 *Down the column.* The place is halfway between aluminium and indium:
 
-$$ \frac{27.4 + 113.4}{2} = 70.4. $$
+$$ \frac{\qty{27.4}{} + \qty{113.4}{}}{2} = \qty{70.4}{}. $$
 
 The middle of the two is 69.4. So we write down 69, with a band from 68.5 to 70.4.
 :::
@@ -82,7 +82,7 @@ Why did we mend indium first? Try it without.
 ::: example ex:crd-with-the-wrong-indium (The same sums with a bad card)
 With 75.6 for indium the weight down the column is
 
-$$ \frac{27.4 + 75.6}{2} = 51.5. $$
+$$ \frac{\qty{27.4}{} + \qty{75.6}{}}{2} = \qty{51.5}{}. $$
 
 But the gap comes after zinc, and zinc has 65.2. So the column and the row do not only differ, they shout at each other. The volume of indium is now $75.6/7.4 = 10.2$ cm³. The column gives 10.4 cm³ and the row 10.5 cm³. With the weight of the row, 68.5, the density is $68.5/10.5 = 6.5$ g/cm³.
 :::

@@ -1,0 +1,11 @@
+key: nistpropaneheat2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Propane, gas phase data"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=1
+accessed: 2026-12-24
+open: true
+note: "Enthalpy of formation of the gas, -104.7 ± 0.5 kJ/mol, and enthalpy of burning, -2219.2 kJ/mol, by Pittam and Pilcher (1972). The year is the year of reading."
+uses:
+  T1/09: "The two heating values of propane."

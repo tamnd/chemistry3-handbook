@@ -1,0 +1,11 @@
+key: wikipediamagnitude2026
+type: web
+title: "Apparent magnitude"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Apparent_magnitude"
+accessed: 2026-12-25
+open: true
+note: "Read for this: five magnitudes are a factor of 100 in brightness, and the table with the light of a star of magnitude zero in the band V."
+uses:
+  A3/02: "How much light comes from a star, for an estimate."

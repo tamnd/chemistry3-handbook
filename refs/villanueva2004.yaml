@@ -1,0 +1,15 @@
+key: villanueva2004
+type: article
+authors: [Cristina M. Villanueva, Kenneth P. Cantor, Sylvaine Cordier, Jouni J. K. Jaakkola, Will D. King, Charles F. Lynch, Stefano Porru, Manolis Kogevinas]
+title: "Disinfection byproducts and bladder cancer: A pooled analysis"
+journal: "Epidemiology"
+volume: 15
+number: 3
+year: 2004
+pages: "357-367"
+doi: 10.1097/01.ede.0000121380.02594.fc
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/09: "The odds ratios for men and women who drank more trihalomethanes."

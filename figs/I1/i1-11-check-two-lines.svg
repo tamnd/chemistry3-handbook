@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.69pt" height="183.67pt" viewBox="0 0 332.69 183.67">
 <!-- figure i1-11-check-two-lines from figs/I1/i1-11-chlorine-in-water.py, function two_lines; fig:hal-check-two-lines -->
-<metadata id="m3-figure">{"name": "i1-11-check-two-lines", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "two_lines", "labels": ["fig:hal-check-two-lines"], "sha256": "ab779e944e3a052b426d9d387e85b1ac85b53b6964d3c660e3069fc976406abc", "kind": "graph", "alt": "Deaths in two invented cities over twelve years. City A falls evenly from 60 to 21. City B falls in the same way from 64 to 43 in year 6, when chlorine begins, and then faster: 30, 24, 19, 15, 12, 10."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-check-two-lines", "source": "figs/I1/i1-11-chlorine-in-water.py", "function": "two_lines", "labels": ["fig:hal-check-two-lines"], "sha256": "9f29997198212040c6971858677a07f45b6b767471a746f9dfbaba6d9b28c186", "kind": "graph", "alt": "Deaths in two invented cities over twelve years. City A falls evenly from 60 to 21. City B falls in the same way from 64 to 43 in year 6, when chlorine begins, and then faster: 30, 24, 19, 15, 12, 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

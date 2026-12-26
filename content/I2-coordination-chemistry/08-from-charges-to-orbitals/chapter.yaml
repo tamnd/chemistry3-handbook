@@ -1,0 +1,7 @@
+title: From Charges to Orbitals
+budget: 42
+concepts: [ligand-field, pi-donor-ligand, pi-acceptor-ligand]
+figures: [i2-08-opening-two-orders, i2-08-three-views-chromium-carbonyl, i2-08-row-with-reasons-missing, i2-08-what-is-not-explained, i2-08-check-which-fact, i2-08-one-sigma-cloud, i2-08-fit-or-no-fit, i2-08-x2y2-and-four-ligands, i2-08-z2-and-six-ligands, i2-08-xy-finds-nobody, i2-08-six-clouds-in-groups, i2-08-table-of-partners, i2-08-check-does-it-fit, i2-08-diagram-in-three-steps, i2-08-ligands-fill-the-lower-floor, i2-08-same-gap-new-reason, i2-08-e-g-is-pushed-up, i2-08-density-on-the-ligand, i2-08-error-ladder-by-heart, i2-08-check-fill-cobalt, i2-08-beside-the-bond, i2-08-donor-lifts-the-lower-shelf, i2-08-empty-cloud-of-co, i2-08-acceptor-lowers-it, i2-08-three-kinds-of-ligands, i2-08-where-the-lengths-go, i2-08-add-six-shifts, i2-08-series-explained, i2-08-check-place-the-ligand, i2-08-which-model-for-which-question, i2-08-check-two-models, i2-08-charge-on-the-metal, i2-08-ladder-to-fill, i2-08-ladder-filled, i2-08-problem-three-drawings, i2-08-problem-square-pi, i2-08-problem-six-cyanides, i2-08-problem-tetrahedron-sigma, i2-08-answer-tetrahedron-sigma, i2-08-summary-diagram]
+sources: [bethe1929, cod1527717, cod1529925, cod2008007, cod2106310, cod2204095, cod4302110, cod4343748, engel2013, griffith1957, koch2021, leach2024, libretextscrystalfield2022, libretextslancashire2023, lynn2012, nhscarbonmonoxide2025, nistgeometry2022, pubchem2026, schaller2022, vanvleck1935]
+sims: []
+data: [gaps]

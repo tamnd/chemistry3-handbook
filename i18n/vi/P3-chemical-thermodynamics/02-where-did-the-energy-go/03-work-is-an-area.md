@@ -1,7 +1,7 @@
 ---
 title: Công là một diện tích
 source: content/P3-chemical-thermodynamics/02-where-did-the-energy-go/03-work-is-an-area.md
-source_hash: d3e73bce
+source_hash: 985fc768
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,10 @@ Công của một mol khí nở từ 3 bar xuống 1 bar ở 300 K, trong một 
 $$ w = -\int_{V_1}^{V_2} p\,\mathrm{d}V. $$ {#eq:acc-area}
 3. Với khí lí tưởng, $p = nRT/V$. Bể giữ $T$ không đổi, nên $nRT$ đứng ra trước dấu tích phân, và tích phân của $1/V$ là logarit:
 $$ w = -nRT\,\ln\frac{V_2}{V_1}. $$ {#eq:acc-w-isothermal}
+:::
+
+::: lean der:acc-slow-work
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:acc-w-isothermal cho một khí lí tưởng ở một nhiệt độ, kể cả khi khí bị nén lại. Nó cũng so đường chậm nhất với một bước duy nhất chống lại áp suất lúc cuối. Khí nào nở ra thì bước duy nhất ấy cũng cho ít công hơn. Việc áp suất bên ngoài đi theo khí trên cả đường được đưa vào nguyên như thế. Trong một xi lanh thật, pít tông cần một chênh lệch nhỏ mới chuyển động.
 :::
 
 Với chất khí của ta, logarit của 3 là 1,0986, và công là $-\qty{8.314}{} \times 300 \times 1{,}0986\;\mathrm{J} = \qty{-2.74}{kJ}$. Trên đường đi giữa hai trạng thái này, trong một bể ở 300 K, không ai lấy được từ chất khí nhiều hơn thế.

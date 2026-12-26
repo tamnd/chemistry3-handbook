@@ -1,0 +1,28 @@
+# The aldol of the cell in the pocket of aldolase: a base of the enzyme takes the alpha proton of the iminium ion (move H), the enamine attacks an aldehyde (move E), and a proton comes back. Small groups stand for the sugar pieces and for the lysine; figures write letters for them.
+# Evidence: the general article on fructose-bisphosphate aldolase (en.wikipedia.org/wiki/Fructose-bisphosphate_aldolase), read; the imine is seen in the entry 2QUU of the Protein Data Bank.
+id: enamine-of-lysine-and-aldehyde
+name: the enamine in aldolase attacks an aldehyde
+states:
+  - smiles: "[CH3:4][C:3](=[NH+:1][CH3:2])[CH:5]([OH:7])[H:6].[O-:8][CH3:9]"
+    xy: {4: [0.866, -0.5], 3: [0, 0], 1: [0, 1], 2: [0.866, 1.5], 5: [-0.866, -0.5], 7: [-0.866, -1.5], 6: [-1.732, 0], 8: [-2.7, 0.55], 9: [-3.4, 1.2]}
+    arrows:
+      - {from: 8, to: 6-8}
+      - {from: 5-6, to: 3-5}
+      - {from: 1-3, to: 1}
+    then: "<=>"
+  - smiles: "[CH3:4][C:3]([NH:1][CH3:2])=[CH:5][OH:7].[CH3:12][CH:10]=[O:11].[H:6][O:8][CH3:9]"
+    enters: [10, 11, 12]
+    xy: {4: [0.866, -0.5], 3: [0, 0], 1: [0, 1], 2: [0.866, 1.5], 5: [-0.866, -0.5], 7: [-0.866, -1.5], 10: [-2.834, 0], 11: [-2.834, 1], 12: [-3.7, -0.5], 6: [-3.9, 1.6], 8: [-4.6, 1.2], 9: [-5.4, 1.6]}
+    arrows:
+      - {from: 1, to: 1-3}
+      - {from: 3-5, to: 5-10}
+      - {from: 10-11, to: 11}
+    then: "<=>"
+  - smiles: "[CH3:4][C:3](=[NH+:1][CH3:2])[CH:5]([OH:7])[CH:10]([O-:11])[CH3:12].[H:6][O:8][CH3:9]"
+    xy: {4: [0.866, -0.5], 3: [0, 0], 1: [0, 1], 2: [0.866, 1.5], 5: [-0.866, -0.5], 7: [-0.866, -1.5], 10: [-1.732, 0], 11: [-1.732, 1], 12: [-2.598, -0.5], 6: [-2.85, 1.5], 8: [-3.7, 1.1], 9: [-4.4, 1.7]}
+    arrows:
+      - {from: 11, to: 6-11}
+      - {from: 6-8, to: 8}
+    then: "<=>"
+  - smiles: "[CH3:4][C:3](=[NH+:1][CH3:2])[CH:5]([OH:7])[CH:10]([O:11][H:6])[CH3:12].[O-:8][CH3:9]"
+    xy: {4: [0.866, -0.5], 3: [0, 0], 1: [0, 1], 2: [0.866, 1.5], 5: [-0.866, -0.5], 7: [-0.866, -1.5], 10: [-1.732, 0], 11: [-1.732, 1], 12: [-2.598, -0.5], 6: [-2.5, 1.5], 8: [-3.7, 1.1], 9: [-4.4, 1.7]}

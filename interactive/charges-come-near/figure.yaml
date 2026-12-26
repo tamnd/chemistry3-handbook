@@ -10,11 +10,11 @@ inputs:
     start: 400
 readout:
   - key: gap
-    label: {en: "Gap, per centimetre", vi: "Độ tách mức, cm⁻¹"}
+    label: {en: "Gap, per centimetre", vi: "Khe năng lượng, cm⁻¹"}
     unit: "cm⁻¹"
     digits: 0
   - key: kj
-    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    label: {en: "The same gap", vi: "Cũng khe ấy"}
     unit: "kJ/mol"
     digits: 1
   - key: lift
@@ -27,10 +27,10 @@ say:
     vi: "Các điện tích còn ở xa. Năm đám mây vẫn gần như bằng nhau."
   opens:
     en: "The gap opens. At half the distance it would be 32 times as large, because it goes with the fifth power."
-    vi: "Độ tách tăng dần. Nếu khoảng cách còn một nửa thì độ tách lớn gấp 32 lần, vì nó tỉ lệ với lũy thừa bậc năm."
+    vi: "Khe rộng dần. Nếu khoảng cách còn một nửa thì khe lớn gấp 32 lần, vì nó tỉ lệ với luỹ thừa bậc năm."
   there:
     en: "Now the charges stand where water stands round nickel. Look at the two last numbers: the lift is forty times the gap."
-    vi: "Bây giờ các điện tích ở đúng vị trí của nước quanh nickel. Hãy so sánh hai số cuối: mức nâng chung lớn gấp bốn mươi lần độ tách."
+    vi: "Bây giờ các điện tích ở đúng vị trí của nước quanh nickel. Hãy so sánh hai số cuối: mức nâng chung lớn gấp bốn mươi lần khe."
 checks:
   - in: {pm: 400}
     out: {gap: 301, kj: 3.6, lift: 2084, say: far}

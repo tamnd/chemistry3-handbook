@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure s1-03-problem-four-in-a-row from figs/S1/s1-03-problem-four-in-a-row.py, function four_in_a_row; fig:fee-problem-four-in-a-row -->
-<metadata id="m3-figure">{"name": "s1-03-problem-four-in-a-row", "source": "figs/S1/s1-03-problem-four-in-a-row.py", "function": "four_in_a_row", "labels": ["fig:fee-problem-four-in-a-row"], "sha256": "33f5ca222b84d1c63dff5702751c2f73bbd4d189e95e7f08944320d485113160", "kind": "drawing", "alt": "Four cards with a boot of rubber, a pan of metal, a pillow of cloth and a loaf of bread."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-problem-four-in-a-row", "source": "figs/S1/s1-03-problem-four-in-a-row.py", "function": "four_in_a_row", "labels": ["fig:fee-problem-four-in-a-row"], "sha256": "4471662ff810c71d6d0f2b704d1c6e54663ed397f069164dfffc04c110888206", "kind": "drawing", "alt": "Four cards with a boot of rubber, a pan of metal, a pillow of cloth and a loaf of bread."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.52 1.98 L 105 1.98 L 105 91.36 L 2.52 91.36 Z M 2.52 1.98 "/>

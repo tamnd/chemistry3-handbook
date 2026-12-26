@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.86pt" height="154.87pt" viewBox="0 0 347.86 154.87">
 <!-- figure f5-11-error-one-line-one-molecule from figs/F5/f5-11-same.py, function one_line; fig:gph-one-line -->
-<metadata id="m3-figure">{"name": "f5-11-error-one-line-one-molecule", "source": "figs/F5/f5-11-same.py", "function": "one_line", "labels": ["fig:gph-one-line"], "sha256": "0a51ac4048a35067ce4e5abd0eabca84dd1e0736cb48b78d1282285ea88de62f", "kind": "drawing", "alt": "Two texts, CCO and OCC. Above, a program compares the letters and says: different. A cross stands beside it. Below, both texts go through the reader into one graph of carbon, carbon and oxygen, and the comparison says: the same. A tick stands beside it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-error-one-line-one-molecule", "source": "figs/F5/f5-11-same.py", "function": "one_line", "labels": ["fig:gph-one-line"], "sha256": "a361b1564a2b97983ac537ee734c633a79bf0dfb1f241dab74668b37c8247d86", "kind": "drawing", "alt": "Two texts, CCO and OCC. Above, a program compares the letters and says: different. A cross stands beside it. Below, both texts go through the reader into one graph of carbon, carbon and oxygen, and the comparison says: the same. A tick stands beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

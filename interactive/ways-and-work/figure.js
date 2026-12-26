@@ -51,7 +51,7 @@ chbFigure("ways-and-work", (function () {
       out.push(seg(10, P1, 10, s.part ? q : s.p, 'stroke-width="2.6" ' + ink("stroke", HV)));
       if (s.part) out.push(seg(10, q, s.v, q, 'stroke-width="2.6" ' + ink("stroke", HP)));
       if (s.part === 2) out.push(seg(20, q, 20, s.p, 'stroke-width="2.6" ' + ink("stroke", HV)));
-      [[10, P1], [20, P2]].forEach(function (e) { out.push('<circle class="dot-b" r="3.4" cx="' + t.f2(X(e[0])) + '" cy="' + t.f2(Y(e[1])) + '"/>'); });
+      [[10, P1], [20, P2]].forEach(function (e) { out.push('<circle class="dot" r="3.4" cx="' + t.f2(X(e[0])) + '" cy="' + t.f2(Y(e[1])) + '"/>'); });
       out.push('<circle class="dot-a" r="5" cx="' + t.f2(X(s.v)) + '" cy="' + t.f2(Y(s.p)) + '"/>');
       if (m.work > 700) out.push(text("lab", (X(10) + X(s.v)) / 2, Y(0.5), Math.round(m.work) + " J"));
       return out.join("");

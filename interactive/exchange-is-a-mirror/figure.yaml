@@ -2,7 +2,7 @@
 # P is the point with electron 1 at 0.2 and electron 2 at 0.7 of the box. The still picture is figs/Q1/q1-06-exchange-is-a-mirror.py.
 inputs:
   - key: kind
-    label: {en: "Kind: 1 plus, 2 minus", vi: "Loại: 1 cộng, 2 trừ"}
+    label: {en: "Kind: 1 plus, 2 minus", vi: "Kiểu: 1 cộng, 2 trừ"}
     min: 1
     max: 2
     step: 1
@@ -15,24 +15,24 @@ inputs:
     start: 3
 readout:
   - key: before
-    label: {en: "Value at P", vi: "Giá trị tại P"}
+    label: {en: "Value at P", vi: "Giá trị ở P"}
     digits: 2
   - key: after
-    label: {en: "Value at P after the exchange", vi: "Giá trị tại P sau khi đổi chỗ"}
+    label: {en: "Value at P after the exchange", vi: "Giá trị ở P sau khi đổi chỗ"}
     digits: 2
 say:
   start:
     en: "This is the function. Blue with + is above zero, orange with a minus sign is below zero. Go to step 2 to exchange the electrons."
-    vi: "Đây là hàm sóng. Xanh có dấu + là dương, cam có dấu trừ là âm. Sang bước 2 để đổi chỗ hai electron."
+    vi: "Đây là hàm. Xanh lam với dấu + là lớn hơn không, cam với dấu trừ là nhỏ hơn không. Hãy sang bước 2 để đổi chỗ hai electron."
   mirror:
     en: "The exchange is a mirror at the diagonal. Each point goes to the other side."
-    vi: "Đổi chỗ là soi gương qua đường chéo. Mỗi điểm sang phía bên kia."
+    vi: "Đổi chỗ là một tấm gương đặt ở đường chéo. Mỗi điểm sang phía bên kia."
   plus:
     en: "The mirror image is the same picture. The factor is +1."
-    vi: "Ảnh gương là đúng bức hình cũ. Thừa số là +1."
+    vi: "Ảnh trong gương vẫn là hình cũ. Thừa số là +1."
   minus:
     en: "The mirror image has its colours exchanged. The factor is -1, and on the diagonal only zero is left."
-    vi: "Ảnh gương bị đổi màu. Thừa số là -1, và trên đường chéo chỉ còn số không."
+    vi: "Ảnh trong gương có hai màu đổi cho nhau. Thừa số là -1, và trên đường chéo chỉ còn số không."
 checks:
   - in: {kind: 2, step: 3}
     out: {before: -1.8786948648, after: 1.8786948648, say: minus}

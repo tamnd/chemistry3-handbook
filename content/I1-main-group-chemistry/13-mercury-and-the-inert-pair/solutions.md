@@ -140,7 +140,7 @@ $v/c = Z\sqrt{27.2/511{,}000} = Z/137$. The formula stays exact for fast electro
 
 ::: solution exr:ine-derive-speed
 *Slow electrons.* $\tfrac12 m v^2 = 13.6\,Z^2$ eV. Divide by $\tfrac12 mc^2 = 255{,}500$ eV:
-$$ \left(\frac{v}{c}\right)^2 = \frac{13.6\,Z^2}{255{,}500}, \qquad \frac{v}{c} = 0.0073\,Z = \frac{Z}{137}. $$
+$$ \left(\frac{v}{c}\right)^2 = \frac{\qty{13.6}{}\,Z^2}{255{,}500}, \qquad \frac{v}{c} = \qty{0.0073}{}\,Z = \frac{Z}{137}. $$
 
 *The weak point.* $\tfrac12 mv^2$ holds for slow bodies only, and at $0.58\,c$ it is wrong.
 
