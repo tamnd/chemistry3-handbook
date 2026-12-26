@@ -156,13 +156,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 
 ## An evening each
 
+::: hint exr:pik-derive-end
+Use $\ln(1-x) \approx -x$, and $1/T - 1/T_0 = (T_0 - T)/(T\,T_0)$.
+:::
+
 ::: answer exr:pik-derive-end
 *(a)* $T = \left(1/T_0 - R\ln(1-x)/\Delta H\right)^{-1}$. *(c)* 0.725 K against 0.723 K, and 7.47 K against 7.23 K. *(d)* At $F = 0.1$.
 :::
 
 ::: solution exr:pik-derive-end
-*Hint.* Use $\ln(1-x) \approx -x$, and $1/T - 1/T_0 = (T_0 - T)/(T\,T_0)$.
-
 *(a)* $\dfrac1T = \dfrac1{T_0} - \dfrac{R\ln(1-x)}{\Delta H}$. The logarithm is negative, so $1/T$ gets larger and $T$ smaller.
 
 *(b)* First leave out $x^2/2$ and all that follows: $-\ln(1-x) \approx x$. This gives $x = \dfrac{\Delta H}{R}\,\dfrac{T_0 - T}{T\,T_0}$. Then put $T_0$ for $T$ below the line. This leaves out a part of the size $(T_0 - T)/T_0$. So $T_0 - T = R\,T_0^2\,x/\Delta H$.
@@ -172,13 +174,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(d)* The melt has the share $x/F$. It is 0.10 when $F = 0.1$. So the foot of a hill, below a tenth melted, should not be used.
 :::
 
+::: hint exr:pik-coin-density
+Add the relative errors by squares, and remember that the width comes in twice.
+:::
+
 ::: answer exr:pik-coin-density
 *(a)* 7.26 g/cm³. *(b)* ± 0.42 g/cm³, most of it from the height. *(c)* 3.9 errors. *(d)* ± 3 percent.
 :::
 
 ::: solution exr:pik-coin-density
-*Hint.* Add the relative errors by squares, and remember that the width comes in twice.
-
 *(a)* $V = \frac{\pi}{4} \times 2.12^2 \times 0.195 = 0.688$ cm³, and $5.0/0.688 = 7.26$ g/cm³.
 
 *(b)* The mass has 2.0 percent, the width $2 \times 0.2/21.2 = 1.9$ percent and the height 5.1 percent. By squares this is 5.8 percent, or 0.42 g/cm³. The height gives the most.
@@ -188,13 +192,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(d)* The water goes around the picture and the rim, so the error of the shape has gone. The reading of 1 cm³ is 3.0 percent of 33.6 cm³. One coin pushes 0.56 cm³ away, and an error of 1 cm³ is larger than the coin. A fine balance of a laboratory, with the coin hanging in water, could do it. Then the row is a scale again, but a dearer one.
 :::
 
+::: hint exr:pik-label-rule
+Draw two bell curves with the same width, one at $L$ and one at $L + D$, and one line between them.
+:::
+
 ::: answer exr:pik-label-rule
 *(a)* At $L + 1.645\,u$. *(c)* 5 groups and 28 groups. *(d)* The bias is 1.3 mg/L, and more groups do not help.
 :::
 
 ::: solution exr:pik-label-rule
-*Hint.* Draw two bell curves with the same width, one at $L$ and one at $L + D$, and one line between them.
-
 *(a)* If the label is right, the results lie around $L$. Five percent of them lie above $L + 1.645\,u$. So this is the line.
 
 *(b)* If the true value is $L + D$, five percent of the results lie below $L + D - 1.645\,u$. This must be the same line: $L + 1.645\,u = L + D - 1.645\,u$, so $D = 3.29\,u$. The rule of a third asks for $u \le D/3$, so $D \ge 3\,u$. That is the same idea with a round number. @law:det-limit is this sum with a label of zero.
@@ -204,13 +210,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(d)* Two percent of 65 are 1.3 mg/L. All 28 groups are wrong by the same 1.3 mg/L to the same side. This is most of the 2 mg/L that you look for. The twenty-eight groups give a small error and a wrong answer. A second standard from another hand would be worth more than twenty more groups.
 :::
 
+::: hint exr:pik-weak-link
+Take squares apart in the same way as you add them.
+:::
+
 ::: answer exr:pik-weak-link
 *(a)* 0.67, 0.34 and 6.0 percent. *(b)* 6.0 percent. *(c)* Grinding and mixing helps. The other two do nothing that you can see.
 :::
 
 ::: solution exr:pik-weak-link
-*Hint.* Take squares apart in the same way as you add them.
-
 *(a)* The means are 100 in all three rows. The standard deviations are 0.67, 0.34 and 6.04.
 
 *(b)* $\sqrt{6.04^2 - 0.67^2 - 0.34^2} = 5.99$. Nearly all of it belongs to the bag.
@@ -220,13 +228,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(d)* All three rows are about scatter. None can see a bias. A portion with a known addition is missing, or a coffee whose caffeine is known (@sec:vad-known-addition).
 :::
 
+::: hint exr:pik-teas-a-week
+Count runs in a day first, and take away those that are not tea.
+:::
+
 ::: answer exr:pik-teas-a-week
 *(a)* 45. *(b)* 165. *(c)* The person, 120 teas. *(d)* Probably the person.
 :::
 
 ::: solution exr:pik-teas-a-week
-*Hint.* Count runs in a day first, and take away those that are not tea.
-
 *(a)* Eight hours have $480/20 = 24$ runs. Six are standards and the blank, so 18 are left. That is 9 teas a day and 45 a week.
 
 *(b)* A day of 24 hours has 72 runs, less 6 are 66. That is 33 teas a day and 165 in five days.
@@ -236,13 +246,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(d)* The fast column makes the waiting longer and the number of teas no larger. A second person makes 240 teas possible, and then the column with 165 is the slowest step again. After each repair another step is the slowest one.
 :::
 
+::: hint exr:pik-pocket-scanner
+Ask what the screen would show for a food that is not on the list.
+:::
+
 ::: answer exr:pik-pocket-scanner
 *(b)* The fourth. *(c)* The nearest food of its list, or nothing.
 :::
 
 ::: solution exr:pik-pocket-scanner
-*Hint.* Ask what the screen would show for a food that is not on the list.
-
 *(a)* Near infrared light answers to bonds of hydrogen that swing: in water, fat, sugar and protein. It looks only a small way below the skin. The inside of a potato stays dark for it.
 
 *(b)* The fourth: does it see the substance among the others, and so little? The light sees what makes up some percent of the food. A trace drowns in the bands of water and fat. No row of the table knows "all", because each one answers to one kind of thing.
@@ -254,13 +266,15 @@ Four rows and their reasons. Infrared light touches the skin of the crumb only a
 *(e)* For instance: "This scanner compares the light from the skin of a food with 500 foods that it has seen. It can tell more fat from less fat, and it does not see traces."
 :::
 
+::: hint exr:pik-other-question
+A number can be exact and beside the point.
+:::
+
 ::: answer exr:pik-other-question
 *(c)* Answered: how much calcium is in the water? Asked: what makes the spots, and where does it come from?
 :::
 
 ::: solution exr:pik-other-question
-*Hint.* A number can be exact and beside the point.
-
 *(a)* It has a number, a unit, an error, a method and a blank. As a report on calcium it is good.
 
 *(b)* The eye sees a brown spot with a soft edge. Among the particles, iron ions from the pipe meet oxygen and water, and grains of rust settle between the threads. The report should have had one line with the iron in the first litre of the morning, and its error.

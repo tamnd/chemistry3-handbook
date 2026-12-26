@@ -86,7 +86,7 @@ Quinine is a molecule that glows, and little else in the drink does. You have me
 The way of the tonic water: one part of the drink in 25 parts, the glow, the line of standards, and back by the factor of 25.
 :::
 
-But how good must the answer be? "Is the label right?" has no number in it. Ask back: from which difference on would you call it wrong? He says: "5 mg/L." By the rule of a third the error must be at most $5/3 = 1.7$ mg/L (@eq:vad-third).
+But how good must the answer be? "Is the label right?" has no number in it. Ask back: from which difference on would you call it wrong? He says: "5 mg/L." By the rule of a third the error must be at most $5/3 = 1.7$ mg/L @eq:vad-third.
 
 ::: example ex:pik-tonic (Is a reading of 70 a proof?)
 You measure once and find 70 mg/L. When five groups of a university measured the same drink, their results scattered with a standard deviation of 3.7 mg/L for one drink and 2.7 mg/L for another [@harcher2025]. Together this is about 3.2 mg/L for one group. Is the label with 65 wrong?

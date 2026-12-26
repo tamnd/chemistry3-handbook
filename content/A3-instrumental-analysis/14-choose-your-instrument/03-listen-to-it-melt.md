@@ -97,7 +97,7 @@ A solid can be asked one more question, and it has its own volumes (S14 and A6).
 X-rays of one colour fall on a powder. Layers of atoms at the distance $d$ send them back at the angles of Bragg's law, $\lambda = 2d\sin\theta$ (@law:brg-bragg). In a powder the grains lie in all directions, so each distance gives its line. A crystal has many sorts of layers, and together their lines are like a fingerprint.
 
 ::: figure fig:pik-angles-of-a-crystal {fig=a3-14-angles-of-a-crystal width=1}
-The first six lines of table salt, computed for an edge of 5.640 Å and the X-rays of copper, 1.5406 Å. The places follow from the edge alone. The heights are drawn equal, because we compute only the places.
+The first six lines of table salt, computed for an edge of 5.640 Å and the X-rays of copper, 1.5406 Å. The places follow from the edge and from nothing else. The heights are drawn equal, because we compute only the places.
 :::
 
 Take the strongest line of table salt. Its layers have half the edge as distance, $d = 5.640/2 = 2.820$ Å. Then $\sin\theta = 1.5406/(2 \times 2.820) = 0.2732$, so $\theta = 15.85°$. Reports give twice this angle, 31.70°. If a white powder shows lines at 27.37, 31.70 and 45.45 degrees, you may write "the lines of table salt". A flame would have said "sodium", and an electrode would have said "chloride". The angles say how the two sit together.

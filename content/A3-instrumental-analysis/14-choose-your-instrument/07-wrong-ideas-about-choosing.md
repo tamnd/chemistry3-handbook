@@ -11,7 +11,7 @@ We looked for a study about how learners choose an instrument, and we found none
 Two instruments and a metal with 25 percent of nickel, a model. The one with the lower limit gives the wider bar, because its sample must be thinned a hundred thousand times.
 :::
 
-A limit says how *little* can be told from nothing. It does not say how *well* a large amount is known. A scale for letters is better than a scale for trucks, if you have a letter. For a truck it is useless, and it breaks. In @fig:pik-misconception-lowest-limit the fine instrument needs a chain of dilutions, and each step adds its error. The idea is right in one case: when the amount that you look for is close to nothing (@law:pik-rule).
+A limit says how *little* can be told from nothing. It does not say how *well* a large amount is known. A scale for letters is better than a scale for trucks, if you have a letter. For a truck it is useless, and it breaks. In @fig:pik-misconception-lowest-limit the fine instrument needs a chain of dilutions, and each step adds its error (@sec:pik-little-and-dear). The idea is right in one case: when the amount that you look for is close to nothing (@law:pik-rule).
 :::
 
 ::: misconception mis:pik-not-found-is-pure (Not found means pure)

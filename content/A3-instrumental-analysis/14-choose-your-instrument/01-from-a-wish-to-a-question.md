@@ -10,11 +10,11 @@ Ask back. Good for what? The person says: "I want to know if one cup has more ca
 
 Go on until you have five answers, and try to give each of them a number:
 
-1. **What?** Which substance or element, and in which sample?
-2. **How much** do you expect, about? A percent, a thousandth, a millionth?
-3. **How sure** must the answer be? Which error may it have?
-4. **How many** samples will come, today and next month?
-5. **How soon**, and for how much money?
+1. *What?* Which substance or element, and in which sample?
+2. *How much* do you expect, about? A percent, a thousandth, a millionth?
+3. *How sure* must the answer be? Which error may it have?
+4. *How many* samples will come, today and next month?
+5. *How soon*, and for how much money?
 
 ::: figure fig:pik-wish-and-question {fig=a3-14-wish-and-question width=1}
 A wish goes in on the left, and five numbers come out on the right. None of them is the name of a machine.
@@ -22,7 +22,7 @@ A wish goes in on the left, and five numbers come out on the right. None of them
 
 The third answer is the one that people forget. It is also the one that decides most. If the tea may be wrong by a quarter, a cheap way will do. If it may be wrong by one percent, you need many cups, good standards and a long day.
 
-How do you find the error that is allowed? Do not ask "how good can it be?" Ask "what will somebody *do* with the number?" If the answer 20 and the answer 25 lead to the same act, then an error of 5 does no harm. @sec:vad-question-to-number did this with a border that must not be crossed. There the rule was: the error may be a third of the distance to the border (@eq:vad-third).
+How do you find the error that is allowed? Do not ask "how good can it be?" Ask "what will somebody *do* with the number?" If the answer 20 and the answer 25 lead to the same act, then an error of 5 does no harm. @sec:vad-question-to-number did this with a border that must not be crossed. There the rule was: the error may be a third of the distance to the border @eq:vad-third.
 
 ::: figure fig:pik-five-numbers {fig=a3-14-five-numbers width=1}
 The five answers for the three people at the counter. The numbers in the third row were found by asking what will be done with the result.

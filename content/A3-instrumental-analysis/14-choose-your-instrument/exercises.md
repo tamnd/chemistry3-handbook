@@ -115,7 +115,7 @@ The crumb beside a ruler. It is 2 mm long, 2 mm wide and 1 mm thick.
 **How good must a test of a label be?** A label states a value $L$. The test measures with the standard uncertainty $u$. You call the label wrong if your result lies more than a certain line above $L$. You want a false alarm in 5 percent of the cases. And if the true value is $L + D$, you want to miss it in 5 percent of the cases. One side of a bell curve holds 5 percent beyond 1.645 $u$.
 
 - *(a)* Where does the line stand?
-- *(b)* Show that $D = 3.29\,u$. Compare this with the rule of a third (@eq:vad-third) and with @law:det-limit.
+- *(b)* Show that $D = 3.29\,u$. Compare this with the rule of a third @eq:vad-third and with @law:det-limit.
 - *(c)* One group has $u = 3.2$ mg/L [@harcher2025]. How many groups do you need for $D = 5$ mg/L, and how many for 2 mg/L?
 - *(d)* All groups use the same standard solution, and it is wrong by 2 percent. The label says 65 mg/L. What happens to your answer for $D = 2$ mg/L?
 :::
