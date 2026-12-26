@@ -32,9 +32,9 @@ Three lenses. On the left two alike liquids. In the middle two that push each ot
 
 An azeotrope sits where the boiling point is lowest or highest (@fig:dst-hill-and-valley).
 
-*Two that push each other away* leave the liquid more easily together than alone. The mixture boils lower than each of the two. This is ethanol with water. In a column the azeotrope climbs, because it boils lowest, and it comes out at the *top*. The pure substance stays at the bottom. Which of the two it is depends on the side from which you start.
+*Two that push each other away* leave the liquid more easily in a mixture than each one by itself. The mixture boils lower than each of the two. This is ethanol with water. In a column the azeotrope climbs, because it boils lowest, and it comes out at the *top*. The pure substance stays at the bottom. Which of the two it is depends on the side from which you start.
 
-*Two that hold each other* boil higher together than alone. Chloroform and acetone do this. Then the azeotrope stays at the *bottom*, and a pure substance leaves at the top.
+*Two that hold each other* boil higher in a mixture than each one by itself. Chloroform and acetone do this. Then the azeotrope stays at the *bottom*, and a pure substance leaves at the top.
 
 ::: figure fig:dst-azeotrope-in-table-29 {fig=t2-09-azeotrope-in-table-29 width=1}
 Chloroform and acetone at 35.17 °C, measured in 1900 [@zawidzki1900]. On the left vapour against liquid, on the right the total pressure. Where the curve crosses the diagonal, the pressure is lowest. The two dotted lines show the place between 58 and 66 percent.

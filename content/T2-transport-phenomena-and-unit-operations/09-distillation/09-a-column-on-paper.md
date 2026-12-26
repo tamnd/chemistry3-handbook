@@ -15,7 +15,7 @@ You need squared paper, a sharp pencil, a ruler and a pocket calculator. Close t
 **What we want to know.** The list does not stand in the order of the work.
 
 - How much heat does the boiler need each minute, and how much is this in kilowatts?
-- How many stages must there be at the very least?
+- What is the smallest number of stages that can do it?
 - How many moles leave at the top, and how many at the bottom?
 - Which reflux ratio is too small, however high the tower is?
 - The column runs with one and a half times this ratio. How many stages does it have, and on which one does the feed come in?
@@ -124,7 +124,7 @@ These are computed with straight lines between the points. On your paper the num
 
 *Why do they differ?* In the middle of the table $\alpha$ is about 1.33 and not 1.30. That looks like nothing. But a stage does $\ln\alpha$, and $\ln1.33$ is 9 percent larger than $\ln1.30$. *With close pairs each hundredth of $\alpha$ counts.*
 
-*Which one would you trust near the corner?* Neither without a second look. Near the corner the measured $\alpha$ falls to 0.34, because there one divides by a very small share (@sec:eqs-zaw-answers). The round number does not know the liquids at all. But for two such alike liquids it is the better guess there.
+*Which one would you trust near the corner?* Neither without a second look. Near the corner the measured $\alpha$ falls to 0.34, because there one divides by a tiny share (@sec:eqs-zaw-answers). The round number does not know the liquids at all. But for two such alike liquids it is the better guess there.
 
 ::: check chk:dst-milestone
 Compare your sheet with the two solutions. Which of your numbers was farthest off, and why?

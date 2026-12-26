@@ -22,7 +22,7 @@ Behind each door lies a floor with holes. Liquid runs across it, and vapour bubb
 Look here first. Three streams cross the border of the tower: the feed, the top product and the bottom product. Two more run in circles, one at the top and one at the bottom.
 :::
 
-This chapter designs such a tower with a pencil and a ruler (@fig:dst-look-here-first). At the end you do it alone, on one page.
+This chapter designs such a tower with a pencil and a ruler (@fig:dst-look-here-first). At the end you do it by yourself, on one page.
 
 ## Goals
 

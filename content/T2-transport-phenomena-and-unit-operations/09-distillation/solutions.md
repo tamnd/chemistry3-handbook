@@ -177,7 +177,7 @@ Look first at three common places. The upper line starts at the wrong height on 
 
 ::: solution exr:dst-broken-column
 - *(a)* On a good day the temperature climbs from each tray to the next. Today it does not climb from 7 to 8.
-- *(b)* Two liquids with the same boiling point have the same composition. So between these two trays nothing is separated. Perhaps the liquid falls straight through one of them. From the temperatures alone you cannot say which one it is.
+- *(b)* Two liquids with the same boiling point have the same composition. So between these two trays nothing is separated. Perhaps the liquid falls straight through one of them. The temperatures do not say which one it is.
 - *(c)* The top tray is hotter than on the good day, so there is more toluene. The lowest tray is colder, so there is more benzene. One lost stage makes both ends worse.
 - *(d)* The difference of the pressure between top and bottom. If it is larger than on the good day, liquid piles up somewhere. If it is smaller, a tray may have lost its liquid. What to do then is a question for the people who run the plant.
 :::
@@ -206,7 +206,7 @@ Write down the ratio of A to B after the first stage, after the second and after
 - *(a)* $r_\mathrm{D} = \alpha_N\cdots\alpha_2\,\alpha_1\,r_\mathrm{B}$. Nothing in the steps needs the factors to be alike.
 - *(b)* The number $\bar\alpha$ with $\bar\alpha^N = \alpha_1\alpha_2\cdots\alpha_N$, which is the $N$th root of the product. In logarithms it is the common mean of all $\ln\alpha$. People often take only the two ends and write $\sqrt{\alpha_1\alpha_N}$. That is a guess and no law.
 - *(c)* The product is 246, and 361 are needed. From $1/19$ the ratio climbs to $246/19 = 12.9$, which is 92.8 percent.
-- *(d)* The factor 1 changes nothing. At an azeotrope each further stage has a factor that is still closer to 1, and so even a product of very many factors stays small.
+- *(d)* The factor 1 changes nothing. At an azeotrope each further stage has a factor that is still closer to 1, and so even a product of a hundred factors stays small.
 :::
 
 ::: hint exr:dst-vapour-feed
