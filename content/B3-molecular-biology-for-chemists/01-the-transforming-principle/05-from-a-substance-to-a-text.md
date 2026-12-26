@@ -28,7 +28,7 @@ Twelve pairs of the crystal 1BNA. The large balls are the phosphorus atoms. On t
 
 Now go back to @fig:tfp-three-jobs and tick off the jobs.
 
-*It lasts.* The phosphorus atoms sit outside and carry the charge, and the letters are inside (@fig:tfp-short-helix). The link has no neighbour that attacks it, as RNA has. DNA breaks too, but by slower ways (@sec:dna-rna-breaks). *But lasting is not the same as never changing.* How a cell keeps the text clean is a chapter of its own, Chapter 6.
+*It lasts.* The phosphorus atoms sit outside and carry the charge, and the letters are inside (@fig:tfp-short-helix). The link has no neighbour that attacks it, as RNA has. DNA breaks too, but by slower ways (@sec:dna-rna-breaks). *But lasting is not the same as never changing.* How a cell keeps the text clean is a chapter of its own, Chapter 5.
 
 *It can be copied.* If you have one strand, you can write the other one. So take the two strands apart, and each one is a mould for a new partner. How the cell does this with hardly a mistake is Chapter 4.
 

@@ -11,7 +11,7 @@ In a study in the United States, 751 students got this question before and after
 
 Nearly all cells of a body come from one cell by copying, and each copy gets the whole genome. So a muscle cell of the heart *has* the gene. It does not read it. The same is true for the gene of insulin: nearly every cell holds it, and only some cells in the pancreas use it. (Red blood cells of humans are a true exception. They lose their nucleus and their genes with it.)
 
-The idea has a good core. The cells of the eye *are* different from those of the heart. The difference is not in the text but in which pages are open, and Chapter 9 is about that.
+The idea has a good core. The cells of the eye *are* different from those of the heart. The difference is not in the text but in which pages are open, and Chapter 10 is about that.
 :::
 
 ::: misconception mis:tfp-one-experiment (One experiment proved it, and everybody saw it)

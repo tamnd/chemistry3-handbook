@@ -28,7 +28,7 @@ No person has done @lab:tfp-cards-of-evidence or @lab:tfp-two-labels yet. The nu
 
 ## Where it goes
 
-Chapter 2 takes DNA as a material that bends and twists. Chapter 3 packs two metres of it into a cell, with the gene of insulin among 135 million pairs. Chapter 4 copies it.
+Chapter 2 takes DNA as a material that bends and twists. Chapter 3 packs two metres of it into a cell, with the gene of insulin among 135 million pairs. Chapter 4 copies it. Chapter 5 is about damage and repair, and Chapter 10 about genes that are read or not read.
 
 ## Other books
 
