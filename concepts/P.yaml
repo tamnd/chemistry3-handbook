@@ -1568,7 +1568,7 @@
   term:
     en: spectral resolution
     vi: độ phân giải phổ
-  home: P5/12-inside-the-instrument
+  home: P5/12-inside-the-instrument/04-resolution-costs-way
   prerequisites: [resolution, line-width]
 - id: thermal-radiation
   term:
