@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m1-01-bowl-of-water from figs/M1/m1-01-bowl-of-water.py, function pieces; fig:btl-bowl-of-water -->
-<metadata id="m3-figure">{"name": "m1-01-bowl-of-water", "source": "figs/M1/m1-01-bowl-of-water.py", "function": "pieces", "labels": ["fig:btl-bowl-of-water"], "sha256": "b07a5ddcac8fac2050e1fe7b6e0b598423d76be36d4fab87e0a66fc00088d6cb", "kind": "apparatus", "alt": "A bowl of tap water in section. Three pieces of plastic float: from a milk bottle, a soft lid and a yoghurt cup. Three lie on the bottom: from a clear cup, a drink bottle and a blister pack."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-bowl-of-water", "source": "figs/M1/m1-01-bowl-of-water.py", "function": "pieces", "labels": ["fig:btl-bowl-of-water"], "sha256": "44b30b2386d4df86805733da1fce9ddc38f42df2c8e4936dbc592c32ab673eec", "kind": "apparatus", "alt": "A bowl of tap water in section. Three pieces of plastic float: from a milk bottle, a soft lid and a yoghurt cup. Three lie on the bottom: from a clear cup, a drink bottle and a blister pack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

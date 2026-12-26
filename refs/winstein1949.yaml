@@ -1,0 +1,14 @@
+key: winstein1949
+type: article
+authors: [Saul Winstein, Daniel S. Trifan]
+title: "The Structure of the Bicyclo[2,2,1]2-Heptyl (Norbornyl) Carbonium Ion"
+journal: Journal of the American Chemical Society
+volume: 71
+number: 8
+year: 1949
+pages: 2953
+doi: 10.1021/ja01176a536
+open: false
+note: "Not read. The title and the length of one page come from the entry of the DOI."
+uses:
+  O3/14: "The letter that opened the case. Its results are told after Wikipedia and after the paper of 1974."

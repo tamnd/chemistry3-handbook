@@ -5543,6 +5543,16 @@ entries:
     home: I2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: overall constant
+    vi: hằng số bền tổng cộng
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean ligand number
+    vi: số phối tử trung bình
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron
@@ -7235,6 +7245,166 @@ entries:
     vi: đánh giá vòng đời
     home: T3
     source: university textbooks
+  - en: green chemistry
+    vi: hoá học xanh
+    home: T3
+    source: choice of this project
+    note: "the design of a substance and of its making so that less harm and less waste come into the world at all. No textbook was opened for this term yet"
+  - en: twelve principles of green chemistry
+    vi: mười hai nguyên tắc của hoá học xanh
+    home: T3
+    source: choice of this project
+    note: "the list of Anastas and Warner, in the words of the US EPA. No textbook was opened for this term yet"
+  - en: hazard quotient
+    vi: thương số nguy hại
+    home: T3
+    source: choice of this project
+    note: "an exposure divided by the limit for it. No textbook was opened for this term yet"
+  - en: inherent safety
+    vi: an toàn từ bản chất
+    home: T3
+    source: choice of this project
+    note: "what is not there cannot leak. No textbook was opened for this term yet"
+  - en: functional substitution
+    vi: thay thế theo chức năng
+    home: T3
+    source: choice of this project
+    note: "first the job, then the substance for it. No textbook was opened for this term yet"
+  - en: reaction mass efficiency
+    vi: hiệu suất khối lượng phản ứng
+    home: T3
+    source: choice of this project
+    note: "product divided by the reagents that were put in, without the solvent. No textbook was opened for this term yet"
+  - en: E factor
+    vi: hệ số E
+    home: T3
+    source: choice of this project
+    note: "kilograms of waste for one kilogram of product. No textbook was opened for this term yet"
+  - en: process mass intensity
+    vi: cường độ khối lượng quy trình
+    home: T3
+    source: choice of this project
+    note: "all that goes in for one kilogram of product. No textbook was opened for this term yet"
+  - en: Hansen parameters
+    vi: tham số Hansen
+    home: T3
+    source: choice of this project
+    note: "three numbers that place a liquid on a map of what dissolves what. No textbook was opened for this term yet"
+  - en: solvent recovery
+    vi: thu hồi dung môi
+    home: T3
+    source: choice of this project
+    note: "the share of a solvent that comes back and serves again. No textbook was opened for this term yet"
+  - en: solvent selection guide
+    vi: hướng dẫn chọn dung môi
+    home: T3
+    source: choice of this project
+    note: "a list with colours that firms made for their own chemists. No textbook was opened for this term yet"
+  - en: stoichiometric reagent
+    vi: tác nhân dùng theo tỉ lệ mol
+    home: T3
+    source: choice of this project
+    note: "a reagent that is used up with each mole of product; the short form tác nhân tỉ lượng also stands in books. No textbook was opened for this term yet"
+  - en: catalyst loading
+    vi: lượng xúc tác
+    home: T3
+    source: choice of this project
+    note: "the amount of catalyst for one mole of the substance that changes. No textbook was opened for this term yet"
+  - en: energy for one kilogram of product
+    vi: năng lượng cho một kilôgam sản phẩm
+    home: T3
+    source: choice of this project
+    note: "heat and electricity of all steps, with the drying and the separation. No textbook was opened for this term yet"
+  - en: biomass feedstock
+    vi: nguyên liệu sinh khối
+    home: T3
+    source: choice of this project
+    note: "a raw material that grew a short time ago. No textbook was opened for this term yet"
+  - en: biogenic carbon
+    vi: cacbon có nguồn gốc sinh học
+    home: T3
+    source: choice of this project
+    note: "carbon that a plant took from the air a short time ago. No textbook was opened for this term yet"
+  - en: platform molecule
+    vi: phân tử nền
+    home: T3
+    source: choice of this project
+    note: "a small molecule from which many others can be made. No textbook was opened for this term yet"
+  - en: land use change
+    vi: thay đổi sử dụng đất
+    home: T3
+    source: choice of this project
+    note: "what was on the field before, and what moved to another field. No textbook was opened for this term yet"
+  - en: design for degradation
+    vi: thiết kế để phân huỷ
+    home: T3
+    source: choice of this project
+    note: "a molecule that does its job and then falls into harmless pieces. No textbook was opened for this term yet"
+  - en: ready biodegradability
+    vi: khả năng phân huỷ sinh học nhanh
+    home: T3
+    source: choice of this project
+    note: "the result of a test with fixed rules in 28 days. No textbook was opened for this term yet"
+  - en: structural alert
+    vi: dấu hiệu cảnh báo trong cấu trúc
+    home: T3
+    source: choice of this project
+    note: "a part of a formula that says: ask. No textbook was opened for this term yet"
+  - en: predictive value of a test
+    vi: giá trị dự báo của phép thử
+    home: T3
+    source: choice of this project
+    note: "the share of the alarms that are right. No textbook was opened for this term yet"
+  - en: functional unit
+    vi: đơn vị chức năng
+    home: T3
+    source: choice of this project
+    note: "the service for which two things are compared. No textbook was opened for this term yet"
+  - en: system boundary
+    vi: ranh giới hệ thống
+    home: T3
+    source: choice of this project
+    note: "the line round all that is counted. No textbook was opened for this term yet"
+  - en: life cycle inventory
+    vi: kiểm kê vòng đời
+    home: T3
+    source: choice of this project
+    note: "the table of all that comes in and goes out. No textbook was opened for this term yet"
+  - en: characterisation factor
+    vi: hệ số đặc trưng
+    home: T3
+    source: choice of this project
+    note: "how much one kilogram of a substance counts for one kind of harm. No textbook was opened for this term yet"
+  - en: carbon footprint
+    vi: dấu chân cacbon
+    home: T3
+    source: choice of this project
+    note: "the climate number of one service, and of nothing else. No textbook was opened for this term yet"
+  - en: sensitivity analysis
+    vi: phân tích độ nhạy
+    home: T3
+    source: choice of this project
+    note: "which input moves the result most. No textbook was opened for this term yet"
+  - en: break-even number of uses
+    vi: số lần dùng hoà vốn
+    home: T3
+    source: choice of this project
+    note: "how often a heavy thing must serve before it needs less than a light one. No textbook was opened for this term yet"
+  - en: allocation
+    vi: phân bổ
+    home: T3
+    source: choice of this project
+    note: "a rule that divides one account between two products. No textbook was opened for this term yet"
+  - en: regrettable substitution
+    vi: sự thay thế đáng tiếc
+    home: T3
+    source: choice of this project
+    note: "a substitute that has the fault of the old substance or a new one. No textbook was opened for this term yet"
+  - en: greenwashing
+    vi: tẩy xanh
+    home: T3
+    source: choice of this project
+    note: "a claim on the environment that says more than its account. No textbook was opened for this term yet"
   # Q1 Quantum Chemistry
   - en: Schrödinger equation
     vi: phương trình Schrödinger
@@ -7621,6 +7791,16 @@ entries:
     home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: transmutation
+    vi: sự biến tố
+    home: F6
+    source: choice of this project
+    note: the change of one metal into another, in the sense of the alchemists. No school or university textbook was opened for this term yet
+  - en: pseudepigraphy
+    vi: sự mượn tên
+    home: F6
+    source: choice of this project
+    note: a book that carries the name of an older, famous writer. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -9057,3 +9237,428 @@ entries:
     home: B3
     source: choice of this project
     note: "no textbook was opened for this term yet; \"chỉnh sửa gen\" is in use too"
+  - en: water activity
+    vi: hoạt độ nước
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sorption isotherm
+    vi: đường đẳng nhiệt hấp phụ ẩm
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: starch
+    vi: tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gelatinization
+    vi: sự hồ hoá tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: retrogradation
+    vi: sự thoái hoá tinh bột
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pectin
+    vi: pectin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: triglyceride
+    vi: triglyceride
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solid fat content
+    vi: hàm lượng chất béo rắn
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: crystal form of a fat
+    vi: dạng tinh thể của chất béo
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: protein gel
+    vi: gel protein
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: casein micelle
+    vi: micelle casein
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gluten
+    vi: gluten
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maillard reaction
+    vi: phản ứng Maillard
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Amadori product
+    vi: sản phẩm Amadori
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: caramelization
+    vi: sự caramel hoá
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enzymatic browning
+    vi: sự hoá nâu do enzyme
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: blanching
+    vi: sự chần
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: autoxidation
+    vi: sự tự oxi hoá
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: peroxide value
+    vi: chỉ số peroxide
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: myoglobin
+    vi: myoglobin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: anthocyanin
+    vi: anthocyanin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: carotenoid
+    vi: carotenoid
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flavour
+    vi: hương vị
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: odour threshold
+    vi: ngưỡng mùi
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: odour activity value
+    vi: giá trị hoạt độ mùi
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: joining of drops
+    vi: sự hợp nhất giọt
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: overrun
+    vi: độ nở
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: decimal reduction time
+    vi: thời gian giảm mười lần
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: z value
+    vi: giá trị z
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: F value
+    vi: giá trị F
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hurdle
+    vi: rào cản
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: starter culture
+    vi: giống khởi động
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: succession of microbes
+    vi: sự kế tiếp của vi sinh vật
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: food additive
+    vi: phụ gia thực phẩm
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: acceptable daily intake
+    vi: lượng ăn vào hằng ngày chấp nhận được
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: contaminant
+    vi: chất nhiễm bẩn
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vitamin
+    vi: vitamin
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cohort study
+    vi: nghiên cứu thuần tập
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: confounder
+    vi: yếu tố gây nhiễu
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: randomised trial
+    vi: thử nghiệm ngẫu nhiên có đối chứng
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relative risk
+    vi: nguy cơ tương đối
+    home: E3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: coal tar
+    vi: nhựa than đá
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: patent
+    vi: bằng sáng chế
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: feedstock
+    vi: nguyên liệu đầu vào
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: platform chemical
+    vi: hoá chất nền
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: product tree
+    vi: cây sản phẩm
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: co-product
+    vi: sản phẩm đồng hành
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: synthesis gas
+    vi: khí tổng hợp
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steam reforming
+    vi: reforming hơi nước
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: water-gas shift
+    vi: phản ứng chuyển hoá CO bằng hơi nước
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: operation that feeds its own heat
+    vi: vận hành tự cấp nhiệt
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Haber-Bosch process
+    vi: quá trình Haber-Bosch
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: operating window
+    vi: cửa sổ vận hành
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: promoter of a catalyst
+    vi: chất trợ xúc tác
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: synthesis loop
+    vi: vòng tổng hợp
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: line of the best temperature
+    vi: đường nhiệt độ tối ưu
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Ostwald process
+    vi: quá trình Ostwald
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: grade of a fertilizer
+    vi: chỉ số N-P-K của phân bón
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reactive nitrogen
+    vi: nitơ hoạt động
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nitrogen use efficiency
+    vi: hiệu suất sử dụng đạm
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: contact process
+    vi: quá trình tiếp xúc
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: absorption between two beds
+    vi: hấp thụ trung gian
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat integration
+    vi: tích hợp nhiệt
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chlor-alkali process
+    vi: quá trình điện phân xút-clo
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ion-exchange membrane
+    vi: màng trao đổi ion
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Leblanc process
+    vi: quá trình Leblanc
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Solvay process
+    vi: quá trình Solvay
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: superphosphate
+    vi: superphosphat
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phosphogypsum
+    vi: thạch cao phospho
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chloride process for titanium dioxide
+    vi: quá trình clorua
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steam cracking
+    vi: cracking hơi nước
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quench
+    vi: làm lạnh đột ngột
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: severity of cracking
+    vi: độ khắc nghiệt của cracking
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Wacker process
+    vi: quá trình Wacker
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hydroformylation
+    vi: hydroformyl hoá
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: BTX aromatics
+    vi: nhóm BTX (benzen, toluen, xylen)
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cumene process
+    vi: quá trình cumen
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: C1 chemistry
+    vi: hoá học C1
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: methanol synthesis
+    vi: tổng hợp methanol
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: carbonylation
+    vi: carbonyl hoá
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: industrial cluster
+    vi: cụm công nghiệp hoá chất
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: process emission
+    vi: phát thải từ quá trình
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: land-use planning around a plant
+    vi: quy hoạch sử dụng đất quanh nhà máy
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: right to know
+    vi: quyền được biết
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fence-line community
+    vi: cộng đồng sát hàng rào nhà máy
+    home: T4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"

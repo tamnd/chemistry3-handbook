@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-10-check-who-is-awake from figs/M1/m1-10-check-who-is-awake.py, function who; fig:ctl-check-awake -->
-<metadata id="m3-figure">{"name": "m1-10-check-who-is-awake", "source": "figs/M1/m1-10-check-who-is-awake.py", "function": "who", "labels": ["fig:ctl-check-awake"], "sha256": "def67d2355c0db56ee20163da9f9c3f9d47ad3fd2cb66d57f6a88d31117feb02", "kind": "particles", "alt": "Three crowds of twelve chains. P: two chains with bright ends, ten with caps. Q: nine with bright ends, three with caps. R: six with black ends, five with caps and one with a bright end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-check-who-is-awake", "source": "figs/M1/m1-10-check-who-is-awake.py", "function": "who", "labels": ["fig:ctl-check-awake"], "sha256": "016f741c7fd75224a0fa9539fea450b06e031aae3cef17dfc8f25bd62e4500b3", "kind": "particles", "alt": "Three crowds of twelve chains. P: two chains with bright ends, ten with caps. Q: nine with bright ends, three with caps. R: six with black ends, five with caps and one with a bright end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

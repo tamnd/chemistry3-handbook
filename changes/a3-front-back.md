@@ -1,0 +1,1 @@
+- Added: A3, the front matter and the back matter: a preface with the question of the volume, how to use the book with its five boxes, the kit with a page of safety, one page of what A1, A2 and F3 have taught, and the test at the start; then the answers, the tables, the symbols, the words, ten questions for a report, and the pictures and data. Five figures.

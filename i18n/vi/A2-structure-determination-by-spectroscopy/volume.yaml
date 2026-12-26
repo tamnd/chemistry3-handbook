@@ -1,0 +1,34 @@
+code: A2
+title: Xác định cấu trúc bằng phổ
+description: >-
+  Một cái chai không có nhãn, và chất lỏng trong chai không màu. Đó là chất gì? Tập này đưa cho bạn những hồ sơ niêm phong thay cho tên gọi. Trong mỗi hồ sơ có bốn nhân chứng lên tiếng: một cái cân cho từng phân tử, thứ ánh sáng làm các liên kết đung đưa, và một nam châm hỏi từng carbon và từng hydrogen xem chúng ngồi ở đâu. Bạn viết ra mọi nghi phạm, rồi để mỗi manh mối gạch bớt vài cái tên. Bạn học cách đếm số vòng từ một công thức, nhận ra chlorine nhờ hai pic và nhận ra hàng xóm nhờ một cái lược gồm nhiều vạch, rồi ghép các mảnh lại bằng những tấm bản đồ hai chiều. Bạn cũng học biết phổ im lặng ở chỗ nào. Cuối cùng, bạn mở hồ sơ của một chất có mười hai nguyên tử carbon, viết ra một cấu trúc duy nhất, và nói mình chắc đến đâu.
+slug: structure-determination-by-spectroscopy
+level: undergraduate
+year: 2
+budget: 440                      # the plan counts 574; Chapters 1 and 6 are built and counted first (docs/plan/volumes/A2.md, Section 2.3)
+prerequisites: [O1]
+math3: []
+phys3: []
+cas: [73, 80]
+units: SI
+lean_lib: A2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-two-colourless-liquids
+  - 02-missing-mass
+  - 03-twin-peaks
+  - 04-broken-vase
+  - 05-singing-bond
+  - 06-quiet-carbons
+  - 07-shielded-proton
+  - 08-talking-neighbours
+  - 09-vanishing-signal
+  - 10-map-of-the-crime
+  - 11-spice-jar
+  - 12-two-hands
+  - 13-wrong-verdicts
+  - 14-cold-cases
+source: content/A2-structure-determination-by-spectroscopy/volume.yaml
+source_hash: b7898db7
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -18,7 +18,7 @@ From Math 3.0 the shelf uses partial differential equations (math3:N9), Fourier 
 | --- | --- | --- | --- | --- | --- | --- |
 | A1 | Quantitative Analysis | undergraduate | 2 | P2, F2, F3 | 734 | The vitamin C in a tablet from the readings of a complete analysis, with an uncertainty budget |
 | A2 | Structure Determination by Spectroscopy | undergraduate | 2 | O1 | 440 | An unknown structure solved from four spectra, with every rival ruled out |
-| A3 | Instrumental Analysis | undergraduate | 3 | A1, A2 | 460 | A home spectrometer with a wavelength error, its own noise and a smallest amount |
+| A3 | Instrumental Analysis | undergraduate | 3 | A1, A2 | 676 | A home spectrometer with a wavelength error, its own noise and a smallest amount |
 | A4 | Separation Science | graduate | | A3, P3 | 440 | The van Deemter curve predicted from diffusion and found in data |
 | A5 | Mass Spectrometry | graduate | | A3 | 440 | A formula from an accurate mass and an isotope pattern |
 | A6 | X-ray Crystallography and Diffraction | graduate | | A3, F7 | 480 | A crystal structure solved and refined from open intensities |
@@ -124,7 +124,7 @@ prereqs: [A1, A2]
 math3: []
 phys3: [physics3:E1]
 cas: [73, 79, 80]
-pages: 460
+pages: 676
 status: planned
 ```
 

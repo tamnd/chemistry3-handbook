@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 1
   - key: guess
-    label: {en: "Your guess: 0 not yet, 1 oxygen, 2 cannot say, 3 sulfur", vi: "Bạn đoán: 0 chưa đoán, 1 oxi, 2 không biết, 3 lưu huỳnh"}
+    label: {en: "Your guess: 0 not yet, 1 oxygen, 2 cannot say, 3 sulfur", vi: "Bạn đoán: 0 chưa đoán, 1 oxygen, 2 không nói được, 3 lưu huỳnh"}
     min: 0
     max: 3
     step: 1
@@ -26,13 +26,13 @@ readout:
 say:
   covered:
     en: "Guess first. Which partner holds this metal in the ground?"
-    vi: "Bạn hãy đoán trước. Trong lòng đất, nguyên tố nào giữ kim loại này?"
+    vi: "Bạn hãy đoán trước. Trong lòng đất, bạn ghép nào giữ kim loại này?"
   hit:
     en: "You guessed as the rule does, and the ground agrees."
-    vi: "Bạn đoán giống quy tắc, và lòng đất cũng cho kết quả đó."
+    vi: "Bạn đoán giống quy tắc, và lòng đất cũng đồng ý."
   open:
     en: "A fair answer. This ion stands in the middle, and the rule has no guess for it."
-    vi: "Câu trả lời hợp lý. Ion này nằm ở giữa, và quy tắc không đoán được gì về nó."
+    vi: "Câu trả lời hợp lí. Ion này thuộc nhóm giữa, và quy tắc không có lời đoán cho nó."
   shy:
     en: "Here the rule dares a guess, and it is right. Look at the charge, or at the place in the periodic table."
     vi: "Ở đây quy tắc dám đoán, và đoán đúng. Bạn hãy nhìn điện tích, hoặc nhìn vị trí trong bảng tuần hoàn."
@@ -41,13 +41,13 @@ say:
     vi: "Lòng đất nói khác, và quy tắc cũng nói khác."
   luck:
     en: "Right. But the rule did not help you: this ion stands in the middle. What did you go by?"
-    vi: "Đúng. Nhưng quy tắc không giúp được bạn: ion này nằm ở giữa. Bạn đã dựa vào đâu?"
+    vi: "Đúng. Nhưng quy tắc không giúp được bạn: ion này thuộc nhóm giữa. Bạn đã dựa vào đâu?"
   middle:
     en: "Not this one. The ion stands in the middle, where a guess is no better than a coin."
-    vi: "Không phải. Ion này nằm ở giữa, đoán ở đây không hơn gì tung đồng xu."
+    vi: "Không phải. Ion này thuộc nhóm giữa, và ở đó lời đoán không hơn gì tung đồng xu."
   both:
     en: "Half of it. This metal is found with both."
-    vi: "Đúng một nửa. Kim loại này được tìm thấy với cả hai."
+    vi: "Đúng một nửa. Kim loại này có trong cả hai loại quặng."
 checks:
   - in: {ion: 1, guess: 0}
     out: {charge: 2, done: 0, say: covered}

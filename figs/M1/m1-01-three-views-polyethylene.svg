@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure m1-01-three-views-polyethylene from figs/M1/m1-01-three-views-polyethylene.py, function views; fig:btl-three-views -->
-<metadata id="m3-figure">{"name": "m1-01-three-views-polyethylene", "source": "figs/M1/m1-01-three-views-polyethylene.py", "function": "views", "labels": ["fig:btl-three-views"], "sha256": "894f1913186e708086cd115f5589b46997451302e12e36bdb75c4172e6ac9262", "kind": "three-views", "alt": "Three panels. What you see: a bag with two handles. The particles: a zigzag of eight carbon atoms with two hydrogen atoms on each, and dots at both ends. The symbols: two CH2 groups between brackets with the letter n."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-three-views-polyethylene", "source": "figs/M1/m1-01-three-views-polyethylene.py", "function": "views", "labels": ["fig:btl-three-views"], "sha256": "f91ffafb2a1512a967d85ee026d7bc060e4d893292e26647f5991e4ca000f62b", "kind": "three-views", "alt": "Three panels. What you see: a bag with two handles. The particles: a zigzag of eight carbon atoms with two hydrogen atoms on each, and dots at both ends. The symbols: two CH2 groups between brackets with the letter n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

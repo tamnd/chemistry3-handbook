@@ -330,7 +330,7 @@
   term:
     en: viscosity
     vi: độ nhớt
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/01-syrup-between-two-plates
   prerequisites: [shear-stress]
 - id: shear-stress
   term:
@@ -338,7 +338,7 @@
     vi: ứng suất cắt
   forms:
     en: [shear stresses]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/01-syrup-between-two-plates
   prerequisites: [molar-flux]
 - id: shell-balance
   term:
@@ -346,13 +346,13 @@
     vi: cân bằng trên lớp mỏng
   forms:
     en: [shell balances]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/02-momentum-walks-sideways
   prerequisites: [control-volume, steady-state]
 - id: laminar-flow
   term:
     en: laminar flow
     vi: chảy tầng
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/04-the-fourth-power
   prerequisites: [viscosity]
 - id: settling-velocity
   term:
@@ -360,13 +360,13 @@
     vi: vận tốc lắng
   forms:
     en: [settling velocities]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/05-falling-through-a-liquid
   prerequisites: [viscosity]
 - id: shear-thinning
   term:
     en: shear thinning
     vi: loãng khi trượt
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/06-liquids-that-do-not-obey
   prerequisites: [viscosity]
 - id: heat-flux
   term:
@@ -374,13 +374,13 @@
     vi: mật độ dòng nhiệt
   forms:
     en: [heat fluxes]
-  home: T2/03-conduction-and-heat-flux
+  home: T2/03-conduction-and-heat-flux/01-heat-crosses-a-slice
   prerequisites: [shell-balance]
 - id: thermal-conductivity
   term:
     en: thermal conductivity
     vi: độ dẫn nhiệt
-  home: T2/03-conduction-and-heat-flux
+  home: T2/03-conduction-and-heat-flux/01-heat-crosses-a-slice
   prerequisites: [heat-flux]
 - id: thermal-resistance
   term:
@@ -388,13 +388,13 @@
     vi: nhiệt trở
   forms:
     en: [thermal resistances]
-  home: T2/03-conduction-and-heat-flux
+  home: T2/03-conduction-and-heat-flux/03-resistances-in-a-row
   prerequisites: [thermal-conductivity]
 - id: thermal-diffusivity
   term:
     en: thermal diffusivity
     vi: hệ số khuếch tán nhiệt
-  home: T2/03-conduction-and-heat-flux
+  home: T2/03-conduction-and-heat-flux/05-how-long-until-it-is-warm
   prerequisites: [thermal-conductivity, sensible-heat]
 - id: stagnant-film
   term:
@@ -402,19 +402,21 @@
     vi: màng đứng yên
   forms:
     en: [still films, stagnant film]
-  home: T2/04-ficks-law
+  home: T2/04-ficks-law/02-the-still-film
   prerequisites: [ficks-law]
 - id: stefan-flow
   term:
     en: Stefan flow
     vi: dòng Stefan
-  home: T2/04-ficks-law
+  home: T2/04-ficks-law/03-through-a-gas-that-stands-still
   prerequisites: [ficks-law, vapour-pressure]
 - id: interface-equilibrium
   term:
     en: equilibrium at the boundary
     vi: cân bằng tại mặt phân cách
-  home: T2/04-ficks-law
+  forms:
+    en: [balance at the boundary]
+  home: T2/04-ficks-law/05-across-a-boundary
   prerequisites: [henry-law, stagnant-film]
 - id: heat-transfer-coefficient
   term:
@@ -616,7 +618,7 @@
     vi: bánh lọc
   forms:
     en: [filter cakes]
-  home: T2/11-crystals-filters-and-dryers
+  home: T2/11-crystals-filters-and-dryers/02-a-cake-that-filters
   prerequisites: [filtration, packed-bed]
 - id: drying-curve
   term:
@@ -624,7 +626,7 @@
     vi: đường cong sấy
   forms:
     en: [drying curves]
-  home: T2/11-crystals-filters-and-dryers
+  home: T2/11-crystals-filters-and-dryers/04-the-curve-bends
   prerequisites: [wet-bulb-temperature]
 - id: minimum-work-of-separation
   term:
@@ -659,6 +661,7 @@
 - id: atom-economy
   term:
     en: atom economy
+    vi: mức tiết kiệm nguyên tử
   home: T3/03-counting-atoms
   prerequisites: [chemical-equation, molar-mass]
 - id: life-cycle-assessment
@@ -669,3 +672,543 @@
     en: [life cycle assessments]
   home: T3/10-life-cycle-assessment
   prerequisites: []
+- id: green-chemistry
+  term:
+    en: green chemistry
+    vi: hoá học xanh
+  home: T3/01-what-went-wrong
+  prerequisites: [hazard]
+- id: twelve-principles
+  term:
+    en: twelve principles of green chemistry
+    vi: mười hai nguyên tắc của hoá học xanh
+  forms:
+    en: [twelve principles]
+  home: T3/01-what-went-wrong
+  prerequisites: [green-chemistry]
+- id: hazard-quotient
+  term:
+    en: hazard quotient
+    vi: thương số nguy hại
+  forms:
+    en: [hazard quotients]
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard, exposure]
+- id: inherent-safety
+  term:
+    en: inherent safety
+    vi: an toàn từ bản chất
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard, risk]
+- id: functional-substitution
+  term:
+    en: functional substitution
+    vi: thay thế theo chức năng
+  forms:
+    en: [functional substitutions]
+  home: T3/02-hazard-and-exposure
+  prerequisites: [hazard]
+- id: reaction-mass-efficiency
+  term:
+    en: reaction mass efficiency
+    vi: hiệu suất khối lượng phản ứng
+  home: T3/03-counting-atoms
+  prerequisites: [atom-economy, yield]
+- id: e-factor
+  term:
+    en: E factor
+    vi: hệ số E
+  forms:
+    en: [E factors]
+  home: T3/03-counting-atoms
+  prerequisites: [atom-economy, yield]
+- id: process-mass-intensity
+  term:
+    en: process mass intensity
+    vi: cường độ khối lượng quy trình
+  forms:
+    en: [process mass intensities]
+  home: T3/03-counting-atoms
+  prerequisites: [e-factor]
+- id: hansen-parameters
+  term:
+    en: Hansen parameters
+    vi: tham số Hansen
+  forms:
+    en: [Hansen parameter]
+  home: T3/04-solvents
+  prerequisites: []
+- id: solvent-recovery
+  term:
+    en: solvent recovery
+    vi: thu hồi dung môi
+  home: T3/04-solvents
+  prerequisites: [recycle, e-factor]
+- id: solvent-guide
+  term:
+    en: solvent selection guide
+    vi: hướng dẫn chọn dung môi
+  forms:
+    en: [solvent selection guides, solvent guide, solvent guides]
+  home: T3/04-solvents
+  prerequisites: [hazard]
+- id: stoichiometric-reagent
+  term:
+    en: stoichiometric reagent
+    vi: tác nhân dùng theo tỉ lệ mol
+  forms:
+    en: [stoichiometric reagents]
+  home: T3/05-catalysts-before-reagents
+  prerequisites: [chemical-equation]
+- id: catalyst-loading
+  term:
+    en: catalyst loading
+    vi: lượng xúc tác
+  forms:
+    en: [catalyst loadings]
+  home: T3/05-catalysts-before-reagents
+  prerequisites: [catalyst, turnover-number]
+- id: process-energy
+  term:
+    en: energy for one kilogram of product
+    vi: năng lượng cho một kilôgam sản phẩm
+  home: T3/06-energy
+  prerequisites: [e-factor]
+- id: biomass-feedstock
+  term:
+    en: biomass feedstock
+    vi: nguyên liệu sinh khối
+  forms:
+    en: [biomass feedstocks]
+  home: T3/07-carbon-that-grows
+  prerequisites: []
+- id: biogenic-carbon
+  term:
+    en: biogenic carbon
+    vi: cacbon có nguồn gốc sinh học
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock, isotope]
+- id: platform-molecule
+  term:
+    en: platform molecule
+    vi: phân tử nền
+  forms:
+    en: [platform molecules]
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock]
+- id: land-use-change
+  term:
+    en: land use change
+    vi: thay đổi sử dụng đất
+  forms:
+    en: [land use changes]
+  home: T3/07-carbon-that-grows
+  prerequisites: [biomass-feedstock]
+- id: design-for-degradation
+  term:
+    en: design for degradation
+    vi: thiết kế để phân huỷ
+  home: T3/08-designed-to-disappear
+  prerequisites: [persistence, half-life]
+- id: ready-biodegradability
+  term:
+    en: ready biodegradability
+    vi: khả năng phân huỷ sinh học nhanh
+  forms:
+    en: [readily biodegradable]
+  home: T3/08-designed-to-disappear
+  prerequisites: [design-for-degradation]
+- id: structural-alert
+  term:
+    en: structural alert
+    vi: dấu hiệu cảnh báo trong cấu trúc
+  forms:
+    en: [structural alerts]
+  home: T3/09-designed-to-be-less-toxic
+  prerequisites: [functional-group, hazard]
+- id: predictive-value
+  term:
+    en: predictive value of a test
+    vi: giá trị dự báo của phép thử
+  forms:
+    en: [predictive value, predictive values]
+  home: T3/09-designed-to-be-less-toxic
+  prerequisites: []
+- id: functional-unit
+  term:
+    en: functional unit
+    vi: đơn vị chức năng
+  forms:
+    en: [functional units]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-assessment]
+- id: system-boundary
+  term:
+    en: system boundary
+    vi: ranh giới hệ thống
+  forms:
+    en: [system boundaries]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-assessment, control-volume]
+- id: life-cycle-inventory
+  term:
+    en: life cycle inventory
+    vi: kiểm kê vòng đời
+  forms:
+    en: [life cycle inventories]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [functional-unit, system-boundary]
+- id: characterisation-factor
+  term:
+    en: characterisation factor
+    vi: hệ số đặc trưng
+  forms:
+    en: [characterisation factors]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-inventory]
+- id: carbon-footprint
+  term:
+    en: carbon footprint
+    vi: dấu chân cacbon
+  forms:
+    en: [carbon footprints]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [characterisation-factor]
+- id: sensitivity-analysis
+  term:
+    en: sensitivity analysis
+    vi: phân tích độ nhạy
+  forms:
+    en: [sensitivity analyses]
+  home: T3/10-life-cycle-assessment
+  prerequisites: [life-cycle-inventory]
+- id: break-even-use
+  term:
+    en: break-even number of uses
+    vi: số lần dùng hoà vốn
+  forms:
+    en: [break-even numbers of uses]
+  home: T3/11-a-fair-comparison
+  prerequisites: [functional-unit]
+- id: allocation
+  term:
+    en: allocation
+    vi: phân bổ
+  forms:
+    en: [allocations]
+  home: T3/11-a-fair-comparison
+  prerequisites: [life-cycle-inventory]
+- id: regrettable-substitution
+  term:
+    en: regrettable substitution
+    vi: sự thay thế đáng tiếc
+  forms:
+    en: [regrettable substitutions]
+  home: T3/12-greenwash-and-rules
+  prerequisites: [functional-substitution]
+- id: greenwashing
+  term:
+    en: greenwashing
+    vi: tẩy xanh
+  home: T3/12-greenwash-and-rules
+  prerequisites: [carbon-footprint]
+- id: coal-tar
+  term:
+    en: coal tar
+    vi: nhựa than đá
+  home: T4/01-from-coal-tar-to-colour
+  prerequisites: [distillation]
+- id: patent
+  term:
+    en: patent
+    vi: bằng sáng chế
+  forms:
+    en: [patents]
+  home: T4/01-from-coal-tar-to-colour
+  prerequisites: [research-laboratory]
+- id: feedstock
+  term:
+    en: feedstock
+    vi: nguyên liệu đầu vào
+  forms:
+    en: [feedstocks]
+  home: T4/02-feedstocks-and-the-product-tree
+  prerequisites: [mass-balance]
+- id: platform-chemical
+  term:
+    en: platform chemical
+    vi: hoá chất nền
+  forms:
+    en: [platform chemicals]
+  home: T4/02-feedstocks-and-the-product-tree
+  prerequisites: [feedstock]
+- id: product-tree
+  term:
+    en: product tree
+    vi: cây sản phẩm
+  forms:
+    en: [product trees]
+  home: T4/02-feedstocks-and-the-product-tree
+  prerequisites: [feedstock, platform-chemical]
+- id: co-product
+  term:
+    en: co-product
+    vi: sản phẩm đồng hành
+  forms:
+    en: [co-products]
+  home: T4/02-feedstocks-and-the-product-tree
+  prerequisites: [mass-balance, atom-economy]
+- id: synthesis-gas
+  term:
+    en: synthesis gas
+    vi: khí tổng hợp
+  forms:
+    en: [syngas]
+  home: T4/03-hydrogen-and-synthesis-gas
+  prerequisites: [feedstock]
+- id: steam-reforming
+  term:
+    en: steam reforming
+    vi: reforming hơi nước
+  forms:
+    en: [steam reformer]
+  home: T4/03-hydrogen-and-synthesis-gas
+  prerequisites: [synthesis-gas, chemical-equilibrium]
+- id: water-gas-shift
+  term:
+    en: water-gas shift
+    vi: phản ứng chuyển hoá CO bằng hơi nước
+  home: T4/03-hydrogen-and-synthesis-gas
+  prerequisites: [synthesis-gas, equilibrium-constant]
+- id: autothermal-operation
+  term:
+    en: operation that feeds its own heat
+    vi: vận hành tự cấp nhiệt
+  home: T4/03-hydrogen-and-synthesis-gas
+  prerequisites: [steam-reforming, energy-balance]
+- id: haber-bosch-process
+  term:
+    en: Haber-Bosch process
+    vi: quá trình Haber-Bosch
+  home: T4/04-the-haber-bosch-process
+  prerequisites: [chemical-equilibrium, synthesis-gas]
+- id: operating-window
+  term:
+    en: operating window
+    vi: cửa sổ vận hành
+  forms:
+    en: [operating windows]
+  home: T4/04-the-haber-bosch-process
+  prerequisites: [haber-bosch-process, activation-energy]
+- id: catalyst-promoter
+  term:
+    en: promoter of a catalyst
+    vi: chất trợ xúc tác
+  forms:
+    en: [promoters of a catalyst]
+  home: T4/04-the-haber-bosch-process
+  prerequisites: [catalyst]
+- id: synthesis-loop
+  term:
+    en: synthesis loop
+    vi: vòng tổng hợp
+  forms:
+    en: [synthesis loops]
+  home: T4/04-the-haber-bosch-process
+  prerequisites: [recycle, purge, single-pass-conversion]
+- id: optimum-temperature-line
+  term:
+    en: line of the best temperature
+    vi: đường nhiệt độ tối ưu
+  forms:
+    en: [best temperature line]
+  home: T4/04-the-haber-bosch-process
+  prerequisites: [operating-window, conversion]
+- id: ostwald-process
+  term:
+    en: Ostwald process
+    vi: quá trình Ostwald
+  home: T4/05-nitric-acid-and-fertilizer
+  prerequisites: [haber-bosch-process, catalyst]
+- id: fertilizer-grade
+  term:
+    en: grade of a fertilizer
+    vi: chỉ số N-P-K của phân bón
+  forms:
+    en: [grades of a fertilizer]
+  home: T4/05-nitric-acid-and-fertilizer
+  prerequisites: [ostwald-process]
+- id: reactive-nitrogen
+  term:
+    en: reactive nitrogen
+    vi: nitơ hoạt động
+  home: T4/05-nitric-acid-and-fertilizer
+  prerequisites: [haber-bosch-process]
+- id: nitrogen-use-efficiency
+  term:
+    en: nitrogen use efficiency
+    vi: hiệu suất sử dụng đạm
+  home: T4/05-nitric-acid-and-fertilizer
+  prerequisites: [reactive-nitrogen]
+- id: contact-process
+  term:
+    en: contact process
+    vi: quá trình tiếp xúc
+  home: T4/06-sulfuric-acid
+  prerequisites: [chemical-equilibrium, catalyst]
+- id: interstage-absorption
+  term:
+    en: absorption between two beds
+    vi: hấp thụ trung gian
+  home: T4/06-sulfuric-acid
+  prerequisites: [contact-process, gas-absorption]
+- id: heat-integration
+  term:
+    en: heat integration
+    vi: tích hợp nhiệt
+  home: T4/06-sulfuric-acid
+  prerequisites: [energy-balance, counter-current-flow]
+- id: chlor-alkali-process
+  term:
+    en: chlor-alkali process
+    vi: quá trình điện phân xút-clo
+  home: T4/07-salt-chlorine-and-soda
+  prerequisites: [electrolysis, co-product]
+- id: ion-exchange-membrane
+  term:
+    en: ion-exchange membrane
+    vi: màng trao đổi ion
+  forms:
+    en: [ion-exchange membranes]
+  home: T4/07-salt-chlorine-and-soda
+  prerequisites: [electrolysis]
+- id: leblanc-process
+  term:
+    en: Leblanc process
+    vi: quá trình Leblanc
+  home: T4/07-salt-chlorine-and-soda
+  prerequisites: [co-product]
+- id: solvay-process
+  term:
+    en: Solvay process
+    vi: quá trình Solvay
+  home: T4/07-salt-chlorine-and-soda
+  prerequisites: [recycle, solubility-product]
+- id: superphosphate
+  term:
+    en: superphosphate
+    vi: superphosphat
+  home: T4/08-phosphorus-potash-and-titanium-white
+  prerequisites: [contact-process]
+- id: phosphogypsum
+  term:
+    en: phosphogypsum
+    vi: thạch cao phospho
+  home: T4/08-phosphorus-potash-and-titanium-white
+  prerequisites: [superphosphate, co-product]
+- id: chloride-process
+  term:
+    en: chloride process for titanium dioxide
+    vi: quá trình clorua
+  home: T4/08-phosphorus-potash-and-titanium-white
+  prerequisites: [recycle]
+- id: steam-cracking
+  term:
+    en: steam cracking
+    vi: cracking hơi nước
+  home: T4/09-cracking
+  prerequisites: [radical, chain-reaction, feedstock]
+- id: quench
+  term:
+    en: quench
+    vi: làm lạnh đột ngột
+  home: T4/09-cracking
+  prerequisites: [steam-cracking]
+- id: cracking-severity
+  term:
+    en: severity of cracking
+    vi: độ khắc nghiệt của cracking
+  forms:
+    en: [cracking severity]
+  home: T4/09-cracking
+  prerequisites: [steam-cracking, selectivity]
+- id: wacker-process
+  term:
+    en: Wacker process
+    vi: quá trình Wacker
+  home: T4/10-from-alkenes-to-everything
+  prerequisites: [steam-cracking, catalyst]
+- id: hydroformylation
+  term:
+    en: hydroformylation
+    vi: hydroformyl hoá
+  home: T4/10-from-alkenes-to-everything
+  prerequisites: [synthesis-gas, eighteen-electron-rule]
+- id: btx
+  term:
+    en: BTX aromatics
+    vi: nhóm BTX (benzen, toluen, xylen)
+  forms:
+    en: [BTX]
+  home: T4/11-aromatics-dyes-and-intermediates
+  prerequisites: [steam-cracking, coal-tar]
+- id: cumene-process
+  term:
+    en: cumene process
+    vi: quá trình cumen
+  home: T4/11-aromatics-dyes-and-intermediates
+  prerequisites: [btx, co-product]
+- id: c1-chemistry
+  term:
+    en: C1 chemistry
+    vi: hoá học C1
+  home: T4/12-methanol-and-acetic-acid
+  prerequisites: [synthesis-gas]
+- id: methanol-synthesis
+  term:
+    en: methanol synthesis
+    vi: tổng hợp methanol
+  home: T4/12-methanol-and-acetic-acid
+  prerequisites: [synthesis-gas, synthesis-loop]
+- id: carbonylation
+  term:
+    en: carbonylation
+    vi: carbonyl hoá
+  home: T4/12-methanol-and-acetic-acid
+  prerequisites: [methanol-synthesis, eighteen-electron-rule]
+- id: industrial-cluster
+  term:
+    en: industrial cluster
+    vi: cụm công nghiệp hoá chất
+  forms:
+    en: [industrial clusters]
+  home: T4/13-industry-as-an-ecosystem
+  prerequisites: [co-product, heat-integration]
+- id: process-emission
+  term:
+    en: process emission
+    vi: phát thải từ quá trình
+  forms:
+    en: [process emissions]
+  home: T4/13-industry-as-an-ecosystem
+  prerequisites: [steam-reforming, mass-balance]
+- id: land-use-planning
+  term:
+    en: land-use planning around a plant
+    vi: quy hoạch sử dụng đất quanh nhà máy
+  home: T4/14-living-beside-a-plant
+  prerequisites: [hazard, risk]
+- id: right-to-know
+  term:
+    en: right to know
+    vi: quyền được biết
+  home: T4/14-living-beside-a-plant
+  prerequisites: [risk, exposure]
+- id: fence-line-community
+  term:
+    en: fence-line community
+    vi: cộng đồng sát hàng rào nhà máy
+  forms:
+    en: [fence-line communities]
+  home: T4/14-living-beside-a-plant
+  prerequisites: [right-to-know, exposure]

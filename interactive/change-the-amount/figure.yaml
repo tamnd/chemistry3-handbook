@@ -1,0 +1,51 @@
+# P5, chapter 13. The last stop around 667 cm⁻¹ for an amount of carbon dioxide that the reader chooses. The still picture is figs/P5/p5-13-change-the-amount.py.
+inputs:
+  - key: ppm
+    label: {en: "Carbon dioxide, parts in a million", vi: "Carbon dioxide, phần triệu"}
+    min: 35
+    max: 2240
+    step: 5
+    start: 420
+readout:
+  - key: wide
+    label: {en: "Width of the bite", vi: "Độ rộng của vết khuyết"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: high
+    label: {en: "Last stop at 667", vi: "Chặng cuối ở 667"}
+    unit: "km"
+    digits: 1
+  - key: bottom
+    label: {en: "Its temperature", vi: "Nhiệt độ ở đó"}
+    unit: "K"
+    digits: 0
+  - key: flank
+    label: {en: "Temperature of the last stop at 727", vi: "Nhiệt độ của chặng cuối ở 727"}
+    unit: "K"
+    digits: 0
+say:
+  little:
+    en: "Little gas, and the middle is black already. The bite is narrow. Each doubling makes it 16 cm⁻¹ wider, 8 on each side."
+    vi: "Ít khí mà ở giữa đã đen rồi. Vết khuyết còn hẹp. Mỗi lần lượng khí tăng gấp đôi, nó rộng thêm 16 cm⁻¹, mỗi bên 8."
+  now:
+    en: "The bottom does not get deeper, the bite gets wider. Each doubling adds 8 cm⁻¹ on each side."
+    vi: "Đáy không sâu thêm, vết khuyết chỉ rộng ra. Mỗi lần tăng gấp đôi thêm 8 cm⁻¹ ở mỗi bên."
+  much:
+    en: "Much gas, and still the same step of 8 cm⁻¹ on each side for a doubling. The tip in the middle gets a little warmer: so high up the air is warmer again."
+    vi: "Nhiều khí, và mỗi lần tăng gấp đôi vẫn thêm 8 cm⁻¹ ở mỗi bên. Đỉnh nhỏ ở giữa ấm lên một chút: ở độ cao ấy không khí lại ấm dần."
+# From a second program in Python that looks for the height by halving.
+checks:
+  - in: {ppm: 35}
+    out: {wide: 103.95512885, high: 15.82561252, bottom: 216.65000000, flank: 288.15000000, say: little}
+  - in: {ppm: 140}
+    out: {wide: 135.83989916, high: 20.22131052, bottom: 216.87131052, flank: 269.87662539, say: little}
+  - in: {ppm: 280}
+    out: {wide: 151.78228431, high: 22.43259068, bottom: 219.08259068, flank: 252.65495593, say: now}
+  - in: {ppm: 420}
+    out: {wide: 161.10798180, high: 23.73654404, bottom: 220.38654404, flank: 243.09497825, say: now}
+  - in: {ppm: 560}
+    out: {wide: 167.72466946, high: 24.66641767, bottom: 221.31641767, flank: 236.53225493, say: now}
+  - in: {ppm: 1120}
+    out: {wide: 183.66705462, high: 26.92302139, bottom: 223.57302139, flank: 221.43839379, say: much}
+  - in: {ppm: 2240}
+    out: {wide: 199.60943977, high: 29.20263406, bottom: 225.85263406, flank: 216.65000000, say: much}

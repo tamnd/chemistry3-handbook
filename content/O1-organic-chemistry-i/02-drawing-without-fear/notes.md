@@ -30,6 +30,6 @@ The home lab takes three to five days. No person has tried it, and we would like
 
 ## Read on
 
-- What holds molecules together is told in P1, @sec:the-hydrogen-bond and @sec:clouds-that-lean.
+- What holds molecules together is told in @sec:the-hydrogen-bond and @sec:clouds-that-lean.
 - How to draw and to name all this is in F4, Chapters 5 to 11.
 - The next step is Chapter 3. It asks where the electrons are, and gives the word "pull" a number.

@@ -75,7 +75,7 @@ The summaries of the chapters have more formulas than this table, and the meanin
 | $K = \prod_i\left(\frac{q_i^\circ}{N_\mathrm{A}}\right)^{\nu_i}\mathrm{e}^{-\Delta E_0/(RT)}$ | @eq:keq-ratio | ideal gases at equilibrium, each $q$ from its own floor |
 | $K = \prod_i s_i^{-\nu_i}$ | @eq:keq-hot-limit | exchange of isotopes, $kT$ large against all steps |
 | $\Delta H^\circ = \Delta E_0 + \sum_i\nu_i(U_i + RT)$ | @eq:keq-vant-hoff | ideal gases |
-| $x = \sqrt{K/(K + 4p/p^\circ)}$ | @eq:keq-share-split | one molecule breaks into two parts, at the pressure $p$ |
+| $x = \sqrt{K/(K + 4p/p^\circ)}$ | @eq:keq-share-split | one molecule breaks into two equal parts, and no other gas is there: $p$ is the whole pressure |
 | $C_V = 3R$ | @eq:qui-dulong-petit | one mole of atoms, all shakes awake |
 | $C_V = 3R\,\frac{x^2\mathrm{e}^x}{(\mathrm{e}^x-1)^2}$, $x = \theta_\mathrm{E}/T$ | @eq:qui-einstein | one step for all; good above $\theta_\mathrm{E}/4$, wrong in the cold |
 | $\theta_\mathrm{D} = \frac{hv_\mathrm{s}}{k}\left(\frac{3N}{4\pi V}\right)^{1/3}$ | @eq:qui-debye-temperature | the count for sound, stopped at $3N$ |
@@ -109,7 +109,7 @@ The summaries of the chapters have more formulas than this table, and the meanin
 | $\Phi = \rho\sqrt{kT/(2\pi m)}$ | @eq:top-flux | the speeds are in balance; nobody steers |
 | $kT/h$ for each open state | @eq:top-kt-over-h | the state is filled as in a balance; the line has no hill of its own |
 | $k_\mathrm{r} = (kT/h)\,(q^\ddagger/(q_\mathrm{A}q_\mathrm{B}))\,\mathrm{e}^{-\Delta E_0^\ddagger/(RT)}$ | @eq:top-rate | balance at the top; nobody comes back; no tunnel |
-| $k_\mathrm{r} = \pi d^2\sqrt{8kT/(\pi\mu)}$ | @eq:top-hard-balls | each side of the partners is as good as each other |
+| $k_\mathrm{r} = \pi d^2\sqrt{8kT/(\pi\mu)}$ | @eq:top-hard-balls | two balls that react at each touch, without a hill: each side is as good as any other |
 | forward over back $= K$ | @eq:top-both-ways | both ways use the same line |
 
 ## Sums and areas that come back {#sec:p6-table-areas}

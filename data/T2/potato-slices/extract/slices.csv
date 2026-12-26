@@ -1,0 +1,4 @@
+slice,thickness_mm,width_mm,length_mm,mass_g,air_C,air_m_per_s,humidity_percent
+1,5.16,30.15,39.95,6.80,51,1,7.7
+2,10.15,30.29,40.18,14.47,51,1,7.6
+3,15.15,30.18,40.12,20.06,51,1,8

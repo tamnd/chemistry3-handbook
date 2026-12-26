@@ -8,7 +8,7 @@ Why does a watched pot never boil? One answer is that you are impatient. The oth
 
 In @sec:enf-steady-account a flow of energy went into a box, and the same flow came out again. In a kettle this is not so. Energy goes in, little comes out, and the difference stays inside. We see it as temperature.
 
-::: theorem thm:tim-energy (A temperature that changes)
+::: theorem thm:tim-energy (A temperature that changes) {lean="none: the balance of energy for a short time; the text gives the argument, and it rests on nature"}
 A box holds the mass $m$ of a liquid with the specific heat $c_p$. It is stirred well and has the temperature $T$ everywhere. Nothing flows in or out, nothing reacts, and nothing boils. The pressure is constant. Then
 $$ m\,c_p\,\frac{\mathrm{d}T}{\mathrm{d}t} = \dot Q_\mathrm{in} - \dot Q_\mathrm{out} . $$ {#eq:tim-energy}
 :::

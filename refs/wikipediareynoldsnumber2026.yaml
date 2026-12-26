@@ -1,0 +1,11 @@
+key: wikipediareynoldsnumber2026
+type: web
+title: "Reynolds number"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Reynolds_number
+accessed: 2026-12-26
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  T2/02: "Up to which Reynolds number the flow in a pipe is smooth."

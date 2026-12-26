@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-06-lab-one-tree from figs/M1/m1-06-lab-one-tree.py, function lab_one_tree; fig:gel-lab-one-tree -->
-<metadata id="m3-figure">{"name": "m1-06-lab-one-tree", "source": "figs/M1/m1-06-lab-one-tree.py", "function": "lab_one_tree", "labels": ["fig:gel-lab-one-tree"], "sha256": "02699bc1a6c2dacfa58eac4010d9fcd60e4b6f6e4c38c59b36a0a457170e7485", "kind": "drawing", "alt": "A dot with three arms and the digits 0, 4 and 5. The 0 leads to a dot with the digits 2 and 0, and both lead on. The four arms of these two dots have the digits 4, 1, 5 and 0, and two of them lead to dots. Short bars close the other arms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-lab-one-tree", "source": "figs/M1/m1-06-lab-one-tree.py", "function": "lab_one_tree", "labels": ["fig:gel-lab-one-tree"], "sha256": "9b698081a67e07e1a5da18dff8a75916fbf84f8b66a8de88a7aa9d364c6de367", "kind": "drawing", "alt": "A dot with three arms and the digits 0, 4 and 5. The 0 leads to a dot with the digits 2 and 0, and both lead on. The four arms of these two dots have the digits 4, 1, 5 and 0, and two of them lead to dots. Short bars close the other arms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

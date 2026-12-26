@@ -26,13 +26,13 @@ Lysozyme after the spray, computed. All these peaks belong to one protein. Above
 
 Where does the row come from? A mass spectrometer does not see the mass $M$. It sees the mass divided by the number of charges, $m/z$. Lysozyme has 6 lysines, 11 arginines, one histidine and an amino end, and a proton can sit on each of them. One molecule comes out of the spray with 9 protons, the next with 11. Each proton brings one plus charge and also its own mass, 1.0073 g/mol. So a molecule with $z$ protons stands at
 
-$$ m = \frac{M + 1.0073\,z}{z}. $$ {#eq:wgh-mz}
+$$ m = \frac{M + \qty{1.0073}{}\,z}{z}. $$ {#eq:wgh-mz}
 
 This is the answer to the first question of *Predict*. With ten protons, lysozyme stands at $14{,}315.2/10 = 1431.5$. A heavy protein comes down to a place where even a small instrument can see it.
 
 But no peak has a number written on it. How do you know that it was ten? A single peak will not tell you. Something at 1431.52 could be a molecule of 1430.5 with one proton, or one of 2861 with two. *Two* neighbours will tell you. Both come from the same $M$, and the left one has exactly one proton more. That is enough:
 
-$$ z = \frac{m_2 - 1.0073}{m_1 - m_2}, \qquad m_1 > m_2, $$ {#eq:wgh-charge}
+$$ z = \frac{m_2 - \qty{1.0073}{}}{m_1 - m_2}, \qquad m_1 > m_2, $$ {#eq:wgh-charge}
 
 and this $z$ belongs to $m_1$, the peak on the right with the larger $m/z$. You derive the formula yourself in @exr:wgh-derive-charge. Its idea fits in one line: the more charges a molecule has, the less does one more of them move it, so the peaks on the left stand closer together.
 
@@ -41,7 +41,7 @@ Two neighbours stand at 1590.46 and at 1431.52. What are their charges, and how 
 
 *Solution.* With $m_1 = 1590.46$ and $m_2 = 1431.52$
 
-$$ z = \frac{1431.52 - 1.0073}{1590.46 - 1431.52} = \frac{1430.51}{158.94} = 9.000. $$
+$$ z = \frac{\qty{1431.52}{} - \qty{1.0073}{}}{\qty{1590.46}{} - \qty{1431.52}{}} = \frac{\qty{1430.51}{}}{\qty{158.94}{}} = \qty{9.000}{}. $$
 
 The peak at 1590.46 has 9 protons, and its neighbour has 10. From the first peak we get the mass: $M = 9 \times (1590.46 - 1.0073) = 14{,}305.1$ g/mol.
 

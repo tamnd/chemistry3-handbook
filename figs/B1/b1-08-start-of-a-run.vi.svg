@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b1-08-start-of-a-run from figs/B1/b1-08-start-of-a-run.py, function draw; fig:mmk-start -->
-<metadata id="m3-figure">{"name": "b1-08-start-of-a-run", "source": "figs/B1/b1-08-start-of-a-run.py", "function": "draw", "labels": ["fig:mmk-start"], "sha256": "30bd98f6c1256bbabb95dfe60305248340587baa495d470c24ac30d2352ab342", "kind": "graph", "sidecar": "bcd528ee28ddc09e9db4b54aee048b3f4d36f6056c53fe479f4781b88543b4eb", "alt": "Split sugar against time for one run with seven samples that bend over below 41.6 millimoles per litre. A steep line goes from zero through the first sample, and a flatter dashed line from zero to the sample at 91 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "b1-08-start-of-a-run", "source": "figs/B1/b1-08-start-of-a-run.py", "function": "draw", "labels": ["fig:mmk-start"], "sha256": "30bd98f6c1256bbabb95dfe60305248340587baa495d470c24ac30d2352ab342", "kind": "graph", "sidecar": "49c67bfeb7daecd9e15aec32145411958dd40aa27d696757cbfab4869c1bac11", "alt": "Split sugar against time for one run with seven samples that bend over below 41.6 millimoles per litre. A steep line goes from zero through the first sample, and a flatter dashed line from zero to the sample at 91 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-02-carothers-builds-one from figs/M1/m1-02-carothers-builds-one.py, function build; fig:gnt-build -->
-<metadata id="m3-figure">{"name": "m1-02-carothers-builds-one", "source": "figs/M1/m1-02-carothers-builds-one.py", "function": "build", "labels": ["fig:gnt-build"], "sha256": "695be77d8fe2af5dd5ba11c4092f494eea4da35f70f34aef5f051d61c5857e60", "kind": "mechanism", "alt": "Three rows. First: an acid with two free ends and an alcohol with two free ends, side by side. Second: the two are tied by one ester bond, a molecule of water has left, and two ends are free. Third: a chain of eight pieces with seven ester bonds and again two free ends."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-carothers-builds-one", "source": "figs/M1/m1-02-carothers-builds-one.py", "function": "build", "labels": ["fig:gnt-build"], "sha256": "5cb34df4c2abf6bc953b4b8107282590ecb420aa7d506ccfa62d444c455cbd80", "kind": "mechanism", "alt": "Three rows. First: an acid with two free ends and an alcohol with two free ends, side by side. Second: the two are tied by one ester bond, a molecule of water has left, and two ends are free. Third: a chain of eight pieces with seven ester bonds and again two free ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

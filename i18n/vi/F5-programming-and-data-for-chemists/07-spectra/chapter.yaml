@@ -47,6 +47,6 @@ sims: []
 data: []
 sources: [bmse000297, cooley1965, herres1984, nistco2vib2026, savitzky1964, schmid2022, steinier1972, wikipediafastfourier2026, wikipediaftir2026, wikipediahann2026, wikipediamichelson2026, wikipediaphotosensitive2026, wikipediasavitzky2026]
 source: content/F5-programming-and-data-for-chemists/07-spectra/chapter.yaml
-source_hash: 0f3570d6
+source_hash: 0946a5b0
 translator: agent:vi-2026-12
 reviewed_by: ""

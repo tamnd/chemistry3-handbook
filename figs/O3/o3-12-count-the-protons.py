@@ -10,7 +10,7 @@ from _o3_12_draw import FULL, page, FREE, math, RICH, words, figure
 def count_the_protons(c):
     page(c, FULL, 2.45)
     heads = (("acid", 2.0), ("$p$", 4.6), ("$q$", 5.9), ("instead of $\\lg k_\\mathrm{HA}$", 8.4), ("instead of p$K_\\mathrm{a}$", 11.7))
-    table = (("CH$_3$COOH", 1, 2), ("HOOC–R–COOH", 2, 2), ("H$_3$O$^+$", 3, 1), ("NH$_4^+$", 4, 1))
+    table = (("CH$_3$COOH", 1, 2), ("HOOC\u2013R\u2013COOH", 2, 2), ("H$_3$O$^+$", 3, 1), ("NH$_4^+$", 4, 1))
     for t, x in heads:
         words(c, x, 5.6, t)
     c.segment((0.3, 5.2), (13.3, 5.2), color="ink", width=1.0)
