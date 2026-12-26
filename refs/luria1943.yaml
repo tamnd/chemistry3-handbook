@@ -1,0 +1,13 @@
+key: luria1943
+type: article
+authors: ["S. E. Luria", "M. Delbrück"]
+title: "Mutations of Bacteria from Virus Sensitivity to Virus Resistance"
+journal: "Genetics"
+volume: "28"
+year: 1943
+pages: "491-511"
+doi: 10.1093/genetics/28.6.491
+open: true
+note: "We did not open the paper. What the chapter says about it comes from a review of 2024."
+uses:
+  B3/05: "The experiment that told chance from need by its scatter."

@@ -762,13 +762,13 @@
     vi: đột biến
   forms:
     en: [mutations]
-  home: B3/05-damage-and-repair
+  home: B3/05-damage-and-repair/02-oxygen-does-it
   prerequisites: [gene, dna-replication]
 - id: dna-damage
   term:
     en: DNA damage
     vi: tổn thương DNA
-  home: B3/05-damage-and-repair
+  home: B3/05-damage-and-repair/01-water-does-it
   prerequisites: [double-helix]
 - id: pyrimidine-dimer
   term:
@@ -776,13 +776,13 @@
     vi: dimer pyrimidine
   forms:
     en: [pyrimidine dimers]
-  home: B3/05-damage-and-repair
+  home: B3/05-damage-and-repair/03-sunlight-does-it
   prerequisites: [dna-damage, photon]
 - id: base-excision-repair
   term:
     en: base excision repair
     vi: sự sửa chữa cắt bỏ base
-  home: B3/05-damage-and-repair
+  home: B3/05-damage-and-repair/04-cut-out-and-filled-in
   prerequisites: [dna-damage]
 - id: transcription
   term:
