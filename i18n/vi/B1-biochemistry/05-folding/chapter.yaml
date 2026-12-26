@@ -1,5 +1,5 @@
 title: "Sự cuộn gấp"
-budget: 38
+budget: 40
 concepts: [protein, denaturation, protein-folding]
 figures:
   - b1-05-opening-egg-and-tube
@@ -35,6 +35,6 @@ sims: []
 data: [ribonuclease-bridges]
 sources: []
 source: content/B1-biochemistry/05-folding/chapter.yaml
-source_hash: 82129080
+source_hash: 7b9bc833
 translator: agent:vi-2026-12
 reviewed_by: ""

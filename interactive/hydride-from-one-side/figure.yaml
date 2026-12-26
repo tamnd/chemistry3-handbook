@@ -37,13 +37,13 @@ readout:
 say:
   few:
     en: "Both faces are open, and each molecule meets its hydride on one of them by chance. Few molecules need not be half and half. Let more of them come."
-    vi: "Cả hai mặt đều mở, và mỗi phân tử gặp hydride ở một trong hai mặt một cách ngẫu nhiên. Với ít phân tử, tỉ lệ không nhất thiết là một nửa một nửa. Hãy tăng số phân tử."
+    vi: "Cả hai mặt đều trống, và mỗi phân tử gặp hydride ở một trong hai mặt do ngẫu nhiên. Khi còn ít phân tử, hai phần chưa chắc đã bằng nhau. Hãy cho thêm phân tử đến."
   flask:
     en: "Twelve of each hand. A real flask has so many molecules that the two parts are equal for every balance: a racemate."
-    vi: "Mỗi dạng mười hai phân tử. Trong một bình thật có nhiều phân tử đến mức không cân nào thấy hai phần khác nhau: đó là hỗn hợp racemic."
+    vi: "Mỗi tay mười hai phân tử. Trong một bình thật có nhiều phân tử đến mức không cân nào thấy hai phần khác nhau: đó là hỗn hợp racemic."
   enzyme:
     en: "The ring of NADH lies above, so each hydride comes from above. Only one hand is made. Tilt to 90 degrees: from above the way from O to COO to CH₃ is clockwise."
-    vi: "Vòng của NADH nằm phía trên, vì vậy mọi hydride đều đến từ phía trên. Chỉ một dạng được tạo ra. Hãy nghiêng đến 90 độ: nhìn từ trên xuống, đường đi từ O qua COO đến CH₃ theo chiều kim đồng hồ."
+    vi: "Vòng của NADH nằm phía trên, vì vậy mọi hydride đều đến từ phía trên. Chỉ một tay hình thành. Hãy nghiêng đến 90 độ: nhìn từ trên xuống, đường đi từ O qua COO đến CH₃ theo chiều kim đồng hồ."
 checks:
   - in: {place: 1, n: 1, turn: 0, tilt: 20}
     out: {l: 1, d: 0, say: few}

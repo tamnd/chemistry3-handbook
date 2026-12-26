@@ -50,7 +50,7 @@ In the crystal of the yellow salt cobalt has six nitrogen neighbours at these di
 *Are the oxygen atoms too far away to hold?* Two sides and the angle between them give the third side:
 
 $$
-d^2 = 192.5^2 + 123.1^2 - 2 \times 192.5 \times 123.1 \times \cos 120.2^\circ
+d^2 = \qty{192.5}{}^2 + \qty{123.1}{}^2 - 2 \times \qty{192.5}{} \times \qty{123.1}{} \times \cos \qty{120.2}{}^\circ
 $$
 
 This is $37056 + 15154 + 23840 = 76050$, so $d = 275.8$ pm. That is 83 pm further than the nitrogen. The oxygen atoms look on.

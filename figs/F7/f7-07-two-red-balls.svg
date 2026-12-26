@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f7-07-two-red-balls from figs/F7/f7-07-two-red-balls.py, function fifteen; fig:apt-two-red -->
-<metadata id="m3-figure">{"name": "f7-07-two-red-balls", "source": "figs/F7/f7-07-two-red-balls.py", "function": "fifteen", "labels": ["fig:apt-two-red"], "sha256": "3c2b0e47ce0331aa9759cda16255232da5d09ddeba391e74f295ce14714d4bae", "kind": "drawing", "alt": "Fifteen small octahedra. In a frame at the left are three that have their two red corners opposite each other: up and down, left and right, front and back. In a second frame are the twelve others, whose red corners are neighbors."}</metadata>
+<metadata id="m3-figure">{"name": "f7-07-two-red-balls", "source": "figs/F7/f7-07-two-red-balls.py", "function": "fifteen", "labels": ["fig:apt-two-red"], "sha256": "badcb56169ed10217049a1311a21be42a6e37a0800f83f25567cdaecd18ac023", "kind": "drawing", "alt": "Fifteen small octahedra. In a frame at the left are three that have their two red corners opposite each other: up and down, left and right, front and back. In a second frame are the twelve others, whose red corners are neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

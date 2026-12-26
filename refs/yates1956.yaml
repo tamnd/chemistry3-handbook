@@ -1,0 +1,14 @@
+key: yates1956
+type: article
+authors: [Richard A. Yates, Arthur B. Pardee]
+title: "Control of Pyrimidine Biosynthesis in Escherichia coli by a Feed-back Mechanism"
+journal: Journal of Biological Chemistry
+volume: 221
+number: 2
+year: 1956
+pages: "757-770"
+doi: 10.1016/s0021-9258(18)65188-9
+open: false
+note: "We know it by its record and its title only."
+uses:
+  B1/14: "A second brake of the same year, in the notes."

@@ -1,0 +1,14 @@
+key: li2018
+type: article
+authors: [Ying Li, Tony Fletcher, Daniel Mucs, Kristin Scott, Christian H Lindh, Pia Tallving, Kristina Jakobsson]
+title: "Half-lives of PFOS, PFHxS and PFOA after end of exposure to contaminated drinking water"
+journal: "Occupational and Environmental Medicine"
+volume: 75
+number: 1
+year: 2018
+pages: "46-51"
+doi: 10.1136/oemed-2017-104651
+open: true
+note: "Read in full at PubMed Central. Licence CC BY-NC 4.0, so the book has single values only. The medians are from about half a year after the end of the exposure."
+uses:
+  E2/11: "The half-lives of three PFAS and the medians in the blood of Ronneby."

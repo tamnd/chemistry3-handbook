@@ -48,7 +48,7 @@ Chapter 6 calls the third witness, the carbon atoms. It takes the count of kinds
 
 ## Other books
 
-The open textbook of McMurry has more about rows of double bonds and ultraviolet light [@mcmurry2023i]. If you want to see a hundred spectra and not thirteen, go to the open collection from which ours come [@chemotionir2026]. Choose a substance, cover the name, and read.
+The open map of the textbook of Wade has more about rows of double bonds and ultraviolet light [@libretextsuv2026]. If you want to see a hundred spectra and not thirteen, go to the open collection from which ours come [@chemotionir2026]. Choose a substance, cover the name, and read.
 
 ## Talk about it
 

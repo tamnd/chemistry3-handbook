@@ -24,7 +24,7 @@ If you look along the rod, you see that the two clouds close it in on all sides.
 Ethane has no pi cloud, ethene has one and ethyne has two.
 :::
 
-What do the extra pairs do to the bond? They pull the atoms nearer together, and they make the bond harder to break. @fig:cjg-lengths has the measured values [@mcmurry2023a].
+What do the extra pairs do to the bond? They pull the atoms nearer together, and they make the bond harder to break. @fig:cjg-lengths has the measured lengths [@nistgeometry2022] and strengths [@blanksby2003].
 
 ::: figure fig:cjg-lengths {fig=o1-11-lengths-and-strengths width=1}
 Length of the bond between two carbon atoms, and the energy that is needed to break all of it.
@@ -34,18 +34,18 @@ Look at the steps and not only at the sums. The first bond costs 377 kJ/mol to b
 
 ## A hydrogen that a base can take {#sec:cjg-end-hydrogen}
 
-A C-H bond is not acidic. This sentence is true for petrol and for wax, and you can work with it nearly always. The hydrogen at the end of a triple bond is the exception. The table compares four of them [@mcmurry2023e].
+A C-H bond is not acidic. This sentence is true for petrol and for wax, and you can work with it nearly always. The hydrogen at the end of a triple bond is the exception. The table compares four of them [@libretextsacetylide2026; @wikipediacarbanion2026; @wikipediaalkyne2026].
 
 | Substance | p$K_\mathrm{a}$ | What is left | Share of s in the orbital of the pair |
 | --- | --- | --- | --- |
-| methane, $\ce{CH4}$ | about 60 | $\ce{CH3-}$ | 25 % |
+| methane, $\ce{CH4}$ | about 56 | $\ce{CH3-}$ | 25 % |
 | ethene, $\ce{CH2=CH2}$ | 44 | $\ce{CH2=CH-}$ | 33 % |
 | ammonia, $\ce{NH3}$ | 35 | $\ce{NH2-}$ | |
 | ethyne, $\ce{HC#CH}$ | 25 | $\ce{HC#C-}$ | 50 % |
 
-Such weak acids cannot be measured in water, so take the numbers as good to one or two units.
+Such weak acids cannot be measured in water, so take the numbers as good to a few units. The one of methane is an estimate.
 
-From methane to ethyne the constant grows by 35 powers of ten. Why? When the hydrogen ion leaves, its electron pair stays behind on carbon. In ethyne this pair sits in an orbital that is half an s orbital, and an s orbital is close to the nucleus. In methane it is only a quarter. The nearer a pair is to the nucleus, the lower it lies, and the easier it is to leave it there.
+From methane to ethyne the constant grows by about 31 powers of ten. Why? When the hydrogen ion leaves, its electron pair stays behind on carbon. In ethyne this pair sits in an orbital that is half an s orbital, and an s orbital is close to the nucleus. In methane it is only a quarter. The nearer a pair is to the nucleus, the lower it lies, and the easier it is to leave it there.
 
 A base still has to be strong enough to take the hydrogen ion. The rule is the one that you know from acids in water: the pair of acid and base that forms must be the weaker one. The ion of ammonia, the amide ion $\ce{NH2-}$, is strong enough (@fig:cjg-take-hydrogen). The hydroxide ion is not.
 
@@ -65,7 +65,7 @@ The ethynide ion and bromoethane give but-1-yne and a bromide ion.
 
 Look at the two carbon atoms that have found each other. Before this step they belonged to two molecules, and now there is a bond between them. This is worth a moment. Most reactions of this volume change what hangs on a carbon chain. This one makes the chain longer, and chemists who want to build a large molecule from small ones need such steps.
 
-There is one condition. The ethynide ion is not only a good nucleophile, it is also a strong base. With a crowded partner it cannot reach the carbon atom from behind, and then it takes a hydrogen ion from the edge of the molecule instead. The result is an alkene and not a longer chain. In practice only a primary bromide or iodide will do [@mcmurry2023f].
+There is one condition. The ethynide ion is not only a good nucleophile, it is also a strong base. With a crowded partner it cannot reach the carbon atom from behind, and then it takes a hydrogen ion from the edge of the molecule instead. The result is an alkene and not a longer chain. In practice only a methyl halide or a primary one without crowding will do [@libretextsacetylides2026].
 
 ::: example ex:cjg-pull-and-build
 **Pull and build.** *Can the amide ion or the hydroxide ion turn ethyne into its ion? And how do you come from ethyne to hex-3-yne, $\ce{CH3CH2-C#C-CH2CH3}$, on paper?*

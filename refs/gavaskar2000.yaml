@@ -1,0 +1,11 @@
+key: gavaskar2000
+type: report
+title: "Design Guidance for Application of Permeable Reactive Barriers for Groundwater Remediation"
+publisher: "Battelle, for the Air Force Research Laboratory"
+year: 2000
+url: "https://www.clu-in.org/download/contaminantfocus/dnapl/treatment_technologies/final_prb_guidance.pdf"
+accessed: 2026-12-25
+open: true
+note: "By Arun Gavaskar, Neeraj Gupta, Bruce Sass, Robert Janosy and James Hicks, 31 March 2000. Read in parts: Table 1-1 with solubility and density, Table 2-1 with the half-lives, and the way to find the thickness."
+uses:
+  E2/12: "The half-lives on iron, the solubility and the density of the solvents, and the rule for the thickness."

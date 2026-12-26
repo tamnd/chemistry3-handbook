@@ -20,6 +20,10 @@ $$ \text{share of the air} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\ma
 and in the same way for the other two. You did not need to know how much was put in. You exchanged each box for the water that would hold as much, as in @sec:mvl-size-counts.
 :::
 
+::: lean der:mvl-three-boxes
+**A computer checked this.** Lean checked the share of the air as it stands here. It also checked it for any number of boxes: the total amount falls out of each share, and the shares add up to 1. That each box holds an amount proportional to $c$ went in as it is. This needs a closed room and enough time.
+:::
+
 ::: example ex:mvl-small-world (DDT and benzene in the small world)
 Take DDT with $K_\mathrm{aw} = 3.4\times 10^{-4}$ and $K_\mathrm{d} = 3030$ L/kg, and benzene with $K_\mathrm{aw} = 0.22$ and $K_\mathrm{d} = 1.4$ L/kg. Where are they?
 
