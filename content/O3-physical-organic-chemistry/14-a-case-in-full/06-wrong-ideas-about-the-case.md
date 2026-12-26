@@ -9,7 +9,7 @@ One wrong idea stands in Section 2 already (@mis:nor-same-as-benzene). Here are 
 
 Count electrons and not lines. C6 has three ordinary bonds, to C5 and to its two hydrogen atoms, with six electrons. One more pair is shared with C1 *and* C2 together. That makes eight. The rule says that carbon has room for eight electrons in its outer shell, and C6 does not have more.
 
-The rule "four bonds" is a rule about *lines*, and a line means a pair between two atoms. Where one pair holds three atoms (@fig:nor-three-centres), the lines run out, and the electrons do not. In solid substances that you know from the volumes on inorganic chemistry carbon has five and even six neighbours.
+The rule "four bonds" is a rule about *lines*, and a line means a pair between two atoms. Where one pair holds three atoms (@fig:nor-three-centres), the lines run out, and the electrons do not. In some substances of the volumes on inorganic chemistry a carbon atom has five neighbours, too.
 
 There is a true core: five partners with *five* pairs would be ten electrons, and that is not found. What helps: before you say "too many bonds", count pairs.
 :::
