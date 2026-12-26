@@ -40,7 +40,7 @@ After this chapter you can:
 
 The answers are these. In question 1 two molecules more stay in each second, and the concentration rises. In question 2 it is 1.17 kPa. In question 3 the values are 1, 0.5 and 0.25, and it falls faster between 1 and 2. If two of the three came at once, go on. If not, read the boxes.
 
-> **The slice and the clock.** What goes into a thin slice and does not go out stays inside (@eq:stw-slice). If the same flux goes in and out, the profile stays as it is. To cross a distance $L$, a crowd of molecules needs about the time $L^2/2D$ (@sec:stw-clock).
+> **The slice and the clock.** What goes into a thin slice and does not go out stays inside. This is @eq:stw-slice. If the same flux goes in and out, the profile stays as it is. To cross a distance $L$, a crowd of molecules needs about the time $L^2/2D$ (@sec:stw-clock).
 
 > **Moist air.** Over water the vapour has a pressure that depends only on the temperature. The relative humidity says which share of it the air has (@def:vap-relative-humidity). A pressure $p$ of a gas is the same as a concentration $p/RT$. For water at 20 °C the largest value is $2339/(8.314\times293.15) = 0.960$ mol/m³.
 

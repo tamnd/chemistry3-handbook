@@ -11,9 +11,9 @@ The chapter in four pictures: the film, the drift, the ball and the jump.
 - *Three cards have one form.* Momentum, heat and molecules go down their own slopes. Only in a gas the three numbers are alike, too (@sec:mfx-three-cards).
 - *Molecules can be carried and can walk,* and the flux is the sum of both (@law:mfx-fick-full).
 - *A still film keeps nothing,* so its profile is straight (@def:mfx-still-film).
-- *Half the film, twice the flux.* A film is a resistance $\delta/D$ (@eq:mfx-film).
+- *Half the film, twice the flux.* A film is a resistance $\delta/D$, by @eq:mfx-film.
 - *Vapour that climbs through still air sets the gas in motion.* At room temperature this adds one percent, near the boiling point it rules (@thm:mfx-stefan).
-- *A drop wears a film as thick as its own radius* (@eq:mfx-ball-flux).
+- *A drop wears a film as thick as its own radius*, by @eq:mfx-ball-flux.
 - *The square of the diameter falls evenly* (@thm:mfx-square-law). Twice the width is four times the life.
 - *A drop that dries gets cold,* and it lives about three times as long as a warm one (@sec:mfx-drop-cold).
 - *At a boundary the potential is equal and the concentration jumps* (@def:mfx-interface-equilibrium).
