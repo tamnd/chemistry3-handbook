@@ -9,7 +9,7 @@ H = 2.35
 
 @figure("p4-07-square-of-pairs", size=(WIDE, H), kind="drawing",
         alt="A table with four columns, one for each molecule of gas 1, and three rows, one for each molecule of gas 2. Each of the twelve fields shows a "
-            "pair of touching balls. Three further columns beside it are empty and dashed for a fourth row.")
+            "pair of touching balls. Below them, one further row of four fields is empty and dashed.")
 def square_of_pairs(c):
     page(c, WIDE, H)
     x0, y0, w, h = 3.3, 0.45, 1.15, 0.95

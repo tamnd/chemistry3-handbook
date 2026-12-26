@@ -1,0 +1,12 @@
+key: soderberg2022hydride
+type: web
+authors: [Tim Soderberg]
+title: "Hydrogenation of Carbonyl and Imine Groups"
+publisher: "LibreTexts, Organic Chemistry with a Biological Emphasis (Soderberg)"
+year: 2022
+url: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Book%3A_Organic_Chemistry_with_a_Biological_Emphasis_v2.0_(Soderberg)/15%3A_Oxidation_and_Reduction_Reactions/15.04%3A_Hydrogenation_of_Carbonyl_and_Imine_Groups
+accessed: 2026-12-24
+open: true
+note: "Last changed on 20 July 2022, licence CC BY-NC-SA 4.0. The foot of the page names Tim Soderberg as the author. Hydride goes from NADH to a ketone while the enzyme gives the proton."
+uses:
+  O2/04: "The hydride step of NADH, and a book for further reading."

@@ -1,0 +1,57 @@
+# F7, chapter 8. Ethene in a box: the hydrogen atoms go along x and the carbon atoms the other way. The still picture is figs/F7/f7-08-problem-ethene-in-a-box.py.
+# The checks: the middle of the mass, with 12.00 for carbon and 1.008 for hydrogen, in percent of the step of a hydrogen atom.
+uses: space
+inputs:
+  - key: carbon
+    label: {en: "Step of a carbon atom, percent of the step of a hydrogen atom", vi: "Bước của nguyên tử carbon, phần trăm bước của nguyên tử hydrogen"}
+    min: 0
+    max: 100
+    step: 1
+    start: 50
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 38
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: mid
+    label: {en: "The middle of the mass goes along x by, percent of the step of a hydrogen atom", vi: "Tâm khối lượng đi dọc x, phần trăm bước của nguyên tử hydrogen"}
+    digits: 1
+say:
+  hydrogen:
+    en: "The hydrogen atoms win: the molecule as a whole goes along x. A vibration must not travel."
+    vi: "Các nguyên tử hydrogen thắng: cả phân tử đi dọc x. Một dao động không được mang phân tử đi."
+  carbon:
+    en: "The carbon atoms win: the molecule as a whole goes against x. Make their step smaller."
+    vi: "Các nguyên tử carbon thắng: cả phân tử đi ngược x. Hãy cho chúng bước ngắn hơn."
+  rest:
+    en: "The middle of the mass is at rest within the step of the slider. This is the vibration."
+    vi: "Tâm khối lượng đứng yên trong phạm vi một nấc của thanh trượt. Đây là dao động."
+checks:
+  - in: {carbon: 0, turn: 38, tilt: 20}
+    out: {mid: 14.383561643836, say: hydrogen}
+  - in: {carbon: 5, turn: 38, tilt: 20}
+    out: {mid: 10.102739726027, say: hydrogen}
+  - in: {carbon: 10, turn: 38, tilt: 20}
+    out: {mid: 5.821917808219, say: hydrogen}
+  - in: {carbon: 16, turn: 38, tilt: 20}
+    out: {mid: 0.684931506849, say: hydrogen}
+  - in: {carbon: 17, turn: 38, tilt: 20}
+    out: {mid: -0.171232876712, say: rest}
+  - in: {carbon: 20, turn: 38, tilt: 20}
+    out: {mid: -2.739726027397, say: carbon}
+  - in: {carbon: 30, turn: 38, tilt: 20}
+    out: {mid: -11.301369863014, say: carbon}
+  - in: {carbon: 50, turn: 38, tilt: 20}
+    out: {mid: -28.424657534247, say: carbon}
+  - in: {carbon: 60, turn: 38, tilt: 20}
+    out: {mid: -36.986301369863, say: carbon}
+  - in: {carbon: 100, turn: 38, tilt: 20}
+    out: {mid: -71.232876712329, say: carbon}

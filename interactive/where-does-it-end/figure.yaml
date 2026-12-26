@@ -1,0 +1,53 @@
+# E2, chapter 2. The small world of ex:mvl-small-world: 1e9 m3 of air, 7e6 m3 of water, and 6.75e7 kg of dry soil with 2 percent of organic
+# carbon. The sliders are the two logarithms. The share of a box is K V over the sum of all K V, eq:mvl-shares, with K = 1 for water and
+# Kd = 0.02 Koc (in L/kg, so 0.001 m3/kg). The four small dots are DDT, benzene, propanone and phenol with the numbers of the chapter.
+# The still picture is figs/E2/e2-02-ladders.py (where).
+inputs:
+  - key: kaw
+    label: {en: "Air over water, as a logarithm", vi: "Không khí so với nước, tính bằng logarit"}
+    min: -8
+    max: 2
+    step: 0.1
+    start: -3.5
+  - key: koc
+    label: {en: "Carbon of the soil over water, as a logarithm", vi: "Carbon của đất so với nước, tính bằng logarit"}
+    min: 0
+    max: 7
+    step: 0.1
+    start: 5.2
+readout:
+  - key: air
+    label: {en: "Share of the air", vi: "Phần trong không khí"}
+    unit: "%"
+    digits: 2
+  - key: water
+    label: {en: "Share of the water", vi: "Phần trong nước"}
+    unit: "%"
+    digits: 2
+  - key: soil
+    label: {en: "Share of the soil", vi: "Phần trong đất"}
+    unit: "%"
+    digits: 2
+say:
+  air:
+    en: "Most of it is in the air, because the air is so large. How far does it get before something takes it apart?"
+    vi: "Phần lớn nằm trong không khí, vì không khí rất lớn. Nó đi được bao xa trước khi bị phá vỡ?"
+  water:
+    en: "Most of it is in the water. It travels with the river."
+    vi: "Phần lớn nằm trong nước. Nó đi theo dòng sông."
+  soil:
+    en: "Most of it is held in the soil. Read the share of the air too: it is small, and it is not zero."
+    vi: "Phần lớn được giữ trong đất. Hãy đọc cả phần trong không khí: nhỏ, nhưng khác 0."
+  between:
+    en: "Near a border no box has most of it. A small error in a ratio changes the answer here."
+    vi: "Gần ranh giới, không hộp nào giữ phần lớn. Ở đây một sai số nhỏ của tỉ số cũng làm đổi câu trả lời."
+# The shares were computed a second time with small_world of figs/E2/_e2_02.py.
+checks:
+  - in: {kaw: -3.5, koc: 5.2}
+    out: {air: 0.1429104874594384, water: 3.1634584932772873, soil: 96.69363101926326, say: soil}
+  - in: {kaw: -0.6, koc: 1.8}
+    out: {air: 97.25671801506137, water: 2.71030177784068, soil: 0.03298020709795012, say: air}
+  - in: {kaw: -5, koc: 1}
+    out: {air: 0.14237915569160675, water: 99.66540898412472, soil: 0.19221186018366912, say: water}
+  - in: {kaw: -2.2, koc: 3.7}
+    out: {air: 31.429063636796773, water: 34.86819630237044, soil: 33.702740060832774, say: between}

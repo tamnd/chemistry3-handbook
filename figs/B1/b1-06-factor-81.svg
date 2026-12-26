@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure b1-06-factor-81 from figs/B1/b1-06-factor-81.py, function f; fig:hbn-factor-81 -->
-<metadata id="m3-figure">{"name": "b1-06-factor-81", "source": "figs/B1/b1-06-factor-81.py", "function": "f", "labels": ["fig:hbn-factor-81"], "sha256": "ccd1a6c42a67d37208582cfea258176a0b673fbaf6ecbdaee01b6eced106035d", "kind": "graph", "alt": "Three bars above a pressure scale in powers of ten. One seat goes from 0.39 to 32 kilopascals, a factor of 81. Blood goes from 1.6 to 8.0, a factor of 5.1. Four seats all at once go from 2.0 to 6.1, a factor of 3. A pale band marks the range from the muscle, 2.7, to the lung, 13.3 kilopascals."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-factor-81", "source": "figs/B1/b1-06-factor-81.py", "function": "f", "labels": ["fig:hbn-factor-81"], "sha256": "a15c576273f4b92d36636731329c85cb274b3cdc8764ea7c4eda631f0ca40a9f", "kind": "graph", "alt": "Three bars above a pressure scale in powers of ten. One seat goes from 0.39 to 32 kilopascals, a factor of 81. Blood goes from 1.6 to 8.0, a factor of 5.1. Four seats all at once go from 2.0 to 6.1, a factor of 3. A pale band marks the range from the muscle, 2.7, to the lung, 13.3 kilopascals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

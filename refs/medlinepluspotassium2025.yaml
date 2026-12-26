@@ -1,0 +1,11 @@
+key: medlinepluspotassium2025
+type: web
+title: "High Potassium Level: MedlinePlus Medical Encyclopedia"
+publisher: A.D.A.M., on MedlinePlus, National Library of Medicine
+year: 2025
+url: https://medlineplus.gov/ency/article/001179.htm
+accessed: 2026-12-24
+open: true
+note: "Reviewed 2025-10-01. Says that the heartbeat can get too slow or stop, and that a very high level needs emergency treatment. It gives no limit in mmol/L."
+uses:
+  P7/08: "What 8 mmol/L of potassium in the blood means for a person."

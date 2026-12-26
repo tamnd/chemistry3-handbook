@@ -9,7 +9,7 @@ inputs:
     start: 10
 readout:
   - key: half
-    label: {en: "Half the rate", vi: "Một nửa tần số đọc"}
+    label: {en: "Half the rate", vi: "Nửa nhịp đọc"}
     unit: "Hz"
     digits: 1
   - key: seen
@@ -22,10 +22,10 @@ say:
     vi: "Mỗi lần đọc bắt gặp sóng ở cùng một chỗ của vòng. Sóng như đứng yên."
   edge:
     en: "Half the rate falls on the wave, or on its false copy. All readings catch a zero, and the wave is lost."
-    vi: "Một nửa tần số đọc rơi đúng vào sóng, hoặc vào bản sao giả của nó. Mọi lần đọc đều gặp số không, và sóng bị mất."
+    vi: "Nửa nhịp đọc rơi đúng vào sóng, hoặc vào bản sao giả của nó. Mọi lần đọc đều gặp số 0, và sóng bị mất."
   back:
     en: "Too few readings. In place of 9 turns forwards you see {seen} backwards."
-    vi: "Quá ít lần đọc. Bạn thấy {seen} vòng trong một giây, và chúng quay ngược."
+    vi: "Quá ít lần đọc. Bạn thấy {seen} vòng trong một giây, và chúng chạy lùi."
   slow:
     en: "Too few readings. In place of 9 turns you see {seen}."
     vi: "Quá ít lần đọc. Bạn thấy {seen} vòng trong một giây thay vì 9."

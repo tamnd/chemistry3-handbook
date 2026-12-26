@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-06-burn-or-cell from figs/P3/p3-06-burn-or-cell.py, function two_ways; fig:gib-burn-or-cell -->
-<metadata id="m3-figure">{"name": "p3-06-burn-or-cell", "source": "figs/P3/p3-06-burn-or-cell.py", "function": "two_ways", "labels": ["fig:gib-burn-or-cell"], "sha256": "c0ebf02490dae2ab98b8d3e4d5ebaf0fad2b42c43a9ab6cd1d290c99cf8c9bbc", "kind": "drawing", "alt": "Two dashed borders. Left a flame: hydrogen and oxygen become water, and one broad arrow of heat leaves, 285.8 kilojoules. Right a cell with two plates: 237.1 kilojoules leave as work and 48.7 as heat. Between them: the same start and the same end."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-burn-or-cell", "source": "figs/P3/p3-06-burn-or-cell.py", "function": "two_ways", "labels": ["fig:gib-burn-or-cell"], "sha256": "c5b90404a1013c53ee15c0e5b36d53c23012a5079f49632174283352ff773676", "kind": "drawing", "alt": "Two dashed borders. Left a flame: hydrogen and oxygen become water, and one broad arrow of heat leaves, 285.8 kilojoules. Right a cell with two plates: 237.1 kilojoules leave as work and 48.7 as heat. Between them: the same start and the same end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

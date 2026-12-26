@@ -1,0 +1,17 @@
+key: chiou1979
+type: article
+authors:
+  - "Cary T. Chiou"
+  - "Louis J. Peters"
+  - "Virgil H. Freed"
+title: "A physical concept of soil-water equilibria for nonionic organic compounds"
+journal: "Science"
+volume: "206"
+number: "4420"
+year: 1979
+pages: "831-832"
+doi: "10.1126/science.206.4420.831"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "The idea that a molecule without a charge goes from water into the organic matter of a soil as it goes into a solvent, so that the constant of the soil can be estimated."

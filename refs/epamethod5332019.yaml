@@ -1,0 +1,12 @@
+key: epamethod5332019
+type: report
+title: "Method 533: Determination of Per- and Polyfluoroalkyl Substances in Drinking Water by Isotope Dilution Anion Exchange Solid Phase Extraction and Liquid Chromatography/Tandem Mass Spectrometry"
+publisher: "U.S. Environmental Protection Agency"
+number: "815-B-19-020"
+year: 2019
+url: https://www.epa.gov/sites/default/files/2019-12/documents/method-533-815b19020.pdf
+accessed: 2026-12-24
+open: true
+note: "Read for the blanks: Sections 8.4, 9.2.1 and 9.2.8."
+uses:
+  E2/13: "What a field blank is, and when the results of a set are not valid."

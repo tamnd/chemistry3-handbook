@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure f5-12-check-disagree from figs/F5/f5-12-two.py, function disagree; fig:dbs-check-disagree -->
-<metadata id="m3-figure">{"name": "f5-12-check-disagree", "source": "figs/F5/f5-12-two.py", "function": "disagree", "labels": ["fig:dbs-check-disagree"], "sha256": "e05f4ef9cf2f527218b597d30024f070fcc55414dc58e1b411e5d1620bdfa7ef", "kind": "drawing", "alt": "Check question. Two records for the density of water. Record A: 0.9982, gram per cubic centimetre, at 20 °C. Record B: 992.2, kilogram per cubic metre, at 40 °C."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-check-disagree", "source": "figs/F5/f5-12-two.py", "function": "disagree", "labels": ["fig:dbs-check-disagree"], "sha256": "9063b6c44c5181bc5cc6c036102dbdf55db429b485e0d0d5c5e4c8e95800b757", "kind": "drawing", "alt": "Check question. Two records for the density of water. Record A: 0.9982, gram per cubic centimetre, at 20 °C. Record B: 992.2, kilogram per cubic metre, at 40 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,15 @@
+key: strynadka1992
+type: article
+authors: [N. C. Strynadka, H. Adachi, S. E. Jensen, K. Johns, A. Sielecki, C. Betzel, K. Sutoh, M. N. James]
+title: "Molecular structure of the acyl-enzyme intermediate in beta-lactam hydrolysis at 1.7 A resolution"
+journal: Nature
+volume: 359
+year: 1992
+pages: 700-705
+doi: 10.1038/359700a0
+url: https://doi.org/10.1038/359700a0
+accessed: 2026-12-24
+open: false
+note: "Only the title and the data of the file 1FQG were read."
+uses:
+  O2/14: "A lactamase that is stopped half way."

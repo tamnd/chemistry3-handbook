@@ -1,0 +1,11 @@
+key: cfr50appendixl2023
+type: web
+title: "Appendix L to Part 50: Reference Method for the Determination of Fine Particulate Matter as PM2.5 in the Atmosphere"
+publisher: Code of Federal Regulations of the United States, Title 40
+year: 2023
+url: https://www.govinfo.gov/content/pkg/CFR-2023-title40-vol2/xml/CFR-2023-title40-vol2-part50-appL.xml
+accessed: 2026-12-25
+open: true
+note: The legal way to measure fine dust in the United States, with a filter that is weighed before and after a day. The filter first lies in air with 30 to 40 percent relative humidity.
+uses:
+  E2/13: "How the filter of a station is dried before it is weighed."

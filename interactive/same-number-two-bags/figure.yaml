@@ -1,0 +1,44 @@
+# S15, chapter 1. The same number of coins in two bags: small coins of 2 g and large coins of 5 g. The difference grows, the ratio stays.
+# The still picture is figs/S15/s15-01-same-number-two-bags.py.
+inputs:
+  - key: coins
+    label: {en: "Coins in each bag", vi: "Số đồng xu trong mỗi túi"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: small
+    label: {en: "Bag with small coins", vi: "Túi đồng xu nhỏ"}
+    unit: "g"
+    digits: 0
+  - key: large
+    label: {en: "Bag with large coins", vi: "Túi đồng xu lớn"}
+    unit: "g"
+    digits: 0
+  - key: difference
+    label: {en: "Difference", vi: "Hiệu"}
+    unit: "g"
+    digits: 0
+  - key: ratio
+    label: {en: "Ratio", vi: "Tỉ số"}
+    unit: ""
+    digits: 1
+say:
+  one:
+    en: "One coin in each bag. The large coin is {ratio} times as heavy as the small one. Now add coins, and watch the ratio."
+    vi: "Mỗi túi có một đồng xu. Đồng lớn nặng gấp {ratio} lần đồng nhỏ. Hãy thêm đồng xu và để ý tỉ số."
+  more:
+    en: "The difference is {difference} g now, and it grows with each coin. The ratio is still {ratio}."
+    vi: "Bây giờ hiệu là {difference} g, và mỗi lần thêm đồng xu hiệu lại tăng. Tỉ số vẫn là {ratio}."
+  full:
+    en: "Twenty coins in each bag, and the ratio is {ratio}. It would be the same with a thousand coins."
+    vi: "Mỗi túi có hai mươi đồng xu, và tỉ số là {ratio}. Với một nghìn đồng xu, tỉ số vẫn thế."
+# By hand: 7 coins have 14 g and 35 g, the difference is 21 g, and 35/14 = 2.5.
+checks:
+  - in: {coins: 1}
+    out: {small: 2, large: 5, difference: 3, ratio: 2.5, say: one}
+  - in: {coins: 7}
+    out: {small: 14, large: 35, difference: 21, ratio: 2.5, say: more}
+  - in: {coins: 20}
+    out: {small: 40, large: 100, difference: 60, ratio: 2.5, say: full}

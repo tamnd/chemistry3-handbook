@@ -18,7 +18,7 @@ Bạn đã biết con đường kiểu này từ Chương 6. Ở đó nó đi t�
 Con đường của mọi phép tính trong chương này. Cây cầu ở giữa đi từ số mol sang số mol, và phương trình cho biết cách qua cầu.
 :::
 
-::: law law:bur-road (Con đường từ hai thể tích) {lean="none: a way of working; each step is the definition of the concentration or the ratio of the coefficients"}
+::: law law:bur-road (Con đường từ hai thể tích) {lean="none: một cách làm; mỗi bước là định nghĩa của nồng độ hoặc là tỉ lệ các hệ số"}
 1. *Từ thể tích đến số mol.* Nhân thể tích từ burette, tính bằng lít, với nồng độ đã biết.
 2. *Sang ngang.* Dùng các hệ số để tìm số mol của chất chưa biết.
 3. *Từ số mol đến nồng độ.* Chia cho thể tích đã có trong bình, tính bằng lít.

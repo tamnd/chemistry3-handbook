@@ -7,3 +7,5 @@ year: 1808
 url: https://archive.org/details/newsystemofchemi11dalt
 open: true
 note: Pages 211 to 220 have the rules for the numbers of atoms, the relative weights and plate 4 with the signs. We read them in the scan of the Smithsonian Libraries and as text on the page of C. Giunta, https://web.lemoyne.edu/giunta/dalton.html.
+uses:
+  F6/06: "The rules for the numbers of atoms, plate 4, the weights of 1808 and the argument on volumes on pages 70, 71, 187 and 188."

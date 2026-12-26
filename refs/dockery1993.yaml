@@ -1,0 +1,14 @@
+key: dockery1993
+type: article
+authors: ["Douglas W. Dockery", "C. Arden Pope III", "Xiping Xu", "John D. Spengler", "James H. Ware", "Martha E. Fay", "Benjamin G. Ferris Jr.", "Frank E. Speizer"]
+title: "An Association between Air Pollution and Mortality in Six U.S. Cities"
+journal: "New England Journal of Medicine"
+volume: 329
+number: 24
+year: 1993
+pages: "1753-1759"
+doi: 10.1056/nejm199312093292401
+open: false
+note: "The abstract was read. 8111 adults; the death rate in the city with the most dust was 1.26 times that of the one with the least (95 percent interval 1.08 to 1.47)."
+uses:
+  E2/05: "The first result of the study of six cities."

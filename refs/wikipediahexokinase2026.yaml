@@ -1,0 +1,11 @@
+key: wikipediahexokinase2026
+type: web
+title: "Hexokinase"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Hexokinase"
+accessed: 2026-12-24
+open: true
+note: "Hexokinases I, II and III have a Michaelis constant below 1 mmol/L for glucose. The papers behind it were not opened."
+uses:
+  B1/08: "A second enzyme for glucose, in a problem."

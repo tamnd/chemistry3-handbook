@@ -10,3 +10,5 @@ pages: "79"
 doi: 10.1038/111079a0
 open: false
 note: Only the record of the letter was read (title, authors, date 20 January 1923), and not the letter. The book uses it for the year of the discovery.
+uses:
+  F6/11: "The lines of the element 72."

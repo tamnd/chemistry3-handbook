@@ -2,7 +2,7 @@
 # opens by 60 degrees for each size of paper. The still picture is figs/F2/f2-07-fold-the-paper.py.
 inputs:
   - key: step
-    label: {en: "Step: 0 flat, 1 half, 2 quarter, 3 cone, 4 in the funnel", vi: "Bước: 0 phẳng, 1 gập đôi, 2 gập tư, 3 hình nón, 4 trong phễu"}
+    label: {en: "Step: 0 flat, 1 half, 2 quarter, 3 cone, 4 in the funnel", vi: "Bước: 0 phẳng, 1 gấp đôi, 2 gấp tư, 3 cái nón, 4 trong phễu"}
     min: 0
     max: 4
     step: 1
@@ -15,11 +15,11 @@ inputs:
     start: 110
 readout:
   - key: angle
-    label: {en: "The cone opens by", vi: "Góc mở của hình nón"}
+    label: {en: "The cone opens by", vi: "Góc mở của cái nón"}
     unit: "°"
     digits: 0
   - key: high
-    label: {en: "Height of the cone", vi: "Chiều cao hình nón"}
+    label: {en: "Height of the cone", vi: "Chiều cao cái nón"}
     unit: "mm"
     digits: 0
   - key: holds
@@ -29,19 +29,19 @@ readout:
 say:
   s0:
     en: "A flat circle. Fold it along the dashed line."
-    vi: "Một tờ giấy tròn, phẳng. Gập theo đường nét đứt."
+    vi: "Một tờ giấy tròn, phẳng. Gấp theo đường nét đứt."
   s1:
     en: "Half a circle, two layers. Fold it once more."
-    vi: "Nửa hình tròn, hai lớp giấy. Gập thêm một lần nữa."
+    vi: "Nửa hình tròn, hai lớp giấy. Gấp thêm một lần nữa."
   s2:
     en: "A quarter, four layers. Three go to one side and one to the other."
     vi: "Một phần tư hình tròn, bốn lớp giấy. Ba lớp về một bên, một lớp về bên kia."
   s3:
     en: "The rim of the cone is half the rim of the circle. Change the width of the paper: the angle stays."
-    vi: "Vành của hình nón bằng nửa vành của tờ giấy tròn. Hãy đổi đường kính tờ giấy: góc mở không đổi."
+    vi: "Vành của cái nón bằng nửa vành của tờ giấy tròn. Hãy đổi đường kính tờ giấy: góc mở không đổi."
   s4:
     en: "The cone fits the glass. Liquid is poured on the side with three layers, and it stays below the edge."
-    vi: "Hình nón khít với thành phễu. Rót chất lỏng về phía có ba lớp giấy, và giữ mực nước thấp hơn mép giấy."
+    vi: "Cái nón khít với thành phễu. Rót chất lỏng về phía có ba lớp giấy, và giữ mực nước thấp hơn mép giấy."
 checks:
   - in: {step: 3, width: 110}
     out: {angle: 59.99999999999999, high: 47.63139720814412, holds: 37.721358653058495, say: s3}

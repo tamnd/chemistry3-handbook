@@ -1,1 +1,0 @@
-- Changed: the page budgets of F4 are the pages of the built draft: 642 pages of chapters and 780 pages for the whole volume. The plan says where the book grew.

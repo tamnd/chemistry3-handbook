@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.72pt" height="180.07pt" viewBox="0 0 296.72 180.07">
 <!-- figure p4-13-check-delay from figs/P4/p4-13-check-delay.py, function three; fig:jum-check-delay -->
-<metadata id="m3-figure">{"name": "p4-13-check-delay", "source": "figs/P4/p4-13-check-delay.py", "function": "three", "labels": ["fig:jum-check-delay"], "sha256": "85b2df4298744f8485b74d37231e41157fddc27c874f3adeca4faf3ae08cecfe", "kind": "graph", "sidecar": "0337c5ffe5c436e9745138d0f8cc55299d1706d278775687f601843163b9d54c", "alt": "Three curves of the heights of three bands, from just before the flash to 20 microseconds. Band 1 is at zero before the flash, high after it, and falls to zero. Band 2 is at 100 before the flash, drops to 60 and stays. Band 3 starts at zero and rises to a level of 45."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-check-delay", "source": "figs/P4/p4-13-check-delay.py", "function": "three", "labels": ["fig:jum-check-delay"], "sha256": "85b2df4298744f8485b74d37231e41157fddc27c874f3adeca4faf3ae08cecfe", "kind": "graph", "sidecar": "cc7045b96e6a3a21c6615c9e5faaf6b48003ff5364ac43c2a4f2b2f8e49be28e", "alt": "Three curves of the heights of three bands, from just before the flash to 20 microseconds. Band 1 is at zero before the flash, high after it, and falls to zero. Band 2 is at 100 before the flash, drops to 60 and stays. Band 3 starts at zero and rises to a level of 45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

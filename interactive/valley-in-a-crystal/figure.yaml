@@ -3,7 +3,7 @@
 # The still picture is figs/I1/i1-02-what-keeps-them-apart.py, exponent-makes-the-wall.
 inputs:
   - key: r
-    label: {en: "Distance of neighbours", vi: "Khoảng cách hai ion kề nhau"}
+    label: {en: "Distance of neighbours", vi: "Khoảng cách giữa hai láng giềng"}
     unit: "pm"
     min: 230
     max: 460

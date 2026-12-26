@@ -96,7 +96,7 @@ trong đó $k(G)$ là hằng số của một ngọn đồi cao $G$, *tính từ
 :::
 
 ::: lean der:hil-heights-add
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-waits-add cho hai đèo và một thung lũng cao thấp tùy ý. Chiều cao của thung lũng mất đi. Có hai điều được đưa vào như có sẵn: chất trung gian không dồn lại, và mọi đèo có số lần thử như nhau. Khi thung lũng nằm thấp hơn điểm đầu, điều thứ nhất không còn đúng, và phương trình không nói gì cả.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-waits-add cho hai đèo và một thung lũng cao bao nhiêu cũng được. Độ cao của thung lũng triệt tiêu mất. Có hai điều được đưa vào nguyên như thế: chất trung gian không dồn lại, và mọi đèo có số lần thử như nhau. Khi thung lũng nằm thấp hơn điểm đầu thì điều thứ nhất không đúng, và phương trình không nói gì.
 :::
 
 Quy tắc thật ngắn: tính mỗi đèo từ điểm đầu, và đèo cao nhất quyết định. Quy tắc này đúng chừng nào các thung lũng trên đường còn nằm cao hơn điểm đầu, để không có gì dồn lại trong đó. Với hai đèo ở 93 và 87 kJ/mol, đèo thứ hai cộng thêm $e^{-6/2{,}479}$, tức 9 phần trăm, vào thời gian đợi. Với 93 và 70 thì nó cộng thêm một phần vạn, và sẽ không ai nhận ra rằng có một đèo thứ hai.

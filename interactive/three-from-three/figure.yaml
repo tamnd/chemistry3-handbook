@@ -1,0 +1,91 @@
+# F7, chapter 10. The three patterns of the hydrogen atoms of ammonia after one of the six moves. The still picture is figs/F7/f7-10-three-from-three.py.
+# The gray numbers belong to the places and do not move. The size of a ball shows its number, and its color is the sign.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern (1 is a₁, 2 and 3 are the pair e)", vi: "Mẫu (1 là a₁, 2 và 3 là cặp e)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: do
+    label: {en: "Move (0 none, 1 and 2 turns by a third, 3 to 5 mirrors)", vi: "Phép (0 không, 1 và 2 quay một phần ba vòng, 3 đến 5 gương)"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -10
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: one
+    label: {en: "Number on place 1 after the move", vi: "Con số ở chỗ 1 sau phép"}
+    digits: 0
+  - key: two
+    label: {en: "Number on place 2", vi: "Con số ở chỗ 2"}
+    digits: 0
+  - key: three
+    label: {en: "Number on place 3", vi: "Con số ở chỗ 3"}
+    digits: 0
+  - key: keep
+    label: {en: "How much of the old pattern is in the new one", vi: "Mẫu mới chứa bao nhiêu phần của mẫu cũ"}
+    digits: 2
+say:
+  none:
+    en: "Nothing is done yet. Choose a move and compare the three numbers."
+    vi: "Chưa làm gì cả. Hãy chọn một phép và so sánh ba con số."
+  same:
+    en: "Each place has its old number. For this move the pattern is the same."
+    vi: "Mỗi chỗ có lại con số cũ. Với phép này mẫu giữ nguyên."
+  opposite:
+    en: "Each place has its old number with the other sign. For this move the pattern is the opposite."
+    vi: "Mỗi chỗ có con số cũ với dấu ngược lại. Với phép này mẫu trở thành mẫu ngược."
+  mix:
+    en: "The new pattern is neither the same nor the opposite. It is a mixture of the two members of the pair e."
+    vi: "Mẫu mới không giống mẫu cũ, cũng không ngược lại. Nó là hỗn hợp của hai thành viên của cặp e."
+checks:
+  - in: {pattern: 1, do: 0, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: none}
+  - in: {pattern: 1, do: 1, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: same}
+  - in: {pattern: 1, do: 2, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: same}
+  - in: {pattern: 1, do: 3, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: same}
+  - in: {pattern: 1, do: 4, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: same}
+  - in: {pattern: 1, do: 5, turn: 0, tilt: 0}
+    out: {one: 1, two: 1, three: 1, keep: 1, say: same}
+  - in: {pattern: 2, do: 0, turn: 0, tilt: 0}
+    out: {one: 2, two: -1, three: -1, keep: 1, say: none}
+  - in: {pattern: 2, do: 1, turn: 0, tilt: 0}
+    out: {one: -1, two: 2, three: -1, keep: -0.5, say: mix}
+  - in: {pattern: 2, do: 2, turn: 0, tilt: 0}
+    out: {one: -1, two: -1, three: 2, keep: -0.5, say: mix}
+  - in: {pattern: 2, do: 3, turn: 0, tilt: 0}
+    out: {one: 2, two: -1, three: -1, keep: 1, say: same}
+  - in: {pattern: 2, do: 4, turn: 0, tilt: 0}
+    out: {one: -1, two: -1, three: 2, keep: -0.5, say: mix}
+  - in: {pattern: 2, do: 5, turn: 0, tilt: 0}
+    out: {one: -1, two: 2, three: -1, keep: -0.5, say: mix}
+  - in: {pattern: 3, do: 0, turn: 0, tilt: 0}
+    out: {one: 0, two: 1, three: -1, keep: 1, say: none}
+  - in: {pattern: 3, do: 1, turn: 0, tilt: 0}
+    out: {one: -1, two: 0, three: 1, keep: -0.5, say: mix}
+  - in: {pattern: 3, do: 2, turn: 0, tilt: 0}
+    out: {one: 1, two: -1, three: 0, keep: -0.5, say: mix}
+  - in: {pattern: 3, do: 3, turn: 0, tilt: 0}
+    out: {one: 0, two: -1, three: 1, keep: -1, say: opposite}
+  - in: {pattern: 3, do: 4, turn: 0, tilt: 0}
+    out: {one: -1, two: 1, three: 0, keep: 0.5, say: mix}
+  - in: {pattern: 3, do: 5, turn: 0, tilt: 0}
+    out: {one: 1, two: 0, three: -1, keep: 0.5, say: mix}

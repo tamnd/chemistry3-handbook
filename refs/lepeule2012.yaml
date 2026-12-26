@@ -1,0 +1,14 @@
+key: lepeule2012
+type: article
+authors: ["Johanna Lepeule", "Francine Laden", "Douglas Dockery", "Joel Schwartz"]
+title: "Chronic Exposure to Fine Particles and Mortality: An Extended Follow-up of the Harvard Six Cities Study from 1974 to 2009"
+journal: "Environmental Health Perspectives"
+volume: 120
+number: 7
+year: 2012
+pages: "965-970"
+doi: 10.1289/ehp.1104660
+open: true
+note: "8096 people and 4495 deaths. 14 percent more deaths for each 10 micrograms in a cubic metre (95 percent interval 7 to 22)."
+uses:
+  E2/05: "The six cities after 35 years."

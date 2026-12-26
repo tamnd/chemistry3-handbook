@@ -85,7 +85,7 @@ Và nếu không lượt đổi nào lật phân tử thì chẳng có gì thay 
 :::
 
 ::: lean der:sub-factor-two
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:sub-turned và @eq:sub-half-turned như hai trường hợp của một quy tắc. Nếu mỗi lượt đổi lật phân tử với cơ hội $p$, thì phần góc quay còn lại là $\mathrm{e}^{-2px}$. Lean tìm ra cùng con số ấy bằng một cách thứ hai, không cần các bước nhỏ: sự ngẫu nhiên quyết định mỗi phân tử có bao nhiêu lượt đổi, với trung bình là $x$. Mỗi lượt đổi có thể trúng phân tử nào cũng như nhau. Điều này được đưa vào như có sẵn.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:sub-turned và @eq:sub-half-turned như hai trường hợp của một quy tắc. Nếu mỗi lượt đổi lật phân tử với xác suất $p$ thì phần góc quay còn lại là $\mathrm{e}^{-2px}$. Lean tìm ra cũng con số ấy theo một cách thứ hai, không cần các bước nhỏ: ngẫu nhiên quyết định mỗi phân tử có bao nhiêu lượt đổi, với trung bình là $x$. Phân tử nào cũng có khả năng gặp mỗi lượt đổi như nhau. Điều này được đưa vào nguyên như thế.
 :::
 
 Vậy ba ý cho ba câu trả lời khác nhau. Nếu mỗi lượt đổi lật phân tử một lần, đồng hồ thứ hai chạy nhanh gấp *hai* đồng hồ thứ nhất. Nếu mỗi phía một nửa, hai đồng hồ chạy nhanh như nhau. Nếu mọi lượt đổi đều đến từ phía trước, đồng hồ thứ hai đứng yên.

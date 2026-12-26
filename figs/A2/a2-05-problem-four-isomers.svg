@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.07pt" height="252.27pt" viewBox="0 0 372.07 252.27">
 <!-- figure a2-05-problem-four-isomers from figs/A2/a2-05-problem-four-isomers.py, function isomers; fig:ifr-problem-four-isomers -->
-<metadata id="m3-figure">{"name": "a2-05-problem-four-isomers", "source": "figs/A2/a2-05-problem-four-isomers.py", "function": "isomers", "labels": ["fig:ifr-problem-four-isomers"], "sha256": "1a99d9ae4e3e1398f165390fd78a146db419e8c9a4b25d77757fa11a80963b3e", "kind": "spectrum", "alt": "Four curves with the numbers 1 to 4. Curve 1 has a deep valley at 1725, two small ones at 2720 and 2820 and one above 3000. Curve 2 has a deep valley at 1750 and nothing above 3000. Curve 3 is empty in the middle, with a wide valley at 3340, a needle at 3300 and a tiny valley at 2120. Curve 4 has a deep valley at 1685, one at 1620 and a small one above 3000."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-problem-four-isomers", "source": "figs/A2/a2-05-problem-four-isomers.py", "function": "isomers", "labels": ["fig:ifr-problem-four-isomers"], "sha256": "8e1f5eadb3365124b32e28657b60bfa815336ab85b0acddb2e588af403812655", "kind": "spectrum", "alt": "Four curves with the numbers 1 to 4. Curve 1 has a deep valley at 1725, two small ones at 2720 and 2820 and one above 3000. Curve 2 has a deep valley at 1750 and nothing above 3000. Curve 3 is empty in the middle, with a wide valley at 3340, a needle at 3300 and a tiny valley at 2120. Curve 4 has a deep valley at 1685, one at 1620 and a small one above 3000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

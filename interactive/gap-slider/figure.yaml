@@ -3,7 +3,7 @@
 # figs/I1/i1-11-colours-and-gaps.py, gap-slider: gaps of 4.0, 3.1, 2.6 and 2.25 eV and a strength of 1.
 inputs:
   - key: gap
-    label: {en: "Gap (eV)", vi: "Khoảng cách năng lượng (eV)"}
+    label: {en: "Gap (eV)", vi: "Khe năng lượng (eV)"}
     min: 1.8
     max: 4.4
     step: 0.05
@@ -29,16 +29,16 @@ say:
     vi: "Dải hấp thụ nằm trong vùng tử ngoại. Ánh sáng nhìn thấy hầu như không mất gì, và bình trông không màu."
   yellow:
     en: "Violet and blue are lost first. The rest looks yellow. Make the band stronger and look again."
-    vi: "Ánh sáng tím và lam mất trước. Phần còn lại trông vàng. Hãy cho dải mạnh hơn và nhìn lại."
+    vi: "Ánh sáng tím và xanh lam mất trước. Phần còn lại trông vàng. Hãy cho dải mạnh hơn và nhìn lại."
   red:
     en: "Violet, blue and much of the green are lost. Orange and red stay."
-    vi: "Ánh sáng tím, lam và phần lớn lục bị mất. Màu cam và đỏ còn lại."
+    vi: "Ánh sáng tím, xanh lam và phần lớn xanh lục bị mất. Màu cam và đỏ còn lại."
   violet:
     en: "Green and yellow are lost from the middle. The two ends stay, and together they look violet."
-    vi: "Ánh sáng lục và vàng ở giữa bị mất. Hai đầu còn lại, và chúng cùng nhau trông tím."
+    vi: "Ánh sáng xanh lục và vàng ở giữa bị mất. Hai đầu còn lại, và chúng cùng nhau trông tím."
   blue:
     en: "Now red is lost, and blue stays. None of the four halogens has a gap as small as this."
-    vi: "Giờ ánh sáng đỏ bị mất, và màu lam còn lại. Không halogen nào trong bốn chất có khoảng cách nhỏ như thế."
+    vi: "Giờ ánh sáng đỏ bị mất, và màu xanh lam còn lại. Không halogen nào trong bốn chất có khe nhỏ như thế."
   dark:
     en: "So much light is lost that the bulb looks nearly black."
     vi: "Mất nhiều ánh sáng đến mức bình trông gần như đen."

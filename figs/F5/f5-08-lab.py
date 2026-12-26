@@ -133,7 +133,7 @@ def four(c):
     page(c, FULL, 1.95)
     for k, line in enumerate(("A + B -> C", "C -> A + B", "C -> D", "D + B -> E")):
         row(c, 0.4, 3.35 - 0.7 * k, line, pitch=0.29)
-    table(c, 5.0, 4.4, [["step", "A", "B", "C", "D", "E"], *[[str(k), "", "", "", "", ""] for k in range(1, 5)]], (1.2, 1.3, 1.3, 1.3, 1.3, 1.3), h=0.7)
+    table(c, 4.8, 4.4, [["step", "A", "B", "C", "D", "E"], *[[str(k), "", "", "", "", ""] for k in range(1, 5)]], (1.4, 1.3, 1.3, 1.3, 1.3, 1.3), h=0.7)
     for k in range(5):
         c.segment((6.2 + 1.3 * k, 4.4), (6.2 + 1.3 * k, 0.9), color="muted", width=0.5)
 
@@ -181,7 +181,7 @@ def answer_four(c):
         alt="Five cards in a row with arrows: the list, the table of plus and minus one, the slopes, the step that looks at its end, and the test with a sum that must stay.")
 def summary(c):
     page(c, FULL, 1.95)
-    heads = (("list", RAW), ("table", CHOSEN), ("slopes", CHOSEN), ("step", GOOD), ("test", LOST))
+    heads = (("list", RAW), ("table", CHOSEN), ("slopes", CHOSEN), ("time step", GOOD), ("test", LOST))
     for k, (head, color) in enumerate(heads):
         x = 0.05 + 2.66 * k
         card(c, x, 0.9, x + 2.15, 4.1, color=color, width=1.3)

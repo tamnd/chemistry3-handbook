@@ -1,0 +1,45 @@
+# P6, chapter 10. Balls at random places in a box, drawn flat. Two that overlap are red and crossed, and such a throw does not
+# count. The bar is the share of the throws 1 to 1000 in which no two overlap. The numbers come from a small generator with a
+# fixed seed for each throw. The still picture is figs/P6/p6-10-throw-balls-into-a-box.py.
+inputs:
+  - key: n
+    label: {en: "Number of balls", vi: "Số quả cầu"}
+    min: 2
+    max: 40
+    step: 1
+    start: 8
+  - key: go
+    label: {en: "Number of the throw", vi: "Lần ném thứ"}
+    min: 1
+    max: 1000
+    step: 1
+    start: 1
+readout:
+  - key: bad
+    label: {en: "Balls that overlap another one", vi: "Số quả cầu chồng lên quả khác"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Throws without an overlap, of 1000", vi: "Phần lần ném không có chồng lấn, trong 1000 lần"}
+    unit: "%"
+    digits: 1
+say:
+  counts:
+    en: "No two balls overlap, so this throw counts as a way. Move the number of the throw to throw again."
+    vi: "Không có hai quả cầu nào chồng lên nhau, nên lần ném này được tính là một cách xếp. Hãy đổi số thứ tự để ném lại."
+  gone:
+    en: "The red balls overlap, so this throw is not a way. The bar says how often a throw is good."
+    vi: "Các quả cầu đỏ chồng lên nhau, nên lần ném này không được tính. Cột cho biết bao nhiêu phần lần ném là hợp lệ."
+# By hand: two centres in a square of the side 4.08 are nearer than 0.52 with the chance pi a^2 - 8 a^3/3 + a^4/2, a = 0.52/4.08.
+# This is 0.0456, so 95.4 % of the throws of two balls are good. The 1000 throws give 95.6 %.
+checks:
+  - in: {n: 2, go: 1}
+    out: {bad: 0, share: 95.6, say: counts}
+  - in: {n: 8, go: 1}
+    out: {bad: 0, share: 24.1, say: counts}
+  - in: {n: 8, go: 2}
+    out: {bad: 2, share: 24.1, say: gone}
+  - in: {n: 20, go: 1}
+    out: {bad: 12, share: 0.1, say: gone}
+  - in: {n: 40, go: 7}
+    out: {bad: 33, share: 0, say: gone}

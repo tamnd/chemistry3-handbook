@@ -1,0 +1,12 @@
+key: pickett2003
+type: report
+authors: [H. M. Pickett, E. A. Cohen, B. J. Drouin, J. C. Pearson]
+title: "Submillimeter, Millimeter, and Microwave Spectral Line Catalog"
+publisher: Jet Propulsion Laboratory
+year: 2003
+url: https://spec.jpl.nasa.gov/ftp/pub/catalog/doc/catintro.pdf
+accessed: 2026-12-24
+open: true
+note: The introduction to the catalog of lines of small molecules. Its third section says how the strength of a line is computed from the dipole, the frequency, the two levels and the sum over states at 300 K.
+uses:
+  P6/05: "What the strength of a line of CO is made of, for the data lab."

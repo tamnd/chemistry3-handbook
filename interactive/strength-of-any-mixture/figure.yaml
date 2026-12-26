@@ -1,0 +1,72 @@
+# F7, chapter 11. A mixture of the orbitals z² and x² − y², and the shares of the six ligands. The still picture is figs/F7/f7-11-strength-of-any-mixture.py.
+# The surface is drawn from the function: its distance from the middle is the size of the mixture in that direction.
+uses: space
+inputs:
+  - key: mix
+    label: {en: "Angle of mixing, degrees (0 is z², 90 is x² − y²)", vi: "Góc trộn, độ (0 là z², 90 là x² − y²)"}
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: z
+    label: {en: "Share of the two ligands on z", vi: "Phần của hai phối tử trên z"}
+    digits: 2
+  - key: x
+    label: {en: "Share of the two ligands on x", vi: "Phần của hai phối tử trên x"}
+    digits: 2
+  - key: y
+    label: {en: "Share of the two ligands on y", vi: "Phần của hai phối tử trên y"}
+    digits: 2
+  - key: sum
+    label: {en: "Strength, the sum of all six", vi: "Độ mạnh, tổng của cả sáu"}
+    digits: 2
+say:
+  axis:
+    en: "The mixture has the shape of z², along one of the three axes. Two ligands have 1 each, and the other four have one quarter each."
+    vi: "Hỗn hợp có dạng của z², dọc theo một trong ba trục. Hai phối tử có phần 1 mỗi cái, và bốn phối tử kia có một phần tư mỗi cái."
+  four:
+    en: "The mixture has the shape of x² − y², in one of the three planes. Two ligands have nothing."
+    vi: "Hỗn hợp có dạng của x² − y², trong một trong ba mặt phẳng. Hai phối tử không có gì."
+  mix:
+    en: "The shape is new, and the shares are new. The sum is still 3."
+    vi: "Hình dạng mới, và các phần cũng mới. Tổng vẫn là 3."
+checks:
+  - in: {mix: 0, turn: 0, tilt: 0}
+    out: {z: 2, x: 0.5, y: 0.5, sum: 3, say: axis}
+  - in: {mix: 15, turn: 0, tilt: 0}
+    out: {z: 1.866025403784, x: 0.133974596216, y: 1, sum: 3, say: mix}
+  - in: {mix: 30, turn: 0, tilt: 0}
+    out: {z: 1.5, x: 0, y: 1.5, sum: 3, say: four}
+  - in: {mix: 45, turn: 0, tilt: 0}
+    out: {z: 1, x: 0.133974596216, y: 1.866025403784, sum: 3, say: mix}
+  - in: {mix: 60, turn: 0, tilt: 0}
+    out: {z: 0.5, x: 0.5, y: 2, sum: 3, say: axis}
+  - in: {mix: 75, turn: 0, tilt: 0}
+    out: {z: 0.133974596216, x: 1, y: 1.866025403784, sum: 3, say: mix}
+  - in: {mix: 90, turn: 0, tilt: 0}
+    out: {z: 0, x: 1.5, y: 1.5, sum: 3, say: four}
+  - in: {mix: 105, turn: 0, tilt: 0}
+    out: {z: 0.133974596216, x: 1.866025403784, y: 1, sum: 3, say: mix}
+  - in: {mix: 120, turn: 0, tilt: 0}
+    out: {z: 0.5, x: 2, y: 0.5, sum: 3, say: axis}
+  - in: {mix: 135, turn: 0, tilt: 0}
+    out: {z: 1, x: 1.866025403784, y: 0.133974596216, sum: 3, say: mix}
+  - in: {mix: 150, turn: 0, tilt: 0}
+    out: {z: 1.5, x: 1.5, y: 0, sum: 3, say: four}
+  - in: {mix: 165, turn: 0, tilt: 0}
+    out: {z: 1.866025403784, x: 1, y: 0.133974596216, sum: 3, say: mix}
+  - in: {mix: 180, turn: 0, tilt: 0}
+    out: {z: 2, x: 0.5, y: 0.5, sum: 3, say: axis}

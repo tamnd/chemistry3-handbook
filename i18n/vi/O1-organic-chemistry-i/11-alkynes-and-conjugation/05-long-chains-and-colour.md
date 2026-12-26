@@ -1,7 +1,7 @@
 ---
 title: Những dãy dài và màu sắc
 source: content/O1-organic-chemistry-i/11-alkynes-and-conjugation/05-long-chains-and-colour.md
-source_hash: 7a677af1
+source_hash: 30bea84b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -13,12 +13,12 @@ Bây giờ ta trở lại với củ cà rốt. Bạn có một diene với bố
 Một phân tử nhận ánh sáng khi năng lượng của photon vừa khít với bậc từ một mức đầy lên một mức trống. Với một đơn vị ethene đứng riêng, bậc này quá lớn cho ánh sáng mà ta nhìn thấy. Trong một dãy, các mức dịch chuyển. Mỗi liên kết đôi đem đến một mức đầy và một mức trống, và càng có nhiều liên kết đôi, mức đầy cao nhất càng đến gần mức trống thấp nhất. @fig:cjg-levels cho thấy điều này ở bốn chất.
 
 ::: figure fig:cjg-levels {fig=o1-11-row-of-levels width=1}
-Mức đầy cao nhất và mức trống thấp nhất của các dãy có hai, ba, bốn và mười một liên kết đôi. Các bậc được tính từ những bước sóng đo được. Điểm giữa của mỗi bậc được vẽ ở cùng một độ cao, và đó là do chúng tôi chọn.
+Mức đầy cao nhất và mức trống thấp nhất của các dãy có hai, ba, bốn và mười một liên kết đôi. Các bậc được tính từ những bước sóng đo được. Các mức đầy đều được vẽ ở cùng một độ cao, và đó là do chúng tôi chọn.
 :::
 
 Bạn có thể nghĩ đến một sợi dây đàn. Dây dài có nốt trầm, và nốt kế tiếp ở trên nó thì gần. Một electron trong một dãy dài có nhiều chỗ hơn, và các mức của nó nằm sát nhau hơn. Đây là một hình ảnh chứ không phải một chứng minh. Các mức ấy là nghiệm của một phương trình ở Tập Q1.
 
-Các bước sóng thì đo được: 217 nm với buta-1,3-diene, 258 nm với hexa-1,3,5-triene và 290 nm với octa-1,3,5,7-tetraene [@mcmurry2023i]. Cả ba đều là tia tử ngoại, nên với mắt ta cả ba chất đều không có màu. Tính ra năng lượng, đó là 551, 464 và 413 kJ cho mỗi mol photon. Mắt bắt đầu nhìn thấy ở khoảng 400 nm, và đó là 299 kJ/mol.
+Các bước sóng thì đo được: 217 nm với buta-1,3-diene và 258 nm với hexa-1,3,5-triene [@libretextsuv2026], và 304 nm với octa-1,3,5,7-tetraene [@wikipediaconjugated2026]. Nguồn thứ hai có 252 nm cho triene, vì vậy hãy coi các con số này chỉ đúng đến vài nanômét. Cả ba đều là tia tử ngoại, nên với mắt ta cả ba chất đều không có màu. Tính ra năng lượng, đó là 551, 464 và 394 kJ cho mỗi mol photon. Mắt bắt đầu nhìn thấy ở khoảng 400 nm, và đó là 299 kJ/mol.
 
 Dãy phải dài bao nhiêu? @fig:cjg-gap có thêm nhiều điểm. Bốn điểm ở giữa là các mạch có một nhóm methyl ở mỗi đầu, với bốn đến bảy liên kết đôi [@christensen2008].
 

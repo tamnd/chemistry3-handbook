@@ -12,3 +12,5 @@ url: https://www.hrpub.org/download/20160430/UJER27-19506257.pdf
 accessed: 2026-12-23
 open: true
 note: The written answers of 153 college students to two problems. Table 3 has the share of answers that put wrong values into the dilution formula. The questions come from one examination of one college.
+uses:
+  S15/09: "How often students put numbers into the dilution formula where they do not belong."

@@ -1,0 +1,64 @@
+# F7, chapter 3. Pieces of rock salt that go through a point in the middle to the other side. The still picture is figs/F7/f7-03-salt-with-a-centre.py.
+# The edge of a small cube is 1. The point is an ion, the middle between two neighbours, or the middle of a small cube.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Point (1 an ion, 2 between two neighbours, 3 middle of a small cube)", vi: "Điểm (1 một ion, 2 giữa hai ion cạnh nhau, 3 tâm của khối lập phương nhỏ)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "Way of each ion through the point to the other side, percent", vi: "Quãng đường của mỗi ion qua điểm đó sang phía bên kia, phần trăm"}
+    min: 0
+    max: 100
+    step: 10
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 27
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 19
+readout:
+  - key: other
+    label: {en: "Ions that land on a place of the other kind", vi: "Số ion rơi vào chỗ của loại kia"}
+    digits: 0
+say:
+  start:
+    en: "Small violet balls are sodium ions, large green balls chloride ions. Now send each ion through the point in the middle."
+    vi: "Quả cầu tím nhỏ là ion sodium, quả cầu xanh lá lớn là ion chloride. Bây giờ hãy đưa mỗi ion đi qua điểm ở giữa."
+  way:
+    en: "Each ion goes on a straight line through the point, as far behind it as it was in front."
+    vi: "Mỗi ion đi theo đường thẳng qua điểm đó, sang phía sau xa bằng phía trước."
+  move:
+    en: "Each ion has landed on a place of its own kind. The ion in the middle is a centre of the crystal."
+    vi: "Mỗi ion đều rơi vào chỗ của loại mình. Ion ở giữa là một tâm của tinh thể."
+  wrong:
+    en: "Sodium lies where chloride was, and chloride where sodium was. This point is no centre. One point that works is enough for the crystal."
+    vi: "Sodium nằm ở chỗ của chloride, và chloride ở chỗ của sodium. Điểm này không phải là tâm. Với tinh thể, chỉ cần một điểm đúng là đủ."
+checks:
+  - in: {pick: 1, go: 0, turn: 0, tilt: 0}
+    out: {other: 0, say: start}
+  - in: {pick: 1, go: 50, turn: 0, tilt: 0}
+    out: {other: 0, say: way}
+  - in: {pick: 1, go: 100, turn: 0, tilt: 0}
+    out: {other: 0, say: move}
+  - in: {pick: 2, go: 0, turn: 0, tilt: 0}
+    out: {other: 36, say: start}
+  - in: {pick: 2, go: 50, turn: 0, tilt: 0}
+    out: {other: 36, say: way}
+  - in: {pick: 2, go: 100, turn: 0, tilt: 0}
+    out: {other: 36, say: wrong}
+  - in: {pick: 3, go: 0, turn: 0, tilt: 0}
+    out: {other: 8, say: start}
+  - in: {pick: 3, go: 50, turn: 0, tilt: 0}
+    out: {other: 8, say: way}
+  - in: {pick: 3, go: 100, turn: 0, tilt: 0}
+    out: {other: 8, say: wrong}

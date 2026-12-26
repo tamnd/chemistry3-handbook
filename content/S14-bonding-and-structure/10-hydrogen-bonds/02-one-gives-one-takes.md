@@ -46,10 +46,10 @@ From oxygen to oxygen it is 276 pm in ice [@goto1990]. The covalent bond takes a
 *Buy the ice apart.* At 0 °C it costs 6.01 kJ to melt one mole of ice, and 45.05 kJ more to turn the water into vapour [@rossini1952]. Together that is 51.06 kJ. In the vapour all molecules are free, so all dotted lines are paid.
 
 *For one molecule.* One electronvolt for each molecule is 96.5 kJ for a mole:
-$$ \frac{51.06}{96.5} = 0.529 \text{ eV}. $$
+$$ \frac{\qty{51.06}{}}{\qty{96.5}{}} = \qty{0.529}{} \text{ eV}. $$
 
 *How many lines?* In ice four dotted lines end at each molecule. Each line belongs to two molecules, so there are $4/2 = 2$ lines for each molecule. One line costs
-$$ \frac{0.529}{2} = 0.26 \text{ eV}. $$
+$$ \frac{\qty{0.529}{}}{2} = \qty{0.26}{} \text{ eV}. $$
 
 *Compare.* The O-H bond costs 4.80 eV. That is $4.80/0.26 = 18$ times as much.
 :::

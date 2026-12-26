@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b1-06-how-the-news-travels from figs/B1/b1-06-how-the-news-travels.py, function f; fig:hbn-news -->
-<metadata id="m3-figure">{"name": "b1-06-how-the-news-travels", "source": "figs/B1/b1-06-how-the-news-travels.py", "function": "f", "labels": ["fig:hbn-news"], "sha256": "5131a8b2d50d9d8f450cec8c9165c05187706e9dc05127a48b282a2a857efe0c", "kind": "molecule-3d", "alt": "A haem from its edge as a horizontal line. Below it a chain of balls winds as a helix and ends in a corner on the right, beside a part of the chain opposite. The chain is drawn twice, in orange without oxygen and in teal with it. The two drawings differ little at the iron and most at the corner. Numbers: iron 0.4, nitrogen of the histidine 0.5, backbone at the histidine 1.5, corner 2 to 3 angstrom."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-how-the-news-travels", "source": "figs/B1/b1-06-how-the-news-travels.py", "function": "f", "labels": ["fig:hbn-news"], "sha256": "639c7b959fd88a3fa860ec42ee974bcdbb9f25379d28fc96882264a0e7b6cd73", "kind": "molecule-3d", "alt": "A haem from its edge as a horizontal line. Below it a chain of balls winds as a helix and ends in a corner on the right, beside a part of the chain opposite. The chain is drawn twice, in orange without oxygen and in teal with it. The two drawings differ little at the iron and most at the corner. Numbers: iron 0.4, nitrogen of the histidine 0.5, backbone at the histidine 1.5, corner 2 to 3 angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

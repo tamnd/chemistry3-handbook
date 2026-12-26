@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-13-error-relaxation-is-forward from figs/P4/p4-13-error-relaxation-is-forward.py, function forward; fig:jum-error-relaxation-is-forward -->
-<metadata id="m3-figure">{"name": "p4-13-error-relaxation-is-forward", "source": "figs/P4/p4-13-error-relaxation-is-forward.py", "function": "forward", "labels": ["fig:jum-error-relaxation-is-forward"], "sha256": "926f7c048afa64d67a62f67689f82d5b31537ec5609e14ba7d30d5e493b548ec", "kind": "graph", "sidecar": "c19f9c23e8d3018b55d24ce7ae7801b34fd79d29c6d51c3a55629f3deab391cd", "alt": "One over tau against the sum of A and B up to 2 millimoles in a litre. The dashed line starts at zero. The full line runs parallel to it, 1000 per second higher. At 1.0 the forward part is as large as the way back."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-error-relaxation-is-forward", "source": "figs/P4/p4-13-error-relaxation-is-forward.py", "function": "forward", "labels": ["fig:jum-error-relaxation-is-forward"], "sha256": "926f7c048afa64d67a62f67689f82d5b31537ec5609e14ba7d30d5e493b548ec", "kind": "graph", "sidecar": "2f5026dc5077ea8619767d74fa0bb6630dd33ff84d7de5cbb66b2e28bad63100", "alt": "One over tau against the sum of A and B up to 2 millimoles in a litre. The dashed line starts at zero. The full line runs parallel to it, 1000 per second higher. At 1.0 the forward part is as large as the way back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure s14-06-shape-decides-poles from figs/S14/s14-06-shape-decides-poles.py, function poles; fig:shp-shape-decides-poles -->
-<metadata id="m3-figure">{"name": "s14-06-shape-decides-poles", "source": "figs/S14/s14-06-shape-decides-poles.py", "function": "poles", "labels": ["fig:shp-shape-decides-poles"], "sha256": "60345999c0634f3bfa1c900ebbaf60e3e5b6b3a50e17fdd31987d9ccb9089819", "kind": "molecule-3d", "sidecar": "7de7559ec6ff6c2a78f1993d0a389a0d312f3ff49e949decb7d877d81595f1e9", "alt": "Six models with a thin arrow beside each bond. Upper row: carbon dioxide, boron trifluoride and carbon tetrachloride, where the arrows cancel, 0 D. Lower row: water with a thick arrow down, 1.85 D, ammonia with a thick arrow down, 1.47 D, and trichloromethane with a thick arrow up toward its H, 1.01 D."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-shape-decides-poles", "source": "figs/S14/s14-06-shape-decides-poles.py", "function": "poles", "labels": ["fig:shp-shape-decides-poles"], "sha256": "a874751a6208d130f42616fddb73b82bd66cbd724fad78aabf8e44a522916477", "kind": "molecule-3d", "sidecar": "7de7559ec6ff6c2a78f1993d0a389a0d312f3ff49e949decb7d877d81595f1e9", "alt": "Six models with a thin arrow beside each bond. Upper row: carbon dioxide, boron trifluoride and carbon tetrachloride, where the arrows cancel, 0 D. Lower row: water with a thick arrow down, 1.85 D, ammonia with a thick arrow down, 1.47 D, and trichloromethane with a thick arrow up toward its H, 1.01 D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

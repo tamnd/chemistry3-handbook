@@ -1,0 +1,14 @@
+key: berry1960
+type: article
+authors: [R. Stephen Berry]
+title: "Correlation of Rates of Intramolecular Tunneling Processes, with Application to Some Group V Compounds"
+journal: The Journal of Chemical Physics
+volume: 32
+number: 3
+pages: "933-938"
+year: 1960
+doi: 10.1063/1.1730820
+accessed: 2026-12-24
+note: "Only the abstract was read, in the record of Crossref. It supports the hypothesis that pseudorotation occurs in PF5 and PCl5."
+uses:
+  F7/14: "Who proposed the step in which two atoms leave the axis and two take their places."

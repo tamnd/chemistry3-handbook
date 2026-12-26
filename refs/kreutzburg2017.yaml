@@ -1,0 +1,14 @@
+key: kreutzburg2017
+type: article
+authors: [Lars Kreutzburg, Christian Hübner, Hauke Paulsen]
+title: "Cooperativity of Spin Crossover Complexes: Combining Periodic Density Functional Calculations and Monte Carlo Simulation"
+journal: Materials
+volume: 10
+number: 2
+year: 2017
+pages: "172"
+doi: 10.3390/ma10020172
+open: true
+note: "CC BY 4.0. It cites the heat and the entropy that Sorai and Seki measured; we have not opened that paper."
+uses:
+  I2/06: "Heat and entropy of the change of [Fe(phen)2(NCS)2]: 9 kJ/mol and 49 J/(K mol)."

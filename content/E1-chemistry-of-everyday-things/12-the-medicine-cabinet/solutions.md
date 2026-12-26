@@ -143,7 +143,7 @@ Some hundreds of kilograms. Our guess is 400 kg.
 
 ::: solution exr:pil-old-tablets
 A guess, with each number open to you: 100,000 people live in about 40,000 homes. Each home has 20 old tablets, and a tablet weighs half a gram.
-$$ 40{,}000 \times 20 \times \qty{0.5}{g} = \qty{400000}{g} = \qty{400}{kg} $$
+$$ \qty{40{,}000}{} \times 20 \times \qty{0.5}{g} = \qty{400{,}000}{g} = \qty{400}{kg} $$
 
 The worst guess is the 20. We have no source for it. Some homes have none and others have two hundred. If it is wrong by a factor of three, the answer lies between 130 kg and 1200 kg. To do better, ask ten families for a number, or ask a pharmacy what it takes back in a month.
 :::
@@ -192,7 +192,7 @@ Call the share that is left $q$. At the top $T$ that no longer changes, the buck
 ::: solution exr:pil-another-rhythm
 1. Four hours are $4/5$ of a half-life, so $q = (1/2)^{4/5} = 0.574$.
 2. When nothing changes any more, $T = qT + 1$. So
-$$ T = \frac{1}{1 - q} = \frac{1}{1 - 0.574} = 2.35. $$
+$$ T = \frac{1}{1 - q} = \frac{1}{1 - \qty{0.574}{}} = \qty{2.35}{}. $$
 The valley is the level right before the next spoon, $T - 1 = 1.35$.
 3. $1/(1-q) \le 2$ needs $q \le 1/2$, so the pause has to be a half-life or longer. If it is exactly one, the level only comes near to two.
 

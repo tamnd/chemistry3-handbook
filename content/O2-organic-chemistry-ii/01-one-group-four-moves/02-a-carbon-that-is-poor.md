@@ -20,7 +20,7 @@ $$ \mu = q\,d, $$
 and so
 $$ q = \frac{\mu}{d}. $$ {#eq:mov-charge}
 With $\mu$ in debye and $d$ in ångström it is useful to know one number. Two whole elementary charges, one plus and one minus, at a distance of 1 Å have the dipole moment 4.80 D. So the charge as a part of the elementary charge $e$ is
-$$ \frac{q}{e} = \frac{\mu/\mathrm{D}}{4.80 \times d/\text{Å}}. $$ {#eq:mov-charge-in-e}
+$$ \frac{q}{e} = \frac{\mu/\mathrm{D}}{\qty{4.80}{} \times d/\text{Å}}. $$ {#eq:mov-charge-in-e}
 *Limit.* A molecule is a cloud and not two points. The number says how large two charges would have to be to give the same dipole moment. It is a size, and it does not say that an electron is missing in part.
 :::
 
@@ -34,7 +34,7 @@ The model with two points. Above, a whole charge at each end would give 5.78 D. 
 **The charge in methanal.** *The dipole moment of methanal is 2.33 D, and its C=O bond is 1.205 Å long [@cccbdbmethanal2022]. How large is the charge at each end in the model with two points? If a whole electron had moved from carbon to oxygen, which dipole moment would you measure?*
 
 *Solution.* With @eq:mov-charge-in-e,
-$$ \frac{q}{e} = \frac{2.33}{4.80 \times 1.205} = 0.40. $$
+$$ \frac{q}{e} = \frac{\qty{2.33}{}}{\qty{4.80}{} \times \qty{1.205}{}} = \qty{0.40}{}. $$
 A whole charge at each end would give $4.80 \times 1.205 = 5.78$ D.
 
 *Check.* The number must lie between 0, which is the case of ethene, and 1. It does. And $0.40 \times 5.78 = 2.31$ D, which is the measured value up to rounding.

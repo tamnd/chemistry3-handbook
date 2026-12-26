@@ -20,19 +20,19 @@ readout:
 say:
   a1h1:
     en: "OH⁻ is a poor leaving group, and bromide gets no place."
-    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+    vi: "OH⁻ là nhóm rời tồi, nên bromide không có chỗ vào."
   a2h1:
     en: "OH⁻ is a poor leaving group, and bromide gets no place."
-    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+    vi: "OH⁻ là nhóm rời tồi, nên bromide không có chỗ vào."
   a3h1:
     en: "OH⁻ is a poor leaving group, and bromide gets no place."
-    vi: "OH⁻ là nhóm rời kém, nên bromide không có chỗ vào."
+    vi: "OH⁻ là nhóm rời tồi, nên bromide không có chỗ vào."
   a1h2:
     en: "The proton makes water the leaving group, and bromide comes from behind in the same step. It needs heat."
-    vi: "Proton biến nhóm rời thành nước, và bromide vào từ phía sau trong cùng một bước. Cần đun nóng."
+    vi: "Proton biến nhóm rời thành nước, và bromide vào từ phía sau trong cùng một bước. Việc này cần nóng."
   a2h2:
     en: "Water leaves, partly before bromide comes. The product is a mixture of both hands."
-    vi: "Nước rời đi, một phần trước khi bromide vào. Sản phẩm là hỗn hợp của cả hai dạng đối quang."
+    vi: "Nước rời đi, một phần trước khi bromide vào. Sản phẩm là hỗn hợp của cả hai tay."
   a3h2:
     en: "Fast: water leaves first, and the tertiary cation waits for bromide."
     vi: "Nhanh: nước rời đi trước, và cation bậc ba chờ bromide."
@@ -41,7 +41,7 @@ say:
     vi: "Nguyên tử oxygen vẫn ở trên nguyên tử carbon và có sẵn lối ra tốt cho bước sau."
   a2h3:
     en: "No bond at the middle breaks, so the hand is kept."
-    vi: "Không liên kết nào ở tâm bị cắt, nên cấu hình được giữ."
+    vi: "Không liên kết nào ở tâm bị cắt, nên tay được giữ."
   a3h3:
     en: "There is no room for the large sulfonyl group beside three carbon groups."
     vi: "Không đủ chỗ cho nhóm sulfonyl lớn bên cạnh ba nhóm carbon."
@@ -50,19 +50,19 @@ say:
     vi: "Phosphorus giữ nguyên tử oxygen, và bromide vào từ phía sau."
   a2h4:
     en: "Bromide comes from behind, so the hand is turned."
-    vi: "Bromide vào từ phía sau, nên cấu hình bị đảo."
+    vi: "Bromide vào từ phía sau, nên tay bị lật."
   a3h4:
     en: "Bromide cannot come from behind here. Take the acid with bromide."
     vi: "Ở đây bromide không vào được từ phía sau. Hãy chọn acid có bromide."
   a1h5:
     en: "The by-products are gases, and the chloride stays in the flask."
-    vi: "Các sản phẩm phụ là khí, còn dẫn xuất chloro ở lại trong bình."
+    vi: "Các sản phẩm phụ là khí, còn chloride ở lại trong bình."
   a2h5:
     en: "With a base such as pyridine, chloride comes from behind, and the hand is turned."
-    vi: "Khi có base như pyridine, chloride vào từ phía sau, và cấu hình bị đảo."
+    vi: "Khi có base như pyridine, chloride vào từ phía sau, và tay bị lật."
   a3h5:
     en: "Chloride cannot come from behind here, and a neighbour loses a proton instead."
-    vi: "Ở đây chloride không vào được từ phía sau, và nhóm bên cạnh mất một proton."
+    vi: "Ở đây chloride không vào được từ phía sau, và nguyên tử carbon bên cạnh mất một proton."
 checks:
   - in: {alcohol: 1, helper: 1}
     out: {breaks: 0, say: a1h1}

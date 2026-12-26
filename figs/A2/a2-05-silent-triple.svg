@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.27pt" height="219.67pt" viewBox="0 0 372.27 219.67">
 <!-- figure a2-05-silent-triple from figs/A2/a2-05-silent-triple.py, function triple; fig:ifr-silent-triple -->
-<metadata id="m3-figure">{"name": "a2-05-silent-triple", "source": "figs/A2/a2-05-silent-triple.py", "function": "triple", "labels": ["fig:ifr-silent-triple"], "sha256": "25f7df321208eaac2ec65292ac3f5459467ad87c2348127436420d86836963e7", "kind": "spectrum", "alt": "Two wavy curves from 2400 to 2000, stretched very much. Each has a small narrow valley near 2210, a little less than two bars deep, where a bar is one part in a hundred of the light."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-silent-triple", "source": "figs/A2/a2-05-silent-triple.py", "function": "triple", "labels": ["fig:ifr-silent-triple"], "sha256": "bd11c12c76044ef43276d042c7b9bc15406d5f4f59e33694798adb8938fff921", "kind": "spectrum", "alt": "Two wavy curves from 2400 to 2000, stretched very much. Each has a small narrow valley near 2210, a little less than two bars deep, where a bar is one part in a hundred of the light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

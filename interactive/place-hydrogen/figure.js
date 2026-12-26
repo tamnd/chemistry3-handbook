@@ -4,7 +4,7 @@ chbFigure("place-hydrogen", (function () {
   var W = 420, H = 300, FOR = [1, 1, 2, 2, 2, 3, 3, 3], DARK = ["", "#8A4FBF", "#4C8A1F", "#8A5A00"], SAY = ["", "metal", "halogen", "apart"];
   var EN = ["one outer electron", "a plus one is possible", "one short of a noble gas", "a gas of pairs, H₂", "a salt with sodium, NaH", "1312.0 kJ/mol for its electron",
     "72.8 kJ/mol for an extra one", "electronegativity 2.20"];
-  var VI = ["một electron ngoài cùng", "có thể mang điện tích +1", "thiếu một electron so với khí hiếm", "khí gồm các cặp, H₂", "muối với natri, NaH", "1312,0 kJ/mol để lấy electron",
+  var VI = ["một electron lớp ngoài", "có thể mang điện tích +1", "thiếu một electron so với khí hiếm", "khí gồm các cặp, H₂", "muối với natri, NaH", "1312,0 kJ/mol để lấy electron",
     "72,8 kJ/mol khi nhận thêm", "độ âm điện 2,20"];
 
   return {

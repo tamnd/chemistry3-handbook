@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
   - key: steps
-    label: {en: "Steps up the ladder", vi: "Số bậc leo lên"}
+    label: {en: "Steps up the ladder", vi: "Số nấc leo lên"}
     min: 0
     max: 3
     step: 1
@@ -26,28 +26,28 @@ readout:
 say:
   a1r0:
     en: "Methanol has three hydrogen atoms on its carbon atom, so three steps are open."
-    vi: "Methanol có ba nguyên tử hydrogen trên nguyên tử carbon, nên còn ba bậc."
+    vi: "Methanol có ba nguyên tử hydrogen trên nguyên tử carbon, nên còn ba nấc."
   a1r1:
     en: "Methanal, an aldehyde with two hydrogen atoms on the carbon atom."
     vi: "Methanal, aldehyde có hai nguyên tử hydrogen trên nguyên tử carbon."
   a1r2:
     en: "Methanoic acid still has one hydrogen atom on its carbon atom, so one more step is open."
-    vi: "Methanoic acid vẫn còn một nguyên tử hydrogen trên nguyên tử carbon, nên còn một bậc nữa."
+    vi: "Methanoic acid vẫn còn một nguyên tử hydrogen trên nguyên tử carbon, nên còn một nấc nữa."
   a1r3:
     en: "Carbon dioxide: this carbon atom has given all that it can."
     vi: "Carbon dioxide: nguyên tử carbon này đã cho hết những gì có thể cho."
   a2r0:
     en: "Ethanol, a primary alcohol. Two steps are open."
-    vi: "Ethanol, một alcohol bậc một. Còn hai bậc."
+    vi: "Ethanol, một alcohol bậc một. Còn hai nấc."
   a2r1:
     en: "Ethanal. With water around, it soon goes up once more."
-    vi: "Ethanal. Khi có nước, chất này sớm leo thêm một bậc."
+    vi: "Ethanal. Khi có nước, chất này sớm leo thêm một nấc."
   a2r2:
     en: "Ethanoic acid. No hydrogen atom is left on this carbon atom."
     vi: "Ethanoic acid. Trên nguyên tử carbon này không còn nguyên tử hydrogen nào."
   a3r0:
     en: "Propan-2-ol, a secondary alcohol. One step is open."
-    vi: "Propan-2-ol, một alcohol bậc hai. Còn một bậc."
+    vi: "Propan-2-ol, một alcohol bậc hai. Còn một nấc."
   a3r1:
     en: "Propanone, a ketone. The two carbon groups stay on."
     vi: "Propanone, một ketone. Hai nhóm carbon vẫn ở lại."

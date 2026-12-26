@@ -1,0 +1,14 @@
+key: li2026bees
+type: article
+authors: [Jiaqi Li, Wenmi Wang, Yuanyuan Du, Junxia Jia, Zhaoming Wei]
+title: "Evolution of the α-Glucosidase Gene Family in Apoidea"
+journal: "Ecology and Evolution"
+volume: 16
+year: 2026
+pages: "e74342"
+doi: 10.1002/ece3.74342
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13572035/
+open: true
+note: "The introduction tells which enzymes of the honey bee cut sucrose. They are alpha-glucosidases, so they cut at the glucose side."
+uses:
+  O2/13: "The enzyme with which bees cut the sucrose of nectar."

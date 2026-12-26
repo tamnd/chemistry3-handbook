@@ -1,0 +1,11 @@
+key: bionumbersarea2026
+type: web
+title: "Area on lipid bilayer occupied by phospholipid molecule, BNID 102781"
+publisher: BioNumbers
+year: 2026
+url: https://bionumbers.hms.harvard.edu/bionumber.aspx?id=102781
+accessed: 2026-12-24
+open: true
+note: "65 square angstroms, that is 0.65 square nanometres."
+uses:
+  B1/11: "The head area of a phospholipid."

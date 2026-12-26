@@ -47,7 +47,7 @@ Vậy ảnh trong $N$ là chính vật ấy ở một vị trí khác. Xoay lạ
 :::
 
 ::: lean der:mir-plane
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho mọi phân tử có hình dạng cố định, với mỗi loại nguyên tử là một tập hợp điểm trong không gian. Nếu tấm gương ở một mặt phẳng đưa vật về trùng với chính nó, thì các phép xoay và phép trượt đưa vật đến trùng với ảnh của nó trong bất kì mặt phẳng nào khác đi qua cùng một điểm, và mỗi nguyên tử rơi vào chỗ của một nguyên tử cùng loại. Lean không cần đến chính mặt phẳng gương. Bất kì phép dời nào đổi tay mà đưa vật về trùng với chính nó thì cũng làm vật mất tay.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho mọi phân tử có hình dạng cố định, với một tập hợp điểm trong không gian cho mỗi loại nguyên tử. Nếu phép phản chiếu qua một mặt phẳng đưa vật trùng với chính nó thì các phép xoay và phép trượt đưa vật trùng với ảnh của nó trong mọi mặt phẳng khác đi qua cùng một điểm, mỗi nguyên tử đến một chỗ thuộc loại của nó. Lean không cần đến chính mặt phẳng ấy. Phép chuyển động nào đổi tay mà vẫn đưa vật trùng với chính nó thì cũng làm vật mất tay.
 :::
 
 Với phân tử cũng y như vậy. @fig:mir-plane-molecule vẽ propan-2-ol, thứ cồn trong nhiều loại gel rửa tay. Mặt phẳng đi qua nguyên tử carbon ở giữa, qua nguyên tử hydrogen của nó và qua cả nhóm OH. Một nhóm $\ce{CH3}$ nằm bên trái, nhóm kia nằm bên phải. Propan-2-ol không có tay.

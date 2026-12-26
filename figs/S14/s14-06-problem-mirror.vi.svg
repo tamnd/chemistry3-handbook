@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="134.72pt" viewBox="0 0 311.12 134.72">
 <!-- figure s14-06-problem-mirror from figs/S14/s14-06-problem-mirror.py, function mirror; fig:shp-problem-mirror -->
-<metadata id="m3-figure">{"name": "s14-06-problem-mirror", "source": "figs/S14/s14-06-problem-mirror.py", "function": "mirror", "labels": ["fig:shp-problem-mirror"], "sha256": "b9e472169acb93e4741ff6ded5ee1514bf08ce348161926a0a914a7e8e1e8c39", "kind": "molecule-3d", "sidecar": "10c3ad6756dff5aca6b5c5d1c9a11dbaa0a755ada86ea09cef43670e7a997206", "alt": "Left, a middle ball with four white balls with the marks 1 to 4, 1 on top. In the middle stands a mirror. Right, its image: 1 on top again, and the marks 3 and 4 stand on exchanged sides."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-problem-mirror", "source": "figs/S14/s14-06-problem-mirror.py", "function": "mirror", "labels": ["fig:shp-problem-mirror"], "sha256": "9b95661482cc68a10900813b1936998a309977b04def5f957b4d052d0865652b", "kind": "molecule-3d", "sidecar": "10c3ad6756dff5aca6b5c5d1c9a11dbaa0a755ada86ea09cef43670e7a997206", "alt": "Left, a middle ball with four white balls with the marks 1 to 4, 1 on top. In the middle stands a mirror. Right, its image: 1 on top again, and the marks 3 and 4 stand on exchanged sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

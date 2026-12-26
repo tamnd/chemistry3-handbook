@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/A_value
 accessed: 2026-12-23
 open: true
 note: "Read for the table of the cost of the upright place, in kcal/mol. The table names the book Stereochemistry of Organic Compounds by Eliel, Wilen and Mander, which nobody opened for this book."
+uses:
+  B1/10: "The price of an upright OH group on a ring of six carbon atoms."

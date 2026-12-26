@@ -11,3 +11,5 @@ doi: 10.21891/jeseh.432526
 url: https://files.eric.ed.gov/fulltext/EJ1186512.pdf
 open: true
 note: Table 3 has the shares of students who say that the total energy is constant while a liquid boils, 59.7, 57.5 and 47.4 percent in three groups with 329 students.
+uses:
+  T1/08: "What students say about heat, temperature and the energy of a phase change, for the wrong ideas."

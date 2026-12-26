@@ -22,7 +22,7 @@ The second half of the volume is about rings. Benzene has three double bonds in 
 - Say what is aromatic and what is not, with a count and with a measurement.
 - Foretell the place of the next group on a ring from the drawings of one cation.
 - Read the ring of a sugar, and show that aspirin and penicillin do the same two moves.
-- Plan a small molecule backwards on paper.
+- See in a product which two pieces it came from.
 
 ## The milestone
 

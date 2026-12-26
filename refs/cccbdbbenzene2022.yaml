@@ -1,0 +1,11 @@
+key: cccbdbbenzene2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for benzene"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=71432&charge=0
+accessed: 2026-12-24
+open: true
+note: The two constants of turning of benzene, 0.18960 and 0.09480 per centimetre, and the wave numbers of its thirty shakings.
+uses:
+  P6/05: "The number of states of a benzene molecule at 300 K, in a problem."

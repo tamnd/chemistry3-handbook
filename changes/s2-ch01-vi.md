@@ -1,1 +1,0 @@
-- Added: Chapter 1 of S2, "The Lost Puddle", in Vietnamese, with the Vietnamese labels of 16 figures.

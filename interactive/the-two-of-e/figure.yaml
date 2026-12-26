@@ -1,0 +1,63 @@
+# F7, chapter 11. One of the two combinations eg of the ligands with one of the five d orbitals. The still picture is figs/F7/f7-11-the-two-of-e.py.
+# The size of a ball follows its number, and its color is the sign. The overlap is counted in percent of the best one.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Combination of the ligands (1 with 2, 2, −1, −1, −1, −1 and 2 with 0, 0, 1, 1, −1, −1)", vi: "Tổ hợp của các phối tử (1 là 2, 2, −1, −1, −1, −1 và 2 là 0, 0, 1, 1, −1, −1)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: shape
+    label: {en: "Shape (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: overlap
+    label: {en: "Overlap, percent of the best", vi: "Độ xen phủ, phần trăm của giá trị tốt nhất"}
+    digits: 0
+say:
+  meet:
+    en: "Each ball stands before a lobe with its own sign. These two are partners."
+    vi: "Mỗi quả cầu nằm trước một thùy cùng dấu với nó. Hai đám mây này là một cặp."
+  twin:
+    en: "Both belong to the row E, but they are different members of the pair. The parts add up to zero."
+    vi: "Cả hai thuộc hàng E, nhưng là hai thành viên khác nhau của cặp. Các phần cộng lại bằng không."
+  zero:
+    en: "This orbital belongs to T₂g. Each ball meets as much plus as minus."
+    vi: "Orbital này thuộc T₂g. Mỗi quả cầu gặp phần dương và phần âm bằng nhau."
+checks:
+  - in: {pattern: 1, shape: 1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 1, shape: 2, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 1, shape: 3, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 1, shape: 4, turn: 0, tilt: 0}
+    out: {overlap: 0, say: twin}
+  - in: {pattern: 1, shape: 5, turn: 0, tilt: 0}
+    out: {overlap: 100, say: meet}
+  - in: {pattern: 2, shape: 1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 2, shape: 2, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 2, shape: 3, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 2, shape: 4, turn: 0, tilt: 0}
+    out: {overlap: 100, say: meet}
+  - in: {pattern: 2, shape: 5, turn: 0, tilt: 0}
+    out: {overlap: 0, say: twin}

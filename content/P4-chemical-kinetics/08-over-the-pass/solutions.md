@@ -114,7 +114,7 @@ At 25 °C, $RTc^\circ/p^\circ = 24.8$, and $RT\ln 24.8 = 8.0$ kJ/mol. So the cha
 
 ::: solution exr:pas-how-sure
 *(a)* The values of $1/T$ are 0.0034483, 0.0033333 and 0.0032258. Their mean is 0.0033358 and $S = 2.48\times10^{-8}$. With $s = 0.05$, the error of the entropy is
-$$ R\,s\,\sqrt{\frac{1}{3} + \frac{0.0033358^2}{2.48\times10^{-8}}} = 8.3145 \times 0.05 \times 21.2 = \qty{8.8}{J/(K.mol)}. $$
+$$ R\,s\,\sqrt{\frac{1}{3} + \frac{\qty{0.0033358}{}^2}{\qty{2.48e-8}{}}} = \qty{8.3145}{} \times \qty{0.05}{} \times \qty{21.2}{} = \qty{8.8}{J/(K.mol)}. $$
 
 *(b)* The value is −12 ± 9 J/(K mol), with one standard error. It could be −30, and it could be +5. The table does not say that the pass is tight. It does give a good $\Delta G^\ddagger$ at 300 K, to 0.07 kJ/mol.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a2-10-vanillin-map from figs/A2/a2-10-vanillin-map.py, function vanillin; fig:crs-vanillin -->
-<metadata id="m3-figure">{"name": "a2-10-vanillin-map", "source": "figs/A2/a2-10-vanillin-map.py", "function": "vanillin", "labels": ["fig:crs-vanillin"], "sha256": "1967e6c45a8fab995bbc4eca1af55208b7bc9fef1cf84d6cf829673794705ca9", "kind": "spectrum", "sidecar": "2e0fa58117fd4e62c0f1fa26c77a089fc38b721c69ec379b205045a20a8d8c82", "alt": "The measured HMBC map of vanillin in three pieces across, around 9.77, from 7.7 to 6.7 and around 3.84 ppm, and three pieces down. The spots of the protons a to e stand in the rows of the carbon lines A to H as the table lists them. The tallest one is e with C."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-vanillin-map", "source": "figs/A2/a2-10-vanillin-map.py", "function": "vanillin", "labels": ["fig:crs-vanillin"], "sha256": "05d7398e7b014b9d2016f925812dbfd4691d91217575c647b8edf42a0a51e50e", "kind": "spectrum", "sidecar": "2e0fa58117fd4e62c0f1fa26c77a089fc38b721c69ec379b205045a20a8d8c82", "alt": "The measured HMBC map of vanillin in three pieces across, around 9.77, from 7.7 to 6.7 and around 3.84 ppm, and three pieces down. The spots of the protons a to e stand in the rows of the carbon lines A to H as the table lists them. The tallest one is e with C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,43 @@
+# P6, chapter 13. Ten links of a chain, loose and wound. The wound thread is the α helix of B1, chapter 4: 3.6 links in a turn, 1.5 Å up and
+# 100 degrees round for each link, balls 2.3 Å from the axis, right-handed. The loose thread is one of many forms, with the same 3.8 Å between
+# neighbours. The still picture is figs/P6/p6-13-helix-and-thread.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: loose
+    label: {en: "First to last link, loose", vi: "Từ mắt đầu đến mắt cuối, khi lỏng"}
+    unit: "Å"
+    digits: 1
+  - key: wound
+    label: {en: "First to last link, wound", vi: "Từ mắt đầu đến mắt cuối, khi xoắn"}
+    unit: "Å"
+    digits: 1
+say:
+  side:
+    en: "Right the ten links are wound. A dashed line is a hydrogen bond, from a link to the fourth one after it."
+    vi: "Bên phải, mười mắt đã xoắn lại. Đường gạch là một liên kết hydrogen, từ một mắt đến mắt thứ tư kế sau."
+  along:
+    en: "You look along the axis of the helix. The links go round in a circle, and after 3.6 links one turn is complete."
+    vi: "Bạn đang nhìn dọc theo trục của xoắn. Các mắt đi vòng theo một đường tròn, cứ 3,6 mắt là hết một vòng."
+# By another way: the two distances from the places, computed in Python.
+checks:
+  - in: {turn: 20, tilt: 10}
+    out: {loose: 17.41177762, wound: 14.26218777, say: side}
+  - in: {turn: -90, tilt: 90}
+    out: {loose: 17.41177762, wound: 14.26218777, say: along}
+  - in: {turn: 90, tilt: -90}
+    out: {loose: 17.41177762, wound: 14.26218777, say: along}
+  - in: {turn: 0, tilt: 60}
+    out: {loose: 17.41177762, wound: 14.26218777, say: side}

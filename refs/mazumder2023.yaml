@@ -1,0 +1,12 @@
+key: mazumder2023
+type: article
+authors: ["Sharmi Mazumder", "Ning Zhang"]
+title: "Cellulose-Hemicellulose-Lignin Interaction in the Secondary Cell Wall of Coconut Endocarp"
+journal: "Biomimetics"
+volume: "8"
+year: 2023
+pages: "188"
+doi: 10.3390/biomimetics8020188
+note: "Open, CC BY. Read only for the length of the cell of a cellulose crystal along the chain, 10.38 angstrom for two units."
+uses:
+  B1/10: "The length of two units in the band."

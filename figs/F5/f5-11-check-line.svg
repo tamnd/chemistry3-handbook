@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.94pt" height="122.47pt" viewBox="0 0 370.94 122.47">
 <!-- figure f5-11-check-line from figs/F5/f5-11-reading.py, function check; fig:gph-check-line -->
-<metadata id="m3-figure">{"name": "f5-11-check-line", "source": "figs/F5/f5-11-reading.py", "function": "check", "labels": ["fig:gph-check-line"], "sha256": "03eb6462a596ccdc4c583391f26be93bed7c1167a1227883d7474f01c246a316", "kind": "drawing", "alt": "Four line drawings, each a ring with one methyl group and one OH group. A: five corners, the two groups at corners side by side. B: six corners, one corner between the groups. C: five corners, one corner between the groups. D: four corners, the groups at corners across from each other."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-check-line", "source": "figs/F5/f5-11-reading.py", "function": "check", "labels": ["fig:gph-check-line"], "sha256": "8b34dec566d0753625e43b93951bb7f455b6eff5b485195e7e851b71f823d848", "kind": "drawing", "alt": "Four line drawings, each a ring with one methyl group and one OH group. A: five corners, the two groups at corners side by side. B: six corners, one corner between the groups. C: five corners, one corner between the groups. D: four corners, the groups at corners across from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

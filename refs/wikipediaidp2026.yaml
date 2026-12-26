@@ -1,0 +1,11 @@
+key: wikipediaidp2026
+type: web
+title: "Intrinsically disordered proteins"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Intrinsically_disordered_proteins
+accessed: 2026-12-24
+open: true
+note: "Read for the share of loose parts in the proteins of living things."
+uses:
+  B1/05: "The share of residues in our cells without a fixed shape."

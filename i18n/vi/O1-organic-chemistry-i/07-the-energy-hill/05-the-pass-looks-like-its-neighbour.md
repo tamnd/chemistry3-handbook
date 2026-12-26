@@ -43,7 +43,7 @@ Khi $\Delta = 0$, đèo nằm ở giữa và có chiều cao $E_0$. Vì thế ta
 :::
 
 ::: lean der:hil-early-or-late
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-place-of-the-pass và @eq:hil-height-of-the-pass, và rằng hai đường cong chỉ cắt nhau ở một chỗ. Nó cũng đã kiểm tra rằng đèo nằm muộn đúng khi đường đi lên dốc, và nằm trước điểm cuối đúng khi $\Delta$ nhỏ hơn $4E_0$. Hai parabol giống nhau là mô hình. Không chứng minh nào nói được một phân tử thật theo mô hình ấy sát đến đâu.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:hil-place-of-the-pass và @eq:hil-height-of-the-pass, và kiểm tra rằng hai đường cong chỉ cắt nhau ở một chỗ. Nó cũng kiểm tra rằng đèo nằm muộn đúng khi lối đi lên dốc, và nằm trước điểm cuối đúng khi $\Delta$ nhỏ hơn $4E_0$. Hai parabol giống nhau là mô hình. Không chứng minh nào nói được một phân tử thật theo mô hình ấy đến đâu.
 :::
 
 Rudolph Marcus dùng phép tính này cho những electron nhảy từ chỗ này sang chỗ khác, và về sau cho những proton và nguyên tử đổi bạn [@marcus1968]. Đó là mô hình của hai parabol, còn phân tử thật thì không làm bằng parabol. Nhưng nó nói ba điều đúng rộng hơn thế.

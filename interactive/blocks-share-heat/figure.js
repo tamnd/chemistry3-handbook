@@ -52,7 +52,7 @@ chbFigure("blocks-share-heat", (function () {
       out.push('<polyline fill="none" stroke-width="2.2" ' + ink("stroke", WARM) + ' points="' + up.join(" ") + '"/>');
       out.push('<polyline fill="none" stroke-width="2.2" stroke-dasharray="5 3" ' + ink("stroke", COLD) + ' points="' + down.join(" ") + '"/>');
       out.push('<circle class="dot-a" r="4.5" cx="' + t.f2(X(v.time)) + '" cy="' + t.f2(Y(m.a)) + '"/>');
-      out.push('<circle class="dot-b" r="4.5" cx="' + t.f2(X(v.time)) + '" cy="' + t.f2(Y(m.b)) + '"/>');
+      out.push('<circle class="dot" r="4.5" cx="' + t.f2(X(v.time)) + '" cy="' + t.f2(Y(m.b)) + '"/>');
       return out.join("");
     }
   };

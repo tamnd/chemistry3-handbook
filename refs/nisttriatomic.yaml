@@ -1,0 +1,11 @@
+key: nisttriatomic
+type: web
+title: "Microwave Spectral Tables, triatomic molecules: carbonyl sulfide, OCS"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/MolSpec/Triatomic/Html/Tables/OCS.html
+accessed: 2026-12-25
+open: true
+note: "The rotational constants of the isotopes of carbonyl sulfide with their uncertainties, and the dipole of the lowest state. The year is the year of reading."
+uses:
+  P5/03: "The constants of five isotopes, for the two lengths of the bonds, and the dipole for the line in a field."

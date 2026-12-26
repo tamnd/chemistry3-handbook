@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure f5-12-outlier-in-a-list from figs/F5/f5-12-two.py, function outlier; fig:dbs-outlier -->
-<metadata id="m3-figure">{"name": "f5-12-outlier-in-a-list", "source": "figs/F5/f5-12-two.py", "function": "outlier", "labels": ["fig:dbs-outlier"], "sha256": "e05f4ef9cf2f527218b597d30024f070fcc55414dc58e1b411e5d1620bdfa7ef", "kind": "graph", "alt": "The boiling points of twelve straight alkanes against the number of carbon atoms, from 111 kelvin for methane to 489 for dodecane. They lie on a curve that bends to the right. The value for nonane, an open ring at 432.8 kelvin, lies 9 kelvin above the true one. A small picture at the right has the steps from one to the next: 34.1 up to nonane and 14.4 after it, and its neighbours lie between 21 and 31."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-outlier-in-a-list", "source": "figs/F5/f5-12-two.py", "function": "outlier", "labels": ["fig:dbs-outlier"], "sha256": "9063b6c44c5181bc5cc6c036102dbdf55db429b485e0d0d5c5e4c8e95800b757", "kind": "graph", "alt": "The boiling points of twelve straight alkanes against the number of carbon atoms, from 111 kelvin for methane to 489 for dodecane. They lie on a curve that bends to the right. The value for nonane, an open ring at 432.8 kelvin, lies 9 kelvin above the true one. A small picture at the right has the steps from one to the next: 34.1 up to nonane and 14.4 after it, and its neighbours lie between 21 and 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

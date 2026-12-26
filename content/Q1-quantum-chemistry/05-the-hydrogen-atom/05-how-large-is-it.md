@@ -34,7 +34,7 @@ Whenever you meet a curve with a hill and the word "orbital" beside it, look at 
 Now back to your guess. We need the area under $4x^2\mathrm{e}^{-2x}$ from 0 to 1, with $x = r/a_0$. P1 gave the area without a reason (@eq:orb-inside). Here is the check. Take the function $-\mathrm{e}^{-2x}(1 + 2x + 2x^2)$. Its slope is
 $$ 2\,\mathrm{e}^{-2x}(1 + 2x + 2x^2) - \mathrm{e}^{-2x}(2 + 4x) = 4x^2\,\mathrm{e}^{-2x}, $$
 and that is what we want. So the area is the difference of its values at the two ends:
-$$ 1 - \mathrm{e}^{-2}(1 + 2 + 2) = 1 - 5\,\mathrm{e}^{-2} = 0.323 . $$
+$$ 1 - \mathrm{e}^{-2}(1 + 2 + 2) = 1 - 5\,\mathrm{e}^{-2} = \qty{0.323}{} . $$
 The electron is inside the ball of Bohr in 32 of 100 cases, and *outside* in 68.
 :::
 

@@ -8,3 +8,5 @@ url: https://book.bionumbers.org/what-is-the-electric-potential-difference-acros
 accessed: 2026-12-23
 open: true
 note: "The voltage across the wall of nerve cells, -40 to -80 mV, and of muscle, -90 mV. Draft of the printed book."
+uses:
+  B1/11: "The measured voltages of a muscle cell and of a nerve cell."

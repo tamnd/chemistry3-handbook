@@ -1,0 +1,47 @@
+title: Những gì đối xứng cấm ngay lập tức
+budget: 40
+concepts: [piezoelectricity]
+figures:
+  - f7-03-opening-click-of-a-lighter
+  - f7-03-three-views-quartz
+  - f7-03-arrow-under-one-move
+  - f7-03-the-arrow-must-stay
+  - f7-03-arrow-in-a-mirror
+  - f7-03-groups-with-an-arrow
+  - f7-03-chloromethanes-with-arrows
+  - f7-03-check-dipole-or-not
+  - f7-03-glove-and-sock
+  - f7-03-mirror-picture-tries-to-fit
+  - f7-03-improper-means-own-picture
+  - f7-03-penta-2-3-diene-pair
+  - f7-03-peroxide-that-wobbles
+  - f7-03-check-ten-hands
+  - f7-03-four-flaps-model
+  - f7-03-s4-covers-itself
+  - f7-03-test-by-mirror-fails
+  - f7-03-check-s4-or-not
+  - f7-03-squares-of-charge-pushed
+  - f7-03-triangles-of-charge-pushed
+  - f7-03-salt-with-a-centre
+  - f7-03-quartz-without-a-centre
+  - f7-03-thirty-two-boxes
+  - f7-03-voltage-needs-no-centre
+  - f7-03-check-will-it-click
+  - f7-03-watch-with-a-fork
+  - f7-03-allowed-but-small
+  - f7-03-allowed-forbidden-table
+  - f7-03-error-no-mirror-is-chiral
+  - f7-03-error-bond-dipoles-so-dipole
+  - f7-03-lab-paper-s4-sheet
+  - f7-03-lab-mirror-by-the-model
+  - f7-03-problem-sweet-crystals
+  - f7-03-problem-rings-from-the-top
+  - f7-03-problem-flat-patterns
+  - f7-03-summary-two-questions
+sims: []
+data: [F7/crystal-classes]
+sources: [jaenicke2020, durmaz2018, herberth2021, mohtashim2026, mccasland1955, mccasland1956, nelson1967, aktas2021, ward1992, cod9013321, cod2300557, handbookhalite, handbookquartz, handbookcalcite, handbookelbaite, handbookfluorite, handbooksphalerite, handbookzincite, handbookepsomite, wikipediaquartzclock2026, poisoncontrolfirstaid2026]
+source: content/F7-symmetry-and-group-theory-in-chemistry/03-what-symmetry-forbids-at-once/chapter.yaml
+source_hash: 0c5e0816
+translator: agent:vi-2026-12
+reviewed_by: ""

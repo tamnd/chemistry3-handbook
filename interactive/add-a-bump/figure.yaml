@@ -2,7 +2,7 @@
 # The still picture is figs/Q1/q1-09-add-a-bump.py.
 inputs:
   - key: h
-    label: {en: "Height of the bump, <var>h</var>, in eV", vi: "Chiều cao của gờ, <var>h</var>, theo eV"}
+    label: {en: "Height of the bump, <var>h</var>, in eV", vi: "Độ cao của cái bướu, <var>h</var>, tính bằng eV"}
     min: -1
     max: 2
     step: 0.05
@@ -13,11 +13,11 @@ readout:
     unit: "eV"
     digits: 3
   - key: right
-    label: {en: "Right answer", vi: "Đáp số đúng"}
+    label: {en: "Right answer", vi: "Đáp án đúng"}
     unit: "eV"
     digits: 3
   - key: miss
-    label: {en: "Right answer minus first order", vi: "Đáp số đúng trừ bậc một"}
+    label: {en: "Right answer minus first order", vi: "Đáp án đúng trừ bậc một"}
     unit: "meV"
     digits: 1
 say:
@@ -26,10 +26,10 @@ say:
     vi: "Sàn phẳng. Không có gì để tính."
   bump:
     en: "The cloud leaves the bump a little. So the level rises less than the first order says."
-    vi: "Đám mây tránh gờ một chút. Vì vậy mức năng lượng tăng ít hơn bậc một nói."
+    vi: "Đám mây rời cái bướu một chút. Vì thế mức tăng ít hơn bậc một nói."
   hole:
     en: "The cloud slides into the hole a little. So the level falls more than the first order says."
-    vi: "Đám mây trượt vào hố một chút. Vì vậy mức năng lượng giảm nhiều hơn bậc một nói."
+    vi: "Đám mây trượt vào cái hố một chút. Vì thế mức giảm nhiều hơn bậc một nói."
 # The first order is h times 0.1 + sin(0.1 pi)/pi = 0.198363. The right answers are from another way of computing: the matrix of the box
 # with 400 of its functions, in figs/Q1/q1-09-add-a-bump.py with 160.
 checks:

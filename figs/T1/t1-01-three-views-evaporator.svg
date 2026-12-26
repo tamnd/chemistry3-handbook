@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure t1-01-three-views-evaporator from figs/T1/t1-01-three-views-evaporator.py, function way; fig:pla-three-views-evaporator -->
-<metadata id="m3-figure">{"name": "t1-01-three-views-evaporator", "source": "figs/T1/t1-01-three-views-evaporator.py", "function": "way", "labels": ["fig:pla-three-views-evaporator"], "sha256": "674bb281981928609129de96e1ce0878b8712c97bdf9d60d501f71e1c61a0d95", "kind": "three-views", "alt": "Three views of an evaporator. What you see: a tall closed vessel with juice that boils in it, heated from below, with a pipe for steam at the top. The box: juice goes in, steam and syrup come out, and heat comes in. The table: sugar 150.0, 0 and 150.0 kg, water 850.0, 769.2 and 80.8 kg."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-three-views-evaporator", "source": "figs/T1/t1-01-three-views-evaporator.py", "function": "way", "labels": ["fig:pla-three-views-evaporator"], "sha256": "0d4bdbd8e6d7910f95b0d2432876928a39e9f4a62971f94c86f39708eed136fa", "kind": "three-views", "alt": "Three views of an evaporator. What you see: a tall closed vessel with juice that boils in it, heated from below, with a pipe for steam at the top. The box: juice goes in, steam and syrup come out, and heat comes in. The table: sugar 150.0, 0 and 150.0 kg, water 850.0, 769.2 and 80.8 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -235,11 +235,11 @@
 <use xlink:href="#glyph-0-20" x="138.057" y="106.44"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="128.61" y="90.393"/>
-<use xlink:href="#glyph-0-6" x="131.038" y="90.393"/>
-<use xlink:href="#glyph-0-14" x="135.779" y="90.393"/>
-<use xlink:href="#glyph-0-22" x="138.198" y="90.393"/>
-<use xlink:href="#glyph-0-8" x="142.019" y="90.393"/>
+<use xlink:href="#glyph-0-21" x="124.376" y="90.393"/>
+<use xlink:href="#glyph-0-6" x="126.804" y="90.393"/>
+<use xlink:href="#glyph-0-14" x="131.545" y="90.393"/>
+<use xlink:href="#glyph-0-22" x="133.964" y="90.393"/>
+<use xlink:href="#glyph-0-8" x="137.785" y="90.393"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="176.16" y="67.64"/>

@@ -3,20 +3,20 @@
 # figs/F6/f6-09-volume-of-the-gap.py.
 inputs:
   - key: in
-    label: {en: "Weight of indium", vi: "Khối lượng của indi"}
+    label: {en: "Weight of indium", vi: "Trọng lượng của indium"}
     min: 70
     max: 120
     step: 0.2
     start: 75.6
   - key: as
-    label: {en: "Volume of arsenic in cm³", vi: "Thể tích của arsenic theo cm³"}
+    label: {en: "Volume of arsenic in cm³", vi: "Thể tích của arsenic, cm³"}
     min: 12
     max: 19
     step: 0.1
     start: 13.3
 readout:
   - key: wcol
-    label: {en: "Weight from the column", vi: "Khối lượng theo cột"}
+    label: {en: "Weight from the column", vi: "Trọng lượng theo cột"}
     digits: 1
   - key: col
     label: {en: "Density from the column", vi: "Khối lượng riêng theo cột"}
@@ -27,26 +27,26 @@ readout:
     unit: "g/cm³"
     digits: 2
   - key: both
-    label: {en: "Density from both", vi: "Khối lượng riêng theo cả hai"}
+    label: {en: "Density from both", vi: "Khối lượng riêng theo cả hai đường"}
     unit: "g/cm³"
     digits: 2
   - key: band
-    label: {en: "Width of the band", vi: "Độ rộng của dải"}
+    label: {en: "Width of the band", vi: "Bề rộng của dải số"}
     unit: "g/cm³"
     digits: 2
 say:
   shout:
     en: "The column gives a weight below zinc, 65.2, but the gap comes after zinc. One card is wrong. The two volumes may still meet nearly, and that proves nothing."
-    vi: "Cột cho một khối lượng nhỏ hơn kẽm, 65,2, nhưng chỗ trống lại đứng sau kẽm. Có một lá bài sai. Hai thể tích vẫn có thể gần bằng nhau, và điều đó không chứng minh gì."
+    vi: "Cột cho một trọng lượng nhỏ hơn của kẽm, 65,2, nhưng chỗ trống lại đứng sau kẽm. Có một lá bài sai. Hai thể tích vẫn có thể gần gặp nhau, và điều đó không chứng minh gì."
   antimony:
     en: "About 18 is the volume of antimony, one place below arsenic. The row gives a lower density now."
-    vi: "Khoảng 18 là thể tích của antimon, ở dưới arsenic một ô. Bây giờ hàng cho khối lượng riêng nhỏ hơn."
+    vi: "Khoảng 18 là thể tích của antimony, ở dưới arsenic một chỗ. Bây giờ hàng cho khối lượng riêng nhỏ hơn."
   mended:
     en: "Indium is mended. Both together give nearly 5.9, and the two ways differ by about one gram in a cubic centimetre."
-    vi: "Indi đã được sửa. Cả hai cùng nhau cho gần 5,9, và hai cách lệch nhau khoảng một gam trên một centimet khối."
+    vi: "Indium đã được sửa. Cả hai cùng nhau cho gần 5,9, và hai đường lệch nhau khoảng một gam trong một xentimét khối."
   other:
     en: "Move the two sliders and watch the band. Which number moves the forecast more?"
-    vi: "Hãy kéo hai thanh trượt và nhìn dải. Con số nào làm dự báo thay đổi nhiều hơn?"
+    vi: "Hãy kéo hai thanh trượt và nhìn dải số. Con số nào làm lời dự báo dời đi nhiều hơn?"
 # From a program in Python with fractions.
 checks:
   - in: {in: 75.6, as: 13.3}

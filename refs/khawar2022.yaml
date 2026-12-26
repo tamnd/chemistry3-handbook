@@ -1,0 +1,17 @@
+key: khawar2022
+type: article
+authors:
+  - "Muhammad Irfan Khawar"
+  - "Azhar Mahmood"
+  - "Deedar Nabi"
+title: "Exploring the role of octanol-water partition coefficient and Henry's law constant in predicting the lipid-water partition coefficients of organic chemicals"
+journal: "Scientific Reports"
+volume: "12"
+number: "1"
+year: 2022
+pages: "14936"
+doi: "10.1038/s41598-022-19452-6"
+open: true
+note: "The abstract and the introduction were read. Licence CC BY 4.0."
+uses:
+  E2/02: "Real fats and octanol for 305 substances: a formula from octanol only misses the measured value for fat by a factor of about four, as the usual error."

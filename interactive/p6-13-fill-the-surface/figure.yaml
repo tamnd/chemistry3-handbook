@@ -1,0 +1,53 @@
+# P6, chapter 13. A ring of four places that fill from a gas. Full neighbours get a bonus b. The share of the rings with 0 to 4 full places follows
+# from the weights 1, 4x, (4b + 2)x^2, 4b^2x^3 and b^4x^4. The still picture is figs/P6/p6-13-fill-the-surface.py.
+inputs:
+  - key: power
+    label: {en: "Pressure, power of ten", vi: "Áp suất, số mũ của mười"}
+    min: -2
+    max: 2
+    step: 0.1
+    start: 0
+  - key: bonus
+    label: {en: "Bonus b", vi: "Phần thưởng b"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: press
+    label: {en: "Pressure, as a multiple of the one that fills half", vi: "Áp suất, so với áp suất làm đầy một nửa"}
+    unit: ""
+    digits: 2
+  - key: share
+    label: {en: "Full places", vi: "Số chỗ đầy"}
+    unit: "%"
+    digits: 0
+  - key: half
+    label: {en: "Rings with two full places", vi: "Số vòng có hai chỗ đầy"}
+    unit: "%"
+    digits: 0
+say:
+  low:
+    en: "Less than half of the places are full."
+    vi: "Chưa đến một nửa số chỗ đã đầy."
+  half:
+    en: "Half of the places are full, on the mean."
+    vi: "Tính trung bình, một nửa số chỗ đã đầy."
+  high:
+    en: "More than half of the places are full."
+    vi: "Hơn một nửa số chỗ đã đầy."
+  ends:
+    en: "Near half filling with a large bonus: many rings are empty or full, and few are in between."
+    vi: "Gần mức đầy một nửa mà phần thưởng lớn: nhiều vòng trống hẳn hoặc đầy hẳn, ít vòng ở giữa."
+# By another way: Python computed the five weights and their sums.
+checks:
+  - in: {power: 0, bonus: 1}
+    out: {press: 1, share: 50, half: 37.5, say: half}
+  - in: {power: 0, bonus: 9}
+    out: {press: 1, share: 50, half: 13.97058824, say: ends}
+  - in: {power: 0.3, bonus: 3}
+    out: {press: 1.995262315, share: 75.91990909, half: 17.06323707, say: high}
+  - in: {power: -2, bonus: 1}
+    out: {press: 0.01, share: 0.9900990099, half: 0.05765882067, say: low}
+  - in: {power: 2, bonus: 9}
+    out: {press: 100, share: 99.88701638, half: 0.004670379556, say: high}

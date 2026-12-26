@@ -1,0 +1,15 @@
+key: masten2016
+type: article
+authors: [Susan J. Masten, Simon H. Davies, Shawn P. McElmurry]
+title: "Flint water crisis: What happened and why?"
+journal: "Journal of the American Water Works Association"
+volume: 108
+number: 12
+year: 2016
+pages: "22-34"
+doi: 10.5942/jawwa.2016.108.0195
+accessed: 2026-12-24
+open: true
+note: "Read in parts, in PubMed Central."
+uses:
+  E2/10: "What changed in the water of Flint, when, and what the measurements of the lead said."

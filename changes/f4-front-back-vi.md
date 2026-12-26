@@ -1,2 +1,0 @@
-- Added: the front pages and the back pages of F4, "The Language of Chemistry", in Vietnamese, with the Vietnamese title of the volume and the labels of six figures.
-- Fixed: about twenty clumsy phrases in the Vietnamese text of Chapters 1 to 4, 6, 7 and 9 to 12 of F4.

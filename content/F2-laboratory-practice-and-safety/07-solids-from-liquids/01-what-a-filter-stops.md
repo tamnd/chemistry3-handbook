@@ -77,7 +77,7 @@ The bowl had 20 g of sand and 10 g of salt, and you dissolved the salt in 50 g o
 One sixth of the solution is salt, so $\qty{8}{g}/6 = \qty{1.33}{g}$ of salt stay in the sand. That is 13 percent of all the salt.
 
 The rinse mixes with the 8 g, and again 8 g stay. The share that stays is
-$$ \frac{\qty{8}{g}}{\qty{8}{g} + \qty{15}{g}} = 0.348. $$
+$$ \frac{\qty{8}{g}}{\qty{8}{g} + \qty{15}{g}} = \qty{0.348}{}. $$
 After one rinse there are $\qty{1.33}{g} \times 0.348 = \qty{0.46}{g}$ of salt in the sand, after two 0.16 g, and after three 0.06 g.
 :::
 

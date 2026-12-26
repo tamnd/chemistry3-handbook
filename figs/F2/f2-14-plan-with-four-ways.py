@@ -54,6 +54,6 @@ def plan(c):
         c.text(p(u, v), r"\strut \textbf{" + str(COUNT[name]) + "} steps", gap=0, color=WAY)
     c.text(p(8.25, 0.38), r"\strut door", gap=0, color=GOOD, pos="right")
     c.text(p(1.32, 4.72), r"\strut second", pos="right", gap=0, color=GOOD, size="footnotesize")
-    c.text(p(1.32, 4.46), r"\strut door", pos="right", gap=0, color=GOOD, size="footnotesize")
+    c.text(p(1.32, 4.46), r"\strut door{}", pos="right", gap=0, color=GOOD, size="footnotesize")
     c.text(p(8.62, 2.25), r"\strut phone", pos="center", gap=0, color=HOT)
     c.text(p(7.28, 4.7), r"\strut tap", pos="right", gap=0, color=WATER)

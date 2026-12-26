@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Take a model into your hand where you can. If you have none, draw the view along the main axis, as in @fig:knd-look-along. If nothing else is said, "moves" means all of them, with $E$. Give the number of moves with each name, because it catches most slips.
+Take a model into your hand where you can. A home-made model gets a ball of clay on each toothpick end. If you have none, draw the view along the main axis, as in @fig:knd-look-along. If nothing else is said, "moves" means all of them, with $E$. Give the number of moves with each name, because it catches most slips.
 
 ## First steps
 

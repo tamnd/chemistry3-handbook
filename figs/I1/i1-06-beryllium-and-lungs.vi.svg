@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure i1-06-beryllium-and-lungs from figs/I1/i1-06-beryllium.py, function dust; fig:ear-dust -->
-<metadata id="m3-figure">{"name": "i1-06-beryllium-and-lungs", "source": "figs/I1/i1-06-beryllium.py", "function": "dust", "labels": ["fig:ear-dust"], "sha256": "14a73fe158718d663f69742b9f19ac639b564de20c87fbf26b8eb2bf3b0321e1", "kind": "story", "sidecar": "bb3379eff226ecbe1083e4c07caf124bd9a1cabdd37036734402145c2613f27d", "alt": "Four cards on a line of time. 1930s, Germany and Russia: workers who refine beryllium fall ill. By 1946, United States: a cluster among makers of fluorescent lamps. 1949: the lamp makers stop using it. About 1950: limits for the air at work."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-beryllium-and-lungs", "source": "figs/I1/i1-06-beryllium.py", "function": "dust", "labels": ["fig:ear-dust"], "sha256": "14a73fe158718d663f69742b9f19ac639b564de20c87fbf26b8eb2bf3b0321e1", "kind": "story", "sidecar": "7e627489c03af660fb4d893fc8e3b256e2e0d39054d058eed1d503b847c5609d", "alt": "Four cards on a line of time. 1930s, Germany and Russia: workers who refine beryllium fall ill. By 1946, United States: a cluster among makers of fluorescent lamps. 1949: the lamp makers stop using it. About 1950: limits for the air at work."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

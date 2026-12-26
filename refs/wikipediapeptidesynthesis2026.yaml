@@ -1,0 +1,11 @@
+key: wikipediapeptidesynthesis2026
+type: web
+title: "Peptide synthesis"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Peptide_synthesis
+accessed: 2026-12-24
+open: true
+note: "Synthesis starts at the C end, and the ribosome goes the other way. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "The two directions of growth."

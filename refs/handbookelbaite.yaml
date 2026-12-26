@@ -1,0 +1,11 @@
+key: handbookelbaite
+type: web
+title: "Elbaite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/elbaite.pdf
+accessed: 2026-12-24
+open: true
+note: "A tourmaline. The point group is 3m, and the page says that the crystal is pyroelectric and piezoelectric."
+uses:
+  F7/03: "The crystal class of a tourmaline and its two effects."

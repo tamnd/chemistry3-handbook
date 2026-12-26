@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.79pt" height="165.67pt" viewBox="0 0 348.79 165.67">
 <!-- figure i1-11-charge-spreads from figs/I1/i1-11-four-acids.py, function charge_spreads; fig:hal-charge-spreads -->
-<metadata id="m3-figure">{"name": "i1-11-charge-spreads", "source": "figs/I1/i1-11-four-acids.py", "function": "charge_spreads", "labels": ["fig:hal-charge-spreads"], "sha256": "19abda109c62a002a42bba1d86ca47f0b56857f14c396cc827b62567e1f6cd27", "kind": "structure", "alt": "Four ions of chlorine with one, two, three and four oxygen atoms. The red shading of each oxygen shows its share of one negative charge: all of it, a half, a third and a quarter."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-charge-spreads", "source": "figs/I1/i1-11-four-acids.py", "function": "charge_spreads", "labels": ["fig:hal-charge-spreads"], "sha256": "c8d68c6f5025cfe7f116e9b8589ab6df9c13af27466cb3ff044dedc86890892f", "kind": "structure", "alt": "Four ions of chlorine with one, two, three and four oxygen atoms. The red shading of each oxygen shows its share of one negative charge: all of it, a half, a third and a quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

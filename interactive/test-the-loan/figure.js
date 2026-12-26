@@ -23,7 +23,7 @@ chbFigure("test-the-loan", (function () {
       }
       out.push(word(8, 12, "kJ/mol", "start", "num"));
       out.push('<line x1="' + X0 + '" y1="' + Y(0).toFixed(1) + '" x2="' + (W - 12) + '" y2="' + Y(0).toFixed(1) + '" style="stroke:var(--ink, #1a1a1a);stroke-width:2"/>');
-      out.push(word(W - 14, Y(0) - 6, t.lang === "vi" ? "đơn chất" : "elements", "end"));
+      out.push(word(W - 14, Y(0) - 6, t.lang === "vi" ? "các nguyên tố" : "elements", "end"));
       out.push('<line x1="300" y1="' + low.toFixed(1) + '" x2="' + (W - 12) + '" y2="' + low.toFixed(1) + '" style="stroke-width:2.4;stroke-dasharray:6 3;' + ink("stroke", MARK) + '"/>');
       out.push(word(W - 14, low + 15, f[4], "end"));
       out.push('<line x1="' + x + '" y1="' + Y(0).toFixed(1) + '" x2="' + x + '" y2="' + y.toFixed(1) + '" style="stroke-width:7;stroke-opacity:0.45;' + ink("stroke", m.heat > 0 ? BAD : UP) + '"/>');

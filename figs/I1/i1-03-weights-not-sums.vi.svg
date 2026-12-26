@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure i1-03-weights-not-sums from figs/I1/i1-03-a-line-of-numbers.py, function weights_not_sums; fig:fro-weights -->
-<metadata id="m3-figure">{"name": "i1-03-weights-not-sums", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "weights_not_sums", "labels": ["fig:fro-weights"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "909ad028b19c47dbf4e89a8b8a3bb416d6ac34bcc61e4aeff657425b2ba118aa", "alt": "A beam with a scale from 1.1 to 1.7 volts. Two weights hang at 1.157 V, two at 1.673 V and one at 1.630 V. The beam rests on a wedge at 1.458 V and is level."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-weights-not-sums", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "weights_not_sums", "labels": ["fig:fro-weights"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "039f4565e933943b63ed63bb4be2be9dbc099980122d94c54696f1a93b17138a", "alt": "A beam with a scale from 1.1 to 1.7 volts. Two weights hang at 1.157 V, two at 1.673 V and one at 1.630 V. The beam rests on a wedge at 1.458 V and is level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

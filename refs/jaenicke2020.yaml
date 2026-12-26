@@ -1,0 +1,15 @@
+key: jaenicke2020
+type: article
+authors: [Olivia K. Jaenicke, Federico G. Hita Martínez, Jinyu Yang, Seong-kyun Im, David B. Go]
+title: "Hand-generated piezoelectric mechanical-to-electrical energy conversion plasma"
+journal: Applied Physics Letters
+volume: "117"
+issue: "9"
+pages: "093901"
+year: 2020
+doi: 10.1063/5.0018967
+url: https://par.nsf.gov/servlets/purl/10189803
+open: true
+note: "An igniter of a grill with a ceramic of lead zirconate titanate, worked by hand. About 5 kV, a force of 10 N over 12 mm, and of 62.4 mJ of work about 1.5 % came out in the discharge. We read the accepted manuscript."
+uses:
+  F7/03: "How a lighter for a stove works, and how much of the work of the thumb goes into the spark."

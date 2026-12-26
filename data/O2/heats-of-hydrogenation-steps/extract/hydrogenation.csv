@@ -1,0 +1,34 @@
+product,start,hydrogen,value_kJ_mol,error_kJ_mol,printed_first_kJ_mol,reference,comment
+Cycloheptane,Cycloheptene,1,-108.9,0.63,-111.0,"Conn, Kistiakowsky, et al., 1939","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -111.0 ± 0.08 kJ/mol; At 355 K"
+Cycloheptane,Cycloheptene,1,-110,0.4,,"Roth and Lennartz, 1980",liquid phase; solvent: Cyclohexane
+Cycloheptane,Cycloheptene,1,-108.2,0.4,,"Turner, Meador, et al., 1957",liquid phase; solvent: Acetic acid
+Cycloheptane,"1,3-Cycloheptadiene",2,-212.4,0.63,-214.5,"Conn, Kistiakowsky, et al., 1939","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -214.5 ± 0.2 kJ/mol; At 355 K"
+Cycloheptane,"1,3-Cycloheptadiene",2,-208.9,0.3,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid
+Cycloheptane,"1,3,5-Cycloheptatriene",3,-301.7,1.3,-304.8,"Conn, Kistiakowsky, et al., 1939","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -304.8 ± 0.04 kJ/mol; at 355 K"
+Cycloheptane,"1,3,5-Cycloheptatriene",3,-305,0.4,,"Roth, Klaerner, et al., 1983",liquid phase; solvent: Isooctane
+Cycloheptane,"1,3,5-Cycloheptatriene",3,-294.9,1.6,,"Turner, Meador, et al., 1957",liquid phase; solvent: Acetic acid
+Cyclohexane,Cyclohexene,1,-118.6,0.42,-119.6,"Kistiakowsky, Ruhoff, et al., 1936","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -119.6 ± 0.4 kJ/mol; At 355 K"
+Cyclohexane,Cyclohexene,1,-121.6,1.8,-122.6,"Lacher, McKinley, et al., 1949","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -122.6 ± 1.8 kJ/mol"
+Cyclohexane,Cyclohexene,1,-120,5.0,,"Lopes, Nunes, et al., 1975",liquid phase; solvent: Acetic acid
+Cyclohexane,Cyclohexene,1,-118.4,2.3,,"Molnar, Rachford, et al., 1984",liquid phase; solvent: Dioxane
+Cyclohexane,Cyclohexene,1,-116.7,1.0,,"Molnar, Rachford, et al., 1984",liquid phase; solvent: Hexane
+Cyclohexane,Cyclohexene,1,-113,3,,"Rogers and McLafferty, 1971",liquid phase; solvent: Acetic acid
+Cyclohexane,Cyclohexene,1,-119,0.8,,"Roth and Lennartz, 1980",liquid phase; solvent: Cyclohexane
+Cyclohexane,Cyclohexene,1,-113.4,0.3,,"Turner, Meador, et al., 1957",liquid phase; solvent: Acetic acid
+Cyclohexane,"1,3-Cyclohexadiene",2,-229.6,0.42,-231.7,"Kistiakowsky, Ruhoff, et al., 1936","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -231.7 ± 0.4 kJ/mol; At 355 °K"
+Cyclohexane,"1,3-Cyclohexadiene",2,-224.4,1.2,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid
+Cyclohexane,Benzene,3,-205.3,0.63,-208.4,"Kistiakowsky, Ruhoff, et al., 1936","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -208.4 ± 0.63 kJ/mol; At 355 °K"
+Cyclooctane,"Cyclooctene, (Z)-",1,-97.40,0.63,-98.4,"Conn, Kistiakowsky, et al., 1939","gas phase; Reanalyzed by Cox and Pilcher, 1970, Original value = -98.4 ± 0.2 kJ/mol; At 355 K"
+Cyclooctane,"Cyclooctene, (Z)-",1,-102,,,"Doering, Roth, et al., 1989",liquid phase
+Cyclooctane,"Cyclooctene, (Z)-",1,-96.40,0.71,,"Rogers, Von Voithenberg, et al., 1978",liquid phase; solvent: Hexane
+Cyclooctane,"Cyclooctene, (Z)-",1,-103,0.8,,"Roth and Lennartz, 1980",liquid phase; solvent: Cyclohexane
+Cyclooctane,"Cyclooctene, (Z)-",1,-96.1,0.4,,"Turner and Meador, 1957",liquid phase; solvent: Acetic acid
+Cyclooctane,"1,3-Cyclooctadiene, (Z,Z)-",2,-208,,,"Roth, Adamczak, et al., 1991",liquid phase
+Cyclooctane,"1,3-Cyclooctadiene, (Z,Z)-",2,-204.8,0.3,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid
+Cyclooctane,"1,5-Cyclooctadiene",2,-230,0.4,,"Roth, Adamczak, et al., 1991",liquid phase
+Cyclooctane,"1,5-Cyclooctadiene",2,-224.6,0.08,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid
+Cyclooctane,"1,3,5,7-Cyclooctatetraene",4,-409.9,0.2,,"Turner, Meador, et al., 1957",liquid phase; solvent: Acetic acid
+n-Hexane,"1,3,5-Hexatriene, (E)-",3,-335,3,,"Fang and Rogers, 1992",liquid phase; solvent: Cyclohexane
+n-Hexane,"1,3,5-Hexatriene, (E)-",3,-332.3,0.92,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid
+n-Hexane,"1,3,5-Hexatriene, (Z)-",3,-339,3,,"Fang and Rogers, 1992",liquid phase; solvent: Cyclohexane
+n-Hexane,"1,3,5-Hexatriene, (Z)-",3,-336.8,1.4,,"Turner, Mallon, et al., 1973",liquid phase; solvent: Glacial acetic acid

@@ -30,6 +30,14 @@ conventions:
   - "A2: under each spectrum stands measured, computed or invented for this page. A measured one has its record, its author, its licence and what we changed."
   - "A2: ppm is a millionth of a frequency or of a mass and never a concentration. A1 and E1 use ppm for a share of mass."
   - "A2: an upright D in a formula is heavy hydrogen, and the slanted D counts rings and double bonds."
+  - "A3: the analyte is blue, what disturbs is orange with hatching, and the blank is grey. Each has a second mark, so a figure can be read without colour (figs/A3/_a3.py)."
+  - "A3: each instrument has the same five boxes from left to right: source, sample, selector, detector, number. When the order differs, the figure shows the new order and the text says why."
+  - "A3: ± is one standard uncertainty. Three times the scatter is written out with the number of blanks."
+  - "A3: a case with invented numbers has the word \"model\" in the figure and in the first sentence. Real data have their source in the caption."
+  - "A3: \"not detected\" always has a partner: \"not detected, less than\" and the limit. A zero never stands for it."
+  - "A3: a share of a voltage or of a value in a picture is not a share of light. A value of a picture goes through the curve of Chapter 1 before anybody divides it by another."
+  - "A3: no page names a brand as better. A value that holds for one machine has its source and the model beside it."
+  - "A3: b_1 is the slope of a calibration line and the sensitivity. The slope of an electrode in volts is written out in words."
 
 symbols:
   # A1 Quantitative Analysis
@@ -357,4 +365,323 @@ symbols:
     meaning: "excess of one hand, in percent"
     concept: enantiomeric-excess
     volume: A2/12-two-hands
+    local: true
+  # A3 Instrumental Analysis
+  - latex: 'y'
+    macro: ""
+    meaning: "reading that an instrument gives; a number without a unit when it is a count or a value of a picture"
+    concept: signal
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: 'y_\mathrm{B}'
+    macro: ""
+    meaning: "reading of a blank"
+    concept: blank
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: '\bar y_\mathrm{B}'
+    macro: ""
+    meaning: "mean of the readings of many blanks"
+    concept: blank
+    volume: A3/03-the-smallest-amount
+    local: false
+  - latex: 's_\mathrm{B}'
+    macro: ""
+    meaning: "standard deviation of the readings of many blanks"
+    concept: standard-deviation
+    volume: A3/03-the-smallest-amount
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: "transmittance, the share of the light that comes through; in A3 Chapter 6 also a temperature, and the text says which"
+    concept: transmittance
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: "absorbance, minus the decadic logarithm of T"
+    concept: absorbance
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: "a count of photons or ions, or a plate number; one meaning on a page"
+    concept: plate-number
+    volume: A3/02-noise
+    local: false
+  - latex: 's'
+    macro: ""
+    meaning: "standard deviation of readings; in A1, Chapter 10, the letter is the share of stray light"
+    concept: standard-deviation
+    volume: A3/02-noise
+    local: false
+  - latex: 's_\mathrm{st}'
+    macro: ""
+    meaning: "share of stray light in the light that the detector sees"
+    concept: stray-light
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'S/N'
+    macro: ""
+    meaning: "signal-to-noise ratio, a pure number; one sign, and S and N do not stand for something else in it"
+    concept: signal-to-noise-ratio
+    volume: A3/02-noise
+    local: false
+  - latex: 'f'
+    macro: ""
+    meaning: "frequency, in Hz"
+    concept: ""
+    volume: A3/02-noise
+    local: false
+  - latex: '\Delta f'
+    macro: ""
+    meaning: "width of the band of frequencies that the electronics lets through, in Hz"
+    concept: noise
+    volume: A3/02-noise
+    local: false
+  - latex: 'y_\mathrm{C}'
+    macro: ""
+    meaning: "line above which a reading is called a signal, the critical level"
+    concept: detection-limit
+    volume: A3/03-the-smallest-amount
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: "wavelength, in nm"
+    concept: photon
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'd'
+    macro: ""
+    meaning: "distance of two slits of a grating, in nm"
+    concept: diffraction-grating
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'm'
+    macro: ""
+    meaning: "order of a grating, a whole number; a mass only inside m/z and in Chapter 10"
+    concept: diffraction-grating
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: "length of the box from the slit to the film, in mm; in Chapter 9 the length of a column"
+    concept: spectrometer
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'x'
+    macro: ""
+    meaning: "place on the scale of the box, in mm; a concentration on the axis of a calibration line"
+    concept: spectrometer
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: 'w_\mathrm{s}'
+    macro: ""
+    meaning: "width of a slit, in mm"
+    concept: slit
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: '\Delta\lambda'
+    macro: ""
+    meaning: "band of wavelengths that a slit lets through, in nm"
+    concept: spectral-bandwidth
+    volume: A3/04-build-a-spectrometer
+    local: false
+  - latex: '\Phi'
+    macro: ""
+    meaning: "quantum yield, photons given out for photons taken in, between 0 and 1"
+    concept: quantum-yield
+    volume: A3/05-molecules-that-absorb-and-glow
+    local: false
+  - latex: 'F'
+    macro: ""
+    meaning: "glow that a detector sees; in Chapter 11 the letter is the Faraday constant"
+    concept: fluorescence
+    volume: A3/05-molecules-that-absorb-and-glow
+    local: false
+  - latex: 'g'
+    macro: ""
+    meaning: "number of states of a level"
+    concept: energy-level
+    volume: A3/06-atoms-in-flames-and-plasmas
+    local: false
+  - latex: '\delta'
+    macro: ""
+    meaning: "difference of the ways of two beams, in cm; a chemical shift only in the section on magnets"
+    concept: interferometer
+    volume: A3/07-infrared-and-raman-instruments
+    local: false
+  - latex: 'R_\mathrm{f}'
+    macro: ""
+    meaning: "retention factor on paper, from 0 to 1"
+    concept: retention-factor
+    volume: A3/08-paper-and-thin-layers
+    local: false
+  - latex: 't_\mathrm{R}'
+    macro: ""
+    meaning: "retention time, in min"
+    concept: retention-time
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 't_0'
+    macro: ""
+    meaning: "time of a substance that does not wait in the column, in min"
+    concept: retention-time
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 'w'
+    macro: ""
+    meaning: "width of a peak at its foot, in min"
+    concept: retention-time
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 'w_{1/2}'
+    macro: ""
+    meaning: "width of a peak at half its height, in min"
+    concept: retention-time
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 'R_\mathrm{s}'
+    macro: ""
+    meaning: "resolution of two peaks, a pure number"
+    concept: peak-resolution
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 'H'
+    macro: ""
+    meaning: "height of one theoretical plate, in mm; the volume on separations has more on it"
+    concept: theoretical-plate
+    volume: A3/09-gas-and-liquid-chromatography
+    local: false
+  - latex: 'U'
+    macro: ""
+    meaning: "steady voltage between the rods of a quadrupole, in V"
+    concept: quadrupole
+    volume: A3/10-mass-spectrometers
+    local: false
+  - latex: 'V'
+    macro: ""
+    meaning: "height of the swinging voltage of a quadrupole, in V; in Chapter 12 a volume"
+    concept: quadrupole
+    volume: A3/10-mass-spectrometers
+    local: false
+  - latex: 'a'
+    macro: ""
+    meaning: "number of the steady voltage that decides if the path of an ion is stable"
+    concept: quadrupole
+    volume: A3/10-mass-spectrometers
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "number of the swinging voltage that decides if the path of an ion is stable"
+    concept: quadrupole
+    volume: A3/10-mass-spectrometers
+    local: true
+  - latex: 'E'
+    macro: ""
+    meaning: "voltage of a cell with an electrode, in V or mV"
+    concept: nernst-equation
+    volume: A3/11-electrodes-and-sensors
+    local: false
+  - latex: 'K_{ij}'
+    macro: ""
+    meaning: "how strongly an electrode for the ion i feels the ion j; small is good"
+    concept: selectivity-coefficient
+    volume: A3/11-electrodes-and-sensors
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: "distribution ratio, all forms of a substance together; in A2 the letter counts rings and double bonds"
+    concept: distribution-ratio
+    volume: A3/12-sample-preparation
+    local: false
+  - latex: 'R'
+    macro: ""
+    meaning: "recovery; in Chapter 11 the gas constant, and the text says which"
+    concept: recovery
+    volume: A3/12-sample-preparation
+    local: false
+  - latex: 'y_0'
+    macro: ""
+    meaning: "reading in the dark"
+    concept: signal
+    volume: A3/01-inside-the-box
+    local: false
+  - latex: 'q'
+    macro: ""
+    meaning: "yield of a detector, the share of the photons that it counts"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "photons in one second"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'i'
+    macro: ""
+    meaning: "electric current of a detector"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "number of bits of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'U'
+    macro: ""
+    meaning: "range of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: '\Delta U'
+    macro: ""
+    meaning: "step of a converter"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'V'
+    macro: ""
+    meaning: "value in a picture, from 0 to 255"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: "share of the largest amount of light that the file can show"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: "white share of the width of a field with stripes"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "share of the light that printed ink gives back"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "share of light that a field with stripes sends, against the white field"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: "length by which ink runs over an edge"
+    concept: ""
+    volume: A3/01-inside-the-box
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: "length after which the stripes repeat"
+    concept: ""
+    volume: A3/01-inside-the-box
     local: true

@@ -1,0 +1,12 @@
+key: usgsnitrogen2020
+type: report
+authors: [Lori E. Apodaca]
+title: "Mineral Commodity Summaries 2020: Nitrogen (Fixed), Ammonia"
+publisher: U.S. Geological Survey
+year: 2020
+url: https://pubs.usgs.gov/periodicals/mcs2020/mcs2020-nitrogen.pdf
+accessed: 2026-12-24
+open: true
+note: "Average price of ammonia at the Gulf Coast in dollars per short ton: 481 in 2015, 267 in 2016, 247 in 2017, 281 in 2018. Natural gas in 2019 about 2.60 dollars per million British thermal units."
+uses:
+  T1/12: "Prices of ammonia from 2015 to 2018, and the price of gas in 2019."

@@ -76,7 +76,7 @@ chbFigure("drip-the-acid", (function () {
       [3, 4, 5, 6, 7, 8].forEach(function (p) { out.push('<path d="M47 ' + up(p) + 'H52" stroke="currentColor"/>' + text(43, up(p) + 4, String(p), "end")); });
       [0, 2, 4].forEach(function (q) { out.push('<path d="M47 ' + low(q) + 'H52" stroke="currentColor"/>' + text(43, low(q) + 4, String(q), "end")); });
       for (k = 0; k <= 5; k++) out.push('<path d="M' + x(k) + ' 160v5M' + x(k) + ' 292v5" stroke="currentColor"/>' + text(x(k), 309, String(k)));
-      out.push(text(16, 22, "pH", "start") + text(58, 190, "mmol/L", "start") + text(237, 325, vi ? "axit đã thêm, mmol/L" : "acid added, mmol/L"));
+      out.push(text(16, 22, "pH", "start") + text(58, 190, "mmol/L", "start") + text(237, 325, vi ? "acid đã thêm, mmol/L" : "acid added, mmol/L"));
       out.push(line("pH", up, BLUE) + line("bicarbonate", low, GREEN) + line("gas", low, ORANGE, true));
       out.push('<path d="M' + x(v.acid).toFixed(1) + ' 14V292" stroke="currentColor" stroke-width="1" stroke-dasharray="3 4"/>');
       out.push(dot(x(v.acid), up(m.pH), BLUE) + dot(x(v.acid), low(m.bicarbonate), GREEN) + dot(x(v.acid), low(m.gas), ORANGE));

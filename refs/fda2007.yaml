@@ -6,3 +6,5 @@ year: 2007
 url: https://www.healthycanning.com/wp-content/uploads/pH-FDAapproximatepHoffoodslacf-phs.pdf
 open: true
 note: A table of about 500 foods, April 2007. The agency took its own page down, and the address is a copy of it on another site.
+uses:
+  O2/12: "The pH of lemon juice, 2.0 to 2.6."

@@ -1,0 +1,56 @@
+# P7, chapter 10. The computed voltammogram of the partner of the chapter (1 mmol/L, D = 7e-10 m²/s, one electron, 0.1 V/s, 25 °C). The first slider turns the way back round, until
+# the axis of the potential has become an axis of the time; the second one moves a dot along the scan. The still picture is figs/P7/p7-10-unfold-the-duck.py.
+inputs:
+  - key: open
+    label: {en: "Pull the curve open", vi: "Kéo đường cong mở ra"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: t
+    label: {en: "Time since the start (s)", vi: "Thời gian từ lúc bắt đầu (s)"}
+    min: 0
+    max: 8
+    step: 0.25
+    start: 2.25
+readout:
+  - key: mv
+    label: {en: "Potential past the middle", vi: "Điện thế tính từ điểm giữa"}
+    unit: mV
+    digits: 0
+  - key: j
+    label: {en: "Current density", vi: "Mật độ dòng điện"}
+    unit: "µA/cm²"
+    digits: 0
+say:
+  there:
+    en: "Folded: this is the picture on the screen. The dot is on the way there, and each second adds 100 mV. Now pull the curve open."
+    vi: "Đang gấp lại: đây là hình trên màn hình. Chấm đang ở đường đi, và mỗi giây điện thế tăng thêm 100 mV. Bây giờ hãy kéo đường cong mở ra."
+  turn:
+    en: "Folded: the dot is at the turn, after four seconds. From here the potential falls again, 100 mV in each second."
+    vi: "Đang gấp lại: chấm đang ở chỗ quay đầu, sau bốn giây. Từ đây điện thế giảm trở lại, mỗi giây 100 mV."
+  back:
+    en: "Folded: the dot is on the way back. It stands over potentials that it has passed before, but the current is not the same. Pull the curve open and see why."
+    vi: "Đang gấp lại: chấm đang ở đường về. Nó đi qua những điện thế đã đi qua trước đó, nhưng dòng điện không như cũ. Hãy kéo đường cong mở ra để thấy vì sao."
+  pull:
+    en: "The way back turns round like the page of a book. No current changes, only its place on the paper. Pull until the end."
+    vi: "Đường về lật sang như một trang sách. Không dòng điện nào thay đổi, chỉ có chỗ của nó trên giấy thay đổi. Hãy kéo cho đến hết."
+  open:
+    en: "Open: the axis is the time. Two moments with the same potential stand at two places now, and the later one has a longer past."
+    vi: "Đã mở: trục bây giờ là thời gian. Hai lúc có cùng điện thế nay đứng ở hai chỗ, và lúc sau có một quá khứ dài hơn."
+# computed again in Python: all steps of the scan as one set of linear equations
+checks:
+  - in: {open: 0, t: 0}
+    out: {mv: -200.0, j: 0.978523134231282, say: there}
+  - in: {open: 0, t: 2.25}
+    out: {mv: 25.0, j: 224.22979589546065, say: there}
+  - in: {open: 0, t: 4}
+    out: {mv: 200.0, j: 104.39493579249326, say: turn}
+  - in: {open: 0, t: 6.25}
+    out: {mv: -25.0, j: -154.04217432957276, say: back}
+  - in: {open: 0.5, t: 5.5}
+    out: {mv: 50.0, j: 17.858336781190424, say: pull}
+  - in: {open: 1, t: 1}
+    out: {mv: -100.0, j: 10.009325671043802, say: open}
+  - in: {open: 1, t: 8}
+    out: {mv: -200.0, j: -45.620138419057, say: open}

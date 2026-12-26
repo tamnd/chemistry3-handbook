@@ -19,7 +19,7 @@ Add hydrogen to a double bond, and heat comes out. Add it to three double bonds 
 Two molecules, one letter, and a factor of two (@fig:huc-heats-of-six). The error is not in the measurements. O1 has the same heat with a better value for butane and finds 15.6 kJ/mol in place of 17.0 (@ex:cjg-fifteen). This would make $\beta$ smaller still, 33 kJ/mol. In the lab at the end of the chapter you compute all of this yourself and look for the reason (@lab:huc-what-is-beta).
 
 ::: figure fig:huc-heats-of-six {fig=q1-12-heats-of-six width=1}
-Heat that comes out when hydrogen is added, for four molecules. The pale part is missing against separate double bonds. Heats of formation of the gases from @linstrom2026.
+Heat that comes out when hydrogen is added, for four molecules. The pale part is missing against separate double bonds. Heats of formation of the gases from the NIST Chemistry WebBook [@linstrom2026].
 :::
 
 ## Length {#sec:huc-length}
@@ -29,7 +29,7 @@ $$ \ell = \qty{154.9}{pm} - p \cdot \qty{22.7}{pm}, $$ {#eq:huc-length}
 and no bond is off by more than 3 pm. That is a good result for a table of zeros and ones. With it you can guess the length of a bond that nobody has measured.
 
 ::: figure fig:huc-order-against-length {fig=q1-12-order-against-length width=1}
-Bond order from the model against measured length. Data for the molecules from @nistgeometry2022, for graphite from @trucano1975. The line is a fit to the nine points.
+Bond order from the model against measured length. Data for the molecules from the geometry tables of NIST [@nistgeometry2022], for graphite from Trucano and Chen [@trucano1975]. The line is a fit to the nine points.
 :::
 
 Look also at the point that is off the most. It is the middle bond of butadiene, longer than the line says. In truth this molecule has a stronger change of short and long bonds than the model thinks. The table made all the neighbours equal, and a chain is not so. Keep this in mind for the next test.
@@ -55,7 +55,7 @@ One letter and four values. The size of $\beta$ from two heats and from two colo
 What do the chains say when they get long? @fig:huc-colours-of-chains has the energy of the light against the gap of the model. If the model were right, the points would lie on a line through zero. They come down with the gap, but far too slowly, and they do not point to zero. An endless chain has no gap in the model, and in truth it has one. Its bonds are short and long by turns [@wikipediapolyacetylene2026], and this keeps the two border levels apart, as in the rectangle of @sec:huc-square-gives-way.
 
 ::: figure fig:huc-colours-of-chains {fig=q1-12-colours-of-chains width=1}
-Energy of the light that is taken in, against the gap at the border in units of $\beta$, for ethene and three chains. The dashed lines go through zero, one with $\beta$ from the heat of benzene and one with $\beta$ from the light of ethene. Data from @clark2023 and @wikipediaconjugated2026.
+Energy of the light that is taken in, against the gap at the border in units of $\beta$, for ethene and three chains. The dashed lines go through zero, one with $\beta$ from the heat of benzene and one with $\beta$ from the light of ethene. Data from two open pages [@clark2023; @wikipediaconjugated2026].
 :::
 
 ## What the letter hides {#sec:huc-what-beta-hides}

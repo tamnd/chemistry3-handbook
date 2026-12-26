@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure a2-14-summary-card from figs/A2/a2-14-summary-card.py, function summary_card; fig:cld-summary -->
-<metadata id="m3-figure">{"name": "a2-14-summary-card", "source": "figs/A2/a2-14-summary-card.py", "function": "summary_card", "labels": ["fig:cld-summary"], "sha256": "e0e22ee9a91e37bb0ed71f389723fa78e628a6337a7ab37e1d66e6a5ce544689", "kind": "drawing", "alt": "A card in two halves. On the left the seven steps: mass and formula, rings and double bonds, groups, carbon count, proton pieces, joints, test. On the right the five tests: a suspect outside the list, a line that nothing explains, a new experiment foretold, a wider error, another reader."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-summary-card", "source": "figs/A2/a2-14-summary-card.py", "function": "summary_card", "labels": ["fig:cld-summary"], "sha256": "276614afab883f0d558d79cea81f5c8f4f03edc6586a6171ffe5c5aee87e9972", "kind": "drawing", "alt": "A card in two halves. On the left the seven steps: mass and formula, rings and double bonds, groups, carbon count, proton pieces, joints, test. On the right the five tests: a suspect outside the list, a line that nothing explains, a new experiment foretold, a wider error, another reader."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

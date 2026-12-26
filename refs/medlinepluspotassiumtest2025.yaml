@@ -1,0 +1,11 @@
+key: medlinepluspotassiumtest2025
+type: web
+title: "Potassium Test: MedlinePlus Medical Encyclopedia"
+publisher: A.D.A.M., on MedlinePlus, National Library of Medicine
+year: 2025
+url: https://medlineplus.gov/ency/article/003484.htm
+accessed: 2026-12-24
+open: true
+note: "Reviewed 2025-05-19. Gives the normal range of potassium in the blood, 3.7 to 5.2 mmol/L."
+uses:
+  P7/08: "What 8 mmol/L of potassium in the blood means for a person."

@@ -1,0 +1,13 @@
+key: de2018
+type: article
+authors: [Siddhartha De, Lise-Marie Chamoreau, Hasnaa El Said, Yanling Li, Alexandrine Flambard, Marie-Laure Boillot, Subrata Tewary, Gopalan Rajaraman, Rodrigue Lescouëzec]
+title: "Thermally-Induced Spin Crossover and LIESST Effect in the Neutral [FeII(Mebik)2(NCX)2] Complexes: Variable-Temperature Structural, Magnetic, and Optical Studies"
+journal: Frontiers in Chemistry
+volume: 6
+year: 2018
+pages: "326"
+doi: 10.3389/fchem.2018.00326
+open: true
+note: "CC BY 4.0."
+uses:
+  I2/06: "Heat and entropy of two iron complexes, their magnetic values at 150 and 400 K, and the longer Fe-N distances."

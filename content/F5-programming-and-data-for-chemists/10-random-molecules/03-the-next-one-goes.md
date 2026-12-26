@@ -25,7 +25,7 @@ $$ \left(\mathrm{e}^{-kt}\right)^N = \mathrm{e}^{-Nkt}. $$
 
 $$ \text{mean wait} = \frac{1}{N k}. $$
 
-*Step 4.* To draw one wait, draw a number $u$ between 0 and 1 and let it be the chance that nothing has happened yet: $\mathrm{e}^{-Nkt} = 1 - u$. Then
+*Step 4.* To draw one wait, draw a number $u$ between 0 and 1 and let $1 - u$ be the chance that nothing has happened yet: $\mathrm{e}^{-Nkt} = 1 - u$. Then
 
 $$ t = \frac{-\ln(1 - u)}{N k}. $$
 
@@ -102,7 +102,7 @@ A quick answer would be: when the curve falls below one copy. For 30 copies this
 ::: example ex:rnd-last-one (The last copy)
 The time of the last copy is the sum of all waits. Their means are $1/(30k)$, $1/(29k)$ and so on up to $1/(1k)$. So
 
-$$ \text{mean time of the last} = \frac1k\left(1 + \frac12 + \frac13 + \dots + \frac1{30}\right) = \frac{3.995}{k}. $$
+$$ \text{mean time of the last} = \frac1k\left(1 + \frac12 + \frac13 + \dots + \frac1{30}\right) = \frac{\qty{3.995}{}}{k}. $$
 
 In half-lives this is $3.995/\ln 2 = 5.76$, and in our cell 57.6 minutes. The thousand cells gave 57.1, with a spread of 18.6. The mean of a thousand such numbers scatters by about $18.6/\sqrt{1000} = 0.6$, so 57.1 fits well.
 

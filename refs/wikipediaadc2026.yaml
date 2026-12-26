@@ -1,0 +1,11 @@
+key: wikipediaadc2026
+type: web
+title: "Analog-to-digital converter"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Analog-to-digital_converter
+accessed: 2026-12-24
+open: true
+note: "Bits, steps, the error of a step, and the noise that is added on purpose."
+uses:
+  A3/01: "A tremble that carries a mean across a step."

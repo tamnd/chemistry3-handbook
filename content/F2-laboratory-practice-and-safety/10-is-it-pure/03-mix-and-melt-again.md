@@ -46,7 +46,7 @@ In the sources, urea melts between 132 and 135 °C [@pubchem2026], and the avera
 *If they are the same*, the mix holds no strangers. It is clear at 133 °C.
 
 *If they are urea and cinnamic acid*, take equal masses. One gram of urea is 1/60.06 = 0.01665 mol, and one gram of cinnamic acid is 1/148.16 = 0.00675 mol. So the amount fraction of cinnamic acid is
-$$ x = \frac{0.00675}{0.01665 + 0.00675} = 0.29. $$
+$$ x = \frac{\qty{0.00675}{}}{\qty{0.01665}{} + \qty{0.00675}{}} = \qty{0.29}{}. $$
 That is no longer a small number, and we need the law with the logarithm. With 14.6 kJ/mol for the melting of urea it says that the last crystal goes at about 103 °C.
 
 One tenth is enough to see it. With $x = 0.10$ the end falls to 123 °C, by ten degrees.

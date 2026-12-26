@@ -1,0 +1,75 @@
+# F7, chapter 6. Water in the plane of y and z, and what its four moves do to four things. The still picture is figs/F7/f7-06-moves-on-the-water-plane.py.
+# The four things belong to the four rows: the arrow z to A1, the wheel to A2, the arrow x to B1 and the arrow y to B2.
+uses: space
+inputs:
+  - key: thing
+    label: {en: "Thing (1 arrow z, 2 wheel about z, 3 arrow x, 4 arrow y)", vi: "Vật (1 mũi tên z, 2 bánh xe quanh z, 3 mũi tên x, 4 mũi tên y)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+  - key: do
+    label: {en: "Move (0 none, 1 half turn, 2 mirror xz, 3 mirror yz)", vi: "Phép (0 không làm gì, 1 nửa vòng quay, 2 gương xz, 3 gương yz)"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: number
+    label: {en: "Number of this move in the table", vi: "Con số của phép này trong bảng"}
+    digits: 0
+say:
+  start:
+    en: "The number for doing nothing is 1. Choose the three moves in turn and write down their numbers. They form a row of the table."
+    vi: "Con số của việc không làm gì là 1. Hãy lần lượt chọn ba phép và ghi lại các con số. Chúng tạo thành một hàng của bảng."
+  same:
+    en: "The thing stands as before: 1."
+    vi: "Vật vẫn như trước: 1."
+  opposite:
+    en: "The thing is reversed: −1. The grey one shows how it stood before."
+    vi: "Vật bị đảo ngược: −1. Hình màu xám cho thấy nó đã nằm thế nào lúc trước."
+checks:
+  - in: {thing: 1, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 1, do: 1, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 2, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 3, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 2, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 2, do: 1, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 2, do: 2, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 2, do: 3, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 3, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 3, do: 1, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 3, do: 2, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 3, do: 3, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 4, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 4, do: 1, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 4, do: 2, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 4, do: 3, turn: 0, tilt: 0}
+    out: {number: 1, say: same}

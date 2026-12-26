@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure s1-03-word-cards from figs/S1/s1-03-word-cards.py, function word_cards; fig:fee-word-cards -->
-<metadata id="m3-figure">{"name": "s1-03-word-cards", "source": "figs/S1/s1-03-word-cards.py", "function": "word_cards", "labels": ["fig:fee-word-cards"], "sha256": "9fb1004388f1b49a277e4b9e6158b4b1ea10f754092ae45c7bcabd1fbe0c3f36", "kind": "drawing", "alt": "Eight cards. Soft: a cushion. Smooth: a tile. Bendy: a paper card that is bent. Stretchy: a sock that is pulled long. Hard: a stone. Rough: bark. Stiff: a wooden spoon. The last card is empty."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-word-cards", "source": "figs/S1/s1-03-word-cards.py", "function": "word_cards", "labels": ["fig:fee-word-cards"], "sha256": "f3392c38976f84ee1888aa5bbe2cb85597646ea4d9264b5d04388d8b92f0334a", "kind": "drawing", "alt": "Eight cards. Soft: a cushion. Smooth: a tile. Bendy: a paper card that is bent. Stretchy: a sock that is pulled long. Hard: a stone. Rough: bark. Stiff: a wooden spoon. The last card is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

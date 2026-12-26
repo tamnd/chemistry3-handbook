@@ -1,3 +1,0 @@
-- Added: A1 Chapter 8, "Redox Titration", in Vietnamese, with its 42 figures.
-- Changed: A1 Chapter 8, displayed equations write their decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the three moving figures of A1 Chapter 8 are the words of the chapter.

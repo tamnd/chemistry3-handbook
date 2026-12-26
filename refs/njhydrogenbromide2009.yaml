@@ -1,0 +1,11 @@
+key: njhydrogenbromide2009
+type: web
+title: "Hazardous Substance Fact Sheet: Hydrogen Bromide"
+publisher: "New Jersey Department of Health"
+year: 2009
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1011.pdf
+accessed: 2026-12-24
+open: true
+note: "Revision of September 2009. The gas burns the skin and the eyes and irritates the nose, the throat and the lungs. Much of it can fill the lungs with fluid."
+uses:
+  O2/10: "The hazard of the gas that leaves the flask."

@@ -1,0 +1,11 @@
+key: wikipediadnahelix2026
+type: web
+title: "Nucleic acid double helix"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Nucleic_acid_double_helix"
+accessed: 2026-12-24
+open: true
+note: "Read for the width, the rise and the turn of the B form, the two grooves and the table of the stacking of the steps."
+uses:
+  B1/12: "The measures of the helix, and the stacking of ten steps in data/B1/dna-neighbours."

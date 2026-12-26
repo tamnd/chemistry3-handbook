@@ -1,0 +1,6 @@
+"a false alarm": "báo động giả"
+"a true alarm after": "báo động thật sau"
+"a shift by $1s$": "một độ dịch $1s$"
+"days until it rings, on average": "số ngày đến lúc báo động, trung bình"
+"limits at so many $s$ from the middle": "giới hạn cách đường giữa bao nhiêu $s$"
+"The number of days, on a scale in steps of ten from 1 to 10000, against the place of the limits from 1.5 to 4 standard deviations. The grey line for false alarms goes from 7 over 22 at two and 370 at three to 16 thousand at four. The red line for a shift of one standard deviation goes from 3 over 6 and 44 to 740.": "Số ngày, trên một thang tăng từng bước mười lần từ 1 đến 10 000, theo chỗ của các giới hạn từ 1,5 đến 4 độ lệch chuẩn. Đường xám cho báo động giả đi từ 7 qua 22 ở hai và 370 ở ba đến 16 nghìn ở bốn. Đường đỏ cho một độ dịch bằng một độ lệch chuẩn đi từ 3 qua 6 và 44 đến 740."

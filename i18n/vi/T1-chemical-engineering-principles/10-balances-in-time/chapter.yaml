@@ -1,0 +1,11 @@
+title: Cân bằng theo thời gian
+budget: 42
+concepts: [mean-time-in-a-tank]
+figures: [t1-10-opening-missing-number, t1-10-three-views-tank, t1-10-look-here-first, t1-10-flow-above-level-below, t1-10-draw-it-yourself, t1-10-flows-by-hand, t1-10-tower-of-2005, t1-10-tower-in-the-account, t1-10-check-level, t1-10-stirred-tank, t1-10-equal-shares, t1-10-washout-curve, t1-10-washout-slider, t1-10-straight-on-log-paper, t1-10-not-stirred, t1-10-check-mean-time, t1-10-leak-grows-with-level, t1-10-crossing-of-in-and-out, t1-10-from-both-sides, t1-10-start-of-a-leaking-tank, t1-10-lakes-and-rooms, t1-10-check-where-it-stops, t1-10-kettle-in-time, t1-10-house-in-a-night, t1-10-start-of-a-plant, t1-10-closed-exchanger, t1-10-check-warming, t1-10-slope-tells-the-flow, t1-10-find-the-leak, t1-10-classroom, t1-10-check-backwards, t1-10-lab-leaking-bottle, t1-10-lab-levels, t1-10-data-room, t1-10-error-level-copies-flow, t1-10-error-mean-time-is-end, t1-10-problem-level-from-flows, t1-10-problem-water-tower, t1-10-problem-two-doses, t1-10-problem-bedroom, t1-10-problem-car-park, t1-10-summary-in-time]
+sims: []
+data: [room-co2]
+sources: [candanedo2016, cronin2009, csbtexascity2007, epagreatlakes2026, persily2017, wikipediawatercycle2026, yamada2022]
+source: content/T1-chemical-engineering-principles/10-balances-in-time/chapter.yaml
+source_hash: 5c13205b
+translator: agent:vi-2026-12
+reviewed_by: ""

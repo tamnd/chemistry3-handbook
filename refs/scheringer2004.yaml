@@ -1,0 +1,20 @@
+key: scheringer2004
+type: article
+authors:
+  - "M. Scheringer"
+  - "M. Salzmann"
+  - "M. Stroebe"
+  - "F. Wegmann"
+  - "K. Fenner"
+  - "K. Hungerbühler"
+title: "Long-range transport and global fractionation of POPs: insights from multimedia modeling studies"
+journal: "Environmental Pollution"
+volume: "128"
+number: "1-2"
+year: 2004
+pages: "177-188"
+doi: "10.1016/j.envpol.2003.08.027"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "The short half-lives in air that people estimate for several pesticides with chlorine probably do not fit the long ways that are observed."

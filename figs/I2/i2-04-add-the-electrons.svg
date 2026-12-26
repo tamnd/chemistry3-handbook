@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i2-04-add-the-electrons from figs/I2/i2-04-add-the-electrons.py, function add_the_electrons; fig:cfs-add -->
-<metadata id="m3-figure">{"name": "i2-04-add-the-electrons", "source": "figs/I2/i2-04-add-the-electrons.py", "function": "add_the_electrons", "labels": ["fig:cfs-add"], "sha256": "a5375ca9e955f4045ce08b76fae1cc511793fd4087ef52e6e8979197ee372aa9", "kind": "energy-profile", "alt": "Three pairs of shelves side by side. Titanium three plus has one electron on the lower shelf, and the sum is minus 0.4 gaps. Vanadium three plus has two in two orbitals, minus 0.8. Chromium three plus has three in three orbitals, minus 1.2."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-add-the-electrons", "source": "figs/I2/i2-04-add-the-electrons.py", "function": "add_the_electrons", "labels": ["fig:cfs-add"], "sha256": "29c750ad0b39a86db365690321366fc3eba4055fc414bf41d09fd5502932186c", "kind": "energy-profile", "alt": "Three pairs of shelves side by side. Titanium three plus has one electron on the lower shelf, and the sum is minus 0.4 gaps. Vanadium three plus has two in two orbitals, minus 0.8. Chromium three plus has three in three orbitals, minus 1.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

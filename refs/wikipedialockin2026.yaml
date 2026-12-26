@@ -1,0 +1,11 @@
+key: wikipedialockin2026
+type: web
+title: "Lock-in amplifier"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Lock-in_amplifier"
+accessed: 2026-12-25
+open: true
+note: "Read for this: an amplifier that multiplies a signal with a reference of the same frequency and takes the mean."
+uses:
+  A3/02: "Counting only what changes in step."

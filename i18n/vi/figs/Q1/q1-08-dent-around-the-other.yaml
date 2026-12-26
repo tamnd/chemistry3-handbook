@@ -1,0 +1,7 @@
+"$\\mathrm{angle}\\;(\\mathrm{^\\circ})$": "$\\text{góc}\\;(\\mathrm{^\\circ})$"
+"$\\mathrm{chance,\\ average} = 1$": "$\\text{xác suất, trung bình} = 1$"
+"product": "tích"
+"opposite: 1.23": "đối diện: 1.23"
+"beside: 0.60": "bên cạnh: 0.60"
+"first electron": "electron thứ nhất"
+"The chance of finding the second electron against its angle, from 0 to 360 degrees. A product is a flat dashed line at 1. The curve starts at 0.60 at 0 degrees, where the first electron stands, rises to 1.23 at 180 degrees and falls back.": "Xác suất tìm thấy electron thứ hai theo góc của nó, từ 0 đến 360 độ. Một tích là một đường nét đứt nằm ngang ở 1. Đường cong bắt đầu ở 0,60 tại 0 độ, nơi electron thứ nhất đứng, tăng lên 1,23 ở 180 độ rồi giảm trở lại."

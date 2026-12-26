@@ -1,0 +1,41 @@
+# T1, chapter 9. The heat follows the extent. The still picture is figs/T1/t1-09-reaction-turned-by-hand.py.
+inputs:
+  - key: share
+    label: {en: "Share of the methane that reacts, percent", vi: "Phần methane phản ứng, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 50
+readout:
+  - key: heat
+    label: {en: "Heat that comes out", vi: "Nhiệt đi ra"}
+    unit: "kW"
+    digits: 1
+  - key: out
+    label: {en: "Enthalpy flow of what leaves", vi: "Dòng enthalpy của những gì đi ra"}
+    unit: "kW"
+    digits: 1
+  - key: left
+    label: {en: "Methane that leaves", vi: "Methane đi ra"}
+    unit: "mol/s"
+    digits: 2
+say:
+  none:
+    en: "Nothing reacts. What leaves is as high as what comes in, and no heat comes out."
+    vi: "Không có gì phản ứng. Những gì đi ra ở cùng độ cao với những gì đi vào, và không có nhiệt đi ra."
+  part:
+    en: "A part of the methane reacts. The same part of the 802 kilowatts comes out."
+    vi: "Một phần methane phản ứng. Đúng phần ấy của 802 kilôoát đi ra."
+  all:
+    en: "All the methane reacts. All 802 kilowatts come out, and there is no more to get at 25 °C."
+    vi: "Tất cả methane phản ứng. Cả 802 kilôoát đi ra, và ở 25 °C không lấy thêm được nữa."
+# By hand: 393.52 + 2 x 241.83 - 74.87 = 802.31 kJ for one mole, the water as a vapour. A quarter of it is 200.5775.
+checks:
+  - in: {share: 0}
+    out: {heat: 0, out: 0, left: 1, say: none}
+  - in: {share: 25}
+    out: {heat: 200.5775, out: -200.5775, left: 0.75, say: part}
+  - in: {share: 50}
+    out: {heat: 401.155, out: -401.155, left: 0.5, say: part}
+  - in: {share: 100}
+    out: {heat: 802.31, out: -802.31, left: 0, say: all}

@@ -90,7 +90,7 @@ $$ \frac{\text{lượng B}}{\text{lượng C}} = \frac{e^{-\Delta G^\ddagger_\ma
 :::
 
 ::: lean der:hil-ratio-from-difference
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra bước đi từ hai tốc độ đến @eq:hil-ratio, với mọi chiều cao và mọi nhiệt độ lớn hơn không. Đèo thấp hơn luôn có hằng số lớn hơn. Có hai điều được đưa vào như có sẵn: lúc đầu chưa có B và chưa có C, và hai lối có số lần thử như nhau. Trong phản ứng thật, hai số lần thử ấy khác nhau, thường chỉ hơn kém nhau một thừa số nhỏ.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra bước đi từ hai tốc độ đến @eq:hil-ratio, với mọi chiều cao và mọi nhiệt độ lớn hơn không. Đèo thấp hơn luôn có hằng số lớn hơn. Có hai điều được đưa vào nguyên như thế: lúc đầu chưa có B và chưa có C, và hai lối có số lần thử như nhau. Trong các phản ứng thật, hai số ấy khác nhau, thường chỉ hơn kém nhau một thừa số nhỏ.
 :::
 
 Chỉ có *hiệu* của hai ngọn đồi là đáng kể. Chúng cao 60 và 66, hay 120 và 126 kJ/mol, thì thời gian bạn đợi sẽ khác, còn các phần bạn thu được thì không.

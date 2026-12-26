@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-moles-and-equations/08-never-all-of-it/exercises.md
-source_hash: 43d7272c
+source_hash: 05c8df64
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

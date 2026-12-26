@@ -1,0 +1,13 @@
+key: prince2012
+type: article
+authors: [Michael Prince, Margot Vigeant, Katharyn Nottis]
+title: "Development of the Heat and Energy Concept Inventory: Preliminary results on the prevalence and persistence of engineering students' misconceptions"
+journal: Journal of Engineering Education
+volume: 101
+year: 2012
+pages: 412-438
+doi: 10.1002/j.2168-9830.2012.tb00056.x
+open: false
+note: "Only the abstract was read. A test on heat and energy for students of engineering, and how many wrong ideas are still there after the course."
+uses:
+  T1/08: "Wrong ideas about heat and energy that stay after an engineering course."

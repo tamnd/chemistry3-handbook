@@ -1,0 +1,15 @@
+key: crutzen1970
+type: article
+authors:
+  - "P. J. Crutzen"
+title: "The influence of nitrogen oxides on the atmospheric ozone content"
+journal: Quarterly Journal of the Royal Meteorological Society
+volume: 96
+number: 408
+year: 1970
+pages: "320-325"
+doi: 10.1002/qj.49709640815
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The first catalyst with nitrogen: that NO and NO2 could control the amount of ozone up there."

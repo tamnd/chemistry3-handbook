@@ -1,0 +1,15 @@
+key: dennison1927
+type: article
+authors: [David M. Dennison]
+title: "A note on the specific heat of the hydrogen molecule"
+journal: Proceedings of the Royal Society of London, Series A
+volume: 115
+number: 771
+pages: 483-486
+year: 1927
+doi: 10.1098/rspa.1927.0105
+accessed: 2026-12-24
+open: false
+note: Only the abstract was read, in the record of Crossref. It tells what Hund did with the two groups of levels, and that his moment of inertia was 1.54 in units of ten to the minus 41 g cm2.
+uses:
+  P6/06: "The moment of inertia of Hund, and the two groups of levels as two gases. Abstract only."

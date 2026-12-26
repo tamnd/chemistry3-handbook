@@ -31,7 +31,7 @@ $$ f^{\,n}. $$ {#eq:air-fill-and-empty}
 
 ::: example ex:air-three-times (The answer to the Predict)
 One percent is left each time, and it is done three times:
-$$ 0.01 \times 0.01 \times 0.01 = 0.000001 . $$
+$$ \qty{0.01}{} \times \qty{0.01}{} \times \qty{0.01}{} = \qty{0.000001}{} . $$
 That is one part in a million. The litre of air in @ex:air-litre brought 8.4 mmol of oxygen. After three steps 8.4 nmol are left, and that is 8.4 millionths of a millimole. For the batch of 1 mmol it does not matter any more.
 :::
 
@@ -135,11 +135,11 @@ The third way makes no noise. Nitrogen is not a poison, and four fifths of each 
 A vessel with 10 L of liquid nitrogen breaks in a closed room of 20 m³. How much oxygen is left in the air?
 
 One litre of liquid nitrogen has a mass of 806 g [@nistfluids2026], and with 28.0 g/mol it holds 28.8 mol. At 20 °C a mole of gas takes 24.1 L. So one litre of the liquid becomes
-$$ 28.8 \times \qty{24.1}{L} \approx \qty{690}{L} $$
+$$ \qty{28.8}{} \times \qty{24.1}{L} \approx \qty{690}{L} $$
 of gas, and ten litres become 6.9 m³.
 
 This gas needs room. Let us be careful and say that it pushes out fresh air first and then mixes with the rest. Then 13.1 m³ of air stay, and the share of the oxygen is
-$$ \frac{\qty{13.1}{m^3}}{\qty{20}{m^3}} \times 0.209 = 0.137 , $$
+$$ \frac{\qty{13.1}{m^3}}{\qty{20}{m^3}} \times \qty{0.209}{} = \qty{0.137}{} , $$
 or 13.7 percent. If the nitrogen mixes at once, some of it leaves with the air, and the answer is 14.8 percent. Both numbers are a mean over the whole room. The cold gas is heavier than the air and stays near the floor at first, so close to the vessel there can be far less oxygen than that.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a2-03-halon-measured from figs/A2/a2-03-halon-measured.py, function halon_measured; fig:twp-halon -->
-<metadata id="m3-figure">{"name": "a2-03-halon-measured", "source": "figs/A2/a2-03-halon-measured.py", "function": "halon_measured", "labels": ["fig:twp-halon"], "sha256": "622c46fa3fb1951a0aec904681dce6dc86cd20d4fcb2665d8375644cd3ecab1e", "kind": "spectrum", "sidecar": "d618c242a327900472341a501b1aab69cb546d2fd139c5239f86cad735738607", "alt": "Four groups of bars. At 79 and 81 two equal bars, named Br. At 85 and 87 bars of 100 to 32, named CClF2. At 129 and 131 two nearly equal bars, named CBrF2. At 145, 147 and 149 bars of 77, 100 and 24, named CBrClF."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-halon-measured", "source": "figs/A2/a2-03-halon-measured.py", "function": "halon_measured", "labels": ["fig:twp-halon"], "sha256": "5435985d0ccd0b0aa5820404b6b655890abf5e0e450b878070338e4855755725", "kind": "spectrum", "sidecar": "d618c242a327900472341a501b1aab69cb546d2fd139c5239f86cad735738607", "alt": "Four groups of bars. At 79 and 81 two equal bars, named Br. At 85 and 87 bars of 100 to 32, named CClF2. At 129 and 131 two nearly equal bars, named CBrF2. At 145, 147 and 149 bars of 77, 100 and 24, named CBrClF."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

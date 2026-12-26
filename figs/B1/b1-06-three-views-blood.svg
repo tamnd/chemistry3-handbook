@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure b1-06-three-views-blood from figs/B1/b1-06-three-views-blood.py, function f; fig:hbn-three-views -->
-<metadata id="m3-figure">{"name": "b1-06-three-views-blood", "source": "figs/B1/b1-06-three-views-blood.py", "function": "f", "labels": ["fig:hbn-three-views"], "sha256": "aaebd5729259e10da0468ce450c9e1af9cad19df3b0f090e7e7654c1faa6ca43", "kind": "three-views", "alt": "Three panels. Left, for the eye: two glass tubes, one with bright red and one with dark red blood. Middle, the molecule: a flat ring from the side with an iron atom, above with an oxygen molecule on it, below without. Right, numbers: an S curve of the taken seats against the pressure, with 97 of 100 in the lung and 32 of 100 in a working muscle."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-three-views-blood", "source": "figs/B1/b1-06-three-views-blood.py", "function": "f", "labels": ["fig:hbn-three-views"], "sha256": "b78507f3a48e29d75f864b14572d15f9ef9136af223fae496935ddc2d3e70160", "kind": "three-views", "alt": "Three panels. Left, for the eye: two glass tubes, one with bright red and one with dark red blood. Middle, the molecule: a flat ring from the side with an iron atom, above with an oxygen molecule on it, below without. Right, numbers: an S curve of the taken seats against the pressure, with 97 of 100 in the lung and 32 of 100 in a working muscle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

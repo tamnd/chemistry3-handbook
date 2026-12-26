@@ -1,0 +1,11 @@
+substance,formula,molar_mass_g_per_mol,permeability_cm_per_s,partition_hexadecane_water
+ammonia,NH3,17.03,1.3e-1,2.2e-3
+water,H2O,18.02,3.4e-3,4.2e-5
+acetic acid,C2H4O2,60.05,6.9e-3,5.3e-4
+urea,CH4N2O,60.06,4.0e-6,2.8e-7
+propionic acid,C3H6O2,74.08,3.5e-2,2.3e-3
+"propane-1,2-diol",C3H8O2,76.10,2.8e-4,6.4e-5
+butyric acid,C4H8O2,88.11,9.5e-2,8.7e-3
+glycerol,C3H8O3,92.09,5.4e-6,2.0e-6
+hexanoic acid,C6H12O2,116.16,1.1,1.4e-1
+benzoic acid,C7H6O2,122.12,5.5e-1,5.3e-2

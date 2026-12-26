@@ -16,7 +16,7 @@ Write your guess before you start. The thickest ring comes from ______ water, be
 The lab in four frames. Between the second and the third one lies a day.
 :::
 
-::: lab lab:scl-rings (Three rings on a glass) {kind=home kit=kitchen,pharmacy adult=true materials="water, vinegar 10 mL 5 %, safety-glasses 2 pieces"}
+::: lab lab:scl-rings (Three rings on a glass) {kind=home kit=kitchen,pharmacy adult=true materials="water, rain-water 20 mL, vinegar 10 mL 5 %, safety-glasses 2 pieces"}
 
 You work for ten minutes today and for twenty minutes tomorrow. In between the water does the work.
 
@@ -25,7 +25,7 @@ You work for ten minutes today and for twenty minutes tomorrow. In between the w
 - **One acid and no cleaner.** The food vinegar is the only acid of this lab. No cleaning product stands on the table, and above all no bleach, because vinegar and bleach make a poisonous gas together. Work at a table and not in a sink or a bathroom where somebody has used a cleaner today.
 - **Wear:** safety glasses, both of you, from the moment when the vinegar comes out until it is away again. Bubbles that burst throw small drops.
 - **An adult** is beside you at the vinegar and handles any glass that breaks.
-- **The rain** falls into one of the cups in the open. Water from a roof or a gutter carries dirt. Nobody goes out for it in a thunderstorm.
+- **The rain,** no more than 20 mL, falls into one of the cups. The cup stands in the open, on the ground or on the floor of a balcony. Never take water from a roof, a gutter, a barrel, a puddle or a flood. Nobody leans over a rail, climbs, or goes out in a thunderstorm. Take no rain after a fire or an accident, or while an office warns of bad air. Write "LAB, do not drink" on the cup, and use the rain on the same day.
 - **Nothing is drunk or eaten,** not the rain and not the rest of the vinegar in the cup. Nobody licks a ring.
 - **Small children and pets:** the dishes stand for a day where neither can reach them, with a paper beside them that says "not for drinking".
 - **Throw away:** pour the drops and the rest of the vinegar down the kitchen sink, if nobody has used a cleaner there today, with plenty of water. The wet paper towels go into the bin. Rinse the dishes, the cups and the spoons and keep them for other labs. They do not go back to the kitchen. Then wash your hands.

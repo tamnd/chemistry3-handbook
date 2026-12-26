@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.95pt" height="195.86pt" viewBox="0 0 375.95 195.86">
 <!-- figure i1-07-empty-place from figs/I1/i1-07-an-empty-place.py, function umbrella; fig:bor-empty-place -->
-<metadata id="m3-figure">{"name": "i1-07-empty-place", "source": "figs/I1/i1-07-an-empty-place.py", "function": "umbrella", "labels": ["fig:bor-empty-place"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "molecule-3d", "alt": "Left, before: ammonia hangs over a flat molecule of boron trifluoride. The lone pair of nitrogen, two dots, points down to a pale empty lobe over boron. Right, after: nitrogen and boron are joined by a green stick, and the three fluorine atoms are bent down like the ribs of an umbrella. Beside the new bond stands its length, 167 pm, and under the drawings: flat, and folded back by 15 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-empty-place", "source": "figs/I1/i1-07-an-empty-place.py", "function": "umbrella", "labels": ["fig:bor-empty-place"], "sha256": "527a6bc58c2233d7ede6ea479881a4f1595a8bcf35f56812dbe0f34b2a59f84f", "kind": "molecule-3d", "alt": "Left, before: ammonia hangs over a flat molecule of boron trifluoride. The lone pair of nitrogen, two dots, points down to a pale empty lobe over boron. Right, after: nitrogen and boron are joined by a green stick, and the three fluorine atoms are bent down like the ribs of an umbrella. Beside the new bond stands its length, 167 pm, and under the drawings: flat, and folded back by 15 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

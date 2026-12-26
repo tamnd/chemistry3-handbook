@@ -1,0 +1,51 @@
+record,year,state,kelvin,what,atom,pm
+1525674,2000,no lamp,open,N of NH3,N6 on Co3,194.2
+1525674,2000,no lamp,open,N of NH3,N11 on Co4,194.7
+1525674,2000,no lamp,open,N of NH3,N7 on Co3,194.8
+1525674,2000,no lamp,open,N of NH3,N5 on Co3,195.9
+1525674,2000,no lamp,open,N of NH3,N4 on Co2,196.0
+1525674,2000,no lamp,open,N of NH3,N1 on Co2,196.8
+1525674,2000,no lamp,open,N of NH3,N3 on Co2,196.8
+1525674,2000,no lamp,open,N of NH3,N10 on Co4,197.1
+1525674,2000,no lamp,open,N of NH3,N9 on Co4,197.6
+1525674,2000,no lamp,open,N of NH3,N12 on Co4,197.9
+1525674,2000,no lamp,open,N of NH3,N2 on Co2,198.0
+1525674,2000,no lamp,open,N of NH3,N8 on Co3,198.5
+2006152,1997,no lamp,290,N of NH3,N3,195.7
+2006152,1997,no lamp,290,N of NH3,N3,195.7
+2006152,1997,no lamp,290,N of NH3,N2,195.9
+2006152,1997,no lamp,290,N of NH3,N2,195.9
+2006152,1997,no lamp,290,N of NH3,N1,198.9
+2006152,1997,no lamp,290,N of NO2,N4,192.5
+2006152,1997,no lamp,290,N to O in NO2,O1,123.1
+2006152,1997,no lamp,290,N to O in NO2,O1,123.1
+2100829,1992,before the lamp,116,N of NH3,N(1),196.6
+2100829,1992,before the lamp,116,N of NH3,N(1),196.6
+2100829,1992,before the lamp,116,N of NH3,N(2),197.0
+2100829,1992,before the lamp,116,N of NH3,N(2),197.0
+2100829,1992,before the lamp,116,N of NH3,N(3),199.5
+2100829,1992,before the lamp,116,N of NO2,N(4),192.6
+2100829,1992,before the lamp,116,N to O in NO2,O(1),123.7
+2100829,1992,before the lamp,116,N to O in NO2,O(1),123.7
+2100830,1992,after 40 minutes,116,N of NH3,N(1),197.2
+2100830,1992,after 40 minutes,116,N of NH3,N(1),197.2
+2100830,1992,after 40 minutes,116,N of NH3,N(2),197.5
+2100830,1992,after 40 minutes,116,N of NH3,N(2),197.5
+2100830,1992,after 40 minutes,116,N of NH3,N(3),199.6
+2100830,1992,after 40 minutes,116,N of NO2,N(4),192.2
+2100830,1992,after 40 minutes,116,N to O in NO2,O(1),125.1
+2100830,1992,after 40 minutes,116,N to O in NO2,O(1),125.1
+2100831,1992,after 150 minutes,116,N of NH3,N(2),197.8
+2100831,1992,after 150 minutes,116,N of NH3,N(2),197.8
+2100831,1992,after 150 minutes,116,N of NH3,N(1),198.2
+2100831,1992,after 150 minutes,116,N of NH3,N(1),198.2
+2100831,1992,after 150 minutes,116,N of NH3,N(3),198.8
+2100831,1992,after 150 minutes,116,N of NO2,N(4),188.3
+2100831,1992,after 150 minutes,116,N to O in NO2,O(1),123.9
+2100831,1992,after 150 minutes,116,N to O in NO2,O(1),123.9
+2200710,2001,no lamp,123.2,N of en,N1,195.0
+2200710,2001,no lamp,123.2,N of en,N6,196.3
+2200710,2001,no lamp,123.2,N of en,N4,196.8
+2200710,2001,no lamp,123.2,N of en,N3,196.9
+2200710,2001,no lamp,123.2,N of en,N2,197.5
+2200710,2001,no lamp,123.2,N of en,N5,198.1

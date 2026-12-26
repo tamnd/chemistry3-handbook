@@ -1,0 +1,41 @@
+# F5, chapter 13. The reader chooses one of 18 dots and sees its line in the table of the program and its line in the readings. The still
+# picture is figs/F5/f5-13-rebuild.py (f5-13-follow-one-point). Nothing moves by itself.
+inputs:
+  - key: dot
+    label: {en: "Which of the 18 dots", vi: "Chấm thứ mấy trong 18 chấm"}
+    min: 1
+    max: 18
+    step: 1
+    start: 8
+readout:
+  - key: run
+    label: {en: "Run", vi: "Lần đo"}
+    digits: 0
+  - key: line
+    label: {en: "Line of readings.csv", vi: "Dòng trong readings.csv"}
+    digits: 0
+  - key: rate
+    label: {en: "Mean rate, µmol/L per minute", vi: "Tốc độ trung bình, µmol/L mỗi phút"}
+    digits: 2
+say:
+  small:
+    en: "One of the five dots with little dye. About half of it was gone after 48.9 seconds."
+    vi: "Một trong năm chấm có ít phẩm màu nhất. Sau 48,9 giây, khoảng một nửa đã hết."
+  between:
+    en: "Follow the number of the line down to the reading. You could check it with a pencil."
+    vi: "Hãy lần theo số dòng xuống tới số đo. Bạn có thể kiểm tra bằng bút chì."
+  large:
+    en: "One of the five dots with much dye. The enzyme works near its limit here, so the curve bends."
+    vi: "Một trong năm chấm có nhiều phẩm màu nhất. Ở đây enzyme làm việc gần giới hạn, nên đường cong ngả ngang."
+# Run 403 is worked by hand in the text. The others were computed with a separate Python program from the two files.
+checks:
+  - in: {dot: 8}
+    out: {run: 403, line: 179, start: 22.0000000000, rate: 11.7701431493, log: 0.7027665739, say: between}
+  - in: {dot: 1}
+    out: {run: 201, line: 18, start: 10.9066666667, rate: 7.0593047035, log: 0.9199146854, say: small}
+  - in: {dot: 18}
+    out: {run: 1003, line: 400, start: 63.4800000000, rate: 20.6143149284, log: 0.3772065889, say: large}
+  - in: {dot: 11}
+    out: {run: 602, line: 245, start: 35.3666666667, rate: 15.8085889571, log: 0.5558590368, say: between}
+  - in: {dot: 14}
+    out: {run: 801, line: 313, start: 54.2733333333, rate: 18.9120654397, log: 0.4098988510, say: large}

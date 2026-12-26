@@ -7,3 +7,5 @@ url: https://galvanizeit.org/knowledgebase/article/hdg-corrosion-rates-for-iso-c
 accessed: 2026-12-22
 open: true
 note: The yearly loss of zinc in the same classes of air, and the life of a coat of 100 micrometres.
+uses:
+  P7/12: "The loss of zinc in a year in the same air."

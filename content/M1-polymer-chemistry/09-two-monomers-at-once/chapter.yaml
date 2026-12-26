@@ -1,0 +1,7 @@
+title: "Two Monomers at Once"
+budget: 40
+concepts: [copolymer, reactivity-ratio]
+figures: [m1-09-opening-coloured-strip, m1-09-three-views-of-a-copolymer, m1-09-four-growth-steps, m1-09-what-a-ratio-means, m1-09-which-goes-next, m1-09-check-which-end, m1-09-the-diagonal, m1-09-three-pairs, m1-09-points-of-one-paper, m1-09-azeotrope, m1-09-like-a-boiling-diagram, m1-09-check-read-the-diagram, m1-09-drift-of-the-mix, m1-09-mean-hides-the-spread, m1-09-feed-to-stay-constant, m1-09-check-first-and-last, m1-09-runs-of-one-kind, m1-09-three-chains-by-chance, m1-09-product-of-the-ratios, m1-09-why-a-bottle-has-two-monomers, m1-09-check-pattern, m1-09-error-becomes-a-band, m1-09-three-temperatures, m1-09-line-that-bends-errors, m1-09-check-is-it-different, m1-09-itaconate-2025, m1-09-time-line-of-copolymers, m1-09-datalab-empty-square, m1-09-error-mixture-is-chain, m1-09-error-copolymer-is-blend, m1-09-problem-strip-of-chains, m1-09-problem-two-peaks, m1-09-problem-unknown-pair, m1-09-answer-unknown-pair, m1-09-summary-two-numbers]
+sources: [alfreygoldfinger1944, finemanross1950, gupta2025, mayolewis1944, peltekoff2020, pubchem2026, skeist1946, smith2025, tidwellmortimer1965, wakiuchi2026, wall1944, wikipediaabs2026, wikipediacopolymer2026, wikipediaeva2026, wikipediamayolewis2026, wikipediapolyester2026, wikipediasbr2026, zapata2025]
+sims: []
+data: [copolymer-points]

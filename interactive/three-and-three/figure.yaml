@@ -1,0 +1,77 @@
+# F7, chapter 7. The twenty drawings of an octahedron with three red and three blue corners. The still picture is figs/F7/f7-07-three-and-three.py.
+# Red corners that are neighbors have a red line between them.
+uses: space
+inputs:
+  - key: drawing
+    label: {en: "Drawing", vi: "Hình vẽ số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: opposite
+    label: {en: "Pairs of red corners opposite each other", vi: "Số cặp đỉnh đỏ đối diện nhau"}
+    digits: 0
+  - key: heap
+    label: {en: "Drawings of this form among the 20", vi: "Số hình vẽ của dạng này trong 20 hình"}
+    digits: 0
+say:
+  fac:
+    en: "Three red lines close a triangle: the red corners belong to one face. This is fac."
+    vi: "Ba đường đỏ khép thành một tam giác: các đỉnh đỏ thuộc cùng một mặt. Đây là fac."
+  mer:
+    en: "The red lines make a chain, half a belt round the body. Two red corners stand opposite each other. This is mer."
+    vi: "Các đường đỏ tạo thành một chuỗi, nửa vòng đai quanh khối. Có hai đỉnh đỏ đối diện nhau. Đây là mer."
+checks:
+  - in: {drawing: 1, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 2, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 3, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 4, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 5, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 6, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 7, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 8, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 9, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 10, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 11, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 12, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 13, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 14, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 15, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 16, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 17, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 18, turn: 0, tilt: 0}
+    out: {opposite: 1, heap: 12, say: mer}
+  - in: {drawing: 19, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}
+  - in: {drawing: 20, turn: 0, tilt: 0}
+    out: {opposite: 0, heap: 8, say: fac}

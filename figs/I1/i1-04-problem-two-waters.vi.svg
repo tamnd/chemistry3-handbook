@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="227.48pt" viewBox="0 0 368.92 227.48">
 <!-- figure i1-04-problem-two-waters from figs/I1/i1-04-twice-as-heavy.py, function problem_two_waters; fig:hyd-problem-two-waters -->
-<metadata id="m3-figure">{"name": "i1-04-problem-two-waters", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "problem_two_waters", "labels": ["fig:hyd-problem-two-waters"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "three-views", "sidecar": "d9ab7d888732b145c8f6b13fe5b46ca03e8ce8a5076defceec0c1f1bdbc08706", "alt": "Six frames. Upper row, common water: a glass with a swimming cube of ice, six water molecules, the formula H2O. Lower row, heavy water: three empty frames."}</metadata>
+<metadata id="m3-figure">{"name": "i1-04-problem-two-waters", "source": "figs/I1/i1-04-twice-as-heavy.py", "function": "problem_two_waters", "labels": ["fig:hyd-problem-two-waters"], "sha256": "cb061d898b0bb3efda99639a121a1c2e3e65bd9dc638d3aedabce60cfb9de0cb", "kind": "three-views", "sidecar": "83235b83ca3a530ff7783f4bcb17673d654027ac73ebeab388a974a8d8415146", "alt": "Six frames. Upper row, common water: a glass with a swimming cube of ice, six water molecules, the formula H2O. Lower row, heavy water: three empty frames."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

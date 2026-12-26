@@ -1,0 +1,11 @@
+key: wikipediadoi2026
+type: web
+title: "Digital object identifier"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Digital_object_identifier"
+accessed: 2026-12-24
+open: true
+note: "What stays fixed in a DOI and what may change."
+uses:
+  F5/13: "The number stays the same while the address behind it may change."

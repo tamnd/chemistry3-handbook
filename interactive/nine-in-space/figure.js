@@ -26,12 +26,23 @@ chbFigure("nine-in-space", (function () {
       bonds: [[0, 1, 1], [1, 2, 1], [2, 3, 1], [3, 1, 1], [0, 4, 1], [0, 5, 1], [0, 6, 1], [1, 7, 1], [2, 8, 1], [2, 9, 1]] }
   ];
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
     model: function (v) { return { kinds: KINDS[v.number - 1], say: "m" + v.number }; },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 134, scale: 52 };
+      fit(NINE[v.number - 1].atoms.map(function (a) { return a.slice(1).concat(0.36); }), o, [2, W - 2, 2, 272]);
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(S.molecule(NINE[v.number - 1], o, t.f2)) +
         '<text class="lab" x="' + W / 2 + '" y="288" text-anchor="middle" style="font-size:16px">' + v.number + ". " + NAMES[v.number - 1] + "</text>";
     },

@@ -1,0 +1,6 @@
+"points": "số điểm"
+"answer": "câu trả lời"
+"band: one scatter on each side": "dải: một độ xê dịch về mỗi phía"
+"thick line: seed 10": "đường đậm: hạt giống 10"
+"dashed: the true value 3.1416": "nét đứt: giá trị đúng 3.1416"
+"Fifty thin lines, one for each seed, show the answer for pi while points are added from 50 to 6400. On the left they lie far apart, between 2.6 and 3.7, and to the right they come together at 3.14. A shaded band, which becomes narrow in the same way, holds about two thirds of them. One line, the one with the seed 10, is thick.": "Năm mươi đường mảnh, mỗi hạt giống một đường, cho câu trả lời của pi khi số điểm tăng từ 50 đến 6400. Bên trái chúng nằm cách xa nhau, từ 2,6 đến 3,7, và về bên phải chúng chụm lại ở 3,14. Một dải màu hẹp dần theo cùng kiểu chứa chừng hai phần ba số đường. Một đường, đường của hạt giống 10, vẽ đậm."

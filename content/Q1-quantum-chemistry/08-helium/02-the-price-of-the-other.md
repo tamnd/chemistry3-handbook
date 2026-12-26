@@ -74,7 +74,7 @@ For helium with $\zeta = 2$ the push costs 1.25 hartree, and that is 34.0 eV. Wh
 
 ::: example ex:hli-first-order (The first step)
 *Helium without the push has $-4$ hartree. Add the average push.*
-$$ E = -4 + 1.25 = -2.75\ E_\mathrm{h} = -\qty{74.83}{eV}. $$
+$$ E = -4 + \qty{1.25}{} = -\qty{2.75}{}\ E_\mathrm{h} = -\qty{74.83}{eV}. $$
 The atom has 79.005 eV, so 4.17 eV are missing. The error went from 38 % to 5 %.
 
 *What does the first electron cost?* The ion that is left has $-54.42$ eV. So this step says $74.83 - 54.42 = 20.41$ eV, and the table says 24.59 eV. The error of 4.17 eV looks small beside 79 and large beside 24.6. It is the same error.

@@ -1,0 +1,3 @@
+"$[\\mathrm{In}]_0\\;(\\mathrm{\\text{µmol/L}})$": "$[\\mathrm{In}]_0\\;(\\mathrm{\\text{µmol/L}})$"
+"$t_\\mathrm{wait}\\;(\\mathrm{min})$": "$t_\\mathrm{wait}\\;(\\mathrm{min})$"
+"The wait in minutes against the amount of the inhibitor from 0 to 8 micromol per litre. A straight line through zero. At 3.6 micromol per litre the wait is 30 minutes, and at 7.2 it is 60.": "Thời gian chờ tính bằng phút theo lượng chất ức chế từ 0 đến 8 micrômol trên lít. Một đường thẳng đi qua 0. Ở 3,6 micrômol trên lít, thời gian chờ là 30 phút, và ở 7,2 là 60 phút."

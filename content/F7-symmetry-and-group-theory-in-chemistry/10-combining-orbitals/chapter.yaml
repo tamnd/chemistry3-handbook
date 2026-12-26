@@ -1,0 +1,43 @@
+title: "Combining Orbitals"
+budget: 42
+concepts: [projection-operator, symmetry-adapted-combination]
+figures:
+  - f7-10-opening-two-peaks-four-bonds
+  - f7-10-three-views-benzene-orbitals
+  - f7-10-four-drummers
+  - f7-10-touches-but-cannot-meet
+  - f7-10-two-that-meet
+  - f7-10-overlap-of-equal-rows
+  - f7-10-rows-on-both-sides
+  - f7-10-error-neighbour-only
+  - f7-10-check-can-they-meet
+  - f7-10-one-becomes-many
+  - f7-10-multiply-and-add
+  - f7-10-three-from-three
+  - f7-10-start-from-another-atom
+  - f7-10-wrong-row-gives-zero
+  - f7-10-does-it-behave
+  - f7-10-check-which-combination
+  - f7-10-water-diagram-by-rows
+  - f7-10-clouds-of-water
+  - f7-10-the-lonely-one
+  - f7-10-ammonia-diagram-by-rows
+  - f7-10-top-cloud-of-ammonia
+  - f7-10-symmetry-gives-no-energy
+  - f7-10-check-line-or-no-line
+  - f7-10-methane-one-and-three
+  - f7-10-four-bonds-from-one-and-three
+  - f7-10-two-true-pictures
+  - f7-10-error-hybrid-is-a-thing
+  - f7-10-d6h-from-smaller
+  - f7-10-six-atoms-under-moves
+  - f7-10-six-combinations
+  - f7-10-one-two-two-one
+  - f7-10-square-of-four
+  - f7-10-check-ring-of-five
+  - f7-10-lab-cards-on-a-ring
+  - f7-10-problem-hydrogen-ring
+  - f7-10-summary-same-row
+sims: []
+data: [F7/character-tables]
+sources: [kramida2024, linstrom2026, marie2024, nakiboglu2003, ncibenzene2024, poisoncontrolfirstaid2026]

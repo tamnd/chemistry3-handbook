@@ -72,7 +72,7 @@ Another kind counts more than you would think.
 Somebody is in a hurry and tests 2.00 g of benzoic acid that still holds 0.03 g of water, 1.5 percent of the mass. What amount fraction is this?
 
 Benzoic acid has 122.1 g/mol, so there are 2.00/122.1 = 0.0164 mol of it. Water has 18.0 g/mol, and 0.03 g of it are 0.0017 mol. Of all the molecules,
-$$ x = \frac{0.0017}{0.0164 + 0.0017} = 0.09 $$
+$$ x = \frac{\qty{0.0017}{}}{\qty{0.0164}{} + \qty{0.0017}{}} = \qty{0.09}{} $$
 are water. By mass they are 1.5 percent, by number 9 percent, because a molecule of water is so light (@fig:mel-water-light). If all of this water stayed in the melt, the end of the melting would fall by more than 6 degrees. In an open tube a part of it escapes, and nobody knows how much, so the number that comes out says nothing about the solid. That is why the powder is dried before it is melted.
 :::
 

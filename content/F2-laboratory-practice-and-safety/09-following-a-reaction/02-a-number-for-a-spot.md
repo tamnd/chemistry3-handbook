@@ -32,9 +32,9 @@ The friends measure again. The first front stood at 52 mm, the second one at 88 
 On a strip the front is 52 mm above the start, a yellow spot is at 13 mm and a blue one at 36 mm. What are the two numbers, and how many digits do they deserve?
 
 The division gives
-$$ \frac{\qty{13}{mm}}{\qty{52}{mm}} = 0.250, \qquad \frac{\qty{36}{mm}}{\qty{52}{mm}} = 0.692. $$
+$$ \frac{\qty{13}{mm}}{\qty{52}{mm}} = \qty{0.250}{}, \qquad \frac{\qty{36}{mm}}{\qty{52}{mm}} = \qty{0.692}{}. $$
 Now the ruler. Take 0.5 mm as the uncertainty of each length. In a quotient the relative uncertainties count, and for errors that know nothing of each other their squares add (@sec:the-mean-of-many). For the blue spot
-$$ \frac{\qty{0.5}{mm}}{\qty{36}{mm}} = 0.0139, \qquad \frac{\qty{0.5}{mm}}{\qty{52}{mm}} = 0.0096, \qquad \sqrt{0.0139^2 + 0.0096^2} = 0.0169. $$
+$$ \frac{\qty{0.5}{mm}}{\qty{36}{mm}} = \qty{0.0139}{}, \qquad \frac{\qty{0.5}{mm}}{\qty{52}{mm}} = \qty{0.0096}{}, \qquad \sqrt{\qty{0.0139}{}^2 + \qty{0.0096}{}^2} = \qty{0.0169}{}. $$
 This is 1.7 percent of 0.692, so the result is $0.692 \pm 0.012$. For the yellow spot the same steps give $0.250 \pm 0.010$.
 
 The third digit is worth nothing. Write 0.25 and 0.69. Two digits are what a ruler can give, and tables print two.
@@ -62,7 +62,7 @@ The front is marked at once (a), or it is guessed when the paper is dry (b).
 
 ::: example ex:tlc-front-forgotten (A guess that costs a digit)
 Somebody hangs the strip up to dry and draws the front from memory, 48 mm above the start. In truth it was at 52 mm. The yellow spot at 13 mm then gets
-$$ \frac{\qty{13}{mm}}{\qty{48}{mm}} = 0.27 $$
+$$ \frac{\qty{13}{mm}}{\qty{48}{mm}} = \qty{0.27}{} $$
 in place of 0.25. For the blue one it is $36/48 = 0.75$ in place of 0.69. All the numbers of this strip are too large by the same factor, $52/48 = 1.083$, that is by 8 percent.
 
 This is a bias, and no repeated reading of the strip will show it. The spots look good, the ruler is good, and the numbers are wrong.

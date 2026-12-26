@@ -1,0 +1,13 @@
+name_on_the_page,name_today,density_if_hydrogen_is_1,density_if_hydrogen_is_2
+Hydrogen,hydrogen,1,2
+Oxygen,oxygen,16,32
+Electrised Oxygen,ozone,64,128
+Sulphur below 1000°,sulfur vapour below 1000 °C,96,192
+Sulphur above 1000°,sulfur vapour above 1000 °C,32,64
+Chlorine,chlorine,35.5,71
+Bromine,bromine vapour,80,160
+Arsenic,arsenic vapour,150,300
+Mercury,mercury vapour,100,200
+Water,water,9,18
+Hydrochloric Acid,hydrogen chloride,18.25,36.5
+Acetic Acid,acetic acid,30,60

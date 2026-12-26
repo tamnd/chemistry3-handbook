@@ -1,0 +1,16 @@
+key: manabe1967
+type: article
+authors:
+  - "Syukuro Manabe"
+  - "Richard T. Wetherald"
+title: "Thermal Equilibrium of the Atmosphere with a Given Distribution of Relative Humidity"
+journal: "Journal of the Atmospheric Sciences"
+volume: "24"
+number: "3"
+year: 1967
+pages: "241-259"
+doi: "10.1175/1520-0469(1967)024<0241:TEOTAW>2.0.CO;2"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/06: "About 2 degrees for a doubling, with water vapour that follows the temperature."

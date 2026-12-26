@@ -1,0 +1,48 @@
+# F7, chapter 10. The four filled outer orbitals of ammonia. The still picture is figs/F7/f7-10-top-cloud-of-ammonia.py.
+# The sizes are only a sketch. The prices are those of the text; the one of 2a1 is computed.
+uses: space
+inputs:
+  - key: level
+    label: {en: "Orbital, counted from the lowest", vi: "Orbital, đếm từ mức thấp nhất"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: cost
+    label: {en: "Price of one electron, eV", vi: "Giá của một electron, eV"}
+    digits: 2
+  - key: electrons
+    label: {en: "Electrons with this price", vi: "Số electron có cùng giá này"}
+    digits: 0
+say:
+  low:
+    en: "All signs are equal, and the electrons sit mostly at the nitrogen atom. The price of this level is computed."
+    vi: "Mọi dấu đều giống nhau, và các electron ở chủ yếu tại nguyên tử nitơ. Giá của mức này là giá tính được."
+  pair:
+    en: "This is one member of the pair 1e. The other one has the same price, so four electrons share it."
+    vi: "Đây là một thành viên của cặp 1e. Thành viên kia có cùng giá, nên bốn electron có chung giá này."
+  top:
+    en: "The large part stands where the drawing with lines has its two dots."
+    vi: "Phần lớn nằm ở chỗ mà hình vẽ bằng nét có hai dấu chấm."
+checks:
+  - in: {level: 1, turn: 0, tilt: 0}
+    out: {cost: 26.8, electrons: 2, say: low}
+  - in: {level: 2, turn: 0, tilt: 0}
+    out: {cost: 16.6, electrons: 4, say: pair}
+  - in: {level: 3, turn: 0, tilt: 0}
+    out: {cost: 16.6, electrons: 4, say: pair}
+  - in: {level: 4, turn: 0, tilt: 0}
+    out: {cost: 10.93, electrons: 2, say: top}

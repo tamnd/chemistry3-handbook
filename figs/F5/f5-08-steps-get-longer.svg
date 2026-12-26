@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-08-steps-get-longer from figs/F5/f5-08-choose.py, function longer; fig:mny-longer -->
-<metadata id="m3-figure">{"name": "f5-08-steps-get-longer", "source": "figs/F5/f5-08-choose.py", "function": "longer", "labels": ["fig:mny-longer"], "sha256": "6e970cbfeeaaf17445a8b17cb665723537034930e7d22eac76ed7275bc155466", "kind": "graph", "alt": "The length of a step against time, with powers of ten on both axes. The dots of the steps that the program chose climb from a billionth of a second to about 5,000 seconds. The line of the longest safe step of the other method falls to 0.0002 seconds and stays there."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-steps-get-longer", "source": "figs/F5/f5-08-choose.py", "function": "longer", "labels": ["fig:mny-longer"], "sha256": "403dc50c54536275bb8d8340bc37b4fb83419c1efb8e8b9c8cdb0238290ee182", "kind": "graph", "alt": "The length of a step against time, with powers of ten on both axes. The dots of the steps that the program chose begin at a few millionths of a second, dip a little, and then climb to about 5,000 seconds. The line of the longest safe step of the other method falls to 0.0002 seconds and stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

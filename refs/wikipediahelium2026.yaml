@@ -1,0 +1,11 @@
+key: wikipediahelium2026
+type: web
+title: "Helium"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Helium
+accessed: 2026-12-24
+open: true
+note: Helium stays liquid down to 0 K at normal pressure, because the energy of its zero-point motion is too large for a crystal. It becomes a solid at about 25 bar and more, first shown by W. H. Keesom in 1926. It boils at 4.2 K. The year is the year of reading.
+uses:
+  P6/08: "The liquid that no cold can freeze at 1 bar."

@@ -1,5 +1,5 @@
 title: Từ bảng tuần hoàn đến cái cân
-budget: 34
+budget: 32
 concepts: []
 figures:
   - s15-03-two-tiles-one-glass
@@ -40,6 +40,6 @@ sims: []
 data: [S13/element-cards]
 sources: [ciaaw2026, codata2022, lockwood1985, poisoncontrolbattery2026, pubchem2026, robie1995, sibrochure2019]
 source: content/S15-moles-and-equations/03-from-table-to-balance/chapter.yaml
-source_hash: 43b69289
+source_hash: a1ffd693
 translator: agent:vi-2026-12
 reviewed_by: ""

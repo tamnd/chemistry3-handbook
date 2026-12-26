@@ -2,7 +2,7 @@
 # hydrogen, six of bromine and one bromine atom. The still picture is figs/P4/p4-10-run-the-chain.py: 0, 1 and 4 turns.
 inputs:
   - key: half
-    label: {en: "Steps of the wheel", vi: "Số bước của bánh xe"}
+    label: {en: "Steps of the wheel", vi: "Số giai đoạn của bánh xe"}
     min: 0
     max: 12
     step: 1
@@ -20,16 +20,16 @@ readout:
 say:
   none:
     en: "One bromine atom, and no product yet. Go on by one step."
-    vi: "Một nguyên tử bromine, và chưa có sản phẩm. Hãy đi thêm một bước."
+    vi: "Một nguyên tử bromine, và chưa có sản phẩm. Hãy đi thêm một giai đoạn."
   half:
     en: "Step 2 has run. The bromine atom is bound now, and a hydrogen atom is on its way in its place."
-    vi: "Bước 2 đã xảy ra. Nguyên tử bromine giờ đã liên kết, và một nguyên tử hydrogen bay đi thay chỗ nó."
+    vi: "Giai đoạn 2 đã xảy ra. Nguyên tử bromine giờ đã ở trong một phân tử, và một nguyên tử hydrogen bay đi thay nó."
   full:
     en: "Step 3 has run. A bromine atom is back, and there are {hbr} molecules of product from one start."
-    vi: "Bước 3 đã xảy ra. Lại có một nguyên tử bromine, và có {hbr} phân tử sản phẩm từ một lần khởi đầu."
+    vi: "Giai đoạn 3 đã xảy ra. Lại có một nguyên tử bromine, và có {hbr} phân tử sản phẩm từ một lần khởi đầu."
   done:
     en: "Six turns, twelve molecules of product, and the bromine atom is still there. Only the partners have run out."
-    vi: "Sáu vòng, mười hai phân tử sản phẩm, và nguyên tử bromine vẫn còn đó. Chỉ có các chất tham gia là đã hết."
+    vi: "Sáu vòng, mười hai phân tử sản phẩm, và nguyên tử bromine vẫn còn đó. Chỉ có các chất phản ứng là đã hết."
 # In every state the box holds 12 hydrogen atoms and 13 bromine atoms.
 checks:
   - in: {half: 0}

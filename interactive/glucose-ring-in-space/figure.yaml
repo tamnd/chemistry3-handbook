@@ -1,0 +1,45 @@
+# B1, chapter 10. The two rings of glucose as models, to turn. The readout is the angle between the bond from carbon 1 to its OH group and
+# the level of the ring, with the sign minus for a bond that goes down. The still picture is figs/B1/b1-10-glucose-ring-in-space.py.
+uses: space
+inputs:
+  - key: form
+    label: {en: "Form: 1 is β, 2 is α", vi: "Dạng: 1 là β, 2 là α"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -45
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 14
+readout:
+  - key: rise
+    label: {en: "Bond from carbon 1 to its OH, above the level of the ring", vi: "Liên kết từ carbon số 1 ra OH, so với mặt phẳng của vòng"}
+    unit: "°"
+    digits: 0
+say:
+  beta:
+    en: "In β the bond to the OH group of carbon 1 leaves the ring at its edge. All large groups do the same."
+    vi: "Ở dạng β, liên kết ra nhóm OH của carbon số 1 rời vòng ở mép. Mọi nhóm lớn khác cũng vậy."
+  alpha:
+    en: "In α the bond to the OH group of carbon 1 goes almost straight down. The other groups stay at the edge."
+    vi: "Ở dạng α, liên kết ra nhóm OH của carbon số 1 đi gần như thẳng xuống. Các nhóm khác vẫn ở mép."
+  above:
+    en: "You look on the flat side of the ring. From here the two forms look nearly the same. Tilt the ring back to see the difference."
+    vi: "Bạn nhìn vào mặt phẳng của vòng. Từ đây hai dạng trông gần giống nhau. Hãy nghiêng vòng trở lại để thấy điểm khác."
+# From a second program (Python with numpy) with the same places.
+checks:
+  - in: {form: 1, turn: -45, tilt: 14}
+    out: {rise: 22.19812370423, say: beta}
+  - in: {form: 2, turn: -45, tilt: 14}
+    out: {rise: -84.11811860219, say: alpha}
+  - in: {form: 2, turn: 30, tilt: 90}
+    out: {rise: -84.11811860219, say: above}

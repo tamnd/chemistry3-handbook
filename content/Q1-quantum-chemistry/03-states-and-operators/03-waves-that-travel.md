@@ -57,7 +57,7 @@ Does it agree with what we have? The energy of motion is $p^2/2m$. Let $\hat p$ 
 
 ::: example ex:ope-one-electronvolt (An electron of 1 eV)
 From $E = \hbar^2k^2/2m_\mathrm{e}$ with 0.0381 eV nm² we get
-$$ k = \sqrt{\frac{1}{0.0381}} = \qty{5.12}{}\ \text{per nm}. $$
+$$ k = \sqrt{\frac{1}{\qty{0.0381}{}}} = \qty{5.12}{}\ \text{per nm}. $$
 The wavelength is $2\pi/5.123 = 1.226$ nm. The momentum is $\hbar k = 5.40\times10^{-25}$ kg m/s. Divided by the mass this is $5.93\times10^5$ m/s, or 593 km in each second. With 3 eV the wave number is $\sqrt3$ times as large, 8.87 per nm, and the wave has 0.708 nm.
 :::
 

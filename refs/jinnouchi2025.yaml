@@ -1,0 +1,18 @@
+key: jinnouchi2025
+type: article
+authors:
+  - "Ryosuke Jinnouchi"
+  - "Ferenc Karsai"
+  - "Georg Kresse"
+title: "Absolute standard hydrogen electrode potential and redox potentials of atoms and molecules: machine learning aided first principles calculations"
+journal: "Chemical Science"
+volume: "16"
+year: 2025
+pages: "2335-2343"
+doi: "10.1039/d4sc03378g"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11702039/
+accessed: 2026-12-24
+open: true
+note: "CC BY 3.0. Read as the full text of Europe PMC. Its computed value of 4.52 V was corrected later to 4.42 V, see jinnouchi2025a; the book uses only the corrected numbers."
+uses:
+  P7/14: "The cycle, the measured 4.44 V with a surface, the range of the published values, and the meaning of the two kinds of numbers."

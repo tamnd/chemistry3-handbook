@@ -1,0 +1,14 @@
+key: sanger1945
+type: article
+authors: [Frederick Sanger]
+title: "The free amino groups of insulin"
+journal: Biochemical Journal
+volume: 39
+number: 5
+year: 1945
+pages: "507-515"
+doi: 10.1042/bj0390507
+open: true
+note: "We know it by its title and by its record at Crossref. We did not read the paper."
+uses:
+  O2/11: "That the first amino acid of insulin was marked in 1945."

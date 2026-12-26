@@ -52,9 +52,9 @@ The average as a balance. Cut the cloud out of cardboard and put a finger under 
 The box has the length 1 nm. For level 2 the average place is 0.500 nm, by the table above.
 
 How often is an electron found near it, from 0.45 to 0.55 nm? With @eq:box-chance and $j = 2$ the two sines are those of 396° and 324°, which are $0.5878$ and $-0.5878$:
-$$ P = 0.1 - \frac{2 \times 0.5878}{4\pi} = \qty{0.0065}{}. $$
+$$ P = \qty{0.1}{} - \frac{2 \times \qty{0.5878}{}}{4\pi} = \qty{0.0065}{}. $$
 For $j = 1$ they are the sines of 198° and 162°, which are $-0.3090$ and $0.3090$:
-$$ P = 0.1 + \frac{2 \times 0.3090}{2\pi} = \qty{0.198}{}. $$
+$$ P = \qty{0.1}{} + \frac{2 \times \qty{0.3090}{}}{2\pi} = \qty{0.198}{}. $$
 :::
 
 So of your 1000 electrons in level 2 you find six or seven near the average. In level 1 you find 198 there, with the same average. If you predicted "0.5" and then "many", you are in good company. The word *expectation value* invites it. But it is the value that you should *not* expect from a single try (@fig:ope-average-of-nowhere). The families of a village may have 1.7 children on average, and no family has 1.7 children.

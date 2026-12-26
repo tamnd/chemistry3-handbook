@@ -1,0 +1,5 @@
+"state $a$\\strut": "trạng thái $a$\\strut"
+"state $b$\\strut": "trạng thái $b$\\strut"
+"electron 1\\strut": "electron 1\\strut"
+"electron 2\\strut": "electron 2\\strut"
+"A table with two rows and two columns. The rows are electron 1 and electron 2, the columns are the state a and the state b. A full blue diagonal from the upper left to the lower right has the sign plus, a broken orange one from the upper right to the lower left has the sign minus.": "Một bảng có hai hàng và hai cột. Hai hàng là electron 1 và electron 2, hai cột là trạng thái a và trạng thái b. Một đường chéo xanh lam nét liền, từ góc trên bên trái đến góc dưới bên phải, mang dấu cộng. Một đường chéo cam nét đứt, từ góc trên bên phải đến góc dưới bên trái, mang dấu trừ."

@@ -1,0 +1,13 @@
+key: jahnteller1937
+type: article
+title: "Stability of Polyatomic Molecules in Degenerate Electronic States. I. Orbital Degeneracy"
+authors: [H. A. Jahn, E. Teller]
+journal: Proceedings of the Royal Society of London A
+volume: 161
+pages: 220-235
+year: 1937
+doi: 10.1098/rspa.1937.0142
+open: false
+note: "Not opened. The title and the pages come from the registry of the DOI."
+uses:
+  F7/12: "The first paper on the theorem."

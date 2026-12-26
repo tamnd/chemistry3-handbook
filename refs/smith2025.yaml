@@ -1,0 +1,13 @@
+key: smith2025
+type: article
+authors: [M. P. Smith, L. E. Ball, B. Klumperman]
+title: "The RAFT-Mediated Synthesis of Poly(styrene-co-maleic acid) through Direct Copolymerization of Maleic Acid"
+journal: "Macromolecules"
+volume: "58"
+pages: "8409-8418"
+year: 2025
+doi: "10.1021/acs.macromol.5c01372"
+open: true
+note: "Read in part: the ratios of styrene with maleic anhydride when the unit before the end is counted. CC BY 4.0."
+uses:
+  M1/09: "A pair in which the unit before the end matters."

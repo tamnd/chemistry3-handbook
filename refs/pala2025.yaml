@@ -1,0 +1,23 @@
+key: pala2025
+type: article
+authors:
+  - "Nicolas Pala"
+  - "Katrin Vorkamp"
+  - "Rossana Bossi"
+  - "Anders Bignert"
+  - "Giacomo Traversa"
+  - "Davide Fugazza"
+  - "Stefania Ancora"
+  - "Nicoletta Ademollo"
+  - "Davide Baroni"
+  - "Simonetta Corsolini"
+title: "Temporal trends of persistent organic pollutants (POPs) and perfluoroalkyl substances (PFAS) in Adèlie penguin (Pygoscelis adeliae) eggs from the Ross Sea (Antarctica), including their relationship with climate parameters"
+journal: "Environmental Pollution"
+volume: "373"
+year: 2025
+pages: "126130"
+doi: "10.1016/j.envpol.2025.126130"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "Fifty eggs of Adelie penguins of the Ross Sea from 1997 to 2021: DDE falls, but not by enough to be sure."

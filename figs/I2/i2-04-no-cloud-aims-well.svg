@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i2-04-no-cloud-aims-well from figs/I2/i2-04-no-cloud-aims-well.py, function no_cloud_aims_well; fig:cfs-angles -->
-<metadata id="m3-figure">{"name": "i2-04-no-cloud-aims-well", "source": "figs/I2/i2-04-no-cloud-aims-well.py", "function": "no_cloud_aims_well", "labels": ["fig:cfs-angles"], "sha256": "1ea0844bad1907879b1a18546a9d2195bf2b5417e64d5fee517eff8ec5f77e22", "kind": "orbital", "alt": "Two cuts through a tetrahedral complex, in the plane of two charges and the upright axis. On the left a lobe of xy lies flat, and the line to the nearest charge is 35.3 degrees away from it. On the right a lobe of z squared stands upright, and the nearest charge is 54.7 degrees away."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-no-cloud-aims-well", "source": "figs/I2/i2-04-no-cloud-aims-well.py", "function": "no_cloud_aims_well", "labels": ["fig:cfs-angles"], "sha256": "58dffb2da80c1e0635b115c3b60f5b002f209738c8937be5a85834fd0eb59622", "kind": "orbital", "alt": "Two cuts through a tetrahedral complex, in the plane of two charges and the upright axis. On the left a lobe of xy lies flat, and the line to the nearest charge is 35.3 degrees away from it. On the right a lobe of z squared stands upright, and the nearest charge is 54.7 degrees away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

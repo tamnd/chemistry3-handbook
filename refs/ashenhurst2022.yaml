@@ -8,3 +8,5 @@ url: https://www.masterorganicchemistry.com/2022/10/27/saponification-of-esters/
 accessed: 2026-12-23
 open: true
 note: "Read for its note on Polanyi and Szabo 1934: the bond between oxygen and the C=O group opens, and amyl alcohol did not exchange its oxygen-18 with the water."
+uses:
+  O3/01: "What Polanyi and Szabo found, and the control with the alcohol alone."

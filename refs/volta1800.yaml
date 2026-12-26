@@ -9,3 +9,5 @@ pages: "403-431"
 doi: 10.1098/rstl.1800.0018
 open: true
 note: A letter in French to Joseph Banks, with an English title. The first page of the letter was read, at Crossref; the translation in the text is ours.
+uses:
+  P7/02: "The letter on the pile: its title and its first page."

@@ -29,7 +29,7 @@ inputs:
     start: 16
 readout:
   - key: near
-    label: {en: "Nearest neighbours of this ion", vi: "Số ion gần nhất của ion này"}
+    label: {en: "Nearest neighbours of this ion", vi: "Số láng giềng gần nhất của ion này"}
     digits: 0
   - key: m
     label: {en: "Madelung constant, per formula unit", vi: "Hằng số Madelung, cho một đơn vị công thức"}
@@ -46,7 +46,7 @@ say:
     vi: "Caesium chloride: tám ion quanh mỗi ion, ở các đỉnh của một hình lập phương."
   fluorite:
     en: "Fluorite: eight fluoride ions around the metal, but four metal ions around a fluoride. There are twice as many fluorides."
-    vi: "Fluorite: tám ion fluoride quanh kim loại, nhưng bốn ion kim loại quanh một fluoride. Số fluoride nhiều gấp đôi."
+    vi: "Fluorit: tám ion fluoride quanh kim loại, nhưng bốn ion kim loại quanh một fluoride. Số fluoride nhiều gấp đôi."
 # For the cell the neighbours are those of a metal ion. By hand: 2.519392/3 = 0.839797.
 checks:
   - in: {pattern: 0, show: 1}

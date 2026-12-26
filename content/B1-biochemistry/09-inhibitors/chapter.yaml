@@ -1,0 +1,36 @@
+title: "Inhibitors"
+budget: 38
+concepts: [enzyme-inhibitor, competitive-inhibition, irreversible-inhibition]
+figures:
+  - b1-09-opening-where-the-label-went
+  - b1-09-three-views-fructose
+  - b1-09-runs-with-brakes
+  - b1-09-field-three-brakes
+  - b1-09-check-find-the-brake
+  - b1-09-same-seat-other-seat
+  - b1-09-more-substrate-wins
+  - b1-09-slide-inhibitor
+  - b1-09-apparent-km-line
+  - b1-09-check-which-brake
+  - b1-09-slower-hands
+  - b1-09-where-the-other-seat-is
+  - b1-09-check-excess
+  - b1-09-aspirin-in-place
+  - b1-09-acetyl-moves
+  - b1-09-door-is-blocked
+  - b1-09-penicillin-ring
+  - b1-09-penicillin-opens
+  - b1-09-lost-for-good
+  - b1-09-new-ones-come
+  - b1-09-check-washing
+  - b1-09-copy-of-the-top
+  - b1-09-statin-in-the-seat
+  - b1-09-how-tight
+  - b1-09-check-copied-part
+  - b1-09-lab-wrong-discs
+  - b1-09-error-every-brake-is-on-the-seat
+  - b1-09-problem-unknown-brake
+  - b1-09-summary-brakes
+sims: []
+data: [michaelis-menten-1913, two-medicines]
+sources: []

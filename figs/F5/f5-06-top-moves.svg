@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-06-top-moves from figs/F5/f5-06-tail.py, function moves; fig:pks-top-moves -->
-<metadata id="m3-figure">{"name": "f5-06-top-moves", "source": "figs/F5/f5-06-tail.py", "function": "moves", "labels": ["fig:pks-top-moves"], "sha256": "8923caa86e8a99295dbf4f96b2237ef843c72885c01c63ca90ddc7c297e930d2", "kind": "graph", "alt": "Left: the place of the top against tau. It climbs from 0 to 1.21 sigma at tau 3, fast at first and then slower. Right: four peaks with tau 0.5, 1, 2 and 3. Their tops, marked with dots, all lie on the falling flank of the dashed bell without a tail."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-top-moves", "source": "figs/F5/f5-06-tail.py", "function": "moves", "labels": ["fig:pks-top-moves"], "sha256": "c81019148dca6cfe4fedbc64b608e21ce804c47af0af872b54c3a75bdbe785d1", "kind": "graph", "alt": "Left: the place of the top against tau. It climbs from 0 to 1.21 sigma at tau 3, fast at first and then slower. Right: four peaks with tau 0.5, 1, 2 and 3. Their tops, marked with dots, all lie on the falling flank of the dashed bell without a tail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: tafel1905
+type: article
+authors: [Julius Tafel]
+title: "Über die Polarisation bei kathodischer Wasserstoffentwicklung"
+journal: Zeitschrift für Physikalische Chemie
+volume: 50
+number: 1
+year: 1905
+pages: "641-712"
+doi: 10.1515/zpch-1905-5043
+open: false
+note: Only the title and the place were read, at Crossref. What the paper found is told from wikipediatafel2026.
+uses:
+  P7/07: "The date and the title of the paper with the line."

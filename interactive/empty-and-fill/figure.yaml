@@ -2,13 +2,13 @@
 # Only the gas in the space of the flask is counted. The still picture is figs/F2/f2-11-fill-and-empty.py.
 inputs:
   - key: share
-    label: {en: "Left by the pump each time, in percent", vi: "Phần còn lại sau mỗi lần hút, phần trăm"}
+    label: {en: "Left by the pump each time, in percent", vi: "Mỗi lần bơm để lại, phần trăm"}
     min: 1
     max: 20
     step: 1
     start: 1
   - key: steps
-    label: {en: "How many times", vi: "Số lần làm"}
+    label: {en: "How many times", vi: "Số bước"}
     min: 0
     max: 6
     step: 1
@@ -30,10 +30,10 @@ say:
     vi: "Còn hơn một phần nghìn. Với chất phản ứng với từng vết oxygen, chừng ấy có thể vẫn là quá nhiều."
   little:
     en: "Less than one part in a thousand is left. Each new step multiplies by the same share."
-    vi: "Còn chưa đến một phần nghìn. Mỗi lần làm thêm lại nhân với đúng tỉ lệ ấy."
+    vi: "Còn chưa đến một phần nghìn. Mỗi bước mới lại nhân với đúng phần ấy."
   million:
     en: "One part in a million or less. Now a small leak brings in more than the pump has left."
-    vi: "Còn một phần triệu hoặc ít hơn. Lúc này, một chỗ hở nhỏ đưa vào còn nhiều hơn phần bơm để sót."
+    vi: "Còn một phần triệu hoặc ít hơn. Lúc này, một chỗ rò nhỏ đem vào nhiều hơn phần mà bơm để lại."
 checks:
   - in: {share: 1, steps: 0}
     out: {one: 1, left: 8400000, say: air}

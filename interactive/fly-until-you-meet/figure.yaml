@@ -20,23 +20,23 @@ readout:
     unit: "nm"
     digits: 0
   - key: often
-    label: {en: "Meetings in one nanosecond", vi: "Số lần gặp trong một nanô giây"}
+    label: {en: "Meetings in one nanosecond", vi: "Số cuộc gặp trong một nanôgiây"}
     unit: ""
     digits: 2
   - key: met
-    label: {en: "Meetings in the window", vi: "Số lần gặp trong khung"}
+    label: {en: "Meetings in the window", vi: "Số cuộc gặp trong khung"}
     unit: ""
     digits: 0
 say:
   all:
     en: "The free path is {path} nm. All eight meetings lie in the window."
-    vi: "Quãng đường tự do là {path} nm. Cả tám lần gặp đều nằm trong khung."
+    vi: "Quãng đường tự do là {path} nm. Cả tám cuộc gặp đều nằm trong khung."
   some:
     en: "The free path is {path} nm. The molecule leaves the window after {met} meetings."
-    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung sau {met} lần gặp."
+    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung sau {met} cuộc gặp."
   none:
     en: "The free path is {path} nm. The molecule leaves the window before its first meeting."
-    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung trước lần gặp đầu tiên."
+    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung trước cuộc gặp đầu tiên."
 # By hand at 1 bar and 0.37 nm: 1.380649e-23 x 298.15 / (1.41421 x 3.14159 x 0.1369e-18 x 1e5) = 6.768e-8 m, and 474.7/67.68 = 7.01. The first way
 # has 0.42 free paths at 18 degrees. It reaches the edge at 500/cos 18 = 525.7 nm, which is a free path of 1252 nm, below 0.054 bar.
 checks:

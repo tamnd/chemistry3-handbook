@@ -1,0 +1,16 @@
+key: bretz2012
+type: article
+authors: [Stacey Lowery Bretz, Kimberly J. Linenberger]
+title: "Development of the enzyme-substrate interactions concept inventory"
+journal: Biochemistry and Molecular Biology Education
+volume: 40
+number: 4
+year: 2012
+pages: 229-233
+doi: 10.1002/bmb.20622
+url: https://doi.org/10.1002/bmb.20622
+accessed: 2026-12-24
+open: true
+note: "The summary was read, the paper was not: a test of 15 questions, given to 707 students."
+uses:
+  B1/07: "The test that found the wrong ideas."

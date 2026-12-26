@@ -1,0 +1,14 @@
+key: johnson1999
+type: article
+authors: [David A. Johnson, Peter G. Nelson]
+title: "Ligand Field Stabilization Energies of the Hexaaqua 3+ Complexes of the First Transition Series"
+journal: Inorganic Chemistry
+volume: 38
+pages: 4949-4955
+year: 1999
+doi: 10.1021/ic990426i
+accessed: 2026-12-24
+open: false
+note: "Only the abstract was read."
+uses:
+  I2/07: "The finding that the line without a hump does not pass through the points of d0 when the ligands change the repulsion between the electrons."

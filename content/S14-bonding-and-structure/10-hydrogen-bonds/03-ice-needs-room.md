@@ -34,7 +34,7 @@ The same molecules now need less room. This is the whole secret: **ice floats be
 One cubic centimetre of ice at 0 °C has 0.9167 g [@iapws2009], and one of water at 0 °C has 0.9998 g [@nistfluid2026].
 
 *One molecule.* A mole of water has 18.015 g and $6.022 \times 10^{23}$ molecules. In ice one molecule has the room
-$$ \frac{18.015}{0.9167 \times 6.022 \times 10^{23}} = 3.26 \times 10^{-23} \text{ cm}^3 = 0.0326 \text{ nm}^3, $$
+$$ \frac{\qty{18.015}{}}{\qty{0.9167}{} \times \qty{6.022}{} \times 10^{23}} = \qty{3.26}{} \times 10^{-23} \text{ cm}^3 = \qty{0.0326}{} \text{ nm}^3, $$
 and in water 0.0299 nm³ in the same way.
 
 *Compare.* $0.0326/0.0299 = 1.09$. Ice needs 9 percent more room.

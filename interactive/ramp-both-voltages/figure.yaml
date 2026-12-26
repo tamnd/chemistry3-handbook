@@ -1,0 +1,46 @@
+# A3, chapter 10. Three ions between four rods, followed for 14 swings, while both voltages go up in one ratio.
+# The rods stand 4 mm from the middle and the voltage swings 1.5 million times in a second, as in figs/A3/_a3_10_model.py. The still picture is figs/A3/a3-10-three-ions-three-paths.py.
+inputs:
+  - key: volt
+    label: {en: "Height of the swinging voltage", vi: "Biên độ của điện áp dao động"}
+    unit: "V"
+    min: 300
+    max: 700
+    step: 1
+    start: 507
+readout:
+  - key: steady
+    label: {en: "Steady voltage, always 0.160 of it", vi: "Điện áp không đổi, luôn bằng 0,160 lần"}
+    unit: "V"
+    digits: 1
+  - key: middle
+    label: {en: "Mass over charge at the tip of the triangle", vi: "Khối lượng trên điện tích ở đỉnh tam giác"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "None of the three ions is left. The rods let another mass pass now."
+    vi: "Không còn ion nào trong ba ion. Lúc này bốn thanh cho một khối lượng khác đi qua."
+  only138:
+    en: "Only 138 is left. The two heavier ions have hit a rod."
+    vi: "Chỉ còn ion 138. Hai ion nặng hơn đã chạm vào thanh."
+  only195:
+    en: "Only 195 is left. The lighter ion is lost on the side, and the heavier one above or below."
+    vi: "Chỉ còn ion 195. Ion nhẹ hơn bị mất ở hai bên, còn ion nặng hơn bị mất ở trên hay dưới."
+  only250:
+    en: "Only 250 is left. The two lighter ions have hit a rod."
+    vi: "Chỉ còn ion 250. Hai ion nhẹ hơn đã chạm vào thanh."
+# From the Python program of the still pictures, with 60 steps for each swing.
+checks:
+  - in: {volt: 507}
+    out: {steady: 81.1200000000, middle: 195.0107726735, say: only195}
+  - in: {volt: 350}
+    out: {steady: 56.0000000000, middle: 134.6228213722, say: only138}
+  - in: {volt: 560}
+    out: {steady: 89.6000000000, middle: 215.3965141956, say: none}
+  - in: {volt: 640}
+    out: {steady: 102.4000000000, middle: 246.1674447950, say: only250}
+  - in: {volt: 486}
+    out: {say: none}
+  - in: {volt: 487}
+    out: {say: only195}

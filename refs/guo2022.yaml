@@ -1,0 +1,16 @@
+key: guo2022
+type: article
+authors: [Hao-Bo Guo, Alexander Perminov, Selemon Bekele, Gary Kedziora, others]
+title: "AlphaFold2 models indicate that protein sequence determines both structure and dynamics"
+journal: "Scientific Reports"
+volume: "12"
+number: "1"
+year: 2022
+pages: "10696"
+doi: "10.1038/s41598-022-14382-9"
+url: https://doi.org/10.1038/s41598-022-14382-9
+accessed: 2026-12-24
+open: true
+note: "Open paper (CC BY 4.0)."
+uses:
+  B1/05: "The usual reading of the score of confidence."

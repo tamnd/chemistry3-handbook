@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.43pt" height="212.47pt" viewBox="0 0 376.43 212.47">
 <!-- figure a2-07-not-rested from figs/A2/a2-07-not-rested.py, function not_rested; fig:shi-not-rested -->
-<metadata id="m3-figure">{"name": "a2-07-not-rested", "source": "figs/A2/a2-07-not-rested.py", "function": "not_rested", "labels": ["fig:shi-not-rested"], "sha256": "6953a5af9bf9a6d9a67c2ed96d094cc09c9c4b11fff5a844959a8234e952e169", "kind": "graph", "alt": "On the left two curves climb towards 1 with time: the CH3 protons reach 0.90 after 3.5 seconds and the ring protons 0.69. On the right two sheets: with a pause of 20 seconds the areas are 4.0 and 6.0, and with 3.5 seconds they are 2.8 and 5.4."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-not-rested", "source": "figs/A2/a2-07-not-rested.py", "function": "not_rested", "labels": ["fig:shi-not-rested"], "sha256": "27c71059a60447abead9d81895956ef5ffecacaec29f17a5a765483a75fb43bd", "kind": "graph", "alt": "On the left two curves climb towards 1 with time: the CH3 protons reach 0.90 after 3.5 seconds and the ring protons 0.69. On the right two sheets: with a pause of 20 seconds the areas are 4.0 and 6.0, and with 3.5 seconds they are 2.8 and 5.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

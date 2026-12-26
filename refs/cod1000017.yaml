@@ -1,0 +1,11 @@
+key: cod1000017
+type: web
+title: "Crystallography Open Database, entry 1000017: corundum, Al2O3"
+publisher: Crystallography Open Database
+year: 1985
+url: https://www.crystallography.net/cod/1000017.html
+accessed: 2026-12-24
+open: true
+note: "R -3 c. From V. G. Tsirelson and co-workers, physica status solidi (a) 87, 1985, pages 425 to 433."
+uses:
+  I2/05: "The six oxygen atoms round an aluminium site at 185.5 and 197.2 pm and the four next aluminium ions at 265.5 and 279.2 pm, computed from the cell."

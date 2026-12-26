@@ -1,0 +1,11 @@
+key: wikipediagalactose2026
+type: web
+title: "Galactose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Galactose"
+accessed: 2026-12-24
+open: true
+note: "Section on the Leloir pathway, with its three principal enzymes."
+uses:
+  B1/10: "A cell turns galactose into a form of glucose."

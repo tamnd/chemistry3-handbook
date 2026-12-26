@@ -1,7 +1,7 @@
 ---
 title: Một dòng cho mọi hỗn hợp
 source: content/A1-quantitative-analysis/04-speciation/04-one-line-for-every-mixture.md
-source_hash: 637d989f
+source_hash: 25fdf49f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mọi thay đổi đều đẩy phần dư về cùng một phía: xuống. Mộ
 Phần dư điện tích dương trong 0,050 mol/L citric acid, khi không có sodium, khi có 0,020 và khi có 0,100 mol/L. Mỗi đường cong đi xuống suốt và cắt mức không một lần. Chỗ cắt là pH.
 :::
 
-::: derivation der:spc-one-ph (Phần dư chỉ giảm) {lean="none: một phép suy ra trên giấy, từ các trọng số của một trung bình"}
+::: derivation der:spc-one-ph (Phần dư chỉ giảm)
 *Điện tích trung bình.* Cho $h$ giảm xuống $h/r$, với $r > 1$. Dạng đã mất $i$ proton có $h^i$ ở mẫu số trong @eq:spc-terms, nên số hạng $t_i$ của nó được nhân với $r^i$.
 
 Trước khi thay đổi, trung bình là $\bar{z}$. Các khoảng cách tính từ một trung bình, mỗi cái nhân với số hạng của nó, cộng lại bằng không:
@@ -48,6 +48,10 @@ $$ \sum_i (i - \bar{z})\,t_i = 0 . $$
 Sau khi thay đổi, các số hạng là $r^i t_i$. Hãy chia tất cả cho $r^{\bar{z}}$. Việc này không đổi tỉ phần nào, và bây giờ mỗi số hạng có hệ số $r^{\,i - \bar{z}}$. Với một dạng nằm trên trung bình cũ, hệ số ấy lớn hơn 1, và với một dạng nằm dưới thì nó nhỏ hơn 1. Vậy các khoảng cách dương được tính nặng hơn trước và các khoảng cách âm nhẹ hơn. Tổng của chúng bây giờ lớn hơn không, và điều đó có nghĩa là trung bình mới nằm trên $\bar{z}$.
 
 *Phần dư.* Khi $h$ giảm thì $-\bar{z}\,c_\mathrm{T}$ giảm, và $-K_\mathrm{w}/h$ cũng vậy. Sodium đứng yên. Vậy $S$ giảm ở mỗi bước, và nó bằng không nhiều nhất ở một pH. Khi $h$ lớn, phần dư dương. Khi $h$ nhỏ, số hạng $-K_\mathrm{w}/h$ làm nó âm. Ở giữa, $S$ không nhảy bậc, nên có đúng một pH như thế.
+:::
+
+::: lean der:spc-one-ph
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều này cho bao nhiêu acid trong một cốc cũng được, mỗi acid có số proton bất kì, và cho mọi lượng sodium hay chloride. Với mỗi hỗn hợp như thế, có đúng một $h$ dương làm cho sổ điện tích khớp. Các hằng số được đưa vào nguyên như thế, là những số dương. Trong cốc nước chanh của bạn chúng lớn bao nhiêu thì chỉ phép đo mới nói được.
 :::
 
 Đây không chỉ là lời an ủi cho người thích chứng minh. Nó cho bạn biết cách tìm. Nếu phần dư ở số bạn đoán là dương thì pH cao hơn. Nếu nó âm thì pH thấp hơn. Bạn không bao giờ phải hỏi nên đi về phía nào, và bạn không thể lạc.

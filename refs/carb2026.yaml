@@ -1,0 +1,11 @@
+key: carb2026
+type: web
+title: "History"
+year: 2026
+publisher: "California Air Resources Board"
+url: https://ww2.arb.ca.gov/about/history
+accessed: 2026-12-24
+open: true
+note: "From the first smog of Los Angeles in 1943 to the rules for cars."
+uses:
+  E2/05: "The first smog of Los Angeles, the wrong suspect and the right one."

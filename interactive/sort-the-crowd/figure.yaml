@@ -1,0 +1,54 @@
+# M1, chapter 3. Twelve large, twelve middle and twelve small coils go through a column of thirty places. At each step a coil goes on one place or
+# rests in a hole. The chance to go on is 0.90, 0.62 and 0.42; these three numbers are chosen, not measured. Each of the five runs has a fixed row
+# of chance numbers. The still picture is figs/M1/m1-03-sort-the-crowd.py.
+inputs:
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 110
+    step: 1
+    start: 0
+  - key: lot
+    label: {en: "Which run", vi: "Lần chạy thứ"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: big
+    label: {en: "Large coils that have left", vi: "Cuộn lớn đã ra ngoài"}
+    digits: 0
+  - key: mid
+    label: {en: "Middle coils that have left", vi: "Cuộn vừa đã ra ngoài"}
+    digits: 0
+  - key: small
+    label: {en: "Small coils that have left", vi: "Cuộn nhỏ đã ra ngoài"}
+    digits: 0
+say:
+  start:
+    en: "All stand at the start. Which colour will be ahead after ten steps?"
+    vi: "Tất cả đứng ở vạch xuất phát. Sau mười bước màu nào sẽ dẫn đầu?"
+  early:
+    en: "The large coils fit into few holes, so they rest less and pull ahead."
+    vi: "Cuộn lớn chui lọt ít lỗ nên ít được nghỉ, và chúng vượt lên trước."
+  first:
+    en: "The large ones come out first. The detector writes its first peak."
+    vi: "Cuộn lớn ra trước. Đầu dò vẽ đỉnh đầu tiên."
+  both:
+    en: "The groups follow each other, large, middle, small. Do they overlap?"
+    vi: "Các nhóm nối đuôi nhau ra: lớn, vừa, nhỏ. Chúng có chồng lên nhau không?"
+  last:
+    en: "The small ones have come home too. They rested most often, and they are last."
+    vi: "Cuộn nhỏ cũng đã về đích. Chúng nghỉ nhiều nhất nên về sau cùng."
+# Counted in Python with the same rows of chance numbers.
+checks:
+  - in: {steps: 0, lot: 1}
+    out: {big: 0, mid: 0, small: 0, say: start}
+  - in: {steps: 20, lot: 1}
+    out: {big: 0, mid: 0, small: 0, say: early}
+  - in: {steps: 45, lot: 1}
+    out: {big: 12, mid: 5, small: 0, say: first}
+  - in: {steps: 60, lot: 2}
+    out: {big: 12, mid: 12, small: 1, say: both}
+  - in: {steps: 110, lot: 3}
+    out: {big: 12, mid: 12, small: 12, say: last}

@@ -1,0 +1,14 @@
+key: beck2020
+type: article
+authors: [Jordan P. Beck, Marc N. Muniz, Cassidy Crickmore, Logan Sizemore]
+title: "Physical chemistry students' navigation and use of models to predict and explain molecular vibration and rotation"
+journal: Chemistry Education Research and Practice
+volume: 21
+number: 2
+year: 2020
+pages: 597-607
+doi: 10.1039/c9rp00285e
+open: false
+note: "Only the summary was read. It says that a sizable fraction of the students mix parts of different models."
+uses:
+  P5/03: "Learners who mix the model of the stick with the model of the spring."

@@ -1,1 +1,0 @@
-- Added: 13 figures in *Measurement and Statistics for Chemists*, Chapters 1, 4, 6, 7, 9 and 10. Among them are what a zero and a factor leave in a difference and in a quotient, where the limit of the test of Grubbs comes from, and pictures for five labs.

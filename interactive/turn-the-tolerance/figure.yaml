@@ -2,7 +2,7 @@
 # The checks were computed in Python (figs/F5/_f5_08.py, chosen). The still picture is figs/F5/f5-08-choose.py (f5-08-turn-the-tolerance).
 inputs:
   - key: p
-    label: {en: "Tolerance: 1 is 0.1, 2 is 0.01, 3 is 0.001, and so on", vi: "Dung sai: 1 là 0,1, 2 là 0,01, 3 là 0,001, và cứ thế"}
+    label: {en: "Tolerance: 1 is 0.1, 2 is 0.01, 3 is 0.001, and so on", vi: "Dung sai: 1 là 0,1; 2 là 0,01; 3 là 0,001; và cứ thế"}
     min: 1
     max: 5
     step: 1

@@ -1,0 +1,18 @@
+key: gaur1982styrene
+type: article
+authors:
+  - "Umesh Gaur"
+  - "Bernhard Wunderlich"
+title: "Heat Capacity and Other Thermodynamic Properties of Linear Macromolecules. V. Polystyrene"
+journal: "Journal of Physical and Chemical Reference Data"
+volume: "11"
+number: "2"
+year: 1982
+pages: "313-325"
+doi: "10.1063/1.555663"
+url: "https://srd.nist.gov/JPCRD/jpcrd202.pdf"
+accessed: 2026-12-25
+open: true
+note: "Read: Table 3, with the heat capacity, the enthalpy and the entropy of amorphous polystyrene from 0 to 600 K."
+uses:
+  M1/08: "The entropy of the polymer at 298.15 K."

@@ -1,0 +1,49 @@
+# M1, chapter 3. Chains of 10,000 g/mol and chains of 100,000 g/mol are mixed. The slider is the share of the mass that is in the short chains.
+# The still picture is figs/M1/m1-03-mix-two-samples.py.
+inputs:
+  - key: short
+    label: {en: "Short chains, percent of the mass", vi: "Mạch ngắn, phần trăm khối lượng"}
+    min: 0
+    max: 100
+    step: 1
+    start: 0
+readout:
+  - key: mn
+    label: {en: "Number average", vi: "Trung bình theo số mạch"}
+    unit: "g/mol"
+    digits: 0
+  - key: mw
+    label: {en: "Mass average", vi: "Trung bình theo khối lượng"}
+    unit: "g/mol"
+    digits: 0
+  - key: d
+    label: {en: "Dispersity", vi: "Độ phân tán"}
+    digits: 2
+say:
+  start:
+    en: "Long chains only, and both averages agree. Which one will drop first when you add a few short chains?"
+    vi: "Chỉ có mạch dài, hai số trung bình bằng nhau. Thêm vài mạch ngắn thì số nào tụt trước?"
+  first:
+    en: "The number average falls down the steep part. The mass average has hardly noticed."
+    vi: "Trung bình theo số mạch rơi xuống dốc đứng. Trung bình theo khối lượng gần như chưa hay biết gì."
+  wide:
+    en: "By number the short chains have won long ago. By mass the long ones still have a say."
+    vi: "Đếm theo mạch thì mạch ngắn đã thắng từ lâu. Tính theo gam thì mạch dài vẫn còn tiếng nói."
+  narrow:
+    en: "Now the last long chains are the dirt. They hold up the mass average."
+    vi: "Bây giờ mấy mạch dài cuối cùng mới là tạp chất. Chúng giữ cho trung bình theo khối lượng không rơi."
+  end:
+    en: "Short chains only. The two averages meet again."
+    vi: "Chỉ còn mạch ngắn. Hai số trung bình lại gặp nhau."
+# Computed in Python from the same two rules.
+checks:
+  - in: {short: 0}
+    out: {mn: 99999.99999999999, mw: 100000.0, d: 1.0000000000000002, say: start}
+  - in: {short: 10}
+    out: {mn: 52631.57894736842, mw: 91000.0, d: 1.729, say: first}
+  - in: {short: 50}
+    out: {mn: 18181.81818181818, mw: 55000.0, d: 3.0250000000000004, say: wide}
+  - in: {short: 90}
+    out: {mn: 10989.010989010989, mw: 19000.0, d: 1.729, say: narrow}
+  - in: {short: 100}
+    out: {mn: 10000.0, mw: 10000.0, d: 1.0, say: end}

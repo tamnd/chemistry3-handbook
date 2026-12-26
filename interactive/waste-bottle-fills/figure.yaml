@@ -38,10 +38,10 @@ say:
     vi: "Chai đầy trước khi hết tuần. Ai sẽ đến lấy, và vào ngày nào?"
   fair:
     en: "The bottle lasts for one week or more. Halve the rinse and look at the days."
-    vi: "Chai dùng được một tuần hoặc hơn. Hãy giảm một nửa lượng acetone rồi xem số ngày."
+    vi: "Chai dùng được một tuần hoặc lâu hơn. Hãy giảm một nửa lượng acetone rồi xem số ngày."
   long:
     en: "Three weeks of lessons or more. Small rinses do this, and nobody had to sort anything."
-    vi: "Ba tuần học hoặc hơn. Đó là nhờ tráng với ít acetone, và không ai phải phân loại thêm gì."
+    vi: "Ba tuần học hoặc lâu hơn. Đó là nhờ tráng với ít acetone, và không ai phải phân loại thêm gì."
 # By hand: 24 x 20 mL = 0.48 L and 4 L/0.48 L = 8.3; with 10 mL 0.24 L and 16.7; 60 x 50 mL = 3 L does not fit under 0.8 L;
 # 40 x 25 mL = 1 L fits exactly four times under 4 L.
 checks:

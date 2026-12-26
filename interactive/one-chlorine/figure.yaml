@@ -1,0 +1,47 @@
+# E2, chapter 4. The round eq:ozn-cl-one and eq:ozn-cl-two, step by step. Six ozone molecules and six oxygen atoms are 24 atoms of oxygen, and
+# twelve steps make twelve molecules O2 of them. The still picture is figs/E2/e2-04-rounds.py (one-chlorine).
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+readout:
+  - key: gone
+    label: {en: "Ozone molecules gone", vi: "Số phân tử ozone đã mất"}
+    unit: ""
+    digits: 0
+  - key: rounds
+    label: {en: "Full rounds of the one chlorine atom", vi: "Số vòng trọn vẹn của nguyên tử chlorine"}
+    unit: ""
+    digits: 0
+  - key: made
+    label: {en: "Molecules of oxygen made", vi: "Số phân tử oxygen được tạo ra"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "One chlorine atom, six ozone molecules, six oxygen atoms. Go on one step at a time. Where is the chlorine after each step?"
+    vi: "Một nguyên tử chlorine, sáu phân tử ozone, sáu nguyên tử oxygen. Hãy đi từng bước một. Sau mỗi bước, chlorine ở đâu?"
+  oxide:
+    en: "The chlorine has taken an oxygen atom from an ozone molecule. It is ClO now and waits for a single oxygen atom."
+    vi: "Chlorine đã lấy một nguyên tử oxygen của một phân tử ozone. Bây giờ nó là ClO và chờ một nguyên tử oxygen đơn lẻ."
+  free:
+    en: "The oxygen atom is taken away again. The chlorine is free, as at the start, and one more ozone molecule is gone."
+    vi: "Nguyên tử oxygen lại bị lấy đi. Chlorine tự do như lúc đầu, và lại mất thêm một phân tử ozone."
+  end:
+    en: "All six ozone molecules are gone, and the chlorine atom is still there. It could go on."
+    vi: "Cả sáu phân tử ozone đã mất, còn nguyên tử chlorine vẫn ở đó. Nó có thể đi tiếp."
+# Counted by hand: an odd step takes one ozone molecule, an even step closes a round, and each step makes one O2.
+checks:
+  - in: {step: 0}
+    out: {gone: 0, rounds: 0, made: 0, say: start}
+  - in: {step: 1}
+    out: {gone: 1, rounds: 0, made: 1, say: oxide}
+  - in: {step: 2}
+    out: {gone: 1, rounds: 1, made: 2, say: free}
+  - in: {step: 7}
+    out: {gone: 4, rounds: 3, made: 7, say: oxide}
+  - in: {step: 12}
+    out: {gone: 6, rounds: 6, made: 12, say: end}

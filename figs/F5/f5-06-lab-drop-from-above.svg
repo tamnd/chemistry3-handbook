@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure f5-06-lab-drop-from-above from figs/F5/f5-06-lab.py, function lab_drop; fig:pks-lab-drop -->
-<metadata id="m3-figure">{"name": "f5-06-lab-drop-from-above", "source": "figs/F5/f5-06-lab.py", "function": "lab_drop", "labels": ["fig:pks-lab-drop"], "sha256": "87ee1c18eab8c6e577856ce760fa482b28eada825c690b80cc26f5d5a5cc8e23", "kind": "apparatus", "alt": "Left, from the front: on a table stand two equally high piles of wide books, with room between them. A board lies flat across both. A phone lies on the middle of the board, and its camera looks down past the edge into a white dish with water on a tray between the piles. Right, from above: the board on its two piles, the phone on it with only one end past the edge, and the dish with the drop under this end."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-lab-drop-from-above", "source": "figs/F5/f5-06-lab.py", "function": "lab_drop", "labels": ["fig:pks-lab-drop"], "sha256": "31b127996b41a1cd8a3c41cf98391de3d104a2173afad17d8feae5d50074defd", "kind": "apparatus", "alt": "Left, from the front: on a table stand two equally high piles of wide books, with room between them. A board lies flat across both. A phone lies on the middle of the board, and its camera looks down past the edge into a white dish with water on a tray between the piles. Right, from above: the board on its two piles, the phone on it with only one end past the edge, and the dish with the drop under this end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -322,11 +322,11 @@
 <use xlink:href="#glyph-1-14" x="309.475" y="62.163"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="313.748" y="93.167"/>
-<use xlink:href="#glyph-1-5" x="318.384" y="93.167"/>
-<use xlink:href="#glyph-1-2" x="323.189" y="93.167"/>
-<use xlink:href="#glyph-1-7" x="327.69" y="93.167"/>
-<use xlink:href="#glyph-1-6" x="332.531" y="93.167"/>
+<use xlink:href="#glyph-1-8" x="292.711" y="120.133"/>
+<use xlink:href="#glyph-1-5" x="297.347" y="120.133"/>
+<use xlink:href="#glyph-1-2" x="302.152" y="120.133"/>
+<use xlink:href="#glyph-1-7" x="306.654" y="120.133"/>
+<use xlink:href="#glyph-1-6" x="311.494" y="120.133"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-16" x="292.756" y="153.283"/>

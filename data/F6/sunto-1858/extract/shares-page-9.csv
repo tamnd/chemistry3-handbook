@@ -1,0 +1,61 @@
+name_today,element,share
+hydrogen,hydrogen,2
+oxygen,oxygen,32
+ozone,oxygen,128
+sulfur vapour below 1000 °C,sulfur,192
+sulfur vapour above 1000 °C,sulfur,64
+phosphorus vapour,phosphorus,124
+chlorine,chlorine,71
+bromine vapour,bromine,160
+iodine vapour,iodine,254
+nitrogen,nitrogen,28
+arsenic vapour,arsenic,300
+mercury vapour,mercury,200
+hydrogen chloride,chlorine,35.5
+hydrogen chloride,hydrogen,1
+hydrogen bromide,bromine,80
+hydrogen bromide,hydrogen,1
+hydrogen iodide,iodine,127
+hydrogen iodide,hydrogen,1
+water,oxygen,16
+water,hydrogen,2
+ammonia,nitrogen,14
+ammonia,hydrogen,3
+arsenic hydride,arsenic,75
+arsenic hydride,hydrogen,3
+phosphorus hydride,phosphorus,32
+phosphorus hydride,hydrogen,3
+mercury(I) chloride,chlorine,35.5
+mercury(I) chloride,mercury,200
+mercury(II) chloride,chlorine,71
+mercury(II) chloride,mercury,200
+arsenic(III) chloride,chlorine,106.5
+arsenic(III) chloride,arsenic,75
+phosphorus(III) chloride,chlorine,106.5
+phosphorus(III) chloride,phosphorus,32
+iron(III) chloride,chlorine,213
+iron(III) chloride,iron,112
+dinitrogen monoxide,oxygen,16
+dinitrogen monoxide,nitrogen,28
+nitrogen monoxide,oxygen,16
+nitrogen monoxide,nitrogen,14
+carbon monoxide,oxygen,16
+carbon monoxide,carbon,12
+carbon dioxide,oxygen,32
+carbon dioxide,carbon,12
+ethene,hydrogen,4
+ethene,carbon,24
+propene,hydrogen,6
+propene,carbon,36
+acetic acid,hydrogen,4
+acetic acid,oxygen,32
+acetic acid,carbon,24
+acetic anhydride,hydrogen,6
+acetic anhydride,oxygen,48
+acetic anhydride,carbon,48
+ethanol,hydrogen,6
+ethanol,oxygen,16
+ethanol,carbon,24
+diethyl ether,hydrogen,10
+diethyl ether,oxygen,16
+diethyl ether,carbon,48

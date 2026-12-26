@@ -1,0 +1,16 @@
+key: ledbetter1974
+type: article
+authors: [H. M. Ledbetter, E. R. Naimon]
+title: "Elastic Properties of Metals and Alloys. II. Copper"
+journal: Journal of Physical and Chemical Reference Data
+volume: 3
+number: 4
+pages: 897-935
+year: 1974
+doi: 10.1063/1.3253150
+url: https://srd.nist.gov/jpcrdreprint/1.3253150.pdf
+accessed: 2026-12-24
+open: true
+note: Table 10 gives the bulk modulus and the shear modulus of copper in many small crystals at room temperature, 1.402 and 0.454 in units of 10^11 newtons for a square metre. Page 899 says that the bulk modulus without exchange of heat is 3.0 % larger than the one at a fixed temperature. The quotient of the two is the quotient of the heat capacities at constant pressure and at constant volume.
+uses:
+  P6/08: "How stiff copper is, for the speed of its sound, and how far its two heat capacities differ."

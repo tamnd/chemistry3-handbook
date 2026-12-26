@@ -1,0 +1,15 @@
+key: persily2017
+type: article
+authors: [Andrew Persily, Lilian de Jonge]
+title: "Carbon dioxide generation rates for building occupants"
+journal: Indoor Air
+volume: 27
+number: 5
+year: 2017
+pages: 868-879
+doi: 10.1111/ina.12383
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5666301/
+open: true
+note: "Read in part. Table 4 has the carbon dioxide of men and women by age and by activity, in litres per second."
+uses:
+  T1/10: "How much carbon dioxide a person breathes out, sitting and asleep."

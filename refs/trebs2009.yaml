@@ -1,0 +1,14 @@
+key: trebs2009
+type: article
+authors: ["I. Trebs", "B. Bohn", "C. Ammann", "U. Rummel", "M. Blumthaler", "R. Königstedt", "F. X. Meixner", "S. Fan", "M. O. Andreae"]
+title: "Relationship between the NO2 photolysis frequency and the solar global irradiance"
+journal: "Atmospheric Measurement Techniques"
+volume: 2
+number: 2
+year: 2009
+pages: "725-739"
+doi: 10.5194/amt-2-725-2009
+open: true
+note: "Measured in eight places. With 700 W on a square metre the formula gives 0.0083 per second."
+uses:
+  E2/05: "How fast sunlight splits nitrogen dioxide."

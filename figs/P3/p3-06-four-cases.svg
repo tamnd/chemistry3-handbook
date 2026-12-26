@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p3-06-four-cases from figs/P3/p3-06-four-cases.py, function cases; fig:gib-four-cases -->
-<metadata id="m3-figure">{"name": "p3-06-four-cases", "source": "figs/P3/p3-06-four-cases.py", "function": "cases", "labels": ["fig:gib-four-cases"], "sha256": "a9dcfab33136a9c3f68921008895d951c397e573824b578fba97c52c5a6bb0db", "kind": "graph", "alt": "Four straight lines of delta G against the temperature from 0 to 500 kelvin. One starts above zero and falls through zero at 300 kelvin. One starts below zero and climbs through zero at 400 kelvin. One starts above zero and climbs. One starts below zero and falls. The half of the plane below zero is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-four-cases", "source": "figs/P3/p3-06-four-cases.py", "function": "cases", "labels": ["fig:gib-four-cases"], "sha256": "96d44b0239342d303cbefd85c7e989cf8b4f67d3df2ee426b9edf3963518df4f", "kind": "graph", "alt": "Four straight lines of delta G against the temperature from 0 to 500 kelvin. One starts above zero and falls through zero at 300 kelvin. One starts below zero and climbs through zero at 400 kelvin. One starts above zero and climbs. One starts below zero and falls. The half of the plane below zero is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

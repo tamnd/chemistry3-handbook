@@ -1,0 +1,7 @@
+net,molecules,lines,ways,ways_per_molecule,short_count
+square sheet 2 x 2,4,8,18,2.05977,1.50000
+square sheet 3 x 3,9,18,148,1.74237,1.50000
+"cubic ice, 8 molecules",8,16,90,1.75501,1.50000
+"hexagonal ice, 8 molecules",8,16,114,1.80764,1.50000
+"honeycomb, 8 points, one or two near",8,12,450,2.14611,2.12132
+"triangles, 4 points, three near",4,12,152,3.51124,2.50000

@@ -9,3 +9,5 @@ pages: 443-454
 url: https://web.lemoyne.edu/giunta/berzatom.html
 open: true
 note: Berzelius uses the theory of atoms and lists its difficulties, among them the oxides of iron. The essay goes on in volume 3 of 1814. We read the excerpt on the page of C. Giunta.
+uses:
+  F6/06: "Oxygen as the fixed point, and the words on the half of an atom."

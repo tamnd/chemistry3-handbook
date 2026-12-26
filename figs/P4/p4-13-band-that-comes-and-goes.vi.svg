@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-13-band-that-comes-and-goes from figs/P4/p4-13-band-that-comes-and-goes.py, function two; fig:jum-band-that-comes-and-goes -->
-<metadata id="m3-figure">{"name": "p4-13-band-that-comes-and-goes", "source": "figs/P4/p4-13-band-that-comes-and-goes.py", "function": "two", "labels": ["fig:jum-band-that-comes-and-goes"], "sha256": "759f4e8dbef80a79f84849f2762a136b8179f8cb2cb9a7fe800e397a207a4e25", "kind": "graph", "sidecar": "208c0869380a2745830b1129bcdb9b3ffbf9a3466c8ec1ca3e6738f25378554c", "alt": "Two curves over 10 microseconds. The hidden band falls from 100 to 37 percent at 2 microseconds and on to zero. The band of the product rises from zero to 63 percent at 2 microseconds and on to 100."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-band-that-comes-and-goes", "source": "figs/P4/p4-13-band-that-comes-and-goes.py", "function": "two", "labels": ["fig:jum-band-that-comes-and-goes"], "sha256": "759f4e8dbef80a79f84849f2762a136b8179f8cb2cb9a7fe800e397a207a4e25", "kind": "graph", "sidecar": "d73a0f3d039faf54db524cd3db750900223d73c4ce022952a2b700e32d10bcae", "alt": "Two curves over 10 microseconds. The hidden band falls from 100 to 37 percent at 2 microseconds and on to zero. The band of the product rises from zero to 63 percent at 2 microseconds and on to 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

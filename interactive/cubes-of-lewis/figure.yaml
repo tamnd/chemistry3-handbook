@@ -1,0 +1,63 @@
+# F6, chapter 11. Two cubes of 1916 with an electron at each corner. Two chlorine atoms share an edge, two oxygen atoms share a face.
+# The still picture is figs/F6/f6-11-cubes-of-lewis.py.
+uses: space
+inputs:
+  - key: pairs
+    label: {en: "Shared pairs: 1 for chlorine, 2 for oxygen", vi: "Số cặp dùng chung: 1 cho chlorine, 2 cho oxygen"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: apart
+    label: {en: "Pull the cubes apart, in percent", vi: "Kéo hai khối ra xa, theo phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+  - key: turn
+    label: {en: "Turn, in degrees", vi: "Xoay, theo độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, in degrees", vi: "Nghiêng, theo độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: all
+    label: {en: "Outer electrons of the pair of atoms", vi: "Số electron ngoài của cả hai nguyên tử"}
+    digits: 0
+  - key: shared
+    label: {en: "Electrons that count for both", vi: "Số electron tính cho cả hai"}
+    digits: 0
+  - key: each
+    label: {en: "Electrons at each cube", vi: "Số electron ở mỗi khối"}
+    digits: 0
+say:
+  edge:
+    en: "One edge, two shared electrons. Count the corners of each cube: eight and eight, with only 14 electrons."
+    vi: "Một cạnh, hai electron dùng chung. Hãy đếm các đỉnh của mỗi khối: tám và tám, chỉ với 14 electron."
+  face:
+    en: "One face, four shared electrons. Each cube has eight, with only 12 electrons."
+    vi: "Một mặt, bốn electron dùng chung. Mỗi khối có tám, chỉ với 12 electron."
+  open-edge:
+    en: "Seven and seven. Each cube has one empty corner. Push them together."
+    vi: "Bảy và bảy. Mỗi khối có một đỉnh trống. Hãy đẩy chúng lại gần nhau."
+  open-face:
+    en: "Six and six. Each cube has two empty corners. Push them together."
+    vi: "Sáu và sáu. Mỗi khối có hai đỉnh trống. Hãy đẩy chúng lại gần nhau."
+# Counted by hand from the description in the paper: 7 and 7 electrons, 6 and 6 electrons.
+checks:
+  - in: {pairs: 1, apart: 0, turn: 20, tilt: 15}
+    out: {all: 14, shared: 2, each: 8, say: edge}
+  - in: {pairs: 1, apart: 100, turn: 20, tilt: 15}
+    out: {all: 14, shared: 0, each: 7, say: open-edge}
+  - in: {pairs: 2, apart: 0, turn: -90, tilt: 90}
+    out: {all: 12, shared: 4, each: 8, say: face}
+  - in: {pairs: 2, apart: 50, turn: 180, tilt: -90}
+    out: {all: 12, shared: 0, each: 6, say: open-face}
+  - in: {pairs: 1, apart: 5, turn: 0, tilt: 0}
+    out: {all: 14, shared: 0, each: 7, say: open-edge}

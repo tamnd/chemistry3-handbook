@@ -16,7 +16,7 @@ inputs:
     start: 1
 readout:
   - key: sum
-    label: {en: "Sum, in pulls of one neighbour", vi: "Tổng, tính theo lực hút của một ion kề"}
+    label: {en: "Sum, in pulls of one neighbour", vi: "Tổng, tính theo lực hút của một láng giềng"}
     digits: 4
   - key: charge
     label: {en: "Charge of the cube", vi: "Điện tích của khối"}
@@ -24,7 +24,7 @@ readout:
 say:
   cut:
     en: "The cube has no charge, and the sum runs to 1.7476 in a few steps."
-    vi: "Khối không mang điện, và tổng tới gần 1.7476 chỉ sau vài bước."
+    vi: "Khối không mang điện, và tổng tới gần 1,7476 chỉ sau vài bước."
   whole:
     en: "Whole ions on the border leave one charge too many. How far from the dashed line does the sum stay?"
     vi: "Để nguyên các ion ở biên thì dư một điện tích. Tổng còn cách đường nét đứt bao xa?"

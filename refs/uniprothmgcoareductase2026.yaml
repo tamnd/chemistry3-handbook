@@ -1,0 +1,11 @@
+key: uniprothmgcoareductase2026
+type: web
+title: "P04035, HMG-CoA reductase of the human"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P04035.txt
+accessed: 2026-12-24
+open: true
+note: "The record gives a Michaelis constant of 13.7 micromol/L for the substrate. The data of UniProt have the licence CC BY 4.0."
+uses:
+  B1/09: "The Michaelis constant of the last pair."

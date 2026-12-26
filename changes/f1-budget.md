@@ -1,1 +1,0 @@
-- Changed: The page budget of F1 is counted in the draft of the whole volume: 756 pages, of which 640 are the thirteen chapters, 46 the front matter, the back matter and the index, and 70 the solutions.

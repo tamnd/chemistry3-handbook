@@ -1,0 +1,66 @@
+# F6, chapter 4. Eight facts as tiles: one reason with phlogiston, and the different reasons without it.
+# The reasons are those of the lecture and of the section after it. The still picture is figs/F6/f6-04-phlogiston-wins.py.
+inputs:
+  - key: turned
+    label: {en: "Tiles that are turned over", vi: "Số thẻ đã lật"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: one
+    label: {en: "Ideas needed with phlogiston", vi: "Số ý tưởng cần có khi dùng phlogiston"}
+    unit: ""
+    digits: 0
+  - key: many
+    label: {en: "Ideas needed without it", vi: "Số ý tưởng cần có khi không dùng nó"}
+    unit: ""
+    digits: 0
+say:
+  s0:
+    en: "Nothing is turned yet. How would you explain each fact without phlogiston?"
+    vi: "Chưa lật thẻ nào. Không dùng phlogiston, bạn sẽ giải thích từng sự việc thế nào?"
+  s1:
+    en: "The log. One idea stands against one idea. So far nobody has won."
+    vi: "Khúc gỗ. Một ý tưởng đối một ý tưởng. Đến đây chưa ai thắng."
+  s2:
+    en: "The charcoal. On the left the old idea serves again. On the right a new one is needed."
+    vi: "Than củi. Bên trái dùng lại ý cũ. Bên phải cần một ý mới."
+  s3:
+    en: "The candle. Now the air has a part in it, and the left side still needs no new idea."
+    vi: "Ngọn nến. Giờ không khí cũng có vai trò, mà bên trái vẫn không cần ý mới."
+  s4:
+    en: "The mouse. A flame and a breath have one reason on the left and two on the right."
+    vi: "Con chuột. Ngọn lửa và hơi thở có chung một lý do ở bên trái, hai lý do ở bên phải."
+  s5:
+    en: "The mint. If something fills the air, then something can take it out again."
+    vi: "Cây bạc hà. Nếu có thứ làm đầy không khí thì cũng có thứ lấy nó ra được."
+  s6:
+    en: "The calx. A metal burns like wood, only slowly. The left side does not say what the calx weighs."
+    vi: "Tro kim loại. Kim loại cháy như gỗ, chỉ là chậm. Bên trái không nói tro kim loại nặng bao nhiêu."
+  s7:
+    en: "The ore. The way back needs no new idea on the left: the coal gives, the earth takes."
+    vi: "Quặng. Đường quay lại không cần ý mới ở bên trái: than cho, đất nhận."
+  s8:
+    en: "Eight facts, one idea on the left and eight on the right. This is what a chemist of 1773 would have to give up."
+    vi: "Tám sự việc, một ý tưởng bên trái và tám ý tưởng bên phải. Đó là thứ mà một nhà hóa học năm 1773 sẽ phải từ bỏ."
+# Counted by hand in the chapter: one idea on the left, and one more on the right with each tile.
+checks:
+  - in: {turned: 0}
+    out: {one: 0, many: 0, say: s0}
+  - in: {turned: 1}
+    out: {one: 1, many: 1, say: s1}
+  - in: {turned: 2}
+    out: {one: 1, many: 2, say: s2}
+  - in: {turned: 3}
+    out: {one: 1, many: 3, say: s3}
+  - in: {turned: 4}
+    out: {one: 1, many: 4, say: s4}
+  - in: {turned: 5}
+    out: {one: 1, many: 5, say: s5}
+  - in: {turned: 6}
+    out: {one: 1, many: 6, say: s6}
+  - in: {turned: 7}
+    out: {one: 1, many: 7, say: s7}
+  - in: {turned: 8}
+    out: {one: 1, many: 8, say: s8}

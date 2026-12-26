@@ -1,0 +1,56 @@
+# P7, chapter 8. A gel with fixed charges in water with a salt of two single charges, at 25 °C, with the equation of Donnan for an ideal solution.
+# The still picture is figs/P7/p7-08-donnan-dial.py. The dashed curve has 0.10 mol/L of fixed minus charges. The columns show shares only.
+inputs:
+  - key: p
+    label: {en: "Salt outside, power of ten (mol/L)", vi: "Muối bên ngoài, số mũ của 10 (mol/L)"}
+    min: -4
+    max: 1
+    step: 0.25
+    start: -1
+  - key: x
+    label: {en: "Fixed charges (mol/L), minus or plus", vi: "Điện tích cố định (mol/L), âm hoặc dương"}
+    min: -0.2
+    max: 0.2
+    step: 0.05
+    start: -0.1
+readout:
+  - key: salt
+    label: {en: "Salt outside", vi: "Muối bên ngoài"}
+    unit: "mol/L"
+    digits: 4
+  - key: mv
+    label: {en: "Voltage, gel minus water", vi: "Điện áp, gel trừ nước"}
+    unit: "mV"
+    digits: 1
+  - key: plus
+    label: {en: "Plus ions in the gel", vi: "Ion dương trong gel"}
+    unit: "mol/L"
+    digits: 4
+  - key: minus
+    label: {en: "Minus ions in the gel", vi: "Ion âm trong gel"}
+    unit: "mol/L"
+    digits: 4
+say:
+  minus:
+    en: "The threads have minus charges, so plus ions crowd in the gel and minus ions are few. The two columns are equally high. Take more salt: the fixed part becomes small, and the voltage goes to zero."
+    vi: "Các sợi mang điện tích âm, nên trong gel có nhiều ion dương và ít ion âm. Hai cột cao bằng nhau. Cho thêm muối: phần cố định trở nên nhỏ, và điện áp tiến về số không."
+  plus:
+    en: "Now the threads have plus charges. Minus ions crowd in the gel, and the voltage has changed its sign. The two columns are still equally high."
+    vi: "Bây giờ các sợi mang điện tích dương. Trong gel có nhiều ion âm, và điện áp đã đổi dấu. Hai cột vẫn cao bằng nhau."
+  none:
+    en: "Without fixed charges the gel holds the same salt as the water, and there is no voltage, in much salt and in little."
+    vi: "Không có điện tích cố định, gel chứa muối giống như nước bên ngoài, và không có điện áp, dù muối nhiều hay ít."
+# computed again in Python with the quadratic equation: the product of the two ions is that of the salt outside, and the charges add up to zero
+checks:
+  - in: {p: -1, x: -0.1}
+    out: {salt: 0.1, mv: -12.36357288954226, plus: 0.1618033988749895, minus: 0.061803398874989486, say: minus}
+  - in: {p: -2, x: -0.1}
+    out: {salt: 0.01, mv: -59.4125050467259, plus: 0.10099019513592786, minus: 0.0009901951359278483, say: minus}
+  - in: {p: -4, x: -0.2}
+    out: {salt: 0.0001, mv: -195.28679425968355, plus: 0.2000000499999875, minus: 4.999998750000625e-08, say: minus}
+  - in: {p: 0, x: 0.2}
+    out: {salt: 1.0, mv: 2.5649949711393374, plus: 0.904987562112089, minus: 1.104987562112089, say: plus}
+  - in: {p: -0.5, x: 0}
+    out: {salt: 0.31622776601683794, mv: 0.0, plus: 0.31622776601683794, minus: 0.31622776601683794, say: none}
+  - in: {p: 1, x: -0.05}
+    out: {salt: 10.0, mv: -0.06423138089616795, plus: 10.025031249951173, minus: 9.97503124995117, say: minus}

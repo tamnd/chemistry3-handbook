@@ -73,7 +73,7 @@ The law needs one thing: the trials must not know of one another. The next secti
 ::: example ex:rnd-pi (How many points for two decimals?)
 You want $\pi$ with a scatter of 0.01. The share is $q = \pi/4 = 0.785$, and one point has the spread $\sqrt{0.785 \times 0.215} = 0.411$. The answer is four times the share, so its scatter is $4 \times 0.411/\sqrt n = 1.64/\sqrt n$. Set this equal to 0.01:
 
-$$ n = \left(\frac{1.64}{0.01}\right)^2 \approx 27{,}000. $$
+$$ n = \left(\frac{\qty{1.64}{}}{\qty{0.01}{}}\right)^2 \approx \qty{27000}{}. $$
 
 One more decimal, a scatter of 0.001, costs a hundred times as much: 2.7 million points. As a way to $\pi$ this is a poor one. Archimedes had two decimals without any dice.
 :::

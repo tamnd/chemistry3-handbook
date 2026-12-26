@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.88pt" height="90.74pt" viewBox="0 0 336.88 90.74">
 <!-- figure f3-06-data-three-molecules from figs/F3/f3-06-data-three-molecules.py, function data_three_molecules; fig:prp-data-three-molecules -->
-<metadata id="m3-figure">{"name": "f3-06-data-three-molecules", "source": "figs/F3/f3-06-data-three-molecules.py", "function": "data_three_molecules", "labels": ["fig:prp-data-three-molecules"], "sha256": "2edddfa18149175d486f2a2a1da0e100f6ed5e38ce56b25b4b40700ff7520bd0", "kind": "graph", "sidecar": "7f869e3c64d5afd7db6ce395a47ad1443dc39530580d939fb326c7a27074d629", "alt": "An axis in percent from 0.001 to 1, each mark ten times the one before. Water stands at 0.0015, carbon dioxide at 0.0016 and lead oxide at 0.23."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-data-three-molecules", "source": "figs/F3/f3-06-data-three-molecules.py", "function": "data_three_molecules", "labels": ["fig:prp-data-three-molecules"], "sha256": "2edddfa18149175d486f2a2a1da0e100f6ed5e38ce56b25b4b40700ff7520bd0", "kind": "graph", "sidecar": "1890d893ab12abaa97c9ab4e70151d54895c7e84eb7510586eef01ef50109290", "alt": "An axis in percent from 0.001 to 1, each mark ten times the one before. Water stands at 0.0015, carbon dioxide at 0.0016 and lead oxide at 0.23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

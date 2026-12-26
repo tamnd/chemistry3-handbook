@@ -1,0 +1,11 @@
+key: pubchempyridine2026
+type: web
+title: "PubChem, compound 1049, pyridine"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/1049
+accessed: 2026-12-24
+open: true
+note: "GHS classification: H225 highly flammable liquid and vapour, H302 harmful if swallowed, H312 harmful in contact with skin, H332 harmful if inhaled."
+uses:
+  O2/09: "Pyridine catches fire easily and harms when it is breathed in, swallowed or on the skin."

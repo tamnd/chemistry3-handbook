@@ -3,13 +3,13 @@ chbFigure("page-builder", (function () {
   var W = 420, H = 262, INK = "#1F3F77", ASK = "#B3471B", OK = "#0F6868";
   var F = [
     ["Date", "Ngày", "Tue 14 April 2026", "Thứ Ba 14/4/2026"],
-    ["Aim", "Mục tiêu", "part sand, salt, clips", "tách cát, muối, kẹp"],
-    ["Plan", "Dự định", "magnet, water, filter", "nam châm, nước, lọc"],
+    ["Aim", "Mục đích", "part sand, salt, clips", "tách cát, muối, kẹp"],
+    ["Plan", "Kế hoạch", "magnet, water, filter", "nam châm, nước, lọc"],
     ["Risk", "Rủi ro", "magnet; button battery", "nam châm; pin cúc áo"],
-    ["What I did", "Đã làm", "50 mL, 40 °C, stirred ...", "50 mL, 40 °C, khuấy ..."],
-    ["What I saw", "Đã thấy", "cloudy, no salt seen", "đục, không thấy muối"],
-    ["Numbers", "Số đo", "12.6 - 3.0 = 9.6 g", "12,6 - 3,0 = 9,6 g"],
-    ["What I think", "Nghĩ gì", "next time weigh filter 1", "lần sau cân giấy lọc 1"]
+    ["What I did", "Việc tôi làm", "50 mL, 40 °C, stirred ...", "50 mL, 40 °C, khuấy ..."],
+    ["What I saw", "Điều tôi thấy", "cloudy, no salt seen", "đục, không thấy muối"],
+    ["Numbers", "Con số", "12.6 - 3.0 = 9.6 g", "12,6 - 3,0 = 9,6 g"],
+    ["What I think", "Điều tôi nghĩ", "next time weigh filter 1", "lần sau cân giấy lọc 1"]
   ];
   // the question, and the number of the field that answers it (from 1); the last one comes with field 5
   var Q = [

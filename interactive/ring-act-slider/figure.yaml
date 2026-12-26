@@ -1,0 +1,53 @@
+# O2, chapter 8. Cyclohexanone and but-3-en-2-one become two rings, in three acts with two pictures each. The atoms, the bonds and the electron arrows
+# are those of mechanisms/ring-act-one-join.yaml, ring-act-two-close.yaml and ring-act-three-water.yaml. The still picture is
+# figs/O2/o2-08-ring-in-three-acts.py.
+inputs:
+  - key: step
+    label: {en: "The picture", vi: "Hình số"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: rings
+    label: {en: "Rings", vi: "Số vòng"}
+    digits: 0
+  - key: joined
+    label: {en: "New bonds between carbon atoms", vi: "Số liên kết mới giữa các nguyên tử carbon"}
+    digits: 0
+  - key: arrows
+    label: {en: "Pairs of electrons that move next", vi: "Số cặp electron di chuyển tiếp theo"}
+    digits: 0
+say:
+  s1:
+    en: "First act. A base has taken a proton from C2. The enolate attacks the far carbon atom, C3."
+    vi: "Màn một. Base đã lấy một proton từ C2. Enolate tấn công nguyên tử carbon ở xa, C3."
+  s2:
+    en: "End of the first act. C2 and C3 are joined. Next a proton comes to C4, and a base takes another one from C6."
+    vi: "Cuối màn một. C2 và C3 đã nối với nhau. Tiếp theo một proton đến C4, và base lấy một proton khác từ C6."
+  s3:
+    en: "Second act. Now C6 is rich. It turns round and attacks C1, the C=O carbon atom of the old ring."
+    vi: "Màn hai. Bây giờ C6 giàu electron. Nó quay lại và tấn công C1, nguyên tử carbon của C=O trong vòng cũ."
+  s4:
+    en: "End of the second act. A ring of six is closed. Count along it: 1, 2, 3, 4, 5, 6."
+    vi: "Cuối màn hai. Một vòng sáu cạnh đã khép lại. Hãy đếm dọc theo vòng: 1, 2, 3, 4, 5, 6."
+  s5:
+    en: "Third act. The O atom of C1 has a proton now, and a base has taken one from C6. Hydroxide leaves from C1."
+    vi: "Màn ba. Nguyên tử O ở C1 đã có một proton, và base đã lấy một proton từ C6. Hydroxide rời khỏi C1."
+  s6:
+    en: "The end: an enone again, with one ring more than at the start. Go back with the slider and look at one atom only."
+    vi: "Kết thúc: lại là một enone, nhiều hơn lúc đầu một vòng. Hãy kéo thanh trượt trở lại và chỉ theo dõi một nguyên tử."
+# Counted by hand in the six fields of the still picture.
+checks:
+  - in: {step: 1}
+    out: {rings: 1, joined: 0, arrows: 4, say: s1}
+  - in: {step: 2}
+    out: {rings: 1, joined: 1, arrows: 0, say: s2}
+  - in: {step: 3}
+    out: {rings: 1, joined: 1, arrows: 3, say: s3}
+  - in: {step: 4}
+    out: {rings: 2, joined: 2, arrows: 0, say: s4}
+  - in: {step: 5}
+    out: {rings: 2, joined: 2, arrows: 3, say: s5}
+  - in: {step: 6}
+    out: {rings: 2, joined: 2, arrows: 0, say: s6}

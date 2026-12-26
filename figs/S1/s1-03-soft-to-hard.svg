@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.32pt" height="120.43pt" viewBox="0 0 354.32 120.43">
 <!-- figure s1-03-soft-to-hard from figs/S1/s1-03-soft-to-hard.py, function soft_to_hard; fig:fee-soft-to-hard -->
-<metadata id="m3-figure">{"name": "s1-03-soft-to-hard", "source": "figs/S1/s1-03-soft-to-hard.py", "function": "soft_to_hard", "labels": ["fig:fee-soft-to-hard"], "sha256": "84cef2b821d0d8fb92a26a81f28c7d8ddf9524fccd445275d853aec101ff9d0e", "kind": "drawing", "alt": "Five things in a row: a pillow of cloth, a loaf of bread, a boot of rubber, a spoon of wood and a stone. A long arrow under them goes from the word soft on the left to the word hard on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-soft-to-hard", "source": "figs/S1/s1-03-soft-to-hard.py", "function": "soft_to_hard", "labels": ["fig:fee-soft-to-hard"], "sha256": "e836e1a291bdb0c35074cb542d5f94bb6e502776a1fd04dff82d275575477525", "kind": "drawing", "alt": "Five things in a row: a pillow of cloth, a loaf of bread, a boot of rubber, a spoon of wood and a stone. A long arrow under them goes from the word soft on the left to the word hard on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

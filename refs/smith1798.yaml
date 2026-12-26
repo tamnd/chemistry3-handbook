@@ -1,0 +1,12 @@
+key: smith1798
+type: book
+title: "A Sketch of the Revolutions in Chemistry"
+authors: [Thomas P. Smith]
+publisher: "Samuel H. Smith, Philadelphia"
+year: 1798
+url: https://archive.org/details/b32885726
+accessed: 2026-12-24
+open: true
+note: "A speech to the Chemical Society of Philadelphia. Pages 33 and 34 are on Mrs Fulhame."
+uses:
+  F6/14: "A chemist of Philadelphia names Mrs Fulhame in 1798."

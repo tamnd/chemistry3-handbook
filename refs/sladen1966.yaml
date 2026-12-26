@@ -1,0 +1,17 @@
+key: sladen1966
+type: article
+authors:
+  - "W. J. L. Sladen"
+  - "C. M. Menzie"
+  - "W. L. Reichel"
+title: "DDT residues in Adelie penguins and a crabeater seal from Antarctica"
+journal: "Nature"
+volume: "210"
+number: "5037"
+year: 1966
+pages: "670-673"
+doi: "10.1038/210670a0"
+open: false
+note: "Only the title was read."
+uses:
+  E2/02: "That a paper of 1966 reported DDT in penguins and in a seal of Antarctica. The title says it, and the chapter takes nothing else from it."

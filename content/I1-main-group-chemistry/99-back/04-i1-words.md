@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and nobody who teaches in Vietnamese has checked these words. Where the cell is empty, no word is fixed. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or F4.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. An AI agent chose these words when it wrote the Vietnamese text, and nobody who teaches in Vietnamese has checked them. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or F4.
 
 ## The table and the ladder {#sec:i1-words-ladder}
 
@@ -11,8 +11,8 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | ionization energy | what it costs to take an electron from a free atom | @sec:trd-price-chart | năng lượng ion hoá |
 | electron affinity | the heat that comes out when a free atom takes an electron | @sec:cyc-five-steps | ái lực electron |
 | effective nuclear charge, $Z_\mathrm{eff}$ | the charge of the nucleus that an outer electron still feels | @sec:trd-hidden-charge | điện tích hạt nhân hiệu dụng |
-| diagonal relationship | an element looks like the one a step to the right and a step down | @sec:trd-three-pairs | |
-| secondary periodicity | a zigzag on the way down a group | @sec:trd-hidden-charge | |
+| diagonal relationship | an element looks like the one a step to the right and a step down | @sec:trd-three-pairs | quan hệ đường chéo |
+| secondary periodicity | a zigzag on the way down a group | @sec:trd-hidden-charge | tính tuần hoàn thứ cấp |
 | lattice enthalpy, $\Delta H_\mathrm{latt}$ | the price of taking a crystal apart into free ions | @sec:cyc-five-steps | năng lượng mạng lưới |
 | Born-Haber cycle | two ways from the elements to a salt that must cost the same | @sec:cyc-one-ladder | chu trình Born-Haber |
 | Madelung constant, $M_\mathrm{A}$ | how much better a whole crystal pulls than one pair of ions | @sec:cyc-one-number | hằng số Madelung |
@@ -34,7 +34,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | alkali metal | a metal of group 1 | @sec:alm-soft | kim loại kiềm |
 | solvated electron | an electron that lives in a hole of a liquid | @sec:alm-hole | electron solvate hoá |
 | superoxide | a salt with $\ce{O2-}$ | @sec:alm-three-anions | superoxide |
-| crown ether | a ring of carbon and oxygen that holds an ion | @sec:alm-pedersen | |
+| crown ether | a ring of carbon and oxygen that holds an ion | @sec:alm-pedersen | ether vương miện |
 | solubility product, $K_\mathrm{sp}$ | how much of the ions of a salt a full solution holds | @sec:ear-two-giants | tích số tan |
 
 ## From boron to lead {#sec:i1-words-middle}
@@ -44,7 +44,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | electron-deficient | with too few electrons for a pair at each link | @sec:bor-count-first | thiếu electron |
 | three-centre bond | one pair of electrons that holds three atoms | @sec:bor-one-cloud | liên kết ba tâm |
 | amphoteric | dissolves in acid and also in strong base | @sec:bor-both | lưỡng tính |
-| catenation | binding one's own kind in chains, rings and sheets | @sec:sil-own-kind | |
+| catenation | binding one's own kind in chains, rings and sheets | @sec:sil-own-kind | sự tạo mạch |
 | allotrope | one of several solids or molecules of the same element | @sec:sil-faces | dạng thù hình |
 | silicate | a solid of tetrahedra with silicon inside and oxygen at the corners | @sec:sil-one-tetrahedron | silicate |
 
@@ -52,16 +52,16 @@ Each line has the plain meaning of a word and the section that explains it. The 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| viscosity, $\eta$ | how badly a liquid runs | @sec:sul-stiff | |
-| ring and chain | a closed row of atoms, and an open row with two ends | @sec:sul-crown | |
-| peroxide bond | a single bond between two oxygen atoms | @sec:sul-four-bonds | |
-| hypervalent | with more neighbours than a count of eight electrons allows | @sec:sul-hyper | |
-| condensed phosphate | phosphates that share corners, each with one water less | @sec:pho-chains | |
-| gap | the energy of the light that a molecule takes away most often | @sec:hal-light-that-is-missing | |
-| oxoacid | an acid with its hydrogen on an oxygen | @sec:hal-four-acids | |
-| interhalogen | a molecule of two different halogens | @sec:hal-interhalogens | |
+| viscosity, $\eta$ | how badly a liquid runs | @sec:sul-stiff | độ nhớt |
+| ring and chain | a closed row of atoms, and an open row with two ends | @sec:sul-crown | vòng và mạch |
+| peroxide bond | a single bond between two oxygen atoms | @sec:sul-four-bonds | liên kết peroxide |
+| hypervalent | with more neighbours than a count of eight electrons allows | @sec:sul-hyper | siêu hoá trị |
+| condensed phosphate | phosphates that share corners, each with one water less | @sec:pho-chains | phosphate ngưng tụ |
+| gap | the energy of the light that a molecule takes away most often | @sec:hal-light-that-is-missing | khe năng lượng |
+| oxoacid | an acid with its hydrogen on an oxygen | @sec:hal-four-acids | oxoacid |
+| interhalogen | a molecule of two different halogens | @sec:hal-interhalogens | interhalogen |
 | noble gas | an element of group 18 | @sec:nob-five-gases | khí hiếm |
-| noble-gas compound | a noble gas with a true bond, and not only in a cage | @sec:nob-count | |
+| noble-gas compound | a noble gas with a true bond, and not only in a cage | @sec:nob-count | hợp chất của khí hiếm |
 | lone pair | two outer electrons that no neighbour shares | @sec:nob-count | cặp electron riêng |
 | half-life | the time in which half of the atoms fall apart | @sec:nob-argon-from-rock | chu kì bán rã |
 
@@ -76,8 +76,8 @@ Each line has the plain meaning of a word and the section that explains it. The 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| residence time | the mean time that an atom stays in a store | @sec:cri-how-long | |
-| critical element | its supply can fail easily, and much is lost for somebody if it fails | @sec:cri-two-axes | |
-| concentration, $H$ | the squares of the shares of all countries, added up | @sec:cri-two-axes | |
-| companion | an element that comes out of the ground only with another one | @sec:cri-companions | |
-| reserve | what is known and pays to dig today | @sec:cri-runs-out | |
+| residence time | the mean time that an atom stays in a store | @sec:cri-how-long | thời gian lưu |
+| critical element | its supply can fail easily, and much is lost for somebody if it fails | @sec:cri-two-axes | nguyên tố trọng yếu |
+| concentration, $H$ | the squares of the shares of all countries, added up | @sec:cri-two-axes | độ tập trung |
+| companion | an element that comes out of the ground only with another one | @sec:cri-companions | nguyên tố đi kèm |
+| reserve | what is known and pays to dig today | @sec:cri-runs-out | trữ lượng |

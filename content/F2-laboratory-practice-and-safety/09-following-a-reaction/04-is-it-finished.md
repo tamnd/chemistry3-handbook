@@ -56,7 +56,7 @@ An eye needs some amount before it sees a spot. How much depends on the substanc
 A spot of the mixture holds 10 µg of substance. The eye sees a substance if there is at least 0.5 µg of it. How much of the starting substance can hide?
 
 It stays hidden below
-$$ \frac{\qty{0.5}{µg}}{\qty{10}{µg}} = 0.05, $$
+$$ \frac{\qty{0.5}{µg}}{\qty{10}{µg}} = \qty{0.05}{}, $$
 that is 5 percent. An empty place on this plate does not mean "none left". It means "less than about 5 percent left".
 
 Can you do better? With 50 µg in the spot the limit falls to 1 percent. But such a spot is far too much for the plate, and it gets a tail in which other spots can hide. So a chemist runs two plates, one with little and one with much, and looks for the big spot on the first and for the small ones on the second.

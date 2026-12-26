@@ -1,0 +1,11 @@
+key: wikipedialiquidjunction2026
+type: web
+title: "Liquid junction potential"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Liquid_junction_potential
+accessed: 2026-12-23
+open: true
+note: "The page was read for the use of a salt bridge."
+uses:
+  P7/02: "What a salt bridge does to the voltage between two waters."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-03-nail-mark from figs/S1/s1-03-nail-mark.py, function nail_mark; fig:fee-nail-mark -->
-<metadata id="m3-figure">{"name": "s1-03-nail-mark", "source": "figs/S1/s1-03-nail-mark.py", "function": "nail_mark", "labels": ["fig:fee-nail-mark"], "sha256": "566609dc241ab3492ebad924111b7934083441a4dd448fda8d0c439dbefb6a41", "kind": "drawing", "alt": "Two cards with a hand lens on each. On the left the lens lies over a thick candle that is not lit, and shows a deep mark like a small moon. On the right the lens lies over a stone, and shows speckles and no mark."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-nail-mark", "source": "figs/S1/s1-03-nail-mark.py", "function": "nail_mark", "labels": ["fig:fee-nail-mark"], "sha256": "23a4f1640acaf14869311e60eefe4cf4863159ed860881311ec4aa58c3ac9ced", "kind": "drawing", "alt": "Two cards with a hand lens on each. On the left the lens lies over a thick candle that is not lit, and shows a deep mark like a small moon. On the right the lens lies over a stone, and shows speckles and no mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

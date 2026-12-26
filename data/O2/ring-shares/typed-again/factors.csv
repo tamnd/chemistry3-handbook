@@ -1,0 +1,14 @@
+page,table,ring,place,places_in_ring,factor
+3,7,toluene,ortho,2,219
+3,7,toluene,meta,2,6.1
+3,7,toluene,para,1,450
+4,8,anisole,ortho,2,73000
+4,8,anisole,meta,2,3.32
+4,8,anisole,para,1,190000
+5,9,chlorobenzene,ortho,2,0.035
+5,9,chlorobenzene,meta,2,0.001
+5,9,chlorobenzene,para,1,0.161
+4,8,naphthalene,1,4,1165
+4,8,naphthalene,2,4,151
+7,formula 20,o-xylene,beside a methyl group,2,1335
+7,formula 20,o-xylene,not beside a methyl group,2,1895

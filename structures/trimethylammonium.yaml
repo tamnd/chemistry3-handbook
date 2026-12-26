@@ -1,0 +1,12 @@
+id: trimethylammonium
+name: trimethylammonium ion
+formula: C3H10N
+charge: 1
+smiles: "C[NH+](C)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [0, 1]

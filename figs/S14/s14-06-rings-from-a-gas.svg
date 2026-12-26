@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s14-06-rings-from-a-gas from figs/S14/s14-06-rings-from-a-gas.py, function rings_from_a_gas; fig:shp-rings-from-a-gas -->
-<metadata id="m3-figure">{"name": "s14-06-rings-from-a-gas", "source": "figs/S14/s14-06-rings-from-a-gas.py", "function": "rings_from_a_gas", "labels": ["fig:shp-rings-from-a-gas"], "sha256": "a802ffd2c0998f6d28b3ebe3c839986546af7ca5f056b504040f260b98ad89a4", "kind": "apparatus", "alt": "From the side: an electron gun on the left sends a thin beam to the right through a closed box without air. A nozzle on top lets a thin stream of gas fall through the beam into a cold trap at the bottom. Behind the gas the electrons spread out like a cone and hit a plate. On the right the plate from the front, with rings round a dark spot."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-rings-from-a-gas", "source": "figs/S14/s14-06-rings-from-a-gas.py", "function": "rings_from_a_gas", "labels": ["fig:shp-rings-from-a-gas"], "sha256": "a3dec6e8114e08e6585710f2f6a244b631ce53aa457a144be45e8f81c814780c", "kind": "apparatus", "alt": "From the side: an electron gun on the left sends a thin beam to the right through a closed box without air. A nozzle on top lets a thin stream of gas fall through the beam into a cold trap at the bottom. Behind the gas the electrons spread out like a cone and hit a plate. On the right the plate from the front, with rings round a dark spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

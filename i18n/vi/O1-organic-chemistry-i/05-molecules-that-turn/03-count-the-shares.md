@@ -22,7 +22,7 @@ $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
 :::
 
 ::: lean der:trn-share-of-a-shape
-**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:trn-share với số cấu dạng bền bất kì. Các phần cộng lại bằng 1, và trong hai cấu dạng, cấu dạng thấp hơn luôn có phần lớn hơn. Nó cũng đã kiểm tra rằng tỉ số của hai phần chỉ cần hiệu năng lượng của chúng. Vì thế bạn được tính năng lượng từ mức 0 nào tùy thích. Có hai điều được đưa vào như có sẵn: định luật Boltzmann, và việc mọi thung lũng rộng như nhau.
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:trn-share cho số cấu dạng bền bất kì. Các phần cộng lại bằng 1, và trong hai cấu dạng, cấu dạng thấp hơn luôn có phần lớn hơn. Nó cũng kiểm tra rằng tỉ số của hai phần chỉ cần đến hiệu năng lượng của chúng. Vậy bạn muốn đặt số không của năng lượng ở đâu cũng được. Có hai điều được đưa vào nguyên như thế: định luật Boltzmann, và mọi thung lũng rộng như nhau.
 :::
 
 Nếu nhiều cấu dạng bền có cùng năng lượng, mỗi cấu dạng vẫn đứng riêng trong tổng. Butane có hai dạng gauche, một dạng trái và một dạng phải, nên trọng số của gauche có mặt hai lần. Quên lần thứ hai là lỗi hay gặp nhất trong phép tính này.

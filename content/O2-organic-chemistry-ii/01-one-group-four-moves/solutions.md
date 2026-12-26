@@ -166,7 +166,7 @@ The plus of carbon is 2.4 Å from the ion and the minus of oxygen is 3.6 Å from
 
 ::: solution exr:mov-field-at-three
 1. The distances are $3.0 - 0.6 = 2.4$ Å and $3.0 + 0.6 = 3.6$ Å. The two fields point in opposite directions, so
-$$ 1.44 \times 10^{11} \times 0.40 \times \left(\frac{1}{2.4^2} - \frac{1}{3.6^2}\right) = 5.6 \times 10^{9}, $$
+$$ \qty{1.44}{} \times 10^{11} \times \qty{0.40}{} \times \left(\frac{1}{\qty{2.4}{}^2} - \frac{1}{\qty{3.6}{}^2}\right) = \qty{5.6}{} \times 10^{9}, $$
 in V/m.
 2. The potential is $14.4 \times 0.40 \times (1/2.4 - 1/3.6) = 0.80$ V. For a mole of single charges this is $0.80 \times 96.5 = 77$ kJ/mol. The ion has a minus and the near end has a plus, so this energy is set free.
 3. $RT$ at 25 °C is 2.48 kJ/mol, and $77/2.48 = 31$. A hydrogen bond has about a quarter of it.

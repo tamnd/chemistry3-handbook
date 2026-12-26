@@ -9,3 +9,4 @@ open: true
 note: "The composition of dry air by volume: 78.08 percent of nitrogen, 20.95 of oxygen, 9340 ppm of argon, 420 ppm of carbon dioxide. The page says that the numbers do not add up to exactly 100 percent."
 uses:
   T1/02: The composition of dry air by moles, and a sum that is not quite 100.
+  T1/05: "The argon of the air, which comes into an ammonia plant with the nitrogen."

@@ -1,0 +1,59 @@
+# B1, chapter 10. Up to ten glucose units with α links or with β links, to turn. A turn of the coil has six units and climbs 8 Å, and two
+# units of the band are 10.38 Å long. The still picture is figs/B1/b1-10-coil-and-band.py.
+uses: space
+inputs:
+  - key: link
+    label: {en: "Link: 1 is α, 2 is β", vi: "Liên kết: 1 là α, 2 là β"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: units
+    label: {en: "Number of units", vi: "Số đơn vị"}
+    min: 2
+    max: 10
+    step: 1
+    start: 8
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -30
+    max: 30
+    step: 2
+    start: 10
+readout:
+  - key: length
+    label: {en: "Length of the chain", vi: "Chiều dài của chuỗi"}
+    unit: "Å"
+    digits: 1
+  - key: turns
+    label: {en: "Full turns about the axis", vi: "Số vòng quay quanh trục"}
+    digits: 1
+say:
+  coil:
+    en: "Each α link turns the next unit by 60°. The chain comes back to its own side after six units: a coil."
+    vi: "Mỗi liên kết α xoay đơn vị kế tiếp 60°. Sau sáu đơn vị, chuỗi trở về đúng phía cũ: một vòng xoắn."
+  coilend:
+    en: "You look along the coil. The units stand in a circle, and the middle is empty. Iodine fits there."
+    vi: "Bạn nhìn dọc theo vòng xoắn. Các đơn vị đứng thành vòng tròn, và ở giữa là khoảng trống. Iodine nằm vừa ở đó."
+  band:
+    en: "Each β link turns the next unit by half a turn. The turns cancel in pairs, and the chain stays straight: a band."
+    vi: "Mỗi liên kết β xoay đơn vị kế tiếp nửa vòng. Hai lần xoay bù cho nhau, và chuỗi vẫn thẳng: một dải."
+  bandend:
+    en: "You look along the band. It is thin and flat, and nothing fits inside. Bands can lie close side by side."
+    vi: "Bạn nhìn dọc theo dải. Nó mỏng và phẳng, và bên trong không có chỗ trống. Các dải có thể nằm sát nhau."
+# From a second program (Python): the rise and the turn of a unit times the number of units.
+checks:
+  - in: {link: 1, units: 8, turn: 20, tilt: 10}
+    out: {length: 10.66666666667, turns: 1.33333333333, say: coil}
+  - in: {link: 1, units: 6, turn: 90, tilt: 0}
+    out: {length: 8.0, turns: 1.0, say: coilend}
+  - in: {link: 2, units: 8, turn: 20, tilt: 10}
+    out: {length: 41.52, turns: 4.0, say: band}
+  - in: {link: 2, units: 10, turn: -90, tilt: 0}
+    out: {length: 51.9, turns: 5.0, say: bandend}

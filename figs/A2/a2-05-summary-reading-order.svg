@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure a2-05-summary-reading-order from figs/A2/a2-05-summary-reading-order.py, function order; fig:ifr-summary-reading-order -->
-<metadata id="m3-figure">{"name": "a2-05-summary-reading-order", "source": "figs/A2/a2-05-summary-reading-order.py", "function": "order", "labels": ["fig:ifr-summary-reading-order"], "sha256": "5bafdb12f610ad6517dd9c419b41d5245a05c0cfc25d1a8d8a18bfe29b8e1240", "kind": "drawing", "alt": "A curve with four numbered places: 1 on the middle, 2 on the left end, 3 on the empty place near 2200, 4 on the forest. Below, four boxes in this order, with the question of each step."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-summary-reading-order", "source": "figs/A2/a2-05-summary-reading-order.py", "function": "order", "labels": ["fig:ifr-summary-reading-order"], "sha256": "a1b81814a20beed9d92e25059459405ab2d779b8bab37e7f786ef81181f8ca27", "kind": "drawing", "alt": "A curve with four numbered places: 1 on the middle, 2 on the left end, 3 on the empty place near 2200, 4 on the forest. Below, four boxes in this order, with the question of each step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

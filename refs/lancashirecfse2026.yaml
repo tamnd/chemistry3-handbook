@@ -1,0 +1,12 @@
+key: lancashirecfse2026
+type: web
+authors: [R. J. Lancashire]
+title: "Crystal Field Stabilization Energy"
+publisher: LibreTexts, Chemistry
+year: 2026
+url: "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Supplemental_Modules_and_Websites_(Inorganic_Chemistry)/Crystal_Field_Theory/Crystal_Field_Stabilization_Energy"
+accessed: 2026-12-24
+open: true
+note: "Has a table of heats of hydration of M2+ from calcium to zinc, with no source of their own, and values for titanium and vanadium. Licence CC BY-NC-SA 4.0, so the book cites single values and copies nothing."
+uses:
+  I2/07: "The heat of vanadium(II) going into water, 2777 kJ/mol, which the tables of the National Bureau of Standards leave open."

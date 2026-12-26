@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure s1-05-problem-six-things from figs/S1/s1-05-problem-six-things.py, function problem_six_things; fig:clr-problem-six-things -->
-<metadata id="m3-figure">{"name": "s1-05-problem-six-things", "source": "figs/S1/s1-05-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:clr-problem-six-things"], "sha256": "8a4a3de7c837bbe8d1a8b6cf2641bc2eb6e147c32dbadc3795e81f88d2be9340", "kind": "drawing", "alt": "Six cards in two rows, each with the word of the material: a jar of glass, a boot of rubber, baking paper on a picture of a cat, a door of wood, a window of glass, and a stone."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-problem-six-things", "source": "figs/S1/s1-05-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:clr-problem-six-things"], "sha256": "a559418d8c6fa5a242e56d3fd725da5a0279ccc6914f6d24715345965e47ccb0", "kind": "drawing", "alt": "Six cards in two rows, each with the word of the material: a jar of glass, a boot of rubber, baking paper on a picture of a cat, a door of wood, a window of glass, and a stone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

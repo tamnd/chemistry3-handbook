@@ -1,0 +1,11 @@
+key: pubchemtrimethylamine2026
+type: web
+title: "PubChem, compound 1146, trimethylamine"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/1146
+accessed: 2026-12-24
+open: true
+note: "A list of odour thresholds in air."
+uses:
+  O2/12: "The lowest share in air that a nose finds in one list."

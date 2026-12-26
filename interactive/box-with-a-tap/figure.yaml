@@ -1,0 +1,59 @@
+# E2, chapter 1. One box with a source S and the residence time tau (eq:wdg-approach). Before time zero: S = 50 a year, tau = 10 years, store 500.
+# At time zero the sliders are set: m = S tau + (500 - S tau) exp(-t/tau). The still picture is figs/E2/e2-01-tap.py (box).
+inputs:
+  - key: source
+    label: {en: "Source, units a year", vi: "Nguồn, đơn vị mỗi năm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+  - key: stay
+    label: {en: "Residence time, years", vi: "Thời gian lưu, năm"}
+    min: 2
+    max: 20
+    step: 1
+    start: 10
+  - key: time
+    label: {en: "Time since the change, years", vi: "Thời gian từ lúc thay đổi, năm"}
+    min: 0
+    max: 60
+    step: 1
+    start: 10
+readout:
+  - key: store
+    label: {en: "Store", vi: "Lượng chứa"}
+    unit: ""
+    digits: 0
+  - key: loss
+    label: {en: "Loss, units a year", vi: "Mất đi, đơn vị mỗi năm"}
+    unit: ""
+    digits: 0
+  - key: end
+    label: {en: "Store after a long time", vi: "Lượng chứa sau một thời gian dài"}
+    unit: ""
+    digits: 0
+say:
+  still:
+    en: "As much leaves as comes. The store stands still."
+    vi: "Lượng ra bằng lượng vào. Lượng chứa đứng yên."
+  grows:
+    en: "More comes than leaves. The store grows."
+    vi: "Lượng vào nhiều hơn lượng ra. Lượng chứa tăng."
+  falls:
+    en: "More leaves than comes. The store falls."
+    vi: "Lượng ra nhiều hơn lượng vào. Lượng chứa giảm."
+checks:
+  - in: {source: 50, stay: 10, time: 30}
+    out: {store: 500, loss: 50, end: 500, say: still}
+  - in: {source: 100, stay: 10, time: 0}
+    out: {store: 500, loss: 50, end: 1000, say: grows}
+  - in: {source: 100, stay: 10, time: 10}
+    out: {store: 816.060279414, loss: 81.6060279414, end: 1000, say: grows}
+  - in: {source: 50, stay: 20, time: 20}
+    out: {store: 816.060279414, loss: 40.8030139707, end: 1000, say: grows}
+  - in: {source: 0, stay: 10, time: 10}
+    out: {store: 183.939720586, loss: 18.3939720586, end: 0, say: falls}
+  - in: {source: 25, stay: 20, time: 5}
+    out: {store: 500, loss: 25, end: 500, say: still}
+  - in: {source: 100, stay: 2, time: 60}
+    out: {store: 200.0, loss: 100.0, end: 200, say: still}

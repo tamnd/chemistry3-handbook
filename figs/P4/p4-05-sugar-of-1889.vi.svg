@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure p4-05-sugar-of-1889 from figs/P4/p4-05-sugar-of-1889.py, function eight; fig:war-sugar-of-1889 -->
-<metadata id="m3-figure">{"name": "p4-05-sugar-of-1889", "source": "figs/P4/p4-05-sugar-of-1889.py", "function": "eight", "labels": ["fig:war-sugar-of-1889"], "sha256": "d87f0b42eb28b32608febf6997f9c1fb92ef4fbadda5998f64473171ee9d9ac0", "kind": "graph", "sidecar": "f83e2b3fd5e64c0144603b9232920c9d14639ff786c602c0f60b2b5012b417a9", "alt": "Eight straight lines of points that fall to the right, the logarithm of a rate constant against 1000 over T, each with its slope in kilojoules per mole: iron and chlorate 64, ester and lye 47, sugar 107 and 106, methyl iodide 83, chloroacetic acid 111, chloroacetate 107, dibromosuccinic acid 85."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-sugar-of-1889", "source": "figs/P4/p4-05-sugar-of-1889.py", "function": "eight", "labels": ["fig:war-sugar-of-1889"], "sha256": "d87f0b42eb28b32608febf6997f9c1fb92ef4fbadda5998f64473171ee9d9ac0", "kind": "graph", "sidecar": "8085a8af071752a5ecd115c188bcbacf929390dca4aee5a74df5d3c290990d49", "alt": "Eight straight lines of points that fall to the right, the logarithm of a rate constant against 1000 over T, each with its slope in kilojoules per mole: iron and chlorate 64, ester and lye 47, sugar 107 and 106, methyl iodide 83, chloroacetic acid 111, chloroacetate 107, dibromosuccinic acid 85."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

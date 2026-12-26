@@ -1,0 +1,54 @@
+# O3, chapter 5. The bend k_obs = k K [B] / (1 + K [B]) of a pair that forms first. All numbers are invented. The still picture is
+# figs/O3/o3-05-from-one-to-zero.py, with K = 20 L/mol and k = 2.0 per second.
+inputs:
+  - key: K
+    label: {en: "How well the pair holds, <var>K</var>", vi: "Cặp bám chặt đến đâu, <var>K</var>"}
+    unit: "L/mol"
+    min: 2
+    max: 100
+    step: 1
+    start: 20
+  - key: k
+    label: {en: "How fast a pair turns into the product, <var>k</var>", vi: "Cặp biến thành sản phẩm nhanh đến đâu, <var>k</var>"}
+    unit: "s⁻¹"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 2
+  - key: b
+    label: {en: "Concentration of B in your run", vi: "Nồng độ của B trong thí nghiệm của bạn"}
+    unit: "mol/L"
+    min: 0.005
+    max: 0.3
+    step: 0.005
+    start: 0.05
+readout:
+  - key: rate
+    label: {en: "Constant of your run", vi: "Hằng số của thí nghiệm này"}
+    unit: "s⁻¹"
+    digits: 2
+  - key: half
+    label: {en: "Half of the ceiling is reached at", vi: "Đạt nửa mức trần tại"}
+    unit: "mol/L"
+    digits: 3
+  - key: order
+    label: {en: "Order in B at your concentration", vi: "Bậc theo B tại nồng độ này"}
+    digits: 2
+say:
+  one:
+    en: "Most of A is free and waits for a B. Twice as much B gives nearly twice the rate."
+    vi: "Phần lớn A còn tự do và đang chờ B. Tăng B gấp đôi thì tốc độ tăng gần gấp đôi."
+  between:
+    en: "Part of A sits in pairs. The order lies between one and zero, and it changes with the concentration of B."
+    vi: "Một phần A đang ở trong cặp. Bậc nằm giữa một và không, và thay đổi theo nồng độ của B."
+  zero:
+    en: "Nearly every A sits in a pair. More B hardly helps, and the rate is near its ceiling."
+    vi: "Gần như mọi A đều đã ở trong cặp. Thêm B hầu như không giúp gì, và tốc độ đã gần mức trần."
+# By hand: 2 * 1 / 2 = 1; 3 * 0.1 / 1.1 = 0.272727; 1 * 10 / 11 = 0.909091. The order is 1 / (1 + K [B]).
+checks:
+  - in: {K: 20, k: 2, b: 0.05}
+    out: {rate: 1, half: 0.05, order: 0.5, say: between}
+  - in: {K: 10, k: 3, b: 0.01}
+    out: {rate: 0.272727272727, half: 0.1, order: 0.909090909091, say: one}
+  - in: {K: 50, k: 1, b: 0.2}
+    out: {rate: 0.909090909091, half: 0.02, order: 0.0909090909091, say: zero}

@@ -1,0 +1,54 @@
+# P6, chapter 11. One atom of the model of liquid argon at 100 K with its first, second and third shell: up to 0.535, 0.875 and 1.2 nm,
+# the first two valleys of the curve of this model. A program placed the atoms (data/P6/counted-liquids). The still picture is
+# figs/P6/p6-11-shells-in-colour.py.
+uses: space
+inputs:
+  - key: shells
+    label: {en: "Number of shells", vi: "Số lớp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn (degrees)", vi: "Xoay ngang (độ)"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+  - key: tilt
+    label: {en: "Tilt (degrees)", vi: "Nghiêng (độ)"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+readout:
+  - key: first
+    label: {en: "Atoms in the first shell", vi: "Số nguyên tử trong lớp thứ nhất"}
+    unit: ""
+    digits: 0
+  - key: second
+    label: {en: "Atoms in the second shell", vi: "Số nguyên tử trong lớp thứ hai"}
+    unit: ""
+    digits: 0
+  - key: third
+    label: {en: "Atoms in the third shell", vi: "Số nguyên tử trong lớp thứ ba"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "The first shell is a cage of twelve atoms around the red one. Turn it, and look for rows. There are none."
+    vi: "Lớp thứ nhất là một cái lồng gồm mười hai nguyên tử quanh nguyên tử đỏ. Hãy xoay và tìm các hàng thẳng. Không có hàng nào."
+  two:
+    en: "The second shell lies where the first one leaves gaps. Only its back half is drawn, so that you see the red atom."
+    vi: "Lớp thứ hai nằm ở chỗ lớp thứ nhất để hở. Hình chỉ vẽ nửa phía sau của nó để bạn thấy nguyên tử đỏ."
+  three:
+    en: "The third shell is hardly a shell any more. Its atoms stand nearly as chance would have it."
+    vi: "Lớp thứ ba hầu như không còn là một lớp nữa. Các nguyên tử của nó gần như ở vị trí ngẫu nhiên."
+# By hand: 12 atoms are nearer than 0.535 nm, 43 follow up to 0.875 nm and 92 up to 1.2 nm. The means of all atoms are 12.3, 43 and 87.
+checks:
+  - in: {shells: 1, turn: 0, tilt: 0}
+    out: {first: 12, second: 43, third: 92, say: one}
+  - in: {shells: 2, turn: 90, tilt: -90}
+    out: {first: 12, second: 43, third: 92, say: two}
+  - in: {shells: 3, turn: -90, tilt: 90}
+    out: {first: 12, second: 43, third: 92, say: three}

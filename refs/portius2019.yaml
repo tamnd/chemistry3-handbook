@@ -1,0 +1,16 @@
+key: portius2019
+type: article
+authors: [Peter Portius, Michael Bühl, Michael W. George, Friedrich-Wilhelm Grevels, James J. Turner]
+title: "Structure and Dynamics of Iron Pentacarbonyl"
+year: 2019
+journal: Organometallics
+volume: 38
+number: 21
+pages: "4288-4297"
+doi: 10.1021/acs.organomet.9b00559
+url: https://eprints.whiterose.ac.uk/id/eprint/152140/
+accessed: 2026-12-24
+open: true
+note: "Read in the free manuscript of the authors. One carbon line down to -170 degrees Celsius, a height of 2.5 +- 0.4 kcal/mol from the form of the infrared bands, and calculated heights from 2.0 to 2.3."
+uses:
+  F7/14: "One line of iron pentacarbonyl, and the height of its way."

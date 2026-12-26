@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure f5-11-read-the-line from figs/F5/f5-11-reading.py, function read; fig:gph-read-the-line -->
-<metadata id="m3-figure">{"name": "f5-11-read-the-line", "source": "figs/F5/f5-11-reading.py", "function": "read", "labels": ["fig:gph-read-the-line"], "sha256": "03eb6462a596ccdc4c583391f26be93bed7c1167a1227883d7474f01c246a316", "kind": "drawing", "alt": "Menthol after ten signs of 17. The line stands in 17 boxes, and the first ten have a blue ground. Below are seven atoms and six bonds, with the finger on atom 7. On the right the pile is empty, and atom 4 waits in the place for the digit 1."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-read-the-line", "source": "figs/F5/f5-11-reading.py", "function": "read", "labels": ["fig:gph-read-the-line"], "sha256": "8b34dec566d0753625e43b93951bb7f455b6eff5b485195e7e851b71f823d848", "kind": "drawing", "alt": "Menthol after ten signs of 17. The line stands in 17 boxes, and the first ten have a blue ground. Below are seven atoms and six bonds, with the finger on atom 7. On the right the pile is empty, and atom 4 waits in the place for the digit 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,7 +156,7 @@
 <path fill="#d2dcf7" stroke-width="1.594" stroke="#1d4ed8" stroke-miterlimit="10" d="M 171.13 -146.52 C 171.13 -142.49 167.86 -139.21 163.82 -139.21 C 159.78 -139.21 156.5 -142.49 156.5 -146.52 C 156.5 -150.56 159.78 -153.84 163.82 -153.84 C 167.86 -153.84 171.13 -150.56 171.13 -146.52 Z M 171.13 -146.52 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
 <path fill="#d2dcf7" stroke-width="1.594" stroke="#1d4ed8" stroke-miterlimit="10" d="M 265.89 -87.7 C 265.89 -83.96 262.86 -80.93 259.12 -80.93 C 255.38 -80.93 252.34 -83.96 252.34 -87.7 C 252.34 -91.45 255.38 -94.48 259.12 -94.48 C 262.86 -94.48 265.89 -91.45 265.89 -87.7 Z M 265.89 -87.7 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
 <path fill="#cfe1e1" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 251.8 -118.86 L 265.36 -118.86 L 265.36 -104.77 L 251.8 -104.77 Z M 251.8 -118.86 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
-<path fill="#ffffff" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 265.36 -118.86 L 307.39 -118.86 L 307.39 -104.77 L 265.36 -104.77 Z M 265.36 -118.86 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
+<path fill="#ffffff" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 265.36 -118.86 L 314.17 -118.86 L 314.17 -104.77 L 265.36 -104.77 Z M 265.36 -118.86 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 251.8 -145.98 L 287.04 -145.98 " transform="matrix(0.997, 0, 0, -0.997, -5.221, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="27.458" y="27.973"/>
@@ -359,20 +359,20 @@
 <use xlink:href="#glyph-0-3" x="250.309" y="116.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="267.922" y="116.259"/>
-<use xlink:href="#glyph-1-12" x="272.009" y="116.259"/>
-<use xlink:href="#glyph-1-13" x="274.834" y="116.259"/>
-<use xlink:href="#glyph-1-14" x="279.341" y="116.259"/>
+<use xlink:href="#glyph-1-11" x="271.314" y="116.259"/>
+<use xlink:href="#glyph-1-12" x="275.401" y="116.259"/>
+<use xlink:href="#glyph-1-13" x="278.227" y="116.259"/>
+<use xlink:href="#glyph-1-14" x="282.733" y="116.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="288.641" y="116.259"/>
+<use xlink:href="#glyph-1-3" x="292.033" y="116.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-26" x="308.425" y="116.259"/>
-<use xlink:href="#glyph-1-11" x="315.105" y="116.259"/>
-<use xlink:href="#glyph-1-27" x="319.192" y="116.259"/>
-<use xlink:href="#glyph-1-12" x="321.615" y="116.259"/>
-<use xlink:href="#glyph-1-15" x="324.441" y="116.259"/>
+<use xlink:href="#glyph-1-26" x="315.182" y="116.259"/>
+<use xlink:href="#glyph-1-11" x="321.862" y="116.259"/>
+<use xlink:href="#glyph-1-27" x="325.948" y="116.259"/>
+<use xlink:href="#glyph-1-12" x="328.371" y="116.259"/>
+<use xlink:href="#glyph-1-15" x="331.197" y="116.259"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-12" x="288.156" y="149.787"/>

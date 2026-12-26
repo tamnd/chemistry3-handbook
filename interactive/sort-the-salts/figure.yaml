@@ -35,7 +35,7 @@ say:
     vi: "Điểm đỏ nằm trong nhóm này. Bây giờ hãy đếm những gì ở ngoài dấu ngoặc rồi cộng thêm một: dấu ngoặc cũng cho kết quả đó."
   bare:
     en: "Almost no ions, and nothing stands outside the bracket. A chain would let at least one group go."
-    vi: "Hầu như không có ion, và không có gì ở ngoài dấu ngoặc. Nếu là chuỗi thì ít nhất một nhóm phải tách ra."
+    vi: "Hầu như không có ion, và không có gì ở ngoài dấu ngoặc. Nếu là mạch thì ít nhất một nhóm phải tách ra."
 checks:
   - in: {salt: 1, ions: 2}
     out: {mu: 257.6, say: more}

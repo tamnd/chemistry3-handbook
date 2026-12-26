@@ -1,7 +1,7 @@
 ---
 title: Độ dốc của một đường
 source: content/P3-chemical-thermodynamics/09-ice-water-steam/02-the-slope-of-a-line.md
-source_hash: 583941a5
+source_hash: 05ad9963
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,10 @@ $$ \boxed{\frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\Delta H}{T\,\Delta V}} $$ {#e
 *Nhưng khoan.* Ở bước 3, ta chỉ được chia cho $\Delta V$ nếu nó khác không. Nếu hai pha có cùng thể tích thì áp suất không hề làm chỗ cắt nhau của chúng dời đi, và đường sẽ đứng thẳng.
 
 *Ba phép thử.* Đơn vị: J/mol chia cho K và cho m³/mol là J/m³ cho mỗi kelvin, mà J/m³ là Pa. Tên gọi: nếu đổi chỗ $\alpha$ và $\beta$ thì cả $\Delta H$ lẫn $\Delta V$ đều đổi dấu, và độ dốc giữ nguyên. Nước đá của Thomson: bạn sẽ thấy ngay sau đây.
+:::
+
+::: lean der:ice-clapeyron
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:ice-clapeyron-s và @eq:ice-clapeyron cho hai pha bất kì có thể tích khác nhau. Có ba điều được đưa vào. Hai thế hoá học là $H_\mathrm{m} - TS_\mathrm{m}$ và có các độ dốc $-S_\mathrm{m}$ và $V_\mathrm{m}$, chúng bằng nhau trên cả đoạn đường ranh giới ở gần điểm đang xét, và đường ranh giới có một độ dốc tại đó. Với nước đá và nước, độ dốc là bao nhiêu thì phải dựa vào các con số đo được.
 :::
 
 Đây là **phương trình Clapeyron**. Hãy để ý những gì không có trong đó. Không có định luật chất khí, không có phân tử, và không nói gì về loại pha. Nó đúng cho nước đá và nước lỏng, cho nước lỏng và hơi nước, cho than chì và kim cương. Nó đúng một cách chính xác.

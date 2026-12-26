@@ -1,0 +1,11 @@
+key: wikipediafluidmosaic2026
+type: web
+title: "Fluid mosaic model"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Fluid_mosaic_model
+accessed: 2026-12-24
+open: true
+note: "The model of S. J. Singer and Garth Nicolson of 1972."
+uses:
+  B1/11: "The picture of proteins that float in a sea of lipids."

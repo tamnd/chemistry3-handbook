@@ -31,7 +31,7 @@ def way(c):
     s.go(3, "mix", "filter", "cloudy brine", at=0.5)
     s.go(4, "filter", (8.4, 4.35), "wet sand", out="bottom", kind="gone", where=(8.65, 4.5, "right"), at=0.45)
     s.go(5, "filter", "mix", out="top", into="top", via=((8.4, 7.5), (4.6, 7.5)), kind="round", at=0.45)
-    s.go(6, "filter", (11.2, y), "clear brine", where=(11.25, y, "right"))
+    s.go(6, "filter", (10.95, y), "clear brine", where=(11.0, y, "right"))
     note(c, "goes back, over the top", (4.2, 8.35), (5.2, 7.52), (4.7, 8.1))
     note(c, "a box has a verb", (1.55, 7.45), (3.7, 6.5), (2.1, 7.2))
     note(c, "the number, in a diamond", (10.9, 7.6), (10.3, 6.4), (10.6, 7.35))

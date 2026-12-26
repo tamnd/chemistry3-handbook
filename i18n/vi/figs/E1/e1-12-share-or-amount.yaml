@@ -1,0 +1,5 @@
+"Two graphs with the same axes, portions from 0 to 8 against hours from 0 to 4. Left: a curve through 8, 4, 2, 1 and 0.5, which loses 4, 2 and 1. Right: a straight line from 8 through 4 to 0 after two hours, which loses 4 and 4.": "Hai đồ thị có trục như nhau, số phần nhỏ từ 0 đến 8 theo giờ từ 0 đến 4. Bên trái: một đường cong đi qua 8; 4; 2; 1 và 0,5, mất đi 4, 2 và 1. Bên phải: một đường thẳng từ 8 qua 4 đến 0 sau hai giờ, mất đi 4 và 4."
+"a share in each hour": "mỗi giờ một phần"
+"portions": "số phần nhỏ"
+"an amount in each hour": "mỗi giờ một lượng"
+"hours": "giờ"

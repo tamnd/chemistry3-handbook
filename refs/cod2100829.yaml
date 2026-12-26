@@ -1,0 +1,11 @@
+key: cod2100829
+type: web
+title: "Crystallography Open Database, entry 2100829: pentaamminenitrocobalt(III) dichloride before light"
+publisher: Crystallography Open Database
+year: 1992
+url: https://www.crystallography.net/cod/2100829.html
+accessed: 2026-12-24
+open: true
+note: "C 2/c. The entries 2100830 and 2100831 have the same crystal after 40 and 150 minutes of light. The 116 K and the times are from the public summary of the paper. It takes the places of the atoms from M. Kubota and S. Ohba, Acta Crystallographica B 48, 1992, pages 627 to 632, doi:10.1107/S010876819200404X."
+uses:
+  I2/03: "A crystal in which light moves a part of the nitrite from nitrogen to oxygen, with the change of its cell."

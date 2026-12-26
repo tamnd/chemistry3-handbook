@@ -1,0 +1,12 @@
+pair,direction,first_place,second_direction,second_place,open_end,found_in_nature,where,page
+trehalose,alpha,1,alpha,1,no,yes,blood of insects,Trehalose
+neotrehalose,alpha,1,beta,1,no,no,,Trehalose
+isotrehalose,beta,1,beta,1,no,no,,Trehalose
+kojibiose,alpha,1,,2,yes,yes,honey,Kojibiose
+sophorose,beta,1,,2,yes,yes,pods of Sophora japonica,Sophorose
+nigerose,alpha,1,,3,yes,yes,nigeran of black mould,Nigerose
+laminaribiose,beta,1,,3,yes,yes,long chains of plants,Laminaribiose
+maltose,alpha,1,,4,yes,yes,malt and starch,Maltose
+cellobiose,beta,1,,4,yes,yes,cellulose,Cellobiose
+isomaltose,alpha,1,,6,yes,yes,branch points of starch and glycogen,Maltose
+gentiobiose,beta,1,,6,yes,yes,crocin of saffron,Gentiobiose

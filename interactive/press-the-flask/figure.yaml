@@ -1,0 +1,43 @@
+# O3, chapter 6. The factor exp(-V p/(R T)) for a rate constant under the pressure p at 25 degrees Celsius, with one volume of activation V for all pressures.
+# One cubic centimetre times one megapascal is one joule. The still picture is figs/O3/o3-06-factor-against-pressure.py.
+inputs:
+  - key: p
+    label: {en: "Pressure, <var>p</var>", vi: "Áp suất, <var>p</var>"}
+    unit: "MPa"
+    min: 0
+    max: 250
+    step: 5
+    start: 100
+  - key: dv
+    label: {en: "Volume of activation, Δ<var>V</var><sup>‡</sup>", vi: "Thể tích hoạt hóa, Δ<var>V</var><sup>‡</sup>"}
+    unit: "cm³/mol"
+    min: -30
+    max: 30
+    step: 1
+    start: -10
+readout:
+  - key: factor
+    label: {en: "Factor for the rate constant", vi: "Hệ số nhân của hằng số tốc độ"}
+    digits: 2
+  - key: height
+    label: {en: "Change of the height of the pass", vi: "Độ cao của đèo thay đổi"}
+    unit: "kJ/mol"
+    digits: 2
+say:
+  faster:
+    en: "The pass is smaller than the start. Pressure lowers it, and the reaction gets faster."
+    vi: "Đèo có thể tích nhỏ hơn điểm đầu. Áp suất hạ đèo xuống, và phản ứng nhanh lên."
+  slower:
+    en: "The pass is larger than the start. Pressure lifts it, and the reaction gets slower."
+    vi: "Đèo có thể tích lớn hơn điểm đầu. Áp suất nâng đèo lên, và phản ứng chậm lại."
+  same:
+    en: "Nothing changes. Either there is no extra pressure, or the pass is as large as the start."
+    vi: "Không có gì thay đổi. Hoặc áp suất không tăng, hoặc đèo có thể tích bằng điểm đầu."
+# By hand: RT = 8.314462618 * 298.15 = 2478.957 J/mol, exp(1000/2478.957) = 1.496899, exp(-5700/2478.957) = 0.100324.
+checks:
+  - in: {p: 100, dv: -10}
+    out: {factor: 1.4968987314, height: -1, say: faster}
+  - in: {p: 190, dv: 30}
+    out: {factor: 0.1003236222, height: 5.7, say: slower}
+  - in: {p: 0, dv: -20}
+    out: {factor: 1, height: 0, say: same}

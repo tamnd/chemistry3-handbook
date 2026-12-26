@@ -1,0 +1,11 @@
+key: wikipediavoltaicpile2026
+type: web
+title: "Voltaic pile"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Voltaic_pile
+accessed: 2026-12-23
+open: true
+note: "The page was read for the build of the pile and for what others did with it in 1800. The papers that it cites were not opened."
+uses:
+  P7/02: "The pile of Volta and the work of others in 1800."

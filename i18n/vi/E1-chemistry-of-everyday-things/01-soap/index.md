@@ -1,7 +1,7 @@
 ---
 title: Xà phòng
 source: content/E1-chemistry-of-everyday-things/01-soap/index.md
-source_hash: cf916509
+source_hash: b09ba68c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,4 +43,4 @@ Chương này bắt đầu từ số không. Bạn chưa cần biết hoá học
 
 Trên bàn có ba chiếc lọ đậy kín, lọ nào cũng đầy một nửa. Một lọ đựng nước mưa, một lọ đựng nước máy của một thành phố có nước cứng, và một lọ đựng cũng nước máy ấy nhưng thêm một thìa soda giặt. Mỗi lọ nhận một phần xà phòng nhỏ như nhau, rồi được lắc mười lần. Sau đó đến phần tiếp theo, lại lắc mười lần, cứ thế cho đến khi bọt đứng yên không tan.
 
-Lọ nào cần nhiều xà phòng nhất? Lọ nào cần ít nhất? Còn lọ thứ ba thì sao: gần lọ thứ nhất, gần lọ thứ hai, hay ở giữa? Hãy viết ra một thứ tự và một lí do. @sec:the-soap-that-dies cho câu trả lời, và với @lab:soa-shakes bạn có thể tự làm.
+Lọ nào cần nhiều xà phòng nhất? Lọ nào cần ít nhất? Còn lọ thứ ba thì sao: gần lọ thứ nhất, gần lọ thứ hai, hay ở giữa? Hãy viết ra một thứ tự và một lí do. @sec:the-soap-that-dies cho câu trả lời, và với @lab:soa-shakes bạn có thể tự làm, dùng nước mềm đóng chai thay cho nước mưa.

@@ -1,0 +1,12 @@
+molecule,atoms,energy_hartree
+water,3,-76.419571
+methane,5,-40.499311
+acetone,10,-193.116162
+methylmagnesium-bromide,6,-2814.164994
+magnesium-hydroxide-bromide,4,-2850.138858
+tert-butoxy-magnesium-bromide,16,-3007.346233
+methanal,4,-114.485574
+ethene,6,-78.561163
+trimethylphosphine-oxide,14,-536.326626
+methylidenetrimethylphosphorane,16,-500.309826
+ring-of-four-methyl,20,-614.854183

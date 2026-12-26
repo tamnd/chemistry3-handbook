@@ -1,0 +1,11 @@
+key: bionumbersraven2026
+type: web
+title: "Permeability of phospholipid bilayers to various solutes and to water, BNID 106370"
+publisher: BioNumbers
+year: 2026
+url: https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106370
+accessed: 2026-12-24
+open: true
+note: "A printed table of 1984, J. A. Raven, Table 3.5, shown as a picture. Its value for benzoic acid is lower by a factor of a million than the one of 1986."
+uses:
+  B1/11: "The table with one wrong value, for a problem."

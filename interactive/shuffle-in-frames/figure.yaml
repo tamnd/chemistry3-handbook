@@ -1,0 +1,51 @@
+# P6, chapter 7. 100 cards HH and 100 cards DD, swapped half by half. The random numbers are fixed by the number of the heap, so each
+# reader sees the same. The still picture is figs/P6/p6-07-shuffle-in-frames.py, with the heap number 1.
+inputs:
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 1000
+    step: 10
+    start: 50
+  - key: seed
+    label: {en: "Number of the heap", vi: "Chồng bài số"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: hd
+    label: {en: "Cards HD", vi: "Thẻ HD"}
+    unit: ""
+    digits: 0
+  - key: hh
+    label: {en: "Cards HH, and as many DD", vi: "Thẻ HH, và bấy nhiêu thẻ DD"}
+    unit: ""
+    digits: 0
+  - key: K
+    label: {en: "HD × HD / (HH × DD)", vi: "HD × HD / (HH × DD)"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "No card is mixed yet. The first swap of a blue and a brown half makes two HD."
+    vi: "Chưa thẻ nào lẫn. Lần đổi đầu tiên giữa một nửa xanh và một nửa nâu tạo ra hai thẻ HD."
+  rising:
+    en: "Most swaps still make HD, because there are few HD to unmake."
+    vi: "Phần lớn lần đổi còn tạo ra HD, vì có ít thẻ HD để phá."
+  steady:
+    en: "Now as many swaps unmake an HD as make one. The count trembles around 100 and the ratio around 4."
+    vi: "Bây giờ số lần đổi phá một HD bằng số lần tạo một HD. Số đếm dao động quanh 100 và tỉ số quanh 4."
+# Counted by the Python program of the still picture: 0, 42, 88 and 102 HD after 0, 50, 200 and 1000 steps of the heap 1. With 102 HD
+# there are 49 HH and 49 DD, and 102 x 102 / (49 x 49) = 4.333.
+checks:
+  - in: {steps: 0, seed: 1}
+    out: {hd: 0, hh: 100, dd: 100, K: 0, say: start}
+  - in: {steps: 50, seed: 1}
+    out: {hd: 42, hh: 79, dd: 79, K: 0.282647011697, say: rising}
+  - in: {steps: 200, seed: 1}
+    out: {hd: 88, hh: 56, dd: 56, K: 2.4693877551, say: steady}
+  - in: {steps: 1000, seed: 1}
+    out: {hd: 102, hh: 49, dd: 49, K: 4.33319450229, say: steady}
+  - in: {steps: 1000, seed: 6}
+    out: {hd: 100, hh: 50, dd: 50, K: 4, say: steady}

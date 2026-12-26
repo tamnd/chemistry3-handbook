@@ -95,7 +95,7 @@ The table has one more use. For the fork the two orders have the sum 2 (@eq:clo-
 Now look for the fault in the door before you mix a single glass. There is one. Chapter 4 showed that the way there and the way back of one step are not free: $k_2/k_{-2} = K$ (@def:ste-detailed-balance). And $K$ stands in tables of energies, where nobody thought of a clock.
 
 The Gibbs energies of formation in water, in kJ/mol, are −51.57 for $\ce{I-}$, −134.03 for $\ce{H2O2}$, −99.1 for $\ce{HOI}$ and −157.24 for $\ce{OH-}$ [@wagman1982]. For the first step this makes
-$$ \Delta G^\circ = -99.1 - 157.24 + 51.57 + 134.03 = \qty{-70.7}{kJ/mol}, \qquad K = 2.5 \times 10^{12}. $$
+$$ \Delta G^\circ = \qty{-99.1}{} - \qty{157.24}{} + \qty{51.57}{} + \qty{134.03}{} = \qty{-70.7}{kJ/mol}, \qquad K = \qty{2.5e12}{}. $$
 The way there has a constant of about 0.02 L/(mol s) at 25 °C. So the way back has $0.02/(2.5 \times 10^{12})$, about $10^{-14}$ L/(mol s). The way forward, $k_3$, has $4 \times 10^6$ or more at pH 6. Even if the glass had as much $\ce{OH-}$ as iodide, the way back would be slower by more than twenty powers of ten.
 
 The door does exist. Each step has a way back. But no $\ce{HOI}$ of your glass will ever take it, and the second end of the door is a place where no glass can stand. *As a story for 2019 the door is dead, and it died without a drop of iodine.* The order near two stays open, with one story less.

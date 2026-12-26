@@ -1,0 +1,12 @@
+key: usgsnitrogen2023
+type: report
+authors: [Lori E. Apodaca]
+title: "Mineral Commodity Summaries 2023: Nitrogen (Fixed), Ammonia"
+publisher: U.S. Geological Survey
+year: 2023
+url: https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-nitrogen.pdf
+accessed: 2026-12-24
+open: true
+note: "Natural gas at the Henry Hub in 2022, an average of about 6.63 dollars per million British thermal units."
+uses:
+  T1/12: "The price of gas in 2022."

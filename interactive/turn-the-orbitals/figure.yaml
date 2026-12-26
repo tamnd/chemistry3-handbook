@@ -1,0 +1,46 @@
+# Q1, chapter 14. An s and a p orbital of one atom are turned into each other. Each changes its form, and the two densities together stay.
+# Slater functions with n = 2 and the exponent 1: s = r exp(-r) / sqrt(3 pi), p = z exp(-r) / sqrt(pi). The mark is at z = 1.5 bohr on the axis.
+# The still picture is figs/Q1/q1-14-turn-the-orbitals.py.
+inputs:
+  - key: angle
+    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 45
+readout:
+  - key: s
+    label: {en: "Share of s in the first orbital", vi: "Phần s trong orbital thứ nhất"}
+    unit: "%"
+    digits: 1
+  - key: one
+    label: {en: "First density at the mark, 0.001 per cubic bohr", vi: "Mật độ thứ nhất tại dấu, 0.001 trên bohr khối"}
+    digits: 2
+  - key: two
+    label: {en: "Second density at the mark", vi: "Mật độ thứ hai tại dấu"}
+    digits: 2
+  - key: both
+    label: {en: "Both together", vi: "Cả hai cộng lại"}
+    digits: 2
+say:
+  start:
+    en: "The first orbital is the round s, and the second one is the p with two lobes."
+    vi: "Orbital thứ nhất là s tròn, orbital thứ hai là p có hai thùy."
+  between:
+    en: "Both orbitals have changed their form. The picture on the right has not."
+    vi: "Cả hai orbital đã đổi dạng. Hình bên phải thì không đổi."
+  equal:
+    en: "Now the two are equal in form and point in opposite directions. Their densities together are the same as before."
+    vi: "Bây giờ hai orbital có dạng như nhau và hướng về hai phía ngược nhau. Tổng mật độ vẫn như trước."
+  end:
+    en: "They have changed places: the first is the p, the second is the s with the other sign. Nothing that you could measure is different."
+    vi: "Chúng đã đổi chỗ: thứ nhất là p, thứ hai là s với dấu ngược lại. Không đại lượng nào đo được bị thay đổi."
+checks:
+  - in: {angle: 0}
+    out: {s: 100.0000000000, one: 11.8857870492, two: 35.6573611476, both: 47.5431481968, say: start}
+  - in: {angle: 30}
+    out: {s: 75.0000000000, one: 35.6573611476, two: 11.8857870492, both: 47.5431481968, say: between}
+  - in: {angle: 45}
+    out: {s: 50.0000000000, one: 44.3583611556, two: 3.1847870412, both: 47.5431481968, say: equal}
+  - in: {angle: 90}
+    out: {s: 0.0000000000, one: 35.6573611476, two: 11.8857870492, both: 47.5431481968, say: end}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-06-front-and-back from figs/F5/f5-06-tail.py, function front_back; fig:pks-front-back -->
-<metadata id="m3-figure">{"name": "f5-06-front-and-back", "source": "figs/F5/f5-06-tail.py", "function": "front_back", "labels": ["fig:pks-front-back"], "sha256": "8923caa86e8a99295dbf4f96b2237ef843c72885c01c63ca90ddc7c297e930d2", "kind": "graph", "alt": "A peak with a tail. A level blue line at a tenth of the height goes from its front flank to its tail. A vertical line from the top divides it into a in front and b behind. The piece b is 2.06 times as long as a."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-front-and-back", "source": "figs/F5/f5-06-tail.py", "function": "front_back", "labels": ["fig:pks-front-back"], "sha256": "c81019148dca6cfe4fedbc64b608e21ce804c47af0af872b54c3a75bdbe785d1", "kind": "graph", "alt": "A peak with a tail. A level blue line at a tenth of the height goes from its front flank to its tail. A vertical line from the top divides it into a in front and b behind. The piece b is 2.06 times as long as a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

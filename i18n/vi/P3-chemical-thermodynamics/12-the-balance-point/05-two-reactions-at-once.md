@@ -1,7 +1,7 @@
 ---
 title: Hai phản ứng cùng một lúc
 source: content/P3-chemical-thermodynamics/12-the-balance-point/05-two-reactions-at-once.md
-source_hash: 4b5aeae1
+source_hash: 776868e4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Không phản ứng nào cả. Nếu bạn giải phản ứng thứ nhất thì
 
 Hãy cho mỗi phản ứng một độ tiến triển riêng, $\xi_1$ và $\xi_2$. Bây giờ một hỗn hợp là một điểm trên bản đồ, và $G_\mathrm{sys}$ là độ cao của mặt đất ở điểm ấy.
 
-::: derivation der:ext-two-slopes (Hai phản ứng, hai độ dốc, một điểm thấp nhất) {lean="none: cùng một tổng như với một phản ứng, sắp theo hai độ tiến triển"}
+::: derivation der:ext-two-slopes (Hai phản ứng, hai độ dốc, một điểm thấp nhất)
 Hệ kín, ở nhiệt độ và áp suất không đổi. Hai phản ứng có thể chạy trong hệ.
 
 *Bước 1.* Mỗi lượng chất thay đổi do cả hai phản ứng, và các thay đổi cộng lại:
@@ -29,6 +29,10 @@ $$ \mathrm{d}G_\mathrm{sys} = \Delta G_1\,\mathrm{d}\xi_1 + \Delta G_2\,\mathrm{
 *Bước 3.* Hai độ tiến triển có thể thay đổi độc lập với nhau. Nếu $\Delta G_1$ khác không thì một bước nhỏ ở $\xi_1$ với $\mathrm{d}\xi_2 = 0$ sẽ làm $G_\mathrm{sys}$ giảm theo một trong hai chiều. Với $\Delta G_2$ cũng vậy. Do đó ở điểm thấp nhất, *cả hai* đều bằng không.
 
 *Bước 4.* Với mỗi phản ứng, bốn dòng của @der:ext-k-from-g vẫn đúng, không phải đổi gì. Vậy $Q_1 = K_1$ và $Q_2 = K_2$ trong cùng một hỗn hợp.
+:::
+
+::: lean der:ext-two-slopes
+**Máy tính đã kiểm tra điều này.** Phần dẫn giải cho thấy rằng ở điểm thấp nhất, mọi độ dốc đều bằng không. Lean đã kiểm tra chiều ngược lại, chứ không kiểm tra chiều này. Có thể có bao nhiêu khí lí tưởng cũng được ở trên bao nhiêu chất rắn tinh khiết cũng được, và bao nhiêu phản ứng cùng chạy cũng được. Nếu trong một hỗn hợp mọi độ dốc đều bằng không, và ở đó không thiếu khí nào, thì mọi hỗn hợp khí khác mà các phản ứng tạo ra được đều nằm cao hơn, nên không có điểm thấp nhất thứ hai. Có một điều được đưa vào: mỗi phân tử khí có ít nhất một nguyên tử không bao giờ đi vào chất rắn. Ở trên carbon, đó là các nguyên tử H và O. Lean không kiểm tra rằng có một điểm mà mọi độ dốc đều bằng không.
 :::
 
 @fig:ext-two-valleys-at-once là bản đồ của vùng đất này khi hơi nước đi qua carbon nóng.

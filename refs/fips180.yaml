@@ -1,0 +1,11 @@
+key: fips180
+type: web
+title: "Secure Hash Standard (SHS), FIPS 180-4"
+publisher: National Institute of Standards and Technology
+year: 2015
+url: "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+accessed: 2026-12-24
+open: true
+note: "We read the page with the summary of the standard, not the standard itself."
+uses:
+  F5/13: "The purpose of the rule: to find out whether a message was changed."

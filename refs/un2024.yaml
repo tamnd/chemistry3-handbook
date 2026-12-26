@@ -7,3 +7,5 @@ url: https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf
 accessed: 2026-12-22
 open: true
 note: The first message has the number of people in the world in 2024, 8.2 billion.
+uses:
+  S15/01: "The number of people in the world in 2024, 8.2 billion."

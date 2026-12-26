@@ -1,0 +1,72 @@
+# F7, chapter 11. An octahedron that loses its two ligands on the z axis. The still picture is figs/F7/f7-11-square-from-octahedron.py.
+# The hold multiplies the strength of the two ligands on z. In the picture they go outward, which is only a sketch.
+uses: space
+inputs:
+  - key: hold
+    label: {en: "Hold of the two ligands on z", vi: "Độ giữ của hai phối tử trên z"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 1
+  - key: shape
+    label: {en: "Shape in the picture (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình trong tranh (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: xx
+    label: {en: "Strength of x² − y²", vi: "Độ mạnh của x² − y²"}
+    digits: 1
+  - key: zz
+    label: {en: "Strength of z²", vi: "Độ mạnh của z²"}
+    digits: 1
+  - key: gap
+    label: {en: "Distance between the two", vi: "Khoảng cách giữa hai mức"}
+    digits: 1
+  - key: rest
+    label: {en: "Strength of xy, xz and yz", vi: "Độ mạnh của xy, xz và yz"}
+    digits: 1
+say:
+  full:
+    en: "All six ligands hold equally, and the two orbitals of the pair are level."
+    vi: "Cả sáu phối tử giữ như nhau, và hai orbital của cặp nằm cùng một mức."
+  part:
+    en: "The two ligands on z hold less. The orbital z² comes down, and x² − y² stays."
+    vi: "Hai phối tử trên z giữ yếu hơn. Orbital z² hạ xuống, và x² − y² ở nguyên."
+  none:
+    en: "Four ligands in a square are left. The orbital z² has only its ring for them, and its strength is 1."
+    vi: "Chỉ còn bốn phối tử trong một hình vuông. Orbital z² chỉ còn cái vòng để gặp chúng, và độ mạnh của nó là 1."
+checks:
+  - in: {hold: 0, shape: 4, turn: 0, tilt: 0}
+    out: {zz: 1, xx: 3, gap: 2, rest: 0, say: none}
+  - in: {hold: 0, shape: 5, turn: 0, tilt: 0}
+    out: {zz: 1, xx: 3, gap: 2, rest: 0, say: none}
+  - in: {hold: 0.2, shape: 4, turn: 0, tilt: 0}
+    out: {zz: 1.4, xx: 3, gap: 1.6, rest: 0, say: part}
+  - in: {hold: 0.2, shape: 5, turn: 0, tilt: 0}
+    out: {zz: 1.4, xx: 3, gap: 1.6, rest: 0, say: part}
+  - in: {hold: 0.5, shape: 4, turn: 0, tilt: 0}
+    out: {zz: 2, xx: 3, gap: 1, rest: 0, say: part}
+  - in: {hold: 0.5, shape: 5, turn: 0, tilt: 0}
+    out: {zz: 2, xx: 3, gap: 1, rest: 0, say: part}
+  - in: {hold: 0.8, shape: 4, turn: 0, tilt: 0}
+    out: {zz: 2.6, xx: 3, gap: 0.4, rest: 0, say: part}
+  - in: {hold: 0.8, shape: 5, turn: 0, tilt: 0}
+    out: {zz: 2.6, xx: 3, gap: 0.4, rest: 0, say: part}
+  - in: {hold: 1, shape: 4, turn: 0, tilt: 0}
+    out: {zz: 3, xx: 3, gap: 0, rest: 0, say: full}
+  - in: {hold: 1, shape: 5, turn: 0, tilt: 0}
+    out: {zz: 3, xx: 3, gap: 0, rest: 0, say: full}

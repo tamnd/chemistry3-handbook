@@ -10,3 +10,5 @@ pages: 255-263
 doi: 10.1021/ar020230d
 open: false
 note: "The energies to break C-H bonds into two radicals at 298 K, with uncertainties, in Table 1. We read a copy on the pages of a university. The numbers are in kcal/mol there; we multiplied by 4.184."
+uses:
+  O3/02: "The first C-H bond of six molecules, as a second way."

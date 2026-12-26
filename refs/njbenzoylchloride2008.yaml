@@ -1,0 +1,11 @@
+key: njbenzoylchloride2008
+type: web
+title: "Hazardous Substance Fact Sheet: Benzoyl Chloride"
+publisher: "New Jersey Department of Health"
+year: 2008
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/0214.pdf
+accessed: 2026-12-23
+open: true
+note: "Revision of July 2008. It burns the skin and the eyes and reacts with water."
+uses:
+  O2/10: "The hazard of an acyl chloride."

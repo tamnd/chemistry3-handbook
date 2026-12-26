@@ -15,11 +15,11 @@ inputs:
     start: 40
 readout:
   - key: stays
-    label: {en: "Stays in solution", vi: "Còn lại trong dung dịch"}
+    label: {en: "Stays in solution", vi: "Ở lại trong dung dịch"}
     unit: "g"
     digits: 1
   - key: out
-    label: {en: "Comes out", vi: "Kết tinh ra"}
+    label: {en: "Comes out", vi: "Tách ra"}
     unit: "g"
     digits: 1
 say:
@@ -28,7 +28,7 @@ say:
     vi: "Toàn bộ đường vẫn tan được. Không có tinh thể nào xuất hiện, và một mầm tinh thể cũng sẽ tan mất."
   some:
     en: "The light part has to come out. The curve does not say when."
-    vi: "Phần màu nhạt phải kết tinh ra. Đường cong không cho biết khi nào."
+    vi: "Phần màu nhạt phải tách ra. Đường cong không cho biết khi nào."
 checks:
   - in: {cold: 20, water: 40}
     out: {stays: 81.56, out: 18.439999999999998, say: some}

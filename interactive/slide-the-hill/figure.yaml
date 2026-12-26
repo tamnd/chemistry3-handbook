@@ -1,0 +1,48 @@
+# B1, chapter 7, section 1. The reader lowers the top of a hill, and both rate constants grow by one factor. The two ends stay. The reaction is
+# the one of the example "Two days and a blink": 4e-6 /s to the right and 1e-6 /s to the left in water, at 25 °C, invented for that page. The
+# height in water comes from k = (kB T/h) exp(-height/RT). The still picture is figs/B1/b1-07-same-ends-lower-hill.py.
+inputs:
+  - key: d
+    label: {en: "The enzyme makes the top lower by, in kJ/mol", vi: "Enzyme hạ đỉnh đồi xuống, tính bằng kJ/mol"}
+    unit: "kJ/mol"
+    min: 0
+    max: 60
+    step: 1
+    start: 20
+readout:
+  - key: log
+    label: {en: "Both rate constants grow by the factor 10 to the power", vi: "Cả hai hằng số tốc độ phản ứng tăng lên số lần là 10 mũ"}
+    digits: 1
+  - key: ratio
+    label: {en: "Rate constant to the right divided by the one to the left", vi: "Hằng số tốc độ phản ứng thuận chia cho hằng số tốc độ phản ứng nghịch"}
+    digits: 1
+say:
+  water:
+    en: "No enzyme. In the end there are four P for each S, and half of the way takes 39 hours."
+    vi: "Không có enzyme. Cuối cùng có bốn P cho mỗi S, và đi được nửa quãng đường mất 39 giờ."
+  hours:
+    en: "Half of the way now takes more than an hour. In the end there are four P for each S, as in water."
+    vi: "Bây giờ đi được nửa quãng đường mất hơn một giờ. Cuối cùng vẫn có bốn P cho mỗi S, như trong nước."
+  minutes:
+    en: "Half of the way now takes more than a minute. In the end there are four P for each S, as in water."
+    vi: "Bây giờ đi được nửa quãng đường mất hơn một phút. Cuối cùng vẫn có bốn P cho mỗi S, như trong nước."
+  seconds:
+    en: "Half of the way now takes more than a second. In the end there are four P for each S, as in water."
+    vi: "Bây giờ đi được nửa quãng đường mất hơn một giây. Cuối cùng vẫn có bốn P cho mỗi S, như trong nước."
+  blink:
+    en: "Half of the way now takes less than a second. In the end there are four P for each S, as in water."
+    vi: "Bây giờ đi được nửa quãng đường mất chưa đến một giây. Cuối cùng vẫn có bốn P cho mỗi S, như trong nước."
+# By hand: 34 kJ/mol are 34/(2.47896 * 2.302585) = 5.96 powers of ten, close to the million of the example, and half of the way takes 0.15 s.
+checks:
+  - in: {d: 0}
+    out: {log: 0, ratio: 4, say: water}
+  - in: {d: 5}
+    out: {log: 0.875962101636, ratio: 4, say: hours}
+  - in: {d: 15}
+    out: {log: 2.62788630491, ratio: 4, say: minutes}
+  - in: {d: 25}
+    out: {log: 4.37981050818, ratio: 4, say: seconds}
+  - in: {d: 34}
+    out: {log: 5.95654229113, ratio: 4, say: blink}
+  - in: {d: 60}
+    out: {log: 10.5115452196, ratio: 4, say: blink}

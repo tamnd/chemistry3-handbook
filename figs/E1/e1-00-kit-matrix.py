@@ -5,7 +5,7 @@ from _e1_00 import materials
 from chb.figlib import FULL, figure, tint
 
 STUFF = materials()
-PLAIN_WATER = {"water", "warm-water"}
+PLAIN_WATER = {"water", "warm-water", "rain-water"}
 GROUPS = [("from the kitchen and the drawer", [
               (r"vinegar for food, 5\,\%", ("vinegar",), "80 mL"), ("an egg, boiled before; toothpaste", ("egg", "toothpaste"), "1; a little"), ("tea bags", ("tea-bag",), "3"),
               ("a lemon; oranges", ("fruit",), "1; 3 or 4"), ("flour, yeast, sugar", ("flour", "yeast", "sugar"), "100 g of flour"), ("milk, baking soda", ("milk", "baking-soda"), "100 mL, 1 g"),

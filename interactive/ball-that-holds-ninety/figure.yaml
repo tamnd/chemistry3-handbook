@@ -16,11 +16,11 @@ inputs:
     start: 53
 readout:
   - key: share
-    label: {en: "Share inside", vi: "Phần bên trong"}
+    label: {en: "Share inside", vi: "Tỉ lệ ở trong"}
     unit: "%"
     digits: 1
   - key: left
-    label: {en: "Share outside", vi: "Phần bên ngoài"}
+    label: {en: "Share outside", vi: "Tỉ lệ ở ngoài"}
     unit: "%"
     digits: 1
 say:
@@ -32,7 +32,7 @@ say:
     vi: "Quả cầu này chứa 90 %. Cứ mười lần tìm thì vẫn có một lần electron ở bên ngoài."
   more:
     en: "The ball holds more than 90 %. No radius gives 100 %: the cloud has no edge."
-    vi: "Quả cầu chứa hơn 90 %. Không bán kính nào cho đủ 100 %: đám mây không có mép."
+    vi: "Quả cầu chứa hơn 90 %. Không bán kính nào cho đủ 100 %: đám mây không có rìa."
 checks:
   - in: {state: 1, radius: 53}
     out: {share: 32.416528563016, left: 67.583471436984, say: less}

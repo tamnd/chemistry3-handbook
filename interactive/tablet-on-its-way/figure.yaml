@@ -3,24 +3,24 @@
 # The still picture is figs/E1/e1-12-curve-in-the-blood.py.
 inputs:
   - key: half
-    label: {en: "Half-life (h)", vi: "Thời gian bán hủy (h)"}
+    label: {en: "Half-life (h)", vi: "Chu kì bán huỷ (h)"}
     min: 1
     max: 12
     step: 0.5
     start: 4
   - key: enter
-    label: {en: "How fast it comes in, at the start (percent in an hour)", vi: "Tốc độ đi vào lúc đầu (phần trăm mỗi giờ)"}
+    label: {en: "How fast it comes in, at the start (percent in an hour)", vi: "Lúc đầu nó đi vào nhanh đến đâu (phần trăm trong một giờ)"}
     min: 5
     max: 200
     step: 5
     start: 120
 readout:
   - key: when
-    label: {en: "Time of the top", vi: "Lúc đạt đỉnh"}
+    label: {en: "Time of the top", vi: "Lúc đến đỉnh"}
     unit: "h"
     digits: 1
   - key: top
-    label: {en: "Height of the top", vi: "Chiều cao của đỉnh"}
+    label: {en: "Height of the top", vi: "Độ cao của đỉnh"}
     unit: "%"
     digits: 0
   - key: day
@@ -30,13 +30,13 @@ readout:
 say:
   fast:
     en: "The substance comes in quickly. The top is early, and after it the curve falls with the half-life."
-    vi: "Chất đi vào nhanh. Đỉnh đến sớm, và sau đó đường cong giảm theo thời gian bán hủy."
+    vi: "Chất ấy đi vào nhanh. Đỉnh đến sớm, và sau đỉnh thì đường cong giảm theo chu kì bán huỷ."
   middle:
     en: "Now the coming in takes nearly as long as the going out. The top is lower and later."
-    vi: "Bây giờ việc đi vào lâu gần bằng việc đi ra. Đỉnh thấp hơn và đến muộn hơn."
+    vi: "Bây giờ đi vào mất gần nhiều thời gian như đi ra. Đỉnh thấp hơn và đến muộn hơn."
   slow:
     en: "The substance comes in more slowly than it could leave. The curve is low and wide: this is what a slow coat does. The falling side now shows how slowly it comes in, and not the half-life."
-    vi: "Chất đi vào chậm hơn mức nó có thể đi ra. Đường cong thấp và rộng: đó là việc của lớp vỏ chậm. Phần đi xuống bây giờ cho biết chất đi vào chậm thế nào, chứ không phải thời gian bán hủy."
+    vi: "Chất ấy đi vào chậm hơn mức nó có thể rời đi. Đường cong thấp và rộng: một lớp áo nhả ra từ từ làm đúng như vậy. Phần đi xuống bây giờ cho biết chất ấy đi vào chậm đến đâu, chứ không phải chu kì bán huỷ."
 # By hand: for a half-life of 4 h, q = 0.17329 and k = 1.2. The top is at ln(1.2/0.17329)/(1.2 - 0.17329) = 1.885 h.
 checks:
   - in: {half: 4, enter: 120}

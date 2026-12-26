@@ -8,3 +8,5 @@ year: 1889
 doi: 10.1515/zpch-1889-0112
 open: false
 note: In German. Only the title was seen, at Crossref.
+uses:
+  P7/05: "The title and the year of the paper."

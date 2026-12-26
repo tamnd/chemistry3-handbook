@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.33pt" height="176.93pt" viewBox="0 0 301.33 176.93">
 <!-- figure p4-13-check-relaxation-line from figs/P4/p4-13-check-relaxation-line.py, function check; fig:jum-check-relaxation-line -->
-<metadata id="m3-figure">{"name": "p4-13-check-relaxation-line", "source": "figs/P4/p4-13-check-relaxation-line.py", "function": "check", "labels": ["fig:jum-check-relaxation-line"], "sha256": "62d8c72e935f4558666fd722d287a049c5f5208a1d5a2379b67b880a9a99f369", "kind": "graph", "sidecar": "81090ef9282afc4e77bbc0bdb7903bf9acaaf14ebf52e566e79943f819dc13d1", "alt": "A straight line of one over tau against the sum of A and B from zero to 2 millimoles in a litre, with five open rings on it. It starts at 4,000 per second and reaches 12,000 per second."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-check-relaxation-line", "source": "figs/P4/p4-13-check-relaxation-line.py", "function": "check", "labels": ["fig:jum-check-relaxation-line"], "sha256": "62d8c72e935f4558666fd722d287a049c5f5208a1d5a2379b67b880a9a99f369", "kind": "graph", "sidecar": "1d02b7cf08e192e537ebb65899708a90b7897dcb2e39dcbc740c5eafdf030dc4", "alt": "A straight line of one over tau against the sum of A and B from zero to 2 millimoles in a litre, with five open rings on it. It starts at 4,000 per second and reaches 12,000 per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

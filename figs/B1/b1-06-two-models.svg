@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-06-two-models from figs/B1/b1-06-two-models.py, function f; fig:hbn-two-models -->
-<metadata id="m3-figure">{"name": "b1-06-two-models", "source": "figs/B1/b1-06-two-models.py", "function": "f", "labels": ["fig:hbn-two-models"], "sha256": "45b6113ecd63de6af6bbeb9ba414e959cc7420dd6a8b315a9dbad0c3fbe71ff5", "kind": "drawing", "alt": "Above, two rows of five molecules with none to four guests: all four seats square in the upper row, all four round in the lower one. Double arrows between the rows favour the squares on the left and the rounds on the right. Below, one row of five molecules: each guest turns only its own seat from square to round."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-two-models", "source": "figs/B1/b1-06-two-models.py", "function": "f", "labels": ["fig:hbn-two-models"], "sha256": "5eefdb5edc36d3b8f3868fffb8c6c72b87f3896cce90f5fa06c31aeae5d9bd54", "kind": "drawing", "alt": "Above, two rows of five molecules with none to four guests: all four seats square in the upper row, all four round in the lower one. Double arrows between the rows favour the squares on the left and the rounds on the right. Below, one row of five molecules: each guest turns only its own seat from square to round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

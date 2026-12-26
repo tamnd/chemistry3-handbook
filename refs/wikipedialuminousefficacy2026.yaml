@@ -1,0 +1,11 @@
+key: wikipedialuminousefficacy2026
+type: web
+title: "Luminous efficacy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Luminous_efficacy
+accessed: 2026-12-24
+open: true
+note: "Lumens for each watt of light, with the upper values for white light."
+uses:
+  A3/01: "The upper value for white light in an estimate."

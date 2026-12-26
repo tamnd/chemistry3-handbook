@@ -1,0 +1,13 @@
+key: walsh1955
+type: article
+authors:
+  - "Alan Walsh"
+title: "The application of atomic absorption spectra to chemical analysis"
+journal: "Spectrochimica Acta"
+year: 1955
+url: "https://doi.org/10.1016/0371-1951(55)80013-6"
+accessed: 2026-12-24
+open: false
+note: "Only the title was read."
+uses:
+  A3/06: "The paper that brought the method to the laboratories."

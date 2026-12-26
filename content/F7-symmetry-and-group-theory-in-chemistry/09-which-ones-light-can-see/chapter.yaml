@@ -1,0 +1,42 @@
+title: "Which Ones Light Can See"
+budget: 42
+concepts: [zero-integral-rule, mutual-exclusion-rule]
+figures:
+  - f7-09-opening-heat-through-air
+  - f7-09-three-views-co2-bands
+  - f7-09-push-with-and-against
+  - f7-09-plus-has-its-minus
+  - f7-09-integral-as-an-area
+  - f7-09-product-of-three
+  - f7-09-zero-but-how-large
+  - f7-09-check-six-integrals
+  - f7-09-light-pulls-three-ways
+  - f7-09-nitrogen-has-nothing-to-pull
+  - f7-09-at-rest-or-in-motion
+  - f7-09-error-no-dipole-no-band
+  - f7-09-symmetric-stretch-is-not-dark
+  - f7-09-infrared-of-six-molecules
+  - f7-09-bf3-one-band-missing
+  - f7-09-check-how-many-bands
+  - f7-09-error-allowed-means-strong
+  - f7-09-light-that-comes-back-weaker
+  - f7-09-cloud-follows-the-pull
+  - f7-09-odd-and-even-through-the-centre
+  - f7-09-exclusion-in-three-lines
+  - f7-09-two-spectra-of-co2
+  - f7-09-two-spectra-of-water
+  - f7-09-check-has-it-a-centre
+  - f7-09-two-chlorine-arrows
+  - f7-09-carbonyls-counted
+  - f7-09-one-broad-band
+  - f7-09-overtone-meets-a-stretch
+  - f7-09-neighbour-breaks-the-rule
+  - f7-09-lab-measured-lists
+  - f7-09-sf6-bands-predicted
+  - f7-09-silent-one-of-sf6
+  - f7-09-platinum-pair-of-lists
+  - f7-09-problem-ethene-two-lights
+  - f7-09-summary-zero-unless
+sims: []
+data: [F7/fundamentals, F7/two-lights, F7/platinum-chlorine]
+sources: [cccbdbfundamentals2022, shimanouchi1972, lofthus1977, torres2026, noaa1976, lan2026, nistco2vib2026, regiec2025, gwee2019]

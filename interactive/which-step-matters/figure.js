@@ -35,7 +35,7 @@ chbFigure("which-step-matters", (function () {
         if (on || (i % 4 === 0 && Math.abs(i - v.j + 1) > 1)) out += text((X0 + w * (i + 0.5)).toFixed(1), Y1 + 20, i + 1, "middle", on);
       }
       out += text(X0 + 8, 16, vi ? "HO lúc giữa trưa thay đổi, %" : "change of HO at noon, in percent") + text(X1, 38, v.j + ":  " + STEPS[v.j - 1], "end", true);
-      return out + text((X0 + X1) / 2, 278, vi ? "số thứ tự của phản ứng trong danh sách" : "number of the step in the list", "middle");
+      return out + text((X0 + X1) / 2, 278, vi ? "số thứ tự của giai đoạn trong danh sách" : "number of the step in the list", "middle");
     },
   };
 })());

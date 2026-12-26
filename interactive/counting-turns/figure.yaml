@@ -1,0 +1,65 @@
+# P6, chapter 5. The turns that bring a molecule onto itself, on one axis. The still picture is figs/P6/p6-05-counting-turns.py.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Molecule: 1 water, 2 ammonia, 3 methane", vi: "Phân tử: 1 nước, 2 ammonia, 3 methane"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: angle
+    label: {en: "Turn about the axis, degrees", vi: "Quay quanh trục, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Your place, sideways, degrees", vi: "Chỗ bạn đứng, sang ngang, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+  - key: tilt
+    label: {en: "Your place, up, degrees", vi: "Chỗ bạn đứng, lên cao, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 18
+readout:
+  - key: fits
+    label: {en: "Counted so far, with the start", vi: "Đã đếm được, kể cả lúc đầu"}
+    unit: ""
+    digits: 0
+  - key: turns
+    label: {en: "Turns on this axis", vi: "Số phép quay quanh trục này"}
+    unit: ""
+    digits: 0
+  - key: all
+    label: {en: "Symmetry number s, with all axes", vi: "Số đối xứng s, kể mọi trục"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The molecule lies on its shadow. The turn by nothing counts as one."
+    vi: "Phân tử nằm trên bóng của nó. Phép quay bằng không được tính là một."
+  between:
+    en: "The molecule and its shadow do not agree. This is another position."
+    vi: "Phân tử và bóng của nó không trùng nhau. Đây là một vị trí khác."
+  fits:
+    en: "Only the ring has moved. The atoms lie on the shadow, so this is the old position once more."
+    vi: "Chỉ có chiếc vòng đã dời chỗ. Các nguyên tử nằm trên bóng, nên đây lại là vị trí cũ."
+# By hand: ammonia fits after 0, 120 and 240 degrees, so at 240 the count is 3. Water fits after 0 and 180. Methane has 4 bonds as
+# axes with 2 turns each, 3 axes between the bonds with 1 each, and the turn by nothing: 8 + 3 + 1 = 12.
+checks:
+  - in: {kind: 2, angle: 0, turn: 20, tilt: 18}
+    out: {fits: 1, turns: 3, all: 3, say: start}
+  - in: {kind: 2, angle: 240, turn: 20, tilt: 18}
+    out: {fits: 3, turns: 3, all: 3, say: fits}
+  - in: {kind: 1, angle: 175, turn: 20, tilt: 18}
+    out: {fits: 1, turns: 2, all: 2, say: between}
+  - in: {kind: 1, angle: 180, turn: 20, tilt: 18}
+    out: {fits: 2, turns: 2, all: 2, say: fits}
+  - in: {kind: 3, angle: 120, turn: 20, tilt: 18}
+    out: {fits: 2, turns: 3, all: 12, say: fits}
+  - in: {kind: 3, angle: 360, turn: 20, tilt: 18}
+    out: {fits: 3, turns: 3, all: 12, say: start}

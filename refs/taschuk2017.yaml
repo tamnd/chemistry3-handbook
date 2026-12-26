@@ -1,0 +1,15 @@
+key: taschuk2017
+type: article
+authors: [Morgan Taschuk, Greg Wilson]
+title: "Ten simple rules for making research software more robust"
+journal: PLOS Computational Biology
+volume: 13
+number: 4
+pages: "e1005412"
+year: 2017
+doi: 10.1371/journal.pcbi.1005412
+accessed: 2026-12-24
+open: true
+note: "CC BY. We read the introduction and the rules."
+uses:
+  F5/13: "A program that works for me and a program that works for others."

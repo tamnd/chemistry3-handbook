@@ -1,0 +1,11 @@
+key: wikipediaalphafold2026
+type: web
+title: "AlphaFold"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/AlphaFold
+accessed: 2026-12-24
+open: true
+note: "Read for the history of the program."
+uses:
+  B1/05: "The contest of 2020 and the Nobel Prize of 2024."

@@ -1,0 +1,22 @@
+key: geyman2025
+type: article
+authors:
+  - "Benjamin M. Geyman"
+  - "David G. Streets"
+  - "Connor I. Olson"
+  - "Colin P. Thackray"
+  - "Christine L. Olson"
+  - "Kevin M. Schaefer"
+  - "David P. Krabbenhoft"
+  - "Elsie M. Sunderland"
+title: "Cumulative Anthropogenic Impacts of Past and Future Emissions and Releases on the Global Mercury Cycle"
+journal: "Environmental Science & Technology"
+volume: "59"
+number: "17"
+year: 2025
+pages: "8578-8590"
+doi: "10.1021/acs.est.4c13434"
+open: true
+note: "Free to read. Read in parts: the abstract, the box model and the results for the present day."
+uses:
+  E2/01: "The mercury that people and volcanoes give to the air in a year, and typical times of mercury in the boxes."

@@ -1,0 +1,9 @@
+substance,kind,mg_per_litre,counted_as
+nitrate,limit,10,N
+fluoride,limit,4.0,F
+barium,limit,2,Ba
+copper,action level,1.3,Cu
+lead,action level,0.015,Pb
+arsenic,limit,0.010,As
+cadmium,limit,0.005,Cd
+mercury,limit,0.002,Hg

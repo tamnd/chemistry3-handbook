@@ -1,0 +1,6 @@
+"temperature: $k_\\mathrm{B}T$ in units of the gap": "nhiệt độ: $k_\\mathrm{B}T$ tính theo khoảng cách"
+"share on the upper level": "tỉ lệ của mức trên"
+"one half: as many up as down": "một nửa: trên và dưới bằng nhau"
+"line: the formula": "đường: công thức"
+"dots: the program, 20,000 moves each": "chấm: chương trình, mỗi chấm 20 000 bước đi"
+"The share of the upper level against the temperature in units of the gap. The curve stays near 0 up to about 0.2, rises to 0.27 at 1 and 0.38 at 2, and then comes slowly nearer to a dashed line at one half, which it does not reach. Ten dots from the program lie on the curve.": "Tỉ lệ của mức trên theo nhiệt độ, tính bằng đơn vị là khoảng cách. Đường cong ở gần 0 cho đến chừng 0,2, lên 0,27 ở 1 và 0,38 ở 2, rồi chậm rãi tiến gần đến một đường nét đứt ở một nửa mà không chạm tới. Mười chấm từ chương trình nằm trên đường cong."

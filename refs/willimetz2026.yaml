@@ -1,0 +1,12 @@
+key: willimetz2026
+type: dataset
+authors: [Daniel Willimetz, Žak Ruben Šinkovec, Jan Hamaekers, Alexei Lapkin, Abhishek Khetan]
+title: "Supplementary files to \"Finding the Right TEMPO: Multi-Objective Virtual Screening and Experimental Validation of TEMPO Derivatives for Aqueous Redox Flow Battery Catholytes\""
+publisher: Zenodo
+year: 2026
+url: https://zenodo.org/records/22938928
+accessed: 2026-12-24
+open: true
+note: "Data set, licence CC BY 4.0. The paper to the data was not read. The scan that the book uses is in data/P7/tempo-voltammogram."
+uses:
+  P7/10: "One measured voltammogram of a derivative of TEMPO, for the opening figure and for reading the half-wave potential."

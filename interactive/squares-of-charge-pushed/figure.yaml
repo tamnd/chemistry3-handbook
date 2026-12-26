@@ -1,0 +1,39 @@
+# F7, chapter 3. A flat net of squares with plus and minus in turn, pressed in any direction of its plane. The still picture is figs/F7/f7-03-squares-of-charge-pushed.py.
+# The push makes the sheet shorter along its line, and 0.4 times as much wider across it. The numbers are a model and not those of a crystal.
+inputs:
+  - key: press
+    label: {en: "Press the sheet, percent", vi: "Ép tấm lưới, phần trăm"}
+    min: 0
+    max: 30
+    step: 5
+    start: 0
+  - key: way
+    label: {en: "Line of the push, degrees from upright", vi: "Phương của lực ép, độ so với phương thẳng đứng"}
+    min: 0
+    max: 90
+    step: 15
+    start: 0
+readout:
+  - key: sum
+    label: {en: "Sum of the four arrows (one square is 1)", vi: "Tổng của bốn mũi tên (cạnh ô vuông là 1)"}
+    digits: 2
+say:
+  rest:
+    en: "At rest the four arrows from the plus in the middle add up to zero. Now press."
+    vi: "Lúc nghỉ, bốn mũi tên từ điện tích dương ở giữa cộng lại bằng không. Bây giờ hãy ép."
+  press:
+    en: "Opposite arrows are still equal. The sum stays zero, from which side you press as well. There is a centre at each charge."
+    vi: "Các mũi tên đối nhau vẫn bằng nhau. Tổng vẫn bằng không, dù bạn ép từ phía nào. Ở mỗi điện tích đều có một tâm."
+checks:
+  - in: {press: 0, way: 0}
+    out: {sum: 0, say: rest}
+  - in: {press: 10, way: 0}
+    out: {sum: 0, say: press}
+  - in: {press: 30, way: 0}
+    out: {sum: 0, say: press}
+  - in: {press: 30, way: 45}
+    out: {sum: 0, say: press}
+  - in: {press: 20, way: 90}
+    out: {sum: 0, say: press}
+  - in: {press: 15, way: 15}
+    out: {sum: 0, say: press}

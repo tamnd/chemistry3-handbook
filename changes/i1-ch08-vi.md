@@ -1,2 +1,0 @@
-- Added: Chapter 8 of I1, "Carbon to lead", in Vietnamese, with the Vietnamese labels of 51 figures.
-- Changed: I1 Chapter 8, displayed equations write their numbers with `\qty`. The values are the same.

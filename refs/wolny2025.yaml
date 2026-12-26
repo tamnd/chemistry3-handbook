@@ -1,0 +1,14 @@
+key: wolny2025
+type: article
+authors: [Juliusz A. Wolny, Xiaochun Li, Marinela Dîrtu, Konstantin Gröpl, Tim Hochdörffer, Hauke Paulsen, Yann Garcia, Volker Schünemann]
+title: "Combination of density functional theory and calorimetry reveals the microscopic nature of spin state switching in 1D Fe(II) spin crossover complexes"
+journal: RSC Advances
+volume: 15
+number: 38
+year: 2025
+pages: "32009 to 32030"
+doi: 10.1039/d5ra03472h
+open: true
+note: "CC BY 3.0."
+uses:
+  I2/06: "The share of the electrons in the entropy, 13.4 J/(K mol), and the computed share of the vibrations for the iron complex with two phen and two NCS, 33 with an uncertainty of 13."

@@ -1,0 +1,62 @@
+# F6, chapter 10. What a good hold is worth. A washing leaves the share h of the colour, and each washing does the same: h to the power n.
+# This is a model, and no measured cloth stands behind it. The still picture is figs/F6/f6-10-three-ways-to-hold.py.
+inputs:
+  - key: hold
+    label: {en: "One washing leaves, in percent", vi: "Một lần giặt giữ lại, theo phần trăm"}
+    min: 50
+    max: 99
+    step: 1
+    start: 90
+  - key: wash
+    label: {en: "Number of washings", vi: "Số lần giặt"}
+    min: 0
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Colour left, in percent", vi: "Màu còn lại, theo phần trăm"}
+    digits: 1
+  - key: one
+    label: {en: "Lost in one washing, in percent", vi: "Mất đi trong một lần giặt, theo phần trăm"}
+    digits: 0
+  - key: half
+    label: {en: "Washings until half is gone", vi: "Số lần giặt để mất một nửa"}
+    digits: 1
+say:
+  start:
+    en: "Nobody has washed this cloth yet. Every dye looks good on this day."
+    vi: "Chưa ai giặt tấm vải này. Ngày hôm nay màu nào trông cũng đẹp."
+  first:
+    en: "One washing. In a shop you could not tell 90 from 99 percent. Now wash on."
+    vi: "Mới một lần giặt. Ở cửa hàng, bạn không thể phân biệt 90 với 99 phần trăm. Hãy giặt tiếp."
+  strong:
+    en: "The clamps hold. This is a shirt that still looks new."
+    vi: "Các chiếc kẹp giữ chắc. Chiếc áo này trông vẫn như mới."
+  paler:
+    en: "The cloth is paler, and beside a new piece you see it at once."
+    vi: "Vải đã nhạt đi, và đặt cạnh một mảnh mới thì thấy ngay."
+  faded:
+    en: "More than half is gone. This is the shirt of last year."
+    vi: "Hơn một nửa màu đã mất. Đây là chiếc áo của năm ngoái."
+  gone:
+    en: "Less than a tenth is left. The dye stained the cloth, but it did not hold."
+    vi: "Còn chưa đến một phần mười. Thuốc nhuộm đã lên màu trên vải, nhưng không bám lại được."
+# From a program in Python with decimals of 40 digits.
+checks:
+  - in: {hold: 90, wash: 0}
+    out: {left: 100, one: 10, half: 6.578813478961, say: start}
+  - in: {hold: 50, wash: 1}
+    out: {left: 50, one: 50, half: 1, say: first}
+  - in: {hold: 99, wash: 10}
+    out: {left: 90.43820750088, one: 1, half: 68.96756393653, say: strong}
+  - in: {hold: 97, wash: 20}
+    out: {left: 54.37943429267, one: 3, half: 22.75657306277, say: paler}
+  - in: {hold: 90, wash: 10}
+    out: {left: 34.86784401, one: 10, half: 6.578813478961, say: faded}
+  - in: {hold: 50, wash: 5}
+    out: {left: 3.125, one: 50, half: 1, say: gone}
+  - in: {hold: 50, wash: 20}
+    out: {left: 9.536743164062e-05, one: 50, half: 1, say: gone}
+  - in: {hold: 99, wash: 20}
+    out: {left: 81.79069375972, one: 1, half: 68.96756393653, say: strong}

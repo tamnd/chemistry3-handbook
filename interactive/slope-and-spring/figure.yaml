@@ -1,0 +1,90 @@
+# F7, chapter 12. The energy of a slope and a spring, with the shape of the octahedron. The still picture is figs/F7/f7-12-slope-and-spring.py.
+# The octahedron on the left is drawn with a shift that is smaller than q.
+uses: space
+inputs:
+  - key: a
+    label: {en: "Slope A", vi: "Độ dốc A"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 2
+  - key: k
+    label: {en: "Spring k", vi: "Lò xo k"}
+    min: 2
+    max: 6
+    step: 0.5
+    start: 4
+  - key: q
+    label: {en: "Shift q", vi: "Độ dịch q"}
+    min: -1.5
+    max: 1.5
+    step: 0.05
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: place
+    label: {en: "Distance A/k of the valley from the middle", vi: "Khoảng cách A/k từ thung lũng đến điểm giữa"}
+    digits: 2
+  - key: gain
+    label: {en: "Gain A²/2k", vi: "Phần năng lượng được lợi A²/2k"}
+    digits: 2
+  - key: energy
+    label: {en: "Energy at the shift q", vi: "Năng lượng tại độ dịch q"}
+    digits: 2
+say:
+  none:
+    en: "There is no slope. The regular shape lies in the valley of the spring."
+    vi: "Không có độ dốc. Hình đều nằm trong thung lũng của lò xo."
+  peak:
+    en: "This is the regular shape. The curve has a corner here, and it goes down on both sides."
+    vi: "Đây là hình đều. Đường cong có một góc nhọn ở đây, và nó đi xuống ở cả hai phía."
+  valley:
+    en: "The shape lies in a valley. The spring has taken back one half of what the slope gave."
+    vi: "Hình nằm trong thung lũng. Lò xo đã lấy lại một nửa phần mà độ dốc cho."
+  side:
+    en: "The shape is on a side of a valley. Look for the lowest place."
+    vi: "Hình nằm ở sườn của thung lũng. Hãy tìm chỗ thấp nhất."
+checks:
+  - in: {a: 0, k: 4, q: 0, turn: 0, tilt: 0}
+    out: {place: 0, gain: 0, energy: 0, say: none}
+  - in: {a: 0, k: 4, q: 0.5, turn: 0, tilt: 0}
+    out: {place: 0, gain: 0, energy: 0.5, say: none}
+  - in: {a: 0, k: 4, q: -0.5, turn: 0, tilt: 0}
+    out: {place: 0, gain: 0, energy: 0.5, say: none}
+  - in: {a: 0, k: 4, q: 1.4, turn: 0, tilt: 0}
+    out: {place: 0, gain: 0, energy: 3.92, say: none}
+  - in: {a: 1, k: 2, q: 0, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.25, energy: 0, say: peak}
+  - in: {a: 1, k: 2, q: 0.5, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.25, energy: -0.25, say: valley}
+  - in: {a: 1, k: 2, q: -0.5, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.25, energy: -0.25, say: valley}
+  - in: {a: 1, k: 2, q: 1.4, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.25, energy: 0.56, say: side}
+  - in: {a: 2, k: 4, q: 0, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.5, energy: 0, say: peak}
+  - in: {a: 2, k: 4, q: 0.5, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.5, energy: -0.5, say: valley}
+  - in: {a: 2, k: 4, q: -0.5, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.5, energy: -0.5, say: valley}
+  - in: {a: 2, k: 4, q: 1.4, turn: 0, tilt: 0}
+    out: {place: 0.5, gain: 0.5, energy: 1.12, say: side}
+  - in: {a: 3, k: 2, q: 0, turn: 0, tilt: 0}
+    out: {place: 1.5, gain: 2.25, energy: 0, say: peak}
+  - in: {a: 3, k: 2, q: 0.5, turn: 0, tilt: 0}
+    out: {place: 1.5, gain: 2.25, energy: -1.25, say: side}
+  - in: {a: 3, k: 2, q: -0.5, turn: 0, tilt: 0}
+    out: {place: 1.5, gain: 2.25, energy: -1.25, say: side}
+  - in: {a: 3, k: 2, q: 1.4, turn: 0, tilt: 0}
+    out: {place: 1.5, gain: 2.25, energy: -2.24, say: side}

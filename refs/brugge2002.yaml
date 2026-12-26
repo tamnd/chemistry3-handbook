@@ -1,0 +1,16 @@
+key: brugge2002
+type: article
+authors: [Doug Brugge, Rob Goble]
+title: "The history of uranium mining and the Navajo people"
+journal: "American Journal of Public Health"
+volume: 92
+number: 9
+year: 2002
+pages: 1410-1419
+doi: 10.2105/ajph.92.9.1410
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3222290/"
+accessed: 2026-12-24
+open: true
+note: "A paper on public health, open at PubMed Central."
+uses:
+  F6/11: "The miners of the Ore Mountains and of the Navajo Nation, and what the air of the mines did."

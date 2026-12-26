@@ -1,7 +1,7 @@
 ---
 title: Thiếu hai electron
 source: content/I1-main-group-chemistry/07-boron-and-aluminium/01-two-electrons-short.md
-source_hash: cecf3ca0
+source_hash: 762bbd98
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Tập P1 đã dạy bạn đếm electron trước khi vẽ. Với phần lớn 
 Boron đến từ đâu, nhìn theo ba cách. Borax là một muối trắng ở các hồ cạn. Ion của nó có bốn nguyên tử boron: hai nguyên tử giữ ba nguyên tử oxygen, và hai nguyên tử giữ bốn. Công thức đầy đủ ở bên phải.
 :::
 
-Phần lớn boron trên thế giới lên khỏi mặt đất ở dạng borate (borat), những muối trong đó boron giữ oxygen. Được biết đến nhiều nhất là borax, ở Việt Nam quen gọi là hàn the (@fig:bor-borax). Ở đó nguyên tử boron nào cũng có đủ liên kết. Rắc rối bắt đầu khi boron không có ai ngoài hydrogen. Oxygen mang theo các cặp electron riêng. Hydrogen mang theo một electron và không gì thêm.
+Phần lớn boron trên thế giới lên khỏi mặt đất ở dạng borate (borat), những muối trong đó boron giữ oxygen. Được biết đến nhiều nhất là borax, ở Việt Nam quen gọi là hàn the (@fig:bor-borax). Bộ Y tế Việt Nam cấm dùng nó trong thực phẩm [@nifcborax2024]. Ở đó nguyên tử boron nào cũng có đủ liên kết. Rắc rối bắt đầu khi boron không có ai ngoài hydrogen. Oxygen mang theo các cặp electron riêng. Hydrogen mang theo một electron và không gì thêm.
 
 ::: example ex:bor-count (Mười hai electron, tám nguyên tử)
 *Ethane, $\ce{C2H6}$.* Số electron lớp ngoài là $2 \times 4 + 6 \times 1 = 14$. Thành 7 cặp. Có sáu mối nối carbon với hydrogen và một mối nối carbon với carbon, nên mỗi mối nối có một cặp và không còn dư gì.

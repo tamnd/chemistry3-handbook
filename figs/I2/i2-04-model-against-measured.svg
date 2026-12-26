@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure i2-04-model-against-measured from figs/I2/i2-04-model-against-measured.py, function model_against_measured; fig:cfs-model -->
-<metadata id="m3-figure">{"name": "i2-04-model-against-measured", "source": "figs/I2/i2-04-model-against-measured.py", "function": "model_against_measured", "labels": ["fig:cfs-model"], "sha256": "745c89f31bbbecf0b982fae7b06e3477018732c48756961cd1d0c64f35e3c1de", "kind": "graph", "alt": "Pairs of bars for chromium with six fluorides, six water, six ammonia and six cyanides. The model, set to the measured value for fluoride, gives 16,050, 0, 0 and about 10,350. Measured are 16,050, 17,400, 21,500 and 26,600: the smallest where the model has the largest."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-model-against-measured", "source": "figs/I2/i2-04-model-against-measured.py", "function": "model_against_measured", "labels": ["fig:cfs-model"], "sha256": "03b18112a3f47497d68766772b2d160be6b5d9c13ce7126f784f0f16e1647fc7", "kind": "graph", "alt": "Pairs of bars for chromium with six fluorides, six water, six ammonia and six cyanides. The model, set to the measured value for fluoride, gives 16,050, 0, 0 and about 10,350. Measured are 16,050, 17,400, 21,500 and 26,600: the smallest where the model has the largest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

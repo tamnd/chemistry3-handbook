@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-07-same-area-less-height from figs/F5/f5-07-smooth.py, function same_area; fig:fou-same-area -->
-<metadata id="m3-figure">{"name": "f5-07-same-area-less-height", "source": "figs/F5/f5-07-smooth.py", "function": "same_area", "labels": ["fig:fou-same-area"], "sha256": "5e92db2d9f0a4d501e097c0cddb5ed81a5e6bdf093bfdc371862329bd6787acc", "kind": "graph", "alt": "Two graphs of a bell and its smoothed copies. Left, the mean of 5, 11 and 21 points: heights 0.94, 0.76 and 0.47, each wider than the last. Right, the parabola through 5, 11 and 21 points: 1.00, 0.97 and 0.83, with small dips at the feet for 21."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-same-area-less-height", "source": "figs/F5/f5-07-smooth.py", "function": "same_area", "labels": ["fig:fou-same-area"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "alt": "Two graphs of a bell and its smoothed copies. Left, the mean of 5, 11 and 21 points: heights 0.94, 0.76 and 0.47, each wider than the last. Right, the parabola through 5, 11 and 21 points: 1.00, 0.97 and 0.83, with small dips at the feet for 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

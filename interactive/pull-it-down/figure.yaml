@@ -1,0 +1,49 @@
+# P7, chapter 12. A wire brings a part of the electrons that oxygen takes, 21.6 µA/cm² in all, and the iron pays the rest. The iron line is invented:
+# 1 µA/cm² at -0.610 V and ten times as much for each 0.118 V. The still picture is figs/P7/p7-12-pull-it-down.py.
+inputs:
+  - key: wire
+    label: {en: "Current through the wire, µA/cm²", vi: "Dòng qua dây, µA/cm²"}
+    min: 0
+    max: 21.4
+    step: 0.2
+    start: 10.8
+readout:
+  - key: e
+    label: {en: "Potential of the pipe", vi: "Thế của ống"}
+    unit: V
+    digits: 3
+  - key: j
+    label: {en: "What the iron still pays", vi: "Phần sắt còn phải trả"}
+    unit: "µA/cm²"
+    digits: 1
+  - key: loss
+    label: {en: "Loss in a year", vi: "Hao mòn trong một năm"}
+    unit: "µm"
+    digits: 0
+say:
+  free:
+    en: "No current comes through the wire. The iron pays for all of the oxygen."
+    vi: "Không có dòng nào đi qua dây. Sắt trả cho toàn bộ oxygen."
+  part:
+    en: "The wire pays a part. The oxygen takes as much as before, and the pipe lies lower."
+    vi: "Dây trả một phần. Oxygen vẫn lấy nhiều như trước, còn thế của ống thấp hơn."
+  rule:
+    en: "The pipe is at or below −0.536 V, the limit of the rule in the example. The iron pays less than a fifth."
+    vi: "Ống nằm ở mức −0,536 V hoặc thấp hơn, tức giới hạn của quy tắc trong ví dụ. Sắt trả chưa tới một phần năm."
+  far:
+    en: "The iron pays less than one part in twenty. More current saves little metal from here on."
+    vi: "Sắt trả chưa tới một phần hai mươi. Từ đây trở đi, thêm dòng chỉ giữ lại được rất ít kim loại."
+# By hand for the start: 21.6 minus 10.8 is 10.8, lg 10.8 = 1.0334, and -0.610 + 0.118 times 1.0334 is -0.4881.
+checks:
+  - in: {wire: 10.8}
+    out: {e: -0.488055996853, j: 10.8, loss: 125.28, say: part}
+  - in: {wire: 0}
+    out: {e: -0.452534457364, j: 21.6, loss: 250.56, say: free}
+  - in: {wire: 17.4}
+    out: {e: -0.536456583733, j: 4.2, loss: 48.72, say: rule}
+  - in: {wire: 21.4}
+    out: {e: -0.692478460512, j: 0.2, loss: 2.32, say: far}
+  - in: {wire: 20.6}
+    out: {e: -0.61, j: 1, loss: 11.6, say: far}
+  - in: {wire: 1.6}
+    out: {e: -0.456478460512, j: 20, loss: 232, say: part}

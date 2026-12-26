@@ -1,0 +1,15 @@
+key: yeritsyan2022
+type: article
+authors: [Knarik Yeritsyan, Matjaž Valant, Artem Badasyan]
+title: "Processing helix-coil transition data: Account of chain length and solvent effects"
+journal: Frontiers in Nanotechnology
+volume: 4
+pages: "982644"
+year: 2022
+doi: 10.3389/fnano.2022.982644
+url: https://doi.org/10.3389/fnano.2022.982644
+accessed: 2026-12-24
+open: true
+note: "A fit of melting curves of peptides that consist mostly of alanine, 14 to 50 units long. The factor for the start of a helix comes out as 0.003."
+uses:
+  P6/13: "The size of the factor for the start of a helix."

@@ -1,0 +1,17 @@
+key: farman1985
+type: article
+authors:
+  - "J. C. Farman"
+  - "B. G. Gardiner"
+  - "J. D. Shanklin"
+title: "Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction"
+journal: Nature
+volume: 315
+number: 6016
+year: 1985
+pages: "207-210"
+doi: 10.1038/315207a0
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The report of the loss of ozone over Antarctica in spring."

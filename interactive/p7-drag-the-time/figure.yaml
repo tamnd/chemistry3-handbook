@@ -1,0 +1,49 @@
+# P7, chapter 9. The partner of the chapter (D = 7e-10 m²/s, one electron) beside a metal in still liquid that takes every particle. Left the concentration with the tangent at
+# the metal, right the current density by the law of Cottrell; the grey-green area is the charge so far. The still picture is figs/P7/p7-09-drag-the-time.py.
+inputs:
+  - key: t
+    label: {en: "Time (s)", vi: "Thời gian (s)"}
+    min: 0.5
+    max: 100
+    step: 0.5
+    start: 4
+  - key: c
+    label: {en: "Full concentration (mmol/L)", vi: "Nồng độ ban đầu (mmol/L)"}
+    min: 0.5
+    max: 2
+    step: 0.5
+    start: 1
+readout:
+  - key: layer
+    label: {en: "Diffusion layer", vi: "Lớp khuếch tán"}
+    unit: "µm"
+    digits: 0
+  - key: j
+    label: {en: "Current density", vi: "Mật độ dòng điện"}
+    unit: "µA/cm²"
+    digits: 0
+  - key: q
+    label: {en: "Charge so far", vi: "Điện lượng đã chạy qua"}
+    unit: "µC/cm²"
+    digits: 0
+say:
+  early:
+    en: "The way is short, the slope is steep and the current is large. Take four times the time: the layer doubles and the current falls to a half."
+    vi: "Đường đi ngắn, độ dốc lớn và dòng điện lớn. Hãy lấy thời gian gấp bốn: lớp dày gấp đôi và dòng điện còn một nửa."
+  late:
+    en: "The way is long now, and the current falls slowly. Change the full concentration: the slope and the current change by the same factor, but the layer keeps its thickness."
+    vi: "Bây giờ đường đi đã dài, và dòng điện giảm chậm. Hãy đổi nồng độ ban đầu: độ dốc và dòng điện đổi theo cùng một hệ số, còn bề dày của lớp vẫn giữ nguyên."
+# computed again in Python: the slope as a difference of the error function, the charge from the amount that is missing in the liquid
+checks:
+  - in: {t: 4, c: 1}
+    out: {layer: 93.7894419994864, j: 72.01208477641849, q: 576.0966782284938, say: early}
+  - in: {t: 0.5, c: 2}
+    out: {layer: 33.159575227677855, j: 407.36186769742153, q: 407.36186779441243, say: early}
+  - in: {t: 100, c: 0.5}
+    out: {layer: 468.94720998403335, j: 7.201208477847601, q: 1440.2416955712345, say: late}
+  - in: {t: 1, c: 1}
+    out: {layer: 46.89472100393023, j: 144.02416953997766, q: 288.0483391142469, say: early}
+  - in: {t: 25, c: 1.5}
+    out: {layer: 234.47360499285412, j: 43.20725086693128, q: 2160.362543356852, say: late}
+  - in: {t: 100, c: 2}
+    out: {layer: 468.94720998403335, j: 28.804833911390404, q: 5760.966782284938, say: late}

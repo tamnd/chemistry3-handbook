@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a2-05-nh-two-teeth from figs/A2/a2-05-nh-two-teeth.py, function teeth; fig:ifr-nh-two-teeth -->
-<metadata id="m3-figure">{"name": "a2-05-nh-two-teeth", "source": "figs/A2/a2-05-nh-two-teeth.py", "function": "teeth", "labels": ["fig:ifr-nh-two-teeth"], "sha256": "7ec7cbfc8443d8d0d0b3ba6ba1dad729327f4db097951925bd9b2a58166f8f1d", "kind": "spectrum", "alt": "Above, a measured curve with two narrow valleys near 3471 and 3366, like two teeth, and small ones round 2950. Below, an invented curve with one valley at 3330."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-nh-two-teeth", "source": "figs/A2/a2-05-nh-two-teeth.py", "function": "teeth", "labels": ["fig:ifr-nh-two-teeth"], "sha256": "fc65adf693e9fcec3fa598f0392dd587bb28894b7b7c3ec5b8e15b522d65c85b", "kind": "spectrum", "alt": "Above, a measured curve with two narrow valleys near 3471 and 3366, like two teeth, and small ones round 2950. Below, an invented curve with one valley at 3330."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

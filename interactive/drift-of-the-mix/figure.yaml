@@ -1,0 +1,53 @@
+# M1, chapter 9. The mixture changes while the chains form (der:cop-mayo-lewis over the whole reaction) for the nameless model pair (4, 1/4) from equal
+# amounts. For this pair the law can be solved by hand: what is left of A is the fourth power of what is left of B.
+# The still picture is figs/M1/m1-09-drift-of-the-mix.py.
+inputs:
+  - key: part
+    label: {en: "Conversion, percent of all monomer", vi: "Độ chuyển hóa, phần trăm của toàn bộ monome"}
+    min: 0
+    max: 95
+    step: 5
+    start: 60
+readout:
+  - key: left
+    label: {en: "A in the mixture that is left", vi: "A trong hỗn hợp còn lại"}
+    unit: "%"
+    digits: 0
+  - key: now
+    label: {en: "A in the chains that form now", vi: "A trong các mạch đang hình thành"}
+    unit: "%"
+    digits: 0
+  - key: all
+    label: {en: "A in all chains together", vi: "A trong tất cả các mạch cộng lại"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "The first chains take four A for each B. So the mixture loses A faster than B."
+    vi: "Những mạch đầu tiên lấy bốn A cho mỗi B. Vì thế hỗn hợp mất A nhanh hơn B."
+  more:
+    en: "The mixture has become poorer in A, and the new chains follow it. They still have more A than B."
+    vi: "Hỗn hợp đã nghèo A hơn, và các mạch mới đi theo nó. Chúng vẫn có nhiều A hơn B."
+  less:
+    en: "The new chains now have more B than A, but the mean of all chains still shows mostly A."
+    vi: "Các mạch mới giờ có nhiều B hơn A, nhưng giá trị trung bình của tất cả các mạch vẫn cho thấy phần lớn là A."
+  end:
+    en: "Hardly any A is left. The last chains are nearly pure B, and the mean of all does not show it."
+    vi: "Hầu như không còn A. Những mạch cuối gần như toàn B, và giá trị trung bình của tất cả không cho thấy điều đó."
+checks:
+  - in: {part: 0}
+    out: {left: 50, now: 80, all: 80, say: start}
+  - in: {part: 20}
+    out: {left: 43.06, now: 75.15, all: 77.76, say: more}
+  - in: {part: 50}
+    out: {left: 27.55, now: 60.33, all: 72.45, say: more}
+  - in: {part: 60}
+    out: {left: 20.48, now: 50.74, all: 69.68, say: more}
+  - in: {part: 65}
+    out: {left: 16.6, now: 44.32, all: 67.99, say: less}
+  - in: {part: 80}
+    out: {left: 5.17, now: 17.92, all: 61.21, say: less}
+  - in: {part: 90}
+    out: {left: 0.78, now: 3.03, all: 55.47, say: end}
+  - in: {part: 95}
+    out: {left: 0.1, now: 0.4, all: 52.63, say: end}

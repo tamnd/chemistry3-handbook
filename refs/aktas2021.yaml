@@ -1,0 +1,11 @@
+key: aktas2021
+type: article
+authors: [Oktay Aktas, Moussa Kangama, Gan Linyu, Gustau Catalan, Xiangdong Ding, Alex Zunger, Ekhard K. H. Salje]
+title: "Piezoelectricity in Nominally Centrosymmetric Phases"
+journal: arXiv preprint 2109.12074
+year: 2021
+url: https://arxiv.org/abs/2109.12074
+open: true
+note: "A small effect was found in all studied phases, from 1 pm/V down to 0.00001 pm/V, although the average crystal has a centre. For comparison it gives 2.31 and 0.727 pm/V for quartz and 466 for a ceramic of the kind PZT. We read the preprint."
+uses:
+  F7/03: "The numbers of quartz and PZT, and the tiny effect in crystals with a centre, salt among them."

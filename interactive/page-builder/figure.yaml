@@ -2,14 +2,14 @@
 # The still picture is figs/F2/f2-12-page-builder.py.
 inputs:
   - key: fields
-    label: {en: "Fields that are filled in", vi: "Số mục đã điền"}
+    label: {en: "Fields that are filled in", vi: "Số ô đã điền"}
     min: 0
     max: 8
     step: 1
     start: 1
 readout:
   - key: open
-    label: {en: "Questions still open", vi: "Câu hỏi còn bỏ ngỏ"}
+    label: {en: "Questions still open", vi: "Câu hỏi còn để ngỏ"}
     unit: ""
     digits: 0
 say:
@@ -18,16 +18,16 @@ say:
     vi: "Đây là trang chỉ có bảy dòng. Người lạ có chín câu hỏi."
   answers:
     en: "This field answers what the stranger asked."
-    vi: "Mục này trả lời điều người lạ đã hỏi."
+    vi: "Ô này trả lời điều người lạ đã hỏi."
   silent:
     en: "No question goes away. This field is for something that the stranger did not think of."
-    vi: "Không câu hỏi nào mất đi. Mục này dành cho điều người lạ chưa nghĩ tới."
+    vi: "Không câu hỏi nào mất đi. Ô này dành cho điều người lạ chưa nghĩ tới."
   did:
     en: "Five questions go away, and a new one comes: the page now says that you stirred, but not for how long."
     vi: "Năm câu hỏi mất đi và một câu mới xuất hiện: trang giấy nói bạn có khuấy, nhưng không nói khuấy bao lâu."
   last:
     en: "All eight fields are filled in. One question is left."
-    vi: "Cả tám mục đã được điền. Còn lại một câu hỏi."
+    vi: "Cả tám ô đã được điền. Còn lại một câu hỏi."
 checks:
   - in: {fields: 0}
     out: {open: 9, say: empty}

@@ -1,0 +1,12 @@
+key: li2024ice
+type: web
+authors: [De-Zhang Li, Yu-Jie Cen, Xin Wang, Xiao-Bao Yang]
+title: "Residual Entropy of Ice: A Study Based on Transfer Matrices"
+publisher: arXiv, 2404.13897
+year: 2024
+url: https://arxiv.org/abs/2404.13897
+accessed: 2026-12-24
+open: true
+note: "The introduction tells the history of the count: ice keeps entropy (papers of 1933 and 1936), the count of 1935, the exact number for the flat sheet, and no exact number for real ice."
+uses:
+  P6/09: "That later papers name Giauque and Ashley (1933) for the discovery, and that no exact number for real ice is known."

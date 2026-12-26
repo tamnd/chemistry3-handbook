@@ -1,0 +1,67 @@
+# F7, chapter 11. The twelve clouds across the bonds, sorted into four sets of three combinations. The still picture is figs/F7/f7-11-clouds-from-the-side.py.
+# Four clouds make one combination. The gray lines are the eight clouds that have no part in it.
+uses: space
+inputs:
+  - key: set
+    label: {en: "Set of three (1 t₂g, 2 t₁g, 3 t₁u, 4 t₂u)", vi: "Bộ ba (1 t₂g, 2 t₁g, 3 t₁u, 4 t₂u)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: member
+    label: {en: "Member of the set", vi: "Thành viên của bộ"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: meets
+    label: {en: "Orbitals among the nine s, p and d of the metal that it meets", vi: "Số orbital mà nó gặp trong chín orbital s, p và d của kim loại"}
+    digits: 0
+say:
+  d:
+    en: "The four plus halves lie in two opposite corners between the axes. This fits a clover leaf of the metal."
+    vi: "Bốn nửa dương nằm ở hai góc đối nhau giữa các trục. Điều này khớp với một hình cỏ bốn lá của kim loại."
+  none:
+    en: "No s, p or d orbital of the metal has these signs. The combination finds nobody."
+    vi: "Không orbital s, p hay d nào của kim loại có các dấu này. Tổ hợp này không tìm được bạn."
+  p:
+    en: "All four plus halves point the same way. This fits a p orbital of the metal."
+    vi: "Cả bốn nửa dương cùng chỉ về một phía. Điều này khớp với một orbital p của kim loại."
+checks:
+  - in: {set: 1, member: 1, turn: 0, tilt: 0}
+    out: {meets: 1, say: d}
+  - in: {set: 1, member: 2, turn: 0, tilt: 0}
+    out: {meets: 1, say: d}
+  - in: {set: 1, member: 3, turn: 0, tilt: 0}
+    out: {meets: 1, say: d}
+  - in: {set: 2, member: 1, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}
+  - in: {set: 2, member: 2, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}
+  - in: {set: 2, member: 3, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}
+  - in: {set: 3, member: 1, turn: 0, tilt: 0}
+    out: {meets: 1, say: p}
+  - in: {set: 3, member: 2, turn: 0, tilt: 0}
+    out: {meets: 1, say: p}
+  - in: {set: 3, member: 3, turn: 0, tilt: 0}
+    out: {meets: 1, say: p}
+  - in: {set: 4, member: 1, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}
+  - in: {set: 4, member: 2, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}
+  - in: {set: 4, member: 3, turn: 0, tilt: 0}
+    out: {meets: 0, say: none}

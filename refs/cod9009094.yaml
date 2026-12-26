@@ -1,0 +1,11 @@
+key: cod9009094
+type: web
+title: "Crystallography Open Database, entry 9009094: copper difluoride, CuF2"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9009094.html
+accessed: 2026-12-24
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures 1, second edition, 1963. No temperature in the record."
+uses:
+  I2/07: "Six fluoride round copper: 2 at 190.7, 2 at 193.0 and 2 at 230.5 pm, computed from the cell."

@@ -1,0 +1,18 @@
+# Atoms 1 and 12 stand for the rests of the two chains, and atom 8 for the group Z. The groups at the ends of the chains are left out.
+id: two-chains-and-a-sulfur-relay
+name: two chains that take turns at a sulfur group
+states:
+  - smiles: "[CH3:1][CH2:3].[S:5]=[C:6]([CH3:8])[S:7][CH2:10][CH3:12]"
+    xy: {1: [0, 0], 3: [1, 0.36], 5: [3.3, 0.36], 6: [4.25, 0], 7: [5.2, 0.36], 8: [4.25, -1], 10: [6.15, 0], 12: [7.1, 0.36]}
+    arrows:
+      - {from: 3, to: 3-5, electrons: 1}
+      - {from: 5-6, to: 3-5, electrons: 1}
+      - {from: 5-6, to: 6, electrons: 1}
+  - smiles: "[CH3:1][CH2:3][S:5][C:6]([CH3:8])[S:7][CH2:10][CH3:12]"
+    xy: {1: [0, 0], 3: [0.95, 0.36], 5: [1.9, 0], 6: [2.85, 0.36], 7: [3.8, 0], 8: [2.85, 1.36], 10: [4.75, 0.36], 12: [5.7, 0]}
+    arrows:
+      - {from: 7-10, to: 10, electrons: 1}
+      - {from: 7-10, to: 6-7, electrons: 1}
+      - {from: 6, to: 6-7, electrons: 1}
+  - smiles: "[CH3:1][CH2:3][S:5][C:6]([CH3:8])=[S:7].[CH2:10][CH3:12]"
+    xy: {1: [0, 0], 3: [0.95, 0.36], 5: [1.9, 0], 6: [2.85, 0.36], 7: [3.8, 0], 8: [2.85, 1.36], 10: [5.8, 0], 12: [6.75, 0.36]}

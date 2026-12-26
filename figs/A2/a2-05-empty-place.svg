@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.98pt" height="234.07pt" viewBox="0 0 372.98 234.07">
 <!-- figure a2-05-empty-place from figs/A2/a2-05-empty-place.py, function empty; fig:ifr-empty-place -->
-<metadata id="m3-figure">{"name": "a2-05-empty-place", "source": "figs/A2/a2-05-empty-place.py", "function": "empty", "labels": ["fig:ifr-empty-place"], "sha256": "3a9af312ce5dead38f4e4c9744edef014578d0ba98f85105f74341738ec9e7d8", "kind": "spectrum", "alt": "Above, the curve of an acid with a wide shallow valley from 3300 to 2500 and a deep one at 1701. Below, the curve of its ester, flat between 2900 and 2500, with a deep valley at 1727. A box stands round the flat place."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-empty-place", "source": "figs/A2/a2-05-empty-place.py", "function": "empty", "labels": ["fig:ifr-empty-place"], "sha256": "dd968ea499765780ef304f00a02e33e60c36a65a66e5283ce7422c79f4ddcb64", "kind": "spectrum", "alt": "Above, the curve of an acid with a wide shallow valley from 3300 to 2500 and a deep one at 1701. Below, the curve of its ester, flat between 2900 and 2500, with a deep valley at 1727. A box stands round the flat place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

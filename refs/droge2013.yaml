@@ -1,0 +1,16 @@
+key: droge2013
+type: article
+authors:
+  - "Steven T. J. Droge"
+  - "Kai-Uwe Goss"
+title: "Sorption of organic cations to phyllosilicate clay minerals: CEC-normalization, salt dependency, and the role of electrostatic and hydrophobic effects"
+journal: "Environmental Science & Technology"
+volume: "47"
+number: "24"
+year: 2013
+pages: "14224-14232"
+doi: "10.1021/es403187w"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/02: "Organic molecules with a positive charge are held by clay as well as by organic matter, and the salts in the water change how well."

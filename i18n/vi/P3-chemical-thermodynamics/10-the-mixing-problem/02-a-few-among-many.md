@@ -1,7 +1,7 @@
 ---
 title: Vài phân tử giữa đám đông
 source: content/P3-chemical-thermodynamics/10-the-mixing-problem/02-a-few-among-many.md
-source_hash: 093a67e4
+source_hash: 250611fc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ $$ K_\mathrm{H} = K_1 - s\,x_1 = \qty{148}{mmHg}. $$
 
 Trong cùng cái bình ấy, acetone là số đông, và @sec:mix-first-test đã thấy số đông nghe theo định luật Raoult. Chloroform thì hiếm và nghe theo Henry. Hai định luật cùng đúng ở một chỗ, đó có phải là tình cờ không? Không. Định luật Gibbs-Duhem buộc hai điều ấy vào nhau.
 
-::: derivation der:mix-raoult-gives-henry (Từ Raoult cho A đến Henry cho B) {lean="none: một phép tính với định luật Gibbs-Duhem; giới hạn của khoảng được nói trong bài"}
+::: derivation der:mix-raoult-gives-henry (Từ Raoult cho A đến Henry cho B)
 Ta biết A nghe theo định luật Raoult từ $x_\mathrm{A} = 1$ xuống đến một giá trị nhỏ hơn nào đó. Ta cần $p_\mathrm{B}$ trong cùng khoảng ấy.
 
 *Bước 1. Viết định luật Gibbs-Duhem cho một thay đổi nhỏ của thành phần,* ở nhiệt độ và áp suất không đổi:
@@ -71,6 +71,10 @@ $$ x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = \mathrm{d}x_\mathrm{B}, \qquad \ma
 $$ p_\mathrm{B} = K_\mathrm{H}\,x_\mathrm{B}. $$
 
 Vì sao hằng số ấy không phải lúc nào cũng là $p_\mathrm{B}^*$? Ta chỉ có thể tìm được nó tại $x_\mathrm{B} = 1$, nơi B tinh khiết. Khoảng của ta không đi xa đến thế. Nếu A nghe theo định luật Raoult ở mọi nơi thì khoảng ấy đi đến tận B tinh khiết. Khi đó hằng số là $p_\mathrm{B}^*$, và B cũng nghe theo Raoult. Một bạn đồng hành lí tưởng làm cho bạn kia cũng lí tưởng.
+:::
+
+::: lean der:mix-raoult-gives-henry
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra các bước cho mọi khoảng bắt đầu từ A tinh khiết, dù khoảng ấy ngắn đến đâu. Nó tìm được một hằng số cho cả khoảng. Nó cũng kiểm tra nhận xét cuối: nếu khoảng ấy đi đến tận B tinh khiết và áp suất không nhảy bậc ở đó thì hằng số là $p_\mathrm{B}^*$. Định luật Gibbs-Duhem được đưa vào nguyên như thế, cùng với giả định rằng hơi là khí lí tưởng.
 :::
 
 Bước 1 cần áp suất không đổi, mà áp suất chung ở trên chất lỏng lại thay đổi một chút theo thành phần. Sai số cũng nhỏ như ở @der:mix-raoult-to-mu, và vì cùng một lí do.

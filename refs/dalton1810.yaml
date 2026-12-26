@@ -1,0 +1,12 @@
+key: dalton1810
+type: book
+title: "A New System of Chemical Philosophy, Part II"
+authors: [John Dalton]
+publisher: "Printed by Russell and Allen for R. Bickerstaff, London, Manchester"
+year: 1810
+url: https://archive.org/details/10072346bsb
+accessed: 2026-12-24
+open: true
+note: "The appendix, pages 555 to 559, is on the volumes of Gay-Lussac. The quotations of page 559 were checked on a picture of the page. Page 555 was read only as machine text."
+uses:
+  F6/06: "The measurements of Dalton against the whole volumes of Gay-Lussac."

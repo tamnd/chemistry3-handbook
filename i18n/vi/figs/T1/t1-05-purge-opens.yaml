@@ -1,0 +1,8 @@
+"rounds": "số vòng"
+"argon before the reactor, mol": "argon trước thiết bị phản ứng, mol"
+"without a purge: no end": "không có dòng xả: không dứt"
+"with a purge of 1 part of 40": "có dòng xả, 1 phần trong 40"
+"25 mol after 40 rounds": "25 mol sau 40 vòng"
+"at rest: 40 mol, 1 mol in, 1 mol out": "dừng ở 40 mol: 1 mol vào, 1 mol ra"
+"at first nearly one line": "lúc đầu gần trùng"
+"Argon before the reactor against the rounds, 0 to 160. Without a purge a straight line goes up by 1 mol in each round and leaves the graph at 80 mol. With a purge of 1 part of 40 the curve starts along the same line, bends, has 25 mol after 40 rounds and comes to rest at 40 mol, a dashed line.": "Argon trước thiết bị phản ứng theo số vòng, từ 0 đến 160. Không có dòng xả, một đường thẳng tăng 1 mol mỗi vòng và ra khỏi đồ thị ở 80 mol. Có dòng xả lấy đi 1 phần trong 40, đường cong bắt đầu dọc theo đường thẳng ấy, rồi cong đi, có 25 mol sau 40 vòng và dừng ở 40 mol, đánh dấu bằng một đường nét đứt."

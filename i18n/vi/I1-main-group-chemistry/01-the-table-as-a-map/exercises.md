@@ -96,7 +96,7 @@ Trong mô hình của Tập P1, bán kính nguyên tử thay đổi theo $r \pro
 :::
 
 ::: exercise exr:trd-calcium-between {level=3 kind=computation}
-Từ các bảng của Cục Tiêu chuẩn Quốc gia Mỹ, ở 25 °C [@parker1971; @wagman1968]:
+Từ các bảng của Cục Tiêu chuẩn Quốc gia Hoa Kỳ, ở 25 °C [@parker1971; @wagman1968]:
 
 | | $\Delta_\mathrm{f}H$, kJ/mol | $S$, J/(mol K) |
 | --- | --: | --: |

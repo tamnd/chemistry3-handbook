@@ -1,4 +1,0 @@
-- Added: P1 Chapter 8, Pull and Shield, in Vietnamese, with its 50 figures.
-- Changed: P1 Chapter 8, the displayed equations write their decimals with `\qty`, and the axis names "group" and "row" and the word "none" in three figures are text, so that each language gets its own. The values are the same.
-- Changed: P1 Chapter 7 in Vietnamese, the marks of the second reading: six sentences, a semicolon between decimal numbers in a list, and "logarit" as in the other volumes.
-- Changed: the light box of P1 Chapter 5 in Vietnamese (`lab:lin-spectroscope`) has the sentence that the English got in #1172: no child under six years and no animal in the room while the candle burns.

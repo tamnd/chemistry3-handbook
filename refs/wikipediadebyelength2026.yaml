@@ -1,0 +1,11 @@
+key: wikipediadebyelength2026
+type: web
+title: "Debye length"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Debye_length
+accessed: 2026-12-23
+open: true
+note: "The page was read for the uses of the length in plasmas, in semiconductors and in salt water. The books that it cites were not opened."
+uses:
+  P7/03: "That the same length has the same name in plasmas and in semiconductors."

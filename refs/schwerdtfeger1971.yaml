@@ -1,0 +1,15 @@
+key: schwerdtfeger1971
+type: article
+authors: ["W. J. Schwerdtfeger"]
+title: "Polarization Measurements as Related to Corrosion of Underground Steel Piling"
+journal: "Journal of Research of the National Bureau of Standards, C. Engineering and Instrumentation"
+volume: "75C"
+number: "2"
+year: 1971
+pages: "107-121"
+url: https://archive.org/details/jresv75Cn2p107
+accessed: 2026-12-24
+open: true
+note: "A work of the government of the United States. Sixteen pieces of pipe at four sites in the valley of the lower Mississippi, with the current of corrosion from polarization curves and the loss on a balance. The numbers are in data/P7/soil-1971."
+uses:
+  P7/12: "The computed and the weighed loss of the pipes, the readings of four of them, the pH of the soils, and the pits of a steel pile after twelve years."

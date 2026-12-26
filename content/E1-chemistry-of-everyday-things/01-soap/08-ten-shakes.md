@@ -34,7 +34,7 @@ The pictogram is the exclamation mark. It stands for washing soda, which irritat
 
 :::
 
-**What you need.** Three equal jars of clear plastic with lids that screw on, each for 200 mL or more. They held food or drink before, and they are clean. A plastic cup, a bowl for the warm water, a spoon, a pen and a clock. Two syringes: one of 1 or 2 mL for the soap, and one of 10 or 20 mL for the water. Write SOAP and WATER on them. Pure washing soda (sodium carbonate), and not a washing powder. Half a litre of soft water: clean rain, or still water from a shop with less than 5 mg/L of calcium on its label. Choose a bar whose label begins with sodium salts of fats, such as *sodium palmate* or *sodium tallowate*. @fig:soa-shakes-frames shows the way.
+**What you need.** Three equal jars of clear plastic with lids that screw on, each for 200 mL or more. They held food or drink before, and they are clean. A plastic cup, a bowl for the warm water, a spoon, a pen and a clock. Two syringes: one of 1 or 2 mL for the soap, and one of 10 or 20 mL for the water. Write SOAP and WATER on them. Pure washing soda (sodium carbonate), and not a washing powder. Half a litre of soft water: still water from a shop with less than 5 mg/L of calcium on its label. Choose a bar whose label begins with sodium salts of fats, such as *sodium palmate* or *sodium tallowate*. @fig:soa-shakes-frames shows the way.
 
 ::: figure fig:soa-shakes-frames {fig=e1-01-lab-shakes-frames width=1}
 The lab in four frames. Frames 3 and 4 come again and again, until a foam stays for 30 seconds.
@@ -100,7 +100,7 @@ These are the causes that we expect, because no reader has sent a result yet.
 - **The cold soap is a jelly.** Some bars do this. An adult stands the cup in warm water of at most 50 °C again, and you stir until the soap is liquid. Let it cool before you close a jar, and use it before it sets.
 - **The count is too high, each time.** Did you dissolve the flakes in tap water? With the water of our town the calcium in the cup takes 0.31 g of the 2.0 g before the first jar. Then each portion is weaker, and the count comes out nearly a fifth too high.
 - **All jars foam after two portions.** Your water may be soft, or your bar is no soap but a bar with other surfactants (@sec:soa-bar-liquid). Its label tells you.
-- **Jar S needs ten portions.** Rain from a roof can carry dust and lime. Take bottled water.
+- **Jar S needs ten portions.** Read the label of the bottle again. With 5 mg/L of calcium, jar S needs less than one portion more than it would without any. Magnesium takes soap too, so look for it on the label as well. If both are low, hard water was left in the jar or in the syringe.
 - **No jar foams.** Was there vinegar or lemon in one of the jars before? Acid takes the charge from the head of a soap. Take another jar, one that never had vinegar or lemon in it.
 
 ## Change one thing

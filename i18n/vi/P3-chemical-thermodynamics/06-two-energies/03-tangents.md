@@ -1,7 +1,7 @@
 ---
 title: Tiếp tuyến
 source: content/P3-chemical-thermodynamics/06-two-energies/03-tangents.md
-source_hash: c670d895
+source_hash: db929d27
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -58,10 +58,14 @@ Bây giờ hãy để thể tích cũng thay đổi. Trên một đường chậ
 
 Ba phương trình kia suy ra từ đó. Từ $A = U - TS$ ta có $\mathrm{d}A = \mathrm{d}U - T\,\mathrm{d}S - S\,\mathrm{d}T$, và các số hạng có $\mathrm{d}S$ triệt tiêu nhau. Cũng theo cách ấy, $H = U + pV$ đổi $V$ lấy $p$, còn $G$ đổi cả hai.
 
-::: law law:gib-fundamental (Bốn phương trình cơ bản) {lean="none: hai định luật và quy tắc cho độ biến thiên của một tích"}
+::: law law:gib-fundamental (Bốn phương trình cơ bản)
 Với một hệ đứng yên, thành phần không đổi, và không sinh được công nào ngoài công đẩy môi trường:
 $$ \begin{aligned} \mathrm{d}U &= T\,\mathrm{d}S - p\,\mathrm{d}V, & \mathrm{d}H &= T\,\mathrm{d}S + V\,\mathrm{d}p, \\ \mathrm{d}A &= -S\,\mathrm{d}T - p\,\mathrm{d}V, & \mathrm{d}G &= -S\,\mathrm{d}T + V\,\mathrm{d}p. \end{aligned} $$ {#eq:gib-fundamental}
 Mỗi phương trình là một **phương trình cơ bản**. Nó chứa cùng một hiểu biết như ba phương trình còn lại.
+:::
+
+::: lean law:gib-fundamental
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra điều mà @fig:gib-curve-from-tangents cho thấy, ở thể tích không đổi. Hãy lấy một đường cong $U(S)$ cong lên, ở mỗi điểm có một độ dốc $T$. Bỏ đường cong đi và chỉ giữ các con số $A(T) = U - TS$, mỗi độ dốc ấy một số. Khi đó từ các con số ấy, ta được lại cả đường cong $U(S)$: tại mỗi $S$, nó là giá trị lớn nhất của $A(T) + TS$. Lean không kiểm tra bốn phương trình. Phương trình thứ nhất là vật lí, còn ba phương trình kia suy ra từ nó bằng quy tắc cho độ biến thiên của một tích.
 :::
 
 Mỗi năng lượng có hai biến của riêng nó, đó là các biến đứng sau chữ $\mathrm{d}$. @fig:gib-four-energies liệt kê chúng. Cặp biến này cho bạn biết hai điều: bạn phải giữ cái gì, và khi bạn giữ như thế thì năng lượng nào quyết định. Giữ $T$ và $p$ thì $G$ giảm đến giá trị thấp nhất của nó. Giữ $T$ và $V$ thì đó là $A$. Trong một bình giữ nhiệt đậy kín và cứng, $U$ và $V$ được giữ, và ở đó entropy quyết định, bằng cách tăng lên.

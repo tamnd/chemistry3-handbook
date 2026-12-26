@@ -1,0 +1,11 @@
+key: wikipediagroel2026
+type: web
+title: "GroEL"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/GroEL
+accessed: 2026-12-24
+open: true
+note: "Read for the two rings, the lid and ATP."
+uses:
+  B1/05: "The barrel in which a chain folds without neighbours."

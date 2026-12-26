@@ -1,0 +1,12 @@
+key: wikipediadoublelayer2026
+type: web
+title: "Double-layer capacitance"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Double-layer_capacitance
+accessed: 2026-12-23
+open: true
+note: "The page was read for the size of the charge store at an electrode in water. The papers that it cites were not opened."
+uses:
+  P7/02: "The charge store of an electrode, for the count of the electrons."
+  P7/04: "The names and years behind the hard layer and the cloud, and the permittivity of about 6 of the water at a metal."

@@ -1,2 +1,0 @@
-- Added: The detailed plan of E2, "Environmental Chemistry": 14 chapters with their sections, 422 figures of which 22 move, worked numbers, labs, problems, data and sources, shared tables with the year of each number, a ledger for each chapter ("measured, calculated, still argued about") and the milestone "Check a sentence". Twelve chapters can start at once.
-- Changed: The entry of E2 in the roadmap has home labs without pond water, pond mud and street dust, names the licence of each data source, and says for which air the pH of clean rain is 5.6.

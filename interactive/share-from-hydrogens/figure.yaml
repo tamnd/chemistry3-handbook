@@ -8,13 +8,13 @@ inputs:
     step: 1
     start: 1
   - key: second
-    label: {en: "Rate for a secondary hydrogen", vi: "Tốc độ cho một hydrogen bậc hai"}
+    label: {en: "Rate for a secondary hydrogen", vi: "Tốc độ của một hydrogen bậc hai"}
     min: 1
     max: 100
     step: 0.1
     start: 3.8
   - key: third
-    label: {en: "Rate for a tertiary hydrogen", vi: "Tốc độ cho một hydrogen bậc ba"}
+    label: {en: "Rate for a tertiary hydrogen", vi: "Tốc độ của một hydrogen bậc ba"}
     min: 1
     max: 1000
     step: 1
@@ -38,7 +38,7 @@ say:
     vi: "Ở đây những hydrogen dễ rời đi hơn thắng, dù chúng ít hơn."
   pure:
     en: "One place takes more than 95 percent. So choosy is bromine."
-    vi: "Một vị trí chiếm hơn 95 phần trăm. Bromine kén chọn đến mức ấy."
+    vi: "Một chỗ chiếm hơn 95 phần trăm. Bromine kén chọn đến mức ấy."
 # By hand: propane 6 and 2 x 3.8 = 7.6, of 13.6. 2-Methylpropane 9 and 5, of 14. 2-Methylbutane 9, 7.6 and 5, of 21.6.
 # Propane with 97: 6 and 194, of 200. Butane with the rates 1: 6 and 4, of 10.
 checks:

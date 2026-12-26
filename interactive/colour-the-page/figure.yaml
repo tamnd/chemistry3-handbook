@@ -1,0 +1,48 @@
+# F6, chapter 3. Eight pieces from pages 21 and 22 of the Sceptical Chymist, edition of 1680, the words of Themistius. The slider gives one letter after the other:
+# D done, S seen, T thought. The letters are those of the writer of the chapter. The still picture is figs/F6/f6-03-colour-the-page.py.
+inputs:
+  - key: step
+    label: {en: "Pieces that have a letter", vi: "Số mảnh đã có chữ"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: done
+    label: {en: "Done", vi: "Đã làm"}
+    digits: 0
+  - key: seen
+    label: {en: "Seen", vi: "Đã thấy"}
+    digits: 0
+  - key: thought
+    label: {en: "Thought", vi: "Đã nghĩ"}
+    digits: 0
+say:
+  start:
+    en: "Give the first piece a letter in your head. Then move the slider by one."
+    vi: "Hãy tự cho mảnh đầu một chữ. Rồi đẩy thanh trượt một nấc."
+  done:
+    en: "Somebody does this: the wood is burning in the chimney."
+    vi: "Có người làm việc này: gỗ đang cháy trong lò."
+  seen:
+    en: "Everybody who stands near can see, hear or feel this."
+    vi: "Ai đứng gần cũng nhìn, nghe hoặc sờ thấy điều này."
+  thought:
+    en: "No eye sees this. The speaker has added it."
+    vi: "Không mắt nào thấy điều này. Người nói đã thêm nó vào."
+  all:
+    en: "One done, four seen, three thought. Take the three away: what does the fire show now?"
+    vi: "Một đã làm, bốn đã thấy, ba đã nghĩ. Hãy bỏ ba mảnh ấy đi: bây giờ ngọn lửa cho thấy gì?"
+checks:
+  - in: {step: 0}
+    out: {done: 0, seen: 0, thought: 0, say: start}
+  - in: {step: 1}
+    out: {done: 1, seen: 0, thought: 0, say: done}
+  - in: {step: 2}
+    out: {done: 1, seen: 1, thought: 0, say: seen}
+  - in: {step: 4}
+    out: {done: 1, seen: 1, thought: 2, say: thought}
+  - in: {step: 7}
+    out: {done: 1, seen: 4, thought: 2, say: seen}
+  - in: {step: 8}
+    out: {done: 1, seen: 4, thought: 3, say: all}

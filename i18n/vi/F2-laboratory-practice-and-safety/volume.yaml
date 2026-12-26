@@ -1,0 +1,34 @@
+code: F2
+title: Thực hành và an toàn trong phòng thí nghiệm
+description: >-
+  Nhà hoá học suy nghĩ bằng đôi tay. Trong tập này bạn học cách cân, rót, lọc, đun nóng, tách và ghi chép, và bạn học cách thấy trước chuyện có thể hỏng trước khi nó hỏng. Một nửa việc ấy làm được ngay trong bếp. Nửa kia cho bạn xem từng dụng cụ của phòng thí nghiệm ở trường và việc một người đã qua đào tạo làm với nó, để ngày đầu tiên của bạn không có gì lạ trên bàn. Ở cuối tập, bạn tách cát, muối và sắt tại nhà rồi tính đủ từng gam, và bạn viết trên giấy một bản đánh giá rủi ro đầy đủ cho việc điều chế aspirin. Sách không thay được những giờ thực hành trong phòng thí nghiệm có người hướng dẫn.
+slug: laboratory-practice-and-safety
+level: undergraduate
+year: 1
+budget: 758
+prerequisites: [S23]
+math3: []
+phys3: []
+cas: [47]
+units: SI
+lean_lib: F2
+status: draft                    # not every chapter is complete; remove this line for the release
+chapters:
+  - 01-what-could-go-wrong
+  - 02-reading-the-label
+  - 03-eyes-hands-and-air
+  - 04-weighing-and-volume
+  - 05-making-a-solution
+  - 06-heat-cold-and-stirring
+  - 07-solids-from-liquids
+  - 08-liquids-from-liquids
+  - 09-following-a-reaction
+  - 10-is-it-pure
+  - 11-keeping-air-out
+  - 12-the-notebook
+  - 13-waste-and-storage
+  - 14-when-something-happens
+source: content/F2-laboratory-practice-and-safety/volume.yaml
+source_hash: 6703c1f7
+translator: agent:vi-2026-12
+reviewed_by: ""

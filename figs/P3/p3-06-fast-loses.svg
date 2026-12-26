@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.13pt" height="190.87pt" viewBox="0 0 372.13 190.87">
 <!-- figure p3-06-fast-loses from figs/P3/p3-06-fast-loses.py, function haste; fig:gib-fast-loses -->
-<metadata id="m3-figure">{"name": "p3-06-fast-loses", "source": "figs/P3/p3-06-fast-loses.py", "function": "haste", "labels": ["fig:gib-fast-loses"], "sha256": "f70c99a7bf8484e5e4a3474c0be754fabd88c041b4c1ef3e7e1485bed499476b", "kind": "graph", "alt": "(a) The share of the best work against the current: a straight line from 100 percent at zero to 0 at 6.15 amperes, with 50 percent at 3.1 amperes. (b) The power against the current: an arch from zero to a top of 1.89 watts at 3.1 amperes and down to zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-fast-loses", "source": "figs/P3/p3-06-fast-loses.py", "function": "haste", "labels": ["fig:gib-fast-loses"], "sha256": "227799c8e16c319eb4d002489e7dcf5a51e4a5065a9746569846f4f511c31c3d", "kind": "graph", "alt": "(a) The share of the best work against the current: a straight line from 100 percent at zero to 0 at 6.15 amperes, with 50 percent at 3.1 amperes. (b) The power against the current: an arch from zero to a top of 1.89 watts at 3.1 amperes and down to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

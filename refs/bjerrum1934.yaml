@@ -1,0 +1,13 @@
+key: bjerrum1934
+type: article
+authors: [J. Bjerrum]
+title: "Untersuchungen über Kupferammoniakverbindungen III. Bestimmung der Komplexitätskonstanten der Amminkuproionen mittels elektrometrischer Messungen und des Gleichgewichtes zwischen Kupro- und Kupriammoniakkomplexen in Anwesenheit von Kupfer; mit einem Anhang über die Lichtabsorption der Amminkupriionen"
+journal: Det Kgl. Danske Videnskabernes Selskab, Mathematisk-fysiske Meddelelser
+volume: 12
+number: 15
+year: 1934
+url: https://gymarkiv.sdu.dk/MFM/kdvs/mfm%2010-19/mfm-12-15.pdf
+open: true
+note: "In German. Read on 2026-12-24 in part: the two steps of copper(I), and that no sixth ammonia was found on copper(II)."
+uses:
+  I2/10: "No sixth ammonia on copper(II), also not in liquid ammonia."

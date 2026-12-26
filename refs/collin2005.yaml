@@ -1,0 +1,16 @@
+key: collin2005
+type: article
+authors: [D. Collin, F. Ritort, C. Jarzynski, S. B. Smith, I. Tinoco Jr, C. Bustamante]
+title: "Verification of the Crooks fluctuation theorem and recovery of RNA folding free energies"
+journal: Nature
+volume: 437
+number: 7056
+pages: 231-234
+year: 2005
+doi: 10.1038/nature04061
+url: https://arxiv.org/abs/cond-mat/0512266
+accessed: 2026-12-24
+open: true
+note: We read the version of the authors at arXiv, cond-mat/0512266, with its Table 1 and its figures. We did not see the pages of the journal or the single pieces of work.
+uses:
+  P6/12: "The mean, the spread and the free energy of the work for one RNA hairpin at three speeds and for a larger thread; the number of pulls; the length and the parts of the pull."

@@ -1,0 +1,7 @@
+"0.27 eV: too low": "0,27 eV: quá thấp"
+"0.28 eV: too high": "0,28 eV: quá cao"
+"0.2745 eV": "0,2745 eV"
+"well": "giếng"
+"wall": "tường"
+"$\\mathrm{height}$": "độ cao"
+"The height against the distance from the middle of the well, 0 to 1.1 nanometres, with a dot for each step. The three curves are one curve up to the wall at 0.5. In the wall the curve for 0.27 electronvolts turns up and leaves the picture, the one for 0.28 goes down through the axis, and the one for 0.2745 lies down on the axis.": "Độ cao theo khoảng cách từ giữa giếng, từ 0 đến 1,1 nanômét, mỗi bước một chấm. Cho đến tường ở 0,5, ba đường cong là một. Trong tường, đường của 0,27 electronvolt quay lên và ra khỏi hình, đường của 0,28 đi xuống qua trục, còn đường của 0,2745 nằm xuống trục."

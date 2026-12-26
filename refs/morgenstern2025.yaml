@@ -1,0 +1,23 @@
+key: morgenstern2025
+type: article
+authors:
+  - "Olaf Morgenstern"
+  - "Rowena Moss"
+  - "Martin Manning"
+  - "Guang Zeng"
+  - "Hinrich Schaefer"
+  - "Ilya Usoskin"
+  - "Jocelyn Turnbull"
+  - "Gordon Brailsford"
+  - "Sylvia Nichol"
+  - "Tony Bromley"
+title: "Radiocarbon monoxide indicates increasing atmospheric oxidizing capacity"
+journal: "Nature Communications"
+volume: "16"
+year: 2025
+pages: "249"
+doi: "10.1038/s41467-024-55603-1"
+open: true
+note: "Free to read, licence CC BY-NC-ND 4.0. The abstract and the main results were read. No figure of it is used."
+uses:
+  E2/03: "Carbon monoxide with carbon-14 fell by 12 percent at a station in New Zealand since 1997, a sign of more OH in the south."

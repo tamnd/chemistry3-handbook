@@ -10,19 +10,19 @@ inputs:
     step: 1
     start: 0
   - key: one
-    label: {en: "Error of the pH at 12 mL only", vi: "Sai số pH chỉ ở điểm 12 mL"}
+    label: {en: "Error of the pH at 12 mL only", vi: "Sai lệch của pH, chỉ ở điểm 12 mL"}
     min: -0.05
     max: 0.05
     step: 0.01
     start: 0
   - key: zero
-    label: {en: "Error of all pH values", vi: "Sai số chung của mọi giá trị pH"}
+    label: {en: "Error of all pH values", vi: "Sai lệch của mọi giá trị pH"}
     min: -0.1
     max: 0.1
     step: 0.01
     start: 0
   - key: slope
-    label: {en: "Slope of the meter, percent of the true one", vi: "Độ dốc của máy đo, phần trăm so với đúng"}
+    label: {en: "Slope of the meter, percent of the true one", vi: "Độ dốc của máy đo, phần trăm của độ dốc thật"}
     min: 95
     max: 105
     step: 1
@@ -37,28 +37,28 @@ readout:
     unit: "mL"
     digits: 2
   - key: pk
-    label: {en: "pKa from the steepness", vi: "pKa tính từ độ dốc"}
+    label: {en: "pKa from the steepness", vi: "pKa tính từ độ dốc của đường thẳng"}
     unit: ""
     digits: 2
 say:
   exact:
     en: "Four points without an error. The ruler meets the axis at 20.00 mL."
-    vi: "Bốn điểm không có sai số. Thước gặp trục ở 20,00 mL."
+    vi: "Bốn điểm không có sai lệch. Cái thước gặp trục ở 20,00 mL."
   turn:
     en: "All pH values are wrong by the same amount. The line turns round the crossing, and the end stays. Only pKa is wrong."
-    vi: "Mọi giá trị pH sai một lượng như nhau. Đường thẳng xoay quanh giao điểm, và điểm cuối đứng yên. Chỉ pKa bị sai."
+    vi: "Mọi giá trị pH sai một lượng như nhau. Đường thẳng xoay quanh chỗ cắt, và điểm cuối đứng yên. Chỉ có pKa là sai."
   lever:
     en: "One wrong point far from the end moves the crossing. Cover it and look again."
-    vi: "Một điểm sai ở xa điểm cuối làm giao điểm dịch đi. Hãy che nó lại rồi nhìn lần nữa."
+    vi: "Một điểm sai ở xa điểm cuối làm chỗ cắt dời đi. Hãy che nó lại rồi nhìn lần nữa."
   covered:
     en: "The wrong point is covered. The other three find the end."
     vi: "Điểm sai đã bị che. Ba điểm còn lại tìm ra điểm cuối."
   slope:
     en: "The meter has a wrong slope. The error is different in each point, and the crossing moves."
-    vi: "Máy đo có độ dốc sai. Sai số ở mỗi điểm một khác, và giao điểm dịch đi."
+    vi: "Máy đo có độ dốc sai. Sai lệch ở mỗi điểm một khác, và chỗ cắt dời đi."
   mixed:
     en: "A wrong slope and one wrong point. The errors may add or cancel, and the drawing does not tell you which."
-    vi: "Độ dốc sai và một điểm sai. Các sai số có thể cộng lại hoặc triệt tiêu, và hình vẽ không cho bạn biết là trường hợp nào."
+    vi: "Độ dốc sai và một điểm sai. Hai sai lệch có thể cộng vào nhau hoặc bù cho nhau, và hình vẽ không cho bạn biết là trường hợp nào."
 checks:
   - in: {cover: 0, one: 0, zero: 0, slope: 100}
     out: {end: 20.00055276054476, away: 0.0005527605447603889, pk: 4.759982214458638, say: exact}

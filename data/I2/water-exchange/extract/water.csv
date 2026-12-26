@@ -1,0 +1,14 @@
+ion,charge,d_electrons,constant_per_s,relation,printed_as,source
+Cu2+,2,9,5.7e9,=,constant,mejiarodriguez2023
+Cr2+,2,4,1.2e8,>,constant,mejiarodriguez2023
+Mn2+,2,5,2.1e7,=,constant,mejiarodriguez2023
+Fe2+,2,6,4.4e6,=,constant,mejiarodriguez2023
+Co2+,2,7,3.2e6,=,constant,mejiarodriguez2023
+Ni2+,2,8,3.2e4,=,constant,mejiarodriguez2023
+V3+,3,2,5.0e2,=,constant,mejiarodriguez2023
+Fe3+,3,5,1.6e2,=,constant,mejiarodriguez2023
+V2+,2,3,9.1e1,=,mean stay 11 ms,helmmerbach2019
+Al3+,3,0,1,about,mean stay about 1 s,helmmerbach2019
+Cr3+,3,3,2.4e-6,=,constant,mejiarodriguez2023
+Rh3+,3,6,2.1e-9,=,mean stay 15 years,helmmerbach2019
+Ir3+,3,6,1.1e-10,=,mean stay 300 years,helmmerbach2019

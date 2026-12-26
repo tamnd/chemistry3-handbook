@@ -1,0 +1,11 @@
+key: wikipediafuelcell2026
+type: web
+title: "Fuel cell"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Fuel_cell
+accessed: 2026-12-24
+open: true
+note: "Read for the letter of Schönbein of 1838, the cells of Grove, and the cells of the space flights."
+uses:
+  P7/13: "Who first wrote about a fuel cell, and the cells of the space flights."

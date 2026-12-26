@@ -1,0 +1,12 @@
+key: pelissetto2002
+type: web
+authors: [Andrea Pelissetto, Ettore Vicari]
+title: "Critical phenomena and renormalization-group theory"
+publisher: "arXiv, cond-mat/0012164"
+year: 2002
+url: https://arxiv.org/abs/cond-mat/0012164
+accessed: 2026-12-24
+open: true
+note: "Appeared in Physics Reports 368, 549 (2002). The power of the density gap near the critical point is 0.3265(3), and measured powers of fluids are listed."
+uses:
+  P6/13: "The power of the density gap near the top of the line."

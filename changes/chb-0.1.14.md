@@ -1,1 +1,0 @@
-- Changed: The books use chb 0.1.14. `chb check --volume X` also finds a wrong record of `refs/` and `substances/`, and `chb check --merged origin/main` finds what a branch and main break together, as two equal labels.

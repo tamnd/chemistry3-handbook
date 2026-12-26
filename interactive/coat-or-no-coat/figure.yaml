@@ -3,19 +3,19 @@
 # acetal stands both. There are no amounts and no names of reagents. The still picture is figs/O2/o2-02-plan-with-a-coat.py.
 inputs:
   - key: coat
-    label: {en: "First: 0 no coat, 1 a coat on the ketone", vi: "Trước hết: 0 không áo, 1 mặc áo cho ketone"}
+    label: {en: "First: 0 no coat, 1 a coat on the ketone", vi: "Trước hết: 0 không mặc áo, 1 mặc áo cho ketone"}
     min: 0
     max: 1
     step: 1
     start: 0
   - key: strong
-    label: {en: "Then: 0 a mild hydride, 1 a strong one", vi: "Sau đó: 0 hydride nhẹ, 1 hydride mạnh"}
+    label: {en: "Then: 0 a mild hydride, 1 a strong one", vi: "Rồi: 0 hydride dịu, 1 hydride mạnh"}
     min: 0
     max: 1
     step: 1
     start: 1
   - key: open
-    label: {en: "At the end: 0 nothing, 1 acid with water", vi: "Cuối cùng: 0 không làm gì, 1 acid với nước"}
+    label: {en: "At the end: 0 nothing, 1 acid with water", vi: "Cuối cùng: 0 không làm gì, 1 acid và nước"}
     min: 0
     max: 1
     step: 1
@@ -33,19 +33,19 @@ readout:
 say:
   both:
     en: "Both groups changed. The strong hydride cannot tell them apart, and the ketone is lost."
-    vi: "Cả hai nhóm đều đổi. Hydride mạnh không phân biệt được chúng, và ketone bị mất."
+    vi: "Cả hai nhóm đều thay đổi. Hydride mạnh không phân biệt được chúng, và ketone mất đi."
   ketone:
     en: "Only the ketone changed. If this is your aim, you need no coat: the mild hydride can tell the two groups apart."
-    vi: "Chỉ ketone đổi. Nếu đó là mục tiêu thì không cần áo: hydride nhẹ phân biệt được hai nhóm."
+    vi: "Chỉ ketone thay đổi. Nếu đó là mục tiêu của bạn thì không cần áo: hydride dịu phân biệt được hai nhóm."
   still:
     en: "Nothing changed below the coat. The ketone is hidden, and the mild hydride does not touch the ester. Two steps for nothing."
-    vi: "Không có gì đổi dưới lớp áo. Ketone được che, còn hydride nhẹ không đụng đến ester. Mất công mà không được gì."
+    vi: "Dưới lớp áo không có gì thay đổi. Ketone được giấu đi, và hydride dịu không đụng đến ester. Hai bước chẳng để làm gì."
   worn:
     en: "Only the ester changed, but the ketone still wears its coat. What takes the coat off?"
-    vi: "Chỉ ester đổi, nhưng ketone vẫn còn mặc áo. Cái gì cởi được áo ra?"
+    vi: "Chỉ ester thay đổi, nhưng ketone vẫn mặc áo. Cái gì cởi được áo ra?"
   aim:
     en: "Only the ester changed, and the ketone is back. This is the plan of the lower line."
-    vi: "Chỉ ester đổi, và ketone đã trở lại. Đây chính là kế hoạch ở hàng dưới."
+    vi: "Chỉ ester thay đổi, và ketone đã trở lại. Đây là kế hoạch ở hàng dưới."
 # By hand, from the rules in the first lines, for each of the choices.
 checks:
   - in: {coat: 0, strong: 1, open: 0}

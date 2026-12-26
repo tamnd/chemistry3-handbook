@@ -1,1 +1,0 @@
-- Added: the frame of volume A2, Structure Determination by Spectroscopy (`status: draft`), with its 33 concepts, its signs and quantities, 31 Vietnamese terms, and the shared helpers for its figures: the four witnesses with their colours, the board of suspects, sheets of spectra, maps, and the table of isotopes.

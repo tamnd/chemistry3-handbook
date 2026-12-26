@@ -1,0 +1,12 @@
+key: ceulemans2023
+type: chapter
+title: "The Jahn-Teller Effect"
+authors: [Arnout Ceulemans]
+publisher: "Forschungszentrum Jülich, in E. Pavarini and E. Koch (editors), Orbital Physics in Correlated Matter, Modeling and Simulation Vol. 13, Chapter 2"
+year: 2023
+url: https://www.cond-mat.de/events/correl23/manuscripts/ceulemans.pdf
+accessed: 2026-12-24
+open: true
+note: "Chapter 2 of the lecture notes. Its Section 1 was read: the wording of the theorem of 1937, the pair e in an octahedron, the exceptions among the difluorides from chromium to zinc, the small effect of an open t2g level, and the effect of two levels near each other."
+uses:
+  F7/12: "The wording of the theorem, the weak effect of t2g, the two difluorides that are out of the row, and the condition for two levels that help each other."

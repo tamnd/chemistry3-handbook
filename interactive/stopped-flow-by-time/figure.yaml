@@ -1,0 +1,51 @@
+# O3, chapter 5. A machine for the first milliseconds in five moments, as a sketch. The mixture needs 1 ms from the mixer to the light,
+# and the pairs form with 200 per second, as in the text of the chapter: the part 1 - exp(-0.2 t) after t milliseconds. The numbers are
+# invented. The still picture is figs/O3/o3-05-stopped-flow-machine.py.
+inputs:
+  - key: step
+    label: {en: "The moment, from 1 to 5", vi: "Thời điểm, từ 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: since
+    label: {en: "Time since the stop", vi: "Thời gian kể từ lúc dừng"}
+    unit: "ms"
+    digits: 0
+  - key: age
+    label: {en: "Age of the mixture in the light", vi: "Tuổi của hỗn hợp trong chùm sáng"}
+    unit: "ms"
+    digits: 0
+  - key: pairs
+    label: {en: "Pairs, in percent of the number at the balance", vi: "Số cặp, tính theo phần trăm so với lúc cân bằng"}
+    unit: "%"
+    digits: 0
+say:
+  full:
+    en: "Both syringes are full. A and B have not met."
+    vi: "Cả hai ống tiêm đều đầy. A và B chưa gặp nhau."
+  push:
+    en: "The plate pushes both syringes at once. While the liquid flows, the mixture in the light always has the same age of one millisecond."
+    vi: "Tấm đẩy ép cả hai ống tiêm cùng lúc. Khi chất lỏng còn chảy, hỗn hợp trong chùm sáng luôn có cùng một tuổi là một mili giây."
+  stop:
+    en: "The third syringe hits its stop, and the liquid stands still. The clock starts. What happened in the first millisecond is lost."
+    vi: "Ống tiêm thứ ba chạm chốt chặn, và chất lỏng đứng yên. Đồng hồ bắt đầu chạy. Những gì xảy ra trong mili giây đầu tiên đã mất."
+  watch:
+    en: "Nothing moves, and the mixture in the light grows older. This is the time in which the two models disagree."
+    vi: "Không có gì chuyển động, và hỗn hợp trong chùm sáng già đi. Đây là khoảng thời gian mà hai mô hình cho kết quả khác nhau."
+  late:
+    en: "Nearly all the pairs have formed. From here on both models make product at the same rate."
+    vi: "Gần như mọi cặp đã hình thành. Từ đây cả hai mô hình tạo sản phẩm với cùng tốc độ."
+# By hand: 100 (1 - exp(-0.2)) = 18.1269, 100 (1 - exp(-1.2)) = 69.8806, 100 (1 - exp(-4.2)) = 98.5004.
+checks:
+  - in: {step: 1}
+    out: {since: 0, age: 0, pairs: 0, say: full}
+  - in: {step: 2}
+    out: {since: 0, age: 1, pairs: 18.1269246922, say: push}
+  - in: {step: 3}
+    out: {since: 0, age: 1, pairs: 18.1269246922, say: stop}
+  - in: {step: 4}
+    out: {since: 5, age: 6, pairs: 69.8805788088, say: watch}
+  - in: {step: 5}
+    out: {since: 20, age: 21, pairs: 98.5004423180, say: late}

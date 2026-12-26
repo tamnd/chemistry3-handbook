@@ -1,0 +1,45 @@
+# P6, chapter 12. A bell of work with the spread s in kT. Its mean lies s*s/2 above the free energy, which has the place 0. Ten thousand tries are
+# drawn by chance with fixed numbers; the teal mark is minus the logarithm of the mean of exp(-w) over the chosen number of tries. The same tries
+# are used for each spread. The first number was chosen so that the run shows the usual case, a result that comes down slowly. The still picture is figs/P6/p6-12-fast-or-slow-sliders.py.
+inputs:
+  - key: spread
+    label: {en: "Spread of the work, in kT", vi: "Độ tản mát của công, tính bằng kT"}
+    min: 0.5
+    max: 4
+    step: 0.5
+    start: 2
+  - key: power
+    label: {en: "Tries, as a power of ten", vi: "Số lần thử, theo lũy thừa của mười"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: waste
+    label: {en: "Mean waste, in kT", vi: "Phần hao phí trung bình, tính bằng kT"}
+    digits: 2
+  - key: found
+    label: {en: "Error of the free energy, in kT", vi: "Sai số của năng lượng tự do, tính bằng kT"}
+    digits: 2
+say:
+  near:
+    en: "The mean of the factors has found the free energy within a quarter of kT. Now lift faster: choose a larger spread."
+    vi: "Trung bình các thừa số đã cho năng lượng tự do, lệch không quá một phần tư kT. Bây giờ hãy nâng nhanh hơn: chọn độ tản mát lớn hơn."
+  high:
+    en: "The result is too high. The tries that count most lie far to the left, and too few of them have come yet. Take more tries, or lift more slowly."
+    vi: "Kết quả quá cao. Những lần thử có trọng số lớn nhất nằm xa về bên trái, và chúng còn quá ít. Hãy thử thêm nhiều lần, hoặc nâng chậm hơn."
+  low:
+    en: "The result is too low. One rare try far to the left has pushed the mean of the factors up. More tries put it in its place."
+    vi: "Kết quả quá thấp. Một lần thử hiếm nằm xa bên trái đã đẩy trung bình các thừa số lên. Thử thêm nhiều lần sẽ đưa nó về đúng chỗ."
+# By hand: a spread of 2 kT has the mean waste 2*2/2 = 2 kT.
+checks:
+  - in: {spread: 1, power: 3}
+    out: {waste: 0.5, found: 0.0295220971762, say: near}
+  - in: {spread: 2, power: 2}
+    out: {waste: 2, found: 0.227265389331, say: near}
+  - in: {spread: 3, power: 1}
+    out: {waste: 4.5, found: 2.75112608069, say: high}
+  - in: {spread: 4, power: 4}
+    out: {waste: 8, found: 1.05308714972, say: high}
+  - in: {spread: 0.5, power: 0}
+    out: {waste: 0.125, found: 0.247316564806, say: near}

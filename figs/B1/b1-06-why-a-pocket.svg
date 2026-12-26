@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.54pt" height="197.22pt" viewBox="0 0 365.54 197.22">
 <!-- figure b1-06-why-a-pocket from figs/B1/b1-06-why-a-pocket.py, function f; fig:hbn-why-pocket -->
-<metadata id="m3-figure">{"name": "b1-06-why-a-pocket", "source": "figs/B1/b1-06-why-a-pocket.py", "function": "f", "labels": ["fig:hbn-why-pocket"], "sha256": "d6659addc336059bb3b1cfa46a89cca636a72c2845bf712bc4f07db3b5c6ae25", "kind": "drawing", "alt": "Above, two naked haems stand face to face with an oxygen molecule between their irons. An arrow leads to two haems joined by one oxygen atom, with iron(III) on both sides. Below, two folded chains, each with a haem deep in a pocket and an oxygen molecule on its iron. The chains touch, and the haems stay far apart."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-why-a-pocket", "source": "figs/B1/b1-06-why-a-pocket.py", "function": "f", "labels": ["fig:hbn-why-pocket"], "sha256": "53fff0353085548f2eeb34eda1b7425cbb25d6a7325901c81417fd0bbe50a9d0", "kind": "drawing", "alt": "Above, two naked haems stand face to face with an oxygen molecule between their irons. An arrow leads to two haems joined by one oxygen atom, with iron(III) on both sides. Below, two folded chains, each with a haem deep in a pocket and an oxygen molecule on its iron. The chains touch, and the haems stay far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

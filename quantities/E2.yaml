@@ -1,0 +1,149 @@
+# E2 Environmental Chemistry (quantities/README.md)
+#
+# E2 takes the letters of P1 and P2. The entries here are the signs of docs/plan/volumes/E2.md, Section 1. The text writes days and years, mg/L, L/kg and hPa, and not the units of this file. A share of molecules in the air has no unit, and ppm, ppb and ppt are powers of ten. The column of ozone has no letter: it stands in words with its Dobson units. The constant of Henry has the form of P2, concentration over pressure. The standard deviation s of the blanks has the unit of its signal, so it has no entry. The writer of a chapter adds its own.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: E2
+- symbol: S
+  name: source of a box
+  dim: M T^-1
+  unit: kg/s
+  home: E2
+- symbol: k
+  name: rate constant of a loss
+  dim: T^-1
+  unit: 1/s
+  home: E2
+- symbol: \tau
+  name: residence time
+  dim: T
+  unit: s
+  home: E2
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: E2
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: E2
+- symbol: c
+  name: amount concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: E2
+- symbol: x
+  name: share of molecules in air
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: E2
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: E2
+- symbol: K_\mathrm{aw}
+  name: ratio of air and water
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: K_\mathrm{H}
+  name: constant of Henry
+  dim: M^-1 L^-2 T^2 N
+  unit: mol/(m^3 Pa)
+  home: E2/02-will-it-move-will-it-last
+- symbol: K_\mathrm{ow}
+  name: octanol-water ratio
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: K_\mathrm{oc}
+  name: ratio of organic carbon and water
+  dim: M^-1 L^3
+  unit: m^3/kg
+  home: E2
+- symbol: f_\mathrm{oc}
+  name: share of organic carbon in a soil
+  dim: 1
+  unit: 1
+  home: E2
+- symbol: K_\mathrm{d}
+  name: ratio of soil and water
+  dim: M^-1 L^3
+  unit: m^3/kg
+  home: E2
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: E2
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: E2
+- symbol: H
+  name: scale height
+  dim: L
+  unit: m
+  home: E2
+- symbol: n
+  name: number of molecules in a volume
+  dim: L^-3
+  unit: 1/m^3
+  home: E2
+- symbol: J
+  name: rate constant of a reaction with light
+  dim: T^-1
+  unit: 1/s
+  home: E2
+- symbol: \Delta F
+  name: radiative forcing
+  dim: M T^-3
+  unit: W/m^2
+  home: E2
+- symbol: D
+  name: oxygen deficit
+  dim: M L^-3
+  unit: kg/m^3
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+- symbol: L
+  name: oxygen demand
+  dim: M L^-3
+  unit: kg/m^3
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+- symbol: L_0
+  name: oxygen demand at the pipe
+  dim: M L^-3
+  unit: kg/m^3
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+- symbol: k_\mathrm{d}
+  name: rate constant of the decay
+  dim: T^-1
+  unit: 1/s
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+- symbol: k_\mathrm{r}
+  name: rate constant of the new air
+  dim: T^-1
+  unit: 1/s
+  home: E2/08-oxygen-nutrients-and-dead-rivers
+- symbol: R_\mathrm{f}
+  name: retardation factor
+  dim: 1
+  unit: 1
+  home: E2/12-waste-and-repair
+- symbol: c_\mathrm{L}
+  name: detection limit
+  dim: M L^-3
+  unit: kg/m^3
+  home: E2/13-measuring-a-trace

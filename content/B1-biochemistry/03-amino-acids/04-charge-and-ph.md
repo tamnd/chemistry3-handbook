@@ -29,7 +29,7 @@ Which $\mathrm{p}K_\mathrm{a}$ do you put in? Here is a trap that has caught man
 
 The values for a chain were measured at 25 °C in short chains of alanine with one other group in them [@thurlkill2006], and only arginine is from another table [@wikipediaproteinogenic2026]. The free values are from two tables [@nkuaminoacids2026; @wikipediaproteinogenic2026]. A group in a *folded* protein can be somewhere else again, as you will see at the end of this section.
 
-::: example ex:ami-little-chain (Four groups in one chain)
+::: example ex:ami-little-chain (Five groups in one chain)
 The chain His-Glu-Lys-Ala has an amino end, an acid end and three side chains with a charge. What is its mean charge at pH 7.0?
 
 *Solution.* Take each group with its value for a chain.

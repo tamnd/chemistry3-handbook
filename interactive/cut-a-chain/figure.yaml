@@ -3,7 +3,7 @@
 # The still picture is figs/I1/i1-09-acids-and-chains.py, cut-a-chain.
 inputs:
   - key: step
-    label: {en: "Step of the bill", vi: "Bước của phép tính"}
+    label: {en: "Step of the bill", vi: "Bước của hoá đơn"}
     min: 0
     max: 5
     step: 1
@@ -36,13 +36,13 @@ say:
     vi: "Cầu nối đã mở. Chưa có năng lượng nào thoát ra: phá một liên kết phải tốn năng lượng."
   second:
     en: "The water is open too. This is the highest point of the bill."
-    vi: "Phân tử nước cũng đã mở. Đây là điểm cao nhất của phép tính."
+    vi: "Phân tử nước cũng đã mở. Đây là điểm cao nhất của hoá đơn."
   third:
     en: "The oxygen of the water is bound to phosphorus. The first price comes back."
     vi: "Oxygen của nước đã nối với phosphorus. Ta nhận lại khoản thứ nhất."
   zero:
     en: "The last hydrogen is bound. Same kinds of bonds, same numbers: with one price for each kind the bill is exactly zero."
-    vi: "Hydrogen cuối cùng đã nối. Cùng loại liên kết, cùng số lượng: nếu mỗi loại chỉ có một giá thì tổng đúng bằng không."
+    vi: "Hydrogen cuối cùng đã nối. Cùng loại liên kết, cùng số lượng: nếu mỗi loại chỉ có một giá thì tổng đúng bằng 0."
   acid:
     en: "The measured heat: 22.3 kJ more come back. The new bonds, and the water around the pieces, hold a little better."
     vi: "Nhiệt đo được: nhận lại thêm 22,3 kJ. Các liên kết mới, và nước quanh hai mảnh, giữ chặt hơn một chút."

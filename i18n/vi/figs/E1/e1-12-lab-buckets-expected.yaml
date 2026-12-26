@@ -1,0 +1,6 @@
+"Drops in the jug against the round from 0 to 5. The first run goes down through 20, 10, 5, 2.5 and 1.25. The second goes up through 10, 15, 17.5, 18.8, 19.4 and 19.7 and stays below a dashed line at 20. A thin straight line, a jug that forgets nothing, leaves the graph at 30.": "Số giọt trong bình theo vòng, từ 0 đến 5. Lượt thứ nhất đi xuống qua 20; 10; 5; 2,5 và 1,25. Lượt thứ hai đi lên qua 10; 15; 17,5; 18,8; 19,4 và 19,7 và ở dưới một đường đứt nét ở 20. Một nét thẳng mảnh, cái bình không quên gì cả, đi ra khỏi đồ thị ở 30."
+"a jug that forgets nothing": "cái bình không quên gì cả"
+"second run, below 20": "lượt hai, dưới 20"
+"first run, above 0": "lượt một, trên 0"
+"drops in the jug": "số giọt trong bình"
+"rounds": "số vòng"

@@ -68,9 +68,9 @@ You have met this law in another coat. When a beaker is rinsed, the rest on its 
 $K = 3$, 100 mL of water with 5.00 g of the substance, and 90 mL of solvent. How much stays in the water after one portion of 90 mL, and after three of 30 mL? @fig:dis-three-funnels has both ways.
 
 At once, $KV/W = 3 \times 0.90 = 2.7$:
-$$ \frac{1}{1 + 2.7} = 0.270, \qquad 0.270 \times \qty{5.00}{g} = \qty{1.35}{g}. $$
+$$ \frac{1}{1 + \qty{2.7}{}} = \qty{0.270}{}, \qquad \qty{0.270}{} \times \qty{5.00}{g} = \qty{1.35}{g}. $$
 In three portions, each with $KV/(nW) = 3 \times 0.30 = 0.90$:
-$$ \left( \frac{1}{1 + 0.90} \right)^3 = 0.526^3 = 0.146, \qquad 0.146 \times \qty{5.00}{g} = \qty{0.73}{g}. $$
+$$ \left( \frac{1}{1 + \qty{0.90}{}} \right)^3 = \qty{0.526}{}^3 = \qty{0.146}{}, \qquad \qty{0.146}{} \times \qty{5.00}{g} = \qty{0.73}{g}. $$
 Three small portions leave about half as much behind, 0.73 g and not 1.35 g. The factor between them is 1.85.
 :::
 

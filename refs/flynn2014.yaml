@@ -1,0 +1,14 @@
+key: flynn2014
+type: article
+authors: [Alison B. Flynn]
+title: "How do students work through organic synthesis learning activities?"
+journal: "Chemistry Education Research and Practice"
+volume: 15
+number: 4
+year: 2014
+pages: "747-762"
+doi: 10.1039/c4rp00143e
+open: false
+note: "Interviews with students of a second course in organic chemistry, who thought aloud over synthesis problems. Only the abstract was read."
+uses:
+  O2/07: "One wrong idea."

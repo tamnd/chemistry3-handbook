@@ -1,0 +1,16 @@
+key: jarzynski1997
+type: article
+authors: [C. Jarzynski]
+title: "Nonequilibrium Equality for Free Energy Differences"
+journal: Physical Review Letters
+volume: 78
+number: 14
+pages: 2690-2693
+year: 1997
+doi: 10.1103/physrevlett.78.2690
+url: https://arxiv.org/abs/cond-mat/9610209
+accessed: 2026-12-24
+open: true
+note: We read the version of the author at arXiv, cond-mat/9610209, of October 1996, and not the pages of the journal.
+uses:
+  P6/12: "The equality for work at any speed, its condition that the sample begins at rest with the store, the case of the bell curve, and the warning about rare pulls."

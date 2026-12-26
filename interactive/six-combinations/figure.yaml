@@ -1,0 +1,58 @@
+# F7, chapter 10. The six combinations of the p clouds of benzene. The still picture is figs/F7/f7-10-six-combinations.py.
+# The color shows the sign, and the size follows the number of each atom. The gray lines are the places where the sign of the upper side changes.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Combination, from the lowest level to the highest", vi: "Tổ hợp, từ mức thấp nhất đến mức cao nhất"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 18
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: x
+    label: {en: "x in the energy α + xβ", vi: "x trong năng lượng α + xβ"}
+    digits: 0
+  - key: changes
+    label: {en: "Changes of sign on the way round the ring", vi: "Số lần đổi dấu khi đi một vòng"}
+    digits: 0
+  - key: electrons
+    label: {en: "Electrons in this orbital", vi: "Số electron trong orbital này"}
+    digits: 0
+say:
+  low:
+    en: "All upper halves have the same sign, and no line crosses the ring. This is the lowest level."
+    vi: "Mọi nửa trên có cùng dấu, và không đường nào cắt vòng. Đây là mức thấp nhất."
+  two:
+    en: "One line crosses the ring, so the sign changes twice. Two combinations have this energy."
+    vi: "Một đường cắt vòng, nên dấu đổi hai lần. Có hai tổ hợp mang năng lượng này."
+  four:
+    en: "Two lines cross the ring, so the sign changes four times. Two combinations have this energy, and both are empty."
+    vi: "Hai đường cắt vòng, nên dấu đổi bốn lần. Có hai tổ hợp mang năng lượng này, và cả hai đều trống."
+  top:
+    en: "Three lines cross the ring, and all neighbors have opposite signs. This is the highest level, and it is empty."
+    vi: "Ba đường cắt vòng, và mọi nguyên tử kề nhau đều trái dấu. Đây là mức cao nhất, và nó trống."
+checks:
+  - in: {pattern: 1, turn: 0, tilt: 0}
+    out: {x: 2, changes: 0, electrons: 2, say: low}
+  - in: {pattern: 2, turn: 0, tilt: 0}
+    out: {x: 1, changes: 2, electrons: 2, say: two}
+  - in: {pattern: 3, turn: 0, tilt: 0}
+    out: {x: 1, changes: 2, electrons: 2, say: two}
+  - in: {pattern: 4, turn: 0, tilt: 0}
+    out: {x: -1, changes: 4, electrons: 0, say: four}
+  - in: {pattern: 5, turn: 0, tilt: 0}
+    out: {x: -1, changes: 4, electrons: 0, say: four}
+  - in: {pattern: 6, turn: 0, tilt: 0}
+    out: {x: -2, changes: 6, electrons: 0, say: top}

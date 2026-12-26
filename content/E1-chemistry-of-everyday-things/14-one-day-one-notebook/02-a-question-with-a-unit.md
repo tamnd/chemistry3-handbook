@@ -30,7 +30,7 @@ Going down has a price. The question is smaller now, and it no longer says wheth
 You put a cup on the kitchen scale, under the drops. After 12.5 minutes it has 100 g of water, and that is 100 mL. So the tap loses
 $$ \frac{\qty{100}{mL}}{\qty{12.5}{min}} = \qty{8.0}{mL/min}. $$
 A day has 1440 minutes, so in one day this is
-$$ \qty{8.0}{mL/min} \times \qty{1440}{min} = \qty{11520}{mL}, $$
+$$ \qty{8.0}{mL/min} \times \qty{1440}{min} = \qty{11{,}520}{mL}, $$
 or about 11.5 litres: a full bucket. Now you can talk with the landlord.
 :::
 

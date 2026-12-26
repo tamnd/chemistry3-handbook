@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure a1-08-vitamin-c-gives-two from figs/A1/a1-08-vitamin-c-gives-two.py, function ring; fig:rdx-ring -->
-<metadata id="m3-figure">{"name": "a1-08-vitamin-c-gives-two", "source": "figs/A1/a1-08-vitamin-c-gives-two.py", "function": "ring", "labels": ["fig:rdx-ring"], "sha256": "7523195f991617e62bff64b520f8645452d006e9e3d240185e4306540e664cc7", "kind": "structure", "alt": "Two skeletons with an arrow between them. In vitamin C, two OH groups on the double bond of the ring are marked. In the product both are double-bonded oxygen atoms, and the double bond of the ring is gone. Over the arrow two electrons and two protons leave."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-vitamin-c-gives-two", "source": "figs/A1/a1-08-vitamin-c-gives-two.py", "function": "ring", "labels": ["fig:rdx-ring"], "sha256": "3eb3599a61b06a967136bb43585e6d12d258bb6a6314e1517f401bc5a4ec7cbc", "kind": "structure", "alt": "Two skeletons with an arrow between them. In vitamin C, two OH groups on the double bond of the ring are marked. In the product both are double-bonded oxygen atoms, and the double bond of the ring is gone. Over the arrow two electrons and two protons leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

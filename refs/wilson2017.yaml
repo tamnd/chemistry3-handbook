@@ -11,3 +11,5 @@ doi: 10.1371/journal.pcbi.1005510
 accessed: 2026-12-23
 open: true
 note: "CC BY 4.0. We read the paper."
+uses:
+  F5/13: "The shape of a folder: raw data, results, programs, and a file with the name README."

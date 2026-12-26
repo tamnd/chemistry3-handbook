@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.67pt" viewBox="0 0 378.1 212.67">
 <!-- figure a2-02-mass-is-not-a-count from figs/A2/a2-02-mass-is-not-a-count.py, function rests; fig:mas-not-a-count -->
-<metadata id="m3-figure">{"name": "a2-02-mass-is-not-a-count", "source": "figs/A2/a2-02-mass-is-not-a-count.py", "function": "rests", "labels": ["fig:mas-not-a-count"], "sha256": "8efb35df4118bf10bf10486c8fd9ab410086712c6fa951948bf347cf57fe14b2", "kind": "graph", "sidecar": "e36d11fa5c1f34617646dc3c2dd8052d9ce013150fcf7e86a16e5fe4ce71c201", "alt": "Bars up and down from a zero line for seven isotopes, in thousandths of u. Hydrogen 1 is 7.8 above. Carbon 12 is exactly zero. Nitrogen 14 is 3.1 above. Oxygen 16 is 5.1 below, fluorine 19 is 1.6 below, sulfur 32 is 27.9 below and chlorine 35 is 31.1 below."}</metadata>
+<metadata id="m3-figure">{"name": "a2-02-mass-is-not-a-count", "source": "figs/A2/a2-02-mass-is-not-a-count.py", "function": "rests", "labels": ["fig:mas-not-a-count"], "sha256": "8efb35df4118bf10bf10486c8fd9ab410086712c6fa951948bf347cf57fe14b2", "kind": "graph", "sidecar": "1126f576ff8c776746ffe99d7588365f37d7b6bdf0424fa90bc6567271de7e2d", "alt": "Bars up and down from a zero line for seven isotopes, in thousandths of u. Hydrogen 1 is 7.8 above. Carbon 12 is exactly zero. Nitrogen 14 is 3.1 above. Oxygen 16 is 5.1 below, fluorine 19 is 1.6 below, sulfur 32 is 27.9 below and chlorine 35 is 31.1 below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

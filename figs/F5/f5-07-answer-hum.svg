@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.89pt" height="133.27pt" viewBox="0 0 328.89 133.27">
 <!-- figure f5-07-answer-hum from figs/F5/f5-07-problems.py, function answer; fig:fou-answer-hum -->
-<metadata id="m3-figure">{"name": "f5-07-answer-hum", "source": "figs/F5/f5-07-problems.py", "function": "answer", "labels": ["fig:fou-answer-hum"], "sha256": "58b0f71d7011b0d91be1b3898ac2d963b0b98e28cee8f99cd39740d3fd7df2ea", "kind": "graph", "alt": "The transform of the record against turns per second from 0 to 80. A high hill stands at 0 to 4, and one thin line at 50. Between them the curve is flat."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-answer-hum", "source": "figs/F5/f5-07-problems.py", "function": "answer", "labels": ["fig:fou-answer-hum"], "sha256": "a2ed4d9838d8d8888bae88efdb09dd084bba7556ff72a38ceef9a851c63bc231", "kind": "graph", "alt": "The transform of the record against turns per second from 0 to 80. A high hill stands at 0 to 4, and one thin line at 50. Between them the curve is flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

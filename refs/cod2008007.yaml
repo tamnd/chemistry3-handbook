@@ -1,0 +1,11 @@
+key: cod2008007
+type: web
+title: "Crystallography Open Database, entry 2008007: tripotassium hexacyanidocobaltate(III)"
+publisher: Crystallography Open Database
+year: 1998
+url: https://www.crystallography.net/cod/2008007.html
+accessed: 2026-12-24
+open: true
+note: "P 1 21/c 1, 293 K. From P. Zhou, F. Xue and S. C. F. Au-Yeung, Acta Crystallographica C 54, 1998, doi 10.1107/S0108270198099193."
+uses:
+  I2/08: "Cobalt to carbon 189.6 to 191.0 pm, computed from the record."

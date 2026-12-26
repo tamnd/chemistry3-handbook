@@ -1,0 +1,12 @@
+key: crookes1917
+type: book
+title: "The Wheat Problem, Third Edition"
+authors: [William Crookes]
+publisher: "Longmans, Green and Co., London"
+year: 1917
+url: https://archive.org/details/problemwheat00croorich
+accessed: 2026-12-24
+open: true
+note: "Tables XXI and XXII on page 63 were read in the scan. The second one is taken from a bulletin of the International Institute of Agriculture."
+uses:
+  F6/12: "Exports of Chile saltpetre from 1830 to 1911 and from 1913 to 1916, page 63."

@@ -1,0 +1,13 @@
+key: wakiuchi2026
+type: article
+authors: [A. Wakiuchi, A. Nag, S. Jasial, M. Nakayama, S. Takasuka, S. Asano, R. Hashizume, M. Hatanaka, Y. Ohnishi, T. Matsubara, T. Ando, T. Sugawara, M. Fujii, T. Miyao, H. Ajiro]
+title: "Data-Efficient Mapping of Copolymerization Curves and Reactivity Ratios via Gradient Flow Polymerization, Inline ATR-FTIR, and Lasso Regression"
+journal: "ACS Omega"
+volume: "11"
+pages: "45574-45587"
+year: 2026
+doi: "10.1021/acsomega.6c06915"
+open: true
+note: "Read in part: the tables of masses and of the ratios at three temperatures. CC BY-NC-ND, so only numbers are quoted."
+uses:
+  M1/09: "Ten points of styrene and methyl methacrylate at 90 °C, and the ratios at 70, 80 and 90 °C."

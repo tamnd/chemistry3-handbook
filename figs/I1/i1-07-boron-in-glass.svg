@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure i1-07-boron-in-glass from figs/I1/i1-07-an-empty-place.py, function glass; fig:bor-glass -->
-<metadata id="m3-figure">{"name": "i1-07-boron-in-glass", "source": "figs/I1/i1-07-an-empty-place.py", "function": "glass", "labels": ["fig:bor-glass"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "particles", "alt": "A flat net of atoms joined by red oxygen atoms. Most knots are silicon with four oxygen atoms. Two neighbouring knots are boron with three oxygen atoms and no link between them. One knot is boron with four oxygen atoms and a minus sign, and beside it lies a sodium ion."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-boron-in-glass", "source": "figs/I1/i1-07-an-empty-place.py", "function": "glass", "labels": ["fig:bor-glass"], "sha256": "527a6bc58c2233d7ede6ea479881a4f1595a8bcf35f56812dbe0f34b2a59f84f", "kind": "particles", "alt": "A flat net of atoms joined by red oxygen atoms. Most knots are silicon with four oxygen atoms. Two neighbouring knots are boron with three oxygen atoms and no link between them. One knot is boron with four oxygen atoms and a minus sign, and beside it lies a sodium ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

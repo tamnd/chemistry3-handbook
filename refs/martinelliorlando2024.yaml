@@ -10,3 +10,5 @@ doi: 10.1038/s43246-024-00454-y
 url: https://arxiv.org/abs/2308.15953
 open: true
 note: Steel that takes electrons in wet soil makes the liquid beside it basic and poor in oxygen, and can grow a protecting film of oxide. Read in the arXiv version.
+uses:
+  P7/12: "Steel that takes electrons in wet soil makes the liquid basic, and a film of oxide can grow."

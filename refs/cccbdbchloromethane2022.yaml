@@ -1,0 +1,12 @@
+key: cccbdbchloromethane2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: vibrational levels of chloromethane"
+publisher: National Institute of Standards and Technology
+year: 2022
+doi: 10.18434/T47C7Z
+url: https://cccbdb.nist.gov/exp2x.asp?casno=74873&charge=0
+accessed: 2026-12-24
+open: true
+note: "The six measured vibrations of chloromethane, each with its row and a short name of its motion."
+uses:
+  F7/12: "The three places in the row A1 and the three in the row E."

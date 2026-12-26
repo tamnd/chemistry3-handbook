@@ -1,0 +1,15 @@
+key: puchalski2006
+type: article
+authors: [Mariusz Puchalski, Krzysztof Pachucki]
+title: "Ground-state wave function and energy of the lithium atom"
+journal: Physical Review A
+volume: 73
+pages: "022503"
+year: 2006
+doi: 10.1103/PhysRevA.73.022503
+url: https://arxiv.org/abs/physics/0601213
+accessed: 2026-12-24
+open: true
+note: "We read the version on arXiv. The energy of the lithium atom without relativity and with a nucleus at rest is -7.4780603239041 hartree, computed with 9576 functions and extended to an infinite set."
+uses:
+  Q1/14: "The exact energy of the lithium atom without relativity."

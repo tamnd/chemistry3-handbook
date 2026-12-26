@@ -1,0 +1,11 @@
+key: wikipediacellobiose2026
+type: web
+title: "Cellobiose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Cellobiose"
+accessed: 2026-12-24
+open: true
+note: "Two glucose units with a β-1,4 bond, from cellulose."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."

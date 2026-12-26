@@ -1,0 +1,21 @@
+key: stroh2026
+type: article
+authors:
+  - "Regina Stroh"
+  - "Niklas Gebel"
+  - "Timo Kienzle"
+  - "Valentin Radtke"
+  - "Ingo Krossing"
+title: "Proton Solvation in Water and Selected Organic Solvents: A Critical Assessment of Experimental and Theoretical Approaches to Extend the Solvent-Independent Unified Acidity Scale"
+journal: "ChemPhysChem"
+volume: "27"
+number: "8"
+year: 2026
+pages: "e202500349"
+doi: "10.1002/cphc.202500349"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13110104/
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0. Read as the full text of Europe PMC, the parts on water. The value is for the gas at 1 bar and the solution at 1 mol/L."
+uses:
+  P7/14: "The Gibbs energy of one mole of protons that goes into water, without the skin: -1104.5 kJ/mol with 8 kJ/mol."

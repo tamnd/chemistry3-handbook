@@ -1,0 +1,14 @@
+key: tippmann2017
+type: article
+authors: [Stefan Tippmann, Raphael Ferreira, Verena Siewers, Jens Nielsen, Yun Chen]
+title: "Effects of acetoacetyl-CoA synthase expression on production of farnesene in Saccharomyces cerevisiae"
+journal: "Journal of Industrial Microbiology and Biotechnology"
+volume: 44
+number: 6
+year: 2017
+pages: "911-922"
+doi: 10.1007/s10295-017-1911-6
+open: true
+note: "The energy of the joining step with a malonyl group, -0.9 kcal/mol, taken there from an older source. Licence CC BY 4.0."
+uses:
+  O2/07: "The second number of the figure on the price in Section 7.5."

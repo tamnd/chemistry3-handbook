@@ -1,0 +1,22 @@
+key: forster2026
+type: article
+authors:
+  - "Piers M. Forster"
+  - "Tristram Walsh"
+  - "Chris Smith"
+  - "William F. Lamb"
+  - "Robin Lamboll"
+  - "Christophe Cassou"
+  - "Mathias Hauser"
+  - "Zeke Hausfather"
+  - "and others"
+title: "Indicators of Global Climate Change 2025: annual update of key indicators of the state of the climate system and human influence"
+journal: "Earth System Science Data"
+volume: "18"
+year: 2026
+pages: "3889"
+doi: "10.5194/essd-18-3889-2026"
+open: true
+note: "Free to read, licence CC BY 4.0. Read in parts: the abstract, the parts on the forcing and on the warming, and the tables. The numbers are in data/E2/climate-indicators."
+uses:
+  E2/06: "The forcing of each gas and of haze in 2025, the warming as observed, and the part that people made, all with ranges."

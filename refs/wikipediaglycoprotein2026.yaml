@@ -1,0 +1,11 @@
+key: wikipediaglycoprotein2026
+type: web
+title: "Glycoprotein"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Glycoprotein"
+accessed: 2026-12-24
+open: true
+note: "Read for the share of sugar, from 1 to 70 percent of the mass."
+uses:
+  B1/10: "How much sugar a protein can carry."

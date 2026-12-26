@@ -1,0 +1,59 @@
+# F7, chapter 13. A honeycomb and a copy of it that you slide. The still picture is figs/F7/f7-13-find-the-step.py.
+# The checks: the distance from the end of the slide to the nearest of 121 points of the lattice, computed in Python.
+inputs:
+  - key: far
+    label: {en: "How far you slide, percent of the shortest step", vi: "Trượt bao xa, phần trăm của bước ngắn nhất"}
+    min: 0
+    max: 200
+    step: 1
+    start: 58
+  - key: way
+    label: {en: "Direction, degrees", vi: "Hướng, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 90
+readout:
+  - key: gap
+    label: {en: "From here to the nearest true step, percent", vi: "Từ đây đến bước đúng gần nhất, phần trăm"}
+    digits: 1
+say:
+  start:
+    en: "The blue copy lies on the grey comb. Slide it until it fits again."
+    vi: "Bản sao màu xanh nằm trên tổ ong màu xám. Hãy trượt nó cho đến khi khớp lại."
+  fits:
+    en: "All walls lie on walls. This slide is a step of the lattice."
+    vi: "Mọi vách nằm trên vách. Lần trượt này là một bước của mạng."
+  half:
+    en: "Many corners lie on corners, but in the middle of each grey cell three blue walls meet. This is no step."
+    vi: "Nhiều góc nằm trên góc, nhưng ở giữa mỗi ô xám có ba vách xanh gặp nhau. Đây không phải là một bước."
+  wrong:
+    en: "The copy does not fit. Slide on."
+    vi: "Bản sao không khớp. Hãy trượt tiếp."
+checks:
+  - in: {far: 0, way: 0}
+    out: {gap: 0, say: start}
+  - in: {far: 58, way: 90}
+    out: {gap: 57.602997457602, say: half}
+  - in: {far: 58, way: 30}
+    out: {gap: 57.602997457602, say: half}
+  - in: {far: 100, way: 0}
+    out: {gap: 0, say: fits}
+  - in: {far: 100, way: 60}
+    out: {gap: 0, say: fits}
+  - in: {far: 50, way: 60}
+    out: {gap: 50, say: wrong}
+  - in: {far: 173, way: 30}
+    out: {gap: 0.205080756888, say: fits}
+  - in: {far: 173, way: 90}
+    out: {gap: 0.205080756888, say: fits}
+  - in: {far: 200, way: 60}
+    out: {gap: 0, say: fits}
+  - in: {far: 115, way: 30}
+    out: {gap: 57.501440964187, say: half}
+  - in: {far: 120, way: 45}
+    out: {gap: 34.896707137814, say: wrong}
+  - in: {far: 200, way: 90}
+    out: {gap: 26.794919243112, say: wrong}
+  - in: {far: 80, way: 15}
+    out: {gap: 30.74389011454, say: wrong}

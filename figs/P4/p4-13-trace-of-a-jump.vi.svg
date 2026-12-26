@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p4-13-trace-of-a-jump from figs/P4/p4-13-trace-of-a-jump.py, function trace; fig:jum-trace-of-a-jump -->
-<metadata id="m3-figure">{"name": "p4-13-trace-of-a-jump", "source": "figs/P4/p4-13-trace-of-a-jump.py", "function": "trace", "labels": ["fig:jum-trace-of-a-jump"], "sha256": "86bf9956cc0bf1a335dd69a12d283e2623e6a78dcf1dbff73ecd212055bd8c1d", "kind": "graph", "sidecar": "e442e50a425ec2785038bd903d845549322aea7000555534e57c7aa7c69b192f", "alt": "A noisy signal against time from minus 30 to 130 microseconds. Before zero it stands at the old rest. After zero it runs to the new rest. At 25 microseconds a mark shows that 37 percent of the way are still left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-trace-of-a-jump", "source": "figs/P4/p4-13-trace-of-a-jump.py", "function": "trace", "labels": ["fig:jum-trace-of-a-jump"], "sha256": "86bf9956cc0bf1a335dd69a12d283e2623e6a78dcf1dbff73ecd212055bd8c1d", "kind": "graph", "sidecar": "df3a0d26bc72690e1444b01f5396cdce03af2da18e2f9bd8143fd9863ff7c5f7", "alt": "A noisy signal against time from minus 30 to 130 microseconds. Before zero it stands at the old rest. After zero it runs to the new rest. At 25 microseconds a mark shows that 37 percent of the way are still left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

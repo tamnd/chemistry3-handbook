@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.83pt" height="154.87pt" viewBox="0 0 329.83 154.87">
 <!-- figure i1-11-check-order-acids from figs/I1/i1-11-four-acids.py, function order_acids; fig:hal-check-order-acids -->
-<metadata id="m3-figure">{"name": "i1-11-check-order-acids", "source": "figs/I1/i1-11-four-acids.py", "function": "order_acids", "labels": ["fig:hal-check-order-acids"], "sha256": "19abda109c62a002a42bba1d86ca47f0b56857f14c396cc827b62567e1f6cd27", "kind": "structure", "alt": "Four acids laid flat, with the letters A to D. A: sulfur with four oxygens, two of them with hydrogen. B: arsenic with three oxygens, each with hydrogen. C: chlorine with four oxygens, one of them with hydrogen. D: nitrogen with two oxygens, one of them with hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-check-order-acids", "source": "figs/I1/i1-11-four-acids.py", "function": "order_acids", "labels": ["fig:hal-check-order-acids"], "sha256": "c8d68c6f5025cfe7f116e9b8589ab6df9c13af27466cb3ff044dedc86890892f", "kind": "structure", "alt": "Four acids laid flat, with the letters A to D. A: sulfur with four oxygens, two of them with hydrogen. B: arsenic with three oxygens, each with hydrogen. C: chlorine with four oxygens, one of them with hydrogen. D: nitrogen with two oxygens, one of them with hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

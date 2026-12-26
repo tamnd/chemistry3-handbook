@@ -1,0 +1,6 @@
+"length of one step in minutes": "độ dài của một bước, phút"
+"chance to go in one step": "xác suất mất đi trong một bước"
+"more than 1 is no chance": "trên 1 thì không phải xác suất"
+"quick answer": "câu trả lời nhanh"
+"true chance": "xác suất đúng"
+"The chance to go in one step against the length of the step, up to 20 minutes. A dashed straight line rises from 0 and passes 1 at 14.4 minutes, into a shaded strip that is marked as no chance at all. The true curve bends, has 0.5 at ten minutes and 0.75 at twenty. At ten minutes the straight line has 0.69.": "Xác suất mất đi trong một bước theo độ dài của bước, đến 20 phút. Một đường thẳng nét đứt đi lên từ 0 và vượt quá 1 ở 14,4 phút, vào một dải màu có ghi là không phải xác suất. Đường đúng thì cong, có 0,5 ở mười phút và 0,75 ở hai mươi phút. Ở mười phút, đường thẳng cho 0,69."

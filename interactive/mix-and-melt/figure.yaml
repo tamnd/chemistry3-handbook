@@ -16,7 +16,7 @@ inputs:
     start: 10
 readout:
   - key: t
-    label: {en: "The mix is clear at", vi: "Hỗn hợp trong suốt ở"}
+    label: {en: "The mix is clear at", vi: "Hỗn hợp trong ở"}
     unit: "°C"
     digits: 1
   - key: fall
@@ -35,7 +35,7 @@ say:
     vi: "Giảm ít. Nhiệt kế sai hai độ có thể che mất nó, một ống đặt cạnh thì không."
   between:
     en: "The last crystal goes between the two pure points. The first drop came far below both of them."
-    vi: "Tinh thể cuối tan ở giữa hai điểm nóng chảy tinh khiết. Giọt đầu tiên đã đến ở thấp hơn nhiều so với cả hai."
+    vi: "Tinh thể cuối nóng chảy ở giữa hai điểm nóng chảy tinh khiết. Giọt đầu tiên đã đến ở thấp hơn nhiều so với cả hai."
   far:
     en: "Far below both pure solids. These are two substances."
     vi: "Thấp hơn nhiều so với cả hai chất tinh khiết. Đây là hai chất khác nhau."

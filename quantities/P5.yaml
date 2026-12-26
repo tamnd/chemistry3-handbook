@@ -1,0 +1,179 @@
+# P5 Molecular Spectroscopy (quantities/README.md)
+#
+# P5 takes the wave function from Q1, the characters from F7 and the absorbance from P2. The entries here are the signs that are new in P5 or that have another meaning than in those volumes (docs/plan/volumes/P5.md, Section 1). The pages give a wavenumber in waves for each centimetre, a cross section in square centimetres for each molecule, a bond length in picometres and a dipole in debye. The writer of a chapter adds its own.
+
+- symbol: \tilde\nu
+  name: wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: \tilde G
+  name: energy of a shaking state divided by hc
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: \tilde F
+  name: energy of a turning state divided by hc
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: I
+  name: brightness of a light
+  dim: M T^-3
+  unit: W/m^2
+  home: P5
+- symbol: A
+  name: absorbance
+  dim: 1
+  unit: 1
+  home: P5
+- symbol: A_{ul}
+  name: number of falls of a lifted molecule in one second
+  dim: T^-1
+  unit: 1/s
+  home: P5
+- symbol: \sigma
+  name: cross section of a molecule for light
+  dim: L^2
+  unit: m^2
+  home: P5
+- symbol: \varepsilon
+  name: molar absorption coefficient
+  dim: L^2 N^-1
+  unit: m^2/mol
+  home: P5
+- symbol: k
+  name: Boltzmann constant
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: P5
+- symbol: E
+  name: energy of one molecule
+  dim: M L^2 T^-2
+  unit: J
+  home: P5
+- symbol: \mu
+  name: dipole moment
+  dim: I T L
+  unit: C m
+  home: P5
+- symbol: \tau
+  name: life of a state
+  dim: T
+  unit: s
+  home: P5
+- symbol: m_\mathrm{r}
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: P5
+- symbol: R
+  name: bond length
+  dim: L
+  unit: m
+  home: P5
+- symbol: J
+  name: number of the turning state
+  dim: 1
+  unit: 1
+  home: P5
+- symbol: K
+  name: share of the turn around the axis
+  dim: 1
+  unit: 1
+  home: P5/03-the-spinning-stick
+- symbol: \tilde B
+  name: rotational constant as a wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: \tilde D
+  name: stretching constant of a turning molecule
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: v
+  name: number of the shaking state
+  dim: 1
+  unit: 1
+  home: P5
+- symbol: v_\mathrm{speed}
+  name: speed of a molecule
+  dim: L T^-1
+  unit: m/s
+  home: P5
+- symbol: k
+  name: stiffness of a bond
+  dim: M T^-2
+  unit: N/m
+  home: P5/04-the-shaking-spring
+- symbol: \tilde\omega_\mathrm{e}
+  name: first constant of a real spring
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: \tilde\omega_\mathrm{e}x_\mathrm{e}
+  name: second constant of a real spring
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: D_\mathrm{e}
+  name: depth of a valley from its floor
+  dim: M L^2 T^-2
+  unit: J
+  home: P5
+- symbol: D_0
+  name: depth of a valley from the lowest state
+  dim: M L^2 T^-2
+  unit: J
+  home: P5
+- symbol: \tilde\alpha_\mathrm{e}
+  name: loss of the rotational constant in one step of the shaking
+  dim: L^-1
+  unit: 1/m
+  home: P5
+- symbol: w
+  name: coupling of two states as a wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: P5/06-many-atoms-many-dances
+- symbol: \alpha
+  name: polarizability
+  dim: M^-1 I^2 T^4
+  unit: C^2 m^2/J
+  home: P5/07-the-light-that-comes-back-changed
+- symbol: \bar v
+  name: mean number of steps after a vertical jump
+  dim: 1
+  unit: 1
+  home: P5/08-frozen-nuclei
+- symbol: f
+  name: oscillator strength
+  dim: 1
+  unit: 1
+  home: P5/09-why-are-things-coloured
+- symbol: \Gamma
+  name: full width of a line at half of its height
+  dim: L^-1
+  unit: 1/m
+  home: P5/10-how-wide-is-a-line
+- symbol: E_\mathrm{i}
+  name: ionization energy of one molecule
+  dim: M L^2 T^-2
+  unit: J
+  home: P5/11-knocking-electrons-out
+- symbol: E_\mathrm{kin}
+  name: energy of motion of an electron that leaves
+  dim: M L^2 T^-2
+  unit: J
+  home: P5/11-knocking-electrons-out
+- symbol: \delta
+  name: difference of the two ways in the machine
+  dim: L
+  unit: m
+  home: P5/12-inside-the-instrument
+- symbol: \tau_{\tilde\nu}
+  name: optical depth at one wavenumber
+  dim: 1
+  unit: 1
+  home: P5/13-air-and-stars

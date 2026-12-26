@@ -1,0 +1,13 @@
+key: piccolino2006
+type: article
+authors: [Marco Piccolino]
+title: "Luigi Galvani's path to animal electricity"
+journal: Comptes Rendus Biologies
+volume: 329
+year: 2006
+pages: 303-318
+doi: 10.1016/j.crvi.2006.03.002
+open: true
+note: "An article on the experiments of Galvani and his quarrel with Volta. It was read in the open copy of the journal. The old texts that it quotes were not opened."
+uses:
+  P7/02: "The experiments with frogs from 1786 on, and the quarrel with Volta."

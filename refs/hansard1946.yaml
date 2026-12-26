@@ -1,0 +1,12 @@
+key: hansard1946
+type: web
+authors: [House of Commons]
+title: "Civil Service (Marriage Bar Abolition), 15 October 1946"
+publisher: "Hansard, volume 427"
+year: 1946
+url: "https://api.parliament.uk/historic-hansard/commons/1946/oct/15/civil-service-marriage-bar-abolition"
+accessed: 2026-12-24
+open: true
+note: "Columns 795 and 796."
+uses:
+  F6/14: "The end of a rule for married women in the British civil service."
