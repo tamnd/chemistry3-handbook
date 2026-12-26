@@ -1,0 +1,48 @@
+# P5, chapter 7. The softness of a cloud breathes once in each dance, by the part "part", while the light swings "fast" times. The
+# dipole is the product of both curves, and it is the sum of three waves of steady height. The still picture is
+# figs/P5/p5-07-three-notes-from-one-swing.py.
+inputs:
+  - key: part
+    label: {en: "How much the cloud breathes, %", vi: "Đám mây co giãn bao nhiêu, %"}
+    min: 0
+    max: 80
+    step: 5
+    start: 60
+  - key: fast
+    label: {en: "Swings of the light in one dance", vi: "Số dao động của ánh sáng trong một điệu múa"}
+    min: 4
+    max: 12
+    step: 0.2
+    start: 10.6
+readout:
+  - key: slow
+    label: {en: "Beat of the slower note", vi: "Nhịp của nốt chậm hơn"}
+    unit: ""
+    digits: 1
+  - key: quick
+    label: {en: "Beat of the faster note", vi: "Nhịp của nốt nhanh hơn"}
+    unit: ""
+    digits: 1
+  - key: side
+    label: {en: "Height of each new note (light of the lamp = 100)", vi: "Độ cao của mỗi nốt mới (ánh sáng của đèn = 100)"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "The cloud does not breathe. There is one note, the light of the lamp."
+    vi: "Đám mây không co giãn. Chỉ có một nốt, là ánh sáng của đèn."
+  three:
+    en: "The cloud breathes. Two new notes stand beside the lamp, each one beat of the dance away."
+    vi: "Đám mây co giãn. Hai nốt mới đứng cạnh ánh sáng của đèn, mỗi nốt cách đúng một nhịp của điệu múa."
+# From Python: the heights are found by projecting the product curve on each of the three beats, over ten dances.
+checks:
+  - in: {part: 0, fast: 10.6}
+    out: {slow: 9.6, quick: 11.6, side: 0.0, say: one}
+  - in: {part: 60, fast: 10.6}
+    out: {slow: 9.6, quick: 11.6, side: 30.0, say: three}
+  - in: {part: 80, fast: 4.0}
+    out: {slow: 3.0, quick: 5.0, side: 40.0, say: three}
+  - in: {part: 25, fast: 7.2}
+    out: {slow: 6.2, quick: 8.2, side: 12.5, say: three}
+  - in: {part: 5, fast: 12.0}
+    out: {slow: 11.0, quick: 13.0, side: 2.5, say: three}
