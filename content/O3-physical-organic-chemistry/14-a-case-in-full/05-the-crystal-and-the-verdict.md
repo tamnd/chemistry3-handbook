@@ -60,7 +60,7 @@ What a fair reader could say in four different years. Read it from the top to th
 
 *Could the case have ended earlier?* Think about it before you read on.
 
-The rates could not end it. A thousand more of them would have changed nothing, for each rate looks at a pass. What could end it was a method that looks into the valley. In 1949 there was none. The first ions in very strong acids came in 1962, and a spectrum at $-\qty{159}{\degreeCelsius}$ in 1969. So from 1969 on a fair reader could lean to model B, and from 1982 on he had to give a reason if he did not.
+The rates could not end it. A thousand more of them would have changed nothing, for each rate looks at a pass. What could end it was a method that looks into the valley. In 1949 there was none. The first ions in extremely strong acids came in 1962, and a spectrum at −159 °C in 1969. So from 1969 on a fair reader could lean to model B, and from 1982 on he had to give a reason if he did not.
 
 What was wasted, then? Perhaps the years in which one more factor was measured, and one more. A better question would have been: *which experiment could make me give up my model?* It is the question from the first chapter of this volume.
 
@@ -75,7 +75,7 @@ And what was won? The methods. People learned to keep cations for days, to cool 
 
 *What is left?* One ion with a mirror plane, in which C6 is bonded to C1 and to C2 with one shared pair; it agrees with all results.
 
-*How far does it reach?* It holds for this ion in very strong acids and in a crystal, and computations carry it over to ethanoic acid; it says nothing about another cation.
+*How far does it reach?* It holds for this ion in extremely strong acids and in a crystal, and computations carry it over to ethanoic acid; it says nothing about another cation.
 :::
 
 The fourth sentence is the one that people forget. The 1960s were full of nonclassical ions, and many of them were taken back later [@wikipedianorbornyl2026]. A methyl group on C2 already pulls the bridge to one side. Each cation needs a case of its own.

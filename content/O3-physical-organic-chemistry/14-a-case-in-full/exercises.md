@@ -12,7 +12,7 @@ One star is a first step. Two stars need two ideas, or a picture, or numbers fro
 3. The factor of 350 belongs to 25 °C. What would it be at 100 °C, if the difference of the climbs stayed at 14.5 kJ/mol?
 :::
 
-::: exercise exr:nor-places {level=1 kind=concept}
+::: exercise exr:nor-places {level=1 kind=context}
 Use @fig:nor-exo-endo. One hydrogen atom of norbornane is replaced by a group X.
 
 1. How many different molecules are there with X on C2, if you count mirror images?
@@ -20,7 +20,7 @@ Use @fig:nor-exo-endo. One hydrogen atom of norbornane is replaced by a group X.
 3. A friend puts X on C5, on the side of the handle. Is this a new molecule or one that you have already?
 :::
 
-::: exercise exr:nor-what-is-forbidden {level=1 kind=concept}
+::: exercise exr:nor-what-is-forbidden {level=1 kind=context}
 Which model forbids it: A, B, both or neither?
 
 1. At some low temperature C1 and C2 give two lines.

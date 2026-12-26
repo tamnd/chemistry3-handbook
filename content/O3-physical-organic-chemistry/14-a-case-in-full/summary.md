@@ -13,7 +13,7 @@ The tools of this volume as a tree of questions. At each branch stand the tool, 
 - *Rates see passes.* A factor needs a reference, and the reference brings half of the answer with it. Rate and product of one pair of passes are one witness and not two.
 - *A mean looks like one place* (@law:nor-average-or-one). Cold, a quicker method, a heavy partner or the place of the line can part them.
 - *The largest pass that one line allows:* $RT\ln(\sqrt2\,k_\mathrm{B}T/\pi h\,\Delta\nu)$. At 5 K it is 0.70 kJ/mol for 2,500 Hz.
-- *The verdict:* one ion with a mirror plane, in very strong acid and in a crystal. For another cation the court opens again.
+- *The verdict:* one ion with a mirror plane, in extremely strong acid and in a crystal. For another cation the court opens again.
 
 ## What goes wrong, and what helps
 

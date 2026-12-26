@@ -40,7 +40,7 @@ This chapter needs no substance. All its numbers come from papers and computatio
 | ethanoic acid (acetic acid) | liquid and vapour catch fire (H226); burns the skin and harms the eyes badly (H314) [@pubchem2026] |
 | ethanol | catches fire easily (H225); irritates the eyes badly (H319) [@pubchem2026] |
 | sulfuric acid, the ordinary strong acid | burns the skin and harms the eyes badly (H314) [@pubchem2026] |
-| the very strong acids of Section 4 | far more dangerous than sulfuric acid; we give no names and no lines, for nobody should meet them outside of a laboratory that is made for them |
+| the extremely strong acids of Section 4 | far more dangerous than sulfuric acid; we give no names and no lines, for nobody should meet them outside of a laboratory that is made for them |
 
 ## Credits for the pictures and the data {#sec:nor-credits}
 

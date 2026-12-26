@@ -2,7 +2,7 @@
 title: Seven Carbons and a Factor
 ---
 
-This is a case about a thing that nobody can hold in his hand. The ion exists in the middle of a reaction for a very short time, or it sits in a tube so cold that you would not touch it. What we know of it comes from a clock, a spectrum, a crystal and a computer.
+This is a case about a thing that nobody can hold in his hand. The ion exists in the middle of a reaction for a tiny part of a second, or it sits in a tube so cold that you would not touch it. What we know of it comes from a clock, a spectrum, a crystal and a computer.
 
 ::: figure fig:nor-three-views {fig=o3-14-three-views-norbornyl width=1}
 Three views of the ion: a sample in the cold, seven carbon atoms with one plus sign, and a signal in a spectrum. The drawing in the middle shows only the frame, for the question of its bonds is still open.

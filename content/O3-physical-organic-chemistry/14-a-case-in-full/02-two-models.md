@@ -61,7 +61,7 @@ Two arrows, two claims. Above, ⇌ between two forms: there are two kinds of mol
 
 No. The two drawings of benzene have all atoms at the *same places*, and only the lines differ (@def:arr-resonance-arrow). In model A the atoms *move*: C6 is close to C1 in the one form and close to C2 in the other. Something must climb over a pass, and it takes time. A camera that is quick enough would see two different pictures. With benzene it would see one, however quick it is.
 
-There is a true core. The bridged ion of model B can be *described* with two or three drawings and the arrow ↔, and many books do so. But this is a sentence of model B. In model A the arrow is ⇌.
+There is a true core. The bridged ion of model B can be *described* with two or three drawings and the arrow ↔, and many books do so (@sec:nor-valley). But this is a sentence of model B. In model A the arrow is ⇌.
 
 What helps: ask of each arrow "do the atoms move?" We found no study of learners about this ion.
 :::

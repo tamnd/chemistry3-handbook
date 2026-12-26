@@ -15,7 +15,7 @@ title: Answers and Solutions
 1. Two lines at 10 K rule out B. A small gap with one heavy hydrogen, below 10 ppm, rules out A as a pair like other pairs. One line at −100 °C, a lost hand and a fast *exo* ester rule out neither.
 2. In B. In A the bridge is a pass, and nothing stays on a pass.
 3. No. The arrow ↔ stands between drawings of *one* molecule. He is a friend of model B.
-4. At 25 °C hardly, for $RT$ is 2.5 kJ/mol and the ion runs over the pass all the time. At 5 K very much so: there $RT$ is 0.04 kJ/mol, and the pass is fifty times as high.
+4. At 25 °C hardly, for $RT$ is 2.5 kJ/mol and the ion runs over the pass all the time. At 5 K it is another matter: there $RT$ is 0.04 kJ/mol, and the pass is fifty times as high.
 :::
 
 ::: answer chk:nor-decide
@@ -150,7 +150,7 @@ What would be different in the *ion*, if it had a mirror? Which atom could you m
 There is more than one good answer. One of them: mark C2 with radioactive carbon and measure how much of the mark is on C1 in the product. Then repeat it with partners that catch the ion faster and faster.
 
 - *Model B* forbids more than half of the mark on either of the two atoms, however fast the partner is.
-- *Model A* forbids nothing with a slow partner. With a very fast one it says that C2 keeps more than half. So only the row of partners is a test, and not one single experiment.
+- *Model A* forbids nothing with a slow partner. With a fast one it says that C2 keeps more than half. So only the row of partners is a test, and not one single experiment.
 - *Control:* the ester that is left over must still have the whole mark on C2. Else the mark has moved before the group had left. There is also the slower move of hydrogen, which carries the mark to other places.
 - *The best answer of the losing side*, if half is found every time: "My forms change faster than your fastest partner." If more than half is found: "The mark was caught in a pair of ions before the bridge was ready."
 

@@ -6,7 +6,7 @@ If you want to know the valley, look into the valley. For this the ion must live
 
 ## A sample in the great cold {#sec:nor-cold-tube}
 
-George Olah found the place where such ions stay. In a very strong acid at low temperature there is nothing that would catch them. A very strong acid eats skin and eyes: already ordinary sulfuric acid burns them badly [@pubchem2026], and these acids are far stronger. They belong to a few laboratories with trained people, and the rest of this section needs only their spectra.
+George Olah found the place where such ions stay. In an extremely strong acid at low temperature there is nothing that would catch them. An extremely strong acid eats skin and eyes: already ordinary sulfuric acid burns them badly [@pubchem2026], and these acids are far stronger. They belong to a few laboratories with trained people, and the rest of this section needs only their spectra.
 
 ::: figure fig:nor-tube {fig=o3-14-cold-tube width=1}
 A sample in the great cold, as a sketch. The narrow tube stands in a magnet, and cold gas flows around it. The ions lie in the tube by the billion, and they stay for days.
@@ -22,7 +22,7 @@ A spectrum with carbon-13 has one line for each kind of place. Seven carbon atom
 The lines of the ion at two temperatures, as sticks, read from the spectra printed in Olah's lecture [@olah1994]. The numbers above are carbon atoms. Our readings are good to about 3 ppm, and the heights show only how many carbon atoms share the line.
 :::
 
-At $-\qty{80}{\degreeCelsius}$ there are three lines. At $-\qty{159}{\degreeCelsius}$ there are five, although two of the sticks in @fig:nor-cooling stand for two lines each, which lie almost on each other. On cooling some lines have *split*. You know what this means (@def:exh-coalescence): atoms that changed their places in a hurry now stay where they are.
+At −80 °C there are three lines. At −159 °C there are five, although two of the sticks in @fig:nor-cooling stand for two lines each, which lie almost on each other. On cooling some lines have *split*. You know what this means (@def:exh-coalescence): atoms that changed their places in a hurry now stay where they are.
 
 ::: figure fig:nor-equal {fig=o3-14-which-carbons-look-equal width=1}
 Three moves, and the carbon atoms that they mix. Equal colours and equal letters mean "one line". From the left: the hydrogen jump from C3 to C2 mixes all seven. The jump between C6, C1 and C2 mixes three with three. The last move is the one of the quarrel, and it makes C1 equal to C2 and C3 equal to C7.
@@ -32,11 +32,11 @@ Now cool the ion in your mind, step by step (@fig:nor-equal).
 
 *At room temperature* everything runs. The spectrum of hydrogen is one broad hump.
 
-*At about $-\qty{70}{\degreeCelsius}$* the slowest move is frozen. This is the jump of a hydrogen atom from C3 to its neighbour C2. Three kinds of carbon are left: {1, 2, 6}, {3, 5, 7} and 4. You see three lines.
+*At about −70 °C* the slowest move is frozen. This is the jump of a hydrogen atom from C3 to its neighbour C2. Three kinds of carbon are left: {1, 2, 6}, {3, 5, 7} and 4. You see three lines.
 
-*At $-\qty{159}{\degreeCelsius}$* the next move stands still, a jump of a hydrogen atom between C6, C1 and C2. Now there are five kinds: {1, 2}, {3, 7}, 4, 5 and 6.
+*At −159 °C* the next move stands still, a jump of a hydrogen atom between C6, C1 and C2. Now there are five kinds: {1, 2}, {3, 7}, 4, 5 and 6.
 
-And there it stops. C1 and C2 give *one* line. In model B this must be so, because the mirror makes them equal. In model A there is one more move, the swing of C6 from C1 to C2, and it is too fast even at $-\qty{159}{\degreeCelsius}$.
+And there it stops. C1 and C2 give *one* line. In model B this must be so, because the mirror makes them equal. In model A there is one more move, the swing of C6 from C1 to C2, and it is too fast even at −159 °C.
 
 ::: law law:nor-average-or-one (A mean, or one place) {lean="none: a consequence of the law of melting lines"}
 When two kinds of atoms change their places faster than their lines can follow, the spectrum shows their mean. It is then the same spectrum as that of one kind of atom at the mean place. Only more cold, a quicker method or the *place* of the line can tell the two cases apart.
@@ -84,7 +84,7 @@ What a neat idea! The method is slow, and the exchange is fast, and still the sl
 
 ## Down to five kelvin {#sec:nor-five}
 
-Still, somebody can say: "Then the forms *are* a pair, and only a very fast one." So how high may their pass be? Each degree of cold makes this door smaller.
+Still, somebody can say: "Then the forms *are* a pair, and only a fast one, faster than your cold." So how high may their pass be? Each degree of cold makes this door smaller.
 
 ::: derivation der:nor-cold-limit (The largest pass that a mean allows)
 1. Two lines that lie $\Delta\nu$ apart have melted into one if the exchange is at least as fast as $k_\mathrm{c} = \pi\Delta\nu/\sqrt{2}$ (@law:exh-melting-rate).
@@ -108,7 +108,7 @@ In 1982 Costantino Yannoni, Volker Macho and Philip Myhre took the frozen sample
 *The pass.* With @eq:nor-limit at 5 K:
 $$ \Delta G^\ddagger_\mathrm{max} = 0.0416 \times \ln (1.04 \times 10^{11} / 5550) = 0.0416 \times 16.7 = \qty{0.70}{kJ/mol}. $$
 
-*What is left of model A?* A pass of at most 0.70 kJ/mol. At $-\qty{159}{\degreeCelsius}$ it could still have been 19 kJ/mol. A soft bend of a molecule holds about 1.2 kJ/mol already in its lowest state. So a pass this low cannot keep the ion in one of the two valleys. There is no "left form" and no "right form" any more.
+*What is left of model A?* A pass of at most 0.70 kJ/mol. At −159 °C it could still have been 19 kJ/mol. A soft bend of a molecule holds about 1.2 kJ/mol already in its lowest state. So a pass this low cannot keep the ion in one of the two valleys. There is no "left form" and no "right form" any more.
 :::
 
 ::: figure fig:nor-cool-down {fig=o3-14-cool-it-down width=1 interactive=cool-it-down}

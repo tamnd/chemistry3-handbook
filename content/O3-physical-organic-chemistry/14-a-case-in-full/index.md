@@ -45,7 +45,7 @@ The answers are: about 10; about 220 times; no, each pass carries as much back a
 
 ## Predict
 
-Somebody believes in the upper drawing of @fig:nor-opening: two forms that change into each other very fast. In a spectrum the two carbon atoms that change their roles give one line, and it lies between their two places. Now the sample is cooled, first to −159 °C, and then to 5 K, five degrees above absolute zero.
+Somebody believes in the upper drawing of @fig:nor-opening: two forms that change into each other fast. In a spectrum the two carbon atoms that change their roles give one line, and it lies between their two places. Now the sample is cooled, first to −159 °C, and then to 5 K, five degrees above absolute zero.
 
 *What does the upper drawing say about the line? And what does the lower one say?*
 
