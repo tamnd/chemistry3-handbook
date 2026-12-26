@@ -13,4 +13,5 @@ accessed: 2026-12-25
 open: true
 note: "The abstract was read, and the values of the ten steps were taken from the website for pH 7, pMg 3 and an ionic strength of 0.25 mol/L at 25 °C."
 uses:
+  B2/02: "What a standard value holds fixed: pH, magnesium, salt and temperature."
   B2/05: "A second set of standard values for the ten steps, with their uncertainty."

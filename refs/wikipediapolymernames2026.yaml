@@ -1,0 +1,11 @@
+key: wikipediapolymernames2026
+type: web
+title: "IUPAC polymer nomenclature"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/IUPAC_polymer_nomenclature
+accessed: 2026-12-24
+open: true
+note: "Read for the two kinds of polymer names. The version of 27 January 2026. The recommendations themselves were not opened."
+uses:
+  M1/01: "The name after the monomer and the name after the unit."

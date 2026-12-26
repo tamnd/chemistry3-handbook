@@ -1,0 +1,14 @@
+key: schwarz2025
+type: article
+authors: [W. H. Eugen Schwarz, Gernot Frenking, Sudip Pan]
+title: "Clarification of some bonding concepts: virial theorem, electron pair repulsion, and rotational barriers"
+journal: Journal of Computational Chemistry
+volume: 46
+pages: "e70085"
+year: 2025
+doi: 10.1002/jcc.70085
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11951849/
+open: true
+note: "CC BY 4.0. Table 1 has the parts of the energy of ethane for a stiff turn and for a turn with a new shape, as means of about a dozen computations."
+uses:
+  O3/03: "The parts of the energy of ethane by two paths, and the view that the largest part need not be the cause."

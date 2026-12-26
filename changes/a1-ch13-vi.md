@@ -1,4 +1,0 @@
-- Added: A1 Chapter 13, "The Uncertainty Budget", in Vietnamese, with its 40 figures.
-- Changed: A1 Chapter 13, displayed equations of two sections write their decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the three moving figures of A1 Chapter 13 are the words of the chapter.
-- Fixed: five Vietnamese pictures of A1 Chapters 5, 6, 8, 9 and 10 call the seventh step of an analysis "trả lời", as Chapter 1 does.

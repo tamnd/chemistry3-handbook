@@ -1,0 +1,14 @@
+key: abualhasan2026
+type: article
+authors: [Murad Abualhasan, Mohammad Mousa, Hitaf Izhiman, Malak Alkhatib, Ibaa Aghbar, Mahmood Ahmed]
+title: "A High-Performance Liquid Chromatography Method for Simultaneous Analysis of Naringin, Ascorbic Acid, and Caffeine: Design, Development, and Validation"
+journal: International Journal of Analytical Chemistry
+year: 2026
+pages: "6287324"
+doi: 10.1155/ianc/6287324
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12903793/
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Text file read. The abstract gives 1.38 as the limit of the tails that were found, and the table gives 1.51 for naringin."
+uses:
+  A3/13: "The numbers of a column test before the work: plates, tail and resolution, with their limits."

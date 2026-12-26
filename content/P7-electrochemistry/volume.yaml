@@ -5,7 +5,7 @@ description: >-
 slug: electrochemistry
 level: undergraduate
 year: 3
-budget: 420                      # the number of the catalogue; the plan counts 678 and gets a new number from the built Chapters 3 and 7 (plan, Section 2.3)
+budget: 653                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 568, front and back matter 42, index 1, solutions 42
 prerequisites: [P3, P4]
 math3: []
 phys3: [E1]

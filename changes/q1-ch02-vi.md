@@ -1,3 +1,0 @@
-- Added: Q1 Chapter 2, "Waves in Boxes", in Vietnamese, with its 48 figures.
-- Fixed: the moving figure "thicker-wall" writes 100 000 with a space in Vietnamese.
-- Changed: Q1 Chapter 2, displayed equations write their numbers with `\qty`. The values are the same.

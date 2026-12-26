@@ -1,2 +1,0 @@
-- Fixed: in the Vietnamese P2, the title of one box in Chapter 6 ran out of its box, equation (8.12) was wider than the page, and two numbers in the table of Problem 12.10 broke over two lines.
-- Changed: a few words on the front and back pages of the Vietnamese P2 now agree with the words of the chapters.

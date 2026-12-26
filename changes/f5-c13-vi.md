@@ -1,1 +1,0 @@
-- Added: F5 Chapter 13, "One Command", in Vietnamese, with its figures and the words of a repeatable result in the glossary.

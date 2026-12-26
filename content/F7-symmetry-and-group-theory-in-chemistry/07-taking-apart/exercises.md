@@ -156,7 +156,7 @@ Estimate, before you compute.
 
 (c) The five classes of turns leave 256, 16, 16, 4 and 16 drawings (in the order $E$, $8C_3$, $6C_2'$, $6C_4$, $3C_2$). Find the true number. By how much was the estimate wrong?
 
-(d) Now take ten colors in place of two for the six faces of a cube. Do you expect the quotient to be closer to the truth or further away, in percent? Give a reason.
+(d) Now take ten colours in place of two for the six faces of a cube. Do you expect the quotient to be closer to the truth or further away, in percent? Give a reason.
 :::
 
 ::: exercise exr:apt-group-and-subgroup {level=2 kind=data views=true}
@@ -222,7 +222,7 @@ Each of the six faces of a cube is red or blue, in any number.
 
 (c) Check it with the counts for 0, 1, 2, 3, 4, 5 and 6 red faces, one by one.
 
-(d) Give a formula for $c$ colors. How many cubes are there with three colors?
+(d) Give a formula for $c$ colours. How many cubes are there with three colours?
 :::
 
 ::: exercise exr:apt-three-rows {level=3 kind=derivation}
