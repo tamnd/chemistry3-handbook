@@ -16,7 +16,7 @@ Các đám mây ngoài cùng của ion fluoride. Một đám mây p chĩa dọc 
 
 Ion fluoride có bốn cặp electron ngoài cùng. Một cặp chĩa vào kim loại và tạo liên kết σ. Hai cặp nữa nằm trong hai đám mây p đứng *ngang* liên kết. Mỗi đám mây này có một nửa cộng và một nửa trừ.
 
-Bây giờ hãy đặt một đám mây p như thế bên cạnh $\mathrm{d}_{xy}$. Đám mây tròn trước đây nằm giữa một thuỳ cộng và một thuỳ trừ, và tổng bằng không. Đám mây p đứng ngang thì có nửa cộng nằm cạnh thuỳ cộng, nửa trừ nằm cạnh thuỳ trừ. Cả hai nửa đều thêm vào. Khớp rồi!
+Bây giờ hãy đặt một đám mây p như thế bên cạnh $\mathrm{d}_{xy}$. Đám mây tròn trước đây nằm giữa một thuỳ cộng và một thuỳ trừ, và tổng bằng 0. Đám mây p đứng ngang thì có nửa cộng nằm cạnh thuỳ cộng, nửa trừ nằm cạnh thuỳ trừ. Cả hai nửa đều thêm vào. Khớp rồi!
 
 Vậy là kệ dưới rốt cuộc cũng tìm được bạn ghép. Mỗi orbital trong ba orbital của nó có bốn phối tử tham gia được, và không đám mây nào trong số này khớp với $\mathrm{e_g}$. Liên kết mà các đám mây chạm nhau ở bên sườn như thế là liên kết π, bạn đã biết từ ethene và từ nitơ. Mọi chuyện từ đây xảy ra ở kệ dưới. Chỉ còn một câu hỏi: nó đi lên hay đi xuống?
 
@@ -59,7 +59,7 @@ Hãy để ý xem cái gì làm kệ đi lên hay đi xuống. Không phải b�
 Giờ thì bạn biết cyanide và carbon monoxide có chung điều gì mà chloride không có. Đó không phải là điện tích. Đó là liên kết ba, và cùng với nó là một orbital trống nằm đủ thấp.
 
 ::: figure fig:mlo-three-kinds {fig=i2-08-three-kinds-of-ligands width=1 interactive=three-kinds-of-ligands}
-Ba phối tử trên chromium(III), tính bằng $\unit{cm^-1}$, với các con số lấy từ một bảng [@schaller2022]. Số không là mức d khi chưa có xen phủ nào. Trong hình động, bạn tự đẩy kệ dưới lên và xuống.
+Ba phối tử trên chromium(III), tính bằng $\unit{cm^-1}$, với các con số lấy từ một bảng [@schaller2022]. Số 0 là mức d khi chưa có xen phủ nào. Trong hình động, bạn tự đẩy kệ dưới lên và xuống.
 :::
 
 ## Có thấy được không? {#sec:mlo-lengths}
@@ -113,7 +113,7 @@ $$\Delta_\mathrm{o} = 3e_\sigma - 4e_\pi.$$
 Toàn bộ phép cộng. Mỗi con số cho biết một phối tử trên trục này đẩy orbital này bao nhiêu.
 :::
 
-Hãy nhìn công thức và tìm trong đó ba loại phối tử. Khi $e_\pi$ lớn hơn không, có một phần bị bớt đi. Khi $e_\pi = 0$, chỉ còn phần σ. Khi $e_\pi$ nhỏ hơn không, trừ nhân trừ thành cộng.
+Hãy nhìn công thức và tìm trong đó ba loại phối tử. Khi $e_\pi$ lớn hơn 0, có một phần bị bớt đi. Khi $e_\pi = 0$, chỉ còn phần σ. Khi $e_\pi$ nhỏ hơn 0, trừ nhân trừ thành cộng.
 
 ::: example ex:mlo-e-sigma-of-ammonia (Con số của ammonia)
 *Câu hỏi.* Chromium(III) với sáu ammonia có khe $\qty{21500}{cm^-1}$. $e_\sigma$ lớn bao nhiêu?
@@ -144,7 +144,7 @@ Hãy đọc hình này để tìm cả chỗ yếu của nó. Chúng tôi thấy
 - Trong các halide, phần cho không tăng từ fluoride đến iodide. Nó nhỏ đi, từ 2000 xuống 670. Chúng đứng trong dãy theo thứ tự ấy là vì phần σ, vốn được tính ba lần, giảm nhiều hơn. "Iodide là phối tử cho tốt nhất" là một câu nhiều người học, nhưng bảng này không nói thế.
 - Nước ở đây có 15 250, và đứng dưới fluoride. Trong bảng của chính chúng tôi, nước có 17 400 và đứng trên. Hai bảng, hai thứ tự: những phối tử đứng cạnh nhau trong dãy đổi chỗ cho nhau được.
 - Với bromide, bảng in 12 430. Hai con số của chính nó lại cho 12 340. Có lẽ trong nguồn có hai chữ số đã đổi chỗ, và chúng tôi vẽ theo tổng.
-- Sáu phối tử giống nhau cho *một* con số, là khe. Ta tìm *hai*. Một phương trình không đủ cho hai ẩn. Phức có hai loại phối tử thì có nhiều dải hơn, và nhiều dải hơn thì đi được xa hơn. Bảng còn cần một giả thiết: nó cho phần π của ammonia bằng không. Vậy các con số này dùng được để xếp thứ tự và để biết cỡ lớn. Chúng không phải là hằng số của tự nhiên.
+- Sáu phối tử giống nhau cho *một* con số, là khe. Ta tìm *hai*. Một phương trình không đủ cho hai ẩn. Phức có hai loại phối tử thì có nhiều dải hơn, và nhiều dải hơn thì đi được xa hơn. Bảng còn cần một giả thiết: nó cho phần π của ammonia bằng 0. Vậy các con số này dùng được để xếp thứ tự và để biết cỡ lớn. Chúng không phải là hằng số của tự nhiên.
 
 Carbon monoxide không có hàng nào trong bảng này, vì nó không ngồi trên chromium(III). Với chromium(0), khe là 34 150, và chúng tôi không chia được nó thành hai phần. Việc nó đứng trên cùng khớp với hình ảnh của ta. Đó không phải là bằng chứng cho hình ảnh ấy.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-08-field-saturation-curve from figs/B1/b1-08-field-saturation-curve.py, function draw; fig:mmk-curve -->
-<metadata id="m3-figure">{"name": "b1-08-field-saturation-curve", "source": "figs/B1/b1-08-field-saturation-curve.py", "function": "draw", "labels": ["fig:mmk-curve"], "sha256": "34c7175d8f8b68597b3a3aaef0a8d6226a112f7607e517cd067b961a9395492d", "kind": "graph", "sidecar": "40a3d4de6c862d57e13734f260ff7523b3cbc7cf5d95e7d9501cb467e7d52912", "alt": "A curve that starts steeply at zero and bends to a dashed line at 100 percent. It passes 50 percent at one times K M, 75 percent at three times and 90 percent at nine times K M."}</metadata>
+<metadata id="m3-figure">{"name": "b1-08-field-saturation-curve", "source": "figs/B1/b1-08-field-saturation-curve.py", "function": "draw", "labels": ["fig:mmk-curve"], "sha256": "34c7175d8f8b68597b3a3aaef0a8d6226a112f7607e517cd067b961a9395492d", "kind": "graph", "sidecar": "1ffc702ea2a81ce78d0d7a969bbb1f734529541fba75e55282b95c861a18d124", "alt": "A curve that starts steeply at zero and bends to a dashed line at 100 percent. It passes 50 percent at one times K M, 75 percent at three times and 90 percent at nine times K M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

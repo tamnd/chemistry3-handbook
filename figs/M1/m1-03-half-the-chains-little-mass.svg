@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="198.07pt" viewBox="0 0 369.74 198.07">
 <!-- figure m1-03-half-the-chains-little-mass from figs/M1/m1-03-half-the-chains-little-mass.py, function half; fig:avg-half -->
-<metadata id="m3-figure">{"name": "m1-03-half-the-chains-little-mass", "source": "figs/M1/m1-03-half-the-chains-little-mass.py", "function": "half", "labels": ["fig:avg-half"], "sha256": "38754131a16e9dd0314957b0595337ef43c7be06eb7df9d78924b2d5f0c2524d", "kind": "graph", "alt": "Two hills over the same logarithmic axis of the molar mass. In the left one, counted by mass, the part to the left of the mark at 10,300 grams per mole is small, 15 percent. In the right one, counted by number, the hill has moved to the left, and the same part is 52 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-half-the-chains-little-mass", "source": "figs/M1/m1-03-half-the-chains-little-mass.py", "function": "half", "labels": ["fig:avg-half"], "sha256": "8f3c53eb2cc8c45d9e2085a022b85958858454e8e35e07a30132c00e2c0e1f3a", "kind": "graph", "alt": "Two hills over the same logarithmic axis of the molar mass. In the left one, counted by mass, the part to the left of the mark at 10,300 grams per mole is small, 15 percent. In the right one, counted by number, the hill has moved to the left, and the same part is 52 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

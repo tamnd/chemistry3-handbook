@@ -1,0 +1,47 @@
+# B2, chapter 4, section 2. NADH in human lactate dehydrogenase, to turn. The places are those of data/B2/nadh-in-its-pocket (entry 1I10 of the
+# Protein Data Bank), turned as in the still picture figs/B2/b2-04-pocket.py. The guest resembles pyruvate and does not react.
+uses: space
+inputs:
+  - key: step
+    label: {en: "Show: 1 the whole carrier, 2 the hand-over, 3 what holds the guest", vi: "Hiện: 1 toàn bộ chất mang, 2 chỗ trao tay, 3 cái gì giữ vị khách"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    unit: "°"
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: near
+    label: {en: "Shortest dotted line, in Å", vi: "Đường chấm ngắn nhất, tính bằng Å"}
+    digits: 1
+say:
+  whole:
+    en: "The carrier lies stretched out in a groove. From the nitrogen atom of adenine to the carbon atom that gives, it is almost 18 Å."
+    vi: "Chất mang nằm duỗi dài trong một rãnh. Từ nguyên tử nitrogen của adenine đến nguyên tử carbon trao đi là gần 18 Å."
+  hand:
+    en: "The carbon atom that gives stands 3.3 Å in front of the carbon atom that would take."
+    vi: "Nguyên tử carbon trao đi đứng cách nguyên tử carbon sẽ nhận 3,3 Å."
+  hold:
+    en: "Two arginines and a histidine hold the guest by its oxygen atoms. A turn changes no distance."
+    vi: "Hai arginine và một histidine giữ vị khách ở các nguyên tử oxygen. Xoay hình không làm đổi khoảng cách nào."
+# By hand, from the places with two digits. C4N (8.15, 0.62, -0.31) and N6A (-9.59, 0.62, -0.31) differ only in the first number, by 17.74 Å.
+# C4N to C1 (9.34, 2.86, -2.41) is the root of 1.4161 + 5.0176 + 4.41, and that is 3.293 Å.
+checks:
+  - in: {step: 1, turn: 0, tilt: 0}
+    out: {near: 17.74, say: whole}
+  - in: {step: 2, turn: 90, tilt: -90}
+    out: {near: 3.292977376174941, say: hand}
+  - in: {step: 3, turn: -145, tilt: 40}
+    out: {near: 2.71974263488294, say: hold}

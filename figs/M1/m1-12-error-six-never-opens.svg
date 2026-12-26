@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure m1-12-error-six-never-opens from figs/M1/m1-12-error-six-never-opens.py, function f; fig:rop-error-six -->
-<metadata id="m3-figure">{"name": "m1-12-error-six-never-opens", "source": "figs/M1/m1-12-error-six-never-opens.py", "function": "f", "labels": ["fig:rop-error-six"], "sha256": "998bf9433df7d2faece8520ae4fd216091de2e77b3236a0718104d67f3230eec", "kind": "structure", "alt": "A table with two rings of six. Lactide has two flat ester groups, strain, and a C=O group that the end of a chain attacks; it opens. Cyclohexane has no flat group, nearly no strain and no bond to attack; it does not open."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-error-six-never-opens", "source": "figs/M1/m1-12-error-six-never-opens.py", "function": "f", "labels": ["fig:rop-error-six"], "sha256": "f4b3aae614cbcc3a4afb7d9a76efbf1eb2d38a1752f984e2043c31f16e9bebc7", "kind": "structure", "alt": "A table with two rings of six. Lactide has two flat ester groups, strain, and a C=O group that the end of a chain attacks; it opens. Cyclohexane has no flat group, nearly no strain and no bond to attack; it does not open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-03-break-and-make-again from figs/B2/b2-03-chain.py, function books_of_bonds; fig:adp-break-and-make -->
-<metadata id="m3-figure">{"name": "b2-03-break-and-make-again", "source": "figs/B2/b2-03-chain.py", "function": "books_of_bonds", "labels": ["fig:adp-break-and-make"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "energy-profile", "alt": "Three levels. From ATP and water two arrows go up: break one P-O bond, break one O-H bond. From the top two arrows of about the same length go down: make one P-O bond, make one O-H bond. The end, ADP and phosphate, lies a little lower than the start, by 30.5 kilojoules for one mole."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-break-and-make-again", "source": "figs/B2/b2-03-chain.py", "function": "books_of_bonds", "labels": ["fig:adp-break-and-make"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "energy-profile", "alt": "Three levels. From ATP and water two arrows go up: break one P-O bond, break one O-H bond. From the top two arrows of about the same length go down: make one P-O bond, make one O-H bond. The end, ADP and phosphate, lies a little lower than the start, by 30.5 kilojoules for one mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

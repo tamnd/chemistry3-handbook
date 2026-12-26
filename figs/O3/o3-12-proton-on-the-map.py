@@ -18,6 +18,6 @@ def proton_on_the_map(c):
     c.arrow(a, (b[0], b[1] + 0.1), color=ACID, width=1.6, layer=6)
     c.circle(a, 0.13, fill="ink", color="ink", width=0.8, layer=7)
     c.circle(b, 0.13, fill="white", color=ACID, width=1.6, layer=7)
-    lines(c, 0.25, 4.7, ["the bond C–O", "breaks: 0 to 1"], pos="right")
+    lines(c, 0.25, 4.7, ["the bond C\u2013O", "breaks: 0 to 1"], pos="right")
     lines(c, 10.3, 4.9, ["full: the first pass", "open: the pass with", "a stronger acid"], ACID, pos="right")
     model(c, 13.4, 0.25)

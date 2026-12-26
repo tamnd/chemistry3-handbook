@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-01-summary-seven-numbers from figs/M1/m1-01-summary-seven-numbers.py, function table; fig:btl-summary-seven-numbers -->
-<metadata id="m3-figure">{"name": "m1-01-summary-seven-numbers", "source": "figs/M1/m1-01-summary-seven-numbers.py", "function": "table", "labels": ["fig:btl-summary-seven-numbers"], "sha256": "7d9d1f5c9c394a6e2591a1c887e5cfcf268423665583e6e89efc65e075e22f85", "kind": "map", "alt": "A table with seven rows. 1 PET 1.38. 2 HDPE 0.96. 3 PVC 1.4. 4 LDPE 0.92, with branches. 5 PP 0.90. 6 PS 0.96 to 1.05. 7 other, not told. Each row has the formula of its unit. The colour of a row says in which liquid the plastic floats."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-summary-seven-numbers", "source": "figs/M1/m1-01-summary-seven-numbers.py", "function": "table", "labels": ["fig:btl-summary-seven-numbers"], "sha256": "a738132ba60d8726a984699495a445dce74c19fead15cf3b9db14b01a2f67cbb", "kind": "map", "alt": "A table with seven rows. 1 PET 1.38. 2 HDPE 0.96. 3 PVC 1.4. 4 LDPE 0.92, with branches. 5 PP 0.90. 6 PS 0.96 to 1.05. 7 other, not told. Each row has the formula of its unit. The colour of a row says in which liquid the plastic floats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

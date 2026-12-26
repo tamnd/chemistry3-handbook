@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="208.95pt" viewBox="0 0 365.43 208.95">
 <!-- figure m1-08-dainton-ivin-line from figs/M1/m1-08-dainton-ivin-line.py, function f; fig:cei-line -->
-<metadata id="m3-figure">{"name": "m1-08-dainton-ivin-line", "source": "figs/M1/m1-08-dainton-ivin-line.py", "function": "f", "labels": ["fig:cei-line"], "sha256": "d4006ead94f77263c8e0c241db56b0409651d080e61750f012dd303139be573e", "kind": "graph", "alt": "A straight line that falls from 12.5 at the side axis to minus 15.7 at 3.35 on the lower scale, which is 1000 divided by the temperature. It crosses zero at 1.49, which is 673 kelvin. A small triangle shows the slope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-dainton-ivin-line", "source": "figs/M1/m1-08-dainton-ivin-line.py", "function": "f", "labels": ["fig:cei-line"], "sha256": "bded86d2323d736fcf2749120ea53a4a69f8ef1079df9cc3c581e993989f505b", "kind": "graph", "alt": "A straight line that falls from 12.5 at the side axis to minus 15.7 at 3.35 on the lower scale, which is 1000 divided by the temperature. It crosses zero at 1.49, which is 673 kelvin. A small triangle shows the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="95.12pt" viewBox="0 0 386.72 95.12">
 <!-- figure m1-12-problem-mark-the-bond from figs/M1/m1-12-problem-mark-the-bond.py, function f; fig:rop-problem-bond -->
-<metadata id="m3-figure">{"name": "m1-12-problem-mark-the-bond", "source": "figs/M1/m1-12-problem-mark-the-bond.py", "function": "f", "labels": ["fig:rop-problem-bond"], "sha256": "aa83c61603585f4a5679c457713c2904ccd546ff8e7d6f79bb27a219067df613", "kind": "structure", "alt": "Three rings: caprolactam, a ring of seven atoms with C=O and NH; delta-valerolactone, a ring of six atoms with C=O and O; and norbornene, a ring of six carbon atoms with a bridge and one double bond."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-problem-mark-the-bond", "source": "figs/M1/m1-12-problem-mark-the-bond.py", "function": "f", "labels": ["fig:rop-problem-bond"], "sha256": "50be8785d2e3224118a1dae382f1fc58ac932b2e4a545cca966f5616a649feb1", "kind": "structure", "alt": "Three rings: caprolactam, a ring of seven atoms with C=O and NH; delta-valerolactone, a ring of six atoms with C=O and O; and norbornene, a ring of six carbon atoms with a bridge and one double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

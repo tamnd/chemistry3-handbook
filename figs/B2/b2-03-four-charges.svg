@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-03-four-charges from figs/B2/b2-03-chain.py, function charges; fig:adp-four-charges -->
-<metadata id="m3-figure">{"name": "b2-03-four-charges", "source": "figs/B2/b2-03-chain.py", "function": "charges", "labels": ["fig:adp-four-charges"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "structure", "alt": "The chain of ATP: adenosine, then three phosphorus atoms with an oxygen atom between each two. Each has a double-bonded oxygen above and an oxygen with a minus sign below, and the last one has one more minus sign at its end. A magnesium ion with two plus signs lies below, between oxygen atoms of the last two phosphates."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-four-charges", "source": "figs/B2/b2-03-chain.py", "function": "charges", "labels": ["fig:adp-four-charges"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "structure", "alt": "The chain of ATP: adenosine, then three phosphorus atoms with an oxygen atom between each two. Each has a double-bonded oxygen above and an oxygen with a minus sign below, and the last one has one more minus sign at its end. A magnesium ion with two plus signs lies below, between oxygen atoms of the last two phosphates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

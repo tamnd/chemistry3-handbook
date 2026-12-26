@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="192.07pt" viewBox="0 0 369.74 192.07">
 <!-- figure m1-12-ring-left-against-heat from figs/M1/m1-12-ring-left-against-heat.py, function f; fig:rop-ring-left -->
-<metadata id="m3-figure">{"name": "m1-12-ring-left-against-heat", "source": "figs/M1/m1-12-ring-left-against-heat.py", "function": "f", "labels": ["fig:rop-ring-left"], "sha256": "a74b9eb82ff506e7b3d14430bbba7a14524ae3c66236317524a17a5d9673090b", "kind": "graph", "alt": "The ring that is left, in moles for each litre on a logarithmic scale from 0.01 to 100, against the temperature from minus 150 to 200 degrees Celsius. The line of delta-valerolactone rises and meets 1 mole for each litre at 153 degrees. The line of gamma-butyrolactone lies higher and is flatter and meets it at minus 137 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ring-left-against-heat", "source": "figs/M1/m1-12-ring-left-against-heat.py", "function": "f", "labels": ["fig:rop-ring-left"], "sha256": "5840a04910121c937f5887029afa6984ec0e58e1d66242ef38ddd937c055f665", "kind": "graph", "alt": "The ring that is left, in moles for each litre on a logarithmic scale from 0.01 to 100, against the temperature from minus 150 to 200 degrees Celsius. The line of delta-valerolactone rises and meets 1 mole for each litre at 153 degrees. The line of gamma-butyrolactone lies higher and is flatter and meets it at minus 137 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

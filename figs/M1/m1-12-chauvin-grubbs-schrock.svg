@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure m1-12-chauvin-grubbs-schrock from figs/M1/m1-12-chauvin-grubbs-schrock.py, function f; fig:rop-story -->
-<metadata id="m3-figure">{"name": "m1-12-chauvin-grubbs-schrock", "source": "figs/M1/m1-12-chauvin-grubbs-schrock.py", "function": "f", "labels": ["fig:rop-story"], "sha256": "ea6c33379d253f4c80310cc129df20b6d4340789d972aff6e962e6e9da572bb1", "kind": "graph", "alt": "A line of time from 1970 to 2005. 1970: Yves Chauvin, the square with a metal. 1990: Richard Schrock, a compound of molybdenum. 1992: Robert Grubbs, a compound of ruthenium. 2005: the Nobel prize for all three."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-chauvin-grubbs-schrock", "source": "figs/M1/m1-12-chauvin-grubbs-schrock.py", "function": "f", "labels": ["fig:rop-story"], "sha256": "746ae2ee22c42565b210792aaa2a3ba469925581a95f869eb3e77ee8c8912059", "kind": "graph", "alt": "A line of time from 1970 to 2005. 1970: Yves Chauvin, the square with a metal. 1990: Richard Schrock, a compound of molybdenum. 1992: Robert Grubbs, a compound of ruthenium. 2005: the Nobel prize for all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

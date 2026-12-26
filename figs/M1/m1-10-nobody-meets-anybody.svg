@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure m1-10-nobody-meets-anybody from figs/M1/m1-10-nobody-meets-anybody.py, function nobody; fig:ctl-nobody-meets -->
-<metadata id="m3-figure">{"name": "m1-10-nobody-meets-anybody", "source": "figs/M1/m1-10-nobody-meets-anybody.py", "function": "nobody", "labels": ["fig:ctl-nobody-meets"], "sha256": "168c1b5ae98729e35bcfecf69ccabfd13312dc57adc2d7477205672dca4fea45", "kind": "drawing", "alt": "Left: two chains whose ends have one electron each move towards each other, and below they are one chain. Right: two chains whose ends have a pair and a minus charge push each other away, and below they are still two chains."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-nobody-meets-anybody", "source": "figs/M1/m1-10-nobody-meets-anybody.py", "function": "nobody", "labels": ["fig:ctl-nobody-meets"], "sha256": "8efaa0509acd246cf5ce765d43d41ea7d3bed074caf111cd2b2fbb925560689a", "kind": "drawing", "alt": "Left: two chains whose ends have one electron each move towards each other, and below they are one chain. Right: two chains whose ends have a pair and a minus charge push each other away, and below they are still two chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

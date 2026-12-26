@@ -65,7 +65,7 @@ The heat stays the same in each row. What grows is the price of the lost freedom
 The two sides of growth for the numbers of styrene. The heat that is given off is a flat line. The price of the lost freedom, $T$ times the loss of entropy, climbs. Left of the crossing the chain grows, and right of it the chain opens. Computed from $-70$ kJ/mol and $-104$ J/(mol K).
 :::
 
-So warmth does not have to break a single strong bond to turn the tide. It makes freedom worth more. This is the same thing as with water: ice gives way at 0 °C, and not because heat has broken the water molecules, but because at this temperature the freedom of the liquid outweighs the heat that the crystal holds back (@der:why-turning-temperature in P2, Chapter 4).
+So warmth does not have to break a single strong bond to turn the tide. It makes freedom worth more. This is the same thing as with water: ice gives way at 0 °C, and not because heat has broken the water molecules, but because at this temperature the freedom of the liquid outweighs the heat that the crystal holds back (@der:why-turning-temperature, Chapter 4).
 
 ::: figure fig:cei-check-signs {fig=m1-08-check-sign-of-both width=1}
 For the check question 2. Four kinds of change, by the signs of $\Delta H$ and $\Delta S$. The last column is for you.

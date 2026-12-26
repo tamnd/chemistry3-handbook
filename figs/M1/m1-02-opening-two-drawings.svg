@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m1-02-opening-two-drawings from figs/M1/m1-02-opening-two-drawings.py, function opening; fig:gnt-opening -->
-<metadata id="m3-figure">{"name": "m1-02-opening-two-drawings", "source": "figs/M1/m1-02-opening-two-drawings.py", "function": "opening", "labels": ["fig:gnt-opening"], "sha256": "8e364d1a90b78d13e803535ed9ae994a100920a6a87c4758aa899f020ca38daf", "kind": "drawing", "alt": "Two panels. Left, orange: a round crowd of 61 small rings that lie side by side and are not tied. Right, blue: one chain of 61 units that goes to and fro."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-opening-two-drawings", "source": "figs/M1/m1-02-opening-two-drawings.py", "function": "opening", "labels": ["fig:gnt-opening"], "sha256": "dc7bb6c9da243f9c69fd2c2521466bfd28a635f42dccc9163bb373a84f2e846a", "kind": "drawing", "alt": "Two panels. Left, orange: a round crowd of 61 small rings that lie side by side and are not tied. Right, blue: one chain of 61 units that goes to and fro."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

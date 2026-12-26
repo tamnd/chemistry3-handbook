@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.48pt" height="165.67pt" viewBox="0 0 377.48 165.67">
 <!-- figure m1-03-one-percent-of-dirt from figs/M1/m1-03-one-percent-of-dirt.py, function bars; fig:avg-dirt -->
-<metadata id="m3-figure">{"name": "m1-03-one-percent-of-dirt", "source": "figs/M1/m1-03-one-percent-of-dirt.py", "function": "bars", "labels": ["fig:avg-dirt"], "sha256": "53bdc5e2161a0625db473b921e3b9bd577804070636372ff96b72334ca2b8478", "kind": "graph", "alt": "A table with bars. Clean: number average 18,310, mass average 53,070. With one percent of chains of 1000 grams per mole the number average falls to 15,600 and the mass average stays near 52,500. With one percent of chains of 1,000,000 the number average is 18,500 and the mass average rises to 62,500."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-one-percent-of-dirt", "source": "figs/M1/m1-03-one-percent-of-dirt.py", "function": "bars", "labels": ["fig:avg-dirt"], "sha256": "988c8fc582edef6ea0ad4cbb0ef29cd960b3ec522027e6b667285e1f09ee68ae", "kind": "graph", "alt": "A table with bars. Clean: number average 18,310, mass average 53,070. With one percent of chains of 1000 grams per mole the number average falls to 15,600 and the mass average stays near 52,500. With one percent of chains of 1,000,000 the number average is 18,500 and the mass average rises to 62,500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediadsc2026
+type: web
+title: "Differential scanning calorimetry"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Differential_scanning_calorimetry"
+accessed: 2026-12-26
+open: true
+note: "Two pans at nearly the same temperature, and the difference of the heat that they need. The two ways to build it, and that a less pure compound has a broader melting peak that begins at a lower temperature. CC BY-SA 4.0."
+uses:
+  A3/14: "What the instrument with two pans measures."
