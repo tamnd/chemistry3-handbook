@@ -1,0 +1,14 @@
+key: lee2024
+type: article
+authors: [Woojin Lee, Tyler R. Benton, Arkajyoti Sengupta, K. N. Houk]
+title: "Molecular Dynamics of the Norbornyl Cation in Solution and Its Generation in Winstein-Trifan Solvolysis: The Timing of Sigma Bridging"
+journal: Journal of Organic Chemistry
+volume: 89
+number: 2
+year: 2024
+pages: 1140-1146
+doi: 10.1021/acs.joc.3c02325
+open: false
+note: "We read the abstract only."
+uses:
+  O3/14: "When the bridge forms, on the exo side and on the endo side."
