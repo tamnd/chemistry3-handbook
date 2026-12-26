@@ -1,0 +1,11 @@
+key: epalandfillgas2026
+type: web
+title: "Basic Information about Landfill Gas"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: "https://www.epa.gov/lmop/basic-information-about-landfill-gas"
+accessed: 2026-12-25
+open: true
+note: "Read in full. The year is the year of reading."
+uses:
+  E2/12: "What landfill gas is made of, when it begins, and its share in the methane of the United States."

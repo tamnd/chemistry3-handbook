@@ -1,0 +1,11 @@
+key: equilibratorfaq2026
+type: web
+title: "Frequently Asked Questions"
+publisher: "eQuilibrator, Weizmann Institute of Science"
+year: 2026
+url: "https://equilibrator.weizmann.ac.il/static/classic_rxns/faq.html"
+accessed: 2026-12-25
+open: true
+note: "The page explains which pH, magnesium, salt and temperature the values of the site belong to, and why the value for ATP differs between books."
+uses:
+  B2/02: "What a standard value holds fixed, and the value for ATP with and without magnesium."

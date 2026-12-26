@@ -1,7 +1,7 @@
 ---
 title: Sự cuộn gấp
 source: content/B1-biochemistry/05-folding/index.md
-source_hash: bf88ba06
+source_hash: fbd7d1ad
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,4 +43,4 @@ Học xong chương này, bạn có thể:
 
 ## Dự đoán
 
-Có người lấy một mol protein đã cuộn gấp, khoảng 14 kg, và mở từng chuỗi ra. Việc này tốn bao nhiêu năng lượng Gibbs ở 25 °C? Hãy chọn một: gần 40 kJ, gần 400 kJ hay gần 4000 kJ. Để so sánh: một mol liên kết C-C tốn khoảng 330 kJ. Hãy viết ra lựa chọn của bạn cùng một lí do. Câu trả lời ở @sec:a-small-balance.
+Có người lấy một mol protein đã cuộn gấp, khoảng 14 kg, và mở từng chuỗi ra. Việc này tốn bao nhiêu năng lượng Gibbs ở 25 °C? Hãy chọn một: gần 40 kJ, gần 400 kJ hay gần 4000 kJ. Để so sánh: một mol liên kết C-C tốn khoảng 350 kJ. Hãy viết ra lựa chọn của bạn cùng một lí do. Câu trả lời ở @sec:a-small-balance.

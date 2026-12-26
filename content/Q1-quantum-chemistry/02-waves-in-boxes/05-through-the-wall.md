@@ -26,7 +26,7 @@ The tail in a wall for three heights of the wall above the energy. The dots mark
 
 So a tail of an electron is about one atom long (@fig:box-tail-in-the-wall). That is the scale of chemistry, and it is no accident. It is why an atom feels a neighbour at the distance of a bond and hardly at three times that distance.
 
-There is a square root in $\kappa$. A wall that is four times as high above the energy makes the tail only half as long. And the mass is under the root, too. A proton has 1836 times the mass of an electron, so its tail is 43 times shorter. Yet a proton can go through a thin hill in some reactions (@sec:pas-tunnel in P4).
+There is a square root in $\kappa$. A wall that is four times as high above the energy makes the tail only half as long. And the mass is under the root, too. A proton has 1836 times the mass of an electron, so its tail is 43 times shorter. Yet a proton can go through a thin hill in some reactions (@sec:pas-tunnel).
 
 ## A wall with a far side {#sec:box-far-side}
 

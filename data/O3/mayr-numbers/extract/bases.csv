@@ -1,0 +1,11 @@
+partner,acid,pKa,word,source
+hydroxide,water,14.0,,reich2024
+"2,2,2-trifluoroethoxide","2,2,2-trifluoroethanol",12.37,,iupac2026
+4-methylphenoxide,4-methylphenol,10.27,,iupac2026
+propan-1-amine,propan-1-ammonium ion,10.69,,iupac2026
+propan-2-amine,propan-2-ammonium ion,10.63,uncertain,iupac2026
+2-methylpropan-2-amine,2-methylpropan-2-ammonium ion,10.69,,iupac2026
+ammonia,ammonium ion,9.2,,reich2024
+fluoride,hydrogen fluoride,3.2,,reich2024
+chloride,hydrogen chloride,-7.3,,reich2024
+bromide,hydrogen bromide,-9.8,,reich2024

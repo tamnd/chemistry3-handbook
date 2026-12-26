@@ -77,3 +77,119 @@
   dim: 1
   unit: 1
   home: I1/03-redox-maps-of-an-element
+- symbol: n
+  name: effective quantum number of a shell
+  dim: 1
+  unit: 1
+  home: I1/01-the-table-as-a-map
+- symbol: r
+  name: radius of an atom
+  dim: L
+  unit: m
+  home: I1/01-the-table-as-a-map
+- symbol: \nu
+  name: number of ions in one formula unit
+  dim: 1
+  unit: 1
+  home: I1/02-why-salts-have-their-formulas
+- symbol: m
+  name: number of half cells from the middle to the wall
+  dim: 1
+  unit: 1
+  home: I1/02-why-salts-have-their-formulas
+- symbol: d
+  name: distance in steps of a model
+  dim: 1
+  unit: 1
+  home: I1/02-why-salts-have-their-formulas
+- symbol: N
+  name: number of atoms in a cluster
+  dim: 1
+  unit: 1
+  home: I1/07-boron-and-aluminium
+- symbol: Q
+  name: tetrahedron with some shared corners, by their number
+  dim: 1
+  unit: 1
+  home: I1/08-carbon-to-lead
+- symbol: c
+  name: amount of chlorine in the water
+  dim: N L^-3
+  unit: mol/m^3
+  home: I1/11-the-halogens
+- symbol: c_0
+  name: amount of chlorine that lowers the risk to 1/e
+  dim: N L^-3
+  unit: mol/m^3
+  home: I1/11-the-halogens
+- symbol: r
+  name: distance between the middles of two ions
+  dim: L
+  unit: m
+  home: I1/02-why-salts-have-their-formulas
+- symbol: n
+  name: number of electrons that one atom takes
+  dim: 1
+  unit: 1
+  home: I1/03-redox-maps-of-an-element
+- symbol: d
+  name: length that the water adds to the radius of an ion
+  dim: L
+  unit: m
+  home: I1/06-the-alkaline-earths
+- symbol: N
+  name: number of tetrahedra
+  dim: 1
+  unit: 1
+  home: I1/08-carbon-to-lead
+- symbol: r
+  name: radius of an ion
+  dim: L
+  unit: m
+  home: I1/05-the-alkali-metals
+  chapters: [I1/06-the-alkaline-earths]
+- symbol: r
+  name: ratio of two bond energies
+  dim: 1
+  unit: 1
+  home: I1/09-nitrogen-and-phosphorus
+- symbol: r
+  name: share of the rings among all molecules
+  dim: 1
+  unit: 1
+  home: I1/10-oxygen-and-sulfur
+- symbol: r
+  name: distance between two atoms
+  dim: L
+  unit: m
+  home: I1/12-the-noble-gases
+- symbol: n
+  name: number of years
+  dim: 1
+  unit: 1
+  home: I1/07-boron-and-aluminium
+- symbol: n
+  name: number of units in a chain or a ring
+  dim: 1
+  unit: 1
+  home: I1/09-nitrogen-and-phosphorus
+- symbol: n
+  name: number of rings in a chain
+  dim: 1
+  unit: 1
+  home: I1/10-oxygen-and-sulfur
+- symbol: n
+  name: number of oxygen atoms without hydrogen
+  dim: 1
+  unit: 1
+  home: I1/11-the-halogens
+- symbol: n
+  name: number of fluorine atoms in a molecule
+  dim: 1
+  unit: 1
+  home: I1/12-the-noble-gases
+- symbol: N
+  name: number of atoms in a molecule
+  dim: 1
+  unit: 1
+  home: I1/09-nitrogen-and-phosphorus

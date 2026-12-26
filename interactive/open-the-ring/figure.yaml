@@ -1,0 +1,39 @@
+# M1, chapter 12. One ring of lactide opens at the end of a chain, in the four steps of the numbered list in the section.
+# The atoms and their places are those of the still picture, figs/M1/m1-12-open-the-ring.py.
+inputs:
+  - key: step
+    label: {en: "The step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: ring
+    label: {en: "Atoms in a closed ring", vi: "Số nguyên tử trong vòng kín"}
+    digits: 0
+  - key: partners
+    label: {en: "Atoms bound to the circled carbon atom", vi: "Số nguyên tử liên kết với nguyên tử carbon được khoanh"}
+    digits: 0
+say:
+  s1:
+    en: "The ring is held. The metal M binds the oxygen atom of a C=O group."
+    vi: "Vòng được giữ. Kim loại M gắn với nguyên tử oxygen của một nhóm C=O."
+  s2:
+    en: "The attack. The oxygen atom at the end of the chain (blue) gives a pair to the carbon atom."
+    vi: "Tấn công. Nguyên tử oxygen ở đầu mạch (xanh) đưa một cặp electron cho nguyên tử carbon."
+  s3:
+    en: "The opening. The C=O group forms again, and the bond to the oxygen atom of the ring (brown) breaks."
+    vi: "Mở vòng. Nhóm C=O hình thành trở lại, và liên kết với nguyên tử oxygen của vòng (nâu) đứt."
+  s4:
+    en: "The new end. The oxygen atom from the ring (brown) is now the end of the chain, and M sits on it."
+    vi: "Đầu mạch mới. Nguyên tử oxygen từ vòng (nâu) bây giờ là đầu mạch, và M nằm trên đó."
+# Counted by hand in the three frames of the still picture.
+checks:
+  - in: {step: 1}
+    out: {ring: 6, partners: 3, say: s1}
+  - in: {step: 2}
+    out: {ring: 6, partners: 3, say: s2}
+  - in: {step: 3}
+    out: {ring: 6, partners: 4, say: s3}
+  - in: {step: 4}
+    out: {ring: 0, partners: 3, say: s4}

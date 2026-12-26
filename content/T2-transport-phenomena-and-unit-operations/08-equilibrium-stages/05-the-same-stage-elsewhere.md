@@ -63,11 +63,9 @@ A plant puts such stages in a row, too, and it lets the two liquids go in counte
 
 ## What is a stage, and what is only like one? {#sec:eqs-plates}
 
-::: note {for=everyone}
-**A plate is a length, a stage is a place.** Paper with a colour spot, or a tube with a gas in it, also takes mixtures apart. Chemists say that such a column has "a thousand plates". But if you cut the tube open, you find none. Nothing in it waits until two streams agree.
+*A plate is a length, a stage is a place.* Paper with a colour spot, or a tube with a gas in it, also takes mixtures apart. Chemists say that such a column has "a thousand plates". But if you cut the tube open, you find none. Nothing in it waits until two streams agree.
 
 What the word means there is this. One asks: *how many stages would do the same work?* Then one divides the length of the tube by this number and gets the length of one plate (@fig:eqs-plate-of-a-chromatogram). It is a way of speaking about how much a spot spreads. In the tower of this chapter you can put your hand on a tray and count the trays.
-:::
 
 ::: figure fig:eqs-plate-of-a-chromatogram {fig=t2-08-plate-of-a-chromatogram width=1}
 On the left a tower with trays: each tray is a thing. On the right a tube without any floor: the lines are drawn by the one who computes.

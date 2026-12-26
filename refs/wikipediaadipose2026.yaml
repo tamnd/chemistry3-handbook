@@ -9,3 +9,4 @@ open: true
 note: "Human fat tissue has 61 to 94 percent lipid."
 uses:
   B1/01: "The fat tissue of a problem."
+  B2/08: "The share of fat in fat tissue."
