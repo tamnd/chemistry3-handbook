@@ -1,7 +1,7 @@
 ---
 title: Bảy điện trở
 source: content/P7-electrochemistry/07-how-fast-does-an-electron-cross/06-seven-resistors.md
-source_hash: 04a48188
+source_hash: 990b9e51
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Vì thế năm điện trở có 1000 ôm chứ không phải 100. Với 100 ôm
 1. Tính các dòng điện. Vẽ $U$ theo $I$, như bên trái @fig:btv-lab-two-axes. Đó có phải là một đường thẳng không? Khi dòng điện bằng 0, nó chỉ về đâu, và $U_0$ là bao nhiêu?
 2. Vẽ $U$ theo $\lg I$, như bên phải. Đường này có thẳng không?
 3. Nếu cả hai đều không thẳng, dùng mẹo của @sec:btv-what-spoils. Tạm bỏ nhóm 333 ôm ra, vì nó nằm sát các nhóm bên cạnh. Với mỗi bước trong năm bước còn lại, tính độ dốc $s = -\Delta U/\Delta\lg I$ và trung bình của hai dòng điện. Vẽ $s$ theo dòng điện trung bình này (@fig:btv-lab-read-the-slope).
-4. Đặt một cây thước qua năm điểm. Ở dòng điện 0, nó cho thấy $b$. Mức tăng của nó cho mỗi ampe, chia cho 2,303, là $R_\ell$ (@eq:btv-local-slope).
+4. Đặt một cây thước qua năm điểm. Ở dòng điện 0, nó cho thấy $b$. Mức tăng của nó cho mỗi ampe, chia cho 2,303, là $R_\ell$ @eq:btv-local-slope.
 5. Bây giờ dùng nhóm 333 ôm làm phép thử. Bắt đầu từ số đọc ở 500 ôm và dùng hai con số của bạn để tính xem $U$ ở 333 ôm phải là bao nhiêu. So sánh.
 
 ::: figure fig:btv-lab-two-axes {fig=p7-07-lab-two-axes width=1}

@@ -1,7 +1,7 @@
 ---
 title: Vì sao proton thắng?
 source: content/P7-electrochemistry/01-can-water-carry-a-current/05-why-the-proton-wins.md
-source_hash: 7b45dcd9
+source_hash: 128dd349
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
