@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Prussian_blue
 accessed: 2026-12-23
 open: true
 note: "Read for the InChI, the InChIKey and the CAS number in the table of the page."
+uses:
+  I2/13: "The two kinds of iron and their single electrons."
