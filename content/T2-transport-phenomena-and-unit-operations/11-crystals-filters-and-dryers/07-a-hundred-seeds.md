@@ -12,7 +12,7 @@ A factory cannot look at each crystal. It shakes a sample through a tower of sie
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Number | 2 | 6 | 13 | 20 | 22 | 17 | 11 | 6 | 2 | 1 |
 
-**The rule.** All faces grow at the same speed, on a small crystal and on a large one. So in the same time each crystal gets wider by the *same* piece. This is a model, and sugar and many salts follow it only roughly.
+**The rule.** All faces grow at the same speed, on a small crystal and on a large one. So in the same time each crystal gets wider by the *same* piece. This is a model, and real solids follow it only roughly.
 
 1. Draw the table as bars on squared paper, from 0 to 0.7 mm. Take one square for each two crystals.
 2. Each seed grows by 0.40 mm. Write the new width under each class, and draw the new bars into the same picture.
