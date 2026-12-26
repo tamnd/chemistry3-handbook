@@ -1,0 +1,7 @@
+title: Equilibrium Stages
+budget: 38
+concepts: [equilibrium-stage, vapour-liquid-diagram, relative-volatility, reflux-ratio, operating-line]
+figures: [t2-08-opening-shirt-and-buckets, t2-08-three-views-stage, t2-08-look-here-first, t2-08-stage-in-four-machines, t2-08-in-any-out-agree, t2-08-check-is-it-a-stage, t2-08-two-pressures-add, t2-08-boiling-lens, t2-08-lens-to-diagram, t2-08-fan-of-alpha, t2-08-alpha-of-real-pairs, t2-08-check-read-the-map, t2-08-staircase-of-boiling, t2-08-purer-and-less, t2-08-side-streams-pile-up, t2-08-build-a-cascade, t2-08-leftover-goes-home, t2-08-reflux-first-look, t2-08-balance-round-the-top, t2-08-line-from-a-balance, t2-08-first-three-steps, t2-08-line-moves-with-r, t2-08-history-coffey, t2-08-check-line, t2-08-buckets-against-the-shirt, t2-08-wash-curves, t2-08-two-liquids-a-stage, t2-08-plate-of-a-chromatogram, t2-08-error-first-one-then-other, t2-08-error-more-of-the-same, t2-08-summary-stage, t2-08-problem-lost-label]
+sims: []
+data: [P3/zawidzki-1900]
+sources: [nistbenzene2026, nisttoluene2026, poisoncontrolbattery2026, wikipediacolumnstill2026, young1903, zawidzki1900]

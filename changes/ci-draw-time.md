@@ -1,1 +1,0 @@
-- Changed: CI gives the pictures with an old record 30 minutes to be drawn again, not 5, so a slow computer gives no false fault F003.

@@ -288,7 +288,7 @@
     en: equilibrium stage
   forms:
     en: [equilibrium stages]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/01-leave-in-agreement
   prerequisites: [chemical-equilibrium]
 - id: random-walk
   term:
@@ -296,7 +296,7 @@
     vi: chuyến đi ngẫu nhiên
   forms:
     en: [random walks]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/01-a-walk-with-no-aim
   prerequisites: [diffusion]
 - id: diffusion-coefficient
   term:
@@ -304,7 +304,7 @@
     vi: hệ số khuếch tán
   forms:
     en: [diffusion coefficients]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/02-the-diffusion-clock
   prerequisites: [random-walk, diffusion]
 - id: molar-flux
   term:
@@ -312,19 +312,19 @@
     vi: mật độ dòng mol
   forms:
     en: [molar fluxes]
-  home: T2/01-why-stir
+  home: T2/01-why-stir/03-a-profile-spreads
   prerequisites: [molar-flow]
 - id: ficks-law
   term:
     en: Fick's law
     vi: định luật Fick
-  home: T2/01-why-stir
+  home: T2/01-why-stir/03-a-profile-spreads
   prerequisites: [molar-flux, diffusion-coefficient, amount-concentration]
 - id: advection
   term:
     en: transport by flow
     vi: sự mang đi theo dòng chảy
-  home: T2/01-why-stir
+  home: T2/01-why-stir/05-stirring-folds
   prerequisites: [molar-flux, ficks-law]
 - id: viscosity
   term:
@@ -414,8 +414,6 @@
   term:
     en: equilibrium at the boundary
     vi: cân bằng tại mặt phân cách
-  forms:
-    en: [balance at the boundary]
   home: T2/04-ficks-law
   prerequisites: [henry-law, stagnant-film]
 - id: heat-transfer-coefficient
@@ -451,7 +449,7 @@
 - id: dimensionless-number
   term:
     en: dimensionless number
-    vi: số không thứ nguyên
+    vi: chuẩn số không thứ nguyên
   forms:
     en: [dimensionless numbers, pure number, pure numbers]
   home: T2/05-convection-and-dimensionless-numbers
@@ -552,7 +550,7 @@
     vi: giản đồ hơi-lỏng
   forms:
     en: [vapour-liquid diagrams]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/02-a-map-of-two-phases
   prerequisites: [raoult-law, equilibrium-stage]
 - id: relative-volatility
   term:
@@ -560,7 +558,7 @@
     vi: độ bay hơi tương đối
   forms:
     en: [relative volatilities]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/02-a-map-of-two-phases
   prerequisites: [vapour-liquid-diagram]
 - id: reflux-ratio
   term:
@@ -568,7 +566,7 @@
     vi: tỉ số hồi lưu
   forms:
     en: [reflux ratios]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/04-send-some-back
   prerequisites: [reflux, recycle]
 - id: operating-line
   term:
@@ -576,7 +574,7 @@
     vi: đường làm việc
   forms:
     en: [operating lines]
-  home: T2/08-equilibrium-stages
+  home: T2/08-equilibrium-stages/04-send-some-back
   prerequisites: [mass-balance, reflux-ratio]
 - id: minimum-reflux
   term:

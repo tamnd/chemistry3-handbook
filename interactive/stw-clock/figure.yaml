@@ -1,0 +1,46 @@
+# T2, chapter 1. The clock: time = way^2 / (2 D). D is 5.2e-10 m2/s for sugar in water and 2.5e-5 m2/s for water vapour in air (figs/T2/_t2_numbers.py).
+# The slider `tens` is the power of ten of the way in metres. The still picture is figs/T2/t2-01-clock-slider.py.
+inputs:
+  - key: tens
+    label: {en: "Way, as a power of ten of a metre", vi: "Quãng đường, theo lũy thừa mười của mét"}
+    min: -6
+    max: 0
+    step: 0.1
+    start: -3
+  - key: gas
+    label: {en: "0 = sugar in water, 1 = water vapour in air", vi: "0 = đường trong nước, 1 = hơi nước trong không khí"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: way
+    label: {en: "Way in millimetres", vi: "Quãng đường, tính bằng milimét"}
+    digits: 3
+  - key: time
+    label: {en: "Time in seconds", vi: "Thời gian, tính bằng giây"}
+    digits: 3
+say:
+  blink:
+    en: "Faster than a blink. No spoon is needed here."
+    vi: "Nhanh hơn một cái chớp mắt. Ở đây không cần thìa."
+  wait:
+    en: "Seconds to minutes. You can wait for this."
+    vi: "Từ vài giây đến vài phút. Bạn có thể đợi."
+  long:
+    en: "Hours to days. Stir, if you can."
+    vi: "Từ vài giờ đến vài ngày. Hãy khuấy, nếu được."
+  never:
+    en: "Weeks to years. Something must flow."
+    vi: "Từ vài tuần đến nhiều năm. Phải có dòng chảy."
+checks:
+  - in: {tens: -3, gas: 0}
+    out: {way: 1, time: 961.538461538, say: wait}
+  - in: {tens: -6, gas: 1}
+    out: {way: 0.001, time: 2.0e-8, say: blink}
+  - in: {tens: 0, gas: 0}
+    out: {way: 1000, time: 961538461.538, say: never}
+  - in: {tens: -2, gas: 0}
+    out: {way: 10, time: 96153.8461538, say: long}
+  - in: {tens: -5, gas: 0}
+    out: {way: 0.01, time: 0.0961538461538, say: blink}
