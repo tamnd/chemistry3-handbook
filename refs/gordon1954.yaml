@@ -1,0 +1,15 @@
+key: gordon1954
+type: article
+authors: [J. P. Gordon, H. J. Zeiger, C. H. Townes]
+title: Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH3
+journal: Physical Review
+volume: 95
+number: 1
+year: 1954
+pages: 282-284
+doi: 10.1103/PhysRev.95.282
+accessed: 2026-12-25
+open: false
+note: The letter on the first maser. We saw the title only.
+uses:
+  P5/01: "The first report of the ammonia maser, by its title."

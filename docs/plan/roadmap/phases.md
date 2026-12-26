@@ -63,37 +63,37 @@ Total: 8 volumes, 5,662 pages.
 | 2 | P4 Chemical Kinetics | 751 | 118 | P2, F1 |
 | 3 | O2 Organic Chemistry II | 500 | 104 | O1, P2 |
 | 4 | I1 Main Group Chemistry | 751 | 82 | P2 |
-| 5 | B1 Biochemistry | 500 | 51 | O1, P2 |
+| 5 | B1 Biochemistry | 654 | 51 | O1, P2 |
 | 6 | A2 Structure Determination by Spectroscopy | 440 | 50 | O1 |
 | 7 | F5 Programming and Data for Chemists | 720 | 35 | F1, F3 |
 | 8 | A1 Quantitative Analysis | 734 | 34 | P2, F2, F3 |
-| 9 | T1 Chemical Engineering Principles | 420 | 22 | P2, F1 |
+| 9 | T1 Chemical Engineering Principles | 634 | 22 | P2, F1 |
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 745 | 2 | S20, S21 |
 
-Total: 11 volumes, 6,773 pages.
+Total: 11 volumes, 7,141 pages.
 
 ### Phase 5: year 3
 
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
-| 1 | F7 Symmetry and Group Theory in Chemistry | 380 | 96 | F1, P1 |
-| 2 | Q1 Quantum Chemistry | 500 | 79 | P2, F1 |
+| 1 | F7 Symmetry and Group Theory in Chemistry | 655 | 96 | F1, P1 |
+| 2 | Q1 Quantum Chemistry | 738 | 79 | P2, F1 |
 | 3 | I2 Coordination Chemistry | 440 | 58 | I1, F7 |
 | 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
-| 5 | P7 Electrochemistry | 420 | 42 | P3, P4 |
+| 5 | P7 Electrochemistry | 653 | 42 | P3, P4 |
 | 6 | P6 Statistical Thermodynamics | 420 | 37 | P3, Q1 |
 | 7 | M1 Polymer Chemistry | 440 | 35 | O2, P3, P4 |
 | 8 | P5 Molecular Spectroscopy | 440 | 33 | Q1, F7 |
 | 9 | B2 Metabolism and Bioenergetics | 440 | 23 | B1, P3 |
 | 10 | A3 Instrumental Analysis | 460 | 22 | A1, A2 |
 | 11 | B3 Molecular Biology for Chemists | 420 | 22 | B1 |
-| 12 | T2 Transport Phenomena and Unit Operations | 460 | 15 | T1, P3 |
+| 12 | T2 Transport Phenomena and Unit Operations | 577 | 15 | T1, P3 |
 | 13 | T4 Industrial Chemistry | 440 | 15 | T1, I1, O2 |
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
 | 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 6,500 pages.
+Total: 15 volumes, 7,363 pages.
 
 ### Phase 6: year 4
 

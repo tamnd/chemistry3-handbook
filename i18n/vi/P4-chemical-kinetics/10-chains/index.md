@@ -1,7 +1,7 @@
 ---
 title: Dây chuyền
 source: content/P4-chemical-kinetics/10-chains/index.md
-source_hash: 26cf5040
+source_hash: a3a2c533
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Sau chương này bạn có thể:
 2. Chất X được tạo ra với tốc độ không đổi, và bị dùng hết với tốc độ $k[\mathrm{X}]$. Ở nồng độ nào thì X thôi thay đổi?
 3. Định luật tốc độ của một acid A có bậc một phần hai theo A. Bạn lấy lượng A gấp bốn. Phản ứng nhanh gấp bao nhiêu lần?
 
-Đây là các câu trả lời. Ở câu 1, một nguyên tử chlorine bị dùng hết trong một giai đoạn rồi lại được tạo ra trong giai đoạn sau, nên hai giai đoạn ấy lặp lại (@def:rad-chain-reaction trong O1, Chương 12). Ở câu 2, nó thôi thay đổi khi phần đi bằng phần đến, tức là ở $[\mathrm{X}] = r_\mathrm{made}/k$, với $r_\mathrm{made}$ là tốc độ tạo ra. Đó là một *trạng thái dừng*, và Chương 6 kể chuyện của nó. Ở câu 3, nó nhanh gấp đôi, vì $4^{1/2} = 2$ (@def:fas-order trong P2). Nếu câu 1 là mới với bạn, hãy đọc @sec:rad-wheel trước. Nếu câu 2 khó, hãy nghĩ đến một bồn tắm có vòi đang mở và lỗ thoát đang mở: nước dâng lên cho đến khi chảy ra bằng chảy vào.
+Đây là các câu trả lời. Ở câu 1, một nguyên tử chlorine bị dùng hết trong một giai đoạn rồi lại được tạo ra trong giai đoạn sau, nên hai giai đoạn ấy lặp lại (@def:rad-chain-reaction, Chương 12). Ở câu 2, nó thôi thay đổi khi phần đi bằng phần đến, tức là ở $[\mathrm{X}] = r_\mathrm{made}/k$, với $r_\mathrm{made}$ là tốc độ tạo ra. Đó là một *trạng thái dừng*, và Chương 6 kể chuyện của nó. Ở câu 3, nó nhanh gấp đôi, vì $4^{1/2} = 2$ (@def:fas-order). Nếu câu 1 là mới với bạn, hãy đọc @sec:rad-wheel trước. Nếu câu 2 khó, hãy nghĩ đến một bồn tắm có vòi đang mở và lỗ thoát đang mở: nước dâng lên cho đến khi chảy ra bằng chảy vào.
 
 ## Dự đoán
 

@@ -1,0 +1,5 @@
+"mean": "trung bình"
+"octahedron": "bát diện"
+"square": "hình vuông"
+"energy, in gaps of the octahedron": "năng lượng, tính theo khe của bát diện"
+"Left the two shelves of the octahedron, plus 0.6 and minus 0.4. Right the four levels of a square: x squared minus y squared alone at the top at plus 2.0, xy at plus 1.0, then xz and yz together at minus 0.9, and z squared at minus 1.2. The distance between the two upper ones is the gap of the octahedron.": "Bên trái là hai cái kệ của hình bát diện, cộng 0,6 và âm 0,4. Bên phải là bốn mức của hình vuông: x bình phương trừ y bình phương một mình trên cùng ở cộng 2,0, xy ở cộng 1,0, rồi xz và yz cùng ở âm 0,9, và z bình phương ở âm 1,2. Khoảng cách giữa hai mức trên đúng bằng khe của hình bát diện."

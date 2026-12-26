@@ -1,0 +1,15 @@
+key: saizlopez2004
+type: article
+authors: [A. Saiz-Lopez, R. W. Saunders, D. M. Joseph, S. H. Ashworth, J. M. C. Plane]
+title: "Absolute absorption cross-section and photolysis rate of I2"
+journal: Atmospheric Chemistry and Physics
+volume: 4
+year: 2004
+pages: 1443-1450
+doi: 10.5194/acp-4-1443-2004
+url: https://acp.copernicus.org/articles/4/1443/2004/
+accessed: 2026-12-25
+open: true
+note: "Read for the way of measuring (iodine vapour at 295 K in 760 Torr of air, seen with 4 cm⁻¹), the largest cross section, (4.24 ± 0.50) × 10⁻¹⁸ cm² at 533.0 nm, and the sentence that the spectrum is smooth below about 499 nm. The numbers of the spectrum are from the copy in the atlas of Mainz (kellerrudek2013)."
+uses:
+  P5/08: "The spectrum of iodine vapour, in data/P5/iodine-steps."

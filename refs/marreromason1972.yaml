@@ -1,0 +1,15 @@
+key: marreromason1972
+type: article
+authors: [T. R. Marrero, E. A. Mason]
+title: Gaseous Diffusion Coefficients
+journal: Journal of Physical and Chemical Reference Data
+volume: 1
+number: 1
+year: 1972
+pages: 3-118
+doi: 10.1063/1.3253094
+url: https://srd.nist.gov/jpcrdreprint/1.3253094.pdf
+open: true
+note: Read in part. The recommended rule for air and water vapour, D in cm²/s at 1 atm = 1.87 × 10^-6 T^2.072 from 282 to 450 K, and the text on the limits of error.
+uses:
+  T2/01: "The diffusion coefficient of water vapour in air and how it grows with the temperature."

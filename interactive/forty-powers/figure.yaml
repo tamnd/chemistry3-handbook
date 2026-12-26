@@ -9,7 +9,7 @@ inputs:
     start: 19.3
 readout:
   - key: powers
-    label: {en: "Powers of ten up to methane", vi: "Số bậc lũy thừa của mười đến methane"}
+    label: {en: "Powers of ten up to methane", vi: "Số luỹ thừa của mười đến methane"}
     digits: 1
   - key: energy
     label: {en: "Energy", vi: "Năng lượng"}
@@ -21,7 +21,7 @@ say:
     vi: "Ở đây là các acid C−H nằm giữa hai nhóm C=O. Một base yếu cũng lấy được proton của chúng."
   beside:
     en: "Here are aldehydes and ketones. One C=O beside the carbon atom is enough for more than 35 powers of ten."
-    vi: "Ở đây là aldehyde và ketone. Chỉ một nhóm C=O bên cạnh nguyên tử carbon đã đủ cho hơn 35 bậc lũy thừa của mười."
+    vi: "Ở đây là aldehyde và ketone. Chỉ một nhóm C=O bên cạnh nguyên tử carbon đã đủ cho hơn 35 luỹ thừa của mười."
   ester:
     en: "Here are esters and amides. The pair of O or N already shares with C=O, so there is less room for the new pair."
     vi: "Ở đây là ester và amide. Cặp electron của O hoặc N đã liên hợp với C=O, nên còn ít chỗ hơn cho cặp electron mới."

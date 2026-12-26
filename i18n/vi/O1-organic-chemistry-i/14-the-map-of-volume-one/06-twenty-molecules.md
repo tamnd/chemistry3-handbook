@@ -1,7 +1,7 @@
 ---
 title: Hai mươi phân tử
 source: content/O1-organic-chemistry-i/14-the-map-of-volume-one/06-twenty-molecules.md
-source_hash: 28a184b6
+source_hash: 9b8caf49
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Một trong hai mươi thẻ, với câu trả lời trong ba dải.
 Các sản phẩm được vẽ trong @fig:map-answers-one và @fig:map-answers-two. Bảng ở dưới nói cổng nào quyết định, và chuyện ấy nằm ở đâu trong tập này.
 
 ::: figure fig:map-answers-one {fig=o1-14-answer-pictures-one-to-ten width=1}
-Sản phẩm của các thẻ 1 đến 10. Cả hai tay đến với phần bằng nhau ở thẻ 1 cho chloride thứ nhất, ở thẻ 8, ở thẻ 9 từ (*Z*), và ở thẻ 10.
+Sản phẩm của các thẻ 1 đến 10. Cả hai tay đến với phần bằng nhau ở thẻ 1 cho bromide thứ nhất, ở thẻ 8, ở thẻ 9 từ (*Z*), và ở thẻ 10.
 :::
 
 ::: figure fig:map-answers-two {fig=o1-14-answer-pictures-eleven-to-twenty width=1}
@@ -68,7 +68,7 @@ Sản phẩm của các thẻ 11 đến 20. Hai sản phẩm có tay, 3-bromobut
 
 | Thẻ | Cái gì đi ra, và vì sao | Cổng | Chương |
 | ---- | ------------------------------------------------ | ------------ | ------ |
-| 1 | Hai chloride. Proton đi đến đầu mạch và để lại một cation bên cạnh một nguyên tử carbon có nhánh. Một nguyên tử hydrogen dời sang cùng với cặp của nó, và dấu cộng có chỗ tốt hơn. Một số cation bị bắt trước khi chuyện ấy xảy ra, một số bị bắt sau đó. | điện tích | 10 |
+| 1 | Hai bromide, và chất có nguyên tử hydrogen đã dời chỗ là sản phẩm chính. Proton đi đến đầu mạch và để lại một cation bên cạnh một nguyên tử carbon có nhánh. Nguyên tử hydrogen ở đó dời sang cùng với cặp của nó, và dấu cộng có chỗ tốt hơn. Ít cation bị bắt trước khi chuyện ấy xảy ra [@soderberg2022rearrangement]. | điện tích | 10 |
 | 2 | Sulfide (*S*). Lưu huỳnh có một cặp giàu và là một base yếu, nên nó đi đến carbon. Nó đến từ phía sau, và tâm bị lật. | hình dạng | 8 |
 | 3 | Phần lớn là 2-methylpropan-2-ol, có thêm một ít 2-methylpropene. Phía sau nguyên tử carbon bị đóng, nên bromide rời đi trước. Cation bị nước bắt hoặc mất một proton. | điện tích | 8, 9 |
 | 4 | Hai alkene. Alkene bên trong có khoảng 70%, vì đèo của nó thấp hơn. Ether thì hầu như không có. | ngọn đồi | 9 |

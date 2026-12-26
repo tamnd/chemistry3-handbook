@@ -1,7 +1,7 @@
 ---
 title: Câu đố
 source: content/P4-chemical-kinetics/09-a-molecule-alone/01-the-puzzle.md
-source_hash: 0bb4332d
+source_hash: edfb82b5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một giai đoạn duy nhất của một phân tử: đó là việc đơn gi�
 Trong một **phản ứng đơn phân tử**, một phân tử tự nó biến đổi, qua con đèo của riêng nó. Nó vỡ ra, hoặc các nguyên tử của nó sắp xếp lại. Không phân tử nào khác thuộc về cái đi qua đèo.
 :::
 
-Từ này nói về một *sự việc*, còn "bậc một" nói về một *phép đo* (@def:fas-order ở P2). Hai thứ thường đi cùng nhau, và chương này hỏi khi nào chúng không đi cùng nhau.
+Từ này nói về một *sự việc*, còn "bậc một" nói về một *phép đo* (@def:fas-order). Hai thứ thường đi cùng nhau, và chương này hỏi khi nào chúng không đi cùng nhau.
 
 ## Bậc một nói điều gì {#sec:alo-order-one}
 
@@ -35,7 +35,7 @@ Các hằng số của năm 1921 theo áp suất ban đầu, mỗi hằng số �
 
 (Bạn đã biết từ Chương 6 rằng đằng sau sự phân huỷ này có ba giai đoạn. Năm 1921 không ai biết điều đó, và mọi người coi nó là một giai đoạn duy nhất. Ta hãy cùng nghĩ như họ một lúc. Với giai đoạn đầu tiên, sự mở ra, câu đố vẫn như thế, và @sec:alo-why-so-late trở lại với sự khác nhau này.)
 
-Bậc một cho bạn biết mỗi phân tử dùng thời gian của mình thế nào. Trong mỗi giây, mỗi phân tử có cùng một khả năng nhỏ để ra đi, và nó đã đợi bao lâu cũng không quan trọng. Thời gian đợi trung bình là $1/k$ (@eq:req-mean-time ở F1). Ở 25 °C, đó là 8 giờ.
+Bậc một cho bạn biết mỗi phân tử dùng thời gian của mình thế nào. Trong mỗi giây, mỗi phân tử có cùng một khả năng nhỏ để ra đi, và nó đã đợi bao lâu cũng không quan trọng. Thời gian đợi trung bình là $1/k$ (@eq:req-mean-time). Ở 25 °C, đó là 8 giờ.
 
 ## Một hạt nhân và một phân tử {#sec:alo-nucleus-molecule}
 

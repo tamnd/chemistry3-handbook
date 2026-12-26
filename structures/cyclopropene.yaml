@@ -1,0 +1,21 @@
+id: cyclopropene
+name: cyclopropene
+formula: C3H4
+charge: 0
+smiles: "C1=CC1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.577, 0]
+    - [-0.289, 0.5]
+    - [-0.289, -0.5]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-0.425, 0.651, 0]
+    - [-0.425, -0.651, 0]
+    - [0.849, 0, 0]
+    - [-0.967, 1.563, 0]
+    - [-0.967, -1.563, 0]
+    - [1.405, 0, -0.925]
+    - [1.405, 0, 0.925]
