@@ -1,0 +1,54 @@
+# B2, chapter 8. A chain of 18 carbon atoms with one cis double bond that begins at carbon atom p. After r rounds it begins at p - 2r. Odd p: it comes to C3, one enzyme
+# moves it, act 1 is left out, 1.5 ATP less than the straight chain (7 x 18 - 6 = 120). Even p: it comes to C4, and a helper enzyme spends one NADPH, 2.5 ATP less.
+# The still picture is figs/B2/b2-08-harvest.py (b2-08-bent-chain).
+inputs:
+  - key: p
+    label: {en: "The double bond begins at carbon atom", vi: "Liên kết đôi bắt đầu ở nguyên tử carbon"}
+    min: 3
+    max: 15
+    step: 1
+    start: 9
+  - key: r
+    label: {en: "Rounds done", vi: "Số vòng đã làm"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: c
+    label: {en: "Carbon atoms still in the chain", vi: "Nguyên tử carbon còn trong mạch"}
+    digits: 0
+  - key: d
+    label: {en: "ATP, compared with the straight chain", vi: "ATP, so với mạch thẳng"}
+    digits: 1
+  - key: w
+    label: {en: "ATP from the whole chain", vi: "ATP từ cả mạch"}
+    digits: 1
+say:
+  way:
+    en: "The double bond is not in the way yet. Each round brings it two carbon atoms nearer to the handle."
+    vi: "Liên kết đôi chưa gây cản trở. Mỗi vòng đưa nó đến gần tay cầm thêm hai nguyên tử carbon."
+  odd:
+    en: "It stands at C3. One enzyme moves it to C2, and act 1 is left out. One square tray less, 1.5 ATP."
+    vi: "Nó đang ở C3. Một enzyme dời nó đến C2, và bước 1 được bỏ qua. Ít đi một khay vuông, tức 1,5 ATP."
+  even:
+    en: "It stands at C4. Act 1 works, but then a second enzyme must spend two electrons of NADPH: 2.5 ATP."
+    vi: "Nó đang ở C4. Bước 1 vẫn chạy, nhưng sau đó một enzyme thứ hai phải tiêu hai electron của NADPH: 2,5 ATP."
+  gone:
+    en: "The double bond is gone. The rest of the chain is a straight one."
+    vi: "Liên kết đôi đã hết. Phần còn lại của mạch là mạch thẳng."
+checks:
+  - in: {p: 9, r: 0}
+    out: {c: 18.0, d: -1.5, w: 118.5, say: way}
+  - in: {p: 9, r: 3}
+    out: {c: 12.0, d: -1.5, w: 118.5, say: odd}
+  - in: {p: 9, r: 4}
+    out: {c: 10.0, d: -1.5, w: 118.5, say: gone}
+  - in: {p: 12, r: 4}
+    out: {c: 10.0, d: -2.5, w: 117.5, say: even}
+  - in: {p: 3, r: 0}
+    out: {c: 18.0, d: -1.5, w: 118.5, say: odd}
+  - in: {p: 15, r: 8}
+    out: {c: 2.0, d: -1.5, w: 118.5, say: gone}
+  - in: {p: 14, r: 2}
+    out: {c: 14.0, d: -2.5, w: 117.5, say: way}

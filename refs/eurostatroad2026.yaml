@@ -1,0 +1,11 @@
+key: eurostatroad2026
+type: dataset
+title: "Persons killed in road accidents by age, sex and category of persons involved (tran_sf_roadus)"
+publisher: "Eurostat"
+year: 2026
+url: "https://ec.europa.eu/eurostat/databrowser/view/tran_sf_roadus/default/table"
+accessed: 2026-12-25
+open: true
+note: "The sum of the 27 states was read through the interface of the database, version of 5 November 2026."
+uses:
+  E2/14: "The people killed on the roads of the European Union in 2022."

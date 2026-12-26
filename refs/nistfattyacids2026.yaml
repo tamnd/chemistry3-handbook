@@ -1,0 +1,11 @@
+key: nistfattyacids2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: seven straight fatty acids with 8 to 20 carbon atoms"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C124072&Mask=2
+accessed: 2026-12-26
+open: true
+note: "The heats of burning of the liquid acids by Adriaanse, Dekker and Coops, 1965, on seven pages (C124072, C334485, C143077, C544638, C57103, C57114, C506309). The paper itself was not opened."
+uses:
+  B2/08: "The seven heats of burning of the data lab, and a second value for hexadecanoic acid."

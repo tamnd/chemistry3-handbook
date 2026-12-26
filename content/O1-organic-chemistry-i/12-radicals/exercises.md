@@ -65,19 +65,17 @@ The four halogens could all turn the same wheel with methane, whose C−H bond c
 :::
 
 ::: exercise exr:rad-shares-to-rates {level=2 kind=data}
-One book gives these shares for 2-methylbutane, $\ce{(CH3)2CH-CH2-CH3}$, with one chlorine atom [@openstaxhalogenation2024].
+A teacher at Yale gives his students these shares with chlorine as homework [@mcbride2011]. With them they must foretell the products of 2-methylbutane, $\ce{(CH3)2CH-CH2-CH3}$. It has nine primary hydrogens, two secondary ones and one tertiary one.
 
-| Product | Hydrogens of this place | Share in % |
-| --- | ---: | ---: |
-| 1-chloro-2-methylbutane | 6 | 29 |
-| 1-chloro-3-methylbutane | 3 | 14 |
-| 2-chloro-3-methylbutane | 2 | 33 |
-| 2-chloro-2-methylbutane | 1 | 24 |
+| Alkane | Primary H | Inner H | Primary share in % | Inner share in % |
+| --- | ---: | ---: | ---: | ---: |
+| propane | 6 | 2 | 43 | 57 |
+| 2-methylpropane | 9 | 1 | 64 | 36 |
 
-1. Compute the share for one hydrogen of each place.
-2. The first two places are both primary. Do they agree? Take them together.
-3. Find the rates for a secondary and for a tertiary hydrogen, with a primary one as 1.
-4. Your rates come out nearly as whole or half numbers. What does this tell you about the origin of the four shares?
+1. Find the rates for a secondary and for a tertiary hydrogen, with a primary one as 1.
+2. Compute the share of 2-chloro-2-methylbutane.
+3. What would this share be if every hydrogen went equally easily? A textbook says that at 300 °C the tertiary chloride has about three times this share [@robertscaserio1977]. Does your number agree?
+4. The same book says that the three rates come nearer to 1, 1 and 1 when the gas is hotter still. What shares would the primary, the secondary and the tertiary chlorides have in the end? What does this tell you about a table of rates?
 :::
 
 ::: exercise exr:rad-brown-glass {level=2 kind=context}

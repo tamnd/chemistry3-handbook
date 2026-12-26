@@ -6,7 +6,7 @@ from chb.figlib import WIDE, figure
 
 
 @figure("f7-10-check-ring-of-five", size=(WIDE, 1.6), kind="drawing",
-        alt="Left a hexagon. Its places have the numbers 1, minus 1, 0, 1, minus 1, 0. Right a ring of five with the signs plus, minus, plus, minus, plus. At one side of this ring two plus signs are neighbors.")
+        alt="Left a hexagon. Its places have the numbers 1, minus 1, 0, 1, minus 1, 0. Right a ring of five with the signs plus, minus, plus, minus, plus. At one side of this ring two plus signs are neighbours.")
 def rings(c):
     page(c, WIDE, 1.6)
     beads(c, (2.9, 2.0), 1.25, (1, -1, 0, 1, -1, 0), big=0.42, top=1, start=60)

@@ -1,0 +1,13 @@
+key: carroll2024
+type: article
+authors: [Kenneth C. Carroll, Mark L. Brusseau, Geoffrey R. Tick, Mohamad R. Soltanian]
+title: "Rethinking pump-and-treat remediation as maximizing contaminated groundwater"
+journal: "Science of the Total Environment"
+volume: 918
+year: 2024
+pages: "170600"
+doi: 10.1016/j.scitotenv.2024.170600
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "How often pumping was chosen in the United States since 1982, and why it is slow."

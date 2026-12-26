@@ -1,0 +1,1 @@
+- Changed: the example of the hydrogen atom that moves in Chapter 10 of O1 is now 3-methylbut-1-ene with hydrogen bromide, from an open textbook. The page used before is closed to this project.

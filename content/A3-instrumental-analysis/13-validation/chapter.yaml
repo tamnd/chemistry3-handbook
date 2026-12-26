@@ -1,0 +1,39 @@
+title: "Validation"
+budget: 40
+concepts: [robustness]
+figures:
+  - a3-13-opening-five-groups
+  - a3-13-three-views-validation
+  - a3-13-good-for-what
+  - a3-13-question-to-demand
+  - a3-13-check-demand
+  - a3-13-first-day
+  - a3-13-morning-test
+  - a3-13-column-gets-old
+  - a3-13-may-it-work-today
+  - a3-13-check-may-it-work
+  - a3-13-two-bottles-one-chart
+  - a3-13-clouds-round-and-long
+  - a3-13-two-of-groups
+  - a3-13-rule-of-the-horn
+  - a3-13-check-read-the-chart
+  - a3-13-one-at-a-time
+  - a3-13-eight-runs
+  - a3-13-four-against-four
+  - a3-13-which-effects-count
+  - a3-13-forty-two-tests
+  - a3-13-check-find-the-effect
+  - a3-13-line-is-not-truth
+  - a3-13-known-amount-comes-back
+  - a3-13-what-was-tested
+  - a3-13-check-missing-test
+  - a3-13-lab-chart-of-two
+  - a3-13-lab-paper-list
+  - a3-13-misconception-good-name
+  - a3-13-problem-new-column
+  - a3-13-problem-eight-runs
+  - a3-13-answer-eight-runs
+  - a3-13-summary-tests
+sims: []
+data: [A3/tea-caffeine, A3/tonic-water-groups, A3/validated-methods]
+sources: [abualhasan2026, ayakdas2025, buffler2001, dasilva2025, eurachem2014, fdacaffeinepowder2023, fdaq2r22024, harcher2025, harveyac21, kalisz2024, todde2017]

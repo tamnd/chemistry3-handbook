@@ -11,3 +11,4 @@ open: true
 note: "Absorbance of three solutions in steps of 10 nm in Tables 4, 5 and 6: copper(II) with water, cobalt(II) with water, and chromate. Work of the government of the United States, free to use. The numbers are in data/I2/spectra-1955. The book leaves the recipes of the solutions out."
 uses:
   I2/05: "The strength of the bands of copper(II) and cobalt(II) with water and of chromate, with their measured curves."
+  P5/09: "The height of the bands of cobalt(II) and copper(II) with water."

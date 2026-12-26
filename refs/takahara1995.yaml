@@ -1,0 +1,15 @@
+key: takahara1995
+type: article
+authors: ["Patricia M. Takahara", "Amy C. Rosenzweig", "Christin A. Frederick", "Stephen J. Lippard"]
+title: "Crystal structure of double-stranded DNA containing the major adduct of the anticancer drug cisplatin"
+journal: "Nature"
+volume: "377"
+number: 6550
+year: 1995
+pages: "649-652"
+doi: "10.1038/377649a0"
+accessed: 2026-12-25
+open: false
+note: "The abstract was read, and the places of the atoms in the entry 1AIO of the Protein Data Bank (files.rcsb.org)."
+uses:
+  I2/13: "The bent piece of DNA, drawn from entry 1AIO."

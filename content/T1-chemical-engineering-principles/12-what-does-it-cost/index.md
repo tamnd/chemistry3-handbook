@@ -36,7 +36,7 @@ After this chapter you can:
 3. A cube has an edge of 1 m. You make the edge twice as long. How do its volume and its surface change?
 4. What is $2^{0.5}$, roughly? Is $2^{0.6}$ larger or smaller?
 
-These are the answers. In question 1 it is 10 mol, by one line round the whole plant. In question 2 it is 407 kg in each hour. In question 3 the volume becomes 8 times as large and the surface 4 times. In question 4 it is 1.41, and $2^{0.6} = 1.52$ is a little larger. The loop is in Chapter 5, the pans are in @sec:enf-second-pan, and powers with a broken exponent are in Chapter 5 of Volume F1. If you have not read about the loop yet, leave out @sec:cos-loop-again to @sec:cos-flat-valley. The rest of the chapter does without them.
+These are the answers. In question 1 it is 10 mol, by one line round the whole plant. In question 2 it is 407 kg in each hour. In question 3 the volume becomes 8 times as large and the surface 4 times. In question 4 it is 1.41, and $2^{0.6} = 1.52$ is a little larger. The loop is in Chapter 5, the pans are in @sec:enf-second-pan, and powers with a broken exponent are in Chapter 2 of Volume F1 (@sec:lgs-between). If you have not read about the loop yet, leave out @sec:cos-loop-again to @sec:cos-flat-valley. The rest of the chapter does without them.
 
 > **The heat of a fuel.** When 1 kmol of methane burns, 802 MJ of heat are set free, if the water leaves as vapour. If the water becomes liquid, you get 890 MJ. The first number is the lower heating value, the second one the higher or *gross* one. Gas is sold by the gross number. Chapter 9 has the reason. Here you need only one thing: a gigajoule of gas is an amount of gas, and it has a price.
 

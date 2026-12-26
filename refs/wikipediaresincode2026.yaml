@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Resin_identification_code
 accessed: 2026-12-23
 open: true
 note: "Read for the seven numbers, the history of the triangle, and the share of plastic waste recycled in the United States in 2018."
+uses:
+  M1/01: "The seven numbers, the history of the triangle, and the share that was recycled in 2018."

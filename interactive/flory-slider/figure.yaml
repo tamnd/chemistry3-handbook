@@ -1,0 +1,43 @@
+# M1, chapter 5. The slider sets the conversion p. Upper picture: p^(x-1)(1-p), lower picture: x p^(x-1)(1-p)^2, both in percent for lengths up to 500 units.
+# The scale of each picture follows its top, and the numbers at the axis say how. The still picture is figs/M1/m1-05-mass-share-three-conversions.py.
+inputs:
+  - key: done
+    label: {en: "Conversion, percent of the ends", vi: "Độ chuyển hoá, phần trăm số đầu"}
+    min: 90
+    max: 99.5
+    step: 0.5
+    start: 98
+readout:
+  - key: number
+    label: {en: "Number average, units", vi: "Trung bình theo số, mắt"}
+    digits: 0
+  - key: mass
+    label: {en: "Mass average, units", vi: "Trung bình theo khối lượng, mắt"}
+    digits: 0
+  - key: wide
+    label: {en: "Dispersity", vi: "Độ phân tán"}
+    digits: 3
+  - key: single
+    label: {en: "Mass in single units, percent", vi: "Khối lượng ở mắt lẻ, phần trăm"}
+    digits: 4
+say:
+  short:
+    en: "The mass sits in short chains. The most frequent length is one unit."
+    vi: "Khối lượng nằm ở các mạch ngắn. Độ dài hay gặp nhất là một mắt."
+  middle:
+    en: "The hill of the mass goes to the right and gets lower. The upper curve still starts at its top."
+    vi: "Ngọn đồi khối lượng dời sang phải và thấp đi. Đường trên vẫn cao nhất ở đầu trái."
+  long:
+    en: "A small step of the slider moves the mass by a hundred units. The most frequent length is still one unit."
+    vi: "Nhích thanh trượt một chút là khối lượng dời đi cả trăm mắt. Độ dài hay gặp nhất vẫn là một mắt."
+checks:
+  - in: {done: 90}
+    out: {number: 10.000000000000002, mass: 19.000000000000004, wide: 1.9, single: 0.9999999999999996, say: short}
+  - in: {done: 95}
+    out: {number: 19.999999999999982, mass: 38.999999999999964, wide: 1.95, single: 0.25000000000000044, say: middle}
+  - in: {done: 98}
+    out: {number: 49.99999999999996, mass: 98.99999999999991, wide: 1.98, single: 0.04000000000000007, say: middle}
+  - in: {done: 99}
+    out: {number: 99.99999999999991, mass: 198.99999999999983, wide: 1.99, single: 0.010000000000000018, say: long}
+  - in: {done: 99.5}
+    out: {number: 199.99999999999983, mass: 398.99999999999966, wide: 1.995, single: 0.0025000000000000044, say: long}
