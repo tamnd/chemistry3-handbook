@@ -29,7 +29,7 @@ So nobody aims well. The three miss by 35.3° and the two miss by 54.7°. This o
 
 How much smaller? The five clouds are made of squares such as $x^2 - y^2$. Where an electron is likely to be goes with the square of that, so the fourth powers $x^4$, $y^4$ and $z^4$ come in. They are all that we need.
 
-::: derivation der:cfs-four-ninths (From six charges on the axes to four on corners) {lean="none: a sum over a few directions, done by hand"}
+::: derivation der:cfs-four-ninths (From six charges on the axes to four on corners)
 *Step 1: a number for each direction.* A charge stands in the direction $(x, y, z)$, a line of length 1 from the metal. For this direction take
 $$q = x^4 + y^4 + z^4 - \tfrac{3}{5}.$$
 
@@ -43,6 +43,10 @@ $$q = x^4 + y^4 + z^4 - \tfrac{3}{5}.$$
 $$-\tfrac{16}{15} : \tfrac{12}{5} = -\tfrac{4}{9} = -\qty{0.444}{}.$$
 
 *Step 6: a cube.* Eight corners give twice as much, $-\tfrac89 = -0.889$.
+:::
+
+::: lean der:cfs-four-ninths
+**A computer checked this.** Lean checked the sums of steps 3 to 6: $\tfrac{12}{5}$, $-\tfrac{16}{15}$, and the ratios $-\tfrac49$ and $-\tfrac89$. That the number $q$ stands for the push of a charge on the five clouds went in as it is. The mean $\tfrac35$ of step 2 went in as it is, too.
 :::
 
 There is a second way to the same numbers, longer and without the trick: take each of the five clouds, add up the push of each charge on it, and compare. We did this with a computer for this chapter. It gives −0.444 and −0.889.
