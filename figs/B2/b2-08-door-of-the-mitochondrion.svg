@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-08-door-of-the-mitochondrion from figs/B2/b2-08-acts.py, function door; fig:ket-door -->
-<metadata id="m3-figure">{"name": "b2-08-door-of-the-mitochondrion", "source": "figs/B2/b2-08-acts.py", "function": "door", "labels": ["fig:ket-door"], "sha256": "598fd1f43407b1139435f67716c37395dc99c1270f71d5f1b5b6e4985fe0e72e", "kind": "mechanism", "alt": "A long chain with coenzyme A stands above the outer membrane. Between the two membranes it is on carnitine. It passes a gate in the inner membrane with it. Inside it has coenzyme A again. A dashed arrow leads carnitine back out through the same gate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-door-of-the-mitochondrion", "source": "figs/B2/b2-08-acts.py", "function": "door", "labels": ["fig:ket-door"], "sha256": "38493aa655819d75227344062a384000d978b4402d7b76bbb8b4af7c24263840", "kind": "mechanism", "alt": "A long chain with coenzyme A stands above the outer membrane. Between the two membranes it is on carnitine. It passes a gate in the inner membrane with it. Inside it has coenzyme A again. A dashed arrow leads carnitine back out through the same gate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

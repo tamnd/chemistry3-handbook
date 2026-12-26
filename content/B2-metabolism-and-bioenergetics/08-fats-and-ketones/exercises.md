@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is one idea in a new case. Two stars need two ideas, or an idea and data. For three stars you find the way yourself, and there is a hint in the solutions. Write down a guess before you compute. A number without a source is invented. You may use these all the time: a round tray 2.5 ATP, a square tray 1.5, an acetyl group in the cycle 10, the handle −2; fat 37 kJ/g, dry glycogen 17.5 kJ/g; 24.5 L for a mole of gas at 25 °C.
+One star is one idea in a new case. Two stars need two ideas, or an idea and data. For three stars you find the way yourself, and there is a hint in the solutions. Write down a guess before you compute. A number without a source is invented. You may use these all the time: a round tray 2.5 ATP, a square tray 1.5, an acetyl group in the cycle 10, the handle −2; fat 37 kJ/g, dry glycogen 17.5 kJ/g; 24.8 L for a mole of gas at 25 °C.
 
 ## First steps
 
@@ -108,7 +108,7 @@ For @exr:ket-bent-two. Two places for one double bond.
 :::
 
 ::: exercise exr:ket-two-ratios {level=2 kind=data}
-**Read the trays from outside.** @fig:ket-problem-ratios shows invented numbers of the two acids in the blood of an animal, at two times.
+**Read the trays from outside.** @fig:ket-problem-ratios shows invented amounts of the two acids in the blood of an animal, at two times. The unit is the amount of acetoacetate at time 1.
 
 - *(a)* Compute the ratio of 3-hydroxybutyrate to acetoacetate for both times.
 - *(b)* By which factor has NADH/NAD⁺ in the mitochondria of the liver changed?
@@ -150,7 +150,7 @@ For @exr:ket-two-ratios. Two acids at two times. All numbers are invented.
 :::
 
 ::: exercise exr:ket-one-gram-of-fat {level=3 kind=estimation}
-**One gram, two birds.** A ruby-throated hummingbird has about 3 g and can double this with fat before it crosses the Gulf of Mexico, about 800 km in 20 hours [@wikipediahummingbird2026]. For the godwit take the 220 g of fat of @ex:ket-bird-with-sugar and the 13,560 km from the opening of this chapter.
+**One gram, two birds.** A ruby-throated hummingbird has about 3 g without its fuel. Before it crosses the Gulf of Mexico it lays up fat, and then it flies about 800 km in 20 hours [@wikipediahummingbird2026]. For the godwit take the 220 g of fat of @ex:ket-bird-with-sugar and the 13,560 km from the opening of this chapter.
 
 - *(a)* Suppose that the hummingbird uses 2 g of fat. What is its power in watts, and how far does one gram carry it?
 - *(b)* How far does one gram of fat carry the godwit?

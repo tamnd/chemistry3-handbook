@@ -6,7 +6,7 @@ title: When the Circle Is Crowded
 
 It is early in the morning. Your last meal is long ago, and the liver has a double task. It burns fat for itself, and it sends glucose into the blood for the cells that cannot do without it.
 
-It makes this glucose from small molecules, and the road leads through oxaloacetate. So oxaloacetate leaves the circle. You know from @sec:cit-dry what this means: *fewer helpers.* At the same time β-oxidation brings one acetyl group after the other. They all want to join an oxaloacetate, and there is not enough of it.
+It makes this glucose from small molecules, and the road leads through oxaloacetate. So oxaloacetate leaves the circle. You know from @sec:cit-dry what this means: *fewer helpers.* At the same time β-oxidation brings one acetyl group after the other. Each of them needs an oxaloacetate, and there is not enough of it.
 
 ::: figure fig:ket-crowded {fig=b2-08-crowded-circle width=1}
 The liver after a night. Acetyl groups come in from fat, and oxaloacetate goes out to make glucose. The acetyl groups that find no helper join each other.
@@ -62,7 +62,7 @@ What does the detour cost a whole palmitic acid? Its eight acetyl groups make fo
 
 Ketone bodies are not a sign that something is wrong. A healthy liver makes them whenever its glycogen runs low, and healthy organs burn them. A hormone keeps watch. *Insulin* tells the fat cells to let go of less fat, and it slows the door for long chains (@sec:ket-handle) [@wikipediaketogenesis2026]. So the flow stays small.
 
-There is an illness in which this signal is missing. In diabetes of type 1 the body makes no insulin, or nearly none. Without treatment nothing holds the flow back. Ketone bodies then rise many times higher than in any fast. Look at @eq:ket-make: each acetoacetate brings an H⁺. The blood becomes acidic, and this threatens life. *It is an emergency and needs a doctor at once* [@medlineplusketoacidosis2026]. This book gives no numbers for it, and nobody can judge it from a page.
+There is an illness in which this signal is missing. In diabetes of type 1 the body makes no insulin, or nearly none. Without treatment nothing holds the flow back. Ketone bodies then pile up. Look at @eq:ket-make: each acetoacetate brings an H⁺. The blood becomes acidic, and this threatens life. *It is an emergency and needs a doctor at once* [@medlineplusketoacidosis2026]. This book gives no numbers for it, and nobody can judge it from a page.
 
 So one word stands for two different things. In a healthy body the ketone bodies are a fuel with a tap. In the illness the tap is gone.
 
@@ -76,7 +76,7 @@ Suppose that this step is near equilibrium, and that the pH does not change. The
 
 $$ \frac{[\text{3-hydroxybutyrate}]}{[\text{acetoacetate}]} = K' \times \frac{[\ce{NADH}]}{[\ce{NAD+}]}. $$
 
-You cannot look into a mitochondrion of the liver. But the two acids come out into the blood, and there one can measure them. *The ratio outside tells of the ratio inside.* If the trays in the liver are twice as full, this ratio is twice as large (@fig:ket-ratio).
+You cannot look into a mitochondrion of the liver. But the two acids come out into the blood, and there one can measure them. *The ratio outside tells of the ratio inside.* If the ratio of full to empty trays doubles, this ratio doubles too (@fig:ket-ratio).
 
 ::: figure fig:ket-ratio {fig=b2-08-ratio-shows-the-tray width=1}
 The ratio of the two acids against the ratio of full and empty trays. Both are relative to a starting state of 1. Computed from the law of mass action.

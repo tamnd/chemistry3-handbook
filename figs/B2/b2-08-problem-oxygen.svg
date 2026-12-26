@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.12pt" height="72.07pt" viewBox="0 0 343.12 72.07">
 <!-- figure b2-08-problem-oxygen from figs/B2/b2-08-problems.py, function oxygen; fig:ket-problem-oxygen -->
-<metadata id="m3-figure">{"name": "b2-08-problem-oxygen", "source": "figs/B2/b2-08-problems.py", "function": "oxygen", "labels": ["fig:ket-problem-oxygen"], "sha256": "fd1c8c3cbb005b9cde778d0f5d043402735d123148f5c2bdd7ad296689eb8105", "kind": "structure", "alt": "Two chains on coenzyme A. In chain A an oxygen atom stands at the place of carbon atom 3, in chain B at the place of carbon atom 4. The other atoms of the chains are carbon."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-problem-oxygen", "source": "figs/B2/b2-08-problems.py", "function": "oxygen", "labels": ["fig:ket-problem-oxygen"], "sha256": "eabdc55da427298cc66181829e39f1b45eb01df65e75311663582302d9dfede1", "kind": "structure", "alt": "Two chains on coenzyme A. In chain A an oxygen atom stands at the place of carbon atom 3, in chain B at the place of carbon atom 4. The other atoms of the chains are carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

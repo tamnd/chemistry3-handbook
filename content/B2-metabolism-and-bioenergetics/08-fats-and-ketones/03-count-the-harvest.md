@@ -72,7 +72,7 @@ Take oleic acid. It has 18 carbon atoms, and its double bond stands between C9 a
 Oleic acid on its handle. Three rounds go as usual. Then the double bond stands at the wrong place, and one enzyme moves it. On a screen you can put the double bond at another place.
 :::
 
-Three rounds take six carbon atoms off. The double bond that began at C9 begins at C3 now. Act 1 wants to make one between C2 and C3, and there is no room for it. An enzyme helps, and it does only one thing: it moves the double bond to C2 and makes it *trans*. This is just the molecule that act 1 would have made. *So act 1 is left out, and with it one square tray.*
+Three rounds take six carbon atoms off. The double bond that began at C9 begins at C3 now. Act 1 makes one between C2 and C3, and there is no room for it. An enzyme helps, and it does only one thing: it moves the double bond to C2 and makes it *trans*. This is just the molecule that act 1 would have made. *So act 1 is left out, and with it one square tray.*
 
 The bill for a straight chain of 18 is $7 \times 18 - 6 = 120$. Oleic acid gives $120 - 1.5 = 118.5$ ATP. The cell has lost nothing here. The two electrons were never in the molecule, because a C=C has two H less.
 

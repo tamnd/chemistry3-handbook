@@ -35,17 +35,17 @@ def mixed(c):
 
 
 @figure("b2-08-problem-ratios", size=(FULL, 2.2), kind="graph",
-        alt="Bars with invented numbers in millimoles per litre. At time 1 acetoacetate is 0.10 and 3-hydroxybutyrate 0.10. At time 2 acetoacetate is 0.20 and 3-hydroxybutyrate 0.60.")
+        alt="Bars with invented amounts. At time 1 acetoacetate is 1 and 3-hydroxybutyrate 1. At time 2 acetoacetate is 2 and 3-hydroxybutyrate 6.")
 def ratios(c):
     page(c, FULL, 2.2)
-    p = Plot(c, (1.6, 0.95, 9.2, 4.75), (0, 2), (0, 0.7))
-    p.axes((), (0, 0.2, 0.4, 0.6), "", "concentration, mmol/L", grid=True)
-    for t, two in enumerate(((0.10, 0.10), (0.20, 0.60))):
+    p = Plot(c, (1.6, 0.95, 9.2, 4.75), (0, 2), (0, 7))
+    p.axes((), (0, 2, 4, 6), "", "relative amount", grid=True)
+    for t, two in enumerate(((1, 1), (2, 6))):
         for j, v in enumerate(two):
             x = t + 0.3 + 0.4 * j
             a, b = p.at(x - 0.16, 0), p.at(x + 0.16, v)
             bar(c, a, b, (SUGAR, ELECTRON)[j], 0.55 if j else 0.7)
-            say(c, (a[0] + b[0]) / 2, b[1] + 0.25, f"{v:.2f}", size=SMALL)
+            say(c, (a[0] + b[0]) / 2, b[1] + 0.25, f"{v}", size=SMALL)
         say(c, p.u(t + 0.5), 0.55, f"time {t + 1}")
     for j, w in enumerate(("acetoacetate", "3-hydroxybutyrate")):
         y = 3.9 - 0.6 * j

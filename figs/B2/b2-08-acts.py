@@ -48,19 +48,19 @@ def acts(c):
     for k, (t, how) in enumerate((("before", {}), ("act 1: take two H", {"double": 2}), ("act 2: add water", {"oh": 3}))):
         x0 = 0.1 + 4.48 * k
         panel(c, x0, 3.4, x0 + w, 3.4 + h, t)
-        chain(c, x0 + 2.85, 4.65, 7, b=0.5, numbers=(1, 2, 3), **how)
+        chain(c, x0 + 2.85, 4.65, 8, b=0.43, numbers=(1, 2, 3), **how)
     tray(c, 5.6, 3.85, True, True, 0.22, "")
     say(c, 5.95, 3.83, r"$\mathrm{FADH_2}$", "right", size=SMALL)
     say(c, 12.75, 5.55, r"$\mathrm{H_2O}$", color=WATER)
     c.arrow((12.35, 5.45), (11.35, 5.35), color=WATER, width=1.1)
     panel(c, 0.1, 0.1, 0.1 + w, 0.1 + h, "act 3: take two H")
-    p = chain(c, 2.95, 1.35, 7, b=0.5, keto=3, numbers=(1, 2, 3))
+    p = chain(c, 2.95, 1.35, 8, b=0.43, keto=3, numbers=(1, 2, 3))
     cut_line(c, p, 2, 0.4)
     tray(c, 1.0, 0.55, True, False, 0.22, "")
     say(c, 1.35, 0.53, "NADH", "right", size=SMALL)
     panel(c, 4.58, 0.1, 13.36, 0.1 + h, "act 4: a new " + COA + " cuts")
-    chain(c, 7.75, 1.35, 5, b=0.5, numbers=(1,))
-    chain(c, 11.35, 1.35, 2, b=0.5)
+    chain(c, 7.75, 1.35, 6, b=0.43, numbers=(1,))
+    chain(c, 11.35, 1.35, 2, b=0.43)
     say(c, 9.55, 1.3, "+")
     say(c, 7.4, 0.45, "two carbon atoms shorter", size=SMALL, color="mutedtext")
     say(c, 11.6, 0.45, "acetyl group", size=SMALL, color="mutedtext")
@@ -79,7 +79,7 @@ def same(c):
         mol(c, name, x, 4.4, bond=0.5)
         say(c, x, 3.2, name, size=SMALL, color="mutedtext")
     for x, how in zip(xs, ({}, {"double": 2}, {"oh": 3}, {"keto": 3}), strict=True):
-        chain(c, x + 0.35, 0.8, 5, b=0.45, **how)
+        chain(c, x + 0.35, 0.8, 6, b=0.42, **how)
     for y in (5.62, 2.45):
         for k in range(3):
             m = (xs[k] + xs[k + 1]) / 2

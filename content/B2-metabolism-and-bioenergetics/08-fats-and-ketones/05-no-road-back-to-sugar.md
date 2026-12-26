@@ -62,7 +62,7 @@ So the careful sentence is: *animals cannot make a net amount of glucose from th
 And where does the glucose of the early morning come from? From glycogen first. After that it comes from lactate, from glycerol and from amino acids. The last ones are protein, and with them comes nitrogen. That is Chapter 9.
 
 ::: figure fig:ket-map {fig=b2-08-map-fats width=1}
-The map of this volume with the street of the fats in colour. It leads into the circle, and no arrow leads from the acetyl group back to sugar.
+The map of this volume with the street of the fats as a thick line. It leads into the circle, and no arrow leads from the acetyl group back to sugar.
 :::
 
 ::: check chk:ket-no-road

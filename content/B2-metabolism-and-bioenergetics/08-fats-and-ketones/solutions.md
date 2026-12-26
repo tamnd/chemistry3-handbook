@@ -115,8 +115,8 @@ Chain A stops at act 1. Chain B falls apart after act 2: the part beyond the O b
 
 ::: solution exr:ket-camel
 - *(a)* $1000/256.4 = 3.90$ mol. With 16 water molecules each this is 62.4 mol or 1.12 kg.
-- *(b)* $3.90 \times 23 = 89.7$ mol, and $89.7 \times 24.5 = 2200$ L.
-- *(c)* 5 L from 100 L: $2200/0.05 = 44\,000$ L or 44 m³.
+- *(b)* $3.90 \times 23 = 89.7$ mol, and $89.7 \times 24.8 = 2220$ L.
+- *(c)* 5 L from 100 L: $2220/0.05 = 44\,400$ L or 44 m³.
 - *(d)* $44 \times 30 = 1320$ g. The lungs lose more than the fat gives. The hump is no gain in water.
 - *(e)* Cooler air holds less water, so the 30 g become smaller. At 20 g the loss would be 880 g, and a small gain is left. The answer hangs on the nose and on the 5 L of (c). An estimate like this one says "about equal", and that is enough to end the story of the water bag.
 :::
@@ -149,7 +149,7 @@ The ratio goes from 1.0 to 3.0. NADH/NAD⁺ has become three times as large.
 :::
 
 ::: solution exr:ket-two-ratios
-- *(a)* First $0.10/0.10 = 1.0$, then $0.60/0.20 = 3.0$.
+- *(a)* First $1/1 = 1.0$, then $6/2 = 3.0$.
 - *(b)* By a factor of 3. The constant is the same both times and drops out.
 - *(c)* No. Only the ratio enters. The sum says how much is on the way, and the ratio says how full the trays are.
 - *(d)* The step is near its equilibrium in the liver. The pH inside is the same both times. And the ratio in the blood is the one of the mitochondrion: nothing on the way takes one of the two faster than the other.

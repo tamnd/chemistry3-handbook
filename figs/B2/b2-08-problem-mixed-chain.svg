@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure b2-08-problem-mixed-chain from figs/B2/b2-08-problems.py, function mixed; fig:ket-problem-chain -->
-<metadata id="m3-figure">{"name": "b2-08-problem-mixed-chain", "source": "figs/B2/b2-08-problems.py", "function": "mixed", "labels": ["fig:ket-problem-chain"], "sha256": "fd1c8c3cbb005b9cde778d0f5d043402735d123148f5c2bdd7ad296689eb8105", "kind": "structure", "alt": "Two chains of 16 carbon atoms on coenzyme A, each with one cis double bond and a bend. In A the double bond begins at carbon atom 9, in B at carbon atom 10."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-problem-mixed-chain", "source": "figs/B2/b2-08-problems.py", "function": "mixed", "labels": ["fig:ket-problem-chain"], "sha256": "eabdc55da427298cc66181829e39f1b45eb01df65e75311663582302d9dfede1", "kind": "structure", "alt": "Two chains of 16 carbon atoms on coenzyme A, each with one cis double bond and a bend. In A the double bond begins at carbon atom 9, in B at carbon atom 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
