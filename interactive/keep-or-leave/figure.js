@@ -26,7 +26,7 @@ chbFigure("keep-or-leave", (function () {
         out += box(u, 140, k, false);
         u += a * ONE;
       });
-      return out + '<text class="lab" x="14" y="36">' + (vi ? "bản sao của gene" : "the copy of the gene") + '</text><text class="lab" x="14" y="124">' + (vi ? "bản tin" : "the message") + "</text>";
+      return out + '<text class="lab" x="14" y="36">' + (vi ? "bản sao của gen" : "the copy of the gene") + '</text><text class="lab" x="14" y="124">' + (vi ? "bản tin" : "the message") + "</text>";
     },
   };
 })());

@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Two groups saw the loops in the same year. The papers name many people: Susan Berget and Claire Moore with Phillip Sharp, and Louise Chow, Richard Gelinas and Thomas Broker with Richard Roberts. The Nobel Prize of 1993 went to Roberts and Sharp only [@wikipediarnasplicing2026; @wikipediasharp2026]. A prize has room for three persons at most, and a discovery often does not.
+Two groups saw the loops in the same year. The papers name many people: Susan Berget and Claire Moore with Phillip Sharp, and Louise Chow, Richard Gelinas and Thomas Broker with Richard Roberts. The Nobel Prize of 1993 went to Roberts and Sharp only [@wikipediarnasplicing2026; @wikipediasharp2026]. A Nobel Prize is for three persons at most, and this work had many more hands.
 
 Thomas Cech did not look for an RNA that acts. His group looked for the enzyme, and they needed a long time to believe that there was none. The title of the paper is careful: it speaks of an RNA that takes out its own piece and joins its own ends, and leaves the big words for later [@kruger1982].
 :::

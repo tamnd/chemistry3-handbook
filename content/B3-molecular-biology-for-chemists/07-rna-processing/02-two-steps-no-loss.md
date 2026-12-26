@@ -57,7 +57,7 @@ In each step of splicing one phosphate changes one of its partners. One bond bet
 *Where does this come from?* Count in @fig:rnp-first-step and @fig:rnp-second-step. In each of them there is one arrow to a phosphorus atom and one arrow away from it. The phosphorus atom had two sugars before, and it has two sugars afterwards. Only one of them is another sugar. No water comes in, and no phosphate leaves.
 
 ::: example ex:rnp-books-of-splicing (The books of insulin)
-The copy of our gene has 1431 letters, so $1431 - 1 = 1430$ phosphates hold two sugars together. We leave out the phosphates at the very front, for they hold only one. What is there after both introns are out?
+The copy of our gene has 1431 letters, so $1431 - 1 = 1430$ phosphates hold two sugars together. We leave out the phosphates at the front, for they hold only one. What is there after both introns are out?
 
 | Piece | Along the chain | At the branch | Sum |
 | --- | ---: | ---: | ---: |

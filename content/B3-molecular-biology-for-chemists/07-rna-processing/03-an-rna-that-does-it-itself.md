@@ -42,7 +42,7 @@ Why were people so excited about an intron from a pond? Because of an old riddle
 On the left DNA and protein need each other, as hen and egg. On the right one molecule does a little of both jobs.
 :::
 
-RNA can hold a text, for it has letters. Since 1982 we know that it can also act. So at the beginning there could have been a time with RNA alone, which stored *and* worked, both of them badly. Carl Woese, Francis Crick and Leslie Orgel had thought of this in the late 1960s, without having any such RNA. Walter Gilbert called this time the *RNA world* in 1986 [@wikipediarnaworld2026].
+RNA can hold a text, for it has letters. Since 1982 we know that it can also act. So at the beginning there could have been a time with RNA and no protein. It stored the text *and* it did the work, and it did both badly. Carl Woese, Francis Crick and Leslie Orgel had thought of this in the late 1960s, without having any such RNA. Walter Gilbert called this time the *RNA world* in 1986 [@wikipediarnaworld2026].
 
 Some pieces of this world may still be there. The ribosome ties amino acids together with RNA. ATP and several other helpers of enzymes are letters of RNA or have one inside.
 

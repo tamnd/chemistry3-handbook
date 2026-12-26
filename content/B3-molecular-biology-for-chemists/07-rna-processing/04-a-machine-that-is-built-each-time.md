@@ -48,7 +48,7 @@ The heart of a spliceosome of yeast after the first step. The bands are RNA, the
 
 In 2013 a group tested single places of U6. They found that U6 holds the metal ions that help the leaving group, in both steps [@fica2013]. Then came the pictures. In the entry 5LJ3 the machine stands after the first step, with the branch made and the seam still open [@galej2016]. We asked a small program for the neighbours of the two magnesium ions. The nearest atom of an RNA is 2.3 Å away. *The nearest atom of a protein is 8.1 Å away.*
 
-So the knife is RNA. The proteins hold it, bring it, open it and take it apart. The spliceosome is a ribozyme with a very large staff. And now you see why the intron of 1982 and the lariat of @fig:rnp-lariat matter so much. They do the same with two ions, and they carry their knife in their own chain. In our introns the knife has become a separate thing. The intron can then have nearly any length and any text, as long as its ends are right.
+So the knife is RNA. The proteins hold it, bring it, open it and take it apart. The spliceosome is a ribozyme with a large staff. And now you see why the intron of 1982 and the lariat of @fig:rnp-lariat matter so much. They do the same with two ions, and they carry their knife in their own chain. In our introns the knife has become a separate thing. The intron can then have nearly any length and any text, as long as its ends are right.
 
 Take one warning along. At 3.8 Å a map does not show single atoms. The places are a model that fits the map, and 2.3 Å may well be 2.1. But no error of this map can turn 8 Å into 2.
 

@@ -16,7 +16,7 @@ What the picture means. The message pairs with the gene at three places. The gen
 
 The first message of this kind had four pieces [@berget1977]. They came from places far apart in the DNA. But in the message they were neighbours, without a gap. Go through @fig:rnp-loops with a finger, once along the message and once along the gene. How many loops do you get for three pieces? Two. Each loop is a stretch that is in the gene and not in the message.
 
-Was the stretch never copied, or was it copied and then taken out? The picture alone does not say. But a nucleus holds many RNA chains that are much longer than the messages outside. Now they had a meaning: these long chains are what one has *before* the cut. Sharp and Roberts got a Nobel Prize for the split genes in 1993 [@wikipediasharp2026].
+Was the stretch never copied, or was it copied and then taken out? The picture does not say. But a nucleus holds many RNA chains that are much longer than the messages outside. Now they had a meaning: these long chains are what one has *before* the cut. Sharp and Roberts got a Nobel Prize for the split genes in 1993 [@wikipediasharp2026].
 
 Walter Gilbert gave the pieces their names in 1978 [@wikipediaintron2026]. The two names sound alike, so keep a help in mind. The *ex*ons *ex*it from the nucleus with the message, and the *in*trons stay *in*.
 

@@ -828,7 +828,7 @@
     vi: intron
   forms:
     en: [introns]
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/01-loops-that-nobody-expected
   prerequisites: [messenger-rna]
 - id: exon
   term:
@@ -836,13 +836,13 @@
     vi: exon
   forms:
     en: [exons]
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/01-loops-that-nobody-expected
   prerequisites: [messenger-rna]
 - id: rna-splicing
   term:
     en: RNA splicing
     vi: sự cắt nối RNA
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/02-two-steps-no-loss
   prerequisites: [intron, exon]
 - id: ribozyme
   term:
@@ -850,7 +850,7 @@
     vi: ribozyme
   forms:
     en: [ribozymes]
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/03-an-rna-that-does-it-itself
   prerequisites: [nucleic-acid, enzyme]
 - id: spliceosome
   term:
@@ -858,13 +858,13 @@
     vi: thể cắt nối
   forms:
     en: [spliceosomes]
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/04-a-machine-that-is-built-each-time
   prerequisites: [rna-splicing]
 - id: alternative-splicing
   term:
     en: alternative splicing
     vi: sự cắt nối thay thế
-  home: B3/07-rna-processing
+  home: B3/07-rna-processing/05-one-gene-many-messages
   prerequisites: [rna-splicing]
 - id: genetic-code
   term:

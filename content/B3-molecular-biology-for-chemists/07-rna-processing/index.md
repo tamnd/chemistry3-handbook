@@ -12,7 +12,7 @@ The gene of insulin as a strip of paper, one millimetre for one letter. Above, t
 
 It is not a strange case. A human gene for a protein has about ten such pieces to cut out, and many of them are thousands of letters long [@wikipediahumangenome2026]. For years nobody had an idea of this. The gene was thought to be one text from its first word to its last. Then in 1977 a picture came out of an electron microscope, and in the picture there were loops.
 
-This chapter is about the cut and the seam. They are chemistry, and beautiful chemistry too: two attacks on phosphorus, and in each of them one bond closes while another one opens. The knife is not what you expect either.
+This chapter is about the cut and the seam. They are chemistry: two attacks on phosphorus, and in each of them one bond closes while another one opens. The knife is not what you expect either.
 
 ::: figure fig:rnp-three-views {fig=b3-07-three-views-splicing width=1}
 Splicing in three views. Under a microscope a gene that lies on its message makes loops. In the molecule two phosphates change their partners. On paper 465 of 1431 letters stay.

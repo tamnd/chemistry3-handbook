@@ -10,16 +10,16 @@ A database lists six messages for the gene of insulin. How many different protei
 
 ::: lab lab:rnp-messages-of-insulin (Six messages of one gene) {kind=data data=B3/messages-of-insulin}
 
-The table is from Ensembl [@ensemblinsulin2026]. The places are counted along the copy of the gene, and place 13 is letter 1 of the gene as this book counts it. "1–80" means that all letters from 1 to 80 are in the message.
+The table is from Ensembl [@ensemblinsulin2026]. The places are counted along the copy of the gene, and place 13 is letter 1 of the gene as this book counts it. "1 to 80" means that all letters from 1 to 80 are in the message.
 
 | Message | First piece | Second piece | Last piece | Stop word |
 | --- | ---: | ---: | ---: | --- |
-| INS-201 | 1–80 | 234–437 | 1225–1443 | yes |
-| INS-202 | 13–54 | 234–437 | 1225–1443 | yes |
-| INS-203 | none | 18–437 | 1225–1443 | yes |
-| INS-204 | none | 64–437 | 1350–1439 | no |
-| INS-205 | none | 251–437 | 1261–1370 | yes |
-| INS-206 | 13–54 | 234–437 | 1233–1443 | no |
+| INS-201 | 1 to 80 | 234 to 437 | 1225 to 1443 | yes |
+| INS-202 | 13 to 54 | 234 to 437 | 1225 to 1443 | yes |
+| INS-203 | none | 18 to 437 | 1225 to 1443 | yes |
+| INS-204 | none | 64 to 437 | 1350 to 1439 | no |
+| INS-205 | none | 251 to 437 | 1261 to 1370 | yes |
+| INS-206 | 13 to 54 | 234 to 437 | 1233 to 1443 | no |
 
 In all six the text for the protein begins at place 251, with AUG. In INS-202 it ends at place 1370, with the stop word.
 
@@ -47,7 +47,7 @@ In all six the text for the protein begins at place 251, with AUG. In INS-202 it
 
 So six messages give two proteins that end in the right place, and two texts without an end. A cell has a control that finds messages without a stop word and destroys them.
 
-*Step 6.* Our sentence is: "The list does not say which of these messages a cell really makes, and how much of each." A message is in the list because somebody once found a piece of it. One slip among a million right ones is enough.
+*Step 6.* Our sentence is: "The list does not say which of these messages a cell does make, and how much of each." A message is in the list because somebody once found a piece of it. One slip among a million right ones is enough.
 
 ## What these numbers cannot do {#sec:rnp-six-limits}
 

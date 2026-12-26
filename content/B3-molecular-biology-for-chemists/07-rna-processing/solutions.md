@@ -84,7 +84,7 @@ Three introns: a, c and d. The message has at least four exons.
 1. Three. In the loops a, c and d it is the gene that stands out, so these stretches are in the gene and not in the message.
 2. Three introns part four exons.
 3. Here the message stands out. It has a stretch that has no partner in this piece of DNA.
-4. In this person the stretch is missing in the gene, or it is there with quite other letters. The message came from a gene that has it. (It could also be an exon from a place that is not on this piece of DNA.)
+4. In this person the stretch is missing in the gene, or it is there with other letters. The message came from a gene that has it. (It could also be an exon from a place that is not on this piece of DNA.)
 5. No. Twenty letters are about 6 nm of thread, and folded into a loop they stand out by 3 nm. You would see a chain without a loop and miss the intron.
 :::
 
@@ -100,7 +100,7 @@ Three introns: a, c and d. The message has at least four exons.
 :::
 
 ::: answer exr:rnp-seam-one-letter-off
-CAG UGG GGC AGG UG…; 464 letters; one word is gone and none is new.
+CAG UGG GGC AGG UG; 464 letters; one word is gone and none is new.
 :::
 
 ::: solution exr:rnp-seam-one-letter-off
@@ -161,6 +161,10 @@ Half of the RNA is spliced, and one intron of four has been cut up.
 The sum is $L - 1$ until the branches are opened, and then $L - 1 - k$.
 :::
 
+::: hint exr:rnp-any-number-of-introns
+Write the books for one lariat first. How many letters has it, and how many phosphates that hold two sugars?
+:::
+
 ::: solution exr:rnp-any-number-of-introns
 1. In the copy $L - 1$. The message has $L - \sum n_i$ letters, so $L - \sum n_i - 1$. A lariat has $n_i - 1$ along the chain and one at the branch, so $n_i$.
 2. The sum is
@@ -175,6 +179,10 @@ The number $k$ and all the lengths have gone.
 1932 against 440 for one chain; 0.4 percent after 1000 readings; about 700 readings.
 :::
 
+::: hint exr:rnp-price-of-letters
+Count two bonds for each letter and four for each amino acid. Then ask after how many readings the first sum is a small part of the second.
+:::
+
 ::: solution exr:rnp-price-of-letters
 1. $966 \times 2 = 1932$ phosphate bonds.
 2. $110 \times 4 = 440$. So for one single chain of protein the introns are the larger bill, by four times.
@@ -187,6 +195,10 @@ The number $k$ and all the lengths have gone.
 16 bits; 23 bits; 4 bits each.
 :::
 
+::: hint exr:rnp-no-border-by-chance
+A text of 62,000 letters has about 62,000 places. A sign is rare enough when $2^{b}$ is larger than this number.
+:::
+
 ::: solution exr:rnp-no-border-by-chance
 1. $\log_2 62{,}000 = 15.9$, so 16 bits, or eight sure letters.
 2. $\log_2 (62{,}000 \times 100) = 22.6$, so 23 bits.
@@ -197,6 +209,10 @@ The number $k$ and all the lengths have gone.
 
 ::: answer exr:rnp-show-no-protein
 $1.2 \times 10^{10}$ molecules; about 40 introns in the hour; thinner glasses tell the two apart.
+:::
+
+::: hint exr:rnp-show-no-protein
+The colleague is right that no test finds the last trace. So look for tests in which the trace would behave in another way than an RNA that cuts itself.
 :::
 
 ::: solution exr:rnp-show-no-protein
