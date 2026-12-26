@@ -102,7 +102,7 @@ For @exr:alp-two-sides. The methyl group stands on a wedge, and the H atom besid
 
 ::: exercise exr:alp-twice-the-base {level=2 kind=computation}
 Ethoxide and acetone at equal amounts give 2.0 % of enolate (@ex:alp-ethoxide). Now there is more base than acetone. Let $x$ be the part of acetone that has reacted and $r$ the parts of base for one part of acetone. Then
-$$ K = \frac{x^2}{(1 - x)(r - x)}, \qquad K = 4.0 \times 10^{-4}. $$
+$$ K = \frac{x^2}{(1 - x)(r - x)}, \qquad K = \qty{4.0e-4}{}. $$
 
 1. Where does $r - x$ come from?
 2. Somebody has computed $x = 0.0276$ for $r = 2$. Put it in and check it.

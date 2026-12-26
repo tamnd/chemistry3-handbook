@@ -16,7 +16,7 @@ What does the crowd *do*? A model with hard balls says that it pushes molecules 
 
 ## Where it goes
 
-The distance of 6.7 nm comes back in Chapter 7, where an enzyme waits for its next molecule. Chapter 2 builds a buffer for the 34 free protons, and Chapter 14 follows the glutamate and the other small molecules. In B2 the same cell gets its full balance of energy. How a cell is divided and how its roads are built is told in books of biology. The physics of motion in a crowd is in *Physics 3.0*, Volume B3.
+Chapter 2 builds a buffer for the 34 free protons, and Chapter 14 follows the glutamate and the other small molecules. In B2 the same cell gets its full balance of energy. How a cell is divided and how its roads are built is told in books of biology. The physics of motion in a crowd is in *Physics 3.0*, Volume B3.
 
 ## Other books
 

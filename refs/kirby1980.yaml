@@ -1,0 +1,12 @@
+key: kirby1980
+type: article
+authors: [Anthony J. Kirby]
+title: "Effective Molarities for Intramolecular Reactions"
+journal: Advances in Physical Organic Chemistry
+year: 1980
+pages: 183-278
+doi: 10.1016/s0065-3160(08)60129-x
+open: false
+note: "Not read. The great table of effective molarities."
+uses:
+  O3/12: "Named in the notes for a reader who wants more numbers."
