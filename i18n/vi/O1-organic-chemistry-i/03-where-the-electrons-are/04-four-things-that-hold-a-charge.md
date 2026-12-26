@@ -1,7 +1,7 @@
 ---
 title: Bốn thứ giữ được điện tích
 source: content/O1-organic-chemistry-i/03-where-the-electrons-are/04-four-things-that-hold-a-charge.md
-source_hash: bed8ae28
+source_hash: 4073014d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,12 +38,12 @@ Bốn thứ giữ được một điện tích âm. Mỗi cặp so hai acid, và
 
 Câu hỏi đầu tiên bao giờ cũng là: điện tích nằm trên nguyên tử nào?
 
-Hãy đi *dọc theo một hàng* của bảng tuần hoàn. Methane, ammonia, nước và hydrogen fluoride có kích cỡ gần như nhau, và giá trị của chúng là khoảng 60, 35, 14,00 và 3,16. Độ âm điện tăng từ 2,55 ở carbon lên 3,98 ở fluorine, và mỗi bước sang phải làm acid mạnh lên mười luỹ thừa của mười hoặc hơn. Vì thế các hydrogen của $\ce{CH3}$ trong ethanoic acid ở nguyên chỗ của chúng.
+Hãy đi *dọc theo một hàng* của bảng tuần hoàn. Methane, ammonia, nước và hydrogen fluoride có kích cỡ gần như nhau, và giá trị của chúng là khoảng 56, 35, 14,00 và 3,16. Độ âm điện tăng từ 2,55 ở carbon lên 3,98 ở fluorine, và mỗi bước sang phải làm acid mạnh lên mười luỹ thừa của mười hoặc hơn. Vì thế các hydrogen của $\ce{CH3}$ trong ethanoic acid ở nguyên chỗ của chúng.
 
 Giờ hãy đi *xuống theo một cột*. Lưu huỳnh kéo yếu hơn oxygen, 2,58 so với 3,44. Vậy một thiol, chất có nhóm S-H, đáng ra phải là acid yếu hơn. @fig:whe-down cho thấy lần nào nó cũng mạnh hơn.
 
 ::: figure fig:whe-down {fig=o1-03-down-the-group width=1}
-Ba cặp acid khác nhau ở một nguyên tử. Lần nào nguyên tử ở dưới trong cột cũng cho acid mạnh hơn. Giá trị của hydrogen fluoride lấy từ Tập P2, của hydrogen chloride từ một bảng trong sách giáo khoa [@libretextsacids2026], các giá trị khác từ IUPAC [@iupac2026].
+Ba cặp acid khác nhau ở một nguyên tử. Lần nào nguyên tử ở dưới trong cột cũng cho acid mạnh hơn. Giá trị của hydrogen fluoride lấy từ Tập P2, của hydrogen chloride được làm tròn từ một bảng mở [@reich2024], các giá trị khác từ IUPAC [@iupac2026].
 :::
 
 Ethanethiol, $\ce{CH3CH2SH}$, có 10,61 và ethanol có 15,93. Như thế là gấp 200 000 lần. Hai lí do cùng làm việc. Nguyên tử lưu huỳnh to hơn, nên điện tích có nhiều chỗ hơn và các phần của nó đẩy nhau ít hơn. Và liên kết S-H yếu hơn liên kết O-H, nên ngay từ đầu proton đã tốn ít hơn. Trong một cột, hai lí do này thắng độ âm điện.
@@ -56,7 +56,7 @@ Câu thứ ba là: *có gì kéo* điện tích từ bên cạnh không? 2,2,2-T
 
 ## Orbital {#sec:whe-orbital}
 
-Thứ tư là thứ ít người biết nhất. Hãy nhìn ba acid mà lần nào proton cũng rời đi từ carbon: ethyne, ethene và methane. Nguyên tử thì như nhau, không có chia sẻ, và không có gì kéo. Vậy mà chúng cách xa nhau: ethyne có 25, ethene 44 và methane khoảng 60 [@libretextsalkynes2026]. Không ai đo được những giá trị như thế trong nước, và với ethene và methane, các sách khác in những con số khác.
+Thứ tư là thứ ít người biết nhất. Hãy nhìn ba acid mà lần nào proton cũng rời đi từ carbon: ethyne, ethene và methane. Nguyên tử thì như nhau, không có chia sẻ, và không có gì kéo. Vậy mà chúng cách xa nhau: ethyne có 25, ethene 44 [@libretextsacetylide2026] và methane khoảng 56 [@wikipediacarbanion2026]. Không ai đo được những giá trị như thế trong nước, và với ethene và methane, các sách khác in những con số khác.
 
 Cái khác nhau là chỗ của cặp electron ở lại. Trong methane, nguyên tử carbon có bốn liên kết như nhau, và theo hình ảnh ở Tập P1, Chương 12, mỗi liên kết có một phần orbital 2s và ba phần 2p. Trong ethene có ba liên kết như vậy, nên mỗi liên kết có một phần ba của s. Trong ethyne có hai, và mỗi liên kết có một nửa. Khi proton đi, cặp electron của nó ở lại trong một orbital có 25, 33 hay 50 phần trăm s. Vì sao nhiều s hơn thì tốt hơn? @fig:whe-close-in cho thấy electron có thể ở đâu trong hai orbital.
 
@@ -67,7 +67,7 @@ Bên trái là khả năng tìm thấy electron ở mỗi khoảng cách tính t
 Ngọn đồi lớn của orbital s còn nằm xa hơn cả ngọn đồi của orbital p. Ngọn đồi nhỏ bên trái mới làm nên chỗ khác. Ở đó electron nằm bên trong lớp trong cùng và cảm thấy gần trọn lực kéo của hạt nhân. Trong mô hình này, cứ 100 lần nhìn thì 3 lần thấy electron s ở trong vòng 0,15 Å quanh hạt nhân, còn với electron p thì chỉ 0,3 lần. Vậy electron s được giữ tốt hơn electron p, và một cặp được giữ tốt hơn khi orbital của nó có nhiều s hơn.
 
 ::: pitfall pit:whe-holders-fight (Bốn thứ có thể chỉ về những hướng khác nhau)
-Ethyne có điện tích trên carbon, ammonia có trên nitơ. Câu hỏi thứ nhất nói rằng ammonia là acid mạnh hơn. Nhưng ethyne có 25 còn ammonia có 35. Orbital đã thắng nguyên tử, thắng mười luỹ thừa của mười. Vậy bốn câu hỏi là một cách nhìn, chứ không phải một danh sách mà câu trả lời đầu tiên lúc nào cũng thắng. Khi hai thứ chỉ về hai hướng khác nhau, hãy tra con số.
+Ethyne có điện tích trên carbon, ammonia có trên nitơ. Câu hỏi thứ nhất nói rằng ammonia là acid mạnh hơn. Nhưng ethyne có 25 còn ammonia có 35 [@wikipediaalkyne2026]. Orbital đã thắng nguyên tử, thắng mười luỹ thừa của mười. Vậy bốn câu hỏi là một cách nhìn, chứ không phải một danh sách mà câu trả lời đầu tiên lúc nào cũng thắng. Khi hai thứ chỉ về hai hướng khác nhau, hãy tra con số.
 :::
 
 ## Khi base không mang điện tích {#sec:whe-bases}
@@ -96,14 +96,14 @@ Hãy so hai proton qua từng câu hỏi. Khi mọi câu trả lời cùng chỉ
 Bạn có thể thử mắt mình với @fig:whe-ladder-of-twenty. Hình có hai mươi acid của tập này. Hãy che nửa bên phải, chọn hai acid mà vạch của chúng cách xa nhau, nhìn các công thức, và đoán xem chất nào mạnh hơn.
 
 ::: figure fig:whe-ladder-of-twenty {fig=o1-03-ladder-of-twenty width=1}
-Hai mươi acid trên một thang. Mỗi vạch của thang là một bậc mười luỹ thừa của mười. Màu và chữ cái cho biết nguyên tử giữ cặp electron sau khi proton đã đi. Các giá trị từ [@iupac2026], [@libretextsacids2026], [@libretextsalkynes2026] và Tập P2. Các chấm rỗng là những acid yếu có giá trị từ một quyển sách giáo khoa, không phải từ bảng của IUPAC.
+Hai mươi acid trên một thang. Mỗi vạch của thang là một bậc mười luỹ thừa của mười. Màu và chữ cái cho biết nguyên tử giữ cặp electron sau khi proton đã đi. Các giá trị từ [@iupac2026], [@reich2024], [@wikipediahydrogencyanide2026], [@libretextsacetylide2026], [@wikipediaalkyne2026], [@wikipediacarbanion2026] và Tập P2. Các chấm rỗng là những acid yếu mà giá trị là một ước lượng, không phải từ bảng của IUPAC.
 :::
 
-Nhìn cái thang một lần là thấy sơ đồ của cả môn học. Phần lớn các acid có điện tích trên carbon nằm ở đầu xa. Giữa methane và hydrogen chloride là 67 luỹ thừa của mười, và phần lớn quãng ấy đến từ câu hỏi một cặp electron nằm ở đâu.
+Nhìn cái thang một lần là thấy sơ đồ của cả môn học. Phần lớn các acid có điện tích trên carbon nằm ở đầu xa. Giữa methane và hydrogen chloride là 63 luỹ thừa của mười, và phần lớn quãng ấy đến từ câu hỏi một cặp electron nằm ở đâu.
 
 ::: check chk:whe-holders
 1. Trong mỗi cặp ở @fig:whe-check-holder có một acid mạnh hơn hẳn. Đó là acid nào, và thứ nào trong bốn thứ quyết định?
-2. Hydrogen cyanide, H-C≡N, có $\mathrm{p}K_\mathrm{a} = 9{,}31$, dù điện tích của ion nằm trên carbon. Những thứ nào giúp sức?
+2. Hydrogen cyanide, H-C≡N, có $\mathrm{p}K_\mathrm{a} = 9{,}21$, dù điện tích của ion nằm trên carbon. Những thứ nào giúp sức?
 3. Phenol có 9,99 và benzenethiol có 6,62. Thiol mạnh hơn bao nhiêu lần?
 4. Một người bạn nói: "Ethanol là acid yếu, vậy ethoxide là base yếu." Hãy sửa lại câu ấy.
 5. Giá trị của propanoic acid cao hơn của ethanoic acid 0,12. Đây có phải là một câu hỏi hay cho bốn thứ này không?

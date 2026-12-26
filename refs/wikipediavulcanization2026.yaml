@@ -3,9 +3,10 @@ type: web
 title: "Vulcanization"
 publisher: Wikipedia
 year: 2026
-url: "https://en.wikipedia.org/wiki/Vulcanization"
+url: https://en.wikipedia.org/wiki/Vulcanization
 accessed: 2026-12-25
 open: true
-note: "The name, Thomas Hancock, the older use of rubber in Mexico and Central America, and the bridges of sulfur. The sources of the page were not opened."
+note: "Read in the version with the number 1381231317. The story of the hot pan in 1839, the two patents, and the uses. For M1/13: The name, Thomas Hancock, the older use of rubber in Mexico and Central America, and the bridges of sulfur. The sources of the page were not opened."
 uses:
+  M1/06: "The history of rubber with sulfur."
   M1/13: "The history of the ties of sulfur."

@@ -1,0 +1,71 @@
+# I2, chapter 12. The two ways of an exchange: one out first (five neighbours for a moment) or one in first (seven). The energies are drawn, not measured:
+# passes at 1 and 0.86 and a valley at 0.72 of the first pass, joined by halves of a cosine, as in figs/I2/i2-12-ways.py.
+inputs:
+  - key: way
+    label: {en: "Way: 1 is one out first, 2 is one in first", vi: "Đường: 1 là một ra trước, 2 là một vào trước"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: s
+    label: {en: "How far the exchange has gone", vi: "Sự thay thế đã đi được bao xa"}
+    min: 0
+    max: 100
+    step: 2
+    start: 0
+  - key: c
+    label: {en: "Newcomers in the water", vi: "Số phối tử mới trong nước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: near
+    label: {en: "Neighbours of the metal", vi: "Số láng giềng của kim loại"}
+    unit: ""
+    digits: 0
+  - key: energy
+    label: {en: "Energy, as a part of the first pass", vi: "Năng lượng, so với đèo thứ nhất"}
+    unit: ""
+    digits: 2
+  - key: rate
+    label: {en: "Rate, against the rate with one newcomer", vi: "Tốc độ, so với khi có một phối tử mới"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Six old neighbours. The newcomer is in the water."
+    vi: "Sáu láng giềng cũ. Phối tử mới còn ở trong nước."
+  up5:
+    en: "The bond to one old ligand gets longer. The newcomer has no part in this step."
+    vi: "Liên kết với một phối tử cũ dài ra. Phối tử mới không tham gia bước này."
+  up7:
+    en: "The newcomer pushes in while all six old ones are still there. It has a part in this step."
+    vi: "Phối tử mới chen vào khi cả sáu phối tử cũ vẫn còn đó. Nó tham gia bước này."
+  five:
+    en: "Five for a moment, in a shallow valley between two passes."
+    vi: "Năm láng giềng trong khoảnh khắc, ở một thung lũng nông giữa hai đèo."
+  seven:
+    en: "Seven for a moment, in a shallow valley between two passes."
+    vi: "Bảy láng giềng trong khoảnh khắc, ở một thung lũng nông giữa hai đèo."
+  end:
+    en: "Six again, and one of them is new. From the end alone you cannot see which way it was."
+    vi: "Lại sáu láng giềng, và một trong số đó là mới. Chỉ nhìn kết quả thì không thấy được đã đi đường nào."
+# Half-way between two stops the curve is at the mean of both heights.
+checks:
+  - in: {way: 1, s: 0, c: 1}
+    out: {near: 6, energy: 0, rate: 1, say: start}
+  - in: {way: 1, s: 24, c: 3}
+    out: {near: 6, energy: 0.5, rate: 1, say: up5}
+  - in: {way: 2, s: 24, c: 3}
+    out: {near: 6, energy: 0.5, rate: 3, say: up7}
+  - in: {way: 1, s: 42, c: 2}
+    out: {near: 5, energy: 0.86, rate: 1, say: five}
+  - in: {way: 1, s: 50, c: 4}
+    out: {near: 5, energy: 0.72, rate: 1, say: five}
+  - in: {way: 2, s: 58, c: 4}
+    out: {near: 7, energy: 0.79, rate: 4, say: seven}
+  - in: {way: 2, s: 76, c: 2}
+    out: {near: 6, energy: 0.43, rate: 2, say: end}
+  - in: {way: 1, s: 100, c: 1}
+    out: {near: 6, energy: 0, rate: 1, say: end}

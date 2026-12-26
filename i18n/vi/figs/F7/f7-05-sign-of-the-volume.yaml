@@ -1,0 +1,4 @@
+"the start": "lúc đầu"
+"after a turn": "sau một phép quay"
+"after a mirror": "sau một phép gương"
+"Three boxes with the arrows x, y and z as edges. A bent arrow round the tip of z leads from x to y. At the start and after a turn it goes against the clock, seen from the tip of z, and the volume is plus 1. After a mirror y points to the other side, the bent arrow goes with the clock, and the volume is minus 1.": "Ba cái hộp có các mũi tên x, y và z làm cạnh. Một mũi tên cong quanh đầu của z dẫn từ x đến y. Lúc đầu và sau một phép quay, nhìn từ đầu của z, nó đi ngược chiều kim đồng hồ, và thể tích là cộng 1. Sau một phép gương, y chỉ sang phía kia, mũi tên cong đi thuận chiều kim đồng hồ, và thể tích là trừ 1."

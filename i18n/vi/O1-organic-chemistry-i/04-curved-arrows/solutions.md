@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/04-curved-arrows/solutions.md
-source_hash: 7f96e317
+source_hash: 5f5f6f45
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -263,7 +263,7 @@ Trong methanol, nguyên tử nào cũng đầy. Số đếm của một nguyên 
 1. Ba vạch C-H, một vạch C-O, một vạch O-H và hai cặp electron riêng. Đó là 7 cặp, và $7 \times 2 = 14$ electron: $4 + 4 + 6$.
 2. Carbon và oxygen có 8 electron, và mỗi nguyên tử hydrogen có 2. Một cặp electron mà nguyên tử không có phần thì thêm vào 2, và nguyên tử vượt giới hạn. Một mũi tên đơn lẻ không lấy cặp nào khác khỏi nguyên tử này. Nếu mũi tên lấy cặp từ một vạch của chính nguyên tử ấy, thì nó đã có phần trong cặp này rồi.
 3. Vậy một cặp electron chỉ đi được đến nguyên tử mà nó đã thuộc về. Cặp electron riêng thì đã ở đó, và không cần mũi tên nào. Mỗi vạch trong năm vạch đi được về một trong hai đầu của nó, nên có $5 \times 2 = 10$ mũi tên. Các loại là: C-H đến C, C-H đến H, C-O đến C, C-O đến O, O-H đến O và O-H đến H.
-4. Từ C-O đến O, cặp electron tạo ra $\ce{OH-}$, và acid ứng với nó là nước với 14,00. Từ O-H đến O, nó tạo ra $\ce{CH3O-}$, và acid ứng với nó là methanol với khoảng 15,5. Một cặp ở carbon sẽ thuộc về một acid có khoảng 60. Một cặp ở hydrogen tạo ra $\ce{H-}$, một trong những base mạnh nhất có được. Vậy oxygen là nhà tốt hơn, và ngay cả ở đây các con số cũng cao: trong methanol, không mũi tên nào trong hai mũi tên ấy tự xảy ra với phần đáng kể.
+4. Từ C-O đến O, cặp electron tạo ra $\ce{OH-}$, và acid ứng với nó là nước với 14,00. Từ O-H đến O, nó tạo ra $\ce{CH3O-}$, và acid ứng với nó là methanol với khoảng 15,5. Một cặp ở carbon sẽ thuộc về một acid có khoảng 56. Một cặp ở hydrogen tạo ra $\ce{H-}$, một trong những base mạnh nhất có được. Vậy oxygen là nhà tốt hơn, và ngay cả ở đây các con số cũng cao: trong methanol, không mũi tên nào trong hai mũi tên ấy tự xảy ra với phần đáng kể.
 5. Một cặp electron riêng của oxygen đi được đến proton, vì proton có 0 electron và có chỗ cho 2. Khi ấy mũi tên từ C-O đến O tạo ra nước thay vì $\ce{OH-}$. Acid ứng với nó là $\ce{H3O+}$ với 0,0, nên ngôi nhà tốt hơn 14 luỹ thừa của mười. Đây là giai đoạn đầu của @fig:psh-acid-back.
 :::
 
@@ -340,7 +340,7 @@ Có nhiều câu trả lời đúng. Câu của bạn tốt nếu sổ thu chi k
 :::
 
 ::: solution exr:psh-mix-two-chains
-1. Nguyên tử carbon có bốn vạch, và vạch thứ năm sẽ đưa nó lên 10 electron. Phải có một cặp ra đi trong cùng giai đoạn. Cặp của một vạch C-H có thể về với hydrogen, và cặp của vạch C-C có thể về với nguyên tử carbon kia. Cách thứ nhất tạo ra $\ce{H-}$, cách thứ hai tạo ra $\ce{CH3-}$, mà acid của nó là methane với khoảng 60. Đó là hai ngôi nhà tồi nhất bạn từng gặp đến giờ. Vậy có hai mũi tên thì qua được sổ thu chi, mà vẫn chẳng có gì xảy ra.
+1. Nguyên tử carbon có bốn vạch, và vạch thứ năm sẽ đưa nó lên 10 electron. Phải có một cặp ra đi trong cùng giai đoạn. Cặp của một vạch C-H có thể về với hydrogen, và cặp của vạch C-C có thể về với nguyên tử carbon kia. Cách thứ nhất tạo ra $\ce{H-}$, cách thứ hai tạo ra $\ce{CH3-}$, mà acid của nó là methane với khoảng 56. Đó là hai ngôi nhà tồi nhất bạn từng gặp đến giờ. Vậy có hai mũi tên thì qua được sổ thu chi, mà vẫn chẳng có gì xảy ra.
 2. Mũi tên đi từ một cặp electron riêng của oxygen đến một nguyên tử silicon. Oxygen cho một cặp và lên +1. Silicon nhận một cặp và xuống −1. Tổng vẫn là 0.
 3. *Giai đoạn hai:* một mũi tên từ vạch Si-Si đến nguyên tử silicon kia. Nguyên tử silicon thứ nhất trở về 0, và ion $\ce{SiH3-}$ tự do. *Giai đoạn ba:* một mũi tên từ cặp electron riêng của $\ce{SiH3-}$ đến một nguyên tử hydrogen ở nguyên tử oxygen có dấu cộng, và một mũi tên từ vạch O-H ấy đến oxygen. *Tổng:* $\ce{Si2H6 + H2O -> SiH4 + SiH3OH}$.
 4. Nước phá Si-Si và O-H: $199 + 463 = 662$ kJ. Liên kết mới là Si-H và Si-O: $323 + 466 = 789$ kJ. Vậy một mol toả ra 127 kJ nhiệt.

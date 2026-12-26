@@ -1,0 +1,14 @@
+key: roberts1986
+type: article
+authors: [Paul V. Roberts, Mark N. Goltz, Douglas M. Mackay]
+title: "A natural gradient experiment on solute transport in a sand aquifer: 3. Retardation estimates and mass balances for organic solutes"
+journal: "Water Resources Research"
+volume: 22
+number: 13
+year: 1986
+pages: "2047-2058"
+doi: 10.1029/WR022i013p02047
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "The retardation factors that were measured at Borden, and that they grew with time."

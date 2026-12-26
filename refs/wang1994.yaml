@@ -1,0 +1,14 @@
+key: wang1994
+type: article
+authors: [Yu-Sheng Wang, Caroline S. Byrd, Morton A. Barlaz]
+title: "Anaerobic biodegradability of cellulose and hemicellulose in excavated refuse samples using a biochemical methane potential assay"
+journal: "Journal of Industrial Microbiology"
+volume: 13
+number: 3
+year: 1994
+pages: "147-153"
+doi: 10.1007/bf01583999
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/12: "How much of the cellulose in old waste can still become methane."
