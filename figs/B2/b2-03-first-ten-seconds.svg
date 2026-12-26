@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-03-first-ten-seconds from figs/B2/b2-03-store.py, function ten; fig:adp-ten-seconds -->
-<metadata id="m3-figure">{"name": "b2-03-first-ten-seconds", "source": "figs/B2/b2-03-store.py", "function": "ten", "labels": ["fig:adp-ten-seconds"], "sha256": "7e5c6852051e9c9893b4cb5bb6cc238d9dfe05aa6e799d4ff7384a02a2f18a85", "kind": "graph", "alt": "A graph over ten seconds. Phosphocreatine falls in a nearly straight line from 35.7 to 6.0 millimoles for one litre. ATP stays near 8. A dashed line falls from 8.2 to zero in less than three seconds: ATP without the store."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-first-ten-seconds", "source": "figs/B2/b2-03-store.py", "function": "ten", "labels": ["fig:adp-ten-seconds"], "sha256": "6d6b69455c7c17834be6cc3b73d215bfcd6915729806dc0ea00b4bf70c484f06", "kind": "graph", "alt": "A graph over ten seconds. Phosphocreatine falls in a nearly straight line from 35.7 to 6.0 millimoles for one litre. ATP stays near 8. A dashed line falls from 8.2 to zero in less than three seconds: ATP without the store."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure a3-01-selector-before-or-after from figs/A3/a3-01-selector-before-or-after.py, function order; fig:ins-order -->
-<metadata id="m3-figure">{"name": "a3-01-selector-before-or-after", "source": "figs/A3/a3-01-selector-before-or-after.py", "function": "order", "labels": ["fig:ins-order"], "sha256": "e4da9fe76b0f5d690f9904c7944bc1ff1cf1f5185e82bff373089e5fb7a07682", "kind": "drawing", "alt": "Two rows. Above: a lamp, a selector, one green ray through a cup, one detector. Below: a lamp, light of six colours goes through the cup together, then a selector parts them, and a row of six detectors takes one colour each."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-selector-before-or-after", "source": "figs/A3/a3-01-selector-before-or-after.py", "function": "order", "labels": ["fig:ins-order"], "sha256": "3a2a1dc2c836889c774759394daef3216bdc45bab132b49c5dd8502a953fb7e8", "kind": "drawing", "alt": "Two rows. Above: a lamp, a selector, one green ray through a cup, one detector. Below: a lamp, light of six colours goes through the cup together, then a selector parts them, and a row of six detectors takes one colour each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

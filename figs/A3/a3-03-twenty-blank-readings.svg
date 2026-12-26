@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-03-twenty-blank-readings from figs/A3/a3-03-blanks.py, function twenty; fig:det-twenty -->
-<metadata id="m3-figure">{"name": "a3-03-twenty-blank-readings", "source": "figs/A3/a3-03-blanks.py", "function": "twenty", "labels": ["fig:det-twenty"], "sha256": "2344ebe2e4ff71b71da9a5af010f792f30d6e03d10e360063cdd363cc1e5cc83", "kind": "graph", "alt": "Twenty hollow dots in the order in which they were read, scattered between 36.9 and 43.7 counts about a broken line at 40. The twelfth is filled orange and is the highest, with 43.7 counts."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-twenty-blank-readings", "source": "figs/A3/a3-03-blanks.py", "function": "twenty", "labels": ["fig:det-twenty"], "sha256": "ebd699a3242a5c9fc1d0bc27061acc9b3d6e0581fd40b8cbb1410d2a27392e08", "kind": "graph", "alt": "Twenty hollow dots in the order in which they were read, scattered between 36.9 and 43.7 counts about a broken line at 40. The twelfth is filled orange and is the highest, with 43.7 counts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

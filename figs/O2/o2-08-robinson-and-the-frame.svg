@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o2-08-robinson-and-the-frame from figs/O2/o2-08-robinson-and-the-frame.py, function frame; fig:mic-frame -->
-<metadata id="m3-figure">{"name": "o2-08-robinson-and-the-frame", "source": "figs/O2/o2-08-robinson-and-the-frame.py", "function": "frame", "labels": ["fig:mic-frame"], "sha256": "66557ea929e60bcbe100e33de542a2d068b750e0360f1f7329fd53a90c816ba4", "kind": "structure", "alt": "Left, two rings of six that share a side, with a C=O and a C=C in one of them. Right, an empty frame of four rings that share sides, three with six atoms and one with five. It has no other atom on it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-robinson-and-the-frame", "source": "figs/O2/o2-08-robinson-and-the-frame.py", "function": "frame", "labels": ["fig:mic-frame"], "sha256": "c130cc7fd0b3a41b19e0fadc5217498a56ed8734bc63e20af896c719c0be466f", "kind": "structure", "alt": "Left, two rings of six that share a side, with a C=O and a C=C in one of them. Right, an empty frame of four rings that share sides, three with six atoms and one with five. It has no other atom on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

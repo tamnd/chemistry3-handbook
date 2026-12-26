@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-06-same-work-more-sugar from figs/B2/b2-06-price.py, function two_roads; fig:fer-same-work -->
-<metadata id="m3-figure">{"name": "b2-06-same-work-more-sugar", "source": "figs/B2/b2-06-price.py", "function": "two_roads", "labels": ["fig:fer-same-work"], "sha256": "59dca5bcc677dc28402e2176e59749ffba91a296bf72846284e0158948f77702", "kind": "graph", "alt": "Two roads to 60 ATP. Above, without oxygen, thirty hexagons of glucose. Below, with oxygen, two hexagons."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-same-work-more-sugar", "source": "figs/B2/b2-06-price.py", "function": "two_roads", "labels": ["fig:fer-same-work"], "sha256": "8210da55e9447c80bb00eab75e877ec795ad61bde8307303b58703c5662fee72", "kind": "graph", "alt": "Two roads to 60 ATP. Above, without oxygen, thirty hexagons of glucose. Below, with oxygen, two hexagons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

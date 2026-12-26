@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="120.99pt" viewBox="0 0 378.07 120.99">
 <!-- figure o1-07-three-views-hill from figs/O1/o1-07-three-views-hill.py, function views; fig:hil-three-views-hill -->
-<metadata id="m3-figure">{"name": "o1-07-three-views-hill", "source": "figs/O1/o1-07-three-views-hill.py", "function": "views", "labels": ["fig:hil-three-views-hill"], "sha256": "e3e35dd0337198b9f59dcd03656dfc0be1c6b17c34ef0902219831cd8aac1fbd", "kind": "three-views", "sidecar": "8172453a6484d7a69adc08b1d5a3794234c0cdcf60bd2d88c7559a36fc6c8beb", "alt": "One event in three views. What you see: a glow stick that shines in a glass of warm water. What the particles do: two particles meet hard and are joined for a moment, among others that pass by. What the symbols say: a line of energy that rises over a hill and falls to a lower place, with a point on its top."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-three-views-hill", "source": "figs/O1/o1-07-three-views-hill.py", "function": "views", "labels": ["fig:hil-three-views-hill"], "sha256": "f15206e17dfa8c745d979c5d72d24861db8542f646a273265e88aa1b2d6993cf", "kind": "three-views", "sidecar": "8172453a6484d7a69adc08b1d5a3794234c0cdcf60bd2d88c7559a36fc6c8beb", "alt": "One event in three views. What you see: a glow stick that shines in a glass of warm water. What the particles do: two particles meet hard and are joined for a moment, among others that pass by. What the symbols say: a line of energy that rises over a hill and falls to a lower place, with a point on its top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-06-three-views-foam from figs/B2/b2-06-trays.py, function views; fig:fer-three-views -->
-<metadata id="m3-figure">{"name": "b2-06-three-views-foam", "source": "figs/B2/b2-06-trays.py", "function": "views", "labels": ["fig:fer-three-views"], "sha256": "0d0e4c704dc4bbd8c49d9a57f09fa4688ded1f4379b6a134bc0e82942c11a41f", "kind": "three-views", "alt": "Three panels. What you see: a cup of water with a layer of foam. What is there: yeast cells between which bubbles of carbon dioxide and molecules of ethanol move. What one writes: one glucose gives two ethanol and two carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-three-views-foam", "source": "figs/B2/b2-06-trays.py", "function": "views", "labels": ["fig:fer-three-views"], "sha256": "d8b89c84d19fe403a69151c643bfde81629e3f9a887ef2482dc2bacc5af18a09", "kind": "three-views", "alt": "Three panels. What you see: a cup of water with a layer of foam. What is there: yeast cells between which bubbles of carbon dioxide and molecules of ethanol move. What one writes: one glucose gives two ethanol and two carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

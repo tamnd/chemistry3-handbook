@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.98pt" height="180.07pt" viewBox="0 0 374.98 180.07">
 <!-- figure a3-01-three-views-reading from figs/A3/a3-01-three-views-reading.py, function views; fig:ins-three-views -->
-<metadata id="m3-figure">{"name": "a3-01-three-views-reading", "source": "figs/A3/a3-01-three-views-reading.py", "function": "views", "labels": ["fig:ins-three-views"], "sha256": "b179801cd0148f6809090a400227ea4fb7b396e7de0970993b58619afc7c2315", "kind": "three-views", "alt": "Three views. What you see: a lamp shines through a cup with a blue drink. What the particles do: seven arrows of light enter from the left among blue dots, which are molecules of the dye. Three arrows end at a dot, and four come out on the right. What the symbols say: a screen with y = 0.24, and under it A = minus log T."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-three-views-reading", "source": "figs/A3/a3-01-three-views-reading.py", "function": "views", "labels": ["fig:ins-three-views"], "sha256": "44a02da94544e633f24e197caead09b8bf325bed02581178aee890793b8aad95", "kind": "three-views", "alt": "Three views. What you see: a lamp shines through a cup with a blue drink. What the particles do: seven arrows of light enter from the left among blue dots, which are molecules of the dye. Three arrows end at a dot, and four come out on the right. What the symbols say: a screen with y = 0.24, and under it A = minus log T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

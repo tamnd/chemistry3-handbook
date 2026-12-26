@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-04-pocket from figs/B2/b2-04-pocket.py, function draw; fig:nad-pocket -->
-<metadata id="m3-figure">{"name": "b2-04-pocket", "source": "figs/B2/b2-04-pocket.py", "function": "draw", "labels": ["fig:nad-pocket"], "sha256": "8d6e05e191e9339615d909b7b8576c7e11c3eaa8a6d911ae683fb7ace01d2a5a", "kind": "molecule-3d", "alt": "A long molecule lies from left to right in a tangle of grey line. Its left end is adenine, held at two OH of a sugar by aspartate 51. In the middle are two phosphates. Its right end is the working ring. Beside this ring lies the small guest, and a dotted line of 3.3 angstrom joins them. Histidine 192 and the arginines 105 and 168 stand around the guest."}</metadata>
+<metadata id="m3-figure">{"name": "b2-04-pocket", "source": "figs/B2/b2-04-pocket.py", "function": "draw", "labels": ["fig:nad-pocket"], "sha256": "a9856e7b03fc13653d262595746f75779e766743a5fff47f6dba9469e86e1fbc", "kind": "molecule-3d", "alt": "A long molecule lies from left to right in a tangle of grey line. Its left end is adenine, held at two OH of a sugar by aspartate 51. In the middle are two phosphates. Its right end is the working ring. Beside this ring lies the small guest, and a dotted line of 3.3 angstrom joins them. Histidine 192 and the arginines 105 and 168 stand around the guest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

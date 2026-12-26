@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure a3-01-multiplier-stairs from figs/A3/a3-01-multiplier-stairs.py, function stairs; fig:ins-stairs -->
-<metadata id="m3-figure">{"name": "a3-01-multiplier-stairs", "source": "figs/A3/a3-01-multiplier-stairs.py", "function": "stairs", "labels": ["fig:ins-stairs"], "sha256": "416763959589932a71231490bf45e75ea1448dc5d82f06f489f140750d07810e", "kind": "drawing", "alt": "A glass tube with ten slanting plates in two rows. A photon hits a layer at the left end and frees one electron. It flies to plate 1, and four leave it. Sixteen leave plate 2, and 64 leave plate 3. Behind plate 10 about a million electrons fall on the last wire at the right."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-multiplier-stairs", "source": "figs/A3/a3-01-multiplier-stairs.py", "function": "stairs", "labels": ["fig:ins-stairs"], "sha256": "508dab8cf03d669b8dc74628fd6269c5355c76a57c9834ca27301da39470d603", "kind": "drawing", "alt": "A glass tube with ten slanting plates in two rows. A photon hits a layer at the left end and frees one electron. It flies to plate 1, and four leave it. Sixteen leave plate 2, and 64 leave plate 3. Behind plate 10 about a million electrons fall on the last wire at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

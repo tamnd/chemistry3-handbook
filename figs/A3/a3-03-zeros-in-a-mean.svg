@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-zeros-in-a-mean from figs/A3/a3-03-report.py, function zeros; fig:det-zeros -->
-<metadata id="m3-figure">{"name": "a3-03-zeros-in-a-mean", "source": "figs/A3/a3-03-report.py", "function": "zeros", "labels": ["fig:det-zeros"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "graph", "alt": "Three panels with the same ten wells. Six filled dots at 1.9, 2.2, 2.4, 3.0, 3.5 and 5.0 are the same in all. Four hollow dots lie at zero in the left panel, at 0.8 in the middle and at 1.6 in the right one. A line marks the mean: 1.8, 2.1 and 2.4."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-zeros-in-a-mean", "source": "figs/A3/a3-03-report.py", "function": "zeros", "labels": ["fig:det-zeros"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "graph", "alt": "Three panels with the same ten wells. Six filled dots at 1.9, 2.2, 2.4, 3.0, 3.5 and 5.0 are the same in all. Four hollow dots lie at zero in the left panel, at 0.8 in the middle and at 1.6 in the right one. A line marks the mean: 1.8, 2.1 and 2.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

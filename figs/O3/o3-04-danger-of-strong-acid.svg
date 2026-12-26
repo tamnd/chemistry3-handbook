@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure o3-04-danger-of-strong-acid from figs/O3/o3-04-danger-of-strong-acid.py, function signs; fig:sup-danger -->
-<metadata id="m3-figure">{"name": "o3-04-danger-of-strong-acid", "source": "figs/O3/o3-04-danger-of-strong-acid.py", "function": "signs", "labels": ["fig:sup-danger"], "sha256": "c0e4a6d30b42eae01400c99919d7cfeac74f48b1e078b77cd4bc74306c139a0b", "kind": "drawing", "alt": "Two square signs with a red border, standing on a corner. The first shows a liquid that eats a hand and a metal bar. The second shows an exclamation mark. Beside them: eats skin and metal; its vapour harms the lungs."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-danger-of-strong-acid", "source": "figs/O3/o3-04-danger-of-strong-acid.py", "function": "signs", "labels": ["fig:sup-danger"], "sha256": "4ed072c9df753bf674b9d39c16b41440a56323d374fc546d22f2ddfc2de8db5e", "kind": "drawing", "alt": "Two square signs with a red border, standing on a corner. The first shows a liquid that eats a hand and a metal bar. The second shows an exclamation mark. Beside them: eats skin and metal; its vapour harms the lungs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

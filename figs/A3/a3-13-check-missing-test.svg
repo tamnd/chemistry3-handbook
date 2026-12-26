@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure a3-13-check-missing-test from figs/A3/a3-13-paper.py, function missing; fig:vad-check-missing -->
-<metadata id="m3-figure">{"name": "a3-13-check-missing-test", "source": "figs/A3/a3-13-paper.py", "function": "missing", "labels": ["fig:vad-check-missing"], "sha256": "df190a2625287441d597217170b7719e405338dcb9b06d56e63a2492783998eb", "kind": "drawing", "alt": "Two cards. The left one is the summary of a method for vitamin C in juice, with four claims: the line holds from 5 to 100 milligrams in a litre; it sees 0.5; it repeats to 2 percent; it is right for all juices. The right one lists the tests in the text: six repeats of one orange juice, five standards in water, ten blanks."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-check-missing-test", "source": "figs/A3/a3-13-paper.py", "function": "missing", "labels": ["fig:vad-check-missing"], "sha256": "b7d4edb37eee74b94852dcf09194923cd3e6ed23b6e56a0d9944b049a1eb11f3", "kind": "drawing", "alt": "Two cards. The left one is the summary of a method for vitamin C in juice, with four claims: the line holds from 5 to 100 milligrams in a litre; it sees 0.5; it repeats to 2 percent; it is right for all juices. The right one lists the tests in the text: six repeats of one orange juice, five standards in water, ten blanks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

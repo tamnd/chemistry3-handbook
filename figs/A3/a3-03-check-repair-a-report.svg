@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.65pt" height="162.07pt" viewBox="0 0 330.65 162.07">
 <!-- figure a3-03-check-repair-a-report from figs/A3/a3-03-report.py, function repair; fig:det-check-report -->
-<metadata id="m3-figure">{"name": "a3-03-check-repair-a-report", "source": "figs/A3/a3-03-report.py", "function": "repair", "labels": ["fig:det-check-report"], "sha256": "db5d2e17d8425349e26e0cae6acb281e20cf628cca4212f1350eda84c2dfc10f", "kind": "drawing", "alt": "A report with four lines. A: manganese 7.3 plus or minus 0.5 micrograms in a litre. B: zinc not detected. C: copper 0. D: nickel not measured, bottle lost."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-check-repair-a-report", "source": "figs/A3/a3-03-report.py", "function": "repair", "labels": ["fig:det-check-report"], "sha256": "54c46bac23afca1bb19ea97899103252c086bfdb8df4d6a4b94b9cbfc28c1b8a", "kind": "drawing", "alt": "A report with four lines. A: manganese 7.3 plus or minus 0.5 micrograms in a litre. B: zinc not detected. C: copper 0. D: nickel not measured, bottle lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

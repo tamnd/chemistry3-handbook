@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-08-summary-near-and-far from figs/O2/o2-08-summary-near-and-far.py, function both; fig:mic-summary -->
-<metadata id="m3-figure">{"name": "o2-08-summary-near-and-far", "source": "figs/O2/o2-08-summary-near-and-far.py", "function": "both", "labels": ["fig:mic-summary"], "sha256": "08a8f2afe880fa56cffef9d6a5f708370bcf8ec1c40a296e3478eeee85a4ea90", "kind": "mechanism", "alt": "Above, an enone with an orange ring at the C=O carbon and a blue dashed ring at the beta carbon. From the left R-Li and R-Mg-X come to the near door; from the right RS minus, R-NH2, R2Cu minus and a diester enolate come to the far door. Below left, two hills: a low one to the near product and a high one to the deeper valley of the far product. Below right, a product with the numbers 1 to 5 from C=O to C=O and the word H, E."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-summary-near-and-far", "source": "figs/O2/o2-08-summary-near-and-far.py", "function": "both", "labels": ["fig:mic-summary"], "sha256": "65e5710cf5ef00dd33772ed485a79af00e731baf3b05b82cbbe1d480f00e0c6e", "kind": "mechanism", "alt": "Above, an enone with an orange ring at the C=O carbon and a blue dashed ring at the beta carbon. From the left R-Li and R-Mg-X come to the near door; from the right RS minus, R-NH2, R2Cu minus and a diester enolate come to the far door. Below left, two hills: a low one to the near product and a high one to the deeper valley of the far product. Below right, a product with the numbers 1 to 5 from C=O to C=O and the word H, E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

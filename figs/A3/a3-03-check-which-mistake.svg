@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-check-which-mistake from figs/A3/a3-03-mistakes.py, function stories; fig:det-check-mistake -->
-<metadata id="m3-figure">{"name": "a3-03-check-which-mistake", "source": "figs/A3/a3-03-mistakes.py", "function": "stories", "labels": ["fig:det-check-mistake"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "drawing", "alt": "Four cards A to D, each with what is there and what is said. A: water without iron, and the report says iron found. B: soup with salt in it, and the cook says there is none. C: a cup with caffeine, and the test strip does not turn. D: copper with 50 micrograms in a litre, and the report says copper found, 58."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-check-which-mistake", "source": "figs/A3/a3-03-mistakes.py", "function": "stories", "labels": ["fig:det-check-mistake"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "drawing", "alt": "Four cards A to D, each with what is there and what is said. A: water without iron, and the report says iron found. B: soup with salt in it, and the cook says there is none. C: a cup with caffeine, and the test strip does not turn. D: copper with 50 micrograms in a litre, and the report says copper found, 58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

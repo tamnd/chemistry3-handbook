@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b2-06-summary-empty-trays from figs/B2/b2-06-travel.py, function ideas; fig:fer-summary -->
-<metadata id="m3-figure">{"name": "b2-06-summary-empty-trays", "source": "figs/B2/b2-06-travel.py", "function": "ideas", "labels": ["fig:fer-summary"], "sha256": "3847dcb142787571fa5ae2329c0f013de5eff7a04d7cd9a1cac6cc66539226ab", "kind": "drawing", "alt": "A map of ideas. In the middle: the trays must come round. It leads to few trays, glycolysis stops without them; to alcohol, carbon dioxide leaves first; to lactate, one step. Both lead to: 24 electrons are still in the products. From there: 2 ATP and not 30, and lactate is a fuel for the heart."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-summary-empty-trays", "source": "figs/B2/b2-06-travel.py", "function": "ideas", "labels": ["fig:fer-summary"], "sha256": "0fb379e042e97b0d37c48d7448bd3f66f63ddf9f579df0f2bbd75ff04538e7d3", "kind": "drawing", "alt": "A map of ideas. In the middle: the trays must come round. It leads to few trays, glycolysis stops without them; to alcohol, carbon dioxide leaves first; to lactate, one step. Both lead to: 24 electrons are still in the products. From there: 2 ATP and not 30, and lactate is a fuel for the heart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

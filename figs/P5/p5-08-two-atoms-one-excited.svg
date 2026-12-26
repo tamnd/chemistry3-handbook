@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure p5-08-two-atoms-one-excited from figs/P5/p5-08-two-atoms-one-excited.py, function draw; fig:fcp-two-floors -->
-<metadata id="m3-figure">{"name": "p5-08-two-atoms-one-excited", "source": "figs/P5/p5-08-two-atoms-one-excited.py", "function": "draw", "labels": ["fig:fcp-two-floors"], "sha256": "42ee59fa8612bae415d99cb8d6bb5874057afd836bc870a4b5c8c61a76f36d7b", "kind": "graph", "alt": "Two valleys against the length of the bond up to 600 picometres. The lower one ends at 12,441 per centimetre above the lowest level, at two iodine atoms in the lowest state. The upper one ends at 20,044, at one iodine atom in the lowest state and one with a star. Between the two ends an arrow with 7,603. The arrow of the light goes up at 267 picometres."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-two-atoms-one-excited", "source": "figs/P5/p5-08-two-atoms-one-excited.py", "function": "draw", "labels": ["fig:fcp-two-floors"], "sha256": "49d580301e80090dbecd4ca000ddd51e0058ec1d39592397304cb17a424d8ce7", "kind": "graph", "alt": "Two valleys against the length of the bond up to 600 picometres. The lower one ends at 12,441 per centimetre above the lowest level, at two iodine atoms in the lowest state. The upper one ends at 20,044, at one iodine atom in the lowest state and one with a star. Between the two ends an arrow with 7,603. The arrow of the light goes up at 267 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-01-real-flat-top from figs/A3/a3-01-real-flat-top.py, function top; fig:ins-real-top -->
-<metadata id="m3-figure">{"name": "a3-01-real-flat-top", "source": "figs/A3/a3-01-real-flat-top.py", "function": "top", "labels": ["fig:ins-real-top"], "sha256": "b55cc6564379525b08483be79e15963a1bcd9e953913ae4c4f04b20ac1512798", "kind": "graph", "alt": "Left: a measured signal against the time from 0 to 4 minutes, with a large peak between 2 and 3 minutes that is cut off at 3.82 million units. Right: the same peak from 2.2 to 3.0 minutes, drawn larger as points. The points of the top lie on a level line, 51 of them in a row."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-real-flat-top", "source": "figs/A3/a3-01-real-flat-top.py", "function": "top", "labels": ["fig:ins-real-top"], "sha256": "cc7c7d1f172bc131bb0ebaec1d7022022d1a843b56359a85c79172be1a135aac", "kind": "graph", "alt": "Left: a measured signal against the time from 0 to 4 minutes, with a large peak between 2 and 3 minutes that is cut off at 3.82 million units. Right: the same peak from 2.2 to 3.0 minutes, drawn larger as points. The points of the top lie on a level line, 51 of them in a row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

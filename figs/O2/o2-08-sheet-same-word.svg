@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure o2-08-sheet-same-word from figs/O2/o2-08-sheet-same-word.py, function same; fig:mic-same-word -->
-<metadata id="m3-figure">{"name": "o2-08-sheet-same-word", "source": "figs/O2/o2-08-sheet-same-word.py", "function": "same", "labels": ["fig:mic-same-word"], "sha256": "0e3a2d1cced337decbf5b9affead4b90da1bf7406a14dd8268c6f0083027e512", "kind": "drawing", "alt": "A table with eight rows. A blue column says who attacks, an orange column who leaves. 5: an amine attacks an aldehyde, water leaves, an imine stays. 7: water attacks an imine, the amine leaves. 11: an ylide attacks an aldehyde, the phosphorus group leaves with the oxygen atom. 12: an alcohol, a carboxylate leaves. 13: an alcohol, water leaves. 14: hydroxide, an alkoxide leaves. 15: an amine, an alcohol leaves. 16: water, an amine leaves."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-sheet-same-word", "source": "figs/O2/o2-08-sheet-same-word.py", "function": "same", "labels": ["fig:mic-same-word"], "sha256": "417f1f9a2347150ec481879b5d7d43915b6ee282d68266f13d996c54d1231953", "kind": "drawing", "alt": "A table with eight rows. A blue column says who attacks, an orange column who leaves. 5: an amine attacks an aldehyde, water leaves, an imine stays. 7: water attacks an imine, the amine leaves. 11: an ylide attacks an aldehyde, the phosphorus group leaves with the oxygen atom. 12: an alcohol, a carboxylate leaves. 13: an alcohol, water leaves. 14: hydroxide, an alkoxide leaves. 15: an amine, an alcohol leaves. 16: water, an amine leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

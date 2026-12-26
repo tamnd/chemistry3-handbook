@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-12-after-it-is-closed from figs/E2/e2-12-graphs.py, function closed; fig:wst-after -->
-<metadata id="m3-figure">{"name": "e2-12-after-it-is-closed", "source": "figs/E2/e2-12-graphs.py", "function": "closed", "labels": ["fig:wst-after"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Gas of a landfill against years since the beginning, from 0 to 100. Both curves rise for 20 years until the landfill is closed, and then fall. The wet one is higher at the end of filling and falls faster. A grey field covers the 30 years after closing. At its end the wet landfill still has 30 percent of its highest rate and the dry one 55."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-after-it-is-closed", "source": "figs/E2/e2-12-graphs.py", "function": "closed", "labels": ["fig:wst-after"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Gas of a landfill against years since the beginning, from 0 to 100. Both curves rise for 20 years until the landfill is closed, and then fall. The wet one is higher at the end of filling and falls faster. A grey field covers the 30 years after closing. At its end the wet landfill still has 30 percent of its highest rate and the dry one 55."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

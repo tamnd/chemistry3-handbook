@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-03-check-the-store from figs/B2/b2-03-store.py, function check; fig:adp-check-store -->
-<metadata id="m3-figure">{"name": "b2-03-check-the-store", "source": "figs/B2/b2-03-store.py", "function": "check", "labels": ["fig:adp-check-store"], "sha256": "7e5c6852051e9c9893b4cb5bb6cc238d9dfe05aa6e799d4ff7384a02a2f18a85", "kind": "graph", "alt": "Two graphs over ten seconds. In muscle 1 one line falls straight from 8.2 to zero in about two seconds. In muscle 2 one line falls from 35.7 towards zero in about nine seconds, and a second line stays at 8 until about eight seconds and then falls."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-check-the-store", "source": "figs/B2/b2-03-store.py", "function": "check", "labels": ["fig:adp-check-store"], "sha256": "6d6b69455c7c17834be6cc3b73d215bfcd6915729806dc0ea00b4bf70c484f06", "kind": "graph", "alt": "Two graphs over ten seconds. In muscle 1 one line falls straight from 8.2 to zero in about two seconds. In muscle 2 one line falls from 35.7 towards zero in about nine seconds, and a second line stays at 8 until about eight seconds and then falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

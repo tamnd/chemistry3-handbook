@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.13pt" height="162.07pt" viewBox="0 0 295.13 162.07">
 <!-- figure o1-07-there-and-back from figs/O1/o1-07-there-and-back.py, function hill; fig:hil-there-and-back -->
-<metadata id="m3-figure">{"name": "o1-07-there-and-back", "source": "figs/O1/o1-07-there-and-back.py", "function": "hill", "labels": ["fig:hil-there-and-back"], "sha256": "1f44584da46abbabfb7657fd63ab7c11b55372f93b6e6c403360bb5e1c9b53fd", "kind": "energy-profile", "alt": "A profile whose two ends have the same height. Iodide and R I at the left, R I and iodide at the right. An arrow of 75 kilojoule per mole goes up from each side to the same pass."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-there-and-back", "source": "figs/O1/o1-07-there-and-back.py", "function": "hill", "labels": ["fig:hil-there-and-back"], "sha256": "18b84dcccde88f90d37d2ba733e069ffbeac00d70b1fc52410a606f468302fd9", "kind": "energy-profile", "alt": "A profile whose two ends have the same height. Iodide and R I at the left, R I and iodide at the right. An arrow of 75 kilojoule per mole goes up from each side to the same pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

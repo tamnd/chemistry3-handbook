@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-05-dilution-helps-the-cut from figs/B2/b2-05-energy.py, function dilution; fig:gly-dilution -->
-<metadata id="m3-figure">{"name": "b2-05-dilution-helps-the-cut", "source": "figs/B2/b2-05-energy.py", "function": "dilution", "labels": ["fig:gly-dilution"], "sha256": "fadc61e57063d644e81c4228f7c36fd05ac9f63695cc51f3d3fb11d93ede8922", "kind": "graph", "alt": "The share that is cut against the amount at the start, from 1 mole per litre at the left to a tenth of a micromole at the right. The curve starts at 1 percent, passes 50 percent at 0.19 millimole per litre, and reaches 99 percent at 1 micromole per litre."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-dilution-helps-the-cut", "source": "figs/B2/b2-05-energy.py", "function": "dilution", "labels": ["fig:gly-dilution"], "sha256": "6a9edf627b37397de287a043e416851602452720df2b03c0b36a41f5975a62c3", "kind": "graph", "alt": "The share that is cut against the amount at the start, from 1 mole per litre at the left to a tenth of a micromole at the right. The curve starts at 1 percent, passes 50 percent at 0.19 millimole per litre, and reaches 99 percent at 1 micromole per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

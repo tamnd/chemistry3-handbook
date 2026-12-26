@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure o3-04-half-solvated from figs/O3/o3-04-half-solvated.py, function waters; fig:sup-half -->
-<metadata id="m3-figure">{"name": "o3-04-half-solvated", "source": "figs/O3/o3-04-half-solvated.py", "function": "waters", "labels": ["fig:sup-half"], "sha256": "41d728a90032abbdb96cb1c14c3483740d4cea4afacade2419aefa3457848eaa", "kind": "graph", "alt": "The heat of each added water molecule against its number, for three ions. Hydroxide falls from 113 to 41 kJ/mol over eight molecules, methoxide from 100 to 46 over four, chloride from 60 to 34 over seven. A dashed level line stands at 44.0 kJ/mol, liquid water."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-half-solvated", "source": "figs/O3/o3-04-half-solvated.py", "function": "waters", "labels": ["fig:sup-half"], "sha256": "64fa3289aa4623070b4b87bec6989a89e0b0f742d16139e0675b9a5a9e064b8a", "kind": "graph", "alt": "The heat of each added water molecule against its number, for three ions. Hydroxide falls from 113 to 41 kJ/mol over eight molecules, methoxide from 100 to 46 over four, chloride from 60 to 34 over seven. A dashed level line stands at 44.0 kJ/mol, liquid water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

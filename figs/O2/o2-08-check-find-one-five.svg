@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o2-08-check-find-one-five from figs/O2/o2-08-check-find-one-five.py, function four; fig:mic-check-one-five -->
-<metadata id="m3-figure">{"name": "o2-08-check-find-one-five", "source": "figs/O2/o2-08-check-find-one-five.py", "function": "four", "labels": ["fig:mic-check-one-five"], "sha256": "7822d92a00992fc0b95c51206ad8062d1ccfb26d5c66d724d7adc1f9526db29c", "kind": "structure", "alt": "Four molecules. A: a ring of six with C=O, and on the second carbon atom from it a CH group with two CO2Et groups. B: CH3-CH2-CO-CH(CH3)-CO2Et. C: CH3-CO-CH(CO2Et)-CH2-CH2-CO-CH3. D: a chain with an OH and two CH3 groups on one carbon atom, then CH2, then CO-CH3."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-check-find-one-five", "source": "figs/O2/o2-08-check-find-one-five.py", "function": "four", "labels": ["fig:mic-check-one-five"], "sha256": "5e5df097f0e45951b171c373fa817f658a514c831347a0e2467536427479f6a0", "kind": "structure", "alt": "Four molecules. A: a ring of six with C=O, and on the second carbon atom from it a CH group with two CO2Et groups. B: CH3-CH2-CO-CH(CH3)-CO2Et. C: CH3-CO-CH(CO2Et)-CH2-CH2-CO-CH3. D: a chain with an OH and two CH3 groups on one carbon atom, then CH2, then CO-CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

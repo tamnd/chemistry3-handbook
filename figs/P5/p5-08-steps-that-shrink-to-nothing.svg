@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure p5-08-steps-that-shrink-to-nothing from figs/P5/p5-08-steps-that-shrink-to-nothing.py, function draw; fig:fcp-steps -->
-<metadata id="m3-figure">{"name": "p5-08-steps-that-shrink-to-nothing", "source": "figs/P5/p5-08-steps-that-shrink-to-nothing.py", "function": "draw", "labels": ["fig:fcp-steps"], "sha256": "fc542976ba0dd810dea72404fb83d0d5e89e8e7ac542ead0f83e0a04b7ae73d9", "kind": "graph", "alt": "A tall ladder with the energy above the floor upwards. The rungs are 124 per centimetre apart at the bottom, 94 near number 18, 31 near number 50, and they crowd together below the end at 4,382. The rungs from 18 to 50 are violet, because these are the bands that we see. Above the end there are no rungs, and the two atoms are free."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-steps-that-shrink-to-nothing", "source": "figs/P5/p5-08-steps-that-shrink-to-nothing.py", "function": "draw", "labels": ["fig:fcp-steps"], "sha256": "8524e59b427fd48b29b65f4ff18846b6b3afbf3aca7017eac74ff1623acb9a4f", "kind": "graph", "alt": "A tall ladder with the energy above the floor upwards. The rungs are 124 per centimetre apart at the bottom, 94 near number 18, 31 near number 50, and they crowd together below the end at 4,382. The rungs from 18 to 50 are violet, because these are the bands that we see. Above the end there are no rungs, and the two atoms are free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

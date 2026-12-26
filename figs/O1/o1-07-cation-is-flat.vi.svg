@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure o1-07-cation-is-flat from figs/O1/o1-07-cation-is-flat.py, function flat; fig:hil-cation-is-flat -->
-<metadata id="m3-figure">{"name": "o1-07-cation-is-flat", "source": "figs/O1/o1-07-cation-is-flat.py", "function": "flat", "labels": ["fig:hil-cation-is-flat"], "sha256": "14b3a44953ffe4d03f436de0c7ef3c245db9bb5a6b7a0f5bb44d5ada7e6f3cd2", "kind": "molecule-3d", "sidecar": "171ede5cc43ef0a13f73c7bd9f2065ff17984b2c3622f3b014ffe7f7187057b5", "alt": "A carbon atom with three hydrogen atoms around it in one plane that is seen at a slant. The angle between two bonds is 120 degrees. Above and below the plane stands the outline of an empty orbital."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-cation-is-flat", "source": "figs/O1/o1-07-cation-is-flat.py", "function": "flat", "labels": ["fig:hil-cation-is-flat"], "sha256": "6ef49ba516a776e7b7d1a55525ecb77f7c37a417053e221ea6b52740af1d1fcc", "kind": "molecule-3d", "sidecar": "171ede5cc43ef0a13f73c7bd9f2065ff17984b2c3622f3b014ffe7f7187057b5", "alt": "A carbon atom with three hydrogen atoms around it in one plane that is seen at a slant. The angle between two bonds is 120 degrees. Above and below the plane stands the outline of an empty orbital."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

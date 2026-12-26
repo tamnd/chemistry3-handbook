@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o1-05-one-three-crowd from figs/O1/o1-05-one-three-crowd.py, function crowd; fig:trn-crowd -->
-<metadata id="m3-figure">{"name": "o1-05-one-three-crowd", "source": "figs/O1/o1-05-one-three-crowd.py", "function": "crowd", "labels": ["fig:trn-crowd"], "sha256": "0fa65473637c7903c8210eb43e8fcf122bc2d78b1aba2b8bf8551b75585d88cc", "kind": "drawing", "alt": "Three chairs. In two copies of the first the methyl group is upright, and a thick line of four carbon atoms, methyl, two corners and the next one, is a gauche butane, once on each side: 3.8 and 3.8 kilojoules per mole. In the third the group is outward and the thick line is a stretched, anti butane: 0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-one-three-crowd", "source": "figs/O1/o1-05-one-three-crowd.py", "function": "crowd", "labels": ["fig:trn-crowd"], "sha256": "273fd51abc1014ff90d3f0b24ecf8febe8e3b78131deafddff2d16eb61e4e70f", "kind": "drawing", "alt": "Three chairs. In two copies of the first the methyl group is upright, and a thick line of four carbon atoms, methyl, two corners and the next one, is a gauche butane, once on each side: 3.8 and 3.8 kilojoules per mole. In the third the group is outward and the thick line is a stretched, anti butane: 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

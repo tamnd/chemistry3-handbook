@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-smoke-alarm from figs/A3/a3-03-mistakes.py, function smoke; fig:det-smoke -->
-<metadata id="m3-figure">{"name": "a3-03-smoke-alarm", "source": "figs/A3/a3-03-mistakes.py", "function": "smoke", "labels": ["fig:det-smoke"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "drawing", "alt": "Two panels with the same jagged record of the smoke in a kitchen: small bumps from toast, and at the end a high rise from a fire. Left the alarm line lies low: it cries at each toast, five times. Right the line lies so high that the rise of the fire stays below it: it is silent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-smoke-alarm", "source": "figs/A3/a3-03-mistakes.py", "function": "smoke", "labels": ["fig:det-smoke"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "drawing", "alt": "Two panels with the same jagged record of the smoke in a kitchen: small bumps from toast, and at the end a high rise from a fire. Left the alarm line lies low: it cries at each toast, five times. Right the line lies so high that the rise of the fire stays below it: it is silent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

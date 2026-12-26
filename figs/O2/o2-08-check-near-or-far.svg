@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-08-check-near-or-far from figs/O2/o2-08-check-near-or-far.py, function pairs; fig:mic-check-near-far -->
-<metadata id="m3-figure">{"name": "o2-08-check-near-or-far", "source": "figs/O2/o2-08-check-near-or-far.py", "function": "pairs", "labels": ["fig:mic-check-near-far"], "sha256": "10d2c7a4eaa5da35e3e95675d895f1dd4756c8493ab88c6af9e7967e8a248d05", "kind": "structure", "alt": "Five fields, each with a partner above and an enone below. A: R-Li and CH2=CH-CO-CH3. B: R-SH and cyclohex-2-en-1-one. C: R2Cu minus and cyclohex-2-en-1-one. D: R-NH2 and CH2=CH-CO-CH3. E: R-Mg-X and CH3-CH=CH-CHO."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-check-near-or-far", "source": "figs/O2/o2-08-check-near-or-far.py", "function": "pairs", "labels": ["fig:mic-check-near-far"], "sha256": "ff233e9ad61cf93cf75c9a06b621229834a89a5755ea63e42f77135e9721785d", "kind": "structure", "alt": "Five fields, each with a partner above and an enone below. A: R-Li and CH2=CH-CO-CH3. B: R-SH and cyclohex-2-en-1-one. C: R2Cu minus and cyclohex-2-en-1-one. D: R-NH2 and CH2=CH-CO-CH3. E: R-Mg-X and CH3-CH=CH-CHO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

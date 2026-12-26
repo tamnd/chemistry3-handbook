@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o3-07-three-views-hammett from figs/O3/o3-07-three-views-hammett.py, function three_views; fig:ham-three-views -->
-<metadata id="m3-figure">{"name": "o3-07-three-views-hammett", "source": "figs/O3/o3-07-three-views-hammett.py", "function": "three_views", "labels": ["fig:ham-three-views"], "sha256": "448c00056e91502a5ff6c0e83c036da7f5299c512098d289a98b60347e3a0ca3", "kind": "three-views", "alt": "Three parts. Left: three flasks with the times in which half of the ester is gone, 7 days with para OCH3, a day and a half with no guest, 20 minutes with para NO2. Middle: the pass with a minus on the oxygen atom beside the ring and the nitro group on the far side. Right: nine points on a rising line of the logarithm of the rate against sigma."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-three-views-hammett", "source": "figs/O3/o3-07-three-views-hammett.py", "function": "three_views", "labels": ["fig:ham-three-views"], "sha256": "910e8a0d5b1268d2bdea7012a8be467e2442788a701a8fd0ce5633c40fccc406", "kind": "three-views", "alt": "Three parts. Left: three flasks with the times in which half of the ester is gone, 7 days with para OCH3, a day and a half with no guest, 20 minutes with para NO2. Middle: the pass with a minus on the oxygen atom beside the ring and the nitro group on the far side. Right: nine points on a rising line of the logarithm of the rate against sigma."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

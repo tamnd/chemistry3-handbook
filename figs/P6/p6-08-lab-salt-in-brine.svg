@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p6-08-lab-salt-in-brine from figs/P6/p6-08-lab-salt-in-brine.py, function f; fig:qui-lab-cup -->
-<metadata id="m3-figure">{"name": "p6-08-lab-salt-in-brine", "source": "figs/P6/p6-08-lab-salt-in-brine.py", "function": "f", "labels": ["fig:qui-lab-cup"], "sha256": "b7bf6366e36dab4ae3e42cc734e812cb4b9547134db4e05d81e84412fe00f0d2", "kind": "apparatus", "alt": "In the middle a cup with salt water, 200 grams at 22 degrees, with a thermometer. At the left a closed box with white grains, 100 grams at 5 degrees, and an arrow to the cup. At the right a spoon. A label says: lab, do not drink."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-lab-salt-in-brine", "source": "figs/P6/p6-08-lab-salt-in-brine.py", "function": "f", "labels": ["fig:qui-lab-cup"], "sha256": "169d2c71dbd6ade73d0a36f53f80190d41bad613aa5056d035da2d2d2c7fdf76", "kind": "apparatus", "alt": "In the middle a cup with salt water, 200 grams at 22 degrees, with a thermometer. At the left a closed box with white grains, 100 grams at 5 degrees, and an arrow to the cup. At the right a spoon. A label says: lab, do not drink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

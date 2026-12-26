@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-11-same-bag-four-places from figs/E2/e2-11-story.py, function places; fig:pop-same-bag -->
-<metadata id="m3-figure">{"name": "e2-11-same-bag-four-places", "source": "figs/E2/e2-11-story.py", "function": "places", "labels": ["fig:pop-same-bag"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "drawing", "alt": "Four places with the same bag. In the sea: gone within three months. In the soil: still there after 27 months, but it tears. In the open air: in pieces after nine months. In a composting plant: a dashed bag with a question mark, not tried in this study."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-same-bag-four-places", "source": "figs/E2/e2-11-story.py", "function": "places", "labels": ["fig:pop-same-bag"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "drawing", "alt": "Four places with the same bag. In the sea: gone within three months. In the soil: still there after 27 months, but it tears. In the open air: in pieces after nine months. In a composting plant: a dashed bag with a question mark, not tried in this study."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

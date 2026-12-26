@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure b2-06-hydride-to-aldehyde from figs/B2/b2-06-alcohol.py, function hydride; fig:fer-hydride -->
-<metadata id="m3-figure">{"name": "b2-06-hydride-to-aldehyde", "source": "figs/B2/b2-06-alcohol.py", "function": "hydride", "labels": ["fig:fer-hydride"], "sha256": "cdd3e6852d4d8b927c08a530317a02dfc239a974d0df6c7d21ed923c6035d736", "kind": "mechanism", "alt": "On the left a full tray, NADH, with a hydrogen atom. A curved arrow leads from the bond of this hydrogen to the carbon of ethanal, a second one from the double bond to the oxygen, and a third one from the oxygen to a proton. On the right the empty tray and ethanol, which has the hydrogen on its carbon."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-hydride-to-aldehyde", "source": "figs/B2/b2-06-alcohol.py", "function": "hydride", "labels": ["fig:fer-hydride"], "sha256": "c9ce3087985fdb018bc275b9e7079a9ab1f935f0f1847a681b738f402ea41aab", "kind": "mechanism", "alt": "On the left a full tray, NADH, with a hydrogen atom. A curved arrow leads from the bond of this hydrogen to the carbon of ethanal, a second one from the double bond to the oxygen, and a third one from the oxygen to a proton. On the right the empty tray and ethanol, which has the hydrogen on its carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

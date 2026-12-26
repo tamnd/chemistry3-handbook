@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-08-stiff-and-light from figs/P6/p6-08-stiff-and-light.py, function f; fig:qui-stiff-light -->
-<metadata id="m3-figure">{"name": "p6-08-stiff-and-light", "source": "figs/P6/p6-08-stiff-and-light.py", "function": "f", "labels": ["fig:qui-stiff-light"], "sha256": "3ae7d53b257998e4d2a05cea71c402c172784102aa66bb0f5f0671cbe00fc372", "kind": "drawing", "alt": "Four panels, each with an atom on a spring and its ladder. Soft spring and heavy atom: narrow steps, like lead. A stiff spring or a light atom makes the steps wider. Stiff spring and light atom: the widest steps, like diamond."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-stiff-and-light", "source": "figs/P6/p6-08-stiff-and-light.py", "function": "f", "labels": ["fig:qui-stiff-light"], "sha256": "2683e8f8a19fa6389a5bab91ce18f04ccea53f511e0afd710fab0c8c6b6cb926", "kind": "drawing", "alt": "Four panels, each with an atom on a spring and its ladder. Soft spring and heavy atom: narrow steps, like lead. A stiff spring or a light atom makes the steps wider. Stiff spring and light atom: the widest steps, like diamond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
