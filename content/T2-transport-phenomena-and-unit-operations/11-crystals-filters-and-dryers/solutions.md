@@ -208,7 +208,7 @@ Around the whole machine there are only four streams: fresh air, leaving air, we
 
 *(c)* $0.45\times 0.0073 + 0.55\times 0.040 = 0.025$ kg for each kilogram of dry air.
 
-*(d)* At 64 percent wood keeps about 12 percent of water, a little less when it is warm. So wood that lies at the outlet of the air stops there. The finished wood should lie where the hot and drier air enters. The wet wood lies at the outlet, because it is content with wetter air. This is counter-flow once more.
+*(d)* At 64 percent wood keeps about 12 percent of water, a little less when it is warm. So wood that lies at the outlet of the air stops there. The finished wood should lie where the hot and drier air enters. The wet wood lies at the outlet, because even this air still dries it. This is counter-flow once more.
 :::
 
 ::: hint exr:scd-ten-minutes
