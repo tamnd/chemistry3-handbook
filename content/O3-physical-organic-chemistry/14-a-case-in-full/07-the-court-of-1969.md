@@ -44,7 +44,7 @@ Put the paper into the waste paper at the end, and keep the two verdicts.
 | 4 | 1966 | Two methyl groups on C6 make the *endo* ester slower, although they press on the group at the start. |
 | 5 | 1969 | At −159 °C the carbon atoms C1 and C2 give one line. |
 | 6 | 1969 | This line stands at 121 ppm. The mean of two classical places would be near 190. |
-| 7 | 1974 | With a methyl group on C2 the ion is classical, and the factor is still 885. |
+| 7 | 1974 | With a methyl group on C2 the ion counts as classical, and the factor is still 885. |
 | 8 | 1980 | One heavy hydrogen parts C1 and C2 by less than 10 ppm. |
 | 9 | 1982 | At 5 K there is still one line for C1 and C2. |
 | 10 | 2013 | In a crystal at 40 K three ions have the shape with the bridge. |

@@ -1,0 +1,9 @@
+tosylate,k1_1e8_per_s,strain_at_start_kcal_per_mol,forecast_against_parent,observed_against_parent,parent
+endo-2-norbornyl,8.28,1.3,,1.00,
+endo-5.6-trimethylene-endo-2-norbornyl,0.860,4.0,1000,0.10,endo-2-norbornyl
+6.6-dimethyl-endo-2-norbornyl,0.447,4.0,420,0.054,endo-2-norbornyl
+cyclopentyl,158,0,,1.00,
+endo-5.6-trimethylene-endo-9-norbornyl,71.9,0,1.0,0.46,cyclopentyl
+endo-5.6-trimethylene-exo-9-norbornyl,44.8,0,1.0,0.28,cyclopentyl
+endo-5.6-trimethylene-endo-8-norbornyl,1.56,3.0,1000,0.0099,cyclopentyl
+endo-5.6-trimethylene-exo-8-norbornyl,8.88,0,10,0.056,cyclopentyl

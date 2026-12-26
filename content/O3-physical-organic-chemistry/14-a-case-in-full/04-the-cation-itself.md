@@ -22,7 +22,7 @@ A spectrum with carbon-13 has one line for each kind of place. Seven carbon atom
 The lines of the ion at two temperatures, as sticks, read from the spectra printed in Olah's lecture [@olah1994]. The numbers above are carbon atoms. Our readings are good to about 3 ppm, and the heights show only how many carbon atoms share the line.
 :::
 
-At $-\qty{80}{\degreeCelsius}$ there are three lines, and at $-\qty{159}{\degreeCelsius}$ there are five. On cooling some lines have *split*. You know what this means (@def:exh-coalescence): atoms that changed their places in a hurry now stay where they are.
+At $-\qty{80}{\degreeCelsius}$ there are three lines. At $-\qty{159}{\degreeCelsius}$ there are five, although two of the sticks in @fig:nor-cooling stand for two lines each, which lie almost on each other. On cooling some lines have *split*. You know what this means (@def:exh-coalescence): atoms that changed their places in a hurry now stay where they are.
 
 ::: figure fig:nor-equal {fig=o3-14-which-carbons-look-equal width=1}
 Three moves, and the carbon atoms that they mix. Equal colours and equal letters mean "one line". From the left: the hydrogen jump from C3 to C2 mixes all seven. The jump between C6, C1 and C2 mixes three with three. The last move is the one of the quarrel, and it makes C1 equal to C2 and C3 equal to C7.
@@ -34,7 +34,7 @@ Now cool the ion in your mind, step by step (@fig:nor-equal).
 
 *At about $-\qty{70}{\degreeCelsius}$* the slowest move is frozen. This is the jump of a hydrogen atom from C3 to its neighbour C2. Three kinds of carbon are left: {1, 2, 6}, {3, 5, 7} and 4. You see three lines.
 
-*At $-\qty{159}{\degreeCelsius}$* the next move stands still, a jump of a hydrogen atom between C6, C1 and C2. Now you see five lines: {1, 2}, {3, 7}, 4, 5 and 6.
+*At $-\qty{159}{\degreeCelsius}$* the next move stands still, a jump of a hydrogen atom between C6, C1 and C2. Now there are five kinds: {1, 2}, {3, 7}, 4, 5 and 6.
 
 And there it stops. C1 and C2 give *one* line. In model B this must be so, because the mirror makes them equal. In model A there is one more move, the swing of C6 from C1 to C2, and it is too fast even at $-\qty{159}{\degreeCelsius}$.
 
@@ -99,7 +99,7 @@ The largest pass that one line allows, against the temperature, for two gaps of 
 :::
 
 ::: example ex:nor-five-kelvin (What does 5 K rule out?)
-In 1982 Costantino Yannoni, Vincent Macho and Philip Myhre took the frozen sample down to 5 K, and C1 and C2 still gave one line [@yannoni1982; @wikipedianorbornyl2026].
+In 1982 Costantino Yannoni, Volker Macho and Philip Myhre took the frozen sample down to 5 K, and C1 and C2 still gave one line [@yannoni1982; @wikipedianorbornyl2026].
 
 *The gap.* We take $\Delta\nu = \qty{2500}{Hz}$. This is 100 ppm in a magnet in which carbon-13 runs at 25 MHz, and a classical pair would have more. So the choice is careful.
 

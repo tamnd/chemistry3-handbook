@@ -52,10 +52,10 @@ But look at what it does *not* say. The test shows that two big methyl groups ar
 
 ## Relatives with an ordinary ion {#sec:nor-tertiary}
 
-The second test of Brown was better still. Put a methyl group on C2, the carbon atom that loses its partner. Now the carbon atom with the plus sign has three carbon neighbours and not two. Such an ion is content without a bridge, and it counts as a classical one [@wikipedianorbornyl2026].
+The second test of Brown was better still. Put a methyl group on C2, the carbon atom that loses its partner. Now the carbon atom with the plus sign has three carbon neighbours and not two. Such an ion needs a bridge much less, and people count it as a classical one [@wikipedianorbornyl2026]. (How classical it is, you can see in @fig:nor-distances.)
 
 ::: figure fig:nor-tertiary {fig=o3-14-tertiary-relatives width=1 data=norbornyl-rates}
-Above, the pair that everybody quarrels about, with a factor of 280. Below, the pair with a methyl group on C2 and another leaving group, with a factor of 885. Its ion is classical. Data [@brown1974].
+Above, the pair that everybody quarrels about, with a factor of 280. Below, the pair with a methyl group on C2 and another leaving group, with a factor of 885. Its ion counts as classical. Data [@brown1974].
 :::
 
 If the bridge makes the factor, then without a bridge the factor should be gone. It is not gone. It is 885 [@brown1974], larger than before!

@@ -53,7 +53,7 @@ For @exr:nor-two-more-relatives. Tosylates in ethanoic acid at 25 °C, on a scal
 :::
 
 ::: exercise exr:nor-nine-carbons {level=2 kind=data}
-**Before you look.** The barbaralyl cation $\ce{C9H9+}$ has nine CH groups. At −135 °C its spectrum with carbon-13 has *one* line, at 118.5 ppm. Do not look at the figure yet. Write down two models that explain this. Then say for each of them what you will see at −150 °C. Now look at @fig:nor-problem-cation [@mckee2024].
+**Before you look.** The barbaralyl cation $\ce{C9H9+}$ has nine CH groups. At −135 °C its spectrum with carbon-13 has *one* line, at 118.5 ppm. Do not look at the figure yet. Write down two models that explain this. Then say for each of them what you will see at −150 °C. Now look at @fig:nor-problem-cation [@guo2024].
 
 1. Which model is dead?
 2. Compute the mean of the two lines, with their numbers of atoms. Does it fit?
@@ -62,7 +62,7 @@ For @exr:nor-two-more-relatives. Tosylates in ethanoic acid at 25 °C, on a scal
 :::
 
 ::: figure fig:nor-problem-cation {fig=o3-14-problem-another-cation width=1}
-For @exr:nor-nine-carbons. Two temperatures, drawn as sticks from the numbers in the paper [@mckee2024].
+For @exr:nor-nine-carbons. Two temperatures, drawn as sticks from the numbers in the paper [@guo2024].
 :::
 
 ::: exercise exr:nor-crystal-and-flask {level=2 kind=context views=true}

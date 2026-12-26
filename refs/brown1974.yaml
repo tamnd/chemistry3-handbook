@@ -1,0 +1,16 @@
+key: brown1974
+type: article
+authors: [Herbert C. Brown, Edward N. Peters]
+title: "The Selectivity Principle and the Question of the Bridged Structure of the 2-Norbornyl Cation"
+journal: Proceedings of the National Academy of Sciences
+volume: 71
+number: 1
+year: 1974
+pages: 132-134
+doi: 10.1073/pnas.71.1.132
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC387950/
+accessed: 2026-12-26
+open: true
+note: "Read in full on scanned pages. The factors exo over endo of 280 and 885, and both against a ring of five or six."
+uses:
+  O3/14: "The factors 280 and 885, and the ring of five against the ring of six."

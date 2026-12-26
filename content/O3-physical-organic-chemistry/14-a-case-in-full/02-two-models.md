@@ -46,7 +46,7 @@ You know this from Chapter 6: a pass is not a substance (@mis:tsx-in-a-bottle). 
 You lower the middle and watch two valleys become one. On paper you see four steps, from a pass that is 8 kJ/mol high to a valley that is 20 kJ/mol deep. In the reader you move the middle yourself. The numbers are a model.
 :::
 
-Play with @fig:nor-lower-middle, and you see something that both sides of the quarrel had to live with. There is no wall between A and B. With a pass of 20 kJ/mol, model A is clearly right. With a valley 50 kJ/mol deep, model B is. But with a pass of 1 kJ/mol the ion changes its form as fast as it shakes, and the two drawings say almost the same thing. A quarrel needs a gap between the models, and the gap here is a height in kJ/mol.
+Play with @fig:nor-lower-middle, and you see something that both sides of the quarrel had to live with. There is no wall between A and B. With a pass of 20 kJ/mol, model A is right without a doubt. With a valley 50 kJ/mol deep, model B is. But with a pass of 1 kJ/mol the ion changes its form as fast as it shakes, and the two drawings say almost the same thing. A quarrel needs a gap between the models, and the gap here is a height in kJ/mol.
 
 ## Not the arrow of benzene {#sec:nor-not-benzene}
 

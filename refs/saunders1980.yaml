@@ -1,0 +1,14 @@
+key: saunders1980
+type: article
+authors: [Martin Saunders, Mandes R. Kates]
+title: "Deuterium isotope effect on the carbon-13 NMR spectrum of the bicyclo[2.2.1]heptyl cation. Nonclassical norbornyl cation"
+journal: Journal of the American Chemical Society
+volume: 102
+number: 22
+year: 1980
+pages: 6867-6868
+doi: 10.1021/ja00542a044
+open: false
+note: "Not read. The result is told after Wikipedia."
+uses:
+  O3/14: "The test with one heavy hydrogen atom."

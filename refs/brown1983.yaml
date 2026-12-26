@@ -1,0 +1,14 @@
+key: brown1983
+type: article
+authors: [Herbert C. Brown]
+title: "The energy of the transition states and the intermediate cation in the ionization of 2-norbornyl derivatives. Where is the nonclassical stabilization energy?"
+journal: Accounts of Chemical Research
+volume: 16
+number: 12
+year: 1983
+pages: 432-440
+doi: 10.1021/ar00096a002
+open: false
+note: "Not read. We use the title."
+uses:
+  O3/14: "The question in its title, in Section 5 and in a problem."

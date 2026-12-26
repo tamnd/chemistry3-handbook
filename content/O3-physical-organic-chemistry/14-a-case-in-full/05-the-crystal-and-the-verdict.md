@@ -17,17 +17,21 @@ The shape of the ion, computed for this book, from two sides. In 2013 the author
 Look at the triangle C1, C2, C6 (@fig:nor-shape). The mirror plane goes through C6, C5 and C4, and through the middle of the bond between C1 and C2.
 
 ::: figure fig:nor-distances {fig=o3-14-distances-of-three-models width=1 data=norbornyl-cation-computed}
-Four distances in three molecules: the ion with its bridge, the ion with a methyl group on C2, and norbornane without any charge. All of them computed for this book in the same way.
+Above, three distances in three molecules: the ion with its bridge, the ion with a methyl group on C2, and norbornane without any charge. Below, the energy of the ion when C6 is held away from C2, step by step. Everything was computed for this book in the same way.
 :::
+
+In norbornane C6 has one near partner, C1, and C2 is far away. In the ion both stand at the same distance, 182 pm (@fig:nor-distances). The computer finds no second valley: when C6 is pulled away from C2, the energy rises at each step. At 250 pm, the ordinary distance, the ion lies 52 kJ/mol higher.
+
+And the ion with the methyl group, which people count as an ordinary one? C6 has moved towards C1, but it has not gone all the way. So "classical" and "nonclassical" are not two boxes with a wall between them. A bridge can be lopsided.
 
 ::: example ex:nor-crystal (Can a crystal be fooled?)
 A crystal shows the mean over billions of ions and over hours. So a friend of model A may say: "Half of the ions are form one, the other half are form two. You see the mean, and it looks like a bridge." Is this a good objection?
 
-*What would the mean look like?* In the computed ion with the methyl group, an ordinary cation, C6 stands @@R16M@@ from C1 and @@R26M@@ from C2. In the bridged ion it is @@R16B@@ from both. In a mixture of the two forms, C6 would be in two places that lie @@SHIFT@@ apart, and C1 and C2 would also stand in two places each. The picture would be drawn out like a photograph of a moving hand.
+*What would the mean look like?* Take the form that model A needs, with C6 held at 250 pm from C2, and lay its mirror image over it. Then C6 is in two places that lie 72 pm apart, and C1 and C2 are in two places each, 53 pm apart. In the picture these three atoms would be drawn out, like a moving hand in a photograph. The other four atoms would hardly change.
 
 *The second line of defence.* The crystal had *three* ions in different surroundings. In a mixture each of these places would prefer one of the forms, and hardly all three would be in balance to the same degree. All three had the same shape [@scholz2013].
 
-*So what does the crystal rule out?* Two forms with ordinary distances. What does it not say? How the ion looks in a warm solvent, for a crystal at 40 K is not a flask. But for the ion in cold solution the spectra already spoke (@law:nor-average-or-one), and the two kinds of evidence have different weaknesses.
+*So what does the crystal rule out?* Two forms with ordinary distances, mixed in one place. What does it not say? How the ion looks in a warm solvent, for a crystal at 40 K is not a flask. But for the ion in cold solution the spectra already spoke (@law:nor-average-or-one), and the two kinds of evidence have different weaknesses.
 :::
 
 ## The answer to the clock {#sec:nor-answer-clock}
@@ -74,7 +78,7 @@ And what was won? The methods. People learned to keep cations for days, to cool 
 *How far does it reach?* It holds for this ion in very strong acids and in a crystal, and computations carry it over to ethanoic acid; it says nothing about another cation.
 :::
 
-The fourth sentence is the one that people forget. The 1960s were full of nonclassical ions, and many of them were taken back later [@wikipedianorbornyl2026]. A methyl group on C2 already makes the ion an ordinary one. Each cation needs a case of its own.
+The fourth sentence is the one that people forget. The 1960s were full of nonclassical ions, and many of them were taken back later [@wikipedianorbornyl2026]. A methyl group on C2 already pulls the bridge to one side. Each cation needs a case of its own.
 
 Even for the same formula the reach is short. In 2014 a group wanted the ion as a gas, in a vacuum. They had seven carbon atoms, eleven hydrogen atoms and one plus sign. But the spectrum did not fit. The ring had opened and closed again in another way, and what flew through the machine was a ring of five with two methyl groups. Five shapes with this formula are more stable than ours [@mosley2014].
 
