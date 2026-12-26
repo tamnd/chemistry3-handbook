@@ -8,4 +8,5 @@ accessed: 2026-12-23
 open: true
 note: The formula of the curve, its levels, and that the steps shrink with the number of the level and the formula fails above a highest number. The year is the year of reading.
 uses:
+  P5/04: "The formula of the curve and its levels."
   Q1/04: The formula of the better curve beside the parabola.

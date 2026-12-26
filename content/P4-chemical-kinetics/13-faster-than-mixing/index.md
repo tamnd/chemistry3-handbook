@@ -39,7 +39,7 @@ After this chapter you can:
 2. An equilibrium gives off heat when it goes forward. You warm it. Which way does it move?
 3. Two partners with 1 mmol/L each react with $k = 1.0 \times 10^{3}$ L/(mol s). How long is the first half-life?
 
-The answers are these. In question 1 with 4 per second, the *sum* of both (@der:req-return in F1). In question 2 it moves back, to the side that takes up heat (@sec:far-heat in P2). In question 3 it is $1/(k[\mathrm{A}]_0)$ = 1 s (@der:fas-second-order in P2). If question 1 was hard, read @der:req-return first, because Section 2 is built on it.
+The answers are these. In question 1 with 4 per second, the *sum* of both (@der:req-return). In question 2 it moves back, to the side that takes up heat (@sec:far-heat). In question 3 it is $1/(k[\mathrm{A}]_0)$ = 1 s (@der:fas-second-order). If question 1 was hard, read @der:req-return first, because Section 2 is built on it.
 
 ## Predict
 

@@ -453,19 +453,19 @@
   term:
     en: coenzyme A
     vi: coenzyme A
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/01-the-handle-of-sulfur
   prerequisites: [enzyme]
 - id: citric-acid-cycle
   term:
     en: citric acid cycle
     vi: chu trình citric acid
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/03-eight-steps
   prerequisites: [coenzyme-a, nadh]
 - id: beta-oxidation
   term:
     en: β-oxidation
     vi: β-oxi hoá
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/02-cut-two-by-two
   prerequisites: [coenzyme-a, lipid]
 - id: ketone-body
   term:
@@ -473,7 +473,7 @@
     vi: thể ketone
   forms:
     en: [ketone bodies]
-  home: B2/08-fats-and-ketones
+  home: B2/08-fats-and-ketones/04-when-the-circle-is-crowded
   prerequisites: [beta-oxidation]
 - id: transamination
   term:
@@ -626,7 +626,7 @@
     vi: gen
   forms:
     en: [genes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [nucleic-acid]
 - id: bacteriophage
   term:
@@ -634,7 +634,7 @@
     vi: thực khuẩn thể
   forms:
     en: [bacteriophages]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/04-two-labels
   prerequisites: [nucleic-acid, protein]
 - id: genome
   term:
@@ -642,7 +642,7 @@
     vi: bộ gen
   forms:
     en: [genomes]
-  home: B3/01-the-transforming-principle
+  home: B3/01-the-transforming-principle/05-from-a-substance-to-a-text
   prerequisites: [gene]
 - id: base-stacking
   term:

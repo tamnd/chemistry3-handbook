@@ -32,7 +32,7 @@ So the common sentence "warm molecules move faster, therefore they react faster"
 
 ## A small part that is ready {#sec:war-active}
 
-What can grow by 15 percent per degree? Arrhenius knew one thing that does: a chemical equilibrium that takes up heat. Its constant $K$ can grow this fast, by the equation of van 't Hoff (@der:far-van-t-hoff in P2). So he made a guess. Not the cane sugar reacts, but something that forms from it, a hypothetical "active cane sugar". It stands in balance with the ordinary sugar, there is always only a trace of it, and it takes up heat when it forms. Warm the water, and there is more of it. The acid only ever meets the few that are ready.
+What can grow by 15 percent per degree? Arrhenius knew one thing that does: a chemical equilibrium that takes up heat. Its constant $K$ can grow this fast, by the equation of van 't Hoff (@der:far-van-t-hoff). So he made a guess. Not the cane sugar reacts, but something that forms from it, a hypothetical "active cane sugar". It stands in balance with the ordinary sugar, there is always only a trace of it, and it takes up heat when it forms. Warm the water, and there is more of it. The acid only ever meets the few that are ready.
 
 ::: figure fig:war-active-molecules {fig=p4-05-active-molecules width=1}
 The idea of 1889. Most of the sugar is not ready. A few molecules are, and they are in balance with the rest. When it gets warmer the crowd looks the same, but the ready ones are several times as many. The numbers of dots are far too large for a real solution.

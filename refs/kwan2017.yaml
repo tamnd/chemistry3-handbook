@@ -1,0 +1,15 @@
+key: kwan2017
+type: article
+authors: [Eugene E. Kwan, Yongho Park, Harrison A. Besser, Thayer L. Anderson, Eric N. Jacobsen]
+title: "Sensitive and Accurate 13C Kinetic Isotope Effect Measurements Enabled by Polarization Transfer"
+journal: "Journal of the American Chemical Society"
+volume: 139
+year: 2017
+pages: "43-46"
+doi: 10.1021/jacs.6b10621
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5674980/
+accessed: 2026-12-25
+open: true
+note: "The manuscript of the authors at PubMed Central. We read the text and Table 1, and not the supplement."
+uses:
+  O3/08: "Table 1: the carbon-13 effects of isoprene and maleic anhydride in four runs, with one older set."

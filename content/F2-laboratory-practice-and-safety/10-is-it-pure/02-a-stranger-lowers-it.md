@@ -22,7 +22,7 @@ The same thing can be said by counting. A crystal of one kind of molecule can be
 Ten places, and zero to four strangers on them. The bars show in how many ways the strangers can stand. Under each bar is one of these ways.
 :::
 
-One stranger has ten ways and two have 45. A real drop has far more places than ten, and its numbers cannot be printed in any book, but the direction is the same. Something that can be in more ways is found more often. @sec:why-log-of-ways in volume P2 makes a quantity of this, the entropy, and shows how it is weighed against the heat of melting. Here it is enough to say that strangers give the liquid an advantage over the crystal, and so the liquid wins at a temperature at which it had no chance before.
+One stranger has ten ways and two have 45. A real drop has far more places than ten, and its numbers cannot be printed in any book, but the direction is the same. Something that can be in more ways is found more often. @sec:why-log-of-ways makes a quantity of this, the entropy, and shows how it is weighed against the heat of melting. Here it is enough to say that strangers give the liquid an advantage over the crystal, and so the liquid wins at a temperature at which it had no chance before.
 
 ## How far does it fall? {#sec:mel-how-far}
 

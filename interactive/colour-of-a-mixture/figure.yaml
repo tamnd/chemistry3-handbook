@@ -1,0 +1,55 @@
+# P5, chapter 9. Two dyes of the leaf in one glass. The amounts are the absorbances at the top of the band of each dye. The spectra are those of
+# data/P5/carrot-and-leaf at every fifth nanometre, divided by their top; where the
+# noise of a measurement goes below zero, the part that passes is set to 1. The still picture is figs/P5/p5-09-colour-of-a-mixture.py.
+inputs:
+  - key: carrot
+    label: {en: "Carrot dye, absorbance at its top", vi: "Chất màu cà rốt, độ hấp thụ ở đỉnh"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+  - key: green
+    label: {en: "Chlorophyll a, absorbance at its top", vi: "Diệp lục a, độ hấp thụ ở đỉnh"}
+    min: 0
+    max: 3
+    step: 0.25
+    start: 1
+readout:
+  - key: blue
+    label: {en: "Light that passes at 450 nm", vi: "Ánh sáng đi qua ở 450 nm"}
+    unit: "%"
+    digits: 1
+  - key: mid
+    label: {en: "Light that passes at 550 nm", vi: "Ánh sáng đi qua ở 550 nm"}
+    unit: "%"
+    digits: 1
+  - key: red
+    label: {en: "Light that passes at 660 nm", vi: "Ánh sáng đi qua ở 660 nm"}
+    unit: "%"
+    digits: 1
+say:
+  empty:
+    en: "No dye, and all light passes. The glass looks white on a white page."
+    vi: "Không có chất màu, và mọi ánh sáng đi qua. Trên giấy trắng, ly trông trắng."
+  carrot:
+    en: "The carrot dye takes violet and blue. More of it makes a stronger yellow, and the red stays untouched."
+    vi: "Chất màu cà rốt lấy đi ánh sáng tím và lam. Càng nhiều chất, màu vàng càng đậm, còn vùng đỏ vẫn nguyên vẹn."
+  green:
+    en: "Chlorophyll a takes light at two places, in the violet and in the red. The green between them is left."
+    vi: "Diệp lục a lấy ánh sáng ở hai chỗ, trong vùng tím và trong vùng đỏ. Vùng lục ở giữa còn lại."
+  both:
+    en: "At each wavelength the parts that pass multiply. Together the two dyes leave the yellow and the green."
+    vi: "Ở mỗi bước sóng, các phần đi qua nhân với nhau. Hai chất màu cùng nhau để lại vùng vàng và vùng lục."
+checks:
+  - in: {carrot: 1, green: 1}
+    out: {blue: 9.375620069, mid: 92.257142715, red: 17.06082389, say: both}
+  - in: {carrot: 0, green: 0}
+    out: {blue: 100, mid: 100, red: 100, say: empty}
+  - in: {carrot: 3, green: 0}
+    out: {blue: 0.1, mid: 93.32543008, red: 97.948998541, say: carrot}
+  - in: {carrot: 0, green: 2}
+    out: {blue: 87.902251683, mid: 89.125093813, red: 2.951209227, say: green}
+  - in: {carrot: 3, green: 3}
+    out: {blue: 0.082413812, mid: 78.523563461, red: 0.496592321, say: both}
+  - in: {carrot: 2, green: 1}
+    out: {blue: 0.937562007, mid: 90.157113761, red: 16.943378004, say: both}
