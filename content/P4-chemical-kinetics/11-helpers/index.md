@@ -35,7 +35,7 @@ After this chapter you can:
 2. Something is made at the constant rate $r$ and goes away at the rate $k[\mathrm{X}]$. At which concentration does X stay the same?
 3. A solution has pH 3. What is $[\mathrm{H^+}]$, and what is $[\mathrm{OH^-}]$ at 25 °C?
 
-The answers are these. In question 1 neither: heat and end are the same (@sec:cat-same-ends in P2). In question 2 at $[\mathrm{X}] = r/k$, where as much comes as goes. This is a *steady state*. Chapter 6 has its story, and @der:whl-1907 used it. In question 3 it is $10^{-3}$ mol/L and $10^{-11}$ mol/L, because the product of both is $10^{-14}$ (@def:pro-ph in P2). If question 1 was hard, read @sec:cat-two-roads first. If question 2 was hard, think of a bath with an open tap and an open drain.
+The answers are these. In question 1 neither: heat and end are the same (@sec:cat-same-ends). In question 2 at $[\mathrm{X}] = r/k$, where as much comes as goes. This is a *steady state*. Chapter 6 has its story, and @der:whl-1907 used it. In question 3 it is $10^{-3}$ mol/L and $10^{-11}$ mol/L, because the product of both is $10^{-14}$ (@def:pro-ph). If question 1 was hard, read @sec:cat-two-roads first. If question 2 was hard, think of a bath with an open tap and an open drain.
 
 ## Predict
 

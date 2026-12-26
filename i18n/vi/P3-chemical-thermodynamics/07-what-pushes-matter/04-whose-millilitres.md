@@ -1,7 +1,7 @@
 ---
 title: Mililít của ai?
 source: content/P3-chemical-thermodynamics/07-what-pushes-matter/04-whose-millilitres.md
-source_hash: a2ea0496
+source_hash: 3377ff2f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thế hoá học là một thành viên của gia đình này: nó là năng lư
 $$ V = n_\mathrm{A}V_\mathrm{A} + n_\mathrm{B}V_\mathrm{B}. $$ {#eq:pot-volume-sum}
 Đây là câu trả lời cho câu hỏi "của ai". Số hạng thứ nhất là chỗ của nước và số hạng thứ hai là chỗ của cồn, cả hai đều *trong hỗn hợp này*. Hai phần chỗ ấy lấp đầy chiếc cốc và không còn dư gì.
 
-Giữa các thành viên của gia đình còn có một mối liên hệ. Đạo hàm bậc hai không quan tâm đến thứ tự (@thm:var-schwarz ở tập F1). Vậy
+Giữa các thành viên của gia đình còn có một mối liên hệ. Đạo hàm bậc hai không quan tâm đến thứ tự (@thm:var-schwarz). Vậy
 $$ \left(\frac{\partial\mu_\mathrm{B}}{\partial p}\right)_{T,n} = \frac{\partial}{\partial p}\frac{\partial G}{\partial n_\mathrm{B}} = \frac{\partial}{\partial n_\mathrm{B}}\frac{\partial G}{\partial p} = \left(\frac{\partial V}{\partial n_\mathrm{B}}\right)_{T,p} = V_\mathrm{B}. $$ {#eq:pot-mu-and-volume}
 Trong một hỗn hợp, thể tích mol riêng phần cho biết giá của B tăng nhanh bao nhiêu khi bạn nén. Với một chất tinh khiết, đây lại chính là @eq:pot-dmu-dp.
 
