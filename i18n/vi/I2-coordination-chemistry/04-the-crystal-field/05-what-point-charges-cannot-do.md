@@ -10,7 +10,7 @@ Cho đến giờ, mô hình đã làm tốt. Nó nói hai và ba, nó lật ngư
 
 ## Thứ tự sai {#sec:cfs-wrong-order}
 
-Lấy một kim loại, chromium(III), và bốn phối tử. Với điện tích điểm thì tính rất dễ. Fluoride có điện tích 1−, cyanide cũng vậy. Nước và ammonia trung hoà, nên điện tích của chúng bằng không. Ta giúp mô hình hết sức mình: nó được phép lấy khe đo được của fluoride làm đơn vị, nên con số này buộc phải đúng. Các khoảng cách đều là số đo.
+Lấy một kim loại, chromium(III), và bốn phối tử. Với điện tích điểm thì tính rất dễ. Fluoride có điện tích 1−, cyanide cũng vậy. Nước và ammonia trung hoà, nên điện tích của chúng bằng 0. Ta giúp mô hình hết sức mình: nó được phép lấy khe đo được của fluoride làm đơn vị, nên con số này buộc phải đúng. Các khoảng cách đều là số đo.
 
 ::: figure fig:cfs-model {fig=i2-04-model-against-measured width=1}
 Khe của chromium(III) với sáu fluoride, sáu nước, sáu ammonia và sáu cyanide. Màu xám là điều điện tích điểm đoán trước, khi đã chỉnh cho fluoride đúng. Màu nâu là số đo [@libretextscrystalfield2022; @libretextslancashire2023]. Khoảng cách lấy từ hai tinh thể [@cod1518171; @cod2106310].
@@ -30,7 +30,7 @@ Khe của chromium(III) với sáu fluoride, sáu nước, sáu ammonia và sáu
 
 Hãy nhìn các cột màu nâu: fluoride, nước, ammonia, cyanide, cột sau cao hơn cột trước. Rồi nhìn các cột màu xám. Fluoride đáng lẽ có khe lớn nhất thì lại có khe nhỏ nhất. Ammonia đáng lẽ không có khe nào thì lại hơn fluoride một phần ba. Nếu ai đó nhờ mô hình xếp thứ tự bốn phối tử thì tốt hơn là lật ngược câu trả lời của nó.
 
-Bạn có thể sửa cho nó đôi chút. Phân tử nước không phải chỗ nào cũng không có điện tích; đầu oxygen của nó âm. Hãy cho oxygen một điện tích nhỏ, và khe không còn bằng không nữa. Nhưng như vậy thì phân tử ammonia, có đầu âm yếu hơn nước, phải cho khe nhỏ hơn nước, mà số đo nói ngược lại. Và cả hai phải đứng sau fluoride, vì fluoride mang trọn một điện tích. Sửa kiểu này không làm cho thứ tự đúng được.
+Bạn có thể sửa cho nó đôi chút. Phân tử nước không phải chỗ nào cũng không có điện tích; đầu oxygen của nó âm. Hãy cho oxygen một điện tích nhỏ, và khe không còn bằng 0 nữa. Nhưng như vậy thì phân tử ammonia, có đầu âm yếu hơn nước, phải cho khe nhỏ hơn nước, mà số đo nói ngược lại. Và cả hai phải đứng sau fluoride, vì fluoride mang trọn một điện tích. Sửa kiểu này không làm cho thứ tự đúng được.
 
 ## Độ lớn sai {#sec:cfs-wrong-size}
 
@@ -48,7 +48,7 @@ Nhiệt toả ra khi một mol ion kim loại và hai mol ion chloride đi từ 
 
 Kẽm(II) có mười electron d, bốn ở trên và sáu ở dưới. $4 \times 0{,}6 - 6 \times 0{,}4 = 0$. Khe năng lượng không cho nó chút gì. Thế mà thanh của kẽm vẫn dài hơn thanh của sắt(II), là ion được khe cho 50: 2805 so với 2707 kJ/mol. Với nickel, khe cho 122 trong số 2853, tức là 4 phần trăm. Phối tử được giữ lại nhờ lực hút giữa ion dương và đầu âm của các phân tử, và nhờ những electron dùng chung. Khe năng lượng chỉ là một phần thêm nho nhỏ. Nó quyết định màu sắc và từ tính, và đôi khi nó phân xử giữa hai hình dạng gần như ngang nhau. Nó không giữ cho phức chất khỏi rời ra.
 
-(Sao trong hình này lại có chloride? Một bảng nhiệt không thể nói riêng các ion cùng một dấu cho bao nhiêu, trừ khi thêm một giả thiết. Có hai ion chloride thì các điện tích cộng lại bằng không. Phần của chloride như nhau trong cả năm thanh, nên các thanh dài ngắn khác nhau là do kim loại.)
+(Sao trong hình này lại có chloride? Một bảng nhiệt không thể nói riêng các ion cùng một dấu cho bao nhiêu, trừ khi thêm một giả thiết. Có hai ion chloride thì các điện tích cộng lại bằng 0. Phần của chloride như nhau trong cả năm thanh, nên các thanh dài ngắn khác nhau là do kim loại.)
 
 ## Thế sao mô hình lại dùng được? {#sec:cfs-why-it-works}
 

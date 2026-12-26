@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.15pt" height="154.95pt" viewBox="0 0 364.15 154.95">
 <!-- figure m1-12-answer-line-of-a-ring from figs/M1/m1-12-answer-line-of-a-ring.py, function f; fig:rop-answer-line -->
-<metadata id="m3-figure">{"name": "m1-12-answer-line-of-a-ring", "source": "figs/M1/m1-12-answer-line-of-a-ring.py", "function": "f", "labels": ["fig:rop-answer-line"], "sha256": "75960bb73146bf09f799131164ad8d85e01cf3e4506b17634f6786e49e9a96ba", "kind": "graph", "alt": "The five points with a straight line through them. The line goes on, dashed, to the left and meets the height 0, which is 1 mole for each litre, at 2.50, and this is 127 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-answer-line-of-a-ring", "source": "figs/M1/m1-12-answer-line-of-a-ring.py", "function": "f", "labels": ["fig:rop-answer-line"], "sha256": "27c92f8fb28a79d9835f28cf7ed795e929a3f0b920abd1b9c7b50a692e45533e", "kind": "graph", "alt": "The five points with a straight line through them. The line goes on, dashed, to the left and meets the height 0, which is 1 mole for each litre, at 2.50, and this is 127 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

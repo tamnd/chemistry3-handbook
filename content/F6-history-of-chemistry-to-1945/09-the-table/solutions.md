@@ -132,7 +132,7 @@ Think of one pair first. Its window has a width, and on this width there is less
 :::
 
 ::: answer exr:crd-by-chance
-About 1,000 sets. The count gives 990.
+About 1000 sets. The count gives 990.
 :::
 
 ::: solution exr:crd-by-chance

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-03-seesaw-of-two-averages from figs/M1/m1-03-seesaw-of-two-averages.py, function seesaw; fig:avg-seesaw -->
-<metadata id="m3-figure">{"name": "m1-03-seesaw-of-two-averages", "source": "figs/M1/m1-03-seesaw-of-two-averages.py", "function": "seesaw", "labels": ["fig:avg-seesaw"], "sha256": "8683cfff82e76dfc2c3a66e37f8a48babab8d629a2568b26c26ec9338006ff64", "kind": "drawing", "alt": "Two rulers from 0 to 50 kilograms per mole, each on a wedge. On the upper one stand three equal weights, two at 10 and one at 40, and the wedge is at 20. On the lower one the weight at 40 is four times as heavy as each of those at 10, and the wedge is at 30."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-seesaw-of-two-averages", "source": "figs/M1/m1-03-seesaw-of-two-averages.py", "function": "seesaw", "labels": ["fig:avg-seesaw"], "sha256": "d0585f63736f49749193a6520dda9978e93a1c7eb05347776921bb96995e76bf", "kind": "drawing", "alt": "Two rulers from 0 to 50 kilograms per mole, each on a wedge. On the upper one stand three equal weights, two at 10 and one at 40, and the wedge is at 20. On the lower one the weight at 40 is four times as heavy as each of those at 10, and the wedge is at 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

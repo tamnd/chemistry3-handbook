@@ -4,8 +4,9 @@ title: "Reynolds number"
 publisher: Wikipedia
 year: 2026
 url: https://en.wikipedia.org/wiki/Reynolds_number
-accessed: 2026-12-25
+accessed: 2026-12-26
 open: true
-note: "Typical Reynolds numbers: a bacterium 10^-4, blood in the brain 100 and in the aorta 1000, a swimmer 4 million, a blue whale 400 million, a large ship 5 billion."
+note: "We read the page, not the papers that it names. Typical Reynolds numbers: a bacterium 10^-4, blood in the brain 100 and in the aorta 1000, a swimmer 4 million, a blue whale 400 million, a large ship 5 billion."
 uses:
+  T2/02: "Up to which Reynolds number the flow in a pipe is smooth."
   T2/05: "The line of Reynolds numbers from a bacterium to a ship."

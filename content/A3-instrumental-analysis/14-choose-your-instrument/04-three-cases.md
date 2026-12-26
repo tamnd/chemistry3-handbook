@@ -39,7 +39,7 @@ The second person puts his coin on the counter. It is a five-cent coin from Cana
 
 Begin with what costs nothing: *read the coin*. It has a year on it. From 1955 to 1981 these coins were made of 99.9 percent nickel, and from 1982 to 1989 of an alloy with 75 percent copper [@wikipedianickelcanada2026]. If the year is 1960, the list of the maker answers the question. No instrument is needed, and the person can go home.
 
-But the coin on the counter says 1951. In that year the mint changed over from nickel to steel with a skin of chromium. *Both* kinds carry the year 1951. The page gives both 4.54 g and 21.3 mm [@wikipedianickelcanada2026].
+But the coin on the counter says 1951. In that year the mint changed over from nickel to steel. *Both* kinds carry the year 1951. The page gives both 4.54 g and 21.3 mm [@wikipedianickelcanada2026]. And the steel is covered: with 0.0127 mm of nickel, and on it 0.0003 mm of chromium [@colonialacrescoin2026].
 
 So the scale does not help, because both weigh the same. The ruler does not help either. And the magnet? It pulls nickel, and it pulls steel as well [@delamattercoins2026]. This is the answer to the question before the chapter: *for some coins yes, and for others no*.
 
@@ -55,7 +55,7 @@ Cross out the rows now. The question asks for atoms, so the rows for molecules a
 The coin on the window of a closed instrument. X-rays go in, and other X-rays come back from its skin. On the right are the places where the lines of the two kinds are expected, computed. The heights are invented, a model.
 :::
 
-Compute the places with @eq:flm-moseley. Chromium has $10.2 \times 23^2 = 5400$ eV, iron $10.2 \times 25^2 = 6380$ eV and nickel $10.2 \times 27^2 = 7440$ eV. They are a whole keV apart. A coin of nickel shows one large line at 7.4 keV. A coin of steel shows chromium and iron. The answer takes a minute, and its error does not matter: the question was *which*, and not *how much*.
+Compute the places with @eq:flm-moseley. Chromium has $10.2 \times 23^2 = 5400$ eV, iron $10.2 \times 25^2 = 6380$ eV and nickel $10.2 \times 27^2 = 7440$ eV. They are a whole keV apart. A coin of nickel shows one large line at 7.4 keV. But the steel coin shows this line as well, because it has a layer of nickel. So a line of nickel proves nothing here. *Look for the iron.* The layer is thin: of the X-rays of iron that go straight up, about a third come out through 0.0127 mm of nickel, computed as in @ex:pik-coin from the same table [@hubbell2004]. So the steel coin has a line at 6.4 keV, and a small one of chromium at 5.4 keV. The coin of nickel has neither. The answer takes a minute, and its error does not matter: the question was *which*, and not *how much*.
 
 ::: example ex:pik-coin (How deep does an X-ray look?)
 A five-cent coin of the United States weighs 5.000 g, and the law gives it 75 percent copper and 25 percent nickel [@usc5112]. How much nickel is in it? And how much of the coin does an X-ray instrument see?
@@ -74,13 +74,13 @@ A two-euro coin has such layers. Its ring is the same alloy, 75 percent copper a
 A cut through a two-euro coin, a drawing that is not to scale. The thin orange lines at the faces show how deep the instrument looks.
 :::
 
-So the report must say what was looked at: "The *skin* of this coin is nickel. No chromium and no iron were seen." Could somebody have put a skin of nickel on another metal? The X-rays cannot tell. But here two things speak together. The skin is nickel, and only two kinds were made in that year, and the other one has a skin of chromium. The instrument answers only because we knew the two possible answers before.
+So the report must say what was looked at: "The *skin* of this coin is nickel. No chromium and no iron were seen." The second sentence is the one that decides. Could somebody have put a thick skin of nickel on another metal? The X-rays cannot tell. But here two things speak together. No iron comes through, and only two kinds were made in that year, and the other one would show its iron. The instrument answers only because we knew the two possible answers before.
 
 ## The tonic water {#sec:pik-tonic}
 
 The third person has a bottle of tonic water. The label says 65 mg of quinine in a litre. (We made up this label. It is a model.) He asks if the label is right.
 
-Quinine is a molecule that glows, and little else in the drink does. You have met the way: make the drink 25 times thinner, add acid, and read the blue glow (@sec:glw-tonic). A liquid column could do it as well, with more work and at a higher price. So the glow it is.
+Quinine is a molecule that glows, and little else in the drink does. You have met the way. In a laboratory the drink is made 25 times thinner, it gets some acid, and an instrument reads the blue glow (@sec:glw-tonic). A liquid column could do it as well, with more work and at a higher price. So the glow it is.
 
 ::: figure fig:pik-case-tonic {fig=a3-14-case-tonic width=1}
 The way of the tonic water: one part of the drink in 25 parts, the glow, the line of standards, and back by the factor of 25.

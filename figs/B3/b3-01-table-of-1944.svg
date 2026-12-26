@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.9pt" viewBox="0 0 378.1 154.9">
 <!-- figure b3-01-table-of-1944 from figs/B3/b3-01-table-of-1944.py, function table_of_1944; fig:tfp-table-of-1944 -->
-<metadata id="m3-figure">{"name": "b3-01-table-of-1944", "source": "figs/B3/b3-01-table-of-1944.py", "function": "table_of_1944", "labels": ["fig:tfp-table-of-1944"], "sha256": "d69a29dcfa689efd6e3ec37a8b81cfcddea5211bed3b87b1d37f629d6b54ac35", "kind": "drawing", "alt": "A table with five tests. Enzymes for protein and for RNA leave the liquid at work, so protein and RNA are out. An extract that cuts DNA kills it, so DNA is needed. The shares of the elements are as in DNA. A search for protein, fat and sugars finds none."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-table-of-1944", "source": "figs/B3/b3-01-table-of-1944.py", "function": "table_of_1944", "labels": ["fig:tfp-table-of-1944"], "sha256": "258a3ecaa56cb91aa84fbb2f3db1e2ad84ef275fe2fde3cccc6f4c732f49a5ca", "kind": "drawing", "alt": "A table with five tests. Enzymes for protein and for RNA leave the liquid at work, so protein and RNA are out. An extract that cuts DNA kills it, and this points at DNA. The shares of the elements are as in DNA. A search for protein, fat and sugars finds none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -374,27 +374,23 @@
 <use xlink:href="#glyph-0-5" x="250.045" y="78.314"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-24" x="291.704" y="78.314"/>
-<use xlink:href="#glyph-0-21" x="297.975" y="78.314"/>
-<use xlink:href="#glyph-0-22" x="304.227" y="78.314"/>
+<use xlink:href="#glyph-0-15" x="291.704" y="78.314"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-9" x="312.68" y="78.314"/>
-<use xlink:href="#glyph-0-4" x="315.104" y="78.314"/>
+<use xlink:href="#glyph-0-6" x="296.409" y="78.314"/>
+<use xlink:href="#glyph-0-9" x="300.918" y="78.314"/>
+<use xlink:href="#glyph-0-7" x="303.342" y="78.314"/>
+<use xlink:href="#glyph-0-3" x="308.19" y="78.314"/>
+<use xlink:href="#glyph-0-4" x="311.017" y="78.314"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-7" x="320.829" y="78.314"/>
-<use xlink:href="#glyph-0-8" x="325.677" y="78.314"/>
+<use xlink:href="#glyph-0-2" x="316.741" y="78.314"/>
+<use xlink:href="#glyph-0-3" x="320.829" y="78.314"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-8" x="329.739" y="78.314"/>
-</g>
-<g fill="#be123c">
-<use xlink:href="#glyph-0-5" x="333.8" y="78.314"/>
-<use xlink:href="#glyph-0-8" x="338.326" y="78.314"/>
-</g>
-<g fill="#be123c">
-<use xlink:href="#glyph-0-5" x="342.387" y="78.314"/>
+<use xlink:href="#glyph-0-24" x="325.892" y="78.314"/>
+<use xlink:href="#glyph-0-21" x="332.163" y="78.314"/>
+<use xlink:href="#glyph-0-22" x="338.415" y="78.314"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="12.557" y="101.023"/>

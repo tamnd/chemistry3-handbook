@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure m1-12-metathesis-in-a-ring from figs/M1/m1-12-metathesis-in-a-ring.py, function f; fig:rop-metathesis -->
-<metadata id="m3-figure">{"name": "m1-12-metathesis-in-a-ring", "source": "figs/M1/m1-12-metathesis-in-a-ring.py", "function": "f", "labels": ["fig:rop-metathesis"], "sha256": "48c65f9673f2bd47f94a19a972077ce0c4b26084413806b85872789eb854ba04", "kind": "mechanism", "alt": "Three pictures. First, a metal M with a double bond to the carbon atom at the end of the chain P, beside the double bond of a ring of eight. Second, M and three carbon atoms form a square. Third, the double bonds are now between the end of the chain and the ring, and between M and the other carbon atom of the ring, which is open."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-metathesis-in-a-ring", "source": "figs/M1/m1-12-metathesis-in-a-ring.py", "function": "f", "labels": ["fig:rop-metathesis"], "sha256": "3c8cb7cb86c6471b36c290076022ef9192e66615116124de66af903ea0f26cf1", "kind": "mechanism", "alt": "Three pictures. First, a metal M with a double bond to the carbon atom at the end of the chain P, beside the double bond of a ring of eight. Second, M and three carbon atoms form a square. Third, the double bonds are now between the end of the chain and the ring, and between M and the other carbon atom of the ring, which is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

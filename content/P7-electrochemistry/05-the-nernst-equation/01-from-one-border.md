@@ -30,7 +30,7 @@ A meter that moves by 59 mV because of a nanogram is a good witness. But why 59,
 
 ## One step, one law {#sec:nst-one-step}
 
-::: derivation der:nst-from-one-border (The law of Nernst from one border) {lean="none: one use of the law of equal values at rest"}
+::: derivation der:nst-from-one-border (The law of Nernst from one border)
 *The question.* A metal M stands in a solution of its ions $\ce{M^{z+}}$ with the activity $a$. How does its potential depend on $a$?
 
 *Who crosses.* The ion crosses this border, and the electron does not. So at rest the ion has the same electrochemical potential on both sides, by @law:sit-equal-at-rest:
@@ -45,6 +45,10 @@ The first part is the unknown number of @sec:sit-not-apart. The second part is n
 $$ E = E^\circ + \frac{RT}{zF}\ln a. $$ {#eq:nst-metal}
 
 *Read it.* $E^\circ$ is the potential at $a = 1$, because there the logarithm is zero. We cannot compute it, for it holds the parts that nobody can take apart. We can measure it, and @sec:nst-line-to-zero does so.
+:::
+
+::: lean der:nst-from-one-border
+**A computer checked this.** Lean checked that equal electrochemical potentials on both sides and the formula for the step say the same, for each charge number that is not zero. It also checked that only the quotient of two activities counts: from $a_1$ to $a_2$ the potential changes by $(RT/zF)\ln(a_2/a_1)$. That the two sides are equal at rest went in as it is, and so did the constant steps in $E^\circ$.
 :::
 
 In the traffic nine of ten ions had to go before the potential moved by 59 mV. Here you see why it is a *factor* and not an amount that counts. An ion has $RT\ln a$ as its chemical part. A tenth of the ions means the same loss each time, $RT\ln10 = \qty{5.7}{kJ/mol}$. The charge part must make up for it, and that is a fixed number of volts.

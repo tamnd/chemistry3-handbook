@@ -1,0 +1,43 @@
+# M1, chapter 14. Ten chains of forty beads. The slider says how many cuts there are; the place of each cut was drawn once by lot, by lots() in
+# figs/M1/_m1_14.py. The seed was chosen so that the crowd is typical: Đ is 1.47 after 10 cuts, as the formula of the chapter says.
+# The still picture is figs/M1/m1-14-cut-at-random.py.
+inputs:
+  - key: n
+    label: {en: "Cuts", vi: "Số lần cắt"}
+    min: 0
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: pieces
+    label: {en: "Pieces", vi: "Số mảnh"}
+    digits: 0
+  - key: mean
+    label: {en: "Mean length", vi: "Độ dài trung bình"}
+    digits: 1
+  - key: width
+    label: {en: "Đ", vi: "Đ"}
+    digits: 2
+say:
+  none:
+    en: "Ten chains, all of the same length."
+    vi: "Mười mạch, tất cả dài như nhau."
+  few:
+    en: "Each cut makes one piece more. It does not matter where the cut is."
+    vi: "Mỗi lần cắt làm thêm một mảnh. Cắt ở chỗ nào cũng vậy."
+  one:
+    en: "Ten cuts for ten chains: the mean length is half. But some chains are whole, and one of them has three cuts."
+    vi: "Mười lần cắt cho mười mạch: độ dài trung bình còn một nửa. Nhưng vài mạch vẫn nguyên, và một mạch bị cắt ba lần."
+  many:
+    en: "The long pieces are hit more often, because they have more places for a cut."
+    vi: "Mảnh dài bị cắt trúng nhiều hơn, vì nó có nhiều chỗ để cắt hơn."
+# From lots() and pieces().
+checks:
+  - in: {n: 0}
+    out: {pieces: 10, mean: 40, width: 1, say: none}
+  - in: {n: 5}
+    out: {pieces: 15, mean: 26.6666666667, width: 1.263375, say: few}
+  - in: {n: 10}
+    out: {pieces: 20, mean: 20, width: 1.46975, say: one}
+  - in: {n: 40}
+    out: {pieces: 50, mean: 8, width: 1.828125, say: many}

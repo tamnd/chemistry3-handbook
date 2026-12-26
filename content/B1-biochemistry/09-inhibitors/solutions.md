@@ -241,7 +241,7 @@ Let $P$ be the sucrose that has been split, and $T$ what was there at the start.
 (a) and (b) 240 g are $240/342 = 0.70$ mol, and in 0.3 L this is 2.34 mol/L, 140 times $K_\mathrm{M}$.
 
 (c) The condition is $T - P = K_\mathrm{M}(1 + aP)$. With $aK_\mathrm{M} = 0.46$ it gives
-$$ P = \frac{T - K_\mathrm{M}}{1 + aK_\mathrm{M}} = \frac{2340 - 16}{1.46} = \qty{1590}{mmol/L}. $$
+$$ P = \frac{T - K_\mathrm{M}}{1 + aK_\mathrm{M}} = \frac{2340 - 16}{\qty{1.46}{}} = \qty{1590}{mmol/L}. $$
 About 750 mmol/L of sucrose are left. Each split one has given *two* molecules, so there are 3180 mmol/L of products, 4.3 for each sucrose. "Five" was the good guess. Look at what the number depends on: as long as $T$ is large, the products per sucrose are $2/(aK_\mathrm{M})$, and the amount of sugar drops out.
 
 (d) Without a brake the rate is half when 16.4 mmol/L are left, less than one percent of the start. The products bring the slow part of the run forward by a long way.

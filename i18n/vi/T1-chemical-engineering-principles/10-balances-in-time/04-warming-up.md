@@ -1,7 +1,7 @@
 ---
 title: Nóng dần lên
 source: content/T1-chemical-engineering-principles/10-balances-in-time/04-warming-up.md
-source_hash: d02e5c18
+source_hash: 1270e8da
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Vì sao cứ đứng canh thì nồi mãi không sôi? Có một câu trả lờ
 
 Trong @sec:enf-steady-account, một dòng năng lượng đi vào một cái hộp, và đúng dòng ấy lại đi ra. Với ấm đun thì không như vậy. Năng lượng đi vào, rất ít đi ra, và phần chênh lệch ở lại bên trong. Ta thấy nó dưới dạng nhiệt độ.
 
-::: theorem thm:tim-energy (Một nhiệt độ thay đổi)
+::: theorem thm:tim-energy (Một nhiệt độ thay đổi) {lean="none: phép cân bằng năng lượng cho một khoảng thời gian ngắn; bài đưa ra lập luận, và nó dựa vào tự nhiên"}
 Một cái hộp chứa khối lượng $m$ của một chất lỏng có nhiệt dung riêng $c_p$. Nó được khuấy đều và ở đâu cũng có nhiệt độ $T$. Không có gì chảy vào hay chảy ra, không có gì phản ứng, và không có gì sôi. Áp suất không đổi. Khi đó
 $$ m\,c_p\,\frac{\mathrm{d}T}{\mathrm{d}t} = \dot Q_\mathrm{in} - \dot Q_\mathrm{out} . $$ {#eq:tim-energy}
 :::

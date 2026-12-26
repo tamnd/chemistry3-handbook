@@ -1,0 +1,11 @@
+key: wikipediaoxidase2026
+type: web
+title: "Cytochrome c oxidase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cytochrome_c_oxidase
+accessed: 2026-12-26
+open: true
+note: "The metals of the enzyme, its 13 parts, and eight protons taken from the inside. The papers that the page cites were not opened."
+uses:
+  B2/10: "Complex IV: the parts, and where the eight protons go."

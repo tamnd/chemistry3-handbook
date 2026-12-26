@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-10-check-blocks from figs/M1/m1-10-check-blocks.py, function which_order; fig:ctl-check-blocks -->
-<metadata id="m3-figure">{"name": "m1-10-check-blocks", "source": "figs/M1/m1-10-check-blocks.py", "function": "which_order", "labels": ["fig:ctl-check-blocks"], "sha256": "632352166396bdaa3c4f64b22395db69a99d0426d118704010b30e73ec95bcf8", "kind": "particles", "alt": "Four samples with four chains each. P: all chains have five light beads, then five dark ones and a bright end. Q: two chains like that and two with light beads only and a black end. R: two chains with light beads only and a black end, two with dark beads only and a bright end. S: all chains have dark beads, light beads and dark beads, with bright ends at both sides."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-check-blocks", "source": "figs/M1/m1-10-check-blocks.py", "function": "which_order", "labels": ["fig:ctl-check-blocks"], "sha256": "f7615dc224d767f426b331c374b8f64305fc56035fa773e97828ef95c0d2e612", "kind": "particles", "alt": "Four samples with four chains each. P: all chains have five light beads, then five dark ones and a bright end. Q: two chains like that and two with light beads only and a black end. R: two chains with light beads only and a black end, two with dark beads only and a bright end. S: all chains have dark beads, light beads and dark beads, with bright ends at both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

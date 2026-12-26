@@ -52,10 +52,14 @@ An article in Wikipedia gives about 15 percent for a pass in ammonia plants, and
 
 So far everything came back. Let a part leave the loop in each round. Of the gas that has not reacted, the share $r$ comes back, and the rest is gone. For example $r = 0.975$ means that 1 part of 40 leaves.
 
-::: theorem thm:rec-rounds (What the whole plant uses) {lean="none: the text solves one short equation, and a problem of this chapter finds the same as a sum of rounds"}
+::: theorem thm:rec-rounds (What the whole plant uses)
 A plant is steady. In each pass the share $X$ of what enters the reactor reacts, with $0 < X \leq 1$, and the share $r$ of the rest comes back, with $0 \leq r \leq 1$. Then the plant uses
 $$ X_\mathrm{plant} = \frac{X}{1 - (1 - X)\,r} $$ {#eq:rec-rounds}
 of its fresh feed.
+:::
+
+::: lean thm:rec-rounds
+**A computer checked this.** Lean checked that the steady loop has exactly one stream into the reactor, and that the plant then uses the share of @eq:rec-rounds. The sum of what reacts in all the rounds, one after the other, gives the same number. That the shares $X$ and $r$ are the same in each round went in as it is.
 :::
 
 Where does it come from? Let one mole of fresh feed come in, and call $n$ what enters the reactor. This is the fresh mole and what comes back: $n = 1 + r\,(1 - X)\,n$. So $n = 1/(1 - (1 - X)\,r)$. In the reactor $Xn$ is used, and that is @eq:rec-rounds.

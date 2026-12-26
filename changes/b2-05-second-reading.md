@@ -1,0 +1,1 @@
+- Fixed: B2 Chapter 5 after the second reading: which steps differ most between the two sets of standard values, the source of one number, the amounts in one problem, and small points in Chapters 3 and 6.

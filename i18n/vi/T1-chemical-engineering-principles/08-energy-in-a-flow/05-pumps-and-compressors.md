@@ -1,7 +1,7 @@
 ---
 title: Bơm và máy nén
 source: content/T1-chemical-engineering-principles/08-energy-in-a-flow/05-pumps-and-compressors.md
-source_hash: ca09dea8
+source_hash: c85b91a8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -56,6 +56,10 @@ $$ \frac{T_2}{T_1} = \left( \frac{p_2}{p_1} \right)^{R/(M c_p)} . $$ {#eq:enf-po
 Trong một bước nhỏ, enthalpy tăng một lượng $\mathrm{d}h = v\,\mathrm{d}p$. Với một chất khí mà các phân tử không hút nhau, có hai điều đúng: $\mathrm{d}h = c_p\,\mathrm{d}T$, và $v = RT/(Mp)$. Vậy
 $$ c_p\,\mathrm{d}T = \frac{RT}{M}\,\frac{\mathrm{d}p}{p} , \qquad \frac{\mathrm{d}T}{T} = \frac{R}{M c_p}\,\frac{\mathrm{d}p}{p} . $$
 Ở cả hai vế là một thay đổi nhỏ chia cho chính đại lượng ấy. Cộng các mẩu như thế lại thì được một logarit (Tập F1). Vậy $\ln(T_2/T_1) = \frac{R}{M c_p}\,\ln(p_2/p_1)$, và đó là @eq:enf-power-law. Nhiệt độ phải tính bằng kelvin.
+:::
+
+::: lean der:enf-power-law
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra cả hai chiều. Nếu bước nhỏ đúng ở mọi áp suất lớn hơn không thì nhiệt độ đi theo @eq:enf-power-law, và một chất khí đi trên đường cong này thì tuân theo bước nhỏ. Chính bước nhỏ thì đưa vào làm giả thiết. Nó cần bốn điều: không có nhiệt ra đi, không có ma sát, các phân tử không hút nhau, và $c_p$ không thay đổi theo nhiệt độ.
 :::
 
 Với không khí, số mũ là $8{,}314/(28{,}97 \times 1{,}0045) = 0{,}286$, với $c_p$ tính bằng J/(g K). Hãy thử: $293{,}15 \times 8^{0{,}286} = 531$ K, tức là 258 °C. Bảng cũng nói như thế, vậy hai con đường khác nhau đã dẫn đến cùng một con số.

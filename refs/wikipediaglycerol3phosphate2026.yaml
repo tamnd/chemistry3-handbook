@@ -1,0 +1,11 @@
+key: wikipediaglycerol3phosphate2026
+type: web
+title: "Glycerol 3-phosphate"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Glycerol_3-phosphate"
+accessed: 2026-12-25
+open: true
+note: "Read: ATP puts a phosphate on glycerol, and one enzyme joins the product with dihydroxyacetone phosphate. CC BY-SA 4.0."
+uses:
+  B2/05: "Glycerol comes into the path at step 5."

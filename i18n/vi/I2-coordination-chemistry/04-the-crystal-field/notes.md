@@ -40,7 +40,7 @@ Các muối trong chương này là ảnh chụp, là con số, và là tinh th�
 
 | Chất | Các dòng cảnh báo |
 | --- | --- |
-| đồng(II) sulfate, xanh hoặc trắng | có hại nếu nuốt phải (H302); gây kích ứng da (H315); gây tổn thương mắt nghiêm trọng (H318); độc đối với sinh vật thuỷ sinh với ảnh hưởng kéo dài (H410) [@pubchem2026] |
+| đồng(II) sulfate, xanh hoặc trắng | có hại nếu nuốt phải (H302); gây kích ứng da (H315); gây tổn thương mắt nghiêm trọng (H318); rất độc đối với sinh vật thuỷ sinh với ảnh hưởng kéo dài (H410) [@pubchem2026] |
 | nickel(II) sulfate, thay cho các hợp chất tan của nickel | có hại nếu nuốt phải hoặc hít phải (H302, H332); gây kích ứng da (H315); có thể gây dị ứng da (H317); bụi có thể gây dị ứng, hen hoặc khó thở (H334); nghi ngờ gây khuyết tật di truyền (H341); có thể gây ung thư (H350); có thể gây tổn hại đến khả năng sinh sản hoặc thai nhi (H360); gây tổn thương các cơ quan khi tiếp xúc lâu dài (H372) [@pubchem2026] |
 | cobalt(II) chloride | xem phần ghi chú của Chương 1; chất này có thể gây ung thư và dị ứng |
 | phức chất có cyanide | độc; ở đây chúng chỉ là những con số và một tinh thể, và cuốn sách này không kể gì thêm về chúng |

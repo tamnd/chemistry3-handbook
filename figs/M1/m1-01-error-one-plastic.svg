@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.3pt" height="136.87pt" viewBox="0 0 345.3 136.87">
 <!-- figure m1-01-error-one-plastic from figs/M1/m1-01-error-one-plastic.py, function error; fig:btl-error-one-plastic -->
-<metadata id="m3-figure">{"name": "m1-01-error-one-plastic", "source": "figs/M1/m1-01-error-one-plastic.py", "function": "error", "labels": ["fig:btl-error-one-plastic"], "sha256": "3d9c5026ea5ac37e98ece53214c065fca48cba65a6a633fa63a5c8b66510271a", "kind": "drawing", "alt": "Left a bucket with the word plastic and six pieces above it, struck out in red. Right the same six pieces in three groups: three that float in both liquids, one that floats only in salt water, two that sink in both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-error-one-plastic", "source": "figs/M1/m1-01-error-one-plastic.py", "function": "error", "labels": ["fig:btl-error-one-plastic"], "sha256": "3afca412e8873593cee912e2f04cb846a5d724055ab84ac1cf379c6bc9079beb", "kind": "drawing", "alt": "Left a bucket with the word plastic and six pieces above it, struck out in red. Right the same six pieces in three groups: three that float in both liquids, one that floats only in salt water, two that sink in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: mahdi2019
+type: article
+authors: [Faiz M. Mahdi, Timothy N. Hunter, Richard G. Holdich]
+title: "A Study of Cake Filtration Parameters Using the Constant Rate Process"
+journal: Processes
+volume: 7
+number: 10
+year: 2019
+pages: "746"
+doi: 10.3390/pr7100746
+open: true
+note: "Read. The specific resistance of cakes of calcium carbonate and of talc, and how it grows with the pressure, from about 10 to 70 kPa."
+uses:
+  T2/11: "The resistance of two filter cakes and the powers with which it grows with the pressure."

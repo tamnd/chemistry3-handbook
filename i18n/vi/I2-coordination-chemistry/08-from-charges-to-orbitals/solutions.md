@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Ở B và ở D.
 2. Có khớp. Độ xen phủ lớn bằng khi có các dấu của @fig:mlo-z2, chỉ thêm dấu trừ. Tổ hợp này là orbital trên, orbital có các nút.
 3. Phối tử trên mang dấu cộng gặp thuỳ cộng, phối tử dưới mang dấu cộng gặp thuỳ trừ. Hai phần lớn bằng nhau và trái dấu.
-4. Không. Bây giờ nó gần một thuỳ hơn thuỳ bên cạnh, và hai phần không còn bằng nhau. Số không là chuyện của đối xứng, mà đối xứng đã mất.
+4. Không. Bây giờ nó gần một thuỳ hơn thuỳ bên cạnh, và hai phần không còn bằng nhau. Số 0 là chuyện của đối xứng, mà đối xứng đã mất.
 :::
 
 ::: answer chk:mlo-cobalt
@@ -46,16 +46,16 @@ reviewed_by: ""
 ## Những bước đầu tiên
 
 ::: answer exr:mlo-fits-or-not
-Khác không: 1, 3, 5. Bằng không: 2, 4, 6.
+Khác 0: 1, 3, 5. Bằng 0: 2, 4, 6.
 :::
 
 ::: solution exr:mlo-fits-or-not
 1. Phối tử gặp một thuỳ, có một dấu.
-2. Phối tử nằm giữa thuỳ cộng và thuỳ trừ của $\mathrm{p}_y$. Bằng không.
+2. Phối tử nằm giữa thuỳ cộng và thuỳ trừ của $\mathrm{p}_y$. Bằng 0.
 3. s có cùng một dấu ở mọi chỗ, và cả hai phối tử cũng có dấu ấy.
-4. Hai thuỳ dài của $\mathrm{d}_{z^2}$ đều là cộng. Một phối tử thêm vào, phối tử kia bớt đi. Bằng không. (Tổ hợp này khớp với $\mathrm{p}_z$.)
+4. Hai thuỳ dài của $\mathrm{d}_{z^2}$ đều là cộng. Một phối tử thêm vào, phối tử kia bớt đi. Bằng 0. (Tổ hợp này khớp với $\mathrm{p}_z$.)
 5. Ở trên *z*, phối tử đứng giữa hai thuỳ của $\mathrm{d}_{xz}$. Một nửa đám mây p của nó chạm thuỳ cộng, nửa kia chạm thuỳ trừ. Các dấu hợp nhau, nên khớp.
-6. $\mathrm{d}_{xy}$ bằng không dọc cả trục *z*. Gần trục này, nó đổi dấu khi ta soi gương theo *y*, còn đám mây p nằm dọc *x* thì không đổi dấu. Bằng không.
+6. $\mathrm{d}_{xy}$ bằng 0 dọc cả trục *z*. Gần trục này, nó đổi dấu khi ta soi gương theo *y*, còn đám mây p nằm dọc *x* thì không đổi dấu. Bằng 0.
 :::
 
 ::: answer exr:mlo-three-ions
@@ -98,7 +98,7 @@ A đúng. B vẽ một phối tử nhận.
 ::: solution exr:mlo-three-drawings
 1. A: kệ dưới đi lên, kệ trên đứng yên, và khe nhỏ đi.
 2. B: kệ dưới đi xuống. Tên đúng phải là "Phối tử nhận π làm gì với khe".
-3. Ở C, khe không đổi chút nào, thế thì phối tử cho chẳng làm được gì. $\mathrm{e_g^*}$ không di chuyển được, vì độ xen phủ của nó với các đám mây bên cạnh liên kết bằng không.
+3. Ở C, khe không đổi chút nào, thế thì phối tử cho chẳng làm được gì. $\mathrm{e_g^*}$ không di chuyển được, vì độ xen phủ của nó với các đám mây bên cạnh liên kết bằng 0.
 4. Thiếu bạn ghép. Các hình không vẽ mức của phối tử, nên không thấy được *vì sao* kệ di chuyển, nó bị đẩy từ dưới hay bị kéo từ trên. Cũng thiếu cả tầng dưới.
 :::
 

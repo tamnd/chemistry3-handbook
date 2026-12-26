@@ -58,7 +58,7 @@ Trước hết hãy viết ra thứ tự của chính bạn.
 Điều chúng tôi đoán sẽ thấy sau 30 phút, vẽ thành hình. Cốc có các miếng đông đá có màu đậm nhất. Nước lạnh và nước muối vẫn nhạt. Với cốc ấm thì chúng tôi không biết, nên nó có một dấu hỏi.
 :::
 
-*Đông đá.* Chúng tôi chờ màu đậm nhất ở đây. Khi nước trong lá đóng băng, các tinh thể lớn dần và các tế bào mất nước cho chúng [@wikipediafreezing2026]. Các tấm màng rách, và các đuôi bị ép vào nhau. Khi đá tan, các lỗ quá lớn và quá nhiều nên không khép lại được. Miếng lá cũng mềm, vì các tế bào không còn giữ nước dưới áp suất nữa.
+*Đông đá.* Chúng tôi đoán màu ở đây sẽ đậm nhất. Khi nước trong lá đóng băng, các tinh thể lớn dần và các tế bào mất nước cho chúng [@wikipediafreezing2026]. Các tấm màng rách, và các đuôi bị ép vào nhau. Khi đá tan, các lỗ quá lớn và quá nhiều nên không khép lại được. Miếng lá cũng mềm, vì các tế bào không còn giữ nước dưới áp suất nữa.
 
 *Lạnh.* Đây là cốc để so sánh. Có một ít màu đến từ những tế bào mà con dao đã làm vỡ.
 
