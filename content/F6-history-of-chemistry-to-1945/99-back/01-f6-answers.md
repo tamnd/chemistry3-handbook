@@ -7,7 +7,7 @@ These are the answers to the twelve questions of @sec:f6-are-you-ready. The answ
 1. $29.5/5.0 = \qty{5.9}{g/cm^3}$. Remember the number. In Chapter 9 somebody foretells it for a metal that nobody has seen.
 2. $200.6 + 16.0 = \qty{216.6}{g}$.
 3. $16.0/216.6 = 0.074$, so 7.4 percent. In Chapter 5 three people have this small part of the powder in a vessel, and each of them thinks something else of it.
-4. In the room. A gas has left the cup, and a gas has a weight. For a very long time nobody put it on the balance, and Chapter 4 lives from that.
+4. In the room. A gas has left the cup, and a gas has a weight. For a long time nobody put it on the balance, and Chapter 4 lives from that.
 5. The number of molecules. The masses are not the same: the oxygen weighs 16 times as much.
 6. It can be shared out over two molecules of steam, so it has two halves at least. If one molecule of oxygen could not be parted, one litre could give only one litre of steam.
 7. One, two, three and four.
