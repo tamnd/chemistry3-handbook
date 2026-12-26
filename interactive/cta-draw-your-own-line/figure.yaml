@@ -1,0 +1,58 @@
+# T3, chapter 3. One batch for 1 kg of product: 2.2 kg of reagents, 14 kg of solvent and 25 kg of water, all three our round numbers.
+# back is the share of the solvent that comes back. solvent and water are switches: 0 is not counted, 1 is counted. PMI counts the same
+# things as E. The still picture is figs/T3/t3-03-cta-draw-your-own-line.py.
+inputs:
+  - key: back
+    label: {en: "Solvent that comes back, percent", vi: "Dung môi thu hồi, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 90
+  - key: solvent
+    label: {en: "Count the solvent? 0 no, 1 yes", vi: "Tính dung môi? 0 không, 1 có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: water
+    label: {en: "Count the water? 0 no, 1 yes", vi: "Tính nước? 0 không, 1 có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: e
+    label: {en: "E", vi: "E"}
+    unit: ""
+    digits: 1
+  - key: pmi
+    label: {en: "PMI", vi: "PMI"}
+    unit: ""
+    digits: 1
+say:
+  none:
+    en: "Neither solvent nor water counts. The solvent slider changes nothing."
+    vi: "Không tính dung môi, không tính nước. Thanh trượt dung môi không làm thay đổi gì."
+  solvent:
+    en: "The solvent that is lost counts, the water does not. Say so beside the number."
+    vi: "Tính dung môi bị mất, không tính nước. Hãy ghi điều đó cạnh con số."
+  water:
+    en: "The water counts, the solvent does not. Say so beside the number."
+    vi: "Tính nước, không tính dung môi. Hãy ghi điều đó cạnh con số."
+  both:
+    en: "Everything counts. Now the water hides most of what the chemist can change."
+    vi: "Tính tất cả. Bây giờ nước che khuất phần lớn những gì nhà hóa học có thể thay đổi."
+# From Python, twice: as a sum of the waste, and as all that goes in for good minus the product.
+checks:
+  - in: {back: 90, solvent: 1, water: 1}
+    out: {e: 27.6, pmi: 28.6, say: both}
+  - in: {back: 90, solvent: 1, water: 0}
+    out: {e: 2.6, pmi: 3.6, say: solvent}
+  - in: {back: 90, solvent: 0, water: 0}
+    out: {e: 1.2, pmi: 2.2, say: none}
+  - in: {back: 0, solvent: 1, water: 1}
+    out: {e: 40.2, pmi: 41.2, say: both}
+  - in: {back: 0, solvent: 0, water: 1}
+    out: {e: 26.2, pmi: 27.2, say: water}
+  - in: {back: 95, solvent: 1, water: 0}
+    out: {e: 1.9, pmi: 2.9, say: solvent}
