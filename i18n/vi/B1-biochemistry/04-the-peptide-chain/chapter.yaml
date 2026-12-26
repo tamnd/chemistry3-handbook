@@ -1,5 +1,5 @@
 title: "Chuỗi peptide"
-budget: 38
+budget: 40
 concepts: [peptide-bond, amino-acid-residue, ramachandran-plot, alpha-helix, beta-sheet, disulfide-bond]
 figures:
   - b1-04-opening-hair-and-silk
@@ -35,6 +35,6 @@ sims: []
 data: [ubiquitin-backbone]
 sources: []
 source: content/B1-biochemistry/04-the-peptide-chain/chapter.yaml
-source_hash: 16f4517c
+source_hash: 66ed2466
 translator: agent:vi-2026-12
 reviewed_by: ""

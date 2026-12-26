@@ -1,0 +1,14 @@
+key: dzierzynski2026
+type: article
+authors: [Eliasz Dzierżyński, Michał Flieger, Ewelina Grabias-Blicharz, Iwona Komaniecka, Małgorzata Kida, Wojciech Flieger, Grzegorz Teresiński, Jacek Baj, and others]
+title: "Discriminating microplastics from lipid artifacts in the human brain: refined digestion and multi-analytical strategies to overcome matrix effect challenges in neuro-toxicology"
+journal: "Particle and Fibre Toxicology"
+volume: 23
+number: 1
+year: 2026
+pages: "48"
+doi: 10.1186/s12989-026-00698-1
+open: true
+note: "Only the abstract was read."
+uses:
+  E2/11: "The soaps of fats in a brain sample can look like a polymer."

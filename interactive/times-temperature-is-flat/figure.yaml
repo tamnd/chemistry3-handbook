@@ -8,7 +8,7 @@ inputs:
     step: 5
     start: 290
   - key: n
-    label: {en: "Single electrons on each ion", vi: "Số electron đơn độc trên mỗi ion"}
+    label: {en: "Single electrons on each ion", vi: "Số electron độc thân trên mỗi ion"}
     min: 1
     max: 5
     step: 1
@@ -23,7 +23,7 @@ readout:
     unit: ""
     digits: 2
   - key: moment
-    label: {en: "Moment in Bohr magnetons", vi: "Mômen tính bằng magneton Bohr"}
+    label: {en: "Moment in Bohr magnetons", vi: "Momen, tính bằng magneton Bohr"}
     unit: ""
     digits: 2
 say:
@@ -32,7 +32,7 @@ say:
     vi: "Ấm: nam châm kéo yếu. Hãy hạ nhiệt độ và nhìn hai chấm."
   cold:
     en: "Cold: the pull is strong, but the product on the right has not changed."
-    vi: "Lạnh: lực kéo mạnh, nhưng tích ở bên phải không đổi."
+    vi: "Lạnh: lực kéo mạnh, nhưng tích ở bên phải vẫn như cũ."
 checks:
   - in: {kelvin: 290, n: 5}
     out: {chi: 15086, product: 4.375, moment: 5.916, say: warm}

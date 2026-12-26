@@ -1,0 +1,14 @@
+key: basu2010
+type: article
+authors: ["Alakananda Basu", "Soumya Krishnamurthy"]
+title: "Cellular Responses to Cisplatin-Induced DNA Damage"
+journal: "Journal of Nucleic Acids"
+volume: "2010"
+year: 2010
+pages: "201367"
+doi: "10.4061/2010/201367"
+accessed: 2026-12-25
+open: true
+note: "Read in part, at PubMed Central (PMC2929606): the parts on aquation, on the binding to DNA and on glutathione."
+uses:
+  I2/13: "Chloride in the plasma and in the cell, and sulfur that catches platinum."

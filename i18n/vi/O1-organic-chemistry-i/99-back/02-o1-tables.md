@@ -1,7 +1,7 @@
 ---
 title: Các bảng
 source: content/O1-organic-chemistry-i/99-back/02-o1-tables.md
-source_hash: c69335ee
+source_hash: 412af55b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 
 ## Các acid
 
-Độ mạnh của một acid là p$K_\mathrm{a}$ của nó trong nước ở 25 °C. Số nhỏ hơn nghĩa là acid mạnh hơn, và mỗi đơn vị là mười lần (@sec:whe-meaning). Cột cuối cho biết giá trị chắc đến đâu. Giá trị không có ghi chú lấy từ bảng dữ liệu của IUPAC [@iupac2026] hoặc từ Tập P2, và các chuyên gia gọi nó là đáng tin hay gần đúng, hoặc họ chưa xét đến nó. *Không chắc* là chữ của chính họ. *Ước tính* nghĩa là nước không thể cho thấy giá trị ấy: nó đến từ những dung môi khác, và sách khác in những con số khác [@libretextsalkynes2026].
+Độ mạnh của một acid là p$K_\mathrm{a}$ của nó trong nước ở 25 °C. Số nhỏ hơn nghĩa là acid mạnh hơn, và mỗi đơn vị là mười lần (@sec:whe-meaning). Cột cuối cho biết giá trị chắc đến đâu. Giá trị không có ghi chú lấy từ bảng dữ liệu của IUPAC [@iupac2026] hoặc từ Tập P2, và các chuyên gia gọi nó là đáng tin hay gần đúng, hoặc họ chưa xét đến nó. *Không chắc* là chữ của chính họ. *Ước tính* nghĩa là nước không thể cho thấy giá trị ấy: nó đến từ những dung môi khác, và sách khác in những con số khác. Chúng tôi lấy các ước tính từ [@reich2024], [@libretextsacetylide2026], [@wikipediaalkyne2026] và [@wikipediacarbanion2026], và giá trị của hydrogen cyanide từ [@wikipediahydrogencyanide2026].
 
 | Acid | Công thức | p$K_\mathrm{a}$ | Chắc đến đâu |
 | ---------------- | ---------- | ------- | ---------- |
-| hydrogen chloride | $\ce{HCl}$ | −7,0 | ước tính |
+| hydrogen chloride | $\ce{HCl}$ | khoảng −7 | ước tính |
 | ion hydronium | $\ce{H3O+}$ | 0,0 |  |
 | trichloroethanoic acid | $\ce{CCl3COOH}$ | 0,51 |  |
 | trifluoroethanoic acid | $\ce{CF3COOH}$ | 0,52 |  |
@@ -30,8 +30,8 @@ reviewed_by: ""
 | carbon dioxide trong nước | $\ce{CO2 + H2O}$ | 6,35 |  |
 | benzenethiol | $\ce{C6H5SH}$ | 6,62 |  |
 | 4-nitrophenol | $\ce{O2N-C6H4-OH}$ | 7,16 |  |
+| hydrogen cyanide | $\ce{HCN}$ | 9,21 |  |
 | ion ammonium | $\ce{NH4+}$ | 9,25 |  |
-| hydrogen cyanide | $\ce{HCN}$ | 9,31 |  |
 | phenol | $\ce{C6H5OH}$ | 9,99 |  |
 | ethanethiol | $\ce{CH3CH2SH}$ | 10,61 |  |
 | ion methylammonium | $\ce{CH3NH3+}$ | 10,66 |  |
@@ -44,7 +44,7 @@ reviewed_by: ""
 | ethyne | $\ce{HC#CH}$ | 25 | ước tính |
 | ammonia | $\ce{NH3}$ | 35 | ước tính |
 | ethene | $\ce{H2C=CH2}$ | 44 | ước tính |
-| methane | $\ce{CH4}$ | khoảng 60 | ước tính |
+| methane | $\ce{CH4}$ | khoảng 56 | ước tính |
 
 ## Năng lượng của các liên kết
 

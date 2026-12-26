@@ -1,0 +1,40 @@
+# O3, chapter 13. The roundabout as a drawing, no computed film: the times and the distances are chosen. Only two things are true to scale:
+# the molecule turns about its centre of mass, and at the end the iodide and the chloromethane part with speeds in the ratio 50.488 to 126.904.
+# The still picture is figs/O3/o3-13-roundabout.py.
+inputs:
+  - key: time
+    label: {en: "Time, in percent of the drawing", vi: "Thời gian, tính theo phần trăm của hình vẽ"}
+    min: 0
+    max: 100
+    step: 1
+    start: 40
+readout:
+  - key: turn
+    label: {en: "Turn of the molecule", vi: "Góc quay của phân tử"}
+    unit: "°"
+    digits: 0
+say:
+  come:
+    en: "The chloride comes slowly. It hits the CH₃ side and no exchange takes place."
+    vi: "Ion chloride đến chậm. Nó chạm vào phía CH₃ và chưa có sự trao đổi nào."
+  turn:
+    en: "The push makes the CH₃ turn around the heavy iodine atom. The chloride has lost most of its speed and stays near."
+    vi: "Cú đẩy làm nhóm CH₃ quay quanh nguyên tử iodine nặng. Ion chloride đã mất phần lớn tốc độ và ở lại gần đó."
+  exchange:
+    en: "After one full turn the carbon atom faces the chloride again. Now the new bond is made and the umbrella turns over."
+    vi: "Sau một vòng quay trọn, nguyên tử carbon lại hướng về ion chloride. Bây giờ liên kết mới hình thành và chiếc ô lật ngược."
+  apart:
+    en: "The iodide leaves slowly. A large part of the energy went into the turn of the molecules."
+    vi: "Ion iodide rời đi chậm. Một phần lớn năng lượng đã đi vào chuyển động quay của các phân tử."
+# By hand: between 22 and 78 percent the turn is 360 (3 u² - 2 u³) with u = (time - 22) / 56. For 30, u = 1/7 and the turn is 360 · 19/343.
+checks:
+  - in: {time: 0}
+    out: {turn: 0, say: come}
+  - in: {time: 30}
+    out: {turn: 19.9416909621, say: turn}
+  - in: {time: 50}
+    out: {turn: 180, say: turn}
+  - in: {time: 80}
+    out: {turn: 360, say: exchange}
+  - in: {time: 100}
+    out: {turn: 360, say: apart}

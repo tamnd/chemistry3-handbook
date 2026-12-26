@@ -25,7 +25,7 @@ If you build the box of @lab:hil-bean-box in a class, read its safety box aloud 
 - *Heights and times.* Each half-life of this chapter is computed with @eq:hil-from-height-to-k, for a reaction of one molecule.
 - *Iodide and 2-iodooctane.* The four constants are typed from Table II of the paper of 1935 [@hughes1935]. The height of 75.4 kJ/mol is our own line.
 - *Cations.* Each entry of @ex:hil-cation-cost is a C−H bond energy at 25 °C from Table 1 of Blanksby and Ellison [@blanksby2003], plus an ionization energy from the NIST WebBook [@linstrom2026]. For the methyl and the benzyl radical the WebBook has an evaluated value. For the others it lists several measurements, and we took one of them each time. A small correction for the heat of the electron is left out, and it is the same in all rows.
-- *Carbanions.* The acid strengths of ethyne, ethene and methane and of propan-2-one are those of a free textbook [@openstax2024]. The values for ethene and methane are estimates. The gas values for methane, ethane and 2-methylpropane are enthalpies from the WebBook.
+- *Carbanions.* The acid strengths of ethyne and ethene are those of an open textbook [@libretextsacetylide2026], that of methane is from an encyclopedia [@wikipediacarbanion2026], and that of propan-2-one from the table of Reich [@reich2024]. The values for ethene and methane are estimates. The gas values for methane, ethane and 2-methylpropane are enthalpies from the WebBook.
 - *The ring.* The numbers for cyclohexane belong to Chapter 5, with their sources.
 - *Drawn and not measured.* The shape of every line between two marked points is drawn. In @fig:hil-early-and-late the hills come from the model of two parabolas.
 
