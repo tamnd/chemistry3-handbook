@@ -1,7 +1,7 @@
 ---
 title: Hoa violet của ngày nay
 source: content/F6-history-of-chemistry-to-1945/03-the-sceptic/07-violets-of-today.md
-source_hash: cc6e4652
+source_hash: 291525d5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một phép thử bằng màu thấy được gì, và không thấy được g�
 
 *Bạn đoán.* Trong năm cái cốc có giấm, nước chanh, nước, baking soda hoà trong nước, và sữa. Bạn sẽ được bao nhiêu màu khác nhau? ______ Và hai cốc nào sẽ trông giống nhau? ______
 
-::: lab lab:scp-violets-of-today (Hoa violet của ngày nay) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces"}
+::: lab lab:scp-violets-of-today (Hoa violet của ngày nay) {kind=home kit=kitchen,pharmacy adult=true materials="red-cabbage 100 g, warm-water 250 mL, vinegar 25 mL 5 %, fruit 100 g, baking-soda 5 g, milk 100 mL, water, coffee-filter 1 piece, safety-glasses 3 pieces, plastic-cup 8 pieces"}
 
 Bạn cần khoảng một giờ, và nửa giờ trong đó là đợi nước bắp cải. Bạn cần bảy cốc nhựa trong lấy từ thùng đồ tái chế, một cái tô để ngâm bắp cải trong nước ấm, thêm một cốc lớn đựng nước bắp cải, mỗi cốc một thìa cà phê, một con dao và một cái thớt, một cây bút, một cái khay, giấy trắng để lót dưới các cốc, và một trang giấy để ghi chép. Cốc nhựa không vỡ, vì thế đừng dùng cốc thuỷ tinh. Bài này do hai người cùng làm, và một trong hai người là người lớn.
 

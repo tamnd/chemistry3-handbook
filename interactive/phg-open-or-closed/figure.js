@@ -38,7 +38,7 @@ chbFigure("phg-open-or-closed", (function () {
       }
       // the record of the three moments
       words(232, 22, vi ? "Ý kiến:" : "The opinion:");
-      words(232, 42, v.who ? (vi ? "thiếc lấy một phần không khí" : "the tin takes a part of the air") : (vi ? "lửa đi qua thủy tinh" : "fire goes through the glass"), 'font-weight="bold" ' + ink("fill", hex));
+      words(232, 42, v.who ? (vi ? "thiếc lấy một phần không khí" : "the tin takes a part of the air") : (vi ? "lửa đi qua thuỷ tinh" : "fire goes through the glass"), 'font-weight="bold" ' + ink("fill", hex));
       (vi ? ["trước khi nung", "sau khi nung, vẫn kín", "đã mở"] : ["before the fire", "after the fire, still closed", "opened"]).forEach(function (name, k) {
         var y = 64 + 54 * k, on = k === v.step;
         out.push('<rect x="232" y="' + y + '" width="220" height="46" rx="4" fill="none" stroke-width="' + (on ? 2.2 : 0.8) + '" ' + ink("stroke", on ? hex : GREY) + "/>");

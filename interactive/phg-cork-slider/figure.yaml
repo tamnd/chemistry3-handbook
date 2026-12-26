@@ -2,36 +2,36 @@
 # The strip pushes away 6 / density grains of water. The still picture is figs/F6/f6-04-cork-slider.py.
 inputs:
   - key: density
-    label: {en: "Density of the strip, compared with water", vi: "Khối lượng riêng của miếng lót so với nước"}
+    label: {en: "Density of the strip, compared with water", vi: "Khối lượng riêng của dải so với nước"}
     min: 0.1
     max: 1.4
     step: 0.01
     start: 0.5
 readout:
   - key: push
-    label: {en: "Water that the strip pushes away", vi: "Lượng nước bị miếng lót chiếm chỗ"}
+    label: {en: "Water that the strip pushes away", vi: "Lượng nước bị dải chiếm chỗ"}
     unit: "grains"
     digits: 1
   - key: added
-    label: {en: "To add on the side with the strip", vi: "Cần thêm vào phía có miếng lót"}
+    label: {en: "To add on the side with the strip", vi: "Phải thêm vào phía có dải"}
     unit: "grains"
     digits: 1
 say:
   light:
     en: "Lighter than the cork of Guyton. The side with the strip goes high up, although you have added something."
-    vi: "Nhẹ hơn miếng bần của Guyton. Phía có miếng lót lên cao, dù bạn đã thêm vào một vật."
+    vi: "Nhẹ hơn dải bần của Guyton. Phía có dải lên cao, dù bạn đã đặt thêm một vật vào đó."
   guyton:
     en: "Here is the cork of Guyton: about 28 grains must be added on its side."
-    vi: "Đây là miếng bần của Guyton: phải thêm khoảng 28 grain vào phía của nó."
+    vi: "Đây là dải bần của Guyton: phải thêm khoảng 28 grain vào phía của nó."
   float:
     en: "The strip weighs 6 grains and pushes away more than 6 grains of water. Its side goes up."
-    vi: "Miếng lót nặng 6 grain và chiếm chỗ hơn 6 grain nước. Phía của nó đi lên."
+    vi: "Dải nặng 6 grain và chiếm chỗ hơn 6 grain nước. Phía của nó đi lên."
   same:
     en: "As dense as water. Under water the strip has no say, and the balance is at rest."
-    vi: "Khối lượng riêng bằng nước. Ở dưới nước miếng lót không ảnh hưởng gì, và cân đứng yên."
+    vi: "Khối lượng riêng bằng nước. Ở dưới nước dải không ảnh hưởng gì, và cân đứng yên."
   sinks:
     en: "Denser than water. Now the side with the strip goes down, and the grains belong on the other side."
-    vi: "Khối lượng riêng lớn hơn nước. Giờ phía có miếng lót đi xuống, và phải đặt các grain ở phía kia."
+    vi: "Khối lượng riêng lớn hơn nước. Giờ phía có dải đi xuống, và phải đặt các grain ở phía kia."
 # Computed in Python: push = 6 / density, added = push - 6.
 checks:
   - in: {density: 0.1}
