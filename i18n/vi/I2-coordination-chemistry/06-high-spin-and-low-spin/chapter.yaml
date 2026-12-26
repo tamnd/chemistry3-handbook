@@ -1,0 +1,11 @@
+title: Spin cao và spin thấp
+budget: 44
+concepts: [high-spin, low-spin, pairing-energy, magnetic-susceptibility, spin-only-moment, spin-crossover]
+figures: [i2-06-opening-balance-and-magnet, i2-06-three-views-of-a-pull, i2-06-push-and-pull, i2-06-list-of-1929, i2-06-one-gram-of-eleven-salts, i2-06-check-heavier-or-lighter, i2-06-two-shops, i2-06-pay-the-gap-or-the-pair, i2-06-four-to-seven, i2-06-no-choice-for-three-and-eight, i2-06-error-always-lower-first, i2-06-bracket-the-price, i2-06-tetrahedra-stay-high, i2-06-check-fill-five, i2-06-closed-shells-push-back, i2-06-cold-is-stronger, i2-06-times-temperature-is-flat, i2-06-staircase-of-moments, i2-06-cyanide-takes-four-away, i2-06-orbit-adds-something, i2-06-table-of-eight, i2-06-check-which-ion, i2-06-tube-in-tube, i2-06-two-lines-where-one-was, i2-06-hertz-to-electrons, i2-06-check-read-the-shift, i2-06-iron-swells, i2-06-six-distances-twice, i2-06-jump-with-temperature, i2-06-why-warm-is-high, i2-06-light-switches-it, i2-06-pressed-powder-turns-pink, i2-06-check-cold-or-warm, i2-06-coins-in-five-places, i2-06-coins-result, i2-06-a-hundred-years-of-moments, i2-06-two-odd-rows, i2-06-problem-three-drawings, i2-06-problem-unknown-cobalt, i2-06-problem-evans-backwards, i2-06-problem-two-colours, i2-06-iron-in-the-ring, i2-06-problem-mean-moment, i2-06-answer-unknown-cobalt, i2-06-answer-equal-shares, i2-06-choice-of-spin]
+sources: [asik2020, cod2300187, cod2300188, de2018, evans1959, gutlich2013, hingorani2013, ict1929, jureschi2015, kreutzburg2017, libretextscrystalfield2022, libretextslancashire2023, lu2022porphyrin, matar2015, pdb1a6m, pdb1a6n, pubchem2026, reeves2021, senthilkumar2021, skavenborg2025, wikipediagouy2026, wolny2025]
+sims: []
+data: [moments-1929, gaps]
+source: content/I2-coordination-chemistry/06-high-spin-and-low-spin/chapter.yaml
+source_hash: 97ade7b2
+translator: agent:vi-2026-12
+reviewed_by: ""

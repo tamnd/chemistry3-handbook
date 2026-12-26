@@ -10,7 +10,7 @@ from chb.figlib.table import Table
             "empty.")
 def what_the_glass_takes(c):
     page(c, FULL, 2.3)
-    head = [r"\strut " + w for w in ("square", "my guess", "through 1 glass", "through 2 glasses", "the water takes")]
+    head = [r"\strut " + w for w in ("square", "my guess", "beside the glass", "through the glass", "the water takes")]
     Table(c, [[r"\strut " + w, "", "", "", ""] for w in ("red", "green", "blue", "white")], head=head, height=0.95, widths=[1.9, 2.4, 2.9, 3.0, 2.9], at=(0.15, 5.6),
           align=["left", *(["center"] * 4)])
     c.text((0.15, 0.4), r"\strut Write \textbf{bright}, \textbf{less bright} or \textbf{dark}.", pos="right", gap=0, color="muted")

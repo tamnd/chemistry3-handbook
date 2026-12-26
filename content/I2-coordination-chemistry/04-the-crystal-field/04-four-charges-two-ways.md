@@ -40,7 +40,7 @@ $$q = x^4 + y^4 + z^4 - \tfrac{3}{5}.$$
 *Step 4: one corner of a cube.* Here $x^2 = y^2 = z^2 = \tfrac13$. So $x^4 + y^4 + z^4 = 3 \times \tfrac19 = \tfrac13$, and $q = \tfrac13 - \tfrac35 = -\tfrac{4}{15}$. The minus sign says that the order is turned over. The size is two thirds of $\tfrac25$.
 
 *Step 5: four corners.* $4 \times (-\tfrac{4}{15}) = -\tfrac{16}{15}$. At the same distance and with the same charge the ratio is
-$$-\tfrac{16}{15} : \tfrac{12}{5} = -\tfrac{4}{9} = -0.444.$$
+$$-\tfrac{16}{15} : \tfrac{12}{5} = -\tfrac{4}{9} = -\qty{0.444}{}.$$
 
 *Step 6: a cube.* Eight corners give twice as much, $-\tfrac89 = -0.889$.
 :::

@@ -1,0 +1,11 @@
+title: Đồng phân
+budget: 44
+concepts: [linkage-isomers, propeller-chirality]
+figures: [i2-03-opening-two-bottles, i2-03-same-analysis-two-colours, i2-03-same-or-different, i2-03-fifteen-pairs, i2-03-count-in-a-tree, i2-03-count-table, i2-03-check-draw-all, i2-03-three-shapes, i2-03-hexagon-gives-three, i2-03-prism-gives-three, i2-03-three-counts, i2-03-found-and-foretold, i2-03-missing-is-not-proof, i2-03-story-of-the-violet-salt, i2-03-check-which-shape, i2-03-propeller-left-right, i2-03-along-the-axis, i2-03-cannot-lie-on-each-other, i2-03-light-turns-left-and-right, i2-03-prism-with-three-bridges, i2-03-cis-has-hands-trans-has-none, i2-03-error-hands-of-a-prism, i2-03-check-left-or-right, i2-03-carbon-must-be-the-reason, i2-03-hexol-and-mirror, i2-03-hexol-counts, i2-03-check-what-does-it-prove, i2-03-yellow-and-red, i2-03-nitro-and-nitrito, i2-03-nitro-measured, i2-03-light-moves-the-ligand, i2-03-check-which-atom-holds, i2-03-clay-and-cord, i2-03-clay-two-hands, i2-03-sheet-of-shapes, i2-03-three-shapes-result, i2-03-summary-what-counts-prove, i2-03-problem-which-hand, i2-03-problem-count-a-square, i2-03-problem-three-drawings, i2-03-problem-count-by-turns, i2-03-answer-count-a-square]
+sources: [cod1525674, cod2006152, cod2100829, cod2200710, muya2018, naumov2013, nobel1913, pubchem2026, sreenivasulu2019, werner1907nitro, werner1907violeo, werner1911, werner1914, wikipediaalfredwerner2026, wikipediacisdichloro2026, wikipediacoen32026, wikipediacoordinationcomplex2026, wikipediahexol2026, wikipediahumphrey2026, wikipediaking2026, wikipedialinkage2026, wikipediametalammine2026, wikipedianitrito2026, wikipediatransdichloro2026, yesiloglu2021]
+sims: []
+data: [isomer-counts, complex-distances]
+source: content/I2-coordination-chemistry/03-isomers/chapter.yaml
+source_hash: 7983134a
+translator: agent:vi-2026-12
+reviewed_by: ""

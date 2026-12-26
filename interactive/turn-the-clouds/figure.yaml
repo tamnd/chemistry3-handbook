@@ -30,11 +30,11 @@ inputs:
     start: 20
 readout:
   - key: hits
-    label: {en: "Lobes that point straight at a charge", vi: "Số thùy hướng thẳng vào một điện tích"}
+    label: {en: "Lobes that point straight at a charge", vi: "Số thuỳ hướng thẳng vào một điện tích"}
     unit: ""
     digits: 0
   - key: angle
-    label: {en: "Smallest angle between a lobe and a charge", vi: "Góc nhỏ nhất giữa một thùy và một điện tích"}
+    label: {en: "Smallest angle between a lobe and a charge", vi: "Góc nhỏ nhất giữa một thuỳ và một điện tích"}
     unit: "°"
     digits: 1
 say:
@@ -43,16 +43,16 @@ say:
     vi: "Đám mây này hướng vào các điện tích. Electron ở trong đó phải trả giá cao."
   between:
     en: "Each lobe lies between the charges. An electron in it pays less."
-    vi: "Mỗi thùy nằm giữa các điện tích. Electron ở trong đó trả giá thấp hơn."
+    vi: "Mỗi thuỳ nằm giữa các điện tích. Electron ở trong đó trả giá thấp hơn."
   nearer:
     en: "No lobe aims straight at a corner, but this cloud comes nearer to one than the others do. Here it pays more."
-    vi: "Không thùy nào hướng thẳng vào một đỉnh, nhưng đám mây này đến gần đỉnh hơn những đám mây khác. Ở đây nó phải trả giá cao hơn."
+    vi: "Không thuỳ nào hướng thẳng vào một đỉnh, nhưng đám mây này đến gần đỉnh hơn những đám mây khác. Ở đây nó phải trả giá cao hơn."
   wider:
     en: "The corners lie far from the lobes. Here this cloud pays less, though it paid more with six charges."
-    vi: "Các đỉnh nằm xa các thùy. Ở đây đám mây này trả giá thấp hơn, dù với sáu điện tích nó phải trả giá cao hơn."
+    vi: "Các đỉnh nằm xa các thuỳ. Ở đây đám mây này trả giá thấp hơn, dù với sáu điện tích nó phải trả giá cao hơn."
   away:
     en: "The two long lobes point away from the plane of the charges. Only the ring lies in it."
-    vi: "Hai thùy dài hướng ra khỏi mặt phẳng của các điện tích. Chỉ có vành nằm trong mặt phẳng đó."
+    vi: "Hai thuỳ dài hướng ra khỏi mặt phẳng của các điện tích. Chỉ có cái vòng nằm trong mặt phẳng đó."
 checks:
   - in: {cloud: 1, charges: 1, turn: -30, tilt: 20}
     out: {hits: 2, angle: 0, say: at}
