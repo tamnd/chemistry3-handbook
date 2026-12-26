@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m1-04-the-way-back from figs/M1/m1-04-the-way-back.py, function back; fig:stg-the-way-back -->
-<metadata id="m3-figure">{"name": "m1-04-the-way-back", "source": "figs/M1/m1-04-the-way-back.py", "function": "back", "labels": ["fig:stg-the-way-back"], "sha256": "32c917abf1c91c5cd6fbfec679766bac9438e726071d023cda921352af206924", "kind": "particles", "alt": "Top: a chain of 24 units, and one molecule of water comes to a link in its middle. Bottom: there are two chains with 13 and 11 units, and at the cut one of them has an acid end and the other one an alcohol end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-the-way-back", "source": "figs/M1/m1-04-the-way-back.py", "function": "back", "labels": ["fig:stg-the-way-back"], "sha256": "8b903212a733dc9f6cf88adaedc0a39b0b71eb1fcc24c50d5f5a2909344b43cc", "kind": "particles", "alt": "Top: a chain of 24 units, and one molecule of water comes to a link in its middle. Bottom: there are two chains with 13 and 11 units, and at the cut one of them has an acid end and the other one an alcohol end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

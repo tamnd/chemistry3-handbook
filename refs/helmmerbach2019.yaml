@@ -1,0 +1,16 @@
+key: helmmerbach2019
+type: article
+authors: [Lothar Helm, André E. Merbach]
+title: "The Periodic Table and Kinetics?"
+journal: CHIMIA
+volume: 73
+number: 3
+year: 2019
+pages: "179-184"
+doi: 10.2533/chimia.2019.179
+url: https://www.chimia.ch/chimia/article/download/2019_179/532/11187
+accessed: 2026-12-25
+open: true
+note: "A review of how long one water molecule stays on an ion, over the whole periodic table. Read as a PDF. Licence CC BY-NC 4.0."
+uses:
+  I2/12: "The mean stay of water on V2+, Al3+, Rh3+ and Ir3+, the reversed order of the two vanadium ions, the five water molecules of copper, and the two ways of exchange."

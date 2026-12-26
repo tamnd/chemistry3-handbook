@@ -1,1 +1,0 @@
-- Changed: The page budget of F5 is counted in the draft of the whole volume: 720 pages, of which 610 are the thirteen chapters, 40 the front matter, the back matter and the index, and 70 the solutions.

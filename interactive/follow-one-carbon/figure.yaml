@@ -1,0 +1,88 @@
+# B1, chapter 14. The reader marks one of the six carbon atoms of glucose, the same one in very many molecules, and follows it. The carbon atoms change
+# places by the known steps: the atoms 3 and 4 become the acid end of pyruvate; each round loses the two acid ends of the four that waited; the four has
+# two equal ends, so each mark stands half on each side after a round. The still picture is figs/B1/b1-14-map.py, field-carbon-on-the-map.
+inputs:
+  - key: atom
+    label: {en: "Marked atom of glucose", vi: "Nguyên tử được đánh dấu trong glucose"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: step
+    label: {en: "Step of the way", vi: "Bước trên đường đi"}
+    min: 0
+    max: 14
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Marked atoms still on the way", vi: "Nguyên tử đánh dấu còn trên đường"}
+    unit: "%"
+    digits: 0
+  - key: gone
+    label: {en: "Left in this step as CO₂", vi: "Rời đi ở bước này dưới dạng CO₂"}
+    unit: "%"
+    digits: 0
+  - key: atoms
+    label: {en: "Carbon atoms in the molecule", vi: "Số nguyên tử carbon của phân tử"}
+    unit: ""
+    digits: 0
+  - key: round
+    label: {en: "Round of the ring", vi: "Vòng thứ"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The same atom is marked in very many glucose molecules. Now go step by step."
+    vi: "Cùng một nguyên tử được đánh dấu trong rất nhiều phân tử glucose. Hãy đi từng bước một."
+  cut:
+    en: "The six is cut into two threes. The mark is in one of them, and we follow that one."
+    vi: "Phân tử sáu carbon bị cắt thành hai phân tử ba carbon. Dấu nằm ở một trong hai, và ta đi theo phân tử đó."
+  stay:
+    en: "One carbon atom leaves here as CO₂, but no marked one."
+    vi: "Một nguyên tử carbon rời đi ở đây dưới dạng CO₂, nhưng không phải nguyên tử được đánh dấu."
+  join:
+    en: "Two carbon atoms join the four that waited, and together they are six."
+    vi: "Hai nguyên tử carbon ghép vào phân tử bốn carbon đang chờ, và cùng nhau thành sáu."
+  ends:
+    en: "The four was the same from both ends for a moment. So the marks stand half on one side and half on the other."
+    vi: "Có một lúc phân tử bốn carbon giống hệt nhau từ hai đầu. Vì vậy một nửa số dấu ở bên này, một nửa ở bên kia."
+  part:
+    en: "Here a part of the marked atoms leaves as CO₂, and the others go on."
+    vi: "Ở đây một phần nguyên tử đánh dấu rời đi dưới dạng CO₂, phần còn lại đi tiếp."
+  last:
+    en: "Here the last marked atoms leave as CO₂."
+    vi: "Ở đây những nguyên tử đánh dấu cuối cùng rời đi dưới dạng CO₂."
+  none:
+    en: "No marked atom is on the way any more. Go back, or mark another atom."
+    vi: "Không còn nguyên tử đánh dấu nào trên đường. Hãy quay lại, hoặc đánh dấu nguyên tử khác."
+# By another way: Python with its own model of the page.
+checks:
+  - in: {atom: 3, step: 2}
+    out: {left: 0, gone: 100, atoms: 2, round: 0, say: last}
+  - in: {atom: 4, step: 1}
+    out: {left: 100, gone: 0, atoms: 3, round: 0, say: cut}
+  - in: {atom: 3, step: 7}
+    out: {left: 0, gone: 0, atoms: 5, round: 2, say: none}
+  - in: {atom: 2, step: 0}
+    out: {left: 100, gone: 0, atoms: 6, round: 0, say: start}
+  - in: {atom: 2, step: 4}
+    out: {left: 100, gone: 0, atoms: 5, round: 1, say: stay}
+  - in: {atom: 2, step: 5}
+    out: {left: 100, gone: 0, atoms: 4, round: 1, say: ends}
+  - in: {atom: 5, step: 7}
+    out: {left: 50, gone: 50, atoms: 5, round: 2, say: part}
+  - in: {atom: 5, step: 8}
+    out: {left: 0, gone: 50, atoms: 4, round: 2, say: last}
+  - in: {atom: 1, step: 3}
+    out: {left: 100, gone: 0, atoms: 6, round: 1, say: join}
+  - in: {atom: 1, step: 8}
+    out: {left: 100, gone: 0, atoms: 4, round: 2, say: ends}
+  - in: {atom: 6, step: 10}
+    out: {left: 75, gone: 25, atoms: 5, round: 3, say: part}
+  - in: {atom: 1, step: 11}
+    out: {left: 50, gone: 25, atoms: 4, round: 3, say: part}
+  - in: {atom: 6, step: 13}
+    out: {left: 37.5, gone: 12.5, atoms: 5, round: 4, say: part}
+  - in: {atom: 1, step: 14}
+    out: {left: 25, gone: 12.5, atoms: 4, round: 4, say: part}

@@ -42,7 +42,7 @@ The way back, from what one reads to the number of single electrons. The last tw
 *The concentration.* A litre has 1000 cubic centimetres, so 20 mmol/L are $2.0 \times 10^{-5}\ \unit{mol/cm^3}$.
 
 *The susceptibility.* From the law,
-$$\chi_\mathrm{m} = \frac{3}{4\pi} \times \frac{0.370\times10^{-6}}{2.0\times10^{-5}} = 4.42\times10^{-3}\ \unit{cm^3/mol}.$$
+$$\chi_\mathrm{m} = \frac{3}{4\pi} \times \frac{\qty{0.370e-6}{}}{\qty{2.0e-5}{}} = \qty{4.42e-3}{}\ \unit{cm^3/mol}.$$
 
 *The moment.* $2.828 \times \sqrt{0.00442 \times 287} = 3.18$. That is the value of nickel(II) with two single electrons, as in @ex:spn-nickel-too-high.
 

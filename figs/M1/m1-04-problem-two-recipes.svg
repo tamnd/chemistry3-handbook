@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m1-04-problem-two-recipes from figs/M1/m1-04-problem-two-recipes.py, function recipes; fig:stg-problem-two-recipes -->
-<metadata id="m3-figure">{"name": "m1-04-problem-two-recipes", "source": "figs/M1/m1-04-problem-two-recipes.py", "function": "recipes", "labels": ["fig:stg-problem-two-recipes"], "sha256": "49d9d6fa2970bcbd5bda0ea1fcff19726d8e4bd82683dc74f471c6b4d469a35a", "kind": "graph", "alt": "The mean length from 0 to 70 units against the time from 0 to 24 hours. The dots of G stand on a straight line from 1 to 61 units. The dots of H rise faster at first, cross the line near 17 hours and bend: 23 units at 6 hours, 37 at 12 and 47 at 24."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-problem-two-recipes", "source": "figs/M1/m1-04-problem-two-recipes.py", "function": "recipes", "labels": ["fig:stg-problem-two-recipes"], "sha256": "715405465992f5d73d8bd5ce4264f37a2457e8870ce599ec3a4dedbe3477a39b", "kind": "graph", "alt": "The mean length from 0 to 70 units against the time from 0 to 24 hours. The dots of G stand on a straight line from 1 to 61 units. The dots of H rise faster at first, cross the line near 17 hours and bend: 23 units at 6 hours, 37 at 12 and 47 at 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

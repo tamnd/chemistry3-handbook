@@ -1,1 +1,0 @@
-- Fixed: Q1 Chapter 13: the measured prices of the electrons of water are 12.6, 14.8 and 18.7 eV; the third digit was the mark of a source and not a digit.

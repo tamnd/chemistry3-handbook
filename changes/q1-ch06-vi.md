@@ -1,3 +1,0 @@
-- Added: Q1 Chapter 6, "Spin and Pauli", in Vietnamese, with its 42 figures.
-- Changed: Q1 Chapter 6, one displayed equation writes its number with `\qty`. The value is the same.
-- Fixed: the moving figures of Q1 Chapter 6 use the Vietnamese words of the chapter.

@@ -1,0 +1,16 @@
+key: georges1993
+type: article
+authors: [M. K. Georges, R. P. N. Veregin, P. M. Kazmaier, G. K. Hamer]
+title: "Narrow molecular weight resins by a free-radical polymerization process"
+journal: Macromolecules
+year: 1993
+volume: 26
+number: 11
+pages: "2987-2988"
+doi: 10.1021/ma00063a054
+url: https://doi.org/10.1021/ma00063a054
+accessed: 2026-12-25
+open: false
+note: "Title and data of the journal only. The paper is not open, and we have not read it."
+uses:
+  M1/10: "The date of the nitroxide cap."
