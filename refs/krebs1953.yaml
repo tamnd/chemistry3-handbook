@@ -1,0 +1,12 @@
+key: krebs1953
+type: web
+authors: [Hans A. Krebs]
+title: "The citric acid cycle. Nobel Lecture, December 11, 1953"
+publisher: The Nobel Foundation
+year: 1953
+url: https://www.nobelprize.org/prizes/medicine/1953/krebs/lecture/
+accessed: 2026-12-25
+open: true
+note: "Nobel lecture, read in the copy of the Nobel Foundation. The six observations of the data lab come from it, in our own words. The first reports were not opened."
+uses:
+  B2/07: "The history of the circle, the six observations of the data lab, and the 13 amino acids."

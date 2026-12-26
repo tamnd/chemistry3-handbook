@@ -1,7 +1,7 @@
 ---
 title: Những chất giúp việc
 source: content/P4-chemical-kinetics/11-helpers/index.md
-source_hash: de0212fd
+source_hash: c3bf7289
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ Sau chương này bạn có thể:
 2. Một chất được tạo ra với tốc độ không đổi $r$ và mất đi với tốc độ $k[\mathrm{X}]$. Ở nồng độ nào thì X giữ nguyên?
 3. Một dung dịch có pH 3. $[\mathrm{H^+}]$ bằng bao nhiêu, và $[\mathrm{OH^-}]$ ở 25 °C bằng bao nhiêu?
 
-Đây là các câu trả lời. Ở câu 1, không cái nào cả: nhiệt và điểm cuối như nhau (@sec:cat-same-ends trong P2). Ở câu 2, tại $[\mathrm{X}] = r/k$, nơi phần đến bằng phần đi. Đó là một *trạng thái dừng*. Chương 6 kể chuyện của nó, và @der:whl-1907 đã dùng nó. Ở câu 3, đó là $10^{-3}$ mol/L và $10^{-11}$ mol/L, vì tích của hai số là $10^{-14}$ (@def:pro-ph trong P2). Nếu câu 1 khó, hãy đọc @sec:cat-two-roads trước. Nếu câu 2 khó, hãy nghĩ đến một bồn tắm có vòi đang mở và lỗ thoát đang mở.
+Đây là các câu trả lời. Ở câu 1, không cái nào cả: nhiệt và điểm cuối như nhau (@sec:cat-same-ends). Ở câu 2, tại $[\mathrm{X}] = r/k$, nơi phần đến bằng phần đi. Đó là một *trạng thái dừng*. Chương 6 kể chuyện của nó, và @der:whl-1907 đã dùng nó. Ở câu 3, đó là $10^{-3}$ mol/L và $10^{-11}$ mol/L, vì tích của hai số là $10^{-14}$ (@def:pro-ph). Nếu câu 1 khó, hãy đọc @sec:cat-two-roads trước. Nếu câu 2 khó, hãy nghĩ đến một bồn tắm có vòi đang mở và lỗ thoát đang mở.
 
 ## Dự đoán
 

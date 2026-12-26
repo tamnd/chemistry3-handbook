@@ -1,7 +1,7 @@
 ---
 title: Đã xong chưa?
 source: content/F2-laboratory-practice-and-safety/09-following-a-reaction/04-is-it-finished.md
-source_hash: be28d65b
+source_hash: dd5990b8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Giấy và bản mỏng là hai thành viên nhỏ nhất của một gia đình
 Một ý tưởng trong bốn dụng cụ: có thứ đứng yên, có thứ chảy, và các phân tử chia thời gian của mình.
 :::
 
-Trong tất cả các dụng cụ ấy, một chất đến muộn vì nó đã bị giữ. Bạn đã gặp một kết quả in ra từ một máy như thế trong Tập F1, @fig:are-chromatogram. Lí thuyết về các cột thuộc về Tập A4.
+Trong tất cả các dụng cụ ấy, một chất đến muộn vì nó đã bị giữ. Bạn đã gặp một kết quả in ra từ một máy như thế trong @fig:are-chromatogram. Lí thuyết về các cột thuộc về Tập A4.
 
 ::: check chk:is-it-finished
 1. Hãy nhìn bốn bản trong @fig:tlc-check-is-it-finished. Bản nào nói "chưa bắt đầu", bản nào nói "đang đi", bản nào nói "không còn gì mà tôi thấy được", và bản nào nói rằng đã có một thứ khác tạo thành?

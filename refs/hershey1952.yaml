@@ -1,0 +1,13 @@
+key: hershey1952
+type: article
+authors: ["A. D. Hershey", "Martha Chase"]
+title: "Independent Functions of Viral Protein and Nucleic Acid in Growth of Bacteriophage"
+journal: "Journal of General Physiology"
+volume: "36"
+year: 1952
+pages: "39-56"
+doi: 10.1085/jgp.36.1.39
+open: true
+note: "Only the abstract was read. The four shares of the labels are from it."
+uses:
+  B3/01: "The two labels of the phage T2, and what the authors say that they do not know."

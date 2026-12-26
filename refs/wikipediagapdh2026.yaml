@@ -1,0 +1,11 @@
+key: wikipediagapdh2026
+type: web
+title: "Glyceraldehyde 3-phosphate dehydrogenase"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Glyceraldehyde_3-phosphate_dehydrogenase"
+accessed: 2026-12-25
+open: true
+note: "Read: the section on the mechanism, with the sulfur of a cysteine, the hydride that goes to NAD+, the thioester and the attack of phosphate."
+uses:
+  B2/05: "The four acts of step 6."

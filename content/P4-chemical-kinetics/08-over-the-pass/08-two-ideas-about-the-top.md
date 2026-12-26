@@ -7,7 +7,7 @@ Stop after the question in each box, and answer it before you read on.
 ::: misconception mis:pas-pass-in-a-bottle (The transition state is a substance)
 A friend says: "The transition state is the unstable thing in the middle. If you cool the flask fast enough, you can catch it." Do you agree?
 
-It is no thing that you can keep. A substance lies in a valley, and a small push brings it back. The transition state lies on a top: a small push in the direction of the way, and it is gone, to the left or to the right (@sec:pas-lowest-place). It lives for the time of one swing, a tenth of a picosecond or so (@ex:pas-how-many-at-the-top). The thing that your friend has in mind is an *intermediate*. It has a valley of its own between two passes, and some of them can be caught (@def:fas-intermediate in P2).
+It is no thing that you can keep. A substance lies in a valley, and a small push brings it back. The transition state lies on a top: a small push in the direction of the way, and it is gone, to the left or to the right (@sec:pas-lowest-place). It lives for the time of one swing, a tenth of a picosecond or so (@ex:pas-how-many-at-the-top). The thing that your friend has in mind is an *intermediate*. It has a valley of its own between two passes, and some of them can be caught (@def:fas-intermediate).
 
 The two are easily mixed up. In one study, 36 students of organic chemistry explained what they see in an energy profile. The abstract says that they "conflated transition states and intermediates, despite being able to recite definitions" [@popova2018]. We read only the abstract. So a definition is not enough. Ask each time what a small push would do.
 :::

@@ -38,7 +38,7 @@ Ten rules in pictures.
 6. **No flame, no gas burner, no work near a socket.** Alcohol, starch in the air and dry paper can all burn. No lab of this book needs a fire or a stove.
 7. **No cleaning product on the table,** and nothing gets mixed that the lab does not name. Water with table salt never meets a battery, because the current can make chlorine from it, a poisonous gas.
 8. **Nothing from a lab is eaten or drunk,** also not the sugar, the salt or the ice. Write "lab, not food" on the cups and spoons. They do not go back to the kitchen.
-9. **Oily paper goes wet into a closed bag, and then into the bin,** away from anything hot. Oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). Oil on the floor is slippery, so wipe it up at once.
+9. **Oily paper goes wet into a closed bag, and then into the bin,** away from anything hot. Oily paper in a heap can get hot by itself (@sec:air-heap). Oil on the floor is slippery, so wipe it up at once.
 10. **Two numbers hang on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 
 Two more rules have no picture. **Ice stays in an open cup of soft plastic,** because freezing water breaks a closed vessel, and glass can crack. **An unknown powder is not for you.** If you find a white powder without a label, do not touch it, do not smell at it and do not test it. Call an adult. The five solids of Chapter 12 come from packets with labels.

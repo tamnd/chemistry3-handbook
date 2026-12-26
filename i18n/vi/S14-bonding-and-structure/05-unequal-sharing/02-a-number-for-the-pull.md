@@ -1,7 +1,7 @@
 ---
 title: Một con số cho sức kéo
 source: content/S14-bonding-and-structure/05-unequal-sharing/02-a-number-for-the-pull.md
-source_hash: 26a1c2cb
+source_hash: a0c5725f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Nguyên tử nào kéo mạnh hơn, carbon hay bromine (brom)? Ở @sec:a-pair-that-leans bạn phải tự biết những điều như thế. Bây giờ bạn có một bảng cho việc này, ở @fig:une-pauling-table. Mỗi nguyên tố có một con số, và bạn so sánh hai con số với nhau.
 
 ::: informal (Trong sách này chúng tôi nói)
-*[Độ âm điện]{.idx}* là con số cho biết một nguyên tử kéo các electron dùng chung mạnh đến đâu. Con số này không có đơn vị. Định nghĩa nằm ở @def:pul-electronegativity của tập P1.
+*[Độ âm điện]{.idx}* là con số cho biết một nguyên tử kéo các electron dùng chung mạnh đến đâu. Con số này không có đơn vị. Định nghĩa nằm ở @def:pul-electronegativity.
 :::
 
 ::: figure fig:une-pauling-table {fig=s14-05-pauling-table width=1}

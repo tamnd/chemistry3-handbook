@@ -1,0 +1,11 @@
+key: wikipediaeinsteincoefficients2026
+type: web
+title: "Einstein coefficients"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Einstein_coefficients"
+accessed: 2026-12-24
+open: true
+note: "The three processes between two levels, and their coefficients, which Einstein brought in 1916."
+uses:
+  P5/01: "The history of the two ways down."

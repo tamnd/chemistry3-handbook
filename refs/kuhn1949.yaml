@@ -10,3 +10,5 @@ pages: 1198-1212
 doi: 10.1063/1.1747143
 open: false
 note: "The electrons of the chain of a dye as particles in a box. We read the whole paper."
+uses:
+  P5/09: "The bands of chains with 3 to 15 double bonds, and the second term for bonds that take turns."

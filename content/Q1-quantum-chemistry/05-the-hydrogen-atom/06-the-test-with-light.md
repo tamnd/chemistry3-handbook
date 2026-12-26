@@ -2,7 +2,7 @@
 title: The test with light
 ---
 
-Now to the empty row. When an electron falls from a higher level to a lower one, a photon takes the difference along (@eq:lin-jump in P1). The visible lines end on the level $n = 2$ (@fig:hat-three-views-hydrogen-line). So the red line has the energy
+Now to the empty row. When an electron falls from a higher level to a lower one, a photon takes the difference along (@eq:lin-jump). The visible lines end on the level $n = 2$ (@fig:hat-three-views-hydrogen-line). So the red line has the energy
 $$ E_3 - E_2 = \qty{13.606}{eV}\times\left(\frac14 - \frac19\right) = \qty{1.8897}{eV}, $$
 and its wavelength is $1239.84/1.8897 = 656.11$ nm. The measured one is 656.46 nm.
 

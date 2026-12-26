@@ -11,3 +11,4 @@ open: true
 note: "TRITA-CHE-Report 2017:11. We read the introduction on the mechanism and its history."
 uses:
   O2/10: "The history of the two steps, and what the exchange of a heavy hydrogen says about them."
+  O3/08: "What the exchange of a heavy hydrogen atom says about the slow step on a benzene ring."

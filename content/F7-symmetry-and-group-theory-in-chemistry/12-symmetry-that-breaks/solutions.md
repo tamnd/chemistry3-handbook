@@ -29,7 +29,7 @@ title: Solutions
 1. Three in $\mathrm{t_{2g}}$ and one in $\mathrm{e_g}$. The upper pair is unequally filled, so the effect is strong. The octahedron should be long or flat.
 2. Strong when the electrons are paired: six below and one above. Weak when as many as possible are single: five below and two above.
 3. No. The instrument sees the mean over all directions, and the mean has all moves back (@prop:brk-average-stays).
-4. No. All five d orbitals are full, and nothing is unequal. The neighbors in the crystal pull at the water molecules in three different ways.
+4. No. All five d orbitals are full, and nothing is unequal. The neighbours in the crystal pull at the water molecules in three different ways.
 :::
 
 ::: answer chk:brk-close
@@ -139,7 +139,7 @@ title: Solutions
 
 (b) The double salt has the mean 208.4 pm and the spread 23.4 pm. The three means lie within about 2 pm. The spreads go from 23 to 47 pm. The metal and its charge are the same. So how far the shape goes is a matter of the surroundings too.
 
-(c) Two of the six neighbors are of another kind. Two other ligands opposite each other take the 48 moves down to 16 before any electron is asked. So a part of the long distance could come from the sulfate itself. In the salts with six water molecules all six are alike, and only the more distant neighbors differ.
+(c) Two of the six neighbours are of another kind. Two other ligands opposite each other take the 48 moves down to 16 before any electron is asked. So a part of the long distance could come from the sulfate itself. In the salts with six water molecules all six are alike, and only the more distant neighbours differ.
 
 (d) $(4\cdot197 + 2\cdot230)/6 = 1248/6 = 208$ pm.
 :::
@@ -197,11 +197,11 @@ title: Solutions
 :::
 
 ::: answer exr:brk-two-or-three-changed
-(a) Opposite: 16 moves, 3 ways. Neighbors: 4 moves, 12 ways. (b) 15. (c) Three on one face: 6 moves, 8 ways. Three in a row round the metal: 4 moves, 12 ways. Together 20.
+(a) Opposite: 16 moves, 3 ways. Neighbours: 4 moves, 12 ways. (b) 15. (c) Three on one face: 6 moves, 8 ways. Three in a row round the metal: 4 moves, 12 ways. Together 20.
 :::
 
 ::: solution exr:brk-two-or-three-changed
-(a) Two opposite ones lie on one axis. The moves that keep this axis are 16, and $48/16 = 3$. Two neighbors belong to one edge. The moves that keep an edge are $E$, a half turn about the line through its middle and two mirrors. So there are 4 moves, and $48/4 = 12$, one way for each edge.
+(a) Two opposite ones lie on one axis. The moves that keep this axis are 16, and $48/16 = 3$. Two neighbours belong to one edge. The moves that keep an edge are $E$, a half turn about the line through its middle and two mirrors. So there are 4 moves, and $48/4 = 12$, one way for each edge.
 
 (b) $6\cdot5/2 = 15$, and $3 + 12 = 15$. No shape is missing.
 

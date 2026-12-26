@@ -31,7 +31,7 @@ After this chapter you can:
 2. Both electrons of helium are in the same orbital 1s. What must be true for their spins?
 3. The outer electron of sodium stands before a nucleus with eleven protons. Why is it held so weakly?
 
-These are the answers. In question 1 the slope $\zeta - 1$ is zero for $\zeta = 1$, and the energy is $-\tfrac12$ hartree. This is the right energy of hydrogen (Chapter 7). In question 2 the spins form a singlet: one up and one down, in the combination that changes its sign when you exchange the two (Chapter 6). The orbital part then stays the same when you exchange them. In question 3 ten other electrons lie between, and they hide most of the nucleus (@mod:pul-effective-charge in P1). If question 1 was hard, go back to Chapter 7. This chapter does the same thing again, with one term more.
+These are the answers. In question 1 the slope $\zeta - 1$ is zero for $\zeta = 1$, and the energy is $-\tfrac12$ hartree. This is the right energy of hydrogen (Chapter 7). In question 2 the spins form a singlet: one up and one down, in the combination that changes its sign when you exchange the two (Chapter 6). The orbital part then stays the same when you exchange them. In question 3 ten other electrons lie between, and they hide most of the nucleus (@mod:pul-effective-charge). If question 1 was hard, go back to Chapter 7. This chapter does the same thing again, with one term more.
 
 ## Predict
 

@@ -1,0 +1,13 @@
+key: bigeleisen1947
+type: article
+authors: [Jacob Bigeleisen, Maria Goeppert Mayer]
+title: "Calculation of Equilibrium Constants for Isotopic Exchange Reactions"
+journal: "The Journal of Chemical Physics"
+volume: 15
+year: 1947
+pages: "261-267"
+doi: 10.1063/1.1746492
+open: false
+note: "We know this paper only by its title and its record. No number of this book is from it."
+uses:
+  O3/08: "For the history note. Only the title."
