@@ -1,0 +1,11 @@
+key: wikipediapoiseuille2026
+type: web
+title: "Jean Léonard Marie Poiseuille"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Jean_L%C3%A9onard_Marie_Poiseuille
+accessed: 2026-12-26
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  T2/02: "Who Poiseuille was, and when he found and published his law."

@@ -1,0 +1,39 @@
+# T2, chapter 2. A pipe with a smooth flow and a pressure that stays the same. The radius is a share of the full pipe in per cent.
+# flow = 100 (radius/100)^4 in per cent, pressure = how many times the pressure must grow to bring back the old flow.
+# The still picture is figs/T2/t2-02-vsc-fourth-power (in t2-02-pipe.py).
+inputs:
+  - key: radius
+    label: {en: "Radius in per cent of the full pipe", vi: "Bán kính, tính bằng phần trăm của ống đầy đủ"}
+    min: 20
+    max: 100
+    step: 5
+    start: 90
+readout:
+  - key: flow
+    label: {en: "Flow in per cent", vi: "Lưu lượng, tính bằng phần trăm"}
+    digits: 1
+  - key: pressure
+    label: {en: "Times the pressure for the old flow", vi: "Số lần áp suất để có lại lưu lượng cũ"}
+    digits: 1
+say:
+  full:
+    en: "The full pipe. Now take away a little."
+    vi: "Ống đầy đủ. Bây giờ hãy bớt đi một chút."
+  little:
+    en: "A little less pipe is a lot less water."
+    vi: "Ống nhỏ đi một chút, nước ít đi rất nhiều."
+  half:
+    en: "At half the radius a sixteenth is left."
+    vi: "Khi bán kính còn một nửa, chỉ còn một phần mười sáu lượng nước."
+  drops:
+    en: "Only drops come. More pressure hardly helps here."
+    vi: "Chỉ còn vài giọt. Tăng áp suất ở đây hầu như vô ích."
+checks:
+  - in: {radius: 90}
+    out: {flow: 65.61, pressure: 1.52415790276, say: little}
+  - in: {radius: 50}
+    out: {flow: 6.25, pressure: 16, say: half}
+  - in: {radius: 100}
+    out: {flow: 100, pressure: 1, say: full}
+  - in: {radius: 20}
+    out: {flow: 0.16, pressure: 625, say: drops}
