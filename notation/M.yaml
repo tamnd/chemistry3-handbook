@@ -233,6 +233,24 @@ symbols:
     concept: chain-length
     volume: M1/07-joining-by-chains
     local: false
+  - latex: \mathrm{P^*}
+    macro: ""
+    meaning: "a chain whose end can grow, with a pair of electrons or with a single one"
+    concept: living-polymerization
+    volume: M1/10-control
+    local: false
+  - latex: \mathrm{P{-}Y}
+    macro: ""
+    meaning: "a dormant chain, closed by the cap Y"
+    concept: dormant-chain
+    volume: M1/10-control
+    local: false
+  - latex: X_{\mathrm{n},0}
+    macro: ""
+    meaning: "mean length of the chains that the same flask would give without caps"
+    concept: dormant-chain
+    volume: M1/10-control
+    local: false
   - latex: \tau
     macro: ""
     meaning: "mean life of a growing chain, one over twice the rate constant of the end times the radicals"

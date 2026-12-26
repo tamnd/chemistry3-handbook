@@ -181,7 +181,7 @@
     vi: sự polymer hoá sống
   forms:
     en: [living polymerizations]
-  home: M1/10-control
+  home: M1/10-control/01-nobody-dies
   prerequisites: [chain-growth-polymerization, dispersity]
 - id: dormant-chain
   term:
@@ -189,7 +189,7 @@
     vi: mạch ngủ
   forms:
     en: [dormant chains]
-  home: M1/10-control
+  home: M1/10-control/03-chains-that-sleep
   prerequisites: [living-polymerization, radical]
 - id: block-copolymer
   term:
@@ -197,7 +197,7 @@
     vi: copolymer khối
   forms:
     en: [block copolymers]
-  home: M1/10-control
+  home: M1/10-control/05-what-one-can-build
   prerequisites: [copolymer, living-polymerization]
 - id: tacticity
   term:
