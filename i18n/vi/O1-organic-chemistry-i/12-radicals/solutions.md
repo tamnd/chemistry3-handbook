@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/12-radicals/solutions.md
-source_hash: 164ae792
+source_hash: 7da88951
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:rad-main-bromide
 1. A cho 2-bromobutane, và B cho 2-bromo-2-methylbutane. C cho 1-bromo-2,2-dimethylpropane. Ở D, bromine nằm trên nguyên tử carbon bên cạnh vòng.
 2. C. Cả mười hai nguyên tử hydrogen của nó đều như nhau, nên chỉ có một sản phẩm có một nguyên tử bromine.
-3. Cho người thứ nhất. Bromine lấy hydrogen bậc ba của 2-methylpropane gần như lần nào cũng vậy. Nhà hoá học thứ hai có thể dùng chlorine, và khi ấy khoảng 65 % sản phẩm có một nguyên tử chlorine là chất cần có, nhưng 35 % thì không, và phải có người tách chúng ra.
+3. Cho người thứ nhất. Bromine lấy hydrogen bậc ba của 2-methylpropane gần như lần nào cũng vậy. Nhà hoá học thứ hai có thể dùng chlorine, và khi ấy khoảng 64 % sản phẩm có một nguyên tử chlorine là chất cần có, nhưng 36 % thì không, và phải có người tách chúng ra.
 4. Một bước đi xuống sâu như thế có đèo ở gần chỗ bắt đầu, nên fluorine hầu như không cảm thấy mình lấy hydrogen nào. Hãy đợi những phần gần với may rủi hoàn toàn, 75 % và 25 %.
 :::
 
@@ -112,14 +112,14 @@ Theo phép đếm, việc 5 là bước quay: một gốc vào, một gốc ra. 
 :::
 
 ::: answer exr:rad-shares-to-rates
-1. 4,8; 4,7; 16,5 và 24 %. 2. Có: 43 % cho chín, vậy 4,8 % cho mỗi hydrogen. 3. 3,5 và 5,0. 4. Có lẽ chúng được tính ra chứ không phải đo được.
+1. 4,0 và 5,1. 2. 23 %. 3. 8,3 %. Có, phần của bạn lớn gấp 2,8 lần. 4. 75, 17 và 8 %. Một tốc độ chỉ đúng cho nhiệt độ của nó.
 :::
 
 ::: solution exr:rad-shares-to-rates
-1. $29/6 = 4{,}83$, $14/3 = 4{,}67$, $33/2 = 16{,}5$ và $24/1 = 24$.
-2. Hai giá trị chênh nhau 0,16. Nếu số 14 đổi nửa phần trăm thì giá trị thứ hai đổi 0,17, nên chúng khớp nhau. Gộp lại là $43/9 = 4{,}78\ \%$.
-3. $16{,}5/4{,}78 = 3{,}45$ và $24/4{,}78 = 5{,}02$.
-4. Với các tốc độ 1; 3,5 và 5, tổng là $9 + 7 + 5 = 21$, và các phần là $6/21 = 29$, $3/21 = 14$, $7/21 = 33$ và $5/21 = 24\ \%$. Cả bốn khớp đến chữ số cuối cùng. Số đo thật hiếm khi như thế. Vậy hàng này là đáp số của một bài tập trong cuốn sách ấy chứ không phải là phép thử cho quy tắc. Nếu bạn coi nó là bằng chứng, bạn tính quy tắc ấy hai lần.
+1. Propane: $(57/2)/(43/6) = 3{,}98$ cho một hydrogen bậc hai. 2-Methylpropane: $36/(64/9) = 5{,}06$ cho một hydrogen bậc ba.
+2. Các tích của số hydrogen và tốc độ là $9 \times 1 = 9$, $2 \times 3{,}98 = 7{,}96$ và $1 \times 5{,}06 = 5{,}06$, có tổng là 22,0. Vậy chloride bậc ba có $5{,}06/22{,}0 = 23\ \%$.
+3. Một trong mười hai hydrogen là bậc ba, và $1/12 = 8{,}3\ \%$. Phần của bạn lớn gấp $23/8{,}3 = 2{,}8$ lần. Số này hợp với "khoảng ba lần". Đây là một phép thử yếu, vì một từ như "khoảng" để cho nhiều con số đi qua.
+4. Khi ấy chỉ còn số hydrogen là đáng kể: $9/12 = 75$, $2/12 = 17$ và $1/12 = 8\ \%$. Khi đủ nóng, gần như mỗi cú va chạm đều lấy được một hydrogen, dù nó ngồi ở đâu. Vậy một bảng tốc độ chỉ dùng tốt ở gần nhiệt độ mà người ta đã đo. Bài giảng không nói các số của nó thuộc về nhiệt độ nào.
 :::
 
 ::: answer exr:rad-brown-glass

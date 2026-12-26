@@ -1,0 +1,63 @@
+# O3, chapter 11. The cation C(CH3)3+ of O1 (four carbon atoms in one plane, 1.46 angstroms from the middle one to each other one), an anion at the
+# front and a water molecule at the back, 3 angstroms away. A way in from the front is shut when a ball of 1.4 angstroms (water) on it meets the anion,
+# a ball of 1.8 angstroms. So the shut part of the front half is 1 - sqrt(1 - (3.2 / gap)^2), and all of it at 3.2 angstroms and less. The radii are
+# chosen; the balls are drawn smaller. The still picture is figs/O3/o3-11-front-is-covered.py.
+uses: space
+inputs:
+  - key: gap
+    label: {en: "Distance of the anion", vi: "Khoảng cách của anion"}
+    unit: "Å"
+    min: 3
+    max: 7
+    step: 0.5
+    start: 3
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: covered
+    label: {en: "Ways in from the front that are shut", vi: "Phần lối vào từ phía trước bị chặn"}
+    unit: "%"
+    digits: 0
+  - key: angle
+    label: {en: "Between your line of sight and the front", vi: "Góc giữa hướng nhìn và phía trước"}
+    unit: "°"
+    digits: 0
+say:
+  front:
+    en: "You look from the front. The anion stands before the cation."
+    vi: "Bạn nhìn từ phía trước. Anion đứng chắn trước cation."
+  back:
+    en: "You look from the back. The water molecule has a free way to the carbon atom."
+    vi: "Bạn nhìn từ phía sau. Phân tử nước có đường thoáng tới nguyên tử carbon."
+  shut:
+    en: "The anion is close, and no water molecule gets to the front. The back is open."
+    vi: "Anion ở sát cation, nên không phân tử nước nào tới được phía trước. Phía sau thì thoáng."
+  part:
+    en: "The anion has moved off, and some ways to the front are open. The back is still the easier side."
+    vi: "Anion đã lùi ra, và một phần lối vào phía trước đã mở. Phía sau vẫn dễ vào hơn."
+  open:
+    en: "The anion is far, and most ways to the front are open. Now the two sides are nearly alike."
+    vi: "Anion đã ở xa, và phần lớn lối vào phía trước đã mở. Bây giờ hai phía gần như nhau."
+checks:
+  - in: {gap: 3, turn: 0, tilt: 0}
+    out: {covered: 100, angle: 90.0, say: shut}
+  - in: {gap: 3, turn: 90, tilt: 0}
+    out: {covered: 100, angle: 0.0, say: front}
+  - in: {gap: 3, turn: -90, tilt: 0}
+    out: {covered: 100, angle: 180.0, say: back}
+  - in: {gap: 4, turn: 30, tilt: 0}
+    out: {covered: 40.0, angle: 60.0, say: part}
+  - in: {gap: 7, turn: -30, tilt: 60}
+    out: {covered: 11.06067190701, angle: 104.4775121859, say: open}
+  - in: {gap: 5, turn: 60, tilt: 20}
+    out: {covered: 23.16250915081, angle: 35.5313477628, say: part}

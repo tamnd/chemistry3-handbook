@@ -20,7 +20,7 @@ Chapter 4 draws the arrows from the rich places to the poor ones. In Chapter 8 a
 
 ## Other books
 
-The free textbook of Flowers and others has a chapter on acids and bases that begins earlier than this one and goes more slowly [@flowers2019]. The LibreTexts pages that gave us the values of the weakest acids are free to read, too [@libretextsalkynes2026; @libretextsacids2026]. We took no exercise from them.
+The free textbook of Flowers and others has a chapter on acids and bases that begins earlier than this one and goes more slowly [@flowers2019]. The table of Hans Reich has many more acids, in water and in another liquid, and it names the first paper for each [@reich2024]. It is free to read, too. We took no exercise from them.
 
 ## Talk about it
 

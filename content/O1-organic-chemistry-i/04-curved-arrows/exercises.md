@@ -190,7 +190,7 @@ Methanol, $\ce{CH3OH}$, has six atoms. How many single arrows are allowed in it,
 1. How many pairs are there that could be a tail?
 2. Show that no pair can go to an atom that has no share of it yet.
 3. Now count the arrows that are left. How many different kinds are there, if the three hydrogen atoms at carbon count as one kind?
-4. In which of these kinds does the pair go to a good home? Use the $\mathrm{p}K_\mathrm{a}$ of the acid that belongs to each new pair. Methane has about 60, methanol about 15.5 and water 14.00.
+4. In which of these kinds does the pair go to a good home? Use the $\mathrm{p}K_\mathrm{a}$ of the acid that belongs to each new pair. Methane has about 56, methanol about 15.5 and water 14.00.
 5. Put a proton beside the molecule, from a strong acid. Which new arrow is possible now, and what does it change for the bond C-O?
 :::
 

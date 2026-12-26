@@ -1,0 +1,11 @@
+key: cod1538403
+type: web
+title: "Crystallography Open Database, entry 1538403: trans-diamminedichloridoplatinum(II)"
+publisher: "Crystallography Open Database"
+year: 1966
+url: "https://www.crystallography.net/cod/1538403.html"
+accessed: 2026-12-25
+open: true
+note: "The entry takes the places of the atoms from Milburn and Truter, Journal of the Chemical Society A, 1966, page 1609."
+uses:
+  I2/13: "Platinum to nitrogen 204.4 pm and to chlorine 232.4 pm."

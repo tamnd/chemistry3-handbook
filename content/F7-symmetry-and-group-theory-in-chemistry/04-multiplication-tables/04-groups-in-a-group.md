@@ -55,6 +55,10 @@ Let the group have $h$ moves and the subgroup $g$ moves.
 $$ h = m\,g . $$
 :::
 
+::: lean der:mtb-lagrange
+**A computer checked this.** Lean checked this for every finite group, and not only for the moves of a molecule. Each row has as many moves as the subgroup. Two rows that have one move in common are the same row. The order of the group is a whole number times the order of the subgroup. That the moves of your molecule form a group went in as it is.
+:::
+
 The step that carries the weight is the word *full*. It is not forbidden by a law of nature that four things are among six. But as soon as four of them are closed, they pull a second row of four with them, and there is no room for it.
 
 You get a present with it. The repeats of one move are a subgroup, and their number is the order of the move. *So the order of each move divides the order of the group.* A molecule with 24 moves can have a turn of the order 3, 4 or 6. It can have none of the order 5. And if somebody says that a molecule has exactly five moves, then it has a move of the order 5, because no other number but 1 divides 5.

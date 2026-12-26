@@ -290,6 +290,372 @@
     en: [equilibrium stages]
   home: T2/08-equilibrium-stages
   prerequisites: [chemical-equilibrium]
+- id: random-walk
+  term:
+    en: random walk
+    vi: chuyến đi ngẫu nhiên
+  forms:
+    en: [random walks]
+  home: T2/01-why-stir
+  prerequisites: [diffusion]
+- id: diffusion-coefficient
+  term:
+    en: diffusion coefficient
+    vi: hệ số khuếch tán
+  forms:
+    en: [diffusion coefficients]
+  home: T2/01-why-stir
+  prerequisites: [random-walk, diffusion]
+- id: molar-flux
+  term:
+    en: molar flux
+    vi: mật độ dòng mol
+  forms:
+    en: [molar fluxes]
+  home: T2/01-why-stir
+  prerequisites: [molar-flow]
+- id: ficks-law
+  term:
+    en: Fick's law
+    vi: định luật Fick
+  home: T2/01-why-stir
+  prerequisites: [molar-flux, diffusion-coefficient, amount-concentration]
+- id: advection
+  term:
+    en: transport by flow
+    vi: sự mang đi theo dòng chảy
+  home: T2/01-why-stir
+  prerequisites: [molar-flux, ficks-law]
+- id: viscosity
+  term:
+    en: viscosity
+    vi: độ nhớt
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [shear-stress]
+- id: shear-stress
+  term:
+    en: shear stress
+    vi: ứng suất cắt
+  forms:
+    en: [shear stresses]
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [molar-flux]
+- id: shell-balance
+  term:
+    en: shell balance
+    vi: cân bằng trên lớp mỏng
+  forms:
+    en: [shell balances]
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [control-volume, steady-state]
+- id: laminar-flow
+  term:
+    en: laminar flow
+    vi: chảy tầng
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [viscosity]
+- id: settling-velocity
+  term:
+    en: settling velocity
+    vi: vận tốc lắng
+  forms:
+    en: [settling velocities]
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [viscosity]
+- id: shear-thinning
+  term:
+    en: shear thinning
+    vi: loãng khi trượt
+  home: T2/02-viscosity-and-momentum
+  prerequisites: [viscosity]
+- id: heat-flux
+  term:
+    en: heat flux
+    vi: mật độ dòng nhiệt
+  forms:
+    en: [heat fluxes]
+  home: T2/03-conduction-and-heat-flux
+  prerequisites: [shell-balance]
+- id: thermal-conductivity
+  term:
+    en: thermal conductivity
+    vi: độ dẫn nhiệt
+  home: T2/03-conduction-and-heat-flux
+  prerequisites: [heat-flux]
+- id: thermal-resistance
+  term:
+    en: thermal resistance
+    vi: nhiệt trở
+  forms:
+    en: [thermal resistances]
+  home: T2/03-conduction-and-heat-flux
+  prerequisites: [thermal-conductivity]
+- id: thermal-diffusivity
+  term:
+    en: thermal diffusivity
+    vi: hệ số khuếch tán nhiệt
+  home: T2/03-conduction-and-heat-flux
+  prerequisites: [thermal-conductivity, sensible-heat]
+- id: stagnant-film
+  term:
+    en: still film
+    vi: màng đứng yên
+  forms:
+    en: [still films, stagnant film]
+  home: T2/04-ficks-law
+  prerequisites: [ficks-law]
+- id: stefan-flow
+  term:
+    en: Stefan flow
+    vi: dòng Stefan
+  home: T2/04-ficks-law
+  prerequisites: [ficks-law, vapour-pressure]
+- id: interface-equilibrium
+  term:
+    en: equilibrium at the boundary
+    vi: cân bằng tại mặt phân cách
+  forms:
+    en: [balance at the boundary]
+  home: T2/04-ficks-law
+  prerequisites: [henry-law, stagnant-film]
+- id: heat-transfer-coefficient
+  term:
+    en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
+  forms:
+    en: [heat transfer coefficients]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [heat-flux, thermal-resistance]
+- id: mass-transfer-coefficient
+  term:
+    en: mass transfer coefficient
+    vi: hệ số truyền khối
+  forms:
+    en: [mass transfer coefficients]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [stagnant-film]
+- id: reynolds-number
+  term:
+    en: Reynolds number
+    vi: số Reynolds
+  forms:
+    en: [Reynolds numbers]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [viscosity, dimensionless-number]
+- id: turbulent-flow
+  term:
+    en: turbulent flow
+    vi: chảy rối
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [reynolds-number, laminar-flow]
+- id: dimensionless-number
+  term:
+    en: dimensionless number
+    vi: số không thứ nguyên
+  forms:
+    en: [dimensionless numbers, pure number, pure numbers]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [dimension-of-a-quantity]
+- id: transport-analogy
+  term:
+    en: analogy of the three fluxes
+    vi: sự tương tự của ba dòng truyền
+  forms:
+    en: [transport analogy]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [heat-transfer-coefficient, mass-transfer-coefficient, dimensionless-number]
+- id: wet-bulb-temperature
+  term:
+    en: wet-bulb temperature
+    vi: nhiệt độ bầu ướt
+  forms:
+    en: [wet-bulb temperatures]
+  home: T2/05-convection-and-dimensionless-numbers
+  prerequisites: [relative-humidity, transport-analogy]
+- id: friction-factor
+  term:
+    en: friction factor
+    vi: hệ số ma sát
+  forms:
+    en: [friction factors]
+  home: T2/06-pipes-pumps-and-packed-beds
+  prerequisites: [reynolds-number, shear-stress]
+- id: pump-curve
+  term:
+    en: pump curve
+    vi: đường đặc tính bơm
+  forms:
+    en: [pump curves]
+  home: T2/06-pipes-pumps-and-packed-beds
+  prerequisites: [friction-factor]
+- id: cavitation
+  term:
+    en: cavitation
+    vi: sự xâm thực
+  home: T2/06-pipes-pumps-and-packed-beds
+  prerequisites: [vapour-pressure, pump-curve]
+- id: packed-bed
+  term:
+    en: packed bed
+    vi: tầng hạt cố định
+  forms:
+    en: [packed beds]
+  home: T2/06-pipes-pumps-and-packed-beds
+  prerequisites: [friction-factor]
+- id: fluidized-bed
+  term:
+    en: fluidized bed
+    vi: tầng sôi
+  forms:
+    en: [fluidized beds]
+  home: T2/06-pipes-pumps-and-packed-beds
+  prerequisites: [packed-bed, settling-velocity]
+- id: counter-current-flow
+  term:
+    en: counter-current flow
+    vi: dòng ngược chiều
+  home: T2/07-heat-exchangers
+  prerequisites: [energy-balance]
+- id: overall-heat-transfer-coefficient
+  term:
+    en: overall coefficient
+    vi: hệ số truyền nhiệt tổng
+  forms:
+    en: [overall coefficients, overall heat transfer coefficient]
+  home: T2/07-heat-exchangers
+  prerequisites: [heat-transfer-coefficient, thermal-resistance]
+- id: log-mean-temperature-difference
+  term:
+    en: logarithmic mean difference
+    vi: hiệu nhiệt độ trung bình logarit
+  forms:
+    en: [log mean temperature difference]
+  home: T2/07-heat-exchangers
+  prerequisites: [counter-current-flow, overall-heat-transfer-coefficient]
+- id: transfer-unit
+  term:
+    en: transfer unit
+    vi: đơn vị truyền
+  forms:
+    en: [transfer units]
+  home: T2/07-heat-exchangers
+  prerequisites: [log-mean-temperature-difference]
+- id: fouling
+  term:
+    en: fouling
+    vi: sự bám cặn
+  home: T2/07-heat-exchangers
+  prerequisites: [overall-heat-transfer-coefficient]
+- id: vapour-liquid-diagram
+  term:
+    en: vapour-liquid diagram
+    vi: giản đồ hơi-lỏng
+  forms:
+    en: [vapour-liquid diagrams]
+  home: T2/08-equilibrium-stages
+  prerequisites: [raoult-law, equilibrium-stage]
+- id: relative-volatility
+  term:
+    en: relative volatility
+    vi: độ bay hơi tương đối
+  forms:
+    en: [relative volatilities]
+  home: T2/08-equilibrium-stages
+  prerequisites: [vapour-liquid-diagram]
+- id: reflux-ratio
+  term:
+    en: reflux ratio
+    vi: tỉ số hồi lưu
+  forms:
+    en: [reflux ratios]
+  home: T2/08-equilibrium-stages
+  prerequisites: [reflux, recycle]
+- id: operating-line
+  term:
+    en: operating line
+    vi: đường làm việc
+  forms:
+    en: [operating lines]
+  home: T2/08-equilibrium-stages
+  prerequisites: [mass-balance, reflux-ratio]
+- id: minimum-reflux
+  term:
+    en: minimum reflux
+    vi: hồi lưu tối thiểu
+  home: T2/09-distillation
+  prerequisites: [operating-line, reflux-ratio]
+- id: stage-efficiency
+  term:
+    en: stage efficiency
+    vi: hiệu suất bậc
+  forms:
+    en: [stage efficiencies]
+  home: T2/09-distillation
+  prerequisites: [equilibrium-stage]
+- id: azeotrope
+  term:
+    en: azeotrope
+    vi: hỗn hợp đẳng phí
+  forms:
+    en: [azeotropes]
+  home: T2/09-distillation
+  prerequisites: [vapour-liquid-diagram, relative-volatility]
+- id: gas-absorption
+  term:
+    en: absorption of a gas
+    vi: sự hấp thụ khí
+  home: T2/10-absorption-and-extraction
+  prerequisites: [henry-law, equilibrium-stage]
+- id: flooding
+  term:
+    en: flooding
+    vi: sự sặc
+  home: T2/10-absorption-and-extraction
+  prerequisites: [packed-bed, gas-absorption]
+- id: filter-cake
+  term:
+    en: filter cake
+    vi: bánh lọc
+  forms:
+    en: [filter cakes]
+  home: T2/11-crystals-filters-and-dryers
+  prerequisites: [filtration, packed-bed]
+- id: drying-curve
+  term:
+    en: drying curve
+    vi: đường cong sấy
+  forms:
+    en: [drying curves]
+  home: T2/11-crystals-filters-and-dryers
+  prerequisites: [wet-bulb-temperature]
+- id: minimum-work-of-separation
+  term:
+    en: least work of a separation
+    vi: công tách tối thiểu
+  forms:
+    en: [minimum work of separation]
+  home: T2/12-membranes-and-adsorbers
+  prerequisites: [chemical-potential]
+- id: reverse-osmosis
+  term:
+    en: reverse osmosis
+    vi: sự thẩm thấu ngược
+  home: T2/12-membranes-and-adsorbers
+  prerequisites: [osmotic-pressure]
+- id: concentration-polarization
+  term:
+    en: concentration polarization
+    vi: phân cực nồng độ
+  home: T2/12-membranes-and-adsorbers
+  prerequisites: [stagnant-film, reverse-osmosis]
+- id: breakthrough-curve
+  term:
+    en: breakthrough curve
+    vi: đường cong thoát
+  forms:
+    en: [breakthrough curves]
+  home: T2/12-membranes-and-adsorbers
+  prerequisites: [packed-bed]
 
 # T3 Green Chemistry
 - id: atom-economy

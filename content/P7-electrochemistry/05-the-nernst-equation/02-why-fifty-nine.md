@@ -21,7 +21,7 @@ So it has to grow with the temperature, in a straight line through absolute zero
 ## The factor out of a table {#sec:nst-factor-measured}
 
 The table of 1954 can tell us. It has the cell at 0.001 and at 0.01 mol/kg, a factor of ten apart. The acid stands at both electrodes. As @sec:nst-two-borders shows, each of them adds one time the factor. So half of the difference of the two rows should be the factor of ten. At 25 °C this gives
-$$ \tfrac12\,(579.09 - 464.12) = \qty{57.49}{mV}. $$
+$$ \tfrac12\,(\qty{579.09}{} - \qty{464.12}{}) = \qty{57.49}{mV}. $$
 It is too small by 1.7 mV. You know why: the ions in the thicker acid have a denser cloud, so they do not count for ten. The law with a size (@law:com-with-size) says that they count for 9.37. The logarithm of this is smaller than one by the factor 0.9715, and $57.49/0.9715 = \qty{59.17}{mV}$.
 
 | $t$, °C | half of the difference, mV | with the cloud, mV | $\frac{RT}{F}\ln10$, mV |

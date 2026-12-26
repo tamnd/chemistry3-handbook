@@ -7,17 +7,17 @@ import math
 
 R = 8.314462618e-3                       # kJ/(mol K)
 
-# Table A: acids in water at 25 °C. "t": from an open textbook table; "u": uncertain in the IUPAC data; "P2": the value of P2
+# Table A: acids in water at 25 °C. "t": from an open table or page, named in Chapter 3; "u": uncertain in the IUPAC data; "P2": the value of P2
 PKA = {
     "hydrogen chloride": (-7.0, "t"), "oxonium": (0.0, "t"), "trifluoroethanoic acid": (0.52, ""),
     "trichloroethanoic acid": (0.51, ""), "dichloroethanoic acid": (1.35, ""), "fluoroethanoic acid": (2.58, ""),
     "chloroethanoic acid": (2.87, ""), "bromoethanoic acid": (2.90, ""), "iodoethanoic acid": (3.17, ""),
     "methanoic acid": (3.74, ""), "anilinium": (4.60, ""), "ethanoic acid": (4.76, ""), "propanoic acid": (4.88, ""),
     "carbon dioxide in water": (6.35, "P2"), "benzenethiol": (6.62, ""), "4-nitrophenol": (7.16, ""), "ammonium": (9.25, "P2"),
-    "hydrogen cyanide": (9.31, "t"), "phenol": (9.99, ""), "ethanethiol": (10.61, ""), "methylammonium": (10.66, ""),
+    "hydrogen cyanide": (9.21, "t"), "phenol": (9.99, ""), "ethanethiol": (10.61, ""), "methylammonium": (10.66, ""),
     "2,2,2-trifluoroethanol": (12.37, ""), "water": (14.00, "P2"), "methanol": (15.5, "u"), "ethanol": (15.9, "u"),
     "2-methylpropan-2-ol": (19.2, "u"), "propan-2-one": (19.3, "t"), "ethyne": (25.0, "t"), "ammonia": (35.0, "t"),
-    "ethene": (44.0, "t"), "methane": (60.0, "t")}
+    "ethene": (44.0, "t"), "methane": (56.0, "t")}
 
 # Table B: the energy to break a bond into two radicals, at 298 K, in kJ/mol
 BOND = {
