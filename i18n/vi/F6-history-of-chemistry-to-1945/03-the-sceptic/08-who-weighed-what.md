@@ -24,14 +24,14 @@ Bạn cần khoảng 25 phút, làm một mình hoặc cùng một người bạ
 
 1. Với mỗi cây, hãy tính xem bao nhiêu phần của phần tăng có thể đến từ đất, nếu tất cả những gì đất mất đi đều đã vào cây.
 2. Tính phần tăng ra kilôgam, với 0,4536 kg cho một pound.
-3. Hãy đọc điều người làm vườn viết về dưa chuột: ông không nghĩ rằng cái cây đã rút đi một pound rưỡi ấy, "mà một Phần lớn trong đó, lúc Sửa soạn, đã hao đi thành Bụi (và những thứ như thế)" [@boyle1680, page 109]. *Sửa soạn* ở đây là lúc xúc và sấy đất. Lời nhận xét ấy làm con số của bạn ở bước 1 thành quá lớn hay quá nhỏ?
+3. Hãy đọc điều người làm vườn viết về cây thứ hai trong bảng: ông không nghĩ rằng cái cây đã rút đi một pound rưỡi ấy, "mà một Phần lớn trong đó, lúc Sửa soạn, đã hao đi thành Bụi (và những thứ như thế)" [@boyle1680, page 109]. *Sửa soạn* ở đây là lúc xúc và sấy đất. Lời nhận xét ấy làm con số của bạn ở bước 1 thành quá lớn hay quá nhỏ?
 4. Thêm vào bảng một dòng mà cả ba bản kể đều thiếu. Viết tên của nó, và viết ba lần "không cân".
 5. Bây giờ bạn là một người cẩn thận của năm 1661. Hãy viết một câu về việc cây từ đâu mà ra, một câu mà bạn có thể bảo vệ với ba cái cây này, và một câu mà bạn *không* thể bảo vệ.
 
 | Cây | Phần nhiều nhất từ đất | Phần tăng, kg | Thứ không ai cân |
 | --- | --- | --- | --- |
 | bí | | | |
-| dưa chuột | | | |
+| cây thứ hai của người làm vườn | | | |
 | cây liễu | | | |
 
 :::
