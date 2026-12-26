@@ -1,7 +1,7 @@
 ---
 title: Bốn ý nghĩ làm bạn lạc đường
 source: content/P4-chemical-kinetics/02-the-shape-of-a-fading-line/08-four-ideas-that-lead-astray.md
-source_hash: db1b8733
+source_hash: 602937d4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: misconception mis:fad-coefficient-is-order (Con số đứng trước là bậc)
 Phương trình là $\ce{2N2O5 -> 4NO2 + O2}$. Bậc theo $\ce{N2O5}$ là bao nhiêu?
 
-Nhìn phương trình thì bạn không biết được. Chất khí của năm 1921 có bậc một, mà con số đứng trước nó là 2. Hãy viết $\ce{N2O5 -> 2NO2 + 1/2 O2}$ thì con số ấy là 1, và các phân tử chẳng nhận ra điều gì. Một thứ thay đổi theo cây bút của bạn không thể là tính chất của các phân tử (@pit:fas-order-from-the-equation ở P2). Trong hai nghiên cứu, sinh viên phải tìm một phương trình tốc độ từ một bảng tốc độ, 15 người trong nghiên cứu thứ nhất và 768 người trong nghiên cứu thứ hai [@becker2017; @brandriet2018]. Phần tóm tắt của nghiên cứu thứ nhất kể ý này trong số các cách làm của sinh viên. Chúng tôi chỉ đọc phần tóm tắt của cả hai, nên không đưa ra con số nào về nó. Chỉ với một giai đoạn duy nhất, một lần các phân tử gặp nhau, thì phương trình mới cho biết bậc. Chương 4 bắt đầu từ đó. Trước lúc ấy, hãy lấy bậc từ một lần chạy (@sec:four-ways-to-an-order).
+Nhìn phương trình thì bạn không biết được. Chất khí của năm 1921 có bậc một, mà con số đứng trước nó là 2. Hãy viết $\ce{N2O5 -> 2NO2 + 1/2 O2}$ thì con số ấy là 1, và các phân tử chẳng nhận ra điều gì. Một thứ thay đổi theo cây bút của bạn không thể là tính chất của các phân tử (@pit:fas-order-from-the-equation). Trong hai nghiên cứu, sinh viên phải tìm một phương trình tốc độ từ một bảng tốc độ, 15 người trong nghiên cứu thứ nhất và 768 người trong nghiên cứu thứ hai [@becker2017; @brandriet2018]. Phần tóm tắt của nghiên cứu thứ nhất kể ý này trong số các cách làm của sinh viên. Chúng tôi chỉ đọc phần tóm tắt của cả hai, nên không đưa ra con số nào về nó. Chỉ với một giai đoạn duy nhất, một lần các phân tử gặp nhau, thì phương trình mới cho biết bậc. Chương 4 bắt đầu từ đó. Trước lúc ấy, hãy lấy bậc từ một lần chạy (@sec:four-ways-to-an-order).
 :::
 
 ::: figure fig:fad-error-coefficient-is-order {fig=p4-02-error-coefficient-is-order width=1}

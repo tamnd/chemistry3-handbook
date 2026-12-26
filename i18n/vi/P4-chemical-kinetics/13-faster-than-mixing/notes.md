@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P4-chemical-kinetics/13-faster-than-mixing/notes.md
-source_hash: b65b5c65
+source_hash: a17857de
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau một chớp sáng, cả một khán phòng phân tử vỗ tay đều nhị
 
 ## Từ đây đi tiếp
 
-Giới hạn của những lần gặp trong nước là đề tài của Chương 12. Chương 14 có những phản ứng không trở về bằng con đường ngắn nhất. Với những hỗn hợp có nhiều giai đoạn thì có nhiều thời gian, và đường đến với chúng đi qua một ma trận (@der:eig-chain trong F1); P17 nói tiếp việc này. P5 kể vì sao một liên kết có màu, P9 kể ánh sáng làm gì với một phân tử, và P24 đi theo một bó trên đường cong của nó. B1 và B6 dùng phương pháp dòng dừng hằng ngày.
+Giới hạn của những lần gặp trong nước là đề tài của Chương 12. Chương 14 có những phản ứng không trở về bằng con đường ngắn nhất. Với những hỗn hợp có nhiều giai đoạn thì có nhiều thời gian, và đường đến với chúng đi qua một ma trận (@der:eig-chain); P17 nói tiếp việc này. P5 kể vì sao một liên kết có màu, P9 kể ánh sáng làm gì với một phân tử, và P24 đi theo một bó trên đường cong của nó. B1 và B6 dùng phương pháp dòng dừng hằng ngày.
 
 ## Những cuốn sách khác
 

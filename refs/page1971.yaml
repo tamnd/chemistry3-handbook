@@ -1,0 +1,16 @@
+key: page1971
+type: article
+authors: [M. I. Page, W. P. Jencks]
+title: "Entropic contributions to rate accelerations in enzymic and intramolecular reactions and the chelate effect"
+journal: Proceedings of the National Academy of Sciences
+volume: 68
+number: 8
+year: 1971
+pages: 1678-1683
+doi: 10.1073/pnas.68.8.1678
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC389269/
+accessed: 2026-12-25
+open: true
+note: "We read the abstract only."
+uses:
+  O3/12: "The entropy of two molecules that become one, and the limit of 10^8 mol/L for a rate."

@@ -35,7 +35,7 @@ In 1937 H. A. Jahn and E. Teller published a paper on the stability of molecules
 
 ## Where it goes
 
-Chapter 13 leaves the single molecule and goes to patterns that never end. I2 uses the long octahedron of copper for colors and for fast exchange of ligands. The levels of rings are at home in Q1. In M2 crystals like barium titanate become parts of machines. What happens when atoms move as fast as electrons lies outside this volume.
+Chapter 13 leaves the single molecule and goes to patterns that never end. I2 uses the long octahedron of copper for colours and for fast exchange of ligands. The levels of rings are at home in Q1. In M2 crystals like barium titanate become parts of machines. What happens when atoms move as fast as electrons lies outside this volume.
 
 ## Talk about it
 

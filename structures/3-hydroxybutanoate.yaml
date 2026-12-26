@@ -1,0 +1,15 @@
+id: 3-hydroxybutanoate
+name: 3-hydroxybutanoate ion
+formula: C4H7O3
+charge: -1
+smiles: "CC(O)CC(=O)[O-]"
+layout:
+  by: "hand: a zigzag chain with bonds of length 1"
+  xy:
+    - [-1.732, -0.571]
+    - [-0.866, -0.071]
+    - [-0.866, 0.929]
+    - [0, -0.571]
+    - [0.866, -0.071]
+    - [0.866, 0.929]
+    - [1.732, -0.571]

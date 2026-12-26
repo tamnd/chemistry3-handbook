@@ -1,0 +1,14 @@
+key: singleton2003
+type: article
+authors: [Daniel A. Singleton, Chao Hang, Michael J. Szymanski, Erin E. Greenwald]
+title: "A New Form of Kinetic Isotope Effect. Dynamic Effects on Isotopic Selectivity and Regioselectivity"
+journal: Journal of the American Chemical Society
+volume: 125
+number: 5
+year: 2003
+pages: 1176-1177
+doi: 10.1021/ja027221k
+open: false
+note: "Computed trajectories from a fork that is the same on both sides, but for H on one side and D on the other. We read the abstract."
+uses:
+  O3/13: "An isotope effect with no hill for either side. We read the abstract only."

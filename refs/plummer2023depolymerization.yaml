@@ -1,0 +1,19 @@
+key: plummer2023depolymerization
+type: article
+authors:
+  - "Christopher M. Plummer"
+  - "Le Li"
+  - "Yongming Chen"
+title: "Ring-Opening Polymerization for the Goal of Chemically Recyclable Polymers"
+journal: "Macromolecules"
+volume: "56"
+number: "3"
+year: 2023
+pages: "731-750"
+doi: "10.1021/acs.macromol.2c01694"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9933900/"
+accessed: 2026-12-25
+open: true
+note: "Read in the copy of Europe PMC. Licence CC BY 4.0. The strains of the five rings are computed values that the review collects."
+uses:
+  M1/12: "The strain of five rings with one double bond, the ceilings of chains from cyclopentenes and from cyclooctenes with a second ring, and the lactone with a ring of five in the cold."

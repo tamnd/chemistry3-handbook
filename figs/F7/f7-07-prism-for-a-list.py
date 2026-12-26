@@ -9,7 +9,7 @@ RAYS = ("#B91C1C", "#D97706", "#CA8A04", "#15803D", "#1D4ED8", "#6D28D9")
 
 
 @figure("f7-07-prism-for-a-list", size=(FULL, 1.8), kind="drawing",
-        alt="At the left a white ray goes into a glass prism, and six colored rays leave it. At the right the list 12, 0, 2 goes into a box with a sum sign, and three rows leave it: three times A1, once A2 and four times E.")
+        alt="At the left a white ray goes into a glass prism, and six coloured rays leave it. At the right the list 12, 0, 2 goes into a box with a sum sign, and three rows leave it: three times A1, once A2 and four times E.")
 def prism(c):
     page(c, FULL, 1.8)
     c.path([(-0.1, -0.1), (6.55, -0.1), (6.55, 4.67), (-0.1, 4.67)], closed=True, color=None, fill="#334155")

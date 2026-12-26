@@ -28,7 +28,7 @@ A young reader does this lab with an adult.
 **Build the model.**
 
 1. Roll a ball of clay, about 2.5 cm wide. Cut each straw into two halves of about 8 cm.
-2. Press the six halves into the ball, each about 1 cm deep: up and down, left and right, front and back. Any two neighbors stand at a right angle. The six free ends are the corners of an octahedron.
+2. Press the six halves into the ball, each about 1 cm deep: up and down, left and right, front and back. Any two neighbours stand at a right angle. The six free ends are the corners of an octahedron.
 3. Tape a flag of paper to each end. Up is $z$ and down is $-z$. Toward you is $x$ and away from you is $-x$. Right is $y$ and left is $-y$.
 4. Cut five squares of 9.5 cm from the firm paper. Fold each one in the middle and cut a half circle from the fold, so that a hole of about 3.5 cm is left in the middle.
 5. Draw the five shapes of @fig:oct-lab-cards on the five cards. Write the letters at the four sides, as in the drawing, and shade each lobe that has a minus.
@@ -39,7 +39,7 @@ A young reader does this lab with an adult.
 
 **Turn the shapes.**
 
-7. Take the paper octahedron and forget its colors. Its point 1 is $z$, 2 is $x$ and 3 is $y$. Hold it at the points 1 and 6 and make a quarter turn, so that 2 comes to the old place of 3. Now 2 stands at $y$, and 3 stands at $-x$.
+7. Take the paper octahedron and forget its colours. Its point 1 is $z$, 2 is $x$ and 3 is $y$. Hold it at the points 1 and 6 and make a quarter turn, so that 2 comes to the old place of 3. Now 2 stands at $y$, and 3 stands at $-x$.
 8. Do this turn with each card, and leave the straws where they are. The side $x$ of the card goes to the flag $y$, the side $y$ goes to the flag $-x$, and the side $z$ stays. Compare the card with the four others and with itself. Write down which card has its lobes where this card has them now, and if the signs are the same or opposite.
 9. Hold the octahedron at the middles of the face 1, 2, 3 and of the opposite face. Turn it by 120°, so that 2 goes to 3, 3 to 1, and 1 to 2. Do the same with each card: $x$ goes to the flag $y$, $y$ to $z$, and $z$ to $x$.
 

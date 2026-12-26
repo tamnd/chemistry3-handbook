@@ -82,3 +82,49 @@
   dim: 1
   unit: 1
   home: F4/05-skeletons
+- symbol: n
+  name: how many times a molecule holds its ratio formula
+  dim: 1
+  unit: 1
+  home: F4/02-symbols-and-formulas
+- symbol: N
+  name: number of nitrogen atoms in a molecule
+  dim: 1
+  unit: 1
+  home: F4/05-skeletons
+- symbol: n
+  name: number of water molecules for one formula unit
+  dim: 1
+  unit: 1
+  home: F4/03-ions-and-salts
+- symbol: n
+  name: number of ligands of one kind
+  dim: 1
+  unit: 1
+  home: F4/04-complexes
+- symbol: n
+  name: number of electron pairs in a drawing
+  dim: 1
+  unit: 1
+  home: F4/07-arrows
+- symbol: n
+  name: number of carbon atoms in a chain
+  dim: 1
+  unit: 1
+  home: F4/08-chains-and-branches
+  chapters: [F4/09-groups, F4/11-left-and-right]
+- symbol: n
+  name: number of corners of a ring
+  dim: 1
+  unit: 1
+  home: F4/10-rings-and-trivial-names
+- symbol: n
+  name: number of atoms on a walk through a molecule
+  dim: 1
+  unit: 1
+  home: F4/12-lines-for-computers
+- symbol: n
+  name: number of words in a family
+  dim: 1
+  unit: 1
+  home: F4/13-names-in-the-world
