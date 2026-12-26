@@ -424,7 +424,7 @@
     vi: hệ số truyền nhiệt
   forms:
     en: [heat transfer coefficients]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/01-the-film-gets-a-name
   prerequisites: [heat-flux, thermal-resistance]
 - id: mass-transfer-coefficient
   term:
@@ -432,7 +432,7 @@
     vi: hệ số truyền khối
   forms:
     en: [mass transfer coefficients]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/01-the-film-gets-a-name
   prerequisites: [stagnant-film]
 - id: reynolds-number
   term:
@@ -440,13 +440,13 @@
     vi: số Reynolds
   forms:
     en: [Reynolds numbers]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/02-smooth-or-wild
   prerequisites: [viscosity, dimensionless-number]
 - id: turbulent-flow
   term:
     en: turbulent flow
     vi: chảy rối
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/02-smooth-or-wild
   prerequisites: [reynolds-number, laminar-flow]
 - id: dimensionless-number
   term:
@@ -454,7 +454,7 @@
     vi: chuẩn số không thứ nguyên
   forms:
     en: [dimensionless numbers, pure number, pure numbers]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/03-pure-numbers
   prerequisites: [dimension-of-a-quantity]
 - id: transport-analogy
   term:
@@ -462,7 +462,7 @@
     vi: sự tương tự của ba dòng truyền
   forms:
     en: [transport analogy]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/04-one-curve-for-three-fluxes
   prerequisites: [heat-transfer-coefficient, mass-transfer-coefficient, dimensionless-number]
 - id: wet-bulb-temperature
   term:
@@ -470,7 +470,7 @@
     vi: nhiệt độ bầu ướt
   forms:
     en: [wet-bulb temperatures]
-  home: T2/05-convection-and-dimensionless-numbers
+  home: T2/05-convection-and-dimensionless-numbers/04-one-curve-for-three-fluxes
   prerequisites: [relative-humidity, transport-analogy]
 - id: friction-factor
   term:
