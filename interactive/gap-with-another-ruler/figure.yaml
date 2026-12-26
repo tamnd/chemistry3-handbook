@@ -1,0 +1,36 @@
+# O2, chapter 9. The measured heat of benzene stays, and the reader chooses the ruler for the imagined molecule with three double bonds. The heats are
+# those of the NIST Chemistry WebBook (data/O2/heats-of-hydrogenation-steps). The still picture is figs/O2/o2-09-gap-with-another-ruler.py.
+inputs:
+  - key: r
+    label: {en: "Ruler (1 cyclohexene, 2 the diene, 3 the open triene)", vi: "Thước đo (1 cyclohexene, 2 diene, 3 triene mạch hở)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: heat
+    label: {en: "Heat of the imagined molecule", vi: "Nhiệt của phân tử tưởng tượng"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: gap
+    label: {en: "Gap of benzene", vi: "Khoảng chênh của benzene"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  one:
+    en: "The question here: how much lower is benzene than three double bonds that never met?"
+    vi: "Câu hỏi ở đây: benzene thấp hơn ba liên kết đôi chưa từng gặp nhau bao nhiêu?"
+  two:
+    en: "In the diene two double bonds are neighbours already. A small part of the effect is in the ruler, so the gap is smaller."
+    vi: "Trong diene, hai liên kết đôi đã ở cạnh nhau. Một phần nhỏ của hiệu ứng đã nằm trong thước đo, nên khoảng chênh nhỏ hơn."
+  three:
+    en: "Three double bonds in a row, in an open chain. The gap that is left comes from closing the ring. This ruler was measured in a solvent, so read it as about 127."
+    vi: "Ba liên kết đôi nối tiếp nhau trong mạch hở. Phần chênh còn lại là do vòng khép kín. Thước này được đo trong dung môi, nên hãy đọc là khoảng 127."
+# 3 x 118.6 = 355.8, 1.5 x 229.6 = 344.4 and 332.3, each minus 205.3.
+checks:
+  - in: {r: 1}
+    out: {heat: 355.8, gap: 150.5, say: one}
+  - in: {r: 2}
+    out: {heat: 344.4, gap: 139.1, say: two}
+  - in: {r: 3}
+    out: {heat: 332.3, gap: 127, say: three}

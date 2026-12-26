@@ -1,0 +1,14 @@
+key: gilbert2002
+type: report
+authors: ["Sarah L. Gilbert", "William C. Swann"]
+title: "Carbon Monoxide Absorption References for 1560 nm to 1630 nm Wavelength Calibration: SRM 2514 and SRM 2515"
+publisher: "National Institute of Standards and Technology"
+number: "NIST Special Publication 260-146"
+year: 2002
+doi: 10.6028/NIST.SP.260-146
+url: "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-146.pdf"
+accessed: 2026-12-25
+open: true
+note: "A work of the government of the United States. The certificates in it say how deep the same lines look with a narrow source and with machines of 0.05 and 0.1 nm."
+uses:
+  P5/10: "The same line looks 18, 14 and 9 percent deep, with a narrow source and with two machines."

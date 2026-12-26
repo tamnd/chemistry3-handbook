@@ -1,0 +1,14 @@
+key: tanford1997
+type: article
+authors: [Charles Tanford]
+title: "How protein chemists learned about the hydrophobic factor"
+journal: Protein Science
+volume: 6
+number: 6
+year: 1997
+pages: "1358-1366"
+doi: 10.1002/pro.5560060627
+open: false
+note: "Only the abstract was read."
+uses:
+  B1/02: "The history of the idea from Langmuir to Kauzmann."

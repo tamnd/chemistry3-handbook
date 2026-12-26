@@ -1,0 +1,53 @@
+# P6, chapter 7. The turn of the two ends of ethane against each other: three wells and three humps of 1024 1/cm, or 12.25 kJ/mol, and
+# F = 10.079 1/cm (both from cccbdbrotation2022). The still picture is figs/P6/p6-07-loose-parts.py.
+inputs:
+  - key: turn
+    label: {en: "Turn of the front end, degrees", vi: "Quay đầu phía trước, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 20
+  - key: T
+    label: {en: "Temperature T, K", vi: "Nhiệt độ T, K"}
+    min: 50
+    max: 1000
+    step: 50
+    start: 300
+readout:
+  - key: place
+    label: {en: "Energy of this place", vi: "Năng lượng ở chỗ này"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: levels
+    label: {en: "Sum over the levels", vi: "Tổng trên các mức"}
+    unit: ""
+    digits: 2
+  - key: spring
+    label: {en: "Sum of a spring", vi: "Tổng của một lò xo"}
+    unit: ""
+    digits: 2
+  - key: free
+    label: {en: "Sum of a free turn", vi: "Tổng của phép quay tự do"}
+    unit: ""
+    digits: 2
+say:
+  hump:
+    en: "The front hydrogens cover those behind. This is the top of a hump."
+    vi: "Các nguyên tử hydro phía trước che các nguyên tử phía sau. Đây là đỉnh của một gò."
+  well:
+    en: "The front hydrogens stand in the gaps. This is the bottom of a well."
+    vi: "Các nguyên tử hydro phía trước đứng ở khe hở. Đây là đáy của một giếng."
+  slope:
+    en: "This place is on the way from a well to a hump."
+    vi: "Chỗ này nằm trên đường từ giếng lên gò."
+# By hand: at 60 degrees the place is 12.25/2 x (1 - cos 180) = 12.25 kJ/mol. At 300 K the spring is 1/(1 - e^-1.386) = 1.333, and the
+# free turn is the root of (pi x 300/14.501), divided by 3, = 2.687.
+checks:
+  - in: {turn: 20, T: 300}
+    out: {place: 3.0625, levels: 1.38736947353, spring: 1.33345453255, free: 2.6872975487, say: slope}
+  - in: {turn: 60, T: 1000}
+    out: {place: 12.25, levels: 3.29762757345, spring: 2.93951581233, free: 4.90631162051, say: hump}
+  - in: {turn: 120, T: 50}
+    out: {place: 0, levels: 1.00031766891, spring: 1.00024460014, free: 1.09708463023, say: well}
+  - in: {turn: 360, T: 200}
+    out: {place: 0, levels: 1.16201441432, spring: 1.14292392848, free: 2.19416926045, say: well}

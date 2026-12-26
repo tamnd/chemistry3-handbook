@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.25pt" height="190.87pt" viewBox="0 0 359.25 190.87">
 <!-- figure o1-06-lab-line from figs/O1/o1-06-lab-line.py, function lab_line; fig:mir-lab-line -->
-<metadata id="m3-figure">{"name": "o1-06-lab-line", "source": "figs/O1/o1-06-lab-line.py", "function": "lab_line", "labels": ["fig:mir-lab-line"], "sha256": "01129b766c3184697edf1db0738444c3bc25fffc0f254176602954ca004eff28", "kind": "graph", "sidecar": "ccc6fec5becbdd78e83c7ad3779e676bd7d5fd6fe1c3b7f991067b976ac363a8", "alt": "A graph of the angle against the depth from 0 to 11 cm. A green band through zero reaches 39 to 42 degrees at 10 cm, with bars at 2.5, 5, 7.5 and 10 cm of 3 degrees to each side. A thin yellow line reaches 33 degrees at 10 cm."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-lab-line", "source": "figs/O1/o1-06-lab-line.py", "function": "lab_line", "labels": ["fig:mir-lab-line"], "sha256": "01129b766c3184697edf1db0738444c3bc25fffc0f254176602954ca004eff28", "kind": "graph", "sidecar": "516464a4e8d68645f78a092a0cb37e80aec42a36ed559a22e654cd061bf9867f", "alt": "A graph of the angle against the depth from 0 to 11 cm. A green band through zero reaches 39 to 42 degrees at 10 cm, with bars at 2.5, 5, 7.5 and 10 cm of 3 degrees to each side. A thin yellow line reaches 33 degrees at 10 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s14-03-ruler-of-small-things from figs/S14/s14-03-ruler-of-small-things.py, function ruler; fig:brg-ruler-of-small-things -->
-<metadata id="m3-figure">{"name": "s14-03-ruler-of-small-things", "source": "figs/S14/s14-03-ruler-of-small-things.py", "function": "ruler", "labels": ["fig:brg-ruler-of-small-things"], "sha256": "ffcda222fab608fb95ddef4c4f436f3c02e7d939955f9750bf181d86e74c53c0", "kind": "graph", "sidecar": "1649032cf95c2d030f5b5ced0b2cedbf3093f3dc4c2418630020bf97440702ab", "alt": "A ruler from 0.1 nanometres to 1 millimetre in seven steps of ten. Things over it: an atom at 0.25 nanometres, a bacterium at 1000, a red blood cell at 7000, a hair at 0.1 millimetres, a grain of salt at 0.5 millimetres. Waves under it: X-rays at 0.1 nanometres and green light at 500 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-ruler-of-small-things", "source": "figs/S14/s14-03-ruler-of-small-things.py", "function": "ruler", "labels": ["fig:brg-ruler-of-small-things"], "sha256": "ffcda222fab608fb95ddef4c4f436f3c02e7d939955f9750bf181d86e74c53c0", "kind": "graph", "sidecar": "2e4161ff19f8fe42447dbb514b19c9b216bd05ea9367aa34e8b1b2795b43c6e4", "alt": "A ruler from 0.1 nanometres to 1 millimetre in seven steps of ten. Things over it: an atom at 0.25 nanometres, a bacterium at 1000, a red blood cell at 7000, a hair at 0.1 millimetres, a grain of salt at 0.5 millimetres. Waves under it: X-rays at 0.1 nanometres and green light at 500 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

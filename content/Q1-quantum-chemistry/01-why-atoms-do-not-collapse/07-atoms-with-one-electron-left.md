@@ -61,7 +61,7 @@ The energies divided by $Z^2$ against $Z^2$, with the line of the fit. The open 
 :::
 
 ::: pitfall pit:col-computed-values (Measured or computed?)
-The database also has the energy that takes the last electron away from each of these ions: 4426.224 eV for argon, with eight good digits. Would this not be a better test? No. These values stand in parentheses there, and this means that somebody computed them. They come from the theory that you want to test. So always ask first if a number in a table was read from an instrument.
+The database also has the energy that takes the last electron away from each of these ions: 4426.224 eV for argon, with seven good digits. Would this not be a better test? No. These values stand in parentheses there, and this means that somebody computed them. They come from the theory that you want to test. So always ask first if a number in a table was read from an instrument.
 :::
 
 **What the data rule out.** That energies go exactly as $Z^2$. The formula $p^2/(2m)$ is at its limit, and you have seen it.

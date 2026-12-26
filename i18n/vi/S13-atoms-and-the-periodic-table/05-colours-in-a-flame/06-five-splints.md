@@ -23,7 +23,7 @@ reviewed_by: ""
 - **Mặc và đeo:** kính bảo hộ, cho mọi người và suốt buổi. Tóc dài được buộc ra sau.
 - **Không khí:** thầy cô làm trong tủ hút hoặc trong phòng thoáng khí.
 - **Bị bỏng:** để chỗ bỏng dưới vòi nước mát đang chảy trong 20 phút, và báo ngay cho thầy cô [@nhsburns2026].
-- **Muối vào mắt:** rửa ngay bằng thật nhiều nước chảy. Thầy cô gọi số cấp cứu hoặc trung tâm chống độc trong lúc bạn rửa, và bạn không dừng cho đến khi họ bảo dừng [@poisoncontrol2026].
+- **Muối vào mắt:** rửa ngay bằng thật nhiều nước chảy. Thầy cô gọi số cấp cứu hoặc trung tâm chống độc trong lúc bạn rửa, và bạn không dừng cho đến khi họ bảo dừng [@poisoncontrol2026]. Ở Việt Nam, số cấp cứu là 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Vứt bỏ:** nhà trường thu lại que và muối. Không đổ thứ gì có đồng xuống bồn rửa.
 
 :::

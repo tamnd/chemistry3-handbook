@@ -19,7 +19,7 @@ chbFigure("mbl-add-a-number", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", a = Math.round(v.unknown), b = Math.round(v.fresh), k, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
-      out += text(8, 50, vi ? "số chưa biết" : "unknown", "start") + text(8, 122, vi ? "phương trình" : "equations", "start");
+      out += text(8, 50, vi ? "số ẩn" : "unknown", "start") + text(8, 122, vi ? "phương trình" : "equations", "start");
       for (k = 0; k < a; k++) out += lock(mid(k), 36, k < b);
       for (k = 0; k < b; k++) out += key(mid(k), 104, k < a);
       for (k = 0; k < Math.min(a, b); k++) out += '<line x1="' + mid(k) + '" x2="' + mid(k) + '" y1="62" y2="92" stroke="' + GREEN + '" stroke-width="1.4"/>';

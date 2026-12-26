@@ -1,0 +1,11 @@
+key: cccbdbhocl2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for hypochlorous acid"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=7790923
+accessed: 2026-12-24
+open: true
+note: The measured shape of a molecule of hypochlorous acid in the gas, with the paper that it comes from.
+uses:
+  E2/09: "The shape of HOCl: O to H 0.973, O to Cl 1.697 (both in 1e-10 m) and the angle 102.45 degrees."

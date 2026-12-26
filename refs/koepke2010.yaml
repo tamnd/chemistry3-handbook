@@ -1,0 +1,14 @@
+key: koepke2010
+type: article
+authors: ["P. Koepke", "M. Garhammer", "M. Hess", "E.-P. Roeth"]
+title: "NO2 photolysis frequencies in street canyons"
+journal: "Atmospheric Chemistry and Physics"
+volume: 10
+number: 15
+year: 2010
+pages: "7457-7466"
+doi: 10.5194/acp-10-7457-2010
+open: true
+note: "Computed. 0.0084 per second under a free sky with a high sun, 0.005 with the sun 30 degrees high, and less between houses."
+uses:
+  E2/05: "How the rate constant with light changes with the sun and between houses."

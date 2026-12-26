@@ -1,0 +1,124 @@
+# F7, chapter 12. An octahedron that is pulled or pressed along z, and four of its turns. The still picture is figs/F7/f7-12-octahedron-gets-long.py.
+# The moves are counted among the 48 of the regular octahedron. The broken rings are the places before the turn.
+uses: space
+inputs:
+  - key: q
+    label: {en: "Shift q (long along z above 0, flat under 0)", vi: "Độ dịch q (dài theo z khi trên 0, dẹt khi dưới 0)"}
+    min: -0.2
+    max: 0.2
+    step: 0.05
+    start: 0.15
+  - key: move
+    label: {en: "Turn (1 quarter about z, 2 quarter about x, 3 half about x, 4 third about a corner)", vi: "Phép quay (1 một phần tư quanh z, 2 một phần tư quanh x, 3 nửa vòng quanh x, 4 một phần ba quanh đỉnh)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: go
+    label: {en: "Part of the turn that is done", vi: "Phần đã quay của phép quay"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: left
+    label: {en: "Moves that are left, of 48", vi: "Số phép còn lại, trong 48"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is done yet. Choose a turn and do it."
+    vi: "Chưa làm gì cả. Hãy chọn một phép quay và thực hiện nó."
+  way:
+    en: "The turn is on its way."
+    vi: "Phép quay đang diễn ra."
+  stays:
+    en: "Each ball stands at a place where a ball stood. This turn is a move of the shape."
+    vi: "Mỗi quả cầu nằm ở chỗ từng có một quả cầu. Phép quay này là một phép của hình."
+  lost:
+    en: "Some balls stand beside the old places. This turn is lost."
+    vi: "Có quả cầu nằm lệch khỏi các chỗ cũ. Phép quay này đã mất."
+checks:
+  - in: {q: -0.2, move: 1, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: -0.2, move: 1, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: -0.2, move: 1, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: stays}
+  - in: {q: -0.2, move: 2, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: -0.2, move: 2, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: -0.2, move: 2, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: lost}
+  - in: {q: -0.2, move: 3, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: -0.2, move: 3, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: -0.2, move: 3, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: stays}
+  - in: {q: -0.2, move: 4, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: -0.2, move: 4, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: -0.2, move: 4, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: lost}
+  - in: {q: 0, move: 1, go: 0, turn: 0, tilt: 0}
+    out: {left: 48, say: start}
+  - in: {q: 0, move: 1, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 48, say: way}
+  - in: {q: 0, move: 1, go: 1, turn: 0, tilt: 0}
+    out: {left: 48, say: stays}
+  - in: {q: 0, move: 2, go: 0, turn: 0, tilt: 0}
+    out: {left: 48, say: start}
+  - in: {q: 0, move: 2, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 48, say: way}
+  - in: {q: 0, move: 2, go: 1, turn: 0, tilt: 0}
+    out: {left: 48, say: stays}
+  - in: {q: 0, move: 3, go: 0, turn: 0, tilt: 0}
+    out: {left: 48, say: start}
+  - in: {q: 0, move: 3, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 48, say: way}
+  - in: {q: 0, move: 3, go: 1, turn: 0, tilt: 0}
+    out: {left: 48, say: stays}
+  - in: {q: 0, move: 4, go: 0, turn: 0, tilt: 0}
+    out: {left: 48, say: start}
+  - in: {q: 0, move: 4, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 48, say: way}
+  - in: {q: 0, move: 4, go: 1, turn: 0, tilt: 0}
+    out: {left: 48, say: stays}
+  - in: {q: 0.15, move: 1, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: 0.15, move: 1, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: 0.15, move: 1, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: stays}
+  - in: {q: 0.15, move: 2, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: 0.15, move: 2, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: 0.15, move: 2, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: lost}
+  - in: {q: 0.15, move: 3, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: 0.15, move: 3, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: 0.15, move: 3, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: stays}
+  - in: {q: 0.15, move: 4, go: 0, turn: 0, tilt: 0}
+    out: {left: 16, say: start}
+  - in: {q: 0.15, move: 4, go: 0.5, turn: 0, tilt: 0}
+    out: {left: 16, say: way}
+  - in: {q: 0.15, move: 4, go: 1, turn: 0, tilt: 0}
+    out: {left: 16, say: lost}

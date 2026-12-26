@@ -1,0 +1,15 @@
+key: keeling1960
+type: article
+authors:
+  - "Charles D. Keeling"
+title: "The Concentration and Isotopic Abundances of Carbon Dioxide in the Atmosphere"
+journal: "Tellus"
+volume: "12"
+number: "2"
+year: 1960
+pages: "200-203"
+doi: "10.3402/tellusa.v12i2.9366"
+open: true
+note: "Only the abstract was read."
+uses:
+  E2/06: "The yearly swing in the north, and the first small rise, found at the South Pole."

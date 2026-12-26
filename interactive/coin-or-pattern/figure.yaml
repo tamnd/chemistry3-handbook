@@ -1,0 +1,51 @@
+# M1, chapter 11. A chain grows by one of three rules from the same twenty lots (law:tac-coin, law:tac-site).
+# Rule 1: a coin, below 0.5 is up. Rule 2: the site gives up, but below 0.1 it errs once. Rule 3: like the last unit, but below 0.1 the side changes.
+# The lots stand in figs/M1/_m1_11.py too. The still picture is figs/M1/m1-11-coin-or-pattern.py.
+inputs:
+  - key: rule
+    label: {en: "Who decides (1 a coin, 2 the site, 3 the end)", vi: "Cái gì quyết định (1 đồng xu, 2 tâm kim loại, 3 đầu mạch)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "Growth steps", vi: "Số bước lớn lên"}
+    min: 0
+    max: 20
+    step: 1
+    start: 8
+readout:
+  - key: same
+    label: {en: "Letters m, neighbours on one side", vi: "Số chữ m, hai nhóm kề nhau cùng phía"}
+    digits: 0
+  - key: other
+    label: {en: "Letters r, neighbours on opposite sides", vi: "Số chữ r, hai nhóm kề nhau khác phía"}
+    digits: 0
+say:
+  start:
+    en: "The chain has one unit. Choose who decides, and let it grow step by step."
+    vi: "Mạch có một mắt xích. Hãy chọn cái gì quyết định, rồi cho mạch lớn lên từng bước."
+  coin:
+    en: "Each unit is a new throw. Letters m and r come without order, about as many of one as of the other."
+    vi: "Mỗi mắt xích là một lần tung mới. Chữ m và r đến không theo trật tự, số lượng gần như nhau."
+  site:
+    en: "The metal site chooses up each time. After an error it chooses up again, so two letters r stand side by side."
+    vi: "Tâm kim loại lần nào cũng chọn phía trên. Sau một lỗi nó lại chọn phía trên, nên hai chữ r đứng cạnh nhau."
+  end:
+    en: "Each unit follows the one before it. After an error the chain goes on on the new side, so one letter r stands alone."
+    vi: "Mỗi mắt xích theo mắt xích trước nó. Sau một lỗi mạch đi tiếp ở phía mới, nên một chữ r đứng một mình."
+checks:
+  - in: {rule: 1, step: 0}
+    out: {same: 0, other: 0, say: start}
+  - in: {rule: 1, step: 8}
+    out: {same: 3, other: 5, say: coin}
+  - in: {rule: 1, step: 20}
+    out: {same: 9, other: 11, say: coin}
+  - in: {rule: 2, step: 4}
+    out: {same: 3, other: 1, say: site}
+  - in: {rule: 2, step: 20}
+    out: {same: 16, other: 4, say: site}
+  - in: {rule: 3, step: 12}
+    out: {same: 10, other: 2, say: end}
+  - in: {rule: 3, step: 20}
+    out: {same: 18, other: 2, say: end}

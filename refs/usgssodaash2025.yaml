@@ -1,0 +1,12 @@
+key: usgssodaash2025
+type: report
+authors: [JohnRyan MacGregor]
+title: "Mineral Commodity Summaries 2025: Soda Ash"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-soda-ash.pdf
+accessed: 2026-12-24
+open: true
+note: "Average unit value of natural soda ash in the United States in 2024, an estimate, in dollars per metric ton."
+uses:
+  T1/12: "One mark on the ruler of prices, an estimate for 2024."

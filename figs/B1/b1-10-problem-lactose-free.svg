@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-10-problem-lactose-free from figs/B1/b1-10-problem-lactose-free.py, function f; fig:swe-lactose-free -->
-<metadata id="m3-figure">{"name": "b1-10-problem-lactose-free", "source": "figs/B1/b1-10-problem-lactose-free.py", "function": "f", "labels": ["fig:swe-lactose-free"], "sha256": "3eadb8bdc0162f8d1f6126e4e1ba2571fda8e5a7e40ff0350940e92a715f6528", "kind": "graph", "alt": "A graph against the time from 0 to 12 hours with an invented half-life of 2 hours. The upright scale counts molecules as a share of the lactose at the start. The blue curve of lactose falls from 1 to one half after 2 hours, one quarter after 4 and one eighth after 6. The curves of glucose and of galactose lie on each other. They rise from 0 and cross the lactose at 2 hours and one half. They come near 1."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-problem-lactose-free", "source": "figs/B1/b1-10-problem-lactose-free.py", "function": "f", "labels": ["fig:swe-lactose-free"], "sha256": "f296f2f7d8d426946f56ca01f3ba19c8680eac52ebe31d98968863582e695cdc", "kind": "graph", "alt": "A graph against the time from 0 to 12 hours with an invented half-life of 2 hours. The upright scale counts molecules as a share of the lactose at the start. The blue curve of lactose falls from 1 to one half after 2 hours, one quarter after 4 and one eighth after 6. The curves of glucose and of galactose lie on each other. They rise from 0 and cross the lactose at 2 hours and one half. They come near 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

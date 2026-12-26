@@ -1,0 +1,20 @@
+key: feldman2015
+type: article
+authors:
+  - "D. R. Feldman"
+  - "W. D. Collins"
+  - "P. J. Gero"
+  - "M. S. Torn"
+  - "E. J. Mlawer"
+  - "T. R. Shippert"
+title: "Observational determination of surface radiative forcing by CO2 from 2000 to 2010"
+journal: "Nature"
+volume: "519"
+number: "7543"
+year: 2015
+pages: "339-343"
+doi: "10.1038/nature14240"
+open: true
+note: "Read in the open copy of the authors at the OSTI of the US Department of Energy."
+uses:
+  E2/06: "The infrared light of CO2 that comes down, measured at two stations over eleven years."

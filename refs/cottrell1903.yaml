@@ -1,0 +1,13 @@
+key: cottrell1903
+type: article
+authors: [F. G. Cottrell]
+title: "Der Reststrom bei galvanischer Polarisation, betrachtet als ein Diffusionsproblem"
+journal: Zeitschrift für Physikalische Chemie
+volume: 42U
+year: 1903
+pages: "385-431"
+doi: 10.1515/zpch-1903-4229
+open: false
+note: Only the title and the place were read, at Crossref. The English title in the notes is our translation.
+uses:
+  P7/09: "The date and the title of the first paper, in the notes."

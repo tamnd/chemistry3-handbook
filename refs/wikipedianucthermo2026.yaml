@@ -1,0 +1,11 @@
+key: wikipedianucthermo2026
+type: web
+title: "Nucleic acid thermodynamics"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Nucleic_acid_thermodynamics"
+accessed: 2026-12-24
+open: true
+note: "Read for the table of the nearest neighbours, for the sum and the measurement of CGTTGA, and for the table of the melting of ten steps."
+uses:
+  B1/12: "The numbers in data/B1/dna-neighbours."

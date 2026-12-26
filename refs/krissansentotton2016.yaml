@@ -1,0 +1,18 @@
+key: krissansentotton2016
+type: article
+authors:
+  - "Joshua Krissansen-Totton"
+  - "David S. Bergsman"
+  - "David C. Catling"
+title: "On Detecting Biospheres from Chemical Thermodynamic Disequilibrium in Planetary Atmospheres"
+journal: "Astrobiology"
+volume: "16"
+number: "1"
+year: 2016
+pages: "39-67"
+doi: "10.1089/ast.2015.1327"
+url: https://arxiv.org/abs/1503.08249
+open: true
+note: "Read in parts in the free version of the authors on arXiv: the abstract, the results for the earth and for Mars, and the discussion."
+uses:
+  E2/03: "Methane is gone from the air at equilibrium, oxygen joins nitrogen and the sea, Mars has oxygen and carbon monoxide from light, and the limits of such a sign of life."

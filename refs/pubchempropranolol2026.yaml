@@ -1,0 +1,11 @@
+key: pubchempropranolol2026
+type: web
+title: "PubChem, compound 4946, propranolol"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/4946
+accessed: 2026-12-24
+open: true
+note: "The dissociation constants of the partner, 9.42 and 9.5."
+uses:
+  O2/12: "The number of the partner, 9.5."

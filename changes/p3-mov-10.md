@@ -1,1 +1,0 @@
-- Added: Three figures of P3, Chapter 10, move on the website: the two reference lines of an activity, the pressure of a real mixture against Raoult's law, and the activity read from the vapour.

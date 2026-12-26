@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.27pt" viewBox="0 0 378.1 234.27">
 <!-- figure a2-07-opening-two-houses from figs/A2/a2-07-opening-two-houses.py, function opening; fig:shi-opening -->
-<metadata id="m3-figure">{"name": "a2-07-opening-two-houses", "source": "figs/A2/a2-07-opening-two-houses.py", "function": "opening", "labels": ["fig:shi-opening"], "sha256": "b1ce3deacd156d58d420cf392dc8182681ce55a3dc0cd318bb49455aed31f0eb", "kind": "spectrum", "alt": "Two proton spectra of vanillin above each other, from 10.5 to 3 ppm. Above, in DMSO, signals stand at 9.77, 7.42 with 7.39, 6.96 and 3.84, and a pale label OH stands at 10.26. Below, in heavy water, they stand at 9.46, 7.41, 7.30, 6.81 and 3.83."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-opening-two-houses", "source": "figs/A2/a2-07-opening-two-houses.py", "function": "opening", "labels": ["fig:shi-opening"], "sha256": "4c4dc3fdeb9b8c402621903253619f381a8dbe9deb30664f4210bc96b4baa908", "kind": "spectrum", "alt": "Two proton spectra of vanillin above each other, from 10.5 to 3 ppm. Above, in DMSO, signals stand at 9.77, 7.42 with 7.39, 6.96 and 3.84, and a pale label OH stands at 10.26. Below, in heavy water, they stand at 9.46, 7.41, 7.30, 6.81 and 3.83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

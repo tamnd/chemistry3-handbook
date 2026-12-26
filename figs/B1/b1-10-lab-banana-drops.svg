@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure b1-10-lab-banana-drops from figs/B1/b1-10-lab-banana-drops.py, function f; fig:swe-banana -->
-<metadata id="m3-figure">{"name": "b1-10-lab-banana-drops", "source": "figs/B1/b1-10-lab-banana-drops.py", "function": "f", "labels": ["fig:swe-banana"], "sha256": "33a668e79a0d5ace8568b95a3ac2c287fd5fe28401ce992faf41ee17ce1f0ec6", "kind": "drawing", "alt": "Three round slices of banana, each with a drop of iodine. The green one is dark blue nearly everywhere. The yellow one has blue patches near the edge and brown in the middle. The spotted one has only the brown of the drop. Below are bars of grams in 100 grams of fruit. Green: starch from 12 to 35. Spotted: starch from below 1 to 15, and sugar up to 20. For the yellow one the words in between."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-lab-banana-drops", "source": "figs/B1/b1-10-lab-banana-drops.py", "function": "f", "labels": ["fig:swe-banana"], "sha256": "4d16108b22c60ad3870156049841db806f2d35273424e7b5c7db3c9d917fe5b4", "kind": "drawing", "alt": "Three round slices of banana, each with a drop of iodine. The green one is dark blue nearly everywhere. The yellow one has blue patches near the edge and brown in the middle. The spotted one has only the brown of the drop. Below are bars of grams in 100 grams of fruit. Green: starch from 12 to 35. Spotted: starch from below 1 to 15, and sugar up to 20. For the yellow one the words in between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

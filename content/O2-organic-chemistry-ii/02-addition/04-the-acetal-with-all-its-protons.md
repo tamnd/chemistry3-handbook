@@ -68,7 +68,7 @@ You know from P2, Chapter 7, that a balance answers when one takes something awa
 **More alcohol, or less water.** *Take $K = 1.1$ and count each amount as a share of all molecules in the liquid. One molecule of ethanal starts with two of ethanol. Then it starts with ten. In a third case it starts with two, and nine of ten water molecules are caught. Which share of the ethanal becomes acetal in each case? This is a sum on paper.*
 
 *Solution.* Let $x$ be the share that has changed, and $b$ the ethanol molecules at the start for each ethanal molecule. Then $1 - x$ of ethanal, $b - 2x$ of ethanol, $x$ of acetal and $x$ of water are there, together $1 + b - x$. The law of mass action says
-$$ \frac{x \cdot x\,(1 + b - x)}{(1 - x)(b - 2x)^2} = 1.1. $$ {#eq:add-mass-action}
+$$ \frac{x \cdot x\,(1 + b - x)}{(1 - x)(b - 2x)^2} = \qty{1.1}{}. $$ {#eq:add-mass-action}
 
 For $b = 2$ try $x = 0.49$: the left side is $0.49^2 \times 2.51/(0.51 \times 1.02^2) = 1.14$. That is close, and $x = 0.487$ fits. For $b = 10$ the value is $x = 0.892$. For the third case, only $0.1\,x$ of the water is left. The formula changes in two places, and $x = 0.731$ fits.
 

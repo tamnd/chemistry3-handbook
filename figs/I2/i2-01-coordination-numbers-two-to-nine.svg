@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-01-coordination-numbers-two-to-nine from figs/I2/i2-01-coordination-numbers-two-to-nine.py, function coordination_numbers; fig:wer-two-to-nine -->
-<metadata id="m3-figure">{"name": "i2-01-coordination-numbers-two-to-nine", "source": "figs/I2/i2-01-coordination-numbers-two-to-nine.py", "function": "coordination_numbers", "labels": ["fig:wer-two-to-nine"], "sha256": "b637a2ebe6407e97869ed4eb56f470abaa1d52c3d5fc06f17d66d10bc4b1e824", "kind": "structure", "alt": "Eight boxes for the coordination numbers 2 to 9. Each has a metal with that many small discs on a ring, only to count: copper with two chlorine, platinum with four, copper with five, cobalt with six nitrogen, tantalum with seven and with eight fluorine, rhenium with nine hydrogen. The box of the number 3 is empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-coordination-numbers-two-to-nine", "source": "figs/I2/i2-01-coordination-numbers-two-to-nine.py", "function": "coordination_numbers", "labels": ["fig:wer-two-to-nine"], "sha256": "ca91691cca470815a075299da5aaae57e022501e135747c145ed7cc58f097e04", "kind": "structure", "alt": "Eight boxes for the coordination numbers 2 to 9. Each has a metal with that many small discs on a ring, only to count: copper with two chlorine, platinum with four, copper with five, cobalt with six nitrogen, tantalum with seven and with eight fluorine, rhenium with nine hydrogen. The box of the number 3 is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

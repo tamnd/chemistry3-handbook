@@ -1,0 +1,13 @@
+key: candanedo2016
+type: dataset
+authors: [Luis Candanedo]
+title: "Occupancy Detection"
+publisher: UCI Machine Learning Repository
+year: 2016
+doi: 10.24432/C5X01N
+url: https://archive.ics.uci.edu/dataset/357/occupancy+detection
+accessed: 2026-12-24
+open: true
+note: "The page and the files were read, CC BY 4.0. The paper that the page names (Candanedo and Feldheim, Energy and Buildings 112, 2016) was not read."
+uses:
+  T1/10: "The carbon dioxide in an office on five evenings, for the data lab."

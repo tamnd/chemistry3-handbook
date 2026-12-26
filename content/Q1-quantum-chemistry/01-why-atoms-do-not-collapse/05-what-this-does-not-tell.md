@@ -30,7 +30,7 @@ Physicists call such a sum an *estimate*. You keep the powers and the constants,
 ## The hole in the argument {#sec:col-hole}
 
 There is a deeper gap, and few books mention it. We said: a small room is dear, so the electron cannot be near the nucleus. But an electron need not be in *one* room. Let 99 percent of its wave stay in a comfortable cloud. Put the last percent into a tiny room of 0.01 pm. The pull there is enormous, and one percent of it is still
-$$ 0.01 \times \frac{\qty{1440}{eV.pm}}{\qty{0.01}{pm}} = \qty{1440}{eV}. $$
+$$ \qty{0.01}{} \times \frac{\qty{1440}{eV.pm}}{\qty{0.01}{pm}} = \qty{1440}{eV}. $$
 What does this cost? Heisenberg's rule speaks about the *spread* of the electron. With 99 percent in the large cloud the spread is as large as before, so the rule asks for hardly anything more. It would allow this atom to go down to −1440 eV, and further with a still smaller room. So the rule of Heisenberg by itself does *not* prove that atoms last. Many books say that it does.
 
 ::: figure fig:col-what-is-r {fig=q1-01-what-is-r width=1}
@@ -38,7 +38,7 @@ A circle, a ball and a cloud. For which of them can you say what $r$ is? The las
 :::
 
 The true price is another one. Each part of a wave pays for its own room, and one percent in a room of 0.01 pm pays about
-$$ 0.01 \times \frac{\qty{38100}{eV.pm^2}}{(\qty{0.01}{pm})^2} = \qty{3.8e6}{eV}. $$
+$$ \qty{0.01}{} \times \frac{\qty{38100}{eV.pm^2}}{(\qty{0.01}{pm})^2} = \qty{3.8e6}{eV}. $$
 This is two and a half thousand times more than it gains. One can prove that the price is at least $\tfrac14 A/r^2$ for each part of the wave, whatever its form. The notes have the proof, and it takes five lines. Then the energy cannot go below the first line of the table, −54.4 eV. That is not the energy of hydrogen, but it is a *floor*, and a floor is all that the question of this chapter needs. An atom cannot collapse.
 
 ::: law law:col-floor (A floor for one electron) {lean="none: proved in the notes for waves that depend only on the distance; a formal proof needs integrals over all functions"}

@@ -1,0 +1,50 @@
+# O3, chapter 5. The part of the speed that chloride leaves, 1 / (1 + [Cl-] / half), in 80 % ethanol at 20 degrees Celsius. The half
+# points are k2 / k-1 from figs/O3/_o3_numbers.py (Mayr's database); for the last cation k-1 is a limit of 1e10 L/(mol s). The list of
+# the four cations is fixed. The still picture is figs/O3/o3-05-brake-by-chloride.py.
+inputs:
+  - key: cation
+    label: {en: "The cation: 1 two dihydrobenzofuran rings, 2 two <i>p</i>-methoxy groups, 3 two <i>p</i>-methyl groups, 4 no group", vi: "Cation: 1 hai vòng dihydrobenzofuran, 2 hai nhóm <i>p</i>-methoxy, 3 hai nhóm <i>p</i>-methyl, 4 không có nhóm thế"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: cl
+    label: {en: "Chloride in the flask", vi: "Nồng độ chloride trong bình"}
+    unit: "mol/L"
+    min: 0
+    max: 0.1
+    step: 0.002
+    start: 0.02
+readout:
+  - key: left
+    label: {en: "Speed that is left", vi: "Phần tốc độ còn lại"}
+    unit: "%"
+    digits: 0
+  - key: half
+    label: {en: "Chloride that halves the speed", vi: "Nồng độ chloride làm tốc độ giảm một nửa"}
+    unit: "mol/L"
+    digits: 4
+say:
+  none:
+    en: "No chloride yet, and no brake. Each cation goes on to the product."
+    vi: "Chưa có chloride nên chưa có phanh. Mỗi cation đều đi tiếp thành sản phẩm."
+  strong:
+    en: "This cation lives long enough to meet a chloride. Most of the cations go home, and the reaction is slow."
+    vi: "Cation này sống đủ lâu để gặp chloride. Phần lớn cation quay về chất đầu, và phản ứng chậm."
+  part:
+    en: "Some of the cations go home. The brake is there, and most of the cations still reach the product."
+    vi: "Một phần cation quay về chất đầu. Phanh đã có tác dụng, nhưng phần lớn cation vẫn thành sản phẩm."
+  weak:
+    en: "You would hardly see a brake. This says nothing about a cation being there or not: it may be gone before a chloride comes."
+    vi: "Hầu như không thấy phanh. Điều này không cho biết có cation hay không: có thể nó đã mất trước khi chloride kịp đến."
+checks:
+  - in: {cation: 2, cl: 0}
+    out: {left: 100, half: 0.00755092227665, say: none}
+  - in: {cation: 2, cl: 0.02}
+    out: {left: 27.40714884543, half: 0.00755092227665, say: strong}
+  - in: {cation: 1, cl: 0.05}
+    out: {left: 6.45714607815, half: 0.00345143739336, say: strong}
+  - in: {cation: 3, cl: 0.05}
+    out: {left: 54.96465405289, half: 0.0610239056645, say: part}
+  - in: {cation: 4, cl: 0.1}
+    out: {left: 95.50701200575, half: 2.12569034522, say: weak}

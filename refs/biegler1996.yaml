@@ -1,0 +1,12 @@
+key: biegler1996
+type: chapter
+authors: [Lorenz T. Biegler, J. D. Seader, Warren D. Seider]
+title: "Process Simulation, in Computers in Chemical Engineering Education"
+publisher: CACHE Corporation
+year: 1996
+url: https://cache.org/sites/default/files/Mono_File_no._5.pdf
+accessed: 2026-12-24
+open: true
+note: "The chapter begins on page 161. The file that we read shows no year. It cites papers of 1996 and one that was due in 1997, so 1996 is our reading. The three authors took part in the story that they tell."
+uses:
+  T1/11: "How flow sheets were calculated before computers, the first programs of the 1950s and 1960s, the guess for one stream in each loop, and the two methods to go round."

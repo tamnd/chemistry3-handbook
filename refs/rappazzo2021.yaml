@@ -1,0 +1,13 @@
+key: rappazzo2021
+type: article
+authors: ["Kristen M. Rappazzo", "Lisa K. Baxter", "Jason D. Sacks", "Breanna L. Alman", "Geoffrey Colin L. Peterson", "Bryan Hubbell", "Lucas Neas"]
+title: "Exploration of PM mass, source, and component-related factors that might explain heterogeneity in daily PM2.5-mortality associations across the United States"
+journal: "Atmospheric Environment"
+volume: 262
+year: 2021
+pages: "118650"
+doi: 10.1016/j.atmosenv.2021.118650
+open: true
+note: "Read at PubMed Central, PMC9106319. It quotes the judgement of the U.S. EPA of 2019 that no source or component stands out against the mass."
+uses:
+  E2/05: "The judgement of the EPA of 2019 on the parts of the dust."

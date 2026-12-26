@@ -1,0 +1,12 @@
+key: davy1812
+type: book
+title: "Elements of Chemical Philosophy, Part I, Volume 1"
+authors: [Humphry Davy]
+publisher: "J. Johnson and Co., London"
+year: 1812
+url: https://archive.org/details/b33286401_0001
+accessed: 2026-12-24
+open: true
+note: "We read page 115 on a picture of the page."
+uses:
+  F6/06: "What Davy takes for the numbers of water, in a problem."

@@ -1,0 +1,50 @@
+# P6, chapter 9. A sheet of flat ice with 16 molecules, its edges joined. In each of four rings all arrows run the same way round, so the
+# whole ring can turn. The still picture, figs/P6/p6-09-turn-a-ring-of-arrows.py, is ring 2 at its start and at its end.
+inputs:
+  - key: ring
+    label: {en: "Ring", vi: "Vòng"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: step
+    label: {en: "Arrows turned", vi: "Số mũi tên đã đảo"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: length
+    label: {en: "Arrows in the ring", vi: "Số mũi tên trong vòng"}
+    unit: ""
+    digits: 0
+  - key: turned
+    label: {en: "Arrows turned so far", vi: "Số mũi tên đã đảo đến giờ"}
+    unit: ""
+    digits: 0
+  - key: wrong
+    label: {en: "Points that break a rule", vi: "Số điểm phá quy tắc"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The ring is brown, and its arrows all run the same way round. At each point two arrows go out."
+    vi: "Vòng có màu nâu, các mũi tên của nó đều chạy cùng một chiều. Ở mỗi điểm có hai mũi tên đi ra."
+  way:
+    en: "On the way two points are wrong. The number in red says how many arrows go out there: three at one, one at the other."
+    vi: "Giữa chừng có hai điểm sai. Số màu đỏ cho biết ở đó có mấy mũi tên đi ra: một điểm có ba, điểm kia có một."
+  done:
+    en: "The ring is closed, and both rules hold again. This is another way of the same sheet."
+    vi: "Vòng đã khép kín, cả hai quy tắc lại đúng. Đây là một cách khác của cùng tấm ấy."
+# A Python program turned each ring arrow by arrow and counted the wrong points: 0 at the start and at the end, 2 at each step between.
+checks:
+  - in: {ring: 2, step: 0}
+    out: {length: 6, turned: 0, wrong: 0, say: start}
+  - in: {ring: 2, step: 3}
+    out: {length: 6, turned: 3, wrong: 2, say: way}
+  - in: {ring: 1, step: 10}
+    out: {length: 4, turned: 4, wrong: 0, say: done}
+  - in: {ring: 3, step: 7}
+    out: {length: 8, turned: 7, wrong: 2, say: way}
+  - in: {ring: 4, step: 10}
+    out: {length: 10, turned: 10, wrong: 0, say: done}

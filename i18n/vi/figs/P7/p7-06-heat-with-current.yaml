@@ -1,0 +1,6 @@
+"current, A": "dòng điện, A"
+"heat given to the room, W": "nhiệt cho căn phòng, W"
+"price of haste": "giá của sự vội vàng"
+"entropy of the reaction": "entropy của phản ứng"
+"both together": "cả hai gộp lại"
+"Heat in watts against the current from 0 to 12 amperes. The price of haste rises as a square to 1.44. The entropy part is a straight line that falls to -0.74. Their sum is a little below zero up to 6.2 amperes, and it reaches 0.70 at 12 amperes.": "Nhiệt tính bằng oát theo dòng điện từ 0 đến 12 ampe. Cái giá của sự vội vàng tăng theo bình phương đến 1,44. Phần entropy là một đường thẳng đi xuống −0,74. Tổng của chúng hơi thấp hơn 0 cho đến 6,2 ampe, và lên đến 0,70 ở 12 ampe."

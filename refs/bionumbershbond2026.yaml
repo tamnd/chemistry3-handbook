@@ -1,0 +1,11 @@
+key: bionumbershbond2026
+type: web
+title: "Cell Biology by the Numbers: What is the energy of a hydrogen bond?"
+publisher: BioNumbers
+year: 2026
+url: "https://book.bionumbers.org/what-is-the-energy-of-a-hydrogen-bond/"
+accessed: 2026-12-24
+open: true
+note: "The page gives 6 to 30 kJ/mol as a range for the hydrogen bond, with entries of the database."
+uses:
+  B1/02: "The range of the energy of a hydrogen bond, and a page for further reading."

@@ -28,7 +28,7 @@ chbFigure("move-the-bells", (function () {
       out.push('<path fill="' + BOTH + '" fill-opacity="0.3" stroke-width="2" ' + ink("stroke", BOTH) + ' d="' + curve(m.high, m.sum, m.place, t) + "L" + W + " " + BASE + "L0 " + BASE + 'Z"/>');
       out.push('<path fill="none" stroke-width="2.2" ' + ink("stroke", ONE) + ' d="' + curve(1, v.left, 0, t) + '"/>');
       out.push('<path fill="none" stroke-width="2.2" ' + ink("stroke", TWO) + ' d="' + curve(1, v.right, v.apart, t) + '"/>');
-      out.push(line("ax", 0, BASE, W, BASE));
+      out.push(line("axis", 0, BASE, W, BASE));
       out.push(line("", a, BASE, a, BASE - HIGH, ' stroke-width="1" stroke-dasharray="3 4" ' + ink("stroke", ONE)), line("", b, BASE, b, BASE - HIGH, ' stroke-width="1" stroke-dasharray="3 4" ' + ink("stroke", TWO)));
       out.push(line("", q, BASE, q, BASE - HIGH * m.high, ' stroke-width="1.6" ' + ink("stroke", BOTH)));
       out.push(text("lab", a - (close ? 12 : 0), 24, "A", "middle", " " + ink("fill", ONE)), text("lab", b + (close ? 12 : 0), 24, "B", "middle", " " + ink("fill", TWO)));

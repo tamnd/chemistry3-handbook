@@ -1,0 +1,67 @@
+# F6, chapter 11. A nucleus as a drop: the charge 92 is kept when it parts. The push between the parts grows with the product of the charges.
+# The still picture is figs/F6/f6-11-drop-that-splits.py.
+inputs:
+  - key: stage
+    label: {en: "The drop: 0 whole, 1 swings, 2 has a waist, 3 parts", vi: "Giọt: 0 nguyên vẹn, 1 dao động, 2 thắt lại, 3 tách đôi"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: part
+    label: {en: "Charge of one part", vi: "Điện tích của một phần"}
+    min: 30
+    max: 62
+    step: 1
+    start: 56
+readout:
+  - key: other
+    label: {en: "Charge of the other part", vi: "Điện tích của phần kia"}
+    digits: 0
+  - key: sum
+    label: {en: "Sum of the two", vi: "Tổng của hai phần"}
+    digits: 0
+  - key: push
+    label: {en: "Product of the two charges", vi: "Tích của hai điện tích"}
+    digits: 0
+say:
+  whole:
+    en: "A neutron comes. It has no charge, so the nucleus does not push it away, and 92 stays 92."
+    vi: "Một nơtron bay tới. Nó không có điện tích nên hạt nhân không đẩy nó, và 92 vẫn là 92."
+  swing:
+    en: "The drop swings and gets long."
+    vi: "Giọt dao động và dài ra."
+  waist:
+    en: "The drop has a waist. The two ends push each other, for both have a positive charge."
+    vi: "Giọt thắt lại ở giữa. Hai đầu đẩy nhau vì cả hai đều mang điện dương."
+  barium:
+    en: "Barium and krypton. Barium is what the chemists had in the glass and did not want to believe."
+    vi: "Bari và krypton. Bari chính là thứ các nhà hóa học có trong cốc mà không dám tin."
+  equal:
+    en: "Two equal parts, palladium twice. Here the product of the charges is largest."
+    vi: "Hai phần bằng nhau, hai lần palladium. Ở đây tích của hai điện tích là lớn nhất."
+  nobody:
+    en: "One part lands on place 43 or 61. In the roll call of 1914 nobody answered there."
+    vi: "Một phần rơi vào ô 43 hoặc 61. Trong lần điểm danh năm 1914, ở đó không ai trả lời."
+  other:
+    en: "The sum is right. A sum alone cannot say which pair comes. That needs a chemist and a glass."
+    vi: "Tổng thì đúng. Nhưng chỉ phép cộng không nói được cặp nào sinh ra. Việc đó cần một nhà hóa học và một chiếc cốc."
+# Counted in Python with whole numbers.
+checks:
+  - in: {part: 56, stage: 0}
+    out: {other: 36, sum: 92, push: 2016, say: whole}
+  - in: {part: 40, stage: 1}
+    out: {other: 52, sum: 92, push: 2080, say: swing}
+  - in: {part: 62, stage: 2}
+    out: {other: 30, sum: 92, push: 1860, say: waist}
+  - in: {part: 56, stage: 3}
+    out: {other: 36, sum: 92, push: 2016, say: barium}
+  - in: {part: 36, stage: 3}
+    out: {other: 56, sum: 92, push: 2016, say: barium}
+  - in: {part: 46, stage: 3}
+    out: {other: 46, sum: 92, push: 2116, say: equal}
+  - in: {part: 43, stage: 3}
+    out: {other: 49, sum: 92, push: 2107, say: nobody}
+  - in: {part: 31, stage: 3}
+    out: {other: 61, sum: 92, push: 1891, say: nobody}
+  - in: {part: 30, stage: 3}
+    out: {other: 62, sum: 92, push: 1860, say: other}

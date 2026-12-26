@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b1-06-problem-high-mountain from figs/B1/b1-06-problem-high-mountain.py, function f; fig:hbn-mountain -->
-<metadata id="m3-figure">{"name": "b1-06-problem-high-mountain", "source": "figs/B1/b1-06-problem-high-mountain.py", "function": "f", "labels": ["fig:hbn-mountain"], "sha256": "c9111582f3439cafd55e07216fed7f2f4fd95530a2fb0ebc8e24f74360848079", "kind": "graph", "alt": "The outline of a mountain with three marked heights. Beside each height a bar for the pressure of oxygen in the lung: 13.3 kilopascals at the sea, 6.65 at 5000 metres and 4.43 at 8848 metres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-problem-high-mountain", "source": "figs/B1/b1-06-problem-high-mountain.py", "function": "f", "labels": ["fig:hbn-mountain"], "sha256": "dd3666b5d35995f393c81d9c405e8c4b4b8c8c85b171150dabbcd8c042e58e5b", "kind": "graph", "alt": "The outline of a mountain with three marked heights. Beside each height a bar for the pressure of oxygen in the lung: 13.3 kilopascals at the sea, 6.65 at 5000 metres and 4.43 at 8848 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

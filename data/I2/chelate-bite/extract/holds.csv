@@ -1,0 +1,11 @@
+record,what,metal,atom,element,molecule,heavy_atoms_in_it,pm
+4509867,calcium etidronate,Ca,O2,O,A,11,234.9
+4509867,calcium etidronate,Ca,O3,O,B,11,235.2
+4509867,calcium etidronate,Ca,O6,O,B,11,235.2
+4509867,calcium etidronate,Ca,O5,O,A,11,247.6
+4509867,calcium etidronate,Ca,O2,O,C,11,249.2
+4509867,calcium etidronate,Ca,O7,O,A,11,256.7
+4509867,calcium etidronate,Ca,OW1,O,D,1,264.3
+2203000,"silver with butane-1,4-diamine",Ag,N2,N,A,6,213.4
+2203000,"silver with butane-1,4-diamine",Ag,N1,N,B,6,213.8
+2100664,"ethane-1,2-diamine alone",none,N1,N,A,4,384.5

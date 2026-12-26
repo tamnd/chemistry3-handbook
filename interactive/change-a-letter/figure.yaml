@@ -20,7 +20,7 @@ say:
     vi: "Đây là tệp đúng như đã đo. Cả 64 kí tự đều giống."
   changed:
     en: "The file is another one. The signs with a box are the same by chance, about one in 16."
-    vi: "Tệp đã khác. Những kí tự có khung chỉ giống nhau do tình cờ, khoảng 1 trên 16."
+    vi: "Tệp đã khác. Những kí tự có khung chỉ giống nhau do may rủi, khoảng 1 trên 16."
 # Computed once more with the hashlib of Python over the whole file of 6496 characters. The checksums begin with
 # 2387: 681c1c51, 2388: 16d54e10, 2386: 576c0b85, 2300: 2f686ca2, 2499: 6def70c4, 2450: 833281ce.
 checks:

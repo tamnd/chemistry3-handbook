@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure s1-03-problem-boot-and-sock from figs/S1/s1-03-problem-boot-and-sock.py, function boot_and_sock; fig:fee-problem-boot-and-sock -->
-<metadata id="m3-figure">{"name": "s1-03-problem-boot-and-sock", "source": "figs/S1/s1-03-problem-boot-and-sock.py", "function": "boot_and_sock", "labels": ["fig:fee-problem-boot-and-sock"], "sha256": "55a222792bc486d728eb90d4bfbd097a7c5aaa7dcf210ca20585617bd9dc6e56", "kind": "drawing", "alt": "Two cards. On one is a green boot of rubber, and on the other a violet sock."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-problem-boot-and-sock", "source": "figs/S1/s1-03-problem-boot-and-sock.py", "function": "boot_and_sock", "labels": ["fig:fee-problem-boot-and-sock"], "sha256": "eaeb65b56d772bacbf7810e6364d207b92ec29cbcf6fb15c0a548752b16fc238", "kind": "drawing", "alt": "Two cards. On one is a green boot of rubber, and on the other a violet sock."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 44 2.04 L 191 2.04 L 191 98.7 L 44 98.7 Z M 44 2.04 "/>

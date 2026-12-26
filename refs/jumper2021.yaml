@@ -1,0 +1,16 @@
+key: jumper2021
+type: article
+authors: [John Jumper, Richard Evans, Alexander Pritzel, Tim Green, others]
+title: "Highly accurate protein structure prediction with AlphaFold"
+journal: "Nature"
+volume: "596"
+number: "7873"
+year: 2021
+pages: "583-589"
+doi: "10.1038/s41586-021-03819-2"
+url: https://doi.org/10.1038/s41586-021-03819-2
+accessed: 2026-12-24
+open: true
+note: "Open paper (CC BY 4.0)."
+uses:
+  B1/05: "The number of measured structures and of known sequences, and how the program works in outline."

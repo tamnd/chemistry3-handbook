@@ -1,13 +1,13 @@
 # A1, chapter 13. One of the four sources gets better, and the total follows. The still picture is figs/A1/a1-13-price-and-gain.py. The four numbers are invented.
 inputs:
   - key: step
-    label: {en: "Source: 1 iodine, 2 end point, 3 glass, 4 repeats", vi: "Nguồn: 1 iodine, 2 điểm cuối, 3 thuỷ tinh, 4 lặp lại"}
+    label: {en: "Source: 1 iodine, 2 end point, 3 glass, 4 repeats", vi: "Nguồn: 1 iodine, 2 điểm cuối, 3 dụng cụ thuỷ tinh, 4 lặp lại"}
     min: 1
     max: 4
     step: 1
     start: 3
   - key: times
-    label: {en: "How many times better", vi: "Tốt hơn bao nhiêu lần"}
+    label: {en: "How many times better", vi: "Tốt lên bao nhiêu lần"}
     min: 1
     max: 10
     step: 0.2
@@ -28,7 +28,7 @@ readout:
 say:
   today:
     en: "This is today. Choose a source and make it better."
-    vi: "Đây là hiện trạng. Hãy chọn một nguồn và làm cho nó tốt hơn."
+    vi: "Đây là hôm nay. Hãy chọn một nguồn và làm cho nó tốt hơn."
   nothing:
     en: "Nobody will notice this gain. The source is too small a part of the area."
     vi: "Sẽ không ai nhận ra phần lợi này. Nguồn này chỉ chiếm một phần quá nhỏ của diện tích."
@@ -40,7 +40,7 @@ say:
     vi: "Cách này có ích. Nhưng một nguồn khác là lớn nhất, và khoản tiền tiếp theo nên dành cho nó."
   floor:
     en: "The curve is flat here: the other three sources make the floor. Stop, and look for another source."
-    vi: "Ở đây đường cong đã phẳng: ba nguồn kia tạo thành mức sàn. Hãy dừng lại và tìm nguồn khác."
+    vi: "Ở đây đường cong nằm ngang: ba nguồn kia làm thành mức sàn. Hãy dừng lại và tìm một nguồn khác."
 # From a second program (Python): the roots of the sums of the squares, with all digits.
 checks:
   - in: {step: 2, times: 1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure s14-07-crystal-of-1928 from figs/S14/s14-07-crystal-of-1928.py, function crystal; fig:rng-crystal-of-1928 -->
-<metadata id="m3-figure">{"name": "s14-07-crystal-of-1928", "source": "figs/S14/s14-07-crystal-of-1928.py", "function": "crystal", "labels": ["fig:rng-crystal-of-1928"], "sha256": "68a2a98d8493d61305cbee67c382aff9e9671ce3fbf14c94f56c6889f4b46ddc", "kind": "molecule-3d", "sidecar": "4318ff14e1db60b1f74dd1fbc1729d6108d2728b019877acb0db0c727f310a9e", "alt": "Left, a ring of six with a circle in it and the group CH3 at each of its six corners. Right, three such molecules without their hydrogen atoms, twelve carbon atoms each. They are flat and lie on each other like plates."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-crystal-of-1928", "source": "figs/S14/s14-07-crystal-of-1928.py", "function": "crystal", "labels": ["fig:rng-crystal-of-1928"], "sha256": "e3e54e0266214e83156e17c46d7c12fb6bc85b63f8067b4759fcc56236913809", "kind": "molecule-3d", "sidecar": "4318ff14e1db60b1f74dd1fbc1729d6108d2728b019877acb0db0c727f310a9e", "alt": "Left, a ring of six with a circle in it and the group CH3 at each of its six corners. Right, three such molecules without their hydrogen atoms, twelve carbon atoms each. They are flat and lie on each other like plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

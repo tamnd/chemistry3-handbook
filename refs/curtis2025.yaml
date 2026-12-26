@@ -1,0 +1,20 @@
+key: curtis2025
+type: article
+authors:
+  - "Jennifer A. Curtis"
+  - "Grant S. Johnson"
+  - "Josh D. Cahill"
+  - "Laurel Genzoli"
+  - "Cliff N. Dahm"
+  - "Liam N. Schenk"
+  - "John R. Oberholzer"
+title: "2022 McKinney rain-on-wildfire event, dissolved oxygen sags, and a fish kill on the Klamath River, California"
+journal: "Scientific Reports"
+volume: 15
+year: 2025
+pages: "24668"
+doi: 10.1038/s41598-025-08179-9
+open: true
+note: "CC BY 4.0. Three stations on one river after rain on a burning forest."
+uses:
+  E2/08: "A sag that was measured at three stations, after rain on a fire."

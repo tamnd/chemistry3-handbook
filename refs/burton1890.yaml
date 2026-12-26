@@ -1,0 +1,15 @@
+key: burton1890
+type: article
+authors: [William Meriam Burton, L. D. Vorce]
+title: "The Atomic Weight of Magnesium as Determined by the Composition of its Oxide"
+journal: American Chemical Journal
+volume: 12
+number: 4
+year: 1890
+pages: 219-225
+url: https://archive.org/details/per_american-chemical-journal_american-chemical-journal_1890-04_12_4
+accessed: 2026-12-23
+open: true
+note: "The table on page 224 has ten pairs of masses of magnesium and of its oxide. The metal was distilled four times in a vacuum. We read the text of the scan with a program, and no person has compared the numbers with the page yet."
+uses:
+  S15/05: "Ten pairs of masses for the data lab."

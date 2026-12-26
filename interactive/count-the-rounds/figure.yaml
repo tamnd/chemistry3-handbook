@@ -20,13 +20,13 @@ say:
     vi: "Mười hai lần. Trong một khoảng rộng, chọn mức nào cũng được."
   low:
     en: "Too near the lows. One round of the minute is missing."
-    vi: "Quá gần các đáy. Thiếu mất một vòng trong phút này."
+    vi: "Quá gần các đáy. Thiếu mất một lượt trong phút này."
   peaks:
     en: "Too near the peaks. Only the highest ones count, and the period is wrong."
     vi: "Quá gần các đỉnh. Chỉ những đỉnh cao nhất được đếm, và chu kì sai."
   none:
     en: "The curve never goes up through this level."
-    vi: "Đường ghi không lần nào đi lên qua mức này."
+    vi: "Đường cong không lần nào đi lên qua mức này."
 # The numbers come from the crossings of data/P4/bz-cell/extract/signals.csv, found in Python.
 checks:
   - in: {level: 600}

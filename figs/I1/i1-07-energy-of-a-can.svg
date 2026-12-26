@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure i1-07-energy-of-a-can from figs/I1/i1-07-a-metal-beside-gold.py, function can; fig:bor-energy-of-a-can -->
-<metadata id="m3-figure">{"name": "i1-07-energy-of-a-can", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "can", "labels": ["fig:bor-energy-of-a-can"], "sha256": "b3d4e3b86d920474a87662b0358d39ca683ee176faf903f140407849f0166888", "kind": "graph", "alt": "Three bars for one kilogram of aluminium in kilowatt hours. The least from the oxide 5.1, a common cell 14.4, and the least to melt an old can 0.39."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-energy-of-a-can", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "can", "labels": ["fig:bor-energy-of-a-can"], "sha256": "1d111109f3fb92830f9c3c7d26134c846444f6e931524cd1137dab161fd28c9b", "kind": "graph", "alt": "Three bars for one kilogram of aluminium in kilowatt hours. The least from the oxide 5.1, a common cell 14.4, and the least to melt an old can 0.39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

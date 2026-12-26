@@ -1,0 +1,11 @@
+key: wikipediadebyemodel2026
+type: web
+title: "Debye model"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Debye_model
+accessed: 2026-12-24
+open: true
+note: Peter Debye developed the model in 1912. It treats the shaking of the atoms as sound in a box, up to a highest frequency, and it gives the third power of the temperature in the cold. The year is the year of reading.
+uses:
+  P6/08: "Who counted the tones of a crystal, and when."

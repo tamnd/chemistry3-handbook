@@ -152,7 +152,7 @@ title: Answers
 *(a)* The valve keeps $h$, and that is 2777.2 kJ/kg. Dry steam of 120 °C has only 2705.9. So the steam has 71.3 kJ/kg more than it needs to be dry, and it is hotter than 120 °C.
 
 *(b)* Line round the place where the water is sprayed in, with $w$ for the water:
-$$ 400 \times 2777.2 + 83.9\,w = 2705.9\,(400 + w) , \qquad w = \frac{400 \times 71.3}{2705.9 - 83.9} = \qty{10.9}{kg} . $$
+$$ 400 \times \qty{2777.2}{} + \qty{83.9}{}\,w = \qty{2705.9}{}\,(400 + w) , \qquad w = \frac{400 \times \qty{71.3}{}}{\qty{2705.9}{} - \qty{83.9}{}} = \qty{10.9}{kg} . $$
 
 *(c)* The dryer gets $600 \times 2014.0 = 1208.4$ MJ. The pan gets $410.9 \times 2202.1 = 904.8$ MJ.
 

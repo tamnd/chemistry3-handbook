@@ -14,7 +14,7 @@ chbFigure("butane-turner", (function () {
         say: a % 360 === 0 ? "syn" : a === 60 || a === 300 ? "gauche" : a === 180 ? "anti" : a === 120 || a === 240 ? "eclipsed" : "between" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", c = [104, 112], out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
+      var vi = t.lang === "vi", c = [107, 112], out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
       function at(deg, r) { var a = deg * Math.PI / 180; return [c[0] + r * Math.sin(a), c[1] - r * Math.cos(a)]; }
       function hands(first, from, to, letter, cls, width) {
         [0, 120, 240].forEach(function (k, i) {
@@ -37,7 +37,7 @@ chbFigure("butane-turner", (function () {
       for (k = 0; k <= 360; k += 4) d += (k ? "L" : "M") + t.f2(X(k)) + " " + t.f2(Y(ends(k)));
       out += '<path class="path" d="' + d + '"/><line class="ref" x1="' + X(v.angle) + '" x2="' + X(v.angle) + '" y1="190" y2="' + t.f2(Y(m.ends)) + '"/><circle class="dot" cx="' + X(v.angle) + '" cy="' + t.f2(Y(m.ends)) + '" r="4.5"/>';
       return out + '<text class="num" x="242" y="18" text-anchor="middle">' + (vi ? "khoảng cách, Å" : "distance, Å") + '</text><text class="num" x="332" y="223" text-anchor="middle">' + (vi ? "góc xoay, °" : "turn angle, °") +
-        '</text><text class="num" x="104" y="223" text-anchor="middle">' + (vi ? "đen: carbon trước; màu: carbon sau" : "black: front carbon; colour: back carbon") + "</text>";
+        '</text><text class="num" x="107" y="223" text-anchor="middle">' + (vi ? "đen: carbon trước; màu: carbon sau" : "black: front carbon; colour: back carbon") + "</text>";
     },
   };
 })());

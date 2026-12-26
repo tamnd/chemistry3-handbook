@@ -8,3 +8,5 @@ year: 1909
 url: https://archive.org/details/b28082552
 open: true
 note: The collected papers of Fischer on the sugars, in German, in a scan at the Internet Archive. We read pages 54 and 55, from his overview of 1894, where he says how a drawing of a sugar may be turned in the plane of the paper, and pages 427 to 430.
+uses:
+  O2/13: "That Fischer worked out the shapes of the sugars."

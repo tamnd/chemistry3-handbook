@@ -1,0 +1,7 @@
+id: sulfuric-acid
+name: sulfuric acid
+vi: sulfuric acid
+formula: H2O4S
+smiles: "OS(=O)(=O)O"
+pairs: [2, 0, 2, 2, 2]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [0, 1], [0, -1], [1, 0]]}

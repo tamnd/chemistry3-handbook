@@ -1,0 +1,12 @@
+key: epamdl2016
+type: report
+title: "Definition and Procedure for the Determination of the Method Detection Limit, Revision 2"
+publisher: "U.S. Environmental Protection Agency"
+number: "EPA 821-R-16-006"
+year: 2016
+url: https://www.epa.gov/sites/default/files/2016-12/documents/mdl-procedure_rev2_12-13-2016.pdf
+accessed: 2026-12-24
+open: true
+note: "Read for the seven blanks and the seven samples with a small known amount."
+uses:
+  E2/13: "The official recipe for a detection limit."

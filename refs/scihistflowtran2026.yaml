@@ -1,0 +1,12 @@
+key: scihistflowtran2026
+type: web
+authors: [Science History Institute]
+title: "FLOWTRAN System Collection"
+publisher: Science History Institute
+year: 2026
+url: https://archives.sciencehistory.org/repositories/3/resources/52
+accessed: 2026-12-24
+open: true
+note: "The guide of an archive to the papers of the program FLOWTRAN of the company Monsanto, with a short history."
+uses:
+  T1/11: "Monsanto gave licences for its program from 1968, and more than seventy companies had taken it by the middle of the 1970s."

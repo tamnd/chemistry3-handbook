@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-06-slide-hill from figs/B1/b1-06-slide-hill.py, function f; fig:hbn-slide-hill -->
-<metadata id="m3-figure">{"name": "b1-06-slide-hill", "source": "figs/B1/b1-06-slide-hill.py", "function": "f", "labels": ["fig:hbn-slide-hill"], "sha256": "0f43d9935b6c3110742477c8c84fdaa60fa953b2881f5d8ea9f401554f57e10d", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. Four curves cross at one half and 3.55 kilopascals. With Hill number 1 the curve is bent from the start. With 2, 3 and 4 it is an S that gets steeper. Beside the graph what 100 seats give between 13.3 and 2.7 kilopascals: 36, 57, 68 and 74."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-slide-hill", "source": "figs/B1/b1-06-slide-hill.py", "function": "f", "labels": ["fig:hbn-slide-hill"], "sha256": "f322658f556cabf844e1091e881d7e15e2283b466994d01c9b8d91deba7fd1cd", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. Four curves cross at one half and 3.55 kilopascals. With Hill number 1 the curve is bent from the start. With 2, 3 and 4 it is an S that gets steeper. Beside the graph what 100 seats give between 13.3 and 2.7 kilopascals: 36, 57, 68 and 74."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

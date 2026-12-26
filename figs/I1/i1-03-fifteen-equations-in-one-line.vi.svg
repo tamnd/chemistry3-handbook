@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure i1-03-fifteen-equations-in-one-line from figs/I1/i1-03-a-line-of-numbers.py, function fifteen; fig:fro-fifteen -->
-<metadata id="m3-figure">{"name": "i1-03-fifteen-equations-in-one-line", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "fifteen", "labels": ["fig:fro-fifteen"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "909ad028b19c47dbf4e89a8b8a3bb416d6ac34bcc61e4aeff657425b2ba118aa", "alt": "A triangle of fifteen fields, one for each pair of six species of chlorine in acid. Five dark fields on the edge hold the numbers of the line: 1.226, 1.157, 1.673, 1.630 and 1.360 volts. Ten pale fields hold the computed ones, from 1.388 to 1.584."}</metadata>
+<metadata id="m3-figure">{"name": "i1-03-fifteen-equations-in-one-line", "source": "figs/I1/i1-03-a-line-of-numbers.py", "function": "fifteen", "labels": ["fig:fro-fifteen"], "sha256": "7acaeea1ba268423a113a17a1ba9a8b451cebe20fed563adc72a6f54b6a2c675", "kind": "drawing", "sidecar": "039f4565e933943b63ed63bb4be2be9dbc099980122d94c54696f1a93b17138a", "alt": "A triangle of fifteen fields, one for each pair of six species of chlorine in acid. Five dark fields on the edge hold the numbers of the line: 1.226, 1.157, 1.673, 1.630 and 1.360 volts. Ten pale fields hold the computed ones, from 1.388 to 1.584."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

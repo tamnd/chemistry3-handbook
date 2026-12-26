@@ -10,5 +10,6 @@ url: https://archive.org/details/moderntheoryofso00jonerich
 open: true
 note: "Read in English in Harry C. Jones (editor), The Modern Theory of Solution, Harper and Brothers, 1899, pages 45 to 54. A table on pages 49 to 52 has the number i from the freezing point and from the conductivity. For sodium chloride it gives 1.90 and 1.82."
 uses:
+  F6/11: "The two counts of the pieces in salt water, and the share that is active."
   P3/11: "Why a salt lowers the freezing point too much, and the two ways to count its pieces."
   P7/01: "The ratio of two molar conductivities as the part that is split."

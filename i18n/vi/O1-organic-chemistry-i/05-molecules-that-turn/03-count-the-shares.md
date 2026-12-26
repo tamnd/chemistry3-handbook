@@ -1,7 +1,7 @@
 ---
 title: Tính các phần
 source: content/O1-organic-chemistry-i/05-molecules-that-turn/03-count-the-shares.md
-source_hash: 2fd78cdb
+source_hash: c5177368
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,13 +12,17 @@ Ta trở lại với mười tấm ảnh. Bây giờ bạn đã biết các thun
 
 Bạn đã có sẵn dụng cụ. Trong @der:cha-boltzmann, cơ hội tìm thấy một phân tử ở một cách sắp xếp giảm theo năng lượng của cách ấy, theo thừa số $\mathrm{e}^{-E/(RT)}$ khi tính cho một mol. Ta gọi thừa số này là *trọng số* của hình dạng.
 
-::: derivation der:trn-share-of-a-shape (Phần của một hình dạng) {lean="none: một quy tắc cho một đám đông phân tử, rút ra từ định luật Boltzmann"}
+::: derivation der:trn-share-of-a-shape (Phần của một hình dạng)
 1. Một phân tử có vài cấu dạng bền, đánh số 1, 2, 3 và cứ thế. Hãy cho cấu dạng thấp nhất năng lượng 0, và gọi năng lượng của các cấu dạng khác, tính từ đó trở lên cho một mol, là $E_1, E_2, \ldots$.
 2. Ta coi mọi thung lũng rộng như nhau. Khi ấy mỗi cấu dạng bền được tính là một cách sắp xếp, và cơ hội tìm thấy một phân tử ở cấu dạng $i$ tỉ lệ với trọng số của nó
 <!-- chb:allow U004 the energy is given for one mole of molecules -->
 $$ w_i = \mathrm{e}^{-E_i/(RT)}. $$
 3. Mỗi phân tử nằm ở một trong các thung lũng, nên mọi cơ hội cộng lại bằng 1. Ta được điều này khi chia cho tổng các trọng số. Phần của cấu dạng $i$ là
 $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
+:::
+
+::: lean der:trn-share-of-a-shape
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:trn-share cho số cấu dạng bền bất kì. Các phần cộng lại bằng 1, và trong hai cấu dạng, cấu dạng thấp hơn luôn có phần lớn hơn. Nó cũng kiểm tra rằng tỉ số của hai phần chỉ cần đến hiệu năng lượng của chúng. Vậy bạn muốn đặt số không của năng lượng ở đâu cũng được. Có hai điều được đưa vào nguyên như thế: định luật Boltzmann, và mọi thung lũng rộng như nhau.
 :::
 
 Nếu nhiều cấu dạng bền có cùng năng lượng, mỗi cấu dạng vẫn đứng riêng trong tổng. Butane có hai dạng gauche, một dạng trái và một dạng phải, nên trọng số của gauche có mặt hai lần. Quên lần thứ hai là lỗi hay gặp nhất trong phép tính này.

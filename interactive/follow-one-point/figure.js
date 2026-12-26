@@ -45,7 +45,7 @@ chbFigure("follow-one-point", (function () {
       out.push('<path d="M' + px(0) + " " + py(25) + "V" + py(0) + "H" + px(75) + '" fill="none" stroke="currentColor" stroke-width="1.2"/>');
       [0, 20, 40, 60].forEach(function (x) { words(px(x), 222, x, "middle"); });
       [5, 10, 15, 20, 25].forEach(function (y) { words(28, py(y) + 4, y, "end"); });
-      words(px(37), 242, vi ? "chất màu lúc đầu, µmol/L" : "dye at the start, µmol/L", "middle");
+      words(px(37), 242, vi ? "phẩm màu lúc đầu, µmol/L" : "dye at the start, µmol/L", "middle");
       words(8, 16, vi ? "tốc độ trung bình" : "mean rate");
       for (s = 0; s <= 72; s += 2) path += (s ? "L" : "M") + px(s).toFixed(1) + " " + py(37.7 * s / (48.7 + s)).toFixed(1);
       out.push('<path d="' + path + '" fill="none" stroke-width="1.6" ' + ink("stroke", CURVE) + "/>");
@@ -58,7 +58,7 @@ chbFigure("follow-one-point", (function () {
       out.push('<rect x="226" y="42" width="226" height="24" rx="4" fill="' + HERE + '" fill-opacity="0.16"/>');
       code(232, 58, [r[0], r[1], m.start.toFixed(2), m.rate.toFixed(2), m.log.toFixed(3)].join(","));
       out.push('<path d="M273 70V' + 146 + '" fill="none" stroke-width="1.8" ' + ink("stroke", HERE) + '/><path d="M268 138L273 147L278 138" fill="none" stroke-width="1.8" ' + ink("stroke", HERE) + "/>");
-      words(284, 92, vi ? "dòng của tệp" : "the line in the file");
+      words(284, 92, vi ? "dòng trong tệp" : "the line in the file");
       words(284, 116, "readings.csv");
       [["45.0", r[4]], ["48.0", r[5]], ["51.0", r[6]]].forEach(function (q, k) {
         var y = 140 + 26 * k;

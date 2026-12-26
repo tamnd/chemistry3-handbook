@@ -20,7 +20,7 @@ Here $K_\mathrm{H}$ is the concentration in the water divided by the pressure in
 
 At 25 °C the product $RT$ is $8.314 \times 298.15 = 2479$ J/mol, and a joule is a pascal times a cubic metre. For benzene the collection has $K_\mathrm{H} = 1.8\times 10^{-3}$ mol/(m³ Pa) [@sander2023]. So
 
-$$ K_\mathrm{aw} = \frac{1}{1.8\times 10^{-3} \times 2479} = 0.22. $$
+$$ K_\mathrm{aw} = \frac{1}{\qty{1.8}{}\times 10^{-3} \times 2479} = \qty{0.22}{}. $$
 
 This is the number of the bottle. *What this means:* a litre of air holds a fifth of what a litre of the water under it holds.
 
@@ -54,7 +54,7 @@ A guess first: the drops are a two-millionth of the volume. If the ratio were on
 The sum, for benzene: the cubic metre of air holds as much as $0.224 \times 1\ \mathrm{m^3} = 0.224$ m³ of water. The drops are $0.5\times 10^{-6}$ m³. Their share is $0.5\times 10^{-6}/0.224 = 2\times 10^{-6}$, two millionths.
 
 For nitric acid, $K_\mathrm{aw} = 1.9\times 10^{-7}$. The air holds as much as $1.9\times 10^{-7}$ m³ of water. The share of the drops is
-$$ \frac{0.5\times 10^{-6}}{0.5\times 10^{-6} + 0.19\times 10^{-6}} = 0.72. $$
+$$ \frac{\qty{0.5}{}\times 10^{-6}}{\qty{0.5}{}\times 10^{-6} + \qty{0.19}{}\times 10^{-6}} = \qty{0.72}{}. $$
 
 *What this means:* the cloud has 72 percent of the nitric acid, before a single molecule has split into ions, and with the ions nearly all of it. It leaves the benzene where it is. When the drops fall as rain, the acid is gone from the air and the benzene flies on.
 :::

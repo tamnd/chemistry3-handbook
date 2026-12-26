@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.82pt" height="168.54pt" viewBox="0 0 359.82 168.54">
 <!-- figure p3-06-more-work-than-heat from figs/P3/p3-06-more-work-than-heat.py, function account; fig:gib-more-work-than-heat -->
-<metadata id="m3-figure">{"name": "p3-06-more-work-than-heat", "source": "figs/P3/p3-06-more-work-than-heat.py", "function": "account", "labels": ["fig:gib-more-work-than-heat"], "sha256": "eee346a61077add4ee7fd9f477d7cb4b0b1027a61332b23a5b1811dfa2d4136e", "kind": "graph", "alt": "Two best cells as bars, in and out. Carbon to carbon monoxide: 110.5 kilojoules from the carbon and 26.6 as heat from the room go in, 137.2 come out as work. Hydrogen to water: 285.8 from the hydrogen go in, 237.1 come out as work and 48.7 as heat to the room."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-more-work-than-heat", "source": "figs/P3/p3-06-more-work-than-heat.py", "function": "account", "labels": ["fig:gib-more-work-than-heat"], "sha256": "93239d4c6389bec3a318fa576dca6e85845878fcb7bb627795dcafad47413f8e", "kind": "graph", "alt": "Two best cells as bars, in and out. Carbon to carbon monoxide: 110.5 kilojoules from the carbon and 26.6 as heat from the room go in, 137.2 come out as work. Hydrogen to water: 285.8 from the hydrogen go in, 237.1 come out as work and 48.7 as heat to the room."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

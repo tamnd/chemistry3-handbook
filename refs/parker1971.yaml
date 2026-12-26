@@ -8,7 +8,6 @@ year: 1971
 doi: 10.6028/NBS.TN.270-6
 url: https://doi.org/10.6028/NBS.TN.270-6
 open: true
-accessed: 2026-12-23
-note: Enthalpies of formation in kcal/mol and entropies in cal/(K mol) at 298.15 K.
+note: "Heats of formation at 298.15 K. Read on page images: magnesium and calcium."
 uses:
-  I1/01: The heats of formation and entropies of the carbonates and oxides of magnesium and calcium.
+  I2/07: "The heats of formation of the ions of magnesium and calcium, and of calcium chloride."

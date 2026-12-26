@@ -1,0 +1,11 @@
+key: wikipediaadenine2026
+type: web
+title: "Adenine"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Adenine
+accessed: 2026-12-24
+open: true
+note: "The acid constants of adenine. The papers that the page cites were not opened."
+uses:
+  O2/09: "Adenine with a proton has a pKa of 4.15."

@@ -1,2 +1,0 @@
-- Added: O1, the front and the back of the volume: the preface, how to use the book, the kit with eight safety rules, a page for readers who gave up once, twelve questions before you start, the answers, the tables, the symbols, a glossary of 83 words, and the credits. Six new figures. (No new labs.)
-- Fixed: O1, one name for one thing in all chapters: "lone pair". Triolein has 885.5 g/mol in each place. Two pointers from Chapters 3 and 4 now lead to the right place.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-01-answer-valley from figs/I2/i2-01-answer-valley.py, function answer_valley; fig:wer-answer-valley -->
-<metadata id="m3-figure">{"name": "i2-01-answer-valley", "source": "figs/I2/i2-01-answer-valley.py", "function": "answer_valley", "labels": ["fig:wer-answer-valley"], "sha256": "900e6577e23a40713d444939e99d084046424dbb72a40159344ba2edfbfaae5c", "kind": "graph", "alt": "A graph of the molar conductivity against the number of ammonia on platinum with four hands. Full points: Y with six, 522.9; Z with four, 228.9; X with two, 3.52; W with none, 256.8. Open rings, a forecast: about 400 for five and about 100 for three. Beside each stands the bracket."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-answer-valley", "source": "figs/I2/i2-01-answer-valley.py", "function": "answer_valley", "labels": ["fig:wer-answer-valley"], "sha256": "6e2c6ad96f2c7bf1f68c4cbf7c4a55cef2ac1e5e0ab2104c08a51369339af757", "kind": "graph", "alt": "A graph of the molar conductivity against the number of ammonia on platinum with four hands. Full points: Y with six, 522.9; Z with four, 228.9; X with two, 3.52; W with none, 256.8. Open rings, a forecast: about 400 for five and about 100 for three. Beside each stands the bracket."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: nistmethanevib2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Methane, vibrational energy levels"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://webbook.nist.gov/cgi/cbook.cgi?ID=C74828&Mask=800"
+accessed: 2026-12-24
+open: true
+note: "The table of T. Shimanouchi (1972) for the gas. In the infrared: 3019 and 1306 per centimetre. Not in the infrared: 2917 and 1534. The year is the year of reading."
+uses:
+  E2/06: "The vibrations of methane that take infrared light."

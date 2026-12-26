@@ -1,0 +1,60 @@
+# P7, chapter 11. Two arrows turn together; what does the angle between them do to the two waves? The start is the electrode of the example at
+# 310 Hz: 5.0 mV, 22.0 ohm cm², 36 degrees. The still picture is figs/P7/p7-11-turn-the-pointer.py.
+inputs:
+  - key: turn
+    label: {en: "Part of the swing that has passed", vi: "Phần đã qua của một lần dao động"}
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+  - key: ahead
+    label: {en: "The current is ahead by, degrees", vi: "Dòng đi trước, tính bằng độ"}
+    min: -90
+    max: 90
+    step: 1
+    start: 36
+readout:
+  - key: volt
+    label: {en: "Voltage now", vi: "Điện áp lúc này"}
+    unit: mV
+    digits: 2
+  - key: current
+    label: {en: "Current density now", vi: "Mật độ dòng lúc này"}
+    unit: "mA/cm²"
+    digits: 3
+say:
+  ahead:
+    en: "The current reaches its top first. Turn both arrows: the angle between them stays the same."
+    vi: "Dòng lên tới đỉnh trước. Hãy quay cả hai mũi tên: góc giữa chúng không đổi."
+  resistor:
+    en: "The two arrows lie on each other, and both waves cross zero together. This is a resistor."
+    vi: "Hai mũi tên nằm chồng lên nhau, và hai sóng cùng đi qua số không. Đây là một điện trở."
+  layer:
+    en: "When the voltage is at its top, no current flows. This is a layer that fills and empties."
+    vi: "Khi điện áp ở đỉnh thì không có dòng nào chạy. Đây là một lớp tích điện rồi xả điện."
+  behind:
+    en: "Now the current comes after the voltage. A layer cannot do this, but a coil of wire can."
+    vi: "Bây giờ dòng đi sau điện áp. Một lớp điện không làm được như vậy, nhưng một cuộn dây thì được."
+  coil:
+    en: "The current is a quarter of a swing late. This is a coil of wire."
+    vi: "Dòng chậm một phần tư lần dao động. Đây là một cuộn dây."
+# By hand for the start: 5.0 mV and 0.2274 mA/cm² times the cosine of 36 degrees, 0.8090, which is 0.1840.
+checks:
+  - in: {turn: 0, ahead: 36}
+    out: {volt: 5, current: 0.1839623743509193, say: ahead}
+  - in: {turn: 0.125, ahead: 36}
+    out: {volt: 3.5355339059327378, current: 0.035571633005498114, say: ahead}
+  - in: {turn: 0.25, ahead: 36}
+    out: {volt: 3.061616997868383e-16, current: -0.13365648851878545, say: ahead}
+  - in: {turn: 0.5, ahead: 0}
+    out: {volt: -5, current: -0.22739, say: resistor}
+  - in: {turn: 0.75, ahead: 90}
+    out: {volt: -9.184850993605148e-16, current: 0.22739, say: layer}
+  - in: {turn: 1, ahead: -90}
+    out: {volt: 5, current: -4.1770865348717495e-17, say: coil}
+  - in: {turn: 0.9, ahead: 90}
+    out: {volt: 4.045084971874736, current: 0.13365648851878553, say: layer}
+  - in: {turn: 0, ahead: -90}
+    out: {volt: 5, current: 1.3923621782905834e-17, say: coil}
+  - in: {turn: 0.6, ahead: -40}
+    out: {volt: -4.045084971874738, current: -0.22683608938858144, say: behind}

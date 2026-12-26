@@ -1,0 +1,14 @@
+key: trummal2016
+type: article
+authors: [Aleksander Trummal, Lauri Lipping, Ivari Kaljurand, Ilmar A. Koppel, Ivo Leito]
+title: "Acidity of Strong Acids in Water and Dimethyl Sulfoxide"
+journal: Journal of Physical Chemistry A
+volume: 120
+number: 20
+year: 2016
+pages: 3663-3669
+doi: 10.1021/acs.jpca.6b02253
+open: false
+note: We know the title only.
+uses:
+  O3/04: "Named in the notes as a newer paper on the strongest acids, by its title."

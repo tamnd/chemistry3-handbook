@@ -1,0 +1,63 @@
+# F6, chapter 7. The molecule of four atoms of phosphorus: a tetrahedron with 221 pm from atom to atom. The still picture is
+# figs/F6/f6-07-phosphorus-four.py. The distances on the picture are those of the four middles, seen from far away.
+inputs:
+  - key: turn
+    label: {en: "Turn", vi: "Xoay"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+  - key: tilt
+    label: {en: "Tilt", vi: "Nghiêng"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: near
+    label: {en: "Shortest distance on the picture", vi: "Khoảng cách ngắn nhất trên hình"}
+    unit: "pm"
+    digits: 0
+  - key: far
+    label: {en: "Longest distance on the picture", vi: "Khoảng cách dài nhất trên hình"}
+    unit: "pm"
+    digits: 0
+say:
+  any:
+    en: "In the molecule all six distances are 221 pm. A picture shows most of them shorter than they are."
+    vi: "Trong phân tử cả sáu khoảng cách đều là 221 pm. Hình vẽ cho thấy phần lớn chúng ngắn hơn thật."
+  square:
+    en: "From here it looks like a square with two diagonals. But no face of the molecule is a square."
+    vi: "Nhìn từ đây nó giống hình vuông có hai đường chéo. Nhưng phân tử không có mặt nào là hình vuông."
+  triangle:
+    en: "Three atoms make a triangle, and the fourth one sits over its middle or behind it."
+    vi: "Ba nguyên tử làm thành tam giác, nguyên tử thứ tư nằm trước hoặc sau điểm giữa."
+  hidden:
+    en: "One atom hides behind another one. Somebody who looks from here counts three."
+    vi: "Một nguyên tử nấp sau nguyên tử khác. Ai nhìn từ đây sẽ đếm được ba."
+# Worked out by a short Python script. By hand: at turn 0 and tilt 0 the shortest distance is 221 over the root of 2, 156.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {near: 156.2705986422, far: 221.0, say: square}
+  - in: {turn: 45, tilt: 0}
+    out: {near: 0.0, far: 221.0, say: hidden}
+  - in: {turn: 45, tilt: 35}
+    out: {near: 126.7603924336, far: 221.0, say: triangle}
+  - in: {turn: -45, tilt: -35}
+    out: {near: 126.7603924336, far: 221.0, say: triangle}
+  - in: {turn: 25, tilt: 20}
+    out: {near: 103.7221907122, far: 220.8321289871, say: any}
+  - in: {turn: 90, tilt: 90}
+    out: {near: 156.2705986422, far: 221.0, say: square}
+  - in: {turn: -90, tilt: -90}
+    out: {near: 156.2705986422, far: 221.0, say: square}
+  - in: {turn: 90, tilt: -90}
+    out: {near: 156.2705986422, far: 221.0, say: square}
+  - in: {turn: -90, tilt: 90}
+    out: {near: 156.2705986422, far: 221.0, say: square}
+  - in: {turn: -45, tilt: 55}
+    out: {near: 110.5035292893, far: 221.0, say: any}
+  - in: {turn: 45, tilt: 90}
+    out: {near: 156.2705986422, far: 221.0, say: square}

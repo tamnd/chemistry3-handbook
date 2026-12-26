@@ -1,0 +1,44 @@
+# T1, chapter 5. In each pass a fifth of the molecules react, and the rest come back. The dots are the mean numbers, rounded; no chance is drawn. The still picture is figs/T1/t1-05-rounds-add-up.py.
+inputs:
+  - key: round
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 15
+    step: 1
+    start: 0
+readout:
+  - key: used
+    label: {en: "Reacted so far, percent", vi: "Đã phản ứng, phần trăm"}
+    digits: 1
+  - key: fresh
+    label: {en: "New in this round, percent of all", vi: "Mới phản ứng ở vòng này, phần trăm của tất cả"}
+    digits: 1
+  - key: chance
+    label: {en: "Chance of one molecule in its next pass, percent", vi: "Khả năng phản ứng của một phân tử ở lượt sau, phần trăm"}
+say:
+  start:
+    en: "A hundred molecules stand at the gate. One of them has a ring, and you follow it."
+    vi: "Một trăm phân tử đứng ở cổng vào. Một phân tử được khoanh tròn, và bạn đi theo nó."
+  round:
+    en: "The marked one has not reacted yet, and it goes round again. Its chance is one in five, as in its first round."
+    vi: "Phân tử đánh dấu chưa phản ứng, và nó đi thêm một vòng nữa. Khả năng của nó vẫn là một phần năm, như ở vòng đầu."
+  lucky:
+    en: "Now the marked one has reacted, in round 7. Another one may react in round 1 or in round 30. The mean is 5."
+    vi: "Giờ phân tử đánh dấu đã phản ứng, ở vòng 7. Phân tử khác có thể phản ứng ở vòng 1 hay vòng 30. Trung bình là 5 vòng."
+  late:
+    en: "Few are left, so few react in each round. The share comes closer to 100 percent, and the steps get small."
+    vi: "Còn ít phân tử, nên mỗi vòng chỉ có ít phân tử phản ứng. Phần đã phản ứng tiến gần 100 phần trăm, và các bước nhỏ dần."
+# By hand: 0.8^2 = 0.64; 0.8^5 = 0.32768; 0.8^7 = 0.2097152; 0.8^10 = 0.1073741824; 0.8^15 = 0.0351843721.
+checks:
+  - in: {round: 0}
+    out: {used: 0, fresh: 0, chance: 20, say: start}
+  - in: {round: 1}
+    out: {used: 20, fresh: 20, chance: 20, say: round}
+  - in: {round: 5}
+    out: {used: 67.232, fresh: 8.192, chance: 20, say: round}
+  - in: {round: 7}
+    out: {used: 79.02848, fresh: 5.24288, chance: 20, say: lucky}
+  - in: {round: 10}
+    out: {used: 89.26258176, fresh: 2.68435456, chance: 20, say: late}
+  - in: {round: 15}
+    out: {used: 96.4815627911, fresh: 0.8796093022, chance: 20, say: late}

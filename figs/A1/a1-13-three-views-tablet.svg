@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure a1-13-three-views-tablet from figs/A1/a1-13-three-views-tablet.py, function views; fig:ubg-three-views -->
-<metadata id="m3-figure">{"name": "a1-13-three-views-tablet", "source": "figs/A1/a1-13-three-views-tablet.py", "function": "views", "labels": ["fig:ubg-three-views"], "sha256": "5ccfd5bca852870d2997803dfcb8dc61381b035822c46c0bfa7a8b79583a3e90", "kind": "three-views", "alt": "Three views. What you see: a tablet at the bottom of a flask. What the particles do: two molecules of vitamin C, each beside one molecule of iodine. What the symbols say: a chain from potassium dichromate over thiosulfate and iodine to 496 mg of vitamin C."}</metadata>
+<metadata id="m3-figure">{"name": "a1-13-three-views-tablet", "source": "figs/A1/a1-13-three-views-tablet.py", "function": "views", "labels": ["fig:ubg-three-views"], "sha256": "e9415f553184d5177dbdc6685de02a9ebfd9e0233046c838699537aacee32f2c", "kind": "three-views", "alt": "Three views. What you see: a tablet at the bottom of a flask. What the particles do: two molecules of vitamin C, each beside one molecule of iodine. What the symbols say: a chain from potassium dichromate over thiosulfate and iodine to 496 mg of vitamin C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

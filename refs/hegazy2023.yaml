@@ -1,0 +1,15 @@
+key: hegazy2023
+type: article
+authors: [R. Hegazy, J. P. Richard]
+title: "Triosephosphate isomerase: the crippling effect of the P168A/I172A substitution at the heart of an enzyme active site"
+journal: Biochemistry
+volume: 62
+number: 20
+year: 2023
+pages: "2916-2927"
+doi: 10.1021/acs.biochem.3c00414
+accessed: 2026-12-24
+open: true
+note: "Table 1, at pH 7.5 and 25 °C: K_M is 0.25 mmol/L when all substrate is counted and 0.012 mmol/L for the form that reacts; K_I of phosphoglycolate is 0.055 mmol/L."
+uses:
+  B1/09: "The constants of one enzyme and its copy."

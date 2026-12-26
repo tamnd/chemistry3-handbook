@@ -1,0 +1,14 @@
+id: hypochlorous-acid
+name: hypochlorous acid
+vi: axit hypochlorous
+formula: HClO
+charge: 0
+smiles: "OCl"
+pairs: [2, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: "NIST CCCBDB (Standard Reference Database 101), the experimental geometry of HOCl, reference 1986Dar/Ger: r(OH) 0.973 and r(OCl) 1.697 angstroms, angle HOCl 102.45 degrees"
+  xyz:
+    - [0.0366, 1.1018, 0]
+    - [0.0366, -0.5956, 0]
+    - [-0.9138, 1.3116, 0]

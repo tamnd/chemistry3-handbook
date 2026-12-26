@@ -70,11 +70,11 @@ Now take the card of indium in your hand. You met its numbers on the first page 
 ::: example ex:crd-indium (Seventy-five or one hundred and thirteen?)
 In the oxide of indium 37.8 parts of metal go with 8 parts of oxygen. So the equivalent is 37.8. The weights of 1869 were computed as if the oxide were $\ce{InO}$. Then indium has the valence two, and
 
-$$ 2 \times 37.8 = 75.6. $$
+$$ 2 \times \qty{37.8}{} = \qty{75.6}{}. $$
 
 If the oxide is $\ce{In2O3}$, the valence is three, and
 
-$$ 3 \times 37.8 = 113.4. $$
+$$ 3 \times \qty{37.8}{} = \qty{113.4}{}. $$
 
 Where would the two cards sit? A metal with valence two and a weight near 75 belongs into the family of magnesium, between zinc, 65.2, and strontium, 87.6. But these two are next to each other in their family. There is no chair between them. A metal with valence three and a weight near 113 belongs into the family of aluminium, between cadmium, 112, and tin, 118. And there a chair is free.
 

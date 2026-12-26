@@ -9,3 +9,4 @@ open: true
 note: "The five-cent coin weighs 5 grams and is an alloy of 75 percent copper and 25 percent nickel. The year is the year of reading."
 uses:
   F6/02: "The mass and the metals of a five-cent coin."
+  A3/06: "The metals of the five-cent coin."

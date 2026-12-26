@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-06-angle-to-share from figs/O1/o1-06-angle-to-share.py, function angle_share; fig:mir-angle-share -->
-<metadata id="m3-figure">{"name": "o1-06-angle-to-share", "source": "figs/O1/o1-06-angle-to-share.py", "function": "angle_share", "labels": ["fig:mir-angle-share"], "sha256": "de2ce9990a3b60abc87d536e615e2387de8327bfb90ad1cac0612e96b0ecf19e", "kind": "graph", "sidecar": "6407d4022eafb6489b2bbc4d767837b44a6a5b48171af9623e3fa03e3c9c8305", "alt": "A straight line from the angle -100 percent and the share 0 to the angle +100 percent and the share 100 percent. At the angle zero the share is 50 percent. At +80 percent it is 90 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-angle-to-share", "source": "figs/O1/o1-06-angle-to-share.py", "function": "angle_share", "labels": ["fig:mir-angle-share"], "sha256": "de2ce9990a3b60abc87d536e615e2387de8327bfb90ad1cac0612e96b0ecf19e", "kind": "graph", "sidecar": "cda82dde8de30e300c17219a44e0255625784617324c67a470698f239bd80019", "alt": "A straight line from the angle -100 percent and the share 0 to the angle +100 percent and the share 100 percent. At the angle zero the share is 50 percent. At +80 percent it is 90 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

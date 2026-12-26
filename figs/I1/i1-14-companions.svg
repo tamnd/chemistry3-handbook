@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.52pt" height="241.27pt" viewBox="0 0 354.52 241.27">
 <!-- figure i1-14-companions from figs/I1/i1-14-critical.py, function companions; fig:cri-companions -->
-<metadata id="m3-figure">{"name": "i1-14-companions", "source": "figs/I1/i1-14-critical.py", "function": "companions", "labels": ["fig:cri-companions"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "drawing", "alt": "Four large squares with the main metals and beside each the elements that come along. Aluminium: gallium. Zinc: indium and germanium. Copper: selenium and tellurium. Lead: antimony and bismuth."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-companions", "source": "figs/I1/i1-14-critical.py", "function": "companions", "labels": ["fig:cri-companions"], "sha256": "190014f1685d001e57c3221c0051e0f2d1d6cf635dc1c29ed5eefbe8a9befb90", "kind": "drawing", "alt": "Four large squares with the main metals and beside each the elements that come along. Aluminium: gallium. Zinc: indium and germanium. Copper: selenium and tellurium. Lead: antimony and bismuth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

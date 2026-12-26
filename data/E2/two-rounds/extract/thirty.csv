@@ -1,0 +1,31 @@
+point,water,day,PFOA_ng_L
+A,river,2023-02-10,4.5
+A,river,2023-05-18,6.0
+A,river,2023-08-23,4.1
+A,river,2023-11-08,9.1
+B,river,2023-02-10,below 4
+B,river,2023-05-12,below 4
+B,river,2023-08-11,5.9
+B,river,2023-11-13,4.1
+C,wells,2023-02-13,below 4
+C,wells,2023-08-07,below 4
+D,river,2023-02-22,5.4
+D,river,2023-05-10,6.1
+D,river,2023-08-10,7.9
+D,river,2023-11-02,6.7
+E,wells,2024-02-14,below 4
+E,wells,2024-08-12,below 4
+F,wells,2023-02-21,below 4
+F,wells,2023-08-11,below 4
+G,wells,2023-02-15,4.3
+G,wells,2023-08-17,below 4
+H,wells,2023-06-14,4.1
+H,wells,2023-08-08,4.0
+I,wells,2023-02-15,below 4
+I,wells,2023-08-10,5.3
+J,wells,2023-02-16,below 4
+J,wells,2023-08-10,below 4
+K,wells,2023-02-15,4.7
+K,wells,2023-08-03,5.5
+L,wells,2023-02-16,below 4
+L,wells,2023-08-03,below 4

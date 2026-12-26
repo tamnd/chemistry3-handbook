@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a2-13-form-five-boxes from figs/A2/a2-13-form-five-boxes.py, function form_five_boxes; fig:wrg-form -->
-<metadata id="m3-figure">{"name": "a2-13-form-five-boxes", "source": "figs/A2/a2-13-form-five-boxes.py", "function": "form_five_boxes", "labels": ["fig:wrg-form"], "sha256": "e4419f0c1cc9e859a422850209ab4018ff206e29c456b1e4b090974845fa1aec", "kind": "drawing", "sidecar": "828f22994b3594538fdc4015f68aff7e111b53d5d23472a982f8108c4b0cd3a0", "alt": "A sheet of paper with five empty boxes, three above and two below. Their titles are: 1 a suspect outside the list, 2 a line without an atom, 3 a forecast, 4 twice the error, 5 the second person. A larger box in the second row has four lines for the new verdict: fits, excluded, open, would change it."}</metadata>
+<metadata id="m3-figure">{"name": "a2-13-form-five-boxes", "source": "figs/A2/a2-13-form-five-boxes.py", "function": "form_five_boxes", "labels": ["fig:wrg-form"], "sha256": "e4419f0c1cc9e859a422850209ab4018ff206e29c456b1e4b090974845fa1aec", "kind": "drawing", "sidecar": "2bc6f8c445357fb974eea3cc974330ba4c328ad0603e3419296da4cf3672b747", "alt": "A sheet of paper with five empty boxes, three above and two below. Their titles are: 1 a suspect outside the list, 2 a line without an atom, 3 a forecast, 4 twice the error, 5 the second person. A larger box in the second row has four lines for the new verdict: fits, excluded, open, would change it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

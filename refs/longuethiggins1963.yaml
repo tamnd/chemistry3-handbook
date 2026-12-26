@@ -1,0 +1,14 @@
+key: longuethiggins1963
+type: article
+authors: [H. C. Longuet-Higgins]
+title: "The symmetry groups of non-rigid molecules"
+journal: Molecular Physics
+volume: 6
+number: 5
+pages: "445-460"
+year: 1963
+doi: 10.1080/00268976300100501
+accessed: 2026-12-24
+note: "Only the title was read. The page Fluxional molecule of Wikipedia says that this paper brought in the groups of exchanges with the inversion."
+uses:
+  F7/14: "The paper that brought in the groups of exchanges for molecules that are not stiff."

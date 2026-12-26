@@ -161,7 +161,7 @@ STEPS = (("compare", "readings, list", "yes or no", "a file is another one"), ("
             "The last row is compare again, with the five files.")
 def command(c):
     page(c, FULL, 2.75)
-    for x, words, color in ((0.75, "step", CHOSEN), (3.05, "goes in", RAW), (6.35, "comes out", "ink"), (9.4, "it stops if", BAD)):
+    for x, words, color in ((0.75, "step", CHOSEN), (2.75, "goes in", RAW), (6.45, "comes out", "ink"), (9.5, "it stops if", BAD)):
         say(c, x, 6.6, words, color=color)
     c.segment((0.05, 6.27), (13.4, 6.27), color="muted", width=0.9)
     for k, (name, into, out, end) in enumerate(STEPS):
@@ -170,10 +170,10 @@ def command(c):
             c.polygon([(0.05, y - 0.37), (13.4, y - 0.37), (13.4, y + 0.37), (0.05, y + 0.37)], fill=PAPER, color=None, layer=FILL)
         say(c, 0.15, y, str(k + 1), color=RAW)
         say(c, 0.75, y, tt(name), 2.2, color=CHOSEN)
-        say(c, 3.05, y, into, 2.8)
-        arrow(c, (5.75, y), (6.2, y), color="muted", width=0.9)
-        say(c, 6.35, y, out, 2.7)
-        say(c, 9.4, y, end, 4.0, color=BAD)
+        say(c, 2.75, y, into, 3.0)
+        arrow(c, (5.92, y), (6.33, y), color="muted", width=0.9)
+        say(c, 6.45, y, out, 2.7)
+        say(c, 9.5, y, end, 3.9, color=BAD)
 
 
 @figure("f5-13-ours-and-theirs", size=(FULL, 3.1), kind="graph",

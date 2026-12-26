@@ -1,0 +1,40 @@
+# F7, chapter 3. A flat honeycomb of plus and minus that is pressed or pulled along one of its bonds. The still picture is figs/F7/f7-03-triangles-of-charge-pushed.py.
+# All bonds have the length 1. The sum of the three arrows is 1 - 2 cos(angle), with the angle of the two lower bonds from the line straight down.
+inputs:
+  - key: angle
+    label: {en: "Angle of the lower bonds from the line down, degrees", vi: "Góc của hai liên kết dưới so với phương thẳng đứng, độ"}
+    min: 50
+    max: 72
+    step: 1
+    start: 60
+readout:
+  - key: sum
+    label: {en: "Sum of the three arrows (one bond is 1)", vi: "Tổng của ba mũi tên (một liên kết là 1)"}
+    digits: 3
+say:
+  rest:
+    en: "At rest the three arrows add up to zero. Make the angle larger: this presses the sheet from above and below."
+    vi: "Lúc nghỉ, ba mũi tên cộng lại bằng không. Hãy tăng góc: như vậy tấm lưới bị ép từ trên và từ dưới."
+  press:
+    en: "The two lower arrows lie flatter, and the upper one wins. The orange arrow is left at each plus, and all of them point up."
+    vi: "Hai mũi tên dưới nằm ngang hơn, và mũi tên trên thắng. Ở mỗi điện tích dương còn lại mũi tên màu cam, và tất cả đều chỉ lên."
+  pull:
+    en: "Now the sheet is pulled. The two lower arrows win, and what is left points down. A pull gives the voltage the other sign."
+    vi: "Bây giờ tấm lưới bị kéo. Hai mũi tên dưới thắng, và phần còn lại chỉ xuống. Lực kéo cho điện áp trái dấu."
+checks:
+  - in: {angle: 50}
+    out: {sum: -0.285575219373, say: pull}
+  - in: {angle: 55}
+    out: {sum: -0.147152872702, say: pull}
+  - in: {angle: 59}
+    out: {sum: -0.03007614982, say: pull}
+  - in: {angle: 60}
+    out: {sum: 0, say: rest}
+  - in: {angle: 61}
+    out: {sum: 0.030380759507, say: press}
+  - in: {angle: 65}
+    out: {sum: 0.154763476519, say: press}
+  - in: {angle: 70}
+    out: {sum: 0.315959713349, say: press}
+  - in: {angle: 72}
+    out: {sum: 0.38196601125, say: press}

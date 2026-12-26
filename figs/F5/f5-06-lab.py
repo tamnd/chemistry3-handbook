@@ -50,7 +50,7 @@ def lab_drop(c):
     c.rounded_rect(9.15, 3.0, 11.3, 3.9, 0.12, color=INK, width=0.9, fill="#4A4F58", layer=FILL)
     c.circle((9.38, 3.45), 0.1, color="white", width=0.8, fill=INK)
     c.text((11.15, 4.6), STRUT + "board", size=FINE)
-    c.text((11.95, 3.45), STRUT + "phone", size=FINE)
+    c.text((11.17, 2.45), STRUT + "phone", size=FINE)
     c.text((11.15, 1.22), STRUT + "books", size=FINE)
     c.text((11.15, 5.62), STRUT + "books", size=FINE)
     c.text((8.65, 2.0), STRUT + "dish and tray", size=FINE)

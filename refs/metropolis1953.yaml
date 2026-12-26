@@ -13,3 +13,4 @@ open: false
 note: "We read only the abstract."
 uses:
   F5/10: "The rule that keeps a move up with a chance, and the first example, hard discs in a plane."
+  P6/13: "The same rule on the grid, and that it was made to compute the pressure of a fluid."

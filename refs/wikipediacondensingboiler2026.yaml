@@ -1,0 +1,11 @@
+key: wikipediacondensingboiler2026
+type: web
+title: "Condensing boiler"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Condensing_boiler
+accessed: 2026-12-24
+open: true
+note: "The water that comes back has to have about 55 °C or less, or the smoke does not condense. The drops are acid, with a pH of 3 to 5, and the materials have to stand it."
+uses:
+  T1/09: "The temperature of the water that comes back, and the acid in the drops."

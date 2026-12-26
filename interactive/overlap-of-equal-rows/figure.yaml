@@ -1,0 +1,60 @@
+# F7, chapter 10. A ball that goes round a p cloud at a fixed distance, and its overlap. The still picture is figs/F7/f7-10-overlap-of-equal-rows.py.
+# The overlap is given in percent of its value on the axis. At 90 degrees the mirror appears that holds the ball.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Angle from the axis of the p cloud, degrees", vi: "Góc so với trục của đám mây p, độ"}
+    min: 0
+    max: 180
+    step: 1
+    start: 60
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: overlap
+    label: {en: "Overlap, percent of the value on the axis", vi: "Độ xen phủ, phần trăm của giá trị trên trục"}
+    digits: 0
+say:
+  axis:
+    en: "The ball stands on the axis. It meets one half of the p cloud only, and the overlap is as large as it can be at this distance."
+    vi: "Quả cầu nằm trên trục. Nó chỉ gặp một nửa của đám mây p, và độ xen phủ lớn nhất có thể ở khoảng cách này."
+  same:
+    en: "The plus half has more part in the overlap than the minus half. The sum is not zero."
+    vi: "Nửa dương góp vào độ xen phủ nhiều hơn nửa âm. Tổng không bằng không."
+  other:
+    en: "The minus half has more part in the overlap than the plus half. The sum is not zero, and it is negative."
+    vi: "Nửa âm góp vào độ xen phủ nhiều hơn nửa dương. Tổng không bằng không, và là số âm."
+  zero:
+    en: "Now a mirror holds the ball and exchanges the two halves of the p cloud. For each plus there is an equal minus, so the overlap is zero."
+    vi: "Bây giờ có một gương chứa quả cầu và đổi chỗ hai nửa của đám mây p. Mỗi phần dương có một phần âm bằng nó, nên độ xen phủ bằng không."
+checks:
+  - in: {angle: 0, turn: 0, tilt: 0}
+    out: {overlap: 100, say: axis}
+  - in: {angle: 30, turn: 0, tilt: 0}
+    out: {overlap: 86.602540378, say: same}
+  - in: {angle: 45, turn: 0, tilt: 0}
+    out: {overlap: 70.710678119, say: same}
+  - in: {angle: 60, turn: 0, tilt: 0}
+    out: {overlap: 50, say: same}
+  - in: {angle: 88, turn: 0, tilt: 0}
+    out: {overlap: 3.48994967, say: same}
+  - in: {angle: 90, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {angle: 92, turn: 0, tilt: 0}
+    out: {overlap: -3.48994967, say: other}
+  - in: {angle: 120, turn: 0, tilt: 0}
+    out: {overlap: -50, say: other}
+  - in: {angle: 135, turn: 0, tilt: 0}
+    out: {overlap: -70.710678119, say: other}
+  - in: {angle: 180, turn: 0, tilt: 0}
+    out: {overlap: -100, say: axis}

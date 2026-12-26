@@ -1,0 +1,15 @@
+key: taylor1968
+type: article
+authors: [Roger Taylor]
+title: "Substitution Reactions in Aromatic Systems"
+journal: "Chimia"
+volume: 22
+number: "1"
+year: 1968
+pages: "1-8"
+url: https://www.chimia.ch/chimia/article/download/1968_1/7716/26088
+accessed: 2026-12-24
+open: true
+note: "A review of measurements, many of them his own. We read the tables on pages 1 to 7."
+uses:
+  O2/10: "The factors of the places in toluene, anisole, chlorobenzene, naphthalene and o-xylene for the exchange of hydrogen, the ratio of ortho to para for six reactions, and the charge at three places of the ion. The tables are in data/O2/ring-shares."

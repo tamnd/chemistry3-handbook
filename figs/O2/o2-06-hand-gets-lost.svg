@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-06-hand-gets-lost from figs/O2/o2-06-hand-gets-lost.py, function hand; fig:alp-hand -->
-<metadata id="m3-figure">{"name": "o2-06-hand-gets-lost", "source": "figs/O2/o2-06-hand-gets-lost.py", "function": "hand", "labels": ["fig:alp-hand"], "sha256": "dcc0b29047e78e6aa6a6efd45aeca4e88abfe884fd1a15ae64ec9e1724b227af", "kind": "structure", "alt": "Left, (R)-2-methylcyclohexan-1-one with the methyl group on a wedge and the H atom behind. In the middle the flat enolate with C=C at the same carbon atom and O minus. Two arrows go to the right, each with the words one half. The upper one, with the proton from behind, gives the (R) ketone again. The lower one, with the proton from the front, gives the (S) ketone, with the methyl group behind."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-hand-gets-lost", "source": "figs/O2/o2-06-hand-gets-lost.py", "function": "hand", "labels": ["fig:alp-hand"], "sha256": "1f611bae26fa9d7d5e51c71ba5aa547854bdedebfb804e37ae6602929fd46e03", "kind": "structure", "alt": "Left, (R)-2-methylcyclohexan-1-one with the methyl group on a wedge and the H atom behind. In the middle the flat enolate with C=C at the same carbon atom and O minus. Two arrows go to the right, each with the words one half. The upper one, with the proton from behind, gives the (R) ketone again. The lower one, with the proton from the front, gives the (S) ketone, with the methyl group behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

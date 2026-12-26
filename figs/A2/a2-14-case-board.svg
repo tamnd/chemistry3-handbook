@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a2-14-case-board from figs/A2/a2-14-case-board.py, function case_board; fig:cld-case-board -->
-<metadata id="m3-figure">{"name": "a2-14-case-board", "source": "figs/A2/a2-14-case-board.py", "function": "case_board", "labels": ["fig:cld-case-board"], "sha256": "abc2d76cba845f10309bfed456213824e819cad883a4cf8476ab3b321b84ba47", "kind": "drawing", "alt": "Ten cards, each with a ring of benzene and the groups A, H and M in one of the ten ways. Three cards have the groups in 1, 2, 3, six in 1, 2, 4 and one in 1, 3, 5. The first nine are struck out, each with the comb that it would show. Only 1, 3, 5 is left."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-case-board", "source": "figs/A2/a2-14-case-board.py", "function": "case_board", "labels": ["fig:cld-case-board"], "sha256": "14ad7cede7b669bad389968be94f756c239bb68c315de246e638d2078704c5a5", "kind": "drawing", "alt": "Ten cards, each with a ring of benzene and the groups A, H and M in one of the ten ways. Three cards have the groups in 1, 2, 3, six in 1, 2, 4 and one in 1, 3, 5. The first nine are struck out, each with the comb that it would show. Only 1, 3, 5 is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

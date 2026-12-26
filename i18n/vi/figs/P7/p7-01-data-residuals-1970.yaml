@@ -1,0 +1,7 @@
+"$\\sqrt{c}$ with $c$ in mol/L": "$\\sqrt{c}$ với $c$ tính theo mol/L"
+"0.01 mol/L": "0,01 mol/L"
+"0.05 mol/L": "0,05 mol/L"
+"0.1 mol/L": "0,1 mol/L"
+"line minus table, in $10^{-4}\\ \\mathrm{S\\,m^2/mol}$": "đường thẳng trừ bảng, theo $10^{-4}\\ \\mathrm{S\\,m^2/mol}$"
+"half a percent": "nửa phần trăm"
+"The difference between the line and the table, from plus 4 to minus 14, against the root of the concentration. The first three points are at zero. The points at 0.005 and 0.01 moles in a litre are a little below zero, inside a grey band. The points at 0.05 and 0.1 lie far below the band, at minus 7 and minus 13.4.": "Hiệu giữa đường thẳng và bảng, từ cộng 4 đến trừ 14, theo căn bậc hai của nồng độ. Ba điểm đầu ở 0. Các điểm ở 0,005 và 0,01 mol/L nằm dưới 0 một chút, trong một dải xám. Các điểm ở 0,05 và 0,1 nằm rất xa bên dưới dải, ở trừ 7 và trừ 13,4."

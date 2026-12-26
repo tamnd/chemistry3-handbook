@@ -1,0 +1,13 @@
+city,state,period,person_years,deaths,deaths_per_1000,PM25_ug_m3,rate_ratio,low,high
+Portage,Wisconsin,1974 to 1989,20224,212,10.5,11.4,1.00,nan,nan
+Topeka,Kansas,1974 to 1989,14967,149,10.0,12.4,1.06,0.86,1.31
+Watertown,Massachusetts,1974 to 1989,18640,238,12.8,15.4,1.06,0.87,1.28
+Harriman,Tennessee,1974 to 1989,16991,219,12.9,20.9,1.19,0.98,1.44
+St. Louis,Missouri,1974 to 1989,16572,267,16.1,19.2,1.15,0.96,1.38
+Steubenville,Ohio,1974 to 1989,16849,279,16.6,29.0,1.31,1.10,1.57
+Portage,Wisconsin,1990 to 1998,11658,264,22.6,10.2,1.00,nan,nan
+Topeka,Kansas,1990 to 1998,9062,184,20.3,13.1,1.01,0.83,1.22
+Watertown,Massachusetts,1990 to 1998,8979,194,21.6,12.1,0.82,0.67,1.00
+Harriman,Tennessee,1990 to 1998,8363,229,27.4,18.1,1.10,0.91,1.33
+St. Louis,Missouri,1990 to 1998,8172,251,30.7,13.4,0.96,0.80,1.15
+Steubenville,Ohio,1990 to 1998,8501,246,28.9,22.0,1.06,0.89,1.27

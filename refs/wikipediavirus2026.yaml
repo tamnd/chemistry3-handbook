@@ -7,3 +7,5 @@ url: "https://en.wikipedia.org/wiki/Virus"
 accessed: 2026-12-23
 open: true
 note: "The size of viruses, most of them between 20 and 300 nm. The papers that the page cites were not opened."
+uses:
+  S15/01: "The size of a virus, for the line of lengths."

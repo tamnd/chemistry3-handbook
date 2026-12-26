@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="244.87pt" viewBox="0 0 378.1 244.87">
 <!-- figure i2-01-four-chains from figs/I2/i2-01-four-chains.py, function four_chains; fig:wer-four-chains -->
-<metadata id="m3-figure">{"name": "i2-01-four-chains", "source": "figs/I2/i2-01-four-chains.py", "function": "four_chains", "labels": ["fig:wer-four-chains"], "sha256": "8f25355e6ae712a279a6e5e706dadd67f0a61da16aa83bba1557c85a6ebe27b7", "kind": "structure", "alt": "Four chains of cobalt. With six ammonia the arms have one, one and four, and all three chlorines are loose. With five, one chlorine sits on the metal and two are loose. With four, two sit on the metal and one is loose. With three ammonia in one arm, two sit on the metal and one is loose. Loose is brown, tight is blue."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-four-chains", "source": "figs/I2/i2-01-four-chains.py", "function": "four_chains", "labels": ["fig:wer-four-chains"], "sha256": "f66ff17953c604dc6847a8df59c53d31c327090f5e6a44bb131abfdabfb950d3", "kind": "structure", "alt": "Four chains of cobalt. With six ammonia the arms have one, one and four, and all three chlorines are loose. With five, one chlorine sits on the metal and two are loose. With four, two sit on the metal and one is loose. With three ammonia in one arm, two sit on the metal and one is loose. Loose is brown, tight is blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

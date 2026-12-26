@@ -1,0 +1,12 @@
+key: bionumbershydrophobic2026
+type: web
+title: "Cell Biology by the Numbers: What is the energy scale associated with the hydrophobic effect?"
+publisher: BioNumbers
+year: 2026
+url: "https://book.bionumbers.org/what-is-the-energy-scale-associated-with-the-hydrophobic-effect/"
+accessed: 2026-12-24
+open: true
+note: "The page gives about 10 kJ/mol for each square nanometre and a count of the directions that a molecule of water loses at an oily wall."
+uses:
+  B1/02: "The count of directions at the wall, the price of a square nanometre, and a page for further reading."
+  B1/05: "The price of a square nanometre of oily surface."

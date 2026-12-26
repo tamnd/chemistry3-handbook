@@ -1,0 +1,13 @@
+key: rossman2025
+type: web
+authors: [G. R. Rossman]
+title: Mineral Spectroscopy Server
+publisher: California Institute of Technology
+year: 2025
+doi: 10.7907/jywr-qq57
+url: http://minerals.gps.caltech.edu
+accessed: 2026-12-24
+open: true
+note: "Measured spectra of minerals as numbers. Licence CC BY-NC 4.0. Nine spectra of ruby, emerald, red spinel and chrysoberyl between 379 and 781 nm are in data/I2/chromium-stones. The page was last changed in May 2025."
+uses:
+  I2/05: "The measured spectra of the four stones with chromium, and of one ruby at 27, 300 and 600 °C."

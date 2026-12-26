@@ -1,0 +1,15 @@
+key: itatani2004
+type: article
+authors: [J. Itatani, J. Levesque, D. Zeidler, Hiromichi Niikura, H. Pépin, J. C. Kieffer, P. B. Corkum, D. M. Villeneuve]
+title: "Tomographic imaging of molecular orbitals"
+journal: Nature
+volume: 432
+pages: "867-871"
+year: 2004
+doi: 10.1038/nature03183
+url: https://doi.org/10.1038/nature03183
+accessed: 2026-12-24
+open: false
+note: "We read the abstract only. It tells that the highest occupied orbital of N2 was reconstructed from the harmonics that very short laser pulses make in aligned molecules."
+uses:
+  Q1/14: "The picture that looks like the highest orbital of nitrogen, and what was compared to get it."

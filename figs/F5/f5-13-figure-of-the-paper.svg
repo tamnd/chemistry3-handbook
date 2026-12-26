@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure f5-13-figure-of-the-paper from figs/F5/f5-13-rebuild.py, function paper; fig:onc-paper -->
-<metadata id="m3-figure">{"name": "f5-13-figure-of-the-paper", "source": "figs/F5/f5-13-rebuild.py", "function": "paper", "labels": ["fig:onc-paper"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "graph", "alt": "Three plots with 18 dots each. A: the mean rate, from 7 to 22 micromole per litre per minute, against the dye at the start, from 11 to 67 micromole per litre, with a bent curve. B: the start divided by the rate, from 1.5 to 3.1 minutes, against the start, with a rising straight line. C: the mean rate against the logarithm of start over left divided by the time, from 0.38 to 0.93 per minute, with a falling straight line."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-figure-of-the-paper", "source": "figs/F5/f5-13-rebuild.py", "function": "paper", "labels": ["fig:onc-paper"], "sha256": "559bd36269d23db68c45d2e55e15a1919724685bd78c116099aaebb02764b553", "kind": "graph", "alt": "Three plots with 18 dots each. A: the mean rate, from 7 to 22 micromole per litre per minute, against the dye at the start, from 11 to 67 micromole per litre, with a bent curve. B: the start divided by the rate, from 1.5 to 3.1 minutes, against the start, with a rising straight line. C: the mean rate against the logarithm of start over left divided by the time, from 0.38 to 0.93 per minute, with a falling straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

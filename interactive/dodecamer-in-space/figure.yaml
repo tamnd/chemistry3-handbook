@@ -1,0 +1,44 @@
+# B1, chapter 12. The helix 1BNA to turn. The readout is the angle between the way you look and the way into the middle of the wide groove.
+# The still picture is figs/B1/b1-12-dodecamer-in-space.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -105
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+readout:
+  - key: away
+    label: {en: "Angle to the view into the wide groove", vi: "Góc so với hướng nhìn vào rãnh rộng"}
+    unit: "°"
+    digits: 0
+say:
+  wide:
+    en: "At half height you look into the wide groove. The edges of the bases are open to you."
+    vi: "Ở giữa chiều cao, bạn nhìn vào rãnh rộng. Mép của các base hướng về phía bạn."
+  narrow:
+    en: "At half height you look into the narrow groove. The two bands are close to each other."
+    vi: "Ở giữa chiều cao, bạn nhìn vào rãnh hẹp. Hai dải nằm gần nhau."
+  side:
+    en: "At half height a band is in front of you. Turn on: on one side comes the wide groove, on the other side the narrow one."
+    vi: "Ở giữa chiều cao, một dải nằm ngay trước mặt bạn. Hãy xoay tiếp: một phía là rãnh rộng, phía kia là rãnh hẹp."
+  above:
+    en: "You look along the axis. The bars turn like the steps of a stair, and the bands make a circle."
+    vi: "Bạn nhìn dọc theo trục. Các thanh xoay như bậc cầu thang, và hai dải tạo thành một vòng tròn."
+# From a second program (Python): the way into the groove was found from the places of the atoms C1' and of the middle of each pair.
+checks:
+  - in: {turn: -105, tilt: 0}
+    out: {away: 0.0, say: wide}
+  - in: {turn: 75, tilt: 10}
+    out: {away: 180.0, say: narrow}
+  - in: {turn: 170, tilt: -20}
+    out: {away: 85.0, say: side}
+  - in: {turn: 20, tilt: 90}
+    out: {away: 125.0, say: above}

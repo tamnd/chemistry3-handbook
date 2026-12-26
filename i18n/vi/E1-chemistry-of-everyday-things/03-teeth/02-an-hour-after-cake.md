@@ -79,7 +79,7 @@ Số phút của Ben gấp mười lần của Anna, với cùng một lượng 
 :::
 
 ::: figure fig:tee-ten {fig=e1-03-cake-or-ten-sweets width=1 interactive=snack-planner}
-Cùng mười viên kẹo, tất cả lúc bốn giờ hoặc cứ mười lăm phút một viên. Bên phải là số phút ở dưới pH 5,5. Đường cong của một viên kẹo là đường cong ở @fig:tee-curve. Trên trang web bạn chọn số viên và khoảng cách giữa chúng.
+Cùng mười viên kẹo, tất cả lúc 16 giờ hoặc cứ mười lăm phút một viên. Bên phải là số phút ở dưới pH 5,5. Đường cong của một viên kẹo là đường cong ở @fig:tee-curve. Trên trang web bạn chọn số viên và khoảng cách giữa chúng.
 :::
 
 Vậy "bao nhiêu lần" quan trọng hơn "bao nhiêu". Một cốc nước quả uống cùng bữa ăn là một lần giảm. Cũng chừng ấy nước quả trong chai mà một em nhỏ mút hàng giờ là một buổi chiều như của Ben.

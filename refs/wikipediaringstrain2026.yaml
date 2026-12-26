@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Ring_strain
 accessed: 2026-12-23
 open: true
 note: "Read for the table of ring strains and for the theory of Adolf von Baeyer, who took all rings to be flat."
+uses:
+  O3/02: "A table of strain with another reference."

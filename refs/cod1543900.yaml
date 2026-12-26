@@ -1,0 +1,11 @@
+key: cod1543900
+type: web
+title: "Crystallography Open Database, entry 1543900: magnesium chromite, MgCr2O4"
+publisher: Crystallography Open Database
+year: 2016
+url: https://www.crystallography.net/cod/1543900.html
+accessed: 2026-12-24
+open: true
+note: "F d -3 m, a = 832.88 pm, measured at 293 K. From S. C. Tarantino and others, IUCrJ 3, 2016, pages 354 to 366."
+uses:
+  I2/07: "The spinel cell of the chapter: four oxygen at 196.6 pm from magnesium, six at 199.3 pm from chromium, computed from the cell."

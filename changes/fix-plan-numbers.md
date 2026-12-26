@@ -1,1 +1,0 @@
-- Fixed: The plans of twelve volumes name the right volumes. They still had numbers from an older list of the school volumes, such as S15 for density and S18 for logarithms.

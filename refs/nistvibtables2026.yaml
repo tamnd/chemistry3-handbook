@@ -1,0 +1,12 @@
+key: nistvibtables2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: vibrational energy levels of heavy water, ammonia, methane, ethane, ethene, propane, methanol and their heavy twins"
+authors: [Takehiko Shimanouchi]
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/
+accessed: 2026-12-25
+open: true
+note: "The tables of T. Shimanouchi (1972) on the pages of D2O, HDO, NH3, CH4, CD4, C2H6, C2H4, C3H8, CH3OH and CH3OD, opened one by one. For ammonia the two numbers of each vibration are levels, one that is even and one that is odd under the turn of the umbrella. The year is the year of reading."
+uses:
+  P5/06: "The places of the dances of heavy and half heavy water, ammonia, methane, ethane, ethene, propane, methanol and methanol with one D."

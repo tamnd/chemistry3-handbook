@@ -1,7 +1,7 @@
 ---
 title: Những đoạn phim chạy ngược
 source: content/P3-chemical-thermodynamics/04-the-one-way-street/01-films-that-run-back.md
-source_hash: 49dd06a5
+source_hash: 636cc65a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Bây giờ ba chữ "tự xảy ra" có nghĩa rõ ràng cho cả tập. Một b
 
 Một câu nói về nhiệt đi sang phía ấm, câu kia nói về động cơ. Đó là hai định luật hay một? Giả sử có người sở hữu một chiếc máy vi phạm câu của Clausius, và hãy xem ta ráp được gì với nó.
 
-::: derivation der:one-kelvin-from-clausius (Câu này đổ thì câu kia cũng đổ) {lean="none: hai chiếc máy đứng cạnh nhau và một phép cộng"}
+::: derivation der:one-kelvin-from-clausius (Câu này đổ thì câu kia cũng đổ)
 Lấy một nguồn nóng và một nguồn lạnh, đặt giữa chúng một động cơ bình thường. Mỗi vòng, nó lấy 100 J từ nguồn nóng, sinh 30 J công và cho nguồn lạnh 70 J. Sổ của nó khớp: $100 - 30 - 70 = 0$.
 
 Bên cạnh là chiếc máy bị cấm. Mỗi vòng, nó chuyển 70 J từ nguồn lạnh sang nguồn nóng, và không có gì khác xảy ra.
@@ -70,6 +70,10 @@ Bên cạnh là chiếc máy bị cấm. Mỗi vòng, nó chuyển 70 J từ ngu
 Vẽ một ranh giới quanh cả hai chiếc máy. Nguồn lạnh nhận 70 J và cho 70 J, nên sau mỗi vòng nó vẫn như trước. Nguồn nóng cho 100 J và nhận lại 70 J, nên nó mất 30 J. Công là 30 J. Nhìn từ bên ngoài, cặp máy này lấy 30 J từ một nguồn và biến toàn bộ thành công, hết vòng này đến vòng khác. Đó chính là con tàu. Nó vi phạm câu của Kelvin.
 
 Vậy ai phá được câu thứ nhất thì phá được câu thứ hai. Các con số không quan trọng: động cơ nào cũng được, miễn là nó có cho nguồn lạnh một ít nhiệt.
+:::
+
+::: lean der:one-kelvin-from-clausius
+**Máy tính đã kiểm tra điều này.** Trong bài, ta dùng 100 J, 30 J và 70 J. Lean đã kiểm tra cho mọi động cơ và mọi chiếc máy bị cấm. Nếu một chiếc máy chuyển quá ít trong một vòng thì nó chạy nhiều vòng hơn. Lean coi bốn điều là đã cho. Chỉ có hai nguồn nhiệt, và sau những vòng trọn vẹn thì máy có năng lượng như trước, nên công của nó đến từ hai lượng nhiệt. Hai chiếc máy được phép đứng cạnh nhau. Có ai đó có một động cơ sinh công. Và câu của Kelvin đúng. Điều cuối cùng là một định luật của thiên nhiên, và Lean không chứng minh nó.
 :::
 
 @fig:one-one-forbids-the-other vẽ cặp máy này. @exr:one-clausius-gives-kelvin hỏi nửa còn lại: từ một chiếc máy vi phạm câu của Kelvin, bạn ráp ra một chiếc vi phạm câu của Clausius. Khi ấy hai câu là một định luật mặc hai bộ áo.

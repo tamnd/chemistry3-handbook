@@ -1,0 +1,13 @@
+id: 2-methylpropan-2-amine
+name: 2-methylpropan-2-amine
+formula: C4H11N
+charge: 0
+smiles: "CC(C)(C)N"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, 0.5]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]

@@ -1,0 +1,13 @@
+key: guan2015
+type: article
+authors: [Y. Guan, Q. Zhu, D. Huang, S. Zhao, L. Jan Lo, J. Peng]
+title: "An equation to estimate the difference between theoretically predicted and SDS PAGE-displayed molecular weights for an acidic peptide"
+journal: Scientific Reports
+volume: 5
+year: 2015
+pages: "13370"
+doi: 10.1038/srep13370
+open: true
+note: "The abstract was read. Licence CC BY 4.0."
+uses:
+  B1/13: "Acid proteins stand too high on a gel."

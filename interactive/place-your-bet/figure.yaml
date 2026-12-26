@@ -10,7 +10,7 @@ inputs:
     step: 1
     start: 2
   - key: far
-    label: {en: "Distance of the ions in the red solid", vi: "Khoảng cách các ion trong chất rắn đỏ"}
+    label: {en: "Distance of the ions in the red solid", vi: "Khoảng cách các ion trong chất rắn màu đỏ"}
     unit: "pm"
     min: 380
     max: 460
@@ -29,7 +29,7 @@ readout:
     unit: "kJ/mol"
     digits: 0
   - key: loss
-    label: {en: "What the crystal loses", vi: "Phần tinh thể mất đi"}
+    label: {en: "What the crystal loses", vi: "Phần mà mạng mất đi"}
     unit: "kJ/mol"
     digits: 0
   - key: end
@@ -42,10 +42,10 @@ say:
     vi: "Cao hơn hẳn con đường của oxygen. Người cẩn thận sẽ không cược vào khí này."
   near:
     en: "Close to oxygen. The estimate itself is no better than some tens of kJ/mol. So the bet is open, and only an experiment decides."
-    vi: "Gần với oxygen. Bản thân ước tính cũng chỉ chắc tới vài chục kJ/mol. Vậy ván cược còn ngỏ, và chỉ thí nghiệm mới quyết định."
+    vi: "Gần với oxygen. Bản thân ước tính cũng chỉ chắc tới vài chục kJ/mol. Vậy lần đánh cược còn bỏ ngỏ, và chỉ thí nghiệm mới quyết định."
   lower:
     en: "Lower than oxygen. On this account the gas should give its electron even more easily."
-    vi: "Thấp hơn oxygen. Tính như vậy, khí này còn nhường electron dễ hơn."
+    vi: "Thấp hơn oxygen. Tính như vậy, khí này còn cho electron dễ hơn."
 # From a second program (Python). By hand for xenon: 12.1298 - 12.0697 = 0.0601 eV, times 96.485 is 5.8; 530.5 - 507.4 = 23.1.
 checks:
   - in: {who: 4, far: 420, wider: 5}

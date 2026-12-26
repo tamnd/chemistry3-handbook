@@ -9,7 +9,7 @@ inputs:
     start: 2
 readout:
   - key: ts
-    label: {en: "Steepest moment, in 1/(<var>k</var> <var>a</var>₀)", vi: "Lúc dốc nhất, theo 1/(<var>k</var> <var>a</var>₀)"}
+    label: {en: "Steepest moment, in 1/(<var>k</var> <var>a</var>₀)", vi: "Thời điểm dốc nhất, theo 1/(<var>k</var> <var>a</var>₀)"}
     digits: 1
   - key: four
     label: {en: "Reacted at the time 4 (percent)", vi: "Đã phản ứng ở thời điểm 4 (phần trăm)"}
@@ -17,7 +17,7 @@ readout:
 say:
   soon:
     en: "Much helper: the steep part comes at once."
-    vi: "Nhiều chất tự giúp: đoạn dốc đến ngay."
+    vi: "Nhiều chất tiếp sức: đoạn dốc đến ngay."
   wait:
     en: "A wait, and then the same steep part as before."
     vi: "Phải chờ, rồi vẫn là đoạn dốc như trước."

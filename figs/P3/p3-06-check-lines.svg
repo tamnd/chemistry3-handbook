@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.02pt" height="198.07pt" viewBox="0 0 298.02 198.07">
 <!-- figure p3-06-check-lines from figs/P3/p3-06-check-lines.py, function which; fig:gib-check-lines -->
-<metadata id="m3-figure">{"name": "p3-06-check-lines", "source": "figs/P3/p3-06-check-lines.py", "function": "which", "labels": ["fig:gib-check-lines"], "sha256": "9a8aa744a9da3ac7affe9ea5c112533813216193268d08d2bc234c10ee6da0cf", "kind": "graph", "alt": "Three straight lines of the Gibbs energy against the temperature from 100 to 320 kelvin, with the numbers 1, 2 and 3. Line 1 is the flattest, line 3 the steepest. Lines 1 and 2 cross at 180 kelvin, lines 2 and 3 at 240 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-check-lines", "source": "figs/P3/p3-06-check-lines.py", "function": "which", "labels": ["fig:gib-check-lines"], "sha256": "24059a1bed9c4fe58cf0fbd33db36b62e63d0889e60fb4a9c38a2b20cb6268a0", "kind": "graph", "alt": "Three straight lines of the Gibbs energy against the temperature from 100 to 320 kelvin, with the numbers 1, 2 and 3. Line 1 is the flattest, line 3 the steepest. Lines 1 and 2 cross at 180 kelvin, lines 2 and 3 at 240 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

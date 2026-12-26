@@ -1,0 +1,14 @@
+key: tipper1965
+type: article
+authors: [Donald J. Tipper, Jack L. Strominger]
+title: "Mechanism of action of penicillins: a proposal based on their structural similarity to acyl-D-alanyl-D-alanine"
+journal: Proceedings of the National Academy of Sciences
+volume: 54
+number: 4
+year: 1965
+pages: 1133-1141
+doi: 10.1073/pnas.54.4.1133
+open: true
+note: "We read the title only."
+uses:
+  O2/14: "Penicillin looks like the end of the peptide in the wall."

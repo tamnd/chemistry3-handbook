@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-03-stretch-a-sock from figs/S1/s1-03-stretch-a-sock.py, function stretch; fig:fee-stretch-a-sock -->
-<metadata id="m3-figure">{"name": "s1-03-stretch-a-sock", "source": "figs/S1/s1-03-stretch-a-sock.py", "function": "stretch", "labels": ["fig:fee-stretch-a-sock"], "sha256": "348e36584921fb5101103c3112a828685d6e0c23e1d6f2921b1b25c4c51d3960", "kind": "story", "alt": "Three pictures of two hands with a violet sock. One: the sock is short. Two: the hands pull it at its two ends, and the sock is long and thin. Three: the hands have come together, and the sock is as short as before."}</metadata>
+<metadata id="m3-figure">{"name": "s1-03-stretch-a-sock", "source": "figs/S1/s1-03-stretch-a-sock.py", "function": "stretch", "labels": ["fig:fee-stretch-a-sock"], "sha256": "ee7f1df3392b70d114eced74e50e6ab5592f5c3ae19c7f2966b62290a89a8c88", "kind": "story", "alt": "Three pictures of two hands with a violet sock. One: the sock is short. Two: the hands pull it at its two ends, and the sock is long and thin. Three: the hands have come together, and the sock is as short as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ Two shorthands save ink in this chapter. A(1) stands for $\phi_\mathrm{A}(1)$, t
 *What we know.* The functions are those of unchanged hydrogen atoms. One electron in $\psi_+$ has −1.1385 hartree there, its motion and the pull of both protons. The push of the protons is $1/1.6 = 0.6250$. The push of the two clouds on each other is an area as well, over the places of both electrons. A program finds 0.5530 for it.
 
 *The calculation.*
-$$ E = 2 \times (-1.1385) + 0.6250 + 0.5530 = -1.0990 . $$
+$$ E = 2 \times (\qty{-1.1385}{}) + \qty{0.6250}{} + \qty{0.5530}{} = -\qty{1.0990}{} . $$
 
 *The answer.* Two free atoms have −1. So the molecule lies 0.099 hartree below them, and that is 2.70 eV.
 

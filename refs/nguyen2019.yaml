@@ -1,0 +1,15 @@
+key: nguyen2019
+type: article
+authors: [Michael H. L. Nguyen, Mitchell DiPasquale, Brett W. Rickeard, Milka Doktorova, Frederick A. Heberle, Haden L. Scott, Francisco N. Barrera, Graham Taylor, Charles P. Collier, Christopher B. Stanley, John Katsaras, Drew Marquardt]
+title: "Peptide-Induced Lipid Flip-Flop in Asymmetric Liposomes Measured by Small Angle Neutron Scattering"
+journal: "Langmuir"
+volume: 35
+number: 36
+year: 2019
+pages: "11735-11744"
+doi: 10.1021/acs.langmuir.9b01625
+url: https://www.osti.gov/pages/servlets/purl/1561589
+open: true
+note: "Read as the manuscript of the authors at OSTI. It has half-lives for the change of the layer, 8.5 hours, 140 hours and more than 1000 hours, from its own work and from other papers."
+uses:
+  B1/11: "How slowly a lipid changes its layer."

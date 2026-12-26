@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="147.67pt" viewBox="0 0 376.91 147.67">
 <!-- figure i2-01-more-ions-more-current from figs/I2/i2-01-more-ions-more-current.py, function more_ions_more_current; fig:wer-more-ions -->
-<metadata id="m3-figure">{"name": "i2-01-more-ions-more-current", "source": "figs/I2/i2-01-more-ions-more-current.py", "function": "more_ions_more_current", "labels": ["fig:wer-more-ions"], "sha256": "77d2ec38f0da64efd743d603b62776c609a6b543a10ca25bdb6a74d78bd1d7c1", "kind": "particles", "alt": "Three boxes with five formula units each. In the first, five large pieces with charge plus and five small minus ions, together 10. In the second, five large pieces with charge 2 plus and ten small minus ions, together 15. In the third, five large pieces with charge 3 plus and fifteen small minus ions, together 20."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-more-ions-more-current", "source": "figs/I2/i2-01-more-ions-more-current.py", "function": "more_ions_more_current", "labels": ["fig:wer-more-ions"], "sha256": "221007ec3e07d05fd812091d4b1d7578726de00e85b728ac9ba9e427b6d0d112", "kind": "particles", "alt": "Three boxes with five formula units each. In the first, five large pieces with charge plus and five small minus ions, together 10. In the second, five large pieces with charge 2 plus and ten small minus ions, together 15. In the third, five large pieces with charge 3 plus and fifteen small minus ions, together 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,20 @@
+key: gaur1982acrylic
+type: article
+authors:
+  - "Umesh Gaur"
+  - "Suk-fai Lau"
+  - "Brent B. Wunderlich"
+  - "Bernhard Wunderlich"
+title: "Heat Capacity and Other Thermodynamic Properties of Linear Macromolecules. VI. Acrylic Polymers"
+journal: "Journal of Physical and Chemical Reference Data"
+volume: "11"
+number: "4"
+year: 1982
+pages: "1065-1089"
+doi: "10.1063/1.555671"
+url: "https://srd.nist.gov/JPCRD/jpcrd209.pdf"
+accessed: 2026-12-25
+open: true
+note: "Read: Table 4, for poly(methyl methacrylate)."
+uses:
+  M1/08: "The entropy of the polymer at 298.15 K."

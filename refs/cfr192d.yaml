@@ -1,0 +1,11 @@
+key: cfr192d
+type: web
+title: "Criteria for cathodic protection and determination of measurements, 49 CFR part 192, Appendix D"
+publisher: "Legal Information Institute, Cornell Law School"
+year: 2026
+url: https://www.law.cornell.edu/cfr/text/49/appendix-D_to_part_192
+accessed: 2026-12-24
+open: true
+note: "The rule of the United States for steel pipes in the ground: -0.85 V against copper and copper sulfate, or a shift of 0.100 V; the values of the other half cells; the warning about aluminium below -1.20 V."
+uses:
+  P7/12: "How far a pipe must be pulled down, on which scale, and why too low is bad for aluminium."

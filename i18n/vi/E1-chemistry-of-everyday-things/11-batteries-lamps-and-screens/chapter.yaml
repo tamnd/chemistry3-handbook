@@ -1,0 +1,11 @@
+title: Pin, đèn và màn hình
+budget: 42
+concepts: [phosphor, lithium-ion-cell]
+figures: [e1-11-lamp-off-lamp-on, e1-11-tank-or-loop, e1-11-battery-unrolled, e1-11-ions-in-layers, e1-11-commuting-ions, e1-11-battery-in-three-views, e1-11-one-gram-of-lithium, e1-11-why-lithium, e1-11-old-cell-new-cell, e1-11-volts-while-it-empties, e1-11-skin-on-the-carbon, e1-11-five-hundred-charges, e1-11-cold-phone, e1-11-four-rules-for-care, e1-11-swollen-battery, e1-11-where-batteries-go, e1-11-button-cell-locked, e1-11-three-kinds-of-lamp, e1-11-step-in-a-crystal, e1-11-height-to-colour, e1-11-why-blue-was-hard, e1-11-energy-of-a-lamp, e1-11-broken-lamp, e1-11-lamp-cut-open, e1-11-phosphor-grain, e1-11-white-from-two, e1-11-three-lights-three-spectra, e1-11-warm-white-cool-white, e1-11-box-of-a-lamp, e1-11-bill-of-a-year, e1-11-points-of-a-screen, e1-11-yellow-that-is-not-there, e1-11-three-whites, e1-11-liquid-crystal-gate, e1-11-points-that-glow, e1-11-quantum-dot-sizes, e1-11-blue-light-and-sleep, e1-11-lab-film-frames, e1-11-lab-film-page, e1-11-problem-four-spectra, e1-11-problem-two-batteries, e1-11-summary-ion-electron-photon]
+sims: []
+data: [cell-ageing]
+sources: [doelighting2021, epabattery2026, epabatteryfaq2026, fdnypassover2026, flowers2019, garnett1992, haagen2019, hong2022, humberside2019, luh2024, neicolor2026, nhlbisleep2022, nhsburns2026, nigmscircadian2025, nobelchemistry2000, nobelchemistry2019, nobelchemistry2019background, nobelchemistry2023, nobelphysics1991, nobelphysics2014, nobelphysics2014background, poisoncontrolbattery2026, poisoncontrolcfl2026, preger2020, rodscones2026, tan2021, usfabattery2026, usfabatterycommunity2026, zhu2022]
+source: content/E1-chemistry-of-everyday-things/11-batteries-lamps-and-screens/chapter.yaml
+source_hash: 58c75403
+translator: agent:vi-2026-12
+reviewed_by: ""

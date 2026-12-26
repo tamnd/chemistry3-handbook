@@ -1,1 +1,0 @@
-- Safety: The books use chb 0.1.15. A box in the PDF does not lose lines at the foot of a page: a safety box in a lab goes on over the end of the page, and a box goes on to a page with room for it. `chb build` fails when a box still runs over the foot.

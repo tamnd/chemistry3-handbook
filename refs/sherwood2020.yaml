@@ -1,0 +1,23 @@
+key: sherwood2020
+type: article
+authors:
+  - "S. C. Sherwood"
+  - "M. J. Webb"
+  - "J. D. Annan"
+  - "K. C. Armour"
+  - "P. M. Forster"
+  - "J. C. Hargreaves"
+  - "G. Hegerl"
+  - "S. A. Klein"
+  - "and others"
+title: "An Assessment of Earth's Climate Sensitivity Using Multiple Lines of Evidence"
+journal: "Reviews of Geophysics"
+volume: "58"
+number: "4"
+year: 2020
+pages: "e2019RG000678"
+doi: "10.1029/2019RG000678"
+open: true
+note: "Free to read. Read in parts: the abstract, the summaries, and the tables of the feedbacks."
+uses:
+  E2/06: "The range for a doubling, 2.6 to 3.9 degrees, and the single feedbacks."

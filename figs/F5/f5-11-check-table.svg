@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="131.12pt" viewBox="0 0 310.41 131.12">
 <!-- figure f5-11-check-table from figs/F5/f5-11-lists.py, function check; fig:gph-check-table -->
-<metadata id="m3-figure">{"name": "f5-11-check-table", "source": "figs/F5/f5-11-lists.py", "function": "check", "labels": ["fig:gph-check-table"], "sha256": "c89655b9131a033d00011e3bdceda26043915ade98d550fcd92a045cfaac673c", "kind": "drawing", "alt": "A table of neighbours. Atom 1, a carbon, has the neighbour 2. Atom 2, a carbon, has 1, 3 with the sign of a double bond, and 4. Atom 3, an oxygen, has 2 with the sign of a double bond. Atom 4, an oxygen, has 2."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-check-table", "source": "figs/F5/f5-11-lists.py", "function": "check", "labels": ["fig:gph-check-table"], "sha256": "8672920a23b9f0d04f0c75372a8b74ff2912f9958bc2e4c03208b5b1e633e820", "kind": "drawing", "alt": "A table of neighbours. Atom 1, a carbon, has the neighbour 2. Atom 2, a carbon, has 1, 3 with the sign of a double bond, and 4. Atom 3, an oxygen, has 2 with the sign of a double bond. Atom 4, an oxygen, has 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 # a generator with a fixed start, so each molecule has the same life each time. The still picture is figs/P4/p4-09-follow-one-molecule.py.
 inputs:
   - key: q
-    label: {en: "Pressure, as a power of ten in pascals", vi: "Áp suất, viết theo số mũ của mười, đơn vị pascal"}
+    label: {en: "Pressure, as a power of ten in pascals", vi: "Áp suất, luỹ thừa của mười (pascal)"}
     min: 3
     max: 5
     step: 0.5
@@ -14,33 +14,33 @@ inputs:
     step: 1
     start: 16
   - key: show
-    label: {en: "Go on to hit number", vi: "Đi tới lần va chạm thứ"}
+    label: {en: "Go on to hit number", vi: "Đi tới cú va thứ"}
     min: 1
     max: 180
     step: 1
     start: 5
 readout:
   - key: hits
-    label: {en: "Hits so far", vi: "Số lần va chạm đến lúc này"}
+    label: {en: "Hits so far", vi: "Số cú va đến lúc này"}
     digits: 0
   - key: time
     label: {en: "Time", vi: "Thời gian"}
     unit: "ns"
     digits: 1
   - key: mean
-    label: {en: "Mean life of very many such molecules", vi: "Thời gian sống trung bình của rất nhiều phân tử như vậy"}
+    label: {en: "Mean life of very many such molecules", vi: "Thời gian tồn tại trung bình của rất nhiều phân tử như vậy"}
     unit: "ns"
     digits: 1
 say:
   cool:
     en: "The molecule is cool. It cannot open now. It waits for the next hit."
-    vi: "Phân tử đang nguội. Lúc này nó không thể mở ra. Nó chờ lần va chạm kế tiếp."
+    vi: "Phân tử đang nguội. Lúc này nó không thể mở ra. Nó đợi cú va tiếp theo."
   hot:
     en: "The molecule is hot. Will it open, or will the next hit come first?"
-    vi: "Phân tử đang nóng. Nó sẽ mở ra, hay lần va chạm kế tiếp đến trước?"
+    vi: "Phân tử đang nóng. Nó sẽ mở ra, hay cú va tiếp theo đến trước?"
   apart:
     en: "It opened after {hits} hits. Take another molecule, or another pressure."
-    vi: "Nó đã mở ra sau {hits} lần va chạm. Hãy chọn một phân tử khác, hoặc một áp suất khác."
+    vi: "Nó đã mở ra sau {hits} cú va. Hãy chọn một phân tử khác, hoặc một áp suất khác."
 checks:
   - in: {q: 3, n: 16, show: 5}
     out: {p: 1000, hits: 5, time: 80.3527037706, mean: 122.285714286, say: cool}

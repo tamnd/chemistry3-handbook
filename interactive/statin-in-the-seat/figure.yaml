@@ -1,0 +1,65 @@
+# B1, chapter 9. A statin on the seat of the substrate, from the crystal 1HWK, to turn. A switch takes the copied part away. The still picture is
+# figs/B1/b1-09-statin-in-the-seat.py.
+uses: space
+inputs:
+  - key: copy
+    label: {en: "Copied part: 0 is away, 1 is there", vi: "Phần sao chép: 0 là bỏ đi, 1 là có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: mark
+    label: {en: "Marked neighbour", vi: "Láng giềng được đánh dấu"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+readout:
+  - key: length
+    label: {en: "Marked distance", vi: "Khoảng cách được đánh dấu"}
+    unit: "nm"
+    digits: 2
+say:
+  copied:
+    en: "This neighbour holds the copied part, the end that looks like the half finished stage."
+    vi: "Láng giềng này giữ phần sao chép, đầu trông giống giai đoạn nửa chừng của phản ứng."
+  rest:
+    en: "Serine 565 holds the rest of the statin. This part resembles nothing in the substrate."
+    vi: "Serine 565 giữ phần còn lại của statin. Phần này không giống gì trong cơ chất."
+  gone:
+    en: "The copied part is away. Look how many side chains now point into an empty place."
+    vi: "Phần sao chép đã bỏ đi. Hãy xem bao nhiêu mạch bên giờ chỉ vào một chỗ trống."
+# From the places in the data file, before any turn (Python).
+checks:
+  - in: {copy: 1, mark: 1, turn: 0, tilt: 0}
+    out: {length: 0.27, say: copied}
+  - in: {copy: 1, mark: 2, turn: 0, tilt: 0}
+    out: {length: 0.28, say: copied}
+  - in: {copy: 1, mark: 3, turn: 0, tilt: 0}
+    out: {length: 0.28, say: copied}
+  - in: {copy: 1, mark: 4, turn: 0, tilt: 0}
+    out: {length: 0.30, say: copied}
+  - in: {copy: 1, mark: 5, turn: 0, tilt: 0}
+    out: {length: 0.28, say: copied}
+  - in: {copy: 1, mark: 6, turn: 0, tilt: 0}
+    out: {length: 0.27, say: copied}
+  - in: {copy: 1, mark: 7, turn: 0, tilt: 0}
+    out: {length: 0.30, say: copied}
+  - in: {copy: 1, mark: 8, turn: 0, tilt: 0}
+    out: {length: 0.29, say: rest}
+  - in: {copy: 0, mark: 1, turn: 45, tilt: 0}
+    out: {length: 0.27, say: gone}
+  - in: {copy: 0, mark: 8, turn: 0, tilt: 0}
+    out: {length: 0.29, say: gone}

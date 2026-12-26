@@ -1,0 +1,12 @@
+key: curie1923
+type: book
+authors: [Marie Curie]
+title: "Pierre Curie, with autobiographical notes"
+publisher: "Macmillan, New York"
+year: 1923
+url: "https://www.gutenberg.org/ebooks/69617"
+accessed: 2026-12-24
+open: true
+note: "Translated by Charlotte and Vernon Kellogg. Read as the text of Project Gutenberg, which keeps the page numbers of the book."
+uses:
+  F6/11: "The shed, the work on the ore, the evening visits and the bicycles, as Marie Curie tells them."

@@ -27,16 +27,16 @@ readout:
 say:
   end:
     en: "An end of the line. It has a neighbour on one side only, so it cannot fall apart into two on this map."
-    vi: "Đây là một đầu của đường. Nó chỉ có hàng xóm ở một phía, nên trên bản đồ này nó không tách thành hai được."
+    vi: "Đây là một đầu của đường. Nó chỉ có láng giềng ở một phía, nên trên bản đồ này nó không tách thành hai được."
   hill:
     en: "A hill. The point lies above the straight line between its neighbours. It can fall apart into them. The map does not say how fast."
-    vi: "Một ngọn đồi. Điểm nằm trên đoạn thẳng nối hai hàng xóm. Nó có thể tách thành hai chất đó. Bản đồ không nói nhanh hay chậm."
+    vi: "Một ngọn đồi. Điểm nằm trên đoạn thẳng nối hai láng giềng. Nó có thể tách thành hai chất đó. Bản đồ không nói nhanh hay chậm."
   valley:
     en: "A valley. The point lies below the straight line between its neighbours. They can turn into it, and it does not fall apart into them."
-    vi: "Một thung lũng. Điểm nằm dưới đoạn thẳng nối hai hàng xóm. Chúng có thể thành nó, còn nó không tách thành chúng."
+    vi: "Một thung lũng. Điểm nằm dưới đoạn thẳng nối hai láng giềng. Chúng có thể thành nó, còn nó không tách thành chúng."
   number:
     en: "Read the number and the height. For the upper species of chlorine this page says no more."
-    vi: "Hãy đọc số oxi hoá và độ cao. Với các tiểu phân phía trên của chlorine, trang này không nói thêm."
+    vi: "Hãy đọc số oxi hoá và độ cao. Với các dạng phía trên của chlorine, trang này không nói thêm."
 # From a second program (Python, over the data set). By hand for N2: the line from -2 to +1 passes 0.43 + 2/3 x (1.77 - 0.43) = 1.32 V at zero, above the point.
 checks:
   - in: {element: 1, point: 3}

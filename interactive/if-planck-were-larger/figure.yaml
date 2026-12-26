@@ -28,10 +28,10 @@ say:
     vi: "Đây là thế giới của ta, hoặc một thế giới có nguyên tử giống hệt: chỉ bình phương hằng số chia cho khối lượng là quan trọng."
   large:
     en: "Room is dearer here. Atoms are larger, and they hold their electrons less strongly."
-    vi: "Ở đây chỗ ở đắt hơn. Nguyên tử lớn hơn và giữ electron yếu hơn."
+    vi: "Ở đây căn phòng đắt hơn. Nguyên tử lớn hơn và giữ electron yếu hơn."
   small:
     en: "Room is cheaper here. Atoms are smaller, and they hold their electrons more strongly."
-    vi: "Ở đây chỗ ở rẻ hơn. Nguyên tử nhỏ hơn và giữ electron mạnh hơn."
+    vi: "Ở đây căn phòng rẻ hơn. Nguyên tử nhỏ hơn và giữ electron mạnh hơn."
 # By hand. 1.5 and 1: 52.9 * 2.25 = 119.1 pm and 13.6 / 2.25 = 6.0 eV. 0.5 and 1: 13.2 pm and 54.4 eV. 1 and 2: 26.5 pm and 27.2 eV.
 checks:
   - in: {h: 1.5, m: 1}

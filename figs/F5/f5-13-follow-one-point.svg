@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-13-follow-one-point from figs/F5/f5-13-rebuild.py, function follow; fig:onc-follow -->
-<metadata id="m3-figure">{"name": "f5-13-follow-one-point", "source": "figs/F5/f5-13-rebuild.py", "function": "follow", "labels": ["fig:onc-follow"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "drawing", "alt": "On the left plot A with its 18 dots, and one of them has a ring: start 22.00, rate 11.77. An arrow leads to a line of the table rates.csv: 403,179,22.00,11.77,0.703. The 179 has a box. From there an arrow leads to the file readings.csv, where line 179 is 403,48.0,0.2387, between the lines 178 and 180."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-follow-one-point", "source": "figs/F5/f5-13-rebuild.py", "function": "follow", "labels": ["fig:onc-follow"], "sha256": "559bd36269d23db68c45d2e55e15a1919724685bd78c116099aaebb02764b553", "kind": "drawing", "alt": "On the left plot A with its 18 dots, and one of them has a ring: start 22.00, rate 11.77. An arrow leads to a line of the table rates.csv: 403,179,22.00,11.77,0.703. The 179 has a box. From there an arrow leads to the file readings.csv, where line 179 is 403,48.0,0.2387, between the lines 178 and 180."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

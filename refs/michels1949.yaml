@@ -1,0 +1,14 @@
+key: michels1949
+type: article
+authors: [A. Michels, Hub. Wijker, Hk. Wijker]
+title: "Isotherms of argon between 0°C and 150°C and pressures up to 2900 atmospheres"
+journal: Physica
+volume: 15
+issue: 7
+year: 1949
+pages: 627-633
+doi: 10.1016/0031-8914(49)90119-6
+open: false
+note: Only the title was read, in the record of Crossref.
+uses:
+  P6/10: "An example of the measurements behind the tables, title only."

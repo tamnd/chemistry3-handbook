@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a2-07-cloud-against-field from figs/A2/a2-07-cloud-against-field.py, function cloud; fig:shi-cloud-against-field -->
-<metadata id="m3-figure">{"name": "a2-07-cloud-against-field", "source": "figs/A2/a2-07-cloud-against-field.py", "function": "cloud", "labels": ["fig:shi-cloud-against-field"], "sha256": "69ece288987f0421030dca717bc57dff1142e693778101979524154fc5a47da9", "kind": "particles", "alt": "Long arrows go up, the field of the magnet. In the middle a proton sits in a round cloud. A flat loop with arrow heads goes round the cloud, the current. A short arrow at the proton points down, the field of the current. To the right the long arrow and the short arrow stand side by side, and a slightly shorter arrow is what the nucleus feels."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-cloud-against-field", "source": "figs/A2/a2-07-cloud-against-field.py", "function": "cloud", "labels": ["fig:shi-cloud-against-field"], "sha256": "dfee0b2c77e20f96d892892bdd8c20e19075024159c3e40e47abc75fae73fb3e", "kind": "particles", "alt": "Long arrows go up, the field of the magnet. In the middle a proton sits in a round cloud. A flat loop with arrow heads goes round the cloud, the current. A short arrow at the proton points down, the field of the current. To the right the long arrow and the short arrow stand side by side, and a slightly shorter arrow is what the nucleus feels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

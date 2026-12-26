@@ -34,12 +34,12 @@ Four things that hold a negative charge. Each pair compares two acids, and the a
 
 The first question is always: on which atom does the charge sit?
 
-Go *along a row* of the periodic table. Methane, ammonia, water and hydrogen fluoride have about the same size, and their values are about 60, 35, 14.00 and 3.16. The electronegativity rises from 2.55 for carbon to 3.98 for fluorine, and each step to the right makes the acid stronger by ten powers of ten or more. That is why the hydrogens of $\ce{CH3}$ in ethanoic acid stay where they are.
+Go *along a row* of the periodic table. Methane, ammonia, water and hydrogen fluoride have about the same size, and their values are about 56, 35, 14.00 and 3.16. The electronegativity rises from 2.55 for carbon to 3.98 for fluorine, and each step to the right makes the acid stronger by ten powers of ten or more. That is why the hydrogens of $\ce{CH3}$ in ethanoic acid stay where they are.
 
 Now go *down a column*. Sulfur pulls less than oxygen, 2.58 against 3.44. So a thiol, with a group S-H, should be the weaker acid. @fig:whe-down shows that it is the stronger one, each time.
 
 ::: figure fig:whe-down {fig=o1-03-down-the-group width=1}
-Three pairs of acids that differ in one atom. The lower atom of the column makes the stronger acid each time. The value of hydrogen fluoride is from P2, that of hydrogen chloride from a textbook table [@libretextsacids2026], and the others are from IUPAC [@iupac2026].
+Three pairs of acids that differ in one atom. The lower atom of the column makes the stronger acid each time. The value of hydrogen fluoride is from P2, that of hydrogen chloride is rounded from an open table [@reich2024], and the others are from IUPAC [@iupac2026].
 :::
 
 Ethanethiol, $\ce{CH3CH2SH}$, has 10.61 and ethanol has 15.93. That is a factor of 200,000. Two reasons work together. The sulfur atom is larger, so the charge has more room and its parts push each other less. And the bond S-H is weaker than the bond O-H, so the proton costs less from the start. In a column these two win over the electronegativity.
@@ -52,7 +52,7 @@ The third is: *does anything pull* at the charge from the side? 2,2,2-Trifluoroe
 
 ## The orbital {#sec:whe-orbital}
 
-The fourth holder is the least known. Look at three acids in which the proton leaves from carbon each time: ethyne, ethene and methane. The atom is the same, there is no sharing, and nothing pulls. And still they are far apart: ethyne has 25, ethene 44 and methane about 60 [@libretextsalkynes2026]. Nobody can measure such values in water, and other books print other numbers for ethene and methane.
+The fourth holder is the least known. Look at three acids in which the proton leaves from carbon each time: ethyne, ethene and methane. The atom is the same, there is no sharing, and nothing pulls. And still they are far apart: ethyne has 25, ethene 44 [@libretextsacetylide2026] and methane about 56 [@wikipediacarbanion2026]. Nobody can measure such values in water, and other books print other numbers for ethene and methane.
 
 What is different is the place of the pair that stays behind. In methane the carbon atom has four equal bonds, and in the picture of P1, Chapter 12, each has one part of the 2s orbital and three parts of 2p. In ethene there are three such bonds, so each has a third of the s. In ethyne there are two, and each has half. When the proton goes, its pair stays in an orbital with 25, 33 or 50 percent s. Why is more s better? @fig:whe-close-in shows where an electron can be in the two orbitals.
 
@@ -63,7 +63,7 @@ On the left the chance to find an electron at each distance from a carbon nucleu
 The large hill of the s orbital lies even farther out than that of the p orbital. The small hill on the left makes the difference. There the electron is inside the inner shell and feels nearly the whole pull of the nucleus. In this model an s electron is within 0.15 Å of the nucleus in 3 percent of all looks, and a p electron in 0.3 percent. So an s electron is held better than a p electron, and a pair is held better when its orbital has more s in it.
 
 ::: pitfall pit:whe-holders-fight (The holders can point in different directions)
-Ethyne has its charge on carbon and ammonia on nitrogen. The first question says that ammonia is the stronger acid. But ethyne has 25 and ammonia has 35. The orbital has beaten the atom, by ten powers of ten. So the four questions are a way to look, and not a list in which the first answer always wins. When two holders point in different directions, look up the number.
+Ethyne has its charge on carbon and ammonia on nitrogen. The first question says that ammonia is the stronger acid. But ethyne has 25 and ammonia has 35 [@wikipediaalkyne2026]. The orbital has beaten the atom, by ten powers of ten. So the four questions are a way to look, and not a list in which the first answer always wins. When two holders point in different directions, look up the number.
 :::
 
 ## When the base has no charge {#sec:whe-bases}
@@ -92,14 +92,14 @@ Compare two protons question by question. When all answers point one way, you kn
 You can test your eye on @fig:whe-ladder-of-twenty. It has twenty acids from this volume. Cover the right half, take two acids whose lines are far apart, look at the formulas, and guess which one is stronger.
 
 ::: figure fig:whe-ladder-of-twenty {fig=o1-03-ladder-of-twenty width=1}
-Twenty acids on one scale. Each line of the scale is a step of ten powers of ten. The colour and the letter show the atom that holds the pair after the proton has left. Values from [@iupac2026], [@libretextsacids2026], [@libretextsalkynes2026] and P2. The hollow dots are weak acids with a value from a textbook, not from the table of IUPAC.
+Twenty acids on one scale. Each line of the scale is a step of ten powers of ten. The colour and the letter show the atom that holds the pair after the proton has left. Values from [@iupac2026], [@reich2024], [@wikipediahydrogencyanide2026], [@libretextsacetylide2026], [@wikipediaalkyne2026], [@wikipediacarbanion2026] and P2. The hollow dots are weak acids with a value that is an estimate, not from the table of IUPAC.
 :::
 
-One look at the ladder shows the plan of the whole subject. Most acids with a charge on carbon are at the far end. Between methane and hydrogen chloride lie 67 powers of ten, and most of it comes from the question where one pair of electrons sits.
+One look at the ladder shows the plan of the whole subject. Most acids with a charge on carbon are at the far end. Between methane and hydrogen chloride lie 63 powers of ten, and most of it comes from the question where one pair of electrons sits.
 
 ::: check chk:whe-holders
 1. In each pair of @fig:whe-check-holder one acid is much stronger. Which one, and which holder decides?
-2. Hydrogen cyanide, H-C≡N, has $\mathrm{p}K_\mathrm{a} = 9.31$, although the charge of its ion is on carbon. Which holders help?
+2. Hydrogen cyanide, H-C≡N, has $\mathrm{p}K_\mathrm{a} = 9.21$, although the charge of its ion is on carbon. Which holders help?
 3. Phenol has 9.99 and benzenethiol 6.62. By which factor is the thiol stronger?
 4. A friend says: "Ethanol is a weak acid, so ethoxide is a weak base." Correct the sentence.
 5. The value of propanoic acid is 0.12 higher than that of ethanoic acid. Is this a good question for the four holders?

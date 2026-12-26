@@ -1,0 +1,11 @@
+key: wikipedialipase2026
+type: web
+title: "Lipase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lipase
+accessed: 2026-12-24
+open: true
+note: "Enzymes that open fats, with a serine, a histidine and an acid group. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "A problem about another serine enzyme."

@@ -1,0 +1,11 @@
+key: nsidcseaice2026
+type: web
+title: "Science of sea ice"
+publisher: National Snow and Ice Data Center
+year: 2026
+url: https://nsidc.org/learn/parts-cryosphere/sea-ice/science-sea-ice
+accessed: 2026-12-24
+open: true
+note: "How sea ice grows, how the salt is pushed out into the brine, and how the ice gets less salty with the years. The year is the year of reading."
+uses:
+  T1/07: "Salt stays in the water when the sea freezes, and brine sinks out of the ice."

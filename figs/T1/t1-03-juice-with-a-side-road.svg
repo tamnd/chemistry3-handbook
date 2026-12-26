@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t1-03-juice-with-a-side-road from figs/T1/t1-03-juice-with-a-side-road.py, function way; fig:mbl-juice-with-a-side-road -->
-<metadata id="m3-figure">{"name": "t1-03-juice-with-a-side-road", "source": "figs/T1/t1-03-juice-with-a-side-road.py", "function": "way", "labels": ["fig:mbl-juice-with-a-side-road"], "sha256": "b78d892b2a9c11f3fb5aa722094b2d8989f9c8b38af895088ba0784a2a2da59b", "kind": "drawing", "alt": "Fresh juice, 1000 kg with 12 percent, comes to a point where it parts. 876 kg go to the evaporator, and 124 kg go round it below. The evaporator gives 714.3 kg of water at the top and 161.7 kg of thick juice with 65 percent. Thick juice and side road meet in the mixer, and 285.7 kg with 42 percent leave. A dotted line goes round the whole and cuts three arrows: fresh juice, water and product."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-juice-with-a-side-road", "source": "figs/T1/t1-03-juice-with-a-side-road.py", "function": "way", "labels": ["fig:mbl-juice-with-a-side-road"], "sha256": "d72e59d0a7af2319dd902540dc191d80bbd209645fb22a86de28df79737a465e", "kind": "drawing", "alt": "Fresh juice, 1000 kg with 12 percent, comes to a point where it parts. 876 kg go to the evaporator, and 124 kg go round it below. The evaporator gives 714.3 kg of water at the top and 161.7 kg of thick juice with 65 percent. Thick juice and side road meet in the mixer, and 285.7 kg with 42 percent leave. A dotted line goes round the whole and cuts three arrows: fresh juice, water and product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,32 +218,32 @@
 <use xlink:href="#glyph-0-18" x="120.527" y="70.994"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="208.762" y="70.994"/>
-<use xlink:href="#glyph-0-15" x="212.921" y="70.994"/>
-<use xlink:href="#glyph-0-10" x="217.081" y="70.994"/>
-<use xlink:href="#glyph-0-23" x="221.24" y="70.994"/>
-<use xlink:href="#glyph-0-22" x="223.207" y="70.994"/>
+<use xlink:href="#glyph-0-10" x="211.477" y="70.994"/>
+<use xlink:href="#glyph-0-15" x="215.636" y="70.994"/>
+<use xlink:href="#glyph-0-10" x="219.795" y="70.994"/>
+<use xlink:href="#glyph-0-23" x="223.954" y="70.994"/>
+<use xlink:href="#glyph-0-22" x="225.922" y="70.994"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="229.603" y="70.994"/>
-<use xlink:href="#glyph-0-18" x="234.182" y="70.994"/>
+<use xlink:href="#glyph-0-17" x="232.317" y="70.994"/>
+<use xlink:href="#glyph-0-18" x="236.896" y="70.994"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="204.702" y="100.657"/>
-<use xlink:href="#glyph-0-14" x="208.861" y="100.657"/>
+<use xlink:href="#glyph-0-15" x="207.416" y="100.657"/>
+<use xlink:href="#glyph-0-14" x="211.575" y="100.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="215.256" y="100.657"/>
+<use xlink:href="#glyph-0-3" x="217.97" y="100.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="219.961" y="100.657"/>
-<use xlink:href="#glyph-0-5" x="223.959" y="100.657"/>
+<use xlink:href="#glyph-0-0" x="222.675" y="100.657"/>
+<use xlink:href="#glyph-0-5" x="226.673" y="100.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="227.223" y="100.657"/>
-<use xlink:href="#glyph-0-0" x="231.052" y="100.657"/>
-<use xlink:href="#glyph-0-20" x="235.05" y="100.657"/>
-<use xlink:href="#glyph-0-6" x="239.897" y="100.657"/>
+<use xlink:href="#glyph-0-19" x="229.938" y="100.657"/>
+<use xlink:href="#glyph-0-0" x="233.766" y="100.657"/>
+<use xlink:href="#glyph-0-20" x="237.764" y="100.657"/>
+<use xlink:href="#glyph-0-6" x="242.612" y="100.657"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="320.711" y="70.994"/>

@@ -1,0 +1,14 @@
+key: netlscaling2025
+type: report
+authors: [Sarah Leptinsky, Marc Turner]
+title: "Quality Guidelines for Energy System Studies: Capital Cost Scaling Methodology, Revision 4b Report"
+publisher: National Energy Technology Laboratory
+number: "DOE/NETL-2025/5319"
+year: 2025
+doi: 10.2172/2570959
+url: https://www.osti.gov/servlets/purl/2570959
+accessed: 2026-12-24
+open: true
+note: "Exponents for the cost of the parts of power plants when their size changes. We counted 159 of them in its tables, from 0.00 to 0.90."
+uses:
+  T1/12: "How far the exponents of real equipment lie from 0.6."

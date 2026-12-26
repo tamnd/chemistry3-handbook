@@ -1,1 +1,0 @@
-- Fixed: two moving figures of F6 write the units in Vietnamese as the rest of the book does, xentimét and kilôjun.

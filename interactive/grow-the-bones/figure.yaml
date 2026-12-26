@@ -7,7 +7,7 @@ inputs:
     step: 1
     start: 2
   - key: left
-    label: {en: "A verb that you walk past without a look (0 = none)", vi: "Động từ mà bạn đi qua mà không nhìn (0 = không có)"}
+    label: {en: "A verb that you walk past without a look (0 = none)", vi: "Động từ mà bạn đi ngang qua không nhìn (0: không bỏ qua động từ nào)"}
     min: 0
     max: 6
     step: 1
@@ -20,7 +20,7 @@ readout:
     label: {en: "Small bones", vi: "Số xương nhỏ"}
     digits: 0
   - key: none
-    label: {en: "Doubts without a number", vi: "Số điều nghi ngờ chưa có con số"}
+    label: {en: "Doubts without a number", vi: "Số nỗi ngờ chưa có con số"}
     digits: 0
 say:
   start:
@@ -31,22 +31,22 @@ say:
     vi: "Hỏi: một hộp khác có thể không giống hộp này. Chưa ai có con số cho điều đó."
   sample:
     en: "Sample: the tablets differ. This gives the first large bone, and no symbol of the equation shows it."
-    vi: "Lấy mẫu: các viên thuốc khác nhau. Đó là xương lớn đầu tiên, và không kí hiệu nào trong phương trình cho thấy nó."
+    vi: "Lấy mẫu: các viên thuốc khác nhau. Đó là cái xương lớn đầu tiên, và không kí hiệu nào trong phương trình cho thấy nó."
   prepare:
     en: "Prepare: the flask and the pipette hang on the bone of the glass. A part of the vitamin may be lost, and this has no number yet."
-    vi: "Chuẩn bị: bình định mức và pipet gắn vào xương dụng cụ thuỷ tinh. Một phần vitamin có thể bị mất, và điều này chưa có con số."
+    vi: "Chuẩn bị: bình định mức và pipette gắn vào cái xương của dụng cụ thuỷ tinh. Một phần vitamin có thể bị mất, và điều này chưa có con số."
   separate:
     en: "Separate: nothing is separated, so other substances may take iodine too. This has no number yet."
     vi: "Tách: không có gì được tách ra, nên các chất khác cũng có thể lấy iodine. Điều này chưa có con số."
   measure:
     en: "Measure: the end point gets its bone, and glass and repeats get new small ones."
-    vi: "Đo: điểm cuối có xương của nó, còn dụng cụ thuỷ tinh và các lần lặp lại có thêm xương nhỏ."
+    vi: "Đo: điểm cuối có cái xương của nó, còn dụng cụ thuỷ tinh và các lần lặp lại có thêm những cái xương nhỏ."
   compare:
     en: "Compare: the iodine has its number from a chain of links, and each link is a small bone."
-    vi: "So sánh: con số của iodine đến từ một chuỗi mắt xích, và mỗi mắt xích là một xương nhỏ."
+    vi: "So sánh: con số của iodine đến từ một chuỗi mắt xích, và mỗi mắt xích là một cái xương nhỏ."
   tell:
     en: "Tell: with one rounding at the end, no bone is added. The drawing is complete."
-    vi: "Trả lời: nếu chỉ làm tròn một lần ở cuối thì không thêm xương nào. Hình vẽ đã đủ."
+    vi: "Trả lời: nếu chỉ làm tròn một lần ở cuối thì không có thêm cái xương nào. Hình vẽ đã đủ."
   left:
     en: "One verb had no look. The drawing seems complete all the same, and nothing in it tells you what is missing."
     vi: "Có một động từ không được nhìn đến. Hình vẽ trông vẫn đầy đủ, và không có gì trong đó cho bạn biết điều gì còn thiếu."

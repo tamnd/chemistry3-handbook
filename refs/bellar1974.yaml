@@ -1,0 +1,15 @@
+key: bellar1974
+type: article
+authors: [Thomas A. Bellar, James J. Lichtenberg, Robert C. Kroner]
+title: "The occurrence of organohalides in chlorinated drinking waters"
+journal: "Journal of the American Water Works Association"
+volume: 66
+number: 12
+year: 1974
+pages: "703-706"
+doi: 10.1002/j.1551-8833.1974.tb02129.x
+accessed: 2026-12-24
+open: false
+note: "We read the summary, not the paper."
+uses:
+  E2/09: "Trichloromethane in drinking water is made by the chlorine of the works."

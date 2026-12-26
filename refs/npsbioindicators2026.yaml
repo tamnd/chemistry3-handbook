@@ -1,0 +1,11 @@
+key: npsbioindicators2026
+type: web
+title: "Bioindicators"
+year: 2026
+publisher: "U.S. National Park Service"
+url: https://www.nps.gov/subjects/air/bioindicators.htm
+accessed: 2026-12-24
+open: true
+note: "Plants whose leaves show that there was ozone, with a photograph by Colleen Flanagan Pritz."
+uses:
+  E2/05: "What ozone does to a leaf."

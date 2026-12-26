@@ -1,0 +1,11 @@
+key: wikipediaimidazole2026
+type: web
+title: "Imidazole"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Imidazole
+accessed: 2026-12-24
+open: true
+note: "The ring in the amino acid histidine, and what it does in proteins and enzymes. The papers that the page cites were not opened."
+uses:
+  O2/09: "The ring of imidazole in histidine."

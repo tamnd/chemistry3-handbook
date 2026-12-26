@@ -1,0 +1,44 @@
+# S15, chapter 5. A molecule with two atoms A and one atom B. The shares by number stay, and the shares by mass move with the two masses.
+# The still picture is figs/S15/s15-05-share-or-count.py.
+inputs:
+  - key: a
+    label: {en: "Mass of one A", vi: "Khối lượng một nguyên tử A"}
+    unit: "u"
+    min: 1
+    max: 40
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Mass of one B", vi: "Khối lượng một nguyên tử B"}
+    unit: "u"
+    min: 1
+    max: 40
+    step: 1
+    start: 16
+readout:
+  - key: number
+    label: {en: "Share of A by number", vi: "Phần của A theo số nguyên tử"}
+    unit: "%"
+    digits: 1
+  - key: mass
+    label: {en: "Share of A by mass", vi: "Phần của A theo khối lượng"}
+    unit: "%"
+    digits: 1
+say:
+  light:
+    en: "A is lighter than B. So A has less of the mass than of the number: {mass} % and not {number} %."
+    vi: "A nhẹ hơn B. Vì vậy phần khối lượng của A nhỏ hơn phần số nguyên tử: {mass} %, không phải {number} %."
+  equal:
+    en: "A and B are equally heavy. Only now do the two bars agree."
+    vi: "A và B nặng bằng nhau. Chỉ khi đó hai thanh mới giống nhau."
+  heavy:
+    en: "A is heavier than B. So A has more of the mass than of the number: {mass} % and not {number} %."
+    vi: "A nặng hơn B. Vì vậy phần khối lượng của A lớn hơn phần số nguyên tử: {mass} %, không phải {number} %."
+# By hand: 2 x 1 of 2 x 1 + 16 = 18 is 11.1 %. With equal masses it is 2 of 3. 2 x 23 of 46 + 16 = 62 is 74.2 %, near to Na2O.
+checks:
+  - in: {a: 1, b: 16}
+    out: {number: 66.7, mass: 11.1, say: light}
+  - in: {a: 12, b: 12}
+    out: {number: 66.7, mass: 66.7, say: equal}
+  - in: {a: 23, b: 16}
+    out: {number: 66.7, mass: 74.2, say: heavy}

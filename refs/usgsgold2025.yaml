@@ -1,0 +1,12 @@
+key: usgsgold2025
+type: report
+authors: [Kristin N. Sheaffer]
+title: "Mineral Commodity Summaries 2025: Gold"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-gold.pdf
+accessed: 2026-12-24
+open: true
+note: "Average price of gold in 2024, an estimate, 2,400 dollars per troy ounce."
+uses:
+  T1/12: "One mark on the ruler of prices, an estimate for 2024."

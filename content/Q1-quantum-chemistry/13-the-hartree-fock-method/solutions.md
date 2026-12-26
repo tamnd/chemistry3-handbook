@@ -115,7 +115,7 @@ Would you have found a mistake like 0.5697 turned into 0.5679? No rule finds thi
 :::
 
 ::: solution exr:scf-prices-of-water
-*(a)* The levels ask too much: 36.61 against 32.4 is 4.2 eV or 13 percent, 19.30 against 18.72 is 0.6 eV or 3 percent, 15.72 against 14.82 is 0.9 eV or 6 percent, 13.73 against 12.62 is 1.1 eV or 9 percent.
+*(a)* The levels ask too much: 36.61 against 32.4 is 4.2 eV or 13 percent, 19.30 against 18.7 is 0.6 eV or 3 percent, 15.72 against 14.8 is 0.9 eV or 6 percent, 13.73 against 12.6 is 1.1 eV or 9 percent.
 
 *(b)* The first one, the orbitals that are not allowed to close up. The lost correlation is smaller here.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.47pt" height="165.67pt" viewBox="0 0 295.47 165.67">
 <!-- figure p4-07-square-of-pairs from figs/P4/p4-07-square-of-pairs.py, function square_of_pairs; fig:hit-square -->
-<metadata id="m3-figure">{"name": "p4-07-square-of-pairs", "source": "figs/P4/p4-07-square-of-pairs.py", "function": "square_of_pairs", "labels": ["fig:hit-square"], "sha256": "539fe835a3c121267aabd43093f2a51e701da4a3e556b8f2dbaaae67bd557129", "kind": "drawing", "alt": "A table with four columns, one for each molecule of gas 1, and three rows, one for each molecule of gas 2. Each of the twelve fields shows a pair of touching balls. Three further columns beside it are empty and dashed for a fourth row."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-square-of-pairs", "source": "figs/P4/p4-07-square-of-pairs.py", "function": "square_of_pairs", "labels": ["fig:hit-square"], "sha256": "bd46e21817e50ca5c878b31ada1eab59a3fa77d75d50cb7ec8fb7d8ddb8b5f6e", "kind": "drawing", "alt": "A table with four columns, one for each molecule of gas 1, and three rows, one for each molecule of gas 2. Each of the twelve fields shows a pair of touching balls. Below them, one further row of four fields is empty and dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

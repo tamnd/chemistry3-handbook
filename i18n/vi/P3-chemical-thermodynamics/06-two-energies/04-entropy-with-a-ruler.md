@@ -1,7 +1,7 @@
 ---
 title: Đo entropy bằng thước
 source: content/P3-chemical-thermodynamics/06-two-energies/04-entropy-with-a-ruler.md
-source_hash: 2bc50c44
+source_hash: ea5020b5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bốn góc của một ô nhỏ trên quả đồi. Lấy độ dốc dọc theo
 
 Bây giờ quả đồi là $G$, với $T$ ở phía đông và $p$ ở phía bắc. Theo @eq:gib-slopes, các độ dốc của nó đều có tên: $-S$ dọc theo $T$ và $V$ dọc theo $p$. Vậy quy tắc ấy nói về entropy và thể tích một điều mà không ai đoán ra được.
 
-::: derivation der:gib-maxwell (Một hệ thức Maxwell) {lean="none: định lí về đạo hàm hỗn hợp, áp dụng cho một hàm trạng thái"}
+::: derivation der:gib-maxwell (Một hệ thức Maxwell)
 Độ dốc của $G$ theo $T$ là $-S$. Khi $p$ thay đổi, nó thay đổi $-(\partial S/\partial p)_T$.
 
 Độ dốc của $G$ theo $p$ là $V$. Khi $T$ thay đổi, nó thay đổi $(\partial V/\partial T)_p$.
@@ -27,6 +27,10 @@ $G$ là một hàm trạng thái, nên thứ tự không quan trọng, và hai �
 $$ \left(\frac{\partial S}{\partial p}\right)_T = -\left(\frac{\partial V}{\partial T}\right)_p. $$ {#eq:gib-maxwell-g}
 Làm đúng các bước ấy với $A$ thì được
 $$ \left(\frac{\partial S}{\partial V}\right)_T = \left(\frac{\partial p}{\partial T}\right)_V. $$ {#eq:gib-maxwell-a}
+:::
+
+::: lean der:gib-maxwell
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:gib-maxwell-g và @eq:gib-maxwell-a. Nó giả sử rằng $G$ và $A$ là những hàm trạng thái có các độ dốc trong @eq:gib-slopes, và các độ dốc này thay đổi trơn tru tại trạng thái đang xét. Trên đường mà chất sôi, thể tích có bước nhảy, và ở đó hệ thức không nói gì.
 :::
 
 Một phương trình như thế gọi là một **hệ thức Maxwell**. Có bốn hệ thức, mỗi năng lượng một cái, và @fig:gib-four-relations liệt kê chúng. Hãy nhìn hai hàng đầu. Vế trái là một entropy, và không ai đo trực tiếp được nó. Vế phải là thứ mà một cái thước, một cái áp kế và một cái nhiệt kế làm được. Nói bằng lời: *cái gì nở ra khi ấm lên thì mất entropy khi bị nén.*

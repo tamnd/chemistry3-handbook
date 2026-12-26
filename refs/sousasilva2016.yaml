@@ -1,0 +1,16 @@
+key: sousasilva2016
+type: article
+authors: [Clara Sousa-Silva, Jonathan Tennyson, Sergey N. Yurchenko]
+title: "Communication: Tunnelling splitting in the phosphine molecule"
+year: 2016
+journal: The Journal of Chemical Physics
+volume: 145
+number: 9
+pages: "091102"
+doi: 10.1063/1.4962259
+url: https://arxiv.org/abs/1609.06053
+accessed: 2026-12-24
+open: true
+note: "Read in the version of arXiv, 1609.06053. Heights for phosphane: 11,030 cm-1 as the one empirical estimate, 11,130 cm-1 in this work, 12,270 to 12,560 cm-1 from earlier calculations. The pair of lines has not been seen."
+uses:
+  F7/14: "The height of the way in phosphane."

@@ -1,0 +1,14 @@
+key: hamley2024
+type: article
+authors: [Ian W. Hamley, Valeria Castelletto]
+title: "Sodium dodecyl sulfate micelles: accurate analysis of small-angle x-ray scattering data through form factor and atomistic molecular dynamics modelling"
+journal: "Colloids and Surfaces A: Physicochemical and Engineering Aspects"
+volume: 696
+year: 2024
+pages: "134394"
+doi: 10.1016/j.colsurfa.2024.134394
+url: https://centaur.reading.ac.uk/116677/
+open: true
+note: "Read as the manuscript of the authors at the University of Reading. The introduction collects the measured numbers of molecules in a ball, from 54 to 74."
+uses:
+  B1/11: "How many molecules a ball has."

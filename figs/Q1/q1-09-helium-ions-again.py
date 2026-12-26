@@ -18,7 +18,7 @@ assert all(ERROR[z][k] > ERROR[z + 1][k] for z in range(2, 6) for k in (0, 1))
 def ions(c):
     page(c, FULL, H)
     f = frame(c, (0, 2.12), (-2.3, 2.4), (2.0, 1.1, 11.6, 6.3))
-    f.axes("", r"\mathrm{error}", "", r"\%", xticks=[0, 1, 2], xticklabels=["zero", "one", "two"], yticks=[-2, -1, 0, 1, 2], yticklabels=["0.01", "0.1", "1", "10", "100"], over=0.2)
+    f.axes("", r"\mathrm{error}", "", r"\%", xticks=[0, 1, 2], xticklabels=["0", "1", "2"], yticks=[-2, -1, 0, 1, 2], yticklabels=["0.01", "0.1", "1", "10", "100"], over=0.2)
     text(c, f(1, 0)[0], 0.3, "number of orders")
     for z, col in zip(DATA, (KINETIC, MINUS, GAIN, PLUS, TOTAL)):
         pts = [f(k, math.log10(e)) for k, e in enumerate(ERROR[z])]

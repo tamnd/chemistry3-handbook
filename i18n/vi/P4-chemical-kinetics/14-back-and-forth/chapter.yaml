@@ -1,0 +1,10 @@
+title: Tới rồi lui
+budget: 40
+concepts: [autocatalysis, oscillating-reaction, limit-cycle]
+figures: [p4-14-opening-strip-of-colour, p4-14-three-views-swing, p4-14-pendulum-is-another-thing, p4-14-down-the-hill-with-waves, p4-14-starting-stuff-goes-down, p4-14-closed-and-open, p4-14-check-may-it-swing, p4-14-one-makes-two, p4-14-s-curve, p4-14-steepest-moment, p4-14-seed-the-start, p4-14-fire-gossip-and-clock, p4-14-check-s-curve, p4-14-two-equations, p4-14-by-hand-ten-steps, p4-14-loops-of-lotka, p4-14-push-the-loop, p4-14-why-not-chemistry, p4-14-check-loop, p4-14-three-areas-of-the-model, p4-14-model-against-time, p4-14-turn-f, p4-14-all-ways-reach, p4-14-fast-jumps-slow-ways, p4-14-one-push-tells, p4-14-check-limit-cycle, p4-14-rings-in-a-dish, p4-14-wave-is-not-flow, p4-14-story-of-the-swing, p4-14-where-it-lives, p4-14-check-history, p4-14-teacher-page-swing, p4-14-record-of-a-cell, p4-14-count-the-rounds, p4-14-five-runs, p4-14-data-lab-period, p4-14-error-passes-equilibrium, p4-14-error-perpetual, p4-14-summary-swing, p4-14-problem-two-loops]
+data: [bz-cell]
+sources: [agostini2026, bray1921, briggs1973, cervellati2021, field1972, field1974, field2007, lotka1910, lotka1920, nobelmedicine2017, pubchem2026, wikipediabriggsrauscher2026, wikipediabz2026, zaikin1970, zhabotinsky2007]
+source: content/P4-chemical-kinetics/14-back-and-forth/chapter.yaml
+source_hash: 8b2f39b1
+translator: agent:vi-2026-12
+reviewed_by: ""

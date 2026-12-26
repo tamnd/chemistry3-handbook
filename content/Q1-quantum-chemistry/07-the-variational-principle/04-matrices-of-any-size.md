@@ -28,7 +28,7 @@ Take the box with the step and the states 1, 2, 3 and 4 as blocks. The coupling 
 *Blocks 1 and 2.* The first is symmetric and the second changes its sign at the middle. The product changes its sign as well. The two halves are opposite, and one of them by itself need not be zero.
 
 *The rule for this step:* two states couple if one has an odd and the other an even number. So
-$$ \frac{\mathsf{H}}{E_1} = \begin{pmatrix} 2 & -0.8488 & 0 & 0.3395 \\ -0.8488 & 5 & -0.5093 & 0 \\ 0 & -0.5093 & 10 & -0.7276 \\ 0.3395 & 0 & -0.7276 & 17 \end{pmatrix}. $$ {#eq:gue-step-matrix}
+$$ \frac{\mathsf{H}}{E_1} = \begin{pmatrix} 2 & -\qty{0.8488}{} & 0 & \qty{0.3395}{} \\ -\qty{0.8488}{} & 5 & -\qty{0.5093}{} & 0 \\ 0 & -\qty{0.5093}{} & 10 & -\qty{0.7276}{} \\ \qty{0.3395}{} & 0 & -\qty{0.7276}{} & 17 \end{pmatrix}. $$ {#eq:gue-step-matrix}
 On the diagonal stands $j^2 + 1$.
 :::
 
@@ -136,7 +136,7 @@ Test them with $a = b = g$. The overlap is 1, and the energy is @eq:gue-bell-ene
 *The elements* in hartree. $H_{11} = 0.3 - 0.7136 = -0.4136$. This is the wide bell by itself. $H_{22} = 1.95 - 1.8195 = +0.1305$. The narrow bell by itself is not even bound. The mixed one is $H_{12} = 0.5606\,(0.52 - 1.3820) = -0.4832$.
 
 *The equation.* Put these into @eq:gue-determinant and sort by powers of the energy. With $E$ in hartree
-$$ 0.6857\,E^2 - 0.2586\,E - 0.2875 = 0. $$
+$$ \qty{0.6857}{}\,E^2 - \qty{0.2586}{}\,E - \qty{0.2875}{} = 0. $$
 
 *The lower root* is $E = -0.4858$, and the other one is $+0.863$.
 
@@ -167,7 +167,7 @@ $$ H_{12}' = \frac{H_{12} - S H_{11}}{\sqrt{1 - S^2}}, \qquad H_{22}' = \frac{H_
 With $S$ = 0.5606 the root is 0.8281. In hartree $H_{12}' = (-0.4832 + 0.2319)/0.8281 = -0.3035$ and $H_{22}' = (0.1305 + 0.5418 - 0.1300)/0.6857 = 0.791$.
 
 *The energies.* Now there is no overlap, and @eq:eig-levels works. The middle is 0.1886, and half of the gap is 0.6022. So the lower level is
-$$ 0.1886 - \sqrt{0.6022^2 + 0.3035^2} = 0.1886 - 0.6744 = -0.4858. $$
+$$ \qty{0.1886}{} - \sqrt{\qty{0.6022}{}^2 + \qty{0.3035}{}^2} = \qty{0.1886}{} - \qty{0.6744}{} = -\qty{0.4858}{}. $$
 This is the energy of @ex:gue-two-bells.
 :::
 

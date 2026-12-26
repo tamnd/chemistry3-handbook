@@ -2,19 +2,19 @@
 # The model takes 241 growing steps with the slope at the end, each once whole and once in two halves. The still picture is figs/F5/f5-08-list.py (f5-08-write-the-steps).
 inputs:
   - key: s1
-    label: {en: "Step 1, A gives B: 0 out, 1 in", vi: "Bước 1, A thành B: 0 là bỏ, 1 là có"}
+    label: {en: "Step 1, A gives B: 0 out, 1 in", vi: "Giai đoạn 1, A thành B: 0 là bỏ, 1 là có"}
     min: 0
     max: 1
     step: 1
     start: 1
   - key: s2
-    label: {en: "Step 2, two B give B and C: 0 out, 1 in", vi: "Bước 2, hai B thành B và C: 0 là bỏ, 1 là có"}
+    label: {en: "Step 2, two B give B and C: 0 out, 1 in", vi: "Giai đoạn 2, hai B thành B và C: 0 là bỏ, 1 là có"}
     min: 0
     max: 1
     step: 1
     start: 1
   - key: s3
-    label: {en: "Step 3, B and C give A and C: 0 out, 1 in", vi: "Bước 3, B và C thành A và C: 0 là bỏ, 1 là có"}
+    label: {en: "Step 3, B and C give A and C: 0 out, 1 in", vi: "Giai đoạn 3, B và C thành A và C: 0 là bỏ, 1 là có"}
     min: 0
     max: 1
     step: 1
@@ -32,16 +32,16 @@ readout:
 say:
   nothing:
     en: "Without step 1 nothing begins: there is no B, and the other two steps need B."
-    vi: "Không có bước 1 thì không gì bắt đầu: không có B, mà hai bước kia cần B."
+    vi: "Không có giai đoạn 1 thì không gì bắt đầu: không có B, mà hai giai đoạn kia cần B."
   store:
     en: "B has no way out. Step 3 needs C, and only step 2 makes the first C. So B piles up."
-    vi: "B không có lối ra. Bước 3 cần C, mà chỉ bước 2 tạo ra C đầu tiên. Vì thế B dồn lại."
+    vi: "B không có lối ra. Giai đoạn 3 cần C, mà chỉ giai đoạn 2 tạo ra C đầu tiên. Vì thế B dồn lại."
   oneway:
     en: "Now nothing leads back to A. A falls as if step 1 were alone, and B stays too small to see."
-    vi: "Giờ không có gì dẫn về A. A giảm như thể chỉ có bước 1, và B vẫn quá nhỏ để nhìn thấy."
+    vi: "Giờ không có gì dẫn về A. A giảm như thể chỉ có giai đoạn 1, và B vẫn quá nhỏ để nhìn thấy."
   all:
     en: "Step 3 gives A back. A falls more slowly, and B stays too small to see."
-    vi: "Bước 3 trả lại A. A giảm chậm hơn, và B vẫn quá nhỏ để nhìn thấy."
+    vi: "Giai đoạn 3 trả lại A. A giảm chậm hơn, và B vẫn quá nhỏ để nhìn thấy."
 checks:
   - in: {s1: 1, s2: 1, s3: 1}
     out: {a: 0.715889665317, b: 0.00000918796581876, c: 0.284101146717, say: all}

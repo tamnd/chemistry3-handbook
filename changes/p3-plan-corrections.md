@@ -1,1 +1,0 @@
-- Changed: corrections in the plan of P3 after a second reading (one form of units, Henry's constant, the rows of Zawidzki, iron(II) oxide, two shares of the water-gas reaction).

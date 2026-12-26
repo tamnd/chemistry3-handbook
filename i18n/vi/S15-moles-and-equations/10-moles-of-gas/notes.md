@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S15-moles-and-equations/10-moles-of-gas/notes.md
-source_hash: a8123503
+source_hash: b9394d8f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Trang @sec:lit-school không có lượng chất và không có các bước là
 
 ## Chương này dẫn đến đâu
 
-Tập S16 nói vì sao khí ấm cần nhiều chỗ hơn, và nhiệt độ, áp suất, thể tích gắn với nhau thế nào. Chương 11 của tập này trở lại với vỏ trứng. Chương 12 hỏi chỗ chưa chắc của một bài thực hành như thế lớn đến đâu. Tập P1 có cùng khối lập phương ấy với nhiều chữ số hơn, và kể về chất khí mới mà Rayleigh đã tìm thấy.
+Tập S16 nói vì sao khí ấm cần nhiều chỗ hơn, và nhiệt độ, áp suất, thể tích gắn với nhau thế nào. Chương 12 hỏi chỗ chưa chắc của một bài thực hành như thế lớn đến đâu. Tập P1 có cùng khối lập phương ấy với nhiều chữ số hơn, và kể về chất khí mới mà Rayleigh đã tìm thấy.
 
 ## Cùng trao đổi
 

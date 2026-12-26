@@ -1,7 +1,7 @@
 /* P1, chapter 3: two bars of amount divided by coefficient, and the gas against the acid for one mass of soda. The
    colours are those of figs/P1/_p1_03.py, mixed with the ink of the page so that they are light on a dark page. */
 chbFigure("limit-lab", (function () {
-  var W = 420, H = 300, X0 = 52, UNIT = 16.5;                                            // px for 1 mmol
+  var W = 420, H = 300, X0 = 52, UNIT = 16;                                              // px for 1 mmol
   var GX = 52, GY = 268, GW = 340, GH = 150, XM = 4, YM = 2.4;                             // the graph, in g
   var SODA = 84.006, ACID = 192.123, GAS = 44.009;                                        // g/mol
   var C = { soda: "#B45309", acid: "#3F7D20", gas: "#1D4ED8" };

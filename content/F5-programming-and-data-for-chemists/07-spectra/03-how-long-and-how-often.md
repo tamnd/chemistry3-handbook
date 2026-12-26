@@ -22,7 +22,7 @@ $$ \frac{1}{2L}\int_{-L}^{L}\cos(2\pi\delta x)\,\mathrm{d}x = \frac{\sin(2\pi\de
 It is 1 for $\delta = 0$, at the top of the line. It is zero for the first time when the angle $2\pi\delta L$ is $\pi$, that is for $\delta = 1/(2L)$.
 
 Where is it one half? Try some angles $u$ in $\sin u/u$: for 1.8 it is 0.541, for 1.9 it is 0.498, and for 1.895 it is 0.500. So $\delta = 1.895/(2\pi L) = 0.302/L$. The line goes as far to the other side, and its full width at half height is
-$$ \text{width} = \frac{0.603}{L}. $$ {#eq:fou-width}
+$$ \text{width} = \frac{\qty{0.603}{}}{L}. $$ {#eq:fou-width}
 :::
 
 Twice the length, half the width. The colour itself had no width at all. What you see is the shape that the record gives to every line, and you never see a line that is narrower than that. A line can be wider, if the molecules make it so.

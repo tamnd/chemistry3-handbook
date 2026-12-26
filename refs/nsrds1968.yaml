@@ -11,3 +11,4 @@ open: true
 note: "Tables of the heat capacity, the enthalpy and the entropy of three metals from 1 K up, made from all measurements before 1968. A work of the US government."
 uses:
   P3/05: "The heat capacity of copper at 1 K, 2 K and a few more temperatures up to 6 K."
+  P6/08: "The heat capacity and the enthalpy of copper from 1 to 298 K and of silver below 6 K, in data/P6/heats-of-solids."

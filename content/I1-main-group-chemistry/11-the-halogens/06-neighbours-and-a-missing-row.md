@@ -64,7 +64,7 @@ How hard is the step from three oxygens to four? The higher the potential, the h
 
 ::: example ex:hal-missing-potential (What the empty place would cost)
 The tables of 1982 have Gibbs energies for all six ions, so we can compute what nobody could compute in 1960. The step is $\ce{XO4- + 2H+ + 2e- -> XO3- + H2O}$. For bromine
-$$ E^\circ = \frac{118.1 - 18.60 + 237.13}{2 \times 96.485} = \qty{1.744}{V}. $$
+$$ E^\circ = \frac{\qty{118.1}{} - \qty{18.60}{} + \qty{237.13}{}}{2 \times \qty{96.485}{}} = \qty{1.744}{V}. $$
 For chlorine the same sum gives 1.226 V, and for iodine 1.589 V. So perbromate is not impossible. It is the dearest of the three.
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-08-problem-lost-atom from figs/F5/f5-08-lab.py, function lost_atom; fig:mny-problem-lost -->
-<metadata id="m3-figure">{"name": "f5-08-problem-lost-atom", "source": "figs/F5/f5-08-lab.py", "function": "lost_atom", "labels": ["fig:mny-problem-lost"], "sha256": "2eea2074ad78c2c8da7ef1147fe64d6beef3c2835b54e55c1dab6f9c53557fca", "kind": "graph", "alt": "For the problem. Two curves against time from 0 to 60 hours. The amount of N2O5 falls from 1 toward zero. The sum of the nitrogen atoms falls slowly from 2 to 1.5 and then stays there."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-problem-lost-atom", "source": "figs/F5/f5-08-lab.py", "function": "lost_atom", "labels": ["fig:mny-problem-lost"], "sha256": "e52395fdce5e5b14c2e1d576eff31ba6d0100610e3e344c8214d8a2ad587010b", "kind": "graph", "alt": "For the problem. Two curves against time from 0 to 60 hours. The amount of N2O5 falls from 1 toward zero. The sum of the nitrogen atoms falls slowly from 2 to 1.5 and then stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

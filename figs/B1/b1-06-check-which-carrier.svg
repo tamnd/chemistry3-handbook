@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="180.73pt" viewBox="0 0 377.28 180.73">
 <!-- figure b1-06-check-which-carrier from figs/B1/b1-06-check-which-carrier.py, function f; fig:hbn-check-carrier -->
-<metadata id="m3-figure">{"name": "b1-06-check-which-carrier", "source": "figs/B1/b1-06-check-which-carrier.py", "function": "f", "labels": ["fig:hbn-check-carrier"], "sha256": "6484eba4d63b61253c1389510d0f1a77e96659839add1849ceb15a9bbeb246ba", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen. Curve X rises at once and is bent from the start. Curve Z is a steep S that crosses one half at 2 kilopascals. Curve Y is an S that crosses one half at 6 kilopascals. Dashed lines stand at 4 and 12 kilopascals."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-check-which-carrier", "source": "figs/B1/b1-06-check-which-carrier.py", "function": "f", "labels": ["fig:hbn-check-carrier"], "sha256": "dd738f6ba5812a49fdc3dbc60741f5773bdabb081d3e8fd5d2324e7a5e4ddccc", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen. Curve X rises at once and is bent from the start. Curve Z is a steep S that crosses one half at 2 kilopascals. Curve Y is an S that crosses one half at 6 kilopascals. Dashed lines stand at 4 and 12 kilopascals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -47,7 +47,7 @@ One task with four bases. All four give the same answer. The first one is short,
 You worked with 100 mol. The plant does not. It takes, say, 1000 kg of this gas in each hour. Do you have to start again?
 
 No. You have the answer for 0.883 kg. The plant has 1000 kg. So everything is larger by the factor
-$$ \frac{\qty{1000}{kg}}{\qty{0.883}{kg}} = 1132.5 , $$
+$$ \frac{\qty{1000}{kg}}{\qty{0.883}{kg}} = \qty{1132.5}{} , $$
 and it is the same factor for *each* row and for each column. The nitrogen is $24.75 \times 1132.5 = 28{,}000$ mol in an hour, the hydrogen is 84,100 mol, the argon 1130 mol. The shares have not moved.
 
 ::: figure fig:ucf-scale-up-and-down {fig=t1-02-scale-up-and-down width=1}
@@ -68,7 +68,7 @@ Here is the fourth basis, and it is the clever one. In many plants one substance
 *The basis:* the 62 kg of dry bread. They go in, and they come out.
 
 *In the rusk.* Now the dry bread is 95 percent of the whole. So the rusk weighs
-$$ \frac{\qty{62.0}{kg}}{0.95} = \qty{65.3}{kg} . $$
+$$ \frac{\qty{62.0}{kg}}{\qty{0.95}{}} = \qty{65.3}{kg} . $$
 
 *Look back.* The percentage of water fell by 33, from 38 to 5. Many people take 33 kg away and say "67 kg". That is wrong, because the 5 percent belong to another whole. The loaves lost 34.7 kg.
 :::

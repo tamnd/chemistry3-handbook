@@ -1,0 +1,15 @@
+key: manrubia2021
+type: article
+authors: [Susanna Manrubia, José A. Cuesta, Jacobo Aguirre, Sebastian E. Ahnert, Lee Altenberg, Alejandro V. Cano, others]
+title: "From genotypes to organisms: State-of-the-art and perspectives of a cornerstone in evolutionary dynamics"
+journal: "Physics of Life Reviews"
+volume: "38"
+year: 2021
+pages: "55-106"
+doi: "10.1016/j.plrev.2021.03.004"
+url: https://arxiv.org/abs/2002.00363
+accessed: 2026-12-24
+open: true
+note: "Read as the preprint arXiv:2002.00363, version 3."
+uses:
+  B1/05: "The usual size of the stability of a protein, and why chance leads to proteins with little to spare."

@@ -1,0 +1,14 @@
+key: abels2023
+type: article
+authors: [Simone Abels, Brigitte Koliander, Thomas Plotz]
+title: "Are you teaching “distillation” correctly in your chemistry classes? An educational reconstruction"
+journal: Chemistry Teacher International
+volume: 5
+number: 2
+year: 2023
+pages: 229-237
+doi: 10.1515/cti-2022-0034
+open: true
+note: "Only the abstract was read. It says that research on what learners think about distillation is rare and little of it is open."
+uses:
+  T1/07: "How little research there is on what learners think about distillation."

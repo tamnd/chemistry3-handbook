@@ -1,7 +1,7 @@
 ---
 title: Carnot
 source: content/P3-chemical-thermodynamics/04-the-one-way-street/03-carnot.md
-source_hash: 2adbc675
+source_hash: d52a00bf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Như vậy có bốn kì, và @fig:one-four-strokes vẽ chúng.
 3. Nó chạm vào nguồn lạnh và bị nén chậm từ $V_3$ về $V_4$. Nó toả nhiệt.
 4. Trong lớp bọc, nó bị nén tiếp từ $V_4$ về $V_1$ và ấm trở lại đến $T_\mathrm{h}$.
 
-::: derivation der:one-carnot (Hiệu suất lớn nhất) {lean="none: hai logarit và một tỉ số"}
+::: derivation der:one-carnot (Hiệu suất lớn nhất)
 Lấy $n$ mol khí lí tưởng. Ở kì 1 và kì 3, nhiệt độ của nó giữ nguyên, nên năng lượng của nó cũng giữ nguyên, và nhiệt bằng công mà nó sinh ra (Chương 2):
 $$ q_\mathrm{h} = nRT_\mathrm{h}\ln\frac{V_2}{V_1}, \qquad q_\mathrm{c} = nRT_\mathrm{c}\ln\frac{V_4}{V_3}. $$
 Ở kì 2 và kì 4 không có nhiệt vào hay ra, và $T V^{R/C_{V,\mathrm{m}}}$ giữ nguyên giá trị. Kì 2 nối $V_2$ với $V_3$, kì 4 nối $V_1$ với $V_4$:
@@ -56,6 +56,10 @@ Chia phương trình đầu cho phương trình sau. Các nhiệt độ mất đ
 $$ \frac{q_\mathrm{c}}{q_\mathrm{h}} = -\frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-heat-ratio}
 Cùng với @eq:one-share, hiệu suất là
 $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot}
+:::
+
+::: lean der:one-carnot
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:one-heat-ratio và @eq:one-carnot từ bốn kì của một khí lí tưởng. Rồi nó kiểm tra một điều lớn hơn, với cùng những điều đã cho như ở @sec:one-same-law. Trong tất cả động cơ giữa cùng hai nguồn nhiệt, động cơ chạy ngược được có hiệu suất lớn nhất. Vậy mọi động cơ chạy ngược được đều có cùng một hiệu suất, dù bên trong có gì. Với mọi động cơ khác, Lean chỉ chứng minh rằng hiệu suất của chúng không lớn hơn. Còn việc ma sát làm nó nhỏ đi là vật lí.
 :::
 
 ::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}

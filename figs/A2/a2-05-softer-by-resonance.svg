@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure a2-05-softer-by-resonance from figs/A2/a2-05-softer-by-resonance.py, function softer; fig:ifr-softer-by-resonance -->
-<metadata id="m3-figure">{"name": "a2-05-softer-by-resonance", "source": "figs/A2/a2-05-softer-by-resonance.py", "function": "softer", "labels": ["fig:ifr-softer-by-resonance"], "sha256": "dd60359ebc370ca47b7c1ef4ed2cb32ff0d41ef613cee73b5de4d4033871b495", "kind": "structure", "alt": "Two drawings of one molecule with an arrow with two heads between them. Left, a benzene ring with a C=O and a methyl group. Right, the oxygen atom has one bond and a minus sign, a double bond goes from the ring to the carbon atom, and a plus sign stands at the far side of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-softer-by-resonance", "source": "figs/A2/a2-05-softer-by-resonance.py", "function": "softer", "labels": ["fig:ifr-softer-by-resonance"], "sha256": "e925cdf64c1a65d33854b9248a7827f49ee63517ec54927c2137399393d5182e", "kind": "structure", "alt": "Two drawings of one molecule with an arrow with two heads between them. Left, a benzene ring with a C=O and a methyl group. Right, the oxygen atom has one bond and a minus sign, a double bond goes from the ring to the carbon atom, and a plus sign stands at the far side of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

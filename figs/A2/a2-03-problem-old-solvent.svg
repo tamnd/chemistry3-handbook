@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a2-03-problem-old-solvent from figs/A2/a2-03-problem-old-solvent.py, function problem_old_solvent; fig:twp-old-solvent -->
-<metadata id="m3-figure">{"name": "a2-03-problem-old-solvent", "source": "figs/A2/a2-03-problem-old-solvent.py", "function": "problem_old_solvent", "labels": ["fig:twp-old-solvent"], "sha256": "3c86eb2e0d3d90ee1ca915df5c378ac2c16ccc4c3eca33c1d570a464ceff6d1b", "kind": "spectrum", "alt": "Three groups of bars. From 47 to 51: 25.6, 6.8, 81.8, 2.7 and 25.5. From 82 to 88: 19.5, 3.6, 100, 2.9, 57.8, 0.8 and 8.9. At 117, 119, 121 and 123: 87.7, 88.0, 27.9 and 2.7."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-problem-old-solvent", "source": "figs/A2/a2-03-problem-old-solvent.py", "function": "problem_old_solvent", "labels": ["fig:twp-old-solvent"], "sha256": "f4e63d74f3267f811b02a55383bc0b3317446affe70c1f084373d5c6f995dccb", "kind": "spectrum", "alt": "Three groups of bars. From 47 to 51: 25.6, 6.8, 81.8, 2.7 and 25.5. From 82 to 88: 19.5, 3.6, 100, 2.9, 57.8, 0.8 and 8.9. At 117, 119, 121 and 123: 87.7, 88.0, 27.9 and 2.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

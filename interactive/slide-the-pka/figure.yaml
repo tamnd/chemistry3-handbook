@@ -1,0 +1,50 @@
+# B1, chapter 2. The share of a group that has given its proton away: 1/(1 + 10^(pKa - pH)). The open ring stands at the pKa, the dot at the pH.
+# The hundred circles show the share rounded to one percent. The still picture is figs/B1/b1-02-graphs.py, share-curve.
+inputs:
+  - key: pka
+    label: {en: "pKa of the group", vi: "pKa của nhóm"}
+    min: 2
+    max: 13
+    step: 0.1
+    start: 6.5
+  - key: ph
+    label: {en: "pH of the water", vi: "pH của nước"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 7.4
+readout:
+  - key: share
+    label: {en: "Share that has given its proton away", vi: "Phần đã nhường proton"}
+    unit: ""
+    digits: 3
+  - key: distance
+    label: {en: "pH minus pKa", vi: "pH trừ pKa"}
+    unit: ""
+    digits: 1
+say:
+  gone:
+    en: "The pH is more than one unit above the pKa. More than ten in eleven of the groups have given their proton away."
+    vi: "pH cao hơn pKa quá một đơn vị. Hơn mười phần mười một số nhóm đã nhường proton."
+  both:
+    en: "The pH is within one unit of the pKa. Here both forms are present in a share that counts, and a small change of the pH moves many protons."
+    vi: "pH cách pKa không quá một đơn vị. Ở đây cả hai dạng đều có phần đáng kể, và một thay đổi nhỏ của pH làm nhiều proton di chuyển."
+  kept:
+    en: "The pH is more than one unit below the pKa. More than ten in eleven of the groups still have their proton."
+    vi: "pH thấp hơn pKa quá một đơn vị. Hơn mười phần mười một số nhóm vẫn còn proton."
+# By another way: the same share with 40 digits (decimal of Python). By hand: one unit above the pKa it is 10/11 = 0.909.
+checks:
+  - in: {pka: 6.5, ph: 7.4}
+    out: {share: 0.888184230222, distance: 0.9, say: both}
+  - in: {pka: 6.4, ph: 7.4}
+    out: {share: 0.909090909091, distance: 1, say: both}
+  - in: {pka: 4.3, ph: 7.4}
+    out: {share: 0.999206302222, distance: 3.1, say: gone}
+  - in: {pka: 10.4, ph: 7.4}
+    out: {share: 0.000999000999001, distance: -3, say: kept}
+  - in: {pka: 8.6, ph: 7.4}
+    out: {share: 0.0593509431028, distance: -1.2, say: kept}
+  - in: {pka: 2, ph: 0}
+    out: {share: 0.00990099009901, distance: -2, say: kept}
+  - in: {pka: 13, ph: 14}
+    out: {share: 0.909090909091, distance: 1, say: both}

@@ -1,0 +1,16 @@
+key: they2017
+type: article
+authors:
+  - "Ng H. They"
+  - "André M. Amado"
+  - "James B. Cotner"
+title: "Redfield Ratios in Inland Waters: Higher Biological Control of C:N:P Ratios in Tropical Semi-arid High Water Residence Time Lakes"
+journal: "Frontiers in Microbiology"
+volume: 8
+year: 2017
+pages: "1505"
+doi: 10.3389/fmicb.2017.01505
+open: true
+note: "CC BY 4.0. Says where the ratio 106 : 16 : 1 comes from, and that lakes often do not have it."
+uses:
+  E2/08: "The ratio 106 : 16 : 1, and lakes that do not keep it."

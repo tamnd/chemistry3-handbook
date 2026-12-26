@@ -9,13 +9,13 @@ from chb.figlib import FULL, figure
 
 HEIGHT = 100                                               # kJ/mol: ten hours, and 0.16 ps for the passage
 assert words(half(HEIGHT)) == "10 hours" and f"{1e12 / tries():.2f}" == "0.16"
-random.seed(7)
 
 
 @figure("o1-07-progress-is-not-time", size=(FULL, 3.0), kind="drawing",
         alt="Above: the energy of one molecule against the time. It trembles at the bottom for ten hours, then there is one thin line upwards and down to a lower "
             "place. Below: the thin line opened out into a broad hill against the progress of the reaction.")
 def two(c):
+    random.seed(7) # each language gets the same picture
     page(c, FULL, 3.0)
     frame(c, 0.9, 4.75, 13.0, 7.05, "", "energy")
     c.text((13.0, 4.7), "time", pos="below left", gap=3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure f5-07-two-colours-beats from figs/F5/f5-07-mirror.py, function beats; fig:fou-two-colours -->
-<metadata id="m3-figure">{"name": "f5-07-two-colours-beats", "source": "figs/F5/f5-07-mirror.py", "function": "beats", "labels": ["fig:fou-two-colours"], "sha256": "ecbb8acf48da0848813b847b7d3d609dc4eb1729e8dff32245feaf16d5a2d9ba", "kind": "graph", "alt": "The sum of two waves with 1000 and 1100 swings per centimetre, from 0 to 0.025 centimetres. The swings die away at 0.005, are full again at 0.01, die away at 0.015 and are full at 0.02. A dashed line follows their size."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-two-colours-beats", "source": "figs/F5/f5-07-mirror.py", "function": "beats", "labels": ["fig:fou-two-colours"], "sha256": "c2eab7b044c56ce3b0dff19dda36f6c4433bb03b53edbd35d8161f036783dff4", "kind": "graph", "alt": "The sum of two waves with 1000 and 1100 swings per centimetre, from 0 to 0.025 centimetres. The swings die away at 0.005, are full again at 0.01, die away at 0.015 and are full at 0.02. A dashed line follows their size."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

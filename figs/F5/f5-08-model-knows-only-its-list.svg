@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-08-model-knows-only-its-list from figs/F5/f5-08-air.py, function only_list; fig:mny-only-list -->
-<metadata id="m3-figure">{"name": "f5-08-model-knows-only-its-list", "source": "figs/F5/f5-08-air.py", "function": "only_list", "labels": ["fig:mny-only-list"], "sha256": "8092bb9f1f3d96b9b203c804a93e4f261ed6caf97f2594397dabf128a4c97b60", "kind": "drawing", "alt": "A sheet with lines of a list. Two lines are written. Between them is an empty dashed place. An arrow leads from it to the words: the program does not miss it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-model-knows-only-its-list", "source": "figs/F5/f5-08-air.py", "function": "only_list", "labels": ["fig:mny-only-list"], "sha256": "f1d6e3a1350a2ebe6beba18da10ea94dce17b71451cd56ab01627dde4f15626e", "kind": "drawing", "alt": "A sheet with lines of a list. Three lines are written. Between the second and the third is an empty place with a dashed edge, for a step that nobody wrote. An arrow leads from it to three sentences: the atoms still balance, the curves are still smooth, the program misses nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

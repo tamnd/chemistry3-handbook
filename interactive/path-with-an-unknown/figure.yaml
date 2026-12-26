@@ -28,85 +28,85 @@ say:
     vi: "Hãy đọc hai công thức. Nói to câu trả lời cho cổng 1, rồi mới đi đến đó."
   shut:
     en: "No way came through the last gate. What is left is nearly nothing, and this is a prediction too."
-    vi: "Không đường nào qua được cổng vừa rồi. Kết quả là gần như không có gì xảy ra, và đó cũng là một dự đoán."
+    vi: "Không lối nào qua được cổng vừa rồi. Kết quả là gần như không có gì xảy ra, và đó cũng là một dự đoán."
   g11:
     en: "Electrons: the hydroxide ion has the richest pair. The oxygen atom of the chain has the second best."
     vi: "Electron: ion hydroxide có cặp electron giàu nhất. Nguyên tử oxygen của mạch có cặp tốt thứ hai."
   g12:
     en: "Places: the hydrogen atom on oxygen, and the carbon atom beside bromine. Each can take a pair if an old one leaves."
-    vi: "Vị trí: nguyên tử hydrogen trên oxygen, và nguyên tử carbon cạnh bromine. Mỗi nơi nhận được một cặp nếu một cặp cũ rời đi."
+    vi: "Chỗ nhận: nguyên tử hydrogen trên oxygen, và nguyên tử carbon cạnh bromine. Mỗi chỗ nhận được một cặp nếu một cặp cũ rời đi."
   g13:
     en: "Charges: the proton goes first and leaves a minus sign on the oxygen atom of the chain. Later bromide can bear the minus sign well."
     vi: "Điện tích: proton đi trước và để lại dấu trừ trên nguyên tử oxygen của mạch. Sau đó ion bromide mang dấu trừ rất dễ dàng."
   g14:
     en: "Shape: the chain can bend. Its oxygen atom comes to the carbon atom from behind, and five atoms make a ring with little strain."
-    vi: "Hình dạng: mạch có thể uốn cong. Oxygen của mạch đến với carbon từ phía sau, và năm nguyên tử tạo một vòng ít sức căng."
+    vi: "Hình dạng: mạch có thể uốn cong. Nguyên tử oxygen của mạch đến với carbon từ phía sau, và năm nguyên tử tạo một vòng ít sức căng."
   g15:
     en: "Hill: the ring needs one particle, and the other ways need two. Expect the ring, oxolane."
-    vi: "Ngọn đồi: tạo vòng chỉ cần một hạt, các đường khác cần hai hạt. Hãy dự đoán sản phẩm vòng, oxolane."
+    vi: "Ngọn đồi: tạo vòng chỉ cần một hạt, các lối khác cần hai hạt. Hãy dự đoán sản phẩm vòng, oxolane."
   g21:
     en: "Electrons: the ethoxide ion has a rich pair."
     vi: "Electron: ion ethoxide có một cặp electron giàu."
   g22:
     en: "Places: the carbon atom beside bromine is poor. The next carbon atom has no hydrogen atom to give."
-    vi: "Vị trí: nguyên tử carbon cạnh bromine nghèo electron. Nguyên tử carbon kế tiếp không có hydrogen để cho."
+    vi: "Chỗ nhận: nguyên tử carbon cạnh bromine nghèo electron. Nguyên tử carbon kế tiếp không có hydrogen để cho."
   g23:
     en: "Charges: bromide leaves well. So far this looks like any other bromide."
     vi: "Điện tích: ion bromide rời đi dễ dàng. Đến đây nó trông giống mọi bromide khác."
   g24:
     en: "Shape: three methyl groups stand round the next carbon atom, and one is always in the way from behind. This gate stays shut."
-    vi: "Hình dạng: ba nhóm methyl đứng quanh nguyên tử carbon kế tiếp, và luôn có một nhóm chắn đường từ phía sau. Cổng này đóng."
+    vi: "Hình dạng: ba nhóm methyl đứng quanh nguyên tử carbon kế tiếp, và luôn có một nhóm chắn lối từ phía sau. Cổng này đóng."
   g31:
     en: "Electrons: the best pair is on sulfur. It is rich, and sulfur holds it loosely."
-    vi: "Electron: cặp electron tốt nhất nằm trên sulfur. Cặp này giàu, và sulfur giữ nó không chặt."
+    vi: "Electron: cặp electron tốt nhất nằm trên lưu huỳnh. Cặp này giàu, và lưu huỳnh giữ nó không chặt."
   g32:
     en: "Places: the carbon atom beside bromine, and a hydrogen atom one carbon farther."
-    vi: "Vị trí: nguyên tử carbon cạnh bromine, và một nguyên tử hydrogen ở carbon kế tiếp."
+    vi: "Chỗ nhận: nguyên tử carbon cạnh bromine, và một nguyên tử hydrogen ở carbon kế tiếp."
   g33:
     en: "Charges: bromide leaves well and bears the minus sign."
     vi: "Điện tích: ion bromide rời đi dễ dàng và mang dấu trừ."
   g34:
     en: "Shape: this carbon atom holds only one other carbon group, so the way from behind is open."
-    vi: "Hình dạng: nguyên tử carbon này chỉ gắn với một nhóm carbon khác, nên đường từ phía sau rộng mở."
+    vi: "Hình dạng: nguyên tử carbon này chỉ gắn với một nhóm carbon khác, nên lối từ phía sau thoáng."
   g35:
     en: "Hill: sulfur is a weak base and fast at carbon. Expect the exchange, a sulfide with two ethyl groups."
-    vi: "Ngọn đồi: sulfur là base yếu nhưng phản ứng nhanh với carbon. Hãy dự đoán phản ứng thế, tạo sulfide có hai nhóm ethyl."
+    vi: "Ngọn đồi: lưu huỳnh là một base yếu nhưng phản ứng nhanh với carbon. Hãy dự đoán phản ứng thế, cho một sulfide có hai nhóm ethyl."
   g41:
     en: "Electrons: the pair to move is the second pair of the double bond."
     vi: "Electron: cặp electron sẽ di chuyển là cặp thứ hai của liên kết đôi."
   g42:
     en: "Places: the hydrogen atom of hydrogen bromide is poor, and bromine can keep the old pair."
-    vi: "Vị trí: nguyên tử hydrogen của hydrogen bromide nghèo electron, và bromine giữ được cặp cũ."
+    vi: "Chỗ nhận: nguyên tử hydrogen của hydrogen bromide nghèo electron, và bromine giữ được cặp cũ."
   g43:
     en: "Charges: the proton goes to the end of the chain. Then the plus sign stands on the middle carbon atom, which bears it better."
     vi: "Điện tích: proton đi đến đầu mạch. Khi đó dấu cộng nằm trên nguyên tử carbon ở giữa, nơi mang nó dễ hơn."
   g44:
     en: "Shape: the cation is flat, so bromide can come from both sides. The product has no hand, and nothing is lost."
-    vi: "Hình dạng: cation phẳng, nên ion bromide đến được từ cả hai phía. Sản phẩm không có đồng phân đối quang, nên hai phía như nhau."
+    vi: "Hình dạng: cation phẳng, nên ion bromide đến được từ cả hai phía. Sản phẩm không có tay, nên không mất gì cả."
   g45:
     en: "Hill: the way by the cation at the end is higher. Expect 2-bromopropane."
-    vi: "Ngọn đồi: đường đi qua cation ở đầu mạch cao hơn. Hãy dự đoán 2-bromopropane."
+    vi: "Ngọn đồi: lối đi qua cation ở đầu mạch cao hơn. Hãy dự đoán 2-bromopropane."
   g51:
     en: "Electrons: the ethoxide ion has a rich pair, and it is a strong base."
     vi: "Electron: ion ethoxide có một cặp electron giàu, và nó là một base mạnh."
   g52:
     en: "Places: the carbon atom with bromine, and six hydrogen atoms on its two neighbours."
-    vi: "Vị trí: nguyên tử carbon mang bromine, và sáu nguyên tử hydrogen trên hai nguyên tử carbon bên cạnh."
+    vi: "Chỗ nhận: nguyên tử carbon mang bromine, và sáu nguyên tử hydrogen trên hai nguyên tử carbon bên cạnh."
   g53:
     en: "Charges: bromide leaves well by both ways."
-    vi: "Điện tích: ion bromide rời đi dễ dàng theo cả hai đường."
+    vi: "Điện tích: ion bromide rời đi dễ dàng theo cả hai lối."
   g54:
     en: "Shape: two methyl groups narrow the way from behind. The hydrogen atoms sit on the outside, and one can turn to the side away from bromine."
-    vi: "Hình dạng: hai nhóm methyl làm hẹp đường từ phía sau. Các nguyên tử hydrogen nằm bên ngoài, và một trong số đó xoay được sang phía đối diện bromine."
+    vi: "Hình dạng: hai nhóm methyl làm hẹp lối từ phía sau. Các nguyên tử hydrogen nằm bên ngoài, và một trong số đó xoay được sang phía đối diện bromine."
   g55:
     en: "Hill: both ways are open, and only a measurement gives the shares. In ethanol at 55 °C, 79 of 100 molecules became propene."
-    vi: "Ngọn đồi: cả hai đường đều mở, và chỉ phép đo mới cho biết tỉ lệ. Trong ethanol ở 55 °C, 79 trong 100 phân tử thành propene."
+    vi: "Ngọn đồi: cả hai lối đều mở, và chỉ phép đo mới cho biết các phần. Trong ethanol ở 55 °C, 79 trong 100 phân tử thành propene."
   g61:
     en: "Electrons: water has two lone pairs on its oxygen atom. Methane has no lone pair."
-    vi: "Electron: nước có hai cặp electron tự do trên nguyên tử oxygen. Methane không có cặp tự do nào."
+    vi: "Electron: nước có hai cặp electron riêng trên nguyên tử oxygen. Methane không có cặp riêng nào."
   g62:
     en: "Places: a hydrogen atom of methane could take a pair, if carbon kept the old one."
-    vi: "Vị trí: một nguyên tử hydrogen của methane có thể nhận một cặp, nếu carbon giữ cặp cũ."
+    vi: "Chỗ nhận: một nguyên tử hydrogen của methane có thể nhận một cặp, nếu carbon giữ cặp cũ."
   g63:
     en: "Charges: carbon would have to bear a minus sign, and it does this badly. This gate stays shut."
     vi: "Điện tích: carbon sẽ phải mang dấu trừ, và nó mang rất kém. Cổng này đóng."

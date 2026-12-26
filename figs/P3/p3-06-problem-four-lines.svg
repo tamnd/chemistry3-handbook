@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="225.12pt" viewBox="0 0 369.48 225.12">
 <!-- figure p3-06-problem-four-lines from figs/P3/p3-06-problem-four-lines.py, function four; fig:gib-problem-four-lines -->
-<metadata id="m3-figure">{"name": "p3-06-problem-four-lines", "source": "figs/P3/p3-06-problem-four-lines.py", "function": "four", "labels": ["fig:gib-problem-four-lines"], "sha256": "1bfb76a45780f1b88a3fc4800f38664335f0b3bc0f1d30642fb158daf77b4fab", "kind": "graph", "alt": "Four straight lines from 0 to 500 kelvin with the letters A to D. Line C starts at minus 412 kilojoules and climbs a little. Line A starts at plus 26 and falls through zero near 236 kelvin. Line D starts at minus 98 and falls. Line B starts at plus 143 and climbs. A dashed line marks 25 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-problem-four-lines", "source": "figs/P3/p3-06-problem-four-lines.py", "function": "four", "labels": ["fig:gib-problem-four-lines"], "sha256": "5b925d4af601c85a2a006cc13e15c9b72fe4ca4f70804dad30b4f51efccc0c1f", "kind": "graph", "alt": "Four straight lines from 0 to 500 kelvin with the letters A to D. Line C starts at minus 412 kilojoules and climbs a little. Line A starts at plus 26 and falls through zero near 236 kelvin. Line D starts at minus 98 and falls. Line B starts at plus 143 and climbs. A dashed line marks 25 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

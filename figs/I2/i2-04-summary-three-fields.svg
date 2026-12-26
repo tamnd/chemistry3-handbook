@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure i2-04-summary-three-fields from figs/I2/i2-04-summary-three-fields.py, function summary_three_fields; fig:cfs-summary -->
-<metadata id="m3-figure">{"name": "i2-04-summary-three-fields", "source": "figs/I2/i2-04-summary-three-fields.py", "function": "summary_three_fields", "labels": ["fig:cfs-summary"], "sha256": "ea1c6e803ebd2775570237569b54e0962f3bc155cd96a0ed2d632cce1ecd9cc0", "kind": "energy-profile", "alt": "Three columns on one scale, with a small drawing of the charges under each. Octahedron: two levels above, three below. Tetrahedron: three above and two below, closer together. Square: x squared minus y squared alone on top, then xy, then xz and yz, then z squared."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-summary-three-fields", "source": "figs/I2/i2-04-summary-three-fields.py", "function": "summary_three_fields", "labels": ["fig:cfs-summary"], "sha256": "88ca9ff11b737000b53bbb137e247fc75632eb520b6d37371c0b7d0c86b6eaae", "kind": "energy-profile", "alt": "Three columns on one scale, with a small drawing of the charges under each. Octahedron: two levels above, three below. Tetrahedron: three above and two below, closer together. Square: x squared minus y squared alone on top, then xy, then xz and yz, then z squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

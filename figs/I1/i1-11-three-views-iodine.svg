@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure i1-11-three-views-iodine from figs/I1/i1-11-colours-and-gaps.py, function views; fig:hal-three-views-iodine -->
-<metadata id="m3-figure">{"name": "i1-11-three-views-iodine", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "views", "labels": ["fig:hal-three-views-iodine"], "sha256": "25dd80bea47b21e5f8def1d41b79f752b809018675ababfc1d54d1598e89508f", "kind": "three-views", "alt": "Three pictures side by side. What you see: a closed bulb with violet vapour. What the particles do: pairs of iodine atoms fly about with much room. What the symbols say: green light with 2.36 eV lifts an electron from a filled level to an empty one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-11-three-views-iodine", "source": "figs/I1/i1-11-colours-and-gaps.py", "function": "views", "labels": ["fig:hal-three-views-iodine"], "sha256": "d34e9e444124760326fbc2849d27ecb5df28470e10c548732a420c32e0a3b78b", "kind": "three-views", "alt": "Three pictures side by side. What you see: a closed bulb with violet vapour. What the particles do: pairs of iodine atoms fly about with much room. What the symbols say: green light with 2.36 eV lifts an electron from a filled level to an empty one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

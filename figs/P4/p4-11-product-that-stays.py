@@ -19,7 +19,7 @@ def brake(c):
     page(c, FULL, 2.7)
     f = frame(c, (0, 6000), (0, 80), (1.2, 1.05, 11.3, 5.9))
     f.axes("t", "x", "s", "mm", xticks=range(0, 6001, 2000), yticks=range(0, 81, 20), over=0.3,
-           xticklabels=["0", "2,000", "4,000", "6,000"])
+           xticklabels=["0", "2000", "4000", "6000"])
     g = np.linspace(0, 80, 300)
     t1, t2 = np.array([one(x) for x in g]), np.array([law(x) for x in g])
     f.curve((t1[t1 <= 5000], g[t1 <= 5000]), color=OLD, dash="dashed")

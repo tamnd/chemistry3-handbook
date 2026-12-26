@@ -1,0 +1,49 @@
+# I2, chapter 10. Ten nickel ions and the ammonia they hold. The numbers of the ions are the shares from the six constants of Bjerrum 1945, as whole
+# ions: of all ways to give ten ions exactly this much ammonia, the one nearest to the shares (figs/I2/_i2_10.py, whole). The still picture is
+# figs/I2/i2-10-ten-nickel-in-a-box.py. A model: the water is left out.
+inputs:
+  - key: mean
+    label: {en: "Ammonia for each nickel ion, in the mean", vi: "Số ammonia trung bình cho mỗi ion niken"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+readout:
+  - key: held
+    label: {en: "Ammonia molecules that are held", vi: "Số phân tử ammonia được giữ"}
+    unit: ""
+    digits: 0
+  - key: whole
+    label: {en: "Ions of the ten with exactly the mean number", vi: "Số ion trong mười ion có đúng số trung bình"}
+    unit: ""
+    digits: 0
+  - key: exact
+    label: {en: "Their share", vi: "Phần của chúng"}
+    unit: "%"
+    digits: 1
+  - key: free
+    label: {en: "Free ammonia beside them", vi: "Ammonia tự do bên cạnh"}
+    unit: "mol/L"
+    digits: 4
+say:
+  three:
+    en: "Thirty molecules on ten ions, and only four of the ten have three."
+    vi: "Ba mươi phân tử trên mười ion, mà chỉ bốn trong mười ion có ba."
+  spread:
+    en: "The ions stand round the mean on both sides."
+    vi: "Các ion nằm quanh số trung bình ở cả hai phía."
+  top:
+    en: "Near the end there is less room to spread, for no ion holds seven."
+    vi: "Gần cuối dãy thì chỗ để phân tán ít hơn, vì không ion nào giữ được bảy."
+# Computed in Python with figs/I2/_i2_10.py.
+checks:
+  - in: {mean: 1}
+    out: {held: 10, whole: 4, exact: 46.9, free: 0.00266, say: spread}
+  - in: {mean: 2}
+    out: {held: 20, whole: 4, exact: 43.6, free: 0.01023, say: spread}
+  - in: {mean: 3}
+    out: {held: 30, whole: 4, exact: 43.9, free: 0.03413, say: three}
+  - in: {mean: 4}
+    out: {held: 40, whole: 4, exact: 42.0, free: 0.11213, say: spread}
+  - in: {mean: 5}
+    out: {held: 50, whole: 6, exact: 51.7, free: 0.46369, say: top}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a2-07-vanillin-moves from figs/A2/a2-07-vanillin-moves.py, function moves; fig:shi-vanillin-moves -->
-<metadata id="m3-figure">{"name": "a2-07-vanillin-moves", "source": "figs/A2/a2-07-vanillin-moves.py", "function": "moves", "labels": ["fig:shi-vanillin-moves"], "sha256": "98f20e8e7ff58e628b2fe182a1d3f938ec6ada553b14c6c98e797eca9f2b4519", "kind": "graph", "alt": "Two axes above each other, DMSO above and water below, from 10 to 3.5 ppm. Lines join the places of each hydrogen: 9.77 with 9.46, 7.42 with 7.41, 7.39 with 7.30, 6.96 with 6.81, and 3.84 with 3.83. The first and the fourth line lean most."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-vanillin-moves", "source": "figs/A2/a2-07-vanillin-moves.py", "function": "moves", "labels": ["fig:shi-vanillin-moves"], "sha256": "61bafe95c7a6c0478660f274e4ed3e4a440bf270ad16f9b48bb90c4892051eb2", "kind": "graph", "alt": "Two axes above each other, DMSO above and water below, from 10 to 3.5 ppm. Lines join the places of each hydrogen: 9.77 with 9.46, 7.42 with 7.41, 7.39 with 7.30, 6.96 with 6.81, and 3.84 with 3.83. The first and the fourth line lean most."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.79pt" viewBox="0 0 378.1 255.79">
 <!-- figure i2-04-sorted-two-and-three from figs/I2/i2-04-sorted-two-and-three.py, function sorted_two_and_three; fig:cfs-sorted -->
-<metadata id="m3-figure">{"name": "i2-04-sorted-two-and-three", "source": "figs/I2/i2-04-sorted-two-and-three.py", "function": "sorted_two_and_three", "labels": ["fig:cfs-sorted"], "sha256": "31afeb9cdca2ad9846ad68cfd2bc51e78d9cf3a0730c8ca0ad9467994a6d597d", "kind": "orbital", "alt": "Two shelves. On the upper one stand two clouds, z squared and x squared minus y squared, whose lobes point at some of the six charges round them. On the lower one stand the three clouds xy, xz and yz, whose lobes point between the charges."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-sorted-two-and-three", "source": "figs/I2/i2-04-sorted-two-and-three.py", "function": "sorted_two_and_three", "labels": ["fig:cfs-sorted"], "sha256": "968543f01ae32e73cf6f9f05d9573c169b18947e9f37127e892e8536b3b5b8f8", "kind": "orbital", "alt": "Two shelves. On the upper one stand two clouds, z squared and x squared minus y squared, whose lobes point at some of the six charges round them. On the lower one stand the three clouds xy, xz and yz, whose lobes point between the charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

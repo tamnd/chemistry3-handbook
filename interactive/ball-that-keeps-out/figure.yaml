@@ -1,0 +1,54 @@
+# P6, chapter 10. A hard atom with the diameter d, and the ball with the radius d that it closes to the centre of a second atom.
+# The second atom goes on a ring around the first one. The still picture is figs/P6/p6-10-ball-that-keeps-out.py.
+inputs:
+  - key: around
+    label: {en: "Second atom around the first (degrees)", vi: "Nguyên tử thứ hai đi quanh nguyên tử thứ nhất (độ)"}
+    min: 0
+    max: 360
+    step: 5
+    start: 335
+  - key: far
+    label: {en: "Distance of the two centres, in d", vi: "Khoảng cách hai tâm, tính bằng d"}
+    min: 0.4
+    max: 1.5
+    step: 0.05
+    start: 1
+  - key: turn
+    label: {en: "Turn (degrees)", vi: "Xoay ngang (độ)"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+  - key: tilt
+    label: {en: "Tilt (degrees)", vi: "Nghiêng (độ)"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+readout:
+  - key: gap
+    label: {en: "Gap between the two atoms, in d", vi: "Khe hở giữa hai nguyên tử, tính bằng d"}
+    unit: ""
+    digits: 2
+  - key: room
+    label: {en: "Closed ball, in volumes of one atom", vi: "Quả cầu bị cấm, tính bằng thể tích một nguyên tử"}
+    unit: ""
+    digits: 0
+say:
+  closed:
+    en: "The two atoms would overlap. The centre of the second one lies in the grey ball, so this place does not count."
+    vi: "Hai nguyên tử sẽ chồng lên nhau. Tâm của nguyên tử thứ hai nằm trong quả cầu xám, nên vị trí này không được tính."
+  touch:
+    en: "The two atoms touch. The centre of the second one lies on the skin of the grey ball. Move it around: it stays on the skin."
+    vi: "Hai nguyên tử chạm nhau. Tâm của nguyên tử thứ hai nằm trên mặt quả cầu xám. Hãy cho nó đi quanh: nó vẫn ở trên mặt."
+  free:
+    en: "This place is open. A part of the second atom may lie in the grey ball, but its centre is outside."
+    vi: "Vị trí này được phép. Một phần của nguyên tử thứ hai có thể nằm trong quả cầu xám, nhưng tâm của nó ở bên ngoài."
+# By hand: the closed ball has twice the radius of an atom, so 2 x 2 x 2 = 8 times its volume. At 1.4 d the gap is 1.4 - 1 = 0.4 d.
+checks:
+  - in: {around: 335, far: 1, turn: 0, tilt: 20}
+    out: {gap: 0, room: 8, say: touch}
+  - in: {around: 90, far: 0.6, turn: 90, tilt: 90}
+    out: {gap: -0.4, room: 8, say: closed}
+  - in: {around: 200, far: 1.4, turn: -90, tilt: -90}
+    out: {gap: 0.4, room: 8, say: free}

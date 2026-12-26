@@ -1,0 +1,11 @@
+key: wikipediabenson2026
+type: web
+title: "Benson group increment theory"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Benson_group_increment_theory
+accessed: 2026-12-24
+open: true
+note: "Read for the history of the method and for its usual error."
+uses:
+  O3/02: "A second set of group values, the error of the method, and the paper of 1958."

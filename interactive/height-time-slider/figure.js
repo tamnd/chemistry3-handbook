@@ -4,7 +4,7 @@ chbFigure("height-time-slider", (function () {
   var WARM = [[0, "#1D4ED8"], [25, "#334155"], [100, "#BE123C"]];
   var TICKS = [[1e-3, "1 ms", "1 ms"], [1, "1 s", "1 s"], [60, "1 min", "1 phút"], [3600, "1 h", "1 giờ"], [86400, "1 day", "1 ngày"], [YEAR, "1 year", "1 năm"], [100 * YEAR, "100 years", "100 năm"]];
   var UNITS = [[100 * YEAR * 10, "years", "năm", YEAR], [YEAR, "years", "năm", YEAR], [86400, "days", "ngày", 86400], [3600, "hours", "giờ", 3600], [60, "minutes", "phút", 60], [1, "seconds", "giây", 1],
-    [1e-3, "milliseconds", "mili giây", 1e-3], [0, "microseconds", "micro giây", 1e-6]];
+    [1e-3, "milliseconds", "miligiây", 1e-3], [0, "microseconds", "micrôgiây", 1e-6]];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, anchor, extra) {
     return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '"' + (extra || "") + ">" + s + "</text>";
@@ -34,7 +34,7 @@ chbFigure("height-time-slider", (function () {
       TICKS.forEach(function (k) { var y = Y(Math.log10(k[0])); out.push(line("grid", 74, y, 278, y), text("num", 69, y + 4, k[vi ? 2 : 1], "end")); });
       [60, 80, 100, 120].forEach(function (g) { out.push(line("grid", X(g), 30, X(g), 218), text("num", X(g), 233, String(g))); });
       out.push(line("axis", 74, 218, 286, 218), line("axis", 74, 218, 74, 24));
-      out.push(text("lab", 278, 252, "Δ" + '<tspan class="it">G</tspan><tspan dy="-5" font-size="9">‡</tspan><tspan dy="5"> (kJ/mol)</tspan>', "end"), text("lab", 74, 16, vi ? "thời gian giảm một nửa" : "half-life", "start"));
+      out.push(text("lab", 278, 252, "Δ" + '<tspan class="it">G</tspan><tspan dy="-5" font-size="9">‡</tspan><tspan dy="5"> (kJ/mol)</tspan>', "end"), text("lab", 74, 16, vi ? "chu kì bán huỷ" : "half-life", "start"));
       WARM.forEach(function (w, i) {
         var g0 = 60, g1 = 120;
         while (half(g0, w[0]) < -3.6) g0 += 0.25;

@@ -11,3 +11,5 @@ url: https://www.ugr.es/~grupo179/pdf/Ruiz%20agudo%2007b.pdf
 accessed: 2026-12-22
 open: true
 note: "Samples of about 40 mg were heated by 5 kelvin in a minute to 500 °C in a stream of air. The whole loss of mass is 51.4 with an uncertainty of 1.9 percent. Up to 200 °C it is 42.7 with an uncertainty of 1.5 percent, which the authors take as six molecules of water."
+uses:
+  S15/05: "The curve of Epsom salt that loses its water in two steps, for one problem."

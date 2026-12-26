@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-04-gap-in-three-units from figs/I2/i2-04-gap-in-three-units.py, function gap_in_three_units; fig:cfs-units -->
-<metadata id="m3-figure">{"name": "i2-04-gap-in-three-units", "source": "figs/I2/i2-04-gap-in-three-units.py", "function": "gap_in_three_units", "labels": ["fig:cfs-units"], "sha256": "5d1086c29089e342abb74cb2f86fd782ea599a0bcc14bd7c91f3befbdf13dbfc", "kind": "spectrum", "alt": "One ruler with three scales: 8000 to 28,000 per centimetre, the same places as 1250 to 357 nanometres, and as 96 to 335 kilojoules per mole. A coloured strip shows the visible light between 700 and 400 nanometres. Six complexes stand on it: nickel with water at 8500, iron(II) with water at 10,400, chromium with water at 17,400, titanium with water at 20,300, cobalt with ammonia at 22,900, chromium with cyanide at 26,600."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-gap-in-three-units", "source": "figs/I2/i2-04-gap-in-three-units.py", "function": "gap_in_three_units", "labels": ["fig:cfs-units"], "sha256": "661d4216c4da2640709f1ae832433dcf0848663a5a7a9b75ab0a208993b38dc4", "kind": "spectrum", "alt": "One ruler with three scales: 8000 to 28,000 per centimetre, the same places as 1250 to 357 nanometres, and as 96 to 335 kilojoules per mole. A coloured strip shows the visible light between 700 and 400 nanometres. Six complexes stand on it: nickel with water at 8500, iron(II) with water at 10,400, chromium with water at 17,400, titanium with water at 20,300, cobalt with ammonia at 22,900, chromium with cyanide at 26,600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

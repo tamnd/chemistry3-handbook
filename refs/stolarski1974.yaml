@@ -1,0 +1,16 @@
+key: stolarski1974
+type: article
+authors:
+  - "R. S. Stolarski"
+  - "R. J. Cicerone"
+title: "Stratospheric Chlorine: a Possible Sink for Ozone"
+journal: Canadian Journal of Chemistry
+volume: 52
+number: 8
+year: 1974
+pages: "1610-1615"
+doi: 10.1139/v74-233
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The second paper of 1974 on chlorine as a sink for ozone, with two catalytic cycles."

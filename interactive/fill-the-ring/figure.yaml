@@ -18,7 +18,7 @@ readout:
     label: {en: "Sum of <var>x</var>", vi: "Tổng của <var>x</var>"}
     digits: 3
   - key: alone
-    label: {en: "Electrons without a partner", vi: "Số electron độc thân"}
+    label: {en: "Electrons without a partner", vi: "Số electron không có bạn cặp"}
     digits: 0
 say:
   none:

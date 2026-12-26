@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="252.07pt" viewBox="0 0 373.94 252.07">
 <!-- figure a2-05-three-spectra from figs/A2/a2-05-three-spectra.py, function three; fig:ifr-three-spectra -->
-<metadata id="m3-figure">{"name": "a2-05-three-spectra", "source": "figs/A2/a2-05-three-spectra.py", "function": "three", "labels": ["fig:ifr-three-spectra"], "sha256": "cc0e8a8d9e9f24a93c0c9209d2dbb97c5508721af999a84467e8779a81231e6f", "kind": "spectrum", "alt": "Three infrared curves under one another. The alcohol has a wide valley at the left end. The ketone has a narrow deep valley in the shaded strip in the middle. The alkane has only narrow valleys near 2900 and small ones at the right."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-three-spectra", "source": "figs/A2/a2-05-three-spectra.py", "function": "three", "labels": ["fig:ifr-three-spectra"], "sha256": "89d0ec0ce4e27d60ddc2a616ed7ad30ea42465cd5b582749cd4ee0892e3b4594", "kind": "spectrum", "alt": "Three infrared curves under one another. The alcohol has a wide valley at the left end. The ketone has a narrow deep valley in the shaded strip in the middle. The alkane has only narrow valleys near 2900 and small ones at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

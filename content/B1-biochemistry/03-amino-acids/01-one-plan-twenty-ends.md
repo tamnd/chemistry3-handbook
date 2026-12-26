@@ -40,9 +40,9 @@ Put numbers to it. Each group is a case for the share of @eq:pro-share. The acid
 Glycine is in water at pH 7.0. Which share of the molecules has a COOH? Which share has an NH$_2$?
 
 *Solution.* The acid group: pH 7.0 is $7.0 - 2.35 = 4.65$ units above its $\mathrm{p}K_\mathrm{a}$. The share that still has its proton is
-$$ \frac{1}{1 + 10^{4.65}} = 2.2 \times 10^{-5}, $$
+$$ \frac{1}{1 + 10^{\qty{4.65}{}}} = \qty{2.2}{} \times 10^{-5}, $$
 which is 0.0022 percent. The nitrogen: pH 7.0 is 2.78 units *below* its $\mathrm{p}K_\mathrm{a}$. The share that has lost its proton is
-$$ \frac{1}{1 + 10^{9.78 - 7.0}} = 1.7 \times 10^{-3}, $$
+$$ \frac{1}{1 + 10^{\qty{9.78}{} - \qty{7.0}{}}} = \qty{1.7}{} \times 10^{-3}, $$
 which is 0.17 percent.
 
 *Check.* Take 100,000 molecules. Two of them have a COOH, and 166 have an NH$_2$. All the others, 99,832, have $\ce{COO-}$ and $\ce{NH3+}$ at once.
@@ -59,7 +59,7 @@ A **zwitterion** is a molecule with a positive and a negative charge in differen
 :::
 
 How rare is the molecule of the bottle, with *no* charge at all? The two shares above do not answer this. They say how many have a COOH, and most of these have an $\ce{NH3+}$ beside it. But the question has been studied. For $\ce{^+H3N-CH2-COO-}$ and $\ce{H2N-CH2-COOH}$ in water at 25 °C, the difference in free energy is about 30.4 kJ/mol [@zwitterion2005]. By @eq:far-gibbs-constant this is a ratio of
-$$ e^{30.4/2.479} = 2.1 \times 10^{5}. $$
+$$ e^{\qty{30.4}{}/\qty{2.479}{}} = \qty{2.1}{} \times 10^{5}. $$
 There are 210,000 zwitterions for one molecule as on the bottle, or about *five in a million*. If you guessed "more than a hundred thousand times", you were right.
 
 Here comes a thing that surprises even good students. This ratio is *the same at every pH*. To go from the one form to the other, no proton has to come from the water or go into it. It only has to change its place in the molecule. At pH 1 the two forms together are one molecule in 23, and at pH 13 fewer than one in a thousand. But there are always 210,000 of the one for each of the other.

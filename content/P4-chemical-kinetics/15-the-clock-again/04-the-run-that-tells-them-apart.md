@@ -42,7 +42,7 @@ Our record says that one time scatters by 5 percent. How many pairs do we need, 
 *A factor of 5.* $\ln 5$ = 1.61. With one pair, $g = 1.61/(0.05 \times 1.414)$ = 23. One pair is enough, and it would still be enough with a scatter of 20 percent, where $g$ is 5.7.
 
 *A gap of 10 percent.* $\ln 1.1$ = 0.0953. With one pair $g$ is 1.3, and that decides nothing. Solve @eq:clo-gap for $N$:
-$$ N = 2\left(\frac{4s}{\ln F}\right)^2 = 2\left(\frac{0.20}{0.0953}\right)^2 = 8.8, $$
+$$ N = 2\left(\frac{4s}{\ln F}\right)^2 = 2\left(\frac{\qty{0.20}{}}{\qty{0.0953}{}}\right)^2 = \qty{8.8}{}, $$
 so nine pairs. With a scatter of 10 percent it would be 36.
 
 *The lesson.* A better place to look is worth more than patience. From a gap of 10 percent to a factor of 5 you save eight pairs of nine, and no better stopwatch was needed.

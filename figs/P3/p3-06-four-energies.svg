@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p3-06-four-energies from figs/P3/p3-06-four-energies.py, function four; fig:gib-four-energies -->
-<metadata id="m3-figure">{"name": "p3-06-four-energies", "source": "figs/P3/p3-06-four-energies.py", "function": "four", "labels": ["fig:gib-four-energies"], "sha256": "7287705a15a279ea27c020558581a59f695be0de01355c62b35d1f1eb9b53401", "kind": "drawing", "alt": "A table with four rows. U with S and V: T dS minus p dV; a rigid vessel without heat, S rises. H with S and p: T dS plus V dp; an open vessel without heat, S rises. A with T and V: minus S dT minus p dV; a rigid vessel in a bath, A falls. G with T and p: minus S dT plus V dp; an open vessel in a bath, G falls."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-four-energies", "source": "figs/P3/p3-06-four-energies.py", "function": "four", "labels": ["fig:gib-four-energies"], "sha256": "3b27d55cb33aada76a92e390086632d31dbfdd62be88992ce72884d0476ac580", "kind": "drawing", "alt": "A table with four rows. U with S and V: T dS minus p dV; a rigid vessel without heat, S rises. H with S and p: T dS plus V dp; an open vessel without heat, S rises. A with T and V: minus S dT minus p dV; a rigid vessel in a bath, A falls. G with T and p: minus S dT plus V dp; an open vessel in a bath, G falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

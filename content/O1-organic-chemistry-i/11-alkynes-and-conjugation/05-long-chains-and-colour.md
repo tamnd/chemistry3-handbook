@@ -9,12 +9,12 @@ Now back to the carrot. You have a diene with four atoms in one cloud. β-Carote
 A molecule takes up light when the energy of the photon fits the step from a full level to an empty one. For a single ethene unit this step is far too large for the light that we see. In a row the levels move. Each double bond brings one full level and one empty level, and the more of them there are, the nearer the highest full level comes to the lowest empty one. @fig:cjg-levels shows this for four substances.
 
 ::: figure fig:cjg-levels {fig=o1-11-row-of-levels width=1}
-The highest full level and the lowest empty level for rows of two, three, four and eleven double bonds. The steps come from measured wavelengths. The middle of each step is drawn at the same height, which is our choice.
+The highest full level and the lowest empty level for rows of two, three, four and eleven double bonds. The steps come from measured wavelengths. The full levels are all drawn at the same height, which is our choice.
 :::
 
 You can think of a string. A long string has a low note, and the next note above it is close. An electron in a long row has more room, and its levels lie closer together. This is a picture and not a proof. The levels come out of an equation in Volume Q1.
 
-The wavelengths are measured: 217 nm for buta-1,3-diene, 258 nm for hexa-1,3,5-triene and 290 nm for octa-1,3,5,7-tetraene [@mcmurry2023i]. All three are in the ultraviolet, so all three substances are colourless to us. In energy these are 551, 464 and 413 kJ for each mole of photons. The eye begins to see at about 400 nm, and that is 299 kJ/mol.
+The wavelengths are measured: 217 nm for buta-1,3-diene and 258 nm for hexa-1,3,5-triene [@libretextsuv2026], and 304 nm for octa-1,3,5,7-tetraene [@wikipediaconjugated2026]. The second source has 252 nm for the triene, so take these numbers as good to some nanometres. All three are in the ultraviolet, so all three substances are colourless to us. In energy these are 551, 464 and 394 kJ for each mole of photons. The eye begins to see at about 400 nm, and that is 299 kJ/mol.
 
 How long must the row be? @fig:cjg-gap has more points. The four in the middle are chains with a methyl group at each end, with four to seven double bonds [@christensen2008].
 

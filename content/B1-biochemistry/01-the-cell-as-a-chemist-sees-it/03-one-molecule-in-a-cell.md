@@ -10,7 +10,7 @@ You know what 1 mol/L means in a bottle. What does a concentration mean in a roo
 There is one molecule of a kind in a bacterium of 1 fL. What is its concentration?
 
 *Solution.* One molecule is $1/(6.02 \times 10^{23})$ mol, and the room is $10^{-15}$ L.
-$$ c = \frac{1}{6.02 \times 10^{23} \times 10^{-15}\ \text{L}} = 1.7 \times 10^{-9}\ \text{mol/L} = 1.7\ \text{nmol/L}. $$
+$$ c = \frac{1}{\qty{6.02}{} \times 10^{23} \times 10^{-15}\ \text{L}} = \qty{1.7}{} \times 10^{-9}\ \text{mol/L} = \qty{1.7}{}\ \text{nmol/L}. $$
 
 *Check.* Turn it round. A solution with 1 nmol/L has $10^{-9} \times 10^{-15} \times 6.02 \times 10^{23} = 0.6$ molecules in 1 fL. So in a bacterium 1 nmol/L is *about one molecule for each cell*, a rule that people who work with bacteria know by heart.
 :::
@@ -37,7 +37,7 @@ Here is a count that surprises nearly everybody. The pH in a cell of *E. coli* i
 How many free $\ce{H+}$ are in the 0.9 fL inside the membrane at pH 7.2? How many at pH 7.8? As always, $\ce{H+}$ in water stands for a proton that some water molecules hold.
 
 *Solution.* At pH 7.2 the concentration is $10^{-7.2} = 6.3 \times 10^{-8}$ mol/L.
-$$ N = 6.3 \times 10^{-8} \times 0.9 \times 10^{-15} \times 6.02 \times 10^{23} = 34. $$
+$$ N = \qty{6.3}{} \times 10^{-8} \times \qty{0.9}{} \times 10^{-15} \times \qty{6.02}{} \times 10^{23} = 34. $$
 At pH 7.8 the concentration is four times smaller, and the number is 9.
 
 *Check.* By the rule above, 63 nmol/L in 1 fL are about $63 \times 0.6 = 38$ molecules, and 0.9 of that is 34.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure b1-10-link-with-its-name from figs/B1/b1-10-link-with-its-name.py, function f; fig:swe-link-name -->
-<metadata id="m3-figure">{"name": "b1-10-link-with-its-name", "source": "figs/B1/b1-10-link-with-its-name.py", "function": "f", "labels": ["fig:swe-link-name"], "sha256": "693d6dc89b27980767252429168e558f139d8f0b41d950da2a2cfa65fe8528da", "kind": "structure", "alt": "Two flat glucose rings with the numbers 1 to 6. An oxygen atom below them, in brown, joins carbon 1 of the left ring and carbon 4 of the right ring. Both bonds of the link point down. Below the rings: the left one gives its carbon 1, the link is down, so it is alpha-1,4, and the right one takes it at carbon 4."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-link-with-its-name", "source": "figs/B1/b1-10-link-with-its-name.py", "function": "f", "labels": ["fig:swe-link-name"], "sha256": "249cf6e79c0dce1c701054c2d0e2c0484013937ff1c52d5a6bdfb9994aff6fce", "kind": "structure", "alt": "Two flat glucose rings with the numbers 1 to 6. An oxygen atom below them, in brown, joins carbon 1 of the left ring and carbon 4 of the right ring. Both bonds of the link point down. Below the rings: the left one gives its carbon 1, the link is down, so it is alpha-1,4, and the right one takes it at carbon 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

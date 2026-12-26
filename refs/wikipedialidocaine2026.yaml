@@ -1,0 +1,11 @@
+key: wikipedialidocaine2026
+type: web
+title: "Lidocaine"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lidocaine
+accessed: 2026-12-24
+open: true
+note: "A local anaesthetic that dentists use. The papers that the page cites were not opened."
+uses:
+  O2/12: "That dentists use it."

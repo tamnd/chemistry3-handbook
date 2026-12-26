@@ -1,0 +1,11 @@
+key: cod9007536
+type: web
+title: "Crystallography Open Database, entry 9007536: iron difluoride, FeF2"
+publisher: Crystallography Open Database
+year: 1971
+url: https://www.crystallography.net/cod/9007536.html
+accessed: 2026-12-24
+open: true
+note: "From W. H. Baur and A. A. Khan, Acta Crystallographica B 27, 1971, pages 2133 to 2139. No temperature in the record."
+uses:
+  I2/07: "Six fluoride round iron: 2 at 199.8 and 4 at 211.8 pm, computed from the cell."

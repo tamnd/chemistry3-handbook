@@ -7,7 +7,7 @@ What would the world look like if electrons did not mind? Let them have the plus
 ## The lithium that could be {#sec:spi-lithium-that-could-be}
 
 All three electrons of lithium now go into 1s. They push each other, so each one feels a little less than the full nucleus. Chapter 8 shows how to find the best cloud for helium, and the same calculation works for any number of electrons in one orbital. We only use its result. With $N$ electrons in one 1s function around the charge $Z$,
-$$ \zeta = Z - \tfrac{5}{16}(N - 1), \qquad E = -N\zeta^2 \times 13.606\ \mathrm{eV} . $$ {#eq:spi-all-in-1s}
+$$ \zeta = Z - \tfrac{5}{16}(N - 1), \qquad E = -N\zeta^2 \times \qty{13.606}{}\ \mathrm{eV} . $$ {#eq:spi-all-in-1s}
 The number $\zeta$ is the charge that the cloud seems to feel, and the hill of the cloud is at $52.9\ \mathrm{pm}/\zeta$.
 
 ::: example ex:spi-lithium-that-could-be (Three in 1s)

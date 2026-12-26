@@ -12,3 +12,4 @@ open: false
 note: "Only the abstract was read. Beginners from primary school to college make the same mistakes in different programming languages. The author traces them to one idea: that a hidden mind in the language understands what the writer meant."
 uses:
   F5/01: "The idea of beginners that a program knows what they mean."
+  F5/00: "The idea of a mind inside the machine, on the page for readers who are afraid of programs."

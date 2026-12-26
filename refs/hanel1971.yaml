@@ -1,0 +1,19 @@
+key: hanel1971
+type: report
+authors:
+  - "R. A. Hanel"
+  - "B. J. Conrath"
+  - "V. G. Kunde"
+  - "C. Prabhakara"
+  - "I. Revah"
+  - "V. V. Salomonson"
+  - "G. Wolford"
+title: "The Nimbus 4 Infrared Spectroscopy Experiment, IRIS-D. Part 1: Calibrated Thermal Emission Spectra"
+publisher: "NASA Goddard Space Flight Center, X-622-71-272"
+year: 1971
+url: "https://ntrs.nasa.gov/citations/19710026041"
+accessed: 2026-12-24
+open: true
+note: "A report of the US government. Read in parts: the text on the instrument and the calibration, and Figure 11. We traced the numbers from Figure 11(c); they are in data/E2/iris-niger-1970."
+uses:
+  E2/06: "The infrared light of the earth, measured from space over the valley of the Niger on 5 May 1970."

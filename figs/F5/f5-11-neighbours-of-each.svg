@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="145.52pt" viewBox="0 0 367.64 145.52">
 <!-- figure f5-11-neighbours-of-each from figs/F5/f5-11-lists.py, function neighbours; fig:gph-neighbours -->
-<metadata id="m3-figure">{"name": "f5-11-neighbours-of-each", "source": "figs/F5/f5-11-lists.py", "function": "neighbours", "labels": ["fig:gph-neighbours"], "sha256": "c89655b9131a033d00011e3bdceda26043915ade98d550fcd92a045cfaac673c", "kind": "drawing", "alt": "Acetone with numbered atoms on the left. On the right its table of neighbours: 1 C has 2, 2 C has 1, 3 and =4, 3 C has 2, 4 O has =2. The two entries of the double bond, =4 in row 2 and =2 in row 4, have a frame. Below stands: six entries for three bonds."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-neighbours-of-each", "source": "figs/F5/f5-11-lists.py", "function": "neighbours", "labels": ["fig:gph-neighbours"], "sha256": "8672920a23b9f0d04f0c75372a8b74ff2912f9958bc2e4c03208b5b1e633e820", "kind": "drawing", "alt": "Acetone with numbered atoms on the left. On the right its table of neighbours: 1 C has 2, 2 C has 1, 3 and =4, 3 C has 2, 4 O has =2. The two entries of the double bond, =4 in row 2 and =2 in row 4, have a frame. Below stands: six entries for three bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

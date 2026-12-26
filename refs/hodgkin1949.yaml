@@ -1,0 +1,16 @@
+key: hodgkin1949
+type: article
+authors: [Alan L. Hodgkin, Bernard Katz]
+title: "The effect of sodium ions on the electrical activity of the giant axon of the squid"
+journal: The Journal of Physiology
+volume: 108
+number: 1
+year: 1949
+pages: "37-77"
+doi: 10.1113/jphysiol.1949.sp004310
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1392331/
+accessed: 2026-12-24
+open: true
+note: The scan at PubMed Central was read. Two tables with measured voltages are in data/P7/squid-1949.
+uses:
+  P7/08: "The voltage of a nerve fibre at rest and in a signal, in sea water and in nine other solutions."

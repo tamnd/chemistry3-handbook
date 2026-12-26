@@ -1,1 +1,0 @@
-- Changed: The page budget of P1 is counted in the draft of the whole volume: 808 pages, of which 694 are the fourteen chapters, 44 the front matter, the back matter and the index, and 70 the solutions.

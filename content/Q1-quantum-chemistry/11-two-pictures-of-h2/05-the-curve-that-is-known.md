@@ -67,7 +67,7 @@ When two hydrogen atoms meet by chance, how often do they see the valley? There 
 This gives an old rule a reason. *Why does $\ce{H2}$ not take a third and a fourth atom?*
 
 Bring two molecules together. An electron in the first one is already the singlet partner of its neighbour. It cannot be the singlet partner of an electron in the other molecule as well. For such a pair of strangers the spins are arranged by chance: one quarter singlet and three quarters triplet. With the numbers of the table, two hydrogen atoms of different molecules at 2 bohr feel
-$$ \tfrac14(-2.82) + \tfrac34(+4.19) = +2.4\ \text{eV} . $$
+$$ \tfrac14(\qty{-2.82}{}) + \tfrac34(+\qty{4.19}{}) = +\qty{2.4}{}\ \text{eV} . $$
 They push. A hydrogen atom has one hand, and it is taken (@fig:pic-hand). This is a rough count. Volume Q7 does it with care, and it finds a weak pull at long distance as well.
 
 ::: figure fig:pic-hand {fig=q1-11-hand-of-hydrogen width=1}

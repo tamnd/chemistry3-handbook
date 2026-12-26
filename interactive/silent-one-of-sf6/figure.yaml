@@ -1,0 +1,69 @@
+# F7, chapter 9. A silent vibration of sulfur hexafluoride beside two that are not silent. The still picture is figs/F7/f7-09-silent-one-of-sf6.py.
+# The checks: the sum of the upward steps, and charge times place with +6 on S and -1 on each F, computed in Python.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern (1 the silent one, 2 the breath, 3 sulfur against fluorine)", vi: "Kiểu (1 kiểu câm, 2 kiểu thở, 3 lưu huỳnh ngược với fluorine)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: swing
+    label: {en: "How far the atoms have gone, percent", vi: "Các nguyên tử đã đi bao xa, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 60
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: steps
+    label: {en: "Upward steps of the six F atoms, added", vi: "Tổng các bước lên trên của sáu nguyên tử F"}
+    digits: 2
+  - key: dip
+    label: {en: "Dipole arrow upward, percent", vi: "Mũi tên lưỡng cực lên trên, phần trăm"}
+    digits: 0
+say:
+  rest:
+    en: "The molecule at rest: six equal bonds, and no dipole arrow."
+    vi: "Phân tử đứng yên: sáu liên kết bằng nhau, và không có mũi tên lưỡng cực."
+  silent:
+    en: "Two atoms go one way and two go the other way. There is no dipole arrow. The row is T2u, and with its letter u Raman light cannot take it either."
+    vi: "Hai nguyên tử đi một chiều và hai nguyên tử đi chiều kia. Không có mũi tên lưỡng cực. Hàng của nó là T2u, và vì có chữ u nên ánh sáng Raman cũng không dùng được nó."
+  breath:
+    en: "All six bonds get longer together or shorter together. There is no dipole arrow. But the cloud of electrons gets larger and smaller, and Raman light can show this."
+    vi: "Cả sáu liên kết cùng dài ra hay cùng ngắn lại. Không có mũi tên lưỡng cực. Nhưng đám mây electron to ra và nhỏ lại, và ánh sáng Raman có thể cho thấy điều đó."
+  against:
+    en: "The sulfur atom goes one way and all fluorine atoms go the other way. Plus and minus part, the arrow grows, and infrared light can drive it."
+    vi: "Nguyên tử lưu huỳnh đi một chiều và mọi nguyên tử fluorine đi chiều kia. Cộng và trừ tách nhau ra, mũi tên lớn lên, và ánh sáng hồng ngoại có thể đẩy nó."
+checks:
+  - in: {pattern: 1, swing: 0, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: rest}
+  - in: {pattern: 1, swing: 100, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: silent}
+  - in: {pattern: 1, swing: -40, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: silent}
+  - in: {pattern: 2, swing: 100, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: breath}
+  - in: {pattern: 2, swing: -70, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: breath}
+  - in: {pattern: 2, swing: 0, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: rest}
+  - in: {pattern: 3, swing: 100, turn: 24, tilt: 16}
+    out: {steps: -1.68, dip: 100, say: against}
+  - in: {pattern: 3, swing: -50, turn: 24, tilt: 16}
+    out: {steps: 0.84, dip: -50, say: against}
+  - in: {pattern: 3, swing: 10, turn: 24, tilt: 16}
+    out: {steps: -0.168, dip: 10, say: against}
+  - in: {pattern: 3, swing: 0, turn: 24, tilt: 16}
+    out: {steps: 0, dip: 0, say: rest}

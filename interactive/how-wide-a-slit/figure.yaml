@@ -1,0 +1,53 @@
+# A3, chapter 4. The two yellow lines of mercury, 576.960 and 579.066 nm in data/A3/mercury-lines, as pictures of the slit. The width is the slit times the
+# nanometres on a millimetre at 578.013 nm, for a film with 500 slits in a millimetre. The light of a line goes with the slit; 100 percent is a slit of 0.5 mm.
+# The checks were computed in Python. The still picture is how-wide-a-slit in figs/A3/a3-04-slit.py.
+inputs:
+  - key: slit
+    label: {en: "Slit, mm", vi: "Khe, mm"}
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.3
+  - key: length
+    label: {en: "Length of the box, mm", vi: "Chiều dài hộp, mm"}
+    min: 200
+    max: 600
+    step: 50
+    start: 300
+readout:
+  - key: width
+    label: {en: "Width of one line", vi: "Bề rộng của một vạch"}
+    unit: "nm"
+    digits: 1
+  - key: light
+    label: {en: "Light, against a slit of 0.5 mm", vi: "Ánh sáng, so với khe 0,5 mm"}
+    unit: "%"
+    digits: 0
+say:
+  two:
+    en: "You see two lines with a dark gap between them."
+    vi: "Bạn thấy hai vạch với một khoảng tối ở giữa."
+  one:
+    en: "The two lines lie on each other and look like one broad line."
+    vi: "Hai vạch đè lên nhau và trông như một vạch rộng."
+checks:
+  - in: {slit: 0.3, length: 300}
+    out: {width: 1.754733236848, light: 60, say: two}
+  - in: {slit: 0.35, length: 300}
+    out: {width: 2.047188776323, light: 70, say: two}
+  - in: {slit: 0.4, length: 300}
+    out: {width: 2.339644315797, light: 80, say: one}
+  - in: {slit: 0.5, length: 300}
+    out: {width: 2.924555394747, light: 100, say: one}
+  - in: {slit: 0.1, length: 200}
+    out: {width: 0.877366618424, light: 20, say: two}
+  - in: {slit: 1, length: 200}
+    out: {width: 8.77366618424, light: 200, say: one}
+  - in: {slit: 1, length: 600}
+    out: {width: 2.924555394747, light: 200, say: one}
+  - in: {slit: 0.1, length: 600}
+    out: {width: 0.2924555394747, light: 20, say: two}
+  - in: {slit: 0.7, length: 600}
+    out: {width: 2.047188776323, light: 140, say: two}
+  - in: {slit: 0.75, length: 600}
+    out: {width: 2.19341654606, light: 150, say: one}

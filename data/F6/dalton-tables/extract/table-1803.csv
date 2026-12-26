@@ -1,0 +1,22 @@
+line,name_in_the_paper,weight_printed,atoms_read_by_us,sum_of_the_simple_weights
+1,hydrogen,1,H,1
+2,azote,4.2,N,4.2
+3,carbone,4.3,C,4.3
+4,ammonia,5.2,N H,5.2
+5,oxygen,5.5,O,5.5
+6,water,6.5,H O,6.5
+7,phosphorus,7.2,P,7.2
+8,phosphuretted hydrogen,8.2,P H,8.2
+9,nitrous gas,9.3,N O,9.7
+10,ether,9.6,C C H,9.6
+11,gaseous oxide of carbone,9.8,C O,9.8
+12,nitrous oxide,13.7,N N O,13.9
+13,sulphur,14.4,S,14.4
+14,nitric acid,15.2,N O O,15.2
+15,sulphuretted hydrogen,15.4,S H,15.4
+16,carbonic acid,15.3,C O O,15.3
+17,alcohol,15.1,C C O H,15.1
+18,sulphureous acid,19.9,S O,19.9
+19,sulphuric acid,25.4,S O O,25.4
+20,carburetted hydrogen from stagnant water,6.3,C H H,6.3
+21,olefiant gas,5.3,C H,5.3

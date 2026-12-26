@@ -16,7 +16,7 @@ You need squared paper, a pencil and two dice with ten sides, in two colours. On
 
 ::: safety {ghs=none}
 
-No chemical, no heat and no tool is used, so there is no pictogram. One thing only: a small die in the mouth of a small child can block its breath. Nobody under six plays along, and you count the dice at the end.
+No chemical, no heat and no tool is used, so there is no pictogram. One thing only: a small die in the mouth of a small child can block its breath. No child under six and no animal is in the room, not even to look on, and no die goes into a mouth. Take whole dice of 12 mm or more from face to face, without a magnet or a battery. Count the two dice before you begin and at the end, and pick up a die from the floor at once. If somebody has swallowed a die, or perhaps has, or breathes badly after a die was in the mouth, call the emergency number of your country at once. Do not make the person vomit.
 
 :::
 

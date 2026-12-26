@@ -1,0 +1,41 @@
+title: "Octahedra"
+budget: 38
+concepts: [ligand-group-orbital]
+figures:
+  - f7-11-opening-five-shapes-six-corners
+  - f7-11-three-views-violet-solution
+  - f7-11-cube-with-its-axes
+  - f7-11-five-signs-of-d
+  - f7-11-turn-xy-into-xz
+  - f7-11-three-fold-turn-of-d
+  - f7-11-why-z-squared-is-two
+  - f7-11-five-characters
+  - f7-11-check-which-kind
+  - f7-11-six-balls-under-moves
+  - f7-11-six-into-one-two-three
+  - f7-11-breathing-combination
+  - f7-11-three-opposite-pairs
+  - f7-11-the-two-of-e
+  - f7-11-nobody-for-t2g
+  - f7-11-octahedron-diagram-by-rows
+  - f7-11-nine-pairs
+  - f7-11-check-who-has-a-partner
+  - f7-11-two-shapes-one-strength
+  - f7-11-strength-as-squares
+  - f7-11-strength-of-any-mixture
+  - f7-11-error-lobe-means-high
+  - f7-11-check-strength-of-xy
+  - f7-11-clouds-from-the-side
+  - f7-11-the-fitting-side-clouds
+  - f7-11-up-or-down
+  - f7-11-error-symmetry-gives-delta
+  - f7-11-four-in-a-cube
+  - f7-11-four-ninths
+  - f7-11-square-from-octahedron
+  - f7-11-levels-of-the-square
+  - f7-11-lab-clouds-on-the-model
+  - f7-11-problem-cube-of-eight
+  - f7-11-summary-two-and-three
+sims: []
+data: [F7/character-tables]
+sources: [bethe1929, libretextscrystalfield2022, libretextssaitocarbonyls2024, poisoncontrolfirstaid2026, wikipediametalaquo2026, wikipedianickelcarbonyl2026]

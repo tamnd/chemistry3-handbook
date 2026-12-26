@@ -40,7 +40,7 @@ reviewed_by: ""
 1. Chiều thì đúng, và trong đó có nhiều năng lượng. "Sớm" thì sai, vì bản đồ không có đồng hồ.
 2. Chỉ ngọn đồi. Nó mở lối thứ hai có đồi thấp hơn. Điểm trên bản đồ và hằng số là của các chất.
 3. Phosphorus và manganese. Bạn không gặp chúng ở dạng đơn chất. Đây là một phỏng đoán từ pH 0 với hydrogen làm bạn cặp, còn khi gần không khí thì bản đồ nghiêng đi.
-4. Bạn được lấy điều này: giữa $\ce{Fe^2+}$ và $\ce{Fe^3+}$ không cần $\ce{H+}$, nên tự nó bước này không nghiêng. Bạn không được lấy con số 0,769 V, vì ở pH 7,4 iron(III) (sắt(III)) không phải là một ion tự do. Nó bị $\ce{OH-}$ hoặc một protein giữ lấy.
+4. Bạn được lấy điều này: giữa $\ce{Fe^2+}$ và $\ce{Fe^3+}$ không cần $\ce{H+}$, nên tự nó bước này không nghiêng. Bạn không được lấy con số 0,769 V, vì ở pH 7,4 sắt(III) không phải là một ion tự do. Nó bị $\ce{OH-}$ hoặc một protein giữ lấy.
 :::
 
 ## Những bước đầu tiên
@@ -155,7 +155,7 @@ Dọc theo dãy: $(3 \times \qty{1.700}{} + 2 \times \qty{1.230}{})/5 = \qty{1.5
 ::: solution exr:fro-iron-in-a-well
 (a) Một $\ce{Fe^2+}$ đi xuống thành sắt và cho −0,409 V. Hai ion khác đi lên, và việc này tốn 0,769 V. Tổng là $-\qty{0.409}{} - \qty{0.769}{} = \qty{-1.178}{V}$. Trên bản đồ, $\ce{Fe^2+}$ ở trong thung lũng. Hơn nữa, kim loại sắt trong một cốc nước sẽ có màu xám, không phải màu nâu.
 
-(b) Oxygen nhận electron ở 1,229 V, iron(II) cho chúng ở 0,769 V, và còn dư 0,460 V. Dưới lòng đất sâu không có không khí, còn trong cốc thì có.
+(b) Oxygen nhận electron ở 1,229 V, sắt(II) cho chúng ở 0,769 V, và còn dư 0,460 V. Dưới lòng đất sâu không có không khí, còn trong cốc thì có.
 
 (c) Nước giếng có pH gần 7. Ở đó oxygen hút yếu hơn, nhưng $\ce{Fe^3+}$ cũng không ở tự do. Nó đi vào một chất rắn màu nâu cùng với $\ce{OH-}$, và điều này làm lối đi lên rẻ hơn. Muốn tính cho đúng, bạn cần năng lượng của chất rắn ấy. Dù vậy chiều vẫn đúng, và mắt bạn đã xác nhận. Màu nước không nói nước có uống được hay không. Chỉ một lần xét nghiệm ở phòng thí nghiệm mới nói được.
 :::

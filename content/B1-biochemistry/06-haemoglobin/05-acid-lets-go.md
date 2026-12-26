@@ -12,7 +12,7 @@ In the **Bohr effect** acid and carbon dioxide lower the hold of haemoglobin on 
 
 The effect has a number. Many measurements together say that the logarithm of the half pressure falls by 0.48 when the pH rises by one [@boning2023]:
 
-$$\lg p_{50}(\mathrm{pH}) = \lg p_{50}(7.4) - 0.48\,(\mathrm{pH} - 7.4) . $$ {#eq:hbn-bohr}
+$$\lg p_{50}(\mathrm{pH}) = \lg p_{50}(\qty{7.4}{}) - \qty{0.48}{}\,(\mathrm{pH} - \qty{7.4}{}) . $$ {#eq:hbn-bohr}
 
 ::: figure fig:hbn-acid {fig=b1-06-acid-moves-the-curve width=1}
 The curve of blood at three pH values, computed with @eq:hbn-bohr and a Hill number of 2.7. At the pressure of the lung the three nearly meet. Lower down they part.

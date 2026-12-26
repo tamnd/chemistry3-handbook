@@ -1,0 +1,12 @@
+key: grignard1912
+type: web
+authors: [Victor Grignard]
+title: "The Use of Organomagnesium Compounds in Preparative Organic Chemistry"
+publisher: The Nobel Foundation
+year: 1912
+url: https://www.nobelprize.org/uploads/2018/06/grignard-lecture.pdf
+accessed: 2026-12-24
+open: true
+note: "The lecture of 11 December 1912 in the English text of the Nobel Foundation, read in full."
+uses:
+  O2/04: "Frankland, Barbier, the step that was missing, and what water does."

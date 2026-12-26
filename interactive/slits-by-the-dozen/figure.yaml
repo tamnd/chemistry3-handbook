@@ -1,0 +1,50 @@
+# A3, chapter 4. N narrow slits 2,000 nm apart, first order. The smallest difference of two wavelengths that shows is 550/N nm (law:grt-slits-in-light).
+# The checks were computed in Python. The still picture is slits-by-the-dozen in figs/A3/a3-04-waves.py.
+inputs:
+  - key: slits
+    label: {en: "Slits in the light", vi: "Số khe trong ánh sáng"}
+    min: 2
+    max: 60
+    step: 1
+    start: 10
+  - key: second
+    label: {en: "Second colour, nm", vi: "Màu thứ hai, nm"}
+    min: 555
+    max: 610
+    step: 1
+    start: 580
+readout:
+  - key: smallest
+    label: {en: "Smallest difference that shows", vi: "Hiệu nhỏ nhất còn thấy được"}
+    unit: "nm"
+    digits: 1
+  - key: apart
+    label: {en: "Difference of your two colours", vi: "Hiệu của hai màu bạn chọn"}
+    unit: "nm"
+    digits: 0
+say:
+  two:
+    en: "The two colours stand apart."
+    vi: "Hai màu tách khỏi nhau."
+  one:
+    en: "The two lines run into one. Add slits or take colours that differ more."
+    vi: "Hai vạch nhập thành một. Hãy thêm khe hoặc chọn hai màu khác nhau nhiều hơn."
+checks:
+  - in: {slits: 10, second: 580}
+    out: {smallest: 55, apart: 30, say: one}
+  - in: {slits: 2, second: 580}
+    out: {smallest: 275, apart: 30, say: one}
+  - in: {slits: 2, second: 610}
+    out: {smallest: 275, apart: 60, say: one}
+  - in: {slits: 60, second: 555}
+    out: {smallest: 9.166666666667, apart: 5, say: one}
+  - in: {slits: 60, second: 610}
+    out: {smallest: 9.166666666667, apart: 60, say: two}
+  - in: {slits: 18, second: 580}
+    out: {smallest: 30.55555555556, apart: 30, say: one}
+  - in: {slits: 19, second: 580}
+    out: {smallest: 28.94736842105, apart: 30, say: two}
+  - in: {slits: 30, second: 560}
+    out: {smallest: 18.33333333333, apart: 10, say: one}
+  - in: {slits: 55, second: 560}
+    out: {smallest: 10, apart: 10, say: two}

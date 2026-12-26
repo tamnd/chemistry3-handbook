@@ -1,0 +1,70 @@
+# F7, chapter 12. A cell of barium titanate with a titanium ion that you move. The still picture is figs/F7/f7-12-crystal-that-leans.py.
+# The shift is drawn much larger than it is in the crystal. Only the titanium ion moves here.
+uses: space
+inputs:
+  - key: axis
+    label: {en: "Axis of the shift (1 x, 2 y, 3 z)", vi: "Trục của độ dịch (1 x, 2 y, 3 z)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: shift
+    label: {en: "Shift of the titanium ion", vi: "Độ dịch của ion titan"}
+    min: -0.3
+    max: 0.3
+    step: 0.05
+    start: 0.25
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: left
+    label: {en: "Moves that are left, of 48", vi: "Số phép còn lại, trong 48"}
+    digits: 0
+  - key: near
+    label: {en: "Distance to the nearest oxygen, percent of the start", vi: "Khoảng cách đến oxi gần nhất, phần trăm so với lúc đầu"}
+    digits: 0
+  - key: far
+    label: {en: "Distance to the farthest oxygen, percent of the start", vi: "Khoảng cách đến oxi xa nhất, phần trăm so với lúc đầu"}
+    digits: 0
+say:
+  middle:
+    en: "The titanium ion sits at the centre, and the middle of the plus charges is the middle of the minus charges."
+    vi: "Ion titan nằm ở tâm, và tâm của các điện tích dương trùng với tâm của các điện tích âm."
+  away:
+    en: "The titanium ion has left the centre. Now the crystal has a plus side and a minus side. There are six ways for this."
+    vi: "Ion titan đã rời tâm. Bây giờ tinh thể có một phía dương và một phía âm. Có sáu cách như vậy."
+checks:
+  - in: {axis: 1, shift: -0.3, turn: 0, tilt: 0}
+    out: {left: 8, near: 70, far: 130, say: away}
+  - in: {axis: 1, shift: 0, turn: 0, tilt: 0}
+    out: {left: 48, near: 100, far: 100, say: middle}
+  - in: {axis: 1, shift: 0.1, turn: 0, tilt: 0}
+    out: {left: 8, near: 90, far: 110, say: away}
+  - in: {axis: 1, shift: 0.25, turn: 0, tilt: 0}
+    out: {left: 8, near: 75, far: 125, say: away}
+  - in: {axis: 2, shift: -0.3, turn: 0, tilt: 0}
+    out: {left: 8, near: 70, far: 130, say: away}
+  - in: {axis: 2, shift: 0, turn: 0, tilt: 0}
+    out: {left: 48, near: 100, far: 100, say: middle}
+  - in: {axis: 2, shift: 0.1, turn: 0, tilt: 0}
+    out: {left: 8, near: 90, far: 110, say: away}
+  - in: {axis: 2, shift: 0.25, turn: 0, tilt: 0}
+    out: {left: 8, near: 75, far: 125, say: away}
+  - in: {axis: 3, shift: -0.3, turn: 0, tilt: 0}
+    out: {left: 8, near: 70, far: 130, say: away}
+  - in: {axis: 3, shift: 0, turn: 0, tilt: 0}
+    out: {left: 48, near: 100, far: 100, say: middle}
+  - in: {axis: 3, shift: 0.1, turn: 0, tilt: 0}
+    out: {left: 8, near: 90, far: 110, say: away}
+  - in: {axis: 3, shift: 0.25, turn: 0, tilt: 0}
+    out: {left: 8, near: 75, far: 125, say: away}

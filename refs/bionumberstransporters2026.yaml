@@ -1,0 +1,11 @@
+key: bionumberstransporters2026
+type: web
+title: "Cell Biology by the Numbers: What are the rates of membrane transporters?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-are-the-rates-of-membrane-transporters/
+accessed: 2026-12-24
+open: true
+note: "About 100 molecules in a second for a carrier of glucose, and the area of a transporter in the membrane."
+uses:
+  B1/11: "The speed and the size of a carrier."

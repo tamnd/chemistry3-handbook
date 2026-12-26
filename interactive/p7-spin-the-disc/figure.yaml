@@ -1,0 +1,56 @@
+# P7, chapter 9. A turning disc in water at 25 °C with 1 mmol/L of the partner of the chapter: the still layer and the limit by the equation of Levich, and the current
+# when the crossing at the metal takes time too, 1/j = 1/j_k + 1/j_lim. The still picture is figs/P7/p7-09-spin-the-disc.py.
+inputs:
+  - key: n
+    label: {en: "Turns in a minute", vi: "Số vòng quay mỗi phút"}
+    min: 100
+    max: 3600
+    step: 100
+    start: 900
+  - key: p
+    label: {en: "Current that the crossing allows, power of ten (mA/cm²)", vi: "Dòng điện mà bước qua mặt kim loại cho phép, số mũ của 10 (mA/cm²)"}
+    min: -1
+    max: 2
+    step: 0.25
+    start: 2
+readout:
+  - key: lim
+    label: {en: "Limiting current density", vi: "Mật độ dòng giới hạn"}
+    unit: "mA/cm²"
+    digits: 3
+  - key: j
+    label: {en: "Current density", vi: "Mật độ dòng điện"}
+    unit: "mA/cm²"
+    digits: 3
+  - key: layer
+    label: {en: "Still layer", vi: "Lớp đứng yên"}
+    unit: "µm"
+    digits: 1
+  - key: wall
+    label: {en: "Concentration at the metal", vi: "Nồng độ sát kim loại"}
+    unit: "mmol/L"
+    digits: 3
+say:
+  way:
+    en: "The way through the still layer decides. At the metal almost nothing is left, and the current follows the root of the speed: four times the turns give two times the current."
+    vi: "Đường đi qua lớp đứng yên quyết định. Sát kim loại hầu như không còn gì, và dòng điện đi theo căn bậc hai của tốc độ quay: số vòng gấp bốn cho dòng điện gấp đôi."
+  both:
+    en: "Way and crossing share the brake. The current lies below the dashed limit, and at the metal some of the partner is left. A faster disc still helps, but less than the root says."
+    vi: "Đường đi và bước qua mặt kim loại cùng hãm dòng điện. Dòng điện nằm dưới giới hạn nét đứt, và sát kim loại vẫn còn chất phản ứng. Đĩa quay nhanh hơn vẫn có ích, nhưng ít hơn căn bậc hai."
+  crossing:
+    en: "The crossing at the metal decides. The liquid at the metal is almost as full as far away, and a faster disc hardly helps."
+    vi: "Bước qua mặt kim loại quyết định. Chất lỏng sát kim loại gần đầy như ở xa, và đĩa quay nhanh hơn hầu như không giúp gì."
+# computed again in Python: the concentration at the metal for which way and crossing carry the same current, found by halving
+checks:
+  - in: {n: 900, p: 2}
+    out: {lim: 0.4668265790350997, j: 0.46465743462878983, layer: 14.467842131782696, wall: 0.004646574346287898, say: way}
+  - in: {n: 100, p: 2}
+    out: {lim: 0.15560885967836663, j: 0.15536709471396679, layer: 43.40352639534807, wall: 0.001553670947139668, say: way}
+  - in: {n: 3600, p: -1}
+    out: {lim: 0.9336531580701994, j: 0.09032557495526863, layer: 7.233921065891348, wall: 0.9032557495526863, say: crossing}
+  - in: {n: 3600, p: 0}
+    out: {lim: 0.9336531580701994, j: 0.4828441720137609, layer: 7.233921065891348, wall: 0.4828441720137609, say: both}
+  - in: {n: 900, p: -0.5}
+    out: {lim: 0.4668265790350997, j: 0.1885227087217822, layer: 14.467842131782696, wall: 0.5961611502253223, say: both}
+  - in: {n: 100, p: -1}
+    out: {lim: 0.15560885967836663, j: 0.06087772539424874, layer: 43.40352639534807, wall: 0.6087772539424874, say: both}

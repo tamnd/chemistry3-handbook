@@ -1,0 +1,15 @@
+key: endo2010
+type: article
+authors: [Akira Endo]
+title: "A historical perspective on the discovery of statins"
+journal: Proceedings of the Japan Academy, Series B
+volume: 86
+number: 5
+year: 2010
+pages: "484-493"
+doi: 10.2183/pjab.86.484
+accessed: 2026-12-24
+open: true
+note: "We read the abstract only."
+uses:
+  B1/09: "History."

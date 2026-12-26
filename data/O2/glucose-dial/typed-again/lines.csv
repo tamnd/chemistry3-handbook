@@ -1,0 +1,5 @@
+page,table,form,celsius,end_reading,start_minus_end,decimal_rate_per_minute,degrees_per_reading
+179,10,alpha,20,23.94,27.01,0.00632,2.2013
+179,10,beta,20,23.98,-15.45,0.00625,2.1927
+179,10,alpha,0.2,23.74,27.05,0.000741,2.1946
+179,10,beta,0.2,23.66,-15.29,0.000738,2.2020

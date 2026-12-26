@@ -1,0 +1,37 @@
+# F6, chapter 13. Twelve small rings that hold together weakly and one long chain are warmed. The degrees are invented steps; what counts is
+# which picture lets its pieces go. The still picture is figs/F6/f6-13-warm-the-clump.py.
+inputs:
+  - key: warm
+    label: {en: "How warm (steps, no degrees)", vi: "Độ ấm (theo bậc, không phải độ)"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: clump
+    label: {en: "Pieces of the clump", vi: "Số mảnh của đám"}
+    digits: 0
+  - key: chain
+    label: {en: "Pieces of the chain", vi: "Số mảnh của mạch"}
+    digits: 0
+say:
+  cold:
+    en: "Cold. Left one thing, right one thing. If you only look, you cannot tell the two pictures apart."
+    vi: "Lạnh. Bên trái một khối, bên phải một khối. Nếu chỉ nhìn, bạn không phân biệt được hai hình dung này."
+  warmer:
+    en: "The weak forces give way at some places. The clump is four smaller ones now. The chain has only changed its form."
+    vi: "Lực yếu đã nhường ở vài chỗ. Đám phân tử giờ là bốn đám nhỏ. Mạch chỉ đổi hình dạng."
+  loose:
+    en: "Every small molecule goes its own way. The chain is still one piece, for its bonds are ordinary ones. This is the test: count the pieces."
+    vi: "Mỗi phân tử nhỏ đi một ngả. Mạch vẫn là một mảnh, vì các liên kết của nó là liên kết bình thường. Phép thử chính là đếm số mảnh."
+checks:
+  - in: {warm: 0}
+    out: {clump: 1, chain: 1, say: cold}
+  - in: {warm: 3}
+    out: {clump: 1, chain: 1, say: cold}
+  - in: {warm: 5}
+    out: {clump: 4, chain: 1, say: warmer}
+  - in: {warm: 7}
+    out: {clump: 12, chain: 1, say: loose}
+  - in: {warm: 10}
+    out: {clump: 12, chain: 1, say: loose}

@@ -20,7 +20,7 @@ assert max(range(1, 3000), key=raw) == 565 and round(glow(667), 2) == 0.96 and g
 def glowing(c):
     page(c, MOST, H)
     f = frame(c, (0, 2600), (0, 1.25), (0.9, 0.95, 10.5, 6.0))
-    f.axes(r"\mathrm{wavenumber}", r"\mathrm{glow}", r"\mathrm{cm^{-1}}", xticks=(0, 500, 1000, 1500, 2000, 2500), xticklabels=["0", "500", "1,000", "1,500", "2,000", "2,500"], yticks=(), over=(0.05, 0.25))
+    f.axes(r"\mathrm{wavenumber}", r"\mathrm{glow}", r"\mathrm{cm^{-1}}", xticks=(0, 500, 1000, 1500, 2000, 2500), xticklabels=["0", "500", "1{,}000", "1{,}500", "2{,}000", "2{,}500"], yticks=(), over=(0.05, 0.25))
     xs = np.linspace(1, 2600, 260)
     c.path([f(0, 0), *[f(v, glow(v)) for v in xs], f(2600, 0)], closed=True, color=None, fill=tint("#C2410C", 0.85), layer=FILL)
     c.path([f(v, glow(v)) for v in xs], color="#C2410C", width=1.8)

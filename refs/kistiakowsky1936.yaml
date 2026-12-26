@@ -12,3 +12,4 @@ open: false
 note: "We read only the record of the paper. No number comes from it."
 uses:
   Q1/12: "A paper with the heat of hydrogenation of benzene in its title, for the history."
+  O2/09: "The work of 1936 in which the heat of benzene with hydrogen was measured. The numbers come from the NIST WebBook."

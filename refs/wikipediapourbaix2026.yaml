@@ -1,0 +1,11 @@
+key: wikipediapourbaix2026
+type: web
+title: "Pourbaix diagram"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Pourbaix_diagram
+accessed: 2026-12-24
+open: true
+note: "The page was read for the name and the use of the diagram. The atlas and the papers that it cites were not opened."
+uses:
+  P7/12: "Marcel Pourbaix (1904 to 1998), after whom the map is named, and what the map leaves out."

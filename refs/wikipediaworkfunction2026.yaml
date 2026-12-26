@@ -1,0 +1,11 @@
+key: wikipediaworkfunction2026
+type: web
+title: "Work function"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Work_function
+accessed: 2026-12-24
+open: true
+note: "The page was read for the definition and the table of work functions; the values there are given for clean faces and differ from face to face."
+uses:
+  P7/14: "Work functions of silver, mercury and other metals, and the distance of the empty levels of silicon from empty space."

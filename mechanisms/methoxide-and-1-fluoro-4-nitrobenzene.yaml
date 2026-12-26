@@ -1,0 +1,19 @@
+# A ring that takes. A pair of methoxide makes a bond with the carbon atom that has fluorine, and a pi pair of the ring moves to the neighbour (add).
+# Then this pair comes back, and fluoride goes with the pair of its bond (leave).
+# Evidence: a general article on this substitution (en.wikipedia.org/wiki/Nucleophilic_aromatic_substitution), read. On some rings without a strong taker
+# the two steps are one (Rohrbach and others 2019, 10.1002/anie.201902216); a nitro group opposite the fluorine is the case with two steps.
+id: methoxide-and-1-fluoro-4-nitrobenzene
+name: methoxide and 1-fluoro-4-nitrobenzene
+states:
+  - smiles: "[CH3:9][O-:8].[F:7][C:1]1=[CH:2][CH:3]=[C:4]([N+:10](=[O:11])[O-:12])[CH:5]=[CH:6]1"
+    xy: {1: [0, 1], 2: [0.866, 0.5], 3: [0.866, -0.5], 4: [0, -1], 5: [-0.866, -0.5], 6: [-0.866, 0.5], 7: [-0.5, 1.866], 8: [1.25, 2.1], 9: [1.7, 2.95], 10: [0, -2], 11: [-0.866, -2.5], 12: [0.866, -2.5]}
+    arrows:
+      - {from: 8, to: 1-8}
+      - {from: 1-2, to: 2}
+  - smiles: "[CH3:9][O:8][C:1]1([F:7])[CH-:2][CH:3]=[C:4]([N+:10](=[O:11])[O-:12])[CH:5]=[CH:6]1"
+    xy: {1: [0, 1], 2: [0.866, 0.5], 3: [0.866, -0.5], 4: [0, -1], 5: [-0.866, -0.5], 6: [-0.866, 0.5], 7: [-0.5, 1.866], 8: [0.5, 1.866], 9: [1.5, 1.866], 10: [0, -2], 11: [-0.866, -2.5], 12: [0.866, -2.5]}
+    arrows:
+      - {from: 2, to: 1-2}
+      - {from: 1-7, to: 7}
+  - smiles: "[CH3:9][O:8][C:1]1=[CH:2][CH:3]=[C:4]([N+:10](=[O:11])[O-:12])[CH:5]=[CH:6]1.[F-:7]"
+    xy: {1: [0, 1], 2: [0.866, 0.5], 3: [0.866, -0.5], 4: [0, -1], 5: [-0.866, -0.5], 6: [-0.866, 0.5], 7: [-1.25, 1.9], 8: [0, 2], 9: [0.866, 2.5], 10: [0, -2], 11: [-0.866, -2.5], 12: [0.866, -2.5]}

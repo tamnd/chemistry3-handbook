@@ -1,0 +1,6 @@
+id: azetidin-2-one
+name: azetidin-2-one, a plain beta-lactam
+formula: C3H5NO
+charge: 0
+smiles: "O=C1CCN1"
+layout: {by: hand, xy: [[-0.707, -0.707], [0, 0], [0, 1], [1, 1], [1, 0]]}

@@ -1,0 +1,44 @@
+title: "Inside the Box"
+budget: 40
+concepts: [signal, detector, transducer, sensitivity, dynamic-range, linear-range, photodiode, photomultiplier]
+figures:
+  - a3-01-opening-two-screens
+  - a3-01-three-views-reading
+  - a3-01-five-boxes
+  - a3-01-five-boxes-of-a-kitchen
+  - a3-01-open-spectrophotometer
+  - a3-01-turn-the-box
+  - a3-01-selector-before-or-after
+  - a3-01-check-which-box
+  - a3-01-one-photon-one-electron
+  - a3-01-count-the-photons
+  - a3-01-yield-by-colour
+  - a3-01-multiplier-stairs
+  - a3-01-dark-is-not-zero
+  - a3-01-check-current
+  - a3-01-voltage-in-steps
+  - a3-01-steps-by-bits
+  - a3-01-small-signal-few-steps
+  - a3-01-digits-that-mean-nothing
+  - a3-01-check-too-coarse
+  - a3-01-value-against-light
+  - a3-01-half-is-not-half
+  - a3-01-phone-draws-what-it-likes
+  - a3-01-straight-part-and-roof
+  - a3-01-real-flat-top
+  - a3-01-find-the-roof
+  - a3-01-check-straight-or-not
+  - a3-01-summary-one-question
+  - a3-01-six-empty-readings
+  - a3-01-what-goes-into-a-blank
+  - a3-01-check-the-best-blank
+  - a3-01-lab-stripes-card
+  - a3-01-lab-stripes-blurred
+  - a3-01-lab-stripes-curve
+  - a3-01-misconception-more-digits
+  - a3-01-problem-response
+  - a3-01-problem-open-box
+  - a3-01-answer-open-box
+sims: []
+data: [F5/liquid-chromatogram]
+sources: [buffler2001, fischer2023, harveyac21spec, volkwyn2008, wikipediaadc2026, wikipediaanalyticalbalance2026, wikipediaglasselectrode2026, wikipedialoadcell2026, wikipedialuminousefficacy2026, wikipedialux2026, wikipediaphotodiode2026, wikipediaphotomultiplier2026, wikipediaquantumefficiency2026, wikipediaspectrophotometry2026, wikipediasrgb2026, wikipediathermistor2026]

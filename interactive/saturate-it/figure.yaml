@@ -2,13 +2,13 @@
 # top speed 10. The still picture is figs/P4/p4-11-saturate-it.py. All numbers are invented.
 inputs:
   - key: s
-    label: {en: "S, in mmol/L", vi: "S, theo mmol/L"}
+    label: {en: "S, in mmol/L", vi: "S, tính bằng mmol/L"}
     min: 0
     max: 20
     step: 0.5
     start: 2
   - key: k
-    label: {en: "<var>K</var><sub>M</sub>, in mmol/L", vi: "<var>K</var><sub>M</sub>, theo mmol/L"}
+    label: {en: "<var>K</var><sub>M</sub>, in mmol/L", vi: "<var>K</var><sub>M</sub>, tính bằng mmol/L"}
     min: 0.5
     max: 10
     step: 0.5
@@ -21,27 +21,27 @@ inputs:
     start: 1
 readout:
   - key: full
-    label: {en: "Full pockets, percent", vi: "Số hốc đầy, phần trăm"}
+    label: {en: "Full pockets, percent", vi: "Số túi đầy, phần trăm"}
     digits: 0
   - key: rate
     label: {en: "Rate", vi: "Tốc độ"}
     digits: 1
   - key: factor
-    label: {en: "Twice as much S would give the rate times", vi: "Gấp đôi S thì tốc độ nhân với"}
+    label: {en: "Twice as much S would give the rate times", vi: "S gấp đôi thì tốc độ nhân với"}
     digits: 2
 say:
   none:
     en: "No S, no rate. All pockets are empty and wait."
-    vi: "Không có S thì không có tốc độ. Mọi hốc đều trống và chờ."
+    vi: "Không có S thì không có tốc độ. Mọi cái túi đều trống và chờ."
   few:
     en: "Most pockets are empty. More S helps nearly in proportion."
-    vi: "Phần lớn các hốc còn trống. Thêm S thì tốc độ tăng gần như theo tỉ lệ."
+    vi: "Phần lớn các túi còn trống. Thêm S thì tốc độ tăng gần như theo tỉ lệ."
   half:
     en: "About as many are full as empty. More S still helps, but less than in proportion."
-    vi: "Số hốc đầy và số hốc trống gần bằng nhau. Thêm S vẫn có ích, nhưng ít hơn theo tỉ lệ."
+    vi: "Số túi đầy và số túi trống gần bằng nhau. Thêm S vẫn có ích, nhưng ít hơn theo tỉ lệ."
   most:
     en: "Most pockets are full. More S brings little now, and more enzyme brings a lot."
-    vi: "Phần lớn các hốc đã đầy. Giờ thêm S đem lại ít, còn thêm enzyme đem lại nhiều."
+    vi: "Phần lớn các túi đã đầy. Bây giờ thêm S đem lại ít, còn thêm enzyme đem lại nhiều."
 # By hand at S = K_M: one half, and the factor is 2 times 2/3 = 1.33.
 checks:
   - in: {s: 0, k: 4, e: 1}

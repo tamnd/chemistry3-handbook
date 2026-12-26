@@ -1,0 +1,34 @@
+code: F6
+title: Lịch sử hoá học đến năm 1945
+description: >-
+  Khoảng năm nghìn năm trước, có người nấu bia trong một cái nồi đất và rửa nồi không kĩ. Không vị vua nào viết về chuyện ấy, và ngày nay chất bẩn trong nồi cho chúng ta biết cây gì đã mọc trên đồng và thứ gì đã đứng trên lửa. Tập này hỏi đi hỏi lại một câu: vào ngày ấy, với cái cân ấy, làm sao người ta biết được điều này? Bạn nhận những con số nằm trên bàn năm 1774, năm 1860 hay năm 1914, cùng với những chỗ sai của chúng, và chỉ có những ý nghĩ mà người ta có khi đó. Bạn bênh vực phlogiston, và cảm thấy vì sao các nhà hoá học giỏi không chịu bỏ nó. Bạn tìm trọng lượng của một nguyên tử từ khối lượng riêng của các chất khí năm 1858, và báo trước khối lượng riêng của một kim loại chưa ai thấy. Lần nào bạn cũng hỏi còn ai khác trong phòng, vì cuốn sách trên kệ hay nêu tên một người ở chỗ mà bài báo nêu năm người. Cuối cùng, bạn có thể cầm một câu chuyện nổi tiếng, đi tìm trang sách có câu chuyện ấy, rồi nói điều gì đã biết, điều gì chỉ được kể, và điều gì không ai ghi lại.
+slug: history-of-chemistry-to-1945
+level: undergraduate
+year: 2
+budget: 745                      # 14 chapters 659, solutions 50, index 3, front and back matter 32; from Chapters 5 and 9, which are built and counted (docs/plan/volumes/F6.md, Section 2.3)
+prerequisites: [S20, S21]
+math3: []
+phys3: [F7]
+cas: [20]
+units: SI
+lean_lib: F6
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-fire-clay-and-metal
+  - 02-alchemies
+  - 03-the-sceptic
+  - 04-phlogiston
+  - 05-three-people-one-gas
+  - 06-atoms-with-weights
+  - 07-karlsruhe
+  - 08-the-shape-of-molecules
+  - 09-the-table
+  - 10-colour-and-money
+  - 11-ions-rays-and-bonds
+  - 12-bread-and-war
+  - 13-new-matter
+  - 14-who-is-missing
+source: content/F6-history-of-chemistry-to-1945/volume.yaml
+source_hash: 51e35fd4
+translator: agent:vi-2026-12
+reviewed_by: ""

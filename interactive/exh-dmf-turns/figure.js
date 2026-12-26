@@ -47,9 +47,9 @@ chbFigure("exh-dmf-turns", (function () {
           '<text x="' + t.f2(p[0]) + '" y="' + t.f2(p[1] + 5) + '" text-anchor="middle" font-size="14" fill="#FFFFFF">' + (k ? "1" : "2") + "</text>");
       });
       out.push(text("lab", CX, 244, vi ? "hai nhóm CH₃: 1 và 2" : "the two CH₃ groups: 1 and 2"));
-      out.push('<line class="ax" x1="278" y1="200" x2="438" y2="200"/><line class="ax" x1="278" y1="200" x2="278" y2="40"/>');
-      [0, 90, 180].forEach(function (q) { out.push('<line class="ax" x1="' + X(q) + '" y1="200" x2="' + X(q) + '" y2="205"/>', text("num", X(q), 219, q + "°")); });
-      [0, 50, 88].forEach(function (e) { out.push('<line class="ax" x1="274" y1="' + Y(e) + '" x2="278" y2="' + Y(e) + '"/>', text("num", 270, Y(e) + 4, String(e), "end")); });
+      out.push('<line class="axis" x1="278" y1="200" x2="438" y2="200"/><line class="axis" x1="278" y1="200" x2="278" y2="40"/>');
+      [0, 90, 180].forEach(function (q) { out.push('<line class="axis" x1="' + X(q) + '" y1="200" x2="' + X(q) + '" y2="205"/>', text("num", X(q), 219, q + "°")); });
+      [0, 50, 88].forEach(function (e) { out.push('<line class="axis" x1="274" y1="' + Y(e) + '" x2="278" y2="' + Y(e) + '"/>', text("num", 270, Y(e) + 4, String(e), "end")); });
       out.push(text("lab", 278, 24, vi ? "năng lượng, kJ/mol" : "energy, kJ/mol", "start"), text("lab", 358, 244, vi ? "góc quay" : "angle of the turn"));
       for (i = 0; i <= 90; i++) path += (i ? "L" : "M") + t.f2(X(2 * i)) + " " + t.f2(Y(energy(2 * i)));
       out.push('<path d="' + path + '" fill="none" stroke-width="2.2" ' + ink("stroke", GREY) + "/>");

@@ -1,0 +1,55 @@
+# I2, chapter 10. What stays free of the ammonia when nickel(II) holds a part of it: the root of free + nickel * mean number = all, by halving, with the
+# six constants of Bjerrum 1945 (2 mol/L of an ammonium salt, 30 degrees). Numbers to read, no solution to make. The still picture is
+# figs/I2/i2-10-free-against-total.py.
+inputs:
+  - key: metal
+    label: {en: "All nickel, in mol/L", vi: "Tổng niken, mol/L"}
+    min: 0.001
+    max: 0.05
+    step: 0.001
+    start: 0.01
+  - key: all
+    label: {en: "All ammonia, in mol/L", vi: "Tổng ammonia, mol/L"}
+    min: 0.005
+    max: 0.2
+    step: 0.005
+    start: 0.1
+readout:
+  - key: free
+    label: {en: "Free ammonia", vi: "Ammonia tự do"}
+    unit: "mol/L"
+    digits: 4
+  - key: held
+    label: {en: "Part of the ammonia that nickel holds", vi: "Phần ammonia mà niken giữ"}
+    unit: "%"
+    digits: 1
+  - key: mean
+    label: {en: "Mean number on one ion", vi: "Số ammonia trung bình trên một ion"}
+    unit: ""
+    digits: 2
+say:
+  plenty:
+    en: "Nearly all of the ammonia is free. The quick guess \"free is what I put in\" is good here."
+    vi: "Gần như toàn bộ ammonia là tự do. Ở đây đoán nhanh \"tự do bằng lượng đã cho vào\" là tốt."
+  half:
+    en: "Nickel takes a good part, so the quick guess is bad here."
+    vi: "Niken giữ một phần đáng kể, nên cách đoán nhanh không dùng được ở đây."
+  little:
+    en: "Most of the ammonia is held. What is free is small, and still it decides about the shares."
+    vi: "Phần lớn ammonia đã bị giữ. Phần tự do nhỏ, nhưng chính nó quyết định các phần."
+# Computed in Python with figs/I2/_i2_10.py.
+checks:
+  - in: {metal: 0.01, all: 0.1}
+    out: {free: 0.064595347, held: 35.404653036, mean: 3.5404653036, say: half}
+  - in: {metal: 0.001, all: 0.1}
+    out: {free: 0.096126299, held: 3.873700952, mean: 3.873700952, say: plenty}
+  - in: {metal: 0.05, all: 0.1}
+    out: {free: 0.0083199947, held: 91.6800052829, mean: 1.8336001057, say: little}
+  - in: {metal: 0.05, all: 0.005}
+    out: {free: 0.0001620091, held: 96.7598189921, mean: 0.096759819, say: little}
+  - in: {metal: 0.001, all: 0.2}
+    out: {free: 0.1955674067, held: 2.2162966543, mean: 4.4325933087, say: plenty}
+  - in: {metal: 0.05, all: 0.2}
+    out: {free: 0.0416149231, held: 79.1925384543, mean: 3.1677015382, say: little}
+  - in: {metal: 0.01, all: 0.03}
+    out: {free: 0.0101022602, held: 66.325799277, mean: 1.9897739783, say: little}

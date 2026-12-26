@@ -1,0 +1,11 @@
+key: bionumberspermeability2026
+type: web
+title: "Cell Biology by the Numbers: What is the permeability of the cell membrane?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-permeability-of-the-cell-membrane/
+accessed: 2026-12-24
+open: true
+note: "The figure with the permeabilities, from carbon dioxide to the ions, and the rule of Overton. The tables behind it stand as pictures in the database, BNID 110816, 110806, 110807 and 112546."
+uses:
+  B1/11: "The ladder of the permeabilities."

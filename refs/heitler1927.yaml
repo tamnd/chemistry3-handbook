@@ -11,3 +11,4 @@ open: false
 note: "The first calculation of the bond of hydrogen with one electron at each atom. We read the title only."
 uses:
   Q1/11: "The year and the authors of the second picture."
+  F6/11: "The first calculation of the pair."

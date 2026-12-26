@@ -1,0 +1,11 @@
+key: wikipediaphotomultiplier2026
+type: web
+title: "Photomultiplier tube"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Photomultiplier_tube
+accessed: 2026-12-24
+open: true
+note: "How one electron becomes many, the voltages, why daylight destroys a tube that is on, the dark current, and the history from 1930 to 1936."
+uses:
+  A3/01: "The multiplication, the thousand volts, the dark current and the history."

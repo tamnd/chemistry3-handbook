@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-11-error-more-is-always-faster from figs/P4/p4-11-error-more-is-always-faster.py, function two; fig:hel-error-more-is-always-faster -->
-<metadata id="m3-figure">{"name": "p4-11-error-more-is-always-faster", "source": "figs/P4/p4-11-error-more-is-always-faster.py", "function": "two", "labels": ["fig:hel-error-more-is-always-faster"], "sha256": "3401590413d76845e135606fa6e7c610a96fe49f0e471a79b7925b5e67cfd3a5", "kind": "graph", "alt": "Two graphs of the factor in the rate when the amount is doubled. Left, crossed out: a flat line at 2. Right: for an enzyme the factor falls from 2 to 1, and for a guest on a surface with a partner it falls from 2 to one half."}</metadata>
+<metadata id="m3-figure">{"name": "p4-11-error-more-is-always-faster", "source": "figs/P4/p4-11-error-more-is-always-faster.py", "function": "two", "labels": ["fig:hel-error-more-is-always-faster"], "sha256": "24f14ac99255e721da2357632c98e34b1658d63fab5c4bc8390ed6a24b4611e1", "kind": "graph", "alt": "Two graphs of the factor in the rate when the amount is doubled. Left, crossed out: a flat line at 2. Right: for an enzyme the factor falls from 2 to 1, and for a guest on a surface with a partner it falls from 2 to one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -270,31 +270,31 @@
 <use xlink:href="#glyph-1-8" x="325.182" y="110.296"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-2" x="289.7" y="132.735"/>
+<use xlink:href="#glyph-1-2" x="289.7" y="125.921"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-11" x="296.024" y="132.735"/>
-<use xlink:href="#glyph-1-15" x="300.496" y="132.735"/>
-<use xlink:href="#glyph-1-8" x="305.245" y="132.735"/>
-<use xlink:href="#glyph-1-0" x="309.244" y="132.735"/>
-<use xlink:href="#glyph-1-1" x="312.732" y="132.735"/>
+<use xlink:href="#glyph-1-11" x="296.024" y="125.921"/>
+<use xlink:href="#glyph-1-15" x="300.496" y="125.921"/>
+<use xlink:href="#glyph-1-8" x="305.245" y="125.921"/>
+<use xlink:href="#glyph-1-0" x="309.244" y="125.921"/>
+<use xlink:href="#glyph-1-1" x="312.732" y="125.921"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-9" x="317.794" y="132.735"/>
-<use xlink:href="#glyph-1-12" x="324.476" y="132.735"/>
-<use xlink:href="#glyph-1-1" x="326.9" y="132.735"/>
-<use xlink:href="#glyph-1-7" x="329.726" y="132.735"/>
+<use xlink:href="#glyph-1-9" x="317.794" y="125.921"/>
+<use xlink:href="#glyph-1-12" x="324.476" y="125.921"/>
+<use xlink:href="#glyph-1-1" x="326.9" y="125.921"/>
+<use xlink:href="#glyph-1-7" x="329.726" y="125.921"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-2" x="289.7" y="144.592"/>
+<use xlink:href="#glyph-1-2" x="289.7" y="137.777"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-18" x="296.024" y="144.592"/>
-<use xlink:href="#glyph-1-2" x="300.666" y="144.592"/>
-<use xlink:href="#glyph-1-3" x="304.753" y="144.592"/>
-<use xlink:href="#glyph-1-1" x="308.081" y="144.592"/>
-<use xlink:href="#glyph-1-10" x="310.907" y="144.592"/>
-<use xlink:href="#glyph-1-8" x="315.755" y="144.592"/>
-<use xlink:href="#glyph-1-3" x="319.753" y="144.592"/>
+<use xlink:href="#glyph-1-18" x="296.024" y="137.777"/>
+<use xlink:href="#glyph-1-2" x="300.666" y="137.777"/>
+<use xlink:href="#glyph-1-3" x="304.753" y="137.777"/>
+<use xlink:href="#glyph-1-1" x="308.081" y="137.777"/>
+<use xlink:href="#glyph-1-10" x="310.907" y="137.777"/>
+<use xlink:href="#glyph-1-8" x="315.755" y="137.777"/>
+<use xlink:href="#glyph-1-3" x="319.753" y="137.777"/>
 </g>
 </svg>

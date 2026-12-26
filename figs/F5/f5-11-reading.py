@@ -25,7 +25,7 @@ def heap(c, x, y, atoms, width=1.1, size=""):
         c.text((x, a + 0.23), STRUT + f"atom {n}", size=size)
 
 
-def cloak(c, x, y, waits, digits="1", w=1.55, size=""):
+def cloak(c, x, y, waits, digits="1", w=1.8, size=""):
     """The places of the digits: a hook with its number, and the atom that waits there."""
     for k, d in enumerate(digits):
         a = y - 0.62 * k
@@ -112,7 +112,7 @@ def read(c):
     c.circle((9.27, 3.75), 0.25, fill=tint(CHOSEN, 0.8), color=CHOSEN, width=1.6)
     c.text((9.75, 3.75), STRUT + "the finger: atom 7", pos="right", gap=0)
     cloak(c, 9.0, 2.6, held)
-    c.text((11.25, 2.86), STRUT + "waits", pos="right", gap=0)
+    c.text((11.5, 2.86), STRUT + "waits", pos="right", gap=0)
     heap(c, 9.65, 1.6, pile)
     c.text((10.5, 1.62), STRUT + "the pile is empty", pos="right", gap=0)
     c.text((9.0, 0.7), STRUT + rf"The next sign is \texttt{{{g.line[10]}}}.", pos="right", gap=0, color=RAW)

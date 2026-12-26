@@ -9,3 +9,5 @@ year: 2006
 doi: 10.1080/10691898.2006.11910585
 open: true
 note: The masses of 2000 new Belgian coins of one euro, weighed one by one to a milligram, in eight packages of 250. The list is free to download with the paper.
+uses:
+  S15/01: "The masses of 80 groups of 25 new coins of one euro, for the data lab, and the hours that the weighing took."

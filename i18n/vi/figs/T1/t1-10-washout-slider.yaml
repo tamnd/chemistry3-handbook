@@ -1,0 +1,6 @@
+"Time, min": "Thời gian, phút"
+"Salt, percent of the start": "Muối, phần trăm so với lúc đầu"
+"200 L, 5 L/min: 40 min": "200 L, 5 L/phút: 40 phút"
+"100 L, 5 L/min: 20 min": "100 L, 5 L/phút: 20 phút"
+"100 L, 10 L/min: 10 min": "100 L, 10 L/phút: 10 phút"
+"Three washout curves in percent of the start against the time from 0 to 100 minutes. The tank of 100 litres with 5 litres a minute has the mean time of 20 minutes. With 200 litres and the same flow the mean time is 40 minutes, and the curve is longer. With 100 litres and 10 litres a minute it is 10 minutes, and the curve is shorter. Each curve has a dot at 37 percent.": "Ba đường cong rửa sạch dần, tính bằng phần trăm so với lúc đầu, theo thời gian từ 0 đến 100 phút. Bể 100 lít với 5 lít một phút có thời gian lưu trung bình 20 phút. Với 200 lít và cùng lưu lượng, thời gian lưu trung bình là 40 phút và đường cong dài hơn. Với 100 lít và 10 lít một phút thì là 10 phút và đường cong ngắn hơn. Mỗi đường cong có một chấm ở 37 phần trăm."

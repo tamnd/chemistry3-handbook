@@ -1,0 +1,11 @@
+key: imagej2026
+type: web
+title: "ImageJ documentation: Analyze Menu"
+publisher: "ImageJ, National Institutes of Health"
+year: 2026
+url: "https://imagej.net/ij/docs/menus/analyze.html"
+accessed: 2026-12-25
+open: true
+note: "Read for this: the command Measure and the way in which a program makes one value of the three colours of a pixel. The pages of the program say that it is freely available and in the public domain."
+uses:
+  A3/02: "A free program that shows the mean value of a square."

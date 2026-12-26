@@ -1,12 +1,14 @@
 key: nasaearth2024
 type: web
 title: Earth Fact Sheet
-publisher: National Aeronautics and Space Administration
+publisher: NASA
 year: 2024
 url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html
 accessed: 2026-12-22
 open: true
 note: The speed that leaves the Earth, 11.186 km/s, and the size and the mass of the Earth.
 uses:
+  E2/06: "The sunlight of 1361.0 W/m2, the albedo 0.294, the black body temperature of 254.0 K and the mean of 288 K."
   I1/12: "The speed that leaves the Earth, the mean temperature of 288 K, the mass of the air, and its argon, neon and helium."
   S15/02: "The distance of the Sun and the mass of the Earth, for a mole of sheets and a mole of eggs."
+  E2/03: "The gases of the air of the earth, beside Venus and Mars."

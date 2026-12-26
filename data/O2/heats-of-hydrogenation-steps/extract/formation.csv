@@ -1,0 +1,16 @@
+molecule,value_kJ_mol,error_kJ_mol,method,reference
+benzene,82.9,0.9,Review,"Roux, Temprado, et al., 2008"
+benzene,82.8,,N/A,"Good and Smith, 1969"
+benzene,82.93,0.50,Ccb,"Prosen, Gilmont, et al., 1945"
+benzene,79.9,,N/A,"Landrieu, Baylocq, et al., 1929"
+cyclohexane,-124.6,,N/A,"Spitzer and Huffman, 1947"
+cyclohexane,-123.1,0.79,Ccb,"Prosen, Johnson, et al., 1946"
+cyclohexane,-123.3,,N/A,"Moore, Renquist, et al., 1940"
+cyclohexene,-4.32,0.98,Ccr,"Steele, Chirico, et al., 1996"
+cyclohexene,-4.7,,N/A,"Good and Smith, 1969"
+cyclohexene,-5.3,,N/A,"Labbauf and Rossini, 1961"
+cyclohexene,-7.1,,N/A,"Epstein, Pitzer, et al., 1949"
+cyclohexa-1-3-diene,104.58,0.63,Ccr,"Steele, Chirico, et al., 1989"
+naphthalene,150,10,AVG,Average of 7 values
+trans-decalin,-182.2,2.3,Ccb,"Speros and Rossini, 1960"
+trans-decalin,-180.2,,N/A,"Davies and Gilbert, 1941"

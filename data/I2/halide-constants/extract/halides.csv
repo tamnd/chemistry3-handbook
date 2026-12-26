@@ -1,0 +1,113 @@
+metal,halide,file,log_k1,heat_kj_per_mol,measured_at_strength,measured_at_celsius,first_source,how
+Na+,F,minteq.v4.dat,-0.200,12.0,0.00,25.0,NIST46.3,as printed
+Mg2+,F,minteq.v4.dat,2.050,13.0,0.00,25.0,NIST46.3,as printed
+Ca2+,F,minteq.v4.dat,1.038,14.0,1.00,25.0,NIST46.3,as printed
+Al3+,F,minteq.v4.dat,7.000,4.6,0.00,25.0,NIST46.3,as printed
+Cr3+,F,minteq.v4.dat,5.200,59.4,0.00,25.0,NIST46.3,minus Cr(OH)2+ + 2 H+
+Cr3+,Cl,minteq.v4.dat,0.112,26.0,1.00,25.0,NIST46.3,minus Cr(OH)2+ + 2 H+
+Cr3+,Br,minteq.v4.dat,-2.017,82.7,,,MTQ3.11,minus Cr(OH)2+ + 2 H+
+Cr3+,I,minteq.v4.dat,-4.740,,,,MTQ3.11,minus Cr(OH)2+ + 2 H+
+Mn2+,F,minteq.v4.dat,1.600,11.0,0.00,25.0,NIST46.3,as printed
+Mn2+,Cl,minteq.v4.dat,0.100,,0.00,20.0,NIST46.3,as printed
+Fe3+,F,minteq.v4.dat,6.040,10.0,0.00,25.0,NIST46.3,as printed
+Fe3+,Cl,minteq.v4.dat,1.480,23.0,0.00,25.0,NIST46.3,as printed
+Co2+,F,minteq.v4.dat,1.500,9.2,0.00,25.0,NIST46.4,as printed
+Co2+,Cl,minteq.v4.dat,0.539,2.0,0.50,25.0,NIST46.4,as printed
+Ni2+,F,minteq.v4.dat,1.400,7.1,0.00,25.0,NIST46.3,as printed
+Ni2+,Cl,minteq.v4.dat,0.408,2.0,1.00,25.0,NIST46.3,as printed
+Ni2+,Br,minteq.v4.dat,0.500,,,,MTQ3.11,as printed
+Cu+,Cl,minteq.v4.dat,3.100,,0.00,25.0,NIST46.4,as printed
+Cu2+,F,minteq.v4.dat,1.800,13.0,0.00,25.0,NIST46.3,as printed
+Cu2+,Cl,minteq.v4.dat,0.200,8.3,0.00,25.0,NIST46.3,as printed
+Zn2+,F,minteq.v4.dat,1.300,11.0,0.00,25.0,NIST46.3,as printed
+Zn2+,Cl,minteq.v4.dat,0.400,5.4,0.00,25.0,NIST46.3,as printed
+Zn2+,Br,minteq.v4.dat,-0.070,1.0,0.00,25.0,NIST46.3,as printed
+Zn2+,I,minteq.v4.dat,-2.043,-4.0,3.00,25.0,NIST46.3,as printed
+Ag+,F,minteq.v4.dat,0.400,12.0,0.00,25.0,NIST46.3,as printed
+Ag+,Cl,minteq.v4.dat,3.310,-12.0,0.00,25.0,NIST46.3,as printed
+Ag+,Br,minteq.v4.dat,4.600,,0.00,25.0,NIST46.3,as printed
+Ag+,I,minteq.v4.dat,6.600,,0.00,18.0,NIST46.3,as printed
+Cd2+,F,minteq.v4.dat,1.200,5.0,0.00,25.0,NIST46.3,as printed
+Cd2+,Cl,minteq.v4.dat,1.980,1.0,0.00,25.0,NIST46.3,as printed
+Cd2+,Br,minteq.v4.dat,2.150,-3.0,0.00,25.0,NIST46.3,as printed
+Cd2+,I,minteq.v4.dat,2.280,-9.6,0.00,25.0,NIST46.3,as printed
+Sn2+,F,minteq.v4.dat,4.488,,1.00,25.0,NIST46.4,minus Sn(OH)2 + 2 H+
+Sn2+,Cl,minteq.v4.dat,1.640,,0.00,25.0,NIST46.4,minus Sn(OH)2 + 2 H+
+Sn2+,Br,minteq.v4.dat,1.160,,0.00,25.0,NIST46.4,minus Sn(OH)2 + 2 H+
+Hg2+,F,minteq.v4.dat,1.569,4.0,0.50,25.0,NIST46.3,minus Hg(OH)2 + 2 H+
+Hg2+,Cl,minteq.v4.dat,7.300,-23.0,0.00,25.0,NIST46.3,minus Hg(OH)2 + 2 H+
+Hg2+,Br,minteq.v4.dat,9.609,-42.2,0.50,25.0,NIST46.3,minus Hg(OH)2 + 2 H+
+Hg2+,I,minteq.v4.dat,13.409,-71.5,0.50,25.0,NIST46.4,minus Hg(OH)2 + 2 H+
+Pb2+,F,minteq.v4.dat,1.848,,1.00,25.0,NIST46.3,as printed
+Pb2+,Cl,minteq.v4.dat,1.550,8.7,0.00,25.0,NIST46.3,as printed
+Pb2+,Br,minteq.v4.dat,1.700,8.0,0.00,25.0,NIST46.3,as printed
+Pb2+,I,minteq.v4.dat,2.000,,0.00,25.0,NIST46.3,as printed
+Na+,F,wateq4f.dat,-0.240,,,,,as printed
+Mg2+,F,wateq4f.dat,1.820,13.4,,,,as printed
+Ca2+,F,wateq4f.dat,0.940,17.2,,,,as printed
+Al3+,F,wateq4f.dat,7.000,4.4,,,,as printed
+Mn2+,F,wateq4f.dat,0.840,,,,,as printed
+Mn2+,Cl,wateq4f.dat,0.610,,,,,as printed
+Fe2+,F,wateq4f.dat,1.000,,,,,as printed
+Fe2+,Cl,wateq4f.dat,0.140,,,,,as printed
+Fe3+,F,wateq4f.dat,6.200,11.3,,,,as printed
+Fe3+,Cl,wateq4f.dat,1.480,23.4,,,,as printed
+Ni2+,F,wateq4f.dat,1.300,,,,,as printed
+Ni2+,Cl,wateq4f.dat,0.400,,,,,as printed
+Ni2+,Br,wateq4f.dat,0.500,,,,,as printed
+Cu2+,F,wateq4f.dat,1.260,6.8,,,,as printed
+Cu2+,Cl,wateq4f.dat,0.430,36.2,,,,as printed
+Zn2+,F,wateq4f.dat,1.150,9.3,,,,as printed
+Zn2+,Cl,wateq4f.dat,0.430,32.6,,,,as printed
+Zn2+,Br,wateq4f.dat,-0.580,,,,,as printed
+Zn2+,I,wateq4f.dat,-2.910,,,,,as printed
+Ag+,F,wateq4f.dat,0.360,-11.8,,,,as printed
+Ag+,Cl,wateq4f.dat,3.270,-11.2,,,,as printed
+Ag+,Br,wateq4f.dat,4.240,,,,,as printed
+Ag+,I,wateq4f.dat,6.600,,,,,as printed
+Cd2+,F,wateq4f.dat,1.100,,,,,as printed
+Cd2+,Cl,wateq4f.dat,1.980,2.5,,,,as printed
+Cd2+,Br,wateq4f.dat,2.170,-3.4,,,,as printed
+Cd2+,I,wateq4f.dat,2.150,-9.9,,,,as printed
+Pb2+,F,wateq4f.dat,1.250,,,,,as printed
+Pb2+,Cl,wateq4f.dat,1.600,18.3,,,,as printed
+Pb2+,Br,wateq4f.dat,1.770,12.0,,,,as printed
+Pb2+,I,wateq4f.dat,1.940,,,,,as printed
+Na+,F,llnl.dat,-0.998,7.2,,,,as printed
+Na+,Cl,llnl.dat,-0.777,5.2,,,,as printed
+Na+,Br,llnl.dat,-1.357,6.9,,,,as printed
+Na+,I,llnl.dat,-1.540,7.3,,,,as printed
+Mg2+,F,llnl.dat,1.352,2.4,,,,as printed
+Mg2+,Cl,llnl.dat,-0.135,-0.6,,,,as printed
+Ca2+,F,llnl.dat,0.682,5.6,,,,as printed
+Ca2+,Cl,llnl.dat,-0.696,2.0,,,,as printed
+Al3+,F,llnl.dat,7.000,,,,,as printed
+Cr3+,Cl,llnl.dat,-0.149,,,,,as printed
+Cr3+,Br,llnl.dat,-2.781,33.6,,,,as printed
+Mn2+,F,llnl.dat,1.430,,,,,as printed
+Mn2+,Cl,llnl.dat,0.301,18.3,,,,as printed
+Fe2+,F,llnl.dat,1.360,,,,,as printed
+Fe2+,Cl,llnl.dat,-0.161,3.0,,,,as printed
+Fe3+,F,llnl.dat,4.136,14.3,,,,as printed
+Fe3+,Cl,llnl.dat,-0.811,36.6,,,,as printed
+Co2+,Cl,llnl.dat,0.155,1.7,,,,as printed
+Ni2+,Cl,llnl.dat,-0.996,6.0,,,,as printed
+Ni2+,Br,llnl.dat,-0.370,,,,,as printed
+Cu2+,F,llnl.dat,1.200,,,,,as printed
+Cu2+,Cl,llnl.dat,0.437,,,,,as printed
+Zn2+,F,llnl.dat,1.150,,,,,as printed
+Zn2+,Cl,llnl.dat,0.199,43.3,,,,as printed
+Zn2+,Br,llnl.dat,-0.636,,,,,as printed
+Zn2+,I,llnl.dat,-3.013,,,,,as printed
+Pd2+,Cl,llnl.dat,6.099,-32.0,,,,as printed
+Ag+,F,llnl.dat,-0.167,-9.3,,,,as printed
+Ag+,Cl,llnl.dat,3.297,-15.1,,,,as printed
+Cd2+,Cl,llnl.dat,2.706,2.3,,,,as printed
+Cd2+,Br,llnl.dat,2.142,-3.4,,,,as printed
+Cd2+,I,llnl.dat,2.071,-9.0,,,,as printed
+Sn2+,F,llnl.dat,4.080,,,,,as printed
+Sn2+,Cl,llnl.dat,1.050,,,,,as printed
+Pb2+,F,llnl.dat,0.828,,,,,as printed
+Pb2+,Cl,llnl.dat,1.437,4.5,,,,as printed
+Pb2+,Br,llnl.dat,1.183,,,,,as printed
+Pb2+,I,llnl.dat,1.960,,,,,as printed

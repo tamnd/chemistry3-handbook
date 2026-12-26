@@ -1,0 +1,34 @@
+code: P2
+title: "Hoá học đại cương: Phản ứng và năng lượng"
+description: >-
+  Vì sao một hỗn hợp trong suốt đứng yên hai phút rồi chuyển sang màu xanh đen trong một giây? Vì sao nước đá tan trong căn phòng ấm mà nước ở đó không bao giờ đông lại? Tập này hỏi mọi phản ứng bốn câu: bao nhiêu, bao nhiêu nhiệt, đi xa đến đâu, và nhanh thế nào. Nó trả lời bằng những thí nghiệm trên chính cái bàn của bạn, bằng số liệu do người khác đo, và bằng những định luật mà bạn tự suy ra. Rồi nó dùng các câu trả lời ấy cho acid, cho những hòn đá tan được, cho pin và gỉ sắt, và cho một cốc nước biển.
+slug: general-chemistry-reactions-and-energy
+level: undergraduate
+year: 1
+budget: 853
+prerequisites: [P1]
+math3: [N1]
+phys3: []
+cas: [65, 68, 69]
+units: SI
+lean_lib: P2
+thermo: nbs270
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
+chapters:
+  - 01-what-does-an-equation-promise
+  - 02-a-kitchen-of-solutions
+  - 03-where-does-the-heat-come-from
+  - 04-why-does-anything-happen
+  - 05-how-far
+  - 06-how-fast
+  - 07-the-way-over-the-hill
+  - 08-give-a-proton-take-a-proton
+  - 09-the-mixture-that-refuses-to-change
+  - 10-when-does-a-stone-dissolve
+  - 11-who-takes-the-electron
+  - 12-rust-silver-and-aluminium
+  - 13-one-glass-of-sea-water
+source: content/P2-general-chemistry-reactions-and-energy/volume.yaml
+source_hash: afab88c0
+translator: agent:vi-2026-12
+reviewed_by: ""

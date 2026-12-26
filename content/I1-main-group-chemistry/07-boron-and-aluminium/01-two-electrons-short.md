@@ -10,7 +10,7 @@ Volume P1 taught you to count the electrons before you draw. For most molecules 
 Where boron comes from, in three views. Borax is a white salt from dry lakes. Its ion has four boron atoms: two of them hold three oxygen atoms, and two hold four. The full formula is on the right.
 :::
 
-Most of the boron in the world comes out of the ground as borates, salts in which boron holds oxygen. Borax is the best known (@fig:bor-borax). There every atom of boron has bonds enough. The trouble begins when boron has nobody but hydrogen. Oxygen brings lone pairs with it. Hydrogen brings one electron and nothing more.
+Most of the boron in the world comes out of the ground as borates, salts in which boron holds oxygen. Borax is the best known (@fig:bor-borax). In Viet Nam its name is *hàn the*, and the Ministry of Health has banned it in food [@nifcborax2024]. There every atom of boron has bonds enough. The trouble begins when boron has nobody but hydrogen. Oxygen brings lone pairs with it. Hydrogen brings one electron and nothing more.
 
 ::: example ex:bor-count (Twelve electrons, eight atoms)
 *Ethane, $\ce{C2H6}$.* The outer electrons are $2 \times 4 + 6 \times 1 = 14$. That makes 7 pairs. There are six links of carbon with hydrogen and one of carbon with carbon, so each link gets a pair and nothing is left over.

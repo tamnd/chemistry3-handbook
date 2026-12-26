@@ -1,0 +1,30 @@
+code: A3
+title: Instrumental Analysis
+description: >-
+  A modern instrument is a closed box that prints a number to six digits. If you do not know what is inside, you must believe it. In this volume you open the boxes one by one on paper, and you find the same five parts in each: a source, a sample, a selector, a detector and a number. You learn why a needle trembles and which part of the trembling goes away with patience. You build one instrument from a shoe box, a film and a phone, give it a scale and find the smallest amount that it can see. Then you follow light through flames, molecules through long columns and ions through a vacuum. On every page you ask the question that separates an operator from an analyst: what would this number be if the substance were not there?
+slug: instrumental-analysis
+level: undergraduate
+year: 3
+budget: 460                      # the plan expects 584 for the chapters; Chapters 1 and 4 are built and counted first (docs/plan/volumes/A3.md, Section 2.4)
+prerequisites: [A1, A2]
+math3: []
+phys3: [physics3:E1]
+cas: [73, 79, 80]
+units: SI
+lean_lib: A3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-inside-the-box
+  - 02-noise
+  - 03-the-smallest-amount
+  - 04-build-a-spectrometer
+  - 05-molecules-that-absorb-and-glow
+  - 06-atoms-in-flames-and-plasmas
+  - 07-infrared-and-raman-instruments
+  - 08-paper-and-thin-layers
+  - 09-gas-and-liquid-chromatography
+  - 10-mass-spectrometers
+  - 11-electrodes-and-sensors
+  - 12-sample-preparation
+  - 13-validation
+  - 14-choose-your-instrument

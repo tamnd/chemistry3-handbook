@@ -1,0 +1,11 @@
+key: cod2006152
+type: web
+title: "Crystallography Open Database, entry 2006152: pentaamminenitrocobalt(III) dichloride"
+publisher: Crystallography Open Database
+year: 1997
+url: https://www.crystallography.net/cod/2006152.html
+accessed: 2026-12-24
+open: true
+note: "C 2/c, 290 K. It takes the places of the atoms from E. V. Boldyreva, J. Kivikoski and J. A. K. Howard, Acta Crystallographica C 53, 1997, pages 523 to 526, doi:10.1107/S0108270196014205."
+uses:
+  I2/03: "The six distances from cobalt to nitrogen and the angles of the nitrite that holds with its nitrogen."

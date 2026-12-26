@@ -1,0 +1,14 @@
+key: koch2021
+type: article
+authors: [Daniel Koch, Mohamed Chaker, Manabu Ihara, Sergei Manzhos]
+title: "Density-Based Descriptors of Redox Reactions Involving Transition Metal Compounds as a Reality-Anchored Framework: A Perspective"
+journal: Molecules
+volume: 26
+number: 18
+year: 2021
+pages: "5541"
+doi: 10.3390/molecules26185541
+open: true
+note: "CC BY 4.0. Computed charges (after Bader) of titanium in four molecules, and the statement that the charge on a metal ion with six water molecules changes little when the oxidation number changes."
+uses:
+  I2/08: "The computed charge of titanium in the fluoride, chloride, bromide and cyanide: +2.5, +2.7, +2.7 and +2.9."

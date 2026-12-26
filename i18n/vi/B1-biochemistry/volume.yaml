@@ -1,0 +1,34 @@
+code: B1
+title: Hoá sinh học
+description: >-
+  Một vi khuẩn nặng một phần triệu của một phần triệu gam, và trong nó có ba triệu protein đi lại giữa hai mươi ba tỉ phân tử nước. Tập sách này đếm trước rồi mới gọi tên. Với mỗi phần của tế bào, nó hỏi: lực yếu nào, điện tích nào và tốc độ nào làm cho phần ấy làm đúng việc của mình? Bạn vẽ một peptide và tìm những chỗ xoay được, bạn thấy haemoglobin lấp đầy bốn chỗ ngồi như thế nào, và bạn theo dõi một enzyme mở một chuỗi đường. Bạn dựng một chuỗi xoắn kép bằng giấy, đọc khối lượng của một protein từ một phổ, và lần theo những con đường của năng lượng trên một tấm bản đồ. Giữa sách có một bảng số từ năm 1913. Từ bảng ấy, bạn tìm ra hai con số của một enzyme, kèm độ nghi ngờ của chúng.
+slug: biochemistry
+level: undergraduate
+year: 2
+budget: 654                      # đếm trong bản nháp của cả tập (docs/plan/volumes/B1.md, Section 2.3): các chương 556, phần đầu và phần cuối 36, chỉ mục 2, lời giải 60
+prerequisites: [O1, P2]
+math3: []
+phys3: []
+cas: [6]
+units: SI
+lean_lib: B1
+status: draft                    # cả mười bốn chương đã viết xong; chưa có người nào đọc tập này
+chapters:
+  - 01-the-cell-as-a-chemist-sees-it
+  - 02-water-weak-bonds-and-ph
+  - 03-amino-acids
+  - 04-the-peptide-chain
+  - 05-folding
+  - 06-haemoglobin
+  - 07-what-an-enzyme-does
+  - 08-michaelis-menten-kinetics
+  - 09-inhibitors
+  - 10-carbohydrates
+  - 11-lipids-and-membranes
+  - 12-nucleic-acids
+  - 13-finding-and-weighing-biomolecules
+  - 14-the-paths-of-energy
+source: content/B1-biochemistry/volume.yaml
+source_hash: 2a4d26a5
+translator: agent:vi-2026-12
+reviewed_by: ""

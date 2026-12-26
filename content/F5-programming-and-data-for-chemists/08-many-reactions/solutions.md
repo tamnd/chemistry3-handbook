@@ -173,7 +173,7 @@ The first ten seconds of this list. B runs out, and so nearly half of A is left 
 (a) B gains $0.04\,a$ in step 1. It loses $3 \times 10^7\,b^2$ in step 2, one B each time, and $10^4\,b\,c$ in step 3. With the slope zero, gain and loss are equal.
 
 (b) It is a quadratic equation for $b$:
-$$ b = \frac{-10^4 c + \sqrt{(10^4 c)^2 + 4 \times 3 \times 10^7 \times 0.04\,a}}{2 \times 3 \times 10^7} = \frac{-2842 + 3393}{6 \times 10^7} = 9.185 \times 10^{-6}. $$
+$$ b = \frac{-10^4 c + \sqrt{(10^4 c)^2 + 4 \times 3 \times 10^7 \times \qty{0.04}{}\,a}}{2 \times 3 \times 10^7} = \frac{-2842 + 3393}{6 \times 10^7} = \qty{9.185}{} \times 10^{-6}. $$
 The good program has 9.186. Did you notice the root? It is 3393 per second, the large speed of @sec:mny-two-speeds.
 
 (c) With $c = 0$ we have $b = \sqrt{0.04/(3 \times 10^7)} = 3.65 \times 10^{-5}$. This is the highest value that B ever has.
@@ -195,7 +195,7 @@ A does not ask what the others do. Solve its equation first, and put the answer 
 
 ::: solution exr:mny-three-tanks
 (a) With $h = 1$ min:
-$$ a' = \frac{a}{1.5}, \qquad b' = \frac{b + 0.5\,a'}{3}, \qquad c' = \frac{c + 2\,b'}{1.1}, \qquad d' = d + 0.1\,c'. $$
+$$ a' = \frac{a}{\qty{1.5}{}}, \qquad b' = \frac{b + \qty{0.5}{}\,a'}{3}, \qquad c' = \frac{c + 2\,b'}{\qty{1.1}{}}, \qquad d' = d + \qty{0.1}{}\,c'. $$
 In the order A, B, C, D each equation has only one unknown. In a list with a way back this would not work.
 
 (b) First step: 0.6667, 0.1111, 0.2020, 0.0202. Second step: 0.4444, 0.1111, 0.3857, 0.0588. Both sums are 1.0000.

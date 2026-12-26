@@ -3,46 +3,46 @@
 # no name.
 inputs:
   - key: pair
-    label: {en: "Neighbours: 1 H and H, 2 CH₃ and H, 3 CH₃ and CH₃, 4 CH₃ and OCH₃, 5 CH₃ and NH₂, 6 CH₃ and SCH₃, 7 CH₃ and Cl, 8 CH₃ and O⁻", vi: "Hai nhóm bên cạnh: 1 H và H, 2 CH₃ và H, 3 CH₃ và CH₃, 4 CH₃ và OCH₃, 5 CH₃ và NH₂, 6 CH₃ và SCH₃, 7 CH₃ và Cl, 8 CH₃ và O⁻"}
+    label: {en: "Neighbours: 1 H and H, 2 CH₃ and H, 3 CH₃ and CH₃, 4 CH₃ and OCH₃, 5 CH₃ and NH₂, 6 CH₃ and SCH₃, 7 CH₃ and Cl, 8 CH₃ and O⁻", vi: "Hai láng giềng: 1 H và H, 2 CH₃ và H, 3 CH₃ và CH₃, 4 CH₃ và OCH₃, 5 CH₃ và NH₂, 6 CH₃ và SCH₃, 7 CH₃ và Cl, 8 CH₃ và O⁻"}
     min: 1
     max: 8
     step: 1
     start: 1
 readout:
   - key: crowd
-    label: {en: "Rank of crowd", vi: "Mức chen chúc"}
+    label: {en: "Rank of crowd", vi: "Bậc của mức chật"}
     digits: 1
   - key: push
-    label: {en: "Push", vi: "Mức đẩy electron"}
+    label: {en: "Push", vi: "Sức đẩy"}
     digits: 1
   - key: pull
-    label: {en: "Pull", vi: "Mức hút electron"}
+    label: {en: "Pull", vi: "Sức kéo"}
     digits: 1
 say:
   h-h:
     en: "Nothing is in the way, and nothing fills the empty place. This C=O is ready."
-    vi: "Không có gì cản đường, và không có gì lấp chỗ trống electron. Nhóm C=O này sẵn sàng phản ứng."
+    vi: "Không có gì chắn đường, và không có gì lấp chỗ trống. C=O này sẵn sàng."
   c-h:
     en: "One carbon group pushes a little and stands a little in the way. An aldehyde is ready."
-    vi: "Một nhóm carbon đẩy electron nhẹ và cản đường một chút. Aldehyde sẵn sàng phản ứng."
+    vi: "Một nhóm carbon đẩy một chút và chắn đường một chút. Một aldehyde thì sẵn sàng."
   c-c:
     en: "Two carbon groups push and make a crowd. A ketone is less ready than an aldehyde."
-    vi: "Hai nhóm carbon đẩy electron và làm chỗ này chật hơn. Ketone kém sẵn sàng hơn aldehyde."
+    vi: "Hai nhóm carbon cùng đẩy và làm cho chật. Một ketone kém sẵn sàng hơn một aldehyde."
   c-o:
     en: "Oxygen pulls along the bond, but its free pair pushes more. An ester is patient."
-    vi: "Oxygen hút electron dọc theo liên kết, nhưng cặp electron riêng của nó đẩy mạnh hơn. Ester phản ứng chậm."
+    vi: "Oxygen kéo dọc theo liên kết, nhưng cặp riêng của nó đẩy mạnh hơn. Một ester thì kiên nhẫn."
   c-n:
     en: "Nitrogen gives its free pair more willingly than oxygen and pulls less. An amide is the more patient one."
-    vi: "Nitrogen cho cặp electron riêng dễ hơn oxygen và hút yếu hơn. Amide còn phản ứng chậm hơn."
+    vi: "Nitơ cho cặp riêng của mình dễ hơn oxygen và kéo ít hơn. Một amide còn kiên nhẫn hơn."
   c-s:
     en: "The free pair of sulfur fits badly beside carbon, so the push is weak. A thioester is readier than an ester."
-    vi: "Cặp electron riêng của sulfur xen phủ kém với carbon nên đẩy yếu. Thioester sẵn sàng hơn ester."
+    vi: "Cặp riêng của lưu huỳnh không khớp với carbon, nên sức đẩy yếu. Một thioester sẵn sàng hơn một ester."
   c-cl:
     en: "The pull is large and the push is small. Of all the pairs in this list, this one has the longest bar of pull."
-    vi: "Mức hút lớn và mức đẩy nhỏ. Trong danh sách này, đây là cặp có thanh hút dài nhất."
+    vi: "Sức kéo lớn và sức đẩy nhỏ. Trong mọi cặp của danh sách này, cặp này có thanh kéo dài nhất."
   c-ion:
     en: "A whole minus sign pushes. This is the most patient one, and it sends each negative partner away."
-    vi: "Cả một điện tích âm đẩy electron. Đây là nhóm phản ứng chậm nhất, và nó đẩy lùi mọi tiểu phân mang điện âm."
+    vi: "Trọn một dấu trừ cùng đẩy. Đây là nhóm kiên nhẫn nhất, và nó đuổi mọi bạn phản ứng mang điện âm đi."
 # The list of ranks of the still picture, copied by hand.
 checks:
   - in: {pair: 1}

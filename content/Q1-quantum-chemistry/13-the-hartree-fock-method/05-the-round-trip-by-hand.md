@@ -30,13 +30,13 @@ How do you begin? With the simplest wrong guess that there is: no push at all. A
 *What is the energy of $\ce{HeH+}$ at 1.4632 bohr?* All numbers are computed with the four figures of the card and written with four or five.
 
 *Round 1.* $\mathsf F = \mathsf H$. The numbers of the square equation are $1 - S^2 = 0.7968$, the sum $-2.6527 - 1.7318 + 2 \cdot 0.4508 \cdot 1.3472 = -3.1699$, and the product $4.5939 - 1.8149 = 2.7790$.
-$$ \varepsilon = \frac{-3.1699 - \sqrt{10.0480 - 8.8569}}{1.5936} = -2.6740 $$
+$$ \varepsilon = \frac{-\qty{3.1699}{} - \sqrt{\qty{10.0480}{} - \qty{8.8569}{}}}{\qty{1.5936}{}} = -\qty{2.6740}{} $$
 Then $k = 6.65$, $c_1 = 0.929$ and $c_2 = 0.140$. An electron without a partner sits nearly all at the helium. $P$ is 1.7269, 0.2596 and 0.0390.
 
 *Round 2.* Now there is a push.
-$$ F_{11} = -2.6527 + 1.1287 + 0.1135 + 0.0202 = -1.3903 $$
-$$ F_{22} = -1.7318 + 0.0151 + 0.0809 + 0.8929 = -0.7428 $$
-$$ F_{12} = -1.3472 + 0.3776 + 0.0061 - 0.0096 = -0.9731 $$
+$$ F_{11} = -\qty{2.6527}{} + \qty{1.1287}{} + \qty{0.1135}{} + \qty{0.0202}{} = -\qty{1.3903}{} $$
+$$ F_{22} = -\qty{1.7318}{} + \qty{0.0151}{} + \qty{0.0809}{} + \qty{0.8929}{} = -\qty{0.7428}{} $$
+$$ F_{12} = -\qty{1.3472}{} + \qty{0.3776}{} + \qty{0.0061}{} - \qty{0.0096}{} = -\qty{0.9731}{} $$
 The place at the helium has lost half of its depth, because both electrons are there. The energy of this cloud is −4.1417 $E_\mathrm{h}$. The new level is −1.5044, with $k = 2.58$. The cloud flows back to the hydrogen: $P$ is 1.3342, 0.5166 and 0.2000.
 
 You can follow the whole of round 2 in @fig:scf-round-one.
@@ -112,10 +112,10 @@ What the symmetry saves. For $\ce{HeH+}$ the coefficients come out of the rounds
 *One electron.* $h = \frac{H_{11} + H_{12}}{1 + S} = \frac{-1.1204 - 0.9584}{1.6593} = -1.2528$ $E_\mathrm{h}$.
 
 *The push.* Write out $(\psi\psi|\psi\psi)$ with the four numbers of the card:
-$$ J = \frac{(11|11) + (11|22) + 4(11|12) + 2(12|12)}{2(1 + S)^2} = \frac{0.7746 + 0.5697 + 1.7764 + 0.5940}{5.5066} = 0.6746 $$
+$$ J = \frac{(11|11) + (11|22) + 4(11|12) + 2(12|12)}{2(1 + S)^2} = \frac{\qty{0.7746}{} + \qty{0.5697}{} + \qty{1.7764}{} + \qty{0.5940}{}}{\qty{5.5066}{}} = \qty{0.6746}{} $$
 
 *The sum.* The electrons have $2h + J = -2.5056 + 0.6746 = -1.8310$. The protons add $1/1.4 = 0.7143$.
-$$ E = -1.1167\ E_\mathrm{h} $$
+$$ E = -\qty{1.1167}{}\ E_\mathrm{h} $$
 
 *Check.* The level is $h + J = -0.5782$, and $\varepsilon + h$ is −1.8310 again. Two separate atoms have −1 $E_\mathrm{h}$. So the bond is 0.117 $E_\mathrm{h}$, or 3.2 eV. The exact energy at this distance is −1.1745, and the depth 4.7 eV.
 :::

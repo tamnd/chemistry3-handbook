@@ -1,0 +1,11 @@
+key: epanaaqs2026
+type: web
+title: "NAAQS Table"
+year: 2026
+publisher: "U.S. Environmental Protection Agency"
+url: https://www.epa.gov/criteria-air-pollutants/naaqs-table
+accessed: 2026-12-24
+open: true
+note: "The national limits of the United States for the outdoor air."
+uses:
+  E2/05: "The limits for fine particles, ozone and nitrogen dioxide."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-07-mean-of-neighbours from figs/F5/f5-07-smooth.py, function neighbours; fig:fou-neighbours -->
-<metadata id="m3-figure">{"name": "f5-07-mean-of-neighbours", "source": "figs/F5/f5-07-smooth.py", "function": "neighbours", "labels": ["fig:fou-neighbours"], "sha256": "5e92db2d9f0a4d501e097c0cddb5ed81a5e6bdf093bfdc371862329bd6787acc", "kind": "graph", "alt": "Nine dots, 0, 0, 1, 3, 8, 3, 1, 0, 0. A blue frame holds the first five of them, and a blue ring at the middle one shows their mean 2.4. A dashed frame is one step further on. The five means are 2.4, 3.0, 3.2, 3.0, 2.4. The first two and the last two places have no ring."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-mean-of-neighbours", "source": "figs/F5/f5-07-smooth.py", "function": "neighbours", "labels": ["fig:fou-neighbours"], "sha256": "d77affc67255dbfe766405573106d88d7a4fd7128447b7f435e4e1c81755085c", "kind": "graph", "alt": "Nine dots, 0, 0, 1, 3, 8, 3, 1, 0, 0. A blue frame holds the first five of them, and a blue ring at the middle one shows their mean 2.4. A dashed frame is one step further on. The five means are 2.4, 3.0, 3.2, 3.0, 2.4. The first two and the last two places have no ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

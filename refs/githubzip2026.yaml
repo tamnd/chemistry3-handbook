@@ -1,0 +1,11 @@
+key: githubzip2026
+type: web
+title: "Downloading source code archives"
+publisher: GitHub
+year: 2026
+url: https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives
+accessed: 2026-12-24
+open: true
+note: "The button Code above the list of files, and Download ZIP in it."
+uses:
+  F5/00: "How to load the programs of the book with a browser."

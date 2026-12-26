@@ -16,32 +16,32 @@ inputs:
     start: 8
 readout:
   - key: bond
-    label: {en: "How much of the length of C=O you see", vi: "Phần chiều dài C=O bạn nhìn thấy"}
+    label: {en: "How much of the length of C=O you see", vi: "Thấy bao nhiêu phần chiều dài của C=O"}
     unit: "%"
     digits: 0
   - key: way
-    label: {en: "How much of the way to Nu", vi: "Phần đoạn đường tới Nu"}
+    label: {en: "How much of the way to Nu", vi: "Thấy bao nhiêu phần của lối đến Nu"}
     unit: "%"
     digits: 0
 say:
   edge:
     en: "You see both lines at nearly their full length, so the angle in this view is the true one: 105°."
-    vi: "Bạn nhìn thấy cả hai đoạn gần như đúng chiều dài thật, nên góc trong hình này là góc thật: 105°."
+    vi: "Bạn thấy cả hai đường gần như đủ chiều dài, nên góc trong hình này là góc thật: 105°."
   hydrogen:
     en: "You look along C=O from the side of the H atoms. The partner stands in the middle between them, above the plane."
-    vi: "Bạn đang nhìn dọc theo C=O từ phía các nguyên tử H. Tiểu phân Nu ở chính giữa chúng, phía trên mặt phẳng phân tử."
+    vi: "Bạn đang nhìn dọc theo C=O từ phía các nguyên tử H. Bạn phản ứng đứng chính giữa chúng, ở trên mặt phẳng."
   oxygen:
     en: "You look along C=O from the side of oxygen. The oxygen atom hides carbon. The partner leans away from it, to the back."
-    vi: "Bạn đang nhìn dọc theo C=O từ phía oxygen. Nguyên tử oxygen che carbon. Tiểu phân Nu nghiêng ra xa nó, về phía sau."
+    vi: "Bạn đang nhìn dọc theo C=O từ phía oxygen. Nguyên tử oxygen che carbon. Bạn phản ứng ngả ra xa nó, về phía sau."
   above:
     en: "You look from above, along the way of the partner. The carbon atom lies open below it."
-    vi: "Bạn đang nhìn từ trên xuống, dọc theo đường đi của Nu. Nguyên tử carbon nằm lộ ra bên dưới."
+    vi: "Bạn đang nhìn từ trên xuống, dọc theo lối đi của bạn phản ứng. Nguyên tử carbon nằm lộ ra ở dưới."
   below:
     en: "You look from below. The other lobe of the empty cloud is here, and a partner could come from this side too."
-    vi: "Bạn đang nhìn từ dưới lên. Thùy còn lại của đám mây trống ở đây, và một tiểu phân cũng có thể đến từ phía này."
+    vi: "Bạn đang nhìn từ dưới lên. Thuỳ kia của đám mây trống ở đây, và một bạn phản ứng cũng có thể đến từ phía này."
   between:
     en: "The angle looks larger or smaller than it is, because a line that points at you looks short."
-    vi: "Góc trông lớn hơn hoặc nhỏ hơn góc thật, vì đoạn thẳng hướng về phía bạn trông ngắn lại."
+    vi: "Góc trông lớn hơn hoặc nhỏ hơn góc thật, vì một đường chĩa về phía bạn thì trông ngắn đi."
 # By hand: a line with the part p along the direction to the eye shows sqrt(1 - p^2) of its length. The computed values are from a second program.
 checks:
   - in: {turn: 0, tilt: 0}

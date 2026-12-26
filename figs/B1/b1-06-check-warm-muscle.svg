@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.49pt" height="176.47pt" viewBox="0 0 371.49 176.47">
 <!-- figure b1-06-check-warm-muscle from figs/B1/b1-06-check-warm-muscle.py, function f; fig:hbn-warm-muscle -->
-<metadata id="m3-figure">{"name": "b1-06-check-warm-muscle", "source": "figs/B1/b1-06-check-warm-muscle.py", "function": "f", "labels": ["fig:hbn-warm-muscle"], "sha256": "cfddc0f3aab49aa8578eed1ac88c61d8c14cb48585b08ffd0f610815ac42590b", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen in kilopascals. Two S curves, A on the left and B on the right. At 5.3 kilopascals a dashed line cuts A at 0.75 and B at 0.65. At 13.3 kilopascals both are near 0.97."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-check-warm-muscle", "source": "figs/B1/b1-06-check-warm-muscle.py", "function": "f", "labels": ["fig:hbn-warm-muscle"], "sha256": "fe51c1c45dd88230afa4b7a7057364236b4829da1ef5ffd9fa8eeebbcac35fef", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen in kilopascals. Two S curves, A on the left and B on the right. At 5.3 kilopascals a dashed line cuts A at 0.75 and B at 0.65. At 13.3 kilopascals both are near 0.97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

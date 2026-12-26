@@ -1,0 +1,57 @@
+# F7, chapter 11. Six clouds round the s orbital of the metal, some of them with a minus. The still picture is figs/F7/f7-11-breathing-combination.py.
+# The overlap is counted in percent of the one with six equal signs.
+uses: space
+inputs:
+  - key: minus
+    label: {en: "Ligands with a minus", vi: "Số phối tử có dấu trừ"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: overlap
+    label: {en: "Overlap with the s orbital, percent of the best", vi: "Độ xen phủ với orbital s, phần trăm của giá trị tốt nhất"}
+    digits: 0
+say:
+  full:
+    en: "All six agree with the s orbital. This is the combination a₁g."
+    vi: "Cả sáu cùng dấu với orbital s. Đây là tổ hợp a₁g."
+  part:
+    en: "Some of the six work against the others."
+    vi: "Một số trong sáu đám mây chống lại các đám mây khác."
+  zero:
+    en: "Three with plus and three with minus: the sum is zero."
+    vi: "Ba dấu cộng và ba dấu trừ: tổng bằng không."
+  less:
+    en: "More of them have a minus than a plus, so the sum is negative."
+    vi: "Số dấu trừ nhiều hơn số dấu cộng, nên tổng là số âm."
+  all:
+    en: "All six signs are reversed. This is again the combination a₁g, with the opposite sign. It meets the s orbital as well as before."
+    vi: "Cả sáu dấu đều đảo ngược. Đây vẫn là tổ hợp a₁g, với dấu ngược lại. Nó gặp orbital s tốt như trước."
+checks:
+  - in: {minus: 0, turn: 0, tilt: 0}
+    out: {overlap: 100, say: full}
+  - in: {minus: 1, turn: 0, tilt: 0}
+    out: {overlap: 66.666666666667, say: part}
+  - in: {minus: 2, turn: 0, tilt: 0}
+    out: {overlap: 33.333333333333, say: part}
+  - in: {minus: 3, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {minus: 4, turn: 0, tilt: 0}
+    out: {overlap: -33.333333333333, say: less}
+  - in: {minus: 5, turn: 0, tilt: 0}
+    out: {overlap: -66.666666666667, say: less}
+  - in: {minus: 6, turn: 0, tilt: 0}
+    out: {overlap: -100, say: all}

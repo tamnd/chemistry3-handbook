@@ -28,7 +28,7 @@ We count in units of $E_1$ and use the length of the box as the unit of length.
 *$H_{22}$.* The motion gives $2^2 = 4$. The second state has a half on each side too. Together $4 + 1 = 5$.
 
 *$H_{12}$.* The motion gives nothing, because the two states belong to different levels. The step gives 2 times the area under $\psi_1\psi_2$ over the right half. By the rule for a product of two sines this is $\cos\pi x - \cos3\pi x$ (@fig:gue-element-area), and
-$$ \int_{1/2}^{1}(\cos\pi x - \cos3\pi x)\,\mathrm{d}x = -\frac1\pi - \frac1{3\pi} = -\frac{4}{3\pi} = -0.4244. $$
+$$ \int_{1/2}^{1}(\cos\pi x - \cos3\pi x)\,\mathrm{d}x = -\frac1\pi - \frac1{3\pi} = -\frac{4}{3\pi} = -\qty{0.4244}{}. $$
 So $H_{12} = 2 \times (-0.4244) = -0.8488$.
 :::
 
@@ -72,7 +72,7 @@ Each mixture as a direction. Left: the arrow $(c_1, c_2)$ on a circle. Right: th
 *The table* in units of $E_1$ has the rows (2, −0.8488) and (−0.8488, 5).
 
 *The energies.* By @eq:eig-levels, with the middle at 3.5 and half of the gap at 1.5,
-$$ \frac{E}{E_1} = \qty{3.5}{} \pm \sqrt{\qty{1.5}{}^2 + \qty{0.8488}{}^2} = 3.5 \pm 1.7235. $$
+$$ \frac{E}{E_1} = \qty{3.5}{} \pm \sqrt{\qty{1.5}{}^2 + \qty{0.8488}{}^2} = \qty{3.5}{} \pm \qty{1.7235}{}. $$
 The two are 1.7765 and 5.2235. Check: their sum is 7, as on the diagonal.
 
 *The mixture.* The first row says $2c_1 - 0.8488c_2 = 1.7765c_1$. So $c_2 = 0.2633\,c_1$. Normalized, the arrow is (0.967, 0.255).

@@ -1,0 +1,12 @@
+key: epasecondary2026
+type: web
+title: "Secondary Drinking Water Standards: Guidance for Nuisance Chemicals"
+publisher: "United States Environmental Protection Agency"
+year: 2026
+url: "https://www.epa.gov/sdwa/secondary-drinking-water-standards-guidance-nuisance-chemicals"
+accessed: 2026-12-25
+open: true
+note: "Values for taste, colour and stains, as iron 0.3 mg/L, manganese 0.05 mg/L and copper 1.0 mg/L. They are advice and not a law. The year is the year of reading. Data in `data/A3/epa-secondary`."
+uses:
+  A3/03: "Guide values for iron, manganese and copper in tap water."
+  A3/06: "The guide values for manganese, iron, copper and zinc."

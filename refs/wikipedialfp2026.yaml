@@ -1,0 +1,11 @@
+key: wikipedialfp2026
+type: web
+title: "Lithium iron phosphate battery"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lithium_iron_phosphate_battery
+accessed: 2026-12-24
+open: true
+note: "Read for the energy and the power by mass, and for the flat voltage that hides the state of charge."
+uses:
+  P7/13: "The flat voltage and the energy of one kilogram."

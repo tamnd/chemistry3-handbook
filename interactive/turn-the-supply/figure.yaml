@@ -1,0 +1,61 @@
+# P7, chapter 11. What do the concentration and the exchange current do to the spectrum? 5.0 ohm cm² of liquid, 20 µF/cm², 7.0e-10 m²/s. Both
+# sliders are powers of ten. The still picture is figs/P7/p7-11-turn-the-supply.py.
+inputs:
+  - key: supply
+    label: {en: "Concentration, as a power of ten of 1 mmol/L", vi: "Nồng độ, là luỹ thừa của mười nhân với 1 mmol/L"}
+    min: -1
+    max: 1
+    step: 0.05
+    start: 0
+  - key: step
+    label: {en: "Exchange current density, as a power of ten of 1 mA/cm²", vi: "Mật độ dòng trao đổi, là luỹ thừa của mười nhân với 1 mA/cm²"}
+    min: -0.5
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: r
+    label: {en: "Resistance of the step", vi: "Điện trở của bước phản ứng"}
+    unit: "ohm cm²"
+    digits: 1
+  - key: top
+    label: {en: "Top of the half circle without the walk", vi: "Đỉnh của nửa đường tròn khi không có phần khuếch tán"}
+    unit: Hz
+    digits: 0
+  - key: way
+    label: {en: "The walk weighs as much as the step at", vi: "Phần khuếch tán nặng bằng bước phản ứng tại"}
+    unit: Hz
+    digits: 2
+say:
+  start:
+    en: "This is the electrode of the text. Its curve stays as a thin line."
+    vi: "Đây là điện cực trong bài. Đường cong của nó được giữ lại bằng nét mảnh."
+  apart:
+    en: "The two frequencies lie far apart. The half circle is nearly complete before the line begins."
+    vi: "Hai tần số cách xa nhau. Nửa đường tròn gần như trọn vẹn rồi đường thẳng mới bắt đầu."
+  lean:
+    en: "The arc and the line touch. You see a hump that leans over."
+    vi: "Cung tròn và đường thẳng chạm nhau. Bạn thấy một cái bướu nghiêng."
+  one:
+    en: "The walk begins before the half circle is complete. No clean arc is left to measure."
+    vi: "Phần khuếch tán bắt đầu trước khi nửa đường tròn khép lại. Không còn cung tròn rõ ràng để đo."
+# By hand for the start: 142.35 / 25.7 = 5.539, its square 30.68, and over 2 pi that is 4.883 Hz.
+checks:
+  - in: {supply: 0, step: 0}
+    out: {c: 1, j: 1, r: 25.7, top: 309.6399671048547, way: 4.8827987862478475, say: start}
+  - in: {supply: -1, step: -0.5}
+    out: {c: 0.1, j: 0.31622776601683794, r: 81.27053586632735, top: 97.91675506709538, way: 48.82798786247845, say: one}
+  - in: {supply: 1, step: -0.5}
+    out: {c: 10, j: 0.31622776601683794, r: 81.27053586632735, top: 97.91675506709538, way: 0.004882798786247847, say: apart}
+  - in: {supply: -1, step: 1}
+    out: {c: 0.1, j: 10, r: 2.57, top: 3096.399671048548, way: 48827.98786247846, say: one}
+  - in: {supply: 1, step: 1}
+    out: {c: 10, j: 10, r: 2.57, top: 3096.399671048548, way: 4.882798786247848, say: lean}
+  - in: {supply: 1, step: 0}
+    out: {c: 10, j: 1, r: 25.7, top: 309.6399671048547, way: 0.048827987862478474, say: apart}
+  - in: {supply: 0, step: -0.5}
+    out: {c: 1, j: 0.31622776601683794, r: 81.27053586632735, top: 97.91675506709538, way: 0.4882798786247847, say: lean}
+  - in: {supply: 0, step: 1}
+    out: {c: 1, j: 10, r: 2.57, top: 3096.399671048548, way: 488.2798786247848, say: one}
+  - in: {supply: -0.5, step: 0}
+    out: {c: 0.31622776601683794, j: 1, r: 25.7, top: 309.6399671048547, way: 48.82798786247847, say: one}

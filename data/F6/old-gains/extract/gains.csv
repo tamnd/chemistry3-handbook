@@ -1,0 +1,9 @@
+row,year,who,what,vessel,before,before_unit,change,change_unit,source,page,remark
+A,1630,Brun and Rey,tin,open,38,ounce of old France,7,ounce of old France,rey1895,page 36,printed as two pounds six ounces and two pounds thirteen ounces
+B,1630,Cardan as Rey tells it,lead,not told,13,parts,1,part,rey1895,pages 37 and 38,a gain of one thirteenth; no weights are printed
+C,1630,Cesalpino as Rey tells it,lead,not told,100,pounds,8 to 10,pounds,rey1895,page 54,eight to ten pounds in the hundred
+D,1673,Boyle,tin,closed glass,960,troy grain,12,troy grain,boyle1673,page 46,printed as two ounces and as two ounces twelve grains; weighed after the glass was opened
+E,1673,Boyle,zinc,open dish,60,troy grain,6,troy grain,boyle1673,pages 18 and 19,"printed as a drachm of filings; it gained full six grains, a tenth part of its first weight"
+F,1673,Boyle,zinc,glass with a small opening,480,troy grain,-5,troy grain,boyle1673,pages 47 and 48,printed as five grains and somewhat better wanting of an ounce; smoke was seen to go out
+G,1673,Boyle,quicklime,open dish,120,troy grain,29,troy grain,boyle1673,pages 51 and 52,printed as two drachms and as two drachms and twenty-nine grains
+H,1777,Lavoisier,tin,closed glass,4608,French grain,10,French grain,lavoisier1862,page 117,printed as eight ounces; the larger of his two glasses

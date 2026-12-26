@@ -1,2 +1,0 @@
-- Added: Sixteen figures in Chapters 8, 11 and 13 of F3, among them three for the home and paper labs. Each number in them comes from the text or from the data of the volume.
-- Fixed: In F3, the figure of the doubtful filling now names its group "1893 and 1894, iron".

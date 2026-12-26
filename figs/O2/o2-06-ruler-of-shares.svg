@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o2-06-ruler-of-shares from figs/O2/o2-06-ruler-of-shares.py, function ruler; fig:alp-ruler -->
-<metadata id="m3-figure">{"name": "o2-06-ruler-of-shares", "source": "figs/O2/o2-06-ruler-of-shares.py", "function": "ruler", "labels": ["fig:alp-ruler"], "sha256": "aab02f55dbbfd6406cfed9be2619c16188c5df449c858ab392f49bc4eb02e5fe", "kind": "drawing", "alt": "Two paper strips, one over the other. The upper one has a line with marks from 8 to 36 and the names of seven C-H acids at their numbers, from pentane-2,4-dione at 8.95 to acetamide at 28.4. The lower one has a long arrow at 50 percent in its middle, with 76, 91, 97, 99 and 99.9 percent to the left and 24, 9, 3, 1 and 0.1 percent to the right. The arrow points to 15.9. A dashed line goes from acetone down to about 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-ruler-of-shares", "source": "figs/O2/o2-06-ruler-of-shares.py", "function": "ruler", "labels": ["fig:alp-ruler"], "sha256": "d95f3515dd1236d26afd5f5153f5a2cf6a2d626cef397d21ad0d1b54fcaa651a", "kind": "drawing", "alt": "Two paper strips, one over the other. The upper one has a line with marks from 8 to 36 and the names of seven C-H acids at their numbers, from pentane-2,4-dione at 8.95 to acetamide at 28.4. The lower one has a long arrow at 50 percent in its middle, with 76, 91, 97, 99 and 99.9 percent to the left and 24, 9, 3, 1 and 0.1 percent to the right. The arrow points to 15.9. A dashed line goes from acetone down to about 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

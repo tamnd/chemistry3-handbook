@@ -1,0 +1,70 @@
+# F7, chapter 12. A round surface that is a bowl, a plane or a dome, with a ball that you push. The still picture is figs/F7/f7-12-top-or-valley.py.
+# The height is the bend times the square of the distance from the middle.
+uses: space
+inputs:
+  - key: bend
+    label: {en: "Bend (under 0 a dome, over 0 a bowl)", vi: "Độ cong (dưới 0 là vòm, trên 0 là bát)"}
+    min: -1
+    max: 1
+    step: 0.2
+    start: -1
+  - key: push
+    label: {en: "Distance of the ball from the middle", vi: "Khoảng cách của quả cầu từ điểm giữa"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: slope
+    label: {en: "Slope under the ball", vi: "Độ dốc dưới quả cầu"}
+    digits: 2
+say:
+  middle:
+    en: "In the middle the surface is flat, for each bend. Now push the ball a little."
+    vi: "Ở điểm giữa mặt phẳng ngang, với mọi độ cong. Bây giờ hãy đẩy quả cầu một chút."
+  level:
+    en: "The surface is flat everywhere, and the ball stays where it is."
+    vi: "Mặt phẳng ngang ở mọi chỗ, và quả cầu ở yên."
+  back:
+    en: "The slope leads back to the middle. The middle is a valley."
+    vi: "Độ dốc dẫn trở lại điểm giữa. Điểm giữa là một thung lũng."
+  down:
+    en: "The slope leads farther away, and it grows with each step. The middle is a top."
+    vi: "Độ dốc dẫn ra xa hơn, và nó tăng theo mỗi bước. Điểm giữa là một đỉnh."
+checks:
+  - in: {bend: -1, push: 0, turn: 0, tilt: 0}
+    out: {slope: 0, say: middle}
+  - in: {bend: -1, push: 0.2, turn: 0, tilt: 0}
+    out: {slope: -0.4, say: down}
+  - in: {bend: -1, push: 0.9, turn: 0, tilt: 0}
+    out: {slope: -1.8, say: down}
+  - in: {bend: -0.4, push: 0, turn: 0, tilt: 0}
+    out: {slope: 0, say: middle}
+  - in: {bend: -0.4, push: 0.2, turn: 0, tilt: 0}
+    out: {slope: -0.16, say: down}
+  - in: {bend: -0.4, push: 0.9, turn: 0, tilt: 0}
+    out: {slope: -0.72, say: down}
+  - in: {bend: 0, push: 0, turn: 0, tilt: 0}
+    out: {slope: 0, say: middle}
+  - in: {bend: 0, push: 0.2, turn: 0, tilt: 0}
+    out: {slope: 0, say: level}
+  - in: {bend: 0, push: 0.9, turn: 0, tilt: 0}
+    out: {slope: 0, say: level}
+  - in: {bend: 0.6, push: 0, turn: 0, tilt: 0}
+    out: {slope: 0, say: middle}
+  - in: {bend: 0.6, push: 0.2, turn: 0, tilt: 0}
+    out: {slope: 0.24, say: back}
+  - in: {bend: 0.6, push: 0.9, turn: 0, tilt: 0}
+    out: {slope: 1.08, say: back}

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/P4-chemical-kinetics/12-in-a-crowd/notes.md
-source_hash: 7ac543d4
+source_hash: f5be0ade
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

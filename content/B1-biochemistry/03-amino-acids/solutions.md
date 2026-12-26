@@ -205,7 +205,7 @@ One unit of $\mathrm{p}K_\mathrm{a}$ is $RT \ln 10$. For (c), ask which surround
 :::
 
 ::: answer exr:ami-moved-value
-(a) 32 percent, about 680 times as much. (b) 17 kJ/mol. (c) Oily surroundings, or another negative charge. (d) 1.0 Å in water, 4.1 Å with 20. (e) Down.
+(a) 32 percent, about 680 times as much. (b) 17 kJ/mol. (c) Oily surroundings, or another negative charge. (d) 1.0 Å in water, 4.1 Å with 20. (e) Down in an oily place, up beside a minus.
 :::
 
 ::: solution exr:ami-moved-value

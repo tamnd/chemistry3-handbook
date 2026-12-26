@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure a2-05-stretch-and-bend from figs/A2/a2-05-stretch-and-bend.py, function swings; fig:ifr-stretch-and-bend -->
-<metadata id="m3-figure">{"name": "a2-05-stretch-and-bend", "source": "figs/A2/a2-05-stretch-and-bend.py", "function": "swings", "labels": ["fig:ifr-stretch-and-bend"], "sha256": "c9aecfba3f88409bbb6027447a6c06bef94dfe7b88ca762f251ac4da404abad5", "kind": "molecule-3d", "alt": "A water molecule three times, with arrows at its atoms. Both hydrogen atoms go outward along the bonds, 3657. One goes outward and the other inward, 3756. Both go across the bonds, so that the angle opens, 1595."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-stretch-and-bend", "source": "figs/A2/a2-05-stretch-and-bend.py", "function": "swings", "labels": ["fig:ifr-stretch-and-bend"], "sha256": "83f4286c7aa83ac64afcdb938b286fdc68f22157d478e9db9b8838d60c7ab7ea", "kind": "molecule-3d", "alt": "A water molecule three times, with arrows at its atoms. Both hydrogen atoms go outward along the bonds, 3657. One goes outward and the other inward, 3756. Both go across the bonds, so that the angle opens, 1595."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

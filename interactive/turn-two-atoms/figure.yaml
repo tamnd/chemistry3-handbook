@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: around
-    label: {en: "Show: 0 one piece, 1 its neighbours too", vi: "Hiển thị: 0 một mẩu, 1 cả các mẩu lân cận"}
+    label: {en: "Show: 0 one piece, 1 its neighbours too", vi: "Hiển thị: 0 một mẩu, 1 cả các mẩu láng giềng"}
     min: 0
     max: 1
     step: 1
@@ -36,10 +36,10 @@ readout:
 say:
   one:
     en: "Four atoms on one line: chlorine, mercury, mercury, chlorine. The thick stick is the bond between the two metal atoms."
-    vi: "Bốn nguyên tử trên một đường thẳng: chlorine, thuỷ ngân, thuỷ ngân, chlorine. Thanh đậm là liên kết giữa hai nguyên tử kim loại."
+    vi: "Bốn nguyên tử trên một đường thẳng: chlorine, thuỷ ngân, thuỷ ngân, chlorine. Que dày là liên kết giữa hai nguyên tử kim loại."
   crowd:
     en: "The pieces stand side by side, and all point the same way. Mercury atoms of different pieces are much farther apart than the two of a pair."
-    vi: "Các mẩu đứng cạnh nhau và cùng hướng về một phía. Nguyên tử thuỷ ngân của các mẩu khác nhau cách nhau xa hơn nhiều so với hai nguyên tử của một cặp."
+    vi: "Các mẩu đứng cạnh nhau và cùng hướng về một phía. Nguyên tử thuỷ ngân của các mẩu khác nhau cách nhau xa hơn nhiều so với hai nguyên tử của một đôi."
 # By hand: the next atom is 447.95/sqrt(2) = 316.75 pm to the side and 1090.54/2 - 252.6 = 292.67 pm up; the root of the squares is 431.26 pm.
 checks:
   - in: {around: 0, turn: 24, tilt: 12}

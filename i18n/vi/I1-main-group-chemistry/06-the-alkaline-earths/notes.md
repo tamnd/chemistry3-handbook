@@ -36,7 +36,7 @@ Có hai khung hiểu lầm nói rằng chúng tôi không biết nghiên cứu n
 
 ## Các con số từ đâu ra
 
-- *Nhiệt, năng lượng Gibbs và entropy ở 25 °C.* Tất cả từ cùng một bảng, bảng của Cục Tiêu chuẩn Quốc gia Mỹ năm 1982 [@wagman1982]. Tích số tan tính từ bảng ấy có thể lệch hai lần hoặc hơn so với Tập P2 và các bảng khác. Với calcium sulfate và strontium sulfate thì thư viện nào cũng có những chỗ lệch như thế.
+- *Nhiệt, năng lượng Gibbs và entropy ở 25 °C.* Tất cả từ cùng một bảng, bảng của Cục Tiêu chuẩn Quốc gia Hoa Kỳ năm 1982 [@wagman1982]. Tích số tan tính từ bảng ấy có thể lệch hai lần hoặc hơn so với Tập P2 và các bảng khác. Với calcium sulfate và strontium sulfate thì thư viện nào cũng có những chỗ lệch như thế.
 - *Số mol tan.* Tính mà không kể việc các ion che chắn nhau, cũng không kể các cặp ion hay phản ứng của anion với nước. Với barium sulfate thì điều này không quan trọng. Với calcium sulfate, giá trị đo lớn gấp khoảng hai lần giá trị tính, vì trong dung dịch đậm hơn các ion che chắn nhau.
 - *Cái giá của các electron.* Ở 0 K [@kramida2024]. Những chiếc thang tính ở 25 °C, nên số của chúng lệch 6,2 kJ/mol cho mỗi electron.
 - *Các nhiệt độ của lò.* Nhiệt và entropy giữ không đổi ở giá trị của 25 °C. Với đá vôi, cách này cho 1110 K, còn áp suất đo đạt 1 bar ở gần 1170 K. Với các kim loại khác, chúng tôi dự đoán sai số cùng cỡ.

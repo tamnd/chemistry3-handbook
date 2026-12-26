@@ -14,7 +14,7 @@ assert round(VALUES[-1][1], 1) == 115225.0 and round(1e4 * (1 - VALUES[-1][1] / 
 def fall(c):
     page(c, MOST, H)
     f = frame(c, (0, 9), (115215, 115282), (2.0, 0.95, 10.8, 5.85))
-    f.axes("J+1", r"\nu/(J+1)", "", r"\mathrm{MHz}", xticks=tuple(range(1, 9)), yticks=(115220, 115240, 115260, 115280), yticklabels=["115,220", "115,240", "115,260", "115,280"], over=(0.15, 0.25))
+    f.axes("J+1", r"\nu/(J+1)", "", r"\mathrm{MHz}", xticks=tuple(range(1, 9)), yticks=(115220, 115240, 115260, 115280), yticklabels=["115{,}220", "115{,}240", "115{,}260", "115{,}280"], over=(0.15, 0.25))
     c.segment(f(0, VALUES[0][1]), f(9, VALUES[0][1]), color=GREY, width=1.3, dash="dashed")
     text(c, *f(6.4, VALUES[0][1]), "rigid molecule", GREY, "above", gap=3)
     c.path([f(u, v) for u, v in VALUES], color=TOTAL, width=0.6)

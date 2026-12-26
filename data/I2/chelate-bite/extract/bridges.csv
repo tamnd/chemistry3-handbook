@@ -1,0 +1,11 @@
+record,what,atom,metal_1,metal_2,to_metal_1_pm,to_metal_2_pm,angle_deg,metals_apart_pm
+1525674,hexol ion,O1,Co1,Co2,189.4,193.5,97.6,288.1
+1525674,hexol ion,O2,Co1,Co2,191.9,189.5,98.1,288.1
+1525674,hexol ion,O3,Co1,Co3,191.8,195.9,95.7,287.5
+1525674,hexol ion,O4,Co1,Co3,190.3,192.6,97.3,287.5
+1525674,hexol ion,O5,Co1,Co4,189.5,191.3,98.0,287.4
+1525674,hexol ion,O6,Co1,Co4,190.8,190.5,97.8,287.4
+9009874,CoCl2.2H2O,Cl,Co,Co,245.8,248.7,92.4,356.9
+9009874,CoCl2.2H2O,Cl,Co,Co,245.8,248.7,92.4,356.9
+9009874,CoCl2.2H2O,Cl,Co,Co,248.7,245.8,92.4,356.9
+9009874,CoCl2.2H2O,Cl,Co,Co,248.7,245.8,92.4,356.9

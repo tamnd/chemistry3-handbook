@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-04-what-holds-the-ligand from figs/I2/i2-04-what-holds-the-ligand.py, function what_holds_the_ligand; fig:cfs-holds -->
-<metadata id="m3-figure">{"name": "i2-04-what-holds-the-ligand", "source": "figs/I2/i2-04-what-holds-the-ligand.py", "function": "what_holds_the_ligand", "labels": ["fig:cfs-holds"], "sha256": "a55566d0bb24f621a10f15984fd69382a2b629ee6d55572e0a55f814895bfd2f", "kind": "graph", "alt": "Five long bars for the heat that is set free when the metal ion and two chloride ions go into water, in kilojoules per mole: calcium 2337, manganese 2608, iron 2707, nickel 2853, zinc 2805. A small dark part at the end of a bar comes from the gap: 50 for iron, 122 for nickel and none for calcium, manganese and zinc."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-what-holds-the-ligand", "source": "figs/I2/i2-04-what-holds-the-ligand.py", "function": "what_holds_the_ligand", "labels": ["fig:cfs-holds"], "sha256": "9945dde2ef6ae9d99fd5ff7bb2344f1bf11266b065891beaa4fca030370683ee", "kind": "graph", "alt": "Five long bars for the heat that is set free when the metal ion and two chloride ions go into water, in kilojoules per mole: calcium 2337, manganese 2608, iron 2707, nickel 2853, zinc 2805. A small dark part at the end of a bar comes from the gap: 50 for iron, 122 for nickel and none for calcium, manganese and zinc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

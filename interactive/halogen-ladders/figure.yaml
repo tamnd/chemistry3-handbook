@@ -35,7 +35,7 @@ say:
     vi: "Hai bên là cùng một halogen. Hãy chọn chất khác cho một bên."
   start:
     en: "The elements stand at zero. Which halogen will end lower? Take the first step."
-    vi: "Các đơn chất nằm ở mức không. Halogen nào sẽ xuống thấp hơn? Hãy đi bước đầu tiên."
+    vi: "Các nguyên tố nằm ở mức 0. Halogen nào sẽ xuống thấp hơn? Hãy đi bước đầu tiên."
   metal:
     en: "Sodium becomes ions. This costs the same on both sides, so it cannot decide."
     vi: "Natri biến thành ion. Bước này tốn như nhau ở hai bên, nên nó không quyết định được."

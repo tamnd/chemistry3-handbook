@@ -1,0 +1,57 @@
+# F7, chapter 11. A ball that goes round the orbital xy in its plane. The still picture is figs/F7/f7-11-nobody-for-t2g.py.
+# At 0, 90 and 180 degrees the ball stands on an axis, where a ligand of an octahedron stands. There a mirror holds it.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Place of the ball, degrees from the x axis", vi: "Chỗ của quả cầu, độ tính từ trục x"}
+    min: 0
+    max: 180
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 40
+readout:
+  - key: overlap
+    label: {en: "Overlap, percent of the value on a plus lobe", vi: "Độ xen phủ, phần trăm của giá trị trên một thùy dương"}
+    digits: 0
+say:
+  zero:
+    en: "The ball stands on an axis. A mirror holds it and exchanges plus and minus, so the overlap is zero."
+    vi: "Quả cầu nằm trên một trục. Có một gương chứa quả cầu và đổi chỗ cộng với trừ, nên độ xen phủ bằng không."
+  plus:
+    en: "The ball meets more plus than minus. No ligand of an octahedron stands here."
+    vi: "Quả cầu gặp phần dương nhiều hơn phần âm. Không phối tử nào của hình bát diện nằm ở đây."
+  minus:
+    en: "The ball meets more minus than plus. No ligand of an octahedron stands here."
+    vi: "Quả cầu gặp phần âm nhiều hơn phần dương. Không phối tử nào của hình bát diện nằm ở đây."
+checks:
+  - in: {angle: 0, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {angle: 15, turn: 0, tilt: 0}
+    out: {overlap: 50, say: plus}
+  - in: {angle: 30, turn: 0, tilt: 0}
+    out: {overlap: 86.602540378, say: plus}
+  - in: {angle: 45, turn: 0, tilt: 0}
+    out: {overlap: 100, say: plus}
+  - in: {angle: 60, turn: 0, tilt: 0}
+    out: {overlap: 86.602540378, say: plus}
+  - in: {angle: 90, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {angle: 105, turn: 0, tilt: 0}
+    out: {overlap: -50, say: minus}
+  - in: {angle: 135, turn: 0, tilt: 0}
+    out: {overlap: -100, say: minus}
+  - in: {angle: 165, turn: 0, tilt: 0}
+    out: {overlap: -50, say: minus}
+  - in: {angle: 180, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}

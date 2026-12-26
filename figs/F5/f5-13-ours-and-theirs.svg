@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure f5-13-ours-and-theirs from figs/F5/f5-13-rebuild.py, function ours; fig:onc-ours -->
-<metadata id="m3-figure">{"name": "f5-13-ours-and-theirs", "source": "figs/F5/f5-13-rebuild.py", "function": "ours", "labels": ["fig:onc-ours"], "sha256": "adbd6dde980e1826b2fe9e64495fef0168b16d853ea40ed8639708328f2aeb33", "kind": "graph", "alt": "Three groups of bars for K_M: paper 49 plus or minus 2.7 and ours 48.7 plus or minus 3.6; paper 29 plus or minus 4 and ours 29.1 plus or minus 2.0; paper 31 plus or minus 3 and ours 30.2 plus or minus 2.3. Three groups for V: 37 and 37.7, 33 and 32.3, 33.2 and 33.0. The bars of each pair cover each other."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-ours-and-theirs", "source": "figs/F5/f5-13-rebuild.py", "function": "ours", "labels": ["fig:onc-ours"], "sha256": "559bd36269d23db68c45d2e55e15a1919724685bd78c116099aaebb02764b553", "kind": "graph", "alt": "Three groups of bars for K_M: paper 49 plus or minus 2.7 and ours 48.7 plus or minus 3.6; paper 29 plus or minus 4 and ours 29.1 plus or minus 2.0; paper 31 plus or minus 3 and ours 30.2 plus or minus 2.3. Three groups for V: 37 and 37.7, 33 and 32.3, 33.2 and 33.0. The bars of each pair cover each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -72,7 +72,7 @@ chbFigure("cover-the-years", (function () {
       out.push(tick(LEFT, TOP - 4, LEFT, LOW), tick(LEFT, LOW, RIGHT, LOW));
       for (k = -10; k <= 15; k += 5) out.push(tick(LEFT - 4, Y(k / 100), LEFT, Y(k / 100)), word(LEFT - 7, Y(k / 100) + 4, k < 0 ? "\u2212" + t.num(-k / 100, 2) : t.num(k / 100, 2), "end"));
       for (k = 1976; k <= 1988; k += 2) out.push(tick(X(k), LOW, X(k), LOW + 4), word(X(k), LOW + 18, String(k)));
-      out.push(word(LEFT + 6, 14, vi ? "hiệu của hai quả cân, mg" : "difference of two weights, mg", "start"), word(RIGHT, LOW + 38, vi ? "năm" : "year", "end"));
+      out.push(word(LEFT + 6, 14, vi ? "hiệu của hai quả kilôgam, mg" : "difference of two weights, mg", "start"), word(RIGHT, LOW + 38, vi ? "năm" : "year", "end"));
       out.push(path([[1975.6, 3 * s], [1988.8, 3 * s]], LIMIT, 1.4), path([[1975.6, -3 * s], [1988.8, -3 * s]], LIMIT, 1.4), path([[1975.6, 0], [1988.8, 0]], "#6B7280", 1.2));
       out.push('<line class="axis" stroke-dasharray="3 3" x1="' + X(1985).toFixed(1) + '" y1="' + TOP + '" x2="' + X(1985).toFixed(1) + '" y2="' + LOW + '"/>');
       for (k = 0; k < ROWS.length; k += 2) {

@@ -1,0 +1,13 @@
+key: werner1914
+type: article
+authors: [A. Werner]
+title: "Zur Kenntnis des asymmetrischen Kobaltatoms. XII. Über optische Aktivität bei kohlenstofffreien Verbindungen"
+journal: Berichte der deutschen chemischen Gesellschaft
+volume: 47
+year: 1914
+pages: "3087-3094"
+doi: 10.1002/cber.191404703108
+open: false
+note: "Only the title and the pages were read, at Crossref."
+uses:
+  I2/03: "The year and the subject of the paper on hands without carbon."

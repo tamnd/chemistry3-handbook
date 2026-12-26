@@ -1,0 +1,77 @@
+# F7, chapter 8. Methane with five angles that you set and a sixth one that has no choice. The still picture is figs/F7/f7-08-six-angles-five-bends.py.
+# The checks: the sixth angle as a root of the determinant of the cosines. The JavaScript builds the four arrows instead.
+uses: space
+inputs:
+  - key: a
+    label: {en: "Open the angle 1-2 by, degrees", vi: "Mở góc 1-2 thêm, độ"}
+    min: -5
+    max: 5
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Open the angle 1-3 by, degrees", vi: "Mở góc 1-3 thêm, độ"}
+    min: -5
+    max: 5
+    step: 1
+    start: -1
+  - key: c
+    label: {en: "Open the angle 1-4 by, degrees", vi: "Mở góc 1-4 thêm, độ"}
+    min: -5
+    max: 5
+    step: 1
+    start: 0
+  - key: d
+    label: {en: "Open the angle 2-3 by, degrees", vi: "Mở góc 2-3 thêm, độ"}
+    min: -5
+    max: 5
+    step: 1
+    start: 0
+  - key: e
+    label: {en: "Open the angle 2-4 by, degrees", vi: "Mở góc 2-4 thêm, độ"}
+    min: -5
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: six
+    label: {en: "The sixth angle, 3-4, degrees", vi: "Góc thứ sáu, 3-4, độ"}
+    digits: 2
+  - key: sum
+    label: {en: "Sum of all six changes, degrees", vi: "Tổng của cả sáu thay đổi, độ"}
+    digits: 2
+say:
+  rest:
+    en: "The tetrahedron: all six angles are 109.47 degrees."
+    vi: "Hình tứ diện: cả sáu góc đều là 109,47 độ."
+  all:
+    en: "You have opened five angles. The sixth one has closed by about as much as the five together. All six cannot open."
+    vi: "Bạn đã mở năm góc. Góc thứ sáu đã khép lại chừng bằng cả năm góc cộng lại. Không thể mở cả sáu."
+  less:
+    en: "You have closed five angles, and the sixth one had to open."
+    vi: "Bạn đã khép năm góc, và góc thứ sáu buộc phải mở ra."
+  mixed:
+    en: "You choose five angles. The sixth one is what is left: for small steps the sum of the six changes is nearly zero."
+    vi: "Bạn chọn năm góc. Góc thứ sáu là phần còn lại: với những bước nhỏ, tổng sáu thay đổi gần bằng không."
+checks:
+  - in: {a: 0, b: 0, c: 0, d: 0, e: 0}
+    out: {six: 109.471220634491, sum: 0, say: rest}
+  - in: {a: 2, b: 0, c: 0, d: 0, e: 0}
+    out: {six: 107.394315093, sum: -0.076905541952, say: mixed}
+  - in: {a: 1, b: 1, c: 1, d: 1, e: 1}
+    out: {six: 104.335040528, sum: -0.136180106831, say: all}
+  - in: {a: 3, b: 3, c: 3, d: 3, e: 3}
+    out: {six: 93.100499927, sum: -1.370720707458, say: all}
+  - in: {a: -3, b: -3, c: -3, d: -3, e: -3}
+    out: {six: 123.447905068, sum: -1.023315566102, say: less}
+  - in: {a: 4, b: -2, c: -2, d: -2, e: -2}
+    out: {six: 113.628332849, sum: 0.157112214435, say: mixed}
+  - in: {a: 5, b: 0, c: 0, d: 0, e: -5}
+    out: {six: 109.30557619, sum: -0.165644444329, say: mixed}
+  - in: {a: 0, b: 5, c: -5, d: 0, e: 0}
+    out: {six: 109.315116096, sum: -0.156104538789, say: mixed}
+  - in: {a: 1, b: 2, c: 3, d: -1, e: -2}
+    out: {six: 106.269340518, sum: -0.20188011608, say: mixed}
+  - in: {a: -4, b: 2, c: 2, d: 2, e: 2}
+    out: {six: 105.611221011, sum: 0.140000376452, say: mixed}
+  - in: {a: 5, b: 5, c: 5, d: 5, e: 5}
+    out: {six: 80.110671466, sum: -4.360549168021, say: all}

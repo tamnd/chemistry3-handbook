@@ -1,0 +1,6 @@
+"holds the helix": "giữ chuỗi xoắn"
+"pulls it apart": "kéo nó rời ra"
+"stacking": "xếp chồng"
+"pairing": "ghép đôi"
+"kJ/mol": "kJ/mol"
+"Ten rows, one for each kind of step, with a dark bar for stacking and a light orange one for pairing, in kilojoules per mole. All bars of stacking go to the left, from minus 0.8 for T A to minus 9.1 for G C. The bars of pairing are short: 0.3 to the right for the steps with only A and T, 1.0 to the left for the mixed ones, and 2.2 to the left for the steps with only G and C.": "Mười hàng, mỗi hàng cho một loại bậc, có một thanh đậm cho xếp chồng và một thanh màu cam nhạt cho ghép đôi, tính bằng kilôjun trên mol. Mọi thanh của xếp chồng đều đi sang trái, từ âm 0,8 với T A đến âm 9,1 với G C. Các thanh của ghép đôi thì ngắn: 0,3 sang phải với những bậc chỉ có A và T, 1,0 sang trái với những bậc có cả hai loại cặp, và 2,2 sang trái với những bậc chỉ có G và C."

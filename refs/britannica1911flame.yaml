@@ -1,0 +1,11 @@
+key: britannica1911flame
+type: web
+title: "Flame, in: Encyclopaedia Britannica, 11th edition, volume 10"
+publisher: Wikisource
+year: 1911
+url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Flame
+accessed: 2026-12-24
+open: true
+note: "Pages 472 to 474. Measured flame temperatures: coal gas in a Bunsen burner 1770 °C (Waggener, 1896), 1830 (Berkenbusch, 1899), 1780 (White and Traver, 1902), 1871 (Fery, 1905); coal gas with oxygen 2200 °C (Fery). The thermocouple of Le Chatelier, and why the temperature could not yet be computed well."
+uses:
+  T1/09: "How flames were measured around 1900."

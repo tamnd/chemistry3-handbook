@@ -1,0 +1,11 @@
+key: cod2016055
+type: web
+title: "Crystallography Open Database, entry 2016055: tris(acetylacetonato)cobalt(III)"
+publisher: Crystallography Open Database
+year: 2007
+url: https://www.crystallography.net/cod/2016055.html
+accessed: 2026-12-24
+open: true
+note: "P 21/c, 110 K. It takes the places of the atoms from L. S. von Chrzanowski, M. Lutz and A. L. Spek, Acta Crystallographica C 63, 2007, pages m283 to m288, doi:10.1107/S0108270107022950."
+uses:
+  I2/02: "The six-membered rings of acetylacetonate on cobalt: distances, angles and the places of the atoms."

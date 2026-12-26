@@ -1,3 +1,0 @@
-- Added: P1 Chapter 9, Give, Share, or Pool, in Vietnamese, with its 54 figures.
-- Changed: P1 Chapter 9, the displayed equations write their decimals with `\qty`, so that each language gets its own decimal sign. The values are the same.
-- Changed: P1 Chapter 8 in Vietnamese, the marks of the second reading: five sentences and two labels of the figure of the eleven electrons.

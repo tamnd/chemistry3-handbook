@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-07-read-too-seldom from figs/F5/f5-07-length.py, function seldom; fig:fou-read-too-seldom -->
-<metadata id="m3-figure">{"name": "f5-07-read-too-seldom", "source": "figs/F5/f5-07-length.py", "function": "seldom", "labels": ["fig:fou-read-too-seldom"], "sha256": "1edf9ac1fc10241482d09e28613af37fb79e6ccf965458fff712945bb43d713f", "kind": "graph", "alt": "A pale wave of 9 turns in one second. Eleven dots, one every tenth of a second, lie on it. A blue line through them makes one single turn."}</metadata>
+<metadata id="m3-figure">{"name": "f5-07-read-too-seldom", "source": "figs/F5/f5-07-length.py", "function": "seldom", "labels": ["fig:fou-read-too-seldom"], "sha256": "c1e6a1956006e57fdede67258f11a270fcfb9f09d4b3ed5fd6cc8cc8635c0154", "kind": "graph", "alt": "A pale wave of 9 turns in one second. Eleven dots, one every tenth of a second, lie on it. A blue line through them makes one single turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,51 @@
+# O2, chapter 11. The two forms of azobenzene in space, trans on the left and cis on the right. The reader turns both together. Only this molecule.
+# Lengths and angles are those of the still picture, figs/O2/o2-11-azo-turn.py: N=N 1.25, C-N 1.42, C-C 1.39, C-H 1.08 angstroms; the angle C-N=N
+# is 114 degrees (trans, flat) and 122 degrees (cis, the bridge twisted by 10 and each ring by 55 degrees).
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: -20
+readout:
+  - key: open
+    label: {en: "How much of the face of the trans form you see", vi: "Bạn nhìn thấy bao nhiêu phần mặt phẳng của dạng trans"}
+    unit: "%"
+    digits: 0
+  - key: long
+    label: {en: "How much of its length you see", vi: "Bạn nhìn thấy bao nhiêu phần chiều dài của dạng này"}
+    unit: "%"
+    digits: 0
+say:
+  face:
+    en: "You look at the face of the trans form. Its two rings are far apart. In the cis form they stand near each other, and each is turned."
+    vi: "Bạn đang nhìn thẳng vào mặt phẳng của dạng trans. Hai vòng của nó ở xa nhau. Ở dạng cis, hai vòng ở gần nhau, và mỗi vòng đều bị xoay đi."
+  edge:
+    en: "You look along the plane of the trans form, and all its atoms lie in one line: it is flat. The cis form is not flat."
+    vi: "Bạn đang nhìn dọc theo mặt phẳng của dạng trans, và mọi nguyên tử của nó nằm trên một đường: nó phẳng. Dạng cis thì không phẳng."
+  end:
+    en: "You look along the trans form from one end, so it seems short. One ring hides the other."
+    vi: "Bạn đang nhìn dạng trans từ một đầu, nên nó có vẻ ngắn. Vòng này che vòng kia."
+  between:
+    en: "Turn on until the trans form is a thin line. Then look at the cis form: it is never a thin line."
+    vi: "Hãy xoay tiếp cho đến khi dạng trans chỉ còn là một đường mảnh. Rồi nhìn dạng cis: nó không bao giờ thành một đường mảnh."
+# By hand: the face shows the part |cos turn cos tilt| of its area. The length lies from left to right and shows the part sqrt(1 - (sin turn cos tilt)^2).
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {open: 100, long: 100, say: face}
+  - in: {turn: 60, tilt: 0}
+    out: {open: 50, long: 50, say: between}
+  - in: {turn: 0, tilt: 90}
+    out: {open: 6.123233995736766e-15, long: 100, say: edge}
+  - in: {turn: 90, tilt: 30}
+    out: {open: 5.302876193624535e-15, long: 50, say: edge}
+  - in: {turn: 90, tilt: 0}
+    out: {open: 6.123233995736766e-15, long: 0, say: end}

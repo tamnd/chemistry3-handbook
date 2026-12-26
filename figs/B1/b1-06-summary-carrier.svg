@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure b1-06-summary-carrier from figs/B1/b1-06-summary-carrier.py, function f; fig:hbn-summary -->
-<metadata id="m3-figure">{"name": "b1-06-summary-carrier", "source": "figs/B1/b1-06-summary-carrier.py", "function": "f", "labels": ["fig:hbn-summary"], "sha256": "c263d2979401159c1e1c7851497ab95d08a09c62f2c489fad0016d94b6335ee6", "kind": "story", "alt": "Four panels in a row. One: a ring from the side with iron, a histidine below and oxygen above. Two: a binding curve like a lying S. Three: a molecule of four empty square seats and one of four taken round seats, with a double arrow. Four: the S curve and a second one to its right, with an arrow and the words acid, carbon dioxide, BPG, warmth."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-summary-carrier", "source": "figs/B1/b1-06-summary-carrier.py", "function": "f", "labels": ["fig:hbn-summary"], "sha256": "3cce51167e8e4bbb58b466e3a17606836d0b58f2cb92f879841aad36ca0e45a8", "kind": "story", "alt": "Four panels in a row. One: a ring from the side with iron, a histidine below and oxygen above. Two: a binding curve like a lying S. Three: a molecule of four empty square seats and one of four taken round seats, with a double arrow. Four: the S curve and a second one to its right, with an arrow and the words acid, carbon dioxide, BPG, warmth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

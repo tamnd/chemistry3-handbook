@@ -25,8 +25,8 @@ chbFigure("trust-in-the-list", (function () {
         out.push(line("grid", X0, Y(k), X1, Y(k)) + text("num", X0 - 6, Y(k) + 3.5, k, "end") + text("num", X(k), FOOT + 15, k));
       });
       out.push(line("axis", X0, FOOT, X1, FOOT) + line("axis", X0, FOOT, X0, TOP - 4));
-      out.push(line("dash", X0, Y(95), X1, Y(95)));
-      out.push(line("dash", X(v.trust), FOOT, X(v.trust), TOP));
+      out.push(line("ref", X0, Y(95), X1, Y(95)));
+      out.push(line("ref", X(v.trust), FOOT, X(v.trust), TOP));
       SAYS.forEach(function (s, k) {
         out.push('<line stroke-width="2.4" ' + ink("stroke", s[1]) + ' x1="' + X0 + '" y1="' + FOOT + '" x2="' + X1 + '" y2="' + t.f2(Y(s[0])) + '"/>');
         out.push(text("lab", X1 + 7, Y(s[0]) + (k === 0 ? 1 : 8), s[0] + " %", "start"));

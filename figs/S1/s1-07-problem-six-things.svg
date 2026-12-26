@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-07-problem-six-things from figs/S1/s1-07-problem-six-things.py, function problem_six_things; fig:stk-problem-six-things -->
-<metadata id="m3-figure">{"name": "s1-07-problem-six-things", "source": "figs/S1/s1-07-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:stk-problem-six-things"], "sha256": "ca1c681256cc8f0734e04dfa63bddc0230e46ec9a3ee7d445f7897d8a60704b2", "kind": "drawing", "alt": "Six cards in two rows, each with the word of the material: a book of paper, a pan of iron, a chair of wood, a can of steel, a bucket of plastic, and a stone."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-problem-six-things", "source": "figs/S1/s1-07-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:stk-problem-six-things"], "sha256": "8b9204ef9aa52fe90dbb5d27789204ba8634c7139b90050caa85d3b055de1f5b", "kind": "drawing", "alt": "Six cards in two rows, each with the word of the material: a book of paper, a pan of iron, a chair of wood, a can of steel, a bucket of plastic, and a stone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

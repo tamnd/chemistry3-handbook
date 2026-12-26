@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-04-cube-with-half-its-corners from figs/I2/i2-04-cube-with-half-its-corners.py, function cube_with_half_its_corners; fig:cfs-cube -->
-<metadata id="m3-figure">{"name": "i2-04-cube-with-half-its-corners", "source": "figs/I2/i2-04-cube-with-half-its-corners.py", "function": "cube_with_half_its_corners", "labels": ["fig:cfs-cube"], "sha256": "d900451f0af4c8c011eba61e5136f4fe63833be5ebcfa0d129282a6e73bfbcc2", "kind": "structure", "alt": "Left a cube with a metal in the middle and a negative charge on each of its eight corners. Right the same cube with charges on only four corners, no two of them on one edge, and four thin lines from the metal to them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-cube-with-half-its-corners", "source": "figs/I2/i2-04-cube-with-half-its-corners.py", "function": "cube_with_half_its_corners", "labels": ["fig:cfs-cube"], "sha256": "5226836350d9405c6b760cb78d0b554bad5fd561c35d22c81bc1e5fe2f424f58", "kind": "structure", "alt": "Left a cube with a metal in the middle and a negative charge on each of its eight corners. Right the same cube with charges on only four corners, no two of them on one edge, and four thin lines from the metal to them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

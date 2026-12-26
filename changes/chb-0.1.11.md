@@ -1,2 +1,0 @@
-- Changed: The checks use chb 0.1.11. English pages and books write large numbers from 10,000 on with a comma, as 14,400, and four digits with no sign; Vietnamese writes 14 400. The warning W009 finds another form.
-- Changed: A fault of a moving figure in Chrome stops the build of the website.

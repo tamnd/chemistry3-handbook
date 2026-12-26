@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.73pt" height="184.69pt" viewBox="0 0 338.73 184.69">
 <!-- figure i1-08-periodic-carbon-to-lead from figs/I1/i1-08-problems.py, function periodic; fig:sil-periodic -->
-<metadata id="m3-figure">{"name": "i1-08-periodic-carbon-to-lead", "source": "figs/I1/i1-08-problems.py", "function": "periodic", "labels": ["fig:sil-periodic"], "sha256": "3eff0aaacbf447fe47cf5dcc2e9b5c47a3246bee2eab8f411cb924ab3a8dc65a", "kind": "periodic-table", "alt": "The table of the elements with group 14 in colour: carbon dark, a solid without shine or clear like glass; silicon and germanium in yellow, half conductors; tin and lead in blue, metals."}</metadata>
+<metadata id="m3-figure">{"name": "i1-08-periodic-carbon-to-lead", "source": "figs/I1/i1-08-problems.py", "function": "periodic", "labels": ["fig:sil-periodic"], "sha256": "18c0a38abde069adae2094d27b9cce38fbe20b9c881deba535ea138fb18bcd7b", "kind": "periodic-table", "alt": "The table of the elements with group 14 in colour: carbon dark, a solid without shine or clear like glass; silicon and germanium in yellow, half conductors; tin and lead in blue, metals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

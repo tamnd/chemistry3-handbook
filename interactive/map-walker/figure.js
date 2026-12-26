@@ -26,7 +26,7 @@ chbFigure("map-walker", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], q = B[v.b - 1], o = [88, 78];
       q.l.forEach(function (l) {
         var e = l[2] === q.br[0] && l[3] === q.br[1] ? 0.72 : 1;
-        out.push('<line class="ink" x1="' + t.f2(o[0] + S * l[0]) + '" y1="' + t.f2(o[1] - S * l[1]) + '" x2="' + t.f2(o[0] + S * (l[0] + e * (l[2] - l[0]))) + '" y2="' + t.f2(o[1] - S * (l[1] + e * (l[3] - l[1]))) + '" stroke="currentColor" stroke-width="1.8"/>');
+        out.push('<line x1="' + t.f2(o[0] + S * l[0]) + '" y1="' + t.f2(o[1] - S * l[1]) + '" x2="' + t.f2(o[0] + S * (l[0] + e * (l[2] - l[0]))) + '" y2="' + t.f2(o[1] - S * (l[1] + e * (l[3] - l[1]))) + '" stroke="currentColor" stroke-width="1.8"/>');
       });
       out.push('<text x="' + t.f2(o[0] + S * q.br[0]) + '" y="' + t.f2(o[1] - S * q.br[1] + 5) + '" text-anchor="middle" font-size="15" fill="' + OUT + '">Br</text>');
       out.push(text(o[0], 142, NAMES[v.b - 1], "middle", "num"));

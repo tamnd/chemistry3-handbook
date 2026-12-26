@@ -1,7 +1,7 @@
 ---
 title: Đường hơi
 source: content/P3-chemical-thermodynamics/09-ice-water-steam/03-the-vapour-line.md
-source_hash: 65154a53
+source_hash: 7ecfe19b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -49,6 +49,10 @@ $$ \boxed{\ln\frac{p_2}{p_1} = -\frac{\Delta_\mathrm{vap}H}{R}\left(\frac{1}{T_2
 *Nhưng khoan.* Ta đã giả định ba điều, và không điều nào đúng một cách chính xác. Chất lỏng có thể tích, hơi nước không phải khí lí tưởng, và càng nóng thì nhiệt ấy càng nhỏ. @sec:ice-not-straight xem các giả định này gây sai bao nhiêu.
 
 *Ba phép thử.* Đơn vị: J/mol chia cho J/(mol K) và cho K là một con số không có đơn vị. Chiều: nếu $T_2 > T_1$ thì dấu ngoặc âm và $\ln(p_2/p_1)$ dương, vậy áp suất tăng theo nhiệt độ. Một con số: từ 100 đến 120 °C, công thức cho áp suất tăng 1,95 lần, còn trong bảng là 1,96.
+:::
+
+::: lean der:ice-clausius-clapeyron
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra bước 4: từ độ dốc của đường đến @eq:ice-cc, cho hai nhiệt độ bất kì lớn hơn không. Ba giả định đã nằm sẵn trong độ dốc ấy. Đó là chất lỏng không có thể tích, khí lí tưởng và nhiệt không đổi. Mỗi giả định gây sai bao nhiêu, không chứng minh nào nói được.
 :::
 
 Vẽ $\ln p$ theo $1/T$, bạn được một đường thẳng, và độ dốc của nó là $-\Delta_\mathrm{vap}H/R$. Ở F1, bạn đã dùng đường này mà chưa biết vì sao (@eq:lgs-vapour). Bây giờ bạn biết nó từ đâu ra. @fig:ice-one-over-t có ba chất lỏng. Đường dốc là của chất lỏng có các phân tử giữ nhau chặt.
@@ -113,7 +117,7 @@ Bạn giữ được chừng ấy bằng một tay. Bài thực hành ở @sec:i
 
 Trong một căn phòng, hơi nước không chỉ chịu áp suất của chính nó. Ở đó còn có không khí, và không khí ép thêm 1 bar lên nước. Điều đó có làm $p^*$ thay đổi không? Chỉ một chút xíu: @exr:ice-hundred-bar cho thấy 100 bar khí làm nó tăng 8 phần trăm, vậy 1 bar làm nó tăng chưa đến một phần mười của một phần trăm. Vì thế phần áp suất do nước gây ra, $p_\mathrm{w}$, có thể đem so với vẫn đường cũ.
 
-*Độ ẩm tương đối* là $p_\mathrm{w}/p^*$. Nếu nó nhỏ hơn 1 thì nước bay hơi và quần áo khô, ở 20 °C cũng như ở 100. Nếu nó bằng 1 thì có cân bằng. Khi không khí lạnh đi, $p_\mathrm{w}$ giữ nguyên còn $p^*$ giảm. Nhiệt độ mà hai áp suất ấy gặp nhau là *điểm sương* (@fig:ice-dew). Dưới nhiệt độ đó, nước tách ra, thành sương, thành sương mù, hay đọng trên một cái chai lạnh.
+*Độ ẩm tương đối* là $p_\mathrm{w}/p^*$ (@def:vap-relative-humidity). Nếu nó nhỏ hơn 1 thì nước bay hơi và quần áo khô, ở 20 °C cũng như ở 100. Nếu nó bằng 1 thì có cân bằng. Khi không khí lạnh đi, $p_\mathrm{w}$ giữ nguyên còn $p^*$ giảm. Nhiệt độ mà hai áp suất ấy gặp nhau là *điểm sương* (@fig:ice-dew; Tập T1 làm việc với nó ở @def:vap-dew-point). Dưới nhiệt độ đó, nước tách ra, thành sương, thành sương mù, hay đọng trên một cái chai lạnh.
 
 ::: figure fig:ice-dew {fig=p3-09-drying-air width=1}
 Điểm sương là một cuộc đi bộ sang trái. Không khí ở 25 °C với độ ẩm 60 phần trăm có 0,0190 bar nước. Nó giữ giá trị ấy trong khi lạnh đi, cho đến khi gặp đường hơi ở 16,7 °C.

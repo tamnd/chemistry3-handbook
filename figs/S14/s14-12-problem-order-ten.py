@@ -17,6 +17,8 @@ def ten(c):
         x, y = 1.42 + 2.655 * (k % 5), 2.72 - 1.76 * (k // 5)
         c.rounded_rect(x - 1.24, y - 0.78, x + 1.24, y + 0.78, 0.08, color="#4B5563", width=0.9, fill=PAPER)
         words = rows[formula]["substance"].split()
+        if words == ["sodium"]:
+            words = ["sodium{}"]          # a label of its own: some languages have two names, one for the metal and one for its salts
         c.text((x, y + 0.4 if len(words) > 1 else y + 0.25), "$" + tex(formula) + "$", pos="center")
         for i, word in enumerate(words):
             c.text((x, (y - 0.08 if len(words) > 1 else y - 0.28) - 0.4 * i), r"\strut " + word, pos="center", size="footnotesize")

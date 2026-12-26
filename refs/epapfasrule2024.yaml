@@ -1,0 +1,11 @@
+key: epapfasrule2024
+type: web
+title: "EPA's Final PFAS National Primary Drinking Water Regulation: Monitoring and Reporting"
+publisher: "U.S. Environmental Protection Agency"
+year: 2024
+url: https://www.epa.gov/system/files/documents/2024-04/pfas-npdwr_fact-sheet_monitoring_4.8.24_0.pdf
+accessed: 2026-12-24
+open: true
+note: "Values below the practical quantitation level count as zero for the yearly mean, with an example."
+uses:
+  E2/13: "A rule of law for values below a limit."

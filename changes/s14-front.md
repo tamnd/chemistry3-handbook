@@ -1,1 +1,0 @@
-- Added: S14, the front matter and the back matter: the preface, the ways through the book, the kit with the safety rules for all home labs, a test with ten questions, pages for teachers and parents, the milestone with ten cards in a row, its solution, seven tables, a list of words with their Vietnamese forms, and the credits of the photographs and the data. Seven figures.

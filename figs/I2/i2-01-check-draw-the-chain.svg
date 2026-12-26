@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="68.47pt" viewBox="0 0 378.1 68.47">
 <!-- figure i2-01-check-draw-the-chain from figs/I2/i2-01-check-draw-the-chain.py, function check_draw_the_chain; fig:wer-check-chain -->
-<metadata id="m3-figure">{"name": "i2-01-check-draw-the-chain", "source": "figs/I2/i2-01-check-draw-the-chain.py", "function": "check_draw_the_chain", "labels": ["fig:wer-check-chain"], "sha256": "2011f47539e6eeab4dd9ef7e78d3799c10e162588cc622af510c3d14277f348d", "kind": "structure", "alt": "Loose parts, not joined: one platinum with two short open lines for its two hands, four ammonia and two chlorine."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-check-draw-the-chain", "source": "figs/I2/i2-01-check-draw-the-chain.py", "function": "check_draw_the_chain", "labels": ["fig:wer-check-chain"], "sha256": "5fb2713b6b37cf2988391bba63f86ba0120dab38bf5e88c2e31a522b5ba1404a", "kind": "structure", "alt": "Loose parts, not joined: one platinum with two short open lines for its two hands, four ammonia and two chlorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

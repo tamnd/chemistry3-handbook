@@ -13,7 +13,7 @@ readout:
     label: {en: "Top at, in σ", vi: "Đỉnh tại, theo σ"}
     digits: 2
   - key: height
-    label: {en: "Height", vi: "Chiều cao"}
+    label: {en: "Height", vi: "Độ cao"}
     digits: 1
   - key: asym
     label: {en: "Asymmetry", vi: "Độ bất đối xứng"}
@@ -27,13 +27,13 @@ say:
     vi: "Không có đuôi. Hai nửa giống nhau và độ bất đối xứng là 1."
   little:
     en: "By eye this is still a bell, and the top has moved already."
-    vi: "Nhìn bằng mắt thì vẫn là hình chuông, nhưng đỉnh đã dời chỗ."
+    vi: "Nhìn bằng mắt thì vẫn là một cái chuông, nhưng đỉnh đã dời chỗ."
   some:
     en: "The top is lower and later. It lies on the back of the old bell. The area has not changed."
-    vi: "Đỉnh thấp hơn và đến muộn hơn. Nó nằm trên sườn sau của hình chuông cũ. Diện tích không đổi."
+    vi: "Đỉnh thấp hơn và đến muộn hơn. Đỉnh nằm trên sườn sau của cái chuông cũ. Diện tích không đổi."
   long:
     en: "The back half is about twice as long as the front half, or longer. Limits that fit a bell now cut the tail off."
-    vi: "Nửa sau dài khoảng gấp đôi nửa trước hoặc hơn. Giới hạn vừa cho hình chuông nay cắt mất đuôi."
+    vi: "Nửa sau dài khoảng gấp đôi nửa trước hoặc hơn. Giới hạn vừa cho cái chuông nay cắt mất đuôi."
 # From math.erfc and halving in Python. For tau = 0 by hand: the height is 100 over the root of 2 pi, 39.894.
 checks:
   - in: {tau: 0}

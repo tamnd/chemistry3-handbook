@@ -3,47 +3,47 @@
 # The still picture is figs/F6/f6-09-table-that-turns.py.
 inputs:
   - key: per
-    label: {en: "Units of weight in one turn", vi: "Số đơn vị khối lượng trong một vòng"}
+    label: {en: "Units of weight in one turn", vi: "Số đơn vị trọng lượng trong một vòng"}
     min: 12
     max: 20
     step: 0.5
     start: 16
   - key: turn
-    label: {en: "Turn the cylinder, in degrees", vi: "Xoay hình trụ, theo độ"}
+    label: {en: "Turn the cylinder, in degrees", vi: "Xoay hình trụ, độ"}
     min: -180
     max: 180
     step: 10
     start: 0
 readout:
   - key: na
-    label: {en: "Sodium is beside lithium by", vi: "Natri lệch khỏi lithi"}
+    label: {en: "Sodium is beside lithium by", vi: "Natri lệch khỏi lithium"}
     unit: "°"
     digits: 0
   - key: k
-    label: {en: "Potassium is beside lithium by", vi: "Kali lệch khỏi lithi"}
+    label: {en: "Potassium is beside lithium by", vi: "Kali lệch khỏi lithium"}
     unit: "°"
     digits: 0
   - key: rb
-    label: {en: "Rubidium is beside lithium by", vi: "Rubidi lệch khỏi lithi"}
+    label: {en: "Rubidium is beside lithium by", vi: "Rubidium lệch khỏi lithium"}
     unit: "°"
     digits: 0
   - key: mn
-    label: {en: "Manganese is beside lithium by", vi: "Mangan lệch khỏi lithi"}
+    label: {en: "Manganese is beside lithium by", vi: "Manganese lệch khỏi lithium"}
     unit: "°"
     digits: 0
 say:
   sixteen:
     en: "One turn is 16 units, as on the screw of 1862. Lithium, sodium and potassium stand over each other. So does manganese, which is no friend of theirs, and rubidium is far away."
-    vi: "Một vòng là 16 đơn vị, như trên đường xoắn năm 1862. Lithi, natri và kali đứng thẳng hàng trên nhau. Mangan cũng vậy, dù không cùng họ, còn rubidi thì ở xa."
+    vi: "Một vòng là 16 đơn vị, như trên cái đinh vít năm 1862. Lithium, natri và kali đứng chồng lên nhau. Manganese cũng vậy, dù không phải là bạn của chúng, còn rubidium thì ở xa."
   nearly:
     en: "With 15.5 units rubidium comes near, and the others move away a little. Manganese is still in the way. No length of the turn is good for all."
-    vi: "Với 15,5 đơn vị, rubidi lại gần, còn các nguyên tố kia lệch đi một chút. Mangan vẫn chen vào. Không có độ dài vòng nào hợp với tất cả."
+    vi: "Với 15,5 đơn vị, rubidium lại gần, còn các nguyên tố kia lệch đi một chút. Manganese vẫn chen vào. Không có độ dài vòng nào hợp với tất cả."
   near:
     en: "The friends of lithium stand near each other, but not in one line. Try 16."
-    vi: "Các nguyên tố cùng họ với lithi đứng gần nhau nhưng không thẳng hàng. Hãy thử 16."
+    vi: "Các bạn của lithium đứng gần nhau, nhưng không trên một đường thẳng. Hãy thử 16."
   apart:
     en: "The families are gone. With this turn the friends of lithium are spread around the cylinder."
-    vi: "Các họ đã biến mất. Với vòng này, các nguyên tố cùng họ với lithi nằm rải quanh hình trụ."
+    vi: "Các gia đình đã biến mất. Với vòng này, các bạn của lithium nằm rải quanh hình trụ."
 # From a program in Python with fractions: 360 times the rest of the difference of weights after full turns, divided by the turn.
 checks:
   - in: {per: 16, turn: 0}

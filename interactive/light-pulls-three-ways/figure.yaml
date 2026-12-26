@@ -1,0 +1,76 @@
+# F7, chapter 9. A molecule of water that turns in the field of light, and the parts of the field along its own axes. The still picture is figs/F7/f7-09-light-pulls-three-ways.py.
+# The checks: the upright field taken through the inverse of two turn matrices, computed in Python.
+uses: space
+inputs:
+  - key: lean
+    label: {en: "Lean the molecule away from the field, degrees", vi: "Nghiêng phân tử khỏi trường, độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 90
+  - key: about
+    label: {en: "Turn it about its own axis z, degrees", vi: "Quay nó quanh trục z của nó, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 90
+  - key: field
+    label: {en: "Field of the light, percent", vi: "Trường của ánh sáng, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 100
+readout:
+  - key: px
+    label: {en: "Part of the field along x, percent", vi: "Phần của trường dọc x, phần trăm"}
+    digits: 0
+  - key: py
+    label: {en: "Part along y, percent", vi: "Phần dọc y, phần trăm"}
+    digits: 0
+  - key: pz
+    label: {en: "Part along z, percent", vi: "Phần dọc z, phần trăm"}
+    digits: 0
+  - key: can
+    label: {en: "Vibrations with a fitting row", vi: "Số dao động có hàng phù hợp"}
+    digits: 0
+say:
+  none:
+    en: "The field goes through zero. At this moment nothing pulls. The next moment it points the other way."
+    vi: "Trường đi qua số không. Lúc này không có gì kéo. Ngay sau đó nó chỉ hướng ngược lại."
+  x:
+    en: "The field lies along x only, across the plane of the molecule. Its row is B1, and water has no vibration of this row."
+    vi: "Trường chỉ nằm dọc x, vuông góc với mặt phẳng phân tử. Hàng của nó là B1, và nước không có dao động nào thuộc hàng này."
+  y:
+    en: "The field lies along y only. Its row is B2, and one vibration of water has this row: one bond longer, the other one shorter."
+    vi: "Trường chỉ nằm dọc y. Hàng của nó là B2, và một dao động của nước thuộc hàng này: một liên kết dài ra, liên kết kia ngắn lại."
+  z:
+    en: "The field lies along z only. Its row is A1, and two vibrations of water have this row: the bend and the stretch of both bonds together."
+    vi: "Trường chỉ nằm dọc z. Hàng của nó là A1, và hai dao động của nước thuộc hàng này: kiểu uốn và kiểu hai liên kết cùng dãn."
+  mix:
+    en: "The field has more than one part. Each part works by itself and asks its own row."
+    vi: "Trường có hơn một phần. Mỗi phần tác dụng riêng và hỏi hàng của riêng nó."
+checks:
+  - in: {lean: 0, about: 0, field: 100}
+    out: {px: 0, py: 0, pz: 100, can: 2, say: z}
+  - in: {lean: 180, about: 40, field: 60}
+    out: {px: 0, py: 0, pz: -60, can: 2, say: z}
+  - in: {lean: 90, about: 0, field: 100}
+    out: {px: -100, py: 0, pz: 0, can: 0, say: x}
+  - in: {lean: 90, about: 180, field: -50}
+    out: {px: -50, py: 0, pz: 0, can: 0, say: x}
+  - in: {lean: 90, about: 90, field: 100}
+    out: {px: 0, py: 100, pz: 0, can: 1, say: y}
+  - in: {lean: 90, about: -90, field: 70}
+    out: {px: 0, py: -70, pz: 0, can: 1, say: y}
+  - in: {lean: 45, about: 0, field: 100}
+    out: {px: -70.710678118655, py: 0, pz: 70.710678118655, can: 2, say: mix}
+  - in: {lean: 45, about: 90, field: 100}
+    out: {px: 0, py: 70.710678118655, pz: 70.710678118655, can: 3, say: mix}
+  - in: {lean: 30, about: 50, field: 80}
+    out: {px: -25.711504387462, py: 30.641777724759, pz: 69.282032302755, can: 3, say: mix}
+  - in: {lean: 120, about: -35, field: -100}
+    out: {px: 70.940647991622, py: 49.673176489215, pz: 50, can: 3, say: mix}
+  - in: {lean: 60, about: 20, field: 0}
+    out: {px: 0, py: 0, pz: 0, can: 0, say: none}
+  - in: {lean: 90, about: 45, field: 100}
+    out: {px: -70.710678118655, py: 70.710678118655, pz: 0, can: 1, say: mix}

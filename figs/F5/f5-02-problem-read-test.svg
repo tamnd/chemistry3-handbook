@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.56pt" height="122.47pt" viewBox="0 0 360.56 122.47">
 <!-- figure f5-02-problem-read-test from figs/F5/f5-02-break.py, function read_test; fig:tst-problem-read -->
-<metadata id="m3-figure">{"name": "f5-02-problem-read-test", "source": "figs/F5/f5-02-break.py", "function": "read_test", "labels": ["fig:tst-problem-read"], "sha256": "847b9f7f4c3538eb636974f6950d5a7f6a33932682a64858b6b869b73ae1f238", "kind": "drawing", "alt": "A test function of seven lines. It reads NaCl and gives a red lamp when there is an error or when the number of different elements is not 2. It does not look at the names or at the counts."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-problem-read-test", "source": "figs/F5/f5-02-break.py", "function": "read_test", "labels": ["fig:tst-problem-read"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "alt": "A test function of seven lines. It reads NaCl and gives a red lamp when there is an error or when the number of different elements is not 2. It does not look at the names or at the counts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

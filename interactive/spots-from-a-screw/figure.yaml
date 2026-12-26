@@ -1,0 +1,55 @@
+# B1, chapter 12. A screw of two strands and its spots on a film. The second strand is always 3/8 of a turn away.
+# The still picture is figs/B1/b1-12-spots-from-a-screw.py.
+inputs:
+  - key: step
+    label: {en: "Height of a step", vi: "Chiều cao một bậc"}
+    unit: "nm"
+    min: 0.32
+    max: 0.44
+    step: 0.01
+    start: 0.34
+  - key: count
+    label: {en: "Steps in a turn", vi: "Số bậc trong một vòng"}
+    min: 8
+    max: 12
+    step: 1
+    start: 10
+readout:
+  - key: turn
+    label: {en: "Height of a turn", vi: "Chiều cao một vòng"}
+    unit: "nm"
+    digits: 2
+  - key: first
+    label: {en: "Line 1, above the middle", vi: "Vạch 1, phía trên tâm"}
+    unit: "mm"
+    digits: 1
+  - key: strong
+    label: {en: "The strong spot, above the middle", vi: "Vết đậm, phía trên tâm"}
+    unit: "mm"
+    digits: 1
+  - key: line
+    label: {en: "It lies on line", vi: "Nó nằm trên vạch"}
+    digits: 0
+say:
+  dna:
+    en: "This is the screw of DNA in the fibre. The strong spot is on line ten, and line four is empty."
+    vi: "Đây là hình xoắn của DNA trong sợi. Vết đậm nằm trên vạch mười, và vạch bốn trống."
+  step:
+    en: "A higher step brings the strong spot nearer to the middle, and a lower step moves it away. The number of its line stays."
+    vi: "Bậc cao hơn đưa vết đậm lại gần tâm, bậc thấp hơn đẩy nó ra xa. Số thứ tự của vạch thì không đổi."
+  more:
+    en: "More steps make a longer turn. The lines move together. The strong spot stays at its height and has a higher number."
+    vi: "Nhiều bậc hơn thì một vòng dài hơn. Các vạch sít lại. Vết đậm giữ nguyên độ cao và có số thứ tự lớn hơn."
+  fewer:
+    en: "Fewer steps make a shorter turn. The lines move apart. The strong spot stays at its height and has a lower number."
+    vi: "Ít bậc hơn thì một vòng ngắn hơn. Các vạch giãn ra. Vết đậm giữ nguyên độ cao và có số thứ tự nhỏ hơn."
+# From a second program (Python): 100 mm times the tangent of the angle whose sine is n times 0.154 nm over the turn.
+checks:
+  - in: {step: 0.34, count: 10}
+    out: {turn: 3.4, first: 4.53406509928, strong: 50.80433537401, line: 10, say: dna}
+  - in: {step: 0.4, count: 10}
+    out: {turn: 4.0, first: 3.85285650719, strong: 41.71557987206, line: 10, say: step}
+  - in: {step: 0.34, count: 12}
+    out: {turn: 4.08, first: 3.77720143809, strong: 50.80433537401, line: 12, say: more}
+  - in: {step: 0.34, count: 8}
+    out: {turn: 2.72, first: 5.67086113855, strong: 50.80433537401, line: 8, say: fewer}

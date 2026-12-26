@@ -1,0 +1,57 @@
+# F7, chapter 14. Phosphorus pentafluoride on the way of Berry. The still picture is figs/F7/f7-14-way-of-berry.py.
+# The checks: the angles from the places of the atoms, computed in Python with a cross product.
+uses: space
+inputs:
+  - key: step
+    label: {en: "How far on the way, percent", vi: "Đã đi bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: one
+    label: {en: "Angle between 1 and 2, degrees", vi: "Góc giữa 1 và 2, độ"}
+    digits: 0
+  - key: two
+    label: {en: "Angle between 4 and 5, degrees", vi: "Góc giữa 4 và 5, độ"}
+    digits: 0
+say:
+  rest:
+    en: "The form 12+. The atoms 1 and 2 stand on the axis. The ring marks the pivot."
+    vi: "Dạng 12+. Hai nguyên tử 1 và 2 ở trên trục. Vòng tròn đánh dấu nguyên tử trụ."
+  way:
+    en: "One pair closes and the other one opens. The pivot stays, and no bond breaks."
+    vi: "Một cặp khép lại và cặp kia mở ra. Nguyên tử trụ đứng yên, và không liên kết nào đứt."
+  half:
+    en: "Halfway. The two angles are equal, and four atoms make a square."
+    vi: "Nửa đường. Hai góc bằng nhau, và bốn nguyên tử tạo thành một hình vuông."
+  end:
+    en: "The form 45 minus. Now 4 and 5 stand on an axis, and 1 and 2 belong to the triangle."
+    vi: "Dạng 45 trừ. Bây giờ 4 và 5 ở trên một trục, còn 1 và 2 thuộc về tam giác."
+checks:
+  - in: {step: 0, turn: -20, tilt: 16}
+    out: {one: 180, two: 120, say: rest}
+  - in: {step: 10, turn: -20, tilt: 16}
+    out: {one: 174, two: 126, say: way}
+  - in: {step: 35, turn: -20, tilt: 16}
+    out: {one: 159, two: 141, say: way}
+  - in: {step: 50, turn: -20, tilt: 16}
+    out: {one: 150, two: 150, say: half}
+  - in: {step: 70, turn: -20, tilt: 16}
+    out: {one: 138, two: 162, say: way}
+  - in: {step: 95, turn: -20, tilt: 16}
+    out: {one: 123, two: 177, say: way}
+  - in: {step: 100, turn: -20, tilt: 16}
+    out: {one: 120, two: 180, say: end}

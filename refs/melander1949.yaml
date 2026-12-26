@@ -1,0 +1,14 @@
+key: melander1949
+type: article
+authors: [Lars Melander]
+title: "Mechanism of Nitration of the Aromatic Nucleus"
+journal: "Nature"
+volume: 163
+number: "4146"
+year: 1949
+pages: "599"
+doi: 10.1038/163599a0
+open: false
+note: "We read only the title and what the thesis liljenberg2017 says about it."
+uses:
+  O2/10: "One line of history: a heavy hydrogen leaves the ring as fast as a light one."

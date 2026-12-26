@@ -1,0 +1,11 @@
+key: wikipediasubthreshold2026
+type: web
+title: "Subthreshold slope"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Subthreshold_slope
+accessed: 2026-12-24
+open: true
+note: "The page was read for one number: a transistor needs at least ln(10) kT/q for a factor of ten in its current, 60 mV at 300 K. The papers that it cites were not opened."
+uses:
+  P7/05: "The 60 mV for each factor of ten of a transistor."

@@ -26,10 +26,10 @@ say:
     vi: "Rơi: hai giọt rơi xuống thành mưa. Chúng ở trong sông."
   freeze:
     en: "Freeze: two drops fell on the hill as snow."
-    vi: "Đông lại: hai giọt rơi xuống đồi thành tuyết."
+    vi: "Đông đặc: hai giọt rơi xuống đồi thành tuyết."
   melt:
     en: "Melt: one drop of the snow ran down into the river. One is still snow."
-    vi: "Tan: một giọt từ tuyết chảy xuống sông. Một giọt vẫn là tuyết."
+    vi: "Nóng chảy: một giọt từ tuyết chảy xuống sông. Một giọt vẫn là tuyết."
   run:
     en: "The river took three drops into the sea. Count them all. How many are there?"
     vi: "Sông đưa ba giọt ra biển. Hãy đếm tất cả. Có bao nhiêu giọt?"

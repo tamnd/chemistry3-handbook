@@ -1,0 +1,11 @@
+key: pdb1a6m
+type: web
+title: "Oxy-myoglobin, atomic resolution, entry 1A6M"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/1A6M"
+accessed: 2026-12-24
+open: true
+note: "100 K, 1.00 angstrom. From J. Vojtechovsky and others, Biophysical Journal 77, 1999, pages 2153 to 2174. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  I2/06: "The distances round the iron with oxygen on it, and its place in the ring, computed from the coordinates."

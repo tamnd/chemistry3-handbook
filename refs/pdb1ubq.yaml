@@ -1,0 +1,11 @@
+key: pdb1ubq
+type: web
+title: "Structure of ubiquitin refined at 1.8 angstroms resolution, entry 1UBQ"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/1UBQ"
+accessed: 2026-12-24
+open: true
+note: "The structure file of S. Vijay-Kumar, C. E. Bugg and W. J. Cook, 1987. 602 atoms of the protein and 58 molecules of water. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B1/13: "What a file of a structure holds and what it leaves out."

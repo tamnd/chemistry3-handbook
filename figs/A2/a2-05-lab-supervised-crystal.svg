@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure a2-05-lab-supervised-crystal from figs/A2/a2-05-lab-supervised-crystal.py, function crystal; fig:ifr-lab-supervised-crystal -->
-<metadata id="m3-figure">{"name": "a2-05-lab-supervised-crystal", "source": "figs/A2/a2-05-lab-supervised-crystal.py", "function": "crystal", "labels": ["fig:ifr-lab-supervised-crystal"], "sha256": "3774effdd35d7b045b490e7c66aff9ca0e8bd336b611c8e804e4da3fe191cf08", "kind": "drawing", "alt": "On the left a small crystal in a metal plate with a drop on it. Light comes from below, turns round at the upper face of the crystal and goes back down. A thin layer at the bottom of the drop is coloured, because the light goes in only so far. On the right a screen shows the curve of ethanol with its wide valley at the left."}</metadata>
+<metadata id="m3-figure">{"name": "a2-05-lab-supervised-crystal", "source": "figs/A2/a2-05-lab-supervised-crystal.py", "function": "crystal", "labels": ["fig:ifr-lab-supervised-crystal"], "sha256": "8d832efa4bf284291e1b8a9f33985699ea57d9ff4a01e279865463a143f94c92", "kind": "drawing", "alt": "On the left a small crystal in a metal plate with a drop on it. Light comes from below, turns round at the upper face of the crystal and goes back down. A thin layer at the bottom of the drop is coloured, because the light goes in only so far. On the right a screen shows the curve of ethanol with its wide valley at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

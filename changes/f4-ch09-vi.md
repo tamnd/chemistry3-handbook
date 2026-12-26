@@ -1,3 +1,0 @@
-- Added: Chapter 9 of F4, "Groups", in Vietnamese, with the Vietnamese labels of 49 figures.
-- Fixed: the five hexanes in the head of a table in the lab of Chapter 8 of F4 are written without a wrong hyphen, in English and in Vietnamese.
-- Fixed: repairs in the Vietnamese text of Chapters 7 and 8 of F4 after a second reading, and the same two headings in the notes as in the other volumes.

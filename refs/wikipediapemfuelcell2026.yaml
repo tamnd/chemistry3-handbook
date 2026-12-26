@@ -1,0 +1,11 @@
+key: wikipediapemfuelcell2026
+type: web
+title: "Proton-exchange membrane fuel cell"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Proton-exchange_membrane_fuel_cell
+accessed: 2026-12-24
+open: true
+note: "Read for the water in the membrane: too dry gives a large resistance, too wet floods the electrodes."
+uses:
+  P7/13: "Why the wall of a fuel cell must be neither dry nor flooded."

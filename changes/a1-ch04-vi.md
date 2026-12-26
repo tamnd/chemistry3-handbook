@@ -1,3 +1,0 @@
-- Added: A1 Chapter 4, "Speciation", in Vietnamese, with its 42 figures.
-- Changed: A1 Chapter 4, displayed equations write their decimals with `\qty`. The values are the same.
-- Changed: the Vietnamese words of the four moving figures of A1 Chapter 4 are the words of the chapter.

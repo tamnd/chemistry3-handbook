@@ -1,0 +1,54 @@
+# F7, chapter 14. The nitrogen atom on its way through the plane of the hydrogen atoms. The still picture is figs/F7/f7-14-umbrella-of-ammonia.py.
+# The checks: the angle between two bonds from the places of the atoms, and the curve with two valleys, computed in Python.
+uses: space
+inputs:
+  - key: high
+    label: {en: "Height of N above the plane, hundredths of an angstrom", vi: "Độ cao của N so với mặt phẳng, phần trăm angstrom"}
+    min: -38
+    max: 38
+    step: 1
+    start: 38
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: bend
+    label: {en: "Angle between two bonds, degrees", vi: "Góc giữa hai liên kết, độ"}
+    digits: 1
+  - key: hill
+    label: {en: "Height on the hill, percent", vi: "Độ cao trên ngọn đồi, phần trăm"}
+    digits: 0
+say:
+  above:
+    en: "N is above the plane. An eye at N sees 1, 2 and 3 against the clock."
+    vi: "N ở phía trên mặt phẳng. Mắt đặt ở N thấy 1, 2 và 3 ngược chiều kim đồng hồ."
+  flat:
+    en: "The molecule is flat, and the energy is highest. This shape has a mirror more than the pyramid."
+    vi: "Phân tử phẳng, và năng lượng cao nhất. Hình này có thêm một mặt gương so với hình chóp."
+  below:
+    en: "N is below the plane. An eye at N now sees 1, 2 and 3 with the clock. No turn makes the first picture out of this one."
+    vi: "N ở phía dưới mặt phẳng. Mắt đặt ở N nay thấy 1, 2 và 3 theo chiều kim đồng hồ. Không phép quay nào đưa hình này về hình đầu."
+checks:
+  - in: {high: 38, turn: 28, tilt: 20}
+    out: {bend: 106.768551725569, hill: 0.002748333369, say: above}
+  - in: {high: 20, turn: 28, tilt: 20}
+    out: {bend: 116.194165947793, hill: 52.481895458636, say: above}
+  - in: {high: 5, turn: 28, tilt: 20}
+    out: {bend: 119.758045095615, hill: 96.585209279122, say: above}
+  - in: {high: 0, turn: 28, tilt: 20}
+    out: {bend: 120, hill: 100, say: flat}
+  - in: {high: -5, turn: 28, tilt: 20}
+    out: {bend: 119.758045095615, hill: 96.585209279122, say: below}
+  - in: {high: -25, turn: 28, tilt: 20}
+    out: {bend: 114.108139748158, hill: 32.426599459755, say: below}
+  - in: {high: -38, turn: 28, tilt: 20}
+    out: {bend: 106.768551725569, hill: 0.002748333369, say: below}

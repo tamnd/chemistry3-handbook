@@ -1,0 +1,14 @@
+key: rachford1952
+type: article
+authors: [Henry H. Rachford, J. D. Rice]
+title: "Procedure for use of electronic digital computers in calculating flash vaporization hydrocarbon equilibrium"
+journal: Journal of Petroleum Technology
+volume: 4
+number: 10
+year: 1952
+pages: 19-3
+doi: 10.2118/952327-g
+open: false
+note: "Only the summary and the record of the paper were read, not the paper. The equation in our chapter is derived on the page."
+uses:
+  T1/07: "The equation of the split of a feed into vapour and liquid, written down for a computer in 1952."

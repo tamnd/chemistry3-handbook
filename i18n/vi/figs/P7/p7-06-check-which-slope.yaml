@@ -1,0 +1,6 @@
+"temperature, °C": "nhiệt độ, °C"
+"voltage, mV": "điện áp, mV"
+"A, one electron": "A, một electron"
+"B, two electrons": "B, hai electron"
+"C, one electron": "C, một electron"
+"Three lines of the voltage against the temperature from 0 to 60 degrees Celsius. A rises from 387.5 to 417.5 millivolts, with one electron. B falls from 496 to 481 millivolts, with two electrons. C stays at 445 millivolts, with one electron.": "Ba đường điện áp theo nhiệt độ từ 0 đến 60 độ C. A đi lên từ 387,5 đến 417,5 milivôn, với một electron. B đi xuống từ 496 đến 481 milivôn, với hai electron. C giữ nguyên 445 milivôn, với một electron."

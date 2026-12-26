@@ -1,0 +1,10 @@
+title: Nguyên tử hydrogen
+budget: 48
+concepts: [bohr-radius, spherical-harmonic, radial-distribution, atomic-units, reduced-mass]
+figures: [q1-05-opening-four-colours, q1-05-direction-and-distance, q1-05-pull-to-one-point, q1-05-two-nuclei-break-it, q1-05-shapes-s-p-d, q1-05-from-a-cone-to-a-drawing, q1-05-size-of-angle-is-no-place, q1-05-turn-the-shape, q1-05-real-and-turning-p, q1-05-five-d-functions, q1-05-check-shape, q1-05-wall-from-turning, q1-05-fit-one-s, q1-05-pencil-for-hydrogen, q1-05-radial-functions, q1-05-box-against-coulomb, q1-05-levels-of-hydrogen, q1-05-check-extra-wall, q1-05-nodes-as-surfaces, q1-05-node-count-table, q1-05-slice-through-a-cloud, q1-05-sixteen-states, q1-05-check-nodes, q1-05-room-in-each-shell, q1-05-density-and-radial, q1-05-ball-that-holds-ninety, q1-05-six-radial-distributions, q1-05-two-rulers, q1-05-check-share, q1-05-three-views-hydrogen-line, q1-05-both-partners-move, q1-05-computed-over-measured, q1-05-series-of-hydrogen, q1-05-deuterium-beside-hydrogen, q1-05-rest-that-is-left, q1-05-check-lines, q1-05-data-lab-lines-plot, q1-05-error-orbital-as-a-box, q1-05-error-hill-is-an-orbit, q1-05-error-electron-crosses-the-node, q1-05-problem-large-atoms, q1-05-problem-measured-orbital, q1-05-summary-hydrogen]
+data: [hydrogen-lines]
+sources: [balmer1885, codata2022, gao2021, kragh2023, kramida2024, schrodinger1926, stefani2009, stodolna2013, zarkadis2024]
+source: content/Q1-quantum-chemistry/05-the-hydrogen-atom/chapter.yaml
+source_hash: 9aadee6f
+translator: agent:vi-2026-12
+reviewed_by: ""

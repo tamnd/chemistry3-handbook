@@ -1,0 +1,11 @@
+key: energyairconditioning2026
+type: web
+title: "History of Air Conditioning"
+publisher: U.S. Department of Energy
+year: 2015
+url: https://www.energy.gov/articles/history-air-conditioning
+accessed: 2026-12-24
+open: true
+note: "In 1902 Willis Carrier worked for the Buffalo Forge Company on a problem with humidity at the Sackett-Wilhelms Lithographing and Publishing Company in Brooklyn, and controlled the humidity with cooling coils."
+uses:
+  T1/06: "The printing house in Brooklyn and the cooling coils of 1902."

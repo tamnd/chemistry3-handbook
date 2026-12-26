@@ -60,7 +60,7 @@ $$ E(\zeta) = \zeta^2E_\mathrm{k} + \zeta E_\mathrm{p} \quad\text{at the distanc
 *The best size.* The slope over $\zeta$ is zero at $\zeta = -E_\mathrm{p}/(2E_\mathrm{k})$, and there $E = -E_\mathrm{p}^2/(4E_\mathrm{k})$.
 
 *Put numbers in.* At 2.48 bohr the unchanged functions have $E_\mathrm{k}$ = 0.3827 and $E_\mathrm{p}$ = −0.9476 $E_\mathrm{h}$. So
-$$ \zeta = \frac{0.9476}{2 \times 0.3827} = 1.238, \qquad E = -\frac{0.9476^2}{4 \times 0.3827} = \qty{-0.5866}{}\,E_\mathrm{h}, $$
+$$ \zeta = \frac{\qty{0.9476}{}}{2 \times \qty{0.3827}{}} = \qty{1.238}{}, \qquad E = -\frac{\qty{0.9476}{}^2}{4 \times \qty{0.3827}{}} = \qty{-0.5866}{}\,E_\mathrm{h}, $$
 at the distance $2.48/1.238 = 2.003$ bohr.
 
 *Judge it.* That is 106.0 pm and a depth of 2.35 eV, and with unchanged atoms it was 131.9 pm and 1.76 eV. One number to turn has repaired the length and a good half of what was missing. (With more figures the energy is −0.58651.)

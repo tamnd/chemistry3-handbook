@@ -1,0 +1,14 @@
+key: pauling1935
+type: article
+authors: [Linus Pauling]
+title: "The Structure and Entropy of Ice and of Other Crystals with Some Randomness of Atomic Arrangement"
+journal: Journal of the American Chemical Society
+volume: 57
+number: 12
+year: 1935
+pages: 2680-2684
+doi: 10.1021/ja01315a102
+open: false
+note: "The short count of the ways in which the hydrogen atoms can lie in ice. The paper is not free, and only the title was read."
+uses:
+  P6/09: "The year of the count and the title. The count itself is done again in the text."

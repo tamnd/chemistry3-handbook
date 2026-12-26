@@ -1,0 +1,14 @@
+key: donnan1911
+type: article
+authors: [Frederick G. Donnan]
+title: "Theorie der Membrangleichgewichte und Membranpotentiale bei Vorhandensein von nicht dialysierenden Elektrolyten. Ein Beitrag zur physikalisch-chemischen Physiologie"
+journal: Zeitschrift für Elektrochemie und angewandte physikalische Chemie
+volume: 17
+number: 14
+year: 1911
+pages: "572-581"
+doi: 10.1002/bbpc.19110171405
+open: false
+note: Only the title and the place were read, at Crossref.
+uses:
+  P7/08: "The date and the title of the paper."

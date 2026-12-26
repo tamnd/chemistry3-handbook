@@ -1,0 +1,8 @@
+"substance": "chất"
+"amount, mol": "lượng chất, mol"
+"M, g/mol": "M, g/mol"
+"mass, g": "khối lượng, g"
+"sum": "tổng"
+"multiply each row by its own M": "nhân mỗi hàng với M của chính nó"
+"divide each row by its own M": "chia mỗi hàng cho M của chính nó"
+"An empty form with the columns substance, amount in moles, molar mass M, and mass in grams, and rows for A, B, C and the sum. An arrow at the top runs from amount to mass: multiply each row by its M. An arrow at the bottom runs back: divide each row by its M. The cell of M in the row of the sum is crossed out.": "Một bảng mẫu còn trống với các cột chất, lượng chất tính bằng mol, khối lượng mol M, và khối lượng tính bằng gam, và các hàng A, B, C và tổng. Một mũi tên phía trên đi từ lượng chất sang khối lượng: nhân mỗi hàng với M của nó. Một mũi tên phía dưới đi ngược lại: chia mỗi hàng cho M của nó. Ô M ở hàng tổng bị gạch bỏ."

@@ -66,6 +66,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: chb release "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+      - name: Add the programs of the books and their data to the release
+        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file="chemistry3-examples-${GITHUB_REF_NAME}.zip"
+          scripts/examples-zip.sh "$GITHUB_REF_NAME" "$file"
+          gh release upload "$GITHUB_REF_NAME" "$file" --repo "$GITHUB_REPOSITORY" --clobber
       - name: Build the draft books
         if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
         run: |

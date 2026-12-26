@@ -1,0 +1,11 @@
+key: wikipediatransaminase2026
+type: web
+title: "Transaminase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Transaminase
+accessed: 2026-12-24
+open: true
+note: "The enzymes that move an amino group from one molecule to a C=O, with pyridoxal phosphate. The papers that the page cites were not opened."
+uses:
+  O2/12: "How a cell hands a nitrogen atom on."

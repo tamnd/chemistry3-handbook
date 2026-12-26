@@ -1,0 +1,44 @@
+# F7, chapter 11. One of the five d orbitals among eight ligands on the corners of a cube. The still picture is figs/F7/f7-11-problem-cube-of-eight.py.
+# The figure belongs to an exercise, so it does not give the strength.
+uses: space
+inputs:
+  - key: shape
+    label: {en: "Shape (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: near
+    label: {en: "Smallest angle between a lobe and a ligand, degrees", vi: "Góc nhỏ nhất giữa một thùy và một phối tử, độ"}
+    digits: 1
+say:
+  edge:
+    en: "The lobes look at the middles of edges."
+    vi: "Các thùy nhìn vào điểm giữa của các cạnh."
+  face:
+    en: "The lobes look at the middles of faces."
+    vi: "Các thùy nhìn vào điểm giữa của các mặt."
+checks:
+  - in: {shape: 1, turn: 0, tilt: 0}
+    out: {near: 35.264389682755, say: edge}
+  - in: {shape: 2, turn: 0, tilt: 0}
+    out: {near: 35.264389682755, say: edge}
+  - in: {shape: 3, turn: 0, tilt: 0}
+    out: {near: 35.264389682755, say: edge}
+  - in: {shape: 4, turn: 0, tilt: 0}
+    out: {near: 54.735610317245, say: face}
+  - in: {shape: 5, turn: 0, tilt: 0}
+    out: {near: 54.735610317245, say: face}

@@ -23,7 +23,7 @@ chbFigure("card-shuffler", (function () {
       by: 0, ion: [[44, '<path class="line" style="stroke-width:0.9" d="M0 3.8L18.9 -7.1M18.9 -7.1L32.5 0.8"/><text x="37.8" y="7.6" text-anchor="middle" font-size="11.0" fill="#C30503">O</text><text x="44" y="1.4" text-anchor="middle" font-size="11.0" fill="#C30503">−</text>']], gate: [4],
       out: [[51.4, '<path class="line" style="stroke-width:0.9" d="M0 -14.8L17.1 -4.9M17.1 -4.9L17.1 14.8M17.1 -4.9L34.3 -14.8M20.6 -3.1L34.2 -10.9M34.3 -14.8L51.4 -4.9"/>'], [51.4, '<path class="line" style="stroke-width:0.9" d="M0 -5L17.1 -14.8M17.1 -14.8L34.3 -5M34.3 -5L51.4 -14.8M32.6 -5L32.6 14.8M36 -5L36 14.8"/>']],
       words: ["about|70 : 30", "khoảng|70 : 30"],
-      why: ["The base takes a hydrogen atom from a neighbour of the carbon atom with bromine.|The pass to the inner alkene is lower, so this alkene has the larger share.", "Base lấy một hydrogen ở carbon bên cạnh carbon mang bromine.|Đèo dẫn đến alkene bên trong thấp hơn, nên alkene này chiếm phần lớn."] },
+      why: ["The base takes a hydrogen atom from a neighbour of the carbon atom|with bromine. The pass to the inner alkene is lower, so this alkene|has the larger share.", "Base lấy một hydrogen ở carbon bên cạnh carbon mang bromine.|Đèo dẫn đến alkene bên trong thấp hơn, nên alkene này chiếm phần lớn."] },
     { ask: [[63.1, '<path class="line" style="stroke-width:0.9" d="M8.2 -19.5L19.5 0M19.5 0L30.7 19.5M19.5 0L0 11.2M19.5 0L38.9 -11.2M38.9 -11.2L51.8 -3.8"/><text x="58.4" y="3.8" text-anchor="middle" font-size="11.0" fill="#691310">Br</text>']],
       by: 0, ion: [[44, '<path class="line" style="stroke-width:0.9" d="M0 3.8L18.9 -7.1M18.9 -7.1L32.5 0.8"/><text x="37.8" y="7.6" text-anchor="middle" font-size="11.0" fill="#C30503">O</text><text x="44" y="1.4" text-anchor="middle" font-size="11.0" fill="#C30503">−</text>']], gate: [3],
       out: [[56.5, '<path class="line" style="stroke-width:0.9" d="M7.2 -17.1L17.1 0M17.1 0L27 17.1M17.1 0L0 9.9M17.1 0L34.3 -9.9M34.3 -9.9L44.5 -4"/><text x="51.4" y="3.8" text-anchor="middle" font-size="11.0" fill="#691310">Br</text>']],
@@ -53,7 +53,7 @@ chbFigure("card-shuffler", (function () {
       by: ["borane,|then a peroxide", "borane,|rồi một peroxide"], ion: 0, gate: [0, 3],
       out: [[63, '<path class="line" style="stroke-width:0.2" d="M28.7 10.6L12.7 22.6L10.3 18.4Z"/><path class="line" style="stroke-width:0.9" d="M28.7 10.6L45.8 20.5M45.8 20.5L63 10.6M63 10.6L63 -9.2M63 -9.2L45.8 -19.1M45.8 -19.1L28.7 -9.2M28.7 -9.2L28.7 10.6M27.5 -10.7L26.8 -9.5M25.2 -12.5L24.1 -10.6M23 -14.4L21.3 -11.6M20.7 -16.2L18.6 -12.6M18.4 -18.1L15.9 -13.7"/><path class="fill-ink" d="M28.7 10.6L12.7 22.6L10.3 18.4Z"/><text x="11.5" y="-15.3" text-anchor="middle" font-size="11.0" fill="#C30503">O</text><text x="3.8" y="-15.3" text-anchor="middle" font-size="11.0" fill="#C30503">H</text>']],
       words: ["and its|mirror image", "và ảnh|trong gương"],
-      why: ["Boron goes to the carbon atom with fewer neighbours, and hydrogen comes to the|same side. Then the O−H group takes the exact place of boron.", "Boron đến nguyên tử carbon có ít nhóm hơn, và hydrogen đến cùng phía.|Sau đó nhóm O−H chiếm đúng chỗ của boron."] },
+      why: ["Boron goes to the carbon atom with fewer neighbours, and hydrogen comes|to the same side. Then the O−H group takes the exact place of boron.", "Boron đến nguyên tử carbon có ít nhóm hơn, và hydrogen đến cùng phía.|Sau đó nhóm O−H chiếm đúng chỗ của boron."] },
     { ask: [[58.4, '<path class="line" style="stroke-width:0.9" d="M0 5.6L19.5 -5.6M4 7.7L19.3 -1.1M19.5 -5.6L38.9 5.6M38.9 5.6L58.4 -5.6M39 1.1L54.4 -7.7"/>']],
       by: ["hydrogen bromide,|once cold, once warm", "hydrogen bromide,|khi lạnh và khi ấm"], ion: 0, gate: [4],
       out: [[42.9, '<path class="line" style="stroke-width:0.9" d="M0 -5.8L14.3 -14.1M2.9 -4.3L14.2 -10.8M14.3 -14.1L28.6 -5.8M28.6 -5.8L42.9 -14.1M28.6 -5.8L28.6 5.3"/><text x="28.6" y="14.5" text-anchor="middle" font-size="11.0" fill="#691310">Br</text>'], [62.2, '<path class="line" style="stroke-width:0.9" d="M0 3.2L14.3 -5.1M14.3 -5.1L28.6 3.2M17.2 -6.6L28.5 -0.1M28.6 3.2L42.9 -5.1M42.9 -5.1L50.2 -0.8"/><text x="57.2" y="7.0" text-anchor="middle" font-size="11.0" fill="#691310">Br</text>']],
@@ -140,7 +140,7 @@ chbFigure("card-shuffler", (function () {
           x = k.out.length ? Math.max(14, 150 - wide / 2) : 120;
           k.out.forEach(function (d) { x = put(d, x, y) + 20; });
           text(k.out.length ? Math.max(x, 262) : x, y, k.words[vi], 11);
-        } else text(14, y, k.why[vi], 10.5);
+        } else text(14, y, k.why[vi], k.why[vi].split("|").some(function (w) { return w.length > 76; }) ? 9.9 : 10.5);
       });
       return out.join("");
     },

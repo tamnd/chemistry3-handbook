@@ -48,7 +48,7 @@ Hãy lấy lại mẩu kim loại ở @ex:sig-density. 24,0 g có nửa bề r�
 Hai thanh chỗ chưa chắc của khối lượng và của thể tích, đặt nối đầu nhau. Phần lớn chiều dài là do thể tích.
 :::
 
-::: law law:sig-widths (Trường hợp xấu nhất) {lean="none: a rule of thumb for small widths; Volume F3 has the full rule and its reasons"}
+::: law law:sig-widths (Trường hợp xấu nhất) {lean="none: một quy tắc tiện dùng cho các dải hẹp; tập F3 có quy tắc đầy đủ và lí do"}
 1. *Cộng hay trừ:* các nửa bề rộng cộng lại.
 2. *Nhân hay chia:* các nửa bề rộng tính bằng phần trăm cộng lại. Điều này đúng khá tốt với những bề rộng vài phần trăm.
 3. Con số do đếm có bề rộng bằng 0.

@@ -1,0 +1,15 @@
+key: krylov2020
+type: article
+authors: [Anna I. Krylov]
+title: "From orbitals to observables and back"
+journal: The Journal of Chemical Physics
+volume: 153
+pages: "080901"
+year: 2020
+doi: 10.1063/5.0018597
+url: https://doi.org/10.1063/5.0018597
+accessed: 2026-12-24
+open: false
+note: "We read the abstract only. It says that orbitals are, strictly speaking, not observables, and that functions between two states (Dyson orbitals and others) connect calculations with measurements."
+uses:
+  Q1/14: "That functions between two states are useful, and that a whole article is about them."

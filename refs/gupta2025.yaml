@@ -1,0 +1,13 @@
+key: gupta2025
+type: article
+authors: [J. Gupta, R. Tomovska, S. Hamzehlou, M. Aguirre]
+title: "Reactivity Ratios of Biobased Dibutyl Itaconate with Conventional and Renewable (Meth)Acrylates: Influence of Depropagation"
+journal: "Biomacromolecules"
+volume: "26"
+pages: "8074-8086"
+year: 2025
+doi: "10.1021/acs.biomac.5c01505"
+open: true
+note: "Read in part: the table of ratios with their ranges, and the part on the step back. CC BY."
+uses:
+  M1/09: "The ratios of dibutyl itaconate with two monomers, and two published values that do not agree."

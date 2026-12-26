@@ -1,0 +1,57 @@
+# B1, chapter 7, section 4. The four acts of a catalytic triad (serine, histidine, aspartate of chymotrypsin) in nine steps. The substrate is any
+# amide R-CO-NH-R'. In the steps 2, 4, 6 and 8 the arrows show what moves on the way over a top. The profile is drawn, not measured. The still
+# picture is figs/B1/b1-07-profile-of-two-halves.py, and the pocket is the one of figs/B1/_b1_07.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: oxygen
+    label: {en: "Charge on the oxygen above", vi: "Điện tích trên oxygen phía trên"}
+    digits: 0
+  - key: histidine
+    label: {en: "Charge on histidine", vi: "Điện tích trên histidine"}
+    digits: 0
+say:
+  in-the-pocket:
+    en: "The chain lies in the pocket. Serine, histidine and aspartate stand in a row, with a hydrogen bond between each two."
+    vi: "Chuỗi nằm trong túi. Serine, histidine và aspartate đứng thành một hàng, giữa hai gốc cạnh nhau có một liên kết hydrogen."
+  act-one:
+    en: "Act 1, over the first top. The oxygen of serine attacks the carbon, and histidine takes the H of serine."
+    vi: "Hồi 1, qua đỉnh thứ nhất. Oxygen của serine tấn công carbon, và histidine nhận H của serine."
+  first-stop:
+    en: "A short stop. The oxygen above has a minus and histidine has a plus. The two N-H groups hold this shape best."
+    vi: "Một chỗ dừng ngắn. Oxygen phía trên mang dấu trừ, histidine mang dấu cộng. Hai nhóm N-H giữ hình dạng này tốt nhất."
+  act-two:
+    en: "Act 2, over the second top. The C=O forms again, the bond to nitrogen breaks, and nitrogen takes the H from histidine."
+    vi: "Hồi 2, qua đỉnh thứ hai. C=O được tạo lại, liên kết với nitrogen đứt, và nitrogen nhận H từ histidine."
+  piece-on-serine:
+    en: "The deep valley. The first piece leaves as an amine. The other piece hangs on the serine by a real bond."
+    vi: "Thung lũng sâu. Mảnh thứ nhất rời đi dưới dạng amine. Mảnh kia gắn vào serine bằng một liên kết thật."
+  act-three:
+    en: "Act 3, over the third top. Water, with the star, does what serine did in act 1. Histidine takes one of its H atoms."
+    vi: "Hồi 3, qua đỉnh thứ ba. Nước, có ngôi sao, làm điều serine đã làm ở hồi 1. Histidine nhận một nguyên tử H của nó."
+  second-stop:
+    en: "A short stop again, with the same charges as in step 3. The carbon now holds the oxygen of the water too."
+    vi: "Lại một chỗ dừng ngắn, với các điện tích như ở bước 3. Bây giờ carbon giữ thêm oxygen của nước."
+  act-four:
+    en: "Act 4, over the last top. The C=O forms again, the bond to serine breaks, and serine takes its H back from histidine."
+    vi: "Hồi 4, qua đỉnh cuối. C=O được tạo lại, liên kết với serine đứt, và serine lấy lại H từ histidine."
+  as-before:
+    en: "The second piece leaves with the oxygen of the water. Its H<sup>+</sup> is in the water now. The three side chains are as in step 1."
+    vi: "Mảnh thứ hai rời đi cùng oxygen của nước. H<sup>+</sup> của nó giờ ở trong nước. Ba mạch bên lại như ở bước 1."
+# By hand: only the two short stops have charges on the oxygen and on histidine, and they add up to zero.
+checks:
+  - in: {step: 1}
+    out: {oxygen: 0, histidine: 0, say: in-the-pocket}
+  - in: {step: 3}
+    out: {oxygen: -1, histidine: 1, say: first-stop}
+  - in: {step: 5}
+    out: {oxygen: 0, histidine: 0, say: piece-on-serine}
+  - in: {step: 8}
+    out: {oxygen: -1, histidine: 1, say: act-four}
+  - in: {step: 9}
+    out: {oxygen: 0, histidine: 0, say: as-before}

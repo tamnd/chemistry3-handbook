@@ -1,0 +1,13 @@
+key: zhang2020
+type: dataset
+authors: [Yunwei Zhang, Qiaochu Tang, Yao Zhang, Jiabin Wang, Ulrich Stimming, Alpha A. Lee]
+title: "Identifying degradation patterns of lithium ion batteries from impedance spectroscopy using machine learning"
+publisher: Zenodo
+year: 2020
+doi: 10.5281/zenodo.3633835
+url: https://zenodo.org/records/3633835
+open: true
+accessed: 2026-12-24
+note: "Data set, licence CC BY 4.0, with the paper of the same title in Nature Communications 2020, 10.1038/s41467-020-15235-7, which was read for the cells and the conditions of the test."
+uses:
+  P7/13: "The spectrum and the charge of one small cell in its life."
