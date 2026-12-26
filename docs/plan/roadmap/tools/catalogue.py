@@ -43,7 +43,7 @@ F2|Laboratory Practice and Safety|undergraduate|1|758|S23|||47
 F3|Measurement and Statistics for Chemists|undergraduate|1|698|S23|P1|F2|79,80
 F4|The Language of Chemistry: Names, Formulas and Structures|undergraduate|1|300|S21|||20,21,78
 F5|Programming and Data for Chemists|undergraduate|2|720|F1,F3|C1||65
-F6|History of Chemistry to 1945|undergraduate|2|750|S20,S21||F7|20
+F6|History of Chemistry to 1945|undergraduate|2|765|S20,S21||F7|20
 F7|Symmetry and Group Theory in Chemistry|undergraduate|3|655|F1,P1|A3||65,75
 F8|Chemometrics and Experimental Design|graduate||400|F5,A3|C5||79,80
 F9|Cheminformatics|graduate||420|F5,O2|D3||20,21
@@ -369,7 +369,7 @@ PAGES_FROM_DRAFTS = {
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
- "F6": "counted in the draft of the fourteen chapters: chapters 650, solutions 66, index 1, front matter 10; 23 stand for the time line, the map and the back matter, which are not written (docs/plan/volumes/F6.md, section 2.3).",
+ "F6": "counted in the draft of the whole volume: 14 chapters 650, front matter 20, back matter with the index 29, solutions 66 (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "T2": "from two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",

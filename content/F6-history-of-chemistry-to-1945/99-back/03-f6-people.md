@@ -6,7 +6,7 @@ Here are the 286 people of this volume who have a name, in the order of the alph
 
 A program put the list together from the tables in `data/F6/people`, which the writers of the chapters made by hand and in which each line has its sources. @sec:wim-count counts the lines of those tables, and a person who comes in three chapters has three lines there, so its numbers are larger. A person whom a chapter names only in passing is in neither list.
 
-The years are those that a chapter prints with a source. At 162 names no years stand. That says nothing about the person. It says that we did not look them up, or that nobody has written them down.
+The years come from the same tables. A chapter does not print all of them. At 162 names no years stand. That says nothing about the person. It says that we did not look them up, or that nobody has written them down.
 
 Read the list once from the top to the bottom, with a pencil. For how many of these people could you say one more thing?
 

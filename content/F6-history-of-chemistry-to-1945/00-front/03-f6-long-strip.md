@@ -15,7 +15,7 @@ From 200 to 1600, Chapters 1 and 2. For nine hundred years the left side is empt
 :::
 
 ::: figure fig:f6-long-strip-3 {fig=f6-00-long-strip-3 width=1}
-From 1600 to 1800, Chapters 3, 4 and 5. The dates are now those of books, and the right side gets thin. In these chapters we follow printed pages, and nearly all of them were printed in Europe.
+From 1600 to 1800, Chapters 3, 4 and 5, with one line from Chapter 1 and one from Chapter 10. The dates are now those of books, and the right side gets thin. In these chapters we follow printed pages, and nearly all of them were printed in Europe.
 :::
 
 ::: figure fig:f6-long-strip-4 {fig=f6-00-long-strip-4 width=1}

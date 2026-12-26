@@ -15,7 +15,7 @@ OTHERS = [
     (850, "about 850", "Greek books become Arabic in Baghdad", 2),
     (950, "about 950", "Geng Xiansheng at a palace in China", 2),
     (987, "987", "Ibn al-Nadim's catalogue of books, Baghdad", 2),
-    (1030, "about 1030", "al-Biruni weighs metals in water", 2),
+    (1030, "about 1030", "al-Biruni writes on India and its alchemy", 2),
     (1121, "1121", "al-Khazini, Book of the Balance of Wisdom", 2),
     (1150, "12th century", "zinc is distilled at Zawar, India", 1),
     (1500, "15th to 17th century", "copper smelted in pots, Niari Basin, Congo", 1),

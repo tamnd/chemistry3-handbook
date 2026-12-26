@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.76pt" height="255.87pt" viewBox="0 0 360.76 255.87">
 <!-- figure f6-00-long-strip-2 from figs/F6/f6-00-long-strip-2.py, function strip; fig:f6-long-strip-2 -->
-<metadata id="m3-figure">{"name": "f6-00-long-strip-2", "source": "figs/F6/f6-00-long-strip-2.py", "function": "strip", "labels": ["fig:f6-long-strip-2"], "sha256": "418cb818cee48fe12347001136713e69baecd70deaf75316ec40b3fe0fc07adc", "kind": "story", "alt": "A time line that runs down, from 200 to 1600, with Europe on the left and other places on the right. Left: 1144 or 1182, about 1404, 1556, 1576. Right: about 300, 283 to 343, about 815, about 850, about 950, 987, about 1030, 1121, 12th century, 15th to 17th century."}</metadata>
+<metadata id="m3-figure">{"name": "f6-00-long-strip-2", "source": "figs/F6/f6-00-long-strip-2.py", "function": "strip", "labels": ["fig:f6-long-strip-2"], "sha256": "367d115d6583c6a38a7648712ef19ab292e4b251d392f7ea370abfcf97c7a9b0", "kind": "story", "alt": "A time line that runs down, from 200 to 1600, with Europe on the left and other places on the right. Left: 1144 or 1182, about 1404, 1556, 1576. Right: about 300, 283 to 343, about 815, about 850, about 950, 987, about 1030, 1121, 12th century, 15th to 17th century."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1177,37 +1177,46 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-34" x="293.639" y="172.071"/>
+<use xlink:href="#glyph-0-15" x="300.332" y="172.071"/>
+<use xlink:href="#glyph-0-24" x="303.665" y="172.071"/>
+<use xlink:href="#glyph-0-26" x="306.094" y="172.071"/>
+<use xlink:href="#glyph-0-14" x="308.925" y="172.071"/>
+<use xlink:href="#glyph-0-28" x="312.93" y="172.071"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="300.269" y="172.071"/>
-<use xlink:href="#glyph-0-24" x="304.275" y="172.071"/>
-<use xlink:href="#glyph-0-35" x="306.703" y="172.071"/>
-<use xlink:href="#glyph-0-22" x="311.183" y="172.071"/>
-<use xlink:href="#glyph-0-28" x="316.004" y="172.071"/>
+<use xlink:href="#glyph-0-19" x="318.665" y="172.071"/>
+<use xlink:href="#glyph-0-13" x="323.181" y="172.071"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-23" x="321.729" y="172.071"/>
-<use xlink:href="#glyph-0-14" x="328.808" y="172.071"/>
-<use xlink:href="#glyph-0-26" x="332.813" y="172.071"/>
-<use xlink:href="#glyph-0-12" x="335.645" y="172.071"/>
-<use xlink:href="#glyph-0-16" x="339.74" y="172.071"/>
-<use xlink:href="#glyph-0-28" x="342.105" y="172.071"/>
+<use xlink:href="#glyph-0-48" x="209.909" y="181.051"/>
+<use xlink:href="#glyph-0-13" x="212.571" y="181.051"/>
+<use xlink:href="#glyph-0-29" x="217.427" y="181.051"/>
+<use xlink:href="#glyph-0-24" x="221.961" y="181.051"/>
+<use xlink:href="#glyph-0-12" x="224.389" y="181.051"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="209.909" y="181.051"/>
-<use xlink:href="#glyph-0-13" x="212.338" y="181.051"/>
+<use xlink:href="#glyph-0-12" x="230.724" y="181.051"/>
+<use xlink:href="#glyph-0-13" x="234.819" y="181.051"/>
+<use xlink:href="#glyph-0-29" x="239.676" y="181.051"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-34" x="219.434" y="181.051"/>
-<use xlink:href="#glyph-0-12" x="226.128" y="181.051"/>
-<use xlink:href="#glyph-0-26" x="230.223" y="181.051"/>
-<use xlink:href="#glyph-0-14" x="233.054" y="181.051"/>
-<use xlink:href="#glyph-0-15" x="237.06" y="181.051"/>
+<use xlink:href="#glyph-0-24" x="246.45" y="181.051"/>
+<use xlink:href="#glyph-0-26" x="248.878" y="181.051"/>
+<use xlink:href="#glyph-0-28" x="251.71" y="181.051"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-32" x="242.633" y="181.051"/>
-<use xlink:href="#glyph-0-9" x="245.303" y="181.051"/>
-<use xlink:href="#glyph-0-33" x="249.47" y="181.051"/>
+<use xlink:href="#glyph-0-12" x="257.444" y="181.051"/>
+<use xlink:href="#glyph-0-16" x="261.539" y="181.051"/>
+<use xlink:href="#glyph-0-21" x="263.905" y="181.051"/>
+<use xlink:href="#glyph-0-22" x="267.74" y="181.051"/>
+<use xlink:href="#glyph-0-14" x="272.561" y="181.051"/>
+<use xlink:href="#glyph-0-23" x="276.566" y="181.051"/>
+<use xlink:href="#glyph-0-17" x="283.645" y="181.051"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-32" x="290.499" y="181.051"/>
+<use xlink:href="#glyph-0-9" x="293.17" y="181.051"/>
+<use xlink:href="#glyph-0-33" x="297.336" y="181.051"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-13" x="209.909" y="192.495"/>

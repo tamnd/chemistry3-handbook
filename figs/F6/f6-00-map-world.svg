@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure f6-00-map-world from figs/F6/f6-00-map-world.py, function world; fig:f6-map-world -->
-<metadata id="m3-figure">{"name": "f6-00-map-world", "source": "figs/F6/f6-00-map-world.py", "function": "world", "labels": ["fig:f6-map-world"], "sha256": "65597e85cb05a73a54b0bfe4709af7beca9c915ad668c155913cdaf52da112e0", "kind": "map", "alt": "A map of the land with the numbers 1 to 22 at places in Asia, Africa and America. Five arrows: saltpetre from the desert of Chile to Europe, indigo from Calcutta to London, steel from Golconda to Persia, brass rings from the west of Germany to West Africa, and lead of a mineral from North Carolina to Harvard."}</metadata>
+<metadata id="m3-figure">{"name": "f6-00-map-world", "source": "figs/F6/f6-00-map-world.py", "function": "world", "labels": ["fig:f6-map-world"], "sha256": "300cf798d99798848194fe12f13dbd2549d9ede35874f60ed1e3d8d07646f1e4", "kind": "map", "alt": "A map of the land with the numbers 1 to 22 at places in Asia, Africa and America. Five arrows: saltpetre from the desert of Chile to Europe, indigo from Calcutta to London, steel from Golconda to Persia, brass rings from the west of Germany to West Africa, and lead of a mineral from North Carolina to Harvard."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,8 +132,8 @@
 <path fill="#b45309" stroke-width="1.113" stroke="#b45309" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(-0.728, -0.682, -0.682, 0.728, 269.561, 78.231)"/>
 <path fill="none" stroke-width="1.793" stroke="#b45309" stroke-miterlimit="10" d="M 208.75 -35.41 L 207.09 -101.61 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>
 <path fill="#b45309" stroke-width="1.113" stroke="#b45309" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(-0.025, 0.997, 0.997, 0.025, 204.911, 101.279)"/>
-<path fill="none" stroke-width="1.793" stroke="#b45309" stroke-miterlimit="10" d="M 105.2 -61.74 L 112.68 -54.78 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>
-<path fill="#b45309" stroke-width="1.113" stroke="#b45309" stroke-miterlimit="10" d="M 4.96 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.96 0 " transform="matrix(0.731, -0.679, -0.679, -0.731, 108.786, 58.958)"/>
+<path fill="none" stroke-width="1.793" stroke="#b45309" stroke-miterlimit="10" d="M 105.2 -61.74 L 107.52 -50.68 L 112.36 -50.11 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>
+<path fill="#b45309" stroke-width="1.113" stroke="#b45309" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.85 -1.14 Z M 4.95 0 " transform="matrix(0.99, -0.118, -0.118, -0.99, 107.78, 52.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 338.89 -73.13 L 348.58 -75.86 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.299" stroke="#1f2328" stroke-miterlimit="10" d="M 340.28 -73.13 C 340.28 -72.38 339.65 -71.77 338.89 -71.77 C 338.12 -71.77 337.5 -72.38 337.5 -73.13 C 337.5 -73.89 338.12 -74.5 338.89 -74.5 C 339.65 -74.5 340.28 -73.89 340.28 -73.13 Z M 340.28 -73.13 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 326.16 -63.67 L 316.47 -60.94 " transform="matrix(0.997, 0, 0, -0.997, -1.679, 2.549)"/>

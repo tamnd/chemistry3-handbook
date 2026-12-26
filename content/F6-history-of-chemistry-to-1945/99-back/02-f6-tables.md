@@ -50,7 +50,7 @@ The French units rest on the numbers that Robert Kerr printed for his readers in
 | rupee | 16 annas | | 10 |
 | ångström, Å | | 0.1 nm | 11 |
 
-Two traps wait here. A pound is a weight in one line and money in the next one. And the French pound is 8 percent heavier than the English one, so a reader in Edinburgh who took one for the other had 8 percent too little of everything.
+Two traps wait here. A pound is a weight in one line and money in the next one. And the French pound is 8 percent heavier than the English one, so a reader in Edinburgh who took one for the other had 7 percent too little of everything. The two numbers differ because each counts from another pound.
 
 ## Dates that you meet more than once {#sec:f6-dates}
 

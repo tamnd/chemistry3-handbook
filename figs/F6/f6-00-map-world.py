@@ -23,5 +23,5 @@ def world(c):
     road(c, [calcutta, at(66, 46), at(30, 56), (london[0] + 0.1, london[1])], SOURCE, "indigo", at(66, 54), "center")
     road(c, [golconda, at(58, 30)], SLIP, "steel", at(61, 14), "center")
     road(c, [at(7.5, 50.5), at(6.0, 10.5)], SLIP, "brass", at(4, 25), "left")
-    road(c, [at(-82, 35.5), at(-73, 41)], SLIP, "lead", at(-88, 33.5), "left")
+    road(c, [at(-82, 35.5), at(-80, 41.8), at(-72.4, 42.4)], SLIP, "lead", at(-88, 33.5), "left")
     marks(c, at, PLACES, (x, y, x + w, y + h), WISH)
