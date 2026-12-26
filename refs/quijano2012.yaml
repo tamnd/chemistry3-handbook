@@ -1,0 +1,14 @@
+key: quijano2012
+type: article
+authors: [Ramiro F. Quijano-Quiñones, Mariana Quesadas-Rojas, Gabriel Cuevas, Gonzalo J. Mena-Rejón]
+title: "The rotational barrier in ethane: a molecular orbital study"
+journal: Molecules
+volume: 17
+number: 4
+pages: "4661-4671"
+year: 2012
+doi: 10.3390/molecules17044661
+open: true
+note: "CC BY 3.0. Computed lengths of the two kinds of bonds in both forms."
+uses:
+  O3/03: "How much the C-C bond and the C-H bonds change between the two forms, by several methods."

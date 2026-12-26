@@ -38,7 +38,7 @@ After this chapter you can:
 2. The function $\mathrm{e}^{-3x}$ has a second derivative. Which one?
 3. You peel an onion. The outer shell has twice the radius of an inner one and the same thickness. How many times as much onion is in it?
 
-These are the answers. In question 1 there are four, because each whole wave goes through zero twice (Chapter 2). In question 2 it is $9\,\mathrm{e}^{-3x}$, nine times the function itself. In question 3 it is four times, because the surface of a ball grows with the square of its radius (@sec:orb-dots-in-a-shell in P1).
+These are the answers. In question 1 there are four, because each whole wave goes through zero twice (Chapter 2). In question 2 it is $9\,\mathrm{e}^{-3x}$, nine times the function itself. In question 3 it is four times, because the surface of a ball grows with the square of its radius (@sec:orb-dots-in-a-shell).
 
 ## Predict
 

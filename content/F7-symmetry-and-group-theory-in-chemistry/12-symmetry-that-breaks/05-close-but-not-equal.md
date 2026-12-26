@@ -86,7 +86,7 @@ In the figure the ring of six has a round valley at the middle, and the ring of 
 The last example is not a molecule. Barium titanate, $\ce{BaTiO3}$, is a crystal of small cubes. Barium ions stand at the corners of a cube, oxygen ions at the middles of the faces and a titanium ion at the centre. Above about 120 °C the cell is a cube with an edge of 401 pm. Below this temperature one edge gets longer than the two others: at 25 °C they are 399, 399 and 404 pm [@wikipediabariumtitanate2026].
 
 ::: figure fig:brk-leans {fig=f7-12-crystal-that-leans width=1 interactive=crystal-that-leans}
-A cell of barium titanate. The titanium ion moves out of the middle, toward one of its six oxygen neighbors. The shift is drawn larger than it is.
+A cell of barium titanate. The titanium ion moves out of the middle, toward one of its six oxygen neighbours. The shift is drawn larger than it is.
 :::
 
 The titanium ion no longer sits at the middle of the cell. The centre is lost, and with it the rule that forbids an electric moment (@sec:fbd-five). Each cell has one now, along the long edge.

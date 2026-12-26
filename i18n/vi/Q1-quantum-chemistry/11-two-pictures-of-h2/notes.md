@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-quantum-chemistry/11-two-pictures-of-h2/notes.md
-source_hash: c4e55f1b
+source_hash: 85fa3a2d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Ngôn ngữ của các cặp sống trong mọi hình vẽ có vạch. Khi một
 
 ## Đi tiếp đến đâu
 
-Chương 12 dùng orbital cho phẩm màu và các vòng, nơi một cặp electron thuộc về nhiều nguyên tử. Chương 13 tìm định thức duy nhất tốt nhất và gọi sai số của nó bằng tên. Chương 14 thêm các cấu hình cho đến khi không còn gì thay đổi. Lực đẩy giữa hai phân tử đã khép kín trở lại trong Tập Q7. Trọng số của các hình vẽ, tức sự cộng hưởng, ở trong các Tập P1 và O1.
+Chương 12 dùng orbital cho phẩm màu và các vòng, nơi một cặp electron thuộc về nhiều nguyên tử. Chương 13 tìm định thức duy nhất tốt nhất và cho thấy nó dừng lại ở đâu. Chương 14 thêm các cấu hình cho đến khi không còn gì thay đổi. Lực đẩy giữa hai phân tử đã khép kín trở lại trong Tập Q7. Trọng số của các hình vẽ, tức sự cộng hưởng, ở trong các Tập P1 và O1.
 
 ## Những cuốn sách khác
 

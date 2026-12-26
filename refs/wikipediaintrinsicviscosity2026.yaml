@@ -1,0 +1,11 @@
+key: wikipediaintrinsicviscosity2026
+type: web
+title: "Intrinsic viscosity"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Intrinsic_viscosity"
+accessed: 2026-12-25
+open: true
+note: "Read for the value 5/2 of Einstein for hard balls in a thin suspension."
+uses:
+  M1/02: "How much a thin suspension of hard balls is thicker than its liquid."

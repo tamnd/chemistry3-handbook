@@ -1,0 +1,42 @@
+# P5, chapter 11. One photon pays for one of three electrons of nitrogen, and the rest is motion, in eV.
+# The still picture is figs/P5/p5-11-slide-the-photon.py.
+inputs:
+  - key: photon
+    label: {en: "Energy of the photon, in eV", vi: "Năng lượng của photon, tính bằng eV"}
+    min: 14
+    max: 41
+    step: 0.01
+    start: 21.22
+readout:
+  - key: first
+    label: {en: "Motion, electron 1 (0: it stays)", vi: "Động năng, electron 1 (0: nó ở lại)"}
+    unit: "eV"
+    digits: 2
+  - key: second
+    label: {en: "Motion, electron 2", vi: "Động năng, electron 2"}
+    unit: "eV"
+    digits: 2
+  - key: third
+    label: {en: "Motion, electron 3", vi: "Động năng, electron 3"}
+    unit: "eV"
+    digits: 2
+say:
+  none:
+    en: "The coin is too small. No electron leaves."
+    vi: "Đồng xu quá nhỏ. Không electron nào rời đi."
+  some:
+    en: "The photon can pay for a cheap electron, but not for all three."
+    vi: "Photon trả đủ cho một electron rẻ, nhưng không đủ cho cả ba."
+  all:
+    en: "The photon can pay for each of the three. The prices stay, and only the motion grows with the photon."
+    vi: "Photon trả đủ cho từng electron trong cả ba. Giá giữ nguyên, chỉ động năng tăng theo photon."
+# The motion is the energy of the photon less the price: 15.58, 16.70 and 18.75 eV. The second lamp of the text has 40.81 eV.
+checks:
+  - in: {photon: 21.22}
+    out: {first: 5.64, second: 4.52, third: 2.47, say: all}
+  - in: {photon: 40.81}
+    out: {first: 25.23, second: 24.11, third: 22.06, say: all}
+  - in: {photon: 17}
+    out: {first: 1.42, second: 0.3, third: 0, say: some}
+  - in: {photon: 14}
+    out: {first: 0, second: 0, third: 0, say: none}

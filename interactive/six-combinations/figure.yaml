@@ -1,5 +1,5 @@
 # F7, chapter 10. The six combinations of the p clouds of benzene. The still picture is figs/F7/f7-10-six-combinations.py.
-# The color shows the sign, and the size follows the number of each atom. The gray lines are the places where the sign of the upper side changes.
+# The colour shows the sign, and the size follows the number of each atom. The grey lines are the places where the sign of the upper side changes.
 uses: space
 inputs:
   - key: pattern
@@ -41,7 +41,7 @@ say:
     en: "Two lines cross the ring, so the sign changes four times. Two combinations have this energy, and both are empty."
     vi: "Hai đường cắt vòng, nên dấu đổi bốn lần. Có hai tổ hợp mang năng lượng này, và cả hai đều trống."
   top:
-    en: "Three lines cross the ring, and all neighbors have opposite signs. This is the highest level, and it is empty."
+    en: "Three lines cross the ring, and all neighbours have opposite signs. This is the highest level, and it is empty."
     vi: "Ba đường cắt vòng, và mọi nguyên tử kề nhau đều trái dấu. Đây là mức cao nhất, và nó trống."
 checks:
   - in: {pattern: 1, turn: 0, tilt: 0}

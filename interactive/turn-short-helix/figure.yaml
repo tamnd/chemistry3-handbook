@@ -1,0 +1,55 @@
+# B3, chapter 1. The helix 1BNA with its 22 phosphorus atoms. Their distances from the axis, 8.3 to 10.3 angstroms, were computed from data/B1/dodecamer/extract/places.csv;
+# those of the atoms C1' are 4.7 to 7.0. The still picture is figs/B3/b3-01-turn-short-helix.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -60
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+  - key: show
+    label: {en: "Show: 0 all, 1 strands, 2 pairs", vi: "Hiện: 0 tất cả, 1 hai mạch, 2 các cặp"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the axis", vi: "Góc giữa hướng nhìn và trục"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "From the side the balls follow two bands. The pairs lie between them like the steps of a stair. Now tilt."
+    vi: "Nhìn từ bên, các quả cầu chạy theo hai dải. Các cặp nằm giữa như bậc cầu thang. Giờ hãy nghiêng."
+  between:
+    en: "Tilt on until you look along the axis."
+    vi: "Nghiêng tiếp cho đến khi bạn nhìn dọc theo trục."
+  above:
+    en: "The balls make a ring, 8 to 10 Å from the axis, and the pairs fill its middle. The charge is outside, the letters are inside."
+    vi: "Các quả cầu tạo thành một vòng, cách trục 8 đến 10 Å, còn các cặp lấp phần giữa. Điện tích ở ngoài, chữ ở trong."
+  phosphorus:
+    en: "Only the two strands. They look the same whatever is written inside."
+    vi: "Chỉ có hai mạch. Bên trong viết gì thì chúng trông vẫn vậy."
+  letters:
+    en: "Only the pairs. Each bar joins the two sugars of a pair, and all bars have nearly the same length."
+    vi: "Chỉ có các cặp. Mỗi thanh nối hai phân tử đường của một cặp, và mọi thanh dài gần như nhau."
+# The angle is 90 minus the size of the tilt; done again by hand.
+checks:
+  - in: {turn: -60, tilt: 0, show: 0}
+    out: {along: 90, say: side}
+  - in: {turn: 35, tilt: -40, show: 0}
+    out: {along: 50, say: between}
+  - in: {turn: 100, tilt: 86, show: 0}
+    out: {along: 4, say: above}
+  - in: {turn: 0, tilt: 10, show: 1}
+    out: {along: 80, say: phosphorus}
+  - in: {turn: 0, tilt: 0, show: 2}
+    out: {along: 90, say: letters}

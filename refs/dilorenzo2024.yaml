@@ -1,0 +1,16 @@
+key: dilorenzo2024
+type: article
+authors: ["Maria Laura Di Lorenzo"]
+title: "Crystallization of Poly(ethylene terephthalate): A Review"
+journal: "Polymers"
+year: 2024
+volume: "16"
+number: "14"
+pages: "1975"
+doi: 10.3390/polym16141975
+url: "https://doi.org/10.3390/polym16141975"
+accessed: 2026-12-25
+open: true
+note: "Licence CC BY. The sentence on the crystal cell of PET: 1.455 g/cm³ for the crystal and 1.335 g/cm³ for the polymer without crystals. The work behind the two numbers was not opened."
+uses:
+  M1/13: "The two pure densities of PET in the example of the bottle and in the problems."

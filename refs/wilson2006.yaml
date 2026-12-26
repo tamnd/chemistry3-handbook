@@ -1,0 +1,15 @@
+key: wilson2006
+type: article
+authors: [Christopher D. Wilson, Charles W. Anderson, Merle Heidemann, John E. Merrill, Brett W. Merritt, Gail Richmond, Duncan F. Sibley, Joyce M. Parker]
+title: "Assessing students' ability to trace matter in dynamic systems in cell biology"
+journal: "CBE Life Sciences Education"
+volume: 5
+number: 4
+year: 2006
+pages: "323-331"
+doi: 10.1187/cbe.06-02-0142
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1681358/
+open: true
+note: "Only the summary was read."
+uses:
+  B2/07: "Many students do not follow matter through breathing, and turn matter into energy."

@@ -282,3 +282,100 @@
   dim: 1
   unit: 1
   home: A1/11-calibration
+- symbol: r
+  name: number of analyses of one sample
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: c
+  name: cost of one sample or of one analysis
+  dim: 1
+  unit: 1
+  home: A1/01-the-question-before-the-balance
+- symbol: n
+  name: number of equal portions
+  dim: 1
+  unit: 1
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: k
+  name: sensitivity of a method for one substance
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: S
+  name: signal of an instrument
+  dim: 1
+  unit: 1
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: K
+  name: mass of salt that stays after a wash
+  dim: M
+  unit: kg
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: Q
+  name: charge of a ball
+  dim: T I
+  unit: C
+  home: A1/04-speciation
+- symbol: E
+  name: electrode potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A1/08-redox-titration
+  chapters: [A1/12-electrodes-in-use]
+- symbol: p
+  name: mass of a powder
+  dim: M
+  unit: kg
+  home: A1/09-precipitates-and-gravimetry
+- symbol: \lambda
+  name: weight of the newest value in a mean with a memory
+  dim: 1
+  unit: 1
+  home: A1/14-quality
+- symbol: r
+  name: volume of water that a wet solid keeps
+  dim: L^3
+  unit: m^3
+  home: A1/02-from-the-sample-to-the-clear-solution
+- symbol: Q
+  name: amount of electrons
+  dim: N
+  unit: mol
+  home: A1/08-redox-titration
+- symbol: S
+  name: step of the potential for each power of ten
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: A1/08-redox-titration
+- symbol: p
+  name: constant part of the scatter of a calibration
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: r
+  name: ratio of two concentrations
+  dim: 1
+  unit: 1
+  home: A1/04-speciation
+  chapters: [A1/07-complexes-and-hard-water, A1/08-redox-titration]
+- symbol: r
+  name: how closely points follow a straight line
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: Q
+  name: concentration at the moment of mixing
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/09-precipitates-and-gravimetry
+- symbol: S
+  name: solubility
+  dim: N L^-3
+  unit: mol/m^3
+  home: A1/09-precipitates-and-gravimetry
+- symbol: p
+  name: chance of an event in one trial
+  dim: 1
+  unit: 1
+  home: A1/14-quality

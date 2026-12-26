@@ -1,0 +1,9 @@
+complex,what,value,unit,celsius,relation,source
+[Cr(H2O)6]3+,half-life of the exchange of water,40,hour,25,about,begun1959
+[Co(NH3)5(H2O)]3+,half-life of the exchange of water,24.5,hour,27,=,begun1959
+Co2+ with its EDTA complex,half-life of the exchange of cobalt,13,minute,0,about,begun1959
+[Co(NCS)(NH3)5]2+,half-life of aquation,2510,day,25,computed from the printed line,begun1959
+[Cr(NCS)(NH3)5]2+,half-life of aquation,74,day,25,computed from the printed line,begun1959
+[Ni(CN)4]2-,constant of second order for one more cyanide,2.3e6,kg/(mol s),25,=,monlien2002
+[Pd(CN)4]2-,constant of second order for one more cyanide,82,kg/(mol s),25,=,monlien2002
+[Pt(CN)4]2-,constant of second order for one more cyanide,11,kg/(mol s),25,=,monlien2002

@@ -1,0 +1,13 @@
+key: franck1926
+type: article
+authors: [J. Franck, E. G. Dymond]
+title: "Elementary processes of photochemical reactions"
+journal: Transactions of the Faraday Society
+volume: 21
+year: 1926
+pages: "536"
+doi: 10.1039/tf9262100536
+open: false
+note: "Only the title and the record were read."
+uses:
+  P5/08: "The first paper of the picture with the nuclei that stand still."

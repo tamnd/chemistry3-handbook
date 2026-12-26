@@ -1,0 +1,58 @@
+# I2, chapter 11. The second hand of a chain at the free place of the metal, as a concentration, against a free ligand. The numbers for the chain are from
+# a model with lengths and angles only (arm() in figs/I2/_i2_11.py, two runs with 600,000 chains each), no measurement. A pure thought: nothing is mixed.
+inputs:
+  - key: n
+    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong chuỗi"}
+    min: 2
+    max: 8
+    step: 1
+    start: 2
+  - key: free
+    label: {en: "Free ligand, as a power of ten in mol/L", vi: "Phối tử tự do, lũy thừa của mười, mol/L"}
+    min: -3
+    max: 1
+    step: 0.25
+    start: 0
+readout:
+  - key: near
+    label: {en: "The second hand at the place", vi: "Bàn tay thứ hai ở chỗ trống"}
+    unit: "mol/L"
+    digits: 2
+  - key: free
+    label: {en: "A free ligand", vi: "Phối tử tự do"}
+    unit: "mol/L"
+    digits: 3
+  - key: times
+    label: {en: "The second hand is there more often by a factor of", vi: "Bàn tay thứ hai ở đó thường hơn, số lần"}
+    unit: ""
+    digits: 2
+  - key: ring
+    label: {en: "Atoms in the ring", vi: "Số nguyên tử trong vòng"}
+    unit: ""
+    digits: 0
+say:
+  chain:
+    en: "The chain wins by far. Its own second hand is at the place much more often than any free one."
+    vi: "Chuỗi thắng xa. Bàn tay thứ hai của chính nó ở chỗ trống thường hơn nhiều so với một phối tử tự do."
+  close:
+    en: "The chain still wins, but by less than ten."
+    vi: "Chuỗi vẫn thắng, nhưng chưa đến mười lần."
+  other:
+    en: "The free ligand is at the place more often. A long chain in a strong solution makes no ring."
+    vi: "Phối tử tự do ở chỗ trống thường hơn. Chuỗi dài trong dung dịch đậm đặc không khép vòng."
+# The factor by another way: from the difference of the logarithms.
+checks:
+  - in: {n: 2, free: 0}
+    out: {near: 7.78, free: 1, times: 7.78, ring: 5, say: close}
+  - in: {n: 2, free: -3}
+    out: {near: 7.78, free: 0.001, times: 7780, ring: 5, say: chain}
+  - in: {n: 4, free: 0.25}
+    out: {near: 1.49, free: 1.77827941, times: 0.8378885745, ring: 7, say: other}
+  - in: {n: 5, free: 0}
+    out: {near: 0.66, free: 1, times: 0.66, ring: 8, say: other}
+  - in: {n: 8, free: -1}
+    out: {near: 0.175, free: 0.1, times: 1.75, ring: 11, say: close}
+  - in: {n: 7, free: -2}
+    out: {near: 0.17, free: 0.01, times: 17, ring: 10, say: chain}
+  - in: {n: 8, free: 1}
+    out: {near: 0.175, free: 10, times: 0.0175, ring: 11, say: other}

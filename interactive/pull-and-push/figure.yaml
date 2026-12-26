@@ -1,0 +1,49 @@
+# B2, chapter 2. An invented model at 37 degrees Celsius. A is held at 1 mmol/L. The forward rate constant of the first step is the unit and stays the same;
+# the neighbour takes B away with 10^p times this constant. K' = exp(-g/RT), x = K' 10^p, B = K'/(1 + x) in mmol/L, delta G = -RT ln(1 + x), flow = x/(1 + x)
+# of the largest flow. The still picture is figs/B2/b2-02-partner.py (b2-02-neighbour-pulls).
+inputs:
+  - key: p
+    label: {en: "Speed of the neighbour, as a power of ten (0: as fast as the first step)", vi: "Tốc độ của bước bên cạnh, theo luỹ thừa của mười (0: nhanh bằng bước đầu)"}
+    min: -2
+    max: 4
+    step: 0.1
+    start: -2
+  - key: g
+    label: {en: "Standard value of the first step", vi: "Giá trị chuẩn của bước đầu"}
+    unit: "kJ/mol"
+    min: 0
+    max: 20
+    step: 0.5
+    start: 8
+readout:
+  - key: b
+    label: {en: "B", vi: "B"}
+    unit: "µmol/L"
+    digits: 2
+  - key: d
+    label: {en: "ΔG of the first step", vi: "ΔG của bước đầu"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: j
+    label: {en: "Flow, as a share of the largest flow", vi: "Dòng chảy, so với dòng lớn nhất"}
+    unit: "%"
+    digits: 1
+say:
+  rest:
+    en: "B has heaped up to its place at rest. Nearly as many go back as go forward."
+    vi: "B đã tích lại gần đến mức cân bằng. Số phân tử quay lại gần bằng số phân tử đi tới."
+  part:
+    en: "B is below its place at rest. Some go back, and some go on to C."
+    vi: "B thấp hơn mức cân bằng. Một phần quay lại, một phần đi tiếp thành C."
+  run:
+    en: "B stays rare. Most of it goes on to C before it can go back."
+    vi: "B luôn hiếm. Phần lớn đi tiếp thành C trước khi kịp quay lại."
+checks:
+  - in: {p: -2, g: 8}
+    out: {b: 44.92544447943512, d: -0.0011587664854199738, j: 0.044925444479435125, say: rest}
+  - in: {p: 1.5, g: 8}
+    out: {b: 18.562560784121075, d: -2.2803894798807414, j: 58.699971283143704, say: part}
+  - in: {p: 4, g: 8}
+    out: {b: 0.09977800291491991, d: -15.756717448865295, j: 99.77800291491991, say: run}
+  - in: {p: 4, g: 20}
+    out: {b: 0.08107032788141025, d: -4.292141146223776, j: 81.07032788141025, say: run}

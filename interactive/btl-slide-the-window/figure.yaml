@@ -1,0 +1,48 @@
+# M1, chapter 1, fig:btl-find-the-unit. Twelve corners of a polypropylene chain, a CH3 group at every second one. The lower row sets copies of the
+# window one behind the other, and the model compares it with the chain from the same corner on. The still picture is figs/M1/m1-01-find-the-unit-in-a-chain.py.
+inputs:
+  - key: start
+    label: {en: "The window begins at corner", vi: "Khung bắt đầu ở góc số"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: size
+    label: {en: "Corners in the window", vi: "Số góc trong khung"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: corners
+    label: {en: "Carbon atoms of the chain in the window", vi: "Số nguyên tử carbon của mạch chính trong khung"}
+    unit: ""
+    digits: 0
+  - key: branches
+    label: {en: "CH₃ branches in the window", vi: "Số nhánh CH₃ trong khung"}
+    unit: ""
+    digits: 0
+say:
+  unit:
+    en: "The smallest piece that comes back. Its copies build the same chain, wherever you begin to cut."
+    vi: "Đây là đoạn nhỏ nhất lặp lại. Các bản sao của nó tạo đúng mạch này, dù bạn bắt đầu cắt ở đâu."
+  twice:
+    en: "The copies build the same chain, but the window holds the pattern more than once."
+    vi: "Các bản sao tạo đúng mạch này, nhưng khung chứa mẫu lặp nhiều hơn một lần."
+  wrong:
+    en: "The copies build another chain. Look at the branches in the lower row."
+    vi: "Các bản sao tạo ra một mạch khác. Hãy nhìn các nhánh ở hàng dưới."
+# By hand: corners 1, 3, 5, ... bear a branch. A window of an odd size sets two corners of one kind side by side in the copies.
+checks:
+  - in: {start: 0, size: 2}
+    out: {corners: 2, branches: 1, say: unit}
+  - in: {start: 1, size: 2}
+    out: {corners: 2, branches: 1, say: unit}
+  - in: {start: 0, size: 3}
+    out: {corners: 3, branches: 1, say: wrong}
+  - in: {start: 1, size: 3}
+    out: {corners: 3, branches: 2, say: wrong}
+  - in: {start: 2, size: 4}
+    out: {corners: 4, branches: 2, say: twice}
+  - in: {start: 1, size: 1}
+    out: {corners: 1, branches: 1, say: wrong}

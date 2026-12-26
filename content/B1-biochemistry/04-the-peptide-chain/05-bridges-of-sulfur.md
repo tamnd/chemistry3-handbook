@@ -15,7 +15,7 @@ The two H do not float away. Another substance takes them, and in the end it is 
 A **disulfide bond** is a bond S-S between the sulfur atoms of two cysteines. It joins two places of one chain, or two chains. It is about 2.05 Å long.
 :::
 
-How strong is it? To pull S from S costs about 250 kJ/mol [@wikipediadisulfide2026]. That is weaker than a bond C-C with its 330 kJ/mol, and about ten times stronger than a good hydrogen bond. Warm water does not open it. An S-S bond can be opened only by a reaction: another substance must bring electrons.
+How strong is it? To pull S from S costs about 250 kJ/mol [@wikipediadisulfide2026]. That is weaker than a bond C-C with its 350 kJ/mol, and about ten times stronger than a good hydrogen bond. Warm water does not open it. An S-S bond can be opened only by a reaction: another substance must bring electrons.
 
 ## Three bridges in insulin {#sec:pep-insulin}
 

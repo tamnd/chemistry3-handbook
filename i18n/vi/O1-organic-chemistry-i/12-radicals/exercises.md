@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/O1-organic-chemistry-i/12-radicals/exercises.md
-source_hash: c64a7436
+source_hash: a58d51e5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -69,19 +69,17 @@ Cả bốn halogen đều có thể quay cùng một bánh xe với methane, ch�
 :::
 
 ::: exercise exr:rad-shares-to-rates {level=2 kind=data}
-Một cuốn sách cho các phần này với 2-methylbutane, $\ce{(CH3)2CH-CH2-CH3}$, khi có một nguyên tử chlorine vào [@openstaxhalogenation2024].
+Một thầy giáo ở Yale cho sinh viên các phần này với chlorine làm bài tập về nhà [@mcbride2011]. Với chúng, sinh viên phải đoán trước sản phẩm của 2-methylbutane, $\ce{(CH3)2CH-CH2-CH3}$. Phân tử này có chín hydrogen bậc một, hai hydrogen bậc hai và một hydrogen bậc ba.
 
-| Sản phẩm | Số hydrogen ở chỗ này | Phần, % |
-| --- | ---: | ---: |
-| 1-chloro-2-methylbutane | 6 | 29 |
-| 1-chloro-3-methylbutane | 3 | 14 |
-| 2-chloro-3-methylbutane | 2 | 33 |
-| 2-chloro-2-methylbutane | 1 | 24 |
+| Alkane | H bậc một | H trong | Phần bậc một, % | Phần trong, % |
+| --- | ---: | ---: | ---: | ---: |
+| propane | 6 | 2 | 43 | 57 |
+| 2-methylpropane | 9 | 1 | 64 | 36 |
 
-1. Tính phần cho một hydrogen ở mỗi chỗ.
-2. Hai chỗ đầu đều là bậc một. Chúng có khớp nhau không? Hãy gộp chúng lại.
-3. Tìm tốc độ của một hydrogen bậc hai và của một hydrogen bậc ba, khi hydrogen bậc một được tính là 1.
-4. Các tốc độ của bạn gần như là số nguyên hoặc số có nửa đơn vị. Điều này cho bạn biết gì về nguồn gốc của bốn phần ấy?
+1. Tìm tốc độ của một hydrogen bậc hai và của một hydrogen bậc ba, khi hydrogen bậc một được tính là 1.
+2. Tính phần của 2-chloro-2-methylbutane.
+3. Phần này sẽ là bao nhiêu nếu mọi hydrogen ra đi dễ như nhau? Một cuốn sách giáo khoa nói rằng ở 300 °C chloride bậc ba có phần lớn gấp khoảng ba lần số ấy [@robertscaserio1977]. Con số của bạn có hợp không?
+4. Cũng cuốn sách ấy nói rằng ba tốc độ tiến gần đến 1, 1 và 1 khi khí còn nóng hơn nữa. Cuối cùng các chloride bậc một, bậc hai và bậc ba sẽ có phần bao nhiêu? Điều này cho bạn biết gì về một bảng tốc độ?
 :::
 
 ::: exercise exr:rad-brown-glass {level=2 kind=context}

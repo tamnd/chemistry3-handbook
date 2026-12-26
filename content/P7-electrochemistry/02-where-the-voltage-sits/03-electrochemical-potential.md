@@ -40,7 +40,7 @@ Here is the reason why the pile works and a ring of two metals does not. In a pu
 ## Why it stops {#sec:sit-why-it-stops}
 
 Put numbers on the zinc. Say that a zinc ion is lower by 40 kJ/mol in this water than in the metal, by its chemical part. The number is invented, because the true one is unknown, and you will see why. At the start the metal has no charge, and ions leave. The metal gets negative. Its potential sinks below the water, and now the charge part of an ion in the *water* is the higher one. It has to climb out. The step grows until the climb is 40 kJ/mol:
-$$ 2F\,\Delta\varphi = \qty{40}{kJ/mol}, \qquad \Delta\varphi = \frac{40{,}000}{2 \times 96{,}485} = \qty{0.21}{V}. $$
+$$ 2F\,\Delta\varphi = \qty{40}{kJ/mol}, \qquad \Delta\varphi = \frac{\qty{40000}{}}{2 \times \qty{96485}{}} = \qty{0.21}{V}. $$
 
 ::: figure fig:sit-two-parts-one-sum {fig=p7-02-two-parts-one-sum width=1}
 One mole of zinc ions in the metal and in the water, before and after. The chemical part does not change. The charge part grows until the two sums are level. The 40 kJ/mol are invented.
@@ -57,10 +57,10 @@ Compare it with sugar in tea, which goes on dissolving until the tea is full. Su
 ## What cannot be taken apart {#sec:sit-not-apart}
 
 Write the law for the zinc ion and solve for the step:
-$$ \varphi_\mathrm{metal} - \varphi_\mathrm{water} = \frac{\mu_\mathrm{water} - \mu_\mathrm{metal}}{2F}. $$ {#eq:sit-step}
+$$ \varphi_\text{metal} - \varphi_\text{water} = \frac{\mu_\text{water} - \mu_\text{metal}}{2F}. $$ {#eq:sit-step}
 On the left is a step that you would like to know. On the right is a difference of two chemical parts, in water and in metal, between phases that have nothing in common. To measure it you would have to carry a zinc ion across without its charge. No such thing exists. An ion comes with its charge, always, and each measurement gives the sum.
 
-But look at what happens when the water changes and the metal stays. In a thin solution $\mu_\mathrm{water} = \mu^\circ + RT\ln(c/c^\circ)$, by @eq:pot-solute. The unknown parts are the same before and after, so they drop out of the *change*:
+But look at what happens when the water changes and the metal stays. In a thin solution $\mu_\text{water} = \mu^\circ + RT\ln(c/c^\circ)$, by @eq:pot-solute. The unknown parts are the same before and after, so they drop out of the *change*:
 $$ \text{change of the step} = \frac{RT}{2F}\ln\frac{c_\text{new}}{c_\text{old}}. $$ {#eq:sit-change}
 For ten times less zinc this is $\frac{25.7}{2}\ln\frac{1}{10} = \qty{-29.6}{mV}$. This is the 30 mV of @fig:sit-move-the-steps. You may have met it as the law of Nernst (@law:ele-nernst), and Chapter 5 makes it exact.
 
@@ -75,16 +75,16 @@ So a voltmeter cannot see one step. What does it see? Look at its two wires.
 ::: derivation der:sit-what-a-voltmeter-reads (What a voltmeter reads) {lean="none: two uses of the law of equal values at rest"}
 *The question.* A cell has a wire of copper at each end, at one temperature. Which quantity does a voltmeter show, and what does it have to do with the reaction?
 
-*The wires.* A voltmeter lets a tiny current pass and shows how strongly the electrons are pushed from one wire to the other. The push is the difference of $\tilde\mu_\mathrm{e}$. For one mole of electrons that go from left to right it is $\tilde\mu_\mathrm{e}^\mathrm{right} - \tilde\mu_\mathrm{e}^\mathrm{left}$. Divide by the charge $-F$, and you have volts:
-$$ E = -\frac{\tilde\mu_\mathrm{e}^\mathrm{right} - \tilde\mu_\mathrm{e}^\mathrm{left}}{F}. $$ {#eq:sit-meter}
-Both wires are the same metal, so $\mu_\mathrm{e}$ is the same in both and drops out. What stays is $E = \varphi_\mathrm{right} - \varphi_\mathrm{left}$, the distance between the two ends of the staircase.
+*The wires.* A voltmeter lets a tiny current pass and shows how strongly the electrons are pushed from one wire to the other. The push is the difference of $\tilde\mu_\mathrm{e}$. For one mole of electrons that go from left to right it is $\tilde\mu_\mathrm{e}^\text{right} - \tilde\mu_\mathrm{e}^\text{left}$. Divide by the charge $-F$, and you have volts:
+$$ E = -\frac{\tilde\mu_\mathrm{e}^\text{right} - \tilde\mu_\mathrm{e}^\text{left}}{F}. $$ {#eq:sit-meter}
+Both wires are the same metal, so $\mu_\mathrm{e}$ is the same in both and drops out. What stays is $E = \varphi_\text{right} - \varphi_\text{left}$, the distance between the two ends of the staircase.
 
 *The inside.* Take zinc at the left and copper at the right. At each border use @law:sit-equal-at-rest for the one that crosses. Electrons cross from the wire to the zinc, so they have the same $\tilde\mu_\mathrm{e}$ in both. Zinc is made of ions and electrons, and so
-$$ \mu(\ce{Zn}) = \tilde\mu(\ce{Zn^2+}) + 2\tilde\mu_\mathrm{e}^\mathrm{left}, \qquad \mu(\ce{Cu}) = \tilde\mu(\ce{Cu^2+}) + 2\tilde\mu_\mathrm{e}^\mathrm{right}, $$
+$$ \mu(\ce{Zn}) = \tilde\mu(\ce{Zn^2+}) + 2\tilde\mu_\mathrm{e}^\text{left}, \qquad \mu(\ce{Cu}) = \tilde\mu(\ce{Cu^2+}) + 2\tilde\mu_\mathrm{e}^\text{right}, $$
 with the ions as they are in the two solutions. Subtract the first from the second:
-$$ 2\left(\tilde\mu_\mathrm{e}^\mathrm{right} - \tilde\mu_\mathrm{e}^\mathrm{left}\right) = \underbrace{\mu(\ce{Cu}) + \mu(\ce{Zn^2+}) - \mu(\ce{Zn}) - \mu(\ce{Cu^2+})}_{\Delta G} + 2F\left(\varphi_\mathrm{water}^\mathrm{left} - \varphi_\mathrm{water}^\mathrm{right}\right). $$
+$$ 2\left(\tilde\mu_\mathrm{e}^\text{right} - \tilde\mu_\mathrm{e}^\text{left}\right) = \underbrace{\mu(\ce{Cu}) + \mu(\ce{Zn^2+}) - \mu(\ce{Zn}) - \mu(\ce{Cu^2+})}_{\Delta G} + 2F\left(\varphi_\text{water}^\text{left} - \varphi_\text{water}^\text{right}\right). $$
 Put this into @eq:sit-meter:
-$$ E = -\frac{\Delta G}{2F} + \left(\varphi_\mathrm{water}^\mathrm{right} - \varphi_\mathrm{water}^\mathrm{left}\right). $$ {#eq:sit-with-junction}
+$$ E = -\frac{\Delta G}{2F} + \left(\varphi_\text{water}^\text{right} - \varphi_\text{water}^\text{left}\right). $$ {#eq:sit-with-junction}
 
 *Read it.* The steps at the metals are gone. If both waters have the same potential, the meter shows the Gibbs energy of the reaction and nothing else. If they have not, the difference between the two waters comes on top. @sec:sit-two-waters is about this last term.
 :::

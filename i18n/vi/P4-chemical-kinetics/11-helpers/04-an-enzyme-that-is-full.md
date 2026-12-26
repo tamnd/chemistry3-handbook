@@ -1,12 +1,12 @@
 ---
 title: Một enzyme đã đầy
 source: content/P4-chemical-kinetics/11-helpers/04-an-enzyme-that-is-full.md
-source_hash: b0e6cef9
+source_hash: 1760a8e4
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bây giờ đến men. Cái sủi bọt trong cốc là việc của *catalase*, một enzyme. Đó là một protein có một cái túi, và trong cái túi ấy một phân tử peroxide tách ra (@sec:cat-pocket trong P2). Từ chỗ đó bạn đã biết dáng của định luật của nó: lúc đầu dốc, rồi thoải hơn, rồi gần như nằm ngang. Ở đây bạn học thêm ba điều. Định luật ấy từ đâu ra, từng bước một? Khi nào dùng nó là *hợp lí*? Và làm sao lấy được hai con số tốt từ những điểm phân tán?
+Bây giờ đến men. Cái sủi bọt trong cốc là việc của *catalase*, một enzyme. Đó là một protein có một cái túi, và trong cái túi ấy một phân tử peroxide tách ra (@sec:cat-pocket). Từ chỗ đó bạn đã biết dáng của định luật của nó: lúc đầu dốc, rồi thoải hơn, rồi gần như nằm ngang. Ở đây bạn học thêm ba điều. Định luật ấy từ đâu ra, từng bước một? Khi nào dùng nó là *hợp lí*? Và làm sao lấy được hai con số tốt từ những điểm phân tán?
 
 ## Hai giai đoạn và một cái túi {#sec:hel-one-pocket}
 

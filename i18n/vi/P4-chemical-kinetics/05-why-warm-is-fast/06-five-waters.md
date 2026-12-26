@@ -1,7 +1,7 @@
 ---
 title: Năm cốc nước
 source: content/P4-chemical-kinetics/05-why-warm-is-fast/06-five-waters.md
-source_hash: 070ad29b
+source_hash: 7231b3d9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -68,7 +68,7 @@ Mười lần chạy, hai lần trong mỗi loại nước. Hai nửa của mộ
 
 1. **Từ một thời gian đến một tốc độ.** Bạn không biết hằng số tốc độ, nhưng cốc nào xong trong một nửa thời gian thì đi nhanh gấp đôi. Vì vậy hãy lấy $1/\text{thời gian}$ làm số đo độ nhanh, và tính $\ln(1/\text{thời gian})$ cho mỗi lần chạy.
 2. **Đường thẳng.** Vẽ nó theo $1/T$, với $T$ tính bằng kelvin, như trong @fig:war-lab-lines. Khớp một đường thẳng với cả mười điểm. Độ dốc nhân với $-R$ là $E_\mathrm{a}$ của bạn, theo @def:war-measured-slope.
-3. **Cái dải.** Lấy độ không đảm bảo đo của độ dốc từ độ phân tán (@der:fit-slope-error ở F3).
+3. **Cái dải.** Lấy độ không đảm bảo đo của độ dốc từ độ phân tán (@der:fit-slope-error).
 4. **Điểm giữa.** Tính $T_\mathrm{m}$ và thời gian ở đó. Trong các con số của bạn, số nào được biết rõ nhất?
 5. **Nó có cong không?** Khớp ba nhiệt độ lạnh và ba nhiệt độ ấm, mỗi nhóm riêng, với 25 °C có mặt ở cả hai nhóm. Hai độ dốc có khác nhau nhiều hơn độ không đảm bảo đo của chúng không?
 
