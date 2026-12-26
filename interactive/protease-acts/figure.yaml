@@ -2,7 +2,7 @@
 # drawn to show the idea. The still picture is figs/O2/o2-14-protease-acts.py.
 inputs:
   - key: stop
-    label: {en: "Stop", vi: "Trạm"}
+    label: {en: "Stop", vi: "Chỗ dừng"}
     min: 1
     max: 5
     step: 1
@@ -14,19 +14,19 @@ readout:
 say:
   one:
     en: "The nitrogen atom of the chain holds the acyl group. The OH of serine is free, and the ring of histidine has its pair free."
-    vi: "Nguyên tử nitrogen của chuỗi giữ nhóm acyl. Nhóm OH của serine còn tự do, và vòng của histidine có một cặp electron tự do."
+    vi: "Nguyên tử nitơ của mạch giữ nhóm acyl. Nhóm OH của serine còn tự do, và vòng của histidine có cặp electron tự do."
   two:
     en: "Act 1, the move A. Two hold it now: the nitrogen atom of the chain and the oxygen atom of serine. The proton of the OH sits on the ring."
-    vi: "Màn 1, bước A. Bây giờ có hai nguyên tử giữ: nitrogen của chuỗi và oxygen của serine. Proton của nhóm OH đang ở trên vòng."
+    vi: "Màn 1, động tác A. Bây giờ có hai kẻ giữ nhóm acyl: nguyên tử nitơ của mạch và nguyên tử oxygen của serine. Proton của nhóm OH đang ở trên vòng."
   three:
     en: "Act 2, the move L. The oxygen atom of serine holds the acyl group, by an ester bond. The amine has left, and it took the proton from the ring."
-    vi: "Màn 2, bước L. Oxygen của serine giữ nhóm acyl bằng một liên kết ester. Amine đã rời đi và mang theo proton của vòng."
+    vi: "Màn 2, động tác L. Nguyên tử oxygen của serine giữ nhóm acyl, bằng một liên kết ester. Amine đã rời đi, mang theo proton của vòng."
   four:
     en: "Act 3, the move A. A water molecule has come in. Two hold the acyl group: the oxygen atom of serine and the one from the water. The ring has a proton again."
-    vi: "Màn 3, bước A. Một phân tử nước đã đi vào. Hai nguyên tử giữ nhóm acyl: oxygen của serine và oxygen từ nước. Vòng lại mang một proton."
+    vi: "Màn 3, động tác A. Một phân tử nước đã đi vào. Hai kẻ giữ nhóm acyl: nguyên tử oxygen của serine và nguyên tử oxygen của nước. Vòng lại có một proton."
   five:
     en: "Act 4, the move L. The OH from the water holds the acyl group, and this is a new C end. Serine has its proton back, and the next chain can come."
-    vi: "Màn 4, bước L. Nhóm OH từ nước giữ nhóm acyl, và đây là một đầu C mới. Serine đã lấy lại proton, và chuỗi tiếp theo có thể vào."
+    vi: "Màn 4, động tác L. Nhóm OH của nước giữ nhóm acyl, và đây là một đầu C mới. Serine đã có lại proton của mình, và mạch kế tiếp có thể đến."
 checks:
   - in: {stop: 1}
     out: {holders: 1, say: one}
