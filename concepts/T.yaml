@@ -330,7 +330,7 @@
   term:
     en: viscosity
     vi: độ nhớt
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/01-syrup-between-two-plates
   prerequisites: [shear-stress]
 - id: shear-stress
   term:
@@ -338,7 +338,7 @@
     vi: ứng suất cắt
   forms:
     en: [shear stresses]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/01-syrup-between-two-plates
   prerequisites: [molar-flux]
 - id: shell-balance
   term:
@@ -346,13 +346,13 @@
     vi: cân bằng trên lớp mỏng
   forms:
     en: [shell balances]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/02-momentum-walks-sideways
   prerequisites: [control-volume, steady-state]
 - id: laminar-flow
   term:
     en: laminar flow
     vi: chảy tầng
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/04-the-fourth-power
   prerequisites: [viscosity]
 - id: settling-velocity
   term:
@@ -360,13 +360,13 @@
     vi: vận tốc lắng
   forms:
     en: [settling velocities]
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/05-falling-through-a-liquid
   prerequisites: [viscosity]
 - id: shear-thinning
   term:
     en: shear thinning
     vi: loãng khi trượt
-  home: T2/02-viscosity-and-momentum
+  home: T2/02-viscosity-and-momentum/06-liquids-that-do-not-obey
   prerequisites: [viscosity]
 - id: heat-flux
   term:
