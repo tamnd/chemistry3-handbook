@@ -616,7 +616,7 @@
     vi: bánh lọc
   forms:
     en: [filter cakes]
-  home: T2/11-crystals-filters-and-dryers
+  home: T2/11-crystals-filters-and-dryers/02-a-cake-that-filters
   prerequisites: [filtration, packed-bed]
 - id: drying-curve
   term:
@@ -624,7 +624,7 @@
     vi: đường cong sấy
   forms:
     en: [drying curves]
-  home: T2/11-crystals-filters-and-dryers
+  home: T2/11-crystals-filters-and-dryers/04-the-curve-bends
   prerequisites: [wet-bulb-temperature]
 - id: minimum-work-of-separation
   term:
