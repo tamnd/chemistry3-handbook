@@ -59,7 +59,7 @@ title: Solutions
 
 ::: solution exr:sky-which-side
 - *(a)* The left one. Its frequency is higher than 115.271 GHz.
-- *(b)* Left: $299{,}792 \cdot (115.310-115.271)/115.271 = 101$ km/s towards us. Right: 102 km/s away from us.
+- *(b)* Left: $299{,}792 \cdot (115.310-115.271)/115.271 = 101$ km/s towards us. Right: 101 km/s away from us.
 - *(c)* The arrows at the left and at the right end point in opposite directions along our line. The horn at the higher frequency gets "comes", the one at the lower frequency "goes".
 :::
 
@@ -101,8 +101,8 @@ title: Solutions
 ::: solution exr:sky-molecules-above-one-square-metre
 - *(a)* $10{,}330/0.0290 = 356{,}000$ mol, which are $2.15\cdot10^{29}$ molecules.
 - *(b)* $9.1\cdot10^{25}$.
-- *(c)* For 420 ppm there are $9.0\cdot10^{25}$ molecules, so $1100/9.0\cdot10^{25} = 1.2\cdot10^{-23}$ m². The square has $10^{-20}$ m². The shadow is 800 times smaller than the square. A molecule is a small target for this light.
-- *(d)* It compares with the other molecules of the air. The light does not. It asks only how many shadows stand in its way, and in the middle of the band 1100 of them lie one above the other over each point.
+- *(c)* For 420 ppm there are $9.0\cdot10^{25}$ molecules, and straight up the optical depth is $1100/1.5 = 730$. So the shadow is $730/9.0\cdot10^{25} = 8\cdot10^{-24}$ m². The square has $10^{-20}$ m². The shadow is 1200 times smaller than the square. A molecule is a small target for this light.
+- *(d)* It compares with the other molecules of the air. The light does not. It asks only how many shadows stand in its way, and in the middle of the band about 730 of them lie one above the other over each point.
 :::
 
 ::: solution exr:sky-spectrum-to-heights

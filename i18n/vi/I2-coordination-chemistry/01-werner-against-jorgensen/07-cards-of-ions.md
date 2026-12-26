@@ -72,4 +72,4 @@ Muối 4 đứng thay cho muối có ba nhóm nitrite ở @sec:wer-three. Lấy 
 
 ## Đổi một thứ {#sec:wer-cards-change}
 
-Quy tắc cho platinum nói "chia đều cho hai nhánh". Hãy phá quy tắc ấy. Ở muối 6, đặt cả hai $\ce{NH3}$ vào *một* nhánh, để Cl kia nằm ngay ở kim loại. Bây giờ mạch dự đoán bao nhiêu ion? Hai, không phải ba. Với muối 6 và muối 8, thuyết mạch có hơn một công thức để đưa ra, và như thế thì khó bắt lỗi một lí thuyết hơn. Nhưng không cách bày thẻ nào cho số không. Chừng nào trong mạch còn một $\ce{NH3}$ thì ở cuối mạch có một Cl. Đó chính là điều người ta đã hỏi cây kim.
+Quy tắc cho platinum nói "chia đều cho hai nhánh". Hãy phá quy tắc ấy. Ở muối 6, đặt cả hai $\ce{NH3}$ vào *một* nhánh, để Cl kia nằm ngay ở kim loại. Bây giờ mạch dự đoán bao nhiêu ion? Hai, không phải ba. Với muối 6 và muối 8, thuyết mạch có hơn một công thức để đưa ra, và như thế thì khó bắt lỗi một lí thuyết hơn. Nhưng không cách bày thẻ nào cho số 0. Chừng nào trong mạch còn một $\ce{NH3}$ thì ở cuối mạch có một Cl. Đó chính là điều người ta đã hỏi cây kim.
