@@ -1,0 +1,14 @@
+key: canoochoa2022
+type: article
+authors: [Jon Caño-Ochoa, Ainhoa Ruiz-Aracama, María D. Guillén]
+title: "Alpha-tocopherol, a powerful molecule, leads to the formation of oxylipins in polyunsaturated oils differently to the temperature increase: a detailed study by proton nuclear magnetic resonance of walnut oil oxidation"
+journal: Antioxidants
+volume: 11
+number: 4
+year: 2022
+pages: "604"
+doi: 10.3390/antiox11040604
+open: true
+note: "CC BY 4.0, PMC9031923. Walnut oil in open dishes at 40 and 70 degrees Celsius, without and with much added vitamin E. Table 1 has the loss of linoleic and linolenic groups in two stages. We read the parts on the storage, on these losses and on the fate of the vitamin."
+uses:
+  E3/07: "The quiet stage and the steep stage of walnut oil, and what much added vitamin E does to them."

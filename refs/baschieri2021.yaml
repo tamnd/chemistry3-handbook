@@ -1,0 +1,14 @@
+key: baschieri2021
+type: article
+authors: [Andrea Baschieri, Riccardo Amorati]
+title: "Methods to determine chain-breaking antioxidant activity of nanomaterials beyond DPPH. A review"
+journal: Antioxidants
+volume: 10
+number: 10
+year: 2021
+pages: "1551"
+doi: 10.3390/antiox10101551
+open: true
+note: "CC BY 4.0, PMC8533328. Section 5.5 has the rate of the uptake of oxygen without and with an antioxidant and the length of the quiet time, n times the antioxidant divided by the rate of the start. Table 2 has rate constants at 30 degrees Celsius. We read these parts."
+uses:
+  E3/07: "The law of the lag, the two radicals that one molecule of vitamin E takes, its rescue by vitamin C, and the rate constants of methyl linoleate."
