@@ -28,7 +28,7 @@ Two shapes and what they fill. A cone has a wide head and one thin tail, and con
 
 For the tails we need $v$ and $l$. For a chain with $n$ carbon atoms the table values are, in nanometres [@nagy2022]:
 
-$$ v = 0.0274 + 0.0269\,n, \qquad l = 0.15 + 0.1265\,n . $$ {#eq:lip-tail-size}
+$$ v = \qty{0.0274}{} + \qty{0.0269}{}\,n, \qquad l = \qty{0.15}{} + \qty{0.1265}{}\,n . $$ {#eq:lip-tail-size}
 
 One nanometre is 10 Å, and we use nm in this chapter.
 
@@ -46,7 +46,7 @@ One nanometre is 10 Å, and we use nm in this chapter.
 
 Now a surprise. Make the tail longer, and $v$ grows, but $l$ grows too. From 8 to 18 carbon atoms the quotient $v/l$ stays between 0.209 and 0.211 nm². So the length cancels! What is left is a rule that you can keep in your head:
 
-$$ p \approx \frac{0.21\ \text{nm}^2 \times \text{number of tails}}{a} . $$
+$$ p \approx \frac{\qty{0.21}{nm^2} \times \text{number of tails}}{a} . $$
 
 ::: figure fig:lip-slide {fig=b1-11-slide-the-tail interactive=slide-the-tail width=1}
 The number $p$ for one and for two tails against the area of the head. The four fields are ball, rod, sheet and turned over. On the screen you choose the tails, their length and the head. Try to leave the field "sheet" with the length and nothing else.

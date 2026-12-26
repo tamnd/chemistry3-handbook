@@ -1,0 +1,53 @@
+# O3, chapter 9. Two shapes A and B in the balance 10 to 1, exits with 0.1 per second (A) and 10 per second (B), and a door from B to A with 0, 1,
+# 10, 100 or 1000 per second. The shares and the products are the exact answer of the two rate equations. The still picture is
+# figs/O3/o3-09-door-from-wide-to-closed.py.
+inputs:
+  - key: door
+    label: {en: "Door, from closed (0) over 1, 10, 100 to 1000 per second (4)", vi: "Cửa, từ đóng (0) qua 1, 10, 100 đến 1000 mỗi giây (4)"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: time
+    label: {en: "Time, nine steps from 0.01 s to 100 s", vi: "Thời gian, chín bước từ 0,01 s đến 100 s"}
+    min: 1
+    max: 9
+    step: 1
+    start: 5
+readout:
+  - key: ratio
+    label: {en: "Ratio P_B to P_A so far", vi: "Tỉ số P_B trên P_A tới lúc này"}
+    digits: 2
+  - key: made
+    label: {en: "Product made so far", vi: "Sản phẩm đã tạo tới lúc này"}
+    unit: "%"
+    digits: 1
+say:
+  early:
+    en: "It is early. The shapes are still nearly in balance, so B leads by almost 10 to 1, whatever the door does."
+    vi: "Còn sớm. Hai dạng vẫn gần cân bằng nên B dẫn gần 10 : 1, dù cửa thế nào."
+  wide:
+    en: "The door is wide. What leaves through B is filled up at once, and the ratio stays at 10 to 1 to the end."
+    vi: "Cửa rộng. Phần thoát qua B được bù ngay, và tỉ số giữ ở 10 : 1 đến cuối."
+  narrow:
+    en: "B runs low, and the door fills it up too slowly. The ratio falls. Choose a wider door and look again."
+    vi: "B cạn dần, và cửa bù quá chậm. Tỉ số giảm. Hãy chọn cửa rộng hơn rồi nhìn lại."
+  closed:
+    en: "The door is closed. B is soon empty, and at the end only the shares of the start count: 1 to 10."
+    vi: "Cửa đóng. B sớm cạn, và đến cuối chỉ phần chia lúc đầu có tác dụng: 1 : 10."
+# By hand: with the closed door B is empty after a second, so P_B = 1/11 = 0.0909, and P_A = (10/11)(1 - e^-0.1) = 0.0865: the ratio is 1.05.
+checks:
+  - in: {door: 0, time: 5}
+    out: {ratio: 1.05078548672, made: 17.7416401792, say: closed}
+  - in: {door: 1, time: 3}
+    out: {ratio: 6.46140053297, made: 6.74067200182, say: narrow}
+  - in: {door: 1, time: 5}
+    out: {ratio: 1.82374170752, made: 23.5470850879, say: narrow}
+  - in: {door: 1, time: 7}
+    out: {ratio: 1.10827255527, made: 86.2651630053, say: narrow}
+  - in: {door: 2, time: 9}
+    out: {ratio: 5.28571428571, made: 100, say: narrow}
+  - in: {door: 4, time: 9}
+    out: {ratio: 9.91081081081, made: 100, say: wide}
+  - in: {door: 3, time: 1}
+    out: {ratio: 9.65520985904, made: 0.966958174884, say: early}
