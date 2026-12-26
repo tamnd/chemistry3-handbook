@@ -785,7 +785,7 @@
 - id: biogenic-carbon
   term:
     en: biogenic carbon
-    vi: cacbon có nguồn gốc sinh học
+    vi: carbon có nguồn gốc sinh học
   home: T3/07-carbon-that-grows
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
@@ -869,7 +869,7 @@
 - id: carbon-footprint
   term:
     en: carbon footprint
-    vi: dấu chân cacbon
+    vi: dấu chân carbon
   forms:
     en: [carbon footprints]
   home: T3/10-life-cycle-assessment
@@ -1097,7 +1097,7 @@
 - id: superphosphate
   term:
     en: superphosphate
-    vi: superphosphat
+    vi: superphosphate
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [contact-process]
 - id: phosphogypsum
@@ -1109,7 +1109,7 @@
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
-    vi: quá trình clorua
+    vi: quá trình chloride
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [recycle]
 - id: steam-cracking
@@ -1147,7 +1147,7 @@
 - id: btx
   term:
     en: BTX aromatics
-    vi: nhóm BTX (benzen, toluen, xylen)
+    vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
   home: T4/11-aromatics-dyes-and-intermediates
@@ -1155,7 +1155,7 @@
 - id: cumene-process
   term:
     en: cumene process
-    vi: quá trình cumen
+    vi: quá trình cumene
   home: T4/11-aromatics-dyes-and-intermediates
   prerequisites: [btx, co-product]
 - id: c1-chemistry
