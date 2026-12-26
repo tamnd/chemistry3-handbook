@@ -1,0 +1,11 @@
+key: wikipediabalticsea2026
+type: web
+title: "Baltic Sea"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Baltic_Sea
+accessed: 2026-12-27
+open: true
+note: "The open surface water has generally 0.3 to 0.9 percent of salt."
+uses:
+  T2/12: "The salt of the Baltic Sea, for the data lab."

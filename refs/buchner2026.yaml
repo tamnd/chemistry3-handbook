@@ -1,0 +1,16 @@
+key: buchner2026
+type: article
+authors: [David Büchner, Ronny Pini]
+title: "Unary and Binary Dynamic Column Breakthrough Experiments with Carbon Dioxide and Nitrogen Imaged by X-ray Computed Tomography"
+journal: Langmuir
+year: 2026
+volume: 42
+issue: 21
+pages: 14716-14732
+doi: 10.1021/acs.langmuir.6c00250
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13235649/
+accessed: 2026-12-26
+open: true
+note: "Read in the copy of PubMed Central. Licence CC BY 4.0. The data set loading-curves of T2 is its table of parameters."
+uses:
+  T2/12: "How much carbon dioxide and nitrogen a zeolite and a carbon hold, and when the gas leaves a bed."
