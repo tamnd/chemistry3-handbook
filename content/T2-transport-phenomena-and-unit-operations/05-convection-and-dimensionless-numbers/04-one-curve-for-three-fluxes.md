@@ -21,7 +21,7 @@ $$ \frac f8 \;\approx\; \frac{h}{\rho c_p\bar u}\,\mathrm{Pr}^{2/3} \;\approx\; 
 This is the analogy of the three fluxes, or **transport analogy**. The two terms on the right have the short name $j$. It is a correlation too, and it holds for the *friction at a smooth wall* in turbulent flow. In one sentence: who knows one of the three knows the other two.
 
 ::: figure fig:cnv-common-curve {fig=t2-05-common-curve width=1}
-One curve for three fluxes. The points are $f/8$ from the friction in five pipes with water and air [@stantonpannell1914]. The line is $j$ from the correlation for heat, @eq:cnv-pipe. Nobody has moved the line to the points.
+One curve for three fluxes. The points are $f/8$ from the friction in five pipes with water and air [@stantonpannell1914]. The line is $j$ from the correlation for heat, @eq:cnv-pipe. Nobody has moved the line to the points. They lie between 5 % below it and 17 % above it.
 :::
 
 Our pipe shows it. From the friction, $f/8$ = 0.0033. From the heat, $j$ = 0.0032. The first was measured with a pressure gauge and the second with thermometers.

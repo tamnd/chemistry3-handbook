@@ -32,10 +32,10 @@ A coefficient of 2900 W/(m² K) says little to most people. A thickness says mor
 $$ \delta = \frac{\lambda}{h} \quad\text{for heat}, \qquad \delta = \frac{D}{k} \quad\text{for molecules}. $$ {#eq:cnv-film}
 
 ::: figure fig:cnv-film-as-if {fig=t2-05-film-as-if width=1}
-The temperature near the wall of a pipe with water of 20 °C at 0.8 m/s, the wall 10 °C warmer. The bent line is computed with a common model of the layers at a wall. The straight line is the film that carries as much heat. It is 0.21 mm thick.
+The temperature near the wall of a pipe with water of 20 °C at 0.8 m/s, the wall 10 °C warmer. The bent line is computed with a common model of the layers at a wall. The straight line is the film that carries as much heat. In this model it is 0.16 mm thick. The measured curve of @sec:cnv-correlation gives 0.21 mm.
 :::
 
-No such film lies on the wall. The real temperature falls along a bent line, steep at the wall and then flatter and flatter (@fig:cnv-film-as-if). The film is a picture for a number: "as if a still layer of 0.21 mm lay on the wall". The picture is good because the slope *at* the wall is the true one, and the slope at the wall is what makes the flux.
+No such film lies on the wall. The real temperature falls along a bent line, steep at the wall and then flatter and flatter (@fig:cnv-film-as-if). The film is a picture for a number: "as if a still layer of 0.2 mm lay on the wall". The picture is good because the slope *at* the wall is the true one, and the slope at the wall is what makes the flux.
 
 ::: example ex:cnv-film-and-back (From a coefficient to a film and back)
 Air at a window inside a room has $h$ = 8 W/(m² K), and $\lambda$ = 0.026 W/(m K) for still air. The film is
