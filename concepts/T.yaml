@@ -512,7 +512,7 @@
   term:
     en: counter-current flow
     vi: dòng ngược chiều
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/01-milk-heats-milk
   prerequisites: [energy-balance]
 - id: overall-heat-transfer-coefficient
   term:
@@ -520,7 +520,7 @@
     vi: hệ số truyền nhiệt tổng
   forms:
     en: [overall coefficients, overall heat transfer coefficient]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/02-the-largest-resistance-wins
   prerequisites: [heat-transfer-coefficient, thermal-resistance]
 - id: log-mean-temperature-difference
   term:
@@ -528,7 +528,7 @@
     vi: hiệu nhiệt độ trung bình logarit
   forms:
     en: [log mean temperature difference]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [counter-current-flow, overall-heat-transfer-coefficient]
 - id: transfer-unit
   term:
@@ -536,13 +536,13 @@
     vi: đơn vị truyền
   forms:
     en: [transfer units]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [log-mean-temperature-difference]
 - id: fouling
   term:
     en: fouling
     vi: sự bám cặn
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/04-dirt-that-grows
   prerequisites: [overall-heat-transfer-coefficient]
 - id: vapour-liquid-diagram
   term:

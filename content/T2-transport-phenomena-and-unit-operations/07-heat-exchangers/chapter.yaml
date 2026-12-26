@@ -1,0 +1,7 @@
+title: Heat Exchangers
+budget: 42
+concepts: [counter-current-flow, overall-heat-transfer-coefficient, log-mean-temperature-difference, transfer-unit, fouling]
+figures: [t2-07-opening-milk-plates, t2-07-three-views-exchanger, t2-07-look-here-first, t2-07-two-ways-through-one-pipe, t2-07-hxr-slide-the-area, t2-07-step-stays-alive, t2-07-penguin-foot, t2-07-shell-and-tubes, t2-07-plates-shell-spiral, t2-07-check-which-direction, t2-07-three-resistances, t2-07-largest-wins, t2-07-fins, t2-07-ladder-of-u, t2-07-why-a-log, t2-07-three-means, t2-07-area-under-a-chance, t2-07-effectiveness-curves, t2-07-price-of-the-last-kelvin, t2-07-check-units, t2-07-scale-under-a-lens, t2-07-u-falls-with-time, t2-07-sweeping-away, t2-07-day-to-clean, t2-07-four-streams, t2-07-add-the-hot-ones, t2-07-hxr-slide-to-the-pinch, t2-07-heat-across-the-pinch, t2-07-network-of-three, t2-07-history-pinch, t2-07-lab-portions, t2-07-lab-portions-result, t2-07-error-middle-temperature, t2-07-error-thicker-is-worse, t2-07-problem-odd-exchanger, t2-07-summary-exchanger]
+sims: []
+data: [T2/heat-exchangers]
+sources: [linnhoffhindmarsh1983, poisoncontrolbattery2026, prince2012, siegele2019, tarapata2025, tetrapakheat2026, toolboxoverall2026, wikipediacountercurrent2026, wikipediafouling2026, wikipediaheattransfercoefficient2026, wikipediapinch2026, wikipediaplateexchanger2026, wikipediathermalconductivities2026]

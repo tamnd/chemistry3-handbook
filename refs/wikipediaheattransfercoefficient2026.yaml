@@ -1,0 +1,11 @@
+key: wikipediaheattransfercoefficient2026
+type: web
+title: "Heat transfer coefficient"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Heat_transfer_coefficient
+accessed: 2026-12-27
+open: true
+note: "Moving air 10 to 100 W/(m2 K), moving water 500 to 10,000 W/(m2 K). The year is the year of reading."
+uses:
+  T2/07: "The range of the coefficient for air and for water at a wall."

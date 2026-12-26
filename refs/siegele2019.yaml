@@ -1,0 +1,13 @@
+key: siegele2019
+type: article
+authors: [Dietmar Siegele]
+title: "Measurement data of an air-to-air membrane enthalpy and a heat exchanger"
+journal: Data in Brief
+volume: 26
+year: 2019
+pages: "104453"
+doi: 10.1016/j.dib.2019.104453
+open: true
+note: "The text and the table of supplement 2 were read. Four temperatures and four flows of an exchanger for the air of a house, in steady states of 30 minutes each. The text says 104 states for two devices and the abstract says 86; 15 of them belong to the plain heat exchanger."
+uses:
+  T2/07: "The 15 states of the plain heat exchanger, for the data lab."

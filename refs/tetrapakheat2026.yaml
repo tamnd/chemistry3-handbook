@@ -1,0 +1,11 @@
+key: tetrapakheat2026
+type: web
+title: "Heat exchangers"
+publisher: "Dairy Processing Handbook, Tetra Pak"
+year: 2026
+url: https://dairyprocessinghandbook.tetrapak.com/chapter/heat-exchangers
+accessed: 2026-12-27
+open: true
+note: "A handbook of a maker of dairy machines. Milk is held at 72 to 75 °C for 15 to 20 seconds; up to 94 or 95 % of its heat goes back to the cold milk; about 5000 W/(m2 K) for a clean plate exchanger with thin steel; some fouling always occurs above 65 °C; a German patent of 1878 for an exchanger with plates. The year is the year of reading."
+uses:
+  T2/07: "The temperatures of a dairy, the share of the heat that goes back, the coefficient of a plate exchanger and the film of milk."
