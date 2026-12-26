@@ -222,7 +222,7 @@ E18|Planets, Exoplanets and the Deep Earth|research||400|E9,E10||A9,A17|53
 E19|Future Food Systems|research||400|E3,E7,B15|||17,18,19,5
 E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
 T1|Chemical Engineering Principles|undergraduate|2|420|P2,F1|||48
-T2|Transport Phenomena and Unit Operations|undergraduate|3|460|T1,P3|N4||48,47
+T2|Transport Phenomena and Unit Operations|undergraduate|3|577|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|380|O2,P3,E2|||60,21
 T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
@@ -368,6 +368,7 @@ PAGES_FROM_DRAFTS = {
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "F6": "from two built chapters: Chapters 5 and 9 have 98 pages where the plan had 86, so 14 chapters 659, solutions 50, index 3, front and back matter 32; to be counted once more when seven chapters are on main (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
+ "T2": "from two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections

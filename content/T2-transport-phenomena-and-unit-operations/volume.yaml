@@ -5,7 +5,7 @@ description: >-
 slug: transport-phenomena-and-unit-operations
 level: undergraduate
 year: 3
-budget: 460                      # the number of the catalogue; the plan counts 528 and gets a new number from the built Chapters 1 and 8 (plan, Section 2.3)
+budget: 577                      # from the built Chapters 1 and 8; the parts stand in the plan, Section 2.3
 prerequisites: [T1, P3]
 math3: []
 phys3: []
