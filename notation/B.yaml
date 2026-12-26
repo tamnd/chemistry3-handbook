@@ -28,6 +28,14 @@ conventions:
   - "A ribbon is a drawing of the chain and no thing."
   - "A molecule has no wishes. An enzyme does not want, know, recognise or choose: the text says what fits, what is held and for how long."
   - "Lengths of the size of a protein are in nm, and bonds and distances in a structure are in Å. 1 nm is 10 Å."
+  - "In B2 each equation of a reaction stands beside its number of Gibbs energy. The other direction has the other sign, and no page says \"the ΔG of ATP\" without the reaction."
+  - "In B2 each path ends with the same small table, the four books: carbon, electrons, protons or phosphate, and Gibbs energy. The books of Chapters 5 to 11 are kept for one molecule of glucose, and a step that runs twice is marked × 2."
+  - "NAD⁺ is an empty tray and NADH a loaded one: two electrons and one proton more. NADP⁺ and NADPH, FAD and FADH₂, Q and QH₂ are written in the same way, all upright. The reaction quotient Q is slanted, and ubiquinone Q is upright."
+  - "P with a small i, both upright, is all the phosphate in the water: HPO₄²⁻ and H₂PO₄⁻ together."
+  - "In B2 the proton motive force is given by its size in mV. An arrow in the figure goes from the side with more H⁺ and more plus to the other side, because books differ in the sign."
+  - "Carriers have one shape in every figure of B2: ATP is a triangle with three full corners, ADP one with two; NADH is a round tray with two dots, NAD⁺ an empty one; FADH₂ and QH₂ are square trays; H⁺ is a small plus in a circle. The helper figs/B2/_b2.py has them."
+  - "Four colours stand for the four books of B2, each with a sign: carbon black, electrons blue, protons orange, Gibbs energy green."
+
   - "In B3 every sequence is written from 5′ to 3′ and from left to right. When a page writes the second strand below, that strand runs the other way, and both ends of both strands are marked."
   - "A gene is printed as the strand that has the letters of the message, with T for U. The machine reads the other strand."
   - "Position 1 is the first letter of the message in the gene of insulin with its introns. A position in the message without introns has the words \"of the message\"."
@@ -200,6 +208,97 @@ symbols:
     concept: gibbs-energy
     volume: B1/14-the-paths-of-energy
     local: false
+  # B2 Metabolism and Bioenergetics
+  - latex: '\mathrm{RQ}'
+    macro: ""
+    meaning: "respiratory quotient: amount of CO₂ given off divided by the amount of O₂ taken up"
+    concept: respiratory-quotient
+    volume: B2/01-a-calorie-on-the-table
+    local: false
+  - latex: 'K'''
+    macro: ""
+    meaning: "equilibrium constant that belongs to the standard state with pH 7"
+    concept: biochemical-standard-state
+    volume: B2/02-free-energy-in-a-cell
+    local: false
+  - latex: 'E^{\circ\prime}'
+    macro: ""
+    meaning: "standard redox potential at pH 7"
+    concept: electrode-potential
+    volume: B2/04-electron-carriers
+    local: false
+  - latex: 'E'
+    macro: ""
+    meaning: "redox potential at pH 7 with the concentrations of the cell"
+    concept: electrode-potential
+    volume: B2/04-electron-carriers
+    local: false
+  - latex: '\Delta E'
+    macro: ""
+    meaning: "potential of the pair that takes the electrons minus the potential of the pair that gives them"
+    concept: electrode-potential
+    volume: B2/04-electron-carriers
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: "number of electrons that move in the reaction as it is written"
+    concept: ""
+    volume: B2/04-electron-carriers
+    local: false
+  - latex: 'F'
+    macro: ""
+    meaning: "Faraday constant, 96.485 kJ/(V mol)"
+    concept: ""
+    volume: B2/04-electron-carriers
+    local: false
+  - latex: '\Delta\psi'
+    macro: ""
+    meaning: "voltage across a membrane, inside minus outside"
+    concept: membrane-potential
+    volume: B2/11-mitchell-and-the-turning-enzyme
+    local: false
+  - latex: '\Delta\mathrm{pH}'
+    macro: ""
+    meaning: "pH inside minus pH outside"
+    concept: proton-motive-force
+    volume: B2/11-mitchell-and-the-turning-enzyme
+    local: false
+  - latex: '\Delta p'
+    macro: ""
+    meaning: "size of the proton motive force, as a voltage"
+    concept: proton-motive-force
+    volume: B2/11-mitchell-and-the-turning-enzyme
+    local: false
+  - latex: 'N_c'
+    macro: ""
+    meaning: "number of teeth of the ring that turns"
+    concept: atp-synthase
+    volume: B2/11-mitchell-and-the-turning-enzyme
+    local: false
+  - latex: '\mathrm{P/O}'
+    macro: ""
+    meaning: "amount of ATP made for each two electrons that reach oxygen"
+    concept: p-o-ratio
+    volume: B2/11-mitchell-and-the-turning-enzyme
+    local: false
+  - latex: 'h\nu'
+    macro: ""
+    meaning: "energy of one photon; beside an arrow it says that a photon is taken up"
+    concept: photon
+    volume: B2/12-photosynthesis
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: "flux: amount of substance that a pathway carries in a unit of time"
+    concept: metabolic-flux
+    volume: B2/13-traffic-lights
+    local: false
+  - latex: 'C_i'
+    macro: ""
+    meaning: "flux control coefficient of step i"
+    concept: flux-control-coefficient
+    volume: B2/13-traffic-lights
+
   # B3 Molecular Biology for Chemists
   - latex: 'f'
     macro: ""
