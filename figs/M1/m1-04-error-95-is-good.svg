@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-04-error-95-is-good from figs/M1/m1-04-error-95-is-good.py, function bars; fig:stg-error-95-is-good -->
-<metadata id="m3-figure">{"name": "m1-04-error-95-is-good", "source": "figs/M1/m1-04-error-95-is-good.py", "function": "bars", "labels": ["fig:stg-error-95-is-good"], "sha256": "1d65028125972c2672ea0783e88c2b721a53a79b9676cfdbce7b1dfe4a1fb2c1", "kind": "graph", "alt": "Five rows with two bars each. The conversion is 80, 90, 95, 97.5 and 98.75 percent, and these bars look nearly the same. The mean length is 5, 10, 20, 40 and 80 units, and each of these bars has twice the length of the one before."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-error-95-is-good", "source": "figs/M1/m1-04-error-95-is-good.py", "function": "bars", "labels": ["fig:stg-error-95-is-good"], "sha256": "d85a91e1ab53f6c005fdd2d830b83cb2e141061e4c4573432f236aed5ce47502", "kind": "graph", "alt": "Five rows with two bars each. The conversion is 80, 90, 95, 97.5 and 98.75 percent, and these bars look nearly the same. The mean length is 5, 10, 20, 40 and 80 units, and each of these bars has twice the length of the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
