@@ -8,7 +8,7 @@ A limit in these tables belongs to one laboratory and one day. It is no promise 
 
 ## The value in a picture and the light {#sec:a3-table-picture}
 
-A picture file with the usual colour space stores a number from 0 to 255 for each point. Computed from the formula of this colour space (@eq:ins-share) [@wikipediasrgb2026].
+A picture file with the usual colour space stores a number from 0 to 255 for each point. Computed from the formula of this colour space, @eq:ins-share [@wikipediasrgb2026].
 
 | Share of the light | 1 % | 5 % | 1/8 | 1/4 | 1/2 | 3/4 | 1 |
 | --- | --: | --: | --: | --: | --: | --: | --: |
@@ -114,7 +114,7 @@ From 195.0877 to 138.0662 the ion loses 57.0215 u, and this is $\ce{C2H3NO}$. Fr
 
 ## Empty rooms and flights {#sec:a3-table-flight}
 
-A model, computed. The mean way between two hits is for a target of 0.50 nm² at room temperature (@eq:msp-mean-way).
+A model, computed. The mean way between two hits is for a target of 0.50 nm² at room temperature, from @eq:msp-mean-way.
 
 | Pressure in Pa | $10^5$, the air | 100 | 0.1 | $10^{-3}$ |
 | --- | --: | --: | --: | --: |

@@ -98,7 +98,7 @@ Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
 A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
-A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
+A3|Instrumental Analysis|undergraduate|3|676|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
 A5|Mass Spectrometry|graduate||440|A3|||73,80,9
 A6|X-ray Crystallography and Diffraction|graduate||480|A3,F7|N8|E3|75
