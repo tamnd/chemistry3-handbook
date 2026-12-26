@@ -19,3 +19,4 @@ uses:
   F5/08: "Eleven constants of the list of 24 steps for the air, from the summary table (1462 to 1464), and the formula of the fall-off (1468 and 1469)."
   E2/03: "The constants of OH with ammonia, hydrogen, ozone and nitrogen dioxide at 25 °C."
   E2/05: "The constant of NO with ozone at 25 °C and its change with the temperature."
+  P6/14: "The factors before the exponential of seven reactions of the air, for the turns that are lost at the top."

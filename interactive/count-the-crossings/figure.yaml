@@ -1,0 +1,53 @@
+# P6, chapter 14. Points on a road of 10 m that is closed to a ring. Their speeds along the road are random with the mean square "warmth", in
+# (m/s)^2, and the starting number is fixed. The counter gives the crossings to the right since the start, and the readout compares them with
+# crowd times mean speed: (n/10 m) * sqrt(warmth/(2 pi)) * time. The still picture is figs/P6/p6-14-count-the-crossings.py.
+inputs:
+  - key: crowd
+    label: {en: "Crowd, points on 10 m", vi: "Độ đông, số điểm trên 10 m"}
+    min: 10
+    max: 60
+    step: 10
+    start: 30
+  - key: warmth
+    label: {en: "Warmth, mean square of the speed in m²/s²", vi: "Độ nóng, trung bình của bình phương tốc độ, m²/s²"}
+    min: 1
+    max: 9
+    step: 1
+    start: 4
+  - key: time
+    label: {en: "Time, seconds", vi: "Thời gian, giây"}
+    min: 1
+    max: 10
+    step: 1
+    start: 5
+readout:
+  - key: count
+    label: {en: "Counted crossings to the right", vi: "Số lần vượt vạch sang phải đếm được"}
+    digits: 0
+  - key: expected
+    label: {en: "Crowd times mean speed to the right times time", vi: "Độ đông nhân tốc độ trung bình sang phải nhân thời gian"}
+    digits: 1
+say:
+  few:
+    en: "Fewer than six crossings are expected, so chance has a large part. Wait longer, or make the crowd larger."
+    vi: "Chỉ chờ đợi chưa đến sáu lần vượt, nên ngẫu nhiên có phần lớn. Hãy chờ lâu hơn hoặc tăng độ đông."
+  near:
+    en: "The count and the product agree within one root of the number. Go from 1 to 4 with the warmth: the traffic only doubles."
+    vi: "Số đếm và tích khớp nhau trong khoảng một căn bậc hai của số đó. Hãy kéo độ nóng từ 1 lên 4: lưu lượng chỉ tăng gấp đôi."
+  stray:
+    en: "The count strays by more than one root of the number. With one fixed draw of speeds this happens. Change one slider and look again."
+    vi: "Số đếm lệch quá một căn bậc hai của số đó. Với một lần rút tốc độ cố định, chuyện này có xảy ra. Hãy đổi một thanh trượt rồi nhìn lại."
+# By hand, first case: 30 points on 10 m are 3 for each metre, and sqrt(4/6.283) = 0.798 m/s. So 3 * 0.798 * 5 = 11.97.
+checks:
+  - in: {crowd: 30, warmth: 4, time: 5}
+    out: {count: 11, expected: 11.968268412, say: near}
+  - in: {crowd: 10, warmth: 1, time: 2}
+    out: {count: 0, expected: 0.797884560803, say: few}
+  - in: {crowd: 60, warmth: 9, time: 10}
+    out: {count: 71, expected: 71.8096104723, say: near}
+  - in: {crowd: 60, warmth: 1, time: 5}
+    out: {count: 14, expected: 11.968268412, say: near}
+  - in: {crowd: 30, warmth: 9, time: 5}
+    out: {count: 19, expected: 17.9524026181, say: near}
+  - in: {crowd: 40, warmth: 4, time: 10}
+    out: {count: 37, expected: 31.9153824321, say: near}
