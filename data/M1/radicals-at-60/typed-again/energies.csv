@@ -1,0 +1,17 @@
+quantity,material,energy_kj_per_mol,factor,plus_minus
+k_p,MMA,22.36,2.673e6,
+k_p,ST,32.51,4.266e7,
+k_p,BMA,22.9,3.802e6,
+k_p,DMA,21.00,2.512e6,
+k_d,AIBN,130.23,2.89e15,
+f,AIBN,5.70,5.04,
+k_d,BTMHP,128.34,2.84e15,
+f,BTMHP,0,0.53,
+k_t,MMA,38,8.3e13,12
+k_t,BMA,39,8.1e13,7
+k_t,DMA,32,2.3e12,12
+k_t,ST,25,2.3e12,6
+dp_p_measured,MMA,-52,,6
+dp_p_measured,BMA,-57,,1
+dp_p_measured,DMA,-54,,4
+dp_p_measured,ST,-55,,2
