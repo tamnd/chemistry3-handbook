@@ -1,2 +1,0 @@
-- Fixed: Version 0.1.15 has no PDF and no EPUB files, because one unit in E2 Chapter 9 was written with a letter that the book font does not have. The unit is right now, and all changes of 0.1.15 are in this version.
-- Fixed: Two pictures, one in O1 Chapter 12 and one in O2 Chapter 8, have a new record of their program.
