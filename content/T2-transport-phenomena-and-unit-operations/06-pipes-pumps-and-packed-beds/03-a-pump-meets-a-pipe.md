@@ -88,10 +88,10 @@ If one pump is not enough, take two. Will they bring twice the water?
 Two equal pumps with the pipe of the example. One after the other their heads add up. Side by side their flows add up. In both cases the pipe has the last word, and the flow is far from twice as large.
 :::
 
-Two pumps one after the other give twice the head at each flow. Here it is $64 - 0.16\,\dot V^2$, and the point moves to 13.6 m³/h. Two pumps side by side give twice the flow at each head. Then the point is at 12.0 m³/h (@fig:pum-two-pumps). Neither is near 20. In this pipe the friction counts much, and it goes with the square of the flow. So for a long narrow pipe it is better to put the pumps one after the other. And if height is nearly all, side by side is better. *Draw the two curves first, then buy.*
+Two pumps one after the other give twice the head at each flow. Here it is $64 - 0.16\,\dot V^2$, and the point moves to 13.6 m³/h. Two pumps side by side give twice the flow at each head. Then the point is at 12.0 m³/h (@fig:pum-two-pumps). Neither is near 20. In this pipe the friction counts much, and it goes with the square of the flow. So when a pipe asks for much head, one after the other is better. When it asks for little, as a short wide pipe does, side by side is better. *Draw the two curves first, then buy.*
 
 ::: check chk:a-pump-meets-a-pipe-two
 1. A pump turns with half its speed. To which share do its head and its power fall at the same angle of the blades?
-2. A pipe is level and has only friction. A fan-shaped bundle of curves is drawn for the same pump at many speeds. By which factor must the speed fall to get half the flow, and which share of the power is left?
-3. In a wide pipe that goes 30 m up there is hardly any friction. Are two pumps better side by side or one after the other, if one alone can just lift to 31 m?
+2. A long pipe is level and has only friction, so it asks for $H = C\,\dot V^2$. By which factor must the wheel slow down to give half the flow, and which share of the power is left?
+3. A short, wide pipe goes 12 m up and has hardly any friction. You have two pumps like the one in the example. How much water comes with one of them, with two side by side and with two one after the other?
 :::

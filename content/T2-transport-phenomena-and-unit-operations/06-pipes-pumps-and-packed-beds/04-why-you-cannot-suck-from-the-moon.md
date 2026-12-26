@@ -15,7 +15,7 @@ $$ \frac{p_\mathrm{air}}{\rho g} = \frac{101{,}000}{998\times9.81}\ \text{m} = \
 
 People who built pumps for wells knew this limit long before they knew the reason. Around 1640 the suction pumps gave up at about ten metres, and Galileo thought of a force of the empty space. Evangelista Torricelli had the idea that we live at the bottom of a sea of air, and that its weight does the work. In 1643 he took mercury, which is thirteen times heavier than water, and got a column of 76 cm [@wikipediatorricelli2026]. So he needed a tube of one metre and not a house.
 
-On the moon there is no air. There even the best straw brings nothing up, not one centimetre. And if you would reach from the earth to a sea on the moon with a straw, no strength of the lungs would help.
+On the moon there is no air. There even the best straw brings nothing up, not one centimetre. And a straw from here to the moon would have ten metres of water at its lower end and nothing above it.
 
 ## Warm water gives less {#sec:pum-warm-water}
 
