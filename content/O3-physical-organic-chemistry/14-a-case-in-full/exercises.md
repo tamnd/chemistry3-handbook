@@ -135,7 +135,7 @@ Two titles stand in one journal in December 1983, eight pages apart. "The energy
 :::
 
 ::: exercise exr:nor-tree-for-a-new-one {level=3 kind=data}
-A model reaction: an ester R−X in a mixture of ethanol and water gives R−OH and R−OEt. You have these results.
+A model reaction: an ester R−X in a mixture of ethanol and water gives R−OH and R−OEt. It stands on paper only, for ethanol catches fire easily [@pubchem2026]. You have these results.
 
 | Result | Value |
 | --- | --- |
