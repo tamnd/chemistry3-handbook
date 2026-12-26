@@ -69,7 +69,7 @@ title: Answers
 ::: solution exr:cdc-which-layer
 - *(a)* The glass has 0.004 m² K/W, and each layer of still air has thirty times as much. Twice the glass changes the sum by less than 2 %.
 - *(b)* The steel of the pot has less than 0.0001 m² K/W, and the air has about 0.1. The soup cools with the same speed in both pots.
-- *(c)* Wet cloth has water in place of its air, and so it holds back very little. The wind makes the layer of air thin as well. A dry shirt gives back the first resistance and the wall gives back the second one. The water also dries on the skin, and this takes even more heat.
+- *(c)* Wet cloth has water in place of its air, and so it holds back next to nothing. The wind makes the layer of air thin as well. A dry shirt gives back the first resistance and the wall gives back the second one. The water also dries on the skin, and this takes even more heat.
 :::
 
 ::: answer exr:cdc-unit-of-lambda
