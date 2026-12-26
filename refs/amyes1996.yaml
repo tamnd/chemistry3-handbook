@@ -11,3 +11,4 @@ open: false
 note: "The value 25.6 with an error of 0.5. We read the abstract only."
 uses:
   O2/06: The acid number of the alpha hydrogen in the table of Section 6.1.
+  O3/01: "Named as a paper near the test in heavy water, by its title."
