@@ -1,0 +1,14 @@
+key: condon1926
+type: article
+authors: [Edward Condon]
+title: "A Theory of Intensity Distribution in Band Systems"
+journal: Physical Review
+volume: 28
+number: 6
+year: 1926
+pages: 1182-1201
+doi: 10.1103/PhysRev.28.1182
+open: false
+note: "Only the title and the record were read."
+uses:
+  P5/08: "The paper that made a rule for the strength of bands from the picture of Franck."

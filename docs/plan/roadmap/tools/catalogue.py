@@ -150,7 +150,7 @@ O18|Photoredox Catalysis and Electrosynthesis|research||420|O8,P9,P7|||74,72,21,
 O19|Organocatalysis|research||380|O9|||21,22
 O20|Molecular Machines|research||400|O12,P9|||22
 O21|Glycans and Automated Assembly|research||380|O11|||33,26
-B1|Biochemistry|undergraduate|2|500|O1,P2|||6
+B1|Biochemistry|undergraduate|2|654|O1,P2|||6
 B2|Metabolism and Bioenergetics|undergraduate|3|440|B1,P3|||13,7
 B3|Molecular Biology for Chemists|undergraduate|3|420|B1|||3,9
 B4|Chemical Biology|undergraduate|4|440|B3,O2|||6,9,26
@@ -221,7 +221,7 @@ E17|Interstellar Chemistry|research||400|E9||A5|73,53
 E18|Planets, Exoplanets and the Deep Earth|research||400|E9,E10||A9,A17|53
 E19|Future Food Systems|research||400|E3,E7,B15|||17,18,19,5
 E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
-T1|Chemical Engineering Principles|undergraduate|2|420|P2,F1|||48
+T1|Chemical Engineering Principles|undergraduate|2|634|P2,F1|||48
 T2|Transport Phenomena and Unit Operations|undergraduate|3|577|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|380|O2,P3,E2|||60,21
 T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
@@ -369,10 +369,12 @@ PAGES_FROM_DRAFTS = {
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
+ "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
  "F6": "from two built chapters: Chapters 5 and 9 have 98 pages where the plan had 86, so 14 chapters 659, solutions 50, index 3, front and back matter 32; to be counted once more when seven chapters are on main (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "T2": "from two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
+ "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

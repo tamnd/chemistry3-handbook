@@ -1,0 +1,11 @@
+key: ensemblinsulin2026
+type: dataset
+title: "INS, Homo sapiens (ENSG00000254647), transcript ENST00000381330, release 116"
+publisher: Ensembl
+year: 2026
+url: https://rest.ensembl.org/sequence/id/ENST00000381330?type=genomic
+accessed: 2026-12-26
+open: true
+note: "The 1431 letters of the gene of human insulin and the places of its exons. Ensembl puts no restriction on the use of its data."
+uses:
+  B3/00: "The gene of the book: data/B3/insulin-gene."

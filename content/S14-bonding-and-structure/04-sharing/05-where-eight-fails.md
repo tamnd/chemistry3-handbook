@@ -34,7 +34,7 @@ Sulfur hexafluoride, $\ce{SF6}$. Six lines are twelve electrons around sulfur. E
 
 Why can sulfur hold six neighbours, when oxygen holds two? A part of the answer is room. Sulfur is in the third row, and its atom is larger. Six fluorine atoms fit around it, and they do not fit around an oxygen atom.
 
-Do not take the twelve as a measured number. What is measured is the six equal bonds. How the electrons are spread over them is a harder question, and @sec:lew-too-many in volume P1 looks at it. Here the six lines say one thing only: sulfur has six neighbours.
+Do not take the twelve as a measured number. What is measured is the six equal bonds. How the electrons are spread over them is a harder question, and @sec:lew-too-many looks at it. Here the six lines say one thing only: sulfur has six neighbours.
 
 ## One drawing is not enough {#sec:shr-one-drawing}
 
