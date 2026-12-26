@@ -46,7 +46,7 @@ The answers are these. In question 1 it is $3/0.010 = 300$ Pa. In question 2 the
 
 ## Where this chapter stands
 
-Chapter 1 was about molecules that carry themselves. Here they carry their speed. Chapter 3 has the same picture for heat. The three laws have one form, and we leave two places empty for the others on a card in @sec:vsc-the-law. Pumps and long pipes come in Chapter 6. What happens when a flow gets rough comes in Chapter 5.
+Chapter 1 was about molecules that carry themselves. Here they carry their speed. Chapter 3 has the same picture for heat. The three laws have one form, and @sec:vsc-the-law puts them on one card, with a place that stays empty until then. Pumps and long pipes come in Chapter 6. What happens when a flow gets rough comes in Chapter 5.
 
 ## Predict
 

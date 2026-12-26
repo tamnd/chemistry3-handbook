@@ -45,7 +45,7 @@ Did you notice something in the picture? The syrup at the lower plate does not m
 ## From air to pitch {#sec:vsc-ladder}
 
 ::: figure fig:vsc-ladder-of-viscosity {fig=t2-02-ladder-of-viscosity width=1}
-Sixteen powers of ten on one line. Air is at the left end. At the right end stands pitch, which looks solid and drips in years.
+Fourteen powers of ten on one line. Air is at the left end. At the right end stands pitch, which looks solid and drips in years.
 :::
 
 @fig:vsc-ladder-of-viscosity has the viscosities of things that you know. Air has about 0.018 mPa s, and water has 1.0 at 20 °C [@iapws2011]. Olive oil has 56 at 29 °C, and honey has 2000 to 10,000 [@wikipediaviscosities2026]. The numbers for food are rough, because no two jars are the same.

@@ -31,7 +31,7 @@ The pull goes with $d^3$ and the drag with $d$, so $d^2$ is left. *A grain of a 
 
 ::: example ex:vsc-stokes (Sand, fog and milk)
 *Sand in water.* A grain of 50 µm has the density 2650 kg/m³. In water with 998 kg/m³ and 1.0 mPa s it gets
-$$ u = \frac{(2650-998)\times9.81\times(50\times10^{-6})^2}{18\times0.0010}\ \text{m/s} = \qty{2.2e-3}{m/s} . $$
+$$ u = \frac{(2650-998)\times9.81\times(50\times10^{-6})^2}{18\times0.0010}\ \text{m/s} = \qty{2.3e-3}{m/s} . $$
 It needs 44 s for 10 cm. A grain of 10 µm has a fifth of the size, so it is 25 times as slow: 0.09 mm/s, and 18 minutes. A grain of 100 µm gets 9.0 mm/s. This is at the edge of the law, since $\mathrm{Re} = 0.9$.
 
 *A drop of fog in air.* It has 10 µm, and the air has 1.2 kg/m³ and 0.018 mPa s. The same formula gives 3.0 mm/s. In a minute it falls 18 cm.
