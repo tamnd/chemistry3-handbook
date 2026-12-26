@@ -247,10 +247,11 @@ sand:
   limits:
     elementary: {amount: 100 g}
     middle: {amount: 50 g}
+    undergraduate: {amount: 300 g}
   adult: true
   buy: {en: "a shop for toys or for aquariums", vi: "cửa hàng đồ chơi hoặc cửa hàng cá cảnh"}
   disposal: {en: "the waste bin, never the sink", vi: "thùng rác, không bao giờ đổ vào bồn rửa"}
-  note: "Washed sand with grains that one can see, never fine quartz powder. It is poured slowly and near the bowl, and nobody blows at it, because the dust is bad for the lungs. Glasses on. In the sink it blocks the pipe. At the elementary level it is washed and dry play sand, at most 100 g, and only in a clear plastic jar of at most 200 mL that an adult has filled, closed and taped, so no grain is loose. From the middle level on an open bowl is allowed, and the limit is 50 g."
+  note: "Washed sand with grains that one can see, never fine quartz powder. It is poured slowly and near the bowl, and nobody blows at it, because the dust is bad for the lungs. Glasses on. In the sink it blocks the pipe. At the elementary level it is washed and dry play sand, at most 100 g, and only in a clear plastic jar of at most 200 mL that an adult has filled, closed and taped, so no grain is loose. From the middle level on an open bowl is allowed, and the limit is 50 g. At the undergraduate level the limit is 300 g, in parts of 100 g at most, of washed play sand from a shop. It is wetted before it is stirred. Sand that was in salt water goes into the waste bin when it is dry, and never into a garden, a sandpit or back into its sack."
 paper-clips:
   name: {en: "steel paper clips", vi: "kẹp giấy bằng thép"}
   words: {en: ["paper clip", "paper clips"], vi: ["kẹp giấy"]}
@@ -1066,3 +1067,33 @@ drinking-glass:
   buy: {en: "the kitchen", vi: "nhà bếp"}
   disposal: {en: "wash it with soap and put it back", vi: "rửa bằng xà phòng rồi cất lại"}
   note: "A clear plastic cup comes first, and a glass is for a reader who has none. Only water, sugar and salt go into it, and sand is for the plastic cup. It stands on a flat table away from the edge, and nobody carries it with water in it. Cold water never goes into a warm glass, and no water in it is warmer than 50 °C. When it breaks, an adult picks up the pieces with thick gloves or a brush and no child helps. The label is as for the plastic cup."
+
+# The home labs of T3: salt, washed sand and water in things of plastic, and a scale with clean packs (docs/plan/volumes/T3.md, Section 7)
+
+plastic-jar:
+  name: {en: "clear plastic jar with a wide mouth", vi: "hũ nhựa trong miệng rộng"}
+  words: {en: ["plastic jar", "plastic jars"], vi: ["hũ nhựa"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 8 pieces}
+  buy: {en: "a food shop, or a clean jar that is empty", vi: "cửa hàng thực phẩm, hoặc một hũ sạch đã dùng hết"}
+  disposal: {en: "wash it and keep it for the next lab, or the collection of plastic", vi: "rửa sạch rồi giữ lại cho lần sau, hoặc bỏ vào thùng gom nhựa tái chế"}
+  note: "Of 0.5 L at most, and never a jar that held a cleaning product, a medicine or a garden product. It holds cold tap water, table salt and washed sand. It stays open. A jar that stands for more than one hour has a label \"lab, do not drink\" and stands where no child and no animal can reach it, because salt water looks like water. It is not used for food or drink again."
+plastic-dish:
+  name: {en: "wide plastic dish", vi: "đĩa nhựa rộng"}
+  words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 4 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "wash it and keep it for the next lab, or the collection of plastic", vi: "rửa sạch rồi giữ lại cho lần sau, hoặc bỏ vào thùng gom nhựa tái chế"}
+  note: "Flat, with a low rim, for a thin layer of salt water that dries in the air of a room. It never goes on a stove or a heater, or into an oven or a microwave, because plastic melts and salt water spits. It has a label \"lab, do not drink\" and stands for some days where no child and no animal can reach it. It is not used for food again."
+clean-packs:
+  name: {en: "clean and empty packs", vi: "bao bì sạch và rỗng"}
+  words: {en: ["clean packs", "empty packs"], vi: ["bao bì sạch", "bao bì rỗng"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 40 pieces}
+  buy: {en: "none: the packs of the home", vi: "không mua: bao bì có sẵn trong nhà"}
+  disposal: {en: "the collections for paper, plastic and glass on the same day", vi: "bỏ vào nơi thu gom giấy, nhựa và thuỷ tinh ngay trong ngày"}
+  note: "The packs of one week, 40 at most. Of food and paper goods only, washed and dry, for weighing. Metal, sharp edges, broken glass, spray cans and packs of cleaning products, medicines, paints and garden products stay out and are only counted. An adult puts whole glass on the scale. No plastic bag lies within reach of a small child, because a bag over the face stops the breath. Nobody cuts, presses or opens a pack for the lab."
