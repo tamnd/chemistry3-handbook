@@ -1,7 +1,7 @@
 ---
 title: Nhiệt hay tự do
 source: content/I2-coordination-chemistry/09-hard-and-soft-ions/03-heat-or-freedom.md
-source_hash: 101a3b95
+source_hash: 868f8fe2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hằng số là một con số, mà trong đó giấu hai thứ khác nhau. Đã
 
 ## Hai phần của một con số {#sec:hsb-two-shares}
 
-Hãy đo nhiệt của bước $\ce{M + X -> MX}$ trong nước bằng một nhiệt kế tốt. Với nhôm(III) và fluoride, bạn sẽ thấy nước *lạnh đi*. Bước này thu vào 4,6 kJ/mol. Vậy mà hằng số của nó là mười triệu.
+Các nhà hoá học đã đo nhiệt của bước $\ce{M + X -> MX}$ trong nước. Với nhôm(III) và fluoride, nước *lạnh đi*. Bước này thu vào 4,6 kJ/mol. Vậy mà hằng số của nó là mười triệu.
 
 ::: derivation der:hsb-from-heat-and-entropy (Từ một hằng số và một lượng nhiệt đến entropy) {lean="none: một định nghĩa của năng lượng Gibbs, giải ra cho entropy"}
 Ta biết $\log K_1$ và nhiệt $\Delta H^\circ$ của bước này ở $T = \qty{298.15}{K}$, cả hai ở cùng một lực ion.
