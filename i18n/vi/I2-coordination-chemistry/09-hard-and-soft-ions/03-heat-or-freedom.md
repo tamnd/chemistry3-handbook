@@ -82,7 +82,7 @@ Cho @chk:hsb-heat-or-freedom. Hai cặp với các phần sức đẩy của ch�
 Bây giờ hãy đi dọc theo hàng của thuỷ ngân.
 
 ::: figure fig:hsb-four-heats {fig=i2-09-four-heats-of-mercury width=1}
-Thuỷ ngân(II) với bốn halide: sức đẩy $-\Delta G^\circ$ và hai phần của nó, tính bằng kJ/mol. Tự do nhỏ dần từ chloride đến iodide. Nhiệt lớn dần, từ dưới số không lên đến 71,5.
+Thuỷ ngân(II) với bốn halide: sức đẩy $-\Delta G^\circ$ và hai phần của nó, tính bằng kJ/mol. Tự do nhỏ dần từ chloride đến iodide. Nhiệt lớn dần, từ dưới 0 lên đến 71,5.
 :::
 
 | Halide | $\Delta H^\circ$ | $T\Delta S^\circ$ | $\Delta G^\circ$ |

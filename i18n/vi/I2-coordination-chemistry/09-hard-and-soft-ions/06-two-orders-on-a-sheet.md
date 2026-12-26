@@ -57,7 +57,7 @@ C, F và D dễ: một ion đi xuống dốc, hai ion đi lên dốc. H là ion 
 
 Năm ion còn lại, J, G, E, K và A, có bước từ $-1{,}60$ đến $-0{,}90$. Hãy thử phân biệt nickel với cobalt: $-0{,}99$ và $-0{,}96$. Hai bảng khác nhau còn nhiều hơn thế. Từ những con số này thì không ai làm được, còn nếu bạn làm được thì đó là may. Tính cái may ấy cho công bằng: có 120 cách đặt năm cái tên vào năm chữ cái.
 
-Bây giờ đến các ranh giới của bạn. Bạn xếp manganese(II) vào các ion cứng hay vào nhóm giữa? Bước của nó là $-1{,}50$, còn của đồng(II) là $-1{,}60$. Theo thước đo này, chúng là anh em sinh đôi. Sách xếp manganese(II) vào các ion cứng và đồng(II) vào nhóm giữa, vì đồng ngả về nitrogen và lưu huỳnh nhiều hơn manganese hẳn. Vậy cái lớp trong sách được làm từ nhiều thứ hơn là halide. *Một thước đo cho một thứ tự. Thước đo khác có thể cho thứ tự khác.*
+Bây giờ đến các ranh giới của bạn. Bạn xếp manganese(II) vào các ion cứng hay vào nhóm giữa? Bước của nó là $-1{,}50$, còn của đồng(II) là $-1{,}60$. Theo thước đo này, chúng là anh em sinh đôi. Sách xếp manganese(II) vào các ion cứng và đồng(II) vào nhóm giữa, vì đồng ngả về nitơ và lưu huỳnh nhiều hơn manganese hẳn. Vậy cái lớp trong sách được làm từ nhiều thứ hơn là halide. *Một thước đo cho một thứ tự. Thước đo khác có thể cho thứ tự khác.*
 
 ## Thay đổi một điều {#sec:hsb-lab-change}
 
