@@ -223,7 +223,7 @@ symbols:
     local: false
   - latex: e
     macro: ""
-    meaning: "share of the small radicals that start a chain; many books write f. The base of the exponential is upright"
+    meaning: "share of the small radicals that start a chain; many books write f. The excess of one hand in O1 has the same letter, and the base of the exponential is upright"
     concept: radical-initiator
     volume: M1/07-joining-by-chains
     local: false
