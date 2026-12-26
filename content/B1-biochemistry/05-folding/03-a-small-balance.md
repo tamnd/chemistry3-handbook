@@ -90,7 +90,7 @@ $$ \Delta G = \Delta H \left(1 - \frac{T}{T_\mathrm{m}}\right) $$ {#eq:fld-stabi
 At pH 6 ribonuclease has $T_\mathrm{m} = 335$ K (62 °C), and unfolding takes up 476 kJ/mol [@klink2000]. What share is open at 325 K, 330 K and 340 K?
 
 *Solution.* For folding, $\Delta H = -476$ kJ/mol. At 330 K,
-$$ \Delta G = -476\left(1 - \tfrac{330}{335}\right) = -476 \times 0.0149 = -7.1\ \text{kJ/mol}. $$
+$$ \Delta G = -476\left(1 - \tfrac{330}{335}\right) = -476 \times \qty{0.0149}{} = -\qty{7.1}{}\ \text{kJ/mol}. $$
 With $RT = 8.314 \times 330 = 2744$ J/mol the exponent is 2.59, and $f = 1/(1 + 13.3) = 7.0$ percent. In the same way 325 K gives −14.2 kJ/mol and 0.5 percent, and 340 K gives +7.1 kJ/mol and 92 percent.
 
 *Check.* At 330 K and 340 K the balance has the same size and the other sign. So the open share at 340 K should be close to the folded share at 330 K, which is 93 percent. It is.
