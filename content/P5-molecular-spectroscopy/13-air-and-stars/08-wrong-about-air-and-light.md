@@ -51,5 +51,5 @@ The two stories have the same gas in them, but not the same light. The ozone hol
 ::: misconception mis:sky-one-top (A warm body has one colour at which it shines most)
 We found no study on it. For 288 K one person says 10 µm, and another one says 565 cm⁻¹, which is 17.7 µm. Both have done their sums well.
 
-*A better sentence:* the top of the hill depends on what you draw along the axis. What does not depend on it is the light *between* two places (@ex:sky-top-of-the-hill).
+*A better sentence:* the top of the hill depends on what you draw along the axis. What does not depend on it is the light *between* two places (@sec:sky-everything-shines and @ex:sky-top-of-the-hill).
 :::
