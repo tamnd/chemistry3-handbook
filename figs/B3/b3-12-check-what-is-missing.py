@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-check-missing. Four glasses; in each of them one part is missing."""
 
-from _b3 import page, table
+from _b3 import table
 from _b3_01 import words
-from _b3_12 import tube
+from _b3_12 import page, tube
 from chb.figlib import FULL, figure
 
 

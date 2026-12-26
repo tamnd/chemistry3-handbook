@@ -3,9 +3,9 @@
 import itertools
 import math
 
-from _b3 import page, tint
+from _b3 import tint
 from _b3_01 import words
-from _b3_12 import GLOW, SHORT_ONE, TO_RIGHT
+from _b3_12 import GLOW, SHORT_ONE, TO_RIGHT, page
 from _b3_12_hot import CHAIN, LETTER, METAL, PAIRS, PATTERN, PRIMER, TIP, places
 from chb.figlib import FULL, figure
 

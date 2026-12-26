@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-three-things. The three moves of one cycle."""
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import panel, words
-from _b3_12 import LONG_ONE, OLD, TO_LEFT, TO_RIGHT, rungs, way
+from _b3_12 import LONG_ONE, OLD, TO_LEFT, TO_RIGHT, page, rungs, way
 from chb.figlib import FULL, figure
 
 A, B = 0.45, 3.95

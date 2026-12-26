@@ -1,7 +1,8 @@
 """B3, Chapter 12, fig:pcr-check-three. Three model curves with the yield 0.9 whose starts differ by three cycles, (1.9)^3 = 6.9. Drawn for this page."""
 
-from _b3 import GREY, WRONG, note, page
+from _b3 import GREY, WRONG, note
 from _b3_01 import plot, words
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 INKS = ("#0F6868", "#B45309", "#6D28D9")

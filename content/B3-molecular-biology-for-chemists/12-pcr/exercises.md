@@ -101,7 +101,7 @@ The copies of our gene have 1024 letters. An enzyme makes one error in 9000 lett
 :::
 
 ::: exercise exr:pcr-mean-of-one {level=2 kind=computation}
-When very many molecules are dealt to very many glasses, with $m$ molecules for each glass in the mean, a share $\mathrm{e}^{-m}$ of the glasses stays empty.
+When a great number of molecules is dealt to a great number of glasses, with $m$ molecules for each glass in the mean, a share $\mathrm{e}^{-m}$ of the glasses stays empty.
 
 1. There is one molecule for each glass in the mean. Which share of the glasses has none?
 2. How large must the mean be, so that a glass is empty in less than one case in twenty?

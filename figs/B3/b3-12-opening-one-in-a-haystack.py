@@ -3,8 +3,9 @@
 import math
 import random
 
-from _b3 import GREY, WRONG, page, tint
+from _b3 import GREY, WRONG, tint
 from _b3_01 import words
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 

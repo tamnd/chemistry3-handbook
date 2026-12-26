@@ -2,9 +2,10 @@
 
 import math
 
-from _b3 import DNA, WRONG, page
+from _b3 import DNA, WRONG
 from _b3_01 import plot, words
 from _b3_numbers import LETTERS
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 

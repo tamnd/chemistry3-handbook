@@ -1,0 +1,54 @@
+# B3, chapter 12. The melting temperatures of the two primers of Table H. The still picture is figs/B3/b3-12-salt-under-two-arrows.py.
+inputs:
+  - key: salt
+    label: {en: "Salt, power of ten in mol/L", vi: "Muối, số mũ của 10 theo mol/L"}
+    min: -2
+    max: 0
+    step: 0.1
+    start: -1.3
+  - key: strands
+    label: {en: "Strands, power of ten in µmol/L", vi: "Mạch, số mũ của 10 theo µmol/L"}
+    min: -2
+    max: 2
+    step: 0.5
+    start: 0
+readout:
+  - key: water
+    label: {en: "Salt", vi: "Muối"}
+    unit: "mol/L"
+    digits: 3
+  - key: strand
+    label: {en: "Strands", vi: "Mạch"}
+    unit: "µmol/L"
+    digits: 2
+  - key: right
+    label: {en: "The arrow to the right melts at", vi: "Mồi sang phải nóng chảy ở"}
+    unit: "°C"
+    digits: 1
+  - key: left
+    label: {en: "The arrow to the left melts at", vi: "Mồi sang trái nóng chảy ở"}
+    unit: "°C"
+    digits: 1
+say:
+  little:
+    en: "Few ions stand around the strands. Their charges push each other hard, and both arrows fall off early."
+    vi: "Ít ion đứng quanh hai mạch. Điện tích của chúng đẩy nhau mạnh, và cả hai mồi rời ra sớm."
+  page:
+    en: "Both arrows melt within half a degree of each other. Move the salt: they move together."
+    vi: "Hai mồi nóng chảy cách nhau chưa đến nửa độ. Hãy đổi lượng muối: chúng cùng dịch chuyển."
+  much:
+    en: "Many ions stand between the charges. Both arrows hold in much warmer water."
+    vi: "Nhiều ion đứng giữa các điện tích. Cả hai mồi bám được trong nước ấm hơn nhiều."
+  strands:
+    en: "More strands mean more meetings, so more pairs hold. But ten times the strands move the line less than ten times the salt."
+    vi: "Nhiều mạch hơn thì gặp nhau nhiều hơn, nên nhiều cặp bám được hơn. Nhưng tăng mạch mười lần chỉ dời đường này ít hơn tăng muối mười lần."
+# Computed with melting() of figs/B3/_b3_numbers.py.
+checks:
+  - in: {salt: -2, strands: 0}
+    out: {right: 49.5, left: 49.5, say: little}
+  - in: {salt: 0, strands: 0}
+    out: {right: 72.7, left: 72.9, say: much}
+  - in: {salt: -1, strands: -1}
+    out: {right: 57.4, left: 57.4, say: strands}
+  - in: {salt: -1.3, strands: 0}
+    out: {water: 0.05, say: page}

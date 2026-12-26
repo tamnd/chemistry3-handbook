@@ -76,7 +76,7 @@ Twelve glasses, from 5000 to 500 million copies, two for each step. Crossing poi
 
 The slope in @fig:pcr-ladder is $-3.51$. So $\log_{10}(1 + y) = 1/3.51 = 0.285$, and the yield is 0.93. That looks fine. But there is a second way: take one curve and see by which factor it grows from cycle to cycle [@untergasser2021]. For the same twelve glasses this gives 1.84 in the mean and not 1.93. The single curves go from 1.65 to 2.10, and more than 2 is not even possible. Which way is right? You will meet this question in @lab:pcr-real-curves, and it has no quick answer.
 
-One thing about ladders is worth knowing. You must believe that each step was really tenfold. A laboratory looked back at 69 ladders that a robot had made. The steps were between 8 and 9.9 fold, and not one ladder had the tenfold steps that were wanted [@ruijter2025]. The curves do not show it. They only give a wrong yield.
+One thing about ladders is worth knowing. You must believe that each step was a true tenfold step. A laboratory looked back at 69 ladders that a robot had made. The steps were between 8 and 9.9 fold, and not one ladder had the tenfold steps that were wanted [@ruijter2025]. The curves do not show it. They only give a wrong yield.
 
 ## Why the curve goes flat {#sec:pcr-flat-end}
 

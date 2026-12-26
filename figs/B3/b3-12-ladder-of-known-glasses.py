@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import DNA, GREY, page
+from _b3 import DNA, GREY
 from _b3_01 import plot, words
-from _b3_12 import GLASSES, TO_RIGHT
+from _b3_12 import GLASSES, TO_RIGHT, page
 from chb.figlib import FULL, figure
 
 

@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import WRONG, page
+from _b3 import WRONG
 from _b3_01 import plot, words
-from _b3_12 import GLASSES, above
+from _b3_12 import GLASSES, above, page
 from chb.figlib import FULL, figure
 
 INKS = dict(zip("345678", ("#6D28D9", "#1D4ED8", "#0E7490", "#15803D", "#B45309", "#9F1239"), strict=True))

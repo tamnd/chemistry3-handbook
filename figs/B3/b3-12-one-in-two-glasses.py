@@ -2,9 +2,9 @@
 
 import random
 
-from _b3 import GREY, WRONG, note, page
+from _b3 import GREY, WRONG, note
 from _b3_01 import panel, words
-from _b3_12 import tube
+from _b3_12 import page, tube
 from chb.figlib import FULL, figure
 
 

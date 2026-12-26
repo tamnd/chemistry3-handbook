@@ -1,0 +1,7 @@
+title: "PCR"
+budget: 40
+concepts: [polymerase-chain-reaction, quantification-cycle]
+figures: [b3-12-opening-one-in-a-haystack, b3-12-three-views-pcr, b3-12-three-things-in-a-cycle, b3-12-temperature-as-a-wave, b3-12-check-what-is-missing, b3-12-enzyme-that-stands-heat, b3-12-turn-the-hot-enzyme, b3-12-first-seen-in-cycle-three, b3-12-long-and-short, b3-12-check-count-cycle-four, b3-12-one-to-thousand-million, b3-12-word-length-and-chance, b3-12-arrows-on-our-gene, b3-12-check-which-arrow, b3-12-arrow-that-folds, b3-12-primers-that-meet, b3-12-salt-under-two-arrows, b3-12-parts-of-a-curve, b3-12-check-three-cycles, b3-12-ladder-of-known-glasses, b3-12-why-it-goes-flat, b3-12-four-things-not-said, b3-12-one-in-two-glasses, b3-12-rooms-in-one-direction, b3-12-paper-strips, b3-12-data-real-curves, b3-12-error-copies-everything, b3-12-summary-pcr, b3-12-problem-two-bands, b3-12-problem-odd-curve]
+sources: [boggy2010, heineman2022, li1998polymerase, mullislecture1993, nndbdna2026, pdb3ktq, ruijter2025, saiki1985, saiki1988, santalucia1998, untergasser2021, untergasser2023, wikipediapcr2026, wikipediataqpolymerase2026]
+sims: []
+data: [insulin-gene, real-curves]

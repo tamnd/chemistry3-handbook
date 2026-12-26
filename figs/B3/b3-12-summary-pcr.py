@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import GREY, WRONG, page
+from _b3 import GREY, WRONG
 from _b3_01 import lines, panel, words
-from _b3_12 import CURVES, SHORT_ONE, TO_LEFT, TO_RIGHT, rungs, way
+from _b3_12 import CURVES, SHORT_ONE, TO_LEFT, TO_RIGHT, page, rungs, way
 from chb.figlib import FULL, figure
 
 BOXES = (("two primers", ["say which text"]), ("two set ends", ["from cycle three on"]), ("growth", ["$N_n = N_0(1 + y)^n$"]), ("a curve", ["crosses a line"]))

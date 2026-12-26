@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-paper-strips. The strips of the paper lab: 30 fields, the red primer on 8 to 11, the blue one on 20 to 23."""
 
-from _b3 import GREY, page, tint
+from _b3 import GREY, tint
 from _b3_01 import words
-from _b3_12 import TO_LEFT, TO_RIGHT
+from _b3_12 import TO_LEFT, TO_RIGHT, page
 from chb.figlib import FULL, figure
 
 S, X0 = 0.36, 2.05

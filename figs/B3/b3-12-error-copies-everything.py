@@ -1,7 +1,8 @@
 """B3, Chapter 12, fig:pcr-error. Two copiers: one for the whole book, and one for a single page that also copies its copies."""
 
-from _b3 import EDGE, RIGHT, WRONG, cross, hook, page, tint
+from _b3 import EDGE, RIGHT, WRONG, cross, hook, tint
 from _b3_01 import panel, words
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 

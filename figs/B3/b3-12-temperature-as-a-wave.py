@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-wave. The temperature of three cycles as a wave. It has no numbers, since the heights differ from text to text."""
 
-from _b3 import EDGE, page
+from _b3 import EDGE
 from _b3_01 import words
-from _b3_12 import TO_RIGHT
+from _b3_12 import TO_RIGHT, page
 from chb.figlib import FULL, figure
 
 HIGH, LOW, MIDDLE = 4.0, 1.5, 2.75

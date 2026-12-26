@@ -3,9 +3,9 @@
 import itertools
 import math
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import words
-from _b3_12 import tile
+from _b3_12 import page, tile
 from _b3_numbers import PARTNER, TO_THE_LEFT
 from chb.figlib import FULL, figure
 

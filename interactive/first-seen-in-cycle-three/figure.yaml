@@ -1,0 +1,53 @@
+# B3, chapter 12. Every strand of a PCR from one double strand. The still picture is figs/B3/b3-12-first-seen-in-cycle-three.py.
+inputs:
+  - key: cycle
+    label: {en: "Cycles done", vi: "Số chu kỳ đã chạy"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: show
+    label: {en: "Show: 0 all, 1 both ends set", vi: "Hiện: 0 tất cả, 1 cả hai đầu định sẵn"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: old
+    label: {en: "Old strands", vi: "Mạch cũ"}
+    digits: 0
+  - key: long
+    label: {en: "Long strands, one set end", vi: "Mạch dài, một đầu định sẵn"}
+    digits: 0
+  - key: short
+    label: {en: "Short strands, two set ends", vi: "Mạch ngắn, hai đầu định sẵn"}
+    digits: 0
+  - key: whole
+    label: {en: "Double strands with both ends set", vi: "Mạch kép có cả hai đầu định sẵn"}
+    digits: 0
+say:
+  start:
+    en: "One double strand, far longer than the text that you want. Nothing marks the place."
+    vi: "Một mạch kép, dài hơn nhiều so với đoạn bạn cần. Không có gì đánh dấu chỗ đó."
+  one:
+    en: "Each new strand begins with a primer and runs on to the end of its pattern. One end is set."
+    vi: "Mỗi mạch mới bắt đầu bằng một mồi và chạy đến hết khuôn. Một đầu đã định sẵn."
+  two:
+    en: "Two dark strands. Their pattern began with a primer, so the copy stops there."
+    vi: "Có hai mạch sẫm. Khuôn của chúng bắt đầu bằng một mồi, nên bản sao dừng ở đó."
+  three:
+    en: "Now a short strand was the pattern. Two double strands have both ends set."
+    vi: "Giờ một mạch ngắn đã làm khuôn. Hai mạch kép có cả hai đầu định sẵn."
+  later:
+    en: "The long ones grow by two in each cycle. The short ones nearly double."
+    vi: "Mạch dài mỗi chu kỳ chỉ thêm hai. Mạch ngắn tăng gần gấp đôi."
+# Counted by hand: 2, 2n, 2 * 2^n - 2 - 2n and 2^n - 2n.
+checks:
+  - in: {cycle: 0, show: 0}
+    out: {old: 2, long: 0, short: 0, whole: 0, say: start}
+  - in: {cycle: 2, show: 0}
+    out: {old: 2, long: 4, short: 2, whole: 0, say: two}
+  - in: {cycle: 3, show: 1}
+    out: {old: 2, long: 6, short: 8, whole: 2, say: three}
+  - in: {cycle: 5, show: 0}
+    out: {old: 2, long: 10, short: 52, whole: 22, say: later}

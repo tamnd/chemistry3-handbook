@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-check-four. Two patterns of the fourth cycle, a long strand and a short one, each with its primer."""
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import words
-from _b3_12 import LONG_ONE, SHORT_ONE, TO_LEFT, TO_RIGHT, rungs, way
+from _b3_12 import LONG_ONE, SHORT_ONE, TO_LEFT, TO_RIGHT, page, rungs, way
 from chb.figlib import FULL, figure
 
 

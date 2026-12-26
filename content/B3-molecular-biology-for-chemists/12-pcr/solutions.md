@@ -60,9 +60,7 @@ It sits on the lower strand and points to the right; the first new letter is T; 
 :::
 
 ::: solution exr:pcr-which-end
-1. The two lines are
-   5′-AGCCGCAGCCTTTGTGAACCAACACCTGTG-3′ and
-   3′-TCGGCGTCGGAAACACTTGGTTGTGGACAC-5′.
+1. The two lines are 5′-AGCCGCAGCCTTTGTGAACCAACACCTGTG-3′ and 3′-TCGGCGTCGGAAACACTTGGTTGTGGACAC-5′.
 2. The primer has the letters of the upper strand, so it pairs with the lower one, below the letters AGCCTTTGTGAACCAACACC. Its 3′ end is on the right, and the arrow points to the right.
 3. The pattern behind the arrow goes on with A, so the first letter is T. The new strand goes on as TGTG, like the upper strand.
 4. It is the same row of letters read from the 3′ end. By habit a word is written from 5′, so the laboratory gets another molecule: 5′-CCACAACCAAGTGTTTCCGA-3′. It has no place in the piece, on neither strand. The lower strand is read from the other side, that is true. But one has to change each letter for its partner too, and then one gets the primer for the *other* direction.

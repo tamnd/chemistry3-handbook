@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import DNA, page
+from _b3 import DNA
 from _b3_01 import plot, words
-from _b3_12 import TO_LEFT, TO_RIGHT
+from _b3_12 import TO_LEFT, TO_RIGHT, page
 from chb.figlib import FULL, figure
 
 

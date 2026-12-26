@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-rooms. Three rooms of a gene laboratory and the one direction through them."""
 
-from _b3 import GREY, WRONG, cross, page
+from _b3 import GREY, WRONG, cross
 from _b3_01 import lines, panel, words
-from _b3_12 import tube
+from _b3_12 import page, tube
 from chb.figlib import FULL, figure
 
 ROOMS = (("room 1", ["clean mixtures", "are made"], "#0F6868", 0), ("room 2", ["the sample", "is added"], "#B45309", 0), ("room 3", ["copies are", "looked at"], "#6D28D9", 0.75))

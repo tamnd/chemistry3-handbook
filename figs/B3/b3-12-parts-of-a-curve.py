@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import GREY, WRONG, page, tint
+from _b3 import GREY, WRONG, tint
 from _b3_01 import plot, words
-from _b3_12 import CURVES, GLASSES, above
+from _b3_12 import CURVES, GLASSES, above, page
 from chb.figlib import FULL, figure
 
 INK = "#15803D"
@@ -15,7 +15,7 @@ INK = "#15803D"
 def parts(c):
     page(c, FULL, 2.8)
     at = plot(c, 1.15, 1.2, 5.2, 4.9, (0, 40), (0, 1.1), [0, 10, 20, 30, 40], [0, 0.2, 0.4, 0.6, 0.8, 1], "cycle", "light")
-    for a, b, t, v in ((1, 21, "ground", 0.33), (21, 29, "climb", 0.72), (32, 40, "flat end", 1.03)):
+    for a, b, t, v in ((1, 21, "ground", 0.33), (21, 29, "climb", 0.72), (26, 34, "flat end", 1.0)):
         words(c, at((a + b) / 2 if t != "climb" else 22, 0)[0], at(0, v)[1], t, colour="mutedtext")
     for k, v in enumerate(CURVES["D3"]):
         c.circle(at(k + 1, v), 0.075, fill=INK, color=INK)

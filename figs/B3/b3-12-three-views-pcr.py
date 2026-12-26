@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-three-views. PCR for the eye, as molecules and on paper. The curve is glass D3 of data/B3/real-curves."""
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import lines, panel, plot, words
-from _b3_12 import CURVES, LONG_ONE, OLD, TO_LEFT, TO_RIGHT, rungs, tube, way
+from _b3_12 import CURVES, LONG_ONE, OLD, TO_LEFT, TO_RIGHT, page, rungs, tube, way
 from chb.figlib import FULL, figure
 
 

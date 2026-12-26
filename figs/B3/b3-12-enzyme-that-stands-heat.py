@@ -1,7 +1,8 @@
 """B3, Chapter 12, fig:pcr-stands-heat. Two enzymes in the same wave of heat. Invented: the first keeps 1 percent of its work in each cycle, the second 97 percent."""
 
-from _b3 import GREY, PROTEIN, WRONG, note, page
+from _b3 import GREY, PROTEIN, WRONG, note
 from _b3_01 import plot, words
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 

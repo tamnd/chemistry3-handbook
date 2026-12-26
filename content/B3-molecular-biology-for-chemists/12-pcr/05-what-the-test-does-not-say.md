@@ -40,7 +40,7 @@ Three molecules are dealt out to four glasses, six times. Simulated with a fixed
 
 Would more cycles help? No. *Zero times a thousand million is zero.* What helps is more glasses or more of the sample. Of the 64 ways to deal three molecules to four glasses, 24 give three glasses with a "yes", 36 give two, and 4 give one. None gives zero, as long as you run all four.
 
-This chance has a good side too. Deal a sample out to very many small drops, let each of them say yes or no, and count. From the share of the empty ones you can compute how many molecules there were, *without a ladder and without a yield.* The method is called digital PCR, and problem @exr:pcr-mean-of-one has its formula.
+This chance has a good side too. Deal a sample out to thousands of small drops, let each of them say yes or no, and count. From the share of the empty ones you can compute how many molecules there were, *without a ladder and without a yield.* The method is called digital PCR, and problem @exr:pcr-mean-of-one has its formula.
 
 ## Tell it to a friend {#sec:pcr-tell-a-friend}
 

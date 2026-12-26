@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-cycle-three. All double strands after each of three cycles, from the program that follows every strand (_b3_12_count.py). The moving figure is interactive/first-seen-in-cycle-three."""
 
-from _b3 import GREY, page, tint
+from _b3 import GREY, tint
 from _b3_01 import words
-from _b3_12 import LONG_ONE, OLD, SHORT_ONE, rungs, way
+from _b3_12 import LONG_ONE, OLD, SHORT_ONE, page, rungs, way
 from _b3_12_count import rounds
 from chb.figlib import FULL, figure
 

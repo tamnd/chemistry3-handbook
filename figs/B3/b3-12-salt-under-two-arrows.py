@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import plot, words
-from _b3_12 import TO_LEFT, TO_RIGHT
+from _b3_12 import TO_LEFT, TO_RIGHT, page
 from _b3_numbers import TO_THE_LEFT, TO_THE_RIGHT, melting
 from chb.figlib import FULL, figure
 

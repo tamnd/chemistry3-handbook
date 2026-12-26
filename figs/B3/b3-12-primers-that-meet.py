@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-meet. Two copies of the left primer of Table H, paired over their last four letters and paired in the middle."""
 
-from _b3 import GREY, RIGHT, WRONG, cross, hook, page
+from _b3 import GREY, RIGHT, WRONG, cross, hook
 from _b3_01 import words
-from _b3_12 import GLOW, tile
+from _b3_12 import GLOW, page, tile
 from _b3_numbers import PARTNER, TO_THE_LEFT
 from chb.figlib import FULL, figure
 
@@ -21,6 +21,7 @@ def lie(c, x, y, text, over):
         if k in low and PARTNER[text[k]] == low[k]:
             pairs += 1
             c.segment((x + P * k, y), (x + P * k, y - 0.75), color="#475569", width=1.6)
+    for k in range(n):
         tile(c, x + P * k, y, text[k], 0.32)
         tile(c, x + P * (shift + k), y - 0.75, low[shift + k], 0.32)
     c.text((x - 0.2, y), r"$5^\prime$", pos="left", gap=1)

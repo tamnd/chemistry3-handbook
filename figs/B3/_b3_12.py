@@ -1,4 +1,4 @@
-"""Drawings shared by the figures of B3 Chapter 12, in centimetres (_b3.page).
+"""Drawings shared by the figures of B3 Chapter 12, in units of nearly a centimetre: page(c, FULL, h) makes the full width 13.6.
 
     way(c, 1.0, 5.0, 3.0, SHORT)            a strand as an arrow with half a head at its 3' end; to the left when x1 < x0
     rungs(c, 1.0, 5.0, 3.0, 3.4)            the pairs between two strands
@@ -20,6 +20,11 @@ FOLDER = Path(__file__).resolve().parents[2] / "data" / "B3" / "real-curves" / "
 ROWS = list(csv.DictReader((FOLDER / "curves.csv").open(encoding="utf-8")))
 GLASSES = {r["glass"]: (float(r["copies"]), float(r["crossing_of_the_authors"])) for r in csv.DictReader((FOLDER / "glasses.csv").open(encoding="utf-8"))}
 CURVES = {g: [float(r[g]) for r in ROWS] for g in GLASSES}
+
+
+def page(c, width, height):
+    """As _b3.page, with a full width of 13.6 units, so that a frame from 0.1 to 13.5 stands inside the picture."""
+    c.view(0, 13.6, 0, 13.6 * height / width)
 
 
 def above(name):

@@ -2,9 +2,9 @@
 
 import math
 
-from _b3 import GREY, page
+from _b3 import GREY
 from _b3_01 import plot, words
-from _b3_12 import LONG_ONE, SHORT_ONE
+from _b3_12 import LONG_ONE, SHORT_ONE, page
 from chb.figlib import FULL, figure
 
 

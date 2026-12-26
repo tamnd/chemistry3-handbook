@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-four-things. What a crossing point says, and four things that it does not say."""
 
-from _b3 import GREY, RIGHT, WRONG, page
+from _b3 import GREY, RIGHT, WRONG
 from _b3_01 import panel, words
-from _b3_12 import SHORT_ONE, TO_LEFT, TO_RIGHT, rungs, way
+from _b3_12 import SHORT_ONE, TO_LEFT, TO_RIGHT, page, rungs, way
 from chb.figlib import FULL, figure
 
 FOUR = (("Living or dead?", "a text is no life"), ("Much or little?", "a yes has no size"), ("Here or elsewhere?", "a trace can travel"), ("The whole or a piece?", "only what lies between"))

@@ -1,8 +1,8 @@
 """B3, Chapter 12, fig:pcr-arrows-on-gene. The two primers of Table H on the gene and on the message, to one scale."""
 
-from _b3 import GREY, PROTEIN, page, tint
+from _b3 import GREY, PROTEIN, tint
 from _b3_01 import words
-from _b3_12 import TO_LEFT, TO_RIGHT, way
+from _b3_12 import TO_LEFT, TO_RIGHT, page, way
 from _b3_numbers import START, STOP, TO_THE_LEFT, TO_THE_RIGHT, in_message, message, pieces
 from _b3_strand import gene_line
 from chb.figlib import FULL, figure

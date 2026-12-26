@@ -2,8 +2,9 @@
 
 import math
 
-from _b3 import DNA, GREY, WRONG, note, page
+from _b3 import DNA, GREY, WRONG, note
 from _b3_01 import plot, words
+from _b3_12 import page
 from chb.figlib import FULL, figure
 
 
@@ -31,4 +32,4 @@ def goes_flat(c):
     words(c, at(12, 0)[0], at(0, 9.3)[1], "doubling", colour=GREY)
     at = plot(c, 8.1, 1.2, 5.2, 4.9, (0, 45), (0, 1.05), ticks, [0, 0.5, 1], "cycle", "share that finds a primer")
     c.path([at(n, s) for n, (_, s) in enumerate(rows)], color=DNA, width=1.8)
-    note(c, 13.4, 0.3)
+    note(c, 6.35, 1.65)

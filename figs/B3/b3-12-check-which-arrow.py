@@ -1,8 +1,7 @@
 """B3, Chapter 12, fig:pcr-check-arrow. Four pairs of arrows on the same piece of DNA. A primer above the lower strand points to the right, one below the upper strand points to the left."""
 
-from _b3 import page
 from _b3_01 import words
-from _b3_12 import OLD, TO_LEFT, TO_RIGHT, rungs, way
+from _b3_12 import OLD, TO_LEFT, TO_RIGHT, page, rungs, way
 from chb.figlib import FULL, figure
 
 ROWS = [[(5.2, "low"), (8.6, "up")], [(5.4, "up"), (8.4, "low")], [(4.6, "low"), (8.0, "low")], [(3.0, "low"), (12.0, "up")]]
