@@ -105,7 +105,7 @@ Hai bức vẽ mười ion nickel với ba mươi ammonia. Bức bên trái là 
 Nếu các bước cách nhau xa hơn thì sao? Với en, các hằng số của nickel là 7,66, 6,40 và 4,55. Lúc này ion có hai en lên đến 81 phần trăm, và các quả đồi đứng gần như tách khỏi nhau.
 
 ::: figure fig:stb-strong-steps {fig=i2-10-strong-steps-look-different width=1}
-Nickel(II) với en, trong 1 mol/L một muối của potassium ở 30 °C [@bjerrum1945]. Các hằng số càng cách xa nhau thì một ion ở giữa càng có thể gần tinh khiết. Hãy nhìn trục dưới: chuyện này xảy ra ở những nồng độ nhỏ hơn với ammonia rất nhiều.
+Nickel(II) với en, trong 1 mol/L muối kali ở 30 °C [@bjerrum1945]. Các hằng số càng cách xa nhau thì một ion ở giữa càng có thể gần tinh khiết. Hãy nhìn trục dưới: chuyện này xảy ra ở những nồng độ nhỏ hơn với ammonia rất nhiều.
 :::
 
 ::: check chk:stb-read-curves

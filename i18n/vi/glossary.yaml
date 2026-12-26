@@ -5543,6 +5543,16 @@ entries:
     home: I2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: overall constant
+    vi: hằng số bền tổng cộng
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean ligand number
+    vi: số phối tử trung bình
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron

@@ -89,17 +89,17 @@ Hãy nhìn @fig:stb-check-beta. Trong đó có các số cho nickel(II) với et
 :::
 
 ::: figure fig:stb-check-beta {fig=i2-10-check-beta-three width=1}
-Cho @chk:stb-beta-three. Các bước và các tổng của nickel(II) với en trong dung dịch có 1 mol/L một hợp chất của potassium, ở 30 °C [@bjerrum1945].
+Cho @chk:stb-beta-three. Các bước và các tổng của nickel(II) với en trong dung dịch có 1 mol/L muối kali, ở 30 °C [@bjerrum1945].
 :::
 
 ## Dòng chữ nhỏ {#sec:stb-small-print}
 
-Bjerrum không đo trong nước tinh khiết. Mọi dung dịch với ammonia của ông đều có 2 mol/L một muối ammonium, còn các dung dịch với en có 1 mol/L một muối của potassium. Ông không làm ẩu. Ion của một muối như thế làm nước đầy điện tích, lúc nào cũng nhiều như nhau, và nhờ vậy các hệ số hoạt độ đứng yên trong khi mọi thứ khác thay đổi. Không có muối ấy, "hằng số" của ông đã chẳng phải là hằng số.
+Bjerrum không đo trong nước tinh khiết. Mọi dung dịch với ammonia của ông đều có 2 mol/L một muối ammonium, còn các dung dịch với en có 1 mol/L muối kali. Ông không làm ẩu. Ion của một muối như thế làm nước đầy điện tích, lúc nào cũng nhiều như nhau, và nhờ vậy các hệ số hoạt độ đứng yên trong khi mọi thứ khác thay đổi. Không có muối ấy, "hằng số" của ông đã chẳng phải là hằng số.
 
 Nhưng con số đo trong nước muối thì thuộc về nước muối. Đây là cùng một hằng số lấy từ hai bảng:
 
 ::: figure fig:stb-two-tables {fig=i2-10-two-tables-two-numbers width=1}
-Nickel(II) với en trong hai bảng. Hàng trên được đo trong 1 mol/L một muối của potassium ở 30 °C. Hàng dưới là cho lực ion 0 và 25 °C [@bjerrum1945; @phreeqcminteq2024].
+Nickel(II) với en trong hai bảng. Hàng trên được đo trong 1 mol/L muối kali ở 30 °C. Hàng dưới là cho lực ion 0 và 25 °C [@bjerrum1945; @phreeqcminteq2024].
 :::
 
 18,61 và 17,6. Cùng một phản ứng mà chênh nhau mười lần. Không ai làm sai cả. Có phải tại năm độ chênh lệch? Không. Phản ứng này toả nhiệt, nên trong nước ấm hơn hằng số phải nhỏ hơn, và đáng lẽ số thứ nhất mới là số nhỏ. Chính muối làm ra khác biệt ấy.
