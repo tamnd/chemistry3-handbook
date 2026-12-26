@@ -1,0 +1,16 @@
+key: delattre2025
+type: article
+authors: [Victoire Delattre, Remi Olivier Labeille, Nicholas Slade Shropshire, Kyra Grace Kaiser, Brent Kirkland, Keith Zvoch, Ioana Emilia Pavel]
+title: "A Laboratory Module for Physical Chemistry and Analytical Chemistry: The Kinetics of Aspirin Hydrolysis and Its Quantitation in Pharmaceutical Tablets"
+journal: Journal of Chemical Education
+volume: 102
+number: 2
+year: 2025
+pages: 746-753
+doi: 10.1021/acs.jchemed.4c00809
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11823444/
+accessed: 2026-12-25
+open: true
+note: "CC BY 4.0. Rate constants of aspirin in phosphate buffer at pH 7.4: 7.0e-6 per second at 25 °C from students, and 4.5e-6 from the literature; acid helps below pH 2.4 and base above pH 8.5."
+uses:
+  O3/12: "The rate of aspirin in water and the stretch of pH where neither acid nor base helps."

@@ -1,0 +1,61 @@
+# B2, chapter 12. One electron on its way from water to NADPH. The potentials are those of the text: water +0.82 V, the hole of P680 +1.25 V, plastocyanin +0.37 V,
+# the lifted P700 -1.2 V, ferredoxin -0.42 V and NADPH -0.32 V are read from the sources of the chapter. The lifted P680 (-0.57 V) and the hole of P700 (+0.57 V) are computed
+# with photons of 680 and 700 nm. Nobody gave us a value for plastoquinone, so its mark is dashed and set at -0.05 V by us. H+ is counted for one electron, that goes into the
+# sac: one from water, two from the protein in the middle. The still picture is figs/B2/b2-12-letter-z.py.
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: volts
+    label: {en: "Potential", vi: "Thế"}
+    unit: V
+    digits: 2
+  - key: photons
+    label: {en: "Photons for this electron", vi: "Số photon cho electron này"}
+    digits: 0
+  - key: protons
+    label: {en: "H⁺ into the sac for this electron", vi: "Số H⁺ vào túi cho electron này"}
+    digits: 0
+say:
+  water:
+    en: "The electron is in a water molecule. Press on."
+    vi: "Electron còn ở trong một phân tử nước. Hãy bước tiếp."
+  hole2:
+    en: "It has filled the hole in P680. One H⁺ of the water stays in the sac."
+    vi: "Nó đã lấp lỗ trống ở P680. Một H⁺ của nước ở lại trong túi."
+  up2:
+    en: "The first photon has lifted it by 1.82 V."
+    vi: "Photon thứ nhất đã nâng nó lên 1,82 V."
+  quinone:
+    en: "The first fall. We have read no value for this place, so its mark is dashed."
+    vi: "Lần rơi thứ nhất. Chúng tôi chưa đọc được giá trị cho chỗ này, nên vạch được vẽ đứt nét."
+  copper:
+    en: "On this fall two H⁺ went into the sac."
+    vi: "Trong lần rơi này, hai H⁺ đã vào túi."
+  hole1:
+    en: "It has filled the hole in P700. Here it needs a second photon."
+    vi: "Nó đã lấp lỗ trống ở P700. Ở đây nó cần photon thứ hai."
+  up1:
+    en: "The second photon has lifted it by 1.77 V, to the highest place of the chapter."
+    vi: "Photon thứ hai đã nâng nó lên 1,77 V, tới chỗ cao nhất của cả chương."
+  ferredoxin:
+    en: "The second fall. From here a way back to plastoquinone is open too."
+    vi: "Lần rơi thứ hai. Từ đây cũng có đường quay lại plastoquinone."
+  nadph:
+    en: "It has arrived. Two electrons make one NADPH, and four of them come with one O₂."
+    vi: "Nó đã đến nơi. Hai electron tạo một NADPH, và cứ một O₂ thì có bốn electron đi qua."
+checks:
+  - in: {n: 0}
+    out: {volts: 0.82, photons: 0, protons: 0, say: water}
+  - in: {n: 2}
+    out: {volts: -0.57, photons: 1, protons: 1, say: up2}
+  - in: {n: 4}
+    out: {volts: 0.37, photons: 1, protons: 3, say: copper}
+  - in: {n: 6}
+    out: {volts: -1.2, photons: 2, protons: 3, say: up1}
+  - in: {n: 8}
+    out: {volts: -0.32, photons: 2, protons: 3, say: nadph}

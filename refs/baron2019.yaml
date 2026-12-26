@@ -1,0 +1,16 @@
+key: baron2019
+type: article
+authors: [Yinon M. Bar-On, Ron Milo]
+title: "The global mass and average rate of rubisco"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 116
+number: 10
+year: 2019
+pages: "4738-4743"
+doi: 10.1073/pnas.1816654116
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6410859/
+accessed: 2026-12-25
+open: true
+note: "Read in part in the archive PMC."
+uses:
+  B2/12: "The mass of all RuBisCO and its mean speed."
