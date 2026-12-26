@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-02-a-long-text-opens from figs/B3/b3-02-a-long-text-opens.py, function long_opens; fig:dhm-long-opens -->
-<metadata id="m3-figure">{"name": "b3-02-a-long-text-opens", "source": "figs/B3/b3-02-a-long-text-opens.py", "function": "long_opens", "labels": ["fig:dhm-long-opens"], "sha256": "f362574e12f5afb58d180874ec2fccf3e77fa076d9d2b1250fa62b56879f34c7", "kind": "drawing", "alt": "Four lines for the gene. At 80 degrees only the right end is open. At 86 degrees both ends and two short places in the second intron are open. At 88 degrees these two are one large loop. At 91 degrees the left part, a large loop, a small loop and the right end are open, and three pieces are closed."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-a-long-text-opens", "source": "figs/B3/b3-02-a-long-text-opens.py", "function": "long_opens", "labels": ["fig:dhm-long-opens"], "sha256": "4483c72bf849e3b380c6150a180ee14caca5210ca3c0c196aa5cbedd42b56952", "kind": "drawing", "alt": "Four lines for the gene. At 80 degrees only the right end is open. At 86 degrees both ends and two short places in the second intron are open. At 88 degrees these two are one large loop. At 91 degrees the left part, a large loop, a small loop and the right end are open, and three pieces are closed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-02-opening-water-and-brine from figs/B3/b3-02-opening-water-and-brine.py, function water_and_brine; fig:dhm-opening -->
-<metadata id="m3-figure">{"name": "b3-02-opening-water-and-brine", "source": "figs/B3/b3-02-opening-water-and-brine.py", "function": "water_and_brine", "labels": ["fig:dhm-opening"], "sha256": "8c69db6678b7d097dec5260ceca9391b154b135c02e9cafe09fe0d10f0377d9a", "kind": "drawing", "alt": "Two glasses with the same helices, half of them closed and half of them parted. The left glass is full of plus and minus ions, and an arrow leads from it to 73 degrees on a thermometer between the glasses. The right glass has two ions, and its arrow leads to 49 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-opening-water-and-brine", "source": "figs/B3/b3-02-opening-water-and-brine.py", "function": "water_and_brine", "labels": ["fig:dhm-opening"], "sha256": "3b2f34924216d69f1ae455516598f0aa1fea116e5fdc710cc277f5b03988f926", "kind": "drawing", "alt": "Two glasses with the same helices, half of them closed and half of them parted. The left glass is full of plus and minus ions, and an arrow leads from it to 73 degrees on a thermometer between the glasses. The right glass has two ions, and its arrow leads to 49 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

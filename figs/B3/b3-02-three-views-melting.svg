@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-02-three-views-melting from figs/B3/b3-02-three-views-melting.py, function three_views; fig:dhm-three-views -->
-<metadata id="m3-figure">{"name": "b3-02-three-views-melting", "source": "figs/B3/b3-02-three-views-melting.py", "function": "three_views", "labels": ["fig:dhm-three-views"], "sha256": "358e4420c5706544f5aeb94da34f18a08dadd4cafde1ffe10536f26b3af5605c", "kind": "three-views", "alt": "Three panels. For the eye: a cold and a hot glass, both clear. The molecules: a closed helix, one with open ends and a loop in the middle, and two single strands. On paper: the light taken up rises in an S from 1.00 at 45 degrees to 1.37 at 70 degrees, with the middle at 57 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-three-views-melting", "source": "figs/B3/b3-02-three-views-melting.py", "function": "three_views", "labels": ["fig:dhm-three-views"], "sha256": "c015a8b62edfb939c6e8c886b64da33d5def0764cbbc46847ed266a5b7e24dd9", "kind": "three-views", "alt": "Three panels. For the eye: a cold and a hot glass, both clear. The molecules: a closed helix, one with open ends and a loop in the middle, and two single strands. On paper: the light taken up rises in an S from 1.00 at 45 degrees to 1.37 at 70 degrees, with the middle at 57 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

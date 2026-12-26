@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-02-one-letter-moves-an-h from figs/B3/b3-02-one-letter-moves-an-h.py, function one_letter_moves_an_h; fig:dhm-moving-h -->
-<metadata id="m3-figure">{"name": "b3-02-one-letter-moves-an-h", "source": "figs/B3/b3-02-one-letter-moves-an-h.py", "function": "one_letter_moves_an_h", "labels": ["fig:dhm-moving-h"], "sha256": "dd4f357cf3348da51235e0db71b9847d68c03043fe4fa24999f8b0836278a879", "kind": "mechanism", "alt": "Left, G with a double bond to its oxygen and an H, in red, on the nitrogen of the ring. A double arrow leads to the rare form at the right. There the red H sits on the oxygen, the nitrogen of the ring is free, and three dotted lines join this G to T."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-one-letter-moves-an-h", "source": "figs/B3/b3-02-one-letter-moves-an-h.py", "function": "one_letter_moves_an_h", "labels": ["fig:dhm-moving-h"], "sha256": "efeb4a528b11a31f547bbd6bd6149e4cdf46980f5366345c55ba0bd6f2c2b78b", "kind": "mechanism", "alt": "Left, G with a double bond to its oxygen and an H, in red, on the nitrogen of the ring. A double arrow leads to the rare form at the right. There the red H sits on the oxygen, the nitrogen of the ring is free, and three dotted lines join this G to T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,22 +205,22 @@
 <use xlink:href="#glyph-0-15" x="314.458" y="177.35"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="89.277" y="100.419"/>
+<use xlink:href="#glyph-0-16" x="46.024" y="80.489"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="66.944" y="121.283"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="46.024" y="80.489"/>
-</g>
-<g fill="#c30503">
-<use xlink:href="#glyph-0-17" x="85.108" y="71.839"/>
+<use xlink:href="#glyph-0-16" x="89.277" y="100.419"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="95.779" y="129.029"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="38.504" y="107.939"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-17" x="85.108" y="71.839"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-18" x="102.397" y="98.582"/>
@@ -232,16 +232,13 @@
 <use xlink:href="#glyph-0-18" x="92.163" y="141.665"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="263.334" y="100.419"/>
+<use xlink:href="#glyph-0-16" x="220.109" y="80.489"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="241.001" y="121.283"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="220.109" y="80.489"/>
-</g>
-<g fill="#c30503">
-<use xlink:href="#glyph-0-17" x="259.165" y="71.839"/>
+<use xlink:href="#glyph-0-16" x="263.334" y="100.419"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="269.836" y="129.029"/>
@@ -249,23 +246,26 @@
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="212.561" y="107.939"/>
 </g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-17" x="259.165" y="71.839"/>
+</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="282.617" y="125.636"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="266.249" y="141.665"/>
 </g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-17" x="299.167" y="66.892"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-16" x="302.94" y="95.359"/>
+</g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="330.079" y="107.798"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-17" x="299.167" y="66.892"/>
-</g>
-<g fill="#c30503">
 <use xlink:href="#glyph-0-17" x="305.527" y="124.081"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="302.94" y="95.359"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="336.309" y="60.163"/>

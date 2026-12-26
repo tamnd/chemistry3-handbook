@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-02-bonds-to-water from figs/B3/b3-02-bonds-to-water.py, function bonds_to_water; fig:dhm-bonds-to-water -->
-<metadata id="m3-figure">{"name": "b3-02-bonds-to-water", "source": "figs/B3/b3-02-bonds-to-water.py", "function": "bonds_to_water", "labels": ["fig:dhm-bonds-to-water"], "sha256": "5d5128d84ad64a237965d2cecbb9ccd63cc31616ff94316e996dad045eef650f", "kind": "structure", "alt": "Left, A and T lie side by side with two dotted lines between them, and below them two pairs of water molecules, each with one dotted line. Right, they stand apart, and four molecules of water lie between them, one at each of the four groups. There are four dotted lines, two at A and two at T."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-bonds-to-water", "source": "figs/B3/b3-02-bonds-to-water.py", "function": "bonds_to_water", "labels": ["fig:dhm-bonds-to-water"], "sha256": "4b80f602d101e11e136a1c9e61c672114001e7e1be6ffd7b6adfd55c13e5c464", "kind": "structure", "alt": "Left, A and T lie side by side with two dotted lines between them, and below them two pairs of water molecules, each with one dotted line. Right, they stand apart, and four molecules of water lie between them, one at each of the four groups. There are four dotted lines, two at A and two at T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -291,16 +291,16 @@
 <use xlink:href="#glyph-0-16" x="315.879" y="178.707"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="68.894" y="74.016"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="47.014" y="94.087"/>
+<use xlink:href="#glyph-0-19" x="26.999" y="55.159"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="64.174" y="46.255"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="26.999" y="55.159"/>
+<use xlink:href="#glyph-0-19" x="47.014" y="94.087"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-19" x="68.894" y="74.016"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="19.535" y="81.535"/>
@@ -311,17 +311,17 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="56.147" y="36.53"/>
 </g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-21" x="101.843" y="42.24"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-19" x="105.447" y="69.492"/>
+</g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="131.427" y="81.422"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-21" x="101.843" y="42.24"/>
-</g>
-<g fill="#c30503">
 <use xlink:href="#glyph-0-21" x="107.922" y="96.999"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="105.447" y="69.492"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="137.403" y="35.795"/>
@@ -372,16 +372,16 @@
 <use xlink:href="#glyph-0-21" x="136.248" y="140.195"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="234.668" y="98.328"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="212.788" y="118.399"/>
+<use xlink:href="#glyph-0-19" x="192.773" y="79.471"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="229.947" y="70.595"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="192.773" y="79.471"/>
+<use xlink:href="#glyph-0-19" x="212.788" y="118.399"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-19" x="234.668" y="98.328"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="185.31" y="105.876"/>
@@ -392,17 +392,17 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="221.921" y="60.87"/>
 </g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-21" x="318.729" y="66.581"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-19" x="322.333" y="93.833"/>
+</g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-19" x="348.341" y="105.763"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-21" x="318.729" y="66.581"/>
-</g>
-<g fill="#c30503">
 <use xlink:href="#glyph-0-21" x="324.807" y="121.339"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-19" x="322.333" y="93.833"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-22" x="354.289" y="60.135"/>

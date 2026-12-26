@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-02-problem-one-pair-wrong from figs/B3/b3-02-problem-one-pair-wrong.py, function one_pair_wrong; fig:dhm-problem-curves -->
-<metadata id="m3-figure">{"name": "b3-02-problem-one-pair-wrong", "source": "figs/B3/b3-02-problem-one-pair-wrong.py", "function": "one_pair_wrong", "labels": ["fig:dhm-problem-curves"], "sha256": "a6daa7c6ee61633c045fd7c15f24edcb9919a70041e525768f4e44c7d4e77bed", "kind": "graph", "alt": "Two curves of the share of open helices rise from zero to one. Curve 1 passes one half at 50.0 degrees, and curve 2 at 57.2 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-problem-one-pair-wrong", "source": "figs/B3/b3-02-problem-one-pair-wrong.py", "function": "one_pair_wrong", "labels": ["fig:dhm-problem-curves"], "sha256": "f67cf89ce58e05c2ca69e2e1430ece956860cded9df785a7c4a2744eb599d005", "kind": "graph", "alt": "Two curves of the share of open helices rise from zero to one. Curve 1 passes one half at 50.0 degrees, and curve 2 at 57.2 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

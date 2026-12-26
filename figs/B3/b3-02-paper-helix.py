@@ -1,4 +1,4 @@
-"""B3, Chapter 2, fig:dhm-paper-helix. The paper ladder of the lab: 6 cm wide, rails of 21.5 cm, eight rungs. A rail keeps its length, so the height falls with the turn."""
+"""B3, Chapter 2, fig:dhm-paper-helix. The paper ladder of the lab: 6 cm wide, rails of 21.5 cm, eight rungs. A rail keeps its length, so the height falls with the turn. It is turned like the molecule, right-handed."""
 
 import math
 
@@ -22,15 +22,15 @@ def paper_helix(c):
         h = height(turn)
         if abs(h - want) > 0.06:
             raise ValueError(f"{h} is not the height of the text")
-        at = lambda u, s, h=h, turn=turn, x=x: (x + s * S * RADIUS * math.cos(2 * math.pi * turn * u), y0 + S * h * u, s * math.sin(2 * math.pi * turn * u))
+        at = lambda u, s, h=h, turn=turn, x=x: (x + s * S * RADIUS * math.cos(2 * math.pi * turn * u), y0 + S * h * u, -s * math.sin(2 * math.pi * turn * u))
         parts = []
         for k in range(8):
             u = (k + 0.03 * (3.5 - k) / 3.5) / 7
             parts.append((0, [at(u, -1)[:2], at(u, 1)[:2]], tint(DNA, 0.62), 5.0))
-        for s, ink in ((1, DNA), (-1, tint(DNA, 0.35))):
+        for s, ink in ((1, tint(DNA, 0.35)), (-1, DNA)):
             for k in range(42):
                 p = [at((k + j / 2) / 42, s) for j in range(3)]
-                parts.append((p[1][2] or 0.001 * s, [q[:2] for q in p], ink, 4.2))
+                parts.append((p[1][2] or -0.001 * s, [q[:2] for q in p], ink, 4.2))
         for _, pts, ink, width in sorted(parts, key=lambda q: q[0]):
             c.path(pts, color=ink, width=width)
         if turn == 0:

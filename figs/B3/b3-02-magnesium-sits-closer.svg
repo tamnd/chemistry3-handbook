@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-02-magnesium-sits-closer from figs/B3/b3-02-magnesium-sits-closer.py, function magnesium; fig:dhm-magnesium -->
-<metadata id="m3-figure">{"name": "b3-02-magnesium-sits-closer", "source": "figs/B3/b3-02-magnesium-sits-closer.py", "function": "magnesium", "labels": ["fig:dhm-magnesium"], "sha256": "ebca462b15af8522a35de234bb5b53e9bf3df75a178570e71e21c495210b6abb", "kind": "drawing", "alt": "Left, a line of minus signs with sixteen ions of one charge, spread loosely above and below it. Right, the same line with six ions of two charges, each close to the line and between two minus signs, and a few single ions further away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-magnesium-sits-closer", "source": "figs/B3/b3-02-magnesium-sits-closer.py", "function": "magnesium", "labels": ["fig:dhm-magnesium"], "sha256": "0776c0ad4f62271168d2a065c7131b44b64454151a24c76107abe75f398d669c", "kind": "drawing", "alt": "Left, a line of minus signs with sixteen ions of one charge, spread loosely above and below it. Right, the same line with six ions of two charges, each close to the line and between two minus signs, and a few single ions further away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

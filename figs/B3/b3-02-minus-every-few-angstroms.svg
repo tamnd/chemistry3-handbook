@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-02-minus-every-few-angstroms from figs/B3/b3-02-minus-every-few-angstroms.py, function minus_lines; fig:dhm-minus-lines -->
-<metadata id="m3-figure">{"name": "b3-02-minus-every-few-angstroms", "source": "figs/B3/b3-02-minus-every-few-angstroms.py", "function": "minus_lines", "labels": ["fig:dhm-minus-lines"], "sha256": "57ad1859e4fa9ce490375ed4d75700957261480ceb2c212a4b78ed62aaa20e4a", "kind": "particles", "alt": "Two panels with the same two lines of minus signs. In little salt a pale band reaches three nanometres out from the lines and fills the panel, and a few plus ions are spread in it. In much salt the band is only 0.8 nanometres wide. There are many ions, plus ones crowded at the lines and plus and minus ones mixed further away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-minus-every-few-angstroms", "source": "figs/B3/b3-02-minus-every-few-angstroms.py", "function": "minus_lines", "labels": ["fig:dhm-minus-lines"], "sha256": "18c8cf1cc278af76c1fa556ffd7ea2895277c155b07197fff967b75b560c3e30", "kind": "particles", "alt": "Two panels with the same two lines of minus signs. In little salt a pale band reaches three nanometres out from the lines and fills the panel, and a few plus ions are spread in it. In much salt the band is only 0.8 nanometres wide. There are many ions, plus ones crowded at the lines and plus and minus ones mixed further away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

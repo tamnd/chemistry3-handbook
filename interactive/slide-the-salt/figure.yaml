@@ -1,0 +1,44 @@
+# B3, chapter 2. Twenty pairs, all or none, 1 micromole of strands per litre: Tm = 646,000 / (1741.4 - 4.184 x 0.368 x 19 ln c - R ln(C/4)) - 273.15 (SantaLucia 1998), and
+# the share of open helices at a temperature follows from K. The reach of a charge is the Debye length in water at 25 degrees, 0.304 nm / sqrt(c).
+# The dashed curves are those of 0.01 and of 1 mol/L. The still picture is figs/B3/b3-02-melting-and-salt.py.
+inputs:
+  - key: p
+    label: {en: "Salt as a power of ten: −2 is 0.01 mol/L, 0 is 1 mol/L", vi: "Muối theo lũy thừa của mười: −2 là 0,01 mol/L, 0 là 1 mol/L"}
+    min: -2
+    max: 0
+    step: 0.05
+    start: -0.8
+readout:
+  - key: c
+    label: {en: "Salt", vi: "Muối"}
+    unit: "mol/L"
+    digits: 3
+  - key: tm
+    label: {en: "Half of the helices are open at", vi: "Một nửa số chuỗi xoắn đã mở ở"}
+    unit: "°C"
+    digits: 1
+say:
+  low:
+    en: "Little salt. The two lines of minus charges feel each other far away, and the helix opens early."
+    vi: "Ít muối. Hai hàng điện tích âm cảm thấy nhau từ xa, và chuỗi xoắn mở sớm."
+  cell:
+    en: "Salt as in the water of a body. The reach of a charge is about 1 nm. Now go one unit back: the curve moves by about 11 degrees."
+    vi: "Muối như trong nước của cơ thể. Một điện tích với xa khoảng 1 nm. Giờ hãy lùi một đơn vị: đường cong dời đi khoảng 11 độ."
+  sea:
+    en: "Salt as in the sea, and more. The charges are hidden after half a nanometre."
+    vi: "Muối như ở biển, và hơn nữa. Điện tích bị che khuất sau nửa nanômét."
+  full:
+    en: "Much salt. What is left to win is small: equal factors make equal steps, and there is no factor left on this slider."
+    vi: "Rất nhiều muối. Phần còn lại chẳng bao nhiêu: thừa số bằng nhau cho bước bằng nhau, và thanh trượt đã hết."
+# Computed again in Python.
+checks:
+  - in: {p: -2}
+    out: {c: 0.01, tm: 49.44402850009362, far: 3.0399999999999996, say: low}
+  - in: {p: -1}
+    out: {c: 0.1, tm: 60.67323722685177, far: 0.9613324086911873, say: cell}
+  - in: {p: -0.8}
+    out: {c: 0.15848931924611134, tm: 63.01354752898703, far: 0.7636134751789123, say: cell}
+  - in: {p: -0.35}
+    out: {c: 0.44668359215096315, tm: 68.4011450422692, far: 0.4548556394527077, say: sea}
+  - in: {p: 0}
+    out: {c: 1.0, tm: 72.71239698610543, far: 0.304, say: full}

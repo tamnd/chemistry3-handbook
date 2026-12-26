@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-02-melting-and-salt from figs/B3/b3-02-melting-and-salt.py, function melting_and_salt; fig:dhm-melting-and-salt -->
-<metadata id="m3-figure">{"name": "b3-02-melting-and-salt", "source": "figs/B3/b3-02-melting-and-salt.py", "function": "melting_and_salt", "labels": ["fig:dhm-melting-and-salt"], "sha256": "1c19ac212c74d4c6cdf0b3cb4e4cad28916e8abc0fc6fd9bd96aed9ab6f5f295", "kind": "graph", "alt": "A nearly straight line rises over a logarithmic axis of the salt, from 49.5 degrees at 0.01 through 57.2 at 0.05 and 62.7 at 0.15 to 72.7 degrees at 1 mole per litre."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-melting-and-salt", "source": "figs/B3/b3-02-melting-and-salt.py", "function": "melting_and_salt", "labels": ["fig:dhm-melting-and-salt"], "sha256": "97f741cff65bdd01a4cc178bf0a1b8176540fd32d9d6384decadc58d328e264b", "kind": "graph", "alt": "A nearly straight line rises over a logarithmic axis of the salt, from 49.5 degrees at 0.01 through 57.2 at 0.05 and 62.7 at 0.15 to 72.7 degrees at 1 mole per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-02-data-measured-and-added from figs/B3/b3-02-data-measured-and-added.py, function measured_and_added; fig:dhm-data -->
-<metadata id="m3-figure">{"name": "b3-02-data-measured-and-added", "source": "figs/B3/b3-02-data-measured-and-added.py", "function": "measured_and_added", "labels": ["fig:dhm-data"], "sha256": "511a67474d92d91e9a4b978d6403961d6a3ed53cc294549881b8ddf3ea8a8769", "kind": "graph", "alt": "Two graphs with the same fifteen points. Left, against the number of hydrogen bonds, the points lie up to fifteen kilojoules per mole beside the line through zero. Right, against the sum over the steps, they lie close to the line where measured and added are equal."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-data-measured-and-added", "source": "figs/B3/b3-02-data-measured-and-added.py", "function": "measured_and_added", "labels": ["fig:dhm-data"], "sha256": "28953007a2b32dd677c2ff367d501757f6745ebd0effd2d5ce59e31962af870a", "kind": "graph", "alt": "Two graphs with the same fifteen points. Left, against the number of hydrogen bonds, the points lie up to fifteen kilojoules per mole beside the line through zero. Right, against the sum over the steps, they lie close to the line where measured and added are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-02-ten-steps from figs/B3/b3-02-ten-steps.py, function ten_steps; fig:dhm-ten-steps -->
-<metadata id="m3-figure">{"name": "b3-02-ten-steps", "source": "figs/B3/b3-02-ten-steps.py", "function": "ten_steps", "labels": ["fig:dhm-ten-steps"], "sha256": "6b227fb05ec4a577eba2ca67c103b7ff16401931bb4d506942afe18033f4bf32", "kind": "graph", "alt": "Ten bars. The steps TA, AT and AA, without G and C, are worth 2.5 to 4.3 kilojoules per mole. CT, GA, GT and CA, with one such pair, are worth 5.4 to 6.1. GG, CG and GC, with two, are worth 7.7 to 9.4."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-ten-steps", "source": "figs/B3/b3-02-ten-steps.py", "function": "ten_steps", "labels": ["fig:dhm-ten-steps"], "sha256": "d5abafa33696159a126eccce4393d08eaeeee8a6ace15865491fb28fa4ec052b", "kind": "graph", "alt": "Ten bars. The steps TA, AT and AA, without G and C, are worth 2.5 to 4.3 kilojoules per mole. CT, GA, GT and CA, with one such pair, are worth 5.4 to 6.1. GG, CG and GC, with two, are worth 7.7 to 9.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

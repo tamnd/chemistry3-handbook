@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-02-check-two-salts from figs/B3/b3-02-check-two-salts.py, function check_two_salts; fig:dhm-check-salts -->
-<metadata id="m3-figure">{"name": "b3-02-check-two-salts", "source": "figs/B3/b3-02-check-two-salts.py", "function": "check_two_salts", "labels": ["fig:dhm-check-salts"], "sha256": "692c2afe382ba35ffa5a9799573663eec35b24ff9b2e0e08d24c1a7aa42008d3", "kind": "graph", "alt": "Two curves of the same form rise from zero to one. The left one passes one half at 51.5 degrees, and the right one at 62.9 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-check-two-salts", "source": "figs/B3/b3-02-check-two-salts.py", "function": "check_two_salts", "labels": ["fig:dhm-check-salts"], "sha256": "76847e4cca934b172f4d85d97b66d60dcfe5c9b053132f687cd1a322094e928f", "kind": "graph", "alt": "Two curves of the same form rise from zero to one. The left one passes one half at 51.5 degrees, and the right one at 62.9 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

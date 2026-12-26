@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-02-stiff-then-soft from figs/B3/b3-02-stiff-then-soft.py, function stiff_then_soft; fig:dhm-stiff-then-soft -->
-<metadata id="m3-figure">{"name": "b3-02-stiff-then-soft", "source": "figs/B3/b3-02-stiff-then-soft.py", "function": "stiff_then_soft", "labels": ["fig:dhm-stiff-then-soft"], "sha256": "835cb5df95729663d412640a717959c1112c9015e306e840910f9381ee998b60", "kind": "drawing", "alt": "Three panels with scale bars of 5, 50 and 200 nanometres. The piece of 10 nanometres is a thick straight rod. The piece of 100 nanometres is a thinner rod with a gentle bend. The piece of 1 micrometre is a thin thread with many curls."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-stiff-then-soft", "source": "figs/B3/b3-02-stiff-then-soft.py", "function": "stiff_then_soft", "labels": ["fig:dhm-stiff-then-soft"], "sha256": "fb9fb055cfecd3edcf0755952d303962b1f49fb6cf66af7270f5dbd2fdde6fbb", "kind": "drawing", "alt": "Three panels with scale bars of 5, 50 and 200 nanometres. The piece of 10 nanometres is a thick rod, almost straight. The piece of 100 nanometres is a thinner rod with a gentle bend. The piece of 1 micrometre is a thin thread with many curls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

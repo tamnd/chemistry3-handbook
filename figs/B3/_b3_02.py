@@ -277,12 +277,12 @@ def plates(c, at, n=4, inks=(DNA, SOFT), thick=2.9, chain=True):
 
 
 def seen(o, scale, turn=0.0, tilt=0.0, mid=0.0):
-    """A view of the helix with its axis upright. tilt=90 looks down the axis."""
+    """A view of the helix with its axis upright. tilt=90 looks down the axis. Right, up and towards the reader are a right-handed frame, so the helix stays right-handed."""
     a, b = math.radians(turn), math.radians(tilt)
 
     def at(p):
         x, y, z = p[0], p[1], p[2] - mid
-        u, w = x * math.cos(a) - y * math.sin(a), x * math.sin(a) + y * math.cos(a)
+        u, w = x * math.cos(a) - y * math.sin(a), -x * math.sin(a) - y * math.cos(a)
         return o[0] + scale * u, o[1] + scale * (z * math.cos(b) - w * math.sin(b)), w * math.cos(b) + z * math.sin(b)
     return at
 

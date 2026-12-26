@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-02-curve-with-steps from figs/B3/b3-02-curve-with-steps.py, function curve_with_steps; fig:dhm-curve-with-steps -->
-<metadata id="m3-figure">{"name": "b3-02-curve-with-steps", "source": "figs/B3/b3-02-curve-with-steps.py", "function": "curve_with_steps", "labels": ["fig:dhm-curve-with-steps"], "sha256": "744cccb6f3b66efee67f62c6210ce87bd8a552b1ab2b02303a3a1772e5a6cfc3", "kind": "graph", "alt": "The share of open pairs is near zero at 80 degrees, rises to one third near 89 degrees, stays there for about a degree and then rises to nearly one at 92 degrees. The slope below has a small top at 87, a second one near 88.5 and a high one at 91 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-curve-with-steps", "source": "figs/B3/b3-02-curve-with-steps.py", "function": "curve_with_steps", "labels": ["fig:dhm-curve-with-steps"], "sha256": "04e6949e5958aafb596b3f632c28515b234d0c26799dc441d605a3fb7cf75f7f", "kind": "graph", "alt": "The share of open pairs is near zero at 80 degrees, rises to one third near 89 degrees, stays there for about a degree and then rises to nearly one at 92 degrees. The slope below has a small top at 87, a second one near 88.5 and a high one at 91 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
