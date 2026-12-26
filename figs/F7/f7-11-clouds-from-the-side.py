@@ -8,7 +8,7 @@ WAYS = {"x": (1, 0, 0), "y": (0, 1, 0), "z": (0, 0, 1)}
 
 
 @figure("f7-11-clouds-from-the-side", size=(FULL, 2.75), kind="orbital",
-        alt="Left: six balls on the corners of an octahedron. Each has two arrows across its bond. The arrows along x are orange, those along y are green and those along z are blue, four of each color. Right: one ligand on the bond to the metal, with two clouds of two lobes each, which stand across the bond and at right angles to each other.")
+        alt="Left: six balls on the corners of an octahedron. Each has two arrows across its bond. The arrows along x are orange, those along y are green and those along z are blue, four of each colour. Right: one ligand on the bond to the metal, with two clouds of two lobes each, which stand across the bond and at right angles to each other.")
 def twelve(c):
     page(c, FULL, 2.75)
     v = (28, 20, 1.95, (3.9, 3.45))

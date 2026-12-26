@@ -341,25 +341,25 @@
     vi: con đường chuyển hoá
   forms:
     en: [pathways]
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/01-a-map-of-the-city
   prerequisites: [enzyme]
 - id: atp
   term:
     en: ATP
     vi: ATP
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/03-what-atp-does
   prerequisites: [nucleotide, gibbs-energy]
 - id: feedback-inhibition
   term:
     en: feedback inhibition
     vi: ức chế ngược
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/04-who-steers
   prerequisites: [enzyme-inhibitor, metabolic-pathway]
 - id: fermentation
   term:
     en: fermentation
     vi: sự lên men
-  home: B1/14-the-paths-of-energy
+  home: B1/14-the-paths-of-energy/05-without-air
   prerequisites: [metabolic-pathway]
 - id: respiratory-quotient
   term:
@@ -367,7 +367,7 @@
     vi: hệ số hô hấp
   forms:
     en: [respiratory quotients]
-  home: B2/01-a-calorie-on-the-table
+  home: B2/01-a-calorie-on-the-table/04-the-gas-tells-the-fuel
   prerequisites: [metabolic-pathway]
 - id: mass-action-ratio
   term:
@@ -375,7 +375,7 @@
     vi: tỉ số tác dụng khối lượng
   forms:
     en: [mass action ratios]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/01-two-numbers-decide
   prerequisites: [equilibrium-constant]
 - id: biochemical-standard-state
   term:
@@ -383,7 +383,7 @@
     vi: trạng thái chuẩn sinh hoá
   forms:
     en: [biochemical standard states]
-  home: B2/02-free-energy-in-a-cell
+  home: B2/02-free-energy-in-a-cell/02-what-the-prime-means
   prerequisites: [gibbs-energy, ph]
 - id: phosphoryl-transfer
   term:
@@ -391,13 +391,13 @@
     vi: sự chuyển nhóm phosphoryl
   forms:
     en: [phosphoryl transfers]
-  home: B2/03-atp
+  home: B2/03-atp/02-a-phosphate-changes-hands
   prerequisites: [atp]
 - id: phosphocreatine
   term:
     en: phosphocreatine
     vi: phosphocreatine
-  home: B2/03-atp
+  home: B2/03-atp/04-the-first-seconds
   prerequisites: [phosphoryl-transfer]
 - id: electron-carrier
   term:
@@ -447,19 +447,19 @@
     vi: cân bằng oxi hoá khử của tế bào
   forms:
     en: [redox balances]
-  home: B2/06-fermentation
+  home: B2/06-fermentation/01-when-all-trays-are-full
   prerequisites: [nadh]
 - id: coenzyme-a
   term:
     en: coenzyme A
     vi: coenzyme A
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/01-the-handle-of-sulfur
   prerequisites: [enzyme]
 - id: citric-acid-cycle
   term:
     en: citric acid cycle
     vi: chu trình citric acid
-  home: B2/07-the-citric-acid-cycle
+  home: B2/07-the-citric-acid-cycle/03-eight-steps
   prerequisites: [coenzyme-a, nadh]
 - id: beta-oxidation
   term:
@@ -481,13 +481,13 @@
     vi: sự chuyển nhóm amino
   forms:
     en: [transaminations]
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/01-an-amino-group-changes-hands
   prerequisites: [amino-acid]
 - id: urea-cycle
   term:
     en: urea cycle
     vi: chu trình urea
-  home: B2/09-nitrogen
+  home: B2/09-nitrogen/03-the-first-circle
   prerequisites: [transamination]
 - id: mitochondrion
   term:
@@ -555,7 +555,7 @@
     vi: chlorophyll
   forms:
     en: [chlorophylls]
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/01-a-tree-from-air
   prerequisites: [photon]
 - id: photosystem
   term:
@@ -563,31 +563,31 @@
     vi: quang hệ
   forms:
     en: [photosystems]
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/02-a-photon-lifts
   prerequisites: [chlorophyll]
 - id: z-scheme
   term:
     en: Z-scheme
     vi: sơ đồ Z
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/03-the-z
   prerequisites: [photosystem, electrode-potential]
 - id: carbon-fixation
   term:
     en: carbon fixation
     vi: sự cố định carbon
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/05-fifteen-carbons
   prerequisites: [metabolic-pathway]
 - id: calvin-cycle
   term:
     en: Calvin cycle
     vi: chu trình Calvin
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/05-fifteen-carbons
   prerequisites: [carbon-fixation]
 - id: photorespiration
   term:
     en: photorespiration
     vi: hô hấp sáng
-  home: B2/12-photosynthesis
+  home: B2/12-photosynthesis/06-the-wrong-gas
   prerequisites: [carbon-fixation]
 - id: metabolic-flux
   term:
@@ -595,13 +595,13 @@
     vi: thông lượng của con đường chuyển hoá
   forms:
     en: [fluxes of a pathway, fluxes of pathways]
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/01-one-flow-many-steps
   prerequisites: [metabolic-pathway, steady-state]
 - id: gluconeogenesis
   term:
     en: gluconeogenesis
     vi: sự tân tạo glucose
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/03-the-way-back-up
   prerequisites: [glycolysis]
 - id: flux-control-coefficient
   term:
@@ -609,7 +609,7 @@
     vi: hệ số kiểm soát thông lượng
   forms:
     en: [flux control coefficients]
-  home: B2/13-traffic-lights
+  home: B2/13-traffic-lights/04-how-much-control
   prerequisites: [metabolic-flux]
 - id: insulin-action
   term:

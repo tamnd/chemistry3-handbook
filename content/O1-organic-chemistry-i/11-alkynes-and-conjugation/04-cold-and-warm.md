@@ -16,15 +16,15 @@ The numbers count along the row of four, and they are not the numbers in the nam
 
 ## Two answers from one flask {#sec:cjg-two-answers}
 
-What did you predict for the flask that is warmed? @fig:cjg-cold-and-warm has the shares from two open textbooks. We call them the first book [@mcmurry2023g; @mcmurry2023h] and the second book [@libretextswade2026].
+What did you predict for the flask that is warmed? @fig:cjg-cold-and-warm has the shares from two textbooks. The first book is one of Elsheimer. We did not open it. Its numbers stand in a drawing on Wikimedia Commons, and an article of Wikipedia names the book for them [@commonsbutadiene2026; @wikipediakinetic2026]. The second book is an open map of the textbook of Wade [@libretextswade2026].
 
 ::: figure fig:cjg-cold-and-warm {fig=o1-11-cold-and-warm width=1}
-Shares of the near and the far product, in percent, at four temperatures. M is the first book and W is the second one.
+Shares of the near and the far product, in percent, at four temperatures. E is the first book and W is the second one.
 :::
 
-At 0 °C most of the molecules are the near product. At 40 °C most of them are the far product. The ratio turns round. And the first book tells of the experiment that you were asked about: the mixture that was made at 0 °C is warmed to 40 °C with hydrogen bromide in it. It changes into the mixture of 40 °C, with 15 to 85.
+At 0 °C most of the molecules are the near product. At 40 °C most of them are the far product. The ratio turns round. And what of the flask that you were asked about, which was filled in the cold and then warmed? Its molecules do not stay as they are. Lecture notes of the University of Alberta say it: when it is warm, 3-bromobut-1-ene can turn back into the cation and then become 1-bromobut-2-ene [@albertadienes2013]. So this flask moves towards the mixture of 40 °C, with 15 to 85.
 
-The two books do not agree at 0 °C. One says 71 to 29, and the other 60 to 40. Neither of them names the paper from which its numbers come. The addition was measured in 1936 by Kharasch and his co-workers [@kharasch1936], but this paper is closed and we could not read it. So take the numbers as good to about 10 in 100 at 0 °C. That the ratio turns round is not in doubt.
+The two books do not agree at 0 °C. One says 71 to 29, and the other 60 to 40. Neither the drawing nor the page of the second book names the paper from which its numbers come. The addition was measured in 1936 by Kharasch and his co-workers [@kharasch1936], but this paper is closed and we could not read it. So take the numbers as good to about 10 in 100 at 0 °C. That the ratio turns round is not in doubt.
 
 It is the change in the standing flask that gives the secret away. If the temperature only made the bromide ion choose in another way, the molecules that were finished in the cold would stay as they were. They do not. So there must be a way back. A molecule of the near product can lose its bromide ion again, and then the same cation is there, with the same two poor places. It gets a second chance, and a third one.
 

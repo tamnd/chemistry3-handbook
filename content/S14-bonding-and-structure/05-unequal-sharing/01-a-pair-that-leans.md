@@ -11,7 +11,7 @@ Left, two equal atoms, and the pair is in the middle. Right, two different atoms
 :::
 
 ::: informal (In this book we say)
-A *[polar bond]{.idx}* is a shared pair that is nearer to one of the two atoms. Both nuclei still pull on both electrons. @sec:bon-tug in volume P1 has the full story.
+A *[polar bond]{.idx}* is a shared pair that is nearer to one of the two atoms. Both nuclei still pull on both electrons. @sec:bon-tug has the full story.
 :::
 
 ## A little plus, a little minus {#sec:une-a-little-plus}

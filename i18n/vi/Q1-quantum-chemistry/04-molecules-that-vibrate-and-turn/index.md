@@ -1,7 +1,7 @@
 ---
 title: Phân tử dao động và quay
 source: content/Q1-quantum-chemistry/04-molecules-that-vibrate-and-turn/index.md
-source_hash: 9faf3f56
+source_hash: 3540e6ce
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Học xong chương này, bạn có thể:
 3. Vị trí của một hạt có độ trải $\Delta x$. Độ trải nhỏ nhất mà động lượng của nó có thể có là bao nhiêu?
 4. Một chất khí hấp thụ ánh sáng hồng ngoại có bước sóng 3,46 µm. Năng lượng của một photon là bao nhiêu electronvolt?
 
-Đây là câu trả lời. Ở câu 1, thời gian là $2\pi\sqrt{m/k} = 0{,}31$ s. Nếu bạn chưa gặp căn bậc hai này, F1 có nó (@der:eig-co2 và những dòng sau đó). Ở câu 2, hàm cong ra xa trục và hạ dần về không. Ở câu 3, đó là $\hbar/(2\Delta x)$, từ Chương 3. Ở câu 4, đó là 0,358 eV (@eq:lin-photon trong P1). Chất khí ấy là hydrogen chloride (hiđro clorua), và bạn sẽ gặp lại photon này.
+Đây là câu trả lời. Ở câu 1, thời gian là $2\pi\sqrt{m/k} = 0{,}31$ s. Nếu bạn chưa gặp căn bậc hai này, F1 có nó (@der:eig-co2 và những dòng sau đó). Ở câu 2, hàm cong ra xa trục và hạ dần về không. Ở câu 3, đó là $\hbar/(2\Delta x)$, từ Chương 3. Ở câu 4, đó là 0,358 eV (@eq:lin-photon). Chất khí ấy là hydrogen chloride (hiđro clorua), và bạn sẽ gặp lại photon này.
 
 ## Dự đoán
 

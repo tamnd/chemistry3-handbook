@@ -31,7 +31,7 @@ After this chapter you can:
 3. For $\ce{H2 + I2 <=> 2HI}$, write the equilibrium constant with concentrations.
 4. You add the first two rows of a table with three rows to each other and get the third row. How many of the three rows are independent?
 
-The answers are these. In question 1 an elementary step is a change in one event. An intermediate is made by one step and used up by a later one (@def:fas-elementary-step and @def:fas-intermediate in P2, Chapter 6). In question 2 there is three times as much B as A, because then $0.30\,[\mathrm{A}] = 0.10\,[\mathrm{B}]$ (F1, Chapter 7). In question 3 it is $K = [\ce{HI}]^2/([\ce{H2}][\ce{I2}])$ (P2, Chapter 5). In question 4 two rows are independent, because the third one says nothing new (F1, Chapter 3). If question 1 was hard, read @sec:fas-one-event first.
+The answers are these. In question 1 an elementary step is a change in one event. An intermediate is made by one step and used up by a later one (@def:fas-elementary-step and @def:fas-intermediate, Chapter 6). In question 2 there is three times as much B as A, because then $0.30\,[\mathrm{A}] = 0.10\,[\mathrm{B}]$ (F1, Chapter 7). In question 3 it is $K = [\ce{HI}]^2/([\ce{H2}][\ce{I2}])$ (P2, Chapter 5). In question 4 two rows are independent, because the third one says nothing new (F1, Chapter 3). If question 1 was hard, read @sec:fas-one-event first.
 
 ## Predict
 

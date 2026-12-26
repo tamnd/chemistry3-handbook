@@ -1,0 +1,12 @@
+key: nasabvad2022
+type: web
+authors: [Michael K. Ewert, Thomas T. Chen, Camilah D. Powell]
+title: "Life Support Baseline Values and Assumptions Document"
+publisher: "NASA, report NASA/TP-2015-218570/REV2"
+year: 2022
+url: https://ntrs.nasa.gov/citations/20210024855
+accessed: 2026-12-25
+open: true
+note: "Table 3-31: what goes into and out of an astronaut of 82 kg in one day. In: 0.895 kg of oxygen, 0.800 kg of dry food, 3.217 and 0.760 kg of water. Out: 1.085 kg of carbon dioxide, 2.946 kg of water by breath and skin, 1.420 and 0.101 kg of other water, 0.032, 0.027 and 0.061 kg of dry matter. The text says that 0.717 kg of the water was set so that the masses balance."
+uses:
+  T1/00-front: The account of one person for one day, and a balance that closes because somebody made it close.

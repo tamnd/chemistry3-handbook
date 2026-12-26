@@ -1,7 +1,7 @@
 ---
 title: Kho lưu trữ bằng con số
 source: content/B1-biochemistry/12-nucleic-acids/05-an-archive-in-numbers.md
-source_hash: 92e557b2
+source_hash: 10c95e3e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Kho lưu trữ của một tế bào người có $6{,}2 \times 10^9 \times 2 = 
 
 Một sợi chỉ mang điện dài hai mét không tự chui vào một quả cầu rộng sáu micrômét. Nó có sáu điện tích âm trên mỗi nanômét, hơn mười hai tỉ trong một tế bào. Phải có gì đó giữ chúng lại.
 
-Trong tế bào động vật và thực vật, việc này do những protein nhỏ làm, gọi là *histone*. Chúng có nhiều amino acid có tính base, với mạch bên mang điện dương, và các mạch bên này nằm trên các nhóm phosphate của DNA [@wikipediadna2026]. Bạn đã biết cặp điện tích ấy từ các cầu muối ở Chương 5. DNA quấn gần hai vòng quanh một lõi gồm những protein như thế, như chỉ quấn quanh ống chỉ. Nhiều ống chỉ thành hàng lại gấp thêm lần nữa.
+Trong tế bào động vật và thực vật, việc này do những protein nhỏ làm, gọi là *histone*. Chúng có nhiều amino acid có tính base, với mạch bên mang điện dương, và các mạch bên này nằm trên các nhóm phosphate của DNA [@wikipediadna2026]. Bạn đã biết một cặp điện tích như thế từ Chương 2. DNA quấn gần hai vòng quanh một lõi gồm những protein như thế, như chỉ quấn quanh ống chỉ. Nhiều ống chỉ thành hàng lại gấp thêm lần nữa.
 
 Vậy chính ba phần đã làm nên chuỗi xoắn cũng quyết định cách gói nó. Các base phẳng giấu ở bên trong và không can dự vào việc này. Điện tích ở bên ngoài được protein giữ. Và vì giữ bằng điện tích chứ không bằng liên kết cộng hoá trị, nên có thể nới ra ở một chỗ khi tế bào cần đọc ở đó.
 

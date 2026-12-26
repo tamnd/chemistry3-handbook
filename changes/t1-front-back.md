@@ -1,0 +1,2 @@
+- Added: The front pages of T1 with five sections and five figures, and the back pages with the answers of the test, seven tables, the balance card, the symbols, the words, and the pictures and data.
+- Fixed: Three places in T1 that pointed to the wrong chapter.

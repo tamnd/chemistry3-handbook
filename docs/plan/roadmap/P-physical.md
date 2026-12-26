@@ -24,7 +24,7 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 | P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 751 | Take a mechanism from a rate law, and an activation energy from 1921 data |
 | P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 440 | Read the bond length of HCl from its infrared lines |
 | P6 | Statistical Thermodynamics | undergraduate | 3 | P3, Q1 | 420 | Compute an equilibrium constant from spectra alone |
-| P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 420 | Predict the voltage of a cell to a millivolt |
+| P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 653 | Predict the voltage of a cell to a millivolt |
 | P8 | Surface and Colloid Chemistry | undergraduate | 4 | P7 | 400 | Measure the surface area of a powder from gas uptake |
 | P9 | Photochemistry | undergraduate | 4 | P4, P5 | 400 | Count photons and state a quantum yield with its error |
 | P10 | Nuclear and Radiochemistry | undergraduate | 4 | P4, A1 | 400 | Date a sample and defend the uncertainty |
@@ -282,7 +282,7 @@ prereqs: [P3, P4]
 math3: []
 phys3: [physics3:E1]
 cas: [72]
-pages: 420
+pages: 653
 status: planned
 ```
 

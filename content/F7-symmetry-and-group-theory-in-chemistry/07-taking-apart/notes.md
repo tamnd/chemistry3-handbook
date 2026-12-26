@@ -18,7 +18,7 @@ If time is short, take the mean and the shadows (@sec:apt-shadow), the three err
 
 - *Tables.* No table was copied. The program of Chapter 6 has the moves as matrices, and it finds the rows with the four tools (`data/F7/character-tables`). All right angles and lengths are checked.
 - *The slip of paper.* The ten numbers were computed from the places of the seven atoms of sulfur hexafluoride: the arrows on all atoms, less the arrows and turns of the whole molecule. How this is done stands in Chapter 8.
-- *Counts of colored bodies.* A program made all drawings and let all turns act on them (`data/F7/colour-counts`). It counted the heaps one by one, and it formed the mean. Both ways agree for each line of the file.
+- *Counts of coloured bodies.* A program made all drawings and let all turns act on them (`data/F7/colour-counts`). It counted the heaps one by one, and it formed the mean. Both ways agree for each line of the file.
 - *The three shapes of Werner.* His counts and the sentence on the compounds stand in his Nobel lecture [@nobel1913]. Our counts agree with his, if two mirror images count as one form.
 - *The name of the lemma.* The dates and the paper of 1979 come from an encyclopedia [@wikipediaburnsideslemma2026]. We have not opened the works of Cauchy, Frobenius and Burnside.
 - *Lab.* The answers were found by a program.
@@ -26,7 +26,7 @@ If time is short, take the mean and the shadows (@sec:apt-shadow), the three err
 
 ## Where it goes
 
-Chapter 8 makes the list for the vibrations of a molecule and takes it apart. Chapter 9 uses the first row in a product of three. Chapter 10 has the second formula, the one that draws the patterns. Chapter 11 uses the tables of the square and the octahedron for complexes, and needs the four bodies of the lab. There is also a formula that gives the counts for all numbers of colors at once. This volume leaves it out.
+Chapter 8 makes the list for the vibrations of a molecule and takes it apart. Chapter 9 uses the first row in a product of three. Chapter 10 has the second formula, the one that draws the patterns. Chapter 11 uses the tables of the square and the octahedron for complexes, and needs the four bodies of the lab. There is also a formula that gives the counts for all numbers of colours at once. This volume leaves it out.
 
 ## Talk about it
 
