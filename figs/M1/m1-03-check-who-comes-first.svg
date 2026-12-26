@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-03-check-who-comes-first from figs/M1/m1-03-check-who-comes-first.py, function trace; fig:avg-check-first -->
-<metadata id="m3-figure">{"name": "m1-03-check-who-comes-first", "source": "figs/M1/m1-03-check-who-comes-first.py", "function": "trace", "labels": ["fig:avg-check-first"], "sha256": "f7e376c9866366f009df61f5f511ad542cdc584e86dcce708f82be77aa1b7efc", "kind": "graph", "alt": "A trace of a detector against the counts from 30 to 43. It has two hills: a lower one with its top at 34, and one twice as high with its top at 38."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-check-who-comes-first", "source": "figs/M1/m1-03-check-who-comes-first.py", "function": "trace", "labels": ["fig:avg-check-first"], "sha256": "3cffa9b5536e3fb7d553845d7e2d922c1c1184081f106f237274a953279e764b", "kind": "graph", "alt": "A trace of a detector against the counts from 30 to 43. It has two hills: a lower one with its top at 34, and one twice as high with its top at 38."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

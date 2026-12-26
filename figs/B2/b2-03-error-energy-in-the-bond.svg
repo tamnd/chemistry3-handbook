@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-03-error-energy-in-the-bond from figs/B2/b2-03-chain.py, function wrong; fig:adp-error-bond -->
-<metadata id="m3-figure">{"name": "b2-03-error-energy-in-the-bond", "source": "figs/B2/b2-03-chain.py", "function": "wrong", "labels": ["fig:adp-error-bond"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "structure", "alt": "Left, with a cross: a chain of three phosphates, a crack in the last link and a yellow star with the word energy. Right, with a hook: ATP and water on a high level, ADP and phosphate with water around them on a low one. Beside the arrow: one P-O and one O-H break, one P-O and one O-H are made."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-error-energy-in-the-bond", "source": "figs/B2/b2-03-chain.py", "function": "wrong", "labels": ["fig:adp-error-bond"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "structure", "alt": "Left, with a cross: a chain of three phosphates, a crack in the last link and a yellow star with the word energy. Right, with a hook: ATP and water on a high level, ADP and phosphate with water around them on a low one. Beside the arrow: one P-O and one O-H break, one P-O and one O-H are made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

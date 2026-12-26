@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure m1-08-problem-judge-three-drawings from figs/M1/m1-08-problem-judge-three-drawings.py, function f; fig:cei-problem-judge -->
-<metadata id="m3-figure">{"name": "m1-08-problem-judge-three-drawings", "source": "figs/M1/m1-08-problem-judge-three-drawings.py", "function": "f", "labels": ["fig:cei-problem-judge"], "sha256": "ca79c99c86013247881aeae1ce586f75dfe6fa0d9bd49c132b38b4704915fc6b", "kind": "particles", "alt": "Three drawings with 40 units each. a: two chains of 8 units and 24 free monomers. b: five chains with 4, 5, 3, 6 and 4 units and 18 free monomers. c: eleven pieces with 5, 3, 2, 4, 2, 6, 2, 3, 5, 4 and 4 units and no free monomer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-problem-judge-three-drawings", "source": "figs/M1/m1-08-problem-judge-three-drawings.py", "function": "f", "labels": ["fig:cei-problem-judge"], "sha256": "f41a271111b52d3e9dedd0fe53e9ff0cb155db23c6186a2943f8d9076038d183", "kind": "particles", "alt": "Three drawings with 40 units each. a: two chains of 8 units and 24 free monomers. b: five chains with 4, 5, 3, 6 and 4 units and 18 free monomers. c: eleven pieces with 5, 3, 2, 4, 2, 6, 2, 3, 5, 4 and 4 units and no free monomer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

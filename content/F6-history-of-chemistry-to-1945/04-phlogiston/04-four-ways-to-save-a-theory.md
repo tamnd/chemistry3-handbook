@@ -60,7 +60,7 @@ How many grains must be added if the cork were denser or lighter? The strip alwa
 
 And now he takes the step that makes this a theory. We live on the bottom of a sea of air. If phlogiston is lighter than air, as cork is lighter than water, then a metal with phlogiston in it is lighter *in air* than without it. Take the phlogiston out, and the calx is heavier. Not because it has more matter, but because it has lost its cork. By this picture, in an empty space everything is as it should be: there the metal is heavier than its calx. The thought of the air is older than Guyton. It comes from Jean Pierre Chardenon, a member of the academy of Dijon (@sec:phg-who-else). Guyton himself went further. He held that phlogiston is lighter than *every* other substance, so that it makes a body lighter in whatever the body is weighed [@encyclopediaguyton2026].
 
-It is a fine thought. It uses only a law that is 2,000 years old. It needs no miracle and no negative weight. And it can be tested with a number that each chemist of 1772 knew.
+It is a fine thought. It uses only a law that is 2000 years old. It needs no miracle and no negative weight. And it can be tested with a number that each chemist of 1772 knew.
 
 ::: example ex:phg-cork-in-air (How much phlogiston did the tin of Brun need?)
 The seven ounces must be the push of the air on the phlogiston. Take the kindest case for Guyton: phlogiston weighs nothing. How many litres of it must have been in the tin?
@@ -75,7 +75,7 @@ The seven ounces must be the push of the air on the phlogiston. Take the kindest
 
 *The result.* A bath full of phlogiston must have sat in a glass of tin.
 
-*Check from the other end.* What is the most that air can do to a bar of 160 cm³? It pushes it up with the weight of 0.16 litres of air. This is 0.19 g. Brun found 214 g, more than 1,000 times as much.
+*Check from the other end.* What is the most that air can do to a bar of 160 cm³? It pushes it up with the weight of 0.16 litres of air. This is 0.19 g. Brun found 214 g, more than 1000 times as much.
 :::
 
 ::: figure fig:phg-how-much {fig=f6-04-how-much-phlogiston width=1}

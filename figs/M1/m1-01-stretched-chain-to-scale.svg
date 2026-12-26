@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure m1-01-stretched-chain-to-scale from figs/M1/m1-01-stretched-chain-to-scale.py, function scale; fig:btl-stretched-to-scale -->
-<metadata id="m3-figure">{"name": "m1-01-stretched-chain-to-scale", "source": "figs/M1/m1-01-stretched-chain-to-scale.py", "function": "scale", "labels": ["fig:btl-stretched-to-scale"], "sha256": "ae233bf231f00d3b5ac5822fe062b84bc9906ba18fcd8ac5bca828be3305788f", "kind": "particles", "alt": "Three things above one scale from 0 to 2000 nanometres. The stretched chain is 255 nanometres long, one wave of blue light is 470, and the bacterium is 2000, eight times as long as the chain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-stretched-chain-to-scale", "source": "figs/M1/m1-01-stretched-chain-to-scale.py", "function": "scale", "labels": ["fig:btl-stretched-to-scale"], "sha256": "3814a5e91f91310425e6fa9c768f7cb06050b2a6ae763a81844859ac1032be0f", "kind": "particles", "alt": "Three things above one scale from 0 to 2000 nanometres. The stretched chain is 255 nanometres long, one wave of blue light is 470, and the bacterium is 2000, eight times as long as the chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

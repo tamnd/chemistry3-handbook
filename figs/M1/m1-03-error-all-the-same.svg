@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-03-error-all-the-same from figs/M1/m1-03-error-all-the-same.py, function same; fig:avg-error-same -->
-<metadata id="m3-figure">{"name": "m1-03-error-all-the-same", "source": "figs/M1/m1-03-error-all-the-same.py", "function": "same", "labels": ["fig:avg-error-same"], "sha256": "e8f4155858cda8354aec48bad1199097e158dc2d4bd16d86a068d79508b77d0f", "kind": "drawing", "alt": "Left, struck out: eight chains of the same length. Right, with a tick: eight chains of different lengths, two of them long and most of them short."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-error-all-the-same", "source": "figs/M1/m1-03-error-all-the-same.py", "function": "same", "labels": ["fig:avg-error-same"], "sha256": "b3eed8ec16ef6be793e266100209195ce4a2f862d41b330e7ce2fdffae7bf4aa", "kind": "drawing", "alt": "Left, struck out: eight chains of the same length. Right, with a tick: eight chains of different lengths, two of them long and most of them short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

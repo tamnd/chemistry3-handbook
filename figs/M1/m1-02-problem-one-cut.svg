@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-02-problem-one-cut from figs/M1/m1-02-problem-one-cut.py, function cut; fig:gnt-problem-cut -->
-<metadata id="m3-figure">{"name": "m1-02-problem-one-cut", "source": "figs/M1/m1-02-problem-one-cut.py", "function": "cut", "labels": ["fig:gnt-problem-cut"], "sha256": "14e5c0527c4dcf6abfd0544721b46f63acbdf03140f2fff10786b6cc08c35088", "kind": "particles", "alt": "Two panels. Left: ten equal chains as threads, one below the other. Right: the same ten, and the fourth is cut into two halves with a gap between them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-problem-one-cut", "source": "figs/M1/m1-02-problem-one-cut.py", "function": "cut", "labels": ["fig:gnt-problem-cut"], "sha256": "da774c1e0e148cf6bc1e73bd8f2a6ba0fc95c261119019b1d11a47b235e365e6", "kind": "particles", "alt": "Two panels. Left: ten equal chains as threads, one below the other. Right: the same ten, and the fourth is cut into two halves with a gap between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

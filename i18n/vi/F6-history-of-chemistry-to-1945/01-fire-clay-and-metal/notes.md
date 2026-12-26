@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/notes.md
-source_hash: 9c98da67
+source_hash: 8d66e9e7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các mỏ vẫn nói đến hàm lượng và độ thu hồi, với đúng ngh�
 
 ## Chương này dẫn đến đâu
 
-Ở Chương 2, người ta bắt đầu viết ra việc mình làm, và có người cố ý giấu đi. Ở Chương 4, có người đặt lửa lên cân. Sự khử và sự oxi hoá, hiểu là nhường và nhận electron, có ở Tập S9, các lò ngày nay có ở T3, còn màu của đồng giữa các hàng xóm của nó thì có ở các tập về hoá học vô cơ. Ở Chương 14, chúng ta hỏi lại một lần nữa rằng ai đã là nhà hoá học.
+Ở Chương 2, người ta bắt đầu viết ra việc mình làm, và có người cố ý giấu đi. Ở Chương 4, có người đặt lửa lên cân. Sự khử và sự oxi hoá, hiểu là nhường và nhận electron, có ở Tập S19, các lò ngày nay có ở T10, còn màu của đồng giữa các hàng xóm của nó thì có ở các tập về hoá học vô cơ. Ở Chương 14, chúng ta hỏi lại một lần nữa rằng ai đã là nhà hoá học.
 
 ## Đọc thêm ở đâu
 

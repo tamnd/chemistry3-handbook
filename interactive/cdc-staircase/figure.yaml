@@ -1,0 +1,52 @@
+# T2, chapter 3. Four resistances in a row between 20 and 0 °C: 1/8 for the air inside, brick / 0.7, wool / 0.04 and 1/25 for the air outside, in m2 K/W.
+# The values stand in figs/T2/_t2_numbers.py. The still picture is figs/T2/t2-03-cdc-staircase.py.
+inputs:
+  - key: brick
+    label: {en: "Brick in centimetres", vi: "Gạch, tính bằng xentimét"}
+    min: 5
+    max: 40
+    step: 1
+    start: 25
+  - key: wool
+    label: {en: "Wool in centimetres", vi: "Bông cách nhiệt, tính bằng xentimét"}
+    min: 0
+    max: 30
+    step: 1
+    start: 10
+readout:
+  - key: flux
+    label: {en: "Heat flux in watts per square metre", vi: "Thông lượng nhiệt, tính bằng oát trên mét vuông"}
+    digits: 3
+  - key: inner
+    label: {en: "Inner face in °C", vi: "Mặt trong, tính bằng °C"}
+    digits: 3
+  - key: between
+    label: {en: "Outer face of the brick in °C", vi: "Mặt ngoài của gạch, tính bằng °C"}
+    digits: 3
+  - key: outer
+    label: {en: "Outer face of the wall in °C", vi: "Mặt ngoài của tường, tính bằng °C"}
+    digits: 3
+say:
+  bare:
+    en: "No wool. The brick and the air at its two faces share the fall."
+    vi: "Không có bông. Gạch và không khí ở hai mặt chia nhau độ giảm nhiệt độ."
+  wool:
+    en: "More than half of the fall is in the wool. The brick stays warm."
+    vi: "Hơn một nửa độ giảm nằm trong lớp bông. Gạch vẫn ấm."
+  brick:
+    en: "The brick has more than half of the fall. Now add wool."
+    vi: "Gạch chiếm hơn một nửa độ giảm nhiệt độ. Bây giờ hãy thêm bông."
+  row:
+    en: "Neither brick nor wool has half of the fall. Move a slider and see which one takes more."
+    vi: "Cả gạch lẫn bông đều chưa chiếm một nửa độ giảm. Hãy kéo thanh trượt và xem lớp nào chiếm nhiều hơn."
+checks:
+  - in: {brick: 25, wool: 10}
+    out: {flux: 6.61782084614, inner: 19.1727723942, between: 16.8092649492, outer: 0.264712833845, say: wool}
+  - in: {brick: 25, wool: 0}
+    out: {flux: 38.3036935705, inner: 15.2120383037, between: 1.53214774282, outer: 1.53214774282, say: bare}
+  - in: {brick: 40, wool: 1}
+    out: {flux: 20.2751629254, inner: 17.4656046343, between: 5.87979724837, outer: 0.811006517017, say: brick}
+  - in: {brick: 12, wool: 1}
+    out: {flux: 34.1047503045, inner: 15.7369062119, between: 9.89037758831, outer: 1.36419001218, say: row}
+  - in: {brick: 5, wool: 30}
+    out: {flux: 2.58517219093, inner: 19.6768534761, between: 19.4921983196, outer: 0.103406887637, say: wool}

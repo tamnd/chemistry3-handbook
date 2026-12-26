@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-05-one-gram-by-length from figs/M1/m1-05-one-gram-by-length.py, function gram; fig:flr-one-gram-by-length -->
-<metadata id="m3-figure">{"name": "m1-05-one-gram-by-length", "source": "figs/M1/m1-05-one-gram-by-length.py", "function": "gram", "labels": ["fig:flr-one-gram-by-length"], "sha256": "8f42900fd72fbf53541372671bf77a27003a097990be6adb44daa99f46709d37", "kind": "drawing", "alt": "A bar cut into ten equal parts of 0.1 gram, sorted from the shortest chains on the left to the longest on the right. The parts end at 26, 41, 54, 68, 83, 100, 121, 148 and 193 units. Below each part a bar shows its share of all chains: 41, 16, 10, 8, 7, 5, 5, 4, 3 and 2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-one-gram-by-length", "source": "figs/M1/m1-05-one-gram-by-length.py", "function": "gram", "labels": ["fig:flr-one-gram-by-length"], "sha256": "1f10bc42368ecd9c9b46a9ed3f577ca663c177423426c446f2bb3e03ad6080a7", "kind": "drawing", "alt": "A bar cut into ten equal parts of 0.1 gram, sorted from the shortest chains on the left to the longest on the right. The parts end at 26, 41, 54, 68, 83, 100, 121, 148 and 193 units. Below each part a bar shows its share of all chains: 41, 16, 10, 8, 7, 5, 5, 4, 3 and 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

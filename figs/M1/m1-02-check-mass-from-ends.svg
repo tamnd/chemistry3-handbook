@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure m1-02-check-mass-from-ends from figs/M1/m1-02-check-mass-from-ends.py, function check; fig:gnt-check-ends -->
-<metadata id="m3-figure">{"name": "m1-02-check-mass-from-ends", "source": "figs/M1/m1-02-check-mass-from-ends.py", "function": "check", "labels": ["fig:gnt-check-ends"], "sha256": "588bd7bc2b54542c86507d2ebf4e1667ca372409dfb237777b89f35b978b1644", "kind": "graph", "alt": "A table with three samples of 2.0 grams. Sample A has 0.40 millimoles of ends, B has 0.10 and C has 0.010."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-check-mass-from-ends", "source": "figs/M1/m1-02-check-mass-from-ends.py", "function": "check", "labels": ["fig:gnt-check-ends"], "sha256": "08d29ddb1ac0f9bd1fbe3265f42410b819055f6e736ca2b55b66a87a65eba2c2", "kind": "graph", "alt": "A table with three samples of 2.0 grams. Sample A has 0.40 millimoles of ends, B has 0.10 and C has 0.010."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

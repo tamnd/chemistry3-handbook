@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-10-deaths-go-with-the-square from figs/M1/m1-10-deaths-go-with-the-square.py, function squares; fig:ctl-squares -->
-<metadata id="m3-figure">{"name": "m1-10-deaths-go-with-the-square", "source": "figs/M1/m1-10-deaths-go-with-the-square.py", "function": "squares", "labels": ["fig:ctl-squares"], "sha256": "56bb59a88673ae45d2cfd955b6f0e1e4c2801be06fbfa6089c5e5d9f0981aa01", "kind": "graph", "alt": "Two straight lines on scales in steps of ten that meet at 1 and 1. The growth falls to a tenth when the level of the radicals falls to a tenth. The deaths fall to a hundredth."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-deaths-go-with-the-square", "source": "figs/M1/m1-10-deaths-go-with-the-square.py", "function": "squares", "labels": ["fig:ctl-squares"], "sha256": "e5e463f2f62cc7eb5b3fc53d34ad6faa3c6abc9b9cf1de4012a98b7675bc7d51", "kind": "graph", "alt": "Two straight lines on scales in steps of ten that meet at 1 and 1. The growth falls to a tenth when the level of the radicals falls to a tenth. The deaths fall to a hundredth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

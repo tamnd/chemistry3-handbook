@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m1-01-straight-and-branched from figs/M1/m1-01-straight-and-branched.py, function two; fig:btl-straight-and-branched -->
-<metadata id="m3-figure">{"name": "m1-01-straight-and-branched", "source": "figs/M1/m1-01-straight-and-branched.py", "function": "two", "labels": ["fig:btl-straight-and-branched"], "sha256": "8cb39e4fc1af4fb99f3714da7f34a4b121bcdb4930f4ebdce11144c65df6fb5d", "kind": "particles", "alt": "Left ten chains lie straight and close together: HDPE with the number 2 and 0.96 grams per cubic centimetre. Right five chains with side branches lie far apart: LDPE with the number 4 and 0.92 grams per cubic centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-straight-and-branched", "source": "figs/M1/m1-01-straight-and-branched.py", "function": "two", "labels": ["fig:btl-straight-and-branched"], "sha256": "c3ea78d19715659c4ad0e857d013e659f6c7008a83b3f9ed5ef886045ab09d5a", "kind": "particles", "alt": "Left ten chains lie straight and close together: HDPE with the number 2 and 0.96 grams per cubic centimetre. Right five chains with side branches lie far apart: LDPE with the number 4 and 0.92 grams per cubic centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

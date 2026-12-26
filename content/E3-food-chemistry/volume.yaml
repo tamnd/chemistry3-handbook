@@ -1,0 +1,30 @@
+code: E3
+title: Food Chemistry
+description: >-
+  Honey keeps for years and milk for days, though both are full of sugar and water. Bread goes stale faster in the fridge. An apple turns brown while you look for the plate. This volume takes one thing that everybody has seen, asks why, and computes it. You meet the four molecules on every plate, water, starch, fat and protein, and you see what they do in a pan, in a tin and in a glass of beer. You find how much faster a crust browns for ten degrees more, how small the drops in a mayonnaise are, and what 18 percent more risk means in people. One rule comes back on every page: how much, how long, how warm. This is no cookbook and no diet, and nothing of a lab is eaten. At the end you make three predictions about food, and you say what each of them does not promise.
+slug: food-chemistry
+level: undergraduate
+year: 3
+budget: 420                      # the entry of the roadmap; the plan asks for 578, and Chapters 1 and 5 are built and counted first (plan, Section 2.3)
+prerequisites: [B1]
+math3: []
+phys3: []
+cas: [17]
+units: SI
+lean_lib: E3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-water
+  - 02-sugars-and-starch
+  - 03-fats
+  - 04-proteins
+  - 05-browning
+  - 06-enzymes-at-work
+  - 07-oil-and-air
+  - 08-colour
+  - 09-flavour
+  - 10-foams-emulsions-and-gels
+  - 11-preserving
+  - 12-fermentation
+  - 13-additives-and-contaminants
+  - 14-food-and-health

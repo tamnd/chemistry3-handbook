@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.56pt" height="122.47pt" viewBox="0 0 360.56 122.47">
 <!-- figure m1-01-foam-is-air from figs/M1/m1-01-foam-is-air.py, function foam; fig:btl-foam-is-air -->
-<metadata id="m3-figure">{"name": "m1-01-foam-is-air", "source": "figs/M1/m1-01-foam-is-air.py", "function": "foam", "labels": ["fig:btl-foam-is-air"], "sha256": "aa68110f927755de1af2d42a33d0d35aa803827d49e0b189efa20e5f5df3f4f1", "kind": "graph", "alt": "Left a clear cup with a full bar: 100 percent plastic. Right a foam cup with a bar that is almost empty: 1 to 3 percent plastic, and the rest is air."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-foam-is-air", "source": "figs/M1/m1-01-foam-is-air.py", "function": "foam", "labels": ["fig:btl-foam-is-air"], "sha256": "8c5e7858c10e7e3466c92d5c3fa9d0b53ec96fc7e93cf78837d336acbddb2e94", "kind": "graph", "alt": "Left a clear cup with a full bar: 100 percent plastic. Right a foam cup with a bar that is almost empty: 1 to 3 percent plastic, and the rest is air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

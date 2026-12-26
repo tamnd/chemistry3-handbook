@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.03pt" height="154.87pt" viewBox="0 0 371.03 154.87">
 <!-- figure m1-10-block-by-block from figs/M1/m1-10-block-by-block.py, function blocks; fig:ctl-block-by-block -->
-<metadata id="m3-figure">{"name": "m1-10-block-by-block", "source": "figs/M1/m1-10-block-by-block.py", "function": "blocks", "labels": ["fig:ctl-block-by-block"], "sha256": "2c98fd0f99f8cc1fdd787a62cafea20440ec3d3ea2fcfaa6ca418f88de5ea5cb", "kind": "particles", "alt": "Three moments. First four chains of six light beads, three with a bright living end and one with a black dead end. Then dark beads lie between the same chains. At the end the three living chains have six dark beads more behind the light ones, and the dead chain is as it was."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-block-by-block", "source": "figs/M1/m1-10-block-by-block.py", "function": "blocks", "labels": ["fig:ctl-block-by-block"], "sha256": "f55e3113784d3e4d323725bca9847b3e62c3cdbc9d01485858c5649d70f4f048", "kind": "particles", "alt": "Three moments. First four chains of six light beads, three with a bright living end and one with a black dead end. Then dark beads lie between the same chains. At the end the three living chains have six dark beads more behind the light ones, and the dead chain is as it was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

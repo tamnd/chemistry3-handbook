@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure m1-01-lab-setup-two-bowls from figs/M1/m1-01-lab-setup-two-bowls.py, function table; fig:btl-lab-setup -->
-<metadata id="m3-figure">{"name": "m1-01-lab-setup-two-bowls", "source": "figs/M1/m1-01-lab-setup-two-bowls.py", "function": "table", "labels": ["fig:btl-lab-setup"], "sha256": "1c62a299eb0cb4524ea85984a77b09d5a8061eaece93480ae70dfb063cf63647", "kind": "apparatus", "alt": "A table with a bowl of tap water, a bowl of salt water with a label that says LAB, do not drink, a tray with six pieces and their numbers, a spoon and a folded towel."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lab-setup-two-bowls", "source": "figs/M1/m1-01-lab-setup-two-bowls.py", "function": "table", "labels": ["fig:btl-lab-setup"], "sha256": "963dcfa28907e77c8af33b000950ff80832adc42ed953b4dadb41fdfc4ffdf15", "kind": "apparatus", "alt": "A table with a bowl of tap water, a bowl of salt water with a label that says LAB, do not drink, a tray with six pieces and their numbers, a spoon and a folded towel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

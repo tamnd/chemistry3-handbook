@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-08-free-and-tied from figs/M1/m1-08-free-and-tied.py, function f; fig:cei-free-and-tied -->
-<metadata id="m3-figure">{"name": "m1-08-free-and-tied", "source": "figs/M1/m1-08-free-and-tied.py", "function": "f", "labels": ["fig:cei-free-and-tied"], "sha256": "f822b34eb5d78ae3265e162d1e9aa79116bf0d5290b2fda1f5a960e29a014ed3", "kind": "particles", "alt": "Two square frames. Left: 40 separate balls, spread by chance, some with small arrows. Right: 40 balls tied in one bent chain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-free-and-tied", "source": "figs/M1/m1-08-free-and-tied.py", "function": "f", "labels": ["fig:cei-free-and-tied"], "sha256": "607fe6282cc3ae642947a824466d8c60bb593057bf83c6a34175a1dd34a4a704", "kind": "particles", "alt": "Two square frames. Left: 40 separate balls, spread by chance, some with small arrows. Right: 40 balls tied in one bent chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

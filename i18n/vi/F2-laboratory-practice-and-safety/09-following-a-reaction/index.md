@@ -1,7 +1,7 @@
 ---
 title: Theo dõi một phản ứng
 source: content/F2-laboratory-practice-and-safety/09-following-a-reaction/index.md
-source_hash: 32ffdbc3
+source_hash: 8f256360
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Sau chương này, bạn có thể:
 
 Câu trả lời là: đường; 1 phần trăm và 10 phần trăm; 0,25; và 10 phần triệu gam, tức là 10 µg.
 
-*Nhắc lại.* Một phân tử là phân cực khi nó có một phía dương và một phía âm. Nước phân cực, và các nhóm $\ce{OH}$ của nó tạo ra liên kết hydrogen. Đường và giấy cũng có nhiều nhóm $\ce{OH}$. Hexane và sáp thì không có nhóm nào, và chúng không phân cực. "Giống nhau thì hoà tan nhau" nghĩa là: hai chất trộn lẫn tốt khi phân tử của chúng giữ nhau bằng cùng một kiểu lực hút. Tập P1, @sec:liquids-and-four-solids, kể toàn bộ câu chuyện.
+*Nhắc lại.* Một phân tử là phân cực khi nó có một phía dương và một phía âm. Nước phân cực, và các nhóm $\ce{OH}$ của nó tạo ra liên kết hydrogen. Đường và giấy cũng có nhiều nhóm $\ce{OH}$. Hexane và sáp thì không có nhóm nào, và chúng không phân cực. "Giống nhau thì hoà tan nhau" nghĩa là: hai chất trộn lẫn tốt khi phân tử của chúng giữ nhau bằng cùng một kiểu lực hút. @sec:liquids-and-four-solids kể toàn bộ câu chuyện.
 
 ## Dự đoán
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure m1-02-problem-three-ends from figs/M1/m1-02-problem-three-ends.py, function star; fig:gnt-problem-three-ends -->
-<metadata id="m3-figure">{"name": "m1-02-problem-three-ends", "source": "figs/M1/m1-02-problem-three-ends.py", "function": "star", "labels": ["fig:gnt-problem-three-ends"], "sha256": "4e72cef63fedc57f5ef53c85ff90a3a6092633171dee06cb8e5ca99a5b245769", "kind": "particles", "alt": "One molecule: three chains of nine beads that start at one common bead. The outer end of each arm is red."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-problem-three-ends", "source": "figs/M1/m1-02-problem-three-ends.py", "function": "star", "labels": ["fig:gnt-problem-three-ends"], "sha256": "caf6602ac97c31ccbc0c8e01687cd5d9f615d7c7af9100c57365fc9372e73a7b", "kind": "particles", "alt": "One molecule: three chains of nine beads that start at one common bead. The outer end of each arm is red."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 165 1.98 L 305 1.98 L 305 90 L 165 90 Z M 165 1.98 "/>

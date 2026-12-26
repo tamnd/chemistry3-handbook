@@ -1,7 +1,7 @@
 ---
 title: Lửa, đất sét và kim loại
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/index.md
-source_hash: 8f2e8f9c
+source_hash: 68004b17
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -19,10 +19,10 @@ def equal_pairs(c):
     for name, a, t, g, k in DATA:
         for x, y, ink in ((a, t, FILL["A"]), (g, k, FILL["G"])):
             c.circle(at(x, y), 0.13, fill=ink, color=EDGE, width=0.8)
-        d = {"human": (0.2, -0.22), "maize": (0.22, -0.26), "wheat": (-0.2, 0.22), "yeast": (0.22, -0.1)}[name]
-        for x, y in ((a, t), (g, k)):
+        near, far = {"human": ((0.2, -0.22, "right"),) * 2, "maize": ((-0.08, 0.36, "center"), (-0.2, 0.22, "left")), "wheat": ((0.22, -0.26, "right"),) * 2, "yeast": ((-0.22, 0.1, "left"), (0.22, -0.1, "right"))}[name]
+        for x, y, (dx, dy, side) in ((a, t, near), (g, k, far)):
             p = at(x, y)
-            words(c, p[0] + d[0], p[1] + d[1], name, "right" if d[0] > 0 else "left")
+            words(c, p[0] + dx, p[1] + dy, name, side)
     for k, (ink, t) in enumerate(((FILL["A"], "A against T"), (FILL["G"], "G against C"))):
         c.circle((8.6, 6.9 - 0.55 * k), 0.13, fill=ink, color=EDGE, width=0.8)
         words(c, 8.9, 6.9 - 0.55 * k, t, "right")

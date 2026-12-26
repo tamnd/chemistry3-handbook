@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m1-10-equilibrium-of-the-cap from figs/M1/m1-10-equilibrium-of-the-cap.py, function valley; fig:ctl-cap-energy -->
-<metadata id="m3-figure">{"name": "m1-10-equilibrium-of-the-cap", "source": "figs/M1/m1-10-equilibrium-of-the-cap.py", "function": "valley", "labels": ["fig:ctl-cap-energy"], "sha256": "06f7f21ef86e184acdc81d04bafc9ac172a01ddaf8f93d54ed5065dd0eae253c", "kind": "energy-profile", "alt": "An energy curve with a deep valley at the left, where the chain has its cap, a long way up, a tiny hill and a high shallow valley at the right, where the chain is open and the cap is free."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-equilibrium-of-the-cap", "source": "figs/M1/m1-10-equilibrium-of-the-cap.py", "function": "valley", "labels": ["fig:ctl-cap-energy"], "sha256": "56b0bb21f4543dc20adedd1e0e7fe52783543f72bf26f86d5028c13f4d9760c0", "kind": "energy-profile", "alt": "An energy curve with a deep valley at the left, where the chain has its cap, a long way up, a tiny hill and a high shallow valley at the right, where the chain is open and the cap is free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

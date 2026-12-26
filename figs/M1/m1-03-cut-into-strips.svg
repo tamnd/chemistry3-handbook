@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.74pt" height="208.87pt" viewBox="0 0 358.74 208.87">
 <!-- figure m1-03-cut-into-strips from figs/M1/m1-03-cut-into-strips.py, function cut; fig:avg-cut -->
-<metadata id="m3-figure">{"name": "m1-03-cut-into-strips", "source": "figs/M1/m1-03-cut-into-strips.py", "function": "cut", "labels": ["fig:avg-cut"], "sha256": "bf779e29199ec57c89f93c11af4b55a57c020fe3f39f8caa6701ca0a9921e46a", "kind": "graph", "alt": "Left: the hill of the mass cut into eight equal strips. Right: two upright scales, one for the number average with 16,200 computed and 18,310 on the certificate, one for the mass average with 51,600 computed and 53,070 on the certificate."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-cut-into-strips", "source": "figs/M1/m1-03-cut-into-strips.py", "function": "cut", "labels": ["fig:avg-cut"], "sha256": "bae0bd926ae1b5106d8d7b2152f01c0de8c7c52877c953c6c608576ac068c0be", "kind": "graph", "alt": "Left: the hill of the mass cut into eight equal strips. Right: two upright scales, one for the number average with 16,200 computed and 18,310 on the certificate, one for the mass average with 51,600 computed and 53,070 on the certificate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure m1-10-error-living-is-alive from figs/M1/m1-10-error-living-is-alive.py, function alive; fig:ctl-error-alive -->
-<metadata id="m3-figure">{"name": "m1-10-error-living-is-alive", "source": "figs/M1/m1-10-error-living-is-alive.py", "function": "alive", "labels": ["fig:ctl-error-alive"], "sha256": "79311136f9abf9bfd4a64efd71340cbd223194c6ee4d5bb9e417726bb4b0db85", "kind": "story", "alt": "Left, struck out: a chain of beads with eyes and small legs, like a caterpillar. Right: a chain that ends in a pair of electrons, and a new unit that comes to this end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-error-living-is-alive", "source": "figs/M1/m1-10-error-living-is-alive.py", "function": "alive", "labels": ["fig:ctl-error-alive"], "sha256": "0734e3246c6ee1fca47c73b68bd072e79974afc018c99438b2a15ab1c58dbb6b", "kind": "story", "alt": "Left, struck out: a chain of beads with eyes and small legs, like a caterpillar. Right: a chain that ends in a pair of electrons, and a new unit that comes to this end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

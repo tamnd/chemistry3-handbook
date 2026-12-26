@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m1-08-heat-of-growth-is-a-hazard from figs/M1/m1-08-heat-of-growth-is-a-hazard.py, function f; fig:cei-hazard -->
-<metadata id="m3-figure">{"name": "m1-08-heat-of-growth-is-a-hazard", "source": "figs/M1/m1-08-heat-of-growth-is-a-hazard.py", "function": "f", "labels": ["fig:cei-hazard"], "sha256": "0660f57cd03b08452f36a9d76f506bd1b9a752a40573dffbe630858fce4a3c93", "kind": "graph", "alt": "A small cube and a cube of twice the width. Beside them two rows of bars. Heat in the mass: one square against eight. Wall: one square against four."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-heat-of-growth-is-a-hazard", "source": "figs/M1/m1-08-heat-of-growth-is-a-hazard.py", "function": "f", "labels": ["fig:cei-hazard"], "sha256": "7ec34af55cf3c9615116eeb88a16cbba40ba5d4e9c247becc340b21ff3495f11", "kind": "graph", "alt": "A small cube and a cube of twice the width. Beside them two rows of bars. Heat in the mass: one square against eight. Wall: one square against four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

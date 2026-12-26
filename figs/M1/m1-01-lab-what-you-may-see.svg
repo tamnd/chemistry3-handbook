@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m1-01-lab-what-you-may-see from figs/M1/m1-01-lab-what-you-may-see.py, function table; fig:btl-lab-table -->
-<metadata id="m3-figure">{"name": "m1-01-lab-what-you-may-see", "source": "figs/M1/m1-01-lab-what-you-may-see.py", "function": "table", "labels": ["fig:btl-lab-table"], "sha256": "9a08949f26e00a33a2600b3396492639365c862d94d75110e7f5d1fc71d2cc08", "kind": "map", "alt": "A table with the columns thing, number, in tap water and in salt water, and five empty rows. Under it three boxes: up in both, 2, 4 and 5; up only in salt water, 6; down in both, 1 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-lab-what-you-may-see", "source": "figs/M1/m1-01-lab-what-you-may-see.py", "function": "table", "labels": ["fig:btl-lab-table"], "sha256": "efa57f35086e191d2417710119f94c8a81e5c419b24c1e44587f515b9c88ab22", "kind": "map", "alt": "A table with the columns thing, number, in tap water and in salt water, and five empty rows. Under it three boxes: up in both, 2, 4 and 5; up only in salt water, 6; down in both, 1 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

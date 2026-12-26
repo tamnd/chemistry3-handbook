@@ -76,7 +76,7 @@ For twenty years, as Davy writes, almost everybody believed it [@davychlorine190
 The name *oxygen* expresses an opinion. It is wrong, and it stayed. *Chlorine* expresses a thing.
 
 ::: remark rem:tpo-today-acids (What we know today)
-Muriatic acid gas is hydrogen chloride, $\ce{HCl}$. It has no oxygen in it. What acids of this kind share is hydrogen that they can hand on, as volume S13 tells. Chlorine is element 17, and Scheele was the first of whom we know that he had it in a vessel. So one pharmacist made two of our elements before anybody knew what they were.
+Muriatic acid gas is hydrogen chloride, $\ce{HCl}$. It has no oxygen in it. What acids of this kind share is hydrogen that they can hand on, as volume S18 tells. Chlorine is element 17, and Scheele was the first of whom we know that he had it in a vessel. So one pharmacist made two of our elements before anybody knew what they were.
 :::
 
 ::: check chk:tpo-which-stay

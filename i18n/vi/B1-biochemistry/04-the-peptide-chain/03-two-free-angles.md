@@ -95,7 +95,7 @@ Proline thì ngược lại. Mạch bên của nó buộc ngược về chính N
 
 ::: check chk:two-free-angles
 1. Liên kết nào thuộc về φ, liên kết nào thuộc về ψ? Hãy nói bằng tên các nguyên tử.
-2. @fig:pep-check-place có bốn điểm không ghi tên. Bạn chờ đợi điểm nào là glycine, điểm nào là proline?
+2. @fig:pep-check-place có bốn điểm không ghi tên. Theo bạn, điểm nào là glycine, điểm nào là proline?
 3. Vì sao gốc đầu tiên của một chuỗi không có φ?
 4. Một gốc có $\varphi = -178°$ và một gốc khác có $+179°$, với cùng một ψ. Chúng cách nhau bao nhiêu?
 :::
