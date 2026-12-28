@@ -20,7 +20,7 @@ Rộng bao nhiêu là quá rộng? Với hai quả đồi bằng nhau có hình 
 
 ## Hai bước cùng một lúc {#sec:see-two-steps}
 
-Quy tắc của ta nói về *một* bước. Một phân tử cũng có thể đi hai bước cùng một lúc, hai bước của cùng một dao động (một [[overtone>|dải hoạ âm]]) hoặc mỗi dao động trong hai dao động một bước. Những dải như thế thường yếu. Nhưng chúng có hàng riêng, và đó không phải là hàng của từng bước đơn. Bạn tìm hàng ấy bằng phép nhân. Trong carbon dioxide, mỗi bước của dao động uốn mang chữ u. Hai bước thì cho u nhân u, tức là g. Vậy bước đôi của dao động uốn không lấy được ánh sáng hồng ngoại, dù bước đơn lấy được. Nó có thể hiện ra trong ánh sáng Raman.
+Quy tắc của ta nói về *một* bước. Một phân tử cũng có thể đi hai bước cùng một lúc, hai bước của cùng một dao động (một [dải hoạ âm]{.idx}) hoặc mỗi dao động trong hai dao động một bước. Những dải như thế thường yếu. Nhưng chúng có hàng riêng, và đó không phải là hàng của từng bước đơn. Bạn tìm hàng ấy bằng phép nhân. Trong carbon dioxide, mỗi bước của dao động uốn mang chữ u. Hai bước thì cho u nhân u, tức là g. Vậy bước đôi của dao động uốn không lấy được ánh sáng hồng ngoại, dù bước đơn lấy được. Nó có thể hiện ra trong ánh sáng Raman.
 
 Hãy đổi điều này thành một lời nhắc: một dải yếu ở nơi đáng lẽ không có dao động cơ bản nào có thể là một bước đôi. Hãy cộng chỗ của các dải mạnh theo từng cặp và xem có tổng nào khớp không.
 
