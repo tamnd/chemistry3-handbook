@@ -1,0 +1,6 @@
+"Two heat-flow curves from 0 to 200 degrees Celsius. Above, the first piece: a step at 60, a peak downwards at 105 and a peak upwards at 165. Below, the piece that was kept warm: a smaller step, no peak downwards, and the same peak upwards.": "Hai đường cong dòng nhiệt từ 0 đến 200 độ C. Phía trên là mẩu thứ nhất: một bậc ở 60, một đỉnh quay xuống ở 105 và một đỉnh quay lên ở 165. Phía dưới là mẩu đã được giữ ấm: một bậc nhỏ hơn, không có đỉnh quay xuống, và cũng đỉnh quay lên ấy."
+"temperature, °C": "nhiệt độ, °C"
+"heat flow": "dòng nhiệt"
+"the first piece": "mẩu thứ nhất"
+"the piece kept at 105 °C": "mẩu đã giữ ở 105 °C"
+"only in the first piece": "chỉ có ở mẩu thứ nhất"

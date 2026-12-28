@@ -47,7 +47,7 @@ Vì vậy công việc được chia ra. Ở bàn, bạn tìm hiểu một thứ
 ## Quy tắc cho mọi bài thực hành ở nhà {#sec:e2-rules}
 
 1. **Hai người, và một trong hai là người lớn.** Không ai làm bài thực hành khi trong nhà không có người nào khác. Người lớn cắt bắp cải và rót nước ấm, và nước không bao giờ nóng hơn 50 °C.
-2. **Hỏi trước khi làm.** Ai trả lời có thì không tham gia, và trang của bài thực hành nói còn phải làm gì nữa.
+2. **Hỏi trước khi làm.** Ai trả lời có thì không tham gia, và trang của bài thực hành nói những việc khác cần làm.
 
    | Chương | Câu hỏi |
    | ------: | :---------------------------------------------------------------- |
@@ -71,7 +71,7 @@ Vì vậy công việc được chia ra. Ở bàn, bạn tìm hiểu một thứ
 
 - **Gọi số cấp cứu ngay lập tức** nếu có người khó thở, không đánh thức được hoặc bị co giật, hoặc nếu môi hay mặt sưng lên [@nhsanaphylaxis2026]. Cũng làm như vậy nếu có thể có người đã nuốt phải pin cúc áo. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
 - **Có người nuốt phải thứ khác của bài thực hành:** gọi trung tâm chống độc ngay, và không gây nôn cho người ấy.
-- **Vào mắt:** không dụi. Rửa ngay với thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc trong khi bạn vẫn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
+- **Bắn vào mắt:** không dụi. Rửa ngay với thật nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc trong khi bạn vẫn đang rửa. Không ngừng rửa cho đến khi họ bảo ngừng. Nếu không ai gọi được thì trước hết rửa ít nhất 15 đến 20 phút [@poisoncontrol2026].
 - **Nếu không chắc, cứ gọi.** Những người ở đầu dây bên kia thà nhận mười cuộc gọi thừa còn hơn để lỡ một cuộc cần thiết.
 
 ## Sau bài thực hành {#sec:e2-after}

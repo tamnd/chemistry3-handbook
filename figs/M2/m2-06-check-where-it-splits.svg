@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m2-06-check-where-it-splits from figs/M2/m2-06-why-salt-splits-flat.py, function fluorite; fig:hld-check-splits -->
-<metadata id="m3-figure">{"name": "m2-06-check-where-it-splits", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "fluorite", "labels": ["fig:hld-check-splits"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "drawing", "alt": "Fluorite from the side in layers. Each layer of calcium has a layer of fluorine on both sides. Three possible cuts are marked: A between fluorine and calcium, B between two layers of fluorine, C between calcium and fluorine."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-check-where-it-splits", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "fluorite", "labels": ["fig:hld-check-splits"], "sha256": "b3e0651709bebbaf7d59a7b901ae2b1dcf2c9750b4778f154db3966048aaac11", "kind": "drawing", "alt": "Fluorite from the side in layers. Each layer of calcium has a layer of fluorine on both sides. Three possible cuts are marked: A between fluorine and calcium, B between two layers of fluorine, C between calcium and fluorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -403,7 +403,7 @@
     vi: tối ưu hoá cấu trúc
   forms:
     en: [geometry optimizations]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/01-one-lamp-in-the-fog
   prerequisites: [potential-energy-surface, derivative]
 - id: hessian
   term:
@@ -411,13 +411,13 @@
     vi: ma trận Hesse
   forms:
     en: [Hessians]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/03-a-walk-that-learns
   prerequisites: [geometry-optimization, eigenvalue]
 - id: quasi-newton-method
   term:
     en: quasi-Newton method
     vi: phương pháp tựa Newton
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/03-a-walk-that-learns
   prerequisites: [geometry-optimization, hessian]
 - id: convergence-criterion
   term:
@@ -425,7 +425,7 @@
     vi: tiêu chuẩn hội tụ
   forms:
     en: [convergence criteria]
-  home: Q2/04-finding-the-minimum
+  home: Q2/04-finding-the-minimum/05-is-it-a-minimum
   prerequisites: [geometry-optimization]
 - id: saddle-point
   term:

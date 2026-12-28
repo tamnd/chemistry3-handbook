@@ -1,0 +1,13 @@
+key: goodman2010rhodium
+type: article
+authors: [Jenni Goodman, Vladimir V. Grushin, Roman B. Larichev, Stuart A. Macgregor, William J. Marshall, D. Christopher Roe]
+title: "Fluxionality of [(Ph3P)3M(X)] (M = Rh, Ir). The Red and Orange Forms of [(Ph3P)3Ir(Cl)]. Which Phosphine Dissociates Faster from Wilkinson's Catalyst?"
+journal: "Journal of the American Chemical Society"
+volume: 132
+pages: 12013-12026
+year: 2010
+doi: 10.1021/ja1039693
+open: false
+note: "Only the abstract was read."
+uses:
+  I3/10: "The phosphine that leaves is one of the two beside the chlorine, and the enthalpy and the entropy of activation for it."

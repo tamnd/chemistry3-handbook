@@ -1,0 +1,5 @@
+- Added: T3, the front matter and the back matter: a preface, how to use the book, an introduction with three lines round one molecule, the rules beside the kit, and the test at the start; then the answers, the tables, the account card, the symbols, the words, and the pictures and data. Five figures.
+- Changed: The page budget of T3 is counted in the draft of the whole volume: 556 pages, of which 470 are the twelve chapters, 40 the front matter, the back matter and the index, and 46 the solutions.
+- Fixed: T3, the kit page: it now lists the things of all five labs that use more than paper, with the dice, the packs and the bag, and it has a rule and a line of first aid for the dice.
+- Fixed: T3, the list of quantities: the letters of Chapters 9 and 10 now have the meaning that these chapters give them, and the letters of nine other chapters are in it.
+- Fixed: T3, Chapter 9: what the study of 1977 on rats found is now told for both pieces of the molecule.

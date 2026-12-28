@@ -36,7 +36,7 @@ Two dangers come with such a mixture before it is hard. *The skin:* parts of a r
 
 ## Rubber with a few knots {#sec:gel-rubber}
 
-The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. In 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States in 1844. Accounts differ on how much Hancock had learned from samples of Goodyear.
+The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. The story goes that in 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States in 1844. Accounts differ on how much Hancock had learned from samples of Goodyear.
 
 What had the sulfur done? It had tied the chains to each other. A bridge of one or of several sulfur atoms goes from a carbon atom of one chain to a carbon atom of the next one [@wikipediavulcanization2026]. This is [vulcanization]{.idx}.
 

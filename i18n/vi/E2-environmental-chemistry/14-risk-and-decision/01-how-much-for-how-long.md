@@ -11,7 +11,7 @@ reviewed_by: ""
 Một con sư tử trong chuồng giết được người. Một con chó nhỏ ngoài phố thì chẳng làm được gì nhiều. Trên đường đến trường, bạn muốn gặp con nào hơn? Phần lớn mọi người chọn con sư tử, nếu cái chuồng tốt.
 
 ::: figure fig:jdg-hazard {fig=e2-14-hazard-and-risk width=1}
-Điều nó *có thể* gây ra thì đi lên. Bạn *gặp* nó bao nhiêu lần thì đi sang phải. Con sư tử trong chuồng đứng cao và ở tít bên trái. Con chó nhỏ trên đường đứng thấp và ở tít bên phải. Rủi ro tăng dần về phía góc trên bên phải. Hình vẽ không có con số.
+Điều nó *có thể* gây ra thì đi lên. Bạn *gặp* nó thường đến mức nào thì đi sang phải. Con sư tử trong chuồng đứng cao và ở tít bên trái. Con chó nhỏ trên đường đứng thấp và ở tít bên phải. Rủi ro tăng dần về phía góc trên bên phải. Hình vẽ không có con số.
 :::
 
 Trong chữ "nguy hiểm" có hai câu hỏi ẩn mình. Thứ này gây ra được điều gì? Đó là mối nguy hiểm, và nó thuộc về chính thứ ấy. Khả năng nó gây ra điều ấy cho *tôi*, ở đây, trong năm nay, là bao nhiêu? Cái đó tuỳ vào cái chuồng.
@@ -63,7 +63,7 @@ Hãy lấy lại 11 µg/L. Năm 2001, EPA, cơ quan môi trường của Hoa K�
 Cùng bốn điểm, tự nghĩ ra, và ba cách để đi tiếp về bên trái. Thẳng về số 0: nửa liều, nửa tác hại. Có một đoạn bằng trước: dưới một liều nào đó, cơ thể sửa chữa được mọi thứ. Cong theo chiều kia: những bước đầu gây hại nhiều nhất. Các điểm không chọn được. Một chấm là một điểm đo, một đường là một mô hình.
 :::
 
-- *Thẳng về số 0.* Nếu một phân tử có thể khởi đầu tác hại trong một tế bào, thì một nửa số phân tử khởi đầu ở một nửa số người. Người ta thường lấy đường này cho những chất làm thay đổi gene.
+- *Thẳng về số 0.* Nếu một phân tử có thể khởi đầu tác hại trong một tế bào, thì một nửa số phân tử chỉ gây ra một nửa số ca. Người ta thường lấy đường này cho những chất làm thay đổi gene.
 - *Có một đoạn bằng trước.* Cơ thể có khả năng sửa chữa và có dự trữ. Nếu tác hại chỉ bắt đầu khi việc sửa chữa không theo kịp, thì có một liều mà dưới đó không có gì xảy ra.
 - *Dốc trước.* Ở liều thấp, mỗi bước có thể gây ra *nhiều hơn* chính bước ấy ở phía trên. Nghe thì có vẻ sai, và ở mục sau bạn sẽ thấy người ta đo được điều đó.
 

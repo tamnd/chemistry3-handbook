@@ -1,7 +1,7 @@
 ---
 title: Một cái bát ở nhà
 source: content/M1-polymer-chemistry/01-the-bottle-the-bag-and-the-jacket/06-one-bowl-at-home.md
-source_hash: a9af712a
+source_hash: 31751dfa
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,7 @@ Bài thực hành kéo dài nửa giờ. Người lớn cắt các mẩu, và ng
 - **Cắt:** chỉ người lớn cắt, bằng kéo và không bao giờ bằng dao hay lưỡi lam. Mỗi mẩu to cỡ một đồng xu, và các góc được cắt tròn. Cốc cứng bằng polystyrene dễ vỡ và bắn mảnh. Vì vậy người lớn đeo kính bảo hộ trong suốt lúc cắt, và không ai khác đứng gần. Mẩu nào có cạnh sắc thì bỏ vào thùng rác.
 - **Ai ở trong phòng:** không có trẻ dưới sáu tuổi và không có thú nuôi. Một mẩu nhỏ có thể làm người ta hóc. Đếm các mẩu trước và sau khi làm, và nhìn kĩ sàn nhà. Không mẩu nào được cho vào miệng.
 - **Nước muối:** một cái bát để hở, có nhiều nhất 100 g muối ăn. Trên bát ghi "THÍ NGHIỆM, không được uống". Vài thìa muối có thể làm một đứa trẻ ngộ độc. Không ai uống nước này, và không ai dùng nó để gây nôn [@poisoncontrolsalt2026]. Người lớn luôn ở bên bát nước, và cuối bài thực hành nước được đổ xuống bồn rửa.
+- **Nước muối vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - **Cân:** cân nhà bếp có thể có pin cúc áo. Một viên pin mắc trong họng trẻ nhỏ có thể gây tổn thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Nắp pin luôn đóng kín. Sau bài thực hành, cân được cất ở nơi trẻ nhỏ không với tới.
 - **Chỉ có nước và muối.** Không dùng chất lỏng nào khác cho phép thử này. Ở đây nhựa được phân loại bằng cách thả nổi, và không bằng cách nào khác.
 - **Bỏ đi:** các mẩu nhựa cho vào thùng rác nhựa, hoặc vào rác sinh hoạt nếu nơi bạn ở không có thùng riêng. Không mẩu nào được trôi xuống cống. Cả hai thứ nước đổ xuống bồn rửa. Rửa bát, thìa và hai tay.

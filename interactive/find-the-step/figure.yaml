@@ -15,18 +15,18 @@ inputs:
     start: 90
 readout:
   - key: gap
-    label: {en: "From here to the nearest true step, percent", vi: "Từ đây đến bước đúng gần nhất, phần trăm"}
+    label: {en: "From here to the nearest true step, percent", vi: "Từ đây đến bước thật gần nhất, phần trăm"}
     digits: 1
 say:
   start:
     en: "The blue copy lies on the grey comb. Slide it until it fits again."
-    vi: "Bản sao màu xanh nằm trên tổ ong màu xám. Hãy trượt nó cho đến khi khớp lại."
+    vi: "Bản sao màu xanh dương nằm trên tổ ong màu xám. Hãy trượt nó cho đến khi khớp lại."
   fits:
     en: "All walls lie on walls. This slide is a step of the lattice."
-    vi: "Mọi vách nằm trên vách. Lần trượt này là một bước của mạng."
+    vi: "Vách nào cũng nằm trên vách. Lần trượt này là một bước của mạng."
   half:
     en: "Many corners lie on corners, but in the middle of each grey cell three blue walls meet. This is no step."
-    vi: "Nhiều góc nằm trên góc, nhưng ở giữa mỗi ô xám có ba vách xanh gặp nhau. Đây không phải là một bước."
+    vi: "Nhiều góc nằm trên góc, nhưng ở giữa mỗi ô xám có ba vách xanh dương gặp nhau. Đây không phải là một bước."
   wrong:
     en: "The copy does not fit. Slide on."
     vi: "Bản sao không khớp. Hãy trượt tiếp."

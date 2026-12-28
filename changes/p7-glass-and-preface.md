@@ -1,1 +1,0 @@
-- Fixed: the law of the glass electrode in Volume P7 names its voltage clearly, and the preface says which pages the reading of the whole volume left out.

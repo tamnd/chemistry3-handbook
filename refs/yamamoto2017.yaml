@@ -1,0 +1,12 @@
+key: yamamoto2017
+type: article
+authors: ["Takayuki Yamamoto", "Mitsuhiko Maesato", "Naohisa Hirao", "Saori I. Kawaguchi", "Shogo Kawaguchi", "Yasuo Ohishi", "Yoshiki Kubota", "Hirokazu Kobayashi", "Hiroshi Kitagawa"]
+title: "The Room-Temperature Superionic Conductivity of Silver Iodide Nanoparticles under Pressure"
+journal: "Journal of the American Chemical Society"
+volume: "139 (4)"
+year: 2017
+pages: "1392-1395"
+doi: "10.1021/jacs.6b11379"
+note: "The abstract was read."
+uses:
+  M2/11: "The change of silver iodide at 147 degrees Celsius, and grains of 11 nm that keep the hot form in the cold."

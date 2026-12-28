@@ -9,3 +9,4 @@ open: true
 note: "From B. A. Wechsler, D. H. Lindsley and C. T. Prewitt, American Mineralogist 69, 1984, pages 754 to 770. A cube of 839.58 pm with eight formula units."
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/13: "The edge of magnetite, its density, the two kinds of distances and the moment in one cell."

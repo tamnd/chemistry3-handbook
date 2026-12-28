@@ -46,7 +46,7 @@ $$ U = U_1 - b\,\lg\frac{j}{1\ \text{A/cm}^2} - Rj - b\,\lg\frac{1}{1 - j/j_\mat
 
 ::: example ex:pwr-fit (Four numbers for fifteen dots)
 *Two losses first.* A fit of @eq:btv-fuel-cell-curve to all fifteen loads gives
-$$ U = 0.763 - 0.0756\,\lg j - 0.0674\,j, $$
+$$ U = \qty{0.763}{} - \qty{0.0756}{}\,\lg j - \qty{0.0674}{}\,j, $$
 with $U$ in volts and $j$ in A/cm². It misses the dots by up to 4.6 mV.
 
 *Three losses.* @eq:pwr-whole-curve gives $U_1 = \qty{0.751}{V}$, $b = \qty{84}{mV}$, $R = 0.034$ ohm cm² and $j_\mathrm{lim} = 2.41$ A/cm². The largest miss is now 3.2 mV.

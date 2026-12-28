@@ -61,7 +61,7 @@ This current density has the name [corrosion current]{.idx}, and that is what th
 The invented iron of @fig:pou-two-lines-cross gives 1 µA/cm² at −0.610 V, and ten times as much for each 0.118 V. How fast does it go under 1 mm of still water with air above it?
 
 *The ceiling.* In Volume P2 we found that $\qty{5.6e-7}{mol/(m^2 s)}$ of oxygen comes through such a layer (@est:cor-how-fast). Each molecule takes four electrons:
-$$ j_\mathrm{lim} = 4 \times 96{,}485 \times 5.60\times10^{-7} = \qty{0.216}{A/m^2}, \quad\text{or}\quad 21.6\ \text{µA/cm}^2. $$
+$$ j_\mathrm{lim} = 4 \times \qty{96485}{} \times \qty{5.60}{}\times10^{-7} = \qty{0.216}{A/m^2}, \quad\text{or}\quad \qty{21.6}{}\ \text{µA/cm}^2. $$
 
 *The potential.* $E = -0.610 + 0.118 \lg 21.6 = -0.610 + 0.157 = \qty{-0.453}{V}$.
 
@@ -96,7 +96,7 @@ The people at the Mississippi did it in another way. They pushed with larger and
 You push a nail 10 mV away from its potential, and 0.80 µA flows for each square centimetre. Water brings the oxygen, so only the iron answers. How large is the hidden current?
 
 *Half the factor.* $\frac{F}{2RT} = 38.92/2 = 19.5$ for each volt.
-$$ j_\mathrm{corr} \approx \frac{0.80}{19.5 \times 0.010} = 4.1\ \text{µA/cm}^2. $$
+$$ j_\mathrm{corr} \approx \frac{\qty{0.80}{}}{\qty{19.5}{} \times \qty{0.010}{}} = \qty{4.1}{}\ \text{µA/cm}^2. $$
 
 *If both lines answered,* it would be half of this, 2.1 µA/cm². So you must know who sets the pace before you trust the number, and a factor of two is a fair guess for the error of this method.
 :::

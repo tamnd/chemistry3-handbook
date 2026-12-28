@@ -2,7 +2,7 @@
 # Still air of 20 °C. The slider `tens` is the power of ten of the first width in metres. The still picture is figs/T2/t2-04-life-of-a-drop.py.
 inputs:
   - key: tens
-    label: {en: "First width, as a power of ten of a metre", vi: "Bề rộng lúc đầu, theo lũy thừa mười của mét"}
+    label: {en: "First width, as a power of ten of a metre", vi: "Bề rộng lúc đầu, theo luỹ thừa mười của mét"}
     min: -5
     max: -2.5
     step: 0.05

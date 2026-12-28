@@ -50,9 +50,9 @@ chbFigure("mbr-front-in-a-bed", (function () {
       out.push('<line class="ref" x1="' + t.f2(x) + '" y1="' + low(1) + '" x2="' + t.f2(x) + '" y2="' + low(0) + '"/>');
       out.push('<circle class="dot-a" r="4.5" cx="' + (X + WIDE) + '" cy="' + t.f2(up(m.exit / 100)) + '"/>');
       out.push('<circle class="dot-a" r="4.5" cx="' + t.f2(x) + '" cy="' + t.f2(low(m.exit / 100)) + '"/>');
-      out.push('<text class="lab" x="' + X + '" y="20" text-anchor="start">' + (vi ? "khí trong tầng hạt, so với đầu vào" : "gas in the bed, as a share of the entry") + "</text>");
+      out.push('<text class="lab" x="' + X + '" y="20" text-anchor="start">' + (vi ? "khí trong tầng hạt, so với lối vào" : "gas in the bed, as a share of the entry") + "</text>");
       out.push('<text class="lab" x="' + (X + WIDE / 2) + '" y="134" text-anchor="middle">' + (vi ? "vị trí, m" : "place, m") + "</text>");
-      out.push('<text class="lab" x="' + X + '" y="152" text-anchor="start">' + (vi ? "khí ở đầu ra" : "gas at the exit") + "</text>");
+      out.push('<text class="lab" x="' + X + '" y="152" text-anchor="start">' + (vi ? "khí ở lối ra" : "gas at the exit") + "</text>");
       out.push('<text class="lab" x="' + (X + WIDE / 2) + '" y="264" text-anchor="middle">' + (vi ? "thời gian, ngày" : "time, days") + "</text>");
       return out.join("");
     },

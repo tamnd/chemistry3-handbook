@@ -1,0 +1,16 @@
+key: mtogo2021
+type: article
+authors: [Jonathan Wavomba Mtogo, Andras J. Toth, Agnes Szanyi, Péter Mizsey]
+title: "Comparison of Controllability Features of Extractive and Pressure Swing Distillations on the Example of Tetrahydrofuran Dewatering"
+journal: ACS Omega
+volume: 6
+issue: 51
+year: 2021
+pages: "35355-35362"
+doi: 10.1021/acsomega.1c04606
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8717370/
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of Europe PMC, with the licence CC BY 4.0: Table 3, the azeotrope of tetrahydrofuran and water from 1 to 11 bar. The mole fraction of tetrahydrofuran is 0.8287 at 1 bar and 0.6312 at 10 bar. The numbers come from a computer program for plants and are not measured."
+uses:
+  T2/09: "How far the azeotrope of tetrahydrofuran and water moves with the pressure."

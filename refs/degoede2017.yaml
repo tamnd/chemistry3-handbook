@@ -1,0 +1,11 @@
+key: degoede2017
+type: article
+authors: [T. C. de Goede, K. G. de Bruin, Daniel Bonn]
+title: "Splashing of impacting drops"
+journal: "arXiv:1701.02504"
+year: 2017
+url: https://arxiv.org/abs/1701.02504
+open: true
+note: "Read for Table I only. It gives density, surface tension and viscosity of water with ethanol by mass, taken from the CRC Handbook of Chemistry and Physics (2014) and from Vázquez and others (1995): 71.99, 56.41, 48.14, 42.72 and 37.97 mN/m at 0, 5, 10, 15 and 20 percent. The table prints no temperature; its value for pure water, 71.99, is the one at 25 degrees."
+uses:
+  P8/04: "The surface tension of water with a tenth of alcohol by mass."

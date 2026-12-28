@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.93pt" height="177.73pt" viewBox="0 0 352.93 177.73">
 <!-- figure m2-06-metal-bends-salt-breaks from figs/M2/m2-06-why-salt-splits-flat.py, function metal; fig:hld-metal -->
-<metadata id="m3-figure">{"name": "m2-06-metal-bends-salt-breaks", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "metal", "labels": ["fig:hld-metal"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "drawing", "alt": "Two pieces before and after a slide by one step. In the metal the ions stand in a sea of charge and each one finds the same neighbours again. In the salt equal signs meet along the slide and the halves go apart."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-metal-bends-salt-breaks", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "metal", "labels": ["fig:hld-metal"], "sha256": "b3e0651709bebbaf7d59a7b901ae2b1dcf2c9750b4778f154db3966048aaac11", "kind": "drawing", "alt": "Two pieces before and after a slide by one step. In the metal the ions stand in a sea of charge and each one finds the same neighbours again. In the salt equal signs meet along the slide and the halves go apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

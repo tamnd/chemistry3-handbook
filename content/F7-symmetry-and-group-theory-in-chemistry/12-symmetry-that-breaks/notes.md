@@ -11,7 +11,7 @@ The chapter has two halves, and the first one can stand by itself. It uses only 
 
 In the second half the difficulty is the word *slope*. Draw the two crossing lines first (@fig:brk-slope), then add the spring. The gain comes from the corner. A flat place gives nothing at the first step.
 
-A second difficulty is the claim that the theorem predicts a long octahedron. It does not. Keep the table of three columns in @sec:brk-not-say on the board while you look at the crystals.
+A second difficulty is the claim that the theorem predicts a long octahedron. It does not. Keep the table of questions in @sec:brk-not-say on the board while you look at the crystals.
 
 If time is short, leave out Section 5. The lab @lab:brk-soft-octahedron fits after Section 1, and its safety box holds for the classroom too. No person has tested it yet.
 :::

@@ -33,16 +33,16 @@ readout:
 say:
   middle:
     en: "In the middle the surface is flat, for each bend. Now push the ball a little."
-    vi: "Ở điểm giữa mặt phẳng ngang, với mọi độ cong. Bây giờ hãy đẩy quả cầu một chút."
+    vi: "Ở điểm giữa, mặt này phẳng với mọi độ cong. Bây giờ hãy đẩy quả cầu một chút."
   level:
     en: "The surface is flat everywhere, and the ball stays where it is."
-    vi: "Mặt phẳng ngang ở mọi chỗ, và quả cầu ở yên."
+    vi: "Mặt này phẳng ở mọi chỗ, và quả cầu đứng yên."
   back:
     en: "The slope leads back to the middle. The middle is a valley."
     vi: "Độ dốc dẫn trở lại điểm giữa. Điểm giữa là một thung lũng."
   down:
     en: "The slope leads farther away, and it grows with each step. The middle is a top."
-    vi: "Độ dốc dẫn ra xa hơn, và nó tăng theo mỗi bước. Điểm giữa là một đỉnh."
+    vi: "Độ dốc dẫn ra xa hơn, và mỗi bước lại dốc thêm. Điểm giữa là một đỉnh đồi."
 checks:
   - in: {bend: -1, push: 0, turn: 0, tilt: 0}
     out: {slope: 0, say: middle}

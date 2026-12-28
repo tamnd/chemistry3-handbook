@@ -15,7 +15,7 @@ Cả chương trong bốn hình: chuyến đi, đồng hồ, độ dốc và l�
 - *Phân tử không có đích.* Mỗi bước là một lần tung đồng xu (@def:stw-random-walk).
 - *Đám đông rộng ra theo căn của số bước.* Sau $N$ bước, khoảng cách điển hình là $\sqrt N$ bước (@thm:stw-square-root).
 - *Đồng hồ khuếch tán là $t_L = L^2/2D$.* Quãng đường gấp mười cần thời gian gấp một trăm (@eq:stw-clock).
-- *Đồng hồ ấy cho một số trung bình.* Nó có thể sai hai ba lần, và ta dùng nó đúng với mức ấy (@sec:stw-clock).
+- *Đồng hồ ấy cho một số trung bình.* Số ấy có thể lớn hay nhỏ hơn thời gian thật hai ba lần, và ta chỉ dùng nó ở mức chính xác ấy (@sec:stw-clock).
 - *Chỗ nào nhiều thì nhiều phân tử rời đi.* Dòng còn lại sau khi trừ đến từ số lượng, không đến từ một sức đẩy (@sec:stw-who-crosses).
 - *Định luật Fick:* mật độ dòng bằng $-D$ nhân với độ dốc. Đường cong cao bao nhiêu không quan trọng (@law:stw-fick).
 - *Lát mỏng giữ lại phần vào mà không ra.* Đường thẳng thì giữ nguyên, đồi thì thấp dần, thung lũng thì đầy dần (@sec:stw-slice).

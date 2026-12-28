@@ -9,3 +9,4 @@ open: true
 note: "Numbers of the Food and Agriculture Organization. Nitrogen on the fields of the world: 11.5 million tonnes in 1961 and 112.0 in 2023."
 uses:
   T4/05: "Nitrogen of fertilizer in the world, year by year."
+  T4/99: "Nitrogen in fertilizer, in the list of the data."

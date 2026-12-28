@@ -1,7 +1,7 @@
 ---
 title: Bộ dụng cụ và trang an toàn
 source: content/O2-organic-chemistry-ii/00-front/03-o2-kit.md
-source_hash: b186b9d9
+source_hash: 133b5aab
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,6 +28,8 @@ Sáu quy tắc cho bàn bếp. Các số là số của danh sách bên dưới,
 6. **Số điện thoại trên tường.** Trước bài thực hành đầu tiên, hãy tìm số của trung tâm chống độc ở nước bạn và ghi vào đây: ______. Ghi số cấp cứu bên cạnh: ______. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 
 Hãy gọi số cấp cứu ngay lập tức nếu có người khó thở, hoặc bị sưng mặt, sưng môi hay sưng lưỡi [@nhsanaphylaxis2026].
+
+**Vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 
 Chưa có người nào làm các bài thực hành này, và chưa có người nào được đào tạo về an toàn đọc các trang của chúng. Trang nào cũng nói rõ như vậy.
 

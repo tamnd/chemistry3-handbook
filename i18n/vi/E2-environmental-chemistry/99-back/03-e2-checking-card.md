@@ -15,7 +15,7 @@ Hãy chép trang này, gấp lại và kẹp vào một cuốn sách mà bạn h
 3. **So với gì?** Một con số không có gì bên cạnh thì không nói lên điều gì. Hãy lấy một giá trị đã công bố, một giới hạn kèm cơ quan và năm của nó, hoặc chính nơi ấy mười năm trước.
 4. **Lượng chứa hay dòng?** "Trong không khí" là lượng chứa, còn "mỗi năm" là dòng. Khi một dòng ngừng tăng, lượng chứa vẫn có thể tiếp tục tăng.
 5. **Nó ở lại bao lâu, và đi về đâu?** "Đã hết" có thể nghĩa là đã bị tháo rời, đã bị pha loãng hoặc đã bị đưa đi nơi khác.
-6. **Nó đứng ở cột nào?** Nó đo được, tính ra hay còn tranh luận? Với một con số tính ra, hãy hỏi khoảng của nó. Với một điều còn tranh luận, hãy hỏi ai đang làm việc với nó.
+6. **Nó đứng ở cột nào?** Đó là điều đo được, tính ra hay còn tranh luận? Với một con số tính ra, hãy hỏi khoảng của nó. Với một điều còn tranh luận, hãy hỏi ai đang làm việc với nó.
 7. **Đó có còn là hoá học không?** "Quá cao", "đáng giá" và "phải" là những lời đánh giá. Chúng có thể là những lời đánh giá đúng. Không thiết bị nào đưa ra chúng.
 
 ## Tám từ nhỏ {#sec:e2-eight-words}

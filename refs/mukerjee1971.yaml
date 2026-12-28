@@ -7,3 +7,5 @@ year: 1971
 doi: 10.6028/NBS.NSRDS.36
 open: true
 note: NSRDS-NBS 36. The amount of a surfactant at which balls form in water, for hundreds of compounds, with a mark for the quality of each value. Eleven values and the points of Figure 6 are in data/E1/sds-cmc.
+uses:
+  P8/04: "Tension against concentration for sodium dodecyl sulfate."

@@ -13,3 +13,4 @@ open: true
 note: "Fits the constant of Norrish to measured water activities: 6.777 for sucrose, 2.920 for glucose and 2.351 for fructose. The equation holds up to about 60 percent of sucrose by mass."
 uses:
   E3/01: "The equation of Norrish and its constants for three sugars."
+  E3/00: "An open question: how sugar and salt lower the water activity."

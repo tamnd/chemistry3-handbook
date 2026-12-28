@@ -34,8 +34,8 @@ Nhiều thứ trong hoá học đi theo $\mathrm e^{-E/RT}$. Nếu độ dễ ch
 
 Hãy che phần này lại cho đến khi bạn có hình vẽ của riêng mình.
 
-Nhìn bằng mắt thì đồ thị gần như thẳng. Độ dốc của đường qua hai đầu là 1886 K, và cho 15,7 kJ/mol. Nhưng phần còn dư không bằng không. Nó là 0; −0,11; −0,13; −0,10; −0,06 và 0. Đó là một chỗ võng trơn tru, không phải nhảy lung tung. Ở giữa, đường thẳng sai 13 %, gấp mười ba lần sai số của các con số. Vậy với nước, đường thẳng là *sai*, và đồ thị của logarit đã che điều ấy đi. Đường cong có thể trông như thẳng, vì mắt không thấy được chênh lệch một phần mười. *Hãy vẽ phần còn dư.* Đó là thói quen có ích nhất bạn có thể mang theo từ trang này.
+Nhìn bằng mắt thì đồ thị gần như thẳng. Độ dốc của đường qua hai đầu là 1886 K, và cho 15,7 kJ/mol. Nhưng phần còn dư không phải chỗ nào cũng là 0. Các số là 0; −0,11; −0,13; −0,10; −0,06 và 0. Đó là một chỗ võng trơn tru, không phải nhảy lung tung. Ở giữa, đường thẳng sai 13 %, gấp mười ba lần sai số của các con số. Vậy với nước, đường thẳng là *sai*, và đồ thị của logarit đã che điều ấy đi. Đường cong có thể trông như thẳng, vì mắt không thấy được chênh lệch một phần mười. *Hãy vẽ phần còn dư.* Đó là thói quen có ích nhất bạn có thể mang theo từ trang này.
 
-Năng lượng là 19,4 kJ/mol từ 0 đến 20 °C và 12,5 kJ/mol từ 80 đến 100 °C. Trong nước lạnh, có nhiều liên kết giữ lấy một phân tử hơn, và chúng đứt dần khi nước ấm lên. Vậy "năng lượng của cái lồng" thay đổi theo nhiệt độ. Từ 0 và 20 °C, đường thẳng đoán 0,18 mPa s cho 100 °C. Sự thật là 0,28. Đường thẳng kẻ qua hai điểm gần nhau thì ra xa không tin được.
+Năng lượng là 19,4 kJ/mol từ 0 đến 20 °C và 12,5 kJ/mol từ 80 đến 100 °C. Trong nước lạnh, có nhiều liên kết giữ lấy một phân tử hơn, và chúng đứt dần khi nước ấm lên. Vậy "năng lượng của cái lồng" thay đổi theo nhiệt độ. Từ 0 và 20 °C, đường thẳng đoán 0,18 mPa s cho 100 °C. Giá trị đúng là 0,28. Đường thẳng kẻ qua hai điểm gần nhau thì ra xa không tin được.
 
 Với si-rô, bạn được 46 và 39 kJ/mol. Nó lớn hơn gấp đôi so với nước, và cũng giảm theo cùng một cách. Vì thế đường của si-rô ở @fig:vsc-cold-and-warm-syrup dốc hơn nhiều.

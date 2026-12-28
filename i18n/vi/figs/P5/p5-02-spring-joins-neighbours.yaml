@@ -1,0 +1,8 @@
+"state 0": "trạng thái 0"
+"the place": "vị trí"
+"state 1, up to a number": "trạng thái 1, chỉ khác một hệ số"
+"open": "mở"
+"closed": "đóng"
+"the ladder of the spring": "cái thang của lò xo"
+"calculated": "tính ra"
+"Left: the bell of state 0, times a straight line for the place, equals a valley at the left and a hill at the right, which is state 1. Right: a ladder with five rungs at equal distances, and arrows with two heads only between neighbours. A long arrow from 0 to 2 is crossed out.": "Bên trái: hình chuông của trạng thái 0, nhân với một đường thẳng là vị trí, bằng một thung lũng bên trái và một ngọn đồi bên phải, tức là trạng thái 1. Bên phải: một cái thang có năm bậc cách đều nhau, và những mũi tên hai đầu chỉ nối các bậc kề nhau. Một mũi tên dài từ 0 đến 2 bị gạch chéo."

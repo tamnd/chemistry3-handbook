@@ -24,7 +24,7 @@ The first cell of the set, with the names that fit. The ring marks the crossing.
 The table has these points: 13.94 mohm at 1587 Hz with $-Z'' = -0.04$; 14.14 at 1190 Hz with 0.37; the top at 211.6 Hz with 1.39; the lowest place between arc and line at 2.8 Hz, with $Z' = 18.15$ mohm. Read the crossing, the width and the capacitance.
 
 *Solution.* The crossing lies between the first two points, close to the first one: 13.96 mohm, near 1550 Hz. The arc runs from there to 18.15, so it is 4.2 mohm wide. By @eq:imp-top
-$$ C = \frac{1}{2\pi \times 211.6 \times 4.2\times10^{-3}} = \qty{0.18}{F}. $$
+$$ C = \frac{1}{2\pi \times \qty{211.6}{} \times \qty{4.2}{}\times10^{-3}} = \qty{0.18}{F}. $$
 
 *Is that a layer?* At 20 µF/cm² it would need 9000 cm², or 0.9 m², of border. In a can that holds long rolled foils with grains on them, this is not absurd. It is no proof either.
 :::

@@ -20,7 +20,7 @@ say:
     vi: "Vòng được giữ. Kim loại M gắn với nguyên tử oxygen của một nhóm C=O."
   s2:
     en: "The attack. The oxygen atom at the end of the chain (blue) gives a pair to the carbon atom."
-    vi: "Tấn công. Nguyên tử oxygen ở đầu mạch (xanh) đưa một cặp electron cho nguyên tử carbon."
+    vi: "Tấn công. Nguyên tử oxygen ở đầu mạch (xanh lam) đưa một cặp electron cho nguyên tử carbon."
   s3:
     en: "The opening. The C=O group forms again, and the bond to the oxygen atom of the ring (brown) breaks."
     vi: "Mở vòng. Nhóm C=O hình thành trở lại, và liên kết với nguyên tử oxygen của vòng (nâu) đứt."

@@ -1,0 +1,11 @@
+key: cod4123289
+type: web
+title: "Crystallography Open Database, entry 4123289: trans-carbonylchlorobis(triphenylphosphine)iridium(I)"
+publisher: "Crystallography Open Database"
+year: 2015
+url: https://www.crystallography.net/cod/4123289.html
+accessed: 2026-12-28
+open: true
+note: "At 120 K. The data are in the public domain, as the file says. Paper: E. P. K. Olsen, T. Singh, P. Harris, P. G. Andersson and R. Madsen, Journal of the American Chemical Society 137, 2015, 834-842. The host gave no answer on 28 December 2026, and a copy of the file from the same day was read."
+uses:
+  I3/07: "The places of the atoms in Vaska's complex."

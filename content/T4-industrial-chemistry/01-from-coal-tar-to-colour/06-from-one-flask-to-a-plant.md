@@ -40,7 +40,7 @@ That is why the house of @fig:tar-works-laboratory has a floor in the middle. Yo
 
 ## The box of this book {#sec:tar-box}
 
-How do we compare a dye of 1886 with the ammonia of today? We ask the same questions about each product. All later chapters have a box "One tonne of ..." with the same five lines.
+How do we compare a dye of 1886 with the ammonia of today? We ask the same questions about each product. Most of the later chapters do this for their product, and @sec:t4-boxes puts the answers side by side.
 
 ::: figure fig:tar-box-one-tonne {fig=t4-01-box-one-tonne width=1}
 The box, first empty and then filled for one tonne of aniline from the benzene of 1886. The amount of benzene is from Roscoe's table [@gardner1915, page 114]. A question mark is a number that we did not find.

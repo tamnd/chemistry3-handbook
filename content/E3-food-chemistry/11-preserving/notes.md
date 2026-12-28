@@ -24,7 +24,7 @@ What happens to the last cells? The straight line of @law:hur-survivors is an av
 
 ## Where it goes
 
-Chapter 12 is about microbes that are wanted, and about the acid that they make. Chapter 13 has the preservatives with their E numbers. Chapter 14 asks what is known about nitrite and people. The home of the chain that spoils fat is Chapter 7, and that of the water activity Chapter 1. P3 has the reactions of first order and the law of Arrhenius (@sec:fas-first-order), and B1 has the wall of the cell that lets the whole acid through.
+Chapter 12 is about microbes that are wanted, and about the acid that they make. Chapter 13 has the preservatives with their E numbers. Chapter 14 asks what is known about nitrite and people. The home of the chain that spoils fat is Chapter 7, and that of the water activity Chapter 1. P2 has the reactions of first order and the law of Arrhenius (@sec:fas-first-order), and B1 has the wall of the cell that lets the whole acid through.
 
 ## Other books
 

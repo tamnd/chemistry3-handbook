@@ -28,12 +28,12 @@ inputs:
     start: 20
 readout:
   - key: togo
-    label: {en: "Degrees to the next long shape", vi: "Số độ đến hình dài kế tiếp"}
+    label: {en: "Degrees to the next long shape", vi: "Số độ đến hình dạng dài kế tiếp"}
     digits: 0
 say:
   way:
     en: "The far ligands lie on no axis. Turn on."
-    vi: "Các phối tử xa không nằm trên trục nào. Hãy quay tiếp."
+    vi: "Các phối tử ở xa không nằm trên trục nào. Hãy quay tiếp."
   x:
     en: "The octahedron is long along x."
     vi: "Hình bát diện dài theo x."

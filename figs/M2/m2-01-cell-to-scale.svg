@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m2-01-cell-to-scale from figs/M2/m2-01-cell-to-scale.py, function f; fig:cub-cell-to-scale -->
-<metadata id="m3-figure">{"name": "m2-01-cell-to-scale", "source": "figs/M2/m2-01-cell-to-scale.py", "function": "f", "labels": ["fig:cub-cell-to-scale"], "sha256": "b64979d9edd0c81e74df827dec625dbce03fab2cfbed14c8a7254b5d147625ed", "kind": "drawing", "alt": "Five boxes. Above: the edge 564.01 pm leads to the volume 1.794 times ten to the minus 22 cubic centimetres. Below: the content 4 NaCl leads to the mass 3.882 times ten to the minus 22 grams. Both lead to the density 2.164 grams per cubic centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-cell-to-scale", "source": "figs/M2/m2-01-cell-to-scale.py", "function": "f", "labels": ["fig:cub-cell-to-scale"], "sha256": "8aee78747561935ec6c762e72c9b925bd11e47fc9724c531cb63c28338927adb", "kind": "drawing", "alt": "Five boxes. Above: the edge 564.01 pm leads to the volume 1.794 times ten to the minus 22 cubic centimetres. Below: the content 4 NaCl leads to the mass 3.882 times ten to the minus 22 grams. Both lead to the density 2.164 grams per cubic centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

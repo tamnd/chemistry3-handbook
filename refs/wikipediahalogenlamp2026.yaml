@@ -1,0 +1,11 @@
+key: wikipediahalogenlamp2026
+type: web
+title: "Halogen lamp"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Halogen_lamp
+accessed: 2026-12-28
+open: true
+note: "Parts were read."
+uses:
+  M2/12: "The gas that carries tungsten back to the wire."

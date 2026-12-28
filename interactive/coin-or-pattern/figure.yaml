@@ -24,16 +24,16 @@ readout:
 say:
   start:
     en: "The chain has one unit. Choose who decides, and let it grow step by step."
-    vi: "Mạch có một mắt xích. Hãy chọn cái gì quyết định, rồi cho mạch lớn lên từng bước."
+    vi: "Mạch có một đơn vị. Hãy chọn cái gì quyết định, rồi cho mạch lớn lên từng bước."
   coin:
     en: "Each unit is a new throw. Letters m and r come without order, about as many of one as of the other."
-    vi: "Mỗi mắt xích là một lần tung mới. Chữ m và r đến không theo trật tự, số lượng gần như nhau."
+    vi: "Mỗi đơn vị là một lần tung mới. Chữ m và r đến không theo trật tự, số lượng gần như nhau."
   site:
     en: "The metal site chooses up each time. After an error it chooses up again, so two letters r stand side by side."
     vi: "Tâm kim loại lần nào cũng chọn phía trên. Sau một lỗi nó lại chọn phía trên, nên hai chữ r đứng cạnh nhau."
   end:
     en: "Each unit follows the one before it. After an error the chain goes on on the new side, so one letter r stands alone."
-    vi: "Mỗi mắt xích theo mắt xích trước nó. Sau một lỗi mạch đi tiếp ở phía mới, nên một chữ r đứng một mình."
+    vi: "Mỗi đơn vị theo đơn vị trước nó. Sau một lỗi mạch đi tiếp ở phía mới, nên một chữ r đứng một mình."
 checks:
   - in: {rule: 1, step: 0}
     out: {same: 0, other: 0, say: start}

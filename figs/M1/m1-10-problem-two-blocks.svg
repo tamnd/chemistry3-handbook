@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-10-problem-two-blocks from figs/M1/m1-10-problem-two-blocks.py, function before_after; fig:ctl-problem-blocks -->
-<metadata id="m3-figure">{"name": "m1-10-problem-two-blocks", "source": "figs/M1/m1-10-problem-two-blocks.py", "function": "before_after", "labels": ["fig:ctl-problem-blocks"], "sha256": "6de310eafec4330218dcee6ebf25fb86deef68b12f3993cbea75e1f9245fdbc5", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Before: one peak at 20,000 g/mol. After: a large peak at 60,000 and a small hump at 20,000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-problem-two-blocks", "source": "figs/M1/m1-10-problem-two-blocks.py", "function": "before_after", "labels": ["fig:ctl-problem-blocks"], "sha256": "b6385e6ff3a111d3cc8634b3329af721cf32c05314aae651cccc836115fd5e21", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Before: one peak at 20,000 g/mol. After: a large peak at 60,000 and a small hump at 20,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,34 +120,28 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 268.5 -119.09 L 268.5 -116.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 327.46 -119.09 L 327.46 -116.11 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="35.804" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="39.501" y="129.114"/>
-<use xlink:href="#glyph-0-2" x="43.198" y="129.114"/>
+<use xlink:href="#glyph-0-0" x="36.466" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="40.164" y="129.114"/>
+<use xlink:href="#glyph-0-2" x="43.861" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="45.61" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="49.308" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="53.005" y="129.114"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="46.268" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="49.965" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="53.662" y="129.114"/>
+<use xlink:href="#glyph-0-3" x="73.569" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="77.266" y="129.114"/>
+<use xlink:href="#glyph-0-2" x="80.964" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="82.713" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="86.41" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="90.108" y="129.114"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="72.906" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="76.604" y="129.114"/>
-<use xlink:href="#glyph-0-2" x="80.301" y="129.114"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="83.37" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="87.067" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="90.765" y="129.114"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="131.756" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="135.454" y="129.122"/>
-<use xlink:href="#glyph-0-2" x="139.151" y="129.122"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="142.22" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="145.917" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="149.615" y="129.122"/>
+<use xlink:href="#glyph-0-4" x="132.419" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="136.116" y="129.122"/>
+<use xlink:href="#glyph-0-2" x="139.814" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="141.563" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="145.26" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="148.957" y="129.122"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="51.922" y="143.566"/>
@@ -205,34 +199,28 @@
 <use xlink:href="#glyph-1-17" x="115.808" y="17.892"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="218.206" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="221.904" y="129.114"/>
-<use xlink:href="#glyph-0-2" x="225.601" y="129.114"/>
+<use xlink:href="#glyph-0-0" x="218.869" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="222.566" y="129.114"/>
+<use xlink:href="#glyph-0-2" x="226.264" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="228.013" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="231.71" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="235.408" y="129.114"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="228.67" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="232.368" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="236.065" y="129.114"/>
+<use xlink:href="#glyph-0-3" x="256" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="259.698" y="129.114"/>
+<use xlink:href="#glyph-0-2" x="263.395" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="265.144" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="268.841" y="129.114"/>
+<use xlink:href="#glyph-0-1" x="272.539" y="129.114"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="255.338" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="259.035" y="129.114"/>
-<use xlink:href="#glyph-0-2" x="262.732" y="129.114"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="265.801" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="269.499" y="129.114"/>
-<use xlink:href="#glyph-0-1" x="273.196" y="129.114"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="314.159" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="317.856" y="129.122"/>
-<use xlink:href="#glyph-0-2" x="321.554" y="129.122"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="324.623" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="328.32" y="129.122"/>
-<use xlink:href="#glyph-0-1" x="332.017" y="129.122"/>
+<use xlink:href="#glyph-0-4" x="314.822" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="318.519" y="129.122"/>
+<use xlink:href="#glyph-0-2" x="322.216" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="323.965" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="327.663" y="129.122"/>
+<use xlink:href="#glyph-0-1" x="331.36" y="129.122"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="234.325" y="143.566"/>

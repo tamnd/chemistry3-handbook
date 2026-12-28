@@ -1,0 +1,14 @@
+key: pauling1929
+type: article
+authors: [Linus Pauling]
+title: "The Principles Determining the Structure of Complex Ionic Crystals"
+journal: Journal of the American Chemical Society
+volume: 51
+number: 4
+year: 1929
+pages: "1010-1026"
+doi: 10.1021/ja01379a006
+open: false
+note: "Not read. We know the five rules from George and co-workers (george2020), who quote them."
+uses:
+  M2/04: "Named as the paper with the five rules; the chapter says that we did not read it."

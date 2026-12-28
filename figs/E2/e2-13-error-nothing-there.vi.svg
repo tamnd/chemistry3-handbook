@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-13-error-nothing-there from figs/E2/e2-13-limit.py, function nothing_there; fig:trc-error -->
-<metadata id="m3-figure">{"name": "e2-13-error-nothing-there", "source": "figs/E2/e2-13-limit.py", "function": "nothing_there", "labels": ["fig:trc-error"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "4a5c0d71428c1d6d1ab5db01bad6acec264617132c698e71b8671863842fb0ed", "alt": "In the middle a report: PFOA below 4 nanograms per litre. The left reader thinks of one glass with nothing in it. The right reader thinks of a row of five glasses, from no red dot up to four, as many as the limit allows, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-error-nothing-there", "source": "figs/E2/e2-13-limit.py", "function": "nothing_there", "labels": ["fig:trc-error"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "9836d20f1a546fdd2d92d8d9c27366ea8f112ad523ca07a9e6c69719b9ffbedb", "alt": "In the middle a report: PFOA below 4 nanograms per litre. The left reader thinks of one glass with nothing in it. The right reader thinks of a row of five glasses, from no red dot up to four, as many as the limit allows, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

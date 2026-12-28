@@ -40,7 +40,7 @@ Five molecules, and the kind that MMFF94 gives to their carbon atoms in the prog
 
 Even for butane a force field can leave the ground on which it stands.
 
-Here we did a fit on one half of the curve (@fig:spr-outside). Inside the strip the error is 0.05 kJ/mol. This is five times better than the fit to the whole curve. Then we went to the other half. At 0° the three cosines say 13.2 kJ/mol, and the program has 20.7. The gauche valley at 60° is 0.7 kJ/mol above anti, instead of 2.9.
+Here we did a fit on one half of the curve, to seven points 15° apart (@fig:spr-outside). Inside the strip the error is 0.05 kJ/mol. This is five times better than the fit to the whole curve. Then we went to the other half. At 0° the three cosines say 13.2 kJ/mol, and the program has 20.7. The gauche valley at 60° is 0.7 kJ/mol above anti, instead of 2.9.
 
 ::: figure fig:spr-outside {fig=q2-09-fitted-here-used-there width=1}
 Three cosines, fitted only to the points between 90° and 180° (red strip), and used from 0° to 90°. Open circles: the points of GFN2-xTB.

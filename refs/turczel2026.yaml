@@ -1,0 +1,14 @@
+key: turczel2026
+type: article
+authors: [Gábor Turczel, Ádám Erdélyi, Márton Nagyházi, Robert Tuba]
+title: "Contra-Thermodynamic Chain-Walking Isomerization: A Sustainable Tool for Selective Molecular Editing in Green Chemistry"
+journal: "ChemSusChem"
+year: 2026
+volume: "19"
+number: "10"
+pages: "e70724"
+doi: 10.1002/cssc.70724
+open: true
+note: "CC BY. The introduction was read in Europe PMC (PMC13206359)."
+uses:
+  I3/08: "Two ways in which a metal moves a double bond along a chain."

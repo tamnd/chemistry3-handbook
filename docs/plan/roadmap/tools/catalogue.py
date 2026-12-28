@@ -178,7 +178,7 @@ B25|Antimicrobials, Resistance and Vaccines|research||420|B11,B13,B14|||1,10,15
 B26|Peptide Hormones, Metabolism and Obesity Medicines|research||400|B9,B11,B13|||2,13,14
 B27|The Chemistry of Venoms, Oceans and Unusual Life|research||380|B14,B15,O10|||12,26,4
 M1|Polymer Chemistry|undergraduate|3|624|O2,P3,P4|||35
-M2|Solid State Chemistry|undergraduate|4|440|I2,P3|A3||75,78
+M2|Solid State Chemistry|undergraduate|4|692|I2,P3|A3||75,78
 M3|Materials Chemistry|undergraduate|4|460|M1,M2|||76,57,66
 M4|Physical Chemistry of Polymers|graduate||460|M1,P6||C4|35,36
 M5|Nanochemistry|graduate||440|M3,P8|||66,76
@@ -203,7 +203,7 @@ M23|High-Entropy and Metastable Materials|research||400|M8,P18|||55,56,57
 M24|Low-Carbon Cement, Glass and Ceramics|research||380|M7|||57,58
 E1|Chemistry of Everyday Things|undergraduate|1|711|S20,S22|||62,46
 E2|Environmental Chemistry|undergraduate|2|763|P2|||59,61
-E3|Food Chemistry|undergraduate|3|420|B1|||17
+E3|Food Chemistry|undergraduate|3|687|B1|||17
 E4|Geochemistry|undergraduate|4|420|I1,P3|||53
 E5|Atmospheric Chemistry|graduate||440|E2,P4||B6|59,53
 E6|Aquatic Chemistry and Water Treatment|graduate||440|E2,P3,P4|||61,60
@@ -223,10 +223,10 @@ E19|Future Food Systems|research||400|E3,E7,B15|||17,18,19,5
 E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
 T1|Chemical Engineering Principles|undergraduate|2|634|P2,F1|||48
 T2|Transport Phenomena and Unit Operations|undergraduate|3|606|T1,P3|N4||48,47
-T3|Green Chemistry|undergraduate|3|380|O2,P3,E2|||60,21
-T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
+T3|Green Chemistry|undergraduate|3|556|O2,P3,E2|||60,21
+T4|Industrial Chemistry|undergraduate|3|706|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
-T6|Chemical Reaction Engineering|undergraduate|4|420|T2,P4|C1||48,67
+T6|Chemical Reaction Engineering|undergraduate|4|640|T2,P4|C1||48,67
 T7|Heterogeneous Catalysis|graduate||460|T5,P8|||67,66
 T8|Process Design, Control and Safety|graduate||460|T4,T6|C24||48,47
 T9|Fuels, Refining and Combustion|graduate||440|T4,T6|||51
@@ -368,6 +368,8 @@ PAGES_FROM_DRAFTS = {
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P5": "counted in the draft of the whole volume: 14 chapters 588, front matter 18, back matter 26, index 2, solutions 48 (docs/plan/volumes/P5.md, section 2.3).",
+ "T4": "counted in the draft of the whole volume: 14 chapters 594, front matter 16, back matter 30, index 2, solutions 64 (docs/plan/volumes/T4.md, section 2.3).",
+ "M2": "counted in the draft of the whole volume: 14 chapters 590, front matter 16, back matter 30, index 2, solutions 54 (docs/plan/volumes/M2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",
@@ -376,8 +378,11 @@ PAGES_FROM_DRAFTS = {
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
  "T2": "counted in the draft of the whole volume: 12 chapters 514, front matter 14, back matter 22, solutions 54, index 2 (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
+ "T6": "from four built chapters: Chapters 1, 4, 7 and 9 have 164 pages where the plan had 168, so 13 chapters 540, front matter 16, back matter 22, solutions 59 from the words of these four, index 3; to be counted once more in the draft of the whole volume (docs/plan/volumes/T6.md, section 2.3).",
+ "T3": "counted in the draft of the whole volume: 12 chapters 470, front matter 16, back matter 22, solutions 46, index 2 (docs/plan/volumes/T3.md, section 2.3).",
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
+ "E3": "counted in the draft of the whole volume: 14 chapters 584, front matter 16, back matter 28, solutions 58, index 1 (docs/plan/volumes/E3.md, section 2.3).",
  "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
  "B2": "counted in the draft of the whole volume: 14 chapters 538, front matter 18, back matter 30, solutions 52, index 2 (docs/plan/volumes/B2.md, section 2.3).",
  "O3": "counted in the draft of the whole volume: 14 chapters 582, front matter 16, back matter 28, index 2, solutions 58 (docs/plan/volumes/O3.md, section 2.3).",

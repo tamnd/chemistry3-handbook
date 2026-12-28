@@ -2,7 +2,7 @@
 chbFigure("field-from-learning", (function () {
   var W = 460, H = 250, HUE = ["#1D4ED8", "#0F6868", "#C2410C", "#6B7280"], SAY = ["compute", "match", "move", "ask", "back"];
   var BOX = [[10, 40, 134, 78], [163, 40, 134, 78], [316, 40, 134, 78], [230, 160, 220, 60]];
-  var EN = [["1  compute", "many small shapes", "with electrons"], ["2  match", "a function with", "very many numbers"], ["3  move", "the balls with", "this function"], ["4  ask at each step", "is this shape known?"]];
+  var EN = [["1  compute", "many small shapes", "with electrons"], ["2  match", "a function with", "many thousand numbers"], ["3  move", "the balls with", "this function"], ["4  ask at each step", "is this shape known?"]];
   var VI = [["1  tính", "nhiều hình dạng nhỏ", "có electron"], ["2  khớp", "một hàm với rất", "nhiều con số"], ["3  đẩy", "các quả cầu", "bằng hàm này"], ["4  hỏi ở mỗi bước", "hình này đã biết chưa?"]];
   function text(c, x, y, s, anchor, color) { return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '"' + (color ? ' style="fill:' + ink(color) + '"' : "") + ">" + s + "</text>"; }
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }

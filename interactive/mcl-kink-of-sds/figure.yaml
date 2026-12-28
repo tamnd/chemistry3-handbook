@@ -1,0 +1,65 @@
+# P8, chapter 8. Two straight lines through measured points of the surface tension of soap water: the reader chooses which points each
+# line may use, and sees how far the crossing moves. The still picture is figs/P8/p8-08-kink-of-sds.py.
+inputs:
+  - key: last
+    label: {en: "The left line uses the points up to", vi: "Đường bên trái dùng các điểm cho đến"}
+    unit: "mmol/L"
+    min: 5.8
+    max: 12
+    step: 0.2
+    start: 7.8
+  - key: first
+    label: {en: "The right line uses the points from", vi: "Đường bên phải dùng các điểm bắt đầu từ"}
+    unit: "mmol/L"
+    min: 6
+    max: 35
+    step: 0.5
+    start: 9
+readout:
+  - key: cmc
+    label: {en: "The lines meet at, mmol/L", vi: "Hai đường gặp nhau ở, mmol/L"}
+    digits: 1
+  - key: pull
+    label: {en: "Surface tension there, mN/m", vi: "Sức căng bề mặt ở đó, mN/m"}
+    digits: 1
+  - key: nleft
+    label: {en: "Points for the left line", vi: "Số điểm cho đường bên trái"}
+    digits: 0
+  - key: nright
+    label: {en: "Points for the right line", vi: "Số điểm cho đường bên phải"}
+    digits: 0
+say:
+  clean:
+    en: "Each line has only points of its own side. Move the borders a little: the crossing stays near 8.3."
+    vi: "Mỗi đường chỉ có các điểm ở phía của mình. Hãy dời ranh giới một chút: chỗ gặp nhau vẫn ở gần 8,3."
+  left:
+    en: "The left line has taken points from beyond the bend. They lie too high for it, and the line gets less steep."
+    vi: "Đường bên trái đã lấy cả những điểm ở phía sau chỗ gãy. Các điểm ấy quá cao so với nó, nên đường bớt dốc."
+  right:
+    en: "The right line has taken points from before the bend. They pull its left end up, and the crossing goes to the left."
+    vi: "Đường bên phải đã lấy cả những điểm ở phía trước chỗ gãy. Chúng kéo đầu trái của đường lên, và chỗ gặp nhau dời sang trái."
+  both:
+    en: "Both lines have points of the wrong side. The crossing can still look good, and that is luck."
+    vi: "Cả hai đường đều có những điểm ở phía không đúng. Chỗ gặp nhau vẫn có thể trông ổn, nhưng đó là may mắn."
+# From the Python program of the still pictures (_p8_08.py). The points are those of data/E1/sds-cmc.
+checks:
+  - in: {last: 7.8, first: 9}
+    out: {cmc: 8.320145341312, pull: 39.81052860424, nleft: 9, nright: 18, say: clean}
+  - in: {last: 5.8, first: 9}
+    out: {cmc: 8.503895166317, pull: 39.78251887476, nleft: 3, nright: 18, say: clean}
+  - in: {last: 12, first: 9}
+    out: {cmc: 9.223120941116, pull: 39.67841591222, nleft: 15, nright: 18, say: left}
+  - in: {last: 12, first: 12}
+    out: {cmc: 9.230425411421, pull: 39.66835278084, nleft: 15, nright: 15, say: left}
+  - in: {last: 7.8, first: 6}
+    out: {cmc: 7.749617936675, pull: 41.0219185996, nleft: 9, nright: 27, say: right}
+  - in: {last: 7, first: 7}
+    out: {cmc: 7.968903869099, pull: 40.69709636399, nleft: 4, nright: 26, say: right}
+  - in: {last: 10, first: 6.5}
+    out: {cmc: 8.253113557508, pull: 40.6287805072, nleft: 14, nright: 26, say: both}
+  - in: {last: 9, first: 20}
+    out: {cmc: 8.26192043829, pull: 40.13738664792, nleft: 12, nright: 9, say: left}
+  - in: {last: 7.4, first: 35}
+    out: {cmc: 8.126008445422, pull: 40.43468002577, nleft: 6, nright: 4, say: clean}
+  - in: {last: 12, first: 35}
+    out: {cmc: 8.77681311274, pull: 40.30890394344, nleft: 15, nright: 4, say: left}

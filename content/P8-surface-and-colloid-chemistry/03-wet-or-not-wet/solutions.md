@@ -15,7 +15,7 @@ title: Solutions
 1. $W_\mathrm{a} = 32\times(1+0.5) = \qty{48}{mJ/m^2}$. The work of cohesion is $2\times32 = \qty{64}{mJ/m^2}$.
 2. The work of cohesion. The liquid was torn in its inside and not at the plate.
 3. 90°, by @eq:wtn-share.
-4. It doubles, for $\Delta p = 2\gamma/d$.
+4. It doubles, for the pressure in the water is lower by $2\gamma/d$.
 :::
 
 ::: answer chk:rough-can-be-dry
@@ -27,7 +27,7 @@ title: Solutions
 
 ::: answer chk:a-drop-that-stays
 1. It gets smaller, from the advancing angle down to the receding angle. Then the rim jumps inwards.
-2. No. Its two angles are 20° apart, and the difference of the cosines is 0.34. That is even more than for the acrylic glass, with 0.28. The nylon holds drops best of the three.
+2. No. Its two angles are 20° apart, and the difference of the cosines is 0.34. That is even more than for the acrylic glass, with 0.27. The nylon holds drops best of the three.
 3. The weight doubles. The width grows by the cube root of 2, which is 1.26, and the hold grows with it.
 4. The receding angle, towards zero. The rim of a film on clean glass does not draw back, so the film stays closed until it dries.
 :::
@@ -47,7 +47,7 @@ title: Solutions
 :::
 
 ::: answer chk:to-wet-or-not-to-wet
-1. It goes out. Measured through the oil, $\cos\theta = (\gamma_\mathrm{sw}-\gamma_\mathrm{so})/\gamma_\mathrm{ow}$. At 60° the cosine is positive. A smaller $\gamma_\mathrm{ow}$ below the line makes it larger, and so the angle gets smaller. The oil spreads. Washing works because the edge of plate and water gets cheaper, too.
+1. It goes out. Measured through the oil, $\cos\theta_\mathrm{c} = (\gamma_\mathrm{sw}-\gamma_\mathrm{so})/\gamma_\mathrm{ow}$. At 60° the cosine is positive. A smaller $\gamma_\mathrm{ow}$ below the line makes it larger, and so the angle gets smaller. The oil spreads. Washing works because the edge of plate and water gets cheaper, too.
 2. A greasy grain in water has a costly edge with the water. When a bubble comes, a part of this edge goes away, and a grain with a large angle gains by it.
 3. $\Delta p = 998\times9.81\times0.40 = \qty{3.9e3}{Pa}$. $\cos\theta_\mathrm{c} = -3.9\times10^{3}\times1.0\times10^{-5}/(2\times0.0727) = -0.27$, so 106°.
 4. Painting.
@@ -108,7 +108,7 @@ The place of the greasy plate is the least certain one. The angle depends on how
 
 (c) $\Delta p = 2\gamma/r = 2\times0.0727/(1.0\times10^{-4}) = \qty{1.5}{kPa}$. That is a tenth of the pressure under your foot. A hand does it easily.
 
-*Look back.* For the holes of 0.05 mm you need 6 kPa, and for gaps of 1 µm 150 kPa. So no hand squeezes a cloth dry. The last water must evaporate.
+*Look back.* For the holes of 0.05 mm you need 6 kPa, and for gaps with a width of 1 µm 290 kPa. So no hand squeezes a cloth dry. The last water must evaporate.
 :::
 
 ::: solution exr:wtn-two-marks
@@ -128,7 +128,7 @@ The place of the greasy plate is the least certain one. The angle depends on how
 
 (c) $29.2\times0.766-72.7\times(-0.296) = 22.4+21.5 = \qty{43.9}{mN/m}$. The cosine would have to be $+1.7$. The oil covers the Teflon, and the water has to go.
 
-*Look back.* Both liquids wet the clean glass in air, and still only one can win. The one with the larger $\gamma\cos\theta$ takes the wall. A greasy plastic box is hard to wash for this reason, and a clean glass is easy.
+*Look back.* Both liquids wet the clean glass in air, and still only one can win. The one with the larger $\gamma\cos\theta_\mathrm{c}$ takes the wall. A greasy plastic box is hard to wash for this reason, and a clean glass is easy.
 :::
 
 ::: solution exr:wtn-posts

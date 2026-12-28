@@ -28,7 +28,7 @@ Three numbers, 3.8 and 2143 and 64,748, and so far apart. Is this an accident of
 
 Start with the electron. It lives in a space as large as the molecule. A small thing that is locked into a small space has steps of energy, and the smaller the space and the lighter the thing, the larger the steps (@eq:orb-box). Take the length of the bond, $R$ = 1.128 Å, as the size. Then the scale of these steps is
 
-$$ \frac{\hbar^2}{m R^2} = 6.0\ \text{eV}, \quad \text{or } 48{,}000\ \text{cm}^{-1}. $$ {#eq:wlt-size-of-a-jump}
+$$ \frac{\hbar^2}{m R^2} = \qty{6.0}{}\ \text{eV}, \quad \text{or } \qty{48000}{}\ \text{cm}^{-1}. $$ {#eq:wlt-size-of-a-jump}
 
 That is not the true number, but it is the right kind of number.
 

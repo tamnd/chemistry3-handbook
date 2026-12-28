@@ -9,7 +9,9 @@ doi: 10.6028/NBS.CIRC.539v5
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v5.pdf
 accessed: 2026-12-23
 open: true
-note: Page 68 has the cell of strontium fluoride, which is a cube with an edge of 5.7996 angstroms at 26 degrees Celsius, and that of strontium oxide, 5.1602 angstroms.
+note: "Page 68 has the cell of strontium fluoride, which is a cube with an edge of 5.7996 angstroms at 26 degrees Celsius, and that of strontium oxide, 5.1602 angstroms. Pages 22 and 23 have chromium(III) oxide, read on 2026-12-28."
 uses:
   I1/02: The size of the strontium ion.
   M2/03: "The cell of chromium."
+  M3/03: "The lines of chromium oxide, for a pattern that is almost the one of alumina."
+  M2/99: "A line in the list of the data, Appendix H."

@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: lab lab:wst-iron (Dung môi nào thì dày bao nhiêu?) {kind=data data=iron-half-lives}
 
-Bạn cần cái bảng, máy tính bỏ túi và giấy kẻ ô. Mọi chu kì bán huỷ đều ứng với một mét vuông sắt trong mỗi mililít nước, lấy từ một cuốn hướng dẫn đã thu thập chúng [@gavaskar2000]. Mỗi giờ nước đi 6,0 mm, như dưới khoảng sân của chúng ta. Dung môi nào cũng đến với 1000 µg/L và phải giảm xuống 5 µg/L. Ba cột trống là phần của bạn.
+Bạn cần cái bảng, máy tính bỏ túi và giấy kẻ ô. Mọi chu kì bán huỷ đều ứng với một mét vuông bề mặt sắt trong mỗi mililít nước, lấy từ một cuốn hướng dẫn đã thu thập chúng [@gavaskar2000]. Mỗi giờ nước đi 6,0 mm, như dưới khoảng sân của chúng ta. Dung môi nào cũng đến với 1000 µg/L và phải giảm xuống 5 µg/L. Ba cột trống là phần của bạn.
 
 | Dung môi | Số nguyên tử chlorine (bromine) | Chu kì bán huỷ (h) | Cần mấy chu kì bán huỷ | Cần mấy giờ | Bề dày (cm) |
 | --- | ---: | ---: | ---: | ---: | ---: |

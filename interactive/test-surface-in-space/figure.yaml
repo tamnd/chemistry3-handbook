@@ -1,0 +1,46 @@
+# Q2, chapter 4. The test surface of Mueller and Brown as a land in space. The reader turns and tilts it. The model counts the valleys whose lowest
+# place can be seen: from there a straight line goes to the eye (far away, given by turn and tilt), and no ground may stand above it. One unit of x
+# and y is 2.2 units of the drawing, one unit of height is 0.011, and the ground is cut off at 30. The still picture is
+# figs/Q2/q2-04-test-surface-in-space.py.
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -90
+  - key: tilt
+    label: {en: "Height of the eye, degrees", vi: "Độ cao của mắt, độ"}
+    min: 15
+    max: 85
+    step: 5
+    start: 60
+readout:
+  - key: seen
+    label: {en: "Valleys whose lowest place you see", vi: "Số thung lũng mà bạn thấy được đáy"}
+    unit: ""
+    digits: 0
+say:
+  all:
+    en: "You see the lowest places of all three valleys."
+    vi: "Bạn thấy đáy của cả ba thung lũng."
+  some:
+    en: "A ridge hides at least one lowest place. A walker in the fog sees even less."
+    vi: "Một dãy cao che ít nhất một đáy. Người đi trong sương mù còn thấy ít hơn."
+  none:
+    en: "The ridges hide all lowest places. Lift the eye."
+    vi: "Các dãy cao che hết các đáy. Hãy nâng mắt lên."
+# The numbers of the checks were computed with data/Q2/muller-brown/fetch.py in Python.
+checks:
+  - in: {turn: -60, tilt: 55}
+    out: {seen: 1, say: some}
+  - in: {turn: -60, tilt: 20}
+    out: {seen: 0, say: none}
+  - in: {turn: 45, tilt: 20}
+    out: {seen: 0, say: none}
+  - in: {turn: 30, tilt: 85}
+    out: {seen: 3, say: all}
+  - in: {turn: 120, tilt: 20}
+    out: {seen: 0, say: none}
+  - in: {turn: 150, tilt: 30}
+    out: {seen: 2, say: some}

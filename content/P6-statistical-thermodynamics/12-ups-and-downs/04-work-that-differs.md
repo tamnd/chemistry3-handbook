@@ -15,12 +15,12 @@ The upper level is lifted from 1 to 2 $kT$ at one stroke. Of 1000 molecules 731 
 :::
 
 Now ask for the free energy. $A = -kT\ln q$, before and after:
-$$ \Delta A = -kT\ln\frac{1 + \mathrm{e}^{-2}}{1 + \mathrm{e}^{-1}} = -kT\ln\frac{1.1353}{1.3679} = \qty{0.186}{}\,kT. $$
+$$ \Delta A = -kT\ln\frac{1 + \mathrm{e}^{-2}}{1 + \mathrm{e}^{-1}} = -kT\ln\frac{\qty{1.1353}{}}{\qty{1.3679}{}} = \qty{0.186}{}\,kT. $$
 Here $\Delta A$ is the change between two samples *at rest*. The second law asks at least this much work.
 
 ::: example ex:ups-lift-two-states (Three numbers of one lift)
 The mean work is
-$$ \langle w\rangle = 0.7311\times0 + 0.2689\times1 = \qty{0.269}{}\,kT. $$
+$$ \langle w\rangle = \qty{0.7311}{}\times0 + \qty{0.2689}{}\times1 = \qty{0.269}{}\,kT. $$
 It is more than $\Delta A = 0.186\,kT$. The rest, 0.083 $kT$, is wasted. It goes into the store as heat when the molecules come to rest again.
 
 Now take the mean of something odd. Give each try the factor $\mathrm{e}^{-w/(kT)}$, and take the mean of the factors.

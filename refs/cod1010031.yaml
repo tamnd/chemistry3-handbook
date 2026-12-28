@@ -1,0 +1,12 @@
+key: cod1010031
+type: web
+title: "Crystallography Open Database, entry 1010031: rhenium trioxide, ReO3"
+publisher: Crystallography Open Database
+year: 1932
+url: https://www.crystallography.net/cod/1010031.html
+accessed: 2026-12-28
+open: true
+note: "From K. Meisel, Zeitschrift für anorganische und allgemeine Chemie 207, 1932, pages 121 to 128. A cube of 373.4 pm with one formula unit."
+uses:
+  M2/04: "The cube of octahedra that share all corners."
+  M2/13: "The empty frame without the large ion: the edge and the density."

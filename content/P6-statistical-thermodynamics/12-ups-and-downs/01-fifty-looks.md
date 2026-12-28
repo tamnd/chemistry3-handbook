@@ -31,7 +31,7 @@ The pointed brackets mean "the mean of". This one number, the mean, says how lar
 
 ::: example ex:ups-fifty-looks (Is it pure chance?)
 In the lower layer the mean of the fifty looks is 2.12 and the variance 1.63. In the upper layer they are 0.92 and 1.07. The quotients of variance and mean are
-$$ \frac{1.63}{2.12} = 0.77, \qquad \frac{1.07}{0.92} = 1.17. $$
+$$ \frac{\qty{1.63}{}}{\qty{2.12}{}} = \qty{0.77}{}, \qquad \frac{\qty{1.07}{}}{\qty{0.92}{}} = \qty{1.17}{}. $$
 Pure chance asks for 1. Is one of the two layers strange? A variance from $m$ looks wobbles too, by about $\sqrt{2/m}$ of itself (@sec:ups-how-sure). For fifty looks this is
 $$ \sqrt{2/50} = \qty{0.20}{}. $$
 So 0.77 is 1.2 spreads too low, and 1.17 is less than one spread too high. Both layers may be pure chance.

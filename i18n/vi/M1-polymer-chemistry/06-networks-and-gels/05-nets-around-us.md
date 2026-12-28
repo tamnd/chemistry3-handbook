@@ -1,7 +1,7 @@
 ---
 title: Những tấm lưới quanh ta
 source: content/M1-polymer-chemistry/06-networks-and-gels/05-nets-around-us.md
-source_hash: dbfce404
+source_hash: e36f37fe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Trước khi cứng lại, một hỗn hợp như thế mang theo hai mối nguy
 
 ## Cao su với một vài nút {#sec:gel-rubber}
 
-Nhựa của cây cao su cho những mạch dài không có nút. Khi nóng, cao su thô trở nên mềm và dính. Năm 1839, Charles Goodyear làm rơi một hỗn hợp cao su và lưu huỳnh vào một cái chảo nóng. Nó không chảy ra. Nó trở nên chắc, và nóng thêm thì nó cứng thêm [@wikipediavulcanization2026]. Thomas Hancock nhận bằng sáng chế ở Anh vào tháng 11 năm 1843, còn Goodyear nhận bằng của mình ở Hoa Kỳ năm 1844. Các lời kể không thống nhất về việc Hancock đã học được bao nhiêu từ những mẫu của Goodyear.
+Nhựa của cây cao su cho những mạch dài không có nút. Khi nóng, cao su thô trở nên mềm và dính. Người ta kể rằng năm 1839, Charles Goodyear làm rơi một hỗn hợp cao su và lưu huỳnh vào một cái chảo nóng. Nó không chảy ra. Nó trở nên chắc, và nóng thêm thì nó cứng thêm [@wikipediavulcanization2026]. Thomas Hancock nhận bằng sáng chế ở Anh vào tháng 11 năm 1843, còn Goodyear nhận bằng của mình ở Hoa Kỳ năm 1844. Các lời kể không thống nhất về việc Hancock đã học được bao nhiêu từ những mẫu của Goodyear.
 
 Lưu huỳnh đã làm gì? Nó đã buộc các mạch vào nhau. Một cầu nối gồm một hoặc vài nguyên tử lưu huỳnh đi từ một nguyên tử carbon của mạch này sang một nguyên tử carbon của mạch bên cạnh [@wikipediavulcanization2026]. Đó là [sự lưu hoá]{.idx}.
 
@@ -96,7 +96,7 @@ Table: Những tấm lưới có liên kết hoá học, những tấm lưới c
 Một chất dẻo đã cứng lại thành tấm lưới gọi là [nhựa nhiệt rắn]{.idx}. Không thể làm nó nóng chảy để cho nó hình dạng mới [@wikipediathermoset2026]. Vì thế một chiếc lốp cũ rất khó dùng lại. Chương 14 sẽ trở lại với nó.
 
 ::: figure fig:gel-check-bond-or-weak {fig=m1-06-check-bond-or-weak width=1}
-Bốn mẫu, từ K đến N, cứng đến đâu khi chúng ấm lên. Các mẫu là bịa ra.
+Bốn mẫu, từ K đến N, cứng đến đâu khi chúng ấm lên. Các mẫu do chúng tôi đặt ra.
 :::
 
 ::: check chk:gel-nets-around-us

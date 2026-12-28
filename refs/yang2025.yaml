@@ -1,0 +1,16 @@
+key: yang2025
+type: article
+authors: [Man Yang, Bihe Yuan]
+title: "Modification of Aluminum Hydroxide by Ball Milling: A Feasible Method to Obtain High-Efficiency Flame Retardants for Production of High-Performance EVA Composites"
+journal: Materials
+volume: 18
+number: 5
+year: 2025
+pages: "984"
+doi: 10.3390/ma18050984
+url: https://europepmc.org/article/PMC/PMC11901228
+accessed: 2026-12-28
+open: true
+note: "Read in the open text of Europe PMC, licence CC BY 4.0. Aluminium hydroxide loses its water between 243 and 359 degrees Celsius in two steps that run into each other, and the text names AlO(OH) between them."
+uses:
+  M3/03: "The range of temperature in which the hydroxide loses its water."

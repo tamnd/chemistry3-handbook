@@ -33,13 +33,13 @@ say:
     vi: "Hai liên kết ngắn hơn hai liên kết kia. Hãy quay một phần tư vòng."
   way:
     en: "The turn is on its way."
-    vi: "Phép quay đang diễn ra."
+    vi: "Đang quay."
   fits:
     en: "The square covers its old place."
-    vi: "Hình vuông trùng với chỗ cũ."
+    vi: "Hình vuông phủ đúng chỗ cũ."
   other:
     en: "The rectangle does not cover its old place. It has become the other rectangle."
-    vi: "Hình chữ nhật không trùng với chỗ cũ. Nó đã trở thành hình chữ nhật kia."
+    vi: "Hình chữ nhật không phủ đúng chỗ cũ. Nó đã thành hình chữ nhật kia."
 checks:
   - in: {q: -1, go: 0}
     out: {left: 8, level: 116, upright: 84, say: rectangle}

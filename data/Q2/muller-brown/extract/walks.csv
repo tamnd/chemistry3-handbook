@@ -1,13 +1,13 @@
 start_x,start_y,rule,steps,end_x,end_y,end
--1.0,0.8,fixed,160,-0.5582,1.4417,deep valley
--1.0,0.8,search,53,-0.5582,1.4417,deep valley
--1.0,0.8,learned,9,-0.5582,1.4417,deep valley
+-1.0,0.8,fixed,160,-0.5582,1.4417,left valley
+-1.0,0.8,search,53,-0.5582,1.4417,left valley
+-1.0,0.8,learned,9,-0.5582,1.4417,left valley
 -0.75,0.55,fixed,278,-0.0500,0.4667,middle valley
 -0.75,0.55,search,51,-0.0500,0.4667,middle valley
 -0.75,0.55,learned,10,-0.0500,0.4667,middle valley
-0.0,1.5,fixed,141,-0.5582,1.4417,deep valley
-0.0,1.5,search,86,-0.5582,1.4417,deep valley
-0.0,1.5,learned,7,-0.5582,1.4417,deep valley
+0.0,1.5,fixed,141,-0.5582,1.4417,left valley
+0.0,1.5,search,86,-0.5582,1.4417,left valley
+0.0,1.5,learned,7,-0.5582,1.4417,left valley
 0.5,0.5,fixed,271,-0.0500,0.4667,middle valley
 0.5,0.5,search,39,0.6235,0.0280,right valley
 0.5,0.5,learned,15,0.6235,0.0280,right valley

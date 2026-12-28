@@ -1,6 +1,6 @@
 """Q2, Chapter 9, fig:spr-pair. The pair curve of argon with its two numbers."""
 
-from _q2_09 import EPSILON, EXACT, FULL, GREY, HYBRID, SIGMA, arrow, graph, page, pair, through, words
+from _q2_09 import EPSILON, EXACT, FULL, GREY, HYBRID, MARK, SIGMA, arrow, graph, page, pair, through, words
 
 from chb.figlib import figure
 
@@ -16,9 +16,9 @@ def fig(c):
     low = 2 ** (1 / 6) * SIGMA
     assert (round(low, 3), round(pair(low), 2)) == (0.391, -0.98)
     through(c, f, [(0.3 + 0.001 * i, pair(0.3 + 0.001 * i)) for i in range(501)], width=2.0)
-    arrow(c, f(0.3, 0.32), f(SIGMA, 0.32), both=True, color=HYBRID)
-    c.segment(f(SIGMA, 0), f(SIGMA, 0.5), color=HYBRID, width=0.7, dash="dashed")
-    words(c, f(0.3225, 0)[0], f(0, 0.6)[1], "size $\\sigma$", color=HYBRID)
+    c.circle(f(SIGMA, 0), 0.09, color=HYBRID, width=0.6, fill=HYBRID, layer=MARK)
+    c.segment(f(SIGMA + 0.003, 0.04), f(0.368, 0.42), color=HYBRID, width=0.7)
+    words(c, f(0.37, 0)[0], f(0, 0.45)[1], "zero at the size $\\sigma$ = 0.349 nm", pos="right", color=HYBRID)
     arrow(c, f(low, 0), f(low, -EPSILON), both=True, color=EXACT)
     words(c, f(low, 0)[0] + 0.15, f(0, -0.38)[1], "depth $\\varepsilon$", pos="right", color=EXACT)
     words(c, f(0.37, 0)[0], f(0, 1.25)[1], "steep: the atoms push", pos="right")

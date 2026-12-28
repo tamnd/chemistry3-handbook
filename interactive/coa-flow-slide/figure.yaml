@@ -1,0 +1,43 @@
+# T6, chapter 10. The rate at one grain against the speed of the stream. The film lets through the root of the speed (in units of the first
+# speed), and s is what the surface can do in the same units. Dashed: the film with nothing behind it, and the level of the surface.
+# The still picture is figs/T6/t6-10-flow-slide.
+inputs:
+  - key: s
+    label: {en: "What the surface can do", vi: "Khả năng của bề mặt"}
+    min: 0.1
+    max: 4
+    step: 0.1
+    start: 1.5
+  - key: u
+    label: {en: "Speed of the stream", vi: "Tốc độ dòng"}
+    min: 1
+    max: 16
+    step: 1
+    start: 4
+readout:
+  - key: rate
+    label: {en: "Rate", vi: "Tốc độ phản ứng"}
+    digits: 2
+  - key: film
+    label: {en: "The film's part of the resistance, percent", vi: "Phần của màng trong trở lực, phần trăm"}
+    digits: 0
+  - key: gain
+    label: {en: "Gain from twice the speed, percent", vi: "Được thêm khi dòng nhanh gấp đôi, phần trăm"}
+    digits: 1
+say:
+  steep:
+    en: "The film is in charge. Twice the speed shows at once."
+    vi: "Màng quyết định. Dòng nhanh gấp đôi là thấy ngay."
+  bend:
+    en: "Film and surface share the work. A faster stream still helps a little."
+    vi: "Màng và bề mặt cùng có phần. Dòng nhanh hơn vẫn giúp được một ít."
+  flat:
+    en: "The curve is flat. What you measure now is the surface."
+    vi: "Đường cong đã phẳng. Điều đo được bây giờ là của bề mặt."
+checks:
+  - in: {s: 1.5, u: 4}
+    out: {rate: 0.8571428571428572, film: 42.85714285714286, gain: 14.354413870282624, say: bend}
+  - in: {s: 0.1, u: 16}
+    out: {rate: 0.0975609756097561, film: 2.4390243902439024, gain: 0.7195137212473668, say: flat}
+  - in: {s: 4, u: 1}
+    out: {rate: 0.8, film: 80.0, gain: 30.60193748187072, say: steep}

@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 28,143 |
+| undergraduate | 48 | 29,324 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 107,902 |
+| total | 248 | 109,083 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -24,9 +24,9 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,624 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 12,120 |
-| [M Polymers and materials](M-materials.md) | 24 | 10,284 |
-| [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,834 |
-| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,340 |
+| [M Polymers and materials](M-materials.md) | 24 | 10,536 |
+| [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 9,101 |
+| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 14,002 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
 ## Shelves by level
@@ -117,7 +117,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 763 |
 | [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
-### Year 3 (15 volumes, 8,957 pages)
+### Year 3 (15 volumes, 9,666 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -132,12 +132,12 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [B2](B-biochemistry.md#b2-metabolism-and-bioenergetics) | Metabolism and Bioenergetics | B1, P3 |  |  | 640 |
 | [B3](B-biochemistry.md#b3-molecular-biology-for-chemists) | Molecular Biology for Chemists | B1 |  |  | 646 |
 | [M1](M-materials.md#m1-polymer-chemistry) | Polymer Chemistry | O2, P3, P4 |  |  | 624 |
-| [E3](E-environment-food.md#e3-food-chemistry) | Food Chemistry | B1 |  |  | 420 |
+| [E3](E-environment-food.md#e3-food-chemistry) | Food Chemistry | B1 |  |  | 687 |
 | [T2](T-technology.md#t2-transport-phenomena-and-unit-operations) | Transport Phenomena and Unit Operations | T1, P3 | N4 |  | 606 |
-| [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 380 |
-| [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 440 |
+| [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
+| [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 706 |
 
-### Year 4 (14 volumes, 6,040 pages)
+### Year 4 (14 volumes, 6,512 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -150,11 +150,11 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O5](O-organic.md#o5-heterocyclic-chemistry) | Heterocyclic Chemistry | O3 |  |  | 420 |
 | [B4](B-biochemistry.md#b4-chemical-biology) | Chemical Biology | B3, O2 |  |  | 440 |
 | [B5](B-biochemistry.md#b5-medicinal-chemistry) | Medicinal Chemistry | B2, O3 |  |  | 460 |
-| [M2](M-materials.md#m2-solid-state-chemistry) | Solid State Chemistry | I2, P3 | A3 |  | 440 |
+| [M2](M-materials.md#m2-solid-state-chemistry) | Solid State Chemistry | I2, P3 | A3 |  | 692 |
 | [M3](M-materials.md#m3-materials-chemistry) | Materials Chemistry | M1, M2 |  |  | 460 |
 | [E4](E-environment-food.md#e4-geochemistry) | Geochemistry | I1, P3 |  |  | 420 |
 | [T5](T-technology.md#t5-catalysis) | Catalysis | I2, O3 |  |  | 420 |
-| [T6](T-technology.md#t6-chemical-reaction-engineering) | Chemical Reaction Engineering | T2, P4 | C1 |  | 420 |
+| [T6](T-technology.md#t6-chemical-reaction-engineering) | Chemical Reaction Engineering | T2, P4 | C1 |  | 640 |
 
 
 ## Graduate

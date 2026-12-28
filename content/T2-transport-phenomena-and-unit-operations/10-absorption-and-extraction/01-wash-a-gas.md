@@ -53,7 +53,7 @@ Now compare the line with the curve $y^* = Kx$ (@fig:abx-line-above-the-curve). 
 A gas has $y_\mathrm{in}$ = 2 percent of a substance, and it must leave with $y_\mathrm{out}$ = 0.1 percent. The water comes in clean. For each mole of gas you use 1.71 mol of water. What leaves with the water?
 
 *The balance of the whole tower.* The gas loses $0.020 - 0.001 = 0.019$ mol for each mole of gas. This goes into 1.71 mol of water:
-$$ x_\mathrm{out} = \frac{0.019}{1.71} = 0.0111 . $$
+$$ x_\mathrm{out} = \frac{\qty{0.019}{}}{\qty{1.71}{}} = \qty{0.0111}{} . $$
 
 *The line.* It goes from (0, 0.1) at the top to (1.11, 2) at the bottom, in percent.
 

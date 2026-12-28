@@ -60,7 +60,7 @@ There is an ice crystal with no curve and still with a melted part: any piece of
 
 Michael Faraday proposed such a layer in the nineteenth century. Today light can look at the top layers only, and it shows that the first layer of ice has lost its order far below 0 °C. A second one follows near −16 °C. How thick the wet layer is at −2 °C is still a matter of dispute. Measurements of different kinds gave from 2 nm to more than 45 nm [@sanchez2017ice].
 
-This thin layer is a part of the answer to an old question. Ice is slippery, and the weight of a skater is not the reason. P3 Chapter 9 has done that sum: the pressure under a skate lowers the melting point by less than a degree. Ice does not need the skater to have a wet face.
+This thin layer is a part of the answer to an old question. Ice is slippery, and the weight of a skater is not the reason. P3 Chapter 9 has done that sum: the pressure under a skate lowers the melting point by less than a tenth of a degree. Ice does not need the skater to have a wet face.
 
 ::: check chk:crv-gibbs-thomson
 1. The radius of a crystal gets half as large. What happens to the shift of its melting point?

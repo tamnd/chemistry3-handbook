@@ -1,0 +1,15 @@
+key: gonsalvi2002
+type: article
+authors: ["Gonsalvi, Luca", "Adams, Harry", "Sunley, Glenn J.", "Ditzel, Evert", "Haynes, Anthony"]
+title: "Steric and Electronic Effects on the Reactivity of Rh and Ir Complexes Containing P-S, P-P, and P-O Ligands. Implications for the Effects of Chelate Ligands in Catalysis"
+journal: "Journal of the American Chemical Society"
+volume: "124"
+number: "45"
+pages: "13597-13612"
+year: 2002
+doi: 10.1021/ja0176191
+accessed: 2026-12-28
+open: false
+note: "Only the summary was read, in Europe PMC. It says that three holders, dppms among them, make the addition of iodomethane 30 to 50 times faster than in [M(CO)2I2]-, for rhodium and iridium. It names no temperature and no single constant."
+uses:
+  I3/07: "The factor of 30 to 50 between a complex with dppms and the ion, as the summary prints it."

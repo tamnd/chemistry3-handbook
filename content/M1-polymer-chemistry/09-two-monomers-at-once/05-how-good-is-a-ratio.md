@@ -8,13 +8,13 @@ Two numbers foretell the first chains, the drift and the order. That is much for
 
 In 2020 five chemists in Ottawa joined methyl methacrylate with a styrene that has five fluorine atoms on its ring, pentafluorostyrene [@peltekoff2020]. (We did not open a hazard record of this one either. It belongs into trained hands.) They wanted a thin layer that does not conduct, for transistors. On the way they measured seven mixtures and printed the ratios:
 
-$$ r_1 = 3.50 \pm 0.70 , \qquad r_2 = 0.20 \pm 0.21 . $$
+$$ r_1 = \qty{3.50}{} \pm \qty{0.70}{} , \qquad r_2 = \qty{0.20}{} \pm \qty{0.21}{} . $$
 
 Look at the second one. The error is as large as the number. What do you do with such a number? You could leave out the error and compute with 0.20. Many people do. Or you carry the error along.
 
 ::: example ex:cop-error (From an error to a band)
 Take a mixture with 0.10 of the fluorostyrene. With 3.50 and 0.20 the first chains have
-$$ F_1 = \frac{3.50 \times 0.01 + 0.09}{3.50 \times 0.01 + 0.18 + 0.20 \times 0.81} = \frac{0.125}{0.377} = 0.33 . $$
+$$ F_1 = \frac{\qty{3.50}{} \times \qty{0.01}{} + \qty{0.09}{}}{\qty{3.50}{} \times \qty{0.01}{} + \qty{0.18}{} + \qty{0.20}{} \times \qty{0.81}{}} = \frac{\qty{0.125}{}}{\qty{0.377}{}} = \qty{0.33}{} . $$
 
 *Now let* $r_2$ *move inside its error,* from 0 to 0.41. The last term below goes from 0 to 0.332. So $F_1$ goes from 0.58 down to 0.23.
 

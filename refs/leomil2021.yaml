@@ -1,0 +1,14 @@
+key: leomil2021
+type: article
+authors: [Fernanda S. C. Leomil, Marcelo Zoccoler, Rumiana Dimova, Karin A. Riske]
+title: "PoET: automated approach for measuring pore edge tension in giant unilamellar vesicles"
+journal: "Bioinformatics Advances"
+volume: 1
+number: 1
+year: 2021
+pages: "vbab037"
+doi: 10.1093/bioadv/vbab037
+open: true
+note: "CC BY. The open edge of a sheet of a common lipid costs 40.2 with an error of 6.8 piconewtons."
+uses:
+  P8/09: "What the edge of a sheet of lipids costs."

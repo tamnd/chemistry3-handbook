@@ -150,7 +150,7 @@ The first set follows the rule up to about 124 hands, the second one from 59 to 
 
 ::: solution exr:swi-flat-end
 1. For a large weight the share is $1/(1 + w_\mathrm{R}) \approx 1/w_\mathrm{R}$, and $w_\mathrm{R}$ is a constant times the number of hands. So hands times share is one divided by this constant.
-2. First method: 0.88, 0.81, 0.99, 1.8, 6.0, 12.5. Second method: 0.85, 0.53, 0.59, 0.62, 1.8, 1.9. The first set is steady for three lines. The second one is steady from the second to the fourth line. At the end both are too large.
+2. First method: 0.88, 0.81, 0.99, 1.8, 6.0, 12.5. Second method: 0.86, 0.53, 0.58, 0.63, 1.8, 1.9. The first set is steady for three lines. The second one is steady from the second to the fourth line. At the end both are too large.
 3. The products become 0.77, 0.51, 0.37, 0.47, then −0.1 and 3.8. The middle is better and looks like the second method. The last two mean nothing any more, because one takes off as much as there is.
 4. Neither of the two. The first has a scatter as large as its value. In the second one no scatter is given, and it is still above the rule. Measure cells that do not have the gene at all, in the same way and on the same day. What they give is the light of the cells themselves.
 :::

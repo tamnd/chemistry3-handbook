@@ -13,7 +13,7 @@ Kim loại nào cũng có phlogiston ở trong, và chúng trông giống nhau v
 :::
 
 ::: answer chk:phg-translate
-(a) "Cái đinh sắt đã lấy oxygen ra khỏi không khí ẩm." *Nhả ra* đã thành *lấy vào*. (b) "Cây lấy phlogiston từ không khí và làm ra gỗ từ nó." Theo thứ tiếng thứ nhất, gỗ *làm từ* thứ được lấy vào. Theo thứ tiếng thứ hai, cây nhả một thứ ra và giữ lại phần còn lại. Tiến sĩ Franklin viết rằng không khí tốt lại là "vì có thứ bị lấy ra khỏi nó, chứ không phải vì có thứ được thêm vào". Ông đã đổi chỗ hai bên, và ông không thể biết điều đó.
+(a) "Cái đinh sắt đã lấy oxygen ra khỏi không khí ẩm." *Nhả ra* đã thành *lấy vào*. (b) "Cây lấy phlogiston từ không khí và làm ra gỗ từ nó." Theo thứ tiếng thứ nhất, gỗ *làm từ* thứ được lấy vào. Theo thứ tiếng thứ hai, cây nhả một thứ ra và giữ lại phần còn lại. Tiến sĩ Franklin viết rằng không khí tốt lại là "nhờ bớt đi một thứ gì đó, chứ không phải nhờ thêm vào". Ông đã đổi chỗ hai bên, và ông không thể biết điều đó.
 :::
 
 ::: answer chk:phg-lomonosov
@@ -106,7 +106,7 @@ Dành cho lời giải của @exr:phg-magnesium. Phần tăng trọn vẹn của
 
 ::: solution exr:phg-diary
 1. Trang web, bộ bách khoa, một người dịch sang tiếng Anh, một bản in, các ghi chép của Lomonosov. Chúng ta biết hai chặng đầu và chương này. Chúng ta không biết người dịch, và chưa nhìn thấy bản in hay các ghi chép.
-2. Nó đúng với cả cái bình kín, và sai với kim loại, thứ nặng thêm. Đây là chỗ lỡ lời của Lomonosov, của người dịch, hay "kim loại đã đốt" nghĩa là mọi thứ ở trong bình? Ta sẽ hỏi xin câu ấy bằng thứ tiếng ban đầu.
+2. Nó đúng với cả cái bình kín, và sai với kim loại, thứ nặng thêm. Đây là chỗ lỡ lời của Lomonosov, của người dịch, hay "kim loại đã cháy" nghĩa là mọi thứ ở trong bình? Ta sẽ hỏi xin câu ấy bằng thứ tiếng ban đầu.
 3. Với kết quả: các trọng lượng và cỡ của cái bình, hoặc có người làm lại. Với ngày tháng: một tờ giấy chưa rời kho lưu trữ từ năm 1756, hoặc bản báo cáo của Viện Hàn lâm có ghi ngày.
 4. Câu trở thành sai: "Lavoisier là người đầu tiên cân một cái bình kín trước khi mở nó ra". Câu vẫn đúng: "Lavoisier đã in nó ra cùng với con số, và người khác thử lại được". Và một thí nghiệm với kim loại chưa phải là một định luật cho mọi biến đổi.
 5. Chẳng hạn: "Lomonosov đã nghĩ ra lần cân đúng và nói rằng ông đã làm nó năm 1756, nhưng ông không in ra. Lavoisier đã in các con số của cùng lần cân ấy, tìm ra phần không khí bị thiếu, và làm cho người khác đi tiếp từ đó."
