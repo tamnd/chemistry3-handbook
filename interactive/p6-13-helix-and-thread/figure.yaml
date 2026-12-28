@@ -17,20 +17,20 @@ inputs:
     start: 10
 readout:
   - key: loose
-    label: {en: "First to last link, loose", vi: "Từ mắt đầu đến mắt cuối, khi lỏng"}
+    label: {en: "First to last link, loose", vi: "Từ mắt xích đầu đến mắt xích cuối, khi lỏng"}
     unit: "Å"
     digits: 1
   - key: wound
-    label: {en: "First to last link, wound", vi: "Từ mắt đầu đến mắt cuối, khi xoắn"}
+    label: {en: "First to last link, wound", vi: "Từ mắt xích đầu đến mắt xích cuối, khi xoắn"}
     unit: "Å"
     digits: 1
 say:
   side:
     en: "Right the ten links are wound. A dashed line is a hydrogen bond, from a link to the fourth one after it."
-    vi: "Bên phải, mười mắt đã xoắn lại. Đường gạch là một liên kết hydrogen, từ một mắt đến mắt thứ tư kế sau."
+    vi: "Bên phải, mười mắt xích đã xoắn lại. Đường gạch là một liên kết hydrogen, từ một mắt xích đến mắt xích thứ tư sau nó."
   along:
     en: "You look along the axis of the helix. The links go round in a circle, and after 3.6 links one turn is complete."
-    vi: "Bạn đang nhìn dọc theo trục của xoắn. Các mắt đi vòng theo một đường tròn, cứ 3,6 mắt là hết một vòng."
+    vi: "Bạn đang nhìn dọc theo trục của xoắn. Các mắt xích đi vòng theo một đường tròn, cứ 3,6 mắt xích là hết một vòng."
 # By another way: the two distances from the places, computed in Python.
 checks:
   - in: {turn: 20, tilt: 10}
