@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t4-10-ratio-and-value from figs/T4/t4-10-ratio-and-value.py, function views; fig:ole-ratio-and-value -->
-<metadata id="m3-figure">{"name": "t4-10-ratio-and-value", "source": "figs/T4/t4-10-ratio-and-value.py", "function": "views", "labels": ["fig:ole-ratio-and-value"], "sha256": "4685ab7e8a827993d967950535045befe9ad0d5dd62308241ba04d7feb673cf9", "kind": "graph", "alt": "A curve that climbs steeply and then flattens. At a ratio of 1 a tonne is worth 800 dollars, at 4 it is 920, at 10 it is 964, at 16 it is 976 and at 24 it is 984. A dashed line at 1000 dollars is the pure straight product."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-ratio-and-value", "source": "figs/T4/t4-10-ratio-and-value.py", "function": "views", "labels": ["fig:ole-ratio-and-value"], "sha256": "2df280b0b90af7fb2e0db8dac0940738eca37914fb85ea05712e23671f4aa56b", "kind": "graph", "alt": "A curve that climbs steeply and then flattens. At a ratio of 1 a tonne is worth 800 dollars, at 4 it is 920, at 10 it is 964, at 16 it is 976 and at 24 it is 984. A dashed line at 1000 dollars is the pure straight product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

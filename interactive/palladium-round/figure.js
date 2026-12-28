@@ -23,7 +23,7 @@ chbFigure("palladium-round", (function () {
       }
       // the wheel, clockwise from the top: free metal, ethene on it, chain on it, metal without charge
       [[66, 20], [-20, -46], [226, 200], [160, 114]].forEach(function (a, j) { arc(a[0], a[1], v.step > 0 && (v.step - 1) % 4 === j); });
-      [["Pd²⁺", ""], ["CH₂=CH₂", vi ? "trên Pd²⁺" : "on Pd²⁺"], ["HO–CH₂–CH₂–Pd", vi ? "điện tích +2" : "charge +2"], ["Pd⁰", ""]].forEach(function (w, j) {
+      [["Pd²⁺", ""], ["CH₂=CH₂", vi ? "trên Pd²⁺" : "on Pd²⁺"], ["HO-CH₂-CH₂-Pd", vi ? "điện tích +2" : "charge +2"], ["Pd⁰", ""]].forEach(function (w, j) {
         var p = at(90 - 90 * j), on = j === k, rx = j === 2 ? 72 : j === 1 ? 46 : 34;
         out.push('<ellipse cx="' + t.f2(p[0]) + '" cy="' + t.f2(p[1]) + '" rx="' + rx + '" ry="22" fill="' + PLUM + '" fill-opacity="' + (on ? 0.2 : 0) + '" stroke="' + (on ? PLUM : "none") + '"/>');
         words(p[0], p[1] + (w[1] ? -2 : 5), w[0], 14); if (w[1]) { words(p[0], p[1] + 14, w[1], 12); }
@@ -36,7 +36,7 @@ chbFigure("palladium-round", (function () {
       // the two electrons, in the middle, with their holder
       for (i = 0; i < 2; i++) { out.push('<circle cx="' + (X - 9 + 18 * i) + '" cy="' + (Y - 12) + '" r="6" ' + ink("fill", k === 0 && v.step ? BROWN : k === 3 ? PLUM : "#0F6868") + "/>"); }
       words(X, Y + 12, vi ? "hai electron ở" : "two electrons:", 12);
-      words(X, Y + 29, (vi ? { start: "ethene", copper: "hai ion đồng", cloud: "ethene", bond: "liên kết C–Pd", metal: "palladium" } : { start: "ethene", copper: "two coppers", cloud: "ethene", bond: "bond C–Pd", metal: "palladium" })[m.say], 14);
+      words(X, Y + 29, (vi ? { start: "ethene", copper: "hai ion đồng", cloud: "ethene", bond: "liên kết C-Pd", metal: "palladium" } : { start: "ethene", copper: "two coppers", cloud: "ethene", bond: "bond C-Pd", metal: "palladium" })[m.say], 14);
       return out.join("");
     }
   };

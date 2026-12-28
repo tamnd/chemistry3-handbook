@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t4-10-heat-must-get-out from figs/T4/t4-10-heat-must-get-out.py, function views; fig:ole-heat-must-get-out -->
-<metadata id="m3-figure">{"name": "t4-10-heat-must-get-out", "source": "figs/T4/t4-10-heat-must-get-out.py", "function": "views", "labels": ["fig:ole-heat-must-get-out"], "sha256": "276d63fb1df77d99b44500eaef7e3d67867364d6e3f79890a3a2393305059c95", "kind": "drawing", "alt": "Three panels with red wavy arrows for the heat. Left a long thin tube that goes to and fro, with the heat leaving through its wall. Middle a vessel with a bed of grains, gas blown in from below and a cooler outside. Right a vessel in which grains swim in a liquid, with the heat leaving through the wall."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-heat-must-get-out", "source": "figs/T4/t4-10-heat-must-get-out.py", "function": "views", "labels": ["fig:ole-heat-must-get-out"], "sha256": "9aa44c62704dfce97592784113e481030915494cb505caeb5e8f4707d72b37ed", "kind": "drawing", "alt": "Three panels with red wavy arrows for the heat. Left a long thin tube that goes to and fro, with the heat leaving through its wall. Middle a vessel with a bed of grains, gas blown in from below and a cooler outside. Right a vessel in which grains swim in a liquid, with the heat leaving through the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

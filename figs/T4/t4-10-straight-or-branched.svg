@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-10-straight-or-branched from figs/T4/t4-10-straight-or-branched.py, function views; fig:ole-straight-or-branched -->
-<metadata id="m3-figure">{"name": "t4-10-straight-or-branched", "source": "figs/T4/t4-10-straight-or-branched.py", "function": "views", "labels": ["fig:ole-straight-or-branched"], "sha256": "b14864f23c941d1f1d10777cef70460473229831338198fed9ca04581176a11f", "kind": "drawing", "alt": "Propene on the left, with carbon monoxide and hydrogen on two arrows. Above butanal: the new carbon atom stands at the end of a straight chain. Below 2-methylpropanal: the new carbon atom stands on the middle carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-straight-or-branched", "source": "figs/T4/t4-10-straight-or-branched.py", "function": "views", "labels": ["fig:ole-straight-or-branched"], "sha256": "ffc38b889f843d5c4beccd40ca6f12c7a0551e31fd75f0605b0095fa589e7364", "kind": "drawing", "alt": "Propene on the left, with carbon monoxide and hydrogen on two arrows. Above butanal: the new carbon atom stands at the end of a straight chain. Below 2-methylpropanal: the new carbon atom stands on the middle carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

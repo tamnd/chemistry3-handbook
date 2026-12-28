@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t4-10-silver-holds-one-oxygen from figs/T4/t4-10-silver-holds-one-oxygen.py, function views; fig:ole-silver-holds-one-oxygen -->
-<metadata id="m3-figure">{"name": "t4-10-silver-holds-one-oxygen", "source": "figs/T4/t4-10-silver-holds-one-oxygen.py", "function": "views", "labels": ["fig:ole-silver-holds-one-oxygen"], "sha256": "c8139e6f4206298be0236c55bfb1d8926283d36375da009780ce5c53ff77d2d0", "kind": "drawing", "alt": "Three frames in a row with a surface of silver beads. An oxygen molecule lands and splits. An ethene comes to one of the oxygen atoms. A ring of two carbon atoms and one oxygen atom leaves. A fourth frame below shows an ethene that stays among many oxygen atoms and ends as carbon dioxide and water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-silver-holds-one-oxygen", "source": "figs/T4/t4-10-silver-holds-one-oxygen.py", "function": "views", "labels": ["fig:ole-silver-holds-one-oxygen"], "sha256": "b06c7a28a9a42051587a42f2349ebfbe9b4290626ef45adb26ae57d2af17f22e", "kind": "drawing", "alt": "Three frames in a row with a surface of silver beads. An oxygen molecule lands and splits. An ethene comes to one of the oxygen atoms. A ring of two carbon atoms and one oxygen atom leaves. A fourth frame below shows an ethene that stays among many oxygen atoms and ends as carbon dioxide and water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

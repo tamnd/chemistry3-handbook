@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.93pt" height="234.07pt" viewBox="0 0 377.93 234.07">
 <!-- figure t4-10-bag-pipe-film from figs/T4/t4-10-bag-pipe-film.py, function views; fig:ole-bag-pipe-film -->
-<metadata id="m3-figure">{"name": "t4-10-bag-pipe-film", "source": "figs/T4/t4-10-bag-pipe-film.py", "function": "views", "labels": ["fig:ole-bag-pipe-film"], "sha256": "2cc79a21347ada48ffb66d09676e963930baa013f6b030799de458deee32237f", "kind": "graph", "alt": "Four rows. A thin soft bag of LDPE has a density of 0.920 and 49 percent crystal, a film round a pallet of LLDPE 0.918 and 47 percent, a gas pipe 0.935 and 59 percent, a water pipe of HDPE 0.955 and 72 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-bag-pipe-film", "source": "figs/T4/t4-10-bag-pipe-film.py", "function": "views", "labels": ["fig:ole-bag-pipe-film"], "sha256": "a1a4cc54a2f9734ec846696cddd64f1b8792254038796be7bb70a99f6a3d41b5", "kind": "graph", "alt": "Four rows. A thin soft bag of LDPE has a density of 0.920 and 49 percent crystal, a film round a pallet of LLDPE 0.918 and 47 percent, a gas pipe 0.935 and 59 percent, a water pipe of HDPE 0.955 and 72 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

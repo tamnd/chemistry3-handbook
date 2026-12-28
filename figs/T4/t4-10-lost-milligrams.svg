@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="241.27pt" viewBox="0 0 370.67 241.27">
 <!-- figure t4-10-lost-milligrams from figs/T4/t4-10-lost-milligrams.py, function views; fig:ole-lost-milligrams -->
-<metadata id="m3-figure">{"name": "t4-10-lost-milligrams", "source": "figs/T4/t4-10-lost-milligrams.py", "function": "views", "labels": ["fig:ole-lost-milligrams"], "sha256": "f08eeb0a1a6d386b563091585ead02f3ee87e52ea02519649b5166c3ac119212", "kind": "graph", "alt": "Two parallel rising lines on scales in steps of ten. The loss goes from one part in a thousand million to one in a million. At one in a million the price of 2024 gives 148 dollars for a tonne, the price of 2021 gives 651. At one in a thousand million it is 0.15 and 0.65 dollars."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-lost-milligrams", "source": "figs/T4/t4-10-lost-milligrams.py", "function": "views", "labels": ["fig:ole-lost-milligrams"], "sha256": "a2d7f3e6b2fa79bde95cc572061fd8a99f1d4ea2bd60ab8d93241c900a36b22b", "kind": "graph", "alt": "Two parallel rising lines on scales in steps of ten. The loss goes from one part in a thousand million to one in a million. At one in a million the price of 2024 gives 148 dollars for a tonne, the price of 2021 gives 651. At one in a thousand million it is 0.15 and 0.65 dollars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

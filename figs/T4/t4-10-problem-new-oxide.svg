@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t4-10-problem-new-oxide from figs/T4/t4-10-problem-new-oxide.py, function views; fig:ole-problem-new-oxide -->
-<metadata id="m3-figure">{"name": "t4-10-problem-new-oxide", "source": "figs/T4/t4-10-problem-new-oxide.py", "function": "views", "labels": ["fig:ole-problem-new-oxide"], "sha256": "b073247bad38a9354bffa47fb4d97dba0f39a84dd72397f3003a20e25f9ea6cb", "kind": "graph", "alt": "Two curves of the cost against the share that reacts in one pass, from 4 to 30 percent. Both fall first and then rise. The old silver has its lowest point at about 0.12 with 953 dollars. The new silver lies lower everywhere and is flat, with its lowest point near 0.17."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-problem-new-oxide", "source": "figs/T4/t4-10-problem-new-oxide.py", "function": "views", "labels": ["fig:ole-problem-new-oxide"], "sha256": "1cdd5daab5c1427111be51f0c6607921dd19b7a1e7e2f032d29b8cac1e263183", "kind": "graph", "alt": "Two curves of the cost against the share that reacts in one pass, from 4 to 30 percent. Both fall first and then rise. The old silver has its lowest point at about 0.12 with 953 dollars. The new silver lies lower everywhere and is flat, with its lowest point near 0.17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

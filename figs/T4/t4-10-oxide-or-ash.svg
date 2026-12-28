@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure t4-10-oxide-or-ash from figs/T4/t4-10-oxide-or-ash.py, function views; fig:ole-oxide-or-ash -->
-<metadata id="m3-figure">{"name": "t4-10-oxide-or-ash", "source": "figs/T4/t4-10-oxide-or-ash.py", "function": "views", "labels": ["fig:ole-oxide-or-ash"], "sha256": "04512c344a7a384a2ddd94217186bbd3e419bc3c62e0a0263313e977d07bd0b8", "kind": "graph", "alt": "In the middle ethene with oxygen at height 0. To the left a low hill leads to the ring at minus 105 kilojoules per mole. To the right a higher hill leads down to carbon dioxide and water at minus 1323."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-oxide-or-ash", "source": "figs/T4/t4-10-oxide-or-ash.py", "function": "views", "labels": ["fig:ole-oxide-or-ash"], "sha256": "73042507d589922497d33d4b7e69319f444eef5d40707537f7c9487d58397ad3", "kind": "graph", "alt": "In the middle ethene with oxygen at height 0. To the left a low hill leads to the ring at minus 105 kilojoules per mole. To the right a higher hill leads down to carbon dioxide and water at minus 1323."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

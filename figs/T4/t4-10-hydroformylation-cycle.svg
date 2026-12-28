@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t4-10-hydroformylation-cycle from figs/T4/t4-10-hydroformylation-cycle.py, function views; fig:ole-hydroformylation-cycle -->
-<metadata id="m3-figure">{"name": "t4-10-hydroformylation-cycle", "source": "figs/T4/t4-10-hydroformylation-cycle.py", "function": "views", "labels": ["fig:ole-hydroformylation-cycle"], "sha256": "78c01f97e16f08521e4dad439c16c6988d1571eb9d29e4cae8f576d139a631cf", "kind": "drawing", "alt": "A ring of five stations. Rhodium with a hydrogen atom; the same with propene beside it; rhodium bound to the end of a chain of three carbon atoms; a carbon monoxide between rhodium and chain; two hydrogen atoms on the rhodium. Propene, carbon monoxide and hydrogen come in, and butanal leaves."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-hydroformylation-cycle", "source": "figs/T4/t4-10-hydroformylation-cycle.py", "function": "views", "labels": ["fig:ole-hydroformylation-cycle"], "sha256": "35c8dd558fd07bae402db512889e956d81bb3a906f70839dc511c230b90d0df2", "kind": "drawing", "alt": "A ring of five stations. Rhodium with a hydrogen atom; the same with propene beside it; rhodium bound to the end of a chain of three carbon atoms; a carbon monoxide between rhodium and chain; two hydrogen atoms on the rhodium. Propene, carbon monoxide and hydrogen come in, and butanal leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

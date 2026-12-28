@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="162.07pt" viewBox="0 0 339.92 162.07">
 <!-- figure t4-10-check-which-route from figs/T4/t4-10-check-which-route.py, function views; fig:ole-check-which-route -->
-<metadata id="m3-figure">{"name": "t4-10-check-which-route", "source": "figs/T4/t4-10-check-which-route.py", "function": "views", "labels": ["fig:ole-check-which-route"], "sha256": "81af31984ed4949f7e5b69def7a0d88554369825eaf9d4338a6272f54ffe4f92", "kind": "graph", "alt": "Two bars. By its equation route X takes 1.25 tonnes of raw material for 1 tonne of product and 0.25 tonnes of rest, with a yield of 60 percent. Route Y takes 1.625 tonnes for 1 tonne of product and 0.625 tonnes of rest, with a yield of 95 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-check-which-route", "source": "figs/T4/t4-10-check-which-route.py", "function": "views", "labels": ["fig:ole-check-which-route"], "sha256": "0ba866c025471531e1675010a477d63ef0ef99393eba8ec8389ab33986455bcd", "kind": "graph", "alt": "Two bars. By its equation route X takes 1.25 tonnes of raw material for 1 tonne of product and 0.25 tonnes of rest, with a yield of 60 percent. Route Y takes 1.625 tonnes for 1 tonne of product and 0.625 tonnes of rest, with a yield of 95 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
