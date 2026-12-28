@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.1pt" height="239.63pt" viewBox="0 0 365.1 239.63">
 <!-- figure e2-14-feared-and-counted from figs/E2/e2-14-graphs.py, function feared; fig:jdg-guess -->
-<metadata id="m3-figure">{"name": "e2-14-feared-and-counted", "source": "figs/E2/e2-14-graphs.py", "function": "feared", "labels": ["fig:jdg-guess"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "a53632f368f483ad1221b5acfad103f1598483f6163bfd12ebeb2ba0e1193130", "alt": "Seventeen dots on two scales of powers of ten. A dashed line shows where the guess equals the count. Botulism, measles, tornado and flood lie above it. Stroke, diabetes, stomach cancer and heart disease lie far below it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-feared-and-counted", "source": "figs/E2/e2-14-graphs.py", "function": "feared", "labels": ["fig:jdg-guess"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "1e9e6d9f900277152e04f85d537690cd04fa5af3a53743d36fbe75b440afd131", "alt": "Seventeen dots on two scales of powers of ten. A dashed line shows where the guess equals the count. Botulism, measles, tornado and flood lie above it. Stroke, diabetes, stomach cancer and heart disease lie far below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

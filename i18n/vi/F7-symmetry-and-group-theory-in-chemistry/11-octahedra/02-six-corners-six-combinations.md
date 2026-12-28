@@ -40,7 +40,7 @@ Một tổ hợp thích ứng đối xứng của các đám mây thuộc mọi 
 ::: derivation der:oct-six-combinations (Sáu tổ hợp mà không cần tổng dài) {lean="none: giá trị của sáu hàm ở sáu chỗ, kiểm tra ngay trên trang này"}
 **Kim loại chỉ đường.** Kim loại có orbital thuộc cả ba hàng: s là $\mathrm{a_{1g}}$, ba orbital p là $\mathrm{t_{1u}}$, và hai trong các orbital d là $\mathrm{e_g}$. Hãy lấy một orbital và đi đến sáu chỗ của các phối tử. Ở mỗi chỗ, ghi lại giá trị của hàm. Sáu con số ấy là một hình mẫu trên các phối tử.
 
-**Hình mẫu thuộc cùng một hàng.** Một phép đưa hàm đến những chỗ khác, và đưa các phối tử đến cũng những chỗ ấy. Vậy hình mẫu làm điều mà hàm làm.
+**Hình mẫu thuộc cùng một hàng.** Một phép đưa hàm đến những chỗ khác, và đưa các phối tử đến chính những chỗ ấy. Vậy hình mẫu làm điều mà hàm làm.
 
 **Các con số,** theo thứ tự $z$, $-z$, $x$, $-x$, $y$, $-y$:
 
@@ -114,7 +114,7 @@ Hãy đếm các mức cho đến $\mathrm{t_{2g}}$. Sáu mức giữ các liên
 Chín chỗ: sáu cho các liên kết và ba cho các electron của kim loại.
 :::
 
-Nếu mức tiếp theo nằm cao, thì phức chất có 18 electron có mọi chỗ thấp đều đầy và mọi chỗ cao đều trống. Nhiều hợp chất của kim loại với carbon monoxide đếm được 18. Nhưng đó không phải là định luật. Cũng cuốn sách kể ra những trường hợp tốt đã nêu ba hợp chất có 17, 19 và 20 electron [@libretextssaitocarbonyls2024]. Nếu các phối tử chỉ đẩy một chút, cặp ở trên nằm thấp và cũng có thể giữ electron. Ion nickel với sáu phân tử nước có tám electron d, hai trong số đó nằm ở cặp phía trên (@sec:cfs-sorted).
+Nếu mức tiếp theo nằm cao, thì phức chất có 18 electron có mọi chỗ thấp đều đầy và mọi chỗ cao đều trống. Nhiều hợp chất của kim loại với carbon monoxide đếm được 18. Nhưng đó không phải là định luật. Chính cuốn sách kể ra những trường hợp tốt ấy đã nêu ba hợp chất có 17, 19 và 20 electron [@libretextssaitocarbonyls2024]. Nếu các phối tử chỉ đẩy một chút, cặp ở trên nằm thấp và cũng có thể giữ electron. Ion nickel với sáu phân tử nước có tám electron d, hai trong số đó nằm ở cặp phía trên (@sec:cfs-sorted).
 
 ::: example ex:oct-sf6-without-d (Sáu liên kết và bốn người bạn)
 Trong sulfur hexafluoride, $\ce{SF6}$, sáu nguyên tử fluorine đứng quanh một nguyên tử sulfur. Cả sáu liên kết đều bằng nhau. Sáu liên kết giữ mười hai electron. Sulfur có buộc phải dùng orbital d không?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p8-08-look-here-first from figs/P8/p8-08-look-here-first.py, function look; fig:mcl-look-here-first -->
-<metadata id="m3-figure">{"name": "p8-08-look-here-first", "source": "figs/P8/p8-08-look-here-first.py", "function": "look", "labels": ["fig:mcl-look-here-first"], "sha256": "506ae452619549933e77ac160687b5e1954b229be8c9622d9f7cc5ad4d7aed0a", "kind": "drawing", "alt": "How to read the figures. A large surfactant: a red ball with a minus is the head that water holds, and a yellow zigzag is the tail that water does not hold. A small white ball with a plus is its sodium ion. In a blue field of water there are a single molecule on the left and a ball of eighteen on the right, heads outside."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-look-here-first", "source": "figs/P8/p8-08-look-here-first.py", "function": "look", "labels": ["fig:mcl-look-here-first"], "sha256": "f9514596f574e26c31dd30e0a0ada2e356d3da7a7f12d621def7f54bd99d440b", "kind": "drawing", "alt": "How to read the figures. A large surfactant: a red ball with a minus is the head that water holds, and a yellow zigzag is the tail that water does not hold. A small white ball with a plus is its sodium ion. In a blue field of water there are a single molecule on the left and a ball of eighteen on the right, heads outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

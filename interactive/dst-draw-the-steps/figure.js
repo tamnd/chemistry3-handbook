@@ -46,7 +46,7 @@ chbFigure("dst-draw-the-steps", (function () {
       });
       out.push('<path class="axis" fill="none" d="M' + d.join("L") + '"/>');
       [v.d, FEED, v.b].forEach(function (x) { out.push('<circle class="dot" r="3.5" cx="' + across(x).toFixed(1) + '" cy="' + up(x).toFixed(1) + '"/>'); });
-      out.push(text("lab", LEFT - 28, 20, vi ? "y, phần của A trong hơi" : "y, share of A in the vapour", "start"), text("lab", LEFT + SIDE / 2, base + 38, vi ? "x, phần của A trong chất lỏng" : "x, share of A in the liquid"));
+      out.push(text("lab", LEFT - 28, 20, vi ? "y, phần mol của A trong hơi" : "y, share of A in the vapour", "start"), text("lab", LEFT + SIDE / 2, base + 38, vi ? "x, phần mol của A trong chất lỏng" : "x, share of A in the liquid"));
       [[325, vi ? "số bậc" : "stages", c.count === null ? 1 : Math.min(c.count / 40, 1), c.count === null ? "∞" : t.num(c.count, 1)],
         [395, vi ? "nhiệt, kJ" : "heat, kJ", m.heat / 145, t.num(m.heat, 0)]].forEach(function (b) {
         out.push('<rect class="fill-soft" x="' + (b[0] - 16) + '" y="' + (base - 200 * b[2]).toFixed(1) + '" width="32" height="' + (200 * b[2]).toFixed(1) + '"/>');

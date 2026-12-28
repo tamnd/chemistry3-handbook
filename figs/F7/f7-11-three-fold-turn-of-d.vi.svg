@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f7-11-three-fold-turn-of-d from figs/F7/f7-11-three-fold-turn-of-d.py, function ring; fig:oct-three-fold -->
-<metadata id="m3-figure">{"name": "f7-11-three-fold-turn-of-d", "source": "figs/F7/f7-11-three-fold-turn-of-d.py", "function": "ring", "labels": ["fig:oct-three-fold"], "sha256": "f1f4e934cc7175eeecbb3b4ea425a2904a76b9845e08a9cb25847f6e9fe3777b", "kind": "orbital", "sidecar": "8de0cd9936ce5698f4e84276b5b0e884c037ab199df83a38bc67084be2e8882c", "alt": "Left: the three clover leaves xy, yz and xz stand in a ring, with an arrow from each to the next one. Right: the clover leaf x squared minus y squared goes under the same turn to the leaf y squared minus z squared. This leaf is written as minus one half of x squared minus y squared and minus one half of z squared."}</metadata>
+<metadata id="m3-figure">{"name": "f7-11-three-fold-turn-of-d", "source": "figs/F7/f7-11-three-fold-turn-of-d.py", "function": "ring", "labels": ["fig:oct-three-fold"], "sha256": "f1f4e934cc7175eeecbb3b4ea425a2904a76b9845e08a9cb25847f6e9fe3777b", "kind": "orbital", "sidecar": "5c5c1b709d515d0fd27b654b844750422007e03193c91d96280227faab038289", "alt": "Left: the three clover leaves xy, yz and xz stand in a ring, with an arrow from each to the next one. Right: the clover leaf x squared minus y squared goes under the same turn to the leaf y squared minus z squared. This leaf is written as minus one half of x squared minus y squared and minus one half of z squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

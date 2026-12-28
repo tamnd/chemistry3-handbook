@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.77pt" height="208.87pt" viewBox="0 0 347.77 208.87">
 <!-- figure p8-08-real-ball from figs/P8/p8-08-real-ball.py, function ball; fig:mcl-real-ball -->
-<metadata id="m3-figure">{"name": "p8-08-real-ball", "source": "figs/P8/p8-08-real-ball.py", "function": "ball", "labels": ["fig:mcl-real-ball"], "sha256": "6e48f5d8e7e0b5b80cd52800332b036c9d7df0fef10e0c6e64c242a2c7c22521", "kind": "molecule-3d", "alt": "Two views of one model ball. Left, the whole ball: sixty red heads lie on the outside with gaps, and yellow tails show between them. Right, the front half is taken away: the tails fill the inside like tangled yarn, and none of them runs straight to the middle."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-real-ball", "source": "figs/P8/p8-08-real-ball.py", "function": "ball", "labels": ["fig:mcl-real-ball"], "sha256": "762fb1f4489a6e42dc49a55f944a551a1ad6ae2eae60b290b12318364b7f181a", "kind": "molecule-3d", "alt": "Two views of one model ball. Left, the whole ball: sixty red heads lie on the outside with gaps, and yellow tails show between them. Right, the front half is taken away: the tails fill the inside like tangled yarn, and none of them runs straight to the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

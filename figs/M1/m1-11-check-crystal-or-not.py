@@ -5,7 +5,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-11-check-crystal-or-not", size=(FULL, 2.6), aspect="auto", kind="drawing",
-        alt="Three boxes A, B and C with three chains each. In A all beads are above the line. In B they are on both sides. In C they are above the line, and some are large orange squares.")
+        alt="Three boxes A, B and C with three chains each. In A all beads are above the line. In B they are on both sides. In C they are above the line, and some are large brown squares.")
 def check_crystal_or_not(c):
     page(c, FULL, 2.6)
     for x0, name, rows_ in ((0.2, "A", ("uuuuuuu", "uuuuuuu", "uuuuuuu")), (4.7, "B", ("uduuddu", "dduduud", "uududdd")), (9.2, "C", ("uuuuuuu", "uuuuuuu", "uuuuuuu"))):

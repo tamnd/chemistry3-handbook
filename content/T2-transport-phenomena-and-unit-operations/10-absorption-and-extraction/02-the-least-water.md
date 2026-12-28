@@ -25,7 +25,7 @@ $$ \left(\frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\right)_\mathrm{min} = \frac
 3. Put the largest $x_\mathrm{out}$ into the balance and divide. Less liquid would have to hold more than it can.
 :::
 
-This is the same edge as the least reflux in Chapter 8. There a line that touched meant a tower without an end, and here it does too. Take care of one word in the theorem: the curve has to be straight. If it bends, the line can touch it in the middle of the tower, and you have to look at the picture.
+This is the same edge as the least reflux in Chapter 9. There a line that touched meant a tower without an end, and here it does too. Take care of one word in the theorem: the curve has to be straight. If it bends, the line can touch it in the middle of the tower, and you have to look at the picture.
 
 ## Count the stages {#sec:abx-stages}
 
@@ -64,10 +64,10 @@ Look at @fig:abx-kremser-chart. With $\Phi$ = 2 each stage more halves the rest,
 A gas has 2 percent of a substance, and 0.1 percent may stay. The water is clean, and $K$ = 1.2. How much water, and how many stages?
 
 *The least water.*
-$$ \left(\frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\right)_\mathrm{min} = \frac{0.020 - 0.001}{0.020/1.2 - 0} = 1.14 . $$
+$$ \left(\frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\right)_\mathrm{min} = \frac{\qty{0.020}{} - \qty{0.001}{}}{\qty{0.020}{}/\qty{1.2}{} - 0} = \qty{1.14}{} . $$
 
 *One amount in full.* Take 1.5 times the least, 1.71 mol for each mole of gas. Then $\Phi = 1.71/1.2 = 1.425$. The gas has to fall by the factor 20:
-$$ N = \frac{\ln(0.298\times20 + 0.702)}{\ln 1.425} = \frac{1.90}{0.354} = 5.4 . $$
+$$ N = \frac{\ln(\qty{0.298}{}\times20 + \qty{0.702}{})}{\ln \qty{1.425}{}} = \frac{\qty{1.90}{}}{\qty{0.354}{}} = \qty{5.4}{} . $$
 
 *The others* go in the same way.
 

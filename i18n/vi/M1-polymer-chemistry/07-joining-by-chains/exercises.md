@@ -37,7 +37,7 @@ Một cái bình có một phần tư lượng chất khơi mào của @ex:rdc-l
 :::
 
 ::: figure fig:rdc-problem-mayo {fig=m1-07-problem-mayo-line width=1}
-Một đường thẳng Mayo. Các con số là bịa ra.
+Một đường thẳng Mayo. Các con số do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:rdc-pause {level=2 kind=context}

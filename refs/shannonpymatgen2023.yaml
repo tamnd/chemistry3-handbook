@@ -1,0 +1,12 @@
+key: shannonpymatgen2023
+type: web
+title: "pymatgen, version 2023.9.10: the table of the elements, with the radii of Shannon"
+publisher: Materials Project
+year: 2023
+url: https://github.com/materialsproject/pymatgen/blob/v2023.9.10/pymatgen/core/periodic_table.json
+accessed: 2026-12-28
+open: true
+note: "MIT licence. A file of a program for crystals. Its field Shannon radii is a copy of the table of 1976."
+uses:
+  M2/04: "The first copy of the table of radii."
+  M2/13: "The copy of the table of radii that we read."

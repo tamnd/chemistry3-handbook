@@ -1,0 +1,13 @@
+key: reed1972
+type: article
+authors: [T. B. Reed, M. D. Banus, M. Sjöstrand, P. H. Keesom]
+title: "Superconductivity in Cubic and Monoclinic TiO"
+journal: "Journal of Applied Physics"
+volume: 43
+year: 1972
+pages: "2478-2479"
+doi: 10.1063/1.1661536
+open: false
+note: "Only the abstract was read, for the range of titanium monoxide, from 0.8 to 1.30 oxygen for one titanium."
+uses:
+  M2/10: "The range of titanium monoxide."

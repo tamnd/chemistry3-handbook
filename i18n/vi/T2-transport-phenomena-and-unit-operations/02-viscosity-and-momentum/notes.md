@@ -34,7 +34,7 @@ Bốn bậc của cái ống thường được học thuộc như một sự ki
 
 ## Chương này dẫn đến đâu
 
-Chương 3 có định luật thứ ba cùng dạng, cho nhiệt. Nó điền vào ô trống cuối cùng trên tấm thẻ. Cái màng trở lại ở đó và ở Chương 4, khi có thứ gì đó ngưng tụ hoặc khô đi trên nó. Chương 5 là nhà của số Reynolds. Chương 6 nói về dòng chảy rối, ống dài và bơm, và về những hạt nằm sát nhau đến mức chất lỏng phải tìm đường đi giữa chúng. Chương 11 đặt hạt vào một cái máy quay. Tập P4 dùng định luật Stokes để nối kích thước của phân tử với sự khuếch tán của nó (@eq:cro-stokes-einstein). Tập M1 có những mạch dài làm cho chất lỏng không nghe lời.
+Chương 3 có định luật thứ ba cùng dạng, cho nhiệt. Nó điền vào ô trống cuối cùng trên tấm thẻ. Cái màng trở lại ở đó và ở Chương 4, khi có thứ gì đó ngưng tụ hoặc khô đi trên nó. Chương 5 nói kĩ về số Reynolds. Chương 6 nói về dòng chảy rối, ống dài và bơm, và về những hạt nằm sát nhau đến mức chất lỏng phải tìm đường đi giữa chúng. Chương 11 đặt hạt vào một cái máy quay. Tập P4 dùng định luật Stokes để nối kích thước của phân tử với sự khuếch tán của nó (@eq:cro-stokes-einstein). Tập M1 có những mạch dài làm cho chất lỏng không nghe lời.
 
 ## Các sách khác
 

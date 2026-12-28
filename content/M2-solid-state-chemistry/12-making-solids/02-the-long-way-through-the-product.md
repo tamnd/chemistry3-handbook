@@ -6,7 +6,7 @@ The first layer of spinel lies between the two grains, and it parts them. If not
 
 ## Who walks? {#sec:mks-who-walks}
 
-The two oxides have three kinds of ions: $\ce{Mg^2+}$, $\ce{Al^3+}$ and $\ce{O^2-}$. The oxide ions are the largest ones, and they form the frame of all three crystals. They stay. The small metal ions walk, from one empty place to the next (@def:vac-vacancy).
+The two oxides have three kinds of ions: $\ce{Mg^2+}$, $\ce{Al^3+}$ and $\ce{O^2-}$. The oxide ions are the largest ones, and they form the frame of all three crystals. They stay. Only at the side of the aluminium oxide do their layers shift into another stacking [@li2018spinel]. The small metal ions walk, from one empty place to the next (@def:vac-vacancy).
 
 They walk in *opposite* directions. Magnesium ions go to the side of the aluminium oxide, and aluminium ions go to the side of the magnesium oxide [@li2018spinel]. And they have to keep an account. A magnesium ion carries two charges and an aluminium ion three. If one of each went, each trip would leave one charge too many on one side. A few such trips, and the field would hold everybody back. So three magnesium ions go one way while two aluminium ions go the other way. This makes six charges in each direction (@fig:mks-pass).
 
@@ -20,7 +20,7 @@ $$ \ce{3 Mg^2+ + 4 Al2O3 -> 3 MgAl2O4 + 2 Al^3+} $$ {#eq:mks-right}
 
 At the side of the magnesium oxide one spinel is made, and at the side of the aluminium oxide three. The ions that leave one side are just those that the other side needs. Add the two equations, and all ions cancel. What is left is four times @eq:mks-spinel.
 
-This says something that one could look for. The old border between the grains does not stay in the middle of the new layer. A quarter of the spinel lies on one side of it and three quarters on the other. It follows from the count of charges, and we have found no paper with a measured value that is free to read.
+This says something that one could look for. The old border between the grains does not stay in the middle of the new layer. A quarter of the spinel lies on one side of it and three quarters on the other. It follows from the count of charges, and it was found under the microscope. In layers of more than 10 µm the part on the side of the magnesium oxide was about 25 percent of the whole, and the other part about 75 percent [@li2018spinel].
 
 ## Slower with each step {#sec:mks-root}
 

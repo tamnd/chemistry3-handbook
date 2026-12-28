@@ -35,7 +35,7 @@ $$ \frac{1}{X_\mathrm{n}} = \frac{1}{X_{\mathrm{n},0}} + C\,\frac{[\mathrm{T}]}{
 *Vì sao như vậy.* Mỗi đơn vị nối vào ứng với một số mạch chết nào đó. Khi không có T, các mạch ấy đến từ những cái chết từng đôi, và số mạch cho mỗi đơn vị là $1/X_{\mathrm{n},0}$. Khi có T thì thêm những mạch khác, mỗi lần chuyển một mạch. Các lần chuyển diễn ra với $k_\mathrm{tr}[\mathrm{T}][\mathrm{M}\bullet]$, còn các đơn vị với $k_\mathrm{p}[\mathrm{M}][\mathrm{M}\bullet]$. Tỉ số của chúng là số hạng cuối. Các mạch đang sống triệt tiêu.
 
 ::: figure fig:rdc-mayo-line {fig=m1-07-transfer-cuts-the-length width=1}
-Đường thẳng Mayo cho ba giá trị của $C$. Độ cao ở 0 là mạch khi không có T, và độ dốc là $C$. Vẽ từ định luật với các con số bịa ra, vì chúng tôi chưa mở bài báo nào có số đo.
+Đường thẳng Mayo cho ba giá trị của $C$. Độ cao ở 0 là mạch khi không có T, và độ dốc là $C$. Vẽ từ định luật với các con số do chúng tôi đặt ra, vì chúng tôi chưa mở bài báo nào có số đo.
 :::
 
 ::: example ex:rdc-mayo (Ngắn bằng một nửa)
@@ -43,7 +43,7 @@ Một cái bình cho những mạch có 500 đơn vị. Chất T có $C = 2$. C�
 
 $1/250 - 1/500 = 0{,}002$. Vậy $[\mathrm{T}]/[\mathrm{M}] = 0{,}002/2 = 0{,}001$.
 
-*Nhìn lại.* Một phân tử T cho một nghìn monomer là đủ. Các con số là bịa ra, nhưng độ lớn thì tiêu biểu cho cả ý này: một nhúm nhỏ cắt đôi một mạch, vì nó đua với một cái chết trong 500 đơn vị chứ không đua với các đơn vị.
+*Nhìn lại.* Một phân tử T cho một nghìn monomer là đủ. Các con số do chúng tôi đặt ra, nhưng độ lớn thì tiêu biểu cho cả ý này: một nhúm nhỏ cắt đôi một mạch, vì nó đua với một cái chết trong 500 đơn vị chứ không đua với các đơn vị.
 :::
 
 Dung môi cũng có thể làm như vậy, chỉ yếu hơn, và chính monomer cũng thế. Vì lẽ đó các mạch không thể dài quá một giới hạn nào đó, ngay cả khi gần như không có chất khơi mào.
@@ -65,7 +65,7 @@ Nếu gốc mới *không* đủ hoạt động thì sao? Khi ấy không có m�
 Chất phổ biến nhất ở ngay trong không khí. Oxygen có hai electron đơn lẻ (@fig:rad-oxygen-singles), và nó bắt ngay một mạch đang lớn. Gốc mới có electron ở trên một nguyên tử oxygen, và nó chỉ cộng vào monomer tiếp theo một cách chậm chạp [@wikipediaradicalpolymerization2026]. Những chất ức chế khác được nhà sản xuất cho vào monomer, để nó không tự bắt đầu trên đường vận chuyển.
 
 ::: figure fig:rdc-pause {fig=m1-07-inhibitor-waits width=1}
-Độ chuyển hoá theo thời gian trong ba bình: không thêm gì, một chất ức chế tốt, và một chất làm chậm, là chất chỉ bắt một phần các gốc tự do. Tính với các con số bịa ra.
+Độ chuyển hoá theo thời gian trong ba bình: không thêm gì, một chất ức chế tốt, và một chất làm chậm, là chất chỉ bắt một phần các gốc tự do. Tính với các con số do chúng tôi đặt ra.
 :::
 
 Với một chất ức chế tốt, lúc đầu *không có gì* xảy ra. Mỗi gốc tự do vừa ra đời đã bị bắt. Khi chất ức chế đã hết, phản ứng bắt đầu như thể chưa từng có chuyện gì. Càng nhiều chất ức chế thì khoảng lặng càng dài, và nó cho bạn biết có bao nhiêu gốc đã ra đời trong lúc ấy (@eq:whl-wait).
@@ -80,7 +80,7 @@ Vậy với mỗi chất cho thêm có hai câu hỏi. *Nó có làm thay đổi
 
 ::: check chk:rdc-slower-or-shorter (Chậm hơn, hay ngắn hơn?)
 ::: figure fig:rdc-check-slower {fig=m1-07-check-slower-or-shorter width=1}
-Độ chuyển hoá theo thời gian ở bên trái, đường cong của các độ dài ở bên phải. Đường xám là bình không thêm gì. Các đường cong là bịa ra.
+Độ chuyển hoá theo thời gian ở bên trái, đường cong của các độ dài ở bên phải. Đường xám là bình không thêm gì. Các đường cong do chúng tôi đặt ra.
 :::
 
 1. Trong bình P, đường cong thứ nhất trùng với đường xám, còn các độ dài đã dời sang trái. Người ta đã thêm gì?

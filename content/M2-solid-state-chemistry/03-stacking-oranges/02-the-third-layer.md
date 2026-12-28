@@ -23,7 +23,7 @@ Now the third layer. The second one lies on B. It has hollows too, of two kinds.
 Most people see only one place here, because they look at the top layer and it looks the same everywhere. It is the same for the ball that you lay. It is not the same for the *first* layer (@fig:ccp-third-layer-has-a-choice).
 
 ::: figure fig:ccp-third-layer-has-a-choice {fig=m2-03-third-layer-has-a-choice width=1 interactive=third-layer-has-a-choice}
-The third layer has a choice. Left: it lies over the first one, and the stack reads A B A. Right: it lies over the free hollows, and the stack reads A B C.
+The third layer has a choice. It lies over the first one, and the stack reads A B A. Or it lies over the free hollows, and the stack reads A B C.
 :::
 
 Go on in both ways:

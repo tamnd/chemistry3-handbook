@@ -42,7 +42,7 @@ A plot of $\ln c$ against the time is straight to the end, and its slope is −0
 - *(a)* Give $k$ and the half-life.
 - *(b)* What space time does a tube need for 90 percent?
 - *(c)* And a stirred tank?
-- *(d)* The constant is 5 percent too high in truth. By how much is the conversion of the tank in (c) wrong? Use @eq:rfd-forgiven.
+- *(d)* The true constant is 5 percent lower than this one. By how much is the conversion of the tank in (c) wrong? Use @eq:rfd-forgiven.
 :::
 
 ## A little more

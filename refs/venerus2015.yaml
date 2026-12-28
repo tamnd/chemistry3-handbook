@@ -1,0 +1,14 @@
+key: venerus2015
+type: article
+authors: [David C. Venerus, David Nieto Simavilla]
+title: "Tears of wine: new insights on an old phenomenon"
+journal: Scientific Reports
+volume: 5
+year: 2015
+pages: "16162"
+doi: 10.1038/srep16162
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4637898/
+open: true
+note: "The film on the glass is about 10 mm high and 0.03 mm thick. A mixture with a tenth of its mass of ethanol has 973 kg/m3 and 55.4 mN/m at 25 degrees in this paper; other tables have about 46 mN/m for this mixture, so the book does not use the two numbers. The loss of ethanol and the cooling both raise the tension at the top. Thomson saw it in 1855."
+uses:
+  P8/04: "The film on a wine glass in numbers, and its two causes."

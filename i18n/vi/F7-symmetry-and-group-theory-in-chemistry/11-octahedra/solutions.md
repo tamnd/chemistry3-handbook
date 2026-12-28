@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:oct-shapes
 1. Đám mây tròn thuộc $\mathrm{a_{1g}}$, đám mây p thuộc $\mathrm{t_{1u}}$. Các thuỳ của đám mây d nằm giữa các liên kết, nên nó là một trong ba thành viên của $\mathrm{t_{2g}}$.
-2. Phép quay một phần tư vòng với $y \to -x$ biến nó thành $-xz$, và phép quay theo chiều kia biến nó thành $xz$. Phép nửa vòng biến nó thành $-yz$: cũng lá cỏ ấy, với các dấu đổi cho nhau.
+2. Phép quay một phần tư vòng với $y \to -x$ biến nó thành $-xz$, và phép quay theo chiều kia biến nó thành $xz$. Phép nửa vòng biến nó thành $-yz$: vẫn là lá cỏ ấy, với các dấu đổi cho nhau.
 3. Tên dài của $z^2$ là $2z^2 - x^2 - y^2$. Phép quay biến nó thành $2x^2 - y^2 - z^2$. Đó vẫn là hình dạng ấy, bây giờ nằm dọc theo $x$, và nó là một hỗn hợp của $z^2$ và $x^2-y^2$.
 4. Các láng giềng không làm thành một hình bát diện thật. Trong một hình bát diện thật, năm orbital có nhiều nhất hai năng lượng.
 :::

@@ -1,0 +1,11 @@
+key: nistwebbookmetallocenes2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: gas phase ion energetics data of the metallocenes"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?Name=cobaltocene&Mask=20
+accessed: 2026-12-28
+open: true
+note: "The pages of ferrocene, cobaltocene, nickelocene, vanadocene and ruthenocene were read. Vertical values by light of a known energy. The value of ferrocene is from Gleiter and others 1984, the four others from Evans and others 1972 and 1974."
+uses:
+  I3/01: "Energy to take one electron away: 6.9, 5.56, 6.51, 6.78 and 7.45 eV."

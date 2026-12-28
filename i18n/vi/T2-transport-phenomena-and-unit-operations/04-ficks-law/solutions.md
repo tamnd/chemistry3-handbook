@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Chỉ những đường phân bố thẳng, kể cả khi nằm ngang. Trong đường cong, lát nào cũng nhận nhiều hơn hoặc ít hơn phần nó đưa ra. Đường ấy thay đổi cho đến khi thẳng.
 2. Độ chênh giảm từ 0,48 xuống 0,24 mol/m³. Lượng nước mất còn một nửa.
 3. Hai màng cộng lại dày 5 mm. Mật độ dòng bằng 2/5 của mật độ dòng qua màng thứ nhất, tức là nhỏ hơn 2,5 lần.
-4. Bình phương thuộc về khoảng thời gian để dựng nên một đường phân bố. Trong màng đã ở trạng thái dừng thì chỉ có độ dốc là đáng kể, và độ dốc đi theo một chia cho độ sâu.
+4. Bình phương thuộc về khoảng thời gian để dựng nên một đường phân bố. Trong màng đã ở trạng thái dừng thì chỉ có độ dốc là quan trọng, và độ dốc tỉ lệ với một chia cho độ sâu.
 :::
 
 ::: answer chk:through-a-gas-that-stands-still
@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:a-drop-that-vanishes
-1. Giọt 2 mm, gấp 2 lần. Lượng nước mất đi theo bề ngang.
+1. Giọt 2 mm, gấp 2 lần. Lượng nước mất tỉ lệ với bề ngang.
 2. Bình phương mất 1 mm² trong mười phút. Vậy giọt nước hết sau 40 phút, tức là 30 phút nữa kể từ bây giờ.
 3. Nhiệt và hơi nước đi qua cùng một chiếc áo. Áo mỏng hơn thì cho nhiệt vào nhiều hơn và cho hơi nước ra nhiều hơn, cả hai theo cùng một hệ số.
 4. Nước bay hơi thì mang nhiệt đi, và cái khăn phải cho nhiệt ấy. Nó lạnh đi cho đến khi căn phòng ấm mang đến bao nhiêu nhiệt thì hơi nước lấy đi bấy nhiêu.
@@ -83,7 +83,7 @@ $J = 9{,}95\times10^{-5}$ mol/(m² s). Ở mặt phân cách, không khí có 1,
 ::: solution exr:mfx-draw-the-jump
 *Kí hiệu.* Các trở lực là 100 và $10\,000/0{,}5 = 20\,000$ s/m. Vậy $J = 2{,}00/20\,100 = 9{,}95\times10^{-5}$. Trong không khí, nồng độ giảm $J\times100 = 0{,}010$ mol/m³. Nước có một nửa của phần còn lại.
 
-*Đường cong.* Đường trong không khí gần như nằm ngang, từ 2,00 đến 1,99. Ở mặt phân cách nó nhảy xuống 0,995. Trong nước, nó giảm theo một đường thẳng đến không.
+*Đường cong.* Đường trong không khí gần như nằm ngang, từ 2,00 đến 1,99. Ở mặt phân cách nó nhảy xuống 0,995. Trong nước, nó giảm theo một đường thẳng đến 0.
 
 *Các hạt.* Hộp trong nước phải có năm phân tử. Rất nhiều phân tử qua mặt phân cách theo cả hai chiều, số ra gần bằng số vào. Mật độ dòng là hiệu nhỏ ấy.
 :::
@@ -118,8 +118,8 @@ $J = 9{,}95\times10^{-5}$ mol/(m² s). Ở mặt phân cách, không khí có 1,
 ::: solution exr:mfx-lid-with-a-hole
 - *(a)* Cốc có $0{,}05/(2{,}4\times10^{-5}\times0{,}0035) = 6{,}0\times10^5$ s/m³. Lỗ có diện tích $1{,}26\times10^{-5}$ m². Chiều dài kể cả hai đầu là $1 + 0{,}8\times4 = 4{,}2$ mm. Vậy nó có $0{,}0042/(2{,}4\times10^{-5}\times1{,}26\times10^{-5}) = 1{,}4\times10^7$ s/m³.
 - *(b)* Tổng là $1{,}45\times10^7$, gấp 24 lần lúc trước. Cốc mất 0,052 g trong một ngày.
-- *(c)* Bây giờ chiều dài là $1 + 0{,}8\times8 = 7{,}4$ mm, và diện tích là $5{,}0\times10^{-5}$ m². Từ đó có $6{,}1\times10^6$ s/m³. Cộng với cốc là $6{,}7\times10^6$, và lượng nước mất tăng $14{,}5/6{,}7 = 2{,}2$ lần. Diện tích gấp bốn mà không được gấp bốn, vì hai đầu cũng lớn lên.
-- *(d)* Dòng đi qua một cái lỗ nhỏ theo *bề rộng* của lỗ, không theo diện tích, như với giọt nước. Nhiều lỗ nhỏ cộng lại có bề rộng lớn hơn rất nhiều so với vài lỗ lớn cùng diện tích. Vì thế chiếc lá chỉ hở một diện tích nhỏ mà mất và nhận được gần bằng như khi không có da.
+- *(c)* Bây giờ chiều dài là $1 + 0{,}8\times8 = 7{,}4$ mm, và diện tích là $5{,}0\times10^{-5}$ m². Từ đó có $6{,}1\times10^6$ s/m³. Cộng với cốc là $6{,}7\times10^6$, và lượng nước mất tăng $14{,}5/6{,}7 = 2{,}2$ lần. Diện tích gấp bốn mà lượng nước mất không gấp bốn, vì hai đầu cũng lớn lên.
+- *(d)* Dòng đi qua một cái lỗ nhỏ tỉ lệ với *bề rộng* của lỗ, không tỉ lệ với diện tích, như với giọt nước. Nhiều lỗ nhỏ cộng lại có bề rộng lớn hơn rất nhiều so với vài lỗ lớn cùng diện tích. Vì thế chiếc lá chỉ hở một diện tích nhỏ mà mất và nhận được gần bằng như khi không có da.
 :::
 
 ::: answer exr:mfx-another-liquid
@@ -149,7 +149,7 @@ $J = 9{,}95\times10^{-5}$ mol/(m² s). Ở mặt phân cách, không khí có 1,
 
 ::: solution exr:mfx-wet-skin
 - *(a)* $\delta/D = 0{,}003/(2{,}5\times10^{-5}) = 120$ s/m. $J = (2{,}08 - 0{,}64)/120 = 0{,}012$ mol/(m² s). Nhân với 43,6 kJ/mol thì được 520 W. Một người ngồi yên toả ra khoảng 100 W từ cả cơ thể. Vậy da ướt sớm lạnh đi, và khi ấy mật độ dòng giảm.
-- *(b)* 6 g trong một giờ là $6/(18{,}0\times3600) = 9{,}3\times10^{-5}$ mol/(m² s). Cả trở lực là $1{,}44/(9{,}3\times10^{-5}) = 15\,600$ s/m. Bỏ 120 của không khí đi thì còn gần 15 500 cho lớp da, gấp 130 lần.
+- *(b)* 6 g trong một giờ là $6/(18{,}0\times3600) = 9{,}3\times10^{-5}$ mol/(m² s). Toàn bộ trở lực là $1{,}44/(9{,}3\times10^{-5}) = 15\,600$ s/m. Bỏ 120 của không khí đi thì còn gần 15 500 cho lớp da, gấp 130 lần.
 - *(c)* Trên da ướt chỉ có không khí giữ lại. Màng mỏng một nửa thì mật độ dòng gấp đôi, và bạn thấy lạnh. Với da khô, tổng đi từ 15 600 xuống 15 540 s/m. Quạt không làm bạn khô từ bên trong.
 :::
 
@@ -243,7 +243,7 @@ Hãy đổi 1 mm nước trong một năm thành mật độ dòng, rồi giải
 :::
 
 ::: hint exr:mfx-break-the-film
-Mô hình nói rằng lượng nước mất bằng một hằng số chia cho độ sâu. Vậy một chia cho lượng nước mất là một đường thẳng đi qua số không. Hai đường của bạn không đi qua số không.
+Mô hình nói rằng lượng nước mất bằng một hằng số chia cho độ sâu. Vậy một chia cho lượng nước mất là một đường thẳng đi qua gốc toạ độ. Hai đường của bạn không đi qua gốc toạ độ.
 :::
 
 ::: answer exr:mfx-break-the-film

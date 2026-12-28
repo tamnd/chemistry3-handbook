@@ -18,12 +18,12 @@ Hãy trộn chúng nửa này nửa kia. Các phân tử giống nhau, nên đ�
 Áp suất phía trên hỗn hợp benzene và toluene ở 92,1 °C, theo định luật Raoult. Hai đường mảnh cộng lại thành đường đậm. Ở nửa này nửa kia, tổng là 1,013 bar. Do tính ra.
 :::
 
-Bây giờ hãy nhìn *hơi*. Trong tổng cộng 1,013 bar, nó có 0,723 bar benzene. Vậy phần mol của benzene là $y = 0{,}723/1{,}013 = 0{,}714$. Chất lỏng thì có 0,500. Đó là toàn bộ bí mật của chưng cất: hơi giàu hơn chất lỏng, vì một trong hai chất rời đi thường hơn.
+Bây giờ hãy nhìn *hơi*. Trong tổng cộng 1,013 bar, nó có 0,723 bar benzene. Vậy phần mol của benzene là $y = 0{,}723/1{,}013 = 0{,}714$. Chất lỏng thì có 0,500. Đó là toàn bộ bí mật của chưng cất: hơi giàu hơn chất lỏng, vì một trong hai chất hay rời đi hơn.
 
 ::: example ex:eqs-real-pair (Một nhiệt độ, một cặp)
 Hỗn hợp có $x = 0{,}300$ sôi ở nhiệt độ nào dưới 1,013 bar, và hơi của nó thế nào?
 
-Hãy đoán 98 °C. Khi ấy các áp suất là 1,704 bar và 0,698 bar, và $0{,}300\times1{,}704 + 0{,}700\times0{,}698 = 1{,}000$ bar. Hơi ít, vậy nhiệt độ phải cao hơn một chút. Ở 98,5 °C chúng là 1,728 bar và 0,709 bar, và tổng là 1,014 bar. Khớp rồi. Hơi có
+Hãy đoán 98 °C. Khi ấy các áp suất là 1,704 bar và 0,698 bar, và $0{,}300\times1{,}704 + 0{,}700\times0{,}698 = 1{,}000$ bar. Như thế còn thiếu, vậy nhiệt độ phải cao hơn một chút. Ở 98,5 °C chúng là 1,728 bar và 0,709 bar, và tổng là 1,014 bar. Khớp rồi. Hơi có
 $$ y = \frac{\qty{0.300}{}\times\qty{1.728}{bar}}{\qty{1.014}{bar}} = \qty{0.511}{} . $$
 
 *Nhìn lại.* Hỗn hợp không sôi ở 80 °C như benzene, cũng không sôi ở 111 °C như toluene. Nó sôi ở giữa hai số ấy. Và trong lúc sôi, nhiệt độ của nó leo dần lên, vì nó mất benzene nhiều hơn mất toluene.
@@ -31,7 +31,7 @@ $$ y = \frac{\qty{0.300}{}\times\qty{1.728}{bar}}{\qty{1.014}{bar}} = \qty{0.511
 
 ## Thấu kính {#sec:eqs-lens}
 
-Hãy làm như thế với mọi hỗn hợp, từ không có benzene đến benzene tinh khiết. Với mỗi nhiệt độ từ 80,1 đến 110,6 °C, bạn được hai điểm: chất lỏng và hơi của nó. Tất cả hợp lại thành một thấu kính (@fig:eqs-boiling-lens). Tập T1 đã vẽ một thấu kính như vậy với áp suất theo chiều đứng (@sec:fls-lens). Ở đây áp suất cố định và nhiệt độ đứng theo chiều đứng, vì một cái tháp làm việc ở một áp suất.
+Hãy làm như thế với mọi hỗn hợp, từ không có benzene đến benzene tinh khiết. Với mỗi nhiệt độ từ 80,1 đến 110,6 °C, bạn được hai điểm: chất lỏng và hơi của nó. Tất cả hợp lại thành một thấu kính (@fig:eqs-boiling-lens). Tập T1 đã vẽ một thấu kính như vậy với áp suất theo chiều đứng (@sec:fls-lens). Ở đây áp suất cố định và nhiệt độ vẽ theo chiều đứng, vì một cái tháp làm việc ở một áp suất.
 
 ::: figure fig:eqs-boiling-lens {fig=t2-08-boiling-lens width=1}
 Benzene và toluene ở 1,013 bar. Dưới thấu kính tất cả là chất lỏng, trên nó tất cả là hơi. Ở giữa hai đường thì có cả hai, và một đoạn nằm ngang nối hai bên đồng ý với nhau. Tính từ áp suất hơi của hai chất lỏng tinh khiết.
@@ -47,16 +47,16 @@ Với một chuỗi các bậc, nhiệt độ không phải là điều ta hỏi
 Một đoạn nằm ngang trong thấu kính là một điểm trong hình vuông. Đầu trái của nó là $x$, đầu phải là $y$. Trên màn hình, bạn kéo thanh trượt của nhiệt độ, và điểm chạy dọc theo đường cong.
 :::
 
-Hình vuông ấy gọi là **giản đồ hơi-lỏng**. Hai trục của nó chạy từ 0 đến 1. Đường chéo là nơi mà hơi và chất lỏng giống hệt nhau. Đường cong nằm phía trên nó, và khoảng cách giữa hai đường là thứ mà một lần sôi có thể cho bạn. Ở cả hai đầu, khoảng cách ấy bằng không: chất lỏng tinh khiết có hơi tinh khiết.
+Hình vuông ấy gọi là **giản đồ hơi-lỏng**. Hai trục của nó chạy từ 0 đến 1. Đường chéo là nơi mà hơi và chất lỏng giống hệt nhau. Đường cong nằm phía trên nó, và khoảng cách giữa hai đường là thứ mà một lần sôi có thể cho bạn. Ở cả hai đầu, khoảng cách ấy bằng 0: chất lỏng tinh khiết có hơi tinh khiết.
 
-Hình vuông đã bỏ mất nhiệt độ. Đó là có ý, và lúc nào bạn cũng lấy lại được nhiệt độ từ thấu kính.
+Hình vuông đã bỏ mất nhiệt độ. Đó là cố ý, và lúc nào bạn cũng lấy lại được nhiệt độ từ thấu kính.
 
 ## Một con số cho cả đường cong {#sec:eqs-one-number}
 
 ::: definition def:eqs-relative-volatility (Độ bay hơi tương đối) {lean="none: một định nghĩa"}
 **Độ bay hơi tương đối** $\alpha$ của A so với B là phép so hai tỉ số, một ở trong hơi và một ở trong chất lỏng:
 $$ \alpha = \frac{y/(1 - y)}{x/(1 - x)} . $$ {#eq:eqs-alpha}
-Nó nói hơi giàu A gấp mấy lần, *tính theo tỉ số giữa A và B*.
+Nó nói hơi giàu A gấp mấy lần chất lỏng, *tính theo tỉ số giữa A và B*.
 :::
 
 Nếu định luật Raoult đúng thì tỉ số trong hơi là $x\,p_\mathrm{A}^*$ chia cho $(1 - x)\,p_\mathrm{B}^*$. Các $x$ triệt tiêu, và $\alpha = p_\mathrm{A}^*/p_\mathrm{B}^*$. Vậy hai áp suất hơi cho ta con số. Ở 92,1 °C nó là 1,446/0,580 = 2,49. Sydney Young đã đo cặp này, và năm 1903 ông cho hệ số 2,5 [@young1903, p. 150].

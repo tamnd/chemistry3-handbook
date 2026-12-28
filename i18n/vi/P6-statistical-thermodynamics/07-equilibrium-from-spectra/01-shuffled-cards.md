@@ -53,7 +53,7 @@ Bạn thấy gì?
 
 - *Chất khí không phải là chồng thẻ.* Khi lạnh, hằng số chỉ hơn 2 một chút.
 - *Nó leo lên.* Ở 298 K nó gần 3,3, và khi nóng nó đến gần 4.
-- *Nó phân tán.* Ở 670 K, một điểm nằm ở 4,20 và một điểm khác ở 3,35. Với một phép đo thời ấy, không thể tin quá mức chừng 10 %.
+- *Nó phân tán.* Ở 670 K, một điểm nằm ở 4,20 và một điểm khác ở 3,35. Một phép đo thời ấy chỉ đáng tin đến chừng 10 %.
 
 Vậy các tấm thẻ đúng với khí nóng. Khi lạnh, có điều gì đó chống lại $\ce{HD}$. Các nguyên tử của nó vẫn có những hạt nhân như trước, và liên kết vẫn là liên kết ấy. Nhưng có một cái giá mà giấy không biết. Bạn đoán được phải tìm ở đâu: tấm thẻ không có mức nào.
 

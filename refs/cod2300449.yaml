@@ -9,3 +9,4 @@ open: true
 note: "From M. Schreyer, L. Guo and S. Thirunahari, Journal of Applied Crystallography 47, 2014, pages 659 to 667, at 298 K. A cube of 546.32 pm with four formula units."
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/04: "The edge of fluorite, for the distance from calcium to fluoride."

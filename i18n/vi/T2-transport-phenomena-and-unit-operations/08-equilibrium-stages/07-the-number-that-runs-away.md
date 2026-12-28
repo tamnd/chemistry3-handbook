@@ -65,15 +65,15 @@ Hãy che phần này lại cho đến khi bạn có các con số của riêng m
 
 *Phần 1.* Các hàng cho 1,09; 1,26; 1,34; 1,36; 1,34; 1,32; 1,34; 1,26; 1,00 và 0,34. Áp suất của chất tinh khiết nói $172{,}6/127{,}2 = 1{,}36$. Vậy phần giữa của bảng hợp với định luật Raoult, còn hai đầu thì chạy mất.
 
-Sai số 0,2 phần trăm ở $y$ dời hàng ở giữa từ 1,34 đến 1,33 hoặc 1,35. Nó dời hàng đầu từ 1,09 đến 0,99 hoặc 1,23. Nó dời hàng cuối từ 0,34 đến 0,23 hoặc 0,46. Lí do nằm ở phép chia: gần đầu cuối, bạn chia cho $1 - y$, mà ở đó số này chỉ là 0,006.
+Sai số 0,2 phần trăm ở $y$ dời hàng ở giữa từ 1,34 đến 1,33 hoặc 1,35. Nó dời hàng đầu từ 1,09 đến 0,99 hoặc 1,23. Nó dời hàng cuối từ 0,34 đến 0,23 hoặc 0,46. Lí do nằm ở phép chia: gần cuối bảng, bạn chia cho $1 - y$, mà ở đó số này chỉ là 0,006.
 
 *Nhưng hãy nhìn lại hàng cuối.* Dù có tính cả sai số này, nó cũng không đến gần 1,36. Muốn thế thì $y$ phải là 97,6 chứ không phải 99,4 phần trăm. Vậy có một điều khác không ổn trong hàng này, hoặc trong cách người ta tìm ra những phần nhỏ nhất. Chúng tôi không biết đó là gì. Một bảng số trung thực giữ lại hàng như thế, còn một người đọc trung thực thì bỏ nó ra khỏi trung bình và nói rõ là đã bỏ.
 
 *Phần 2.* Các hàng cho 5,03; 3,80; 2,52; 1,71; 1,19; 0,83; 0,54 và 0,26. Giữa 61 và 72 phần trăm, con số đi qua 1. Bảng đầy đủ đặt chỗ ấy ở gần 66 phần trăm. Ở đó hơi và chất lỏng giống nhau (@sec:mix-azeotrope). Cầu thang đi từ 35 phần trăm leo lên chỗ này rồi dừng. Phía trên chỗ ấy, acetone là chất dễ bay hơi hơn. Vậy một chuỗi bắt đầu ở 97 phần trăm carbon disulfide cho thứ hơi có *ít* chất ấy hơn, và nó đi đến cùng một chỗ từ phía bên kia.
 
-Một câu để giữ lại: **hãy hỏi $\alpha$ ở giữa bảng, và hãy hỏi xem nó có phải là một con số hay không.**
+Một câu để giữ lại: **hãy hỏi $\alpha$ ở giữa bảng, và hãy hỏi xem nó có thật chỉ là một con số hay không.**
 
 ::: check chk:the-number-that-runs-away
-1. Vì sao cùng một sai số ở $y$ làm được rất ít ở giữa bảng mà lại nhiều đến thế ở đầu bảng?
+1. Vì sao cùng một sai số ở $y$ làm được rất ít ở giữa bảng mà lại nhiều đến thế ở hai đầu bảng?
 2. Một danh sách chỉ cho một số $\alpha$ duy nhất cho carbon disulfide và acetone. Bạn có dùng nó để tính một cái tháp không?
 :::

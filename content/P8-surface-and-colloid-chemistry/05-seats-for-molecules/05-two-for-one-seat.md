@@ -32,7 +32,7 @@ $$ \theta_\mathrm{A} = 0.8/2.8 = 0.29, \qquad \theta_\mathrm{B} = 1.0/2.8 = 0.36
 :::
 
 ::: figure fig:sts-two-gases {fig=p8-05-two-gases-one-board width=1 interactive=two-gases-one-board}
-Left the gas, right the seats. In the reader you move the mixture and the pressure. Try to find a mixture with equal numbers of both on the surface.
+Left the gas, right the seats. In the reader you move the mixture and the pressure. Find the two neighbouring mixtures between which the winner changes.
 :::
 
 ::: figure fig:sts-who-wins {fig=p8-05-who-wins width=1}

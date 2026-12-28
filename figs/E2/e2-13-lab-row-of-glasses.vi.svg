@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e2-13-lab-row-of-glasses from figs/E2/e2-13-rest.py, function lab; fig:trc-lab -->
-<metadata id="m3-figure">{"name": "e2-13-lab-row-of-glasses", "source": "figs/E2/e2-13-rest.py", "function": "lab", "labels": ["fig:trc-lab"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "apparatus", "sidecar": "a5e4c9321db0fc2b8afa55fe228975028d19daa16776204e52b4d85bcae28e5f", "alt": "Eleven cups in a row. Cup 1 is violet blue, cup 2 paler, cup 3 paler still, and cups 4 to 7 are drawn without a colour and with a question mark. An arrow over cups 1 to 7 says: each has a third of the one before. Cups 8 to 11 have tap water. The numbers are under the cups."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-lab-row-of-glasses", "source": "figs/E2/e2-13-rest.py", "function": "lab", "labels": ["fig:trc-lab"], "sha256": "6a7a3f33b8074981e222052dd7589ec5cf94687429d5da83df765d6ac5497394", "kind": "apparatus", "sidecar": "95a94c1ce5a951351ede0670cbf0209688fb2e31615e62b11b9d34853efc1d23", "alt": "Eleven cups in a row. Cup 1 is violet blue, cup 2 paler, cup 3 paler still, and cups 4 to 7 are drawn without a colour and with a question mark. An arrow over cups 1 to 7 says: each has a third of the one before. Cups 8 to 11 have tap water. The numbers are under the cups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
