@@ -127,6 +127,83 @@ def dot(c, x, y, colour="ink", r=0.09):
     c.circle((x, y), r, fill=colour, color=colour, width=0.6, layer=MARK)
 
 
+# ------------------------------------------------------------------------------------------ things
+def turned(pts, x, y, size=1.0, turn=0.0):
+    """Points of a small drawing around (0, 0), set at (x, y) with a size and a turn in degrees."""
+    a = math.radians(turn)
+    return [(x + size * (p * math.cos(a) - q * math.sin(a)), y + size * (p * math.sin(a) + q * math.cos(a))) for p, q in pts]
+
+
+def bone(c, x, y, size=1.0, turn=0.0, layer=MAIN):
+    """A long bone, about 2.8 long and 0.9 high at size 1."""
+    up = [(-1.12, 0.0), (-1.42, 0.12), (-1.38, 0.46), (-1.02, 0.46), (-0.82, 0.15), (0.82, 0.15), (1.02, 0.46), (1.38, 0.46), (1.42, 0.12), (1.12, 0.0)]
+    pts = [*up, *((p, -q) for p, q in up[-2:0:-1])]
+    c.path(soft(turned(pts, x, y, size, turn), closed=True), closed=True, color=LINE, width=1.2, fill="#F1E7D0", layer=layer)
+
+
+def leaf(c, x, y, size=1.0, turn=30.0, colour="#2B7A3D"):
+    top = [(1.2 * (k / 10 * 2 - 1), 0.42 * math.sin(math.pi * k / 10) ** 0.9) for k in range(11)]
+    c.path(turned([*top, *((p, -q) for p, q in top[-2:0:-1])], x, y, size, turn), closed=True, color=colour, width=1.1, fill=tint(colour, 0.6))
+    c.path(turned([(-1.7, 0.0), (1.05, 0.0)], x, y, size, turn), color=colour, width=1.2)
+    for k in range(-2, 3):
+        for q in (-1, 1):
+            c.path(turned([(0.38 * k, 0.0), (0.38 * k + 0.2, 0.24 * q)], x, y, size, turn), color=colour, width=0.7)
+
+
+def grain(c, x, y, size=1.0, turn=20.0, colour="#4B3621"):
+    """A burnt grain of barley."""
+    top = [(0.55 * (k / 10 * 2 - 1), 0.22 * math.sin(math.pi * k / 10) ** 0.8) for k in range(11)]
+    c.path(turned([*top, *((p, -q) for p, q in top[-2:0:-1])], x, y, size, turn), closed=True, color=INK, width=1.0, fill=colour, layer=MARK)
+    c.path(turned([(-0.45, 0.02), (0.45, 0.02)], x, y, size, turn), color="#D6C3A5", width=0.8, layer=MARK)
+
+
+def linen(c, x0, y0, x1, y1, step=0.17):
+    """A strip of cloth with its threads, frayed at the right end."""
+    cloth, thread = "#EFE3C8", "#B59F74"
+    rect(c, x0, y0, x1, y1, colour=thread, width=0.9, fill=cloth)
+    n, m = round((x1 - x0) / step), round((y1 - y0) / step)
+    for i in range(1, n):
+        x = x0 + (x1 - x0) * i / n
+        c.segment((x, y0), (x, y1), color=thread, width=0.5)
+    for j in range(m + 1):
+        y = y0 + (y1 - y0) * j / m
+        c.segment((x0, y), (x1 + (0.1 + 0.09 * ((j * 7) % 4)), y + 0.02 * ((j * 3) % 3 - 1)), color=thread, width=0.8)
+
+
+def slice_of_wood(c, x, y, r, rings=7, bark=True):
+    """The end of a trunk with its rings."""
+    c.circle((x, y), r, fill="#E8D2AE", color="#5B3A1E", width=2.2 if bark else 1.0)
+    for k in range(1, rings):
+        c.circle((x + 0.02 * r * (rings - k), y + 0.01 * r * (rings - k)), r * k / rings, color="#9C6B3B", width=0.7)
+
+
+def shell(c, x, y, size=1.0):
+    """A small water snail with a pointed shell."""
+    c.path(soft(turned([(-1.0, -0.42), (0.75, -0.42), (1.05, -0.2), (0.95, 0.05), (0.5, -0.05), (-0.7, -0.22)], x, y, size), closed=True), closed=True, color=LINE, width=1.0, fill="#C9B79C")
+    c.path(turned([(0.85, 0.0), (1.05, 0.32)], x, y, size), color=LINE, width=1.0)
+    for k, (p, q, r) in enumerate(((0.1, 0.05, 0.42), (-0.32, 0.3, 0.3), (-0.6, 0.5, 0.2), (-0.78, 0.65, 0.12))):
+        c.circle(turned([(p, q)], x, y, size)[0], r * size, fill=tint("#8A5A2B", 0.35 + 0.08 * k), color="#5B3A1E", width=1.0, layer=MAIN)
+
+
+def hourglass(c, x, y, w=1.0, h=2.3, above=0.5, below=0.5):
+    """An hourglass with its middle at (x, y). above and below are the heights of the sand, as parts of a glass."""
+    neck = 0.07
+    for up, part in ((1, above), (-1, below)):
+        if part <= 0:
+            continue
+        if up == 1:
+            half = neck + (w - neck) * part
+            c.path([(x - neck, y), (x + neck, y), (x + half, y + h * part), (x - half, y + h * part)], closed=True, color=None, width=0, fill=SAND, layer=FILL)
+        else:
+            half = neck + (w - neck) * (1 - part)
+            c.path([(x - w, y - h), (x + w, y - h), (x + half, y - h * (1 - part)), (x, y - h * (1 - part) + 0.14), (x - half, y - h * (1 - part))], closed=True, color=None, width=0, fill=SAND, layer=FILL)
+    c.segment((x, y), (x, y - h * (1 - below) + 0.1), color=SAND, width=1.6)
+    for s in (-1, 1):
+        c.path([(x + s * w, y + h), (x + s * neck, y), (x + s * w, y - h)], color=LINE, width=1.4)
+    for q in (-1, 1):
+        rect(c, x - w - 0.12, y + q * h - (0.12 if q < 0 else 0), x + w + 0.12, y + q * h + (0.12 if q > 0 else 0), colour=LINE, width=1.0, fill="#B98A5A")
+
+
 # ------------------------------------------------------------------------------------------ the real curve
 def _load():
     path = pathlib.Path(__file__).resolve().parents[2] / "data" / "P10" / "intcal20" / "fetch.py"

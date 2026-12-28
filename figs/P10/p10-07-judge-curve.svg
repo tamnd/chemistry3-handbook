@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="255.87pt" viewBox="0 0 372.91 255.87">
 <!-- figure p10-07-judge-curve from figs/P10/p10-07-judge-curve.py, function draw; fig:old-judge-curve -->
-<metadata id="m3-figure">{"name": "p10-07-judge-curve", "source": "figs/P10/p10-07-judge-curve.py", "function": "draw", "labels": ["fig:old-judge-curve"], "sha256": "310c515c646f6a18b7bdd54f877ca8e1c5279776796a430eab79b797010b0567", "kind": "graph", "alt": "The curve IntCal20 from 500 to 100 BC on a fine grid of ten years by ten years, with its own doubt as a grey band. The radiocarbon age falls from about 2,410 to 2,160 in 340 BC, climbs to about 2,240 near 265 BC and falls again to about 2,100."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-judge-curve", "source": "figs/P10/p10-07-judge-curve.py", "function": "draw", "labels": ["fig:old-judge-curve"], "sha256": "721b3cb1f0598faf58953979a713d72920ae9ac7b840b53bc0aa38a3393e4ac1", "kind": "graph", "alt": "The curve IntCal20 from 500 to 100 BC on a fine grid of ten years by ten years, with its own doubt as a grey band. The radiocarbon age falls from about 2,410 to 2,160 in 340 BC, climbs to about 2,240 near 265 BC and falls again to about 2,100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

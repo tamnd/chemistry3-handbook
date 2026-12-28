@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.94pt" height="252.27pt" viewBox="0 0 373.94 252.27">
 <!-- figure p10-07-the-curve-and-the-straight-line from figs/P10/p10-07-the-curve-and-the-straight-line.py, function draw; fig:old-the-curve-and-the-straight-line -->
-<metadata id="m3-figure">{"name": "p10-07-the-curve-and-the-straight-line", "source": "figs/P10/p10-07-the-curve-and-the-straight-line.py", "function": "draw", "labels": ["fig:old-the-curve-and-the-straight-line"], "sha256": "a56acc60ecd818f7f85c1668d8280de1400d793f0e451e17e70c75e2551d8ad8", "kind": "graph", "alt": "Above, the radiocarbon age of samples with a known year, from 50 thousand years ago to today. The curve runs below the dashed line of a constant air, by about 5 thousand years at 40 thousand and by less and less towards today. Below, the piece from 600 to 100 BC. The curve falls from 2,450 to 2,163 in 330 BC, climbs to 2,236 in 260 BC and falls again to about 2,080."}</metadata>
+<metadata id="m3-figure">{"name": "p10-07-the-curve-and-the-straight-line", "source": "figs/P10/p10-07-the-curve-and-the-straight-line.py", "function": "draw", "labels": ["fig:old-the-curve-and-the-straight-line"], "sha256": "048df4d70613326924c95525ff136f51946b234d033ee0712e31da4e897503dc", "kind": "graph", "alt": "Above, the radiocarbon age of samples with a known year, from 50 thousand years ago to today. The curve runs below the dashed line of a constant air, by about 4 thousand years at 40 thousand and by less and less towards today. Below, the piece from 600 to 100 BC. The curve falls from about 2,510 to 2,163 in 330 BC, climbs to 2,236 in 260 BC and falls again to about 2,100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -307,38 +307,38 @@
 <use xlink:href="#glyph-0-10" x="159.976" y="14.713"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="150.767" y="43.034"/>
-<use xlink:href="#glyph-0-19" x="153.592" y="43.034"/>
-<use xlink:href="#glyph-0-7" x="158.402" y="43.034"/>
+<use xlink:href="#glyph-0-18" x="163.176" y="39.784"/>
+<use xlink:href="#glyph-0-19" x="166.001" y="39.784"/>
+<use xlink:href="#glyph-0-7" x="170.811" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="164.634" y="43.034"/>
-<use xlink:href="#glyph-0-8" x="168.121" y="43.034"/>
-<use xlink:href="#glyph-0-26" x="172.207" y="43.034"/>
-<use xlink:href="#glyph-0-7" x="179.27" y="43.034"/>
+<use xlink:href="#glyph-0-10" x="177.043" y="39.784"/>
+<use xlink:href="#glyph-0-8" x="180.529" y="39.784"/>
+<use xlink:href="#glyph-0-26" x="184.615" y="39.784"/>
+<use xlink:href="#glyph-0-7" x="191.678" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="185.501" y="43.034"/>
-<use xlink:href="#glyph-0-16" x="189.587" y="43.034"/>
-<use xlink:href="#glyph-0-9" x="192.01" y="43.034"/>
+<use xlink:href="#glyph-0-8" x="197.91" y="39.784"/>
+<use xlink:href="#glyph-0-16" x="201.996" y="39.784"/>
+<use xlink:href="#glyph-0-9" x="204.418" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-16" x="197.571" y="43.034"/>
-<use xlink:href="#glyph-0-17" x="199.994" y="43.034"/>
+<use xlink:href="#glyph-0-16" x="209.979" y="39.784"/>
+<use xlink:href="#glyph-0-17" x="212.402" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="207.075" y="43.034"/>
-<use xlink:href="#glyph-0-27" x="211.16" y="43.034"/>
-<use xlink:href="#glyph-0-27" x="213.521" y="43.034"/>
+<use xlink:href="#glyph-0-8" x="219.483" y="39.784"/>
+<use xlink:href="#glyph-0-27" x="223.569" y="39.784"/>
+<use xlink:href="#glyph-0-27" x="225.929" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-6" x="218.116" y="43.034"/>
+<use xlink:href="#glyph-0-6" x="230.525" y="39.784"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="222.658" y="43.034"/>
-<use xlink:href="#glyph-0-8" x="226.654" y="43.034"/>
-<use xlink:href="#glyph-0-9" x="230.74" y="43.034"/>
-<use xlink:href="#glyph-0-10" x="234.066" y="43.034"/>
+<use xlink:href="#glyph-0-7" x="235.066" y="39.784"/>
+<use xlink:href="#glyph-0-8" x="239.063" y="39.784"/>
+<use xlink:href="#glyph-0-9" x="243.149" y="39.784"/>
+<use xlink:href="#glyph-0-10" x="246.475" y="39.784"/>
 </g>
 <g fill="#c2410c">
 <use xlink:href="#glyph-0-28" x="105.693" y="74.069"/>
