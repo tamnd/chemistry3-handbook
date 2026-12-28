@@ -159,7 +159,7 @@ The number in such a report describes the lamp and not the cellar. A laboratory 
 :::
 
 ::: solution exr:sur-peaks-to-name
-The second line of caesium-134 should have a somewhat smaller area than the first, for 85.5 against 97.6 rays and because the crystal sees higher energies less well. In the spectrum the areas are about 196 and 158, so it fits.
+The second line of caesium-134 should have a somewhat smaller area than the first, for 85.5 against 97.6 rays and because the crystal sees higher energies less well. In the spectrum the areas are about $153 \pm 21$ and $158 \pm 19$ clicks. That is equal within the doubts, and a somewhat weaker second line can hide behind them. So the name can stand.
 
 After twenty years caesium-134 has gone through $20/2.07 = 9.7$ half-lives, and $2^{-9.7} = 0.0012$ is left. Caesium-137 went through $0.665$ half-lives, and 63 percent is left. So draw one peak at 662 keV on a flatter ground. In words: the caesium-134 nuclei have nearly all become barium, and of the caesium-137 nuclei more than half are still waiting. Did you draw the two outer peaks half as high? Then you used one half-life for both.
 :::
