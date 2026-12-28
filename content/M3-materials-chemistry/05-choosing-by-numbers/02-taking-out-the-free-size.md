@@ -95,9 +95,9 @@ A **performance index** is the part of the equation for the aim that has only pr
 
 *Do, for steel.*
 
-$$I = \frac{SL^3}{48E} = \frac{1.0\times10^4 \times 0.125}{48 \times 200\times10^9}\ \unit{m^4} = \qty{1.30e-10}{m^4}$$
+$$I = \frac{SL^3}{48E} = \frac{\qty{1.0}{}\times10^4 \times \qty{0.125}{}}{48 \times 200\times10^9}\ \unit{m^4} = \qty{1.30e-10}{m^4}$$
 
-$$r = \left(\frac{4I}{\pi}\right)^{1/4} = \qty{3.59}{mm}, \qquad m = 7.86 \times \pi \times 0.359^2 \times 50 = \qty{159}{g}$$
+$$r = \left(\frac{4I}{\pi}\right)^{1/4} = \qty{3.59}{mm}, \qquad m = \qty{7.86}{} \times \pi \times \qty{0.359}{}^2 \times 50 = \qty{159}{g}$$
 
 *Do, for pine.* The job is the same, so the masses go as $1/M_2$. For steel $M_2 = \sqrt{200}/7.86 = 1.80$, and for pine $\sqrt{9.2}/0.46 = 6.59$. So the pole of pine has $159 \times 1.80/6.59 = 43$ g.
 

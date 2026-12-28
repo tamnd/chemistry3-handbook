@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
   - key: height
-    label: {en: "Push the ruler up, power of ten", vi: "Đẩy thước lên, lũy thừa của 10"}
+    label: {en: "Push the ruler up, power of ten", vi: "Đẩy thước lên, luỹ thừa của 10"}
     min: 0
     max: 2.8
     step: 0.1
@@ -25,7 +25,7 @@ readout:
 say:
   many:
     en: "Many solids lie above the ruler. All of them do this job with less mass than a solid on the ruler."
-    vi: "Nhiều chất rắn nằm phía trên thước. Tất cả làm việc này nhẹ hơn một chất nằm đúng trên vạch thước."
+    vi: "Nhiều chất rắn nằm phía trên thước. Tất cả làm việc này nhẹ hơn một chất nằm đúng trên cây thước."
   few:
     en: "Only a few are left, and they carry their letters. Now ask what the map does not know."
     vi: "Chỉ còn vài chất, có ghi chữ cái. Giờ hãy hỏi điều mà bản đồ không biết."
