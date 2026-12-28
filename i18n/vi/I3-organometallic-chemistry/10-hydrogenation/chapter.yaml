@@ -1,0 +1,11 @@
+title: Hydro hoá
+budget: 40
+concepts: [catalytic-cycle, off-cycle-species]
+figures: [i3-10-opening-curve-goes-down, i3-10-hydrogen-and-alkene-wait, i3-10-wall-without-a-metal, i3-10-two-places-needed, i3-10-rhodium-with-three-phosphines, i3-10-check-who-needs-what, i3-10-wheel-of-hydrogen, i3-10-turn-the-hydrogen-wheel, i3-10-count-round-the-wheel, i3-10-sum-of-the-wheel, i3-10-check-close-the-wheel, i3-10-inside-and-beside, i3-10-full-flask-empty-wheel, i3-10-halpern-1970s, i3-10-seen-foretold-computed, i3-10-check-seen-or-not, i3-10-more-phosphine-less-speed, i3-10-straight-in-another-way, i3-10-three-tests-one-step, i3-10-line-of-the-phosphines, i3-10-alkenes-in-order, i3-10-styrene-has-a-second-road, i3-10-check-order-of-minus-one, i3-10-two-faces-of-an-alkene, i3-10-hand-on-the-metal, i3-10-rare-one-wins, i3-10-small-difference-large-choice, i3-10-check-which-hand, i3-10-wheel-of-paper, i3-10-runs-of-the-data-lab, i3-10-problem-side-road, i3-10-answer-side-road, i3-10-summary-read-backwards, i3-10-surface-or-solution]
+sims: []
+data: [hydrogenation-runs]
+sources: [cod4102955, goodman2010rhodium, halpern1982, libretextswilkinson2026, mendelsohn2026, nobelchemistry2001, orocarmona2007, pubchem2026, staub2023, steiner2024, watsonhydrogenation2013, wikipediahydrogenationpage2026, wikipediajackhalpern2026, wikipediawilkinsoncatalyst2026, wilkinsonlecture1973, wink1987, zaichenko2026]
+source: content/I3-organometallic-chemistry/10-hydrogenation/chapter.yaml
+source_hash: f95a927b
+translator: agent:vi-2026-12
+reviewed_by: ""
