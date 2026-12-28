@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure t4-06-three-views-contact from figs/T4/t4-06-three-views-contact.py, function way; fig:cnt-three-views-contact -->
-<metadata id="m3-figure">{"name": "t4-06-three-views-contact", "source": "figs/T4/t4-06-three-views-contact.py", "function": "way", "labels": ["fig:cnt-three-views-contact"], "sha256": "71a9459dedf1694e1056acdb39997175fcadfc300f1b780493b8cf9cee776c04", "kind": "three-views", "alt": "Three views of the contact process. What you see: a tower with four layers of grains, the gas goes in at the top and out below. What the molecules do: sulfur dioxide and oxygen go into a thin film of melt on a grain, and sulfur trioxide leaves it. What the symbols say: two sulfur dioxide and one oxygen give two sulfur trioxide, with arrows both ways, and 198 kilojoules are set free."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-three-views-contact", "source": "figs/T4/t4-06-three-views-contact.py", "function": "way", "labels": ["fig:cnt-three-views-contact"], "sha256": "22cb37726e9516484280d954ec55ff74fd3faf8f94d64d6e25d0317bc7a6f1cd", "kind": "three-views", "alt": "Three views of the contact process. What you see: a tower with four layers of grains, the gas goes in at the top and out below. What the molecules do: sulfur dioxide and oxygen go into a thin film of melt on a grain, and sulfur trioxide leaves it. What the symbols say: two sulfur dioxide and one oxygen give two sulfur trioxide, with arrows both ways, and 198 kilojoules are set free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

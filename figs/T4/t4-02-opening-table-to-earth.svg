@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t4-02-opening-table-to-earth from figs/T4/t4-02-opening-table-to-earth.py, function views; fig:fed-opening-table-to-earth -->
-<metadata id="m3-figure">{"name": "t4-02-opening-table-to-earth", "source": "figs/T4/t4-02-opening-table-to-earth.py", "function": "views", "labels": ["fig:fed-opening-table-to-earth"], "sha256": "ae96618c7b52944f917723ad31ad1dbdf99a4a1eee1a6fd5c70ea20732c1e1c6", "kind": "drawing", "alt": "A breakfast table with eight things and lines down to ten boxes. The milk bottle leads to oil and natural gas, the rubber ring to oil and sulfur, the spoon to ores and coal, the glass to stones and salt, the bread to crops, air, natural gas and phosphate rock, the napkin to wood."}</metadata>
+<!-- figure t4-02-opening-table-to-earth from figs/T4/t4-02-opening-table-to-earth.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-opening-table-to-earth", "source": "figs/T4/t4-02-opening-table-to-earth.py", "function": "views", "labels": [], "sha256": "bba9e027d3c1e70eed400810bbb1d7f09e3e68198c2fa251d6c5d27214a3c636", "kind": "drawing", "alt": "A breakfast table with eight things and lines down to ten boxes. The milk bottle leads to oil and natural gas, the rubber ring to oil and sulfur, the spoon to ores and coal, the glass to stones and salt, the bread to crops, air, natural gas and phosphate rock, the napkin to wood."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

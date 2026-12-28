@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t4-07-summary-salt-tree from figs/T4/t4-07-summary-salt-tree.py, function f; fig:brn-summary -->
-<metadata id="m3-figure">{"name": "t4-07-summary-salt-tree", "source": "figs/T4/t4-07-summary-salt-tree.py", "function": "f", "labels": ["fig:brn-summary"], "sha256": "0f8aa39e2bf2b11e223fea195f1df3b27928b363408fce34bda69c1acb1975b2", "kind": "drawing", "alt": "Salt at the top. On the left the way with electricity: a cell gives chlorine, caustic soda and hydrogen. On the right the way with limestone: the ring of ammonia gives soda ash and calcium chloride. In the middle what is left over: calcium chloride in water today, hydrogen chloride and calcium sulfide in the way of Leblanc, mercury in the old cells."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-summary-salt-tree", "source": "figs/T4/t4-07-summary-salt-tree.py", "function": "f", "labels": ["fig:brn-summary"], "sha256": "a7da4d27e99043e1baa4a6681e3f4ab60fac16d299e5e7a66fd41050c90a802f", "kind": "drawing", "alt": "Salt at the top. On the left the way with electricity: a cell gives chlorine, caustic soda and hydrogen. On the right the way with limestone: the ring of ammonia gives soda ash and calcium chloride. In the middle what is left over: calcium chloride in water today, hydrogen chloride and calcium sulfide in the way of Leblanc, mercury in the old cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

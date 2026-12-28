@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t4-06-problem-metal-works from figs/T4/t4-06-problem-metal-works.py, function way; fig:cnt-problem-metal-works -->
-<metadata id="m3-figure">{"name": "t4-06-problem-metal-works", "source": "figs/T4/t4-06-problem-metal-works.py", "function": "way", "labels": ["fig:cnt-problem-metal-works"], "sha256": "fa33f9a9c9b5bab7322a50af430e2aafe90bd54237cab2a5e9e59466611d7d62", "kind": "graph", "alt": "A graph of the share of sulfur dioxide in the gas from a copper works in percent over 24 hours. The invented points go up and down three times between 5 and 12 percent, each time in about eight hours."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-problem-metal-works", "source": "figs/T4/t4-06-problem-metal-works.py", "function": "way", "labels": ["fig:cnt-problem-metal-works"], "sha256": "a7a82be73ef6e29a7652c987c17e3cccb43e3cf302dc8c6d0fe8f8fa3c02d1a3", "kind": "graph", "alt": "A graph of the share of sulfur dioxide in the gas from a copper works in percent over 24 hours. The invented points go up and down three times between 5 and 12 percent, each time in about eight hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure t4-09-chain-of-ethane from figs/T4/t4-09-chain-of-ethane.py, function views; fig:crk-chain-of-ethane -->
-<metadata id="m3-figure">{"name": "t4-09-chain-of-ethane", "source": "figs/T4/t4-09-chain-of-ethane.py", "function": "views", "labels": ["fig:crk-chain-of-ethane"], "sha256": "b8b761190c2d9fe5051fa1b6618e30d08add7c66984b9178302f61589d841b40", "kind": "mechanism", "alt": "Two rows. Step 1: an ethyl radical with three half-arrows gives ethene and a hydrogen atom. Step 2: the hydrogen atom takes a hydrogen from a fresh ethane and gives hydrogen gas and an ethyl radical. An arrow at the side leads the ethyl radical back to step 1. Below stands the sum of the turn: ethane gives ethene and hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-chain-of-ethane", "source": "figs/T4/t4-09-chain-of-ethane.py", "function": "views", "labels": ["fig:crk-chain-of-ethane"], "sha256": "8f1fb22b06782de147c84c065769b3e22dd31a53ebcc9a6309a9d33f520fb41b", "kind": "mechanism", "alt": "Two rows. Step 1: an ethyl radical with three half-arrows gives ethene and a hydrogen atom. Step 2: the hydrogen atom takes a hydrogen from a fresh ethane and gives hydrogen gas and an ethyl radical. An arrow at the side leads the ethyl radical back to step 1. Below stands the sum of the turn: ethane gives ethene and hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

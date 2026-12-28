@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure t4-09-ethane-breaks from figs/T4/t4-09-ethane-breaks.py, function views; fig:crk-ethane-breaks -->
-<metadata id="m3-figure">{"name": "t4-09-ethane-breaks", "source": "figs/T4/t4-09-ethane-breaks.py", "function": "views", "labels": ["fig:crk-ethane-breaks"], "sha256": "fb397ed3819f832067751107ebf6303cf7ba18038e0f6acff8ebaa1865138432", "kind": "mechanism", "alt": "Left, ethane with a bond of 377 kilojoules per mole between its two carbon atoms and two half-arrows that start at this bond. Right, two methyl radicals with one single electron each."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-ethane-breaks", "source": "figs/T4/t4-09-ethane-breaks.py", "function": "views", "labels": ["fig:crk-ethane-breaks"], "sha256": "2f50a1d6567eb569a5e2f49d5e3b1c0bf1c8853bbd924c1167118c061f29f83e", "kind": "mechanism", "alt": "Left, ethane with a bond of 377 kilojoules per mole between its two carbon atoms and two half-arrows that start at this bond. Right, two methyl radicals with one single electron each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

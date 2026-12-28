@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-02-co-by-waste from figs/T4/t4-02-co-by-waste.py, function views; fig:fed-co-by-waste -->
-<metadata id="m3-figure">{"name": "t4-02-co-by-waste", "source": "figs/T4/t4-02-co-by-waste.py", "function": "views", "labels": ["fig:fed-co-by-waste"], "sha256": "37cc21ee8ecd7902cf5d272eaf468eb14efd84c3d877ebf3ec04711c5a8fae66", "kind": "drawing", "alt": "Three plants. The first makes phenol and propanone from the same reaction, and both are sold. The second makes a product and, in a side reaction, a little of something else that is sold too. The third makes a product and a stream that nobody buys."}</metadata>
+<!-- figure t4-02-co-by-waste from figs/T4/t4-02-co-by-waste.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-co-by-waste", "source": "figs/T4/t4-02-co-by-waste.py", "function": "views", "labels": [], "sha256": "2273009ca2f5ffa4564e068bcb2c5a65ea143eaacd7682809fa4eb47157f8d92", "kind": "drawing", "alt": "Three plants. The first makes phenol and propanone from the same reaction, and both are sold. The second makes a product and, in a side reaction, a little of something else that is sold too. The third makes a product and a stream that nobody buys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

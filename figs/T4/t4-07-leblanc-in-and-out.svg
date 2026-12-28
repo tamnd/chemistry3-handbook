@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.59pt" height="183.67pt" viewBox="0 0 374.59 183.67">
 <!-- figure t4-07-leblanc-in-and-out from figs/T4/t4-07-leblanc-in-and-out.py, function f; fig:brn-leblanc -->
-<metadata id="m3-figure">{"name": "t4-07-leblanc-in-and-out", "source": "figs/T4/t4-07-leblanc-in-and-out.py", "function": "f", "labels": ["fig:brn-leblanc"], "sha256": "5a070e60409a56989b3bb1fe19131e44897f065acbbede13fcb232554177b077", "kind": "drawing", "alt": "Bands whose width is a mass. In: salt 1.10, sulfuric acid 0.93, coal as carbon 0.23, limestone 0.94 tonnes. Out: soda ash 1.00, hydrogen chloride 0.69, calcium sulfide 0.68, carbon dioxide 0.83 tonnes. Hydrogen chloride and calcium sulfide are dark."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-leblanc-in-and-out", "source": "figs/T4/t4-07-leblanc-in-and-out.py", "function": "f", "labels": ["fig:brn-leblanc"], "sha256": "5a86e9c06ae31304e1f65e3912cddc9fa6c4ca864a89a5326ae6f4dc513c2445", "kind": "drawing", "alt": "Bands whose width is a mass. In: salt 1.10, sulfuric acid 0.93, coal as carbon 0.23, limestone 0.94 tonnes. Out: soda ash 1.00, hydrogen chloride 0.69, calcium sulfide 0.68, carbon dioxide 0.83 tonnes. Hydrogen chloride and calcium sulfide are dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

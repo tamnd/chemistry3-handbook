@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
-<!-- figure t4-02-cost-against-size from figs/T4/t4-02-cost-against-size.py, function views; fig:fed-cost-against-size -->
-<metadata id="m3-figure">{"name": "t4-02-cost-against-size", "source": "figs/T4/t4-02-cost-against-size.py", "function": "views", "labels": ["fig:fed-cost-against-size"], "sha256": "b9f7880253d63333ec9a2a2eef0cf8782d0114046fe2390c4d4949610abfd75b", "kind": "graph", "alt": "Two graphs for sizes from 1 to 10. On the left the cost of the plant: a dashed straight line up to 10, and a curve that reaches 1.52 at size 2 and 4 at size 10. On the right the cost for each tonne: 100 percent at size 1, 76 at size 2 and 40 at size 10."}</metadata>
+<!-- figure t4-02-cost-against-size from figs/T4/t4-02-cost-against-size.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-cost-against-size", "source": "figs/T4/t4-02-cost-against-size.py", "function": "views", "labels": [], "sha256": "450b70c205e03af45e4b9e7fb2aa13bb3b68eb13e7a2e6864ff641adf6c21eea", "kind": "graph", "alt": "Two graphs for sizes from 1 to 10. On the left the cost of the plant: a dashed straight line up to 10, and a curve that reaches 1.52 at size 2 and 4 at size 10. On the right the cost for each tonne: 100 percent at size 1, 76 at size 2 and 40 at size 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

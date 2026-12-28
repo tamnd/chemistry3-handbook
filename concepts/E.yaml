@@ -678,13 +678,13 @@
   term:
     en: joining of drops
     vi: sự hợp nhất giọt
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/03-four-ways-to-fall-apart
   prerequisites: [emulsion, surface-tension]
 - id: overrun
   term:
     en: overrun
     vi: độ nở
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/05-air-in-a-net
 - id: d-value
   term:
     en: decimal reduction time
@@ -723,13 +723,13 @@
     vi: giống khởi động
   forms:
     en: [starter cultures]
-  home: E3/12-fermentation
+  home: E3/12-fermented-food/02-milk-that-sets
   prerequisites: [fermentation]
 - id: microbial-succession
   term:
     en: succession of microbes
     vi: sự kế tiếp của vi sinh vật
-  home: E3/12-fermentation
+  home: E3/12-fermented-food/06-who-comes-after-whom
   prerequisites: [fermentation]
 - id: food-additive
   term:

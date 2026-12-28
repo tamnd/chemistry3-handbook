@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t4-07-volts-against-current from figs/T4/t4-07-volts-against-current.py, function f; fig:brn-slide -->
-<metadata id="m3-figure">{"name": "t4-07-volts-against-current", "source": "figs/T4/t4-07-volts-against-current.py", "function": "f", "labels": ["fig:brn-slide"], "sha256": "a7d425526be30931f7bda570a5102cdc897698c214de1c62f2b2511fcc86e00e", "kind": "graph", "alt": "Current for each square metre from 0 to 8 kiloamperes to the right, voltage from 2.0 to 4.0 volts upwards. Three straight lines start at 2.40 volts: without a gap to 3.20 at 8, with 2 millimetres to 3.47, with 4 millimetres to 3.74. A filled dot at 7 kiloamperes and 3.10 volts: a cell of 2014. A dashed line at 2.19 volts: the least."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-volts-against-current", "source": "figs/T4/t4-07-volts-against-current.py", "function": "f", "labels": ["fig:brn-slide"], "sha256": "3d1096cef721fbcd6f75b14c084090b973d0c11bca3396d22b4b07826e58821e", "kind": "graph", "alt": "Current for each square metre from 0 to 8 kiloamperes to the right, voltage from 2.0 to 4.0 volts upwards. Three straight lines start at 2.40 volts: without a gap to 3.20 at 8, with 2 millimetres to 3.47, with 4 millimetres to 3.74. A filled dot at 7 kiloamperes and 3.10 volts: a cell of 2014. A dashed line at 2.19 volts: the least."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

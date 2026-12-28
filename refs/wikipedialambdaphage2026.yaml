@@ -1,0 +1,11 @@
+key: wikipedialambdaphage2026
+type: web
+title: "Lambda phage"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Lambda_phage
+accessed: 2026-12-28
+open: true
+note: "Read for the twelve free letters at each end and the ring in the cell."
+uses:
+  B3/11: "A thread that closes to a ring by itself."

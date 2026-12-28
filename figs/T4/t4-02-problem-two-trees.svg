@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.56pt" height="177.52pt" viewBox="0 0 356.56 177.52">
-<!-- figure t4-02-problem-two-trees from figs/T4/t4-02-problem-two-trees.py, function views; fig:fed-problem-two-trees -->
-<metadata id="m3-figure">{"name": "t4-02-problem-two-trees", "source": "figs/T4/t4-02-problem-two-trees.py", "function": "views", "labels": ["fig:fed-problem-two-trees"], "sha256": "b241389b2770847d561a3aabfa5ed19c90867aba654797367b94e0f00ee2bd4d", "kind": "drawing", "alt": "Two trees of invented countries. North has 20 million tonnes: polyethylene 12, PVC 4, polyester 2, everything else 2. South has 5 million tonnes: polyethylene 1, PVC 3, polyester 0.5, everything else 0.5."}</metadata>
+<!-- figure t4-02-problem-two-trees from figs/T4/t4-02-problem-two-trees.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-problem-two-trees", "source": "figs/T4/t4-02-problem-two-trees.py", "function": "views", "labels": [], "sha256": "1dddadd8381c6037775a1711d39818669addfda5c8780f1babbd516d393d0efa", "kind": "drawing", "alt": "Two trees of invented countries. North has 20 million tonnes: polyethylene 12, PVC 4, polyester 2, everything else 2. South has 5 million tonnes: polyethylene 1, PVC 3, polyester 0.5, everything else 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

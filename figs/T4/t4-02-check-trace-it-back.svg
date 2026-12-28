@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-02-check-trace-it-back from figs/T4/t4-02-check-trace-it-back.py, function views; fig:fed-check-trace-it-back -->
-<metadata id="m3-figure">{"name": "t4-02-check-trace-it-back", "source": "figs/T4/t4-02-check-trace-it-back.py", "function": "views", "labels": ["fig:fed-check-trace-it-back"], "sha256": "f01be068ce94ed796a16f83dc7d694f9843d01c706420524844d9c53928b4a38", "kind": "drawing", "alt": "A drinking glass with the words sand, soda, limestone. A shirt with the label 60 percent cotton and 40 percent polyester. A can of a fizzy drink with the list water, sugar, carbon dioxide."}</metadata>
+<!-- figure t4-02-check-trace-it-back from figs/T4/t4-02-check-trace-it-back.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-check-trace-it-back", "source": "figs/T4/t4-02-check-trace-it-back.py", "function": "views", "labels": [], "sha256": "a152ee0b8becb77668fe95700790e10003380b500e70b9e9af483cd41a5d95d6", "kind": "drawing", "alt": "A drinking glass with the words sand, soda, limestone. A shirt with the label 60 percent cotton and 40 percent polyester. A can of a fizzy drink with the list water, sugar, carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

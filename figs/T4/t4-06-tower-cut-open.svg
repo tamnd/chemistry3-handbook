@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure t4-06-tower-cut-open from figs/T4/t4-06-tower-cut-open.py, function way; fig:cnt-tower-cut-open -->
-<metadata id="m3-figure">{"name": "t4-06-tower-cut-open", "source": "figs/T4/t4-06-tower-cut-open.py", "function": "way", "labels": ["fig:cnt-tower-cut-open"], "sha256": "bc5767c82763004b39192f1cc62f1ba5be227e1647390f6665989d53b31ec371", "kind": "apparatus", "alt": "A tower, cut open, with four layers of grains that get thicker downwards. The gas comes in at the top. After each of the first three beds it leaves the tower to the side, goes through a cooler and comes back above the next bed. After bed 4 it leaves for the absorber."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-tower-cut-open", "source": "figs/T4/t4-06-tower-cut-open.py", "function": "way", "labels": ["fig:cnt-tower-cut-open"], "sha256": "843be228706384acd1d463a8b22e27e7ce183ab73eb5eb86966db86bea02084f", "kind": "apparatus", "alt": "A tower, cut open, with four layers of grains that get thicker downwards. The gas comes in at the top. After each of the first three beds it leaves the tower to the side, goes through a cooler and comes back above the next bed. After bed 4 it leaves for the absorber."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

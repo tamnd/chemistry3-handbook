@@ -1,11 +1,28 @@
 /* T4, chapter 9: the share of ethane that can become ethene, against the temperature, with a slider for the pressure and one for the steam. Ideal gases, heat
-   capacities that do not change, and ethene and hydrogen as the only products. */
+   capacities that follow the temperature, and ethene and hydrogen as the only products. */
 chbFigure("slide-the-steam", (function () {
-  var W = 440, H = 300, LEFT = 46, TOP = 38, WIDE = 370, HIGH = 206, GAS = 8.314462618, HEAT = 136940, MESS = 120.64, CP = 19.75, T0 = 298.15;
+  var W = 440, H = 300, LEFT = 46, TOP = 38, WIDE = 370, HIGH = 206, GAS = 8.314462618;
 
+  // The heat capacity of each gas is A + B t + C t^2 + D t^3 + E / t^2 in J/(K mol), t in 1000 K: [up to this t, A, B, C, D, E]
+  // (NIST WebBook; for ethane our fit to its table).
+  var WARM = {
+    C2H4: [[1.2, -6.38788, 184.4019, -112.9718, 28.49593, 0.31554], [6, 106.5104, 13.7326, -2.628481, 0.174595, -26.14469]],
+    H2: [[1, 33.066178, -11.363417, 11.432816, -2.772874, -0.158558], [2.5, 18.563083, 12.257357, -2.859786, 0.268238, 1.97799]],
+    C2H6: [[1.5, -6.366589, 212.168091, -103.069262, 19.500175, 0.374805]]
+  };
+  function gained(gas, t) {                      // heat in kJ and entropy in J/K of one mole from 25 °C to t
+    var u = 0.29815, h = 0, s = 0, rows = WARM[gas], i, r, v;
+    for (i = 0; i < rows.length && u < t; i++) {
+      r = rows[i]; v = Math.min(r[0], t);
+      h += r[1] * (v - u) + r[2] * (v * v - u * u) / 2 + r[3] * (Math.pow(v, 3) - Math.pow(u, 3)) / 3 + r[4] * (Math.pow(v, 4) - Math.pow(u, 4)) / 4 - r[5] * (1 / v - 1 / u);
+      s += r[1] * Math.log(v / u) + r[2] * (v - u) + r[3] * (v * v - u * u) / 2 + r[4] * (Math.pow(v, 3) - Math.pow(u, 3)) / 3 - r[5] * (1 / (v * v) - 1 / (u * u)) / 2;
+      u = v;
+    }
+    return [h, s];
+  }
   function constant(celsius) {
-    var t = celsius + 273.15;
-    return Math.exp(-(HEAT + CP * (t - T0) - t * (MESS + CP * Math.log(t / T0))) / (GAS * t));
+    var t = (celsius + 273.15) / 1000, a = gained("C2H4", t), b = gained("H2", t), c = gained("C2H6", t);
+    return Math.exp(-(136.94 + a[0] + b[0] - c[0] - t * (120.64 + a[1] + b[1] - c[1])) * 1000 / (GAS * 1000 * t));
   }
   function share(celsius, bar, steam) {          // (K + P) x^2 + K n x - K (1 + n) = 0
     var k = constant(celsius), a = k + bar, b = k * steam, c = k * (1 + steam);

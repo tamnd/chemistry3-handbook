@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="98.72pt" viewBox="0 0 348.56 98.72">
 <!-- figure t4-09-check-which-bond from figs/T4/t4-09-check-which-bond.py, function views; fig:crk-check-which-bond -->
-<metadata id="m3-figure">{"name": "t4-09-check-which-bond", "source": "figs/T4/t4-09-check-which-bond.py", "function": "views", "labels": ["fig:crk-check-which-bond"], "sha256": "51717cffda1f482f5a36f1d8f42ce7e15678163a2326da38035e80244941f10d", "kind": "drawing", "alt": "Butane with its four carbon atoms in a row and all hydrogens in the letters. The three bonds have the letters a, b and c."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-check-which-bond", "source": "figs/T4/t4-09-check-which-bond.py", "function": "views", "labels": ["fig:crk-check-which-bond"], "sha256": "88e7503b09d6dd48388d33e34dd2dc271c3c637bf4d8b6f098d29527f51b1ed5", "kind": "drawing", "alt": "Butane with its four carbon atoms in a row and all hydrogens in the letters. The three bonds have the letters a, b and c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-02-carbon-in-carbon-out from figs/T4/t4-02-carbon-in-carbon-out.py, function views; fig:fed-carbon-in-carbon-out -->
-<metadata id="m3-figure">{"name": "t4-02-carbon-in-carbon-out", "source": "figs/T4/t4-02-carbon-in-carbon-out.py", "function": "views", "labels": ["fig:fed-carbon-in-carbon-out"], "sha256": "956a58f809cc96bf21ca58187f0df12cb5c46d1ad9bfe65ee7e7e008d588401d", "kind": "drawing", "alt": "A trunk of 665 million tonnes of carbon in one year comes apart: 392 million tonnes, 59 percent, stay in the carriers, and 273 million tonnes, 41 percent, leave as carbon dioxide on the day of making."}</metadata>
+<!-- figure t4-02-carbon-in-carbon-out from figs/T4/t4-02-carbon-in-carbon-out.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-carbon-in-carbon-out", "source": "figs/T4/t4-02-carbon-in-carbon-out.py", "function": "views", "labels": [], "sha256": "db152e47defcd982ef47e7412ac8e856acf59d9e34bb035b54f576d650ddaa73", "kind": "drawing", "alt": "A trunk of 665 million tonnes of carbon in one year comes apart: 392 million tonnes, 59 percent, stay in the carriers, and 273 million tonnes, 41 percent, leave as carbon dioxide on the day of making."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t4-09-feeds-and-yields from figs/T4/t4-09-feeds-and-yields.py, function views; fig:crk-feeds-and-yields -->
-<metadata id="m3-figure">{"name": "t4-09-feeds-and-yields", "source": "figs/T4/t4-09-feeds-and-yields.py", "function": "views", "labels": ["fig:crk-feeds-and-yields"], "sha256": "76358877658c5e1ca32da0733534394a89d5b84ed39becde5e8033b4c497b35c", "kind": "graph", "alt": "Three bars of 100 kilograms each. Ethane gives 76 of ethene and only small pieces of other things. Propane gives 42 of ethene, 16 of propene and 28 of methane. Naphtha gives 31 of ethene, 16 of propene, 9 of molecules with four carbon atoms, 17 of methane, 2 of hydrogen and 25 of the rest."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-feeds-and-yields", "source": "figs/T4/t4-09-feeds-and-yields.py", "function": "views", "labels": ["fig:crk-feeds-and-yields"], "sha256": "97e76066096dec1f91ceea0d1ce77d1c0e9399c63f4a7aa523ae2440cc7e2723", "kind": "graph", "alt": "Three bars of 100 kilograms each. Ethane gives 76 of ethene and only small pieces of other things. Propane gives 42 of ethene, 16 of propene and 28 of methane. Naphtha gives 31 of ethene, 16 of propene, 9 of molecules with four carbon atoms, 17 of methane, 2 of hydrogen and 25 of the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

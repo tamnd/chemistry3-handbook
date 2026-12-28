@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.64pt" height="212.47pt" viewBox="0 0 375.64 212.47">
 <!-- figure t4-07-solvay-ring from figs/T4/t4-07-solvay-ring.py, function f; fig:brn-solvay -->
-<metadata id="m3-figure">{"name": "t4-07-solvay-ring", "source": "figs/T4/t4-07-solvay-ring.py", "function": "f", "labels": ["fig:brn-solvay"], "sha256": "f2aa2280ab96a35da32546c92f2a4b22703c54c066b8c6c1b27bc07eba797caa", "kind": "drawing", "alt": "Five boxes: kiln, tower, drum, slaker, still. Limestone goes into the kiln, which has a fire. Carbon dioxide goes to the tower, lime to the slaker. Salt goes into the tower. The powder goes from the tower to the drum, soda ash leaves the drum, carbon dioxide goes back to the tower. Ammonium chloride goes from the tower down to the still, ammonia goes back up in violet. Calcium chloride leaves the still."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-solvay-ring", "source": "figs/T4/t4-07-solvay-ring.py", "function": "f", "labels": ["fig:brn-solvay"], "sha256": "1470b468d87b23e3e6fbbbdcf40bf0e336e067008b76874c2f3d923846990961", "kind": "drawing", "alt": "Five boxes: kiln, tower, drum, slaker, still. Limestone goes into the kiln, which has a fire. Carbon dioxide goes to the tower, lime to the slaker. Salt goes into the tower. The powder goes from the tower to the drum, soda ash leaves the drum, carbon dioxide goes back to the tower. Ammonium chloride goes from the tower down to the still, ammonia goes back up in violet. Calcium chloride leaves the still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

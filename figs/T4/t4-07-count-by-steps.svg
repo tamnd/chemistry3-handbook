@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t4-07-count-by-steps from figs/T4/t4-07-count-by-steps.py, function f; fig:brn-steps -->
-<metadata id="m3-figure">{"name": "t4-07-count-by-steps", "source": "figs/T4/t4-07-count-by-steps.py", "function": "f", "labels": ["fig:brn-steps"], "sha256": "852848981dae23bb89b9cfca22b26df0300019f2c3b7af4e106000e15069aeee", "kind": "particles", "alt": "A cell after three steps. On the left three molecules of chlorine have formed, on the right three molecules of hydrogen and six pairs of sodium and hydroxide ions. A counter below: 6 electrons, 3 chlorine, 3 hydrogen, 6 caustic soda."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-count-by-steps", "source": "figs/T4/t4-07-count-by-steps.py", "function": "f", "labels": ["fig:brn-steps"], "sha256": "75978485709324e6847d71e1e07785c559f45aeefb77a8b58e41eb9cd3985dad", "kind": "particles", "alt": "A cell after three steps. On the left three molecules of chlorine have formed, on the right three molecules of hydrogen and six pairs of sodium and hydroxide ions. A counter below: 6 electrons, 3 chlorine, 3 hydrogen, 6 caustic soda."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

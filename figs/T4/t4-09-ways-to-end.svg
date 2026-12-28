@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure t4-09-ways-to-end from figs/T4/t4-09-ways-to-end.py, function views; fig:crk-ways-to-end -->
-<metadata id="m3-figure">{"name": "t4-09-ways-to-end", "source": "figs/T4/t4-09-ways-to-end.py", "function": "views", "labels": ["fig:crk-ways-to-end"], "sha256": "5acaef17feb8a55742ca8f528fd5b07617c73dd87528415a8672669d34e4bc8b", "kind": "mechanism", "alt": "Three rows with two radicals and half-arrows. Two ethyl radicals give butane. A methyl and an ethyl radical give propane. In the third row one ethyl radical takes a hydrogen atom of the other one, and ethane and ethene come out."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-ways-to-end", "source": "figs/T4/t4-09-ways-to-end.py", "function": "views", "labels": ["fig:crk-ways-to-end"], "sha256": "0d6db12b6b4ddbba1b813f71d40282ccf5f54ee451aad48832c6b1b3cfad6e0b", "kind": "mechanism", "alt": "Three rows with two radicals and half-arrows. Two ethyl radicals give butane. A methyl and an ethyl radical give propane. In the third row one ethyl radical takes a hydrogen atom of the other one, and ethane and ethene come out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

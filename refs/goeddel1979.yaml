@@ -1,0 +1,15 @@
+key: goeddel1979
+type: article
+authors: ["David V. Goeddel", "Dennis G. Kleid", "Francisco Bolivar", "Herbert L. Heyneker", "Daniel G. Yansura", "Roberto Crea", "Tadaaki Hirose", "Adam Kraszewski", "Keiichi Itakura", "Arthur D. Riggs"]
+title: "Expression in Escherichia coli of chemically synthesized genes for human insulin"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "76"
+number: "1"
+year: 1979
+pages: "106-110"
+doi: 10.1073/pnas.76.1.106
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/11: "The two chains made apart, as tails of a large protein, and joined."

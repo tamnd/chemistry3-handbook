@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-02-check-who-pays from figs/T4/t4-02-check-who-pays.py, function views; fig:fed-check-who-pays -->
-<metadata id="m3-figure">{"name": "t4-02-check-who-pays", "source": "figs/T4/t4-02-check-who-pays.py", "function": "views", "labels": ["fig:fed-check-who-pays"], "sha256": "1b4d75f4bdfaab2c3ef06cbafa50d3d299020f765cab1df1c2cb6b9debbb742e", "kind": "graph", "alt": "Two falling straight lines over the price of B from 0 to 100. The line of plant P is steep and goes from 160 to 60. The line of plant Q is flat and goes from 120 to 100. They cross at 50 and 110."}</metadata>
+<!-- figure t4-02-check-who-pays from figs/T4/t4-02-check-who-pays.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-check-who-pays", "source": "figs/T4/t4-02-check-who-pays.py", "function": "views", "labels": [], "sha256": "f30703f448cb7e16dd0d7305b4a35a7e2a377890faf2a7376f74a9b76a20cdd0", "kind": "graph", "alt": "Two falling straight lines over the price of B from 0 to 100. The line of plant P is steep and goes from 160 to 60. The line of plant Q is flat and goes from 120 to 100. They cross at 50 and 110."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

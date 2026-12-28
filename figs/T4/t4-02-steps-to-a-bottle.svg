@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure t4-02-steps-to-a-bottle from figs/T4/t4-02-steps-to-a-bottle.py, function views; fig:fed-steps-to-a-bottle -->
-<metadata id="m3-figure">{"name": "t4-02-steps-to-a-bottle", "source": "figs/T4/t4-02-steps-to-a-bottle.py", "function": "views", "labels": ["fig:fed-steps-to-a-bottle"], "sha256": "ce17d6b9ea7eb69698718df7991dca6e168f2798e23359f059877078d4b295fd", "kind": "particles", "alt": "Five boxes with arrows. Natural gas has many molecules with one carbon atom and a few with two. Next ethane with two carbon atoms, then ethene with a double bond, then a long chain, then a milk bottle."}</metadata>
+<!-- figure t4-02-steps-to-a-bottle from figs/T4/t4-02-steps-to-a-bottle.py, function views; no label -->
+<metadata id="m3-figure">{"name": "t4-02-steps-to-a-bottle", "source": "figs/T4/t4-02-steps-to-a-bottle.py", "function": "views", "labels": [], "sha256": "51bc7882b9e278ea7e1d923671c3e1f35a83d96a2d2d42fbb0bca8bc1d6c03e0", "kind": "particles", "alt": "Five boxes with arrows. Natural gas has many molecules with one carbon atom and a few with two. Next ethane with two carbon atoms, then ethene with a double bond, then a long chain, then a milk bottle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
