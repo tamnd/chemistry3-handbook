@@ -30,7 +30,7 @@ There is a trap. The feed is a layer only as long as what comes in reacts at onc
 
 ## Two of everything? {#sec:rwy-two-of-everything}
 
-The board wrote about T2 that the cooling had no second source. How much does a second one help? You know the answer from Volume T4: it depends on what the two have in common (@eq:rtk-common).
+The board wrote about T2 that the cooling had no second source. How much does a second one help? You know the answer from Volume T4: it depends on what the two have in common. The sum is @eq:rtk-common.
 
 ::: example ex:rwy-one-cable (Three helpers on one cable)
 *The question.* A pump, a stirrer and an alarm each fail once in a hundred times when they are needed. All three get their power from one cable, and the cable fails once in a thousand times. How often are all three away?

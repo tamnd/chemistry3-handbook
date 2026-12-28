@@ -22,7 +22,7 @@ After one step the reaction runs $e$ = 2.72 times as fast, after two steps 7.4 t
 *Look back.* This is the "about ten degrees" of the last section. At a barrier of 50 kJ/mol a step is 15 K, and at 120 kJ/mol it is 6.2 K. A higher barrier makes the step shorter. All of them are small numbers. No common reaction gives you a hundred degrees of patience.
 :::
 
-Section 11.4 uses the same ruler for a hot place in a tube with grains (@eq:bds-yardstick).
+Section 11.4 uses the same ruler for a hot place in a tube with grains. It is @eq:bds-yardstick there.
 
 ## One number for a vessel {#sec:rwy-one-number}
 
@@ -88,7 +88,7 @@ Look at the right end of @fig:rwy-distance-to-the-edge. The curve stands upright
 ::: example ex:rwy-same-mixture-larger (The same mixture, a larger cube)
 *The question.* What is $\psi$ for our cubes of 10, 20 and 30 cm?
 
-*What to do.* $q_0$ and $\Delta T_e$ belong to the mixture and stay. Only $a$ changes. It is what the wall takes, and it goes down as $1/L$ (@eq:rwy-surface-and-volume). So $\psi$ grows with the edge.
+*What to do.* $q_0$ and $\Delta T_e$ belong to the mixture and stay. Only $a$ changes. It is what the wall takes, and it goes down as $1/L$, by @eq:rwy-surface-and-volume. So $\psi$ grows with the edge.
 
 - 10 cm: $\psi = 0.18$, and $\theta = 0.22$. This is 2.1 K.
 - 20 cm: $\psi = 0.36$, and $\theta = 0.77$. This is 7.2 K.

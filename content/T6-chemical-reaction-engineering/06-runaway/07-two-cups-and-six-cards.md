@@ -10,7 +10,7 @@ The first lab shows the half of the chapter that is safe to touch: a large body 
 
 **Guess first.** One cup has 50 mL of warm water and one has 400 mL. The small one needs 20 minutes to cool down to some temperature. How long does the large one need to come to the same temperature? ______
 
-::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring adult=true materials="warm-water 450 mL, water 200 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
+::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="safety-glasses 2 pieces, warm-water 450 mL, water 200 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
 
 Nothing in this lab makes heat. It is water that cools, and it is no trial of a runaway. An adult mixes the water, reads the thermometer and pours. Plan an hour.
 
@@ -24,11 +24,11 @@ Nothing in this lab makes heat. It is water that cools, and it is no trial of a 
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. An older child sits beside an adult.
 - **The battery:** the thermometer can have a button battery, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **The floor:** the cups stand on the tray in the middle of the table. Wipe up water at once, because a wet floor is slippery.
-- **Throw away:** the water goes into the sink. Wash the jug and the thermometer with soap. Wash your hands with soap.
+- **Throw away:** the water goes into the sink. Wash the jug with soap. Of the thermometer wash only the tip, and keep the lid of its battery dry. Wash your hands with soap.
 - **If something goes wrong:** cool a burn with cool running water, and call the poison centre or a doctor. If somebody chokes, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
-**On the table.** @fig:rwy-lab-two-cups shows it. You need two clear plastic cups, one of 0.5 L and one as small as you have. You need a plastic measuring jug, a tray, a watch, a kitchen thermometer, paper and a pencil. Keep away from an open window and from a heater.
+**On the table.** @fig:rwy-lab-two-cups shows it. You need two clear plastic cups, one of 0.5 L and one as small as you have. You need a plastic measuring jug, a tray, a watch, a kitchen thermometer, paper and a pencil. Everybody at the table needs safety glasses: two pairs for two people. Keep away from an open window and from a heater.
 
 ::: figure fig:rwy-lab-two-cups {fig=t6-06-lab-two-cups width=1}
 The tray. The same water stands in both cups, and one thermometer goes from one to the other.
@@ -77,7 +77,7 @@ It will not be 2, and it is a good question why. Your cups are no cubes. A littl
 
 *It did not work?* If both cups cool in the same way, the thermometer was perhaps too slow, and you read the number of the other cup. Wait longer. If the first number of the small cup is much below 45 °C, the cold cup took the heat at once. Take the number at five minutes as your start for both.
 
-**Change one thing.** Pour the 50 mL into the *wide* cup in a second run, with the same rules. Now the shape by itself makes the difference. Is it faster or slower than before?
+**Change one thing.** Do a second run with 50 mL in the *wide* cup, with the same rules. The adult mixes the water again, reads the thermometer before the cup is filled, and pours. It is 45 °C at most. Now the shape by itself makes the difference. Is it faster or slower than before?
 
 ## Six cards {#sec:rwy-lab-cards}
 

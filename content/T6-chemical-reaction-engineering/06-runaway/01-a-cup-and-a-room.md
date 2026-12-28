@@ -69,6 +69,8 @@ This is the good side of the law. It lets a lake stay warm in autumn, when the p
 
 ## A slab, a cube, eight cubes {#sec:rwy-shapes-cool}
 
+Size is one thing, and shape is another. In @fig:rwy-check-pancake one amount of a mixture has three shapes.
+
 ::: figure fig:rwy-check-pancake {fig=t6-06-check-pancake width=1}
 The same amount in three shapes: one cube, one flat plate and eight small cubes.
 :::

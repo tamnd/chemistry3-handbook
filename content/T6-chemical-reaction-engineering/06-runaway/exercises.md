@@ -56,6 +56,8 @@ A vessel with an edge of 15 cm has the Semenov number 0.12. Then the same mixtur
 :::
 
 ::: exercise exr:rwy-steps-at-two-temperatures {level=2 kind=computation}
+The ruler of the chapter depends on the temperature of the wall.
+
 - *(a)* Compute one step for a barrier of 80 kJ/mol at 280 K and at 350 K.
 - *(b)* By what factor do ten degrees more speed up the reaction at each of the two temperatures? Use @eq:rwy-step.
 - *(c)* Two vessels have the same $\psi$ of 0.30, one with a wall at 280 K and one with a wall at 350 K. How many degrees above the wall does each of them stand?
