@@ -1,0 +1,8 @@
+"Six columns of points, the errors in kJ/mol. Alkanes near 1.5, alkenes near 4.2, molecules with a benzene ring near 0.4, alcohols near 6.0, ketones near 0.6, esters from minus 5.5 to 0. Dashed lines at plus and minus 3.0, the mean absolute error of all.": "Sáu cột điểm, là các sai số tính bằng kJ/mol. Alkane gần 1,5, alkene gần 4,2, các phân tử có vòng benzene gần 0,4, alcohol gần 6,0, ketone gần 0,6, ester từ âm 5,5 đến 0. Hai nét đứt ở dương và âm 3,0, sai số tuyệt đối trung bình của tất cả."
+"alkanes": "alkane"
+"alkenes": "alkene"
+"with a chain": "có mạch nhánh"
+"alcohols": "alcohol"
+"ketones": "ketone"
+"esters": "ester"
+"error, kJ/mol. A line in a column is the mean of the kind.": "sai số, kJ/mol. Vạch trong một cột là trung bình của loại ấy."

@@ -1,0 +1,6 @@
+"A graph with four rows and an axis from 2100 to 2450 waves per centimetre. A full vertical line marks the band at 2143, a dashed one the perfect spring at 2170. The computed marks are HF 2425, PBE 2127, B3LYP 2212 and CCSD(T) 2153. Two columns give the errors. Against the band they are +282, -16, +69 and +10. Against the spring they are +255, -43, +42 and -17.": "Một đồ thị có bốn hàng và một trục từ 2100 đến 2450 sóng trên mỗi xentimét. Một nét thẳng đứng liền đánh dấu dải phổ ở 2143, một nét đứt đánh dấu lò xo lí tưởng ở 2170. Các dấu tính được là HF 2425, PBE 2127, B3LYP 2212 và CCSD(T) 2153. Hai cột cho các sai số. So với dải phổ chúng là +282, -16, +69 và +10. So với lò xo chúng là +255, -43, +42 và -17."
+"band": "dải phổ"
+"perfect spring": "lò xo lí tưởng"
+"error against": "sai số so với"
+"spring": "lò xo"
+"wavenumber, 1/cm": "số sóng, 1/cm"

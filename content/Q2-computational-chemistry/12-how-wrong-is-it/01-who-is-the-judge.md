@@ -31,7 +31,7 @@ The third of the four ways is the most common one, and it hides well. Take the s
 
 Both are measured. The first is the band in the spectrum, the step from the lowest level to the next one. The second is what the step would be if the spring were perfect. It comes from several bands together [@huberherzberg2026]:
 
-$$ \tilde\nu_\text{band} = \tilde\nu_\mathrm{e} - 2\,\tilde\nu_\mathrm{e}x_\mathrm{e} = 2169.81 - 2 \times 13.288 = 2143.23\ \mathrm{cm^{-1}} . $$
+$$ \tilde\nu_\text{band} = \tilde\nu_\mathrm{e} - 2\,\tilde\nu_\mathrm{e}x_\mathrm{e} = \qty{2169.81}{} - 2 \times \qty{13.288}{} = \qty{2143.23}{}\ \mathrm{cm^{-1}} . $$
 
 Your program computes the curvature at the bottom of the valley and treats the bond as a perfect spring. So its number belongs beside 2170, and beside 2143 it looks worse, or better, than it is. The gap between the two judges is 27 cm⁻¹, and no method has caused it.
 

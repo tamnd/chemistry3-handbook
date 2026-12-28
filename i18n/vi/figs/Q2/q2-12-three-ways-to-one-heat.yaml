@@ -1,0 +1,5 @@
+"Three groups of bars, one for each way, with the errors of six methods in kJ/mol. From the atoms: HF minus 900, PBE plus 41, B3LYP minus 23, omega-B97X-D minus 18, MP2 minus 51, CCSD(T) minus 84. From two gases: plus 85, minus 36, plus 18, minus 24, plus 14 and plus 30. With equal bonds all errors lie between minus 1.3 and plus 3.2, and no bar can be seen.": "Ba nhóm thanh, mỗi con đường một nhóm, với sai số của sáu phương pháp tính bằng kJ/mol. Từ các nguyên tử: HF âm 900, PBE dương 41, B3LYP âm 23, omega-B97X-D âm 18, MP2 âm 51, CCSD(T) âm 84. Từ hai chất khí: dương 85, âm 36, dương 18, âm 24, dương 14 và dương 30. Với liên kết bằng nhau, mọi sai số nằm giữa âm 1,3 và dương 3,2, và không nhìn thấy thanh nào."
+"from the atoms": "từ các nguyên tử"
+"from two gases": "từ hai chất khí"
+"with equal bonds": "với liên kết bằng nhau"
+"computed minus reference, kJ/mol, all in cc-pVTZ": "tính được trừ quy chiếu, kJ/mol, tất cả trong cc-pVTZ"

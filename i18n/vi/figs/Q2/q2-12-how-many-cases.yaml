@@ -1,0 +1,8 @@
+"Three heaps of mean absolute errors of 1000 drawn lists each, on an axis from 0 to 6 kJ/mol. With 5 molecules the bar for 95 of 100 lists goes from 1.2 to 4.8, with 15 from 1.9 to 4.0, with 60 from 2.4 to 3.5. A dashed line stands at 3.0, the value of all 74.": "Ba đống, mỗi đống là sai số tuyệt đối trung bình của 1000 danh sách bốc thăm, trên một trục từ 0 đến 6 kJ/mol. Với 5 phân tử, thanh cho 95 trong 100 danh sách đi từ 1,2 đến 4,8; với 15 từ 1,9 đến 4,0; với 60 từ 2,4 đến 3,5. Một nét đứt đứng ở 3,0, giá trị của cả 74."
+"5 molecules": "5 phân tử"
+"15 molecules": "15 phân tử"
+"60 molecules": "60 phân tử"
+"1.2 to 4.8": "1,2 đến 4,8"
+"1.9 to 4.0": "1,9 đến 4,0"
+"2.4 to 3.5": "2,4 đến 3,5"
+"mean absolute error of one list, kJ/mol": "sai số tuyệt đối trung bình của một danh sách, kJ/mol"

@@ -1,0 +1,6 @@
+"A straight line on a scale with powers of ten: factor 1 at 0, factor 10 at 5.7 kJ/mol, factor 100 at 11.4. Three points: 1.1 kJ/mol gives 1.6, 4.2 gives 5.4, 6.7 gives 15.": "Một đường thẳng trên thang chia theo luỹ thừa của mười: số lần là 1 ở 0, là 10 ở 5,7 kJ/mol, là 100 ở 11,4. Ba điểm: 1,1 kJ/mol cho 1,6; 4,2 cho 5,4; 6,7 cho 15."
+"1.1: factor 1.6, bar for an alcohol": "1,1: 1,6 lần, thanh sai số của một alcohol"
+"4.2: factor 5.4, “chemical accuracy”, 1 kcal/mol": "4,2: 5,4 lần, “độ chính xác hoá học”, 1 kcal/mol"
+"6.7: factor 15, error for ethanol, nothing taken off": "6,7: 15 lần, sai số của ethanol, chưa trừ gì"
+"error of the Gibbs energy, kJ/mol": "sai số của năng lượng Gibbs, kJ/mol"
+"factor in the constant at 298 K": "hằng số sai mấy lần, ở 298 K"

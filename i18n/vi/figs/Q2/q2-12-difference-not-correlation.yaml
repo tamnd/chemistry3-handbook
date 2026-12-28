@@ -1,0 +1,8 @@
+"Two graphs of computed against measured energies with the line of equal values. Left, the computed values of the file lie near the line; the mean absolute error is 3.0 kJ/mol. Right, an invented method gives twice as much each time, and its points lie on a steeper line; the mean absolute error is 11.6 kJ/mol. The correlation is 0.95 in both.": "Hai đồ thị của năng lượng tính được theo năng lượng đo được, có đường thẳng của các giá trị bằng nhau. Bên trái, các giá trị tính được của tệp nằm gần đường ấy; sai số tuyệt đối trung bình là 3,0 kJ/mol. Bên phải, một phương pháp nghĩ ra lần nào cũng cho gấp đôi, và các điểm của nó nằm trên một đường dốc hơn; sai số tuyệt đối trung bình là 11,6 kJ/mol. Độ tương quan ở cả hai bên là 0,95."
+"the values of the file": "các giá trị của tệp"
+"MAE 3.0 kJ/mol": "MAE 3,0 kJ/mol"
+"invented: twice as much": "nghĩ ra: lớn gấp đôi"
+"MAE 11.6 kJ/mol": "MAE 11,6 kJ/mol"
+"correlation 0.95, MAE 3.0 kJ/mol": "độ tương quan 0,95, MAE 3,0 kJ/mol"
+"correlation 0.95, MAE 11.6 kJ/mol": "độ tương quan 0,95, MAE 11,6 kJ/mol"
+"measured, kJ/mol": "đo được, kJ/mol"

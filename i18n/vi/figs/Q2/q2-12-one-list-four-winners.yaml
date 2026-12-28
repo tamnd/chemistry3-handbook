@@ -1,0 +1,5 @@
+"Four columns: size of the mean error, mean absolute error, spread, and range from the lowest to the highest error. In each column five names stand in the order of the number. The first places are PBE0, CAM-B3LYP, LC-omega-PBE and B97-1. No name is first twice.": "Bốn cột: độ lớn của sai số trung bình, sai số tuyệt đối trung bình, độ phân tán, và khoảng từ sai số thấp nhất đến cao nhất. Trong mỗi cột có năm cái tên xếp theo thứ tự của con số. Đứng đầu là PBE0, CAM-B3LYP, LC-omega-PBE và B97-1. Không tên nào đứng đầu hai lần."
+"size of the ME": "độ lớn của ME"
+"spread": "độ phân tán"
+"lowest to highest": "thấp nhất đến cao nhất"
+"all numbers in kJ/mol, the best on top": "mọi con số tính bằng kJ/mol, cái tốt nhất ở trên cùng"

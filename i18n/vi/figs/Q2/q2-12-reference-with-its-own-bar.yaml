@@ -1,0 +1,4 @@
+"Four rows with an energy axis from minus 25 to 15 kJ/mol. Methanol: measured minus 21.3, computed minus 14.6, far outside the bar of 2.5. Ethyl acetate: measured minus 12.3, computed minus 15.7, a little outside. Acetone: measured minus 15.9, computed minus 14.7, inside. Ethane: measured 7.7, computed 10.3, at the end of the bar.": "Bốn hàng với một trục năng lượng từ âm 25 đến 15 kJ/mol. Methanol: đo được âm 21,3, tính được âm 14,6, xa ngoài thanh 2,5. Ethyl acetate: đo được âm 12,3, tính được âm 15,7, hơi ra ngoài. Acetone: đo được âm 15,9, tính được âm 14,7, ở trong. Ethane: đo được 7,7, tính được 10,3, ở đầu thanh."
+"energy of the step from the gas into water, kJ/mol": "năng lượng của bước đi từ pha khí vào nước, kJ/mol"
+"measured, with its bar": "đo được, với thanh sai số"
+"computed": "tính được"
