@@ -1,0 +1,14 @@
+key: czerny1999
+type: article
+authors: [Michael Czerny, Florian Mayer, Werner Grosch]
+title: "Sensory Study on the Character Impact Odorants of Roasted Arabica Coffee"
+journal: "Journal of Agricultural and Food Chemistry"
+volume: 47
+number: 2
+year: 1999
+pages: "695-699"
+doi: 10.1021/jf980759i
+open: false
+note: "Only the abstract was read. A mixture of 27 odorants in oil and water was very close to the smell of real coffee."
+uses:
+  E3/09: "That a mixture of 27 substances smelled very much like coffee."
