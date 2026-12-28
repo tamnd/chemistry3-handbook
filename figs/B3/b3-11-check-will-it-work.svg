@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-11-check-will-it-work from figs/B3/b3-11-check-will-it-work.py, function four; fig:gtl-check-work -->
-<metadata id="m3-figure">{"name": "b3-11-check-will-it-work", "source": "figs/B3/b3-11-check-will-it-work.py", "function": "four", "labels": ["fig:gtl-check-work"], "sha256": "6011a9725c977f951ccd343e00529c685b56b6bfb711df31731f9cca1df55b48", "kind": "story", "alt": "Four lines of DNA. 1: bacterial promoter, start sign, gene with two introns. 2: human promoter, no start sign, gene with two introns. 3: bacterial promoter, start sign, gene without introns. 4: bacterial promoter, no start sign, gene without introns."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-check-will-it-work", "source": "figs/B3/b3-11-check-will-it-work.py", "function": "four", "labels": ["fig:gtl-check-work"], "sha256": "3e932f1b12dfb1b5f278383e231e59b39e5d54e2cec9656a7472cf96042cc38e", "kind": "story", "alt": "Four lines of DNA. 1: bacterial promoter, start sign, gene with two introns. 2: human promoter, no start sign, gene with two introns. 3: bacterial promoter, start sign, gene without introns. 4: bacterial promoter, no start sign, gene without introns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

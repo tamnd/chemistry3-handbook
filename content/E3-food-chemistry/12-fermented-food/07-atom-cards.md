@@ -8,7 +8,7 @@ title: A Glucose of Paper
 
 Four balances stand in this chapter. Do they hold, atom by atom? Not one atom may be left on the table, and none may be missing. And how many of the six carbon atoms leave as a gas on the way to beer?
 
-::: lab lab:mbc-atom-cards (One glucose, rebuilt three times) {kind=activity kit=kitchen materials="paper 3 pieces"}
+::: lab lab:mbc-atom-cards (One glucose, rebuilt three times) {kind=activity kit=kitchen,models adult=true materials="paper 3 pieces, scissors 1 piece"}
 
 ::: figure fig:mbc-lab-cards {fig=e3-12-lab-atom-cards width=1}
 The cards on the table. Above, the 24 atoms of one glucose. Below, the four extra cards of oxygen for the last step.

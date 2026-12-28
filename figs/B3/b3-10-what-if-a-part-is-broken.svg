@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure b3-10-what-if-a-part-is-broken from figs/B3/b3-10-what-if-a-part-is-broken.py, function broken; fig:swi-broken-parts -->
-<metadata id="m3-figure">{"name": "b3-10-what-if-a-part-is-broken", "source": "figs/B3/b3-10-what-if-a-part-is-broken.py", "function": "broken", "labels": ["fig:swi-broken-parts"], "sha256": "343cd08796d127e7c4d82b63b842160fa02b00a31f762c77409f7d3a3bdff6ac", "kind": "drawing", "alt": "A table with six cases. With all parts whole there is much enzyme only with milk sugar. With a broken repressor or a broken place there is always much. With a broken pocket, promoter or door there is hardly any in both cases."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-what-if-a-part-is-broken", "source": "figs/B3/b3-10-what-if-a-part-is-broken.py", "function": "broken", "labels": ["fig:swi-broken-parts"], "sha256": "ac20f3f81cbd90f7f6bcae0a45275effdbe1ab7c059dcfc2ee1b15e80aa848e7", "kind": "drawing", "alt": "A table with six cases. With all parts whole there is much enzyme only with milk sugar. With a broken repressor or a broken place there is always much. With a broken pocket, promoter or door there is hardly any in both cases."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ The best temperature for each conversion. The green line runs below the curve of
 | 0.99 | 262 °C | 288 °C |
 | 0.995 | 223 °C | 245 °C |
 
-The green line answers the question. *Begin hot, and get cooler as you go.* At the start the equilibrium is far away, and only the speed counts. Towards the end the limit is close, and each degree less makes room. For small conversions the green line is no help: at 0.70 it asks for 823 °C, and no catalyst for the shift works there. So at the start you go as hot as the catalyst allows.
+The green line answers the question. *Begin hot, and get cooler as you go.* At the start the equilibrium is far away, and only the speed counts. Towards the end the limit is close, and each degree less makes room. For small conversions the green line is no help: at 0.70 it asks for more than 800 °C, and no catalyst for the shift works there. So at the start you go as hot as the catalyst allows.
 
 The bed does the opposite. It begins cold and ends hot, and it crosses the green line only once. So no single bed that keeps its heat is close to the best road. The cooled tube with its hill is a little better. A row of beds with coolers steps across the green line again and again, like stairs beside a ramp.
 

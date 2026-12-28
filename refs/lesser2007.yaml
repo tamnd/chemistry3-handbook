@@ -1,0 +1,15 @@
+key: lesser2007
+type: article
+authors: [Lenard I. Lesser, Cara B. Ebbeling, Merrill Goozner, David Wypij, David S. Ludwig]
+title: "Relationship between Funding Source and Conclusion among Nutrition-Related Scientific Articles"
+journal: "PLoS Medicine"
+volume: 4
+number: 1
+year: 2007
+pages: "e5"
+doi: 10.1371/journal.pmed.0040005
+accessed: 2026-12-28
+open: true
+note: "CC BY. 206 articles on drinks, 111 with a declared source of money. Of the trials paid by industry only, none was unfavourable; of those without industry money 37 percent were."
+uses:
+  E3/14: "Who pays and what comes out."

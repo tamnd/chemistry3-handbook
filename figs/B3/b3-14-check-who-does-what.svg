@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-14-check-who-does-what from figs/B3/b3-14-check-who-does-what.py, function who; fig:cpr-check-who -->
-<metadata id="m3-figure">{"name": "b3-14-check-who-does-what", "source": "figs/B3/b3-14-check-who-does-what.py", "function": "who", "labels": ["fig:cpr-check-who"], "sha256": "fdb3d75e61eb6ef7b1edc1a2d1373527cad76edc85bb77ff31ee45cabd15ea4f", "kind": "drawing", "alt": "Five cards. A: feel the two letters GG. B: carry a text from the list. C: pair with twenty letters. D: cut one strand. E: cut the other strand. Under each card is an empty field."}</metadata>
+<metadata id="m3-figure">{"name": "b3-14-check-who-does-what", "source": "figs/B3/b3-14-check-who-does-what.py", "function": "who", "labels": ["fig:cpr-check-who"], "sha256": "3f7298f3a984412b69b1cec8ff95b69a4700827aea3ae9afd84d3ee57727fbe5", "kind": "drawing", "alt": "Five cards. A: feel the two letters GG. B: carry a text from the list. C: pair with twenty letters. D: cut one strand. E: cut the other strand. Under each card is an empty field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-08-a-river-comes-back from figs/E2/e2-08-green.py, function delaware; fig:bod-delaware -->
-<metadata id="m3-figure">{"name": "e2-08-a-river-comes-back", "source": "figs/E2/e2-08-green.py", "function": "delaware", "labels": ["fig:bod-delaware"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "graph", "sidecar": "32c1d7f0d2d113e0f3ae54859f28bf55e4d6e9af8a6ae9276dc0e45ecad5cf09", "alt": "Dots for each year from 1965 to 2022: the oxygen of the Delaware in summer. Until 1981 all but three lie at or below 1 milligram in a litre. Then they rise, cross the broken line at 3.5 about 1990, and stay near 5 from 1995 on. The largest value is 6.4 in 2018."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-a-river-comes-back", "source": "figs/E2/e2-08-green.py", "function": "delaware", "labels": ["fig:bod-delaware"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "graph", "sidecar": "f9592440fdf72c2377246127d11f429ddb8aba52cf1db064180795cb997b3c20", "alt": "Dots for each year from 1965 to 2022: the oxygen of the Delaware in summer. Until 1981 all but three lie at or below 1 milligram in a litre. Then they rise, cross the broken line at 3.5 about 1990, and stay near 5 from 1995 on. The largest value is 6.4 in 2018."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

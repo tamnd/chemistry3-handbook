@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-04-fast-pair-slow-pair from figs/E2/e2-04-rounds.py, function doors; fig:ozn-doors -->
-<metadata id="m3-figure">{"name": "e2-04-fast-pair-slow-pair", "source": "figs/E2/e2-04-rounds.py", "function": "doors", "labels": ["fig:ozn-doors"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "drawing", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Two rooms side by side. The small left one is for single atoms O, the large right one for ozone. Between them a wide door with a crowd: an atom goes to ozone after 0.03 seconds, an ozone molecule goes back after 78 minutes. A narrow door leads into the room of the atoms: 8700 years for an O2. A narrow door leads out of the room of ozone, back to O2: 290 days."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-fast-pair-slow-pair", "source": "figs/E2/e2-04-rounds.py", "function": "doors", "labels": ["fig:ozn-doors"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "drawing", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Two rooms side by side. The small left one is for single atoms O, the large right one for ozone. Between them a wide door with a crowd: an atom goes to ozone after 0.03 seconds, an ozone molecule goes back after 78 minutes. A narrow door leads into the room of the atoms: 8700 years for an O2. A narrow door leads out of the room of ozone, back to O2: 290 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

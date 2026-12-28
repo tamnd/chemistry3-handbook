@@ -1,0 +1,3 @@
+"The share of the chains in percent against the length from 0 to 150 units, for three conversions. Each curve is highest at one unit and falls from there: from 10 percent for 90 percent conversion, from 2 percent for 98 and from 0.5 percent for 99.5 percent. The curve for 99.5 is nearly flat.": "Phần của các mạch tính bằng phần trăm theo độ dài từ 0 đến 150 đơn vị, với ba độ chuyển hoá. Đường cong nào cũng cao nhất ở một đơn vị rồi đi xuống từ đó: từ 10 phần trăm với độ chuyển hoá 90 phần trăm, từ 2 phần trăm với 98 và từ 0,5 phần trăm với 99,5 phần trăm. Đường cong của 99,5 gần như nằm ngang."
+"length, units": "độ dài, đơn vị"
+"share of the chains, percent": "phần của các mạch, phần trăm"

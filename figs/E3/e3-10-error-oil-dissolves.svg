@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-10-error-oil-dissolves from figs/E3/e3-10-cups.py, function error; fig:yol-error-dissolves -->
-<metadata id="m3-figure">{"name": "e3-10-error-oil-dissolves", "source": "figs/E3/e3-10-cups.py", "function": "error", "labels": ["fig:yol-error-dissolves"], "sha256": "0f4c21adbf9374924489a602c7d6e442c48e72001c1016747db76a97d2c7154d", "kind": "drawing", "alt": "Left, crossed out: single molecules of fat, each with three chains, spread in water, with a bar of 2 nanometres. Right: yellow drops with red skins in water, with a bar of 3 micrometres, 1500 times as long."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-error-oil-dissolves", "source": "figs/E3/e3-10-cups.py", "function": "error", "labels": ["fig:yol-error-dissolves"], "sha256": "1317c13a6c6a03563b837a368e2c6ce6d6e01dec3da7464d22841a92cad2852d", "kind": "drawing", "alt": "Left, crossed out: single molecules of fat, each with three chains, spread in water, with a bar of 2 nanometres. Right: yellow drops with red skins in water, with a bar of 3 micrometres, 1500 times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

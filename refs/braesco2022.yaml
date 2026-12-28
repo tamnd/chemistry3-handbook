@@ -1,0 +1,15 @@
+key: braesco2022
+type: article
+authors: [Véronique Braesco, Isabelle Souchon, Patrick Sauvant, Typhaine Haurogné, Matthieu Maillot, Catherine Féart, Nicole Darmon]
+title: "Ultra-processed foods: how functional is the NOVA system?"
+journal: "European Journal of Clinical Nutrition"
+volume: 76
+number: 9
+year: 2022
+pages: "1245-1253"
+doi: 10.1038/s41430-022-01099-1
+accessed: 2026-12-28
+open: true
+note: "CC BY. The abstract was read. Agreement (Fleiss kappa) 0.32 for 120 marketed foods and 0.34 for 111 generic foods."
+uses:
+  E3/14: "How well specialists agree on the four groups of Nova."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-11-turn-the-reader from figs/B3/b3-11-turn-the-reader.py, function turn_reader; fig:gtl-turn-the-reader -->
-<metadata id="m3-figure">{"name": "b3-11-turn-the-reader", "source": "figs/B3/b3-11-turn-the-reader.py", "function": "turn_reader", "labels": ["fig:gtl-turn-the-reader"], "sha256": "809ad221df7a1d8eb94d7f47652e66d393fb26baedfa56fdddfebd801d9286e2", "kind": "molecule-3d", "alt": "A protein of two equal chains, dark and light green, on a short piece of DNA, on the left from the side and on the right along the DNA. The chains stand side by side above the DNA, and from the end one sees that they reach down on both sides of the helix."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-turn-the-reader", "source": "figs/B3/b3-11-turn-the-reader.py", "function": "turn_reader", "labels": ["fig:gtl-turn-the-reader"], "sha256": "912233a051a8cdf923394c97411b4952ddbf8d9fa62c8dae1f648f7e7ef0ba67", "kind": "molecule-3d", "alt": "A protein of two equal chains, dark and light green, on a short piece of DNA, on the left from the side and on the right along the DNA. The chains stand side by side above the DNA, and from the end one sees that they reach down on both sides of the helix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ Một đường cong có thể che mất điều quan trọng. @fig:stg-length-a
 
 ## Hãy hỏi cái còn lại {#sec:stg-what-is-left}
 
-Bức tường ấy do câu hỏi mà ra. Ta đã hỏi bao nhiêu đầu đã phản ứng. Hãy hỏi câu kia: *còn lại* bao nhiêu đầu? Ở 95 phần trăm còn 5 trong 100, ở 99,5 phần trăm còn nửa đầu. Ít hơn mười lần, nên mạch dài gấp mười.
+Bức tường ấy do câu hỏi mà ra. Ta đã hỏi bao nhiêu đầu đã phản ứng. Hãy hỏi câu kia: *còn lại* bao nhiêu đầu? Ở 95 phần trăm còn 5 trong 100, ở 99,5 phần trăm thì tính ra còn một nửa của một đầu. Ít hơn mười lần, nên mạch dài gấp mười.
 
 ::: figure fig:stg-scale-that-opens-the-end {fig=m1-04-scale-that-opens-the-end width=1}
 Vẫn phương trình ấy theo phần các đầu còn lại, trên một thang mà mỗi bước là một hệ số mười. Bức tường đã thành một đường thẳng. Kết quả tính.

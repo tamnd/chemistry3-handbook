@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure e2-09-humus-and-chlorine from figs/E2/e2-09-molecules.py, function humus; fig:tap-humus -->
-<metadata id="m3-figure">{"name": "e2-09-humus-and-chlorine", "source": "figs/E2/e2-09-molecules.py", "function": "humus", "labels": ["fig:tap-humus"], "sha256": "99aaf653cb1f512a0642404013284db3e29360647854a2ed63e1fa483e70f7ca", "kind": "structure", "sidecar": "ae1a5d6478ebc8bf61bad022c1ddb670c795d6e46ac9005f89891eaead687c36", "alt": "Left, a ring of six carbon atoms with an OH group and an acid group, inside a pale brown cloud, with dashed lines that lead on to more rings. An arrow with the words chlorine and many steps. Right, the formula of trichloromethane: one carbon atom with three chlorine atoms and a hydrogen atom."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-humus-and-chlorine", "source": "figs/E2/e2-09-molecules.py", "function": "humus", "labels": ["fig:tap-humus"], "sha256": "99aaf653cb1f512a0642404013284db3e29360647854a2ed63e1fa483e70f7ca", "kind": "structure", "sidecar": "1d6b323689fdacbd498141284c260cc2c52f1a4e155f48c072f4d3cb12db511e", "alt": "Left, a ring of six carbon atoms with an OH group and an acid group, inside a pale brown cloud, with dashed lines that lead on to more rings. An arrow with the words chlorine and many steps. Right, the formula of trichloromethane: one carbon atom with three chlorine atoms and a hydrogen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

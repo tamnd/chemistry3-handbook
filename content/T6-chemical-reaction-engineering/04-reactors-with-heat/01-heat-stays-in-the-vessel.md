@@ -76,7 +76,7 @@ It is the water-gas shift, with which plants make hydrogen (@def:rfm-water-gas-s
 *Look back.* Each percent of CO that disappears makes the gas about 12 K warmer. In a plant this is how one looks into a closed bed: with a row of thermometers.
 :::
 
-Another gas gives another number. The gas of @sec:rfm-hot-or-cool in Volume T4 has a little less CO than ours, 8.8 percent, so its line is a little steeper and its beds end some degrees earlier.
+Another gas gives another number. The gas of @sec:rfm-hot-or-cool in Volume T4 has a little less CO than ours, 8.8 percent, and it would get only 98 K warmer. So its line is steeper. It also brings hydrogen and carbon dioxide of its own, and they stop the reaction sooner. Fed at 350 °C, its first bed ends at 421 °C (@ex:rfm-two-beds), and ours ends at 463 °C.
 
 ::: figure fig:wrm-check-what-warms {fig=t6-04-check-what-warms width=1}
 For the first question below. In each row all of A reacts, and no heat leaves.
