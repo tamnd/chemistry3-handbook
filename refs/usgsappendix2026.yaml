@@ -1,0 +1,11 @@
+key: usgsappendix2026
+type: report
+title: "Mineral Commodity Summaries 2026: Appendixes"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-appendixes.pdf
+accessed: 2026-12-28
+open: true
+note: "Appendix C explains the words resource, reserve base and reserves."
+uses:
+  E4/12: "What the words resource and reserve mean."

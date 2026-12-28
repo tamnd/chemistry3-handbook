@@ -1,0 +1,7 @@
+title: Ores
+budget: 43
+concepts: [ore-deposit, hydrothermal-fluid]
+figures: []
+sources: [cox1986, john2010, nistvapour2026, parker1967, shanks2012, usgsappendix2026, usgscopper2020, usgscopper2021, usgscopper2022, usgscopper2023, usgscopper2024, usgscopper2025, usgscopper2026, usgsrubidium2026, wikipediapanguna2026, wikipediapegmatite2026, wikipediavents2026]
+sims: []
+data: [crust-and-chondrite, ore-grades]
