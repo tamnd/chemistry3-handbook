@@ -10,7 +10,7 @@ Take the additives out of a bottle of lemonade, one after the other, and watch w
 An invented lemonade with four additives. Below each one stands what would change without it.
 :::
 
-Without the *acid* the drink is flat and sweet. It is also less protected, as you will see in a moment. Without the *antioxidant* the oxygen in the bottle goes for the aroma and the colour. Without the *colour* the taste stays the same, and yet people say that it tastes weaker, because the eye tastes too (@sec:nos-two-doors). Without the *preservative* nothing changes on the first day. After the bottle was opened a yeast can start, and one yeast cell is enough.
+Without the *acid* the drink is flat and sweet. It is also less protected, as you will see in a moment. Without the *antioxidant* the oxygen in the bottle goes for the aroma and the colour. Without the *colour* nothing changes for the tongue, and the drink looks like water. Without the *preservative* nothing changes on the first day. After the bottle was opened a yeast can start, and one yeast cell is enough.
 
 So one of the four works for your eye, and you may well say that you can do without it. Another works for your safety and for the bin that stays empty. It makes little sense to be for or against *additives*. Each one has its own job, and you can ask for each one whether you want the job done.
 
@@ -47,7 +47,7 @@ $$ \text{pH 3: } \frac{1}{1 + 10^{-1.2}} = 0.94, \qquad \text{pH 4.2: } \frac{1}
 
 This is a nice piece of detective work for a label. If you read "preservative E211", look for an acid in the same list. You will nearly always find one, or you will find a food that is sour by itself.
 
-Bread is only a little sour, about pH 5 to 6. There benzoic acid would be mostly split. Propionic acid has the highest $\mathrm{p}K_\mathrm{a}$ of the three, and it is used against moulds in baked goods. It holds back moulds and hardly touches yeast, and this matters in a dough that has to rise.
+Bread is only a little sour, about pH 5 to 6. There benzoic acid would be mostly split. Propionic acid has the highest $\mathrm{p}K_\mathrm{a}$ of the three, and it is used in baked goods. It holds back moulds and some bacteria [@wikipediapropionicacid2026].
 
 ## Sweet without sugar {#sec:enm-sweet}
 
@@ -73,12 +73,12 @@ Two more jobs you know already from Chapter 10. *Emulsifiers* sit between oil an
 
 ## Two sides of nitrite {#sec:enm-nitrite}
 
-The hardest case comes last. Nitrite is in ham and in many sausages, with the numbers E249 and E250. It does two things there. It slows down *Clostridium botulinum*, the maker of the strongest poison that is known in food. And it gives off NO, which sits down on the iron of the red pigment and keeps the ham pink (@sec:rgo-states).
+The hardest case comes last. Nitrite is in ham and in many sausages, with the numbers E249 and E250. It does two things there. It slows down *Clostridium botulinum*, the maker of one of the strongest poisons that are known. And it gives off NO, which sits down on the iron of the red pigment and keeps the ham pink (@sec:rgo-states).
 
 ::: figure fig:enm-nitrite {fig=e3-13-two-sides-of-nitrite width=1}
 What nitrite does in a sausage from a factory: a danger that it holds back, a colour that it makes, and a group of substances that can form from it.
 :::
 
-The other side: nitrite can turn into nitrosamines with certain amines, above all in great heat, and several nitrosamines cause cancer in animals [@wikipediacuring2026]. So here two harms stand on the scales, one on each side. Leave the nitrite out, and you need another hurdle against a deadly bacterium. Put in more than needed, and you get more of what you do not want. The law answers with a highest amount for the factory. Vitamin C or its relatives are often added beside it, because they catch a part of the nitrite before it can make nitrosamines.
+The other side: nitrite can form nitrosamines with certain amines, above all in great heat, and some of these are known to cause cancer [@wikipediacuring2026]. So here two harms stand on the scales, one on each side. Leave the nitrite out, and you need another hurdle against a deadly bacterium. Put in more than needed, and you get more of what you do not want. The law answers with a highest amount for the factory. Vitamin C or its relatives are often added beside it, because then fewer nitrosamines form.
 
 Is this answer the right one? Chapter 14 looks at what studies with people say about processed meat. Here we only note what the case teaches. The question "is nitrite good or bad?" has no answer. "Which harm is larger, at which amount, with which other hurdle in place?" has one, and it can change when somebody finds a better hurdle. This page is about products from a factory. It is no help for anybody who makes sausages at home.

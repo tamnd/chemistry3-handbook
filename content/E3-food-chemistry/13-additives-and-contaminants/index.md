@@ -10,7 +10,7 @@ Now the three strangers take off their masks. E300 is vitamin C. E160d is the re
 Three numbers from a label, and one place in a garden for each of them. The label is invented.
 :::
 
-On the next shelf lies a bag of maize flour. On its label stands one word, *maize*, and no number at all. In a dry store nothing would have happened. But one sack got damp, a mould grew on a few of the grains, and it left a poison there. Nobody put it in, so no label names it. You cannot see it in the flour either.
+On the next shelf lies a bag of maize flour. On its label stands one word, *maize*, and no number at all. But somewhere between the field and the mill a mould grew on a few of the grains, and it left a poison there. Nobody put it in, so no label names it. You cannot see it in the flour either.
 
 So the question of this chapter is: what is behind an E number? And right behind it comes a second question, which is the more useful one. If the number is no warning, what *is* one? Most of us sort by *natural* and *made*. You will see that this line runs right across the other one, the line between harmless and harmful. In the end we need four words instead of two, and a sum with a unit in it.
 
