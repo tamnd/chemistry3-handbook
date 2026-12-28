@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-05-map-glycolysis from figs/B2/b2-05-scenes.py, function on_the_map; fig:gly-map -->
-<metadata id="m3-figure">{"name": "b2-05-map-glycolysis", "source": "figs/B2/b2-05-scenes.py", "function": "on_the_map", "labels": ["fig:gly-map"], "sha256": "39f8291738a87e8728797953c00dcd76d8371b68568fa8341b81a8704e80ec5d", "kind": "map", "alt": "The map of the volume. The street from glucose 6-phosphate over two trioses to pyruvate is wide and black, with a loaded round tray beside its second part. The streets of food into the cell are dark, all others pale. The mark of the reader stands at pyruvate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-map-glycolysis", "source": "figs/B2/b2-05-scenes.py", "function": "on_the_map", "labels": ["fig:gly-map"], "sha256": "a54c6c6220442099847bb91f8d04e4ac8b30db5887e540316de7229a047a01f1", "kind": "map", "alt": "The map of the volume. The street from glucose 6-phosphate over two trioses to pyruvate is wide and black, with a loaded round tray beside its second part. The streets of food into the cell are dark, all others pale. The mark of the reader stands at pyruvate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

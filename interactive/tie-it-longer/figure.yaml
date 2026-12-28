@@ -2,20 +2,20 @@
 # a model with lengths and angles only (arm() in figs/I2/_i2_11.py, two runs with 600,000 chains each), no measurement. A pure thought: nothing is mixed.
 inputs:
   - key: n
-    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong chuỗi"}
+    label: {en: "Carbon atoms in the chain", vi: "Số nguyên tử carbon trong mạch"}
     min: 2
     max: 8
     step: 1
     start: 2
   - key: free
-    label: {en: "Free ligand, as a power of ten in mol/L", vi: "Phối tử tự do, lũy thừa của mười, mol/L"}
+    label: {en: "Free ligand, as a power of ten in mol/L", vi: "Phối tử tự do, luỹ thừa của mười, mol/L"}
     min: -3
     max: 1
     step: 0.25
     start: 0
 readout:
   - key: near
-    label: {en: "The second hand at the place", vi: "Bàn tay thứ hai ở chỗ trống"}
+    label: {en: "The second hand at the place", vi: "Tay thứ hai ở chỗ trống"}
     unit: "mol/L"
     digits: 2
   - key: free
@@ -23,7 +23,7 @@ readout:
     unit: "mol/L"
     digits: 3
   - key: times
-    label: {en: "The second hand is there more often by a factor of", vi: "Bàn tay thứ hai ở đó thường hơn, số lần"}
+    label: {en: "The second hand is there more often by a factor of", vi: "Tay thứ hai có mặt ở đó nhiều gấp"}
     unit: ""
     digits: 2
   - key: ring
@@ -33,13 +33,13 @@ readout:
 say:
   chain:
     en: "The chain wins by far. Its own second hand is at the place much more often than any free one."
-    vi: "Chuỗi thắng xa. Bàn tay thứ hai của chính nó ở chỗ trống thường hơn nhiều so với một phối tử tự do."
+    vi: "Mạch thắng xa. Tay thứ hai của chính nó hay ở chỗ trống hơn hẳn một phối tử tự do."
   close:
     en: "The chain still wins, but by less than ten."
-    vi: "Chuỗi vẫn thắng, nhưng chưa đến mười lần."
+    vi: "Mạch vẫn thắng, nhưng chưa đến mười lần."
   other:
     en: "The free ligand is at the place more often. A long chain in a strong solution makes no ring."
-    vi: "Phối tử tự do ở chỗ trống thường hơn. Chuỗi dài trong dung dịch đậm đặc không khép vòng."
+    vi: "Phối tử tự do hay ở chỗ trống hơn. Mạch dài trong dung dịch đậm đặc không khép thành vòng."
 # The factor by another way: from the difference of the logarithms.
 checks:
   - in: {n: 2, free: 0}

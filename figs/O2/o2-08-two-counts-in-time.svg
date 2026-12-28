@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-08-two-counts-in-time from figs/O2/o2-08-two-counts-in-time.py, function counts; fig:mic-time -->
-<metadata id="m3-figure">{"name": "o2-08-two-counts-in-time", "source": "figs/O2/o2-08-two-counts-in-time.py", "function": "counts", "labels": ["fig:mic-time"], "sha256": "e21fdeb5ab085d712cfc05fd6eafb8a0f13ca997ca98697626128d1ca3bdde82", "kind": "graph", "alt": "A graph of the share in per cent against time, with equal steps for equal factors from 0.1 to 3000. The orange line of the near product climbs first, has its top of about 80 per cent near the time 4, and falls. The blue dashed line of the far product climbs slowly, crosses the orange line near the time 70 and ends at 98 per cent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-two-counts-in-time", "source": "figs/O2/o2-08-two-counts-in-time.py", "function": "counts", "labels": ["fig:mic-time"], "sha256": "31111640f1a93baea09f82b8d7d8ca18c9825a316e3de13d904cd1c3f8b3866c", "kind": "graph", "alt": "A graph of the share in per cent against time, with equal steps for equal factors from 0.1 to 3000. The orange line of the near product climbs first, has its top of about 80 per cent near the time 4, and falls. The blue dashed line of the far product climbs slowly, crosses the orange line near the time 70 and ends at 98 per cent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure b3-01-check-which-can-vary from figs/B3/b3-01-check-which-can-vary.py, function check_which_can_vary; fig:tfp-check-vary -->
-<metadata id="m3-figure">{"name": "b3-01-check-which-can-vary", "source": "figs/B3/b3-01-check-which-can-vary.py", "function": "check_which_can_vary", "labels": ["fig:tfp-check-vary"], "sha256": "c1402ae8673fea12def7aeca4f8a3ffcea88b3aa38e6a5503b39500954fe1292", "kind": "drawing", "alt": "Three chains of twelve units. Chain A has the unit A twelve times. Chain B has the group A, C, G, T three times. Chain C has the order G, A, T, T, A, C, A, G, C, T, C, A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-check-which-can-vary", "source": "figs/B3/b3-01-check-which-can-vary.py", "function": "check_which_can_vary", "labels": ["fig:tfp-check-vary"], "sha256": "da8bd03bf8c0b51519feb5b6c52ce021cb5fa4bbb7c5455e53f727a3482b32dd", "kind": "drawing", "alt": "Three chains of twelve units. Chain A has the unit A twelve times. Chain B has the group A, C, G, T three times. Chain C has the order G, A, T, T, A, C, A, G, C, T, C, A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p6-08-cold-means-few-tones from figs/P6/p6-08-cold-means-few-tones.py, function f; fig:qui-ball -->
-<metadata id="m3-figure">{"name": "p6-08-cold-means-few-tones", "source": "figs/P6/p6-08-cold-means-few-tones.py", "function": "f", "labels": ["fig:qui-ball"], "sha256": "c05876674894f3bf815bf56323d95cefc5318ee1c184cb57ddc5394573163150", "kind": "drawing", "alt": "Three eighths of a ball. In the first all of it is filled, in the second an eighth of a ball of half the radius, in the third one of a tenth of the radius."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-cold-means-few-tones", "source": "figs/P6/p6-08-cold-means-few-tones.py", "function": "f", "labels": ["fig:qui-ball"], "sha256": "02b4eb1dcd0cfed6cb25d333ed4516a17d97b461a2d2da93fa7c81ee8a97f3aa", "kind": "drawing", "alt": "Three eighths of a ball. In the first all of it is filled, in the second an eighth of a ball of half the radius, in the third one of a tenth of the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

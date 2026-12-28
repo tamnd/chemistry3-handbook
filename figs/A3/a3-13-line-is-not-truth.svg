@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure a3-13-line-is-not-truth from figs/A3/a3-13-paper.py, function line; fig:vad-line -->
-<metadata id="m3-figure">{"name": "a3-13-line-is-not-truth", "source": "figs/A3/a3-13-paper.py", "function": "line", "labels": ["fig:vad-line"], "sha256": "df190a2625287441d597217170b7719e405338dcb9b06d56e63a2492783998eb", "kind": "graph", "alt": "Left: six standards of caffeine from 0 to 50 milligrams in a litre lie on a straight line, with R squared 0.9999. Right: two bars for one tea. It holds 30 milligrams in a litre, and the method reads 27."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-line-is-not-truth", "source": "figs/A3/a3-13-paper.py", "function": "line", "labels": ["fig:vad-line"], "sha256": "b7d4edb37eee74b94852dcf09194923cd3e6ed23b6e56a0d9944b049a1eb11f3", "kind": "graph", "alt": "Left: six standards of caffeine from 0 to 50 milligrams in a litre lie on a straight line, with R squared 0.9999. Right: two bars for one tea. It holds 30 milligrams in a litre, and the method reads 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

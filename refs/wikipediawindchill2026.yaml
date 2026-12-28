@@ -1,0 +1,11 @@
+key: wikipediawindchill2026
+type: web
+title: "Wind chill"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Wind_chill
+accessed: 2026-12-25
+open: true
+note: "Wind chill is a feeling and an index. Wind takes heat faster, and it does not cool a thing below the temperature of the air."
+uses:
+  T2/05: "The problem on wind chill."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-04-opening-ladder-upside-down from figs/O3/o3-04-opening-ladder-upside-down.py, function ladders; fig:sup-opening -->
-<metadata id="m3-figure">{"name": "o3-04-opening-ladder-upside-down", "source": "figs/O3/o3-04-opening-ladder-upside-down.py", "function": "ladders", "labels": ["fig:sup-opening"], "sha256": "2e789de6908a8ee7d9872cff08a4d0869cf12262d865b0ec1886d0f169081c07", "kind": "graph", "alt": "Two upright ladders with the best acid at the bottom. In water, from the bottom: methanol 15.5, ethanol 15.9, tert-butanol 19.2. In the gas, from the bottom: tert-butanol 1568, ethanol 1587, methanol 1597 kJ/mol. The lines from rung to rung cross."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-opening-ladder-upside-down", "source": "figs/O3/o3-04-opening-ladder-upside-down.py", "function": "ladders", "labels": ["fig:sup-opening"], "sha256": "222b0931ccbbd302bca30b1ebe74a2797377fb2c5af36bb02849f84a4e69d0a2", "kind": "graph", "alt": "Two upright ladders with the best acid at the bottom. In water, from the bottom: methanol 15.5, ethanol 15.9, tert-butanol 19.2. In the gas, from the bottom: tert-butanol 1568, ethanol 1587, methanol 1597 kJ/mol. The lines from rung to rung cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

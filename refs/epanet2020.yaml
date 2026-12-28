@@ -1,0 +1,12 @@
+key: epanet2020
+type: report
+authors: [Lewis A. Rossman, Hyoungmin Woo, Michael Tryby, Feng Shang, Terranna Haxton]
+title: "EPANET 2.2 User Manual"
+publisher: "U.S. Environmental Protection Agency"
+year: 2020
+url: https://github.com/USEPA/EPANET2.2
+accessed: 2026-12-27
+open: true
+note: "Chapter 3 was read, with its table of the roughness of new pipes and its table of the losses in fittings."
+uses:
+  T2/06: "The roughness of plastic, steel, iron and concrete, and the loss in bends and valves."
