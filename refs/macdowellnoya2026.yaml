@@ -11,3 +11,4 @@ open: true
 note: "CC BY 4.0. Simulated crowds of hard balls under their own weight. Three of them are in data/P8/hard-ball-sediment."
 uses:
   P8/10: "The crowd of hard balls at the bottom and its thin top, in the data lab."
+  P8/99: "The source of data/P8/hard-ball-sediment, on the page with the data."

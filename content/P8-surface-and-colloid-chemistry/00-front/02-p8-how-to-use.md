@@ -47,7 +47,7 @@ These three come back in the problems of the whole volume, often with other word
 - **Safety** stands in each lab that can hurt you, and beside a story in which somebody was hurt. It is the one box that you never skip.
 - **A note** tells a story or gives an exception. You can skip it the first time.
 
-A word in bold is new at that place. @sec:p8-words has all of them. The stars of a problem tell you how long the way is. ★ needs one idea of the chapter, and ★★ joins two or adds data. ★★★ may take an evening, and it has a hint. The solutions have an appendix of their own at the end of the book.
+A word in bold is new at that place. @sec:p8-words has all of them. The stars of a problem tell you how long the way is. ★ needs one idea of the chapter, and ★★ joins two or adds data. ★★★ may take an evening. The solutions have an appendix of their own at the end of the book.
 
 ## How sure is a number? {#sec:p8-how-sure}
 
