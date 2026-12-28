@@ -1,0 +1,14 @@
+key: walsh2020
+type: article
+authors: [Dylan J. Walsh, Devin A. Schinski, Robert A. Schneider, Damien Guironnet]
+title: "General route to design polymer molecular weight distributions through flow chemistry"
+journal: Nature Communications
+volume: 11
+year: 2020
+pages: "3094"
+doi: 10.1038/s41467-020-16874-6
+accessed: 2026-12-28
+open: true
+note: "Read as the text of Europe PMC (PMC7303143), in parts: the width of the tubes, the dispersities, the condition for the mixing, and the shapes. The way the reactions were run is not used."
+uses:
+  T6/13: "Living chains in a narrow tube: the dispersity at the exit, and distributions drawn by the flow."
