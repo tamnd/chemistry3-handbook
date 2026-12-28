@@ -1,0 +1,1 @@
+- Added: the kit page of P10 in Vietnamese, with its figure and the emergency numbers of Vietnam.
