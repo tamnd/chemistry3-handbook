@@ -50,7 +50,7 @@ Cách đo oxygen bằng chuẩn độ thì A1 kể, trong một bài thực hàn
 
 $$ L = L_0\,\mathrm{e}^{-k_\mathrm{d}t}. $$ {#eq:bod-decay}
 
-Ở đây $L$ là nhu cầu oxygen *còn ở trong nước*, $L_0$ là nhu cầu lúc đầu, và $k_\mathrm{d}$ là [[rate-constant>|hằng số tốc độ]] của sự phân huỷ. Phần đã dùng cho đến thời điểm $t$ là $L_0 - L$.
+Ở đây $L$ là nhu cầu oxygen *còn ở trong nước*, $L_0$ là nhu cầu lúc đầu, và $k_\mathrm{d}$ là [[rate-constant|hằng số tốc độ]] của sự phân huỷ. Phần đã dùng cho đến thời điểm $t$ là $L_0 - L$.
 
 ::: figure fig:bod-bottle {fig=e2-08-bottle-in-the-dark width=1}
 Lượng oxygen bị dùng trong chai qua hai mươi ngày, với một mẫu nước có nhu cầu 20 mg/L và $k_\mathrm{d} = 0{,}23$ mỗi ngày. Dấu ở năm ngày là BOD₅. Đường đứt cộng thêm phần của ammonia, phần này bắt đầu muộn hơn. Tính ra; 20 mg/L và lượng ammonia là tự nghĩ ra.
