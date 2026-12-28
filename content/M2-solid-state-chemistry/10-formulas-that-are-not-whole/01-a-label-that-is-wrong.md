@@ -37,7 +37,7 @@ Beware of one short cut. Whole numbers do not tell that nothing is missing. In t
 An analysis gives the iron in percent by mass. Call it $w$. How do you get $x$?
 
 In 100 g there are $w/55.845$ mole of iron and $(100-w)/15.999$ mole of oxygen. Divide the first number by the second one, and you have the iron for one oxygen:
-$$ 1 - x = \frac{w}{100-w} \times \frac{15.999}{55.845} = 0.2865\,\frac{w}{100-w} . $$ {#eq:fex-percent}
+$$ 1 - x = \frac{w}{100-w} \times \frac{\qty{15.999}{}}{\qty{55.845}{}} = \qty{0.2865}{}\,\frac{w}{100-w} . $$ {#eq:fex-percent}
 
 Try it on the numbers of 1933. Six samples of wüstite had between 76.08 and 76.72 percent of iron [@jette1933]. With $w = 76.72$ you get $1 - x = 0.944$, and with $w = 76.08$ it is $0.911$. So 5.6 to 8.9 percent of the places for iron were empty. A solid with $x = 0$ would have 77.73 percent.
 

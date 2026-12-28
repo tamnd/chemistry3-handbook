@@ -1,17 +1,17 @@
 # M2, chapter 10. The ends are the records 9003308 (NaCl) and 9003112 (KCl), and between them the edge follows a straight line. The still picture is figs/M2/m2-10-exchange.py.
 inputs:
   - key: n
-    label: {en: "Potassium ions in the layer", vi: "Số ion kali trong lớp"}
+    label: {en: "Potassium ions in the layer", vi: "Số ion potassium trong lớp"}
     min: 0
     max: 18
     step: 1
     start: 0
 readout:
   - key: share
-    label: {en: "Share of the places for positive ions", vi: "Tỉ lệ các nút của ion dương"}
+    label: {en: "Share of the places for positive ions", vi: "Tỉ lệ các chỗ của ion dương"}
     digits: 2
   - key: edge
-    label: {en: "Edge by the straight line (pm)", vi: "Cạnh ô theo đường thẳng (pm)"}
+    label: {en: "Edge by the straight line (pm)", vi: "Cạnh ô mạng theo đường thẳng (pm)"}
     digits: 1
 say:
   pure:
@@ -19,7 +19,7 @@ say:
     vi: "Một loại ion dương, một độ dài cạnh. Đây là một muối tinh khiết."
   mixed:
     en: "Two kinds of positive ions share the same places. It is one crystal with one edge between the two."
-    vi: "Hai loại ion dương chia nhau cùng một loại nút. Đây là một tinh thể với một độ dài cạnh nằm giữa hai cạnh kia."
+    vi: "Hai loại ion dương ở chung cùng những chỗ ấy. Đây là một tinh thể, với một độ dài cạnh nằm giữa hai cạnh kia."
 # Computed in Python from the two edges, 564.01 and 628.79 pm.
 checks:
   - in: {n: 0}
