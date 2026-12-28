@@ -2965,7 +2965,7 @@
     vi: liều hấp thụ
   forms:
     en: [absorbed doses]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/01-joules-in-a-kilogram
   prerequisites: [ionizing-radiation]
 - id: effective-dose
   term:
@@ -2973,7 +2973,7 @@
     vi: liều hiệu dụng
   forms:
     en: [effective doses]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/02-weighing-rays-and-organs
   prerequisites: [absorbed-dose]
 - id: linear-no-threshold
   term:
@@ -2981,7 +2981,7 @@
     vi: mô hình tuyến tính không ngưỡng
   forms:
     en: [linear no-threshold models]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/03-a-straight-line-to-zero
   prerequisites: [effective-dose]
 - id: radiometric-dating
   term:
@@ -3011,7 +3011,7 @@
     vi: chất mang
   forms:
     en: [carriers of traces]
-  home: P10/08-chemistry-with-invisible-amounts
+  home: P10/08-chemistry-with-invisible-amounts/03-a-carrier-takes-its-hand
   prerequisites: [radioactivity-activity]
 - id: radiochemical-separation
   term:
@@ -3019,7 +3019,7 @@
     vi: sự tách hoá phóng xạ
   forms:
     en: [radiochemical separations]
-  home: P10/08-chemistry-with-invisible-amounts
+  home: P10/08-chemistry-with-invisible-amounts/04-how-clean-is-clean
   prerequisites: [carrier]
 - id: radioactive-tracer
   term:
@@ -3081,7 +3081,7 @@
     vi: nguyên tố siêu nặng
   forms:
     en: [superheavy elements]
-  home: P10/12-the-edge-of-the-table
+  home: P10/12-the-edge-of-the-table/01-where-does-the-table-end
   prerequisites: [element, nuclear-reaction]
 - id: radiopharmaceutical
   term:

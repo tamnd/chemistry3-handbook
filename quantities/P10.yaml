@@ -139,6 +139,46 @@
   unit: Sv
   home: P10/06-what-a-dose-means
   chapters: [P10/13-seeing-and-healing, P10/14-after-the-accident]
+- symbol: H_\mathrm{T}
+  name: equivalent dose of one organ
+  dim: L^2 T^-2
+  unit: Sv
+  home: P10/06-what-a-dose-means
+- symbol: q
+  name: energy of one decay that stays in the body
+  dim: M L^2 T^-2
+  unit: J
+  home: P10/06-what-a-dose-means
+- symbol: w_\mathrm{R}
+  name: weight of a kind of ray
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: w_\mathrm{T}
+  name: weight of an organ
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: c
+  name: extra chance of a cancer for each dose
+  dim: L^-2 T^2
+  unit: 1/Sv
+  home: P10/06-what-a-dose-means
+- symbol: p
+  name: share of the people who get a cancer without the dose
+  dim: 1
+  unit: 1
+  home: P10/06-what-a-dose-means
+- symbol: k_\mathrm{b}
+  name: share of a substance that leaves the body in each second
+  dim: T^-1
+  unit: s^-1
+  home: P10/06-what-a-dose-means
+- symbol: t_\mathrm{b}
+  name: time in which the body loses half of a stable substance
+  dim: T
+  unit: s
+  home: P10/06-what-a-dose-means
 - symbol: F
   name: share of the radiocarbon of the standard that is left
   dim: 1
@@ -183,3 +223,18 @@
   dim: 1
   unit: 1
   home: P10/04-how-sure-is-a-count
+- symbol: \tau_\mathrm{w}
+  name: mean time of an atom on one place of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_0
+  name: time of one swing of an atom on a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_\mathrm{g}
+  name: mean time in the gas between two touches of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table

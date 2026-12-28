@@ -1,0 +1,14 @@
+key: smith1969
+type: article
+authors: [Mary D. Smith, T. Kernaghan]
+title: "Adsorption of 59Fe on glassware and its effect on data deduced"
+journal: "Journal of Clinical Pathology"
+volume: 22
+year: 1969
+pages: 690-695
+doi: 10.1136/jcp.22.6.690
+url: "https://europepmc.org/article/PMC/PMC474362"
+accessed: 2026-12-28
+note: "Only the abstract was read, at Europe PMC."
+uses:
+  P10/08: "Iron-59 that goes to glass."

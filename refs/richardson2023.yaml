@@ -1,0 +1,15 @@
+key: richardson2023
+type: article
+authors: ["David B. Richardson", "Klervi Leuraud", "Dominique Laurier", "Michael Gillies", "Richard Haylock", "Kaitlin Kelly-Reif", "Stephen Bertke", "Robert D. Daniels", "Isabelle Thierry-Chef", "Monika Moissonnier", "Ausrele Kesminiene", "Mary K. Schubauer-Berigan"]
+title: "Cancer mortality after low dose exposure to ionising radiation in workers in France, the United Kingdom, and the United States (INWORKS): cohort study"
+journal: "BMJ"
+volume: "382"
+pages: "e074520"
+year: 2023
+doi: 10.1136/bmj-2022-074520
+url: https://doi.org/10.1136/bmj-2022-074520
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC: numbers are cited, no figure is copied. Read in Europe PMC."
+uses:
+  P10/06: "The number of workers, their mean dose, and the slope with its interval."
