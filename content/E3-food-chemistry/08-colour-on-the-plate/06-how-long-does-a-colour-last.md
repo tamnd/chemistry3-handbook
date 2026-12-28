@@ -14,14 +14,14 @@ $$ \frac{c}{c_0} = 2^{-t/t_{1/2}}. $$ {#eq:rgo-left}
 This holds at one temperature, one pH and one amount of air. If the products take up no light at the same wavelength, the absorbance falls in the same way.
 :::
 
-The last sentence is about the instrument. It measures an absorbance, and by the law of Beer and Lambert the absorbance is proportional to the concentration of what takes up the light ([[beer-lambert-law]]). But a brown product takes up some light everywhere. Then the instrument sees "colour" that is not the pigment any more.
+The last sentence is about the instrument. It measures an absorbance, and by the law of Beer and Lambert the absorbance is proportional to the concentration of what takes up the light (@law:bee-beer-lambert). But a brown product takes up some light everywhere. Then the instrument sees "colour" that is not the pigment any more.
 
 ::: example ex:rgo-purple-corn (An hour at 121 °C)
 **A drink in a hot tank.** *The colour of purple corn in a model drink had a half-life of 3.43 h at 121 °C [@ali2026]. How much of the colour is left after 15, 30 and 60 minutes?*
 
 *Solution.* For 15 min, $t/t_{1/2} = 0.25/3.43 = 0.073$, and $2^{-0.073} = 0.95$. For 30 min it is $2^{-0.146} = 0.90$, and for 60 min it is $2^{-0.292} = 0.82$.
 
-*Check.* The authors found that 17.9 percent was lost after 60 minutes. The law gives 18.3 percent. It fits well, and it must, because the half-life was computed from this very hour. A test with the same data that made the number is no test.
+*Check.* The authors found that 17.9 percent was lost after 60 minutes. The law gives 18.3 percent. It fits well, and it must, because the half-life was computed from this same hour. A test with the same data that made the number is no test.
 :::
 
 ::: figure fig:rgo-colour-left {fig=e3-08-colour-left width=1}

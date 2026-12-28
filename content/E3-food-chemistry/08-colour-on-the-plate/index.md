@@ -38,7 +38,7 @@ After this chapter you can:
 3. Which chain takes up light of the longer wavelength, one with three double bonds in a row or one with eleven?
 4. A pigment has a half-life of 4 hours. How much of it is left after 12 hours?
 
-The answers are these. In question 1 it is a blue-green, the complementary colour of red (@def:hue-complementary-colour). In question 2 it is $\ce{Fe^3+}$, and a ligand is a particle that holds on to a metal ion with a pair of its electrons ([[ligand]]). In question 3 it is the one with eleven, for the row makes the jump of the electron smaller (@sec:cfl-the-row-grows). In question 4 one eighth is left, because three half-lives have passed (@def:fas-half-life).
+The answers are these. In question 1 it is a blue-green, the complementary colour of red (@def:hue-complementary-colour). In question 2 it is $\ce{Fe^3+}$, and a ligand is a particle that holds on to a metal ion with a pair of its electrons (@def:lig-ligand). In question 3 it is the one with eleven, for the row makes the jump of the electron smaller (@sec:cfl-the-row-grows). In question 4 one eighth is left, because three half-lives have passed (@def:fas-half-life).
 
 ## Predict
 

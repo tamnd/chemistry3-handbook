@@ -46,7 +46,7 @@ Do your own work first. These are our numbers.
 - **Compute.** For P13, $k = \ln(74.273/38.482)/9 = \qty{0.073}{d^{-1}}$ and the half-life is $0.693/0.073 = 9.5$ days. It is the number of the authors. So they used the first and the last point, or something that comes to the same.
 - **Test.** For P13 the constant forecasts 55.5 on day 5, and 44.7 was found, a fifth less. For P9 it forecasts 61.1, and 59.6 was found.
 - **Split.** P13 has a half-life of 5.5 days at first and of 23 days later. P1 has 14 days and then 97. All seven samples do the same: the second half-life is longer than the first.
-- **The judgement.** The number is right for these ten days, and it is wrong as a forecast. After 19 days the law says that a quarter is left. If the slow part goes on, it will be clearly more. A better sentence is: "In P13 half of the colour was gone after about ten days, and the loss got slower with time."
+- **The judgement.** The number is right for these ten days, and it is wrong as a forecast. After 19 days the law says that a quarter is left. If the slow part goes on, it will be more than that. A better sentence is: "In P13 half of the colour was gone after about ten days, and the loss got slower with time."
 
 Why does the loss get slower? The data do not say it. Red cabbage has many anthocyanins, some with a lid and some without. If one kind goes fast and the other kind slowly, the sum falls steeply at first and gently later. In P4 and P8 the little oxygen that was still in the bottle can have been used up. Both ideas can be tested. For the first one, somebody must measure each pigment by itself.
 

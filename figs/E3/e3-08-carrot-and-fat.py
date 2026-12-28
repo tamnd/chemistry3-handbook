@@ -1,6 +1,6 @@
 """E3, Chapter 8. Which pigment goes into which liquid."""
 
-from _e3_08 import FAT_LIGHT, FILL, FULL, GREEN, GREY, INK, MARK, ORANGE, RED, WATER, bent, field, hexagon, figure, page, tint, words
+from _e3_08 import FAT_LIGHT, FILL, FULL, GREEN, GREY, INK, MARK, ORANGE, RED, WATER, bent, field, figure, hexagon, page, tint, words
 
 
 @figure("e3-08-carrot-and-fat", size=(FULL, 2.5), aspect="auto", kind="drawing",

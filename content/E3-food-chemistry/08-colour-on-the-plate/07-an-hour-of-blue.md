@@ -10,7 +10,7 @@ Baking soda makes cabbage water blue at once. Is the reaction then over? Or does
 
 Get your sheet from the Predict box. Then write down which of six cups will look different after one hour: the two with soda, the two with vinegar, or the two as they are.
 
-::: lab lab:rgo-blue-that-fades (Six cups for an hour) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 200 mL, water 1 L, baking-soda 2 g, vinegar 10 mL, measuring-jug 1 piece, pocket-scale 1 piece, thermometer 1 piece, paper 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:rgo-blue-that-fades (Six cups for an hour) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 100 g, warm-water 200 mL, water 1 L, baking-soda 2 g, vinegar 10 mL 5 %, plastic-cup 6 pieces, measuring-jug 1 piece, pocket-scale 1 piece, thermometer 1 piece, paper 2 pieces, safety-glasses 2 pieces"}
 
 ::: safety
 - *Allergies first.* A person with an allergy to cabbage or to a relative of it does not do this lab and is not in the room.
@@ -24,6 +24,7 @@ Get your sheet from the Predict box. Then write down which of six cups will look
 - *The phone* lies firm on a stack of books beside the tray. It does not hang over the water.
 - *The batteries.* The scale and the thermometer can have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid stays closed, and after the lab both go where no small child can reach them.
 - *In an eye:* rinse at once with running water, and take out contact lenses. Somebody else calls the poison centre while you rinse. Do not stop until they tell you.
+- *Throw it away* on the same day. The coloured water goes into the sink with much water, first the vinegar cups, then the plain ones, and then the soda cups. The cabbage and the papers go into the waste bin.
 - *Swallowed:* call the poison centre. If it may have been a battery, call the emergency number at once and do not wait for a sign.
 - *Call the emergency number at once* when somebody chokes, cannot breathe, has a swollen face or a seizure, or cannot be awakened.
 - Write both numbers here before you start. Emergency: ______ Poison centre: ______

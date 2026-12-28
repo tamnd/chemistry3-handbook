@@ -11,13 +11,13 @@ A raw bean is full of tiny spaces with air in them, between the cells. Light bou
 ## One atom goes {#sec:rgo-magnesium-goes}
 
 ::: definition def:rgo-chlorophyll (The green of a leaf) {lean="none: a pigment, met again in food"}
-The green pigment of leaves, beans and peas is [[chlorophyll]]. It has a flat ring like the haem, but with magnesium in the middle, and a long oily tail.
+The green pigment of leaves, beans and peas is chlorophyll (@def:psn-chlorophyll). It has a flat ring like the haem, but with magnesium in the middle, and a long oily tail.
 :::
 
 Compare the two rings. The haem has iron, takes up oxygen, and sits in a protein that dissolves in water. Chlorophyll has $\ce{Mg^2+}$, takes up light, and sits in a membrane. Its tail has 20 carbon atoms and keeps it there. This is why the water of the beans stays nearly clear while the beans are full of dye. Richard Willstätter found the magnesium in 1906 [@wikipediachlorophyll2026], and we will meet him again beside a rose.
 
 The four nitrogen atoms that hold the magnesium would hold two hydrogen ions just as well. In acid there are many of them:
-$$ \ce{Chl-Mg + 2 H+ -> Chl-H2 + Mg^2+}. $$ {#eq:rgo-magnesium}
+$$ \ce{\text{Chl}Mg + 2 H+ -> \text{Chl}H2 + Mg^2+}. $$ {#eq:rgo-magnesium}
 The product is called pheophytin, from a Greek word for "dusky" [@wikipediapheophytin2026]. The ring is still there, and it still takes up light. But the bands have moved, and what comes back is olive.
 
 ::: figure fig:rgo-magnesium {fig=e3-08-chlorophyll-loses-magnesium width=1}
