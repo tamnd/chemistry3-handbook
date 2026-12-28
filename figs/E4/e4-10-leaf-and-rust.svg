@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-10-leaf-and-rust from figs/E4/e4-10-colours.py, function leaf_and_rust; fig:rbd-leaf-and-rust -->
-<metadata id="m3-figure">{"name": "e4-10-leaf-and-rust", "source": "figs/E4/e4-10-colours.py", "function": "leaf_and_rust", "labels": ["fig:rbd-leaf-and-rust"], "sha256": "d9c1ef26c9d01369c8785370f8b132b746f43453b10e974fa04b645443d50f0f", "kind": "story", "alt": "A leaf makes one unit of plant matter and one oxygen molecule. Upper way: the leaf rots, takes the oxygen back, and nothing is left over. Lower way: the leaf is buried in mud. The oxygen molecule is left over. It stays in the air, or it turns four iron ions from two plus to three plus."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-leaf-and-rust", "source": "figs/E4/e4-10-colours.py", "function": "leaf_and_rust", "labels": ["fig:rbd-leaf-and-rust"], "sha256": "e3e943ab5b2920f3b5ab65c1ab614f723ccf0569797378e0f470646e250e4645", "kind": "story", "alt": "A leaf makes one unit of plant matter and one oxygen molecule. Upper way: the leaf rots, takes the oxygen back, and nothing is left over. Lower way: the leaf is buried in mud. The oxygen molecule is left over. It stays in the air, or it turns four iron ions from two plus to three plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

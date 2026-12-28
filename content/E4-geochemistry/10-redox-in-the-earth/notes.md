@@ -22,7 +22,7 @@ The dates before 2000 are taken from a review of 2026 [@crockford2026] and from 
 
 ## Where numbers differ
 
-*Iron in the Hamersley Range.* The encyclopedia page gives $3 \times 10^{11}$ tonnes, and the paper that we use gives more than $10^{13}$ tonnes, forty times as much [@wikipediabandediron2026; @dreher2021]. We made our own estimate: $10^{11}\ \text{m}^2$, 300 m of iron formation, and about 1000 kg of iron in a cubic metre give $3 \times 10^{13}$ tonnes. So we use the larger one. The smaller one may be the part that is worth mining. That is our guess.
+*Iron in the Hamersley Range.* The encyclopedia page gives $3 \times 10^{11}$ tonnes, and the paper that we use gives more than $10^{13}$ tonnes, more than thirty times as much [@wikipediabandediron2026; @dreher2021]. We made our own estimate: $10^{11}\ \text{m}^2$, 300 m of iron formation, and about 1000 kg of iron in a cubic metre give $3 \times 10^{13}$ tonnes. So we use the larger one. The smaller one may be the part that is worth mining. That is our guess.
 
 *The length of the day.* The layers at Joffre Falls give 16.9 hours, within 0.2, for a time 2.46 billion years ago [@lantink2022]. The encyclopedia page has a model with 21 hours for about the same time [@wikipediagreatoxidation2026]. One is read from a stone with a clock in it, and the other is computed.
 

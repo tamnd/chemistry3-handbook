@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="212.47pt" viewBox="0 0 376.68 212.47">
 <!-- figure e4-10-check-clear-or-red from figs/E4/e4-10-maps.py, function clear_or_red; fig:rbd-check-clear-or-red -->
-<metadata id="m3-figure">{"name": "e4-10-check-clear-or-red", "source": "figs/E4/e4-10-maps.py", "function": "clear_or_red", "labels": ["fig:rbd-check-clear-or-red"], "sha256": "3c495524d84ee491cc83c7fe4853e009f6e104a56c77e1739a21252cf1fef10b", "kind": "phase-map", "alt": "The map of iron with three rings: A at pH 5 and 0.0 volts, in the field of dissolved iron. B at pH 7.5 and 0.30 volts, in the field of hematite. C at pH 9.5 and -0.42 volts, close to the borders of magnetite."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-check-clear-or-red", "source": "figs/E4/e4-10-maps.py", "function": "clear_or_red", "labels": ["fig:rbd-check-clear-or-red"], "sha256": "f05df02449b872c1775b671c81ca1cfcd22aaa59b704b1215f62c28f930ff634", "kind": "phase-map", "alt": "The map of iron with three rings: A at pH 5 and 0.0 volts, in the field of dissolved iron. B at pH 7.5 and 0.30 volts, in the field of hematite. C at pH 9.5 and -0.42 volts, close to the borders of magnetite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

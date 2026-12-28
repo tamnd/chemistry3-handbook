@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="255.67pt" viewBox="0 0 376.68 255.67">
 <!-- figure e4-10-waters-on-the-map from figs/E4/e4-10-maps.py, function waters; fig:rbd-waters-on-the-map -->
-<metadata id="m3-figure">{"name": "e4-10-waters-on-the-map", "source": "figs/E4/e4-10-maps.py", "function": "waters", "labels": ["fig:rbd-waters-on-the-map"], "sha256": "3c495524d84ee491cc83c7fe4853e009f6e104a56c77e1739a21252cf1fef10b", "kind": "phase-map", "alt": "The map of iron with five waters. Rain at pH 5.6 and the sea at pH 8.1 are open rings high up in the red field, at 0.89 and 0.74 volts. Ground water is a box from pH 6 to 8 and from -0.10 to 0.20 volts, on the border between dissolved iron and hematite. The Tinto river is a narrow box at pH 2.3 from 0.28 to 0.65 volts. An arrow shows that black mud lies lower. A dashed line for fresh brown mud runs parallel above the border of hematite."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-waters-on-the-map", "source": "figs/E4/e4-10-maps.py", "function": "waters", "labels": ["fig:rbd-waters-on-the-map"], "sha256": "f05df02449b872c1775b671c81ca1cfcd22aaa59b704b1215f62c28f930ff634", "kind": "phase-map", "alt": "The map of iron with five waters. Rain at pH 5.6 and the sea at pH 8.1 are open rings high up in the red field, at 0.89 and 0.74 volts. Ground water is a box from pH 6 to 8 and from -0.10 to 0.20 volts, on the border between dissolved iron and hematite. The Tinto river is a narrow box at pH 2.3 from 0.28 to 0.65 volts. An arrow shows that black mud lies lower. A dashed line for fresh brown mud runs parallel above the border of hematite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
