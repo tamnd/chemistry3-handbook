@@ -42,7 +42,7 @@ Tờ giấy của bài thực hành: một trăm vòng tròn, và một dòng đ
 3. Mặt 1 nghĩa là nguyên tử này đã phân rã. Gạch vòng tròn của nó. Mọi số khác nghĩa là "vẫn còn đó".
 4. Tiếp tục cho đến khi mỗi vòng tròn trống đã được gieo một lần. Đếm những vòng còn trống, và viết con số vào dòng.
 
-**Mười vòng.** Sau đó vẽ số vòng tròn trống theo số vòng chơi, bằng các chấm, và một đường trơn qua $100\times(5/6)^n$.
+**Mười vòng.** Sau đó vẽ số vòng tròn trống theo số vòng chơi, bằng các chấm, và một nét cong trơn qua $100\times(5/6)^n$.
 
 **Nếu bạn dùng dãy chữ số,** hãy đọc từ trái sang phải, từng dòng một, như thể đó là các lần gieo của bạn. Vòng sau đọc tiếp ở chỗ vòng trước dừng lại. Trong ván của chúng tôi, mười vòng dùng hết 521 chữ số.
 
