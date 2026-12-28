@@ -19,7 +19,7 @@ title: Answers and Solutions
 ::: answer chk:wcl-isochron
 1. The start is 0.704. The line climbs by 0.0858 while $x$ goes from 0 to 3, so the slope is 0.0286. The age is $\ln(1.0286)/(1.395 \times 10^{-11}) = 2.0 \times 10^{9}$ years.
 2. No. On the line it would have $0.704 + 0.0286 \times 6.0 = 0.876$. It lies far below, so it has lost strontium-87, or it has taken up rubidium later. Heat or hot water may have opened it.
-3. The line had the same start and only half of the slope, about 0.0140. The point furthest to the right has moved most. One thousand million years ago it stood at (4.56, 0.7695).
+3. The line had the same start and only half of the slope, about 0.014. The point furthest to the right has moved most. One thousand million years ago it stood at (4.56, 0.7695).
 :::
 
 ::: answer chk:wcl-do-they-agree

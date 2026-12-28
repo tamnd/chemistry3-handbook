@@ -12,7 +12,7 @@ One seat in zircon and three ions that might take it, all drawn to one scale. Ra
 
 Zirconium has the charge 4+ and a radius of 84 pm. Uranium, $\ce{U^4+}$, has the same charge and 100 pm. It is a little large, but it gets in. Lead comes as $\ce{Pb^2+}$, with 129 pm and only half the charge. It stays outside.
 
-So a zircon has uranium in it, from ten atoms in a million up to one in a hundred by mass [@wikipediazircon2026]. And it has almost no lead of its own. This is the kind case from Volume P10 (@sec:old-guest-list): the lower half of the glass was empty. One can even test it. Ordinary lead always brings some lead-204 along, and no decay makes lead-204. Where there is none, there was no ordinary lead either.
+So a zircon has uranium in it, from ten parts in a million up to one part in a hundred by mass [@wikipediazircon2026]. And it has almost no lead of its own. This is the kind case from Volume P10 (@sec:old-guest-list): the lower half of the glass was empty. One can even test it. Ordinary lead always brings some lead-204 along, and no decay makes lead-204. Where there is none, there was no ordinary lead either.
 
 ::: definition def:wcl-uranium-lead-dating (Uranium-lead dating) {lean="none: a definition, with nothing to prove"}
 **Uranium-lead dating** finds the age of a mineral from two clocks at once, uranium-238 with lead-206 and uranium-235 with lead-207. The two ages are compared.
