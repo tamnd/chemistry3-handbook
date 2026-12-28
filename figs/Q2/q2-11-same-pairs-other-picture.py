@@ -18,4 +18,4 @@ def fig(c):
     for k, x, name in zip(bonds + ears, (1.75, 5.1, 8.4, 11.75), ("a bond", "the other bond", "a lone pair", "the other lone pair")):
         lobes(c, k * (1 if k[1] > 0 else -1), (x, 3.0), 0.92, view)
         words(c, x, 0.75, name)
-    words(c, 6.73, 0.2, "mixed from the four above, no new calculation", size=SMALL, color=GREY)
+    words(c, 6.73, 0.2, "mixed from the orbitals of the levels, no new calculation", size=SMALL, color=GREY)

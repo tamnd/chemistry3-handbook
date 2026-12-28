@@ -14,7 +14,10 @@ def fig(c):
     end = 100 * float(np.linalg.norm(h))
     x = np.arange(-150, 251, 0.5)
     d = density_of_water(x[:, None] / 100 * h / (end / 100))
-    f = graph(c, (1.3, 1.25, 13.1, 5.2), (-150, 250), (-3, 3), range(-100, 251, 50), [-2, 0, 2], "place on the line, pm from oxygen", "density, electrons in a cube of 53 pm")
+    f = graph(c, (1.3, 1.25, 13.1, 5.2), (-150, 250), (-3, 3), range(-100, 251, 50), [], "place on the line, pm from oxygen", "density, electrons in a cube of 53 pm")
+    for v, s in ((-2, "0.01"), (0, "1"), (2, "100")):
+        c.segment(f(-150, v), f(250, v), color=GREY, width=0.3, layer=BACK)
+        words(c, f(-150, v)[0] - 0.12, f(0, v)[1], s, pos="left", size=SMALL)
     through(c, f, list(zip(x, np.log10(d))), color=HYBRID, width=1.8)
     i = int(np.argmin(np.where((x > 30) & (x < 85), d, 9e9)))
     j = int(np.argmax(np.where((x > x[i]) & (x < end), d, 0)))
@@ -23,4 +26,4 @@ def fig(c):
         c.segment(f(u, -3), f(u, 3), color=GREY, width=0.7, dash="dashed", layer=BACK)
         words(c, f(u, 0)[0] + 0.12, 5.0, s, pos="right")
     c.circle(f(x[i], log10(d[i])), 0.09, color=FIELD, fill="white", width=1.3, layer=MARK)
-    words(c, f(x[i], 0)[0], f(0, log10(d[i]))[1] - 0.38, f"lowest place, {d[i]:.2f}", size=SMALL, color=FIELD)
+    words(c, f(x[i], 0)[0] - 0.55, f(0, log10(d[i]))[1] - 0.38, f"lowest place, {d[i]:.2f}", size=SMALL, color=FIELD)

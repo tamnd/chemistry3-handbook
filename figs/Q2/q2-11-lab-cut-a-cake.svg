@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure q2-11-lab-cut-a-cake from figs/Q2/q2-11-lab-cut-a-cake.py, function fig; fig:chg-lab-map -->
-<metadata id="m3-figure">{"name": "q2-11-lab-cut-a-cake", "source": "figs/Q2/q2-11-lab-cut-a-cake.py", "function": "fig", "labels": ["fig:chg-lab-map"], "sha256": "a809beb5180c5a6d94cb43b5aab07d1b06ba0ab984c51dfad08fe03ee2054422", "kind": "map", "alt": "A map of six by five square fields, each with a number. Town A in the second column and second row, town B in the fifth column and first row, town C in the fifth column and fourth row. A river runs from top to bottom after the second column with a bridge in the fourth row. Dashed lines are the borders of three districts."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-lab-cut-a-cake", "source": "figs/Q2/q2-11-lab-cut-a-cake.py", "function": "fig", "labels": ["fig:chg-lab-map"], "sha256": "9a14834207adf5d3bada3e72502c4a8dc509dada4b7a3b690072e44b4f39ba12", "kind": "map", "alt": "A map of six by five square fields, each with a number. Town A in the second column and second row, town B in the fifth column and first row, town C in the fifth column and fourth row. A river runs from top to bottom after the second column with a bridge in the fourth row. Dashed lines are the borders of three districts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

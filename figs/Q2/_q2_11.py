@@ -371,10 +371,10 @@ def points_potential(charges, places, at):
 
 def map_of_points(c, charges, places, balls, at, scale, top, window, steps=8):
     """The potential of point charges in their plane with the colours of a scale. balls: the radius of each atom, white and without colours."""
-    x, y = np.linspace(window[0], window[1], 121), np.linspace(window[2], window[3], 121)
+    x, y = (np.linspace(a, b, 123)[1:-1] for a, b in (window[:2], window[2:]))            # spots adds the edge
     v = points_potential(charges, places, np.stack(np.meshgrid(x, y), axis=-1))
     box = [at[0] + scale * window[0], at[1] + scale * window[2], at[0] + scale * window[1], at[1] + scale * window[3]]
-    rect(c, *box, color=None, fill=hue_of(0, top), k=0, layer=BACK)
+    c.path([(box[0], box[1]), (box[2], box[1]), (box[2], box[3]), (box[0], box[3])], closed=True, color=None, fill=hue_of(0, top), layer=BACK)
     for sign in (1, -1):
         for i in range(steps):
             f = np.clip((sign * v - (i + 0.25 * (i == 0)) * top / steps) / top, -1, 1)

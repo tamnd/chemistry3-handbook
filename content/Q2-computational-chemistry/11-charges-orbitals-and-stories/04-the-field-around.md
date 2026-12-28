@@ -21,10 +21,10 @@ There is no atom in this formula that owns electrons, so no fence is needed. The
 
 *A charge at a distance.* Two charges of one $e$ at the distance $r$ have the energy $1389.4/r$ kJ/mol, with $r$ in units of 100 pm.
 
-*The side of the lone pairs.* Oxygen is 3.00 units away and each hydrogen atom 3.67. So
-$$ V = 1389.4\left(\frac{-0.658}{3.00} + \frac{2\cdot0.329}{3.67}\right) = -55.6. $$
+*The side of the lone pairs.* Oxygen is 3.000 units away and each hydrogen atom 3.666. So
+$$ V = 1389.4\left(\frac{-0.658}{3.000} + \frac{2\cdot0.329}{3.666}\right) = -55. $$
 
-*The other side.* Now the hydrogen atoms are nearer, 2.53 units, and $V = +56.6$ kJ/mol.
+*The other side.* Now the hydrogen atoms are nearer, 2.529 units, and $V = +57$ kJ/mol. (Keep three digits after the point. The two large parts nearly cancel, so a small rounding shows.)
 
 *Check.* The two sides are nearly mirror images, as for one arrow. And the numbers are small beside a single charge of $1\,e$, which gives 463 kJ/mol at this distance. The plus and the minus of a neutral molecule nearly cancel, and only the rest is felt outside.
 :::
@@ -45,7 +45,7 @@ The potential around water from the three point charges of @ex:chg-water-from-th
 
 Many pictures in papers have no scale at all, or each molecule has a scale of its own. Then a red place in one picture and a red place in the other say nothing about each other.
 
-The second choice is the wall. Further out all potentials get weaker. Go in, and they grow. For the three points of water you had −56 kJ/mol at 300 pm on the side of the lone pairs. At 400 pm the same formula gives −32 kJ/mol. So a picture on a wide wall looks paler than one on a narrow wall, and the molecule is the same.
+The second choice is the wall. Further out all potentials get weaker. Go in, and they grow. For the three points of water you had −55 kJ/mol at 300 pm on the side of the lone pairs. At 400 pm the same formula gives −32 kJ/mol. So a picture on a wide wall looks paler than one on a narrow wall, and the molecule is the same.
 
 So a picture needs four names: the method, the set, the wall and the scale. If one is missing, look at the shape and do not read the colours.
 
@@ -56,7 +56,7 @@ Let two water molecules meet. The hydrogen atom of one, a blue place, turns to t
 And here is what the colours leave out.
 
 - *The push.* When two clouds overlap, the energy rises steeply, because equal spins keep apart. The potential of one molecule knows nothing about this.
-- *The answer of the cloud.* The formula has the cloud as it is without a neighbour. A charge that comes near pulls it out of shape. Soft clouds, as those of large atoms, give way a lot.
+- *The answer of the cloud.* The formula has the cloud as it is without a neighbour. A charge that comes near pulls it out of shape. Soft clouds, as those of large atoms, give way more than hard ones.
 - *Everything after the first step.* In a reaction bonds break and new ones form. The energy of the pass between them is not in the picture (O3 has the maps for this).
 
 So the honest sentence is: "A positive partner will first be drawn to this side." The sentence "it reacts here" needs a calculation of the way, or an experiment.

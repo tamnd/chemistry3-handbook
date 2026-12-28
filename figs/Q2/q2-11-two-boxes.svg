@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure q2-11-two-boxes from figs/Q2/q2-11-two-boxes.py, function fig; fig:chg-boxes -->
-<metadata id="m3-figure">{"name": "q2-11-two-boxes", "source": "figs/Q2/q2-11-two-boxes.py", "function": "fig", "labels": ["fig:chg-boxes"], "sha256": "a07f441456aaed8aea45281e92d07fb65181b91722e793d8d72031eb44c15fe5", "kind": "drawing", "alt": "Two boxes. The left one, nature has it too, holds the dipole moment, the density, the potential at a place, the price of the first electron and the shape. The right one, needs a rule, holds the charge of an atom, the electrons in a bond, one single orbital, the energy of a level and the cloud minus free atoms."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-two-boxes", "source": "figs/Q2/q2-11-two-boxes.py", "function": "fig", "labels": ["fig:chg-boxes"], "sha256": "8df34ba35eeee83f75867be48b9c97e6dfa6702a0f476c5ca57f74bdad5e84a7", "kind": "drawing", "alt": "Two boxes. The left one, nature has it too, holds the dipole moment, the density, the potential at a place, the price of the first electron and the shape. The right one, needs a rule, holds the charge of an atom, the electrons in a bond, one single orbital, the energy of a level and the cloud minus free atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
