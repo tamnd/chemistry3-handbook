@@ -6,7 +6,7 @@ Radium is faithful. Its salts gave the same reading year after year. Polonium is
 
 ## Polonium fades {#sec:fog-polonium-fades}
 
-Marie Curie gave the number in her lecture of 1911. Polonium disappears by half in 140 days [@curie1911lecture]. The half of what? Of what is there at the moment when you begin to look.
+Marie Curie gave the number in her lecture of 1911. Polonium disappears by half in 140 days [@curie1911lecture]. Half of what? Of what is there at the moment when you begin to look.
 
 ::: figure fig:fog-polonium {fig=p10-01-polonium-fades width=1 interactive=polonium-fades}
 The share of polonium-210 that is left. After each half-life there is half of what was there before. The ring stands at the 140 days of the lecture. The curve is a model with the half-life of a table of our time, 138.376 days.
@@ -19,7 +19,7 @@ $$\frac{N}{N_0} = \left(\frac{1}{2}\right)^{t/t_{1/2}}$$ {#eq:fog-share-left}
 $N_0$ is the number of atoms at the start and $N$ the number after the time $t$. The exponent is the number of half-lives that have passed, and it need not be whole. Why a crowd of atoms keeps this rule, when no single atom knows it, is told in @sec:dec-many-atoms and, with the mathematics, in Chapter 3.
 
 ::: example ex:fog-polonium (Was 140 days right?)
-Take the half-life of today, 138.376 days. How much polonium is left after the 140 days of the lecture?
+Take the measured half-life of our time, 138.376 days. How much polonium is left after the 140 days of the lecture?
 
 $$\frac{t}{t_{1/2}} = \frac{140}{138.376} = 1.0117, \qquad \frac{N}{N_0} = \left(\frac{1}{2}\right)^{1.0117} = 0.496.$$
 
@@ -32,7 +32,7 @@ The rule works on the Christmas of @sec:fog-a-christmas, too. The strong part ha
 
 ## Four numbers for four nuclides {#sec:fog-four-nuclides}
 
-This chapter needs four kinds of atoms. Here is what we know about them today. The numbers are given, and we ask you to take them as they are. Chapter 3 shows how one gets a half-life of billions of years without waiting for it.
+This chapter needs four kinds of atoms. Here is what is known about them. The numbers are given, and we ask you to take them as they are. Chapter 3 shows how one gets a half-life of billions of years without waiting for it.
 
 | Nuclide | Half-life | Decays per second in 1 g | Energy of its own step |
 | :--- | ---: | ---: | ---: |

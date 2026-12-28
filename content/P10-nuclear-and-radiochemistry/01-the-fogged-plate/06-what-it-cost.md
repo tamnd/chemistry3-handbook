@@ -26,11 +26,11 @@ What was printed about harm, and what happened meanwhile. Between the two rows y
 
 In 1917 a company in New Jersey needed watches and instruments that shine in the dark, for the war. It hired up to 250 young women, some of them 15 years old. They painted the numbers with a paint that held radium. For a fine line they were encouraged to point the brush with their lips [@coursey2022].
 
-Now set two rooms side by side. In the laboratory of the state, people who measured radium held the tubes with forceps, and lead stood between them and the source. When somebody asked one of them in court how she knew of the danger, she named Rutherford's book. In the painting room the same radium went into the mouth, and nobody had told the women [@coursey2022]. (S13 tells what followed in @sec:dec-inside.)
+Now set two rooms side by side. In the laboratory of the state, people who measured radium held the tubes with forceps, and lead stood between them and the source. When somebody asked one of them in court how she knew of the danger, she named Rutherford's book. In the painting room the same radium went into the mouth, day after day, as part of the work [@coursey2022]. (S13 tells what followed in @sec:dec-inside.)
 
 The rays were the same. The difference was where the knowledge was, and who had an interest in passing it on. When the first women fell ill, the company paid for studies that should show other causes. Five of them went to court. In June 1928 there was a settlement with money for them, and the company admitted no fault [@coursey2022].
 
-Something came of it all the same. The brush went out of the mouth from about 1926 on. From 1934 there were handbooks for the work with radium, and in 1941 one for this very trade. What people know about radium inside the body they know for a large part from these women [@coursey2022].
+Something came of it all the same. The brush went out of the mouth from about 1926 on. From 1934 there were handbooks for the work with radium, and in 1941 one for this same trade. What people know about radium inside the body they know for a large part from these women [@coursey2022].
 
 ## Which rule answers which harm? {#sec:fog-then-and-now}
 
@@ -42,7 +42,7 @@ Five things that went wrong, and the rule that answers each one. The rules on te
 - *The brush.* From outside, alpha rays end in the dead skin. Radium in the body is another case, and S13 has the two words for it (@def:dec-contamination). The answer is as old as laboratories: nothing goes into the mouth.
 - *The air in the shed.* Radium gives off a gas, and there was no hood. Work with open sources belongs under one.
 - *Nobody measured.* A body feels nothing. So workers who can get more than a small dose must carry something that measures it [@cornellworkers2026]. How one counts a dose is the subject of Chapter 6.
-- *Nobody told them.* Workers must be told what they work with, what it can do and how they avoid it [@cornellworkers2026]. This rule needs no physics. It would have helped more than all the others.
+- *The knowledge stayed in one house.* Workers must be told what they work with, what it can do and how they avoid it [@cornellworkers2026]. This rule needs no physics. It would have helped more than all the others.
 
 Look at the list again. Two of the five rules are about rays. Three would help in any workshop.
 
