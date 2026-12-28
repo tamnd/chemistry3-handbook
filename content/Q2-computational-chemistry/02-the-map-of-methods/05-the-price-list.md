@@ -8,7 +8,7 @@ You have a method, a set and a molecule. Before you start the run, one question 
 
 @ex:lev-integrals counted the pushes: twice as many functions, sixteen times as many numbers. Other parts of a method have other powers. A sum over two full levels and two empty ones, with one more step to prepare it, gives the fifth power for MP2. The triples of CCSD(T) take three full levels and four empty ones, and this gives the seventh.
 
-::: law law:lev-scaling (The price of a larger molecule) {lean="none: a statement about programs, tested by measured times"}
+::: law law:lev-scaling (The price of a larger molecule) {lean="none: a statement about programs, counted, and only in part tested here"}
 For one method and one kind of set, the time of a large calculation grows with a fixed power of the number of functions $K$,
 $$ t = c\,K^p . $$ {#eq:lev-scaling}
 The power $p$ is about 3 for a functional without exchange from HF when the pushes are fitted, 4 for HF and for a hybrid, 5 for MP2 and 7 for CCSD(T).
@@ -38,13 +38,19 @@ This also answers the question at the beginning of the chapter. One minute, the 
 
 ## Our own clock {#sec:lev-chains}
 
-Is it true? We took the unbranched alkanes from methane to pentane. Each further carbon atom brings 24 functions of the set def2-SVP. Each run had one processor for itself, and we count the time in which this processor worked.
+Is it true? We took unbranched alkanes with one to eight carbon atoms, and B3LYP in the set def2-SVP. Each further carbon atom brings 24 functions. Beside them we put two much cheaper methods with longer chains: GFN2-xTB and MMFF94, a force field, which has no electrons at all. Each run had one thread on a server that other people use, too. A time holds the energy and its slope.
 
 ::: figure fig:lev-chains {fig=q2-02-time-for-growing-chains width=1}
-The processor time of one energy for the alkanes with one to five carbon atoms, by five methods in the set def2-SVP. Both scales have equal steps for equal factors. The slope of a line is the power. Measured here, one thread; the fastest of several runs.
+The time of one energy with its slope for chains of carbon atoms, by B3LYP/def2-SVP, by GFN2-xTB and by the force field MMFF94. Both scales have equal steps for equal factors. The slope of a line is the power, and the dashed line has the power 4. Measured here, one thread.
 :::
 
-{{CHAINTEXT}}
+B3LYP takes 7 s for methane and 166 s for octane. Butane has 106 functions and octane 202, and the time grows from 57 to 166 s. This is the power 1.7 and not 4. Is the law wrong? No, our molecules are small. Much of the time goes into parts with a lower power, such as the grid. And in a chain the far parts share no functions, so the program skips many pushes. The law is the careful guess here: by the power 4 octane would take 13 times as long as butane, and it took 3 times as long.
+
+The distance between the lines is larger than any power. For butane B3LYP takes 57 s and GFN2-xTB 0.06 s, a thousand times less. The force field takes less than a ten-thousandth of a second.
+
+::: remark rem:lev-to-come (Numbers that are still to come)
+MP2 and CCSD(T) have no line in @fig:lev-chains. Our own runs for them have not ended yet. Their powers 5 and 7 in @law:lev-scaling are counted from the sums, and we have not measured them. When the runs have ended, their times will stand here. We leave the place open and put no number into it.
+:::
 
 ::: pitfall pit:lev-seconds (Seconds are not a property of a method)
 Do not take a time from this page as the time of your own run. It depends on the program, on the processor, on the memory and on how much else the computer is doing. The powers travel better than the seconds. So measure a small molecule on your own computer and scale from there.
@@ -93,10 +99,10 @@ Each number takes eight bytes. For 115 functions the integrals fill 0.18 gigabyt
 What has to be kept, against the number of functions: the cloud, the fitted pushes, all pushes, the double lifts of CCSD. The two lines across are 16 gigabytes, a usual laptop, and 1 terabyte. Counted with three fitting functions for each function, and with one full level for nine empty ones.
 :::
 
-The double lifts of coupled cluster are worse, because the program cannot make them again. There is one number for each two full and two empty levels, and all of them are changed in each round. A run that asks for more memory than the computer has stops, often after hours. So estimate this number first.
+The double lifts of coupled cluster are worse, because the program cannot make them again. There is one number for each two full and two empty levels, and all of them are changed in each round. A run that asks for more memory than the computer has stops, often after hours. So estimate this number first, and then the time (@fig:lev-guess-time).
 
 ::: figure fig:lev-guess-time {fig=q2-02-guess-the-time width=1 interactive=guess-the-time}
-From our lines to your job. You choose the number of carbon atoms and the method, and read the time off the line through our measured points. Beyond pentane the lines are an estimate and no measurement.
+From a small run to your job. The small run took one minute. You choose the power of the method and how many times as large the new molecule is, and read off the time. The lines are @eq:lev-scaling and no measurement.
 :::
 
 ## Cheap first, dear last {#sec:lev-gates}

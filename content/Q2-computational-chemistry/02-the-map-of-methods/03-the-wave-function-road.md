@@ -64,22 +64,22 @@ In MP2 each lift acts as if it was the only one. But a pair that is lifted alrea
 What is still missing are lifts of three electrons that are not a product of smaller ones. One can put them into the rounds too, but this costs far too much for most molecules. So one computes them once at the end, with a formula like that of MP2. The round brackets in *CCSD(T)* say this: what stands in brackets comes from such a formula and not from the rounds [@wikipediacoupledcluster2026].
 
 ::: figure fig:lev-towards-all {fig=q2-02-towards-all-configurations width=1}
-How much of the missing energy of water each method finds, in the set 6-31G with 13 functions. The exact answer for this set is known, because here all 1 656 369 determinants can be mixed. Computed here, one shape of the molecule, all electrons.
+How much of the missing energy of water each method finds, in the set STO-3G with 7 functions. The exact answer for this set is known, because here all 441 determinants can be mixed. Computed here, one shape of the molecule, all electrons.
 :::
 
-@fig:lev-towards-all is a test with a known answer. HF misses 359.4 kJ/mol of the best energy in this set. {{TOWARDS}}
+@fig:lev-towards-all is a test with a known answer. HF misses 186.1 kJ/mol of the best energy in this set. MP2 finds 129.0 of them, about two thirds, and leaves 57.1. CCSD leaves 0.58 kJ/mol and CCSD(T) only 0.32. For MP2, CCSD and the triples our numbers agree with the printed output of the Crawford Programming Projects in all digits [@crawfordh2o2026].
 
-But look at what "all" means here. It means the exact answer *for 13 functions*. {{TOWARDS2}} The energy that a small set cannot see is no part of this test.
+But look at what "all" means here. It means the exact answer *for 7 functions*. Five of them are full, so there are only two empty levels to lift into. With the 13 functions of 6-31G HF misses 359.4 kJ/mol, about twice as much, and a larger set lets the electrons avoid each other still better. The energy that a small set cannot see is no part of this test.
 
 ## When the gap closes {#sec:lev-gap-closes}
 
 @eq:lev-small-tie divides by a gap. What happens to a molecule whose gap goes to zero? Pull the two atoms of $\ce{H2}$ apart.
 
 ::: figure fig:lev-gap {fig=q2-02-when-the-gap-closes width=1}
-The energy of $\ce{H2}$ against the distance of the nuclei, by HF, by MP2 and with all determinants, in the set cc-pVTZ. The zero is two hydrogen atoms far apart. Computed here.
+The energy of $\ce{H2}$ against the distance of the nuclei, by HF, by MP2 and with all determinants, in the set STO-3G. This set has two functions here, so "all" means two determinants. The zero is two hydrogen atoms far apart. Computed here.
 :::
 
-{{GAPTEXT}}
+Near the valley, at 74 pm, the three curves run side by side. HF lies 54 kJ/mol above the lowest curve, and MP2 lies 20 above it. Then they part. HF climbs on, and at 529 pm it is 885 kJ/mol too high. MP2 climbs with it at first, turns round near 265 pm and falls. At 529 pm it lies 607 kJ/mol *below* two free atoms. On the way from 74 to 529 pm the gap in the sum of MP2 has shrunk from 2.5 to 0.2 $E_\mathrm{h}$, and MP2 divides by it. The curve with both determinants does what the molecule does. It becomes flat, and it ends at zero.
 
 This is not a fault of a program. It is the wrong start, the case of @law:lev-one-determinant. Two determinants are equally good for the stretched bond, and MP2 treats one of them as the truth and the other one as a small correction.
 

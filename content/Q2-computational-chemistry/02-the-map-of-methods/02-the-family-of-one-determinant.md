@@ -137,13 +137,7 @@ Seven functions are a small job. How fast does it grow? The number of different 
 *What was left out.* In a long molecule most products $ab$ are empty, because the two functions are far apart. Good programs skip them. So a long chain costs less than this count says.
 :::
 
-Twice as many functions, sixteen times as many integrals. @fig:lev-where-time shows what this means for a real run, with the clock on each part.
-
-::: figure fig:lev-where-time {fig=q2-02-where-the-time-goes width=1}
-The parts of one HF run for three alkanes in the set def2-SVP: integrals, matrices, levels. Processor time of one thread, measured here. The wide bar stands for the whole time, and the part beside it says how long this is.
-:::
-
-{{WHERETIME}}
+Twice as many functions, sixteen times as many integrals. Does the clock agree? We ran HF for the water molecule in sets of different size. One run took 5.7 s with 58 functions, 34 s with 115 and 763 s with 201. The first step has the power 2.6, and the second one 5.6. So neither of them is 4. A small job spends much of its time on other things. And the largest set holds functions with more nodes, whose integrals are more work for each number. The count is a good first guess, and the clock has the last word. @sec:lev-chains measures again, with one set and a growing molecule.
 
 ## Cheaper still: numbers in place of integrals {#sec:lev-semiempirical}
 

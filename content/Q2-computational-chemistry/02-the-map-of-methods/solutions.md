@@ -89,17 +89,21 @@ title: Solutions
 ::: solution exr:lev-power-from-two
 *(a)* From $t_1 = cK_1^p$ and $t_2 = cK_2^p$ follows $t_2/t_1 = (K_2/K_1)^p$. The logarithm of both sides gives $\ln(t_2/t_1) = p\,\ln(K_2/K_1)$, and you divide.
 
-*(b)* {{EXPOWERSOL}}
+*(b)* $t_2/t_1 = 166.3/57.2 = 2.91$ and $K_2/K_1 = 202/106 = 1.906$. So $p = 1.067/0.645 = 1.65$.
 
 *(c)* For example: the molecules are small, so parts with lower powers still count. And in a chain far parts do not overlap, so that some integrals are skipped or cheap.
 
-*(d)* The ratio of the times can be wrong by a factor of 1.1/0.9 = 1.22. The error of $p$ is $\ln 1.22/\ln(K_2/K_1)$. {{EXPOWERERR}}
+*(d)* The ratio of the times can be wrong by a factor of 1.1/0.9 = 1.22. The error of $p$ is $\ln 1.22/\ln(K_2/K_1)$. For (b) this is $0.201/0.645 = 0.31$. So $p$ lies between about 1.3 and 2.0, still far from 4.
 :::
 
 ::: solution exr:lev-guess-the-error
-{{BURNSOL}}
+*(a)* Every guess counts that you wrote down before you read on. Compare it with (b).
 
-*(d)* One percent of the burning is several kJ/mol. The error of a difference is not a fixed percentage of the difference. It depends on which bonds change. For two shapes no bond changes, so the error is smaller than for burning, but 0.04 kJ/mol does not follow from anything.
+*(b)* 98 percent, 12 percent and 9.4 percent. HF/STO-3G finds almost nothing of the energy.
+
+*(c)* None of them. One percent is 8 kJ/mol. Even the best of our nine for this reaction, MP2/cc-pVTZ, is wrong by 12 kJ/mol.
+
+*(d)* The error of a difference is not a fixed percentage of the difference. It depends on what changes. In burning all bonds change. Between two shapes no bond changes, but the far pull does. For the gap of butane B3LYP/cc-pVTZ is wrong by 1.2 kJ/mol (@fig:lev-other), nearly half of the gap.
 :::
 
 ::: solution exr:lev-mean-and-worst
@@ -193,7 +197,7 @@ Think of $\ce{H2}$ first. One pair, two places to be, and one electron with each
 
 *(b)* One determinant puts both electrons of the bond into one cloud that covers both halves. So half of the time it has both electrons on the same half, however far apart the halves are. In truth each half keeps one.
 
-*(c)* {{STRETCHSOL}}
+*(c)* The last point of HF lies at about +885 kJ/mol, and the true curve of this set is at zero. So HF is 885 kJ/mol too high. This is more than the whole depth of the valley, 536 kJ/mol in this set.
 
 *(d)* No. It is much better than HF near the bottom, and it can fail badly far out, because the start is wrong. Tell the person that a start with two or more determinants is needed, the subject of Q3. Or that the energy of two separate halves is easy to compute, if only the depth of the valley is needed.
 :::

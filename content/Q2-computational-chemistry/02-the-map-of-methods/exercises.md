@@ -54,18 +54,18 @@ For each pair say whether the method has the pull between two clouds that do not
 You measure the time of one method for two molecules with $K_1$ and $K_2$ functions, and you find $t_1$ and $t_2$.
 
 - *(a)* Show that $p = \ln(t_2/t_1)/\ln(K_2/K_1)$, if @eq:lev-scaling holds.
-- *(b)* Use it for HF in @fig:lev-chains: {{EXPOWER}}. What is $p$?
-- *(c)* Your $p$ is not exactly 4. Give two reasons.
+- *(b)* Use it for B3LYP in @fig:lev-chains: 57.2 s for butane with 106 functions, and 166.3 s for octane with 202. What is $p$?
+- *(c)* Your $p$ is far from 4. Give two reasons.
 - *(d)* Each time is wrong by up to 10 percent, one up and one down. By how much can $p$ be wrong?
 :::
 
 ::: exercise exr:lev-guess-the-error {level=2 kind=data}
-**Guess the error first.** The burning of methane, $\ce{CH4 + 2 O2 -> CO2 + 2 H2O}$, has the reference energy {{BURNREF}} kJ/mol. The nuclei are held still, so this is not the heat from a table.
+**Guess the error first.** The burning of methane, $\ce{CH4 + 2 O2 -> CO2 + 2 H2O}$, has the reference energy −811.8 kJ/mol. The nuclei are held still, so this is not the heat from a table.
 
-- *(a)* How far off are HF/STO-3G, PBE/def2-TZVP and B3LYP-D4/def2-TZVP? Write down three guesses in kJ/mol before you read on.
-- *(b)* The errors are {{BURNERR}} kJ/mol. Give each of them in percent of the energy.
+- *(a)* How far off are HF/STO-3G, PBE/cc-pVTZ and B3LYP/cc-pVTZ? Write down three guesses in kJ/mol before you read on.
+- *(b)* The errors are +798.7, +95.0 and +76.3 kJ/mol. Give each of them in percent of the energy.
 - *(c)* An engineer needs the energy to 1 percent. Which of the three would do?
-- *(d)* A chemist uses the same method for the gap between two shapes and says, "The error is only 1 percent for burning, so my gap of 4 kJ/mol is right to 0.04 kJ/mol." What is wrong?
+- *(d)* A chemist uses the same method for the gap between two shapes and says, "The error is only 9 percent for burning, so my gap of 2.5 kJ/mol is right to 0.2 kJ/mol." What is wrong?
 :::
 
 ::: exercise exr:lev-mean-and-worst {level=2 kind=data views=true}
@@ -141,7 +141,7 @@ Someone wants the whole curve of ethane when its two halves are pulled apart, up
 
 - *(a)* In a picture: sketch the curve that you expect from HF and the true one. Where do the two begin to part?
 - *(b)* In words for a friend without quantum chemistry: why does one determinant fail far out?
-- *(c)* In numbers: use @fig:lev-gap. By how much does HF miss for $\ce{H2}$ at 600 pm?
+- *(c)* In numbers: use @fig:lev-gap. By how much does HF miss for $\ce{H2}$ at 529 pm, the last point?
 - *(d)* CCSD(T) also begins with one determinant. Would you trust it at five times the length? What do you tell the person?
 :::
 

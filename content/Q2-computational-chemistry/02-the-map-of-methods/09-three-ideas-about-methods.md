@@ -9,7 +9,7 @@ You pay more, so you get more. On the whole this is true, and for one single num
 :::
 
 ::: figure fig:lev-higher {fig=q2-02-error-higher-is-better width=1}
-Two errors as two arrows, for a case from our own map: {{HIGHERCAP}}. In the smaller set they point in opposite directions and nearly cancel. In the larger one only the error of the method is left.
+Two errors as two arrows, for a case from @fig:lev-map: MP2 and the energy of making water. In the set cc-pVTZ they point in opposite directions and nearly cancel. In aug-cc-pVQZ almost only the error of the method is left. We took this set as the end of the road.
 :::
 
 The famous case is B3LYP/6-31G*. Chemists have used this pair for decades. Kruse, Goerigk and Grimme showed why its numbers often look good: two errors help each other out. It lacks the far pull, which would hold molecules together, and its small set makes them stick too well [@kruse2012]. When the two do not match, it fails, and Bursch and others report failures also for easy cases [@bursch2022].
@@ -33,9 +33,9 @@ The proof says that an exact functional exists (@sec:lev-density). It says nothi
 One more slip belongs here, because it costs more than the other three. The large molecule is too expensive in the good set. So somebody computes the small ones in the good set, the large one in a small set, and subtracts.
 
 ::: figure fig:lev-mixing {fig=q2-02-mixing-is-no-saving width=1}
-One reaction, {{MIXREACTION}}, by the same method in two ways. Above, both sides in the same set. Below, one side in the smaller set. Computed here.
+One reaction, $\ce{C2H4 + H2O -> C2H5OH}$, by B3LYP in two ways. Above, all three molecules in the set cc-pVTZ. Below, ethanol in the smaller set 6-31G*. From the energies in CCCBDB [@cccbdbenergy2022].
 :::
 
-{{MIXTEXT}}
+With cc-pVTZ for all three molecules B3LYP gives −60 kJ/mol, and the reference is −59. With ethanol in 6-31G* it gives +129 kJ/mol. A reaction that gives energy away has become one that takes it up. The number is off by 189 kJ/mol, and nothing in the printout warns you. Even the small set for all three molecules would have been better: −98 kJ/mol.
 
 The size of this nonsense is the size of the error of the set for a *total* energy, and nothing on the other side cancels it. This is why @law:lev-same-for-both has no exception.

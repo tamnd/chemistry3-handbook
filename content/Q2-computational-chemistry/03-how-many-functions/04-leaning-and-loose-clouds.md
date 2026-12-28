@@ -95,7 +95,7 @@ A row of six atoms with one function each. Above, with tight functions: six diff
 
 *The numbers.* $S = \mathrm e^{-0.02526 \times 8.19/2} = 0.90$. For the function with the exponent 0.3258 on the same atoms it is $\mathrm e^{-0.3258 \times 8.19/2} = 0.26$.
 
-*Read it.* An overlap of 0.90 means that the second function brings little that is new. With many neighbours a function can be written almost completely as a sum of the others. Then the weights are no longer fixed: huge numbers with opposite signs cancel each other, and the rounding errors grow. The rounds of Chapter 2 do not come to rest.
+*Read it.* An overlap of 0.90 means that the second function brings little that is new. With many neighbours a function can be written almost completely as a sum of the others. Then the weights are no longer fixed: huge numbers with opposite signs cancel each other, and the rounding errors grow. The rounds of @sec:lev-rounds do not come to rest.
 :::
 
 So take wide functions where the question needs them, and leave them out otherwise. Some programs look for such copies and throw them away. They print a line that says so.

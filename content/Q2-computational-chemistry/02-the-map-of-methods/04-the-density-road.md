@@ -42,7 +42,7 @@ with $a = 0.20$, $b = 0.72$ and $c = 0.81$. Becke had fitted three such numbers 
 
 Why mix at all? An electron does not push itself. In HF this is exact, because the exchange of an electron with itself cancels its push on itself (@law:scf-energy). In LDA and PBE a part of the push on itself stays. A share from HF repairs a share of this error.
 
-*ωB97X-V* goes further. Near an electron it uses a small share of HF, and far from it the whole. A last part looks at two places at once, and this lets it see a pull between clouds that do not touch. It has ten constants, and its authors chose them against a large collection of energies [@mardirossian2014].
+*ωB97X-V* goes further. Near an electron it uses a small share of HF, and far from it the whole. A last part looks at two places at once, and this lets it see a pull between clouds that do not touch. It has ten constants, and its authors chose them against a large collection of energies [@mardirossian2014]. The box in our shop holds an older relative of it, ωB97X-D. This one also takes a small share of HF near an electron and the whole far from it. It gets the far pull in another way, as a sum over pairs of atoms [@chai2008]. @sec:lev-repair shows how such a sum works.
 
 ::: figure fig:lev-ladder {fig=q2-02-ladder-of-functionals width=0.95}
 The ladder of functionals, with our four on it. A step up means that the recipe looks at one thing more. It does not mean that every answer gets better.
@@ -55,12 +55,14 @@ The ladder of functionals, with our four on it. A step up means that the recipe 
 Two neon atoms attract each other weakly. The clouds do not have to touch: when one cloud leans to the left for a moment, the other one leans with it. This is the dispersion force (@fig:sti-clouds-lean). Which method sees this?
 
 ::: figure fig:lev-neon {fig=q2-02-two-neon-far-apart width=1}
-Two neon atoms by four methods. The energy is counted from two atoms far apart, in joules per mole. Computed here in the set aug-cc-pVTZ.
+Two neon atoms by seven methods: how far the pair lies below two single atoms, in joules per mole, rounded to tens. Each method has the pair at a distance of its own. The set is aug-cc-pVTZ, and the bar of LDA goes far beyond the picture. From the energies in a table of others [@cccbdbenergy2022].
 :::
 
-{{NEONTEXT}}
+HF gives almost nothing, 20 J/mol, and even this is borrowed: each atom uses the functions of the other one (@def:bas-bsse). B3LYP puts the pair *higher* than two single atoms. CCSD(T), MP2 and ωB97X-D hold the pair with 260 to 450 J/mol.
 
-It is no surprise when you look at the recipe. LDA, PBE and B3LYP add up small boxes, and each box knows only what is in it and next to it. Two clouds that do not touch share no box. So nothing in the recipe can feel that they lean together.
+Look at the recipe, and B3LYP is no surprise. LDA, PBE and B3LYP add up small boxes, and each box knows only what is in it and next to it. Two clouds that do not touch share no box. So nothing in the recipe can feel that they lean together.
+
+But why do LDA and PBE hold the pair, and LDA far too strongly? At this short distance the thin edges of the two clouds overlap. In the shared boxes both recipes find a gain. It is not the pull of leaning clouds, and it ends where the overlap ends. **A valley is no proof that a method knows the far pull.** You have to look into the recipe.
 
 ## A repair for the far pull {#sec:lev-repair}
 

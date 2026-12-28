@@ -4,13 +4,15 @@ title: Notes
 
 ## Sources and numbers
 
-All energies, errors and times of this chapter are from our own runs with PySCF 2.15.1 [@sun2026]. They lie in the folders `water-ladder`, `water-map`, `methods-15`, `alkane-shapes`, `chain-times` and `small-pairs` of Q2, each with the program that made them. The exact energy of water for 13 functions is from the folder `bonds-hf` of Q1. The times are processor times on a shared server.
+The energies of the shop, of the map of water, of the two neon atoms and of the two shapes of butane are from CCCBDB, a database of NIST [@cccbdbenergy2022]. We copied them from its pages on 28 December 2026, and we computed the errors from them. They lie in the folder `many-levels` of Q2, with the program that made the tables. On these pages 6-31G* has 19 functions for water, with six functions of the kind d. Our own programs use five and have 18.
 
-The structures and the reference energies of the fifteen reactions are from the set W4-11 [@karton2011], and those of the shapes of alkanes from the set ACONF. We took both from the collection GMTKN55 [@goerigk2017]. We opened the abstract of the paper of 2017 and only the title of the paper of 2011. From W4-11 we took the eighteen molecules that stand in our reactions.
+Our own runs are these. The rounds for water and the times of HF for water are in the folder `water-ladder`. The lifts for water and hydrogen in STO-3G are in `few-lifts`; its program needs only the standard library of Python. The times of the chains are in `small-field`. The runs of HF for water and of B3LYP for the chains used the program PySCF [@sun2026]. The energy of water with all determinants for 13 functions is from the folder `bonds-hf` of Q1. All times are from a server with other work on it, and they show the order of size and no more.
 
-The paper of Bursch and others was read in large part [@bursch2022], the one of Liang and Head-Gordon in part [@liang2025]. Of the papers on B3LYP/6-31G* [@kruse2012], GFN2-xTB [@bannwarth2019], ωB97X-V [@mardirossian2014], D4 [@caldeweyher2019] and of Becke's paper of 1993 [@becke1993] we read the abstracts. The constants of B3LYP and the words about the exact functional are from Wikipedia [@wikipediahybrid2026; @wikipediadft2026].
+The reference energies of the fifteen reactions are from the set W4-11 [@karton2011], and that of the gap of butane is from the set ACONF. We took both from the collection GMTKN55 [@goerigk2017]. We opened the abstract of the paper of 2017 and only the title of the paper of 2011. From W4-11 we took the eighteen molecules that stand in our reactions.
 
-The seller and his shop are invented, and so are the problems that say so.
+The paper of Bursch and others was read in large part [@bursch2022], the one of Liang and Head-Gordon in part [@liang2025]. Of the papers on B3LYP/6-31G* [@kruse2012], GFN2-xTB [@bannwarth2019], ωB97X-V [@mardirossian2014], ωB97X-D [@chai2008], D4 [@caldeweyher2019] and of Becke's paper of 1993 [@becke1993] we read the abstracts. The constants of B3LYP and the words about the exact functional are from Wikipedia [@wikipediahybrid2026; @wikipediadft2026].
+
+The seller and his shop are invented, and so are the times on the cards of @lab:lev-cards-on-the-map and the problems that say so.
 
 ## History
 

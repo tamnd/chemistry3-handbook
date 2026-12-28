@@ -87,7 +87,7 @@ Three numbers of water by HF, each at the bottom of the valley of its own set. T
 Step by step up the ladder of Dunning. After each step you see how far three numbers moved. The question of each number is whether the last step still matters for you.
 :::
 
-A large set costs time, and Chapter 2 tells you how much. So nobody asks for the largest set. The right question is: which is the smallest one in which *my* number stands still? You need no measured value for the answer. You need one more step.
+A large set costs time, and @law:lev-scaling tells you how much. So nobody asks for the largest set. The right question is: which is the smallest one in which *my* number stands still? You need no measured value for the answer. You need one more step.
 
 ::: check chk:bas-settled
 1. @fig:bas-check-settled has four short tables. In which of them has the number settled, if you need it to 1 percent?

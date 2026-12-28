@@ -34,7 +34,7 @@ After this chapter you can:
 3. Why do programs use bell curves and not the functions of the hydrogen atom?
 4. In "MP2/cc-pVTZ", which part is about the electrons, and which part is about the functions?
 
-The answers are these. The best mixture has the lowest energy, and it never lies under the true one (@law:gue-variational). It cannot go up, because the old mixture is still allowed (@thm:gue-more-functions). The product of two bell curves on two atoms is one bell curve again, and so each integral has a short formula (@sec:scf-three-bells). MP2 says how the electrons feel each other, and cc-pVTZ names the functions (Chapter 2). If the second answer is new to you, read @sec:gue-more-functions first.
+The answers are these. The best mixture has the lowest energy, and it never lies under the true one (@law:gue-variational). It cannot go up, because the old mixture is still allowed (@thm:gue-more-functions). The product of two bell curves on two atoms is one bell curve again, and so each integral has a short formula (@sec:scf-three-bells). MP2 says how the electrons feel each other, and cc-pVTZ names the functions (@def:lev-level). If the second answer is new to you, read @sec:gue-more-functions first.
 
 ## Predict
 
