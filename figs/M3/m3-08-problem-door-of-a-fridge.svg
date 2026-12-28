@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m3-08-problem-door-of-a-fridge from figs/M3/m3-08-jobs.py, function door; fig:dom-problem-door-of-a-fridge -->
-<metadata id="m3-figure">{"name": "m3-08-problem-door-of-a-fridge", "source": "figs/M3/m3-08-jobs.py", "function": "door", "labels": ["fig:dom-problem-door-of-a-fridge"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "drawing", "alt": "A cut through the edge of a fridge door. A soft hose is fixed to the door. In its flat end lies a dark strip of rubber with grains, and it touches the steel sheet of the frame."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-problem-door-of-a-fridge", "source": "figs/M3/m3-08-jobs.py", "function": "door", "labels": ["fig:dom-problem-door-of-a-fridge"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "drawing", "alt": "A cut through the edge of a fridge door. A soft hose is fixed to the door. In its flat end lies a dark strip of rubber with grains, and it touches the steel sheet of the frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,7 +85,6 @@
 <path fill="#b79b85" stroke-width="1.395" stroke="#7c4a21" stroke-miterlimit="10" d="M 115.74 -117.38 L 130.59 -117.38 L 130.59 -47.23 L 115.74 -47.23 Z M 115.74 -117.38 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 198.06 -36.43 L 140.32 -31.04 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 198.06 -63.41 L 125.21 -63.41 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 198.06 -90.4 L 92.81 -109.28 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.61" y="15.501"/>
 <use xlink:href="#glyph-0-1" x="27.133" y="15.501"/>
@@ -170,80 +169,80 @@
 <use xlink:href="#glyph-0-8" x="282.876" y="67.956"/>
 <use xlink:href="#glyph-0-6" x="285.701" y="67.956"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="196.368" y="94.861"/>
-<use xlink:href="#glyph-0-1" x="201.178" y="94.861"/>
-<use xlink:href="#glyph-0-7" x="205.683" y="94.861"/>
-<use xlink:href="#glyph-0-6" x="209.17" y="94.861"/>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-10" x="51.01" y="140.589"/>
+<use xlink:href="#glyph-0-1" x="55.819" y="140.589"/>
+<use xlink:href="#glyph-0-7" x="60.325" y="140.589"/>
+<use xlink:href="#glyph-0-6" x="63.811" y="140.589"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="215.401" y="94.861"/>
-<use xlink:href="#glyph-0-3" x="219.906" y="94.861"/>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-1" x="70.042" y="140.589"/>
+<use xlink:href="#glyph-0-3" x="74.548" y="140.589"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="224.912" y="94.861"/>
-<use xlink:href="#glyph-0-1" x="228.399" y="94.861"/>
-<use xlink:href="#glyph-0-16" x="232.904" y="94.861"/>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-7" x="79.554" y="140.589"/>
+<use xlink:href="#glyph-0-1" x="83.04" y="140.589"/>
+<use xlink:href="#glyph-0-16" x="87.546" y="140.589"/>
 </g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="240.467" y="94.861"/>
-<use xlink:href="#glyph-0-9" x="245.107" y="94.861"/>
-<use xlink:href="#glyph-0-4" x="247.467" y="94.861"/>
-<use xlink:href="#glyph-0-7" x="251.552" y="94.861"/>
-<use xlink:href="#glyph-0-8" x="255.038" y="94.861"/>
-<use xlink:href="#glyph-0-11" x="257.863" y="94.861"/>
-<use xlink:href="#glyph-0-17" x="260.286" y="94.861"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="196.368" y="119.082"/>
-<use xlink:href="#glyph-0-10" x="199.193" y="119.082"/>
-<use xlink:href="#glyph-0-6" x="204.003" y="119.082"/>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-12" x="95.109" y="140.589"/>
+<use xlink:href="#glyph-0-9" x="99.748" y="140.589"/>
+<use xlink:href="#glyph-0-4" x="102.108" y="140.589"/>
+<use xlink:href="#glyph-0-7" x="106.194" y="140.589"/>
+<use xlink:href="#glyph-0-8" x="109.68" y="140.589"/>
+<use xlink:href="#glyph-0-11" x="112.505" y="140.589"/>
+<use xlink:href="#glyph-0-17" x="114.928" y="140.589"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-7" x="210.234" y="119.082"/>
-<use xlink:href="#glyph-0-8" x="213.72" y="119.082"/>
-<use xlink:href="#glyph-0-2" x="216.545" y="119.082"/>
-<use xlink:href="#glyph-0-11" x="219.87" y="119.082"/>
-<use xlink:href="#glyph-0-12" x="222.293" y="119.082"/>
+<use xlink:href="#glyph-0-8" x="196.368" y="92.176"/>
+<use xlink:href="#glyph-0-10" x="199.193" y="92.176"/>
+<use xlink:href="#glyph-0-6" x="204.003" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="229.167" y="119.082"/>
-<use xlink:href="#glyph-0-7" x="231.59" y="119.082"/>
+<use xlink:href="#glyph-0-7" x="210.234" y="92.176"/>
+<use xlink:href="#glyph-0-8" x="213.72" y="92.176"/>
+<use xlink:href="#glyph-0-2" x="216.545" y="92.176"/>
+<use xlink:href="#glyph-0-11" x="219.87" y="92.176"/>
+<use xlink:href="#glyph-0-12" x="222.293" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="237.311" y="119.082"/>
-<use xlink:href="#glyph-0-19" x="241.468" y="119.082"/>
+<use xlink:href="#glyph-0-11" x="229.167" y="92.176"/>
+<use xlink:href="#glyph-0-7" x="231.59" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="247.86" y="119.082"/>
-<use xlink:href="#glyph-0-5" x="254.922" y="119.082"/>
+<use xlink:href="#glyph-0-18" x="237.311" y="92.176"/>
+<use xlink:href="#glyph-0-19" x="241.468" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-20" x="264.219" y="119.082"/>
-<use xlink:href="#glyph-0-11" x="270.897" y="119.082"/>
-<use xlink:href="#glyph-0-0" x="273.32" y="119.082"/>
-<use xlink:href="#glyph-0-6" x="277.843" y="119.082"/>
+<use xlink:href="#glyph-0-5" x="247.86" y="92.176"/>
+<use xlink:href="#glyph-0-5" x="254.922" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-4" x="196.368" y="129.849"/>
-<use xlink:href="#glyph-0-15" x="200.454" y="129.849"/>
-<use xlink:href="#glyph-0-0" x="205.299" y="129.849"/>
+<use xlink:href="#glyph-0-20" x="264.219" y="92.176"/>
+<use xlink:href="#glyph-0-11" x="270.897" y="92.176"/>
+<use xlink:href="#glyph-0-0" x="273.32" y="92.176"/>
+<use xlink:href="#glyph-0-6" x="277.843" y="92.176"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-21" x="212.057" y="129.849"/>
-<use xlink:href="#glyph-0-22" x="216.214" y="129.849"/>
-<use xlink:href="#glyph-0-19" x="218.181" y="129.849"/>
+<use xlink:href="#glyph-0-4" x="196.368" y="102.944"/>
+<use xlink:href="#glyph-0-15" x="200.454" y="102.944"/>
+<use xlink:href="#glyph-0-0" x="205.299" y="102.944"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-5" x="224.573" y="129.849"/>
-<use xlink:href="#glyph-0-5" x="231.635" y="129.849"/>
+<use xlink:href="#glyph-0-21" x="212.057" y="102.944"/>
+<use xlink:href="#glyph-0-22" x="216.214" y="102.944"/>
+<use xlink:href="#glyph-0-19" x="218.181" y="102.944"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-8" x="240.932" y="129.849"/>
-<use xlink:href="#glyph-0-10" x="243.757" y="129.849"/>
-<use xlink:href="#glyph-0-11" x="248.566" y="129.849"/>
-<use xlink:href="#glyph-0-17" x="250.989" y="129.849"/>
-<use xlink:href="#glyph-0-23" x="254.815" y="129.849"/>
+<use xlink:href="#glyph-0-5" x="224.573" y="102.944"/>
+<use xlink:href="#glyph-0-5" x="231.635" y="102.944"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-0-8" x="240.932" y="102.944"/>
+<use xlink:href="#glyph-0-10" x="243.757" y="102.944"/>
+<use xlink:href="#glyph-0-11" x="248.566" y="102.944"/>
+<use xlink:href="#glyph-0-17" x="250.989" y="102.944"/>
+<use xlink:href="#glyph-0-23" x="254.815" y="102.944"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="336.844" y="166.166"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-08-loss-in-a-core from figs/M3/m3-08-jobs.py, function loss; fig:dom-loss-in-a-core -->
-<metadata id="m3-figure">{"name": "m3-08-loss-in-a-core", "source": "figs/M3/m3-08-jobs.py", "function": "loss", "labels": ["fig:dom-loss-in-a-core"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "graph", "alt": "Two straight lines from zero. For 60 rounds in a second the heat is 15.7 watt at an area of 200 joule for each cubic metre, for 50 rounds it is 13.1. A mark stands at 100 joule for each cubic metre and 6.5 watt."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-loss-in-a-core", "source": "figs/M3/m3-08-jobs.py", "function": "loss", "labels": ["fig:dom-loss-in-a-core"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "graph", "alt": "Two straight lines from zero. For 60 rounds in a second the heat is 15.7 watt at an area of 200 joule for each cubic metre, for 50 rounds it is 13.1. A mark stands at 100 joule for each cubic metre and 6.5 watt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

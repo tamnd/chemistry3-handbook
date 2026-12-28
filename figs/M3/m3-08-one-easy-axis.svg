@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m3-08-one-easy-axis from figs/M3/m3-08-jobs.py, function axis; fig:dom-one-easy-axis -->
-<metadata id="m3-figure">{"name": "m3-08-one-easy-axis", "source": "figs/M3/m3-08-jobs.py", "function": "axis", "labels": ["fig:dom-one-easy-axis"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "crystal", "alt": "The tall cell of the magnet seen from the side, 0.88 nanometres wide and 1.22 high. Large atoms of neodymium lie in two flat layers with the small boron atoms, and many atoms of iron lie between the layers. An arrow along the tall side is the easy direction."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-one-easy-axis", "source": "figs/M3/m3-08-jobs.py", "function": "axis", "labels": ["fig:dom-one-easy-axis"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "crystal", "alt": "The tall cell of the magnet seen from the side, 0.88 nanometres wide and 1.22 high. Large atoms of neodymium lie in two flat layers with the small boron atoms, and many atoms of iron lie between the layers. An arrow along the tall side is the easy direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

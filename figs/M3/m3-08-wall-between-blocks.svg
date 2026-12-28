@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure m3-08-wall-between-blocks from figs/M3/m3-08-blocks.py, function wall; fig:dom-wall-between-blocks -->
-<metadata id="m3-figure">{"name": "m3-08-wall-between-blocks", "source": "figs/M3/m3-08-blocks.py", "function": "wall", "labels": ["fig:dom-wall-between-blocks"], "sha256": "7f396d6daf09af3873da026bc5b3be701f6fe178de0f205c1e0fee1f0a9c8b96", "kind": "particles", "alt": "A row of thirteen atoms, each with an arrow. The first arrow points up, each next one is turned by 15 degrees to the right, and the last one points down."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-wall-between-blocks", "source": "figs/M3/m3-08-blocks.py", "function": "wall", "labels": ["fig:dom-wall-between-blocks"], "sha256": "1a9739c45afdc595e61eb4f62ca37c5648e65c91440e787879aba91243c82418", "kind": "particles", "alt": "A row of thirteen atoms, each with an arrow. The first arrow points up, each next one is turned by 15 degrees to the right, and the last one points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

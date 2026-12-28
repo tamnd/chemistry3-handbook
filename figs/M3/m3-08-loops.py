@@ -57,9 +57,9 @@ def three(c):
     br = js * math.tanh(hc / w)
     c.path([at(0, 0), at(0, br)], arrow="<->", color=UP, width=2.8, layer=MARK)
     c.path([at(0, 0), at(-hc, 0)], arrow="<->", color=CERAMIC, width=2.8, layer=MARK)
-    words(c, at(0, 0)[0] + 0.15, at(0, br / 2)[1], r"$B_\mathrm{r}$", pos="right", colour=UP)
+    words(c, at(0, 0)[0] + 0.15, at(0, br * 0.27)[1], r"$B_\mathrm{r}$", pos="right", colour=UP)
     words(c, at(-hc / 2, 0)[0], at(0, 0)[1] - 0.3, r"$H_\mathrm{c}$", colour=CERAMIC)
-    words(c, at(330, 0)[0], at(0, -0.55)[1], ["area:", "heat of a round"], colour=NEO)
+    words(c, at(430, 0)[0], at(0, 0.8)[1], ["area: heat", "of a round"], colour=NEO)
     words(c, 10.35, at(0, 0)[1], "field $H$", pos="right")
     words(c, at(0, 0)[0], 7.1, r"answer $\mu_0M$")
     words(c, 0.15, at(0, br)[1], ["what it gives:", "the remanence"], pos="right", colour=UP)
@@ -130,7 +130,7 @@ def error(c):
         words(c, *at(850, -0.5 if colour == IRON else -1.25), name, colour=colour)
         words(c, x + 3.05, 1.25, says_)
         if colour == NEO:
-            words(c, *at(0, 0.4), "holds")
+            words(c, *at(430, 0.4), "holds")
     says(c, 13.35, 0.3, "drawn, the widths are not to scale")
 
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m3-08-check-why-nothing from figs/M3/m3-08-blocks.py, function nothing; fig:dom-check-why-nothing -->
-<metadata id="m3-figure">{"name": "m3-08-check-why-nothing", "source": "figs/M3/m3-08-blocks.py", "function": "nothing", "labels": ["fig:dom-check-why-nothing"], "sha256": "7f396d6daf09af3873da026bc5b3be701f6fe178de0f205c1e0fee1f0a9c8b96", "kind": "drawing", "alt": "Two pieces of iron, a and b, both 6 centimetres wide. In piece a the blocks up are 1.0, 1.5 and 0.5 centimetres wide and the blocks down 1.4, 0.6 and 1.0. In piece b the blocks up are 2.0, 1.0 and 1.5 centimetres wide and the blocks down 0.4, 0.5 and 0.6."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-check-why-nothing", "source": "figs/M3/m3-08-blocks.py", "function": "nothing", "labels": ["fig:dom-check-why-nothing"], "sha256": "1a9739c45afdc595e61eb4f62ca37c5648e65c91440e787879aba91243c82418", "kind": "drawing", "alt": "Two pieces of iron, a and b, both 6 centimetres wide. In piece a the blocks up are 1.0, 1.5 and 0.5 centimetres wide and the blocks down 1.4, 0.6 and 1.0. In piece b the blocks up are 2.0, 1.0 and 1.5 centimetres wide and the blocks down 0.4, 0.5 and 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

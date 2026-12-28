@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m3-08-check-who-has-a-moment from figs/M3/m3-08-atoms.py, function ions; fig:dom-check-who-has-a-moment -->
-<metadata id="m3-figure">{"name": "m3-08-check-who-has-a-moment", "source": "figs/M3/m3-08-atoms.py", "function": "ions", "labels": ["fig:dom-check-who-has-a-moment"], "sha256": "1035b29dba044c264c0a8c3d8c69c5f4c86f0c2391da3cd5ea0fe62702f33de6", "kind": "orbital", "alt": "Four ions with their boxes for electrons. Iron three plus has five d boxes with one arrow each. Zinc two plus has five d boxes with a pair in each. Neodymium three plus has seven f boxes, and three of them have one arrow. Copper one plus has five d boxes with a pair in each."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-check-who-has-a-moment", "source": "figs/M3/m3-08-atoms.py", "function": "ions", "labels": ["fig:dom-check-who-has-a-moment"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "orbital", "alt": "Four ions with their boxes for electrons. Iron three plus has five d boxes with one arrow each. Zinc two plus has five d boxes with a pair in each. Neodymium three plus has seven f boxes, and three of them have one arrow. Copper one plus has five d boxes with a pair in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

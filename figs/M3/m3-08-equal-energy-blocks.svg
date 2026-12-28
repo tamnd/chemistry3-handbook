@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="212.67pt" viewBox="0 0 369.09 212.67">
 <!-- figure m3-08-equal-energy-blocks from figs/M3/m3-08-energy.py, function blocks; fig:dom-equal-energy-blocks -->
-<metadata id="m3-figure">{"name": "m3-08-equal-energy-blocks", "source": "figs/M3/m3-08-energy.py", "function": "blocks", "labels": ["fig:dom-equal-energy-blocks"], "sha256": "7d2c52401029053ef984dea885498279065abce5b342c7d311ca2e53bfac8da1", "kind": "drawing", "alt": "Four blocks with the same cross section. The one of neodymium iron boron is 0.5 centimetres high, the one of samarium cobalt 0.96, the one of ferrite 5 centimetres, and the one of iron goes out of the picture: it would be more than 3 metres high."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-equal-energy-blocks", "source": "figs/M3/m3-08-energy.py", "function": "blocks", "labels": ["fig:dom-equal-energy-blocks"], "sha256": "4da1d3162ac71b8f817d6bfb4df6a13739a7b43f10f93b0e6a3c20aafc71b4e0", "kind": "drawing", "alt": "Four blocks with the same cross section. The one of neodymium iron boron is 0.5 centimetres high, the one of samarium cobalt 0.96, the one of ferrite 5 centimetres, and the one of iron goes out of the picture: it would be more than 3 metres high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

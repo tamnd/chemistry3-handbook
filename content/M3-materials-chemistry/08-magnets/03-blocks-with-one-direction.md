@@ -59,10 +59,10 @@ A piece of iron in a field that gets stronger from left to right. The blocks alo
 
 Soon most of the nail points one way. It has a north end and a south end of its own, and it lifts the next nail. This is the second nail of our opening. When the magnet is gone, the price of the field outside comes back. Now the walls move the other way, and the nail cuts itself into blocks again.
 
-But it does not come back completely. A real crystal has faults, small guests and borders, and a wall likes to rest on them. When it rests on a guest, the wall is a little smaller there, and a smaller wall costs less. So some walls stay where the field has brought them. A nail that was stroked with a magnet, always in one direction, is a weak magnet afterwards. It remembers a little.
+But it does not come back completely. A real crystal has faults, borders and foreign grains, and a wall likes to rest on them. When it rests on a grain, the wall is a little smaller there, and a smaller wall costs less. So some walls stay where the field has brought them. A nail that was stroked with a magnet, always in one direction, is a weak magnet afterwards. It remembers a little.
 
 ::: figure fig:dom-nail-before-and-after {fig=m3-08-nail-before-and-after width=1}
-A nail in three states: new, on a magnet, and after it was taken away. In the last one the walls have stopped on small guests, and one direction leads by a little.
+A nail in three states: new, on a magnet, and after it was taken away. In the last one the walls have stopped on foreign grains, and one direction leads by a little.
 :::
 
 Now the phenomenon has two halves, and the names of two kinds of materials follow from them. In a *soft* magnet the walls run back with ease, and it forgets. In a *hard* magnet they are held, and it remembers. Hard and soft do not mean here what a scratch would tell. The words are old: hardened steel does keep more than soft iron.

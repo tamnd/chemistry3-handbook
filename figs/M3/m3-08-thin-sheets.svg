@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m3-08-thin-sheets from figs/M3/m3-08-jobs.py, function sheets; fig:dom-thin-sheets -->
-<metadata id="m3-figure">{"name": "m3-08-thin-sheets", "source": "figs/M3/m3-08-jobs.py", "function": "sheets", "labels": ["fig:dom-thin-sheets"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "drawing", "alt": "Left a square block of iron with wide rings of current inside. Right the same square cut into eight thin sheets with a coat between them. Each sheet has only narrow rings."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-thin-sheets", "source": "figs/M3/m3-08-jobs.py", "function": "sheets", "labels": ["fig:dom-thin-sheets"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "drawing", "alt": "Left a square block of iron with wide rings of current inside. Right the same square cut into eight thin sheets with a coat between them. Each sheet has only narrow rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

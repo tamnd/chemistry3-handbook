@@ -66,7 +66,7 @@ def rivals(c):
     c.path(pts, color="#0F766E", width=2.2)
     words(c, *at(1.95, 3500), "the full box is reached", colour="#0F766E")
     words(c, *at(1.0, 25), "it breaks down before", colour="mutedtext")
-    for k, (dx, dy, pos) in {"iron": (-0.15, 0.3, "left"), "ferrite": (0.18, -0.05, "right"), "SmCo5": (-0.15, 0.1, "left"), "Nd2Fe14B": (0.18, 0.05, "right")}.items():
+    for k, (dx, dy, pos) in {"iron": (-0.15, 0.3, "left"), "ferrite": (0.18, -0.35, "right"), "SmCo5": (-0.15, 0.1, "left"), "Nd2Fe14B": (-0.15, 0.1, "left")}.items():
         b, h = RIVALS[k]
         dot(c, *at(b, h), colour=NAMES[k][1], r=0.13)
         words(c, at(b, h)[0] + dx, at(b, h)[1] + dy, rf"\textbf{{{NAMES[k][0]}}}", pos=pos, colour=NAMES[k][1])

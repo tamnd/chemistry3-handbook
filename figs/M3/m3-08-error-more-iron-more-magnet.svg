@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-08-error-more-iron-more-magnet from figs/M3/m3-08-loops.py, function error; fig:dom-error-more-iron-more-magnet -->
-<metadata id="m3-figure">{"name": "m3-08-error-more-iron-more-magnet", "source": "figs/M3/m3-08-loops.py", "function": "error", "labels": ["fig:dom-error-more-iron-more-magnet"], "sha256": "4a4ad8451b8925fea1db0612ad3ca51cdde99f592582ba87c2bc1290d2aa4d44", "kind": "graph", "alt": "Left the wrong idea: a high narrow loop of iron, because it gives the most. Right a better one: a lower and wide loop of neodymium iron boron, because it also holds."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-error-more-iron-more-magnet", "source": "figs/M3/m3-08-loops.py", "function": "error", "labels": ["fig:dom-error-more-iron-more-magnet"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "Left the wrong idea: a high narrow loop of iron, because it gives the most. Right a better one: a lower and wide loop of neodymium iron boron, because it also holds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -228,11 +228,11 @@
 <use xlink:href="#glyph-0-0" x="304.681" y="156.552"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="264.732" y="74.43"/>
-<use xlink:href="#glyph-0-5" x="269.553" y="74.43"/>
-<use xlink:href="#glyph-0-15" x="274.069" y="74.43"/>
-<use xlink:href="#glyph-0-9" x="276.434" y="74.43"/>
-<use xlink:href="#glyph-0-12" x="280.968" y="74.43"/>
+<use xlink:href="#glyph-0-1" x="282.975" y="74.43"/>
+<use xlink:href="#glyph-0-5" x="287.796" y="74.43"/>
+<use xlink:href="#glyph-0-15" x="292.312" y="74.43"/>
+<use xlink:href="#glyph-0-9" x="294.677" y="74.43"/>
+<use xlink:href="#glyph-0-12" x="299.211" y="74.43"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-9" x="238.158" y="182.245"/>

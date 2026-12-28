@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.29pt" height="203.35pt" viewBox="0 0 360.29 203.35">
 <!-- figure m3-08-lab-squares-that-agree from figs/M3/m3-08-jobs.py, function net; fig:dom-lab-squares-that-agree -->
-<metadata id="m3-figure">{"name": "m3-08-lab-squares-that-agree", "source": "figs/M3/m3-08-jobs.py", "function": "net", "labels": ["fig:dom-lab-squares-that-agree"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "drawing", "alt": "A net of six rows and six columns with eighteen crosses. On the right an example: a square with a cross at the edge of the net has three neighbours, one with a cross and two empty."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-lab-squares-that-agree", "source": "figs/M3/m3-08-jobs.py", "function": "net", "labels": ["fig:dom-lab-squares-that-agree"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "drawing", "alt": "A net of six rows and six columns with eighteen crosses. On the right an example: a square with a cross at the edge of the net has three neighbours, one with a cross and two empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

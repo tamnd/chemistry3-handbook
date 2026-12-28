@@ -21,7 +21,7 @@ def blocks(c):
         widths = [w / n] * n
         round_field(c, x - w / 2, y0, y1, widths, (x - 2.05, 1.0, x + 2.05, 6.9), {1: 0.24, 2: 0.17, 4: 0.105}[n])
         slabs(c, x - w / 2, y0, y1, widths, length=1.5)
-        words(c, x, 0.55, ("one block", "two blocks", "four blocks")[(1, 2, 4).index(n)])
+        words(c, x, 0.7, ("one block", "two blocks", "four blocks")[(1, 2, 4).index(n)])
     for v in (4.5, 8.9):
         c.segment((v, 0.9), (v, 6.9), color="light", width=0.8, layer=BACK)
     says(c, 13.35, 0.2, "computed lines of a flat piece")
@@ -90,7 +90,7 @@ def nails(c):
             for u, v in ((x + ws[0], 2.8), (x + ws[0] + ws[1], 4.5), (x + 2 * ws[0] + ws[1], 3.5)):
                 c.circle((u, v), 0.1, fill=LINE, color=LINE, width=0.6, layer=MARK)
             c.segment((x + 2 * ws[0] + ws[1] + 0.12, 3.5), (12.25, 3.9), color=GREY, width=0.8, layer=MARK)
-            words(c, 12.3, 4.0, ["a small", "guest"], pos="right")
+            words(c, 12.3, 4.0, ["a foreign", "grain"], pos="right")
     rect(c, 5.75, 5.95, 7.55, 6.8, colour="#7C3AED", width=1.4, fill=tint("#7C3AED", 0.75))
     words(c, 6.65, 6.37, "magnet")
     says(c, 13.35, 0.3, "drawn, the blocks far too wide")
@@ -142,9 +142,10 @@ def stuck(c):
         q = [(x1 + u, y0 + v) for u, v in shrink(p, 0.055)]
         c.path(q, closed=True, color=WALL if s < 0 else colour, width=2.2 if s < 0 else 0.7, fill=tint(colour, 0.78), layer=FILL)
         u, v = middle(p)
-        moment(c, x1 + u, y0 + v, 90 * s, 0.62, colour)
+        ys = [b0 + (b1 - b0) * (u - a0) / (a1 - a0) for (a0, b0), (a1, b1) in zip(p, p[1:] + p[:1]) if (a0 - u) * (a1 - u) < 0]
+        moment(c, x1 + u, y0 + v, 90 * s, min(0.62, 1.6 * min(max(ys) - v, v - min(ys))), colour)
     words(c, x0 + W / 2, 0.85, "one crystal: the wall runs on")
     words(c, x1 + W / 2, 0.85, "small grains: it stops at each border")
     says(c, 13.35, 0.3, "drawn")
-    c.path([(x0 + W + 0.12, y0 + 0.9), (x0 + W + 0.12, y0 + 0.1)], arrow="->", color="#0F766E", width=3.0)
-    words(c, x0 + W + 0.12, y0 + 1.2, "$H$", colour="#0F766E")
+    c.path([(x0 + W + 0.4, y0 + 0.9), (x0 + W + 0.4, y0 + 0.1)], arrow="->", color="#0F766E", width=3.0)
+    words(c, x0 + W + 0.4, y0 + 1.2, "$H$", colour="#0F766E")

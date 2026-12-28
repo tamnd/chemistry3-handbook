@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-08-problem-heat-of-an-hour from figs/M3/m3-08-loops.py, function hour; fig:dom-problem-heat-of-an-hour -->
-<metadata id="m3-figure">{"name": "m3-08-problem-heat-of-an-hour", "source": "figs/M3/m3-08-loops.py", "function": "hour", "labels": ["fig:dom-problem-heat-of-an-hour"], "sha256": "4a4ad8451b8925fea1db0612ad3ca51cdde99f592582ba87c2bc1290d2aa4d44", "kind": "graph", "alt": "A loop on a net of squares. A square is 20 ampere for each metre wide and half a tesla high. The loop crosses zero at 50 ampere for each metre to both sides and comes near to 1.5 tesla."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-problem-heat-of-an-hour", "source": "figs/M3/m3-08-loops.py", "function": "hour", "labels": ["fig:dom-problem-heat-of-an-hour"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "A loop on a net of squares. A square is 20 ampere for each metre wide and half a tesla high. The loop crosses zero at 50 ampere for each metre to both sides and comes near to 1.5 tesla."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-08-three-numbers-of-a-loop from figs/M3/m3-08-loops.py, function three; fig:dom-three-numbers-of-a-loop -->
-<metadata id="m3-figure">{"name": "m3-08-three-numbers-of-a-loop", "source": "figs/M3/m3-08-loops.py", "function": "three", "labels": ["fig:dom-three-numbers-of-a-loop"], "sha256": "4a4ad8451b8925fea1db0612ad3ca51cdde99f592582ba87c2bc1290d2aa4d44", "kind": "graph", "alt": "A loop with three marks. The height where the upper way crosses the line of zero field is the remanence. The distance from the middle to the place where it crosses zero is the coercivity. The coloured area inside the loop is the heat of one round."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-three-numbers-of-a-loop", "source": "figs/M3/m3-08-loops.py", "function": "three", "labels": ["fig:dom-three-numbers-of-a-loop"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "A loop with three marks. The height where the upper way crosses the line of zero field is the remanence. The distance from the middle to the place where it crosses zero is the coercivity. The coloured area inside the loop is the heat of one round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,10 +105,10 @@
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 77.19 -29.25 L 183.97 -29.25 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="none" stroke-width="0.797" stroke="#b45309" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 71.75 -107.09 L 144.63 -93.49 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="189.802" y="64.969"/>
+<use xlink:href="#glyph-0-0" x="189.802" y="79.374"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="194.824" y="66.845"/>
+<use xlink:href="#glyph-1-0" x="194.824" y="81.251"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-1" x="157.171" y="104.405"/>
@@ -117,35 +117,35 @@
 <use xlink:href="#glyph-1-1" x="163.193" y="106.282"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-0" x="194.551" y="119.185"/>
-<use xlink:href="#glyph-2-1" x="198.634" y="119.185"/>
+<use xlink:href="#glyph-2-0" x="191.705" y="50.321"/>
+<use xlink:href="#glyph-2-1" x="195.788" y="50.321"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-2" x="201.895" y="119.185"/>
-<use xlink:href="#glyph-2-0" x="205.889" y="119.185"/>
-<use xlink:href="#glyph-2-3" x="209.972" y="119.185"/>
+<use xlink:href="#glyph-2-2" x="199.049" y="50.321"/>
+<use xlink:href="#glyph-2-0" x="203.043" y="50.321"/>
+<use xlink:href="#glyph-2-3" x="207.126" y="50.321"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-4" x="175.498" y="130.004"/>
-<use xlink:href="#glyph-2-2" x="180.305" y="130.004"/>
-<use xlink:href="#glyph-2-0" x="184.298" y="130.004"/>
-<use xlink:href="#glyph-2-5" x="188.382" y="130.004"/>
+<use xlink:href="#glyph-2-4" x="212.201" y="50.321"/>
+<use xlink:href="#glyph-2-2" x="217.008" y="50.321"/>
+<use xlink:href="#glyph-2-0" x="221.001" y="50.321"/>
+<use xlink:href="#glyph-2-5" x="225.085" y="50.321"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-6" x="193.439" y="130.004"/>
-<use xlink:href="#glyph-2-7" x="197.942" y="130.004"/>
+<use xlink:href="#glyph-2-6" x="190.965" y="61.167"/>
+<use xlink:href="#glyph-2-7" x="195.468" y="61.167"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-0" x="202.945" y="130.004"/>
+<use xlink:href="#glyph-2-0" x="200.471" y="61.167"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-1" x="209.262" y="130.004"/>
+<use xlink:href="#glyph-2-1" x="206.788" y="61.167"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-2-6" x="212.523" y="130.004"/>
-<use xlink:href="#glyph-2-8" x="217.026" y="130.004"/>
-<use xlink:href="#glyph-2-9" x="221.77" y="130.004"/>
-<use xlink:href="#glyph-2-10" x="226.613" y="130.004"/>
+<use xlink:href="#glyph-2-6" x="210.049" y="61.167"/>
+<use xlink:href="#glyph-2-8" x="214.552" y="61.167"/>
+<use xlink:href="#glyph-2-9" x="219.296" y="61.167"/>
+<use xlink:href="#glyph-2-10" x="224.139" y="61.167"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-11" x="287.281" y="96.532"/>

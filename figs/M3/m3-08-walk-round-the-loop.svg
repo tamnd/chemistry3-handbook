@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure m3-08-walk-round-the-loop from figs/M3/m3-08-loops.py, function walk; fig:dom-walk-round-the-loop -->
-<metadata id="m3-figure">{"name": "m3-08-walk-round-the-loop", "source": "figs/M3/m3-08-loops.py", "function": "walk", "labels": ["fig:dom-walk-round-the-loop"], "sha256": "4a4ad8451b8925fea1db0612ad3ca51cdde99f592582ba87c2bc1290d2aa4d44", "kind": "graph", "alt": "The loop of a hard magnet with four stops. At a strong field to the right all blocks point up. At zero field they still do. At minus 900 kiloampere for each metre half of them have turned and the answer is zero. At a strong field to the left all point down."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-walk-round-the-loop", "source": "figs/M3/m3-08-loops.py", "function": "walk", "labels": ["fig:dom-walk-round-the-loop"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "The loop of a hard magnet with four stops. At a strong field to the right all blocks point up. At zero field they still do. At minus 900 kiloampere for each metre half of them have turned and the answer is zero. At a strong field to the left all point down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

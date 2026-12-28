@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m3-08-two-forces-compared from figs/M3/m3-08-atoms.py, function two_forces; fig:dom-two-forces-compared -->
-<metadata id="m3-figure">{"name": "m3-08-two-forces-compared", "source": "figs/M3/m3-08-atoms.py", "function": "two_forces", "labels": ["fig:dom-two-forces-compared"], "sha256": "1035b29dba044c264c0a8c3d8c69c5f4c86f0c2391da3cd5ea0fe62702f33de6", "kind": "graph", "alt": "A line of temperatures in powers of ten from 0.1 to 10000 kelvin. The magnetism of two neighbouring atoms of iron stands at 0.4 kelvin, a warm room at 294, and the temperature at which iron loses its order at 1043 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-two-forces-compared", "source": "figs/M3/m3-08-atoms.py", "function": "two_forces", "labels": ["fig:dom-two-forces-compared"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "graph", "alt": "A line of temperatures in powers of ten from 0.1 to 10000 kelvin. The magnetism of two neighbouring atoms of iron stands at 0.4 kelvin, a warm room at 294, and the temperature at which iron loses its order at 1043 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

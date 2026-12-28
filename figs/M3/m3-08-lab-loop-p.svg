@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-08-lab-loop-p from figs/M3/m3-08-loops.py, function lab_p; fig:dom-lab-loop-p -->
-<metadata id="m3-figure">{"name": "m3-08-lab-loop-p", "source": "figs/M3/m3-08-loops.py", "function": "lab_p", "labels": ["fig:dom-lab-loop-p"], "sha256": "4a4ad8451b8925fea1db0612ad3ca51cdde99f592582ba87c2bc1290d2aa4d44", "kind": "graph", "alt": "Loop P on a net of squares. It goes from minus 100 to 100 ampere for each metre and comes near to 1.7 tesla. A square is 10 ampere for each metre wide and half a tesla high."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-lab-loop-p", "source": "figs/M3/m3-08-loops.py", "function": "lab_p", "labels": ["fig:dom-lab-loop-p"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "Loop P on a net of squares. It goes from minus 100 to 100 ampere for each metre and comes near to 1.7 tesla. A square is 10 ampere for each metre wide and half a tesla high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

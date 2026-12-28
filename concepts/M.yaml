@@ -871,7 +871,7 @@
   term:
     en: ferromagnetism
     vi: tính sắt từ
-  home: M3/08-magnets
+  home: M3/08-magnets/02-neighbours-that-agree
   prerequisites: [paramagnetism, exchange-energy]
 - id: ferroic-domain
   term:
@@ -879,19 +879,19 @@
     vi: đômen
   forms:
     en: [domains]
-  home: M3/08-magnets
+  home: M3/08-magnets/03-blocks-with-one-direction
   prerequisites: [ferromagnetism, ferroelectricity]
 - id: hysteresis
   term:
     en: hysteresis
     vi: hiện tượng trễ
-  home: M3/08-magnets
+  home: M3/08-magnets/04-a-loop-that-remembers
   prerequisites: [ferroic-domain]
 - id: coercivity
   term:
     en: coercivity
     vi: lực kháng từ
-  home: M3/08-magnets
+  home: M3/08-magnets/04-a-loop-that-remembers
   prerequisites: [hysteresis]
 - id: energy-product
   term:
@@ -899,7 +899,7 @@
     vi: tích năng lượng của nam châm
   forms:
     en: [energy products]
-  home: M3/08-magnets
+  home: M3/08-magnets/05-the-energy-of-a-magnet
   prerequisites: [coercivity]
 - id: refractive-index
   term:

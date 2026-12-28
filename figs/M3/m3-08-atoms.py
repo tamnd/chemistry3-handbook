@@ -156,7 +156,7 @@ def ions(c):
 def three_orders(c):
     page(c, FULL, 2.2)
     for x0, name, rest, rule in ((0.4, "all agree", "the sum is large", lambda i, j: (1, 0.62)), (4.95, "neighbours cancel", "the sum is zero", lambda i, j: (1 if (i + j) % 2 else -1, 0.62)),
-                                 (9.5, "two groups, unequal", "a rest stays", lambda i, j: (1, 0.72) if (i + j) % 2 else (-1, 0.4))):
+                                 (9.5, "two groups, unequal", "a rest stays", lambda i, j: (1, 0.62) if (i + j) % 2 else (-1, 0.32))):
         panel(c, x0 - 0.2, 0.65, x0 + 3.75, 5.45, name)
         for i in range(4):
             for j in range(4):
@@ -233,7 +233,7 @@ def heat(c):
 def hot(c):
     page(c, FULL, 2.7)
     at = plot(c, (1.5, 1.35, 12.6, 5.75), (0, 900), (0, 1.1), (0, 100, 200, 300, 400, 500, 600, 700, 800, 900), (0, 0.5, 1), "temperature in °C", "share of order", grid=True)
-    for name, word, col, dash, u, v in (("Nd2Fe14B", ND, NEO, "solid", 205, 0.42), ("ferrite", "ferrite", FERRITE, "solid", 405, 0.28), ("SmCo5", SM, COBALT, "dashed", 640, 0.44), ("iron", "iron", IRON, "solid", 830, 0.35)):
+    for name, word, col, dash, u, v in (("Nd2Fe14B", ND, NEO, "solid", 195, 0.42), ("ferrite", "ferrite", FERRITE, "solid", 385, 0.2), ("SmCo5", SM, COBALT, "dashed", 615, 0.35), ("iron", "iron", IRON, "solid", 805, 0.35)):
         tc = CURIE[name]
         curve(c, at, lambda t, tc=tc: order((t + 273.15) / tc), 0, tc - 273.16, colour=col, width=2.2, dash=dash, n=400)
         c.segment(at(tc - 273.16, order(1 - 0.01 / tc)), at(tc - 273.15, 0), color=col, width=2.2, dash=dash)

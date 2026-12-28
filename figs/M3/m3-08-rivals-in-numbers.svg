@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-08-rivals-in-numbers from figs/M3/m3-08-energy.py, function rivals; fig:dom-rivals-in-numbers -->
-<metadata id="m3-figure">{"name": "m3-08-rivals-in-numbers", "source": "figs/M3/m3-08-energy.py", "function": "rivals", "labels": ["fig:dom-rivals-in-numbers"], "sha256": "7d2c52401029053ef984dea885498279065abce5b342c7d311ca2e53bfac8da1", "kind": "graph", "alt": "A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kiloampere for each metre upward. Samarium cobalt, neodymium iron boron and the ferrite lie at or above the curve of the coercivity that the full box needs. Iron lies thousands of times below it."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-rivals-in-numbers", "source": "figs/M3/m3-08-energy.py", "function": "rivals", "labels": ["fig:dom-rivals-in-numbers"], "sha256": "4da1d3162ac71b8f817d6bfb4df6a13739a7b43f10f93b0e6a3c20aafc71b4e0", "kind": "graph", "alt": "A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kiloampere for each metre upward. Samarium cobalt, neodymium iron boron and the ferrite lie at or above the curve of the coercivity that the full box needs. Iron lies thousands of times below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -391,13 +391,13 @@
 <use xlink:href="#glyph-4-3" x="272.78" y="175.151"/>
 </g>
 <g fill="#7c4a21">
-<use xlink:href="#glyph-4-4" x="113.81" y="92.788"/>
-<use xlink:href="#glyph-4-5" x="117.31" y="92.788"/>
-<use xlink:href="#glyph-4-1" x="121.688" y="92.788"/>
-<use xlink:href="#glyph-4-1" x="125.52" y="92.788"/>
-<use xlink:href="#glyph-4-0" x="129.352" y="92.788"/>
-<use xlink:href="#glyph-4-6" x="132.234" y="92.788"/>
-<use xlink:href="#glyph-4-5" x="135.439" y="92.788"/>
+<use xlink:href="#glyph-4-4" x="113.81" y="100.968"/>
+<use xlink:href="#glyph-4-5" x="117.31" y="100.968"/>
+<use xlink:href="#glyph-4-1" x="121.688" y="100.968"/>
+<use xlink:href="#glyph-4-1" x="125.52" y="100.968"/>
+<use xlink:href="#glyph-4-0" x="129.352" y="100.968"/>
+<use xlink:href="#glyph-4-6" x="132.234" y="100.968"/>
+<use xlink:href="#glyph-4-5" x="135.439" y="100.968"/>
 </g>
 <g fill="#0e7490">
 <use xlink:href="#glyph-4-7" x="134.365" y="56.701"/>
@@ -409,22 +409,22 @@
 <use xlink:href="#glyph-5-0" x="158.233" y="58.581"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-4-10" x="236.788" y="67.711"/>
-<use xlink:href="#glyph-4-11" x="243.413" y="67.711"/>
+<use xlink:href="#glyph-4-10" x="183.089" y="66.353"/>
+<use xlink:href="#glyph-4-11" x="189.714" y="66.353"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-5-1" x="248.436" y="69.591"/>
+<use xlink:href="#glyph-5-1" x="194.736" y="68.233"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-4-12" x="252.001" y="67.711"/>
-<use xlink:href="#glyph-4-5" x="256.88" y="67.711"/>
+<use xlink:href="#glyph-4-12" x="198.301" y="66.353"/>
+<use xlink:href="#glyph-4-5" x="203.181" y="66.353"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-5-2" x="261.258" y="69.591"/>
-<use xlink:href="#glyph-5-3" x="264.326" y="69.591"/>
+<use xlink:href="#glyph-5-2" x="207.559" y="68.233"/>
+<use xlink:href="#glyph-5-3" x="210.626" y="68.233"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-4-13" x="267.891" y="67.711"/>
+<use xlink:href="#glyph-4-13" x="214.191" y="66.353"/>
 </g>
 <g fill="#b91c1c">
 <use xlink:href="#glyph-0-3" x="240.404" y="131.932"/>

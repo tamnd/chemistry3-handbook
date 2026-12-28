@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.74pt" height="255.87pt" viewBox="0 0 373.74 255.87">
 <!-- figure m3-08-summary-magnets from figs/M3/m3-08-jobs.py, function summary; fig:dom-summary-magnets -->
-<metadata id="m3-figure">{"name": "m3-08-summary-magnets", "source": "figs/M3/m3-08-jobs.py", "function": "summary", "labels": ["fig:dom-summary-magnets"], "sha256": "fa1528bbbda74f8f2547b09b58391186544cf0b146bf084df6091a673a6ef93b", "kind": "drawing", "alt": "Four panels. First a net of arrows that all point up. Second a piece with four blocks, up and down in turn. Third a wide and a narrow loop. Fourth a straight line with the largest box under it."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-summary-magnets", "source": "figs/M3/m3-08-jobs.py", "function": "summary", "labels": ["fig:dom-summary-magnets"], "sha256": "d74cfe186a6ce0e0ce7b3c52ca8bbd923a092dac5692134d00a922d82498c12b", "kind": "drawing", "alt": "Four panels. First a net of arrows that all point up. Second a piece with four blocks, up and down in turn. Third a wide and a narrow loop. Fourth a straight line with the largest box under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

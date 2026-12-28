@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m3-08-three-views-magnet from figs/M3/m3-08-atoms.py, function three_views; fig:dom-three-views-magnet -->
-<metadata id="m3-figure">{"name": "m3-08-three-views-magnet", "source": "figs/M3/m3-08-atoms.py", "function": "three_views", "labels": ["fig:dom-three-views-magnet"], "sha256": "1035b29dba044c264c0a8c3d8c69c5f4c86f0c2391da3cd5ea0fe62702f33de6", "kind": "three-views", "alt": "Three views of a magnet with neodymium. Left a grey block with a shining coat. In the middle grains of a few micrometres, each with an arrow in the same direction. Right a tall box for the cell, 0.88 nanometres wide and 1.22 nanometres high, with an arrow along its long axis."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-three-views-magnet", "source": "figs/M3/m3-08-atoms.py", "function": "three_views", "labels": ["fig:dom-three-views-magnet"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "three-views", "alt": "Three views of a magnet with neodymium. Left a grey block with a shining coat. In the middle grains of a few micrometres, each with an arrow in the same direction. Right a tall box for the cell, 0.88 nanometres wide and 1.22 nanometres high, with an arrow along its long axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

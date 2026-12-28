@@ -155,10 +155,11 @@ def door(c):
     rect(c, 4.72, 0.9, 5.0, 5.6, colour=LINE, width=1.4, fill="#9AA3AF")
     rect(c, 5.0, 0.9, 5.9, 5.6, colour=LINE, width=0.8, fill="#F3F4F6")
     words(c, 5.35, 5.95, "frame")
-    for y, w, to in ((5.0, "steel sheet of the frame", (4.86, 5.2)), (4.0, "strip of rubber and ferrite", (4.3, 4.0)), (3.0, "hose of soft plastic", (3.1, 2.3))):
+    for y, w, to in ((5.0, "steel sheet of the frame", (4.86, 5.2)), (4.0, "strip of rubber and ferrite", (4.3, 4.0))):
         c.segment((7.0, y), to, color=GREY, width=0.8, layer=MARK)
         words(c, 7.05, y, w, pos="right")
-    words(c, 7.05, 1.9, ["the strip is 10 mm wide", "and 2.0 mm thick"], pos="right", colour="mutedtext")
+    words(c, 3.05, 1.3, "hose of soft plastic", colour="#0F6868")
+    words(c, 7.05, 2.9, ["the strip is 10 mm wide", "and 2.0 mm thick"], pos="right", colour="mutedtext")
     says(c, 13.35, 0.35, "drawn")
 
 

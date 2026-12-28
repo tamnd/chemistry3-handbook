@@ -49,7 +49,7 @@ def slabs(c, x0, y0, y1, widths, first=1, length=0.9, arrows=True, edge=LINE, ev
     for w in widths:
         colour = UP if s > 0 else DOWN
         c.path([(x, y0), (x + w, y0), (x + w, y1), (x, y1)], closed=True, color=None, width=0, fill=tint(colour, 0.78), layer=FILL)
-        if arrows:
+        if arrows and w > 0.2:
             n = max(1, round(w / every))
             for k in range(n):
                 moment(c, x + w * (k + 0.5) / n, (y0 + y1) / 2, 90 if s > 0 else -90, min(length, 0.8 * (y1 - y0)), colour, 2.0)
