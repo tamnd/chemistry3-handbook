@@ -103,7 +103,7 @@ Bengal and the north sold 8,000,000 lb for £2,000,000. Madras sold 2,200,000 lb
 
 One pound sterling has 20 shillings.
 
-$$\frac{2{,}000{,}000 \times 20}{8{,}000{,}000} = 5.0 \text{ s} \qquad \frac{400{,}000 \times 20}{2{,}200{,}000} = 3.6 \text{ s}$$
+$$\frac{\qty{2000000}{} \times 20}{\qty{8000000}{}} = \qty{5.0}{} \text{ s} \qquad \frac{\qty{400000}{} \times 20}{\qty{2200000}{}} = \qty{3.6}{} \text{ s}$$
 
 For Central America, 2,250,000 lb for £600,000, you get 5.3 shillings.
 

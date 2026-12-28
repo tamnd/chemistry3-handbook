@@ -1,0 +1,16 @@
+key: unal2007
+type: article
+authors: [M U Unal]
+title: "Properties of polyphenol oxidase from Anamur banana (Musa cavendishii)"
+journal: "Food Chemistry"
+volume: "100"
+number: "3"
+year: 2007
+pages: "909-913"
+doi: "10.1016/j.foodchem.2005.10.048"
+url: "https://doi.org/10.1016/j.foodchem.2005.10.048"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: best temperature 30 °C, half-lives from 85.6 min to 7.3 min between 60 and 75 °C, activation energy 155 kJ/mol for the loss, best pH 7.0."
+uses:
+  E3/06: "How fast the browning enzyme of the banana loses its shape."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
-<!-- figure t3-10-two-roads-as-boxes from figs/T3/t3-10-two-roads-as-boxes.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-two-roads-as-boxes", "source": "figs/T3/t3-10-two-roads-as-boxes.py", "function": "fig", "labels": [], "sha256": "e35b7523484ebbf35fc6ea1fa67c21a489949d56e96797497473be7c16e9865c", "kind": "drawing", "alt": "Two rows of empty boxes with numbers. The older road has six boxes, the newer one three. Each box has 90 percent under it. On the left the formulas that go in, 515.0 and 266.3 grams for one mole; on the right the same product, 206.3 grams."}</metadata>
+<!-- figure t3-10-two-roads-as-boxes from figs/T3/t3-10-two-roads-as-boxes.py, function fig; fig:lca-two-roads -->
+<metadata id="m3-figure">{"name": "t3-10-two-roads-as-boxes", "source": "figs/T3/t3-10-two-roads-as-boxes.py", "function": "fig", "labels": ["fig:lca-two-roads"], "sha256": "e35b7523484ebbf35fc6ea1fa67c21a489949d56e96797497473be7c16e9865c", "kind": "drawing", "alt": "Two rows of empty boxes with numbers. The older road has six boxes, the newer one three. Each box has 90 percent under it. On the left the formulas that go in, 515.0 and 266.3 grams for one mole; on the right the same product, 206.3 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

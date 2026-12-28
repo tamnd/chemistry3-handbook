@@ -18,11 +18,11 @@ How long does a grain of 1 µm need for the 3 m to the ground of a settling tank
 A guess first: a day is long, so an hour or two.
 
 The sum: $\Delta\varrho = 1650$ kg/m³, and
-$$ v = \frac{1650 \times 9.81 \times (1.0\times 10^{-6})^2}{18 \times 1.0\times 10^{-3}} = 9.0\times 10^{-7}\ \mathrm{m/s}. $$
+$$ v = \frac{1650 \times \qty{9.81}{} \times (\qty{1.0e-6}{})^2}{18 \times \qty{1.0e-3}{}} = \qty{9.0e-7}{}\ \mathrm{m/s}. $$
 This is 7.8 cm in a day. For 3 m the grain needs 39 days.
 
 Now a floc. It is a loose heap of many grains with water in all its gaps, so it is hardly heavier than water. Take 10 kg/m³ more, and a diameter of 0.5 mm:
-$$ v = \frac{10 \times 9.81 \times (5.0\times 10^{-4})^2}{18 \times 1.0\times 10^{-3}} = 1.4\times 10^{-3}\ \mathrm{m/s}. $$
+$$ v = \frac{10 \times \qty{9.81}{} \times (\qty{5.0e-4}{})^2}{18 \times \qty{1.0e-3}{}} = \qty{1.4e-3}{}\ \mathrm{m/s}. $$
 It falls 3 m in 37 minutes.
 
 *What this means:* the works of our invented town has 3.6 hours. The floc is down in time, and the grain is still at the top. The floc is 1500 times faster, although it is a hundred and sixty times "lighter in water". Size wins, because it counts twice.

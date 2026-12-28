@@ -1,0 +1,16 @@
+key: brunauer1938
+type: article
+authors: [Stephen Brunauer, P. H. Emmett, Edward Teller]
+title: "Adsorption of Gases in Multimolecular Layers"
+journal: "Journal of the American Chemical Society"
+volume: "60"
+number: "2"
+year: 1938
+pages: "309-319"
+doi: "10.1021/ja01269a023"
+url: "https://doi.org/10.1021/ja01269a023"
+accessed: 2026-12-28
+open: false
+note: "Not read. The reference was read at Crossref."
+uses:
+  P8/06: "The paper of the BET equation, for further reading."

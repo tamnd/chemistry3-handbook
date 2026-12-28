@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-04-same-end-two-speeds from figs/T4/t4-04-same-end-two-speeds.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-same-end-two-speeds", "source": "figs/T4/t4-04-same-end-two-speeds.py", "function": "way", "labels": [], "sha256": "47167425ba1ad5a7484a8ef662b80cf05a3a1bca8f17391540c97b84718baa91", "kind": "graph", "alt": "A graph of ammonia in percent against time in units of our own. Two curves rise to the same level line at 23.3 percent, the ammonia at equilibrium. The one with the better catalyst is there after 4 units, the other one after about 16."}</metadata>
+<!-- figure t4-04-same-end-two-speeds from figs/T4/t4-04-same-end-two-speeds.py, function way; fig:hab-same-end -->
+<metadata id="m3-figure">{"name": "t4-04-same-end-two-speeds", "source": "figs/T4/t4-04-same-end-two-speeds.py", "function": "way", "labels": ["fig:hab-same-end"], "sha256": "d6130ff323c3d09da0c07b73c0ff688920ae70217f2e80af9fe4fd71de69c386", "kind": "graph", "alt": "A graph of ammonia in percent against time in units of our own. Two curves rise to the same level line at 23.3 percent, the ammonia at equilibrium. The one with the better catalyst is there after 4 units, the other one after about 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -31,9 +31,9 @@ Finish your own work first. @fig:prt-oxygen has the points and the line.
 
 ::: example ex:prt-oxygen-back (The step from the heat at 90 °C)
 The two values are $7.113/1.98714 = 3.5795$ and $7.114/1.98714 = 3.5800$. The mean less $\tfrac72$ is 0.0798. We look for $x$ with
-$$ \frac{x^2\,\mathrm{e}^{x}}{(\mathrm{e}^{x}+1)^2} = 0.0798. $$
+$$ \frac{x^2\,\mathrm{e}^{x}}{(\mathrm{e}^{x}+1)^2} = \qty{0.0798}{}. $$
 For $x = 6$ the left side is 0.0888, and for $x = 6.3$ it is 0.0726. So $x$ lies between them, and a few more tries give 6.16. Then
-$$ \frac{\varepsilon}{k} = 6.16\times\qty{363.15}{K} = \qty{2237}{K}. $$
+$$ \frac{\varepsilon}{k} = \qty{6.16}{}\times\qty{363.15}{K} = \qty{2237}{K}. $$
 
 *Look back.* The spectrum says 2239 K. So near a result is luck, for the error of the heat by itself moves it by 17 K to each side.
 :::

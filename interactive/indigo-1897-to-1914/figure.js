@@ -28,11 +28,11 @@ chbFigure("indigo-1897-to-1914", (function () {
       });
       x = X0 + W * 3 - 0.5;
       out.push('<line x1="' + x + '" y1="30" x2="' + x + '" y2="' + Z0 + '" stroke-width="1.4" stroke-dasharray="5 4" ' + ink("stroke", ORANGE) + "/>");
-      text(x + 5, 40, vi ? "1897: indigo của nhà máy được bán" : "1897: the indigo of the works is sold", "start", false, ORANGE);
-      text(X0, 16, vi ? "đất, nghìn acre" : "land, thousand acres", "start", true);
-      text(X0 + 128, Z0 - HC * 200 - 14, vi ? "thu hoạch, nghìn hundredweight" : "crop, thousand hundredweight", "start", true);
-      text(528, 16, (vi ? "vụ " : "season ") + season(v.year), "end", true);
-      text(290, Z0 + 34, vi ? "năm bắt đầu vụ" : "year in which the season begins", "middle");
+      text(x + 5, 40, vi ? "1897: chàm của nhà máy được bán" : "1897: the indigo of the works is sold", "start", false, ORANGE);
+      text(X0, 16, vi ? "diện tích, nghìn acre" : "land, thousand acres", "start", true);
+      text(X0 + 128, Z0 - HC * 200 - 14, vi ? "sản lượng, nghìn hundredweight" : "crop, thousand hundredweight", "start", true);
+      text(528, 16, (vi ? "niên vụ " : "season ") + season(v.year), "end", true);
+      text(290, Z0 + 34, vi ? "năm bắt đầu niên vụ" : "year in which the season begins", "middle");
       return out.join("");
     }
   };

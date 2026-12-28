@@ -1,0 +1,14 @@
+key: hoffmann1988
+type: report
+authors: [Roald Hoffmann]
+title: "Solids and Surfaces: A Chemist's View of Bonding in Extended Structures"
+publisher: "Cornell University, for the Office of Naval Research"
+number: Technical Report 39
+year: 1988
+doi: 10.21236/ada196638
+url: https://archive.org/details/DTIC_ADA196638
+accessed: 2026-12-28
+open: true
+note: "Read as text on archive.org, in the parts on chains, on bands and on the pairing of a chain. The report says that its distribution is unlimited."
+uses:
+  M2/07: "k as a counter of nodes; chains of hydrogen atoms at three distances; the stacks of flat platinum ions and their distances; the pairing of a chain as a formation of bonds."

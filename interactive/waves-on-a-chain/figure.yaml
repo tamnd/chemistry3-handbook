@@ -1,0 +1,48 @@
+# M2, chapter 7. One orbital of a long chain of s orbitals and its place on the band. The slider is ka, the turn of the wave from one atom to
+# the next, in degrees. The still picture is figs/M2/m2-07-waves-on-a-chain.py with 0, 90 and 180 degrees.
+inputs:
+  - key: turn
+    label: {en: "Turn from one atom to the next, <var>ka</var>, in degrees", vi: "Góc quay từ một nguyên tử đến nguyên tử kế tiếp, <var>ka</var>, tính bằng độ"}
+    min: 0
+    max: 180
+    step: 5
+    start: 30
+readout:
+  - key: energy
+    label: {en: "Height above α, in |β|", vi: "Độ cao so với α, theo |β|"}
+    digits: 2
+  - key: atoms
+    label: {en: "Atoms in one full wave", vi: "Số nguyên tử trong một sóng trọn"}
+    digits: 1
+say:
+  bottom:
+    en: "All signs are equal, and each link binds. This is the bottom of the band."
+    vi: "Mọi dấu đều giống nhau, và liên kết nào cũng giữ. Đây là đáy của vùng."
+  binds:
+    en: "The wave turns slowly. More links bind than push."
+    vi: "Sóng quay chậm. Số liên kết giữ nhiều hơn số liên kết đẩy."
+  middle:
+    en: "Every second atom is empty, so no link does anything. This is the middle."
+    vi: "Cứ hai nguyên tử thì một nguyên tử trống, nên không liên kết nào có tác dụng. Đây là chính giữa."
+  pushes:
+    en: "The wave turns fast. More links push than bind."
+    vi: "Sóng quay nhanh. Số liên kết đẩy nhiều hơn số liên kết giữ."
+  top:
+    en: "Each neighbour is turned over, and each link pushes. This is the top of the band."
+    vi: "Hai nguyên tử cạnh nhau luôn trái dấu, và liên kết nào cũng đẩy. Đây là đỉnh của vùng."
+# From -2 cos(ka) in Python.
+checks:
+  - in: {turn: 0}
+    out: {energy: -2, atoms: null, say: bottom}
+  - in: {turn: 30}
+    out: {energy: -1.73205080757, atoms: 12, say: binds}
+  - in: {turn: 60}
+    out: {energy: -1, atoms: 6, say: binds}
+  - in: {turn: 90}
+    out: {energy: 0, atoms: 4, say: middle}
+  - in: {turn: 120}
+    out: {energy: 1, atoms: 3, say: pushes}
+  - in: {turn: 150}
+    out: {energy: 1.73205080757, atoms: 2.4, say: pushes}
+  - in: {turn: 180}
+    out: {energy: 2, atoms: 2, say: top}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-08-donnan-dial from figs/P7/p7-08-donnan-dial.py, function dial; fig:wal-donnan-dial -->
-<metadata id="m3-figure">{"name": "p7-08-donnan-dial", "source": "figs/P7/p7-08-donnan-dial.py", "function": "dial", "labels": ["fig:wal-donnan-dial"], "sha256": "db90c6a63707a81a4e08d52d1e4aeb850e2e995e905235a46c0c11bd7963829f", "kind": "graph", "sidecar": "fcd4c7d19fef5c9ba5a6e10cdaf9952faf112c4d120c8334963340438dcda645", "alt": "The voltage of the gel in millivolts against the salt outside, from 0.0001 to 10 moles per litre, each step a factor of ten. The curve begins at minus 177 on the left, rises as a straight line, bends near 0.1 and is close to zero from 1 on. Two points: minus 59 at 0.01 and minus 12 at 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-donnan-dial", "source": "figs/P7/p7-08-donnan-dial.py", "function": "dial", "labels": ["fig:wal-donnan-dial"], "sha256": "db90c6a63707a81a4e08d52d1e4aeb850e2e995e905235a46c0c11bd7963829f", "kind": "graph", "sidecar": "4e7ad285b921606e1424edacf5e2e5251af33ddc810088838740c4cde5e8fc64", "alt": "The voltage of the gel in millivolts against the salt outside, from 0.0001 to 10 moles per litre, each step a factor of ten. The curve begins at minus 177 on the left, rises as a straight line, bends near 0.1 and is close to zero from 1 on. Two points: minus 59 at 0.01 and minus 12 at 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

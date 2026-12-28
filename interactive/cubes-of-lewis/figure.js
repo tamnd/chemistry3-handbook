@@ -35,8 +35,8 @@ chbFigure("cubes-of-lewis", (function () {
       function text(x, y, words, side, bold) { return '<text class="lab" style="font-size:12px' + (bold ? ";font-weight:bold" : "") + '" text-anchor="' + side + '" x="' + x + '" y="' + y + '">' + words + "</text>"; }
       cube(-1, BLUE); cube(1, GREEN);
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out) + text(12, 20, edge ? "Cl + Cl" : "O + O", "start", true) +
-        (closed ? '<circle cx="18" cy="257" r="5" fill="' + RED + '"/>' + text(28, 261, vi ? "dùng chung" : "shared", "start") :
-          '<circle cx="18" cy="257" r="5" fill="#fff" stroke-width="1.6" stroke="' + ORANGE + '"/>' + text(28, 261, vi ? "chỗ trống" : "empty", "start"));
+        (closed ? '<circle cx="18" cy="257" r="5" fill="' + RED + '"/>' + text(28, 261, vi ? "chung" : "shared", "start") :
+          '<circle cx="18" cy="257" r="5" fill="#fff" stroke-width="1.6" stroke="' + ORANGE + '"/>' + text(28, 261, vi ? "trống" : "empty", "start"));
     }
   };
 })());

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
-<!-- figure t4-04-helpers-and-poisons from figs/T4/t4-04-helpers-and-poisons.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-helpers-and-poisons", "source": "figs/T4/t4-04-helpers-and-poisons.py", "function": "way", "labels": [], "sha256": "ee0f0c48936371793ef4d4b28eeff4e8fa1f563ce3c1268c1fbe1e0909c85384", "kind": "drawing", "alt": "A table with four rows and small pictures. Helpers: alumina stands between grains of iron, so that they do not grow together. Potassium lies on the iron, so that nitrogen comes apart more easily and ammonia leaves sooner. Poisons: sulfur sits on the iron and stays. Oxygen from water or carbon monoxide sits there and leaves again when the gas is clean."}</metadata>
+<!-- figure t4-04-helpers-and-poisons from figs/T4/t4-04-helpers-and-poisons.py, function way; fig:hab-helpers-poisons -->
+<metadata id="m3-figure">{"name": "t4-04-helpers-and-poisons", "source": "figs/T4/t4-04-helpers-and-poisons.py", "function": "way", "labels": ["fig:hab-helpers-poisons"], "sha256": "375cc2adb878c37a2e8bf9b540efecede0b2a2c9ba9b28c9975e575f0b50e857", "kind": "drawing", "alt": "A table with four rows and small pictures. Helpers: alumina stands between grains of iron, so that they do not grow together. Potassium lies on the iron, so that nitrogen comes apart more easily and ammonia leaves sooner. Poisons: sulfur sits on the iron and stays. Oxygen from water or carbon monoxide sits there and leaves again when the gas is clean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

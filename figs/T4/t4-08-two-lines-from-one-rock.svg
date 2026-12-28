@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t4-08-two-lines-from-one-rock from figs/T4/t4-08-two-lines-from-one-rock.py, function f; fig:ore-two-lines -->
-<metadata id="m3-figure">{"name": "t4-08-two-lines-from-one-rock", "source": "figs/T4/t4-08-two-lines-from-one-rock.py", "function": "f", "labels": ["fig:ore-two-lines"], "sha256": "95911778e86483ba8e03e81997a251804bb4e955f1256e443b4ea3b21f3d790a", "kind": "drawing", "alt": "Three bands come from the left into a box: 1.00 t of rock, 0.97 t of sulfuric acid, 0.36 t of water. Two bands leave it to the right. The upper one, thin: 0.58 t of phosphoric acid, to the fields. The lower one, three times as wide: 1.71 t of gypsum, to the heap. A thin line at the bottom: 0.04 t of hydrogen fluoride, caught."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-two-lines-from-one-rock", "source": "figs/T4/t4-08-two-lines-from-one-rock.py", "function": "f", "labels": ["fig:ore-two-lines"], "sha256": "f5322d4274219b436c24507a783dc7ebc2bb3b0ba0ba53744f5eafa3612a1903", "kind": "drawing", "alt": "Three bands come from the left into a box: 1.00 t of rock, 0.97 t of sulfuric acid, 0.36 t of water. Two bands leave it to the right. The upper one, thin: 0.58 t of phosphoric acid, to the fields. The lower one, three times as wide: 1.71 t of gypsum, to the heap. A thin line at the bottom: 0.04 t of hydrogen fluoride, caught."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

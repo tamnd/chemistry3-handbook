@@ -9,7 +9,7 @@ We found no study that counted how often people hold these three ideas. They are
 
 It changes over to something that is *made of* fat. Long fatty acids travel on a protein of the blood, and the brain does not use them directly (@sec:bdy-who-has-what). The liver cuts them down to small acids that dissolve (@sec:ket-travellers). In the measurements of @fig:bdy-brain-fuel there is glucose and there are ketone bodies, and the study found that the brain took up no free fatty acids.
 
-*Better:* the liver burns half of the way, and the brain burns the rest.
+*Better:* the liver takes the first steps of the burning, and the brain burns the rest.
 :::
 
 ::: figure fig:bdy-brain-fat {fig=b2-14-error-brain-eats-fat width=1}

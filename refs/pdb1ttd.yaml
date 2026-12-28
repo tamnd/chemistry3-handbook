@@ -8,4 +8,5 @@ accessed: 2026-12-27
 open: true
 note: "The structure file of K. McAteer and others, 1998. We computed the angles between the planes of the letters. Data files of the archive are free of copyright, CC0 1.0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/05: "A helix with two T joined by light."

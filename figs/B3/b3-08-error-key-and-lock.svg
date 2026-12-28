@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.31pt" height="165.67pt" viewBox="0 0 374.31 165.67">
 <!-- figure b3-08-error-key-and-lock from figs/B3/b3-08-error-key-and-lock.py, function key_and_lock; fig:cdn-error -->
-<metadata id="m3-figure">{"name": "b3-08-error-key-and-lock", "source": "figs/B3/b3-08-error-key-and-lock.py", "function": "key_and_lock", "labels": ["fig:cdn-error"], "sha256": "8c3711688d90ab278f3bc404baae13195664b69e9a01533d67c95fbec54c9038", "kind": "drawing", "alt": "Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAA, and phenylalanine hangs at the other end, far away from the message."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-error-key-and-lock", "source": "figs/B3/b3-08-error-key-and-lock.py", "function": "key_and_lock", "labels": ["fig:cdn-error"], "sha256": "939c988eafa066f6506ca3c7ac8a5324fd2de25c9ef2f9794f3494aee0d75ab7", "kind": "drawing", "alt": "Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAG, and phenylalanine hangs at the other end, far away from the message."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,7 +125,7 @@
 <path fill="none" stroke-width="2.391" stroke="#86198f" stroke-miterlimit="10" d="M 231.9 -110.52 L 265.19 -110.52 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
 <path fill="#14532d" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 232.7 -110.52 L 242.22 -110.52 L 242.22 -122.88 L 232.7 -122.88 Z M 232.7 -110.52 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
 <path fill="#14532d" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 243.81 -110.52 L 253.31 -110.52 L 253.31 -122.88 L 243.81 -122.88 Z M 243.81 -110.52 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
-<path fill="#14532d" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 254.9 -110.52 L 264.39 -110.52 L 264.39 -122.88 L 254.9 -122.88 Z M 254.9 -110.52 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
+<path fill="#f5c451" stroke-width="0.598" stroke="#ffffff" stroke-miterlimit="10" d="M 254.9 -110.52 L 264.39 -110.52 L 264.39 -122.88 L 254.9 -122.88 Z M 254.9 -110.52 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
 <path fill="none" stroke-width="1.793" stroke="#86198f" stroke-miterlimit="10" d="M 297.07 -45.55 L 310.94 -45.55 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
 <path fill="#eacfba" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 326.78 -45.55 C 326.78 -41.09 323.24 -37.47 318.87 -37.47 C 314.51 -37.47 310.96 -41.09 310.96 -45.55 C 310.96 -50.01 314.51 -53.63 318.87 -53.63 C 323.24 -53.63 326.78 -50.01 326.78 -45.55 Z M 326.78 -45.55 " transform="matrix(0.998, 0, 0, -0.998, -1.69, 2.551)"/>
 <g clip-path="url(#clip-2)">
@@ -225,8 +225,8 @@
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-2" x="243.252" y="121.21"/>
 </g>
-<g fill="#ffffff">
-<use xlink:href="#glyph-0-2" x="254.341" y="121.21"/>
+<g fill="#000000">
+<use xlink:href="#glyph-0-0" x="254.386" y="121.21"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="309.668" y="50.201"/>

@@ -12,7 +12,7 @@ So the works drinks what the river brings. In Rennes the nitrate of 2025 had a m
 
 The limit is there for the smallest children. Too much nitrate can make the blood of a baby below six months carry too little oxygen [@epadrinking2026]. Here is a trap in the units. In the United States the limit is "10 mg/L", and in Europe it is "50 mg/L". Is America five times stricter?
 
-$$ 10\ \mathrm{mg\ N/L} \times \frac{62.0}{14.0} = 44\ \mathrm{mg\ NO_3^-/L}. $$ {#eq:tap-nitrogen}
+$$ 10\ \mathrm{mg\ N/L} \times \frac{\qty{62.0}{}}{\qty{14.0}{}} = 44\ \mathrm{mg\ NO_3^-/L}. $$ {#eq:tap-nitrogen}
 
 No. One side weighs only the nitrogen, and the other one weighs the whole ion. The two limits are nearly the same. A number without the words "as N" or "as nitrate" is only half a number.
 

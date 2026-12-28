@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t3-10-error-measured-with-a-meter from figs/T3/t3-10-error-measured-with-a-meter.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-error-measured-with-a-meter", "source": "figs/T3/t3-10-error-measured-with-a-meter.py", "function": "fig", "labels": [], "sha256": "bd22f93dac2c819ed9bc1723aa05dd4b53fa9d610ec0db599da9d81fe14a5832", "kind": "drawing", "alt": "Two dials from 0 to 8 kilograms. The left one has one hand at 4.26. The right one has five hands: 3.35 to the shop, 3.6 with a line for drying, 4.26, 5.5 from another study, 6.70 on another grid."}</metadata>
+<!-- figure t3-10-error-measured-with-a-meter from figs/T3/t3-10-error-measured-with-a-meter.py, function fig; fig:lca-wrong-meter -->
+<metadata id="m3-figure">{"name": "t3-10-error-measured-with-a-meter", "source": "figs/T3/t3-10-error-measured-with-a-meter.py", "function": "fig", "labels": ["fig:lca-wrong-meter"], "sha256": "bd22f93dac2c819ed9bc1723aa05dd4b53fa9d610ec0db599da9d81fe14a5832", "kind": "drawing", "alt": "Two dials from 0 to 8 kilograms. The left one has one hand at 4.26. The right one has five hands: 3.35 to the shop, 3.6 with a line for drying, 4.26, 5.5 from another study, 6.70 on another grid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

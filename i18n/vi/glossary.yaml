@@ -1053,6 +1053,11 @@ entries:
     home: F2
     source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
     note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project. H272 and H304 are fuller than in the circular, and the notes of F2 Chapter 2 say why"
+  - en: abdominal thrust
+    vi: ép bụng
+    home: S2
+    source: Sức khoẻ và Đời sống, the newspaper of the Ministry of Health of Vietnam
+    note: "first aid for choking, from the age of one year on. The blows between the shoulder blades are vỗ lưng, with the heel of the hand, gót bàn tay. The name thủ thuật Heimlich can stand beside it"
   - en: precautionary statement
     vi: câu phòng ngừa
     home: F2
@@ -7886,6 +7891,16 @@ entries:
     home: F6
     source: choice of this project
     note: testing a shape by the number of isomers that it allows. No school or university textbook was opened for this term yet
+  - en: research laboratory
+    vi: phòng thí nghiệm nghiên cứu
+    home: F6
+    source: choice of this project
+    note: a room and its people paid by a firm to look for new substances, a word of history here. No school or university textbook was opened for this term yet
+  - en: X-ray line
+    vi: vạch tia X
+    home: F6
+    source: choice of this project
+    note: the sharp line of one element in the X-rays that it sends out, a word of history here. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -9035,6 +9050,11 @@ entries:
     home: T2
     source: choice of this project
     note: "salt that gathers before a membrane. No textbook was opened for this term yet"
+  - en: Péclet number
+    vi: số Péclet
+    home: T2
+    source: choice of this project
+    note: "how the flow and diffusion compare over one length. No textbook was opened for this term yet"
   - en: breakthrough curve
     vi: đường cong thoát
     home: T2
@@ -10360,5 +10380,310 @@ entries:
   - en: thixotropy
     vi: tính xúc biến
     home: P8
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: level of theory
+    vi: mức lí thuyết
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cost scaling
+    vi: độ tăng chi phí tính
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: density functional
+    vi: phiếm hàm mật độ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semiempirical method
+    vi: phương pháp bán thực nghiệm
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polarization function
+    vi: hàm phân cực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diffuse function
+    vi: hàm khuếch tán
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set limit
+    vi: giới hạn bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set superposition error
+    vi: sai số chồng chập bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: geometry optimization
+    vi: tối ưu hoá cấu trúc
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hessian
+    vi: ma trận Hesse
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi-Newton method
+    vi: phương pháp tựa Newton
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: convergence criterion
+    vi: tiêu chuẩn hội tụ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: saddle point
+    vi: điểm yên ngựa
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: imaginary frequency
+    vi: tần số ảo
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intrinsic reaction coordinate
+    vi: toạ độ phản ứng nội tại
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi harmonic correction
+    vi: hiệu chỉnh giả điều hoà
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformer search
+    vi: tìm kiếm cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformational entropy
+    vi: entropy cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: continuum solvation
+    vi: mô hình dung môi liên tục
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: explicit solvent
+    vi: dung môi tường minh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: force field
+    vi: trường lực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molecular dynamics
+    vi: động lực học phân tử
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: time step
+    vi: bước thời gian
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: periodic boundary condition
+    vi: điều kiện biên tuần hoàn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: scale factor
+    vi: hệ số hiệu chỉnh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemical shielding
+    vi: độ chắn từ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: atomic charge
+    vi: điện tích nguyên tử riêng phần
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrostatic potential
+    vi: thế tĩnh điện
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: benchmark set
+    vi: bộ dữ liệu chuẩn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error cancellation
+    vi: sự triệt tiêu sai số
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isodesmic reaction
+    vi: phản ứng isodesmic
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: batch reactor
+    vi: thiết bị phản ứng gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stirred tank reactor
+    vi: thiết bị phản ứng khuấy trộn liên tục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: plug flow reactor
+    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: space time
+    vi: thời gian thể tích
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Damköhler number
+    vi: số Damköhler
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: differential reactor
+    vi: thiết bị phản ứng vi phân
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tanks in series
+    vi: dãy bình khuấy nối tiếp
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semi-batch operation
+    vi: vận hành bán gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: adiabatic line
+    vi: đường đoạn nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steady-state multiplicity
+    vi: đa trạng thái dừng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ignition and extinction
+    vi: bắt cháy và tắt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal runaway
+    vi: mất kiểm soát nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Semenov number
+    vi: số Semenov
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: residence time distribution
+    vi: phân bố thời gian lưu
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tracer experiment
+    vi: thí nghiệm chất chỉ thị dòng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dead zone
+    vi: vùng chết
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: axial dispersion
+    vi: phân tán dọc trục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: segregated flow
+    vi: dòng phân tách
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effective diffusivity
+    vi: hệ số khuếch tán hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Thiele modulus
+    vi: môđun Thiele
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effectiveness factor
+    vi: hệ số hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transport limitation
+    vi: giới hạn do truyền khối
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hot spot
+    vi: điểm nóng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: trickle bed
+    vi: tầng chảy nhỏ giọt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hatta number
+    vi: số Hatta
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enhancement factor
+    vi: hệ số tăng cường
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst deactivation
+    vi: sự mất hoạt tính xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst poison
+    vi: chất đầu độc xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemostat
+    vi: bình nuôi cấy ổn định
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: washout
+    vi: hiện tượng rửa trôi
+    home: T6
     source: choice of this project
     note: "no textbook was opened for this term yet"

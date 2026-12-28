@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-04-one-tonne-of-ammonia from figs/T4/t4-04-one-tonne-of-ammonia.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-one-tonne-of-ammonia", "source": "figs/T4/t4-04-one-tonne-of-ammonia.py", "function": "way", "labels": [], "sha256": "9c78032923703d3335f3bcae78782ac19649901a03693d47c984bbe70c299270", "kind": "drawing", "alt": "The box of one tonne of ammonia, computed from the equation. In: methane 0.41 tonnes with 20.6 gigajoules, water 0.66 tonnes, nitrogen of the air 0.82 tonnes, oxygen of the air 0.23 tonnes. Out: carbon dioxide 1.13 tonnes. Heat of the synthesis: 2.7 gigajoules."}</metadata>
+<!-- figure t4-04-one-tonne-of-ammonia from figs/T4/t4-04-one-tonne-of-ammonia.py, function way; fig:hab-one-tonne -->
+<metadata id="m3-figure">{"name": "t4-04-one-tonne-of-ammonia", "source": "figs/T4/t4-04-one-tonne-of-ammonia.py", "function": "way", "labels": ["fig:hab-one-tonne"], "sha256": "7b81234f30441829461b731af661e190c8b9a4564dca724f4e586ad5a8f1e528", "kind": "drawing", "alt": "The box of one tonne of ammonia, computed from the equation. In: methane 0.41 tonnes with 20.6 gigajoules, water 0.66 tonnes, nitrogen of the air 0.82 tonnes, oxygen of the air 0.23 tonnes. Out: carbon dioxide 1.13 tonnes. Heat of the synthesis: 2.7 gigajoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
