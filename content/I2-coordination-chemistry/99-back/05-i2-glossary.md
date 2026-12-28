@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. An AI agent chose these words, and nobody who teaches in Vietnamese has checked them. A line without a Vietnamese word waits for the translation of its chapter. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or I1.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. An AI agent chose these words, and nobody who teaches in Vietnamese has checked them. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or I1.
 
 ## The metal and its neighbours {#sec:i2-words-neighbours}
 
@@ -55,7 +55,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | spin crossover | the same solid is low spin in the cold and high spin when it is warm | @sec:spn-white-and-purple | sự chuyển spin |
 | crystal field stabilization energy | what the electrons win when they sit on the shelves and not at the mean | @sec:hmp-count | năng lượng bền hoá bởi trường tinh thể |
 | spinel | an oxide with metals in two kinds of holes | @sec:hmp-holes | spinel |
-| theorem of Jahn and Teller | a shape does not stay regular when an electron can choose between two equal places | @sec:hmp-ninth | |
+| theorem of Jahn and Teller | a shape does not stay regular when an electron can choose between two equal places | @sec:hmp-ninth | định lí Jahn-Teller |
 
 ## Strength {#sec:i2-words-strength}
 
@@ -65,7 +65,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | stability constant | how far the balance lies on the side of the complex | @sec:stb-six-steps | hằng số bền |
 | stepwise constant, $K_n$ | the constant for one more ligand | @sec:stb-six-steps | hằng số bền từng nấc |
 | overall constant, $\beta_n$ | the constant for all the ligands together | @sec:stb-all-steps | hằng số bền tổng cộng |
-| ionic strength | how full of charges a solution is | @sec:stb-small-print | |
+| ionic strength | how full of charges a solution is | @sec:stb-small-print | lực ion |
 | mean ligand number, $\bar{n}$ | how many ligands a metal has on average | @sec:stb-mean | số phối tử trung bình |
 | Irving-Williams series | from manganese to copper complexes get stronger, and zinc falls back | @sec:stb-six-metals | dãy Irving-Williams |
 | chelate effect | one ligand with two hands holds better than two with one | @sec:che-one-from-two | hiệu ứng chelate |
@@ -77,7 +77,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | ligand exchange | a ligand goes, and another one of the same kind comes | @sec:exg-waited | sự trao đổi phối tử |
-| aquation | water comes into the bracket, and another ligand goes out | @sec:exg-in-the-glass | |
+| aquation | water comes into the bracket, and another ligand goes out | @sec:exg-in-the-glass | sự aqua hoá |
 | labile complex | its ligands change within the time in which you mix two glasses | @sec:exg-two-words | phức linh động |
 | inert complex | its ligands stay for minutes, days or years | @sec:exg-two-words | phức trơ |
-| extractant | a molecule that takes a metal from water into oil | @sec:wrk-two-layers | |
+| extractant | a molecule that takes a metal from water into oil | @sec:wrk-two-layers | chất chiết |
