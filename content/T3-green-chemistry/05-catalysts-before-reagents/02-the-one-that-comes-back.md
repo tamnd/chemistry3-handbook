@@ -35,18 +35,18 @@ Now we can turn the count into something that one can put on a balance.
 
 ::: theorem thm:cbr-metal-per-kilogram (Metal for one kilogram) {lean="none: two lines of counting with moles, and the text proves it"}
 Let each atom of a metal make $\mathrm{TON}$ molecules of the product, and let all of them reach the bottle. Then one kilogram of product takes this mass of metal:
-$$ m_\mathrm{metal} = 1\ \mathrm{kg} \times \frac{M_\mathrm{metal}}{M_\mathrm{product} \cdot \mathrm{TON}}. $$ {#eq:cbr-metal}
+$$ m_\text{metal} = 1\ \mathrm{kg} \times \frac{M_\text{metal}}{M_\text{product} \cdot \mathrm{TON}}. $$ {#eq:cbr-metal}
 :::
 
 ::: proof
-One kilogram of product is $1\ \mathrm{kg}/M_\mathrm{product}$ moles. By @eq:cbr-ton the catalyst needs $\mathrm{TON}$ times fewer moles, which is $1\ \mathrm{kg}/(M_\mathrm{product} \cdot \mathrm{TON})$. Each mole of the metal weighs $M_\mathrm{metal}$. The product of the two is the formula. If some product is lost on the way to the bottle, one needs more metal, and @exr:cbr-derive-with-return puts this in.
+One kilogram of product is $1\ \mathrm{kg}/M_\text{product}$ moles. By @eq:cbr-ton the catalyst needs $\mathrm{TON}$ times fewer moles, which is $1\ \mathrm{kg}/(M_\text{product} \cdot \mathrm{TON})$. Each mole of the metal weighs $M_\text{metal}$. The product of the two is the formula. If some product is lost on the way to the bottle, one needs more metal, and @exr:cbr-derive-with-return puts this in.
 :::
 
 ::: example ex:cbr-turns-to-grams (From turns to grams)
 The metal is palladium, 106.42 g for a mole, and the product has 150 g for a mole. How much metal goes in for one kilogram?
 
 At 100 turns:
-$$ m = 1000\ \mathrm{g} \times \frac{106.42}{150 \times 100} = 7.1\ \mathrm{g}. $$
+$$ m = 1000\ \mathrm{g} \times \frac{\qty{106.42}{}}{150 \times 100} = \qty{7.1}{}\ \mathrm{g}. $$
 This is the answer to the question at the beginning: about as much as a coin of one euro. The rest follows by itself, because the turns stand below the line. Ten times the turns, a tenth of the metal:
 
 | Turns | Palladium for 1 kg of product |
