@@ -20,13 +20,13 @@ You need about an hour. A plastic bowl of 2 L, a spoon and a clock come from the
 
 - **Before you begin:** write here the emergency number and the number of the poison centre of your country: ______
 - **Who is there:** an adult draws the warm water from the tap and reads the thermometer *before* the water is used. It has at most 45 °C. If it is hotter, cold water is added first. Nothing is heated.
-- **The bowl:** no child under six years is near. Nobody leaves the bowl while it has water in it, and it is emptied at the end, because a small child can drown in a little water.
+- **The bowl:** no child under six years and no animal is near. Nobody leaves the bowl while it has water in it, and it is emptied at the end, because a small child can drown in a little water.
 - **Do not drink:** nobody drinks the water of the lab.
 - **The place:** the bowl stands on a cloth on a firm table, away from every device with a cable.
 - **The battery:** the thermometer can have a button battery, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **The floor:** wipe up each spill at once.
 - **Eyes:** you work with tap water only, so safety glasses are not needed. If water gets into an eye, rinse with clean running water.
-- **The end:** all water goes down the sink. The cup does not go back to the food.
+- **The end:** all water goes down the sink. The spoon is washed with soap before it goes back to the kitchen. The cup does not go back to the food.
 
 :::
 

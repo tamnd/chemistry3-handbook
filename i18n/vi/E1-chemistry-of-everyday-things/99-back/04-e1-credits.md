@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh, dữ liệu và từ đây đi tiếp
 source: content/E1-chemistry-of-everyday-things/99-back/04-e1-credits.md
-source_hash: 409964f1
+source_hash: 99b82467
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,6 +9,8 @@ reviewed_by: ""
 ## Các hình vẽ và các chương trình
 
 Mọi đồ thị và mọi hình vẽ do các chương trình của cuốn sách vẽ ra, và mỗi chương trình nằm trong thư mục `figs/E1` của kho mã nguồn. Các chương trình có giấy phép MIT, và bạn được sửa chúng. Phần chữ của sách có giấy phép CC BY-NC-SA 4.0: bạn được chia sẻ và sửa đổi, với điều kiện ghi rõ nguồn, không bán, và khi đưa cho người khác thì giữ nguyên các điều kiện này. Các gói hàng, nhãn hiệu và giá tiền trong hình vẽ là do chúng tôi tự nghĩ ra.
+
+Vị trí các nguyên tử của apatite ở Chương 3 theo điều kiện của bản ghi gốc, không theo giấy phép của cuốn sách này. Đó là các bản ghi 9001232 và 9001233 của Crystallography Open Database, lấy từ bài báo của J. M. Hughes, M. Cameron và K. D. Crowley, *American Mineralogist* 74, 1989, 870. Cả hai tệp ghi rằng những người đóng góp đã đưa dữ liệu vào phạm vi công cộng.
 
 ## Các bức ảnh
 

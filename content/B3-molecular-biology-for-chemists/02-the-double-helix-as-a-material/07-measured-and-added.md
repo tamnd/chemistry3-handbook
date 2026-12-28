@@ -36,7 +36,7 @@ These eight short helices come from a table in an open article [@yushin2023]. On
 ## Compare {#sec:dhm-added-compare}
 
 ::: figure fig:dhm-data {fig=b3-02-data-measured-and-added width=1}
-Fifteen helices of the table, all those with two different strands. Left the measured values against the number of hydrogen bonds, with the best line through zero. Right the measured values against the sum over the steps, with the line where both are equal. Data: Yushin and others 2023, CC BY 4.0; changed to kJ/mol, and the sums added.
+Fifteen helices of the table, all those with two different strands. Left the measured values against the number of hydrogen bonds, with the best line through zero. Right the measured values against the sum over the steps, with the line where both are equal. The minus signs are left out. Data: Yushin and others 2023, CC BY 4.0; changed to kJ/mol, and the sums added.
 :::
 
 *Step 1.* AATTGGAC has five pairs of A with T and three of G with C: $5 \times 2 + 3 \times 3 = 19$.

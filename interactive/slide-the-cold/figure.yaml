@@ -1,0 +1,44 @@
+# E3, chapter 2, section 4. A model of this book for the order that comes back in the starch of bread, not a fit. Between the glass transition (-5 degrees Celsius) and the
+# melting point (60) of a starch gel (alpers2021 after Slade and Levine) a seed forms more easily in the cold and a chain moves more easily in the warmth.
+# seed = exp(-193 (1/(60 - T) - 1/65)), walk = exp(-5/(T + 5)), rate = seed * walk / 0.35603, 1 at its top at 4 degrees.
+# The numbers 193 and 5 are chosen so that the top lies at 4 degrees. The still picture is figs/E3/e3-02-plots.py (e3-02-seed-and-walk).
+inputs:
+  - key: temp
+    label: {en: "Temperature of the bread, °C", vi: "Nhiệt độ của bánh mì, °C"}
+    min: -20
+    max: 65
+    step: 1
+    start: 4
+readout:
+  - key: seed
+    label: {en: "How easily a seed forms", vi: "Mầm hình thành dễ đến mức nào"}
+    digits: 2
+  - key: walk
+    label: {en: "How easily the chains move", vi: "Các mạch chuyển động dễ đến mức nào"}
+    digits: 2
+  - key: rate
+    label: {en: "Both together, top = 1", vi: "Cả hai cùng nhau, đỉnh = 1"}
+    digits: 2
+say:
+  frozen:
+    en: "The chains stand still. A seed alone builds nothing, and the bread stays as it is."
+    vi: "Các mạch đứng yên. Chỉ có mầm thì không xây được gì, và bánh mì giữ nguyên như cũ."
+  worst:
+    en: "Enough seeds and enough movement. Here the order comes back fastest."
+    vi: "Đủ mầm và đủ chuyển động. Ở đây trật tự trở lại nhanh nhất."
+  between:
+    en: "The chains move well, but fewer seeds form. The order comes back more slowly."
+    vi: "Các mạch chuyển động tốt, nhưng ít mầm hình thành hơn. Trật tự trở lại chậm hơn."
+  warm:
+    en: "The chains move freely and no seed lasts. The order does not come back."
+    vi: "Các mạch chuyển động tự do và không mầm nào tồn tại lâu. Trật tự không trở lại."
+# By hand at 4 degrees: seed = exp(-193 (1/56 - 1/65)) = 0.621, walk = exp(-5/9) = 0.574, product 0.356, and that is the top.
+checks:
+  - in: {temp: -18}
+    out: {seed: 1, walk: 0, rate: 0, say: frozen}
+  - in: {temp: 4}
+    out: {seed: 0.6205197769778329, walk: 0.5737534207374327, rate: 0.9999989457959962, say: worst}
+  - in: {temp: 21}
+    out: {seed: 0.13814006020613998, walk: 0.825052966980536, rate: 0.3201253733352345, say: between}
+  - in: {temp: 60}
+    out: {seed: 0, walk: 0.925961078642316, rate: 0, say: warm}

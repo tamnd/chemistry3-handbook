@@ -1,0 +1,13 @@
+temperature_c,quantity,unit,mean,sem
+20,oxygen without ADP,nmol O/(min mg),3.9,0.4
+20,oxygen with ADP,nmol O/(min mg),12.8,1.7
+20,ATP made,nmol ATP/(min mg),13.6,1.9
+20,slope of ATP against oxygen,ATP/O,1.53,0.13
+25,oxygen without ADP,nmol O/(min mg),5.2,0.7
+25,oxygen with ADP,nmol O/(min mg),16.5,2.5
+25,ATP made,nmol ATP/(min mg),16.4,2.3
+25,slope of ATP against oxygen,ATP/O,1.47,0.07
+30,oxygen without ADP,nmol O/(min mg),7.0,1.0
+30,oxygen with ADP,nmol O/(min mg),21.1,2.7
+30,ATP made,nmol ATP/(min mg),20.7,3.3
+30,slope of ATP against oxygen,ATP/O,1.47,0.11

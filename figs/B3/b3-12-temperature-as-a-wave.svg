@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure b3-12-temperature-as-a-wave from figs/B3/b3-12-temperature-as-a-wave.py, function wave; fig:pcr-wave -->
-<metadata id="m3-figure">{"name": "b3-12-temperature-as-a-wave", "source": "figs/B3/b3-12-temperature-as-a-wave.py", "function": "wave", "labels": ["fig:pcr-wave"], "sha256": "4c57b9115a0a9133acfbb3c01f4982411d3481ed93cb6415f41dc22372220863", "kind": "graph", "alt": "A line over three equal cycles. In each one it jumps to a high step, named apart, falls to a low step, named find, and rises to a middle step, named copy. The axis of the temperature has no numbers."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-temperature-as-a-wave", "source": "figs/B3/b3-12-temperature-as-a-wave.py", "function": "wave", "labels": ["fig:pcr-wave"], "sha256": "1884f965ac5eb026fbf0151514bdfbe450508a75924ff61f56f766ef1b306099", "kind": "graph", "alt": "A line over three equal cycles. In each one it jumps to a high step, named apart, falls to a low step, named find, and rises to a middle step, named copy. The axis of the temperature has no numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
