@@ -24,14 +24,14 @@ chbFigure("three-notes-from-one-swing", (function () {
       out += curve(note(0, 1), 158, black, t.f2) + name(158, vi ? "nhịp của đèn" : "beat of lamp", black);
       out += curve(note(-1, p / 2), 214, ink(SHAKE), t.f2) + name(214, vi ? "chậm hơn" : "slower", ink(SHAKE));
       out += curve(note(1, p / 2), 256, ink(SHAKE), t.f2) + name(256, vi ? "nhanh hơn" : "faster", ink(SHAKE));
-      out += text("num", 450, 286, vi ? "thời gian: hai điệu múa" : "time: two dances", "end");
+      out += text("num", 450, 286, vi ? "thời gian: hai lượt múa" : "time: two dances", "end");
       function B(f) { return 110 + 340 * (13.5 - f) / 11; }
       out += '<path class="axis" d="M110 360H450" style="fill:none"/>';
       [4, 6, 8, 10, 12].forEach(function (f) { out += '<path class="axis" d="M' + t.f2(B(f)) + ' 360v4"/>' + text("num", B(f), 376, f); });
       out += '<path d="M' + t.f2(B(v.fast)) + ' 360V306" style="stroke:' + black + ';stroke-width:3.4"/>';
       if (v.part > 0) [-1, 1].forEach(function (k) { out += '<path d="M' + t.f2(B(v.fast + k)) + " 360V" + t.f2(360 - 0.54 * m.side) + '" style="stroke:' + ink(SHAKE) + ';stroke-width:2.6"/>'; });
       out += name(340, vi ? "các nốt" : "the notes", black);
-      return out + text("num", 280, 393, vi ? "số dao động trong một điệu múa, nhiều năng lượng ở bên trái" : "swings in one dance, more energy on the left");
+      return out + text("num", 280, 393, vi ? "số lượt đung đưa trong một điệu múa, nhiều năng lượng ở bên trái" : "swings in one dance, more energy on the left");
     }
   };
 })());
