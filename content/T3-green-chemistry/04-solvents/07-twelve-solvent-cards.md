@@ -49,7 +49,7 @@ For P two liquids lie within 5 of the resin, 1-butanol (4.4) and 2-propanol (4.8
 
 Q needs no distance at all. It needs a liquid that carries heat and does not boil at 90 °C. Water does it, and nobody has to fear a leak. Here its large heat of boiling hurts nobody, because nothing is dried.
 
-For R the nearest are butyl acetate (2.4), limonene (2.7) and ethyl acetate (4.0). Limonene comes from the peel of oranges, but it can give an allergy of the skin, and it is toxic to life in water. We took butyl acetate. It burns, but not as easily as the most, and it has the best marks of the three. Then one of us sat down on the seat of the person beside the machine and asked for warm water with soap. That is a good question, and no map answers it.
+For R the nearest are butyl acetate (2.4), limonene (2.7) and ethyl acetate (4.0). Limonene comes from the peel of oranges, but it can give an allergy of the skin, and it is toxic to life in water. We took butyl acetate. It burns, but less easily than most of the twelve, and it has the best marks of the three. Then one of us sat down on the seat of the person beside the machine and asked for warm water with soap. That is a good question, and no map answers it.
 
 For S the liquid must not mix with water in any ratio, so 2, 3 and 5 fall out. Ethyl acetate is nearest (1.9) and boils low. Butyl acetate (3.0) loses less into the water, but it needs more warmth to leave. Dichloromethane (3.6) would leave most easily of all. We turned its card over because of its hazard.
 
