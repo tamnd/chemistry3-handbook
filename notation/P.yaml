@@ -2146,7 +2146,7 @@ symbols:
     local: true
   - latex: R_1
     macro: ""
-    meaning: radius of a flat disc above which it closes without a hill
+    meaning: radius of a flat disc above which the closed bag has less energy
     concept: bending-energy
     volume: P8/09-shape-from-packing
     local: true

@@ -200,7 +200,7 @@ For @exr:pck-time-to-forget. The points, with equal steps upwards for equal fact
 Three maps have lost their names (@fig:pck-problem-whose-map). They belong to the three soaps of the table in @sec:pck-two-tails-map: one tail with 12 carbons, one with 16, and two tails with 12.
 
 ::: figure fig:pck-problem-whose-map {fig=p8-09-problem-whose-map width=1}
-For @exr:pck-whose-map. Redrawn from the open file of @phdat2025. Only four kinds of land are marked.
+For @exr:pck-whose-map. Redrawn from an open file [@phdat2025]. Only four kinds of land are marked.
 :::
 
 - *(a)* Which map belongs to which soap? Give two reasons for each.

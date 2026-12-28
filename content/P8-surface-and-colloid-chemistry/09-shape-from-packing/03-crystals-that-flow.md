@@ -37,7 +37,7 @@ Water between the films changes nothing, for it is the same in all directions. A
 For each share of soap and for each temperature somebody has to ask: which state is it? The answers make a map. The one in @fig:pck-map is for our guide. It was read from a printed diagram by a program and put into an open file [@phdat2025], so a border may be wrong by one percent or one degree. The names of the states follow the paper to that file [@rummel2025].
 
 ::: figure fig:pck-map {fig=p8-09-map-of-soap-and-water interactive=pck-map-of-soap-and-water width=1}
-The map of sodium dodecyl sulfate and water, from the file of @phdat2025. To the right goes the share of soap by mass, upwards the temperature. The dashed line is our walk at 70 °C. On the website you move the point, and a drawing shows the state there.
+The map of sodium dodecyl sulfate and water, from an open file [@phdat2025]. To the right goes the share of soap by mass, upwards the temperature. The dashed line is our walk at 70 °C. On the website you move the point, and a drawing shows the state there.
 :::
 
 **A walk at 70 °C.** Start at the left with clean water and go to the right.
