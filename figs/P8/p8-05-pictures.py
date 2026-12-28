@@ -378,7 +378,7 @@ def table(c):
     page(c, FULL, 2.9)
     words(c, 6.0, 6.95, "\\textbf{weak hold} (physisorption)", color=PULL)
     words(c, 10.7, 6.95, "\\textbf{real bond} (chemisorption)", color=PRICE)
-    rows = (("What holds?", "forces between molecules", "shared electrons"), ("How much heat?", "some tens of kJ/mol", "often above 80 kJ/mol"), ("How many layers?", "more can follow", "one"),
+    rows = (("What holds?", "forces between molecules", "shared electrons"), ("How much heat?", "butane on carbon: 31 kJ/mol", "the size of a bond energy"), ("How many layers?", "more can follow", "one"),
             ("Does it leave?", "when the pressure falls", "only when it is hot, or never"), ("With whom?", "every gas, when it is cold", "only with fitting partners"))
     for k, row in enumerate(rows):
         y = 5.95 - 1.2 * k

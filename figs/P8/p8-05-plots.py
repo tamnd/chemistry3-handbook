@@ -23,8 +23,8 @@ def well(c):
     f.points(r[k], bond[k], color=PRICE, width=1.8, dash="dashed")
     f.text(4.25, -34, "weak hold", color=PULL)
     f.text(2.05, -84, "real bond", color=PRICE, pos="right")
-    lines(c, 9.5, 6.0, ["\\textbf{Weak hold}", "the molecule stays whole", "10 to 40 kJ/mol"], color=INK)
-    lines(c, 9.5, 4.0, ["\\textbf{Real bond}", "electrons are shared,", "often a molecule breaks", "often more than 80 kJ/mol"], color=INK)
+    lines(c, 9.5, 6.0, ["\\textbf{Weak hold}", "the molecule stays whole,", "a shallow well, far out"], color=INK)
+    lines(c, 9.5, 4.0, ["\\textbf{Real bond}", "electrons are shared,", "often a molecule breaks,", "a deep well, near"], color=INK)
     lines(c, 9.5, 1.35, ["drawn as an idea,", "not from data"], color=GREY)
 
 

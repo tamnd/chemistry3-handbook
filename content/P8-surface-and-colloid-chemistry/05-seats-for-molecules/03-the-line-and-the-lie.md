@@ -78,6 +78,8 @@ $R^2$ asks one question only: how much of the up and down of the points does the
 
 The law was no waste of time. It told us what to expect from a solid with equal seats. The carbon is different from this in a definite way: too much at low pressure, and no end at high pressure. That is the mark of the second assumption. *These seats are not alike.* We follow this trace in @sec:sts-strong-first.
 
+At 298 K there is a second suspect for the end of the curve. From the boiling point and the heat of vaporization of butane (@sec:sts-same-amount) we compute a vapour pressure of about 2.4 bar at this temperature. So the last points lie just below the pressure at which butane becomes a liquid, and molecules may begin to sit on molecules. At 348 K the vapour pressure is more than 8 bar, far away from the points. Yet the rest smiles there too. So the first suspect stays, and at 298 K the second one may help him.
+
 ## Where the line does work {#sec:sts-methane}
 
 Take another solid and another gas. MOF-5 is a crystal of metal oxide corners and organic rods, with wide holes. The same program has data for methane on it at about room temperature, up to 150 bar [@pygaps2026].
