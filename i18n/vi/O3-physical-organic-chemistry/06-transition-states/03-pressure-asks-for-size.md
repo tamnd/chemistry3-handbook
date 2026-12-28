@@ -1,7 +1,7 @@
 ---
 title: Áp suất hỏi về kích thước
 source: content/O3-physical-organic-chemistry/06-transition-states/03-pressure-asks-for-size.md
-source_hash: 1fac8327
+source_hash: 6e98edef
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
