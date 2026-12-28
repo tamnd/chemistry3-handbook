@@ -1,7 +1,7 @@
 ---
 title: Đáp án và lời giải
 source: content/I2-coordination-chemistry/07-the-energy-colour-leaves/solutions.md
-source_hash: ebfd79da
+source_hash: 26c0cb03
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -231,7 +231,7 @@ Các bướu là 131, 153, 104, 54, 75, 117 và 116 kJ/mol. Khe của nickel ra 
 
 Nếu bạn đọc các điểm từ hình thì lệch 5 kJ/mol là chuyện thường.
 
-3. $126{,}2/11{,}96 \times 1000/1{,}2 = \qty{8800}{cm^-1}$ với nước, và 8100 với chloride. Chloride tạo khe hẹp hơn, đúng như trong dãy ở Chương 5. Nhưng hai bướu chỉ chênh nhau 9 kJ/mol, không lớn hơn mấy so với chỗ sai có thể có của đường bút chì và của những con số cũ. Với vanadium, khe khi có nước là 12 600, còn ở đây ta tìm được 10 700, cũng hẹp hơn. Với titanium thì chúng ta không có gì để so.
+3. $126{,}2/11{,}96 \times 1000/1{,}2 = \qty{8800}{cm^-1}$ với nước, và 8100 với chloride. Chloride tạo khe hẹp hơn, đúng như trong dãy ở Chương 5. Nhưng hai bướu chỉ chênh nhau khoảng 10 kJ/mol, không lớn hơn mấy so với chỗ sai có thể có của đường bút chì và của những con số cũ. Với vanadium, khe khi có nước là 12 600, còn ở đây ta tìm được 10 700, cũng hẹp hơn. Với titanium thì chúng ta không có gì để so.
 4. @sec:hmp-ninth. Chromium(II) có một electron ở kệ trên, đồng(II) có ba. Khi bát diện giãn ra, chúng được lợi thêm một phần nữa, mà phép đếm với một khe thì bỏ sót phần ấy. Thế là cả cái bướu bị tính hết cho khe, và khe ra quá lớn.
 5. Nó động đến nửa bên phải, vì đường từ manganese đến kẽm kết thúc ở một điểm thuộc về một hình dạng khác. Kẽm chloride được tìm thấy với bốn láng giềng, vậy dạng này là dạng toả ra nhiều nhiệt hơn. Với sáu láng giềng, điểm của kẽm sẽ nằm thấp hơn. Khi đó đường kẻ cũng thấp hơn, và mọi bướu từ sắt đến đồng sẽ *lớn hơn*, bướu của đồng lớn thêm nhiều nhất, vì nó đứng gần kẽm nhất. Lớn thêm bao nhiêu thì bảng không nói được.
 :::
