@@ -2,7 +2,7 @@
 title: How a Chain Ends
 ---
 
-A chain on a radical ends when two radicals meet, and then both are dead. Here nothing dies. The chain falls off, and the metal takes the next one. Natta said in Stockholm that his chains have no end of their own in the rate law: the length comes from a hand-over, and the same place begins another giant molecule [@nattalecture1963].
+A chain on a radical ends when two radicals meet, and then both are dead. Here nothing dies. The chain falls off, and the metal takes the next one. Natta said in Stockholm that a hand-over sets the length of his chains, and that the same place then begins another giant molecule [@nattalecture1963].
 
 So a chain has an end and the catalyst has none. How does the metal let go?
 
@@ -58,7 +58,7 @@ It is the same thought as with radicals, where the length is a ratio too (@sec:c
 *Take care.* The review does not say that the two numbers belong to the same experiment. So this is an estimate of the size and not a measured length. But it shows that a metal can be very fast and make chains of a normal length, because it also lets go four times in each second.
 :::
 
-*And in the warm?* Growing and leaving both become faster. When the pass for leaving is the higher one, leaving gains more, and the chains get shorter. In the paper of 2017 the chains of one catalyst had 2540 units in the mean at 30 °C and 1310 at 70 °C, computed from the measured masses [@boggioni2017]. The pressure was not the same in all runs, so the warmth is perhaps not the only cause.
+*And in the warm?* Growing and leaving both become faster. When the pass for leaving is the higher one, leaving gains more, and the chains get shorter. In the paper of 2017 the chains of one catalyst had 2530 units in the mean at 30 °C and 1310 at 70 °C, computed from the measured masses [@boggioni2017]. The pressure was not the same in all runs, so the warmth is perhaps not the only cause.
 
 In a plant one wants to choose the length, and hydrogen is the knob. It is fed together with the propene to control the mass of the molecules [@bergstra2022]. More hydrogen, more ends, shorter chains.
 
