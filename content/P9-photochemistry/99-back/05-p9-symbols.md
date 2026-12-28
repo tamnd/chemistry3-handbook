@@ -10,7 +10,7 @@ The quantities of this volume, with their SI units and the chapter where they co
 | :------------------------ | :---------------------------------------- | :--------------- | --------: |
 | $\lambda$, $\tilde\nu$, $\nu$ | wavelength, wavenumber, frequency | m, 1/m, 1/s | 1 |
 | $E_\mathrm{ph}$ | energy of a photon, or of a mole of them | J, J/mol | 1 |
-| $I_0$, $I_\mathrm{a}$ | light that falls in, light that is taken | mol/s | 1 |
+| $I_0$, $I_\mathrm{a}$ | light that falls in, light that is taken, for each litre | mol/(m³ s) | 1 |
 | $A$ | absorbance | none | 1 |
 | $P$ | power of a lamp | W | 1 |
 | $\Phi$ | quantum yield; the index names the event | none | 1 |

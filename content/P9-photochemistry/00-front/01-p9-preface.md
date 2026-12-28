@@ -29,7 +29,7 @@ You may have learned that light is a kind of heat, or that a strong enough photo
 
 ## The milestone
 
-In the last chapter you get thirteen measured points, a red pen and an old reference (@lab:gma-a-line-a-rate-and-a-yield). You draw a line, find a rate, and give one yield on three scales. Then you write four sentences for somebody who must use your number. It takes paper, a ruler, a calculator and, we guess, two hours. If your letter says what the number is a share of, at which wavelength and against which reference, you have read the book well.
+In the last chapter you get thirteen measured points and an old reference (@lab:gma-a-line-a-rate-and-a-yield). You draw a line, find a rate, and give one yield on three scales. Then you write five sentences to a friend who has read a wrong number. It takes paper, a ruler, a pencil, a calculator and, we guess, two hours. If you can say what your yield is a share of, at which wavelength and against which reference, you have read the book well.
 
 ## What you need
 

@@ -14,7 +14,7 @@ title: The kit and the rules
 What the seven home labs need. A dot says that the lab of this chapter uses the thing.
 :::
 
-Most dots in @fig:p9-kit-matrix stand in the rows for paper and scissors. Four of the seven labs need no more than that and one ordinary die. For the other three you go to a food shop once, for a red cabbage and a packet of cress seeds. A ruler, a pencil, a cloth, an old newspaper, a bowl, a spoon and a clean empty cardboard box are not in the drawing. We guess that all you have to buy costs less than 10 US dollars. Nobody has checked this in a shop. The safety glasses are for the lab of Chapter 13, one pair for each person at the table. You may borrow them.
+Most dots in @fig:p9-kit-matrix stand in the rows for paper and scissors. Four of the seven labs need no more than that and one ordinary die. The lab of Chapter 10 needs a page of a new newspaper. For the labs of Chapters 13 and 14 you go to a food shop once, for a red cabbage and a packet of cress seeds. A ruler, a pencil, a cloth, an old newspaper for the table, a bowl, a spoon and a clean empty cardboard box are not in the drawing. We guess that all you have to buy costs less than 10 US dollars. Nobody has checked this in a shop. The safety glasses are for the lab of Chapter 13, one pair for each person at the table. You may borrow them.
 
 You can learn the whole book without any of it. The labs of Chapters 10, 13 and 14 have a form on paper, with numbers or a drawing in place of the thing. The data labs and the paper games need a pencil, paper, sometimes scissors, and a calculator.
 

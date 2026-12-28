@@ -33,7 +33,7 @@ Read the third column again. It runs from 40 fs to a second, and this is a facto
 
 *One clock for all.* Every way out ends the same star. Watch the glow, the late light or the loss of the partner: the time constant is that of the sum (@sec:jab-one-clock).
 
-*A new way needs time.* A partner in water needs nanoseconds to arrive. A star that lives for 200 fs never meets one. A star that lives for microseconds meets thousands (@sec:qch-the-walk).
+*A new way needs time.* A partner in water needs nanoseconds to arrive. A star that lives for 200 fs never meets one. A star that lives for microseconds can meet hundreds (@sec:qch-the-walk).
 
 *The energy is counted once.* What goes out as light, as heat and into bonds adds up to the photon that came in. If your sum gives more, you have counted something twice. If it gives less, one of the ways is missing.
 
