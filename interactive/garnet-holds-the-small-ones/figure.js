@@ -33,7 +33,7 @@ chbFigure("garnet-holds-the-small-ones", (function () {
       out.push('<line x1="' + LEFT + '" y1="' + t.f2(Y(START)) + '" x2="' + RIGHT + '" y2="' + t.f2(Y(START)) + '" stroke="#5B8C2A" stroke-width="1.4" stroke-dasharray="2 3"/>');
       out.push(trail(0, "#9CA3AF", 1.8, "5 4"), trail(v.garnet / 100, "#B3261E", 2.8));
       ROWS.forEach(function (r) { out.push('<rect x="' + t.f2(X(r[1]) - 3.5) + '" y="' + t.f2(Y(melt(r, v.garnet / 100, F)) - 3.5) + '" width="7" height="7" fill="#B3261E"/>'); });
-      out.push(word(LEFT, LOW + 38, vi ? "nét đứt xám: không có granat; chấm xanh: đá lúc đầu" : "grey dashes: no garnet; green dots: the rock before"));
+      out.push(word(LEFT, LOW + 38, vi ? "nét đứt xám: không có garnet; chấm xanh: đá lúc đầu" : "grey dashes: no garnet; green dots: the rock before"));
       return out.join("");
     }
   };

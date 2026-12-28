@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-one-element-one-batch from figs/E4/e4-05-batch.py, function one; fig:ppm-one-element-one-batch -->
-<metadata id="m3-figure">{"name": "e4-05-one-element-one-batch", "source": "figs/E4/e4-05-batch.py", "function": "one", "labels": ["fig:ppm-one-element-one-batch"], "sha256": "48b0a9fec9dad8abd22cd02c4605fdc746f3e3972eb5ad0c7fa6d65720228f4e", "kind": "drawing", "alt": "A square of rock before and after melting. Before, 200 red dots are spread evenly. After, a tenth of the square is melt at the top and holds 105 dots, and the crystals below hold 95. The melt is 5.3 times as rich as the rock."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-one-element-one-batch", "source": "figs/E4/e4-05-batch.py", "function": "one", "labels": ["fig:ppm-one-element-one-batch"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "drawing", "alt": "A square of rock before and after melting. Before, 200 red dots are spread evenly. After, a tenth of the square is melt at the top and holds 105 dots, and the crystals below hold 95. The melt is 5.3 times as rich as the rock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

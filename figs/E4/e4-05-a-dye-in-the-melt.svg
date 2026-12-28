@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-a-dye-in-the-melt from figs/E4/e4-05-guests.py, function dye; fig:ppm-dye -->
-<metadata id="m3-figure">{"name": "e4-05-a-dye-in-the-melt", "source": "figs/E4/e4-05-guests.py", "function": "dye", "labels": ["fig:ppm-dye"], "sha256": "0a9989b673bf055b8ae0c382b63c6b5f1329f263c6d95e81df7b95ef2ec7741b", "kind": "drawing", "alt": "Two rocks with the same fifty red dots. In the left one a tenth of the rock is melt, and the dots are spread in it: 5 ppm. In the right one a hundredth is melt, and the same dots are crowded in it: 50 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-a-dye-in-the-melt", "source": "figs/E4/e4-05-guests.py", "function": "dye", "labels": ["fig:ppm-dye"], "sha256": "058109a27808a25cc8ed722a8b4335af21f03bc7e2f6909d2b6d579e238e114c", "kind": "drawing", "alt": "Two rocks with the same fifty red dots. In the left one a tenth of the rock is melt, and the dots are spread in it: 5 ppm. In the right one a hundredth is melt, and the same dots are crowded in it: 50 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

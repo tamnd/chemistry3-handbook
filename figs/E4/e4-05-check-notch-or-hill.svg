@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e4-05-check-notch-or-hill from figs/E4/e4-05-europium.py, function check; fig:ppm-check-notch-or-hill -->
-<metadata id="m3-figure">{"name": "e4-05-check-notch-or-hill", "source": "figs/E4/e4-05-europium.py", "function": "check", "labels": ["fig:ppm-check-notch-or-hill"], "sha256": "36b5f4b89cebdbf07444fe2c67732fba4aba8ff8f6a8f64a86c15a69e864dc6f", "kind": "graph", "alt": "Three small patterns of samarium and gadolinium with an empty place for europium between them. A: a melt from which plagioclase has left. B: the plagioclase that left. C: a melt from which only olivine has left."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-check-notch-or-hill", "source": "figs/E4/e4-05-europium.py", "function": "check", "labels": ["fig:ppm-check-notch-or-hill"], "sha256": "107f9df1bda374d831363e64dd9ac059f2ffe150e89ff64eb660c5e54edbad6e", "kind": "graph", "alt": "Three small patterns of samarium and gadolinium with an empty place for europium between them. A: a melt from which plagioclase has left. B: the plagioclase that left. C: a melt from which only olivine has left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

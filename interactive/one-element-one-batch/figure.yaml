@@ -2,49 +2,49 @@
 # figs/E4/e4-05-batch.py, one-element-one-batch.
 inputs:
   - key: coefficient
-    label: {en: "Partition coefficient D, crystal over melt", vi: "Hệ số phân bố D, tinh thể trên phần chảy"}
+    label: {en: "Partition coefficient D, crystal over melt", vi: "Hệ số phân bố D, tinh thể trên khối nóng chảy"}
     min: 0
     max: 2
     step: 0.05
     start: 0.1
   - key: share
-    label: {en: "Melted share of the rock, percent", vi: "Phần đá đã nóng chảy, phần trăm"}
+    label: {en: "Melted share of the rock, percent", vi: "Phần nóng chảy của hòn đá, phần trăm"}
     min: 1
     max: 100
     step: 1
     start: 10
 readout:
   - key: atoms
-    label: {en: "Atoms in the melt, of 200", vi: "Số nguyên tử trong phần chảy, trên 200"}
+    label: {en: "Atoms in the melt, of 200", vi: "Số nguyên tử trong khối nóng chảy, trên 200"}
     digits: 0
   - key: crystal
     label: {en: "Atoms in the crystals", vi: "Số nguyên tử trong tinh thể"}
     digits: 0
   - key: rich
-    label: {en: "How many times richer the melt is than the rock", vi: "Phần chảy giàu hơn đá bao nhiêu lần"}
+    label: {en: "How many times richer the melt is than the rock", vi: "Khối nóng chảy giàu gấp mấy lần hòn đá"}
     digits: 1
 say:
   start:
     en: "The state of the text: a tenth is melt and holds 105 atoms. Now melt more. Do the atoms in the melt and its richness go the same way?"
-    vi: "Trạng thái của bài: một phần mười là phần chảy và giữ 105 nguyên tử. Bây giờ hãy cho chảy nhiều hơn. Số nguyên tử trong phần chảy và độ giàu có đổi cùng chiều không?"
+    vi: "Đây là trường hợp trong bài: một phần mười hòn đá đã nóng chảy và giữ 105 nguyên tử. Bây giờ hãy cho đá nóng chảy nhiều hơn. Số nguyên tử trong khối nóng chảy và độ giàu của nó có đổi cùng chiều không?"
   no-seat:
     en: "D = 0: no crystal has a seat, and all 200 atoms are in the melt."
-    vi: "D = 0: không tinh thể nào có chỗ, và cả 200 nguyên tử nằm trong phần chảy."
+    vi: "D = 0: không tinh thể nào có chỗ, và cả 200 nguyên tử nằm trong khối nóng chảy."
   all-melt:
     en: "All is melted. The melt is the rock, with the same content."
-    vi: "Tất cả đã nóng chảy. Phần chảy chính là đá, với cùng hàm lượng."
+    vi: "Tất cả đã nóng chảy. Khối nóng chảy chính là hòn đá, với cùng hàm lượng."
   same:
     en: "D = 1: crystal and melt are equally rich, whatever the share is."
-    vi: "D = 1: tinh thể và phần chảy giàu như nhau, dù phần chảy là bao nhiêu."
+    vi: "D = 1: tinh thể và khối nóng chảy giàu như nhau, dù đá nóng chảy ít hay nhiều."
   stays:
     en: "D is above 1: the atoms like the crystals better, and the melt is poorer than the rock."
-    vi: "D lớn hơn 1: các nguyên tử thích tinh thể hơn, và phần chảy nghèo hơn đá."
+    vi: "D lớn hơn 1: các nguyên tử thích tinh thể hơn, và khối nóng chảy nghèo hơn hòn đá."
   most-in-melt:
     en: "Half of the atoms or more are in the melt."
-    vi: "Một nửa số nguyên tử hoặc nhiều hơn nằm trong phần chảy."
+    vi: "Ít nhất một nửa số nguyên tử nằm trong khối nóng chảy."
   most-in-crystals:
     en: "Most atoms are still in the crystals, and yet the melt is richer than the rock."
-    vi: "Đa số nguyên tử vẫn ở trong tinh thể, vậy mà phần chảy giàu hơn đá."
+    vi: "Phần lớn nguyên tử vẫn ở trong tinh thể, vậy mà khối nóng chảy giàu hơn hòn đá."
 # The numbers come from a second program, which solves the balance of masses by halving an interval and does not use the formula of the figure.
 checks:
   - in: {coefficient: 0.1, share: 10}

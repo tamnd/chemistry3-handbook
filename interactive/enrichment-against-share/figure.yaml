@@ -2,46 +2,46 @@
 # are D = 0.01, 0.1, 1 and 10. The still picture is figs/E4/e4-05-batch.py, enrichment-against-share.
 inputs:
   - key: power
-    label: {en: "D as a power of ten: the exponent", vi: "D là lũy thừa của mười: số mũ"}
+    label: {en: "D as a power of ten: the exponent", vi: "D viết thành luỹ thừa của mười: số mũ"}
     min: -3
     max: 1
     step: 0.25
     start: -1
   - key: share
-    label: {en: "Melted share of the rock, percent", vi: "Phần đá đã nóng chảy, phần trăm"}
+    label: {en: "Melted share of the rock, percent", vi: "Phần nóng chảy của hòn đá, phần trăm"}
     min: 1
     max: 100
     step: 1
     start: 10
 readout:
   - key: d
-    label: {en: "D, crystal over melt", vi: "D, tinh thể trên phần chảy"}
+    label: {en: "D, crystal over melt", vi: "D, tinh thể trên khối nóng chảy"}
     digits: 3
   - key: rich
-    label: {en: "How many times richer the melt is", vi: "Phần chảy giàu hơn bao nhiêu lần"}
+    label: {en: "How many times richer the melt is", vi: "Khối nóng chảy giàu gấp mấy lần"}
     digits: 1
   - key: first
     label: {en: "The first drop, 1/D", vi: "Giọt đầu tiên, 1/D"}
     digits: 1
   - key: limit
-    label: {en: "With no seat at all, 1/F", vi: "Khi không có chỗ nào, 1/F"}
+    label: {en: "With no seat at all, 1/F", vi: "Khi tinh thể không có chỗ nào, 1/F"}
     digits: 1
 say:
   start:
     en: "The start: D = 0.1 and a tenth melted. Now make D smaller. Does the ring climb without end?"
-    vi: "Lúc đầu: D = 0,1 và một phần mười đã chảy. Bây giờ hãy làm D nhỏ hơn. Vòng tròn có lên mãi không?"
+    vi: "Lúc đầu: D = 0,1 và một phần mười hòn đá đã nóng chảy. Bây giờ hãy cho D nhỏ đi. Vòng tròn có lên cao mãi không?"
   flat:
     en: "D = 1: the line is flat. The melt tells nothing about the share."
-    vi: "D = 1: đường nằm ngang. Phần chảy không nói gì về phần đã nóng chảy."
+    vi: "D = 1: đường nằm ngang. Khối nóng chảy không cho biết gì về phần nóng chảy."
   poorer:
     en: "D is above 1: the melt is poorer than the rock, and it gets richer as more melts."
-    vi: "D lớn hơn 1: phần chảy nghèo hơn đá, và nó giàu lên khi chảy nhiều hơn."
+    vi: "D lớn hơn 1: khối nóng chảy nghèo hơn hòn đá, và giàu lên khi đá nóng chảy nhiều hơn."
   share-decides:
     en: "The share is larger than D. The melt is near 1/F, and D matters little."
-    vi: "Phần chảy lớn hơn D. Phần chảy gần với 1/F, và D ít quan trọng."
+    vi: "Phần nóng chảy lớn hơn D. Độ giàu nằm gần 1/F, và D ít quan trọng."
   crystals-decide:
     en: "D is as large as the share or larger. The seats in the crystals hold the melt down."
-    vi: "D bằng hoặc lớn hơn phần chảy. Các chỗ trong tinh thể giữ phần chảy ở mức thấp."
+    vi: "D bằng hoặc lớn hơn phần nóng chảy. Các chỗ trong tinh thể giữ cho khối nóng chảy không giàu lên được."
 # The numbers come from a second program, which solves the balance of masses by halving an interval and does not use the formula of the figure.
 checks:
   - in: {power: -1, share: 10}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-drop-by-drop from figs/E4/e4-05-batch.py, function drops; fig:ppm-drop-by-drop -->
-<metadata id="m3-figure">{"name": "e4-05-drop-by-drop", "source": "figs/E4/e4-05-batch.py", "function": "drops", "labels": ["fig:ppm-drop-by-drop"], "sha256": "f3bdd5bf49d2a3da61ff1699c659f28642fa928f05e54747a36a71e5e621a3ce", "kind": "drawing", "alt": "Left: a rock with melt between its grains, and one thick arrow upwards, marked one batch, 3.6 times as rich. Right: the same rock with four thin arrows upwards one after the other. The first drop is 10 times as rich, after 10 percent 3.9 times, after 20 percent 1.3 times."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-drop-by-drop", "source": "figs/E4/e4-05-batch.py", "function": "drops", "labels": ["fig:ppm-drop-by-drop"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "drawing", "alt": "Left: a rock with melt between its grains, and one thick arrow upwards, marked one batch, 3.6 times as rich. Right: the same rock with three thin arrows upwards one after the other. The first drop is 10 times as rich, after 10 percent 3.9 times, after 20 percent 1.3 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

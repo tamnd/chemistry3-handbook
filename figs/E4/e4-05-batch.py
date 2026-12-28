@@ -97,7 +97,7 @@ def keeps(c):
 
 
 @figure("e4-05-drop-by-drop", size=(FULL, 2.7), aspect="auto", kind="drawing",
-        alt="Left: a rock with melt between its grains, and one thick arrow upwards, marked one batch, 3.6 times as rich. Right: the same rock with four thin arrows upwards one after the other. The first drop is 10 times as rich, after 10 percent 3.9 times, after 20 percent 1.3 times.")
+        alt="Left: a rock with melt between its grains, and one thick arrow upwards, marked one batch, 3.6 times as rich. Right: the same rock with three thin arrows upwards one after the other. The first drop is 10 times as rich, after 10 percent 3.9 times, after 20 percent 1.3 times.")
 def drops(c):
     page(c, FULL, 2.7)
     D = 0.1

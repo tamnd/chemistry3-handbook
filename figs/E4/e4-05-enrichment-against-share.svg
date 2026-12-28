@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-enrichment-against-share from figs/E4/e4-05-batch.py, function enrich; fig:ppm-enrichment-against-share -->
-<metadata id="m3-figure">{"name": "e4-05-enrichment-against-share", "source": "figs/E4/e4-05-batch.py", "function": "enrich", "labels": ["fig:ppm-enrichment-against-share"], "sha256": "a39d0d6aa96f19334dff3d8fc992645ece8873f79a88ec1fc6d8306b89ad8723", "kind": "graph", "alt": "How many times richer than the rock a batch is, on a scale of powers of ten, against the melted share from 0 to 100 percent. The line for D = 0.01 starts at 100 and falls. The line for D = 0.1 starts at 10. The line for D = 1 is flat at 1. The line for D = 10 starts at 0.1 and rises. At the right end all lines meet at 1."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-enrichment-against-share", "source": "figs/E4/e4-05-batch.py", "function": "enrich", "labels": ["fig:ppm-enrichment-against-share"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "graph", "alt": "How many times richer than the rock a batch is, on a scale of powers of ten, against the melted share from 0 to 100 percent. The line for D = 0.01 starts at 100 and falls. The line for D = 0.1 starts at 10. The line for D = 1 is flat at 1. The line for D = 10 starts at 0.1 and rises. At the right end all lines meet at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

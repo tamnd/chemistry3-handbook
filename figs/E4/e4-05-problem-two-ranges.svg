@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.07pt" viewBox="0 0 378.1 126.07">
 <!-- figure e4-05-problem-two-ranges from figs/E4/e4-05-tasks.py, function ranges; fig:ppm-fifteen-times -->
-<metadata id="m3-figure">{"name": "e4-05-problem-two-ranges", "source": "figs/E4/e4-05-tasks.py", "function": "ranges", "labels": ["fig:ppm-fifteen-times"], "sha256": "5fd8afc96273bef9981a0d0905735366dbc6ed3e91835971e588e385485d60b4", "kind": "graph", "alt": "Two bars on a scale of powers of ten from 0.001 to 1, for orthopyroxene. Cerium goes from 0.0026 to 0.038 with a mean of 0.024. Ytterbium goes from 0.11 to 0.67 with a mean of 0.34."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-problem-two-ranges", "source": "figs/E4/e4-05-tasks.py", "function": "ranges", "labels": ["fig:ppm-fifteen-times"], "sha256": "d6b0d86a43ec3a59784ffadd29f149351fe4a4eaed0b6670ead13db8efeddfda", "kind": "graph", "alt": "Two bars on a scale of powers of ten from 0.001 to 1, for orthopyroxene. Cerium goes from 0.0026 to 0.038 with a mean of 0.024. Ytterbium goes from 0.11 to 0.67 with a mean of 0.34."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -33,7 +33,7 @@ chbFigure("one-element-one-batch", (function () {
       places(inside, X0, Y0, SIDE, top, 9).forEach(dot);
       places(N - inside, X0, Y0 + top, SIDE, SIDE - top, 7).forEach(dot);
       out.push(word(X0, 20, vi ? "một mẻ, mô hình" : "one batch, model"));
-      out.push(word(256, 58, vi ? "Phần chảy (cam)" : "Melt (orange)"), word(256, 78, (vi ? "nguyên tử: " : "atoms: ") + inside));
+      out.push(word(256, 58, vi ? "Khối nóng chảy (cam)" : "Melt (orange)"), word(256, 78, (vi ? "nguyên tử: " : "atoms: ") + inside));
       out.push(word(256, 98, (vi ? "phần khối lượng: " : "share of the mass: ") + v.share + " %"));
       out.push(word(256, 150, vi ? "Tinh thể (xanh)" : "Crystals (green)"), word(256, 170, (vi ? "nguyên tử: " : "atoms: ") + (N - inside)));
       return out.join("");

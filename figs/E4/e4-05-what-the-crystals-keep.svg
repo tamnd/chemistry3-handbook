@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-05-what-the-crystals-keep from figs/E4/e4-05-batch.py, function keeps; fig:ppm-what-the-crystals-keep -->
-<metadata id="m3-figure">{"name": "e4-05-what-the-crystals-keep", "source": "figs/E4/e4-05-batch.py", "function": "keeps", "labels": ["fig:ppm-what-the-crystals-keep"], "sha256": "48b0a9fec9dad8abd22cd02c4605fdc746f3e3972eb5ad0c7fa6d65720228f4e", "kind": "graph", "alt": "A pattern of seven rare earths. The rock is a flat line at 2.7. The melt lies above it and falls from 30 for cerium to 13 for lutetium. The crystals lie below it and rise from 0.64 for cerium to 1.9 for lutetium."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-what-the-crystals-keep", "source": "figs/E4/e4-05-batch.py", "function": "keeps", "labels": ["fig:ppm-what-the-crystals-keep"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "graph", "alt": "A pattern of seven rare earths. The rock is a flat line at 2.7. The melt lies above it and falls from 30 for cerium to 13 for lutetium. The crystals lie below it and rise from 0.64 for cerium to 1.9 for lutetium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

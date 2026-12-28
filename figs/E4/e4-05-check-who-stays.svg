@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure e4-05-check-who-stays from figs/E4/e4-05-guests.py, function who; fig:ppm-check-stays -->
-<metadata id="m3-figure">{"name": "e4-05-check-who-stays", "source": "figs/E4/e4-05-guests.py", "function": "who", "labels": ["fig:ppm-check-stays"], "sha256": "0a9989b673bf055b8ae0c382b63c6b5f1329f263c6d95e81df7b95ef2ec7741b", "kind": "drawing", "alt": "Two bars of minerals. The first rock has 57 percent olivine, 28 orthopyroxene and 15 diopside. The second has 60 percent plagioclase, 30 diopside and 10 olivine. Beside each stands D of strontium equals, and a blank."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-check-who-stays", "source": "figs/E4/e4-05-guests.py", "function": "who", "labels": ["fig:ppm-check-stays"], "sha256": "058109a27808a25cc8ed722a8b4335af21f03bc7e2f6909d2b6d579e238e114c", "kind": "drawing", "alt": "Two bars of minerals. The first rock has 57 percent olivine, 28 orthopyroxene and 15 diopside. The second has 60 percent plagioclase, 30 diopside and 10 olivine. Beside each stands D of strontium equals, and a blank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

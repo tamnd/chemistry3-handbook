@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-05-problem-a-steep-end from figs/E4/e4-05-tasks.py, function steep; fig:ppm-steep-end -->
-<metadata id="m3-figure">{"name": "e4-05-problem-a-steep-end", "source": "figs/E4/e4-05-tasks.py", "function": "steep", "labels": ["fig:ppm-steep-end"], "sha256": "5fd8afc96273bef9981a0d0905735366dbc6ed3e91835971e588e385485d60b4", "kind": "graph", "alt": "A pattern of seven rare earths. It falls from 49 for cerium to 20 for gadolinium and then steeply to 3.7 for ytterbium and 3.5 for lutetium."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-problem-a-steep-end", "source": "figs/E4/e4-05-tasks.py", "function": "steep", "labels": ["fig:ppm-steep-end"], "sha256": "d6b0d86a43ec3a59784ffadd29f149351fe4a4eaed0b6670ead13db8efeddfda", "kind": "graph", "alt": "A pattern of seven rare earths. It falls from 49 for cerium to 20 for gadolinium and then steeply to 3.7 for ytterbium and 3.5 for lutetium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

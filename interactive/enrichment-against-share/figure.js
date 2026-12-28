@@ -25,7 +25,7 @@ chbFigure("enrichment-against-share", (function () {
       });
       for (k = 0; k <= 100; k += 20) out.push('<line x1="' + t.f2(X(k)) + '" y1="' + LOW + '" x2="' + t.f2(X(k)) + '" y2="' + (LOW + 4) + '" ' + ink + "/>" + word(X(k), LOW + 18, k, "middle"));
       out.push('<line x1="' + LEFT + '" y1="' + LOW + '" x2="' + RIGHT + '" y2="' + LOW + '" ' + ink + ' stroke-width="1.1"/>');
-      out.push(word(6, 15, vi ? "giàu hơn đá bao nhiêu lần, mô hình" : "times richer than the rock, model"));
+      out.push(word(6, 15, vi ? "giàu gấp mấy lần hòn đá, mô hình" : "times richer than the rock, model"));
       out.push(word((LEFT + RIGHT) / 2, LOW + 38, vi ? "phần nóng chảy, phần trăm" : "melted share in percent", "middle"));
       [0.01, 0.1, 1, 10].forEach(function (D) { out.push(curve(D, "#9CA3AF", 1.4, "5 4")); });
       out.push(curve(m.d, "#D97706", 2.8));
