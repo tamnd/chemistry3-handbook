@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p9-02-check-what-has-moved from figs/P9/p9-02-times.py, function empty; fig:jab-check-moved -->
-<metadata id="m3-figure">{"name": "p9-02-check-what-has-moved", "source": "figs/P9/p9-02-times.py", "function": "empty", "labels": ["fig:jab-check-moved"], "sha256": "c3514a461ef9310a8c3c46059485f3575e602990f55a7cfe2867578e6f2a3246", "kind": "drawing", "alt": "A table with empty fields. The columns are the times 1 femtosecond, 100 femtoseconds and 100 picoseconds. The rows ask: has the cloud changed, have the atoms moved, is the liquid warmer."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-check-what-has-moved", "source": "figs/P9/p9-02-times.py", "function": "empty", "labels": ["fig:jab-check-moved"], "sha256": "01b33fa126168ca1582b47989c2ae28358f1ee5582b0da5ddd21855cc79324f5", "kind": "drawing", "alt": "A table with empty fields. The columns are the times 1 femtosecond, 100 femtoseconds and 100 picoseconds. The rows ask: has the cloud changed, have the atoms moved, is the liquid warmer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-02-streams-with-widths from figs/P9/p9-02-streams.py, function streams; fig:jab-streams -->
-<metadata id="m3-figure">{"name": "p9-02-streams-with-widths", "source": "figs/P9/p9-02-streams.py", "function": "streams", "labels": ["fig:jab-streams"], "sha256": "293463242c775364f3e9530f4f621270a02e7bac9ebfcd20d036f49dd5e45de4", "kind": "drawing", "alt": "A wide grey stream comes from the left out of the lowest rung of S1 and parts into three. A blue one for light, 2 times ten to the eighth per second, 39 percent. A grey one for heat, 3 times ten to the eighth, 59 percent. A thin orange one for the change of spin, 0.1 times ten to the eighth, 2 percent. The lifetime is 1.96 nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-streams-with-widths", "source": "figs/P9/p9-02-streams.py", "function": "streams", "labels": ["fig:jab-streams"], "sha256": "9bd100a2f7ed9788a2272ac8aa3086a8f805fed90e6902e219b4cbe2defaa43e", "kind": "drawing", "alt": "A wide grey stream comes from the left out of the lowest rung of S1 and parts into three. A blue one for light, 2 times ten to the eighth per second, 39 percent. A grey one for heat, 3 times ten to the eighth, 59 percent. A thin orange one for the change of spin, 0.1 times ten to the eighth, 2 percent. The lifetime is 1.96 nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

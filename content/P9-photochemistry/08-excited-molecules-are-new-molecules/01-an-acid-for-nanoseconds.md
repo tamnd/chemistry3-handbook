@@ -65,7 +65,7 @@ So the strength of an acid is not written in its formula. It is written in its c
 
 ## Not hotter but other {#sec:nap-not-hotter}
 
-There is a way to think about light that sounds right and leads astray. *Light is energy. Heat is energy. So an excited molecule is a very hot molecule.* Let us test it with numbers.
+There is a way to think about light that sounds right and leads astray. *Light is energy. Heat is energy. So an excited molecule is a molecule that is hot.* Let us test it with numbers.
 
 Suppose the photon had only made the molecule hot. The dark molecule wants to keep its proton: at 25 °C the step costs $9.5 \times 5.708$ = 54 kJ/mol. A hot molecule would shake its OH bond more. It would throw the proton off a little more often, and take it back a little more often too. It would remain a weak acid in a hurry. And within some ten picoseconds the neighbours in the liquid would have taken the heat away (@sec:jab-stairs), long before the light comes out.
 

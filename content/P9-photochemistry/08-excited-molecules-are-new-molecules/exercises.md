@@ -121,7 +121,7 @@ For @exr:nap-two-dyes. The numbers are invented.
 
 1. Read the height of the flat piece. How large is $k_\mathrm{PT}\,\tau_0$, and how large is $k_\mathrm{PT}$?
 2. Read p$K_\mathrm{a}$ from the upper step. Why is it the constant of the *dark* acid?
-3. At very low pH the protons of the water go back to the excited base with $k_\mathrm{b}[\ce{H3O+}]$, and $k_\mathrm{PT}/k_\mathrm{b} = K_\mathrm{a}^*$. Show that the share of the base at the lower step is $K/(1 + K + K \cdot 10^{\mathrm{p}K_\mathrm{a}^* - \mathrm{pH}})$ with $K = k_\mathrm{PT}\,\tau_0$.
+3. At the lowest pH the protons of the water go back to the excited base with $k_\mathrm{b}[\ce{H3O+}]$, and $k_\mathrm{PT}/k_\mathrm{b} = K_\mathrm{a}^*$. Show that the share of the base at the lower step is $K/(1 + K + K \cdot 10^{\mathrm{p}K_\mathrm{a}^* - \mathrm{pH}})$ with $K = k_\mathrm{PT}\,\tau_0$.
 4. Where is the middle of the lower step? Find p$K_\mathrm{a}^*$ from it. It is not the middle itself.
 :::
 

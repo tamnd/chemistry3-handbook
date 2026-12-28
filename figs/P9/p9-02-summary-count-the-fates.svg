@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-02-summary-count-the-fates from figs/P9/p9-02-streams.py, function count; fig:jab-summary -->
-<metadata id="m3-figure">{"name": "p9-02-summary-count-the-fates", "source": "figs/P9/p9-02-streams.py", "function": "count", "labels": ["fig:jab-summary"], "sha256": "293463242c775364f3e9530f4f621270a02e7bac9ebfcd20d036f49dd5e45de4", "kind": "drawing", "alt": "A hundred excited molecules on the lowest rung of S1. Three streams go out: light with the rate constant k f, heat with k ic, other spin with k isc. Below stand two boxes: the share of a way is its rate constant divided by the sum, and the lifetime is one divided by the sum."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-summary-count-the-fates", "source": "figs/P9/p9-02-streams.py", "function": "count", "labels": ["fig:jab-summary"], "sha256": "9bd100a2f7ed9788a2272ac8aa3086a8f805fed90e6902e219b4cbe2defaa43e", "kind": "drawing", "alt": "A hundred excited molecules on the lowest rung of S1. Three streams go out: light with the rate constant k f, heat with k ic, other spin with k isc. Below stand two boxes: the share of a way is its rate constant divided by the sum, and the lifetime is one divided by the sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

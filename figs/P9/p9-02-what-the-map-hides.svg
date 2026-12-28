@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-02-what-the-map-hides from figs/P9/p9-02-maps.py, function hides; fig:jab-hides -->
-<metadata id="m3-figure">{"name": "p9-02-what-the-map-hides", "source": "figs/P9/p9-02-maps.py", "function": "hides", "labels": ["fig:jab-hides"], "sha256": "95c7bab478a549d3657331a50b87126ac06fe46d28b949bff3530d66cb2423b8", "kind": "drawing", "alt": "Three cards. No place: T1 stands to the side, but no atom goes to the right. No shape: two different molecules beside one and the same small map. No neighbour: a molecule with another one close to it that is not on the map."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-what-the-map-hides", "source": "figs/P9/p9-02-maps.py", "function": "hides", "labels": ["fig:jab-hides"], "sha256": "c7fab78a4e8f0d50c7d5e08f0ed4164d7af09eba64b0b38e9ea0439d49c1bde4", "kind": "drawing", "alt": "Three cards. No place: T1 stands to the side, but no atom goes to the right. No shape: two different molecules beside one and the same small map. No neighbour: a molecule with another one close to it that is not on the map."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -72,7 +72,7 @@ And do you see the points between, with a jump of −0.09 V and still more than 
 
 ## The way back {#sec:nap-way-back}
 
-The electron has jumped. Is the energy of the light now stored? Look at what stands in the liquid: $\ce{Ru^3+}$, a very eager taker with +1.29 V, and next to it Q⁻, a giver. Nothing keeps them from giving the electron back.
+The electron has jumped. Is the energy of the light now stored? Look at what stands in the liquid: $\ce{Ru^3+}$, an eager taker with +1.29 V, and next to it Q⁻, a giver. Nothing keeps them from giving the electron back.
 
 ::: figure fig:nap-way-back {fig=p9-08-the-way-back width=1}
 The books of one photon, with a partner of −0.52 V. The jump spends 0.29 V. What is left, 1.81 V, is lost when the electron goes home. A drawing with the numbers of the table.
