@@ -53,14 +53,14 @@ Mỗi tinh thể có một ion kim loại mang hai điện tích dương, với 
 
 *Ai nằm ngoài dãy?* Đồng, nhờ độ tản của nó. Độ tản ấy lớn hơn ba lần độ tản kế tiếp. Trung bình của nó nằm giữa trung bình của hai nguyên tố bên cạnh, và nhìn ở đó thì không ai tìm ra đồng.
 
-*Năm tinh thể kia.* Chúng đi từ 2,7 đến 6,8 pm. Đó là điều mà môi trường xung quanh trong một tinh thể như thế làm được khi không có định lí, như manganese và kẽm cho thấy, mỗi chất 5,0.
+*Năm tinh thể kia.* Độ tản của chúng nằm trong khoảng từ 2,7 đến 6,8 pm. Đó là điều mà môi trường xung quanh trong một tinh thể như thế làm được khi không có định lí, như manganese và kẽm cho thấy, mỗi chất 5,0.
 
 *Sắt có phải là một nhân chứng không?* Độ tản của nó lớn nhất trong năm tinh thể. Nhưng trường hợp yếu thứ hai, cobalt, chỉ đứng thứ tư, sau manganese và kẽm. Nếu hiệu ứng yếu quyết định thứ tự, cả hai đã phải đứng đầu. Vậy các dữ liệu này không cho thấy một hiệu ứng yếu. Chúng cũng không bác bỏ nó: có thể nó ở đó và nhỏ hơn sức kéo của các láng giềng.
 
-*Trung bình.* Từ manganese đến nickel, nó giảm từ 218 xuống 206 pm. Sau mỗi bước, hạt nhân có thêm một điện tích, và ở đây các electron thêm vào đi vào ngăn nhìn vào giữa các phối tử. Từ nickel đến kẽm, chúng đi vào ngăn chỉ thẳng vào phối tử, và trung bình tăng lên một chút.
+*Trung bình.* Từ manganese đến nickel, nó giảm từ 218 xuống 206 pm. Sau mỗi bước, hạt nhân có thêm một điện tích, và ở đây các electron thêm vào đi vào ngăn nhìn vào giữa các phối tử. Từ nickel đến kẽm, chúng đi vào ngăn hướng thẳng vào phối tử, và trung bình tăng lên một chút.
 
 ## Đổi một thứ {#sec:brk-file-change}
 
-Giả sử có người chỉ công bố các trung bình. Khi ấy đồng sẽ là một kim loại như mọi kim loại khác, và không ai đặt câu hỏi. Giả sử có người chỉ công bố độ tản của đồng. Khi ấy bạn không nói được 23 pm có nhiều hay không. *Một con số cần một láng giềng.* Năm muối kia biến nó thành một phát hiện.
+Giả sử có người chỉ công bố các trung bình. Khi ấy đồng sẽ là một kim loại như mọi kim loại khác, và không ai đặt câu hỏi. Giả sử có người chỉ công bố độ tản của đồng. Khi ấy bạn không nói được 23 pm là nhiều hay ít. *Một con số cần một láng giềng.* Năm muối kia biến nó thành một phát hiện.
 
 Tiếp theo bạn sẽ đo gì? Một cách là một tinh thể có môi trường xung quanh như nhau ở mọi phía, để không gì ngoài các electron có thể lấy các phép đi. Một cách khác là chính tinh thể ấy ở một nhiệt độ khác. Bảng này không có điều đó: sáu tinh thể được đo ở những nhiệt độ khác nhau, và hai bản ghi không cho biết là nhiệt độ nào.

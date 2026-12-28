@@ -14,8 +14,8 @@ Trái: có ai đó lấy các phép đi, và bảng cho biết cái gì tách ra
 
 1. *Ít phép hơn, vẫn những hàm ấy* (@prop:brk-cross-out-and-take-apart). Hãy chép đặc biểu của những phép còn lại rồi tách dãy số ra trong nhóm nhỏ hơn. Hàng đơn vẫn đơn, còn hàng hai và hàng ba thành viên có thể tách ra.
 2. *Hàng thứ nhất có thể xuất hiện* (@prop:brk-first-row-can-appear). Những điều trước đây bị cấm thì bây giờ có thể xảy ra: một moment lưỡng cực, một dải mới, một người bạn mới.
-3. *Có $h/h'$ cách như nhau* (@prop:brk-number-of-ways). Những phép đã mất đưa chúng vào nhau.
-4. *Mức đơn bắt đầu bằng phẳng, còn một cặp có thể có hai độ dốc ngược nhau* (@prop:brk-flat-point, @der:brk-no-slope).
+3. *Có $h/h'$ cách như nhau* (@prop:brk-number-of-ways). Những phép đã mất đưa cách này thành cách kia.
+4. *Đường cong của một mức đơn lúc đầu phẳng, còn một cặp có thể có hai độ dốc ngược nhau* (@prop:brk-flat-point, @der:brk-no-slope).
 5. *Những mức bằng nhau được điền không đều thì cho một độ dốc* (@law:brk-jahn-teller). Trong hình bát diện, các trường hợp mạnh có một hoặc ba electron ở cặp trên.
 6. *Phần được lợi là $A^2/2k$, ở $q = A/k$* (@der:brk-slope-and-spring). Đối xứng không cho $A$, không cho $k$, và không chọn giữa các cách.
 7. *Đỉnh đồi phẳng là chuyện khác* (@der:brk-two-levels). Hai mức nằm gần nhau có thể giúp nhau, và chỉ các con số mới cho biết chúng có thắng hay không.

@@ -51,7 +51,7 @@ say:
     vi: "Theo hướng này hình bát diện dẹt theo một trục. Các đèo nằm ở đây."
   between:
     en: "The three axes of the octahedron are all different here."
-    vi: "Ở đây ba trục của hình bát diện đều khác nhau."
+    vi: "Ở đây ba trục của hình bát diện dài ngắn khác nhau."
 checks:
   - in: {r: 0, t: 0, b: 0, turn: 0, tilt: 0}
     out: {energy: 0, say: peak}
