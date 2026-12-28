@@ -40,7 +40,7 @@ Cái tên nói rằng các electron đi ngược về, ngược chiều với c�
 Cùng một bạn ghép, qua con mắt của proton trong một acid và qua con mắt của một kim loại. Hình phác không có tỉ lệ. Proton có một mũi tên, bắc qua một khe rộng. Kim loại có hai, và mũi thứ hai quan trọng hơn.
 :::
 
-Hai đám mây nhập vào nhau tốt đến đâu là tuỳ hai điều: chúng xen phủ bao nhiêu, và năng lượng của chúng cách nhau bao xa (@sec:eig-unequal). Các đám mây trống của carbon monoxide nằm thấp, so với những đám trống. Các đám mây d đầy của một kim loại có điện tích nhỏ nằm cao, so với những đám đầy. Vì thế khe giữa chúng nhỏ. Đó là lí do vì sao bạn hay gặp carbon monoxide trên những kim loại có nhiều electron và ít điện tích, và hiếm khi gặp nó trên một kim loại có 3+. Và đó là lí do vì sao cái thang của $\ce{Cr(CO)6}$ có khe rộng (@sec:mlo-same-gap).
+Hai đám mây nhập vào nhau tốt đến đâu là tuỳ hai điều: chúng xen phủ bao nhiêu, và năng lượng của chúng cách nhau bao xa (@sec:eig-unequal). Các đám mây trống của carbon monoxide nằm thấp so với các đám trống khác. Các đám mây d đầy của một kim loại có điện tích nhỏ nằm cao so với các đám đầy khác. Vì thế khe giữa chúng nhỏ. Đó là lí do vì sao bạn hay gặp carbon monoxide trên những kim loại có nhiều electron và ít điện tích, và hiếm khi gặp nó trên một kim loại có 3+. Và đó là lí do vì sao cái thang của $\ce{Cr(CO)6}$ có khe rộng (@sec:mlo-same-gap).
 
 ## Mỗi dòng làm gì với hai liên kết {#sec:cbo-two-bonds}
 
@@ -50,7 +50,7 @@ Việc cho, việc nhận, và những gì chúng gây ra. Cột cuối nói ph�
 
 Vậy ta có một dự đoán có thể sai. Nếu câu chuyện đúng thì nhận nhiều hơn sẽ làm một liên kết *ngắn* lại và liên kết kia *dài* ra, cùng một lúc, trong cùng một phân tử. Nếu nó sai thì chẳng có lí do gì để hai liên kết ấy dính dáng đến nhau.
 
-*Phép thử thứ nhất: một kim loại, bớt một electron.* Chromium với sáu carbon monoxide đã được đo khi có đủ electron và khi thiếu một. Khi có đủ, khoảng cách từ chromium đến carbon là 191,5 pm, và từ carbon đến oxygen là 114,2. Lấy đi một electron thì các con số là 198,2 và 112,2 [@bohnenberger2020]. Kim loại có ít đi một electron để chia. Liên kết mà nó dùng để giữ dài thêm 7 pm. Liên kết mà nó chỉ ngả vào ngắn đi 2 pm, và quay về gần 112,8 của phân tử tự do [@nistgeometry2022].
+*Phép thử thứ nhất: một kim loại, bớt một electron.* Chromium với sáu carbon monoxide đã được đo khi có đủ electron và khi thiếu một. Khi có đủ, khoảng cách từ chromium đến carbon là 191,5 pm, và từ carbon đến oxygen là 114,2. Lấy đi một electron thì các con số là 198,2 và 112,2 [@bohnenberger2020]. Kim loại có ít đi một electron để chia. Liên kết mà kim loại dùng để giữ carbon monoxide đã dài thêm 7 pm. Liên kết mà nó chỉ ngả vào đã ngắn đi 2 pm, và quay về gần 112,8 của phân tử tự do [@nistgeometry2022].
 
 Một điện tích dương thì phải kéo các láng giềng vào chứ, đúng không? Nếu chỉ có cặp của carbon thì ion phải có liên kết *ngắn hơn*. Vậy mà liên kết của nó lại dài hơn.
 
@@ -79,6 +79,6 @@ Dùng cho @chk:cbo-signs. Bốn cuộc gặp giữa một đám mây của kim l
 ::: check chk:cbo-signs
 1. Ở hình nào trong bốn hình, độ xen phủ bằng không? Hãy nêu lí do bằng dấu cộng và dấu trừ.
 2. Hình nào là việc cho và hình nào là việc nhận? Với mỗi hình, hãy nói lúc đầu ai có electron.
-3. Có một hình mà các dấu của kim loại bị đảo, nên chỗ nào cũng là cộng gặp trừ. Độ xen phủ này có bằng không không? Một electron ở trong một đám mây như thế làm gì?
+3. Có một hình mà các dấu của kim loại bị đảo, nên chỗ nào cũng là cộng gặp trừ. Vậy độ xen phủ này cũng bằng không sao? Một electron ở trong một đám mây như thế làm gì?
 4. Ammonia có một cặp và không có đám mây trống nào nằm thấp. Bạn vẽ được hình nào trong các hình cho nó?
 :::

@@ -15,7 +15,7 @@ def two_media(c):
     for table, colour, square, words, y in sets:
         for (p, g), k in table.items():
             if g != "NH2":
-                dot(c, f, sigma(p, g), lg(k), name(p, g), "above" if square else "below right", colour=colour, square=square, gap=5, r=0.1)
+                dot(c, f, sigma(p, g), lg(k), name(p, g), ("above right" if g == "H" else "above") if square else "right" if g == "H" else "below right", colour=colour, square=square, gap=5, r=0.1)
         q = (8.6, y)
         if square:
             c.polygon([(q[0] - 0.1, y - 0.1), (q[0] + 0.1, y - 0.1), (q[0] + 0.1, y + 0.1), (q[0] - 0.1, y + 0.1)], fill=colour, color=colour, width=0.9)

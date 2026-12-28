@@ -67,7 +67,7 @@ Viết số lần gieo thật nhỏ vào góc ô, rồi sang ô kế tiếp. Cu�
 
 ## Kết quả ra sao? {#sec:jab-what-came-out}
 
-Ở mỗi lần gieo, mỗi lối có cơ hội một phần sáu. Đó là hằng số tốc độ của nó, với một lần gieo làm đơn vị thời gian.
+Ở mỗi lần gieo, mỗi lối có xác suất một phần sáu. Đó là hằng số tốc độ của nó, với một lần gieo làm đơn vị thời gian.
 
 | | Lượt A, dự tính | Lượt A, theo danh sách | Lượt B, dự tính | Lượt B, theo danh sách |
 | --- | --- | --- | --- | --- |
@@ -78,9 +78,9 @@ Viết số lần gieo thật nhỏ vào góc ô, rồi sang ô kế tiếp. Cu�
 | tất cả lần gieo | 240 | 232 | 180 | 182 |
 | số lần gieo cho một phân tử | 2,0 | 1,93 | 1,5 | 1,52 |
 
-Sự ngẫu nhiên làm các số đếm tản mát. Ở lượt A, cứ ba lần chơi thì hai lần cho một số từ 35 đến 45 ở mỗi lối, và từ 225 đến 255 lần gieo. Ở lượt B, đó là 25 đến 35 ở mỗi lối, và 170 đến 190 lần gieo. Trong lượt B của chúng tôi, nhiệt được 40. Như thế là dư hai lần độ tản mát, và trong một cái bảng có bảy số đếm như vậy thì đó không phải là phép lạ.
+Sự ngẫu nhiên làm các số đếm tản mát. Ở lượt A, cứ ba lần chơi thì hai lần cho một số từ 35 đến 45 ở mỗi lối, và từ 225 đến 255 lần gieo. Ở lượt B, đó là 25 đến 35 ở mỗi lối, và 170 đến 190 lần gieo. Trong lượt B của chúng tôi, nhiệt được 40. Như thế là lệch hai lần độ phân tán, và trong một cái bảng có bảy số đếm như vậy thì đó không phải là phép lạ.
 
-Bây giờ hãy nhìn vào L. Ở lượt B, bạn gieo ra mặt 1 với cùng cơ hội như trước, thế mà ánh sáng vẫn giảm một phần tư, từ một phần ba xuống một phần tư số phân tử. Thời gian chờ trung bình cũng giảm một phần tư. Đó là @eq:jab-shares và @eq:jab-decay trong chính bàn tay bạn: *một cánh cửa mới lấy bớt của mọi cánh cửa khác, và căn phòng trống sớm hơn.*
+Bây giờ hãy nhìn vào L. Ở lượt B, bạn gieo ra mặt 1 với cùng xác suất như trước, thế mà ánh sáng vẫn giảm một phần tư, từ một phần ba xuống một phần tư số phân tử. Thời gian chờ trung bình cũng giảm một phần tư. Đó là @eq:jab-shares và @eq:jab-decay trong chính bàn tay bạn: *một cánh cửa mới lấy bớt của mọi cánh cửa khác, và căn phòng trống sớm hơn.*
 
 ::: check chk:jab-dice
 1. Xúc xắc của lượt A có ba lối, mỗi lối một phần sáu. Hãy tính phần ánh sáng và số lần gieo trung bình từ các công thức.

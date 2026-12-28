@@ -13,13 +13,13 @@ reviewed_by: ""
 2. Trong phòng thí nghiệm, khí quét sạch các ống là carbon dioxide tinh khiết. Trong nhà máy, khí ấy có lẫn một ít carbon monoxide từ lò nung đá vôi. Vậy hai bên không phải là cùng một thí nghiệm.
 3. Ghi chép về lớp vỏ đen có carbon bên trong là một quan sát. Ba điều kia đưa ra một nguyên nhân, và điều nào cũng có thể đã sai. Hai trong số đó đã sai.
 4. $10 + 4 \times 2 = 18$.
-5. Khi đường tan trong nước, các phân tử đường vẫn là chúng. Ở đây một phân tử mới được tạo ra, với các liên kết giữa nickel và carbon trước đó không có. Đó là một phản ứng. Và nó có thể đi ngược lại.
+5. Khi đường tan trong nước, các phân tử đường vẫn y nguyên. Ở đây một phân tử mới được tạo ra, với các liên kết giữa nickel và carbon trước đó không có. Đó là một phản ứng. Và nó có thể đi ngược lại.
 :::
 
 ::: answer chk:cbo-signs
 1. Ở hình C. Đám mây tròn của carbon có một dấu, và nó chạm một thuỳ cộng và một thuỳ trừ của kim loại như nhau. Một nửa khớp, nửa kia không, và tổng bằng không.
 2. Hình A là việc cho: lúc đầu, cặp electron ở carbon. Hình B là việc nhận: lúc đầu, các electron ở kim loại.
-3. Không. Ở hình D, sự xen phủ lớn bằng ở B, và nó có dấu ngược lại. Đó là đám mây có dấu sao đi với B. Một electron trong đó chống lại liên kết giữa kim loại và carbon.
+3. Không. Ở hình D, độ xen phủ lớn bằng ở B, và nó có dấu ngược lại. Đó là đám mây có dấu sao đi với B. Một electron trong đó chống lại liên kết giữa kim loại và carbon.
 4. Chỉ có A.
 :::
 
@@ -90,7 +90,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:cbo-draw-the-taking
-Hai hình vẽ của bạn phải trông giống hai nửa của @fig:cbo-give-and-take. Ở hình thứ hai, cộng gặp cộng ở phía trên đường nối, và trừ gặp trừ ở phía dưới. Với một đám mây tròn thì không có việc nhận, vì sự xen phủ bằng không.
+Hai hình vẽ của bạn phải trông giống hai nửa của @fig:cbo-give-and-take. Ở hình thứ hai, cộng gặp cộng ở phía trên đường nối, và trừ gặp trừ ở phía dưới. Với một đám mây tròn thì không có việc nhận, vì độ xen phủ bằng không.
 :::
 
 ::: solution exr:cbo-draw-the-taking
@@ -262,7 +262,7 @@ Cùng nhịp nghĩa là mỗi phân tử trong ba phân tử có phần $1/\sqrt
 
 *Câu hỏi 3* là kết quả thứ nhất chia cho kết quả thứ hai.
 
-*Câu hỏi 4.* 80°: 0,82. 90°: 0,50. 100°: 0,28. 120°: 0. Ở 120°, ba phân tử nằm phẳng trong một mặt phẳng như một ngôi sao ba cánh, và ba mũi tên bằng nhau như thế triệt tiêu nhau. Chuyển động cùng nhịp thì tối.
+*Câu hỏi 4.* 80°: 0,82. 90°: 0,50. 100°: 0,28. 120°: 0. Ở 120°, ba phân tử nằm phẳng trong một mặt phẳng như một ngôi sao ba cánh, và ba mũi tên bằng nhau như thế triệt tiêu nhau. Chuyển động cùng nhịp không cho dải nào trong hồng ngoại.
 
 *Câu hỏi 5.* Giải $1 + 2x = 0{,}38\,(2 - 2x)$ với $x = \cos\theta$: $x = (0{,}76 - 1)/(2 + 0{,}76) = -0{,}087$, vậy $\theta = 95°$.
 

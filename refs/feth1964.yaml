@@ -7,6 +7,6 @@ number: "Water-Supply Paper 1535-I"
 year: 1964
 url: "https://pubs.usgs.gov/wsp/1535i/report.pdf"
 open: true
-note: "Read in parts on 2026-12-28: Tables 2, 3 and 6, the pages on the snow, on the soil as the source of the carbon dioxide and on the clays."
+note: "Read in parts on 2026-12-28: Tables 2, 3 and 6, the pages on the snow, on the soil as the source of the carbon dioxide on the clays, and on chloride (pages I2, I43 to I45)."
 uses:
-  E4/09: "The means of snow, short-lived and long-lived springs, in data/E4/granite-springs, and which clays lie in the soil."
+  E4/09: "The means of snow, short-lived and long-lived springs, in data/E4/granite-springs, which clays lie in the soil, and why chloride could not tell how much water dried up."

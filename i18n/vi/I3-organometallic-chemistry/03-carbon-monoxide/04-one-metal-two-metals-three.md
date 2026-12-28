@@ -40,7 +40,7 @@ Ba vùng được vẽ thành ba thanh. Các vạch là những phức chỉ có
 
 $\ce{[Ti(CO)6]^2-}$ có dải ở 1747. Đó là giữa vùng của các cầu nối. Nhưng ion này chỉ có *một* kim loại. Chẳng có ai ở đầu bên kia để bắc cầu sang. Với $\ce{[Fe(CO)4]^2-}$ ở 1815 cũng thế. Còn $\ce{[Fe(CO)6]^2+}$ với 2204 thì nằm cao hơn cả cái bảng.
 
-Vậy có hai thứ đẩy dải xuống: một kim loại thứ hai, và một điện tích âm. Dải cho bạn biết carbon monoxide đã nhận *bao nhiêu*. Nó không cho bạn biết nhận của ai. Với một phân tử không có điện tích, có kim loại ở giữa bảng, vùng là một phỏng đoán tốt. Khi có điện tích, trước hết bạn phải hiệu chỉnh theo điện tích ấy, bằng đường thẳng của mục trước.
+Vậy có hai thứ đẩy dải xuống: một kim loại thứ hai, và một điện tích âm. Dải cho bạn biết carbon monoxide đã nhận *bao nhiêu*. Nó không cho bạn biết nhận của ai. Với một phân tử không có điện tích, có kim loại ở giữa bảng, các vùng ấy cho một phỏng đoán tốt. Khi có điện tích, trước hết bạn phải hiệu chỉnh theo điện tích ấy, bằng đường thẳng của mục trước.
 
 ::: pitfall pit:cbo-low-means-bridge (Dải thấp là cầu nối)
 Bạn thấy một dải ở 1780 trong một phổ, và bạn viết "cầu nối" bên cạnh nó. Trước hết hãy hỏi hai câu. Trong phức này có hai kim loại không? Và nó có điện tích âm không? Nếu câu trả lời thứ nhất là không thì chẳng có cầu nối nào. Nếu câu trả lời thứ hai là có thì dải vẫn nằm thấp dù không có cầu nối.

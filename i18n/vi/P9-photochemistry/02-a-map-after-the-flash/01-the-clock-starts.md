@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Nuốt một photon mất bao lâu? Câu hỏi nghe lạ, vì một photon không có chỗ bắt đầu và chỗ kết thúc để bạn đo bằng đồng hồ bấm giờ. Nhưng bạn có thể nói ánh sáng cần ít nhất bao lâu để lộ ra màu của mình. Nó phải dao động ít nhất một lần.
 
-Với ánh sáng mà quinine nhận, một dao động là bước sóng chia cho tốc độ ánh sáng:
+Với ánh sáng mà quinine nhận, một dao động kéo dài bằng bước sóng chia cho tốc độ ánh sáng:
 
 $$ \frac{\qty{347.5}{} \times 10^{-9}\ \mathrm{m}}{\qty{2.998}{} \times 10^{8}\ \mathrm{m/s}} = \qty{1.16}{} \times 10^{-15}\ \mathrm{s}. $$
 

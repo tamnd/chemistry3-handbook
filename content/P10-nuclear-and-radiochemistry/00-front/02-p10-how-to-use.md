@@ -10,12 +10,12 @@ You do not have to read this book in order. You only have to know which chapters
 The fourteen chapters, what each one needs, and four ways through them.
 :::
 
-Chapter 3 is the heart. It has the clock, and nearly everything later runs on it. Chapters 1 to 4 go first, whatever you want.
+Chapter 3 is the heart. It has the clock, and nearly everything later runs on it. So each way begins with Chapters 1 and 3. Whoever reads the whole book takes Chapters 1 to 4 first.
 
 - **The whole book.** Chapters 1 to 14, one a week. The plan for fourteen weeks stands with the twelve questions.
 - **Clocks.** Chapters 1, 3, 4 and 7. You want to know how old things are.
 - **Numbers for the news.** Chapters 1, 3, 5, 6 and 14. You want to read a headline with a becquerel or a millisievert in it. Chapter 14 leans on Chapter 11 in a few places, and there you can look back.
-- **Chemistry with traces.** Chapters 1, 3, 4, 8, 9, 10, 12 and 13. You want to know what a chemist can do with a few atoms.
+- **Chemistry with traces.** Chapters 1, 3, 4, 8, 9, 10, 12 and 13. You want to know what a chemist can do with a few atoms. Chapter 13 leans on Chapters 5 and 6. Read there what a half-value layer and a sievert are, if you do not know it.
 
 In a hurry? Read @sec:clk-grams, @sec:sur-not-found and @sec:dse-three-questions. These three sections take an evening, and they mend most of what goes wrong in the news.
 

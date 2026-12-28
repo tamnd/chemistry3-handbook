@@ -24,13 +24,13 @@ readout:
 say:
   even:
     en: "Core and mantle are nearly equally dense, and the number is near 0.4. Move mass into the core. Guess first: does the number rise or fall?"
-    vi: "Lõi và lớp phủ gần như đặc bằng nhau, và con số ở gần 0.4. Hãy chuyển khối lượng vào lõi. Hãy đoán trước: con số tăng hay giảm?"
+    vi: "Lõi và lớp phủ gần như đặc bằng nhau, và con số ở gần 0,4. Hãy chuyển khối lượng vào lõi. Hãy đoán trước: con số tăng hay giảm?"
   more:
     en: "The number falls. The Earth has 0.3307, so still more of its mass must sit in the middle."
-    vi: "Con số giảm. Trái Đất có 0.3307, vậy phải có thêm khối lượng nằm ở giữa."
+    vi: "Con số giảm. Trái Đất có 0,3307, vậy phải có thêm khối lượng nằm ở giữa."
   earth:
     en: "This ball turns as the Earth does. The measured core has 32.5 % of the mass, a little less, because the real density also grows inside of each part."
-    vi: "Quả cầu này quay như Trái Đất. Lõi đo được chiếm 32.5 % khối lượng, ít hơn một chút, vì khối lượng riêng thật còn tăng dần bên trong mỗi phần."
+    vi: "Quả cầu này quay như Trái Đất. Lõi đo được chiếm 32,5 % khối lượng, ít hơn một chút, vì khối lượng riêng thật còn tăng dần bên trong mỗi phần."
   past:
     en: "Too much. Under the same push this ball would turn faster than the Earth."
     vi: "Quá nhiều. Với cùng một lực đẩy, quả cầu này sẽ quay nhanh hơn Trái Đất."

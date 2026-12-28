@@ -3,7 +3,7 @@
 # figs/I3/i3-04-arrows.py, i3-04-slide-between-two-drawings.
 inputs:
   - key: share
-    label: {en: "How much the metal gives back, on a scale from 0 to 100", vi: "Kim loại cho ngược lại bao nhiêu, trên thang từ 0 đến 100"}
+    label: {en: "How much the metal gives back, on a scale from 0 to 100", vi: "Kim loại cho lại bao nhiêu, trên thang từ 0 đến 100"}
     min: 0
     max: 100
     step: 1
@@ -14,22 +14,22 @@ readout:
     unit: "pm"
     digits: 1
   - key: lean
-    label: {en: "How far the groups lean back in the picture, degrees", vi: "Các nhóm ngả ra sau bao nhiêu trong hình, độ"}
+    label: {en: "How far the groups lean back in the picture, degrees", vi: "Các nhóm gập ra sau bao nhiêu trong hình, độ"}
     unit: ""
     digits: 0
 say:
   left:
     en: "The held alkene: a double bond, with the hydrogen atoms in one plane with carbon. In the count ethene is an L and brings 2."
-    vi: "Alkene được giữ: một liên kết đôi, các nguyên tử hydrogen cùng mặt phẳng với carbon. Khi đếm, ethene là một L và góp 2."
+    vi: "Alkene bị giữ: một liên kết đôi, các nguyên tử hydrogen cùng mặt phẳng với carbon. Khi đếm, ethene là một L và mang đến 2."
   near-left:
     en: "Nearer to the held alkene. The C to C bond is a little longer, and the groups begin to lean away from the metal."
-    vi: "Gần phía alkene được giữ. Liên kết C đến C dài hơn một chút, và các nhóm bắt đầu ngả ra xa kim loại."
+    vi: "Gần phía alkene bị giữ. Liên kết C đến C dài hơn một chút, và các nhóm bắt đầu gập ra xa kim loại."
   near-right:
     en: "Nearer to the ring of three. The C to C bond is almost a single bond, and the groups lean far back."
-    vi: "Gần phía vòng ba. Liên kết C đến C gần như là liên kết đơn, và các nhóm ngả nhiều ra sau."
+    vi: "Gần phía vòng ba. Liên kết C đến C gần như là liên kết đơn, và các nhóm gập nhiều ra sau."
   right:
     en: "The ring of three: single bonds, with the groups bent away from the metal. In the count there are two X, and they bring 1 each."
-    vi: "Vòng ba: các liên kết đơn, các nhóm ngả ra xa kim loại. Khi đếm có hai X, mỗi X góp 1."
+    vi: "Vòng ba: các liên kết đơn, các nhóm gập ra xa kim loại. Khi đếm có hai X, mỗi X mang đến 1."
 # By hand: 133.9 + 0.162 times the share, and 0.3 times the share.
 checks:
   - in: {share: 0}

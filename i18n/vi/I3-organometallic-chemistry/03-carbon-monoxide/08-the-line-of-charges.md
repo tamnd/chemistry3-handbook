@@ -43,7 +43,7 @@ Table: Mười carbonyl mà trên kim loại không có gì ngoài carbon monoxi
 
 *Thêm một điện tích.* Đường thẳng nói 2327 cho 3+ và 1636 cho 3−. Bây giờ hãy vẽ một cánh cung, tức là một parabol, thay cho đường thẳng. Chúng tôi làm bằng máy tính, và nó cho 2299 với 3+, ít hơn 28. Cánh cung đi gần năm điểm hơn một chút, nhưng nó có thêm một con số để chỉnh, nên điều đó không có gì lạ. Vậy dự đoán trung thực là "khoảng 2310, và tôi sẽ không ngạc nhiên nếu lệch 30 về phía nào". Một phức như thế sẽ cần cobalt với 3+, và cobalt ấy phải mang sáu carbon monoxide. Chúng tôi không có giá trị đo được nào cho bạn, nên không ai ở bàn này nói được ai đúng.
 
-Đó là bài học của trang này. Ở giữa các điểm của bạn, đường thẳng là một người giúp việc tốt. Ra ngoài các điểm ấy, mỗi bước làm hao đi một phần lòng tin, và số liệu không cho bạn biết hao bao nhiêu.
+Đó là bài học của trang này. Ở giữa các điểm của bạn, đường thẳng là một trợ thủ tốt. Ra ngoài các điểm ấy, mỗi bước làm hao đi một phần lòng tin, và số liệu không cho bạn biết hao bao nhiêu.
 
 *Hai phức có 17 electron* nằm thấp hơn đường thẳng 6 và 3. Chúng không được dùng để vẽ nó, nên đây là một phép thử công bằng, và đường thẳng đã qua được.
 

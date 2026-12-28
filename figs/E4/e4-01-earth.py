@@ -259,15 +259,15 @@ def turn_arrow(c, x, y, rx, ry, a0, a1, colour, width):
 
 
 @figure("e4-01-two-tops", size=(FULL, 2.7), aspect="auto", kind="drawing",
-        alt="Two balls of the same size on an axis. The left one is of one green material, and a short arrow shows that it turns slowly; its number is 0.4. The right one is pale outside with a violet heavy centre, and a longer arrow shows that it turns faster; its number is 0.3307. The same push arrow stands at both.")
+        alt="Two balls of the same size on an axis. The left one is of one green material, and a short arrow shows that it turns slowly; its number is 0.4. The right one is pale outside with a violet heavy centre, and a longer arrow shows that it turns faster; its number is 0.3307. The same push arrow runs along the front of both.")
 def two_tops(c):
     """E4, Chapter 1, fig:wtc-two-tops."""
     page(c, FULL, 2.7)
     for x, core, name, k in ((3.5, None, "the same all through", "0.4"), (10.2, Q, "heavy in the middle", "0.3307")):
         c.segment((x, 1.45), (x, 5.95), color=GREY, width=1.4, layer=BACK)
         planet(c, x, 3.65, 1.75, core, stone=0.55 if core is None else 0.82, metal=0.3)
-        arrow(c, (x - 3.0, 3.0), (x - 1.85, 3.0), colour=MELT, width=2.6)
-        words(c, x - 2.5, 3.45, "push", colour=MELT)
+        arrow(c, (x - 1.9, 2.3), (x + 0.75, 2.3), colour=MELT, width=2.6, layer=MARK)       # along the front, not at the axis
+        words(c, x - 2.45, 2.3, "push", colour=MELT)
         turn_arrow(c, x, 5.85, 0.95, 0.36, 200, 200 + (145 if core else 145 * TURN / 0.4), AIR, 2.0)
         words(c, x, 6.45, name)
         words(c, x, 0.95, f"$k = {k}$")

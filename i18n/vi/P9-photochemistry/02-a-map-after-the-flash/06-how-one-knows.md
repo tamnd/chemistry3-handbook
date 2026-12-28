@@ -24,7 +24,7 @@ Sau nhiều ánh chớp, các ô chứa một bức tranh. Các ô sớm thì ca
 Cùng một sự suy giảm tự nghĩ ra với thời gian sống 3,0 ns, nhìn bằng 50, 500 và 5000 photon. Đường kẻ là đường cong thật. Với 50 photon, bạn đoán được là nó giảm. Với 5000, bạn thấy nó giảm như thế nào.
 :::
 
-Trung bình của mọi thời gian đến là một ước lượng của $\tau$. Trong các bản ghi tự nghĩ ra của chúng tôi, đó là 3,32 ns với 50 photon, 3,13 ns với 500 và 2,96 ns với 5000. Bạn phải nghĩ nó tốt đến đâu? Một số đếm $N$ có độ tản mát là phần $1/\sqrt{N}$ (@eq:noi-share), và ở đây cũng thế: 14 phần trăm với 50 photon, 4,5 phần trăm với 500 và 1,4 phần trăm với 5000. Cả ba bản ghi đều nằm trong giới hạn này.
+Trung bình của mọi thời gian đến là một ước lượng của $\tau$. Trong các bản ghi tự nghĩ ra của chúng tôi, đó là 3,32 ns với 50 photon, 3,13 ns với 500 và 2,96 ns với 5000. Bạn có thể trông đợi nó đúng đến mức nào? Độ phân tán của một số đếm $N$, so với chính số đếm ấy, là $1/\sqrt{N}$ (@eq:noi-share), và ở đây cũng thế: 14 phần trăm với 50 photon, 4,5 phần trăm với 500 và 1,4 phần trăm với 5000. Cả ba bản ghi đều nằm trong giới hạn này.
 
 Có một cái bẫy, và là một cái bẫy đẹp. Đồng hồ dừng ở photon *đầu tiên*. Nếu sự phát sáng mạnh đến mức sau một ánh chớp có hai photon đến, photon thứ hai không được đếm. Photon thứ hai luôn là photon muộn. Vậy các thời gian muộn bị mất, và thời gian sống ra quá ngắn. Cách chữa nghe rất lạ: *làm cho ánh sáng yếu đi.* Người ta chỉnh máy sao cho chỉ khoảng một trong một trăm ánh chớp cho được một photon [@wikipediaultrafast2026], hoặc nhiều nhất là năm trong một trăm [@fratta2026]. Các ánh chớp khác bị phí đi, mà laser thì có rất nhiều.
 
@@ -42,19 +42,19 @@ trong đó $F$ là sự phát sáng mà đầu dò thấy. Đó là một đư�
 
 Để đọc, bạn không cần logarit và không cần máy tính. Hãy tìm khoảng thời gian mà đường thẳng giảm xuống còn một phần mười, rồi chia cho 2,3.
 
-Đường thẳng còn làm được nhiều hơn. Nó cho biết bạn có *một* loại phân tử ở một loại nơi chốn hay không. Một chỗ gãy nghĩa là có hai thời gian sống, hoặc có điều gì khác không ổn. Ở Bài tập 11, bạn tìm ra hai chất màu trong một cốc theo cách này.
+Đường thẳng còn làm được nhiều hơn. Nó cho biết có phải bạn chỉ có *một* loại phân tử, trong một loại môi trường, hay không. Một chỗ gãy nghĩa là có hai thời gian sống, hoặc có điều gì khác không ổn. Ở Bài tập 11, bạn tìm ra hai chất màu trong một cốc theo cách này.
 
 ## Đi theo một màu {#sec:jab-colour}
 
-Nhiều phân tử kích thích không cho ánh sáng. Làm sao đo thời gian của một triplet cứ ở trong bóng tối?
+Nhiều phân tử kích thích không cho ánh sáng. Làm sao đo thời gian của một triplet không phát sáng?
 
-Bạn nhìn màu của nó. Phía trên một phân tử kích thích là những mức khác với phía trên một phân tử ở S₀, vì thế nó nhận ánh sáng khác. Bạn đã gặp phương pháp này ở @sec:jum-two-flashes: một ánh chớp mạnh tạo ra các phân tử kích thích, và một chùm sáng thứ hai nhìn xuyên qua cốc và thấy một màu mới đến rồi đi. Khi Ronald Norrish và George Porter dựng một cái máy như thế trong những năm sau 1945, nó thấy được những gì sống một phần nghìn giây trở xuống [@porter1967]. Hai ông cùng nhận một nửa giải Nobel Hoá học năm 1967, và nửa kia thuộc về Manfred Eigen [@nobelchemistry1967]. Ngày nay, ánh chớp thứ hai có thể theo sau ánh chớp thứ nhất chỉ vài femtô giây. 180 fs của β-carotene được tìm ra bằng một phương pháp họ hàng với phương pháp này.
+Bạn nhìn màu của nó. Phía trên một phân tử kích thích là những mức khác với phía trên một phân tử ở S₀, vì thế nó nhận ánh sáng khác. Bạn đã gặp phương pháp này ở @sec:jum-two-flashes: một ánh chớp mạnh tạo ra các phân tử kích thích, và một chùm sáng thứ hai nhìn xuyên qua cốc và thấy một màu mới đến rồi đi. Khi Ronald Norrish và George Porter dựng một cái máy như thế trong những năm sau 1945, nó thấy được những gì sống một phần nghìn giây trở xuống [@porter1967]. Hai ông cùng nhận một nửa giải Nobel Hoá học năm 1967, và nửa kia thuộc về Manfred Eigen [@nobelchemistry1967]. Ngày nay, ánh chớp thứ hai có thể theo sau ánh chớp thứ nhất chỉ vài femtô giây. Con số 180 fs của β-carotene được tìm ra bằng một phương pháp họ hàng với phương pháp này.
 
 Hai phương pháp giúp nhau. Ánh sáng kể về những trạng thái phát sáng. Màu kể về những trạng thái không phát sáng.
 
 ## Hai bài báo, hai con số {#sec:jab-two-papers}
 
-Bây giờ đến phần thành thật. Chúng tôi lấy 19,2 ns cho quinine, từ bản báo cáo về một chất chuẩn trong acid loãng [@velapoldi1980]. Năm 2018, một nhóm nghiên cứu ở Na Uy thử một kính hiển vi bằng quinine sulfate trong sulfuric acid mạnh hơn, 1 mol/L. Họ tìm được 2,3 ns [@kristoffersen2018]. Hai con số khác nhau tám lần.
+Bây giờ đến phần thành thật. Chúng tôi lấy 19,2 ns cho quinine, từ bản báo cáo về một chất chuẩn trong acid loãng [@velapoldi1980]. Năm 2018, một nhóm nghiên cứu ở Na Uy thử một kính hiển vi bằng quinine sulfate trong sulfuric acid đặc hơn, 1 mol/L. Họ tìm được 2,3 ns [@kristoffersen2018]. Hai con số khác nhau tám lần.
 
 Có phải do acid không? Không. Bản báo cáo về chất chuẩn có một bảng cho câu hỏi này. Ở đó, lượng H⁺ trong sulfuric acid đi từ 0,01 đến 10 mol/L, và thời gian sống ở trong khoảng 19 đến 22 ns. Ở 1 mol/L, nó là 20,2 ns. Vậy chất lỏng không phải là lí do, và ta phải nhìn vào phép đo.
 

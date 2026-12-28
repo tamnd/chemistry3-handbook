@@ -1,1 +1,1 @@
-- Fixed: Twelve places of the Vietnamese text of Chapters 2, 3 and 4 of M2, found by the second reader.
+- Fixed: Twelve places of the Vietnamese text of Chapters 2, 3 and 4 of M2, found by the second reader, an AI agent.

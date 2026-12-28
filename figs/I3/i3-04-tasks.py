@@ -53,7 +53,7 @@ def lab(c):
 
 @figure("i3-04-summary-what-holds", size=(FULL, 2.55), aspect="auto", kind="drawing",
         alt="A table: neighbour, atoms, electrons in the two counts, and a measured number. Ethene on platinum(II) 2, 2 and 2, C to C 139.3 pm. An alkyne 2, 2 and 2, angle "
-            "161.5 degrees. Allyl 3, 3 and 4, 198 and 202 pm to nickel. Cyclobutadiene 4, 4 and 4, sides of 142.6 pm. Cp 5, 5 and 6, one line. Benzene 6, 6 and 6, 173 pm.")
+            "161.5 degrees. Allyl 3, 3 and 4, 198 and 202 pm to nickel. Cyclobutadiene 4, 4 and 4, sides of 142.6 pm. Cp that walks 1, 1 and 2, one line. Benzene 6, 6 and 6, 173 pm.")
 def summary(c):
     page(c, FULL, 2.55)
     xs = (0.2, 4.35, 6.2, 8.35)

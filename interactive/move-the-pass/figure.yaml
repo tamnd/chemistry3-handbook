@@ -4,7 +4,7 @@
 # The still picture is figs/O3/o3-06-move-the-pass.py, and Land in figs/O3/_o3_06.py is the same model.
 inputs:
   - key: d
-    label: {en: "Better leaving group: the upper edge is lower by", vi: "Nhóm rời đi tốt hơn: cạnh trên hạ xuống"}
+    label: {en: "Better leaving group: the upper edge is lower by", vi: "Nhóm rời tốt hơn: cạnh trên hạ xuống"}
     unit: "kJ/mol"
     min: 0
     max: 60

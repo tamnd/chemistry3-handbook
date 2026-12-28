@@ -10,7 +10,7 @@ One idea and four bills. A curve costs $2\gamma/r$ for each unit of volume. This
 
 1. The pressure inside a ball is higher by $2\gamma/r$, because the push on the volume pays for the new area (@thm:crv-laplace). A film has two faces, so a soap bubble has $4\gamma/r$.
 2. A small bubble has the higher pressure. Through an open tube it feeds the large one.
-3. Any face has two radii, one of them with a sign. The pressure goes with the mean curvature (@def:crv-mean-curvature).
+3. Any face has two radii, and a radius has a sign. The pressure goes with the mean curvature (@def:crv-mean-curvature).
 4. A film that is open on both sides has no pressure and bends up as much as it bends down. It is a minimal surface.
 5. A hollow neck of water has a low pressure and pulls two grains together.
 6. A small drop needs more vapour than a pond, and a hollow face needs less (@thm:crv-kelvin). The yardstick is the Kelvin length, 1 nm for water.

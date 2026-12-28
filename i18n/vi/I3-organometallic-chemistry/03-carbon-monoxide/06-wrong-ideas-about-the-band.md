@@ -17,7 +17,7 @@ Một chút ư? Giữa titanium có 2− và sắt có 2+, dải trải ra trên
 ::: misconception mis:cbo-low-is-weak (Dải thấp nghĩa là giữ lỏng)
 "Dải đã đi xuống, vậy các liên kết trong phức yếu, và carbon monoxide sắp rơi ra."
 
-Liên kết nào? Dải là của carbon và oxygen. Khi nó đi xuống thì lò xo *này* mềm hơn. Những electron làm nó mềm cũng nằm giữa carbon và kim loại, và ở đó chúng giúp ích. Trong $\ce{Cr(CO)6}$, dải thấp hơn trong ion có 1+, mà các liên kết với kim loại ngắn hơn 7 pm (@sec:cbo-two-bonds). Một dải thấp nói rằng kim loại chia sẻ nhiều.
+Liên kết nào? Dải là của carbon và oxygen. Khi nó đi xuống thì lò xo *này* mềm hơn. Những electron làm nó mềm cũng nằm giữa carbon và kim loại, và ở đó chúng giúp ích. Trong $\ce{Cr(CO)6}$, dải nằm thấp hơn so với ở ion có 1+, mà các liên kết với kim loại ngắn hơn 7 pm (@sec:cbo-two-bonds). Một dải thấp nói rằng kim loại chia sẻ nhiều.
 
 Nó không nói phải tốn bao nhiêu năng lượng để kéo một carbon monoxide ra. Không phổ nào loại này cho bạn biết điều đó.
 :::

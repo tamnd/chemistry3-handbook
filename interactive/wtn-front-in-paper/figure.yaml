@@ -19,7 +19,7 @@ readout:
     unit: "mm"
     digits: 1
   - key: speed
-    label: {en: "Speed of the front", vi: "Tốc độ của vệt nước"}
+    label: {en: "Speed of the front", vi: "Tốc độ của đầu vệt nước"}
     unit: {en: "mm/min", vi: "mm/phút"}
     digits: 1
 say:

@@ -42,7 +42,7 @@ chbFigure("ring-that-walks", (function () {
         out += text(x + 13, 224, j + 1, "middle");
       }
       out += text(327, 34, vi ? "phần thời gian đến nay" : "share of the time so far", "middle");
-      (vi ? ["ở góc có sắt", "bên cạnh", "ở xa"] : ["at the iron", "beside it", "far away"]).forEach(function (words, i) {
+      (vi ? ["ở đỉnh có sắt", "bên cạnh", "ở xa"] : ["at the iron", "beside it", "far away"]).forEach(function (words, i) {
         out += '<circle cx="' + (60 + 128 * i) + '" cy="262" r="8" fill="' + KIND[i] + '" stroke="#1a1a1a"/>' + text(74 + 128 * i, 267, words, "start");
       });
       return out;
