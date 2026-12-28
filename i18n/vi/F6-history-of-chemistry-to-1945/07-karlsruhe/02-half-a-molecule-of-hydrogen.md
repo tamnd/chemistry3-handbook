@@ -79,7 +79,7 @@ Cho biết: trên thang có 2 cho một phân tử hydrogen, các phần của h
 
 *Liệt kê các phần:* 1, 2, 3, 4, 2.
 
-*Tìm phần chung lớn nhất:* nó không thể lớn hơn 1, vì 1 là một trong các số ấy. Và 1 chia hết mọi số còn lại.
+*Tìm phần chung lớn nhất:* nó không thể lớn hơn 1, vì 1 là một trong các số ấy. Và mọi số còn lại đều là bội số nguyên của 1.
 
 *Quay sang khí tự do:* phần của nó là $2 = 2 \times 1$. Vậy một phân tử hydrogen có hai mảnh như thế.
 

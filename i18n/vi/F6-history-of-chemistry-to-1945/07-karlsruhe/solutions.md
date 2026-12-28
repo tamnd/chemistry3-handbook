@@ -17,7 +17,7 @@ X: $28{,}87 \times 0{,}59 = 17{,}0$. Y: $28{,}87 \times 1{,}52 = 43{,}9$. Ammoni
 :::
 
 ::: answer chk:krl-new-gas
-1. Trước đó: 24, vì nó chia hết 24, 48 và 72. Bây giờ: 36 không phải bội số nguyên của 24. Số lớn nhất chia hết 24, 36, 48 và 72 là 12.
+1. Trước đó: 24, vì 24, 48 và 72 đều là bội số nguyên của nó. Bây giờ: 36 không phải bội số nguyên của 24. Số lớn nhất vừa với 24, 36, 48 và 72 là 12.
 2. Chất khí có 24 đã có một nguyên tử, và bây giờ nó có hai.
 3. Phần ấy có thể sai, vì chất khí không nguyên chất hoặc vì cân kém. Hoặc chất hơi là một hỗn hợp, vì một hợp chất đã tách ra. Nếu 26 đúng, thì viên gạch tụt xuống 2, và nhà hoá học ấy đã có một phát hiện lớn. Trước hết ta nên đòi một phép đo thứ hai.
 :::
@@ -115,7 +115,7 @@ $A' = A/v$. Carbon xuống 6 với phần 18, xuống 4 với phần 8, và vẫ
 
 ::: solution exr:krl-only-downwards
 1. Nếu mọi $n_i$ có ước chung $f > 1$, thì mọi phần sẽ là bội số nguyên của $fA$. Số này lớn hơn $A$, mà $A$ đã là số lớn nhất như thế.
-2. Các phần cũ cũng phải là bội số nguyên của $A'$. Vậy $n_i A/A'$ là số nguyên với mỗi $i$. Viết $A/A' = p/q$ không có ước chung. Khi ấy $q$ chia hết $n_i p$, nên nó chia hết $n_i$, với mỗi $i$. Theo câu 1 thì chỉ có thể là $q = 1$. Vậy $A/A' = p$ là một số nguyên.
+2. Các phần cũ cũng phải là bội số nguyên của $A'$. Vậy $n_i A/A'$ là số nguyên với mỗi $i$. Viết $A/A' = p/q$ không có ước chung. Khi ấy $q$ là ước của $n_i p$, nên nó là ước của $n_i$, với mỗi $i$. Theo câu 1 thì chỉ có thể là $q = 1$. Vậy $A/A' = p$ là một số nguyên.
 3. $s = (u/v) A = (u/v)\, p A'$ phải là bội số nguyên của $A'$. Vậy $v$ là ước của $up$, và do đó $v$ là ước của $p$. Số $A' = A/p$ lớn nhất ứng với $p$ nhỏ nhất, và đó là $p = v$. Với nó thì mọi phần đều vừa: $n_i A = n_i v A'$ và $s = u A'$.
 4. $18/12 = 3/2$, vậy $12/2 = 6$. $8/12 = 2/3$, vậy $12/3 = 4$. $60/12 = 5/1$, vậy vẫn là 12.
 5. Nếu $s/A$ không phải là phân số của hai số nguyên. Khi ấy không có phần chung nào, dù nhỏ đến đâu. Một nhà hoá học sẽ không bao giờ chắc chắn được điều đó, vì phép đo nào cũng có sai số, và gần số nào cũng có một phân số. Người ấy sẽ nói rằng các phần không trông giống những viên gạch, và ý tưởng về nguyên tử không được nguyên tố này giúp gì.
@@ -179,7 +179,7 @@ Nguồn (a) nói về một người và đường về nhà của ông ấy. Ng
 
 ::: solution exr:krl-who-says-so
 1. Meyer nói về mình, và về những giờ ông đọc tập sách ở nhà. Cuốn sách đã biến một nhà hoá học thành "các nhà hoá học", và nó đã dời cảnh ấy vào hội trường.
-2. Ông đã cảm thấy gì và đó là tập sách nào là những điều người ta giữ được. Thứ tự các việc trong một ngày, từng lời chính xác và tên những người đứng gần ông thì yếu hơn. Trên giấy có cuốn sách của chính ông năm 1864, dựng trên tập sách mỏng ấy [@meyer1864]. Vậy tác động ấy không chỉ dựa vào lời ông.
+2. Cảm giác của ông lúc ấy, và đó là tập sách nào: những điều như thế người ta nhớ lâu. Thứ tự các việc trong một ngày, từng lời chính xác và tên những người đứng gần ông thì yếu hơn. Trên giấy có cuốn sách của chính ông năm 1864, dựng trên tập sách mỏng ấy [@meyer1864]. Vậy tác động ấy không chỉ dựa vào lời ông.
 3. Bản tường thuật (b). Nó nói rằng không có nghị quyết nào, và hội trường có một mong muốn về một vạch ngang qua vài chữ cái. Bức thư của Mendeleev kể về một đề nghị của uỷ ban về hai từ.
 4. Với điều người ta đã nói: bức thư, vì nó được viết sau hai ngày. Với điều đã xảy ra từ đó: bài giảng, vì năm 1860 không ai biết được. Trong bài giảng, ông đã biết phần kết của câu chuyện, và điều đó nhuộm màu những gì ông nhớ.
 5. Ví dụ: "Sau hội nghị, Lothar Meyer đọc tập sách mỏng của Cannizzaro, và về sau ông viết rằng lớp vảy đã rơi khỏi mắt ông. Bản thân hội nghị không quyết định gì về các trọng lượng nguyên tử. Năm 1889 Mendeleev nói rằng sau vài năm, chỉ có các ý tưởng của Cannizzaro đứng vững được trước sự phê bình."

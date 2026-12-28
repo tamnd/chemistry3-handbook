@@ -37,7 +37,7 @@ Bạn cần khoảng 45 phút, một cây bút chì và một máy tính bỏ t�
 | phosphorus(III) chloride | 138,5 | | | | 106,5 | 32 |
 
 1. *Kiểm tra trang sách.* Với ba hợp chất tuỳ bạn chọn, hãy cộng các phần. Hai dòng của bảng có một chỗ thiếu: dòng ammonia thiếu nguyên tố nào, và dòng arsenic(III) chloride thiếu nguyên tố nào? Thiếu bao nhiêu?
-2. *Hydrogen.* Đọc dọc theo cột. Viết số lớn nhất chia hết mọi phần. Phân tử tự do có mấy nguyên tử?
+2. *Hydrogen.* Đọc dọc theo cột. Viết số lớn nhất mà mọi phần đều là bội số nguyên của nó. Phân tử tự do có mấy nguyên tử?
 3. *Oxygen, carbon và chlorine.* Làm như vậy với từng nguyên tố. Một trong ba nguyên tố thiếu dạng tự do. Điều đó có hại gì không?
 4. *Các hiệu số.* Lấy ngón tay che hai phần nhỏ nhất của carbon, và tính hiệu số giữa các phần còn lại. Bạn có ra cùng câu trả lời không?
 5. *Nói như một người cẩn thận.* Hãy viết nốt câu này cho carbon: "Trọng lượng nguyên tử là 12 hoặc ______."

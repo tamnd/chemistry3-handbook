@@ -19,7 +19,7 @@ Mọi phần của oxygen ở trang 9 [@cannizzaro1858]. Một viên gạch là 
 ::: example ex:krl-oxygen (Nguyên tử oxygen)
 Cho biết: các phần của oxygen là 32 ở khí tự do, 16 ở nước, 16 ở oxide của carbon, 32 ở acid carbonic, 16 ở ether và 48 ở acetic acid khan. Cần tìm: số lớn nhất mà mọi phần đều là bội số nguyên của nó, và công thức của nước.
 
-*Tìm phần chung:* 16 chia hết 16, 32 và 48. Không số nào lớn hơn chia hết 16. Vậy phần chung là 16.
+*Tìm phần chung:* 16, 32 và 48 đều là bội số nguyên của 16. Một số lớn hơn thì không vừa với chính phần 16. Vậy phần chung là 16.
 
 *Khí tự do:* $32 = 2 \times 16$, hai nguyên tử.
 
@@ -49,7 +49,7 @@ Các phần của carbon ở trang 9 và trang 15 [@cannizzaro1858]. Một viên
 ::: example ex:krl-carbon (Nguyên tử carbon)
 Cho biết: các phần là 12 ở oxide của carbon, 12 ở acid carbonic, 24 ở ethylene, 24 ở alcohol, 36 ở propylene và 48 ở ether. Hơi của chính carbon thì chưa biết. Cần tìm: trọng lượng nguyên tử, và số nguyên tử trong mỗi phân tử.
 
-*Tìm phần chung:* 12 chia hết tất cả, và không số nào lớn hơn chia hết 12.
+*Tìm phần chung:* mọi phần đều là bội số nguyên của 12, và một số lớn hơn thì không vừa với chính phần 12.
 
 *Đếm:* 1, 1, 2, 2, 3 và 4 nguyên tử.
 
@@ -85,7 +85,7 @@ Và hãy nhìn xem có gì ở phía bên kia của mỗi dòng. Nếu bạn l�
 Bây giờ ta hỏi câu mà một quan toà giỏi sẽ hỏi. Bạn nói 12. Làm sao bạn biết nó không phải là 6?
 
 ::: figure fig:krl-largest {fig=f6-07-largest-not-proved width=1}
-Bốn viên gạch cho carbon: 12, 6, 4 và 3. Viên nào cũng chia hết mọi phần đã biết. Với những viên ngắn hơn, một số hàng của bức tường không bao giờ được dùng đến.
+Bốn viên gạch cho carbon: 12, 6, 4 và 3. Viên nào cũng vừa với mọi phần đã biết. Với những viên ngắn hơn, một số hàng của bức tường không bao giờ được dùng đến.
 :::
 
 Bạn không biết. Viên gạch 6 cũng vừa, và 4 và 3 cũng thế. Nếu nguyên tử là 6, thì mọi phân tử đã biết sẽ có một số chẵn nguyên tử carbon: 2, 2, 4, 4, 6, 8. Điều đó không phải là không thể. Nó chỉ là một sự tình cờ lạ lùng, cần có lí do, và danh sách càng dài thì nó càng lạ.
@@ -96,11 +96,11 @@ Vậy ta lấy số lớn nhất còn vừa, và ta nói ra là mình đã làm 
 ::: example ex:krl-one-more-compound (Một chất khí mới)
 Cho biết: các phần của carbon là 12, 24, 36 và 48. Ngày mai có người tìm ra một chất khí mà phân tử có 6 là carbon. Về sau một người khác tìm ra một chất có 60. Cần tìm: trọng lượng nguyên tử sau mỗi lần tìm ra.
 
-*Với 6:* số lớn nhất chia hết 6, 12, 24, 36 và 48 là 6. Trọng lượng nguyên tử tụt xuống một nửa, và công thức nào cũng có số nguyên tử carbon gấp đôi.
+*Với 6:* số lớn nhất vừa với 6, 12, 24, 36 và 48 là 6. Trọng lượng nguyên tử tụt xuống một nửa, và công thức nào cũng có số nguyên tử carbon gấp đôi.
 
 *Nếu là 60:* $60 = 5 \times 12$. Không có gì thay đổi.
 
-*Kiểm tra.* Con số mới phải chia hết 12 và chia hết cả phần mới. Vậy nó là 12 hoặc 12 chia cho một số nguyên: 6, 4, 3 và cứ thế. Nó không bao giờ có thể lớn hơn.
+*Kiểm tra.* Con số mới phải vừa với 12 và vừa với cả phần mới. Vậy nó là 12 hoặc 12 chia cho một số nguyên: 6, 4, 3 và cứ thế. Nó không bao giờ có thể lớn hơn.
 :::
 
 Một hợp chất mới chỉ có thể để nguyên trọng lượng, hoặc chia nó cho một số nguyên. Với carbon, điều đó chưa xảy ra. Những cách khác để đến một trọng lượng, như nhiệt dung riêng ở Chương 6 và việc cân từng nguyên tử trong thế kỉ hai mươi, cũng không cho lí do nào để nghĩ đến một mảnh nhỏ hơn.

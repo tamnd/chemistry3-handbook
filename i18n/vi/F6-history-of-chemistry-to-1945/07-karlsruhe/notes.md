@@ -42,7 +42,7 @@ Các định luật về chất khí nằm trong tập P2, còn những nguyên 
 
 ## Đọc thêm ở đâu
 
-*Sunto* có hơn 50 trang nhỏ một chút trong bản in tiếng Anh, và có thể đọc mười lăm trang đầu với một cây bút chì trong tay [@cannizzaro1858]. Bản tường thuật của hội nghị đọc như biên bản một buổi họp ở trường, và nó có vài chỗ hay: hãy tìm đoạn mà Kekulé và Cannizzaro không đồng ý với nhau phân tử là gì [@wurtz1860].
+Trong bản in tiếng Anh, *Sunto* chỉ dài hơn 50 trang khổ nhỏ, và có thể đọc mười lăm trang đầu với một cây bút chì trong tay [@cannizzaro1858]. Bản tường thuật của hội nghị đọc như biên bản một buổi họp ở trường, và nó có vài chỗ hay: hãy tìm đoạn mà Kekulé và Cannizzaro không đồng ý với nhau phân tử là gì [@wurtz1860].
 
 ## Hãy trò chuyện
 
