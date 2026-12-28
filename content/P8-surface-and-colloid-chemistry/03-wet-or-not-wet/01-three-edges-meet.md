@@ -16,7 +16,7 @@ You know this angle from the pans of E1. There it was called $\theta$ (@def:pan-
 The contact angle $\theta_\mathrm{c}$ is the angle at the rim of a drop between the solid and the surface of the liquid, measured through the liquid. The **wetting** of a solid by a liquid is named by this angle. At $\theta_\mathrm{c}=0$ the liquid spreads to a film and wets the solid completely. Below 90° it wets the solid in part. Above 90° we say that it does not wet the solid.
 :::
 
-The border at 90° is a habit of speech, but there is a reason behind it. You will see in @sec:wtn-water-climbs and in @sec:wtn-follow-the-ground that water does opposite things on the two sides of it.
+The border at 90° is a habit of speech, but there is a reason behind it. You will see in @sec:wtn-a-curve-that-pulls and in @sec:wtn-follow-the-ground that water does opposite things on the two sides of it.
 
 ::: figure fig:wtn-row-of-angles {fig=p8-03-row-of-angles width=1}
 Water on five solids. Clean glass is wetted completely. The next three angles are means from photographs of a laboratory [@saini2026], and the last one is a leaf of cabbage [@ensikat2011]. The drops are drawn as pieces of a ball, all with the same volume.

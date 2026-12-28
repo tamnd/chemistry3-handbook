@@ -36,7 +36,7 @@ Writing paper must not wet too well. A paper towel is bare cellulose, and @eq:wt
 Two kinds of grains and a bubble in water. The grain with the greasy coat shows water a large angle. It holds on to the bubble and rides up. The other grain is wetted all over and sinks. Not to scale.
 :::
 
-A mine brings up rock in which the wanted mineral is mixed with sand. Both are ground to grains, and both are heavier than water. To sort them one gives a substance that sits down on one kind only and turns its tails outwards. Then air bubbles rise through the mud. A bubble holds on to a grain if there is a contact angle, because then the edge of grain with air saves something. A grain that is wetted completely slides off the bubble. T4 shows this in full for potash (@sec:ore-sorting), and it is used for the ores of copper, lead and zinc, too [@wikipediafrothflotation2026].
+A mine brings up rock in which the wanted mineral is mixed with sand. Both are ground to grains, and both are heavier than water. To sort them one gives a substance that sits down on one kind only and turns its tails outwards. Then air bubbles rise through the mud. A bubble holds on to a grain if there is a contact angle, because then the edge of grain with air saves something. A grain that is wetted completely slides off the bubble. T4 shows this in full for potash (@sec:ore-sorting). The same way parts an ore of lead from an ore of zinc [@wikipediafrothflotation2026].
 
 So the same angle that you measure with a drop on a plate decides whether a grain of ore gets to the smelter or to the heap.
 
@@ -85,4 +85,4 @@ Table: Five trades and the tension that each of them changes.
 4. Which of the five trades uses an angle that is as small as possible?
 :::
 
-That last question on oil is worth your time. It shows that a smaller tension does not always help, and that one arrow is not the whole balance.
+The first question is worth your time. It shows that a smaller tension does not always help, and that one arrow is not the whole balance.

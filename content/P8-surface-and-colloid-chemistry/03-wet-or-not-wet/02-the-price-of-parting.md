@@ -45,7 +45,7 @@ How large is the work of adhesion of water, 72 mN/m, at 0°, 60°, 110° and 150
 :::
 
 ::: figure fig:wtn-adhesion-curve {fig=p8-03-adhesion-curve width=0.95}
-The work of adhesion of water against its contact angle. The points are the four solids of @fig:wtn-row-of-angles with a measured angle between 40 and 110°, computed from [@saini2026].
+The work of adhesion of water against its contact angle. The points are glass, acrylic glass, nylon and Teflon, computed from angles in [@saini2026].
 :::
 
 In @fig:wtn-adhesion-curve the Teflon stands at 51 mJ/m². Few smooth solids are cheaper than Teflon, and this is still a third of the full hold. To get much lower, a solid must do something that has nothing to do with its molecules. Hold on to this thought until @sec:wtn-on-the-tops.
