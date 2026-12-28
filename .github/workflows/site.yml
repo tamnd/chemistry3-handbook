@@ -4,6 +4,7 @@ name: Site
 # the links, the anchors, the text rules and the Content-Security-Policy (check_site.py and csp.py of chb). `chb check` does not see all of these faults.
 # After the build, `chb site figures` opens each moving figure in Chrome, in each language, and uses its sliders and buttons.
 #   By hand at a branch: scripts/patch-release.sh runs it on the commit of a release before the tag.
+#   By hand, tag=vX.Y.Z on main: the same as at that tag, with this file and not the old one of the tag.
 #   A tag vX.Y.Z:        the built website stays for 7 days as the artifact website-vX.Y.Z.tar.zst, so that a workstation can put it online
 #                        without a build. A tag that a workflow pushes starts no workflow, so scripts/patch-release.sh starts this one at its tag.
 # `chb site deploy` builds the website on a workstation and puts it online (docs/releasing.md).
@@ -12,12 +13,17 @@ on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: "A tag vX.Y.Z whose website this run builds and packs. Empty: the commit of the run."
+        required: false
+        default: ""
 
 permissions:
   contents: read
 
 concurrency:
-  group: site-${{ github.ref }}-${{ github.sha }} # the run at a tag does not stop the run at the branch, which has the same commit
+  group: site-${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || format('{0}-{1}', github.ref, github.sha) }} # the run at a tag does not stop the run at the branch, which has the same commit
   cancel-in-progress: true
 
 env:
@@ -27,11 +33,18 @@ env:
 jobs:
   site:
     runs-on: ubuntu-24.04
-    timeout-minutes: 180 # the build of v0.1.14 was stopped after 45 minutes: 15,000 figures are drawn, and the book grows each day
+    timeout-minutes: 350 # the same commit took 102 and 165 minutes for v0.1.17, on two machines; GitHub stops each job after 360 minutes
+    env:
+      TAG: ${{ inputs.tag || github.ref_type == 'tag' && github.ref_name || '' }} # the release that this run works for, or empty
     steps:
+      - name: Look at the form of the tag
+        if: env.TAG != ''
+        run: |
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "The tag must look like v1.2.3."; exit 1; fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: handbook
+          ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || '' }} # empty: the commit of the run
           persist-credentials: false
           fetch-depth: 0 # the version on the pages comes from the tags
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -70,16 +83,16 @@ jobs:
           path: figures.html
           retention-days: 14
       - name: Pack the website of the release
-        if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+        if: startsWith(env.TAG, 'v')
         run: |
           ref="$(jq -r .handbook_ref site/public/version.json)"
-          if [ "$ref" != "$GITHUB_REF_NAME" ]; then echo "version.json names $ref, not the tag $GITHUB_REF_NAME"; exit 1; fi
-          tar -C site --sort=name --owner=0 --group=0 --numeric-owner -cf - public | zstd -q -10 -T0 -o "website-$GITHUB_REF_NAME.tar.zst"
-          echo "website-$GITHUB_REF_NAME.tar.zst: $(find site/public -type f | wc -l) files, $(du -sm site/public | cut -f1) MB, packed $(du -m "website-$GITHUB_REF_NAME.tar.zst" | cut -f1) MB" >>"$GITHUB_STEP_SUMMARY"
+          if [ "$ref" != "$TAG" ]; then echo "version.json names $ref, not the tag $TAG"; exit 1; fi
+          tar -C site --sort=name --owner=0 --group=0 --numeric-owner -cf - public | zstd -q -10 -T0 -o "website-$TAG.tar.zst"
+          echo "website-$TAG.tar.zst: $(find site/public -type f | wc -l) files, $(du -sm site/public | cut -f1) MB, packed $(du -m "website-$TAG.tar.zst" | cut -f1) MB" >>"$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
-        if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+        if: startsWith(env.TAG, 'v')
         with:
-          path: website-${{ github.ref_name }}.tar.zst # public/, the folder that `chb site deploy` puts online
+          path: website-${{ env.TAG }}.tar.zst # public/, the folder that `chb site deploy` puts online
           archive: false # the file as it is, with its own name, and no zip around it
           if-no-files-found: error
           retention-days: 7

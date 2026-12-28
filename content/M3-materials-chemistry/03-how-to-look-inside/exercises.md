@@ -151,7 +151,7 @@ A white powder has peaks of aluminium and oxygen only. It loses 25.0 percent of 
 3. The first line stands at 18.6°. Compute its distance. The solid has layers. What could this distance be?
 4. If the cell is built like the one of alumina, with $a = \qty{314.6}{pm}$ and $c = \qty{477.0}{pm}$, where should the line 1 0 1 stand? Compare.
 5. Write the result with the words "settled", "fits" and "open".
-6. A card in an old file had this pattern under the name of the oxide [@swanson1956]. Which of the four answers would have caught the mistake?
+6. A card in an old file had the lines of the *oxide* under the name of the *hydroxide* [@swanson1956]. Somebody has a powder of the oxide, trusts this card and writes "hydroxide". Which of the other three answers would catch the mistake?
 :::
 
 ::: figure fig:lok-problem-unknown {fig=m3-03-problem-unknown-white width=1}
