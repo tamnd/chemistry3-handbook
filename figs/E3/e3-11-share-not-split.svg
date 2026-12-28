@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-11-share-not-split from figs/E3/e3-11-share-not-split.py, function share; fig:hur-share -->
-<metadata id="m3-figure">{"name": "e3-11-share-not-split", "source": "figs/E3/e3-11-share-not-split.py", "function": "share", "labels": ["fig:hur-share"], "sha256": "bee29755537c96a3e62618e6cd5d26452b3626f627fffae5bc874a29cd0fed05", "kind": "graph", "alt": "The share that is not split in percent against the pH from 2 to 8. Two curves fall from near 100 to near 0 like steps with round edges. Benzoic acid passes one half at pH 4.20, sorbic and acetic acid at pH 4.76."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-share-not-split", "source": "figs/E3/e3-11-share-not-split.py", "function": "share", "labels": ["fig:hur-share"], "sha256": "c2a7b55f5e2ce2af2748f8bfce91ff73d2dcf63560caaa9d12ffe580c25678e8", "kind": "graph", "alt": "The share that is not split in percent against the pH from 2 to 8. Two curves fall from near 100 to near 0 like steps with round edges. Benzoic acid passes one half at pH 4.20, sorbic and acetic acid at pH 4.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

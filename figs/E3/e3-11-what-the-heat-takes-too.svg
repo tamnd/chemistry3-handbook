@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-11-what-the-heat-takes-too from figs/E3/e3-11-what-the-heat-takes-too.py, function heat_takes; fig:hur-heat-takes -->
-<metadata id="m3-figure">{"name": "e3-11-what-the-heat-takes-too", "source": "figs/E3/e3-11-what-the-heat-takes-too.py", "function": "heat_takes", "labels": ["fig:hur-heat-takes"], "sha256": "101b066666978a4a289d96358f4a5610dfaa61ec5eda07eddaeb2184b4ce69cd", "kind": "graph", "alt": "How much faster than at 120 degrees, on a scale with powers of ten, from 110 to 140 degrees. A steep line for the death of a spore goes from 0.1 to 100. A flat line for the loss of vitamin C goes from 0.7 to 2.0. Both are 1 at 120 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-what-the-heat-takes-too", "source": "figs/E3/e3-11-what-the-heat-takes-too.py", "function": "heat_takes", "labels": ["fig:hur-heat-takes"], "sha256": "894e78181de085095da7be30c4e9c262909a2db5064a484180dc012fb54a5ab4", "kind": "graph", "alt": "How much faster than at 120 degrees, on a scale with powers of ten, from 110 to 140 degrees. A steep line for the death of a spore goes from 0.1 to 100. A flat line for the loss of vitamin C goes from 0.7 to 2.0. Both are 1 at 120 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

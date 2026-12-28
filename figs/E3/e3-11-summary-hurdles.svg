@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure e3-11-summary-hurdles from figs/E3/e3-11-summary-hurdles.py, function summary; fig:hur-summary -->
-<metadata id="m3-figure">{"name": "e3-11-summary-hurdles", "source": "figs/E3/e3-11-summary-hurdles.py", "function": "summary", "labels": ["fig:hur-summary"], "sha256": "46a89885a5c2491c45978e5db2b94a0199b83066c2cd7b4de3d9ae38c496f825", "kind": "drawing", "alt": "A table with five hurdles. Heat leaves a tenth after each D, as in milk, and leaves spores. Cold slows all reactions, as in a refrigerator, and leaves all cells. Little free water, as in honey, leaves spores and some moulds. Acid gets into the cell, as in pickles, and leaves microbes that stand it. A tight pack keeps new guests and air out and leaves those that hate air."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-summary-hurdles", "source": "figs/E3/e3-11-summary-hurdles.py", "function": "summary", "labels": ["fig:hur-summary"], "sha256": "58078e341571591bd6ced67bb91673fa26f410a3ad60ae55d2ce1bf8a9f9303d", "kind": "drawing", "alt": "A table with five hurdles. Heat leaves a tenth after each D, as in milk, and leaves spores. Cold slows all reactions, as in a refrigerator, and leaves all cells. Little free water, as in honey, leaves spores and some moulds. Acid gets into the cell, as in pickles, and leaves microbes that stand it. A tight pack keeps new guests and air out and leaves those that hate air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

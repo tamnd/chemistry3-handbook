@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.86pt" height="190.87pt" viewBox="0 0 361.86 190.87">
 <!-- figure e3-11-d-on-the-line from figs/E3/e3-11-d-on-the-line.py, function d_on_line; fig:hur-d-on-line -->
-<metadata id="m3-figure">{"name": "e3-11-d-on-the-line", "source": "figs/E3/e3-11-d-on-the-line.py", "function": "d_on_line", "labels": ["fig:hur-d-on-line"], "sha256": "c689e7499f13f2e4a373642a8eba451c697189f59dd6423de2e583de21561eca", "kind": "graph", "alt": "A straight line of living cells against time at 60 degrees Celsius, from one million down to ten in 22.5 minutes. Two steps are drawn at the line: down by one power of ten, and to the right by 4.5 minutes, which is D."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-d-on-the-line", "source": "figs/E3/e3-11-d-on-the-line.py", "function": "d_on_line", "labels": ["fig:hur-d-on-line"], "sha256": "fead672ee86765bb6dd328516ef3314e6435258d239c2da1e09dd8eab9e96af5", "kind": "graph", "alt": "A straight line of living cells against time at 60 degrees Celsius, from one million down to ten in 22.5 minutes. Two steps are drawn at the line: down by one power of ten, and to the right by 4.5 minutes, which is D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-11-problem-two-curves from figs/E3/e3-11-problem-two-curves.py, function two_curves; fig:hur-problem-two-curves -->
-<metadata id="m3-figure">{"name": "e3-11-problem-two-curves", "source": "figs/E3/e3-11-problem-two-curves.py", "function": "two_curves", "labels": ["fig:hur-problem-two-curves"], "sha256": "8eba5a44bc60c2a4d1f44d362e1b4e4932cc995953b597cb77856b4655b4fa79", "kind": "graph", "alt": "Living cells on a scale with powers of ten against time from 0 to 10 minutes, open rings. A falls on a straight line from a million to ten. B stays near a million for 2 minutes, then bends and falls more steeply, and is at twenty after 10 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-problem-two-curves", "source": "figs/E3/e3-11-problem-two-curves.py", "function": "two_curves", "labels": ["fig:hur-problem-two-curves"], "sha256": "a62669c1eba672d975141de224837329873f053f3c375f17f9838ce8f67c86e3", "kind": "graph", "alt": "Living cells on a scale with powers of ten against time from 0 to 10 minutes, open rings. A falls on a straight line from a million to ten. B stays near a million for 2 minutes, then bends and falls more steeply, and is at twenty after 10 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

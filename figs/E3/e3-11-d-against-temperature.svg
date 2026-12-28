@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure e3-11-d-against-temperature from figs/E3/e3-11-d-against-temperature.py, function d_against_t; fig:hur-d-against-temperature -->
-<metadata id="m3-figure">{"name": "e3-11-d-against-temperature", "source": "figs/E3/e3-11-d-against-temperature.py", "function": "d_against_t", "labels": ["fig:hur-d-against-temperature"], "sha256": "ec475b82f7527b8a240525a31e44359de841bbc75a4e43eabafade5cd13e52f5", "kind": "graph", "alt": "D in minutes on a scale with powers of ten against the temperature from 45 to 75 degrees. Five dots for Salmonella fall from 92 to 0.80 minutes and five for Listeria from 96 to 0.90 minutes. A straight line runs through each set."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-d-against-temperature", "source": "figs/E3/e3-11-d-against-temperature.py", "function": "d_against_t", "labels": ["fig:hur-d-against-temperature"], "sha256": "09e10088796d5bd82426db5b4c27a9555afa0223d6fddda53bd4a09e25fef833", "kind": "graph", "alt": "D in minutes on a scale with powers of ten against the temperature from 45 to 75 degrees. Five dots for Salmonella fall from 92 to 0.80 minutes and five for Listeria from 96 to 0.90 minutes. A straight line runs through each set."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

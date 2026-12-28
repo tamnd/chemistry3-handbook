@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-11-problem-read-z from figs/E3/e3-11-problem-read-z.py, function read_z; fig:hur-problem-read-z -->
-<metadata id="m3-figure">{"name": "e3-11-problem-read-z", "source": "figs/E3/e3-11-problem-read-z.py", "function": "read_z", "labels": ["fig:hur-problem-read-z"], "sha256": "95f99525ee139b3d0403bd82c64026668b94f74ad1d8150199a7eed22b22e77d", "kind": "graph", "alt": "D in minutes on a scale with powers of ten against the temperature from 54 to 70 degrees. Open rings lie on a straight line that passes 100 minutes at 54, 10 minutes at 60 and 1 minute at 66 degrees. Invented data."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-problem-read-z", "source": "figs/E3/e3-11-problem-read-z.py", "function": "read_z", "labels": ["fig:hur-problem-read-z"], "sha256": "cc568d5e4e046b59592a445a13ca93896c66fb0c997718eb978bde4f68ed47d0", "kind": "graph", "alt": "D in minutes on a scale with powers of ten against the temperature from 54 to 70 degrees. Open rings lie on a straight line that passes 100 minutes at 54, 10 minutes at 60 and 1 minute at 66 degrees. Invented data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

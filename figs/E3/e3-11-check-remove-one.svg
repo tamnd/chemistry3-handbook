@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure e3-11-check-remove-one from figs/E3/e3-11-check-remove-one.py, function remove; fig:hur-check-remove -->
-<metadata id="m3-figure">{"name": "e3-11-check-remove-one", "source": "figs/E3/e3-11-check-remove-one.py", "function": "remove", "labels": ["fig:hur-check-remove"], "sha256": "24b374acef0dff82b19e4ba40796745e8f4bb2bd9db8619399aed00369e0be89", "kind": "drawing", "alt": "Two rows with four hurdles each. Before: water activity 0.91, pH 4.8, a preservative, 5 degrees Celsius. After: water activity 0.96, drawn as a broken grey hurdle, and the other three as before. An invented product."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-check-remove-one", "source": "figs/E3/e3-11-check-remove-one.py", "function": "remove", "labels": ["fig:hur-check-remove"], "sha256": "14ea6ee29c73a9c849b77c62508445a91d0843b49fa1dd4e9b0099bf26f75cac", "kind": "drawing", "alt": "Two rows with four hurdles each. Before: water activity 0.91, pH 4.8, a preservative, 5 degrees Celsius. After: water activity 0.96, drawn as a broken grey hurdle, and the other three as before. An invented product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e3-11-check-warmer-shorter from figs/E3/e3-11-check-warmer-shorter.py, function warmer; fig:hur-check-warmer -->
-<metadata id="m3-figure">{"name": "e3-11-check-warmer-shorter", "source": "figs/E3/e3-11-check-warmer-shorter.py", "function": "warmer", "labels": ["fig:hur-check-warmer"], "sha256": "9596f960b9df46d61ca56b4fe8146d4992915746ddec8124eacd021d85b5e496", "kind": "graph", "alt": "Time in minutes on a scale with powers of ten against the temperature. Three open rings: P is 40 minutes at 60 degrees, Q is 3 minutes at 70 degrees, R is half a minute at 80 degrees. Invented numbers."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-check-warmer-shorter", "source": "figs/E3/e3-11-check-warmer-shorter.py", "function": "warmer", "labels": ["fig:hur-check-warmer"], "sha256": "def628ce132405a04bbf0918cb696cff733d7d3a3ac8900375f38ac7c5466ba7", "kind": "graph", "alt": "Time in minutes on a scale with powers of ten against the temperature. Three open rings: P is 40 minutes at 60 degrees, Q is 3 minutes at 70 degrees, R is half a minute at 80 degrees. Invented numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

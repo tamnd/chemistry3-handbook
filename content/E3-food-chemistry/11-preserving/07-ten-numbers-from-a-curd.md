@@ -37,10 +37,10 @@ Do your own work first. These are our numbers.
 
 - **Logarithms.** For *Salmonella* 1.96, 1.21, 0.65, 0.21 and −0.10. For *Listeria* 1.98, 1.37, 0.78, 0.37 and −0.05.
 - **The ruler.** With all five points a computed line gives 10.7 °C for *Salmonella* and 10.8 °C for *Listeria*. A line by eye can well be off by 1 °C.
-- **Without the point at 48 °C** the lines get flatter. Then $z$ is 12.1 °C for *Salmonella* and 11.3 °C for *Listeria*.
+- *Without the point at 48 °C* the lines get flatter. Then $z$ is 12.1 °C for *Salmonella* and 11.3 °C for *Listeria*.
 - **The milk.** With $z = 10.7$ °C the 30 minutes become $30 \times 10^{-9/10.7} = \qty{4.3}{min}$. With $z = 7$ °C they were 1.55 minutes. From the same half hour we get two answers that differ by nearly three.
 
-**Why 11.3?** Our line through four points gives the number of the paper. It would be easy to say that the authors left out the first point, and there would be a reason for it, because at 48 °C the standard deviation is half as large as the rate. But the paper does not say so. Its own table of values from the line has $D_{60} = \qty{7.19}{min}$, and our line through four points gives 6.6. So this is not the whole story. They may have used each of the three repetitions, or another kind of line. We do not know, and we leave it open.
+**Why 11.3?** Our line through four points gives the number of the paper. It would be easy to say that the authors left out the first point. There would be a reason for it: at 48 °C the standard deviation is half as large as the rate. But the paper does not say so. Its own table of values from the line has $D_{60} = \qty{7.19}{min}$, and our line through four points gives 6.6. So this is not the whole story. They may have used each of the three repetitions, or another kind of line. We do not know, and we leave it open.
 
 **What the data rule out.** That one more degree always takes away the same number of minutes. From 48 to 54 °C the value $D$ fell by 76 minutes, and from 65 to 70 °C by less than one.
 

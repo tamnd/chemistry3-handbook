@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-11-milk-on-the-line from figs/E3/e3-11-milk-on-the-line.py, function milk; fig:hur-milk-line -->
-<metadata id="m3-figure">{"name": "e3-11-milk-on-the-line", "source": "figs/E3/e3-11-milk-on-the-line.py", "function": "milk", "labels": ["fig:hur-milk-line"], "sha256": "4731d4d6771279e88b227c01e6ec0a5d0e00df0b6c5cf0e6acb64e24b36c602c", "kind": "graph", "alt": "Time in seconds on a scale with powers of ten against the temperature from 60 to 76 degrees. One point is 30 minutes at 63 degrees, the other one 15 seconds at 72 degrees. A solid line through the first point passes 72 degrees at 93 seconds. A dashed line goes through both points. Far under both points is a band that falls from two or three minutes to a few seconds."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-milk-on-the-line", "source": "figs/E3/e3-11-milk-on-the-line.py", "function": "milk", "labels": ["fig:hur-milk-line"], "sha256": "4a07983b77b344a080af2b11c02ca35ac320721dfd1401008aa3e92a9f8f5c11", "kind": "graph", "alt": "Time in seconds on a scale with powers of ten against the temperature from 60 to 76 degrees. One point is 30 minutes at 63 degrees, the other one 15 seconds at 72 degrees. A solid line through the first point passes 72 degrees at 93 seconds. A dashed line goes through both points. Far under both points is a band that falls from two or three minutes to a few seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

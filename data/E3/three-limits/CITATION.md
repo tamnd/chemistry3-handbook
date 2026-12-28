@@ -1,6 +1,6 @@
 # Citation
 
-`extract/limits.csv`: U.S. Food and Drug Administration, "Appendix 4: Bacterial Pathogen Growth and Inactivation", Table A-1, in *Fish and Fishery Products Hazards and Controls Guidance*, fourth edition, April 2011, <https://www.fda.gov/media/80390/download>. Book reference `fdapathogen2011`.
+`extract/limits.csv`: U.S. Food and Drug Administration, Appendix 4, Table A-1, in *Fish and Fishery Products Hazards and Controls Guidance*, fourth edition, April 2011, <https://www.fda.gov/media/80390/download>. Book reference `fdapathogen2011`.
 
 ## What it holds
 

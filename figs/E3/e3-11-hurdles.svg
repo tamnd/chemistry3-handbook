@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure e3-11-hurdles from figs/E3/e3-11-hurdles.py, function hurdles; fig:hur-hurdles -->
-<metadata id="m3-figure">{"name": "e3-11-hurdles", "source": "figs/E3/e3-11-hurdles.py", "function": "hurdles", "labels": ["fig:hur-hurdles"], "sha256": "271eb2e7c3d654dda2ad556221487d9677645845b5b0e8fb10fafa7f9ae10a07", "kind": "drawing", "alt": "A cell runs along a track from left to right toward five low hurdles: good bacteria that take the place, their acid, salt and drying, smoke at the skin, and a cool room. An arrow under the track says days on the left and weeks on the right."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-hurdles", "source": "figs/E3/e3-11-hurdles.py", "function": "hurdles", "labels": ["fig:hur-hurdles"], "sha256": "4ebf36b77495bede9e2e3ab6af189e1cc6c0ce3f39debb21a42ef3fab0ebf032", "kind": "drawing", "alt": "A cell runs along a track from left to right toward five low hurdles: good bacteria that take the place, their acid, salt and drying, smoke at the skin, and a cool room. An arrow under the track says days on the left and weeks on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

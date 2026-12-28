@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e3-11-four-causes from figs/E3/e3-11-four-causes.py, function four_causes; fig:hur-four-causes -->
-<metadata id="m3-figure">{"name": "e3-11-four-causes", "source": "figs/E3/e3-11-four-causes.py", "function": "four_causes", "labels": ["fig:hur-four-causes"], "sha256": "718cae3a4a85cfb3ca5c91d887c531ef8b8919272b8db9c8d9338a20936cbca3", "kind": "drawing", "alt": "A table with four columns. Microbes: acid, gas, slime, colours, mostly in hours to days, stopped by heat, cold, dryness and acid. Enzymes: a brown cut, in minutes to hours, stopped by heat and acid. Air: a smell of old paint, in weeks to months, stopped by a pack without oxygen. Water: soft or hard, in hours to days, stopped by a tight pack."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-four-causes", "source": "figs/E3/e3-11-four-causes.py", "function": "four_causes", "labels": ["fig:hur-four-causes"], "sha256": "2c3ca33b208a91c62fca53929fec28faa3ae522cc2dfe7def2d74677b464c3c6", "kind": "drawing", "alt": "A table with four columns. Microbes: acid, gas, slime, colours, mostly in hours to days, stopped by heat, cold, dryness and acid. Enzymes: a brown cut, in minutes to hours, stopped by heat and acid. Air: a smell of old paint, in weeks to months, stopped by a pack without oxygen. Water: soft or hard, in hours to days, stopped by a tight pack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

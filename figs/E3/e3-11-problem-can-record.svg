@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="249.67pt" viewBox="0 0 378.1 249.67">
 <!-- figure e3-11-problem-can-record from figs/E3/e3-11-problem-can-record.py, function can; fig:hur-problem-can -->
-<metadata id="m3-figure">{"name": "e3-11-problem-can-record", "source": "figs/E3/e3-11-problem-can-record.py", "function": "can", "labels": ["fig:hur-problem-can"], "sha256": "3a5ecdf4191fa11f53db194ff7a4335e12899673b28d5d50cf9e08c7346ae9f7", "kind": "graph", "alt": "Two graphs over the same time from 0 to 40 minutes. Above, the temperature in the middle of a can: 40, 62, 88, 104, 113, 117, 119, 104 and 70 degrees. Below, bars for the worth of each five minutes at 121 degrees. Only the bars at 20, 25 and 30 minutes are large, and the one at 30 minutes is the largest. Invented data."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-problem-can-record", "source": "figs/E3/e3-11-problem-can-record.py", "function": "can", "labels": ["fig:hur-problem-can"], "sha256": "5d4382d886f35d9f4adcb70106f6adb7378101c2fcbf3e1c5e8ca79b02482dde", "kind": "graph", "alt": "Two graphs over the same time from 0 to 40 minutes. Above, the temperature in the middle of a can: 40, 62, 88, 104, 113, 117, 119, 104 and 70 degrees. Below, bars for the worth of each five minutes at 121 degrees. Only the bars at 20, 25 and 30 minutes are large, and the one at 30 minutes is the largest. Invented data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

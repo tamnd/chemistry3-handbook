@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure e3-11-lab-crossed-squares from figs/E3/e3-11-lab-crossed-squares.py, function squares; fig:hur-lab-squares -->
-<metadata id="m3-figure">{"name": "e3-11-lab-crossed-squares", "source": "figs/E3/e3-11-lab-crossed-squares.py", "function": "squares", "labels": ["fig:hur-lab-squares"], "sha256": "e20d978f2526e23fbe04c47172b2f59c660a08fec63331f080dedd4e72f66d0b", "kind": "drawing", "alt": "A field of 10 rows with 20 squares. After three rounds 171 squares are crossed out and pale, and 29 are green. Under the field stand the counts 200, 100, 51 and 29, with arrows between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-lab-crossed-squares", "source": "figs/E3/e3-11-lab-crossed-squares.py", "function": "squares", "labels": ["fig:hur-lab-squares"], "sha256": "bba3d257312c98d2f3c3340c0a71be9c6a3c1a1efdc8c5bc7ae58e19a1ada17e", "kind": "drawing", "alt": "A field of 10 rows with 20 squares. After three rounds 171 squares are crossed out and pale, and 29 are green. Under the field stand the counts 200, 100, 51 and 29, with arrows between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

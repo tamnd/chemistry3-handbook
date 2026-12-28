@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.16pt" height="248.47pt" viewBox="0 0 355.16 248.47">
 <!-- figure e3-11-map-of-food from figs/E3/e3-11-map-of-food.py, function food_map; fig:hur-map -->
-<metadata id="m3-figure">{"name": "e3-11-map-of-food", "source": "figs/E3/e3-11-map-of-food.py", "function": "food_map", "labels": ["fig:hur-map"], "sha256": "d55d340d881d4f2ba6ef8fcf71a898517ef10bf12ff46932e3f69c738e8ae162", "kind": "phase-map", "alt": "A map with the water activity to the right, from 0.50 to 0.62 and from 0.80 to 1, and the pH upwards from 2 to 8. Dots: honey at 0.53 to 0.60 and pH 3.9, jam at 0.86 and about 3, a salami at 0.88 and 5.2, curd at 0.98 and 5.7, milk near 0.99 and 6.8. Five corners with a number: 1 Staphylococcus aureus at 0.83 and 4.0, 2 Listeria at 0.92 and 4.4, 3 Clostridium botulinum at 0.935 and 4.6, 4 Salmonella at 0.94 and 3.7, 5 Campylobacter at 0.987 and 4.9."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-map-of-food", "source": "figs/E3/e3-11-map-of-food.py", "function": "food_map", "labels": ["fig:hur-map"], "sha256": "60ebc31b83b626e187c28b2bb68305c6734691cdb53fdbc7d29bfe7d60a1a4d7", "kind": "phase-map", "alt": "A map with the water activity to the right, from 0.50 to 0.62 and from 0.80 to 1, and the pH upwards from 2 to 8. Dots: honey at 0.53 to 0.60 and pH 3.9, jam at 0.86 and about 3, a salami at 0.88 and 5.2, curd at 0.98 and 5.7, milk near 0.99 and 6.8. Five corners with a number: 1 Staphylococcus aureus at 0.83 and 4.0, 2 Listeria at 0.92 and 4.4, 3 Clostridium botulinum at 0.935 and 4.6, 4 Salmonella at 0.94 and 3.7, 5 Campylobacter at 0.987 and 4.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

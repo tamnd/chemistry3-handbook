@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-11-acid-through-the-wall from figs/E3/e3-11-acid-through-the-wall.py, function wall; fig:hur-acid-wall -->
-<metadata id="m3-figure">{"name": "e3-11-acid-through-the-wall", "source": "figs/E3/e3-11-acid-through-the-wall.py", "function": "wall", "labels": ["fig:hur-acid-wall"], "sha256": "62bc6dcf9077837f9129dc72df4dd21cc0c3c1db97c55405a8a724a4236dce83", "kind": "particles", "alt": "Left, outside of the cell: HA in balance with a proton and A minus. In the middle, the oily wall. An arrow takes HA through the wall. A minus stops at it, with a cross. Inside HA splits into a proton and A minus. A pump in the wall pushes protons out again and is paid for with energy."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-acid-through-the-wall", "source": "figs/E3/e3-11-acid-through-the-wall.py", "function": "wall", "labels": ["fig:hur-acid-wall"], "sha256": "35c96d70e185d2661337a3894bee1e40fe6c9c9cc92cda3eaf9047148a191a4c", "kind": "particles", "alt": "Left, outside of the cell: HA in balance with a proton and A minus. In the middle, the oily wall. An arrow takes HA through the wall. A minus stops at it, with a cross. Inside HA splits into a proton and A minus. A pump in the wall pushes protons out again and is paid for with energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

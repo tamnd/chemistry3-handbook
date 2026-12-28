@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure e3-11-cold-slows from figs/E3/e3-11-cold-slows.py, function cold; fig:hur-cold-slows -->
-<metadata id="m3-figure">{"name": "e3-11-cold-slows", "source": "figs/E3/e3-11-cold-slows.py", "function": "cold", "labels": ["fig:hur-cold-slows"], "sha256": "1668bee6ec22340b0f4934246c514bfe79f582037bca1fbab56a04f4e2db3000", "kind": "graph", "alt": "How many times faster than at 4 degrees, on a scale with powers of ten, from 4 to 35 degrees. Three lines start at 1. At 20 degrees they are at 2.0 for 30 kilojoules per mole, 3.3 for 50 and 10.7 for 100."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-cold-slows", "source": "figs/E3/e3-11-cold-slows.py", "function": "cold", "labels": ["fig:hur-cold-slows"], "sha256": "9c16f842fd67c59af2350f2c05250fc82d504c040b283637f74b4ce5db8e8eb6", "kind": "graph", "alt": "How many times faster than at 4 degrees, on a scale with powers of ten, from 4 to 35 degrees. Three lines start at 1. At 20 degrees they are at 2.0 for 30 kilojoules per mole, 3.3 for 50 and 10.7 for 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

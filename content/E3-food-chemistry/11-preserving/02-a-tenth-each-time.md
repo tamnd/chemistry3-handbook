@@ -22,7 +22,7 @@ The **decimal reduction time** $D$ of a microbe is the time at one temperature a
 
 After one $D$ there are 10 percent left, after two 1 percent, after three 0.1 percent. In general, after the time $t$ the logarithm of the share has fallen by $t/D$.
 
-::: law law:hur-survivors (Survivors of a heat treatment) {lean="none: a straight line fitted to counts of living cells, not a theorem" evidence="Márquez-González and colleagues 2022, ten sets of counts in curd"}
+::: law law:hur-survivors (Survivors of a heat treatment) {lean="none: a straight line fitted to counts of living cells, not a theorem" evidence=lab:hur-line-of-the-dead}
 At a constant temperature the number $N$ of living cells falls from $N_0$ with the time $t$ as
 
 $$ \log_{10} \frac{N}{N_0} = -\frac{t}{D} $$ {#eq:hur-survivors}

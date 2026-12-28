@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure e3-11-three-views-heated-milk from figs/E3/e3-11-three-views-heated-milk.py, function three_views; fig:hur-three-views -->
-<metadata id="m3-figure">{"name": "e3-11-three-views-heated-milk", "source": "figs/E3/e3-11-three-views-heated-milk.py", "function": "three_views", "labels": ["fig:hur-three-views"], "sha256": "1c5185879f3067574665cfd2381ecea67eaa0aeb4aff5fa295e17e0f919442fa", "kind": "three-views", "alt": "Three panels. Left, two cartons of milk, one from the cold and one from the warm shelf. In the middle, a protein of a cell as a tight ball, an arrow with the word heat, and the same chain unfolded. Right, the formula: the logarithm of N over N zero is minus t over D."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-three-views-heated-milk", "source": "figs/E3/e3-11-three-views-heated-milk.py", "function": "three_views", "labels": ["fig:hur-three-views"], "sha256": "3a752df9dffe7649d507528d65803e8725b77d4b2d17fcc80795fff8cf97be1c", "kind": "three-views", "alt": "Three panels. Left, two cartons of milk, one from the cold and one from the warm shelf. In the middle, a protein of a cell as a tight ball, an arrow with the word heat, and the same chain unfolded. Right, the formula: the logarithm of N over N zero is minus t over D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-11-doubling from figs/E3/e3-11-doubling.py, function doubling; fig:hur-doubling -->
-<metadata id="m3-figure">{"name": "e3-11-doubling", "source": "figs/E3/e3-11-doubling.py", "function": "doubling", "labels": ["fig:hur-doubling"], "sha256": "b933de9f7c989d6fe5213f3c7c4d6b285dca411949012a8c9cfb3e40ac8d2ab9", "kind": "graph", "alt": "Two graphs of the same model: 10 cells that double every 20 minutes, for 6 hours. Left, on a plain scale the curve lies on the axis until about hour 4 and then rises like a wall to 2.6 million. Right, on a scale with powers of ten it is a straight line from 10 to 2.6 million."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-doubling", "source": "figs/E3/e3-11-doubling.py", "function": "doubling", "labels": ["fig:hur-doubling"], "sha256": "125a643eba0bd65abdbfc8c5f47fd198490be8bf23b3b6816c3c84c6ae7d056e", "kind": "graph", "alt": "Two graphs of the same model: 10 cells that double every 20 minutes, for 6 hours. Left, on a plain scale the curve lies on the axis until about hour 4 and then rises like a wall to 2.6 million. Right, on a scale with powers of ten it is a straight line from 10 to 2.6 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-11-check-start-with-more from figs/E3/e3-11-check-start-with-more.py, function start; fig:hur-check-start -->
-<metadata id="m3-figure">{"name": "e3-11-check-start-with-more", "source": "figs/E3/e3-11-check-start-with-more.py", "function": "start", "labels": ["fig:hur-check-start"], "sha256": "3945c9477a2e211706d6ebda79592ac51d535ecb8edcd937b1b95e9bb1eeb47f", "kind": "graph", "alt": "Living cells against time from 0 to 24 minutes on a scale with powers of ten. Line A starts at a hundred thousand and reaches ten after 16 minutes. Line B starts at a million and reaches ten after 20 minutes. Both lines are parallel. Invented data."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-check-start-with-more", "source": "figs/E3/e3-11-check-start-with-more.py", "function": "start", "labels": ["fig:hur-check-start"], "sha256": "5b39905f7713f57461853afed548cebf0c0ec7d04df8d6a72ef93d445798ccba", "kind": "graph", "alt": "Living cells against time from 0 to 24 minutes on a scale with powers of ten. Line A starts at a hundred thousand and reaches ten after 16 minutes. Line B starts at a million and reaches ten after 20 minutes. Both lines are parallel. Invented data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

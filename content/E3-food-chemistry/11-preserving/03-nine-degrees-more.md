@@ -26,7 +26,7 @@ How steep is this? A reaction with an activation energy of 50 kJ/mol gets 1.7 ti
 
 Now we can trade time for temperature. If ten degrees with $z = 10$ °C make $D$ ten times smaller, then a tenth of the time does the same work.
 
-::: law law:hur-equal-treatments (Equal treatments) {lean="none: follows from two fitted lines, which hold only near the data" evidence="Márquez-González and colleagues 2022, D at five temperatures"}
+::: law law:hur-equal-treatments (Equal treatments) {lean="none: follows from two fitted lines, which hold only near the data" evidence=lab:hur-line-of-the-dead}
 A time $t_1$ at the temperature $T_1$ and a time $t_2$ at $T_2$ leave the same share of a microbe if
 
 $$ t_2 = t_1 \cdot 10^{(T_1 - T_2)/z} $$ {#eq:hur-equal}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure e3-11-check-power-cut from figs/E3/e3-11-check-power-cut.py, function power; fig:hur-check-power -->
-<metadata id="m3-figure">{"name": "e3-11-check-power-cut", "source": "figs/E3/e3-11-check-power-cut.py", "function": "power", "labels": ["fig:hur-check-power"], "sha256": "4028f3ae856a6a33119c924c645354ce251a40583603df6761f9e9158d5cfdfa", "kind": "graph", "alt": "Temperature in a refrigerator against the hour of the day. It is near 4 degrees until hour 6, rises to 14 degrees by hour 9, stays near 14 degrees until hour 17 and is back at 4 degrees at hour 20. Invented data."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-check-power-cut", "source": "figs/E3/e3-11-check-power-cut.py", "function": "power", "labels": ["fig:hur-check-power"], "sha256": "5be515d7219936b1702136639c0bf71ea9482966b1ac00adbb0f02d90a896072", "kind": "graph", "alt": "Temperature in a refrigerator against the hour of the day. It is near 4 degrees until hour 6, rises to 14 degrees by hour 9, stays near 14 degrees until hour 17 and is back at 4 degrees at hour 20. Invented data."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

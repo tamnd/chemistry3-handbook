@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.19pt" height="212.47pt" viewBox="0 0 359.19 212.47">
 <!-- figure e3-11-ladder-of-limits from figs/E3/e3-11-ladder-of-limits.py, function ladder; fig:hur-ladder -->
-<metadata id="m3-figure">{"name": "e3-11-ladder-of-limits", "source": "figs/E3/e3-11-ladder-of-limits.py", "function": "ladder", "labels": ["fig:hur-ladder"], "sha256": "e601178ec5c74db5653435a3d5fc97dee775ed57e020720ce4e047a26160ae05", "kind": "drawing", "alt": "Three ladders. Water activity: S. aureus 0.83, Listeria 0.92, C. botulinum 0.935, Salmonella 0.94, E. coli 0.95, Campylobacter 0.987. pH: Salmonella 3.7, S. aureus and E. coli 4.0, Listeria 4.4, C. botulinum 4.6, Campylobacter 4.9. Temperature: Listeria minus 0.4 degrees, Salmonella 5.2, E. coli 6.5, S. aureus 7, C. botulinum 10, Campylobacter 30."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-ladder-of-limits", "source": "figs/E3/e3-11-ladder-of-limits.py", "function": "ladder", "labels": ["fig:hur-ladder"], "sha256": "cd2d21ef6a6b933df179ac6969496456426497582c7e7aa548757cc5cc99fa2d", "kind": "drawing", "alt": "Three ladders. Water activity: S. aureus 0.83, Listeria 0.92, C. botulinum 0.935, Salmonella 0.94, E. coli 0.95, Campylobacter 0.987. pH: Salmonella 3.7, S. aureus and E. coli 4.0, Listeria 4.4, C. botulinum 4.6, Campylobacter 4.9. Temperature: Listeria minus 0.4 degrees, Salmonella 5.2, E. coli 6.5, S. aureus 7, C. botulinum 10, Campylobacter 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

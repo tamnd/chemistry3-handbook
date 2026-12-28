@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-11-survivors-four-temperatures from figs/E3/e3-11-survivors-four-temperatures.py, function survivors; fig:hur-survivors -->
-<metadata id="m3-figure">{"name": "e3-11-survivors-four-temperatures", "source": "figs/E3/e3-11-survivors-four-temperatures.py", "function": "survivors", "labels": ["fig:hur-survivors"], "sha256": "29580b5e7df7ccf0c248ce303e87d7eb3ac9287414fc3be79cbab4d60c369d31", "kind": "graph", "alt": "Share of living Salmonella against time from 0 to 40 minutes, on a scale with powers of ten down to one in a million. Four straight lines from 1. At 54 degrees the line has lost two and a half powers of ten after 40 minutes. At 60 degrees it reaches one in a million after 27 minutes, at 65 degrees after 10 minutes and at 70 degrees after 5 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-survivors-four-temperatures", "source": "figs/E3/e3-11-survivors-four-temperatures.py", "function": "survivors", "labels": ["fig:hur-survivors"], "sha256": "b6c9aa4dd404e7fcff96d45e0c6d9c5d04e6e5715452012dff17734d2a28762e", "kind": "graph", "alt": "Share of living Salmonella against time from 0 to 40 minutes, on a scale with powers of ten down to one in a million. Four straight lines from 1. At 54 degrees the line has lost two and a half powers of ten after 40 minutes. At 60 degrees it reaches one in a million after 27 minutes, at 65 degrees after 10 minutes and at 70 degrees after 5 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

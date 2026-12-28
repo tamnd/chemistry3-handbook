@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-11-equal-treatments from figs/E3/e3-11-equal-treatments.py, function equal; fig:hur-equal -->
-<metadata id="m3-figure">{"name": "e3-11-equal-treatments", "source": "figs/E3/e3-11-equal-treatments.py", "function": "equal", "labels": ["fig:hur-equal"], "sha256": "b26f5713ded4f0a00ddd95208ab26a132d5bd8ec9128e3e2214e322f211b70ea", "kind": "graph", "alt": "Time in minutes on a scale with powers of ten against the temperature from 45 to 75 degrees. A line falls from about 430 minutes at 48 degrees to 4 minutes at 70 degrees. Five dots near it show six times the measured D: 550, 96, 27, 9.7 and 4.8 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-equal-treatments", "source": "figs/E3/e3-11-equal-treatments.py", "function": "equal", "labels": ["fig:hur-equal"], "sha256": "739ff6b2560e597adbfb30ffbc5e7c0b34adaa02d91489f7f1ac77a6525e0032", "kind": "graph", "alt": "Time in minutes on a scale with powers of ten against the temperature from 45 to 75 degrees. A line falls from about 430 minutes at 48 degrees to 4 minutes at 70 degrees. Five dots near it show six times the measured D: 550, 96, 27, 9.7 and 4.8 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

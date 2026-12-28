@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure e3-11-error-freezing-kills from figs/E3/e3-11-error-freezing-kills.py, function freezing; fig:hur-error-freezing -->
-<metadata id="m3-figure">{"name": "e3-11-error-freezing-kills", "source": "figs/E3/e3-11-error-freezing-kills.py", "function": "freezing", "labels": ["fig:hur-error-freezing"], "sha256": "be82ef0574a8d3a96a19d492350eba20fc9806064515693988cbd68114889889", "kind": "drawing", "alt": "Two panels. Left, with a red cross: between pieces of ice all cells are grey and crossed out. Right, with a green hook: between the ice the cells rest, one of them is dead, and after an arrow with the word warm there are many living cells."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-error-freezing-kills", "source": "figs/E3/e3-11-error-freezing-kills.py", "function": "freezing", "labels": ["fig:hur-error-freezing"], "sha256": "d7a9b5a447e03edf5c19ddb4708f8c38e87f2258f020b813ef883d1cb7fa13f0", "kind": "drawing", "alt": "Two panels. Left, with a red cross: between pieces of ice all cells are grey and crossed out. Right, with a green hook: between the ice the cells rest, one of them is dead, and after an arrow with the word warm there are many living cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

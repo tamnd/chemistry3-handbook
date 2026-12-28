@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure e3-11-a-tenth-each-time from figs/E3/e3-11-a-tenth-each-time.py, function tenth; fig:hur-tenth -->
-<metadata id="m3-figure">{"name": "e3-11-a-tenth-each-time", "source": "figs/E3/e3-11-a-tenth-each-time.py", "function": "tenth", "labels": ["fig:hur-tenth"], "sha256": "ff371af432c719dc95ceeb4b769ccff10289c077ff8789797e3f5f4be7d5c7dd", "kind": "drawing", "alt": "A field of a thousand small squares, an arrow with the letter D, a field of a hundred squares, a second arrow with D, a row of ten squares, a third arrow with D, and one single square."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-a-tenth-each-time", "source": "figs/E3/e3-11-a-tenth-each-time.py", "function": "tenth", "labels": ["fig:hur-tenth"], "sha256": "d16608f81110ee50f9c9dd63bb5b3ac959090a5c83de919c5466082734cc59e1", "kind": "drawing", "alt": "A field of a thousand small squares, an arrow with the letter D, a field of a hundred squares, a second arrow with D, a row of ten squares, a third arrow with D, and one single square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

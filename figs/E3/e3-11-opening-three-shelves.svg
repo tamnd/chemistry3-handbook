@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.42pt" height="201.67pt" viewBox="0 0 374.42 201.67">
 <!-- figure e3-11-opening-three-shelves from figs/E3/e3-11-opening-three-shelves.py, function opening; fig:hur-opening -->
-<metadata id="m3-figure">{"name": "e3-11-opening-three-shelves", "source": "figs/E3/e3-11-opening-three-shelves.py", "function": "opening", "labels": ["fig:hur-opening"], "sha256": "449b6ed7931945009827ffef7614185626bfa8a11d25aa9c75b00c480342026d", "kind": "drawing", "alt": "A shelf with an open carton of milk, a closed carton of milk and a jar of honey. Under the shelf is a line of time from one day to ten years, with equal steps for equal factors. The open milk stands at some days, the closed milk from the warm shelf at some months, and the honey at years."}</metadata>
+<metadata id="m3-figure">{"name": "e3-11-opening-three-shelves", "source": "figs/E3/e3-11-opening-three-shelves.py", "function": "opening", "labels": ["fig:hur-opening"], "sha256": "28f889f7b0231523afdc1737396fef1f4bac64b78a23bf435e6d5e8576b4d71c", "kind": "drawing", "alt": "A shelf with an open carton of milk, a closed carton of milk and a jar of honey. Under the shelf is a line of time from one day to ten years, with equal steps for equal factors. The open milk stands at some days, the closed milk from the warm shelf at some months, and the honey at years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
