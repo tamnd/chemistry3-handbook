@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-04-opening-yellow-needles from figs/I3/i3-04-salt.py, function opening; fig:hap-opening -->
-<metadata id="m3-figure">{"name": "i3-04-opening-yellow-needles", "source": "figs/I3/i3-04-salt.py", "function": "opening", "labels": ["fig:hap-opening"], "sha256": "59ce79a835711643fa2db2674f7b2b51bfc692ef7188f37131980c439d453ca5", "kind": "drawing", "alt": "An old label with a double border. Left a small heap of yellow needles. An arrow goes to three small molecules of ethene, the gas that sits in them. Below stands the formula of the salt."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-opening-yellow-needles", "source": "figs/I3/i3-04-salt.py", "function": "opening", "labels": ["fig:hap-opening"], "sha256": "12a910f225d7604aff0748e09265ef95c3e9afe0c135973de44ca3f55b8b4dda", "kind": "drawing", "alt": "An old label with a double border. Left a small heap of yellow needles. An arrow goes to three small molecules of ethene, the gas that sits in them. Below stands the formula of the salt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

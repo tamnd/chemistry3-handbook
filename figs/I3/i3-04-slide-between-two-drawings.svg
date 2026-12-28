@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-04-slide-between-two-drawings from figs/I3/i3-04-arrows.py, function slide; fig:hap-slide -->
-<metadata id="m3-figure">{"name": "i3-04-slide-between-two-drawings", "source": "figs/I3/i3-04-arrows.py", "function": "slide", "labels": ["fig:hap-slide"], "sha256": "0f2373550be88bb47f4d48be42d645438716a1448109a2a62c24884f419e4781", "kind": "structure", "alt": "Three positions of a slider. At 0 the C to C distance is 133.9 pm and the hydrogen atoms lie in line. In the middle it is 142.0 pm. At the end it is 150.1 pm, a ring of three with bent hydrogen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-slide-between-two-drawings", "source": "figs/I3/i3-04-arrows.py", "function": "slide", "labels": ["fig:hap-slide"], "sha256": "f80a464167826e397f8b587a3ae7202e6e6c7d565df03f04945dceb7f73cf47c", "kind": "structure", "alt": "Three positions of a slider. At 0 the C to C distance is 133.9 pm and the hydrogen atoms lie in line. In the middle it is 142.0 pm. At the end it is 150.1 pm, a ring of three with bent hydrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

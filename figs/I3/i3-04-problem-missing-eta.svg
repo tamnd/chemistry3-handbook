@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-04-problem-missing-eta from figs/I3/i3-04-tasks.py, function problem_eta; fig:hap-problem-eta -->
-<metadata id="m3-figure">{"name": "i3-04-problem-missing-eta", "source": "figs/I3/i3-04-tasks.py", "function": "problem_eta", "labels": ["fig:hap-problem-eta"], "sha256": "a350569b70471ab869402b1a635fbff1c45fe1980a5515b33322e19e5f1c0c39", "kind": "structure", "alt": "Four cards, each with 18 electrons. A: a chain of three with cobalt and three carbon monoxide. B: a ring of seven with vanadium and three. C: a ring of four with iron and three. D: two rings of five with tungsten and two."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-problem-missing-eta", "source": "figs/I3/i3-04-tasks.py", "function": "problem_eta", "labels": ["fig:hap-problem-eta"], "sha256": "a37c9a62eab427fc3d470bad20a26f02322d59e3bb931a198e2f5dfc00cf4d7a", "kind": "structure", "alt": "Four cards, each with 18 electrons. A: a chain of three with cobalt and three carbon monoxide. B: a ring of seven with vanadium and three. C: a ring of four with iron and three. D: two rings of five with tungsten and two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

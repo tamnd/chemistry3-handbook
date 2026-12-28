@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="176.47pt" viewBox="0 0 377.9 176.47">
 <!-- figure i3-04-distance-with-its-doubt from figs/I3/i3-04-arrows.py, function distance; fig:hap-distance -->
-<metadata id="m3-figure">{"name": "i3-04-distance-with-its-doubt", "source": "figs/I3/i3-04-arrows.py", "function": "distance", "labels": ["fig:hap-distance"], "sha256": "68f821e236e5e4c61b1c8691fde19b16da309bcd11388c6df68d8a4bc7cc59da", "kind": "graph", "alt": "Five rows on a scale from 132 to 156 pm. Free ethene 133.9. Ethene on platinum 139.3 with a bar of 1.7 to each side. Ethene on nickel 141.4 with a bar of 2.0. Cyclopropane 150.1. Ethane 153.6. The two bars overlap."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-distance-with-its-doubt", "source": "figs/I3/i3-04-arrows.py", "function": "distance", "labels": ["fig:hap-distance"], "sha256": "f80a464167826e397f8b587a3ae7202e6e6c7d565df03f04945dceb7f73cf47c", "kind": "graph", "alt": "Five rows on a scale from 132 to 156 pm. Free ethene 133.9. Ethene on platinum 139.3 with a bar of 1.7 to each side. Ethene on nickel 141.4 with a bar of 2.0. Cyclopropane 150.1. Ethane 153.6. The two bars overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

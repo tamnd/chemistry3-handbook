@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.45pt" height="169.27pt" viewBox="0 0 366.45 169.27">
 <!-- figure i3-04-ring-bonds-in-turn from figs/I3/i3-04-eta.py, function turns; fig:hap-ring-bonds -->
-<metadata id="m3-figure">{"name": "i3-04-ring-bonds-in-turn", "source": "figs/I3/i3-04-eta.py", "function": "turns", "labels": ["fig:hap-ring-bonds"], "sha256": "6a8491cc5ec72411bdfcb62f7fdcabb8484c2b71528439722799c2e1026ae46e", "kind": "graph", "alt": "Six points for the bonds of the held ring, one after the other: 140.4, 141.9, 140.5, 142.3, 140.5, 141.9 pm. Long and short take turns. All lie above the line of free benzene at 139.7."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-ring-bonds-in-turn", "source": "figs/I3/i3-04-eta.py", "function": "turns", "labels": ["fig:hap-ring-bonds"], "sha256": "fd4facd8dff3c8bcdbbdfe31ac289fd364d3b3fe33360efa726be826e9ce88fb", "kind": "graph", "alt": "Six points for the bonds of the held ring, one after the other: 140.4, 141.9, 140.5, 142.3, 140.5, 141.9 pm. Long and short take turns. All lie above the line of free benzene at 139.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

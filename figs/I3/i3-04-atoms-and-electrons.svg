@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure i3-04-atoms-and-electrons from figs/I3/i3-04-eta.py, function table; fig:hap-atoms-electrons -->
-<metadata id="m3-figure">{"name": "i3-04-atoms-and-electrons", "source": "figs/I3/i3-04-eta.py", "function": "table", "labels": ["fig:hap-atoms-electrons"], "sha256": "205417c26c6714678db9f1c930a131770b7dec39146da984972da2ca9ab1e23f", "kind": "drawing", "alt": "A table with seven rows. Atoms that hold, electrons with neutral pieces, electrons with ions. Eta one: 1, 1, 2. Eta two: 2, 2, 2. Eta three: 3, 3, 4. Eta four: 4, 4, 4. Eta five: 5, 5, 6. Eta six: 6, 6, 6. Eta eight: 8, 8, 10."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-atoms-and-electrons", "source": "figs/I3/i3-04-eta.py", "function": "table", "labels": ["fig:hap-atoms-electrons"], "sha256": "fd4facd8dff3c8bcdbbdfe31ac289fd364d3b3fe33360efa726be826e9ce88fb", "kind": "drawing", "alt": "A table with seven rows. Atoms that hold, electrons with neutral pieces, electrons with ions. Eta one: 1, 1, 2. Eta two: 2, 2, 2. Eta three: 3, 3, 4. Eta four: 4, 4, 4. Eta five: 5, 5, 6. Eta six: 6, 6, 6. Eta eight: 8, 8, 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

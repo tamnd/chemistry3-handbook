@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-04-check-give-eta from figs/I3/i3-04-eta.py, function give; fig:hap-check-eta -->
-<metadata id="m3-figure">{"name": "i3-04-check-give-eta", "source": "figs/I3/i3-04-eta.py", "function": "give", "labels": ["fig:hap-check-eta"], "sha256": "6a8491cc5ec72411bdfcb62f7fdcabb8484c2b71528439722799c2e1026ae46e", "kind": "structure", "alt": "Four cards. A: a chain of three carbon atoms with manganese and four carbon monoxide. B: a chain of four with iron and three. C: a ring of seven with one corner CH2, with molybdenum and three. D: a chain of three with iron, one Cp and two."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-check-give-eta", "source": "figs/I3/i3-04-eta.py", "function": "give", "labels": ["fig:hap-check-eta"], "sha256": "fd4facd8dff3c8bcdbbdfe31ac289fd364d3b3fe33360efa726be826e9ce88fb", "kind": "structure", "alt": "Four cards. A: a chain of three carbon atoms with manganese and four carbon monoxide. B: a chain of four with iron and three. C: a ring of seven with one corner CH2, with molybdenum and three. D: a chain of three with iron, one Cp and two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

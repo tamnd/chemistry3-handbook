@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="176.47pt" viewBox="0 0 371.7 176.47">
 <!-- figure i3-04-alkene-takes from figs/I3/i3-04-arrows.py, function takes; fig:hap-alkene-takes -->
-<metadata id="m3-figure">{"name": "i3-04-alkene-takes", "source": "figs/I3/i3-04-arrows.py", "function": "takes", "labels": ["fig:hap-alkene-takes"], "sha256": "bcea8d5b5677d5422510eb274cece9b2deaf8a84519e5946c980ad1ad57f64fa", "kind": "orbital", "alt": "Seen from the side. Left platinum with a full d cloud of four lobes, shaded and white in turn. Right ethene with an empty cloud of four lobes, two at each carbon atom. A dashed line cuts both clouds in the middle. Above it shaded meets shaded, below it white meets white."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-alkene-takes", "source": "figs/I3/i3-04-arrows.py", "function": "takes", "labels": ["fig:hap-alkene-takes"], "sha256": "f80a464167826e397f8b587a3ae7202e6e6c7d565df03f04945dceb7f73cf47c", "kind": "orbital", "alt": "Seen from the side. Left platinum with a full d cloud of four lobes, shaded and white in turn. Right ethene with an empty cloud of four lobes, two at each carbon atom. A dashed line cuts both clouds in the middle. Above it shaded meets shaded, below it white meets white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

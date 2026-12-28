@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.56pt" height="169.27pt" viewBox="0 0 352.56 169.27">
 <!-- figure i3-04-alkene-gives from figs/I3/i3-04-arrows.py, function gives; fig:hap-alkene-gives -->
-<metadata id="m3-figure">{"name": "i3-04-alkene-gives", "source": "figs/I3/i3-04-arrows.py", "function": "gives", "labels": ["fig:hap-alkene-gives"], "sha256": "0f2373550be88bb47f4d48be42d645438716a1448109a2a62c24884f419e4781", "kind": "orbital", "alt": "Seen from the side. Right the two carbon atoms of ethene, one above the other, with a full cloud on both sides of their line. Left platinum with an empty cloud, drawn dashed, that points at the middle. An arrow goes from the full cloud to the empty one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-alkene-gives", "source": "figs/I3/i3-04-arrows.py", "function": "gives", "labels": ["fig:hap-alkene-gives"], "sha256": "f80a464167826e397f8b587a3ae7202e6e6c7d565df03f04945dceb7f73cf47c", "kind": "orbital", "alt": "Seen from the side. Right the two carbon atoms of ethene, one above the other, with a full cloud on both sides of their line. Left platinum with an empty cloud, drawn dashed, that points at the middle. An arrow goes from the full cloud to the empty one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

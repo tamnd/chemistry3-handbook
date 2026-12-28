@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.56pt" height="176.47pt" viewBox="0 0 363.56 176.47">
 <!-- figure i3-04-water-from-the-far-side from figs/I3/i3-04-water.py, function far; fig:hap-far-side -->
-<metadata id="m3-figure">{"name": "i3-04-water-from-the-far-side", "source": "figs/I3/i3-04-water.py", "function": "far", "labels": ["fig:hap-far-side"], "sha256": "1063910b3b138229f0bb7ba95aab74f0e15aa289b657f3dde7677bc7195f9b21", "kind": "mechanism", "alt": "Left ethene lies on palladium, which is below. Water stands above. A curved arrow goes from its free pair to the left carbon atom, and one from the double bond to the palladium. Right the oxygen sits above on the left carbon atom, and the palladium below on the right one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-water-from-the-far-side", "source": "figs/I3/i3-04-water.py", "function": "far", "labels": ["fig:hap-far-side"], "sha256": "0ab8ae160831e32728bdc676b5b329bc3c136b61929f221881d1ac059721724e", "kind": "mechanism", "alt": "Left ethene lies on palladium, which is below. Water stands above. A curved arrow goes from its free pair to the left carbon atom, and one from the double bond to the palladium. Right the oxygen sits above on the left carbon atom, and the palladium below on the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

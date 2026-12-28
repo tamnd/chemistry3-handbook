@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-04-label-in-label-out from figs/I3/i3-04-water.py, function labels; fig:hap-label-table -->
-<metadata id="m3-figure">{"name": "i3-04-label-in-label-out", "source": "figs/I3/i3-04-water.py", "function": "labels", "labels": ["fig:hap-label-table"], "sha256": "1063910b3b138229f0bb7ba95aab74f0e15aa289b657f3dde7677bc7195f9b21", "kind": "drawing", "alt": "A table with two experiments. C2D4 in H2O: the path on the metal foretells CD3CDO, the free enol foretells CHD2CDO, seen was CD3CDO. C2H4 in D2O: the path on the metal foretells CH3CHO, the free enol CH2DCHO, seen was CH3CHO."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-label-in-label-out", "source": "figs/I3/i3-04-water.py", "function": "labels", "labels": ["fig:hap-label-table"], "sha256": "0ab8ae160831e32728bdc676b5b329bc3c136b61929f221881d1ac059721724e", "kind": "drawing", "alt": "A table with two experiments. C2D4 in H2O: the path on the metal foretells CD3CDO, the free enol foretells CHD2CDO, seen was CD3CDO. C2H4 in D2O: the path on the metal foretells CH3CHO, the free enol CH2DCHO, seen was CH3CHO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

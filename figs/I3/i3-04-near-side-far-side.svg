@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i3-04-near-side-far-side from figs/I3/i3-04-water.py, function near; fig:hap-near-far -->
-<metadata id="m3-figure">{"name": "i3-04-near-side-far-side", "source": "figs/I3/i3-04-water.py", "function": "near", "labels": ["fig:hap-near-far"], "sha256": "1063910b3b138229f0bb7ba95aab74f0e15aa289b657f3dde7677bc7195f9b21", "kind": "mechanism", "alt": "Two panels. Near side: the water sits on the palladium and goes over to the ethene from below; the reading with little chloride and a little copper. Far side: the water comes from outside, from above; the reading with much chloride, or with no copper."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-near-side-far-side", "source": "figs/I3/i3-04-water.py", "function": "near", "labels": ["fig:hap-near-far"], "sha256": "0ab8ae160831e32728bdc676b5b329bc3c136b61929f221881d1ac059721724e", "kind": "mechanism", "alt": "Two panels. Near side: the water sits on the palladium and goes over to the ethene from below; the reading with little chloride and a little copper. Far side: the water comes from outside, from above; the reading with much chloride, or with no copper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ chbFigure("pair-of-platinum", (function () {
       return { angle: a, say: a <= 15 ? "plane" : a >= 75 ? "top" : "other" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 42 }, out = S.molecule({ atoms: ATOMS, bonds: [[3, 4, 1], [6, 7, 1]] }, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 37 }, out = S.molecule({ atoms: ATOMS, bonds: [[3, 4, 1], [6, 7, 1]] }, o, t.f2);
       function stick(p, q, ra, rb) {
         var d = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]);
         var e = [ra / d, 1 - rb / d].map(function (s) { return S.place([0, 1, 2].map(function (k) { return p[k] + s * (q[k] - p[k]); }), o); });

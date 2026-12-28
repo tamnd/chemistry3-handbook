@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-04-two-platinum-with-ethene from figs/I3/i3-04-salt.py, function two; fig:hap-two-platinum -->
-<metadata id="m3-figure">{"name": "i3-04-two-platinum-with-ethene", "source": "figs/I3/i3-04-salt.py", "function": "two", "labels": ["fig:hap-two-platinum"], "sha256": "59ce79a835711643fa2db2674f7b2b51bfc692ef7188f37131980c439d453ca5", "kind": "molecule-3d", "alt": "A molecule from a crystal: two platinum atoms with two chlorine atoms between them, one more chlorine at each, and an ethene at each, on opposite sides. The two carbon atoms of each ethene stand above and below the plane."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-two-platinum-with-ethene", "source": "figs/I3/i3-04-salt.py", "function": "two", "labels": ["fig:hap-two-platinum"], "sha256": "12a910f225d7604aff0748e09265ef95c3e9afe0c135973de44ca3f55b8b4dda", "kind": "molecule-3d", "alt": "A molecule from a crystal: two platinum atoms with two chlorine atoms between them, one more chlorine at each, and an ethene at each, on opposite sides. The two carbon atoms of each ethene stand above and below the plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

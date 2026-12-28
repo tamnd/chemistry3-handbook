@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-04-eta-as-a-counter from figs/I3/i3-04-eta.py, function counter; fig:hap-eta-counter -->
-<metadata id="m3-figure">{"name": "i3-04-eta-as-a-counter", "source": "figs/I3/i3-04-eta.py", "function": "counter", "labels": ["fig:hap-eta-counter"], "sha256": "30363efc256e41797d15130c47d04931264daeb2817b07c9a3b5102843daa3a0", "kind": "molecule-3d", "alt": "The same ring of five carbon atoms on a metal three times. Left one atom has a line to the metal, eta one. In the middle three atoms, eta three. Right all five, eta five."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-eta-as-a-counter", "source": "figs/I3/i3-04-eta.py", "function": "counter", "labels": ["fig:hap-eta-counter"], "sha256": "fd4facd8dff3c8bcdbbdfe31ac289fd364d3b3fe33360efa726be826e9ce88fb", "kind": "molecule-3d", "alt": "The same ring of five carbon atoms on a metal three times. Left one atom has a line to the metal, eta one. In the middle three atoms, eta three. Right all five, eta five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

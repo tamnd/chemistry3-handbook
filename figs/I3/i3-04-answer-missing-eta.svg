@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-04-answer-missing-eta from figs/I3/i3-04-tasks.py, function answer_eta; fig:hap-answer-eta -->
-<metadata id="m3-figure">{"name": "i3-04-answer-missing-eta", "source": "figs/I3/i3-04-tasks.py", "function": "answer_eta", "labels": ["fig:hap-answer-eta"], "sha256": "a350569b70471ab869402b1a635fbff1c45fe1980a5515b33322e19e5f1c0c39", "kind": "structure", "alt": "The four cards with dots. A eta three, 15 and 3. B eta seven, 11 and 7. C eta four, 14 and 4. D one ring eta five and one ring eta three with a free double bond, 10 and 5 and 3. Each sum is 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-answer-missing-eta", "source": "figs/I3/i3-04-tasks.py", "function": "answer_eta", "labels": ["fig:hap-answer-eta"], "sha256": "a37c9a62eab427fc3d470bad20a26f02322d59e3bb931a198e2f5dfc00cf4d7a", "kind": "structure", "alt": "The four cards with dots. A eta three, 15 and 3. B eta seven, 11 and 7. C eta four, 14 and 4. D one ring eta five and one ring eta three with a free double bond, 10 and 5 and 3. Each sum is 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
