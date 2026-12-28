@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p8-06-error-true-area from figs/P8/p8-06-pictures.py, function label; fig:bet-error-area -->
-<metadata id="m3-figure">{"name": "p8-06-error-true-area", "source": "figs/P8/p8-06-pictures.py", "function": "label", "labels": ["fig:bet-error-area"], "sha256": "0b412cd6d91cfc0347413ab74410618eba126b03c0cd6b267aa36a472654b18f", "kind": "drawing", "alt": "A label of a bag of powder with the words area 1092 square metres per gram. A magnifying glass over the word area shows the small print: molecules of nitrogen that fit in, times 0.162."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-error-true-area", "source": "figs/P8/p8-06-pictures.py", "function": "label", "labels": ["fig:bet-error-area"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "alt": "A label of a bag of powder with the words area 1092 square metres per gram. A magnifying glass over the word area shows the small print: molecules of nitrogen that fit in, times 0.162."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

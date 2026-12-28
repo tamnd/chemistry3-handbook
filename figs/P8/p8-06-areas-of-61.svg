@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p8-06-areas-of-61 from figs/P8/p8-06-plots.py, function spread; fig:bet-areas-of-61 -->
-<metadata id="m3-figure">{"name": "p8-06-areas-of-61", "source": "figs/P8/p8-06-plots.py", "function": "spread", "labels": ["fig:bet-areas-of-61"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "Eight solids with a point for the mean of the laboratories and a bar for the distance from the lowest to the highest result. The bars go from 356 square metres per gram for Zeolite-13X to 7584 for NU-1104."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-areas-of-61", "source": "figs/P8/p8-06-plots.py", "function": "spread", "labels": ["fig:bet-areas-of-61"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "Eight solids with a point for the mean of the laboratories and a bar for the distance from the lowest to the highest result. The bars go from 356 square metres per gram for Zeolite-13X to 7584 for NU-1104."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="190.87pt" viewBox="0 0 375.27 190.87">
 <!-- figure p8-06-negative-c from figs/P8/p8-06-plots.py, function negative; fig:bet-negative-c -->
-<metadata id="m3-figure">{"name": "p8-06-negative-c", "source": "figs/P8/p8-06-plots.py", "function": "negative", "labels": ["fig:bet-negative-c"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "Left: the zeolite in the straight form, with points from 0.05 to 0.30 on a line. Right: the corner near zero, much larger. The line meets the upright axis at minus 0.0023, below zero."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-negative-c", "source": "figs/P8/p8-06-plots.py", "function": "negative", "labels": ["fig:bet-negative-c"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "Left: the zeolite in the straight form, with points from 0.05 to 0.30 on a line. Right: the corner near zero, much larger. The line meets the upright axis at minus 0.0023, below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

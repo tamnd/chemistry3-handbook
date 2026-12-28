@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p8-06-water-in-food from figs/P8/p8-06-plots.py, function water; fig:bet-water-in-food -->
-<metadata id="m3-figure">{"name": "p8-06-water-in-food", "source": "figs/P8/p8-06-plots.py", "function": "water", "labels": ["fig:bet-water-in-food"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "Water on a biscuit against the water activity. The model curve and a BET curve agree up to 0.4. Then the BET curve climbs far above the model."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-water-in-food", "source": "figs/P8/p8-06-plots.py", "function": "water", "labels": ["fig:bet-water-in-food"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "Water on a biscuit against the water activity. The model curve and a BET curve agree up to 0.4. Then the BET curve climbs far above the model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

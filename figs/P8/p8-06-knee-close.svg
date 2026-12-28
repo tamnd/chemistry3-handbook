@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p8-06-knee-close from figs/P8/p8-06-plots.py, function knee; fig:bet-knee-close -->
-<metadata id="m3-figure">{"name": "p8-06-knee-close", "source": "figs/P8/p8-06-plots.py", "function": "knee", "labels": ["fig:bet-knee-close"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "The first part of the silica curve up to a relative pressure of 0.4. Three places on the round bend are marked, at 1.6, 1.9 and 2.3 millimoles per gram."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-knee-close", "source": "figs/P8/p8-06-plots.py", "function": "knee", "labels": ["fig:bet-knee-close"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "The first part of the silica curve up to a relative pressure of 0.4. Three places on the round bend are marked, at 1.6, 1.9 and 2.3 millimoles per gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

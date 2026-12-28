@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-06-hole-with-room-for-two from figs/P8/p8-06-pictures.py, function hole; fig:bet-hole -->
-<metadata id="m3-figure">{"name": "p8-06-hole-with-room-for-two", "source": "figs/P8/p8-06-pictures.py", "function": "hole", "labels": ["fig:bet-hole"], "sha256": "0b412cd6d91cfc0347413ab74410618eba126b03c0cd6b267aa36a472654b18f", "kind": "particles", "alt": "Three gaps between grey walls. In the wide one there are a first and a second layer on the floor and room above. In the gap of 0.9 nanometres each wall has one layer and they touch. In the gap of 0.5 nanometres one row of molecules touches both walls."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-hole-with-room-for-two", "source": "figs/P8/p8-06-pictures.py", "function": "hole", "labels": ["fig:bet-hole"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "particles", "alt": "Three gaps between grey walls. In the wide one there are a first and a second layer on the floor and room above. In the gap of 0.9 nanometres each wall has one layer and they touch. In the gap of 0.5 nanometres one row of molecules touches both walls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

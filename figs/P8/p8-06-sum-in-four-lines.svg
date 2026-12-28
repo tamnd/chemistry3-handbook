@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-06-sum-in-four-lines from figs/P8/p8-06-pictures.py, function four_lines; fig:bet-four-lines -->
-<metadata id="m3-figure">{"name": "p8-06-sum-in-four-lines", "source": "figs/P8/p8-06-pictures.py", "function": "four_lines", "labels": ["fig:bet-four-lines"], "sha256": "0b412cd6d91cfc0347413ab74410618eba126b03c0cd6b267aa36a472654b18f", "kind": "drawing", "alt": "Four cards in a row. Points give slope 0.429 and cut 0.022. One over their sum is 2.22 millimoles per gram. Times 97.6 this gives 217 square metres per gram. One plus slope over cut gives C, 20.8."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-sum-in-four-lines", "source": "figs/P8/p8-06-pictures.py", "function": "four_lines", "labels": ["fig:bet-four-lines"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "alt": "Four cards in a row. Points give slope 0.429 and cut 0.022. One over their sum is 2.22 millimoles per gram. Times 97.6 this gives 217 square metres per gram. One plus slope over cut gives C, 20.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

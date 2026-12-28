@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="190.87pt" viewBox="0 0 374.56 190.87">
 <!-- figure p8-06-straight-form from figs/P8/p8-06-plots.py, function form; fig:bet-straight-form -->
-<metadata id="m3-figure">{"name": "p8-06-straight-form", "source": "figs/P8/p8-06-plots.py", "function": "form", "labels": ["fig:bet-straight-form"], "sha256": "c3542d5ed7a33f9a1c804637b553498cc3c5f3cf835e1c983ddbf6d38ff8f42f", "kind": "graph", "alt": "x divided by n times one minus x, against x, for silica. Nine points between 0.05 and 0.30 lie on a straight line that meets the upright axis at 0.022. Points after 0.35 lie above the line."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-straight-form", "source": "figs/P8/p8-06-plots.py", "function": "form", "labels": ["fig:bet-straight-form"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "alt": "x divided by n times one minus x, against x, for silica. Nine points between 0.05 and 0.30 lie on a straight line that meets the upright axis at 0.022. Points after 0.35 lie above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

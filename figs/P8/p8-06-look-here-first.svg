@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure p8-06-look-here-first from figs/P8/p8-06-pictures.py, function first; fig:bet-look -->
-<metadata id="m3-figure">{"name": "p8-06-look-here-first", "source": "figs/P8/p8-06-pictures.py", "function": "first", "labels": ["fig:bet-look"], "sha256": "0b412cd6d91cfc0347413ab74410618eba126b03c0cd6b267aa36a472654b18f", "kind": "particles", "alt": "A row of seats. One molecule lands on a free seat and one lands on a molecule that already sits."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-look-here-first", "source": "figs/P8/p8-06-pictures.py", "function": "first", "labels": ["fig:bet-look"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "particles", "alt": "A row of seats. One molecule lands on a free seat and one lands on a molecule that already sits."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

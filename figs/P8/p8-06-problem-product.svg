@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-06-problem-product from figs/P8/p8-06-problems.py, function product; fig:bet-problem-product -->
-<metadata id="m3-figure">{"name": "p8-06-problem-product", "source": "figs/P8/p8-06-problems.py", "function": "product", "labels": ["fig:bet-problem-product"], "sha256": "2fd4c2a58a432aba0d199e4673a21d36b09c8eda5485f061cca070f50f4a25bd", "kind": "graph", "alt": "n times one minus x against x for nine points. It climbs from 4.2 to a top of 5.55 at 0.11 and falls to 4.6 at 0.30. Three bars below mark window P from 0.01 to 0.11, Q from 0.05 to 0.24 and R from 0.14 to 0.30."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-problem-product", "source": "figs/P8/p8-06-problems.py", "function": "product", "labels": ["fig:bet-problem-product"], "sha256": "5027e68c08a1c0ec222ab39b16093897c70c56ff95b247ee4ad4c02abd7f2dea", "kind": "graph", "alt": "n times one minus x against x for nine points. It climbs from 4.2 to a top of 5.55 at 0.11 and falls to 4.6 at 0.30. Three bars below mark window P from 0.01 to 0.11, Q from 0.05 to 0.24 and R from 0.14 to 0.30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

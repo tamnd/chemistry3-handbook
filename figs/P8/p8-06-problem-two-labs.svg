@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p8-06-problem-two-labs from figs/P8/p8-06-problems.py, function two_labs; fig:bet-problem-two-labs -->
-<metadata id="m3-figure">{"name": "p8-06-problem-two-labs", "source": "figs/P8/p8-06-problems.py", "function": "two_labs", "labels": ["fig:bet-problem-two-labs"], "sha256": "2fd4c2a58a432aba0d199e4673a21d36b09c8eda5485f061cca070f50f4a25bd", "kind": "graph", "alt": "The carbon in the straight form up to 0.12. The line of laboratory L goes through the points up to 0.02 and then runs above the points. The line of laboratory M goes through all points up to 0.093."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-problem-two-labs", "source": "figs/P8/p8-06-problems.py", "function": "two_labs", "labels": ["fig:bet-problem-two-labs"], "sha256": "5027e68c08a1c0ec222ab39b16093897c70c56ff95b247ee4ad4c02abd7f2dea", "kind": "graph", "alt": "The carbon in the straight form up to 0.12. The line of laboratory L goes through the points up to 0.02 and then runs above the points. The line of laboratory M goes through all points up to 0.093."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p8-06-summary-bet from figs/P8/p8-06-pictures.py, function summary; fig:bet-summary -->
-<metadata id="m3-figure">{"name": "p8-06-summary-bet", "source": "figs/P8/p8-06-pictures.py", "function": "summary", "labels": ["fig:bet-summary"], "sha256": "0b412cd6d91cfc0347413ab74410618eba126b03c0cd6b267aa36a472654b18f", "kind": "drawing", "alt": "Four pictures in a row: a curve with a knee, towers of molecules, a straight line with a window, and a card with an area and the choices that made it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-summary-bet", "source": "figs/P8/p8-06-pictures.py", "function": "summary", "labels": ["fig:bet-summary"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "alt": "Four pictures in a row: a curve with a knee, towers of molecules, a straight line with a window, and a card with an area and the choices that made it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
