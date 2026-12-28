@@ -10,6 +10,8 @@ The colours of an orbital show its sign, and its edge is a sketch. A curve is co
 
 The text has the licence CC BY-NC-SA 4.0: share it and change it, name the source, do not sell it, and pass it on under the same terms.
 
+The places of the atoms of quartz in Chapter 3 come under the terms of their record and not under the licence of this book. It is entry 9013321 of the Crystallography Open Database, from the article of S. M. Antao and others, *The Canadian Mineralogist* 46, 2008, 1501. The file of such a record says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
+
 ## The data
 
 Most tables of this volume can be found by counting. So a program counted them, and nobody had to copy them from a book. Every folder in `data/F7` has this program, and you can run it.

@@ -1,0 +1,35 @@
+title: Sulfuric Acid
+budget: 40
+concepts: [contact-process, interstage-absorption, heat-integration]
+figures:
+  - t4-06-opening-where-is-it
+  - t4-06-three-views-contact
+  - t4-06-uses-in-percent
+  - t4-06-sources-of-sulfur
+  - t4-06-lead-platinum-vanadium
+  - t4-06-three-steps
+  - t4-06-check-which-step
+  - t4-06-share-against-temperature
+  - t4-06-move-the-gas
+  - t4-06-melt-on-a-grain
+  - t4-06-why-not-200
+  - t4-06-one-bed
+  - t4-06-staircase
+  - t4-06-build-the-stairs
+  - t4-06-check-hotter-start
+  - t4-06-tower-cut-open
+  - t4-06-take-it-away
+  - t4-06-stairs-with-a-jump
+  - t4-06-why-not-water
+  - t4-06-chimney-then-and-now
+  - t4-06-heat-by-temperature
+  - t4-06-match-the-streams
+  - t4-06-slide-one-line
+  - t4-06-one-tonne-of-acid
+  - t4-06-lab-stairs-on-paper
+  - t4-06-error-cooler-wastes
+  - t4-06-problem-metal-works
+  - t4-06-summary-stairs-and-steam
+sims: []
+data: [T4/sulfur-sources]
+sources: [epaap421995, epaso22026, heatispower2026, nioshh2s, njsulfuricacid2016, njsulfurtrioxide2008, ober2002, usgsds140, usgssulfur2025, wikipediacontactprocess2026, wikipedialeadchamber2026, wikipediasulfuricacid2026, wikipediavanadiumoxide2026]

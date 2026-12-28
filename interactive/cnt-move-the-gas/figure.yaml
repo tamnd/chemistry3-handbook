@@ -1,0 +1,47 @@
+# T4, chapter 6. The conversion at equilibrium for SO2 + 1/2 O2 = SO3 at 1 bar, for a gas with the shares s and o in percent.
+# K comes from the enthalpies, entropies and heat capacities at 25 °C, and the gases are ideal, as in figs/T4/_t4_numbers.py. The equation
+# x / (1 - x) = K sqrt((o - s x / 2) / (1 - s x / 2)) is solved by halving. The grey curve is the gas of the chapter.
+# The still picture is figs/T4/t4-06-move-the-gas.
+inputs:
+  - key: s
+    label: {en: "Sulfur dioxide in percent", vi: "Lưu huỳnh đioxit, %"}
+    min: 3
+    max: 14
+    step: 1
+    start: 5
+  - key: o
+    label: {en: "Oxygen in percent", vi: "Oxy, %"}
+    min: 8
+    max: 18
+    step: 1
+    start: 16
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: 400
+    max: 700
+    step: 10
+    start: 600
+readout:
+  - key: conversion
+    label: {en: "Conversion in percent", vi: "Độ chuyển hóa, %"}
+    digits: 1
+  - key: ratio
+    label: {en: "Oxygen for each SO₂", vi: "Số oxy cho mỗi SO₂"}
+    digits: 2
+say:
+  usual:
+    en: "The reaction needs half an oxygen molecule for each dioxide. This gas has more, and the curve is high."
+    vi: "Mỗi phân tử đioxit cần nửa phân tử oxy. Khí này có nhiều hơn, và đường cong nằm cao."
+  little:
+    en: "There is hardly more oxygen than the reaction needs. The curve sinks."
+    vi: "Oxy chỉ hơn mức phản ứng cần một chút. Đường cong hạ xuống."
+  much:
+    en: "Much oxygen for each dioxide. The curve is higher, but there is little to make acid from."
+    vi: "Rất nhiều oxy cho mỗi phân tử đioxit. Đường cong cao hơn, nhưng có ít chất để làm axit."
+checks:
+  - in: {s: 5, o: 16, t: 600}
+    out: {conversion: 75.9275133764101, ratio: 3.2, say: much}
+  - in: {s: 10, o: 11, t: 600}
+    out: {conversion: 69.88038550493678, ratio: 1.1, say: usual}
+  - in: {s: 14, o: 8, t: 500}
+    out: {conversion: 87.62630228030197, ratio: 0.5714285714285714, say: little}

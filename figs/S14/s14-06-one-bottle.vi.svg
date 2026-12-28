@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="203.12pt" viewBox="0 0 311.12 203.12">
 <!-- figure s14-06-one-bottle from figs/S14/s14-06-one-bottle.py, function bottle; fig:shp-one-bottle -->
-<metadata id="m3-figure">{"name": "s14-06-one-bottle", "source": "figs/S14/s14-06-one-bottle.py", "function": "bottle", "labels": ["fig:shp-one-bottle"], "sha256": "ec5596a773f321dd1c29545969713fefda61cfe0170adb893268261ba9b89116", "kind": "molecule-3d", "sidecar": "eb434145fa278a7ad795eb2565f32e2ac01a5bbd173031c38386afc4cd978ceb", "alt": "Above, one model of dichloromethane from two sides, with an arrow that says turn. Below, the flat drawing that each view gives: in the left one the two Cl are neighbours, in the right one they are across from each other."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-one-bottle", "source": "figs/S14/s14-06-one-bottle.py", "function": "bottle", "labels": ["fig:shp-one-bottle"], "sha256": "f85b77f805e878424078bd4a5ed52cf19f7717ed983e2dd48dec0a53efd3bf4e", "kind": "molecule-3d", "sidecar": "eb434145fa278a7ad795eb2565f32e2ac01a5bbd173031c38386afc4cd978ceb", "alt": "Above, one model of dichloromethane from two sides, with an arrow that says turn. Below, the flat drawing that each view gives: in the left one the two Cl are neighbours, in the right one they are across from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

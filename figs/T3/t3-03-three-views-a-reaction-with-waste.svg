@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
-<!-- figure t3-03-three-views-a-reaction-with-waste from figs/T3/t3-03-three-views-a-reaction-with-waste.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t3-03-three-views-a-reaction-with-waste", "source": "figs/T3/t3-03-three-views-a-reaction-with-waste.py", "function": "views", "labels": [], "sha256": "6a1d278bf6e7876cd8d8405e0e79605bd6beec7078949ceb932a27d22b1dbbcf", "kind": "three-views", "alt": "Three boxes. You see: a glass of water with a tablet at the bottom and bubbles that rise and leave. The particles: one large body with three sodium ions stays in the water, three molecules of carbon dioxide and three of water leave it. The symbols: citric acid and three sodium hydrogencarbonate give sodium citrate, and three carbon dioxide and three water in ochre. Below: 444 grams go in, 258 are product, 186 leave."}</metadata>
+<!-- figure t3-03-three-views-a-reaction-with-waste from figs/T3/t3-03-three-views-a-reaction-with-waste.py, function views; fig:cta-three-views -->
+<metadata id="m3-figure">{"name": "t3-03-three-views-a-reaction-with-waste", "source": "figs/T3/t3-03-three-views-a-reaction-with-waste.py", "function": "views", "labels": ["fig:cta-three-views"], "sha256": "6a1d278bf6e7876cd8d8405e0e79605bd6beec7078949ceb932a27d22b1dbbcf", "kind": "three-views", "alt": "Three boxes. You see: a glass of water with a tablet at the bottom and bubbles that rise and leave. The particles: one large body with three sodium ions stays in the water, three molecules of carbon dioxide and three of water leave it. The symbols: citric acid and three sodium hydrogencarbonate give sodium citrate, and three carbon dioxide and three water in ochre. Below: 444 grams go in, 258 are product, 186 leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

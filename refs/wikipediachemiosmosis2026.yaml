@@ -1,0 +1,11 @@
+key: wikipediachemiosmosis2026
+type: web
+title: "Chemiosmosis"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Chemiosmosis
+accessed: 2026-12-26
+open: true
+note: "The proposal of 1961, how it was received, the voltage of a mitochondrion, and the price of ATP inside it. One sentence of the page, that at least 460 mV are needed, does not fit its own example, and we do not use it. The papers that the page cites were not opened."
+uses:
+  B2/11: "The idea of 1961, and the size of the voltage."

@@ -67,6 +67,21 @@
   dim: M L^-3
   unit: kg/m^3
   home: E3/09-flavour
+- symbol: K_\mathrm{fw}
+  name: ratio of fat and water
+  dim: 1
+  unit: 1
+  home: E3/09-flavour
+- symbol: c_\mathrm{air}
+  name: concentration of the odorant in the air
+  dim: M L^-3
+  unit: kg/m^3
+  home: E3/09-flavour
+- symbol: c_\mathrm{water}
+  name: concentration of the odorant free in the water
+  dim: M L^-3
+  unit: kg/m^3
+  home: E3/09-flavour
 - symbol: \gamma
   name: interface tension
   dim: M T^-2

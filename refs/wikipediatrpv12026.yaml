@@ -1,0 +1,11 @@
+key: wikipediatrpv12026
+type: web
+title: "TRPV1"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/TRPV1
+accessed: 2026-12-27
+open: true
+note: "Read in parts: what opens this channel."
+uses:
+  E3/09: "What opens this channel."

@@ -43,6 +43,8 @@ The data labs and some figures use lists and measurements of other people. Each 
 | `ten-labels` | ten words from lists of ingredients, and what each of them is | 9 | PubChem, of the U.S. National Library of Medicine |
 | `werner-miolati-1894` | how well solutions of complexes carry a current | 4 | [@wernermiolati1894] |
 
+The places of the atoms of acetic acid in `acetate-bonds` come under the terms of their record and not under the licence of this book. It is entry 2008187 of the Crystallography Open Database, from the article of R. Boese, D. Bläser, R. Latz and A. Bäumen, *Acta Crystallographica C* 55, 1999. The file of such a record says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
+
 People whom nobody sees keep most of these lists in order. They correct a record of PubChem, send a crystal to an open database, or add the word for lead in their own language. If you find an error in such a list, tell them. It is a good first work for a chemist.
 
 ## The words

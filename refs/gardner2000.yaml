@@ -1,0 +1,13 @@
+key: gardner2000
+type: article
+authors: ["Timothy S. Gardner", "Charles R. Cantor", "James J. Collins"]
+title: "Construction of a genetic toggle switch in Escherichia coli"
+journal: "Nature"
+volume: "403"
+year: 2000
+pages: "339-342"
+doi: 10.1038/35002131
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/10: "Two genes that hold each other down have two lasting states."

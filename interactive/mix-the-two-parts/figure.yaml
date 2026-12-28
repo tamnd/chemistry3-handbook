@@ -1,0 +1,64 @@
+# B2, chapter 11, section 2. The two parts of the push on H⁺, at 37 °C: push = voltage + 2.303 RT/F × (pH where H⁺ arrives - pH where it starts).
+# The voltage counts as positive when the side where H⁺ arrives is negative. The still picture is figs/B2/b2-11-one-force-two-parts.py. Its two lower
+# bars are for 25 °C, so they are a little shorter than here. R = 8.314462618 J/(mol K), F = 96485.33212 C/mol, T = 310.15 K.
+inputs:
+  - key: volt
+    label: {en: "Voltage, negative where H⁺ arrives", vi: "Điện áp, phía H⁺ đến mang điện âm"}
+    unit: "mV"
+    min: 0
+    max: 200
+    step: 5
+    start: 150
+  - key: start
+    label: {en: "pH where H⁺ starts", vi: "pH ở nơi H⁺ xuất phát"}
+    min: 4
+    max: 8.5
+    step: 0.1
+    start: 7.3
+  - key: arrive
+    label: {en: "pH where H⁺ arrives", vi: "pH ở nơi H⁺ đến"}
+    min: 4
+    max: 8.5
+    step: 0.1
+    start: 7.8
+readout:
+  - key: crowd
+    label: {en: "What the pH is worth", vi: "Phần đóng góp của pH"}
+    unit: "mV"
+    digits: 0
+  - key: push
+    label: {en: "The whole push", vi: "Toàn bộ lực đẩy"}
+    unit: "mV"
+    digits: 0
+  - key: energy
+    label: {en: "Worth of one mole of H⁺", vi: "Giá trị của một mol H⁺"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  volt:
+    en: "Most of the push is voltage. It is so in a mitochondrion."
+    vi: "Phần lớn lực đẩy là điện áp. Trong ti thể cũng vậy."
+  crowd:
+    en: "Most of the push is pH. It is so in the acid bath, and in a leaf in the light."
+    vi: "Phần lớn lực đẩy là pH. Trong bể acid và trong chiếc lá dưới ánh sáng cũng vậy."
+  against:
+    en: "The pH pushes back, but the voltage is stronger. H⁺ gets only what is left."
+    vi: "pH đẩy ngược lại, nhưng điện áp mạnh hơn. H⁺ chỉ còn được phần chênh lệch."
+  none:
+    en: "The two parts cancel, or both are zero. Nothing pushes, and a wheel in the wall would only shake."
+    vi: "Hai phần triệt tiêu nhau, hoặc cả hai bằng 0. Không có gì đẩy, và bánh xe trong vách chỉ rung lắc."
+  back:
+    en: "The sum points the other way. H⁺ would run back to where it started."
+    vi: "Tổng hướng theo chiều ngược lại. H⁺ sẽ chạy về nơi nó xuất phát."
+# Computed a second time in Python without volts: RT ln(ratio of the two crowds) plus the charge times the voltage, then divided by F.
+checks:
+  - in: {volt: 150, start: 7.3, arrive: 7.8}
+    out: {crowd: 30.770203429526283, push: 180.77020342952625, energy: 17.441673115297807, say: volt}
+  - in: {volt: 0, start: 4, arrive: 8}
+    out: {crowd: 246.16162743621032, push: 246.1616274362103, energy: 23.750986378382457, say: crowd}
+  - in: {volt: 100, start: 7.5, arrive: 7}
+    out: {crowd: -30.770203429526283, push: 69.22979657047372, energy: 6.679659914702195, say: against}
+  - in: {volt: 50, start: 8, arrive: 6}
+    out: {crowd: -123.08081371810513, push: -73.08081371810512, energy: -7.051226583191225, say: back}
+  - in: {volt: 0, start: 7, arrive: 7}
+    out: {crowd: 0, push: 0, energy: 0, say: none}

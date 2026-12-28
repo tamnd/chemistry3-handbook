@@ -8,6 +8,8 @@ This volume has no photograph. Programs of the book drew every picture, and each
 
 The text has the licence CC BY-NC-SA 4.0: share it and change it, name the source, do not sell it, and pass it on under the same terms.
 
+The places of the atoms of the ring round potassium in Chapter 12 come under the terms of their record and not under the licence of this book. It is entry 2013646 of the Crystallography Open Database, from the article of I. Pantenburg and I. Müller, *Acta Crystallographica C* 59, 2003, m427. The file of such a record says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
+
 ## The data
 
 The data labs use measurements of other people. Each set stands in `data/A1` with a script that gets it or checks it, the licence that we read, and a note on its errors.

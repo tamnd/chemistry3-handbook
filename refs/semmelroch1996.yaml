@@ -1,0 +1,14 @@
+key: semmelroch1996
+type: article
+authors: [Peter Semmelroch, Werner Grosch]
+title: "Studies on Character Impact Odorants of Coffee Brews"
+journal: "Journal of Agricultural and Food Chemistry"
+volume: 44
+number: 2
+year: 1996
+pages: "537-543"
+doi: 10.1021/jf9505988
+open: false
+note: "Only the abstract was read. It has 22 odorants of the brew, and the share that goes from the powder to the water: 75 to 100 percent of the polar ones, 10 to 25 percent of the nonpolar ones."
+uses:
+  E3/09: "How much of an odorant goes from the powder into the cup."

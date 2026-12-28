@@ -32,7 +32,7 @@ X has thick noise. The shape of the band is there, but a small line would be los
 | 3 | nitrous oxide | the narrowest teeth of the list | hole near 2563, a bit below twice 1285 |
 | 4 | water | no order at all | the field around 3756 |
 | 5 | hydrogen bromide | hole near 2559 | $\tilde B_0$ = 8.35, so 142 pm |
-| 6 | oxygen | first tooth at 3.37 steps: every second one is missing | $\tilde B$ = 1.43, so 121 pm |
+| 6 | oxygen | a line through all ten teeth starts at 3.29 steps, near 3.25: every second one is missing | $\tilde B$ = 1.43, so 121 pm |
 
 For strip 4 the second witness is weak, because "no order" and "this field" are both only signs of water. The strong band at 1595 would be a good one, and the strip does not show it. For strip 6 the shaking at 1553 would be the best one, and the strip does not show it either.
 
@@ -160,7 +160,7 @@ For *(a)*: solve the formula of @exr:unk-no-teeth for the temperature. $k/hc$ is
 - *(a)* $T = 37^2/(8\tilde B \times 0.695)$: 631 K for $\ce{CO2}$, 588 K for $\ce{N2O}$ and 128 K for $\ce{CO}$.
 - *(b)* It tells the *product* of $\tilde B$ and $T$. A heavy warm gas and a light cold one look alike.
 - *(c)* The place of the dip: 2349, 2224 or 2143. Or the teeth, with a finer machine.
-- *(d)* 0.083 at 298 K and 0.054 at 600 K. (If you add up all levels instead of using the short formula, you get 0.083 and 0.053.) For the same number of molecules the tooth is only 0.65 times as large. Whoever reads the amount from the cold calibration gets one third too little.
+- *(d)* 0.083 at 298 K and 0.053 at 600 K. (If you add up all levels instead of using the short formula, you get the same two numbers.) For the same number of molecules the tooth is only 0.65 times as large. Whoever reads the amount from the cold calibration gets one third too little.
 :::
 
 ::: hint exr:unk-which-measurement
