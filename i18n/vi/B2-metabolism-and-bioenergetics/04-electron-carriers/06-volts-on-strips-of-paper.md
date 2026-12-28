@@ -28,10 +28,10 @@ Một cái thước có làm được phép tính của sự sống không? Cái
 **Bạn cần.** Ba tờ giấy, một cái thước có vạch milimét, một cây bút chì nhọn và kéo. Nửa giờ.
 
 ::: figure fig:nad-lab-strips {fig=b2-04-lab-strips width=1}
-Đường thẳng với mười cặp, và ba dải giấy ở dưới. Một xentimét là một phần mười vôn.
+Trục số với mười cặp, và ba dải giấy ở dưới. Một xentimét là một phần mười vôn.
 :::
 
-1. **Vẽ đường thẳng.** Đặt tờ giấy theo cạnh dài. Vẽ một đường dài 15 cm. Đầu trái là −0,60 V và đầu phải là +0,90 V. Đánh dấu ở mỗi xentimét, và cứ cách một dấu thì ghi số vôn bên cạnh.
+1. **Vẽ trục số.** Đặt tờ giấy theo cạnh dài. Vẽ một trục dài 15 cm. Đầu trái là −0,60 V và đầu phải là +0,90 V. Đánh dấu ở mỗi xentimét, và cứ cách một dấu thì ghi số vôn bên cạnh.
 2. **Đặt mười cặp.** Kẻ một vạch mảnh ở −0,58 (acetate), −0,41 (hydrogen), −0,32 (NADH), −0,22 (FAD, một ví dụ), −0,19 (lactate), −0,17 (malate), +0,03 (succinate), +0,07 (ubiquinone), +0,25 (cytochrome c) và +0,82 (oxygen). Nửa milimét cũng quan trọng!
 3. **Đo năm bước.** Hãy dùng hình bạn tự vẽ, và đọc đến nửa milimét: NADH đến ubiquinone, ubiquinone đến cytochrome c, cytochrome c đến oxygen, succinate đến ubiquinone, và NADH đến lactate. Đừng tính các bước ấy.
 4. **Cắt ba dải giấy,** rộng 2 cm. Độ dài của chúng là ba bước đầu. Ghi lên mỗi dải nó đi từ đâu đến đâu.
