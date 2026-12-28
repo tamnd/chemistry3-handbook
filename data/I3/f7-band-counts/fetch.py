@@ -107,14 +107,18 @@ def tables():
     h = (1934 ** 2 - 1835 ** 2) / 3
     near = 1835 ** 2 + h
     lines = [["shape", "stiffer_across_from_co", "band_per_cm", "motions", "strength_infrared"]]
-    for name, share in (("fac-M(CO)3L3", 0), ("mer-M(CO)3L3", 2), ("mer-M(CO)3L3", 4), ("mer-M(CO)3L3", 6)):
+    for name, share in (("fac-M(CO)3L3", 0), ("mer-M(CO)3L3", 2), ("mer-M(CO)3L3", 4), ("mer-M(CO)3L3", 6), ("cis-M(CO)4L2", 2),
+                        ("trans-M(CO)4L2", 2)):
         ways = next(s[1] for s in SHAPES if s[0] == name)
         for value, n, strength, _ in spectrum(ways, near, near * (1 + share / 100), h):
+            if strength < 1e-9:
+                continue                                                # infrared light does not see this motion
             lines.append([name, f"{share} %", f"{math.sqrt(value):.0f}", n, f"{strength:.2f}"])
-    angles = [["angle_between_two_co", "strength_in_step_over_against"]]
+    # two CO: in step over against; three CO with three equal angles, which end at 120: in step over the pair of the others
+    angles = [["angle_between_two_co", "strength_in_step_over_against", "for_three_co_in_step_over_the_pair"]]
     for t in (80, 85, 90, 95, 100, 105, 109.47, 120, 150, 180):
         c = math.cos(math.radians(t))
-        angles.append([t, f"{(1 + c) / (1 - c):.2f}"])
+        angles.append([t, f"{(1 + c) / (1 - c):.2f}", f"{abs(1 + 2 * c) / (2 - 2 * c):.2f}" if t <= 120 else ""])
     return {"counts.csv": counts, "lines.csv": lines, "angles.csv": angles}
 
 
