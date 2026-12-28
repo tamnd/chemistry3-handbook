@@ -21,6 +21,7 @@ PAIR = 138935.458                  # e^2 N_A / (4 pi eps0), in kJ/mol times pm
 SEA = "#3B82F6"                    # the smooth body and water
 PLUS, MINUS = el.role("positive"), el.role("negative")
 WATER = 78.4                       # relative permittivity of water at 25 degrees C
+TEN = ["methane", "butane", "benzene", "toluene", "dimethyl ether", "ethanal", "acetone", "methanol", "ethanol", "acetamide"]
 
 
 def born(r, eps=WATER, q=1.0):
@@ -101,6 +102,37 @@ def middle(c, mol, turn, tilt, scale, at, xyz=None, **kw):
     return [at + scale * p for p in q]
 
 
+def cluster(c, atoms, turn, tilt, k, at, r=None, hold=(), color="muted", letters=False):
+    """Atoms with places in pm as balls and sticks: k is the length of 100 pm. Hydrogen bonds up to 260 pm from a hydrogen atom to the
+    atoms in `hold` are dashed. It gives the places on the page."""
+    from chb.figlib.models import view
+    s = [a for a, _ in atoms]
+    x = np.array([p for _, p in atoms], float)
+    q = view(x - x.mean(axis=0), turn, tilt)
+    q[:, :2] -= (q[:, :2].max(axis=0) + q[:, :2].min(axis=0)) / 2
+    q = q * k / 100
+    q[:, 0] += at[0]
+    q[:, 1] += at[1]
+    size = {"H": 0.26, "O": 0.40, "N": 0.40, "C": 0.40, "Cl": 0.75, **(r or {})}
+    items = [(z, "atom", i, i) for i, z in enumerate(q[:, 2])]
+    reach = {"H": 38, "O": 72, "N": 74, "C": 79, "Cl": 105}
+    for i in range(len(s)):
+        for j in range(i):
+            d = np.linalg.norm(x[i] - x[j])
+            if "H" in (s[i], s[j]) and s[i] == s[j]:
+                continue
+            if d < reach[s[i]] + reach[s[j]]:
+                items.append(((q[i, 2] + q[j, 2]) / 2, "bond", i, j))
+            elif d < 260 and "H" in (s[i], s[j]) and (s[i] in hold or s[j] in hold):
+                items.append(((q[i, 2] + q[j, 2]) / 2, "hold", i, j))
+    for z, what, i, j in sorted(items):
+        if what == "atom":
+            ball(c, q[i, :2], s[i], size[s[i]] * k, letters=letters and s[i] != "H")
+        else:
+            c.segment(q[i, :2], q[j, :2], color=color if what == "bond" else MINUS, width=1.8 * k ** 0.5 if what == "bond" else 0.9, dash="solid" if what == "bond" else "densely dashed")
+    return q
+
+
 def table(c, x0, y1, widths, body, h=0.5, head=True, colors=None, lines_at=None, size="", left=(0,)):
     """A small table: the columns in `left` stand left, the others right in their widths. `body` is a list of rows of words."""
     edge = np.concatenate([[0], np.cumsum(widths)]) + x0
@@ -119,6 +151,6 @@ def table(c, x0, y1, widths, body, h=0.5, head=True, colors=None, lines_at=None,
     return edge
 
 
-__all__ = ["BACK", "BAD", "DATA", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "MEASURED", "MINUS", "PAIR", "PLUS", "SEA", "SLOPE", "STRUT",
-           "WATER", "WAVE", "ball", "bar", "born", "box", "by_others", "card", "computed", "el", "exchange", "figure", "frame", "ion", "lines",
+__all__ = ["BACK", "BAD", "DATA", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "MEASURED", "MINUS", "PAIR", "PLUS", "SEA", "SLOPE", "STRUT", "TEN",
+           "WATER", "WAVE", "ball", "bar", "born", "box", "by_others", "card", "cluster", "computed", "el", "exchange", "figure", "frame", "ion", "lines",
            "math", "measured", "middle", "np", "num", "page", "pl", "rows", "sea", "structure", "table", "tint", "water"]
