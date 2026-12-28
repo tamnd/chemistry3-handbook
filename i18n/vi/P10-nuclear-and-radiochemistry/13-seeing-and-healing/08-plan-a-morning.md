@@ -43,7 +43,7 @@ Năm mảnh giấy và bảng của buổi sáng. Hãy chép lại cả hai. H�
 2. Đặt các mảnh giấy vào các giờ theo thứ tự A, B, C, D, E. Nhân số phần của mỗi mảnh với hệ số của giờ ấy, rồi cộng năm con số lại.
 3. Làm như thế với thứ tự E, D, C, B, A.
 4. Đổi chỗ hai mảnh cạnh nhau trong thứ tự đầu tiên của bạn. Bạn cần thêm bao nhiêu? Hãy tìm mọi thứ tự chỉ cần không quá 100 phần.
-5. Bây giờ E phải đến đầu tiên, vì người này còn phải đi đường về nhà. Bốn người kia có còn vừa không?
+5. Bây giờ E phải đến đầu tiên, vì người này còn phải đi xa mới về đến nhà. Bốn người kia có còn vừa không?
 6. Chiếc xe chở suất ấy đến muộn một giờ. Suất vẫn có 100 phần lúc bảy giờ, nhưng các giờ chụp bây giờ là từ chín giờ đến một giờ chiều. Ai phải chờ sang ngày khác?
 
 :::
