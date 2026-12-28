@@ -26,7 +26,7 @@ chbFigure("svt-room-of-liquids", (function () {
       function text(x, y, s, anchor, hex, size) {
         return '<text class="lab" x="' + t.f2(x) + '" y="' + t.f2(y) + '" text-anchor="' + anchor + '" style="' + (hex ? "fill:" + hex + ";" : "") + (size ? "font-size:" + size + "px" : "") + '">' + s + "</text>";
       }
-      function axis(q, s) { return text(clamp(q[0], 14, W - 16), clamp(q[1] + 4, 60, H - 10), 'δ<tspan dy="3" style="font-size:10px">' + s + "</tspan>", "middle"); }
+      function axis(o, q, s) { return Math.abs(q[0] - o[0]) + Math.abs(q[1] - o[1]) < 30 ? "" : text(clamp(q[0], 14, W - 16), clamp(q[1] + 4, 60, H - 10), 'δ<tspan dy="3" style="font-size:10px">' + s + "</tspan>", "middle"); }
       var D = [14, 19], P = [0, 16], B = [0, 44], faint = "stroke-opacity:.35;stroke-width:.8", strong = "stroke-width:1.2";
       for (i = 0; i < 2; i++) {
         for (j = 0; j < 2; j++) {
@@ -36,7 +36,7 @@ chbFigure("svt-room-of-liquids", (function () {
       }
       for (k = 10; k < 44; k += 10) out += line(at(14, 0, k), at(19, 0, k), faint);
       for (k = 15; k < 19; k++) out += line(at(k, 0, 0), at(k, 0, 44), faint);
-      out += axis(at(14, 0, 46), "H") + axis(at(14, 18.2, 0), "P") + axis(at(20, 0, 0), "D");
+      out += axis(at(14, 0, 0), at(14, 0, 46), "H") + axis(at(14, 0, 0), at(14, 18.2, 0), "P") + axis(at(14, 0, 0), at(20, 0, 0), "D");
       var chosen = LIQUIDS[v.liquid - 1], s = at(SOLID[0], SOLID[1], SOLID[2]), c = at(chosen[2], chosen[3], chosen[4]), marks = [];
       LIQUIDS.forEach(function (q, n) {
         var a = at(q[2], q[3], q[4]), on = n === v.liquid - 1;
