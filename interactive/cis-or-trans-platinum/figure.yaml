@@ -26,7 +26,7 @@ readout:
     unit: "pm"
     digits: 0
   - key: n
-    label: {en: "From one nitrogen to the other", vi: "Từ nitrogen này đến nitrogen kia"}
+    label: {en: "From one nitrogen to the other", vi: "Từ nitơ này đến nitơ kia"}
     unit: "pm"
     digits: 0
 say:

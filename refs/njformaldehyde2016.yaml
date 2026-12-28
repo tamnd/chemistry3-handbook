@@ -1,0 +1,11 @@
+key: njformaldehyde2016
+type: web
+title: "Hazardous Substance Fact Sheet: Formaldehyde"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/0946.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of April 2016. It burns the skin and the eyes and can cause cancer."
+uses:
+  T4/12: "The hazard of formaldehyde."

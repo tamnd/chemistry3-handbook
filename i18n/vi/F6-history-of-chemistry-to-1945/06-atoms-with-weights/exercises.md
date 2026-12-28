@@ -93,7 +93,7 @@ Hãy đọc lại điều bà B. nói trong @fig:atw-marcet.
 Đây là các trọng lượng đo được trong bảng của Prout, trên thang O = 8: H 1,06; C 6,03; N 14,03; P 13,92; S 16,00; Ca 20,37; Na 23,28; Fe 27,6; Zn 32,8; Cl 35,28; K 39,28; Ba 69,6; I 124,97. Phần lớn là của Wollaston [@prout1815].
 
 1. Mỗi số cách số nguyên gần nhất bao xa? Hãy tính trung bình của 13 khoảng cách.
-2. Bạn chờ đợi trung bình nào, nếu các con số này không dính dáng gì đến số nguyên? Hãy nghĩ đến khoảng cách nhỏ nhất và lớn nhất có thể có.
+2. Bạn nghĩ trung bình sẽ là bao nhiêu, nếu các con số này không dính dáng gì đến số nguyên? Hãy nghĩ đến khoảng cách nhỏ nhất và lớn nhất có thể có.
 3. Sự tình cờ làm trung bình của 13 khoảng cách như thế lên xuống khoảng 0,04. Kết quả của ý 1 có phải là một dấu hiệu mạnh ủng hộ Prout không?
 4. Hãy làm như vậy với các trọng lượng ngày nay: H 1,008; C 12,011; N 14,007; P 30,974; S 32,06; Ca 40,078; Na 22,990; Fe 55,845; Zn 65,38; Cl 35,45; K 39,098; Ba 137,33; I 126,90. Bây giờ bạn nói gì?
 5. Một người bạn cứu ý ấy cho chlorine: "Hãy lấy *nửa* hydrogen làm viên gạch xây." Vì sao đây là một lời khẳng định yếu hơn, dù nó khớp hơn?

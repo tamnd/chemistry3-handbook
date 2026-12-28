@@ -82,7 +82,7 @@ Only the *ratios* of the permeabilities matter. Make all of them ten times large
 ::: example ex:wal-one-in-a-hundred (A small leak)
 Take the cell of the table with $P_{\ce{Na}}/P_{\ce{K}} = 0.01$ and no chloride. What is the voltage at 37 °C?
 
-$$ \Delta\varphi = 26.73\ \text{mV} \times \ln\frac{4 + 0.01\times145}{100 + 0.01\times12} = 26.73 \times \ln\frac{5.45}{100.1} = \qty{-77.8}{mV}. $$
+$$ \Delta\varphi = \qty{26.73}{}\ \text{mV} \times \ln\frac{4 + \qty{0.01}{}\times145}{100 + \qty{0.01}{}\times12} = \qty{26.73}{} \times \ln\frac{\qty{5.45}{}}{\qty{100.1}{}} = \qty{-77.8}{mV}. $$
 
 Without sodium it is −86.0 mV. So the leak of a hundredth moves the voltage by 8 mV.
 :::

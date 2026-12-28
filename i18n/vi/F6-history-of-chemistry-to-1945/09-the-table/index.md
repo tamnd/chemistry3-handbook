@@ -43,7 +43,7 @@ Bạn cần các trọng lượng ở Chương 7 của tập này, hoá trị �
 
 1. Một oxide có công thức $\ce{M2O3}$. Hoá trị của kim loại M là bao nhiêu?
 2. Trung bình của 7 và 39 là bao nhiêu?
-3. Magnesium (magie) và calcium (canxi) ở trong cùng một nhóm. Bạn chờ đợi công thức nào cho oxide của strontium (stronti), nguyên tố ở cùng nhóm ấy?
+3. Magnesium (magie) và calcium (canxi) ở trong cùng một nhóm. Bạn dự đoán công thức nào cho oxide của strontium (stronti), nguyên tố ở cùng nhóm ấy?
 4. Một kim loại có trọng lượng nguyên tử 65 và khối lượng riêng 7,1 g/cm³. Một mol của nó có thể tích bao nhiêu?
 
 Đáp số: ba; 23; $\ce{SrO}$; $65/7{,}1 = 9{,}2$ cm³.

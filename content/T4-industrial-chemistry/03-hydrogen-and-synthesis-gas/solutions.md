@@ -41,7 +41,7 @@ title: Answers
 
 ::: answer chk:rfm-other
 1. The equation is the same, and so is the number. But the carbon was in the air a short time ago, because plants took it from there.
-2. $0.40 \times 50\,000 = 20\,000$ kg, that is 20 t.
+2. $0.40 \times 50{,}000 = 20{,}000$ kg, that is 20 t.
 3. $12.011/(2 \times 2.016) = 2.98$ t of carbon. It is a heap as large as from coal, but it is a solid, and somebody can lay it down or sell it.
 4. The tonnes of carbon dioxide for each tonne, and what was counted: from the well, from the gate of the plant, or only inside one machine.
 :::
@@ -53,13 +53,13 @@ title: Answers
 :::
 
 ::: solution exr:rfm-two-numbers
-*(a)* $\Delta H^\circ = -110.52 + 241.82 = 131.30$ kJ/mol, and $\Delta S^\circ = 197.67 + 130.68 - 5.74 - 188.82 = 133.79$ J/(K mol). So $T_1 = 131\,300/133.79 = 981$ K, or 708 °C. Both signs are positive, so the products win above it.
+*(a)* $\Delta H^\circ = -110.52 + 241.82 = 131.30$ kJ/mol, and $\Delta S^\circ = 197.67 + 130.68 - 5.74 - 188.82 = 133.79$ J/(K mol). So $T_1 = 131{,}300/133.79 = 981$ K, or 708 °C. Both signs are positive, so the products win above it.
 
 *(b)* $\Delta H^\circ = 74.81$ kJ/mol, $\Delta S^\circ = 5.74 + 2 \times 130.68 - 186.26 = 80.84$ J/(K mol), and $T_1 = 925$ K, or 652 °C. The products win above it.
 
 *(c)* $\Delta H^\circ = -200.66 + 110.52 = -90.14$ kJ/mol, $\Delta S^\circ = 239.81 - 197.67 - 2 \times 130.68 = -219.22$ J/(K mol), and $T_1 = 411$ K, or 138 °C. Both signs are negative, so methanol wins *below* it. Chapter 12 has to live with this.
 
-*(d)* No. 850 °C lies above 652 °C, so pure methane at 1 bar would rather fall apart. What keeps the ring clean is the steam. It takes the carbon away by reaction *(a)*, and that one goes above 708 °C, too.
+*(d)* No. 850 °C lies above 652 °C, so pure methane at 1 bar falls apart, if it gets the time. What keeps the ring clean is the steam. It takes the carbon away by reaction *(a)*, and that one goes above 708 °C, too.
 :::
 
 ::: answer exr:rfm-read-k
@@ -81,9 +81,9 @@ title: Answers
 :::
 
 ::: solution exr:rfm-coal-tonne
-One tonne of hydrogen is $10^6/2.016 = 496\,000$ mol. Each mole of carbon gives two of them, so it takes 248 000 mol.
+One tonne of hydrogen is $10^6/2.016 = 496{,}000$ mol. Each mole of carbon gives two of them, so it takes 248,000 mol.
 
-*(a)* $248\,000 \times 12.011$ g = 2.98 t. *(b)* $248\,000 \times 44.01$ g = 10.9 t.
+*(a)* $248{,}000 \times 12.011$ g = 2.98 t. *(b)* $248{,}000 \times 44.01$ g = 10.9 t.
 
 *(c)* Each mole needs $90.1/393.5 = 0.229$ mol more for the fire. That is 0.68 t of carbon and 2.5 t of carbon dioxide, so 13.4 t in all. And this is the best case, with no heat lost.
 
@@ -153,15 +153,15 @@ The hot bed is quick and the cool bed goes far. The heat is not thrown away, it 
 :::
 
 ::: answer exr:rfm-oxygen-feed
-*(a)* 29 400 and 88 100 mol. *(b)* 25 900 mol, 0.42 t. *(c)* 7770 mol, about 920 m³ of air. *(d)* 120 kJ and 175 kJ, so 55 kJ are missing. *(e)* From tubes with a fire outside, in front of the vessel.
+*(a)* 29,400 and 88,100 mol. *(b)* 25,900 mol, 0.42 t. *(c)* 7770 mol, about 920 m³ of air. *(d)* 120 kJ and 175 kJ, so 55 kJ are missing. *(e)* From tubes with a fire outside, in front of the vessel.
 :::
 
 ::: solution exr:rfm-oxygen-feed
-*(a)* One tonne is $10^6/17.031 = 58\,716$ mol of ammonia. Half as much nitrogen goes into it, 29 358 mol, and one and a half times as much hydrogen, 88 074 mol.
+*(a)* One tonne is $10^6/17.031 = 58{,}716$ mol of ammonia. Half as much nitrogen goes into it, 29,358 mol, and one and a half times as much hydrogen, 88,074 mol.
 
-*(b)* $88\,074/3.40 = 25\,900$ mol, and with 16.04 g/mol that is 0.42 t. Test the nitrogen: $25\,900 \times 1.13 = 29\,300$. It fits.
+*(b)* $88{,}074/3.40 = 25{,}900$ mol, and with 16.04 g/mol that is 0.42 t. Test the nitrogen: $25{,}900 \times 1.13 = 29{,}300$. It fits.
 
-*(c)* $25\,900 \times 0.30 = 7770$ mol of oxygen, in $7770/0.209 = 37\,200$ mol of air. One mole of gas has 24.8 L at 25 °C and 1 bar, so it is about 920 m³, a cube with an edge of almost 10 m.
+*(c)* $25{,}900 \times 0.30 = 7770$ mol of oxygen, in $7770/0.209 = 37{,}200$ mol of air. One mole of gas has 24.8 L at 25 °C and 1 bar, so it is about 920 m³, a cube with an edge of almost 10 m.
 
 *(d)* Two moles of oxygen burn one mole of methane, so 0.15 mol burns and gives $0.15 \times 802.3 = 120$ kJ. The other 0.85 mol takes $0.85 \times 206.1 = 175$ kJ. So 55 kJ are missing.
 
@@ -296,7 +296,7 @@ $pV = nRT$ for one second. The volume of one second is a cylinder: its length is
 :::
 
 ::: solution exr:rfm-pipe
-*(a)* $2 \times 10^9/(17.03 \times 86\,400) = 1360$ mol of ammonia in one second. They take 2040 mol of hydrogen and 680 mol of nitrogen, 2720 mol together.
+*(a)* $2 \times 10^9/(17.03 \times 86{,}400) = 1360$ mol of ammonia in one second. They take 2040 mol of hydrogen and 680 mol of nitrogen, 2720 mol together.
 
 *(b)* $V = 2720 \times 8.314 \times 313/(25 \times 10^5) = 2.8$ m³.
 
@@ -304,7 +304,7 @@ $pV = nRT$ for one second. The volume of one second is a cylinder: its length is
 
 *(d)* The volume is 25 times as large, so the pipe is 5 times as wide, 2 to 3 m. And all vessels behind it would grow in the same way. This is another reason to press early.
 
-*(e)* $2040 \times 2.016 \times 86\,400$ g = 355 t. One pipe that you could put your arms around carries the hydrogen for the fertilizer of some six million hectares, if a hectare gets 100 kg of nitrogen in a year. The steam that did not react is not in our sum, and neither is the loop of the next chapter.
+*(e)* $2040 \times 2.016 \times 86{,}400$ g = 355 t. One pipe that you could put your arms around carries the hydrogen for the fertilizer of some six million hectares, if a hectare gets 100 kg of nitrogen in a year. The steam that did not react is not in our sum, and neither is the loop of the next chapter.
 :::
 
 ::: hint exr:rfm-last-bed

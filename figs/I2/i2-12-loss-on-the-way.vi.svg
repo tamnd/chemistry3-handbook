@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-12-loss-on-the-way from figs/I2/i2-12-electrons.py, function losses; fig:exg-loss -->
-<metadata id="m3-figure">{"name": "i2-12-loss-on-the-way", "source": "figs/I2/i2-12-electrons.py", "function": "losses", "labels": ["fig:exg-loss"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "graph", "sidecar": "c768c8d8b6be62ff452cdffa17f6b4269a372123067d33f5ca2e177f6973683d", "alt": "Bars for d0 to d10 in tenths of the gap. With high spin: 0, minus 0.57, minus 1.14, plus 2, minus 3.14, 0, minus 0.57, minus 1.14, plus 2, minus 3.14, 0. With low spin: d4 plus 1.43, d5 plus 0.86, d6 plus 4, d7 minus 1.14."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-loss-on-the-way", "source": "figs/I2/i2-12-electrons.py", "function": "losses", "labels": ["fig:exg-loss"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "graph", "sidecar": "b52e4b42b67f8a22d6d32f14659b66ac3dd4a0267adace3ef1d9d4b21754e277", "alt": "Bars for d0 to d10 in tenths of the gap. With high spin: 0, minus 0.57, minus 1.14, plus 2, minus 3.14, 0, minus 0.57, minus 1.14, plus 2, minus 3.14, 0. With low spin: d4 plus 1.43, d5 plus 0.86, d6 plus 4, d7 minus 1.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

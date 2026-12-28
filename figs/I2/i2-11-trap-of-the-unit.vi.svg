@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="203.89pt" viewBox="0 0 378.1 203.89">
 <!-- figure i2-11-trap-of-the-unit from figs/I2/i2-11-hand.py, function trap; fig:che-trap-unit -->
-<metadata id="m3-figure">{"name": "i2-11-trap-of-the-unit", "source": "figs/I2/i2-11-hand.py", "function": "trap", "labels": ["fig:che-trap-unit"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "sidecar": "b9b378a867ff83b0669e785213d3e4fb6c0314b9379abe9ec3811215985a221d", "alt": "The whole gain climbs in a straight line with the logarithm of the concentration that counts as 1: 50.6 kJ/mol below zero at 1 mol/L, 20.7 below zero at 55.5, zero at 902. The heat is a flat line at 29.2 below zero."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-trap-of-the-unit", "source": "figs/I2/i2-11-hand.py", "function": "trap", "labels": ["fig:che-trap-unit"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "sidecar": "de309dda497f00ef53644c7c9517af14dbc00ea4be4ca4aee94908497e7a1dec", "alt": "The whole gain climbs in a straight line with the logarithm of the concentration that counts as 1: 50.6 kJ/mol below zero at 1 mol/L, 20.7 below zero at 55.5, zero at 902. The heat is a flat line at 29.2 below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

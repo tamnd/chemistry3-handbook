@@ -4,13 +4,13 @@ title: Preserving
 
 Three things stand on a kitchen shelf. The first is a jar of honey, opened a year ago. The second is a carton of milk from the cold shelf of the shop. It says "use within three days after opening", and on day six it is sour. The third is a carton of milk from the warm shelf, a few steps further on. It has stood closed in a cupboard since spring, and nobody worries about it.
 
-All three hold water, sugar and protein. All three are good food, and not only for you. Bacteria, yeasts and moulds are in the air of the kitchen, on the spoon and on your hands. So why is one of the three a feast, and the other two are closed to the guests?
+All three hold water, sugar and protein. All three are food, and not only for you. Bacteria, yeasts and moulds are in the air of the kitchen, on the spoon and on your hands. So why is one of the three a feast, and the other two are closed to the guests?
 
 ::: figure fig:hur-opening {fig=e3-11-opening-three-shelves width=1}
 Honey, milk from the cold shelf and milk from the warm shelf. The line shows how long each one keeps, as a rough idea.
 :::
 
-Each of them has something in the way. A microbe has to get over it before it can live there. In Chapter 1 you met the first of these things: honey gives its water to nobody. The milk from the warm shelf was so hot for a few seconds that nothing in it could grow afterwards. The milk from the cold shelf was heated less, and the cold has to do the rest. People who make food call such things *hurdles*.
+Each of them has something in the way. A microbe has to get over it before it can live there. In Chapter 1 you met the first of these things: honey gives its water to nobody. The milk from the warm shelf was so hot for a few seconds that hardly anything is left in it that can grow. The milk from the cold shelf was heated less, and the cold has to do the rest. People who make food call such things *hurdles*.
 
 So the question of this chapter is: which hurdle stops which microbe? And there is a second question behind it. How sure is it? You may think that heat kills the microbes or does not kill them, and that somewhere there is a limit between the two. There is no such limit. In each minute the same *share* of them dies. You will see it in the data, and it changes what the word "safe" can mean.
 
@@ -49,6 +49,6 @@ The answers are these. In question 1 they are 3 and −2 (@def:lgs-logarithm). I
 
 ## Predict
 
-In a dairy, milk can be made safe to sell in two ways. In the one it is held at 63 °C for 30 minutes. In the other it is held at 72 °C for 15 seconds. Nine degrees more, and the time gets much shorter.
+The rule of the European Union names two treatments for the milk of a dairy. In the one it is held at 63 °C for 30 minutes. In the other it is held at 72 °C for 15 seconds. Nine degrees more, and the time gets much shorter.
 
 First, a guess without a calculator. Is the second time shorter by a factor of 5, of 20 or of 120? Then the harder question: which of the two treatments kills more, or do they kill the same? Write both guesses down, with one sentence for the reason. We come back to them in @sec:nine-degrees-more.

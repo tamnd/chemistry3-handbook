@@ -61,7 +61,7 @@ The voltage of two cells in three parts: the climb that nature asks for, the los
 :::
 
 - *The metal.* The current runs through bars, bolts and plates, and each has a resistance. In a cell with a membrane this part was 0.37 V, or 12 percent [@botte2014]. It makes nothing but heat.
-- *The electrodes.* A reaction does not run for nothing, not even downhill. It wants an extra push, the overpotential (@def:btv-overpotential). In the 1950s a tonne of caustic soda took about 4000 kWh, and in 1998 about 2500 [@botte2014]. Better electrodes had a large part in this, and a better design of the cell the rest.
+- *The electrodes.* A reaction does not run for nothing, not even downhill. It needs an extra push, the overpotential (@def:btv-overpotential). In the 1950s a tonne of caustic soda took about 4000 kWh, and in 1998 about 2500 [@botte2014]. Better electrodes had a large part in this, and a better design of the cell the rest.
 - *Water and wall.* The ions must swim from one plate to the other, and through the plastic. The nearer the plates, the shorter the way.
 
 The second and the third part grow with the current. So a cell has a choice that a director feels in his wallet: run fast and pay more for each tonne, or run slowly and pay less for each tonne, but need more cells.

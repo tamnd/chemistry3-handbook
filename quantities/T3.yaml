@@ -117,6 +117,31 @@
   dim: 1
   unit: 1
   home: T3
+- symbol: I_0
+  name: impact of making a lasting thing
+  dim: M
+  unit: kg
+  home: T3/11-a-fair-comparison
+- symbol: I_\mathrm{w}
+  name: impact of one use of a lasting thing
+  dim: M
+  unit: kg
+  home: T3/11-a-fair-comparison
+- symbol: I_1
+  name: impact of a thing for one use
+  dim: M
+  unit: kg
+  home: T3/11-a-fair-comparison
+- symbol: x_i
+  name: share of a product in a common burden
+  dim: 1
+  unit: 1
+  home: T3/11-a-fair-comparison
+- symbol: w_i
+  name: weight of a product when a burden is shared
+  dim: 1
+  unit: 1
+  home: T3/11-a-fair-comparison
 - symbol: S
   name: what a store holds
   dim: M

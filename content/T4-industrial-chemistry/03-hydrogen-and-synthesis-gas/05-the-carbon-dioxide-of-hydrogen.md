@@ -35,11 +35,11 @@ But the equation also needs heat, and in a usual plant this heat comes from burn
 ::: example ex:rfm-one-tonne (The bill for one tonne of hydrogen)
 *The question.* How much carbon dioxide does the fire add, if no heat is lost?
 
-*The heat.* One tonne of hydrogen is $10^6/2.016 = 496\,000$ mol. For each 4 mol the plant needs 164.9 kJ. That makes $496\,000/4 \times 164.9 = 2.045 \times 10^7$ kJ, or 20.4 GJ.
+*The heat.* One tonne of hydrogen is $10^6/2.016 = 496{,}000$ mol. For each 4 mol the plant needs 164.9 kJ. That makes $496{,}000/4 \times 164.9 = 2.045 \times 10^7$ kJ, or 20.4 GJ.
 
-*The methane for the fire.* One mole gives 802.3 kJ. So $2.045 \times 10^7/802.3 = 25\,490$ mol have to burn, and that is 0.41 t.
+*The methane for the fire.* One mole gives 802.3 kJ. So $2.045 \times 10^7/802.3 = 25{,}490$ mol have to burn, and that is 0.41 t.
 
-*Its carbon dioxide.* 25 490 mol times 44.01 g/mol is 1.12 t.
+*Its carbon dioxide.* 25,490 mol times 44.01 g/mol is 1.12 t.
 
 *The sum.* $5.46 + 1.12 = 6.58$ t of carbon dioxide for one tonne of hydrogen.
 

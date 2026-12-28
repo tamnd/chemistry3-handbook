@@ -1,0 +1,15 @@
+key: efsa2022genotox
+type: article
+authors: [Diane Benford, Margherita Bignami, James Kevin Chipman, Luisa Ramos Bordajandi]
+title: "Assessment of the genotoxicity of acrylamide"
+journal: "EFSA Journal"
+volume: 20
+number: "5"
+pages: "e07293"
+year: 2022
+doi: 10.2903/j.efsa.2022.7293
+url: https://doi.org/10.2903/j.efsa.2022.7293
+open: true
+note: "A report for the European Food Safety Authority on new studies of what acrylamide does to genes. The newer studies support what the opinion of 2015 said. Read as the open full text of Europe PMC on 2026-12-28."
+uses:
+  E3/05: "What is known of acrylamide and genes in cells and animals."

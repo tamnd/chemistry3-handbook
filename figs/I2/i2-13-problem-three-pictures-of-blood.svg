@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i2-13-problem-three-pictures-of-blood from figs/I2/i2-13-problems.py, function blood; fig:wrk-blood -->
-<metadata id="m3-figure">{"name": "i2-13-problem-three-pictures-of-blood", "source": "figs/I2/i2-13-problems.py", "function": "blood", "labels": ["fig:wrk-blood"], "sha256": "315d5ec68e8db2aa3b56ff008b60a5c214da9dcf33dda108f13d7ed7fb8ff5c4", "kind": "orbital", "alt": "Three columns P, W and M. Each has boxes of iron below and of oxygen above. P: three pairs, and one pair. W: two pairs and one single electron up, one single electron down on the oxygen, and one more in a pair. M: iron with two single electrons up, oxygen with two single electrons down."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-problem-three-pictures-of-blood", "source": "figs/I2/i2-13-problems.py", "function": "blood", "labels": ["fig:wrk-blood"], "sha256": "6504c004d06df1534459f890b54734c395462ff3aa8f265f751eebe4a26760ab", "kind": "orbital", "alt": "Three columns P, W and M. Each has boxes of iron below and of oxygen above. P: three pairs, and one pair. W: two pairs and one single electron up, one single electron down on the oxygen, and one more in a pair. M: iron with two single electrons up, oxygen with two single electrons down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

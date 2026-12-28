@@ -1,0 +1,11 @@
+key: njcarbonmonoxide2016
+type: web
+title: "Hazardous Substance Fact Sheet: Carbon Monoxide"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/0345.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of December 2016. At work the gas is moved in an enclosed system and its amount in the air is monitored. It is a flammable gas."
+uses:
+  T4/12: "How a plant keeps carbon monoxide away from its people."

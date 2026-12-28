@@ -75,7 +75,7 @@ Một cái tên có thể sống lâu hơn lí do của nó. Nó là một cái 
 
 ## Một con chuột nói được gì? {#sec:tpo-one-mouse}
 
-Hãy trở lại với con chuột. Trong không khí thường, Priestley chờ đợi mười lăm phút, và trong thứ không khí mới ông thấy nửa giờ. Đáng lẽ ông có thể viết: tốt gấp đôi. Đây là điều ông đã viết.
+Hãy trở lại với con chuột. Trong không khí thường, Priestley nghĩ sẽ thấy mười lăm phút, và trong thứ không khí mới ông thấy nửa giờ. Đáng lẽ ông có thể viết: tốt gấp đôi. Đây là điều ông đã viết.
 
 > dù một con chuột chỉ sống được mười lăm phút trong một lượng không khí cho trước, tôi biết không phải là không thể có một con chuột khác sống được nửa giờ trong đó; phương pháp này kém chính xác đến thế
 >
@@ -84,7 +84,7 @@ Hãy trở lại với con chuột. Trong không khí thường, Priestley chờ
 Vậy ông không tin dụng cụ của mình, và ông nói ra điều đó trong sách in. Rồi ông làm hai việc. Ông dùng lại chính thứ không khí mà một con chuột đã thở trong nửa giờ. Nó vẫn tốt hơn không khí thường. Và ông dùng một con chuột khác. Con này sống bốn mươi lăm phút rồi chết. Ông đã không đặt cái bình ở chỗ ấm, và ông ngờ rằng nó chết vì lạnh [@priestley1775, page 18]. Vậy 45 phút không cho biết thứ không khí ấy dùng được bao lâu. Với những con chuột, và với phép thử riêng của ông về độ tốt của không khí, ông đi đến "tốt gấp từ bốn đến năm lần không khí thường" [@priestley1775, page 19].
 
 ::: figure fig:tpo-mouse {fig=f6-05-mouse-in-the-jar width=0.85}
-Mỗi con chuột ở trong không khí ấy bao lâu, tính bằng phút. Thanh thứ nhất là điều Priestley chờ đợi theo kinh nghiệm, không phải con chuột nào của ngày hôm ấy. Con chuột ngày 8 tháng 3 vẫn sống ở cuối thanh của nó. Con kia chết, và Priestley ngờ rằng vì lạnh.
+Mỗi con chuột ở trong không khí ấy bao lâu, tính bằng phút. Thanh thứ nhất là điều Priestley dự đoán theo kinh nghiệm, không phải con chuột nào của ngày hôm ấy. Con chuột ngày 8 tháng 3 vẫn sống ở cuối thanh của nó. Con kia chết, và Priestley ngờ rằng vì lạnh.
 :::
 
 ::: remark rem:tpo-today-gas (Điều chúng ta biết ngày nay)

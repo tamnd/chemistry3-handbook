@@ -81,7 +81,7 @@ Cũng sáu bước ấy, vẽ thành bậc thang năng lượng. Bên cạnh m�
 :::
 
 ::: check chk:stb-beta-three
-Hãy nhìn @fig:stb-check-beta. Trong đó có các số cho nickel(II) với ethane-1,2-diamine, gọi tắt là "en", một phân tử giữ kim loại bằng hai nguyên tử nitrogen. (Trên giấy thì nó vô hại. Còn chất lỏng thật làm bỏng da và mắt, xem @sec:stb-hazards.) Ba phân tử en lấp đầy sáu chỗ. Hai ô còn trống.
+Hãy nhìn @fig:stb-check-beta. Trong đó có các số cho nickel(II) với ethane-1,2-diamine, gọi tắt là "en", một phân tử giữ kim loại bằng hai nguyên tử nitơ. (Trên giấy thì nó vô hại. Còn chất lỏng thật làm bỏng da và mắt, xem @sec:stb-hazards.) Ba phân tử en lấp đầy sáu chỗ. Hai ô còn trống.
 
 1. Điền vào hai ô trống.
 2. Cần bao nhiêu en tự do để số ion mang ba en bằng số ion mang hai?

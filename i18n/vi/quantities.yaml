@@ -1166,6 +1166,11 @@ factor of a substance for one kind of harm: hệ số của một chất đối 
 impact on the climate as a mass of carbon dioxide: tác động đến khí hậu tính bằng khối lượng carbon dioxide
 number of uses: số lần sử dụng
 break-even number of uses: số lần dùng hoà vốn
+impact of making a lasting thing: tác động khi làm ra một vật dùng lâu
+impact of one use of a lasting thing: tác động của một lần dùng vật dùng lâu
+impact of a thing for one use: tác động của một vật dùng một lần
+share of a product in a common burden: phần của một sản phẩm trong gánh nặng chung
+weight of a product when a burden is shared: trọng số của một sản phẩm khi chia gánh nặng
 
 # E3 Food Chemistry
 water activity: hoạt độ nước
@@ -1219,3 +1224,5 @@ changes of air in one hour: số lần thay không khí trong một giờ
 mass of vapour in a volume of air: khối lượng hơi trong một thể tích không khí
 vapour pressure of a liquid: áp suất hơi của một chất lỏng
 pressure of the air: áp suất của không khí
+chance of a chain to grow: xác suất mạch dài thêm
+share of the mass in chains of one length: phần khối lượng của các mạch cùng độ dài
