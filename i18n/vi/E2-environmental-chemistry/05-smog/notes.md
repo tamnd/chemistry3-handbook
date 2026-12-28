@@ -33,7 +33,7 @@ Sulfur dioxide thành acid trong một giọt nước bằng cách nào thì có
 
 ## Một câu hỏi còn mở
 
-Có lượng bụi mịn nào là vô hại không? Trong sáu thành phố, tỉ lệ tử vong tăng theo một đường thẳng, và người ta theo được đường này xuống đến 8 µg/m³ [@lepeule2012]. Dưới mức ấy thì có quá ít người để thấy được gì. Đường ấy có thể đi tiếp đến 0, hoặc có thể cong đi. Điều này quan trọng với luật pháp. Nếu có một chỗ cong, ta đặt giới hạn ở đó là xong. Nếu không có, thì giới hạn nào cũng là một lựa chọn, và bớt đi mỗi microgam vẫn cứu thêm được ai đó.
+Có lượng bụi mịn nào là vô hại không? Trong sáu thành phố, tỉ lệ tử vong tăng theo một đường thẳng, và người ta theo được đường này xuống đến 8 µg/m³ [@lepeule2012]. Dưới mức ấy thì có quá ít người để thấy được gì. Đường ấy có thể đi tiếp đến 0, hoặc có thể cong đi. Điều này quan trọng với luật pháp. Nếu có một chỗ cong, ta đặt giới hạn ở đó là xong. Nếu không có, thì giới hạn nào cũng là một lựa chọn, và bớt đi mỗi micrôgam vẫn cứu thêm được ai đó.
 
 ## Từ đây đi tiếp
 

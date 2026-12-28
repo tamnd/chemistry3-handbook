@@ -40,7 +40,7 @@ Với mỗi câu, hãy nói nó là *đo được*, *tính ra* hay *còn tranh l
 2. Trận sương mù năm 1952 cướp đi khoảng 12 000 mạng người.
 3. Lúc 13 giờ, ở phố North Main Street có 60 ppb ozone, tính trung bình cả mùa hè.
 4. Khi NO và $\ce{NO2}$ bằng nhau, chiếc vòng giữ 18 ppb ozone.
-5. Tính theo từng microgam, carbon đen gây hại nhiều hơn nitrate.
+5. Tính theo từng micrôgam, carbon đen gây hại nhiều hơn nitrate.
 6. Trong một ngày, một hạt 0,3 µm chìm xuống nửa mét.
 7. Ở 51 vùng, trong hai mươi năm bụi mịn giảm từ 21 xuống 14 µg/m³.
 :::
