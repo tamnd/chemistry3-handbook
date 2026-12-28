@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-07-cgr-area-for-a-year from figs/T3/t3-07-cgr-area-for-a-year.py, function views; fig:cgr-area -->
-<metadata id="m3-figure">{"name": "t3-07-cgr-area-for-a-year", "source": "figs/T3/t3-07-cgr-area-for-a-year.py", "function": "views", "labels": ["fig:cgr-area"], "sha256": "84ecb962a88cc60e3f0b9ece0d0aa2d41ac6f11cbee16b1ed6902f15a8d39caa", "kind": "graph", "alt": "Million hectares against million tonnes of ethene in a year, three straight lines from zero. For 10 million tonnes: cane 3.4, beet 3.2 and maize 9.8 million hectares."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-cgr-area-for-a-year", "source": "figs/T3/t3-07-cgr-area-for-a-year.py", "function": "views", "labels": ["fig:cgr-area"], "sha256": "d2b72a02ecd7ffc2d5c197c04bc36dfc9326e6f91df459594a5e0849aa3d2c0f", "kind": "graph", "alt": "Million hectares against million tonnes of ethene in a year, three straight lines from zero. For 10 million tonnes: cane 3.4, beet 3.2 and maize 9.8 million hectares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

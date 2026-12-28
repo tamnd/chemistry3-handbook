@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-07-borrow-and-give-back from figs/T3/t3-07-borrow-and-give-back.py, function views; fig:cgr-borrow -->
-<metadata id="m3-figure">{"name": "t3-07-borrow-and-give-back", "source": "figs/T3/t3-07-borrow-and-give-back.py", "function": "views", "labels": ["fig:cgr-borrow"], "sha256": "5e9abace28b26c978bab8811959645df35ac9bb8bf5c1cf4030c76c8ad9509ba", "kind": "graph", "alt": "Kilograms of carbon that are not in the air against years. The curve climbs to 250 at year 40, falls to 100 within some years after the tree is cut, stays at 100 while the board lasts, and drops to 0 at year 70 when the board is burned."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-borrow-and-give-back", "source": "figs/T3/t3-07-borrow-and-give-back.py", "function": "views", "labels": ["fig:cgr-borrow"], "sha256": "b782125f8451f6c6c46ca7f074b3ca618cfeb70407f9de7959dd2bc00191cdf2", "kind": "graph", "alt": "Kilograms of carbon that are not in the air against years. The curve climbs to 250 at year 40, falls to 100 within some years after the tree is cut, stays at 100 while the board lasts, and drops to 0 at year 70 when the board is burned."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

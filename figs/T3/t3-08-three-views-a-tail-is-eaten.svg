@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-08-three-views-a-tail-is-eaten from figs/T3/t3-08-three-views-a-tail-is-eaten.py, function views; fig:dgr-three-views -->
-<metadata id="m3-figure">{"name": "t3-08-three-views-a-tail-is-eaten", "source": "figs/T3/t3-08-three-views-a-tail-is-eaten.py", "function": "views", "labels": ["fig:dgr-three-views"], "sha256": "fd011c3e413167e4a2fda4d2c351d937f97af2b7c2805aa8203a04fb48426361", "kind": "three-views", "alt": "Three panels. Seen: three jars with less and less foam, on day 0, 5 and 10. Drawn: a tail of twelve carbon atoms, then eight, then four. Written: a falling curve, one half after 5 days and one quarter after 10 days."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-three-views-a-tail-is-eaten", "source": "figs/T3/t3-08-three-views-a-tail-is-eaten.py", "function": "views", "labels": ["fig:dgr-three-views"], "sha256": "5f7dbfbb0615ee890394e0a633282a2f3bb78af951c907d98a80222f96a5afdd", "kind": "three-views", "alt": "Three panels. Seen: three jars with less and less foam, on day 0, 5 and 10. Drawn: a tail of twelve carbon atoms, then eight, then four. Written: a falling curve, one half after 5 days and one quarter after 10 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

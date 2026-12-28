@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-08-where-the-carbon-goes from figs/T3/t3-08-where-the-carbon-goes.py, function views; fig:dgr-where-carbon -->
-<metadata id="m3-figure">{"name": "t3-08-where-the-carbon-goes", "source": "figs/T3/t3-08-where-the-carbon-goes.py", "function": "views", "labels": ["fig:dgr-where-carbon"], "sha256": "831ebeb717d1064178a0d6004e3feca69bfd8d29fa6aa00be9925a8816adacfe", "kind": "drawing", "alt": "One hundred dots in a square on the left stand for the carbon of the substance. Arrows lead to three groups on the right: 60 dots of carbon dioxide, 30 dots in new cells and 10 dots in pieces and rest."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-where-the-carbon-goes", "source": "figs/T3/t3-08-where-the-carbon-goes.py", "function": "views", "labels": ["fig:dgr-where-carbon"], "sha256": "ce58403246be0370f5daabe09777614f21d6330971f1e2be3117980d8d2531ad", "kind": "drawing", "alt": "One hundred dots in a square on the left stand for the carbon of the substance. Arrows lead to three groups on the right: 60 dots of carbon dioxide, 30 dots in new cells and 10 dots in pieces and rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

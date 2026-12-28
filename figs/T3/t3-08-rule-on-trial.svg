@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t3-08-rule-on-trial from figs/T3/t3-08-rule-on-trial.py, function views; fig:dgr-trial -->
-<metadata id="m3-figure">{"name": "t3-08-rule-on-trial", "source": "figs/T3/t3-08-rule-on-trial.py", "function": "views", "labels": ["fig:dgr-trial"], "sha256": "8bcec65005f3edd82f622f8bac65f3da8abcbdce2329aea927f0f9920c0cb511", "kind": "graph", "alt": "Four fields of dots. The rule says yes and the substance was ready: 263. Yes but not ready: 124. No but ready: 93. No and not ready: 575. The fields top left and bottom right are the right answers."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-rule-on-trial", "source": "figs/T3/t3-08-rule-on-trial.py", "function": "views", "labels": ["fig:dgr-trial"], "sha256": "a1fa04e2a139e80a46384beda959d795580bcb600ac41f7e49bdd192b6578d4f", "kind": "graph", "alt": "Four fields of dots. The rule says yes and the substance was ready: 263. Yes but not ready: 124. No but ready: 93. No and not ready: 575. The fields top left and bottom right are the right answers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-08-error-small-pieces-are-gone from figs/T3/t3-08-error-small-pieces-are-gone.py, function views; fig:dgr-wrong-pieces -->
-<metadata id="m3-figure">{"name": "t3-08-error-small-pieces-are-gone", "source": "figs/T3/t3-08-error-small-pieces-are-gone.py", "function": "views", "labels": ["fig:dgr-wrong-pieces"], "sha256": "b5b958dd4aecc32b7b96c2f107e8d49d99fe364c9225319379ad95a60561ca69", "kind": "particles", "alt": "Three pictures joined by arrows. One square sheet, the same sheet broken into 16 crumbs, and 256 grains of dust. Under each stands: 6 grams."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-error-small-pieces-are-gone", "source": "figs/T3/t3-08-error-small-pieces-are-gone.py", "function": "views", "labels": ["fig:dgr-wrong-pieces"], "sha256": "735fbdb33ea897ecb757e16640a3d873acf271aec73dec56eb7e6b0924c8cb3b", "kind": "particles", "alt": "Three pictures joined by arrows. One square sheet, the same sheet broken into 16 crumbs, and 256 grains of dust. Under each stands: 6 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

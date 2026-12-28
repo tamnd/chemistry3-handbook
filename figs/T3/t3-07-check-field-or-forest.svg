@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-07-check-field-or-forest from figs/T3/t3-07-check-field-or-forest.py, function views; fig:cgr-check-field -->
-<metadata id="m3-figure">{"name": "t3-07-check-field-or-forest", "source": "figs/T3/t3-07-check-field-or-forest.py", "function": "views", "labels": ["fig:cgr-check-field"], "sha256": "8644270d1ce809abd8eb7972d19591334132a012c468c0ddf7f757b30f961dfd", "kind": "graph", "alt": "Tonnes of carbon dioxide won against years from 0 to 60. Line A begins at minus 40 and climbs by 4 each year. Line B begins at minus 240 and climbs by 8 each year. They cross in year 50."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-check-field-or-forest", "source": "figs/T3/t3-07-check-field-or-forest.py", "function": "views", "labels": ["fig:cgr-check-field"], "sha256": "a7c5340fb63ced9ea744bf378fd9982abb69f3e894e2ebf59e40370d14610210", "kind": "graph", "alt": "Tonnes of carbon dioxide won against years from 0 to 60. Line A begins at minus 40 and climbs by 4 each year. Line B begins at minus 240 and climbs by 8 each year. They cross in year 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

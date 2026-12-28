@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-08-weak-link-by-design from figs/T3/t3-08-weak-link-by-design.py, function views; fig:dgr-weak-link -->
-<metadata id="m3-figure">{"name": "t3-08-weak-link-by-design", "source": "figs/T3/t3-08-weak-link-by-design.py", "function": "views", "labels": ["fig:dgr-weak-link"], "sha256": "8c08b189aed2da6d819b90ae225ad965a7d714d64ee96688ca5bea4fc0d19828", "kind": "molecule-3d", "alt": "Three rows. A plain zigzag chain of sixteen atoms. The same chain with one ester group in the middle. Below, two shorter pieces: one ends in an acid group, the other in an OH group."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-weak-link-by-design", "source": "figs/T3/t3-08-weak-link-by-design.py", "function": "views", "labels": ["fig:dgr-weak-link"], "sha256": "62bd184f1e78f18ed50acbfc55e11051aeafb8c7ac8bc3d90bb8464f302d3ba1", "kind": "molecule-3d", "alt": "Three rows. A plain zigzag chain of sixteen atoms. The same chain with one ester group in the middle. Below, two shorter pieces: one ends in an acid group, the other in an OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

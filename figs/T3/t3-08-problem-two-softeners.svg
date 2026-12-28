@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t3-08-problem-two-softeners from figs/T3/t3-08-problem-two-softeners.py, function views; fig:dgr-problem-softeners -->
-<metadata id="m3-figure">{"name": "t3-08-problem-two-softeners", "source": "figs/T3/t3-08-problem-two-softeners.py", "function": "views", "labels": ["fig:dgr-problem-softeners"], "sha256": "69c40d52d296d7f8bab2efaae54e251a1bfdd910731a832bc7c4d739fde80cf2", "kind": "structure", "alt": "Two molecules. In both a nitrogen atom with a positive charge holds two methyl groups on the left and two long arms on the right. In the upper molecule each arm is a plain zigzag of 18 carbon atoms. In the lower molecule each arm begins with two carbon atoms, then comes an oxygen atom, then a carbon atom with a second oxygen atom on a double bond, then a zigzag of 17 carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-problem-two-softeners", "source": "figs/T3/t3-08-problem-two-softeners.py", "function": "views", "labels": ["fig:dgr-problem-softeners"], "sha256": "18a33e8c63e573f66de3621178fca2ebf919b253cf904e9adebc49cc6ff6447c", "kind": "structure", "alt": "Two molecules. In both a nitrogen atom with a positive charge holds two methyl groups on the left and two long arms on the right. In the upper molecule each arm is a plain zigzag of 18 carbon atoms. In the lower molecule each arm begins with two carbon atoms, then comes an oxygen atom, then a carbon atom with a second oxygen atom on a double bond, then a zigzag of 17 carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

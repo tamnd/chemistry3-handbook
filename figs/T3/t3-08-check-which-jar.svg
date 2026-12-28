@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.16pt" height="206.49pt" viewBox="0 0 364.16 206.49">
 <!-- figure t3-08-check-which-jar from figs/T3/t3-08-check-which-jar.py, function views; fig:dgr-which-jar -->
-<metadata id="m3-figure">{"name": "t3-08-check-which-jar", "source": "figs/T3/t3-08-check-which-jar.py", "function": "views", "labels": ["fig:dgr-which-jar"], "sha256": "ff9fa58a2de8b596853a93724672cc30a5e8ad6986bba80d8a14c02c9225a88a", "kind": "graph", "alt": "Three long bars of 100 carbon atoms. A has 60 in gas, 30 in cells, 2 stuck and 8 in the water. B has 8 in gas, 4 in cells, 85 stuck and 3 in the water. C has 15 in gas, 7 in cells, 3 stuck, 70 pieces in the water and 5 unchanged in the water."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-check-which-jar", "source": "figs/T3/t3-08-check-which-jar.py", "function": "views", "labels": ["fig:dgr-which-jar"], "sha256": "0285cc761ca57b0c8917807f3f984df39fefa017e29eb59c63ab03684a3f4b4e", "kind": "graph", "alt": "Three long bars of 100 carbon atoms. A has 60 in gas, 30 in cells, 2 stuck and 8 in the water. B has 8 in gas, 4 in cells, 85 stuck and 3 in the water. C has 15 in gas, 7 in cells, 3 stuck, 70 pieces in the water and 5 unchanged in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

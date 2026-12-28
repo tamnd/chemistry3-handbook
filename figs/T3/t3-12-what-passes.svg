@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-12-what-passes from figs/T3/t3-12-what-passes.py, function views; fig:gwr-what-passes -->
-<metadata id="m3-figure">{"name": "t3-12-what-passes", "source": "figs/T3/t3-12-what-passes.py", "function": "views", "labels": ["fig:gwr-what-passes"], "sha256": "7f715e78014f90b612aa839ef9f05363eff3246bbab0978453bf0e85a7987fa3", "kind": "drawing", "alt": "Two panels with twenty marks each. A list stops 3 and lets 17 pass, and 4 of the 17 do harm. The duty to show data stops 12 and lets 8 pass. 8 of the 12 are harmless, and 3 of the 8 do harm."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-what-passes", "source": "figs/T3/t3-12-what-passes.py", "function": "views", "labels": ["fig:gwr-what-passes"], "sha256": "01fc056b5b9b23dd8342c36ca3de833aa87b334c800dafae54ab4e064ffa9204", "kind": "drawing", "alt": "Two panels with twenty marks each. A list stops 3 and lets 17 pass, and 4 of the 17 do harm. The duty to show data stops 12 and lets 8 pass. 8 of the 12 are harmless, and 3 of the 8 do harm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

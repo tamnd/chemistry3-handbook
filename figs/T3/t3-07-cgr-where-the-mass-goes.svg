@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-07-cgr-where-the-mass-goes from figs/T3/t3-07-cgr-where-the-mass-goes.py, function views; fig:cgr-where-mass-goes -->
-<metadata id="m3-figure">{"name": "t3-07-cgr-where-the-mass-goes", "source": "figs/T3/t3-07-cgr-where-the-mass-goes.py", "function": "views", "labels": ["fig:cgr-where-mass-goes"], "sha256": "87fa188dc7a4b44765d96b0034690cff44e8c5d2e2495fcb401c7d0d8c99adba", "kind": "drawing", "alt": "Four bars of the same length, each 1 kg of glucose. Polylactide keeps 800 g and 200 g leave as water. HMF keeps 700 g and 300 g leave as water. Ethanol keeps 511 g and 489 g leave as carbon dioxide. Ethene keeps 311 g, 489 g leave as carbon dioxide and 200 g as water."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-cgr-where-the-mass-goes", "source": "figs/T3/t3-07-cgr-where-the-mass-goes.py", "function": "views", "labels": ["fig:cgr-where-mass-goes"], "sha256": "160b501c0a1079fd6ccfbc1b1afa07415e885e34041064dad2795c8318298992", "kind": "drawing", "alt": "Four bars of the same length, each 1 kg of glucose. Polylactide keeps 800 g and 200 g leave as water. HMF keeps 700 g and 300 g leave as water. Ethanol keeps 511 g and 489 g leave as carbon dioxide. Ethene keeps 311 g, 489 g leave as carbon dioxide and 200 g as water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

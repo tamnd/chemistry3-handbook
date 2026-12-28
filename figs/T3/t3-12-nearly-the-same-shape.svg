@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-12-nearly-the-same-shape from figs/T3/t3-12-nearly-the-same-shape.py, function views; fig:gwr-nearly-the-same-shape -->
-<metadata id="m3-figure">{"name": "t3-12-nearly-the-same-shape", "source": "figs/T3/t3-12-nearly-the-same-shape.py", "function": "views", "labels": ["fig:gwr-nearly-the-same-shape"], "sha256": "5618019f86b1f4ab11ba0e4e0d9e23fa1949b484ee02e8c78e268ba6fba84013", "kind": "structure", "alt": "Two flat formulas side by side. Both have a ring with an OH group on the left and on the right. In bisphenol A the bridge is a carbon atom with two CH3 groups. In bisphenol S it is a sulfur atom with two oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-nearly-the-same-shape", "source": "figs/T3/t3-12-nearly-the-same-shape.py", "function": "views", "labels": ["fig:gwr-nearly-the-same-shape"], "sha256": "b4307629917de2cf5bff39cd792c1f021b6db9c9cd98c866dee2ab3dd6dd2c39", "kind": "structure", "alt": "Two flat formulas side by side. Both have a ring with an OH group on the left and on the right. In bisphenol A the bridge is a carbon atom with two CH3 groups. In bisphenol S it is a sulfur atom with two oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-08-daughter-that-stays from figs/T3/t3-08-daughter-that-stays.py, function views; fig:dgr-daughter -->
-<metadata id="m3-figure">{"name": "t3-08-daughter-that-stays", "source": "figs/T3/t3-08-daughter-that-stays.py", "function": "views", "labels": ["fig:dgr-daughter"], "sha256": "3becfd97ab372cb0af5ac673afd7d488b4b699b40eee531cc0442ae08db2e8a6", "kind": "graph", "alt": "Two curves over 200 days. The parent falls from 1 to nearly 0 in 30 days. The daughter rises to 0.91 on day 27 and then falls slowly to one half on day 200."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-daughter-that-stays", "source": "figs/T3/t3-08-daughter-that-stays.py", "function": "views", "labels": ["fig:dgr-daughter"], "sha256": "20354497d46f20b14071dd7f90f037394df690c423036bf070d06e28185ff725", "kind": "graph", "alt": "Two curves over 200 days. The parent falls from 1 to nearly 0 in 30 days. The daughter rises to 0.91 on day 27 and then falls slowly to one half on day 200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-12-stores-still-leak from figs/T3/t3-12-stores-still-leak.py, function views; fig:gwr-stores-still-leak -->
-<metadata id="m3-figure">{"name": "t3-12-stores-still-leak", "source": "figs/T3/t3-12-stores-still-leak.py", "function": "views", "labels": ["fig:gwr-stores-still-leak"], "sha256": "db36439a3e5892c81edf891d6a9835a6766b611262d2eb69f68d172c4ac9a20d", "kind": "graph", "alt": "Three curves over 100 years, each with its own top as 100. The use is flat for 30 years and falls to zero in year 40. The store has its top in year 30 and is at a sixteenth of it in year 62. The gas in the air climbs until year 48 and then falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-stores-still-leak", "source": "figs/T3/t3-12-stores-still-leak.py", "function": "views", "labels": ["fig:gwr-stores-still-leak"], "sha256": "2ff22ee60751bcbb9412622ff300fe1257f533b53f51fd19acd9b319010f61df", "kind": "graph", "alt": "Three curves over 100 years, each with its own top as 100. The use is flat for 30 years and falls to zero in year 40. The store has its top in year 30 and is at a sixteenth of it in year 62. The gas in the air climbs until year 48 and then falls slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

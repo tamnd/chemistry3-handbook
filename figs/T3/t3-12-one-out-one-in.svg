@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure t3-12-one-out-one-in from figs/T3/t3-12-one-out-one-in.py, function views; fig:gwr-one-out-one-in -->
-<metadata id="m3-figure">{"name": "t3-12-one-out-one-in", "source": "figs/T3/t3-12-one-out-one-in.py", "function": "views", "labels": ["fig:gwr-one-out-one-in"], "sha256": "b23dfc4b75d927f4ed37e74b4afe4f8c6e7e4022c01c0a8e5e71380a570b2a5b", "kind": "graph", "alt": "Three lines from 2000 to 2017 that start at 1. Bisphenol A falls to 0.33. Bisphenol S rises to 1.9 with a band from 1.6 to 3.5. Bisphenol F rises to 2.7 with a band from 1.4 to 5.3."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-one-out-one-in", "source": "figs/T3/t3-12-one-out-one-in.py", "function": "views", "labels": ["fig:gwr-one-out-one-in"], "sha256": "792910d793b78a261ce7a6aa4fe9517e70ec45ed2817a4d1c53f6d856f620acd", "kind": "graph", "alt": "Three lines from 2000 to 2017 that start at 1. Bisphenol A falls to 0.33. Bisphenol S rises to 1.9 with a band from 1.6 to 3.5. Bisphenol F rises to 2.7 with a band from 1.4 to 5.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

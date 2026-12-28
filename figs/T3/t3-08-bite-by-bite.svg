@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-08-bite-by-bite from figs/T3/t3-08-bite-by-bite.py, function views; fig:dgr-bite-by-bite -->
-<metadata id="m3-figure">{"name": "t3-08-bite-by-bite", "source": "figs/T3/t3-08-bite-by-bite.py", "function": "views", "labels": ["fig:dgr-bite-by-bite"], "sha256": "1243e384cdf82a1b40f92e98a83a6f7e1af3f9e6aac327a6ecd3ebd413e19a28", "kind": "mechanism", "alt": "Two tails with the free end on the right. In the upper, straight tail five dashed lines cut off two carbon atoms each, numbered 1 to 5 from the right. In the lower tail one cut is possible. The next one meets a carbon atom with a branch, marked in red, and has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-bite-by-bite", "source": "figs/T3/t3-08-bite-by-bite.py", "function": "views", "labels": ["fig:dgr-bite-by-bite"], "sha256": "675357fa8c5854500782bd523ce65bff3f9a2a303e4919b6f490e7d45d899daa", "kind": "mechanism", "alt": "Two tails with the free end on the right. In the upper, straight tail five dashed lines cut off two carbon atoms each, numbered 1 to 5 from the right. In the lower tail one cut is possible. The next one meets a carbon atom with a branch, marked in red, and has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

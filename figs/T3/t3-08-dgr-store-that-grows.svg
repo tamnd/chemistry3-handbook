@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.35pt" height="231.07pt" viewBox="0 0 357.35 231.07">
 <!-- figure t3-08-dgr-store-that-grows from figs/T3/t3-08-dgr-store-that-grows.py, function views; fig:dgr-store -->
-<metadata id="m3-figure">{"name": "t3-08-dgr-store-that-grows", "source": "figs/T3/t3-08-dgr-store-that-grows.py", "function": "views", "labels": ["fig:dgr-store"], "sha256": "a4ec97f06f3d0b2530f2c5e73bd23d4154e7bace475601a57f502c423eb63054", "kind": "graph", "alt": "Three curves over two years with one kilogram a day. With a half-life of 5 days the store is flat at 7 kilograms after a few weeks. With 28 days it comes to 40. With 180 days it is at 244 after two years and still rising to 260."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-dgr-store-that-grows", "source": "figs/T3/t3-08-dgr-store-that-grows.py", "function": "views", "labels": ["fig:dgr-store"], "sha256": "29218abe27e7b7220880ff34d455a01dd93c3fd9de930f2788be3c9529652af3", "kind": "graph", "alt": "Three curves over two years with one kilogram a day. With a half-life of 5 days the store is flat at 7 kilograms after a few weeks. With 28 days it comes to 40. With 180 days it is at 244 after two years and still rising to 260."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
