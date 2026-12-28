@@ -44,7 +44,7 @@ So we need the bill of the whole way, from the fuel to the flask. Think of a gas
 The fuel for one megajoule in the flask, with the efficiencies of @ex:nrj-behind-the-plug. The line at 1 is the megajoule itself.
 :::
 
-Why does the station lose more than half? Not because its engineers are lazy. Heat is motion without order, and a current is motion with order. To turn the one into the other, some heat must always go to the cold side. P3 shows that no machine gets round this (@sec:oww-carnot). The other way round is easy: a wire turns all of its current into heat. So electricity is the finer good, and it is a pity to use it as warmth only.
+Why does the station lose more than half? Not because its engineers are lazy. Heat is motion without order, and a current is motion with order. To turn the one into the other, some heat must always go to the cold side. P3 shows that no machine gets round this (@sec:one-carnot). The other way round is easy: a wire turns all of its current into heat. So electricity is the finer good, and it is a pity to use it as warmth only.
 
 ::: remark rem:nrj-heat-is-not-electricity (Two kinds of megajoule) {lean="none: a remark on what may be added"}
 A megajoule of steam and a megajoule from the socket have the same unit and not the same history. Whoever adds them has to say how: as energy that crosses the line, or as fuel behind it. In this chapter we give $Q$ and $W$ apart, and where a sum stands, it is the energy at the line.

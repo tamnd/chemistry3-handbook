@@ -13,7 +13,7 @@ $$ \frac{119{,}627}{450} = 266\ \text{kJ for a mole} $$
 to a single place (@eq:lin-photon). That is a hundred times as much, and the liquid around it stays cool. *This* is what light can do and a wall cannot: put much energy into one molecule and leave its neighbours alone.
 
 ::: figure fig:nrj-mole-of-light {fig=t3-06-mole-of-light width=1}
-The energy of one mole of photons over the colours, computed. The short waves are the dear ones. The broken lines show three bonds of organic molecules, with typical values from tables.
+The energy of one mole of photons over the colours, computed. The short waves are the dear ones. The point is the lamp of @ex:nrj-lamp. The thermal motion at 20 °C would be a line of 2.4 kJ, too low to be seen here.
 :::
 
 Read the curve of @fig:nrj-mole-of-light as a price list. Red light of 700 nm costs 171 kJ for a mole, violet light of 400 nm costs 299. Whoever can do the job with red gets each photon for a little more than half.
