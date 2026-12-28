@@ -1,0 +1,16 @@
+key: percivale2026
+type: article
+authors: [Matteo Percivale, Mauro Andrea Pappagallo, Emanuele Moioli, Gabriella Garbarino]
+title: "Adaptation of Temperature Profiles in CO2 Methanation Reactors by an Appropriate Selection of Catalyst and Dilution Agent"
+journal: "Industrial & Engineering Chemistry Research"
+year: 2026
+volume: 65
+issue: 4
+pages: 1994-2005
+doi: 10.1021/acs.iecr.5c03331
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12919378/
+accessed: 2026-12-28
+open: true
+note: "Read as the text of Europe PMC, licence CC BY 4.0. All temperatures that we take from it are computed by the authors, who tested their model against a measured tube. We give the temperatures only."
+uses:
+  T6/11: "A cooled tube with a hill of 692 °C, the limit of 550 °C, and how well the model met a measured tube."
