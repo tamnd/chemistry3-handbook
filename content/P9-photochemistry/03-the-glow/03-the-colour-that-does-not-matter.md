@@ -59,7 +59,7 @@ $$ \frac{5 \times 10^{8}}{5 \times 10^{8} + 1 \times 10^{12}} = 0.0005 . $$
 Five photons for ten thousand molecules. The rest arrives in S₁. There the same race has another end, for the gap down to S₀ is wide, and to cross it without light is slow. Now the glow has its nanoseconds.
 
 ::: figure fig:glo-race {fig=p9-03-race-from-the-second-floor width=1}
-The streams of ten thousand molecules that begin in S₂. The width of a stream is a number of molecules. The stream of light from S₂ would be too thin to see, so it is drawn wider than it is. The rate constants are the invented ones of the text.
+The streams of ten thousand molecules that begin in S₂. The width of a stream counts molecules. The stream of light from S₂ would be too thin to see, so it is drawn wider than it is. The rate constants are the invented ones of the text.
 :::
 
 So the rule is no law of nature. It is the result of a race between a narrow gap and a wide one, and the narrow gap usually wins by a factor of a thousand. This tells you where to look for exceptions: *look for a molecule with a wide gap between S₂ and S₁.*

@@ -138,7 +138,7 @@ For @exr:glo-triangle-band. An invented band.
 :::
 
 ::: exercise exr:glo-moving-glow {level=3 kind=data}
-**A glow that moves.** A dye with a long arrow of charge is lit by a very short flash in a liquid that turns slowly. @fig:glo-problem-moving shows where the top of its glow stands.
+**A glow that moves.** A dye with a long arrow of charge is lit by a short flash in a liquid that turns slowly. @fig:glo-problem-moving shows where the top of its glow stands.
 
 | Time after the flash, ps | 0 | 25 | 50 | 100 | 200 | 400 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

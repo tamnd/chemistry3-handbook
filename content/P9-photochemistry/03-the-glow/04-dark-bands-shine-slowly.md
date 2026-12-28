@@ -8,7 +8,7 @@ It is the dark one, if both dyes can glow at all. A molecule that takes light gr
 
 ## The same door both ways {#sec:glo-same-door}
 
-When a molecule takes a photon, its cloud must swing in step with the light. How well it can do this is told by one number, the [[transition dipole]] of the two states (@def:jmp-transition-dipole). It is a property of the *pair* of states, and it has no direction in time. Up or down, it is the same number.
+When a molecule takes a photon, its cloud must swing in step with the light. How well it can do this is told by one number, the [[transition-dipole|transition dipole]] of the two states (@def:jmp-transition-dipole). It is a property of the *pair* of states, and it has no direction in time. Up or down, it is the same number.
 
 ::: figure fig:glo-same-door {fig=p9-03-same-door-both-ways width=1}
 One door between two rooms. A wide door lets many in, and it empties the room quickly. A narrow door does neither. The door is the transition dipole, and the rooms are the two states.
@@ -85,7 +85,7 @@ The rate constant for four choices of the blue edge. Below: the way in of the gr
 
 *The mirror.* The relation wants the two valleys to be alike. For quinine, or for the protein of the jellyfish, something large moves between going in and coming out, and you should not trust it.
 
-The authors say this too: it holds for *strongly allowed* bands, and less for weak ones [@stricklerberg1962]. For a very weak band the light often gets in by a back door, a shaking that lends strength from another state, and then the simple picture of one door fails.
+The authors say this too: it holds for *strongly allowed* bands, and less for weak ones [@stricklerberg1962]. For a weak band the light often gets in by a back door, a shaking that lends strength from another state, and then the simple picture of one door fails.
 
 Even so, look at what it can do over a wide range. With the same width and at the same place, a band of 50 L/(mol cm) belongs to a wait of microseconds, and a band of 50,000 to a wait of nanoseconds. No clock error and no edge will hide a factor of a thousand.
 

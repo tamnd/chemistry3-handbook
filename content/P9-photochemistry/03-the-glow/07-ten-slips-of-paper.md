@@ -38,7 +38,7 @@ title: Ten Slips of Paper
 
 - *(a)* Which line do both spectra have in common?
 - *(b)* How far apart are the two tallest lines? How many steps is this?
-- *(c)* Which of your three numbers would you change to get a larger Stokes shift? Which one leaves the shift alone?
+- *(c)* Which of your three numbers would you change to get a larger Stokes shift? Which one does not change the shift?
 - *(d)* What do you see if you fold where the *tallest* lines meet in the middle?
 
 *What we found with a program.* The way in has 20,000, 21,200, 22,400 and 23,600 cm⁻¹. The way out has 20,000, 18,800, 17,600 and 16,400. *(a)* The line at 20,000, from L0 to U0 and back. It is the only one, and it is the fold. *(b)* 21,200 and 18,800 are 2,400 cm⁻¹ apart, two steps. One step stays behind above and one below. *(c)* A longer step or a larger mean number of steps gives a larger shift. The distance of the lowest rungs moves both spectra together. *(d)* It is the same fold, because the tallest lines are mirror partners.

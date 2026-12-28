@@ -156,9 +156,11 @@ and $\tau_\mathrm{n} = 7.9$ ns.
 3. 384 cm⁻¹, 4.6 kJ/mol. 4. $0.8\lambda$ and $\lambda$, together $1.8\lambda$. The middle lies $0.1\lambda$ below $E_0$.
 :::
 
-::: solution exr:glo-twice-one-cooling
-*Hint.* Draw both parabolas and mark the sideways distance $d$ of their lowest points. How high does a spring stand at this distance?
+::: hint exr:glo-twice-one-cooling
+Draw both parabolas and mark the sideways distance $d$ of their lowest points. How high does a spring stand at this distance?
+:::
 
+::: solution exr:glo-twice-one-cooling
 1. The molecule starts at the lowest point of the lower valley. In the upper valley this place lies $d$ to the side, so the molecule stands $\lambda = \tfrac12 kd^2$ above the lowest point. For the way down it starts at the lowest point of the upper valley. In the lower valley this place lies $d$ to the side as well, with the same spring. So it is $\tfrac12 kd^2 = \lambda$ again.
 2. The arrow up is $E_0 + \lambda$, and the arrow down is $E_0 - \lambda$. The difference is $2\lambda$, and the middle is $E_0$.
 3. $768/2 = 384$ cm⁻¹. Times 0.011963 this is 4.6 kJ/mol.
@@ -170,13 +172,15 @@ and $\tau_\mathrm{n} = 7.9$ ns.
 1. 488 and 588 nm. 3. 50 ps. 5. At 586 nm, and at 513 nm.
 :::
 
-::: solution exr:glo-moving-glow
-*Hint.* Take 17,000 cm⁻¹ away from each number first.
+::: hint exr:glo-moving-glow
+Take 17,000 cm⁻¹ away from each number first.
+:::
 
+::: solution exr:glo-moving-glow
 1. $10^7/20{,}500 = 488$ nm and $10^7/17{,}000 = 588$ nm. The last point is 1 cm⁻¹ away from the end.
 2. The neighbours turn, and the upper level goes down. The nuclei of the dye have cooled long before. The absorption does not move, because it belongs to neighbours that stand for the short arrow.
 3. The distances are 3,500, 2,123, 1,288, 474, 64 and 1 cm⁻¹. After 50 ps $1{,}288/3{,}500 = 0.37$ is left. So the time is 50 ps, and $\tilde\nu = 17{,}000 + 3{,}500\,\mathrm{e}^{-t/50\,\mathrm{ps}}$.
-4. At 490 nm the light is strong at once and is gone after about 100 ps. This looks like a very short lifetime, and it is none. At 588 nm there is little light at the start. It grows during the first 100 ps and dies away with the lifetime of 3 ns.
+4. At 490 nm the light is strong at once and is gone after about 100 ps. This looks like a short lifetime, and it is none. At 588 nm there is little light at the start. It grows during the first 100 ps and dies away with the lifetime of 3 ns.
 5. The slow instrument takes a mean in which each moment counts with the molecules that are still excited. For a lifetime $\tau$ and a turning time $\theta$ the mean of $\mathrm{e}^{-t/\theta}$ is $\theta/(\theta + \tau)$. With 3 ns: $17{,}000 + 3{,}500 \times 50/3{,}050 = 17{,}057$ cm⁻¹, or 586 nm. With 20 ps: $17{,}000 + 3{,}500 \times 50/70 = 19{,}500$ cm⁻¹, or 513 nm. A dye that dies quickly shows you neighbours that have hardly begun.
 :::
 
@@ -184,9 +188,11 @@ and $\tau_\mathrm{n} = 7.9$ ns.
 1. 1.00, 0.25 and 1.00. 4. A quarter of it, 0.15 of 0.60, belongs to the dye.
 :::
 
-::: solution exr:glo-shadow-does-not-fit
-*Hint.* Divide the shadow by the person.
+::: hint exr:glo-shadow-does-not-fit
+Divide the shadow by the person.
+:::
 
+::: solution exr:glo-shadow-does-not-fit
 1. $1.00/1.00 = 1.00$, then $0.15/0.60 = 0.25$, then $0.30/0.30 = 1.00$.
 2. *One kind.* The dye goes to S₂ with 380 nm, and three of four molecules get lost before they reach S₁. The rule of Vavilov is broken. *Two kinds.* A second substance takes light at 380 nm and does not glow.
 3. The first one. Light of 300 nm lifts the dye still higher. On the way down it would come through S₂ as well, and there it should lose molecules too. It loses none.
@@ -198,9 +204,11 @@ and $\tau_\mathrm{n} = 7.9$ ns.
 1. 10 ps and 3.5 ns. 2. $1.0\times10^{11}$ and $8.6\times10^{7}\ \mathrm{s^{-1}}$. 4. No, it is another motion.
 :::
 
-::: solution exr:glo-frozen-glass
-*Hint.* The yield and $k_\mathrm{f}$ give the lifetime, and the lifetime gives the sum of all rates.
+::: hint exr:glo-frozen-glass
+The yield and $k_\mathrm{f}$ give the lifetime, and the lifetime gives the sum of all rates.
+:::
 
+::: solution exr:glo-frozen-glass
 1. $0.002/(2.0\times10^{8}) = 1.0\times10^{-11}$ s, or 10 ps. $0.70/(2.0\times10^{8}) = 3.5$ ns.
 2. $1/\tau - k_\mathrm{f}$ gives $1.0\times10^{11}$ and $8.6\times10^{7}\ \mathrm{s^{-1}}$. The glass has slowed them down by more than a thousand.
 3. For example: In the liquid the two rings twist about the bond between them after the flash. Twisted, the molecule falls back to the ground state without light. In the glass the neighbours stand still and leave no room for the twist. So this way out is closed. The molecule waits until it glows.
@@ -212,9 +220,11 @@ and $\tau_\mathrm{n} = 7.9$ ns.
 1. 6,000 L/(mol cm). 2. $2.2\times10^{8}\ \mathrm{s^{-1}}$, 4.6 ns, 0.26. 3. About 0.2 to 0.35. 4. See the solution.
 :::
 
-::: solution exr:glo-yield-from-lifetime
-*Hint.* Look at @sec:glo-area for the box, and at @sec:glo-trust for the doubts.
+::: hint exr:glo-yield-from-lifetime
+Look at @sec:glo-area for the box, and at @sec:glo-trust for the doubts.
+:::
 
+::: solution exr:glo-yield-from-lifetime
 1. $80{,}000 \times 1{,}500/20{,}000 = 6{,}000$ L/(mol cm).
 2. $k_\mathrm{f} = 2.88\times10^{-9} \times 1.36^2 \times 19{,}000^3 \times 6{,}000 = 2.2\times10^{8}\ \mathrm{s^{-1}}$. This gives $\tau_\mathrm{n} = 4.6$ ns and $\Phi_\mathrm{f} = 1.2/4.6 = 0.26$.
 3. The lifetime is the best number, good to a few percent. The box leaves out the shoulder, and a real band can have 20 or 30 percent more. The equation was off by up to a quarter for our three proteins. So 0.2 to 0.35 is an honest range.

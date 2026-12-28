@@ -8,7 +8,7 @@ A hand on a wheel of colours, and a lamp behind a wall. You turn the wheel, and 
 
 Imagine a box with a wheel on the outside. The wheel has all the colours of the rainbow, and you may turn it as you like. Violet goes in. Out comes green. You turn to blue, and out comes the same green, a bit stronger. You turn to yellow, and the box goes dark.
 
-Such boxes exist, and they are very small. Each of them is a protein, a barrel four millionths of a millimetre long with a dye in its middle. One of the first was found in a jellyfish [@wikipediagfp2026]. Today there is a whole family. We take three of its members through this chapter. One glows blue, one glows green and one glows yellow.
+Such boxes exist, and they are tiny. Each of them is a protein, a barrel four millionths of a millimetre long with a dye in its middle. One of the first was found in a jellyfish [@wikipediagfp2026]. Today there is a whole family. We take three of its members through this chapter. One glows blue, one glows green and one glows yellow.
 
 All three do two strange things. First, the light that comes out is always *a little redder* than the light that goes in best. Second, if you draw both kinds of light as curves, the two curves look like a face and its picture in a mirror. Nobody has put a mirror into the barrel.
 

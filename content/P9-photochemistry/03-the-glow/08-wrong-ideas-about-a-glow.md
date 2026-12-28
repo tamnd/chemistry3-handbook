@@ -15,7 +15,7 @@ Put out the lamp, and the vest goes dark within nanoseconds. A source would go o
 ::: misconception mis:glo-bluer-in-bluer-out (Bluer light in gives a bluer glow)
 "A larger photon goes in, so a larger photon comes out."
 
-The larger photon does bring more energy. But the molecule gives the extra part away as heat before it shines. It always starts from the same rung, so the glow has always the same colour (@fig:glo-two-ways). What changes is the heat, and how many molecules are lit.
+The larger photon does bring more energy. But the molecule gives the extra part away as heat before it shines. It always starts from the same rung, so the glow has always the same colour (@sec:glo-two-ways and @fig:glo-two-ways). What changes is the heat, and how many molecules are lit.
 
 There is a true part. At the red edge of the absorption, in a stiff glass or in a mixture of two dyes, the colour that goes in *can* move the colour that comes out. Then you know that not all the molecules are alike, or that they had no time to rest.
 :::

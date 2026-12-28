@@ -38,6 +38,6 @@ Close the book and answer them a day from now. The section in brackets has the a
 
 1. Which two coolings make a glow redder? (@sec:glo-two-coolings)
 2. Why does a mirror appear in the spectra, when there is none in the molecule? (@sec:glo-rungs)
-3. What does the colour that goes in change, and what does it leave alone? (@sec:glo-shadow)
+3. What does the colour that goes in change, and what does it not change? (@sec:glo-shadow)
 4. Why can you know from the darkness of a flask how long a molecule waits? (@sec:glo-same-door)
 5. The dye of a green protein is dark without its barrel. What does the barrel do? (@sec:glo-stiff)
