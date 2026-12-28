@@ -26,7 +26,7 @@ def f(c):
             ring(c, p, color=color)
             words(c, p[0] + (0.15 if fn is num.shake else -0.12), p[1] + (0.24 if fn is num.shake else -0.3), f"{KJ * fn(w):.1f}",
                   pos="right" if fn is num.shake else "left", size=SMALL, color=color)
-    words(c, *g(log10(27), 9.6), "spring: no limit on the left", pos="right", color=SHAKE)
+    words(c, *g(log10(30), 9.2), "spring: no limit", pos="right", color=SHAKE)
     words(c, *g(log10(5.6), 3.6), "free turn", pos="right", color=TURN)
     words(c, *g(log10(130), 5.3), "the mix", pos="right")
     a = g(log10(100), 0)

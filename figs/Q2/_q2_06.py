@@ -161,7 +161,9 @@ def solid(c, name, x, y, scale=0.8, turn=0.0, tilt=0.0, xyz=None, **kw):
         a, b, d = PAIRS[name]
         c.fixed = 1.0
         dx, dy = scale * d / 2 * cos(radians(20)), scale * d / 2 * sin(radians(20))
-        c.segment((x - dx, y - dy), (x + dx, y + dy), width=1.1, layer=FILL)
+        for h in ((0,) if a == "H" else (-1, 0, 1)):                                     # one line for H2, three for CO and N2
+            u, v = -h * 0.2 * scale * sin(radians(20)), h * 0.2 * scale * cos(radians(20))
+            c.segment((x - dx + u, y - dy + v), (x + dx + u, y + dy + v), width=1.1, layer=FILL)
         for s, k in ((a, -1), (b, 1)):
             r = scale * models.radius(s)
             elements.atom(c, (x + k * dx, y + k * dy), s, r=r, show="symbol" if r >= models.LETTER else "none")

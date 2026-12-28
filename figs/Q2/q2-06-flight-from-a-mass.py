@@ -3,13 +3,13 @@
 from _q2_06 import FLY, FULL, GREY, SMALL, R, figure, graph, log, log10, num, page, ring, words
 
 H = 3.1
-GASES = (("H$_2$", 2.016, "above"), ("He", 4.0026, "above"), ("CH$_4$", 16.043, "above"), ("Ne", 20.180, "below"), ("N$_2$", 28.0061, "above"),
+GASES = (("H$_2$", 2.016, "below"), ("He", 4.0026, "above"), ("CH$_4$", 16.043, "above"), ("Ne", 20.180, "below"), ("N$_2$", 28.0061, "above"),
          ("Ar", 39.95, "below"), ("butane", 58.12, "above"))
 assert abs(num.flight(28.0061) - 150.42) < 0.005 and abs(1.5 * R * log(2) - 8.64) < 0.01
 
 
 @figure("q2-06-flight-from-a-mass", size=(FULL, H), kind="graph",
-        alt="A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.5, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 "
+        alt="A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.6, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 "
             "and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6.")
 def f(c):
     page(c, H)

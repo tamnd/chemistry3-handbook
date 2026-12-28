@@ -22,4 +22,4 @@ def f(c):
         c.segment(g(74.1 - w, e), g(74.1 + w, e), color=color, width=2.0)
         c.segment(g(74.1 + w, e), g(98, e), color=color, width=0.7, dash="dotted")
         words(c, 9.2, g(0, e)[1], s, pos="right", color=color)
-    words(c, 9.2, 5.6, ["The surface does not", "know the masses."], pos="right", size=SMALL, color=GREY)
+    words(c, 9.2, 5.6, ["The curve is the same", "for both molecules."], pos="right", size=SMALL, color=GREY)

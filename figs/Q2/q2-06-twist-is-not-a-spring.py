@@ -26,5 +26,5 @@ def f(c):
             c.segment(g(m - half, v), g(m + half, v), color=GREY, width=1.0)
     words(c, *g(120, 13.3), "12.2", size=SMALL, color=TURN)
     words(c, *g(235, 14.6), "the parabola", pos="right", color=SHAKE)
-    words(c, *g(258, 8.2), "the twist", pos="right", color=TURN)
+    words(c, *g(300, 7.6), "the twist", color=TURN)
     words(c, *g(60, 6.2), "two levels", size=SMALL, color=GREY)

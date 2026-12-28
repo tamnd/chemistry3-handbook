@@ -3,7 +3,7 @@
 from _q2_06 import FULL, GREY, SHAKE, SMALL, figure, graph, num, page, rect, ring, words
 
 H = 2.9
-assert [f"{num.shake(w):.2f}" for w in (50, 100, 200, 500, 1000)] == ["20.16", "14.45", "8.92", "2.80", "0.39"]
+assert [f"{num.shake(w):.2f}" for w in (50, 100, 200, 500, 1000)] == ["20.16", "14.45", "8.92", "2.75", "0.39"]
 
 
 @figure("q2-06-shake-from-a-wave", size=(FULL, H), kind="graph",
@@ -20,5 +20,5 @@ def f(c):
         p = g(w, num.shake(w))
         ring(c, p, color=SHAKE)
         words(c, p[0] + 0.18, p[1] + 0.22, f"{num.shake(w):.1f}", pos="right", size=SMALL)
-    words(c, 2.15, 5.85, "soft: here one spring counts as much as the whole difference between two gases", pos="right", size=SMALL, color=SHAKE)
+    words(c, 2.15, 5.85, "soft: one such spring counts", pos="right", size=SMALL, color=SHAKE)
     words(c, g(1650, 0)[0], g(0, 3.2)[1], "stiff: nearly nothing", size=SMALL, color=GREY)

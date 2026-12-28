@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure q2-06-from-bend-to-wave from figs/Q2/q2-06-from-bend-to-wave.py, function f; no label -->
-<metadata id="m3-figure">{"name": "q2-06-from-bend-to-wave", "source": "figs/Q2/q2-06-from-bend-to-wave.py", "function": "f", "labels": [], "sha256": "ac7ab173d43dfbfdab1f70ee1fb5bb598db5b053598b616c215c154b86b12cde", "kind": "drawing", "alt": "Three boxes with arrows between them. The first has a steep valley, the bend of the surface, 2295 newton per metre for nitrogen. The second has two atoms on a spring, with the moving mass 7.00 u. The third has a wave, 2359 per centimetre."}</metadata>
+<!-- figure q2-06-from-bend-to-wave from figs/Q2/q2-06-from-bend-to-wave.py, function f; fig:ens-from-bend-to-wave -->
+<metadata id="m3-figure">{"name": "q2-06-from-bend-to-wave", "source": "figs/Q2/q2-06-from-bend-to-wave.py", "function": "f", "labels": ["fig:ens-from-bend-to-wave"], "sha256": "1af9abb9f04ec8d18bfccb78d897c3e4e986211a8b34ebb4c7fa898c9db1d0b3", "kind": "drawing", "alt": "Three boxes with arrows between them. The first has a steep valley, the bend of the surface, 2295 newton per metre for nitrogen. The second has two atoms on a spring, with the moving mass 7.00 u. The third has a wave, 2359 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,30 +199,30 @@
 <use xlink:href="#glyph-0-2" x="320.261" y="20.368"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-5" x="19.281" y="125.59"/>
-<use xlink:href="#glyph-0-16" x="23.809" y="125.59"/>
-<use xlink:href="#glyph-0-8" x="26.234" y="125.59"/>
-<use xlink:href="#glyph-0-0" x="29.723" y="125.59"/>
-<use xlink:href="#glyph-0-11" x="32.55" y="125.59"/>
-<use xlink:href="#glyph-0-4" x="36.639" y="125.59"/>
-<use xlink:href="#glyph-0-12" x="41.489" y="125.59"/>
-<use xlink:href="#glyph-0-2" x="45.318" y="125.59"/>
+<use xlink:href="#glyph-0-5" x="19.281" y="124.233"/>
+<use xlink:href="#glyph-0-16" x="23.809" y="124.233"/>
+<use xlink:href="#glyph-0-8" x="26.234" y="124.233"/>
+<use xlink:href="#glyph-0-0" x="29.723" y="124.233"/>
+<use xlink:href="#glyph-0-11" x="32.55" y="124.233"/>
+<use xlink:href="#glyph-0-4" x="36.639" y="124.233"/>
+<use xlink:href="#glyph-0-12" x="41.489" y="124.233"/>
+<use xlink:href="#glyph-0-2" x="45.318" y="124.233"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-6" x="51.555" y="125.59"/>
-<use xlink:href="#glyph-0-7" x="56.064" y="125.59"/>
+<use xlink:href="#glyph-0-6" x="51.555" y="124.233"/>
+<use xlink:href="#glyph-0-7" x="56.064" y="124.233"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-0" x="61.075" y="125.59"/>
-<use xlink:href="#glyph-0-1" x="63.902" y="125.59"/>
-<use xlink:href="#glyph-0-2" x="68.716" y="125.59"/>
+<use xlink:href="#glyph-0-0" x="61.075" y="124.233"/>
+<use xlink:href="#glyph-0-1" x="63.902" y="124.233"/>
+<use xlink:href="#glyph-0-2" x="68.716" y="124.233"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-11" x="74.952" y="125.59"/>
-<use xlink:href="#glyph-0-0" x="79.041" y="125.59"/>
-<use xlink:href="#glyph-0-6" x="81.868" y="125.59"/>
-<use xlink:href="#glyph-0-13" x="86.378" y="125.59"/>
-<use xlink:href="#glyph-0-8" x="93.446" y="125.59"/>
+<use xlink:href="#glyph-0-11" x="74.952" y="124.233"/>
+<use xlink:href="#glyph-0-0" x="79.041" y="124.233"/>
+<use xlink:href="#glyph-0-6" x="81.868" y="124.233"/>
+<use xlink:href="#glyph-0-13" x="86.378" y="124.233"/>
+<use xlink:href="#glyph-0-8" x="93.446" y="124.233"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="55.505" y="59.654"/>

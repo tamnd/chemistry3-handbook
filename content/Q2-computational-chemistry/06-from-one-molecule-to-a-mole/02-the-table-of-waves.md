@@ -46,7 +46,7 @@ Now compare. The computed waves of water lie above the measured bands, all three
 
 *The first gap is the method.* Hartree-Fock makes bonds too stiff, and the waves come out much too high. A functional does better. To see this gap, you must compare like with like: the computed *harmonic* wave with the measured *harmonic* wave. The measured harmonic wave is the curvature at the bottom of the true curve, and people get it from many lines of a spectrum together.
 
-*The second gap is the curve.* The formula puts a parabola into the valley. The true curve of a stretch is flatter on the far side, so its levels lie closer together. The band that you see in a spectrum is the step from the first to the second level, and it lies lower than the harmonic wave (@sec:mrs-first-step). For the stretches of water this gap is about 180 cm⁻¹, and for the bend it is 54 cm⁻¹ [@cccbdb2022; @cccbdbfundamentals2022]. *A perfect method would have it too.*
+*The second gap is the curve.* The formula puts a parabola into the valley. The true curve of a stretch is flatter on the far side, so its levels lie closer together. The band that you see in a spectrum is the step from the first to the second level, and it lies lower than the harmonic wave (@sec:shk-shorter-steps). For the stretches of water this gap is about 180 cm⁻¹, and for the bend it is 54 cm⁻¹ [@cccbdb2022; @cccbdbfundamentals2022]. *A perfect method would have it too.*
 
 So a computed harmonic wave that hits the band exactly is no triumph. Two errors have cancelled there. Chapter 10 multiplies the computed waves by one factor to close both gaps in the mean, and it tells how good that is.
 

@@ -2,8 +2,6 @@
 
 from _q2_06 import FLY, FULL, GREY, SHAKE, SMALL, TURN, arc, figure, page, rect, spring, two, words
 
-import random
-
 H = 2.75
 
 
@@ -20,12 +18,8 @@ def f(c):
     words(c, 2.05, 0.6, "what you see")
     # the molecules
     rect(c, 4.5, 1.3, 8.95, 6.05)
-    rnd, done = random.Random(4), [(5.35, 5.05), (7.75, 4.0), (5.9, 2.35), (7.4, 5.3)]
-    while len(done) < 8:
-        p = (rnd.uniform(4.95, 8.5), rnd.uniform(1.7, 5.7))
-        if all((p[0] - q[0]) ** 2 + (p[1] - q[1]) ** 2 > 1.55 for q in done):
-            done.append(p)
-            two(c, *p, turn=rnd.uniform(0, 180), r=0.14, show="none")
+    for x, y, turn in ((5.15, 3.85, 110), (6.35, 3.5, 20), (7.75, 2.2, 145), (8.4, 1.75, 60)):
+        two(c, x, y, turn=turn, r=0.14, show="none")
     two(c, 5.35, 5.05, turn=25, r=0.2)
     c.arrow((5.8, 5.2), (7.0, 5.62), color=FLY, width=1.8)
     words(c, 7.1, 5.3, "flies", pos="right", color=FLY)

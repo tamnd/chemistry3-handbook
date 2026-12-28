@@ -18,7 +18,7 @@ def f(c):
         words(c, x + 1.87, 5.42, s)
     c.path([(2.07 + t / 20, 1.95 + 2.4 * (t / 20) ** 2 / 1.0) for t in range(-20, 21)], color="ink", width=1.6)
     c.segment((0.55, 1.72), (3.6, 1.72), color=GREY, width=0.8)
-    words(c, 2.07, 1.5, "distance of the atoms", size=SMALL, color=GREY)
+    words(c, 2.07, 1.55, "distance of the atoms", size=SMALL, color=GREY)
     words(c, 2.07, 3.95, r"$E$")
     for x in (5.7, 7.75):
         elements.atom(c, (x, 3.2), "N", r=0.42, show="symbol")

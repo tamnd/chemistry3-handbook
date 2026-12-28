@@ -15,4 +15,4 @@ def f(c):
     _, y1, _ = table(c, 0.2, 5.75, (4.6, 2.9, 1.6, 2.2, 1.8), ("", "", "atoms", "on a line?", "waves"),
                      [("", s, str(n), "....", "....") for _, s, n in names], height=0.92, left=2)
     for i, (name, _, _) in enumerate(names):
-        solid(c, name, 2.2, y1 - 0.92 * (i + 0.5), scale=0.34, turn=20 if name != "butane" else 8, tilt=18)
+        solid(c, name, 2.2, y1 - 0.92 * (i + 0.5), scale=0.25 if name == "butane" else 0.34, turn=20 if name != "butane" else 8, tilt=-62 if name == "ammonia" else 18)

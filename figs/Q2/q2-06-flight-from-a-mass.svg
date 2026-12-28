@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure q2-06-flight-from-a-mass from figs/Q2/q2-06-flight-from-a-mass.py, function f; no label -->
-<metadata id="m3-figure">{"name": "q2-06-flight-from-a-mass", "source": "figs/Q2/q2-06-flight-from-a-mass.py", "function": "f", "labels": [], "sha256": "ac317f8780a182ecae4f6c0fc74e3712bdb65527953dfe0713bb154424edf372", "kind": "graph", "alt": "A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.5, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6."}</metadata>
+<!-- figure q2-06-flight-from-a-mass from figs/Q2/q2-06-flight-from-a-mass.py, function f; fig:ens-flight-from-a-mass -->
+<metadata id="m3-figure">{"name": "q2-06-flight-from-a-mass", "source": "figs/Q2/q2-06-flight-from-a-mass.py", "function": "f", "labels": ["fig:ens-flight-from-a-mass"], "sha256": "e3c2d7bc45a5c07c01ba521bc60763787d0723b191405debbe75d565e12124e0", "kind": "graph", "alt": "A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.6, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -373,17 +373,17 @@
 <use xlink:href="#glyph-1-15" x="168.462" y="18.354"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-29" x="24.835" y="152.534"/>
+<use xlink:href="#glyph-1-29" x="70.067" y="172.687"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="31.371" y="154.414"/>
+<use xlink:href="#glyph-4-0" x="76.603" y="174.567"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="36.882" y="152.534"/>
-<use xlink:href="#glyph-1-25" x="41.045" y="152.534"/>
-<use xlink:href="#glyph-1-30" x="45.208" y="152.534"/>
-<use xlink:href="#glyph-1-24" x="49.371" y="152.534"/>
-<use xlink:href="#glyph-1-31" x="51.341" y="152.534"/>
+<use xlink:href="#glyph-1-25" x="82.114" y="172.687"/>
+<use xlink:href="#glyph-1-25" x="86.277" y="172.687"/>
+<use xlink:href="#glyph-1-30" x="90.44" y="172.687"/>
+<use xlink:href="#glyph-1-24" x="94.603" y="172.687"/>
+<use xlink:href="#glyph-1-31" x="96.573" y="172.687"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-29" x="76.922" y="131.92"/>
