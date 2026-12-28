@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure p7-10-five-points-five-profiles from figs/P7/p7-10-five-points-five-profiles.py, function five; fig:duk-five-points-five-profiles -->
-<metadata id="m3-figure">{"name": "p7-10-five-points-five-profiles", "source": "figs/P7/p7-10-five-points-five-profiles.py", "function": "five", "labels": ["fig:duk-five-points-five-profiles"], "sha256": "05906ddeea0a63471e676c053d9c66ca40456a2970d7fb91f5648e075e328808", "kind": "graph", "sidecar": "2400c748dad3808c193388d7992fe8dd4d43a58b046b39832ce130af9199bfa5", "alt": "Above, a duck with five numbered points: 1 on the climb, 2 at the peak, 3 at the turn, 4 where the way back crosses zero, 5 at the second peak. Below, five small graphs of the partner against the distance from 0 to 100 micrometres, with a dashed tangent at the metal. 1: almost full. 2: a quarter at the metal, a short hollow. 3: empty at the metal, a long hollow. 4: flat at the metal, still low. 5: three quarters at the metal, and lower farther out."}</metadata>
+<metadata id="m3-figure">{"name": "p7-10-five-points-five-profiles", "source": "figs/P7/p7-10-five-points-five-profiles.py", "function": "five", "labels": ["fig:duk-five-points-five-profiles"], "sha256": "ca1134c1002c824ab9c39d84c501688ec18ddee8e51408a9c2d85c56039bc471", "kind": "graph", "sidecar": "2400c748dad3808c193388d7992fe8dd4d43a58b046b39832ce130af9199bfa5", "alt": "Above, a duck with five numbered points: 1 on the climb, 2 at the peak, 3 at the turn, 4 where the way back crosses zero, 5 at the second peak. Below, five small graphs of the partner against the distance from 0 to 100 micrometres, with a dashed tangent at the metal. 1: almost full. 2: a quarter at the metal, a short hollow. 3: empty at the metal, a long hollow. 4: flat at the metal, still low. 5: three quarters at the metal, and lower farther out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -498,20 +498,20 @@
 <use xlink:href="#glyph-1-12" x="233.354" y="246.609"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="12.442" y="157.776"/>
-<use xlink:href="#glyph-1-5" x="16.269" y="157.776"/>
-<use xlink:href="#glyph-1-32" x="21.08" y="157.776"/>
-<use xlink:href="#glyph-1-4" x="25.167" y="157.776"/>
+<use xlink:href="#glyph-1-21" x="12.442" y="153.676"/>
+<use xlink:href="#glyph-1-5" x="16.269" y="153.676"/>
+<use xlink:href="#glyph-1-32" x="21.08" y="153.676"/>
+<use xlink:href="#glyph-1-4" x="25.167" y="153.676"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-33" x="30.229" y="157.776"/>
-<use xlink:href="#glyph-1-5" x="34.87" y="157.776"/>
-<use xlink:href="#glyph-1-28" x="39.682" y="157.776"/>
-<use xlink:href="#glyph-1-3" x="43.769" y="157.776"/>
+<use xlink:href="#glyph-1-33" x="30.229" y="153.676"/>
+<use xlink:href="#glyph-1-5" x="34.87" y="153.676"/>
+<use xlink:href="#glyph-1-28" x="39.682" y="153.676"/>
+<use xlink:href="#glyph-1-3" x="43.769" y="153.676"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-34" x="50.851" y="157.776"/>
-<use xlink:href="#glyph-1-3" x="55.6" y="157.776"/>
-<use xlink:href="#glyph-1-13" x="60.447" y="157.776"/>
+<use xlink:href="#glyph-1-34" x="50.851" y="153.676"/>
+<use xlink:href="#glyph-1-3" x="55.6" y="153.676"/>
+<use xlink:href="#glyph-1-13" x="60.447" y="153.676"/>
 </g>
 </svg>
