@@ -1,0 +1,13 @@
+key: bintu2005
+type: article
+authors: ["Lacramioara Bintu", "Nicolas E. Buchler", "Hernan G. Garcia", "Ulrich Gerland", "Terence Hwa", "Jane Kondev", "Rob Phillips"]
+title: "Transcriptional regulation by the numbers: models"
+journal: "Current Opinion in Genetics and Development"
+volume: "15"
+year: 2005
+pages: "116-124"
+doi: 10.1016/j.gde.2005.02.007
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/10: "The states of a promoter and their weights."

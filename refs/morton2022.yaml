@@ -1,0 +1,13 @@
+key: morton2022
+type: article
+authors: [Jackie Morton, Craig Sams, Elizabeth Leese, Fiona Garner, Shahwaiz Iqbal, Kate Jones]
+title: "Biological Monitoring: Evidence for Reductions in Occupational Exposure and Risk"
+journal: Frontiers in Toxicology
+volume: 4
+year: 2022
+pages: "836567"
+doi: 10.3389/ftox.2022.836567
+open: true
+note: "Read at PubMed Central, PMC8979160: the part on benzene, whose limit in the list of the American hygienists fell from 100 ppm in 1946 to 0.5 ppm in 1997."
+uses:
+  T3/02: "The first and the last point in the figure of the limits of benzene."

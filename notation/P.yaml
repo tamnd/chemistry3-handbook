@@ -1542,9 +1542,9 @@ symbols:
     concept: spectral-resolution
     volume: P5/12-inside-the-instrument
     local: false
-  - latex: \tau_{\tilde\nu}
+  - latex: \tau(z)
     macro: ""
-    meaning: "optical depth at one wavenumber, always with the index"
+    meaning: "optical depth at one wavenumber, from the height z up to space"
     concept: optical-depth
     volume: P5/13-air-and-stars
     local: false

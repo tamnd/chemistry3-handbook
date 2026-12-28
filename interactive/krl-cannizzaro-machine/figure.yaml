@@ -15,7 +15,7 @@ inputs:
     start: 1
 readout:
   - key: weight
-    label: {en: "Weight of a molecule, hydrogen = 2", vi: "Khối lượng một phân tử, hydrogen = 2"}
+    label: {en: "Weight of a molecule, hydrogen = 2", vi: "Trọng lượng một phân tử, hydrogen = 2"}
     unit: ""
     digits: 1
   - key: times
@@ -35,10 +35,10 @@ say:
     vi: "Chỉ có 1 phần hydrogen. Đó là một nửa của khí tự do, vậy phân tử hydrogen đã bị cắt đôi."
   more:
     en: "The share of hydrogen is a whole number of ones. Compare it with other gases."
-    vi: "Phần hydrogen là một số nguyên lần của 1. Hãy so với các khí khác."
+    vi: "Phần hydrogen là một số nguyên lần của 1. Hãy so với các chất khí khác."
   none:
     en: "No hydrogen in it. This gas says nothing about hydrogen. Look at the other shares."
-    vi: "Không có hydrogen. Khí này không nói gì về hydrogen. Hãy nhìn các phần khác."
+    vi: "Không có hydrogen. Chất khí này không nói gì về hydrogen. Hãy nhìn các phần khác."
 # Added from the table of the print by a short Python script; the lines of hydrogen chloride and ether also by hand.
 checks:
   - in: {gas: 0, step: 0}

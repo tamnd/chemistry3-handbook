@@ -1,0 +1,15 @@
+key: petru2023
+type: article
+authors: [Jiří Petrů, Tomáš Herink, Jan Patera, Petr Zámostný]
+title: "Co-Pyrolysis of Unsaturated C4 and Saturated C6+ Hydrocarbons: An Experimental Study to Evaluate Steam-Cracking Performance"
+journal: Materials
+volume: 16
+number: 4
+year: 2023
+pages: "1418"
+doi: 10.3390/ma16041418
+accessed: 2026-12-27
+open: true
+note: "An open paper. Table 2 gives by mass what comes out of single hydrocarbons at 820 °C after about 0.1 s and about 0.2 s in a small reactor of a laboratory, without the steam of a plant."
+uses:
+  T4/09: "What heptane and cyclohexane give after a short and after a longer stay at 820 °C."

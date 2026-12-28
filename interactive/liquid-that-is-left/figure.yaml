@@ -1,0 +1,54 @@
+# E3, chapter 1. Sucrose in 62 g of water in a freezer: liquid water = 1.86 n / (degrees below zero), eq:jam-liquid.
+# The still picture is figs/E3/e3-01-ice.py (liquid-left). The simple law gives too little liquid in a strong syrup, and the page says so.
+inputs:
+  - key: temp
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -20
+    max: 0
+    step: 0.5
+    start: -12
+  - key: sugar
+    label: {en: "Sucrose in 62 g of water, g", vi: "Đường mía trong 62 g nước, g"}
+    min: 5
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: liquid
+    label: {en: "Liquid water", vi: "Nước lỏng"}
+    unit: "g"
+    digits: 1
+  - key: ice
+    label: {en: "Ice", vi: "Đá"}
+    unit: "g"
+    digits: 1
+  - key: begin
+    label: {en: "The first ice comes at", vi: "Đá bắt đầu có ở"}
+    unit: "°C"
+    digits: 2
+  - key: share
+    label: {en: "Sugar in the syrup", vi: "Đường trong xi-rô"}
+    unit: "%"
+    digits: 0
+say:
+  none:
+    en: "No ice yet. All of the water is liquid."
+    vi: "Chưa có đá. Toàn bộ nước còn lỏng."
+  some:
+    en: "Ice and a syrup, side by side."
+    vi: "Đá và xi-rô, nằm cạnh nhau."
+checks:
+  - in: {temp: -12, sugar: 20}
+    out: {liquid: 9.05638329, ice: 52.94361671, begin: -1.752848379, share: 68.831691132, say: some}
+  - in: {temp: -18, sugar: 20}
+    out: {liquid: 6.03758886, ice: 55.96241114, begin: -1.752848379, share: 76.812027826, say: some}
+  - in: {temp: -6, sugar: 20}
+    out: {liquid: 18.112766579, ice: 43.887233421, begin: -1.752848379, share: 52.475854668, say: some}
+  - in: {temp: -1.5, sugar: 20}
+    out: {liquid: 62, ice: 0, begin: -1.752848379, share: 24.390243902, say: none}
+  - in: {temp: 0, sugar: 40}
+    out: {liquid: 62, ice: 0, begin: -3.505696757, share: 39.215686275, say: none}
+  - in: {temp: -20, sugar: 5}
+    out: {liquid: 1.358457493, ice: 60.641542507, begin: -0.438212095, share: 78.635423846, say: some}
+  - in: {temp: -6, sugar: 30}
+    out: {liquid: 27.169149869, ice: 34.830850131, begin: -2.629272568, share: 52.475854668, say: some}

@@ -1,0 +1,11 @@
+key: wikipediatranslocator2026
+type: web
+title: "Adenine nucleotide translocator"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Adenine_nucleotide_translocator
+accessed: 2026-12-26
+open: true
+note: "The exchange of one ADP for one ATP. The papers that the page cites were not opened."
+uses:
+  B2/11: "One ADP in, one ATP out."

@@ -1,0 +1,1 @@
+- Fixed: Chapter 10 of T2 has three repaired numbers after its second reading, names the ring of the range 60 to 440 m² better, and writes four-digit numbers as the other chapters do.

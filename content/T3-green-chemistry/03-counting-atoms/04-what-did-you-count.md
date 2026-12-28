@@ -19,7 +19,7 @@ For one kilogram of product an invented plant takes 2.2 kg of reagents, 14 kg of
 
 *Way 4, all solvent and all water, as if nothing came back.* $E = 1.2 + 14 + 25 = 40.2$.
 
-*Look back.* Between the first and the last number lies a factor of 33. No reaction was changed, no gram was saved. Only the line was drawn in another place.
+*Look back.* Between the first and the last number lies a factor of more than 33. No reaction was changed, no gram was saved. Only the line was drawn in another place.
 :::
 
 ::: figure fig:cta-four-numbers {fig=t3-03-one-day-four-numbers width=1}

@@ -62,5 +62,5 @@ def folds(c):
     fold(c, 9.8, 2.3, BAD, 0, 7, 3)
     words(c, 3.5, 6.55, "the good one")
     words(c, 9.8, 6.55, "the bad one")
-    words(c, 3.5, 0.75, "57 °C: one in ten is folded", colour=GREY)
+    words(c, 3.5, 0.75, "57 °C: one in thirty is folded", colour=GREY)
     words(c, 9.8, 0.75, "57 °C: about one half is folded", colour=GREY)

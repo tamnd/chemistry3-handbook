@@ -1,0 +1,14 @@
+key: hinkle2005
+type: article
+authors: [Peter C. Hinkle]
+title: "P/O ratios of mitochondrial oxidative phosphorylation"
+journal: Biochimica et Biophysica Acta
+volume: 1706
+year: 2005
+doi: "10.1016/j.bbabio.2004.09.004"
+url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.bbabio.2004.09.004&resultType=core
+accessed: 2026-12-26
+open: true
+note: "Only the abstract was read."
+uses:
+  B2/11: "Measured P/O ratios since 1937, about 2.5 and 1.5."

@@ -19,6 +19,7 @@ In the paper of 1943 the plan of the experiment and the mathematics of the scatt
 - *C in the block.* Light also joins T with C, or two C, and it makes a second kind of tie. We left them out.
 - *The helix 1TTD* is a structure in solution, found with a computer model. Some lengths in its block are shorter than real bonds, and we used only the tilt of the rings.
 - *The bigger patch* in our cells has more than a dozen proteins. We named none.
+- *The letter in the pocket.* The entry 1EMH holds pseudouridine, a U whose ring is turned round and tied by a carbon atom. What we call C5 is N1 in the entry, our O4 is its O2, and our O2 is its O4. The distances are those of the entry.
 - *Repair by light.* The dye F is a form of vitamin B₂, in short FADH⁻. Between the two pictures in @fig:dmg-mended-by-light the electron also travels over the ring and back.
 - *Changes under hunger.* @sec:dmg-found-in-1943 names a debate that began much later. It is about how often cells change when they do not grow. The experiment of 1943 did not ask this.
 - *Wrong ideas.* We found a study for the first box of @sec:what-a-mutation-is-not. For the other two we found none that counts them.

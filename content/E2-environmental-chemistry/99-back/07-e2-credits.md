@@ -16,7 +16,7 @@ These pictures are not ours, and each keeps its own licence. The folder `photos`
 | the ozone over the south in October 1979 and October 2006 | NASA Ozone Watch | public domain |
 | clouds of ice high above McMurdo Station | Alan Light | CC BY 2.0 |
 | a leaf with the marks of ozone | Colleen Flanagan Pritz, U.S. National Park Service | public domain |
-| cinnabar, the ore of mercury | U.S. Geological Survey and the Mineral Information Institute | public domain |
+| cinnabar, the ore of mercury, on dolomite | James St. John, 2008 | CC BY 2.0 |
 
 ## The data
 

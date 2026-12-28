@@ -1,0 +1,14 @@
+key: olins1974
+type: article
+authors: ["Ada L. Olins", "Donald E. Olins"]
+title: "Spheroid Chromatin Units (ν Bodies)"
+journal: "Science"
+volume: "183"
+issue: "4122"
+year: 1974
+pages: "330-332"
+doi: 10.1126/science.183.4122.330
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "The first pictures of the beads on a string."

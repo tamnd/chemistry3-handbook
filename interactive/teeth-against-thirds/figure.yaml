@@ -1,0 +1,51 @@
+# B2, chapter 11, section 4. A ring moves by one tooth for each H⁺, and an ATP is ready at each third of a turn. A model: all the bending is put into the
+# shaft, which waits at the last full third, and the ring goes on alone. The still picture figs/B2/b2-11-teeth-against-thirds.py has 8, 10 and 14 teeth.
+inputs:
+  - key: teeth
+    label: {en: "Teeth of the ring", vi: "Số răng của vòng"}
+    min: 8
+    max: 15
+    step: 1
+    start: 8
+  - key: come
+    label: {en: "H⁺ that have come in", vi: "Số H⁺ đã đi vào"}
+    min: 0
+    max: 24
+    step: 1
+    start: 2
+readout:
+  - key: atp
+    label: {en: "ATP made", vi: "Số ATP đã tạo"}
+    digits: 0
+  - key: wound
+    label: {en: "The ring is ahead of the shaft by", vi: "Vòng đi trước trục"}
+    unit: "°"
+    digits: 0
+  - key: mean
+    label: {en: "H⁺ for one ATP, mean of a whole turn", vi: "Số H⁺ cho một ATP, trung bình cả vòng"}
+    digits: 2
+say:
+  start:
+    en: "No H⁺ has come yet. Let the first one in."
+    vi: "Chưa có H⁺ nào đi vào. Hãy cho H⁺ đầu tiên vào."
+  wait:
+    en: "The third is not full. The head waits, and the shaft is wound up like a spring."
+    vi: "Chưa đủ một phần ba vòng. Phần đầu chờ, còn trục bị xoắn lại như lò xo."
+  third:
+    en: "This tooth has filled a third. One more ATP is ready, and what is left over stays in the spring."
+    vi: "Răng này đã làm đầy một phần ba vòng. Thêm một ATP hoàn thành, phần dư nằm lại trong lò xo."
+  whole:
+    en: "A whole turn, and three ATP for it. The spring is slack, and the count begins again."
+    vi: "Trọn một vòng, được ba ATP. Lò xo chùng lại, và việc đếm bắt đầu lại từ đầu."
+# Computed a second time in Python by adding thirds of a tooth one after the other with whole numbers.
+checks:
+  - in: {teeth: 8, come: 2}
+    out: {atp: 0, wound: 90, mean: 2.6666666666666665, say: wait}
+  - in: {teeth: 8, come: 3}
+    out: {atp: 1, wound: 15, mean: 2.6666666666666665, say: third}
+  - in: {teeth: 8, come: 24}
+    out: {atp: 9, wound: 0, mean: 2.6666666666666665, say: whole}
+  - in: {teeth: 14, come: 19}
+    out: {atp: 4, wound: 8.571428571428571, mean: 4.666666666666667, say: third}
+  - in: {teeth: 10, come: 0}
+    out: {atp: 0, wound: 0, mean: 3.3333333333333335, say: start}

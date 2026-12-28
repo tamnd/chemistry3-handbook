@@ -22,11 +22,13 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: T4/03-hydrogen-and-synthesis-gas
+  chapters: [T4/06-sulfuric-acid]
 - symbol: K
   name: equilibrium constant
   dim: 1
   unit: 1
   home: T4/03-hydrogen-and-synthesis-gas
+  chapters: [T4/06-sulfuric-acid]
 - symbol: \Delta H^\circ
   name: standard reaction enthalpy
   dim: M L^2 T^-2 N^-1

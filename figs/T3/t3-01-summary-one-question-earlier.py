@@ -8,7 +8,8 @@ from chb.figlib import FULL, figure
 
 @figure("t3-01-summary-one-question-earlier", size=(FULL, 2.6), kind="drawing",
         alt="Five boxes in a row: use, reach, harm, proof, rule, with the word years between them. A violet arrow with a double "
-            "head goes from the last box over the top back to the first, with the words and then, asked at the start.")
+            "head goes from the last box over the top back to the first, with the words and then, asked at the start. "
+            "Below, a brace from use to harm says delay in the ground, and a brace from harm to rule says delay in the mind.")
 def views(c):
     page(c, FULL, 2.6)
     b = []
@@ -19,7 +20,7 @@ def views(c):
         words(c, (p[0] + q[0]) / 2, 2.0, "years", colour=GREY, size="footnotesize")
     arrow(c, [(12.05, 3.2), (12.05, 4.5), (1.45, 4.5), (1.45, 3.2)], "round", width=1.6)
     words(c, 6.75, 4.95, "ask ``and then?'' here, before the first use", colour=ROUND)
-    c.brace((9.4, 1.65), (1.45, 1.65), "")
-    c.brace((12.05, 1.65), (9.5, 1.65), "")
-    words(c, 5.4, 1.0, "delay in the ground")
-    words(c, 10.8, 1.0, "delay in the mind")
+    c.brace((6.75, 1.65), (1.45, 1.65), "")
+    c.brace((12.05, 1.65), (6.85, 1.65), "")
+    words(c, 4.1, 1.0, "delay in the ground")
+    words(c, 9.45, 1.0, "delay in the mind")

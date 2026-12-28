@@ -1,0 +1,11 @@
+key: epaairtox2026
+type: web
+title: "AirToxScreen Glossary of Terms"
+publisher: "United States Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/AirToxScreen/airtoxscreen-glossary-terms
+accessed: 2026-12-28
+open: true
+note: "The entries hazard index and hazard quotient were read."
+uses:
+  T3/02: "What a hazard quotient above and below 1 says, and when quotients may be added."

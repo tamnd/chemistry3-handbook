@@ -1,0 +1,14 @@
+key: salvador2022
+type: article
+authors: ["Daniel Salvador", "Yoseli Acosta", "Anna Zamora", "Manuel Castillo"]
+title: "Rennet-Induced Casein Micelle Aggregation Models: A Review"
+journal: "Foods"
+volume: "11"
+year: 2022
+pages: "1243"
+doi: 10.3390/foods11091243
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY. Read in part: the two phases of the setting of milk, and how much of the outer casein has to be cut."
+uses:
+  E3/04: "How much of the hair has to go before the balls of casein stick."

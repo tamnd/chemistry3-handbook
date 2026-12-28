@@ -2,7 +2,7 @@
 title: Oxygen does it
 ---
 
-Your body uses about half a kilogram of oxygen in a day, and nearly all of it ends as water. The road from $\ce{O2}$ to water has four steps of one electron each. Now and then a molecule leaves the road half way. These half products take electrons from other molecules, and one of the easiest to rob is a letter of DNA.
+A person whose food gives 10 megajoules in a day uses about 0.7 kilograms of oxygen for it (@sec:nut-four-units). Nearly all of it ends as water. The road from $\ce{O2}$ to water has four steps of one electron each. Now and then a molecule leaves the road half way. These half products take electrons from other molecules, and one of the easiest to rob is a letter of DNA.
 
 ## One atom more {#sec:dmg-one-atom-more}
 

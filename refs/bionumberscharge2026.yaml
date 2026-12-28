@@ -9,3 +9,4 @@ open: true
 note: "One microcoulomb for each square centimetre and volt."
 uses:
   B1/11: "How many ions make the voltage of a cell."
+  B2/11: "How few charges make the voltage of a membrane."

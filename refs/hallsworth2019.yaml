@@ -1,0 +1,15 @@
+key: hallsworth2019
+type: article
+authors: [John E. Hallsworth]
+title: "Wooden owl that redefines Earth’s biosphere may yet catapult a fungus into space"
+journal: "Environmental Microbiology"
+volume: 21
+number: "7"
+pages: "2202-2211"
+year: 2019
+doi: 10.1111/1462-2920.14510
+url: https://doi.org/10.1111/1462-2920.14510
+open: true
+note: "Tells how the lowest water activity of life was found. A mould germinated at 0.605 after four months, and Aspergillus penicillioides divided at 0.585."
+uses:
+  E3/01: "The lowest water activity at which a cell was seen to divide."

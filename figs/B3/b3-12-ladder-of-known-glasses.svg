@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-12-ladder-of-known-glasses from figs/B3/b3-12-ladder-of-known-glasses.py, function ladder; fig:pcr-ladder -->
-<metadata id="m3-figure">{"name": "b3-12-ladder-of-known-glasses", "source": "figs/B3/b3-12-ladder-of-known-glasses.py", "function": "ladder", "labels": ["fig:pcr-ladder"], "sha256": "02fa03429273affc50ec3ac2140ff58f7922df340ca84fc44f8b3bd98e2b35f0", "kind": "graph", "alt": "Crossing point against the copies at the start on a log scale. Twelve points in six pairs fall from cycle 26.5 at 5000 copies to cycle 8.8 at 500 million, close to a straight line. A small triangle under the line shows ten times as much and 3.51 cycles fewer."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-ladder-of-known-glasses", "source": "figs/B3/b3-12-ladder-of-known-glasses.py", "function": "ladder", "labels": ["fig:pcr-ladder"], "sha256": "6917dfd417587a2961308ca27c0d32e3e9eccd4d57e47a327166f6bea02d4c76", "kind": "graph", "alt": "Crossing point against the copies at the start on a log scale. Twelve points in six pairs fall from cycle 26.5 at 5000 copies to cycle 8.8 at 500 million, close to a straight line. A small triangle under the line shows ten times as much and 3.51 cycles fewer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
