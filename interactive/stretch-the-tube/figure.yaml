@@ -2,7 +2,7 @@
 # and the distance grow with the length, the widths with its root, eq:clm-root. Model, no measured number. The still picture is figs/A3/a3-09-twice-as-long.py.
 inputs:
   - key: length
-    label: {en: "Length of the column, mm", vi: "Chiều dài cột, mm"}
+    label: {en: "Length of the column, mm", vi: "Chiều dài của cột, mm"}
     min: 50
     max: 600
     step: 50
@@ -12,7 +12,7 @@ readout:
     label: {en: "Resolution", vi: "Độ phân giải"}
     digits: 2
   - key: time
-    label: {en: "Time of the second peak", vi: "Thời gian của đỉnh thứ hai"}
+    label: {en: "Time of the second peak", vi: "Thời gian của pic thứ hai"}
     unit: min
     digits: 0
   - key: push
@@ -22,7 +22,7 @@ readout:
 say:
   short:
     en: "A shorter tube. The wait is short, and the peaks stand in one another."
-    vi: "Cột ngắn hơn. Chờ ít hơn, nhưng hai đỉnh chồng lên nhau."
+    vi: "Cột ngắn hơn. Chờ ít hơn, nhưng hai pic chồng lên nhau."
   start:
     en: "The tube of the example, with a resolution of 1.0. Stretch it."
     vi: "Đây là cột trong ví dụ, độ phân giải 1,0. Hãy kéo dài nó."

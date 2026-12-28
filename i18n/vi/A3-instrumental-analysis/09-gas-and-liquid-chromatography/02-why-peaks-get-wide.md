@@ -1,7 +1,7 @@
 ---
 title: Vì sao các pic rộng ra
 source: content/A3-instrumental-analysis/09-gas-and-liquid-chromatography/02-why-peaks-get-wide.md
-source_hash: b27fc5a4
+source_hash: 6b911f7a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -26,13 +26,13 @@ Cái tên này đến từ những ngọn tháp cao, nơi người ta tách các
 
 ::: law law:clm-plates (Tính số đĩa từ một pic) {evidence=lab:clm-four-standards lean="none: một quy tắc cho pic có hình đường cong chuẩn, xem phần suy dẫn bên dưới"}
 Với một pic có hình đường cong chuẩn,
-$$ N = 5.54 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} = 16 \left(\frac{t_\mathrm{R}}{w}\right)^{2} . $$ {#eq:clm-plates}
+$$ N = \qty{5.54}{} \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} = 16 \left(\frac{t_\mathrm{R}}{w}\right)^{2} . $$ {#eq:clm-plates}
 Một pic có đuôi không thoả điều kiện này, và khi đó hai dạng cho hai kết quả khác nhau.
 :::
 
 ::: derivation der:clm-half-height (Hai số 5,54 và 16 từ đâu ra) {lean="none: hai bề rộng của đường cong chuẩn"}
 Ngọn đồi là $h\,\mathrm{e}^{-x^2/2\sigma^2}$, trong đó $x$ tính từ đỉnh của nó. Nó còn nửa chiều cao ở chỗ $\mathrm{e}^{-x^2/2\sigma^2} = 1/2$, tức là ở $x = \pm\,\sigma\sqrt{2\ln 2}$. Vậy
-$$ w_{1/2} = 2\sqrt{2 \ln 2}\;\sigma = 2.355\,\sigma , \qquad \left(\frac{t_\mathrm{R}}{\sigma}\right)^{2} = 8\ln 2 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} , $$
+$$ w_{1/2} = 2\sqrt{2 \ln 2}\;\sigma = \qty{2.355}{}\,\sigma , \qquad \left(\frac{t_\mathrm{R}}{\sigma}\right)^{2} = 8\ln 2 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} , $$
 và $8 \ln 2 = 5{,}545$, người ta viết là 5,54. Hai đường thẳng kéo dọc theo hai sườn gặp đáy ở $x = \pm 2\sigma$. (Bạn có thể chứng tỏ điều này trong @exr:clm-flanks.) Vậy $w = 4\sigma$, và $4^2 = 16$.
 :::
 

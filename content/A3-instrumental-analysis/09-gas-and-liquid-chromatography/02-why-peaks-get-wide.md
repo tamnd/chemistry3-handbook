@@ -22,13 +22,13 @@ The word comes from the tall towers in which liquids are parted by boiling. They
 
 ::: law law:clm-plates (Plates from a peak) {evidence=lab:clm-four-standards lean="none: a rule for a peak with the shape of the normal curve, derived below"}
 For a peak that has the shape of the normal curve
-$$ N = 5.54 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} = 16 \left(\frac{t_\mathrm{R}}{w}\right)^{2} . $$ {#eq:clm-plates}
+$$ N = \qty{5.54}{} \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} = 16 \left(\frac{t_\mathrm{R}}{w}\right)^{2} . $$ {#eq:clm-plates}
 A peak with a tail breaks the condition, and then the two forms give two answers.
 :::
 
 ::: derivation der:clm-half-height (Where 5.54 and 16 come from) {lean="none: two widths of the normal curve"}
 The hill is $h\,\mathrm{e}^{-x^2/2\sigma^2}$, where $x$ counts from its top. It has half its height where $\mathrm{e}^{-x^2/2\sigma^2} = 1/2$, that is at $x = \pm\,\sigma\sqrt{2\ln 2}$. So
-$$ w_{1/2} = 2\sqrt{2 \ln 2}\;\sigma = 2.355\,\sigma , \qquad \left(\frac{t_\mathrm{R}}{\sigma}\right)^{2} = 8\ln 2 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} , $$
+$$ w_{1/2} = 2\sqrt{2 \ln 2}\;\sigma = \qty{2.355}{}\,\sigma , \qquad \left(\frac{t_\mathrm{R}}{\sigma}\right)^{2} = 8\ln 2 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} , $$
 and $8 \ln 2 = 5.545$, which people write as 5.54. The straight lines along the flanks meet the base at $x = \pm 2\sigma$. (You can show it in @exr:clm-flanks.) So $w = 4\sigma$, and $4^2 = 16$.
 :::
 

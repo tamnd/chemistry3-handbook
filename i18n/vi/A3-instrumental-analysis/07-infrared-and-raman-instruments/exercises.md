@@ -98,7 +98,7 @@ Vạch phải cao gấp mười lần nhiễu của nó.
 ::: exercise exr:ift-which-box {level=2 kind=context}
 **Cái hộp nào?** Bốn người gặp rắc rối với máy của mình. Với mỗi người, hãy nói bạn nghi bộ phận nào, và một phép đo duy nhất nào cho biết bạn có đúng không.
 
-1. Mọi dải đều cao hơn mức đúng: cao hơn $\qty{3}{cm^-1}$ ở gần 3000 và $\qty{1}{cm^-1}$ ở gần 1000.
+1. Mọi dải đều đứng ở số sóng lớn hơn mức đúng: lớn hơn $\qty{3}{cm^-1}$ ở gần 3000 và $\qty{1}{cm^-1}$ ở gần 1000.
 2. Cả mặt đất của một phổ hồng ngoại gợn sóng, và các gợn cách đều nhau.
 3. Trong một máy nam châm, một trong hai diện tích lẽ ra bằng nhau lại nhỏ đi một phần ba. Khi mỗi phút mới đẩy một lần thì nó đúng.
 4. Trong phổ Raman của một giọt nằm trong cái lọ nâu, chỉ có một cái dốc cao.
