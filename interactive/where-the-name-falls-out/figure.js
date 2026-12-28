@@ -3,7 +3,7 @@
 chbFigure("where-the-name-falls-out", (function () {
   var BLUE = "#1D4ED8", ORANGE = "#B45309", GREY = "#6B7280", WOOD = "#7C5A3A";
   // 2: the name stands there, 1: only sometimes or late, 0: missing; the doors are work, print, citation
-  var PEOPLE = [["The Laborant of Boyle, before 1673", "Người phụ việc của Boyle, trước 1673", [2, 0, 0]], ["Mrs Fulhame, 1794", "Bà Fulhame, 1794", [2, 2, 1]], ["Agnes Pockels, 1882", "Agnes Pockels, 1882", [2, 2, 1]],
+  var PEOPLE = [["The Laborant of Boyle, before 1673", "Laborant của Boyle, trước năm 1673", [2, 0, 0]], ["Mrs Fulhame, 1794", "Bà Fulhame, 1794", [2, 2, 1]], ["Agnes Pockels, 1882", "Agnes Pockels, 1882", [2, 2, 1]],
     ["Stefanie Horovitz, 1914", "Stefanie Horovitz, 1914", [2, 2, 1]], ["Alice Ball, 1916", "Alice Ball, 1916", [2, 0, 1]]];
   var DOORS = [["work", "công việc"], ["print", "bản in"], ["citation", "trích dẫn"], ["schoolbook", "sách giáo khoa"]];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + " 76%, var(--ink, #1a1a1a))" + '"'; }
@@ -27,7 +27,7 @@ chbFigure("where-the-name-falls-out", (function () {
         if (k === 3) { text(x, 186, "?", "middle", true); text(x, 206, i ? "bạn hãy xem" : "you must look", "middle"); continue; }
         out.push(s === 2 ? '<circle cx="' + x + '" cy="181" r="8" fill="' + BLUE + '"/>' : s === 1 ? '<circle cx="' + x + '" cy="181" r="7" fill="none" stroke-width="3" ' + ink("stroke", ORANGE) + '/><circle cx="' + x + '" cy="181" r="2.5" ' + ink("fill", ORANGE) + "/>" :
           '<circle cx="' + x + '" cy="181" r="8" fill="none" stroke-width="2" stroke-dasharray="4 3" ' + ink("stroke", GREY) + "/>");
-        text(x, 206, k === 0 ? (i ? "đã làm việc" : "the work is done") : s === 2 ? (i ? "có tên" : "the name is there") : s === 1 ? (i ? "khi có khi không" : "sometimes, or late") : i ? "thiếu tên" : "missing", "middle");
+        text(x, 206, k === 0 ? (i ? "việc đã được làm" : "the work is done") : s === 2 ? (i ? "có tên" : "the name is there") : s === 1 ? (i ? "thỉnh thoảng, hoặc muộn" : "sometimes, or late") : i ? "thiếu tên" : "missing", "middle");
       }
       // the person, a head over shoulders and no face, stands before the last door that is open
       x = 90 + 130 * (v.door - 1) - 48;

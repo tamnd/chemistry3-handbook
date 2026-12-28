@@ -19,7 +19,7 @@ From the arms to the net: the walk with its $f - 1$ ways, the two averages, and 
 9. An estimate from the number average comes too late (@law:gel-carothers-too-late).
 10. A real gel comes a little later than the tree says, because rings waste links (@sec:gel-ring-wastes).
 11. A stiff partner makes hardly any rings, and with it the gel came where the count has it (@sec:gel-test).
-12. Nets with bonds do not melt. Nets with weak links melt and set again (@sec:gel-melt-or-not).
+12. Nets with bonds do not melt. Nets with weak links can open and form again (@sec:gel-melt-or-not).
 
 ## The formulas and their limits
 
@@ -61,4 +61,4 @@ From the arms to the net: the walk with its $f - 1$ ways, the two averages, and 
 2. Explain to a friend why a mixture stops flowing long before the reaction is over.
 3. Why does one average have no limit at the gel point and the other one a small value?
 4. What does a ring do to the gel point, and by which experiment can you test it?
-5. What happens in the heat to a net with bonds, to a net with weak links, and to a crowd of chains without knots?
+5. What happens in the heat to a net with bonds, to a net of gelatine, and to a crowd of chains without knots?

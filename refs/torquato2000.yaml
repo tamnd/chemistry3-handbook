@@ -1,0 +1,15 @@
+key: torquato2000
+type: article
+authors: [S. Torquato, T. M. Truskett, P. G. Debenedetti]
+title: "Is Random Close Packing of Spheres Well Defined?"
+journal: Physical Review Letters
+volume: 84
+number: 10
+year: 2000
+pages: 2064-2067
+doi: 10.1103/physrevlett.84.2064
+accessed: 2026-12-28
+open: false
+note: "We read the abstract at arxiv.org/abs/cond-mat/0003416. The random close packed state cannot be made mathematically precise. The authors put the maximally random jammed state in its place."
+uses:
+  M2/03: "Why random close packing has no sharp definition."

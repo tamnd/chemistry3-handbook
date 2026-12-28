@@ -1,0 +1,35 @@
+# M2, chapter 8. A row of eight seats with one empty seat. At each step the electron at the right of the empty seat moves one seat to the left.
+# The still picture is figs/M2/m2-08-hole-walks-the-other-way.py.
+inputs:
+  - key: s
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+readout:
+  - key: electrons
+    label: {en: "Seats that all electrons together moved to the left", vi: "Tổng số chỗ mà các electron đã dịch sang trái"}
+    digits: 0
+  - key: hole
+    label: {en: "Seats that the empty seat moved to the right", vi: "Số chỗ mà ghế trống đã dịch sang phải"}
+    digits: 0
+say:
+  begin:
+    en: "The seat at the left end is empty. Only its neighbour can move."
+    vi: "Ghế ở đầu bên trái còn trống. Chỉ electron ngay cạnh nó có thể di chuyển."
+  middle:
+    en: "Each electron moved one seat at most. The empty seat walked all the way."
+    vi: "Mỗi electron chỉ dịch nhiều nhất một chỗ. Ghế trống thì đi hết quãng đường."
+  end:
+    en: "The empty seat is at the right end. Seven electrons moved one seat each."
+    vi: "Ghế trống đã đến đầu bên phải. Bảy electron, mỗi electron dịch một chỗ."
+checks:
+  - in: {s: 0}
+    out: {electrons: 0, hole: 0, say: begin}
+  - in: {s: 1}
+    out: {electrons: 1, hole: 1, say: middle}
+  - in: {s: 4}
+    out: {electrons: 4, hole: 4, say: middle}
+  - in: {s: 7}
+    out: {electrons: 7, hole: 7, say: end}

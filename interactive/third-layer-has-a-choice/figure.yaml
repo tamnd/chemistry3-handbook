@@ -1,0 +1,41 @@
+# M2, chapter 3. Three packed layers from above, laid one after the other. The still picture is figs/M2/m2-03-layers.py (m2-03-third-layer-has-a-choice).
+# The number that is read is counted from the places: balls of the third layer that stand over a ball of the first one.
+inputs:
+  - key: layers
+    label: {en: "Layers that are laid", vi: "Số lớp đã xếp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: choice
+    label: {en: "Third layer: 1 over balls, 2 over free hollows", vi: "Lớp thứ ba: 1 trên quả cầu, 2 trên hõm trống"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: over
+    label: {en: "Balls of the third layer that stand over a ball of the first", vi: "Số quả cầu của lớp thứ ba nằm ngay trên một quả của lớp đầu"}
+    digits: 0
+say:
+  one:
+    en: "One packed layer. It has two kinds of hollows, and both look alike."
+    vi: "Một lớp xếp khít. Lớp này có hai loại hõm, và trông chúng giống hệt nhau."
+  two:
+    en: "The second layer fills one half of the hollows. The other half stays free."
+    vi: "Lớp thứ hai lấp một nửa số hõm. Nửa kia còn trống."
+  aba:
+    en: "The third layer stands over the first one. The stack reads A B A."
+    vi: "Lớp thứ ba nằm ngay trên lớp đầu. Chồng này đọc là A B A."
+  abc:
+    en: "The third layer stands over the free hollows of the first one. The stack reads A B C."
+    vi: "Lớp thứ ba nằm trên các hõm còn trống của lớp đầu. Chồng này đọc là A B C."
+checks:
+  - in: {layers: 1, choice: 1}
+    out: {over: 0, say: one}
+  - in: {layers: 2, choice: 2}
+    out: {over: 0, say: two}
+  - in: {layers: 3, choice: 1}
+    out: {over: 3, say: aba}
+  - in: {layers: 3, choice: 2}
+    out: {over: 0, say: abc}

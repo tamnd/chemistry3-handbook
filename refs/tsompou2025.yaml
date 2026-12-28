@@ -1,0 +1,13 @@
+key: tsompou2025
+type: article
+authors: [Andriani Tsompou, Vitaly Kocherbitov]
+title: "Optimizing mild surface cleaning methods: influence of water purity and pH"
+journal: "Scientific Reports"
+volume: 15
+year: 2025
+article: 29815
+doi: 10.1038/s41598-025-15143-0
+open: true
+note: "Read in PubMed Central, PMC12354923."
+uses:
+  P8/03: "Olive oil on glass under clean water: its angle, and the three tensions that set it."

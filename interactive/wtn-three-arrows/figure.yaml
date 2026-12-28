@@ -1,0 +1,57 @@
+# P8, chapter 3. The balance of Young along the floor: dry solid = covered solid + tension of the liquid times the cosine of the angle. The start is water on
+# acrylic glass: 72.5 mN/m and 77.6° (saini2026). The two values of the solid are an example, only their difference is known. Still: figs/P8/p8-03-three-arrows.py.
+inputs:
+  - key: g
+    label: {en: "Tension of the liquid (mN/m)", vi: "Sức căng bề mặt của chất lỏng (mN/m)"}
+    min: 20
+    max: 80
+    step: 0.5
+    start: 72.5
+  - key: s
+    label: {en: "Dry solid (mN/m)", vi: "Chất rắn khô (mN/m)"}
+    min: 10
+    max: 80
+    step: 0.2
+    start: 40.6
+  - key: l
+    label: {en: "Solid under the liquid (mN/m)", vi: "Chất rắn dưới chất lỏng (mN/m)"}
+    min: 0
+    max: 60
+    step: 0.2
+    start: 25
+readout:
+  - key: th
+    label: {en: "Contact angle", vi: "Góc tiếp xúc"}
+    unit: "°"
+    digits: 1
+  - key: gain
+    label: {en: "Dry solid minus covered solid", vi: "Chất rắn khô trừ chất rắn bị phủ"}
+    unit: "mN/m"
+    digits: 1
+say:
+  film:
+    en: "The solid gains more than the new surface of the liquid costs. No angle can balance the pulls, and the liquid runs out to a film."
+    vi: "Chất rắn được lợi nhiều hơn cái giá của mặt chất lỏng mới. Không góc nào cân bằng được các lực kéo, và chất lỏng loang thành màng."
+  wets:
+    en: "The solid gains when it gets covered. The pull of the liquid leans over the drop until the arrows along the floor balance."
+    vi: "Chất rắn được lợi khi bị phủ. Lực kéo của chất lỏng ngả về phía trong giọt cho tới khi các mũi tên dọc mặt sàn cân bằng."
+  not:
+    en: "The solid is cheaper when it is dry. The angle is above 90°, and the drop stands high."
+    vi: "Chất rắn khô thì rẻ hơn. Góc lớn hơn 90°, và giọt đứng cao."
+  ball:
+    en: "Now even a lying ball would lose. No drop of these numbers holds on to the floor. No real solid in this chapter goes so far."
+    vi: "Lúc này cả quả cầu nằm trên sàn cũng chịu thiệt. Với các số này giọt không bám vào sàn. Không chất rắn thật nào trong chương này đi xa đến thế."
+# computed again in Python
+checks:
+  - in: {g: 72.5, s: 40.6, l: 25.0}
+    out: {gain: 15.600000000000001, th: 77.57435736374302, say: wets}
+  - in: {g: 72.5, s: 20.0, l: 41.4}
+    out: {gain: -21.4, th: 107.16787634220222, say: not}
+  - in: {g: 20.0, s: 60.0, l: 25.0}
+    out: {gain: 35.0, th: 0.0, say: film}
+  - in: {g: 20.0, s: 10.0, l: 60.0}
+    out: {gain: -50.0, th: 180.0, say: ball}
+  - in: {g: 40.0, s: 30.0, l: 30.0}
+    out: {gain: 0.0, th: 90.0, say: wets}
+  - in: {g: 80.0, s: 80.0, l: 0.0}
+    out: {gain: 80.0, th: 0.0, say: film}

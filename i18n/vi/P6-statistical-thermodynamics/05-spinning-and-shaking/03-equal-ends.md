@@ -20,7 +20,7 @@ Vậy khi cho nitơ quay qua mọi hướng, ta đã đếm mỗi vị trí hai 
 
 ## Một nửa số mức {#sec:stp-even-odd}
 
-Nhưng phân tử có các mức chứ không có vị trí. Vậy mức nào mất đi? Q1 đã gợi ý. Tráo hai hạt nhân giống nhau thì không được sinh ra trạng thái mới, và điều này loại đi vài cách ghép giữa chuyển động quay và spin của các hạt nhân. Trong trường hợp đơn giản nhất, nó loại đi *cứ hai mức một mức*. Hoặc chỉ còn các $J$ chẵn, hoặc chỉ còn các số lẻ. Còn lại loại nào thì tuỳ hạt nhân.
+Nhưng phân tử có các mức chứ không có vị trí. Vậy mức nào mất đi? Q1 đã gợi ý. Tráo hai hạt nhân giống nhau thì không được sinh ra trạng thái mới, và điều này loại đi vài cách ghép giữa chuyển động quay và spin của các hạt nhân. Trong trường hợp đơn giản nhất, *cứ hai mức thì nó loại đi một mức*. Hoặc chỉ còn các $J$ chẵn, hoặc chỉ còn các $J$ lẻ. Còn lại loại nào thì tuỳ hạt nhân.
 
 Các mức chẵn giữ bao nhiêu trong cả cái tổng?
 

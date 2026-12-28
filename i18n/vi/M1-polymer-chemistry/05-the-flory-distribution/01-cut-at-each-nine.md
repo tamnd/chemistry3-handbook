@@ -21,7 +21,7 @@ Sáu mươi chữ số ngẫu nhiên. Sau mỗi số 9 có một vạch. Các co
 Mạch thứ nhất của @fig:flr-digits-cut-at-nine có 8 đơn vị, mạch thứ hai có 17 và mạch thứ ba có 7. Rồi đến hai mạch ngắn và một mạch chỉ có một đơn vị. Cứ thế đi tiếp vài hàng là bạn có một đám đông các mạch (@fig:flr-sample-of-forty-chains).
 
 ::: figure fig:flr-sample-of-forty-chains {fig=m1-05-sample-of-forty-chains width=1 interactive=chance-draws-lengths}
-Bốn mươi mạch đầu tiên của vẫn những chữ số ấy, theo thứ tự mà chúng đến. Mỗi thanh là một mạch. Đường nét đứt là trung bình mà quy tắc hứa hẹn, 10 đơn vị. Mô phỏng. Hình động trên trang web tự bốc thăm các mạch của nó.
+Bốn mươi mạch đầu tiên, cũng cắt từ những chữ số ấy, theo đúng thứ tự. Mỗi thanh là một mạch. Đường nét đứt là trung bình mà quy tắc hứa hẹn, 10 đơn vị. Mô phỏng. Hình động trên trang web tự bốc thăm các mạch của nó.
 :::
 
 Hãy nhìn hình một lúc. Không thanh nào đã bảo thanh tiếp theo phải dài bao nhiêu. Có những thanh một đơn vị đứng cạnh một thanh 39. Trung bình của bốn mươi mạch này là 9,25 đơn vị, còn quy tắc cho một hàng chữ số thật dài là 10.

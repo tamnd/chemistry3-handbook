@@ -28,15 +28,15 @@ inputs:
     start: 20
 readout:
   - key: near
-    label: {en: "Smallest angle between a long lobe and a ball, degrees", vi: "Góc nhỏ nhất giữa một thùy dài và một quả cầu, độ"}
+    label: {en: "Smallest angle between a long lobe and a ball, degrees", vi: "Góc nhỏ nhất giữa một thuỳ dài và một quả cầu, độ"}
     digits: 0
 say:
   at:
     en: "Here long lobes point straight at balls."
-    vi: "Ở đây có thùy dài chỉ thẳng vào quả cầu."
+    vi: "Ở đây các thuỳ dài chỉ thẳng vào các quả cầu."
   between:
     en: "No long lobe points straight at a ball."
-    vi: "Không thùy dài nào chỉ thẳng vào quả cầu."
+    vi: "Không có thuỳ dài nào chỉ thẳng vào quả cầu."
 checks:
   - in: {shape: 1, go: 0, turn: 0, tilt: 0}
     out: {near: 45, say: between}

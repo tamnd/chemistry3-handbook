@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m2-05-path-between-planes from figs/M2/m2-05-from-angle-to-distance.py, function path; fig:pdr-path-between-planes -->
-<metadata id="m3-figure">{"name": "m2-05-path-between-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "path", "labels": ["fig:pdr-path-between-planes"], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "drawing", "alt": "Two rows of atoms at the distance d. Two rays come from the left and leave to the right at the same angle theta. The lower ray has a longer way, marked by two thick pieces, each d times the sine of theta long."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-path-between-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "path", "labels": ["fig:pdr-path-between-planes"], "sha256": "ddf74a9f4f32a78af2357647eb34a3b027ff7385ead0dd6aee9f83f13cced69b", "kind": "drawing", "alt": "Two rows of atoms at the distance d. Two rays come from the left and leave to the right at the same angle theta. The lower ray has a longer way, marked by two thick pieces, each d times the sine of theta long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,13 +76,13 @@
 <path fill="none" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 322.19 -76.96 L 322.19 -125.43 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.48 0 L 1.15 0.85 L 1.94 0 L 1.15 -0.85 Z M 3.48 0 " transform="matrix(0, -0.997, -0.997, 0, 314.906, 81.038)"/>
 <path fill="#1f2328" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 3.49 0 L 1.16 0.85 L 1.94 0 L 1.16 -0.85 Z M 3.49 0 " transform="matrix(0, 0.997, 0.997, 0, 314.906, 125.849)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 206.36 -74.21 L 206.36 -73.67 L 206.34 -73.11 L 206.31 -72.57 L 206.28 -72.03 L 206.22 -71.49 L 206.19 -70.95 L 206.11 -70.41 L 206.05 -69.88 L 205.97 -69.33 L 205.85 -68.8 L 205.77 -68.26 L 205.66 -67.72 L 205.51 -67.18 L 205.4 -66.67 L 205.26 -66.13 L 205.09 -65.62 L 204.95 -65.11 L 204.78 -64.57 L 204.58 -64.07 L 204.41 -63.55 L 204.21 -63.04 L 203.98 -62.56 L 203.78 -62.05 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 149.16 -62.05 L 148.96 -62.56 L 148.74 -63.04 L 148.54 -63.55 L 148.37 -64.07 L 148.17 -64.57 L 148 -65.11 L 147.86 -65.62 L 147.69 -66.13 L 147.55 -66.67 L 147.43 -67.18 L 147.29 -67.72 L 147.18 -68.26 L 147.09 -68.8 L 146.98 -69.33 L 146.89 -69.88 L 146.84 -70.41 L 146.75 -70.95 L 146.7 -71.49 L 146.66 -72.03 L 146.64 -72.57 L 146.61 -73.11 L 146.58 -73.67 L 146.58 -74.21 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 197.41 -74.21 L 197.38 -73.82 L 197.38 -73.44 L 197.35 -73.05 L 197.35 -72.68 L 197.29 -72.31 L 197.27 -71.92 L 197.24 -71.55 L 197.18 -71.18 L 197.12 -70.78 L 197.04 -70.41 L 196.98 -70.04 L 196.81 -69.31 L 196.73 -68.94 L 196.16 -67.1 L 196.02 -66.76 L 195.88 -66.39 L 195.73 -66.05 L 195.59 -65.71 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 157.35 -65.71 L 157.07 -66.39 L 156.93 -66.76 L 156.78 -67.1 L 156.56 -67.83 L 156.45 -68.2 L 156.22 -68.94 L 156.05 -69.68 L 155.97 -70.04 L 155.91 -70.41 L 155.82 -70.78 L 155.77 -71.18 L 155.71 -71.55 L 155.68 -71.92 L 155.62 -72.31 L 155.6 -72.68 L 155.6 -73.05 L 155.57 -73.44 L 155.57 -73.82 L 155.54 -74.21 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="201.722" y="73.019"/>
+<use xlink:href="#glyph-0-0" x="192.961" y="74.885"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="133.453" y="73.019"/>
+<use xlink:href="#glyph-0-0" x="142.214" y="74.885"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-0" x="137.173" y="147.971"/>
