@@ -73,7 +73,7 @@ Wavelength below, energy of a mole of photons at the side. The marks at the side
 It is not so. Go back to the first row of Leary's table (@xp:mea-one-colour-at-a-time). Light of 330 nm has the largest packets of all in the list, 363 kJ/mol, and he saw nothing happen. Or take a clear plastic. A chain of pure polyethene has only C-C and C-H bonds. Light of 340 nm has 352 kJ/mol, more than a C-C bond costs. It goes through the chain and does nothing at all, because such a chain takes only light below about 250 nm (@sec:lif-sun).
 
 ::: figure fig:mea-paying {fig=p9-01-paying-is-not-enough width=1}
-Two photons that are large enough and do nothing. Above, light of 340 nm meets a pure chain of carbon. Below, green light goes through water. Nobody takes them, so nothing is paid.
+Two kinds of light that nobody takes. Above, light of 340 nm meets a pure chain of carbon. Its packets are large enough for a C-C bond, and still nothing is paid. Below, green light goes through water. Its packets would also be too small for an O-H bond.
 :::
 
 A photon is like a banknote that is given whole or not at all. It cannot be broken into change on the way, and three small notes do not add up to a large one. But it must also be *accepted*. Each kind of molecule accepts only certain colours. Why this is so is the subject of P5. Here we need only the fact. A price list without a list of what is accepted tells you nothing.
