@@ -1,0 +1,7 @@
+"Left, two water molecules with green lines from each atom of one to each atom of the other, thicker for the pairs that are near. Right, a graph of the pull of one pair against the distance: a dashed curve falls without end at short distances, and a solid curve follows it at long distances and becomes flat at short ones.": "Bên trái là hai phân tử nước có những đường xanh lục nối từng nguyên tử của phân tử này với từng nguyên tử của phân tử kia, đậm hơn với những cặp ở gần. Bên phải là đồ thị lực hút của một cặp theo khoảng cách: một đường đứt nét tụt xuống không có điểm dừng ở khoảng cách ngắn, còn một đường liền đi theo nó ở khoảng cách xa và nằm ngang ở khoảng cách ngắn."
+"one line for each pair of atoms,": "mỗi cặp nguyên tử một đường,"
+"thick where they are near": "đậm khi chúng ở gần nhau"
+"energy of one pair": "năng lượng của một cặp"
+"distance": "khoảng cách"
+"without the brake": "không có phanh"
+"with it": "có phanh"

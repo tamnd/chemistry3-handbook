@@ -1,0 +1,6 @@
+"A page with a paragraph: All structures were found by B3LYP-D4 in the set def2-SVP. Their energies were computed by B3LYP-D4 in the set def2-TZVP. For the product, which has more atoms, the smaller set was used also for the energy. All molecules have the charge 0 and no unpaired electrons. We used the program PySCF, version 2.14.": "Một trang giấy có một đoạn văn: Mọi cấu trúc được tìm bằng B3LYP-D4 trong bộ def2-SVP. Năng lượng của chúng được tính bằng B3LYP-D4 trong bộ def2-TZVP. Với sản phẩm, vốn có nhiều nguyên tử hơn, bộ hàm nhỏ hơn được dùng cho cả năng lượng. Mọi phân tử có điện tích 0 và không có electron độc thân. Chúng tôi dùng chương trình PySCF, phiên bản 2.14."
+"All structures were found by B3LYP-D4 in the set def2-SVP. Their energies": "Mọi cấu trúc được tìm bằng B3LYP-D4 trong bộ def2-SVP. Năng lượng của"
+"were computed by B3LYP-D4 in the set def2-TZVP. For the product, which": "chúng được tính bằng B3LYP-D4 trong bộ def2-TZVP. Với sản phẩm, vốn có"
+"has more atoms, the smaller set was used also for the energy. All molecules": "nhiều nguyên tử hơn, bộ hàm nhỏ hơn được dùng cho cả năng lượng. Mọi phân"
+"have the charge 0 and no unpaired electrons. We used the program PySCF,": "tử có điện tích 0 và không có electron độc thân. Chúng tôi dùng chương trình"
+"version 2.14.": "PySCF, phiên bản 2{.}14."
