@@ -2,6 +2,8 @@
 
 T. Alpers, R. Kerpes, M. Frioli, A. Nobis, K. I. Hoi, A. Bach, M. Jekle and T. Becker, *Impact of Storing Condition on Staling and Microbial Spoilage Behavior of Bread and Their Contribution to Prevent Food Waste*, Foods 2021, 10(1), 76, <https://doi.org/10.3390/foods10010076>, read on 2026-12-27.
 
+The checksum of the source in `SHA256SUMS` is that of the full text of Europe PMC, <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7824337/fullTextXML>, on 2026-12-28. All numbers of the table were compared with this file again on that day.
+
 The book reference is `alpers2021` in `refs/alpers2021.yaml`.
 
 ## What it holds
