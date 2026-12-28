@@ -37,7 +37,7 @@ Trong những năm 1920, người ta đã tranh cãi công khai về chì trong 
 
 ## Một câu hỏi còn mở
 
-Hai gen cho chúng ta biết *ai* làm ra được methylmercury [@parks2013]. Trong những gì đã đọc, chúng tôi không tìm thấy câu trả lời cho câu hỏi *vì sao*. Đó có phải là một cách để thoát khỏi kim loại ấy không? Nếu thế thì người ta sẽ nghĩ rằng các gen ấy có ở nhiều loài hơn hẳn, vì đâu đâu cũng có một ít thuỷ ngân. Hay đó là một tai nạn, một dụng cụ cho việc khác vớ phải nhầm nguyên tử? Nếu thế thì dụng cụ ấy để làm gì? Ai tìm ra hai protein ấy làm gì trong một ngày bình thường thì cũng có thể biết cách giữ cho một cái hồ không làm ra hợp chất này.
+Hai gene cho chúng ta biết *ai* làm ra được methylmercury [@parks2013]. Trong những gì đã đọc, chúng tôi không tìm thấy câu trả lời cho câu hỏi *vì sao*. Đó có phải là một cách để thoát khỏi kim loại ấy không? Nếu thế thì người ta sẽ nghĩ rằng các gene ấy có ở nhiều loài hơn hẳn, vì đâu đâu cũng có một ít thuỷ ngân. Hay đó là một tai nạn, một dụng cụ cho việc khác vớ phải nhầm nguyên tử? Nếu thế thì dụng cụ ấy để làm gì? Ai tìm ra hai protein ấy làm gì trong một ngày bình thường thì cũng có thể biết cách giữ cho một cái hồ không làm ra hợp chất này.
 
 ## Từ đây đi tiếp
 
