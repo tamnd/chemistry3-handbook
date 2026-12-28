@@ -2,7 +2,7 @@
 title: Short cuts and dead corners
 ---
 
-A tank as large as a house stands behind a factory. Its walls are of steel, and nobody has looked inside for eleven years. The product has been getting worse since spring. Has the stirrer lost a blade? Has sand filled the bottom? To find out one could stop the plant, empty the tank and send a person in with a lamp. A cupful of salt is cheaper. (The tank is invented. The method is not.)
+A tank as large as a house stands behind a factory. Its walls are of steel, and nobody has looked inside for eleven years. The product has been getting worse since spring. Has the stirrer lost a blade? Has sand filled the bottom? To find out one could stop the plant, empty the tank and send a trained person in with a lamp. Bad air in tanks has killed people, so nobody goes in before the air is measured (@sec:mbc-weigh-the-beer). A cupful of salt is cheaper, and nobody has to go in. (The tank is invented. The method is not.)
 
 ## The water that knows a way {#sec:rtd-short-cut}
 

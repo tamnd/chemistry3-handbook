@@ -10,3 +10,6 @@ pages: 21929
 doi: 10.1038/s41598-020-78937-4
 open: true
 note: Straight lines of the logarithm for a dye with hydroxide at two temperatures, and a power of 0.76 for hydroxide. We read a part of it, with the tables and the figures.
+uses:
+  P4/02: "The constants of a dye with hydroxide, for the data lab on the order in hydroxide."
+  T6/02: "The five constants of a dye with hydroxide, for the tank of a fading dye, and the activation energy that we do not use."

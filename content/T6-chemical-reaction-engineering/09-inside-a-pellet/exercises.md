@@ -36,7 +36,7 @@ Take our stuff.
 In each of these cases something has to get into a body before it can do its work. Say what wanders, what it does inside, and what you would do to make it faster: *smaller pieces*, *stirring* or *neither*.
 
 - *(a)* A dry sponge and a stone of the same size lie in a bowl of water.
-- *(b)* A whole potato and a sliced one lie in salted water. After an hour somebody tastes the middle.
+- *(b)* A whole potato and a sliced one lie in salted water. In which one does the salt get to the middle sooner?
 - *(c)* A heap of iron nails and a ball of steel wool of the same mass stand in damp air.
 - *(d)* A lump of sugar and a spoon of sugar lie in tea that nobody stirs.
 :::
