@@ -53,7 +53,7 @@ Thung lũng của hydrogen chloride ở gần đáy, với ba độ dài. Hai đ
 ::: example ex:hcl-stiffness (Liên kết cứng đến đâu?)
 Điểm giữa của dải nằm ở 2885,98 cm⁻¹. Hãy tính độ cứng.
 
-Trước hết là ước đoán. Lò xo của một chiếc cân nhà bếp có độ cứng vài trăm hay vài nghìn newton trên mét. Độ cứng của liên kết chắc cũng vào cỡ ấy, dù nghe thật lạ.
+Trước hết là ước đoán. Lò xo của một chiếc cân nhà bếp có độ cứng vài trăm hay vài nghìn niutơn trên mét. Độ cứng của liên kết chắc cũng vào cỡ ấy, dù nghe thật lạ.
 
 Phép tính. Khối lượng là $0{,}979593 \times 1{,}660539\times 10^{-27} = 1{,}626652\times 10^{-27}$ kg. Tần số là $c\tilde\nu = 2{,}997925\times 10^{10}\ \mathrm{cm/s} \times 2885{,}98\ \mathrm{cm^{-1}} = 8{,}65195\times 10^{13}$ Hz. Khi ấy
 $$ k = \qty{1.626652e-27}{} \times (2\pi \times \qty{8.65195e13}{})^2 = \qty{480.7}{}\ \mathrm{N/m}. $$

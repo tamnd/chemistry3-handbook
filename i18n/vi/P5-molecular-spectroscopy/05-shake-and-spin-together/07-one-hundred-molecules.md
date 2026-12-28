@@ -22,7 +22,7 @@ Bạn cần hai con xúc xắc phân biệt được với nhau, ba đồng xu, 
 Bảng các khả năng. Con xúc xắc thứ nhất là hàng, con thứ hai là cột, và ô ở đó cho trạng thái quay $J$ của một phân tử ở 298 K. Cả 36 ô đều có khả năng như nhau.
 :::
 
-1. **Tờ giấy.** Hãy vẽ một đường dài có 18 vạch chia. Viết dưới chúng từ trái sang phải P8, P7, P6, P5, P4, P3, P2, P1, một gạch ngang cho cái hố, R0, R1, R2, R3, R4, R5, R6, R7, R8.
+1. **Tờ giấy.** Hãy vẽ một trục dài có 18 vạch chia. Viết dưới chúng từ trái sang phải P8, P7, P6, P5, P4, P3, P2, P1, một gạch ngang cho cái hố, R0, R1, R2, R3, R4, R5, R6, R7, R8.
 2. **Trạng thái quay.** Gieo cả hai con xúc xắc. @fig:hcl-lab-table cho biết $J$.
 3. **Nhánh.** Nếu $J$ là 0, vạch là R0. Không có lựa chọn nào khác. Với mọi $J$ khác, tung một đồng xu: ngửa là R, sấp là P.
 4. **Chlorine.** Tung hai đồng xu kia cùng lúc. Hai mặt ngửa là một phân tử có ³⁷Cl, điều này xảy ra một lần trong bốn lần. Mọi trường hợp khác là ³⁵Cl.
