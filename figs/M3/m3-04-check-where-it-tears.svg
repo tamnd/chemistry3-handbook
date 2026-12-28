@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m3-04-check-where-it-tears from figs/M3/m3-04-check-where-it-tears.py, function tears; no label -->
-<metadata id="m3-figure">{"name": "m3-04-check-where-it-tears", "source": "figs/M3/m3-04-check-where-it-tears.py", "function": "tears", "labels": [], "sha256": "1ff58198c756c681a6cf32cc7b7ca5a94435c09db2893b9bb5d6be99e968bfd7", "kind": "drawing", "alt": "Four wide plates that are pulled up and down, each with two places marked 1 and 2. Plate a: a slit across the pull and a slit along the pull. Plate b: a round hole and an oval hole that lies across the pull. Plate c: a round hole and an oval hole that stands along the pull. Plate d: a long slit and a short slit, both across the pull, with ends of the same radius."}</metadata>
+<!-- figure m3-04-check-where-it-tears from figs/M3/m3-04-check-where-it-tears.py, function tears; fig:tou-check-where-it-tears -->
+<metadata id="m3-figure">{"name": "m3-04-check-where-it-tears", "source": "figs/M3/m3-04-check-where-it-tears.py", "function": "tears", "labels": ["fig:tou-check-where-it-tears"], "sha256": "1ff58198c756c681a6cf32cc7b7ca5a94435c09db2893b9bb5d6be99e968bfd7", "kind": "drawing", "alt": "Four wide plates that are pulled up and down, each with two places marked 1 and 2. Plate a: a slit across the pull and a slit along the pull. Plate b: a round hole and an oval hole that lies across the pull. Plate c: a round hole and an oval hole that stands along the pull. Plate d: a long slit and a short slit, both across the pull, with ends of the same radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

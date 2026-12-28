@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m3-04-round-corner-of-a-window from figs/M3/m3-04-round-corner-of-a-window.py, function window; no label -->
-<metadata id="m3-figure">{"name": "m3-04-round-corner-of-a-window", "source": "figs/M3/m3-04-round-corner-of-a-window.py", "function": "window", "labels": [], "sha256": "1dee0252a42a622e26bd157ab203050340bb044be8a6e9d0bdc302baba132473", "kind": "drawing", "alt": "Two plates with a window each. The first window has square corners, and at every corner lines of force turn sharply and a red dot marks the crowd. The second window has wide round corners, and the lines bend slowly round them."}</metadata>
+<!-- figure m3-04-round-corner-of-a-window from figs/M3/m3-04-round-corner-of-a-window.py, function window; fig:tou-round-corner -->
+<metadata id="m3-figure">{"name": "m3-04-round-corner-of-a-window", "source": "figs/M3/m3-04-round-corner-of-a-window.py", "function": "window", "labels": ["fig:tou-round-corner"], "sha256": "1dee0252a42a622e26bd157ab203050340bb044be8a6e9d0bdc302baba132473", "kind": "drawing", "alt": "Two plates with a window each. The first window has square corners, and at every corner lines of force turn sharply and a red dot marks the crowd. The second window has wide round corners, and the lines bend slowly round them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 
 # names
 from _m3 import CERAMIC, CRACK, METAL, arrow, page, rect, says, words
-from _m3_04 import TINTS, flat_bar, pulls
+from _m3_04 import flat_bar, pulls
 
 from chb.figlib import FULL, figure, tint
 # end

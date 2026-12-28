@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.87pt" viewBox="0 0 378.1 219.87">
-<!-- figure m3-04-three-at-a-hole from figs/M3/m3-04-three-at-a-hole.py, function three; no label -->
-<metadata id="m3-figure">{"name": "m3-04-three-at-a-hole", "source": "figs/M3/m3-04-three-at-a-hole.py", "function": "three", "labels": [], "sha256": "d6a7479d779fd2d5d718daaf1c7939c679e7617ab9776719b2d9777f5b5b2471", "kind": "graph", "alt": "The stress beside a round hole, as a multiple of the stress far away, against the distance from the middle of the hole in units of its radius. At the edge of the hole the curve stands at 3. It falls to 1.52 at one and a half radii, 1.22 at two, 1.07 at three and is nearly 1 at five. The shaded area between the curve and the line at 1 is as large as the shaded rectangle over the hole, one radius wide and 1 high."}</metadata>
+<!-- figure m3-04-three-at-a-hole from figs/M3/m3-04-three-at-a-hole.py, function three; fig:tou-three-at-a-hole -->
+<metadata id="m3-figure">{"name": "m3-04-three-at-a-hole", "source": "figs/M3/m3-04-three-at-a-hole.py", "function": "three", "labels": ["fig:tou-three-at-a-hole"], "sha256": "d6a7479d779fd2d5d718daaf1c7939c679e7617ab9776719b2d9777f5b5b2471", "kind": "graph", "alt": "The stress beside a round hole, as a multiple of the stress far away, against the distance from the middle of the hole in units of its radius. At the edge of the hole the curve stands at 3. It falls to 1.52 at one and a half radii, 1.22 at two, 1.07 at three and is nearly 1 at five. The shaded area between the curve and the line at 1 is as large as the shaded rectangle over the hole, one radius wide and 1 high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

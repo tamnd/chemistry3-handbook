@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure m3-04-four-materials from figs/M3/m3-04-four-materials.py, function four; fig:tou-four-materials -->
-<metadata id="m3-figure">{"name": "m3-04-four-materials", "source": "figs/M3/m3-04-four-materials.py", "function": "four", "labels": ["fig:tou-four-materials"], "sha256": "f1f4a51958bba53f7fb8fc239ee6fc422df4ce69de64d590b7f35bbf1c49c88e", "kind": "graph", "alt": "Four small graphs of stress against strain, each with its own scale. Steel 4130, measured: up to 452 megapascals and 34 percent, area 144 megajoules for each cubic metre. Window glass, model: a straight line to 41 megapascals and 0.06 percent, area 0.012. Polyethylene, measured: a first top at 10 megapascals, a long flat part and a climb to 17 megapascals at 499 percent, area 56. Rubber, measured: a soft start and a climb to 4.5 megapascals at 625 percent, area 9.7."}</metadata>
+<metadata id="m3-figure">{"name": "m3-04-four-materials", "source": "figs/M3/m3-04-four-materials.py", "function": "four", "labels": ["fig:tou-four-materials"], "sha256": "c627fe37383f4c8aa33f8a61f46a86b750dd265d88af6cffa8ad386731e62fd2", "kind": "graph", "alt": "Four small graphs of stress against strain, each with its own scale. Steel 4130, measured: up to 452 megapascals and 34 percent, area 144 megajoules for each cubic metre. Window glass, model: a straight line to 41 megapascals and 0.06 percent, area 0.012. Polyethylene, measured: a first top at 10 megapascals, a long flat part and a climb to 17 megapascals at 499 percent, area 56. Rubber, measured: a soft start and a climb to 4.5 megapascals at 625 percent, area 9.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -422,20 +422,20 @@
 <use xlink:href="#glyph-0-25" x="335.658" y="18.931"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="267.844" y="77.158"/>
-<use xlink:href="#glyph-0-22" x="272.004" y="77.158"/>
-<use xlink:href="#glyph-0-0" x="273.972" y="77.158"/>
-<use xlink:href="#glyph-0-19" x="278.131" y="77.158"/>
-<use xlink:href="#glyph-0-1" x="282.29" y="77.158"/>
+<use xlink:href="#glyph-0-0" x="270.7" y="88.894"/>
+<use xlink:href="#glyph-0-22" x="274.86" y="88.894"/>
+<use xlink:href="#glyph-0-0" x="276.828" y="88.894"/>
+<use xlink:href="#glyph-0-19" x="280.987" y="88.894"/>
+<use xlink:href="#glyph-0-1" x="285.147" y="88.894"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="288.686" y="77.158"/>
-<use xlink:href="#glyph-0-20" x="296.191" y="77.158"/>
-<use xlink:href="#glyph-0-21" x="299.071" y="77.158"/>
-<use xlink:href="#glyph-0-16" x="301.961" y="77.158"/>
+<use xlink:href="#glyph-0-13" x="291.542" y="88.894"/>
+<use xlink:href="#glyph-0-20" x="299.047" y="88.894"/>
+<use xlink:href="#glyph-0-21" x="301.928" y="88.894"/>
+<use xlink:href="#glyph-0-16" x="304.817" y="88.894"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="309.027" y="73.803"/>
+<use xlink:href="#glyph-2-0" x="311.883" y="85.539"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="33.92" y="215.19"/>
@@ -527,17 +527,17 @@
 <use xlink:href="#glyph-0-18" x="160.171" y="136.46"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="80.942" y="194.688"/>
-<use xlink:href="#glyph-0-27" x="85.101" y="194.688"/>
+<use xlink:href="#glyph-0-2" x="80.942" y="200.174"/>
+<use xlink:href="#glyph-0-27" x="85.101" y="200.174"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="91.497" y="194.688"/>
-<use xlink:href="#glyph-0-20" x="99.002" y="194.688"/>
-<use xlink:href="#glyph-0-21" x="101.882" y="194.688"/>
-<use xlink:href="#glyph-0-16" x="104.771" y="194.688"/>
+<use xlink:href="#glyph-0-13" x="91.497" y="200.174"/>
+<use xlink:href="#glyph-0-20" x="99.002" y="200.174"/>
+<use xlink:href="#glyph-0-21" x="101.882" y="200.174"/>
+<use xlink:href="#glyph-0-16" x="104.771" y="200.174"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="111.838" y="191.333"/>
+<use xlink:href="#glyph-2-0" x="111.838" y="196.819"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="219.094" y="215.19"/>
@@ -621,17 +621,17 @@
 <use xlink:href="#glyph-0-18" x="319.225" y="136.46"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-29" x="269.119" y="205.632"/>
-<use xlink:href="#glyph-0-22" x="273.278" y="205.632"/>
-<use xlink:href="#glyph-0-28" x="275.246" y="205.632"/>
+<use xlink:href="#glyph-0-29" x="296.974" y="206.989"/>
+<use xlink:href="#glyph-0-22" x="301.134" y="206.989"/>
+<use xlink:href="#glyph-0-28" x="303.102" y="206.989"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="281.642" y="205.632"/>
-<use xlink:href="#glyph-0-20" x="289.147" y="205.632"/>
-<use xlink:href="#glyph-0-21" x="292.027" y="205.632"/>
-<use xlink:href="#glyph-0-16" x="294.917" y="205.632"/>
+<use xlink:href="#glyph-0-13" x="309.497" y="206.989"/>
+<use xlink:href="#glyph-0-20" x="317.002" y="206.989"/>
+<use xlink:href="#glyph-0-21" x="319.883" y="206.989"/>
+<use xlink:href="#glyph-0-16" x="322.772" y="206.989"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="301.983" y="202.277"/>
+<use xlink:href="#glyph-2-0" x="329.839" y="203.634"/>
 </g>
 </svg>

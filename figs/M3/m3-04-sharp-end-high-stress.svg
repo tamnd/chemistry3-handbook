@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.34pt" height="234.27pt" viewBox="0 0 359.34 234.27">
-<!-- figure m3-04-sharp-end-high-stress from figs/M3/m3-04-sharp-end-high-stress.py, function sharp; no label -->
-<metadata id="m3-figure">{"name": "m3-04-sharp-end-high-stress", "source": "figs/M3/m3-04-sharp-end-high-stress.py", "function": "sharp", "labels": [], "sha256": "19ce4641aa5c00a98f44fcaffb40ef4c06adc0dff94f1d20914bd21a580dfcc1", "kind": "graph", "alt": "A straight falling line on axes with powers of ten: the factor of the stress at the end of a slit 20 millimetres long, against the radius of its end. At 10 millimetres, a round hole, the factor is 3. At 0.5 millimetres it is 9.9, at 0.05 millimetres 29. At the radius of 0.25 nanometres, the distance of two atoms, it is about 12,600."}</metadata>
+<!-- figure m3-04-sharp-end-high-stress from figs/M3/m3-04-sharp-end-high-stress.py, function sharp; fig:tou-sharp-end -->
+<metadata id="m3-figure">{"name": "m3-04-sharp-end-high-stress", "source": "figs/M3/m3-04-sharp-end-high-stress.py", "function": "sharp", "labels": ["fig:tou-sharp-end"], "sha256": "229482c699c8730d1129534e3c7d14b4acba513db3601ce3cedd8ab46f6e36eb", "kind": "graph", "alt": "A straight falling line on axes with powers of ten: the factor of the stress at the end of a slit 20 millimetres long, against the radius of its end. At 10 millimetres, a round hole, the factor is 3. At 0.5 millimetres it is 9.9, at 0.05 millimetres 29. At the radius of 0.25 nanometres, the distance of two atoms, it is 12,650."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,6 +81,9 @@
 </g>
 <g id="glyph-0-25">
 <path d="M 1.28 -3.06 C 1.53 -3.88 2.09 -4.78 3.28 -5.23 C 3.28 -5.33 3.25 -5.42 3.19 -5.45 C 2.28 -5.19 1.72 -4.81 1.22 -4.23 C 0.67 -3.59 0.39 -2.78 0.39 -2.08 C 0.39 -0.27 1.42 0.09 2.11 0.09 C 3.28 0.09 3.77 -1.03 3.77 -1.81 C 3.77 -2.58 3.36 -3.27 2.14 -3.27 C 1.91 -3.27 1.56 -3.19 1.28 -3.06 Z M 1.2 -2.75 C 1.5 -2.94 1.8 -2.95 1.95 -2.95 C 2.83 -2.95 3.02 -2.09 3.02 -1.64 C 3.02 -0.66 2.64 -0.22 2.2 -0.22 C 1.64 -0.22 1.14 -0.52 1.14 -2.05 C 1.14 -2.25 1.16 -2.48 1.2 -2.75 Z M 1.2 -2.75 "/>
+</g>
+<g id="glyph-0-26">
+<path d="M 2.84 -1.69 C 2.84 -0.84 2.41 -0.22 1.88 -0.22 C 1.53 -0.22 1.41 -0.44 1.28 -0.61 C 1.16 -0.77 1.02 -0.91 0.83 -0.91 C 0.66 -0.91 0.48 -0.75 0.48 -0.58 C 0.48 -0.2 1.25 0.09 1.75 0.09 C 2.86 0.09 3.64 -0.72 3.64 -1.84 C 3.64 -2.72 3.05 -3.5 2.05 -3.5 C 1.66 -3.5 1.33 -3.42 1.17 -3.36 L 1.34 -4.84 C 1.69 -4.81 1.97 -4.77 2.39 -4.77 C 2.66 -4.77 2.97 -4.78 3.33 -4.81 L 3.48 -5.42 L 3.42 -5.45 C 2.91 -5.41 2.42 -5.36 1.95 -5.36 C 1.62 -5.36 1.3 -5.38 0.98 -5.41 L 0.67 -2.83 C 1.16 -3.02 1.5 -3.05 1.81 -3.05 C 2.39 -3.05 2.84 -2.66 2.84 -1.69 Z M 2.84 -1.69 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -363,7 +366,7 @@
 <use xlink:href="#glyph-0-22" x="75.005" y="62.665"/>
 <use xlink:href="#glyph-0-6" x="79.162" y="62.665"/>
 <use xlink:href="#glyph-0-25" x="81.128" y="62.665"/>
-<use xlink:href="#glyph-0-0" x="85.285" y="62.665"/>
+<use xlink:href="#glyph-0-26" x="85.285" y="62.665"/>
 <use xlink:href="#glyph-0-0" x="89.441" y="62.665"/>
 <use xlink:href="#glyph-0-6" x="93.598" y="62.665"/>
 </g>
