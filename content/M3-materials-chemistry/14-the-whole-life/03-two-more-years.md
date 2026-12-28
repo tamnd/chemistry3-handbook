@@ -17,7 +17,7 @@ The first part falls with each year that you keep the thing. The second part doe
 
 *Plan.* Divide the making by the years. Then do the same with everything that is paid only once, and add the use of a year.
 
-*Do.* The making alone gives $48/3 = 16$ kg for each year, and with five years $48/5 = 9.6$ kg. The ratio is $3/5$, so it falls by 40 percent.
+*Do.* The making gives $48/3 = 16$ kg for each year, and with five years $48/5 = 9.6$ kg. The ratio is $3/5$, so it falls by 40 percent.
 
 With all parts: $(48 + 3)/3 + 7/3 = 19.3$ kg for each of three years, and $(48 + 3)/5 + 7/3 = 12.5$ kg for each of five. This is 35 percent less.
 

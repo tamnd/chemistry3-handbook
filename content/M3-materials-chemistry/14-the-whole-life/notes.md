@@ -18,7 +18,7 @@ The cell that makes aluminium has the same chemistry as in its first years, but 
 - *Two lists.* The poles use the list as sold, and the car uses the list of the EPA. Within one example we stayed in one list. The step to scrap in @lab:las-what-a-pole-costs is the one place where we did not, and the page says so.
 - *Shaping is left out.* The bills of the poles are for the metal as it is sold. Pressing a rod costs about 5.5 MJ/kg more [@doe2007], which is 0.5 MJ for our rod. A thin tube may cost more, and we found no number.
 - *The fibre in the resin.* We took two thirds of the mass as fibre and gave the resin nothing. The real bill of the pole is larger than 5.2 MJ.
-- *A real scrap yard* does not work with one share $c$ and one loss $s$. Things stay in use for very different times, and a beam from today comes back in sixty years. Our circle counts rounds and not years.
+- *A real scrap yard* does not work with one share $c$ and one loss $s$. Some things stay in use for a week and some for a lifetime, and a beam from today comes back in sixty years. Our circle counts rounds and not years.
 - *An ideal mixture.* @eq:las-unmixing leaves out all bonds. A metal in an alloy or in an oxide needs more work, and we say so in the example.
 - *The seven things that end a phone* are four in our picture. Water, a lost phone and a new fashion are missing.
 

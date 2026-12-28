@@ -85,7 +85,7 @@ Steel is out, unless it gets thicker: it stays bent. The tube, the fibre and the
 
 *Part 2.* The lengths are 274, 55 and 5.5 mm. The ends have 151, 32 and 20 °C. Copper is out. Steel and wood are both right. Wood is the coolest, but it does not like water, and it chars when it comes near a flame. Steel stays below 43 °C only from about 11 cm on. So the first part of the handle must not be the grip.
 
-*Part 3.* Bare glass loses 87 W, the clear conductor 57 W and the silver 49 W. The radiation alone falls from 3.65 to 0.75 and to 0.15 W/(m² K), and the air carries 2.08 in all three. So the step from bare to *any* film is large, and the step from one film to the other is small. The film sits on a face inside, where no hand and no rain comes. For the silver this is a must, for the clear conductor it is not.
+*Part 3.* Bare glass loses 87 W, the clear conductor 57 W and the silver 49 W. The part of the radiation falls from 3.65 to 0.75 and to 0.15 W/(m² K), and the air carries 2.08 in all three. So the step from bare to *any* film is large, and the step from one film to the other is small. The film sits on a face inside, where no hand and no rain comes. For the silver this is a must, for the clear conductor it is not.
 
 *Part 4.* From the colours come 1.94, 2.34 and 2.70 eV, from the voltages 1.74, 2.12 and 2.50. The difference is 0.20, 0.22 and 0.20 eV. It always has the same sign, so it is no accident. The warm crystal helps, and the first glow comes before the voltage has reached the gap.
 
