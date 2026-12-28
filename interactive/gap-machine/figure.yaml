@@ -2,13 +2,13 @@
 # four times the scatter, and the resolution is eq:clm-gap. Model, no measured number. The still picture is figs/A3/a3-09-three-ways-to-a-gap.py.
 inputs:
   - key: plates
-    label: {en: "Number of plates", vi: "Số đĩa lý thuyết"}
+    label: {en: "Number of plates", vi: "Số đĩa lí thuyết"}
     min: 2500
     max: 40000
     step: 2500
     start: 10000
   - key: second
-    label: {en: "Time of the second peak, minutes", vi: "Thời gian của đỉnh thứ hai, phút"}
+    label: {en: "Time of the second peak, minutes", vi: "Thời gian của pic thứ hai, phút"}
     min: 2.55
     max: 3
     step: 0.05
@@ -18,7 +18,7 @@ readout:
     label: {en: "Resolution", vi: "Độ phân giải"}
     digits: 2
   - key: width
-    label: {en: "Width of the first peak at the foot", vi: "Độ rộng chân của đỉnh thứ nhất"}
+    label: {en: "Width of the first peak at the foot", vi: "Bề rộng ở chân của pic thứ nhất"}
     unit: min
     digits: 3
   - key: need
@@ -27,7 +27,7 @@ readout:
 say:
   one:
     en: "The two peaks stand in one another. A detector could take them for one."
-    vi: "Hai đỉnh nằm chồng lên nhau. Đầu dò có thể tưởng đó là một đỉnh."
+    vi: "Hai pic nằm chồng lên nhau. Đầu dò có thể tưởng đó là một pic."
   half:
     en: "You see two tops, and the valley does not reach the base line yet."
     vi: "Bạn thấy hai đỉnh, nhưng thung lũng chưa chạm tới đường nền."
