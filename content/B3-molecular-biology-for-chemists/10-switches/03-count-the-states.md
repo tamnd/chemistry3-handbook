@@ -9,7 +9,7 @@ One thing in the last section was too simple. We let the repressors swim in clea
 The DNA of the bacterium has 4.6 million pairs [@razomejia2018]. A repressor can sit down at each of them, since every DNA has the same line of phosphates with negative charge. It sits badly there, and it leaves soon. But there are 4.6 million such places, and only one good one. In a living cell a repressor spends about nine tenths of its time on wrong places [@elf2007].
 
 ::: figure fig:swi-many-wrong-places {fig=b3-10-many-wrong-places width=1}
-One right place and 4.6 million others. A wrong place holds badly, but there are many of them. The numbers beside the two hooks are weights for one repressor.
+One right place and 4.6 million others. A wrong place holds badly, but there are many of them. The two large numbers are weights for one repressor.
 :::
 
 So the question changes. It is not "right place or water?" but "right place or one of the many others?". The energy that counts is the *difference* between them. Let the right place be better by $15\,RT$. By the Boltzmann factor (@law:bol-ratio) one repressor is then $\mathrm{e}^{15} = 3.3$ million times as often there as on *one* given wrong place. Against all of them together this is
