@@ -70,6 +70,36 @@ def pair(c, at, scale, which=(1, 2), turn=0, tilt=12):
     return [np.asarray(at) + scale * np.asarray(models.view(q, turn, tilt))[:2] for q in p], p
 
 
+def boxes(c, at, k, values, steps, plus=WAVE, minus=HYBRID, window=(-1.5, 1.5, -1.0, 1.6)):
+    """A map in boxes of 0.1 angstrom. `values` is {(x, z): v}. The colour has one shade for each number of `steps` that the size of v reaches. Equal neighbours of a row are one piece."""
+    x0, x1, z0, z1 = window
+    lines_of = {}
+    for (x, z), v in values.items():
+        if x0 - 0.01 < x < x1 + 0.01 and z0 - 0.01 < z < z1 + 0.01:
+            lines_of.setdefault(z, []).append((x, (1 if v > 0 else -1) * sum(abs(v) >= s for s in steps)))
+    for z, row in lines_of.items():
+        row.sort()
+        start = 0
+        for i in range(1, len(row) + 1):
+            if i == len(row) or row[i][1] != row[start][1]:
+                shade = row[start][1]
+                if shade:
+                    a, b = at[0] + k * (row[start][0] - 0.05), at[0] + k * (row[i - 1][0] + 0.05)
+                    low, high = at[1] + k * (z - 0.05), at[1] + k * (z + 0.05)
+                    c.polygon([(a, low), (b, low), (b, high), (a, high)], color=None, fill=tint(plus if shade > 0 else minus, 0.92 - 0.8 * abs(shade) / len(steps)), layer=FILL)
+                start = i
+
+
+def skeleton(c, at, k, signs=True):
+    """The three nuclei of water in the plane of the maps, the hydrogens on top, with their signs."""
+    half = math.radians(104.48 / 2)
+    h = [(at[0] + s * k * 0.9578 * math.sin(half), at[1] + k * 0.9578 * math.cos(half)) for s in (-1, 1)]
+    for p, w in ((at, "O"), (h[0], "H"), (h[1], "H")):
+        c.point(p, color=INK, r=1.4)
+        if signs:
+            c.text(p, STRUT + w, pos="below" if w == "O" else "above", gap=1.5, size="small")
+
+
 __all__ = ["AUG", "BACK", "BAD", "COPIES", "DEF2", "DUNNING", "FILL", "FORCE", "FULL", "GOOD", "HF", "HYBRID", "INK", "KJ", "MAIN", "MARK", "MEASURED", "PM", "POPLE",
-           "SET", "SLOPE", "STRUT", "WAVE", "WIDE", "bar", "bell", "box", "by_others", "card", "cells", "computed", "copy_of", "figure", "frame", "ladder", "lines", "lobes",
-           "math", "measured", "molecule", "np", "num", "page", "pair", "printed", "structure", "table", "tens", "tint"]
+           "SET", "SLOPE", "STRUT", "WAVE", "WIDE", "bar", "bell", "box", "boxes", "by_others", "card", "cells", "computed", "copy_of", "figure", "frame", "ladder", "lines", "lobes",
+           "math", "measured", "molecule", "np", "num", "page", "pair", "printed", "skeleton", "structure", "table", "tens", "tint"]
