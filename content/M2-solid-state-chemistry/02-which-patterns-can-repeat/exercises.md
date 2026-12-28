@@ -6,7 +6,7 @@ Take 1 pm³ for each cell as $6.022\times 10^{-7}$ cm³ for a mole of cells. All
 
 ## A line or two
 
-::: exercise exr:rpt-five-crystals {level=1 kind=views}
+::: exercise exr:rpt-five-crystals {level=1 kind=data views=true}
 Five invented crystals, with all that is known of their symmetry and their cell:
 
 | Crystal | Axes and planes | Cell |
@@ -58,7 +58,7 @@ A tetragonal cell has $a = 600$ and $c = 500$ pm and the letter F: points at the
 - *(d)* What happens in (b) if $c$ is $600/\sqrt 2 = 424$ pm? Is the crystal then cubic?
 :::
 
-::: exercise exr:rpt-hidden-glide {level=2 kind=views}
+::: exercise exr:rpt-hidden-glide {level=2 kind=derivation views=true}
 Look at the pattern in @fig:rpt-problem-hidden-glide.
 
 - *(a)* Draw the smallest rectangle that repeats.

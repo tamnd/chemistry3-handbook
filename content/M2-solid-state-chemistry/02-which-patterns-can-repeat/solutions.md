@@ -85,7 +85,7 @@ title: Solutions
 
 *(c)* The points of the floor make a rectangle with a point in the middle. The short ways from corner to middle have an angle that is not 90°. The smaller cell exists, but it hides the right angles, and with them the three axes.
 
-*(d)* The new cell has three equal edges and right angles, and it is centred, like a cubic lattice of the letter I. The *lattice* alone would then allow the axes of a cube. If the crystal is cubic, its atoms decide. This is the trap of @sec:rpt-cube-with-no-cube again.
+*(d)* The new cell has three equal edges and right angles, and it is centred, like a cubic lattice of the letter I. Taken for itself, the *lattice* would then allow the axes of a cube. If the crystal is cubic, its atoms decide. This is the trap of @sec:rpt-cube-with-no-cube again.
 :::
 
 ::: solution exr:rpt-hidden-glide
@@ -138,6 +138,10 @@ title: Solutions
 
 ## Hard nuts
 
+::: hint exr:rpt-twice-a-glide
+In (a) read one row of the matrix from each of the three numbers. In (d) ask what twice the move does to the push along the plane, and what to the push across it.
+:::
+
 ::: solution exr:rpt-twice-a-glide
 *(a)*
 $$ W = \begin{pmatrix} 1&0&0\\ 0&-1&0\\ 0&0&1 \end{pmatrix}, \qquad \mathbf w = \begin{pmatrix} 0\\ \tfrac12\\ \tfrac12 \end{pmatrix} . $$
@@ -147,6 +151,10 @@ $$ W = \begin{pmatrix} 1&0&0\\ 0&-1&0\\ 0&0&1 \end{pmatrix}, \qquad \mathbf w = 
 *(c)* $W^2 = 1$ and $W\mathbf w+\mathbf w = (0,\,-\tfrac12+\tfrac12,\,\tfrac12+\tfrac12) = (0,0,1)$. The half across the plane cancels. The half in the plane doubles and becomes one step along $c$.
 
 *(d)* Let $\mathbf w = \mathbf w_\parallel+\mathbf w_\perp$. The mirror keeps the first part and turns the second round, so twice the move is a push by $2\mathbf w_\parallel$. The part across only says where the plane stands, here at $y=\tfrac14$, and another origin removes it. No origin removes $\mathbf w_\parallel$. It is the glide, and $2\mathbf w_\parallel$ must be a step of the lattice.
+:::
+
+::: hint exr:rpt-missing-word
+Compare each place with the first one, sign by sign. Which signs have changed? Then look at the halves that are left over.
 :::
 
 ::: solution exr:rpt-missing-word
@@ -159,6 +167,10 @@ $$ W = \begin{pmatrix} 1&0&0\\ 0&-1&0\\ 0&0&1 \end{pmatrix}, \qquad \mathbf w = 
 *(d)* No. With other edges in the floor the same crystal has the symbol $P2_1/c$ (@rem:rpt-two-names).
 :::
 
+::: hint exr:rpt-protein
+In (a) find the volume of one molecule first: mass over density, for one molecule and not for a mole. In (d) think of a molecule that sits on an axis, and of what the half turn does to it.
+:::
+
 ::: solution exr:rpt-protein
 *(a)* The cell has $7.854^2\times 3.777 = 233.0$ nm³. One molecule without water takes $14{,}300/(6.022\times10^{23}\times 1.35) = 1.76\times 10^{-20}$ cm³, and that is 17.6 nm³. Half of the cell is 116.5 nm³, and this gives 6.6 molecules.
 
@@ -169,10 +181,18 @@ $$ W = \begin{pmatrix} 1&0&0\\ 0&-1&0\\ 0&0&1 \end{pmatrix}, \qquad \mathbf w = 
 *(d)* A molecule on such an axis must have the axis itself: turned by half a round it would have to be the same. One chain of a protein is not built like that. Two equal chains that hold each other could do it. Then the cell would hold 4 pairs on the axes.
 :::
 
+::: hint exr:rpt-five-sentences
+Tell him about tiles on a floor. How many corners of a pentagon fit round one point? Then say what a ball does not have to do, and a floor must.
+:::
+
 ::: solution exr:rpt-five-sentences
 *(a)* One answer: "A crystal repeats: go a certain step, and all looks the same. Take the shortest such step, and suppose that you may turn the crystal by a fifth of a round. Then five steps of this length point to the corners of a pentagon. Two of them, one after the other, bring you to a place that is nearer than the shortest step. This cannot be, and a football is safe because it does not repeat."
 
 *(b)* A careful friend would ask *which* two of the five. Repair: "Two of them that are not neighbours". For neighbours the sum is longer.
+:::
+
+::: hint exr:rpt-three-records
+Which numbers of the record go into the density? One number does not. A usual distance from titanium to oxygen is close to 196 pm.
 :::
 
 ::: solution exr:rpt-three-records

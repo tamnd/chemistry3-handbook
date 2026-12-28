@@ -23,7 +23,7 @@ The wrong way and the right way. Wrong: box, then system. Right: moves, then sys
 
 **Why it feels right.** A grain shows the order inside. This is true, and the flat faces come from it.
 
-**What is wrong.** The grain shows the *directions* of the pattern and not its pushes. Half an edge is less than a millionth of a millimetre. So on a grain a glide looks like a mirror and a screw like a turn. And a grain can also grow badly: one face large, its partner small. The symmetry of a grain is a hint about the class, and never the group.
+**What is wrong.** The grain shows the *directions* of the pattern and not its pushes. Half an edge is less than a millionth of a millimetre. So on a grain a glide looks like a mirror and a screw like a turn. And a grain can also grow badly: one face large, its partner small. The symmetry of a grain is a hint about the class, and never the group (@sec:rpt-glide).
 
 **Test yourself.** A crystal has the group $P2_1/c$. Which symmetry can its best grain show? $2/m$: an axis with a mirror across.
 :::
@@ -43,7 +43,7 @@ The wrong way and the right way. Wrong: box, then system. Right: moves, then sys
 
 **Why it feels right.** It is a good story, and the discovery did meet much disbelief.
 
-**What is wrong.** The proof forbids a turn of order 5 together with a repeat. The quasicrystals gave up the repeat (@fig:rpt-order-without-repeat). What had to change was the belief that order always means repeat.
+**What is wrong.** The proof forbids a turn of order 5 together with a repeat. The quasicrystals gave up the repeat (@fig:rpt-order-without-repeat and @sec:rpt-quasi). What had to change was the belief that order always means repeat.
 
 **Test yourself.** Does a flat floor of regular pentagons exist? No, and the quasicrystals did not change that. They use more than one kind of tile.
 :::

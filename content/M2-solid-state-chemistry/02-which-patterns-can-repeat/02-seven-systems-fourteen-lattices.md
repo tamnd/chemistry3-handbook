@@ -41,7 +41,7 @@ Some books write $a\neq b\neq c$ for a triclinic crystal. Read this as "they nee
 Here is the trap of this chapter. Look at @fig:rpt-cube-with-no-cube.
 
 ::: figure fig:rpt-cube-with-no-cube {fig=m2-02-cube-with-no-cube width=1}
-Both cells have three equal edges and three right angles. On the left there is a ball at each corner, and the crystal is cubic. On the right a bent molecule without any symmetry sits in the same box, and the crystal is triclinic. Both are ideal, not measured.
+Both cells have three equal edges and three right angles. On the left there is a ball at each corner, and the crystal is cubic. On the right a small molecule without any symmetry sits at each corner, and the crystal is triclinic. Both are ideal, not measured.
 :::
 
 The box on the right is a perfect cube. Turn the crystal by a quarter round, and each molecule points somewhere else. Anybody can see that you did it. So there is no axis of order 4, and none of order 3 or 2, and the crystal is triclinic. The cube is an accident of the edges.

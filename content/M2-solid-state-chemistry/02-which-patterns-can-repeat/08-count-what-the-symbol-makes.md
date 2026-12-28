@@ -5,7 +5,7 @@ title: Data lab, count the atoms
 Six records from the drawer. Each has a symbol and a short list. You say how many atoms are in the cell, and then you put the cell on a scale made of paper.
 
 ::: lab lab:rpt-count-the-atoms (From the list to the cell) {kind=data data=M2/six-records}
-**Question.** Does the symbol make the right number of atoms from the list? And which of the six records has a cell that is not quite full?
+**Question.** Does the symbol make the right number of atoms from the list? And which of the six records has a cell that is not full?
 
 **The data.** All six are entries of the Crystallography Open Database: salt [@cod9003308], rutile [@cod9004141], quartz [@cod1526860], sucrose [@cod3500015], aspirin [@cod2104857] and an iron oxide [@cod9009767]. The last column but one has the number of moves that hold the place fast.
 

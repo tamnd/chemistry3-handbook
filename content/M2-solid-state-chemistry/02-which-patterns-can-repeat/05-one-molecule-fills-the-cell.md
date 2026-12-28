@@ -13,7 +13,7 @@ The **asymmetric unit** of a crystal is a smallest part from which the moves of 
 So a record has three parts: the cell, the symbol, and the asymmetric unit. The rest is work for a machine. If somebody sends you the list and forgets the symbol, you cannot build the crystal. The symbol is not a decoration of the record. It is half of the information, or for salt nearly all of it.
 
 ::: figure fig:rpt-one-molecule-two-places {fig=m2-02-one-molecule-two-places width=1 interactive=one-molecule-two-places}
-The cell of sucrose at 293 K [@cod3500015], without the hydrogen atoms. The dark molecule is in the list. The light one was made from it by the $2_1$ axis.
+The cell of sucrose at 293 K [@cod3500015], without the hydrogen atoms. The dark molecule is in the list. The light one was made from it by the $2_1$ axis through the middle of the cell. This axis does the same as the one through the origin, only the copy lands in another cell.
 :::
 
 ::: example ex:rpt-sucrose (From 45 atoms to 90, with a check)
@@ -74,7 +74,7 @@ A special place takes something away. On an axis the numbers are fixed: an atom 
 :::
 
 ::: figure fig:rpt-rutile-from-two-lines {fig=m2-02-rutile-from-two-lines width=1}
-Rutile at 25 °C [@cod9004141]. Left: the two atoms of the list. Middle: the cell with all copies. Right: the same cell from above, with the six neighbours of the titanium in the centre.
+Rutile at 25 °C [@cod9004141]. Left: the two atoms of the list. Middle: the cell with all copies. Right: the same cell from above, with the six neighbours of the titanium in the centre. Two of the six are hidden below two others.
 :::
 
 Look what has happened. The crystal has no end, and six atoms in a cell. Three numbers and one symbol describe it: $a$, $c$, $x$ and $P4_2/mnm$. That is the prize of symmetry, and it is why the record of a simple solid is so short.

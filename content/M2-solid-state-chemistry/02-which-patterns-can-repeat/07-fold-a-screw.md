@@ -33,7 +33,7 @@ A screw axis is hard to see on a flat page. So make one that you can hold. You n
 :::
 
 ::: figure fig:rpt-lab-fold-a-screw {fig=m2-02-lab-fold-a-screw width=1}
-Strips B and C, flat and rolled. The left edge of the paper meets the line of column 12. The marks are the same as in the table.
+Strips B and C, flat and rolled. The left edge of the paper meets the line of column 12. The marks are the same as in the table. The pale marks on column 12 are the marks of column 0. On a tube, the pale marks and lines are at the back.
 :::
 
 ## What we expect {#sec:rpt-fold-expect}
