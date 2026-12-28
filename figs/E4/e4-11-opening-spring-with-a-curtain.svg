@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure e4-11-opening-spring-with-a-curtain from figs/E4/e4-11-ground.py, function opening; fig:gwt-opening -->
-<metadata id="m3-figure">{"name": "e4-11-opening-spring-with-a-curtain", "source": "figs/E4/e4-11-ground.py", "function": "opening", "labels": ["fig:gwt-opening"], "sha256": "939bb23de171912224e16bf7db83ab3561888f05018ed35639cce8d1289a687d", "kind": "story", "alt": "A wooded hill of limestone, cut open. Rain falls on it and goes down through thin cracks. At its foot a spring comes out. The brook runs a short way, falls over a ledge, and under the ledge hangs a curtain of pale stone with green moss below it."}</metadata>
+<metadata id="m3-figure">{"name": "e4-11-opening-spring-with-a-curtain", "source": "figs/E4/e4-11-ground.py", "function": "opening", "labels": ["fig:gwt-opening"], "sha256": "c2eeab182109ad1f2c11b72b644f908f93359839ec1f970d9beb67cc89202b7a", "kind": "story", "alt": "A wooded hill of limestone, cut open. Rain falls on it and goes down through thin cracks. At its foot a spring comes out. The brook runs a short way, falls over a ledge, and under the ledge hangs a curtain of pale stone with green moss below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 </g>
 </g>
 <clipPath id="clip-0">
-<path clip-rule="nonzero" d="M 2 2.12 L 241 2.12 L 241 159 L 2 159 Z M 2 2.12 "/>
+<path clip-rule="nonzero" d="M 2 2.12 L 257 2.12 L 257 160 L 2 160 Z M 2 2.12 "/>
 </clipPath>
 <clipPath id="clip-1">
 <path clip-rule="nonzero" d="M 1.99 55 L 375.22 55 L 375.22 253.22 L 1.99 253.22 Z M 1.99 55 "/>
@@ -128,7 +128,7 @@
 <path fill="none" stroke-width="0.598" stroke="#c2995e" stroke-miterlimit="10" d="M 193.1 -87.51 L 193.1 -69.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="none" stroke-width="0.598" stroke="#c2995e" stroke-miterlimit="10" d="M 234.65 -87.51 L 234.65 -69.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <g clip-path="url(#clip-0)">
-<path fill="#ffffff" d="M 2.55 1.16 L 2.55 107.78 L 35.73 87.27 L 79.95 74.97 L 118.64 85.89 L 157.36 113.23 L 187.75 140.58 L 204.33 153.7 L 240.27 158.34 L 240.27 1.16 Z M 2.55 1.16 "/>
+<path fill="#ffffff" d="M 2.55 1.16 L 2.55 107.78 L 35.73 87.27 L 79.95 74.97 L 118.64 85.89 L 157.36 113.23 L 187.75 140.58 L 204.33 153.7 L 240.27 158.34 L 256.84 159.16 L 256.84 1.16 Z M 2.55 1.16 "/>
 </g>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 9.87 -231.37 L 9.87 -102.05 L 37.56 -84.79 L 81.89 -72.46 L 120.67 -83.4 L 159.48 -110.81 L 189.95 -138.22 L 206.56 -151.37 L 242.59 -156.02 L 281.37 -158.77 L 288.29 -162.88 L 284.15 -169.71 L 267.51 -175.21 L 257.81 -190.26 L 255.03 -217.68 L 372.79 -220.42 L 372.79 -231.37 Z M 9.87 -231.37 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>

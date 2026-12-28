@@ -21,7 +21,7 @@ A second effect works even on the free ones. Each ion has a cloud of the opposit
 Does all this matter? Try it on a real water. Jumping Springs in New Mexico come out of beds of gypsum. The analysis is of 1949 [@hem1985, Table 15].
 
 ::: example ex:gwt-gypsum-spring (Is this spring full of gypsum?)
-The sheet has 636 mg/L of calcium and 1570 mg/L of sulfate. The constant of gypsum is $10^{-4.58}$. The temperature was not written down, and we take 25 °C.
+The sheet has 636 mg/L of calcium and 1570 mg/L of sulfate. The constant of gypsum is $10^{-4.58}$. The temperature and the pH were not written down, and we take 25 °C and pH 7.
 
 *First try: moles only.* $636/40.08 = 15.9$ and $1570/96.06 = 16.3$ mmol/L. The product is $2.59 \times 10^{-4}$, its logarithm is −3.59, and the index is $-3.59 + 4.58 = +0.99$. Ten times too full. In a spring that has run through gypsum for ages? That is hard to believe.
 
