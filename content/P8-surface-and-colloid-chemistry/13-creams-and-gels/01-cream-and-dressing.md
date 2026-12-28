@@ -108,13 +108,29 @@ You have eaten such guards. In whipped cream it is no soap that holds the bubble
 
 ## Four ends {#sec:fom-four-ends}
 
-An emulsion has the same three deaths as a foam, and one more (@fig:fom-four-ends). *Rise* is the drainage of drops (@law:stl-stokes). *Stick* is Chapter 11, and Section 12.2 has given a new reason for it. *Join* is the broken wall. *Feed* is ripening, here with oil that goes through the water.
+An emulsion has the same three deaths as a foam (@sec:fom-three-ways), and one more (@fig:fom-four-ends). *Rise* is the drainage of drops (@law:stl-stokes). *Stick* is Chapter 11, and Section 12.2 has given a new reason for it. *Join* is the broken wall. *Feed* is ripening, here with oil that goes through the water.
 
 ::: figure fig:fom-four-ends {fig=p8-12-four-ends-of-an-emulsion width=1}
 Four ends of an emulsion. After rising and sticking a stir brings everything back, because each drop still has its skin. After joining and feeding nothing brings it back but new work.
 :::
 
 Which of them do you stop with which guard? Smaller drops rise more slowly, with the square of the size. A charge stops the sticking until salt comes. A coat of chains stops it also in salt, as in milk (@sec:fom-no-salt). A firm skin of protein or grains stops the joining. *Feeding is the hard one,* because no skin of soap keeps single molecules of oil inside. There it helps only that a cooking oil hardly dissolves in water. A dressing from the kitchen dies of rising and joining, long before it could die of feeding.
+
+## A crowd that stands {#sec:fom-crowd}
+
+And the spoon in the mayonnaise? No net holds it. The drops do it by their number (@fig:fom-crowd).
+
+As long as they are few, each one finds a way past its neighbours. Equal balls that are poured together touch at about 64 percent, and stacked in the best order they fill 74 (@sec:yol-box). Mayonnaise has more. So its drops must be of many sizes, or be pressed out of shape, and mostly they are both. A pressed drop has more skin than a round one. Skin costs, and so the drop pushes back.
+
+::: figure fig:fom-crowd {fig=p8-13-drops-in-a-crowd width=1}
+Drops of oil in water. Left, few of them: a liquid. Middle, they touch, and this is the border. Right, they are pressed flat, with thin walls of water between them, and the whole crowd stands. Drawn in one plane, where the numbers are other ones than in a glass.
+:::
+
+How hard does it push? The one pressure that a drop has is that behind its curved skin (@thm:crv-laplace). So the stiffness $G$ of the crowd cannot be far from
+$$ G \sim \frac{\gamma}{r} , $$ {#eq:fom-crowd}
+and near the border, where the drops hardly touch, it is far less. With 5 mN/m and drops of $r = \qty{2.5}{µm}$ this is 2 kPa, as much as a firm jelly. It is a guess at the size and no more, for we have only asked which pressure is there at all. But it tells you two things. *The same oil in finer drops is stiffer.* In *Food Chemistry* an emulsion began to flow at 99 Pa, and only at 27 Pa after its drops had grown to more than twice their width (@sec:yol-small-stiff). That is the stress at which the crowd gives way, and it goes the same way. And a mayonnaise in which the guard fails does not only part. It runs, because the crowd is gone.
+
+You know this picture. It is the dry foam of @sec:fom-three-films, with oil in place of gas.
 
 ::: check chk:fom-emulsion
 1. A cream leaves a film of fat on the finger that water does not take away. Which liquid is outside?

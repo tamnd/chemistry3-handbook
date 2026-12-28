@@ -38,7 +38,7 @@ You need paper, a pencil and something that can take a logarithm. No substance i
 
 The changes are the same in both cells. A factor in $Q$ gives the same step of energy wherever you start, because the logarithm turns factors into steps. So the doubt is the same, too:
 
-$$ u = \sqrt{0.25^2 + 0.25^2 + 1.79^2} = 1.8\ \text{kJ/mol}. $$
+$$ u = \sqrt{\qty{0.25}{}^2 + \qty{0.25}{}^2 + \qty{1.79}{}^2} = \qty{1.8}{kJ/mol}. $$
 
 The two small doubts are gone in the sum. Nearly everything comes from ADP (@fig:adp-data-doubts).
 

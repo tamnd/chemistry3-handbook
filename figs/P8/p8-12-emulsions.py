@@ -1,4 +1,4 @@
-"""P8, Chapter 12: emulsions and grains at the skin of a drop (section 12.5 and its problems)."""
+"""P8, Chapter 13: emulsions and grains at the skin of a drop (section 13.1 and its problems)."""
 
 from _p8_12 import (BACK, BLUE, EDGE, FILL, FULL, GREY, MAIN, MARK, MUD, OIL, OILEDGE, ORANGE, RED, SOOT, WATER, Paper, arrow, figure, grain, math, page, polar, random, says, scatter, soap,
                     tint, tumbler, words)
