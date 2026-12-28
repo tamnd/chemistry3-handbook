@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p8-07-six-shapes from figs/P8/p8-07-plots.py, function six; fig:por-six-shapes -->
-<metadata id="m3-figure">{"name": "p8-07-six-shapes", "source": "figs/P8/p8-07-plots.py", "function": "six", "labels": ["fig:por-six-shapes"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "Six small curves with numbers from one to six. One is a cliff and a flat line, two has a knee and a steep end, three bends upward, four has a knee and a step with a loop, five a step with a loop but no knee, and six goes up in stairs. A small drawing of the solid stands in each."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-six-shapes", "source": "figs/P8/p8-07-plots.py", "function": "six", "labels": ["fig:por-six-shapes"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "Six small curves with numbers from one to six. One is a cliff and a flat line, two has a knee and a steep end, three bends upward, four has a knee and a step with a loop, five a step with a loop but no knee, and six goes up in stairs. A small drawing of the solid stands in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

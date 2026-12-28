@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-08-check-another-label from figs/I3/i3-08-label.py, function check_label; fig:mig-check-label -->
-<metadata id="m3-figure">{"name": "i3-08-check-another-label", "source": "figs/I3/i3-08-label.py", "function": "check_label", "labels": ["fig:mig-check-label"], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "mechanism", "alt": "Left the methyl complex seen from the side, with one marked neighbour beside the methyl group, and carbon monoxide without a mark. Right the same complex seen from above, with four arrows from the methyl group to its four neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-check-another-label", "source": "figs/I3/i3-08-label.py", "function": "check_label", "labels": ["fig:mig-check-label"], "sha256": "d430200782e5d2193c583ae8a85414935eabe93f990748fc7aeb08a9dc58890d", "kind": "mechanism", "alt": "Left the methyl complex seen from the side, with one marked neighbour beside the methyl group, and carbon monoxide without a mark. Right the same complex seen from above, with four arrows from the methyl group to its four neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

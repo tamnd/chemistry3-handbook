@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.84pt" height="205.27pt" viewBox="0 0 370.84 205.27">
 <!-- figure p9-12-where-most-is-taken from figs/P9/p9-12-plots.py, function two_hands; fig:chp-most-taken -->
-<metadata id="m3-figure">{"name": "p9-12-where-most-is-taken", "source": "figs/P9/p9-12-plots.py", "function": "two_hands", "labels": ["fig:chp-most-taken"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Three curves against the height from 15 to 65 kilometres, each as a share of its largest value. The ozone falls from its top at 22 kilometres. The light of 280 nanometres rises from nothing at 30 to one at 60. Their product is a hill with its top at 41 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-where-most-is-taken", "source": "figs/P9/p9-12-plots.py", "function": "two_hands", "labels": ["fig:chp-most-taken"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Three curves against the height from 15 to 65 kilometres, each as a share of its largest value. The ozone falls from its top at 22 kilometres. The light of 280 nanometres rises from nothing at 30 to one at 60. Their product is a hill with its top at 41 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

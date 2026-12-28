@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.9pt" height="198.07pt" viewBox="0 0 361.9 198.07">
 <!-- figure p9-06-problem-three-partners from figs/P9/p9-06-work.py, function partners; fig:qch-problem-partners -->
-<metadata id="m3-figure">{"name": "p9-06-problem-three-partners", "source": "figs/P9/p9-06-work.py", "function": "partners", "labels": ["fig:qch-problem-partners"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "graph", "sidecar": "b18d08274e95592de1f262f7b8e87f2f62d98bad4f0c6fcd25c847c1a6d091f4", "alt": "Three lines of open rings that begin at 1, for one dye with three partners from 0 to 12 millimoles in a litre. The line for I is the steepest and reaches 3.4 at 4. The line for G goes through 1.6 at 4 and 2.8 at 12. The line for H rises only to 1.36 at 12."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-problem-three-partners", "source": "figs/P9/p9-06-work.py", "function": "partners", "labels": ["fig:qch-problem-partners"], "sha256": "3a44751d5804528d0ef0121f6bee10c7e967a814380372efd4555fe12a8a953c", "kind": "graph", "sidecar": "e7f8c50d573d3e1324a7bc4d1638fec7438d48046ae0f5189a5ba25408a8e8a5", "alt": "Three lines of open rings that begin at 1, for one dye with three partners from 0 to 12 millimoles in a litre. The line for I is the steepest and reaches 3.4 at 4. The line for G goes through 1.6 at 4 and 2.8 at 12. The line for H rises only to 1.36 at 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

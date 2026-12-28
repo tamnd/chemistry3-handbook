@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="162.07pt" viewBox="0 0 339.92 162.07">
 <!-- figure p9-06-check-new-share from figs/P9/p9-06-ways.py, function share; fig:qch-check-new-share -->
-<metadata id="m3-figure">{"name": "p9-06-check-new-share", "source": "figs/P9/p9-06-ways.py", "function": "share", "labels": ["fig:qch-check-new-share"], "sha256": "a05af7ddcfba85197a92254bbed2ba3453dee23b4d9e2375ce03d10f2c47982c", "kind": "drawing", "sidecar": "629ea3074e4f7e6166772f79a289db0fe93e295517014159f46cc04d57995ec1", "alt": "A stream comes from the left and parts into three. Light is two units wide, heat is one unit wide, and the partner takes three units."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-check-new-share", "source": "figs/P9/p9-06-ways.py", "function": "share", "labels": ["fig:qch-check-new-share"], "sha256": "a05af7ddcfba85197a92254bbed2ba3453dee23b4d9e2375ce03d10f2c47982c", "kind": "drawing", "sidecar": "298e67a7e448e39c92b9a021b34c8c5b9f49c1de8ea04d03cd8c8ce15431087c", "alt": "A stream comes from the left and parts into three. Light is two units wide, heat is one unit wide, and the partner takes three units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

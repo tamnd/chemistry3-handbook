@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.49pt" height="255.87pt" viewBox="0 0 369.49 255.87">
 <!-- figure p9-04-why-lower from figs/P9/p9-04-spins.py, function lower; fig:aft-why-lower -->
-<metadata id="m3-figure">{"name": "p9-04-why-lower", "source": "figs/P9/p9-04-spins.py", "function": "lower", "labels": ["fig:aft-why-lower"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "0bdf96a974e42e6cb33fe5c98f0d0825a7b6b232af6bd7e069b8116fde0b81ad", "alt": "Top left: opposite spins, a wide cloud around a nucleus with two electrons close to each other. Top right: equal spins, a narrower cloud, and each electron has a white hole around it. Below, bars for helium, triplet minus singlet, in electronvolts: motion plus 0.80, pull of the nucleus minus 2.10, push of the electrons plus 0.50, together minus 0.80."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-why-lower", "source": "figs/P9/p9-04-spins.py", "function": "lower", "labels": ["fig:aft-why-lower"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "d260df596425e2d338bbc2b7265a1669b727b23a1975310d683212d1ac3a5e6d", "alt": "Top left: opposite spins, a wide cloud around a nucleus with two electrons close to each other. Top right: equal spins, a narrower cloud, and each electron has a white hole around it. Below, bars for helium, triplet minus singlet, in electronvolts: motion plus 0.80, pull of the nucleus minus 2.10, push of the electrons plus 0.50, together minus 0.80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

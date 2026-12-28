@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.28pt" height="234.07pt" viewBox="0 0 388.28 234.07">
 <!-- figure p9-07-summary-a-ruler-of-light from figs/P9/p9-07-pictures.py, function summary; fig:rul-summary -->
-<metadata id="m3-figure">{"name": "p9-07-summary-a-ruler-of-light", "source": "figs/P9/p9-07-pictures.py", "function": "summary", "labels": ["fig:rul-summary"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "eb39f6038713d1f178f10a4994571934099feb6318e1dff6c0099e39ad76c3a5", "alt": "A map of the ruler. Four cards on the left, the overlap, the arrows, the liquid and the yield, lead to a card with the Förster distance. A card with the measured share lies under it. Both lead to a card with the distance and its two doubts."}</metadata>
+<metadata id="m3-figure">{"name": "p9-07-summary-a-ruler-of-light", "source": "figs/P9/p9-07-pictures.py", "function": "summary", "labels": ["fig:rul-summary"], "sha256": "0e10f5818a22b52dd66b122b02bc9949743a88902ed6c7f6d4367b8be38e97ed", "kind": "story", "sidecar": "a01d3e872472b80a1fafdf462393dd730e98cc1b86ff4e7c947f1db72c91e93b", "alt": "A map of the ruler. Four cards on the left, the overlap, the arrows, the liquid and the yield, lead to a card with the Förster distance. A card with the measured share lies under it. Both lead to a card with the distance and its two doubts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

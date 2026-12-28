@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.54pt" height="234.07pt" viewBox="0 0 379.54 234.07">
 <!-- figure i3-08-tray-of-beads from figs/I3/i3-08-labs.py, function tray; fig:mig-tray -->
-<metadata id="m3-figure">{"name": "i3-08-tray-of-beads", "source": "figs/I3/i3-08-labs.py", "function": "tray", "labels": ["fig:mig-tray"], "sha256": "6e82e5f4d3b298716d673ff2e7a983cb47a2688d2d01401ca0457b9e9ab8fac4", "kind": "drawing", "sidecar": "fc16fb8d62d7799d79c92116711a11db4e477cc84526124c1b0bc2ed0df7dbe4", "alt": "Left a sheet of paper with a large square, a place in the middle and a place at each corner with the numbers one to four. A slip with an M in a ring lies at corner one. Right a die and the list of what each number means."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-tray-of-beads", "source": "figs/I3/i3-08-labs.py", "function": "tray", "labels": ["fig:mig-tray"], "sha256": "cce69e863fede8cf0f32a4aa8b26a741a6022a0b4f4a4fefd894761b52eb5656", "kind": "drawing", "sidecar": "fc16fb8d62d7799d79c92116711a11db4e477cc84526124c1b0bc2ed0df7dbe4", "alt": "Left a sheet of paper with a large square, a place in the middle and a place at each corner with the numbers one to four. A slip with an M in a ring lies at corner one. Right a die and the list of what each number means."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

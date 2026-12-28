@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.39pt" height="183.67pt" viewBox="0 0 367.39 183.67">
 <!-- figure p8-06-lab-mcm41 from figs/P8/p8-06-plots.py, function jump; fig:bet-lab-jump -->
-<metadata id="m3-figure">{"name": "p8-06-lab-mcm41", "source": "figs/P8/p8-06-plots.py", "function": "jump", "labels": ["fig:bet-lab-jump"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "478be1b4d9f1369b3949198cb5ab0c4d964307828e65cda4cc70b460915b780c", "alt": "Uptake of nitrogen on MCM-41 against the relative pressure up to 0.6. The points bend early, climb slowly to 13.5 at 0.28, and jump to 20 between 0.30 and 0.37."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-lab-mcm41", "source": "figs/P8/p8-06-plots.py", "function": "jump", "labels": ["fig:bet-lab-jump"], "sha256": "967bd1b0910fe65579c9795e5508c2e72d4f415b854a258d46e20c2a2cd71e91", "kind": "graph", "sidecar": "c51cfdb4dcc2cb3b5772be65be40b1c29a01973addbae89d5efbc02012c37c40", "alt": "Uptake of nitrogen on MCM-41 against the relative pressure up to 0.6. The points bend early, climb slowly to 13.5 at 0.28, and jump to 20 between 0.30 and 0.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

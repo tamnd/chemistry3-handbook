@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.59pt" height="195.07pt" viewBox="0 0 354.59 195.07">
 <!-- figure q2-06-staircase-from-e-to-g from figs/Q2/q2-06-staircase-from-e-to-g.py, function f; fig:ens-staircase-from-e-to-g -->
-<metadata id="m3-figure">{"name": "q2-06-staircase-from-e-to-g", "source": "figs/Q2/q2-06-staircase-from-e-to-g.py", "function": "f", "labels": ["fig:ens-staircase-from-e-to-g"], "sha256": "67cba97b225e1e15bf9ec4fa17136e3a2cf10fd2bfb5b4cd48d41bae522c23d5", "kind": "graph", "alt": "A staircase with four steps for one mole of water vapour, in kilojoules per mole above the bottom of the valley. From E up by 53.9 to E zero, the zero-point energy. Up by 7.4, the heat. Up by 2.5, p times V, to H at 63.8. Then down by 56.3, the step minus T times S, to G at 7.5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-staircase-from-e-to-g", "source": "figs/Q2/q2-06-staircase-from-e-to-g.py", "function": "f", "labels": ["fig:ens-staircase-from-e-to-g"], "sha256": "8bc70d0aa7c6e9cd61262007219dbe30b35214a74f4ad7cfd0fb71663b78f4f7", "kind": "graph", "alt": "A staircase with four steps for one mole of water vapour, in kilojoules per mole above the bottom of the valley. From E up by 53.9 to E zero, the zero-point energy. Up by 7.4, the heat. Up by 2.5, p times V, to H at 63.8. Then down by 56.3, the step minus T times S, to G at 7.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

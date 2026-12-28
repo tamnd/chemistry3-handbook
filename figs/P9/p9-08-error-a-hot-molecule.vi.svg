@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure p9-08-error-a-hot-molecule from figs/P9/p9-08-acids.py, function errors; fig:nap-error-hot -->
-<metadata id="m3-figure">{"name": "p9-08-error-a-hot-molecule", "source": "figs/P9/p9-08-acids.py", "function": "errors", "labels": ["fig:nap-error-hot"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "drawing", "sidecar": "763a063c23ba850125ce07020f9c4fd2d7addb62680f4f2a050235f96c4c73d6", "alt": "A table with two columns. The sentence that it is a hot molecule lets one expect the same acid, only quicker, a different result in a warmer glass, and no change of the colour of the glow. The sentence that it is another molecule lets one expect a new acid constant, a new partner and a second glow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-08-error-a-hot-molecule", "source": "figs/P9/p9-08-acids.py", "function": "errors", "labels": ["fig:nap-error-hot"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "drawing", "sidecar": "2900c1382528f120d81696188e5e3778bf5ba57f997e56af313934dfc465aeda", "alt": "A table with two columns. The sentence that it is a hot molecule lets one expect the same acid, only quicker, a different result in a warmer glass, and no change of the colour of the glow. The sentence that it is another molecule lets one expect a new acid constant, a new partner and a second glow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

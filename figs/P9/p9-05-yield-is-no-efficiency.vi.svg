@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.39pt" height="176.47pt" viewBox="0 0 323.39 176.47">
 <!-- figure p9-05-yield-is-no-efficiency from figs/P9/p9-05-fraction.py, function efficiency; fig:qyd-no-efficiency -->
-<metadata id="m3-figure">{"name": "p9-05-yield-is-no-efficiency", "source": "figs/P9/p9-05-fraction.py", "function": "efficiency", "labels": ["fig:qyd-no-efficiency"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "graph", "sidecar": "3a554197e24deb4d2e35f985f4767e69bbb8f0bfa0bf12c5c5928ad4573ce1e9", "alt": "Pairs of bars for light of 254, 365, 450 and 600 nm. The bar for photons is 0.90 each time. The bar for energy grows: 0.29, 0.41, 0.51 and 0.68."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-yield-is-no-efficiency", "source": "figs/P9/p9-05-fraction.py", "function": "efficiency", "labels": ["fig:qyd-no-efficiency"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "graph", "sidecar": "15ffbbc7c5ce5e3693a2f7162ca5a493a1c224f14411054d84bf53d029d36960", "alt": "Pairs of bars for light of 254, 365, 450 and 600 nm. The bar for photons is 0.90 each time. The bar for energy grows: 0.29, 0.41, 0.51 and 0.68."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

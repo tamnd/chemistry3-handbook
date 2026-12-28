@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="212.47pt" viewBox="0 0 356.5 212.47">
 <!-- figure p8-06-cold-tube from figs/P8/p8-06-pictures.py, function tube; fig:bet-cold-tube -->
-<metadata id="m3-figure">{"name": "p8-06-cold-tube", "source": "figs/P8/p8-06-pictures.py", "function": "tube", "labels": ["fig:bet-cold-tube"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "apparatus", "sidecar": "0c9bedcf3c73e0721c7570a8f87953a5e2e1fe69d22a14f1a1ac9f5a6107594f", "alt": "A flask of gas with a known pressure, a valve, a gauge and a glass tube with powder at its lower end. The end of the tube is in a bath of boiling nitrogen at 77 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-cold-tube", "source": "figs/P8/p8-06-pictures.py", "function": "tube", "labels": ["fig:bet-cold-tube"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "apparatus", "sidecar": "712f81384a593bcad5763815a592283d9f23697a2d8d2dcfbc9e2e0a5e535091", "alt": "A flask of gas with a known pressure, a valve, a gauge and a glass tube with powder at its lower end. The end of the tube is in a bath of boiling nitrogen at 77 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

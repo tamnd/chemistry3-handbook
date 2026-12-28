@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-04-same-orbitals-other-spin from figs/P9/p9-04-spins.py, function same; fig:aft-same-orbitals -->
-<metadata id="m3-figure">{"name": "p9-04-same-orbitals-other-spin", "source": "figs/P9/p9-04-spins.py", "function": "same", "labels": ["fig:aft-same-orbitals"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "0bdf96a974e42e6cb33fe5c98f0d0825a7b6b232af6bd7e069b8116fde0b81ad", "alt": "Three fields, each with a lower box and an upper box. S0: two arrows in the lower box, one up and one down, and the upper box is empty. S1: one arrow up in the lower box, one arrow down in the upper box. T1: one arrow up in the lower box and one arrow up in the upper box."}</metadata>
+<metadata id="m3-figure">{"name": "p9-04-same-orbitals-other-spin", "source": "figs/P9/p9-04-spins.py", "function": "same", "labels": ["fig:aft-same-orbitals"], "sha256": "47536484fb1da246d313f966adc5b3905c92c9f711bcf7b58f527945e5ac0b13", "kind": "drawing", "sidecar": "d260df596425e2d338bbc2b7265a1669b727b23a1975310d683212d1ac3a5e6d", "alt": "Three fields, each with a lower box and an upper box. S0: two arrows in the lower box, one up and one down, and the upper box is empty. S1: one arrow up in the lower box, one arrow down in the upper box. T1: one arrow up in the lower box and one arrow up in the upper box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

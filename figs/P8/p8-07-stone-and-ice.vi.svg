@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.71pt" height="198.07pt" viewBox="0 0 369.71 198.07">
 <!-- figure p8-07-stone-and-ice from figs/P8/p8-07-pictures.py, function stone; fig:por-stone -->
-<metadata id="m3-figure">{"name": "p8-07-stone-and-ice", "source": "figs/P8/p8-07-pictures.py", "function": "stone", "labels": ["fig:por-stone"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "drawing", "sidecar": "580f44563b759306fb542b077f9c636343a82f8aa50dd55f1c90ec56ce21d6f1", "alt": "The same stone at minus 1, minus 5, minus 10 and minus 20 degrees. It has four holes of 50, 15, 8 and 3 nanometres. Water is liquid in all of them at minus 1, then ice comes in the widest first."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-stone-and-ice", "source": "figs/P8/p8-07-pictures.py", "function": "stone", "labels": ["fig:por-stone"], "sha256": "7ec8731d8284c3b7b5ed55c4d706efe3e6804b300359847f95ffcce69f5bbebb", "kind": "drawing", "sidecar": "960396ba7d932a3c308ed4ed54e11f66a05b51eb10605870a2fd1fbf5335f8ff", "alt": "The same stone at minus 1, minus 5, minus 10 and minus 20 degrees. It has four holes of 50, 15, 8 and 3 nanometres. Water is liquid in all of them at minus 1, then ice comes in the widest first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

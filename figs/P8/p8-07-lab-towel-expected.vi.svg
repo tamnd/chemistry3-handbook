@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.78pt" height="176.47pt" viewBox="0 0 335.78 176.47">
 <!-- figure p8-07-lab-towel-expected from figs/P8/p8-07-plots.py, function paper; fig:por-lab-expected -->
-<metadata id="m3-figure">{"name": "p8-07-lab-towel-expected", "source": "figs/P8/p8-07-plots.py", "function": "paper", "labels": ["fig:por-lab-expected"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "f5ea2ccf0363c8f372aad749f126bd77aabf11a224f33ffa456b10635e1cde50", "alt": "The volume of the holes in a gram of paper falls from 9 millilitres at a density of 0.1 to 0.3 at a density of 1. Marks show kitchen paper at 6.8, a coffee filter at 2.1 and writing paper at 0.6."}</metadata>
+<metadata id="m3-figure">{"name": "p8-07-lab-towel-expected", "source": "figs/P8/p8-07-plots.py", "function": "paper", "labels": ["fig:por-lab-expected"], "sha256": "9483a9e72e6d01871c963a103f499adc089db7088d28e479c0bc79294b930910", "kind": "graph", "sidecar": "562433b53069be0307b9be2fc345076c4828ff734fc0d7e17d1ba2b5eb1c5e24", "alt": "The volume of the holes in a gram of paper falls from 9 millilitres at a density of 0.1 to 0.3 at a density of 1. Marks show kitchen paper at 6.8, a coffee filter at 2.1 and writing paper at 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

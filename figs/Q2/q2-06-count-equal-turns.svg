@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="195.92pt" viewBox="0 0 386.72 195.92">
 <!-- figure q2-06-count-equal-turns from figs/Q2/q2-06-count-equal-turns.py, function f; fig:ens-count-equal-turns -->
-<metadata id="m3-figure">{"name": "q2-06-count-equal-turns", "source": "figs/Q2/q2-06-count-equal-turns.py", "function": "f", "labels": ["fig:ens-count-equal-turns"], "sha256": "31e5e140089ee183d160b0622a438680348e0a5e4e600a3f3b1d4ae2ec499c2b", "kind": "drawing", "alt": "Four molecules. Carbon monoxide has one place that looks the same, water 2, ammonia 3 and methane 12. The number costs entropy: nothing, 5.8, 9.1 and 20.7 joules per kelvin and mole."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-count-equal-turns", "source": "figs/Q2/q2-06-count-equal-turns.py", "function": "f", "labels": ["fig:ens-count-equal-turns"], "sha256": "33f52e1a6a7b883c37f118241ef2759aac006e3b228cff0362f3c978434babb1", "kind": "drawing", "alt": "Four molecules. Carbon monoxide has one place that looks the same, water 2, ammonia 3 and methane 12. The number costs entropy: nothing, 5.8, 9.1 and 20.7 joules per kelvin and mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

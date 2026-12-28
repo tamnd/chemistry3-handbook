@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="255.67pt" viewBox="0 0 377.9 255.67">
 <!-- figure p9-12-opening-a-fall-of-100-kilometres from figs/P9/p9-12-pictures.py, function opening; fig:chp-opening -->
-<metadata id="m3-figure">{"name": "p9-12-opening-a-fall-of-100-kilometres", "source": "figs/P9/p9-12-pictures.py", "function": "opening", "labels": ["fig:chp-opening"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "339dddda8e1d416d6405f6494641ed8bf4b9d5c2ba56f3035ddc6e473c63f589", "alt": "A beam of light falls from 100 kilometres through a blue sky onto a field with plants. It has bands for 250, 280, 200, 300 and 330 nanometres and for visible light. The first four get thin and end at 45, 41, 30 and 27 kilometres. The last two reach the field."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-opening-a-fall-of-100-kilometres", "source": "figs/P9/p9-12-pictures.py", "function": "opening", "labels": ["fig:chp-opening"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "f693c74f74a2f751878c5ea18aa7b6a2948cabe396dc575597f4c6ace78b139c", "alt": "A beam of light falls from 100 kilometres through a blue sky onto a field with plants. It has bands for 250, 280, 200, 300 and 330 nanometres and for visible light. The first four get thin and end at 45, 41, 30 and 27 kilometres. The last two reach the field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

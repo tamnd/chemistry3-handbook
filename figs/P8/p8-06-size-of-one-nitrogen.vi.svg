@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-06-size-of-one-nitrogen from figs/P8/p8-06-pictures.py, function tile; fig:bet-one-tile -->
-<metadata id="m3-figure">{"name": "p8-06-size-of-one-nitrogen", "source": "figs/P8/p8-06-pictures.py", "function": "tile", "labels": ["fig:bet-one-tile"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "0c9bedcf3c73e0721c7570a8f87953a5e2e1fe69d22a14f1a1ac9f5a6107594f", "alt": "Balls lie side by side in a close layer, seen from above. Around one of them a six-sided tile is drawn, with an area of 0.162 square nanometres. The width of a ball is 0.43 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-06-size-of-one-nitrogen", "source": "figs/P8/p8-06-pictures.py", "function": "tile", "labels": ["fig:bet-one-tile"], "sha256": "88965c9bb6888dc38bb60d59753774e071329786225f30795a04713bd6172ffa", "kind": "drawing", "sidecar": "712f81384a593bcad5763815a592283d9f23697a2d8d2dcfbc9e2e0a5e535091", "alt": "Balls lie side by side in a close layer, seen from above. Around one of them a six-sided tile is drawn, with an area of 0.162 square nanometres. The width of a ball is 0.43 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

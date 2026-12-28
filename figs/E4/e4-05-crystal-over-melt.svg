@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.17pt" height="205.27pt" viewBox="0 0 366.17 205.27">
 <!-- figure e4-05-crystal-over-melt from figs/E4/e4-05-guests.py, function bars; fig:ppm-crystal-over-melt -->
-<metadata id="m3-figure">{"name": "e4-05-crystal-over-melt", "source": "figs/E4/e4-05-guests.py", "function": "bars", "labels": ["fig:ppm-crystal-over-melt"], "sha256": "0a9989b673bf055b8ae0c382b63c6b5f1329f263c6d95e81df7b95ef2ec7741b", "kind": "graph", "alt": "Bars on a scale of powers of ten from 0.001 to 1 for cerium, europium and ytterbium in olivine, orthopyroxene, diopside and plagioclase. Olivine lies lowest, near 0.007. Ytterbium in orthopyroxene is high with 0.34. Europium in plagioclase is 0.34, higher than cerium with 0.12."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-crystal-over-melt", "source": "figs/E4/e4-05-guests.py", "function": "bars", "labels": ["fig:ppm-crystal-over-melt"], "sha256": "058109a27808a25cc8ed722a8b4335af21f03bc7e2f6909d2b6d579e238e114c", "kind": "graph", "alt": "Bars on a scale of powers of ten from 0.001 to 1 for cerium, europium and ytterbium in olivine, orthopyroxene, diopside and plagioclase. Olivine lies lowest, near 0.007. Ytterbium in orthopyroxene is high with 0.34. Europium in plagioclase is 0.34, higher than cerium with 0.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

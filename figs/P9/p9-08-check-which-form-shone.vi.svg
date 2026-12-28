@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.87pt" height="147.67pt" viewBox="0 0 373.87 147.67">
 <!-- figure p9-08-check-which-form-shone from figs/P9/p9-08-acids.py, function forms; fig:nap-check-form -->
-<metadata id="m3-figure">{"name": "p9-08-check-which-form-shone", "source": "figs/P9/p9-08-acids.py", "function": "forms", "labels": ["fig:nap-check-form"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "spectrum", "sidecar": "763a063c23ba850125ce07020f9c4fd2d7addb62680f4f2a050235f96c4c73d6", "alt": "Three small spectra from 350 to 600 nanometres. Glass A has one band at 400 nanometres. Glass B has a tiny band at 400 and a large one at 500. Glass C has two bands of the same height."}</metadata>
+<metadata id="m3-figure">{"name": "p9-08-check-which-form-shone", "source": "figs/P9/p9-08-acids.py", "function": "forms", "labels": ["fig:nap-check-form"], "sha256": "7b6f8cf4b0a00a4a263bf69ec93e72715e62e68ef472a9304fd0815e892a7409", "kind": "spectrum", "sidecar": "2900c1382528f120d81696188e5e3778bf5ba57f997e56af313934dfc465aeda", "alt": "Three small spectra from 350 to 600 nanometres. Glass A has one band at 400 nanometres. Glass B has a tiny band at 400 and a large one at 500. Glass C has two bands of the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="255.67pt" viewBox="0 0 377.39 255.67">
 <!-- figure p9-12-three-curves-one-rate from figs/P9/p9-12-plots.py, function three_curves; fig:chp-three-curves -->
-<metadata id="m3-figure">{"name": "p9-12-three-curves-one-rate", "source": "figs/P9/p9-12-plots.py", "function": "three_curves", "labels": ["fig:chp-three-curves"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "a9d36c2e404fe541a74914caebce15b579de35877acbaa4b89afc390ecee39e7", "alt": "Four panels one under another with the wavelength from 285 to 330 nanometres. The photons at the ground start near 295 and grow. The shadow of ozone falls. The yield is 0.95 up to 305, then falls to zero at 325. The product is a hill from 295 to 322 with its top near 305."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-three-curves-one-rate", "source": "figs/P9/p9-12-plots.py", "function": "three_curves", "labels": ["fig:chp-three-curves"], "sha256": "baedd6e8bbef75fe7fb04cbc85fec0235082c08adbd4c9904caff51f29133f6e", "kind": "graph", "sidecar": "8f594388a2ca9145c83aaf39581ab2a56ea0edf1f08c64b1a2a767eb1f968185", "alt": "Four panels one under another with the wavelength from 285 to 330 nanometres. The photons at the ground start near 295 and grow. The shadow of ozone falls. The yield is 0.95 up to 305, then falls to zero at 325. The product is a hill from 295 to 322 with its top near 305."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

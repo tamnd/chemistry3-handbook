@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i3-08-metal-walks from figs/I3/i3-08-back.py, function walks; fig:mig-walks -->
-<metadata id="m3-figure">{"name": "i3-08-metal-walks", "source": "figs/I3/i3-08-back.py", "function": "walks", "labels": ["fig:mig-walks"], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "mechanism", "alt": "Five frames of a chain of six carbon atoms. The double line stands at the end, then the metal sits on the second atom, then the double line lies between the second and the third, then the metal sits on the third, then the double line lies in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-metal-walks", "source": "figs/I3/i3-08-back.py", "function": "walks", "labels": ["fig:mig-walks"], "sha256": "a42fb7a47ea63552bac3926ed2f6bcaaa4f7a3a7f2036d59a0ba04efca0cf457", "kind": "mechanism", "alt": "Five frames of a chain of six carbon atoms. The double line stands at the end, then the metal sits on the second atom, then the double line lies between the second and the third, then the metal sits on the third, then the double line lies in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

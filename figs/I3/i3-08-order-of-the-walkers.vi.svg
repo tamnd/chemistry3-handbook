@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure i3-08-order-of-the-walkers from figs/I3/i3-08-rate.py, function order; fig:mig-order -->
-<metadata id="m3-figure">{"name": "i3-08-order-of-the-walkers", "source": "figs/I3/i3-08-rate.py", "function": "order", "labels": ["fig:mig-order"], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "sidecar": "9c28add107b9be2e4b02e1d89ca3b5e8442a664126632910a3df983cbedf0e0c", "alt": "Six groups in a row from fast to slow: propyl, ethyl, benzyl, phenyl, methyl, trifluoromethyl. The bars get shorter and have no numbers."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-order-of-the-walkers", "source": "figs/I3/i3-08-rate.py", "function": "order", "labels": ["fig:mig-order"], "sha256": "f61f7c4866db04fda2bd5aee785bab922b5e2868b24b0c9ca7df11e95970780e", "kind": "graph", "sidecar": "9c28add107b9be2e4b02e1d89ca3b5e8442a664126632910a3df983cbedf0e0c", "alt": "Six groups in a row from fast to slow: propyl, ethyl, benzyl, phenyl, methyl, trifluoromethyl. The bars get shorter and have no numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

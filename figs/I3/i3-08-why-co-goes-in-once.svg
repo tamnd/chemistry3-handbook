@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-08-why-co-goes-in-once from figs/I3/i3-08-alkene.py, function once; fig:mig-once -->
-<metadata id="m3-figure">{"name": "i3-08-why-co-goes-in-once", "source": "figs/I3/i3-08-alkene.py", "function": "once", "labels": ["fig:mig-once"], "sha256": "e5ec27fa546b1e4341b60506b4d78b66da93886a192f23f332a22e3eb0a42aa7", "kind": "energy-profile", "alt": "A sketch of energies without a scale. After one carbon monoxide the way to a second one goes uphill, the way to ethene goes downhill."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-why-co-goes-in-once", "source": "figs/I3/i3-08-alkene.py", "function": "once", "labels": ["fig:mig-once"], "sha256": "0630604d71cb3fa34bc62d6bc3fd9dc9df7ac8001ba77865a439a72a30f092f0", "kind": "energy-profile", "alt": "A sketch of energies without a scale. After one carbon monoxide the way to a second one goes uphill, the way to ethene goes downhill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

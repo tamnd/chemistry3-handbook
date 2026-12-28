@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-06-same-staircase-two-reactions from figs/Q2/q2-06-same-staircase-two-reactions.py, function f; fig:ens-same-staircase-two -->
-<metadata id="m3-figure">{"name": "q2-06-same-staircase-two-reactions", "source": "figs/Q2/q2-06-same-staircase-two-reactions.py", "function": "f", "labels": ["fig:ens-same-staircase-two"], "sha256": "ef8ce113f7c7d3b7bc91a36202d678e902b12da4e5004e20665b53b59b927c8f", "kind": "graph", "alt": "Two bar charts in kilojoules per mole. Left the water-gas shift, two molecules on both sides: an empty place for Delta E, Delta H minus 41.2, minus T Delta S plus 12.5, Delta G minus 28.6. Right the making of ammonia, four molecules become two: an empty place for Delta E, Delta H minus 91.9, minus T Delta S plus 59.1, Delta G minus 32.8."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-same-staircase-two-reactions", "source": "figs/Q2/q2-06-same-staircase-two-reactions.py", "function": "f", "labels": ["fig:ens-same-staircase-two"], "sha256": "6eb966206f65920baa6b758bbc4efc79676153e7237e30a1a5aaa4c18a602fe9", "kind": "graph", "alt": "Two bar charts in kilojoules per mole. Left the water-gas shift, two molecules on both sides: an empty place for Delta E, Delta H minus 41.2, minus T Delta S plus 12.5, Delta G minus 28.6. Right the making of ammonia, four molecules become two: an empty place for Delta E, Delta H minus 91.9, minus T Delta S plus 59.1, Delta G minus 32.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

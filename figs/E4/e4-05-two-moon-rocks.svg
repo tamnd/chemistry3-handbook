@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-05-two-moon-rocks from figs/E4/e4-05-europium.py, function moon; fig:ppm-two-moon-rocks -->
-<metadata id="m3-figure">{"name": "e4-05-two-moon-rocks", "source": "figs/E4/e4-05-europium.py", "function": "moon", "labels": ["fig:ppm-two-moon-rocks"], "sha256": "1fe30abb1ea6ba5ea0cfee454d541e60202d2d2c23021a2a37220f53c1335387", "kind": "graph", "alt": "Two patterns on powers of ten. The dark basalt of Apollo 11 lies near 90 and has a notch at europium, 33. The bright anorthosite 15415 lies between 0.1 and 0.6 and has a single high point at europium, 13.5."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-two-moon-rocks", "source": "figs/E4/e4-05-europium.py", "function": "moon", "labels": ["fig:ppm-two-moon-rocks"], "sha256": "107f9df1bda374d831363e64dd9ac059f2ffe150e89ff64eb660c5e54edbad6e", "kind": "graph", "alt": "Two patterns on powers of ten. The dark basalt of Apollo 11 lies near 90 and has a notch at europium, 33. The bright anorthosite 15415 lies between 0.1 and 0.6 and has a single high point at europium, 13.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

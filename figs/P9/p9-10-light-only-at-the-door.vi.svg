@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-10-light-only-at-the-door from figs/P9/p9-10-pictures.py, function door; fig:ktn-door -->
-<metadata id="m3-figure">{"name": "p9-10-light-only-at-the-door", "source": "figs/P9/p9-10-pictures.py", "function": "door", "labels": ["fig:ktn-door"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "mechanism", "sidecar": "8ecb20aded536fccec5e0d571fab43b68a478b251ff64139786df61ca6b010b3", "alt": "Left, a door with a sign light: a photon opens a chlorine molecule into two atoms. Right of the door in the dark a wheel with two halves: a chlorine atom takes a hydrogen atom from RH, and the radical R takes a chlorine atom from the next molecule."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-light-only-at-the-door", "source": "figs/P9/p9-10-pictures.py", "function": "door", "labels": ["fig:ktn-door"], "sha256": "8d381cdcff7d68c51c6e91e84b6d9a1ed67381d2cc2a407cd7a3e67608fee847", "kind": "mechanism", "sidecar": "fa0df44739e13b725d88f9c69c43863a24fae3a38f5a2c84fb4ebf8ec2c4d000", "alt": "Left, a door with a sign light: a photon opens a chlorine molecule into two atoms. Right of the door in the dark a wheel with two halves: a chlorine atom takes a hydrogen atom from RH, and the radical R takes a chlorine atom from the next molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

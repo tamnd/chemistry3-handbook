@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure e4-05-lab-guests-and-seats from figs/E4/e4-05-tasks.py, function seats; fig:ppm-lab-guests -->
-<metadata id="m3-figure">{"name": "e4-05-lab-guests-and-seats", "source": "figs/E4/e4-05-tasks.py", "function": "seats", "labels": ["fig:ppm-lab-guests"], "sha256": "5fd8afc96273bef9981a0d0905735366dbc6ed3e91835971e588e385485d60b4", "kind": "drawing", "alt": "Forty squares in four rows of ten. The first four, in the top row, are melt, each with a place. The other 36 are crystal, and nine of them have a seat, drawn as an open ring."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-lab-guests-and-seats", "source": "figs/E4/e4-05-tasks.py", "function": "seats", "labels": ["fig:ppm-lab-guests"], "sha256": "d6b0d86a43ec3a59784ffadd29f149351fe4a4eaed0b6670ead13db8efeddfda", "kind": "drawing", "alt": "Forty squares in four rows of ten. The first four, in the top row, are melt, each with a place. The other 36 are crystal, and nine of them have a seat, drawn as an open ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

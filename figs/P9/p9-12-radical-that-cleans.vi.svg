@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure p9-12-radical-that-cleans from figs/P9/p9-12-pictures.py, function cleans; fig:chp-cleans -->
-<metadata id="m3-figure">{"name": "p9-12-radical-that-cleans", "source": "figs/P9/p9-12-pictures.py", "function": "cleans", "labels": ["fig:chp-cleans"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "339dddda8e1d416d6405f6494641ed8bf4b9d5c2ba56f3035ddc6e473c63f589", "alt": "Five squares with a hundred places each. 100 photons are taken by ozone, 94 excited atoms come out, 10 of them meet water, 20 radicals OH are made, and of these 13 go to carbon monoxide and 7 to methane."}</metadata>
+<metadata id="m3-figure">{"name": "p9-12-radical-that-cleans", "source": "figs/P9/p9-12-pictures.py", "function": "cleans", "labels": ["fig:chp-cleans"], "sha256": "2df502601158d92980a43b8e24fa7bd05ae1fb556d9183c91da7ea73d778eaa1", "kind": "drawing", "sidecar": "f693c74f74a2f751878c5ea18aa7b6a2948cabe396dc575597f4c6ace78b139c", "alt": "Five squares with a hundred places each. 100 photons are taken by ozone, 94 excited atoms come out, 10 of them meet water, 20 radicals OH are made, and of these 13 go to carbon monoxide and 7 to methane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
