@@ -3089,11 +3089,11 @@
     vi: dược chất phóng xạ
   forms:
     en: [radiopharmaceuticals]
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/01-a-sugar-that-stays
   prerequisites: [radioactive-tracer]
 - id: positron-emission-tomography
   term:
     en: positron emission tomography
     vi: chụp cắt lớp phát xạ positron
-  home: P10/13-seeing-and-healing
+  home: P10/13-seeing-and-healing/02-two-photons-one-line
   prerequisites: [beta-decay, radiopharmaceutical]
