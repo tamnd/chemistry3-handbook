@@ -19,7 +19,7 @@ Try it. One number cannot move one line up and another one down. It cannot chang
 ::: misconception mis:irn-large-sigma (A large shielding is a large shift)
 In the file one carbon atom has 190 ppm and another one has 130. So the first has its line farther to the left, at the larger shift. Has it?
 
-It is the other way round. The shielding is what the electrons *keep away* from the nucleus. The shift tells how much more of the field gets through than in tetramethylsilane. Where $\sigma$ is large, $\delta$ is small (@fig:irn-two-scales). Check it with a carbon atom that you know: C=O has the largest shift of all and the smallest number in the file. We found no study about this one either.
+It is the other way round. The shielding is what the electrons *keep away* from the nucleus. The shift tells how much more of the field gets through than in tetramethylsilane. Where $\sigma$ is large, $\delta$ is small (@sec:irn-reference and @fig:irn-two-scales). Check it with a carbon atom that you know: C=O has the largest shift of all and the smallest number in the file. We found no study about this one either.
 :::
 
 The next idea is about a band that is *not* there. A measured curve has a band, and the computed row has no line at this place. A sample must be dirty then, says a colleague. Look at @fig:irn-missing.
@@ -28,4 +28,4 @@ The next idea is about a band that is *not* there. A measured curve has a band, 
 A part of the measured curve of frozen acetone, 40 times enlarged, and the computed lines of acetone in the same part (B3LYP/6-31G*, factor 0.960).
 :::
 
-The band near 3400 cm⁻¹ stands at about twice 1712. It belongs to acetone itself, and the bowl of the program has no overtones (@rule:irn-no-band). A sample can be dirty, but a missing line does not show it. First go through the list of bands that no such file has.
+The band near 3400 cm⁻¹ stands at about twice 1712. It belongs to acetone itself, and the bowl of the program has no overtones (@law:irn-no-band). A sample can be dirty, but a missing line does not show it. First go through the list of bands that no such file has.

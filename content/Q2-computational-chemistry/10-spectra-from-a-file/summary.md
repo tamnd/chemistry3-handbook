@@ -11,9 +11,9 @@ From a file to a name. On the left infrared light, on the right carbon atoms. Th
 - *A file holds lines.* For each motion there is a wave and a strength. The curve comes from a width that you choose (@eq:irn-curve).
 - *Nearly all waves are too high, and by nearly the same part.* One scale factor brings them down (@def:irn-scale). It repairs two errors at once: the method, and the valley that is no bowl (@sec:irn-two-gaps).
 - *A factor belongs to its method, its set and its molecules.* Take one that was fitted to other molecules (@sec:irn-whose-factor).
-- *Some bands are never in the file:* overtones, sums, Fermi pairs, rotation (@rule:irn-no-band). O-H bands of a crowd stand hundreds of cm⁻¹ lower than those of a lone molecule.
-- *A shift comes from a shielding,* with a reference (@law:irn-reference) or with a line through known molecules (@rule:irn-line).
-- *Nuclei that change places quickly have one line at the mean* (@rule:irn-fast-mean). Take the mean over the turns of CH₃ and over the shapes.
+- *Some bands are never in the file:* overtones, sums, Fermi pairs, rotation (@law:irn-no-band). O-H bands of a crowd stand hundreds of cm⁻¹ lower than those of a lone molecule.
+- *A shift comes from a shielding,* with a reference (@law:irn-reference) or with a line through known molecules (@law:irn-line).
+- *Nuclei that change places quickly have one line at the mean* (@law:irn-fast-mean). Take the mean over the turns of CH₃ and over the shapes.
 - *A decision needs three numbers:* the misfit of each candidate, and the spread of the method on known molecules (@alg:irn-decide). A score picks the best one of a list, and it cannot say that the list is complete.
 
 ## The formulas and their limits

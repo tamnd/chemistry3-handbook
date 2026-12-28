@@ -65,7 +65,7 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 :::
 
 ::: solution exr:irn-which-is-missing
-*(a)* It is the overtone of the C=O band: 3400 is a little less than twice 1712. A valley that is a perfect bowl gives no overtone (@rule:irn-no-band).
+*(a)* It is the overtone of the C=O band: 3400 is a little less than twice 1712. A valley that is a perfect bowl gives no overtone (@law:irn-no-band).
 
 *(b)* This band belongs to another substance. Carbon dioxide has its strong band near 2350 cm⁻¹. Here the missing line tells you of a second substance, but only because you know a gas of the air that fits. The place decides, and not the missing line.
 
@@ -121,7 +121,7 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 ::: solution exr:irn-a-width-that-hides
 *(b)* One bell has the form $1/(1+u^2)$ with $u = x/(w/2)$. Its second derivative has the sign of $3u^2 - 1$. In the middle both bells have the same $u = d/w$, and their slopes cancel. If $3d^2/w^2 > 1$, both bend upward there, so the middle is a dip. This holds as long as $w < \sqrt3\,d$.
 
-*(c)* $\sqrt3\times80 = 139$ cm⁻¹. The strengths are @f1s and @f2s. The foot of the strong bell climbs steeply where the weak one has its top, so the weak top is lost earlier. @hidden
+*(c)* $\sqrt3\times80 = 139$ cm⁻¹. The strengths are 1.4 and 12.8. The foot of the strong bell climbs steeply where the weak one has its top, so the weak top is lost earlier. We tried it with a program: from a width of about 48 cm⁻¹ on, the weak line has no top of its own.
 
 *(d)* In the formula $w$ is a number that somebody puts in. In the computed motion there is no width: one molecule at rest has a sharp line. On the paper of an instrument the width is real, and it comes from neighbours, from collisions and from the turning of the molecules.
 :::
@@ -131,7 +131,13 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 :::
 
 ::: solution exr:irn-read-the-methods
-*(a)* For example: the functional and the set for the infrared spectrum; the same for the shieldings; the shape at which each was computed, and if it was a lowest point; which shapes of the molecule were counted, and with which shares; the solvent; the width of the drawn bands; the molecule behind the 184.1; which nuclei were left out; which other candidates were tried.
+*(a)* For example, any five of these:
+
+- the functional and the set for the infrared spectrum, and the same for the shieldings;
+- the shape at which each was computed, and if it was a lowest point;
+- which shapes of the molecule were counted, and with which shares;
+- the solvent, the width of the drawn bands, and the molecule behind the 184.1;
+- which nuclei were left out, and which other candidates were tried.
 
 *(b)* For B3LYP/6-31G*. With PBE/6-31G* the factor is 0.986. At 1700 cm⁻¹ the difference is 44 cm⁻¹.
 

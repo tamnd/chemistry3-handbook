@@ -14,12 +14,12 @@ The CH₃ group of ethanol (anti) with the computed shifts of its three protons,
 
 The instrument has one line at 1.25 ppm [@fulmer2010]. The group turns about its bond billions of times in a second (@sec:cnm-turning), and the instrument listens much longer than one turn. In this time each proton has been at each place, and all three have felt the same mean.
 
-::: rule rule:irn-fast-mean (Nuclei that change places) {evidence=xp:irn-one-methyl-line lean="none: it says when an instrument sees a mean"}
+::: law law:irn-fast-mean (Nuclei that change places) {evidence=xp:irn-one-methyl-line lean="none: it says when an instrument sees a mean"}
 If nuclei change places much faster than the distance of their lines in hertz, the instrument shows one line, at the mean of the places. So take the mean of the *shieldings*, each with the share of time that a nucleus spends at this place.
 :::
 
-::: experiment xp:irn-one-methyl-line (One line for three protons) {source=fulmer2010}
-In the tables of Fulmer and others the CH₃ group of ethanol has a single shift in each solvent, 1.25 ppm in chloroform with heavy hydrogen. The CH₂ group has one at 3.72. No table has two shifts for the protons of one CH₃ group.
+::: experiment xp:irn-one-methyl-line (One line for three protons)
+In the tables of Fulmer and others [@fulmer2010] the CH₃ group of ethanol has a single shift in each solvent, 1.25 ppm in chloroform with heavy hydrogen. The CH₂ group has one at 3.72. No table has two shifts for the protons of one CH₃ group.
 :::
 
 How fast is "much faster"? The two lines of the group would stand @hgap ppm apart. In an instrument of 400 MHz this is @hgaphz Hz. The group turns billions of times in this second, so there is room enough. A2 has the slow side of this story, with groups that can be stopped by cold (@sec:exh-slow-middle-fast).
@@ -31,12 +31,13 @@ Now the same rule for the molecule as a whole. Ethanol goes back and forth betwe
 ::: example ex:irn-two-shapes (The mean over two shapes)
 Take the shares as in Chapter 7: each shape counts $e^{-\Delta E/RT}$, and gauche counts twice, because there are two of them. In B3LYP/6-31G* gauche lies @gauchekj kJ/mol @gaucheword anti. Where does the line of the CH₃ carbon stand at 298 K?
 
+<!-- chb:allow U003 the text gives the unit of RT, kJ/mol, after the number -->
 *The shares.* $RT = 2.479$ kJ/mol. @shareline
 
 *The mean.* The shifts of the two shapes are @cantich3 and @cgauchech3 ppm. So
 $$ \delta = @shareanti\times@cantich3 + @sharegauche\times@cgauchech3 = @cmeanch3 \text{ ppm}. $$
 
-*Look back.* The mean lies between the two, nearer to the shape with the larger share. An error of 2 kJ/mol in the energy would move the shares a lot, and the line by @cshift ppm.
+*Look back.* The mean lies between the two, nearer to the shape with the larger share. An error of 2 kJ/mol in the energy would move the shares by much, and the line by @cshift ppm.
 :::
 
 @fig:irn-shapes-mean shows the mean for every share, for both carbon atoms.

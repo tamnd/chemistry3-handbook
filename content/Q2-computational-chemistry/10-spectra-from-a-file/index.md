@@ -2,7 +2,7 @@
 title: Spectra From a File
 ---
 
-Two samples have lost their labels. One was ethanol, the other dimethyl ether. Both have the formula $\ce{C2H6O}$, so weighing the molecules does not help. In a room you would know them at once, for ethanol is a liquid and dimethyl ether is a gas. (Both catch fire easily [@pubchem2026]. This volume works on paper and in a computer, and it gives no way to make or use any substance.) But suppose that all you have is a file with the two measured infrared curves of @fig:irn-opening.
+Two samples have lost their labels. One was ethanol, the other dimethyl ether. Both have the formula $\ce{C2H6O}$, so weighing the molecules does not help. In a room you would know them at once, for ethanol is a liquid and dimethyl ether is a gas. (Both catch fire easily [@pubchem2026]. This volume works on paper and in a computer. It gives no way to make or use any substance.) But suppose that all you have is a file with the two measured infrared curves of @fig:irn-opening.
 
 ::: figure fig:irn-opening {fig=q2-10-opening-two-bottles width=1}
 Two measured infrared curves without names. Each comes from a thin film near 10 K, where both substances are solid. Data from the Cosmic Ice Laboratory of NASA [@hudsongerakines2019; @hudson2020ether].

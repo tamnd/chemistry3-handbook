@@ -111,7 +111,7 @@ Two lines of equal strength stand at a distance $d$. Each gets the bell of @eq:i
 
 *(b)* Show that in the middle between the lines the curve has a dip as long as $w < \sqrt3\,d$. (Look at the sign of the second derivative of one bell at the distance $d/2$.)
 
-*(c)* The two lowest lines of formaldehyde stand 80 cm⁻¹ apart. Which width hides them for sure, if they were equally strong? In fact their strengths are @f1s and @f2s km/mol. Is the weak one hidden sooner or later?
+*(c)* The two lowest lines of formaldehyde stand 80 cm⁻¹ apart. Which width hides them for sure, if they were equally strong? In fact their strengths are 1.4 and 12.8 km/mol. Is the weak one hidden sooner or later?
 
 *(d)* *Formula, motion, curve.* Say what the width is in the formula, in the motion of the atoms, and on the paper. In which of the three does it exist at all?
 :::
@@ -119,7 +119,7 @@ Two lines of equal strength stand at a distance $d$. Each gets the bell of @eq:i
 ::: exercise exr:irn-read-the-methods {level=2 kind=context}
 **Read the methods paragraph.** This one is invented, and no group has written it.
 
-> "The infrared spectrum of the product was computed with density functional theory and scaled by 0.96. It agrees very well with the measured spectrum of the solution (Figure 4). A band at 1870 cm⁻¹, which is missing in the computed spectrum, shows an impurity. The carbon shifts were obtained by subtracting the shieldings from 184.1 ppm. The largest error is 9 ppm. This proves the structure."
+> "The infrared spectrum of the product was computed with density functional theory and scaled by 0.96. It agrees well with the measured spectrum of the solution (Figure 4). A band at 1870 cm⁻¹, which is missing in the computed spectrum, shows an impurity. The carbon shifts were obtained by subtracting the shieldings from 184.1 ppm. The largest error is 9 ppm. The structure is therefore certain."
 
 *(a)* Which facts do you need to repeat this work? Find at least five that are missing.
 

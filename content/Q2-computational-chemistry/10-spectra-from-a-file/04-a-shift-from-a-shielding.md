@@ -6,7 +6,7 @@ Infrared light has put the labels back. A second instrument would be a better ju
 
 ## What the program computes {#sec:irn-sigma}
 
-Put a molecule into a strong magnet. Its electrons begin to go round, and each round is a small current. A current makes a field of its own, and at the nucleus this field points mostly against that of the magnet (@fig:irn-cloud-turns). So the nucleus feels a little less.
+A molecule stands in a strong magnet. Its electrons begin to go round, and each round is a small current. A current makes a field of its own, and at the nucleus this field points mostly against that of the magnet (@fig:irn-cloud-turns). So the nucleus feels a little less.
 
 ::: figure fig:irn-cloud-turns {fig=q2-10-cloud-turns-in-a-field width=1}
 A closed cloud in a strong magnet, drawn. The electrons go round (blue), and their own field (red) points against the field of the magnet at the nucleus.
@@ -53,8 +53,12 @@ The rule behind it is an old friend from Chapter 2: an error that sits in both n
 
 ## Seven molecules, thirteen lines {#sec:irn-thirteen}
 
-::: experiment xp:irn-thirteen-carbons (Thirteen measured lines) {source=fulmer2010}
-Fulmer and others measured the lines of many small molecules in the same solvent, chloroform with heavy hydrogen. Seven of them have thirteen kinds of carbon atom: ethane 6.89; propane 16.37 and 16.63; ethanol 18.41 and 58.28; propene 19.50, 115.74 and 133.91; acetic acid 20.81 and 175.99; acetone 30.92 and 207.07; methanol 50.41 ppm.
+::: experiment xp:irn-thirteen-carbons (Thirteen measured lines)
+Fulmer and others measured the lines of many small molecules in the same solvent, chloroform with heavy hydrogen [@fulmer2010]. Seven of them have thirteen kinds of carbon atom. The lines stand at these shifts in ppm:
+
+- ethane 6.89; propane 16.37 and 16.63; ethanol 18.41 and 58.28; methanol 50.41;
+- propene 19.50, 115.74 and 133.91;
+- acetic acid 20.81 and 175.99; acetone 30.92 and 207.07.
 :::
 
 (Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].) @fig:irn-carbon-shifts compares these thirteen lines with the computed shifts.
@@ -69,8 +73,9 @@ From the far side of the room, this is a success: the thirteen dots lie along th
 
 You know this kind of misfit from Section 2. The larger the number, the larger the error, and nearly in proportion. There one factor did the work. Here two numbers do it, a slope and a start.
 
-::: rule rule:irn-line (Shift from a line through known molecules) {evidence=xp:irn-thirteen-carbons lean="none: a fit to measured shifts"}
+::: law law:irn-line (Shift from a line through known molecules) {evidence=xp:irn-thirteen-carbons lean="none: a fit to measured shifts"}
 Take molecules with measured shifts, compute their shieldings, and draw the best straight line
+<!-- chb:allow U003 shifts and shieldings are in ppm here, so a is in ppm and b is a plain number -->
 $$ \delta = a - b\,\sigma . $$ {#eq:irn-line}
 Then read the shift of the unknown atom from the line. The line holds for one method, one set and one solvent.
 :::

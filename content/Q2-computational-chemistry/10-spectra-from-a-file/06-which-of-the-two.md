@@ -31,7 +31,7 @@ The thirteen misfits of the line of Section 4, measured minus line, B3LYP/6-31G*
 
 @heaptext
 
-There is a trap in step 2. The line was fitted to these same thirteen atoms, so of course it fits them well. The honest spread comes from atoms that the line has not seen. So take one molecule out, fit the line to the others, and forecast the one that is out. Do this for each molecule in turn. @leaveouttext
+There is a trap in step 2. The line was fitted to these same thirteen atoms, so it has to fit them well. The honest spread comes from atoms that the line has not seen. So take one molecule out, fit the line to the others, and forecast the one that is out. Do this for each molecule in turn. @leaveouttext
 
 ## Two candidates over the heap {#sec:irn-two-misfits}
 

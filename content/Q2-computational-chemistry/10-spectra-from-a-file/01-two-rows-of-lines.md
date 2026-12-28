@@ -2,7 +2,7 @@
 title: Two rows of lines
 ---
 
-The program has finished with formaldehyde. (The gas is poisonous and can cause cancer [@nciformaldehyde2024]. We need it only as six numbers, because it is small and well measured.) At the end of the file there is a short table, and it looks like nothing you know from an infrared instrument. Where is the curve?
+The program has finished with formaldehyde. (The gas is poisonous and can cause cancer [@nciformaldehyde2024].) We need it only as six numbers, because it is small and well measured. At the end of the file there is a short table, and it looks like nothing you know from an infrared instrument. Where is the curve?
 
 ## What the file holds {#sec:irn-file}
 
@@ -35,6 +35,7 @@ A real band has a width. Molecules turn, meet each other and sit in different su
 
 The usual way is a bell with long feet around each line, all with the same width:
 
+<!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 $$ \varepsilon(\tilde\nu) = \sum_k \frac{100}{\ln 10}\,\frac{2S_k}{\pi w}\,\frac{1}{1+\left(\dfrac{\tilde\nu-\omega_k}{w/2}\right)^2}. $$ {#eq:irn-curve}
 
 Here $\omega_k$ is the computed wave of the motion $k$ and $S_k$ its strength in km/mol. The width $w$ is that of a band at half its height, in cm⁻¹. The result $\varepsilon$ is the molar absorption in L/(mol cm), the number that you know from the law of Lambert and Beer. The factor $100/\ln10 = 43.43$ turns the units of the strength into those of $\varepsilon$.
@@ -42,7 +43,9 @@ Here $\omega_k$ is the computed wave of the motion $k$ and $S_k$ its strength in
 ::: example ex:irn-height (How high is a band?)
 The measured strength of the C=O band of formaldehyde is 74.0 km/mol. How high is the band for a width of 20 cm⁻¹, and how high for 40?
 
+<!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 *Put it in.* At the top $\tilde\nu = \omega_k$, and the last fraction of @eq:irn-curve is 1. So
+<!-- chb:allow U003 43.43 carries the units, as the text says -->
 $$ \varepsilon_\mathrm{top} = 43.43\times\frac{2\times74.0}{\pi\times20} = 102 \text{ L/(mol cm)}. $$
 
 *With twice the width* the height is half as large, 51 L/(mol cm).
@@ -87,14 +90,14 @@ What is computed in a computed curve, what somebody has chosen, and what is miss
 
 The third column is the longest one in practice. One entry deserves a name.
 
-::: rule rule:irn-no-band (Bands that no file of this kind has) {evidence=xp:irn-bands-without-a-line lean="none: it says what the model leaves out"}
+::: law law:irn-no-band (Bands that no file of this kind has) {evidence=xp:irn-bands-without-a-line lean="none: it says what the model leaves out"}
 The program takes the valley of the energy as a perfect bowl. In such a bowl each motion swings on its own, and light can only take it one step up. So the file never has an overtone, a sum of two motions, or a pair of bands that have shared their strength.
 :::
 
 You know these three from P5: the overtone (@def:shk-overtone), the sum, and the Fermi pair (@def:nmd-fermi-pair). *A measured band without a computed partner is therefore no proof of an impurity.* The weak band of acetone near 3400 cm⁻¹ is one of them: it stands at about twice the C=O band.
 
-::: experiment xp:irn-bands-without-a-line (A band at twice the wave) {source=hudson2018acetone}
-@xp
+::: experiment xp:irn-bands-without-a-line (A band at twice the wave)
+Hudson and others measured a film of solid acetone near 10 K [@hudson2018acetone]. Its C=O band stands at 1712 cm⁻¹, with a height of 0.548. A clean, weak band stands at 3400 cm⁻¹, with a height of 0.0071, which is 1/77 of the first. Twice 1712 is 3424, so the weak band lies 24 cm⁻¹ under the double. (We read the numbers from the authors' data file, Q2/frozen-films.)
 :::
 
 ## A molecule on its own {#sec:irn-alone}
@@ -105,7 +108,7 @@ The sample is the other half of the comparison. The computed molecule has no nei
 Four measured bands in the gas and in the liquid [@shimanouchi1972]. The three upper ones move by a few cm⁻¹ or by some tens. The band of the O-H bond moves by 353.
 :::
 
-The C=O band of acetone stands at 1731 cm⁻¹ in the gas and at 1710.5 in the liquid. This is one part in a hundred. The O-H band of methanol falls from 3681 to 3328 cm⁻¹, and it gets very broad. The reason is the hydrogen bond, which pulls at the proton and makes its own bond softer (@sec:ifr-crowd). (Methanol is a poison that can blind and kill [@njmethanol2016].)
+The C=O band of acetone stands at 1731 cm⁻¹ in the gas and at 1710.5 in the liquid. This is one part in a hundred. The O-H band of methanol falls from 3681 to 3328 cm⁻¹, and it gets several times broader. The reason is the hydrogen bond, which pulls at the proton and makes its own bond softer (@sec:ifr-crowd). (Methanol is a poison that can blind and kill [@njmethanol2016].)
 
 So a computed O-H band of a single molecule must miss the band of a liquid by some hundreds of cm⁻¹. No better method repairs this. The error is not in the method but in the question: you asked about one molecule, and the sample is a crowd.
 

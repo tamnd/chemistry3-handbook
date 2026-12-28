@@ -40,7 +40,7 @@ Near 1450 both candidates have bands, because both have CH₃ groups. A band the
 
 ## One number for the likeness {#sec:irn-score}
 
-An eye sees what it wants to see. (You wanted bottle A to be the ether, did you not?) A number does not know the wish. So we need a rule that turns two curves into one number, and we fix the rule before we look at the result.
+We see what we hope to see. (You hoped that bottle A was the ether, did you not?) A number does not know the hope. So we need a rule that turns two curves into one number, and we fix the rule before we look at the result.
 
 ::: definition def:irn-likeness (Likeness of two curves) {lean="none: a definition"}
 Read both curves at the same places. Call the heights $a_i$ and $b_i$. Their *likeness* is
@@ -84,7 +84,7 @@ Three more limits, and you should write them beside each score:
 
 - *The range.* We left out everything above 1600. With the hump of the O-H band in the range, the right pair would lose.
 - *The candidates.* The number compares two candidates that we named. If the bottle held a third substance, the program would still print a largest number. *A score picks the best one of a list. It cannot say that the list is complete.*
-- *The sample.* The films are cold and solid, and our molecules are alone.
+- *The sample.* The films are cold and solid, and our molecules have no neighbours.
 
 What would change your mind? Ask this before you sign the label. For us it would be a tall band of bottle A at a place where neither the ether nor an overtone has anything. Or a second method that turns the order round.
 

@@ -31,6 +31,7 @@ If all lines are too high by the same part, one number can bring all of them dow
 
 ::: definition def:irn-scale (Scale factor) {concept=scale-factor lean="none: a rule of thumb that is fitted to measured bands"}
 A **scale factor** $f$ belongs to a method and a set of functions. It turns a computed wave $\omega$ into a forecast for the band:
+<!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 $$ \tilde\nu_\mathrm{band} \approx f\,\omega . $$ {#eq:irn-scale}
 :::
 
@@ -38,8 +39,10 @@ Which $f$ is the best one? For each band $i$ there is a misfit $\tilde\nu_i - f\
 
 ::: derivation der:irn-best-factor (The best factor) {lean="none: the lowest point of a parabola, two lines of algebra"}
 Call the sum of the squares $S$. Multiply it out:
+<!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 $$ S(f) = \sum_i(\tilde\nu_i - f\omega_i)^2 = \sum_i\tilde\nu_i^2 - 2f\sum_i\tilde\nu_i\omega_i + f^2\sum_i\omega_i^2 . $$
 This is a parabola in $f$ that opens upward. Its slope is $-2\sum\tilde\nu_i\omega_i + 2f\sum\omega_i^2$. At the lowest point the slope is zero, so
+<!-- chb:allow U003 the omega here is a computed wavenumber in 1/cm, the units are those of the text -->
 $$ f = \frac{\sum_i\tilde\nu_i\,\omega_i}{\sum_i\omega_i^2} . $$ {#eq:irn-best-factor}
 :::
 

@@ -63,4 +63,4 @@ Finish your own marks before you read on.
 
 **What the result rules out.** "Computed lines are useless, because they never lie on the bands." Three films got their names, with no reference curve.
 
-**What it does not say.** It does not say that the three names are certain. Another molecule, which is not among the eight, could have the same tall bands. And the calculation alone did not find film S. It was found because a band was *left over*.
+**What it does not say.** It does not say that the three names are certain. Another molecule, which is not among the eight, could have the same tall bands. And the calculation did not find film S by itself. It was found because a band was *left over*.
