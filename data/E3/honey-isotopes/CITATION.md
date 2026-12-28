@@ -14,5 +14,6 @@ For 33 jars of honey the carbon isotope value of the honey and of its protein in
 - The jars were not drawn by chance. The counts tell nothing about the honey of a country.
 - Jars 4 and 31 have no value for the protein, so no share can be computed.
 - In jar 27 the printed difference has another sign than the two values. We keep it as it is printed, and the program reports it.
+- In jar 13 the two values give 6.1 percent and the paper prints 7.0. We do not know which of its numbers is wrong. It changes no count.
 - Jar 15 has a share of 8.6 percent and passed because of the uncertainty. A second test of the paper, which is not in this table, called it false.
 - The test sees only a second sugar with another isotope value than the honey. A jar that passes is not proved to be honest.
