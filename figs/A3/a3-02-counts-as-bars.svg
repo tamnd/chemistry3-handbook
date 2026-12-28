@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-02-counts-as-bars from figs/A3/a3-02-rain.py, function bars; fig:noi-bars -->
-<metadata id="m3-figure">{"name": "a3-02-counts-as-bars", "source": "figs/A3/a3-02-rain.py", "function": "bars", "labels": ["fig:noi-bars"], "sha256": "8ea31e633951bf696bf4fbc2c7ce5ce7784b6c685b29698ef2e83aa5bed62c73", "kind": "graph", "alt": "Bars for a thousand minutes with a mean of 100 drops. The bars reach from about 70 to 135. The highest ones, about 40 minutes, stand near 100. The bars from 90 to 110 are dark, and they hold about two of three minutes."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-counts-as-bars", "source": "figs/A3/a3-02-rain.py", "function": "bars", "labels": ["fig:noi-bars"], "sha256": "2829f68b8dccc999e0e70c3c4518f02e8c9fcaf230dd1b3e884f14ec17c9b5a8", "kind": "graph", "alt": "Bars for a thousand minutes with a mean of 100 drops. The bars reach from about 70 to 135. The highest ones, about 40 minutes, stand near 100. The bars from 90 to 110 are dark, and they hold about two of three minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

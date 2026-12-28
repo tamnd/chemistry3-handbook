@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure a3-01-steps-by-bits from figs/A3/a3-01-steps-by-bits.py, function bits; fig:ins-steps-by-bits -->
-<metadata id="m3-figure">{"name": "a3-01-steps-by-bits", "source": "figs/A3/a3-01-steps-by-bits.py", "function": "bits", "labels": ["fig:ins-steps-by-bits"], "sha256": "e12b9a7a9f04a023aea8f4a69b848e3aa5c5d799c16bf554293953ccc4f402b6", "kind": "graph", "alt": "Three graphs of the same wave between 0 and 2 volts. With 3 bits the converter gives a rough staircase with steps of 0.25 volts. With 6 bits the steps of 0.031 volts are small teeth. With 10 bits the staircase cannot be told from the wave."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-steps-by-bits", "source": "figs/A3/a3-01-steps-by-bits.py", "function": "bits", "labels": ["fig:ins-steps-by-bits"], "sha256": "bfc3156befb5083a540d2c07ab3cec0d6c571046fad9d3a1fc035d648ad70c63", "kind": "graph", "alt": "Three graphs of the same wave between 0 and 2 volts. With 3 bits the converter gives a rough staircase with steps of 0.25 volts. With 6 bits the steps of 0.031 volts are small teeth. With 10 bits the staircase cannot be told from the wave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

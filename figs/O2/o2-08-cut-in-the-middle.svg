@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-08-cut-in-the-middle from figs/O2/o2-08-cut-in-the-middle.py, function cut; fig:mic-cut -->
-<metadata id="m3-figure">{"name": "o2-08-cut-in-the-middle", "source": "figs/O2/o2-08-cut-in-the-middle.py", "function": "cut", "labels": ["fig:mic-cut"], "sha256": "8cbbfbd53bc3056b473c6bbbae205ff81f228df7fe9702d2a388b8b35235e263", "kind": "structure", "alt": "Left a molecule with the numbers 1 to 5 from one C=O to another, and two dashed lines: cut a through the bond between 3 and 4, cut b through the bond between 2 and 3. Right of an open double arrow, two rows. Row a: pentane-2,4-dione in orange, giver with the acid number 9, and but-3-en-2-one in blue; a green hook. Row b: acetone in orange, giver with the acid number 19.3, and an enone in blue with the letter R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-cut-in-the-middle", "source": "figs/O2/o2-08-cut-in-the-middle.py", "function": "cut", "labels": ["fig:mic-cut"], "sha256": "20e9d9e528321675dfdd2e29171cb51a241139c08e5a0de3e44022755325a682", "kind": "structure", "alt": "Left a molecule with the numbers 1 to 5 from one C=O to another, and two dashed lines: cut a through the bond between 3 and 4, cut b through the bond between 2 and 3. Right of an open double arrow, two rows. Row a: pentane-2,4-dione in orange, giver with the acid number 9, and but-3-en-2-one in blue; a green hook. Row b: acetone in orange, giver with the acid number 19.3, and an enone in blue with the letter R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

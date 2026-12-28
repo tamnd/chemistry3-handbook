@@ -35,7 +35,7 @@ The twelve chapters and three ways through them. A grey line on the left goes fr
 2. **The sections.** Each one has one new idea. First comes a case with numbers that you work out by hand, and the rule comes after it. The questions at the end let you check yourself, and their answers are at the end of the chapter.
 3. **The labs.** Some are for the kitchen table. The others work with paper, or with numbers that somebody measured.
 4. **The wrong ideas.** Each of them feels right. The page says what speaks against it.
-5. **The summary,** the **problems** and the **notes:** who found it, what we read, and what comes next. In the summary each formula has a column "It holds when". Read that column first.
+5. **The summary,** the **problems** and the **notes:** who found it, what we read, and what comes next. In the summary a table has each formula, its meaning and the place that explains it. Go back to that place when a letter tells you nothing.
 
 ## The boxes
 

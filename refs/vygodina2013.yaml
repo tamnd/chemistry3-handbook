@@ -1,0 +1,15 @@
+key: vygodina2013
+type: article
+authors: [Tatiana Vygodina, Anna Kirichenko, Alexander A. Konstantinov]
+title: "Direct Regulation of Cytochrome c Oxidase by Calcium Ions"
+journal: PLoS ONE
+volume: 8
+issue: 9
+pages: "e74436"
+year: 2013
+doi: "10.1371/journal.pone.0074436"
+accessed: 2026-12-26
+open: true
+note: "Only the numbers for the speed of the enzyme were used. CC BY."
+uses:
+  B2/10: "How many electrons pass one Complex IV in a second."

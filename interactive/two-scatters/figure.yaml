@@ -1,0 +1,38 @@
+# B3, chapter 5. Cultures that grow from one cell to 64 by six doublings. Cells may change from a chosen round on, each new cell with the same small chance, and
+# all daughters keep a change. The chance is set so that the mean is always 4 changed cells: 1 - p = (15/16)^(1/(7 - first)). The figure computes the exact
+# shares, no throws. The still picture is figs/B3/b3-05-two-scatters.py.
+inputs:
+  - key: first
+    label: {en: "First round of doubling in which cells may change", vi: "Lượt nhân đôi đầu tiên mà tế bào có thể thay đổi"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: mean
+    label: {en: "Mean number of changed cells", vi: "Số tế bào thay đổi trung bình"}
+    digits: 1
+  - key: variance
+    label: {en: "Variance", vi: "Phương sai"}
+    digits: 1
+  - key: empty
+    label: {en: "Cultures without a changed cell, of 100", vi: "Số mẻ không có tế bào thay đổi, trong 100"}
+    digits: 0
+say:
+  all:
+    en: "Cells may change in all six rounds. Many cultures are empty, and a few are full. The mean is 4, but the variance is ten times as large."
+    vi: "Tế bào có thể thay đổi trong cả sáu lượt. Nhiều mẻ trống, vài mẻ đầy. Trung bình là 4 nhưng phương sai lớn gấp mười."
+  some:
+    en: "The early rounds are closed now. The far right side of the picture empties, and the variance falls."
+    vi: "Các lượt sớm giờ bị khoá. Phần xa bên phải của hình vơi đi và phương sai giảm."
+  last:
+    en: "Only the last row may change, each cell for itself, as if the test did it. The variance is about as large as the mean."
+    vi: "Chỉ hàng cuối được thay đổi, mỗi tế bào riêng lẻ, như thể phép thử gây ra. Phương sai xấp xỉ trung bình."
+# By /usr/bin/python3 with a sum over all cases: variance 38.7, 13.9 and 3.75; empty 25.8, 14.4 and 1.6 of 100.
+checks:
+  - in: {first: 1}
+    out: {mean: 4, variance: 38.70179344887995, empty: 25.78676155203144, say: all}
+  - in: {first: 3}
+    out: {mean: 4, variance: 13.888927193762065, empty: 14.425746361116456, say: some}
+  - in: {first: 6}
+    out: {mean: 4, variance: 3.75, empty: 1.6075396350952633, say: last}

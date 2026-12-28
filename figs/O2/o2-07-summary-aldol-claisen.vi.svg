@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o2-07-summary-aldol-claisen from figs/O2/o2-07-summary-aldol-claisen.py, function summary; fig:ald-summary -->
-<metadata id="m3-figure">{"name": "o2-07-summary-aldol-claisen", "source": "figs/O2/o2-07-summary-aldol-claisen.py", "function": "summary", "labels": ["fig:ald-summary"], "sha256": "c55a692f7b5dc80c400d35ac0ab903fc415ac1afe45eef4e382fa462ebe4fdf4", "kind": "structure", "sidecar": "7cf1915538a743de578bd7a3c337849dd20d4a8178c0ec1e537b6dc8c4b03f5b", "alt": "Above, an enolate in orange and a C=O with a group X in blue: a curved arrow goes from the C=C of the enolate to the carbon atom of the C=O, the move E. Below left, X is H or a carbon group and nothing can leave: the aldol with an OH group at beta. Below right, X is OR and leaves, the move L: the Claisen with a second C=O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-summary-aldol-claisen", "source": "figs/O2/o2-07-summary-aldol-claisen.py", "function": "summary", "labels": ["fig:ald-summary"], "sha256": "5b87d338f6bdfcf69022702ca73fc16194c4597257e7813cf76ce698fd3ef6bf", "kind": "structure", "sidecar": "7cf1915538a743de578bd7a3c337849dd20d4a8178c0ec1e537b6dc8c4b03f5b", "alt": "Above, an enolate in orange and a C=O with a group X in blue: a curved arrow goes from the C=C of the enolate to the carbon atom of the C=O, the move E. Below left, X is H or a carbon group and nothing can leave: the aldol with an OH group at beta. Below right, X is OR and leaves, the move L: the Claisen with a second C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

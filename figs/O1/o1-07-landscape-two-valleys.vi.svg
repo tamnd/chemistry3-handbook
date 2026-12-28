@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-07-landscape-two-valleys from figs/O1/o1-07-landscape-two-valleys.py, function map_; fig:hil-landscape-two-valleys -->
-<metadata id="m3-figure">{"name": "o1-07-landscape-two-valleys", "source": "figs/O1/o1-07-landscape-two-valleys.py", "function": "map_", "labels": ["fig:hil-landscape-two-valleys"], "sha256": "dce0770e59d9af3b00ccb4fbabe74bc53a06614abf4213505bc8bc822c93b1b3", "kind": "graph", "sidecar": "5ab6a7f366c39f7d500617660a275929c5f78b41813e87c55c147642a8f86e66", "alt": "Left: a map with lines of equal height. Two valleys lie at the left and the right, with a pass between them, and a red line goes bent from one to the other over the pass. Right: the height along this line, a profile with a hill of 50 and an end 20 kilojoule per mole below the start."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-landscape-two-valleys", "source": "figs/O1/o1-07-landscape-two-valleys.py", "function": "map_", "labels": ["fig:hil-landscape-two-valleys"], "sha256": "4c83755983140ce59b260850e419dba1ea43738b2ba1681e936c9aa83f80d0bb", "kind": "graph", "sidecar": "5ab6a7f366c39f7d500617660a275929c5f78b41813e87c55c147642a8f86e66", "alt": "Left: a map with lines of equal height. Two valleys lie at the left and the right, with a pass between them, and a red line goes bent from one to the other over the pass. Right: the height along this line, a profile with a hill of 50 and an end 20 kilojoule per mole below the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

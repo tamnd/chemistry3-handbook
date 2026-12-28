@@ -1,0 +1,57 @@
+# T2, chapter 10. The two shares along a packed tower, by the count of transfer units (figs/T2/_t2_10.py: fall and profile).
+# The gas comes in with 2 percent, the grip of the wash is K = 1.2, and the least water for 0.1 percent at the top is 1.14 mol for each mole of gas.
+# The slider `water` is in units of this least amount. The still picture is figs/T2/t2-10-grow-the-tower.py.
+inputs:
+  - key: high
+    label: {en: "Height of the tower in metres", vi: "Chiều cao của tháp, tính bằng mét"}
+    min: 0.4
+    max: 8
+    step: 0.1
+    start: 3.8
+  - key: water
+    label: {en: "Water, in units of the least amount", vi: "Lượng nước, so với lượng ít nhất"}
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: unit
+    label: {en: "Height of one transfer unit in metres", vi: "Chiều cao của một đơn vị chuyển, tính bằng mét"}
+    min: 0.3
+    max: 1.2
+    step: 0.1
+    start: 0.6
+readout:
+  - key: top
+    label: {en: "Share in the gas at the top, in percent", vi: "Phần của khí tan ở đỉnh, phần trăm"}
+    digits: 2
+  - key: rest
+    label: {en: "Share at rest with the water at the bottom, in percent", vi: "Phần cân bằng với nước ở đáy, phần trăm"}
+    digits: 2
+  - key: chances
+    label: {en: "Number of transfer units", vi: "Số đơn vị chuyển"}
+    digits: 1
+say:
+  clean:
+    en: "The gas leaves with 0.1 percent or less. The tower does its work."
+    vi: "Khí ra còn 0,1 phần trăm hoặc ít hơn. Tháp làm xong việc."
+  short:
+    en: "Not clean enough. A higher tower, more water or a better packing can help."
+    vi: "Chưa đủ sạch. Tháp cao hơn, nhiều nước hơn hoặc vật chèn tốt hơn đều có ích."
+  starved:
+    en: "Not clean enough, and no height helps. The water is no more than the least amount."
+    vi: "Chưa đủ sạch, và tháp cao mấy cũng không đủ. Nước không nhiều hơn lượng ít nhất."
+checks:
+  - in: {high: 3.8, water: 1.5, unit: 0.6}
+    out: {top: 0.100924641599, rest: 1.33268446204, chances: 6.33333333333, say: clean}
+  - in: {high: 8, water: 0.7, unit: 0.3}
+    out: {top: 0.670000652778, rest: 1.99999901838, chances: 26.6666666667, say: starved}
+  - in: {high: 2, water: 1.5, unit: 0.6}
+    out: {top: 0.298144625337, rest: 1.19428447345, chances: 3.33333333333, say: short}
+  - in: {high: 8, water: 1, unit: 0.6}
+    out: {top: 0.189010592265, rest: 1.90630463972, chances: 13.3333333333, say: starved}
+  - in: {high: 0.4, water: 3, unit: 1.2}
+    out: {top: 1.45757327016, rest: 0.190325168364, chances: 0.333333333333, say: short}
+  - in: {high: 8, water: 3, unit: 0.3}
+    out: {top: 3.94225565006e-08, rest: 0.701754372132, chances: 26.6666666667, say: clean}
+  - in: {high: 6.4, water: 1.1, unit: 0.6}
+    out: {top: 0.137562339199, rest: 1.78223699598, chances: 10.6666666667, say: short}

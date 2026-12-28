@@ -5,7 +5,7 @@ description: >-
 slug: electrochemistry
 level: undergraduate
 year: 3
-budget: 420                      # con số trong danh mục; bản kế hoạch đếm được 678 và sẽ nhận số mới từ Chương 3 và Chương 7 đã dựng xong (bản kế hoạch, Section 2.3)
+budget: 653                      # đếm trong bản nháp của cả tập (bản kế hoạch, Section 2.3): các chương 568, phần đầu và phần cuối sách 42, bảng tra 1, lời giải 42
 prerequisites: [P3, P4]
 math3: []
 phys3: [E1]
@@ -30,6 +30,6 @@ chapters:
   - 13-boxes-of-charge
   - 14-the-absolute-question
 source: content/P7-electrochemistry/volume.yaml
-source_hash: 5a1acbcd
+source_hash: 9c36a5d0
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -1,0 +1,11 @@
+key: wikipediaclark2026
+type: web
+title: "Clark electrode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Clark_electrode
+accessed: 2026-12-27
+open: true
+note: "What the electrode does with an oxygen molecule, and why the current follows the amount of oxygen. The papers that the page cites were not opened."
+uses:
+  B2/10: "The sensor of the page to read, and its story."

@@ -40,13 +40,13 @@ readout:
 say:
   clash:
     en: "Two atoms run into each other. The dashed red line joins them. A chain does not stay in this setting."
-    vi: "Hai nguyên tử chạm vào nhau. Đường đứt nét màu đỏ nối chúng. Chuỗi không ở lại trong tư thế này."
+    vi: "Hai nguyên tử đâm vào nhau. Nét đứt màu đỏ nối chúng lại. Một mạch không ở yên trong tư thế này."
   same:
     en: "Both C=O groups point nearly the same way, and no atoms are too close. A chain that repeats this setting winds up like a spiral stair."
-    vi: "Hai nhóm C=O hướng gần như cùng một phía, và không nguyên tử nào quá gần nhau. Một chuỗi lặp lại tư thế này sẽ cuộn như cầu thang xoắn."
+    vi: "Hai nhóm C=O chỉ gần như cùng một hướng, và không nguyên tử nào quá gần nhau. Một mạch lặp lại tư thế này thì cuộn lên như một cầu thang xoắn."
   far:
     en: "The C=O groups point to opposite sides, and the chain is stretched. No atoms are too close."
-    vi: "Hai nhóm C=O hướng về hai phía ngược nhau, và chuỗi duỗi dài. Không nguyên tử nào quá gần nhau."
+    vi: "Hai nhóm C=O chỉ về hai phía ngược nhau, và mạch duỗi dài. Không nguyên tử nào quá gần nhau."
   free:
     en: "Nothing is too close here. Both plates are as flat as before: only the two bonds at the brown atom have turned."
     vi: "Ở đây không có gì quá gần nhau. Cả hai tấm vẫn phẳng như trước: chỉ hai liên kết ở nguyên tử màu nâu đã xoay."

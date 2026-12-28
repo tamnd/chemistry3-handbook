@@ -28,7 +28,7 @@ Những gì có trong phòng: 1 tấm gel, 2 dòng điện, 3 bể nhuộm, 4 b�
 - **Chất lỏng pha mẫu** chứa chất tẩy rửa SDS, dạng bột hoặc đã tan trong nước. Bụi của nó kích ứng mũi và phổi, nên một người đã được huấn luyện cân nó trong tủ hút, còn khách thì không cân.
 - **Chất thải.** Gel và chất màu đi vào các bình có ghi nhãn, không đi vào bồn rửa.
 - **Khi rời phòng:** tháo găng trước, rồi ai cũng rửa tay. Không ai ăn uống ở đó.
-- **Khi có chuyện không ổn:** người phụ trách ngắt dòng điện ở công tắc trên tường. Sau một cú điện giật, có người gọi số cấp cứu, khi dòng điện đã ngắt. Ở Việt Nam, đó là số 115. Sau khi bị bắn vào người, da hoặc mắt được giữ ngay dưới vòi nước chảy, và người ta gọi bác sĩ.
+- **Khi có chuyện không ổn:** người phụ trách ngắt dòng điện ở công tắc trên tường. Sau một cú điện giật, có người gọi số cấp cứu, khi dòng điện đã ngắt. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Sau khi bị bắn vào người, da hoặc mắt được giữ ngay dưới vòi nước chảy, và người ta gọi bác sĩ.
 
 :::
 

@@ -11,3 +11,4 @@ open: true
 note: "Read in part: Tables 1 and 2 and the text about them. CC BY 4.0."
 uses:
   M1/11: "Three samples with few errors, and the one with the fewest melts first."
+  M1/99: "The list of the data at the end of the volume."

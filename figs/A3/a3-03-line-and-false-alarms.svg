@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure a3-03-line-and-false-alarms from figs/A3/a3-03-blanks.py, function alarms; fig:det-false-alarms -->
-<metadata id="m3-figure">{"name": "a3-03-line-and-false-alarms", "source": "figs/A3/a3-03-blanks.py", "function": "alarms", "labels": ["fig:det-false-alarms"], "sha256": "2344ebe2e4ff71b71da9a5af010f792f30d6e03d10e360063cdd363cc1e5cc83", "kind": "graph", "alt": "Two panels with the same bell curve about 40 counts. Left a line stands at 43.3 counts, and the tail above it is hatched: 5 percent of the blanks are false alarms. Right the line stands at 46 counts, and no tail can be seen above it: 0.135 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-line-and-false-alarms", "source": "figs/A3/a3-03-blanks.py", "function": "alarms", "labels": ["fig:det-false-alarms"], "sha256": "ebd699a3242a5c9fc1d0bc27061acc9b3d6e0581fd40b8cbb1410d2a27392e08", "kind": "graph", "alt": "Two panels with the same bell curve about 40 counts. Left a line stands at 43.3 counts, and the tail above it is hatched: 5 percent of the blanks are false alarms. Right the line stands at 46 counts, and no tail can be seen above it: 0.135 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediagreenchemistry2026
+type: web
+title: "Green chemistry"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Green_chemistry
+accessed: 2026-12-27
+open: true
+note: "Read: the two authors of 1998 and where they worked. The book of 1998 itself was not opened. The year is the year of reading."
+uses:
+  T3/01: "The two authors of the twelve principles in the year 1998."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-02-noise-by-frequency from figs/A3/a3-02-things.py, function frequency; fig:noi-by-frequency -->
-<metadata id="m3-figure">{"name": "a3-02-noise-by-frequency", "source": "figs/A3/a3-02-things.py", "function": "frequency", "labels": ["fig:noi-by-frequency"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "spectrum", "alt": "The noise against the frequency from 0.01 to 10,000 hertz, both axes in powers of ten. At the left a slope falls from high to low until about 10 hertz. From there on lies a level floor. A thin needle stands on it at 50 hertz. The slope is called slow noise, the floor white noise, the needle the mains, and a bracket at the right says: a quiet place to measure."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-noise-by-frequency", "source": "figs/A3/a3-02-things.py", "function": "frequency", "labels": ["fig:noi-by-frequency"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "spectrum", "alt": "The noise against the frequency from 0.01 to 10,000 hertz, both axes in powers of ten. At the left a slope falls from high to low until about 10 hertz. From there on lies a level floor. A thin needle stands on it at 50 hertz. The slope is called slow noise, the floor white noise, the needle the mains, and a bracket at the right says: a quiet place to measure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
