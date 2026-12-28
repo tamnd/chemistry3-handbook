@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure i3-00-one-page-of-counting from figs/I3/i3-00-one-page.py, function one_page; no label -->
-<metadata id="m3-figure">{"name": "i3-00-one-page-of-counting", "source": "figs/I3/i3-00-one-page.py", "function": "one_page", "labels": [], "sha256": "64d0b96337aecf0418d9ca43e2298def2050df3af2ac6d07ea980721ddb250f8", "kind": "drawing", "alt": "Upper row: three sheets of a count. Cr(CO)6: 6 and 12 are 18. CH3Mn(CO)5: 7 and 11 are 18. The ion with rhodium, two carbon monoxide and two iodines: 10 and 6 are 16. Under each stands the ionic count: 6 and 12, 6 and 12, 8 and 8. Lower row: five octahedra with the number of their infrared bands. All six carbon monoxide 1, five 3, four with the others opposite 1, four with the others side by side 4, three on one face 2."}</metadata>
+<!-- figure i3-00-one-page-of-counting from figs/I3/i3-00-one-page.py, function one_page; fig:i3-one-page-of-counting -->
+<metadata id="m3-figure">{"name": "i3-00-one-page-of-counting", "source": "figs/I3/i3-00-one-page.py", "function": "one_page", "labels": ["fig:i3-one-page-of-counting"], "sha256": "64d0b96337aecf0418d9ca43e2298def2050df3af2ac6d07ea980721ddb250f8", "kind": "drawing", "alt": "Upper row: three sheets of a count. Cr(CO)6: 6 and 12 are 18. CH3Mn(CO)5: 7 and 11 are 18. The ion with rhodium, two carbon monoxide and two iodines: 10 and 6 are 16. Under each stands the ionic count: 6 and 12, 6 and 12, 8 and 8. Lower row: five octahedra with the number of their infrared bands. All six carbon monoxide 1, five 3, four with the others opposite 1, four with the others side by side 4, three on one face 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

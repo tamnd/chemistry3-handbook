@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.09pt" height="248.47pt" viewBox="0 0 376.09 248.47">
-<!-- figure i3-00-chapter-graph from figs/I3/i3-00-front.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "i3-00-chapter-graph", "source": "figs/I3/i3-00-front.py", "function": "graph", "labels": [], "sha256": "3a96c34f39ad300a34a69263e55100e37a56014ee6972a50b984b07184719c7e", "kind": "drawing", "alt": "A list of the fourteen chapters in three parts: I bonds, Chapters 1 to 6; II steps, 7 to 9; III cycles, 10 to 14. Curves on the left join chapters: 2 to 9; 7 and 8 to 10 and 11; 8 to 12; 5 and 7 to 13; 2, 5 and 7 to 14. Three columns of dots on the right are the three ways: the whole book; how a catalyst works, Chapters 1, 2, 3, 6, 7, 8, 10, 11 and 13; bonds and structure, Chapters 1, 2, 3, 4, 5, 9 and 14."}</metadata>
+<!-- figure i3-00-chapter-graph from figs/I3/i3-00-front.py, function graph; fig:i3-chapter-graph -->
+<metadata id="m3-figure">{"name": "i3-00-chapter-graph", "source": "figs/I3/i3-00-front.py", "function": "graph", "labels": ["fig:i3-chapter-graph"], "sha256": "3a96c34f39ad300a34a69263e55100e37a56014ee6972a50b984b07184719c7e", "kind": "drawing", "alt": "A list of the fourteen chapters in three parts: I bonds, Chapters 1 to 6; II steps, 7 to 9; III cycles, 10 to 14. Curves on the left join chapters: 2 to 9; 7 and 8 to 10 and 11; 8 to 12; 5 and 7 to 13; 2, 5 and 7 to 14. Three columns of dots on the right are the three ways: the whole book; how a catalyst works, Chapters 1, 2, 3, 6, 7, 8, 10, 11 and 13; bonds and structure, Chapters 1, 2, 3, 4, 5, 9 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure i3-00-four-questions from figs/I3/i3-00-front.py, function four; no label -->
-<metadata id="m3-figure">{"name": "i3-00-four-questions", "source": "figs/I3/i3-00-front.py", "function": "four", "labels": [], "sha256": "89899732e842662a15dbff0383227b7967f2e3f90b2d8d3c64c7af8e0305b6fb", "kind": "structure", "alt": "In the middle a flat complex: rhodium with two carbon monoxide and two iodine atoms, and an empty square above and below it. Four fields stand round it. 1, how many electrons: 9 and 4 and 2 and 1 are 16. 2, where is an empty place: above and below. 3, which step can come next: iodomethane is added, and 16 becomes 18. 4, what was measured: twice the iodomethane gives twice the speed, and twice the carbon monoxide gives the same speed."}</metadata>
+<!-- figure i3-00-four-questions from figs/I3/i3-00-front.py, function four; fig:i3-four-questions -->
+<metadata id="m3-figure">{"name": "i3-00-four-questions", "source": "figs/I3/i3-00-front.py", "function": "four", "labels": ["fig:i3-four-questions"], "sha256": "3a96c34f39ad300a34a69263e55100e37a56014ee6972a50b984b07184719c7e", "kind": "structure", "alt": "In the middle a flat complex: rhodium with two carbon monoxide and two iodine atoms, and an empty square above and below it. Four fields stand round it. 1, how many electrons: 9 and 4 and 2 and 1 are 16. 2, where is an empty place: above and below. 3, which step can come next: iodomethane is added, and 16 becomes 18. 4, what was measured: twice the iodomethane gives twice the speed, and twice the carbon monoxide gives the same speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

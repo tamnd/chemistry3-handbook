@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.51pt" height="208.87pt" viewBox="0 0 359.51 208.87">
-<!-- figure i3-00-count-card from figs/I3/i3-00-front.py, function card; no label -->
-<metadata id="m3-figure">{"name": "i3-00-count-card", "source": "figs/I3/i3-00-front.py", "function": "card", "labels": [], "sha256": "534e34df5bb4594d4922d447ddfb23e21c12f7d573535ee476115a20795c7a9b", "kind": "drawing", "alt": "A card with eight lines for the complex IrCl(CO)(PPh3)2. What each one gives: chlorine 1, carbon monoxide 2, two phosphines 4. Oxidation number I. d electrons 8. Four neighbours, a flat square. Total 16. Empty place: yes, two. Measured: a crystal at 120 kelvin. On the right a short hint for each line. The line of the total answers question 1, the empty place question 2, the measurement question 4, and question 3 has no line."}</metadata>
+<!-- figure i3-00-count-card from figs/I3/i3-00-front.py, function card; fig:i3-count-card -->
+<metadata id="m3-figure">{"name": "i3-00-count-card", "source": "figs/I3/i3-00-front.py", "function": "card", "labels": ["fig:i3-count-card"], "sha256": "3a96c34f39ad300a34a69263e55100e37a56014ee6972a50b984b07184719c7e", "kind": "drawing", "alt": "A card with eight lines for the complex IrCl(CO)(PPh3)2. What each one gives: chlorine 1, carbon monoxide 2, two phosphines 4. Oxidation number I. d electrons 8. Four neighbours, a flat square. Total 16. Empty place: yes, two. Measured: a crystal at 120 kelvin. On the right a short hint for each line. The line of the total answers question 1, the empty place question 2, the measurement question 4, and question 3 has no line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

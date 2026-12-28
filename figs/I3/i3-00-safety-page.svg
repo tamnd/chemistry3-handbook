@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure i3-00-safety-page from figs/I3/i3-00-front.py, function eight; no label -->
-<metadata id="m3-figure">{"name": "i3-00-safety-page", "source": "figs/I3/i3-00-front.py", "function": "eight", "labels": [], "sha256": "534e34df5bb4594d4922d447ddfb23e21c12f7d573535ee476115a20795c7a9b", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person and a smaller one behind a table. Scissors with round tips on a sheet of paper. A cup with slips of paper and beads, crossed out. Six small things in a row with the numbers 1 to 6. Safety glasses, and below them a mirror under a sun, crossed out. A bottle with a label, crossed out. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
+<!-- figure i3-00-safety-page from figs/I3/i3-00-front.py, function eight; fig:i3-safety-page -->
+<metadata id="m3-figure">{"name": "i3-00-safety-page", "source": "figs/I3/i3-00-front.py", "function": "eight", "labels": ["fig:i3-safety-page"], "sha256": "3a96c34f39ad300a34a69263e55100e37a56014ee6972a50b984b07184719c7e", "kind": "drawing", "alt": "Eight small pictures. A small child, crossed out. A large person and a smaller one behind a table. Scissors with round tips on a sheet of paper. A cup with slips of paper and beads, crossed out. Six small things in a row with the numbers 1 to 6. Safety glasses, and below them a mirror under a sun, crossed out. A bottle with a label, crossed out. A sheet with a line for the poison centre and a line for the emergency number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

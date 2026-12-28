@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
-<!-- figure i3-00-wall-of-cards from figs/I3/i3-00-wall.py, function wall; no label -->
-<metadata id="m3-figure">{"name": "i3-00-wall-of-cards", "source": "figs/I3/i3-00-wall.py", "function": "wall", "labels": [], "sha256": "3ceaac828656b57541c64d87771fd53e1a806180488bbd355dd4b4166bb31091", "kind": "graph", "alt": "Fifty small cards with numbers. To the right the group of the metal from 4 to 11, upwards the total of the count from 12 to 21. Thirty-one cards stand in the row of 18, most of them in groups 6 to 9. Below it at 16 stand flat squares of groups 9 and 10 and some others, and at 12 and 14 mostly metals with few d electrons. Above it stand four cards: 19 for cobaltocene, 20 for two complexes of nickel and 21 for one of copper."}</metadata>
+<!-- figure i3-00-wall-of-cards from figs/I3/i3-00-wall.py, function wall; fig:i3-wall-of-cards -->
+<metadata id="m3-figure">{"name": "i3-00-wall-of-cards", "source": "figs/I3/i3-00-wall.py", "function": "wall", "labels": ["fig:i3-wall-of-cards"], "sha256": "3ceaac828656b57541c64d87771fd53e1a806180488bbd355dd4b4166bb31091", "kind": "graph", "alt": "Fifty small cards with numbers. To the right the group of the metal from 4 to 11, upwards the total of the count from 12 to 21. Thirty-one cards stand in the row of 18, most of them in groups 6 to 9. Below it at 16 stand flat squares of groups 9 and 10 and some others, and at 12 and 14 mostly metals with few d electrons. Above it stand four cards: 19 for cobaltocene, 20 for two complexes of nickel and 21 for one of copper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
