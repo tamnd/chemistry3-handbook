@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 28,319 |
+| undergraduate | 48 | 28,539 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 108,078 |
+| total | 248 | 108,298 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 12,120 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,284 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,834 |
-| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,516 |
+| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,736 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
 ## Shelves by level
@@ -137,7 +137,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
 | [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 440 |
 
-### Year 4 (14 volumes, 6,040 pages)
+### Year 4 (14 volumes, 6,260 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [M3](M-materials.md#m3-materials-chemistry) | Materials Chemistry | M1, M2 |  |  | 460 |
 | [E4](E-environment-food.md#e4-geochemistry) | Geochemistry | I1, P3 |  |  | 420 |
 | [T5](T-technology.md#t5-catalysis) | Catalysis | I2, O3 |  |  | 420 |
-| [T6](T-technology.md#t6-chemical-reaction-engineering) | Chemical Reaction Engineering | T2, P4 | C1 |  | 420 |
+| [T6](T-technology.md#t6-chemical-reaction-engineering) | Chemical Reaction Engineering | T2, P4 | C1 |  | 640 |
 
 
 ## Graduate
