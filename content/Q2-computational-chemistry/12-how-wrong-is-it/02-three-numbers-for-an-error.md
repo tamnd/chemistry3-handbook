@@ -129,7 +129,7 @@ An MAE comes from a list, and another list would give another MAE. How far apart
 The mean absolute error of 1000 lists of each size, drawn from the 74 errors. The bar holds 95 of 100 lists. With five molecules nearly anything between 1 and 5 kJ/mol can come out.
 :::
 
-With 5 molecules the MAE of 95 percent of the lists lies between 1.2 and 4.8 kJ/mol. With 15 it is 1.9 to 3.9, and with 60 it is 2.5 to 3.5. The scatter falls with the root of the number, as it did for the mean of many readings (@law:sca-mean-of-many). For errors that follow the bell there is a rule for the pencil: the MAE is uncertain by $0.76/\sqrt{n}$ of itself. For 15 cases that is about a fifth.
+With 5 molecules the MAE of 95 percent of the lists lies between 1.2 and 4.8 kJ/mol. With 15 it is 1.9 to 4.0, and with 60 it is 2.4 to 3.5. The scatter falls with the root of the number, as it did for the mean of many readings (@law:sca-mean-of-many). For errors that follow the bell there is a rule for the pencil: the MAE is uncertain by $0.76/\sqrt{n}$ of itself. For 15 cases that is about a fifth.
 
 Many papers compare methods on 10 or 20 molecules and print the MAE with two decimals. If two methods have 3.0 and 3.4 kJ/mol on 15 molecules, nobody has a winner.
 
