@@ -109,13 +109,13 @@ So a mean absolute error for energies of this kind depends on the size of the mo
 
 ## Right by luck {#sec:err-luck}
 
-There is a second way in which errors cancel, and it is not a friend. Two errors with different causes can have opposite signs. Put our 15 alcohols and our 21 esters into one list. The alcohols are wrong by +6.0 in the mean, the esters by −2.8. The mean error of the mixed list is +0.9 kJ/mol. That looks like a good method, and no kind of molecule in the list is computed well.
+There is a second way in which errors cancel, and it is not a friend. Two errors with different causes can have opposite signs. Put our 15 alcohols and our 21 esters into one list. The alcohols are wrong by +6.0 in the mean, the esters by −2.8. The mean error of the mixed list is +0.9 kJ/mol. That looks like a good method. But both kinds are wrong, each in its own direction.
 
 ::: figure fig:err-luck {fig=q2-12-luck-has-two-errors width=1}
-{{LUCKCAP}}
+Two kinds of molecules in one list. The alcohols are wrong to one side and the esters to the other side. The mean error of both together, +0.9 kJ/mol, stands at a place where no molecule of the list is.
 :::
 
-{{LUCKREAD}}
+The small mean says nothing about your molecule. If it is an alcohol, expect about +6, and if it is an ester, expect about −3. It also depends on the mixture. Four times as many esters of the same sort would move the mean to −1.5 kJ/mol, although no calculation has changed. The mean *absolute* error is not deceived, because signs cannot cancel in it. For this list it is 4.2 kJ/mol. So when a mean error is much smaller than the mean absolute error, look for two heaps.
 
 How do you tell a friend from luck? Ask for the reason. In the reaction with equal bonds you can say *which* error goes away and why. In a lucky case you can only say that it did. Luck ends when you change one thing, for example the size of the molecule or the set of functions.
 

@@ -44,13 +44,13 @@ The best story of this kind is about the smallest molecule. How much energy does
 
 In 1960 theory and measurement agreed, and people were happy. The measured value was 36 113 cm⁻¹. Then Kołos and Wolniewicz made their calculation better. They added small effects that had been left out, and the agreement went away. Their value was 36 117.4 cm⁻¹ [@doran2026].
 
-A gap of 4 cm⁻¹ is only 0.05 kJ/mol. But the uncertainty of the measurement was below 1 cm⁻¹. And there was a second point, the one that made it serious. The calculation used the variation principle (@law:gue-variational). Its energy for $\ce{H2}$ can be too high and never too low. So its energy for pulling the atoms apart is a *lower* bound: the true one is as large or larger [@mata2017]. The measurement was below the bound.
+A gap of 4 cm⁻¹ is only 0.05 kJ/mol. But the uncertainty of the measurement was below 1 cm⁻¹. And there was a second point, the one that made it serious. The calculation used the variation principle (@law:gue-variational). Its energy for $\ce{H2}$ can be too high and never too low. So its energy for pulling the atoms apart is a *lower* bound: the true one is as large or larger [@mata2017; @pachucki2016]. The measurement was below the bound.
 
 ::: figure fig:err-moved {fig=q2-12-energy-that-moved width=1}
 The energy for taking $\ce{H2}$ apart, from the lowest level, as wavenumber. Measured and computed values from 1960 to today. The arrow shows on which side of the computed value of 1968 the truth had to lie.
 :::
 
-Who was wrong? People built a larger spectrograph and measured again. The new value agreed with the calculation. Today the number is 36 118.0696646 cm⁻¹, with an uncertainty in the last two digits [@doran2026]. The calculation of 1968 was off by 0.7 cm⁻¹ and the old measurement by 5.
+Who was wrong? People built a larger spectrograph and measured again. The new value agreed with the calculation. In 2009 another way of measuring gave 36 118.0696 cm⁻¹ [@liu2009]. Today the number is 36 118.0696646 cm⁻¹, with an uncertainty in the last two digits [@doran2026]. The calculation of 1968 was off by 0.7 cm⁻¹ and the old measurement by 5.
 
 There is a small joke at the end. While we wrote this section, we wanted the old measured value with its uncertainty. One paper gives 36 113.6 ± 0.6 cm⁻¹ [@mata2017] and the other 36 113.0 ± 0.3 cm⁻¹ [@doran2026]. Both name the same work of Herzberg and Monfils. Even in the story about careful judges, the number changed on its way.
 

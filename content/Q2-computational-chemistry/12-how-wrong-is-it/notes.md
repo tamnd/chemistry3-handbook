@@ -6,11 +6,11 @@ title: Notes
 
 The 74 molecules with their measured and computed Gibbs energies come from version 0.52 of the file of FreeSolv [@freesolvfile2017]. The folder `hydration-kinds` of Q2 holds them with the rule by which we chose them. All sums over this list, all intervals and all lists drawn from it are ours. The program `12-doubt` in the folder of examples prints most of them, and the figures compute the others.
 
-The stories of @sec:err-one-line and @sec:err-wrong-name are from the paper of the same table [@mobley2014]. We did not see the old review behind the line of the opening, and the text says so. The values for $\ce{H2}$ are from two papers that tell the story [@doran2026; @mata2017], and not from the old papers themselves.
+The stories of @sec:err-one-line and @sec:err-wrong-name are from the paper of the same table [@mobley2014]. We did not see the old review behind the line of the opening, and the text says so. The values for $\ce{H2}$ from 1960 to 1995 are from two papers that tell the story [@doran2026; @mata2017], and not from the old papers themselves. Of the paper of 2009 [@liu2009] we read the abstract.
 
 The table of five functionals is from a paper on the statistics of errors [@pernot2018]. We changed kcal/mol to kJ/mol and rounded.
 
-The energies in @sec:err-three-ways, @sec:err-that-grow and @sec:err-luck are from our own runs with PySCF [@sun2026], and their reference is the set W4-11 [@karton2011]. The two methods of @fig:err-two-heaps, the method that doubles everything, and the tables of the problems are invented, and it says so beside each one.
+The energies in @sec:err-three-ways and @sec:err-that-grow are from our own runs with PySCF [@sun2026], and their reference is the set W4-11 [@karton2011]. The two methods of @fig:err-two-heaps, the method that doubles everything, and the tables of the problems are invented, and it says so beside each one.
 
 ## History
 

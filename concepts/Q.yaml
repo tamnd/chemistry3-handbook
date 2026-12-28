@@ -545,13 +545,13 @@
     vi: bộ dữ liệu chuẩn
   forms:
     en: [benchmark sets]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/04-the-list-is-not-your-molecule
   prerequisites: [level-of-theory, bias]
 - id: error-cancellation
   term:
     en: error cancellation
     vi: sự triệt tiêu sai số
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [benchmark-set]
 - id: isodesmic-reaction
   term:
@@ -559,5 +559,5 @@
     vi: phản ứng isodesmic
   forms:
     en: [isodesmic reactions]
-  home: Q2/12-how-wrong-is-it
+  home: Q2/12-how-wrong-is-it/03-errors-that-go-away
   prerequisites: [error-cancellation, enthalpy]
