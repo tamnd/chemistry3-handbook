@@ -28,7 +28,7 @@ readout:
     unit: ""
     digits: 1
   - key: away
-    label: {en: "Distance from rest, as a power of ten", vi: "Khoảng cách tới cân bằng, viết theo số mũ của 10"}
+    label: {en: "Distance from rest, as a power of ten", vi: "Khoảng cách tới chỗ nghỉ, viết theo số mũ của 10"}
     unit: ""
     digits: 1
   - key: g
@@ -44,7 +44,7 @@ say:
     vi: "Từ 46 đến 50 kJ/mol. Một bước cần 46 vẫn chạy được."
   tired:
     en: "Less than 46 kJ/mol. A step that needs 46 stands still, and yet the cell is far from rest."
-    vi: "Dưới 46 kJ/mol. Một bước cần 46 đứng yên, dù tế bào vẫn còn xa cân bằng."
+    vi: "Dưới 46 kJ/mol. Một bước cần 46 đứng yên, dù tế bào vẫn còn xa chỗ nghỉ."
 # By another way: with 40 digits in Python.
 checks:
   - in: {t: 9.6, d: 0.6, p: 20}

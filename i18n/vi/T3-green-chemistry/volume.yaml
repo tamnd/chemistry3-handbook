@@ -1,0 +1,33 @@
+code: T3
+title: Hoá học xanh
+description: >-
+  Bên cạnh mỗi thứ mà một nhà máy làm ra còn có một cái đống thứ hai, và không ai ghi giá lên nó. Tập này vẽ cái đống ấy và cân nó. Bạn đếm xem những nguyên tử nào của một phản ứng đến được sản phẩm, bao nhiêu dung môi bị mất, một bước sấy ăn hết bao nhiêu nhiệt, và một phân tử ở lại trong dòng sông bao lâu. Bạn hỏi một chất xúc tác tiết kiệm được gì và tốn gì, carbon từ cánh đồng có tốt hơn carbon từ giếng dầu không, và bao nhiêu báo động của một phép thử tốt là báo động giả. Rồi bạn vẽ một đường ranh giới quanh cả vòng đời, từ giếng dầu đến thùng rác, và nhận ra rằng một chiếc túi vải bông, một cái cốc giấy và một thứ thuốc có thể thắng hay thua tuỳ đường ấy đi qua đâu. Tập này không làm ra chất nào: mỗi phép tổng hợp trong đó là một bảng cân đối và không bao giờ là một công thức để làm theo. Ở cuối sách, bạn đọc một lời khẳng định trên gói hàng và biết con số nào còn thiếu, và bạn nói được: với đường ranh giới này và đơn vị này, A cần ít hơn B, và điều gì sẽ lật ngược kết quả ấy.
+slug: green-chemistry
+level: undergraduate
+year: 3
+budget: 556                      # các chương 470, phần đầu sách 16, phần cuối sách 22, lời giải 46 và bảng tra 2, đều đếm trong một bản nháp đã dựng
+prerequisites: [O2, P3, E2]
+math3: []
+phys3: []
+cas: [21, 60]
+units: SI
+lean_lib: T3
+thermo: codata
+status: draft
+chapters:
+  - 01-what-went-wrong
+  - 02-hazard-and-exposure
+  - 03-counting-atoms
+  - 04-solvents
+  - 05-catalysts-before-reagents
+  - 06-energy
+  - 07-carbon-that-grows
+  - 08-designed-to-disappear
+  - 09-designed-to-be-less-toxic
+  - 10-life-cycle-assessment
+  - 11-a-fair-comparison
+  - 12-greenwash-and-rules
+source: content/T3-green-chemistry/volume.yaml
+source_hash: 90b5cab1
+translator: agent:vi-2026-12
+reviewed_by: ""

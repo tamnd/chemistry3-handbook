@@ -1,0 +1,1 @@
+- Fixed: I3 Chapter 12 no longer calls the plastic of three metallocenes syndiotactic (one of them makes the isotactic one), and it says which chain ends the paper counted.

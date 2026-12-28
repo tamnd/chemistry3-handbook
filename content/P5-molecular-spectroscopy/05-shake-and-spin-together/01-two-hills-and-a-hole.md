@@ -75,7 +75,7 @@ The constants are $\tilde\nu_0$ = 2885.98, $\tilde B_0$ = 10.441 and $\tilde B_1
 A guess first. It is an R line, so it lies above the middle. It is the third one, and the steps are about 20. So it stands near 2945.
 
 The sum, with $n = J + 1 = 3$:
-$$ 2885.98 + 20.578 \times 3 - 0.304 \times 9 = 2885.98 + 61.73 - 2.74 = 2944.97\ \mathrm{cm^{-1}}. $$
+$$ \qty{2885.98}{} + \qty{20.578}{} \times 3 - \qty{0.304}{} \times 9 = \qty{2885.98}{} + \qty{61.73}{} - \qty{2.74}{} = \qty{2944.97}{}\ \mathrm{cm^{-1}}. $$
 
 *What this means:* the measured line stands at 2944.92 [@plyler1960]. The formula is good to a few parts in a hundred thousand. What is missing, 0.05 cm⁻¹, is the stretching of the bond by the turning (Chapter 3). A molecule in $J$ = 3 is pulled longer than one in $J$ = 2.
 :::

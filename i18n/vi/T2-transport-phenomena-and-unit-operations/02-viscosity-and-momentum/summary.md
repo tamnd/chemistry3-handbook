@@ -41,7 +41,7 @@ Bốn con số nên nhớ:
 | $\eta$ | độ nhớt, tính bằng Pa s | @def:vsc-viscosity |
 | $\dot\gamma$ | tốc độ cắt, tính bằng 1/s | @sec:vsc-two-plates |
 | $\tau_\mathrm{s} = -\eta\,\mathrm du/\mathrm dx$ | định luật Newton về độ nhớt | @eq:vsc-newton |
-| $\eta/\rho$ | tốc độ san bằng nhanh đến đâu, tính bằng m²/s | @sec:vsc-the-law |
+| $\eta/\rho$ | chênh lệch tốc độ san bằng nhanh đến đâu, tính bằng m²/s | @sec:vsc-the-law |
 | $\bar u = \rho g\delta^2/3\eta$ | tốc độ trung bình của màng | @eq:vsc-film-mean |
 | $\delta = \sqrt{\eta z/\rho gt}$ | màng đang chảy hết | @eq:vsc-drain |
 | $\dot V = \pi R^4\Delta p/8\eta L$ | Hagen và Poiseuille | @eq:vsc-pipe-flow |

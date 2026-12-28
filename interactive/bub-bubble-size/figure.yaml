@@ -1,0 +1,48 @@
+# T6, chapter 12. One tenth of a mixture is gas, in round bubbles of one size: a = 6 x 0.10 / d, and the number is the volume of the gas over the volume of
+# one bubble. The piece is a cube with edges of 15 mm. The still picture is figs/T6/t6-12-bubble-size.py.
+inputs:
+  - key: size
+    label: {en: "Diameter of the bubbles, mm", vi: "Đường kính bọt khí, mm"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 3
+readout:
+  - key: surface
+    label: {en: "Surface in one cubic metre", vi: "Diện tích bề mặt trong một mét khối"}
+    unit: "m²"
+    digits: 0
+  - key: number
+    label: {en: "Bubbles in one cubic metre, in millions", vi: "Số bọt khí trong một mét khối, tính bằng triệu"}
+    unit: ""
+    digits: 1
+  - key: piece
+    label: {en: "Bubbles in the piece", vi: "Số bọt khí trong mẩu nhỏ"}
+    unit: ""
+    digits: 1
+say:
+  small:
+    en: "The same gas in small bubbles has a large skin. Here each half millimetre counts."
+    vi: "Cùng một lượng khí mà chia thành bọt thật nhỏ thì bề mặt rất lớn. Ở đây mỗi nửa milimét đều đáng kể."
+  middle:
+    en: "Half the size gives twice the surface and eight times the number. The gas is one tenth all the time."
+    vi: "Bọt nhỏ đi một nửa thì bề mặt gấp đôi và số bọt gấp tám. Lượng khí luôn là một phần mười."
+  large:
+    en: "A few large bubbles hold the same gas, and they show the liquid little skin."
+    vi: "Vài bọt lớn chứa cùng lượng khí ấy, nhưng diện tích tiếp xúc với chất lỏng thì nhỏ."
+# A second calculation: volume and skin of one ball, times the number of balls.
+checks:
+  - in: {size: 1}
+    out: {surface: 600, number: 190.9859317103, piece: 644.5775195222, say: small}
+  - in: {size: 1.5}
+    out: {surface: 400, number: 56.58842421045, piece: 190.9859317103, say: small}
+  - in: {size: 2}
+    out: {surface: 300, number: 23.87324146378, piece: 80.57218994027, say: middle}
+  - in: {size: 3}
+    out: {surface: 200, number: 7.073553026306, piece: 23.87324146378, say: middle}
+  - in: {size: 4}
+    out: {surface: 150, number: 2.984155182973, piece: 10.07152374253, say: middle}
+  - in: {size: 6}
+    out: {surface: 100, number: 0.8841941282883, piece: 2.984155182973, say: large}
+  - in: {size: 8}
+    out: {surface: 75, number: 0.3730193978716, piece: 1.258940467817, say: large}

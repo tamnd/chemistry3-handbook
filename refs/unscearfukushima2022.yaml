@@ -1,0 +1,11 @@
+key: unscearfukushima2022
+type: web
+title: "UNSCEAR 2020 Report on Radiological Consequences from the Fukushima Accident, 10 years later"
+publisher: "United Nations Scientific Committee on the Effects of Atomic Radiation"
+year: 2022
+url: https://www.unscear.org/unscear/uploads/documents/fact-sheets/2020-2021-report/2313286-FukushimaBrochure_English.pdf
+accessed: 2026-12-28
+open: true
+note: "A brochure of the committee. All rights reserved: single numbers are cited."
+uses:
+  P10/14: "The earthquake and its victims, the doses of children, food from the sea, and what the committee says about the examinations of the thyroid."

@@ -1,0 +1,16 @@
+key: wang2020sieve
+type: article
+authors: [Hao Wang, Yunling Liu, Jing Li]
+title: "Designer Metal-Organic Frameworks for Size-Exclusion Based Hydrocarbon Separations: Progresses and Challenges"
+journal: Advanced Materials
+volume: 32
+number: 44
+pages: "2002603"
+year: 2020
+doi: 10.1002/adma.202002603
+url: https://www.osti.gov/servlets/purl/1646889
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of the authors at OSTI. The part on zeolite 5A and the table of the kinetic diameters."
+uses:
+  P8/07: "The door of zeolite 5A, the size of hexane and of its bulky brother, and the use in refineries."

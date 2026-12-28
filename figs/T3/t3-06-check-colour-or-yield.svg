@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t3-06-check-colour-or-yield from figs/T3/t3-06-check-colour-or-yield.py, function views; fig:nrj-check-colour-or-yield -->
-<metadata id="m3-figure">{"name": "t3-06-check-colour-or-yield", "source": "figs/T3/t3-06-check-colour-or-yield.py", "function": "views", "labels": ["fig:nrj-check-colour-or-yield"], "sha256": "9be9d66f73bdf69a17552b1ec44cf28ced449ec8bbce6fa9d61624c4e04d63b1", "kind": "drawing", "alt": "Three lying bars: today, first offer, second offer. The bar of the first offer is half as long as the one of today. The bar of the second offer is seven tenths as long."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-check-colour-or-yield", "source": "figs/T3/t3-06-check-colour-or-yield.py", "function": "views", "labels": ["fig:nrj-check-colour-or-yield"], "sha256": "378bcf57aabc2b45144bd6f5318a0c5106f28e8fb367273d0897dd20822b2370", "kind": "drawing", "alt": "Three lying bars: today, first offer, second offer. The bar of the first offer is half as long as the one of today. The bar of the second offer is seven tenths as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

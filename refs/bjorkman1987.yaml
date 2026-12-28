@@ -1,0 +1,17 @@
+key: bjorkman1987
+type: article
+authors: [Olle Björkman, Barbara Demmig]
+title: "Photon yield of O2 evolution and chlorophyll fluorescence characteristics at 77 K among vascular plants of diverse origins"
+journal: "Planta"
+volume: 170
+number: 4
+year: 1987
+pages: "489-504"
+doi: 10.1007/bf00402983
+url: https://doi.org/10.1007/bf00402983
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read. It gives the mean of 37 kinds of plants and the mean share of light that their leaves take."
+uses:
+  P9/99: "Numbers in the tables at the end."
+  P9/14: "The measured number of oxygen molecules for each absorbed photon."

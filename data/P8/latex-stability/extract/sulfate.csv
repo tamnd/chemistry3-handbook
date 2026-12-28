@@ -1,0 +1,22 @@
+quantity,salt,concentration,value
+stability ratio,NaCl,0.2,2139.14
+stability ratio,NaCl,0.25,52.9778
+stability ratio,NaCl,0.3,13.8167
+stability ratio,NaCl,0.35,1.92755
+stability ratio,NaCl,0.4,1.42288
+stability ratio,NaCl,0.5,1.04473
+stability ratio,NaCl,0.6,1.05661
+stability ratio,NaCl,0.8,0.96593
+stability ratio,NaCl,1,0.991649
+mobility,NaCl,0.002,-6.096
+mobility,NaCl,0.008,-7.2
+mobility,NaCl,0.02,-8.061
+mobility,NaCl,0.05,-5.602
+mobility,NaCl,0.1,-4.858
+mobility,NaCl,0.15,-4.539
+mobility,NaCl,0.25,-4.085
+mobility,NaCl,0.35,-3.044
+mobility,NaCl,0.45,-2.891
+mobility,NaCl,0.5,-2.53
+mobility,NaCl,1,-1.62
+mobility,NaCl,1.5,-1.39

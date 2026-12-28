@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-04-check-du from figs/E2/e2-04-sky.py, function slices; fig:ozn-check-du -->
-<metadata id="m3-figure">{"name": "e2-04-check-du", "source": "figs/E2/e2-04-sky.py", "function": "slices", "labels": ["fig:ozn-check-du"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "drawing", "alt": "Two columns of air, A and B, cut into five slices of 10 km, with the ozone of each slice in DU. A from the ground up: 30, 120, 110, 35, 5. B from the ground up: 20, 80, 150, 70, 10."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-check-du", "source": "figs/E2/e2-04-sky.py", "function": "slices", "labels": ["fig:ozn-check-du"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "drawing", "alt": "Two columns of air, A and B, cut into five slices of 10 km, with the ozone of each slice in DU. A from the ground up: 30, 120, 110, 35, 5. B from the ground up: 20, 80, 150, 70, 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

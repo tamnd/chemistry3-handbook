@@ -1,7 +1,7 @@
 ---
 title: Một con số từ viên pin
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/08-a-number-from-a-battery.md
-source_hash: 2a790d17
+source_hash: 8c132f9a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong một mol có bao nhiêu phân tử? Một viên pin, một đồng hồ �
 
 Hãy viết dự đoán trước khi bắt đầu: ở 60 mA, trong ống có 4,8 mL khí sau ______ phút, vì ______.
 
-::: lab lab:mol-battery (Electron vào, phân tử ra) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:mol-battery (Electron vào, phân tử ra) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces, resistor 5 pieces, multimeter 1 piece"}
 
 Bạn cho hydrogen vào đầy một cái ống, hai lần. Hãy đọc khung an toàn đến hết trước khi lấy pin ra khỏi hộp.
 
@@ -24,11 +24,12 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 
 - **Mặc và đeo:** kính bảo hộ suốt buổi, và găng tay mỗi khi pha hoặc chạm vào dung dịch.
 - **Không có lửa.** Cửa sổ mở. Trong phòng không có nến, bếp ga hay thuốc lá nào đang cháy.
-- **Bốn giới hạn.** Một viên pin 9 V. Nhiều nhất 100 mA. Nhiều nhất 5 mL khí trong ống. Nhiều nhất 25 phút có dòng điện, tính chung cả hai lần đo và phần khởi động. Chạm đến giới hạn nào trước thì tháo pin ngay lúc đó.
+- **Bốn giới hạn.** Một viên pin 9 V. Nhiều nhất 100 mA, tức 2,0 V trên đồng hồ đo. Nhiều nhất 5 mL khí trong ống. Nhiều nhất 25 phút có dòng điện, tính chung cả hai lần đo và phần khởi động. Chạm đến giới hạn nào trước thì tháo pin ngay lúc đó.
 - **Chỉ cây bút chì âm đứng dưới ống.** Cây kia sinh ra oxygen. Hydrogen và oxygen trong cùng một ống có thể nổ. Cây bút chì dương luôn cách miệng ống ít nhất 5 cm, và khí của nó bay ra không khí (@fig:mol-lab-one-pencil).
 - **Đầu dưới của ống luôn luôn hở.** Trong suốt bài, pit-tông nằm ngoài vỏ ống tiêm. Miệng rộng của ống luôn để hở và chìm dưới nước. Như vậy khí đẩy được nước ra, và áp suất không tăng lên.
 - **Chỉ dùng soda giặt. Không bao giờ dùng muối ăn.** Nước muối có dòng điện chạy qua sinh ra chlorine (clo), thứ khí làm hại phổi. Nếu có muối rơi vào bát, hoặc nếu bạn ngửi thấy mùi bể bơi, hãy tháo pin, ra khỏi phòng và để không khí trong phòng thay hết. Sau đó mới đổ nước đi.
-- **Viên pin.** Hai cực của nó không bao giờ chạm vào nhau, vào đồng xu hay vào một mảnh kim loại khác. Nếu dây hoặc bút chì ấm lên, hãy tháo pin. Không cho trẻ dưới sáu tuổi ngồi ở bàn này. Để viên pin, đất nặn và bút chì nhọn ngoài tầm với của trẻ nhỏ và vật nuôi.
+- **Viên pin.** Hai cực của nó không bao giờ chạm vào nhau, vào đồng xu hay vào một mảnh kim loại khác. Hai cây bút chì cũng không chạm vào nhau. Nếu dây, bút chì hoặc điện trở ấm lên, hãy tháo pin. Không cho trẻ dưới sáu tuổi ngồi ở bàn này. Để viên pin, điện trở, đất nặn và bút chì nhọn ngoài tầm với của trẻ nhỏ và vật nuôi.
+- **Đồng hồ luôn để ở thang vôn một chiều**, thang 20 V. Trong bài này, không bao giờ vặn nó sang ampe hay sang ôm. Nắp pin của đồng hồ luôn đóng.
 - **Khi đổ ra ngoài:** tháo pin trước, rồi lau bàn bằng khăn ướt.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** súc miệng, uống một đến hai cốc nước, và gọi trung tâm chống độc ngay [@pubchem2026].
@@ -46,7 +47,7 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 - Đất nặn: một cục nhỏ bịt đầu ống, chỗ vốn để lắp kim, và hai cục to hơn giữ bút chì.
 - Mỗi người một kính bảo hộ và một đôi găng tay.
 - Một cái bát hở, rộng chừng 11 cm, để 500 mL nước trong đó sâu 5 cm.
-- Một đồng hồ vạn năng và ba sợi dây có kẹp.
+- Một đồng hồ vạn năng với hai dây đo của nó, năm điện trở 100 ôm có sai số 1 phần trăm, và ba sợi dây có kẹp.
 - Một đồng hồ bấm giờ, một nhiệt kế và một cây thước.
 
 **Chuẩn bị.** Viên pin nằm trong hộp cho đến bước 7.
@@ -64,24 +65,24 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 
 **Khởi động.**
 
-7. Cắm dây vào lỗ 10 A của đồng hồ đo. Nối cực dương với đồng hồ, đồng hồ với bút chì A, và bút chì B với cực âm. Không bao giờ nối thẳng đồng hồ vào hai cực của pin.
-8. Chỉnh dòng điện đến một giá trị từ 50 đến 80 mA. Dịch hai cây bút chì lại gần nhau hoặc ra xa nhau, nhưng cây dương vẫn phải cách miệng ống ít nhất 5 cm. Nếu dòng điện vẫn quá nhỏ, hãy tháo pin, khuấy thêm 5 g soda rồi thử lại. Bát nhận nhiều nhất là 25 g, tính tất cả.
-9. Lỗ 10 A cho thấy 60 mA rất thô. Khi dòng điện đã dưới 100 mA, hãy tháo pin. Chuyển phích cắm của đồng hồ sang lỗ mA, chọn thang 200 mA, rồi nối pin lại.
+7. Mắc cả năm điện trở song song, cái nào cũng đi từ cùng một kẹp đến cùng một kẹp kia. Nhóm này có 20 ôm. Đặt đồng hồ ở thang vôn một chiều, thang 20 V, rồi kẹp hai dây đo của nó vào hai đầu của nhóm. Bây giờ nối cực dương với nhóm điện trở, nhóm điện trở với bút chì A, và bút chì B với cực âm.
+8. Dòng điện bằng điện áp trên nhóm điện trở chia cho 20 ôm. Chỉnh điện áp đến một giá trị từ 1,0 đến 1,6 V, tức 50 đến 80 mA. Dịch hai cây bút chì lại gần nhau hoặc ra xa nhau, nhưng cây dương vẫn phải cách miệng ống ít nhất 5 cm. Nếu điện áp vẫn quá nhỏ, hãy tháo pin, khuấy thêm 5 g soda rồi thử lại. Bát nhận nhiều nhất là 25 g, tính tất cả.
+9. Sau một phút, đọc điện áp một lần nữa. Nếu nó trên 2,0 V, hãy tháo pin và dịch hai cây bút chì ra xa nhau hơn.
 10. Để dòng điện chạy 5 phút. Khí bay ra không khí. Nước quanh bút chì B nhận lấy một ít hydrogen, nên lát nữa nó lấy của ống ít hơn.
 
 **Một lần đo.**
 
 11. Dịch miệng rộng của ống trùm lên bút chì B, và chỉ trùm lên bút chì B. Toàn bộ phần đầu nhọn màu đen phải nằm dưới miệng ống, vì khí chỉ thoát ra từ than chì. Khi không còn bọt nào nổi lên ở ngoài ống, hãy bấm giờ.
-12. Đọc dòng điện sau 15 s, rồi cứ 30 s đọc một lần. Dừng sau 10 phút, hoặc sớm hơn nếu khí đã đến 5 mL. Ghi thời gian.
+12. Đọc điện áp sau 15 s, rồi cứ 30 s đọc một lần. Dừng sau 10 phút, hoặc sớm hơn nếu khí đã đến 5 mL. Ghi thời gian và trung bình của các điện áp. Chia trung bình ấy cho 20 ôm thì được dòng điện trung bình: 1,20 V là 0,060 A, tức 60 mA.
 13. Tháo pin. Gõ nhẹ vào ống để những bọt bám trên thành nổi lên.
 14. Dịch ống lên xuống cho đến khi mực nước trong và ngoài bằng nhau. Đọc thể tích ở điểm thấp nhất của mặt cong. Nếu mực nước bên trong cao hơn 1 cm thì áp suất của khí thấp hơn không khí 0,1 kPa. Điều đó chỉ làm kết quả thay đổi 0,1 phần trăm.
 15. Nhấc ống lên bên cửa sổ đang mở và gỡ đất nặn ra. Hydrogen bay đi.
 16. Đổ đầy nước vào ống lần nữa và đo lần thứ hai. Dừng khi dòng điện đã chạy tất cả 25 phút, kể cả khi ống chưa đầy.
 
-| Lần đo | Thời gian, s | Dòng điện trung bình, mA | Thể tích, mL | Nước, °C | Không khí, kPa |
-| --- | --- | --- | --- | --- | --- |
-| 1 | | | | | |
-| 2 | | | | | |
+| Lần đo | Thời gian, s | Điện áp trung bình, V | Dòng điện trung bình, mA | Thể tích, mL | Nước, °C | Không khí, kPa |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | | | | | | |
+| 2 | | | | | | |
 
 :::
 
@@ -108,7 +109,7 @@ Bạn cần dòng điện trung bình $I$ tính bằng ampe, thời gian $t$ tí
 $$ V_\mathrm{dry} = V \times \frac{p - p_\mathrm{w}}{\qty{100}{kPa}} \times \frac{\qty{298}{K}}{T}, \qquad n = \frac{V_\mathrm{dry}}{V_\mathrm{m}}. $$ {#eq:mol-lab-dry}
 Chương 13 cho biết vì sao cả hai phép hiệu chỉnh chỉ là những tỉ số đơn giản.
 3. **Số hạt trong một mol.** Chia: $N_\mathrm{A} = N/n$.
-4. **Bảng kê sai số.** Viết ra mỗi số đo của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần đo mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm.
+4. **Bảng kê sai số.** Viết ra mỗi số đo của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần đo mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm. Các điện trở và đồng hồ đo chia nhau 2,0 phần trăm của dòng điện: nếu điện trở lấy 1 phần trăm thì đồng hồ còn 1,7 phần trăm, vì $1^2 + 1{,}7^2$ gần bằng $2^2$.
 
 Bạn đã đến đích khi có hai thứ: một giá trị từ 5,4 đến 6,6 lần $10^{23}$, và một bảng kê cho biết số đo nào đang hạn chế bạn.
 
@@ -146,7 +147,7 @@ Chưa có bạn đọc nào gửi kết quả về. Đây là những nguyên nh
 - **Con số của bạn gần 6,2 hoặc 6,3 lần $10^{23}$.** Một phần có thể là do lượng hydrogen mà nước giữ lại. Lần nào nó cũng đẩy về cùng một phía, nên nó không nằm trong bảng kê.
 - **Con số của bạn là 7 hoặc 8 lần $10^{23}$.** Thiếu khí. Trước hết hãy tìm những bọt nổi lên bên ngoài ống. Rồi xem lại cục đất nặn ở đầu ống. Bạn có bỏ qua năm phút lúc khởi động không?
 - **Con số của bạn chừng 12 lần $10^{23}$.** Hai dây bị nối ngược, và trong ống là oxygen, thể tích chỉ bằng một nửa. Hãy tháo pin, xả ống bên cửa sổ, rồi nối dây như ở bước 7.
-- **Đồng hồ đo không hiện gì.** Có cái kẹp không chạm vào than chì, hoặc cầu chì của đồng hồ đã đứt. Hãy cắm lại vào lỗ 10 A và xem có dòng điện không.
+- **Đồng hồ đo không hiện gì.** Có cái kẹp không chạm vào than chì, hoặc có dây bị lỏng. Đồng hồ vẫn để ở thang vôn.
 
 ## Thay đổi một điều
 

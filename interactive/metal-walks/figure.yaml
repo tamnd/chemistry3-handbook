@@ -1,0 +1,53 @@
+# I3, chapter 8. A metal with a hydrogen atom walks along hex-1-ene: insertion and beta elimination in turn. The still picture is figs/I3/i3-08-back.py.
+inputs:
+  - key: step
+    label: {en: "Step of the walk", vi: "Bước đi"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: hydrogens
+    label: {en: "Hydrogen atoms on the chain", vi: "Số nguyên tử hydrogen trên mạch"}
+    digits: 0
+  - key: change
+    label: {en: "Change of the count at the metal since step 1", vi: "Số electron ở kim loại thay đổi so với bước 1"}
+    digits: 0
+say:
+  first:
+    en: "Hex-1-ene lies at the metal. The hydrogen atom of the metal can go to the chain."
+    vi: "Hex-1-ene nằm ở kim loại. Nguyên tử hydrogen của kim loại có thể sang mạch."
+  sits:
+    en: "The metal sits on one carbon atom, and it has an empty place. It can take a hydrogen atom from the left neighbour or from the right one."
+    vi: "Kim loại đứng trên một nguyên tử carbon và có một vị trí trống. Nó có thể lấy một hydrogen từ carbon bên trái hoặc bên phải."
+  second:
+    en: "Now the double bond lies one place farther: this is hex-2-ene."
+    vi: "Giờ liên kết đôi nằm xa hơn một chỗ: đây là hex-2-ene."
+  third:
+    en: "The double bond lies in the middle: hex-3-ene."
+    vi: "Liên kết đôi nằm ở giữa: hex-3-ene."
+  mirror:
+    en: "This is hex-2-ene again, counted from the other end."
+    vi: "Đây lại là hex-2-ene, đếm từ đầu kia."
+  last:
+    en: "The other end of the chain: hex-1-ene again. A metal that walks does not know which way is forward."
+    vi: "Đầu kia của mạch: lại là hex-1-ene. Kim loại khi đi không biết đâu là phía trước."
+checks:
+  - in: {step: 1}
+    out: {hydrogens: 12, change: 0, say: first}
+  - in: {step: 2}
+    out: {hydrogens: 13, change: -2, say: sits}
+  - in: {step: 3}
+    out: {hydrogens: 12, change: 0, say: second}
+  - in: {step: 4}
+    out: {hydrogens: 13, change: -2, say: sits}
+  - in: {step: 5}
+    out: {hydrogens: 12, change: 0, say: third}
+  - in: {step: 6}
+    out: {hydrogens: 13, change: -2, say: sits}
+  - in: {step: 7}
+    out: {hydrogens: 12, change: 0, say: mirror}
+  - in: {step: 8}
+    out: {hydrogens: 13, change: -2, say: sits}
+  - in: {step: 9}
+    out: {hydrogens: 12, change: 0, say: last}

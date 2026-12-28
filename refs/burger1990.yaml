@@ -1,0 +1,14 @@
+key: burger1990
+type: article
+authors: [Barbara J. Burger, Mark E. Thompson, W. Donald Cotter, John E. Bercaw]
+title: "Ethylene insertion and beta-hydrogen elimination for permethylscandocene alkyl complexes. A study of the chain propagation and termination steps in Ziegler-Natta polymerization of ethylene"
+journal: "Journal of the American Chemical Society"
+year: 1990
+volume: "112"
+number: "4"
+pages: "1566-1577"
+doi: 10.1021/ja00160a041
+open: false
+note: "Only the abstract was read, in OpenAlex."
+uses:
+  I3/08: "Three rate constants of ethene and scandium alkyls at -80 degrees, and the slow ethyl group."

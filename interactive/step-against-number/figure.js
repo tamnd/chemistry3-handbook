@@ -37,8 +37,8 @@ chbFigure("step-against-number", (function () {
       out.push(line(X(50.5), Y(at), X(m.zero), Y(0), 'stroke-width="2" stroke-dasharray="5 3" ' + ink("stroke", UPPER)));
       STEPS.forEach(function (s, i) { out.push('<circle class="dot" cx="' + X(i + 19).toFixed(2) + '" cy="' + Y(s).toFixed(2) + '" r="3"/>'); });
       out.push(text("lab", X(m.zero) + 2, Y(0) - 14, t.num(m.zero, 1), "start", ink("fill", UPPER)));
-      out.push(text("lab", 50, 16, vi ? "bước, cm⁻¹" : "step in cm⁻¹", "start"));
-      out.push(text("lab", W - 8, 280, vi ? "số v′ của mức trên trong hai mức" : "number v′ of the upper one of the two levels", "end"));
+      out.push(text("lab", 70, 16, vi ? "bậc, cm⁻¹" : "step in cm⁻¹", "start"));
+      out.push(text("lab", W - 8, 280, vi ? "số v′ của mức cao hơn trong hai mức" : "number v′ of the upper one of the two levels", "end"));
       out.push(text("lab", W - 8, 40, vi ? "điểm: đo ở 295 K" : "points: measured at 295 K", "end"));
       return out.join("");
     },

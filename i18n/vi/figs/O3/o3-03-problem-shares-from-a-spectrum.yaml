@@ -1,0 +1,6 @@
+"temperature, K": "nhiệt độ, K"
+"mean splitting, Hz": "độ tách trung bình, Hz"
+"only anti": "chỉ có anti"
+"only gauche": "chỉ có gauche"
+"model": "mô hình"
+"Seven points of a model: the mean splitting in hertz against the temperature. 10.8 at 150 kelvin, 10.0 at 200, 9.4 at 250, 9.0 at 300, 8.4 at 400, 8.1 at 500 and 7.8 at 600. Lines at 12 for anti and 4 for gauche.": "Bảy điểm của một mô hình: độ tách trung bình tính bằng Hz theo nhiệt độ. 10,8 ở 150 K; 10,0 ở 200; 9,4 ở 250; 9,0 ở 300; 8,4 ở 400; 8,1 ở 500 và 7,8 ở 600. Có các đường kẻ ở 12 cho anti và ở 4 cho gauche."

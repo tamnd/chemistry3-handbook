@@ -10,4 +10,6 @@ pages: 725-757
 doi: 10.1017/rdc.2020.41
 accessed: 2026-12-23
 open: true
-note: "Only the abstract was read. Tree rings back to about 13 900 years, and then lake and sea layers, cave stones and corals."
+note: "The abstract was read, and the file of the curve was opened on 28 December 2026 (intcal20.14c, from intcal.org). Tree rings back to about 13 900 years, and then lake and sea layers, cave stones and corals."
+uses:
+  P10/07: "The curve, from its file with 9,501 rows: all calendar years of the chapter."

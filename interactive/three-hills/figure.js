@@ -39,7 +39,7 @@ chbFigure("three-hills", (function () {
       for (k = 0; k <= 6; k++) out += '<line class="tick" x1="' + t.f2(px(k / 5)) + '" y1="' + Y0 + '" x2="' + t.f2(px(k / 5)) + '" y2="' + (Y0 + 5) + '"/>' + text(px(k / 5), Y0 + 19, t.num(k / 5, 1));
       out += '<line stroke-width="2.4" stroke-dasharray="6 4" ' + ink("stroke", ORANGE) + ' x1="' + t.f2(x) + '" y1="50" x2="' + t.f2(x) + '" y2="' + Y0 + '"/>';
       out += text(x, 43, vi ? "vạch" : "line", "middle", 'font-weight="bold" ' + ink("fill", ORANGE));
-      out += name(30, BLUE, vi ? "mẫu trắng ở bàn" : "bench blank") + name(172, BROWN, vi ? "mẫu trắng ngoài trời" : "field blank") + name(330, RED, vi ? "mẫu nước sông" : "sample");
+      out += name(vi ? 8 : 30, BLUE, vi ? "mẫu trắng phòng thí nghiệm" : "bench blank") + name(vi ? 196 : 172, BROWN, vi ? "mẫu trắng hiện trường" : "field blank") + name(vi ? 352 : 330, RED, vi ? "mẫu nước sông" : "sample");
       return out + text((X0 + X1) / 2, 278, vi ? "số đọc, µg/L" : "reading, µg/L");
     },
   };

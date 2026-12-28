@@ -1,0 +1,15 @@
+key: mewes2019
+type: article
+authors: [Jan-Michael Mewes, Odile R Smits, Georg Kresse, Peter Schwerdtfeger]
+title: "Copernicium: A Relativistic Noble Liquid"
+journal: "Angewandte Chemie International Edition"
+year: 2019
+volume: "58"
+number: "50"
+pages: "17964-17968"
+doi: "10.1002/anie.201906966"
+accessed: 2026-12-28
+open: true
+note: "CC BY. The text was read in the open archive Europe PMC."
+uses:
+  P10/12: "The computed melting and boiling of copernicium with and without relativity."

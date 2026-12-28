@@ -1,0 +1,6 @@
+"voltage": "điện áp"
+"current": "dòng điện"
+"\\textbf{a resistor}: at once": "\\textbf{điện trở}: ngay lập tức"
+"\\textbf{a layer}: a quarter late": "\\textbf{lớp}: chậm một phần tư"
+"\\textbf{a walk}: an eighth late": "\\textbf{tự đi}: chậm một phần tám"
+"Three columns. Above, two turning arrows, with the solid voltage at the same place as the broken current for a resistor, a quarter of a turn behind it for a layer, and an eighth of a turn behind it for a walk. Below, the two waves in time with the same three delays.": "Ba cột. Ở trên, hai mũi tên quay: điện áp nét liền ở cùng chỗ với dòng điện nét đứt khi là điện trở, đi sau một phần tư vòng khi là lớp, và đi sau một phần tám vòng khi là việc tự đi. Ở dưới, hai sóng theo thời gian với cùng ba độ lệch ấy."

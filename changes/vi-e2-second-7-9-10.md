@@ -1,0 +1,1 @@
+- Fixed: Small wordings in the Vietnamese text of E2 Chapters 7, 9 and 10 after the second reading.

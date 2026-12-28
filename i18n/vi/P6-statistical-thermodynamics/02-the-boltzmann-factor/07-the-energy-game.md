@@ -22,7 +22,7 @@ Bạn cần hai tờ giấy, một cây bút chì, một cây thước, kéo đ�
 - **Mắt:** ở đây không cần kính bảo hộ, vì không có gì bắn hay văng ra.
 - **Ngồi lâu:** sau 100 lượt rút, hãy đứng dậy đi lại vài phút.
 - **Dọn dẹp:** bỏ tất cả giấy vào thùng rác, hoặc vào chỗ gom giấy vụn.
-- **Khi cần giúp:** gọi ngay số cấp cứu khi có người bị hóc, không thở được, hoặc chảy máu mà không cầm được. Hãy ghi số ấy vào đây trước khi bắt đầu: ____________.
+- **Khi cần giúp:** gọi ngay số cấp cứu khi có người bị hóc, không thở được, hoặc chảy máu mà không cầm được. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ____________.
 
 :::
 
@@ -72,9 +72,9 @@ Nếu bạn theo đúng danh sách mà không nhầm, thì sau lượt 200 mư�
 
 ## So sánh {#sec:bol-lab-compare}
 
-Các con số chờ đợi lấy từ phép đếm của @ex:bol-ten-players. Con số thứ hai cho biết trung bình của mười lần ghi lệch đi bao xa trong một phần ba số ván chơi, hoặc xa hơn. Chúng tôi tìm ra nó bằng nhiều ván chơi của một chương trình.
+Các con số dự đoán lấy từ phép đếm của @ex:bol-ten-players. Con số thứ hai cho biết trung bình của mười lần ghi lệch đi bao xa trong một phần ba số ván chơi, hoặc xa hơn. Chúng tôi tìm ra nó bằng nhiều ván chơi của một chương trình.
 
-| Số mảnh trong tay | Chờ đợi | Chữ số | Của bạn |
+| Số mảnh trong tay | Dự đoán | Chữ số | Của bạn |
 | ---------------------- | ------------ | ------------ | ------------ |
 | 0 | 2,31 ± 0,55 | 2,4 | |
 | 1 | 1,82 ± 0,40 | 1,9 | |
@@ -84,7 +84,7 @@ Các con số chờ đợi lấy từ phép đếm của @ex:bol-ten-players. Co
 | 5 trở lên | 2,48 ± 0,38 | 2,6 | |
 
 ::: figure fig:bol-lab-means {fig=p6-02-lab-means width=1}
-Trung bình của mười lần ghi theo các chữ số ngẫu nhiên là các dấu chéo, còn những con số chờ đợi là các cột. Các đường mảnh cho biết trung bình của mười lần ghi lệch đi bao xa.
+Trung bình của mười lần ghi theo các chữ số ngẫu nhiên là các dấu chéo, còn những con số dự đoán là các cột. Các đường mảnh cho biết trung bình của mười lần ghi lệch đi bao xa.
 :::
 
 Các độ lệch khá lớn. Mười người chơi là một đám đông nhỏ, và hai lần ghi chỉ cách nhau 20 lượt rút thì còn giống nhau. Trong @fig:bol-lab-means, dấu chéo ở bốn mảnh thấp hơn cột, và điều ấy không có nghĩa gì. Thứ bạn thấy được trong một giờ là *hình dạng*. Không ai đứng yên ở gần ba, các cột thấp thì đông, và hai hoặc ba người giữ phần lớn các mảnh giấy.

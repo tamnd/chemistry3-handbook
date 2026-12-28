@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-13-small-loss-large-sign from figs/B2/b2-13-small-loss-large-sign.py, function f; fig:trf-small-loss -->
-<metadata id="m3-figure">{"name": "b2-13-small-loss-large-sign", "source": "figs/B2/b2-13-small-loss-large-sign.py", "function": "f", "labels": ["fig:trf-small-loss"], "sha256": "35d46fe30ea372f77c311724610566aeb4d9bf8b31f3ca79913a142759bd326e", "kind": "graph", "alt": "Three curves against the loss of ATP from 0 to 20 percent. ATP divided by its start falls from 1 to 0.8. ADP rises to about 3. AMP rises steeply to more than 10. At a loss of 10 percent AMP has 4.4 times its start."}</metadata>
+<metadata id="m3-figure">{"name": "b2-13-small-loss-large-sign", "source": "figs/B2/b2-13-small-loss-large-sign.py", "function": "f", "labels": ["fig:trf-small-loss"], "sha256": "5357cdc0bf68e913907687d7695cd86a39ff76b907d1740ff178309e2ff6a3c0", "kind": "graph", "alt": "Three curves against the loss of ATP from 0 to 20 percent. ATP divided by its start falls from 1 to 0.8. ADP rises to about 3. AMP rises steeply to more than 10. At a loss of 10 percent AMP has 4.7 times its start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

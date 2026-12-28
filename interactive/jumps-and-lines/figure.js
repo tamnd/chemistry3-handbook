@@ -19,6 +19,9 @@ chbFigure("jumps-and-lines", (function () {
     return "#" + c.map(function (x) { return ("0" + Math.round(225 * Math.pow(x, 0.8)).toString(16)).slice(-2); }).join("");
   }
   function place(w) { return 20 + 360 * Math.log(w / 80) / Math.log(14000 / 80); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -60,7 +63,7 @@ chbFigure("jumps-and-lines", (function () {
       });
       [100, 200, 400, 700, 2000, 10000].forEach(function (w) { out.push(text("lab", t.f2(place(w)), 243, String(w))); });
       out.push(text("lab", 200, 257, t.lang === "vi" ? "bước sóng, nm" : "wavelength, nm"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

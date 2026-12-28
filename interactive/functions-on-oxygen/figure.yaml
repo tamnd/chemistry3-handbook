@@ -1,0 +1,57 @@
+# Q2, chapter 3. The functions of one oxygen atom in the sets cc-pVXZ and aug-cc-pVXZ. On the rung X a heavy atom has X + 1 - l shells of the kind l (0 for s, 1 for p, ...),
+# for l from 0 to X, and each shell has 2 l + 1 functions. Hydrogen has the numbers of a heavy atom one rung lower. aug adds one wide shell of each kind that is there.
+# The checks are the counts of water in data/Q2/water-ladder/extract/ladder.csv for five sets, and sums by hand. The still picture is figs/Q2/q2-03-functions-on-oxygen.py.
+inputs:
+  - key: rung
+    label: {en: "Rung (2 is D, 3 is T, 4 is Q)", vi: "Bậc thang (2 là D, 3 là T, 4 là Q)"}
+    min: 2
+    max: 5
+    step: 1
+    start: 2
+  - key: wide
+    label: {en: "Wide functions, aug (0 without, 1 with)", vi: "Hàm rộng, aug (0 không có, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: oxygen
+    label: {en: "Functions on oxygen", vi: "Số hàm trên oxy"}
+    unit: ""
+    digits: 0
+  - key: hydrogen
+    label: {en: "Functions on one hydrogen", vi: "Số hàm trên một hydro"}
+    unit: ""
+    digits: 0
+  - key: water
+    label: {en: "Functions of water", vi: "Số hàm của phân tử nước"}
+    unit: ""
+    digits: 0
+say:
+  double:
+    en: "Two functions for each outer orbital, one for the inner shell, and one d shell for leaning."
+    vi: "Hai hàm cho mỗi orbital ngoài, một hàm cho lớp trong, và một nhóm d để đám mây có thể nghiêng."
+  step:
+    en: "The new rung adds one shell of each old kind and one shell of a new kind."
+    vi: "Bậc thang mới thêm một nhóm cho mỗi loại đã có và một nhóm thuộc loại mới."
+  large:
+    en: "More than 200 functions for a molecule with three atoms. A step that grows as the fourth power takes 5000 times longer than on rung 2."
+    vi: "Hơn 200 hàm cho một phân tử ba nguyên tử. Bước tính tăng theo lũy thừa bốn sẽ lâu gấp 5000 lần so với bậc 2."
+  wide:
+    en: "aug adds one wide shell of each kind that is there, on oxygen and on hydrogen."
+    vi: "aug thêm một nhóm hàm rộng cho mỗi loại đang có, trên oxy và trên hydro."
+checks:
+  - in: {rung: 2, wide: 0}
+    out: {oxygen: 14, hydrogen: 5, water: 24, say: double}
+  - in: {rung: 3, wide: 0}
+    out: {oxygen: 30, hydrogen: 14, water: 58, say: step}
+  - in: {rung: 4, wide: 0}
+    out: {oxygen: 55, hydrogen: 30, water: 115, say: step}
+  - in: {rung: 5, wide: 0}
+    out: {oxygen: 91, hydrogen: 55, water: 201, say: large}
+  - in: {rung: 2, wide: 1}
+    out: {oxygen: 23, hydrogen: 9, water: 41, say: wide}
+  - in: {rung: 3, wide: 1}
+    out: {oxygen: 46, hydrogen: 23, water: 92, say: wide}
+  - in: {rung: 5, wide: 1}
+    out: {oxygen: 127, hydrogen: 80, water: 287, say: wide}

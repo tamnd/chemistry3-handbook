@@ -1,0 +1,1 @@
+- Fixed: T6 Chapter 8 after the second reading: the four digits of the report are now a number that the record of test 2.1 gives (0.7275), the letter to the dairy no longer promises more than a tube could reach at one chance (45 to 60 percent), and the tops of two smearing tubes stand at 0.99 and 0.28 of the mean.

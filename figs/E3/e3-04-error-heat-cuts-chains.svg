@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-error-heat-cuts-chains from figs/E3/e3-04-error-heat-cuts-chains.py, function cuts; fig:egg-error-cuts -->
-<metadata id="m3-figure">{"name": "e3-04-error-heat-cuts-chains", "source": "figs/E3/e3-04-error-heat-cuts-chains.py", "function": "cuts", "labels": ["fig:egg-error-cuts"], "sha256": "01008bc5b536703bd8bf2cc21e9bbf0fec8d1a02263c53a5a04e8b72e597e62b", "kind": "drawing", "alt": "Left, crossed out: a pair of scissors and three chains, each cut to three pieces, with eighteen ends. Right, with a hook: the same three chains are whole and tied to each other at four places, with six ends."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-error-heat-cuts-chains", "source": "figs/E3/e3-04-error-heat-cuts-chains.py", "function": "cuts", "labels": ["fig:egg-error-cuts"], "sha256": "bdac65a2e06dcc586b03a15c272643c580c3edc37313ae3a5031750f3fd24a8e", "kind": "drawing", "alt": "Left, crossed out: a pair of scissors and three chains, each cut to three pieces, with eighteen ends. Right, with a hook: the same three chains are whole and tied to each other at four places, with six ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

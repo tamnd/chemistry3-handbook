@@ -30,9 +30,9 @@ chbFigure("walk-along-the-gene", (function () {
       } else out += text(X(h) - 9, y + 4, "5\u2032", "end");
       for (k = h; k < n; k++) out += tile(X(k), y, GENE[k].replace("T", "U"));
       out += text(X(n - 1) + 9, y + 4, "3\u2032", "start");
-      out += text(12, 24, (vi ? "bản tin: " : "message: ") + n + (vi ? " chữ" : n === 1 ? " letter" : " letters"), "start") + text(W - 12, 24, vi ? "máy đi sang phải \u2192" : "the machine goes to the right \u2192", "end");
+      out += text(12, 24, (vi ? "lời nhắn: " : "message: ") + n + (vi ? " chữ" : n === 1 ? " letter" : " letters"), "start") + text(W - 12, 24, vi ? "máy đi sang phải \u2192" : "the machine goes to the right \u2192", "end");
       out += text(X(first) - 21, TOP + 4, "5\u2032", "end") + text(X(first) - 21, LOW + 6 + 0.7 * gap(first), "3\u2032", "end") + text(X(first + SHOW - 1) + 9, TOP + 4, "3\u2032", "start") + text(X(first + SHOW - 1) + 9, LOW + 4, "5\u2032", "start");
-      [[PRINTED, vi ? "mạch in trong sách" : "printed strand", 12], [READ, vi ? "mạch được đọc" : "read strand", 162], [RNA, vi ? "bản tin" : "message", 292]].forEach(function (e) {
+      [[PRINTED, vi ? "mạch được in" : "printed strand", 12], [READ, vi ? "mạch được đọc" : "read strand", 162], [RNA, vi ? "lời nhắn" : "message", 292]].forEach(function (e) {
         out += '<line x1="' + e[2] + '" x2="' + (e[2] + 20) + '" y1="250" y2="250" stroke-width="4" ' + mix("stroke", e[0]) + "/>" + text(e[2] + 26, 254, e[1], "start");
       });
       return out;

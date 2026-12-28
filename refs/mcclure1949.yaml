@@ -1,0 +1,15 @@
+key: mcclure1949
+type: article
+authors: [Donald S. McClure]
+title: "Triplet-Singlet Transitions in Organic Molecules. Lifetime Measurements of the Triplet State"
+journal: "The Journal of Chemical Physics"
+volume: "17"
+issue: "10"
+pages: "905-913"
+year: 1949
+doi: 10.1063/1.1747085
+accessed: 2026-12-28
+open: false
+note: "Only the abstract read, in the record of Crossref."
+uses:
+  P9/04: "The range of the lifetimes of triplets, and the square of the spin-orbit energy of the halogen."

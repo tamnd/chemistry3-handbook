@@ -1,0 +1,63 @@
+# P10, chapter 11. Atoms for 100 splits against the mass number, uranium-235 with slow neutrons. The numbers are those of
+# data/P10/split-yields/extract/mass-numbers.csv, from the data service of the International Atomic Energy Agency. The partner is what 236 leaves
+# when two or three neutrons fly free. The still picture is p10-11-two-hump-yields in figs/P10/p10-11-pieces.py.
+inputs:
+  - key: mass
+    label: {en: "Mass number of the piece", vi: "Số khối của mảnh"}
+    min: 75
+    max: 158
+    step: 1
+    start: 95
+readout:
+  - key: here
+    label: {en: "Atoms for 100 splits", vi: "Số nguyên tử cho 100 lần phân hạch"}
+    digits: 3
+  - key: two
+    label: {en: "Partner, with two free neutrons", vi: "Mảnh kia, khi có hai neutron tự do"}
+    digits: 0
+  - key: three
+    label: {en: "Partner, with three free neutrons", vi: "Mảnh kia, khi có ba neutron tự do"}
+    digits: 0
+say:
+  light:
+    en: "This piece is on the light hump. Its partner is on the heavy one."
+    vi: "Mảnh này nằm ở bướu nhẹ. Mảnh kia nằm ở bướu nặng."
+  heavy:
+    en: "This piece is on the heavy hump. Its partner is on the light one."
+    vi: "Mảnh này nằm ở bướu nặng. Mảnh kia nằm ở bướu nhẹ."
+  half:
+    en: "Equal halves would be here. In ten thousand splits, about one gives a piece with this mass number."
+    vi: "Hai nửa bằng nhau sẽ ở đây. Trong mười nghìn lần phân hạch, khoảng một lần cho mảnh có số khối này."
+  between:
+    en: "Between the humps lies the valley. Near its middle the yield is five hundred times smaller than on top."
+    vi: "Giữa hai bướu là thung lũng. Gần chính giữa, hiệu suất nhỏ hơn trên đỉnh năm trăm lần."
+  outside:
+    en: "On the outer side of a hump. The partner is on the outer side of the other one."
+    vi: "Ở phía ngoài của một bướu. Mảnh kia nằm ở phía ngoài của bướu còn lại."
+checks:
+  - in: {mass: 75}
+    out: {here: 0.00083, two: 159, three: 158, say: outside}
+  - in: {mass: 84}
+    out: {here: 0.99822, two: 150, three: 149, say: outside}
+  - in: {mass: 85}
+    out: {here: 1.32675, two: 149, three: 148, say: light}
+  - in: {mass: 95}
+    out: {here: 6.54515, two: 139, three: 138, say: light}
+  - in: {mass: 104}
+    out: {here: 1.87435, two: 130, three: 129, say: light}
+  - in: {mass: 105}
+    out: {here: 0.94693, two: 129, three: 128, say: between}
+  - in: {mass: 117}
+    out: {here: 0.01231, two: 117, three: 116, say: half}
+  - in: {mass: 129}
+    out: {here: 0.70608, two: 105, three: 104, say: between}
+  - in: {mass: 130}
+    out: {here: 1.77877, two: 104, three: 103, say: heavy}
+  - in: {mass: 139}
+    out: {here: 6.39275, two: 95, three: 94, say: heavy}
+  - in: {mass: 149}
+    out: {here: 1.05373, two: 85, three: 84, say: heavy}
+  - in: {mass: 150}
+    out: {here: 0.65111, two: 84, three: 83, say: outside}
+  - in: {mass: 158}
+    out: {here: 0.00194, two: 76, three: 75, say: outside}

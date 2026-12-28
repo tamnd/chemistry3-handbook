@@ -10,26 +10,26 @@ inputs:
     start: 507
 readout:
   - key: steady
-    label: {en: "Steady voltage, always 0.160 of it", vi: "Điện áp không đổi, luôn bằng 0,160 lần"}
+    label: {en: "Steady voltage, always 0.160 of it", vi: "Điện áp không đổi, luôn bằng 0,160 lần biên độ ấy"}
     unit: "V"
     digits: 1
   - key: middle
-    label: {en: "Mass over charge at the tip of the triangle", vi: "Khối lượng trên điện tích ở đỉnh tam giác"}
+    label: {en: "Mass over charge at the tip of the triangle", vi: "Khối lượng trên điện tích ở cái đỉnh của tam giác"}
     unit: ""
     digits: 0
 say:
   none:
     en: "None of the three ions is left. The rods let another mass pass now."
-    vi: "Không còn ion nào trong ba ion. Lúc này bốn thanh cho một khối lượng khác đi qua."
+    vi: "Không còn ion nào trong ba ion. Lúc này bốn thanh cho một ion có khối lượng khác đi qua."
   only138:
     en: "Only 138 is left. The two heavier ions have hit a rod."
-    vi: "Chỉ còn ion 138. Hai ion nặng hơn đã chạm vào thanh."
+    vi: "Chỉ còn lại ion 138. Hai ion nặng hơn đã đập vào thanh."
   only195:
     en: "Only 195 is left. The lighter ion is lost on the side, and the heavier one above or below."
-    vi: "Chỉ còn ion 195. Ion nhẹ hơn bị mất ở hai bên, còn ion nặng hơn bị mất ở trên hay dưới."
+    vi: "Chỉ còn lại ion 195. Ion nhẹ hơn bị mất ở hai bên, còn ion nặng hơn bị mất ở phía trên hay phía dưới."
   only250:
     en: "Only 250 is left. The two lighter ions have hit a rod."
-    vi: "Chỉ còn ion 250. Hai ion nhẹ hơn đã chạm vào thanh."
+    vi: "Chỉ còn lại ion 250. Hai ion nhẹ hơn đã đập vào thanh."
 # From the Python program of the still pictures, with 60 steps for each swing.
 checks:
   - in: {volt: 507}

@@ -26,16 +26,16 @@ The bar of all that goes in, cut three times. First the excess, then the atoms w
 
 ::: definition def:cta-rme (Reaction mass efficiency) {lean="none: a definition, with nothing to prove"}
 The **reaction mass efficiency** is the mass of the product divided by the mass of all reagents that went in, solvent and water not counted:
-$$ \mathrm{RME} = \frac{m_\mathrm{P}}{m_\mathrm{in}}. $$ {#eq:cta-rme}
+$$ \mathrm{RME} = \frac{m_\mathrm{P}}{m_\text{in}}. $$ {#eq:cta-rme}
 :::
 
 ::: proposition prop:cta-three-factors (Three cuts, one number) {lean="none: a product of three quotients of masses, shown in the text in three lines"}
-Let $m_\mathrm{eq}$ be the mass of the reagents that the equation asks for when the limiting reagent is used up, and let $m_\mathrm{in}$ be the mass that went in. Then
-$$ \mathrm{RME} = \frac{m_\mathrm{eq}}{m_\mathrm{in}} \times \mathrm{AE} \times Y. $$ {#eq:cta-three-factors}
+Let $m_\mathrm{eq}$ be the mass of the reagents that the equation asks for when the limiting reagent is used up, and let $m_\text{in}$ be the mass that went in. Then
+$$ \mathrm{RME} = \frac{m_\mathrm{eq}}{m_\text{in}} \times \mathrm{AE} \times Y. $$ {#eq:cta-three-factors}
 All three factors lie between 0 and 1.
 :::
 
-Why is this so? Go backwards from the product. The promised mass is $m_\mathrm{eq} \times \mathrm{AE}$, because AE is the share of the equation's mass that has a place in the product. The real mass is the promised one times $Y$. So $m_\mathrm{P} = m_\mathrm{eq} \times \mathrm{AE} \times Y$, and dividing by $m_\mathrm{in}$ gives the formula. Nothing in it is chemistry. It is a chain of three shares.
+Why is this so? Go backwards from the product. The promised mass is $m_\mathrm{eq} \times \mathrm{AE}$, because AE is the share of the equation's mass that has a place in the product. The real mass is the promised one times $Y$. So $m_\mathrm{P} = m_\mathrm{eq} \times \mathrm{AE} \times Y$, and dividing by $m_\text{in}$ gives the formula. Nothing in it is chemistry. It is a chain of three shares.
 
 ::: example ex:cta-one-step (What the driver takes away)
 The reaction from the beginning has a yield of 95 percent and an atom economy of 40 percent. No reagent is in excess. How much goes in for one kilogram, and how much goes into the bin?
@@ -43,7 +43,7 @@ The reaction from the beginning has a yield of 95 percent and an atom economy of
 A guess first. Is it less than one kilogram of waste, or more?
 
 *The sum.* The first factor is 1. So
-$$ \mathrm{RME} = 1 \times 0.40 \times 0.95 = 0.38, \qquad m_\mathrm{in} = \frac{1.00\ \text{kg}}{0.38} = 2.63\ \text{kg}. $$
+$$ \mathrm{RME} = 1 \times \qty{0.40}{} \times \qty{0.95}{} = \qty{0.38}{}, \qquad m_\text{in} = \frac{\qty{1.00}{}\ \text{kg}}{\qty{0.38}{}} = \qty{2.63}{}\ \text{kg}. $$
 One kilogram is product, so 1.63 kg are waste.
 
 *Look back.* If the yield were perfect, $1/0.40 = 2.50$ kg would go in, and still 1.50 kg would be waste. The chemist's five percent cost 0.13 kg. The equation costs the other 1.50. So the chemist may be proud of the 95 percent, and the driver is right about the bin.
@@ -57,7 +57,7 @@ Here is a trap in which good chemists walk. Somebody finds a new reaction with a
 In A + B → P + W, one mole of A weighs 100 g, B 50 g, P 120 g and W 30 g. The chemist takes two moles of B for each mole of A. The yield is 90 percent. Find each cut and the reaction mass efficiency.
 
 *The sum.* The equation asks for $100 + 50 = 150$ g, and $100 + 100 = 200$ g went in.
-$$ \mathrm{RME} = \frac{150}{200} \times \frac{120}{150} \times 0.90 = 0.75 \times 0.80 \times 0.90 = 0.54. $$
+$$ \mathrm{RME} = \frac{150}{200} \times \frac{120}{150} \times \qty{0.90}{} = \qty{0.75}{} \times \qty{0.80}{} \times \qty{0.90}{} = \qty{0.54}{}. $$
 
 *Check it on the scale.* $0.90 \times 120 = 108$ g of product come from 200 g. And $108/200 = 0.54$.
 

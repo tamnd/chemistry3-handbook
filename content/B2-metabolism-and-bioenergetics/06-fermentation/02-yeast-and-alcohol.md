@@ -57,7 +57,7 @@ Now you can answer the question of the opening page. The ethanol is good fuel, b
 *How much CO₂ and how much ethanol can come from 10 g of glucose at most?*
 
 *Solution.* The molar mass of glucose is 180.16 g/mol, so 10 g are 0.0555 mol. By @eq:fer-alcohol they give 0.111 mol of each product:
-$$ 0.111 \times 44.01 = \qty{4.9}{g}\ \text{of CO}_2, \qquad 0.111 \times 46.07 = \qty{5.1}{g}\ \text{of ethanol}. $$
+$$ \qty{0.111}{} \times \qty{44.01}{} = \qty{4.9}{g}\ \text{of CO}_2, \qquad \qty{0.111}{} \times \qty{46.07}{} = \qty{5.1}{g}\ \text{of ethanol}. $$
 A mole of gas fills 24.79 L at 25 °C and 1 bar. So the CO₂ fills $0.111 \times 24.79 = \qty{2.8}{L}$.
 
 *Check.* 4.9 g and 5.1 g are 10.0 g. No atom is missing. The water in @eq:fer-alcohol belongs to the phosphate that goes onto ADP, and not to the sugar.

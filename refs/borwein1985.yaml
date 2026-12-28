@@ -1,0 +1,14 @@
+key: borwein1985
+type: article
+authors: [David Borwein, Jonathan M. Borwein, Keith F. Taylor]
+title: "Convergence of lattice sums and Madelung's constant"
+journal: "Journal of Mathematical Physics"
+volume: 26
+number: "11"
+year: 1985
+pages: "2999-3009"
+doi: 10.1063/1.526675
+open: false
+note: "Only the abstract was read. Some simple ways of adding converge and some do not. A sum over growing balls does not converge for the NaCl type."
+uses:
+  M2/06: "That the sum over growing balls has no end value."

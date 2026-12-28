@@ -28,10 +28,10 @@ chbFigure("add-an-impurity", (function () {
       out.push(text("num", X0 - 6, FLOOR + 4, "0", "end"), text("num", X0 - 6, Y(top) + 4, t.num(top, 1), "end"));
       out.push('<path fill="none" stroke-width="2.4" stroke-linejoin="round" ' + ink("stroke", "#1D4ED8") + ' d="' + path + '"/>');
       out.push('<path fill="none" stroke-width="1.4" stroke-dasharray="2 4" ' + ink("stroke", "#334155") + ' d="M' + X(PURE).toFixed(1) + " " + (TOP - 6) + "V" + FLOOR + '"/>');
-      out.push(text("lab", X1, TOP - 12, vi ? "nguyên chất" : "pure", "end"));
+      out.push(text("lab", X1, TOP - 12, vi ? "tinh khiết" : "pure", "end"));
       out.push('<circle fill="none" stroke-width="2" ' + ink("stroke", "#C2410C") + ' cx="' + X(m.half).toFixed(1) + '" cy="' + Y(top / 4).toFixed(1) + '" r="6"/>');
       out.push(text("lab", X(m.half) - 12, Y(top / 4) - 8, vi ? "chảy một nửa" : "half melted", "end"));
-      out.push(text("lab", 8, 18, vi ? "phần chảy ra khi tăng thêm 1 K" : "share that melts for one kelvin more", "start"));
+      out.push(text("lab", 8, 18, vi ? "phần chảy thêm khi tăng 1 K" : "share that melts for one kelvin more", "start"));
       out.push(text("lab", (X0 + X1) / 2, FLOOR + 38, vi ? "nhiệt độ, K" : "temperature, K"), text("lab", X1, FLOOR + 38, vi ? "mô hình" : "model", "end"));
       return out.join("");
     },

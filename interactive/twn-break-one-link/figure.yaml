@@ -1,0 +1,48 @@
+# T4, chapter 13. An invented town of eight firms. A firm stops when at least one thing that it needs has no source left.
+# 1 ammonia plant, 2 acid plant, 3 power station, 4 urea works, 5 drinks works, 6 paper mill, 7 greenhouses, 8 board works. rest = 0: all run.
+# second = 1: the power station feeds the steam net as well. The still picture is figs/T4/t4-13-break-one-link, with rest = 1 and second = 1.
+inputs:
+  - key: rest
+    label: {en: "Which firm rests (0: none)", vi: "Xưởng nào nghỉ (0: không xưởng nào)"}
+    min: 0
+    max: 8
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Second source of steam (0: no, 1: yes)", vi: "Nguồn hơi nước thứ hai (0: không, 1: có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: stops
+    label: {en: "Others that must stop", vi: "Số xưởng khác phải dừng"}
+    digits: 0
+say:
+  none:
+    en: "All eight firms run."
+    vi: "Cả tám xưởng đều chạy."
+  quiet:
+    en: "Nobody else must stop. At most somebody loses a customer."
+    vi: "Không ai khác phải dừng. Cùng lắm có nơi mất một khách hàng."
+  one:
+    en: "One other firm must stop."
+    vi: "Một xưởng khác phải dừng."
+  many:
+    en: "Several others must stop, although nothing is broken in them."
+    vi: "Nhiều xưởng khác phải dừng, dù bên trong chúng không hỏng gì."
+checks:
+  - in: {rest: 0, second: 1}
+    out: {stops: 0, say: none}
+  - in: {rest: 1, second: 1}
+    out: {stops: 2, say: many}
+  - in: {rest: 1, second: 0}
+    out: {stops: 2, say: many}
+  - in: {rest: 2, second: 1}
+    out: {stops: 1, say: one}
+  - in: {rest: 2, second: 0}
+    out: {stops: 3, say: many}
+  - in: {rest: 3, second: 1}
+    out: {stops: 1, say: one}
+  - in: {rest: 6, second: 0}
+    out: {stops: 0, say: quiet}

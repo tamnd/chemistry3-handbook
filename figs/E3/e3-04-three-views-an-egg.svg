@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-04-three-views-an-egg from figs/E3/e3-04-three-views-an-egg.py, function views; fig:egg-three-views -->
-<metadata id="m3-figure">{"name": "e3-04-three-views-an-egg", "source": "figs/E3/e3-04-three-views-an-egg.py", "function": "views", "labels": ["fig:egg-three-views"], "sha256": "1c6af61c3fd908714a37368f1a7d1c25230dc75541cc9b81ee8f9c8b473bf288", "kind": "three-views", "alt": "Three panels. First, a glass with a clear liquid and a glass with a white solid. Second, three folded balls above, and below the same three chains opened and tied to a net. Third, a line of stiffness against temperature that is flat, rises a little near 60 degrees Celsius and much more above 75 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-three-views-an-egg", "source": "figs/E3/e3-04-three-views-an-egg.py", "function": "views", "labels": ["fig:egg-three-views"], "sha256": "3efb918c908548b078591d0ba4fb7e1b2687f3122a30a1ca6524db3a996673d7", "kind": "three-views", "alt": "Three panels. First, a glass with a clear liquid and a glass with a white solid. Second, three folded balls above, and below the same three chains opened and tied to a net. Third, a line of stiffness against temperature that is flat, rises a little near 60 degrees Celsius and much more above 75 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+key: wikipediadiffusionless2026
+type: web
+title: "Diffusionless transformation"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Diffusionless_transformation"
+accessed: 2026-12-28
+open: true
+note: "Changes in which each atom moves by less than the distance to its neighbour, and the names military and civilian of Frank and Christian. The papers that the page cites were not opened."
+uses:
+  M2/14: "Atoms that move together and atoms that move one by one."

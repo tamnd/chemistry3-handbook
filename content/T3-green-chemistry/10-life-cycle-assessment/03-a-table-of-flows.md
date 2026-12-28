@@ -56,7 +56,7 @@ How much electricity and how much steel must be made for one product?
 *And so on.* Each round adds much less than the one before. After four rounds the first two digits behind the point stand still: 5.68 kWh and 0.557 kg.
 
 *A second way.* Let $x$ be all the kilowatt hours and $y$ all the kilograms of steel. The two rows of the table say
-$$ 0.90\,x - 2.0\,y = 4.0, \qquad y = 0.50 + 0.010\,x. $$ {#eq:lca-loop}
+$$ \qty{0.90}{}\,x - \qty{2.0}{}\,y = \qty{4.0}{}, \qquad y = \qty{0.50}{} + \qty{0.010}{}\,x. $$ {#eq:lca-loop}
 Put the second into the first: $0.90\,x - 1.0 - 0.020\,x = 4.0$, so $x = 5.0/0.88 = 5.68$ and $y = 0.557$.
 
 *Look back.* Both ways give the same numbers. The first shows what happens, and the second is shorter. It took one line to jump over infinitely many rounds.

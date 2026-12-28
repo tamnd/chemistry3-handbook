@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-05-noise-of-two-ways from figs/A3/a3-05-noise-of-two-ways.py, function fig; fig:glw-noise-two-ways -->
-<metadata id="m3-figure">{"name": "a3-05-noise-of-two-ways", "source": "figs/A3/a3-05-noise-of-two-ways.py", "function": "fig", "labels": ["fig:glw-noise-two-ways"], "sha256": "d0fa928eb950f0fc501e895bf6947ac02a2a2e1faa29d143514fdcc11e2fab17", "kind": "graph", "alt": "A graph with both axes in powers of ten, the concentration of quinine from 0.001 to 50 milligrams in a litre and the error of one reading from 0.01 percent to 10,000 percent. The grey line for the colour falls from 1,300 percent to 0.04 percent. The blue line for the glow lies far lower on the left, at 2 percent, and falls to 0.05 percent. The two meet near 25 milligrams."}</metadata>
+<metadata id="m3-figure">{"name": "a3-05-noise-of-two-ways", "source": "figs/A3/a3-05-noise-of-two-ways.py", "function": "fig", "labels": ["fig:glw-noise-two-ways"], "sha256": "850d3cb51334c607bb3ea7f243ab6898bfa02452524c2bcc3188f556e9f8dec0", "kind": "graph", "alt": "A graph with both axes in powers of ten, the concentration of quinine from 0.001 to 50 milligrams in a litre and the error of one reading from 0.01 percent to 10,000 percent. The grey line for the colour falls from 1,300 percent to 0.04 percent. The blue line for the glow lies far lower on the left, at 2 percent, and falls to 0.05 percent. The two meet near 25 milligrams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -170,23 +170,19 @@
 <use xlink:href="#glyph-0-0" x="46.356" y="88.883"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="32.177" y="63.203"/>
-<use xlink:href="#glyph-0-3" x="35.878" y="63.203"/>
+<use xlink:href="#glyph-0-2" x="33.504" y="63.203"/>
+<use xlink:href="#glyph-0-3" x="37.204" y="63.203"/>
+<use xlink:href="#glyph-0-0" x="38.955" y="63.203"/>
+<use xlink:href="#glyph-0-0" x="42.655" y="63.203"/>
+<use xlink:href="#glyph-0-0" x="46.356" y="63.203"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="38.949" y="63.203"/>
-<use xlink:href="#glyph-0-0" x="42.65" y="63.203"/>
-<use xlink:href="#glyph-0-0" x="46.35" y="63.203"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="28.477" y="38.013"/>
-<use xlink:href="#glyph-0-0" x="32.177" y="38.013"/>
-<use xlink:href="#glyph-0-3" x="35.878" y="38.013"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="38.949" y="38.013"/>
-<use xlink:href="#glyph-0-0" x="42.65" y="38.013"/>
-<use xlink:href="#glyph-0-0" x="46.35" y="38.013"/>
+<use xlink:href="#glyph-0-2" x="29.803" y="38.013"/>
+<use xlink:href="#glyph-0-0" x="33.504" y="38.013"/>
+<use xlink:href="#glyph-0-3" x="37.204" y="38.013"/>
+<use xlink:href="#glyph-0-0" x="38.955" y="38.013"/>
+<use xlink:href="#glyph-0-0" x="42.655" y="38.013"/>
+<use xlink:href="#glyph-0-0" x="46.356" y="38.013"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="174.317" y="212.653"/>

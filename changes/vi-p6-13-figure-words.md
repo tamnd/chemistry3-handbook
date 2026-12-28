@@ -1,0 +1,1 @@
+- Fixed: two moving figures of P6 Chapter 13 use the same Vietnamese words as the pages.

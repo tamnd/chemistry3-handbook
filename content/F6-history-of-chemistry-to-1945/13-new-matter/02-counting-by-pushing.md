@@ -31,9 +31,9 @@ You dissolve one gram of rubber in one litre, at 25 °C. What is the pressure if
 
 One gram in a litre is $c = 1000$ g/m³, and $T = 298$ K.
 
-$$\Pi_{\text{chain}} = \frac{1000 \times 8.314 \times 298}{100{,}000} = 25 \text{ Pa}$$
+$$\Pi_{\text{chain}} = \frac{1000 \times \qty{8.314}{} \times 298}{\qty{100000}{}} = 25 \text{ Pa}$$
 
-$$\Pi_{\text{pieces}} = \frac{1000 \times 8.314 \times 298}{68.1} = 36{,}400 \text{ Pa}$$
+$$\Pi_{\text{pieces}} = \frac{1000 \times \qty{8.314}{} \times 298}{\qty{68.1}{}} = \qty{36400}{} \text{ Pa}$$
 
 How high would the liquid stand? One millimetre of water presses with 9.8 Pa. So the chains lift it by 2.5 mm. The pieces lift it by 3.7 metres, through the ceiling of the laboratory.
 
@@ -55,7 +55,7 @@ Here comes the point where I would have sided with the critics. Suppose your rub
 ::: example ex:nmt-one-percent (One percent of dirt)
 Count particles, in millimoles. The 990 mg of chains with 100,000 g/mol give $990/100{,}000 = 0.0099$ mmol. The 10 mg of small stuff give $10/100 = 0.1$ mmol. Together it is 0.11 mmol. The pipe knows only the count, so it reports
 
-$$M = \frac{1000 \text{ mg}}{0.11 \text{ mmol}} = 9100 \text{ g/mol}.$$
+$$M = \frac{1000 \text{ mg}}{\qty{0.11}{} \text{ mmol}} = 9100 \text{ g/mol}.$$
 
 *Check:* one percent of dirt has made ten out of eleven particles. The true chains are eleven times as heavy as the answer. A measured molecular weight of this kind is a *mean*, and in this mean each particle has one vote. The small ones are many, and so they win every vote.
 :::

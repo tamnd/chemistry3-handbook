@@ -24,10 +24,10 @@ def draw(c):
         lines(x, y, ks)
     x, y = 8.05, 4.2                                               # phenanthrene: the third ring sits beside the end of the row
     six(x, y, (0, 2, 4))
-    six(x + w, y, (1, 5))
+    six(x + w, y, (4,))
     six(x + 1.5 * w, y + 1.5 * r, (0, 2, 4))
-    for k, ks in enumerate(((0, 2, 4), (1, 4), (1, 5))):           # anthracene
-        six(10.9 + k * w, 4.45, ks if k != 2 else (1, 3, 5))
+    for k, ks in enumerate(((0, 2, 4), (0, 4), (0, 4))):           # anthracene
+        six(10.9 + k * w, 4.45, ks)
     for x, name, m, b in ((1.75, "benzene", "5.5", "80.1"), (4.9, "ortho-xylene", "$-25.4$", "143.9"), (8.5, "phenanthrene", "99", "336"), (11.68, "anthracene", "216", "340")):
         words(c, x, 2.65, name)
         words(c, x, 1.75, "melts at " + m if not m.startswith("$") else "melts at " + m, colour=MASS)

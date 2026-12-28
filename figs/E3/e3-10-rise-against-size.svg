@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-rise-against-size from figs/E3/e3-10-graphs.py, function rise_size; fig:yol-rise-size -->
-<metadata id="m3-figure">{"name": "e3-10-rise-against-size", "source": "figs/E3/e3-10-graphs.py", "function": "rise_size", "labels": ["fig:yol-rise-size"], "sha256": "ea5d45e7be5fd9cf70092b79fd52f27b6d6194a2c73e6d943b1116a58201e3dc", "kind": "graph", "alt": "A straight rising line. Across: the diameter of the drop from 0.3 to 30 micrometres, in steps of ten. Upward: the way in an hour from 0.001 to 10 centimetres, in steps of ten. Dots at 1 micrometre and 0.016, 3 micrometres and 0.14, 10 micrometres and 1.6 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-rise-against-size", "source": "figs/E3/e3-10-graphs.py", "function": "rise_size", "labels": ["fig:yol-rise-size"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "graph", "alt": "A straight rising line. Across: the diameter of the drop from 0.3 to 30 micrometres, in steps of ten. Upward: the way in an hour from 0.001 to 10 centimetres, in steps of ten. Dots at 1 micrometre and 0.016, 3 micrometres and 0.14, 10 micrometres and 1.6 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

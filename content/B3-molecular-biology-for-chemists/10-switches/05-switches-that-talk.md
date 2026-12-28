@@ -57,7 +57,7 @@ Try $a = 3.73$. Then $b = 4/(1 + 13.9) = 0.27$, and back again $a = 4/(1 + 0.072
 
 There is a third pair, $a = b = 1.38$. It does not last. Start a little beside it, at $a = 2$, and compute $b$, then $a$ from this $b$, and so on:
 
-$$ a:\quad 2 \to 2.44 \to 3.00 \to 3.45 \to \dots \to 3.73 . $$
+$$ a:\quad 2 \to \qty{2.44}{} \to \qty{3.00}{} \to \qty{3.45}{} \to \dots \to \qty{3.73}{} . $$
 
 *A small lead grows until one gene has won.*
 

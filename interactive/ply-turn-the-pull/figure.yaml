@@ -1,0 +1,64 @@
+# M3, chapter 12. Four sheets of carbon threads in resin, each turned by the same angle against the one before. The modulus of the stack in its plane is computed with the classical
+# theory of laminates from the four elastic numbers of one sheet (chamis1978: 210, 7.3 and 5.15 GPa and 0.26), as if a mirror image of the stack lay below it, so that it does not
+# warp. The best and the worst direction are searched in steps of 5 degrees. The still picture is figs/M3/m3-12-plies-that-cross.py.
+inputs:
+  - key: turn
+    label: {en: "Turn from sheet to sheet / °", vi: "Góc xoay giữa hai lớp kề nhau / °"}
+    min: 0
+    max: 90
+    step: 15
+    start: 45
+  - key: pull
+    label: {en: "Direction of the pull / °", vi: "Hướng kéo / °"}
+    min: 0
+    max: 175
+    step: 5
+    start: 0
+readout:
+  - key: here
+    label: {en: "Modulus along this pull", vi: "Môđun theo hướng kéo này"}
+    unit: "GPa"
+    digits: 1
+  - key: best
+    label: {en: "In the best direction", vi: "Theo hướng tốt nhất"}
+    unit: "GPa"
+    digits: 1
+  - key: worst
+    label: {en: "In the worst direction", vi: "Theo hướng kém nhất"}
+    unit: "GPa"
+    digits: 1
+say:
+  even:
+    en: "The curve is a circle. Turn the pull as you like: the stack has no weak side in its plane."
+    vi: "Đường cong là một hình tròn. Cứ xoay hướng kéo tuỳ ý: tấm ghép không có hướng yếu trong mặt phẳng của nó."
+  along:
+    en: "Many threads lie along this pull or close to it. They carry it."
+    vi: "Nhiều sợi nằm dọc theo hướng kéo này hoặc gần như thế. Chính chúng chịu tải."
+  some:
+    en: "A part of the threads lies near this pull. The stack is good here, but it has a better direction."
+    vi: "Một phần sợi nằm gần hướng kéo này. Ở đây tấm ghép khá cứng, nhưng còn hướng khác tốt hơn."
+  resin:
+    en: "Hardly any thread lies near this direction. The soft resin decides."
+    vi: "Hầu như không có sợi nào nằm gần hướng này. Phần nhựa mềm quyết định."
+# A second calculation: the matrix of one sheet is turned, inverted, added over the four sheets and inverted again.
+checks:
+  - in: {turn: 0, pull: 0}
+    out: {here: 210, best: 210, worst: 7.3, say: along}
+  - in: {turn: 0, pull: 45}
+    out: {here: 11.9959175636, best: 210, worst: 7.3, say: resin}
+  - in: {turn: 0, pull: 90}
+    out: {here: 7.3, best: 210, worst: 7.3, say: resin}
+  - in: {turn: 90, pull: 0}
+    out: {here: 108.872684397, best: 108.872684397, worst: 18.8480156703, say: along}
+  - in: {turn: 90, pull: 45}
+    out: {here: 18.8480156703, best: 108.872684397, worst: 18.8480156703, say: resin}
+  - in: {turn: 45, pull: 20}
+    out: {here: 76.7036317106, best: 76.7036317106, worst: 76.7036317106, say: even}
+  - in: {turn: 15, pull: 20}
+    out: {here: 155.368128603, best: 155.368128603, worst: 8.89431872141, say: along}
+  - in: {turn: 30, pull: 135}
+    out: {here: 26.2857194605, best: 103.11223444, worst: 26.2857194605, say: resin}
+  - in: {turn: 60, pull: 60}
+    out: {here: 60.0199458146, best: 110.031783321, worst: 59.9885621167, say: along}
+  - in: {turn: 75, pull: 35}
+    out: {here: 76.5237409942, best: 96.2829515903, worst: 37.8557393506, say: along}

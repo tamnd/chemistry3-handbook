@@ -1,0 +1,45 @@
+# M2, chapter 11. Hops over a hill with 1e13 tries in a second, a round model: hops = 1e13 exp(-e/kT). The still picture is m2-11-tries-and-hops in figs/M2/m2-11-hills.py.
+inputs:
+  - key: e
+    label: {en: "Height of the hill in eV", vi: "Độ cao của đồi, eV"}
+    min: 0.1
+    max: 1.2
+    step: 0.05
+    start: 0.8
+  - key: t
+    label: {en: "Temperature in K", vi: "Nhiệt độ, K"}
+    min: 300
+    max: 1200
+    step: 50
+    start: 600
+readout:
+  - key: tries
+    label: {en: "Tries for one hop, as a power of ten", vi: "Số lần thử cho một bước nhảy, dưới dạng luỹ thừa của mười"}
+    digits: 1
+  - key: hops
+    label: {en: "Hops in one second, as a power of ten", vi: "Số bước nhảy trong một giây, dưới dạng luỹ thừa của mười"}
+    digits: 1
+  - key: kt
+    label: {en: "The energy kT", vi: "Năng lượng kT"}
+    unit: "meV"
+    digits: 0
+say:
+  rare:
+    en: "Less than one hop in a second. For an ion that tries ten million million times in a second, this is a long wait."
+    vi: "Chưa đến một bước nhảy trong một giây. Với một ion thử mười triệu triệu lần mỗi giây thì đó là chờ rất lâu."
+  busy:
+    en: "Many hops in a second, but nearly all tries still fail. A little more heat or a slightly lower hill changes the number a lot."
+    vi: "Có nhiều bước nhảy trong một giây, nhưng hầu hết các lần thử vẫn thất bại. Nóng hơn một chút hay đồi thấp hơn một chút cũng làm con số đổi rất nhiều."
+  fast:
+    en: "At least one try in a thousand is a hop. This is how ions move in the solids of Section 11.4."
+    vi: "Cứ nhiều nhất một nghìn lần thử là có một bước nhảy. Ion trong các chất rắn của mục 11.4 chuyển động như vậy."
+# Computed with a second program. By hand for 0.8 eV and 600 K: 0.8/0.0517040 = 15.4727, divided by 2.302585 is 6.7197.
+checks:
+  - in: {e: 0.8, t: 600}
+    out: {tries: 6.719704451531997, hops: 6.280295548468003, kt: 51.703998, say: busy}
+  - in: {e: 0.8, t: 300}
+    out: {tries: 13.439408903063994, hops: -0.4394089030639936, kt: 25.851999, say: rare}
+  - in: {e: 0.1, t: 300}
+    out: {tries: 1.6799261128829992, hops: 11.320073887117001, kt: 25.851999, say: fast}
+  - in: {e: 0.4, t: 1000}
+    out: {tries: 2.015911335459599, hops: 10.984088664540401, kt: 86.17333, say: fast}

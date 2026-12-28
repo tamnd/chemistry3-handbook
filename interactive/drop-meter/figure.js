@@ -7,6 +7,9 @@ chbFigure("drop-meter", (function () {
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
 
   function at(x) { return Math.round(100 * x) / 100; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -37,7 +40,7 @@ chbFigure("drop-meter", (function () {
       out.push('<line x1="28" x2="28" y1="' + FLOOR + '" y2="' + at(FLOOR - h) + '" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>');
       [FLOOR, FLOOR - h].forEach(function (y) { out.push('<line x1="23" x2="33" y1="' + at(y) + '" y2="' + at(y) + '" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>'); });
       out.push('<text class="lab" x="16" y="' + at(Math.max(22, FLOOR - h - 10)) + '">' + words[1] + " " + v.height.toFixed(2) + " mm</text>");
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

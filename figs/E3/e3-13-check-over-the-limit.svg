@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-13-check-over-the-limit from figs/E3/e3-13-limits.py, function over; fig:enm-check-over -->
-<metadata id="m3-figure">{"name": "e3-13-check-over-the-limit", "source": "figs/E3/e3-13-limits.py", "function": "over", "labels": ["fig:enm-check-over"], "sha256": "b70ac5f4e71059601c0bfa87ebd480fb63eec91eb494cbad462ca3fa1b7fd39b", "kind": "graph", "alt": "A bar for each of 31 days, the intake in milligrams for each kilogram. Most bars are between 3 and 20. On day 17 the bar reaches 46. A line at 40 is the limit. The mean of all days is 11."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-check-over-the-limit", "source": "figs/E3/e3-13-limits.py", "function": "over", "labels": ["fig:enm-check-over"], "sha256": "0a20797453ceacb2853e391e566474beae5c33f0188c226f0b7bf613fc068833", "kind": "graph", "alt": "A bar for each of 31 days, the intake in milligrams for each kilogram. Most bars are between 3 and 20. On day 17 the bar reaches 46. A line at 40 is the limit. The mean of all days is 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

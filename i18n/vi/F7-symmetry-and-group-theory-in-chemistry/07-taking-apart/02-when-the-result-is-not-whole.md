@@ -35,7 +35,7 @@ Một bài toán, ba chỗ nhầm, và các kết quả. Dòng màu xanh lá là
 :::
 
 ::: figure fig:apt-line {fig=f7-07-fraction-tells-the-error width=1}
-Cũng những kết quả ấy trên một trục số. Kết quả đúng nằm ngay trên vạch của các số nguyên. Hãy nhìn khoảng cách đến vạch gần nhất: một phần hai khi nhầm ở các phép gương, một phần ba khi nhầm ở các phép quay.
+Vẫn những kết quả ấy, trên một trục số. Kết quả đúng nằm ngay trên vạch của các số nguyên. Hãy nhìn khoảng cách đến vạch gần nhất: một phần hai khi nhầm ở các phép gương, một phần ba khi nhầm ở các phép quay.
 :::
 
 ## Phân số cho bạn biết điều gì {#sec:apt-which-class}
@@ -50,7 +50,7 @@ trong đó $\chi_i$ là đặc biểu của hàng $i$ cho lớp này. Với ammo
 | $C_3$ | $\tfrac13$ | $\tfrac13$ | $-\tfrac13$ |
 | $\sigma_\mathrm{v}$ | $\tfrac12$ | $-\tfrac12$ | 0 |
 
-Phần hai ở $\mathrm{A_1}$ và $\mathrm{A_2}$ cùng một số nguyên ở $\mathrm{E}$ chỉ vào các phép gương. Phần ba chỉ vào các phép quay. Phần sáu chỉ vào con số đầu tiên, và con số này thì bạn đếm lại được ngay: nó là số hướng.
+Mẫu số 2 ở $\mathrm{A_1}$ và $\mathrm{A_2}$, cùng một số nguyên ở $\mathrm{E}$, cho biết chỗ nhầm nằm ở các phép gương. Mẫu số 3 cho biết chỗ nhầm nằm ở các phép quay. Mẫu số 6 cho biết nó nằm ở con số đầu tiên, và con số này thì bạn đếm lại được ngay: nó là số hướng.
 
 ::: figure fig:apt-repair {fig=f7-07-repair-shop width=0.85}
 Một dãy số cho ba nguyên tử hydrogen của ammonia, mỗi nguyên tử có ba mũi tên. Công thức cho những phần ba. Một trong ba con số bị sai.

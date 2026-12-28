@@ -12,7 +12,7 @@ One trap has to be avoided. When a current goes from metal into liquid, somethin
 
 Write your prediction before you start: with nine parts of water the vinegar conducts ______ as well, because ______. With the salt it conducts ______ times as well, because ______.
 
-::: lab lab:mob-far-and-thin (Far and thin) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, vinegar 220 mL 5 %, copper-strip 3 pieces, zinc-strip 1 piece, resistor 1 piece, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:mob-far-and-thin (Far and thin) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, vinegar 220 mL 5 %, copper-strip 3 pieces, zinc-strip 1 piece, resistor 1 piece, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You measure the conductivity of three liquids in one box. The whole lab takes about an hour, and the strips are in the liquid for less than that. Read the safety box to its end before you touch the strips.
 

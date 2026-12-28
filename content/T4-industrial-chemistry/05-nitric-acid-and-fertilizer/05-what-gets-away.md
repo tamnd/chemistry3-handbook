@@ -37,7 +37,7 @@ A model field. Green is the nitrogen in the harvest, and the broken line is what
 | Fertilizer, kg N per hectare | In the harvest, kg N | Use efficiency | Surplus, kg N |
 | --- | --- | --- | --- |
 | 0 | 25 | | |
-| 50 | 54 | 107 % | −4 |
+| 50 | 53.7 | 107 % | −3.7 |
 | 100 | 73 | 73 % | 27 |
 | 200 | 96 | 48 % | 104 |
 | 300 | 106 | 35 % | 194 |

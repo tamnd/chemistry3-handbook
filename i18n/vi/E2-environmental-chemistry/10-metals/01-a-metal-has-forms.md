@@ -10,11 +10,11 @@ reviewed_by: ""
 
 Hãy lấy một gam thuỷ ngân và gửi nó vào thế giới theo bốn cách (@fig:hgm-four-forms).
 
-*Làm đá.* Trong chu sa, $\ce{HgS}$, mỗi nguyên tử thuỷ ngân nằm giữa các nguyên tử lưu huỳnh. Hầu như không có gì của nó đi vào nước. Những ngọn đồi đã giữ nó hàng triệu năm.
+*Dưới dạng đá.* Trong chu sa, $\ce{HgS}$, mỗi nguyên tử thuỷ ngân nằm giữa các nguyên tử lưu huỳnh. Hầu như không có gì của nó đi vào nước. Những ngọn đồi đã giữ nó hàng triệu năm.
 
-*Làm kim loại.* Chất lỏng màu bạc toả ra một thứ hơi gồm các nguyên tử riêng lẻ, $\ce{Hg}$. Gió có thể đưa chúng đi vòng quanh Trái Đất, và phổi hít chúng vào.
+*Dưới dạng kim loại.* Chất lỏng màu bạc toả ra một thứ hơi gồm các nguyên tử riêng lẻ, $\ce{Hg}$. Gió có thể đưa chúng đi vòng quanh Trái Đất, và phổi hít chúng vào.
 
-*Làm ion.* $\ce{Hg^2+}$ ở lại trong nước khi nó tìm được bạn liên kết, ví dụ chloride trong biển. Mưa rửa nó ra khỏi không khí. Trong bùn, nó gặp lại lưu huỳnh và lắng xuống.
+*Dưới dạng ion.* $\ce{Hg^2+}$ ở lại trong nước khi nó tìm được bạn liên kết, ví dụ chloride trong biển. Mưa rửa nó ra khỏi không khí. Trong bùn, nó gặp lại lưu huỳnh và lắng xuống.
 
 *Mang một nguyên tử carbon.* Trong $\ce{CH3Hg+}$, một nhóm methyl nắm lấy thuỷ ngân. Dạng này gắn vào lưu huỳnh của protein, và vì thế nó theo thức ăn đi từ con vật này sang con vật khác.
 
@@ -42,7 +42,7 @@ Cái gì làm dạng thay đổi? Trong chương này bạn sẽ gặp bốn cá
 Ba nguyên tố của chúng ta đứng ở đâu? @fig:hgm-table cho thấy điều đó. Thuỷ ngân và chì là kim loại nặng ở chu kì sáu. Arsenic đứng cao hơn và lệch về bên phải. Nó là á kim, và tên của chương này không hợp với nó lắm. Chúng tôi giữ nó ở đây, vì trong đất và nước nó làm đúng như hai nguyên tố kia: không gì phân huỷ được nó, và dạng của nó quyết định nó đi đâu.
 
 ::: figure fig:hgm-table {fig=e2-10-metals-on-the-table width=1}
-Ba nguyên tố của chương này, và sắt, thứ quyết định về một trong ba. Các hàng nhỏ gọi tên những dạng mà bạn sẽ gặp. Vẽ từ bảng tuần hoàn của bộ sách này.
+Ba nguyên tố của chương này, và sắt, thứ quyết định số phận của một trong ba. Các hàng nhỏ gọi tên những dạng mà bạn sẽ gặp. Vẽ từ bảng tuần hoàn của bộ sách này.
 :::
 
 | Nguyên tố | Một dạng ở lại | Một dạng di chuyển | Cái gì mở cửa |
@@ -64,7 +64,7 @@ Trước hết hãy đoán: đó là một lượng vết, nên có lẽ vài tr
 
 Phép tính. $n = 10\times 10^{-6}\ \mathrm{g} / 74{,}9\ \mathrm{g/mol} = 1{,}33\times 10^{-7}$ mol. Nhân với $6{,}022\times 10^{23}$ thì được $8{,}0\times 10^{16}$ nguyên tử.
 
-*Điều này có nghĩa là:* trong mỗi mililít có tám mươi triệu triệu nguyên tử arsenic. Thế mà cứ mỗi nguyên tử ấy lại có khoảng 400 triệu phân tử nước. Cả hai câu đều đúng, và câu nào đứng một mình cũng gây hiểu lầm. Vậy một con số như 10 µg/L không phải là cảm giác. Phải so nó với một phép đo xem nó làm gì với con người.
+*Điều này có nghĩa là:* trong mỗi mililít có tám mươi triệu triệu nguyên tử arsenic. Thế mà cứ mỗi nguyên tử ấy lại có khoảng 400 triệu phân tử nước. Cả hai câu đều đúng, và câu nào đứng một mình cũng gây hiểu lầm. Vậy đừng để cảm giác phán xét một con số như 10 µg/L. Phải so nó với một phép đo xem nó làm gì với con người.
 :::
 
 Từ *độc* cũng vướng đúng chỗ ấy. Thiếu lượng và thiếu dạng thì nó chẳng nói gì. Chúng tôi sẽ dùng nó kèm một con số, hoặc bỏ nó đi.

@@ -1,0 +1,11 @@
+key: wikipediaeddycurrent2026
+type: web
+title: "Eddy current"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Eddy_current"
+accessed: 2026-12-28
+open: true
+note: "The loss by eddy currents in a thin sheet grows with the square of the thickness, of the frequency and of the flux density."
+uses:
+  M3/08: "Why a core is cut into sheets."

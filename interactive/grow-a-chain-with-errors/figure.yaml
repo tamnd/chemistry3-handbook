@@ -1,0 +1,51 @@
+# I3, chapter 12. Two chains that grow with the same errors (sec:zng-two-stories). A fixed list of random numbers, so that both chains meet the same chance.
+# The still picture is figs/I3/i3-12-errors.py, the list stands in figs/I3/_i3_12.py. A unit goes in wrong when its number is smaller than the chance.
+inputs:
+  - key: n
+    label: {en: "Units in the chain", vi: "Số đơn vị trong mạch"}
+    min: 2
+    max: 24
+    step: 1
+    start: 8
+  - key: e
+    label: {en: "Chance of an error", vi: "Xác suất sai"}
+    unit: "%"
+    min: 0
+    max: 30
+    step: 5
+    start: 10
+readout:
+  - key: errors
+    label: {en: "Wrong units", vi: "Số đơn vị vào sai"}
+    digits: 0
+  - key: rings
+    label: {en: "Letters r, the rings decide", vi: "Số chữ r khi hai vòng quyết định"}
+    digits: 0
+  - key: last
+    label: {en: "Letters r, the last unit decides", vi: "Số chữ r khi đơn vị cuối quyết định"}
+    digits: 0
+say:
+  none:
+    en: "No error so far. The two chains are the same, and nobody can say who chose."
+    vi: "Chưa có lỗi nào. Hai mạch giống nhau, và không ai nói được bên nào đã chọn."
+  same:
+    en: "An error has just come, or the numbers are equal by accident. Go on by one unit."
+    vi: "Một lỗi vừa xuất hiện, hoặc hai số bằng nhau do tình cờ. Hãy thêm một đơn vị nữa."
+  differ:
+    en: "Above, the chain goes back after an error, with two letters r. Below, it goes on on the new side, with one letter r."
+    vi: "Ở trên, sau một lỗi mạch quay về phía cũ, với hai chữ r. Ở dưới, mạch đi tiếp ở phía mới, với một chữ r."
+checks:
+  - in: {n: 3, e: 10}
+    out: {errors: 0, rings: 0, last: 0, say: none}
+  - in: {n: 6, e: 10}
+    out: {errors: 1, rings: 1, last: 1, say: same}
+  - in: {n: 7, e: 10}
+    out: {errors: 1, rings: 2, last: 1, say: differ}
+  - in: {n: 24, e: 10}
+    out: {errors: 2, rings: 4, last: 2, say: differ}
+  - in: {n: 24, e: 20}
+    out: {errors: 5, rings: 10, last: 5, say: differ}
+  - in: {n: 24, e: 30}
+    out: {errors: 7, rings: 10, last: 7, say: differ}
+  - in: {n: 12, e: 30}
+    out: {errors: 4, rings: 5, last: 4, say: differ}

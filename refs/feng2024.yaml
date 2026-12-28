@@ -1,0 +1,14 @@
+key: feng2024
+type: article
+authors: [Huasheng Feng, Changxiu Li, Junling Zhou, Xiaofan Zhang, Shuxuan Tang, Xiangya Xu, Zhihui Song]
+title: "Experimental and Theoretical Insights into the Effect of Dioldibenzoate Isomers on the Performance of Polypropylene Catalysts"
+journal: "Polymers"
+year: 2024
+volume: "16"
+number: "4"
+pages: "559"
+doi: "10.3390/polym16040559"
+open: true
+note: "Read in part, for the computed gaps between the two faces. CC BY 4.0."
+uses:
+  I3/12: "Computed gaps between the two faces of propene and the measured share of ordered chains."

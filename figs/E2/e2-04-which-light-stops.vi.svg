@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-04-which-light-stops from figs/E2/e2-04-layer.py, function through; fig:ozn-which-light -->
-<metadata id="m3-figure">{"name": "e2-04-which-light-stops", "source": "figs/E2/e2-04-layer.py", "function": "through", "labels": ["fig:ozn-which-light"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "Share of the light that gets through against the wavelength from 250 to 350 nm. With 300 DU the curve is zero up to 290 nm, 23 percent at 305 nm and nearly 100 percent at 340 nm. With 100 DU it rises earlier and is 61 percent at 305 nm. Bands are named UV-C below 280, UV-B from 280 to 315 and UV-A above."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-which-light-stops", "source": "figs/E2/e2-04-layer.py", "function": "through", "labels": ["fig:ozn-which-light"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "Share of the light that gets through against the wavelength from 250 to 350 nm. With 300 DU the curve is zero up to 290 nm, 23 percent at 305 nm and nearly 100 percent at 340 nm. With 100 DU it rises earlier and is 61 percent at 305 nm. Bands are named UV-C below 280, UV-B from 280 to 315 and UV-A above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

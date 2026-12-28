@@ -1,0 +1,15 @@
+key: jiang2018
+type: article
+authors: [Yi Jiang, Zhen Chen, Yimo Han, Pratiti Deb, Hui Gao, Saien Xie, Prafull Purohit, Mark W. Tate, Jiwoong Park, Sol M. Gruner, Veit Elser, David A. Muller]
+title: "Electron ptychography of 2D materials to deep sub-ångström resolution"
+journal: Nature
+volume: 559
+pages: 343-349
+year: 2018
+doi: 10.1038/s41586-018-0298-5
+url: https://arxiv.org/abs/1801.04630
+accessed: 2026-12-28
+open: true
+note: "Only the abstract of the preprint was read. It gives 0.39 angstroms for the new method at 80 keV, and about 0.47 angstroms as the best of corrected lenses at 300 keV."
+uses:
+  M3/03: "How small a distance the best electron microscopes tell apart."

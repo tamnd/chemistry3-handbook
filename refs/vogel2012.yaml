@@ -1,0 +1,15 @@
+key: vogel2012
+type: article
+authors: [Diana Vogel, Christian Spiel, Yuri Suchorski, Adriana Trinchero, Robert Schlögl, Henrik Grönbeck, Günther Rupprechter]
+title: "Local Catalytic Ignition during CO Oxidation on Low-Index Pt and Pd Surfaces: A Combined PEEM, MS, and DFT Study"
+journal: Angewandte Chemie International Edition
+volume: 51
+issue: 40
+year: 2012
+pages: 10041-10044
+doi: 10.1002/anie.201204031
+accessed: 2026-12-28
+open: true
+note: "Open under CC BY 2.5, text read through Europe PMC (PMC3482928); no picture is taken from it. Read: the ignition of the reaction on three kinds of palladium grains at 417, 423 and 432 K, the way back, the loop when the carbon monoxide is changed at a fixed temperature, and the sentence that between the two edges the foil is in the high or the low state 'depending on the prehistory'. The pressures are about ten billionths of the air, and the authors call the effect purely kinetic."
+uses:
+  T6/05: "A measured loop with two states, in which heat plays no part."

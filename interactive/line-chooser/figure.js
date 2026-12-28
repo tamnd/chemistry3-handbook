@@ -1,7 +1,7 @@
 /* A3, chapter 6: the line of zinc and one neighbour in the band of one slit, and a second line of zinc as the test; see figure.yaml. */
 chbFigure("line-chooser", (function () {
   // the places in pm from the line of zinc at 213.856 nm (Method 200.7 for copper, the database of NIST for the other two)
-  var NEAR = [{ en: "copper", vi: "đồng", off: -3 }, { en: "nickel", vi: "niken", off: 2 }, { en: "iron", vi: "sắt", off: 3 }];
+  var NEAR = [{ en: "copper", vi: "đồng", off: -3 }, { en: "nickel", vi: "nickel", off: 2 }, { en: "iron", vi: "sắt", off: 3 }];
   var WIDE = 10, BAND = 35, X0 = 14, X1 = 232, Y0 = 186, Y1 = 34, TOP = 4, BLUE = "#1D4ED8", ORANGE = "#B45309";
 
   function bell(x, at) { return Math.exp(-4 * Math.LN2 * Math.pow((x - at) / WIDE, 2)); }

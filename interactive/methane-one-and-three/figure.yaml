@@ -36,22 +36,22 @@ readout:
 say:
   one:
     en: "All signs are equal. At 120 and at 240 degrees the cloud is the same as before. This row has one member."
-    vi: "Mọi dấu đều giống nhau. Ở 120 và 240 độ, đám mây giống như trước. Hàng này có một thành viên."
+    vi: "Mọi dấu đều giống nhau. Ở 120 và 240 độ, đám mây vẫn như cũ. Hàng này có một thành viên."
   start:
     en: "This is one of the three clouds of the level. Two hydrogen atoms have plus, two have minus. Turn it."
-    vi: "Đây là một trong ba đám mây của mức này. Hai nguyên tử hydro có dấu cộng, hai có dấu trừ. Hãy quay nó."
+    vi: "Đây là một trong ba đám mây của mức này. Hai nguyên tử hydrogen có dấu cộng, hai có dấu trừ. Hãy quay nó."
   way:
     en: "Half way: the atoms stand beside their old places. Turn on to 120 or 240 degrees."
-    vi: "Đang ở giữa đường: các nguyên tử nằm lệch chỗ cũ. Hãy quay tiếp đến 120 hoặc 240 độ."
+    vi: "Đang ở giữa đường: các nguyên tử đứng lệch chỗ cũ. Hãy quay tiếp đến 120 hoặc 240 độ."
   x:
     en: "The atoms stand on old places, and the cloud is now the one along x. The move has carried one member into another."
-    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo x. Phép quay đã đưa một thành viên thành một thành viên khác."
+    vi: "Các nguyên tử đứng ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo x. Phép quay đã đưa thành viên này thành thành viên khác."
   y:
     en: "The atoms stand on old places, and the cloud is now the one along y. The move has carried one member into another."
-    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo y. Phép quay đã đưa một thành viên thành một thành viên khác."
+    vi: "Các nguyên tử đứng ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo y. Phép quay đã đưa thành viên này thành thành viên khác."
   z:
     en: "The atoms stand on old places, and the cloud is now the one along z. The move has carried one member into another."
-    vi: "Các nguyên tử nằm ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo z. Phép quay đã đưa một thành viên thành một thành viên khác."
+    vi: "Các nguyên tử đứng ở các chỗ cũ, và đám mây bây giờ là đám mây dọc theo z. Phép quay đã đưa thành viên này thành thành viên khác."
 checks:
   - in: {orbital: 1, go: 0, turn: 0, tilt: 0}
     out: {electrons: 2, cost: 23, say: one}

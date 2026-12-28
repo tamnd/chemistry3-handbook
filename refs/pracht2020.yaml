@@ -1,0 +1,14 @@
+key: pracht2020
+type: article
+authors: [Philipp Pracht, Fabian Bohle, Stefan Grimme]
+title: "Automated exploration of the low-energy chemical space with fast quantum chemical methods"
+journal: Physical Chemistry Chemical Physics
+volume: 22
+number: "14"
+pages: "7169-7192"
+year: 2020
+doi: "10.1039/c9cp06869d"
+open: false
+note: "Only the abstract was read."
+uses:
+  Q2/07: "A search for shapes with GFN2-xTB that pushes the molecule out of the valleys that it knows."

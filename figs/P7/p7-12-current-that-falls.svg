@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-12-current-that-falls from figs/P7/p7-12-current-that-falls.py, function falls; fig:pou-current-that-falls -->
-<metadata id="m3-figure">{"name": "p7-12-current-that-falls", "source": "figs/P7/p7-12-current-that-falls.py", "function": "falls", "labels": ["fig:pou-current-that-falls"], "sha256": "15a31c0dafc1c7ea412287d4a6b398f861e2f5509c970770c3082d8c233fc4b7", "kind": "graph", "alt": "Two graphs of current density on a scale of powers of ten against potential. Left, invented: a rise to 10, a steep fall to 0.1 and a flat part. Right, measured on stainless steel: from 0.01 at 0.35 volts a slow rise to about 3 at 1.1 volts and then a jump over 40."}</metadata>
+<metadata id="m3-figure">{"name": "p7-12-current-that-falls", "source": "figs/P7/p7-12-current-that-falls.py", "function": "falls", "labels": ["fig:pou-current-that-falls"], "sha256": "99fe4017f8b9287aa8d896d295017d9bbc2447234592b686345e9f0743ee1586", "kind": "graph", "alt": "Two graphs of current density on a scale of powers of ten against potential. Left, invented: a rise to 10, a steep fall to 0.1 and a flat part. Right, measured on stainless steel: from 0.01 at 0.35 volts a slow rise to about 3 at 1.1 volts and then a jump over 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -282,14 +282,14 @@
 <use xlink:href="#glyph-1-18" x="97.613" y="36.141"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="52.012" y="87.634"/>
-<use xlink:href="#glyph-1-15" x="56.095" y="87.634"/>
-<use xlink:href="#glyph-1-2" x="59.919" y="87.634"/>
-<use xlink:href="#glyph-1-5" x="62.742" y="87.634"/>
-<use xlink:href="#glyph-1-25" x="65.164" y="87.634"/>
+<use xlink:href="#glyph-1-6" x="63.287" y="152.177"/>
+<use xlink:href="#glyph-1-15" x="67.37" y="152.177"/>
+<use xlink:href="#glyph-1-2" x="71.194" y="152.177"/>
+<use xlink:href="#glyph-1-5" x="74.018" y="152.177"/>
+<use xlink:href="#glyph-1-25" x="76.439" y="152.177"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="69.541" y="87.634"/>
+<use xlink:href="#glyph-1-3" x="80.817" y="152.177"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="123.894" y="122.828"/>

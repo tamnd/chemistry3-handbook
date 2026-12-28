@@ -30,7 +30,7 @@ Books write the cake equation with the mass of cake for each square metre or wit
 
 ## Where it goes
 
-The dryer and the cake are the last two machines of this volume. Chapter 12 writes the small balances of all chapters as one equation, and there the front in a bed comes back. Volume P8 asks how a crystal is born at all. Volume F2 has the filter and the crystals of the laboratory, with the hands in the picture. Volume T1 has the pans and the wet air.
+Chapter 12 has the last two machines of this volume, the membrane and the bed that catches a gas. There the front in a bed comes back, and you compute the lowest price of any separation. Volume P8 asks how a crystal is born at all. Volume F2 has the filter and the crystals of the laboratory, with the hands in the picture. Volume T1 has the pans and the wet air.
 
 ## Other books
 

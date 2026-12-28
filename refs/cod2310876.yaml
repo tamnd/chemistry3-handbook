@@ -1,0 +1,11 @@
+key: cod2310876
+type: web
+title: "Crystallography Open Database, entry 2310876: nickel with four carbon monoxide"
+publisher: Crystallography Open Database
+year: 1952
+url: https://www.crystallography.net/cod/2310876.html
+accessed: 2026-12-28
+open: true
+note: "From J. Ladell, B. Post and I. Fankuchen, Acta Crystallographica 5, 1952, pages 795 to 800."
+uses:
+  I3/03: "The shape of the molecule and its distances, nickel to carbon 182.1 to 182.4 pm, computed from the record."

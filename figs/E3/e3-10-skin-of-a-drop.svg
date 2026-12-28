@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-skin-of-a-drop from figs/E3/e3-10-drops.py, function skin; fig:yol-skin -->
-<metadata id="m3-figure">{"name": "e3-10-skin-of-a-drop", "source": "figs/E3/e3-10-drops.py", "function": "skin", "labels": ["fig:yol-skin"], "sha256": "3f9da3ffdc2b8b12da0c0f5030560c86636ef823d151298f17c0d6b39104b3dc", "kind": "particles", "alt": "Left, the curved border between yellow oil below and blue water above. Molecules of lecithin stand on it, each with a round head in the water and two zigzag tails in the oil. A red chain of protein winds along the border with loops into the water and into the oil. Right, two yellow drops with red skins touch and are flat there, with a thin blue film between the skins."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-skin-of-a-drop", "source": "figs/E3/e3-10-drops.py", "function": "skin", "labels": ["fig:yol-skin"], "sha256": "c1ba7b9961d261e67409df3edbf15668a6fdc4ba23441b5dd5b203ded5bb34a4", "kind": "particles", "alt": "Left, the curved border between yellow oil below and blue water above. Molecules of lecithin stand on it, each with a round head in the water and two zigzag tails in the oil. A red chain of protein winds along the border with loops into the water and into the oil. Right, two yellow drops with red skins touch and are flat there, with a thin blue film between the skins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

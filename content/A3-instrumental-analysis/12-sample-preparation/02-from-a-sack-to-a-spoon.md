@@ -28,7 +28,7 @@ The three spoons of @fig:pre-three-spoons do not agree, and nobody has made a mi
 One grain in a hundred is dark. By how much does a spoon with 1,000 grains scatter, and one with 10,000?
 
 In the first spoon ten dark grains are expected, and
-$$ \sqrt{\frac{0.99}{10}} = 0.31 . $$
+$$ \sqrt{\frac{\qty{0.99}{}}{10}} = \qty{0.31}{} . $$
 In the second one a hundred are expected, and $\sqrt{0.99/100} = 0.10$. So the first spoon has an error of 31 percent, and the second one of 10 percent.
 
 *Is it sensible?* Ten times the grains give an error that is $\sqrt{10} = 3.2$ times smaller. Compare this with the drops on two roofs, or with the photons of a weak lamp. Whatever comes in single pieces scatters by the root of its number.

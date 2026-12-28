@@ -28,7 +28,7 @@ For carbon monoxide the heats give 4.6 J/(K mol) less than the spectrum [@kozlia
 *Which share?* @eq:lef-two-ends gives 4.68 for $x = 0.25$ and 4.58 for $x = 0.24$. So about a quarter lies the wrong way.
 
 *What does the wrong way cost?* Suppose that the molecules keep the Boltzmann factor down to some temperature, and then stop. At this moment there were three right ones for each wrong one, so $\mathrm{e}^{-\varepsilon/(kT)} = \tfrac13$ and $\varepsilon = kT\ln3$. The crystal melts at 68 K [@linstrom2026], so they stopped below this. For one mole the price is at most
-$$ RT\ln3 = \qty{8.3145}{J/(K mol)}\times\qty{68}{K}\times1.0986 = \qty{621}{J/mol}. $$
+$$ RT\ln3 = \qty{8.3145}{J/(K mol)}\times\qty{68}{K}\times\qty{1.0986}{} = \qty{621}{J/mol}. $$
 
 *Look back.* This is a small price. On a warm day $RT$ is four times as large. At 10 K the same price would leave less than one wrong molecule in a thousand, *if* the molecules could still turn.
 :::
@@ -65,7 +65,7 @@ The time that the molecules of ice need to turn round, against the temperature. 
 
 ::: example ex:lef-how-long (Twenty years at 72 K)
 The points of @fig:lef-frozen-or-rest follow a Boltzmann factor with a hill of 0.256 eV, or 24.7 kJ/mol [@buckingham2017]. From 102 K down to 72 K the time grows by
-$$ \exp\left[\frac{\qty{24700}{J/mol}}{\qty{8.3145}{J/(K mol)}}\left(\frac{1}{\qty{72}{K}} - \frac{1}{\qty{102}{K}}\right)\right] = \mathrm{e}^{12.1} = 1.9\times10^5. $$
+$$ \exp\left[\frac{\qty{24700}{J/mol}}{\qty{8.3145}{J/(K mol)}}\left(\frac{1}{\qty{72}{K}} - \frac{1}{\qty{102}{K}}\right)\right] = \mathrm{e}^{\qty{12.1}{}} = \qty{1.9}{}\times10^5. $$
 So 4000 s become $7\times10^8$ s, or some twenty years. At 50 K it would be two billion years.
 
 *Look back.* This is the rule of the warm ice continued far into the cold, and there it may fail. But the size speaks for itself. A laboratory cools its ice within days. Somewhere near 100 K the molecules lose the race, and the crystal keeps the way that it had.

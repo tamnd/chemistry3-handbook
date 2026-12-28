@@ -1,0 +1,15 @@
+key: du2019
+type: article
+authors: [Jiaren Du, Olivier Q. De Clercq, Dirk Poelman]
+title: "Temperature dependent persistent luminescence: Evaluating the optimum working temperature"
+journal: "Scientific Reports"
+volume: "9"
+pages: "10517"
+year: 2019
+doi: 10.1038/s41598-019-46889-z
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0."
+uses:
+  P9/99: "An open question at the end."
+  P9/04: "The mechanism of light from traps was still under discussion in 2019."

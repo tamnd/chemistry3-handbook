@@ -13,3 +13,5 @@ open: true
 note: "Tells how the lowest water activity of life was found. A mould germinated at 0.605 after four months, and Aspergillus penicillioides divided at 0.585. Read as the open full text of Europe PMC, PMC6618284, and compared again on 2026-12-28."
 uses:
   E3/01: "The lowest water activity at which a cell was seen to divide."
+  E3/14: "The driest mould, for the milestone page."
+  E3/00: "The table of the lowest water activity: the driest microbe."

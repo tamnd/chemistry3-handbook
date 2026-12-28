@@ -1,0 +1,33 @@
+# INVENTED, made by fetch.py with a fixed seed. Nobody measured it.
+# P and Q are the two sources, at (14, 10) and (-18, -8) mm from the middle of a ring of 40 mm
+pair,origin
+1,Q
+2,P
+3,Q
+4,Q
+5,P
+6,Q
+7,chance
+8,Q
+9,P
+10,P
+11,Q
+12,Q
+13,P
+14,P
+15,Q
+16,Q
+17,P
+18,P
+19,P
+20,chance
+21,P
+22,chance
+23,P
+24,P
+25,P
+26,chance
+27,P
+28,P
+29,chance
+30,Q

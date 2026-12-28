@@ -1,0 +1,54 @@
+# T3, chapter 9. The worth of a yes and the worth of a no, from how well a test finds harm, how well it clears the harmless, and how
+# rare harm is. finds and clears are shares in percent; rare is the number of harmful molecules in a hundred. The worth of a yes is
+# finds*s / (finds*s + (1-clears)*(1-s)) with s = rare/100; the worth of a no is clears*(1-s) / (clears*(1-s) + (1-finds)*s). The
+# still picture is figs/T3/t3-09-value-of-a-yes.py.
+inputs:
+  - key: finds
+    label: {en: "Finds, of 100 harmful, how many", vi: "Tìm ra bao nhiêu trong 100 có hại"}
+    min: 50
+    max: 100
+    step: 5
+    start: 80
+  - key: clears
+    label: {en: "Clears, of 100 harmless, how many", vi: "Cho qua bao nhiêu trong 100 vô hại"}
+    min: 50
+    max: 100
+    step: 5
+    start: 80
+  - key: rare
+    label: {en: "Harmful in a hundred", vi: "Số có hại trong một trăm"}
+    min: 1
+    max: 50
+    step: 1
+    start: 10
+readout:
+  - key: yesworth
+    label: {en: "A yes is worth", vi: "Giá trị của câu có"}
+    unit: "%"
+    digits: 0
+  - key: noworth
+    label: {en: "A no is worth", vi: "Giá trị của câu không"}
+    unit: "%"
+    digits: 0
+say:
+  weak:
+    en: "Harm is rare or the test is dull, so most alarms are false: a yes is weak, and marks a molecule only for a closer look."
+    vi: "Cái hại hiếm hoặc phép thử kém, nên phần lớn báo động là giả: câu có thì yếu, và chỉ đánh dấu một phân tử để xem kĩ hơn."
+  fair:
+    en: "A yes now carries real weight, but it is still a question, not a verdict."
+    vi: "Giờ câu có đã có sức nặng thật, nhưng nó vẫn là một câu hỏi, không phải phán quyết."
+  strong:
+    en: "Harm is common or the test is sharp, so a yes is strong. This is the easy case."
+    vi: "Cái hại phổ biến hoặc phép thử tốt, nên câu có thì mạnh. Đây là trường hợp dễ."
+# From Python: right_alarms and its mirror for the worth of a no, rounded to whole percents.
+checks:
+  - in: {finds: 80, clears: 80, rare: 10}
+    out: {yesworth: 31, noworth: 97, say: weak}
+  - in: {finds: 90, clears: 95, rare: 10}
+    out: {yesworth: 67, noworth: 99, say: fair}
+  - in: {finds: 80, clears: 80, rare: 2}
+    out: {yesworth: 8, noworth: 99, say: weak}
+  - in: {finds: 80, clears: 80, rare: 50}
+    out: {yesworth: 80, noworth: 80, say: strong}
+  - in: {finds: 100, clears: 100, rare: 10}
+    out: {yesworth: 100, noworth: 100, say: strong}

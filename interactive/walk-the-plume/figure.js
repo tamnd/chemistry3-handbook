@@ -19,7 +19,7 @@ chbFigure("walk-the-plume", (function () {
   function soil(k, vi) {
     if (k >= -3.5) return vi ? "cát thô" : "coarse sand";
     if (k >= -4.5) return vi ? "cát" : "sand";
-    return k >= -5.5 ? (vi ? "cát mịn" : "fine sand") : (vi ? "đất bột" : "silt");
+    return k >= -5.5 ? (vi ? "cát mịn" : "fine sand") : (vi ? "đất bụi" : "silt");
   }
 
   return {
@@ -32,7 +32,7 @@ chbFigure("walk-the-plume", (function () {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k, wide = 5 + 27 * Math.sqrt(v.years / 50), drop = 1.6 * v.slope;
       out += '<path fill="none" stroke-width="2.2" ' + ink("stroke", BLUE) + ' d="M' + X0 + " " + 34 + "L" + X1 + " " + t.f2(34 + drop) + '"/>';
       out += '<path class="tick" fill="none" stroke-dasharray="3 3" d="M' + X0 + " 34H" + X1 + '"/>';
-      out += text("num", X0, 22, vi ? "mực nước ngầm, vẽ dốc hơn thật" : "water table, drawn steeper than it is", "start");
+      out += text("num", X0, 22, vi ? "mặt nước ngầm, vẽ dốc hơn thật" : "water table, drawn steeper than it is", "start");
       out += text("num", X1, 22, soil(v.soil, vi), "end");
       out += '<rect x="' + X0 + '" y="106" width="' + (X1 - X0) + '" height="104" fill="#E8CFA0" fill-opacity="0.35"/>';
       out += tongue(m.water * 1000, wide * 1.4, BLUE, t) + tongue(m.solvent * 1000, wide, RED, t);

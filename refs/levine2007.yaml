@@ -1,0 +1,14 @@
+key: levine2007
+type: article
+authors: [Benjamin G. Levine, Todd J. Martínez]
+title: "Isomerization through conical intersections"
+journal: "Annual Review of Physical Chemistry"
+volume: 58
+number: 1
+year: 2007
+pages: 613-634
+doi: 10.1146/annurev.physchem.57.032905.104612
+open: false
+note: "A picture with two states and one angle is too small: at least two coordinates and three states are needed. We read the abstract."
+uses:
+  P9/09: "The limits of the picture with one angle."

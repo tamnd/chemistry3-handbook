@@ -4,12 +4,16 @@
 usage:
   python tools/changes.py check [--base COMMIT]
   python tools/changes.py join X.Y.Z [--date YYYY-MM-DD]
+  python tools/changes.py carry X.Y.Z --base COMMIT --release COMMIT
 
 A file changes/<number or branch>.md has one line for each change, "- <Kind>: <text>", and nothing else. changes/README.md gives the kinds and an example.
 
 `check` fails on a file that is not right. With --base it also compares the work tree with that commit: the pull request adds or changes at least one note, and it does not edit the sections of CHANGELOG.md. A release is the one exception: it adds a section "## [X.Y.Z] - YYYY-MM-DD" to CHANGELOG.md and removes the notes.
 
 `join` moves the notes to a new section of CHANGELOG.md, under one heading for each kind, and removes the files.
+
+`carry` brings such a section to the work tree, which is a newer main. `--release` is the commit that `join` made and `--base` the commit before it. The
+section comes from the release, and the notes that the release used go away. A note whose text is no longer the one that the release used stays.
 """
 
 import argparse
@@ -91,6 +95,14 @@ def compare(root, base):
     return problems
 
 
+def insert(log, section):
+    """The log with a new section above the other ones."""
+    first = SECTION.search(log)
+    if first:
+        return log[:first.start()] + section + "\n" + log[first.start():]
+    return log.rstrip("\n") + "\n\n" + section
+
+
 def join(root, version, date):
     if not VERSION.match(version):
         raise SystemExit(f"changes: {version} is not a version as 0.1.2")
@@ -110,15 +122,44 @@ def join(root, version, date):
         if lines:
             parts += [f"### {kind}", "\n".join(lines)]
     section = "\n\n".join(parts) + "\n"
-    first = SECTION.search(log)
-    if first:
-        log = log[:first.start()] + section + "\n" + log[first.start():]
-    else:
-        log = log.rstrip("\n") + "\n\n" + section
-    path.write_text(log, encoding="utf-8")
+    path.write_text(insert(log, section), encoding="utf-8")
     for name in names(root):
         os.remove(os.path.join(root, FOLDER, name))
     print(f"{LOG} has the section {version} with {len(notes)} notes")
+
+
+def notes_at(root, commit):
+    """The files of the notes in a commit."""
+    files = git(root, "ls-tree", "--name-only", commit, f"{FOLDER}/").splitlines()
+    return [f for f in files if f != f"{FOLDER}/README.md"]
+
+
+def carry(root, version, base, release):
+    made = git(root, "show", f"{release}:{LOG}")
+    sections = list(SECTION.finditer(made))
+    k = next((k for k, m in enumerate(sections) if m.group(1) == version), None)
+    if k is None:
+        raise SystemExit(f"changes: {LOG} of {release} has no section for {version}")
+    end = sections[k + 1].start() if k + 1 < len(sections) else len(made)
+    path = pathlib.Path(root, LOG)
+    log = path.read_text(encoding="utf-8")
+    if f"## [{version}]" in log:
+        raise SystemExit(f"changes: {LOG} has a section for {version} already")
+    path.write_text(insert(log, made[sections[k].start():end].rstrip("\n") + "\n"), encoding="utf-8")
+    left = set(notes_at(root, release))
+    used = [f for f in notes_at(root, base) if f not in left]
+    kept = []
+    for name in used:
+        note = pathlib.Path(root, name)
+        if not note.exists():
+            continue
+        if note.read_text(encoding="utf-8") == git(root, "show", f"{base}:{name}"):
+            note.unlink()
+        else:
+            kept.append(name)
+    print(f"{LOG} has the section {version}, made from {len(used)} files")
+    for name in kept:
+        print(f"{name} has another text than the release used, so it stays for the next release")
 
 
 def main(argv=None):
@@ -131,9 +172,16 @@ def main(argv=None):
     j = sub.add_parser("join", help="move the notes to a section of CHANGELOG.md")
     j.add_argument("version")
     j.add_argument("--date", default=datetime.date.today().isoformat())
+    r = sub.add_parser("carry", help="bring the section of a release to a newer main")
+    r.add_argument("version")
+    r.add_argument("--base", required=True, help="the commit from which the release was made")
+    r.add_argument("--release", required=True, help="the commit of the release, with the joined notes")
     a = ap.parse_args(argv)
     if a.cmd == "join":
         join(a.root, a.version, a.date)
+        return 0
+    if a.cmd == "carry":
+        carry(a.root, a.version, a.base, a.release)
         return 0
     notes, problems = read(a.root)
     if a.base:

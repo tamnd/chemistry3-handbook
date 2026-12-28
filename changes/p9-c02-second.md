@@ -1,0 +1,1 @@
+- Fixed: P9 Chapter 2 gives the lifetime of quinine as the report prints it, 19.2 ns, says that the strength of the acid does not explain the 2.3 ns of another paper, and says how many hydrogen atoms were replaced in the study on heavy hydrogen.

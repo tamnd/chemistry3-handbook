@@ -42,7 +42,7 @@ The certificate of our bottle has a line that is easy to miss: "0.15 methyl grou
 
 ::: example ex:avg-count-the-ends (The chains from the ends)
 Suppose that nothing is branched and that both ends of each chain are $\ce{CH3}$. Then 0.15 methyl groups belong to 0.075 chains, and these have 100 carbon atoms. So one chain has $100/0.075 = 1333$ carbon atoms in the mean. A $\ce{CH2}$ weighs 14.027 g/mol, and
-$$ M_\mathrm{n} \approx 1333 \times 14.027 = 18{,}700 \text{ in g/mol.} $$
+$$ M_\mathrm{n} \approx 1333 \times \qty{14.027}{g/mol} = \qty{18700}{g/mol} . $$
 The gel column of @sec:avg-large-ones-first gave 18,310 for the same bottle. The two methods have nothing in common, and they agree within 2 percent.
 :::
 

@@ -8,7 +8,7 @@ inputs:
     step: 2
     start: 16
   - key: a
-    label: {en: "Acts done", vi: "Số bước đã làm"}
+    label: {en: "Acts done", vi: "Số động tác đã làm"}
     min: 0
     max: 44
     step: 1
@@ -29,22 +29,22 @@ readout:
 say:
   start:
     en: "The chain sits on its handle. Four acts make one round."
-    vi: "Mạch đã nằm trên tay cầm. Bốn bước làm thành một vòng."
+    vi: "Mạch đã nằm trên tay cầm. Bốn động tác làm thành một lượt."
   one:
     en: "Act 1. Two H went to FAD, a square tray. C2 and C3 have a double bond."
-    vi: "Bước 1. Hai H sang FAD, một khay vuông. Giữa C2 và C3 có liên kết đôi."
+    vi: "Động tác 1. Hai H sang FAD, một khay vuông. Giữa C2 và C3 có liên kết đôi."
   two:
     en: "Act 2. Water came. The OH sits on C3."
-    vi: "Bước 2. Nước vào. Nhóm OH nằm ở C3."
+    vi: "Động tác 2. Nước vào. Nhóm OH nằm ở C3."
   three:
     en: "Act 3. Two H went to NAD⁺, a round tray. C3 is a C=O now, and the chain can be cut beside it."
-    vi: "Bước 3. Hai H sang NAD⁺, một khay tròn. C3 bây giờ là C=O, và mạch có thể bị cắt ngay bên cạnh."
+    vi: "Động tác 3. Hai H sang NAD⁺, một khay tròn. C3 bây giờ là C=O, và mạch có thể bị cắt ngay bên cạnh."
   cut:
     en: "Act 4. An acetyl group is off. The shorter chain has a new handle, and act 1 can begin again."
-    vi: "Bước 4. Một nhóm acetyl đã rời ra. Mạch ngắn hơn có tay cầm mới, và bước 1 lại bắt đầu được."
+    vi: "Động tác 4. Một nhóm acetyl đã rời ra. Mạch ngắn hơn có tay cầm mới, và động tác 1 lại bắt đầu được."
   end:
     en: "Done. The last cut made two acetyl groups at one time, so there is one round less than there are pairs."
-    vi: "Xong. Lần cắt cuối cho hai nhóm acetyl cùng lúc, nên số vòng ít hơn số cặp một."
+    vi: "Xong. Nhát cắt cuối cho hai nhóm acetyl cùng lúc, nên số lượt ít hơn số cặp một đơn vị."
 checks:
   - in: {n: 16, a: 0}
     out: {c: 16.0, s: 0.0, o: 0.0, p: 0.0, say: start}

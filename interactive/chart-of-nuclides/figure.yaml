@@ -1,0 +1,59 @@
+# P10, chapter 2. The map of the nuclides from hydrogen to element 118, and a window of five by five squares that the reader moves. The colour is the way that the
+# table names first (data/P10/ground-states, way_1). The arrow leads to the new nucleus. The still picture is figs/P10/p10-02-maps.py.
+inputs:
+  - key: protons
+    label: {en: "Number of protons", vi: "Số proton"}
+    min: 1
+    max: 118
+    step: 1
+    start: 43
+  - key: neutrons
+    label: {en: "Number of neutrons", vi: "Số neutron"}
+    min: 0
+    max: 177
+    step: 1
+    start: 56
+readout:
+  - key: mass
+    label: {en: "Mass number", vi: "Số khối"}
+    unit: ""
+    digits: 0
+  - key: ratio
+    label: {en: "Neutrons for each proton", vi: "Số neutron trên một proton"}
+    unit: ""
+    digits: 2
+say:
+  stable:
+    en: "Black: nobody has seen this nuclide change."
+    vi: "Đen: chưa ai thấy nuclit này biến đổi."
+  beta:
+    en: "Blue: a neutron becomes a proton. The step goes up and to the left."
+    vi: "Xanh dương: một neutron biến thành proton. Bước đi lên trên và sang trái."
+  capture:
+    en: "Violet: a proton becomes a neutron. The step goes down and to the right."
+    vi: "Tím: một proton biến thành neutron. Bước đi xuống dưới và sang phải."
+  alpha:
+    en: "Yellow: a helium nucleus leaves. The step goes down by two and left by two."
+    vi: "Vàng: một hạt nhân helium bay ra. Bước đi xuống hai ô và sang trái hai ô."
+  rare:
+    en: "Green: the table names a rarer way first."
+    vi: "Xanh lục: bảng số liệu nêu trước tiên một kiểu biến đổi hiếm hơn."
+  unnamed:
+    en: "Grey: the table has this nuclide and names no way."
+    vi: "Xám: bảng số liệu có nuclit này nhưng không nêu kiểu biến đổi."
+  empty:
+    en: "The table has no nuclide here. Move back to the coloured band."
+    vi: "Bảng số liệu không có nuclit nào ở đây. Hãy quay về dải có màu."
+checks:
+  - in: {protons: 43, neutrons: 56}
+    out: {mass: 99, ratio: 1.30232558140, say: beta}
+  - in: {protons: 92, neutrons: 146}
+    out: {mass: 238, ratio: 1.58695652174, say: alpha}
+  - in: {protons: 26, neutrons: 30}
+    out: {mass: 56, ratio: 1.15384615385, say: stable}
+  - in: {protons: 29, neutrons: 32}
+    out: {mass: 61, ratio: 1.10344827586, say: capture}
+  - in: {protons: 50, neutrons: 10}
+    out: {mass: 60, ratio: 0.2, say: empty}
+  - in: {protons: 1, neutrons: 0}
+    out: {mass: 1, ratio: 0, say: stable}

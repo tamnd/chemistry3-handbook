@@ -1,0 +1,41 @@
+# M2, Chapter 13. One floor of the frame from above. The octahedra turn until the nearest oxide ions are at the sum of the radii. The still picture is figs/M2/m2-13-frames.py.
+# The checks: sin(2 theta) = 2 - (L/d)^2 with d = 195.5 pm and L = radius + 140 pm, computed in Python. The large ion is drawn at 0.72 of its size, so that one sees the hole.
+inputs:
+  - key: radius
+    label: {en: "Radius of the big ion, pm", vi: "Bán kính của ion lớn, pm"}
+    min: 100
+    max: 150
+    step: 1
+    start: 137
+readout:
+  - key: lean
+    label: {en: "Lean, degrees", vi: "Góc nghiêng, độ"}
+    digits: 1
+  - key: link
+    label: {en: "Angle B-X-B, degrees", vi: "Góc B-X-B, độ"}
+    digits: 1
+  - key: near
+    label: {en: "Four near oxide ions, pm", vi: "Bốn ion oxide gần, pm"}
+    digits: 1
+  - key: far
+    label: {en: "Four far oxide ions, pm", vi: "Bốn ion oxide xa, pm"}
+    digits: 1
+say:
+  large:
+    en: "The ion fills its room or is too large for it. The frame stands straight."
+    vi: "Ion vừa khít hoặc quá lớn so với khoang của nó. Khung đứng thẳng."
+  little:
+    en: "The ion is a little too small. The octahedra lean until four oxide ions touch it."
+    vi: "Ion hơi nhỏ. Các khối tám mặt nghiêng đến khi bốn ion oxide chạm vào nó."
+  much:
+    en: "The ion is much too small. Four oxide ions are near, four others have gone away, and the floor is smaller."
+    vi: "Ion quá nhỏ. Bốn ion oxide ở gần, bốn ion khác đã ra xa, và cả tầng thu nhỏ lại."
+checks:
+  - in: {radius: 137}
+    out: {lean: 0.000000000, link: 180.000000000, near: 276.478751444, far: 276.478751444, say: large}
+  - in: {radius: 117}
+    out: {lean: 7.888223217, link: 164.223553566, near: 257.000000000, far: 294.672699787, say: little}
+  - in: {radius: 102}
+    out: {lean: 13.943304872, link: 152.113390255, near: 242.000000000, far: 307.110729217, say: much}
+  - in: {radius: 110}
+    out: {lean: 10.695828412, link: 158.608343176, near: 250.000000000, far: 300.634329377, say: much}

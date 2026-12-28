@@ -31,7 +31,7 @@ chbFigure("hold-and-let-go", (function () {
         out += other(m.company ? GRAINS[ON2[k]] : LOW2[k]);
       }
       out += text("num", 200, 58, (vi ? "chất lỏng " : "liquid ") + v.liquid);
-      out += guest([20, 100]) + text("num", 32, 104, "X", "start") + other([20, 124]) + text("num", 32, 128, vi ? "đi kèm" : "company", "start");
+      out += guest([20, 100]) + text("num", 32, 104, "X", "start") + other([20, 124]) + text("num", 32, 128, vi ? "đi cùng" : "company", "start");
       return out + text("num", 284, 112, vi ? "các hạt" : "grains", "start");
     },
   };

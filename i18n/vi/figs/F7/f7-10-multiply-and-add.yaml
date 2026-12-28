@@ -1,0 +1,4 @@
+"A table with the six moves of ammonia. The first line shows where the cloud arrives: s1, s2, s3, s1, s3, s2. The line of A1 has six ones, and its sum is 2 s1 plus 2 s2 plus 2 s3. The line of A2 has 1, 1, 1, minus 1, minus 1, minus 1, and its sum is 0. The line of E has 2, minus 1, minus 1, 0, 0, 0, and its sum is 2 s1 minus s2 minus s3.": "Một bảng với sáu phép của ammonia. Dòng đầu cho biết đám mây đến đâu: s1, s2, s3, s1, s3, s2. Dòng A1 có sáu số 1, và tổng của nó là 2 s1 cộng 2 s2 cộng 2 s3. Dòng A2 có 1, 1, 1, trừ 1, trừ 1, trừ 1, và tổng của nó là 0. Dòng E có 2, trừ 1, trừ 1, 0, 0, 0, và tổng của nó là 2 s1 trừ s2 trừ s3."
+"move": "phép"
+"the cloud is on": "đám mây ở trên"
+"the sum": "tổng"

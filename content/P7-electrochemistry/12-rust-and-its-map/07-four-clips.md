@@ -17,7 +17,7 @@ Four clips of plain steel lie in four open glasses for one week. Before you begi
 
 One more guess before you start. Which of A and B will have lost more iron after a week, and can the map tell you? ______
 
-::: lab lab:pou-four-clips (Four clips for a week) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 14 g, washing-soda 5 g 2.5 %, paper-clips 10 pieces, zinc-strip 1 piece, copper-strip 1 piece, ph-paper 4 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:pou-four-clips (Four clips for a week) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 14 g, washing-soda 5 g 2.5 %, paper-clips 10 pieces, zinc-strip 1 piece, copper-strip 1 piece, ph-paper 4 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You need an hour on the first day and ten minutes on each of six other days. Read the safety box to its end first. The adult reads it, too.
 
@@ -102,7 +102,7 @@ The four open glasses. Each clip is bent open to an S and hangs over the rim. In
 **The particles:** in A and B iron ions leave, and oxygen takes the electrons they leave behind. In C a skin of oxide covers the clip, and few ions get through. In D the electrons come from the zinc, and the iron ions stay at home.
 
 **The symbols:** each reading is a mixed potential of the clip minus the potential of the copper strip,
-$$ U = E_\mathrm{clip} - E_\mathrm{copper}. $$
+$$ U = E_\text{clip} - E_\text{copper}. $$
 And here is the weak point of our home zero. The copper strip is no reference electrode. It has two traffics of its own, and they change with the water. It can lie anywhere between about −0.2 and +0.2 V against SHE. So each of your readings goes onto the map as a bar with a length of 0.4 V, not as a point.
 
 ::: figure fig:pou-lab-clips-on-the-map {fig=p7-12-lab-clips-on-the-map width=1}

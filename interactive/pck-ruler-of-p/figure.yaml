@@ -1,0 +1,63 @@
+# P8, chapter 9. The packing number of a molecule with one or two tails of twelve carbons, when the head takes more or less room. The
+# still picture is figs/P8/p8-09-ruler-of-p.py.
+inputs:
+  - key: area
+    label: {en: "Area of the head", vi: "Diện tích của đầu"}
+    unit: "nm²"
+    min: 0.3
+    max: 1.2
+    step: 0.01
+    start: 0.6
+  - key: tails
+    label: {en: "Tails with twelve carbons", vi: "Số đuôi có mười hai carbon"}
+    unit: ""
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: p
+    label: {en: "Packing number", vi: "Số xếp khít"}
+    digits: 2
+  - key: side
+    label: {en: "Side of a square with this area, nm", vi: "Cạnh của hình vuông có diện tích này, nm"}
+    digits: 2
+say:
+  ball:
+    en: "At most a third: a round ball is allowed, and it is the smallest shape. Make the head smaller and watch the pointer."
+    vi: "Không quá một phần ba: quả cầu tròn được phép, và đó là hình nhỏ nhất. Hãy thu nhỏ đầu lại và nhìn mũi trỏ."
+  rod:
+    en: "More than a third and at most a half: too much tail for a ball. A rod is the smallest shape allowed."
+    vi: "Lớn hơn một phần ba và không quá một nửa: đuôi quá nhiều cho một quả cầu. Hình que là hình nhỏ nhất được phép."
+  sheet:
+    en: "More than a half and at most one: a flat sheet of two layers, or a bag made of it."
+    vi: "Lớn hơn một nửa và không quá một: một tấm phẳng hai lớp, hoặc một túi làm từ tấm ấy."
+  out:
+    en: "More than one: the tails need more room than the heads. The sheet bends the other way, with the water inside."
+    vi: "Lớn hơn một: đuôi cần nhiều chỗ hơn đầu. Tấm cong về phía ngược lại, và nước nằm ở bên trong."
+# From the Python program of the still pictures (_p8_09.py). By hand: one tail has v/l = 0.350/1.668 = 0.21 nm², divided by 0.60 that is 0.35.
+checks:
+  - in: {area: 0.6, tails: 1}
+    out: {p: 0.3499200639488, side: 0.7745966692415, say: rod}
+  - in: {area: 0.63, tails: 1}
+    out: {p: 0.3332572037608, side: 0.7937253933194, say: ball}
+  - in: {area: 0.64, tails: 1}
+    out: {p: 0.328050059952, side: 0.8, say: ball}
+  - in: {area: 0.42, tails: 1}
+    out: {p: 0.4998858056412, side: 0.6480740698408, say: rod}
+  - in: {area: 0.3, tails: 1}
+    out: {p: 0.6998401278977, side: 0.5477225575052, say: sheet}
+  - in: {area: 0.5, tails: 1}
+    out: {p: 0.4199040767386, side: 0.7071067811865, say: rod}
+  - in: {area: 0.3, tails: 2}
+    out: {p: 1.399680255795, side: 0.5477225575052, say: out}
+  - in: {area: 0.42, tails: 2}
+    out: {p: 0.9997716112824, side: 0.6480740698408, say: sheet}
+  - in: {area: 0.65, tails: 2}
+    out: {p: 0.6460062719056, side: 0.8062257748299, say: sheet}
+  - in: {area: 0.9, tails: 2}
+    out: {p: 0.4665600852651, side: 0.9486832980505, say: rod}
+  - in: {area: 1.2, tails: 2}
+    out: {p: 0.3499200639488, side: 1.09544511501, say: rod}
+  - in: {area: 1.2, tails: 1}
+    out: {p: 0.1749600319744, side: 1.09544511501, say: ball}

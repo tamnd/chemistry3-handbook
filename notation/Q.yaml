@@ -559,6 +559,71 @@ symbols:
     concept: benchmark-set
     volume: Q2/12-how-wrong-is-it
     local: false
+  - latex: 'k'
+    macro: ""
+    meaning: "stiffness of a spring"
+    concept: ""
+    volume: Q1/01-why-atoms-do-not-collapse
+    local: true
+  - latex: 'U'
+    macro: ""
+    meaning: "voltage"
+    concept: ""
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "number of double bonds in a chain"
+    concept: ""
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "volume in the integral over all places"
+    concept: ""
+    volume: Q1/06-spin-and-pauli
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "function that a mixture takes in"
+    concept: ""
+    volume: Q1/07-the-variational-principle
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "force constant of a bond, seen as a spring"
+    concept: ""
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "volume, in the sign for an integral over all space"
+    concept: ""
+    volume: Q1
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "share of the charge of a cloud inside a ball"
+    concept: ""
+    volume: Q1/08-helium
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "change of the wave function"
+    concept: ""
+    volume: Q1/09-small-disturbances
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "short name for an exponent in the integrals"
+    concept: ""
+    volume: Q1/13-the-hartree-fock-method
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant"
+    concept: ""
+    volume: Q1
   - latex: E_\mathrm{zp}
     macro: ""
     meaning: zero-point energy of a mole

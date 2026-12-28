@@ -12,4 +12,7 @@ accessed: 2026-12-25
 open: true
 note: "Read in the file of the publisher. Licence CC BY. Table 1 is typed in data/B2/photons-and-carbon."
 uses:
+  P9/99: "A line in the list of the data, on the page of credits."
+  B2/00: "The tables of structures and data at the back."
   B2/12: "Lettuce under four lamps: dry mass, leaf area, and the carbon for each photon."
+  P9/14: "The share of light that whole leaves of lettuce take."

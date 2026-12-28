@@ -1,0 +1,16 @@
+key: ahmedi2015
+type: article
+authors: [Afaf Ahmedi, Mahmoud Abouseoud, Amrane Abdeltif, Couvert Annabelle]
+title: "Effect of Diffusion on Discoloration of Congo Red by Alginate Entrapped Turnip (Brassica rapa) Peroxidase"
+journal: Enzyme Research
+year: 2015
+volume: 2015
+pages: "575618"
+doi: 10.1155/2015/575618
+url: https://doi.org/10.1155/2015/575618
+accessed: 2026-12-28
+open: true
+note: "CC BY 3.0. Read as the text of Europe PMC (PMC4334939): the width of the beads, the formulas for a sphere and Table 3. How the beads were made was not used. The rate constant comes from an earlier paper of the same group, which was not opened."
+uses:
+  T6/09: "The rate constant, the effectiveness factor, the modulus and the coefficient of a dye in beads with an enzyme."
+  T6/99: "Table 3 of the beads, in the list of the data."

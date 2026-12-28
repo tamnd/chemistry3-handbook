@@ -1,0 +1,11 @@
+key: cod2003328
+type: web
+title: "Crystallography Open Database, entry 2003328: zirconocene dichloride"
+publisher: Crystallography Open Database
+year: 1995
+url: https://www.crystallography.net/cod/2003328.html
+accessed: 2026-12-28
+open: true
+note: "298 K. Read from a mirror of the database. From E. R. Corey and others, Acta Crystallographica C 51, 1995, pages 565 to 567, doi 10.1107/S0108270194011509."
+uses:
+  I3/12: "Distances, angles and the drawing in space of zirconocene dichloride."

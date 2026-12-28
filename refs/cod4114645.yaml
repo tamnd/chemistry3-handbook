@@ -1,0 +1,11 @@
+key: cod4114645
+type: web
+title: "Crystallography Open Database, entry 4114645: a ruthenium carbide with an N-heterocyclic carbene and tricyclohexylphosphine"
+publisher: Crystallography Open Database
+year: 2002
+url: https://www.crystallography.net/cod/4114645.html
+accessed: 2026-12-28
+open: true
+note: "100 K. From R. G. Carlson and others, Journal of the American Chemical Society 124, 2002, pages 1580 to 1581, doi 10.1021/ja017088g. One neighbour of the ruthenium is a bare carbon atom, and we do not use its distance."
+uses:
+  I3/06: "Ru to P 242.4 pm, Ru to C of the ring 210.6 pm, the angle between them 164.1 degrees, computed from the record; the drawing of the molecule."

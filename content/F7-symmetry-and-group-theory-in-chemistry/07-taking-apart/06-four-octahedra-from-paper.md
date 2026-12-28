@@ -6,7 +6,7 @@ title: Four octahedra from paper
 
 **The question.** You know from a sum that two red and four blue corners make two different things. Can you see it in your hand? And can you find a pair of hands that no turn makes equal?
 
-:::: lab lab:apt-colour-an-octahedron (Four octahedra from paper) {kind=home kit=models,kitchen adult=true materials="paper 4 pieces"}
+:::: lab lab:apt-colour-an-octahedron (Four octahedra from paper) {kind=home kit=models,kitchen adult=true materials="paper 4 pieces, sticky-tape 1 piece"}
 
 You need two sheets of firm paper, two sheets for notes, a ruler, a soft pencil, scissors, clear tape and pencils in red, blue and green. The lab takes about 60 minutes.
 

@@ -1,0 +1,11 @@
+key: wikipediacrystaloscillator2026
+type: web
+title: "Crystal oscillator"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Crystal_oscillator"
+accessed: 2026-12-28
+open: true
+note: "Quartz for oscillators, twins that make a crystal useless, and what happens when it passes 573 °C. The papers that the page cites were not opened."
+uses:
+  M2/14: "Why a crystal for a clock must not have twins."

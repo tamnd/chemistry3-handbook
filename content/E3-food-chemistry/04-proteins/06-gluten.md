@@ -51,7 +51,7 @@ A flour for baking has 11 percent of protein. In bread wheat about 80 percent of
 
 *Work it out.* 100 g of flour have 11 g of protein. Of this,
 
-$$ m = 11\ \text{g} \times 0.80 = 8.8\ \text{g} $$
+$$ m = 11\ \text{g} \times \qty{0.80}{} = \qty{8.8}{}\ \text{g} $$
 
 is gluten, counted dry. In the wheats of @fig:egg-flours the wet gluten had about 3.1 times the mass of the dry one. So we expect about 27 g of a wet, grey rubber.
 

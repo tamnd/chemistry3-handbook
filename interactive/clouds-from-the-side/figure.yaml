@@ -33,13 +33,13 @@ readout:
 say:
   d:
     en: "The four plus halves lie in two opposite corners between the axes. This fits a clover leaf of the metal."
-    vi: "Bốn nửa dương nằm ở hai góc đối nhau giữa các trục. Điều này khớp với một hình cỏ bốn lá của kim loại."
+    vi: "Bốn nửa cộng nằm ở hai góc đối nhau giữa các trục. Điều này khớp với một lá cỏ của kim loại."
   none:
     en: "No s, p or d orbital of the metal has these signs. The combination finds nobody."
-    vi: "Không orbital s, p hay d nào của kim loại có các dấu này. Tổ hợp này không tìm được bạn."
+    vi: "Không có orbital s, p hay d nào của kim loại có các dấu này. Tổ hợp này không tìm được người bạn nào."
   p:
     en: "All four plus halves point the same way. This fits a p orbital of the metal."
-    vi: "Cả bốn nửa dương cùng chỉ về một phía. Điều này khớp với một orbital p của kim loại."
+    vi: "Cả bốn nửa cộng cùng chỉ về một phía. Điều này khớp với một orbital p của kim loại."
 checks:
   - in: {set: 1, member: 1, turn: 0, tilt: 0}
     out: {meets: 1, say: d}

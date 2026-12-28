@@ -1,0 +1,14 @@
+key: ashmore1982
+type: article
+authors: [J. F. Ashmore, G. Falk]
+title: "An analysis of voltage noise in rod bipolar cells of the dogfish retina"
+journal: "The Journal of Physiology"
+volume: 332
+number: 1
+year: 1982
+pages: 273-297
+doi: 10.1113/jphysiol.1982.sp014413
+open: false
+note: "The dye turns by itself with a rate constant of 6e-12 in each second at 17 °C, a half-life of 3700 years. We read the abstract."
+uses:
+  P9/09: "The half-life of 3700 years in the dark."

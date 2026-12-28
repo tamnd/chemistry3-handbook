@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a3-00-chapter-graph from figs/A3/a3-00-chapter-graph.py, function chapter_graph; no label -->
-<metadata id="m3-figure">{"name": "a3-00-chapter-graph", "source": "figs/A3/a3-00-chapter-graph.py", "function": "chapter_graph", "labels": [], "sha256": "10ff116f6c802782d9f4f8cc491294fa46292879586d7e036c6a8f0d68ee4a11", "kind": "drawing", "alt": "A list of the fourteen chapters in four parts. Curves on the left join chapters: 1 to 2, 2 to 3, 2 and 3 to 4, 8 to 9, 9 to 10, 3 and 12 to 13, and 13 to 14. Three columns of dots on the right are the three ways: the whole book, all chapters; I read reports, Chapters 1, 3, 9, 12, 13 and 14; I build things, Chapters 1, 2, 3, 4, 7 and 11."}</metadata>
+<metadata id="m3-figure">{"name": "a3-00-chapter-graph", "source": "figs/A3/a3-00-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:a3-chapter-graph"], "sha256": "10ff116f6c802782d9f4f8cc491294fa46292879586d7e036c6a8f0d68ee4a11", "kind": "drawing", "alt": "A list of the fourteen chapters in four parts. Curves on the left join chapters: 1 to 2, 2 to 3, 2 and 3 to 4, 8 to 9, 9 to 10, 3 and 12 to 13, and 13 to 14. Three columns of dots on the right are the three ways: the whole book, all chapters; I read reports, Chapters 1, 3, 9, 12, 13 and 14; I build things, Chapters 1, 2, 3, 4, 7 and 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

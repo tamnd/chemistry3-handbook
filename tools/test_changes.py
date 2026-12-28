@@ -83,6 +83,29 @@ class Changes(unittest.TestCase):
         self.join("0.1.0", "--date", "2026-12-23")
         self.assertEqual(self.text("CHANGELOG.md"), "# Changelog\n\nThe rules.\n\n## [0.1.0] - 2026-12-23\n\n### Added\n\n- First.\n")
 
+    def test_a_release_comes_to_a_newer_main(self):
+        commit = ("-c", "user.name=t", "-c", "user.email=t@example.org", "-c", "commit.gpgsign=false", "commit", "-qm", "x")
+        for name in ("same", "changed", "gone"):
+            self.write(f"changes/{name}.md", f"- Fixed: The {name} note.\n")
+        self.git("add", "."), self.git(*commit), self.git("branch", "base")
+        changes.main(["--root", self.root, "join", "0.1.1", "--date", "2026-12-23"])
+        self.git("add", "."), self.git(*commit), self.git("branch", "release")
+        self.git("checkout", "-q", "--detach", "base")
+        self.write("changes/changed.md", "- Fixed: The changed note, with a second repair.\n")
+        self.write("changes/new.md", "- Added: A new note.\n")
+        os.remove(os.path.join(self.root, "changes", "gone.md"))
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            changes.main(["--root", self.root, "carry", "0.1.1", "--base", "base", "--release", "release"])
+        self.assertEqual(changes.names(self.root), ["changed.md", "new.md"])
+        self.assertIn("changes/changed.md has another text", out.getvalue())
+        self.assertIn("second repair", self.text("changes/changed.md"))
+        log = self.text("CHANGELOG.md")
+        self.assertIn("## [0.1.1] - 2026-12-23\n\n### Fixed\n\n- The changed note.\n- The gone note.\n- The same note.\n\n## [0.1.0]", log)
+        self.assertEqual(log.replace(log[log.index("## [0.1.1]"):log.index("## [0.1.0]")], ""), LOG)
+        with self.assertRaises(SystemExit):
+            changes.main(["--root", self.root, "carry", "0.1.1", "--base", "base", "--release", "release"])
+
     def test_no_release_twice_and_none_without_notes(self):
         with self.assertRaises(SystemExit):
             self.join("0.1.1")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.94pt" height="155.15pt" viewBox="0 0 369.94 155.15">
 <!-- figure m2-05-half-planes from figs/M2/m2-05-from-angle-to-distance.py, function halves; fig:pdr-half-planes -->
-<metadata id="m3-figure">{"name": "m2-05-half-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "halves", "labels": ["fig:pdr-half-planes"], "sha256": "fc8630c16e98470c54539a7335501bd428822a1bb89f143dbf0b6bc67086496d", "kind": "drawing", "alt": "The same row of cells twice. On the left, planes one edge apart, and the way of the lower ray is two waves longer. On the right, planes half an edge apart, and the way is one wave longer. The angle is the same."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-half-planes", "source": "figs/M2/m2-05-from-angle-to-distance.py", "function": "halves", "labels": ["fig:pdr-half-planes"], "sha256": "ddf74a9f4f32a78af2357647eb34a3b027ff7385ead0dd6aee9f83f13cced69b", "kind": "drawing", "alt": "The same row of cells twice. On the left, planes one edge apart, and the way of the lower ray is two waves longer. On the right, planes half an edge apart, and the way is one wave longer. The angle is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,6 +40,6 @@ The rules in eight pictures.
 
 In Chapter 13 you look for patterns on walls and floors, and you may photograph them. Stand still when you look through a phone, and stand away from the road. Take no picture of people or of the window of somebody's home, and none where pictures are not allowed. The printed patterns do the same work.
 
-Two things in this book stay closed. Nobody opens a watch to see the fork of quartz in it, for a watch has a button battery. Nobody opens a gas lighter, for it holds fuel under pressure, and its igniter gives a high voltage. And nobody hits a crystal, because it splinters. Chapter 3 has drawings of all three.
+Three things in this book stay whole. Nobody opens a watch to see the fork of quartz in it, for a watch has a button battery. Nobody opens a gas lighter, for it holds fuel under pressure, and its igniter gives a high voltage. And nobody hits a crystal, because it splinters. Chapter 3 has drawings of all three.
 
 Some of the molecules in this book are poisonous, and some of them can kill. Here they are names, shapes and numbers. No page says how to make one or how to handle one.

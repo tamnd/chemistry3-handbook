@@ -19,7 +19,7 @@ chbFigure("how-surprising", (function () {
         out.push('<rect x="' + (X0 + STEP * k + 2) + '" y="' + t.f2(Y0 - h) + '" width="' + (STEP - 4) + '" height="' + t.f2(h) + '" ' + ink("fill", k < 3 ? VIOLET : GREY) + "/>");
         if (k < 3 || k % 5 === 0) text(X0 + STEP * (k + 0.5), Y0 + 16, String(k), "middle", k < 3);
       }
-      text(X0 + 12.5 * STEP, 238, vi ? "số phụ nữ trong 43 người được rút thăm" : "number of women among 43 names drawn by lot", "middle");
+      text(X0 + 12.5 * STEP, 238, vi ? "số phụ nữ trong 43 người bốc thăm mà có" : "number of women among 43 names drawn by lot", "middle");
       text(520, 24, (vi ? "hai phụ nữ hoặc ít hơn: " : "two women or fewer: ") + t.num(m.few, m.few < 10 ? 1 : 0) + (vi ? " %" : "%"), "end", true);
       text(520, 42, (vi ? "tỉ lệ phụ nữ trong ngành: " : "share of women in the field: ") + t.num(v.share, 1) + (vi ? " %" : "%"), "end");
       return out.join("");

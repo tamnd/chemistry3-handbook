@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Nobody who teaches in Vietnamese has checked these words yet, and an empty place means that we have none. A word that you do not find here is in the index, or it belongs to Volume T1 or P3.
+Each line has the plain meaning of a word and the place that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. Nobody who teaches in Vietnamese has checked these words yet. A word that you do not find here is in the index, or it belongs to Volume T1 or P3.
 
 ## Walks and clocks {#sec:t2-words-walks}
 
@@ -73,7 +73,7 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| equilibrium stage | two streams meet, agree and part | @def:eqs-equilibrium-stage |  |
+| equilibrium stage | two streams meet, agree and part | @def:eqs-equilibrium-stage | bậc cân bằng |
 | vapour-liquid diagram | a square with the liquid below and the vapour at the side | @sec:eqs-square | giản đồ hơi-lỏng |
 | relative volatility | how much better one substance goes into the vapour than the other | @def:eqs-relative-volatility | độ bay hơi tương đối |
 | reflux ratio | liquid that goes back for each mole that leaves at the top | @def:eqs-reflux-ratio | tỉ số hồi lưu |

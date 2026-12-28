@@ -54,7 +54,7 @@ A good enzyme with side chains makes a step a million times faster, or a million
 
 ::: example ex:rbs-ten-million (Twenty million in kJ/mol)
 How much lower is the hill on the ribosome, if the step is $2 \times 10^7$ times faster at 25 °C? From @eq:enz-factor
-$$ \Delta\Delta G^\ddagger = RT \ln (2 \times 10^7) = 2.479\ \text{kJ/mol} \times 16.8 = 41.7\ \text{kJ/mol} . $$
+$$ \Delta\Delta G^\ddagger = RT \ln (2 \times 10^7) = \qty{2.479}{}\ \text{kJ/mol} \times \qty{16.8}{} = \qty{41.7}{}\ \text{kJ/mol} . $$
 
 *Back.* A factor of ten is 5.71 kJ/mol at this temperature. Seven factors of ten give 39.9 kJ/mol, and a factor of two gives 1.7 kJ/mol more. Together it is 41.7 kJ/mol, rounded in the last place.
 :::

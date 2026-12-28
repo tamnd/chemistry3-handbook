@@ -1,0 +1,41 @@
+# T6, chapter 6. The hump is x e^-x, and its top is 1/e, about 0.368. The level line is the Semenov number of the vessel. The filled ring is the
+# state that lasts. One curve holds for all mixtures and vessels of the model. The still picture is figs/T6/t6-06-distance-to-the-edge.
+inputs:
+  - key: p
+    label: {en: "Semenov number", vi: "Số Semenov"}
+    min: 0.02
+    max: 0.46
+    step: 0.01
+    start: 0.2
+readout:
+  - key: share
+    label: {en: "Percent of the way to the edge", vi: "Phần trăm quãng đường đến ranh giới"}
+    digits: 0
+  - key: n
+    label: {en: "States", vi: "Số trạng thái"}
+    digits: 0
+say:
+  far:
+    en: "The vessel stands low on the hump. A small push moves it a little."
+    vi: "Bình đứng thấp trên cái gò. Một tác động nhỏ chỉ làm nó xê dịch chút ít."
+  near:
+    en: "The hump is flat here. A small push moves the vessel far."
+    vi: "Ở đây cái gò thoải dần. Một tác động nhỏ làm bình xê dịch xa."
+  none:
+    en: "The line runs above the hump. There is no state at all."
+    vi: "Đường ngang nằm trên cái gò. Không có trạng thái nào cả."
+checks:
+  - in: {p: 0.02}
+    out: {share: 5.43656365691809, n: 2, say: far}
+  - in: {p: 0.2}
+    out: {share: 54.3656365691809, n: 2, say: far}
+  - in: {p: 0.25}
+    out: {share: 67.95704571147613, n: 2, say: far}
+  - in: {p: 0.26}
+    out: {share: 70.67532753993517, n: 2, say: near}
+  - in: {p: 0.36}
+    out: {share: 97.85814582452562, n: 2, say: near}
+  - in: {p: 0.37}
+    out: {share: 100.57642765298466, n: 0, say: none}
+  - in: {p: 0.46}
+    out: {share: 125.04096410911608, n: 0, say: none}

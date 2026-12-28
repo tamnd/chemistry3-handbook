@@ -42,7 +42,7 @@ chbFigure("turn-the-fat-stack", (function () {
       });
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
       out += '<text class="num" x="312" y="52">' + (vi ? "dạng " : "form ") + (v.form === 4 ? "IV" : "V") + "</text>";
-      [[STRAIGHT, vi ? "mạch thẳng" : "straight chain"], [BENT, vi ? "mạch gấp khúc" : "bent chain"], [BACK, "glycerol"]].forEach(function (r, i) {
+      [[STRAIGHT, vi ? "mạch thẳng" : "straight chain"], [BENT, vi ? "mạch gập" : "bent chain"], [BACK, "glycerol"]].forEach(function (r, i) {
         out += '<line x1="312" y1="' + (78 + 24 * i) + '" x2="328" y2="' + (78 + 24 * i) + '" stroke-width="4" stroke-linecap="round" ' + 'stroke="' + (i === 2 ? "currentColor" : r[0]) + '"/><text class="lab" x="336" y="' + (82 + 24 * i) + '">' + r[1] + "</text>";
       });
       return out;

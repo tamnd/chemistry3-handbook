@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-glutenin-and-gliadin from figs/E3/e3-04-glutenin-and-gliadin.py, function two; fig:egg-glutenin -->
-<metadata id="m3-figure">{"name": "e3-04-glutenin-and-gliadin", "source": "figs/E3/e3-04-glutenin-and-gliadin.py", "function": "two", "labels": ["fig:egg-glutenin"], "sha256": "625f8c85e570e44e1f106564e173fbb74012b4e5785ebb93cf6513629e33d9bd", "kind": "drawing", "alt": "Three panels. Glutenin: long wavy red threads made of chains that are joined end to end by pairs of yellow sulfur atoms. Gliadin: single rounded brown chains with the sulfur bridges inside. Gluten: the red threads cross as a net and the brown balls lie between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-glutenin-and-gliadin", "source": "figs/E3/e3-04-glutenin-and-gliadin.py", "function": "two", "labels": ["fig:egg-glutenin"], "sha256": "c4d298b3676aa9389ac3dedccf571c857618f26a7425c0587378e07f4edb1eea", "kind": "drawing", "alt": "Three panels. Glutenin: long wavy red threads made of chains that are joined end to end by pairs of yellow sulfur atoms. Gliadin: single rounded brown chains with the sulfur bridges inside. Gluten: the red threads cross as a net and the brown balls lie between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

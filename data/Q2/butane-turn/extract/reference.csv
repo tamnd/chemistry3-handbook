@@ -1,0 +1,16 @@
+lowest,shape,gap_kcal_mol
+B_T,B_G,0.598
+P_TT,P_TG,0.614
+P_TT,P_GG,0.961
+P_TT,P_GX,2.813
+H_ttt,H_gtt,0.595
+H_ttt,H_tgt,0.604
+H_ttt,H_tgg,0.934
+H_ttt,H_gtg,1.178
+H_ttt,H_g+t+g-,1.302
+H_ttt,H_ggg,1.250
+H_ttt,H_g+x-t+,2.632
+H_ttt,H_t+g+x-,2.740
+H_ttt,H_g+x-g-,3.283
+H_ttt,H_x+g-g-,3.083
+H_ttt,H_x+g-x+,4.925

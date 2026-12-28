@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Hai thứ cùng một lúc {#sec:apt-two-things}
 
-Hãy lấy hai thứ nằm trong cùng một phân tử, mỗi thứ có hàng riêng. Đó có thể là một đám mây electron loại này đứng cạnh một mũi tên loại kia, hoặc hai dao động cùng chạy một lúc. Hãy mô tả chúng bằng các con số: $f_1, f_2, \dots$ cho thứ thứ nhất và $g_1, g_2, \dots$ cho thứ thứ hai. Rồi lập mọi tích $f_1g_1$, $f_1g_2$ và cứ thế tiếp. Các tích này làm thành một bộ riêng, vì một phép đưa các tích đến các tích.
+Hãy lấy hai thứ nằm trong cùng một phân tử, mỗi thứ có hàng riêng. Đó có thể là một đám mây electron loại này đứng cạnh một mũi tên loại kia, hoặc hai dao động cùng chạy một lúc. Hãy mô tả chúng bằng các con số: $f_1, f_2, \dots$ cho thứ này và $g_1, g_2, \dots$ cho thứ kia. Rồi lập mọi tích $f_1g_1$, $f_1g_2$ và cứ thế tiếp. Các tích này làm thành một bộ riêng, vì một phép đưa các tích đến các tích.
 
 Đặc biểu của bộ này là gì? Giả sử một phép biến $f_1$ thành $D_{11}f_1 + \dots$ và biến $g_1$ thành $D'_{11}g_1 + \dots$. Khi đó $f_1g_1$ trở thành $D_{11}D'_{11}f_1g_1 + \dots$, và tích $D_{11}D'_{11}$ đứng trên đường chéo. Cộng trên mọi cặp: $(D_{11} + D_{22} + \dots)(D'_{11} + D'_{22} + \dots)$. Tổng đường chéo của các tích bằng tích của hai tổng đường chéo.
 

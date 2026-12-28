@@ -20,7 +20,7 @@ After this chapter you can:
 
 - get the length of a bond from one or two lines, and say which length it is;
 - say why the lines stand at equal distances although the levels do not;
-- say which turning state most molecules are in, and why the strongest line is a different one;
+- say which turning state holds the most molecules, and why the strongest line starts from a different one;
 - get two unknown lengths from molecules with other isotopes;
 - say from the shape of a molecule what its comb looks like, and why methane has none;
 - explain how an electric field gives the dipole, and what a fast turn does to a bond.

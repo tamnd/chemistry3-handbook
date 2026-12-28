@@ -1,0 +1,5 @@
+"A table with the columns sheets, mass of the card, length on the way up, and length on the way back. The rows are 0, 2, 4, 6, 8 and 10 sheets. The other cells are empty. An arrow at the left points down and an arrow at the right points up.": "Một bảng có các cột số tờ, khối lượng bìa, chiều dài lúc thêm vào, và chiều dài trên đường về. Các hàng là 0, 2, 4, 6, 8 và 10 tờ. Các ô khác để trống. Một mũi tên bên trái chỉ xuống và một mũi tên bên phải chỉ lên."
+"sheets": "số tờ"
+"mass of the card, g": "khối lượng bìa, g"
+"up: length, mm": "thêm vào: dài, mm"
+"back: length, mm": "về: dài, mm"

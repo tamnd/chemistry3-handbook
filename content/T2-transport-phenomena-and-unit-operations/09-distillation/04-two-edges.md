@@ -72,7 +72,7 @@ A formula of this kind for many substances at once carries the name of A. J. V. 
 $\alpha = 2.5$, $x_\mathrm{D} = 0.95$, $x_\mathrm{B} = 0.05$, and the feed is boiling liquid with $x_\mathrm{F} = 0.50$.
 
 *Fewest stages.* The ratio at the top is $0.95/0.05 = 19$. At the bottom it is $1/19$. So $19\times19 = 361$, and
-$$ N_\mathrm{min} = \frac{\ln 361}{\ln 2.5} = \frac{5.889}{0.916} = 6.43 . $$
+$$ N_\mathrm{min} = \frac{\ln 361}{\ln \qty{2.5}{}} = \frac{\qty{5.889}{}}{\qty{0.916}{}} = \qty{6.43}{} . $$
 
 *Least reflux.* $R_\mathrm{min} = \dfrac{1}{1.5}\left[\dfrac{0.95}{0.50} - 2.5\cdot\dfrac{0.05}{0.50}\right] = \dfrac{1.90 - 0.25}{1.5} = 1.10$.
 
@@ -136,7 +136,7 @@ This is the surprise of the logarithm. If you said "fifty times as high", you th
 
 What if the two substances hardly differ? Then $\ln\alpha$ is small, and it stands in the denominator.
 
-::: example ex:dst-close-pair (Four pairs)
+::: example ex:dst-close-pair (Five pairs)
 The purities are 95 and 5 percent, and the feed is boiling liquid, half and half. In the last two columns $R$ is one and a half times the least one. The heat is that for one mole of feed, with 32 kJ/mol for the heat of boiling.
 
 | $\alpha$ | fewest stages | $R_\mathrm{min}$ | stages | heat in kJ |

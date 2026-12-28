@@ -12,7 +12,7 @@ Người ta kể rằng khoảng năm 800, ở Kufa và ở Baghdad (cả hai na
 
 Hãy tính xem điều đó nghĩa là gì. Một đời làm việc dài có 40 năm. 2982 cuốn trong 40 năm là 75 cuốn một năm, cứ năm ngày một cuốn, không nghỉ lễ và không ốm.
 
-Vậy sau cái tên ấy phải có nhiều hơn một người? Khoan đã. Một nhà sử học về sau, Syed Nomanul Haq, xem lại danh sách ấy. Kraus đã để trống nhiều số cho những tác phẩm mà ông chờ sẽ tìm thấy. Bỏ các chỗ trống ấy đi, danh sách có hơn 500 tên sách một chút. Kraus còn đếm mỗi phần của một tác phẩm lớn thành một cuốn. Và phần lớn các cuốn đều ngắn: hai hoặc ba tờ [@haq1990, pages 19 and 20].
+Vậy sau cái tên ấy phải có nhiều hơn một người? Khoan đã. Một nhà sử học về sau, Syed Nomanul Haq, xem lại danh sách ấy. Kraus đã để trống nhiều số cho những tác phẩm mà ông nghĩ sẽ tìm thấy. Bỏ các chỗ trống ấy đi, danh sách có hơn 500 tên sách một chút. Kraus còn đếm mỗi phần của một tác phẩm lớn thành một cuốn. Và phần lớn các cuốn đều ngắn: hai hoặc ba tờ [@haq1990, pages 19 and 20].
 
 Hãy tính lại. 500 tên sách, mỗi cuốn 3 tờ, là 1500 tờ. Trong 40 năm, đó là mười ngày một tờ. Một người làm được dễ dàng.
 

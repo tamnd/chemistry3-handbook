@@ -1,0 +1,13 @@
+key: sagan2026
+type: article
+authors: [C. R. Sagan, G. F. Pokrifka, S. M. Koblensky, M. A. Erinin, I. Ahmed, N. Jeevanjee, L. Deike, M. L. Weichman]
+title: "Tracking water vapor homogeneous nucleation and droplet growth with spectroscopy and holography in a free expansion cloud chamber"
+publisher: arXiv
+number: "2605.21509"
+year: 2026
+url: https://arxiv.org/abs/2605.21509
+accessed: 2026-12-28
+open: true
+note: "A preprint. It gives about 4 as the relative pressure at which clean vapour of 293 K makes drops, and says that the air rarely has more than a few percent above 1."
+uses:
+  P8/02: "The relative pressure at which clean air makes drops."

@@ -35,7 +35,7 @@ Now let other substances fetch the two atoms. Hydrogen peroxide (makes a fire wo
 From C₈H₁₀O to C₈H₈O, as sums of formulas. One mole of the product weighs 120.15 g. What does each carrier leave for one kilogram, if the yield is 1?
 
 *By chromium.* The left side of @eq:cbr-by-chromium weighs $3 \times 122.17 + 2 \times 99.99 + 3 \times 98.07 = 860.7$ g, and 360.5 g of it are product:
-$$ \mathrm{AE} = \frac{360.5}{860.7} = 41.9\ \%, \qquad E = \frac{860.7 - 360.5}{360.5} = 1.39. $$
+$$ \mathrm{AE} = \frac{\qty{360.5}{}}{\qty{860.7}{}} = \qty{41.9}{}\ \%, \qquad E = \frac{\qty{860.7}{} - \qty{360.5}{}}{\qty{360.5}{}} = \qty{1.39}{}. $$
 Of the 1.39 kg, 1.09 are the green salt and 0.30 are water. In the salt there are 0.29 kg of chromium.
 
 *By hydrogen peroxide.* $\mathrm{C_8H_{10}O + H_2O_2 \rightarrow C_8H_8O + 2\,H_2O}$ gives 76.9 percent, and 0.30 kg of water.

@@ -2,7 +2,7 @@
 # The dashed curve is the oil with 1 mmol/L and 2 nmol/(L s). The still picture is figs/E3/e3-07-twice-as-much-twice-as-late.py.
 inputs:
   - key: guard
-    label: {en: "Antioxidant at the start, mmol/L", vi: "Chất chống oxi hóa lúc đầu, mmol/L"}
+    label: {en: "Antioxidant at the start, mmol/L", vi: "Chất chống oxy hoá lúc đầu, mmol/L"}
     min: 0
     max: 2
     step: 0.1
@@ -15,7 +15,7 @@ inputs:
     start: 2
 readout:
   - key: lag
-    label: {en: "Lag, hours", vi: "Thời gian trễ, giờ"}
+    label: {en: "Lag, hours", vi: "Quãng chờ, giờ"}
     digits: 0
   - key: slope
     label: {en: "Steep part, mmol/L in an hour", vi: "Phần dốc, mmol/L trong một giờ"}
@@ -23,23 +23,24 @@ readout:
 say:
   none:
     en: "No antioxidant: the oil runs from the first hour on."
-    vi: "Không có chất chống oxi hóa: dầu bị oxi hóa ngay từ giờ đầu tiên."
+    vi: "Không có chất chống oxy hoá: dầu bị oxi hoá ngay từ giờ đầu tiên."
   same:
     en: "This is the dashed curve. Change one thing at a time."
-    vi: "Đây chính là đường nét đứt. Hãy thay đổi từng yếu tố một."
+    vi: "Đây chính là đường gạch đứt. Hãy thay đổi từng yếu tố một."
   parallel:
     en: "More or less antioxidant moves the curve. The steep part keeps its slope."
-    vi: "Thêm hay bớt chất chống oxi hóa chỉ dời đường cong. Độ dốc của phần dốc giữ nguyên."
+    vi: "Thêm hay bớt chất chống oxy hoá chỉ dời đường cong. Độ dốc của phần dốc giữ nguyên."
   starts:
     en: "Other starts change both: the lag, and the slope of the steep part."
-    vi: "Tốc độ khơi mào khác làm thay đổi cả hai: thời gian trễ và độ dốc của phần dốc."
+    vi: "Số lần khởi đầu khác đi thì cả hai cùng đổi: quãng chờ và độ dốc của phần dốc."
 # The lag is 2 A / R_i, and the slope is 62 * 2.15 * sqrt(R_i / 8.8e6), worked out by hand from the rate constants of the section.
+# Computed a second time by an own program with thirty digits.
 checks:
   - in: {guard: 0, starts: 2}
-    out: {lag: 0, slope: 7.2, say: none}
+    out: {lag: 0.0, slope: 7.234463201799, say: none}
   - in: {guard: 1, starts: 2}
-    out: {lag: 278, slope: 7.2, say: same}
+    out: {lag: 277.7777777778, slope: 7.234463201799, say: same}
   - in: {guard: 2, starts: 2}
-    out: {lag: 556, slope: 7.2, say: parallel}
+    out: {lag: 555.5555555556, slope: 7.234463201799, say: parallel}
   - in: {guard: 1, starts: 8}
-    out: {lag: 69, slope: 14.5, say: starts}
+    out: {lag: 69.44444444444, slope: 14.4689264036, say: starts}

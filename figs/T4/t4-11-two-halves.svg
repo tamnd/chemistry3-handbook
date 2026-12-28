@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.67pt" height="183.87pt" viewBox="0 0 367.67 183.87">
 <!-- figure t4-11-two-halves from figs/T4/t4-11-two-halves.py, function draw; fig:btx-two-halves -->
-<metadata id="m3-figure">{"name": "t4-11-two-halves", "source": "figs/T4/t4-11-two-halves.py", "function": "draw", "labels": ["fig:btx-two-halves"], "sha256": "c6c617f78f2eb8daaba94f4400029efbc1541406210bb5343b9915eac3e0541a", "kind": "structure", "alt": "Left: a benzene ring on a green card with the words left half. Right: two joined rings on a blue card with the words right half. Between them on a yellow card two nitrogen atoms with a double bond, the azo bridge. Below, an arrow for the row over the whole molecule."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-two-halves", "source": "figs/T4/t4-11-two-halves.py", "function": "draw", "labels": ["fig:btx-two-halves"], "sha256": "d20698b55c44d2e8f1fad910a45da2e993f396ea4e76b9429f35846501e95de9", "kind": "structure", "alt": "Left: a benzene ring on a green card with the words left half. Right: two joined rings on a blue card with the words right half. Between them on a violet card two nitrogen atoms with a double bond, the azo bridge. Below, an arrow for the row over the whole molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

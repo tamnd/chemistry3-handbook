@@ -1,0 +1,4 @@
+"letters of the word": "số chữ của từ"
+"matches by chance": "số lần khớp do ngẫu nhiên"
+"1 in 180": "1 trên 180"
+"Matches by chance on a log scale against the length of the word, from 10 to 20 letters. The points fall on a straight line, from 5800 at 10 letters to one in 180 at 20 letters. A dashed line at one match is crossed between 16 and 17 letters.": "Số lần khớp do ngẫu nhiên trên thang logarit theo độ dài của từ, từ 10 đến 20 chữ. Các điểm đi xuống theo một đường thẳng, từ 5800 ở 10 chữ đến một trên 180 ở 20 chữ. Một đường gạch rời ở mức một lần khớp bị cắt ở giữa 16 và 17 chữ."

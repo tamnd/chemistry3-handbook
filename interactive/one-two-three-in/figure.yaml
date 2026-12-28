@@ -22,7 +22,7 @@ readout:
 say:
   none:
     en: "This is the message as it was. Put one letter in."
-    vi: "Đây là bản tin ban đầu. Hãy chèn vào một chữ."
+    vi: "Đây là lời nhắn ban đầu. Hãy chèn vào một chữ."
   one:
     en: "One letter came in. Only the first word stays. How many letters do you need until the old words come back?"
     vi: "Một chữ đã chèn vào. Chỉ từ đầu tiên còn như cũ. Cần bao nhiêu chữ để các từ cũ trở lại?"

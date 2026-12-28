@@ -1,0 +1,15 @@
+key: rastogi2022
+type: article
+authors: [Vinay Rastogi, Raymond F. Smith, Damian C. Swift, Richard Briggs, Martin G. Gorman, Connor Krill, Amy L. Coleman, Dayne E. Fratanduono, Jon H. Eggert, Cynthia A. Bolme, Federica Coppari, Arianna Gleason, Hae Ja Lee, Philip Heimann, Thomas S. Duffy, June K. Wicks]
+title: "Femtosecond diffraction studies of the sodium chloride phase diagram under laser shock compression"
+journal: "Journal of Applied Physics"
+volume: 132
+number: "8"
+year: 2022
+pages: "085901"
+doi: 10.1063/5.0094894
+url: https://osti.gov/pages/servlets/purl/1908433
+open: true
+note: "Read in parts in the copy of the US Department of Energy: abstract and introduction. At room temperature NaCl turns into the CsCl type at about 29.5 GPa, and goes back at about 24 GPa."
+uses:
+  M2/06: "The pressures at which salt changes to the CsCl type and back."

@@ -8,4 +8,5 @@ accessed: 2026-12-28
 open: true
 note: "The GHS classification: causes severe skin burns and eye damage (H314)."
 uses:
+  I3/11: "The hazard of hydrogen iodide."
   T4/12: "The hazard of hydrogen iodide."

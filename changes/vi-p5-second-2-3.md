@@ -1,0 +1,1 @@
+- Fixed: Volume P5 in Vietnamese, Chapters 2 and 3: sentences and labels that were hard to follow or could be read wrongly are repaired after the second reading.

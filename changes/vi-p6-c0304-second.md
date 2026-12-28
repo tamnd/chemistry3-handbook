@@ -1,0 +1,1 @@
+- Fixed: Eight places in the Vietnamese Chapters 3 and 4 of P6 are clearer. In both languages the road down to mercury now starts at the boiling point, as its numbers do.

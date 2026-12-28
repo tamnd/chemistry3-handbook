@@ -3,7 +3,7 @@
 # layer, so that weak ones can be seen. The still picture is figs/A3/a3-05-deep-cup-dark-end.py.
 inputs:
   - key: c
-    label: {en: "Quinine in the cup (mg/L)", vi: "Quinin trong cốc (mg/L)"}
+    label: {en: "Quinine in the cup (mg/L)", vi: "Quinine trong cốc (mg/L)"}
     min: 5
     max: 130
     step: 5
@@ -18,22 +18,22 @@ readout:
     unit: "%"
     digits: 0
   - key: glow
-    label: {en: "Glow of the middle, highest is 100", vi: "Huỳnh quang ở giữa cốc, cao nhất là 100"}
+    label: {en: "Glow of the middle, highest is 100", vi: "Ánh huỳnh quang ở giữa cốc, cao nhất là 100"}
     unit: ""
     digits: 0
 say:
   little:
     en: "Little quinine. The light gets through, and more quinine gives more glow."
-    vi: "Ít quinin. Ánh sáng đi qua được, và thêm quinin thì sáng thêm."
+    vi: "Ít quinine. Ánh sáng đi qua được, và thêm quinine thì sáng thêm."
   rise:
     en: "The glow still grows, but no longer in step with the quinine."
-    vi: "Huỳnh quang vẫn tăng, nhưng không còn tăng đều theo lượng quinin."
+    vi: "Ánh huỳnh quang vẫn tăng, nhưng không còn tỉ lệ với lượng quinine."
   top:
     en: "Near the top of the curve. More or less quinine changes the glow only a little."
-    vi: "Gần đỉnh của đường cong. Thêm hay bớt quinin chỉ làm huỳnh quang đổi rất ít."
+    vi: "Gần đỉnh của đường cong. Thêm hay bớt quinine chỉ làm ánh huỳnh quang đổi rất ít."
   less:
     en: "More quinine gives less glow. The first layers take the light before it gets to the middle."
-    vi: "Thêm quinin lại kém sáng đi. Các lớp đầu đã lấy mất ánh sáng trước khi nó tới giữa cốc."
+    vi: "Thêm quinine thì ánh huỳnh quang lại yếu đi. Các lớp đầu đã lấy mất ánh sáng trước khi nó tới giữa cốc."
 # By hand for 65 mg/L: 5,405 x 65 / 324,420 = 1.083, and half of the way leaves 10^-0.5415 = 28.7 %.
 checks:
   - in: {c: 5}

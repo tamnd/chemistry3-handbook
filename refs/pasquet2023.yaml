@@ -1,0 +1,16 @@
+key: pasquet2023
+type: article
+authors: [Marina Pasquet, Nicolo Galvani, Alice Requier, Sylvie Cohen-Addad, Reinhard Höhler, Olivier Pitois, Emmanuelle Rio, Anniina Salonen, Dominique Langevin]
+title: "Coarsening transitions of wet liquid foams under microgravity conditions"
+journal: Soft Matter
+volume: 19
+number: 33
+pages: "6267-6279"
+year: 2023
+doi: 10.1039/d3sm00535f
+url: https://arxiv.org/abs/2304.11206
+accessed: 2026-12-28
+open: true
+note: "Read in the version of arXiv. Foams in the International Space Station; the mean radius grows with the square root of time below about 38 percent of liquid and with the third root above it. Single numbers of Table I only."
+uses:
+  P8/02: "How the bubbles of a foam grow without weight, dry and wet."

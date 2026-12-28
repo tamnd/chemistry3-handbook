@@ -9,4 +9,10 @@ accessed: 2026-12-24
 open: true
 note: "Report and certificate of the standard 936, in the public domain in the United States. Read in parts: the tables of the absorbance, of the band of the light that comes out, of the quantum yield and of the lifetime, and the certificate. The machine text of the tables has faults, so the band was typed from pictures of the pages."
 uses:
+  P9/99: "Numbers in the tables at the end."
   A3/05: "The molar absorbance at four wavelengths, the band of the glow, the quantum yield and the lifetime of quinine in dilute acid."
+  P9/02: "The yield and the lifetime of quinine in dilute acid, for the two rate constants and for the question when it is dark."
+  P9/03: "The two wavelengths of quinine in dilute acid, for the shift and the heat."
+  P9/05: "The quantum yield 0.546 of quinine in dilute acid, in the figure of the ten powers."
+  P9/06: "The yield and the lifetime of quinine without salt."
+  P9/14: "The lifetime of quinine in dilute acid, in the milestone."

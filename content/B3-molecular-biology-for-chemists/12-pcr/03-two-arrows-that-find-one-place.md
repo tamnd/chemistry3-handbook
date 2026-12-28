@@ -10,7 +10,7 @@ Think of a word that you look for in a text of random letters. A word of one let
 
 ::: example ex:pcr-how-long-an-arrow (How long must an arrow be?)
 One set of human chromosomes has $3.055 \times 10^9$ pairs. A primer can sit on either strand, so it can try $6.1 \times 10^9$ places. A given word of $L$ letters stands by chance at one place in $4^L$. The expected number of matches is
-$$ \frac{6.1 \times 10^9}{4^L} . $$
+$$ \frac{\qty{6.1}{} \times 10^9}{4^L} . $$
 
 | Letters | $4^L$ | Matches by chance |
 | ---: | ---: | ---: |

@@ -1,0 +1,52 @@
+# T6, chapter 1. A tank to the cut and a tube behind it, for a reaction that makes its own helper, r = k cA cB with 1 percent of B in the feed.
+# c0/r = 1/((1-X)(0.01+0.99X)) in units of 1/(kC). Conversions in percent. A cut behind the end counts as the end, so only the tank is left.
+# "best" is a total within 3 percent of the smallest one over all whole percents. The still picture is figs/T6/t6-01-place-the-cut.
+inputs:
+  - key: c
+    label: {en: "Cut in percent", vi: "Chỗ cắt, %"}
+    min: 0
+    max: 90
+    step: 1
+    start: 20
+  - key: e
+    label: {en: "Conversion at the end in percent", vi: "Độ chuyển hoá ở cuối, %"}
+    min: 60
+    max: 90
+    step: 5
+    start: 90
+readout:
+  - key: tank
+    label: {en: "Tank", vi: "Bình khuấy"}
+    digits: 2
+  - key: tube
+    label: {en: "Tube", vi: "Ống"}
+    digits: 2
+  - key: sum
+    label: {en: "Together", vi: "Cộng lại"}
+    digits: 2
+say:
+  tube:
+    en: "Only a tube. It must climb the whole hill at the left."
+    vi: "Chỉ có ống. Nó phải leo cả ngọn đồi bên trái."
+  tank:
+    en: "Only a tank. It works at the last and slow point."
+    vi: "Chỉ có bình khuấy. Nó làm việc ở điểm cuối, nơi phản ứng chậm."
+  best:
+    en: "This is as good as the best cut, or within 3 percent of it."
+    vi: "Chỗ này tốt bằng chỗ cắt tốt nhất, hoặc chỉ kém không quá 3 %."
+  cut:
+    en: "Two vessels, but there is a better place. Look for the bottom of the valley."
+    vi: "Hai thiết bị, nhưng còn chỗ cắt tốt hơn. Hãy tìm đáy thung lũng."
+checks:
+  - in: {c: 0, e: 90}
+    out: {tank: 0.0, tube: 6.803505257608338, sum: 6.803505257608338, say: tube}
+  - in: {c: 20, e: 90}
+    out: {tank: 1.2019230769230769, tube: 3.5454087195868556, sum: 4.747331796509933, say: cut}
+  - in: {c: 49, e: 90}
+    out: {tank: 1.940586373915351, tube: 2.2279860349712406, sum: 4.168572408886591, say: best}
+  - in: {c: 90, e: 90}
+    out: {tank: 9.988901220865706, tube: 0.0, sum: 9.988901220865706, say: tank}
+  - in: {c: 75, e: 60}
+    out: {tank: 2.483443708609271, tube: 0.0, sum: 2.483443708609271, say: tank}
+  - in: {c: 45, e: 75}
+    out: {tank: 1.7962279213651329, tube: 1.2904626402872879, sum: 3.0866905616524205, say: best}

@@ -1,0 +1,8 @@
+"of 100 it calls harmful": "trong 100 nó gọi là có hại"
+"truly harmful": "thật sự có hại"
+"false alarm": "báo động giả"
+"of 100 it calls safe": "trong 100 nó gọi là an toàn"
+"truly safe": "thật sự an toàn"
+"missed": "bỏ sót"
+"computed for finds 80, clears 80, one harmful in ten": "tính ra cho: tìm ra 80, cho qua 80, cứ mười có một có hại"
+"Two bars, each a hundred units wide. Top bar, of every hundred the test calls harmful: about 31 are truly harmful (the worth of a yes) and 69 are false alarms. Bottom bar, of every hundred it calls safe: about 97 are truly safe (the worth of a no) and 3 are missed. The worth of a yes is far smaller than the worth of a no, because harm is rare.": "Hai thanh, mỗi thanh rộng một trăm đơn vị. Thanh trên, trong mỗi trăm phân tử phép thử gọi là có hại: khoảng 31 thật sự có hại (giá trị của câu có) và 69 là báo động giả. Thanh dưới, trong mỗi trăm phân tử nó gọi là an toàn: khoảng 97 thật sự an toàn (giá trị của câu không) và 3 bị bỏ sót. Giá trị của câu có nhỏ hơn nhiều so với câu không, vì cái hại hiếm."

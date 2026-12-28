@@ -1,0 +1,11 @@
+key: cod4102096
+type: web
+title: "Crystallography Open Database, entry 4102096: a copper(I) iodide with the two-armed phosphine Xantphos"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/4102096.html
+accessed: 2026-12-28
+open: true
+note: "173 K. From J. Huang and others, Journal of the American Chemical Society 132, 2010, pages 3674 to 3675, doi 10.1021/ja100354j."
+uses:
+  I3/06: "P-Cu-P 112.4 degrees, computed from the record; the drawing of the molecule."

@@ -1,0 +1,14 @@
+key: zhou2022
+type: article
+authors: [Z. Zhou, H. Ren, L. Zhou, P. Wang, X. Lou, H. Zou, Y. Cao]
+title: "Recent Development on Determination of Low-Level 90Sr in Environmental and Biological Samples: A Review"
+journal: "Molecules"
+year: 2022
+volume: "28"
+pages: "90"
+doi: "10.3390/molecules28010090"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The full text was read in the open archive Europe PMC."
+uses:
+  P10/14: "The highest beta energies of strontium-90 and yttrium-90, and why the element must be separated first."

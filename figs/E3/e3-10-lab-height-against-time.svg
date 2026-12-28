@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-lab-height-against-time from figs/E3/e3-10-graphs.py, function lab_time; fig:yol-lab-record -->
-<metadata id="m3-figure">{"name": "e3-10-lab-height-against-time", "source": "figs/E3/e3-10-graphs.py", "function": "lab_time", "labels": ["fig:yol-lab-record"], "sha256": "ea5d45e7be5fd9cf70092b79fd52f27b6d6194a2c73e6d943b1116a58201e3dc", "kind": "graph", "alt": "Invented points as open rings. Across: the time after stirring from 0 to 40 minutes. Upward: h divided by H from 0 to 1. Cup A: 0.1 at 1 minute, 0.25 at 2, 0.55 at 5, 0.8 at 10, 0.92 at 20 and 0.96 at 40 minutes. Cup B: zero up to 5 minutes, then 0.05, 0.15 and 0.3. A dashed line at one half meets the line of A at 4.5 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-lab-height-against-time", "source": "figs/E3/e3-10-graphs.py", "function": "lab_time", "labels": ["fig:yol-lab-record"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "graph", "alt": "Invented points as open rings. Across: the time after stirring from 0 to 40 minutes. Upward: h divided by H from 0 to 1. Cup A: 0.1 at 1 minute, 0.25 at 2, 0.55 at 5, 0.8 at 10, 0.92 at 20 and 0.96 at 40 minutes. Cup B: zero up to 5 minutes, then 0.05, 0.15 and 0.3. A dashed line at one half meets the line of A at 4.5 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

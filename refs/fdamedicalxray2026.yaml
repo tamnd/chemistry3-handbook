@@ -1,0 +1,11 @@
+key: fdamedicalxray2026
+type: web
+title: "Medical X-ray Imaging"
+publisher: "U.S. Food and Drug Administration"
+year: 2026
+url: "https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging"
+accessed: 2026-12-28
+open: true
+note: "Read for the sentences on benefit and risk: an examination when it is needed to answer a medical question, with as little radiation as the answer allows. The year is the year of reading."
+uses:
+  P10/13: "The two sentences on when a picture is right."

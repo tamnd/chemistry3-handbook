@@ -38,7 +38,7 @@ In a study of 2025 the same green tea was made twice in the same way. The two am
 
 How many? Let one cup scatter by 12.7 percent, and let all the work of the instrument have an error of 3 percent (a model). The mean of $n$ cups has the error
 
-$$ u = \sqrt{\frac{12.7^2}{n} + 3^2}\ \text{percent}. $$ {#eq:pik-cups}
+$$ u = \sqrt{\frac{\qty{12.7}{}^2}{n} + 3^2}\ \text{percent}. $$ {#eq:pik-cups}
 
 One cup gives 13 percent, two cups give 9.5, four give 7.0 and nine give 5.2. If ± 10 percent is good enough, two cups will do. This number comes from *one* pair of cups, so it is itself a rough guide.
 

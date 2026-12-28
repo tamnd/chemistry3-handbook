@@ -15,6 +15,9 @@ chbFigure("mix-and-turn", (function () {
     }
     return d + "Z";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -37,7 +40,7 @@ chbFigure("mix-and-turn", (function () {
       out.push('<path fill="none" stroke="currentColor" stroke-width="1.6" d="M' + t.f2(CX - x) + " " + t.f2(CY - y) + "A34 34 0 0 1 " + t.f2(CX + x) + " " + t.f2(CY - y) + '"/>');
       out.push('<circle fill="currentColor" cx="' + CX + '" cy="' + CY + '" r="3.5"/>');
       out.push('<text class="lab" x="' + CX + '" y="22" text-anchor="middle">' + m.angle.toFixed(1) + "°</text>");
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

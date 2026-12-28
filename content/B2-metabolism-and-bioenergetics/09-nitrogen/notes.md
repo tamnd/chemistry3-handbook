@@ -38,7 +38,7 @@ Be careful with the faults of @sec:ure-row. In each class there may be a child w
 
 ## Where it goes
 
-Chapter 10 takes the NADH that was filled here, and Chapter 11 the price of an ATP. In Chapter 14 the liver, in which this circle stands, is one of five organs that share a day. What happens to urea on a field belongs to F6 and to fertiliser, and nitrogen in rivers and lakes belongs to E2. The medical side of missing enzymes is in Volume B13.
+Chapter 10 takes the NADH that was filled here, and Chapter 11 the price of an ATP. In Chapter 14 the liver, in which this circle stands, is one of five organs that share a day. What happens to urea on a field belongs to F6 and to fertiliser, and nitrogen in rivers and lakes belongs to E2. What a missing enzyme means for a person is a question of medicine, and no volume of this series treats it.
 
 ## Talk about it
 

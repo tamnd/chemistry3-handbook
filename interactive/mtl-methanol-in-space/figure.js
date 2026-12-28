@@ -18,7 +18,7 @@ chbFigure("mtl-methanol-in-space", (function () {
       var parts = S.molecule(ONE, o, t.f2).concat(S.molecule(TWO, o, t.f2));
       parts.push({ z: (a.z + b.z) / 2, svg: S.line([a.x, a.y], [b.x, b.y], "ref", t.f2) });
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(parts) +
-        '<line class="ref" x1="12" y1="16" x2="36" y2="16"/><text class="lab" x="42" y="20" text-anchor="start">' + (vi ? "liên kết hydro" : "hydrogen bond") + "</text>";
+        '<line class="ref" x1="12" y1="16" x2="36" y2="16"/><text class="lab" x="42" y="20" text-anchor="start">' + (vi ? "liên kết hydrogen" : "hydrogen bond") + "</text>";
     },
   };
 })());
