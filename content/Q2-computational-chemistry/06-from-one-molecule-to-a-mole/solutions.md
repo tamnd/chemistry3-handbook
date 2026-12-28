@@ -73,7 +73,7 @@ title: Answers
 :::
 
 ::: answer exr:ens-neon-argon
-*(b)* 146.34 and 154.86 J/(mol K), so argon has 6 % more. *(c)* Nothing: only the mass counts.
+*(b)* 146.33 and 154.85 J/(mol K), so argon has 6 % more. *(c)* Nothing: only the mass counts.
 :::
 
 ::: solution exr:ens-neon-argon
