@@ -1,0 +1,11 @@
+key: wikipediastressconcentration2026
+type: web
+title: "Stress concentration"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Stress_concentration"
+accessed: 2026-12-28
+open: true
+note: "Read for the factor of 3 at a round hole in a wide plate, for the equation of Inglis for a hole with the form of an ellipse, and for the round hole at the end of a crack. The papers that the page cites were not opened."
+uses:
+  M3/04: "The factor at a hole and the equation of Inglis."

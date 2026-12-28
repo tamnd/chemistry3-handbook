@@ -22,7 +22,7 @@ So the numbers have a history of their own. One way uses light that comes from h
 
 ::: example ex:fcp-how-far-is-iodine (Is the strongest band where we expect it?)
 The bond of iodine grows from 266.6 to 302.5 pm, by 35.8 pm. The cloud of the lowest state has $\sigma = 3.53$ pm. *Which band should be the strongest?* Take the two valleys as equal springs:
-$$ \bar v = \left(\frac{35.8}{2 \cdot 3.53}\right)^2 = 5.07^2 \approx 26. $$
+$$ \bar v = \left(\frac{\qty{35.8}{}}{2 \cdot \qty{3.53}{}}\right)^2 = \qty{5.07}{}^2 \approx 26. $$
 
 *Look back.* The upper valley is not an equal spring. It is softer, and its walls are not alike. The full computation with both curves has its largest weight, 0.032, at $v' = 30$. The rough formula is close to it. And no weight is larger than about 3 percent: one jump is shared by more than thirty bands.
 :::
@@ -37,7 +37,7 @@ Iodine has a soft bond, and its first step is only 213 cm⁻¹. At room temperat
 *First, the distance.* The band to $v' = 20$ from the lowest state has its top at 559.0 nm, which is 17,889 cm⁻¹. The band to the same $v' = 20$ from the state $v'' = 1$ is at 565.8 nm, 17,674 cm⁻¹. The difference is 215 cm⁻¹. For eleven such pairs the mean is 214 cm⁻¹, and the table has 213.3 for the first step of the lower valley.
 
 *Second, the strength.* How many molecules have one step at 295 K? Heat gives $k_\mathrm{B}T/hc = \qty{205}{cm^{-1}}$. So
-$$ \frac{N_1}{N_0} = \mathrm{e}^{-213.3/205.0} = 0.353. $$
+$$ \frac{N_1}{N_0} = \mathrm{e}^{-\qty{213.3}{}/\qty{205.0}{}} = \qty{0.353}{}. $$
 
 *Look back.* For each hundred molecules in the lowest state there are 35 with one step, and 12 with two. That is a large hot crowd. The difference of two bands with the same end tells the step at the *start*. The difference of two bands with the same start tells the step at the *end*. So one spectrum measures both valleys.
 :::

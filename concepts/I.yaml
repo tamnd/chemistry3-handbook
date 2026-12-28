@@ -524,7 +524,7 @@
     vi: phức hydride
   forms:
     en: [hydride complexes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/03-a-hydrogen-on-a-metal
   prerequisites: [hydride, electron-count]
 - id: dihydrogen-complex
   term:
@@ -532,7 +532,7 @@
     vi: phức dihydrogen
   forms:
     en: [dihydrogen complexes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/03-a-hydrogen-on-a-metal
   prerequisites: [metal-hydride-complex]
 - id: metal-carbene
   term:
@@ -540,7 +540,7 @@
     vi: phức carbene
   forms:
     en: [metal carbenes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/04-fischers-carbon
   prerequisites: [electron-count]
 - id: agostic-interaction
   term:
@@ -548,7 +548,7 @@
     vi: tương tác agostic
   forms:
     en: [agostic interactions]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/05-schrocks-carbon
   prerequisites: [electron-count]
 - id: cone-angle
   term:
@@ -649,8 +649,28 @@
     vi: xúc tác metallocen
   forms:
     en: [metallocene catalysts]
-  home: I3/12-making-chains
+  home: I3/12-making-chains/03-two-tilted-rings
   prerequisites: [sandwich-complex, tacticity]
+- id: single-site-catalyst
+  term:
+    en: single-site catalyst
+    vi: xúc tác một loại tâm
+  forms:
+    en: [single-site catalysts]
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [metallocene-catalyst]
+- id: site-control
+  term:
+    en: site control
+    vi: điều khiển bởi tâm xúc tác
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
+- id: chain-end-control
+  term:
+    en: chain-end control
+    vi: điều khiển bởi đầu mạch
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
 - id: olefin-metathesis
   term:
     en: olefin metathesis

@@ -1,0 +1,66 @@
+# M3, chapter 5. A full round pole on two supports, 0.50 m long, load in the middle, bends by 10 mm at most and must not yield.
+# m = rho pi L (4 F L^3 / (48 d E pi))^(1/2) for the stiffness and rho pi L (F L / (pi s))^(2/3) for the strength. Values of data/M3/map-of-solids. The still picture is figs/M3/m3-05-load-grows-limit-changes.py.
+inputs:
+  - key: metal
+    label: {en: "Metal: 1 steel, 2 aluminium, 3 magnesium, 4 titanium alloy", vi: "Kim loại: 1 thép, 2 nhôm, 3 magie, 4 hợp kim titan"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: power
+    label: {en: "Load in newtons, power of ten", vi: "Tải trọng tính bằng niutơn, lũy thừa của 10"}
+    min: 1
+    max: 4
+    step: 0.1
+    start: 2
+readout:
+  - key: load
+    label: {en: "Load", vi: "Tải trọng"}
+    unit: "N"
+    digits: 0
+  - key: stiff
+    label: {en: "Mass that the stiffness needs", vi: "Khối lượng mà độ cứng đòi hỏi"}
+    unit: "g"
+    digits: 0
+  - key: strong
+    label: {en: "Mass that the strength needs", vi: "Khối lượng mà độ bền đòi hỏi"}
+    unit: "g"
+    digits: 0
+  - key: mass
+    label: {en: "Mass of the pole", vi: "Khối lượng cây sào"}
+    unit: "g"
+    digits: 0
+say:
+  stiffness:
+    en: "The stiffness rules. A stronger alloy would not make this pole lighter."
+    vi: "Độ cứng quyết định. Một hợp kim bền hơn không làm cây sào này nhẹ đi."
+  strength:
+    en: "The strength rules. Now a stronger alloy pays."
+    vi: "Độ bền quyết định. Lúc này hợp kim bền hơn mới có ích."
+checks:
+  - in: {metal: 2, power: 2}
+    out: {load: 100, stiff: 93.7925326636, strong: 68.2341001288, mass: 93.7925326636, say: stiffness}
+  - in: {metal: 1, power: 2}
+    out: {load: 100, stiff: 158.97062159, strong: 197.904069008, mass: 197.904069008, say: strength}
+  - in: {metal: 1, power: 1}
+    out: {load: 10, stiff: 50.2709245279, strong: 42.637139157, mass: 50.2709245279, say: stiffness}
+  - in: {metal: 1, power: 1.4}
+    out: {load: 25.1188643151, stiff: 79.6740460629, strong: 78.7870289539, mass: 79.6740460629, say: stiffness}
+  - in: {metal: 1, power: 1.5}
+    out: {load: 31.6227766017, stiff: 89.3957500115, strong: 91.8589316835, mass: 91.8589316835, say: strength}
+  - in: {metal: 2, power: 2.8}
+    out: {load: 630.95734448, stiff: 235.596190175, strong: 232.988669752, mass: 235.596190175, say: stiffness}
+  - in: {metal: 2, power: 2.9}
+    out: {load: 794.328234724, stiff: 264.343273139, strong: 271.644845375, mass: 271.644845375, say: strength}
+  - in: {metal: 3, power: 3}
+    out: {load: 1000, stiff: 239.190311019, strong: 238.755417105, mass: 239.190311019, say: stiffness}
+  - in: {metal: 3, power: 3.1}
+    out: {load: 1258.92541179, stiff: 268.375943053, strong: 278.368379162, mass: 278.368379162, say: strength}
+  - in: {metal: 4, power: 4}
+    out: {load: 10000, stiff: 1208.13845412, strong: 1076.6305144, mass: 1208.13845412, say: stiffness}
+  - in: {metal: 4, power: 1}
+    out: {load: 10, stiff: 38.2046924385, strong: 10.766305144, mass: 38.2046924385, say: stiffness}
+  - in: {metal: 2, power: 4}
+    out: {load: 10000, stiff: 937.925326636, strong: 1470.05912361, mass: 1470.05912361, say: strength}
+  - in: {metal: 3, power: 1.3}
+    out: {load: 19.9526231497, stiff: 33.7865294624, strong: 17.5638573303, mass: 33.7865294624, say: stiffness}

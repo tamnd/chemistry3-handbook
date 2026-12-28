@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Faraday saw the effect twice. In 1833 it was silver sulphide, and in 1838 lead fluoride. He put both into his *Experimental Researches* [@faraday1849]. The word *ion* is his too, so the man who gave the walkers their name also saw what they do in a solid. A long review of the field begins with him [@hull2004].
+Faraday saw the effect twice. In 1833 it was silver sulfide, and in 1838 lead fluoride. He put both into his *Experimental Researches* [@faraday1849]. The word *ion* is his too, so the man who gave the walkers their name also saw what they do in a solid. A long review of the field begins with him [@hull2004].
 
 Nernst's lamp of 1897 gave light long before chemists had a sign for an empty place [@wikipedianernstlamp2026]. Carl Tubandt and Erich Lorenz wrote in 1914 about the conductivity of crystals of salts [@tubandt1914]. The places of the ions in hot silver iodide came in 1934, in a paper by Lester Strock [@strock1934].
 
@@ -27,7 +27,7 @@ A lithium cell is no object for a lesson about this chapter, also not an old one
 ## Loose ends
 
 - *What we read.* Of Faraday we read the paragraphs themselves. Of the papers of Tubandt and Lorenz, of Strock, and of Wang and others we know the titles only. Of Dreyfus and Nowick, Etzel and Maurer, Takahashi and others, Arzigian, Zhang and others, Yamamoto and others, He and others, and of the review by Hull we read the summaries. The numbers on oxygen sensors and on the Nernst lamp come from an encyclopedia, and so does the factor 4000 for silver iodide.
-- *Silver sulphide is no clean case.* When it is hot, electrons move in it as well as ions. So Faraday's first example is a mixture of two effects.
+- *Silver sulfide is no clean case.* When it is hot, electrons move in it as well as ions. So Faraday's first example is a mixture of two effects.
 - *Ten million million tries* is a round number. For salt the measured hops are about 150 times more (@sec:hop-test). The text uses the round number, so that you can compare hills.
 - *A test of two laboratories.* The hops of 1962 and the mobility of 1950 both come from currents. When they agree with the law, this says that two laboratories agree. A test of the law itself needs a diffusion that was measured without a current. We did not look for one.
 - *The law of Nernst and Einstein in fast conductors* is a first look. Ions that are close together do not hop independently, so the 3.6 ps in @ex:hop-silver have no second digit.
@@ -45,7 +45,7 @@ Chapter 12 asks why solids react so slowly, and the walk of this chapter is the 
 
 ## Other books
 
-Faraday's *Experimental Researches* are free to read in Project Gutenberg [@faraday1849]. He numbered his paragraphs. Try 432 to 436 on silver sulphide, and 1340 on lead fluoride. The computer study of zirconia by Good and others is open too, and it has a table with the three hills [@good2011].
+Faraday's *Experimental Researches* are free to read in Project Gutenberg [@faraday1849]. He numbered his paragraphs. Try 432 to 436 on silver sulfide, and 1340 on lead fluoride. The computer study of zirconia by Good and others is open too, and it has a table with the three hills [@good2011].
 
 ## Talk about it
 

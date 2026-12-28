@@ -1,0 +1,12 @@
+key: wikipediasigmabond2026
+type: web
+authors: [Wikipedia contributors]
+title: "Sigma-bond metathesis"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Sigma-bond_metathesis"
+accessed: "2026-12-28"
+open: true
+note: "Read in full. CC BY-SA 4.0. The page writes that the exchange is mainly seen for metals without d electrons, for example Sc(III) and Zr(IV)."
+uses:
+  I3/12: "An exchange in a ring of four atoms at a metal without d electrons."

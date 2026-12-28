@@ -81,7 +81,7 @@ chbFigure("oily-inside", (function () {
         last = INNER[v.count - 1];
         tags = '<text class="lab" style="font-size:14px;font-weight:700" x="12" y="22">' + v.count + ". " + last[1] + " " + last[0] + "</text>";
       }
-      [[CA[0], vi ? "đầu amin" : "amino end"], [CA[CA.length - 1], vi ? "đầu axit" : "acid end"]].forEach(function (e) {
+      [[CA[0], vi ? "đầu amino" : "amino end"], [CA[CA.length - 1], vi ? "đầu acid" : "acid end"]].forEach(function (e) {
         q = on(e[0]);
         tags += '<text class="lab" text-anchor="' + (q.x < W / 2 ? "end" : "start") + '" x="' + t.f2(q.x < W / 2 ? Math.max(62, q.x - 7) : Math.min(W - 62, q.x + 7)) + '" y="' +
           t.f2(Math.max(40, Math.min(H - 8, q.y))) + '">' + e[1] + "</text>";

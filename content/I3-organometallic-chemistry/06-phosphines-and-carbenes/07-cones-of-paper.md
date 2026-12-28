@@ -14,7 +14,7 @@ Write a guess first. Of cones with 109° I think that ______ fit, with 120° ___
 From a flat piece of paper to a cone. The length $s$ from the centre to the edge becomes the wall. The table gives the angle $\alpha$ of the piece for each cone angle $\theta$.
 :::
 
-::: lab lab:tol-cone-of-paper (Cones round one point) {kind=activity materials=none}
+::: lab lab:tol-cone-of-paper (Cones round one point) {kind=activity kit=kitchen,models materials="paper 4 pieces, scissors 1 piece, sticky-tape 1 piece"}
 
 The lab takes about an hour, we think. You need four sheets of paper, a pencil, a ruler, a protractor, scissors, some sticky tape, and a glass or a lid that is about 10 cm wide.
 
@@ -22,7 +22,7 @@ The lab takes about an hour, we think. You need four sheets of paper, a pencil, 
 
 - **Scissors:** they are for the reader and not for a small child beside him. Sit down while you cut, and keep the points away from you and from others.
 - **A small child beside you:** the snippets and the small cones do not go into anybody's mouth.
-- **Eyes:** put the cones together on the table and not in front of your face.
+- **Eyes and hands:** safety glasses and gloves are not needed, for only paper is cut. Put the cones together on the table and not in front of your face.
 - **Throw away:** the snippets go into the waste paper, and the pieces with tape on them into the bin.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, or if somebody chokes, call the emergency number at once. Write it here before you start: ______
 - Everything here is paper. No chemical is needed, and nothing in this lab is a reason to get one.
@@ -77,4 +77,4 @@ Each time it is one more than paper allows. A real phosphine is no stiff cone. I
 
 Make blades. Take your three cones of 145°. Divide the rim of each into six equal parts. Cut every second part out, from the rim nearly down to the tip. Each cone is now a wheel with three blades. Try again to bring three of them round one point, with the axes in one plane and 120° between them, and with each blade in the gap of the next wheel.
 
-By our sums it should work. Whole cones of 145° cut through each other there, at two lines on each side, 57° away from the plane of the axes. If a wheel has a gap at these places, nothing is in the way. If it works in your hands, you have built @fig:tol-mesh. If it does not, write to us what was in the way.
+By our sums it should work. Whole cones of 145° cut through each other there, at two lines on each side. Along the rim they lie 57° away from the plane of the axes. If a wheel has a gap at these places, nothing is in the way. If it works in your hands, you have built @fig:tol-mesh. If it does not, write to us what was in the way.
