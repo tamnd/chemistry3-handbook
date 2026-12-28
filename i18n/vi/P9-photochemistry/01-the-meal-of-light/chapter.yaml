@@ -1,0 +1,11 @@
+title: Bữa ăn của ánh sáng
+budget: 36
+concepts: [photochemical-reaction, laws-of-photochemistry]
+figures: [p9-01-opening-two-newspapers, p9-01-three-views-first-photon, p9-01-things-light-does, p9-01-light-or-warmth, p9-01-check-photochemical-or-not, p9-01-price-list-of-bonds, p9-01-colour-to-kilojoules, p9-01-paying-is-not-enough, p9-01-glass-lets-through, p9-01-check-which-colour-pays, p9-01-one-molecule-in-a-cold-crowd, p9-01-share-against-temperature, p9-01-stair-or-lift, p9-01-hot-for-a-moment, p9-01-check-hotter-lamp, p9-01-only-what-is-taken, p9-01-one-photon-one-molecule, p9-01-small-print, p9-01-a-million-from-one, p9-01-check-which-law, p9-01-lamp-and-clock, p9-01-number-and-size, p9-01-sun-on-a-table, p9-01-check-red-or-blue-lamp, p9-01-bowl-and-photons, p9-01-error-light-is-gentle-heat, p9-01-problem-three-lamps, p9-01-summary-light-as-reagent]
+sims: []
+data: [P9/lamps-by-the-mole]
+sources: [codata2022, cox1989, feller1982, mckagan2007, pvlibspectrum2026, wagman1968, wikipediacandela2026, wikipediaciamician2026, wikipedianewsprint2026, wikipediaphotochemistry2026, wikipediaphotoelectrochemical2026, wikipediaphotographicfilm2026, wikipediaquantumyield2026, wikipediarice2026, wikipediasafelight2026, wikipediaultraviolet2026]
+source: content/P9-photochemistry/01-the-meal-of-light/chapter.yaml
+source_hash: ad1ef9db
+translator: agent:vi-2026-12
+reviewed_by: ""
