@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-12-check-pile from figs/T2/t2-12-check-pile.py, function views; fig:mbr-check-pile -->
-<metadata id="m3-figure">{"name": "t2-12-check-pile", "source": "figs/T2/t2-12-check-pile.py", "function": "views", "labels": ["fig:mbr-check-pile"], "sha256": "79491142b77fd381ced3d4d92dc3e63f097c545532341d3126e71fd7d5717baa", "kind": "graph", "sidecar": "dc9a96ce3ddc748e444d6daf7a2afa1024d02917a55f1161280cce36e8b79049", "alt": "The salt along a line through a membrane. On the left of the membrane it is close to zero. On the right it is high, highest at the membrane, and falls through a film to the value of the stream."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-check-pile", "source": "figs/T2/t2-12-check-pile.py", "function": "views", "labels": ["fig:mbr-check-pile"], "sha256": "79491142b77fd381ced3d4d92dc3e63f097c545532341d3126e71fd7d5717baa", "kind": "graph", "sidecar": "11af233287f77bae06c8aa4525f17413608e828ed2340ca8a0e0725a2b5906d4", "alt": "The salt along a line through a membrane. On the left of the membrane it is close to zero. On the right it is high, highest at the membrane, and falls through a film to the value of the stream."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ Hãy đổ muối vào nước rồi khuấy. Việc ấy chẳng tốn gì. Bâ
 Hai khí trộn lẫn khi vách ngăn được bỏ đi. Muốn đưa mỗi khí về lại nửa của mình, bên ngoài phải bỏ ra đúng ngần ấy công. Các hạt chỉ là hình vẽ, không đếm theo số thật.
 :::
 
-Khi hai khí trộn lẫn, năng lượng Gibbs giảm: với một mol gồm hai phần bằng nhau, nó giảm $RT\ln 2$. Phần giảm ấy là một món quà. Một cỗ máy khéo có thể lấy nó ra thành công. Tập P3 đã làm việc này với một ống chữ U và nước muối.
+Khi hai khí trộn lẫn, năng lượng Gibbs giảm: với một mol gồm hai phần bằng nhau, nó giảm $RT\ln 2$. Phần giảm ấy là một món quà. Một cỗ máy khéo có thể lấy nó ra dưới dạng công. Tập P3 đã làm việc này với một ống chữ U và nước muối.
 
 Bây giờ hãy cho cuộn phim chạy ngược (@fig:mbr-unmixing-backwards). Năng lượng Gibbs phải tăng đúng ngần ấy, và khi nhiệt độ và áp suất không đổi thì phải có thứ khác bỏ công ra. Giả sử có cỗ máy làm được với ít công hơn. Bạn chỉ việc ghép nó với phép trộn lẫn, và cả hai cùng nhau sẽ sinh công mãi mãi từ con số không. Định luật thứ hai nói: không được.
 
@@ -66,11 +66,11 @@ Năm 2025, cứ một triệu phần không khí thì có 425 phần carbon diox
 *Nó nói gì?* Trong không khí, khí này loãng hơn trong ống khói 280 lần. Công tối thiểu chỉ lớn gấp 3,7 lần. Logarit thật tử tế.
 :::
 
-Nhưng cỗ máy không chỉ trả tiền cho entropy. Muốn lấy một mol carbon dioxide từ không khí, nó phải đẩy 2350 mol không khí. Quạt phải chạy, và các mặt giữ khí phải rộng. Khoản này không đi theo logarit. Nó đi theo $1/x$. Vì thế công tối thiểu là cái sàn, chứ không phải lời chào giá.
+Nhưng cỗ máy không chỉ trả tiền cho entropy. Muốn lấy một mol carbon dioxide từ không khí, nó phải đẩy 2350 mol không khí. Quạt phải chạy, và các mặt giữ khí phải rộng. Khoản này không tăng theo logarit. Nó tỉ lệ với $1/x$. Vì thế công tối thiểu là cái sàn, chứ không phải lời chào giá.
 
 ## Giá của nước ngọt {#sec:mbr-sea-price}
 
-Với biển, cùng công thức ấy có một gương mặt tiện dùng hơn. Hãy ép nước ngọt ra khỏi một biển lớn, qua một bức vách mà chỉ nước đi qua được. Bạn cần áp suất thẩm thấu $\Pi$ của biển. Ép một thể tích $V$ đi qua thì tốn công $\Pi V$, và đó chính là công tối thiểu, viết bằng những chữ khác.
+Với nước biển, chính công thức ấy có một dạng tiện dùng hơn. Hãy ép nước ngọt ra khỏi một biển lớn, qua một bức vách mà chỉ nước đi qua được. Bạn cần áp suất thẩm thấu $\Pi$ của biển. Ép một thể tích $V$ đi qua thì tốn công $\Pi V$, và đó chính là công tối thiểu, viết bằng những chữ khác.
 
 ::: example ex:mbr-sea (Một mét khối từ biển)
 Áp suất thẩm thấu của nước biển vào khoảng 26 bar. Tập P3 tìm ra 25,6 bar từ điểm đông đặc của nó (@ex:osm-sea). Chúng ta dùng số tròn.

@@ -8,12 +8,12 @@ reviewed_by: ""
 
 Trên bàn có một hỗn hợp, trong cuốn quảng cáo có bảy cỗ máy. Đừng bắt đầu từ máy.
 
-## Mỗi cách dùng một chỗ khác nhau {#sec:mbr-one-difference}
+## Mỗi cách dựa vào một điểm khác biệt {#sec:mbr-one-difference}
 
-Không cỗ máy nào tách được hai thứ giống nhau về mọi mặt. Mỗi máy lấy một tính chất mà hai thứ ấy khác nhau, rồi làm cho chỗ khác nhau ấy lớn lên.
+Không cỗ máy nào tách được hai thứ giống nhau về mọi mặt. Mỗi máy lấy một tính chất ở đó hai thứ ấy khác nhau, rồi làm cho sự khác biệt lớn lên.
 
 ::: figure fig:mbr-map-of-ways {fig=t2-12-map-of-ways width=1}
-Bảy cách tách và chỗ khác nhau mà mỗi cách dùng đến, theo kích thước của thứ được tách. Các ranh giới chỉ để định hướng, vì các cách chồng lên nhau.
+Bảy cách tách và điểm khác biệt mà mỗi cách dựa vào, theo kích thước của thứ được tách. Các ranh giới chỉ để định hướng, vì các cách chồng lên nhau.
 :::
 
 - *Đun sôi rồi ngưng tụ* dùng áp suất hơi (Chương 9).
@@ -32,7 +32,7 @@ Nếu hai chất sôi ở nhiệt độ gần như nhau thì cách thứ nhất 
 Bốn câu hỏi trước khi chọn. Mũi tên chỉ điều mà mỗi câu trả lời thường dẫn đến.
 :::
 
-1. *Khác nhau ở đâu?* Hãy ghi điểm sôi, kích thước, điện tích, cách hoà tan. Chỗ khác nhau lớn nhất là ứng viên đầu tiên.
+1. *Khác nhau ở đâu?* Hãy ghi điểm sôi, kích thước, điện tích, cách hoà tan. Điểm khác biệt lớn nhất là ứng viên đầu tiên.
 2. *Loãng đến đâu?* Nếu chất bạn cần chỉ là một vết, đừng đun bay hết phần còn lại. Hãy để vết ấy bám vào một mặt. Nếu nó là phần lớn, hãy cho *nó* đi qua và giữ vết kia lại.
 3. *Cần tinh khiết đến đâu?* Màng tách khá tốt chỉ trong một bước, nhưng hiếm khi cho sản phẩm tinh khiết. Tháp thì thêm mâm được. Tầng hạt có ranh giới gọn cho khí sạch cho đến lúc thoát.
 4. *Bao nhiêu?* Tháp càng lớn thì mỗi tấn càng rẻ. Màng và tầng hạt lớn lên bằng cách đếm: gấp đôi việc thì gấp đôi số lượng.
@@ -44,7 +44,7 @@ Câu trả lời thường là hai cách nối tiếp nhau. Cách đầu lấy p
 
 *0,04 phần trăm carbon dioxide cuối cùng trong một khí khô.* Một cái tháp sẽ phải làm lạnh toàn bộ khí. Tầng hạt giữ vết ấy lại và cho phần còn lại đi qua. Tầng hạt thắng, và cách đổi nhiệt độ làm trống nó.
 
-*Một nửa benzene, một nửa toluene, cần tinh khiết 99 phần trăm.* Cả hai tan trong gần như cùng những thứ, và có kích thước gần bằng nhau. Điểm sôi cách nhau 30 °C, và mỗi chất đều có rất nhiều. Tháp thắng, dù nó phí phần lớn số nhiệt.
+*Một nửa benzene, một nửa toluene, cần tinh khiết 99 phần trăm.* Cả hai tan trong gần như cùng những dung môi, và có kích thước gần bằng nhau. Điểm sôi cách nhau 30 °C, và mỗi chất đều có rất nhiều. Tháp thắng, dù nó phí phần lớn số nhiệt.
 :::
 
 ## Giá thật bên cạnh giá thấp nhất {#sec:mbr-price-beside-least}

@@ -40,7 +40,7 @@ Bạn cần bút chì, giấy và máy tính bỏ túi. Không có gì bị đun
 Hãy che phần này lại cho đến khi bạn có bảng của riêng mình.
 
 ::: figure fig:mbr-three-seas {fig=t2-12-three-seas width=1}
-Áp suất thẩm thấu ở 25 °C theo lượng muối trong một kilôgam nước biển. Đường gạch là lí tưởng. Đường liền thấp hơn một phần mười, như đã đo với đại dương. Các chấm là ba vùng biển của bài này.
+Áp suất thẩm thấu ở 25 °C theo lượng muối trong một kilôgam nước biển. Đường nét gạch là lí tưởng. Đường liền thấp hơn một phần mười, như đã đo với đại dương. Các chấm là ba vùng biển của bài này.
 :::
 
 | | Biển Baltic | Đại dương | Biển Đỏ |

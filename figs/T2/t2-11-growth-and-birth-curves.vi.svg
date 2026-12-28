@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-11-growth-and-birth-curves from figs/T2/t2-11-growth-and-birth-curves.py, function views; fig:scd-growth-and-birth-curves -->
-<metadata id="m3-figure">{"name": "t2-11-growth-and-birth-curves", "source": "figs/T2/t2-11-growth-and-birth-curves.py", "function": "views", "labels": ["fig:scd-growth-and-birth-curves"], "sha256": "6237439412e70be7c54f35f06a488bcf61679670d07044c819c95efbda1241df", "kind": "graph", "sidecar": "7364d7d80a48aee44962922a6e799fdef29042cc732abf528843c305968b87e8", "alt": "A straight green line climbs from zero. A red curve lies on zero for a long time and then shoots up. A dashed line stands where the red curve begins to climb."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-growth-and-birth-curves", "source": "figs/T2/t2-11-growth-and-birth-curves.py", "function": "views", "labels": ["fig:scd-growth-and-birth-curves"], "sha256": "6237439412e70be7c54f35f06a488bcf61679670d07044c819c95efbda1241df", "kind": "graph", "sidecar": "ff188262ea3f5448088001ad0a01b32ac79b5c450f5dac933fb47125098c9c68", "alt": "A straight green line climbs from zero. A red curve lies on zero for a long time and then shoots up. A dashed line stands where the red curve begins to climb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

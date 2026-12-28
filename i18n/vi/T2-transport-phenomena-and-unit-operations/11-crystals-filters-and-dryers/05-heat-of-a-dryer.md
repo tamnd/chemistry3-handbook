@@ -24,7 +24,7 @@ $$ \qty{5.0e5}{Pa}\times\qty{1.0e-3}{m^3} = \qty{500}{J} . $$
 :::
 
 ::: figure fig:scd-three-ways-out {fig=t2-11-three-ways-out width=1}
-Năng lượng cho một kilôgam nước, trên một trục đi theo từng nấc mười lần. Thanh đầu là công của một máy ép không mất mát gì. Ba thanh kia là nhiệt.
+Năng lượng cho một kilôgam nước, trên một trục chia theo từng nấc mười lần. Thanh đầu là công của một máy ép không mất mát gì. Ba thanh kia là nhiệt.
 :::
 
 Vậy quy tắc của cả dây chuyền là: *ép trước, đun sau*. Kilôgam nào ra được dưới dạng chất lỏng là một món quà. Chỉ phần mà không áp suất nào đẩy nổi nữa mới đến máy sấy.
@@ -65,7 +65,7 @@ Nhưng chẳng có gì cho không. Không khí ẩm hơn thì sấy chậm hơn,
 Mô hình năm loại máy sấy: khay, thùng quay, băng tải, tháp phun, và một tầng hạt nổi trên không khí. Mũi tên đỏ là không khí ấm.
 :::
 
-Các máy sấy trong @fig:scd-five-dryers đều trả lời hai câu hỏi giống nhau. Làm sao cho nhiều bề mặt gặp nhiều không khí? Và chất rắn được ở lại bao lâu? Khay thì chậm và nhẹ nhàng. Thùng quay nâng hạt lên rồi thả cho rơi qua không khí. Băng tải chở lá hoặc lát. Tháp phun làm ra những giọt nhỏ đến mức mỗi giọt đi hết đường của mình trong vài giây. Trong tầng hạt nổi, không khí đi từ dưới lên và nâng các hạt, nên hạt nào cũng có không khí bao quanh.
+Các máy sấy trong @fig:scd-five-dryers đều trả lời hai câu hỏi giống nhau. Làm sao cho nhiều bề mặt gặp nhiều không khí? Và chất rắn được ở lại bao lâu? Khay thì chậm và nhẹ nhàng. Thùng quay nâng hạt lên rồi thả cho rơi qua không khí. Băng tải chở lá hoặc lát. Tháp phun làm ra những giọt nhỏ đến mức mỗi giọt đi hết quãng đường của mình trong vài giây. Trong tầng hạt nổi, không khí đi từ dưới lên và nâng các hạt, nên hạt nào cũng có không khí bao quanh.
 
 Có một lời cảnh báo cho tất cả. Chất rắn khô sinh ra bụi, và bụi đường, bụi bột mì hay bụi gỗ lơ lửng trong không khí có thể cháy bùng cùng một lúc. T1 kể về một tai nạn như thế (@sec:mbl-port-wentworth).
 

@@ -12,7 +12,7 @@ Bánh lọc nằm trên vải và trông rất sạch. Nó không sạch. Giữa
 
 Ở A1, bạn đã rửa một chất rắn bằng cách khuấy nó với nước rồi để lắng (@law:sep-n-washes). Ở đó, cả khối chất lỏng trộn vào nhau. Mỗi lần rửa với lượng nước bằng lượng mà chất rắn giữ thì còn lại một nửa chất bẩn.
 
-Với bánh lọc thì có thể làm hay hơn. Hãy cho nước sạch chảy vào từ trên, thật chậm, và đừng khuấy. Nó đẩy chất lỏng cũ đi trước mặt mình, như cái nút bần đẩy không khí ra khỏi cổ chai. Nếu nó là một cái nút hoàn hảo thì chỉ một lần đầy nước là lấy ra được *tất cả*.
+Với bánh lọc thì có thể làm hay hơn. Hãy cho nước sạch chảy vào từ trên, thật chậm, và đừng khuấy. Nó đẩy chất lỏng cũ đi trước mình, như cái nút bần đẩy không khí ra khỏi cổ chai. Nếu nó là một cái nút hoàn hảo thì chỉ một lần đầy nước là lấy ra được *tất cả*.
 
 ::: figure fig:scd-plug-then-tail {fig=t2-11-plug-then-tail width=1}
 Phần còn lại trong bánh lọc theo lượng nước đã chảy qua. Một lần đầy là lượng nước vừa đúng bằng chỗ trống trong bánh lọc. Đây là một mô hình với các ô nối tiếp nhau: một ô thì trộn hết, còn hai mươi ô thì đẩy gần như một cái nút.
@@ -46,9 +46,9 @@ Một bánh lọc bị cạn thì co lại, rồi nứt. Trong một vết nứt
 
 ## Rửa ngược chiều với chất rắn {#sec:scd-counter-flow}
 
-Nước thì rẻ. Nhưng nước rửa có hàng hoà tan trong đó, và sẽ có người phải đun để cô nó lại. Cùng một chỗ nước có rửa được ba lần không?
+Nước thì rẻ. Nhưng nước rửa mang theo một phần hàng đã tan vào nó, và sẽ có người phải đun để cô nó lại. Cùng một chỗ nước có rửa được ba lần không?
 
-Được, nếu chất rắn và nước đi ngược chiều nhau (@fig:scd-wash-against-the-solid). Chất rắn bẩn nhất gặp chỗ nước đã rửa hai lần. Chất rắn sạch nhất gặp nước mới. Bạn gặp cũng mẹo ấy với nhiệt ở Chương 7, và với chất khí ở Chương 10.
+Được, nếu chất rắn và nước đi ngược chiều nhau (@fig:scd-wash-against-the-solid). Chất rắn bẩn nhất gặp chỗ nước đã rửa hai lần. Chất rắn sạch nhất gặp nước mới. Bạn đã gặp đúng mẹo ấy với nhiệt ở Chương 7, và với chất khí ở Chương 10.
 
 ::: figure fig:scd-wash-against-the-solid {fig=t2-11-wash-against-the-solid width=1}
 Ba lần rửa ngược chiều với chất rắn. Chất rắn đi sang phải, nước đi sang trái. Ở mỗi bước, hai bên được khuấy lên rồi tách ra. Phần chất bẩn còn lại trong chất rắn ghi ở dưới.
@@ -74,6 +74,6 @@ Nhà máy đường cũng rửa theo ý ấy. Cuốn bách khoa toàn thư năm 
 
 ::: check chk:wash-what-you-keep
 1. Một bánh lọc giữ 2 L chất lỏng cũ. Bạn khuấy nó với 2 L nước rồi lọc lại, làm ba lần như thế. Còn lại bao nhiêu chất bẩn?
-2. Vì sao cho cũng 6 L ấy chảy chậm qua bánh lọc thì tốt hơn?
+2. Vì sao cho chính 6 L ấy chảy chậm qua bánh lọc thì tốt hơn?
 3. Có người để bánh lọc nứt, rồi rửa với lượng nước gấp đôi cho chắc. Bạn nói gì?
 :::
