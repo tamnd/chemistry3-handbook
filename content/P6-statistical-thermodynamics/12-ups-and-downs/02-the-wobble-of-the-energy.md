@@ -10,7 +10,7 @@ The states of the whole sample have the energies $E_j$ and the shares $p_j$ (@de
 
 ::: example ex:ups-two-states (The spread of one molecule)
 A molecule has two states, 0 and 1 $kT$. The shares are 0.731 and 0.269. The mean energy is 0.269 $kT$. The variance is that of one coin with the chance 0.269:
-$$ \sigma^2 = 0.269\times0.731\ (kT)^2 = \qty{0.197}{}\,(kT)^2, \qquad \sigma = \qty{0.443}{}\,kT. $$
+$$ \sigma^2 = \qty{0.269}{}\times\qty{0.731}{}\ (kT)^2 = \qty{0.197}{}\,(kT)^2, \qquad \sigma = \qty{0.443}{}\,kT. $$
 Now look up the heat capacity of this molecule in Chapter 3 (@eq:prt-hump). With $x = 1$ it is
 $$ \frac{C_V}{k} = \frac{\mathrm{e}}{(\mathrm{e}+1)^2} = \qty{0.197}{}. $$
 
