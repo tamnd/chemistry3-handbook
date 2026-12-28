@@ -1,0 +1,1 @@
+- Fixed: M1 Chapter 14, one label of a figure in the Vietnamese text.
