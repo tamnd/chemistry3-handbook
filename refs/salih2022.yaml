@@ -1,0 +1,15 @@
+key: salih2022
+type: article
+authors: [Suliman Salih, Ajnas Alkatheeri, Wijdan Alomaim, Aisyah Elliyanti]
+title: "Radiopharmaceutical Treatments for Cancer Therapy, Radionuclides Characteristics, Applications, and Challenges"
+journal: "Molecules"
+year: 2022
+volume: 27
+number: 16
+pages: "5231"
+doi: 10.3390/molecules27165231
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts. Mean range in soft tissue: iodine-131 0.4 mm, yttrium-90 3.6 mm; alpha particles 40 to 100 micrometres."
+uses:
+  P10/13: "The range of alpha particles and of the electrons of yttrium-90 in tissue."

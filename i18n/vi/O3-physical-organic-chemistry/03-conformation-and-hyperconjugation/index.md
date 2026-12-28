@@ -30,7 +30,7 @@ Học xong chương này, bạn có thể:
 - vẽ một liên kết σ đầy và orbital σ* trống bên cạnh nó, và nói chúng xen phủ nhau ở dạng nào;
 - kể lại cả hai cách giải thích sao cho chính những người theo cách ấy cũng gật đầu;
 - dùng con số để chứng tỏ rằng muốn chia một năng lượng thì phải có quy tắc;
-- tìm ra vẫn hai hiệu ứng ấy trong butane, trong một phân tử có hai nguyên tử fluorine và trong một amine.
+- tìm lại chính hai hiệu ứng ấy trong butane, trong một phân tử có hai nguyên tử fluorine và trong một amine.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -55,6 +55,6 @@ Hãy nhìn một phân tử ethane duy nhất ở nhiệt độ phòng. Trong m�
 
 - một lần
 - một triệu lần
-- bốn mươi nghìn triệu lần
+- bốn mươi tỉ lần
 
 Sau đó viết một câu về điều bạn nghĩ sẽ xảy ra ở −173 °C. Nó có còn xoay không?

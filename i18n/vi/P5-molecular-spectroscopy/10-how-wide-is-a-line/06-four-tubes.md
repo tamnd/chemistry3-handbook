@@ -24,7 +24,7 @@ Bạn cần bút chì và máy tính bỏ túi. Bài này mất khoảng một g
 
 1. **Độ cao.** Đọc bốn con số ở vị trí 0,0. Chia mỗi con số cho con số của A.
 2. **Diện tích.** Cộng tất cả các con số của một cột. Nhân tổng với bước, 0,1 cm⁻¹. Đó là diện tích tính bằng phần nghìn cm⁻¹. Làm như vậy cho cả bốn cột, rồi chia mỗi diện tích cho diện tích của A.
-3. **Bề rộng.** Mỗi cột giảm còn nửa độ cao ở chỗ nào? Nếu cần, hãy vẽ một vạch thẳng giữa hai số kề nhau của bảng. Toàn bộ bề rộng bằng hai lần khoảng cách này.
+3. **Bề rộng.** Mỗi cột giảm còn nửa độ cao ở chỗ nào? Nếu cần, hãy vẽ một đường thẳng giữa hai số kề nhau của bảng. Toàn bộ bề rộng bằng hai lần khoảng cách này.
 4. **Ống nào có khí thứ hai?** Hãy quyết định từ các bề rộng và từ các con số ở xa điểm giữa, từ 0,5 trở ra.
 5. **Lí do nào?** Máy có một cửa sổ 0,25 cm⁻¹. Với mỗi ống, hãy nói bề rộng mà bạn tìm được là của chất khí hay của cái máy.
 6. **Bây giờ hãy quyết định.** Trong B, C và D có bao nhiêu phân tử, so với A? Hãy viết một con số, và bạn chắc chắn đến đâu về mỗi con số.
@@ -43,7 +43,7 @@ Hãy làm phần của bạn trước.
 | C | 29,0 | 1,50 | 11,36 | 2,12 | 0,33 |
 | D | 143,3 | 7,4 | 41,53 | 7,8 | 0,26 |
 
-(Với A và D, bạn có thể được 0,27, vì một vạch thẳng giữa hai điểm không phải là đường cong.)
+(Với A và D, bạn có thể được 0,27, vì một đường thẳng giữa hai điểm không phải là đường cong.)
 
 Hai ống B và C có chân rộng, nên khí thứ hai ở trong đó. Bề rộng ở A và ở D là bề rộng của cái máy.
 
@@ -57,6 +57,6 @@ Chuyện gì đã xảy ra trong D? Vạch của nó mảnh, và với một cá
 
 **Dữ liệu nói gì.** Diện tích đếm được các phân tử khi vạch yếu, với máy sắc cũng như với máy cùn, có khí thứ hai hay không có. Độ cao thì không.
 
-**Dữ liệu không nói gì.** Một vạch có yếu hay không. Điều đó bạn phải biết từ một nơi khác. Có ba cách để tìm ra: một cái máy sắc hơn; một nửa quãng đường qua chất khí, và nó phải cho một nửa diện tích; hoặc một vạch thứ hai của cùng một chất khí mà ta biết là yếu hơn, và vạch ấy phải có đúng phần diện tích của mình.
+**Điều mà dữ liệu không nói.** Một vạch có yếu hay không. Điều đó bạn phải biết từ một nơi khác. Có ba cách để tìm ra: một cái máy sắc hơn; một nửa quãng đường qua chất khí, và nó phải cho một nửa diện tích; hoặc một vạch thứ hai của cùng một chất khí mà ta biết là yếu hơn, và vạch ấy phải có đúng phần diện tích của mình.
 
 **Thay đổi một điều.** Giả sử có người cho khí thứ hai vào cả ống D, cho đến khi vạch rộng gấp mười lần. Diện tích mà cái máy cùn cho thấy sẽ lớn lên, nhỏ đi hay ở yên? (Lớn lên: khi ấy 20 đơn vị trải ra trên một vạch rộng, chỗ giữa không còn đen, và gần như mọi phân tử lại được đếm. Đó là một mẹo cũ của các phòng thí nghiệm, và là một trong số ít trường hợp mà một vạch rộng đúng là thứ bạn muốn.)

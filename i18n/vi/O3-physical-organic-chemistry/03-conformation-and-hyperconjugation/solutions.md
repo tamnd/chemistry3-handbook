@@ -12,7 +12,7 @@ reviewed_by: ""
 1. A ứng với 4,5, B ứng với 12,5 và C ứng với không có ngọn đồi nào. Hãy đếm các chấm cách một đỉnh không quá 30°. Trong C chúng là khoảng một nửa, trong A khoảng 48 trên 200, trong B khoảng 8.
 2. Ba bó mảnh ở các khoảng trống, và ở giữa không có gì. Trên đỉnh, thừa số là $3 \times 10^{-7}$.
 3. Mỗi chấm là một phân tử ở một thời điểm. Các chấm trải đều vì góc nào cũng tốn như nhau, chứ không phải vì có ai bắt các phân tử dừng lại. Không có ngọn đồi thì chúng xoay suốt.
-4. Nó sẽ lớn hơn, 213,7 thay vì 207,4 J/(K mol) ở 184,1 K. Một phân tử được phép đứng ở mọi góc thì có nhiều cách hơn.
+4. Nó sẽ lớn hơn, 213,7 thay vì 207,4 J/(K mol) ở 184,1 K. Một phân tử được phép đứng ở mọi góc thì có nhiều cách đứng hơn.
 :::
 
 ::: answer chk:eth-size
@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Phần cho mượn lớn nhất ở nơi các thuỳ nằm khớp nhau và orbital trống nằm thấp. A và D đứng anti, và D có orbital trống thấp hơn, nên D thắng. Trong B sự xen phủ gần như triệt tiêu, vì góc gần 67°.
 2. Khoảng cách giữa mức đầy và mức trống nhỏ lại, và phần cho mượn lớn lên.
 3. Không có cặp nào. Trên đỉnh, các liên kết che nhau từng đôi, và không có gì đứng anti. Phần cho mượn của các cặp che nhau thì nhỏ hơn.
-4. Đúng: electron trong σ* làm liên kết yếu đi và dài ra một chút. Nói quá: "làm đứt". Một phần cho mượn khoảng 10 kJ/mol đứng trước một liên kết hơn 400.
+4. Đúng: electron trong σ* làm liên kết yếu đi và dài ra một chút. Nói quá: "làm đứt". Một phần cho mượn khoảng 10 kJ/mol là nhỏ so với một liên kết hơn 400.
 :::
 
 ::: answer chk:eth-nature
@@ -54,7 +54,7 @@ reviewed_by: ""
 ::: solution exr:eth-speed-at-200
 1. $k_\mathrm{B}T/h$ là $4{,}17 \times 10^{12}$ trong một giây, và thừa số là $5{,}4 \times 10^{-4}$. Vậy có $2{,}3 \times 10^{9}$ lần vượt qua.
 2. Thừa số là $9{,}3 \times 10^{-5}$, và có $5{,}8 \times 10^{8}$ lần vượt qua.
-3. Ethane nhanh hơn bốn lần, dù nó lạnh hơn 98 K. Nếu bạn chỉ muốn biết phân tử nào dễ xoay hơn, hãy để cả hai ở cùng một nhiệt độ. Khi ấy bạn chỉ so sánh 12,5 với 23,0 và chẳng phải tính gì.
+3. Ethane nhanh gấp bốn lần, dù nó lạnh hơn 98 K. Nếu bạn chỉ muốn biết phân tử nào dễ xoay hơn, hãy để cả hai ở cùng một nhiệt độ. Khi ấy bạn chỉ so sánh 12,5 với 23,0 và chẳng phải tính gì.
 :::
 
 ::: solution exr:eth-six-pairs
@@ -76,7 +76,7 @@ reviewed_by: ""
 1. 12,5 với ethane và 13,8 kJ/mol với propane.
 2. $4{,}0 \times 10^{10}$ và $2{,}4 \times 10^{10}$ trong một giây. Tỉ số là $\mathrm{e}^{1{,}3/2{,}48} = 1{,}7$.
 3. $4{,}3 \times 10^{10}$ và $1{,}2 \times 10^{10}$, hơn kém nhau 3,5 lần. Độ tản mát của các báo cáo làm tốc độ lệch nhiều hơn cả bước từ ethane sang propane. Vì thế chương này hỏi ai đã đo cái gì.
-4. Ngọn đồi cao thêm một phần mười, và propane vẫn xoay hơn mười nghìn triệu lần trong một giây. "Khó hơn một chút" mới là chữ đúng. Hai trong ba cặp che nhau trên đỉnh thì giống nhau ở cả hai phân tử.
+4. Ngọn đồi cao thêm một phần mười, và propane vẫn xoay hơn mười tỉ lần trong một giây. "Khó hơn một chút" mới là chữ đúng. Hai trong ba cặp che nhau trên đỉnh thì giống nhau ở cả hai phân tử.
 :::
 
 ::: solution exr:eth-shares-from-a-mean
@@ -89,7 +89,7 @@ reviewed_by: ""
 ::: solution exr:eth-third-rule
 1. Các mức là 45 và 48. Phần đẩy là $48 - 45 = 3$. Phần cho mượn đáng giá 45 ở dạng xen kẽ và $48 - 12{,}5 = 35{,}5$ trên đỉnh, vậy mất 9,5.
 2. Cả hai phải là 6,25. Hai mức nào hơn kém nhau 6,25 cũng được, chẳng hạn 40 và 46,25. Số quy tắc như thế là vô hạn.
-3. Có. Khi ấy phần đẩy phải là $12{,}5 - 40 = -27{,}5$, nên mức ở đỉnh nằm *thấp hơn* mức ở khoảng trống, chẳng hạn 60 và 32,5. Quy tắc tổng không cấm điều đó. Quy tắc ấy có hợp lí hay không lại là câu hỏi khác.
+3. Có. Khi ấy phần đẩy phải là $12{,}5 - 40 = -27{,}5$, nên mức ở đỉnh nằm *thấp hơn* mức của dạng xen kẽ, chẳng hạn 60 và 32,5. Quy tắc tổng không cấm điều đó. Quy tắc ấy có hợp lí hay không lại là câu hỏi khác.
 4. Các electron thật đã chọn sẵn cách sắp xếp có năng lượng thấp nhất. Nếu bạn cấm chúng điều gì, chúng chỉ có thể kém đi hoặc giữ nguyên. Vậy mỗi mức tính ra khi không cho mượn nằm cao hơn mức thật của cùng dạng ấy.
 :::
 
@@ -127,7 +127,7 @@ Từ 2 Å đến 3 Å, phần đẩy giảm còn một phần hai mươi. Vậy 
 ::: solution exr:eth-only-the-nearest
 1. $0{,}05^{0{,}32} = 0{,}38$ và $0{,}05^{0{,}53} = 0{,}20$ kcal/mol.
 2. Ở 2,91 Å là 0,065, và ở 3,08 Å là 0,039. Trên đỉnh: $3 \times 0{,}38 + 6 \times 0{,}065 = 1{,}54$. Ở dạng xen kẽ: $6 \times 0{,}20 + 3 \times 0{,}039 = 1{,}34$. Ngọn đồi là 0,20 kcal/mol, tức là 0,8 kJ/mol.
-3. Khoảng 7 phần trăm. Với 0,03 hoặc 0,09 ở 3 Å bạn được 7 và 5 phần trăm. Giá trị này là hiệu nhỏ của hai tổng lớn, nên nó thô. "Chưa đến một phần mười" là điều bạn bảo vệ được.
+3. Khoảng 7 phần trăm. Với 0,03 hoặc 0,09 ở 3 Å bạn được 7 và 5 phần trăm. Giá trị này là hiệu nhỏ của hai tổng lớn, nên chỉ là một ước lượng thô. "Chưa đến một phần mười" là điều bạn bảo vệ được.
 4. Giả thiết rằng một nguyên tử hydrogen trong liên kết giống như một nguyên tử helium. Nó đã góp một phần đám mây electron của mình cho liên kết, và đám mây của nó không phải là quả cầu. Ước lượng này không nói gì về đám mây của các liên kết ở gần nguyên tử carbon, mà dạng nghiêm túc của câu trả lời thứ nhất lại nói về chính những đám mây ấy.
 :::
 

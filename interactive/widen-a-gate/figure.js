@@ -16,7 +16,7 @@ chbFigure("widen-a-gate", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", f2 = t.f2, q = row(v), wide = [v.one / 40, v.two / 10, v.three / 10], out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, x, gap, h, u;
-      out.push('<text class="lab" x="10" y="18">' + (vi ? "lượng chất trong mỗi ngăn, và ba cửa" : "the amount in each room, and the three gates") + "</text>");
+      out.push('<text class="lab" x="10" y="18">' + (vi ? "lượng chất trong mỗi căn phòng, và ba cổng" : "the amount in each room, and the three gates") + "</text>");
       for (k = 0; k < 4; k++) {
         x = X0 + k * ROOM;
         h = (Y0 - TOP) * Math.max(0, q.at[k]) / START;
@@ -31,7 +31,7 @@ chbFigure("widen-a-gate", (function () {
         out.push('<path d="M' + x + " " + TOP + "V" + f2(u - gap / 2) + "M" + x + " " + f2(u + gap / 2) + "V" + Y0 + '" fill="none" stroke-width="4.5" style="' + ink("stroke", INKS[k]) + '"/>');
       }
       x = X0;
-      out.push('<text class="lab" x="10" y="232">' + (vi ? "các phần của quyền điều khiển" : "the shares of control") + "</text>");
+      out.push('<text class="lab" x="10" y="232">' + (vi ? "các phần của quyền kiểm soát" : "the shares of control") + "</text>");
       for (k = 0; k < 3; k++) {
         h = 4 * ROOM * q.share[k];
         out.push('<rect x="' + f2(x) + '" y="242" width="' + f2(h) + '" height="28" stroke-width="1.2" style="' + ink("fill", INKS[k]) + ";fill-opacity:0.45;" + ink("stroke", INKS[k]) + '"/>');

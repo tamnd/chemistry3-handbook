@@ -16,7 +16,7 @@ How do you measure a wall of water without touching it? You look at it.
 
 ## Colour is a ruler {#sec:fom-colours}
 
-Light falls on the film. About 2 percent of it come back from the front face, and about 2 percent from the back face. The second part has walked through the water and back, so it is late. If it comes back in step with the first part, the two add up. If it is out of step, they cancel.
+Light falls on the film. About 2 percent of it comes back from the front face, and about 2 percent from the back face. The second part has walked through the water and back, so it is late. If it comes back in step with the first part, the two add up. If it is out of step, they cancel.
 
 There is one more thing, and it is strange. When light in air comes back from water, its wave is turned over. When light in water comes back from air, it is not. *So the two parts are out of step from the start, even when the film has no thickness at all.* Light that comes straight at the film and has the wavelength $\lambda$ in air is then
 

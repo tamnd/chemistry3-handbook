@@ -1,0 +1,1 @@
+- Fixed: P10 Chapter 4 gives the areas of the two caesium-134 peaks without the ground under them, and the doubt of the peak at 1764 keV is 15 clicks.

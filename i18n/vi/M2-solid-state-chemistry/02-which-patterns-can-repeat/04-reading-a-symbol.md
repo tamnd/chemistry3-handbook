@@ -90,5 +90,5 @@ Ba kí hiệu và sáu câu. Mỗi kí hiệu có hai câu đúng.
 1. Ghép các câu trong @fig:rpt-check-read-three với các kí hiệu.
 2. $I4_1/a$, $P6_3/mmc$, $C2/c$ và $Ia\bar 3d$ thuộc những hệ nào?
 3. $Pbca$ có ba chữ sau chữ P. Vuông góc với ba cạnh có gì? Khi bỏ các phép đẩy đi thì còn lại lớp nào?
-4. Trong cơ sở dữ liệu, 551 mục có $P3_121$ và 453 mục có $P3_221$. Hai nhóm này quan hệ với nhau thế nào? Bạn có chờ đợi hai con số bằng nhau không?
+4. Trong cơ sở dữ liệu, 551 mục có $P3_121$ và 453 mục có $P3_221$. Hai nhóm này quan hệ với nhau thế nào? Bạn có nghĩ hai con số sẽ bằng nhau không?
 :::

@@ -1,0 +1,11 @@
+key: wikipediabetadecay2026
+type: web
+title: "Beta decay"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Beta_decay"
+accessed: 2026-12-28
+open: true
+note: "For the spectrum without a single energy, the proposal of 1930 and the discovery of 1956."
+uses:
+  P10/02: "The second light particle."

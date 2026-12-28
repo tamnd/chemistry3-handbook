@@ -48,7 +48,7 @@ Be careful in one more point. A band is not a balance for electrons. The new nei
 
 ## The step has relatives {#sec:oxa-relatives}
 
-A few kinds of steps come again and again in this volume. A pencil tells most of them apart, because each has its own three numbers.
+A few kinds of steps come again and again in this volume. A pencil tells most of them apart by three numbers. Only the last line of the table has the same numbers as a line above it.
 
 | Step | Neighbours | Total | Oxidation number |
 | --- | ---: | ---: | ---: |

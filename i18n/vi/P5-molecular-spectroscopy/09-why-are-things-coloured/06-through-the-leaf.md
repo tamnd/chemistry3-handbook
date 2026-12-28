@@ -77,7 +77,7 @@ Hai cột cuối thuộc về chiếc lá *mô hình* của @sec:cfl-to-a-colour
 
 **Cái gì tắt sau cùng?** Theo các con số thì đó là màu đỏ thẫm, ở 110 mm và xa hơn. Nhưng đèn của bạn có thể chỉ phát ra một ít màu này, và mắt bạn nhận nó kém. Vì vậy phần lớn mọi người có lẽ sẽ thấy màu lục tắt sau cùng. Cả hai lời đáp đều tốt, nếu bạn nói rõ mình đã thấy gì và với ngọn đèn nào. Máy ảnh có thể thấy màu đỏ nhiều hơn bạn một chút.
 
-**Bài thực hành không nói gì.** Nó không nói có bao nhiêu phẩm màu. Hai chỗ tối có thể đến từ một phẩm màu có hai dải, hoặc từ hai phẩm màu mỗi thứ một dải. Muốn biết, người ta phải tách các phẩm màu ra, như trong @fig:cfl-four-dyes. Và một tấm ảnh của điện thoại không phải là phép đo độ sáng: điện thoại tự đổi độ nhạy từ tấm này sang tấm khác.
+**Điều mà bài thực hành không nói.** Nó không nói có bao nhiêu phẩm màu. Hai chỗ tối có thể đến từ một phẩm màu có hai dải, hoặc từ hai phẩm màu mỗi thứ một dải. Muốn biết, người ta phải tách các phẩm màu ra, như trong @fig:cfl-four-dyes. Và một tấm ảnh của điện thoại không phải là phép đo độ sáng: điện thoại tự đổi độ nhạy từ tấm này sang tấm khác.
 
 **Nếu chưa được.** *Cả dải đều tối:* chiếc lá quá dày, hoặc có gân ở trước khe. Hãy lấy một lá xà lách mỏng, màu lục nhạt. *Mọi màu chỉ yếu đi một chút:* ánh sáng lọt qua bên cạnh chiếc lá. *Màu xanh lam vẫn sáng:* hãy tìm khe hở giữa chiếc lá và khe của hộp. *Mọi thứ đã dời chỗ:* chiếc hộp đã xoay, nên hãy trở về bước đầu tiên.
 

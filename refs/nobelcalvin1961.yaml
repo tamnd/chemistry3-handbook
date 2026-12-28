@@ -1,0 +1,12 @@
+key: nobelcalvin1961
+type: web
+authors: [Melvin Calvin]
+title: "The Path of Carbon in Photosynthesis, Nobel Lecture, December 11, 1961"
+publisher: The Nobel Foundation
+year: 1961
+url: https://www.nobelprize.org/uploads/2017/03/calvin-lecture.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in full where Chapter 9 uses it. We copy no figure of it."
+uses:
+  P10/09: "The flat glass with algae, the spots after 30 and after 5 seconds, the first substance, and what the lamp and the carbon dioxide did."

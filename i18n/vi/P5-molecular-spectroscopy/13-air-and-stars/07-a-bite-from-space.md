@@ -92,7 +92,7 @@ Hai nơi đổi thành nhiệt độ, với tên của những gì ta nhìn th�
 
 **Dữ liệu nói gì.** Ở cột 8 và 9, ánh sáng đến từ một nơi lạnh hơn mặt đất nhiều. Điều này là đo được, và không cần mô hình nào.
 
-**Dữ liệu không nói gì.** Chúng không nói nơi ấy cao bao nhiêu. Chúng ta đã dùng 6,5 độ cho mỗi kilômét, và đó là trung bình của cả Trái Đất. Trong một đêm lạnh, không khí gần mặt đất thường không lạnh dần khi lên cao, có khi còn ấm lên. Khi đó phải lên cao hơn mới gặp chỗ lạnh, và 5,8 km là quá thấp. Còn trên 11 km thì quy tắc của chúng ta hoàn toàn không đúng nữa. Một cột cũng là trung bình của nhiều trạm cuối: ở giữa các vạch, ánh sáng đến từ dưới thấp, còn ở trên các vạch thì đến từ tít trên cao.
+**Điều mà dữ liệu không nói.** Chúng không nói nơi ấy cao bao nhiêu. Chúng ta đã dùng 6,5 độ cho mỗi kilômét, và đó là trung bình của cả Trái Đất. Trong một đêm lạnh, không khí gần mặt đất thường không lạnh dần khi lên cao, có khi còn ấm lên. Khi đó phải lên cao hơn mới gặp chỗ lạnh, và 5,8 km là quá thấp. Còn cao hơn 11 km thì quy tắc của chúng ta hoàn toàn không đúng nữa. Một cột cũng là trung bình của nhiều trạm cuối: ở giữa các vạch, ánh sáng đến từ dưới thấp, còn ở trên các vạch thì đến từ tít trên cao.
 
 *Cái bẫy của ozone.* Nếu làm như vậy với cột 3, bạn được trạm cuối 2,9 km cho ozone. Nhưng phần lớn ozone nằm cao hơn 15 km. Sai ở đâu? Quy tắc của chúng ta cần một chất khí đủ dày để che mặt đất. Dải của ozone thì không. Một phần ánh sáng trong cột này đến từ mặt đất ở 283 K, một phần đến từ ozone lạnh ở tít trên cao, và trung bình của hai phần trông như một nơi ở giữa mà chẳng có ai ở đó.
 

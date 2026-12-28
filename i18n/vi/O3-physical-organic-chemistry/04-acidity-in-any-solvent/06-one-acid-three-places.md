@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Bạn có mười acid, và mỗi acid có ba con số. Nếu độ mạnh là một tính chất của phân tử thì ba thứ tự phải như nhau. Chúng khác nhau bao nhiêu lần? Và bạn có nói được vì sao không, với một cặp mà bạn chưa gặp trong bài?
+Bạn có mười acid, và mỗi acid có ba con số. Nếu độ mạnh là một tính chất của phân tử thì ba thứ tự phải như nhau. Có bao nhiêu chỗ chúng khác nhau? Và bạn có nói được vì sao không, với một cặp mà bạn chưa gặp trong bài?
 
 ::: lab lab:sup-one-acid-three-places (Xếp mười acid ba lần) {kind=data data=three-scales}
 
@@ -38,7 +38,7 @@ Mọi việc ở đây đều làm với các con số.
 3. **Các đường nối.** Hãy kẻ một đường từ mỗi acid đến chính nó ở cột bên cạnh. Ở nơi hai đường cắt nhau, một cặp đã đổi chỗ.
 4. **Đếm.** Mười acid tạo thành 45 cặp. Từ nước sang DMSO có bao nhiêu cặp đổi chỗ, và từ nước sang pha khí có bao nhiêu?
 5. **Sai số.** Những chỗ cắt nào ở pha khí thì bạn không dám thề là có thật? Hãy so hiệu với các sai số.
-6. **Hai lí do.** Hãy lấy hai cặp cắt nhau. Giải thích mỗi cặp bằng hai câu, có dùng một trong các chữ *trải ra*, *liên kết hydrogen* hay *độ lớn*.
+6. **Hai lí do.** Hãy lấy hai cặp cắt nhau. Giải thích mỗi cặp bằng hai câu, có dùng một trong các chữ *trải ra*, *liên kết hydrogen* hay *kích thước*.
 7. **Một phép thử.** Với mỗi lí do của bạn, hãy nói phép đo nào sẽ cho thấy nó sai.
 
 **Điều bạn sẽ thấy.** Ít chỗ cắt hơn bạn tưởng. Phần lớn các cặp giữ nguyên thứ tự, và một acid làm ra hơn một nửa số chỗ cắt với pha khí.

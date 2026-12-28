@@ -170,5 +170,5 @@ def which(c):
             p.level(v, color=PALE, width=0.6, dash="solid")
         for u in (0, 5, 10, 15, 20):
             part(c, *p.at(u, (1 + kd * u) * (1 + ks * u)), 0.12)
-            ring(c, *p.at(u, 1 + kd * u), color=STAR, r=0.17)
+            c.circle(p.at(u, 1 + kd * u), 0.2, fill=None, color=STAR, width=1.5)
         p.text(1, 3.15, bold(name), pos="right")

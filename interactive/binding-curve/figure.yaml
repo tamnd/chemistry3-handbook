@@ -1,0 +1,50 @@
+# P10, chapter 2. The binding energy for each particle against the mass number, from 1 to 238. For each mass number the curve takes the nuclide with the largest
+# binding energy among the measured ones of data/P10/masses-2020, also when it does not last. The frame shows 15 neighbours on a scale of their own.
+# B = Z x (excess of hydrogen-1) + N x (excess of the neutron) - (excess of the nuclide). The still picture is figs/P10/p10-02-energies.py.
+inputs:
+  - key: mass
+    label: {en: "Mass number", vi: "Số khối"}
+    min: 1
+    max: 238
+    step: 1
+    start: 56
+readout:
+  - key: each
+    label: {en: "Binding energy for each particle", vi: "Năng lượng liên kết trên mỗi hạt"}
+    unit: MeV
+    digits: 3
+  - key: total
+    label: {en: "Binding energy of the whole nucleus", vi: "Năng lượng liên kết của cả hạt nhân"}
+    unit: MeV
+    digits: 1
+say:
+  left:
+    en: "The left slope: a larger nucleus would hold each particle better."
+    vi: "Sườn trái: một hạt nhân lớn hơn sẽ giữ mỗi hạt chặt hơn."
+  peak:
+    en: "Helium-4 stands far above its neighbours."
+    vi: "Helium-4 nằm cao hơn hẳn các hạt nhân bên cạnh."
+  flat:
+    en: "The flat top: the values differ by less than one part in a hundred."
+    vi: "Đỉnh phẳng: các giá trị chênh nhau chưa đến một phần trăm."
+  top:
+    en: "Nickel-62: the highest point of the curve."
+    vi: "Nickel-62: điểm cao nhất của đường cong."
+  right:
+    en: "The right slope: a smaller nucleus would hold each particle better."
+    vi: "Sườn phải: một hạt nhân nhỏ hơn sẽ giữ mỗi hạt chặt hơn."
+checks:
+  - in: {mass: 2}
+    out: {each: 1.11228311450, total: 2.224566229, say: left}
+  - in: {mass: 4}
+    out: {each: 7.07391559450, total: 28.295662378, say: peak}
+  - in: {mass: 16}
+    out: {each: 7.97620719763, total: 127.619315162, say: left}
+  - in: {mass: 56}
+    out: {each: 8.79035629400, total: 492.259952464, say: flat}
+  - in: {mass: 62}
+    out: {each: 8.79455554568, total: 545.262443832, say: top}
+  - in: {mass: 145}
+    out: {each: 8.30918829614, total: 1204.83230294, say: right}
+  - in: {mass: 238}
+    out: {each: 7.57012622961, total: 1801.69004265, say: right}

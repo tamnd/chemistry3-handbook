@@ -37,7 +37,7 @@ Một dải hồng ngoại từ 600 đến 4000 cm⁻¹ có mặt nền yên và
 :::
 
 ::: exercise exr:unk-what-does-this-line-say {level=1 kind=context}
-Trong một bảng có một dòng: "P(8), 2111.555".
+Trong một bảng có một dòng: "P(8), 2111,555".
 
 - *(a)* Phân tử đi từ mức nào, và đến mức nào? Hãy nói cho chuyển động quay và cho dao động.
 - *(b)* Hãy đổi vị trí ấy ra µm và ra kJ/mol.
@@ -108,7 +108,7 @@ Không khí khô không có carbon dioxide gồm 78 phần nitơ, 21 phần oxyg
 
 - *(a)* Một cái máy thấy được chiếc răng nào lấy đi 1 phần trăm ánh sáng. Ánh sáng phải đi một quãng dài bao nhiêu?
 - *(b)* Không cái bàn nào dài đến thế. Người ta làm sao để có một quãng như vậy trong một căn phòng?
-- *(c)* Nước của không khí chừng 10 000 phần triệu. Vì sao chiếc răng không bị lấp mất trong đó?
+- *(c)* Hơi nước trong không khí chừng 10 000 phần triệu. Vì sao chiếc răng không bị lấp mất trong đó?
 
 Đây là một phép tính về ánh sáng. Nó không nói gì về việc không khí nào thì thở được.
 :::
@@ -183,5 +183,5 @@ Mười câu hỏi từ khắp cả tập, không theo thứ tự nào. Không n
 7. Một cái máy có gương phải tách hai vạch cách nhau 0,1 cm⁻¹. Hiệu đường đi ít nhất phải lên đến chừng nào?
 8. Một tia laser xanh lục 532 nm đập vào nitơ, và độ dời là 2330 cm⁻¹ về phía đỏ. Bước sóng nào quay về?
 9. Một electron nhảy lên, và ở trạng thái trên liên kết dài hơn nhiều. Phổ có một vạch mạnh hay một hàng dài?
-10. Một vạch rộng ra khi áp suất tăng, còn vị trí của nó gần như ở nguyên chỗ cũ. Với cùng một số phân tử, diện tích của nó lớn hơn, nhỏ hơn hay vẫn thế?
+10. Một vạch rộng ra khi áp suất tăng, còn vị trí của nó gần như ở nguyên chỗ cũ. Với số phân tử như nhau, diện tích của nó lớn hơn, nhỏ hơn hay vẫn thế?
 :::

@@ -1,0 +1,11 @@
+key: ncistatistics2026
+type: web
+title: "Cancer Statistics"
+publisher: "National Cancer Institute"
+year: 2026
+url: https://www.cancer.gov/about-cancer/understanding/statistics
+accessed: 2026-12-28
+open: true
+note: "A work of the government of the United States. The share rests on data of 2018 to 2021. The year is the year of reading."
+uses:
+  P10/06: "About 39 of 100 people in the United States get a cancer at some time of their lives."

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một chất khí trong suốt đứng trong một cái ống thuỷ tinh. Bạn nhìn xuyên qua nó và không thấy gì. Rồi một ngọn đèn có ánh sáng nhiệt chiếu qua chính cái ống ấy, và một cây bút vẽ ra ở mỗi chỗ có bao nhiêu ánh sáng đi ra. Cây bút rơi xuống, đi lên, lại rơi xuống, và cứ thế tiếp tục, như một cái máy khâu (@fig:p5-one-band).
+Một chất khí trong suốt đứng trong một cái ống thuỷ tinh. Bạn nhìn xuyên qua nó và không thấy gì. Rồi một ngọn đèn có ánh sáng nhiệt chiếu qua chính cái ống ấy, và một cây bút vẽ ra ở mỗi chỗ có bao nhiêu ánh sáng đi ra. Cây bút tụt xuống, đi lên, lại tụt xuống, và cứ thế tiếp tục, như một cái máy khâu (@fig:p5-one-band).
 
 ::: figure fig:p5-one-band {fig=p5-00-one-band width=1}
 Phần giữa của dải carbon monoxide, và sáu điều trong đó mà bạn sẽ học cách đọc. Ch. là một chương của sách này. Đường cong được vẽ lại theo bản ghi in năm 1960 [@plyler1960].
@@ -29,7 +29,7 @@ Còn một câu hỏi thứ hai, và nó không dễ chịu bằng. *Làm sao b�
 - Giải thích bằng một mũi tên thẳng vì sao một bước nhảy của electron tạo ra nhiều dải.
 - Nói vì sao chiếc lá có màu xanh lục và hơi iodine (iot) có màu tím, và vì sao bầu trời lại là chuyện khác.
 - Nói bề rộng của một vạch từ đâu mà có, và đếm phân tử bằng diện tích dưới vạch ấy.
-- Nhờ ánh sáng của một ngọn đèn heli, tìm ra một electron của nitơ đã làm việc gì.
+- Nhờ ánh sáng của một ngọn đèn helium, tìm ra một electron của nitơ đã làm việc gì.
 - Nói quãng đường của một tấm gương có liên quan gì đến độ chi tiết của một phổ.
 - Đọc ánh sáng nhiệt của Trái Đất nhìn từ trên cao, và vạch của một đám mây lạnh giữa các vì sao.
 - Gọi tên một chất khí chưa biết bằng hai nhân chứng, và nói phổ của nó không chứng minh điều gì.

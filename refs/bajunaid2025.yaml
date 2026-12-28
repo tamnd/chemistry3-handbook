@@ -1,0 +1,16 @@
+key: bajunaid2025
+type: article
+authors: [Rania Bajunaid, Chaoqun Niu, Catherine Hambly, Zongfang Liu, Yosuke Yamada, John R. Speakman, and others]
+title: "Predictive equation derived from 6,497 doubly labelled water measurements enables the detection of erroneous self-reported energy intake"
+journal: "Nature Food"
+volume: 6
+number: "1"
+pages: "58-71"
+year: 2025
+doi: 10.1038/s43016-024-01089-5
+url: https://europepmc.org/article/PMC/PMC11772230
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. We read the summary only."
+uses:
+  P10/09: "The number of measurements with doubly labelled water and the ages of the people."

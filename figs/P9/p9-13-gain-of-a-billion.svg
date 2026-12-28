@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.09pt" height="190.87pt" viewBox="0 0 372.09 190.87">
 <!-- figure p9-13-gain-of-a-billion from figs/P9/p9-13-silver.py, function gain; fig:lgt-gain -->
-<metadata id="m3-figure">{"name": "p9-13-gain-of-a-billion", "source": "figs/P9/p9-13-silver.py", "function": "gain", "labels": ["fig:lgt-gain"], "sha256": "8e3cf35c35697119c0424feaf79648fc2ac601e03cfeb25bb358ba67f741e20c", "kind": "graph", "alt": "A graph with a scale of powers of ten from 1 to ten billion. Four dots climb from 1 to 4 while light falls. Then a steep curve climbs in the bath to 2.6 billion and stays there. A bracket at the right says: 650 million times."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-gain-of-a-billion", "source": "figs/P9/p9-13-silver.py", "function": "gain", "labels": ["fig:lgt-gain"], "sha256": "ac0135a53b637b2aec0aa6bd2a935a2555e9a93e41fd21d9f0cdae670a13508c", "kind": "graph", "alt": "A graph with a scale of powers of ten from 1 to ten billion. Four dots climb from 1 to 4 while light falls. Then a steep curve climbs in the bath to 2.6 billion and stays there. A bracket at the right says: 650 million times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

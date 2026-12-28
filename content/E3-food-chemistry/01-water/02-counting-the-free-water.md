@@ -58,9 +58,9 @@ A jam has 65 g of sucrose and 35 g of water. We leave out the fruit. What is its
 A guess first: only one third of it is water, so about 0.35? This is the guess of somebody who counts grams. Count molecules.
 
 The sum: water gives $35/18.015 = 1.943$ mol, and sucrose gives $65/342.3 = 0.190$ mol. So
-$$ x_\mathrm{w} = \frac{1.943}{1.943 + 0.190} = 0.911. $$
+$$ x_\mathrm{w} = \frac{\qty{1.943}{}}{\qty{1.943}{} + \qty{0.190}{}} = \qty{0.911}{}. $$
 There are ten molecules of water for each one of sugar. Now the correction:
-$$ a_\mathrm{w} = 0.911\,\mathrm{e}^{-6.78 \times 0.089^2} = 0.863. $$
+$$ a_\mathrm{w} = \qty{0.911}{}\,\mathrm{e}^{-\qty{6.78}{} \times \qty{0.089}{}^2} = \qty{0.863}{}. $$
 
 *What this means:* two thirds of the jar are sugar, and still the water leaves with 86 percent of the ease of pure water. Above this jam the vapour has $0.863 \times 3.17 = 2.74$ kPa. The simple formula was too high by 0.05. The jam is a little thicker than the range of the fit, so the last digit is not certain.
 :::
@@ -73,7 +73,7 @@ Real jam is cooked with acid fruit, and the acid splits a part of the sucrose in
 A guess first: salt is lighter than sugar and falls into two ions. So it should beat the jam, with half the mass.
 
 The sum: water gives 5.551 mol. Salt gives $35.9/58.44 = 0.614$ mol, and so 1.229 mol of ions. Then
-$$ x_\mathrm{w} = \frac{5.551}{5.551 + 1.229} = 0.819. $$
+$$ x_\mathrm{w} = \frac{\qty{5.551}{}}{\qty{5.551}{} + \qty{1.229}{}} = \qty{0.819}{}. $$
 The published value is 0.753 [@kashiwakura2024].
 
 *What this means:* again the bare count is too high, this time by 0.07. Ions hold the water around them, and they hold it firmly. The measured number is worth a place in your head. Whatever you do with table salt and water, you cannot get below 0.75. The salt that you add after this point lies on the ground.

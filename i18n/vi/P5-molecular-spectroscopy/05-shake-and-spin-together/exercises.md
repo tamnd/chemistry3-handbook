@@ -169,7 +169,7 @@ Các tác giả nói rằng những vị trí của họ chính xác đến 0,02
 Một phân tử đã dao động sẵn, ở $v$ = 1, có thể đi tiếp lên $v$ = 2.
 
 - *(a)* Điểm giữa của dải thứ hai này ở đâu? Dùng 2990,95 và 52,82 cm⁻¹ cho $\tilde\omega_\mathrm{e}$ và $\tilde\omega_\mathrm{e}x_\mathrm{e}$.
-- *(b)* Phần nào của số phân tử ở $v$ = 1 tại 298 K và tại 1000 K?
+- *(b)* Bao nhiêu phần của số phân tử ở $v$ = 1 tại 298 K và tại 1000 K?
 - *(c)* Bước nhảy từ $v$ = 1 lên 2 mạnh gấp khoảng hai lần bước nhảy từ 0 lên 1. Ở 1000 K, các vạch của dải thứ hai cao bao nhiêu so với dải thứ nhất?
 - *(d)* Dải thứ hai nằm chồng lên nhánh P của dải thứ nhất. Bạn phân biệt các vạch của nó với những vạch kia bằng cách nào? Hãy nghĩ đến các hiệu số, và đến việc làm ấm khí lên.
 :::

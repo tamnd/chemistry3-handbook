@@ -9,7 +9,7 @@ reviewed_by: ""
 Bầu trời màu xanh. Không khí chẳng lấy gì, hoặc gần như chẳng lấy gì, từ ánh sáng khả kiến. Một lớp váng xà phòng trên nước có đủ mọi màu của một con vẹt, mà nó chỉ là nước và một ít xà phòng. Sữa màu trắng, mà trong sữa không có gì trắng. Những màu này từ đâu ra?
 
 ::: figure fig:cfl-three-without {fig=p5-09-three-colours-without-a-dye width=1}
-Ba màu, và không photon nào mất đi. Bầu trời: sóng ngắn bị hắt sang bên thường xuyên hơn. Màng: hai tia phản xạ cộng vào nhau với một số sóng và triệt tiêu nhau với những sóng khác. Sữa: các giọt nhỏ hắt mọi sóng đi khắp nơi.
+Ba màu, và không photon nào mất đi. Bầu trời: sóng ngắn hay bị hắt sang bên hơn. Màng: hai tia phản xạ cộng vào nhau với những sóng này và triệt tiêu nhau với những sóng kia. Sữa: các giọt nhỏ hắt mọi sóng đi khắp nơi.
 :::
 
 ## Bầu trời hắt màu xanh lam {#sec:cfl-the-sky}
@@ -94,7 +94,7 @@ Dải giấy giải thích một điều kì lạ từ xưa. Vào mùa thu, chi�
 Chiếc lá có được làm ra để có màu lục không? Người ta có thể hỏi vì sao nó để ánh sáng lục đi mà không lấy hết. Một chiếc lá đen sẽ bắt được nhiều photon hơn.
 
 ::: figure fig:cfl-green-gap {fig=p5-09-green-gap width=1}
-Lại chiếc lá mô hình: nó lấy phần nào của các photon, với 1, 2 và 5 lớp. Khoảng trống ở màu lục nhỏ đi với mỗi lớp, và nó không bao giờ khép hẳn. Tính từ các phổ đã đo. Hỗn hợp là do chúng tôi tự nghĩ ra.
+Lại chiếc lá mô hình: nó lấy bao nhiêu phần số photon, với 1, 2 và 5 lớp. Khoảng trống ở màu lục nhỏ đi với mỗi lớp, và nó không bao giờ khép hẳn. Tính từ các phổ đã đo. Hỗn hợp là do chúng tôi tự nghĩ ra.
 :::
 
 @fig:cfl-green-gap cho thấy khoảng trống không rộng như người ta tưởng. Năm lớp của chiếc lá mô hình lấy một nửa số photon lục và tất cả photon xanh lam. Phần còn lại của câu hỏi thuộc về sinh học. Có nhiều lời đáp, và chúng tôi chưa đọc được một sự đồng ý nào để kể lại cho bạn. Chúng tôi để ngỏ câu hỏi này.

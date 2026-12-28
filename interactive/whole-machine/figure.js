@@ -145,10 +145,10 @@ chbFigure("whole-machine", (function () {
         names += '<text class="lab" text-anchor="middle" x="' + t.f2(x) + '" y="' + t.f2(y) + '" style="' + ink("fill", hex) + ';paint-order:stroke;stroke:var(--paper, #fff);stroke-width:4px">' + s + "</text>";
       }
       word([0, MIDDLE + 26, 0], vi ? "vòng răng" : "the ring", TURN);
-      word(SHAFT, vi ? "trục" : "the shaft", TURN);
+      word(SHAFT, vi ? "cái trục" : "the shaft", TURN);
       if (v.all) {
-        word(HEAD, vi ? "phần đầu" : "the head", STAND);
-        word(HOLDER, vi ? "giá giữ" : "the holder", HOLD);
+        word(HEAD, vi ? "cái đầu" : "the head", STAND);
+        word(HOLDER, vi ? "tay giữ" : "the holder", HOLD);
       }
       word([-78, MIDDLE, 0], vi ? "vách" : "the wall", "#B45309");
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out) + names;

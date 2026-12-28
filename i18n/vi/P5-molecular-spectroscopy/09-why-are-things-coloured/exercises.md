@@ -31,8 +31,8 @@ Chlorophyll a có $\varepsilon = 111\,700$ L/(mol cm) ở 428 nm.
 ::: exercise exr:cfl-share-that-passes {level=1 kind=computation}
 Một tấm kính có độ hấp thụ 0,40 với một thứ ánh sáng nào đó.
 
-- *(a)* Phần nào của ánh sáng đi qua?
-- *(b)* Phần nào đi qua ba tấm kính như thế, tấm này sau tấm kia?
+- *(a)* Bao nhiêu phần ánh sáng đi qua?
+- *(b)* Bao nhiêu phần đi qua ba tấm kính như thế, tấm này sau tấm kia?
 - *(c)* Có người nói: "Một tấm kính lấy 60 phần trăm, vậy hai tấm lấy 120 phần trăm." Người ấy làm sai ở đâu?
 :::
 
@@ -63,7 +63,7 @@ Một phẩm màu có một dải ở 18 000 cm⁻¹ với $f = 0{,}90$.
 | 550 nm | 0,98 | 0,94 |
 | 660 nm | 0,99 | 0,17 |
 
-- *(a)* Phần nào đi qua khi cả hai ở trong một cốc, mỗi phẩm với lượng như trước?
+- *(a)* Bao nhiêu phần đi qua khi cả hai ở trong một cốc, mỗi phẩm với lượng như trước?
 - *(b)* Bạn nghĩ sẽ thấy màu gì? Phẩm nào trong hai phẩm làm cho nó thành màu lục?
 - *(c)* Lượng chlorophyll được tăng gấp đôi. Điều này làm gì với từng thứ ánh sáng trong ba thứ?
 :::
@@ -73,9 +73,9 @@ Hai phẩm màu trong một cốc. Ở mỗi bước sóng, các phần đi qua 
 :::
 
 ::: exercise exr:cfl-second-leaf {level=2 kind=context}
-Một cái đèn gửi đi số photon như nhau ở 450 nm và ở 550 nm. Một lớp của chiếc lá mô hình cho 0,13 phần thứ nhất và 0,89 phần thứ hai đi qua.
+Một cái đèn gửi đi số photon như nhau ở 450 nm và ở 550 nm. Một lớp của chiếc lá mô hình cho đi qua 0,13 số photon loại thứ nhất và 0,89 số photon loại thứ hai.
 
-- *(a)* Một lớp lấy phần nào của tất cả các photon này? Hai lớp lấy phần nào?
+- *(a)* Một lớp lấy bao nhiêu phần của tất cả các photon này? Hai lớp lấy bao nhiêu phần?
 - *(b)* Vì sao hai lớp không tối gấp đôi?
 - *(c)* Với loại ánh sáng nào thì hai lớp sẽ lấy gần gấp đôi một lớp?
 :::
@@ -120,7 +120,7 @@ còn trong các trường hợp khác thì nó bằng 0.
 - *(a)* Hãy chứng tỏ rằng $f_{1n} = \frac{64}{\pi^2}\,\frac{n^2}{(n^2 - 1)^3}$ với $n = 2, 4, 6 \ldots$
 - *(b)* Tính ba độ mạnh đầu tiên và tổng của chúng.
 - *(c)* Electron bắt đầu ở mức 2. Tính độ mạnh của các bước nhảy tới 1, 3 và 5. Dấu của độ mạnh thứ nhất nghĩa là gì? Tổng là bao nhiêu?
-- *(d)* Một phẩm màu có 22 electron trong một dãy dài, và các phân tử của nó chỉ về mọi hướng. Tổng của mọi $f$ có thể lớn đến đâu? So với 2,5 của phẩm màu cà rốt.
+- *(d)* Một phẩm màu có 22 electron trong một dãy dài, và các phân tử của nó nằm theo mọi hướng. Tổng của mọi $f$ có thể lớn đến đâu? So với 2,5 của phẩm màu cà rốt.
 :::
 
 ::: exercise exr:cfl-the-gap-a-chain-keeps {level=3 kind=data}
@@ -137,7 +137,7 @@ Một phẩm màu có một dải với $f = 1$ ở 20 000 cm⁻¹, có dạng h
 
 - *(a)* Tìm độ cao ở đỉnh với các bề rộng 1000; 2000; 4000 và 8000 cm⁻¹.
 - *(b)* Một cái đèn chỉ phát ra số sóng của đỉnh. Trong bốn phẩm màu, phẩm nào lấy nhiều ánh sáng nhất, ở cùng một nồng độ nhỏ?
-- *(c)* Một cái đèn phát ra mọi ánh sáng khả kiến, với phần như nhau cho mỗi cm⁻¹. Lớp dung dịch mỏng đến mức độ hấp thụ ở đâu cũng dưới 0,05. Hãy chứng tỏ rằng cả bốn phẩm màu lấy cùng một số photon.
+- *(c)* Một cái đèn phát ra mọi ánh sáng khả kiến, với phần như nhau cho mỗi cm⁻¹. Lớp dung dịch mỏng đến mức độ hấp thụ ở đâu cũng dưới 0,05. Hãy chứng tỏ rằng cả bốn phẩm màu lấy số photon như nhau.
 - *(d)* Bây giờ lớp dung dịch dày: lượng chất cho độ hấp thụ 3 ở đỉnh của dải hẹp nhất. Khi ấy phẩm nào lấy nhiều photon nhất? Hãy giải thích, có dùng chữ "chồng lên nhau" hay không cũng được.
 :::
 

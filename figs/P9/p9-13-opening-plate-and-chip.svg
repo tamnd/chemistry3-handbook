@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-13-opening-plate-and-chip from figs/P9/p9-13-silver.py, function opening; fig:lgt-opening -->
-<metadata id="m3-figure">{"name": "p9-13-opening-plate-and-chip", "source": "figs/P9/p9-13-silver.py", "function": "opening", "labels": ["fig:lgt-opening"], "sha256": "8e3cf35c35697119c0424feaf79648fc2ac601e03cfeb25bb358ba67f741e20c", "kind": "drawing", "alt": "Left: a silver plate in a frame. On it an empty street between two rows of houses with trees, and in the lower left corner two tiny people, one with a foot on a box. Right: a square chip with fine parallel lines and blocks of lines, and a small bar beside it for 100 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-opening-plate-and-chip", "source": "figs/P9/p9-13-silver.py", "function": "opening", "labels": ["fig:lgt-opening"], "sha256": "ac0135a53b637b2aec0aa6bd2a935a2555e9a93e41fd21d9f0cdae670a13508c", "kind": "drawing", "alt": "Left: a silver plate in a frame. On it an empty street between two rows of houses with trees, and in the lower left corner two tiny people, one with a foot on a box. Right: a square chip with fine parallel lines and blocks of lines, and a small bar beside it for 100 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

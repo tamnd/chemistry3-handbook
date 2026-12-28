@@ -32,10 +32,10 @@ readout:
 say:
   less:
     en: "Not all chains are there. Look where the red guest sits: at the edge of its chain, where the next one would touch it."
-    vi: "Chưa hiện đủ các chuỗi. Hãy nhìn chỗ khách màu đỏ: nó ở mép chuỗi của mình, nơi chuỗi kế bên sẽ chạm vào."
+    vi: "Chưa hiện đủ các chuỗi. Hãy nhìn vị khách màu đỏ: nó ở mép chuỗi của mình, nơi chuỗi kế bên sẽ chạm vào."
   four:
     en: "Four equal chains. Each red guest sits between two of them, far from the sugar."
-    vi: "Bốn chuỗi giống nhau. Mỗi khách màu đỏ nằm giữa hai chuỗi, cách xa đường."
+    vi: "Bốn chuỗi giống nhau. Mỗi vị khách màu đỏ nằm giữa hai chuỗi, cách xa đường."
 # From a second program (Python with numpy) with the atoms of the guests in tenths of an angstrom.
 checks:
   - in: {chains: 4, turn: 0, tilt: 20}

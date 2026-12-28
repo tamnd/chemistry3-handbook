@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-02-error-any-amount from figs/T3/t3-02-error-any-amount.py, function views; fig:hzx-error-any-amount -->
-<metadata id="m3-figure">{"name": "t3-02-error-any-amount", "source": "figs/T3/t3-02-error-any-amount.py", "function": "views", "labels": ["fig:hzx-error-any-amount"], "sha256": "1f9cb3dbc2fc354b1c364bd104a21f0b7bae0454f57f65b07b8d9954247cefb6", "kind": "graph", "alt": "A graph with the dose to the right and the harm upwards. On the right half four filled points climb. The left half is a grey field with the words nobody has counted here. From the lowest point three broken lines go on to the left. One is straight to zero, one bends down and is close to zero early, and one ends at a small step on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-error-any-amount", "source": "figs/T3/t3-02-error-any-amount.py", "function": "views", "labels": ["fig:hzx-error-any-amount"], "sha256": "27a178d686876ba0ec7b7a7273d6144c74a1c5895c63bd848eb003c2201ba818", "kind": "graph", "alt": "A graph with the dose to the right and the harm upwards. On the right half four filled points climb. The left half is a grey field with the words nobody has counted here. From the lowest point three broken lines go on to the left. One is straight to zero, one bends down and is close to zero early, and one ends at a small step on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

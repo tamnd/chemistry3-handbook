@@ -60,6 +60,6 @@ The stars tell you how long the way is. â˜… needs one idea of the chapter, and â
 
 Two kinds of problem belong to this volume.
 
-**Say it before you turn it.** You see a drawing and say what a move does, or how many moves there are. Only then do you take the model. In @exr:mtb-say-it-before it is a die between two fingers, and in @exr:wig-say-before-turn a molecule of water that swings. If your answer was wrong, do not only read the right one. Turn the thing until you see where you went wrong.
+**Say it before you turn it.** You see a drawing and say what a move does, or how many moves there are. Only then do you take the model. In @exr:mtb-say-it-before it is a box of tea with a sticker, and in @exr:wig-say-before-turn a molecule of water that swings. If your answer was wrong, do not only read the right one. Turn the thing until you see where you went wrong.
 
 **What does symmetry not say?** You get a right result and name what it leaves open. @exr:cmb-what-it-does-not-say has eight sentences about ammonia and benzene. Some follow from the table, and the others need a measurement. A good answer names the measurement. This kind begins with Chapter 7, when the tables have become strong enough to make one careless.

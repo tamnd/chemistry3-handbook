@@ -1,0 +1,1 @@
+- Fixed: P9 Chapter 3: the row of hexane in the table of hazards has its numbers, as the other rows have.

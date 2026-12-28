@@ -18,7 +18,7 @@ readout:
     label: {en: "Photons for this electron", vi: "Số photon cho electron này"}
     digits: 0
   - key: protons
-    label: {en: "H⁺ into the sac for this electron", vi: "Số H⁺ vào túi cho electron này"}
+    label: {en: "H⁺ into the sac for this electron", vi: "Số H⁺ vào bọng cho electron này"}
     digits: 0
 say:
   water:
@@ -26,25 +26,25 @@ say:
     vi: "Electron còn ở trong một phân tử nước. Hãy bước tiếp."
   hole2:
     en: "It has filled the hole in P680. One H⁺ of the water stays in the sac."
-    vi: "Nó đã lấp lỗ trống ở P680. Một H⁺ của nước ở lại trong túi."
+    vi: "Nó đã lấp chỗ trống ở P680. Một H⁺ của nước ở lại trong bọng."
   up2:
     en: "The first photon has lifted it by 1.82 V."
     vi: "Photon thứ nhất đã nâng nó lên 1,82 V."
   quinone:
     en: "The first fall. We have read no value for this place, so its mark is dashed."
-    vi: "Lần rơi thứ nhất. Chúng tôi chưa đọc được giá trị cho chỗ này, nên vạch được vẽ đứt nét."
+    vi: "Cú rơi thứ nhất. Chúng tôi chưa đọc được giá trị cho chỗ này, nên dấu của nó vẽ bằng nét đứt."
   copper:
     en: "On this fall two H⁺ went into the sac."
-    vi: "Trong lần rơi này, hai H⁺ đã vào túi."
+    vi: "Trong cú rơi này, hai H⁺ đã vào bọng."
   hole1:
     en: "It has filled the hole in P700. Here it needs a second photon."
-    vi: "Nó đã lấp lỗ trống ở P700. Ở đây nó cần photon thứ hai."
+    vi: "Nó đã lấp chỗ trống ở P700. Ở đây nó cần photon thứ hai."
   up1:
     en: "The second photon has lifted it by 1.77 V, to the highest place of the chapter."
     vi: "Photon thứ hai đã nâng nó lên 1,77 V, tới chỗ cao nhất của cả chương."
   ferredoxin:
     en: "The second fall. From here a way back to plastoquinone is open too."
-    vi: "Lần rơi thứ hai. Từ đây cũng có đường quay lại plastoquinone."
+    vi: "Cú rơi thứ hai. Từ đây cũng có đường quay lại plastoquinone."
   nadph:
     en: "It has arrived. Two electrons make one NADPH, and four of them come with one O₂."
     vi: "Nó đã đến nơi. Hai electron tạo một NADPH, và cứ một O₂ thì có bốn electron đi qua."

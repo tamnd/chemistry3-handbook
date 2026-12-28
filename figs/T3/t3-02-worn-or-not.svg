@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure t3-02-worn-or-not from figs/T3/t3-02-worn-or-not.py, function views; fig:hzx-worn-or-not -->
-<metadata id="m3-figure">{"name": "t3-02-worn-or-not", "source": "figs/T3/t3-02-worn-or-not.py", "function": "views", "labels": ["fig:hzx-worn-or-not"], "sha256": "72a2e45e55ef3f80062bfec424cbcfd21890aa5a003acd6719a249129421eff9", "kind": "graph", "alt": "A graph with the share of days with a glove from 0 to 100 percent to the right and the mean exposure from 0 to 100 percent of that with bare hands upwards. Two lines fall from 100 percent. One glove lets a tenth through and ends at 10 percent. The other lets a thousandth through and ends close to 0. A ring at 95 percent of the days marks 5.1 percent on the lower line."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-worn-or-not", "source": "figs/T3/t3-02-worn-or-not.py", "function": "views", "labels": ["fig:hzx-worn-or-not"], "sha256": "f8141e37f051fa872cb3193f5277b886e6c03983d2a76f5c7da91e44ea83ff41", "kind": "graph", "alt": "A graph with the share of days with a glove from 0 to 100 percent to the right and the mean exposure from 0 to 100 percent of that with bare hands upwards. Two lines fall from 100 percent. One glove lets a tenth through and ends at 10 percent. The other lets a thousandth through and ends close to 0. A ring at 95 percent of the days marks 5.1 percent on the lower line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

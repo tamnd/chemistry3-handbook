@@ -10,7 +10,7 @@ reviewed_by: ""
 Ở trên: ánh sáng nhiệt của Trái Đất phía trên miền bắc nước Nga trong một đêm tháng 9 năm 2024, chia thành mười ba cột [@chen2026prefire]. Bốn cột nhạt ở bên trái được điền vào bằng một phép tính. Ở dưới: các vạch của carbon monoxide lạnh, tính ra cho một đám mây 10 K. (Carbon monoxide là một chất độc mà không ai nhìn thấy hay ngửi thấy. Ở đây nó chỉ là một hình vẽ.)
 :::
 
-Một vệ tinh nhìn xuống. Ở miền bắc nước Nga đang là đêm, trời quang, và không ai thắp đèn. Nhưng mặt đất vẫn phát sáng, và cái máy thấy rõ điều đó. Chỉ có một chỗ của phổ bị thiếu mất một mẩu. Nó nằm quanh 667 cm⁻¹, và ở đó ánh sáng yếu như thể nó đến từ một miền đất 47 độ dưới không.
+Một vệ tinh nhìn xuống. Ở miền bắc nước Nga đang là đêm, trời quang, và không ai thắp đèn. Nhưng mặt đất vẫn phát sáng, và cái máy thấy rõ điều đó. Chỉ có một chỗ của phổ bị thiếu mất một mẩu. Nó nằm quanh 667 cm⁻¹, và ở đó ánh sáng yếu như thể nó đến từ một miền đất 47 độ dưới 0.
 
 Một kính thiên văn nhìn lên. Nó hướng vào một đám mây đen giữa các vì sao. Ở đó chẳng có gì để thấy, dù mắt tinh đến mấy. Nhưng ở 115 GHz có một vạch mảnh đứng trên giấy, và bên cạnh là một vạch nữa. Đám mây đang nói.
 

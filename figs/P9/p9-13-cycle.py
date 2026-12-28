@@ -4,7 +4,6 @@ The potentials of the ion are those of bock1979, in volts: 2.10 between the exci
 """
 
 from _p9_lgt import (
-    BAD,
     CAT,
     DONE,
     FARADAY,
@@ -110,28 +109,6 @@ def energies(c):
     words(c, *f.at(3.42, 0.75), "1.50 V stay", pos="left", color=DONE)
     for k, s in enumerate(("station 1", "station 2", "station 3", "1 again")):
         words(c, *f.at(k, HEIGHTS[k] + (0.14 if k != 1 else 0.15)), bold(s), size=FINE)
-
-
-@figure("p9-13-with-and-without-light", size=(FULL, 2.6), aspect="auto", kind="energy-profile",
-        alt="Two pictures with the same height scale. Left, without light: a level at 0 and a level at 1.50 volts, and a grey arrow up between them that is crossed out. Right, with the catalyst and a photon: up by 2.10 volts on a blue arrow, then two steps down to 1.50 volts.")
-def ways(c):
-    """P9, Chapter 13, fig:lgt-with-without."""
-    page(c, FULL, 2.6)
-    for x0, x1, s in ((0.05, 5.1, "without light"), (5.3, 13.41, "with the catalyst and a photon")):
-        card(c, x0, 0.1, x1, 6.5)
-        words(c, (x0 + x1) / 2, 6.1, bold(s))
-    y = lambda v: 1.3 + 1.95 * v
-    for x, h, s in ((1.3, 0, "A, D"), (3.9, 1.5, "A$^-$, D$^+$")):
-        c.segment((x - 0.75, y(h)), (x + 0.75, y(h)), color=INK if h == 0 else DONE, width=3.0)
-        words(c, x, y(h) - 0.42, s)
-    c.arrow((2.6, y(0)), (2.6, y(1.5)), color=GREY, width=1.8)
-    c.segment((2.35, y(0.62)), (2.85, y(0.88)), color=BAD, width=2.0)
-    c.segment((2.35, y(0.88)), (2.85, y(0.62)), color=BAD, width=2.0)
-    words(c, 2.4, y(1.2), "1.50 V", pos="left")
-    f = Plot(c, (5.4, y(0) - 0.4 * 1.95, 13.3, y(2.5)), (-0.55, 3.5), (-0.4, 2.5))
-    stairs(c, f, HEIGHTS, ("A, D", "", "", "A$^-$, D$^+$"), (INK, GLOW, CAT, DONE), None)
-    words(c, *f.at(0.5, 1.2), "2.10 V", pos="left", color=BLUE452)
-    words(c, *f.at(1.3, 1.25), "two steps down", pos="right", color=HEAT)
 
 
 def plain(c, hs, xs, colors, labels):

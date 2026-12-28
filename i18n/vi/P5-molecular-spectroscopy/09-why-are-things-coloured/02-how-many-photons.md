@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hai cốc nước đứng trong ánh sáng. Chúng ta cho vào mỗi cốc cùng một số phân tử phẩm màu. Một cốc trở thành màu cam, cốc kia vẫn trong như nước, dù cả hai phẩm màu có một bước nhảy ở cùng một năng lượng. Bước nhảy có đó, mà phần lớn photon vẫn đi qua. Một phân tử bắt ánh sáng giỏi đến đâu?
+Hai cốc nước đứng trong ánh sáng. Chúng ta cho vào hai cốc số phân tử phẩm màu bằng nhau. Một cốc trở thành màu cam, cốc kia vẫn trong như nước, dù cả hai phẩm màu có một bước nhảy ở cùng một năng lượng. Bước nhảy có đó, mà phần lớn photon vẫn đi qua. Một phân tử bắt ánh sáng giỏi đến đâu?
 
 ## Cái bóng của một phân tử {#sec:cfl-shadow}
 
@@ -45,7 +45,7 @@ Beta-carotene ở một lớp dày 1 cm, tại 451 nm. Độ hấp thụ tăng t
 Cái giữ nguyên là *diện tích* của dải. Trong Chương 8, tổng trên mọi bậc của một bước nhảy là cố định, dù các bậc chia nhau thế nào. Đây là chính định luật ấy trong một chiếc áo khác. Một bước nhảy có một lượng bắt cố định, và nó có thể trải lượng ấy trên một khoảng hẹp hay một khoảng rộng của phổ.
 
 ::: figure fig:cfl-area {fig=p5-09-area-not-height width=1}
-Hai dải mô hình có cùng diện tích. Dải hẹp cao gấp ba lần dải rộng. Từ một ánh sáng có mọi số sóng với phần như nhau, mỗi phân tử lấy cùng một số photon.
+Hai dải mô hình có cùng diện tích. Dải hẹp cao gấp ba lần dải rộng. Từ một ánh sáng có mọi số sóng với phần như nhau, mỗi phân tử lấy số photon như nhau.
 :::
 
 Để nói về diện tích, chúng ta cần một trục mà trên đó cùng một diện tích luôn có cùng một ý nghĩa. Đó là số sóng $\tilde\nu$, không phải bước sóng. Bây giờ chúng ta cần một cái gì để so sánh. Kẻ bắt ánh sáng hoàn hảo sẽ là gì?
@@ -91,12 +91,12 @@ $$ C = \frac{8\pi^2 m_\mathrm{e}c}{3 h e^2}. $$
 $$ f = \qty{4.70}{} \times 10^{-7}\;\tilde\nu\,\mu^2. $$ {#eq:cfl-strength-from-dipole}
 :::
 
-Với một phẩm màu thật, số 3 có một ý nghĩa đơn giản. Điện tích của nó chỉ đung đưa dọc theo chuỗi. Trong chất lỏng, các phân tử chỉ về mọi hướng, và có thể nói ánh sáng gặp một phần ba số phân tử ở đúng tư thế.
+Với một phẩm màu thật, số 3 có một ý nghĩa đơn giản. Điện tích của nó chỉ đung đưa dọc theo chuỗi. Trong chất lỏng, các phân tử nằm theo mọi hướng, và có thể nói ánh sáng gặp một phần ba số phân tử ở đúng tư thế.
 
 ::: example ex:cfl-swing-of-chlorophyll (Hai lượt đung đưa của chlorophyll a)
 *Dải của chlorophyll a ở vùng đỏ có diện tích $4{,}95 \times 10^7$ L/(mol cm²), từ 600 đến 700 nm. Điện tích đung đưa bao xa?*
 
-Độ mạnh là $4{,}32 \times 10^{-9} \times 4{,}95 \times 10^7 = 0{,}214$. Giữa của dải ở 15 400 cm⁻¹. Vậy
+Độ mạnh là $4{,}32 \times 10^{-9} \times 4{,}95 \times 10^7 = 0{,}214$. Chỗ giữa của dải ở 15 400 cm⁻¹. Vậy
 $$ \mu = \sqrt{\frac{\qty{0.214}{}}{\qty{4.70}{} \times 10^{-7} \times \qty{15400}{}}} = \qty{5.4}{}\ \text{debye}. $$
 Một electron dời đi 100 pm làm ra 4,80 D. Vậy lượt đung đưa lớn bằng một điện tích trọn vẹn đi 113 pm.
 

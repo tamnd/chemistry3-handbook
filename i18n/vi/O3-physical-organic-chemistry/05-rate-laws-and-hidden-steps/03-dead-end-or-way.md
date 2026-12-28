@@ -16,7 +16,7 @@ Trong cả hai mô hình của @fig:hid-way-and-dead-end, một cặp gồm A v�
 
 ## Vẫn đường cong ấy, hai lần {#sec:hid-same-curve}
 
-::: derivation der:hid-dead-end-same-bend (Một ngõ cụt cũng cho chính chỗ cong ấy) {lean="none: một cân bằng và một phép chia, mọi bước đều ở trên trang"}
+::: derivation der:hid-dead-end-same-bend (Một ngõ cụt cũng cho chính chỗ cong ấy) {lean="none: một cân bằng và một phép chia, mọi bước đều có trên trang này"}
 *Một.* Chỉ A tự do phản ứng, nên tốc độ là $r = k_2[\ce{A}][\ce{B}]$. Ở đây $[\ce{A}]$ là A tự do, không phải toàn bộ A.
 
 *Hai.* Cân bằng nhanh cho biết số cặp, $[\ce{X}] = K[\ce{A}][\ce{B}]$. Toàn bộ A là $c = [\ce{A}] + [\ce{X}] = [\ce{A}](1 + K[\ce{B}])$.
@@ -30,7 +30,7 @@ $$ k_\mathrm{obs} = \frac{k_2[\mathrm{B}]}{1 + K[\mathrm{B}]}. $$ {#eq:hid-dead-
 Vì sao tốc độ của mô hình B thôi không tăng nữa? Thêm B thì giúp từng A tự do, nhưng cũng lấy bớt A tự do đi. Cuối cùng hai tác dụng triệt tiêu nhau. Đường cong này đến từ một câu chuyện khác mà vẫn có hình dáng ấy.
 
 ::: figure fig:hid-same-bend-twice {fig=o3-05-same-bend-twice width=1}
-Mô hình. Phương trình của mô hình A với $k$ = 2,0 mỗi giây, và phương trình của mô hình B với $k_2$ = 40 L/(mol s), cả hai có $K$ = 20 L/mol. Các nét gạch của B nằm trên đường của A ở mọi nồng độ.
+Mô hình. Phương trình của mô hình A với $k$ = 2,0 mỗi giây, và phương trình của mô hình B với $k_2$ = 40 L/(mol s), cả hai có $K$ = 20 L/mol. Các nét đứt của B nằm trên đường của A ở mọi nồng độ.
 :::
 
 Không lần chạy nào thuộc loại này tách được hai mô hình, dù nó tốt đến đâu. Nếu sai số của bạn chỉ là một phần nghìn, bạn chỉ biết chắc hơn rằng cả hai đều khớp. Đây là ý của Chương 1 ở dạng sắc nhất: phương trình tốc độ cho bạn biết trên ngọn đèo cao nhất có những gì, và mỗi thứ có bao nhiêu. Trong cả hai mô hình, ở đó có một A và một B. Một cặp trong thung lũng, và một A tự do cùng một B tự do, có thành phần như nhau.
@@ -50,7 +50,7 @@ Hai mô hình khác nhau ở đâu? Hãy hỏi mỗi mô hình dự đoán đi�
 Mô hình. Lượng sản phẩm trong 20 mili giây đầu tiên, với 0,050 mol/L B. Về sau cả hai đường có cùng độ dốc. A đến từ phía dưới, còn B đến từ phía trên.
 :::
 
-Trong @fig:hid-first-milliseconds, cái cặp được tạo thành với 2000 L/(mol s) và rời ra với 100 mỗi giây. Với 0,050 mol/L B, cân bằng đạt được với hằng số tốc độ $2000 \times 0{,}050 + 100 = 200$ mỗi giây, tức là theo từng nhịp 5 mili giây. Sau đó cả hai mô hình làm ra sản phẩm với 1,0 mỗi giây. Nhưng A đã mất 5 mili giây, còn B đã được 5 mili giây. Hai điểm xuất phát cách nhau 10 mili giây, và đó là thời gian sống trung bình của một cặp, 1/100 giây. Sau 20 mili giây, 1,5 % của A đã thành sản phẩm trong mô hình này, và 2,5 % trong mô hình kia. Bây giờ bạn có hai con số trái nhau, và một thí nghiệm có thể loại đi một trong hai.
+Trong @fig:hid-first-milliseconds, cái cặp được tạo thành với 2000 L/(mol s) và rời ra với 100 mỗi giây. Với 0,050 mol/L B, cân bằng đạt được với hằng số tốc độ $2000 \times 0{,}050 + 100 = 200$ mỗi giây, tức là theo từng nhịp 5 mili giây. Sau đó cả hai mô hình làm ra sản phẩm với 1,0 mỗi giây. Nhưng A đã mất 5 mili giây, còn B đã lợi được 5 mili giây. Hai điểm xuất phát cách nhau 10 mili giây, và đó là thời gian sống trung bình của một cặp, 1/100 giây. Sau 20 mili giây, 1,5 % của A đã thành sản phẩm trong mô hình này, và 2,5 % trong mô hình kia. Bây giờ bạn có hai con số trái nhau, và một thí nghiệm có thể loại đi một trong hai.
 
 ::: figure fig:hid-stopped-flow-machine {fig=o3-05-stopped-flow-machine width=1 interactive=stopped-flow-by-time}
 Một cái máy dành cho những mili giây đầu tiên, vẽ phác. Hai ống tiêm đẩy hai chất lỏng qua một bộ trộn. Hỗn hợp bị chặn lại, và một chùm sáng theo dõi nó.

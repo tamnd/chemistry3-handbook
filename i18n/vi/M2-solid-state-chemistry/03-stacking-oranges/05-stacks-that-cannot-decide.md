@@ -86,7 +86,7 @@ Một hình phác, không theo tỉ lệ. Hai chồng nằm sâu bên dưới c�
 
 Bây giờ nhiều chuyện trở nên dễ hiểu. Hai chồng có năng lượng gần bằng nhau, vì quả bóng thấy vẫn mười hai hàng xóm ấy. Vậy một thứ nhỏ đủ quyết định, và từ kim loại này sang kim loại khác, chồng thắng cuộc cũng khác đi. Cobalt (coban) là lục phương ở nhiệt độ phòng và lập phương ở trên chừng 450 °C, và trong một mẩu thật thì cả hai chồng mọc xen vào nhau [@wikipediacobalt2026]. Nhiều hợp kim của đồng có lỗi rất rẻ, và chúng đầy những *song tinh*, tức là những chỗ mà chồng quay ngược lại, A B C B A. Trong nhôm, một lỗi tốn hơn, và song tinh thì hiếm [@wikipediastackingfault2026].
 
-Con số này cũng cho thấy hình ảnh quả bóng dừng lại ở đâu. Bóng cứng sẽ cho số không với mọi lỗi. Tự nhiên cho một con số nhỏ, nhưng khác không, và từ kim loại này sang kim loại khác nó chênh nhau đến mười lần.
+Con số này cũng cho thấy hình ảnh quả bóng dừng lại ở đâu. Bóng cứng sẽ cho số 0 với mọi lỗi. Tự nhiên cho một con số nhỏ, nhưng khác không, và từ kim loại này sang kim loại khác nó chênh nhau đến mười lần.
 
 ::: check chk:stacks-that-cannot-decide
 1. Viết các dấu h và c cho chồng A B C B, cứ thế nối tiếp mãi. Phần của h là bao nhiêu?

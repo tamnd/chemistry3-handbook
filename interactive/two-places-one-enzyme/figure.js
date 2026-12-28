@@ -41,7 +41,7 @@ chbFigure("two-places-one-enzyme", (function () {
         });
       });
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
-      [["#FBBF24", vi ? "đường" : "sugar"], ["#86198F", vi ? "ADP ở chỗ làm việc" : "ADP, working place"], ["#BE123C", vi ? "ADP ở chỗ thứ hai" : "ADP, second place"]].forEach(function (r, i) {
+      [["#FBBF24", vi ? "đường" : "sugar"], ["#86198F", vi ? "ADP trong chỗ làm việc" : "ADP, working place"], ["#BE123C", vi ? "ADP ở chỗ thứ hai" : "ADP, second place"]].forEach(function (r, i) {
         out += '<circle cx="312" cy="' + (24 + 22 * i) + '" r="6" fill="' + r[0] + '"/><text class="lab" x="323" y="' + (28 + 22 * i) + '">' + r[1] + "</text>";
       });
       return out;

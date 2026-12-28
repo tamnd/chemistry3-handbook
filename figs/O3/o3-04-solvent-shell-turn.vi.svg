@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o3-04-solvent-shell-turn from figs/O3/o3-04-solvent-shell-turn.py, function shell; fig:sup-shell -->
-<metadata id="m3-figure">{"name": "o3-04-solvent-shell-turn", "source": "figs/O3/o3-04-solvent-shell-turn.py", "function": "shell", "labels": ["fig:sup-shell"], "sha256": "aed3e071c0f66e86d70dd34e2350736e04a39adea56d1dce53b73adee2ff9d07", "kind": "molecule-3d", "sidecar": "1005f1b562a8ef6cc6d67c22826e3cb188b8728c53d913b3451e60bd50d16264", "alt": "Methoxide in the middle, its carbon atom low and its oxygen atom high. Three water molecules stand round the oxygen atom, and a dashed line leads to it from one hydrogen atom of each."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-solvent-shell-turn", "source": "figs/O3/o3-04-solvent-shell-turn.py", "function": "shell", "labels": ["fig:sup-shell"], "sha256": "aed3e071c0f66e86d70dd34e2350736e04a39adea56d1dce53b73adee2ff9d07", "kind": "molecule-3d", "sidecar": "768d0034b8ab455447a0082d23210217f522affe9fef49e3b2d90a1dbd055442", "alt": "Methoxide in the middle, its carbon atom low and its oxygen atom high. Three water molecules stand round the oxygen atom, and a dashed line leads to it from one hydrogen atom of each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

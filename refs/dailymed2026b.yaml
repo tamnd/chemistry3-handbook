@@ -7,3 +7,5 @@ url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=626f10b5-cdbf-45b9
 accessed: 2026-12-23
 open: true
 note: The label tells what is inside the generator, the thickness of the lead, and how much technetium it holds 6 and 23 hours after the last wash. We read the PDF of the revision of September 2026.
+uses:
+  P10/10: "The 95 percent after 23 hours, in the lab with a week of mornings."

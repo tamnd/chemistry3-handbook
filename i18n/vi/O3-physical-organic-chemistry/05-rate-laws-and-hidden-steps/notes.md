@@ -17,7 +17,7 @@ Cái phanh của ion chung đã được tìm ra từ lâu. Có những bài bá
 ## Đôi lời về các từ
 
 ::: note {for=teachers}
-Nhiều cuốn sách gọi đầu thẳng thứ nhất là "động học bậc hai" và cái trần là "bậc không theo B". Mỗi tên chỉ đúng cho đầu của nó. Từ "bão hoà" được dùng cho enzyme, cho bề mặt và cho trường hợp này, và phương trình là một. Hằng số $K$ của chương này là một hằng số gắn kết tính bằng L/mol. Các nhà hoá sinh dùng nghịch đảo của nó, và đó chính là điểm nửa.
+Nhiều cuốn sách gọi đầu thẳng thứ nhất là "động học bậc hai" và cái trần là "bậc 0 theo B". Mỗi tên chỉ đúng cho đầu của nó. Từ "bão hoà" được dùng cho enzyme, cho bề mặt và cho trường hợp này, và phương trình là một. Hằng số $K$ của chương này là một hằng số gắn kết tính bằng L/mol. Các nhà hoá sinh dùng nghịch đảo của nó, và đó chính là điểm nửa.
 
 Chương này cố ý không có thí nghiệm trong phòng thí nghiệm về cái phanh. Những hợp chất cho thấy rõ cái phanh thì gây bỏng da và mắt. Một phản ứng đồng hồ với những thứ trong bếp và ở hiệu thuốc có trong Tập P4 (@lab:clo-two-clocks), cùng khung an toàn của nó.
 :::
@@ -36,4 +36,4 @@ Cuốn sách nào về động hoá học cũng có một chương về cân b�
 2. Một quán cà phê có thêm người giúp sau quầy và bán được nhiều hơn, nhưng chỉ đến một mức nào đó. Khi ấy cái gì đã đầy? Làm sao bạn tìm ra mà không phải đi vào sau quầy?
 3. Vì sao "chúng tôi không thấy gì" là một câu yếu, và làm sao để nó mạnh lên?
 
-Và một thứ để khoe. Hãy chơi bài thực hành với một người bạn (@lab:hid-one-blind-hand), cùng khung an toàn của nó và khi trong phòng không có trẻ nhỏ. Hãy hỏi một lời đoán trước hạt đậu đầu tiên: với 80 hạt thì nhặt được nhiều hơn bao nhiêu so với 3 hạt?
+Và một thứ để khoe. Hãy chơi bài thực hành với một người bạn (@lab:hid-one-blind-hand), cùng khung an toàn của nó và khi trong phòng không có trẻ nhỏ. Hãy hỏi một lời đoán trước hạt đậu đầu tiên: với 80 hạt thì nhặt được gấp mấy lần so với 3 hạt?

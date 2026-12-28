@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.81pt" height="146.34pt" viewBox="0 0 356.81 146.34">
 <!-- figure o3-05-stopped-flow-machine from figs/O3/o3-05-stopped-flow-machine.py, function views; fig:hid-stopped-flow-machine -->
-<metadata id="m3-figure">{"name": "o3-05-stopped-flow-machine", "source": "figs/O3/o3-05-stopped-flow-machine.py", "function": "views", "labels": ["fig:hid-stopped-flow-machine"], "sha256": "45a203ee02de27526727c4d1cdbaadf21beaad859402adf2d33c98c6aebd6554", "kind": "apparatus", "sidecar": "3c8ef95ce44cfb90d725db9ab95d276ef7f09f19ea6fdb4ad1961ebd252a79c6", "alt": "A sketch from left to right: a plate pushes two syringes, two thin pipes lead to a mixer, a channel leads through a cell with a beam of light across it, and a stop syringe ends the flow."}</metadata>
+<metadata id="m3-figure">{"name": "o3-05-stopped-flow-machine", "source": "figs/O3/o3-05-stopped-flow-machine.py", "function": "views", "labels": ["fig:hid-stopped-flow-machine"], "sha256": "45a203ee02de27526727c4d1cdbaadf21beaad859402adf2d33c98c6aebd6554", "kind": "apparatus", "sidecar": "ac5bb419817afbc36922d1f2cb7214128ca347bf52ac69dba8a371aa4b955c70", "alt": "A sketch from left to right: a plate pushes two syringes, two thin pipes lead to a mixer, a channel leads through a cell with a beam of light across it, and a stop syringe ends the flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -211,13 +211,15 @@
 <use xlink:href="#glyph-0-10" x="259.518" y="111.624"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="164.723" y="89.98"/>
-<use xlink:href="#glyph-0-22" x="168.543" y="89.98"/>
-<use xlink:href="#glyph-0-23" x="173.283" y="89.98"/>
+<use xlink:href="#glyph-0-21" x="157.912" y="89.98"/>
+<use xlink:href="#glyph-0-22" x="161.733" y="89.98"/>
+<use xlink:href="#glyph-0-23" x="166.472" y="89.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="177.657" y="89.98"/>
-<use xlink:href="#glyph-0-11" x="181.647" y="89.98"/>
+<use xlink:href="#glyph-0-24" x="170.846" y="89.98"/>
+<use xlink:href="#glyph-0-11" x="174.836" y="89.98"/>
+<use xlink:href="#glyph-0-11" x="177.657" y="89.98"/>
+<use xlink:href="#glyph-0-24" x="180.478" y="89.98"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-21" x="280.828" y="55.073"/>

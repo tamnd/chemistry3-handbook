@@ -14,7 +14,7 @@ Hai kim loại làm chúng tôi vất vả. Với ruthenium và iridium, khối 
 
 Chín chồng dài là tệp của một cơ sở dữ liệu, và chúng tôi không mở các bài báo đứng sau chúng. Các chữ cái và các dấu do một chương trình của chúng tôi làm ra từ chỗ của các nguyên tử (`data/M2/polytypes`).
 
-Năng lượng của một lỗi tuỳ vào ai đã đo và đo thế nào. Ba giá trị ở @sec:ccp-almost-equal lấy từ một bách khoa toàn thư [@wikipediastackingfault2026], và chúng chỉ cho biết cỡ lớn, không hơn. Năng lượng 338 kJ/mol của đồng là nhiệt tạo thành các nguyên tử của nó ở 25 °C [@wagman1968].
+Năng lượng của một lỗi tuỳ vào ai đã đo và đo thế nào. Ba giá trị ở @sec:ccp-almost-equal lấy từ một bách khoa toàn thư [@wikipediastackingfault2026], và chúng chỉ cho biết độ lớn vào cỡ nào, không hơn. Năng lượng 338 kJ/mol của đồng là nhiệt tạo thành các nguyên tử của nó ở 25 °C [@wagman1968].
 
 Hai mặt cắt trong @fig:ccp-sweets-fill-better lấy từ một mô phỏng nhỏ của chúng tôi. Nó cho những quả bóng mềm đẩy nhau ra trong một cái hộp co dần đến phần được lấp mà chúng tôi chọn. Vậy nó cho thấy một đống như thế trông ra sao, chứ không đo xem đống ấy có thể đầy đến đâu.
 

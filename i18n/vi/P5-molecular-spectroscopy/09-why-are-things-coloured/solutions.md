@@ -144,7 +144,7 @@ $$ f_{1n} = \frac{\pi^2(n^2 - 1)}{L^2}\cdot\frac{64L^2}{\pi^4}\,\frac{n^2}{(n^2 
 
 *(c)* $f_{21} = -0{,}961$, $f_{23} = 1{,}868$ và $f_{25} = 0{,}070$. Tổng là 0,977, và cùng với mọi bước nhảy khác thì nó là 1. Dấu trừ thuộc về một bước nhảy *xuống*. Ở đó electron cho ánh sáng đi chứ không lấy vào. Vì vậy bước nhảy lên có thể mạnh hơn 1, mà tổng vẫn đúng.
 
-*(d)* Dọc theo dãy, tổng là 22. Ánh sáng gặp một phân tử chỉ về hướng bất kì, và chỉ một phần ba được tính: $22/3 = 7{,}3$. Dải đầu tiên của phẩm màu cà rốt có 2,5, tức một phần ba của tất cả những gì dãy có thể làm. Phần còn lại nằm ở những năng lượng cao hơn.
+*(d)* Dọc theo dãy, tổng là 22. Ánh sáng gặp một phân tử nằm theo hướng bất kì, và chỉ một phần ba được tính: $22/3 = 7{,}3$. Dải đầu tiên của phẩm màu cà rốt có 2,5, tức một phần ba của tất cả những gì dãy có thể làm. Phần còn lại nằm ở những năng lượng cao hơn.
 :::
 
 ::: hint exr:cfl-all-lines-of-one-electron

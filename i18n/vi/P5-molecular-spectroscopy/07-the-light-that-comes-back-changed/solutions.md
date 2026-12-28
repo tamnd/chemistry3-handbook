@@ -43,7 +43,7 @@ reviewed_by: ""
 ::: solution exr:ram-green-lamp
 - *(a)* $18\,797 - 1285 = 17\,512$ cm⁻¹, tức là 571,0 nm. $18\,797 - 1388 = 17\,409$ cm⁻¹, tức là 574,4 nm.
 - *(b)* $18\,797 + 1388 = 20\,185$ cm⁻¹, tức là 495,4 nm.
-- *(c)* Vạch ở phía được. Ở nhiệt độ phòng, chỉ khoảng một phân tử trong 800 có bậc này, $\mathrm{e}^{-1388/207} = 0{,}0012$. Cộng với phần thưởng của màu, vạch ấy bằng 0,0022 bạn của nó.
+- *(c)* Vạch ở phía được. Ở nhiệt độ phòng, chỉ khoảng một phân tử trong 800 có bậc này, $\mathrm{e}^{-1388/207} = 0{,}0012$. Kể cả phần thưởng của màu, vạch ấy mạnh bằng 0,0022 lần bạn của nó.
 - *(d)* Với một cái đèn khác, chính điệu múa ấy có một khoảng cách khác tính bằng nanômét. Con số 1388 cm⁻¹ thuộc về phân tử. Con số 42 nm thuộc về phân tử *và* cái đèn.
 :::
 
@@ -104,7 +104,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ram-one-metre
-- *(a)* $128\pi^5/3 = 13\,057$. $\alpha^2 = (1{,}71\cdot10^{-30})^2 = 2{,}92\cdot10^{-60}$ m⁶, và $\lambda^4 = 8{,}01\cdot10^{-26}$ m⁴. Vậy $\sigma = 4{,}8\cdot10^{-31}$ m². Phân tử là một hình vuông $10^{-19}$ m², vậy nó hắt ánh sáng như thể nhỏ hơn hai trăm nghìn triệu lần.
+- *(a)* $128\pi^5/3 = 13\,057$. $\alpha^2 = (1{,}71\cdot10^{-30})^2 = 2{,}92\cdot10^{-60}$ m⁶, và $\lambda^4 = 8{,}01\cdot10^{-26}$ m⁴. Vậy $\sigma = 4{,}8\cdot10^{-31}$ m². Phân tử là một hình vuông $10^{-19}$ m², vậy nó hắt ánh sáng như thể nhỏ hơn hai trăm tỉ lần.
 - *(b)* $4{,}8\cdot10^{-31}\cdot2{,}43\cdot10^{25} = 1{,}2\cdot10^{-5}$, một photon trong 86 000.
 - *(c)* $10^{18}\cdot1{,}2\cdot10^{-5}\cdot10^{-3} = 1{,}2\cdot10^{10}$ mỗi giây. Nghe thì nhiều. Nhưng chúng đi theo mọi hướng, và máy chỉ thấy một cửa sổ nhỏ và một đoạn đường ngắn.
 - *(d)* $(532/404{,}7)^4 = 3{,}0$. Bầu trời gửi cho chúng ta phần ánh sáng mà không khí hắt sang bên. Tím và xanh lam bị hắt nhiều hơn hẳn xanh lục và đỏ.
@@ -158,12 +158,12 @@ Một photon ở phía được mang nhiều năng lượng hơn một photon �
 
 - *(a)* Số photon là năng lượng chia cho năng lượng của một photon, và năng lượng này tỉ lệ với $\tilde\nu_0 \pm \tilde\nu$. Vậy tỉ số của các số photon là tỉ số của các năng lượng nhân $(\tilde\nu_0 - \tilde\nu)/(\tilde\nu_0 + \tilde\nu)$. Số mũ bớt đi một, và còn lại 3.
 - *(b)* 0,00211 cho năng lượng; 0,00185 cho photon.
-- *(c)* $1997/(4\cdot0{,}1357 + 6{,}294) = 292$ K. Quá lạnh, 6 K.
+- *(c)* $1997/(4\cdot0{,}1357 + 6{,}294) = 292$ K. Số này thấp hơn nhiệt độ đúng 6 K.
 - *(d)* Trong công thức, sai lệch là $\ln\frac{\tilde\nu_0+\tilde\nu}{\tilde\nu_0-\tilde\nu} \approx 2\tilde\nu/\tilde\nu_0$, bên cạnh con số lớn $hc\tilde\nu/kT$. Cả hai đều tăng theo $\tilde\nu$. Vậy sai lệch tương đối là khoảng $2kT/hc\tilde\nu_0$ cho *mọi* bậc, ở đây là 2 phần trăm. Câu hỏi là một cái bẫy: bậc lớn hay nhỏ không quan trọng.
 :::
 
 :::: hint exr:ram-first-gap
-Với khoảng cách đầu tiên có ba lời đáp: 1,5; 0,75 và 1,25 bước.
+Khoảng cách đầu tiên có thể có ba lời đáp: 1,5; 0,75 và 1,25 bước.
 
 *Đường đi và kết quả.*
 

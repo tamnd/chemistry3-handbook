@@ -26,7 +26,7 @@ Một phản ứng đi qua một chất trung gian ẩn, nhìn theo ba cách: đ
 
 Học xong chương này, bạn có thể:
 
-- lên kế hoạch cho một lần chạy trong đó chỉ một chất tham gia là đáng kể, và nói tung độ gốc có nghĩa gì;
+- lên kế hoạch cho một lần chạy trong đó chỉ một chất tham gia còn ảnh hưởng đến tốc độ, và nói tung độ gốc có nghĩa gì;
 - chứng minh và vẽ một phương trình tốc độ có chỗ cong, rồi đọc ra hai hằng số từ đó;
 - phân biệt một cặp nằm trên đường với một cặp nằm trong ngõ cụt, và nêu tên thí nghiệm nhìn ra chỗ khác nhau;
 - tính xem cần bao nhiêu ion chung để hãm phản ứng còn một nửa tốc độ;
