@@ -39,7 +39,7 @@ Read this first, together, to its end.
 3. Put one level tablespoon of wheat flour on the plate, 10 g at most. Add two spoons of cold water. Stir slowly until no lump is left. With the glue stick, leave this step out.
 4. Lay a strip on the third sheet. Spread the paste on it with the back of the spoon, as thin as you can.
 5. Lay the next strip on it, edge on edge, with the pencil lines above each other. Press it flat with your hand. Go on until the eight strips are one pile. The top gets no paste.
-6. Lay the pile between the two sheets of baking paper, and put a book on it. Put both in the high place, with the label.
+6. Lay the pile between the two sheets of baking paper, and put one book on it. The adult puts both, with the label, on a high shelf. The adult stands on the floor for this, and the book lies flat with no edge over the shelf.
 7. Throw away the rest of the paste and the third sheet. Wash the table, the things and your hands.
 
 **The next day.**
@@ -102,6 +102,6 @@ These are the causes that we expect. No reader has sent a result yet.
 
 - Make a pile of *four* joined strips. By @eq:ply-joined it is 16 times as stiff as four loose ones. We computed 12 mm for its end. Say your guess first.
 - Put paste only on the 5 cm at the free end. Do the strips still slide? What do you expect, and why?
-- Turn the question round. Where would you *not* join the layers, because the thing has to bend easily? Look at a book, a rope and a leaf spring.
+- Turn the question round. Where would you *not* join the layers, because the thing has to bend easily? Look at a book, a rope and a picture of a leaf spring.
 
 *What the lab shows, and what it does not.* It shows that the way of joining can count for more than the partners do. It says nothing about strength, because nobody pulls a pile apart. And it is a small model: a ski and a wing are built on the same factor, but nobody builds one with flour.
