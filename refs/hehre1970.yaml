@@ -1,0 +1,14 @@
+key: hehre1970
+type: article
+authors: [Warren J. Hehre, Robert Ditchfield, Leo Radom, John A. Pople]
+title: "Molecular orbital theory of the electronic structure of organic compounds. V. Molecular theory of bond separation"
+journal: Journal of the American Chemical Society
+volume: 92
+number: "16"
+year: 1970
+pages: "4796-4801"
+doi: 10.1021/ja00719a006
+open: false
+note: "Only the title and the entry of the journal were seen."
+uses:
+  Q2/12: "An early paper on reactions that part a molecule bond by bond."
