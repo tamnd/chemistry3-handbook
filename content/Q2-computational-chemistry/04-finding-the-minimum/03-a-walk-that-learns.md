@@ -13,13 +13,20 @@ A soft valley has a small $b$, and its slope changes slowly. In a hard one it ch
 Now you know three things about the land near you: how high it is, how steep, and how bent. There is one parabola that has the same three numbers. Its lowest place is easy to find, and with some luck the lowest place of the land lies near it.
 
 ::: figure fig:min-parabola {fig=q2-04-parabola-that-fits width=1}
-The energy of water while one $\ce{O-H}$ bond is pulled, and the parabola that has the same height, slope and bend at 110 pm. HF/cc-pVDZ, computed here. Its lowest place is not the lowest place of the curve, but it is much nearer than the start.
+The energy of water while one $\ce{O-H}$ bond is pulled, and the parabola that has the same height, slope and bend at 100 pm. HF/cc-pVDZ, computed here. Its lowest place is at 93.5 pm, and that of the curve is at 94.6 pm.
 :::
 
 ::: example ex:min-two-slopes (From two slopes to the bottom)
 *One $\ce{O-H}$ bond of water is pulled, and the rest of the molecule stays. The program prints the slope at two lengths. Where is the lowest place?*
 
-{{TWOSLOPES}}
+*The two slopes.* They are −0.0641 $E_\mathrm{h}$/bohr at 90 pm and +0.0527 $E_\mathrm{h}$/bohr at 100 pm. One goes down to the right and the other one up. So the bottom lies between them.
+
+*The curvature.* The way is $10/52.918 = 0.1890$ bohr. From @eq:min-two-slopes:
+$$ b = \frac{0.0527 - (-0.0641)}{0.1890} = \qty{0.618}{E_h/bohr^2}. $$
+
+*The bottom.* The slope at 100 pm has to fall by 0.0527 to become zero. This takes $0.0527/0.618 = 0.0853$ bohr, or 4.5 pm. So the bottom should be at 95.5 pm.
+
+*Compare.* The curve has its lowest place at 94.6 pm. We began 5 pm away and are now 0.9 pm away, with two slopes and one division.
 :::
 
 ::: derivation der:min-newton (The step of Newton)
@@ -40,7 +47,7 @@ The **Hessian** $\mathsf B$ of an energy is the table of all its second derivati
 The name honours Ludwig Otto Hesse. A water molecule has nine coordinates, so its Hessian has 81 numbers (@fig:min-matrix). Alanine has 13 atoms and 1521 numbers.
 
 ::: figure fig:min-matrix {fig=q2-04-curvature-matrix-of-water width=1}
-The Hessian of water at its best shape, as coloured squares. HF/cc-pVDZ, computed here. {{MATRIX}}
+The Hessian of water at its best shape, as coloured squares. HF/cc-pVDZ, computed here. Blue is above zero, red is below, and white is zero. H1 lies on the $x$ axis, so its large square is the one for $x$ with $x$. The rows for $z$ are white, because a move out of the plane begins as a turn of the whole molecule.
 :::
 
 ::: example ex:min-newton (One jump in the left valley)

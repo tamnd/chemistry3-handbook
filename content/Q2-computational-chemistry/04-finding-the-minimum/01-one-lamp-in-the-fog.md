@@ -49,7 +49,14 @@ The energy of water while one $\ce{O-H}$ bond is pulled. Two points close togeth
 :::
 
 ::: example ex:min-slope-difference (A slope from two energies)
-{{SLOPEDIFF}}
+*One $\ce{O-H}$ bond of water is pulled along $x$, and the rest stays. The program gives −76.025691 $E_\mathrm{h}$ at 98 pm and −76.021740 $E_\mathrm{h}$ at 102 pm. How large is the slope at 100 pm?*
+
+*The way.* One bohr is 52.918 pm. From 98 to 102 pm it is $4/52.918 = 0.07559$ bohr.
+
+*The slope.* The energies differ by 0.003951 $E_\mathrm{h}$, so
+$$ g = \frac{0.003951}{0.07559} = \qty{0.0523}{E_h/bohr}. $$
+
+*Compare.* The program gives 0.0527 for the slope at 100 pm. We are off by one percent, because the curve bends between the two points. With points 0.4 pm apart the error would be a hundred times smaller. But then the two energies differ only in the fourth decimal, and the program must compute them with great care.
 :::
 
 For one bond this is fine. But water has nine slopes, and each needs two energies. That is 18 calculations for one step of the walk. Ethanol needs 54 and alanine 78. This would kill every plan.

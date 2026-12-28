@@ -20,7 +20,7 @@ A slope is never exactly zero in a computer. So somebody has to say what counts 
 | 8 | 94.63 | 104.6° | −76.02705 | 0.00 | 0.00001 |
 | 9 | 94.63 | 104.6° | −76.02705 | 0.00 | 0.00000 |
 
-Read it as a story. The second step was too long. The bonds went from too long to much too short, and the energy *rose* by 79 kJ/mol. The program noticed it, made its circle of trust smaller and had learned a lot about the stiffness of the bond. From then on it goes fast.
+Read it as a story. The second step was too long. The bonds went from too long to much too short, and the energy *rose* by 79 kJ/mol. The program compared this with its promise and made its circle of trust smaller. It had also learned a lot about the stiffness of the bond. From then on it goes fast.
 
 Look at the last lines too. The energy is at rest first, then the length, then the angle. This is no accident. At the bottom of a valley the ground is flat, so an error of the place hardly shows in the height. An energy that has settled does not prove that the shape has.
 
@@ -40,17 +40,17 @@ The walk of water, calculation by calculation. The largest slope and the change 
 *From the step of Newton.* The bottom is at the distance $g/b$, and the energy above it is the area of a small triangle, $\tfrac{1}{2} g \times g/b$:
 $$ \Delta x = \frac{g}{b}, \qquad \Delta E = \frac{g^2}{2b}. $$ {#eq:min-left-over}
 
-*A stiff direction.* The $\ce{O-H}$ bond of water has a curvature near {{BOH}} $E_\mathrm{h}$/bohr². With the slope of the mark, 0.00045, the bottom is {{DXSTIFF}} bohr away. That is {{DXSTIFFPM}} pm, and nobody will ever measure it.
+*A stiff direction.* The $\ce{O-H}$ bond of water has a curvature near 0.62 $E_\mathrm{h}$/bohr². With the slope of the mark, 0.00045, the bottom is 0.0007 bohr away. That is 0.04 pm, and nobody will ever measure it.
 
 *A soft direction.* Two molecules that lean on each other, or a long chain, have directions with a curvature of 0.001 or less. The same slope leaves you 0.45 bohr from the bottom, which is 24 pm. The energy is wrong by $0.00045^2/0.002 = 0.0001$ $E_\mathrm{h}$, or 0.3 kJ/mol.
 
 *Compare.* The same mark is strict for a stiff bond and loose for a soft contact.
 :::
 
-So the marks of a program are good for small and stiff molecules. For a floppy one, make them ten times smaller and look if the shape moves. {{LOOSE}}
+So the marks of a program are good for small and stiff molecules. For a floppy one, make them ten times smaller and look if the shape moves. @fig:min-too-early shows what a loose mark can do.
 
 ::: figure fig:min-too-early {fig=q2-04-stopped-too-early width=1}
-{{EARLYCAP}}
+Ethanol walks in plain coordinates $x$, $y$ and $z$, HF/STO-3G, computed here. With marks about six times as wide the walk would end after {{EARLYN}} calculations, 0.7 kJ/mol above the place that it reaches after 37.
 :::
 
 ## A molecule on a ridge {#sec:min-straight-water}
@@ -70,12 +70,12 @@ Four calculations, all five marks passed, and the message at the end says that t
 The start and the end of the straight molecule. No force points to the side. The two arrows show the motion that would lead down.
 :::
 
-Why did it not bend? Ask in which direction. A straight molecule can bend up or down, to the front or to the back, and all of these are equally good. No direction has a reason, so the force to the side is exactly zero. The molecule stands on the line of a ridge like a pencil on its tip. The program feels no slope and is happy to stop.
+Why did it not bend? Ask in which direction. A straight molecule can bend up or down, to the front or to the back, and all of these are equally good. No direction has a reason, so the force to the side is exactly zero. The molecule stands on the line of a ridge like a pencil on its tip. The program finds no slope, and the walk ends.
 
 Here is the general trap. If the start has a symmetry, the forces have the same symmetry, and the walk keeps it to the end. A flat start of ammonia stays flat, a planar start of a ring stays planar. The gas ammonia burns skin and eyes and is toxic to breathe [@pubchemammonia2026], and here it is only a shape.
 
 ::: misconception mis:min-small-forces (Small forces prove a minimum)
-"All forces are zero, so the molecule is where it wants to be." It sounds right, because a ball that lies still usually lies in a hollow. But the forces are also zero on a pass and on a top. The straight water of @sec:min-straight-water has forces below 0.00001 and is 146 kJ/mol too high. We expect this error from everybody who has seen only walks that ended well. We found no study about it.
+"All forces are zero, so the molecule has found its shape." It sounds right, because a ball that lies still usually lies in a hollow. But the forces are also zero on a pass and on a top. The straight water of @sec:min-straight-water has forces below 0.00001 and is 146 kJ/mol too high. We expect this error from everybody who has seen only walks that ended well. We found no study about it.
 :::
 
 ## All curvatures up {#sec:min-all-up}
@@ -95,7 +95,7 @@ Why leave them out? If the whole molecule flies or turns, its energy does not ch
 Programs do not print the curvatures themselves. They divide them by the masses and give the result as the wavenumber of a vibration, because the spring and the mass together make the pace of a swing (@def:eig-mode). For the test only the sign counts. If the curvature is below zero, the root of it does not exist among the ordinary numbers. Programs then print the wavenumber with a minus sign, or with the letter i for "imaginary".
 
 ::: figure fig:min-list-of-waves {fig=q2-04-list-of-waves-as-a-test width=1}
-The wavenumbers of three ends in cm⁻¹. HF/cc-pVDZ, computed here. Bent water has none below zero, flat ammonia has {{NH3LIST}}, and straight water has two.
+The wavenumbers of three ends in cm⁻¹. HF/cc-pVDZ, computed here. Bent water has none below zero, flat ammonia has one, and straight water has two.
 :::
 
 ::: example ex:min-test-of-water (Two lists)
