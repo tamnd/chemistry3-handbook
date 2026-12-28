@@ -1,7 +1,7 @@
 # Citation
 
 - **The energies of a study** (`extract/study.csv`) are from V. Barone, M. Fusè, F. Lazzari and G. Mancini, Journal of Chemical Theory and Computation 19 (2023), 1243, <https://doi.org/10.1021/acs.jctc.2c01143>, in cm⁻¹ above shape I.
-- **All other numbers** were computed for Chemistry 3.0 on 28 December 2026 by the program `fetch.py` in this folder: MMFF94 with RDKit 2026.09.3, GFN2-xTB with xtb 6.7.1, and B3LYP-D4 and MP2 with PySCF 2.15.1.
+- **All other numbers** were computed for Chemistry 3.0 on 28 December 2026 by the program `fetch.py` in this folder: MMFF94 with RDKit 2026.09.3 and GFN2-xTB with xtb 6.7.1. The runs with B3LYP-D4 and MP2 (PySCF 2.15.1) are still to come.
 
 ## What it holds
 
@@ -11,7 +11,6 @@
 | `extract/cheap.csv` | The eleven valleys of MMFF94, and the same shapes after GFN2-xTB: energy and Gibbs energy at 298.15 K |
 | `extract/turn.csv` | The energy by GFN2-xTB while the bond to the acid group is turned in steps of 15 degrees, in both directions, for two places of the last hydrogen |
 | `extract/shapes.csv` | The places of the atoms at each level |
-| `extract/energies.csv` | B3LYP-D4 and MP2 at the shapes of B3LYP-D4/def2-SVP, in hartree, and the dipole moment |
 | `extract/study.csv` | The thirteen shapes of the study: two electronic energies, the energy with the smallest motion, and two Gibbs energies |
 
 ## Uncertainty

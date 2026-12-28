@@ -116,11 +116,23 @@ Twenty times 0.133 is 2.66. Now 73 percent of the molecules are in the high shap
 You measure the dipole moment of a gas, the place of a line or the heat of a reaction. The number belongs to all shapes together. If the shapes change into each other faster than you measure, you see the mean
 $$ \langle A\rangle = \sum_i w_iA_i. $$ {#eq:cnf-mean}
 
-::: figure fig:cnf-mean-dipole {fig=q2-07-mean-of-a-property width=1}
-The dipole moment of each shape of alanine, against its energy. The area of each circle is its share at 298 K. Computed here with B3LYP-D4/def2-TZVP.
+::: figure fig:cnf-mean-length {fig=q2-07-mean-of-a-property width=1}
+The length of pentane, from the first carbon atom to the last, in each of its shapes, against the energy of the shape. The area of each circle is the share of all its copies at 298 K. Energies and shapes were computed by others [@gruzman2009; @goerigk2017]. The shares are computed here.
 :::
 
-{{DIPOLETEXT}}
+::: example ex:cnf-pentane-length (How long is pentane?)
+*The shape aa has 5.07 Å from end to end, a+ has 4.54, ++ has 3.67 and +− has 3.39. They lie at 0, 2.57, 4.02 and 11.77 kJ/mol. What is the mean length at 298.15 K, if the vibrations are left out?*
+
+*The copies.* They are 1, 4, 2 and 4. The last number is not the 2 of @sec:cnf-equal. In the real molecule one bond of +− has about 60° and the other about 95°, and each of the two can be the wide one.
+
+*The weights.* $1$, $4 \times 0.355 = 1.419$, $2 \times 0.198 = 0.395$ and $4 \times 0.0087 = 0.035$. Their sum is 2.848.
+
+*The shares.* 35.1, 49.8, 13.9 and 1.2 percent.
+
+*The mean.* $0.351 \times 5.07 + 0.498 \times 4.54 + 0.139 \times 3.67 + 0.012 \times 3.39 = 4.59$ Å.
+
+*Read it.* No shape has this length. And the shape with the lowest energy is not the most common line of the list. Half of the molecules have one bend, because there are four ways to make it.
+:::
 
 Look at the measurement before you take a mean. If the experiment is fast, it shows each shape as a line of its own, and there is no mean at all. Microwaves are like this. And the signal of a dipole moment grows with its square, so there you need the mean of $\mu^2$ and not the square of the mean.
 

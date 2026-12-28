@@ -69,7 +69,7 @@ title: Solutions
 :::
 
 ::: solution exr:cnf-two-methods-two-crowds
-(b) With the reference $1/(1 + 4 \times 0.355 + 2 \times 0.198 + 2 \times 0.009) = 35.3$ percent. With MMFF94 42.5 percent, and with GFN2-xTB 35.4 percent. So MMFF94 is wrong by 7 of 100. (c) For the two equal bends. The reference has $0.395/2.83 = 14.0$ percent, and GFN2-xTB has 9.1. The hit of 35.4 is partly luck: one bend is too cheap, and two bends are too dear. (d) GFN2-xTB has 2.3 percent, MMFF94 has 1.8, and the reference has 5.1. Both are far off, and GFN2-xTB is a little nearer.
+(b) With the reference $1/(1 + 4 \times 0.355 + 2 \times 0.198 + 4 \times 0.0087) = 35.1$ percent. With MMFF94 42.4 percent, and with GFN2-xTB 35.0 percent. So MMFF94 is wrong by 7 of 100. (c) For the two equal bends. The reference has $0.395/2.848 = 13.9$ percent, and GFN2-xTB has 9.0. The hit of 35.0 is partly luck: one bend is too cheap, and two bends are too dear. (d) GFN2-xTB has 2.3 percent, MMFF94 has 1.8, and the reference has 5.1. Both are far off, and GFN2-xTB is a little nearer.
 :::
 
 ::: solution exr:cnf-energy-or-gibbs

@@ -85,7 +85,7 @@ There is a second sign, and it needs only your own list. Count the shapes that y
 A force field needs a small part of a second for a valley of alanine. A functional needs many minutes. So nobody searches with the functional. You search with the cheap method, sort, and give only the best to the next one.
 
 ::: figure fig:cnf-funnel {fig=q2-07-funnel-of-methods width=1}
-A funnel for alanine. The starts go into the force field, its valleys into GFN2-xTB, and what is left into B3LYP-D4. At the narrow end each shape costs far more than at the wide end. Drawing with the numbers of our own search.
+A funnel for alanine. The starts go into the force field, its valleys into GFN2-xTB, and what is left into a functional such as B3LYP-D4. At the narrow end each shape costs far more than at the wide end. Drawing. The numbers of the starts and of the valleys are those of our own search.
 :::
 
 Between two steps the list changes in two ways. Valleys can join. From the eleven valleys of MMFF94 GFN2-xTB made nine, because two pairs ran together. And the order can change, sometimes completely.

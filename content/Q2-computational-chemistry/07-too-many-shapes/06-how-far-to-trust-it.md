@@ -27,7 +27,7 @@ There is a surprise in the reference itself. One bend costs 2.5 kJ/mol. Do three
 
 In an alkane all shapes have the same kind of contacts. In alanine a strong contact is exchanged for another kind, and the errors do not cancel so well.
 
-The two cheap methods give a warning here. MMFF94 puts shape IIa 17 kJ/mol *under* shape I. GFN2-xTB puts it 13 kJ/mol *over* shape I. The best value of the study is near zero [@barone2023]. Both methods are wrong by more than 10 kJ/mol, and they are wrong in opposite directions. A share from either of them has no meaning. For a first list of places both were good enough.
+The two cheap methods gave a warning in @fig:cnf-energies. For shape IIa both are wrong by more than 10 kJ/mol, and they are wrong in opposite directions. A share from either of them has no meaning. For a first list of places both were good enough.
 
 How good are the better methods? The study compared three of them with its best energies for all shapes of alanine.
 

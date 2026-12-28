@@ -4,7 +4,7 @@ title: Notes
 
 ## Sources and numbers
 
-The search for the shapes of alanine, the curves of butane and the fifteen gaps of alkanes are our own runs. They lie in the folders `alanine-shapes` and `butane-turn` of Q2, each with the program that made them. Starts by chance and the force field MMFF94 [@halgren1996] are from RDKit 2026.09.3. It makes a first shape from distances and corrects it with what is known about the turns of bonds [@riniker2015]. GFN2-xTB [@bannwarth2019] is from the program xtb 6.7.1. B3LYP and MP2 are from PySCF 2.15.1 [@sun2026], and the far pull D4 is that of Caldeweyher and others [@caldeweyher2019].
+The search for the shapes of alanine, the curves of butane and the fifteen gaps of alkanes are our own runs. They lie in the folders `alanine-shapes` and `butane-turn` of Q2, each with the program that made them. Starts by chance and the force field MMFF94 [@halgren1996] are from RDKit 2026.09.3. It makes a first shape from distances and corrects it with what is known about the turns of bonds [@riniker2015]. GFN2-xTB [@bannwarth2019] is from the program xtb 6.7.1. The runs that are still to come (@rem:cnf-to-come) use B3LYP and MP2 from PySCF 2.15.1 [@sun2026] and the far pull D4 of Caldeweyher and others [@caldeweyher2019]. No number of these runs stands in the chapter.
 
 We typed the molecules in by hand, atom by atom, and the angles of the 36 starts too. The search by chance used one fixed series of random numbers. Another series gives other counts for the valleys.
 

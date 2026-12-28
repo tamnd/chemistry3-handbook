@@ -33,10 +33,12 @@ Our own search had nine different shapes at the end. The study of 2023 has twelv
 In the study itself one of the twelve split into two when it was optimized. The hill in between was so small that the authors count the two as one. This is the answer to the question why there are twelve, and not thirteen: somebody had to decide. **How many shapes a molecule has depends on the method and on a limit that a person sets.**
 
 ::: figure fig:cnf-energies {fig=q2-07-energies-of-the-shapes width=1}
-The shapes of alanine by three methods, counted from shape I. Computed here. The triangles are the values of the study of 2023, where the paper has the same shape.
+The shapes of alanine by two cheap methods, counted from shape I. Orange squares: MMFF94. Teal circles: GFN2-xTB. Both computed here. The triangles are the values of the study of 2023 [@barone2023], where the paper has the same shape.
 :::
 
-{{ENERGYTEXT}}
+Look first at the shapes III and I′. They hold themselves in the same way as shape I, with the $\ce{NH2}$ group at an oxygen. Here GFN2-xTB and the study agree within 0.6 kJ/mol. Now look at II and IIa, which have the other kind of bond. The force field puts them 17 kJ/mol *under* shape I. GFN2-xTB puts them 10 and 13 kJ/mol *over* it. The triangles lie near zero.
+
+An error falls away when both shapes have it. Between two different kinds of hydrogen bond it stays. Our own runs with better methods are still to come (@rem:cnf-to-come), so for II and IIa we go on with the study.
 
 The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and 0.4 kJ/mol *less* than zero for shape IIa: by the energy IIa is the lowest valley. Two of its good methods do not agree about the sign. Then the vibrations come in, and they change the picture.
 
@@ -57,10 +59,12 @@ The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and 0.
 Energies do not prove which shape is in the beam. For this one needs a fingerprint. A molecule that turns in the gas sends out lines, and their places give three rotational constants (@def:rgd-rotational-constant). They depend on how far the masses lie from the centre, and each shape has its own three.
 
 ::: figure fig:cnf-rotation {fig=q2-07-rotation-from-a-shape width=1}
-Three rotational constants in MHz for the two shapes that were seen: measured [@blanco2004], computed by the study of 2023 [@barone2023], and computed here. The last column has the largest error of the three.
+Three rotational constants in MHz for the two shapes that were seen: measured [@blanco2004], computed by the study of 2023 [@barone2023], and computed here with GFN2-xTB. The last column has the largest error of the three.
 :::
 
-{{ROTATIONTEXT}}
+The study is right to 1.2 percent in all six numbers. The measured constants of the two shapes differ by 2 to 4 percent. So the study can tell them apart.
+
+Our cheap shapes cannot do this. For shape I the largest error of GFN2-xTB is 1.5 percent. For shape IIa it is 3.6 percent, and two wrong shapes of our own list fit the measured numbers better. Shape III has errors of 1.5 percent at most, and number 9 has 2.0. With GFN2-xTB we would have given the measured lines the wrong name. A method that is good enough for a list of places need not be good enough for a fingerprint.
 
 The group in Spain did not stop there. The nucleus of nitrogen splits each line into a small pattern, and the pattern depends on where the $\ce{NH2}$ group points. They also measured alanine with heavier atoms at single places. Each heavy atom shifts the lines by an amount that says how far it is from the centre. So they found the places of the atoms one by one. The calculation gave the names to the lines, and the measurement gave the lengths.
 

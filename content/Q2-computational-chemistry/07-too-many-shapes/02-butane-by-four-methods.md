@@ -1,5 +1,5 @@
 ---
-title: Butane by four methods
+title: Butane, computed and measured
 ---
 
 Butane is the smallest chain in which the turn of a bond makes different shapes. It has one angle that matters, and this angle has a measured curve. So it is the right place to ask what a method does to a shape. Later you will have ten angles and no measured curve.
@@ -14,11 +14,11 @@ Butane and its place on the curve. On the screen you can turn the bond with the 
 
 Only the points at the bottom of the three valleys are shapes that the molecule rests in. The others are held by hand. If you let go at 90 degrees, the molecule slides to gauche.
 
-::: figure fig:cnf-four-methods {fig=q2-07-butane-by-four-methods width=1}
-The energy of butane against the angle of its middle bond. Black line: the curve fitted to measurements in the gas. Orange: the force field MMFF94. Teal: GFN2-xTB. Blue: B3LYP-D4/def2-TZVP at shapes of B3LYP-D4/def2-SVP. Red: MP2/def2-TZVP at the same shapes. All points computed here. Each method has its own zero at 180°.
+::: figure fig:cnf-two-methods {fig=q2-07-butane-by-two-methods width=1}
+The energy of butane against the angle of its middle bond. Black line: the curve fitted to measurements in the gas [@cccbdbrotation2022]. Orange squares: the force field MMFF94. Teal circles: GFN2-xTB. All points computed here. Each method has its own zero at 180°.
 :::
 
-{{FOURTEXT}}
+The three curves have the same form: hills at 0° and 120°, and a valley near 60°. In this valley they agree to about 1 kJ/mol. On the hills they do not. At 0° the force field is too high by 5 kJ/mol, and GFN2-xTB by 4. At 120° the force field is too high by 1.4 kJ/mol, and GFN2-xTB is too *low* by 4.4. A program prints all these numbers with the same number of digits. It does not say which of them are the good ones.
 
 ::: example ex:cnf-one-curve (One curve, three methods, two questions)
 *The gauche valley lies at 3.27 kJ/mol by MMFF94, at 2.51 by GFN2-xTB and at 2.76 by a measurement [@balabin2009]. The hill at 120° has 16.6, 10.7 and, in the fitted curve, 15.2 kJ/mol. Which method is better?*
@@ -34,11 +34,9 @@ The energy of butane against the angle of its middle bond. Black line: the curve
 
 In the gauche shape the two $\ce{CH3}$ groups lie near each other. They push each other where their clouds overlap. But they also pull each other a little, as two atoms of argon do. This far pull is the part that many functionals leave out. The "D4" at the end of a name is a formula that adds it.
 
-::: figure fig:cnf-without-pull {fig=q2-07-without-the-far-pull width=1}
-The energy of the gauche shape above anti, by B3LYP with and without D4, by HF and by MP2, all in def2-TZVP. The black line is the measured value of 2.76 kJ/mol, and the grey band is its error of 0.09. Computed here.
+::: remark rem:cnf-to-come (Numbers that are still to come)
+Some of our own runs for this chapter have not ended. For butane they are HF, B3LYP with and without D4, and MP2. For the shapes of alanine they are B3LYP-D4 and MP2. A picture will then show here what the far pull does to the gauche shape. We leave its place open and put no number into it.
 :::
-
-{{PULLTEXT}}
 
 The error of one gauche bond is about one kJ/mol, and this looks small. But it has the same sign at every bend of a long chain. It makes stretched chains too common and curled chains too rare. A study of 2009 compared many functionals with good reference energies for alkanes of four to eight carbon atoms. It found this for B3LYP and other popular functionals without the far pull. It also found that the corrections of that time pulled *too much* and changed the order of the shapes [@gruzman2009]. So the letters at the end of a name are no decoration. They can change which shape wins.
 

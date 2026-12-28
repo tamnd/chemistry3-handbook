@@ -105,7 +105,9 @@ In our search for alanine the rarest valley was reached by six starts of 100.
 | --- | --- | --- | --- | --- |
 | one bend | 4 | 2.57 | 3.08 | 2.37 |
 | two equal bends | 2 | 4.02 | 5.77 | 5.08 |
-| two opposite bends | 2 | 11.77 | 15.91 | 10.40 |
+| two opposite bends | 4 | 11.77 | 15.91 | 10.40 |
+
+@ex:cnf-pentane-length says why the last shape has four copies.
 
 - *(a)* Guess the error first: by how many of 100 does the share of the stretched shape differ between MMFF94 and the reference?
 - *(b)* Compute the shares of the stretched shape with all three lists.
