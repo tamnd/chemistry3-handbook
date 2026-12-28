@@ -46,7 +46,7 @@ Begin with the paper squares (@lab:pvk-squares-that-lean) and leave the formula 
 
 ## Where it goes
 
-Chapter 14 finds the soft vibration that comes before the shift of titanium. M14 has the halides in solar cells, with the lead that they contain, and M20 the superconductors. I2 Chapter 7 has the vote of the d electrons for a place in spinel.
+Chapter 14 finds the soft vibration that comes before such a change, measured in strontium titanate, where the octahedra turn. M14 has the halides in solar cells, with the lead that they contain, and M20 the superconductors. I2 Chapter 7 has the vote of the d electrons for a place in spinel.
 
 ## Other books
 
