@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure e3-02-grain-in-hot-water from figs/E3/e3-02-grains.py, function story; fig:sta-story -->
-<metadata id="m3-figure">{"name": "e3-02-grain-in-hot-water", "source": "figs/E3/e3-02-grains.py", "function": "story", "labels": ["fig:sta-story"], "sha256": "dcbb28d87f62d2208cc185dff7745997a645021b52eab45758aae24e6becf904", "kind": "story", "alt": "One grain in water at five temperatures, from left to right. At 20 degrees small, with rings. At 60 degrees a little larger, part of the rings gone. At 70 degrees twice as wide, no rings, and short chains outside. At 95 degrees still wider and pale. The last picture shows torn pieces after stirring."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-grain-in-hot-water", "source": "figs/E3/e3-02-grains.py", "function": "story", "labels": ["fig:sta-story"], "sha256": "a6d92d3b367bb6cb4d227a95d3daee7a2aad49bf3ac041c505185e0cad31c46e", "kind": "story", "alt": "One grain in water at five temperatures, from left to right. At 20 degrees small, with rings. At 60 degrees a little larger, part of the rings gone. At 70 degrees twice as wide, no rings, and short chains outside. At 95 degrees still wider and pale. The last picture shows torn pieces after stirring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e3-02-check-read-the-paste from figs/E3/e3-02-plots.py, function check; fig:sta-check-paste -->
-<metadata id="m3-figure">{"name": "e3-02-check-read-the-paste", "source": "figs/E3/e3-02-plots.py", "function": "check", "labels": ["fig:sta-check-paste"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Thickness against temperature from 50 to 95 degrees for two starches. Curve P starts to rise near 62 degrees and has a high peak at 75, then falls. Curve Q starts to rise near 76 degrees and ends lower at 95."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-check-read-the-paste", "source": "figs/E3/e3-02-plots.py", "function": "check", "labels": ["fig:sta-check-paste"], "sha256": "e2eb2ce3cae8f7b39804514b11803f1620646b97caea13b2f207f1f84931bc51", "kind": "graph", "alt": "Thickness against temperature from 50 to 95 degrees for two starches. Curve P starts to rise near 62 degrees and has a high peak at 75, then falls. Curve Q starts to rise near 76 degrees and ends lower at 95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

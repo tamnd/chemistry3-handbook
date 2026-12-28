@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
 <!-- figure e3-02-why-warm-bread-is-soft from figs/E3/e3-02-chains.py, function warm; fig:sta-warm -->
-<metadata id="m3-figure">{"name": "e3-02-why-warm-bread-is-soft", "source": "figs/E3/e3-02-chains.py", "function": "warm", "labels": ["fig:sta-warm"], "sha256": "eb8469bf045594717d9f50f4ab3c91ab6ad2d6ff1c77e7d30e8e3bbea79dbbef", "kind": "particles", "alt": "Three pictures of the starch in the wall of a pore of bread. Left, cold bread after a day: pairs of helices tie the chains together, and the bread is firm. Middle, bread at 60 degrees: the pairs are apart, and the bread is soft. Right, cool again: the chains are loose at first, and pairs come back within a day."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-why-warm-bread-is-soft", "source": "figs/E3/e3-02-chains.py", "function": "warm", "labels": ["fig:sta-warm"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "alt": "Three pictures of the starch in the wall of a pore of bread. Left, cold bread after a day: pairs of helices tie the chains together, and the bread is firm. Middle, bread at 60 degrees: the pairs are apart, and the bread is soft. Right, cool again: the chains are loose at first, and pairs come back within a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

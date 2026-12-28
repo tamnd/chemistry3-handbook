@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e3-02-three-sweeteners from figs/E3/e3-02-plots.py, function three; fig:sta-three -->
-<metadata id="m3-figure">{"name": "e3-02-three-sweeteners", "source": "figs/E3/e3-02-plots.py", "function": "three", "labels": ["fig:sta-three"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Three squares of one hundred small fields, one field for each gram in 100 grams. White sugar is all sucrose. Brown sugar has 95 fields of sucrose, 1 of glucose, 1 of fructose, 1 of water and 2 of the rest. Honey has 41 of fructose, 36 of glucose, 1 of sucrose, 4 of other sugars, 17 of water and 1 of the rest."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-three-sweeteners", "source": "figs/E3/e3-02-plots.py", "function": "three", "labels": ["fig:sta-three"], "sha256": "e2eb2ce3cae8f7b39804514b11803f1620646b97caea13b2f207f1f84931bc51", "kind": "graph", "alt": "Three squares of one hundred small fields, one field for each gram in 100 grams. White sugar is all sucrose. Brown sugar has 95 fields of sucrose, 1 of glucose, 1 of fructose, 1 of water and 2 of the rest. Honey has 41 of fructose, 36 of glucose, 1 of sucrose, 4 of other sugars, 17 of water and 1 of the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e3-02-tree-of-amylopectin from figs/E3/e3-02-chains.py, function tree; fig:sta-tree -->
-<metadata id="m3-figure">{"name": "e3-02-tree-of-amylopectin", "source": "figs/E3/e3-02-chains.py", "function": "tree", "labels": ["fig:sta-tree"], "sha256": "eb8469bf045594717d9f50f4ab3c91ab6ad2d6ff1c77e7d30e8e3bbea79dbbef", "kind": "structure", "alt": "A branched chain that grows from left to right. It starts as one line and splits at violet points. Behind each group of points the branches lie side by side in pairs, and each pair winds to a short double helix. The groups of helices stand in three columns. A bracket from one column to the next says 9 to 10 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-tree-of-amylopectin", "source": "figs/E3/e3-02-chains.py", "function": "tree", "labels": ["fig:sta-tree"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "structure", "alt": "A branched chain that grows from left to right. It starts as one line and splits at violet points. Behind each group of points the branches lie side by side in pairs, and each pair winds to a short double helix. The groups of helices stand in three columns. A bracket from one column to the next says 9 to 10 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

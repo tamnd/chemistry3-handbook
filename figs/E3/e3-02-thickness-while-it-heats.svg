@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.55pt" height="234.27pt" viewBox="0 0 372.55 234.27">
 <!-- figure e3-02-thickness-while-it-heats from figs/E3/e3-02-plots.py, function thick; fig:sta-thickness -->
-<metadata id="m3-figure">{"name": "e3-02-thickness-while-it-heats", "source": "figs/E3/e3-02-plots.py", "function": "thick", "labels": ["fig:sta-thickness"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Two graphs above each other with the same time axis from 0 to 12 minutes. Above, the temperature goes from 50 to 95 degrees, stays, and falls back to 50. Below, the thickness stays near zero, rises steeply near 80 degrees, has a peak, falls while the paste is hot, and rises again as it cools."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-thickness-while-it-heats", "source": "figs/E3/e3-02-plots.py", "function": "thick", "labels": ["fig:sta-thickness"], "sha256": "e2eb2ce3cae8f7b39804514b11803f1620646b97caea13b2f207f1f84931bc51", "kind": "graph", "alt": "Two graphs above each other with the same time axis from 0 to 12 minutes. Above, the temperature goes from 50 to 95 degrees, stays, and falls back to 50. Below, the thickness stays near zero, rises steeply near 80 degrees, has a peak, falls while the paste is hot, and rises again as it cools."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

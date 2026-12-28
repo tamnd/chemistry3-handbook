@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e3-02-grains-of-four-plants from figs/E3/e3-02-grains.py, function four; fig:sta-four-plants -->
-<metadata id="m3-figure">{"name": "e3-02-grains-of-four-plants", "source": "figs/E3/e3-02-grains.py", "function": "four", "labels": ["fig:sta-four-plants"], "sha256": "dcbb28d87f62d2208cc185dff7745997a645021b52eab45758aae24e6becf904", "kind": "drawing", "alt": "Grains of starch from four plants on one scale. Potato: large ovals of 40 to 80 micrometres with rings. Wheat: discs of about 25 micrometres and small balls of about 5. Maize: grains with corners, about 15 micrometres. Rice: many very small grains with corners, about 5 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-grains-of-four-plants", "source": "figs/E3/e3-02-grains.py", "function": "four", "labels": ["fig:sta-four-plants"], "sha256": "a6d92d3b367bb6cb4d227a95d3daee7a2aad49bf3ac041c505185e0cad31c46e", "kind": "drawing", "alt": "Grains of starch from four plants on one scale. Potato: large ovals of 40 to 80 micrometres with rings. Wheat: discs of about 25 micrometres and small balls of about 5. Maize: grains with corners, about 15 micrometres. Rice: many very small grains with corners, about 5 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

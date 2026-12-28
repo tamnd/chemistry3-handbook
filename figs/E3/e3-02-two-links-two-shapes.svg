@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e3-02-two-links-two-shapes from figs/E3/e3-02-rings.py, function two_links; fig:sta-two-links -->
-<metadata id="m3-figure">{"name": "e3-02-two-links-two-shapes", "source": "figs/E3/e3-02-rings.py", "function": "two_links", "labels": ["fig:sta-two-links"], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "Above, three flat rings of glucose in a row, and each link goes down from the ring: starch. All three rings have the CH2OH group on top. Below, three rings, and each link goes up from carbon 1. The ring in the middle is turned over, so its CH2OH group points down: cellulose."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-two-links-two-shapes", "source": "figs/E3/e3-02-rings.py", "function": "two_links", "labels": ["fig:sta-two-links"], "sha256": "a72fe9fc10497a1dd92904020b6f9d3de54ab890f01528fc590464a8acf7b218", "kind": "structure", "alt": "Above, three flat rings of glucose in a row, and each link goes down from the ring: starch. All three rings have the CH2OH group on top. Below, three rings, and each link goes up from carbon 1. The ring in the middle is turned over, so its CH2OH group points down: cellulose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

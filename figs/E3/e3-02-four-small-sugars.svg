@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e3-02-four-small-sugars from figs/E3/e3-02-rings.py, function four; fig:sta-four -->
-<metadata id="m3-figure">{"name": "e3-02-four-small-sugars", "source": "figs/E3/e3-02-rings.py", "function": "four", "labels": ["fig:sta-four"], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "Four sugars as flat rings. Top left glucose, a ring of six corners with one oxygen atom in it. Bottom left fructose, a ring of five corners. Top right sucrose, a glucose ring and a fructose ring with an oxygen atom between them. Bottom right lactose, two rings of six with an oxygen atom between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-four-small-sugars", "source": "figs/E3/e3-02-rings.py", "function": "four", "labels": ["fig:sta-four"], "sha256": "a72fe9fc10497a1dd92904020b6f9d3de54ab890f01528fc590464a8acf7b218", "kind": "structure", "alt": "Four sugars as flat rings. Top left glucose, a ring of six corners with one oxygen atom in it. Bottom left fructose, a ring of five corners. Top right sucrose, a glucose ring and a fructose ring with an oxygen atom between them. Bottom right lactose, two rings of six with an oxygen atom between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e3-02-summary-chains-of-glucose from figs/E3/e3-02-scenes.py, function summary; fig:sta-summary -->
-<metadata id="m3-figure">{"name": "e3-02-summary-chains-of-glucose", "source": "figs/E3/e3-02-scenes.py", "function": "summary", "labels": ["fig:sta-summary"], "sha256": "3f567649c2477c5738e20b9dc52828e1f52a9468363617798520dc4600a98373", "kind": "story", "alt": "Four fields with arrows from left to right. One: rings of glucose, joined by links that point down. Two: chains lie in order in a grain. Three: hot water loosens the chains and the grain swells. Four: in the cool the chains find each other again and the bread is firm. An arrow goes back from field four to field three with the word warm."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-summary-chains-of-glucose", "source": "figs/E3/e3-02-scenes.py", "function": "summary", "labels": ["fig:sta-summary"], "sha256": "80175cc7a2a53db053145756b96e5144d53224fe15ee2b58e99af5321dc1b2da", "kind": "story", "alt": "Four fields with arrows from left to right. One: rings of glucose, joined by links that point down. Two: chains lie in order in a grain. Three: hot water loosens the chains and the grain swells. Four: in the cool the chains find each other again and the bread is firm. An arrow goes back from field four to field three with the word warm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
