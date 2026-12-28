@@ -25,16 +25,16 @@ readout:
 say:
   mixed:
     en: "Seeds of several forms are left. The solid will be a mixture."
-    vi: "Mầm của nhiều dạng còn lại. Khối rắn sẽ là một hỗn hợp."
+    vi: "Mầm của nhiều dạng còn lại. Chất rắn sẽ là một hỗn hợp."
   five:
     en: "Only seeds of form V are left. The melt can now cool slowly and grow on them."
-    vi: "Chỉ còn mầm của dạng V. Bây giờ khối chảy có thể nguội chậm và lớn lên trên các mầm này."
+    vi: "Chỉ còn mầm của dạng V. Bây giờ khối nóng chảy có thể nguội chậm và lớn lên trên các mầm này."
   patient:
     en: "Of the forms that come out of a melt, only V can live here, so no second step is needed. But without help its first seeds take long to come."
-    vi: "Trong các dạng sinh ra từ khối chảy, ở đây chỉ dạng V tồn tại được, nên không cần bước thứ hai. Nhưng nếu không có gì giúp thì rất lâu mới có những mầm đầu tiên."
+    vi: "Trong các dạng sinh ra từ khối nóng chảy, ở đây chỉ dạng V tồn tại được, nên không cần bước thứ hai. Nhưng nếu không có gì giúp thì rất lâu mới có những mầm đầu tiên."
   none:
     en: "Too warm. All seeds have melted, and the melt cools as if it were new."
-    vi: "Quá ấm. Mọi mầm đã chảy, và khối chảy nguội đi như lúc ban đầu."
+    vi: "Quá ấm. Mọi mầm đã chảy, và khối nóng chảy nguội đi như lúc ban đầu."
 # From a second program (Python).
 checks:
   - in: {low: 27, warm: 27}
