@@ -1,1 +1,0 @@
-- Fixed: Chapter 6 of B2: the check of the example on 15 times as much sugar says which ATP need oxygen.
