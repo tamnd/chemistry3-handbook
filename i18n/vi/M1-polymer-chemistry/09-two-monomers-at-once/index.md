@@ -12,7 +12,7 @@ Hai mươi bốn mạch từ cùng một bình, xếp theo thứ tự ra đời.
 
 Cho hai monomer vào một bình, A và B bằng nhau, trộn thật đều. Vài gốc tự do khởi đầu các mạch, và mạch nào cũng nhận thứ mà nó gặp. Bạn đợi đến khi gần như tất cả đã dùng hết. Rồi bạn xếp các mạch cạnh nhau, mạch già nhất bên trái, mạch trẻ nhất bên phải (@fig:cop-opening).
 
-Hãy nhìn phía bên trái. Bạn sẽ chờ đợi A nhiều bằng B, vì trong bình lúc đầu là như thế. Nhưng những mạch đầu tiên có bốn đơn vị A cho mỗi đơn vị B. Hãy đi tiếp sang phải. B nhiều dần lên, lúc đầu chậm, rồi nhanh. Những mạch cuối cùng gần như chỉ toàn B.
+Hãy nhìn phía bên trái. Bạn sẽ đoán rằng A nhiều bằng B, vì trong bình lúc đầu là như thế. Nhưng những mạch đầu tiên có bốn đơn vị A cho mỗi đơn vị B. Hãy đi tiếp sang phải. B nhiều dần lên, lúc đầu chậm, rồi nhanh. Những mạch cuối cùng gần như chỉ toàn B.
 
 Không ai mở bình. Không ai thêm gì vào hay đổi nhiệt độ. Chuyện gì đã xảy ra?
 
@@ -52,6 +52,6 @@ Nếu câu thứ ba nghe lạ tai thì tốt. Chính con số ấy đang đợi 
 
 Một đầu A phần lớn nhận B. Một đầu B phần lớn nhận A. Hỗn hợp có A nhiều bằng B.
 
-Mạch trông ra sao? Hãy chọn một: những khúc dài cùng một loại, hoàn toàn không có thứ tự, hay A và B luân phiên. Rồi hãy thay đổi một điều. Bây giờ mỗi đầu phần lớn nhận *loại của chính nó*. Lần này bạn chờ đợi điều gì?
+Mạch trông ra sao? Hãy chọn một: những khúc dài cùng một loại, hoàn toàn không có thứ tự, hay A và B luân phiên. Rồi hãy thay đổi một điều. Bây giờ mỗi đầu phần lớn nhận *loại của chính nó*. Lần này bạn dự đoán điều gì?
 
 Hãy viết cả hai câu trả lời ra. Chúng ta sẽ trở lại với chúng ở @sec:cop-three-orders.
