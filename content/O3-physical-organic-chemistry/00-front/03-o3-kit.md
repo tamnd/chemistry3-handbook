@@ -15,10 +15,10 @@ Seven chapters have a home lab with things on the table. Chapters 1, 9 and 14 ha
 | 1 | How many cards do you need until one model is left? | two sheets of paper, a pencil |
 | 2 | How hard do three, four and six bent joints push back? | 3 wide paper straws, 2 pipe cleaners, sticky tape, scissors, 2 pairs of safety glasses, an adult |
 | 3 | What does a hidden pair of teeth look like from the end? | 40 g of clay, 2 corks, 6 blunt sticks, a protractor, 2 pairs of safety glasses, an adult |
-| 5 | Does a hand get full? | 80 dry beans, a tray with a cloth, 2 bowls, a stopwatch |
-| 8 | How does a swinging ruler change when it gets heavier? | a ruler, 4 coins, sticky tape, a phone, safety glasses for everybody |
-| 9 | Which room fills the street? | 2 dice of different colours, 20 counters of card |
-| 11 | Which liquid holds an ion? | a clear glass, water, vegetable oil, food colour, sweet paprika powder, safety glasses |
+| 5 | Does a hand get full? | 80 dry beans, a tray with a cloth, 2 bowls, a stopwatch, an adult |
+| 8 | How does a swinging ruler change when it gets heavier? | a ruler, 4 coins, sticky tape, a heavy book, a phone, 2 pairs of safety glasses, an adult |
+| 9 | Which room fills the street? | 2 dice of different colours, 20 counters of card, an adult |
+| 11 | Which liquid holds an ion? | a clear glass, water, vegetable oil, food colour, sweet paprika powder, 2 pairs of safety glasses, an adult |
 | 12 | How much sooner do two balls meet on a short string? | 2 whole table tennis balls, hook and loop tape, a shoe box, 0.5 m of string, 2 pairs of safety glasses, an adult |
 | 13 | Where does a marble go when the road splits? | 1 glass marble, thin cardboard, a book, a towel, an adult |
 | 14 | Which judge do you follow? | ten cards of paper, scissors |
@@ -37,7 +37,7 @@ Seven chapters have a home lab with things on the table. Chapters 1, 9 and 14 ha
 The rules in eight pictures.
 :::
 
-1. **Two people, and one of them is an adult.** Nobody does a lab with nobody else in the room. The adult does the cutting of wire, tape, string and card.
+1. **Two people, and one of them is an adult.** Nobody does a home lab with nobody else in the room. Only the paper games of Chapters 1 and 14 can be played by one person. The adult does the cutting of wire, tape, string and card.
 2. **Glasses on** when the page says so, for everybody at the table: with bent wire, with sticks, with the swinging ruler, with paprika, and with the box that you shake.
 3. **Nothing goes into the mouth.** Nobody eats or drinks at the table. No bean, no oil and no colour from a lab is eaten or cooked later.
 4. **Count the small things** before and after: beans, coins, sticks, joints, dice, counters and the marble. One that is missing lies on the floor, and there it is a danger for a child and for your feet.

@@ -43,7 +43,7 @@ Each line has the plain meaning of a word and the place that explains it. The ex
 | substituent constant | what a group on a ring does to the strength of an acid, in powers of ten | @def:ham-sigma | hằng số nhóm thế |
 | reaction constant | how strongly a reaction feels these groups, a slope | @def:ham-rho | hằng số phản ứng |
 | Hammett equation | the logarithm of a rate changes in line with the constant of the group | @law:ham-equation | phương trình Hammett |
-| linear free-energy relation | two rows of energies, one for rates or balances of each kind, lie on a line | @def:ham-linear-free-energy | quan hệ tuyến tính năng lượng tự do |
+| linear free-energy relation | the logarithms of the rates or balances of one row of reactions lie on a line against those of another row | @def:ham-linear-free-energy | quan hệ tuyến tính năng lượng tự do |
 | primary isotope effect | the bond to the heavy atom breaks on the pass, and the reaction is slower | @def:kie-primary | hiệu ứng đồng vị bậc một |
 | secondary isotope effect | the bond to the heavy atom stays, but it gets more or less room | @def:kie-secondary | hiệu ứng đồng vị bậc hai |
 | solvent isotope effect | the same reaction in water and in heavy water | @def:kie-solvent | hiệu ứng đồng vị của dung môi |

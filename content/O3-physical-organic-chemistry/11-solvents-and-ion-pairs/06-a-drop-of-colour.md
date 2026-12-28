@@ -10,16 +10,16 @@ Oil and water stand in one glass, one over the other. You add a red food colour,
 
 This glass has no reaction in it. It shows the one thing on which this chapter rests: a liquid takes in what it can hold.
 
-::: lab lab:ipr-drop-of-colour (Which liquid holds an ion?) {kind=home kit=kitchen,pharmacy materials="food-colour 1 mL, vegetable-oil 30 mL, paprika-powder 0.2 g, water 60 mL, safety-glasses 1 piece"}
+::: lab lab:ipr-drop-of-colour (Which liquid holds an ion?) {kind=home kit=kitchen,pharmacy adult=true materials="food-colour 1 mL, vegetable-oil 30 mL, paprika-powder 0.2 g, water 60 mL, safety-glasses 2 pieces"}
 
-One person needs about 20 minutes. Everything is food, and nothing of it is eaten or drunk afterwards.
+Two people do this lab, and one of them is an adult. It takes about 20 minutes. Everything is food, and nothing of it is eaten or drunk afterwards.
 
 ::: safety
 
 Read this first. Nothing is hot, but paprika hurts in an eye, food colour stains, and oil makes a floor slippery.
 
 - **Who is there:** no child under six years and no pet is in the room. A person with an allergy to paprika, or with asthma that dust sets off, leaves this lab to others.
-- **Eyes:** wear safety glasses from the moment when the paprika is opened until the table is clean.
+- **Eyes:** both of you wear safety glasses from the moment when the paprika is opened until the table is clean.
 - **The powder:** sweet paprika only, no hot paprika and no chilli. Take one pinch with a spoon and hold it low over the glass. Nobody blows at it, and nobody smells at the open bag.
 - **The place:** paper lies under the glass, because the colours stay in cloth and wood. No flame and no hot plate is near.
 - **The floor:** wipe up a drop of oil at once, before anybody walks through it.
@@ -40,6 +40,7 @@ Read this first. Nothing is hot, but paprika hurts in an eye, food colour stains
 | Food colour, 5 drops | a liquid one; the label says that it is for food |
 | Sweet paprika powder | one pinch, about as much as fits on the tip of a teaspoon |
 | Paper towels, a teaspoon, a closed bag | |
+| 2 pairs of safety glasses | closed at the sides |
 
 ::: figure fig:ipr-lab-drop-of-colour {fig=o3-11-lab-drop-of-colour width=1}
 The glass with its two layers. Drops of food colour fall through the oil. The paprika is held low over the oil.
