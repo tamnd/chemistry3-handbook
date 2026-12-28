@@ -112,8 +112,8 @@ def four_fields(c, x, y, labels, counts=None, cell=1.5):
         c.segment((x, y + i * cell), (x + 2 * cell, y + i * cell), color=GREY, width=0.8)
     words(c, x + 0.5 * cell, y + 2 * cell + 0.3, t0)
     words(c, x + 1.5 * cell, y + 2 * cell + 0.3, t1)
-    words(c, x - 0.45, y + 1.5 * cell, s0, pos="right")
-    words(c, x - 0.45, y + 0.5 * cell, s1, pos="right")
+    words(c, x - 0.3, y + 1.5 * cell, s0, pos="left")
+    words(c, x - 0.3, y + 0.5 * cell, s1, pos="left")
     if counts:
         tn, fp, fn, tp = counts
         # columns: 0 = harmful, 1 = not; rows: 1 (top) = said harmful, 0 (bottom) = said not
@@ -143,7 +143,7 @@ def thousand(c, x, y, harmful, found, false_alarm, cols=50, step=0.2, r=0.07):
         c.circle(p, r, fill="ink" if is_harm else None, color="ink", width=0.7)
         said_yes = (is_harm and k < found) or (not is_harm and k - harmful < false_alarm)
         if said_yes:
-            c.circle(p, r + 0.05, fill=None, color=ASK, width=0.9, layer=MARK)
+            c.circle(p, r + 0.028, fill=None, color=ASK, width=0.9, layer=MARK)
         i = k
     return y - (i // cols) * step
 

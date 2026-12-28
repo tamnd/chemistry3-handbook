@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t3-09-check-what-was-lost from figs/T3/t3-09-check-what-was-lost.py, function check; no label -->
-<metadata id="m3-figure">{"name": "t3-09-check-what-was-lost", "source": "figs/T3/t3-09-check-what-was-lost.py", "function": "check", "labels": [], "sha256": "22775465797bbffa9df9311e0713434bdeb9f5c515211a982e586039cf4253b7", "kind": "drawing", "alt": "A small table. A left column lists four changes that make a molecule milder: tie it to a long chain; add a water-loving tag; remove the fitting part; make it break down after use. A right column is an empty box beside each, headed what might the job lose, for the reader to fill in. A drawing."}</metadata>
+<!-- figure t3-09-check-what-was-lost from figs/T3/t3-09-check-what-was-lost.py, function check; fig:dlt-check-what-was-lost -->
+<metadata id="m3-figure">{"name": "t3-09-check-what-was-lost", "source": "figs/T3/t3-09-check-what-was-lost.py", "function": "check", "labels": ["fig:dlt-check-what-was-lost"], "sha256": "22775465797bbffa9df9311e0713434bdeb9f5c515211a982e586039cf4253b7", "kind": "drawing", "alt": "A small table. A left column lists four changes that make a molecule milder: tie it to a long chain; add a water-loving tag; remove the fitting part; make it break down after use. A right column is an empty box beside each, headed what might the job lose, for the reader to fill in. A drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

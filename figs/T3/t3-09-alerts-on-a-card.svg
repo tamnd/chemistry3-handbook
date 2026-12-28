@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure t3-09-alerts-on-a-card from figs/T3/t3-09-alerts-on-a-card.py, function alerts; no label -->
-<metadata id="m3-figure">{"name": "t3-09-alerts-on-a-card", "source": "figs/T3/t3-09-alerts-on-a-card.py", "function": "alerts", "labels": [], "sha256": "82c6d9b72492791b399f8922fbe1c0643f8307714f2c8fdf3679aee62a34249e", "kind": "drawing", "alt": "Four small cards in a row. Each holds a plain, made-up shape and the word ask below it: a ring, a three-way branch, a pair of parallel lines, and a short tail of three dots. None is a real chemical group; each only says ask."}</metadata>
+<!-- figure t3-09-alerts-on-a-card from figs/T3/t3-09-alerts-on-a-card.py, function alerts; fig:dlt-alerts-on-a-card -->
+<metadata id="m3-figure">{"name": "t3-09-alerts-on-a-card", "source": "figs/T3/t3-09-alerts-on-a-card.py", "function": "alerts", "labels": ["fig:dlt-alerts-on-a-card"], "sha256": "df99ae95d5a56c41c9954f2619b7ecb25ce08b56edd724a128ed1051f56c5b09", "kind": "drawing", "alt": "Four small cards in a row. Each holds a plain, made-up shape and the word ask below it: a ring, a three-way branch, a pair of parallel lines, and a short tail of three dots. None is a real chemical group; each only says ask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="197.62pt" viewBox="0 0 378.1 197.62">
-<!-- figure t3-09-price-in-function from figs/T3/t3-09-price-in-function.py, function price; no label -->
-<metadata id="m3-figure">{"name": "t3-09-price-in-function", "source": "figs/T3/t3-09-price-in-function.py", "function": "price", "labels": [], "sha256": "5f19c527b1a0009b7d127a5b6dbc724fd79aaf921c0190871a512a73be5f0eb4", "kind": "graph", "alt": "A graph. Across: how far the molecule is pushed toward safety, from none to far. Up: how well it still does its job, from full down to little. A curve falls from top left to bottom right. A marked point low on the across axis sits where the curve is still high: a small push buys real safety for little lost function. Invented, as the note says."}</metadata>
+<!-- figure t3-09-price-in-function from figs/T3/t3-09-price-in-function.py, function price; fig:dlt-price-in-function -->
+<metadata id="m3-figure">{"name": "t3-09-price-in-function", "source": "figs/T3/t3-09-price-in-function.py", "function": "price", "labels": ["fig:dlt-price-in-function"], "sha256": "27ba631a1cace53ebf20978b4548edcc4aa8009a95a43891c00f87c2287dbc1c", "kind": "graph", "alt": "A graph. Across: how far the molecule is pushed toward safety, from none to far. Up: how well it still does its job, from full down to little. A curve falls from top left to bottom right. A marked point low on the across axis sits where the curve is still high: a small push buys real safety for little lost function. Invented, as the note says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

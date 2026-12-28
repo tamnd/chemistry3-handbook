@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.76pt" height="98.75pt" viewBox="0 0 351.76 98.75">
-<!-- figure t3-09-check-question-or-verdict from figs/T3/t3-09-check-question-or-verdict.py, function check; no label -->
-<metadata id="m3-figure">{"name": "t3-09-check-question-or-verdict", "source": "figs/T3/t3-09-check-question-or-verdict.py", "function": "check", "labels": [], "sha256": "ad323caae89d0de73789092a4ecf9c9920d224aea177fc3bb8c077aa06c4fcf9", "kind": "drawing", "alt": "A small table. Four rows, one short sentence each about what a tool has said. Two columns at the right, headed question and verdict, each an empty box for the reader to tick which kind the sentence is."}</metadata>
+<!-- figure t3-09-check-question-or-verdict from figs/T3/t3-09-check-question-or-verdict.py, function check; fig:dlt-check-question-or-verdict -->
+<metadata id="m3-figure">{"name": "t3-09-check-question-or-verdict", "source": "figs/T3/t3-09-check-question-or-verdict.py", "function": "check", "labels": ["fig:dlt-check-question-or-verdict"], "sha256": "ad323caae89d0de73789092a4ecf9c9920d224aea177fc3bb8c077aa06c4fcf9", "kind": "drawing", "alt": "A small table. Four rows, one short sentence each about what a tool has said. Two columns at the right, headed question and verdict, each an empty box for the reader to tick which kind the sentence is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

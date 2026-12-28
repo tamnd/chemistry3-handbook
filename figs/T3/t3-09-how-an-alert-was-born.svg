@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t3-09-how-an-alert-was-born from figs/T3/t3-09-how-an-alert-was-born.py, function born; no label -->
-<metadata id="m3-figure">{"name": "t3-09-how-an-alert-was-born", "source": "figs/T3/t3-09-how-an-alert-was-born.py", "function": "born", "labels": [], "sha256": "8b51b9d42d4be7524712880a457488e34e48273af9a0ed91bf4df37a0bcc9baa", "kind": "story", "alt": "Three steps, left to right. First, a cloud of many dots, a few of them dark. Second, the dark ones gathered, and each carries the same little ring. Third, a card showing that ring with the word ask. The story is invented, as the note says."}</metadata>
+<!-- figure t3-09-how-an-alert-was-born from figs/T3/t3-09-how-an-alert-was-born.py, function born; fig:dlt-how-an-alert-was-born -->
+<metadata id="m3-figure">{"name": "t3-09-how-an-alert-was-born", "source": "figs/T3/t3-09-how-an-alert-was-born.py", "function": "born", "labels": ["fig:dlt-how-an-alert-was-born"], "sha256": "1d366b2399838e3aa55fbbbc4a7e6ac415d67387c65fa2f10ed4aee69d82b48f", "kind": "story", "alt": "Three steps, left to right. First, a cloud of many dots, a few of them dark. Second, the dark ones gathered, and each carries the same little ring. Third, a card showing that ring with the word ask. The story is invented, as the note says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

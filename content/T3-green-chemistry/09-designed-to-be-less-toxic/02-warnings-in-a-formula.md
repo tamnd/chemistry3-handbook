@@ -38,7 +38,7 @@ An invented story of a false alarm. A molecule carries the shape that a card fla
 
 And a molecule can carry none of the known flags and still act. The lists hold only the shapes that *earlier* work happened to catch. A molecule that acts through a shape nobody has flagged yet sails past every card with a clean sheet. The alert was silent, and it was a miss.
 
-So an alert is a question with two ways to mislead: it cries wolf on quiet molecules, and it stays silent on some loud ones. You met these two mistakes in Chapter 2 as the false alarm and the miss (@sec:det-little, @fig:det-four-fields), and they are exactly the two mistakes here. The whole of the next sections is about putting a number on how often each happens, because without that number a *yes* from a flag tells you almost nothing.
+So an alert is a question with two ways to mislead: it cries wolf on quiet molecules, and it stays silent on some loud ones. You met these two mistakes as the false alarm and the miss (@sec:det-little, @fig:det-four-fields), and they are exactly the two mistakes here. The whole of the next sections is about putting a number on how often each happens, because without that number a *yes* from a flag tells you almost nothing.
 
 ## Reading a yes
 

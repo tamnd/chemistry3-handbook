@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t3-09-three-ways-to-take-harm-away from figs/T3/t3-09-three-ways-to-take-harm-away.py, function three; no label -->
-<metadata id="m3-figure">{"name": "t3-09-three-ways-to-take-harm-away", "source": "figs/T3/t3-09-three-ways-to-take-harm-away.py", "function": "three", "labels": [], "sha256": "067473adb93f81388742e3ec37d49e9290cc2a557535e53b60cdb52e49264949", "kind": "drawing", "alt": "Three panels in a row, each a way to close a gate. Left: a small dot grown into a long chain, too wide for a gate, labelled make it too large. Middle: a dot given a water-loving tag so it leaves the body, labelled make it leave. Right: a dot whose small fitting shape is struck through, labelled take the fitting part away. A drawing."}</metadata>
+<!-- figure t3-09-three-ways-to-take-harm-away from figs/T3/t3-09-three-ways-to-take-harm-away.py, function three; fig:dlt-three-ways-to-take-harm-away -->
+<metadata id="m3-figure">{"name": "t3-09-three-ways-to-take-harm-away", "source": "figs/T3/t3-09-three-ways-to-take-harm-away.py", "function": "three", "labels": ["fig:dlt-three-ways-to-take-harm-away"], "sha256": "dc2e5d01633d44f3602920b0df4e06bf5fb4e2e435b42cfc9beb6bb5595c9cff", "kind": "drawing", "alt": "Three panels in a row, each a way to close a gate. Left: a small dot grown into a long chain, too wide for a gate, labelled make it too large. Middle: a dot given a water-loving tag so it leaves the body, labelled make it leave. Right: a dot whose small fitting shape is struck through, labelled take the fitting part away. A drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

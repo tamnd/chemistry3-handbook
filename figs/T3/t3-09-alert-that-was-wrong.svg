@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure t3-09-alert-that-was-wrong from figs/T3/t3-09-alert-that-was-wrong.py, function wrong; no label -->
-<metadata id="m3-figure">{"name": "t3-09-alert-that-was-wrong", "source": "figs/T3/t3-09-alert-that-was-wrong.py", "function": "wrong", "labels": [], "sha256": "5ec6ad9f907e2d06971b7c38c246df9e44f7c299e335103802fc7390d2692e5a", "kind": "story", "alt": "Left: a molecule drawn as a dot that carries a small ring, the same ring an alert card flags, so the card cries ask. Right: the molecule after a real look, marked quiet with a tick. The alert fired, but the molecule did no harm: a false alarm. The story is invented, as the note says."}</metadata>
+<!-- figure t3-09-alert-that-was-wrong from figs/T3/t3-09-alert-that-was-wrong.py, function wrong; fig:dlt-alert-that-was-wrong -->
+<metadata id="m3-figure">{"name": "t3-09-alert-that-was-wrong", "source": "figs/T3/t3-09-alert-that-was-wrong.py", "function": "wrong", "labels": ["fig:dlt-alert-that-was-wrong"], "sha256": "b8648a9419505778bc26c7a8734b32c8965c06feb6812c26e75dc8a5d726f1ed", "kind": "story", "alt": "Left: a molecule drawn as a dot that carries a small ring, the same ring an alert card flags, so the card cries ask. Right: the molecule after a real look, marked quiet with a tick. The alert fired, but the molecule did no harm: a false alarm. The story is invented, as the note says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

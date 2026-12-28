@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure t3-09-opening-beads-at-a-gate from figs/T3/t3-09-opening-beads-at-a-gate.py, function opening; fig:dlt-opening -->
-<metadata id="m3-figure">{"name": "t3-09-opening-beads-at-a-gate", "source": "figs/T3/t3-09-opening-beads-at-a-gate.py", "function": "opening", "labels": ["fig:dlt-opening"], "sha256": "acde37a41a8ab0fb60305c1a397aff9d493264a9ca40df81299a3d77e91f13bc", "kind": "drawing", "alt": "A tall wall runs up the middle of the picture with three narrow gaps in it. On the left are single small dots and one short string of five dots joined in a line. Small single dots lie on both sides of the wall, having slipped through the gaps. The string of joined dots is wider than any gap and stays on the left. The right side is shaded as the inside of a body."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-opening-beads-at-a-gate", "source": "figs/T3/t3-09-opening-beads-at-a-gate.py", "function": "opening", "labels": ["fig:dlt-opening"], "sha256": "b8db748e8880e5897d3b5ee8cf19520ff80030dff2d8edf5cd58233bf80d275d", "kind": "drawing", "alt": "A tall wall runs up the middle of the picture with three narrow gaps in it. On the left are single small dots and one short string of five dots joined in a line. Small single dots lie on both sides of the wall, having slipped through the gaps. The string of joined dots is wider than any gap and stays on the left. The right side is shaded as the inside of a body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

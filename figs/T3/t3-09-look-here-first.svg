@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t3-09-look-here-first from figs/T3/t3-09-look-here-first.py, function look; fig:dlt-look-here -->
-<metadata id="m3-figure">{"name": "t3-09-look-here-first", "source": "figs/T3/t3-09-look-here-first.py", "function": "look", "labels": ["fig:dlt-look-here"], "sha256": "508675c6df307fdc950d222477e42cd952c66eb050972a77bf557f88a1eba640", "kind": "drawing", "alt": "Three marks side by side. Left, a short wall with one gap and a single dot passing through it. Middle, a card with a plain ring drawn on it and the word ask below. Right, a two-by-two table: the columns are truth, harmful or not, the rows are the answer, said harmful or said not; two cells carry a tick and two carry a cross."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-look-here-first", "source": "figs/T3/t3-09-look-here-first.py", "function": "look", "labels": ["fig:dlt-look-here"], "sha256": "9fdd733ec5a507bd1c8afd403031b26db1882690b4028efd18797604b4f62a69", "kind": "drawing", "alt": "Three marks side by side. Left, a short wall with one gap and a single dot passing through it. Middle, a card with a plain ring drawn on it and the word ask below. Right, a two-by-two table: the columns are truth, harmful or not, the rows are the answer, said harmful or said not; two cells carry a tick and two carry a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,30 +123,30 @@
 <use xlink:href="#glyph-0-2" x="299.164" y="49.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="243.546" y="72.691"/>
-<use xlink:href="#glyph-0-0" x="247.04" y="72.691"/>
-<use xlink:href="#glyph-0-8" x="251.134" y="72.691"/>
-<use xlink:href="#glyph-0-16" x="253.562" y="72.691"/>
+<use xlink:href="#glyph-0-4" x="193.78" y="72.691"/>
+<use xlink:href="#glyph-0-0" x="197.274" y="72.691"/>
+<use xlink:href="#glyph-0-8" x="201.368" y="72.691"/>
+<use xlink:href="#glyph-0-16" x="203.796" y="72.691"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="260.335" y="72.691"/>
-<use xlink:href="#glyph-0-0" x="265.155" y="72.691"/>
-<use xlink:href="#glyph-0-12" x="269.249" y="72.691"/>
-<use xlink:href="#glyph-0-13" x="272.582" y="72.691"/>
-<use xlink:href="#glyph-0-14" x="279.659" y="72.691"/>
-<use xlink:href="#glyph-0-7" x="282.436" y="72.691"/>
-<use xlink:href="#glyph-0-15" x="287.194" y="72.691"/>
+<use xlink:href="#glyph-0-11" x="210.569" y="72.691"/>
+<use xlink:href="#glyph-0-0" x="215.389" y="72.691"/>
+<use xlink:href="#glyph-0-12" x="219.483" y="72.691"/>
+<use xlink:href="#glyph-0-13" x="222.816" y="72.691"/>
+<use xlink:href="#glyph-0-14" x="229.893" y="72.691"/>
+<use xlink:href="#glyph-0-7" x="232.671" y="72.691"/>
+<use xlink:href="#glyph-0-15" x="237.428" y="72.691"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="243.546" y="102.147"/>
-<use xlink:href="#glyph-0-0" x="247.04" y="102.147"/>
-<use xlink:href="#glyph-0-8" x="251.134" y="102.147"/>
-<use xlink:href="#glyph-0-16" x="253.562" y="102.147"/>
+<use xlink:href="#glyph-0-4" x="210.802" y="102.147"/>
+<use xlink:href="#glyph-0-0" x="214.296" y="102.147"/>
+<use xlink:href="#glyph-0-8" x="218.39" y="102.147"/>
+<use xlink:href="#glyph-0-16" x="220.818" y="102.147"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="260.335" y="102.147"/>
-<use xlink:href="#glyph-0-9" x="265.191" y="102.147"/>
-<use xlink:href="#glyph-0-2" x="269.706" y="102.147"/>
+<use xlink:href="#glyph-0-10" x="227.591" y="102.147"/>
+<use xlink:href="#glyph-0-9" x="232.447" y="102.147"/>
+<use xlink:href="#glyph-0-2" x="236.962" y="102.147"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="264.355" y="66.8"/>
