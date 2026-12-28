@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e4-02-four-layers-in-a-furnace from figs/E4/e4-02-classes.py, function furnace; fig:gds-furnace -->
-<metadata id="m3-figure">{"name": "e4-02-four-layers-in-a-furnace", "source": "figs/E4/e4-02-classes.py", "function": "furnace", "labels": ["fig:gds-furnace"], "sha256": "bdfe599ed0420e6a1ad178c646fc2953388797cdc3ea6e6629a4c7693d8ce070", "kind": "drawing", "alt": "A cut pot with four layers, from above: gas, melted stone, melted sulfide, melted iron. Double arrows go between neighbours. Beside it: 1, bonds choose the layer; 2, density orders the layers."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-four-layers-in-a-furnace", "source": "figs/E4/e4-02-classes.py", "function": "furnace", "labels": ["fig:gds-furnace"], "sha256": "ce03cc1040c5cdb1296c199ce32c30a6d9a28da6ba08f6137c908cf1647844cb", "kind": "drawing", "alt": "A cut pot with four layers, from above: gas, melted stone, melted sulfide, melted iron. Double arrows go between neighbours. Beside it: 1, bonds choose the layer; 2, density orders the layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

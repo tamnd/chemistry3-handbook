@@ -31,7 +31,7 @@ SIDE = {"CaO": 0, "MgO": 1, "Al2O3": 0, "UO2": 1, "TiO2": 0, "SiO2": 1, "Na2O": 
 
 
 @figure("e4-02-ladder-of-oxides", size=(FULL, 3.6), aspect="auto", kind="graph",
-        alt="A ladder of seventeen oxides from calcium oxide at minus 603 kilojoules for one mole of oxygen atoms up to mercury oxide at minus 58. Iron is the violet line at minus 245. Above it stand cobalt, nickel, lead, copper and mercury, below it eleven metals.")
+        alt="A ladder of seventeen oxides from calcium oxide at minus 603 kilojoules for one mole of oxygen atoms up to mercury oxide at minus 59. Iron is the violet line at minus 245. Above it stand cobalt, nickel, lead, copper and mercury, below it eleven metals.")
 def ladder(c):
     """E4, Chapter 2, fig:gds-ladder."""
     page(c, FULL, 3.6)

@@ -1,0 +1,35 @@
+code: T4
+title: Hoá học công nghiệp
+description: >-
+  Hãy nhìn quanh căn phòng bạn đang ngồi. Lớp sơn, cái chai, chiếc áo và một nửa số nitơ trong protein của chính bạn đã từng ở trong một nhà máy mà bạn chưa bao giờ thấy. Tập này đưa bạn đi qua các nhà máy ấy. Bạn theo một nguyên tử nitơ từ không khí đến cái đĩa, và một nguyên tử carbon từ mỏ khí đến cái chai. Bạn tìm ra vì sao người ta chạy nóng một phản ứng ưa lạnh, vì sao không ai làm được chlorine mà không làm ra xút, vì sao phải rời lò nung sau một phần nhỏ của một giây, và người ta làm gì với một ngọn đồi thạch cao mà không ai đặt hàng. Với mỗi sản phẩm, bạn lập cùng một bản tính nhỏ: cái gì vào, cái gì ra, bao nhiêu năng lượng, bao nhiêu carbon dioxide. Tập này không chỉ cho ai cách làm ra thứ gì. Nó cho thấy một nhà máy như thế suy tính ra sao, nó để lại những gì, và những người ở bên kia hàng rào có quyền biết điều gì.
+slug: industrial-chemistry
+level: undergraduate
+year: 3
+budget: 706
+prerequisites: [T1, I1, O2]
+math3: []
+phys3: []
+cas: [45, 49]
+units: SI
+lean_lib: T4
+thermo: nbs270
+status: draft                    # đủ các chương, phần đầu sách và phần cuối sách
+chapters:
+  - 01-from-coal-tar-to-colour
+  - 02-feedstocks-and-the-product-tree
+  - 03-hydrogen-and-synthesis-gas
+  - 04-the-haber-bosch-process
+  - 05-nitric-acid-and-fertilizer
+  - 06-sulfuric-acid
+  - 07-salt-chlorine-and-soda
+  - 08-phosphorus-potash-and-titanium-white
+  - 09-cracking
+  - 10-from-alkenes-to-everything
+  - 11-aromatics-dyes-and-intermediates
+  - 12-methanol-and-acetic-acid
+  - 13-industry-as-an-ecosystem
+  - 14-living-beside-a-plant
+source: content/T4-industrial-chemistry/volume.yaml
+source_hash: c5a83319
+translator: agent:vi-2026-12
+reviewed_by: ""

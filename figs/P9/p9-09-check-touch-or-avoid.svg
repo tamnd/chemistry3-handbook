@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p9-09-check-touch-or-avoid from figs/P9/p9-09-surfaces.py, function touch; fig:ret-gap-beside -->
-<metadata id="m3-figure">{"name": "p9-09-check-touch-or-avoid", "source": "figs/P9/p9-09-surfaces.py", "function": "touch", "labels": ["fig:ret-gap-beside"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "energy-profile", "alt": "Three small graphs of two curves each. A: the curves meet in a point. B: they come near and leave a small gap. C: a large gap stays between them."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-check-touch-or-avoid", "source": "figs/P9/p9-09-surfaces.py", "function": "touch", "labels": ["fig:ret-gap-beside"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "energy-profile", "alt": "Three small graphs of two curves each. A: the curves meet in a point. B: they come near and leave a small gap. C: a large gap stays between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

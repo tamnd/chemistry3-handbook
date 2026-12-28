@@ -117,7 +117,7 @@ A label of an invented product says: "With active catalyst! Contains 5 percent o
 In @der:nbr-lowest-ph you found the lowest point. Now find how *wide* the valley is.
 
 1. Let $x$ be the distance from the slowest pH, in units of pH. Show that
-$$ k_\mathrm{obs} = k_0 + m \cosh(2.303\,x), \qquad m = 2\sqrt{k_{\mathrm{H}^+}k_{\mathrm{OH}^-}K_\mathrm{w}}. $$
+$$ k_\mathrm{obs} = k_0 + m \cosh(\qty{2.303}{}\,x), \qquad m = 2\sqrt{k_{\mathrm{H}^+}k_{\mathrm{OH}^-}K_\mathrm{w}}. $$
 2. What does this say about the shape to the left and to the right?
 3. Take Hudson's constants for glucose with his $K_\mathrm{w} = 1.4 \times 10^{-14}$. How far may the pH go to each side before the rate has grown by 1 percent?
 4. Do it for the reaction of @exr:nbr-slowest without a water road. Compare the two widths, and say in one sentence what makes a valley wide.

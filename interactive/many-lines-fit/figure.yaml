@@ -1,0 +1,45 @@
+# E4, chapter 7. The reader draws one line after another through the same fourteen points and sees how far the age wanders.
+# The lines are drawn by chance from the doubt of the slope and of the start. The still picture is e4-07-many-lines-fit in figs/E4/e4-07-lines.py.
+inputs:
+  - key: n
+    label: {en: "Lines drawn", vi: "Số đường đã vẽ"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: age
+    label: {en: "Age of the red line", vi: "Tuổi theo đường màu đỏ"}
+    unit: Ga
+    digits: 2
+  - key: start
+    label: {en: "Start of the red line", vi: "Tỉ số ban đầu của đường màu đỏ"}
+    digits: 4
+  - key: low
+    label: {en: "Lowest age so far", vi: "Tuổi nhỏ nhất đến lúc này"}
+    unit: Ga
+    digits: 2
+  - key: high
+    label: {en: "Highest age so far", vi: "Tuổi lớn nhất đến lúc này"}
+    unit: Ga
+    digits: 2
+say:
+  few:
+    en: "One line gives one age. Draw more, and see how far the ages lie apart."
+    vi: "Một đường cho một tuổi. Hãy vẽ thêm, và xem các tuổi cách nhau bao xa."
+  some:
+    en: "All these lines fit the points about equally well. They agree near the middle of the points and part at the ends."
+    vi: "Mọi đường này khớp với các điểm gần như tốt ngang nhau. Chúng gần nhau ở vùng giữa các điểm và tách ra ở hai đầu."
+  all:
+    en: "Twenty lines, twenty ages. Fifteen of them lie within 4.57 ± 0.28 Ga."
+    vi: "Hai mươi đường, hai mươi tuổi. Mười lăm tuổi trong số đó nằm trong khoảng 4,57 ± 0,28 Ga."
+# By hand for the first line: ln(1 + slope) times 49.7 divided by 0.693147.
+checks:
+  - in: {n: 1}
+    out: {age: 3.8342194141790693, low: 3.8342194141790693, high: 3.8342194141790693, start: 0.70611, say: few}
+  - in: {n: 2}
+    out: {age: 4.762747252478053, low: 3.8342194141790693, high: 4.762747252478053, start: 0.69643, say: few}
+  - in: {n: 10}
+    out: {age: 4.215864229455085, low: 3.8342194141790693, high: 4.8539369887198225, start: 0.70197, say: some}
+  - in: {n: 20}
+    out: {age: 4.365796291811271, low: 3.8342194141790693, high: 4.912880372866832, start: 0.70195, say: all}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369pt" height="205.27pt" viewBox="0 0 369 205.27">
 <!-- figure e4-01-two-shells-two-equations from figs/E4/e4-01-earth.py, function two_equations; fig:wtc-two-equations -->
-<metadata id="m3-figure">{"name": "e4-01-two-shells-two-equations", "source": "figs/E4/e4-01-earth.py", "function": "two_equations", "labels": ["fig:wtc-two-equations"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "drawing", "alt": "Left, four boxes with the measured numbers: mass, radius, radius of the core, turning number. In the middle, two sums: the mass is core plus mantle, and the turning is core plus mantle with the distance squared. Right, two results: mantle 4150 and core 12,500 kilograms in a cubic metre."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-two-shells-two-equations", "source": "figs/E4/e4-01-earth.py", "function": "two_equations", "labels": ["fig:wtc-two-equations"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "Left, four boxes with the measured numbers: mass, radius, radius of the core, turning number. In the middle, two sums: the mass is core plus mantle, and the turning is core plus mantle with the distance squared. Right, two results: mantle 4150 and core 12,500 kilograms in a cubic metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

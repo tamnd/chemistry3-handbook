@@ -1,0 +1,48 @@
+# E4, chapter 7. The reader lets time run and sees the line turn about its start. All points climb, and the start stays at 0.705.
+# The still picture is e4-07-the-line-turns in figs/E4/e4-07-lines.py.
+inputs:
+  - key: t
+    label: {en: "Time since the melt set", vi: "Thời gian từ khi dung thể đông đặc"}
+    unit: Ga
+    min: 0
+    max: 4.5
+    step: 0.1
+    start: 1.5
+readout:
+  - key: s
+    label: {en: "Slope of the line", vi: "Độ dốc của đường thẳng"}
+    digits: 4
+  - key: x
+    label: {en: "Last mineral, <var>x</var>", vi: "Khoáng vật cuối, <var>x</var>"}
+    digits: 3
+  - key: y
+    label: {en: "Last mineral, <var>y</var>", vi: "Khoáng vật cuối, <var>y</var>"}
+    digits: 4
+  - key: y0
+    label: {en: "Start, where the line meets the axis", vi: "Tỉ số ban đầu, nơi đường thẳng gặp trục"}
+    digits: 3
+say:
+  start:
+    en: "Day one. All minerals have the same ratio of strontium, and the line is level."
+    vi: "Ngày đầu tiên. Mọi khoáng vật có cùng tỉ số strontium, và đường thẳng nằm ngang."
+  young:
+    en: "The mineral on the right has moved a little. The one on the left has hardly moved."
+    vi: "Khoáng vật bên phải đã dịch đi một chút. Khoáng vật bên trái hầu như chưa dịch."
+  middle:
+    en: "Each point climbs in step with its rubidium, so the points stay on one line. Look at the red dot: it does not move."
+    vi: "Mỗi điểm đi lên theo lượng rubidium của nó, nên các điểm vẫn nằm trên một đường thẳng. Hãy nhìn chấm đỏ: nó không dịch."
+  old:
+    en: "The line of the oldest stones. Its slope is only about 0.06, for rubidium-87 decays so slowly."
+    vi: "Đường thẳng của những hòn đá già nhất. Độ dốc của nó chỉ khoảng 0,06, vì rubidium-87 phân rã rất chậm."
+# By hand at 3 Ga: 0.693147 times 3 divided by 49.7 is 0.04184, so the slope is 0.0427, x = 3/1.0427 = 2.877, and y = 0.705 + 0.123 = 0.828.
+checks:
+  - in: {t: 0}
+    out: {s: 0.0, x: 3.0, y: 0.7050000000000001, y0: 0.705, say: start}
+  - in: {t: 0.5}
+    out: {s: 0.0069976818274710695, x: 2.9791528363359134, y: 0.7258471636640866, y0: 0.705, say: young}
+  - in: {t: 1.5}
+    out: {s: 0.02114029079463009, x: 2.937892106544403, y: 0.7671078934555973, y0: 0.705, say: middle}
+  - in: {t: 3}
+    out: {s: 0.04272749348414173, x: 2.8770700098986364, y: 0.8279299901013637, y0: 0.705, say: middle}
+  - in: {t: 4.5}
+    out: {s: 0.06477105591595222, x: 2.8175070906856106, y: 0.8874929093143895, y0: 0.705, say: old}

@@ -9,3 +9,4 @@ open: true
 note: "How fast the temperature rises with depth in the crust and in the mantle."
 uses:
   E4/04: "25 to 30 °C for each kilometre near the surface, about 0.5 °C in the mantle."
+  E4/06: "25 to 30 °C for each kilometre near the surface of a continent."

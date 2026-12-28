@@ -4,7 +4,7 @@ title: Methanol
 
 Two rungs down from carbon monoxide stands methanol. The equation is short:
 
-$$ \ce{CO(g) + 2 H2(g) <=> CH3OH(g)}, \qquad \Delta H^\circ = -90.1\ \text{kJ/mol}. $$ {#eq:mtl-from-monoxide}
+$$ \ce{CO(g) + 2 H2(g) <=> CH3OH(g)}, \qquad \Delta H^\circ = -\qty{90.1}{}\ \text{kJ/mol}. $$ {#eq:mtl-from-monoxide}
 
 It gives heat, and three molecules become one. You know this from ammonia. So you can already say what the plant would like, a low temperature and a high pressure. How low, and how high?
 
@@ -85,7 +85,7 @@ If a quarter of the carbon reacts in each pass, three quarters go back. For one 
 
 There is a second way in, one rung higher on the ladder:
 
-$$ \ce{CO2(g) + 3 H2(g) <=> CH3OH(g) + H2O(g)}, \qquad \Delta H^\circ = -49.0\ \text{kJ/mol}. $$ {#eq:mtl-from-dioxide}
+$$ \ce{CO2(g) + 3 H2(g) <=> CH3OH(g) + H2O(g)}, \qquad \Delta H^\circ = -\qty{49.0}{}\ \text{kJ/mol}. $$ {#eq:mtl-from-dioxide}
 
 It needs one more hydrogen molecule, and this one does not get into the methanol. It leaves as water. The equilibrium is also worse. At 250 °C and 50 bar it gives 21 percent and not 52. In fact it is even a little less, because some of the dioxide goes back to the monoxide at the same time. We leave this out here and take it up in the problems.
 

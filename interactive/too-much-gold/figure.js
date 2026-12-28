@@ -25,12 +25,12 @@ chbFigure("too-much-gold", (function () {
         r = 74 + 16 * ((i * 7) % 3) / 2;
         out += disk(110 + r * Math.cos(a), 136 + r * Math.sin(a), 4.5, STONE, 0.8);
       }
-      out += text("lab", 110, 24, vi ? "đá rơi sau khi có lõi" : "stones after the core") + text("lab", 110, 258, vi ? "một viên: 0.05 % Trái Đất" : "one stone: 0.05 % of the Earth");
+      out += text("lab", 110, 24, vi ? "đá rơi sau khi có lõi" : "stones after the core") + text("lab", 110, 258, vi ? "một viên: 0,05 % Trái Đất" : "one stone: 0.05 % of the Earth");
       // right: the column of gold and the band of what is found
       out += box(258, py(2.2), 196, py(1.2) - py(2.2), GOLD, 0.14);
       for (i = 0; i <= 3; i++) out += line(258, py(i), 454, py(i), i ? "var(--rule, #9aa3af)" : "var(--ink, #1a1a1a)", i ? 0.7 : 1.4) + text("num", 252, py(i) + 4, i, "end");
-      out += box(284, py(m.gold), 62, 226 - py(m.gold), GOLD, 0.75) + text("num", 315, py(m.gold) - 6, m.gold.toFixed(2));
-      out += line(408, py(2.2), 408, py(1.2), "var(--ink, #1a1a1a)", 2) + '<circle cx="408" cy="' + py(1.7).toFixed(1) + '" r="5" style="fill:var(--ink, #1a1a1a)"/>' + text("num", 418, py(1.7) - 8, "1.7", "start");
+      out += box(284, py(m.gold), 62, 226 - py(m.gold), GOLD, 0.75) + text("num", 315, py(m.gold) - 6, vi ? m.gold.toFixed(2).replace(".", ",") : m.gold.toFixed(2));
+      out += line(408, py(2.2), 408, py(1.2), "var(--ink, #1a1a1a)", 2) + '<circle cx="408" cy="' + py(1.7).toFixed(1) + '" r="5" style="fill:var(--ink, #1a1a1a)"/>' + text("num", 418, py(1.7) - 8, vi ? "1,7" : "1.7", "start");
       out += text("lab", 315, 246, vi ? "tính ra" : "computed") + text("lab", 408, 246, vi ? "tìm thấy" : "found");
       return out + text("lab", 454, 24, vi ? "ppb vàng trong đá" : "ppb gold in the rocks", "end");
     }

@@ -1,0 +1,55 @@
+# E4, chapter 11. The curve of the full waters is bent and the mixture lies on the straight line, so two full waters make a hungry one.
+# A was in balance with 0.0030 bar of carbon dioxide, B with 0.10 bar. The still picture is e4-11-two-full-waters-mix in figs/E4/e4-11-calcite.py.
+inputs:
+  - key: s
+    label: {en: "Share of water B", vi: "Phần của nước B"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0.5
+readout:
+  - key: has
+    label: {en: "Calcite in one litre of the mixture", vi: "Calcite trong một lít nước trộn"}
+    unit: mg
+    digits: 0
+  - key: could
+    label: {en: "With this gas it could hold", vi: "Với lượng khí này, nước có thể chứa"}
+    unit: mg
+    digits: 0
+  - key: si
+    label: {en: "Saturation index", vi: "Chỉ số bão hoà"}
+    digits: 2
+  - key: d
+    label: {en: "One litre dissolves", vi: "Một lít hoà tan thêm"}
+    unit: mg
+    digits: 0
+say:
+  first:
+    en: "Only water A. It is full, and nothing happens."
+    vi: "Chỉ có nước A. Nước đã bão hoà, không có gì xảy ra."
+  little:
+    en: "A little of B is enough to make much of A hungry again."
+    vi: "Chỉ một ít nước B cũng đủ làm cho nhiều nước A có thể hoà tan calcite trở lại."
+  half:
+    en: "Each water was full. The mixture is not, and here a litre takes most from the wall."
+    vi: "Mỗi loại nước vốn đã bão hoà. Nước trộn thì không, và ở đây mỗi lít lấy đi nhiều đá nhất từ vách."
+  much:
+    en: "Mostly B. The line comes near the curve again, and the mixture finds less to do."
+    vi: "Phần lớn là nước B. Đường thẳng lại gần đường cong, nên nước trộn hoà tan được ít hơn."
+  second:
+    en: "Only water B. It holds more than A, and it is full too."
+    vi: "Chỉ có nước B. Nước này chứa nhiều calcite hơn nước A, và cũng đã bão hoà."
+# By hand for the half: the mean of 93 and 299 is 196 mg. The gas is 1.745 mmol/L, and the curve gives 240 mg there. 3 log (196/240) = -0.26.
+checks:
+  - in: {s: 0}
+    out: {has: 93.05322437315, could: 93.05322437315, si: 0, d: 0, say: first}
+  - in: {s: 0.1}
+    out: {has: 113.6952020477, could: 150.5308735176, si: -0.3656503320627, d: 15.70870881550, say: little}
+  - in: {s: 0.2}
+    out: {has: 134.3371797223, could: 181.8752825143, si: -0.3947323634025, d: 24.94214366222, say: little}
+  - in: {s: 0.5}
+    out: {has: 196.2631127459, could: 240.0454165035, si: -0.2623642060134, d: 29.45128012818, say: half}
+  - in: {s: 0.9}
+    out: {has: 278.8310234441, could: 289.4589117035, si: -0.04873749634608, d: 8.064432352795, say: much}
+  - in: {s: 1}
+    out: {has: 299.4730011187, could: 299.4730011187, si: 0, d: 0, say: second}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.27pt" viewBox="0 0 378.1 97.27">
 <!-- figure e4-09-problem-two-springs from figs/E4/e4-09-problems.py, function pair; fig:wea-two-springs -->
-<metadata id="m3-figure">{"name": "e4-09-problem-two-springs", "source": "figs/E4/e4-09-problems.py", "function": "pair", "labels": ["fig:wea-two-springs"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "drawing", "sidecar": "d1fe0cd68796420afef9a9f516119125a5d656834711a55a636b66390437e651", "alt": "A table of two waters. P has 1500 calcium, 100 magnesium, 50 sodium, 10 potassium, 20 chloride, 20 sulfate, 80 silica and 3200 hydrogencarbonate. Q has 60, 20, 140, 20, 20, 10, 260 and 280."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-problem-two-springs", "source": "figs/E4/e4-09-problems.py", "function": "pair", "labels": ["fig:wea-two-springs"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "drawing", "sidecar": "93174223ce09b0ff36c9dc8e2516ba22b0a09f4b4cedb2ca8dca96e286cbafd5", "alt": "A table of two waters. P has 1500 calcium, 100 magnesium, 50 sodium, 10 potassium, 20 chloride, 20 sulfate, 80 silica and 3200 hydrogencarbonate. Q has 60, 20, 140, 20, 20, 10, 260 and 280."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.64pt" height="180.07pt" viewBox="0 0 370.64 180.07">
 <!-- figure o3-12-shapes-of-ph-curves from figs/O3/o3-12-shapes-of-ph-curves.py, function shapes_of_ph_curves; fig:nbr-shapes -->
-<metadata id="m3-figure">{"name": "o3-12-shapes-of-ph-curves", "source": "figs/O3/o3-12-shapes-of-ph-curves.py", "function": "shapes_of_ph_curves", "labels": ["fig:nbr-shapes"], "sha256": "6daf10d43b9da613de49dc311c065424559ff6d086d55867087f2ea283829bec", "kind": "graph", "alt": "Four small graphs of lg k against pH: a V with acid and base arms, a U with a flat floor, an L that falls and stays flat, and a curve that rises and then bends down to a flat part near pH 4."}</metadata>
+<metadata id="m3-figure">{"name": "o3-12-shapes-of-ph-curves", "source": "figs/O3/o3-12-shapes-of-ph-curves.py", "function": "shapes_of_ph_curves", "labels": ["fig:nbr-shapes"], "sha256": "7699f95f04fb3e16a9f9bdb7161dcffb8536305ff1ed979352b5cef58a976613", "kind": "graph", "alt": "Four small graphs of lg k against pH: a V with acid and base arms, a U with a flat floor, an L that falls and stays flat, and a curve that rises and then bends down to a flat part near pH 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -322,12 +322,12 @@
 <use xlink:href="#glyph-1-2" x="18.636" y="33.529"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-25" x="336.679" y="172.069"/>
-<use xlink:href="#glyph-0-20" x="343.726" y="172.069"/>
+<use xlink:href="#glyph-0-25" x="275.313" y="172.069"/>
+<use xlink:href="#glyph-0-20" x="282.36" y="172.069"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="348.285" y="172.069"/>
-<use xlink:href="#glyph-0-15" x="352.798" y="172.069"/>
-<use xlink:href="#glyph-0-24" x="356.786" y="172.069"/>
+<use xlink:href="#glyph-0-11" x="286.919" y="172.069"/>
+<use xlink:href="#glyph-0-15" x="291.432" y="172.069"/>
+<use xlink:href="#glyph-0-24" x="295.42" y="172.069"/>
 </g>
 </svg>

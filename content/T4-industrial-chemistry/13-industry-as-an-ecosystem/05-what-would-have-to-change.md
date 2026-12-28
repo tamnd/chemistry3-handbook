@@ -21,7 +21,7 @@ As long as a chimney costs nothing, carbon dioxide is free for the plant and dea
 :::
 
 Is the push strong enough to turn the route? Let us write both bills as straight lines, with invented money. A tonne from gas costs 400 euros plus the price $p$ of carbon dioxide for 1.54 t. A tonne from water costs 250 euros for the plant and its people, plus 8.88 MWh at the price $e$:
-$$ K_\mathrm{gas} = 400 + 1.54\,p , \qquad K_\mathrm{water} = 250 + 8.88\,e . $$ {#eq:twn-two-bills}
+$$ K_\mathrm{gas} = 400 + \qty{1.54}{}\,p , \qquad K_\mathrm{water} = 250 + \qty{8.88}{}\,e . $$ {#eq:twn-two-bills}
 
 ::: figure fig:twn-price-turns {fig=t4-13-price-turns-a-route width=1 interactive=twn-price-turns-a-route}
 The cost of a tonne of ammonia by two routes, against the price of carbon dioxide. The rising line pays for its chimney. The level line pays for its current, 50 euros for a megawatt hour here. All money is invented.

@@ -22,7 +22,7 @@ chbFigure("against-aluminium", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k;
       var ticks = ["0.0001", "0.001", "0.01", "0.1", "1", "10", "100", "1000"];
-      for (k = -4; k <= 3; k++) out += line(X0, py(Math.pow(10, k)), 454, py(Math.pow(10, k)), k === 0 ? "var(--ink, #1a1a1a)" : "var(--rule, #9aa3af)", k === 0 ? 1.8 : 0.6) + text("num", X0 - 4, py(Math.pow(10, k)) + 4, ticks[k + 4], "end");
+      for (k = -4; k <= 3; k++) out += line(X0, py(Math.pow(10, k)), 454, py(Math.pow(10, k)), k === 0 ? "var(--ink, #1a1a1a)" : "var(--rule, #9aa3af)", k === 0 ? 1.8 : 0.6) + text("num", X0 - 4, py(Math.pow(10, k)) + 4, vi ? ticks[k + 4].replace(".", ",") : ticks[k + 4], "end");
       E.forEach(function (e, i) {
         var x = X0 + 10 + 17 * i, p = factor(e[0], v.friend), y = py(p), hex = HUE[e[3]], me = e[0] === FRIEND[v.friend];
         out += line(x, py(1), x, y, ink(hex), 1.2);

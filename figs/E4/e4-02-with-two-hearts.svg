@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.74pt" height="180.07pt" viewBox="0 0 376.74 180.07">
 <!-- figure e4-02-with-two-hearts from figs/E4/e4-02-classes.py, function two_hearts; fig:gds-two-hearts -->
-<metadata id="m3-figure">{"name": "e4-02-with-two-hearts", "source": "figs/E4/e4-02-classes.py", "function": "two_hearts", "labels": ["fig:gds-two-hearts"], "sha256": "bdfe599ed0420e6a1ad178c646fc2953388797cdc3ea6e6629a4c7693d8ce070", "kind": "drawing", "alt": "A table of iron, oxygen, carbon and phosphorus against metal, sulfide, stone and air. Iron: core, sulfides, oxides in rocks. Oxygen: half of the crust, a fifth of the air. Carbon: melted iron, limestone and diamond, air. Phosphorus: phosphide in iron meteorites, phosphate."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-with-two-hearts", "source": "figs/E4/e4-02-classes.py", "function": "two_hearts", "labels": ["fig:gds-two-hearts"], "sha256": "ce03cc1040c5cdb1296c199ce32c30a6d9a28da6ba08f6137c908cf1647844cb", "kind": "drawing", "alt": "A table of iron, oxygen, carbon and phosphorus against metal, sulfide, stone and air. Iron: core, sulfides, oxides in rocks. Oxygen: half of the crust, a fifth of the air. Carbon: melted iron, limestone and diamond, air. Phosphorus: phosphide in iron meteorites, phosphate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

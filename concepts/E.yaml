@@ -942,7 +942,7 @@
   term:
     en: metamorphism
     vi: biến chất
-  home: E4/06-thermobarometers
+  home: E4/06-thermobarometers/01-three-crystals-one-formula
   prerequisites: [rock-forming-mineral, polymorph]
 - id: geothermometer
   term:
@@ -950,7 +950,7 @@
     vi: địa nhiệt kế
   forms:
     en: [geothermometers]
-  home: E4/06-thermobarometers
+  home: E4/06-thermobarometers/02-a-reaction-with-a-warm-heart
   prerequisites: [metamorphism, equilibrium-constant]
 - id: geobarometer
   term:
@@ -958,7 +958,7 @@
     vi: địa áp kế
   forms:
     en: [geobarometers]
-  home: E4/06-thermobarometers
+  home: E4/06-thermobarometers/02-a-reaction-with-a-warm-heart
   prerequisites: [metamorphism, equilibrium-constant]
 - id: isochron
   term:
@@ -966,13 +966,13 @@
     vi: đường đẳng thời
   forms:
     en: [isochrons]
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/03-a-line-that-turns
   prerequisites: [radiometric-dating, decay-constant, least-squares]
 - id: uranium-lead-dating
   term:
     en: uranium-lead dating
     vi: định tuổi uranium-chì
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/04-two-clocks-in-one-grain
   prerequisites: [radiometric-dating]
 - id: closure-temperature
   term:
@@ -980,7 +980,7 @@
     vi: nhiệt độ đóng
   forms:
     en: [closure temperatures]
-  home: E4/07-radioactive-clocks
+  home: E4/07-radioactive-clocks/05-when-is-it-closed
   prerequisites: [radiometric-dating]
 - id: isotope-thermometer
   term:
@@ -1045,14 +1045,14 @@
     vi: tầng chứa nước
   forms:
     en: [aquifers]
-  home: E4/11-water-underground
+  home: E4/11-water-underground/01-a-stone-full-of-water
 - id: saturation-index
   term:
     en: saturation index
     vi: chỉ số bão hoà
   forms:
     en: [saturation indices]
-  home: E4/11-water-underground
+  home: E4/11-water-underground/02-enough-or-too-much
   prerequisites: [solubility-product]
 - id: ore-deposit
   term:

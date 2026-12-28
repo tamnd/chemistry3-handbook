@@ -1,0 +1,1 @@
+- Fixed: The source list of M2 Chapter 1 in Vietnamese now names the page on rinsing an eye, as the English chapter does.

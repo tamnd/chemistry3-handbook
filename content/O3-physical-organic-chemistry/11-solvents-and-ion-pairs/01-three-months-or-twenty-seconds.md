@@ -47,7 +47,7 @@ Could the water act in another way, as the partner that attacks? Pure alcohol ha
 The constant is $\qty{9.70e-8}{s^{-1}}$ in ethanol and $\qty{3.3e-2}{s^{-1}}$ in water, both at 25 °C. By how much is the pass lower in water?
 
 *Solution.* The ratio is $3.3\times 10^{-2}/9.70\times 10^{-8} = 3.4\times 10^{5}$. Then
-$$ \Delta\Delta G^\ddagger = RT\ln(3.4\times 10^{5}) = 2.479 \times 12.74 = \qty{31.6}{kJ/mol}. $$
+$$ \Delta\Delta G^\ddagger = RT\ln(\qty{3.4e5}{}) = \qty{2.479}{} \times \qty{12.74}{} = \qty{31.6}{kJ/mol}. $$
 
 *Look back.* A factor of ten is worth 5.7 kJ/mol, and $3.4\times 10^5$ is a little more than five and a half of them. That makes 31.6 again. For comparison: the whole climb in ethanol is 113 kJ/mol by the law of Eyring (@law:pas-eyring). Water has taken away more than a quarter of it, and it is not even in the equation of the step.
 :::

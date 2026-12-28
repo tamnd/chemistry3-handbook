@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-01-opening-earth-cut-open from figs/E4/e4-01-earth.py, function opening; fig:wtc-opening -->
-<metadata id="m3-figure">{"name": "e4-01-opening-earth-cut-open", "source": "figs/E4/e4-01-earth.py", "function": "opening", "labels": ["fig:wtc-opening"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "drawing", "alt": "Left, a round cut through the Earth to scale: a thin line for the crust, a wide green mantle, a violet outer core and a small darker inner core. Right, three bars of the same length for crust, mantle and core. Violet marks the iron: 5.6 percent, 6.3 percent and 87.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-opening-earth-cut-open", "source": "figs/E4/e4-01-earth.py", "function": "opening", "labels": ["fig:wtc-opening"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "Left, a round cut through the Earth to scale: a thin line for the crust, a wide green mantle, a violet outer core and a small darker inner core. Right, three bars of the same length for crust, mantle and core. Violet marks the iron: 5.6 percent, 6.3 percent and 87.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

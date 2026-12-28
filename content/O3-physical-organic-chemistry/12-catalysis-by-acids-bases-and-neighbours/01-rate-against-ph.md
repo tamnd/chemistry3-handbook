@@ -49,7 +49,7 @@ Line 5 is worth a second look. The water road $k_0$ is not in the formula for th
 Hudson gave three constants for the turning of glucose at 25 °C, per minute and with logarithms to the base ten [@hudson1907]: $k_0 = 0.0096$, $k_{\mathrm{H}^+} = 0.258$ and $k_{\mathrm{OH}^-} = 9750$.
 
 *The place.* With $K_\mathrm{w} = 1.0 \times 10^{-14}$ we get
-$$ \mathrm{pH} = \tfrac12\left(14.00 + \lg\frac{0.258}{9750}\right) = \tfrac12(14.00 - 4.58) = 4.71. $$
+$$ \mathrm{pH} = \tfrac12\left(\qty{14.00}{} + \lg\frac{\qty{0.258}{}}{9750}\right) = \tfrac12(\qty{14.00}{} - \qty{4.58}{}) = \qty{4.71}{}. $$
 
 *Another place.* Hudson had $K_\mathrm{w} = 1.4 \times 10^{-14}$, and with this number it is 4.64. In P4 you read 4.6 for it.
 

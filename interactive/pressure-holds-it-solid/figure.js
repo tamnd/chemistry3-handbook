@@ -28,7 +28,7 @@ chbFigure("pressure-holds-it-solid", (function () {
       out += line(46, 44, 340, 44, "var(--ink, #1a1a1a)", 1.2) + line(46, 44, 46, py(120), "var(--ink, #1a1a1a)", 1.2);
       out += text("lab", 193, 18, vi ? "nhiệt độ, °C" : "temperature in °C") + text("lab", 6, 266, vi ? "độ sâu, km" : "depth in km", "start");
       out += curve(a, ink(DRY), 2.8) + line(px(v.top), py(0), px(v.top + cross / 2), py(cross), ink(ROCK), 2, true) + line(px(v.top + cross / 2), py(cross), px(v.top + 60), py(120), ink(ROCK), 2.8);
-      out += text("lab", 58, py(84), vi ? "bắt đầu nóng chảy," : "start of melting,", "start", ink(DRY)) + text("lab", 58, py(84) + 14, vi ? "lớp phủ khô" : "dry mantle", "start", ink(DRY));
+      out += text("lab", 58, py(84), vi ? "bắt đầu nóng chảy," : "start of melting,", "start", ink(DRY)) + text("lab", 58, py(84) + 14, vi ? "lớp manti khô" : "dry mantle", "start", ink(DRY));
       out += line(46, y, 336, y, "var(--rule, #9aa3af)", 1, true);
       out += '<rect x="' + (px(m.start) - 4).toFixed(1) + '" y="' + (y - 4).toFixed(1) + '" width="8" height="8" style="fill:' + ink(DRY) + '"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="6.5" style="fill:' + ink(m.say === "solid" ? ROCK : ME) + ';stroke:var(--ink, #1a1a1a);stroke-width:1.4"/>';
       // right: the rock under the microscope, with the corners between its grains

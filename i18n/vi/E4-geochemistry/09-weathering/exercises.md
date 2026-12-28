@@ -36,7 +36,7 @@ Một mạch nước tự nghĩ ra, chảy từ đá granite, có trong một l�
 
 - *(a)* Nước ấy phải có bao nhiêu hydrogencarbonate?
 - *(b)* Bạn đã dùng câu nào của chương?
-- *(c)* Nếu mọi ion dương đều đến từ silicate, một lít đã dùng hết bao nhiêu miligam carbon dioxide trong đá? Hãy bỏ qua các muối của tuyết.
+- *(c)* Trong đá chỉ có silicate. Một lít nước đã dùng hết bao nhiêu miligam carbon dioxide?
 - *(d)* Câu (c) thay đổi thế nào nếu một phần calcium đến từ calcite?
 :::
 
@@ -155,7 +155,7 @@ Một thứ granite tự nghĩ ra có, tính theo thể tích, 30 phần trăm t
 - *(a)* Một công thức An38 cho bao nhiêu kaolinite? Hãy đếm nhôm.
 - *(b)* Lớp chất rắn còn lại dày bao nhiêu nếu nó không có lỗ rỗng?
 - *(c)* Một lớp đất có khoảng 40 phần trăm lỗ rỗng. Nó dày bao nhiêu?
-- *(d)* Kết quả có thể làm bạn ngạc nhiên. Bạn đã chờ phần mất đi ở đâu, và nó ở đâu?
+- *(d)* Kết quả có thể làm bạn ngạc nhiên. Bạn đã nghĩ phần mất đi nằm ở đâu, và thật ra nó ở đâu?
 - *(e)* Ở Santa Cruz, mặt ranh giới của feldspar kali đi xuống khoảng 1 cm trong 1000 năm. Với tốc độ này, một mét mất bao lâu? Điều đó nói gì về một lớp đất bị vài cơn giông cuốn đi?
 :::
 

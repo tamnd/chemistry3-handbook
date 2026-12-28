@@ -12,7 +12,7 @@ Chiếc cốc nói rằng ở 25 °C một hạt albite tồn tại 340 000 năm
 
 Trên bờ biển California, gần Santa Cruz, có một bãi biển cổ. Đất đã nâng lên, và bãi biển ấy bây giờ là một bậc thềm nằm cao hơn mặt biển. Mưa đã rơi trên lớp cát của nó suốt 226 000 năm. Các mẫu lấy từ một lỗ khoan sâu cho thấy từng khoáng vật từ trên xuống dưới. Gần mặt đất, feldspar kali đã hết. Ở dưới sâu, nó còn nguyên. Giữa hai vùng có một mặt ranh giới, và mặt này đi xuống khoảng một xentimét trong một nghìn năm [@maher2009].
 
-Từ mặt ranh giới ấy có thể tính ra feldspar tan nhanh bao nhiêu. Với định luật đơn giản nhất, một tốc độ cố định cho mỗi mét vuông, thực địa cho một con số *nhỏ hơn khoảng một trăm lần* so với chiếc cốc. Đây không phải trường hợp riêng. Chính các tác giả của bảng tốc độ lớn cũng nhắc trước: trong tự nhiên, các tốc độ "được chờ đợi là chậm hơn nhiều" [@palandri2004]. Còn thạch anh, thứ tồn tại 15 đến 68 triệu năm trong cốc, thì ngoài thực địa người ta tìm thấy khoảng 400 triệu năm [@wikipediagoldich2026].
+Từ mặt ranh giới ấy có thể tính ra feldspar tan nhanh bao nhiêu. Với định luật đơn giản nhất, một tốc độ cố định cho mỗi mét vuông, thực địa cho một con số *nhỏ hơn khoảng một trăm lần* so với chiếc cốc. Đây không phải trường hợp riêng. Chính các tác giả của bảng tốc độ lớn cũng nhắc trước: trong tự nhiên, các tốc độ "được cho là sẽ chậm hơn nhiều" [@palandri2004]. Còn thạch anh, thứ tồn tại 15 đến 68 triệu năm trong cốc, thì ngoài thực địa người ta tìm thấy khoảng 400 triệu năm [@wikipediagoldich2026].
 
 ::: figure fig:wea-beaker-hill {fig=e4-09-beaker-and-hill width=1}
 Cùng một khoáng vật ở hai nơi. Trong cốc có nhiều nước mới, bề mặt sạch và một que khuấy. Trên đồi có ít nước, nước ấy đã gần no, và các bề mặt bị phủ kín.

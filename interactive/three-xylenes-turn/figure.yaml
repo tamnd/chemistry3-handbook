@@ -30,13 +30,13 @@ readout:
 say:
   ortho:
     en: "The two methyl groups are neighbours. The molecule is short and broad."
-    vi: "Hai nhóm metyl đứng cạnh nhau. Phân tử ngắn và bè."
+    vi: "Hai nhóm methyl đứng cạnh nhau. Phân tử ngắn và bè."
   meta:
     en: "The two methyl groups are one apart. The molecule is bent, and it melts lowest."
-    vi: "Hai nhóm metyl cách nhau một đỉnh. Phân tử bị gập, và nóng chảy ở nhiệt độ thấp nhất."
+    vi: "Hai nhóm methyl cách nhau một đỉnh. Phân tử bị gập, và nóng chảy ở nhiệt độ thấp nhất."
   para:
     en: "The two methyl groups stand opposite. The molecule is straight and slim, and it melts highest."
-    vi: "Hai nhóm metyl đứng đối diện nhau. Phân tử thẳng và thon, và nóng chảy ở nhiệt độ cao nhất."
+    vi: "Hai nhóm methyl đứng đối diện nhau. Phân tử thẳng và thon, và nóng chảy ở nhiệt độ cao nhất."
 checks:
   - in: {turn: 0, tilt: -35, which: 1}
     out: {boil: 143.9, melt: -25.4, say: ortho}

@@ -1,0 +1,13 @@
+key: holdaway1997
+type: article
+authors: [M. J. Holdaway, Biswajit Mukhopadhyay, M. D. Dyar, C. V. Guidotti, B. L. Dutrow]
+title: "Garnet-biotite geothermometry revised: New Margules parameters and a natural specimen data set from Maine"
+journal: "American Mineralogist"
+year: 1997
+volume: "82"
+pages: "582-595"
+url: "http://www.minsocam.org/msa/AmMin/TOC/Articles_Free/1997/Holdaway_p582-595_97.pdf"
+open: true
+note: "The abstract and the first page were read, in the free copy of the Mineralogical Society of America."
+uses:
+  E4/06: "That the thermometer of garnet and biotite is the most used one for such rocks, its new numbers, its doubt of 25 °C, and 574 °C against 530 °C for the same rocks of Maine."

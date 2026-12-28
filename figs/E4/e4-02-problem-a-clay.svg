@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.19pt" height="194.47pt" viewBox="0 0 370.19 194.47">
 <!-- figure e4-02-problem-a-clay from figs/E4/e4-02-closing.py, function clay; fig:gds-problem-clay -->
-<metadata id="m3-figure">{"name": "e4-02-problem-a-clay", "source": "figs/E4/e4-02-closing.py", "function": "clay", "labels": ["fig:gds-problem-clay"], "sha256": "55a408a16b9eae7ab6c6269ac624c89b794c4a12219cc70e283cbf508d336f41", "kind": "drawing", "alt": "Two squares of 100 g with areas to scale. Fresh rock: aluminium 8.0, sodium 2.4, calcium 4.0, titanium 0.50, iron 5.0, rest 80.1. Clay: 16.0, 0.12, 0.40, 1.00, 9.0, rest 73.48."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-problem-a-clay", "source": "figs/E4/e4-02-closing.py", "function": "clay", "labels": ["fig:gds-problem-clay"], "sha256": "2eec84ee3029cf8f8e1228d5e9f280f551caf4206e27c0181974053adfbff74e", "kind": "drawing", "alt": "Two squares of 100 g with areas to scale. Fresh rock: aluminium 8.0, sodium 2.4, calcium 4.0, titanium 0.50, iron 5.0, rest 80.1. Clay: 16.0, 0.12, 0.40, 1.00, 9.0, rest 73.48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

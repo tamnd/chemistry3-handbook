@@ -10252,6 +10252,66 @@ entries:
     home: T4
     source: choice of this project
     note: "compression, cooling and the columns behind the furnace. No textbook was opened for this term yet"
+  - en: balanced process
+    vi: quá trình cân đối
+    home: T4
+    source: choice of this project
+    note: "the hydrogen chloride of one half feeds the other half, vinyl chloride; cân đối and not cân bằng, which is for equations and equilibria. No textbook was opened for this term yet"
+  - en: straight-to-branched ratio
+    vi: tỉ số thẳng trên nhánh
+    home: T4
+    source: choice of this project
+    note: "written n/iso or l/b in the trade. No textbook was opened for this term yet"
+  - en: metal loss
+    vi: thất thoát kim loại
+    home: T4
+    source: choice of this project
+    note: "the metal of a catalyst that leaves with the product. No textbook was opened for this term yet"
+  - en: azo group
+    vi: nhóm azo
+    home: T4
+    source: choice of this project
+    note: "two nitrogen atoms with a double bond that join two rings; in the text also cây cầu. No textbook was opened for this term yet"
+  - en: acid dye
+    vi: thuốc nhuộm acid
+    home: T4
+    source: choice of this project
+    note: "named after its bath; older books write axit. No textbook was opened for this term yet"
+  - en: direct dye
+    vi: thuốc nhuộm trực tiếp
+    home: T4
+    source: choice of this project
+    note: "also substantive dye. No textbook was opened for this term yet"
+  - en: disperse dye
+    vi: thuốc nhuộm phân tán
+    home: T4
+    source: choice of this project
+    note: "for polyester. No textbook was opened for this term yet"
+  - en: reactive dye
+    vi: thuốc nhuộm hoạt tính
+    home: T4
+    source: choice of this project
+    note: "makes a bond to the OH groups of cotton. No textbook was opened for this term yet"
+  - en: base chemical
+    vi: hoá chất cơ bản
+    home: T4
+    source: choice of this project
+    note: "made by the tonne in many plants. No textbook was opened for this term yet"
+  - en: fine chemical
+    vi: hoá chất tinh khiết
+    home: T4
+    source: choice of this project
+    note: "made by the kilogram in few firms, and sold with a known purity. No textbook was opened for this term yet"
+  - en: isomerization
+    vi: đồng phân hoá
+    home: T4
+    source: choice of this project
+    note: "in the text also đổi, for the turning of the xylenes into each other. No textbook was opened for this term yet"
+  - en: chain-growth probability
+    vi: xác suất dài thêm
+    home: T4
+    source: choice of this project
+    note: "the number alpha of a Flory distribution. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
@@ -11750,6 +11810,21 @@ entries:
     home: E4
     source: choice of this project
     note: "the mantle and the crust taken together; no textbook was opened for this term yet"
+  - en: mantle of the Earth
+    vi: lớp manti
+    home: E4
+    source: choice of this project
+    note: "the rock between crust and core; lớp phủ is also seen, and this project keeps one word; no textbook was opened for this term yet"
+  - en: turning number
+    vi: số quay
+    home: E4
+    source: choice of this project
+    note: "the moment of inertia divided by the mass and the square of the radius; the notes of E4 Chapter 1 name the usual term, hệ số moment quán tính; no textbook was opened for this term yet"
+  - en: chondrule
+    vi: giọt tròn
+    home: E4
+    source: choice of this project
+    note: "the round drop in a chondrite; the English word stands once beside it; no textbook was opened for this term yet"
   - en: enrichment factor
     vi: hệ số làm giàu
     home: E4

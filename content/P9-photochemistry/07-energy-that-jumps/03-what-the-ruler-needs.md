@@ -6,7 +6,7 @@ A ruler of wood has its marks burnt in. Our ruler has only one mark, the distanc
 
 Four things decide it. The giver must be able to swing. The two must swing in the same beat. Their arrows must not stand across each other. And the stuff between them weakens the field. One formula holds all four:
 
-$$ R_0 = 0.0211\ \mathrm{nm} \times \left(\kappa^2\,\Phi_\mathrm{f}\,n^{-4}\,J_\mathrm{ov}\right)^{1/6} . $$ {#eq:rul-r0}
+$$ R_0 = \qty{0.0211}{}\ \mathrm{nm} \times \left(\kappa^2\,\Phi_\mathrm{f}\,n^{-4}\,J_\mathrm{ov}\right)^{1/6} . $$ {#eq:rul-r0}
 
 We take this formula from the books [@mathur2023]. $\Phi_\mathrm{f}$ is the yield of the giver's glow without a taker, and $n$ is the refractive index of the surroundings. $J_\mathrm{ov}$ stands for the beat and $\kappa^2$ for the arrows. The factor in front fits only when $J_\mathrm{ov}$ has the unit L nm⁴/(mol cm), as below. Let us go through the four, beginning with the beat.
 
@@ -30,7 +30,7 @@ $F_\lambda$ is the glow in the column. We divide by the sum of the glow, so it d
 *The overlap.* A program adds up @eq:rul-overlap for each nanometre from 441 to 579 nm: $J_\mathrm{ov} = 2.30 \times 10^{15}\ \mathrm{L\,nm^4/(mol\,cm)}$.
 
 *In water,* with $n = 1.33$, we have $n^{-4} = 0.320$. The bracket is
-$$ \tfrac23 \times 0.93 \times 0.320 \times 2.30 \times 10^{15} = 4.55 \times 10^{14} . $$
+$$ \tfrac23 \times \qty{0.93}{} \times \qty{0.320}{} \times \qty{2.30}{} \times 10^{15} = \qty{4.55}{} \times 10^{14} . $$
 Its sixth root is 277, and $0.0211 \times 277 = 5.85$ nm.
 
 *In a protein,* with $n = 1.40$, the factor $n^{-4}$ is 0.260. The result is 5.65 nm.

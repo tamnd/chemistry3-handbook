@@ -22,7 +22,7 @@ Two constants, their units and their ratio. First row: a model. The other rows: 
 
 ::: example ex:nbr-rope (Tied and free)
 A model reaction has $k_\mathrm{one} = 0.020$ per second with the rope and $k_\mathrm{two} = 1.0 \times 10^{-4}$ L/(mol s) without it.
-$$ \mathrm{EM} = \frac{0.020\ \mathrm{s}^{-1}}{1.0 \times 10^{-4}\ \mathrm{L\,mol^{-1}\,s^{-1}}} = 200\ \mathrm{mol/L}. $$
+$$ \mathrm{EM} = \frac{\qty{0.020}{}\ \mathrm{s}^{-1}}{\qty{1.0}{} \times 10^{-4}\ \mathrm{L\,mol^{-1}\,s^{-1}}} = 200\ \mathrm{mol/L}. $$
 
 *Can you fill such a flask?* Pure water has 55 mol of molecules in a litre, and water molecules are small. With 200 mol/L each partner would have a space of $1/(200 \times 6.022 \times 10^{23})$ L, which is 8.3 cubic ångströms. That is a cube with an edge of 2.0 Å. Not even one water molecule fits into it. So no solution can do what the rope does.
 :::

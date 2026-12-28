@@ -22,7 +22,7 @@ chbFigure("core-from-the-rest", (function () {
       var foot = 232, unit = 2, core = unit * v.share, fill = unit * m.left, bad = m.iron > 100, hex = bad ? BAD : IRON;
       // left: 100 kg of the Earth as a column of 200 units, with the core at the foot; beside it the iron that is left for the core
       out += box(24, foot - 200, 74, 200 - core, ROCK, 0.18) + box(24, foot - core, 74, core, IRON, 0.18);
-      out += text("lab", 61, foot - 200 + 24, vi ? "lớp phủ" : "mantle") + text("lab", 61, foot - core / 2 + 4, vi ? "lõi" : "core");
+      out += text("lab", 61, foot - 200 + 24, vi ? "lớp manti" : "mantle") + text("lab", 61, foot - core / 2 + 4, vi ? "lõi" : "core");
       out += line(98, foot - core, 196, foot - core, ink(IRON), true) + box(118, foot - fill, 60, fill, hex, 0.62);
       out += text("lab", 148, foot - Math.max(fill, core) - 24, vi ? "sắt còn lại" : "iron left") + text("lab", 148, foot - Math.max(fill, core) - 8, vi ? "cho lõi" : "for the core");
       out += text("lab", 61, 250, vi ? "100 kg Trái Đất" : "100 kg of Earth");

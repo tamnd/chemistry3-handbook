@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-01-two-tops from figs/E4/e4-01-earth.py, function two_tops; fig:wtc-two-tops -->
-<metadata id="m3-figure">{"name": "e4-01-two-tops", "source": "figs/E4/e4-01-earth.py", "function": "two_tops", "labels": ["fig:wtc-two-tops"], "sha256": "05819c58498f7a4c07ee771fb15f9501d4a83ae60c564567bc2389d012b02c66", "kind": "drawing", "alt": "Two balls of the same size on an axis. The left one is of one green material, and a short arrow shows that it turns slowly; its number is 0.4. The right one is pale outside with a violet heavy centre, and a longer arrow shows that it turns faster; its number is 0.3307. The same push arrow runs along the front of both."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-two-tops", "source": "figs/E4/e4-01-earth.py", "function": "two_tops", "labels": ["fig:wtc-two-tops"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "Two balls of the same size on an axis. The left one is of one green material, and a short arrow shows that it turns slowly; its number is 0.4. The right one is pale outside with a violet heavy centre, and a longer arrow shows that it turns faster; its number is 0.3307. The same push arrow runs along the front of both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

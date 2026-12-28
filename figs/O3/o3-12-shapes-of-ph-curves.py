@@ -24,4 +24,4 @@ def shapes_of_ph_curves(c):
             words(c, *at(6.4, -8.8), "p$K_\\mathrm{a}$ 4", "mutedtext", pos="right")
             c.segment(at(4.2, -8.8), at(6.1, -8.8), color=GREY, width=0.5)
     words(c, 0.2, 5.4, "$\\lg k$", pos="right")
-    model(c, 13.4, 0.25)
+    model(c, 11.1, 0.25)

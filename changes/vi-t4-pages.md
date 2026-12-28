@@ -1,0 +1,1 @@
+- Added: the front pages and the back pages of T4 in Vietnamese ("Hoá học công nghiệp"), with six figures. With them the whole volume has its text in Vietnamese.

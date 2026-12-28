@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.84pt" height="255.67pt" viewBox="0 0 371.84 255.67">
 <!-- figure e4-02-ladder-of-oxides from figs/E4/e4-02-ladder.py, function ladder; fig:gds-ladder -->
-<metadata id="m3-figure">{"name": "e4-02-ladder-of-oxides", "source": "figs/E4/e4-02-ladder.py", "function": "ladder", "labels": ["fig:gds-ladder"], "sha256": "e99540e7904eb05ea5bd644c1cd5a18266b39c0f23bd8049ecffc97c75e952a8", "kind": "graph", "alt": "A ladder of seventeen oxides from calcium oxide at minus 603 kilojoules for one mole of oxygen atoms up to mercury oxide at minus 58. Iron is the violet line at minus 245. Above it stand cobalt, nickel, lead, copper and mercury, below it eleven metals."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-ladder-of-oxides", "source": "figs/E4/e4-02-ladder.py", "function": "ladder", "labels": ["fig:gds-ladder"], "sha256": "6751258304a39dac7117234ab5cc12403f6353adbdbc9c346a3ab48554b1fdc3", "kind": "graph", "alt": "A ladder of seventeen oxides from calcium oxide at minus 603 kilojoules for one mole of oxygen atoms up to mercury oxide at minus 59. Iron is the violet line at minus 245. Above it stand cobalt, nickel, lead, copper and mercury, below it eleven metals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

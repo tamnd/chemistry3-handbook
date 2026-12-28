@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e4-01-check-which-planet-is-hollow from figs/E4/e4-01-earth.py, function check_hollow; fig:wtc-check-hollow -->
-<metadata id="m3-figure">{"name": "e4-01-check-which-planet-is-hollow", "source": "figs/E4/e4-01-earth.py", "function": "check_hollow", "labels": ["fig:wtc-check-hollow"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "drawing", "alt": "Three balls A, B and C, drawn to scale, with their numbers. A: 2.0 times ten to the 24 kilograms, 4500 kilometres. B: 2.9 times ten to the 24 kilograms, 6200 kilometres. C: 0.6 times ten to the 24 kilograms, 4200 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-check-which-planet-is-hollow", "source": "figs/E4/e4-01-earth.py", "function": "check_hollow", "labels": ["fig:wtc-check-hollow"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "Three balls A, B and C, drawn to scale, with their numbers. A: 2.0 times ten to the 24 kilograms, 4500 kilometres. B: 2.9 times ten to the 24 kilograms, 6200 kilometres. C: 0.6 times ten to the 24 kilograms, 4200 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

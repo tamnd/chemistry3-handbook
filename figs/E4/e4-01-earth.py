@@ -249,7 +249,7 @@ def waves(c):
     left(c, 0.1, 5.9, "S waves:", colour=WRONG)
     left(c, 0.1, 5.45, "to the side", colour=WRONG)
     left(c, 0.1, 1.6, ["through solid", "only"], colour=WRONG)
-    words(c, x - 1.05, y - 0.85, ["liquid", "core"])
+    words(c, x - 1.05, y - 0.85, ["liquid", "core{}"])
     says(c, 13.35, 0.25, "drawn, not computed")
 
 
