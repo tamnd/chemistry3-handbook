@@ -7,6 +7,6 @@ year: 2026
 url: https://docs.lammps.org/Howto_tip3p.html
 accessed: 2026-12-28
 open: true
-note: The table of the page has the original model of 1983: charges of -0.834 on O and 0.417 on each H, a bond of 0.9572 angstrom, an angle of 104.52 degrees, and the size and depth of the pair of two oxygen atoms.
+note: The table of the page has the original model of 1983, with charges of -0.834 on O and 0.417 on each H, a bond of 0.9572 angstrom, an angle of 104.52 degrees, and the size and depth of the pair of two oxygen atoms.
 uses:
   Q2/09: "The three charges and the shape of the water model TIP3P."

@@ -4,11 +4,11 @@ title: Stretch, bend, twist
 
 Butane has 14 atoms, so its energy depends on 36 numbers. Nobody can draw a curve over 36 numbers. But a chemist does not look at 36 numbers. A chemist looks at bonds, angles between bonds, and bonds that turn. Can we give each of them its own small curve, and add up?
 
-::: figure fig:spr-terms-butane {fig=q2-09-terms-on-one-molecule width=0.9}
+This is the plan of nearly every force field (@fig:spr-terms-butane). It is a plan and no law of nature. We test it on small molecules, one term at a time. In this section we take the first three terms, and the far pairs come in the next one.
+
+::: figure fig:spr-terms-butane {fig=q2-09-terms-on-one-molecule width=1}
 Four kinds of terms in one shape of butane: the stretch of a bond, the bend of an angle, the twist about a bond, and a pair of atoms that share no bond. The two hydrogen atoms of this pair are 232 pm apart. The shape is computed with GFN2-xTB.
 :::
-
-This is the plan of nearly every force field (@fig:spr-terms-butane). It is a plan and no law of nature. We test it on small molecules, one term at a time. In this section we take the first three terms, and the far pairs come in the next one.
 
 ## A spring for a bond {#sec:spr-stretch}
 
@@ -24,11 +24,11 @@ How good is it? At 158 pm you cannot see a difference. At 183 pm the spring says
 
 An angle gets the same treatment. For the angle of the three carbon atoms in propane, the best fit has $\theta_0 = 111.8°$ and $k_\theta = 0.0935$ kJ/mol for each square degree.
 
+@fig:spr-scale puts the three motions side by side, each with the same energy to spend. With 10 kJ/mol a bond gets 9 pm longer, and this is 6 % of its length. An angle opens by 10°. A twist goes 49°, most of the way to the top of its hill. So bonds are stiff, angles are softer, and twists are soft. *The shape of a molecule is mostly a matter of its twists.*
+
 ::: figure fig:spr-scale {fig=q2-09-stretch-bend-twist-scale width=1}
 What 10 kJ/mol do. Left: the CC bond of ethane. Middle: the CCC angle of propane. Right: the twist of ethane. The constants were fitted to our own points from GFN2-xTB.
 :::
-
-@fig:spr-scale puts the three motions side by side, each with the same energy to spend. With 10 kJ/mol a bond gets 9 pm longer, and this is 6 % of its length. An angle opens by 10°. A twist goes 49°, most of the way to the top of its hill. So bonds are stiff, angles are softer, and twists are soft. *The shape of a molecule is mostly a matter of its twists.*
 
 ::: remark rem:spr-half (Is there a half in front?)
 Some programs write $k_r(r-r_0)^2$, and others $\tfrac12k_r(r-r_0)^2$. The first $k_r$ is half of the second one. If you copy a constant from one program into the other, all bonds get twice too stiff or too soft, and no program will complain. Look at the formula before you copy a number. In this chapter there is no half in front of the springs.
@@ -71,9 +71,12 @@ Can three heights follow the curve of a real molecule? Let us take butane and th
 GFN2-xTB gives these energies above the anti shape: 20.69 kJ/mol at 0°, 2.87 at 60° and 10.74 at 120°. Which three heights fit?
 
 *Put in the angles.* At 0° the cosines are 1, 1 and 1. The second part vanishes, and the two others are full. At 60° they are ½, −½ and −1. At 120° they are −½, −½ and 1. So
+<!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
 $$ V_1 + V_3 = 20.69, \qquad \tfrac34V_1 + \tfrac34V_2 = 2.87, \qquad \tfrac14V_1 + \tfrac34V_2 + V_3 = 10.74 . $$
 
+<!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
 *Solve.* The second line gives $V_2 = 3.83 - V_1$, and the first gives $V_3 = 20.69 - V_1$. Put both into the third line: $\tfrac14V_1 + 2.87 - \tfrac34V_1 + 20.69 - V_1 = 10.74$. So $1.5\,V_1 = 12.82$, and
+<!-- chb:allow U003 the numbers are in kJ/mol, as the first line of the example says -->
 $$ V_1 = 8.55, \qquad V_2 = -4.72, \qquad V_3 = 12.14 \text{ kJ/mol}. $$
 
 *Look back.* Three numbers always go through three points, so this is no test. Try an angle that we did not use. At 90° the cosines are 0, −1 and 0, and @eq:spr-twist gives $4.27 - 4.72 + 6.07 = 5.62$ kJ/mol. The program has 5.41. The error is 0.2 kJ/mol, and we did not put this point in.
@@ -102,6 +105,7 @@ The listing is @eq:spr-twist, word for word. The first line changes degrees into
 
 ::: law law:spr-terms (The energy of a force field) {lean="none: a chosen form, and no statement that follows from another one"}
 For one mole of a molecule,
+<!-- chb:allow U004 the argument of the cosine ends before the bracket -->
 $$ E = \sum_\text{bonds}k_r(r-r_0)^2 + \sum_\text{angles}k_\theta(\theta-\theta_0)^2 + \sum_\text{twists}\sum_{n=1}^{3}\tfrac12V_n(1\pm\cos n\varphi) + N_\mathrm{A}\sum_{i<j}u_{ij}. $$ {#eq:spr-terms}
 The last sum goes over the pairs of atoms that are not near neighbours in the molecule. Section 3 says what $u_{ij}$ is and which pairs count. Each kind of bond, angle and twist has its own constants.
 :::
@@ -131,7 +135,7 @@ Here is the sum of MMFF94 for butane, always minus the value of the anti shape, 
 
 Table: Three shapes of butane by MMFF94, with the parts of the sum.
 
-What pays for each shape? At 120° it is the twist. At 0° the largest part is the *bend*. The two ends are in each other's way, so the molecule opens its angles, and this costs 9.8 kJ/mol. The push that remains is only 4.2.
+What pays for each shape? At 120° it is the twist. At 0° the largest part is the *bend*. The two ends are in each other's way, so the molecule opens its angles, and this costs 9.8 kJ/mol. The push that remains is only 4.2 (@fig:spr-by-terms).
 
 *Look back.* Does this mean that the hill at 0° *is* a bend? No. Another force field with other constants can share the same hill in another way. The sum can be compared with a measurement. A part cannot.
 :::

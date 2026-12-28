@@ -15,11 +15,11 @@ One turn of a run. The first run of this chapter goes round 1000 times.
 :::
 
 ::: definition def:spr-molecular-dynamics (Molecular dynamics) {concept=molecular-dynamics lean="none: a name for a way to compute"}
-*Molecular dynamics* moves the atoms of a model by the laws of mechanics. From the places it computes the forces, from the forces the places a short time later, and so on. A list of the places at many moments is called a *trajectory*.
+**Molecular dynamics** moves the atoms of a model by the laws of mechanics. From the places it computes the forces, from the forces the places a short time later, and so on. A list of the places at many moments is called a *trajectory*.
 :::
 
 ::: definition def:spr-time-step (Time step) {concept=time-step lean="none: a name"}
-The *time step* $\Delta t$ is the time between one computation of the forces and the next.
+The **time step** $\Delta t$ is the time between one computation of the forces and the next.
 :::
 
 Here is a set of units that makes the numbers small: nanometres, picoseconds, grams per mole, and kilojoules per mole. They fit together without a factor, because 1 g/mol times (1 nm/ps)² is 1 kJ/mol. A speed of 1 nm/ps is 1000 m/s.
@@ -30,7 +30,9 @@ Two argon atoms rest at a distance of 0.45 nm. The lowest point of their energy 
 
 ::: example ex:spr-two-balls (Two steps for two balls)
 We follow only the distance $r$. A push that drives the balls apart counts as positive. From the slope of @eq:spr-pair the push is
+<!-- chb:allow U003 F is a force here, and the energies are for one mole -->
 $$ F(r) = \frac{24\varepsilon_\mathrm{LJ}}{r}\left[2\left(\frac{\sigma_\mathrm{LJ}}{r}\right)^{12} - \left(\frac{\sigma_\mathrm{LJ}}{r}\right)^{6}\right]. $$ {#eq:spr-push}
+<!-- chb:allow U003 F is a force and a the change of a speed in a time, with m in g/mol -->
 Each ball feels it, one to the left and one to the right. So the speed of the *distance* changes by $a = 2F/m$ in each picosecond, with $m = 39.95$ g/mol.
 
 *Start.* At 0.4500 nm the push is −6.42 kJ/mol for each nanometre, so $a = -0.321$ nm/ps². The speed is zero.
@@ -42,21 +44,21 @@ Each ball feels it, one to the left and one to the right. So the speed of the *d
 *Look back.* The balls come nearer, faster and faster, as they should. After two steps the speed of the distance is 65 m/s. The energy tells you if the steps were good: at the start it was −0.665 kJ/mol, and now it is the same to the third decimal. In the paper lab you go on until the balls meet and bounce.
 :::
 
+@fig:spr-by-hand holds all that a run ever writes down. A run of a big program does the same with more balls.
+
 ::: figure fig:spr-by-hand {fig=q2-09-two-balls-by-hand width=1}
 The two steps of the example, with all numbers.
 :::
-
-@fig:spr-by-hand holds all that a run ever writes down. A run of a big program does the same with more balls.
 
 ## Why the mean of two pushes? {#sec:spr-mean}
 
 In the example we took the *mean* of the old and the new push for the speed. The simple rule of F1 (@sec:num-one-step) takes the old push for the whole step. It would save us nothing, since the new push is needed for the next step anyway. But what do we gain?
 
+The change of the speed is the area under the push. The simple rule draws a block, and the better rule a block with a sloping top (@fig:spr-mean-push). The second area is nearer to the true one. In a single short step the difference is small. Over many steps it is all that matters, as @fig:spr-valley shows.
+
 ::: figure fig:spr-mean-push {fig=q2-09-leap-with-the-mean-force width=1}
 A ball in a valley, with one step that is much too long. The black line is the true push during the step. The red area is what a rule takes for it.
 :::
-
-The change of the speed is the area under the push. The simple rule draws a block, and the better rule a block with a sloping top (@fig:spr-mean-push). The second area is nearer to the true one. In a single short step the difference is small. Over many steps it is all that matters, as @fig:spr-valley shows.
 
 ::: figure fig:spr-valley {fig=q2-09-ball-in-a-valley-energy width=1}
 A ball that swings in a valley, computed with 40 steps for each swing. The energy should stay at 1.
@@ -64,8 +66,9 @@ A ball that swings in a valley, computed with 40 steps for each swing. The energ
 
 With the simple rule the ball gains energy in each step, for no reason in the world. After two swings it has seven times what it had. With the better rule the energy stays within one percent.
 
-::: law law:spr-verlet (The step of Verlet) {lean="none: a rule for a program; what it keeps is derived for one valley"}
+::: law law:spr-verlet (The step of Verlet) {evidence=lab:spr-two-balls lean="none: a rule for a program; what it keeps is derived for one valley"}
 For a ball with the mass $m$, the place $x$, the speed $v$ and the force $F$, one step of the time $\Delta t$ is
+<!-- chb:allow U003 x is a place, v a speed and F a force here -->
 $$ x_\mathrm{new} = x + v\,\Delta t + \frac{F}{2m}\Delta t^2, \qquad v_\mathrm{new} = v + \frac{F + F_\mathrm{new}}{2m}\,\Delta t . $$ {#eq:spr-verlet}
 $F_\mathrm{new}$ is the force at the new places. All balls get their new places before any new force is computed.
 :::
@@ -75,16 +78,20 @@ The rule has the name of Verlet, who used a form of it for argon in 1967 [@verle
 ::: derivation der:spr-second-order (The error goes with the square of the step) {lean="none: two lines of algebra for one valley"}
 Take a ball in a valley $\tfrac12k_\mathrm{s}x^2$. Measure $x$ and $v$ so that its energy is $x^2 + v^2$, and the time so that the force changes the speed by $-x$. A swing then takes the time $2\pi$. Call the step $h$.
 
+<!-- chb:allow U003 x, v and h are pure numbers in this derivation -->
 1. *The simple rule.* $x_\mathrm{new} = x + hv$ and $v_\mathrm{new} = v - hx$. Square both and add. The mixed terms cancel, and
+<!-- chb:allow U003 x, v and h are pure numbers in this derivation -->
 $$ x_\mathrm{new}^2 + v_\mathrm{new}^2 = (1 + h^2)(x^2 + v^2). $$ {#eq:spr-simple-grows}
 Each step makes the energy larger by the same factor. It can only grow.
 
 2. *The better rule.* Put the force $-x$ into @eq:spr-verlet:
+<!-- chb:allow U003 x, v and h are pure numbers in this derivation -->
 $$ x_\mathrm{new} = (1 - \tfrac12h^2)\,x + hv, \qquad v_\mathrm{new} = (1-\tfrac12h^2)\,v - h(1-\tfrac14h^2)\,x. $$
+<!-- chb:allow U003 x, v and h are pure numbers in this derivation -->
 Square both, multiply the first square by $(1-\tfrac14h^2)$, and add. The mixed terms cancel again. The factor in front of both squares is $(1-\tfrac12h^2)^2 + h^2(1-\tfrac14h^2) = 1$. So
 $$ v^2 + (1-\tfrac14h^2)\,x^2 \ \text{ stays the same in each step.} $$ {#eq:spr-kept}
 
-3. This is not quite the energy. The difference is $\tfrac14h^2x^2$. So the energy goes up and down with the swing by at most $h^2/4$ of itself, and it comes back. The step twice as long makes this error four times as large.
+3. This is nearly the energy, and the difference is $\tfrac14h^2x^2$. So the energy goes up and down with the swing by at most $h^2/4$ of itself, and it comes back. The step twice as long makes this error four times as large.
 :::
 
 Step 1 explains the 7 of @fig:spr-valley. With 40 steps in a swing $h = 2\pi/40 = 0.157$, and $(1 + 0.157^2)^{80} = 7.0$. Step 3 explains the flat line: $h^2/4$ is 0.6 %.
@@ -95,17 +102,17 @@ Step 1 explains the 7 of @fig:spr-valley. With 40 steps in a swing $h = 2\pi/40 
 
 Now 108 balls. If the box had hard walls, four of five balls would sit beside a wall, and we would learn about walls (@sec:spr-small). There is a trick against it. Put copies of the box on all sides, all with the same balls in the same places (@fig:spr-copies). When a ball leaves at the right, its copy comes in at the left.
 
-::: figure fig:spr-copies {fig=q2-09-copies-at-the-walls width=0.95}
+::: figure fig:spr-copies {fig=q2-09-copies-at-the-walls width=1}
 A flat box and its eight copies, drawn. The red ball crosses the right wall. In each copy the same thing happens, so a red ball comes in at the left.
 :::
 
 ::: definition def:spr-periodic (Periodic boundary condition) {concept=periodic-boundary-condition lean="none: a rule for the edge of a box"}
-Under a *periodic boundary condition* the box is surrounded by copies of itself. What goes out on one side comes in on the opposite one. The box has no wall and no centre.
+Under a **periodic boundary condition** the box is surrounded by copies of itself. What goes out on one side comes in on the opposite one. The box has no wall and no centre.
 :::
 
 How far apart are two balls now? There is one distance inside the box, and there are others through the walls (@fig:spr-nearest). We take the shortest.
 
-::: figure fig:spr-nearest {fig=q2-09-nearest-copy width=0.9}
+::: figure fig:spr-nearest {fig=q2-09-nearest-copy width=1}
 Two balls, drawn in a flat box. Inside the box they are 0.7 of the side apart. Through the wall it is only 0.3.
 :::
 
@@ -279,11 +286,11 @@ From 2.5 to 5 fs the error becomes 4.0 times as large, and from 5 to 10 fs 3.9 t
 *Look back.* From 40 to 60 fs the square would give a factor of 2.3, and we see 6.6. So the rule of the square is at its end there. This is how you prove that a step is short enough: make it half as long, and look if the error falls to a quarter.
 :::
 
+@fig:spr-square has the simple rule, too. At 1.25 fs it is worse than the better rule at 40 fs. The two rules cost the same.
+
 ::: figure fig:spr-square {fig=q2-09-error-falls-as-the-square width=1}
 The error of the total energy against the step, both axes in powers of ten, own runs. For the simple rule it is the growth over 1 ps, for the better rule the spread over 10 ps.
 :::
-
-@fig:spr-square has the simple rule, too. At 1.25 fs it is worse than the better rule at 40 fs. The two rules cost the same.
 
 Must you try steps for each new system? A first guess comes from the fastest motion in it.
 
@@ -297,10 +304,12 @@ Must you try steps for each new system? A first guess comes from the fastest mot
 ::: example ex:spr-fastest-wave (Three waves and their periods)
 An OH bond stretches at about 3700 cm⁻¹, a CC bond at about 1000, and a twist at about 100. What are the periods?
 
+<!-- chb:allow U003, U008 the unit s stands after the number, and four digits are enough here -->
 $1/(2.998\times10^{10}\ \mathrm{cm/s}\times3700\ \mathrm{cm^{-1}}) = 9.0\times10^{-15}$ s. This is 9.0 fs. The CC bond has 33 fs and the twist 334 fs.
 
 So a molecule with a hydrogen atom needs a step of less than 1 fs. All the slow twists have to wait for the one bond that shakes fastest.
 
+<!-- chb:allow U003 h is the step here, and not the constant of Planck -->
 *Look back.* A tenth of a period is $h = 0.63$ in @der:spr-second-order. The energy of this vibration then goes up and down by up to 10 % of itself. With a twentieth it is 2.5 %. A tenth is an upper end, and not a comfortable place. If the bonds are stiff, as in TIP3P, the fastest wave is gone and the step can be longer.
 :::
 

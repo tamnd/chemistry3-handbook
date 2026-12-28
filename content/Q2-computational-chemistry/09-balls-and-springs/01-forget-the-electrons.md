@@ -9,7 +9,7 @@ You want to know how a drop of liquid argon looks from inside. Ten thousand atom
 We can measure the price for small molecules and look how it grows. We took straight chains of carbon atoms with their hydrogen atoms: methane, ethane, and so on. For each we asked three programs for one energy and its slopes, on one thread of an ordinary server (@fig:spr-price).
 
 ::: figure fig:spr-price {fig=q2-09-price-of-ten-thousand width=1}
-The time for one energy with its slopes against the number of atoms, our own runs. Both axes go in powers of ten. Each line goes through the points and then on to 10,000 atoms. For GFN2-xTB and MMFF94 it uses only the molecules with 50 atoms or more. The dashed part of a line is a guess, because nobody has run it.
+The time for one energy with its slopes against the number of atoms, our own runs. Both axes go in powers of ten. Each line goes through the points and then on to 10,000 atoms. For GFN2-xTB and MMFF94 it uses only the molecules with 50 atoms or more. The dashed part of a line is a guess, because we did not run it.
 :::
 
 Take butane, with 14 atoms. The density functional B3LYP with the set def2-SVP needed about a minute. The quick method GFN2-xTB [@bannwarth2019], which Chapter 7 uses for its many shapes, needed less than a tenth of a second. The third program has no electrons. It is MMFF94, a sum of springs and pairs [@tosco2014], and it needed less than a ten-thousandth of a second.
@@ -31,7 +31,7 @@ Do not take these numbers for more than they are. The server had other work, the
 What did the electrons do for us in Chapters 4 to 7? For each place of the nuclei they gave one number, the energy. And the energy had a slope, which pushed the nuclei. *The nuclei never asked where the number came from.* If somebody gives you a formula with nearly the same numbers, the nuclei do nearly the same.
 
 ::: definition def:spr-force-field (Force field) {concept=force-field lean="none: a name for a formula with a table"}
-A *force field* is a formula that gives an energy for the places of the atoms, together with the table of the constants in it. It has no electrons. The constants are fitted to measured values or to calculations with electrons.
+A **force field** is a formula that gives an energy for the places of the atoms, together with the table of the constants in it. It has no electrons. The constants are fitted to measured values or to calculations with electrons.
 :::
 
 The word has nothing to do with a field in space. It means that you get the force on each atom from it, as the slope of the energy.

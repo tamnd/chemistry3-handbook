@@ -8,7 +8,7 @@ Two argon atoms share no bond, and still a cold box of them becomes a liquid. A 
 
 P6 had this rule for argon, and we take it over. There the two constants had the index p. Programs and papers write LJ, after the physicist Lennard-Jones, and so do we from here on.
 
-::: law law:spr-pair (The energy of a far pair) {lean="none: a chosen form, fitted to measured values"}
+::: law law:spr-pair (The energy of a far pair) {evidence=lab:spr-is-it-argon lean="none: a chosen form, fitted to measured values"}
 Two atoms at the distance $r$ that share no bond have the energy
 $$ u(r) = 4\varepsilon_\mathrm{LJ}\left[\left(\frac{\sigma_\mathrm{LJ}}{r}\right)^{12} - \left(\frac{\sigma_\mathrm{LJ}}{r}\right)^{6}\right]. $$ {#eq:spr-pair}
 The *size* $\sigma_\mathrm{LJ}$ is the distance at which the energy is zero, and the *depth* $\varepsilon_\mathrm{LJ}$ is how far the lowest point lies under zero. If the atoms carry charges, the energy of the charges is added.
@@ -39,7 +39,7 @@ In argon every pair counts. In a chain this would be nonsense. Two bonded carbon
 
 So a force field leaves out the pairs with one bond or two bonds between them (@fig:spr-count-half). With three bonds between them the two atoms are the ends of a twist, and the cosines have a part of their energy. Many force fields count such a pair, but only in part, for example with one half. With four bonds or more the pair counts in full.
 
-::: figure fig:spr-count-half {fig=q2-09-one-two-three-four width=0.9}
+::: figure fig:spr-count-half {fig=q2-09-one-two-three-four width=1}
 A chain of five atoms and the pairs of atom 1. The part for the pair 1 and 4 is a choice of the force field.
 :::
 
@@ -63,19 +63,19 @@ In a program the count is one small sign. The loop runs over all $i$, and inside
 
 In water the atoms are not neutral. The oxygen atom has more than its share of the electrons. A force field puts a fixed charge on each atom, and two charges have the energy of Coulomb, $q_1q_2/(4\pi\varepsilon_0r)$. With $r$ in pm and charges in units of the proton this is $138{,}935\,q_1q_2/r$ kJ/mol.
 
+@fig:spr-water has a well-known model with the name TIP3P. Its molecule is stiff: no stretch, no bend. It has only three charges and one pair term, on the oxygen atom. You can compute its dipole moment. Along the middle line the two hydrogen atoms lie $95.72\times\cos 52.26° = 58.6$ pm in front of the oxygen atom. So the moment is $2\times0.417\times58.6 = 48.9$ proton charges times pm, or 2.35 D. A free molecule has 1.85 D.
+
 ::: figure fig:spr-water {fig=q2-09-charges-on-a-rigid-water width=1}
 Left: TIP3P, a water molecule of three charges [@jorgensen1983] with the numbers of [@lammpstip3p2026]. Right: the dipole moment that these charges make, and the measured one of a molecule in the gas [@cccbdb2022].
 :::
 
-@fig:spr-water has a well-known model with the name TIP3P. Its molecule is stiff: no stretch, no bend. It has only three charges and one pair term, on the oxygen atom. You can compute its dipole moment. Along the middle line the two hydrogen atoms lie $95.72\times\cos 52.26° = 58.6$ pm in front of the oxygen atom. So the moment is $2\times0.417\times58.6 = 48.9$ proton charges times pm, or 2.35 D. A free molecule has 1.85 D.
-
 Is this a bad fit? No, it was made for the *liquid*. There each molecule has neighbours that pull at its electrons, and its charges are stronger than in the gas. A fixed charge cannot grow when neighbours come. So the makers put the stronger charge in from the start. The price is that the model is wrong for a molecule by itself.
+
+@fig:spr-far-pull shows how differently the two pulls end. Double the distance, and the pull of two argon atoms falls to a 64th. The energy of two charges falls to a half. At 3.2 nm two charges of 0.4 still have 7 kJ/mol. The argon atoms have some millionths. So a program may forget argon atoms that are 0.8 nm away, and it may *not* do the same with charges. Programs for water have special sums for this, and Q5 explains them.
 
 ::: figure fig:spr-far-pull {fig=q2-09-far-pull-of-charges width=1}
 The size of the energy against the distance: two charges of +0.4 and −0.4, and the pull of two argon atoms. Both axes go in powers, so each step to the right doubles the distance.
 :::
-
-@fig:spr-far-pull shows how differently the two pulls end. Double the distance, and the pull of two argon atoms falls to a 64th. The energy of two charges falls to a half. At 3.2 nm two charges of 0.4 still have 7 kJ/mol. The argon atoms have some millionths. So a program may forget argon atoms that are 0.8 nm away, and it may *not* do the same with charges. Programs for water have special sums for this, and Q5 explains them.
 
 ```go file=examples/Q2/field/field.go region=charges
 // Coulomb is the energy of two charges of a proton at 1 pm, in kJ/mol.

@@ -39,6 +39,10 @@ title: Solutions
 
 ## First steps
 
+::: answer exr:spr-rahmans-pairs
+*(a)* 372,816 pairs, 65 times as many. *(b)* 19,900 pairs, 5 % of all. *(c)* 3.44 nm. *(d)* By 100, and with the list by 10.
+:::
+
 ::: solution exr:spr-rahmans-pairs
 *(a)* $864\times863/2 = 372{,}816$. This is 65 times as many as 5778, for 8 times as many balls.
 
@@ -49,12 +53,20 @@ title: Solutions
 *(d)* With all pairs the work grows by a factor of 100. With the list each ball still has 46 near ones, so it grows by a factor of 10. (To make the list takes some work too.)
 :::
 
+::: answer exr:spr-price-of-a-shape
+*(a)* 1.8, 2.5 and 3.1 kJ/mol. *(b)* At 5.9°. *(c)* 7.4 kJ/mol, three times $RT$, and no surprise.
+:::
+
 ::: solution exr:spr-price-of-a-shape
 *(a)* The bond is 3.7 pm too long, and this costs $0.131\times3.7^2 = 1.8$ kJ/mol. The angle is 5.2° too wide, $0.0935\times5.2^2 = 2.5$ kJ/mol. The twist costs $\tfrac12\times12.25\times(1+\cos120°) = 3.1$ kJ/mol.
 
 *(b)* The bond costs $0.131\times25 = 3.3$ kJ/mol. The angle pays the same at $\sqrt{3.3/0.0935} = 5.9$°.
 
 *(c)* The sum is 7.4 kJ/mol, and $RT$ is 2.5. So it is three times $RT$, for three motions. In a warm gas many molecules have as much, and nobody should be surprised.
+:::
+
+::: answer exr:spr-flat-ring
+*(a)* The bends and the twists. *(b)* 38 kJ/mol. *(c)* 74 kJ/mol. *(d)* Of both, and more of the twists.
 :::
 
 ::: solution exr:spr-flat-ring
@@ -67,6 +79,10 @@ title: Solutions
 *(d)* Of both. In the chair the twists sit in their valleys, and the angles are close to rest. The larger gain comes from the twists.
 :::
 
+::: answer exr:spr-three-waves
+*(a)* 11.1, 19.6 and 167 fs, so steps of 1.1, 2.0 and 17 fs. *(b)* 1.4 times. *(c)* 17 minutes. *(d)* About two times.
+:::
+
 ::: solution exr:spr-three-waves
 *(a)* 11.1 fs, 19.6 fs and 167 fs. The longest steps are 1.1, 2.0 and 17 fs.
 
@@ -75,6 +91,10 @@ title: Solutions
 *(c)* A million steps. With a millisecond each it takes 1000 s, or 17 minutes.
 
 *(d)* The next fastest wave decides, and the step can be about two times as long. The run can no longer tell anything about the CH stretch, for example its line in the spectrum.
+:::
+
+::: answer exr:spr-all-alike
+*(a)* 1.25 and 134.8 kJ/mol. *(b)* 101 K. *(c)* 100.1 K. *(d)* They are spread like the curve of Maxwell.
 :::
 
 ::: solution exr:spr-all-alike
@@ -89,6 +109,10 @@ title: Solutions
 
 ## Two ideas at once
 
+::: answer exr:spr-guess-three-errors
+*(a)* 1.2, 0.5 and 5.2 kJ/mol, all too high. *(b)* 39 % and 35 %. *(c)* Eight times too slow. *(d)* Good for the shares, poor for the speed.
+:::
+
 ::: solution exr:spr-guess-three-errors
 *(a)* For the hill of ethane it is 1.2 too high, for the gauche valley 0.5 too high, and for the hill of butane at 0° 5.2 too high.
 
@@ -97,6 +121,10 @@ title: Solutions
 *(c)* $\mathrm{e}^{5.2/2.478} = 8$. The turn over this hill would be eight times too slow.
 
 *(d)* Good for the question which shape there is, and how much of it. Poor for the question how fast it turns over the highest hill.
+:::
+
+::: answer exr:spr-push-from-the-curve
+*(b)* At $1.244\,\sigma$, for argon 0.434 nm. *(c)* −6.74 kJ/mol for each nanometre. *(d)* At the lowest energy there is no force.
 :::
 
 ::: solution exr:spr-push-from-the-curve
@@ -109,6 +137,10 @@ title: Solutions
 *(d)* At the lowest energy, 0.391 nm, the slope is zero, so there is no force. The strongest pull is farther out, where the curve is steepest.
 :::
 
+::: answer exr:spr-floor-of-the-valley
+*(b)* $k = 72\varepsilon/r^2$ at $r = 2^{1/6}\sigma$. *(c)* 461 kJ/(mol nm²) and 1.31 ps.
+:::
+
 ::: solution exr:spr-floor-of-the-valley
 *(a)* The push is zero when $2(\sigma/r)^{12} = (\sigma/r)^6$, so $(\sigma/r)^6 = \tfrac12$ and $r = 2^{1/6}\sigma$. The energy there is $4\varepsilon(\tfrac14 - \tfrac12) = -\varepsilon$.
 
@@ -119,6 +151,10 @@ title: Solutions
 *(d)* The balls in the box do not stay at the floor. They hit each other with much energy, and there the wall is far steeper than the floor. A collision is over in a small part of the period.
 :::
 
+::: answer exr:spr-weak-charges
+*(a)* 1.42 nm. *(b)* 13.9 nm. *(c)* No, 1.4 kJ/mol are left at 1 nm.
+:::
+
 ::: solution exr:spr-weak-charges
 *(a)* $1.389/r = 0.981$ gives $r = 1.42$ nm. At this distance the pull of two argon atoms is as good as zero.
 
@@ -127,6 +163,10 @@ title: Solutions
 *(c)* At 1 nm the pair still has 1.4 kJ/mol. All water molecules farther out would be forgotten, although each of them has a charge on each atom. So this rule is not allowed for charges, and special sums are needed.
 
 *(d)* Each molecule has plus and minus together. Seen from far away the two nearly cancel, and only the difference is left. It falls much faster than $1/r$.
+:::
+
+::: answer exr:spr-a-run-that-heats
+*(a)* Flat, with a small shaking. *(c)* Half the step. *(d)* 19 K. *(e)* It hides the fault.
 :::
 
 ::: solution exr:spr-a-run-that-heats
@@ -141,6 +181,10 @@ title: Solutions
 *(e)* The sick line is still there, and you have only hidden it. The heat goes in with each step and out with each setback. The box is then in no state that a liquid can have.
 :::
 
+::: answer exr:spr-two-programs
+*(a)* 13.1 and 6.55 kJ/mol. *(b)* 0.262 kJ/(mol pm²). *(c)* The wavenumber is too low by a factor of 1.41. *(d)* Compute one shape with both.
+:::
+
 ::: solution exr:spr-two-programs
 *(a)* A gives $0.131\times100 = 13.1$ kJ/mol, and B gives 6.55.
 
@@ -151,6 +195,10 @@ title: Solutions
 *(d)* Compute the energy of one molecule in one shape with both programs, and compare. This takes a minute, and it finds nearly every mistake of units and halves.
 :::
 
+::: answer exr:spr-is-the-twist-needed
+*(a)* 4.6 kJ/mol. *(b)* 14.9 kJ/mol. *(c)* It would spoil the liquid.
+:::
+
 ::: solution exr:spr-is-the-twist-needed
 *(a)* $16.6 - 12.0 = 4.6$ kJ/mol, less than a third.
 
@@ -159,6 +207,10 @@ title: Solutions
 *(c)* For one molecule this could work at one angle. But the same pairs act between two *different* molecules. With a stronger push the liquid would get a wrong density and a wrong heat of boiling.
 
 *(d)* The push of the far pairs has an energy already. So the twist term must be only the rest (@sec:spr-left).
+:::
+
+::: answer exr:spr-read-the-methods
+*(b)* The bonds with hydrogen were held stiff. *(d)* A long run makes the spread smaller, and not the error of the model.
 :::
 
 ::: solution exr:spr-read-the-methods

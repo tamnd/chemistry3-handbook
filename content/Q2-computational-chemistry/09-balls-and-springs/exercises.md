@@ -97,7 +97,7 @@ At the start of a run all 108 balls have the same speed, 250 m/s, in directions 
 ::: exercise exr:spr-weak-charges {level=2 kind=estimation}
 Two atoms carry the charges +0.1 and −0.1. In the units of this chapter their energy is $138.9\,q_1q_2/r$ kJ/mol, with $r$ in nm.
 
-*(a)* Guess first: at which distance is this as deep as the valley of the argon pair? Then compute it.
+*(a)* Guess first: at which distance is this as much as the depth of the valley of the argon pair? Then compute it.
 
 *(b)* At which distance has it fallen to 0.1 kJ/mol?
 
@@ -120,7 +120,7 @@ A colleague shows you @fig:spr-heats. Nobody touched the box, and it had the den
 *(e)* The colleague says: "I set the speeds back every half picosecond, so the temperature is fine." What do you say?
 :::
 
-::: figure fig:spr-heats {fig=q2-09-problem-a-run-that-heats width=0.85}
+::: figure fig:spr-heats {fig=q2-09-problem-a-run-that-heats width=1}
 The total energy of a box of 108 balls over one picosecond, own run.
 :::
 
