@@ -1,0 +1,14 @@
+key: rochester2015
+type: "article"
+authors: ["Johanna R. Rochester", "Ashley L. Bolden"]
+title: "Bisphenol S and F: A Systematic Review and Comparison of the Hormonal Activity of Bisphenol A Substitutes"
+journal: "Environmental Health Perspectives"
+volume: 123
+number: 7
+pages: "643-650"
+year: 2015
+doi: "10.1289/ehp.1408989"
+open: true
+note: "Read in the version of PubMed Central. 32 studies, 25 of them only in vitro. Public domain."
+uses:
+  T3/12: "What a review found, and could not find, about two substitutes."

@@ -19,7 +19,7 @@ Gọi nồng độ của các điện tích trên sợi là $c_\mathrm{X}$, và 
 Cả hai không thể cùng đúng. Lối thoát là một điện áp. Vài $\ce{K+}$ rời gel nhiều hơn mức cần, như trong @ex:wal-count, và gel hơi âm. Điện áp này giữ $\ce{K+}$ lại trong gel và chặn $\ce{Cl-}$ ở ngoài. Nó tăng cho đến khi cả hai ion đều nghỉ.
 
 ::: figure fig:wal-gel-in-salt {fig=p7-08-gel-in-salt width=1}
-Một khối gel có điện tích âm cố định, đặt trong nước mặn. Các sợi ở yên. Trong gel, ion potassium đông còn chloride hiếm, và tổng các điện tích bằng không ở cả hai bên. Số hạt là số chọn cho hình vẽ: 13 ion dương, 5 ion âm và 8 điện tích cố định trong gel, 8 và 8 ở bên ngoài.
+Một khối gel có điện tích âm cố định, đặt trong nước mặn. Các sợi ở yên. Trong gel, ion potassium đông còn chloride hiếm, và tổng các điện tích bằng 0 ở cả hai bên. Số hạt là số chọn cho hình vẽ: 13 ion dương, 5 ion âm và 8 điện tích cố định trong gel, 8 và 8 ở bên ngoài.
 :::
 
 ::: definition def:wal-donnan-equilibrium (Cân bằng Donnan) {lean="none: một định nghĩa"}
@@ -47,7 +47,7 @@ Hai điều kiện, hai nồng độ chưa biết. @fig:wal-products-are-equal g
 ::: derivation der:wal-donnan (Điện áp của một khối gel) {lean="none: hai cân bằng và một tổng điện tích, với dung dịch loãng"}
 *Điều cần tìm:* $\Delta\varphi$ và các nồng độ ở trong, từ $c$, $c_\mathrm{X}$ và $z_\mathrm{X}$.
 
-*Bên trong trung hoà.* Tổng mọi điện tích bằng không:
+*Bên trong trung hoà.* Tổng mọi điện tích bằng 0:
 $$ c_{\ce{K}}^\mathrm{in} - c_{\ce{Cl}}^\mathrm{in} + z_\mathrm{X}c_\mathrm{X} = 0. $$
 
 *Đưa hai cân bằng vào*, @eq:wal-two-ions:
@@ -78,7 +78,7 @@ Một khối gel có 0,10 mol/L điện tích âm cố định. Nó nằm trong 
 Cùng khối gel ấy mà ở chỗ nước loãng hơn có điện áp gấp năm lần. Nhiều người ngạc nhiên, vì "ít muối hơn" nghe như "ít tác dụng hơn". Nhưng cái đáng kể là tỉ số giữa điện tích cố định và muối. Nhiều muối thì che mất các sợi. Ít muối thì mỗi điện tích trên sợi chẳng còn mấy ai ngoài chính bạn đồng hành của nó.
 
 ::: figure fig:wal-donnan-dial {fig=p7-08-donnan-dial width=1 interactive=p7-donnan-dial}
-Điện áp của một khối gel có 0,10 mol/L điện tích âm cố định, vẽ theo lượng muối ở ngoài. Khi nhiều muối, nó gần bằng không. Khi ít muối, nó theo một đường thẳng, 59 mV cho mỗi hệ số mười. Tính cho 25 °C.
+Điện áp của một khối gel có 0,10 mol/L điện tích âm cố định, vẽ theo lượng muối ở ngoài. Khi nhiều muối, nó gần bằng 0. Khi ít muối, nó theo một đường thẳng, 59 mV cho mỗi hệ số mười. Tính cho 25 °C.
 :::
 
 Hãy nhìn hai đầu của @fig:wal-donnan-dial. Bên trái, khi ít muối, gel cư xử như một bức tường chỉ cho $\ce{K+}$ qua, và điện áp theo @eq:pot-balance-voltage. Bên phải, nó chẳng chọn gì. Chỗ chuyển từ bên này sang bên kia nằm ở nơi $c$ và $c_\mathrm{X}$ cùng cỡ.

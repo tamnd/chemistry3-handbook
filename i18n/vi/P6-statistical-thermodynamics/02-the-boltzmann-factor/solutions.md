@@ -68,7 +68,7 @@ Hai cột đầu là 0,55 và 0,25, nên $T = 200/\ln(0{,}55/0{,}25) = 254$ K. C
 *(c)* Khoảng cách gấp đôi thì phải trả tỉ lệ ấy hai lần: $0{,}670^2 = 0{,}449$, vậy là 45.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:bol-zero-two-three
 *(a)* Khi không có ai ở mức 3, có ba phân tử ở mức 2: (3, 3, 0) với 20 cách. Khi có hai phân tử ở mức 3 thì không có ai ở mức 2: (4, 0, 2) với 15 cách. Một phân tử ở mức 3 thì còn lại ba đơn vị, mà mức 2 không làm nên số ba được. Tất cả là 35 cách.

@@ -1,0 +1,14 @@
+key: fecher2022
+type: article
+authors: [Gerhard H. Fecher, Jürgen Kübler, Claudia Felser]
+title: "Chirality in the Solid State: Chiral Crystal Structures in Chiral and Achiral Space Groups"
+journal: "Materials"
+volume: 15
+number: 17
+year: 2022
+pages: "5812"
+doi: 10.3390/ma15175812
+open: true
+note: "CC BY 4.0. Read in Europe PMC: Sections 1 and 2 with the tables of the 65 groups without a mirror move and of the 22 groups that come in 11 pairs."
+uses:
+  M2/02: "The 65 groups for things with one hand, and the 11 pairs."

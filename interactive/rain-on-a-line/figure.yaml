@@ -35,10 +35,10 @@ say:
 # The unread letters were counted with a second program, figs/B3/_b3_13.py; the law is 1000 e^-c by hand.
 checks:
   - in: {reads: 0}
-    out: {cover: 0, dry: 1000, law: 1000, say: dry}
+    out: {cover: 0, dry: 1000, law: 1000.0, say: dry}
   - in: {reads: 25}
-    out: {cover: 1, dry: 356, law: 367.879, say: once}
+    out: {cover: 1, dry: 356, law: 367.8794411714, say: once}
   - in: {reads: 75}
-    out: {cover: 3, dry: 61, law: 49.787, say: spots}
+    out: {cover: 3, dry: 61, law: 49.78706836786, say: spots}
   - in: {reads: 125}
-    out: {cover: 5, dry: 14, law: 6.738, say: spots}
+    out: {cover: 5, dry: 14, law: 6.737946999085, say: spots}

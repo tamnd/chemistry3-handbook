@@ -1,7 +1,7 @@
 ---
 title: Một cái bát ở nhà
 source: content/M1-polymer-chemistry/01-the-bottle-the-bag-and-the-jacket/06-one-bowl-at-home.md
-source_hash: 2bc67e0a
+source_hash: a9af712a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hãy viết điều bạn đoán trước khi bắt đầu. Lấy mã của các
 Mặt bàn trước khi bắt đầu: một bát nước máy, một bát nước muối có nhãn, các mẩu đã đếm nằm trên khay, một cái thìa và một cái khăn.
 :::
 
-::: lab lab:btl-one-bowl-three-groups (Một bát nước, ba nhóm) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces, measuring-jug 1 piece"}
+::: lab lab:btl-one-bowl-three-groups (Một bát nước, ba nhóm) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces, measuring-jug 1 piece, cloth 1 piece"}
 
 Bài thực hành kéo dài nửa giờ. Người lớn cắt các mẩu, và người lớn ở lại cho đến khi nước muối đã đổ hết xuống bồn rửa.
 

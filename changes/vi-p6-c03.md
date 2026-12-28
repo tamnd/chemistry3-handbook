@@ -1,0 +1,1 @@
+- Added: Chapter 3 of P6, One sum that knows everything, in Vietnamese, with its figures.

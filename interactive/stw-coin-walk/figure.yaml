@@ -31,12 +31,12 @@ say:
   near:
     en: "The ten are about as far out as the root says."
     vi: "Mười người ở xa gần đúng như căn bậc hai cho biết."
-  off:
+  apart:
     en: "This crowd is off the root. Ten walkers are few, so try other crowds."
     vi: "Đám đông này lệch khỏi căn bậc hai. Mười người là ít, nên hãy thử đám đông khác."
 checks:
   - in: {throws: 100, crowd: 1}
-    out: {typical: 7.18331399843, root: 10, middle: -2.2, say: off}
+    out: {typical: 7.18331399843, root: 10, middle: -2.2, say: apart}
   - in: {throws: 20, crowd: 2}
     out: {typical: 4.19523539268, root: 4.472135955, middle: 0, say: near}
   - in: {throws: 0, crowd: 50}

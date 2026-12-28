@@ -1,0 +1,11 @@
+key: codgroups2026
+type: web
+title: "Crystallography Open Database: number of entries for one symbol of a space group"
+publisher: Crystallography Open Database
+year: 2026
+url: https://www.crystallography.net/cod/result?spacegroup=P%2021%2021%2021&format=count
+accessed: 2026-12-28
+open: true
+note: "The search page of the database gives one number for each symbol. We asked for the symbols in data/M2/six-records/extract/groups.csv on 28 December 2026. On the same day the first page of the database gave 535,110 entries. The database grows, and the numbers with it."
+uses:
+  M2/02: "How often each space group occurs among the entries."
