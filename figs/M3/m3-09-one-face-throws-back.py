@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 H = 2.95
 COLOURS = "real"
-SHOWN = {"ice": (-0.5, 0.75), "water": (-0.1, 1.2), "window glass": (0.12, -0.34), "table salt": (0.45, 1.0), "sapphire": (0.14, -0.26), "zinc oxide": (0.14, -0.26),
+SHOWN = {"ice": (-0.55, 1.1), "water": (0.1, 1.75), "window glass": (0.12, -0.34), "table salt": (0.45, 1.0), "sapphire": (0.14, -0.26), "zinc oxide": (0.14, -0.26),
          "diamond": (0.14, -0.26), "rutile": (0.14, -0.26), "silicon": (-0.1, 0.35)}
 
 
@@ -22,6 +22,6 @@ def one(c):
         dot(c, x, y)
         if abs(dy) > 0.4:
             c.segment((x, y + 0.12), (x + dx, y + dy - 0.17), color="muted", width=0.6)
-            words(c, x + dx, y + dy, k, pos="left" if k == "silicon" else "center" if k in ("water",) else "left" if k == "ice" else "center", gap=0)
+            words(c, x + dx, y + dy, k, pos="left" if k == "silicon" else "center", gap=0)
         else:
             words(c, x + dx, y + dy, k, pos="left" if k == "silicon" else "right", gap=0)

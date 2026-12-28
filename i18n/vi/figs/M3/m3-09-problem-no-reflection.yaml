@@ -1,0 +1,7 @@
+"air, 1": "không khí, 1"
+"$\\text{layer, } n_1$": "$\\text{lớp, } n_1$"
+"$\\text{glass, } n_2$": "$\\text{thuỷ tinh, } n_2$"
+"from the upper face": "từ mặt trên"
+"from the lower face": "từ mặt dưới"
+"both together: nothing": "cả hai cộng lại: không còn gì"
+"Left a thin layer with index 1 between air above and glass with index 2 below. A ray comes from above; one ray turns back at the upper face and a second at the lower face. Right the two waves that come back: they are equally high, and the crest of one stands over the trough of the other; their sum is a flat line.": "Bên trái là một lớp mỏng có chiết suất 1 nằm giữa không khí ở trên và thuỷ tinh có chiết suất 2 ở dưới. Một tia đến từ phía trên; một tia quay lại ở mặt trên và một tia thứ hai ở mặt dưới. Bên phải là hai sóng trở lại: chúng cao bằng nhau, và đỉnh của sóng này đứng trên hõm của sóng kia; tổng của chúng là một đường phẳng."
