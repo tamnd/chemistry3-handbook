@@ -20,7 +20,7 @@ Now look at @fig:chg-pairs. It has what a chemist would draw: two bonds and two 
 
 You know why this is allowed. A determinant does not care about a turn of its filled columns (Q1, @der:mis-turn). In P1 the same was done with the four orbitals of carbon (@fig:mag-same-total-density).
 
-::: law law:chg-turn (A turn of the filled orbitals) {evidence=xp:chg-turn-the-pairs lean="none: rules of determinants, recalled from Q1"}
+::: law law:chg-turn (A turn of the filled orbitals) {lean="none: rules of determinants, recalled from Q1"}
 Mix the *filled* orbitals of a determinant with each other, so that they keep the length 1 and stay at right angles. Then the density, the energy, the dipole moment and every other number of the whole determinant stay as they were.
 :::
 
@@ -42,9 +42,7 @@ In @fig:chg-turn-moving you can do this for the whole plane of water.
 Turn the two lone levels of water into each other. The two pictures on the left change. The third one, the density of both together, stays. Hartree-Fock/STO-3G.
 :::
 
-::: experiment xp:chg-turn-the-pairs (Turn and look)
-Set the angle in @fig:chg-turn-moving to 0°, 45° and 90°. At 45° you have two equal ears. What do you have at 90°? Look at the third picture all the time. Then say which of the three pictures an X-ray could test.
-:::
+Set the angle to 0°, 45° and 90°. At 45° you have two equal ears. At 90° the first row is back, with the two levels exchanged. Only the third picture could be tested with X-rays, and it is the one that does not move.
 
 ## What the light says {#sec:chg-light-says}
 

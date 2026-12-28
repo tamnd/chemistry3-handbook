@@ -8,7 +8,7 @@ Many papers have a picture of a molecule like a soap bubble, red on one side and
 
 Bring a tiny positive charge from far away to a place near the molecule. The nuclei push it, and the cloud pulls it. The energy that it has there, for each unit of charge, is the potential.
 
-::: law law:chg-potential (The potential of a molecule) {evidence=lab:chg-dipole-by-three lean="none: the law of Coulomb, added up over nuclei and the cloud"}
+::: law law:chg-potential (The potential of a molecule) {lean="none: the law of Coulomb, added up over nuclei and the cloud"}
 At the place $\mathbf r$ the **electrostatic potential** of a molecule is, in atomic units,
 $$ V(\mathbf r) = \sum_\mathrm A\frac{Z_\mathrm A}{|\mathbf r-\mathbf R_\mathrm A|} - \int\frac{\rho(\mathbf r')}{|\mathbf r-\mathbf r'|}\,\mathrm dV'. $$ {#eq:chg-potential}
 It holds for the cloud as it is, before the charge has moved it.
