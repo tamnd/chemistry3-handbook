@@ -961,19 +961,19 @@
     vi: màng mỏng
   forms:
     en: [thin films]
-  home: M3/11-making-it
+  home: M3/11-making-it/04-layer-by-layer-from-a-gas
   prerequisites: [nucleation]
 - id: sintering
   term:
     en: sintering
     vi: sự thiêu kết
-  home: M3/11-making-it
+  home: M3/11-making-it/05-powder-that-becomes-a-stone
   prerequisites: [surface-energy, porosity]
 - id: additive-manufacturing
   term:
     en: printing in layers
     vi: chế tạo đắp lớp
-  home: M3/11-making-it
+  home: M3/11-making-it/06-printing-a-part
   prerequisites: [microstructure]
 - id: composite-material
   term:
@@ -1007,7 +1007,7 @@
   term:
     en: fatigue
     vi: sự mỏi
-  home: M3/13-how-things-fail
+  home: M3/13-how-things-fail/02-small-loads-many-times
   prerequisites: [mechanical-stress, stress-concentration]
 - id: fatigue-curve
   term:
@@ -1015,23 +1015,23 @@
     vi: đường cong mỏi
   forms:
     en: [fatigue curves]
-  home: M3/13-how-things-fail
+  home: M3/13-how-things-fail/02-small-loads-many-times
   prerequisites: [fatigue]
 - id: creep
   term:
     en: creep
     vi: sự rão
-  home: M3/13-how-things-fail
+  home: M3/13-how-things-fail/04-slowly-under-a-steady-load
   prerequisites: [mechanical-stress, viscosity]
 - id: ageing-of-materials
   term:
     en: ageing
     vi: sự lão hoá vật liệu
-  home: M3/13-how-things-fail
+  home: M3/13-how-things-fail/05-changed-by-years
   prerequisites: [activation-energy, corrosion]
 - id: embodied-energy
   term:
     en: embodied energy
     vi: năng lượng hàm chứa
-  home: M3/14-the-whole-life
+  home: M3/14-the-whole-life/01-a-bill-nobody-prints
   prerequisites: [life-cycle-assessment]

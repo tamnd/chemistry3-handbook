@@ -1,0 +1,73 @@
+# M3, chapter 14. A metal goes round: a share c is collected, a share s of that goes off in the melt. After k rounds (c (1 - s))^k is left, a model.
+# An atom serves 1 / (1 - c (1 - s)) times on average. Start: the invented shares of the example. The still picture is figs/M3/m3-14-round-and-round.py.
+inputs:
+  - key: step
+    label: {en: "Rounds through the melt", vi: "Số vòng qua lò nấu"}
+    min: 0
+    max: 10
+    step: 1
+    start: 1
+  - key: collected
+    label: {en: "Share that is collected", vi: "Tỉ lệ được thu gom"}
+    min: 0
+    max: 0.95
+    step: 0.05
+    start: 0.9
+  - key: loss
+    label: {en: "Share that goes off in the melt", vi: "Tỉ lệ hao khi nấu"}
+    min: 0
+    max: 0.2
+    step: 0.01
+    start: 0.05
+readout:
+  - key: left
+    label: {en: "Left of the first metal", vi: "Còn lại của kim loại ban đầu"}
+    unit: "%"
+    digits: 1
+  - key: drawer
+    label: {en: "Not collected so far", vi: "Đến nay không được thu gom"}
+    unit: "%"
+    digits: 1
+  - key: melt
+    label: {en: "Gone off in the melt so far", vi: "Đến nay hao trong lò"}
+    unit: "%"
+    digits: 1
+  - key: uses
+    label: {en: "Uses of an atom on average", vi: "Số lần dùng trung bình của một nguyên tử"}
+    unit: ""
+    digits: 1
+say:
+  many:
+    en: "Five uses or more from one digging. Each small hole counts now."
+    vi: "Đào một lần mà dùng được năm lần trở lên. Lúc này mỗi lỗ hổng nhỏ đều đáng kể."
+  some:
+    en: "An atom serves some times and is lost. Which of the two shares would you improve first?"
+    vi: "Một nguyên tử được dùng vài lần rồi mất. Trong hai tỉ lệ, bạn sẽ cải thiện tỉ lệ nào trước?"
+  few:
+    en: "Most of the metal is lost after one use or two. It is the collecting that is missing."
+    vi: "Phần lớn kim loại mất đi sau một hai lần dùng. Thứ còn thiếu là việc thu gom."
+checks:
+  - in: {step: 0, collected: 0.9, loss: 0.05}
+    out: {left: 100, drawer: 0, melt: 0, uses: 6.89655172414, say: many}
+  - in: {step: 1, collected: 0.9, loss: 0.05}
+    out: {left: 85.5, drawer: 10, melt: 4.5, uses: 6.89655172414, say: many}
+  - in: {step: 5, collected: 0.9, loss: 0.05}
+    out: {left: 45.6909905784, drawer: 37.4544892562, melt: 16.8545201653, uses: 6.89655172414, say: many}
+  - in: {step: 10, collected: 0.9, loss: 0.05}
+    out: {left: 20.8766662004, drawer: 54.5678164135, melt: 24.5555173861, uses: 6.89655172414, say: many}
+  - in: {step: 5, collected: 0.75, loss: 0.05}
+    out: {left: 18.3621843567, drawer: 70.9894049072, melt: 10.6484107361, uses: 3.47826086957, say: some}
+  - in: {step: 2, collected: 0.5, loss: 0.05}
+    out: {left: 22.5625, drawer: 73.75, melt: 3.6875, uses: 1.90476190476, say: few}
+  - in: {step: 10, collected: 0, loss: 0}
+    out: {left: 0, drawer: 100, melt: 0, uses: 1, say: few}
+  - in: {step: 10, collected: 0.95, loss: 0}
+    out: {left: 59.8736939238, drawer: 40.1263060762, melt: 0, uses: 20, say: many}
+  - in: {step: 10, collected: 0.95, loss: 0.2}
+    out: {left: 6.42888893234, drawer: 19.4939814724, melt: 74.0771295952, uses: 4.16666666667, say: some}
+  - in: {step: 3, collected: 0.5, loss: 0}
+    out: {left: 12.5, drawer: 87.5, melt: 0, uses: 2, say: some}
+  - in: {step: 7, collected: 0.85, loss: 0.1}
+    out: {left: 15.3331027536, drawer: 54.04270037, melt: 30.6241968764, uses: 4.25531914894, say: some}
+  - in: {step: 1, collected: 0, loss: 0.2}
+    out: {left: 0, drawer: 100, melt: 0, uses: 1, say: few}

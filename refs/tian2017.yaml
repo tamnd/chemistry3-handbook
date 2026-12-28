@@ -1,0 +1,14 @@
+key: tian2017
+type: article
+authors: [He Tian, Thomas P. Sakmar, Thomas Huber]
+title: "Measurement of slow spontaneous release of 11-cis-retinal from rhodopsin"
+journal: "Biophysical Journal"
+volume: 112
+number: 1
+year: 2017
+pages: 153-161
+doi: 10.1016/j.bpj.2016.12.005
+open: false
+note: "Quotes an earlier estimate of 420 years for the half-life of the turn in the dark. We read the abstract."
+uses:
+  P9/09: "The half-life of 420 years."

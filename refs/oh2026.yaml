@@ -1,0 +1,13 @@
+key: oh2026
+type: article
+authors: [Se-Jun Oh, Kyu-Hwan Kwon, Hui-Tae Yang, Namil Kim]
+title: "Lifetime prediction of talc-reinforced virgin/recycled hybrid polypropylene composites using the Arrhenius model"
+publisher: "International Journal of Molecular Sciences"
+year: 2026
+doi: 10.3390/ijms27188425
+url: https://www.mdpi.com/1422-0067/27/18/8425
+accessed: 2026-12-28
+open: true
+note: "Read in Europe PMC (PMC13607754). CC BY. The authors warn that the step from 135 to 100 degrees Celsius crosses a second melting near 125."
+uses:
+  M3/13: "Oven tests of a plastic, the factor to a lower temperature and its danger; the data set M3/fatigue-naca."

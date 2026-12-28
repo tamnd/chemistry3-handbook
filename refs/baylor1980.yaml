@@ -1,0 +1,14 @@
+key: baylor1980
+type: article
+authors: [D. A. Baylor, G. Matthews, K. W. Yau]
+title: "Two components of electrical dark noise in toad retinal rod outer segments"
+journal: "The Journal of Physiology"
+volume: 309
+number: 1
+year: 1980
+pages: 591-621
+doi: 10.1113/jphysiol.1980.sp013529
+open: false
+note: "Events in the dark about once in 50 s for one rod at 20 °C, with an activation energy of 22 kcal/mol. We read the abstract."
+uses:
+  P9/09: "False alarms of a rod in the dark."

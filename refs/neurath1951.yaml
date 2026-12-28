@@ -1,0 +1,12 @@
+key: neurath1951
+type: report
+authors: [Peter W. Neurath, James S. Koehler]
+title: "Creep of lead at various temperatures"
+publisher: "NACA Technical Note 2322"
+year: 1951
+url: https://ntrs.nasa.gov/citations/19930083004
+accessed: 2026-12-28
+open: true
+note: "Read in part, with the picture of Figure 13. Free for public use."
+uses:
+  M3/13: "A crystal of lead that flows at 28 degrees Celsius and stands still at -190; the data set M3/fatigue-naca."
