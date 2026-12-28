@@ -14,6 +14,10 @@ on:
         description: "A tag vX.Y.Z whose books this run builds and releases. Empty: the draft of main."
         required: false
         default: ""
+      hold:
+        description: "With tag: codes of volumes whose Vietnamese book stays out of this release, with spaces between them (F5 O2)."
+        required: false
+        default: ""
 
 permissions: {}
 
@@ -76,7 +80,19 @@ jobs:
           uv tool dir --bin >>"$GITHUB_PATH"
       - name: Leave out the translated volumes on the hold list (i18n/vi/hold.txt)
         if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
-        run: if [ -x scripts/hold-translations.sh ]; then scripts/hold-translations.sh; fi # a tag before v0.1.18 has no such file
+        env:
+          HOLD: ${{ inputs.hold }}
+        run: |
+          if [ -x scripts/hold-translations.sh ]; then scripts/hold-translations.sh; fi # a tag before v0.1.18 has no such file
+          for code in $HOLD; do # the same as the script does, for the codes that the person who starts the run gives
+            if [[ ! "$code" =~ ^[A-Z]+[0-9]+$ ]]; then echo "The code of a volume must look like F5."; exit 1; fi
+            file="$(git ls-files "i18n/vi/$code-*/99-back/*.md" | tail -n 1)"
+            [ -n "$file" ] || file="$(git ls-files "i18n/vi/$code-*/*.md" | tail -n 1)"
+            if [ -z "$file" ]; then echo "No volume $code is in i18n/vi."; exit 1; fi
+            git update-index --skip-worktree "$file"
+            rm -f "$file"
+            echo "$code in Vietnamese is not in this release."
+          done
       - name: Release the books of the tag
         if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
         env:

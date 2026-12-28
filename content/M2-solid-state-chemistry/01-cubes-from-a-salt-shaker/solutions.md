@@ -61,7 +61,7 @@ The grain is eight times as large as the one of salt. But the cell of sugar is f
 
 ::: solution exr:cub-sylvite
 With $Z_\mathrm{f} = 4$ and $M = \qty{74.55}{g/mol}$:
-$$ \rho = \frac{4 \times 74.55}{6.022 \times 10^{23} \times (6.2879 \times 10^{-8})^3} = \qty{1.992}{g/cm^3}. $$
+$$ \rho = \frac{4 \times \qty{74.55}{}}{\qty{6.022e23}{} \times (\qty{6.2879e-8}{})^3} = \qty{1.992}{g/cm^3}. $$
 The edge was written in centimetres here, because the answer is wanted for a cubic centimetre. One picometre is $10^{-10}$ cm.
 :::
 
@@ -115,7 +115,7 @@ The content of a cell has 287.6 g for one mole of cells. This is two $\ce{Cu2O}$
 
 ::: solution exr:cub-find-the-formula
 Turn @eq:cub-density round:
-$$ Z_\mathrm{f}M = \rho N_\mathrm{A}a^3 = 6.14 \times 6.022 \times 10^{23} \times (4.2685 \times 10^{-8})^3 = \qty{287.6}{g/mol}. $$
+$$ Z_\mathrm{f}M = \rho N_\mathrm{A}a^3 = \qty{6.14}{} \times \qty{6.022e23}{} \times (\qty{4.2685e-8}{})^3 = \qty{287.6}{g/mol}. $$
 Divide by the two molar masses. With $\ce{Cu2O}$, 143.09 g/mol, the result is 2.01. With $\ce{CuO}$, 79.55 g/mol, it is 3.62. The count of formula units has to be whole, so it is $\ce{Cu2O}$ with two.
 
 For four $\ce{CuO}$ the density would have to be 6.79 g/cm³, eleven percent more. A usual balance does not make such an error, but a block with many holes could. This is why the red colour is a welcome second witness: $\ce{CuO}$ is black.
@@ -131,7 +131,7 @@ The planes $(100)$ stand one edge of the base apart, and the planes $(001)$ one 
 For $(110)$ look from above. The line cuts a triangle with two sides of 459.3 pm off the square. Its height over the long side is $459.3/\sqrt2 = \qty{324.8}{pm}$.
 
 For $(101)$ look from the side. The line cuts a triangle with the sides $a$ and $c$. Its area is $\tfrac12ac$, and also $\tfrac12\sqrt{a^2+c^2}\;d$. So
-$$ d_{101} = \frac{ac}{\sqrt{a^2 + c^2}} = \frac{459.3 \times 295.9}{546.4} = \qty{248.7}{pm}. $$
+$$ d_{101} = \frac{ac}{\sqrt{a^2 + c^2}} = \frac{\qty{459.3}{} \times \qty{295.9}{}}{\qty{546.4}{}} = \qty{248.7}{pm}. $$
 
 @eq:cub-distance holds for cubes. It would give the same distance for $(100)$ and $(001)$, and here they differ by 163 pm. For $(110)$ it is right, because only the square base takes part.
 :::

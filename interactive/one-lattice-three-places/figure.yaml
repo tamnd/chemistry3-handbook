@@ -22,7 +22,7 @@ inputs:
     start: 15
 readout:
   - key: points
-    label: {en: "Points in one cube", vi: "Số điểm trong một hình lập phương"}
+    label: {en: "Points in one cube", vi: "Số điểm trong một khối lập phương"}
     digits: 0
   - key: far
     label: {en: "From a point to the nearest ion, pm", vi: "Từ một điểm đến ion gần nhất, pm"}
@@ -33,7 +33,7 @@ say:
     vi: "Mỗi điểm nằm trên một ion chloride."
   sodium:
     en: "Each point sits on a sodium ion. The net has the same steps and the same directions as before."
-    vi: "Mỗi điểm nằm trên một ion natri. Lưới vẫn có các bước và các hướng như trước."
+    vi: "Mỗi điểm nằm trên một ion sodium. Lưới vẫn có các bước và các hướng như trước."
   nothing:
     en: "No point sits on an ion. It is still the lattice of salt, because all points have the same surroundings."
     vi: "Không điểm nào nằm trên một ion. Đây vẫn là mạng của muối, vì mọi điểm đều có khung cảnh xung quanh như nhau."

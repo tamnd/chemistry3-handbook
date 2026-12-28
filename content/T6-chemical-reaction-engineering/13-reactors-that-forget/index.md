@@ -49,7 +49,7 @@ Compare. In question 1 the tube gives $1 - e^{-3} = 0.95$, and the tank $3/(1+3)
 
 ## Where this chapter stands
 
-Chapter 9 asked how deep a reaction goes into a grain. Chapter 11 let grains fly in a circle, because they turn black in seconds. Chapter 12 ended with cells that need air. All three come back here. Why metals make bonds easy to break is the matter of Volumes T5 and P9. How cells work is told in Volume B1, and how they became a trade in Volume T18.
+Chapter 9 asked how deep a reaction goes into a grain. Chapter 11 let grains fly in a circle, because they turn black in seconds. Chapter 12 ended with cells that need air. All three come back here. Why metals make bonds easy to break is the matter of Volumes T5 and P8. How cells work is told in Volume B1, and how they became a trade in Volume T13.
 
 This is also the last chapter of the volume. After it comes no new kind of vessel, but one more question for each vessel that you know: *what will it do in a year?*
 
