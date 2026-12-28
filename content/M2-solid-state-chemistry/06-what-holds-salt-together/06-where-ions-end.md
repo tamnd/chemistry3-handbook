@@ -50,5 +50,5 @@ This chapter gave each ion a place and asked how much its neighbours pull. It ne
 Three invented solids, all with one plus and one minus in the formula. X has six neighbours at each ion, and the estimate misses by 4 %. Y has four neighbours, and the estimate misses by 12 %. Z has six neighbours, and the estimate misses by 15 %.
 
 1. Which one would you treat as a salt of ions?
-2. For which one is the number of neighbours *not* a sign, and what is the sign there?
+2. Z has as many neighbours as salt. Why should you doubt the picture of ions all the same?
 :::

@@ -50,7 +50,7 @@ Write your own numbers first. The quotients of step 3 are 28, 32, 39, 47, 56, 67
 
 - *The two rows* agree to about 3 %. That is a good sign, because the two ways of measuring have little in common.
 - *The start.* The authors give a compressibility at zero pressure that means 23.7 GPa. They used more data and a formula, and we used a pencil.
-- *The energy hardly cares.* The two ends of our range are 17 % apart in $B$ and only 2 % apart in the energy. A rough push is good enough, since the push is a small part.
+- *The energy hardly cares.* The two ends of our range are 18 % apart in $B$ and only 2 % apart in the energy. A rough push is good enough, since the push is a small part.
 
 | You see | It may be |
 | -------------------------- | ------------------------------------------------- |

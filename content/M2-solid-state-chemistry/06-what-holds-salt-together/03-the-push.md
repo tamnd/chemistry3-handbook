@@ -116,7 +116,7 @@ $\ce{MgO}$ has the pattern of salt, $r_0 = \qty{210.65}{pm}$ [@swanson1953a], an
 $$ 1.7476 \times \frac{138935 \times 4}{210.65} = \qty{4611}{kJ/mol}, $$
 5.4 times that of salt. A factor 4 comes from the charges, and a factor 1.34 from the distance.
 
-With $n = 7$ the estimate is 3952 kJ/mol, and with $\ell = \qty{32}{pm}$ it is 3910. The two shapes differ by 42 kJ/mol. For salt they differed by 10. We cannot say which one is right, for no beaker holds free oxide ions, and the ladder needs a computed number there (@sec:pul-second-electron).
+With $n = 7$ the estimate is 3952 kJ/mol, and with $\ell = \qty{32}{pm}$ it is 3910. The two shapes differ by 42 kJ/mol. For salt they differed by 10. We cannot say which one is right, for no beaker holds free oxide ions, and the ladder needs a computed number there (@sec:pul-second-electron). In @exr:hld-magnesia-squeezed you ask the squeeze.
 :::
 
 ::: check chk:the-push

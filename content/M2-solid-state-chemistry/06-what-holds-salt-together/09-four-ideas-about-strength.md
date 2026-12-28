@@ -9,7 +9,7 @@ The first of these ideas is known from work with learners. The others come from 
 ::: misconception mis:hld-pairs (Salt is held by pairs)
 Which chloride ion belongs to a given sodium ion?
 
-None, or all six. Many students hold that one sodium and one chloride belong together, and that the other five are only held by "forces" [@taber2012]. But the six are alike. Even they give only the first term of the sum. With pairs in it, a crystal would fall apart into pairs. In @sec:hld-layer-by-layer you saw that one ion gets 92 % of its pull from its whole layer.
+None, or all six. Many students hold that one sodium and one chloride belong together [@taber2012]. But the six are alike. Even they give only the first term of the sum. With pairs in it, a crystal would fall apart into pairs. In @sec:hld-layer-by-layer you saw that one ion gets 92 % of its pull from its whole layer.
 :::
 
 ::: misconception mis:hld-constant-and-size (Large ions, large constant)
