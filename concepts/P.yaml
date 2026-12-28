@@ -2405,7 +2405,7 @@
     vi: hằng số Hamaker
   forms:
     en: [Hamaker constants]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/01-two-bodies-pull
   prerequisites: [dispersion-force, colloid]
 - id: zeta-potential
   term:
@@ -2413,25 +2413,25 @@
     vi: thế zeta
   forms:
     en: [zeta potentials]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/02-charge-with-a-cloud
   prerequisites: [double-layer, colloid]
 - id: dlvo-theory
   term:
     en: DLVO theory
     vi: thuyết DLVO
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/03-add-the-two
   prerequisites: [hamaker-constant, debye-length]
 - id: critical-coagulation-concentration
   term:
     en: critical coagulation concentration
     vi: nồng độ keo tụ tới hạn
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/04-how-much-salt
   prerequisites: [dlvo-theory]
 - id: schulze-hardy-rule
   term:
     en: Schulze-Hardy rule
     vi: quy tắc Schulze-Hardy
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/05-three-charges-count-more
   prerequisites: [critical-coagulation-concentration]
 - id: stability-ratio
   term:
@@ -2439,7 +2439,7 @@
     vi: tỉ số bền
   forms:
     en: [stability ratios]
-  home: P8/11-friends-at-a-distance
+  home: P8/11-friends-at-a-distance/06-how-often-do-they-meet
   prerequisites: [dlvo-theory, brownian-motion]
 - id: steric-stabilization
   term:

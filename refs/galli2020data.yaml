@@ -1,0 +1,13 @@
+key: galli2020data
+type: data
+authors: [Marco Galli, Szilárd Sáringer, István Szilágyi, Gregor Trefalt]
+title: "Dataset from: A Simple Method to Determine Critical Coagulation Concentration from Electrophoretic Mobility"
+publisher: Zenodo
+year: 2020
+doi: 10.5281/zenodo.3827096
+url: "https://zenodo.org/records/3827096"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The points for the amidine latex are in data/P8/latex-stability."
+uses:
+  P8/11: "Measured stability ratios and mobilities of a latex with a plus charge, in the data lab and in four figures."
