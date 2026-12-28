@@ -28,6 +28,18 @@ conventions:
   - "I2: a constant of a complex has its ionic strength beside it. The text never takes the difference of two constants of different ionic strengths without saying so."
   - "I2: \"stable\" is a constant and \"inert\" is a time. The text never writes \"stable\" for \"slow\"."
   - "I2: the passport of a complex has eight lines: formula, neighbours and shape, oxidation number, d electrons, gap, spin, strongest constant, and how long one ligand stays. A line without a number says \"open\"."
+  - "I3: L is a neighbour that gives a pair of electrons, X one that gives one electron. For chloride this is the same X as in I2. In RX and RMgX the X is a halogen."
+  - "I3: the covalent count comes first: the group number of the metal, plus 2 for each L, plus 1 for each X, plus the electrons of a flat neighbour, plus 1 for each bond to another metal, minus the charge. The ionic count stands beside it. Both give one total."
+  - "I3: \"18 electrons\" is a number that was counted. \"Oxidation number\" is assigned by a rule. \"Charge\" was measured or belongs to an ion. The text never writes one for another."
+  - "I3: R is a group of carbon and hydrogen and Ar an aromatic one, both upright. Cp is the ring C₅H₅ and Cp* the ring C₅(CH₃)₅, and the formula stands beside the first use in each chapter."
+  - "I3: an open square □ is an empty place on a metal. The word \"empty\" stands beside the first one in each chapter."
+  - "I3: electrons that a neighbour gives are filled dots, electrons of the metal are open dots, and a word stands beside them."
+  - "I3: a band of CO is in cm⁻¹ with the solvent or the state, if the source has it. Free CO has 2143 cm⁻¹. The names of the bands, the axes and the counts are those of F7, Chapter 9."
+  - "I3: alpha carbon and beta hydrogen are written as words, because β_n is a constant of I2."
+  - "I3: a mechanism is a model. The text says \"the path that fits these measurements\" and names what would refute it."
+  - "I3: an arrow of a reaction has the name of a partner on it and no amount, time, temperature or pressure."
+  - "I3: on the page where a poisonous or burning substance comes up for the first time in a chapter, a sentence says what it does to a person before the text says anything else about it."
+  - "I3: the count card has eight lines: formula, what each neighbour gives, oxidation number, d electrons, neighbours and shape, total, empty place, and one measured thing that supports it. A line without a source says \"open\"."
 
 symbols:
   # I1 Main Group Chemistry
@@ -181,4 +193,90 @@ symbols:
     meaning: "mean time that one ligand stays, one over the rate constant of the exchange"
     concept: ligand-exchange
     volume: I2/12-ligands-that-come-and-go
+    local: false
+  - latex: 'e'
+    macro: ""
+    meaning: "value for five ions in a row of measurements"
+    concept: ""
+    volume: I2/01-werner-against-jorgensen
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "magnetic susceptibility"
+    concept: ""
+    volume: I2/06-high-spin-and-low-spin
+    local: true
+  - latex: 'e'
+    macro: ""
+    meaning: "elementary charge"
+    concept: ""
+    volume: I2/04-the-crystal-field
+    local: true
+
+  # I3 Organometallic Chemistry
+  - latex: '\eta^n'
+    macro: ""
+    meaning: "n atoms of a neighbour in a row hold the metal; said \"eta\""
+    concept: hapticity
+    volume: I3/04-alkenes-alkynes-and-rings
+    local: false
+  - latex: '\tilde{\nu}'
+    macro: ""
+    meaning: "wavenumber of a band, in cm⁻¹"
+    concept: infrared-spectrum
+    volume: I3
+    local: false
+  - latex: 'k_\mathrm{CO}'
+    macro: ""
+    meaning: "stiffness of a C−O bond, computed as for two atoms that swing by themselves, in N/m"
+    concept: metal-carbonyl
+    volume: I3/03-carbon-monoxide
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: "cone angle of a phosphine, or the angle between two neighbours; the text says which"
+    concept: cone-angle
+    volume: I3/06-phosphines-and-carbenes
+    local: false
+  - latex: 'k_{-1}'
+    macro: ""
+    meaning: "rate constant of the way back of step 1"
+    concept: ""
+    volume: I3/07-oxidative-addition-and-reductive-elimination
+    local: false
+  - latex: '\Delta H^\ddagger'
+    macro: ""
+    meaning: "enthalpy of activation"
+    concept: ""
+    volume: I3/07-oxidative-addition-and-reductive-elimination
+    local: false
+  - latex: '\Delta S^\ddagger'
+    macro: ""
+    meaning: "entropy of activation"
+    concept: ""
+    volume: I3/07-oxidative-addition-and-reductive-elimination
+    local: false
+  - latex: '\Delta G^\ddagger'
+    macro: ""
+    meaning: "Gibbs energy of activation"
+    concept: ""
+    volume: I3/07-oxidative-addition-and-reductive-elimination
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: "slope of a line of Hammett"
+    concept: hammett-equation
+    volume: I3/10-hydrogenation
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: "constant of Hammett in Chapter 10, share of like pairs in Chapter 12; the text says which"
+    concept: ""
+    volume: I3/10-hydrogenation
+    local: true
+  - latex: 'm, r'
+    macro: ""
+    meaning: "two neighbours in a chain on the same side, on opposite sides"
+    concept: tacticity
+    volume: I3/12-making-chains
     local: false

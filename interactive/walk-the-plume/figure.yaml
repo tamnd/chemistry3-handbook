@@ -4,19 +4,19 @@
 # still picture is figs/E2/e2-12-graphs.py (years).
 inputs:
   - key: slope
-    label: {en: "Fall of the water table, metres in 1000 m", vi: "Độ hạ của mực nước ngầm, mét trên 1000 m"}
+    label: {en: "Fall of the water table, metres in 1000 m", vi: "Mặt nước ngầm hạ mấy mét trên 1000 m"}
     min: 1
     max: 20
     step: 1
     start: 5
   - key: soil
-    label: {en: "Conductivity of the soil in m/s, as a logarithm", vi: "Độ dẫn nước của đất theo m/s, tính bằng logarit"}
+    label: {en: "Conductivity of the soil in m/s, as a logarithm", vi: "Độ dẫn nước của đất tính bằng m/s, dạng logarit"}
     min: -6
     max: -3
     step: 0.1
     start: -4
   - key: years
-    label: {en: "Years since the leak", vi: "Số năm từ lúc rò rỉ"}
+    label: {en: "Years since the leak", vi: "Số năm từ ngày rò"}
     min: 1
     max: 50
     step: 1
@@ -37,16 +37,16 @@ readout:
 say:
   near:
     en: "The front of the solvent is still less than 100 m from the leak."
-    vi: "Mép trước của dung môi vẫn cách chỗ rò rỉ chưa tới 100 m."
+    vi: "Mặt trước của dung môi vẫn còn cách chỗ rò chưa tới 100 m."
   way:
     en: "Both are on the way, and the solvent is behind. Which slider changes the gap between them most?"
-    vi: "Cả hai đang trên đường, và dung môi đi sau. Thanh trượt nào làm khoảng cách giữa chúng đổi nhiều nhất?"
+    vi: "Cả hai đang đi, và dung môi ở phía sau. Thanh trượt nào làm khoảng cách giữa chúng đổi nhiều nhất?"
   water:
     en: "The water from the day of the leak has passed the village. The solvent has not come there yet."
-    vi: "Nước của ngày rò rỉ đã qua làng. Dung môi thì chưa tới đó."
+    vi: "Nước của ngày rò đã đi qua làng. Dung môi thì chưa tới đó."
   both:
     en: "Both have come as far as the village. Now go back: in which year could a well halfway have shown it?"
-    vi: "Cả hai đã đi xa tới tận làng. Bây giờ hãy quay lại: một giếng ở giữa đường có thể cho thấy điều đó từ năm nào?"
+    vi: "Cả hai đã đi xa tới tận làng. Bây giờ hãy quay lại: một cái giếng ở giữa đường đã có thể cho thấy điều này từ năm nào?"
 # The ways were computed a second time by an own program that adds up the days one by one.
 checks:
   - in: {slope: 5, soil: -4, years: 10}

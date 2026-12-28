@@ -1,0 +1,16 @@
+key: saini2026
+type: dataset
+authors: [Gurdeep Singh Saini, Droplet Lab Research Team]
+last_names: [Saini, Droplet Lab Research Team]
+title: "Contact angle on glass, nylon, PMMA and Teflon with four test liquids under ambient conditions"
+publisher: "Zenodo"
+year: 2026
+version: "1.1"
+doi: 10.5281/zenodo.24028668
+url: https://zenodo.org/records/24289314
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read: the table with 59 rows, the file with the known limits, and the pictures. Each row is a picture and not a drop of its own, and the glass was not cleaned in a way that is written down."
+uses:
+  P8/03: "Fifty-nine angles of four liquids on four solids, in front and behind, and six of the photographs."
+  P8/99: "The source of data/P8/four-solids, on the page with the data."

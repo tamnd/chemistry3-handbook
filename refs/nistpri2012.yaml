@@ -1,0 +1,12 @@
+key: nistpri2012
+type: web
+title: "NIST/SEMATECH e-Handbook of Statistical Methods, Chapter 5: Process Improvement"
+publisher: National Institute of Standards and Technology
+year: 2012
+doi: 10.18434/M32189
+url: https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm
+accessed: 2026-12-28
+open: true
+note: The plan of experiments before the work. Read are Sections 5.1.1 (most information for a given effort), 5.3.3.1 (random order), 5.3.3.2 (blocks) and 5.3.3.7 (runs at the centre at the beginning, in the middle and at the end). The rest of the chapter was not read.
+uses:
+  T6/02: "The rules for the order of the runs, and the sentence about what to block and what to randomize."

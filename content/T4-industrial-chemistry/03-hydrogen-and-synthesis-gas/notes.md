@@ -20,7 +20,7 @@ What we call *reforming* is *steam methane reforming* in full, and in offers it 
 
 ## Where it goes
 
-Chapter 4 takes the gas with the nitrogen and makes ammonia. Chapter 12 takes the gas with the ratio 2 and makes methanol. Chapter 13 follows the carbon through the whole industry. How nickel and copper do their work stands in T5 and I11. How a current splits water stands in P7 and T7, and how thick and how long a tube must be stands in T8. E2 has the methane that leaks.
+Chapter 4 takes the gas with the nitrogen and makes ammonia. Chapter 12 takes the gas with the ratio 2 and makes methanol. Chapter 13 follows the carbon through the whole industry. How nickel and copper do their work stands in T5 and I11. How a current splits water stands in P7 and T19, and how thick and how long a tube must be stands in T8. E2 has the methane that leaks.
 
 ## Other books
 

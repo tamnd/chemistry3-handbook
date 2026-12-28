@@ -1,0 +1,1 @@
+- Fixed: The second reading of P5 in Vietnamese, Chapters 4 to 14 and the front and back pages, changes about 190 sentences and eight drawings, and corrects two English sentences.

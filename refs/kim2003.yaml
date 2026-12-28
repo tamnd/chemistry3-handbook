@@ -1,0 +1,14 @@
+key: kim2003
+type: article
+authors: [Judy E. Kim, Michael J. Tauber, Richard A. Mathies]
+title: "Analysis of the mode-specific excited-state energy distribution and wavelength-dependent photoreaction quantum yield in rhodopsin"
+journal: "Biophysical Journal"
+volume: 84
+number: 4
+year: 2003
+pages: 2492-2501
+doi: 10.1016/s0006-3495(03)75054-1
+open: false
+note: "The yield of the turn is 0.65 with a doubt of 0.01 between 450 and 500 nm, and it falls for redder light. The authors compare with a model of the Landau-Zener kind. We read the abstract."
+uses:
+  P9/09: "The yield 0.65 of the dye of the eye."

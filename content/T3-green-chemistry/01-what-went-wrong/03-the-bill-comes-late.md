@@ -48,7 +48,7 @@ A store that is filled with 1000 t a year for 30 years and loses 3 percent of it
 *A guess first.* After 30 years 30,000 t have been made. A leak of 3 percent sounds small. So nearly all of it?
 
 *The sum.* From @eq:www-store with an empty start,
-$$ S_{30} = \frac{a}{k}\left(1-(1-k)^{30}\right) = \frac{1000\ \mathrm{t}}{0.03}\,(1 - 0.401) \approx 20{,}000\ \mathrm{t} . $$
+$$ S_{30} = \frac{a}{k}\left(1-(1-k)^{30}\right) = \frac{1000\ \mathrm{t}}{\qty{0.03}{}}\,(1 - \qty{0.401}{}) \approx \qty{20000}{}\ \mathrm{t} . $$
 
 *The answer.* About 20,000 t are still in the machines, and 10,000 t have escaped.
 

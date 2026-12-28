@@ -1,0 +1,7 @@
+"start 100": "đầu 100"
+"fork ?": "chỗ rẽ ?"
+"product, 0": "sản phẩm, 0"
+"gate 1: 5": "cổng 1: 5"
+"gate 2: 10": "cổng 2: 10"
+"gate 3: 10": "cổng 3: 10"
+"A road from a start at 100 through gate 1 with the resistance 5 to a fork with a question mark. From the fork gate 2 leads up to an end at 0 and gate 3 leads down to another end at 0, each with the resistance 10.": "Một con đường đi từ chỗ xuất phát ở mức 100 qua cổng 1, có trở lực 5, đến một chỗ rẽ có dấu hỏi. Từ chỗ rẽ, cổng 2 dẫn lên một đầu cuối ở mức 0, và cổng 3 dẫn xuống một đầu cuối khác ở mức 0, mỗi cổng có trở lực 10."

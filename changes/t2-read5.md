@@ -1,1 +1,0 @@
-- Fixed: Volume T2, Chapter 12 named wrong chapters for the column, the second liquid and the slow heat in a bed, gave a wrong share for magnesium and sulfate in the sea, and said that salt goes through every membrane with pores.

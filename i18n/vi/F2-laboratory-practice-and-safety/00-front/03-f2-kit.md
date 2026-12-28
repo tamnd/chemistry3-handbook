@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/F2-laboratory-practice-and-safety/00-front/03-f2-kit.md
-source_hash: 7a4191f4
+source_hash: 772f1ad0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Tập này có mười bốn bài thực hành ở nhà. Hai bài chỉ cần đ
 @fig:f2-kit-matrix cho thấy chương nào dùng thứ gì. Bạn chỉ mua những thứ mà các chương của bạn cần.
 
 ::: figure fig:f2-kit-matrix {fig=f2-00-kit-matrix width=1.0}
-Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là có bài trong chương ấy dùng thứ này. Cột cuối cho lượng cần để làm mỗi bài một lần, đã làm tròn lên. Không có trong hình: nước, kính bảo hộ cho từng người ngồi ở bàn, cốc và bát nhựa, thìa, đĩa cũ, giấy bếp, giấy trắng và kéo.
+Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là có bài trong chương ấy dùng thứ này. Cột cuối cho lượng cần để làm mỗi bài một lần, đã làm tròn lên. Không có trong hình: nước, kính bảo hộ cho từng người ngồi ở bàn, cốc nhựa, đĩa nhựa rộng và bát nhựa, thìa, đĩa cũ, giấy bếp, giấy trắng và kéo.
 :::
 
 | Bộ | Gồm những gì cho tập này | Chúng tôi ước tính |
@@ -78,7 +78,8 @@ Tám quy tắc cho cái bàn. Phần chữ nói lí do của từng quy tắc. B
 
 - **Gọi số cấp cứu ngay lập tức** nếu có người gọi không tỉnh, khó thở hoặc co giật [@poisoncontrolfirstaid2026]. Cũng gọi ngay nếu môi, miệng, lưỡi hoặc họng sưng lên, hoặc nếu có người thấy như bị nghẹn thở [@nhsanaphylaxis2026].
 - **Có người nuốt phải pin cúc áo, nam châm, kẹp giấy hay đồng xu, hoặc có thể đã nuốt:** gọi số cấp cứu ngay lập tức và đến bệnh viện. Đừng đợi đến khi thấy đau, và đừng làm cho người ấy nôn.
-- **Dính vào mắt hoặc vào da:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng.
+- **Vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
+- **Dính vào da:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng.
 - **Có người nuốt phải thứ khác của bài thực hành:** gọi trung tâm chống độc ngay, và đừng làm cho người ấy nôn [@poisoncontrolfirstaid2026].
 - **Có mùi nồng từ trong tủ, hoặc thấy cay mũi, cay mắt:** để nguyên mọi thứ, cùng nhau ra chỗ thoáng khí, rồi gọi.
 - **Chuyện khác, và cả khi bạn không chắc: cứ gọi.** Sách này chưa có trang nào về vết đứt và vết bỏng, vì trước đó phải có người có chuyên môn về sơ cứu đọc trang ấy. Những người ở đầu dây bên kia thà nghe mười cuộc gọi không có chuyện gì còn hơn lỡ mất một cuộc.

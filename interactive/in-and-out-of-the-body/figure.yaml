@@ -1,0 +1,61 @@
+# P10, chapter 14. A body with one half-life: one unit comes in each day for 400 days, and none after that. k = ln 2 / half; level = 1/k; day d up to 400: level * (1 - exp(-k d));
+# after that the amount of day 400 times exp(-k (d - 400)). The units are of no substance and no person. "level": more than 90 percent of the level is reached.
+# The checks come from a second program in Python. By hand: 100 / ln 2 = 144.27.
+inputs:
+  - key: half
+    label: {en: "Days in which the body gives back a half", vi: "Số ngày để cơ thể thải ra một nửa"}
+    min: 20
+    max: 150
+    step: 10
+    start: 100
+  - key: day
+    label: {en: "Day", vi: "Ngày thứ"}
+    min: 0
+    max: 800
+    step: 20
+    start: 400
+readout:
+  - key: level
+    label: {en: "Level it would reach, in units", vi: "Mức sẽ đạt tới, tính bằng đơn vị"}
+    digits: 0
+  - key: now
+    label: {en: "In the body on this day, in units", vi: "Trong cơ thể vào ngày này, tính bằng đơn vị"}
+    digits: 1
+  - key: share
+    label: {en: "That is a share of the level, in percent", vi: "Tức là một phần của mức đó, tính bằng phần trăm"}
+    digits: 0
+say:
+  fill:
+    en: "More comes in than goes out. The amount rises, and it rises more and more slowly."
+    vi: "Lượng vào nhiều hơn lượng ra. Lượng trong cơ thể tăng, và tăng ngày càng chậm."
+  level:
+    en: "Nearly as much goes out each day as comes in. The amount stays near its level."
+    vi: "Mỗi ngày lượng ra gần bằng lượng vào. Lượng trong cơ thể ở gần mức của nó."
+  out:
+    en: "Nothing comes in any more. The amount halves again and again in the same time."
+    vi: "Không còn gì đi vào nữa. Lượng trong cơ thể cứ giảm một nửa sau những khoảng thời gian bằng nhau."
+checks:
+  - in: {half: 20, day: 0}
+    out: {level: 28.853900817779, now: 0.000000000000, share: 0.000000000000, say: fill}
+  - in: {half: 20, day: 100}
+    out: {level: 28.853900817779, now: 27.952216417224, share: 96.875000000000, say: level}
+  - in: {half: 20, day: 400}
+    out: {level: 28.853900817779, now: 28.853873300555, share: 99.999904632568, say: level}
+  - in: {half: 50, day: 160}
+    out: {level: 72.134752044448, now: 64.285133416258, share: 89.118117958798, say: fill}
+  - in: {half: 50, day: 180}
+    out: {level: 72.134752044448, now: 66.185853546680, share: 91.753075557669, say: level}
+  - in: {half: 100, day: 100}
+    out: {level: 144.269504088896, now: 72.134752044448, share: 50.000000000000, say: fill}
+  - in: {half: 100, day: 340}
+    out: {level: 144.269504088896, now: 130.602524252035, share: 90.526771459310, say: level}
+  - in: {half: 100, day: 400}
+    out: {level: 144.269504088896, now: 135.252660083340, share: 93.750000000000, say: level}
+  - in: {half: 100, day: 500}
+    out: {level: 144.269504088896, now: 67.626330041670, share: 46.875000000000, say: out}
+  - in: {half: 100, day: 800}
+    out: {level: 144.269504088896, now: 8.453291255209, share: 5.859375000000, say: out}
+  - in: {half: 150, day: 400}
+    out: {level: 216.404256133345, now: 182.322721434689, share: 84.250986876314, say: fill}
+  - in: {half: 150, day: 600}
+    out: {level: 216.404256133345, now: 72.354819950783, share: 33.435026299205, say: out}

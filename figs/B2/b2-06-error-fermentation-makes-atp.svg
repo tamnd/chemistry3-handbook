@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-06-error-fermentation-makes-atp from figs/B2/b2-06-labs.py, function wrong_place; fig:fer-error-atp -->
-<metadata id="m3-figure">{"name": "b2-06-error-fermentation-makes-atp", "source": "figs/B2/b2-06-labs.py", "function": "wrong_place", "labels": ["fig:fer-error-atp"], "sha256": "455561e401f7e71db351651c84a2f42a40e8277a08328140f5a05dc8b8292c47", "kind": "drawing", "alt": "Two columns with glucose, pyruvate and lactate. Left, with a red cross: two ATP stand beside the last step. Right, with a hook: two ATP stand beside glycolysis, and beside the last step stand two trays that are emptied."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-error-fermentation-makes-atp", "source": "figs/B2/b2-06-labs.py", "function": "wrong_place", "labels": ["fig:fer-error-atp"], "sha256": "04b5bc2de93ee6bdeddb512f6bc3d5e9ad9d95c0f7cd4d4fdfac326bd37deb1b", "kind": "drawing", "alt": "Two columns with glucose, pyruvate and lactate. Left, with a red cross: two ATP stand beside the last step. Right, with a hook: two ATP stand beside glycolysis, and beside the last step stand two trays that are emptied."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

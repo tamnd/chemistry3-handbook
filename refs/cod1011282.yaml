@@ -1,0 +1,11 @@
+key: cod1011282
+type: web
+title: "Crystallography Open Database, entry 1011282: sodium fluoride"
+publisher: Crystallography Open Database
+year: 1920
+url: https://www.crystallography.net/cod/1011282.html
+accessed: 2026-12-28
+open: true
+note: "From W. L. Bragg, Nature 105, 1920, pages 646 to 648. A cube of 478 pm."
+uses:
+  M2/01: "An early edge of sodium fluoride, to compare with a later one."

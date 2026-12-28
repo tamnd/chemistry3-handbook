@@ -1,0 +1,11 @@
+key: wikipediakaminsky2026
+type: web
+title: "Kaminsky catalyst"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Kaminsky_catalyst
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  I3/12: "What the helper does, and which shape gives which chain."

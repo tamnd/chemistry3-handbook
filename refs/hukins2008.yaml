@@ -1,0 +1,13 @@
+key: hukins2008
+type: article
+authors: [D. W. L. Hukins, A. Mahomed, S. N. Kukureka]
+title: "Accelerated aging for testing polymeric biomaterials and medical devices"
+publisher: "Medical Engineering & Physics"
+year: 2008
+doi: 10.1016/j.medengphy.2008.06.001
+url: https://doi.org/10.1016/j.medengphy.2008.06.001
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read. The factor of two for each ten degrees is a rule, and the test must not be so hot that another process begins."
+uses:
+  M3/13: "The rule of thumb of the oven test."

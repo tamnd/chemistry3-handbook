@@ -4,6 +4,8 @@ title: Paper lab, a case in four sentences
 
 This lab needs a chair and a pen. You press a long story into four sentences, and then you compare it with somebody who read the same story.
 
+**Not yet tested by a person.** This lab needs paper, a pen and a partner. The three stories are invented, and no class has tried it.
+
 ::: lab lab:www-four-sentences (A case in four sentences) {kind=activity materials=none}
 **Question.** Do two people find the same missing question in the same story?
 

@@ -1,0 +1,4 @@
+"turns": "lượt"
+"helpers in the circle": "số phụ tá trong vòng"
+"computed for a model": "tính cho một mô hình"
+"Helpers against turns from 0 to 80, three curves from 100. A falls through 50 near turn 13 and goes on to nearly 0. B falls and comes to rest near 40. C stays at 100.": "Số phụ tá theo số lượt từ 0 đến 80, ba đường cong bắt đầu từ 100. A đi xuống qua 50 ở gần lượt 13 rồi tiếp tục đến gần 0. B đi xuống và dừng lại ở gần 40. C giữ ở 100."

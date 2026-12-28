@@ -1,0 +1,15 @@
+key: li2018spinel
+type: article
+authors: [C. Li, G. Habler, T. Griffiths, A. Rečnik, P. Jeřábek, L. C. Götze, C. Mangler, T. J. Pennycook, J. Meyer, R. Abart]
+title: "Structure evolution of h.c.p./c.c.p. metal oxide interfaces in solid-state reactions"
+journal: "Acta Crystallographica Section A: Foundations and Advances"
+volume: 74
+number: 5
+pages: 466-480
+year: 2018
+doi: 10.1107/S205327331800757X
+url: https://arxiv.org/abs/1804.05190
+open: true
+note: "The paper was read in the open version on arXiv. It cites older work for the ions that go in opposite directions; that work was not opened."
+uses:
+  M2/12: "The layer of spinel between magnesium oxide and aluminium oxide: which ions walk, which stay, and why a thin layer and a thick layer grow by two different laws."

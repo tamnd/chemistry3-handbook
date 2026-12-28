@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-10-problem-overrun from figs/E3/e3-10-graphs.py, function overrun; fig:yol-problem-overrun -->
-<metadata id="m3-figure">{"name": "e3-10-problem-overrun", "source": "figs/E3/e3-10-graphs.py", "function": "overrun", "labels": ["fig:yol-problem-overrun"], "sha256": "ea5d45e7be5fd9cf70092b79fd52f27b6d6194a2c73e6d943b1116a58201e3dc", "kind": "drawing", "alt": "Three times the same tub on a scale. Empty: 40 grams. Full of the mix: 590 grams. Full of the ice cream: 370 grams."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-problem-overrun", "source": "figs/E3/e3-10-graphs.py", "function": "overrun", "labels": ["fig:yol-problem-overrun"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "drawing", "alt": "Three times the same tub on a scale. Empty: 40 grams. Full of the mix: 590 grams. Full of the ice cream: 370 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

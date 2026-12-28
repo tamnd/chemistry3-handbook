@@ -20,7 +20,7 @@ Trong mô hình cái đinh bị gỉ, Tập P2 đã dùng 0,06 V cho một hệ 
 - *Bước ấy nằm chính xác ở đâu?* Chúng tôi đặt cả $\eta$ vào giữa kim loại và ion phản ứng. Trong dung dịch loãng, một phần rơi trong đám mây. Nó làm đổi cái đẩy, và làm đổi cả số ion chờ ở ranh giới. Chương 4 có độ lớn của phần này.
 - *Nồng độ của ai?* $j_0$ phụ thuộc nồng độ của cả hai dạng (@exr:btv-exchange-and-concentration). Một cái bảng cho $j_0$ mà không cho nồng độ thì chỉ cho một nửa thông tin.
 - *Diện tích nào?* Mọi mật độ dòng điện trong chương này tính theo diện tích bạn nhìn thấy. Một điện cực nhám có bề mặt thật lớn hơn nhiều. Một phần chỗ lệch giữa các bảng có thể đến từ đó.
-- *Điện áp lúc nghỉ của pin nhiên liệu.* Với hydrogen và không khí, chúng tôi chờ đợi gần 1,2 V, mà chồng pin cho 0,95 V. Có thể một phản ứng khác nhận electron ở phía oxygen, hoặc một ít hydrogen lọt qua màng. Bộ số liệu này không nói được là cái nào. Chương 12 nói về những điện cực có hai phản ứng.
+- *Điện áp lúc nghỉ của pin nhiên liệu.* Với hydrogen và không khí, chúng tôi dự đoán gần 1,2 V, mà chồng pin cho 0,95 V. Có thể một phản ứng khác nhận electron ở phía oxygen, hoặc một ít hydrogen lọt qua màng. Bộ số liệu này không nói được là cái nào. Chương 12 nói về những điện cực có hai phản ứng.
 - *Độ dốc 82 mV.* Chúng tôi tìm ra nó với một điện trở như nhau ở mọi mức tải. Nếu màng khô hơn ở các mức tải nhỏ, một phần của độ dốc thuộc về màng. Các tác giả của bộ số liệu còn đo bằng những sóng nhỏ, và các phép đo ấy có thể trả lời câu hỏi. Chúng tôi đã không dùng chúng.
 - *Chì trong acid.* Một bảng cho $j_0$ trên chì, một bảng khác cho quá thế ở 1 mA/cm², và chúng lệch nhau 37 lần. Chúng tôi chưa tìm ra bảng nào gần với chì sạch hơn.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="183.67pt" viewBox="0 0 365.43 183.67">
 <!-- figure b3-13-quality-in-tens from figs/B3/b3-13-quality-in-tens.py, function quality; fig:sqc-quality -->
-<metadata id="m3-figure">{"name": "b3-13-quality-in-tens", "source": "figs/B3/b3-13-quality-in-tens.py", "function": "quality", "labels": ["fig:sqc-quality"], "sha256": "c859f569e4c4246fe84bdf1bd028203db31aaf00828b268171edc56e765c4880", "kind": "graph", "alt": "A curve in the form of an S. It gives the percent of reads without a fault against the quality from 10 to 50. At Q10 it is zero, at Q20 it is 22, at Q30 it is 86 and at Q40 it is 99 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-quality-in-tens", "source": "figs/B3/b3-13-quality-in-tens.py", "function": "quality", "labels": ["fig:sqc-quality"], "sha256": "f23f91c24398ca0a8b3115a849ecb17481ad821a84927d1e17351abb43b950e9", "kind": "graph", "alt": "A curve in the form of an S. It gives the percent of reads without a fault against the quality from 10 to 50. At Q10 it is zero, at Q20 it is 22, at Q30 it is 86 and at Q40 it is 99 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

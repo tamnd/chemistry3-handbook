@@ -12,4 +12,5 @@ accessed: 2026-12-28
 open: true
 note: "The places are in entry 4OGA of the Protein Data Bank, which was read. The paper was not. The extract is in data/B2/insulin-on-its-receptor."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/14: "Insulin on two pieces of its receptor."

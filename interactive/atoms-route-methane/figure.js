@@ -34,6 +34,9 @@ chbFigure("atoms-route-methane", (function () {
       ["", c * C + h * HY + o * O - f[4]], ["", ox * 2 * O], ["", -c * (C + 2 * O - CO2)], ["", -h / 2 * (2 * HY + O - WATER)]].map(function (s, k) {
         return [[f[0], amount(ox) + "O2", amount(c) + "CO2", amount(h / 2) + "H2O"][k], s[1]]; }) };
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -59,7 +62,7 @@ chbFigure("atoms-route-methane", (function () {
         out.push(rung(286, 436, end, part(a.c, "CO2(g)").concat(part(a.h / 2, "H2O(g)")).join(" + "), true));
         out.push('<text font-size="12" x="436" y="' + (y(0) - 6).toFixed(1) + '" text-anchor="end" ' + ink("fill", OUT) + ">\u2212" + Math.abs(m.here).toFixed(2) + "</text>");
       }
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

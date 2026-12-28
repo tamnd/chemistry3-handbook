@@ -1,0 +1,11 @@
+key: cod4104985
+type: web
+title: "Crystallography Open Database, entry 4104985: a pair of molybdenum atoms with two bridges"
+publisher: Crystallography Open Database
+year: 2009
+url: "https://www.crystallography.net/cod/4104985.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From Y.-C. Tsai and others, Journal of the American Chemical Society 131, 2009, pages 12534 to 12535, doi 10.1021/ja905035f. 150 K. In the public domain."
+uses:
+  I3/14: "Mo to Mo 201.6 pm, computed from the record."

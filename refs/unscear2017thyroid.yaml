@@ -1,0 +1,11 @@
+key: unscear2017thyroid
+type: web
+title: "Evaluation of data on thyroid cancer in regions affected by the Chernobyl accident"
+publisher: "United Nations Scientific Committee on the Effects of Atomic Radiation"
+year: 2018
+url: https://www.unscear.org/unscear/uploads/documents/publications/Chernobyl_WP_2017.pdf
+accessed: 2026-12-28
+open: true
+note: "A white paper of the committee. All rights reserved: single numbers are cited."
+uses:
+  P10/14: "The number of cases until 2015 and the share that is due to the radiation, with its range."

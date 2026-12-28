@@ -1,0 +1,16 @@
+key: langmuir1917
+type: article
+authors: [Irving Langmuir]
+title: "The Constitution and Fundamental Properties of Solids and Liquids. II. Liquids"
+journal: Journal of the American Chemical Society
+volume: 39
+number: 9
+year: 1917
+pages: 1848-1906
+doi: 10.1021/ja02254a006
+url: https://zenodo.org/records/1429064
+open: true
+note: "Table I on page 1865 has the area and the height of nine molecules on water. Figures 8 and 9 on page 1873 have the push of a layer of palmitic acid at 16 and 45 degrees. The pages on the balance, on the law of a flat gas and on three states of a layer were read, too. The rest was not read."
+uses:
+  P8/04: "The areas and heights of nine molecules, the push of a layer of palmitic acid, and the word that the heads are in the water."
+  P8/99: "The source of data/P8/palmitic-layer-1917, on the page with the data."

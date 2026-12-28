@@ -175,7 +175,7 @@ Dùng cho @exr:hgm-a-fifth-less. Số điểm mất đi theo lượng chì trong
 ::: exercise exr:hgm-bone {level=3 kind=derivation}
 Hãy làm một mô hình cơ thể có hai hộp. Hộp máu $B$ mất một nửa chì của nó trong 34 ngày. Một phần $f$ của lượng rời hộp ấy đi vào xương, phần còn lại rời cơ thể. Hộp xương $M$ mất một nửa trong 13 năm, và tất cả lượng ấy trở lại máu.
 
-1. Mọi thứ ở trạng thái dừng. Hãy chứng tỏ rằng $M/B = f\,\tau_M/\tau_B$. Vì sao bạn được dùng các chu kì bán huỷ thay cho các thời gian lưu?
+1. Mọi thứ ở trạng thái dừng. Hãy chứng tỏ rằng $M/B = f\,\tau_M/\tau_B$. Vì sao bạn được dùng các thời gian vơi một nửa thay cho các thời gian lưu?
 2. Một người lớn có 94 phần trăm chì trong xương. Hãy coi 6 phần trăm còn lại là hộp máu. $f$ lớn bao nhiêu?
 3. Hãy nói kết quả của câu 2 bằng một câu. Có gì đáng ngạc nhiên ở đó?
 4. Bây giờ người ấy không nhận thêm chì nữa. Hãy chứng tỏ rằng sau vài tháng, máu đứng ở khoảng $f$ lần giá trị cũ, và từ đó trở đi nó đi theo xương.

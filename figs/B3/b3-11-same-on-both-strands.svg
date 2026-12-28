@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-11-same-on-both-strands from figs/B3/b3-11-same-on-both-strands.py, function same; fig:gtl-same-on-both -->
-<metadata id="m3-figure">{"name": "b3-11-same-on-both-strands", "source": "figs/B3/b3-11-same-on-both-strands.py", "function": "same", "labels": ["fig:gtl-same-on-both"], "sha256": "0c89117eeaeb97ad6b5f6c26f5829e0819299acccdeffe53c65d2f09d3a96927", "kind": "structure", "alt": "The double strand GAATTC. Above, from the left, stands 5 prime, G, A, A, T, T, C, 3 prime. Below, from the left, stands 3 prime, C, T, T, A, A, G, 5 prime. A red mark points between G and A on the upper strand, and another one between A and G on the lower strand."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-same-on-both-strands", "source": "figs/B3/b3-11-same-on-both-strands.py", "function": "same", "labels": ["fig:gtl-same-on-both"], "sha256": "f28a9ea18b9ebab81ea6bb0e4ffd1d73f7660cff6c547bca9f2786b70142dfa5", "kind": "structure", "alt": "The double strand GAATTC. Above, from the left, stands 5 prime, G, A, A, T, T, C, 3 prime. Below, from the left, stands 3 prime, C, T, T, A, A, G, 5 prime. A red mark points between G and A on the upper strand, and another one between A and G on the lower strand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

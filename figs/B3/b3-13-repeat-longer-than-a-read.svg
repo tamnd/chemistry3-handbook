@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.96pt" height="212.47pt" viewBox="0 0 373.96 212.47">
 <!-- figure b3-13-repeat-longer-than-a-read from figs/B3/b3-13-repeat-longer-than-a-read.py, function repeat; fig:sqc-repeat -->
-<metadata id="m3-figure">{"name": "b3-13-repeat-longer-than-a-read", "source": "figs/B3/b3-13-repeat-longer-than-a-read.py", "function": "repeat", "labels": ["fig:sqc-repeat"], "sha256": "97007924176d721466d873cfcea269eb88c835dabf4f12eac0bc8d3f84de5e7c", "kind": "story", "alt": "Two long bars. The first one has the pieces A, R, B, R, C, R, D, and the second one A, R, C, R, B, R, D; the three pieces R are grey and alike. Between them lies one heap of short snips with arrows to both texts and an equals sign. Below, one long read goes from B through R into C; it has a check mark for the first text and a cross for the second."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-repeat-longer-than-a-read", "source": "figs/B3/b3-13-repeat-longer-than-a-read.py", "function": "repeat", "labels": ["fig:sqc-repeat"], "sha256": "6839533cb4c25c4252d32d9cd8f9f6eafc42620b4f3cda56ea6e46322c96473b", "kind": "story", "alt": "Two long bars. The first one has the pieces A, R, B, R, C, R, D, and the second one A, R, C, R, B, R, D; the three pieces R are grey and alike. Between them lies one heap of short snips with arrows to both texts and an equals sign. Below, one long read goes from B through R into C; it has a check mark for the first text and a cross for the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

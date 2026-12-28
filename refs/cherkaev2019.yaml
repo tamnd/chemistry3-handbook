@@ -1,0 +1,13 @@
+key: cherkaev2019
+type: thesis
+authors: [Alexey Cherkaev]
+title: "The art of soaking rocks: systematic study of liquid and solute flow in packed rock beds in the context of heap leaching"
+publisher: University of Cape Town
+year: 2019
+url: https://hdl.handle.net/11427/36758
+accessed: 2026-12-28
+open: true
+note: "Doctoral thesis, with all rights reserved, so nothing is quoted and no figure or table is copied. Read: the parts on the columns, on the tests with a tracer and on the models of the flow. The author warns that a curve like that of a stirred tank does not prove a stirred tank, and he thinks of channels of different length side by side."
+uses:
+  T6/11: "How the columns were built and watered, and what the author makes of the curves."
+  T6/99: "The thesis behind the columns of rock, in the list of the data."

@@ -16,16 +16,16 @@ You need about 45 minutes. Before the lab an adult cuts two squares of about 15 
 
 ::: safety
 
-- **Eyes:** everybody at the table wears safety glasses, because blue water splashes when you rinse. If it gets into an eye, rinse with much water from the tap and call the poison centre.
+- **Eyes:** everybody at the table wears safety glasses, because blue water splashes when you rinse. If it gets into an eye, rinse at once with much running water. Somebody calls the poison centre while you rinse, and you do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Only this.** Only food colour from a food shop, at most five drops, and water from the tap. No other dye, no cleaning product, nothing warm and nothing heated. No cloth that somebody still wants to wear.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
-- **Not for food.** Nobody drinks from a lab, and nobody eats at the table. Write "LAB, do not drink" on the bowls and the jug. They do not go back to the kitchen.
+- **Not for food.** Nobody drinks from a lab, and nobody eats at the table. Write "LAB, do not drink" on the bowls and the jug. The bowls, the jug, the spoon and the tray do not go back to the kitchen.
 - **Stains:** the colour stains cloth, skin and wood. Wear an old shirt and work on the tray.
 - **Small children and pets:** no child under six years and no pet is in the room until all is put away.
 - **Cutting:** the adult cuts the squares before you start and puts the scissors away.
 - **The floor:** wipe up water at once, because people slip on it. The phone stands on something firm, away from the bowls.
 - **Afterwards:** the blue water goes into the sink with more water. The paper and the cloth go into the waste bin. The bottle of food colour goes back to its closed place, where no small child can reach it. Wash your hands with soap.
-- **If something goes wrong:** if somebody has swallowed something or feels ill, call for help at once. Emergency number: ______ Poison centre: ______
+- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Call the poison centre when somebody has swallowed something or has it in an eye, and do not make the person vomit [@poisoncontrolfirstaid2026]. Emergency number: ______ Poison centre: ______
 
 :::
 

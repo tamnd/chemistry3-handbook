@@ -1,0 +1,12 @@
+key: klobes2006
+type: report
+authors: [Petra Klobes, Klaus Meyer, Ronald G. Munro]
+title: "Porosity and Specific Surface Area Measurements for Solid Materials"
+publisher: "National Institute of Standards and Technology, Special Publication 960-17"
+year: 2006
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication960-17.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the classes of pores, the six types of isotherms and the loop, the Kelvin equation for nitrogen with 0.953 nm, the choice of the branch, and mercury with its tension, its angles, its range of pressure and what stays inside."
+uses:
+  P8/07: "Classes of holes, the shapes of the curves, the constant for nitrogen, and the numbers for mercury."

@@ -9,7 +9,7 @@ It has one thing in common with all the others. It is counted in moles, and mole
 ## A mole of light {#sec:nrj-mole-of-light}
 
 At 20 °C the thermal motion has about 2.4 kJ for each mole of molecules ($RT$). A photon of blue light, 450 nm, brings
-$$ \frac{119{,}627}{450} = 266\ \text{kJ for a mole} $$
+$$ \frac{\qty{119627}{}}{450} = 266\ \text{kJ for a mole} $$
 to a single place (@eq:lin-photon). That is a hundred times as much, and the liquid around it stays cool. *This* is what light can do and a wall cannot: put much energy into one molecule and leave its neighbours as they are.
 
 ::: figure fig:nrj-mole-of-light {fig=t3-06-mole-of-light width=1}
@@ -39,7 +39,7 @@ Kilowatt hours for one kilogram against the quantum yield, computed for three ef
 :::
 
 The law of @fig:nrj-lamp-account in symbols, with the efficiency $\eta$ of the lamp, the wavelength $\lambda$ in nanometres and the molar mass $M$ in g/mol:
-$$ W = \frac{119{,}627}{\lambda\,\Phi\,\eta\,M}\ \text{MJ for one kilogram.} $$ {#eq:nrj-lamp}
+$$ W = \frac{\qty{119627}{}}{\lambda\,\Phi\,\eta\,M}\ \text{MJ for one kilogram.} $$ {#eq:nrj-lamp}
 
 There is a good surprise too. If the photon only starts a chain, one of them makes ten or a hundred molecules, and $\Phi$ is larger than 1. Then the light on the bill is nearly nothing. So "a photon route" can be the cheapest or the dearest of all. The word does not say which, and $\Phi$ does.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="205.27pt" viewBox="0 0 371.64 205.27">
 <!-- figure b3-13-stopper-that-can-be-undone from figs/B3/b3-13-stopper-that-can-be-undone.py, function undone; fig:sqc-undone -->
-<metadata id="m3-figure">{"name": "b3-13-stopper-that-can-be-undone", "source": "figs/B3/b3-13-stopper-that-can-be-undone.py", "function": "undone", "labels": ["fig:sqc-undone"], "sha256": "1a606a3ec0480595caf10cfc0c155514ba152cf5b489b7c80846ac9d56fa1244", "kind": "drawing", "alt": "Three boxes in a circle of arrows. In the first one a third letter, C, has been added to a new chain; it has a black cap at its end and a blue dye. In the second one the dye lights up and an eye of a camera looks at it. In the third one the cap and the dye are gone. An arrow leads back to the first box, with the words: the next round."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-stopper-that-can-be-undone", "source": "figs/B3/b3-13-stopper-that-can-be-undone.py", "function": "undone", "labels": ["fig:sqc-undone"], "sha256": "04134f0d4b746959ae5fe8de76eee73490eee2f5feecec17e279be72a7229f3a", "kind": "drawing", "alt": "Three boxes in a circle of arrows. In the first one a third letter, C, has been added to a new chain; it has a black cap at its end and a blue dye. In the second one the dye lights up and an eye of a camera looks at it. In the third one the cap and the dye are gone. An arrow leads back to the first box, with the words: the next round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

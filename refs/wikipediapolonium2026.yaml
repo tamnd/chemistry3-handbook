@@ -1,0 +1,11 @@
+key: wikipediapolonium2026
+type: web
+title: "Polonium"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Polonium
+accessed: 2026-12-28
+open: true
+note: "The alpha form is the only known simple cubic crystal with one atom in the cell at room conditions. The main hazard is its radioactivity, and less than a microgram of polonium-210 can kill an adult."
+uses:
+  M2/03: "That polonium is dangerous in tiny amounts, and that its cell is the only one of its kind."

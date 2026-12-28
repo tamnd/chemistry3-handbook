@@ -1,0 +1,50 @@
+# P10, Chapter 5. What is left of alpha particles of 5.49 MeV and of photons of 662 keV (narrow beam) in water. One number for the depth: micrometres for the alpha particles, centimetres for the photons.
+# The mean range of the alpha particles is 43.1 micrometres (niststar2026); the steep piece from 41.6 to 44.6 is drawn by hand for the small spread of the ranges. Photons: exp(-0.08576 x), nistxcom2026.
+# The still picture is figs/P10/p10-05-layers.py. The checks were computed in Python.
+inputs:
+  - key: depth
+    label: {en: "Depth in water, µm for alpha and cm for photons", vi: "Độ sâu trong nước, µm cho alpha và cm cho photon"}
+    min: 0
+    max: 80
+    step: 1
+    start: 8
+readout:
+  - key: alpha
+    label: {en: "Alpha particles left, percent", vi: "Hạt alpha còn lại, phần trăm"}
+    digits: 0
+  - key: photon
+    label: {en: "Photons left, percent", vi: "Photon còn lại, phần trăm"}
+    digits: 1
+  - key: one
+    label: {en: "One photon passes of", vi: "Một photon đi qua trong số"}
+    digits: 1
+say:
+  start:
+    en: "Both start with all their particles."
+    vi: "Cả hai bắt đầu với đầy đủ số hạt."
+  before:
+    en: "The alpha particles are slower now, but all of them are still there. Of the photons some have ended already."
+    vi: "Các hạt alpha đã chậm lại nhưng vẫn còn đủ. Một số photon thì đã kết thúc."
+  edge:
+    en: "Here the alpha particles stop, nearly all at the same depth. This is their range."
+    vi: "Ở đây các hạt alpha dừng lại, gần như cùng một độ sâu. Đó là quãng chạy của chúng."
+  behind:
+    en: "No alpha particle gets here. For the photons there is no such depth: some always get through."
+    vi: "Không hạt alpha nào tới được đây. Với photon không có độ sâu như vậy: luôn có một số đi qua."
+checks:
+  - in: {depth: 8}
+    out: {alpha: 100.000000000, photon: 50.3546106007, one: 1.98591546647, say: before}
+  - in: {depth: 0}
+    out: {alpha: 100.000000000, photon: 100.000000000, one: 1.00000000000, say: start}
+  - in: {depth: 41}
+    out: {alpha: 100.000000000, photon: 2.97133155093, one: 33.6549450259, say: before}
+  - in: {depth: 42}
+    out: {alpha: 96.5000000000, photon: 2.72713112311, one: 36.6685705549, say: edge}
+  - in: {depth: 43}
+    out: {alpha: 56.1428571429, photon: 2.50300043437, one: 39.9520505977, say: edge}
+  - in: {depth: 44}
+    out: {alpha: 5.25000000000, photon: 2.29729004277, one: 43.5295492246, say: edge}
+  - in: {depth: 45}
+    out: {alpha: 0.00000000000, photon: 2.10848606662, one: 47.4273942726, say: behind}
+  - in: {depth: 80}
+    out: {alpha: 0.00000000000, photon: 0.104807513704, one: 954.130066304, say: behind}

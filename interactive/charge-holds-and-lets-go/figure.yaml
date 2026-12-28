@@ -1,0 +1,37 @@
+# P10, chapter 10. One molybdate ion, MoO4 with two negative charges, on a surface with positive charges. A beta decay adds one proton to the nucleus and leaves the
+# shell of electrons as it is, so the charge goes from -2 to -1 and the ion is pertechnetate, TcO4. Schematic, with one neighbour that has not decayed. The checks
+# are the account of the charges by hand: 42 + 1 = 43 and -2 + 1 = -1.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: protons
+    label: {en: "Protons in the nucleus of the right ion", vi: "Số proton trong hạt nhân của ion bên phải"}
+  - key: charge
+    label: {en: "Charge of the right ion", vi: "Điện tích của ion bên phải"}
+say:
+  held:
+    en: "Two molybdate ions sit on the surface. Two negative charges hold each of them, and the stream runs past."
+    vi: "Hai ion molypdat nằm trên bề mặt. Hai điện tích âm giữ chặt mỗi ion, còn dòng chất lỏng chảy qua."
+  decay:
+    en: "In the right one a neutron becomes a proton, and an electron flies out. The ion is pertechnetate now, with one charge."
+    vi: "Ở ion bên phải, một neutron biến thành proton và một electron bay ra. Giờ nó là ion pertecnetat, chỉ còn một điện tích."
+  weak:
+    en: "One charge holds only weakly. The neighbour with two charges stays."
+    vi: "Một điện tích chỉ giữ được yếu. Ion bên cạnh có hai điện tích thì vẫn ở lại."
+  gone:
+    en: "The stream takes the pertechnetate along. The molybdate stays, and it will be the next one some day."
+    vi: "Dòng chất lỏng mang ion pertecnetat đi. Ion molypdat ở lại, rồi sẽ có lúc đến lượt nó."
+checks:
+  - in: {step: 1}
+    out: {protons: 42, charge: -2, say: held}
+  - in: {step: 2}
+    out: {protons: 43, charge: -1, say: decay}
+  - in: {step: 3}
+    out: {protons: 43, charge: -1, say: weak}
+  - in: {step: 4}
+    out: {protons: 43, charge: -1, say: gone}

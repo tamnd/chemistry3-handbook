@@ -12,7 +12,7 @@ Write down three predictions. The last glass in which I see the colour is number
 
 ::: lab lab:trc-can-you-still-see-it (Eleven glasses, and four of them are blanks) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 100 mL, water, coffee-filter 1 piece, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
-The trace is a kitchen colour in tap water. It takes an hour, and an hour before it for the juice. Two people are better than one.
+The trace is a kitchen colour in tap water. It takes an hour, and an hour before it for the juice. Two people do it, and one of them is an adult.
 
 ::: safety {}
 
@@ -54,7 +54,7 @@ The row before it is mixed up. Each glass has a third of the glass before it. Th
 10. Go out. The helper mixes them again. Judge all eleven once more.
 11. Now turn the cups and read the numbers.
 
-If you are by yourself, close your eyes on a chair and count to sixty between mixing and looking. Move the cups about on the tray for a while with your eyes open, but do not look at the colour. You will cheat a little without knowing it. Write that down, too.
+If the other person cannot move the cups for you, close your eyes on a chair and count to sixty between mixing and looking. Move the cups about on the tray for a while with your eyes open, but do not look at the colour. You will cheat a little without knowing it. Write that down, too.
 
 | Cup | Share of cup 1 | First answer | Second answer |
 | --- | ---: | --- | --- |

@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
   - key: round
-    label: {en: "Round", vi: "Vòng chơi"}
+    label: {en: "Round", vi: "Lượt"}
     min: 0
     max: 20
     step: 1
@@ -23,19 +23,19 @@ readout:
     unit: ""
     digits: 0
   - key: mark
-    label: {en: "Mean mark, without its sign", vi: "Dấu trung bình, không kể âm dương"}
+    label: {en: "Mean mark, without its sign", vi: "Điểm trung bình, không kể dấu"}
     unit: ""
     digits: 3
 say:
   all:
     en: "All 16 squares agree. No break is left."
-    vi: "Cả 16 ô đều giống nhau. Không còn chỗ gãy nào."
+    vi: "Cả 16 ô đều giống nhau. Không còn chỗ đứt nào."
   most:
     en: "Most squares agree. The red lines are the breaks."
-    vi: "Phần lớn các ô giống nhau. Các vạch đỏ là những chỗ gãy."
+    vi: "Phần lớn các ô giống nhau. Các vạch đỏ là những chỗ đứt."
   mixed:
     en: "The squares are mixed. The red lines are the breaks."
-    vi: "Các ô còn lẫn lộn. Các vạch đỏ là những chỗ gãy."
+    vi: "Các ô còn lẫn lộn. Các vạch đỏ là những chỗ đứt."
 # By another way: the dark squares were counted in the grids of the Python program.
 checks:
   - in: {cold: 2, round: 0}

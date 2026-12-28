@@ -12,18 +12,18 @@ readout:
     label: {en: "X on the grains", vi: "X trên các hạt"}
     digits: 0
   - key: company
-    label: {en: "Company on the grains", vi: "Chất đi kèm trên các hạt"}
+    label: {en: "Company on the grains", vi: "Chất đi cùng trên các hạt"}
     digits: 0
 say:
   both:
     en: "Both guests like the grains better than this liquid. Both are held, and the liquid below is empty."
-    vi: "Cả hai loại khách đều thích các hạt hơn chất lỏng này. Cả hai bị giữ lại, và chất lỏng ở dưới không có gì."
+    vi: "Cả hai vị khách đều thích các hạt hơn chất lỏng này. Cả hai bị giữ lại, và trong chất lỏng ở dưới không có ai."
   one:
     en: "The company likes this liquid and goes with it. X stays on the grains. This is the wash."
-    vi: "Chất đi kèm thích chất lỏng này và đi theo nó. X ở lại trên các hạt. Đây là bước rửa."
+    vi: "Chất đi cùng thích chất lỏng này và đi theo nó. X ở lại trên các hạt. Đây là bước rửa."
   none:
     en: "In this liquid nobody is held. If the company is still there, it comes out together with X."
-    vi: "Trong chất lỏng này không ai bị giữ lại. Nếu chất đi kèm vẫn còn, nó sẽ ra cùng với X."
+    vi: "Trong chất lỏng này không ai bị giữ lại. Nếu chất đi cùng vẫn còn ở đó, nó sẽ ra cùng với X."
 checks:
   - in: {liquid: 1}
     out: {guest: 8, company: 8, say: both}

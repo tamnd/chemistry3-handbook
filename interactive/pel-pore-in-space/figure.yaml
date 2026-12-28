@@ -1,0 +1,54 @@
+# T6, chapter 9. A block of 7 x 3 x 3 knots and 138 equal pores. A share of the pores is closed: those with the smallest numbers in a fixed row of random
+# numbers (start 86). Outside the left face the level is 1, outside the right face 0. The still picture is figs/T6/t6-09-pore-in-space.py.
+uses: space
+inputs:
+  - key: closed
+    label: {en: "Closed pores, of each 100", vi: "Số lỗ bị bịt, trên mỗi 100"}
+    min: 0
+    max: 60
+    step: 5
+    start: 40
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 24
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 20
+readout:
+  - key: steps
+    label: {en: "Steps of the shortest way, 0 if there is none", vi: "Số bước của đường ngắn nhất, 0 nếu không có"}
+    digits: 0
+  - key: through
+    label: {en: "What still goes through, of each 100", vi: "Lượng còn đi qua được, trên mỗi 100"}
+    digits: 1
+say:
+  open:
+    en: "Each pore is open. Nine straight ways of six steps lie side by side, and all that can go through does."
+    vi: "Mọi lỗ đều mở. Chín đường thẳng sáu bước nằm cạnh nhau, và lượng đi qua đạt mức cao nhất."
+  straight:
+    en: "There is still a straight way with six steps. Less goes through all the same, because fewer ways are open."
+    vi: "Vẫn còn một đường thẳng sáu bước. Nhưng lượng đi qua vẫn ít hơn, vì số đường mở ít hơn."
+  bends:
+    en: "No straight way is left. The shortest one makes bends, and only a small part of what went through before still does."
+    vi: "Không còn đường thẳng nào. Đường ngắn nhất phải rẽ nhiều lần, và chỉ một phần nhỏ lượng ban đầu còn đi qua được."
+  blocked:
+    en: "Most knots still have open pores, and no way leads through. A net can hold much empty space and let nothing pass."
+    vi: "Phần lớn các nút vẫn có lỗ mở, vậy mà không đường nào thông suốt. Một mạng lỗ có thể rất rỗng mà không cho gì đi qua."
+# A second calculation: the same balances in Python, solved by repeated averaging instead of elimination.
+checks:
+  - in: {closed: 0, turn: 24, tilt: 20}
+    out: {steps: 6, through: 100, say: open}
+  - in: {closed: 20, turn: 0, tilt: 0}
+    out: {steps: 6, through: 71.77303750517, say: straight}
+  - in: {closed: 40, turn: 24, tilt: 20}
+    out: {steps: 9, through: 30.26489977889, say: bends}
+  - in: {closed: 50, turn: 90, tilt: 0}
+    out: {steps: 10, through: 17.44024816615, say: bends}
+  - in: {closed: 60, turn: 24, tilt: 90}
+    out: {steps: 0, through: 0, say: blocked}

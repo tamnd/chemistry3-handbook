@@ -1,0 +1,53 @@
+# P8, chapter 10. Stokes' law for a ball in still water at 25 °C, and the gravitational length kT/F. The still picture is figs/P8/p8-10-time-to-fall.py.
+inputs:
+  - key: p
+    label: {en: "Size in steps of ten (1 is 10 nm, 3 is 1 µm, 5 is 100 µm)", vi: "Cỡ hạt theo bậc mười (1 là 10 nm, 3 là 1 µm, 5 là 100 µm)"}
+    min: 1
+    max: 5
+    step: 0.1
+    start: 3
+  - key: rho
+    label: {en: "Density of the grain (g/cm³; quartz 2.65, gold 19.3)", vi: "Khối lượng riêng của hạt (g/cm³; thạch anh 2,65, vàng 19,3)"}
+    min: 1.05
+    max: 19.3
+    step: 0.05
+    start: 2.65
+readout:
+  - key: d
+    label: {en: "Diameter", vi: "Đường kính"}
+    unit: "µm"
+    digits: 3
+  - key: h
+    label: {en: "Time for 10 cm", vi: "Thời gian để rơi 10 cm"}
+    unit: "h"
+    digits: 2
+  - key: l
+    label: {en: "Gravitational length", vi: "Độ dài trọng trường"}
+    unit: "mm"
+    digits: 4
+say:
+  cloud:
+    en: "The formula gives a time, but the dance wins. In a glass of 10 cm such grains stay a cloud from top to bottom."
+    vi: "Công thức cho một thời gian, nhưng chuyển động Brown thắng. Trong cốc nước cao 10 cm, các hạt này vẫn là một đám mây từ trên xuống dưới."
+  layer:
+    en: "The grains come down in the end, but they never lie flat. The dance keeps them in a layer that is millimetres or centimetres high."
+    vi: "Cuối cùng các hạt cũng xuống dưới, nhưng không nằm yên. Chuyển động Brown giữ chúng trong một lớp cao cỡ milimét hoặc xentimét."
+  floor:
+    en: "Such grains fall and gather in a thin layer on the floor. The only question is how long you wait."
+    vi: "Các hạt này rơi và tụ thành một lớp mỏng ở đáy. Câu hỏi duy nhất là phải chờ bao lâu."
+# computed again in Python
+checks:
+  - in: {p: 1, rho: 2.65}
+    out: {d: 0.01, h: 274523.55774535105, l: 484.9970328517152, say: cloud}
+  - in: {p: 2, rho: 2.65}
+    out: {d: 0.09999999999999999, h: 2745.2355774535113, l: 0.4849970328517153, say: floor}
+  - in: {p: 3, rho: 2.65}
+    out: {d: 1.0, h: 27.45235577453511, l: 0.0004849970328517153, say: floor}
+  - in: {p: 4, rho: 2.65}
+    out: {d: 10.0, h: 0.27452355774535103, l: 4.849970328517152e-07, say: floor}
+  - in: {p: 1, rho: 19.3}
+    out: {d: 0.01, h: 24792.381270515307, l: 43.80036253457736, say: layer}
+  - in: {p: 2, rho: 1.05}
+    out: {d: 0.09999999999999999, h: 85698.52970258315, l: 15.14024259588748, say: layer}
+  - in: {p: 5, rho: 19.3}
+    out: {d: 100.0, h: 0.00024792381270515306, l: 4.380036253457735e-11, say: floor}

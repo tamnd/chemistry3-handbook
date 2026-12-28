@@ -8,7 +8,7 @@ title: Wash a dough
 
 A dough is starch, water and a little protein. Starch grains do not dissolve in cold water, but they float away in it. The net of gluten does not float away. So one can take a dough apart with water and nothing else.
 
-::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring adult=true materials="flour 50 g, water, pocket-scale 1 piece, starch 35 g"}
+::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="flour 50 g, water, pocket-scale 1 piece, starch 35 g, safety-glasses 2 pieces"}
 
 **The question.** What stays in your hand when the starch has gone, and how much of it? First a guess. How many grams will the rest weigh, if the ball has 80 g at the start? ______
 
@@ -52,7 +52,7 @@ Do your own work first.
 
 *The rest.* A flour with 11 percent of protein has 5.5 g of it in 50 g. If 80 percent of this is gluten, there are 4.4 g of dry gluten (@ex:egg-flour). Wet gluten had about 3.1 times the mass of dry gluten in the wheats of @fig:egg-flours. So the forecast is
 
-$$ 4.4\ \text{g} \times 3.1 = 14\ \text{g} $$
+$$ \qty{4.4}{}\ \text{g} \times \qty{3.1}{} = 14\ \text{g} $$
 
 With the lowest share of @fig:egg-flours it is 8 g. Small pieces swim away with each bowl, and a rest that was not pressed well holds more water. So anything from 7 to 18 g is a good result. A rest of 30 g has much starch in it still: the last water was not clear.
 

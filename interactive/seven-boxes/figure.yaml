@@ -13,7 +13,7 @@ inputs:
     min: -180
     max: 180
     step: 5
-    start: -30
+    start: -60
   - key: tilt
     label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
     min: -90
@@ -30,22 +30,22 @@ readout:
 say:
   tric:
     en: "Triclinic: there is no axis, and nothing is forced. You must give three edges and three angles."
-    vi: "Hệ ba nghiêng: không có trục nào, nên không có gì bị buộc. Bạn phải cho ba cạnh và ba góc."
+    vi: "Hệ tam tà: không có trục nào, nên không có gì bị buộc. Bạn phải cho ba cạnh và ba góc."
   mono:
     en: "Monoclinic: one direction of order 2. The edge along it stands at right angles to the other two."
-    vi: "Hệ một nghiêng: một phương bậc 2. Cạnh dọc theo phương đó vuông góc với hai cạnh kia."
+    vi: "Hệ đơn tà: một phương bậc 2. Cạnh dọc theo phương đó vuông góc với hai cạnh kia."
   orth:
     en: "Orthorhombic: three directions of order 2 at right angles. All angles are 90 degrees, and the edges may differ."
     vi: "Hệ trực thoi: ba phương bậc 2 vuông góc với nhau. Mọi góc là 90 độ, còn các cạnh có thể khác nhau."
   tetr:
     en: "Tetragonal: one direction of order 4. The floor is a square."
-    vi: "Hệ bốn phương: một phương bậc 4. Đáy là hình vuông."
+    vi: "Hệ tứ phương: một phương bậc 4. Đáy là hình vuông."
   trig:
     en: "Trigonal: one direction of order 3. The box can be the same as in the hexagonal system. The axis tells them apart."
-    vi: "Hệ ba phương: một phương bậc 3. Ô có thể giống hệt ô của hệ sáu phương. Trục mới cho biết là hệ nào."
+    vi: "Hệ tam phương: một phương bậc 3. Ô có thể giống hệt ô của hệ lục phương. Trục mới cho biết là hệ nào."
   hexa:
     en: "Hexagonal: one direction of order 6. Two edges are equal, with an angle of 120 degrees."
-    vi: "Hệ sáu phương: một phương bậc 6. Hai cạnh bằng nhau và tạo góc 120 độ."
+    vi: "Hệ lục phương: một phương bậc 6. Hai cạnh bằng nhau và tạo góc 120 độ."
   cube:
     en: "Cubic: four directions of order 3, along the diagonals of the cube. One edge is enough."
     vi: "Hệ lập phương: bốn phương bậc 3, dọc theo các đường chéo của khối lập phương. Chỉ cần một cạnh là đủ."

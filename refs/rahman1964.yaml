@@ -1,0 +1,15 @@
+key: rahman1964
+type: article
+authors: [A. Rahman]
+title: Correlations in the Motion of Atoms in Liquid Argon
+journal: Physical Review
+volume: 136
+issue: 2A
+year: 1964
+pages: "A405-A411"
+doi: 10.1103/PhysRev.136.A405
+accessed: 2026-12-28
+open: false
+note: We read only the abstract on the page of the publisher. It has 864 particles with a Lennard-Jones potential on a CDC 3600 computer, at 94.4 K and 1.374 g/cm3, and says that the pair-correlation function and the self-diffusion agree well with experiment, the second to 15 percent.
+uses:
+  Q2/09: "That a computer moved 864 balls of argon in 1964, with which pair curve and with which result."

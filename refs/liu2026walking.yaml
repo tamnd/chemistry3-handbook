@@ -1,0 +1,14 @@
+key: liu2026walking
+type: article
+authors: [Tian Liu, Rong Gao, Qingqiang Gou, Randi Zhang, Jingshuang Yang, Jingjing Lai, Qiang Yue, Ying Wang]
+title: "Recent Advances in α-Diimine Nickel Complexes for the Synthesis of Polyethylene Elastomers via Chain Walking"
+journal: "Polymers"
+year: 2026
+volume: "18"
+number: "16"
+pages: "1933"
+doi: "10.3390/polym18161933"
+open: true
+note: "Read in part. CC BY 4.0."
+uses:
+  I3/12: "How many branches a walking nickel atom makes, and how crowded groups slow the walk."

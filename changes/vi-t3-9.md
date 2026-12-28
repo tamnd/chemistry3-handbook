@@ -1,0 +1,2 @@
+- Added: Chapter 9 of T3, "Designed to Be Less Toxic", in Vietnamese ("Thiết kế để bớt độc"), with its figures.
+- Fixed: In the notes of Chapter 9 of T3, the two thresholds of mass now stand at the second gate, uptake, where the chapter has them.

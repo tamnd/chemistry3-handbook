@@ -1,0 +1,11 @@
+key: noaachristal2026
+type: web
+title: "Triethylaluminum (TAL), data sheet of the CHRIS manual"
+publisher: National Oceanic and Atmospheric Administration
+year: 2026
+url: https://cameochemicals.noaa.gov/chris/TAL.pdf
+accessed: 2026-12-28
+open: true
+note: "A sheet of the Coast Guard of the USA, kept by CAMEO Chemicals."
+uses:
+  I3/12: "The danger of an aluminium alkyl."

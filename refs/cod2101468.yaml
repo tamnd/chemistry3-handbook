@@ -1,0 +1,11 @@
+key: cod2101468
+type: web
+title: "Crystallography Open Database, entry 2101468: vanadocene at 108 K"
+publisher: Crystallography Open Database
+year: 1996
+url: https://www.crystallography.net/cod/2101468.html
+accessed: 2026-12-28
+open: true
+note: "From M. Yu. Antipin and R. Boese, Acta Crystallographica B 52, 1996, pages 314 to 322, doi 10.1107/S0108768195012213. The file may be used within the scientific community with credit to the paper."
+uses:
+  I3/01: "Vanadium to carbon 226.0 to 227.8 pm, computed from the record."

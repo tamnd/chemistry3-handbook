@@ -1,0 +1,15 @@
+key: mathur2023
+type: article
+authors: [Divita Mathur, Sebastián A. Díaz, Niko Hildebrandt, Ryan D. Pensack, Bernard Yurke, Austin Biaggne, Lan Li, Joseph S. Melinger, Mario G. Ancona, William B. Knowlton, Igor L. Medintz]
+title: "Pursuing excitonic energy transfer with programmable DNA-based optical breadboards"
+journal: "Chemical Society Reviews"
+year: 2023
+volume: "52"
+number: "22"
+pages: "7848-7948"
+doi: "10.1039/d0cs00936a"
+url: "https://europepmc.org/articles/PMC10642627"
+open: true
+note: "CC BY. Section 3 was read in the archive Europe PMC."
+uses:
+  P9/07: "The equations of rate, share and reach with the constant 0.02108, reaches from 2 to 10 nm, the direction factor from 0 to 4."

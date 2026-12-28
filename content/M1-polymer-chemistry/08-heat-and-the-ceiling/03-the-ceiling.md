@@ -28,7 +28,7 @@ Think of water in a closed jar. Some of it is always in the air above it, and ho
 Living chains of polystyrene are in balance with their monomer. How much of it is free at 25, 100, 200, 300 and 395 °C?
 
 At 100 °C, or 373.15 K, @eq:cei-monomer-left gives
-$$ \ln\frac{[\mathrm{M}]_\mathrm{eq}}{c_\mathrm{pure}} = \frac{-70000}{8.314 \times 373.15} + \frac{104}{8.314} = -22.56 + 12.51 = -10.05, $$
+$$ \ln\frac{[\mathrm{M}]_\mathrm{eq}}{c_\mathrm{pure}} = \frac{-70000}{\qty{8.314}{} \times \qty{373.15}{}} + \frac{104}{\qty{8.314}{}} = -\qty{22.56}{} + \qty{12.51}{} = -\qty{10.05}{}, $$
 and $\mathrm{e}^{-10.05} = 4.3 \times 10^{-5}$. Multiply by 8.7 mol/L for the concentration.
 
 | Temperature, °C | part of the pure liquid | mol/L |
@@ -94,7 +94,7 @@ The logarithm of the monomer that is left against $1/T$, for the numbers of styr
 This is how the two numbers are found when no calorimeter is at hand. Keep living chains at five temperatures, measure the free monomer each time, and draw the line.
 
 ::: figure fig:cei-heat-until {fig=m1-08-heat-until-it-lets-go width=1 interactive=heat-until-it-lets-go}
-Ten units and one living end in the pure liquid at five temperatures, with the numbers of styrene. The open balls are free monomer. The count at 300 and at 350 °C follows the balance, and at 25 °C and at 200 °C not one unit of ten is free. Computed. The size of the drawing is much too small for a real mean.
+Ten units and one living end in the pure liquid at five temperatures, with the numbers of styrene. The open balls are free monomer. The count at 300, 350 and 395 °C follows the balance, and at 25 °C and at 200 °C not one unit of ten is free. Computed. The size of the drawing is much too small for a real mean.
 :::
 
 ## When the signs are turned round {#sec:cei-a-floor}

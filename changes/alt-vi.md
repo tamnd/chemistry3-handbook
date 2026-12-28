@@ -1,0 +1,1 @@
+- Fixed: four pictures in Vietnamese (E2 Chapter 14, F7 Chapter 10, I1 Chapter 13, P5 Chapter 3) have their description for screen readers again. The English description had changed, or the Vietnamese one was missing.

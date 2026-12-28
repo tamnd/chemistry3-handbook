@@ -1,0 +1,14 @@
+key: strobl2021
+type: article
+authors: [Florian Strobl, Mark Duerkop, Dieter Palmberger, Gerald Striedner]
+title: "High shear resistance of insect cells: the basis for substantial improvements in cell culture process design"
+journal: Scientific Reports
+volume: 11
+year: 2021
+pages: "9413"
+doi: 10.1038/s41598-021-88813-4
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read for one question, whether the stirrer or the bubbles harm the cells. The handbook gives no condition of a culture."
+uses:
+  T6/12: "Cells of insects and of a hamster stand strong stirring, and bubbles that burst harm them."

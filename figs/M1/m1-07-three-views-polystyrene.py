@@ -10,7 +10,7 @@ H = 2.0
 
 
 @figure("m1-07-three-views-polystyrene", size=(FULL, H), aspect="auto", kind="three-views",
-        alt="Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with six rings, one at every second carbon atom, and a wavy "
+        alt="Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with five rings, one at every second carbon atom, and a wavy "
             "line at both ends. Right the unit CH2 and CH with a ring, between two brackets, with the letter n.")
 def views(c):
     page(c, FULL, H)

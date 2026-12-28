@@ -29,6 +29,9 @@ chbFigure("hess-loop", (function () {
       '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="7.5" fill="' + colour + '"/><text font-size="10" fill="#fff" x="' + cx.toFixed(1) + '" y="' +
       (cy + 3.6).toFixed(1) + '" text-anchor="middle">' + n + "</text>";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -54,7 +57,7 @@ chbFigure("hess-loop", (function () {
           '<text font-size="12" x="' + (x + 12) + '" y="15" ' + ink("fill", colour) + ">" + signed(h) + "</text>");
       });
       out.push('<text font-size="12" x="' + (W - 4) + '" y="15" text-anchor="end" ' + ink("fill", TEAL) + ">= " + m.loop.toFixed(2) + "</text>");
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-04-problem-o-to-o3 from figs/E2/e2-04-layer.py, function atoms; fig:ozn-problem-o-to-o3 -->
-<metadata id="m3-figure">{"name": "e2-04-problem-o-to-o3", "source": "figs/E2/e2-04-layer.py", "function": "atoms", "labels": ["fig:ozn-problem-o-to-o3"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "The number of single oxygen atoms for each ozone molecule on a scale of powers of ten, against the height from 15 to 45 km. The line rises from about 10 to the minus 7.5 at 15 km through 2 times 10 to the minus 7 at 20 km and 6 times 10 to the minus 6 at 30 km to 4 times 10 to the minus 4 at 40 km."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-problem-o-to-o3", "source": "figs/E2/e2-04-layer.py", "function": "atoms", "labels": ["fig:ozn-problem-o-to-o3"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "The number of single oxygen atoms for each ozone molecule on a scale of powers of ten, against the height from 15 to 45 km. The line rises from about 10 to the minus 7.5 at 15 km through 2 times 10 to the minus 7 at 20 km and 6 times 10 to the minus 6 at 30 km to 4 times 10 to the minus 4 at 40 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

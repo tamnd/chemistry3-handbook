@@ -1,0 +1,6 @@
+# INVENTED counts, computed in fetch.py from shares that we chose. Nobody measured them.
+day,water_per_min,bottle_per_min,filter_per_min,pipette_per_min
+0,9004,97,199,315
+1,3904,2068,272,199
+2,2041,1697,238,146
+3,1231,1235,239,99

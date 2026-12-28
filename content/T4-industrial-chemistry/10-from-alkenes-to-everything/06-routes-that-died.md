@@ -53,7 +53,7 @@ At 1000 dollars both earn 100. Nobody builds a new plant only to replace one tha
 
 This is why the table of a textbook and the map of the world do not agree. A country with much coal and little oil has cheap acetylene. In China more than 80 percent of the capacity for vinyl chloride used it in 2018 [@wikipediavinylchloride2026]. A way can be dead in one place and alive in another.
 
-Is the list of the living ones final? Certainly not. The ways of today start from oil and gas. What happens when hydrogen comes from wind, and carbon from the air? Chapter 13 asks that. Some of the ways that now look eternal will then stand in this section.
+Is the list of the living ones final? Certainly not. The ways of today start from oil and gas. What happens when hydrogen comes from wind, and carbon from the air? Chapter 13 does the first sums for it. Some of the ways that now look eternal will then stand in this section.
 
 > **What is not here.** Processes that work with phosgene or with hydrogen cyanide are left out of this volume on purpose.
 

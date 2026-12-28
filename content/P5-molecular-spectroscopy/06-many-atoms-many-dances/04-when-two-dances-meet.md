@@ -67,7 +67,7 @@ The valley of the umbrella with its hill in the middle, drawn by hand and not to
 :::
 
 In the lowest state the pair is only 0.79 cm⁻¹ wide. One step higher it is 36 cm⁻¹ wide, since there the hill is thinner. Light takes the molecule from the lower half of one pair to the upper half of the other, or from the upper half to the lower one. So there are two lines:
-$$ 968.3 - 0 = 968.3, \qquad 932.5 - 0.8 = 931.7\ \text{cm}^{-1}. $$
+$$ \qty{968.3}{} - 0 = \qty{968.3}{}, \qquad \qty{932.5}{} - \qty{0.8}{} = \qty{931.7}{}\ \text{cm}^{-1}. $$
 
 A dance that should give one line gives two. You see both without any calculation. They are the two broad, deep places in a forest of thin lines (@fig:nmd-needles). With less gas in the way of the light they would be two sharp needles, and we call them so.
 

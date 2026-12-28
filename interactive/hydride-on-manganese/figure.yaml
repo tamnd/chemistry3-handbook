@@ -1,0 +1,43 @@
+# I3, chapter 5. The molecule HMn(CO)5 from the crystal of record 4343805 of the Crystallography Open Database, to turn. The still picture is
+# figs/I3/i3-05-hydrogen.py, i3-05-hydride-in-space.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the bond to hydrogen, degrees", vi: "Góc giữa hướng nhìn và liên kết với hydrogen, độ"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: hydrogen holds one of the six corners. The four carbon monoxide beside it lean a little to its side."
+    vi: "Nhìn từ bên cạnh: hydrogen giữ một trong sáu đỉnh. Bốn carbon monoxide bên cạnh nghiêng một chút về phía nó."
+  end:
+    en: "Along the bond to hydrogen: four carbon monoxide form a cross, and the fifth one is hidden behind the metal or in front of it."
+    vi: "Nhìn dọc liên kết với hydrogen: bốn carbon monoxide tạo thành hình chữ thập, còn phân tử thứ năm bị che sau kim loại hoặc nằm phía trước."
+  other:
+    en: "Think the hydrogen atom away. What is left is the picture that X-rays gave: five neighbours and a gap."
+    vi: "Hãy tưởng tượng không có nguyên tử hydrogen. Phần còn lại là hình ảnh mà tia X cho thấy: năm láng giềng và một chỗ trống."
+# By hand: the bond to hydrogen lies on y and the eye on z. The cosine of the angle is |sin(tilt)|, for every turn.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 25, tilt: 10}
+    out: {angle: 80, say: side}
+  - in: {turn: 50, tilt: -60}
+    out: {angle: 30, say: other}
+  - in: {turn: 0, tilt: 75}
+    out: {angle: 15, say: end}
+  - in: {turn: 90, tilt: 90}
+    out: {angle: 0, say: end}

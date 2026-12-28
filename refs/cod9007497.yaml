@@ -1,0 +1,11 @@
+key: cod9007497
+type: web
+title: "Crystallography Open Database, entry 9007497: copper(I) oxide"
+publisher: Crystallography Open Database
+year: 1990
+url: https://www.crystallography.net/cod/9007497.html
+accessed: 2026-12-28
+open: true
+note: "From A. Kirfel and K. Eichhorn, Acta Crystallographica A46, 1990, pages 271 to 284. A cube of 426.85 pm with two formula units."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."

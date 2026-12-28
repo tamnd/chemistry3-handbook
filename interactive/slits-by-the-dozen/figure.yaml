@@ -15,11 +15,11 @@ inputs:
     start: 580
 readout:
   - key: smallest
-    label: {en: "Smallest difference that shows", vi: "Hiệu nhỏ nhất còn thấy được"}
+    label: {en: "Smallest difference that shows", vi: "Sai lệch nhỏ nhất còn thấy được"}
     unit: "nm"
     digits: 1
   - key: apart
-    label: {en: "Difference of your two colours", vi: "Hiệu của hai màu bạn chọn"}
+    label: {en: "Difference of your two colours", vi: "Sai lệch giữa hai màu của bạn"}
     unit: "nm"
     digits: 0
 say:

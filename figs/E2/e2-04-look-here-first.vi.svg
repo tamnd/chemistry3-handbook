@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-04-look-here-first from figs/E2/e2-04-layer.py, function look; fig:ozn-look-here -->
-<metadata id="m3-figure">{"name": "e2-04-look-here-first", "source": "figs/E2/e2-04-layer.py", "function": "look", "labels": ["fig:ozn-look-here"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "Two graphs beside each other with the height from 0 to 50 km. Left the ozone in a cubic centimetre: little near the ground, one hill at 22 km with almost 5 million million molecules, next to nothing at 50 km. Right all molecules of the air: the most at the ground, and fewer and fewer with the height, without a hill."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-look-here-first", "source": "figs/E2/e2-04-layer.py", "function": "look", "labels": ["fig:ozn-look-here"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "Two graphs beside each other with the height from 0 to 50 km. Left the ozone in a cubic centimetre: little near the ground, one hill at 22 km with almost 5 million million molecules, next to nothing at 50 km. Right all molecules of the air: the most at the ground, and fewer and fewer with the height, without a hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -292,21 +292,16 @@
 <use xlink:href="#glyph-1-14" x="72.392" y="17.357"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-14" x="178.137" y="105.825"/>
-<use xlink:href="#glyph-1-16" x="185.195" y="105.825"/>
-<use xlink:href="#glyph-1-8" x="189.698" y="105.825"/>
+<use xlink:href="#glyph-1-2" x="178.137" y="105.825"/>
+<use xlink:href="#glyph-1-11" x="182.979" y="105.825"/>
+<use xlink:href="#glyph-1-19" x="187.447" y="105.825"/>
+<use xlink:href="#glyph-1-2" x="191.95" y="105.825"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="194.755" y="105.825"/>
-<use xlink:href="#glyph-1-11" x="199.598" y="105.825"/>
-<use xlink:href="#glyph-1-19" x="204.065" y="105.825"/>
-<use xlink:href="#glyph-1-2" x="208.568" y="105.825"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="215.644" y="105.825"/>
-<use xlink:href="#glyph-1-20" x="220.165" y="105.825"/>
-<use xlink:href="#glyph-1-21" x="224.668" y="105.825"/>
-<use xlink:href="#glyph-1-4" x="227.09" y="105.825"/>
+<use xlink:href="#glyph-1-15" x="199.026" y="105.825"/>
+<use xlink:href="#glyph-1-20" x="203.547" y="105.825"/>
+<use xlink:href="#glyph-1-21" x="208.05" y="105.825"/>
+<use xlink:href="#glyph-1-4" x="210.471" y="105.825"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-22" x="178.137" y="114.44"/>

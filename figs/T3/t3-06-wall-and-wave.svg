@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t3-06-wall-and-wave from figs/T3/t3-06-wall-and-wave.py, function views; fig:nrj-wall-and-wave -->
-<metadata id="m3-figure">{"name": "t3-06-wall-and-wave", "source": "figs/T3/t3-06-wall-and-wave.py", "function": "views", "labels": ["fig:nrj-wall-and-wave"], "sha256": "a4146a0017c1e66cb03c6b7a9883c4153a9d786e5666e208c667da83c34a44d4", "kind": "apparatus", "alt": "Two pictures. Left a vessel with a thick red wall. Red arrows go from the wall inwards, and the liquid is dark near the wall and light in the middle. Right a vessel inside the box of an oven. A wave comes from the side. The liquid is dark in the middle, small arrows start inside it, and the wall is thin and grey."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-wall-and-wave", "source": "figs/T3/t3-06-wall-and-wave.py", "function": "views", "labels": ["fig:nrj-wall-and-wave"], "sha256": "4d601af4693d948751fc0ad18fa4c17b6b12d535aa9d40562f4b55074b3646f5", "kind": "apparatus", "alt": "Two pictures. Left a vessel with a thick red wall. Red arrows go from the wall inwards, and the liquid is dark near the wall and light in the middle. Right a vessel inside the box of an oven. A wave comes from the side. The liquid is dark in the middle, small arrows start inside it, and the wall is thin and grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

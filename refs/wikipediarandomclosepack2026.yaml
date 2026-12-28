@@ -9,3 +9,4 @@ open: true
 note: "Equal balls in disorder fill about 64 % of the space at most, in the best order 74 %; balls of different sizes fill more."
 uses:
   E3/10: "How much of a box balls can fill."
+  M2/03: "Loose, poured and shaken balls, from 0.56 to 0.64."

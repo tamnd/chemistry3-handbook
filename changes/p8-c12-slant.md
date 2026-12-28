@@ -1,0 +1,2 @@
+- Changed: The lab on the draining film in Chapter 12 of Surface and Colloid Chemistry says why its rings are 0.14 µm apart and not 0.10 µm: the light came at a slant.
+- Fixed: Two sentences on films and foams in the same chapter.

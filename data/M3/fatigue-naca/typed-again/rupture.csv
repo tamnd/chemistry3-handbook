@@ -1,0 +1,25 @@
+# Manson and Mendelson 1959, NASA Memo 3-10-59E, Table III: Nimonic 80A, time until the bar breaks under a steady stress in long tons for each square inch
+temperature_c,stress_tons,hours
+650,30,274
+650,28,481
+650,26,898
+650,24,1292
+650,22,2655
+650,20,5270
+650,18,8171
+650,16,13386
+700,23,208
+700,21,443
+700,19,683
+700,16,1735
+700,13,4836
+700,10,10896
+700,7,34053
+750,17,138
+750,16,230
+750,14,419
+750,12,852
+750,10,1857
+750,8,4450
+750,6,13089
+750,4,22657

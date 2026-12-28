@@ -8,4 +8,7 @@ accessed: 2026-12-28
 open: true
 note: "F m -3 m, a = 628.79 pm at 25 degrees Celsius. From D. Walker and others, Halite-sylvite thermoelasticity, American Mineralogist 89, 2004, pages 204 to 210. The record asks for a citation of the article."
 uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/04: "The distance in potassium chloride, in the data lab."
   M2/05: "The edge of the cell of potassium chloride."
+  M2/10: "The edge of potassium chloride at the end of a row of mixed crystals."

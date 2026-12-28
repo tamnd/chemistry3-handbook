@@ -9,3 +9,4 @@ open: true
 note: "The table with the volume and the retention time of each lake was read: Superior 12,100 cubic kilometres and 191 years, Erie 484 cubic kilometres and 2.6 years. The year is the year of reading."
 uses:
   T1/10: "Volumes and mean times of two lakes."
+  T6/01: "Volumes and mean times of the same two lakes, for a problem."

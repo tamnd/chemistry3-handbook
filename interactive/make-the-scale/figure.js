@@ -31,7 +31,7 @@ chbFigure("make-the-scale", (function () {
       });
       out.push('<path fill="none" stroke-width="1.8" stroke-dasharray="6 4" ' + ink("stroke", "#C2410C") + ' d="M' + X0 + " " + Y(CUP).toFixed(1) + "H" + X(m.cup).toFixed(1) + "V" + FLOOR + '"/>');
       out.push('<circle fill="none" stroke-width="2" ' + ink("stroke", "#C2410C") + ' cx="' + X(m.cup).toFixed(1) + '" cy="' + Y(CUP).toFixed(1) + '" r="6"/>');
-      out.push(text("lab", X0 + 8, Y(CUP) + 18, vi ? "cốc" : "the cup", "start"));
+      out.push(text("lab", X0 + 8, Y(CUP) + 18, vi ? "cái cốc" : "the cup", "start"));
       return out.join("");
     },
   };

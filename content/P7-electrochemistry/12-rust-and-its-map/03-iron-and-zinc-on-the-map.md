@@ -10,7 +10,7 @@ Pull electrons out of water hard enough, and it gives oxygen. Push electrons in 
 
 ::: law law:pou-water-lines (The two lines of water) {lean="none: two laws of Nernst with values from a table"}
 At 25 °C and with both gases at 1 bar, water is stable between two lines:
-$$ E_{\ce{O2}} = 1.229 - 0.0592\,\mathrm{pH}, \qquad E_{\ce{H2}} = -0.0592\,\mathrm{pH} \qquad (\text{in volts, against SHE}). $$ {#eq:pou-water}
+$$ E_{\ce{O2}} = \qty{1.229}{} - \qty{0.0592}{}\,\mathrm{pH}, \qquad E_{\ce{H2}} = -\qty{0.0592}{}\,\mathrm{pH} \qquad (\text{in volts, against SHE}). $$ {#eq:pou-water}
 Above the upper line water can give oxygen. Below the lower line it can give hydrogen. The distance is 1.229 V at each pH.
 :::
 

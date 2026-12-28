@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-04-check-which-state from figs/E3/e3-04-check-which-state.py, function state; fig:egg-check-which-state -->
-<metadata id="m3-figure">{"name": "e3-04-check-which-state", "source": "figs/E3/e3-04-check-which-state.py", "function": "state", "labels": ["fig:egg-check-which-state"], "sha256": "ff8f73852e19a026c46a6c014ab952abb93fcaba5f8e57f54986a0c04e376b09", "kind": "particles", "alt": "Three boxes, A, B and C, each with four protein chains and eight ends. In A four separate folded balls. In B four separate open wavy chains. In C the four chains cross each other and are tied together at five places with rings."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-check-which-state", "source": "figs/E3/e3-04-check-which-state.py", "function": "state", "labels": ["fig:egg-check-which-state"], "sha256": "ace84aa502ff50aec9e561d4f38d2b69a5f5179221da60269f1a2e05efd9a805", "kind": "particles", "alt": "Three boxes, A, B and C, each with four protein chains and eight ends. In A four separate folded balls. In B four separate open wavy chains. In C the four chains cross each other and are tied together at five places with rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

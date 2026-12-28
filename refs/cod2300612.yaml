@@ -1,0 +1,11 @@
+key: cod2300612
+type: web
+title: "Crystallography Open Database, entry 2300612: zirconia, tetragonal"
+publisher: Crystallography Open Database
+year: 1990
+url: https://www.crystallography.net/cod/2300612.html
+accessed: 2026-12-28
+open: true
+note: "P 42/n m c, a = 3.5961 Å, c = 5.177 Å. The entry takes them from L. Lutterotti and P. Scardi, Journal of Applied Crystallography 23, 1990, pages 246 to 252. The numbers were read in the answer of the search page of the database."
+uses:
+  M2/14: "The cell of the middle form of zirconia, in grains at room temperature."

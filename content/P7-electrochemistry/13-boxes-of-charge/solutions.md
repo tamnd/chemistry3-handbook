@@ -87,7 +87,7 @@ The top is at 2 A, with 1.6 W out and 1.6 W inside. Three quarters of it are 1.2
 
 ::: solution exr:pwr-volts-at-one-and-a-half
 *Voltage.* $\lg 1.5 = 0.176$. So
-$$ U = 0.7514 - 0.0148 - 0.0515 - 0.0357 = \qty{0.649}{V}. $$
+$$ U = \qty{0.7514}{} - \qty{0.0148}{} - \qty{0.0515}{} - \qty{0.0357}{} = \qty{0.649}{V}. $$
 
 *Losses.* The resistance takes 0.051 V and the way 0.036 V. The step has the rest: $1.18 - 0.6494 - 0.0515 - 0.0357 = \qty{0.443}{V}$.
 
@@ -127,7 +127,7 @@ $$ \frac{\mathrm{d}E}{\mathrm{d}x} = -\frac{4RT}{F} + \frac{2\Omega}{F}. $$
 *Zero* for $\Omega = 2RT$, 5.0 kJ/mol at 25 °C. For a larger $\Omega$ the formula climbs in the middle. This is the hump: a fuller house would then have a higher voltage. The house does not follow it. It parts into full and empty regions.
 
 *The oxide.* The slope is $(3.767 - 3.858)/0.20 = \qty{-0.455}{V}$. With $4RT = 9.92$ kJ/mol:
-$$ \Omega = \tfrac12\,(9.92 - 96.485\times0.455) = -17\ \text{kJ/mol}. $$
+$$ \Omega = \tfrac12\,(\qty{9.92}{} - \qty{96.485}{}\times\qty{0.455}{}) = -17\ \text{kJ/mol}. $$
 
 *The model.* It has one number for the taste of the guests, and it should be the same everywhere. From the middle we get −17 and from the wide range −21. So the oxide is not a house of this kind. The sign is safe, and the number is not.
 :::
@@ -173,7 +173,7 @@ For the thickness $d$, in units of 100 µm, the charge is $3.0\,d$ mAh, the mass
 *The best thickness* is 400 µm or more for ten hours, about 300 µm for one hour and about 200 µm for twenty minutes. Thin layers carry too much metal, and thick layers lose too many volts.
 
 *The share that stays inside* is
-$$ \frac{IR}{E} = \frac{3.0\,d}{t}\cdot\frac{10 + 10\,d}{3700}, $$
+$$ \frac{IR}{E} = \frac{\qty{3.0}{}\,d}{t}\cdot\frac{10 + 10\,d}{3700}, $$
 with $t$ in hours. For thick layers it grows with the square of the thickness. At 400 µm and 20 minutes it is 49 percent.
 
 *Which part is slow?* Here only the walk. In a real cell the ions in the liquid of a thick layer run short at its far end. The far grains then get no lithium, and their charge is missing. This way costs more in a thick layer, so the best thickness moves down.

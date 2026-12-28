@@ -1,0 +1,14 @@
+key: langmuir1921
+type: article
+authors: [Irving Langmuir]
+title: "Types of Valence"
+journal: Science
+year: 1921
+volume: "54"
+number: "1386"
+pages: "59-67"
+doi: 10.1126/science.54.1386.59
+open: false
+note: "Only the entry of the paper at CrossRef was read."
+uses:
+  I3/02: "The paper in which the number 18 was proposed."

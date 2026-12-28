@@ -27,18 +27,18 @@ It is a voltage. It is positive when H⁺ is pushed *in*. One mole of H⁺ that 
 ::: derivation der:mtc-energy-of-a-proton (Crowd and voltage in one number) {lean="none: algebra with the electrochemical potential of P7"}
 The chemical part of an ion in water is $\mu = \mu^{\circ} + RT \ln [\ce{H+}]$. The pH is a logarithm with base ten, so $\ln [\ce{H+}] = -2.303\,\mathrm{pH}$. Hence
 
-$$ \tilde\mu = \mu^{\circ} - 2.303\,RT\,\mathrm{pH} + F\varphi . $$
+$$ \tilde\mu = \mu^{\circ} - \qty{2.303}{}\,RT\,\mathrm{pH} + F\varphi . $$
 
 Subtract the inside from the outside. The $\mu^{\circ}$ is the same in both waters and goes out:
 
-$$ \tilde\mu_\text{outside} - \tilde\mu_\text{inside} = F(\varphi_\text{outside} - \varphi_\text{inside}) + 2.303\,RT\,(\mathrm{pH}_\text{inside} - \mathrm{pH}_\text{outside}) . $$
+$$ \tilde\mu_\text{outside} - \tilde\mu_\text{inside} = F(\varphi_\text{outside} - \varphi_\text{inside}) + \qty{2.303}{}\,RT\,(\mathrm{pH}_\text{inside} - \mathrm{pH}_\text{outside}) . $$
 
 Divide by $F$. Write $|\Delta\psi|$ for the voltage, with the inside negative, and $\Delta\mathrm{pH}$ for the pH inside minus the pH outside.
 :::
 
 What comes out is the sentence of this chapter:
 
-$$ \Delta p = |\Delta\psi| + \frac{2.303\,RT}{F}\,\Delta\mathrm{pH} . $$ {#eq:mtc-size}
+$$ \Delta p = |\Delta\psi| + \frac{\qty{2.303}{}\,RT}{F}\,\Delta\mathrm{pH} . $$ {#eq:mtc-size}
 
 The factor in front of the pH is the exchange rate. At 37 °C it is 61.5 mV, and at 25 °C it is 59.2 mV. *One unit of pH is worth about 60 mV.* If you keep one number from this page, keep this one.
 
@@ -49,7 +49,7 @@ A mitochondrion at work has 150 mV across its inner wall, with the inside negati
 
 *Solution.* $\Delta p = 150 + 61.5 \times 0.5 = 181$ mV. In energy it is
 
-$$ F\Delta p = 96.485 \times 0.1808 = 17.4\ \text{kJ/mol} . $$
+$$ F\Delta p = \qty{96.485}{} \times \qty{0.1808}{} = \qty{17.4}{}\ \text{kJ/mol} . $$
 
 *Check.* Do it a second way, without volts. The crowd is $10^{0.5} = 3.16$ times larger outside, and $RT\ln 3.16 = 2.579 \times 1.151 = 2.97$ kJ/mol. The charge is worth $96.485 \times 0.150 = 14.47$ kJ/mol. The sum is 17.4 kJ/mol.
 :::
@@ -104,7 +104,7 @@ Now you can see why the voltage does most of the work in a mitochondrion. A volt
 160 mV sounds like nothing. A small battery has ten times as much. But how thick is the wall?
 
 *Solution.* About 5 nm. The field is voltage divided by distance:
-$$ \frac{0.160\ \mathrm{V}}{5 \times 10^{-9}\ \mathrm{m}} = 3.2 \times 10^{7}\ \mathrm{V/m} . $$
+$$ \frac{\qty{0.160}{}\ \mathrm{V}}{5 \times 10^{-9}\ \mathrm{m}} = \qty{3.2}{} \times 10^{7}\ \mathrm{V/m} . $$
 
 *Check.* That is 32 million volts for a metre. Air breaks down at about 3 million volts for a metre, and then a spark jumps [@wikipediadielectric2026]. The wall in you stands ten times as much.
 :::

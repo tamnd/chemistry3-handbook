@@ -1,0 +1,5 @@
+solvent,T_K,k_L_mol_s,error
+benzene with heavy hydrogen,298,326,42
+benzene,298,306,40
+chlorobenzene,298,430,
+benzene with heavy hydrogen,315,600,30

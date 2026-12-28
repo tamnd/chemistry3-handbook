@@ -1,0 +1,24 @@
+# Density in g/cm3, modulus and strength in GPa and MPa, each from low to high; two equal numbers mean one value. The strength is the stress of the column strength_is. An empty cell was not found.
+solid,letters,family,state,density_low,density_high,modulus_low,modulus_high,strength_low,strength_high,strength_is,source
+steel 1025,St,metal,annealed sheet,7.86,7.86,200,200,248,248,yield,milhdbk1994a
+aluminium alloy 6061-T6,Al,metal,sheet along the rolling,2.71,2.71,68.3,68.3,248,248,yield,milhdbk1994a
+titanium alloy Ti-6Al-4V,Ti,metal,annealed plate,4.43,4.43,110,110,827,827,yield,milhdbk1994b
+magnesium alloy AZ31B-H24,Mg,metal,sheet,1.77,1.77,44.8,44.8,200,200,yield,milhdbk1994a
+copper,Cu,metal,annealed,8.92,8.92,110,110,70,70,yield,wikipediayoungsmodulus2026 wikipediatensilestrength2026
+alumina,Ao,ceramic,sintered nearly dense,3.98,3.98,416,416,267,267,break in a pull,munro1997
+window glass,Gl,ceramic,annealed,2.53,2.53,47.7,83.6,41,41,break in a pull,wikipediayoungsmodulus2026 wikipediatensilestrength2026
+concrete,Co,ceramic,strength in a pull,2.4,2.4,30,30,2,5,break in a pull,wikipediayoungsmodulus2026 wikipediaspecificmodulus2026 wikipediatensilestrength2026
+diamond,Di,ceramic,crystal,3.53,3.53,1220,1220,,,,wikipediaspecificmodulus2026
+lodgepole pine,Pi,wood,12 percent water along the grain,0.46,0.46,9.2,9.2,65,65,break when bent,woodhandbook2021
+white oak,Oa,wood,12 percent water along the grain,0.76,0.76,12.3,12.3,105,105,break when bent,woodhandbook2021
+balsa,Ba,wood,12 percent water along the grain,0.18,0.18,3.4,3.4,21.6,21.6,break when bent,woodhandbook2021
+carbon fibre in resin,CF,composite,70 percent fibre and along the fibre,1.6,1.6,181,181,1240,1240,break in a pull,wikipediaspecificmodulus2026 wikipediaspecificstrength2026
+glass fibre in resin,GF,composite,range of kinds,1.8,1.8,17.2,46.1,,,,wikipediaspecificmodulus2026
+polyethylene HDPE,PE,polymer,high density,0.93,0.97,0.97,1.38,26,33,yield,wikipediayoungsmodulus2026 wikipediahdpe2026 wikipediatensilestrength2026
+polycarbonate,PC,polymer,solid,1.2,1.22,2.0,2.4,55,75,tensile,wikipediapolycarbonate2026
+nylon 66,Ny,polymer,moulded,1.15,1.15,2.93,2.93,75,85,tensile,wikipediayoungsmodulus2026 wikipediatensilestrength2026
+rubber,Ru,polymer,small strain,0.91,1.2,0.01,0.1,,,,wikipediaspecificmodulus2026
+polystyrene,PS,polymer,solid,1.05,1.05,3.0,3.5,,,,wikipediaspecificmodulus2026
+polystyrene foam light,F1,foam,expanded,0.016,0.016,0.00137,0.00137,,,,wikipediaspecificmodulus2026
+polystyrene foam denser,F2,foam,expanded,0.048,0.048,0.00524,0.00524,,,,wikipediaspecificmodulus2026
+aluminium foam,F3,foam,8 percent metal,0.216,0.216,0.102,0.102,,,,wikipediaspecificmodulus2026

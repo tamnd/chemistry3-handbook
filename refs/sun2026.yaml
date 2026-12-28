@@ -12,3 +12,4 @@ note: The paper that the program PySCF asks its users to cite. The paper itself 
 uses:
   O3/03: "The program of our own computation of ethane while it turns."
   Q2/01: "The program PySCF, with which the energies were computed."
+  Q2/04: "The program PySCF, for all energies and slopes of the chapter."

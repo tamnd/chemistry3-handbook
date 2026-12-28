@@ -42,13 +42,13 @@ chbFigure("oxygen-pulse", (function () {
       }
       for (k = 0; k <= 4; k++) out += axis(X(5 * k), Y0, X(5 * k), Y0 + 4) + text(X(5 * k), Y0 + 18, 5 * k);
       for (k = 0; k <= 5; k++) out += axis(X0 - 4, Y(k / 5), X0, Y(k / 5)) + text(X0 - 8, Y(k / 5) + 4, 20 * k, "end");
-      out += axis(X0, Y0, X1, Y0) + axis(X0, Y0, X0, Y1) + text(6, 16, vi ? "phần đã nạp, %" : "loaded share, %", "start") +
+      out += axis(X0, Y0, X1, Y0) + axis(X0, Y0, X0, Y1) + text(6, 16, vi ? "phần đã đầy, %" : "loaded share, %", "start") +
         text((X0 + X1) / 2, Y0 + 38, vi ? "thời gian, số bước nhảy trung bình" : "time, mean hops");
       INKS.forEach(function (hex, i) {
         d = "";
         for (k = 0; k < all.length; k += 10) d += (k ? "L" : "M") + X(k * STEP).toFixed(1) + " " + Y(all[k][i]).toFixed(1);
         out += '<path d="' + d + '" fill="none" stroke-width="2.4" ' + ink("stroke", hex) + "/>" +
-          text(X0 + 4 + 98 * i + 10, H - 10, i < 3 ? NAMES[i] : vi ? "haem cuối" : "last haem", "start", hex) +
+          text(X0 + 4 + 98 * i + 10, H - 10, i < 3 ? NAMES[i] : vi ? "haem cuối cùng" : "last haem", "start", hex) +
           '<line x1="' + (X0 - 14 + 98 * i) + '" y1="' + (H - 14) + '" x2="' + (X0 + 8 + 98 * i) + '" y2="' + (H - 14) + '" stroke-width="3" ' + ink("stroke", hex) + "/>";
       });
       out += '<line x1="' + X(v.time).toFixed(1) + '" y1="' + Y0 + '" x2="' + X(v.time).toFixed(1) + '" y2="' + Y1 + '" stroke-width="1" ' + ink("stroke", "#6B7280") + "/>";

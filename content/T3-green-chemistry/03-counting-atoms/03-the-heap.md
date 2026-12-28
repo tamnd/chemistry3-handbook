@@ -10,21 +10,21 @@ Roger Sheldon worked in industry, and he asked a simple question of one process 
 
 ::: definition def:cta-e-factor (E factor) {lean="none: a definition, with nothing to prove"}
 The **E factor** of a process is the mass of all waste divided by the mass of the product:
-$$ E = \frac{m_\mathrm{waste}}{m_\mathrm{P}}. $$ {#eq:cta-e-factor}
+$$ E = \frac{m_\text{waste}}{m_\mathrm{P}}. $$ {#eq:cta-e-factor}
 Waste is everything that goes in and does not end in the product. Beside each E stands what was counted: which solvent, which water.
 :::
 
 E has no unit, because it is kilograms over kilograms. A perfect process has E = 0. There is no upper end. And note the direction: with yield and atom economy we want a large number, with E a small one.
 
 You do not need to look into the bin for it. With the mass balance (@eq:cta-in-out) the waste is what went in minus the product. For one step without solvent and without water,
-$$ E = \frac{m_\mathrm{in}}{m_\mathrm{P}} - 1 = \frac{1}{\mathrm{RME}} - 1. $$ {#eq:cta-e-and-rme}
+$$ E = \frac{m_\text{in}}{m_\mathrm{P}} - 1 = \frac{1}{\mathrm{RME}} - 1. $$ {#eq:cta-e-and-rme}
 The opening reaction has $E = 1/0.38 - 1 = 1.63$.
 
 ::: example ex:cta-e-from-list (E from a list)
 One day in an invented plant. In: 120 kg of reagent A, 45 kg of reagent B, 6 kg of a salt for drying, 300 kg of solvent. Of the solvent 270 kg come back at the end. Out: 90 kg of product. Find E with the solvent that is lost and without water.
 
 *The sum.* The lost solvent is $300 - 270 = 30$ kg. What went in and did not come back is $120 + 45 + 6 + 30 = 201$ kg. The waste is $201 - 90 = 111$ kg, and
-$$ E = \frac{111}{90} = 1.2. $$
+$$ E = \frac{111}{90} = \qty{1.2}{}. $$
 
 *Look back.* The drying salt stands in no equation. It never touches a bond, and an atom economy does not see it. But it must be bought, and it lies in the bin. E sees it, because E does not ask for a reason.
 :::
@@ -58,7 +58,7 @@ A refinery makes 10 million tonnes of fuel in a year with $E = 0.1$. A firm make
 A guess first. E is 600 times larger for the medicine. So?
 
 *The sum.* The waste of a year is E times the product.
-$$ 10^7\ \text{t} \times 0.1 = 1{,}000{,}000\ \text{t}, \qquad 100\ \text{t} \times 60 = 6000\ \text{t}. $$
+$$ 10^7\ \text{t} \times \qty{0.1}{} = \qty{1000000}{}\ \text{t}, \qquad 100\ \text{t} \times 60 = 6000\ \text{t}. $$
 
 *Look back.* The small E makes the large heap, 170 times larger. E is waste for *one kilogram*. For the heap of a branch you must multiply by the kilograms. If you want to help a river, look at the heap. If you want to know who works badly, look at E.
 :::

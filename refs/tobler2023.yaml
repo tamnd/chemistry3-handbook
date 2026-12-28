@@ -1,0 +1,16 @@
+key: tobler2023
+type: article
+authors: [Samuel Tobler, Katja Köhler, Tanmay Sinha, Ernst Hafen, Manu Kapur]
+title: "Understanding Randomness on a Molecular Level: A Diagnostic Tool"
+journal: CBE Life Sciences Education
+volume: 22
+number: 2
+year: 2023
+pages: ar17
+doi: 10.1187/cbe.22-05-0097
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10228260/
+accessed: 2026-12-28
+open: true
+note: "Read in parts. Students in the first semester at a Swiss university. For the cause of diffusion about a third of the middle group and less than a half of the low group chose random motion, and many wrote that molecules want to leave the crowd."
+uses:
+  P8/10: "How many students name random motion as the cause of spreading."

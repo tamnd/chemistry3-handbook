@@ -1,0 +1,7 @@
+title: How Sure Is a Count?
+budget: 43
+concepts: [counting-statistics, background-count, counting-efficiency, dead-time, gamma-spectrum]
+figures: [p10-04-opening-twelve-and-seven, p10-04-three-views-counting, p10-04-hundred-minutes-of-the-same, p10-04-longer-is-surer, p10-04-check-same-or-changed, p10-04-rare-chances-add-up, p10-04-shape-for-a-mean, p10-04-bell-over-bars, p10-04-nothing-came, p10-04-check-what-chance, p10-04-where-the-background-lives, p10-04-subtract-and-grow, p10-04-how-to-share-an-hour, p10-04-ring-of-guards, p10-04-libby-three-backgrounds, p10-04-check-net-rate, p10-04-two-hills-two-mistakes, p10-04-table-of-times, p10-04-not-found-is-a-number, p10-04-check-found-or-not, p10-04-rays-that-miss, p10-04-two-clicks-in-one, p10-04-rate-that-lags, p10-04-check-same-stone-two-counters, p10-04-soil-spectrum, p10-04-one-line-three-features, p10-04-list-of-lines, p10-04-error-every-wiggle-has-a-cause, p10-04-problem-three-charts, p10-04-problem-peaks-to-name, p10-04-problem-ten-laboratories, p10-04-summary-count-with-its-doubt]
+sources: [iaealivechart2026, marlapdetection2004, nobellibby1960, rutherford1910, wikipediabackgroundradiation2026, wikipediadeadtime2026, wikipediagammaspectroscopy2026, wikipediageigermullertube2026]
+sims: []
+data: [count-model, gamma-lines]

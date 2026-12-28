@@ -13,7 +13,7 @@ Five known amounts and one unknown. The numbers are invented, as the open rings 
 :::
 
 In the figure the slope is 0.0502 for each unit. The unknown has the area 0.264, so its amount is
-$$ n = \frac{0.264}{0.0502} = 5.3\ \text{units}. $$
+$$ n = \frac{\qty{0.264}{}}{\qty{0.0502}{}} = \qty{5.3}{}\ \text{units}. $$
 
 Three things have to be the same for the known tubes and for the unknown: the line, the way of the light, and the pressure and temperature. If the unknown is hot and the known ones are cold, the molecules sit on other levels, and one and the same amount gives another area for this line. This is a trap for warm gases, and one problem of this chapter is about it (@exr:unk-warm-gas).
 
@@ -51,7 +51,7 @@ In bottle B there are the needles of ammonia. Somebody asks: is there also carbo
 *A guess.* One hundredth of the amounts that we had in the calibration?
 
 *The sum.* With @eq:unk-smallest
-$$ n_\text{min} = \frac{3 \times 0.002}{0.0502} = 0.12\ \text{units}. $$
+$$ n_\text{min} = \frac{3 \times \qty{0.002}{}}{\qty{0.0502}{}} = \qty{0.12}{}\ \text{units}. $$
 
 *What this means:* the report says "carbon monoxide: not found, and less than 0.12 units (line at 2103 cm⁻¹, three times the noise)". It does not say "no carbon monoxide". And it does *not* say that somebody could breathe this gas. A strip from a book is not a detector, and a small number in a sum is not a safe one.
 :::

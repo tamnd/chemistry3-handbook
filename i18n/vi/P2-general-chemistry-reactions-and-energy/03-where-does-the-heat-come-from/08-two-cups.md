@@ -1,7 +1,7 @@
 ---
 title: Hai chiếc cốc trên bàn của bạn
 source: content/P2-general-chemistry-reactions-and-energy/03-where-does-the-heat-come-from/08-two-cups.md
-source_hash: 8923ca67
+source_hash: 5ab1b1c1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,7 @@ Bạn pha cốc soda hai lần và cốc peroxide một lần. Với mỗi cốc
 Một người lớn ngồi ở bàn từ lúc mở túi đầu tiên đến lúc rửa xong lần cuối.
 
 - **Mặc và đeo:** mọi người ngồi ở bàn đeo kính bảo hộ trong suốt buổi làm, và mặc áo cũ. Bột citric acid vào mắt thì rất xót. Dấu chấm than (GHS07) trên bao bì nói điều đó. Cũng đừng để nước oxy già vào mắt. Nó làm vải phai màu. Baking soda và men nở khô không có hình đồ cảnh báo, nhưng đừng hít bụi của chúng.
+- **Dị ứng:** hãy hỏi mọi người trước. Người dị ứng với men hay nấm mốc không làm bài này và không ở trong phòng, kể cả người lớn. Nếu có người bị sưng môi, sưng mặt hoặc sưng lưỡi, hoặc khó thở, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113) [@nhsanaphylaxis2026].
 - **Mọi cốc đều để hở.** Cả hai phản ứng đều sinh ra khí, 1 lít ở cốc peroxide và hơn 2 lít ở cốc soda. Không bao giờ làm việc này trong chai, trong túi hay trong lọ có nắp. Một bình đậy kín có thể vỡ tung.
 - **Làm trong bồn rửa hoặc trên một cái khay.** Dùng cốc nửa lít, và chỉ đổ đầy chưa đến một phần ba. Phần còn lại dành cho bọt. Đừng ghé mặt vào trên miệng cốc, và hãy mở cửa sổ.
 - **Không trộn:** nước oxy già không bao giờ gặp giấm, thuốc tẩy hay bất cứ chất tẩy rửa nào. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.

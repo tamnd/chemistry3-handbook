@@ -1,0 +1,41 @@
+title: Reading Old Things
+budget: 46
+concepts: [radiometric-dating, radiocarbon-age, radiocarbon-calibration]
+figures:
+  - p10-07-opening-linen-with-two-dates
+  - p10-07-three-views-a-date
+  - p10-07-starts-of-clocks
+  - p10-07-closed-or-open
+  - p10-07-check-date-of-what
+  - p10-07-from-air-to-bone
+  - p10-07-one-in-a-trillion
+  - p10-07-check-age-from-share
+  - p10-07-three-half-lives
+  - p10-07-share-to-age
+  - p10-07-rings-tell-the-year
+  - p10-07-the-curve-and-the-straight-line
+  - p10-07-one-count-two-dates
+  - p10-07-better-count-still-two
+  - p10-07-check-how-many-ranges
+  - p10-07-a-little-new-carbon
+  - p10-07-old-carbon-in-a-lake
+  - p10-07-flat-part
+  - p10-07-the-wrong-piece
+  - p10-07-check-too-old-or-too-young
+  - p10-07-zircon-takes-uranium
+  - p10-07-two-hourglasses
+  - p10-07-line-of-agreement
+  - p10-07-check-agree-or-not
+  - p10-07-gas-escapes-gas-stays
+  - p10-07-argon-against-time
+  - p10-07-which-clock-for-which-age
+  - p10-07-lab-rings
+  - p10-07-known-ages-of-1949
+  - p10-07-error-date-on-a-label
+  - p10-07-judge-curve
+  - p10-07-problem-three-samples
+  - p10-07-problem-last-3000-years
+  - p10-07-summary-start-count-curve
+sims: []
+data: [P10/curve-of-knowns, P10/intcal20]
+sources: [bruins2025, graven2020, iaealivechart2026, nobellibby1960, oxfordradiocarbon, reimer2020, rosemeadows2024, usgsclocks2001, wikipediadendrochronology2026, wikipediapotassiumargon2026, wikipediaradiocarbon2026, wikipediaradiocarboncalculation2026, wikipediaradiocarboncalibration2026, wikipediauraniumlead2026]

@@ -1,0 +1,14 @@
+key: disalvo2023
+type: article
+authors: ["E. Di Salvo", "R. Tardugno", "V. Nava", "C. Naccari", "A. Virga", "A. Salvo", "F. Corbo", "M. L. Clodoveo", "N. Cicero"]
+last_names: [Di Salvo]
+title: "Gourmet Table Salts: The Mineral Composition Showdown"
+journal: "Toxics"
+volume: "11 (8)"
+year: 2023
+pages: "705"
+doi: "10.3390/toxics11080705"
+url: "https://www.mdpi.com/2305-6304/11/8/705"
+note: "Parts were read."
+uses:
+  M2/09: "The calcium in table salts."

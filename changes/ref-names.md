@@ -1,0 +1,1 @@
+- Fixed: short citations show the whole name of an organisation ("U.S. Geological Survey 2025" and not "Survey 2025") and the right surname ("Porco" and not "Jr.", "Van Vleck" and not "Vleck"), in 92 records. The notes of 44 records name the other work and no longer print its key.

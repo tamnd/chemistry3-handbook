@@ -1,0 +1,6 @@
+"voltage": "điện áp"
+"time, s": "thời gian, s"
+"current density, µA/cm$^2$": "mật độ dòng điện, µA/cm$^2$"
+"the voltage stands still": "điện áp đứng yên"
+"the current falls": "dòng điện giảm"
+"Two graphs over the same time from minus 2 to 10 seconds. Above: the voltage is low, jumps up at time zero and stays. Below: the current density is zero, jumps up at time zero, falls quickly and then slowly: 144 microamperes for each square centimetre at 1 second, 72 at 4 seconds.": "Hai đồ thị trên cùng một trục thời gian, từ trừ 2 đến 10 giây. Ở trên: điện áp thấp, nhảy lên ở thời điểm không rồi đứng yên. Ở dưới: mật độ dòng điện bằng không, vọt lên ở thời điểm không, giảm nhanh rồi giảm chậm: 144 micrôampe trên mỗi xentimét vuông ở 1 giây, 72 ở 4 giây."

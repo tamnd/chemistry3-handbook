@@ -10,3 +10,4 @@ note: "GHS classification: H314 causes severe skin burns and eye damage, H331 to
 uses:
   P5/02: "Ammonia is toxic to breathe and burns skin and eyes, at its first mention."
   Q2/01: "The hazard of ammonia in a problem."
+  Q2/04: "The hazard, in one clause at the first mention."

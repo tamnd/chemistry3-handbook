@@ -20,7 +20,7 @@ A plastic from styrene and methyl methacrylate in three views: a clear box, a ch
 
 Why would anybody mix two monomers? Because one plastic is seldom good at everything. One is clear but brittle. Another one is tough but gets soft in the sun. With two kinds of units in *one* chain you can often move between them. The first rubber for tyres that came from two monomers is from 1929 [@wikipediasbr2026], and the clear bottle on your table has a second monomer in it too. We will see why.
 
-The rule of the volume goes with us. **Ask how many chains there are, and what makes and ends one.** In this chapter the number of chains is not the riddle. A chain of radical growth lives for a second or so (Chapter 7 counts this), and the whole reaction takes hours. So each column of @fig:cop-opening is a photograph of *one moment* in the flask. The chain is finished before the flask has changed.
+The rule of the volume goes with us. **Ask how many chains there are, and what makes and ends one.** In this chapter the number of chains is not the riddle. A chain of radical growth lives for a small part of a second (Chapter 7 counts this), and the whole reaction takes hours. So each column of @fig:cop-opening is a photograph of *one moment* in the flask. The chain is finished before the flask has changed.
 
 And one word before we start. The monomers of this chapter are liquids, solids and gases that harm people, and each real one is named with its hazards once. The finished plastic is another substance. No page says how a polymer is made. We draw, count and compute.
 

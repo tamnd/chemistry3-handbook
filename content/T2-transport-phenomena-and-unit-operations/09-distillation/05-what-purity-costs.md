@@ -9,7 +9,7 @@ A tower that is twice as high costs money once. Vapour costs money every hour, f
 At the top of our column $R + 1$ moles of vapour must arrive for each mole of product. If the feed is boiling liquid, all this vapour comes from the boiler. Each mole takes the heat of boiling with it. For benzene this heat is 30.7 kJ/mol and for toluene 33.2 kJ/mol, each at its own boiling point [@nistbenzene2026; @nisttoluene2026]. The mean is 32 kJ/mol. That the two are nearly alike is what makes the flows the same on all floors.
 
 For one mole of feed we get half a mole of product. So the boiler gives
-$$ 0.50\times2.65\times32 = 42 \text{ kJ} $$
+$$ \qty{0.50}{}\times\qty{2.65}{}\times32 = 42 \text{ kJ} $$
 for each mole of feed. And where does this heat go? Follow it in @fig:dst-heat-in-heat-out. The vapour carries it up, floor by floor, and in the condenser it goes into the cooling water. The products leave as liquids, as the feed came in. So nearly all the heat that goes in at the bottom comes out at the top.
 
 ::: figure fig:dst-heat-in-heat-out {fig=t2-09-heat-in-heat-out width=1}
@@ -42,7 +42,7 @@ Three towers with the same number of floors. Twice the feed needs twice the area
 
 What sets the highest speed? A drop in the rising vapour feels its weight and the drag of the vapour. If the vapour is too fast, the drop goes up with it. A correlation of Souders and Brown says
 $$ u_\mathrm{max} = k\,\sqrt{\frac{\rho_\mathrm{L} - \rho_\mathrm{V}}{\rho_\mathrm{V}}} . $$ {#eq:dst-souders}
-Here $\rho_\mathrm{L}$ and $\rho_\mathrm{V}$ are the densities of liquid and vapour. The factor $k$ is measured and not computed. For a vessel with a mesh that catches the drops one source gives 0.107 m/s, and for a rough size without the mesh one takes half of it [@wikipediasoudersbrown2026]. We take $k = 0.054$ m/s, which is a guess for our tower and no design. With $\rho_\mathrm{V} = 2.84$ kg/m³ from the gas law and with 800 kg/m³ for the liquid, a round number of ours, the speed is 0.90 m/s.
+Here $\rho_\mathrm{L}$ and $\rho_\mathrm{V}$ are the densities of liquid and vapour. The factor $k$ is measured and not computed. For a mesh of wire that catches the drops, a report for the environment agency of the United States gives 0.35 ft/s for most cases, and this is 0.107 m/s [@calvert1975, p. 69]. An encyclopedia page says that one takes half of it for a rough size without the mesh [@wikipediasoudersbrown2026]. We found no second source for this half. We take $k = 0.054$ m/s, which is a guess for our tower and no design. With $\rho_\mathrm{V} = 2.84$ kg/m³ from the gas law and with 800 kg/m³ for the liquid, a round number of ours, the speed is 0.90 m/s.
 
 The square root tells you something useful. Thin vapour may go fast, but there is so much of it that the tower must still be wide. We need this in @sec:dst-vacuum.
 

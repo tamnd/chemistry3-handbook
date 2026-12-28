@@ -1,0 +1,8 @@
+"Two small graphs with three rows each: lower edge, middle, upper edge. The number average goes from 15,700 to 16,800 to 17,900, and the certificate is at 18,310. The mass average goes from 47,100 to 50,000 to 53,000, and the certificate is at 53,070.": "Hai đồ thị nhỏ, mỗi đồ thị ba hàng: mép dưới, chỗ giữa, mép trên. Trung bình số đi từ 15 700 qua 16 800 đến 17 900, và giấy chứng nhận ở 18 310. Trung bình khối đi từ 47 100 qua 50 000 đến 53 000, và giấy chứng nhận ở 53 070."
+"\\textbf{lower edge}": "\\textbf{mép dưới}"
+"\\textbf{middle}": "\\textbf{chỗ giữa}"
+"\\textbf{upper edge}": "\\textbf{mép trên}"
+"\\textbf{number average, g/mol}": "\\textbf{trung bình số, g/mol}"
+"\\textbf{mass average, g/mol}": "\\textbf{trung bình khối, g/mol}"
+"the certificate: 18,310 and 53,070": "giấy chứng nhận: 18 310 và 53 070"
+"computed": "kết quả tính"

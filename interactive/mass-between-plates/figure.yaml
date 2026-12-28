@@ -1,0 +1,53 @@
+# M3, Chapter 7. A weight between two fixed plates; the frame is tilted. x = g sin(tilt)/(2 pi f)^2 with 3 kHz, plates of 0.2 mm2, 2000 nm on each side (sizes chosen by us).
+# The still picture is figs/M3/m3-07-lean.py. The checks were computed in Python. The shift is drawn 20 times too large.
+inputs:
+  - key: tilt
+    label: {en: "Tilt of the axis, degrees", vi: "Độ nghiêng của trục, độ"}
+    min: -90
+    max: 90
+    step: 1
+    start: 0
+readout:
+  - key: shift
+    label: {en: "Shift towards plate 1, nm", vi: "Độ dịch về phía bản 1, nm"}
+    digits: 1
+  - key: one
+    label: {en: "Distance to plate 1, nm", vi: "Khoảng cách đến bản 1, nm"}
+    digits: 1
+  - key: two
+    label: {en: "Distance to plate 2, nm", vi: "Khoảng cách đến bản 2, nm"}
+    digits: 1
+  - key: diff
+    label: {en: "Capacitance 1 less capacitance 2, fF", vi: "Điện dung 1 trừ điện dung 2, fF"}
+    digits: 2
+say:
+  level:
+    en: "The axis is level. The pull of the earth goes across it, and the weight stands in the middle."
+    vi: "Trục nằm ngang. Lực hút của Trái Đất vuông góc với trục, và vật nặng đứng ở giữa."
+  tilted:
+    en: "A part of the pull now goes along the axis. The weight comes nearer to the lower plate, and one degree more changes the difference well."
+    vi: "Một phần lực hút giờ hướng dọc theo trục. Vật nặng đến gần bản ở phía dưới, và thêm một độ làm hiệu số đổi rõ."
+  steep:
+    en: "The axis is nearly upright. One degree more hardly moves the weight. Here another weight with another axis has to help."
+    vi: "Trục gần như thẳng đứng. Thêm một độ hầu như không làm vật nặng dịch chuyển. Ở đây phải nhờ một vật nặng khác với trục khác."
+  upright:
+    en: "The axis is upright, with plate 1 below. The shift is as large as it gets, 27.6 nm."
+    vi: "Trục thẳng đứng, bản 1 ở dưới. Độ dịch lớn nhất có thể, 27,6 nm."
+  over:
+    en: "The axis is upright, with plate 2 below. The shift is as large as before, and the difference has the other sign."
+    vi: "Trục thẳng đứng, bản 2 ở dưới. Độ dịch lớn như trước, và hiệu số mang dấu ngược lại."
+checks:
+  - in: {tilt: 0}
+    out: {shift: 0.000000000, one: 2000.000000000, two: 2000.000000000, diff: 0.000000000, say: level}
+  - in: {tilt: 1}
+    out: {shift: 0.481861335, one: 1999.518138665, two: 2000.481861335, diff: 0.426640051, say: tilted}
+  - in: {tilt: 30}
+    out: {shift: 13.805011271, one: 1986.194988729, two: 2013.805011271, diff: 12.223539365, say: tilted}
+  - in: {tilt: -45}
+    out: {shift: -19.523234169, one: 2019.523234169, two: 1980.476765831, diff: -17.287518846, say: tilted}
+  - in: {tilt: 80}
+    out: {shift: 27.190564261, one: 1972.809435739, two: 2027.190564261, diff: 24.078976154, say: steep}
+  - in: {tilt: 90}
+    out: {shift: 27.610022543, one: 1972.389977457, two: 2027.610022543, diff: 24.450573709, say: upright}
+  - in: {tilt: -90}
+    out: {shift: -27.610022543, one: 2027.610022543, two: 1972.389977457, diff: -24.450573709, say: over}

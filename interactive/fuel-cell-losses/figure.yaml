@@ -3,7 +3,7 @@
 # cell itself. The still picture is figs/P7/p7-13-fuel-cell-dial.py.
 inputs:
   - key: fast
-    label: {en: "Faster step, as a power of ten", vi: "Bước phản ứng nhanh hơn, là luỹ thừa của mười"}
+    label: {en: "Faster step, as a power of ten", vi: "Bước qua nhanh hơn, là luỹ thừa của mười"}
     min: 0
     max: 2
     step: 0.25
@@ -15,7 +15,7 @@ inputs:
     step: 0.25
     start: 1
   - key: top
-    label: {en: "Ceiling of the current, A/cm²", vi: "Trần của dòng, A/cm²"}
+    label: {en: "Ceiling of the current, A/cm²", vi: "Cái trần của dòng điện, A/cm²"}
     min: 1.2
     max: 4
     step: 0.1
@@ -26,7 +26,7 @@ readout:
     unit: V
     digits: 3
   - key: step
-    label: {en: "The step takes", vi: "Bước phản ứng lấy"}
+    label: {en: "The step takes", vi: "Bước qua lấy"}
     unit: mV
     digits: 0
   - key: walk
@@ -34,7 +34,7 @@ readout:
     unit: mV
     digits: 0
   - key: way
-    label: {en: "The way takes", vi: "Quãng đường tới lấy"}
+    label: {en: "The way takes", vi: "Quãng đường lấy"}
     unit: mV
     digits: 0
   - key: power
@@ -47,13 +47,13 @@ say:
     vi: "Đây là pin nhiên liệu trong bài. Hãy kéo từng thanh trượt một."
   step:
     en: "A faster step lifts the whole line by the same amount. The shape stays."
-    vi: "Bước nhanh hơn nâng cả đường lên một lượng như nhau. Hình dạng giữ nguyên."
+    vi: "Bước qua nhanh hơn nâng cả đường lên một lượng như nhau. Hình dạng giữ nguyên."
   walk:
     en: "Another resistance turns the line. Near zero current nothing changes."
-    vi: "Điện trở khác làm đường xoay đi. Gần dòng bằng không thì không có gì thay đổi."
+    vi: "Điện trở khác làm đường xoay đi. Gần dòng điện bằng không thì không có gì thay đổi."
   way:
     en: "Another ceiling moves the end of the line. The beginning stays where it was."
-    vi: "Trần khác làm dời phần cuối của đường. Phần đầu vẫn ở chỗ cũ."
+    vi: "Cái trần khác làm dời phần cuối của đường. Phần đầu vẫn ở chỗ cũ."
   more:
     en: "Two or three changes at once. Could you still tell from the line which ones?"
     vi: "Hai hay ba thay đổi cùng lúc. Nhìn đường này bạn còn nhận ra đó là những thay đổi nào không?"

@@ -1,0 +1,15 @@
+key: dove1997
+type: article
+authors: [Martin T. Dove]
+title: "Theory of displacive phase transitions in minerals"
+journal: American Mineralogist
+volume: 82
+pages: "213-244"
+year: 1997
+doi: 10.2138/am-1997-3-401
+url: "http://www.minsocam.org/msa/ammin/toc/Articles_Free/1997/Dove_p213-244_97.pdf"
+accessed: 2026-12-28
+open: true
+note: "The soft mode: a vibration of the hot form whose frequency falls to zero at the change, and whose square often goes with the distance from the temperature of the change. It was measured with neutrons and with scattered light in lead titanate and strontium titanate."
+uses:
+  M2/14: "The vibration that gets slow before the change, and its simplest model."

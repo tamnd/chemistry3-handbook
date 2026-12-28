@@ -1,0 +1,13 @@
+key: wikipediatransparentceramics2026
+type: web
+title: "Transparent ceramics"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Transparent_ceramics
+accessed: 2026-12-28
+open: true
+note: "Alumina with nearly no pores lets light through and is used for the tubes of sodium lamps. Pores scatter light."
+uses:
+  M3/01: "A ceramic without pores can let light through."
+  M3/02: "The tube of the yellow street lamp."
+  M3/11: "Pores and borders throw light aside."

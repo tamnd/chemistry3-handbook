@@ -1,0 +1,1 @@
+- Changed: T6 Chapter 10 says where its model bead agrees with the one of Chapter 9 and where the liquid outside is another, and it points to the definition, the formula and the proposition of Chapter 9.

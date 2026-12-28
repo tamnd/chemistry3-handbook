@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: set
-    label: {en: "Other ligands (1 one, 2 opposite pair, 3 neighbours, 4 three at a face, 5 three in a row)", vi: "Phối tử khác (1 một, 2 cặp đối nhau, 3 cặp cạnh nhau, 4 ba ở một mặt, 5 ba thành hàng)"}
+    label: {en: "Other ligands (1 one, 2 opposite pair, 3 neighbours, 4 three at a face, 5 three in a row)", vi: "Phối tử khác loại (1 một, 2 hai đối nhau, 3 hai cạnh nhau, 4 ba ở một mặt, 5 ba thành một dãy)"}
     min: 1
     max: 5
     step: 1
@@ -36,7 +36,7 @@ readout:
 say:
   one:
     en: "Any of the six places can have the other ligand."
-    vi: "Phối tử khác có thể ở bất kỳ chỗ nào trong sáu chỗ."
+    vi: "Phối tử khác loại có thể ở bất kì chỗ nào trong sáu chỗ."
   opposite:
     en: "The two lie on one of the three axes."
     vi: "Hai phối tử nằm trên một trong ba trục."
@@ -48,7 +48,7 @@ say:
     vi: "Ba phối tử nằm ở một trong tám mặt."
   row:
     en: "Two are opposite, and the third one is a neighbour of both."
-    vi: "Hai phối tử đối nhau, và phối tử thứ ba nằm cạnh cả hai."
+    vi: "Hai phối tử đối nhau, và phối tử thứ ba là láng giềng của cả hai."
 checks:
   - in: {set: 1, way: 1, turn: 0, tilt: 0}
     out: {left: 8, ways: 6, say: one}

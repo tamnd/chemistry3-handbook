@@ -3,7 +3,7 @@ chbFigure("heat-the-flame", (function () {
   var HC = 6.62607015e-34 * 299792458 / 1e-9, KB = 1.380649e-23;       // J nm and J/K
   var LINES = [
     { en: "sodium", vi: "natri", nm: 589.2935, ink: "#A16207" },
-    { en: "calcium", vi: "canxi", nm: 422.673, ink: "#0F6868" },
+    { en: "calcium", vi: "calcium", nm: 422.673, ink: "#0F6868" },
     { en: "zinc", vi: "kẽm", nm: 213.856, ink: "#1D4ED8" }];
   var X0 = 48, X1 = 244, Y0 = 188, Y1 = 26, LOW = -20, UP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 

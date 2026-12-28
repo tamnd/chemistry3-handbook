@@ -36,7 +36,7 @@ Why does the ring take a hydride, and why does it give it back? NAD⁺ is short 
 
 So the full equation of the carrier is
 
-$$ \ce{NAD+ + H+ + 2 e- <=> NADH}, \qquad E^{\circ\prime} = -0.320\ \mathrm{V} . $$ {#eq:nad-half-reaction}
+$$ \ce{NAD+ + H+ + 2 e- <=> NADH}, \qquad E^{\circ\prime} = \qty{-0.320}{V} . $$ {#eq:nad-half-reaction}
 
 And with lactate it is
 
@@ -68,7 +68,7 @@ The band of NADH at 340 nm. NAD⁺ takes up nothing here. A model curve, drawn f
 A clear box, 1 cm wide, holds NADH with 0.10 mmol/L. What does the instrument read at 340 nm?
 
 *Solution.* By @law:bee-beer-lambert,
-$$ A = \varepsilon c l = 6220 \times 1.0 \times 10^{-4} \times 1 = 0.62 . $$
+$$ A = \varepsilon c l = 6220 \times \qty{1.0}{} \times 10^{-4} \times 1 = \qty{0.62}{} . $$
 
 *Check.* An absorbance of 0.62 lets a quarter of the light through, $10^{-0.62} = 0.24$. This is a comfortable range for an instrument. If the line now falls to 0.31, half of the NADH has become NAD⁺, and half of the electrons are gone.
 :::
@@ -87,11 +87,11 @@ The potentials come from one kind of measurement, and light is another one. So l
 What equilibrium constant does the ladder give for pyruvate and NADH at 37 °C, and does it agree with a measured one?
 
 *Solution.* The step from −0.32 V to −0.19 V is 0.13 V, and
-$$ \Delta G^{\circ\prime} = -2 \times 96.485 \times 0.13 = -25.1\ \mathrm{kJ/mol}. $$
+$$ \Delta G^{\circ\prime} = -2 \times \qty{96.485}{} \times \qty{0.13}{} = \qty{-25.1}{kJ/mol}. $$
 With $RT$ = 2.579 kJ/mol at 37 °C,
 
 <!-- chb:allow N007 the potentials are printed in the line before, from the data set of the ladder -->
-$$ K' = \frac{[\text{lactate}][\text{NAD}^+]}{[\text{pyruvate}][\text{NADH}]} = e^{25.1/2.579} = 1.7 \times 10^{4}. $$
+$$ K' = \frac{[\text{lactate}][\text{NAD}^+]}{[\text{pyruvate}][\text{NADH}]} = e^{\qty{25.1}{}/\qty{2.579}{}} = \qty{1.7}{} \times 10^{4}. $$
 
 *Check.* A measured value for the opposite direction, at pH 7.2, is $1.85 \times 10^{-4}$ [@wilson2021homeostasis]. That reaction makes an H⁺. At pH 7.0 there is $10^{0.2} = 1.58$ times more H⁺, so there the constant is smaller, $1.17 \times 10^{-4}$. Turned around, this is $8.6 \times 10^{3}$. As a step on the ladder it is 0.121 V, and the ladder said 0.13 V. They differ by 0.009 V. The table has only two digits after the point, so more agreement would be luck.
 :::

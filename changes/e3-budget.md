@@ -1,0 +1,1 @@
+- Fixed: the page budget of E3 is counted in a built draft of the whole volume, 687 pages in place of the 420 of the roadmap.

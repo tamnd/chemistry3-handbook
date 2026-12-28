@@ -42,7 +42,7 @@ So **each level that you would have in one valley becomes a pair of levels**. Th
 *As a frequency.* One cm⁻¹ is $2.998\times10^{10}$ waves in a second. So the pair is $0.7935 \times 2.998\times10^{10} = 23.8\times10^{9}$ waves in a second, 23.8 GHz. This is no light for the eye. It is a radio wave, a little more than one centimetre long.
 
 *As a swing.* Begin with a nitrogen atom that is surely on the left. This state is the sum and the difference together. The two parts beat against each other like two whistles with nearly the same note. After half a beat the atom is on the right, and after a full beat it is back. A full beat takes
-$$ \frac{1}{23.8\times10^{9}} = 42\times10^{-12} \text{ seconds} . $$
+$$ \frac{1}{\qty{23.8}{}\times10^{9}} = 42\times10^{-12} \text{ seconds} . $$
 In a second the molecule could go to and fro some 24 thousand million times.
 
 *Against the levels of a vibration.* The umbrella band lies at 950 cm⁻¹. The pair is more than a thousand times narrower. Without a good instrument you see one level.

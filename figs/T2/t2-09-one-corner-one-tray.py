@@ -40,4 +40,4 @@ def views(c):
             dot(c, g(x, OUR.top(x)), ring=True, r=0.09)
     words(c, *g(0.8, 0.7), "upper line", colour=UPPER)
     c.segment(g(0.795, 0.715), g(0.76, OUR.top(0.76) - 0.006), color=GREY, width=0.6)
-    words(c, *g(0.6, 0.86), "curve", colour=MOLECULES, pos="right")
+    words(c, *g(0.575, 0.925), "curve", colour=MOLECULES, pos="right")

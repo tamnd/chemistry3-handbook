@@ -1,0 +1,57 @@
+# P8, chapter 11. The potential of a flat wall, V0 exp(-h/L), with the Debye length L of table salt in water at 25 °C. The law of small potentials. The still picture is figs/P8/p8-11-potential-falls-off.py.
+inputs:
+  - key: p
+    label: {en: "Salt in steps of ten (0 is 1 mmol/L, 1 is 10 mmol/L, 2 is 100 mmol/L)", vi: "Lượng muối theo bậc mười (0 là 1 mmol/L, 1 là 10 mmol/L, 2 là 100 mmol/L)"}
+    min: 0
+    max: 2.8
+    step: 0.1
+    start: 1
+  - key: v0
+    label: {en: "Potential of the surface (mV)", vi: "Điện thế của bề mặt (mV)"}
+    min: 10
+    max: 50
+    step: 5
+    start: 30
+  - key: h
+    label: {en: "Distance (nm)", vi: "Khoảng cách (nm)"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 3
+readout:
+  - key: c
+    label: {en: "Salt", vi: "Lượng muối"}
+    unit: "mmol/L"
+    digits: 1
+  - key: len
+    label: {en: "Debye length", vi: "Độ dài Debye"}
+    unit: "nm"
+    digits: 2
+  - key: at
+    label: {en: "Potential at this distance", vi: "Điện thế ở khoảng cách này"}
+    unit: "mV"
+    digits: 2
+say:
+  near:
+    en: "You stand deep in the cloud. Here the surface is still felt with most of its strength."
+    vi: "Bạn đang ở sâu trong đám mây ion. Ở đây vẫn cảm nhận được phần lớn điện thế của bề mặt."
+  cloud:
+    en: "You stand in the cloud. With each Debye length the potential falls to 37 percent."
+    vi: "Bạn đang ở trong đám mây ion. Cứ đi xa thêm một độ dài Debye, điện thế giảm còn 37 phần trăm."
+  out:
+    en: "You are outside. More than three Debye lengths away less than 5 percent is left, and the grain looks nearly neutral."
+    vi: "Bạn đã ở ngoài. Xa hơn ba độ dài Debye chỉ còn chưa tới 5 phần trăm, và hạt trông gần như trung hoà."
+# computed again in Python
+checks:
+  - in: {p: 1, v0: 30, h: 0}
+    out: {c: 10.0, len: 3.0401191266061844, at: 30.0, say: near}
+  - in: {p: 1, v0: 30, h: 3}
+    out: {c: 10.0, len: 3.0401191266061844, at: 11.182990803226929, say: cloud}
+  - in: {p: 0, v0: 30, h: 20}
+    out: {c: 1.0, len: 9.61370079831734, at: 3.746541225722155, say: cloud}
+  - in: {p: 2, v0: 30, h: 1}
+    out: {c: 100.0, len: 0.9613700798317342, at: 10.601709143891123, say: cloud}
+  - in: {p: 2.8, v0: 50, h: 2}
+    out: {c: 630.957344480193, len: 0.38272832233660153, at: 0.26884618384714476, say: out}
+  - in: {p: 1.5, v0: 10, h: 1}
+    out: {c: 31.622776601683793, len: 1.7095846183922485, at: 5.571407317872169, say: cloud}

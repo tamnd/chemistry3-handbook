@@ -20,7 +20,7 @@ readout:
     unit: "kJ/mol"
     digits: 1
   - key: heat
-    label: {en: "Measured heat of formation of the gas", vi: "Enthalpy tạo thành đo được của khí"}
+    label: {en: "Measured heat of formation of the gas", vi: "Nhiệt tạo thành đo được của chất khí"}
     unit: "kJ/mol"
     digits: 1
   - key: gap
@@ -36,7 +36,7 @@ say:
     vi: "Một nhánh. Độ lệch nhiều nhất là 2 kJ/mol."
   crowd:
     en: "Two branches at one carbon atom. The gap goes up to 5 kJ/mol, because the groups stand close together."
-    vi: "Hai nhánh ở cùng một nguyên tử carbon. Độ lệch lên tới 5 kJ/mol, vì các nhóm đứng sát nhau."
+    vi: "Hai nhánh ở một nguyên tử carbon. Độ lệch lên tới 5 kJ/mol, vì các nhóm đứng sát nhau."
 # By hand for 2-methylbutane: 3 (-42.1747) + (-20.7108) + (-7.9496) + 3.3472 = -151.8374, and -153.7 + 151.8374 = -1.8626.
 checks:
   - in: {end: 0, links: 0}

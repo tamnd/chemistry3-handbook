@@ -1,0 +1,11 @@
+key: wikipediahessian2026
+type: web
+title: "Hessian matrix"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Hessian_matrix
+accessed: 2026-12-28
+open: true
+note: "The table of second derivatives was developed in the 19th century by Ludwig Otto Hesse and later named after him."
+uses:
+  Q2/04: "The name of the Hessian."

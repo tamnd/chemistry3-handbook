@@ -1,1 +1,0 @@
-- Fixed: The notes of B2 Chapter 2 say that the sum for glutamine joins values for two temperatures, and the plan of B2 names the new sources.

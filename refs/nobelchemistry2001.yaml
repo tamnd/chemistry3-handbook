@@ -1,6 +1,7 @@
 key: nobelchemistry2001
 type: web
 authors: [The Nobel Foundation]
+last_names: [The Nobel Foundation]
 title: "The Nobel Prize in Chemistry 2001: Popular Information"
 publisher: The Nobel Foundation
 year: 2001
@@ -10,3 +11,4 @@ open: true
 note: "Knowles at Monsanto found in 1968 that a complex of rhodium can make more of one mirror form. The product of the later process held 97.5 percent of the wanted form of DOPA."
 uses:
   T3/05: "The second of three factories: a medicine with a complex of rhodium."
+  I3/10: "Half of the prize went to two chemists for hydrogenations that make one hand."

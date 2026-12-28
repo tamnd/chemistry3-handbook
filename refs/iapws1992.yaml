@@ -10,3 +10,5 @@ open: true
 note: A formula with six coefficients for the vapour pressure of water from the triple point to the critical point, and formulas for the densities of the liquid and the vapour.
 uses:
   P6/09: "The pressure of steam above water from 0 to 60 degrees Celsius."
+  P8/02: "The vapour pressure and the density of water for the birth of drops."
+  P9/12: "The vapour pressure of water at 25 degrees Celsius."

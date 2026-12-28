@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-11-puzzle-of-ends from figs/B3/b3-11-puzzle-of-ends.py, function puzzle; fig:gtl-puzzle -->
-<metadata id="m3-figure">{"name": "b3-11-puzzle-of-ends", "source": "figs/B3/b3-11-puzzle-of-ends.py", "function": "puzzle", "labels": ["fig:gtl-puzzle"], "sha256": "81f7e2f20163e4987dc9890a4030ce5d35eabc96b9cdeadb9e588af7da76021b", "kind": "drawing", "alt": "Four paper strips. Strip 1 has AATT above on the left and TTAA below on the right. Strip 7 has GATC above on the left and TTAA below on the right. Strip 4 has AATT above and CTAG below. After half a turn strip 4 has GATC above on the left and TTAA below on the right, and its arrow points to the left."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-puzzle-of-ends", "source": "figs/B3/b3-11-puzzle-of-ends.py", "function": "puzzle", "labels": ["fig:gtl-puzzle"], "sha256": "383fb54479ae28433c0b395c9333116bed8b3c0bd7f49b8156cbaf1f4af72a53", "kind": "drawing", "alt": "Four paper strips. Strip 1 has AATT above on the left and TTAA below on the right. Strip 7 has GATC above on the left and TTAA below on the right. Strip 4 has AATT above and CTAG below. After half a turn strip 4 has GATC above on the left and TTAA below on the right, and its arrow points to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

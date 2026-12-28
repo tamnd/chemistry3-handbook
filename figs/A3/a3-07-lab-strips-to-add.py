@@ -20,7 +20,7 @@ def lab_strips(c):
         for j in range(24):
             v = round(math.cos(2 * math.pi * k * j / 24) + 1e-9, 1) + 0.0
             c.circle(tuple(g(j, math.cos(2 * math.pi * k * j / 24))), 0.065, fill=hue, color=hue)
-            words = f"{abs(v):.1f}".replace("0.", ".") if abs(v) < 1 else "1"
-            say(c, g(j, 0)[0], y - 0.35, "0" if v == 0 else ("$-$" if v < 0 else "") + words, small=True)
+            words = f"{abs(v):.1f}" if abs(v) < 1 else "1"
+            say(c, g(j, 0)[0], y - 0.35, r"\scriptsize " + ("0" if v == 0 else (r"$-$\kern-0.7pt " if v < 0 else "") + words), small=True)
             say(c, g(j, 0)[0], y - 0.78, str(j), small=True, hue="muted")
         c.segment((0.1, y - 1.1), (13.35, y - 1.1), color="light", width=0.8)

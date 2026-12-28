@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một bài giảng ở Berlin {#sec:dye-lecture-in-berlin}
 
-Bây giờ là tháng 10 năm 1900. Ở Berlin, các nhà hoá học khánh thành một ngôi nhà mới. Nó mang tên Hofmann, người từng "rất bực mình" khi một sinh viên bỏ ông mà đi theo một thứ thuốc nhuộm. Heinrich Brunck của hãng Badische đứng lên và nói về màu xanh. Ông kể rằng tháng 7 năm 1897, nhà máy của ông đã làm được chàm rẻ đến mức có thể "cạnh tranh với giá thấp nhất mà bột chàm từ cây từng xuống tới". Rồi họ xây dựng, và đến nay họ đã bỏ £900 000 vào một chất này [@gardner1915, page 217].
+Bây giờ là tháng 10 năm 1900. Ở Berlin, các nhà hoá học khánh thành một ngôi nhà mới. Nó mang tên Hofmann, người từng "tỏ ra rất bực" khi một sinh viên bỏ ông mà đi theo một thứ thuốc nhuộm. Heinrich Brunck của hãng Badische đứng lên và nói về màu xanh. Ông kể rằng tháng 7 năm 1897, nhà máy của ông đã làm được chàm rẻ đến mức có thể "cạnh tranh với giá thấp nhất mà bột chàm từ cây từng xuống tới". Rồi họ xây dựng, và đến nay họ đã bỏ £900 000 vào một chất này [@gardner1915, page 217].
 
 Bạn sẽ nghĩ người mua chen nhau trước cửa. Không phải thế. Nhiều người không tin rằng đó *là* chàm. Một số người nói đó chỉ là đồ thay thế. Những người khác nói đó là màu xanh của cây, làm sạch rồi bán dưới một cái tên mới. Và một hai cơ quan của quân đội Đức không chịu loại vải mới, vì màu xanh của nó tươi hơn màu xanh mà họ vẫn quen dùng [@gardner1915, pages 216 and 217].
 

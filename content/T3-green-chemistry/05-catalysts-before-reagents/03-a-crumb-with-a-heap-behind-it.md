@@ -10,7 +10,7 @@ Chemists do not say "0.7 grams for a kilogram". They give a share, and it has a 
 
 ::: definition def:cbr-catalyst-loading (Catalyst loading) {lean="none: a definition"}
 The **catalyst loading** is the amount of catalyst divided by the amount of the starting material, both in moles, for one filling of the vessel:
-$$ L = \frac{n_\mathrm{catalyst}}{n_\mathrm{start}}. $$ {#eq:cbr-loading}
+$$ L = \frac{n_\text{catalyst}}{n_\text{start}}. $$ {#eq:cbr-loading}
 It is given in percent by moles, written mol%.
 :::
 

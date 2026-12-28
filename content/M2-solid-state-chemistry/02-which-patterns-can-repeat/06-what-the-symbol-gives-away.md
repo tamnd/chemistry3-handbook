@@ -12,7 +12,7 @@ If a space group has even one move of the second heap, then each thing in the cr
 
 If a group has only the first heap, all molecules may have the same hand. There are 65 such groups [@fecher2022]. They are the dark parts of @fig:rpt-map-of-230.
 
-Now take a molecule from a living thing, sucrose for example. All its molecules have one hand, and no mirror image is there. Then the crystal *cannot* have a mirror, a glide or an inversion anywhere. So $P2_1/c$, the most used group of all, is closed for sugar, for the amino acids of proteins, and for each protein. You do not need to measure anything for this. Sucrose has $P2_1$, one of the 65.
+Now take a molecule from a living thing, sucrose for example. All its molecules have one hand, and no mirror image is there. Then the crystal *cannot* have a mirror, a glide or an inversion anywhere. So $P2_1/c$, the most used group of all, is closed for sugar, for each protein, and for a crystal of one hand of an amino acid. Only glycine, the smallest amino acid, is free, because it has no hand. You do not need to measure anything for this. Sucrose has $P2_1$, one of the 65.
 
 ::: remark rem:rpt-backwards (Backwards it does not hold)
 A symbol with only turns and screws does not prove that the molecules have a hand. They may be without a hand, or both hands may sit in the list side by side. What you may say is this: *a crystal of molecules of one hand has one of the 65 groups.* And if you find a glide in the symbol, a sample is not of one hand only.
@@ -28,7 +28,7 @@ Quartz is $\mathrm{SiO_2}$. Neither silicon nor oxygen has a hand, and the small
 Quartz from its record [@cod1526860]: tetrahedra of oxygen with silicon inside, along one screw axis. Left: the group $P3_121$. Right: the mirror image, with the group $P3_221$.
 :::
 
-The two groups are $P3_121$ and $P3_221$, one of the eleven pairs. Quartz grows in both, and many crystals hold pieces of both [@wikipediaquartz2026]. In the database nobody prefers one of them: 551 entries against 453, for all solids with these two groups [@codgroups2026].
+The two groups are $P3_121$ and $P3_221$, one of the eleven pairs. Quartz grows in both, and many crystals hold pieces of both [@wikipediaquartz2026]. In the database both are common: 551 entries against 453, for all solids with these two groups [@codgroups2026].
 
 A balance finds no difference between the two, and a ruler finds none. Light does. A plate of quartz turns the direction of polarized light, one kind of crystal to the left and the other to the right. O1 has shown the same for molecules in a liquid (@sec:mir-angle). Which of the two groups turns the light to which side? We leave this open, because we have not opened a source that settles it.
 

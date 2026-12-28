@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure e3-04-lab-wash-a-dough from figs/E3/e3-04-lab-wash-a-dough.py, function lab; fig:egg-lab-dough -->
-<metadata id="m3-figure">{"name": "e3-04-lab-wash-a-dough", "source": "figs/E3/e3-04-lab-wash-a-dough.py", "function": "lab", "labels": ["fig:egg-lab-dough"], "sha256": "02c6eb0db3cb1b601ebd394e080c4febe82800556bfddaa8301a7767c3796985", "kind": "drawing", "alt": "Four pictures. One, a ball of dough rests in a bowl. Two, fingers press the ball under water, and the water is white. Three, fingers of two hands pull a grey sticky strip. Four, a bucket with clear water above a white layer on the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-lab-wash-a-dough", "source": "figs/E3/e3-04-lab-wash-a-dough.py", "function": "lab", "labels": ["fig:egg-lab-dough"], "sha256": "eda0387bf0d9a3302100d2531b991f5e40c5ae4f3e93122ff0039c6583d32539", "kind": "drawing", "alt": "Four pictures. One, a ball of dough rests in a bowl. Two, fingers press the ball under water, and the water is white. Three, fingers of two hands pull a grey sticky strip. Four, a bucket with clear water above a white layer on the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

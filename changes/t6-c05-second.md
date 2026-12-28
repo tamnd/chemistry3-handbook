@@ -1,0 +1,1 @@
+- Changed: T6 Chapter 5 says for which tank its list of one or three states is complete, and what Chapter 11 tells about a hot spot in the bed.

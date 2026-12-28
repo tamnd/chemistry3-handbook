@@ -16,7 +16,7 @@ INK = "#86198F"
 def height(c):
     page(c, WIDE, H)
     f = ph.Frame(c, (0, 30), (0, 12000), box=(1.7, 1.1, 10.2, 5.9))
-    f.axes("", "", "", "", xticks=(0, 5, 10, 15, 20, 25, 30), yticks=(0, 2000, 4000, 6000, 8000, 10000, 12000), yticklabels=("0", "2,000", "4,000", "6,000", "8,000", "10,000", "12,000"), grid=True)
+    f.axes("", "", "", "", xticks=(0, 5, 10, 15, 20, 25, 30), yticks=(0, 2000, 4000, 6000, 8000, 10000, 12000), yticklabels=("0", "2{,}000", "4{,}000", "6{,}000", "8{,}000", "10{,}000", "12{,}000"), grid=True)
     (x0, y0), (x1, y1) = f(WHERE[0], LOOK[0]), f(WHERE[1], LOOK[1])
     c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], fill=tint(INK, 0.6), color=INK, width=1.3)
     f.curve(lambda h: 10000 - 9.8 * h * h if h < 17.5 else 10000 - 9.8 * 17.5 ** 2 - 343 * (h - 17.5), 0, 28, color=INK, width=1.4, dash="dashed")

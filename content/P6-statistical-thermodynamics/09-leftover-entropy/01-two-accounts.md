@@ -36,7 +36,7 @@ The other account needs no heater. You did it in Chapter 5, with a [[partition-f
 
 ::: example ex:lef-account-from-the-molecule (From the spectrum to steam)
 The molecules of steam fly, turn and shake (@ex:stp-water). At 25 °C and 1 bar:
-$$ 144.91 + 43.77 + 0.03 = 188.71 $$
+$$ \qty{144.91}{} + \qty{43.77}{} + \qty{0.03}{} = \qty{188.71}{} $$
 in J/(K mol). The gap to the first account is
 $$ \qty{188.71}{J/(K mol)} - \qty{185.44}{J/(K mol)} = \qty{3.27}{J/(K mol)}. $$
 

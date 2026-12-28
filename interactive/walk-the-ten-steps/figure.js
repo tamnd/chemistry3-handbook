@@ -61,7 +61,7 @@ chbFigure("walk-the-ten-steps", (function () {
       out += '<line class="axis" x1="216" y1="14" x2="216" y2="254"/>';
       out += text(x, 28, vi ? "carbon" : "carbon", "start");
       for (k = 0; k < 6; k++) out += '<circle cx="' + f1(x + 90 + 16 * k + (n > 3 && k > 2 ? 14 : 0)) + '" cy="24" r="6" ' + ink("fill", DARK) + "/>";
-      out += text(x, 78, vi ? "electron" : "electrons", "start") + tray(x + 92, 74, m.trays > 0) + tray(x + 116, 74, m.trays > 0) + text(x + 132, 78, m.trays ? "2 NADH" : (vi ? "khay trống" : "empty trays"), "start");
+      out += text(x, 78, vi ? "electron" : "electrons", "start") + tray(x + 92, 74, m.trays > 0) + tray(x + 116, 74, m.trays > 0) + text(x + 132, 78, m.trays ? "2 NADH" : (vi ? "khay rỗng" : "empty trays"), "start");
       out += text(x, 128, vi ? "phosphate" : "phosphate", "start") + text(x + 86, 128, vi ? "ATP đã trả" : "ATP paid", "start") + text(x + 86, 150, vi ? "ATP tạo ra" : "ATP made", "start");
       for (k = 0; k < paid; k++) out += white(x + 158 + 17 * k, 124, "P");
       for (k = 0; k < made; k++) out += white(x + 158 + 17 * k, 146, "P");

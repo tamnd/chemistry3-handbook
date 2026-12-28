@@ -5,14 +5,14 @@ description: >-
 slug: solid-state-chemistry
 level: undergraduate
 year: 4
-budget: 440                      # the number of the catalogue; the plan guesses 618 and gets a new number from the built Chapters 1 and 4 (plan, Section 2.3)
+budget: 692
 prerequisites: [I2, P3]
 math3: [A3]
 phys3: []
 cas: [75, 78]
 units: SI
 lean_lib: M2
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here
 chapters:
   - 01-cubes-from-a-salt-shaker
   - 02-which-patterns-can-repeat
@@ -22,7 +22,7 @@ chapters:
   - 06-what-holds-salt-together
   - 07-from-molecule-to-band
   - 08-metal-semiconductor-insulator
-  - 09-what-is-missing
+  - 09-empty-places
   - 10-formulas-that-are-not-whole
   - 11-ions-that-walk
   - 12-making-solids

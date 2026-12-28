@@ -1,0 +1,11 @@
+key: wikipediaeuv2026
+type: web
+title: "Extreme ultraviolet lithography"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+accessed: 2026-12-28
+open: true
+note: "Read for the wavelength, the energy of a photon, the dose of 30 mJ for a square centimetre and the scatter of photons."
+uses:
+  P9/13: "Light of 13.5 nm and its dose."

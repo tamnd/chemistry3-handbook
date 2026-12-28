@@ -5,6 +5,9 @@ chbFigure("lca-tornado", (function () {
   var ROWS = [["factor of new cloth", "hệ số vải mới", CLOTH], ["factor of the grid", "hệ số lưới điện", WASH + DRY], ["kWh in the dryer", "kWh máy sấy", DRY], ["kWh in the washing", "kWh máy giặt", WASH], ["factor of the landfill", "hệ số bãi chôn lấp", END], ["km by lorry", "km xe tải", WAY]];
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function text(x, y, s, anchor, hex) { return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + anchor + '"' + (hex ? ' style="fill:' + ink(hex) + '"' : "") + ">" + s + "</text>"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -21,7 +24,7 @@ chbFigure("lca-tornado", (function () {
         out += text(6, y + 16, ROWS[i][vi ? 1 : 0], "start");
       }
       out += '<path class="axis" d="M' + X0 + ' 46V252" style="stroke-width:1.6"/>';
-      return out + text(6, 278, vi ? "Mỗi lần chỉ đổi một đầu vào, các đầu vào khác giữ nguyên." : "One input changes at a time, the others stand still.", "start");
+      return decimals(out + text(6, 278, vi ? "Mỗi lần chỉ đổi một đầu vào, các đầu vào khác giữ nguyên." : "One input changes at a time, the others stand still.", "start"), t);
     }
   };
 })());

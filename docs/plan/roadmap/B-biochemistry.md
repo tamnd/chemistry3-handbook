@@ -21,8 +21,8 @@ Twelve research volumes start from there and stand at December 2026: new kinds o
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
 | B1 | Biochemistry | undergraduate | 2 | O1, P2 | 654 | The Michaelis constant of invertase from the data of 1913 |
-| B2 | Metabolism and Bioenergetics | undergraduate | 3 | B1, P3 | 440 | The ATP yield of one glucose, about 30, from the proton balance |
-| B3 | Molecular Biology for Chemists | undergraduate | 3 | B1 | 420 | A gene read, copied and translated, with its error rate |
+| B2 | Metabolism and Bioenergetics | undergraduate | 3 | B1, P3 | 640 | The ATP yield of one glucose, about 30, from the proton balance |
+| B3 | Molecular Biology for Chemists | undergraduate | 3 | B1 | 646 | A gene read, copied and translated, with its error rate |
 | B4 | Chemical Biology | undergraduate | 4 | B3, O2 | 440 | A sugar labelled on a living cell by a reaction that life does not have |
 | B5 | Medicinal Chemistry | undergraduate | 4 | B2, O3 | 460 | One drug followed from first hit to medicine |
 | B6 | Enzymes: Mechanism and Kinetics | graduate | | B2, O3 | 460 | A mechanism decided by isotope effects and pre-steady-state data |
@@ -102,7 +102,7 @@ prereqs: [B1, P3]
 math3: []
 phys3: []
 cas: [7, 13]
-pages: 440
+pages: 640
 status: planned
 ```
 
@@ -139,7 +139,7 @@ prereqs: [B1]
 math3: []
 phys3: []
 cas: [3, 9]
-pages: 420
+pages: 646
 status: planned
 ```
 
@@ -188,7 +188,7 @@ status: planned
 
 **Figures.** (1) A living cell with five chemical tools at work, each at its true scale; (2) three views of a labelling experiment: glowing cells, the handle on the sugar, the reaction arrow; (3) the solid-phase cycle as a comic strip; (4) the chromophore of green fluorescent protein as it forms, with arrows; (5) the palette of fluorescent proteins as spectra; (6) strain energy in cyclooctyne drawn on its bent bond angles; (7) rate constants of ten bioorthogonal reactions on one logarithmic axis; (8) labelling yield against time for three of them; (9) an activity-based gel, before and after an inhibitor; (10) the bump and hole trick in a kinase pocket; (11) a plate of 384 wells with hits and false hits; (12) the ternary complex of rapamycin in 3D; (13) a decision tree for a chemical probe.
 
-**Experiments.** At home: a highlighter pen and tonic water under a small UV lamp made for checking banknotes (never look into it), and quenching of the tonic water by table salt; red cabbage as a pH probe with a calibration curve from phone photographs; competition of a food dye between paper and starch; a paper plate screen with coloured beads that shows false positives. In a supervised laboratory: a copper-catalysed click reaction of two dyes on a plate, and expression of green fluorescent protein in a harmless school strain. Data labs: the open Aequorea spectra at FPbase; kinase selectivity maps from the literature; screening data with known false hits from PubChem; the probe reviews of the Chemical Probes Portal.
+**Experiments.** At home: red cabbage as a pH probe with a calibration curve from phone photographs; competition of a food dye between paper and starch; a paper plate screen with coloured beads that shows false positives. Data labs: the open Aequorea spectra at FPbase; kinase selectivity maps from the literature; screening data with known false hits from PubChem; the probe reviews of the Chemical Probes Portal. The plan drops the UV-lamp home experiment and the two supervised-laboratory experiments (a copper-catalysed click of two dyes, and expression of green fluorescent protein in a school strain) because they fall outside the home-materials and living-thing limits; the quinine quenching is kept as a data lab, and the copper reaction and the protein are kept as mechanism, structure and spectrum. The reasons are in the volume plan.
 
 **Simulations.** `label-kinetics`: second-order labelling with one partner in excess; check: the half-time is ln 2 divided by k times the concentration. `screen-noise`: a million simulated wells with true and false hits; check: the share of true hits agrees with Bayes' rule. `ratio-sensor`: a two-colour sensor; check: the calibrated ratio does not change with the amount of dye. `ternary`: a dimerizer that joins two proteins; check: at large excess the complex falls again, with its peak at the geometric mean of the two dissociation constants. `spps-yield`: chain yield; check: 99 percent for each of 100 steps leaves 36.6 percent.
 

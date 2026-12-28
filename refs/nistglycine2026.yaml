@@ -8,4 +8,5 @@ accessed: 2026-12-25
 open: true
 note: "The page has the mean of several measurements. The papers were not opened."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/01: "The heat of burning of solid glycine, 975 kJ/mol with an uncertainty of 8."
