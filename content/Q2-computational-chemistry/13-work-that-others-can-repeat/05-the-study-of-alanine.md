@@ -14,19 +14,19 @@ The plan from the first chapter, read again at the end. Blue: done as planned. O
 
 Nobody follows a plan to the letter. That is no shame, as long as the changes are written down. Our study has two of them.
 
-*The gas is not only at 0 K.* The plan said "gas at 0 K". But a share needs a temperature, and the energies with all motions at 298 K put the shapes in another order. So the study has two columns, $E$ and $G$.
+*The gas is not only at 0 K.* The plan said "gas at 0 K". But a share needs a temperature, and the energies with all motions at 298 K have other gaps between the shapes. So the study has two columns, $E$ and $G$.
 
 *The test is smaller than we thought.* The plan had the measured constants of turning as a test. They say *which* shapes were in the beam. They say nothing about the energy of these shapes. For the energies there are only calculations. There is no measured energy in this study.
 
-## The two orders {#sec:aga-two-orders}
+## One gap, three numbers {#sec:aga-two-orders}
 
-Here is the result that surprises. We asked, "Which shape is the lowest?", and that question has two answers.
+Here is the result that surprises. We asked, "How far does the second shape lie above the first?", and the study has three answers to that.
 
 ::: figure fig:aga-e-and-g {fig=q2-13-alanine-e-and-g width=1}
-The shapes of alanine in the study of 2023, in three columns: the energy at rest, the energy with the smallest motion, and the Gibbs energy at 298 K. Shape IIa begins below shape I and ends above it. Computed by others [@barone2023].
+The shapes of alanine in the study of 2023, in three columns: the energy at rest, the energy with the smallest motion, and the Gibbs energy at 298 K. Shape I is the lowest in all three. Shape IIa begins close above it and ends much higher. Computed by others [@barone2023].
 :::
 
-By the energy at rest, shape IIa is the lowest, 0.4 kJ/mol below shape I. With the smallest motion of the nuclei it lies 2.1 kJ/mol above it. In the Gibbs energy at 298 K it is 2.9 kJ/mol above. Nothing is wrong with any of these numbers. Shape IIa has a short, stiff hydrogen bond, and a stiff bond pays more for its smallest motion (Chapter 6). So write beside each order of shapes *which* energy it is. "Shape I is the most stable one" is half a sentence.
+By the energy at rest, shape IIa lies only 0.4 kJ/mol above shape I. With the smallest motion of the nuclei it is 2.1 kJ/mol, and in the Gibbs energy at 298 K it is 2.9. The gap has become nearly seven times as large. Nothing is wrong with any of these numbers. Shape IIa has a short, stiff hydrogen bond, and a stiff bond pays more for its smallest motion (Chapter 6). So write beside each gap between shapes *which* energy it is. "Shape IIa lies 0.4 kJ/mol higher" is half a sentence.
 
 All of this belongs to other people. Our own list from Chapter 7 is made with cheap methods, and it puts II and IIa much too high (@fig:cnf-energies). The column from better methods is not here yet (@rem:aga-to-come). When it comes, it stands beside these three, with the name of its method above it.
 
@@ -38,7 +38,7 @@ A share comes from $G$ and the formula of Boltzmann (@eq:cnf-share). What happen
 The shares of the families of alanine at 298 K, in percent. Upper two rows: from one study [@barone2023], first with the energies at rest, as if they were Gibbs energies, then with $G$. Lowest row: with $G$ by GFN2-xTB, computed here. All sums by us.
 :::
 
-Look at the upper two rows of @fig:aga-shares. With $E$ the family of II has 55 of 100, and with $G$ shape I has 50. The two rows name two winners, and only one letter on the page tells them apart.
+Look at the upper two rows of @fig:aga-shares. With $E$ the family of II has 50 of 100 and shape I has 34. With $G$ shape I has 50 and the family of II has 29. The two rows name two winners, and only one letter on the page tells them apart.
 
 The lowest row has the right letter and a cheap method. Now shape I has 78, and the family of II has nearly nothing. You know from Chapter 7 why: this method makes the short hydrogen bond of II and IIa much too weak. So a share needs both words beside it, the kind of energy and the method.
 
@@ -87,7 +87,7 @@ Now make the folder. You have the list of @fig:aga-list. Put your files in, writ
 
 ::: check chk:aga-study
 1. Which of the five sentences in @fig:aga-check-study may stand in the summary of the study?
-2. Somebody prints only the column $E$ and writes, "Alanine prefers shape IIa." What is missing?
+2. Somebody puts the column $E$ into the formula of the shares and writes, "At 298 K half of the gas is in the family of II." What is wrong, and what is missing?
 3. Suppose that the measured constants of turning agree with your shape I to about one percent. Does that show that your energy for shape I is good?
 4. You repeat the study with a program that uses other shapes as starts, and you find one shape more. Is the old study wrong?
 :::
