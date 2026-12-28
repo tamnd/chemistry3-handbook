@@ -47,7 +47,7 @@ The difference of the two is the loan.
 :::
 
 ::: figure fig:bas-with-without {fig=q2-03-binding-with-and-without width=1}
-The energy of the pair of water molecules by MP2 in eight sets, against the number of functions. Below: the plain difference. Above: with the loan taken off. The two rows come together. The triangle line is the reference value. Open circles are computed here.
+The energy of the pair of water molecules by MP2 in seven sets, against the number of functions. Below: the plain difference. Above: with the loan taken off. The two rows come together. The triangle line is the reference value. Open circles are computed here.
 :::
 
 ## Why half is often better {#sec:bas-half}

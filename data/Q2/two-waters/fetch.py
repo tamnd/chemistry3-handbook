@@ -14,7 +14,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KJ = 2625.4996                                    # kJ/mol for one hartree
-SETS = ("6-31g*", "def2-svp", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "def2-tzvp", "aug-cc-pvtz", "cc-pvqz")
+SETS = ("6-31g*", "def2-svp", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "def2-tzvp", "aug-cc-pvtz")
 METHODS = ("HF", "MP2", "B3LYP-D4")
 
 
@@ -64,7 +64,7 @@ def make():
     os.environ["OMP_WAIT_POLICY"] = "passive"
     from pyscf import lib
 
-    lib.num_threads(2)
+    lib.num_threads(1)
     atoms = [(r["molecule"], r["atom"], tuple(float(r[a + "_angstrom"]) for a in "xyz")) for r in table("shape")]
     rows = []
     for basis in SETS:

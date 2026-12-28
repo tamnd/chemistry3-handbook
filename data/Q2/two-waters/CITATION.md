@@ -9,7 +9,7 @@
 | File | What it holds |
 | --- | --- |
 | `extract/shape.csv` | The places of the six atoms in ångström, and the molecule to which each belongs |
-| `extract/pull.csv` | Energy of the pair minus the energies of the two molecules, for three methods in eight sets. `plain` is with each molecule in its own functions, `borrowed` with each molecule in the functions of both |
+| `extract/pull.csv` | Energy of the pair minus the energies of the two molecules, for three methods in seven sets. `plain` is with each molecule in its own functions, `borrowed` with each molecule in the functions of both |
 
 ## Uncertainty
 
