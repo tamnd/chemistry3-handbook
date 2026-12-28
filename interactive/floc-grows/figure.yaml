@@ -25,13 +25,13 @@ readout:
 say:
   still:
     en: "Twelve grains, each with a cloud of positive ions around it. Let two of them meet."
-    vi: "Mười hai hạt, quanh mỗi hạt là một đám ion dương. Hãy cho hai hạt gặp nhau."
+    vi: "Mười hai hạt, quanh mỗi hạt là một đám mây ion dương. Hãy cho hai hạt gặp nhau."
   part:
     en: "Their clouds touch first, and the two grains part. After all these meetings there are still twelve pieces."
-    vi: "Hai đám ion chạm nhau trước, và hai hạt tách ra. Sau tất cả các lần gặp này vẫn còn mười hai mảnh."
+    vi: "Hai đám mây chạm nhau trước, và hai hạt tách ra. Sau tất cả các lần gặp này vẫn còn mười hai mảnh."
   ready:
     en: "The ions of the salt sit on the grains, and the clouds are gone. Now let them meet."
-    vi: "Các ion của muối bám trên hạt, và các đám ion đã mất. Bây giờ hãy cho chúng gặp nhau."
+    vi: "Các ion của muối nằm trên các hạt, và các đám mây đã tan. Bây giờ hãy cho chúng gặp nhau."
   grow:
     en: "Two pieces that meet stay together. Each meeting leaves one piece less."
     vi: "Hai mảnh gặp nhau thì dính lại. Mỗi lần gặp làm bớt đi một mảnh."
