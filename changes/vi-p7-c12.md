@@ -1,0 +1,4 @@
+- Added: the Vietnamese text of P7 Chapter 12, "Gỉ và tấm bản đồ của nó", with the words of its 40 figures.
+- Changed: the display equations on five pages of P7 Chapter 12 write their decimals so that the Vietnamese page prints a comma. The English page looks the same.
+- Changed: in the figure of the current that falls in P7 Chapter 12, the word "active" stands on the other side of the line, so that a longer word fits.
+- Changed: the Vietnamese words of the three moving figures of P7 Chapter 12 are the words of the text.

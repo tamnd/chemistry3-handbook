@@ -12,7 +12,7 @@ readout:
     label: {en: "Borders", vi: "Số đường biên"}
     digits: 0
   - key: forms
-    label: {en: "Forms of iron on the map", vi: "Số dạng của sắt trên giản đồ"}
+    label: {en: "Forms of iron on the map", vi: "Số dạng của sắt trên bản đồ"}
     digits: 0
 say:
   line1:
@@ -23,19 +23,19 @@ say:
     vi: "Giữa Fe²⁺ và Fe³⁺ cũng chỉ có electron đi qua. Đường biên thứ hai cũng nằm ngang."
   line3:
     en: "Between Fe³⁺ and the solid Fe₂O₃ only hydrogen ions cross. This border stands upright and ends the field of Fe³⁺."
-    vi: "Giữa Fe³⁺ và chất rắn Fe₂O₃ chỉ có ion hydrogen đi qua. Đường biên này thẳng đứng và khép vùng của Fe³⁺ lại."
+    vi: "Giữa Fe³⁺ và chất rắn Fe₂O₃ chỉ có ion hydrogen đi qua. Đường biên này đứng thẳng và khép vùng của Fe³⁺ lại."
   line4:
     en: "Both cross between Fe²⁺ and Fe₂O₃: six hydrogen ions for two electrons. The border falls by 177 mV for each unit of pH."
-    vi: "Giữa Fe²⁺ và Fe₂O₃ có cả hai đi qua: sáu ion hydrogen cho hai electron. Đường biên hạ 177 mV khi pH tăng một đơn vị."
+    vi: "Giữa Fe²⁺ và Fe₂O₃ có cả hai đi qua: sáu ion hydrogen cho hai electron. Đường biên giảm 177 mV cho mỗi đơn vị pH."
   line5:
     en: "Black Fe₃O₄ cuts off the corner. This border is the steepest and falls by 237 mV for each unit of pH."
-    vi: "Fe₃O₄ màu đen cắt mất cái góc. Đường biên này dốc nhất, hạ 237 mV khi pH tăng một đơn vị."
+    vi: "Fe₃O₄ màu đen cắt mất cái góc. Đường biên này dốc nhất, giảm 237 mV cho mỗi đơn vị pH."
   line6:
     en: "The metal and Fe₃O₄: as many hydrogen ions as electrons, so the border falls by 59 mV for each unit of pH."
-    vi: "Kim loại và Fe₃O₄: số ion hydrogen bằng số electron, nên đường biên hạ 59 mV khi pH tăng một đơn vị."
+    vi: "Kim loại và Fe₃O₄: số ion hydrogen bằng số electron, nên đường biên giảm 59 mV cho mỗi đơn vị pH."
   line7:
     en: "The last border lies between the two solids. All five fields are closed, and the map is ready."
-    vi: "Đường biên cuối cùng nằm giữa hai chất rắn. Cả năm vùng đã khép kín, và giản đồ đã xong."
+    vi: "Đường biên cuối cùng nằm giữa hai chất rắn. Cả năm vùng đã khép kín, và bản đồ đã xong."
 # By hand: the slopes are 59.16 mV times the hydrogen ions over the electrons, 6/2, 8/2, 8/8 and 2/2.
 checks:
   - in: {n: 1}
