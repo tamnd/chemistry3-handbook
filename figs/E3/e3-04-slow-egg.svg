@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure e3-04-slow-egg from figs/E3/e3-04-slow-egg.py, function slow; fig:egg-slow-egg -->
-<metadata id="m3-figure">{"name": "e3-04-slow-egg", "source": "figs/E3/e3-04-slow-egg.py", "function": "slow", "labels": ["fig:egg-slow-egg"], "sha256": "65ba448766e15fc833e88cf9d7e83b733bc389d2c519300de79d136dc2838b80", "kind": "map", "alt": "A map with time from 10 seconds to 4 days on a logarithmic axis and temperature from 58 to 82 degrees Celsius. Two lines fall to the right, a solid one for the yolk and, further right, a dashed one for the white. Left of both nothing has set. Between them the yolk has set and the white has not. Right of both, both have set."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-slow-egg", "source": "figs/E3/e3-04-slow-egg.py", "function": "slow", "labels": ["fig:egg-slow-egg"], "sha256": "2f8f5b3df7e710e659bad5478d9deceb31851f0e9e60b36944c8421d660c46f7", "kind": "map", "alt": "A map with time from 10 seconds to 4 days on a logarithmic axis and temperature from 58 to 82 degrees Celsius. Two lines fall to the right, a solid one for the yolk and, further right, a dashed one for the white. Left of both nothing has set. Between them the yolk has set and the white has not. Right of both, both have set."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

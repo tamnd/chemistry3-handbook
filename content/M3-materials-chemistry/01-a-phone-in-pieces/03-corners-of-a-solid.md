@@ -26,7 +26,7 @@ Look at the last two rows as well. The soft bars get thinner before they break, 
 
 *Solution.* $807/486 = 1.66$ and $807/452 = 1.79$. The two bars of the class differ by a factor of $486/452 = 1.08$. With the hard bars of the table, the largest number is $1427/452 = 3.2$ times the smallest one.
 
-*Look back.* Nobody is wrong. The report says that its sheet had been heated, cooled and heated again before the test. For the bars of the class nobody wrote down what had been done to them. So we *think* that the history is the reason for the gap between 1951 and 2025, and we cannot show it. For the two kinds of bars from one melt we can. This is why the word "same melt" in the report is worth so much.
+*Look back.* Nobody is wrong. The report says that its sheet had been heated, cooled and heated again before the test. For the bars of the class nobody wrote down what had been done to them. So we *think* that the history is the reason for the distance between 1951 and 2025, and we cannot show it. For the two kinds of bars from one melt we can. This is why the word "same melt" in the report is worth so much.
 :::
 
 ::: figure fig:phn-one-steel {fig=m3-01-one-steel-two-strengths width=1}

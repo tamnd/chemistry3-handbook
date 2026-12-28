@@ -2222,7 +2222,7 @@ symbols:
     macro: ""
     meaning: disjoining pressure of a thin film
     concept: disjoining-pressure
-    volume: P8/12-foams-gels-and-guards
+    volume: P8/12-guards-films-and-foams
     local: false
   - latex: '\omega'
     macro: ""

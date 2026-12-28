@@ -25,7 +25,7 @@ chbFigure("load-the-cup", (function () {
       out += '<path class="axis" d="M266 56V234H446" style="fill:none"/><path d="' + d + '" style="fill:none;stroke:' + ink(GLOW) + ';stroke-width:2.4"/>';
       [0, 50, 100].forEach(function (c) { out += '<line class="axis" x1="' + t.f2(X(c)) + '" x2="' + t.f2(X(c)) + '" y1="234" y2="238"/>' + text("num", X(c), 251, c); });
       out += '<path d="M' + t.f2(X(v.c)) + " 234V" + t.f2(Y(m.glow)) + '" style="stroke:var(--ink, #1a1a1a);stroke-width:1;stroke-dasharray:3 3"/><circle cx="' + t.f2(X(v.c)) + '" cy="' + t.f2(Y(m.glow)) + '" r="6" style="fill:' + ink(GLOW) + '"/>';
-      return out + text("lab", 250, 36, vi ? "ánh sáng ở giữa cốc" : "glow of the middle", "start") + text("lab", 356, 274, vi ? "quinin, mg/L" : "quinine, mg/L");
+      return out + text("lab", 250, 36, vi ? "ánh huỳnh quang ở giữa" : "glow of the middle", "start") + text("lab", 356, 274, vi ? "quinine, mg/L" : "quinine, mg/L");
     }
   };
 })());

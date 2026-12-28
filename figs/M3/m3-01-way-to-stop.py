@@ -14,7 +14,7 @@ H = 2.6
         alt="A straight falling line on paper with powers of ten on both axes. Stone with half a millimetre is at 3700 newtons, wood with one and a half millimetres at 1200 newtons, a carpet with ten millimetres at 190 newtons.")
 def draw(c):
     page(c, FULL, H)
-    at = powers(c, (1.9, 1.35, 12.7, 5.7), (0.1, 100), (10, 1e5), [(-1, "0.1"), (0, "1"), (1, "10"), (2, "100")], [(1, "10"), (2, "100"), (3, "1000"), (4, "10 000"), (5, "100 000")],
+    at = powers(c, (1.9, 1.35, 12.7, 5.7), (0.1, 100), (10, 1e5), [(-1, "0.1"), (0, "1"), (1, "10"), (2, "100")], [(1, "10"), (2, "100"), (3, "1000"), (4, "10,000"), (5, "100,000")],
                 "way of stopping in mm", "mean force in N")
     c.path([at(0.1, force(0.1)), at(100, force(100))], color=METAL, width=2.0)
     for d, name in ((0.5, "stone, 0.5 mm: 3700 N"), (1.5, "wood, 1.5 mm: 1200 N"), (10, "carpet, 10 mm: 190 N")):

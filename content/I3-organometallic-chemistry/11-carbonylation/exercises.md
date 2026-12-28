@@ -135,7 +135,7 @@ A catalyst makes 4.2 parts of the straight aldehyde to 1 part of the branched on
 
 1. An ethyl group on a metal can do a step that a methyl group cannot. Which one, and what does it leave on the metal?
 2. The complex $\ce{[C2H5Rh(CO)2I3]^-}$ has 18 electrons. What has to happen before this step can begin?
-3. The step goes forward and back many times. The iodoethane was $\ce{CH3CD2I}$, with two atoms of heavy hydrogen. Which two propanoic acids do you find?
+3. The step goes forward once and back once, and then the acid is made. The iodoethane was $\ce{CH3CD2I}$, with two atoms of heavy hydrogen. Which two propanoic acids do you find?
 4. Now take propan-2-ol. Which two acids can come out?
 5. Which advantage of methanol do you see now?
 :::

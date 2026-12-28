@@ -50,7 +50,7 @@ Read the formula once more, because it is the whole trick. The light itself swin
 A light has the wavenumber 2886 cm⁻¹, the place of the shake of hydrogen chloride. How far does the *mirror* go while the signal rises and falls once? And if the mirror moves by 1 mm in a second, how many times does the signal rise in this second?
 
 **Solution.** One wave of the signal is one wave of light in $\delta$:
-$$ \frac{1}{2886\ \mathrm{cm^{-1}}} = 3.465\times10^{-4}\ \mathrm{cm} = 3.465\ \text{µm}. $$
+$$ \frac{1}{2886\ \mathrm{cm^{-1}}} = \qty{3.465e-4}{}\ \mathrm{cm} = \qty{3.465}{}\ \text{µm}. $$
 The light goes to the mirror and back, so the mirror itself moves by only half of this, 1.73 µm.
 
 In one second the mirror moves by 0.1 cm, and $\delta$ grows by 0.2 cm. The signal makes $2886\times0.2 = 577$ waves.
