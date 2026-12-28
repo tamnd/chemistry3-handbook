@@ -39,6 +39,8 @@ $$ \delta = @shareanti\times@cantich3 + @sharegauche\times@cgauchech3 = @cmeanch
 *Look back.* The mean lies between the two, nearer to the shape with the larger share. An error of 2 kJ/mol in the energy would move the shares a lot, and the line by @cshift ppm.
 :::
 
+@fig:irn-shapes-mean shows the mean for every share, for both carbon atoms.
+
 ::: figure fig:irn-shapes-mean {fig=q2-10-mean-over-shapes width=1}
 The two carbon atoms of ethanol: the shift of each shape, and the mean for every share of gauche. The dot is the mean of the example. B3LYP/6-31G*.
 :::
@@ -46,6 +48,8 @@ The two carbon atoms of ethanol: the shift of each shape, and the mean for every
 If you forget the second shape, your error is as large as the distance of the two dots at the ends. For ethanol this is @shapegap ppm at the CH₃ carbon. For a long chain with many shapes it can be larger than everything else.
 
 ## The proton that no gas calculation gets right {#sec:irn-oh}
+
+Now take the proton on the oxygen atom of ethanol. @fig:irn-oh has one computed number for it and six measured ones.
 
 ::: figure fig:irn-oh {fig=q2-10-oh-is-lost width=1}
 The OH proton of ethanol. Open mark: computed for one molecule in empty space, B3LYP/6-31G*, mean of the shapes. Filled marks: measured in six solvents [@fulmer2010].
@@ -57,7 +61,7 @@ The calculation is not bad. It answers for a molecule without neighbours. In a s
 
 ## Leave these out {#sec:irn-leave-out}
 
-A comparison is only as good as its worst pair. So strike out the pairs that cannot fit before you compute any misfit. Fix the list from what you know about the sample, and never from the misfits.
+A comparison is only as good as its worst pair. So strike out the pairs that cannot fit before you compute any misfit. Fix the list from what you know about the sample, and never from the misfits. @fig:irn-leave-out is our list.
 
 ::: figure fig:irn-leave-out {fig=q2-10-leave-these-out width=1}
 What belongs in no comparison, or needs a mean first.

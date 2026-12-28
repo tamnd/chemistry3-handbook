@@ -2,7 +2,7 @@
 title: Spectra From a File
 ---
 
-Two samples have lost their labels. One was ethanol, the other dimethyl ether. Both have the formula $\ce{C2H6O}$, so weighing the molecules does not help. In a room you would know them at once, for ethanol is a liquid and dimethyl ether is a gas. (Both catch fire easily [@pubchem2026]. This volume works on paper and in a computer, and it gives no way to make or use any substance.) But suppose that all you have is a file with two measured infrared curves.
+Two samples have lost their labels. One was ethanol, the other dimethyl ether. Both have the formula $\ce{C2H6O}$, so weighing the molecules does not help. In a room you would know them at once, for ethanol is a liquid and dimethyl ether is a gas. (Both catch fire easily [@pubchem2026]. This volume works on paper and in a computer, and it gives no way to make or use any substance.) But suppose that all you have is a file with the two measured infrared curves of @fig:irn-opening.
 
 ::: figure fig:irn-opening {fig=q2-10-opening-two-bottles width=1}
 Two measured infrared curves without names. Each comes from a thin film near 10 K, where both substances are solid. Data from the Cosmic Ice Laboratory of NASA [@hudsongerakines2019; @hudson2020ether].
@@ -10,13 +10,13 @@ Two measured infrared curves without names. Each comes from a thin film near 10 
 
 With a book of reference curves, @fig:irn-opening takes ten seconds. We forbid the book. You may only use a computer that has never seen either substance. It knows the masses of the nuclei, the charge of the electron, and a method from the chapters before this one. Can it put the labels back?
 
-It can, but not in the way that most people expect. The first computed curve that you lay over a measured one does not fit. All its bands stand too far to one side. Many a student gives up at this point and calls the calculation wrong. That is a pity, because the misfit has a pattern, and one single number repairs most of it.
+It can, but not in the way that most people expect. The first computed curve that you lay over a measured one does not fit. All its bands stand too far to one side. Many a student gives up at this point and calls the calculation wrong. That is a pity, because the misfit has a pattern, and one single number repairs most of it. Before we start, look at the three things that meet in this chapter (@fig:irn-three-views).
 
 ::: figure fig:irn-three-views {fig=q2-10-three-views-acetone width=1}
 Three views of the same thing. Left: acetone, a clear liquid that catches fire easily, drawn. Middle: the computed motion in which carbon and oxygen swing against each other. Right: a part of the measured curve of a frozen film [@hudson2018acetone].
 :::
 
-Keep the three parts of @fig:irn-three-views apart. The liquid is what you hold. The motion is what the computer works out, for *one* molecule in empty space. The curve is what an instrument draws, for a huge number of molecules that touch each other. This chapter goes from the middle to the right, and it counts what is lost on the way.
+Keep the three parts apart. The liquid is what you hold. The motion is what the computer works out, for *one* molecule in empty space. The curve is what an instrument draws, for a huge number of molecules that touch each other. This chapter goes from the middle to the right, and it counts what is lost on the way.
 
 ## Goals
 

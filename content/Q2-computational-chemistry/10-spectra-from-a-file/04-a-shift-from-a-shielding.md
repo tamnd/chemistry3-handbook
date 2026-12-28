@@ -29,7 +29,7 @@ With the same method and the same set for both molecules,
 $$ \delta \approx \sigma_\mathrm{ref} - \sigma . $$ {#eq:irn-reference}
 :::
 
-A2 has the exact form of this rule (@eq:shi-shift-from-shielding). What we leave out changes the shift by less than one part in five thousand.
+A2 has the exact form of this rule (@eq:shi-shift-from-shielding). What we leave out changes the shift by less than one part in five thousand. @fig:irn-two-scales puts the two scales side by side.
 
 ::: figure fig:irn-two-scales {fig=q2-10-shielding-to-shift width=1}
 The two scales, with the carbon atoms of ethanol and acetone in B3LYP/6-31G*. A large shielding is a small shift.
@@ -57,13 +57,13 @@ The rule behind it is an old friend from Chapter 2: an error that sits in both n
 Fulmer and others measured the lines of many small molecules in the same solvent, chloroform with heavy hydrogen. Seven of them have thirteen kinds of carbon atom: ethane 6.89; propane 16.37 and 16.63; ethanol 18.41 and 58.28; propene 19.50, 115.74 and 133.91; acetic acid 20.81 and 175.99; acetone 30.92 and 207.07; methanol 50.41 ppm.
 :::
 
-(Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].)
+(Ethane, propane and propene are gases that catch fire easily, and so does the vapour of tetramethylsilane. Pure acetic acid burns the skin and the eyes [@pubchem2026].) @fig:irn-carbon-shifts compares these thirteen lines with the computed shifts.
 
 ::: figure fig:irn-carbon-shifts {fig=q2-10-carbon-shifts-computed width=1}
 Computed shift (B3LYP/6-31G*, tetramethylsilane as the reference) against measured shift for the thirteen carbon atoms. On the thin line the two are equal.
 :::
 
-From the far side of the room, @fig:irn-carbon-shifts is a success: the thirteen dots lie along the line, over a range of 200 ppm. From nearby it is less so. @carbontext
+From the far side of the room, this is a success: the thirteen dots lie along the line, over a range of 200 ppm. From nearby it is less so. @carbontext
 
 ## Second way: a line through known molecules {#sec:irn-line}
 
@@ -75,6 +75,8 @@ $$ \delta = a - b\,\sigma . $$ {#eq:irn-line}
 Then read the shift of the unknown atom from the line. The line holds for one method, one set and one solvent.
 :::
 
+@fig:irn-known-line has this line for our thirteen atoms.
+
 ::: figure fig:irn-known-line {fig=q2-10-line-through-known-ones width=1 interactive=line-through-known-ones}
 The thirteen measured shifts against the computed shieldings, B3LYP/6-31G*, with the best line. Below: what is left, measured minus line. On the web page you take single molecules out of the fit.
 :::
@@ -84,6 +86,8 @@ The thirteen measured shifts against the computed shieldings, B3LYP/6-31G*, with
 The line no longer needs tetramethylsilane. A bad result for the reference would go into every shift of the first way, and it does not matter at all for the second. But the line has a price as well: somebody must have measured the known molecules, and they must be of the same kind as yours. A line through CH₃ groups says nothing about C=O.
 
 ## The same atom in other sets {#sec:irn-sets}
+
+So far all shieldings came from one set of functions. @fig:irn-sets repeats four of them with a smaller set and with a larger one.
 
 ::: figure fig:irn-sets {fig=q2-10-shift-and-set width=1}
 The two carbon atoms of ethanol (anti) and the two of acetone with B3LYP and three sets, tetramethylsilane as the reference, at the shapes of B3LYP/6-31G*. The last column is measured.

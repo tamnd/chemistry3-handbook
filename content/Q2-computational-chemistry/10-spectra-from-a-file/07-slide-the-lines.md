@@ -20,7 +20,7 @@ You need a sheet of squared paper, a pencil, a ruler and scissors. The work take
 | ---: | ---: | ---: | ---: |
 @striptable
 
-**Slide and look.**
+**Slide and look.** @fig:irn-lab-strip shows how the first strip lies.
 
 1. Lay the first strip under the line, zero on zero. For each line write down how many millimetres it is too far to the right.
 2. Now slide the strip to the left until the lines fit as well as they can. Which lines fit, and which do not? Why can sliding not work?

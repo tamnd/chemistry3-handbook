@@ -17,13 +17,13 @@ You wrote down a guess before Section 1: too high or too low, and the same numbe
 
 Table: The six waves of formaldehyde in cm⁻¹. Measured bands from [@shimanouchi1972], computed waves with the set 6-31G*, our own runs, each at the lowest point of its own method.
 
-Go through the column of Hartree-Fock. Every number is too high. The misfit is @hlow cm⁻¹ for the lowest band and @hhigh for the highest one, so it is not the same number. Divide instead: each computed wave is between @hpl and @hph % too high. That is nearly the same *part*.
+Go through the column of Hartree-Fock. Every number is too high. The misfit is @hlow cm⁻¹ for the lowest band and @hhigh for the highest one, so it is not the same number. Divide instead: each computed wave is between @hpl and @hph % too high. That is nearly the same *part*. @fig:irn-over-measured shows this for all three methods.
 
 ::: figure fig:irn-over-measured {fig=q2-10-computed-over-measured width=1}
 Computed wave against measured band for the six motions of formaldehyde, with three methods and the set 6-31G*. On the thin line the two are equal.
 :::
 
-In @fig:irn-over-measured the points of each method lie on a straight line through zero. The line of Hartree-Fock is the steepest one. With B3LYP the lines stand closer to the bands, and with PBE they are closer still.
+The points of each method lie on a straight line through zero. The line of Hartree-Fock is the steepest one. With B3LYP the lines stand closer to the bands, and with PBE they are closer still.
 
 ## One number for all lines {#sec:irn-factor}
 
@@ -56,7 +56,15 @@ What is the best factor for B3LYP/6-31G* and the six bands of the table?
 :::
 
 ```go file=examples/Q2/spectrum/spectrum.go region=factor
-@factor
+// BestFactor gives the factor f with the smallest sum of squares of band - f*computed.
+func BestFactor(bands, computed []float64) float64 {
+    var above, below float64
+    for i, w := range computed {
+        above += bands[i] * w
+        below += w * w
+    }
+    return above / below
+}
 ```
 
 On the web page of this book @fig:irn-one-factor has a slider for $f$. Move it from 1 downward and watch all six lines walk to the right, the high ones faster than the low ones.
@@ -83,15 +91,17 @@ Hydrogen chloride. The true curvature at the lowest point would give 2991 cm⁻�
 
 So a factor of 1 is not the sign of a perfect method. A perfect method gets the curvature right, and its lines are still a few per cent above the bands. When a cheap method has a factor near 1, two errors cancel each other.
 
+Now go back to the six bands. @fig:irn-misfit shows what no single factor can repair.
+
 ::: figure fig:irn-misfit {fig=q2-10-misfit-after-the-factor width=1}
 What is left after the best factor for formaldehyde, band by band: measured band minus scaled wave.
 :::
 
-@fig:irn-misfit shows what no single factor can repair. @misfittext
+@misfittext
 
 ## Whose factor may you use? {#sec:irn-whose-factor}
 
-In the example we fitted the factor to the same six bands that we then compared. That is a fair way to see the pattern, but it is no forecast. For an unknown molecule you have no bands to fit. So you take a factor that somebody has fitted to *other* molecules, with the same method and the same set.
+In the example we fitted the factor to the same six bands that we then compared. That is a fair way to see the pattern, but it is no forecast. For an unknown molecule you have no bands to fit. So you take a factor that somebody has fitted to *other* molecules, with the same method and the same set. @fig:irn-factors has eight of them.
 
 ::: figure fig:irn-factors {fig=q2-10-factors-in-a-table width=1}
 Factors for eight pairs of a method and a set [@cccbdbscale2022]. With a factor of 1 (dashed) nothing changes.

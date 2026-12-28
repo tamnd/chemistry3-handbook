@@ -2,7 +2,7 @@
 title: Put the labels back
 ---
 
-We have a way to turn a file into a forecast. Now the two bottles. What do the two candidates look like for the computer?
+We have a way to turn a file into a forecast. Now the two bottles. What do the two candidates look like for the computer? @fig:irn-candidates shows them.
 
 ## Two candidates, three shapes {#sec:irn-candidates}
 
@@ -10,7 +10,7 @@ We have a way to turn a file into a forecast. Now the two bottles. What do the t
 Dimethyl ether and two shapes of ethanol at the lowest points of B3LYP/6-31G*. In the anti shape the hydrogen atom on oxygen points away from the CH₃ group. In the gauche shape it is turned to the side.
 :::
 
-@fig:irn-candidates has three models and not two. The OH group of ethanol can turn, and it rests at three angles: one anti, and two gauche that are mirror images of each other. Their energies lie close together. In our run gauche is @gauchekj kJ/mol @gaucheword anti, and that is much less than such a run can be wrong. So we must reckon with both shapes. Which of them freezes into a film near 10 K? The calculation cannot say, so we compare with each of them.
+There are three models and not two. The OH group of ethanol can turn, and it rests at three angles: one anti, and two gauche that are mirror images of each other. Their energies lie close together. In our run gauche is @gauchekj kJ/mol @gaucheword anti, and that is much less than such a run can be wrong. So we must reckon with both shapes. Which of them freezes into a film near 10 K? The calculation cannot say, so we compare with each of them.
 
 Before you look at any curve, make a forecast from the structure. Only ethanol has an O-H bond. Its band should stand high up, where dimethyl ether has nothing. Is this all we need?
 
@@ -20,19 +20,23 @@ So leave the part above 2700 cm⁻¹ aside for a moment, and see if the rest can
 
 ## Two curves on two curves {#sec:irn-two-on-two}
 
+We scale the waves by 0.960, give each line a width, and lay the computed curves under the measured ones (@fig:irn-labels).
+
 ::: figure fig:irn-labels {fig=q2-10-labels-by-the-factor width=1}
 The two measured curves (black) and the computed curves of the two candidates (blue), B3LYP/6-31G* with the factor 0.960 and a width of 40 cm⁻¹. Ethanol is drawn as one part anti and two parts gauche.
 :::
 
-In @fig:irn-labels, look at bottle A first. It has two tall bands of nearly the same height, at 1164 and 1092 cm⁻¹, and one more at 920. The computed ether has its three strongest lines of this part at @etherthree after the factor. Ethanol has @ethanolthree. Bottle B has its tallest band at 1050, a small one at 1090 and one at 880.
+Look at bottle A first. It has two tall bands of nearly the same height, at 1164 and 1092 cm⁻¹, and one more at 920. The computed ether has its three strongest lines of this part at @etherthree after the factor. Ethanol has @ethanolthree. Bottle B has its tallest band at 1050, a small one at 1090 and one at 880.
 
 @fitwords
+
+Not every band helps. @fig:irn-decide shows where to look.
 
 ::: figure fig:irn-decide {fig=q2-10-bands-that-decide width=1}
 Where the two candidates differ most. The line is the computed curve of dimethyl ether minus that of ethanol. The dots are the six tallest bands of the bottles below 1600 cm⁻¹.
 :::
 
-@fig:irn-decide shows where to look. Near 1450 both candidates have bands, because both have CH₃ groups. A band there says nothing. The places that decide are @decideplaces. *Before you compare, ask where the candidates differ, and look only there.*
+Near 1450 both candidates have bands, because both have CH₃ groups. A band there says nothing. The places that decide are @decideplaces. *Before you compare, ask where the candidates differ, and look only there.*
 
 ## One number for the likeness {#sec:irn-score}
 
@@ -45,7 +49,17 @@ It is 1 for two curves of the same form and 0 for two curves that never overlap.
 :::
 
 ```go file=examples/Q2/spectrum/spectrum.go region=likeness
-@likeness
+// Likeness is 1 for two curves of the same shape and 0 for two that never overlap.
+// The heights do not matter, because each curve is divided by its own size.
+func Likeness(a, b []float64) float64 {
+    var ab, aa, bb float64
+    for i := range a {
+        ab += a[i] * b[i]
+        aa += a[i] * a[i]
+        bb += b[i] * b[i]
+    }
+    return ab / math.Sqrt(aa*bb)
+}
 ```
 
 The program `10-labels` reads the two films and the computed lines, makes the curves from 700 to 1600 cm⁻¹, and prints the likeness of each pair:

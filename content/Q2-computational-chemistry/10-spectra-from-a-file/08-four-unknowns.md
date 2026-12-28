@@ -12,7 +12,7 @@ Four curves have no names. A computer gives you eight rows of lines, each with a
 
 You need this page, a pencil and an hour. You can stop after Part 2.
 
-**The measured curves.** Each comes from a thin frozen film. For each curve the table has the main bands, as place and height. The tallest band of a curve has the height 100.
+**The measured curves.** Each comes from a thin frozen film. For each curve the table has the main bands, as place and height. The tallest band of a curve has the height 100. The curves themselves are in @fig:irn-lab-unknowns.
 
 | film | bands: place in cm⁻¹ (height) |
 | :-: | --- |
