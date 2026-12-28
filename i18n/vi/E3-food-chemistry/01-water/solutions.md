@@ -94,12 +94,12 @@ reviewed_by: ""
 ## Hai ý cùng một lúc
 
 ::: answer exr:jam-half-sugar
-1. 0,950 và 0,934. 2. *Listeria*. *Clostridium botulinum* type A và *Salmonella* đứng ngay trên vạch của chúng. 3. Khoảng 48 g và 54 g trong 100 g.
+1. 0,950 và 0,934. 2. *Listeria*. *Clostridium botulinum* loại A và *Salmonella* đứng ngay trên vạch của chúng. 3. Khoảng 48 g và 54 g trong 100 g.
 :::
 
 ::: solution exr:jam-half-sugar
 1. Nước: $50/18{,}0 = 2{,}78$ mol. Sucrose: $50/342{,}3 = 0{,}146$ mol. Vậy $x_\mathrm{w} = 2{,}78/2{,}92 = 0{,}950$. Khi đó $a_\mathrm{w} = 0{,}950\,\mathrm{e}^{-6{,}78 \times 0{,}050^2} = 0{,}934$.
-2. Mứt cũ nằm dưới mọi vạch, trừ vạch của *Staphylococcus* và của các nấm mốc. Mứt mới nằm trên vạch của *Listeria*, 0,92. Vạch của *Clostridium botulinum* type A, 0,935, và của *Salmonella*, 0,94, gần 0,934 đến mức không ai nên tin vào chỗ chênh ấy. Chính cái bảng gọi các giá trị của mình là những giới hạn cực đoan.
+2. Mứt cũ nằm dưới mọi vạch, trừ vạch của *Staphylococcus* và của các nấm mốc. Mứt mới nằm trên vạch của *Listeria*, 0,92. Vạch của *Clostridium botulinum* loại A, 0,935, và của *Salmonella*, 0,94, gần 0,934 đến mức không ai nên tin vào chỗ chênh ấy. Chính cái bảng gọi các giá trị của mình là những giới hạn cực đoan.
 3. Khoảng 48 g cho 0,94, và khoảng 54 g cho 0,92.
 4. *Bạn thấy* hai lọ mứt đỏ, và mứt mới chảy hơn một chút. *Các hạt:* trong lọ cũ, cứ một phân tử đường thì có mười phân tử nước, còn trong lọ mới thì có mười chín. Vì vậy có nhiều phân tử nước đứng ở bề mặt hơn và rời đi. *Kí hiệu:* $a_\mathrm{w}$ là 0,86 ở lọ này và 0,93 ở lọ kia.
 5. Nước của mứt cũ không chặn được nấm mốc, và khi nắp mở thì nấm mốc mới lại theo không khí và cái thìa vào. Cái lạnh làm chúng chậm lại.
@@ -239,7 +239,7 @@ Chúng tôi đã lấy đường cong của một chiếc bánh quy mô hình ch
 3. $R - h = 2 \times 0{,}753/0{,}247 = 6{,}10$, vậy $h = 2{,}9$.
 4. Với $h = 0$, muối cho 0,819 và đường cho 0,911. Nếu muối không tách thành hai ion, nó sẽ cho $9{,}04/10{,}04 = 0{,}900$. Vậy trong cả mức giảm 0,247, hạt thứ nhất làm 0,100, hạt thứ hai làm 0,081, và phần nước bị giữ làm 0,066. Với đường, phần nước bị giữ làm 0,048 trong 0,137. Với muối, phần nước bị giữ có tác dụng lớn hơn dù $h$ nhỏ hơn, vì $R - h$ đứng bên cạnh hai hạt chứ không phải một.
 5. *Bạn thấy* một đống muối ướt không khô đi trong không khí 80 phần trăm. *Các hạt:* mỗi cặp ion giữ bên mình khoảng ba phân tử nước, và mỗi phân tử đường giữ khoảng bốn. *Kí hiệu:* $R$ trở thành $R - h$.
-6. Không phân tử nào bị giữ mãi. Các ion đổi nước của mình luôn luôn, và $h$ không phải là số nguyên, nên nó không thể là số đếm của các chỗ. Hơn nữa, khi bạn thử trong một dung dịch loãng hơn, hình ảnh này cho một $h$ khác. Nó là cách gán một con số cho rất nhiều sức kéo nhỏ.
+6. Không phân tử nào bị giữ mãi. Các ion đổi phân tử nước quanh mình không ngừng, và $h$ không phải là số nguyên, nên nó không thể là số đếm của các chỗ. Hơn nữa, khi bạn thử trong một dung dịch loãng hơn, hình ảnh này cho một $h$ khác. Nó là cách gán một con số cho rất nhiều sức kéo nhỏ.
 :::
 
 ::: hint exr:jam-sweet-not-sticky
