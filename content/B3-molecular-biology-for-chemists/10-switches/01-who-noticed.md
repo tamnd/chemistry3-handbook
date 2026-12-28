@@ -2,7 +2,7 @@
 title: Who noticed?
 ---
 
-In 1940 a student in Paris, Jacques Monod, let bacteria grow on two sugars at once. He expected one smooth curve. He got two curves with a step between them [@wikipediadiauxie2026].
+In 1941 a young man in Paris, Jacques Monod, let bacteria grow on two sugars at once for his thesis. One smooth curve would have surprised nobody. He got two curves with a step between them [@wikipediadiauxie2026].
 
 ## Two sugars, one pause {#sec:swi-two-sugars}
 
@@ -25,7 +25,7 @@ So the cell makes these proteins when they are of use, and otherwise it hardly m
 The gene of the splitting enzyme does not stand by itself. Behind it comes the gene of the door, and then a third gene, for an enzyme that hangs acetyl groups on sugars like these. In front of them is one promoter, and the polymerase runs through all three. So there is one long message with three texts [@wikipedialacoperon2026].
 
 ::: figure fig:swi-three-genes {fig=b3-10-three-genes-in-a-row width=1}
-The three genes to scale, with one promoter in front. The gene of the protein that blocks them stands beside them and has a promoter of its own. The place where this protein sits is drawn too wide: to scale it would be thinner than the line.
+The three genes to scale, with one promoter in front. The gene of the protein that blocks them has 1080 letters [@uniprotlaci2026]. It stands beside them and has a promoter of its own. The place where this protein sits is drawn too wide: to scale it would be thinner than the line.
 :::
 
 ::: definition def:swi-operon (Operon) {lean="none: a definition, with nothing to prove"}

@@ -29,7 +29,7 @@ A lamp has two states. A gene has a share of the time. The strips show 100 minut
 ::: misconception mis:swi-sugar-turns-on (The sugar switches the repressor on)
 The sugar comes, and the gene is turned on. So what does the sugar do to the repressor: does it switch it on or off?
 
-After teaching, 115 students in the United States answered questions about this operon. Three in ten said that the sugar signal makes the repressor *active*. Nearly four in ten said that the repressor sits on the promoter, and not on a place of its own [@stefanski2016].
+After teaching, 115 students in the United States answered questions about this operon. Three in ten said that the sugar signal makes the repressor *active*, and two more in ten said this of milk sugar itself. Nearly four in ten said that the repressor sits on the promoter, and not on a place of its own [@stefanski2016].
 
 The sugar makes the repressor *let go*. Two times "no" gives a "yes" here: the repressor stops the polymerase, and the sugar stops the repressor. Write it as signs, and the mistake cannot happen: minus times minus is plus.
 
