@@ -98,7 +98,7 @@ Các nguyên tử và ion có hai electron, tính với một bộ hàm lớn đ
 :::
 
 ::: exercise exr:mis-pair-of-beryllium {level=2 kind=data views=true}
-Hai nguyên tử beryllium: mỗi nguyên tử có orbital 2s đã đầy, nên sẽ chẳng ai vẽ một liên kết giữa chúng. Trong mấy chục năm, các phép tính không thống nhất với nhau về phân tử này. Hơn một trăm phép tính đã được công bố trước khi phổ của nó được đo năm 2009, và phép đo ấy ngã ngũ câu chuyện [@merritt2009]. Phân tử ấy có tồn tại.
+Hai nguyên tử beryllium: mỗi nguyên tử có orbital 2s đã đầy, nên sẽ chẳng ai vẽ một liên kết giữa chúng. Trong mấy chục năm, các phép tính không thống nhất với nhau về phân tử này. Hơn một trăm phép tính đã được công bố trước khi phổ của nó được đo năm 2009, và với phép đo ấy thì câu chuyện ngã ngũ [@merritt2009]. Phân tử ấy có tồn tại.
 
 ::: figure fig:mis-problem-bond-of-a-metal-pair {fig=q1-14-problem-bond-of-a-metal-pair width=0.95}
 Dành cho @exr:mis-pair-of-beryllium. Năng lượng của hai nguyên tử beryllium theo khoảng cách của chúng, với một định thức và với tất cả các cấu hình của bốn electron ngoài, bộ cc-pVTZ. Các chấm được tính ra, các đường nối chúng lại. Mức không là hai nguyên tử tách rời.
