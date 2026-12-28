@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="123.92pt" viewBox="0 0 386.72 123.92">
 <!-- figure o2-07-check-aldol-or-enone from figs/O2/o2-07-check-aldol-or-enone.py, function draw; fig:ald-check-enone -->
-<metadata id="m3-figure">{"name": "o2-07-check-aldol-or-enone", "source": "figs/O2/o2-07-check-aldol-or-enone.py", "function": "draw", "labels": ["fig:ald-check-enone"], "sha256": "3a35e40eaabeaf1da075100a37857f57edb1d659d975534713cc2f644a34ab5f", "kind": "structure", "alt": "Three fields. A: 3-hydroxy-2-methylpentanal, with one H atom at the alpha carbon. B: 4-hydroxy-4-methylpentan-2-one, with a CH2 beside the C=O. C: 3-hydroxy-2,2,4-trimethylpentanal, with two methyl groups at the alpha carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-check-aldol-or-enone", "source": "figs/O2/o2-07-check-aldol-or-enone.py", "function": "draw", "labels": ["fig:ald-check-enone"], "sha256": "69ba659ce88a66e1229bc843cff10f5d3733ee947668400694e8158b4156cfb4", "kind": "structure", "alt": "Three fields. A: 3-hydroxy-2-methylpentanal, with one H atom at the alpha carbon. B: 4-hydroxy-4-methylpentan-2-one, with a CH2 beside the C=O. C: 3-hydroxy-2,2,4-trimethylpentanal, with two methyl groups at the alpha carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-04-problem-wrong-fork from figs/B3/b3-04-problem-wrong-fork.py, function wrong_fork; fig:rpl-problem-fork -->
-<metadata id="m3-figure">{"name": "b3-04-problem-wrong-fork", "source": "figs/B3/b3-04-problem-wrong-fork.py", "function": "wrong_fork", "labels": ["fig:rpl-problem-fork"], "sha256": "2b68bf6bc9661530e9b03f75a9cd122fd3ca887649413e9c54c6c37118f8a925", "kind": "mechanism", "alt": "A fork that opens towards the right. On the upper lane one new strand has its head at the right. On the lower lane the piece near the fork has its head at the left, and the other piece has its head at the right."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-problem-wrong-fork", "source": "figs/B3/b3-04-problem-wrong-fork.py", "function": "wrong_fork", "labels": ["fig:rpl-problem-fork"], "sha256": "cfbfecc8deb4605f10164d6cbf80aa2616388de955a886cd55dfd6b957eb69b8", "kind": "mechanism", "alt": "A fork that opens towards the right. On the upper lane one new strand has its head at the right. On the lower lane the piece near the fork has its head at the left, and the other piece has its head at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

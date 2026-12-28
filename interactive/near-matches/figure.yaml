@@ -1,0 +1,55 @@
+# B3, chapter 14. A DNA of N pairs has 2N places, and one in 16 of them has GG beside it. A guide of k letters fits with at most w wrong letters to C(k,0) + 3 C(k,1) + 9 C(k,2) + ...
+# texts of the 4^k. The expected number of places is 2N/16 times this sum over 4^k. The letters are taken as drawn by chance, which no real DNA is. N is 48,502 for phage lambda,
+# 4.64 million for E. coli and 3055 million for one human genome.
+inputs:
+  - key: k
+    label: {en: "Letters of the guide", vi: "Số chữ của RNA dẫn đường"}
+    min: 10
+    max: 20
+    step: 1
+    start: 20
+  - key: w
+    label: {en: "Wrong letters that are let through, at most", vi: "Số chữ sai được bỏ qua, nhiều nhất"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: g
+    label: {en: "DNA: 0 phage lambda, 1 E. coli, 2 our genome", vi: "DNA: 0 phage lambda, 1 E. coli, 2 bộ gen người"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: texts
+    label: {en: "Different texts that pass", vi: "Số đoạn chữ khác nhau được cho qua"}
+    digits: 0
+  - key: power
+    label: {en: "Power of ten of the expected number", vi: "Số mũ của 10 trong số chỗ trông đợi"}
+    digits: 1
+say:
+  rare:
+    en: "Less than one place in ten such DNAs. Chance is hardly a danger here."
+    vi: "Chưa đến một chỗ trong mười DNA như thế. Ở đây sự tình cờ hầu như không đáng ngại."
+  some:
+    en: "About one place. You cannot say beforehand whether there is one."
+    vi: "Khoảng một chỗ. Bạn không thể nói trước là có hay không."
+  many:
+    en: "Many places fit by chance. A protein with this rule would cut a DNA of this length often."
+    vi: "Nhiều chỗ khớp do tình cờ. Một protein theo luật này sẽ cắt DNA dài như thế nhiều lần."
+# Computed a second time in Python.
+checks:
+  - in: {k: 20, w: 0, g: 2}
+    out: {texts: 1.0, power: -3.4592785989726185, say: rare}
+  - in: {k: 20, w: 2, g: 2}
+    out: {texts: 1771.0, power: -0.21106003778254362, say: some}
+  - in: {k: 20, w: 4, g: 2}
+    out: {texts: 424996.0, power: 2.169106243580981, say: many}
+  - in: {k: 12, w: 0, g: 1}
+    out: {texts: 1.0, power: -1.4612919023726114, say: rare}
+  - in: {k: 10, w: 0, g: 0}
+    out: {texts: 1.0, power: -2.2379302529877525, say: rare}
+  - in: {k: 16, w: 0, g: 2}
+    out: {texts: 1.0, power: -1.0510386336607689, say: rare}
+  - in: {k: 18, w: 3, g: 1}
+    out: {texts: 23464.0, power: -0.70324980036789, say: some}

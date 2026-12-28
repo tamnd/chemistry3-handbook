@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-03-check-source from figs/E2/e2-03-taps.py, function check; fig:atm-check-source -->
-<metadata id="m3-figure">{"name": "e2-03-check-source", "source": "figs/E2/e2-03-taps.py", "function": "check", "labels": ["fig:atm-check-source"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "story", "alt": "Five tubs. Water vapour has a full arrow in from the sea and an open arrow out with the rain. Methane has one in from mud and cows, and one out to OH. Oxygen has one in from leaves and one out to breath, fire and rocks. Nitrogen has one in from soil and one out to living things and lightning. Argon has one in from the rocks and none out."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-check-source", "source": "figs/E2/e2-03-taps.py", "function": "check", "labels": ["fig:atm-check-source"], "sha256": "e9baea63b1a2008771f78ca36922e2125ed718107ef3b8becccdbb87ff34e737", "kind": "story", "alt": "Five tubs. Water vapour has a full arrow in from the sea and an open arrow out with the rain. Methane has one in from mud and cows, and one out to OH. Oxygen has one in from leaves and one out to breath, fire and rocks. Nitrogen has one in from soil and one out to living things and lightning. Argon has one in from the rocks and none out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

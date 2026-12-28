@@ -1,0 +1,66 @@
+# T4, chapter 3. How much methane reacts with steam at equilibrium: the steam, the temperature and the pressure. The still picture is figs/T4/t4-03-steam-helps.py.
+inputs:
+  - key: steam
+    label: {en: "Steam for one mole of methane, S/C", vi: "Hơi nước cho một mol methane, S/C"}
+    unit: "mol"
+    min: 1
+    max: 5
+    step: 0.5
+    start: 3
+  - key: celsius
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 700
+    max: 950
+    step: 10
+    start: 850
+  - key: bar
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "bar"
+    min: 1
+    max: 40
+    step: 1
+    start: 25
+readout:
+  - key: share
+    label: {en: "Methane that has reacted, percent", vi: "Methane đã phản ứng, phần trăm"}
+    digits: 0
+  - key: hydrogen
+    label: {en: "Hydrogen, mol for one mole of methane", vi: "Hydrogen, mol cho một mol methane"}
+    digits: 2
+  - key: monoxide
+    label: {en: "Carbon that is carbon monoxide, percent of all", vi: "Carbon ở dạng carbon monoxide, phần trăm của tất cả"}
+    digits: 0
+say:
+  soot:
+    en: "Little steam. In a real tube carbon would grow on the nickel. This model does not show it."
+    vi: "Ít hơi nước. Trong ống thật, carbon sẽ bám lên nickel. Mô hình này không cho thấy điều đó."
+  usual:
+    en: "In this range, 2 to 4, the next mole of steam still brings something. Real plants take 2.5 to 3."
+    vi: "Trong khoảng này, từ 2 đến 4, thêm một mol hơi nước vẫn còn có ích. Nhà máy thật dùng 2,5 đến 3."
+  dear:
+    en: "Much steam. It wins little more methane, and all of it has to be boiled and heated."
+    vi: "Nhiều hơi nước. Methane phản ứng thêm không bao nhiêu, mà toàn bộ hơi nước phải được đun sôi và làm nóng."
+# From the program of the still pictures (_t4_numbers.py): heats and entropies at 25 °C and heat capacities that follow the temperature,
+# both reactions at rest, ideal gases. A second program, which looks for the lowest Gibbs energy, gives the same shares.
+checks:
+  - in: {steam: 3, celsius: 850, bar: 25}
+    out: {share: 80.187770241, hydrogen: 2.7165350416, monoxide: 49.097576802, say: usual}
+  - in: {steam: 1, celsius: 850, bar: 25}
+    out: {share: 49.354041616, hydrogen: 1.5755326305, monoxide: 39.862903415, say: soot}
+  - in: {steam: 5, celsius: 850, bar: 25}
+    out: {share: 91.858726219, hydrogen: 3.2204278923, monoxide: 45.392115645, say: dear}
+  - in: {steam: 2, celsius: 700, bar: 40}
+    out: {share: 28.919588354, hydrogen: 1.068358641, monoxide: 8.8424893213, say: usual}
+  - in: {steam: 3, celsius: 950, bar: 1}
+    out: {share: 99.989288962, hydrogen: 3.2655910671, monoxide: 73.398049143, say: usual}
+  - in: {steam: 2.5, celsius: 800, bar: 10}
+    out: {share: 82.136614182, hydrogen: 2.7535998336, monoxide: 53.186473367, say: usual}
+  - in: {steam: 4.5, celsius: 900, bar: 30}
+    out: {share: 93.717724121, hydrogen: 3.2185258259, monoxide: 53.01831389, say: dear}
+  - in: {steam: 3, celsius: 700, bar: 25}
+    out: {share: 44.297547819, hydrogen: 1.634065499, monoxide: 13.783641377, say: usual}
+  - in: {steam: 1.5, celsius: 950, bar: 40}
+    out: {share: 71.627085065, hydrogen: 2.2681153851, monoxide: 59.696801754, say: soot}
+  - in: {steam: 3, celsius: 850, bar: 1}
+    out: {share: 99.921730327, hydrogen: 3.3140125251, monoxide: 68.285668801, say: usual}

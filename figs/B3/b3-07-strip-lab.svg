@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b3-07-strip-lab from figs/B3/b3-07-strip-lab.py, function strip_lab; fig:rnp-strip-lab -->
-<metadata id="m3-figure">{"name": "b3-07-strip-lab", "source": "figs/B3/b3-07-strip-lab.py", "function": "strip_lab", "labels": ["fig:rnp-strip-lab"], "sha256": "d2648dd5b6802a7c4d08543e62f58ed0554c50c9ec53e3cbd4b77659c6df3ccd", "kind": "drawing", "alt": "Three states of a paper strip. Flat, with five pieces and a length of 143.1 cm. Then with the two introns folded into loops that stand up between the three exons. Then without the loops, taped at two seams, with a length of 46.5 cm."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-strip-lab", "source": "figs/B3/b3-07-strip-lab.py", "function": "strip_lab", "labels": ["fig:rnp-strip-lab"], "sha256": "ccfd664e1625a4ebddeb6df82a252a5fbf8a484105917a9fbf94e15baadaf2a9", "kind": "drawing", "alt": "Three states of a paper strip. Flat, with five pieces and a length of 143.1 cm. Then with the two introns folded into loops that stand up between the three exons. Then without the loops, taped at two seams, with a length of 46.5 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

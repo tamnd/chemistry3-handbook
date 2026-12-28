@@ -11,7 +11,7 @@
 # Near 9 percent z2 falls below xy, and for eight electrons the pair moves from xy to z2.
 inputs:
   - key: stretch
-    label: {en: "Two neighbours farther away, percent", vi: "Hai láng giềng ra xa thêm, phần trăm"}
+    label: {en: "Two neighbours farther away, percent", vi: "Hai láng giềng lùi ra thêm, phần trăm"}
     min: 0
     max: 15
     step: 1
@@ -24,26 +24,26 @@ inputs:
     start: 9
 readout:
   - key: apart
-    label: {en: "Between the upper two, in gaps", vi: "Khoảng cách hai mức trên, tính bằng độ tách"}
+    label: {en: "Between the upper two, in gaps", vi: "Khoảng cách giữa hai chỗ trên, tính theo khe"}
     unit: ""
     digits: 2
   - key: gain
-    label: {en: "Energy won by the stretch, in gaps", vi: "Năng lượng được lợi khi kéo dài, tính bằng độ tách"}
+    label: {en: "Energy won by the stretch, in gaps", vi: "Phần được lợi khi kéo giãn, tính theo khe"}
     unit: ""
     digits: 2
 say:
   equal:
     en: "Six equal distances. The upper two places have the same height."
-    vi: "Sáu khoảng cách bằng nhau. Hai mức trên có cùng độ cao."
+    vi: "Sáu khoảng cách bằng nhau. Hai chỗ trên cao bằng nhau."
   wins:
     en: "The upper two are filled unevenly, so the stretch wins energy."
-    vi: "Hai mức trên được lấp không đều, nên kéo dài thì được lợi năng lượng."
+    vi: "Hai chỗ trên có số electron không đều, nên kéo giãn thì được lợi năng lượng."
   little:
     en: "The upper two are filled evenly. The stretch wins little or nothing."
-    vi: "Hai mức trên được lấp đều. Kéo dài gần như không được lợi gì."
+    vi: "Hai chỗ trên có số electron đều nhau. Kéo giãn thì được lợi ít hoặc không được gì."
   crossed:
     en: "z² has fallen below xy. The pair now sits on z², and eight electrons win something too."
-    vi: "z² đã xuống thấp hơn xy. Cặp electron nay nằm ở z², nên tám electron cũng được lợi."
+    vi: "z² đã xuống thấp hơn xy. Cặp electron giờ ngồi ở z², nên tám electron cũng được lợi chút ít."
 checks:
   - in: {stretch: 0, n: 9}
     out: {apart: 0, gain: 0, say: equal}

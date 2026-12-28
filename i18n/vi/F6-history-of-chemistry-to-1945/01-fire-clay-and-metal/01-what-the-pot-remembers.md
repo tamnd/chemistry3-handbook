@@ -74,6 +74,6 @@ Năm 2016, bài báo về Mijiaya ra mắt, với một thứ đồ uống kho�
 Không phát hiện nào cho thấy một thứ là thứ đầu tiên thuộc loại của nó. Nó chỉ cho thấy thứ ấy đã có *muộn nhất* là vào lúc đó. Lần khai quật sau chỉ có thể đẩy mốc thời gian lùi về trước. Vì vậy khi đọc "thứ bia đầu tiên", "kim loại đầu tiên" hay "nhà hoá học đầu tiên", hãy thay bằng "cổ nhất mà có người đã tìm thấy, và đã kể cho chúng ta". Nếu câu ấy vì thế mà bớt long lanh, thì vẻ long lanh vốn không đến từ phát hiện.
 :::
 
-Cũng trong từ ấy còn một cái bẫy thứ hai. Người ta tìm ở nơi họ chờ đợi sẽ thấy, và ở nơi có người trả tiền cho việc khai quật. Một chỗ trống trên bản đồ các phát hiện có thể là một nơi không có bia. Cũng có thể đó là một nơi mà chưa ai hỏi một cái nồi nào.
+Cũng trong từ ấy còn một cái bẫy thứ hai. Người ta tìm ở nơi họ nghĩ sẽ thấy, và ở nơi có người trả tiền cho việc khai quật. Một chỗ trống trên bản đồ các phát hiện có thể là một nơi không có bia. Cũng có thể đó là một nơi mà chưa ai hỏi một cái nồi nào.
 
 Cái nồi đã nói nhiều hơn những gì người ta mong đợi ở một món đồ chưa rửa. Nhưng chúng ta mới chỉ nhìn thứ nằm *trong* nó. Còn chính cái nồi thì sao? Nó từng là bùn mềm, và giờ không còn là bùn nữa. Lửa đã làm gì nó, và chúng ta còn đọc ra được ngọn lửa ấy nóng đến đâu không?

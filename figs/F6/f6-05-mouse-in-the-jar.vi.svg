@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="155.07pt" viewBox="0 0 320.5 155.07">
 <!-- figure f6-05-mouse-in-the-jar from figs/F6/f6-05-mouse-in-the-jar.py, function mouse_in_the_jar; fig:tpo-mouse -->
-<metadata id="m3-figure">{"name": "f6-05-mouse-in-the-jar", "source": "figs/F6/f6-05-mouse-in-the-jar.py", "function": "mouse_in_the_jar", "labels": ["fig:tpo-mouse"], "sha256": "5d324778bb89d8cb0343d2b871114a88534ecdc173e5ffc08719359ad443e2cf", "kind": "graph", "sidecar": "d6788527b2140b5bff457f0a02dce8726d54674baf08ee19452cab28a6f565c6", "alt": "A graph with minutes from 0 to 50 and three bars. A dashed grey bar of 15 minutes: common air, what Priestley expected. A blue bar of 30 minutes: new air, 8 March, taken out alive. A blue bar of 45 minutes: another mouse in the new air, died, perhaps of cold."}</metadata>
+<metadata id="m3-figure">{"name": "f6-05-mouse-in-the-jar", "source": "figs/F6/f6-05-mouse-in-the-jar.py", "function": "mouse_in_the_jar", "labels": ["fig:tpo-mouse"], "sha256": "5d324778bb89d8cb0343d2b871114a88534ecdc173e5ffc08719359ad443e2cf", "kind": "graph", "sidecar": "e57309cc243cd7bdc5d344eb03c98b0d5d08624f3f0c4297c80206c41380434b", "alt": "A graph with minutes from 0 to 50 and three bars. A dashed grey bar of 15 minutes: common air, what Priestley expected. A blue bar of 30 minutes: new air, 8 March, taken out alive. A blue bar of 45 minutes: another mouse in the new air, died, perhaps of cold."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

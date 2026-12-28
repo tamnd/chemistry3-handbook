@@ -1,0 +1,11 @@
+key: nobelchemistry2020
+type: web
+title: "The Nobel Prize in Chemistry 2020: Press release"
+publisher: "Nobel Prize Outreach"
+year: 2020
+url: https://www.nobelprize.org/prizes/chemistry/2020/press-release/
+accessed: 2026-12-28
+open: true
+note: "Read. The prize was announced on 7 October 2020."
+uses:
+  B3/14: "The prize for a method to edit genomes, and to whom it went."

@@ -1,0 +1,11 @@
+key: nobelchemistry2006
+type: web
+title: "The Nobel Prize in Chemistry 2006"
+publisher: "Nobel Prize Outreach"
+year: 2006
+url: "https://www.nobelprize.org/prizes/chemistry/2006/summary/"
+accessed: 2026-12-28
+open: true
+note: "Only the summary page was read."
+uses:
+  B3/06: "The prize for the studies of transcription in cells with a nucleus."

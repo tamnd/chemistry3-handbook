@@ -8,10 +8,10 @@ accessed: 2026-12-23
 open: true
 note: Swallowed poisons, do not induce vomiting; call the emergency number at once when somebody collapses, has a seizure, has trouble breathing or cannot be awakened. The page has the years 2012 to 2026, so the year is the year of reading.
 uses:
-  A3/00: "When to call the emergency number at once, on the kit page."
   A1/14: "No vomiting after something was swallowed, and when to call the emergency number, for the coin of the home lab."
   A2/02: "A child who chokes needs the emergency number at once, in the lab with two balls."
   A2/12: "Trouble with breathing needs the emergency number at once, in the lab with gloves."
+  A3/00: "When to call the emergency number at once, on the kit page."
   B1/02: "Rinse an eye for 15 to 20 minutes and then call, in the lab with drops of vinegar."
   B1/08: "A child who chokes needs the emergency number at once, in the lab with a blind hand."
   B1/09: "A child who chokes needs the emergency number at once, in the lab with wrong discs."
@@ -53,6 +53,7 @@ uses:
   S2/09: A child who chokes needs the emergency number at once, in the lab with drops of water.
   S2/10: A child who chokes needs the emergency number at once, in the lab with the slice that shrinks.
   T1/05: "When to call the emergency number at once, in the lab with salt and sand."
+  T2/00: "When to call the emergency number at once, and no vomiting, on the kit page."
   T3/00: "When to call the emergency number, on the kit page."
   T3/03: "When to call the emergency number, in the lab with salt and sand."
   T3/04: "When to call the poison centre and the emergency number, in the lab with three jars."

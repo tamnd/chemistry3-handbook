@@ -46,11 +46,11 @@ Cuốn *Principles* năm 1897 có miễn phí trên mạng [@mendeleev1897]. Hã
 
 ## Trả lời câu hỏi cuối của ba bài thực hành
 
-*Chơi bằng giấy* (@sec:crd-cards-change). Với bốn lá bài đã sửa, chúng tôi chờ đợi rằng chỉ còn ít lá trên tờ nghi ngờ: erbium, yttrium, lanthanum, didymium, tellurium và vàng. Indium giải phóng hàng sau kẽm, nên arsenic, selenium và bromine ngồi được dưới họ hàng của chúng. Uranium giải phóng dòng của nhôm. Thorium trả lại cái ghế cho thiếc. Chưa ai làm thử.
+*Chơi bằng giấy* (@sec:crd-cards-change). Với bốn lá bài đã sửa, chúng tôi dự đoán rằng chỉ còn ít lá trên tờ nghi ngờ: erbium, yttrium, lanthanum, didymium, tellurium và vàng. Indium giải phóng hàng sau kẽm, nên arsenic, selenium và bromine ngồi được dưới họ hàng của chúng. Uranium giải phóng dòng của nhôm. Thorium trả lại cái ghế cho thiếc. Chưa ai làm thử.
 
 *Khối lượng riêng của một chỗ trống* (@sec:crd-gap-change). Các khối lượng riêng không cảnh báo bạn đủ rõ: 5,0 so với 6,5 không tệ hơn mấy so với 5,4 và 6,5. Các trọng lượng thì có. Cột nói 51,5, mà kim loại ấy phải đứng sau kẽm, 65,2.
 
-*Bảng điểm* (@sec:crd-score-change). Với quy tắc A, chúng tôi chờ đợi rằng bạn thắng hay thua là do may rủi, vì bạn đấu với đám đông trên đoạn số chứ không đấu với một con người. Một chữ số chỉ có thể từ 1 đến 6. Vậy 107 hay 180 không bao giờ ra được, và mọi số khác có chữ số 0, 7, 8 hay 9 cũng thế.
+*Bảng điểm* (@sec:crd-score-change). Với quy tắc A, chúng tôi dự đoán rằng bạn thắng hay thua là do may rủi, vì bạn đấu với đám đông trên đoạn số chứ không đấu với một con người. Một chữ số chỉ có thể từ 1 đến 6. Vậy 107 hay 180 không bao giờ ra được, và mọi số khác có chữ số 0, 7, 8 hay 9 cũng thế.
 
 ## Nguồn của các bức ảnh {#sec:crd-credits}
 

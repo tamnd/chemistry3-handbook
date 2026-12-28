@@ -5,7 +5,7 @@
 uses: space
 inputs:
   - key: show
-    label: {en: "Show: 1 magnesium, 2 and chromium, 3 and oxygen", vi: "Hiện: 1 magie, 2 thêm crom, 3 thêm oxy"}
+    label: {en: "Show: 1 magnesium, 2 and chromium, 3 and oxygen", vi: "Hiện: 1 magnesium, 2 thêm chromium, 3 thêm oxygen"}
     min: 1
     max: 3
     step: 1
@@ -27,18 +27,18 @@ readout:
     label: {en: "Metal ions that belong to this cube", vi: "Số ion kim loại thuộc về khối này"}
     digits: 0
   - key: oxygen
-    label: {en: "Oxygen ions that belong to this cube", vi: "Số ion oxy thuộc về khối này"}
+    label: {en: "Oxygen ions that belong to this cube", vi: "Số ion oxide thuộc về khối này"}
     digits: 0
 say:
   first:
     en: "18 magnesium ions are drawn. Most of them are shared with the next cubes: 8 belong to this one."
-    vi: "Hình vẽ 18 ion magie. Phần lớn là chung với các khối bên cạnh: 8 ion thuộc về khối này."
+    vi: "Hình vẽ 18 ion magnesium. Phần lớn là chung với các khối bên cạnh, nên chỉ 8 ion thuộc về khối này."
   second:
     en: "All 16 chromium ions lie inside. There are two for each magnesium ion."
-    vi: "Cả 16 ion crom đều nằm bên trong. Cứ mỗi ion magie có hai ion crom."
+    vi: "Cả 16 ion chromium đều nằm bên trong. Cứ một ion magnesium thì có hai ion chromium."
   third:
     en: "Each magnesium ion has four oxygen ions near it, and each chromium ion has six."
-    vi: "Mỗi ion magie có bốn ion oxy ở gần, và mỗi ion crom có sáu."
+    vi: "Mỗi ion magnesium có bốn ion oxide ở gần, còn mỗi ion chromium có sáu."
 # By hand: 8 / 8 + 6 / 2 + 4 = 8 magnesium, with 16 chromium 24, and 32 oxygen: 8 of MgCr2O4.
 checks:
   - in: {show: 1, turn: 25, tilt: 15}

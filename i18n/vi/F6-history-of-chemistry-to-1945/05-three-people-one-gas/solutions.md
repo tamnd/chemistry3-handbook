@@ -64,7 +64,7 @@ A được ở lại: nhiều người đã thử và không ai tách được. 
 1. $\ce{2 HgO -> 2 Hg + O2}$.
 2. Trước: bốn nguyên tử thuỷ ngân và bốn nguyên tử oxygen. Sau: cũng thế. Không nguyên tử nào mới, và không thiếu nguyên tử nào. Điều đã thay đổi là ai đứng cạnh ai: mỗi nguyên tử oxygen đã rời thuỷ ngân của nó và có một nguyên tử oxygen khác làm bạn cặp.
 3. 45 grain là 2,39 g, và $2{,}39/216{,}6 = 0{,}0110$ mol. Với $6{,}02 \times 10^{23}$ đơn vị trong một mol, đó là $6{,}6 \times 10^{21}$ đơn vị HgO và một nửa số ấy phân tử $\ce{O2}$, $3{,}3 \times 10^{21}$.
-4. 7,5 inch khối là 149 cm³, và $3{,}3 \times 10^{21}/149 = 2{,}2 \times 10^{19}$ trong một xentimét khối. Số này ít hơn 11 phần trăm so với chờ đợi, như thể chất khí được rộng chỗ hơn một chút. "7 đến 8" là một con số thô, nên như vậy là đủ tốt.
+4. 7,5 inch khối là 149 cm³, và $3{,}3 \times 10^{21}/149 = 2{,}2 \times 10^{19}$ trong một xentimét khối. Số này ít hơn 11 phần trăm so với dự đoán, như thể chất khí được rộng chỗ hơn một chút. "7 đến 8" là một con số thô, nên như vậy là đủ tốt.
 :::
 
 ::: solution exr:tpo-mouse-as-instrument

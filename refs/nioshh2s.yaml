@@ -8,4 +8,6 @@ open: true
 note: The gas smells of rotten eggs, the nose soon tires and cannot be relied upon, sewer gas is one of its names, and 100 ppm is immediately dangerous to life or health. The page of the same institute on that limit, https://www.cdc.gov/niosh/idlh/7783064.html, has the effects of larger amounts.
 uses:
   I1/10: "What hydrogen sulfide does, and that the nose cannot be relied upon."
+  T4/03: "Hydrogen sulfide kills, and the nose soon tires of its smell."
   T4/06: "What hydrogen sulfide does, in the problem on the acid of a battery."
+  T4/07: "What hydrogen sulfide does, beside the heap of the Leblanc works."

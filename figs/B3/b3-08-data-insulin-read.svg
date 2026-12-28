@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-08-data-insulin-read from figs/B3/b3-08-data-insulin-read.py, function insulin_read; fig:cdn-data-insulin -->
-<metadata id="m3-figure">{"name": "b3-08-data-insulin-read", "source": "figs/B3/b3-08-data-insulin-read.py", "function": "insulin_read", "labels": ["fig:cdn-data-insulin"], "sha256": "79c2422ebe53f4f80681216ea72cbf9cdcffea57e649a1ff34cd473e50909e92", "kind": "drawing", "alt": "Two rows of ten words with a frame below each: ATG GCC CTG TGG ATG CGC CTC CTG CCC CTG and CTG GCG CTG CTG GCC CTC TGG GGA CCT GAC. Below each word is an empty circle; only the first one has the sign M."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-data-insulin-read", "source": "figs/B3/b3-08-data-insulin-read.py", "function": "insulin_read", "labels": ["fig:cdn-data-insulin"], "sha256": "12085c31b1234fd2312ac1d74a6354f6bcb77e4988f7bdda00c2d177a4953318", "kind": "drawing", "alt": "Two rows of ten words with a frame below each: ATG GCC CTG TGG ATG CGC CTC CTG CCC CTG and CTG GCG CTG CTG GCC CTC TGG GGA CCT GAC. Below each word is an empty circle; only the first one has the sign M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

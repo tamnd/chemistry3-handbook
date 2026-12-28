@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.7pt" height="183.67pt" viewBox="0 0 363.7 183.67">
 <!-- figure a2-03-full-detector from figs/A2/a2-03-full-detector.py, function full_detector; fig:twp-full -->
-<metadata id="m3-figure">{"name": "a2-03-full-detector", "source": "figs/A2/a2-03-full-detector.py", "function": "full_detector", "labels": ["fig:twp-full"], "sha256": "f373c290890a2842341e3581d82d22503a643877a091ebe2abc1b1a607b3718b", "kind": "graph", "alt": "Two pairs of bars. On the left 100 and 32. On the right a dashed line cuts the first bar at half of its height, and the part above it is open with a dashed edge. The second bar is as before. The ratio on the paper is now 100 to 64."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-full-detector", "source": "figs/A2/a2-03-full-detector.py", "function": "full_detector", "labels": ["fig:twp-full"], "sha256": "752daac8ec8c8f2460b2c1d427b4f20058199bdd8014af9a9277e5f03a468015", "kind": "graph", "alt": "Two pairs of bars. On the left 100 and 32. On the right a dashed line cuts the first bar at half of its height, and the part above it is open with a dashed edge. The second bar is as before. The ratio on the paper is now 100 to 64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

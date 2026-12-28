@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-03-sources-of-oxygen-and-methane from figs/E2/e2-03-taps.py, function sources; fig:atm-sources -->
-<metadata id="m3-figure">{"name": "e2-03-sources-of-oxygen-and-methane", "source": "figs/E2/e2-03-taps.py", "function": "sources", "labels": ["fig:atm-sources"], "sha256": "291f0fcb56cec35fcbf70597cd41a48ebef367879da7c6ef6bfa59776ebafe5e", "kind": "story", "sidecar": "a8ea06b7b48a23a7525298c001b0d190c70de243dc066c1c9ae00a8719d42d4d", "alt": "A plant stands beside a wet place. The sun shines on it, and a molecule of oxygen leaves a leaf. Dead leaves lie in the mud under the water, and from there bubbles of methane rise. In the air an arrow from each leads to a place where they meet and become carbon dioxide and water, and an arrow leads from there back to the plant."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-sources-of-oxygen-and-methane", "source": "figs/E2/e2-03-taps.py", "function": "sources", "labels": ["fig:atm-sources"], "sha256": "e9baea63b1a2008771f78ca36922e2125ed718107ef3b8becccdbb87ff34e737", "kind": "story", "sidecar": "ebd3331351823a71f949a57227c9454f75b52bd7d1919d0088f7c775aba87975", "alt": "A plant stands beside a wet place. The sun shines on it, and a molecule of oxygen leaves a leaf. Dead leaves lie in the mud under the water, and from there bubbles of methane rise. In the air an arrow from each leads to a place where they meet and become carbon dioxide and water, and an arrow leads from there back to the plant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
