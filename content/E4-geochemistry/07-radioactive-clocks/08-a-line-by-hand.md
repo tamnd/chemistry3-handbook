@@ -45,7 +45,7 @@ Table: Five minerals of an invented granite. We chose an age and a start, and ga
 Do your own first.
 
 *The sums* are $\sum x = 19.5$, $\sum y = 3.9145$, $\sum x^2 = 132.25$ and $\sum xy = 16.37449$. They give $s = 0.0197$ and $y_0 = 0.7060$. The age is
-$$ t = \frac{\ln(1.0197)}{1.395 \times 10^{-11}} = 1.40 \times 10^{9}\ \text{years}. $$
+$$ t = \frac{\ln(\qty{1.0197}{})}{\qty{1.395e-11}{}} = \qty{1.40e9}{}\ \text{years}. $$
 
 *The misses* are +0.9, −1.8, +2.6, −3.0 and +1.2 thousandths, from plagioclase to biotite. Their scatter gives the slope an uncertainty of 0.0004 and the age one of 0.025 Ga. So the age is $1.40 \pm 0.03$ Ga.
 
