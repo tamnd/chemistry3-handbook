@@ -10,8 +10,8 @@ A test in five steps. The last one compares the clock of the crowd with the cloc
 
 - *Three clocks.* The pump has the space time, each molecule has a residence time, and the crowd has a mean (@sec:rtd-three-clocks).
 - *A tracer experiment* marks some of the water with a pulse or a step (@def:rtd-tracer-experiment).
-- *$E(t)$ is a share for each minute.* A share is an area under it (@def:rtd-distribution). *$F(t)$ is the share that has left* (@eq:rtd-f).
-- *Look for the tracer first.* The flow times the area must be what you put in (@eq:rtd-found).
+- *$E(t)$ is a share for each minute.* A share is an area under it (@def:rtd-distribution). *$F(t)$ is the share that has left*, @eq:rtd-f.
+- *Look for the tracer first.* The flow times the area must be what you put in, as @eq:rtd-found says.
 - *The mean is the balance point,* and in a healthy vessel it is the space time (@prop:rtd-mean-is-space-time).
 - *A cut tail makes the mean too short* and the crowd too narrow (@sec:rtd-tail).
 - *The faces.* A tank falls from the start, a row of tanks makes a hill, a tube is a needle, and a slow flow in layers waits for half the time and then drags a tail (@fig:rtd-known-faces).
