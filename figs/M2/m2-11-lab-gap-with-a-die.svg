@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure m2-11-lab-gap-with-a-die from figs/M2/m2-11-labs.py, function board; no label -->
-<metadata id="m3-figure">{"name": "m2-11-lab-gap-with-a-die", "source": "figs/M2/m2-11-labs.py", "function": "board", "labels": [], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Left, six arrows from an empty place to its six neighbours with the numbers of the die: 1 right, 2 up to the right, 3 up to the left, 4 left, 5 down to the left, 6 down to the right. Right, a net of small dots in rows. A line follows the first eight throws of the printed list, 4 5 4 4 5 5 2 2, from the ring in the middle."}</metadata>
+<!-- figure m2-11-lab-gap-with-a-die from figs/M2/m2-11-labs.py, function board; fig:hop-lab-board -->
+<metadata id="m3-figure">{"name": "m2-11-lab-gap-with-a-die", "source": "figs/M2/m2-11-labs.py", "function": "board", "labels": ["fig:hop-lab-board"], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Left, six arrows from an empty place to its six neighbours with the numbers of the die: 1 right, 2 up to the right, 3 up to the left, 4 left, 5 down to the left, 6 down to the right. Right, a net of small dots in rows. A line follows the first eight throws of the printed list, 4 5 4 4 5 5 2 2, from the ring in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,9 +6,9 @@ title: The bend in a line
 
 ::: lab lab:hop-two-slopes (The bend in a line) {kind=activity materials="paper 1 piece" kit=kitchen}
 
-**The question.** Nine numbers tell how well a crystal of salt conducts. How high is the hill for its ions, and how dirty is the crystal? I expect a hill of ______ eV and ______ foreign ions in a million.
+**The question.** Nine numbers tell how well a crystal of sodium chloride conducts. How high is the hill for its ions, and how dirty is the crystal? I expect a hill of ______ eV and ______ foreign ions in a million.
 
-You need a print of @fig:hop-lab-sheet. The points are invented. A program computed them for a crystal of salt and then added small errors, as a real instrument would.
+You need a print of @fig:hop-lab-sheet. The points are invented. A program computed them for this crystal and then added small errors, as a real instrument would.
 
 | $T$ in K | $\kappa$ in S/m | $T$ in K | $\kappa$ in S/m |
 | --- | --- | --- | --- |

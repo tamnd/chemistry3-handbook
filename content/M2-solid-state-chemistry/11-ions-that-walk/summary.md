@@ -10,13 +10,13 @@ Take out your prediction. After an hour at 1000 K the empty place is about a mil
 The chapter in one row.
 :::
 
-- *Hop.* An ion goes over a hill to an empty place beside it. The hops in one second are the tries times a Boltzmann factor (@eq:hop-rate).
+- *Hop.* An ion goes over a hill to an empty place beside it. The hops in one second are the tries times a Boltzmann factor @eq:hop-rate.
 - *Walk.* Without a field no direction is special. The square of the distance grows with the number of hops, and $D = \Gamma s^2/6$ in space (@der:hop-diffusion).
 - *Current.* A field tilts the hills a little, and a few hops in ten million win (@sec:hop-tilt). Every ion makes a step, and none has to cross the crystal.
 - *Conductivity.* It is the number of carriers, times the square of their charge, times $D$, divided by $k_\mathrm{B}T$ (@law:hop-nernst-einstein).
 - *Two slopes.* In salt the cold slope is the hill. The hot slope has the cost of the empty places in it too (@sec:hop-kappa-t).
 - *Fast.* A fast ion conductor has more equal places than ions, low hills and a frame that stays (@def:hop-fast-ion).
-- *Sensor.* A wall that lets only oxide ions through gives a voltage from two pressures of oxygen (@eq:hop-sensor).
+- *Sensor.* A wall that lets only oxide ions through gives a voltage from two pressures of oxygen @eq:hop-sensor.
 
 ## What goes wrong, and what helps
 

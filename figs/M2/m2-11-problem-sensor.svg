@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure m2-11-problem-sensor from figs/M2/m2-11-labs.py, function exhaust; no label -->
-<metadata id="m3-figure">{"name": "m2-11-problem-sensor", "source": "figs/M2/m2-11-labs.py", "function": "exhaust", "labels": [], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "graph", "alt": "Voltage of a sensor in volts against the time from 0 to 10 seconds. It is 0.05 for the first 2 seconds, 0.80 from 2 to 5 seconds, 0.10 from 5 to 8 seconds, and 0.80 after that. The three levels are marked A, B and C."}</metadata>
+<!-- figure m2-11-problem-sensor from figs/M2/m2-11-labs.py, function exhaust; fig:hop-problem-exhaust -->
+<metadata id="m3-figure">{"name": "m2-11-problem-sensor", "source": "figs/M2/m2-11-labs.py", "function": "exhaust", "labels": ["fig:hop-problem-exhaust"], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "graph", "alt": "Voltage of a sensor in volts against the time from 0 to 10 seconds. It is 0.05 for the first 2 seconds, 0.80 from 2 to 5 seconds, 0.10 from 5 to 8 seconds, and 0.80 after that. The three levels are marked A, B and C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

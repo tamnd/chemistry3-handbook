@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure m2-11-lab-two-slopes from figs/M2/m2-11-labs.py, function sheet; no label -->
-<metadata id="m3-figure">{"name": "m2-11-lab-two-slopes", "source": "figs/M2/m2-11-labs.py", "function": "sheet", "labels": [], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "graph", "alt": "An empty sheet with a grid. Along the bottom 1000 over T goes from 0.9 to 1.9, and at the side the logarithm of conductivity times temperature goes from minus 3 to 2. The first and the last of the nine points are drawn as rings."}</metadata>
+<!-- figure m2-11-lab-two-slopes from figs/M2/m2-11-labs.py, function sheet; fig:hop-lab-sheet -->
+<metadata id="m3-figure">{"name": "m2-11-lab-two-slopes", "source": "figs/M2/m2-11-labs.py", "function": "sheet", "labels": ["fig:hop-lab-sheet"], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "graph", "alt": "An empty sheet with a grid. Along the bottom 1000 over T goes from 0.9 to 1.9, and at the side the logarithm of conductivity times temperature goes from minus 3 to 2. The first and the last of the nine points are drawn as rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

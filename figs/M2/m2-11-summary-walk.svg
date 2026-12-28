@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure m2-11-summary-walk from figs/M2/m2-11-labs.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-11-summary-walk", "source": "figs/M2/m2-11-labs.py", "function": "summary", "labels": [], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Five small pictures in a row, joined by arrows: a hill between two places, a hop into an empty place, a crooked walk, a tilted row of hills with a current, and a frame with wide windows. Under them stand their names and their formulas."}</metadata>
+<!-- figure m2-11-summary-walk from figs/M2/m2-11-labs.py, function summary; fig:hop-summary -->
+<metadata id="m3-figure">{"name": "m2-11-summary-walk", "source": "figs/M2/m2-11-labs.py", "function": "summary", "labels": ["fig:hop-summary"], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Five small pictures in a row, joined by arrows: a hill between two places, a hop into an empty place, a crooked walk, a tilted row of hills with a current, and a frame with wide windows. Under them stand their names and their formulas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

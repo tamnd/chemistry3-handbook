@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure m2-11-error-ion-flies-through from figs/M2/m2-11-labs.py, function flies; no label -->
-<metadata id="m3-figure">{"name": "m2-11-error-ion-flies-through", "source": "figs/M2/m2-11-labs.py", "function": "flies", "labels": [], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Left, crossed out: one ion runs along a line from one end of a crystal to the other. Right, with a check mark: a line of ions in which each one makes a single step to the right."}</metadata>
+<!-- figure m2-11-error-ion-flies-through from figs/M2/m2-11-labs.py, function flies; fig:hop-error -->
+<metadata id="m3-figure">{"name": "m2-11-error-ion-flies-through", "source": "figs/M2/m2-11-labs.py", "function": "flies", "labels": ["fig:hop-error"], "sha256": "f9f5bc60643f86bdd55f0b29b3581923d9257a2d5078ceeac80f1d6de558180b", "kind": "drawing", "alt": "Left, crossed out: one ion runs along a line from one end of a crystal to the other. Right, with a check mark: a line of ions in which each one makes a single step to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

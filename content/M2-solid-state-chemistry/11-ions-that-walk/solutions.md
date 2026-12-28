@@ -153,7 +153,7 @@ $2.2 \times 10^{27}$; $2.6 \times 10^9$; $2.9 \times 10^{-11}$ m²/s; 0.47 S/m; 
 
 ::: solution exr:hop-exhaust
 2. $p_2 = p_1\,\mathrm{e}^{-4FE/RT}$ with $4F/RT = 46.42$ for one volt.
-4. At A and C some oxygen is left over. A little more fuel takes it away in proportion, so the pressure falls step by step. At B fuel is left over. There the pressure of oxygen is what the balance between carbon monoxide and carbon dioxide allows, and this is very small. Between the two there is only the point where nothing is left over.
+4. At A and C some oxygen is left over. A little more fuel takes it away in proportion, so the pressure falls step by step. At B fuel is left over. There the pressure of oxygen is what the balance between carbon monoxide and carbon dioxide allows, and this is close to nothing. Between the two there is only the point where nothing is left over.
 :::
 
 ::: answer exr:hop-check-a-sentence

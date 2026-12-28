@@ -70,6 +70,6 @@ Hops in one second for two ions in two solids.
 ::: check chk:hop-which-hill
 1. Which line in @fig:hop-check-hill belongs to the higher hill?
 2. How high is the hill of A? Read the ends of the line and use @eq:hop-two-rates.
-3. Will the two lines meet at a very high temperature? What would this say about the tries?
+3. Will the two lines meet somewhere at a high temperature? What would this say about the tries?
 4. A friend says "at 300 K the ion has no energy for the hill, so it never hops". What do you answer?
 :::

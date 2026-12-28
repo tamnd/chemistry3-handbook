@@ -13,7 +13,7 @@ It is a good rule for a room, and not more. At 300 K an empty place in salt hops
 ::: misconception mis:hop-one-runner (The current is one ion that runs from end to end)
 A meter shows that a charge has gone through a crystal of 1 cm. How far did an ion go for it?
 
-One step may be enough. When each ion in a line moves by one place, the charge of one ion has crossed the whole line (@fig:hop-line). The ion that comes out at the end is not the one that went in at the start.
+One step may be enough. When each ion in a line moves by one place, the charge of one ion has crossed the whole line (@sec:hop-one-step). The ion that comes out at the end is not the one that went in at the start.
 :::
 
 ::: figure fig:hop-error {fig=m2-11-error-ion-flies-through width=1}
@@ -29,5 +29,5 @@ Not for this reason. Beta-alumina is an oxide, and sodium ions run in it. Two qu
 ::: misconception mis:hop-few-hops (A bad conductor has no ions that hop)
 Two solids have the same hill. One of them conducts a thousand times worse. Are its ions lazy?
 
-No. The conductivity has two parts, how many carriers there are and how often each one hops (@law:hop-nernst-einstein). In clean salt each empty place is as quick as in dirty salt, but there are fewer of them. And a solid can be full of hopping ions and still carry nothing, when each ion only goes back and forth in a cage.
+No. The conductivity has two parts, how many carriers there are and how often each one hops (@sec:hop-kappa-t). In clean salt each empty place is as quick as in dirty salt, but there are fewer of them. And a solid can be full of hopping ions and still carry nothing, when each ion only goes back and forth in a cage.
 :::
