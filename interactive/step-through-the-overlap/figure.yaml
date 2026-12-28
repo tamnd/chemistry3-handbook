@@ -32,13 +32,13 @@ readout:
 say:
   strong:
     en: "One plane, opposite signs at the two rings. The leaves point almost at the carbon atoms: this pair holds most."
-    vi: "Một mặt phẳng, dấu ngược nhau ở hai vòng. Các cánh gần như chỉ thẳng vào các nguyên tử carbon: cặp này giữ chặt nhất."
+    vi: "Một mặt phẳng, dấu ngược nhau ở hai vòng. Các thuỳ gần như chỉ thẳng vào các nguyên tử carbon: cặp này giữ chặt nhất."
   middle:
     en: "No plane through the axis, the same sign at both rings. The long lobes point at the empty middle of the rings."
     vi: "Không có mặt phẳng nào chứa trục, dấu giống nhau ở hai vòng. Hai thuỳ dài chỉ vào khoảng trống giữa vòng."
   weak:
     en: "Two planes, the same sign above and below. The leaves lie flat and look past the rings."
-    vi: "Hai mặt phẳng, dấu giống nhau ở trên và dưới. Các cánh nằm phẳng và đi trượt qua hai vòng."
+    vi: "Hai mặt phẳng, dấu giống nhau ở trên và dưới. Các thuỳ nằm phẳng và đi trượt qua hai vòng."
 # From lengths and not from the angle: with r = 122.4937 pm and h = sqrt(206.4^2 - r^2) the values are sqrt(3) r h / 206.4^2, (2 h^2 - r^2) / (2 206.4^2) and
 # sqrt(3) r^2 / (2 206.4^2).
 checks:

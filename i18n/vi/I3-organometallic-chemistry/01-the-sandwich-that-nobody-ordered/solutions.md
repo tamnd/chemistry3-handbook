@@ -82,7 +82,7 @@ Từ tâm đến carbon: 120, 119 và 142 pm. Giữa hai láng giềng: 142, 140
 ::: solution exr:snd-a-triangle
 1. $\sqrt{226{,}9^2 - 192{,}3^2} = 120{,}4$; $\sqrt{217{,}3^2 - 181{,}5^2} = 119{,}5$; $\sqrt{214{,}1^2 - 160{,}5^2} = 141{,}7$ pm.
 2. Với năm đỉnh thì $2 \sin 36° = 1{,}176$, với sáu đỉnh thì $2 \sin 30° = 1$. Vậy được 141,6; 140,5 và 141,7 pm.
-3. Vòng của vanadium và vòng của nickel là cùng một vòng, và chúng khớp nhau trong khoảng 1 pm. Tinh thể nickel đo khi ấm và các vòng của nó bị nhoè. Khoảng chênh 1 pm chẳng có gì mới.
+3. Vòng của vanadium và vòng của nickel là cùng một vòng, và chúng khớp nhau trong khoảng 1 pm. Tinh thể nickel đo khi ấm và các vòng của nó bị nhoè. Khoảng chênh 1 pm chẳng nói lên điều gì.
 4. Hai lần chiều cao: 384,6; 363,0 và 321,0 pm. Chromium.
 
 *Nhìn lại.* Nếu lấy khoảng cách từ kim loại đến carbon thì nhờ may mắn cũng ra đúng thứ tự. Nhưng nó trộn hai thứ với nhau, chiều cao và bề rộng của vòng.
@@ -103,7 +103,7 @@ Sáu hình vẽ xếp thành ba nhóm. Vòng trên đã được quay cho đến
 2. Ba.
 3. Trong 45 cặp, 25 cặp có mỗi vòng một nhóm: 56 %. Hai dạng kia mỗi dạng có 10 cặp: 22 %.
 
-*Nhìn lại.* Các hỗn hợp thật không theo sát những phần này, vì nhóm thứ nhất làm cho nhóm thứ hai vào một số chỗ dễ hơn. Tổng ấy là những gì sẽ có nếu mọi thứ thuần tuý ngẫu nhiên.
+*Nhìn lại.* Các hỗn hợp thật không theo sát những phần này, vì nhóm thứ nhất làm cho nhóm thứ hai vào một số chỗ dễ hơn. Phép tính ấy cho những gì sẽ có nếu mọi thứ thuần tuý ngẫu nhiên.
 :::
 
 ::: answer exr:snd-ruthenium
