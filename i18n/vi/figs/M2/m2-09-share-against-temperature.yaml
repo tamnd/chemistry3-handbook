@@ -1,0 +1,7 @@
+"temperature in K": "nhiệt độ (K)"
+"share of empty places for sodium": "tỉ lệ chỗ trống của sodium"
+"with the entropy of the neighbours": "có entropy của các hàng xóm"
+"from the cost only": "chỉ tính cái giá"
+"salt melts": "muối nóng chảy"
+"computed from the pair in salt, model": "tính từ cặp trong muối, mô hình"
+"Two straight, parallel lines on log paper. The axis shows the temperature from 1074 to 298 kelvin, spaced as one over the temperature. The lower line, without the entropy of the neighbours, falls from 1 in 100,000 to 1 in a million million million. The upper line, with it, lies 22 times higher.": "Hai đường thẳng song song trên giấy logarit. Trục cho nhiệt độ từ 1074 đến 298 kelvin, chia theo một chia cho nhiệt độ. Đường dưới, không có entropy của các hàng xóm, đi xuống từ 1 trong 100 000 đến 1 trong một tỉ tỉ. Đường trên, có entropy ấy, nằm cao hơn 22 lần."

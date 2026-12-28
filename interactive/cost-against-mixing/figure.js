@@ -30,10 +30,10 @@ chbFigure("cost-against-mixing", (function () {
       for (k = 0; k <= 3; k++) out += seg(X, top(k), X + 14 * U, top(k), "#9CA3AF", k ? 0.4 : 1) + word(X - 8, top(k) + 4, k, "end");
       [-0.2, -0.1, 0, 0.1, 0.2, 0.3].forEach(function (b) { out += seg(X, bot(b), X + 14 * U, bot(b), "#9CA3AF", b ? 0.4 : 1) + word(X - 8, bot(b) + 4, num(b === 0 ? "0" : b.toFixed(1)).replace("-", "\u2212"), "end"); });
       for (k = 0; k <= 14; k += 2) out += word(X + U * k, 376, k, "middle");
-      out += word(X, 18, vi ? "J cho một mol muối" : "J for one mole of salt") + word(X, 236, vi ? "chi phí trừ phần lợi" : "cost minus gain") + word(X + 14 * U, 397, vi ? "số nút trống trong một triệu nút" : "empty places in a million", "end");
+      out += word(X, 18, vi ? "J cho một mol muối" : "J for one mole of salt") + word(X, 236, vi ? "cái giá trừ phần lợi" : "cost minus gain") + word(X + 14 * U, 397, vi ? "số chỗ trống trong một triệu chỗ" : "empty places in a million", "end");
       out += line(cost, top, mix("stroke", "#BE123C")) + line(function (x) { return gain(x, v.t); }, top, mix("stroke", "#0F6868"));
       out += line(function (x) { return cost(x) - gain(x, v.t); }, bot, 'stroke="currentColor"');
-      out += word(X + 14 * U, 150, vi ? "chi phí" : "cost", "end", mix("fill", "#BE123C")) + word(X + 60, 66, vi ? "phần lợi do trộn" : "gain from mixing", "start", mix("fill", "#0F6868"));
+      out += word(X + 14 * U, 150, vi ? "cái giá" : "cost", "end", mix("fill", "#BE123C")) + word(X + 60, 66, vi ? "phần lợi do trộn" : "gain from mixing", "start", mix("fill", "#0F6868"));
       out += seg(X + U * v.x, 30, X + U * v.x, 358, "#9CA3AF", 1, true) + dot(top(m.cost), "#BE123C") + dot(top(m.gain), "#0F6868") + dot(bot(m.sum), "#B45309");
       return out;
     },

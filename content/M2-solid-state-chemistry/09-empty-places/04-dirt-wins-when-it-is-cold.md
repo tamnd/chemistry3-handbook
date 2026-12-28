@@ -24,7 +24,7 @@ Look at the two ends. Without foreign ions this is $\sqrt{K_\mathrm{S}}$, as bef
 *From which temperature on does pure heat make as many empty places as one foreign ion in a million?*
 
 We need $x_\mathrm{v} = 10^{-6}$ in @eq:vac-share. Take the logarithm and solve for the temperature:
-$$ T = \frac{\Delta H_\mathrm{S}}{\Delta S - 2R\ln x_\mathrm{v}} = \frac{\qty{2.12}{eV}}{(6.2 + 27.6)\,k_\mathrm{B}} = \qty{727}{K} . $$
+$$ T = \frac{\Delta H_\mathrm{S}}{\Delta S - 2R\ln x_\mathrm{v}} = \frac{\qty{2.12}{eV}}{(\qty{6.2}{} + \qty{27.6}{})\,k_\mathrm{B}} = \qty{727}{K} . $$
 Without the entropy of the neighbours it would be 890 K.
 
 Below 727 K the foreign ions win, and above it the heat does. With 10 foreign ions in a million the border is at 842 K, and with 100 at 999 K.
@@ -72,7 +72,7 @@ Weigh it. In the first case a heavy calcium ion comes, and *two* sodium ions go.
 *Chloride between the places.* Now it is 0.99 Na, 0.01 Ca and 1.01 Cl, and $\qty{58.97}{g/mol}$.
 
 *Density.* Pure salt with 58.44 g/mol has 2.164 g/cm³. In the same cell the density goes with the mass:
-$$ 2.164 \times \frac{58.38}{58.44} = \qty{2.161}{g/cm^3}, \qquad 2.164 \times \frac{58.97}{58.44} = \qty{2.183}{g/cm^3} . $$
+$$ \qty{2.164}{} \times \frac{\qty{58.38}{}}{\qty{58.44}{}} = \qty{2.161}{g/cm^3}, \qquad \qty{2.164}{} \times \frac{\qty{58.97}{}}{\qty{58.44}{}} = \qty{2.183}{g/cm^3} . $$
 
 *Look back.* The second density is larger by one percent, and a good balance sees this at once. The first one is smaller by one in a thousand. Such a small difference can also come from the cell, which changes a little with the calcium. So one measures the edge with X-rays as well.
 :::

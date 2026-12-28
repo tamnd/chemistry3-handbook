@@ -31,7 +31,7 @@ chbFigure("take-out-and-put-on-top", (function () {
         else over += ball(p, k === 0, false, true);
       }
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + big + small + over +
-        '<text class="lab" text-anchor="end" x="432" y="324">' + (vi ? "một lớp của tinh thể muối lí tưởng" : "one layer of an ideal crystal of salt") + "</text>";
+        '<text class="lab" text-anchor="end" x="432" y="324">' + (vi ? "một lớp của một tinh thể muối lí tưởng" : "one layer of an ideal crystal of salt") + "</text>";
     },
   };
 })());
