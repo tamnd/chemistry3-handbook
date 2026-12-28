@@ -74,9 +74,9 @@ But this 2/3 is an *assumption*. It fits a dye on a long loose arm. It does not 
 Förster distances with a source. Open squares: two critical distances from the paper of 1948 for molecules of one kind [@forster1948]. Dots: four pairs of dyes from the test of twenty laboratories [@hellenkamp2017preprint]. Rings: two pairs of proteins, computed by us with $n$ = 1.40.
 :::
 
-All eight values lie between 4.9 and 8 nm. The pairs are very different molecules, measured by different people at different times. The sixth root pulls them all together. So "about 6 nm" is a fair first guess for the reach of a good pair.
+All eight values lie between 4.9 and 8 nm. The pairs are different kinds of molecules, measured by different people at different times. The sixth root pulls them all together. So "about 6 nm" is a fair first guess for the reach of a good pair.
 
-::: figure fig:rul-check-pair {fig=p9-07-check-better-pair width=0.95}
+::: figure fig:rul-check-pair {fig=p9-07-check-better-pair width=1}
 For @chk:rul-pair. The glow of one giver and the bands of three takers, drawn with their coefficients. Invented curves.
 :::
 

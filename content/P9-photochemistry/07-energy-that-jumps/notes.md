@@ -16,7 +16,7 @@ We have read the abstracts of 1948, 1953 and 1969, and only the title of 1967. T
 
 A cyan and a yellow protein, like the pair of this chapter, are a common choice for work in living cells [@wikipediafret2026]. Tie one to each end of a protein that bends when it binds something. The bend changes the distance, and the colour changes with it (@exr:rul-hinge). Others look at one molecule at a time, as the twenty laboratories did, and see how it opens and closes. In both cases the change counts more than the length.
 
-The leaf has used it for a very long time. Its antenna hands the energy of one photon from pigment to pigment (@sec:psn-antenna).
+Leaves used it long before there were people. Its antenna hands the energy of one photon from pigment to pigment (@sec:psn-antenna).
 
 ## Where it goes
 

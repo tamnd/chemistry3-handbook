@@ -29,7 +29,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:rul-one-laboratory
-1. Statement C. A doubt of 0.1 nm is what the scatter of the share gives, or less. The doubt of the Förster distance, some percent of 6.3 nm, was forgotten.
+1. Statement C. A doubt of 0.1 nm covers only the scatter of the share. The doubt of the Förster distance, some percent of 6.3 nm, was forgotten.
 2. No. The doubt of the difference is $\sqrt{0.03^2 + 0.03^2} = 0.042$, as large as the difference.
 3. Only C. It becomes 6.5 nm. The shares are measured without $R_0$, and in the ratio of D it drops out.
 :::
@@ -148,7 +148,7 @@ $$ r = R_0\left(\frac{\tau}{\tau_0 - \tau}\right)^{1/6} . $$
 :::
 
 ::: solution exr:rul-a-hundredth
-1. $\Delta\Phi_\mathrm{T} = 6 \times 0.5 \times 0.5 \times 0.01/5.2 = 0.003$. With very many photons the scatter can be so small. But the corrections of the counts have to be as good as that, and in the test of 2018 the laboratories differed by up to 0.05.
+1. $\Delta\Phi_\mathrm{T} = 6 \times 0.5 \times 0.5 \times 0.01/5.2 = 0.003$. With millions of photons the scatter can be so small. But the corrections of the counts have to be as good as that, and in the test of 2018 the laboratories differed by up to 0.05.
 2. 7 percent of 5.2 nm are 0.36 nm. This is nearly twice the whole movement.
 3. The doubt of $R_0$ is the same in both distances, and the ratio $5.31/5.12 = 1.037$ does not contain it. The shares are 0.52 and 0.47, and this can be told apart. The condition is that $R_0$ is the same in both forms. If one dye sticks after the movement, $\kappa^2$ changes, and a change of 24 percent in $\kappa^2$ would look just like this.
 4. For example: "The share falls from 0.523 to 0.469. If the dyes turn freely in both forms, the distance grows by 4 percent, about 0.2 nm. The distances themselves are about 5 nm, with a doubt of 7 percent."
@@ -197,7 +197,7 @@ In question 2 the hundredth power of the share is 0.95.
 ::: solution exr:rul-antenna
 1. $0.5^{100} = 8 \times 10^{-31}$. Nothing arrives.
 2. $0.95^{1/100} = 0.99949$. From @eq:rul-distance: $1/0.99949 - 1 = 5.1 \times 10^{-4}$, the sixth root is 0.283, and $r = 0.283 \times 8 = 2.3$ nm. So pigments that hand on a photon a hundred times must stand nearer than about 2 nm. This is what one finds.
-3. A jump back costs time and no energy. The energy walks about like a drunk person in a small garden. As long as each step takes far less than the life of the excited pigment, it finds the gate.
+3. A jump back costs time and no energy. The energy walks about like a hen in a small garden. As long as each step takes far less than the life of the excited pigment, it finds the gate.
 4. When clouds overlap, electrons can cross as well. Then one pigment may give a whole electron to its neighbour, in the middle of the antenna and not at the centre. Or the two together have new states, and one of them may lose its energy as heat. The proteins hold the pigments near enough for the jump and apart enough to stay themselves.
 :::
 
@@ -213,7 +213,7 @@ Work with factors and not with differences. For the exchange each 0.6 nm brings 
 1. A falls from $1.5 \times 10^{11}$ to $1.3 \times 10^{10}$, by 11.5. B falls from $2.0 \times 10^4$ to 20, by 1000.
 2. A sixth power gives $(1.8/1.2)^6 = 11.4$. An exchange gives $\mathrm{e}^{11.5 \times 0.6} = 990$. So A goes with the dipole and B with the exchange.
 3. A: $(2.4/1.8)^6 = 5.6$, and $1.3 \times 10^{10}/5.6 = 2.3 \times 10^9$ in a second. B: another factor of 990, and 0.02 in a second. For A the next step costs less than the last one. For B it costs the same.
-4. One half goes over when the rate is $1/(50\ \mathrm{\mu s}) = 2.0 \times 10^4$ in a second. This is at 1.2 nm.
+4. One half goes over when the rate is $1/(50\ \text{µs}) = 2.0 \times 10^4$ in a second. This is at 1.2 nm.
 5. No. A single rate fits both laws, if one may choose $R_0$ or $A$. Only the *fall* tells.
 :::
 

@@ -12,7 +12,7 @@ We looked for studies that asked learners about this kind of transfer and found 
 There is something true in the idea. In a deep flask with much dye, photons *are* swallowed on their way out. This also makes the giver look dimmer and the taker brighter. Only the lifetime tells the two apart (@sec:rul-no-photon).
 :::
 
-::: figure fig:rul-error-photon {fig=p9-07-error-a-flying-photon width=0.95}
+::: figure fig:rul-error-photon {fig=p9-07-error-a-flying-photon width=1}
 The photon that did not fly. The picture on the left is drawn often. The numbers under it do not fit the measurement.
 :::
 

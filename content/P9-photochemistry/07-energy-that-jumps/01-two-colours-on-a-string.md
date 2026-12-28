@@ -87,7 +87,7 @@ $$ \sigma = \frac{2303\,\epsilon}{N_\mathrm{A}} = \frac{2303 \times 104{,}000}{6
 
 *The share.* $0.040/430 = 9 \times 10^{-5}$, about one photon in ten thousand.
 
-*Look back.* We were generous, for we took the best wavelength for all photons. In truth it is less. At this very distance one half of the energy goes over, as you will see in Section 3. That is five thousand times more than flying photons could bring.
+*Look back.* We were generous, for we took the best wavelength for all photons. In truth it is less. At this same distance one half of the energy goes over, as you will see in Section 3. That is five thousand times more than flying photons could bring.
 :::
 
 So nothing is thrown and caught. But then how can two molecules that do not touch know of each other at all? The giver has something that reaches out of it. The next section tells what it is.

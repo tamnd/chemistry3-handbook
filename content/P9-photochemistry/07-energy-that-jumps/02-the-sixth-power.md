@@ -107,7 +107,7 @@ At $R_0/2$ the jump is $2^6 = 64$ times as fast as the rest: $16\ \mathrm{ns^{-1
 *Look back.* The jump itself takes no fixed time. It is a chance for each moment, like the other ways. At $R_0/2$ the giver waits 62 ps on average, and then nearly always the energy is gone.
 :::
 
-::: figure fig:rul-check-double {fig=p9-07-check-double-the-distance width=0.95}
+::: figure fig:rul-check-double {fig=p9-07-check-double-the-distance width=1}
 For @chk:rul-double. Four people have drawn how the share falls with the distance. All four agree that it is one half at $R_0$.
 :::
 

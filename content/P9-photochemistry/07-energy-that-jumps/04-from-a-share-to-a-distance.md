@@ -72,7 +72,7 @@ $$ \frac{r_2}{r_1} = \left(\frac{1/\Phi_{\mathrm{T},2} - 1}{1/\Phi_{\mathrm{T},1
 
 You met this in Chapter 5. When a reference moves, all results move with it, and their ratios stay (@sec:qyd-from-to). So a ruler of this kind is better for changes than for lengths. This holds only if the change does not touch $R_0$ itself. If the binding makes one of the dyes stick, $\kappa^2$ is no longer the same.
 
-::: figure fig:rul-check-doubt {fig=p9-07-check-give-the-doubt width=0.95}
+::: figure fig:rul-check-doubt {fig=p9-07-check-give-the-doubt width=1}
 For @chk:rul-doubt. Three measured shares with their doubts, drawn on the curve of a pair with $R_0$ = 6.0 nm. Invented numbers.
 :::
 

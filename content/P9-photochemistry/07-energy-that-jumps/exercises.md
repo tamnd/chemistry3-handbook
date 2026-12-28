@@ -71,7 +71,7 @@ Förster gave 8 nm as the critical distance between two molecules of chlorophyll
 3. Which single column gives the most? What happens to $R_0$ if you forget it?
 :::
 
-::: figure fig:rul-problem-curves {fig=p9-07-problem-two-curves width=0.95}
+::: figure fig:rul-problem-curves {fig=p9-07-problem-two-curves width=1}
 For @exr:rul-by-columns. The numbers stand on the columns. Invented curves.
 :::
 
@@ -117,7 +117,7 @@ For @exr:rul-hinge. A protein that opens like a hinge, with a giver and a taker 
 4. The authors of the test of 2018 write that the distance from the mean share is not the mean distance. The dyes on their arms wobble quickly. Does your result still apply when each pair wobbles many times between 5 and 7 nm before the energy jumps?
 :::
 
-::: figure fig:rul-problem-mean {fig=p9-07-problem-two-distances width=0.95}
+::: figure fig:rul-problem-mean {fig=p9-07-problem-two-distances width=1}
 For @exr:rul-wrong-mean. The share for $R_0$ = 6.0 nm. Two pairs stand at 4 and at 8 nm, and the ring lies halfway between them on the straight line.
 :::
 
@@ -149,7 +149,7 @@ For @exr:rul-wrong-mean. The share for $R_0$ = 6.0 nm. Two pairs stand at 4 and 
 5. With only one distance for each pair, could you have decided?
 :::
 
-::: figure fig:rul-problem-rates {fig=p9-07-problem-exchange-or-dipole width=0.95}
+::: figure fig:rul-problem-rates {fig=p9-07-problem-exchange-or-dipole width=1}
 For @exr:rul-exchange-or-dipole. Rate constants of two pairs at two distances, on a power scale. Invented numbers.
 :::
 

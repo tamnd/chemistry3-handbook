@@ -52,7 +52,7 @@ Two rates against the distance, on a power scale. The falling curves are the jum
 
 This figure needs a slow look. A rate by itself decides nothing. It has to beat the clock of the giver, the sum of all its other ways out. For the glowing protein the clock is $1/(4.0\ \mathrm{ns})$, and the jump of Förster beats it up to 5.85 nm.
 
-The triplet of thioxanthone lives 63 µs on this string. Its clock is sixteen thousand times slower. The exchange has all this time, and still it wins only up to about 1.05 nm. So a triplet can wait very long for a partner, but the partner must come *to* it. In a liquid it does come. Molecules bump into each other, and a triplet that lives for microseconds has time for many meetings.
+The triplet of thioxanthone lives 63 µs on this string. Its clock is sixteen thousand times slower. The exchange has all this time, and still it wins only up to about 1.05 nm. So a triplet can wait a long time for a partner, but the partner must come *to* it. In a liquid it does come. Molecules bump into each other, and a triplet that lives for microseconds has time for many meetings.
 
 | | Jump of Förster | Exchange of Dexter |
 | --- | --- | --- |
