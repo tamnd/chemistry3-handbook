@@ -41,7 +41,7 @@ Four ways in which a phone comes to its end, and what each of them has to do wit
 :::
 
 - **The cell gets old.** With each charge a little lithium goes into a skin on the carbon and does not come back (@sec:led-five-hundred). This is chemistry, and it goes on in a drawer too.
-- **The screen cracks.** Glass is strong until it has a flaw that is long enough. You know this from the chapter on cracks.
+- **The screen cracks.** Glass is strong until it has a flaw that is long enough (@sec:tou-make-it-sharp).
 - **The plug wears out.** Two metals rub on each other a thousand times.
 - **The programs move on.** The phone still works, and nobody writes the new programs for it. No material can help here.
 
@@ -57,7 +57,7 @@ Whether a part can be changed was decided long before, by the person who chose t
 A lid on a box with a screw and with a glue. The screw presses at one point and can be turned back. The glue holds on the whole border and does not let go again without harm. Drawn, not to scale.
 :::
 
-A glue is not a bad choice. It spreads the load over the whole border, and this is kind to a thin glass, because no hole with a high stress is needed (you met the stress at a hole in Chapter 4). It keeps water out. It has no head that needs room. A screw needs a hole, a thread and some thickness, and water comes in unless a soft ring closes it.
+A glue is not a bad choice. It spreads the load over the whole border, and this is kind to a thin glass, because no hole with a high stress is needed (@sec:tou-three-at-a-hole). It keeps water out. It has no head that needs room. A screw needs a hole, a thread and some thickness, and water comes in unless a soft ring closes it.
 
 But a screw can be turned back. Then the lid, the ring and the box are what they were before. With most glues something breaks when the joint is opened, and a person who has to pay for an hour of work says that a new one is cheaper. The same holds at the end. What was screwed can be sorted. What was glued goes together into the shredder, and the next section shows what this does to a metal.
 
