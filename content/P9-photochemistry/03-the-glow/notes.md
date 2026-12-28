@@ -52,8 +52,7 @@ The substances of this chapter are curves and names. You need none of them, and 
 | Substance or thing | Lines |
 | --- | --- |
 | ultraviolet lamps and lasers | hurt eyes and skin, also when you see nothing; for a laboratory with trained people |
-| sunlight through lenses and prisms | never look into the Sun or into its mirror image |
-| sulfuric acid, in the solutions of quinine | burns skin and eyes (H314) [@pubchem2026] |
+| sulfuric acid | burns skin and eyes (H314) [@pubchem2026]; dilute solutions of quinine are made with acids like this one, by trained people |
 | hexane | may be fatal if swallowed and enters the lungs; irritates the skin; drowsiness; harms organs after long contact; suspected of harming fertility; poisonous to life in water [@pubchem2026] |
 | ethanol | a liquid and a vapour that catch fire easily (H225); irritates the eyes (H319) [@pubchem2026] |
 | benzene | catches fire easily (H225); may cause genetic defects and cancer (H340, H350); harms organs over time (H372) [@pubchem2026] |
