@@ -32,7 +32,7 @@ For the first pair of dyes the shares were 0.15 ± 0.02 with 23 base pairs and 0
 
 Try it yourself with the first string. The pair has $R_0$ = 6.26 nm. A share of 0.56 gives
 
-$$ r = 6.26\ \mathrm{nm} \times \left(\frac{1}{0.56} - 1\right)^{1/6} = 6.0\ \mathrm{nm} . $$
+$$ r = \qty{6.26}{}\ \mathrm{nm} \times \left(\frac{1}{\qty{0.56}{}} - 1\right)^{1/6} = \qty{6.0}{}\ \mathrm{nm} . $$
 
 The paper has 6.03 ± 0.13 nm, and the model of the string says 5.87 ± 0.13 nm. For 23 base pairs we get 8.4 nm. The paper has 8.34 ± 0.25 nm and the model 8.35 ± 0.23 nm. Three roads lead to the same place, within a few tenths of a nanometre.
 
