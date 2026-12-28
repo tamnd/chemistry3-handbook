@@ -54,9 +54,9 @@ def unknown(c):
         say(c, x - 1.85, 5.62, bold(word))
         draw(c, (x, 3.2), stool(third), 80, 18, 0.68, letters=("M",), size=0.9)
         if word == "C":
-            for s, p in ((1, x - 1.92), (-1, x + 1.86)):
+            for s, p in ((1, x - 1.92), (-1, x + 1.78)):
                 c.path([(p + 0.14 * s, 5.2), (p, 5.2), (p, 1.05), (p + 0.14 * s, 1.05)], color="ink", width=1.0)
-            c.label((x + 1.9, 5.27), "-", pos="right", gap=0)
+            c.label((x + 1.8, 5.27), "-", pos="right", gap=0)
         say(c, x, 0.5, note)
 
 
