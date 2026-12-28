@@ -24,8 +24,8 @@ def fault(text):
     print("fault: " + text)
 
 
-def table(folder):
-    with open(os.path.join(HERE, folder, "carriers.csv"), newline="", encoding="utf-8") as f:
+def table(name):
+    with open(os.path.join(HERE, "extract", name), newline="", encoding="utf-8") as f:
         return [(int(r["celsius"]), float(r["kappa_S_per_m"])) for r in csv.DictReader(f)]
 
 
@@ -39,7 +39,7 @@ def gap(rows):
 
 
 def check():
-    one, two = table("extract"), table("typed-again")
+    one, two = table("carriers.csv"), table("carriers-second-reading.csv")
     if [t for t, _ in one] != list(range(30, 171, 10)) or [t for t, _ in two] != [t for t, _ in one]:
         fault("the temperatures are not 30, 40, ... 170 °C")
     far = max(abs(a / b - 1) for (_, a), (_, b) in zip(one, two))

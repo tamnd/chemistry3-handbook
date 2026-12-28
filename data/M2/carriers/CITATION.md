@@ -4,9 +4,9 @@ Aitor Invernón De Campos, *Automation of the germanium conductivity measurement
 
 The file `extract/carriers.csv` has fifteen points of the 72 in Figure 3a of page 5, one for each ten degrees from 30 to 170 °C. The figure has 1/T against the logarithm of the conductivity, in one over ohm and millimetre. The column `kappa_S_per_m` has the conductivity in siemens for each metre.
 
-## Two typings
+## Two readings
 
-The thesis prints no table of its points. The first reading takes the centres of the points from the vector drawing in the PDF. The second reading looks for the black discs in a picture of the page with 1800 dots for each inch. The two differ by 1.2 percent at most, and by 0.5 percent on average. Both were made by a program on 2026-12-28. No person has compared the table with the page yet.
+The thesis prints no table of its points. The first reading takes the centres of the points from the vector drawing in the PDF. The second reading, `extract/carriers-second-reading.csv`, looks for the black discs in a picture of the page with 1800 dots for each inch. The two differ by 1.2 percent at most, and by 0.5 percent on average. Both were made by a program on 2026-12-28. No person has compared the table with the page yet.
 
 ## Test against the source
 
