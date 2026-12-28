@@ -21,7 +21,7 @@ $$ t = \frac{4.64 \times 10^6}{2 \times 1000\ \text{s}^{-1}} = \qty{2320}{s} = \
 *And you?* A human cell has two sets of 3.1 billion pairs. With one starting place and this speed, one set would take $3.1 \times 10^9/2000 = 1.55$ million seconds, or 18 days. A cell that divides once a day cannot do it like this. It begins at a great many places at once.
 :::
 
-There is a side effect. A helix that is pulled apart has to turn. Each 10.5 pairs are one turn, so in front of a fork the DNA must go round 95 times in a second, like a small electric motor. What this does to the thread, and which enzyme takes the twist out again, belongs to Chapter 2.
+There is a side effect. A helix that is pulled apart has to turn. Each 10.5 pairs are one turn, so in front of a fork the DNA must go round 95 times in a second, like a small electric motor. What this does to the thread, and which enzyme takes the twist out again, belongs to Chapter 3.
 
 ## One lane is easy {#sec:rpl-one-lane}
 

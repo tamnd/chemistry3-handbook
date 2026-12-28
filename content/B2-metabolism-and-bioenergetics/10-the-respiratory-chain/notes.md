@@ -16,7 +16,7 @@ What we did not do: we did not open the papers of MacMunn, Keilin, Warburg, Clau
 
 - The four potentials are those of @sec:nad-numbers. With +0.10 V for Q, as other tables have it, Complex I would get 81 kJ/mol and Complex III 29 kJ/mol. Then Complex III could not pay for two charges. The value in the membrane, +0.07 V, is the better one for this place.
 - The counts 4, 4 and 2 are measured, and they are the ones that a general article gives [@wikipediaoxphos2026]. Older books have other numbers.
-- The 17.4 kJ for a mole of charge is a value for one state of a mitochondrion. Chapter 11 has the measurement behind it.
+- The 17.4 kJ for a mole of charge is a value for one state of a mitochondrion. Chapter 11 puts it together from a voltage and a difference of pH.
 - The distances in @fig:rsp-long-arm, in the haem and in the pocket were computed from three open structures with a program of ours, from the shortest way between atoms. The three papers that belong to them were not opened.
 - The bands of @fig:rsp-bands have their *places* from the sources. Their widths and their darkness are drawn.
 - The share of oxygen that becomes superoxide has several values, and all of them are for mitochondria outside a body (@sec:rsp-runaway-number).

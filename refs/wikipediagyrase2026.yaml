@@ -1,0 +1,11 @@
+key: wikipediagyrase2026
+type: web
+title: "DNA gyrase"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/DNA_gyrase
+accessed: 2026-12-27
+open: true
+note: "Read in parts: what it does with ATP, and the two turns for one round."
+uses:
+  B3/03: "An enzyme that takes turns out and pays with ATP."

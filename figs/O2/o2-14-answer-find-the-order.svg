@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="124.63pt" viewBox="0 0 378.1 124.63">
 <!-- figure o2-14-answer-find-the-order from figs/O2/o2-14-answer-find-the-order.py, function laid; fig:ser-answer-order -->
-<metadata id="m3-figure">{"name": "o2-14-answer-find-the-order", "source": "figs/O2/o2-14-answer-find-the-order.py", "function": "laid", "labels": ["fig:ser-answer-order"], "sha256": "bfde1c3f0657bedd74f9b7918f8f918b977783ecf3a71aa01a5911e305ba21a2", "kind": "drawing", "alt": "The chain S G A G F V at the bottom. Above it lie the pieces S G and G A, one unit further each, and G F and F V. No piece covers the joint between A and the second G, and a brown dashed line marks it. A yellow flag stands at S, and a knife line behind F."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-answer-find-the-order", "source": "figs/O2/o2-14-answer-find-the-order.py", "function": "laid", "labels": ["fig:ser-answer-order"], "sha256": "134cfd2dd824c4c90674dabf3e25e34a88e341660b8be67e042ce3dbf82594fb", "kind": "drawing", "alt": "The chain S G A G F V at the bottom. Above it lie the pieces S G and G A, one unit further each, and G F and F V. No piece covers the joint between A and the second G, and a brown dashed line marks it. A yellow flag stands at S, and a knife line behind F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

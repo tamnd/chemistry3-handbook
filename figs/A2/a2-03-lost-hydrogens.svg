@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-03-lost-hydrogens from figs/A2/a2-03-lost-hydrogens.py, function lost_hydrogens; fig:twp-lost -->
-<metadata id="m3-figure">{"name": "a2-03-lost-hydrogens", "source": "figs/A2/a2-03-lost-hydrogens.py", "function": "lost_hydrogens", "labels": ["fig:twp-lost"], "sha256": "60753b08cefe73b2e693e847a4281191911792d420aba1dd7563d2ec8f8dc196", "kind": "spectrum", "alt": "Six bars from 47 to 52 on a scale from 0 to 10 percent. The bars at 50 and 52 are cut and carry the numbers 100 and 33.1. The bar at 49 is a stack of CCl with chlorine 37 and CH2Cl with chlorine 35. The bar at 51 is a stack of CH2Cl with chlorine 37 and of the molecule with carbon 13, which almost reach the measured line."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-lost-hydrogens", "source": "figs/A2/a2-03-lost-hydrogens.py", "function": "lost_hydrogens", "labels": ["fig:twp-lost"], "sha256": "4df1b5bf017fd6e49a7cd2594f182baa7a8a072296b7fea004f87ce5491be74c", "kind": "spectrum", "alt": "Six bars from 47 to 52 on a scale from 0 to 10 percent. The bars at 50 and 52 are cut and carry the numbers 100 and 33.1. The bar at 49 is a stack of CCl with chlorine 37 and CH2Cl with chlorine 35. The bar at 51 is a stack of CH2Cl with chlorine 37 and of the molecule with carbon 13, which almost reach the measured line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

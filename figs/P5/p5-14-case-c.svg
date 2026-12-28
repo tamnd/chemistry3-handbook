@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure p5-14-case-c from figs/P5/p5-14-case-c.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-case-c", "source": "figs/P5/p5-14-case-c.py", "function": "draw", "labels": [], "sha256": "2c2401acf1d82b143b44b55203bf6f10ea762d63f1521fee671a3acd3d1c954d", "kind": "graph", "alt": "Above, the strip of bottle C from 634 to 703 with one deep place at 668 and fine teeth on both sides. Below, sticks from 2309 to 2370, the lines of the second band, about 1.6 apart, with a hole at 2349."}</metadata>
+<!-- figure p5-14-case-c from figs/P5/p5-14-case-c.py, function draw; fig:unk-case-c -->
+<metadata id="m3-figure">{"name": "p5-14-case-c", "source": "figs/P5/p5-14-case-c.py", "function": "draw", "labels": ["fig:unk-case-c"], "sha256": "a17845fc06afcd090f24baa45a51c70d2aa7ae8b8406bb8d1b5d6e7cd0de302c", "kind": "graph", "alt": "Above, the strip of bottle C from 634 to 703 with one deep place at 668 and fine teeth on both sides. Below, sticks from 2309 to 2370, the lines of the second band, about 1.6 apart, with a hole at 2349."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

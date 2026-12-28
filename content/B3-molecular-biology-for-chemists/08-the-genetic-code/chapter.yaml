@@ -1,0 +1,7 @@
+title: "The Genetic Code"
+budget: 40
+concepts: [genetic-code, codon, reading-frame, transfer-rna]
+figures: [b3-08-opening-strange-book, b3-08-three-views-a-word, b3-08-two-three-four-letters, b3-08-code-in-two-forms, b3-08-wheel-with-side-chains, b3-08-check-read-three-words, b3-08-without-commas, b3-08-one-two-three-in, b3-08-long-open-frames, b3-08-check-shift-and-repair, b3-08-only-u, b3-08-mixture-and-shares, b3-08-triplet-holds-its-partner, b3-08-words-found-by-year, b3-08-check-solve-a-word, b3-08-two-names-on-one-molecule, b3-08-turn-transfer-rna, b3-08-loading-with-atp, b3-08-two-pockets, b3-08-one-word-many-partners, b3-08-check-wrong-load, b3-08-549-changes, b3-08-neighbours-in-the-table, b3-08-other-dialects, b3-08-check-harmless-or-not, b3-08-data-insulin-read, b3-08-error-key-and-lock, b3-08-problem-two-letters, b3-08-summary-code]
+sources: [crick1961, ensemblinsulin2026, freeland1998, haighurst1991, hopfield1976, nirenberg1961, nirenberg1968, nirenbergleder1964, nureki1998, pdb1ehz, shimoore2000, smithknight2012, uniprotinsulinhuman2026, wikipediaadaptor2026, wikipediaaminoacid2026, wikipediacrickbrenner2026, wikipediageneticcode2026, wikipediakhorana2026, wikipediamitocode2026, wikipedianirenbergleder2026, wikipedianirenbergmatthaei2026, wikipediaproofreading2026, wikipediasynthetase2026, wikipediatieclub2026, wikipediatrna2026, wikipediawobble2026]
+sims: []
+data: [genetic-code, insulin-gene, insulin-protein, transfer-rna]

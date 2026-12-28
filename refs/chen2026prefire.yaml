@@ -14,3 +14,4 @@ open: true
 note: "The numbers are from the open record of the paper at Zenodo, record 17477038, licence CC BY 4.0. Of the paper we read the abstract. The record holds the heat light of the instrument AIRS and of the two PREFIRE satellites above the same places."
 uses:
   P5/13: "The heat light of the Earth in thirteen strips of the spectrum above three places."
+  P5/99: "The list of the data at the end of the volume."

@@ -1,0 +1,14 @@
+key: watt2010
+type: article
+authors: [Ian N. Watt, Martin G. Montgomery, Michael J. Runswick, Andrew G. W. Leslie, John E. Walker]
+title: "Bioenergetic cost of making an adenosine triphosphate molecule in animal mitochondria"
+journal: Proceedings of the National Academy of Sciences of the United States of America
+volume: 107
+year: 2010
+doi: "10.1073/pnas.1011099107"
+url: https://www.rcsb.org/structure/2XND
+accessed: 2026-12-26
+open: true
+note: "The abstract was read, and the places of the atoms in entry 2XND of the Protein Data Bank. The paper itself was not opened."
+uses:
+  B2/11: "The ring with eight teeth, the number of teeth in other living things, and the speed of the ring."

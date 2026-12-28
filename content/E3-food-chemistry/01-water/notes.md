@@ -22,7 +22,7 @@ The limit of life on the dry side has moved downward. In 1968 a mould germinated
 - **Honey, 0.53 to 0.60,** was measured at 20 °C, and the numbers around it are for 25 °C. The difference is small beside that between two honeys.
 - **Table salt, 0.753 or 0.758.** The first is from [@kashiwakura2024] and the second from [@fdawater1984], both at 25 °C.
 - **The biscuit is a model.** Its three constants are chosen. The line at 0.65 is a value for breakfast flakes, and nobody measured a biscuit for this page.
-- **The ice cream.** With @eq:jam-liquid 9.1 g are liquid at −12 °C. With the pressure over ice and the equation of Norrish it is about 12 g. We print the first, because you can compute it with a pencil, and we say how wrong it is. Real ice cream has milk sugar and salts besides, and so more liquid.
+- **The ice cream.** With @eq:jam-liquid 9.1 g are liquid at −12 °C. With the pressure over ice and the equation of Norrish it is about 13 g. We print the first, because you can compute it with a pencil, and we say how wrong it is. Real ice cream has milk sugar and salts besides, and so more liquid.
 - **The glass of malt sugar.** The curve is computed with the constants of [@kashiwakura2024] for malt sugar. A boiled sweet from the shop is a mixture, and its curve is another one.
 - **The curve of browning** in @fig:jam-map has no source. We looked for an open measurement with several activities and found none. So only the idea counts: little browning when a food is dry, little when it is wet, and most in between.
 - **The home lab** was not done by a person. We say so on its page, and we give no value for the result.

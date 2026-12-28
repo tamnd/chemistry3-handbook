@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure p5-14-two-gases-in-one-bottle from figs/P5/p5-14-two-gases-in-one-bottle.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-two-gases-in-one-bottle", "source": "figs/P5/p5-14-two-gases-in-one-bottle.py", "function": "draw", "labels": [], "sha256": "c1745d88ed1bc24514d34df450ac974be4c51bc09a888a645f49e178f9dc0b68", "kind": "graph", "alt": "A strip from 2648 to 2712 with ten or so gaps. Some gaps are narrow pairs of equal depth, less than half a unit apart. Others are pairs of a deep and a shallow gap about 1.8 apart."}</metadata>
+<!-- figure p5-14-two-gases-in-one-bottle from figs/P5/p5-14-two-gases-in-one-bottle.py, function draw; fig:unk-two-gases -->
+<metadata id="m3-figure">{"name": "p5-14-two-gases-in-one-bottle", "source": "figs/P5/p5-14-two-gases-in-one-bottle.py", "function": "draw", "labels": ["fig:unk-two-gases"], "sha256": "36b4eb59b50084fb5f7a9b498c40ca2076954a0a7467ab1a7cc453c57d88c13b", "kind": "graph", "alt": "A strip from 2648 to 2712 with ten or so gaps. Some gaps are narrow pairs of equal depth, less than half a unit apart. Others are pairs of a deep and a shallow gap about 1.8 apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

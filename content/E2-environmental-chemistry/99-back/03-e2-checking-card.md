@@ -25,7 +25,7 @@ Each of these words has carried too much in some chapter of this book.
 | found, contains | how much, and how low can the instrument see? (@sec:trc-sentence) |
 | gone, broken down | into what, or to where? (@sec:hgm-no-half-life) |
 | removed | how much is left behind the filter? A share is no concentration (@sec:wst-old-wall) |
-| 24 percent higher | higher than what? How many people in 100,000 are that? (@sec:tap-something-else) |
+| 24 percent higher | higher than what? How many people in 100,000 are that? (@ex:tap-odds) |
 | record | in which row of years, and how far does a single year jump? (@sec:ozn-one-year) |
 | safe, clean | for what use, by which limit, and who looks again next year? (@sec:wst-clean) |
 

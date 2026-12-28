@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure p5-14-case-d from figs/P5/p5-14-case-d.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-case-d", "source": "figs/P5/p5-14-case-d.py", "function": "draw", "labels": [], "sha256": "ac35e5f69657c38ed01cb98af91b0e13daa7bfbe7c7bf2d05358b472d3680677", "kind": "graph", "alt": "Above, the strip of bottle D from 1210 to 1406 with a deep place at 1306 and groups of teeth on both sides. Below, sticks from 2937 to 3104 about ten apart, and a thick bar at 3016 to 3019."}</metadata>
+<!-- figure p5-14-case-d from figs/P5/p5-14-case-d.py, function draw; fig:unk-case-d -->
+<metadata id="m3-figure">{"name": "p5-14-case-d", "source": "figs/P5/p5-14-case-d.py", "function": "draw", "labels": ["fig:unk-case-d"], "sha256": "86d52b6d9f1a1b90383b2723be755c8bc4ac89b30f8572152e379e886958ee12", "kind": "graph", "alt": "Above, the strip of bottle D from 1210 to 1406 with a deep place at 1306 and groups of teeth on both sides. Below, sticks from 2937 to 3104 about ten apart, and a thick bar at 3016 to 3019."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

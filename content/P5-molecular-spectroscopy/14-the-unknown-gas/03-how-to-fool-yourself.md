@@ -81,7 +81,7 @@ Each of the four pictures has one of the traps of this section in it. The gas in
 
 1. Name the trap in each picture.
 2. Say for each one what you do next.
-3. In S the three numbers are 0.42, 0.05 and 0.04. Somebody says: "Methane is eight times as good as the next one, so it is methane." What do you answer?
+3. In S the three numbers are 0.42, 0.01 and 0.00. Somebody says: "Methane is forty times as good as the next one, so it is methane." What do you answer?
 :::
 
 ::: figure fig:unk-check-traps {fig=p5-14-check-four-traps width=1}

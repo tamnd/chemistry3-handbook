@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure p5-14-lab-order-of-the-game from figs/P5/p5-14-lab-order-of-the-game.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-lab-order-of-the-game", "source": "figs/P5/p5-14-lab-order-of-the-game.py", "function": "draw", "labels": [], "sha256": "ede53d8291c51a142136e75b4461480b0670f21a360d05cf9135745d4aaf77fa", "kind": "map", "alt": "Boxes with arrows. Draw a card and hide it, ask one question, answer yes or no, turn down the cards that do not fit. If more than one card is left, back to the question. If one is left, say the name and two witnesses."}</metadata>
+<!-- figure p5-14-lab-order-of-the-game from figs/P5/p5-14-lab-order-of-the-game.py, function draw; fig:unk-round -->
+<metadata id="m3-figure">{"name": "p5-14-lab-order-of-the-game", "source": "figs/P5/p5-14-lab-order-of-the-game.py", "function": "draw", "labels": ["fig:unk-round"], "sha256": "e8a48033b6a92351041f298f1ab31bbddd35b7cd4ce1da4d7606cd9508464561", "kind": "map", "alt": "Boxes with arrows. Draw a card and hide it, ask one question, answer yes or no, turn down the cards that do not fit. If more than one card is left, back to the question. If one is left, say the name and two witnesses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

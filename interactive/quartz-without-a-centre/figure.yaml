@@ -1,5 +1,7 @@
 # F7, chapter 3. One spiral of the chain Si-O-Si-O in quartz, before and after the inversion, with a dot that climbs over the silicon atoms. The still picture is figs/F7/f7-03-quartz-without-a-centre.py.
 # The places are those of entry 9013321 of the Crystallography Open Database. A step of the stair is a third of 5.405118 angstroms.
+# Source of the places: entry 9013321 of the Crystallography Open Database, from the article of S. M. Antao and others, The Canadian Mineralogist 46, 2008, pages 1501 to 1509, doi 10.3749/canmin.46.5.1501.
+# Licence of the places: not the licence of this book. The file says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: flip

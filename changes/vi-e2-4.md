@@ -1,0 +1,1 @@
+- Added: Chapter 4 of E2, "The Ozone Layer", in Vietnamese ("Tầng ozone"), with its figures.

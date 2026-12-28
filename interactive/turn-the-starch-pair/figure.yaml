@@ -1,0 +1,46 @@
+# E3, chapter 2, section 2. The double helix of starch in a grain, one ball for each unit of glucose. Six units make one turn of a strand, 2.1 nanometres, and the
+# pair is 1.05 nanometres wide (tetlow2020). The balls lie on two parallel left-handed screws (butler2026starch) half a turn apart: a model for the eye and not a measured structure.
+# The still picture is figs/E3/e3-02-chains.py (e3-02-helix-of-amylose).
+uses: space
+inputs:
+  - key: n
+    label: {en: "Units in each strand", vi: "Số đơn vị trong mỗi sợi"}
+    min: 6
+    max: 18
+    step: 1
+    start: 18
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: long
+    label: {en: "Length of the pair", vi: "Chiều dài của cặp sợi"}
+    unit: "nm"
+    digits: 2
+  - key: turns
+    label: {en: "Turns of one strand", vi: "Số vòng của một sợi"}
+    digits: 1
+say:
+  short:
+    en: "A piece of about one turn. Each unit moves the strand 0.35 nm along."
+    vi: "Một đoạn dài khoảng một vòng. Mỗi đơn vị đưa sợi đi thêm 0,35 nm."
+  more:
+    en: "Turn it to 90 degrees and look along the pair. Both strands lie on one circle, and each stands where the other is not."
+    vi: "Hãy xoay đến 90 độ và nhìn dọc theo cặp sợi. Cả hai sợi nằm trên một vòng tròn, và sợi này đứng ở chỗ không có sợi kia."
+# By hand: 2.1 nm for 6 units is 0.35 nm for one, so 12 units are 4.2 nm and two turns.
+checks:
+  - in: {n: 6}
+    out: {long: 2.1, turns: 1, say: short}
+  - in: {n: 12}
+    out: {long: 4.2, turns: 2, say: more}
+  - in: {n: 18}
+    out: {long: 6.3, turns: 3, say: more}

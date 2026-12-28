@@ -53,6 +53,18 @@ The data labs and many figures use measurements of other people. Each set stands
 
 The folder `chromium-stones` is under CC BY-NC 4.0, so it is not to be sold. Read the file `LICENSE.md` in a folder before you use its numbers elsewhere.
 
+Some drawings, moving figures and data sets of this volume have the places of atoms from a record of the Crystallography Open Database. These places come under the terms of their records and not under the licence of this book. Many of the records are in the public domain. The others are the ones in the table, and each of their files says: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
+
+| Record | What it is | The article |
+| --- | --- | --- |
+| 2200710 | $\ce{[Co(en)3]^3+}$ | R. Matsuki, M. Shiro, T. Asahi and H. Asai, *Acta Crystallographica E* 57, 2001, m448 |
+| 2300357 | $\ce{[Ni(en)3]^2+}$ | P. Macchi and others, *Journal of Applied Crystallography* 44, 2011, 763 |
+| 2016055 | cobalt(III) with three acac | L. S. von Chrzanowski, M. Lutz and A. L. Spek, *Acta Crystallographica C* 63, 2007, m283 |
+| 9009874 | cobalt(II) chloride with two water | B. Morosin, *Journal of Chemical Physics* 44, 1966, 252 |
+| 2006152 | $\ce{[Co(NO2)(NH3)5]Cl2}$ | E. V. Boldyreva, J. Kivikoski and J. A. K. Howard, *Acta Crystallographica C* 53, 1997, 523 |
+| 2100829, 2100830, 2100831 | the same salt before and after light | M. Kubota and S. Ohba, *Acta Crystallographica B* 48, 1992, 627 |
+| 2300187, 2300188 | $\ce{[Fe(phen)2(NCS)2]}$ | V. Legrand and others, *Journal of Applied Crystallography* 40, 2007, 1076 |
+
 Two of these sets came from papers in German with tables that somebody typed or set by hand long ago: that of Werner and Miolati from 1893, and that of Jannik Bjerrum from 1931. Both are open today, and both are clear enough that you can check a theory with them that is younger than they are.
 
 ## The words

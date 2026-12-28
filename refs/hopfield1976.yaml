@@ -1,0 +1,13 @@
+key: hopfield1976
+type: article
+authors: ["J. J. Hopfield", "T. Yamane", "V. Yue", "S. M. Coutts"]
+title: "Direct experimental evidence for kinetic proofreading in amino acylation of tRNAIle"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "73"
+year: 1976
+pages: "1164-1168"
+doi: 10.1073/pnas.73.4.1164
+open: false
+note: "The abstract was read, with its numbers for the ATP that is used with the right and with the wrong amino acid."
+uses:
+  B3/08: "The price of a second look: 1.5 ATP for the right amino acid and 270 for the wrong one."
