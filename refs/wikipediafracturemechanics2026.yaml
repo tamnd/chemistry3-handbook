@@ -1,0 +1,11 @@
+key: wikipediafracturemechanics2026
+type: web
+title: "Fracture mechanics"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Fracture_mechanics"
+accessed: 2026-12-28
+open: true
+note: "Read for the story of Griffith and Irwin, the balance of the energy at a crack, and the energy for each area of a crack, about 2 J/m2 for glass by the surface alone and about 1000 J/m2 for steel. The papers that the page cites were not opened."
+uses:
+  M3/04: "What Irwin added to the balance of Griffith."
