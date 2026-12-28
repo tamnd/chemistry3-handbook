@@ -56,7 +56,7 @@ TYPES = {
     "sphalerite": Type("sphalerite", "ZnS", "9000107", list(FCC), FOUR, "S", "Zn", math.sqrt(3) / 4, SMALL, radii=(184 / 540.9, 60 / 540.9)),
     "wurtzite": Type("wurtzite", "ZnS", "1100044", [(1 / 3, 2 / 3, 0), (2 / 3, 1 / 3, 0.5)], [(1 / 3, 2 / 3, 0.375), (2 / 3, 1 / 3, 0.875)],
                      "S", "Zn", 0.612, SMALL, hexcell(math.sqrt(8 / 3)), radii=(0.48, 0.15)),
-    "fluorite": Type("fluorite", r"CaF$_2$", "2300449", list(FCC), EIGHT, "Ca", "F", math.sqrt(3) / 4, SMALL, radii=(112 / 546.4, 131 / 546.4)),
+    "fluorite": Type("fluorite", r"CaF$_2$", "2300449", list(FCC), EIGHT, "Ca", "F", math.sqrt(3) / 4, SMALL, radii=(112 / 546.3, 131 / 546.3)),
     "lithia": Type("lithium oxide", r"Li$_2$O", "4121514", list(FCC), EIGHT, "O", "Li", math.sqrt(3) / 4, SMALL, radii=(142 / 461.4, 59 / 461.4)),
     "cdi2": Type("cadmium iodide", r"CdI$_2$", "9009138", TWO_OF_HEX, [(0, 0, 0)], "I", "Cd", 298.5 / 424, LARGE, hexcell(1.612),
                  radii=(0.49, 0.2)),

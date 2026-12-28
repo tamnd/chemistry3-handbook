@@ -45,7 +45,7 @@ def opening(c):
 
 
 @figure("m2-04-three-views-fluorite", size=(FULL, 2.2), kind="three-views",
-        alt="Three panels. Left: a violet stone with eight flat faces, like two pyramids foot to foot. Middle: a cube with 14 calcium ions on corners and faces and 8 fluoride ions inside. Right: the formula CaF2, the edge a = 546.4 pm and the words: calcium makes the stack, fluoride fills all small holes.")
+        alt="Three panels. Left: a violet stone with eight flat faces, like two pyramids foot to foot. Middle: a cube with 14 calcium ions on corners and faces and 8 fluoride ions inside. Right: the formula CaF2, the edge a = 546.3 pm and the words: calcium makes the stack, fluoride fills all small holes.")
 def views(c):
     page(c, FULL, 2.2)
     x = panels(c, (0.05, 4.3, 9.0, W - 0.05), 0.1, 4.95, ("what the hand holds", "what sits in a cell", "what we write"))
@@ -57,7 +57,7 @@ def views(c):
     put(s, TYPES["fluorite"], "balls", r=(0.09, 0.085))
     s.paint()
     c.label((x[2], 3.95), r"\mathrm{CaF_2}", pos="center", size="large")
-    c.label((x[2], 3.15), r"a = 546.4\ \mathrm{pm}", pos="center")
+    c.label((x[2], 3.15), r"a = 546.3\ \mathrm{pm}", pos="center")
     lines(c, x[2], 2.2, ("calcium: a cubic stack",))
     lines(c, x[2], 1.35, ("fluoride: in all", "the small holes"))
 
