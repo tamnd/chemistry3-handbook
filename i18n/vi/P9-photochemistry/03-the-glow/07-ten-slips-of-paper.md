@@ -45,7 +45,7 @@ reviewed_by: ""
 - *(c)* Trong ba con số của bạn, bạn sẽ đổi con số nào để có độ dịch chuyển Stokes lớn hơn? Con số nào không làm thay đổi độ dịch chuyển?
 - *(d)* Bạn thấy gì nếu gấp ở điểm giữa của hai vạch *cao nhất*?
 
-*Những gì chúng tôi tìm được bằng một chương trình.* Đường vào có 20 000, 21 200, 22 400 và 23 600 cm⁻¹. Đường ra có 20 000, 18 800, 17 600 và 16 400. *(a)* Vạch ở 20 000, từ L0 đến U0 và ngược lại. Đó là vạch chung duy nhất, và nó chính là nếp gấp. *(b)* 21 200 và 18 800 cách nhau 2400 cm⁻¹, tức hai bước. Một bước ở lại phía trên và một bước ở lại phía dưới. *(c)* Bước dài hơn hoặc số bước trung bình lớn hơn thì cho độ dịch chuyển lớn hơn. Khoảng cách của hai bậc thấp nhất dời cả hai quang phổ đi cùng nhau. *(d)* Vẫn là nếp gấp ấy, vì hai vạch cao nhất là hai bạn cặp qua gương.
+*Những gì chúng tôi tìm được bằng một chương trình.* Lượt vào có 20 000, 21 200, 22 400 và 23 600 cm⁻¹. Lượt ra có 20 000, 18 800, 17 600 và 16 400. *(a)* Vạch ở 20 000, từ L0 đến U0 và ngược lại. Đó là vạch chung duy nhất, và nó chính là nếp gấp. *(b)* 21 200 và 18 800 cách nhau 2400 cm⁻¹, tức hai bước. Một bước ở lại phía trên và một bước ở lại phía dưới. *(c)* Bước dài hơn hoặc số bước trung bình lớn hơn thì cho độ dịch chuyển lớn hơn. Khoảng cách của hai bậc thấp nhất dời cả hai quang phổ đi cùng nhau. *(d)* Vẫn là nếp gấp ấy, vì hai vạch cao nhất là hai bạn cặp qua gương.
 
 *Điều mà các mảnh giấy giấu đi.* Một chất màu có nhiều loại bước chứ không phải một. Các vạch của nó rộng và nhập vào nhau. Và các hàng xóm của nó cũng nhúc nhích.
 :::
