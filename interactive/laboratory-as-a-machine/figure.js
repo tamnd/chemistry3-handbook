@@ -2,7 +2,7 @@
 chbFigure("laboratory-as-a-machine", (function () {
   var LEFT = [100, 80, 30, 10, 4, 2], BLUE = "#1D4ED8", ORANGE = "#B45309", GREEN = "#0F766E", GREY = "#6B7280";
   var ASK = [["New, and known what it is?", "Mới, và biết rõ là chất gì?"], ["Does it stain a fibre?", "Có nhuộm được sợi không?"], ["Does it hold in washing and light?", "Có bền khi giặt và phơi nắng?"],
-    ["Can the works make it at a price?", "Nhà máy làm được với giá hợp lý?"], ["Will a dyer buy it?", "Thợ nhuộm có mua không?"]];
+    ["Can the works make it at a price?", "Nhà máy làm được với giá hợp lí?"], ["Will a dyer buy it?", "Thợ nhuộm có mua không?"]];
   function ink(kind, hex, more) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + " 76%, var(--ink, #1a1a1a))" + (more ? ";" + more : "") + '"'; }
   /* The place of a substance in the order in which the questions stop it: 0 to 99, spread over the square. */
   function order(i) { return (i * 37 + 11) % 100; }
