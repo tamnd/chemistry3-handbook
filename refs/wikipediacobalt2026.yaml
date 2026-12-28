@@ -1,0 +1,11 @@
+key: wikipediacobalt2026
+type: web
+title: "Cobalt"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cobalt
+accessed: 2026-12-28
+open: true
+note: "Cobalt is hexagonal close packed at room temperature and cubic close packed above an ideal transition temperature of 450 °C. The energy difference is so small that the two stacks grow through each other at random."
+uses:
+  M2/03: "The stack of cobalt and the temperature at which it changes."

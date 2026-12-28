@@ -12,3 +12,4 @@ open: true
 note: Page 68 has the cell of strontium fluoride, which is a cube with an edge of 5.7996 angstroms at 26 degrees Celsius, and that of strontium oxide, 5.1602 angstroms.
 uses:
   I1/02: The size of the strontium ion.
+  M2/03: "The cell of chromium."
