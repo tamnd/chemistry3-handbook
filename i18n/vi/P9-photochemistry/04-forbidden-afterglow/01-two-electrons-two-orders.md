@@ -16,8 +16,8 @@ Một ánh lưu quang trong ba góc nhìn. Bên trái là điều bạn thấy: 
 
 Hãy nhìn electron đã đi lên. Nó để lại một bạn cặp. Vậy bây giờ có hai orbital, mỗi cái có một electron: cái cũ ở dưới và cái mới ở trên. Mỗi electron có một spin, và hai spin có thể đứng theo hai cách.
 
-- *Chúng chỉ ngược chiều nhau.* Đó là singlet, S₁.
-- *Chúng chỉ cùng chiều.* Đó là triplet, T₁.
+- *Chúng chỉ ngược chiều nhau.* Đó là singlet, S₁. Trong các hình, nó còn được ghi là *đơn bội*.
+- *Chúng chỉ cùng chiều.* Đó là triplet, T₁. Trong các hình, nó còn được ghi là *tam bội*.
 
 ::: figure fig:aft-same-orbitals {fig=p9-04-same-orbitals-other-spin width=1 interactive=same-orbitals-other-spin}
 Vẫn hai ô ấy trong ba trạng thái. S₀: cả hai electron ở ô dưới, và spin của chúng phải ngược chiều nhau. S₁: một electron ở trên, hai spin ngược chiều. T₁: *vẫn* hai ô ấy, hai spin bằng nhau. Giữa S₁ và T₁, không electron nào dời sang orbital khác.
