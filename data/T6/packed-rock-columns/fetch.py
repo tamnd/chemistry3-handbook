@@ -4,7 +4,7 @@
 usage:
   python3 -I fetch.py            print the numbers of the lab from extract/
   python3 -I fetch.py --check    the same, for the check of the data folders; no network
-  python3 -I fetch.py FOLDER     get the four files of the source, put them there, and write extract/ again
+  python3 -I fetch.py FOLDER     get the three files of the source, put them there, and write extract/ again
 """
 
 import bisect
@@ -108,7 +108,21 @@ def short(run):
     return [(x, round(at(t, y, x), 2)) for x in times]
 
 
+def checks():
+    """The numbers that the lab prints."""
+    c = curves()
+    for run, tau, mean, sp in (("P22-slow", 9.4, 8.6, 0.68), ("P22-fast", 3.4, 2.5, 0.72)):
+        r, t, y = c[run]
+        m, s = two(t, y)
+        assert round(r["tau"], 1) == tau and round(m, 1) == mean and round(s, 2) == sp, run
+    for run, mean, sp, pe in (("P22-slow", 8.8, 0.63, 1.6), ("P22-fast", 2.5, 0.70, 1.2)):
+        n = short(run)
+        m, s = two([x for x, _ in n], [v for _, v in n])
+        assert round(m, 1) == mean and round(s, 2) == sp and round(peclet(s), 1) == pe, run
+
+
 def main():
+    checks()
     for run, (r, t, y) in curves().items():
         m, s = two(t, y)
         p = peclet(s)
