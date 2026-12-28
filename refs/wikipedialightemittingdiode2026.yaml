@@ -1,0 +1,11 @@
+key: wikipedialightemittingdiode2026
+type: web
+title: "Light-emitting diode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Light-emitting_diode
+accessed: 2026-12-28
+open: true
+note: "Read for the width of the light of red, green and blue diodes, 24 to 27 nm. The sources behind the table were not opened."
+uses:
+  M3/06: "How wide the light of a real diode is."
