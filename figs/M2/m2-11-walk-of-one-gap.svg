@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.73pt" height="205.27pt" viewBox="0 0 366.73 205.27">
 <!-- figure m2-11-walk-of-one-gap from figs/M2/m2-11-steps.py, function one_gap; fig:hop-one-walk -->
-<metadata id="m3-figure">{"name": "m2-11-walk-of-one-gap", "source": "figs/M2/m2-11-steps.py", "function": "one_gap", "labels": ["fig:hop-one-walk"], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "Left, a net of points with six neighbours each, and the path of one empty place after 100 hops. It crosses its own way often and ends near its start. A dashed ring shows ten steps. Right, words: 100 hops, distance from the start 9.2 steps, way itself 100 steps."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-walk-of-one-gap", "source": "figs/M2/m2-11-steps.py", "function": "one_gap", "labels": ["fig:hop-one-walk"], "sha256": "55ed9277ca6eff7e56b9cf38c2ff2fa7f8d853b73a1f3cf6c06a74efdde3db22", "kind": "story", "alt": "Left, a net of points with six neighbours each, and the path of one empty place after 100 hops. It crosses its own way often and ends near its start. A dashed ring shows ten steps. Right, words: 100 hops, distance from the start 9.2 steps, way itself 100 steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

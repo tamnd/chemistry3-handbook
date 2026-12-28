@@ -1,0 +1,14 @@
+key: li2026pentads
+type: article
+authors: [Bin Li, Huashu Li, Zhuo Chen, Hongfan Hu, Yi Zhou, Guoliang Mao, Shixuan Xin]
+title: "The Effects of Preparation Methods and Internal Electron Donors on Ziegler-Natta Catalyst Performance and Polypropylene Properties"
+journal: "Polymers"
+year: 2026
+volume: "18"
+number: "10"
+pages: "1214"
+doi: "10.3390/polym18101214"
+open: true
+note: "Read in part, for Table 3 and the text about it. CC BY 4.0."
+uses:
+  I3/12: "The measured pentads of eight samples of polypropylene from solid titanium catalysts."

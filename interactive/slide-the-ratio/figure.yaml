@@ -2,13 +2,13 @@
 # The table value for 25 °C is used, as on the page. The still picture is figs/B1/b1-14-coin.py, standard-and-real.
 inputs:
   - key: power
-    label: {en: "ATP for one ADP, as a power of ten", vi: "Số ATP trên một ADP, viết theo lũy thừa của mười"}
+    label: {en: "ATP for one ADP, as a power of ten", vi: "Số ATP trên một ADP, viết theo luỹ thừa của mười"}
     min: -7
     max: 3
     step: 0.25
     start: 1.25
   - key: phosphate
-    label: {en: "Phosphate", vi: "Phosphat"}
+    label: {en: "Phosphate", vi: "Phosphate"}
     min: 5
     max: 40
     step: 5
@@ -20,7 +20,7 @@ readout:
     unit: "kJ/mol"
     digits: 1
   - key: away
-    label: {en: "Powers of ten away from the balance", vi: "Cách cân bằng mấy lũy thừa của mười"}
+    label: {en: "Powers of ten away from the balance", vi: "Cách cân bằng mấy luỹ thừa của mười"}
     unit: ""
     digits: 1
 say:

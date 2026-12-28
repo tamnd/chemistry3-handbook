@@ -2,7 +2,7 @@
 title: Solids that flow inside
 ---
 
-Faraday had found more than one such solid. In 1833 he saw that silver sulphide conducts well when it is hot, and loses this again when it cools [@faraday1849]. A metal does the opposite. For eighty years nobody could say what was going on, because nobody could look inside.
+Faraday had found more than one such solid. In 1833 he saw that silver sulfide conducts well when it is hot, and loses this again when it cools [@faraday1849]. A metal does the opposite. For eighty years nobody could say what was going on, because nobody could look inside.
 
 ## A jump at 147 °C {#sec:hop-jump}
 

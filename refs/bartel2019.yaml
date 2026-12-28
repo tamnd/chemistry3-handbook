@@ -14,3 +14,4 @@ open: true
 note: "We read the preprint, arXiv 1801.07700, in parts, and the table of the 576 solids at github.com/CJBartel/perovskite-stability, which has the MIT licence."
 uses:
   M2/13: "The 576 solids with their radii, the limits 0.825 and 1.059, the share of 74 percent that we counted again, and the sentence that fewer than one in ten perovskites is a cube."
+  M2/99: "A line in the list of the data, Appendix H."

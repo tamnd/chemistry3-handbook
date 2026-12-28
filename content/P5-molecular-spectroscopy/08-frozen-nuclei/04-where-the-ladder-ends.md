@@ -36,7 +36,7 @@ $$ \text{step} = \qty{132.5}{cm^{-1}} - \qty{2.041}{cm^{-1}} \times v', $$
 where $v'$ is the number of the upper one of the two levels. It meets zero at $v' = 132.5/2.041 = 64.9$.
 
 *The rest.* The last measured band is $v' = 50$, at 19,689 cm⁻¹. The next step belongs to $v' = 51$, and its bar begins at 50.5. There the line has the height 29.4 cm⁻¹. What is left is a triangle:
-$$ \tfrac12 \times (64.9 - 50.5) \times \qty{29.4}{cm^{-1}} = \qty{212}{cm^{-1}}. $$
+$$ \tfrac12 \times (\qty{64.9}{} - \qty{50.5}{}) \times \qty{29.4}{cm^{-1}} = \qty{212}{cm^{-1}}. $$
 
 *The end.* $19{,}689 + 212 = 19{,}901$ cm⁻¹, which is light of 502.5 nm.
 
@@ -55,7 +55,7 @@ The two valleys of iodine far out. The lower one ends at two atoms in the lowest
 
 ::: example ex:fcp-bond-of-iodine (The bond of iodine)
 *Take away what the excited atom keeps:*
-$$ D_0 = 19{,}901 - 7{,}603 = \qty{12298}{cm^{-1}}. $$
+$$ D_0 = \qty{19901}{} - \qty{7603}{} = \qty{12298}{cm^{-1}}. $$
 *In the unit of the chemist:* 1 cm⁻¹ is 0.0119627 kJ/mol, so $D_0 = \qty{147.1}{kJ.mol^{-1}}$.
 
 *Look back.* The tables of heat give 148.8 kJ/mol at 0 K [@janaf2026]. We are 1 percent too low. The true end of the row is at 20,044 cm⁻¹, and our line stops 143 cm⁻¹ before it. Near the end the steps do not follow the line any more. They get small more slowly, and the ladder has more levels than our 64. Levels up to $v' = 77$ have been measured [@huberherzberg2026].

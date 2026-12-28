@@ -71,10 +71,10 @@ def many(c):
 
 
 @figure("m2-11-far-in-hops-near-in-space", size=(FULL, 1.95), aspect="auto", kind="story",
-        alt="A table for an empty place in salt at 1000 kelvin. After one second: 930 million hops, 37 centimetres of way, 12 micrometres from the start. After one minute: 56 thousand million hops, 22 metres of way, 94 micrometres. After one hour: 3.3 million million hops, 1300 kilometres of way, 0.73 millimetres.")
+        alt="A table for an empty place in salt at 1000 kelvin. After one second: 930 million hops, 37 centimetres of way, 12 micrometres from the start. After one minute: 56 thousand million hops, 22 metres of way, 94 micrometres. After one hour: 3.3 million million hops, 1.3 kilometres of way, 0.73 millimetres.")
 def table_of_ways(c):
     page(c, FULL, 1.95)
-    table(c, 0.5, 4.35, (2.6, 4.6, 2.6, 3.0), (("after", "hops", "length of the way", "from the start"), ("one second", "930 million", "37 cm", "12 µm"), ("one minute", "56 thousand million", "22 m", "94 µm"), ("one hour", "3.3 million million", "1300 km", "0.73 mm")), line=0.85)
+    table(c, 0.5, 4.35, (2.6, 4.6, 2.6, 3.0), (("after", "hops", "length of the way", "from the start"), ("one second", "930 million", "37 cm", "12 µm"), ("one minute", "56 thousand million", "22 m", "94 µm"), ("one hour", "3.3 million million", "1.3 km", "0.73 mm")), line=0.85)
     note(c, 13.35, 0.4, "model: 1000 K, hill of 0.80 eV")
 
 
