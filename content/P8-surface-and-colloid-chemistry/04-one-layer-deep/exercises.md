@@ -37,7 +37,7 @@ In 1891 Agnes Pockels measured a full solution of table salt. The weight that li
 ## Two ideas in each {#sec:lyr-two-ideas}
 
 ::: exercise exr:lyr-strip-stops {level=2 kind=estimation views=true}
-A trough holds clean water at 16 °C with 73.3 mN/m. A strip of paper floats on it and reaches from wall to wall, 5 cm. In front of it lie 30 cm of surface with a very thin film of palmitic acid, 1.2 nm² for each molecule. Now soap is put behind the strip. It takes the tension there down to 40 mN/m and holds it there. (a) Draw the surface in front from above and from the side, before the soap comes. Which state is it? (b) Which force moves the strip in the first moment? (c) The strip runs and pushes the film together. At which film pressure does it stop? (d) Read the area for each molecule at this pressure from @fig:lyr-push-the-barrier. How far has the strip run? (e) More soap is added behind. Does the strip move on?
+A trough holds clean water at 16 °C with 73.3 mN/m. A strip of paper floats on it and reaches from wall to wall, 5 cm. In front of it lie 30 cm of surface with a thin film of palmitic acid, 1.2 nm² for each molecule. Now soap is put behind the strip. It takes the tension there down to 40 mN/m and holds it there. (a) Draw the surface in front from above and from the side, before the soap comes. Which state is it? (b) Which force moves the strip in the first moment? (c) The strip runs and pushes the film together. At which film pressure does it stop? (d) Read the area for each molecule at this pressure from @fig:lyr-push-the-barrier. How far has the strip run? (e) More soap is added behind. Does the strip move on?
 :::
 
 ::: figure fig:lyr-problem-two-errors {fig=p8-04-problem-two-errors width=0.8}
@@ -45,7 +45,7 @@ The ratio that a trough gives, film area divided by cell area, for a skin that i
 :::
 
 ::: exercise exr:lyr-two-errors {level=2 kind=computation views=true}
-Take a cell whose skin is two full layers of fats, with 0.65 nm² for each molecule in the cell. A laboratory takes out the share $f$ of the fats and reads the film at the area $a$ for each molecule. (a) Show that the ratio of film area to cell area is $2fa/(\qty{0.65}{nm^2})$. (b) With $f=0.5$ the laboratory finds a ratio of 2. Which $a$ did it read? Find the point in @fig:lyr-problem-two-errors. (c) The second fault alone is repaired, so $a=\qty{0.65}{nm^2}$. Which ratio comes out, and what would the laboratory have said about the cell? (d) Draw the skin that this laboratory would then believe in, and the true one. (e) Which test shows that $f$ is too small?
+Take a cell whose skin is two full layers of fats, with 0.65 nm² for each molecule in the cell. A laboratory takes out the share $f$ of the fats and reads the film at the area $a$ for each molecule. (a) Show that the ratio of film area to cell area is $2fa/(\qty{0.65}{nm^2})$. (b) With $f=0.5$ the laboratory finds a ratio of 2. Which $a$ did it read? Find the point in @fig:lyr-problem-two-errors. (c) Only the second fault is repaired, so $a=\qty{0.65}{nm^2}$. Which ratio comes out, and what would the laboratory have said about the cell? (d) Draw the skin that this laboratory would then believe in, and the true one. (e) Which test shows that $f$ is too small?
 :::
 
 ::: figure fig:lyr-problem-other-soap {fig=p8-04-problem-other-soap width=0.95}
@@ -77,7 +77,7 @@ A drop of oil lies on a wet road and shows rings of colour. The index of the oil
 :::
 
 ::: exercise exr:lyr-not-black {level=2 kind=computation}
-At a face between two media with the indices $n_1$ and $n_2$ the share $r=(n_1-n_2)/(n_1+n_2)$ of the height of a wave comes back. The share of the light is $r^2$. (a) How much light comes back from bare glass with 1.64? (b) With a coat of a quarter of a wave the two heights are subtracted. How much light comes back with a coat of 1.471? (c) Which index would make the glass quite black, and how do you find it without a computer? (d) What comes back when the coat is half a wave thick?
+At a face between two media with the indices $n_1$ and $n_2$ the share $r=(n_1-n_2)/(n_1+n_2)$ of the height of a wave comes back. The share of the light is $r^2$. (a) How much light comes back from bare glass with 1.64? (b) With a coat of a quarter of a wave the two heights are subtracted. How much light comes back with a coat of 1.471? (c) Which index would make the glass fully black, and how do you find it without a computer? (d) What comes back when the coat is half a wave thick?
 :::
 
 ## Longer ones {#sec:lyr-longer-ones}

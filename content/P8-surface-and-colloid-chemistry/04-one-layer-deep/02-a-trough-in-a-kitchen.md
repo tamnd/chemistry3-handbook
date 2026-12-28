@@ -2,7 +2,7 @@
 title: A trough in a kitchen
 ---
 
-In January 1891 Lord Rayleigh got a letter in German. The writer had no laboratory and no post at a university. She took care of her sick parents (@sec:wim-kitchen). She had heard of his work on water surfaces, and she wrote what she had seen on her own in several years. Rayleigh sent the letter, put into English, to the journal *Nature*, with the words that a German lady had come to valuable results "with very homely appliances" [@pockels1891].
+In January 1891 Lord Rayleigh got a letter in German. The writer had no laboratory and no post at a university. She took care of her sick parents (@sec:wim-kitchen). She had heard of his work on water surfaces, and she wrote what she had seen on her own in several years. Rayleigh sent the letter, put into English, to the journal *Nature*, with the words that a German lady had come to valuable results with the plain tools of a home [@pockels1891].
 
 ::: figure fig:lyr-history-pockels {fig=p8-04-history-pockels width=0.95}
 From a letter to a tool that each surface laboratory has today. Agnes Pockels built her first trough at the age of about 20. In 1932, shortly before she was 70, she became an honorary doctor [@gdchpockels2026].

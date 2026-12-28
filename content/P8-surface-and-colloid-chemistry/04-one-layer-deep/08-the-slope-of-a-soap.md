@@ -56,7 +56,7 @@ Table: Our lines through all 30 values. The error is the standard error of the s
 
 **The window above the kink gives nonsense.** An area of 6 nm² for each molecule would be a flat gas with a film pressure of 0.7 mN/m. The measured film pressure there is 32. So @eq:lyr-gibbs cannot be used in this way there. It asks for the concentration of the single molecules, and above the kink new soap goes somewhere else. Chapter 8 tells where (@sec:mcl-below).
 
-**The error.** The eight points give 0.49 nm² with a standard error of 0.01. The choice of the window adds about 0.02. Our answer is $0.49\pm0.02\ \text{nm}^2$. This leaves out what is wrong with the formula itself. Ions in water feel each other, and so $\ln c$ is not quite what the chemical potential follows. With the usual correction for a dilute salt, the same eight points give 0.47 nm². The factor 2 is a much larger decision: without it the result is half as large.
+**The error.** The eight points give 0.49 nm² with a standard error of 0.01. The choice of the window adds about 0.02. Our answer is $0.49\pm0.02\ \text{nm}^2$. This leaves out what is wrong with the formula itself. Ions in water feel each other, and so the chemical potential does not follow $\ln c$ exactly. With the usual correction for a dilute salt, the same eight points give 0.47 nm². The factor 2 is a much larger decision: without it the result is half as large.
 
 **To the left.** The line meets 72 mN/m at 1.2 mmol/L. Below that it would say that soap water pulls harder than water. So the true curve must bend and come in flat from above. It gets less steep there, and this means a smaller crowd. The surface is not full any more. The table has no value below 4.9 mmol/L, and so it does not show the bend.
 

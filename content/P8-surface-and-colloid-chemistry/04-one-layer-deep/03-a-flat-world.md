@@ -19,7 +19,7 @@ where $a$ is the area for each molecule and $n$ is the amount of the molecules o
 :::
 
 ::: proof
-Let $N$ molecules drift on the area $A$. The temperature is constant. None of them feels another, so the energy of the layer does not depend on the area. The entropy does. Each molecule has a number of places that is proportional to $A$. When the area grows from $A$ to $A+\mathrm{d}A$, the entropy of each molecule grows by $k\,\mathrm{d}A/A$, and that of all of them by $Nk\,\mathrm{d}A/A$. So the free energy changes by
+Let $N$ molecules drift on the area $A$. The temperature is constant. None of them feels another, so the energy of the layer does not depend on the area. The entropy does. The places that a molecule can have are proportional to $A$. When the area grows from $A$ to $A+\mathrm{d}A$, the entropy of each molecule grows by $k\,\mathrm{d}A/A$, and that of all of them by $Nk\,\mathrm{d}A/A$. So the free energy changes by
 $$ \mathrm{d}F = -T\,\mathrm{d}S = -\frac{NkT}{A}\,\mathrm{d}A. $$
 The layer can do the work $\Pi_\mathrm{f}\,\mathrm{d}A$ on the wall while it grows, and this work is $-\mathrm{d}F$. So $\Pi_\mathrm{f} = NkT/A = kT/a$.
 :::

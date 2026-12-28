@@ -16,7 +16,7 @@ Write your guess before you start. The boat runs ______ times. After ten minutes
 The lab from above and from the side. The trace of liquid goes into the notch at the stern. There is one pair of safety glasses for each person, on from the first pouring to the last wipe. A drawing, because nobody has done the lab yet.
 :::
 
-::: lab lab:lyr-boat-that-stops (How often does a boat of paper run?) {kind=home kit=kitchen,pharmacy adult=true level=undergraduate materials="water 2 L, washing-up-liquid 1 mL, paper 3 pieces, tray 1 piece, plastic-cup 1 piece, scissors 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
+::: lab lab:lyr-boat-that-stops (How often does a boat of paper run?) {kind=home kit=kitchen,models,pharmacy adult=true level=undergraduate materials="water 2 L, washing-up-liquid 1 mL, paper 3 pieces, tray 1 piece, plastic-cup 1 piece, scissors 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
 
 Two people take about 45 minutes. One touches the water. The other looks, measures and writes.
 
@@ -43,7 +43,7 @@ Read this first. The liquid irritates the eyes, and water with this liquid makes
 4. Lay a boat on the water, close to one short side, with its point to the other side. Mark the place of the stern with a pencil on a sheet of paper beside the tray.
 5. Dip the corner of a strip into the liquid, and let it drip off into the cup. Touch the water in the notch with this corner, once and for a moment. Measure how far the boat runs.
 6. Bring the boat back with a dry strip. Take a new strip, and do step 5 again. Go on until the boat does not run any more, or until ten strips are used. Write down the way of each run.
-7. Leave the tray alone for ten minutes. Then lay a new, dry boat on the water, and touch once more.
+7. Do not touch the tray for ten minutes. Then lay a new, dry boat on the water, and touch once more.
 8. Empty the tray into the sink, rinse it as in step 2, fill it with new water, and do the first run again with a new boat.
 
 :::

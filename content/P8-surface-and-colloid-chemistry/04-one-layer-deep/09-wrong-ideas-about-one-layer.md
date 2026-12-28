@@ -21,7 +21,7 @@ The idea has a source. A thick sheet of ice does press on waves. On Franklin's p
 ## A lid on the water {#sec:lyr-wrong-lid}
 
 ::: misconception mis:lyr-layer-is-a-lid (A layer of soap lies on the water like a lid)
-*"The soap makes a closed cover, so nothing comes through."* The layer of a soap is a crowd in motion. Its molecules go down and others come up all the time, and only their number stays the same (@fig:lyr-crowd-at-the-top). Water molecules pass between them. In the layer of sodium dodecyl sulfate a chain has more than twice the ground that it needs, so there are gaps everywhere.
+*"The soap makes a closed cover, so nothing comes through."* The layer of a soap is a crowd in motion. Its molecules go down and others come up all the time, and only their number stays the same (@fig:lyr-crowd-at-the-top). Water molecules pass between them. In the layer of sodium dodecyl sulfate a chain has more than twice the ground that it needs, so there are gaps everywhere (@sec:lyr-a-number-for-one-molecule).
 
 *Better:* a full surface is full like a market place, and not like a pot with a lid.
 :::

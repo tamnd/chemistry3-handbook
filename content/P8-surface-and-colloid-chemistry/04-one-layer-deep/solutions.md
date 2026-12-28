@@ -42,7 +42,7 @@ title: Solutions
 ::: answer chk:pulled-by-a-difference
 1. From the middle to both sides. The two outer drops have the higher tension.
 2. From the warm side to the cold side, from left to right.
-3. When a pure liquid dries, what is left is the same liquid. No part of it can get richer in anything, so no difference of tension comes from the drying alone. Only a small one can come from the cooling.
+3. When a pure liquid dries, what is left is the same liquid. No part of it can get richer in anything, so no difference of tension comes from the drying itself. Only a small one can come from the cooling.
 4. A small spot in the middle. The rim moves in and takes the grains along.
 :::
 
@@ -131,7 +131,7 @@ A is stearic acid, B is oleic acid, C is tristearin, and D is triolein. The numb
 ## Two ideas in each
 
 ::: solution exr:lyr-strip-stops
-(a) From above you see islands of standing molecules with wide places between them. From the side there are upright chains in groups and clean water between the groups. With 1.2 nm² for each molecule and 0.21 nm² for a closed layer, the islands cover about a sixth of the surface. It is an island state with a very thin gas, and its pressure is below 0.1 mN/m.
+(a) From above you see islands of standing molecules with wide places between them. From the side there are upright chains in groups and clean water between the groups. With 1.2 nm² for each molecule and 0.21 nm² for a closed layer, the islands cover about a sixth of the surface. It is an island state with a thin gas, and its pressure is below 0.1 mN/m.
 
 (b) $(0.0733-0.040)\times0.050 = \qty{1.7}{mN}$, away from the soap.
 
@@ -141,7 +141,7 @@ A is stearic acid, B is oleic acid, C is tristearin, and D is triolein. The numb
 
 (e) No, not by much. Beyond the kink the tension of soap water hardly falls any more. The other side already pulls with the least that it can.
 
-*Look back.* On quite clean water the strip would run to the wall. A trace of fat, one sixth of a layer, is enough to stop it before.
+*Look back.* On clean water the strip would run to the wall. A trace of fat, one sixth of a layer, is enough to stop it before.
 :::
 
 ::: solution exr:lyr-two-errors
