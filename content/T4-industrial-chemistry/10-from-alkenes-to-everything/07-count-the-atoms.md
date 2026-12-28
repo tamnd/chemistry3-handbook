@@ -6,7 +6,7 @@ title: Count the atoms
 
 Which way is better, the old one or the new one? You can answer a part of this with scissors. Every atom of an equation becomes a card. Then you sort: what goes into the product, and what does not. No substance is used here, only paper.
 
-::: lab lab:ole-count-the-atoms (Count the atoms) {kind=activity kit=kitchen adult=true materials="paper 4 pieces"}
+::: lab lab:ole-count-the-atoms (Count the atoms) {kind=activity kit=kitchen,models adult=true materials="paper 4 pieces, scissors 1 piece"}
 
 ::: figure fig:ole-lab-count-the-atoms {fig=t4-10-lab-count-the-atoms width=1}
 The 17 cards to copy, and the two sheets. On the sheets lies the old way to ethylene oxide, sorted.

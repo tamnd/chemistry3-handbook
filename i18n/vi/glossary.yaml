@@ -10252,6 +10252,21 @@ entries:
     home: T4
     source: choice of this project
     note: "compression, cooling and the columns behind the furnace. No textbook was opened for this term yet"
+  - en: balanced process
+    vi: quá trình cân đối
+    home: T4
+    source: choice of this project
+    note: "the hydrogen chloride of one half feeds the other half, vinyl chloride; cân đối and not cân bằng, which is for equations and equilibria. No textbook was opened for this term yet"
+  - en: straight-to-branched ratio
+    vi: tỉ số thẳng trên nhánh
+    home: T4
+    source: choice of this project
+    note: "written n/iso or l/b in the trade. No textbook was opened for this term yet"
+  - en: metal loss
+    vi: thất thoát kim loại
+    home: T4
+    source: choice of this project
+    note: "the metal of a catalyst that leaves with the product. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
