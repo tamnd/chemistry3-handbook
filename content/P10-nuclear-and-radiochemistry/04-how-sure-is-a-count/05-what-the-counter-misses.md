@@ -61,7 +61,7 @@ The **dead time of a counter** $t_\mathrm{d}$ is the time after a click in which
 1. Let the counter show $R_\mathrm{seen}$ clicks in each second. Then it was blind for $R_\mathrm{seen}\,t_\mathrm{d}$ of this second.
 2. All that it showed came in the rest of the second, $1 - R_\mathrm{seen}\,t_\mathrm{d}$.
 3. So the rays came at the rate
-$$ R_\mathrm{true} = \frac{R_\mathrm{seen}}{1 - R_\mathrm{seen}\,t_\mathrm{d}} . $$ {#eq:sur-dead}
+$$ R_\text{true} = \frac{R_\text{seen}}{1 - R_\text{seen}\,t_\mathrm{d}} . $$ {#eq:sur-dead}
 
 *What it says.* At low rates nothing changes. At high rates the counter lags more and more, and it can never show more than $1/t_\mathrm{d}$.
 :::
