@@ -87,7 +87,7 @@ So take wide functions where the question needs them, and leave them out otherwi
 ::: check chk:bas-star-or-plus
 1. For each task in @fig:bas-check-star say what is missing first: functions for leaning, wide functions, or neither.
 2. You compute the dipole moment of water in 6-31G and in 6-31G\*. In which direction does the star move it? Look into the table of @sec:bas-ladder-energy.
-3. Why does a hydrogen atom alone in space, by HF, gain nothing from functions of the kind p?
+3. Why does a hydrogen atom far from all others, by HF, gain nothing from functions of the kind p?
 :::
 
 ::: figure fig:bas-check-star {fig=q2-03-check-star-or-plus width=1}

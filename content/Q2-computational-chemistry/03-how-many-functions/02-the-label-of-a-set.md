@@ -1,5 +1,5 @@
 ---
-title: Reading the label
+title: The label of a set
 ---
 
 STO-3G, 6-31G\*, cc-pVTZ, aug-cc-pVQZ, def2-TZVP. These look like the names of screws in a catalogue, and they work in the same way. Each letter tells you something, and with a pencil you can turn the name into the number of functions.
@@ -11,7 +11,7 @@ The oxygen atom has electrons in the orbitals 1s, 2s and 2p. The smallest set th
 In such a set each atom has one size and cannot change it. But a hydrogen atom next to an oxygen atom has a tighter cloud than a hydrogen atom next to a carbon atom. So give the shell two functions, a tight one and a wide one. More weight on the tight one, and the cloud shrinks. More weight on the wide one, and it swells.
 
 ::: definition def:bas-zeta (Double zeta, triple zeta) {lean="none: a word for a number of functions"}
-A set has **double zeta** quality if it has two functions for each orbital of the outer shell, and **triple zeta** quality if it has three.
+A set has *double zeta* quality if it has two functions for each orbital of the outer shell, and *triple zeta* quality if it has three.
 :::
 
 Zeta is the letter $\zeta$, the old sign for the width of such a function. The inner shell usually keeps one bundle, because it does nothing in a reaction. Such a set is called *split*: the outer shell is split into parts, and the inner one is not.
@@ -22,9 +22,9 @@ Zeta is the letter $\zeta$, the old sign for the width of such a function. The i
 Two labels, taken apart. Above, 6-31G\* in the way of Pople's group: the numbers are bells. Below, aug-cc-pVTZ in the way of Dunning's group: the letters are words.
 :::
 
-**6-31G\*** counts bells. Before the hyphen stands the inner shell: one bundle of 6 bells. Behind it stands the outer shell: a bundle of 3 bells and a single bell. Two digits mean two functions, so this is double zeta. G is for the bell curves, which are called Gaussians after Gauss. The star adds a set of functions of the next higher kind on each atom except hydrogen and helium. A second star does the same for hydrogen. A plus adds a wide function on each heavy atom, a second plus one on each hydrogen [@wikipediabasis2026].
+**The first label counts bells.** In 6-31G\*, before the hyphen stands the inner shell: one bundle of 6 bells. Behind it stands the outer shell: a bundle of 3 bells and a single bell. Two digits mean two functions, so this is double zeta. G is for the bell curves, which are called Gaussians after Gauss. The star adds a set of functions of the next higher kind on each atom except hydrogen and helium. A second star does the same for hydrogen. A plus adds a wide function on each heavy atom, a second plus one on each hydrogen [@wikipediabasis2026].
 
-**aug-cc-pVTZ** counts shells. The letters cc mean *correlation consistent*: the set is made for methods that treat how the electrons avoid each other. The p is for *polarized*, V for *valence*, which is the outer shell, and TZ for triple zeta. In place of T there can be D, Q, 5 or 6. The word aug, for *augmented*, adds one wide function of each kind on each atom.
+**The second label counts shells.** In aug-cc-pVTZ, the letters cc mean *correlation consistent*: the set is made for methods that treat how the electrons avoid each other. The p is for *polarized*, V for *valence*, which is the outer shell, and TZ for triple zeta. In place of T there can be D, Q, 5 or 6. The word aug, for *augmented*, adds one wide function of each kind on each atom.
 
 What do the stars and the wide functions do? @sec:bas-leaning tells you. Here we only count them.
 

@@ -24,7 +24,7 @@ Helgaker, Klopper, Koch and Noga studied this for water in 1997 [@helgaker1997].
 *Step 1. Write both rungs.* With $E_X$ on the lower rung and $E_{X+1}$ on the next one,
 $$ E_X = E_\infty + \frac{A}{X^3}, \qquad E_{X+1} = E_\infty + \frac{A}{(X+1)^3}. $$
 
-*Step 2. Multiply each line by its cube.* Then $A$ stands alone in both:
+*Step 2. Multiply each line by its cube.* Then $A$ has no factor in both:
 $$ X^3E_X = X^3E_\infty + A, \qquad (X+1)^3E_{X+1} = (X+1)^3E_\infty + A. $$
 
 *Step 3. Subtract and divide.* $A$ is gone:

@@ -8,7 +8,7 @@ The orbital of a molecule is a curve in space without a formula. How do you give
 
 For the photograph the pieces are squares, and the number of a square is its shade. For an orbital the pieces are functions, and the number of a function is its weight in the sum:
 $$ \psi(\mathbf r) = c_1\chi_1(\mathbf r) + c_2\chi_2(\mathbf r) + \dots + c_K\chi_K(\mathbf r). $$ {#eq:bas-sum}
-The functions $\chi_1$ to $\chi_K$ are the **basis set** (@def:scf-basis-set). They are chosen before the calculation begins, and they do not change in it. The program looks for the weights. This turns a search among all curves into a search for $K$ numbers for each orbital, and that is work for a matrix.
+The functions $\chi_1$ to $\chi_K$ are the [[basis-set]] (@def:scf-basis-set). They are chosen before the calculation begins, and they do not change in it. The program looks for the weights. This turns a search among all curves into a search for $K$ numbers for each orbital, and that is work for a matrix.
 
 Squares would be poor pieces for a molecule. Near an oxygen nucleus the cloud changes within a few hundredths of an ångström, and you would need billions of them. It is better to take pieces that have nearly the right shape already. An electron near an atom of a molecule looks much like an electron of the free atom. So we put some functions on each atom that look like the shells of this atom, and we let the sum do the rest.
 
@@ -65,16 +65,16 @@ Is this a disaster? It depends on the question again. The energy hardly notices,
 Three bells for each function is a lot of bells. Does the computer have to find a weight for each? No. The weights inside such a sum were found once for the atom and stay fixed.
 
 ::: definition def:bas-contracted (Contracted function) {lean="none: a word for a fixed sum"}
-A **contracted function** is a sum of bell curves on one nucleus whose exponents and weights are fixed before the calculation. It counts as one function.
+A *contracted function* is a sum of bell curves on one nucleus whose exponents and weights are fixed before the calculation. It counts as one function.
 :::
 
-The bells in such a bundle are called **primitive** functions. The number $K$ that sets the price counts the bundles.
+The bells in such a bundle are called *primitive* functions. The number $K$ that sets the price counts the bundles.
 
 ::: figure fig:bas-bundle {fig=q2-03-bells-in-a-bundle width=1}
 A bundle in the set 6-31G: the innermost function of oxygen. Six bells with fixed weights are tied together, and the program turns one knob for all of them. The numbers are the exponents.
 :::
 
-@fig:bas-bundle shows why one does this. The electrons next to an oxygen nucleus need very narrow bells. But they do almost the same in every molecule. So their bells are tied together once and for all. The outer electrons make the bonds, and their bells stay free.
+@fig:bas-bundle shows why one does this. The electrons next to an oxygen nucleus need narrow bells. But they do almost the same in every molecule. So their bells are tied together once and for all. The outer electrons make the bonds, and their bells stay free.
 
 What do you save? Not the integrals over the bells: these have to be computed, all of them. You save in the matrices, where each entry stands for two bundles, and in every step that starts from the orbitals.
 

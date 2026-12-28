@@ -120,7 +120,7 @@ title: Solutions
 :::
 
 ::: solution exr:bas-one-rises-one-falls
-*(a)* In the drawing the old path is a line in a wider landscape. The lowest point of the landscape cannot be higher than the lowest point of the line, because the line belongs to it.
+*(a)* In the drawing the old path is a line in a wider country with hills. The lowest point of the country cannot be higher than the lowest point of the line, because the line belongs to it.
 
 *(b)* For example: "I choose the shades of the squares so that the picture comes as near to the cup as possible. With more squares I can always do as well as before. But the height of the cup in my picture was never what I optimized. It may be right with few squares by accident and worse with more."
 

@@ -21,7 +21,7 @@ The table has five results for one water molecule by HF in nine sets. The energy
 3. **Draw.** Put the number of functions across, on a scale with equal steps for equal factors. Draw the five distances in five small graphs under each other.
 4. **Choose.** Find the smallest set for each of three tasks: a bond length to 0.5 pm, a dipole moment to 0.05 D, a wavenumber to 20 cm⁻¹.
 5. **Look for luck.** Is there a small set that meets one task and fails with the next larger set? Would you trust it?
-6. **Write one sentence** for a report: name the task, the set, and how far the next step moved the number.
+6. Write one sentence for a report: name the task, the set, and how far the next step moved the number.
 
 :::
 

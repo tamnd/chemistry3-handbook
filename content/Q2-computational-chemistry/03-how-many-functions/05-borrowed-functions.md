@@ -2,7 +2,7 @@
 title: Borrowed functions
 ---
 
-Two water molecules hold on to each other with a hydrogen bond. How strongly? The recipe seems easy: compute the pair, compute each molecule alone, and subtract. In a small set this recipe gives a bond that is too strong, and the reason is a loan.
+Two water molecules hold on to each other with a hydrogen bond. How strongly? The recipe seems easy: compute the pair, compute each molecule by itself, and subtract. In a small set this recipe gives a bond that is too strong, and the reason is a loan.
 
 ## Two workers and their tools {#sec:bas-loan}
 
@@ -12,7 +12,7 @@ Two workers repair bicycles in two different streets. Each has only half of the 
 Two workers with few tools. In one room each of them uses the box of the other. Their work gets better, and it has nothing to do with how well they like each other.
 :::
 
-Two molecules in a small set do the same. Alone, molecule A has only its own functions, and its energy is too high. In the pair the functions of B lie next to it. The electrons of A use them too, and the energy of A falls. The program adds this gain to the bond, although it has nothing to do with the bond.
+Two molecules in a small set do the same. By itself, molecule A has only its own functions, and its energy is too high. In the pair the functions of B lie next to it. The electrons of A use them too, and the energy of A falls. The program adds this gain to the bond, although it has nothing to do with the bond.
 
 ::: definition def:bas-bsse (Basis set superposition error) {concept=basis-set-superposition-error lean="none: a word for an error of a calculation"}
 The **basis set superposition error** is the part of a computed binding energy that comes from one molecule using the functions of the other.
@@ -26,7 +26,7 @@ The pair of water molecules for this section. The molecule on the left gives the
 
 ## Ghosts {#sec:bas-ghosts}
 
-How do you measure the loan? Let each molecule borrow, also when it is alone. Take molecule A and put the functions of B beside it, at the places where the atoms of B were. But put no nuclei there and no electrons. The program calls such an atom without anything but functions a *ghost*.
+How do you measure the loan? Let each molecule borrow, also when the other one is not there. Take molecule A and put the functions of B beside it, at the places where the atoms of B were. But put no nuclei there and no electrons. The program calls such an atom without anything but functions a *ghost*.
 
 ::: figure fig:bas-ghosts {fig=q2-03-ghost-atoms width=1}
 Three runs with the same functions. Left: the pair. Middle: the first molecule with the functions of the second. Right: the second with the functions of the first. The empty rings are ghosts: functions and nothing else.
@@ -54,7 +54,7 @@ The energy of the pair of water molecules by MP2 in eight sets, against the numb
 
 You would expect that the corrected number is the better one. Look at @fig:bas-with-without again. {{HALFTEXT}}
 
-There are two errors in a small set, and only one of them is the loan. The other one is that the set cannot describe the attraction well. For this the clouds must lean toward each other, and it takes functions that lean and reach out. This error makes the pair too *weak*. The plain recipe has both errors, and they work against each other. The correction removes one of them, and the other is left alone.
+There are two errors in a small set, and only one of them is the loan. The other one is that the set cannot describe the attraction well. For this the clouds must lean toward each other, and it takes functions that lean and reach out. This error makes the pair too *weak*. The plain recipe has both errors, and they work against each other. The correction removes one of them, and the other one stays.
 
 ::: figure fig:bas-half {fig=q2-03-half-is-often-better width=1}
 The mean of the two sums, half of the loan taken off. The same runs as in @fig:bas-with-without.
