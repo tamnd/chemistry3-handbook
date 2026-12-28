@@ -2,7 +2,7 @@
 
 | File | Source | Book reference |
 | --- | --- | --- |
-| `extract/signs.csv` | K. Mansouri, T. Ringsted, D. Ballabio, R. Todeschini and V. Consonni, "Quantitative Structure-Activity Relationship Models for Ready Biodegradability of Chemicals", *Journal of Chemical Information and Modeling* 53 (2013) 867, <https://doi.org/10.1021/ci4000213>; the set "QSAR biodegradation", UCI Machine Learning Repository, <https://doi.org/10.24432/C5TG7J> | `mansouri2013`, `ucibiodeg2013` |
+| `extract/signs.csv` | K. Mansouri, T. Ringsted, D. Ballabio, R. Todeschini and V. Consonni, "Quantitative Structure-Activity Relationship Models for Ready Biodegradability of Chemicals", *Journal of Chemical Information and Modeling* 53 (2013) 867, <https://doi.org/10.1021/ci4000213>; the set "QSAR biodegradation", UCI Machine Learning Repository, <https://doi.org/10.24432/C5H60M> | `mansouri2013`, `ucibiodeg2013` |
 
 ## What the columns hold
 
