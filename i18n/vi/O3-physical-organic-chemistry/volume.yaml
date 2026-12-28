@@ -1,0 +1,34 @@
+code: O3
+title: Hoá lí hữu cơ
+description: >-
+  Chưa ai nhìn thấy phần lớn những mũi tên mà bạn đã vẽ trong hai tập đầu của kệ sách này. Tập này hỏi vì sao ta dám vẽ chúng. Một cơ chế là một mô hình, và nó đáng giá đúng bằng những gì nó cấm. Vì vậy trong mỗi chương, trước hết bạn nói điều gì sẽ chứng tỏ bạn sai, rồi bạn mới nhìn: nhìn một độ dốc, một tỉ số của hai tốc độ, một nguyên tử nặng xuất hiện nhầm chỗ. Bạn vẽ một đường thẳng qua chín ester, và nó cho bạn biết điện tích nào lớn lên trong giai đoạn chậm. Từ dao động của một liên kết, bạn tính ra vì sao một nguyên tử hydrogen nặng làm một phản ứng chậm đi bảy lần. Bạn thấy vì sao hình dạng mà một phân tử thích nhất có thể không nói gì về sản phẩm của nó, và vì sao một ngọn đồi không phải lúc nào cũng quyết định những gì đến sau nó. Cuối cùng bạn theo một cuộc tranh luận qua sáu mươi năm, và ở mỗi mốc thời gian, bạn nói lúc ấy người ta đã biết gì.
+slug: physical-organic-chemistry
+level: undergraduate
+year: 3
+budget: 686                      # các chương 582, phần đầu sách 16, phần cuối sách 28, lời giải 58 và bảng tra 2, tất cả đếm trong một bản nháp đã dựng
+prerequisites: [O2, P4]
+math3: []
+phys3: []
+cas: [22]
+units: SI
+lean_lib: O3
+status: draft                    # chương nào cũng đã có thư mục, nhưng chưa có người nào làm thử các bài thực hành; bỏ dòng này khi phát hành
+chapters:
+  - 01-what-counts-as-evidence
+  - 02-bond-energies-and-strain
+  - 03-conformation-and-hyperconjugation
+  - 04-acidity-in-any-solvent
+  - 05-rate-laws-and-hidden-steps
+  - 06-transition-states
+  - 07-the-hammett-equation
+  - 08-isotopes-as-spies
+  - 09-the-curtin-hammett-principle
+  - 10-nucleophiles-on-one-scale
+  - 11-solvents-and-ion-pairs
+  - 12-catalysis-by-acids-bases-and-neighbours
+  - 13-dynamics-beyond-the-hill
+  - 14-a-case-in-full
+source: content/O3-physical-organic-chemistry/volume.yaml
+source_hash: 3163b824
+translator: agent:vi-2026-12
+reviewed_by: ""
