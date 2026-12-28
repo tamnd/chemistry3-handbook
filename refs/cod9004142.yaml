@@ -1,0 +1,11 @@
+key: cod9004142
+type: web
+title: "Crystallography Open Database, entry 9004142: rutile, TiO2, at 300 °C"
+publisher: Crystallography Open Database
+year: 1979
+url: https://www.crystallography.net/cod/9004142.html
+accessed: 2026-12-28
+open: true
+note: "P 42/m n m, a = 4.603 Å, c = 2.966 Å, oxygen at x = y = 0.3045. The paper is the same as for the entry 9004141. The file may be used if the paper is named."
+uses:
+  M2/02: "A second record of rutile, for the problem with three records."
