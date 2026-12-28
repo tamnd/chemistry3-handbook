@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure p6-14-lab-factor-sheet from figs/P6/p6-14-lab-factor-sheet.py, function f; fig:top-factor-sheet -->
-<metadata id="m3-figure">{"name": "p6-14-lab-factor-sheet", "source": "figs/P6/p6-14-lab-factor-sheet.py", "function": "f", "labels": ["fig:top-factor-sheet"], "sha256": "5f48b25c9a4cdcabee8e55239704c5f285571bc63fb3aea98ff226e430816728", "kind": "graph", "sidecar": "c64d1f92bd942094bda52a3d5afd434c2f7f902e0d2a5013497eee91e9221b1d", "alt": "Squared paper with the logarithm of the rate constant from minus 16 to 30 against 1000/T from 0 to 2. Nine filled dots stand between 1.28 and 1.80. The left part up to 1.2 is empty."}</metadata>
+<metadata id="m3-figure">{"name": "p6-14-lab-factor-sheet", "source": "figs/P6/p6-14-lab-factor-sheet.py", "function": "f", "labels": ["fig:top-factor-sheet"], "sha256": "5f48b25c9a4cdcabee8e55239704c5f285571bc63fb3aea98ff226e430816728", "kind": "graph", "sidecar": "c5f2a0e0b0eaef28485a284f403d8651e6f4bb80d7b64dacbec193dc16fd5513", "alt": "Squared paper with the logarithm of the rate constant from minus 16 to 30 against 1000/T from 0 to 2. Nine filled dots stand between 1.28 and 1.80. The left part up to 1.2 is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

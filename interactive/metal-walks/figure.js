@@ -32,7 +32,7 @@ chbFigure("metal-walks", (function () {
         a = C[n]; p = [a[0], 92];
         out += line(p, a, 3, METAL) + ball(p, 21, "M", METAL);
         out += '<circle cx="' + (p[0] + 46) + '" cy="77" r="13" fill="none" stroke-width="2" stroke-dasharray="4 4" ' + ink("stroke", HOLE) + "/>" + text(p[0] + 46, 54, vi ? "tr\u1ed1ng" : "empty");
-        out += text(W / 2, 28, (vi ? "kim lo\u1ea1i \u1edf cacbon " : "metal on carbon ") + (n + 1), ' font-weight="700"');
+        out += text(W / 2, 28, (vi ? "kim lo\u1ea1i \u1edf carbon " : "metal on carbon ") + (n + 1), ' font-weight="700"');
       }
       for (i = 0; i < 6; i++) out += text(C[i][0], 238, String(i + 1));
       return out;

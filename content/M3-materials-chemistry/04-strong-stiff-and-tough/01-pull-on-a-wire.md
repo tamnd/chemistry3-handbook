@@ -19,7 +19,7 @@ We take $A$ as it was before the pull. A pull counts as positive and a push as n
 The unit is the pascal, as for a pressure. In this chapter we meet megapascals all the time, and it helps to have a picture for them: *one megapascal is one newton on each square millimetre*. An apple of 100 g, hung on a thread of one square millimetre, makes about 1 MPa.
 
 ::: figure fig:tou-force-to-stress {fig=m3-04-force-to-stress width=1 interactive=tou-force-to-stress}
-The same load on two wires. The right one has twice the width and four times the area, so each square millimetre bears a quarter. On screen you can change the load and the width.
+The same load on two wires. The right one has twice the width and four times the area, so each square millimetre bears a quarter. Each blue dot stands for an equal piece of the cross section, and a larger dot means a larger stress. On screen you can change the load and the width.
 :::
 
 Did you see the trap in @fig:tou-force-to-stress? Twice as wide is not twice as strong. It is four times, because the area goes with the square of the width.
@@ -98,6 +98,8 @@ Real crystals do not have simple cubes, and an atom also feels its second neighb
 ::: figure fig:tou-ladder-of-moduli {fig=m3-04-ladder-of-moduli width=1}
 Young's modulus of twelve materials. Each step to the right is a factor of ten. Data from [@wikipediayoungsmodulus2026], and for the rubber our own reading of a measured curve [@holthusen2026].
 :::
+
+Take the places on this ladder as an orientation. They come from one table in an encyclopedia, and another sample or another treatment can move a dot a little. For the steps between the groups this does not matter.
 
 @fig:tou-ladder-of-moduli goes from rubber to diamond, and the last is a million times stiffer than the first. The groups lie as the bonds let you expect. In polymers the chains hold each other by weak forces only. Metals share their electrons. In diamond each atom is held by four strong bonds.
 

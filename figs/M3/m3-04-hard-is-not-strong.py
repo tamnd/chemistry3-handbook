@@ -11,7 +11,7 @@ H = 3.0
 
 
 @figure("m3-04-hard-is-not-strong", size=(FULL, H), aspect="auto", kind="drawing",
-        alt="Left a point that scratches a plate, and the order by hardness on the scale of Mohs: glass 5.5 at the top, steel 4 to 4.5, copper 2.5 to 3. Right a bar that is pulled, and the order by tensile strength: steel 405 to 486 megapascals, copper 209 to 260, glass 41 at the bottom. Lines join the same materials, and the line of glass goes from the top on the left to the bottom on the right.")
+        alt="Left a point that scratches a plate, and the order by hardness on the scale of Mohs: glass 5.5 at the top, steel 4 to 4.5, copper 2.5 to 3. Right a bar that is pulled, and the order by tensile strength: steel 394 to 486 megapascals, copper 209 to 260, glass 41 at the bottom. Lines join the same materials, and the line of glass goes from the top on the left to the bottom on the right.")
 def hard(c):
     page(c, FULL, H)
     # the scratch
@@ -28,7 +28,7 @@ def hard(c):
     # the two orders
     words(c, 4.9, 6.95, r"\textbf{by hardness}")
     words(c, 9.6, 6.95, r"\textbf{by strength}")
-    rows = {"glass": (5.7, 1.7, CERAMIC, "5.5", "41 MPa"), "steel": (3.7, 5.7, METAL, "4 to 4.5", "405 to 486 MPa"), "copper": (1.7, 3.7, "#7C2D12", "2.5 to 3", "209 to 260 MPa")}
+    rows = {"glass": (5.7, 1.7, CERAMIC, "5.5", "41 MPa"), "steel": (3.7, 5.7, METAL, "4 to 4.5", "394 to 486 MPa"), "copper": (1.7, 3.7, "#7C2D12", "2.5 to 3", "209 to 260 MPa")}
     for name, (a, b, colour, hardness, strength) in rows.items():
         for x, y, t in ((4.9, a, hardness), (9.6, b, strength)):
             c.rounded_rect(x - 1.25, y - 0.55, x + 1.25, y + 0.55, 0.12, color=colour, width=1.1, fill=tint(colour, 0.88))

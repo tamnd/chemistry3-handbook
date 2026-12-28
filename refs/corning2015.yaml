@@ -1,0 +1,11 @@
+key: corning2015
+type: web
+title: "Corning HPFS 7979, 7980, 8655 Fused Silica: Optical Materials Product Information"
+publisher: "Corning Incorporated"
+year: 2015
+url: https://www.corning.com/media/worldwide/csm/documents/HPFS_Product_Brochure_All_Grades_2015_07_21.pdf
+accessed: 2026-12-28
+open: true
+note: "The tables of properties were read."
+uses:
+  M3/10: "Heat, conductivity, expansion, modulus and softening point of fused silica."

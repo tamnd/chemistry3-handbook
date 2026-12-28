@@ -1,0 +1,13 @@
+key: zhu2001
+type: report
+authors: ["Dongming Zhu", "Narottam P. Bansal", "Kang N. Lee", "Robert A. Miller"]
+title: "Thermal Conductivity of Ceramic Thermal Barrier and Environmental Barrier Coating Materials"
+publisher: "NASA Glenn Research Center"
+number: "NASA/TM-2001-211122"
+year: 2001
+url: https://ntrs.nasa.gov/api/citations/20010090716/downloads/20010090716.pdf
+accessed: 2026-12-28
+open: true
+note: "The text and the tables were read."
+uses:
+  M3/10: "The conductivity of a sprayed coat of zirconia, new and after twenty hours, and of a dense piece."

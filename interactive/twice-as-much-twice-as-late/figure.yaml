@@ -2,7 +2,7 @@
 # The dashed curve is the oil with 1 mmol/L and 2 nmol/(L s). The still picture is figs/E3/e3-07-twice-as-much-twice-as-late.py.
 inputs:
   - key: guard
-    label: {en: "Antioxidant at the start, mmol/L", vi: "Chất chống oxi hóa lúc đầu, mmol/L"}
+    label: {en: "Antioxidant at the start, mmol/L", vi: "Chất chống oxi hoá lúc đầu, mmol/L"}
     min: 0
     max: 2
     step: 0.1
@@ -23,13 +23,13 @@ readout:
 say:
   none:
     en: "No antioxidant: the oil runs from the first hour on."
-    vi: "Không có chất chống oxi hóa: dầu bị oxi hóa ngay từ giờ đầu tiên."
+    vi: "Không có chất chống oxi hoá: dầu bị oxi hoá ngay từ giờ đầu tiên."
   same:
     en: "This is the dashed curve. Change one thing at a time."
     vi: "Đây chính là đường nét đứt. Hãy thay đổi từng yếu tố một."
   parallel:
     en: "More or less antioxidant moves the curve. The steep part keeps its slope."
-    vi: "Thêm hay bớt chất chống oxi hóa chỉ dời đường cong. Độ dốc của phần dốc giữ nguyên."
+    vi: "Thêm hay bớt chất chống oxi hoá chỉ dời đường cong. Độ dốc của phần dốc giữ nguyên."
   starts:
     en: "Other starts change both: the lag, and the slope of the steep part."
     vi: "Tốc độ khơi mào khác làm thay đổi cả hai: thời gian trễ và độ dốc của phần dốc."

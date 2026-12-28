@@ -54,7 +54,7 @@ say:
     vi: "Một nửa số hốc nhỏ đã được lấp, và không có hai hốc đã lấp nào kề nhau: sphalerit, ZnS."
   lithia:
     en: "All small holes are filled: two guests for each ball. This is lithium oxide, Li₂O."
-    vi: "Mọi hốc nhỏ đã được lấp: mỗi quả cầu hai khách. Đây là liti oxit, Li₂O."
+    vi: "Mọi hốc nhỏ đã được lấp: mỗi quả cầu hai khách. Đây là lithium oxide, Li₂O."
 checks:
   - in: {kind: 1, fill: 0, turn: 14, tilt: 27}
     out: {guests: 0, share: 0, space: 74.0480489693, say: empty}

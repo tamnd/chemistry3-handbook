@@ -3,7 +3,7 @@
 # The still picture is figs/M1/m1-09-drift-of-the-mix.py.
 inputs:
   - key: part
-    label: {en: "Conversion, percent of all monomer", vi: "Độ chuyển hóa, phần trăm của toàn bộ monome"}
+    label: {en: "Conversion, percent of all monomer", vi: "Độ chuyển hoá, phần trăm của toàn bộ monomer"}
     min: 0
     max: 95
     step: 5

@@ -15,7 +15,7 @@ chbFigure("twn-price-turns-a-route", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', x = X(v.p);
-      out += text(8, 18, vi ? "euro cho một tấn amoniac" : "euros for a tonne of ammonia", "start");
+      out += text(8, 18, vi ? "euro cho một tấn ammonia" : "euros for a tonne of ammonia", "start");
       out += box(270, 9, 11, 11, WATER) + text(286, 19, vi ? "từ nước" : "from water", "start") + box(270, 25, 11, 11, GAS) + text(286, 35, vi ? "từ khí" : "from gas", "start");
       [0, 200, 400, 600, 800, 1000].forEach(function (k) { out += '<line class="grid" x1="' + L + '" y1="' + Y(k).toFixed(1) + '" x2="' + R + '" y2="' + Y(k).toFixed(1) + '"/>' + text(L - 6, Y(k) + 4, String(k), "end"); });
       [0, 50, 100, 150, 200, 250].forEach(function (p) { out += text(p === 250 ? R - 10 : X(p), FOOT + 16, String(p)); });
@@ -24,7 +24,7 @@ chbFigure("twn-price-turns-a-route", (function () {
       out += '<line class="ref" x1="' + x.toFixed(1) + '" y1="' + FOOT + '" x2="' + x.toFixed(1) + '" y2="' + TOP + '"/>';
       out += '<circle cx="' + x.toFixed(1) + '" cy="' + Y(m.gas).toFixed(1) + '" r="5.5" fill="' + GAS + '"/><circle cx="' + x.toFixed(1) + '" cy="' + Y(m.water).toFixed(1) + '" r="5.5" fill="' + WATER + '"/>';
       if (m.turn > 0 && m.turn <= 250) out += box(X(m.turn) - 4, Y(m.water) - 4, 8, 8, "none", 'class="ref" stroke-width="2"');
-      return out + text((L + R) / 2, FOOT + 38, vi ? "euro cho một tấn cacbon đioxit" : "euros for a tonne of carbon dioxide");
+      return out + text((L + R) / 2, FOOT + 38, vi ? "euro cho một tấn carbon dioxide" : "euros for a tonne of carbon dioxide");
     },
   };
 })());

@@ -1,0 +1,48 @@
+# Q2, chapter 4. The walk that learns, from (-1.00, 0.80), and its guess of the curvatures after each step. The numbers of the guess are those of
+# data/Q2/muller-brown/extract/guesses.csv. The model gives the two main curvatures of the guess and the angle between its long direction and that of
+# the true valley (true table 2241.1, -1828.8, 2237.6; main curvatures 410.5 and 4068.2). A circle has no long direction, so the angle is
+# given as 0 at the start. The still picture is figs/Q2/q2-04-learn-the-bowl.py.
+inputs:
+  - key: step
+    label: {en: "Steps made", vi: "Số bước đã đi"}
+    min: 0
+    max: 8
+    step: 1
+    start: 0
+readout:
+  - key: soft
+    label: {en: "Guessed curvature, soft direction (true: 410.5)", vi: "Độ cong phỏng đoán, hướng mềm (thật: 410,5)"}
+    unit: ""
+    digits: 0
+  - key: stiff
+    label: {en: "Guessed curvature, stiff direction (true: 4068.2)", vi: "Độ cong phỏng đoán, hướng cứng (thật: 4068,2)"}
+    unit: ""
+    digits: 0
+  - key: "off"
+    label: {en: "Angle to the true valley", vi: "Góc lệch so với thung lũng thật"}
+    unit: "°"
+    digits: 1
+say:
+  circle:
+    en: "Before the first step the guess is a circle. It knows no direction."
+    vi: "Trước bước đầu tiên, phỏng đoán là một hình tròn. Nó chưa biết hướng nào."
+  learning:
+    en: "The guess is longer now, but its form or its direction is still wrong."
+    vi: "Phỏng đoán đã dài ra, nhưng hình dạng hoặc hướng của nó vẫn sai."
+  fits:
+    en: "The guess lies in the true valley. The next step goes to the lowest place."
+    vi: "Phỏng đoán đã nằm khớp trong thung lũng thật. Bước tiếp theo đi tới chỗ thấp nhất."
+# The numbers of the checks were computed from the table with numpy.
+checks:
+  - in: {step: 0}
+    out: {soft: 1000.0, stiff: 1000.0, "off": 0.0, say: circle}
+  - in: {step: 1}
+    out: {soft: 350.8224507685954, stiff: 2229.5775492314046, "off": 33.62957686744086, say: learning}
+  - in: {step: 3}
+    out: {soft: 134.6173288338591, stiff: 3505.282671166141, "off": 2.8255407036421007, say: learning}
+  - in: {step: 5}
+    out: {soft: 349.9557421868436, stiff: 3676.6442578131564, "off": 1.357860887977429, say: learning}
+  - in: {step: 7}
+    out: {soft: 408.2557811305725, stiff: 3530.0442188694274, "off": 0.28735556230262604, say: fits}
+  - in: {step: 8}
+    out: {soft: 404.539647910873, stiff: 4058.1603520891267, "off": 0.12385746725878641, say: fits}

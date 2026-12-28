@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-05-check-which-family from figs/I3/i3-05-carbenes.py, function which; fig:mca-check-family -->
-<metadata id="m3-figure">{"name": "i3-05-check-which-family", "source": "figs/I3/i3-05-carbenes.py", "function": "which", "labels": ["fig:mca-check-family"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "structure", "alt": "1: tungsten with five carbon monoxide and a double line to a carbon with OCH3 and a ring of benzene. 2: titanium with two Cp and a double line to CH2. 3: osmium with two PPh3, NO, Cl and a double line to CH2."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-check-which-family", "source": "figs/I3/i3-05-carbenes.py", "function": "which", "labels": ["fig:mca-check-family"], "sha256": "973ec31a110496c0757d16e24f6736a69aec1c46c29538f160466f226dceafb9", "kind": "structure", "alt": "1: tungsten with five carbon monoxide and a double line to a carbon with OCH3 and a ring of benzene. 2: titanium with two Cp and a double line to CH2. 3: osmium with two PPh3, NO, Cl and a double line to CH2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -143,12 +143,12 @@ In one of the first three the double line says least. Which one, and why?
 :::
 
 ::: exercise exr:mca-lead-question {level=3 kind=context}
-**The weak bond that was sold.** The mean bond in $\ce{Pb(CH3)4}$ has 160 kJ/mol. In $\ce{Si(CH3)4}$ it has about 330. Tetraethyllead was in petrol from the 1920s. Japan ended it for road cars in 1986, the USA in 1996, the European Union in 2000 and Algeria, as the last country, in 2021 [@wikipediatetraethyllead2026].
+**The weak bond that was sold.** The mean bond in $\ce{Pb(CH3)4}$ has 160 kJ/mol. In $\ce{Si(CH3)4}$ it has about 330. Tetraethyllead was in petrol from the 1920s. Japan ended it for road cars in 1986, the USA in 1996, the European Union in 2000 and Algeria, as the last country, in 2021 [@wikipediatetraethyllead2026; @umeda2022].
 
 1. Why does lead do what was asked for in an engine, and silicon not?
 2. Which of the arguments of this chapter does *not* apply to lead, and why is the old sentence right here?
 3. How many years lie between the first and the last date?
-4. The harm of lead was known when the sale began, and 17 workers died in the first years. Write down three questions that a chemist in the firm could have asked, and to whom.
+4. The harm of lead was known when the sale began, and workers died of it in the first years. Write down three questions that a chemist in the firm could have asked, and to whom.
 5. Is "the bond is weak" an excuse, a cause or neither? Give your opinion in five sentences.
 :::
 

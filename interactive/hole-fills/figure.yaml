@@ -34,7 +34,7 @@ say:
     vi: "Cùng một áp suất mà có hai câu trả lời. Trên đường lên lỗ vẫn mở, trên đường xuống lỗ vẫn đầy."
   full:
     en: "The hole is full on both ways, although the vapour outside is not yet at its full pressure."
-    vi: "Lỗ đầy trên cả hai đường, dù hơi bên ngoài chưa tới áp suất bão hòa."
+    vi: "Lỗ đầy trên cả hai đường, dù hơi bên ngoài chưa tới áp suất bão hoà."
 checks:
   - in: {d: 10, x: 0.7}
     out: {t: 0.853563292, up: 0.881900960, down: 0.789023185, filled: 31.228250497, kept: 31.228250497, say: open}
