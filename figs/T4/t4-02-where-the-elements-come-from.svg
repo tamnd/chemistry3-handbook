@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.19pt" height="208.87pt" viewBox="0 0 371.19 208.87">
-<!-- figure t4-02-where-the-elements-come-from from figs/T4/t4-02-where-the-elements-come-from.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-where-the-elements-come-from", "source": "figs/T4/t4-02-where-the-elements-come-from.py", "function": "views", "labels": [], "sha256": "88a8b5fe93efb1c5c71e5a0675e32aa71ff0cbadaaa551aab601238636ec6d8c", "kind": "periodic-table", "alt": "The first five periods of the periodic table. Coloured are twenty-one elements of a kitchen. Nitrogen and oxygen come from air, sodium and chlorine from salt, carbon from oil, gas, coal and plants, sulfur and phosphorus from their own rocks, and fourteen others from ores and stones."}</metadata>
+<!-- figure t4-02-where-the-elements-come-from from figs/T4/t4-02-where-the-elements-come-from.py, function views; fig:fed-where-the-elements -->
+<metadata id="m3-figure">{"name": "t4-02-where-the-elements-come-from", "source": "figs/T4/t4-02-where-the-elements-come-from.py", "function": "views", "labels": ["fig:fed-where-the-elements"], "sha256": "9a39620ab7c65bfecdecb919a08629da44744e87287d38fe48d48ccff48b2f3c", "kind": "periodic-table", "alt": "The first five periods of the periodic table. Coloured are twenty-one elements of a kitchen. Nitrogen and oxygen come from air, sodium and chlorine from salt, carbon from oil, gas, coal and plants, sulfur and phosphorus from their own rocks, and fourteen others from ores and stones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,16 @@
+key: ho2008pear
+type: article
+authors: [Quang Tri Ho, Pieter Verboven, Bert E. Verlinden, Jeroen Lammertyn, Stefan Vandewalle, Bart M. Nicolaï]
+title: "A continuum model for metabolic gas exchange in pear fruit"
+journal: "PLoS Computational Biology"
+volume: "4"
+number: "3"
+year: 2008
+pages: "e1000023"
+doi: "10.1371/journal.pcbi.1000023"
+url: "https://doi.org/10.1371/journal.pcbi.1000023"
+accessed: 2026-12-28
+open: true
+note: "The summary and the part on the tissue were read: oxygen goes through a pear in the air between its cells, and an apple has more of these spaces than a pear."
+uses:
+  E3/06: "There is air inside a whole apple."

@@ -11,4 +11,5 @@ doi: 10.1016/s0022-2836(02)00386-8
 open: false
 note: "Read: the summary, and the file of the crystal in the Protein Data Bank, entry 1KX5, with the places of all atoms and the list of the units."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/03: "The path of the DNA in data/B3/path-round-the-bead, and the count of the charges."

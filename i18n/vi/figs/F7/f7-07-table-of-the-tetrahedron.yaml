@@ -1,0 +1,6 @@
+"The table of Td with five rows. Beside each row a ring with the number of the step, and the tool. Step 1: A1, ones, and A2, minus for a move that makes a left hand. Step 2: T2, the arrows x, y and z. Step 3: T1, T2 times A2. Step 4: E, what is left.": "Bảng của Td có năm hàng. Bên cạnh mỗi hàng là một vòng tròn ghi số của bước, và dụng cụ. Bước 1: A1, toàn số 1, và A2, dấu trừ cho phép làm ra bàn tay trái. Bước 2: T2, các mũi tên x, y và z. Bước 3: T1, là T2 nhân A2. Bước 4: E, phần còn lại."
+"ones": "toàn số 1"
+"minus for a move that makes a left hand": "dấu trừ nếu phép làm ra bàn tay trái"
+"what is left": "phần còn lại"
+"$\\mathrm{T_2}$ times $\\mathrm{A_2}$": "$\\mathrm{T_2}$ nhân $\\mathrm{A_2}$"
+"the arrows $x$, $y$ and $z$": "các mũi tên $x$, $y$ và $z$"

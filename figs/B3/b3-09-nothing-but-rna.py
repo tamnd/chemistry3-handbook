@@ -31,6 +31,6 @@ def near(c):
     for a, rna, protein in SHELLS:
         p, q = at(a, 0), at(a + 5, 100 * protein / (rna + protein))
         c.polygon([(p[0] + 0.03, p[1]), (q[0] - 0.03, p[1]), (q[0] - 0.03, q[1]), (p[0] + 0.03, q[1])], fill=tint(PROTEIN, 0.35), color=None)
-    u = at(0, 35)
+    u = at(0, 32)
     c.segment(u, (u[0] + 5.1, u[1]), color=PROTEIN, width=1.0, dash="dashed")
-    words(c, u[0] + 0.12, u[1] + 0.27, "35 \\% of the whole mass", "right", PROTEIN)
+    words(c, u[0] + 0.12, u[1] + 0.27, "32 \\% of the whole mass", "right", PROTEIN)

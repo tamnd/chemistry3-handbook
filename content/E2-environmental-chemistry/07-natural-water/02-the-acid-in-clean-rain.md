@@ -34,8 +34,8 @@ What is the pH of rain in the air of 2025? And what was it around 1750, when the
 A guess first. The air has little of this gas, and the acid is a weak one. Will it come to pH 6.9, or 6, or 5?
 
 The sum. The pressure is $425.6\times 10^{-6}$ atm, so
-$$ [\ce{CO2}] = 0.0345 \times 425.6\times 10^{-6} = 14.7\times 10^{-6}\ \mathrm{mol/L}, $$
-$$ [\ce{H+}] = \sqrt{4.45\times 10^{-7} \times 14.7\times 10^{-6}} = 2.56\times 10^{-6}\ \mathrm{mol/L}. $$
+$$ [\ce{CO2}] = \qty{0.0345}{} \times \qty{425.6e-6}{} = \qty{14.7e-6}{}\ \mathrm{mol/L}, $$
+$$ [\ce{H+}] = \sqrt{\qty{4.45e-7}{} \times \qty{14.7e-6}{}} = \qty{2.56e-6}{}\ \mathrm{mol/L}. $$
 The pH is 5.59. With 278 ppm you get $2.07\times 10^{-6}$ mol/L and pH 5.68.
 
 *What this means:* clean rain has 26 times as many hydrogen ions as pure water. It is sour by itself, and it was sour before the first chimney. All the new carbon dioxide has moved the pH by less than a tenth.

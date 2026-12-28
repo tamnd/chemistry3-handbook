@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.94pt" height="241.27pt" viewBox="0 0 353.94 241.27">
 <!-- figure t4-10-two-ways-to-an-oxide from figs/T4/t4-10-two-ways-to-an-oxide.py, function views; fig:ole-two-ways-to-an-oxide -->
-<metadata id="m3-figure">{"name": "t4-10-two-ways-to-an-oxide", "source": "figs/T4/t4-10-two-ways-to-an-oxide.py", "function": "views", "labels": ["fig:ole-two-ways-to-an-oxide"], "sha256": "79fcf68fba3fa623a220879bd6f4203cdbd94d5b1898e0228fe95866d813e3ae", "kind": "graph", "alt": "Two band charts. Left, over chlorine: 0.64 tonnes of ethene, 1.61 of chlorine and 1.68 of lime become 1 tonne of ethylene oxide, 2.52 of calcium chloride and 0.41 of water. Right, over silver: 0.80 tonnes of ethene and 0.91 of oxygen become 1 tonne of ethylene oxide, 0.50 of carbon dioxide and 0.20 of water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-two-ways-to-an-oxide", "source": "figs/T4/t4-10-two-ways-to-an-oxide.py", "function": "views", "labels": ["fig:ole-two-ways-to-an-oxide"], "sha256": "a85b518a3be359934f2f56d66d8b2f16254351e68537ad5b785a35b6dda6d088", "kind": "graph", "alt": "Two band charts. Left, over chlorine: 0.64 tonnes of ethene, 1.61 of chlorine and 1.68 of lime become 1 tonne of ethylene oxide, 2.52 of calcium chloride and 0.41 of water. Right, over silver: 0.80 tonnes of ethene and 0.91 of oxygen become 1 tonne of ethylene oxide, 0.50 of carbon dioxide and 0.20 of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

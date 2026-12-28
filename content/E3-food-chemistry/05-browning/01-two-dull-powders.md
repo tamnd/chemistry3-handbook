@@ -42,7 +42,7 @@ Four sugars. The letters are for the first question.
 :::
 
 1. Which of the four sugars in @fig:mad-which-can can begin the reaction as it is? For each one that cannot, say what must happen first.
-2. A friend says: "The crust is brown because it is a little bit burnt." Which molecules would have to be missing for this to be right?
+2. A friend says: "The crust is brown because it is a little bit burnt." Which kinds of atoms would nearly be missing in the brown if this were right?
 3. Milk powder has a sugar with an open end, lactose, and it has proteins. Why does it keep for months, while a crust is brown after minutes? Name two of the four needs.
 4. A salt of an amine, with $\ce{NH3+}$, and glucose are kept warm. Then some base comes in, and the mixture turns brown much faster. What has the base done?
 :::

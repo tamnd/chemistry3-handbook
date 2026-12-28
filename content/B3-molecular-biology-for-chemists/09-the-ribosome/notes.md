@@ -13,7 +13,7 @@ The idea of the second look is a different story. John Hopfield and Jacques Nini
 ## Loose ends
 
 - *What we read.* Nearly all research papers of this chapter we know by their abstracts and not by their whole texts. This is true for the structure of 2000, the rates of 2004 and all the measured errors. The facts on the proteins that help, on the start and on the stop come from encyclopaedia pages.
-- *Our own counts.* The distances, the shells of @fig:rbs-near and the 9 Å of the tail come from the entry 4Y4P [@pdb4y4p], which belongs to a study of 2015 [@polikanov2015]. We computed them with our own program, and no second person has checked them. The same is true for the numbers of the paper game.
+- *Our own counts.* The distances, the shells of @fig:rbs-near and the 9 Å of the tail come from the entry 4Y4P [@pdb4y4p], which belongs to a study of 2015 [@polikanov2015]. We computed them with our own program. A second program, written separately, gave the same numbers, also for the paper game. No person has checked them.
 - *Two species.* The 18 Å were measured in one living thing and our 9 Å in another. A sentence with "all ribosomes" needs more than two.
 - *Two shares that do not fit.* In @lab:rbs-near-misses the two largest errors have pairs that the rule of 2014 does not allow. We left this open.
 - *Which part is the oldest?* One study of 2009 takes the peptidyl transferase centre for the oldest part of its long RNA. Another one, of 2014, holds that one arm of the transfer RNA is older than this centre [@wikipediapeptidyl2026]. We read neither of them, only a page that reports both.
@@ -26,7 +26,7 @@ No person has done @lab:rbs-two-chances or @lab:rbs-near-misses yet. The expecte
 
 ## Where it goes
 
-Chapter 10 asks which messages are made at all, and when. In Chapter 11 the ribosome of a bacterium reads a gene from another living thing, and for this the message needs the right piece in front of its first word. What the new chain does when it leaves the machine is the matter of Volume B9, and the medicines that sit in a ribosome belong to Volume B10. The time before the first ribosome comes in *The Origins of Life* (X1).
+Chapter 10 asks which messages are made at all, and when. In Chapter 11 the ribosome of a bacterium reads a gene from another living thing, and for this the message needs the right piece in front of its first word. What the new chain does when it leaves the machine is the matter of Volume B9, and the medicines that sit in a ribosome belong to Volume B25. The time before the first ribosome comes in *The Origins of Life* (X1).
 
 ## Other books
 

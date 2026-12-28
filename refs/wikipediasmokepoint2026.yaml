@@ -1,0 +1,11 @@
+key: wikipediasmokepoint2026
+type: web
+title: "Smoke point"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Smoke_point
+accessed: 2026-12-28
+open: true
+note: "Butter 150 °C, unrefined sunflower oil 107 °C, refined 252 to 254 °C, refined olive oil 199 to 243 °C, extra virgin 190 to 207 °C. Free fatty acids lower it. The page calls the smoke point a poor sign of how a fat stands heat."
+uses:
+  E3/03: "Smoke points of refined and unrefined oils."

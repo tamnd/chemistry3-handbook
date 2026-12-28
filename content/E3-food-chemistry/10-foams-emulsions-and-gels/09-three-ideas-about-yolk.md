@@ -17,7 +17,7 @@ Left, crossed out: single molecules of fat scattered in the water. Right: drops 
 ::: misconception mis:yol-more-yolk (More yolk, thicker sauce)
 A mayonnaise is too thin. The yolk "binds" it. So would a second yolk help?
 
-It makes the sauce *softer*. Half of a yolk is water, so it gives the drops more room (@sec:yol-more-oil). One yolk has skin for many cups of oil already. What makes the sauce stiff is the crowd of drops, and more oil or smaller drops help. There is one case in which the idea is right: when the drops join because there is not enough skin.
+It makes the sauce *softer*. Half of a yolk is water, so it gives the drops more room (@sec:yol-more-oil). One yolk has skin for about five cups of oil already. What makes the sauce stiff is the crowd of drops, and more oil or smaller drops help. There is one case in which the idea is right: when the drops join because there is not enough skin.
 :::
 
 ::: misconception mis:yol-stiff-more-protein (What stands has more protein)

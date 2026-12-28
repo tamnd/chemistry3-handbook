@@ -1,0 +1,15 @@
+key: gonzalez2020
+type: article
+authors: [Matías Nicolás González, Gabriela Alejandra Massa, Mariette Andersson, Helle Turesson, Niklas Olsson, Ann-Sofie Fält, Leonardo Storani, Cecilia Andrea Décima Oneto, Per Hofvander, Sergio Enrique Feingold]
+title: "Reduced Enzymatic Browning in Potato Tubers by Specific Editing of a Polyphenol Oxidase Gene via Ribonucleoprotein Complexes Delivery of the CRISPR/Cas9 System"
+journal: "Frontiers in Plant Science"
+volume: "10"
+year: 2020
+pages: "1649"
+doi: "10.3389/fpls.2019.01649"
+url: "https://doi.org/10.3389/fpls.2019.01649"
+accessed: 2026-12-28
+open: true
+note: "The summary and the results were read: potatoes with one edited gene have up to 69 percent less activity and brown 73 percent less."
+uses:
+  E3/06: "A potato with less of the enzyme browns less."

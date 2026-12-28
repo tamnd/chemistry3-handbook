@@ -93,7 +93,7 @@ Brown of a powder against time in two rooms. Invented numbers from the model of 
 
 - *(a)* Take the sentence apart. How many steps are hidden in the word "so"?
 - *(b)* Say for each step what is known from @sec:mad-evidence.
-- *(c)* Write a sentence of your own, not longer than thirty words, that the evidence carries.
+- *(c)* Write a short text of your own, not longer than thirty words, that the evidence carries.
 :::
 
 ## For an evening
@@ -129,7 +129,7 @@ How fast the colour of dried longan got worse in bags with nitrogen, at four tem
 :::
 
 ::: exercise exr:mad-what-to-measure {level=3 kind=context}
-"Now with less risk." A maker has changed the potato and writes on the bag that the crisps are now healthier. He has one number: 30 percent less acrylamide.
+**Now with less risk.** A maker has changed the potato and writes on the bag that the crisps are now healthier. He has one number: 30 percent less acrylamide.
 
 - *(a)* Which measurements would you want to see for the sentence "there is less acrylamide in it"? Think of varieties, months, bags and doubts.
 - *(b)* Which measurements would you want for the sentence "it is healthier"? Why is this a different kind of question?

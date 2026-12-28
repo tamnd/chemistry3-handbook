@@ -35,7 +35,7 @@ Times 3600 s this is 1.4 mm, or 0.14 cm.
 | 3 µm | 0.14 cm | 3.4 cm |
 | 10 µm | 1.6 cm | 38 cm |
 
-*What this means.* In a glass that is 8 cm high, drops of 10 µm are at the top after 5 hours. Drops of 1 µm need three weeks. The drops of 1 mm that a fork makes would shoot up in a second or so, and for them Stokes' law is no longer right.
+*What this means.* In a glass that is 8 cm high, drops of 10 µm are at the top after 5 hours. Drops of 1 µm need three weeks. The drops of 1 mm that a fork makes would be up in a few seconds, and for them Stokes' law is no longer right.
 :::
 
 ::: figure fig:yol-rise-size {fig=e3-10-rise-against-size width=1}

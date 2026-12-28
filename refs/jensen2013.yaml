@@ -1,0 +1,16 @@
+key: jensen2013
+type: article
+authors: [Jesper Langholm Jensen, Anne Mølgaard, Jens Christian Navarro Poulsen, Marianne Kirsten Harboe, Jens Bæk Simonsen, Andrea Maria Lorentzen, Karin Hjernø, Johannes M van den Brink, Karsten Bruun Qvist, Sine Larsen]
+title: "Camel and bovine chymosin: the relationship between their structures and cheese-making properties"
+journal: "Acta Crystallographica Section D: Biological Crystallography"
+volume: "69"
+number: "Pt 5"
+year: 2013
+pages: "901-913"
+doi: "10.1107/S0907444913003260"
+url: "https://doi.org/10.1107/S0907444913003260"
+accessed: 2026-12-28
+open: true
+note: "The introduction was read: chymosin cuts kappa-casein between residues 105 and 106, has 323 residues, and camel chymosin clots milk better and cuts less at other places."
+uses:
+  E3/06: "Clotting against general cutting, for the calf and the camel."

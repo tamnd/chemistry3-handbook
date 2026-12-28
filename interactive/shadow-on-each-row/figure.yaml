@@ -45,16 +45,16 @@ readout:
 say:
   none:
     en: "Nothing is in the set. Give one of the rows a number."
-    vi: "Tập hợp còn trống. Hãy cho một hàng một con số."
+    vi: "Bộ còn trống. Hãy cho một hàng một con số."
   single:
     en: "Only one row is in the set. The arrow lies on the axis of this row."
-    vi: "Trong tập hợp chỉ có một hàng. Mũi tên nằm trên trục của hàng đó."
+    vi: "Trong bộ chỉ có một hàng. Mũi tên nằm trên trục của hàng đó."
   flat:
     en: "Two rows are in the set. The arrow has no shadow on the third axis."
-    vi: "Trong tập hợp có hai hàng. Mũi tên không có bóng trên trục thứ ba."
+    vi: "Trong bộ có hai hàng. Mũi tên không có bóng trên trục thứ ba."
   all:
     en: "All three rows are in the set. Change one number: the two other shadows stay as they are."
-    vi: "Cả ba hàng đều có trong tập hợp. Hãy đổi một con số: hai cái bóng kia vẫn giữ nguyên."
+    vi: "Cả ba hàng đều có trong bộ. Hãy đổi một con số: hai cái bóng kia vẫn giữ nguyên."
 checks:
   - in: {one: 3, two: 1, pair: 4, turn: 0, tilt: 0}
     out: {e: 12, c: 0, s: 2, say: all}

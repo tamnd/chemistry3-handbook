@@ -1,0 +1,11 @@
+key: eureachregistration2026
+type: "web"
+title: "REACH: registration of chemicals"
+publisher: "European Commission"
+year: 2026
+url: "https://environment.ec.europa.eu/topics/chemicals/reach-regulation_en"
+accessed: 2026-12-28
+open: true
+note: "Every substance above 1 tonne a year for one company has to be registered. A buyer who asks about a substance of concern gets an answer within 45 days."
+uses:
+  T3/12: "The registration above one tonne a year, and the answer within 45 days."

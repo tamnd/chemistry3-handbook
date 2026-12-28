@@ -1,0 +1,16 @@
+key: jiang2021ascorbic
+type: article
+authors: [Shu Jiang, Michael H Penner]
+title: "Role of Ascorbic Acid in the Extraction and Quantification of Potato Polyphenol Oxidase Activity"
+journal: "Foods"
+volume: "10"
+number: "10"
+year: 2021
+pages: "2486"
+doi: "10.3390/foods10102486"
+url: "https://doi.org/10.3390/foods10102486"
+accessed: 2026-12-28
+open: true
+note: "Sections 2 and 3 were read: with vitamin C the colour starts later, and the wait is longer when there is more of it, from 0 to 0.1 mmol/L."
+uses:
+  E3/06: "The wait before the colour grows with the vitamin C."

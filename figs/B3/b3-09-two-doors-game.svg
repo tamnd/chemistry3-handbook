@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.96pt" height="190.87pt" viewBox="0 0 374.96 190.87">
 <!-- figure b3-09-two-doors-game from figs/B3/b3-09-two-doors-game.py, function game; fig:rbs-game -->
-<metadata id="m3-figure">{"name": "b3-09-two-doors-game", "source": "figs/B3/b3-09-two-doors-game.py", "function": "game", "labels": ["fig:rbs-game"], "sha256": "e240a78cf7a24b0d584a3ba0c3a323b9337a51e5dffb8a79b1345fb945991894", "kind": "drawing", "alt": "From left to right: 30 cards with a hook and 30 with a wave, the first door with a die, a slip with the letters GTP, the second door with a die, and a box for the chain. Below each door: a hook falls off with a 1, a wave falls off with 2 to 6."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-two-doors-game", "source": "figs/B3/b3-09-two-doors-game.py", "function": "game", "labels": ["fig:rbs-game"], "sha256": "dfbfa3990586ff91ffdc31e8f634c1016114345b91f1d23ccac3ad6173864d53", "kind": "drawing", "alt": "From left to right: 30 cards with a hook and 30 with a wave, the first door with a die, a slip with the letters GTP, the second door with a die, and a box for the chain. Below each door: a hook falls off with a 1, a wave falls off with 2 to 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

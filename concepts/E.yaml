@@ -542,7 +542,7 @@
     vi: triglyceride
   forms:
     en: [triglycerides]
-  home: E3/03-fats
+  home: E3/03-fats/01-three-acids-on-one-back
   prerequisites: [lipid]
 - id: solid-fat-content
   term:
@@ -550,7 +550,7 @@
     vi: hàm lượng chất béo rắn
   forms:
     en: [share of solid fat]
-  home: E3/03-fats
+  home: E3/03-fats/02-melting-is-a-range
   prerequisites: [triglyceride]
 - id: fat-polymorph
   term:
@@ -558,7 +558,7 @@
     vi: dạng tinh thể của chất béo
   forms:
     en: [crystal forms of a fat]
-  home: E3/03-fats
+  home: E3/03-fats/03-six-ways-to-pack
   prerequisites: [triglyceride]
 - id: protein-gel
   term:
@@ -607,13 +607,13 @@
   term:
     en: enzymatic browning
     vi: sự hoá nâu do enzyme
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/01-the-knife-opens-the-doors
   prerequisites: [enzyme]
 - id: blanching
   term:
     en: blanching
     vi: sự chần
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/03-four-ways-to-stop-it
   prerequisites: [enzyme, denaturation]
 - id: autoxidation
   term:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-07-problem-old-cell from figs/T4/t4-07-problem-old-cell.py, function f; fig:brn-old-cell -->
-<metadata id="m3-figure">{"name": "t4-07-problem-old-cell", "source": "figs/T4/t4-07-problem-old-cell.py", "function": "f", "labels": ["fig:brn-old-cell"], "sha256": "2dfddb77bd9e2aa12113da7f71260c1411428d6336d4dff1df109765ffa3cd32", "kind": "graph", "alt": "Two graphs over the years 0 to 6. Above, the voltage: 3.05, 3.07, 3.10, 3.14, 3.19, 3.25, 3.35 volts. Below, the share of the current that makes the product: 0.965, 0.960, 0.952, 0.943, 0.933, 0.920, 0.910. Open rings, invented."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-problem-old-cell", "source": "figs/T4/t4-07-problem-old-cell.py", "function": "f", "labels": ["fig:brn-old-cell"], "sha256": "98dbab97127c8b89cf124fd812e32cb8c70dcca9ac0a8f411ca47549a517158e", "kind": "graph", "alt": "Two graphs over the years 0 to 6. Above, the voltage: 3.05, 3.07, 3.10, 3.14, 3.19, 3.25, 3.35 volts. Below, the share of the current that makes the product: 0.965, 0.960, 0.952, 0.943, 0.933, 0.920, 0.910. Open rings, invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-09-amine-attacks from figs/B3/b3-09-amine-attacks.py, function amine; fig:rbs-amine-attacks -->
-<metadata id="m3-figure">{"name": "b3-09-amine-attacks", "source": "figs/B3/b3-09-amine-attacks.py", "function": "amine", "labels": ["fig:rbs-amine-attacks"], "sha256": "c38315728be0741e3b33ef8201b01a3285f290ca6cb81700a237544e42554d2d", "kind": "mechanism", "alt": "Three panels. First the nitrogen of the amino acid in place A attacks the carbon of the ester in place P. Then the carbon has four bonds and one oxygen has a minus sign. At last the chain hangs on the amino acid in place A, and the transfer RNA in place P ends in OH."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-amine-attacks", "source": "figs/B3/b3-09-amine-attacks.py", "function": "amine", "labels": ["fig:rbs-amine-attacks"], "sha256": "55fe93cdfacf566d61f9fa3be4cb7d8e206790b4c52556ad2bb63ec5447fed5f", "kind": "mechanism", "alt": "Three panels. First the nitrogen of the amino acid in place A attacks the carbon of the ester in place P. Then the carbon has four bonds and one oxygen has a minus sign. At last the chain hangs on the amino acid in place A, and the transfer RNA in place P ends in OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

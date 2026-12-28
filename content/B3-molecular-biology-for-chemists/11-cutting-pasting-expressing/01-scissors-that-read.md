@@ -40,7 +40,7 @@ One side chain and two letters. In the helix the letters lie one above the other
 
 In all, about 15 to 20 such bonds run from an enzyme of this kind to the letters of its word [@pingoud2001]. A wrong letter costs at least one of them. And there is a second test: the enzyme bends the DNA of its word while it grips, and only the right word gives in at the right place. Only then do the cutting groups come together. *It reads first and cuts later, and a wrong word gets no cut.*
 
-And how does it find the word among millions of others? It binds to any DNA, loosely, and slides along it. In one visit it can look at about a million pairs [@pingoud2001]. You have met this kind of search with the repressor in Chapter 10.
+And how does it find the word among millions of others? It binds to any DNA, loosely, and slides along it. At its best it takes about a million steps in one visit. But it steps back as often as forward, so it gets only some 1000 pairs away from where it landed [@pingoud2001]. You have met this kind of search with the repressor in Chapter 10.
 
 ## How often? {#sec:gtl-how-often}
 
@@ -104,7 +104,7 @@ Three double strands. Only the upper strand has its letters.
 
 ## Why not itself? {#sec:gtl-why-not-itself}
 
-Now back to the bacterium. It has 4.64 million letters, and the rule foretells 1133 places for GAATTC. The text of one much studied *E. coli* is open to all, and there we counted 646 [@blattner1997; @enaecoli2026]. It is fewer than chance. But one cut is enough to break a ring, and 646 cuts leave nothing that could be copied.
+Now back to the bacterium. It has 4.64 million letters, and the rule foretells 1133 places for GAATTC. The text of one much studied *E. coli* is open to all, and there we counted 646 [@blattner1997; @enaecoli2026]. This one does not carry the scissors for GAATTC itself. Only some *E. coli* do, and we take its text in place of theirs. The count is lower than chance. But one cut is enough to break a ring, and 646 cuts leave nothing that could be copied.
 
 The answer is a second enzyme. It reads the *same* word and does not cut. It puts one methyl group on the second A of GAATTC, on each strand [@uniprotmtecori2026]. For the pairing this changes nothing, since the group stands in the wide groove and not between the strands. For the scissors it changes everything.
 

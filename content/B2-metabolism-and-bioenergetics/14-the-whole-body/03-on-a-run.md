@@ -33,11 +33,11 @@ One point is easy to miss. The payers do not wait for each other. All three begi
 
 ## Sugar or fat {#sec:bdy-sugar-or-fat}
 
-What does the oxygen burn? The gas tells (@sec:nut-mixture). Take the nine runners of @sec:bdy-one-missing-enzyme. In the morning they ran for an hour at a fast and steady pace. On average they took up 2.60 L of oxygen in a minute and gave off 2.40 L of $\ce{CO2}$ [@iwayama2021]. The ratio is 0.92. With @eq:nut-share the sugar has $(0.925 - 0.70)/0.30 = 0.75$ of the oxygen, and fat has the other quarter.
+What does the oxygen burn? The gas tells (@sec:nut-mixture). Take the nine runners of @sec:bdy-one-missing-enzyme. In the morning they ran for an hour at a fast and steady pace. On average they took up 2.60 L of oxygen in a minute and gave off 2.40 L of $\ce{CO2}$ [@iwayama2021]. With all digits of the table the ratio is 0.925. With @eq:nut-share the sugar has $(0.925 - 0.70)/0.30 = 0.75$ of the oxygen, and fat has the other quarter.
 
 At the tenth minute the ratio was 0.928, and at the sixtieth it was 0.922. So in this hour the shares moved hardly at all. In a run of many hours, when glycogen gets low, the share of fat grows [@braunsperger2026].
 
-*Why not all from fat?* The store of fat is so much larger. But fat needs more oxygen for the same ATP. Glucose gives 32 ATP with 6 $\ce{O2}$, which is 5.3 for each. Palmitic acid gives 106 with 23, which is 4.6. When oxygen is what limits a fast run, sugar gives about 15 percent more for each breath. There is a second limit: fat can be burned only so fast. In one study the top was near 0.4 g in a minute, on a bicycle at half of the full power [@braunsperger2026]. In a slow walk most of the oxygen goes to fat, and on a fast run most of it goes to sugar.
+*Why not all from fat?* The store of fat is so much larger. But fat needs more oxygen for the same ATP. Glucose gives 32 ATP with 6 $\ce{O2}$, which is 5.3 for each. Palmitic acid gives 106 with 23, which is 4.6. When oxygen is what limits a fast run, sugar gives about 16 percent more ATP for each $\ce{O2}$. There is a second limit: fat can be burned only so fast. In one study the top was near 0.4 g in a minute, on a bicycle at half of the full power [@braunsperger2026]. In a slow walk most of the oxygen goes to fat, and on a fast run most of it goes to sugar.
 
 And the doors? A muscle that works brings GLUT4 into its wall by itself, without the message of insulin [@wikipediaglut42026]. This is good, because on a run insulin is low.
 

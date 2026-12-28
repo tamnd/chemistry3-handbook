@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-05-water-and-browning from figs/E3/e3-05-plots.py, function hill; fig:mad-water-hill -->
-<metadata id="m3-figure">{"name": "e3-05-water-and-browning", "source": "figs/E3/e3-05-plots.py", "function": "hill", "labels": ["fig:mad-water-hill"], "sha256": "350e5beca7bb5bc44704a42bb2729cd0d7a1e31c443c0674a340ecbe098b9d1d", "kind": "graph", "alt": "The rate of the browning against the water activity from 0 to 1. The curve is a hill. It is low on the left, highest from 0.5 to 0.8, and low again on the right."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-water-and-browning", "source": "figs/E3/e3-05-plots.py", "function": "hill", "labels": ["fig:mad-water-hill"], "sha256": "774b4b4b7b2fd59d831e1ef25ad7b9999ce54621835aad2a45ef4483f0d3efc9", "kind": "graph", "alt": "The rate of the browning against the water activity from 0 to 1. The curve is a hill. It is low on the left, highest from 0.5 to 0.8, and low again on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

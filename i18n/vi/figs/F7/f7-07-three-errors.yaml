@@ -1,0 +1,5 @@
+"Four lines with a list and its results for A1, A2 and E. No error: 12, 0, 2 gives 3, 1, 4, on green. A class is counted once: 2 and a third, 1 and two thirds, 4. An atom is forgotten: 12, 0, 1 gives 2 and a half, 1 and a half, 4. A turn gets 1: 12, 1, 2 gives 3 and a third, 1 and a third, 3 and two thirds.": "Bốn dòng, mỗi dòng có một dãy số và các kết quả cho A1, A2 và E. Không nhầm: 12; 0; 2 cho 3; 1; 4, trên nền xanh lá. Một lớp chỉ được đếm một lần: 2 và một phần ba; 1 và hai phần ba; 4. Quên một nguyên tử: 12; 0; 1 cho 2 rưỡi; 1 rưỡi; 4. Cho phép quay số 1: 12; 1; 2 cho 3 và một phần ba; 1 và một phần ba; 3 và hai phần ba."
+"no error": "không nhầm"
+"a class is counted once": "một lớp đếm một lần"
+"an atom is forgotten": "quên một nguyên tử"
+"a turn gets 1": "phép quay được số 1"

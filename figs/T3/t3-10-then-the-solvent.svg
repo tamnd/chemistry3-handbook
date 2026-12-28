@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure t3-10-then-the-solvent from figs/T3/t3-10-then-the-solvent.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-then-the-solvent", "source": "figs/T3/t3-10-then-the-solvent.py", "function": "fig", "labels": [], "sha256": "33b94a73b66b0c913f6a0a3d0d517b19d668f0d3e31c329418318bff44d0876d", "kind": "graph", "alt": "Two stacked bars of waste for one kilogram. Older road: 3.70 kilograms from reagents and 6.00 of lost solvent, E is 9.70. Road of 1992: 0.77 and 2.40, E is 3.17."}</metadata>
+<!-- figure t3-10-then-the-solvent from figs/T3/t3-10-then-the-solvent.py, function fig; fig:lca-then-solvent -->
+<metadata id="m3-figure">{"name": "t3-10-then-the-solvent", "source": "figs/T3/t3-10-then-the-solvent.py", "function": "fig", "labels": ["fig:lca-then-solvent"], "sha256": "33b94a73b66b0c913f6a0a3d0d517b19d668f0d3e31c329418318bff44d0876d", "kind": "graph", "alt": "Two stacked bars of waste for one kilogram. Older road: 3.70 kilograms from reagents and 6.00 of lost solvent, E is 9.70. Road of 1992: 0.77 and 2.40, E is 3.17."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

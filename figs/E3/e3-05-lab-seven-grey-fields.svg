@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.27pt" viewBox="0 0 378.1 252.27">
 <!-- figure e3-05-lab-seven-grey-fields from figs/E3/e3-05-plots.py, function fields; fig:mad-grey-fields -->
-<metadata id="m3-figure">{"name": "e3-05-lab-seven-grey-fields", "source": "figs/E3/e3-05-plots.py", "function": "fields", "labels": ["fig:mad-grey-fields"], "sha256": "350e5beca7bb5bc44704a42bb2729cd0d7a1e31c443c0674a340ecbe098b9d1d", "kind": "graph", "alt": "Above, seven fields from white, 0, to nearly black, 6. Below, twelve slices in three rows. At 130 degrees Celsius after 10, 20, 30 and 40 minutes, at 140 after 5, 10, 15 and 20, at 150 after 3, 6, 9 and 12. In each row the slices get darker."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-lab-seven-grey-fields", "source": "figs/E3/e3-05-plots.py", "function": "fields", "labels": ["fig:mad-grey-fields"], "sha256": "774b4b4b7b2fd59d831e1ef25ad7b9999ce54621835aad2a45ef4483f0d3efc9", "kind": "graph", "alt": "Above, seven fields from white, 0, to nearly black, 6. Below, twelve slices in three rows. At 130 degrees Celsius after 10, 20, 30 and 40 minutes, at 140 after 5, 10, 15 and 20, at 150 after 3, 6, 9 and 12. In each row the slices get darker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

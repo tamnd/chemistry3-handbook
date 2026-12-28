@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t4-03-summary-hot-then-cool from figs/T4/t4-03-summary-hot-then-cool.py, function way; fig:rfm-summary-hot-then-cool -->
-<metadata id="m3-figure">{"name": "t4-03-summary-hot-then-cool", "source": "figs/T4/t4-03-summary-hot-then-cool.py", "function": "way", "labels": ["fig:rfm-summary-hot-then-cool"], "sha256": "2d4991bc88ab526c5d7e1df3d2e285561021fbd11216767d7677126a99c3ac1e", "kind": "drawing", "alt": "Three cards in a row. Reforming takes heat and makes more gas, so it is hot: methane and water to carbon monoxide and three hydrogen. The shift gives heat, so it ends cool: carbon monoxide and water to carbon dioxide and hydrogen. The bill for one tonne of hydrogen: 5.5 tonnes of carbon dioxide from the equation and 1.1 from the fire."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-summary-hot-then-cool", "source": "figs/T4/t4-03-summary-hot-then-cool.py", "function": "way", "labels": ["fig:rfm-summary-hot-then-cool"], "sha256": "50264f2b1c358f3b285df733ff501ae53da09024592dad33ca80b931ed652d10", "kind": "drawing", "alt": "Three cards in a row. Reforming takes heat and makes more gas, so it is hot: methane and water to carbon monoxide and three hydrogen. The shift gives heat, so it ends cool: carbon monoxide and water to carbon dioxide and hydrogen. The bill for one tonne of hydrogen: 5.5 tonnes of carbon dioxide from the equation and 1.1 from the fire."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

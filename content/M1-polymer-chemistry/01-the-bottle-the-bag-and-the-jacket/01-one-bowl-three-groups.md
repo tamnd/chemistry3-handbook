@@ -71,7 +71,7 @@ And look at the two heavy ones, PET and PVC. Their numbers are so close that no 
 A piece of polystyrene has 1.05 g/cm³. Which salt water is just heavy enough?
 
 The table of densities has two neighbours at 20 °C [@pitzer1984]. With 1 mol of salt for each kilogram of water it is 1.038 g/cm³, and with 2 mol it is 1.074 g/cm³. We need 1.05, which is a third of the way: $(1.050 - 1.038)/(1.074 - 1.038) = 0.33$. So the water needs 1.33 mol of salt in a kilogram. That is
-$$ 1.33 \times \qty{58.44}{g} = \qty{78}{g}, $$
+$$ \qty{1.33}{} \times \qty{58.44}{g} = \qty{78}{g}, $$
 or 31 g for 400 mL. With 100 g the piece has much to spare, and it comes up at once.
 :::
 

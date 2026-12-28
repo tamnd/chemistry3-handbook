@@ -71,7 +71,7 @@ What 61 statements of the years 2015 to 2018 say about changes in the germ line.
 
 *Step 3.* No. You can say that 13 of 61 statements name the difficulty, and that the others do not name it. Silence can mean that a group did not think of it, or found it too plain to say, or had another subject.
 
-*Step 4.* 80, 63, 59 and 33 percent. It looks like a trend, and one of the statements tells the same story: "not as long as the risks are unknown" slowly becomes "yes, if they are known".
+*Step 4.* 80, 63, 59 and 33 percent. It looks like a trend, and one of the statements tells the same story. The article quotes it: from "impermissible as long as risks have not been determined" to "permissible if risks are accurately determined" [@brokowski2018].
 
 *Step 5.* From 33 to 67 percent. One statement moves the last point across half of the picture, so leave it out of every argument. And the groups are not the same from year to year. In 2015 many societies of scientists wrote, and later more councils and academies did. *We see other speakers, and perhaps no change of mind at all.*
 

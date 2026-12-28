@@ -62,7 +62,7 @@ A learning curve on two kinds of paper: with equal steps, and with equal factors
 
 On paper with equal factors the curve of @fig:tar-learning-curve is a straight line. This makes it easy to test: plot the logarithms and hold a ruler to them (@sec:fit-mean-point).
 
-A case of our time is the battery with lithium. In 1991 a battery for one kilowatt hour cost about 9200 dollars, in the money of today. In 2024 it was 78 [@ritchie2026battery]. In between, the total made grew by a factor of 27 million, which is 24.7 doublings. So each doubling left the part $(78/9210)^{1/24.7} = 0.82$ of the cost.
+A case of our time is the battery with lithium. In 1991 a battery for one kilowatt hour cost about 9200 dollars, in the money of today. In 2024 it was 78 [@ritchie2026battery]. Up to the end of 2023 the total made grew by a factor of 27 million, which is 24.7 doublings. So each doubling left the part $(78/9210)^{1/24.7} = 0.82$ of the cost.
 
 ::: figure fig:tar-check-second-plant {fig=t4-01-check-second-plant width=1}
 For question 3 of @chk:what-a-patent-buys. A firm X has made 1000 units, and a firm Y begins now. Both learn with the same ratio.

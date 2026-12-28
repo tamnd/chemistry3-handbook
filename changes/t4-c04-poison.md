@@ -1,0 +1,1 @@
+- Safety: T4 Chapter 4 says that carbon monoxide and hydrogen sulfide, which stop a catalyst, are poisons for people too.

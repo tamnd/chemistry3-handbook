@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.96pt" height="194.47pt" viewBox="0 0 374.96 194.47">
 <!-- figure b3-09-machine-that-thinks from figs/B3/b3-09-machine-that-thinks.py, function thinks; fig:rbs-error -->
-<metadata id="m3-figure">{"name": "b3-09-machine-that-thinks", "source": "figs/B3/b3-09-machine-that-thinks.py", "function": "thinks", "labels": ["fig:rbs-error"], "sha256": "9cfee7cd8de6392a84d9e51ceb940f435af18d12356bac858c1dce93762f4db8", "kind": "drawing", "alt": "Left, crossed out: a ribosome with two eyes and the thought, I need an alanine now. Right: a ribosome with a transfer RNA in place A that carries glycine. An arrow to its foot says tested, three pairs. An arrow to its loaded end says not tested, any amino acid is taken."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-machine-that-thinks", "source": "figs/B3/b3-09-machine-that-thinks.py", "function": "thinks", "labels": ["fig:rbs-error"], "sha256": "93399fe979f4ce3f8cf2c39a0e9da14d51c4121a6f2ab6152acb83b09ef89ee6", "kind": "drawing", "alt": "Left, crossed out: a ribosome with two eyes and the thought, I need an alanine now. Right: a ribosome with a transfer RNA in place A that carries glycine. An arrow to its foot says tested, three pairs. An arrow to its loaded end says not tested, any amino acid is taken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

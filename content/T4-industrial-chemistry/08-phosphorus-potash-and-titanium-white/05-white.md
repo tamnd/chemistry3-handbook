@@ -25,7 +25,7 @@ Seven percent does not sound like white. But there are many faces, and what one 
 ::: example ex:ore-faces (How many faces make a white wall?)
 A coat of paint shall send 90 percent of the light back and let 10 percent through. The ratio is 9.
 
-One face of rutile in the binder gives $0.0728/0.9272 = 0.0786$. So $9/0.0786 = 115$ faces are needed. A ray meets two faces in each grain, so these are about 57 grains, one behind the other.
+One face of rutile in the binder gives $0.0729/0.9271 = 0.0786$. So $9/0.0786 = 115$ faces are needed. A ray meets two faces in each grain, so these are about 57 grains, one behind the other.
 
 For zinc oxide one face gives $0.0218/0.9782 = 0.0223$, and one needs about 400 faces. That is three and a half times as much pigment, and a coat that is so much thicker.
 
@@ -40,7 +40,7 @@ Finer grains have more faces in the same mass. So should one grind the pigment a
 How much light the same mass of pigment turns back when its grains have different sizes. A model: round grains, far from each other, computed from the equations for a wave and a ball. On the website you can move the size and the refractive index.
 :::
 
-The best size lies in between, near 0.2 µm for green light (@fig:ore-grain), a bit less than half of its wave length. The makers aim at about 0.25 µm [@wikipediatitaniumdioxide2026]. So what they sell is not only a substance. It is a substance in one size.
+The best size lies in between, near 0.2 µm for green light (@fig:ore-grain), well below half of its wave length. The makers aim at about 0.25 µm [@wikipediatitaniumdioxide2026]. So what they sell is not only a substance. It is a substance in one size.
 
 One sentence on harm, because it is a powder. In paint the grains are held fast. As dust it irritates the lungs, and it may cause cancer when it is breathed in at work for years [@njtitaniumdioxide1861]. The European Union has not allowed it as a colour in food since 2022 [@wikipediatitaniumdioxide2026].
 
@@ -63,7 +63,7 @@ One tonne of $\ce{TiO2}$ is $10^6/79.87 = 12{,}521$ mol.
 
 *The chloride way of the next section:* $2 \cdot 12{,}521 \cdot 70.90 = \qty{1.78}{t}$ of chlorine go round. In pure numbers nothing of it is used up. 0.15 t of carbon burn to 0.55 t of carbon dioxide.
 
-*Look back.* Three and a half tonnes of a green salt for one tonne of white. Seven waters make half of its mass, so it is not as bad as it looks. But somebody must take it, each day.
+*Look back.* Three and a half tonnes of a green salt for one tonne of white. Seven waters make nearly half of its mass, so it is not as bad as it looks. But somebody must take it, each day.
 :::
 
 ::: figure fig:ore-sulfate {fig=t4-08-sulfate-way width=1}
@@ -72,7 +72,7 @@ The sulfate way as an account for one tonne of pigment. Computed from @eq:ore-su
 
 What did the works do with it? For decades many of them sent the thin acid out to sea in ships, or through a pipe. A law of the European Community ended this. From 15 June 1993 on no such waste could go into the sea, and from the end of that year at most 800 kg of sulfate for each tonne of pigment could go into other water [@directive92112].
 
-The works at Huelva in Spain stopped on 31 May 1993. Look at its books from later years. It buys 160,000 t of new sulfuric acid a year and brings 100,000 t back to strength. It sells 140,000 t of the green iron salt. And 70,000 t of a red gypsum remain, from the acid that was made harmless with lime [@gazquez2021]. The law did not only forbid. It made people look at what they threw away.
+The works at Huelva in Spain stopped dumping its waste into the sea on 31 May 1993, and it went on making white. Look at its books from later years. It buys 160,000 t of new sulfuric acid a year and brings 100,000 t back to strength. It sells 140,000 t of the green iron salt. And 70,000 t of a red gypsum remain, from the acid that was made harmless with lime [@gazquez2021]. The law did not only forbid. It made people look at what they threw away.
 
 ## The new way: the chlorine goes round {#sec:ore-chloride}
 

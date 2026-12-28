@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure t4-07-one-tonne-of-chlorine from figs/T4/t4-07-one-tonne-of-chlorine.py, function f; fig:brn-tonne -->
-<metadata id="m3-figure">{"name": "t4-07-one-tonne-of-chlorine", "source": "figs/T4/t4-07-one-tonne-of-chlorine.py", "function": "f", "labels": ["fig:brn-tonne"], "sha256": "a6b7971778b2595d86ced3644a31ea975546f735b8e7c77ce70d67a9bc3dbdc0", "kind": "drawing", "alt": "A box with the title one tonne of chlorine. In: salt 1.648 t, water 0.508 t. Out with it: caustic soda 1.128 t, hydrogen 0.028 t. And electricity in: at least 1656 kilowatt-hours. Computed."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-one-tonne-of-chlorine", "source": "figs/T4/t4-07-one-tonne-of-chlorine.py", "function": "f", "labels": ["fig:brn-tonne"], "sha256": "79d289cd77d2b461c277e555f18ebfd1c7e88000afa3ffcdaca634b90b1f6aae", "kind": "drawing", "alt": "A box with the title one tonne of chlorine. In: salt 1.648 t, water 0.508 t. Out with it: caustic soda 1.128 t, hydrogen 0.028 t. And electricity in: at least 1656 kilowatt-hours. Computed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
