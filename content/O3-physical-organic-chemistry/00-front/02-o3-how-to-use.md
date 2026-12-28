@@ -16,6 +16,8 @@ The fourteen chapters. An arrow on the left goes to a chapter that uses the othe
 - **I read papers:** Chapters 1, 5, 7, 8, 9 and 14. This way is for people who meet a mechanism in print and have to decide what to believe. @sec:o3-how-to-read-a-paper has ten questions for you.
 - **Biochemistry soon:** Chapters 1, 4, 5, 8 and 12. This way has the protons, the hidden steps, the heavy atoms and the neighbours that you will meet again in every enzyme.
 
+The last two ways jump over chapters that a later one uses. Chapter 9 uses Chapter 6, Chapter 12 uses Chapter 7, and Chapter 14 uses Chapter 11. If you jump, read the summary of the missing chapter first.
+
 ## How a chapter goes
 
 1. **The opening.** A thing or a story, and a question about it. Then a short test, "Are you ready?", and a prediction for you to write down. One of the sections comes back to it.
