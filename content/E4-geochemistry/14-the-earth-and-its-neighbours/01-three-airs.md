@@ -63,7 +63,7 @@ Sunlight for each square metre of the whole ball. The pale bar is what arrives, 
 *What it means.* Venus takes in *less* sunlight than the Earth. By its light it should be the colder one of the two.
 :::
 
-So the first answer has broken. The distance to the Sun gives Venus nearly twice the light, and the clouds give most of it back. Without its air, and with the same white face, Venus would be colder than Antarctica in most months. Something else makes the ground glow.
+So the first answer has broken. The distance to the Sun gives Venus nearly twice the light, and the clouds give most of it back. With the same white face and no greenhouse, Venus would be a frozen ball. Something else makes its ground hot.
 
 A fair doubt: without the air there would be no clouds either. A bare Venus of dark rock with an albedo of 0.1 would have about 46 °C (@exr:vns-other-albedo). That is hot, but it is 400 degrees less than the ground has today. Whichever way you count, the light does not explain it.
 

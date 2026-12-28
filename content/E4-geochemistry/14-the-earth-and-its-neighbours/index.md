@@ -6,9 +6,9 @@ title: The Earth and Its Neighbours
 Two planets of nearly one size, cut open to show what the ground is like. On the right it rains on a sea. On the left the sky is yellow, and the air is so heavy that it presses like water. A drawing; only the two radii are to scale.
 :::
 
-Look at the west after sunset, or at the east before sunrise. On many evenings a bright white point stands there, brighter than any star. It is a whole world, and it is the one that comes closest to ours. Venus is nearly as large as the Earth and nearly as heavy, and it is made of the same kinds of rock and metal (@fig:vns-opening).
+Look at the west after sunset, or at the east before sunrise. On many evenings a bright white point stands there, brighter than any star. It is a whole world, and no other planet comes so close to ours [@wikipediavenus2026]. Venus is nearly as large as the Earth and nearly as heavy, and it is made of the same kinds of rock and metal (@fig:vns-opening).
 
-On one of the two it rains. Rivers run into a sea, and the sea is on average nearly four kilometres deep where there is one. On the other the ground is at 464 °C. Lead would melt there. The air presses like more than 900 metres of water, and it is nearly pure carbon dioxide.
+On one of the two it rains. Rivers run into a sea, and its water would cover a smooth ball 2700 metres deep. On the other the ground is at 464 °C. Lead would melt there. The air presses like more than 900 metres of water, and it is nearly pure carbon dioxide.
 
 *What went another way?*
 
@@ -38,7 +38,7 @@ The answers are: (1) Gases in the air hold back infrared light and send a part o
 
 ## Predict
 
-Most of the carbon near the surface of the Earth lies in limestone and in other rocks from the bottom of the sea. Think of a very bad day on which all of it goes into the air as carbon dioxide. How high would the pressure of this gas be?
+Most of the carbon near the surface of the Earth lies in limestone and in other rocks from the bottom of the sea. Think of a bad day on which all of it goes into the air as carbon dioxide. How high would the pressure of this gas be?
 
 - **A.** About 0.5 bar. The air gets half as heavy again.
 - **B.** About 5 bar. That is a bicycle tyre.

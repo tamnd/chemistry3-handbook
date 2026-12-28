@@ -29,7 +29,7 @@ Limestone without holes has 2.71 g/cm³, so the layer is $2.31 \times 10^6 / 271
 :::
 
 ::: figure fig:vns-eight-hundred {fig=e4-14-eight-hundred-fifty-metres width=1}
-The sky of Venus as a layer of limestone, and the limestone of the Earth as a layer. Beside them stands a tower of 330 m, about the height of the Eiffel Tower. The heights are to scale.
+The sky of Venus as a layer of limestone, and the limestone of the Earth as a layer. Beside them stands an invented tower of 300 m, as high as a hundred floors. The heights are to scale.
 :::
 
 ## The bad day {#sec:vns-bad-day}
@@ -57,7 +57,7 @@ You know this wheel from Chapter 9. Rain takes up carbon dioxide and becomes a w
 $$ \ce{CaSiO3 + CO2 -> CaCO3 + SiO2} . $$ {#eq:vns-urey}
 Here $\ce{CaSiO3}$, wollastonite, stands for all the calcium in silicate rocks. From left to right carbon goes from the sky into the stone. Plates that sink take the stone down, it gets hot, and volcanoes give the gas back.
 
-Water is not in this sum. But look at what it does on the way. It carries the acid to the rock, and it takes the calcium away, so that the surface of the grain stays free. It brings both together in one place. Without water there is no acid and no river, and also no plate that slides well, as many think. The gas has to meet dry stone, and this goes extremely slowly.
+Water is not in this sum. But look at what it does on the way. It carries the acid to the rock, and it takes the calcium away, so that the surface of the grain stays free. It brings both together in one place. Without water there is no acid and no river. Many think that plates do not slide well without it either [@wikipediarunawaygreenhouse2026]. The gas has to meet dry stone, and this goes much more slowly.
 
 ::: figure fig:vns-no-rain {fig=e4-14-no-rain-no-limestone width=1}
 The wheel of carbon with rain, and the same wheel without it. The volcanoes give in both. Where no rain falls, nothing takes the gas away.
