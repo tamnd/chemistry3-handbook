@@ -23,8 +23,8 @@ It takes ten minutes to set up and one hour to watch. After the hour the lab is 
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs.
 - **The phone** stays dry. It lies beside the cups and not over them, it is not plugged in, and your hands are dry when you touch it. Do not look into its light, and do not turn it to the eyes of another person.
 - **The dim room:** the floor is free of things before you turn the light down. A wet floor is slippery, so wipe up each spill at once.
-- **The hand lens** never lies in the sun, and nobody looks at the sun through it.
-- **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. After the lab the scale goes where no small child can reach it.
+- **The hand lens** never lies in the sun. Nobody looks through it at the sun or at the light of the phone. The adult takes the lens away after the lab.
+- **The scale** stays dry and away from the cups. A small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. After the lab the scale goes where no small child can reach it.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre while you rinse. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Throw away:** after the hour stir both cups and pour them into the sink with plenty of cold water. Nothing stands until the next day. Wash the cups with dish soap, and then your hands. The cups do not go back to the kitchen.
 - **If something goes wrong,** call the poison centre. If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
@@ -53,7 +53,7 @@ The table at the start, from the front and from above. The phone lies on its lon
 | S: clear part, cm | 0 | | | | | | | |
 | M: clear part, cm | 0 | | | | | | | |
 
-**The lens.** After the hour, look with the hand lens through the side at the layer in S. Can you see single grains? Then put everything away as the box says.
+**The lens.** After the hour, first turn the light of the phone off and the light of the room on. Then look with the hand lens through the side at the layer in S. Can you see single grains? Then put everything away as the box says.
 
 :::
 
