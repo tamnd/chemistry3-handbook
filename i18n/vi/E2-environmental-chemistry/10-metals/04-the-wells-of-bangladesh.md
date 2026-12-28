@@ -45,7 +45,7 @@ Bạn có thấy điều này sánh đôi với Flint không? Ở cả hai nơi,
 Năm 2009, một cuộc khảo sát lấy nước từ 14 442 ngôi nhà trong cả nước. Kết quả không phải là một con số mà là cả một đám đông con số (@fig:hgm-people).
 
 ::: figure fig:hgm-people {fig=e2-10-people-above-the-limit width=1}
-Arsenic trong nước uống của các gia đình ở Bangladesh, theo hai cuộc khảo sát. Các cột là phần của số mẫu nằm trong mỗi khoảng. Hai dấu là giá trị của Tổ chức Y tế Thế giới, 10 µg/L, và giới hạn của nước này, 50 µg/L. Số liệu: [@flanagan2012].
+Arsenic trong nước uống của các gia đình ở Bangladesh, theo hai cuộc khảo sát. Các cột là phần của số mẫu nằm trong mỗi khoảng. Hai dấu là giá trị của Tổ chức Y tế Thế giới, 10 µg/L, và giới hạn quốc gia, 50 µg/L. Số liệu: [@flanagan2012].
 :::
 
 Năm 2009, 32 phần trăm số mẫu vượt 10 µg/L, và 13 phần trăm vượt 50. Tính cho cả nước, đó là khoảng 45 triệu người ở trên giá trị thứ nhất và khoảng 20 triệu người ở trên giá trị thứ hai. Trong cuộc khảo sát năm 2000, các số ấy là 42 và 25 phần trăm.
