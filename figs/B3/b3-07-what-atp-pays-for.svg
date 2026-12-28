@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-07-what-atp-pays-for from figs/B3/b3-07-what-atp-pays-for.py, function what_atp_pays_for; fig:rnp-atp -->
-<metadata id="m3-figure">{"name": "b3-07-what-atp-pays-for", "source": "figs/B3/b3-07-what-atp-pays-for.py", "function": "what_atp_pays_for", "labels": ["fig:rnp-atp"], "sha256": "3d683d0a210d1a4d56f181248e646dfedc3f35bee010ea3915ca49f81292358b", "kind": "graph", "alt": "A stair that goes down from left to right in eight levels. Five of the falls are marked with ATP. The two steps of the chemistry are two low humps with nearly the same level before and after."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-what-atp-pays-for", "source": "figs/B3/b3-07-what-atp-pays-for.py", "function": "what_atp_pays_for", "labels": ["fig:rnp-atp"], "sha256": "a25f90b6f8a146d262641797765b5381dbb8d3b64279779c18560739f7e9b53e", "kind": "graph", "alt": "A stair that goes down from left to right in eight levels. Five of the falls are marked with ATP. The two steps of the chemistry are two low humps with nearly the same level before and after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

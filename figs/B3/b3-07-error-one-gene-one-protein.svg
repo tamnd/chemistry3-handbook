@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure b3-07-error-one-gene-one-protein from figs/B3/b3-07-error-one-gene-one-protein.py, function error_one_gene_one_protein; no label -->
-<metadata id="m3-figure">{"name": "b3-07-error-one-gene-one-protein", "source": "figs/B3/b3-07-error-one-gene-one-protein.py", "function": "error_one_gene_one_protein", "labels": [], "sha256": "5b5d831076ebf452bd3a8cdc005dde9be85d3c622eaec3e2b807832fa0c55ce7", "kind": "drawing", "alt": "Above, a crossed-out row: one gene, one message, one protein. Below, one gene leads to three messages. Two of them lead to the same protein, and the third one leads to another protein. An RNA without a protein stands beside them."}</metadata>
+<!-- figure b3-07-error-one-gene-one-protein from figs/B3/b3-07-error-one-gene-one-protein.py, function error_one_gene_one_protein; fig:rnp-error -->
+<metadata id="m3-figure">{"name": "b3-07-error-one-gene-one-protein", "source": "figs/B3/b3-07-error-one-gene-one-protein.py", "function": "error_one_gene_one_protein", "labels": ["fig:rnp-error"], "sha256": "5b5d831076ebf452bd3a8cdc005dde9be85d3c622eaec3e2b807832fa0c55ce7", "kind": "drawing", "alt": "Above, a crossed-out row: one gene, one message, one protein. Below, one gene leads to three messages. Two of them lead to the same protein, and the third one leads to another protein. An RNA without a protein stands beside them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

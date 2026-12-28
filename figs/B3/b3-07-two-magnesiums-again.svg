@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-07-two-magnesiums-again from figs/B3/b3-07-two-magnesiums-again.py, function two_magnesiums_again; fig:rnp-two-ions -->
-<metadata id="m3-figure">{"name": "b3-07-two-magnesiums-again", "source": "figs/B3/b3-07-two-magnesiums-again.py", "function": "two_magnesiums_again", "labels": ["fig:rnp-two-ions"], "sha256": "2bc6ffead610826c22bddf8da1fbc29ee645feaf2b81418899f4b191d1472ac7", "kind": "drawing", "alt": "Two panels with the same plan. An oxygen atom comes from the left to a phosphorus atom, and a group leaves at the right. One magnesium ion touches the oxygen that comes, the other one the oxygen that leaves, and both touch the phosphate. On the left two phosphates leave, on the right the end of the intron."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-two-magnesiums-again", "source": "figs/B3/b3-07-two-magnesiums-again.py", "function": "two_magnesiums_again", "labels": ["fig:rnp-two-ions"], "sha256": "e29425a5066aa05071851c5215e4359804750cd7794d98c7a6e726aa93d131ee", "kind": "drawing", "alt": "Two panels with the same plan. An oxygen atom comes from the left to a phosphorus atom, and a group leaves at the right. One magnesium ion touches the oxygen that comes, the other one the oxygen that leaves, and both touch the phosphate. On the left two phosphates leave, on the right the end of the intron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

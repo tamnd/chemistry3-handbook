@@ -1,0 +1,14 @@
+key: he2026oil
+type: article
+authors: [Zhongqi He, Sunghyun Nam, Shannon I. Rogers, Sophie M. Pelitire, O. Modesto Olanya]
+title: "Storage quality and tocopherol content of crude glandless cottonseed oil under accelerated oxidation conditions in comparison with commercial cottonseed oil"
+journal: Foods
+volume: 15
+number: 10
+year: 2026
+pages: "1680"
+doi: 10.3390/foods15101680
+open: true
+note: "CC BY 4.0. Two cottonseed oils, a crude and a refined one, for 45 days at 60 degrees Celsius in capped tubes. We read the whole paper on the pages of the publisher and took Table 1; the tocopherol values between the first day and the last are read from Figure 3."
+uses:
+  E3/07: "Peroxide values, anisidine values and tocopherol of two oils over 45 days, for the data lab."

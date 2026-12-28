@@ -1,0 +1,13 @@
+key: boggy2010
+type: article
+authors: ["Gregory J. Boggy", "Peter J. Woolf"]
+title: "A Mechanistic Model of PCR for Accurate Quantification of Quantitative PCR Data"
+journal: "PLoS ONE"
+volume: "5"
+year: 2010
+pages: "e12355"
+doi: 10.1371/journal.pone.0012355
+open: true
+note: "Read in parts, with the tables S1 and S3. CC BY."
+uses:
+  B3/12: "Forty cycles in twelve glasses with known starts."

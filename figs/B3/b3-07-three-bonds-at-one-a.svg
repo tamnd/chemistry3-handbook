@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.27pt" viewBox="0 0 378.1 223.27">
 <!-- figure b3-07-three-bonds-at-one-a from figs/B3/b3-07-three-bonds-at-one-a.py, function three_bonds_at_one_a; fig:rnp-three-bonds -->
-<metadata id="m3-figure">{"name": "b3-07-three-bonds-at-one-a", "source": "figs/B3/b3-07-three-bonds-at-one-a.py", "function": "three_bonds_at_one_a", "labels": ["fig:rnp-three-bonds"], "sha256": "6ef6a98bd0967f146978f0ce14ab38ab86ea55f80ecdb3de1d9c1b248532ad5d", "kind": "structure", "alt": "A five-membered sugar with the base A at carbon 1 prime. A phosphate hangs at each of the carbon atoms 5 prime, 3 prime and 2 prime. The one at 5 prime goes to the letter before, the one at 3 prime to the letter behind, and the red one at 2 prime to the first letter of the intron."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-three-bonds-at-one-a", "source": "figs/B3/b3-07-three-bonds-at-one-a.py", "function": "three_bonds_at_one_a", "labels": ["fig:rnp-three-bonds"], "sha256": "cbe923f01508dc0300785f9de346caf87fa7e4cae0adaab91cb561f113c1ba62", "kind": "structure", "alt": "A five-membered sugar with the base A at carbon 1 prime. A phosphate hangs at each of the carbon atoms 5 prime, 3 prime and 2 prime. The one at 5 prime goes to the letter before, the one at 3 prime to the letter behind, and the red one at 2 prime to the first letter of the intron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

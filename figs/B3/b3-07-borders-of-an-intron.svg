@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.73pt" height="180.07pt" viewBox="0 0 363.73 180.07">
 <!-- figure b3-07-borders-of-an-intron from figs/B3/b3-07-borders-of-an-intron.py, function borders; fig:rnp-borders -->
-<metadata id="m3-figure">{"name": "b3-07-borders-of-an-intron", "source": "figs/B3/b3-07-borders-of-an-intron.py", "function": "borders", "labels": ["fig:rnp-borders"], "sha256": "d83be75f8689116a99fcfe14e06828a9a0c11b32d322e1df50e7dd53eb0b9338", "kind": "drawing", "alt": "Four rows of letters. Intron 1 begins after GCAG with GTCTG and ends with CTGTCTCCCAG. Intron 2 begins after CAGG with GTGAG and ends with CACGTCCTGGCAG. The letters GT and AG at the ends of the introns are marked."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-borders-of-an-intron", "source": "figs/B3/b3-07-borders-of-an-intron.py", "function": "borders", "labels": ["fig:rnp-borders"], "sha256": "23a297edd2ef0dd65f211613ade56044a4d126a46afde6a4770ca9f3aea71a9b", "kind": "drawing", "alt": "Four rows of letters. Intron 1 begins after GCAG with GTCTG and ends with CTGTCTCCCAG. Intron 2 begins after CAGG with GTGAG and ends with CACGTCCTGGCAG. The letters GT and AG at the ends of the introns are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

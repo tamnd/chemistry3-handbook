@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b3-07-insulin-with-introns from figs/B3/b3-07-insulin-with-introns.py, function insulin; fig:rnp-insulin -->
-<metadata id="m3-figure">{"name": "b3-07-insulin-with-introns", "source": "figs/B3/b3-07-insulin-with-introns.py", "function": "insulin", "labels": ["fig:rnp-insulin"], "sha256": "12277ab002592577618ed072968bb444f50d1c1a556919e29d191ca6a08838cd", "kind": "map", "alt": "The gene of insulin as a line of 1431 letters with three boxes. Exon 1 is short and pale, exon 2 begins just before ATG, exon 3 ends after TAG. Between them are intron 1 with 179 letters and intron 2 with 787 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-insulin-with-introns", "source": "figs/B3/b3-07-insulin-with-introns.py", "function": "insulin", "labels": ["fig:rnp-insulin"], "sha256": "2534f7a9cbdb4639ec0fea052076fc0ce37cb25a17c989e97a4d882546ebdc7c", "kind": "map", "alt": "The gene of insulin as a line of 1431 letters with three boxes. Exon 1 is short and pale, exon 2 begins just before ATG, exon 3 ends after TAG. Between them are intron 1 with 179 letters and intron 2 with 787 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

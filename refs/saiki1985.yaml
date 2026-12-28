@@ -1,0 +1,12 @@
+key: saiki1985
+type: article
+authors: ["Randall K. Saiki", "Stephen Scharf", "Fred Faloona", "Kary B. Mullis", "Glenn T. Horn", "Henry A. Erlich", "Norman Arnheim"]
+title: "Enzymatic Amplification of β-Globin Genomic Sequences and Restriction Site Analysis for Diagnosis of Sickle Cell Anemia"
+journal: "Science"
+volume: "230"
+year: 1985
+pages: "1350-1354"
+doi: 10.1126/science.2999980
+note: "Only the abstract was read. It gives 220,000 times for the growth."
+uses:
+  B3/12: "The first number for the growth of a text between two primers."
