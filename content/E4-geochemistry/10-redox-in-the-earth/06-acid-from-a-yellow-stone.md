@@ -52,7 +52,7 @@ Ricardo Amils and his group doubt it [@amils2014]. Ground water flows through cr
 ::: check chk:rbd-orange-brook
 A brook is clear up in the hills. It runs past a heap of dark stone from an old mine, and one kilometre further down its bed is orange.
 
-1. Which equation of this section gives the colour, and which gives most of the acid of the first step?
+1. Which equation gives the colour, and which one gives the first half of the acid?
 2. Another brook runs past the same stone, but through a valley of limestone. What will be different, and what will be the same?
 3. Which one measurement would you ask the water office for, to test your answer to 2?
 :::

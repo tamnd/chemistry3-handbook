@@ -1,26 +1,26 @@
 # M2, chapter 9. Computed from the cost of a pair in salt, 2.12 eV, without the entropy of the neighbours. The still picture is figs/M2/m2-09-cost-against-mixing.py.
 inputs:
   - key: x
-    label: {en: "Empty places in a million", vi: "Số nút trống trong một triệu nút"}
+    label: {en: "Empty places in a million", vi: "Số chỗ trống trong một triệu chỗ"}
     min: 0
     max: 14
     step: 0.2
     start: 1
   - key: t
-    label: {en: "Temperature in K", vi: "Nhiệt độ, K"}
+    label: {en: "Temperature in K", vi: "Nhiệt độ (K)"}
     min: 900
     max: 1070
     step: 10
     start: 1000
 readout:
   - key: cost
-    label: {en: "Cost, J/mol", vi: "Chi phí, J/mol"}
+    label: {en: "Cost, J/mol", vi: "Cái giá (J/mol)"}
     digits: 3
   - key: gain
-    label: {en: "Gain from mixing, J/mol", vi: "Phần lợi do trộn, J/mol"}
+    label: {en: "Gain from mixing, J/mol", vi: "Phần lợi do trộn (J/mol)"}
     digits: 3
   - key: sum
-    label: {en: "Cost minus gain, J/mol", vi: "Chi phí trừ phần lợi, J/mol"}
+    label: {en: "Cost minus gain, J/mol", vi: "Cái giá trừ phần lợi (J/mol)"}
     digits: 3
 say:
   none:
@@ -28,16 +28,16 @@ say:
     vi: "Một tinh thể không khuyết tật: không tốn gì và không lợi gì. Hãy dịch sang phải một bước và nhìn đường cong phía dưới."
   few:
     en: "Too few empty places. One more costs less than its mixing gives."
-    vi: "Còn quá ít nút trống. Thêm một nút nữa tốn ít hơn phần lợi do trộn mà nó đem lại."
+    vi: "Còn quá ít chỗ trống. Thêm một chỗ nữa thì tốn ít hơn phần lợi do trộn mà nó đem lại."
   low:
     en: "You are at the lowest place, or close to it. Here the crystal is in balance."
     vi: "Bạn đang ở chỗ thấp nhất, hoặc rất gần chỗ đó. Ở đây tinh thể đạt cân bằng."
   many:
     en: "Too many. The crystal is still better off than without a fault, but it would gain by closing some of them."
-    vi: "Quá nhiều. Tinh thể vẫn có lợi hơn so với khi không có khuyết tật, nhưng lấp bớt vài nút thì còn lợi hơn."
+    vi: "Quá nhiều. Tinh thể vẫn lợi hơn khi không có khuyết tật nào, nhưng lấp bớt vài chỗ thì còn lợi hơn nữa."
   loss:
     en: "Far too many. Now the cost is larger than the gain, and even the perfect crystal would be better off."
-    vi: "Quá nhiều đi. Giờ chi phí lớn hơn phần lợi, và ngay cả tinh thể hoàn hảo cũng có lợi hơn."
+    vi: "Nhiều quá mức. Bây giờ cái giá lớn hơn phần lợi, và ngay cả tinh thể hoàn hảo cũng lợi hơn."
 # Computed with a second program, figs/M2/_m2_vac.py.
 checks:
   - in: {x: 0, t: 1000}

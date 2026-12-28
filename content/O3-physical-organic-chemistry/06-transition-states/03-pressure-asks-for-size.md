@@ -47,7 +47,7 @@ $$ \ln\frac{k(p)}{k(0)} = -\frac{\Delta V^\ddagger\,p}{RT}. $$ {#eq:tsx-factor}
 
 *Turn it round.* Which volume doubles the rate at 100 MPa? $\Delta V^\ddagger = -2479 \times \ln 2/100 = \qty{-17.2}{cm^3/mol}$.
 
-*Look back.* Ten cm³ per mole is half the room of a mole of water (18 cm³). So a small change of size needs a huge pressure to be noticed. In an open flask you can forget the pressure.
+*Look back.* Ten cm³ per mole is a little more than half the room of a mole of water (18 cm³). So a small change of size needs a huge pressure to be noticed. In an open flask you can forget the pressure.
 :::
 
 ::: figure fig:tsx-press-the-flask {fig=o3-06-factor-against-pressure interactive=press-the-flask width=1}

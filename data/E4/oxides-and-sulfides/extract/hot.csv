@@ -1,0 +1,7 @@
+mineral,formula,T_K,dfG_kJ_per_mol,log10_Kf,page
+bunsenite,NiO,298.15,-211.1,36.99,207
+bunsenite,NiO,1200,-132.4,5.76,207
+bunsenite,NiO,1300,-124.0,4.98,207
+wustite,Fe0.947O,298.15,-244.9,42.91,190
+wustite,Fe0.947O,1200,-185.9,8.09,190
+wustite,Fe0.947O,1300,-179.3,7.20,190

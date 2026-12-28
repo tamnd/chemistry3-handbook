@@ -1,0 +1,13 @@
+key: suer2021
+type: article
+authors: ["Terry-Ann Suer", "Julien Siebert", "Laurent Remusat", "James M. D. Day", "Stephan Borensztajn", "Beatrice Doisneau", "Guillaume Fiquet"]
+title: "Reconciling metal-silicate partitioning and late accretion in the Earth"
+journal: "Nature Communications"
+volume: "12"
+number: "2913"
+year: 2021
+doi: "10.1038/s41467-021-23137-5"
+open: true
+note: "Read in Europe PMC, PMC8131616, licence CC BY 4.0. Platinum between metal and stone at 43 to 111 GPa and 3600 to 4300 K."
+uses:
+  E4/02: "The surplus of gold and platinum metals in the mantle, their ratios, the 0.3 to 1 percent of late stones, and platinum at great heat."

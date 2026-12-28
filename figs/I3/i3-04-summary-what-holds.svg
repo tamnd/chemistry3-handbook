@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.87pt" height="180.07pt" viewBox="0 0 371.87 180.07">
 <!-- figure i3-04-summary-what-holds from figs/I3/i3-04-tasks.py, function summary; fig:hap-summary -->
-<metadata id="m3-figure">{"name": "i3-04-summary-what-holds", "source": "figs/I3/i3-04-tasks.py", "function": "summary", "labels": ["fig:hap-summary"], "sha256": "a37c9a62eab427fc3d470bad20a26f02322d59e3bb931a198e2f5dfc00cf4d7a", "kind": "drawing", "alt": "A table: neighbour, atoms, electrons in the two counts, and a measured number. Ethene on platinum(II) 2, 2 and 2, C to C 139.3 pm. An alkyne 2, 2 and 2, angle 161.5 degrees. Allyl 3, 3 and 4, 198 and 202 pm to nickel. Cyclobutadiene 4, 4 and 4, sides of 142.6 pm. Cp 5, 5 and 6, one line. Benzene 6, 6 and 6, 173 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-summary-what-holds", "source": "figs/I3/i3-04-tasks.py", "function": "summary", "labels": ["fig:hap-summary"], "sha256": "b0edaa5ccca7514eba56bc80bfa258fc7bd8cb1f82da81d8eeab5cbc2bc70f71", "kind": "drawing", "alt": "A table: neighbour, atoms, electrons in the two counts, and a measured number. Ethene on platinum(II) 2, 2 and 2, C to C 139.3 pm. An alkyne 2, 2 and 2, angle 161.5 degrees. Allyl 3, 3 and 4, 198 and 202 pm to nickel. Cyclobutadiene 4, 4 and 4, sides of 142.6 pm. Cp that walks 1, 1 and 2, one line. Benzene 6, 6 and 6, 173 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

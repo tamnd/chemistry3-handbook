@@ -1,0 +1,11 @@
+key: wikipediahed2026
+type: web
+title: "HED meteorite"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/HED_meteorite
+accessed: 2026-12-28
+open: true
+note: "A group of meteorites that probably comes from the asteroid Vesta, with its rocks and ages."
+uses:
+  E4/01: "Basalts from a small body that was once melted."

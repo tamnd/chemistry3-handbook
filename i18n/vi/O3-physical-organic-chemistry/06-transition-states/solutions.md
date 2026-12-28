@@ -197,7 +197,7 @@ Mười mét nước ép mạnh như không khí, khoảng 0,1 MPa. Ở (d) hãy
 :::
 
 ::: answer exr:tsx-the-deepest-sea
-*(a)* Khoảng 110 MPa. *(b)* 1,6. *(c)* 2,6. *(d)* Khoảng 6 độ. cái lạnh quan trọng hơn.
+*(a)* Khoảng 110 MPa. *(b)* 1,6. *(c)* 2,6. *(d)* Khoảng 6 độ. Cái lạnh quan trọng hơn.
 :::
 
 ::: solution exr:tsx-the-deepest-sea

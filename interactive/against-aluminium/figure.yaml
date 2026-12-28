@@ -1,0 +1,43 @@
+# E4, chapter 2. 24 elements of the crust, each divided by its share in the CI chondrite, and then by the same quotient of a friend. The reader chooses the friend.
+# factor = (crust / chondrite) / (friend in the crust / friend in the chondrite), the equation of the section "Measured against a friend".
+# The numbers in ppm are those of data/E4/crust-and-chondrite. The still picture is figs/E4/e4-02-friend.py (against aluminium).
+inputs:
+  - key: friend
+    label: {en: "Friend: 0 none, 1 aluminium, 2 titanium, 3 magnesium", vi: "Nguyên tố làm chuẩn: 0 không có, 1 nhôm, 2 titanium, 3 magnesium"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: nickel
+    label: {en: "Nickel", vi: "Nickel"}
+    digits: 5
+  - key: gold
+    label: {en: "Gold", vi: "Vàng"}
+    digits: 5
+  - key: iron
+    label: {en: "Iron", vi: "Sắt"}
+    digits: 3
+say:
+  none:
+    en: "No friend yet. This is only the share in the crust divided by the share in the chondrite. Which point stays at 1 if you divide by aluminium?"
+    vi: "Chưa có nguyên tố làm chuẩn. Đây chỉ là phần trong vỏ Trái Đất chia cho phần trong chondrite. Nếu chia cho nhôm thì điểm nào nằm ở số 1?"
+  aluminium:
+    en: "All points have moved down by the same step, and aluminium is at 1. Now a point below the line means a loss."
+    vi: "Mọi điểm cùng hạ xuống một bước như nhau, và nhôm nằm ở số 1. Bây giờ điểm nằm dưới đường kẻ có nghĩa là bị mất."
+  titanium:
+    en: "Titanium tells nearly the same story as aluminium. The order has not changed."
+    vi: "Titanium kể gần đúng câu chuyện của nhôm. Thứ tự không đổi."
+  magnesium:
+    en: "Now iron looks as if it had been kept. But the friend has run away: most of the magnesium is in the mantle."
+    vi: "Bây giờ sắt trông như được giữ lại. Nhưng chính nguyên tố làm chuẩn đã bỏ đi: phần lớn magnesium nằm trong lớp phủ."
+# By hand: nickel has 75 of 11,180 ppm, that is 0.0067; aluminium has 82,300 of 8470, that is 9.7; 0.0067 / 9.7 = 0.00069.
+checks:
+  - in: {friend: 0}
+    out: {nickel: 0.0067084078712, gold: 0.0266666666667, iron: 0.304324324324, say: none}
+  - in: {friend: 1}
+    out: {nickel: 0.000690403580426, gold: 0.0027444309437, iron: 0.0313198909724, say: aluminium}
+  - in: {friend: 2}
+    out: {nickel: 0.000520195838433, gold: 0.00206783625731, iron: 0.0235984826932, say: titanium}
+  - in: {friend: 3}
+    out: {nickel: 0.027524626287, gold: 0.109413447783, iron: 1.24864400882, say: magnesium}

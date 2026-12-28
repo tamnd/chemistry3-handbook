@@ -1,0 +1,11 @@
+key: wikipediaseismicwave2026
+type: web
+title: "Seismic wave"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Seismic_wave
+accessed: 2026-12-28
+open: true
+note: "The kinds of waves of an earthquake and what they go through."
+uses:
+  E4/01: "P waves go through solids and liquids, S waves only through solids."

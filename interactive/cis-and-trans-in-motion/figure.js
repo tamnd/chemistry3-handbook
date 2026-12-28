@@ -64,8 +64,8 @@ chbFigure("cis-and-trans-in-motion", (function () {
       word(390, 74, vi ? "tổng các mũi tên" : "sum of the arrows");
       if (m.strength > 0) arrow(390 - 36 * e[0] * v.swing, 150 - 36 * e[1] * v.swing, 72 * e[0] * v.swing, 72 * e[1] * v.swing, 5);
       if (m.strength === 0 || v.swing === 0) out.push('<circle cx="390" cy="150" r="4" style="fill:' + RED + '"/>');
-      word(390, 250, m.strength > 0 ? (vi ? "vạch ở " : "band at ") + Math.round(m.band) : (vi ? "không có vạch" : "no band"), "font-weight:700;fill:" + BLUE);
-      word(390, 272, (vi ? "cường độ " : "strength ") + f(m.strength));
+      word(390, 250, m.strength > 0 ? (vi ? "dải ở " : "band at ") + Math.round(m.band) : (vi ? "không có dải" : "no band"), "font-weight:700;fill:" + BLUE);
+      word(390, 272, (vi ? "độ mạnh " : "strength ") + f(m.strength));
       return decimals(out.join(""), t);
     },
   };

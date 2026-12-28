@@ -21,7 +21,7 @@ inputs:
     start: 1
 readout:
   - key: strength
-    label: {en: "Strength in the infrared", vi: "Cường độ trong phổ hồng ngoại"}
+    label: {en: "Strength in the infrared", vi: "Độ mạnh trong phổ hồng ngoại"}
     unit: ""
     digits: 2
 say:
@@ -30,19 +30,19 @@ say:
     vi: "Mỗi mũi tên đều có một mũi tên ngược lại, và tổng luôn bằng không. Ánh sáng hồng ngoại không thấy kiểu này."
   pair:
     en: "One end gets longer while the other gets shorter, and the arrows add. Patterns 3 and 4 look the same along two axes: one pace, one band."
-    vi: "Một đầu dài ra trong khi đầu kia ngắn lại, và các mũi tên cộng lại. Kiểu 3 và 4 giống nhau theo hai trục: cùng một nhịp, một vạch."
+    vi: "Một đầu dài ra trong khi đầu kia ngắn lại, và các mũi tên cộng lại. Kiểu 3 và 4 giống nhau theo hai trục: cùng một nhịp, một dải."
   loan:
     en: "All four in step. The pair up and down cancels, and only the two singles have a sum. The band at the top is weak."
-    vi: "Cả bốn cùng nhịp. Cặp trên và dưới triệt tiêu nhau, chỉ hai phân tử lẻ có tổng. Vạch cao nhất thì yếu."
+    vi: "Cả bốn cùng nhịp. Cặp trên và dưới triệt tiêu nhau, chỉ hai đỉnh lẻ có tổng khác không. Dải cao nhất thì yếu."
   singles:
     en: "The two singles get longer while the pair gets shorter. The pair cancels again, and the singles have a larger sum than before."
-    vi: "Hai phân tử lẻ dài ra trong khi cặp kia ngắn lại. Cặp lại triệt tiêu, và hai phân tử lẻ có tổng lớn hơn trước."
+    vi: "Hai đỉnh lẻ dài ra trong khi cặp kia ngắn lại. Cặp lại triệt tiêu, và hai đỉnh lẻ có tổng lớn hơn trước."
   against:
     en: "The two singles swing against each other. At a right angle their arrows still add to something."
-    vi: "Hai phân tử lẻ dao động ngược nhau. Ở góc vuông, các mũi tên của chúng vẫn cộng thành một tổng."
+    vi: "Hai đỉnh lẻ dao động ngược nhịp. Ở góc vuông, các mũi tên của chúng vẫn cộng thành một tổng."
   across:
     en: "The pair swings against each other. Its two arrows point the same way: the strongest band."
-    vi: "Hai phân tử của cặp dao động ngược nhau. Hai mũi tên cùng chiều: vạch mạnh nhất."
+    vi: "Hai phân tử của cặp dao động ngược nhịp. Hai mũi tên cùng chiều: dải mạnh nhất."
 # By hand: a matrix of four springs for each shape, solved with numpy; the strength is the square of the sum of the arrows.
 checks:
   - in: {shape: 0, pattern: 1, swing: 1}

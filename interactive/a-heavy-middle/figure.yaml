@@ -1,0 +1,48 @@
+# E4, chapter 1. A ball in two parts, each of one density. The core has 3481 / 6371 of the radius, as in the Earth, and the reader moves its share of the mass.
+# k = 0.4 (x q^2 + (1 - x)(1 - q^5) / (1 - q^3)), from the two sums of the section "Two sums, two unknowns". The still picture is figs/E4/e4-01-earth.py (a heavy middle).
+inputs:
+  - key: share
+    label: {en: "Share of the mass in the core", vi: "Phần khối lượng nằm trong lõi"}
+    unit: "%"
+    min: 17
+    max: 60
+    step: 0.5
+    start: 17
+readout:
+  - key: turning
+    label: {en: "Turning number", vi: "Số quay"}
+    unit: ""
+    digits: 4
+  - key: core
+    label: {en: "Density of the core", vi: "Khối lượng riêng của lõi"}
+    unit: "kg/m³"
+    digits: 0
+  - key: mantle
+    label: {en: "Density of the mantle", vi: "Khối lượng riêng của lớp phủ"}
+    unit: "kg/m³"
+    digits: 0
+say:
+  even:
+    en: "Core and mantle are nearly equally dense, and the number is near 0.4. Move mass into the core. Guess first: does the number rise or fall?"
+    vi: "Lõi và lớp phủ gần như đặc bằng nhau, và con số ở gần 0,4. Hãy chuyển khối lượng vào lõi. Hãy đoán trước: con số tăng hay giảm?"
+  more:
+    en: "The number falls. The Earth has 0.3307, so still more of its mass must sit in the middle."
+    vi: "Con số giảm. Trái Đất có 0,3307, vậy phải có thêm khối lượng nằm ở giữa."
+  earth:
+    en: "This ball turns as the Earth does. The measured core has 32.5 % of the mass, a little less, because the real density also grows inside of each part."
+    vi: "Quả cầu này quay như Trái Đất. Lõi đo được chiếm 32,5 % khối lượng, ít hơn một chút, vì khối lượng riêng thật còn tăng dần bên trong mỗi phần."
+  past:
+    en: "Too much. Under the same push this ball would turn faster than the Earth."
+    vi: "Quá nhiều. Với cùng một lực đẩy, quả cầu này sẽ quay nhanh hơn Trái Đất."
+# From a second calculation in Python, with the mean density 5513 kg/m3.
+checks:
+  - in: {share: 17}
+    out: {turning: 0.39769105103279395, core: 5745.762350548383, mantle: 5467.63349743243, say: even}
+  - in: {share: 20}
+    out: {turning: 0.3876328203343605, core: 6759.720412409863, mantle: 5270.0081902963175, say: more}
+  - in: {share: 32.5}
+    out: {turning: 0.3457235257575543, core: 10984.545670166026, mantle: 4446.569410562518, say: more}
+  - in: {share: 37}
+    out: {turning: 0.33063617970990405, core: 12505.482762958245, mantle: 4150.13144985835, say: earth}
+  - in: {share: 60}
+    out: {turning: 0.25352307768858057, core: 20279.161237229586, mantle: 2635.0040951481587, say: past}

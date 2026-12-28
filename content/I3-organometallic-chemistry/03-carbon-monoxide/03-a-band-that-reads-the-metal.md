@@ -104,7 +104,7 @@ Where does the band of carbon monoxide go when carbon-12 is replaced by carbon-1
 
 *Work it out.* The spring is the same, since both kinds of carbon have the same electrons. Only $\mu$ changes: from 6.857 to 7.173 u. In @eq:cbo-stiffness $k$ stays, so the band goes with $1/\sqrt{\mu}$:
 
-$$\frac{\tilde\nu_{13}}{\tilde\nu_{12}} = \sqrt{\frac{6.857}{7.173}} = 0.978$$
+$$\frac{\tilde\nu_{13}}{\tilde\nu_{12}} = \sqrt{\frac{\qty{6.857}{}}{\qty{7.173}{}}} = \qty{0.978}{}$$
 
 2143 becomes 2095, and 2000 becomes 1955.
 

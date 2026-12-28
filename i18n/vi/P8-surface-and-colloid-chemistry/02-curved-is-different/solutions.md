@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P8-surface-and-colloid-chemistry/02-curved-is-different/solutions.md
-source_hash: 74ba84fb
+source_hash: 753f9e56
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Bong bóng xà phòng lớn (5 mm) có $4\times0{,}025/0{,}005 = \qty{20}{Pa}$, bong bóng nhỏ (1 mm) có 100 Pa. Giọt nước (1 mm) có $2\times0{,}072/0{,}001 = \qty{144}{Pa}$. Một mặt giá cao thắng hai mặt giá thấp.
 2. Nó giảm, vì $r$ tăng. Áp suất của nước phía trên bọt cũng giảm, và giảm nhiều hơn hẳn.
 3. Nó có nhiều không khí hơn, điều đó đúng. Nhưng áp suất không phải là lượng không khí. Áp suất là cái mà bề mặt đòi hỏi, và bong bóng to đòi ít hơn.
-4. Hai áp suất bằng nhau, nên không có gì phải xảy ra ngay. Nhưng cho một bong bóng nhỏ hơn một sợi tóc xem. Khi ấy áp suất của nó cao hơn, nó mất không khí, và nó lại càng nhỏ đi. Đó là cây bút chì đứng trên đầu nhọn.
+4. Hai áp suất bằng nhau, nên không có gì phải xảy ra ngay. Nhưng hãy cho một bong bóng nhỏ hơn bong bóng kia một chút xíu. Khi ấy áp suất của nó cao hơn, nó mất không khí, và nó lại càng nhỏ đi. Đó là cây bút chì đứng trên đầu nhọn.
 :::
 
 ::: answer chk:crv-two-radii
@@ -23,7 +23,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:crv-kelvin
-1. Giọt nhỏ cần 123 phần trăm và giọt lớn cần 102. Không khí ở đâu đó giữa hai số. Vậy giọt nhỏ khô đi, và giọt lớn lớn thêm.
+1. Giọt nhỏ cần 123 phần trăm và giọt lớn cần 102. Không khí ở đâu đó giữa hai số. Vậy giọt nhỏ khô đi, còn giọt to thì lớn thêm.
 2. Không. Một phần ba nhân với ba là một. Nó là 1,04 nm, gần bằng của nước.
 3. $1{,}05/(-\ln0{,}80) = \qty{4.7}{nm}$ hoặc nhỏ hơn, nếu nước làm ướt vải.
 4. Thấp hơn. $l_\mathrm{K}$ có $\gamma$ ở tử số và $T$ ở mẫu số, và cả hai thay đổi đều làm nó nhỏ đi.
@@ -133,7 +133,7 @@ Quả cầu có diện tích $3/r$ cho mỗi đơn vị thể tích. Làm một 
 :::
 
 ::: solution exr:crv-cluster-water
-(a) $A = \qty{1.0e-3}{m^3}\times3/(0{,}5\times10^{-9}) = \qty{6.0e6}{m^2}$. Với 72 mJ/m², nó tốn 430 kJ. Làm một lít nóng lên từ 0 đến 100 °C cần 418 kJ. Khi các quả cầu nhập lại, nước nhận lại năng lượng này, đủ để nóng thêm khoảng 100 K. (b) $x = e^{1{,}05/0{,}5} = 8$. Nó sẽ khô nhanh gấp tám lần nước khác. Ở kích thước này, cả hai con số chỉ là thô. (c) Không có gì ngăn gói này với gói bên cạnh. Trong nước lỏng, mỗi phân tử bám vào các láng giềng của nó, và nó đổi láng giềng trong khoảng một phần nghìn tỉ của một giây. Không có ranh giới nào giữ được hàng tuần, nên cũng không có bề mặt nào phải trả tiền.
+(a) $A = \qty{1.0e-3}{m^3}\times3/(0{,}5\times10^{-9}) = \qty{6.0e6}{m^2}$. Với 72 mJ/m², nó tốn 430 kJ. Làm một lít nóng lên từ 0 đến 100 °C cần 418 kJ. Khi các quả cầu nhập lại, nước nhận lại năng lượng này, đủ để nóng thêm khoảng 100 K. (b) $x = e^{1{,}05/0{,}5} = 8$. Nó sẽ khô nhanh gấp tám lần nước khác. Ở kích thước này, cả hai con số chỉ là thô. (c) Không có gì ngăn gói này với gói bên cạnh. Trong nước lỏng, mỗi phân tử bám vào các láng giềng của nó, và nó đổi láng giềng trong khoảng một phần nghìn tỉ của một giây. Không có ranh giới nào giữ được nhiều tuần, nên cũng không có bề mặt nào phải trả tiền.
 :::
 
 ::: hint exr:crv-melting-data
@@ -149,5 +149,5 @@ Số phân tử là $pV/kT$.
 :::
 
 ::: solution exr:crv-nuclei-in-a-cubic-metre
-(a) $N = 4\times2339/(4{,}05\times10^{-21}) = 2{,}3\times10^{24}$. Với $e^{-45{,}5} = 1{,}7\times10^{-20}$, ở mỗi thời điểm có khoảng 40 000 mầm tới hạn. Hàng ấy dài $4\times10^4\times\qty{1.56}{nm} = \qty{62}{µm}$, nhỏ hơn bề rộng của một sợi tóc. (b) $1{,}2\times10^{24}\times e^{-182}\approx10^{-55}$. Bạn sẽ phải tìm trong $10^{55}$ mét khối mới thấy một cái. (c) Trong trường hợp đầu, lúc nào cũng có vài nghìn cụm ở trên đỉnh. Chúng đến và đi nhiều triệu lần mỗi giây, và khoảng một nửa những cụm bước thêm một bước thì lăn xuống phía bên kia. Vì thế chỉ chốc lát là có giọt. Trong trường hợp thứ hai, đỉnh đồi trống không, và đợi lâu đến mấy theo cỡ thời gian thường ngày cũng không ích gì. Phần $e^{-\Delta G^*/kT}$ là một quy tắc thô, nhưng thừa hay thiếu một nghìn lần cũng không thay đổi gì trong câu trả lời này.
+(a) $N = 4\times2339/(4{,}05\times10^{-21}) = 2{,}3\times10^{24}$. Với $e^{-45{,}5} = 1{,}7\times10^{-20}$, ở mỗi thời điểm có khoảng 40 000 mầm tới hạn. Hàng ấy dài $4\times10^4\times\qty{1.56}{nm} = \qty{62}{µm}$, nhỏ hơn bề rộng của một sợi tóc. (b) $1{,}2\times10^{24}\times e^{-182}\approx10^{-55}$. Bạn sẽ phải tìm trong $10^{55}$ mét khối mới thấy một cái. (c) Trong trường hợp đầu, lúc nào cũng có khoảng 40 000 cụm ở trên đỉnh. Chúng đến và đi nhiều triệu lần mỗi giây, và khoảng một nửa những cụm bước thêm một bước thì lăn xuống phía bên kia. Vì thế chỉ chốc lát là có giọt. Trong trường hợp thứ hai, đỉnh đồi trống không, và đợi lâu đến mấy theo cỡ thời gian thường ngày cũng không ích gì. Phần $e^{-\Delta G^*/kT}$ là một quy tắc thô, nhưng thừa hay thiếu một nghìn lần cũng không thay đổi gì trong câu trả lời này.
 :::

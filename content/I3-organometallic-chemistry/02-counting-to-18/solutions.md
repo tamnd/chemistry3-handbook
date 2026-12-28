@@ -11,7 +11,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:ctn-find-the-mistake
-1. The last line. The ion has the charge 1−, and subtracting −1 means *adding* 1. The sheet has taken 1 away.
+1. The line of the charge. The ion has the charge 1−, and subtracting −1 means *adding* 1. The sheet has taken 1 away.
 2. $10 + 3 + 2 + 1 = 16$. It is a flat square, and 16 is what one expects of it.
 3. Because the friend finds an error in each right count that is not 18, and never looks at a wrong count that is 18 by chance. A check has to be able to fail in both directions. Better: count a second time with ions.
 :::

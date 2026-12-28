@@ -1,0 +1,11 @@
+title: Perovskite và spinel
+budget: 46
+concepts: [perovskite-structure, tolerance-factor, octahedral-tilt, ferroelectricity, ferrimagnetism]
+figures: [m2-13-opening-family-tree, m2-13-three-views-strontium-titanate, m2-13-corners-only, m2-13-twelve-around-one, m2-13-two-ways-to-draw-it, m2-13-check-count-the-cell, m2-13-two-diagonals, m2-13-lean-until-it-fits, m2-13-distances-of-calcium, m2-13-factor-of-many, m2-13-right-and-wrong, m2-13-check-which-leans, m2-13-shift-of-titanium, m2-13-well-with-two-bottoms, m2-13-loop-of-a-switch, m2-13-four-forms-in-a-row, m2-13-electrons-help-the-shift, m2-13-check-can-it-switch, m2-13-one-eighth-one-half, m2-13-spinel-in-eight-blocks, m2-13-oxygen-has-room, m2-13-normal-to-inverse, m2-13-check-write-the-filling, m2-13-arrows-of-magnetite, m2-13-magnets-of-four-kinds, m2-13-cold-against-hot, m2-13-inside-the-earth, m2-13-lab-paper-squares, m2-13-error-cube-is-normal, m2-13-problem-leaned-net, m2-13-problem-three-frames, m2-13-problem-spinel-moments, m2-13-summary-two-families]
+sims: []
+data: [M2/frames, M2/tolerance]
+sources: [atsdrlead2020, bartel2019, cod1010031, cod1513252, cod1543900, cod1567488, cod2100858, cod9000926, cod9002044, cod9006864, goldschmidt1926, kerroum2020, oneill1983, shannon1976, shannonpymatgen2023, wikipediabariumtitanate2026, wikipediacurietemperature2026, wikipediaferrimagnetism2026, wikipediaferroelectricity2026, wikipediahelenmegaw2026, wikipedialodestone2026, wikipedianeodymiummagnet2026, wikipediaperovskite2026, wikipediasilicateperovskite2026, wikipediaspinelgem2026, wikipediatolerancefactor2026]
+source: content/M2-solid-state-chemistry/13-perovskite-and-spinel/chapter.yaml
+source_hash: fe97897f
+translator: agent:vi-2026-12
+reviewed_by: ""

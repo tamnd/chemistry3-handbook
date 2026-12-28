@@ -12,7 +12,7 @@ Three witnesses and the time that each can speak for, from the sources of this s
 
 **Red beds.** Sand on land has a red skin only if oxygen came to its iron. The oldest red beds on land that have been dated are about 2.3 billion years old [@shawwa2024].
 
-*The weak point:* a skin can come later than the sand. And if none are found in older stone, that may mean that none formed, or that none are left, or that nobody has looked at the right place.
+*The weak point:* a skin can come later than the sand. And if none are found in older stone, that may mean that none formed, or that none are left, or that nobody has looked at the right place. In the stone behind the date above, new quartz grew over the red skin and locked it in. So there the skin is old too [@shawwa2024].
 
 **Old grains.** River sand older than about 2.4 billion years has round grains of pyrite and of iron carbonate in it. A grain gets round by a long trip. On such a trip through today's air pyrite would be eaten (@sec:rbd-yellow-stone). In younger river sand such grains are missing [@wikipediagreatoxidation2026]. Soils tell the same story. Before that time water washed the iron out of them, so it was $\ce{Fe^2+}$.
 

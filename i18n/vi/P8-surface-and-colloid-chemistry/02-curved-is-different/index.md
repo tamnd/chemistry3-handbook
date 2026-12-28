@@ -23,7 +23,7 @@ Sau chương này bạn có thể:
 - tìm áp suất trong một giọt, trong một bọt khí và trong một bong bóng xà phòng, từ công và từ lực;
 - đọc ra hai độ cong của một mặt, và nói vì sao một màng giữa hai vòng dây không có áp suất thêm;
 - tính áp suất hơi của một giọt nhỏ, và nói từ kích thước nào thì độ cong quan trọng;
-- nói vì sao giọt lớn, bọt lớn và tinh thể lớn lớn lên nhờ những cái nhỏ, và điều gì làm chúng chậm lại;
+- nói vì sao những giọt, bọt và tinh thể to lại lớn thêm nhờ những cái nhỏ, và điều gì làm chúng chậm lại;
 - tính ngọn đồi đứng trước sự ra đời của một giọt, và nói bụi làm gì với ngọn đồi ấy;
 - đổi bề rộng của một cái lỗ thành nhiệt độ nóng chảy của nước đá trong lỗ.
 
@@ -32,7 +32,7 @@ Sau chương này bạn có thể:
 1. Một mét vuông mặt nước tốn 72 mJ ở 25 °C. Một khung dây giữ một cái màng, và sợi dây của khung rộng 10 cm. Màng kéo mạnh bao nhiêu nếu sức căng của nó là 25 mN/m? (Chương 1)
 2. Thể tích của một quả cầu là $\tfrac43\pi r^3$. Nó tăng bao nhiêu khi $r$ tăng một bước nhỏ $\mathrm{d}r$? Còn bề mặt $4\pi r^2$ của nó thì sao?
 3. Ở một nhiệt độ cố định, một mol khí lí tưởng đi từ áp suất $p_0$ đến $p$. Năng lượng Gibbs của nó thay đổi bao nhiêu? (P3 Chương 6)
-4. Ở 25 °C, $kT$ lớn bao nhiêu? Một bước tốn $10\,kT$. Khoảng bao nhiêu lần thì có một cú đẩy của nhiệt đủ sức cho bước ấy?
+4. Ở 25 °C, $kT$ lớn bao nhiêu? Một bước tốn $10\,kT$. Cứ khoảng bao nhiêu cú đẩy của nhiệt thì có một cú đủ mạnh cho bước ấy?
 
 Các câu trả lời là: (1) Hai mặt, nên $2\times0{,}025\times0{,}10 = \qty{5.0e-3}{N}$. (2) Thêm $4\pi r^2\,\mathrm{d}r$, và bề mặt thêm $8\pi r\,\mathrm{d}r$. (3) Thêm $RT\ln(p/p_0)$. (4) $\qty{4.12e-21}{J}$. Phần đủ sức là $e^{-10}$, khoảng một lần trong 22 000 lần thử.
 

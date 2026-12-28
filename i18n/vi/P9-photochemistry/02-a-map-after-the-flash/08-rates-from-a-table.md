@@ -25,7 +25,7 @@ Bạn cần giấy, bút chì và máy tính bỏ túi. Các con số do ngườ
 3. *Vẽ mặt phẳng.* Đặt $\log_{10}k_\mathrm{f}$ sang phải, từ 4 đến 9, và $\log_{10}k_\mathrm{nr}$ lên trên, từ 6 đến 9. Đánh dấu năm điểm.
 4. *Vẽ đường thẳng* mà trên đó một nửa số photon trở lại. Những phân tử nào nằm dưới nó?
 5. *Cho lời khuyên.* Với mỗi phân tử: bạn sẽ thay đổi điều gì để có nhiều ánh sáng hơn từ 100 photon? Phát sáng nhanh hơn thì có ích hơn, hay mất chậm hơn?
-6. *Nghi ngờ.* Hiệu suất của mTurquoise2 được ghi là 0,93. Cho nó là 0,92 hoặc 0,94. $k_\mathrm{nr}$ nằm trong khoảng nào? Còn $k_\mathrm{f}$?
+6. *Nghi ngờ.* Hiệu suất của mTurquoise2 được ghi là 0,93. Giả sử nó là 0,92 hoặc 0,94. $k_\mathrm{nr}$ nằm trong khoảng nào? Còn $k_\mathrm{f}$?
 
 :::
 

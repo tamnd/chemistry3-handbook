@@ -1,0 +1,1 @@
+- Fixed: Eight sentences and four figure labels of I3 Chapter 2 in Vietnamese say what they mean at the first reading, and a solution names the right line of the sheet.

@@ -1,0 +1,11 @@
+key: wikipediamercuryplanet2026
+type: web
+title: "Mercury (planet)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mercury_(planet)
+accessed: 2026-12-28
+open: true
+note: "The planet Mercury, its large core and the ideas about it."
+uses:
+  E4/01: "The radius of the core of Mercury."

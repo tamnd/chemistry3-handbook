@@ -10,7 +10,7 @@ You cannot wait for the end, but you can catch the beginning. A chemist puts the
 
 Such measurements have been made for many minerals, at many pH values and temperatures. In 2004 two geochemists collected them and put each mineral into one formula [@palandri2004]:
 $$ k_\mathrm{r} = k_\mathrm{a}\,\mathrm{e}^{-\frac{E_\mathrm{a}}{R}\left(\frac1T-\frac1{T_{25}}\right)}\,10^{-n\,\mathrm{pH}} + k_\mathrm{n}\,\mathrm{e}^{-\frac{E_\mathrm{n}}{R}\left(\frac1T-\frac1{T_{25}}\right)} . $$ {#eq:wea-rate}
-Two ways run side by side. In the first, the *acid way*, hydrogen ions take part, so it becomes faster when the pH falls. The second, the *neutral way*, works with water only. At 25 °C, where $T = T_{25}$, both exponentials are 1. In a strong base there is a third way, which rain does not need.
+Two ways run side by side. In the first, the *acid way*, hydrogen ions take part, so it becomes faster when the pH falls. The second, the *neutral way*, works with water only. At 25 °C, where $T = T_{25}$, both exponentials are 1. For many minerals there is a third way in a strong base, which rain does not need. For calcite the third way goes with carbon dioxide instead. At the little carbon dioxide of the air it would add only about 5 percent, so we leave it out.
 
 | Mineral | $\log k_\mathrm{a}$ | $n$ | $\log k_\mathrm{n}$ | $E_\mathrm{n}$, kJ/mol | $\log k_\mathrm{r}$ at pH 5.6 |
 | :--- | ---: | ---: | ---: | ---: | ---: |

@@ -17,7 +17,7 @@ inputs:
     start: -10
 readout:
   - key: factor
-    label: {en: "Factor for the rate constant", vi: "Hệ số nhân của hằng số tốc độ"}
+    label: {en: "Factor for the rate constant", vi: "Thừa số của hằng số tốc độ"}
     digits: 2
   - key: height
     label: {en: "Change of the height of the pass", vi: "Độ cao của đèo thay đổi"}

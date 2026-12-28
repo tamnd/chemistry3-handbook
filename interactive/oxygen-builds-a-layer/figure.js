@@ -36,7 +36,7 @@ chbFigure("oxygen-builds-a-layer", (function () {
       if (n > 3) over += ball(q, "fe", n === 4);
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + big + small + over +
         (n === 5 ? '<text class="lab" x="24" y="314">' + (vi ? "16 sắt, 17 oxygen" : "16 iron, 17 oxygen") + "</text>" : "") +
-        '<text class="lab" text-anchor="end" x="428" y="338">' + (vi ? "một lớp của tinh thể lí tưởng" : "one layer of an ideal crystal") + "</text>";
+        '<text class="lab" text-anchor="end" x="428" y="338">' + (vi ? "một lớp của một tinh thể lí tưởng" : "one layer of an ideal crystal") + "</text>";
     },
   };
 })());

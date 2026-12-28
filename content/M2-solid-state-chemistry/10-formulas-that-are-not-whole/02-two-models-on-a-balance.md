@@ -50,9 +50,9 @@ So a crystal of wüstite holds two kinds of iron ions. Is it a mixture of $\ce{F
 ## Two lines and six points {#sec:fex-density}
 
 Now to the balance. The cell of wüstite has the pattern of salt, with four places for iron and four for oxygen. If places for iron are empty, all four oxide ions are there, and the cell weighs
-$$ m_\mathrm{empty} = \frac{4\,[(1-x)\,M_\mathrm{Fe} + M_\mathrm{O}]}{N_\mathrm{A}} . $$ {#eq:fex-empty}
+$$ m_\text{empty} = \frac{4\,[(1-x)\,M_\mathrm{Fe} + M_\mathrm{O}]}{N_\mathrm{A}} . $$ {#eq:fex-empty}
 If oxygen was added, all four iron ions are there, and there are $4/(1-x)$ oxide ions. Then
-$$ m_\mathrm{added} = \frac{4\,[M_\mathrm{Fe} + M_\mathrm{O}/(1-x)]}{N_\mathrm{A}} = \frac{m_\mathrm{empty}}{1-x} . $$ {#eq:fex-added}
+$$ m_\text{added} = \frac{4\,[M_\mathrm{Fe} + M_\mathrm{O}/(1-x)]}{N_\mathrm{A}} = \frac{m_\text{empty}}{1-x} . $$ {#eq:fex-added}
 
 The volume of the cell is $a^3$, measured with X-rays, and it is the same in both cases. So the two densities differ by the factor $1/(1-x)$. For $x = 0.05$ this is 5 percent. No other number is needed for the decision.
 

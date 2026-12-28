@@ -19,7 +19,7 @@ Bốn mươi giọt lúc đầu và ở ba thời điểm về sau. Tổng lư�
 Khi một giọt nhỏ đã mất, không khí khô đi một chút, vì bớt đi một giọt đẩy nước vào nó. Bán kính vừa khớp dịch lên. Một giọt hôm qua còn thắng thì hôm nay có thể ở bên thua. Ở @fig:crv-ripening-in-steps, bốn mươi giọt còn hai mươi, rồi mười một, rồi năm. Bán kính trung bình tăng, dù không có nước nào đi vào.
 
 ::: definition def:crv-ripening (Sự chín Ostwald) {lean="none: tên của một quá trình"}
-**Sự chín Ostwald** là việc những giọt, bọt hay hạt lớn lớn lên nhờ những cái nhỏ. Chất đi qua khoảng không gian ở giữa, từng phân tử một. Không giọt nào phải chạm vào giọt nào.
+**Sự chín Ostwald** là việc những giọt, bọt hay hạt to lớn thêm nhờ những cái nhỏ. Chất đi qua khoảng không gian ở giữa, từng phân tử một. Không giọt nào phải chạm vào giọt nào.
 :::
 
 Wilhelm Ostwald mô tả nó năm 1896 [@wikipediaostwaldripening2026]. Câu "không giọt nào phải chạm vào giọt nào" rất quan trọng. Hai giọt gặp nhau và nhập vào nhau thì cũng thành một giọt lớn hơn. Đó là một quá trình khác, và Chương 11 cùng Chương 12 giữ hai quá trình này tách nhau.

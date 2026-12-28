@@ -91,7 +91,7 @@ For the pair in salt the enthalpy is 2.12 eV and the entropy $6.2\,k_\mathrm{B}$
 *How many places for sodium are empty in pure salt at 1000 K and at 298 K?*
 
 *1000 K.* For one pair $k_\mathrm{B}T = 8.617 \times 10^{-5} \times 1000 = \qty{0.08617}{eV}$. The exponent is $-2.12/(2 \times 0.08617) = -12.30$, and $\mathrm{e}^{-12.30} = 4.6 \times 10^{-6}$. The neighbours give the factor $\mathrm{e}^{6.2/2} = \mathrm{e}^{3.1} = 22$. Together
-$$ x_\mathrm{v} = 22 \times 4.6 \times 10^{-6} = 1.0 \times 10^{-4} . $$
+$$ x_\mathrm{v} = 22 \times \qty{4.6e-6}{} = \qty{1.0e-4}{} . $$
 
 *298 K.* Now the exponent is $-2.12/(2 \times 0.02568) = -41.3$. The share is $1.2 \times 10^{-18}$ from the cost only, and $2.6 \times 10^{-17}$ with the factor 22.
 

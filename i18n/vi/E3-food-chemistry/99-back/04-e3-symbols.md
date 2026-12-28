@@ -38,7 +38,7 @@ Số đại lượng của các nhà hoá học nhiều hơn số chữ trong b�
 | :------- | :---------------------------------------------------------------- |
 | $D$ | oxygen đi trong thịt nhanh đến đâu, tính bằng m²/s (Chương 8), một đường kính trung bình khi viết $D_{3,2}$ (Chương 10), và thời gian để còn một phần mười (Chương 11) |
 | $x$ | phần mol của nước (Chương 1), asparagine chia cho các loại đường (Chương 5), tích $k_\mathrm{d}t$ (Chương 6), độ sâu của lớp đỏ (Chương 8), phần carbon đến từ si-rô (Chương 13) |
-| $n$ | số mol (Chương 1), số acid béo (Chương 3), số gốc tự do mà một chất chống oxy hoá lấy ra (Chương 7), số mắt xích hoặc số lần tăng gấp đôi (Chương 12), số hạt ngô (Chương 13), số người hoặc số phép thử (Chương 14) |
+| $n$ | số mol (Chương 1), số acid béo (Chương 3), số gốc tự do mà một chất chống oxi hoá lấy ra (Chương 7), số mắt xích hoặc số lần tăng gấp đôi (Chương 12), số hạt ngô (Chương 13), số người hoặc số phép thử (Chương 14) |
 | $N$ | số triglyceride (Chương 3), số tế bào sống (Chương 11) |
 | $p$, $P$ | $p$ là áp suất (Chương 1 và 10), phần hạt hỏng (Chương 13) và một phần của đám đông (Chương 14). $P$ là xác suất (Chương 13 và 14), và trong cái tên POP nó là palmitic acid (Chương 3) |
 | $w$ | nước trong chất khô (Chương 1), và mạch tinh bột chuyển động dễ đến đâu (Chương 2) |
