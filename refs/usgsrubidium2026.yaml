@@ -1,0 +1,12 @@
+key: usgsrubidium2026
+type: report
+authors: [Candice C. Tuck]
+title: "Mineral Commodity Summaries 2026: Rubidium"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rubidium.pdf
+accessed: 2026-12-28
+open: true
+note: "It says that rubidium is not a major constituent of any mineral."
+uses:
+  E4/12: "Rubidium has no mineral of its own that is mined for it."

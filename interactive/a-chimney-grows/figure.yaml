@@ -1,0 +1,39 @@
+# E4, chapter 12. A chimney on the floor of the sea, cut across, in four steps: a hot jet, a pipe of anhydrite, sulfides inside, a thick wall.
+# The radii are chosen for the drawing: the channel has 100, 100, 80 and 55 percent of its first width. The still picture is figs/E4/e4-12-smoker.py (a chimney grows), with the same radii.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: rings
+    label: {en: "Minerals in the wall", vi: "Số khoáng vật trong thành ống"}
+    digits: 0
+  - key: channel
+    label: {en: "Width of the channel as drawn, first step = 100", vi: "Bề rộng lòng ống trong hình, bước đầu = 100"}
+    digits: 0
+say:
+  jet:
+    en: "A hot jet comes out into the cold sea. There is no chimney yet."
+    vi: "Một tia nước nóng phun vào biển lạnh. Chưa có ống khói nào."
+  pipe:
+    en: "The jet heats the sea water around it, and anhydrite falls. It dissolves worse in hot water. The white pipe comes from salts of the sea."
+    vi: "Tia nước làm nóng nước biển quanh nó, và anhydrite kết tủa, vì chất này tan kém hơn trong nước nóng. Ống trắng hình thành từ muối của biển."
+  inside:
+    en: "The pipe keeps the cold out. Chalcopyrite grows at the hot inside, and sphalerite further out, where it is colder."
+    vi: "Ống ngăn nước lạnh. Chalcopyrite lớn lên ở mặt trong nóng, còn sphalerite ở phía ngoài hơn, nơi lạnh hơn."
+  thick:
+    en: "The wall grows inwards, and the channel gets narrow. Copper inside, zinc outside."
+    vi: "Thành ống dày thêm vào phía trong, và lòng ống hẹp lại. Đồng ở trong, kẽm ở ngoài."
+# By hand: the inner radii of the drawing are 1.0, 1.0, 0.8 and 0.55 of the first one.
+checks:
+  - in: {step: 1}
+    out: {rings: 0, channel: 100, say: jet}
+  - in: {step: 2}
+    out: {rings: 1, channel: 100, say: pipe}
+  - in: {step: 3}
+    out: {rings: 3, channel: 80, say: inside}
+  - in: {step: 4}
+    out: {rings: 3, channel: 55, say: thick}
