@@ -22,7 +22,7 @@ Ngày nay máy tính dựng cái thang, với nhiều hơn mười lăm đám m�
 
 ## Chương này dẫn đến đâu
 
-Chương 6 hỏi xếp hai electron vào một ô thì tốn bao nhiêu, và ranh giới giữa hai ion cobalt của bài thực hành trên giấy nằm ở đâu. Chương 7 nói về nhiệt. Chương 9 hỏi về độ mạnh của liên kết, và ở đó các phối tử mềm có đám mây trống sẽ trở lại. Carbon monoxide, nitrogen và tần số của C−O thì ở Tập I3, cùng với quy tắc mười tám electron. Các bảng đối xứng giúp phân loại mọi đám mây mà không cần vẽ hình thì ở Tập F7, Chương 10 và 11. Phổ với đủ các dải của nó thì ở Tập I6.
+Chương 6 hỏi xếp hai electron vào một ô thì tốn bao nhiêu, và ranh giới giữa hai ion cobalt của bài thực hành trên giấy nằm ở đâu. Chương 7 nói về nhiệt. Chương 9 hỏi về độ mạnh của liên kết, và ở đó các phối tử mềm có đám mây trống sẽ trở lại. Carbon monoxide, nitơ và tần số của C−O thì ở Tập I3, cùng với quy tắc mười tám electron. Các bảng đối xứng giúp phân loại mọi đám mây mà không cần vẽ hình thì ở Tập F7, Chương 10 và 11. Phổ với đủ các dải của nó thì ở Tập I6.
 
 ## Sách khác
 

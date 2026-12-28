@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure p5-08-where-the-arrow-lands from figs/P5/p5-08-where-the-arrow-lands.py, function draw; fig:fcp-lands -->
-<metadata id="m3-figure">{"name": "p5-08-where-the-arrow-lands", "source": "figs/P5/p5-08-where-the-arrow-lands.py", "function": "draw", "labels": ["fig:fcp-lands"], "sha256": "fdde0a3b2c85a4c7cc0e8ef500ec06de066112c9cede17a78e463db6e9ce1007", "kind": "graph", "alt": "The upper valley of iodine against the length of the bond, with its lowest point at 302 picometres. Levels 0, 5, 10 and so on to 50 are drawn as lines across the valley, and they come closer upwards. A vertical arrow comes from below at 267 picometres and ends at the inner wall, near level 30, about 3,300 per centimetre above the floor."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-where-the-arrow-lands", "source": "figs/P5/p5-08-where-the-arrow-lands.py", "function": "draw", "labels": ["fig:fcp-lands"], "sha256": "fc288488c332440d9aeb5795a7c3b54cbb8a84e09119fa3e6d3abe6843ff0d4a", "kind": "graph", "alt": "The upper valley of iodine against the length of the bond, with its lowest point at 302 picometres. Levels 0, 5, 10 and so on to 50 are drawn as lines across the valley, and they come closer upwards. A vertical arrow comes from below at 267 picometres and ends at the inner wall, near level 30, about 3,300 per centimetre above the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

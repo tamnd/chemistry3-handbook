@@ -40,7 +40,7 @@ Two carbon atoms change their places fast. The two places are at 200 ppm and at 
 ## Two ideas at once
 
 ::: exercise exr:nor-two-more-relatives {level=2 kind=data}
-In @fig:nor-problem-hindered you see four rates from the paper of 1966 [@brown1966]. In the ester U three more carbon atoms make a second ring on the inside of the cage. In the ester V two methyl groups sit on C6. In both of them the group is under pressure already at the start. From this pressure the authors computed that U should be 1000 times and V 420 times as fast as *endo*-norbornyl, if the pressure were gone at the pass.
+In @fig:nor-problem-hindered you see four rates from the paper of 1966 [@brown1966]. In the ester U three more carbon atoms make a second ring on the inside of the cage. In the ester V two methyl groups sit on C6. In both of them the group is under pressure already at the start. From this pressure, and from a smaller part for the angles of the ring, the authors computed that U should be 1000 times and V 420 times as fast as *endo*-norbornyl, if the pressure were gone at the pass.
 
 1. Read the rates. How many times slower than *endo*-norbornyl are U and V?
 2. By which factor is the forecast wrong, for each of them? How many kJ/mol is that?
@@ -94,7 +94,7 @@ Write the verdict in four sentences, as in @ex:nor-verdict. Then add a fifth one
 1. Derive @eq:nor-limit from the law of melting lines and the equation of Eyring.
 2. Show that a gap ten times as large lowers the limit by $RT\ln 10$, and give the number at 5 K and at 114 K.
 3. Show that for a fixed gap the limit is *nearly* proportional to $T$. By what factor does $\Delta G^\ddagger_\mathrm{max}/T$ change between 5 K and 114 K?
-4. A group works at 10 K with a gap of 250 Hz, another one at 5 K with 2,500 Hz. Which of the two rules out more?
+4. A group works at 10 K with a gap of 2,500 Hz, another one at 5 K with 250 Hz. Which of the two rules out more?
 :::
 
 ::: exercise exr:nor-middle-must-be-lower {level=3 kind=derivation}

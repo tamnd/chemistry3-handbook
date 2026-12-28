@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o3-07-far-from-the-ring-less-slope from figs/O3/o3-07-far-from-the-ring-less-slope.py, function far_less; fig:ham-far-less -->
-<metadata id="m3-figure">{"name": "o3-07-far-from-the-ring-less-slope", "source": "figs/O3/o3-07-far-from-the-ring-less-slope.py", "function": "far_less", "labels": ["fig:ham-far-less"], "sha256": "f71856363985e9434668f4eb3e0c189bc18a6f60f00df3cc939ccdcf7da598e5", "kind": "graph", "alt": "Two lines through zero in a graph against sigma. The benzoic acids have the slope 1.00, the phenylacetic acids 0.49. Beside each line stands its acid: in the first one the acid group sits on the ring, in the second one a CH2 group stands between."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-far-from-the-ring-less-slope", "source": "figs/O3/o3-07-far-from-the-ring-less-slope.py", "function": "far_less", "labels": ["fig:ham-far-less"], "sha256": "d151698dded4b59a92e3090d9ea7bbfd3eba22012c6ba1fd0bd2b7cdca879375", "kind": "graph", "alt": "Two lines through zero in a graph against sigma. The benzoic acids have the slope 1.00, the phenylacetic acids 0.49. Beside each line stands its acid: in the first one the acid group sits on the ring, in the second one a CH2 group stands between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

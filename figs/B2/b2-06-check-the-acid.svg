@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b2-06-check-the-acid from figs/B2/b2-06-lactate.py, function lines; fig:fer-check-acid -->
-<metadata id="m3-figure">{"name": "b2-06-check-the-acid", "source": "figs/B2/b2-06-lactate.py", "function": "lines", "labels": ["fig:fer-check-acid"], "sha256": "b2990bafd076c870d0ae0716b2926920b5850b6a79dc5e1cab23b2471490a867", "kind": "drawing", "alt": "Three lines of ions, each with an empty box on both sides for protons. A: pyruvate minus and NADH give lactate minus and NAD plus. B: ATP four minus and water give ADP three minus and phosphate two minus. C: pyruvate minus gives ethanal and carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-check-the-acid", "source": "figs/B2/b2-06-lactate.py", "function": "lines", "labels": ["fig:fer-check-acid"], "sha256": "48582c761bfb48696ed98d76a1dc77f9a2545fc6794b4f6972581203e9f37a7c", "kind": "drawing", "alt": "Three lines of ions, each with an empty box on both sides for protons. A: pyruvate minus and NADH give lactate minus and NAD plus. B: ATP four minus and water give ADP three minus and phosphate two minus. C: pyruvate minus gives ethanal and carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

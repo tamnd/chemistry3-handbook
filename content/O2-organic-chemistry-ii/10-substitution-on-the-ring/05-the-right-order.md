@@ -24,9 +24,9 @@ The one who helps more. A lone pair that comes down is worth much more than the 
 **Two guests, one newcomer.** *A hydrogen ion comes to 4-methylanisole. Use the factors of toluene (219, 6.1 and 450) and anisole (73,000, 3.32 and 190,000). How many times more often does it go beside $\ce{OCH3}$ than beside $\ce{CH3}$?*
 
 *Solution.* A place beside $\ce{OCH3}$ is *ortho* to $\ce{OCH3}$ and *meta* to $\ce{CH3}$. If each guest does what he would do without the other, the two factors multiply, because two changes in height add:
-$$ f = 73\,000 \times 6.1 = 445\,000. $$
+$$ f = 73\,000 \times \qty{6.1}{} = 445\,000. $$
 A place beside $\ce{CH3}$ is *ortho* to $\ce{CH3}$ and *meta* to $\ce{OCH3}$:
-$$ f = 219 \times 3.32 = 727. $$
+$$ f = 219 \times \qty{3.32}{} = 727. $$
 The ratio is $445\,000/727 = 612$. There are two places of each kind, so the ratio stays the same for the whole ring.
 
 *Check.* May one multiply like this? There is a ring for which both the forecast and the measurement exist: *o*-xylene, with two methyl groups side by side. The place beside a methyl group is *meta* to the other one, so we expect $219 \times 6.1 = 1336$. Measured is 1335. The place opposite a methyl group is *meta* to the other one too, and we expect $450 \times 6.1 = 2745$. Measured is 1895 [@taylor1968]. The first is a direct hit, and the second is too high by nearly a half. So take 612 as "several hundred", and not as a number with three digits.

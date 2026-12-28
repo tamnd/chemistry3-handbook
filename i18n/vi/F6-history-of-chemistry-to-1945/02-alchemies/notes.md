@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/notes.md
-source_hash: 20fd424f
+source_hash: 7367cf07
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Cách làm ở @sec:alc-birthday cũng được dùng hằng ngày. Khi có ngư
 
 ## Chương này dẫn đến đâu
 
-Ở Chương 3, Boyle tháo rời các "nguyên lí" của những người làm giả kim, tức là cái chất chung mà từ đó mọi kim loại được cho là làm ra. Ở Chương 11, một nguyên tố đúng là trở thành một nguyên tố khác, và không ai đốt lò để làm việc ấy. Phép chưng cất với đủ các bộ phận của nó ở Tập F2, trong chương có @def:dis-distillate, và nồi đun cũng ở đó, là @def:bat-heating-bath. Thuỷ ngân và chì làm gì trong cơ thể thì có ở E3, còn một hạt nhân biến đổi thế nào thì có ở S13.
+Ở Chương 3, Boyle tháo rời các "nguyên lí" của những người làm giả kim, tức là cái chất chung mà từ đó mọi kim loại được cho là làm ra. Ở Chương 11, một nguyên tố đúng là trở thành một nguyên tố khác, và không ai đốt lò để làm việc ấy. Phép chưng cất với đủ các bộ phận của nó ở Tập F2, trong chương có @def:dis-distillate, và nồi đun cũng ở đó, là @def:bat-heating-bath. Thuỷ ngân và chì làm gì trong cơ thể thì có ở Tập E2, Chương 10, còn một hạt nhân biến đổi thế nào thì có ở S13.
 
 ## Đọc thêm ở đâu
 

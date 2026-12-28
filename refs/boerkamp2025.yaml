@@ -1,0 +1,13 @@
+key: boerkamp2025
+type: article
+authors: [Vincent J. P. Boerkamp, Khoa A. Nguyen, Jean-Paul Vincken, John P. M. van Duynhoven, Marie Hennebelle]
+title: "Predictive mechanistic modelling of vegetable oil autoxidation using a parametrised kinetic network"
+journal: Current Research in Food Science
+volume: 11
+year: 2025
+pages: "101233"
+doi: 10.1016/j.crfs.2025.101233
+open: true
+note: "CC BY 4.0. Read in parts through Europe PMC (PMC12637084): rapeseed oil with 1 mmol/kg of tocopherols in the dark in closed vials at 20, 40 and 60 °C; at 20 °C it got faster after 580 days, near 113 mmol/kg of hydroperoxides."
+uses:
+  E3/07: "Two radicals for each tocopherol, and an oil that gets faster by itself after 580 days in the dark."

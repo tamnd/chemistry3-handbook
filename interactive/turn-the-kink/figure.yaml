@@ -1,0 +1,49 @@
+# B3, chapter 5. The helix 1TTD, in which light has tied two T together. The angle between the planes of two rings is taken from the atoms N1, C2, N3 and C4 of
+# each, from data/B3/block-of-two-t/extract/places.csv. The still picture is figs/B3/b3-05-turn-the-kink.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+  - key: show
+    label: {en: "Show: 0 all, 1 the block, 2 two sound T", vi: "Hiện: 0 tất cả, 1 khối hai T, 2 hai T lành"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: block
+    label: {en: "Angle between the two T of the block", vi: "Góc giữa hai T của khối"}
+    unit: "°"
+    digits: 0
+  - key: sound
+    label: {en: "Angle between two sound T", vi: "Góc giữa hai T lành"}
+    unit: "°"
+    digits: 0
+say:
+  all:
+    en: "Look for a view in which the bars of the pairs lie flat, and compare the red rings with the green ones."
+    vi: "Tìm góc nhìn mà các thanh của các cặp nằm ngang, rồi so hai vòng đỏ với hai vòng xanh."
+  tied:
+    en: "Two short bars hold the rings on one side. On the other side they stand open like a book. Turn until you see both from the edge."
+    vi: "Hai thanh ngắn giữ hai vòng ở một phía. Phía kia chúng mở ra như quyển sách. Hãy xoay đến khi bạn thấy cả hai từ cạnh."
+  free:
+    en: "No bar joins these two. They lie on one another nearly like coins in a roll."
+    vi: "Không có thanh nào nối hai vòng này. Chúng xếp chồng gần như các đồng xu trong cuộn."
+# The two angles by data/B3/block-of-two-t/fetch.py: 28 and 10 degrees.
+checks:
+  - in: {turn: 0, tilt: 0, show: 0}
+    out: {block: 28.18923913904665, sound: 10.17562260826571, say: all}
+  - in: {turn: 90, tilt: 0, show: 1}
+    out: {block: 28.18923913904665, sound: 10.17562260826571, say: tied}
+  - in: {turn: -45, tilt: 30, show: 2}
+    out: {block: 28.18923913904665, sound: 10.17562260826571, say: free}

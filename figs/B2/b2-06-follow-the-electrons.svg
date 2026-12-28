@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-06-follow-the-electrons from figs/B2/b2-06-travel.py, function follow; fig:fer-electrons -->
-<metadata id="m3-figure">{"name": "b2-06-follow-the-electrons", "source": "figs/B2/b2-06-travel.py", "function": "follow", "labels": ["fig:fer-electrons"], "sha256": "3847dcb142787571fa5ae2329c0f013de5eff7a04d7cd9a1cac6cc66539226ab", "kind": "drawing", "alt": "Four cards with 24 dots each. In the first all are in a glucose. In the second four are on two trays and twenty in two pyruvate. In the third there are two groups of twelve in two lactate. In the last all 24 are on oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-follow-the-electrons", "source": "figs/B2/b2-06-travel.py", "function": "follow", "labels": ["fig:fer-electrons"], "sha256": "0fb379e042e97b0d37c48d7448bd3f66f63ddf9f579df0f2bbd75ff04538e7d3", "kind": "drawing", "alt": "Four cards with 24 dots each. In the first all are in a glucose. In the second four are on two trays and twenty in two pyruvate. In the third there are two groups of twelve in two lactate. In the last all 24 are on oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

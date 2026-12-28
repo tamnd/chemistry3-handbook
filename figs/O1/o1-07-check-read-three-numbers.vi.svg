@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.81pt" height="169.27pt" viewBox="0 0 295.81 169.27">
 <!-- figure o1-07-check-read-three-numbers from figs/O1/o1-07-check-read-three-numbers.py, function check; fig:hil-check-read-three-numbers -->
-<metadata id="m3-figure">{"name": "o1-07-check-read-three-numbers", "source": "figs/O1/o1-07-check-read-three-numbers.py", "function": "check", "labels": ["fig:hil-check-read-three-numbers"], "sha256": "a22bd1c980bf563da0d4335d75611eaebc8d7ce3402dbeb36d2e8d518c69ac7e", "kind": "energy-profile", "sidecar": "a374dc920d3756c1462a651c0dd158935553544c97fc71df52b062df00a82627", "alt": "A profile on an axis from minus 60 to 100 kilojoule per mole with a line at each 20. The start is at 0, the pass at 80 and the end at minus 40."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-check-read-three-numbers", "source": "figs/O1/o1-07-check-read-three-numbers.py", "function": "check", "labels": ["fig:hil-check-read-three-numbers"], "sha256": "f2222dbae3f5661668fa0434b71955b6e5e2d5cac965aa6d3ad0765a1cc12034", "kind": "energy-profile", "sidecar": "a374dc920d3756c1462a651c0dd158935553544c97fc71df52b062df00a82627", "alt": "A profile on an axis from minus 60 to 100 kilojoule per mole with a line at each 20. The start is at 0, the pass at 80 and the end at minus 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

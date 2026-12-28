@@ -1,0 +1,11 @@
+key: wikipediapetroleumrefining2026
+type: web
+title: "Petroleum refining processes"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Petroleum_refining_processes
+accessed: 2026-12-26
+open: true
+note: "Read: the products of the first tower of a refinery from the top to the bottom, and that the residue goes on to a distillation at low pressure."
+uses:
+  T2/09: "The order of the products in the first tower of a refinery."

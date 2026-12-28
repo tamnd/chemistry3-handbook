@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.03pt" height="237.67pt" viewBox="0 0 373.03 237.67">
 <!-- figure p5-08-clouds-that-overlap from figs/P5/p5-08-clouds-that-overlap.py, function draw; fig:fcp-clouds -->
-<metadata id="m3-figure">{"name": "p5-08-clouds-that-overlap", "source": "figs/P5/p5-08-clouds-that-overlap.py", "function": "draw", "labels": ["fig:fcp-clouds"], "sha256": "8a937341e456b4772fb77c36e80620c535ff082b9c1b0e804bbb442c7a3c228c", "kind": "graph", "alt": "Four rows against the length of the bond from 240 to 360 picometres. At the bottom the lowest cloud, a narrow hill at 267 picometres. Above it the upper states 0, 5 and 20. State 0 is a hill at 302 and does not reach the old cloud. State 5 begins at 280. State 20 has many waves and begins at 266, so it lies partly over the old cloud."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-clouds-that-overlap", "source": "figs/P5/p5-08-clouds-that-overlap.py", "function": "draw", "labels": ["fig:fcp-clouds"], "sha256": "beec60ffad062fdda38c486f611eb535f8efe90feaccb1daffe83fef7a207b88", "kind": "graph", "alt": "Four rows against the length of the bond from 240 to 360 picometres. At the bottom the lowest cloud, a narrow hill at 267 picometres. Above it the upper states 0, 5 and 20. State 0 is a hill at 302 and does not reach the old cloud. State 5 begins at 280. State 20 has many waves and begins at 266, so it lies partly over the old cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

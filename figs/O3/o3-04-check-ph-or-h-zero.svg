@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure o3-04-check-ph-or-h-zero from figs/O3/o3-04-check-ph-or-h-zero.py, function labels; fig:sup-check-h0 -->
-<metadata id="m3-figure">{"name": "o3-04-check-ph-or-h-zero", "source": "figs/O3/o3-04-check-ph-or-h-zero.py", "function": "labels", "labels": ["fig:sup-check-h0"], "sha256": "125f8d9fbda71b4cefcadcad19e179ea414f53d204cbe736a6b095cca0183a84", "kind": "graph", "alt": "Four labels. A: thin hydrochloric acid, 0.01 mol/L. B: vinegar, 5 percent acid. C: trifluoroacetic acid, pure. D: sulfuric acid, pure."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-check-ph-or-h-zero", "source": "figs/O3/o3-04-check-ph-or-h-zero.py", "function": "labels", "labels": ["fig:sup-check-h0"], "sha256": "fc628ec00c589d510a1e9429721bfeda41a3df58feaad2cec2057891a925e40a", "kind": "graph", "alt": "Four labels. A: thin hydrochloric acid, 0.01 mol/L. B: vinegar, 5 percent acid. C: trifluoroacetic acid, pure. D: sulfuric acid, pure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
