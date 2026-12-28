@@ -1,0 +1,4 @@
+"Two graphs against the time from 0 to 20 halves of the first step. Left: the conversion rises to 50 percent at the time 1, to 80 percent at 4 and to 95 percent at 19; the curve creeps toward 100. Right: the mean length is a straight line from 1 to 21 units.": "Hai đồ thị theo thời gian từ 0 đến 20 lần nửa đầu tiên. Bên trái: độ chuyển hoá lên 50 phần trăm ở thời điểm 1, lên 80 phần trăm ở 4 và lên 95 phần trăm ở 19; đường cong bò về phía 100. Bên phải: độ dài trung bình là một đường thẳng từ 1 đến 21 đơn vị."
+"time, in units of the first half": "thời gian, tính bằng nửa đầu tiên"
+"conversion, percent": "độ chuyển hoá, phần trăm"
+"mean length, units": "độ dài trung bình, đơn vị"
