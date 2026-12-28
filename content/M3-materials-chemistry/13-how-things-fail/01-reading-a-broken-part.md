@@ -20,7 +20,7 @@ Three faces that you can tell apart with a magnifying glass. Drawn, not to scale
 
 ## Five families {#sec:tir-five-families}
 
-A face alone can mislead. Two questions about the history help: *how often* was the part loaded, and *how long, how hot and in what company* did it work? With both together you can sort most failures into five families.
+A face by itself can mislead. Two questions about the history help: *how often* was the part loaded, and *how long, how hot and in what company* did it work? With both together you can sort most failures into five families.
 
 ::: figure fig:tir-five-families {fig=m3-13-five-families width=1}
 Five ways to fail, and the one question that belongs to each.
@@ -50,7 +50,7 @@ They also help each other. A pit from rust is a notch, and a crack likes to star
 
 ## What the magnifying glass cannot do {#sec:tir-magnifying-glass}
 
-People who do this for a living use an electron microscope (@sec:lok-two-ways), a list of all that was done to the part, and a second person who does not know the first answer. They also keep the two faces *apart*. Whoever fits the halves together to see whether they match rubs away the finest lines. That is the first rule of the trade: leave the faces alone, take a picture, and write down when and where.
+People who do this for a living use an electron microscope (@sec:lok-two-ways), a list of all that was done to the part, and a second person who does not know the first answer. They also keep the two faces *apart*. Whoever fits the halves together to see whether they match rubs away the finest lines. That is the first rule of the trade: leave the faces as they are, take a picture, and write down when and where.
 
 And you? If something at home has cracked, you do not need the name of the family. Do not use it any more, and do not glue it when it carries a person.
 

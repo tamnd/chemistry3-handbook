@@ -4,7 +4,7 @@ title: Small loads, many times
 
 ## Back and forth {#sec:tir-back-and-forth}
 
-Think of the axle under a railway wagon. The weight presses on it and never changes. But the axle turns, so a point on its surface is pulled when it is below and pushed when it is above. After half a turn it is the other way round. At each turn this point goes through one full swing, and on a journey of 100 km that happens about 35,000 times.
+Think of the axle under a railway wagon. The weight presses on it and never changes. But the axle turns, so a point on its surface is pulled when it is below and pushed when it is above. After half a turn it is the other way round. At each turn this point goes through one full swing, and on 100 km of track that happens about 35,000 times.
 
 ::: figure fig:tir-swing-of-a-load {fig=m3-13-swing-of-a-load width=1}
 The stress at one point of a turning axle. One swing, from the highest stress to the lowest and back, is one load.
@@ -83,7 +83,7 @@ So far each stress had one life. But the engineers did not trust one bar. Four t
 
 *The spread.* The longest life is $43{,}000/15{,}900 = 2.7$ times the shortest. The mean is 28,000, and not one bar is near it.
 
-*Was the machine bad?* If one bar had felt a stress that was 5 percent too high, its life would be shorter by a factor of 1.4 (@eq:tir-life-ratio). So a good machine alone does not explain 2.7. The bars themselves are different.
+*Was the machine bad?* If one bar had felt a stress that was 5 percent too high, its life would be shorter by a factor of 1.4 (@eq:tir-life-ratio). So the machine does not explain 2.7. The bars themselves are different.
 
 *Look back.* A tensile strength of the same metal scatters by a few percent. A life scatters by a *factor*. That is not bad work. It is the nature of the thing.
 :::
