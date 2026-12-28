@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="219.67pt" viewBox="0 0 375.78 219.67">
 <!-- figure b3-09-nothing-but-rna from figs/B3/b3-09-nothing-but-rna.py, function near; fig:rbs-near -->
-<metadata id="m3-figure">{"name": "b3-09-nothing-but-rna", "source": "figs/B3/b3-09-nothing-but-rna.py", "function": "near", "labels": ["fig:rbs-near"], "sha256": "1d948de5b386abe5c4b0cf205f138e8272bc19e444928ce47180171903ae178d", "kind": "graph", "alt": "Left a disc with rings around the place of the new bond. Near the middle all dots are RNA, and proteins come in only farther out. Right the share of protein atoms in shells of 5 ångström: about one percent near the bond, and a third far away."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-nothing-but-rna", "source": "figs/B3/b3-09-nothing-but-rna.py", "function": "near", "labels": ["fig:rbs-near"], "sha256": "22900d90a9be5ffe2b73667e4995186477b752412ac75a2a23394939328bcdb6", "kind": "graph", "alt": "Left a disc with rings around the place of the new bond. Near the middle all dots are RNA, and proteins come in only farther out. Right the share of protein atoms in shells of 5 ångström: about one percent near the bond, and a third far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,9 +99,6 @@
 </g>
 <g id="glyph-0-31">
 <path d="M 3.27 -4.67 C 3.09 -4.67 2.78 -4.67 2.3 -4.89 C 2.22 -5 1.95 -5.11 1.7 -5.11 C 1.06 -5.11 0.52 -4.47 0.52 -3.69 C 0.52 -3.23 0.78 -2.72 1.33 -2.72 C 2.09 -2.72 2.48 -3.72 2.48 -4.3 C 2.48 -4.38 2.47 -4.45 2.45 -4.52 C 2.62 -4.42 2.97 -4.33 3.17 -4.33 C 3.44 -4.33 3.78 -4.38 4.12 -4.5 L 0.91 -0.03 L 1.22 0.11 L 4.89 -5 L 4.61 -5.14 C 4.33 -4.77 3.64 -4.67 3.27 -4.67 Z M 3.39 -0.88 C 3.39 -0.41 3.67 0.11 4.22 0.11 C 4.95 0.11 5.36 -0.88 5.36 -1.48 C 5.36 -2.12 4.94 -2.3 4.58 -2.3 C 3.92 -2.3 3.39 -1.61 3.39 -0.88 Z M 1 -3.56 C 1 -4.08 1.36 -4.83 1.8 -4.83 C 1.95 -4.83 2.19 -4.73 2.19 -4.28 C 2.19 -3.77 1.88 -2.98 1.39 -2.98 C 1.23 -2.98 1 -3.09 1 -3.56 Z M 3.88 -0.75 C 3.88 -1.27 4.25 -2.02 4.69 -2.02 C 4.81 -2.02 5.06 -1.94 5.06 -1.47 C 5.06 -0.97 4.77 -0.17 4.27 -0.17 C 4.09 -0.17 3.88 -0.28 3.88 -0.75 Z M 3.88 -0.75 "/>
-</g>
-<g id="glyph-0-32">
-<path d="M 2.86 -1.69 C 2.86 -0.84 2.41 -0.22 1.88 -0.22 C 1.53 -0.22 1.42 -0.44 1.28 -0.62 C 1.16 -0.77 1.02 -0.91 0.83 -0.91 C 0.66 -0.91 0.48 -0.75 0.48 -0.58 C 0.48 -0.2 1.25 0.09 1.75 0.09 C 2.86 0.09 3.66 -0.72 3.66 -1.86 C 3.66 -2.72 3.05 -3.5 2.05 -3.5 C 1.67 -3.5 1.33 -3.42 1.17 -3.36 L 1.36 -4.86 C 1.69 -4.81 1.97 -4.77 2.41 -4.77 C 2.67 -4.77 2.97 -4.8 3.34 -4.83 L 3.48 -5.44 L 3.42 -5.47 C 2.91 -5.42 2.42 -5.38 1.95 -5.38 C 1.62 -5.38 1.3 -5.39 0.98 -5.42 L 0.69 -2.84 C 1.16 -3.02 1.5 -3.05 1.81 -3.05 C 2.41 -3.05 2.86 -2.67 2.86 -1.69 Z M 2.86 -1.69 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -699,7 +696,7 @@
 <path fill="#639d9d" d="M 340.17 178.69 L 347.28 178.69 L 347.28 83.9 L 340.17 83.9 Z M 340.17 178.69 "/>
 <path fill="#639d9d" d="M 348.92 178.69 L 356.02 178.69 L 356.02 74.36 L 348.92 74.36 Z M 348.92 178.69 "/>
 <path fill="#639d9d" d="M 357.69 178.69 L 364.8 178.69 L 364.8 70.23 L 357.69 70.23 Z M 357.69 178.69 "/>
-<path fill="none" stroke-width="0.996" stroke="#0f6868" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 227.34 -59.58 L 367.74 -59.58 " transform="matrix(0.999, 0, 0, -0.999, -1.575, 2.552)"/>
+<path fill="none" stroke-width="0.996" stroke="#0f6868" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 227.34 -69.59 L 367.74 -69.59 " transform="matrix(0.999, 0, 0, -0.999, -1.575, 2.552)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="86.436" y="149.602"/>
 <use xlink:href="#glyph-0-1" x="90.6" y="149.602"/>
@@ -898,32 +895,32 @@
 <use xlink:href="#glyph-0-18" x="312.782" y="38.848"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="230.4" y="56.877"/>
-<use xlink:href="#glyph-0-32" x="234.563" y="56.877"/>
+<use xlink:href="#glyph-0-4" x="230.4" y="66.869"/>
+<use xlink:href="#glyph-0-3" x="234.563" y="66.869"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-31" x="240.965" y="56.877"/>
+<use xlink:href="#glyph-0-31" x="240.965" y="66.869"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-5" x="248.906" y="56.877"/>
-<use xlink:href="#glyph-0-10" x="253.418" y="56.877"/>
+<use xlink:href="#glyph-0-5" x="248.906" y="66.869"/>
+<use xlink:href="#glyph-0-10" x="253.418" y="66.869"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-9" x="258.432" y="56.877"/>
-<use xlink:href="#glyph-0-21" x="261.261" y="56.877"/>
-<use xlink:href="#glyph-0-7" x="266.078" y="56.877"/>
+<use xlink:href="#glyph-0-9" x="258.432" y="66.869"/>
+<use xlink:href="#glyph-0-21" x="261.261" y="66.869"/>
+<use xlink:href="#glyph-0-7" x="266.078" y="66.869"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-19" x="272.318" y="56.877"/>
-<use xlink:href="#glyph-0-21" x="279.006" y="56.877"/>
-<use xlink:href="#glyph-0-5" x="283.822" y="56.877"/>
-<use xlink:href="#glyph-0-18" x="288.335" y="56.877"/>
-<use xlink:href="#glyph-0-7" x="290.698" y="56.877"/>
+<use xlink:href="#glyph-0-19" x="272.318" y="66.869"/>
+<use xlink:href="#glyph-0-21" x="279.006" y="66.869"/>
+<use xlink:href="#glyph-0-5" x="283.822" y="66.869"/>
+<use xlink:href="#glyph-0-18" x="288.335" y="66.869"/>
+<use xlink:href="#glyph-0-7" x="290.698" y="66.869"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-14" x="296.938" y="56.877"/>
-<use xlink:href="#glyph-0-13" x="304.011" y="56.877"/>
-<use xlink:href="#glyph-0-15" x="308.103" y="56.877"/>
-<use xlink:href="#glyph-0-15" x="311.594" y="56.877"/>
+<use xlink:href="#glyph-0-14" x="296.938" y="66.869"/>
+<use xlink:href="#glyph-0-13" x="304.011" y="66.869"/>
+<use xlink:href="#glyph-0-15" x="308.103" y="66.869"/>
+<use xlink:href="#glyph-0-15" x="311.594" y="66.869"/>
 </g>
 </svg>

@@ -6,14 +6,14 @@ from _b3 import PROTEIN, RNA, note, page, tint
 from _b3_01 import plot, words
 from chb.figlib import FULL, figure
 
-STEPS = (("copying DNA", 2.2e-10, 2.2e-10, "#1D4ED8", "1 in 4.5 billion letters"),
+STEPS = (("copying DNA", 2.1e-10, 2.1e-10, "#1D4ED8", "1 in 5 billion letters"),
          ("loading", 1e-6, 1e-6, "#A16207", "1 in a million"),
          ("making the message", 2.3e-5, 5.2e-5, RNA, "1 in 19,000 to 43,000 letters"),
          ("the ribosome", 1e-4, 1e-3, PROTEIN, "1 in 1000 to 10,000 words"))
 
 
 @figure("b3-09-ladder-of-errors", size=(FULL, 2.75), aspect="auto", kind="graph",
-        alt="Four marks on a scale of powers of ten from 10 to the minus 10 to 10 to the minus 2. Copying DNA: 2.2 times 10 to the minus 10 for a letter. Loading: about 10 to the minus 6. Making the message: 2.3 to 5.2 times 10 to the minus 5. The ribosome: 10 to the minus 4 to 10 to the minus 3 for a word.")
+        alt="Four marks on a scale of powers of ten from 10 to the minus 10 to 10 to the minus 2. Copying DNA: 2.1 times 10 to the minus 10 for a letter. Loading: about 10 to the minus 6. Making the message: 2.3 to 5.2 times 10 to the minus 5. The ribosome: 10 to the minus 4 to 10 to the minus 3 for a word.")
 def ladder(c):
     page(c, FULL, 2.75)
     ticks = range(-10, -1, 2)

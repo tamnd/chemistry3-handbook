@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="64.87pt" viewBox="0 0 378.1 64.87">
 <!-- figure b3-09-problem-other-end from figs/B3/b3-09-problem-other-end.py, function other_end; fig:rbs-problem-other-end -->
-<metadata id="m3-figure">{"name": "b3-09-problem-other-end", "source": "figs/B3/b3-09-problem-other-end.py", "function": "other_end", "labels": ["fig:rbs-problem-other-end"], "sha256": "4748ada1942744b663b5a934cbe1e3bcd4d9b51d55bb41acc6caef9764103bb3", "kind": "drawing", "alt": "A message of twelve letters. At its left end stands 3 prime and at its right end 5 prime. From left to right the letters are G A U C C G G U C G U A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-problem-other-end", "source": "figs/B3/b3-09-problem-other-end.py", "function": "other_end", "labels": ["fig:rbs-problem-other-end"], "sha256": "1a184326d5b4f368d266da4b0a91c04e114bde7933c9ab03adae133f3d0f5c38", "kind": "drawing", "alt": "A message of twelve letters. At its left end stands 3 prime and at its right end 5 prime. From left to right the letters are G A U C C G G U C G U A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

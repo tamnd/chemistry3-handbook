@@ -8,7 +8,7 @@ Nearly every enzyme that you have met so far was a protein. Proteins cut, join, 
 A machine makes every protein. If it were itself a protein, it would be older than itself.
 :::
 
-This is the old question of the hen and the egg, but here one can look. The machine is the ribosome. In the summer of 2000 its larger half was known atom by atom. The people who had built this picture took the place where the new bond forms and searched around it. Within 18 Å there was no side chain of a protein. There was only RNA [@nissen2000].
+This is the old question of the hen and the egg, but here one can look. The machine is the ribosome. In the summer of 2000 its larger half was known atom by atom. The people who had built this picture took the place where the new bond forms and searched around it. The nearest side chain of a protein was about 18 Å away. All that touched the two partners was RNA [@nissen2000].
 
 So the machine that makes all proteins is at its heart no protein. That is the first surprise of this chapter. The second one is how little it knows. It cannot see an amino acid, and it does not look for the right one. It tests three pairs of letters, and it does so twice. This poor test, and a small price for the second look, are enough for all the proteins in you.
 
