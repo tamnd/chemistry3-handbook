@@ -9,4 +9,5 @@ accessed: 2026-12-28
 open: true
 note: "Asked for alpha particles and electrons of single energies in air, water, aluminium and lead. The site is a database of the institute with rights reserved, so we print single values and results of our own sums. The year is the year of reading."
 uses:
+  P10/99: "Numbers in the tables at the end."
   P10/05: "Ranges of alpha particles, lengths of the ways of electrons, and the share that leaves as photons."

@@ -10,6 +10,7 @@ accessed: 2026-12-23
 open: true
 note: Table 1 has a density for each element. S13 takes those of scandium, rubidium and thallium from it.
 uses:
+  P10/99: "Numbers in the tables at the end."
   P6/08: "The densities of lead and copper, for the volume of one mole."
   A3/14: "The densities of iron, nickel and copper, and how far their X-rays come in metal. Read on 2026-12-26."
   M2/03: "The densities of twenty-three metals, beside those from balls."

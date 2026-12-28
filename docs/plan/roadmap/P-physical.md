@@ -27,7 +27,7 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 | P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 653 | Predict the voltage of a cell to a millivolt |
 | P8 | Surface and Colloid Chemistry | undergraduate | 4 | P7 | 668 | Measure the surface area of a powder from gas uptake |
 | P9 | Photochemistry | undergraduate | 4 | P4, P5 | 645 | Count photons and state a quantum yield with its error |
-| P10 | Nuclear and Radiochemistry | undergraduate | 4 | P4, A1 | 400 | Date a sample and defend the uncertainty |
+| P10 | Nuclear and Radiochemistry | undergraduate | 4 | P4, A1 | 683 | Date a sample and defend the uncertainty |
 | P11 | Solutions, Electrolytes and Ionic Liquids | graduate | graduate | P6, P7 | 420 | Predict activity coefficients of brines and state where theory fails |
 | P12 | Electrode Kinetics and Electrochemical Methods | graduate | graduate | P7 | 450 | Fit a voltammogram and defend the rate constant |
 | P13 | Surface Science | graduate | graduate | P5, P8 | 420 | Rebuild CO oxidation on platinum from site-resolved rates |
@@ -393,7 +393,7 @@ prereqs: [P4, A1]
 math3: []
 phys3: [physics3:H1]
 cas: [8, 70]
-pages: 400
+pages: 683
 status: planned
 ```
 

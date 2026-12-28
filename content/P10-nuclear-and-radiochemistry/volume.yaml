@@ -5,7 +5,7 @@ description: >-
 slug: nuclear-and-radiochemistry
 level: undergraduate
 year: 4
-budget: 400                      # the number of the catalogue; the plan guesses 626 and gets a new number from the built Chapters 3 and 4 (plan, Section 2.3)
+budget: 683                      # counted in the draft of the whole volume; the parts stand in the plan, Section 2.3
 prerequisites: [P4, A1]
 math3: []
 phys3: [H1]
