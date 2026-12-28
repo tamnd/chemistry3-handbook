@@ -1,7 +1,7 @@
 ---
 title: Treo đồng xu
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/07-hang-the-coin.md
-source_hash: 9543bac0
+source_hash: 257b840c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
