@@ -45,9 +45,9 @@ These other places were measured as well:
 
 **The conditions.** Caesium-137 and potassium-40 stand with one line each. The condition is: nothing else that may be in soil sends rays at 661.7 or 1460.8 keV.
 
-**Peak B.** The two places are 0.2 keV apart, and the peak is about 2 keV wide. The place cannot decide. The area can say something. Thallium-208 has 85.0 rays at 583 keV and 22.6 at 510.8 keV. From peak C we expect about $881 \times 22.6/85.0 = 234$ clicks from thallium at 511 keV, or a little more, because the crystal sees the lower energy better. The peak has 728. So thallium is a part of it, and it cannot be all of it. How the peak is shared, this spectrum alone does not tell. *"Partly this, and the rest is open" is a complete answer.*
+**Peak B.** The two places are 0.2 keV apart, and the peak is about 2 keV wide. The place cannot decide. The area can say something. Thallium-208 has 85.0 rays at 583 keV and 22.6 at 510.8 keV. From peak C we expect about $881 \times 22.6/85.0 = 234$ clicks from thallium at 511 keV, or a little more, because the crystal sees the lower energy better. The peak has 728. So thallium is a part of it, and it cannot be all of it. How the peak is shared, this spectrum by itself does not tell. *"Partly this, and the rest is open" is a complete answer.*
 
-One detail for the careful. The six names tell of four families. Lead-214 and bismuth-214 come from uranium by way of radon. Thallium-208 and actinium-228 come from thorium. Potassium was always there. Only the caesium was made by people, in the tests of nuclear weapons and in accidents of reactors.
+One detail for the careful. The six names tell of four families. Lead-214 and bismuth-214 come from uranium by way of radon. Thallium-208 and actinium-228 come from thorium. Potassium was always there. Only the caesium was made by people.
 
 ## Change one thing {#sec:sur-letters-change}
 

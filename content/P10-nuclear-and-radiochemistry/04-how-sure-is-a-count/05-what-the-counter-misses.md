@@ -60,7 +60,7 @@ The **dead time of a counter** $t_\mathrm{d}$ is the time after a click in which
 
 1. Let the counter show $R_\mathrm{seen}$ clicks in each second. Then it was blind for $R_\mathrm{seen}\,t_\mathrm{d}$ of this second.
 2. All that it showed came in the rest of the second, $1 - R_\mathrm{seen}\,t_\mathrm{d}$.
-3. So the rays really came at the rate
+3. So the rays came at the rate
 $$ R_\mathrm{true} = \frac{R_\mathrm{seen}}{1 - R_\mathrm{seen}\,t_\mathrm{d}} . $$ {#eq:sur-dead}
 
 *What it says.* At low rates nothing changes. At high rates the counter lags more and more, and it can never show more than $1/t_\mathrm{d}$.
@@ -72,7 +72,7 @@ With $t_\mathrm{d} = \qty{100}{µs}$ a display of 100 per second stands for 101.
 Shown rate against true rate for a dead time of 100 microseconds. The thin straight line would be a perfect counter. The blue line follows @eq:sur-dead. The dashed line is a counter in which each new ray, also an uncounted one, starts the blind time again.
 :::
 
-Look at the dashed line in @fig:sur-lags. Some counters behave like this [@wikipediadeadtime2026]. When the rays come very fast, such a counter hardly wakes up, and its display goes *down*. One number on the display then belongs to two true rates, a harmless one and a very high one. No formula can tell you which.
+Look at the dashed line in @fig:sur-lags. Some counters behave like this [@wikipediadeadtime2026]. When the rays come too fast, such a counter hardly wakes up, and its display goes *down*. One number on the display then belongs to two true rates, a low one and an extremely high one. No formula can tell you which.
 
 So here is when you must not correct. If the correction is more than some percent, it rests on how well you know $t_\mathrm{d}$ and on how the counter behaves. Better take a sample that is further away or a faster counter. *A correction is a good servant for small losses and a bad one for large ones.*
 

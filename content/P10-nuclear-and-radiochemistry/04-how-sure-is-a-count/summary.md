@@ -41,4 +41,4 @@ The way of a number: from the clicks to a result that somebody can use.
 2. What is the difference between the line that you use before a measurement and the one that you use after it?
 3. A friend shows you a result with five digits from a single count of 900. How many digits do you believe?
 4. Why did a ring of further counters make the counter in the middle quieter?
-5. When is a peak at 662 keV really caesium-137?
+5. What must you know before you call a peak at 662 keV caesium-137?

@@ -19,7 +19,7 @@ Volume F1 derives the formula by counting the ways (@der:cha-rare). Here is a se
 ::: derivation der:sur-steps (From none to one to two) {lean="none: a limit and a ratio, given in words; the formula is that of F1"}
 *We need:* a minute cut into $N$ thin slices, each with a click of the chance $m/N$, where $m$ is the mean.
 
-1. *None.* Each slice must stay empty. The chance is $(1 - m/N)^N$. For very thin slices this becomes $e^{-m}$. For $m = 4$ and a thousand slices it is 0.0182, and $e^{-4}$ is 0.0183.
+1. *None.* Each slice must stay empty. The chance is $(1 - m/N)^N$. For thin enough slices this becomes $e^{-m}$. For $m = 4$ and a thousand slices it is 0.0182, and $e^{-4}$ is 0.0183.
 2. *One more.* Take a minute with $n - 1$ clicks. Put one more click into any of the empty slices. For thin slices there are about $N$ of them, and each costs the factor $m/N$. Together that is a factor $m$.
 3. But now each minute with $n$ clicks was made $n$ times, since any of its clicks could have been the last one that we put in. So divide by $n$:
 $$ P(n) = \frac{m}{n}\, P(n-1) . $$ {#eq:sur-next}

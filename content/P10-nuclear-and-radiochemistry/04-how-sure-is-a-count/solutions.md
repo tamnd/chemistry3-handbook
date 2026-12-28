@@ -118,7 +118,7 @@ $1/0.01^2 = 10\,000$ clicks, and $10\,000/14 = 714$ minutes. Wood of one half-li
 
 *The 31.7.* One gram of potassium holds $6.022 \times 10^{23}/39.10 = 1.540 \times 10^{22}$ atoms, and $1.802 \times 10^{18}$ of them are potassium-40. The half-life is $3.938 \times 10^{16}$ s, so the chance of a decay in one second is $0.6931/3.938 \times 10^{16} = 1.760 \times 10^{-17}$. The product is 31.7 per second.
 
-*Mass.* $166/31.7 = 5.23$ g. The formula says $10.0 \times 39.10/74.55 = 5.24$ g. The doubt of the clicks alone is 1.8 percent, about 0.09 g, so the agreement is a little better than it had to be. We made the numbers up.
+*Mass.* $166/31.7 = 5.23$ g. The formula says $10.0 \times 39.10/74.55 = 5.24$ g. The clicks by themselves have a doubt of 1.8 percent, about 0.09 g, so the agreement is a little better than it had to be. We made the numbers up.
 
 *The book.* $165.8 \times 1200 = 199\,000$ nuclei decayed. The counter saw 2 percent, 3980. The dish holds $5.24 \times 1.802 \times 10^{18} = 9.4 \times 10^{18}$ nuclei of potassium-40, so the share is $2.1 \times 10^{-14}$. The salt will not notice.
 :::

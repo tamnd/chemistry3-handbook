@@ -74,7 +74,7 @@ Think of a cellar without light. You stand at the door and look for a cat. "I sa
 The same dark cellar twice. With a candle, much can hide. With a lamp, only something small can. "Not found" needs the strength of the lamp beside it.
 :::
 
-So a good report never writes "0", and it never writes only "not found". It writes: "Not found. The method would have seen 54 clicks per hour in 95 of 100 cases." Then the reader knows what may still hide there. After Section 4.5 you can turn such a number of clicks into becquerels for each kilogram, and this is how it stands in reports about food and water.
+So a good report never writes "0", and it never writes only "not found". It writes: "Not found. The method would have seen 54 clicks per hour in 95 of 100 cases." Then the reader knows what may still hide there. After Section 4.5 you can turn these clicks into becquerels for each kilogram, and this is how it stands in reports about food and water.
 
 There are two more rules, and both are broken often.
 

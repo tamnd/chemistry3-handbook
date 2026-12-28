@@ -146,7 +146,7 @@ A counter has a dead time of 100 microseconds. Its display stands at 2000 clicks
 ::: exercise exr:sur-cluster {level=3 kind=estimation}
 A doctor in a village sees about 3 people with a certain rash in a week. Last week there were 8. The newspaper writes about "a mysterious wave".
 
-1. How often does chance alone give 8 or more in one week?
+1. How often does chance by itself give 8 or more in one week?
 2. How often does it happen at least once in a year?
 3. There are perhaps a hundred such villages in the country. What do you expect in each year?
 4. Chance would explain it. Does this mean that nobody should look for a cause? Say what you would do in the next week, and which result would change your mind.
@@ -156,7 +156,7 @@ A doctor in a village sees about 3 people with a certain rash in a week. Last we
 A team looks for a rare event at a hundred places. At each place it expects one background count in the time of the measurement. At place 37 it sees 3 and writes: "Three seen where one was expected. The chance for this is only 8 percent."
 
 1. Check the 8 percent.
-2. How many of the hundred places will show 3 or more by chance alone?
+2. How many of the hundred places will show 3 or more by nothing but chance?
 3. How many counts must one place show before the whole team, with its hundred places, has a chance of less than 5 percent, or less than 1 percent, to be fooled?
 4. The team goes back to place 37 and counts once more for the same time. Why is a second 3 there worth much more than the first?
 5. Chapter 12 tells of elements that are known from a few atoms. What would you ask those teams?

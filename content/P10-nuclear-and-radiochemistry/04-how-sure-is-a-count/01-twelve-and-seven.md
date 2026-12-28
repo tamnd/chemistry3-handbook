@@ -17,7 +17,7 @@ So a counter that shows 12 and then 7 is not broken. It would be suspicious if i
 What stays the same is the *scatter*. In 64 of the 100 minutes the count lies in the grey band, which is about three steps wide on each side. If you count another hundred minutes, the single numbers will be others, and the band will be the same. Chance has a size, and this size can be computed.
 
 ::: definition def:sur-counting-statistics (Counting statistics) {lean="none: a name for a branch of statistics"}
-**Counting statistics** is the part of statistics that says how far a number of random events may lie from its mean, when each event comes by itself and with a steady chance.
+**Counting statistics** is the part of statistics that says how far the number of random events may lie from its mean, when each event comes by itself and with a steady chance.
 :::
 
 ## The root of the count {#sec:sur-count-doubt}
