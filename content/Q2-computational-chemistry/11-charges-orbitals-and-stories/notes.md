@@ -38,6 +38,6 @@ S14 explains why oxygen pulls more than carbon. P1, Chapter 11 has the dipole mo
 
 1. Two groups publish the charge of the same atom, −0.45 and −0.82. A journalist writes: "Scientists disagree." Do they?
 2. The number of people in a city also depends on a rule. Which rules do you know? Would you say that the number is "not real"?
-3. A picture of a potential goes into a school book. The red and the blue are very bright. What would you change?
+3. A picture of a potential goes into a school book. The red and the blue have the strongest tones of the paint box. What would you change?
 
 And one thing to do. Find a paper or a page with charges of atoms. Look for the rule, the method and the set. Then look for a sentence in the text that uses the charges as a reason. Would it survive another rule? Tell somebody what you found.

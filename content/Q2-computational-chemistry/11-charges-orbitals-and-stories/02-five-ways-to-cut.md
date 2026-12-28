@@ -63,7 +63,7 @@ The rule needs an answer to one question that the others do not have: what does 
 
 ## Cut the room {#sec:chg-hirshfeld}
 
-Forget the functions now, and look at the cloud. At some place near the bond the density is 0.30 electrons per unit of volume. Whom does it belong to? Fred Hirshfeld asked in 1977 what the *free* atoms would have there [@hirshfeld1977]. If the free carbon atom would have 0.05 at this place and the free oxygen atom 0.15, then oxygen gets three quarters of what is really there, and carbon one quarter. It is the way in which a firm pays its owners: by the shares that they brought in. Later papers call rules of this kind the rules of the stockholders [@manz2020].
+Forget the functions now, and look at the cloud. At some place near the bond the density is 0.30 electrons per unit of volume. Whom does it belong to? Fred Hirshfeld asked in 1977 what the *free* atoms would have there [@hirshfeld1977]. If the free carbon atom would have 0.05 at this place and the free oxygen atom 0.15, then oxygen gets three quarters of what is there in the molecule, and carbon one quarter. It is the way in which a firm pays its owners: by the shares that they brought in. Later papers call rules of this kind the rules of the stockholders [@manz2020].
 
 ::: figure fig:chg-weights {fig=q2-11-cut-by-free-atoms width=1}
 The part of the density that each atom gets, along the line through carbon and oxygen of methanol. The free atoms are round and come from Hartree-Fock/def2-TZVP.

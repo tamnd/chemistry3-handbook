@@ -10,7 +10,7 @@ One afternoon it rained over three towns. Somebody measured the rain in each fie
 
 ::: lab lab:chg-cut-a-map (One map, three cuts) {kind=activity materials=none}
 
-You need a pencil, three light colours and @fig:chg-lab-map. A person alone needs about 25 minutes. With three people each takes one cut, and you compare at the end.
+You need a pencil, three light colours and @fig:chg-lab-map. Plan 25 minutes. With three people each takes one cut, and you compare at the end.
 
 **The map.** It has 30 fields. The number in a field is the rain that fell there, in millimetres. The towns are Ahm (A), Bel (B) and Cor (C). A river runs from top to bottom, with one bridge. The dashed lines are the borders of the three districts.
 

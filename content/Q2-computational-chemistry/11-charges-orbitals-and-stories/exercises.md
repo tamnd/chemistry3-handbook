@@ -148,11 +148,11 @@ The table has the highest filled level with its sign turned, by both methods in 
 ::: exercise exr:chg-story-with-charges {level=2 kind=context}
 We invented this paragraph: "The carbon atom of formaldehyde has the charge +0.25 and the one of acetone +0.43. Formaldehyde takes up water far more readily. We computed the first charge with a small set and the second with a large one, both by halves. The more positive carbon atom of acetone is surrounded by two methyl groups, which explains the result."
 
-*(a)* The charges alone would predict something else. What?
+*(a)* Going by the charges only, you would predict something else. What?
 
 *(b)* Find three faults in the reasoning.
 
-*(c)* Which number would you compute in order to test how readily a molecule takes up water? (O2, Chapter 2 measures it.)
+*(c)* Which number would you compute to test how readily a molecule takes up water? (O2, Chapter 2 measures it.)
 
 *(d)* Write two sentences about formaldehyde and acetone that stay true.
 :::
@@ -171,10 +171,6 @@ Two filled orbitals $\varphi_1$ and $\varphi_2$ have the length 1 and stand at r
 *(e)* Why does the proof break down if one of the two orbitals is empty?
 :::
 
-::: hint
-For (c) write $\langle\varphi_1'|\hat F|\varphi_1'\rangle$ and use $\langle\varphi_1|\hat F|\varphi_2\rangle = 0$. For (d) you have two equal levels with a coupling (@sec:nud-full-mixing).
-:::
-
 ::: exercise exr:chg-blind-fit {level=3 kind=derivation}
 Methane has carbon in the middle and four hydrogen atoms at 109 pm. Put $+1\,e$ on carbon and $-\tfrac14\,e$ on each hydrogen atom.
 
@@ -184,13 +180,9 @@ Methane has carbon in the middle and four hydrogen atoms at 109 pm. Put $+1\,e$ 
 
 *(c)* The same between the hydrogen atoms: at a place 300 pm away, two of them are at 253.2 pm and two at 373.8 pm.
 
-*(d)* What would $+1\,e$ alone give at this distance? Compare.
+*(d)* What would $+1\,e$ by itself give at this distance? Compare.
 
 *(e)* A fit cannot see a potential below 1 kJ/mol. How uncertain is the charge of carbon then?
-:::
-
-::: hint
-The charge that you can add without being seen grows in the same ratio as the potential that it makes. Find the place where the potential is largest.
 :::
 
 ::: exercise exr:chg-butane-for-a-field {level=3 kind=data}
@@ -207,10 +199,6 @@ You need charges for butane in a force field. These are the charges of the anti 
 *(d)* With your blocks from the fit, how large are the charges? Would you expect a large error if you put all of them to zero? Name a measured number that could decide.
 :::
 
-::: hint
-A block fits in every chain if its charges add up to zero.
-:::
-
 ::: exercise exr:chg-a-rule-of-your-own {level=3 kind=context}
 Invent a rule that gives a charge to each atom.
 
@@ -223,8 +211,4 @@ Invent a rule that gives a charge to each atom.
 *(d)* Does your rule have a limit when the set grows? How do you know?
 
 *(e)* Give your three sentences to somebody else, and let her apply them to @ex:chg-two-functions. Did you both get the same number?
-:::
-
-::: hint
-Begin with something that you can measure with a ruler, for example a plane half way between two nuclei. Then ask which atom would complain.
 :::

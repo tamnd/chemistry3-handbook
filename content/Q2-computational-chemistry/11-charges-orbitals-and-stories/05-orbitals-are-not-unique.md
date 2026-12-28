@@ -52,13 +52,13 @@ If both rows are right, why did P5 say that one of them fits the lines of water 
 The two outer levels of water. Left: as the program gives them. Middle: after a turn by 45° both have the mean energy, and a coupling ties them together. Right: the measured lines (P5). The left and the middle column hold the same information.
 :::
 
-@fig:chg-ears has the answer in numbers. @@earstext@@
+@fig:chg-ears has the answer in numbers. The program has the two levels at −10.64 and −12.33 eV. After the turn each ear has the mean of the two, −11.49 eV, and a coupling of 0.85 eV stands between them. Take the mean, add the coupling and subtract it, and you are back at the two levels. So the ears give two lines as well. The measured lines lie 2 to 2.5 eV further down than the levels of this small set, but there are two of them.
 
 Look at what has happened. When you turn, you do not lose the difference of the two levels. It moves into the *coupling* between the ears. A single ear has no energy of its own that a lamp could measure, because the missing electron is shared by the two. The set of orbitals in which no such coupling is left is the first row. Therefore it is the handy one when an electron leaves. But "handy for this question" is all that it is. The law of the turn speaks about the molecule with *all* its electrons, and the lamp compares it with an ion.
 
 ## The highest level and the first electron {#sec:chg-highest}
 
-Hartree-Fock has a bridge from the levels to a measurement: the highest filled level, with the sign turned, is about the price of the first electron (Q1, @law:scf-koopmans). Does the bridge hold for B3LYP too? @fig:chg-highest tests both with ten molecules.
+Hartree-Fock has a bridge from the levels to a measurement: the highest filled level, with the sign turned, is about the price of the first electron (Q1, @law:scf-koopmans). Does the bridge hold for B3LYP too? @fig:chg-highest tests both with ten molecules. (We have them in a file, and this volume gives no way to make or use them. As gases, carbon monoxide kills and has no smell, ammonia burns the eyes and the lungs, and hydrogen, methane, ethyne and ethene catch fire easily [@epaco2026; @njammonia2016; @pubchem2026].)
 
 ::: figure fig:chg-highest {fig=q2-11-highest-level-and-electron-out width=1}
 The highest filled level with its sign turned, against the measured price of the first electron [@linstrom2026], for ten molecules in the set def2-TZVP. Grey: Hartree-Fock. Blue: B3LYP. On the line the two are equal.
@@ -112,4 +112,4 @@ What can be measured, and how well our runs get it. The lower part has no column
 
 For the charges there is no error to print, since there is no reference. A paper that calls one rule "more accurate" than another must mean something else: a better potential, less change with the set, or a better fit to some trend. Ask which.
 
-What have others found with more molecules? José Manuel Vega Martín and co-authors compared six rules for 37 molecules in 2026 [@vegamartin2026]. We read the paper in part. They call their test illustrative, and they used one functional of the simple kind. In their tables the charges from a fit give good dipole moments, but the carbon atoms get charges over a very wide range. In propane the middle carbon atom comes out at +0.20 and the outer ones at −0.40 $e$. Between two sets of functions Löwdin's rule moved most, then the fit and Mulliken's rule. This agrees with our small table in some points and not in others. @@agreetext@@
+What have others found with more molecules? Jorge Vega Martín and co-authors compared six rules for 37 molecules in 2026 [@vegamartin2026]. We read the paper in part. They call their test illustrative, and they used one functional of the simple kind. In their tables the charges from a fit give good dipole moments, but the carbon atoms get charges over a wide range. In propane the middle carbon atom comes out at +0.20 and the outer ones at −0.40 $e$. Between two sets of functions Löwdin's rule moved most, then the fit and Mulliken's rule. This agrees with our small table in some points and not in others. @@agreetext@@

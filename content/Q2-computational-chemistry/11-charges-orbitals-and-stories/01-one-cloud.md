@@ -6,7 +6,7 @@ A run has ended. At the bottom of the file stand an energy, a dipole moment, a l
 
 ## What the program computes {#sec:chg-what-is-computed}
 
-Hartree-Fock and B3LYP both end with a table $\mathsf P$ and with it a density: a number of electrons per volume at each place of space. @fig:chg-cloud shows the density of methanol on planes at different heights above the heavy atoms. In the plane of the atoms you see sharp peaks at the nuclei. Higher up the peaks are gone, and what is left is a smooth hill.
+Hartree-Fock and B3LYP both end with a table $\mathsf P$ and with it a density: at each place of space it says how many electrons there are per volume. @fig:chg-cloud shows the density of methanol on planes at different heights above the heavy atoms. In the plane of the atoms you see sharp peaks at the nuclei. Higher up the peaks are gone, and what is left is a smooth hill.
 
 ::: figure fig:chg-cloud {fig=q2-11-cloud-of-methanol width=1 interactive=cloud-of-methanol}
 The cloud of methanol (B3LYP/def2-TZVP) in planes at three heights. Neighbouring lines differ by a factor of two. Slide the plane up and down, and look for the place where carbon ends and oxygen begins.

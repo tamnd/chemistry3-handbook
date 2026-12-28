@@ -5,11 +5,19 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:chg-sort-ten
-@@sortanswer@@
+A measurement can judge numbers 1, 3, 5, 7, 8 and 10. The density (5) and the potential (10) are hard to measure, but both belong to the cloud and not to a rule.
+
+The other four need a name beside the number. For the charge (2) and for the electrons in the overlap (6) it is the rule and the set. For the highest level (4) it is the method, and for the part of oxygen in one orbital (9) it is the choice of the orbitals and the rule. Number 7 looks like number 4, but it compares two whole molecules, so it is on the side of the measurements.
 :::
 
 ::: answer chk:chg-which-rule
-@@ruleanswer@@
+*A* takes the charges from the field, because the liquid feels the field.
+
+*B* takes intrinsic charges or those of Hirshfeld. They do not count the functions of a large set. All forty molecules must go through the same rule.
+
+*C* takes no charges. The dipole moment comes from the cloud itself.
+
+*D* takes the rule of the old paper, sharing by halves, and also its set and its functional. Otherwise the two tables cannot be compared.
 :::
 
 ::: answer chk:chg-which-line
@@ -21,7 +29,9 @@ title: Solutions
 :::
 
 ::: answer chk:chg-which-survives
-@@sentencesanswer@@
+Sentences 1, 4 and 5 survive. The dipole moment and the cloud belong to all electrons together, and the first electron has a measured price.
+
+Sentence 2 speaks of a lobe, and a turn gives other lobes. Sentence 3 is true for the ears and false for the levels, so it says something about the choice. Sentence 6 is the same the other way round: it is true for the levels and false for the ears.
 :::
 
 ## First steps
@@ -93,7 +103,7 @@ title: Solutions
 
 *(b)* $0.10\cdot20.82 = 2.08$ $e$ pm. Over 142 pm this takes $2.08/142 = 0.015$ electrons.
 
-*(c)* $0.015/18 = 0.0008$, or 0.08 %. A dipole moment is a sharp test, since a very small shift of the cloud makes it wrong.
+*(c)* $0.015/18 = 0.0008$, or 0.08 %. A dipole moment is a sharp test, for a shift of 0.015 electrons is enough to change it by 0.10 D.
 
 *(d)* @@guessspreadlong@@ The cloud is known to a hundredth of an electron in this sense, and the charges differ by some tenths. So the difference between the rules does not come from an uncertain cloud.
 :::
@@ -166,13 +176,17 @@ $$ \boldsymbol\mu' = \sum_\mathrm A Z_\mathrm A(\mathbf R_\mathrm A - \mathbf d)
 
 *(c)* The energy of the product, with OH and OH on one carbon atom, minus the energies of the molecule and of water, all with one method and one set. For the free energy add the parts of Chapter 7.
 
-*(d)* For example: "By the same rule and set, the charges of the two carbon atoms are … and …" with your own numbers. And: "Formaldehyde takes up water more readily than acetone. We did not test whether the charge is the reason."
+*(d)* For example: "By the same rule and set, the charges of the two carbon atoms are A and B" with your own numbers. And: "Formaldehyde takes up water more readily than acetone. We did not test whether the charge is the reason."
 :::
 
 ## An evening each
 
 ::: answer exr:chg-turn-and-keep
 *(c)* $\varepsilon_1\cos^2\theta + \varepsilon_2\sin^2\theta$, and the coupling is $(\varepsilon_2-\varepsilon_1)\sin\theta\cos\theta$. *(d)* The mean is −13.7 eV, the coupling −1.1 eV, and $-13.7\pm1.1$ gives both old levels.
+:::
+
+::: hint exr:chg-turn-and-keep
+For (c) write $\langle\varphi_1'|\hat F|\varphi_1'\rangle$ and use $\langle\varphi_1|\hat F|\varphi_2\rangle = 0$. For (d) you have two equal levels with a coupling (@sec:nud-full-mixing).
 :::
 
 ::: solution exr:chg-turn-and-keep
@@ -194,6 +208,10 @@ $$ \langle\varphi_1'|\hat F|\varphi_1'\rangle = c^2\varepsilon_1 + s^2\varepsilo
 *(a)* Zero. *(b)* −15.0 kJ/mol. *(c)* +2.9 kJ/mol. *(d)* 463 kJ/mol. *(e)* By about 0.07 $e$ at this distance.
 :::
 
+::: hint exr:chg-blind-fit
+The charge that you can add without being seen grows in the same ratio as the potential that it makes. Find the place where the potential is largest.
+:::
+
 ::: solution exr:chg-blind-fit
 *(a)* Zero. Four equal arrows to the corners of a tetrahedron add up to nothing.
 
@@ -210,12 +228,20 @@ $$ \langle\varphi_1'|\hat F|\varphi_1'\rangle = c^2\varepsilon_1 + s^2\varepsilo
 @@butaneshort@@
 :::
 
+::: hint exr:chg-butane-for-a-field
+A block fits in every chain if its charges add up to zero.
+:::
+
 ::: solution exr:chg-butane-for-a-field
 @@butanelong@@
 :::
 
 ::: answer exr:chg-a-rule-of-your-own
 There are many good answers. The full solution tests one of them.
+:::
+
+::: hint exr:chg-a-rule-of-your-own
+Begin with something that you can measure with a ruler, for example a plane half way between two nuclei. Then ask which atom would complain.
 :::
 
 ::: solution exr:chg-a-rule-of-your-own

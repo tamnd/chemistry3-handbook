@@ -11,7 +11,7 @@ No instrument counts the electrons of one atom in a molecule, for the molecule d
 :::
 
 ::: figure fig:chg-not-measured {fig=q2-11-error-charge-is-measured width=1}
-Left: a measured number, with its instrument. Right: a charge, with the rule between the cloud and the number.
+Top: a measured number, with its instrument. Bottom: a charge, with the rule between the cloud and the number.
 :::
 
 ::: misconception mis:chg-larger-set (The larger the set, the truer the charge)

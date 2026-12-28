@@ -18,16 +18,26 @@ The data are in `data/Q2/charges-3`, from our own runs with B3LYP/def2-TZVP. You
 2. Do it for each of the five rules.
 3. *Formaldehyde.* The middle line goes through carbon and oxygen. Put the zero point on the carbon atom. Add up charge times place for the oxygen atom and the two hydrogen atoms, and mind the signs of the places.
 4. Draw the points: across, the dipole moment of the cloud, upward, the one from the charges. Draw the line on which both are equal.
-5. *All six molecules.* Let the program of the book do the rest, `go run ./Q2/cmd/11-water-from-three ../data/Q2`. It prints the dipole moment from each rule for water, formaldehyde, methanol, ammonia, dimethyl ether and acetone. Add the points to your graph.
+5. *All six molecules.* Let the program of the book do the rest, `go run ./Q2/cmd/11-water-from-three ../data/Q2`. It prints the dipole moment from each rule for water, formaldehyde, methanol, ammonia, dimethyl ether and acetone. Add the points to your graph. (Dimethyl ether and acetone catch fire easily [@pubchem2026]. You need only their numbers.)
 6. Work out for each rule the mean of the six misses, without their signs.
 
 :::
 
 ::: figure fig:chg-lab-dipole {fig=q2-11-lab-dipole-by-three width=1}
-The sheet for the graph. The points on the dashed line are the measured values [@cccbdbdipoles2022], drawn at the place that belongs to the cloud of our runs.
+The sheet for the graph. Filled points: the measured values [@cccbdbdipoles2022], each drawn above the value from the cloud of our run. How far one stands from the dashed line is the error of the cloud.
 :::
 
 ```go file=examples/Q2/poles/poles.go region=dipole
+// Dipole adds up charge times place. The charges are in e, the places in pm, and the
+// result is in D.
+func Dipole(q []float64, at [][3]float64) (d [3]float64) {
+    for i := range q {
+        for c := range d {
+            d[c] += Debye * q[i] * at[i][c]
+        }
+    }
+    return d
+}
 ```
 
 ## What you should find {#sec:chg-lab-dipole-found}

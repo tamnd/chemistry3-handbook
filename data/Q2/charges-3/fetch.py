@@ -37,12 +37,12 @@ START = {
 THREE = ["water", "methanol", "formaldehyde"]
 TEN = ["hydrogen", "nitrogen", "carbon-monoxide", "carbon-dioxide", "water", "ammonia", "methane", "ethyne", "ethene", "formaldehyde"]
 LARGE = "def2-tzvp"
-JOBS = [("orbitals", "sto-3g", "water")]
-JOBS += [("charges", b, s) for s in THREE for b in ("sto-3g", "6-31g*", LARGE)]
+JOBS = [("charges", b, s) for s in THREE for b in ("sto-3g", "6-31g*", LARGE)]
 JOBS += [("charges", LARGE, s) for s in ("ammonia", "dimethyl-ether", "acetone", "propane", "butane")]
 JOBS += [("levels", LARGE, s) for s in TEN]
 JOBS += [("clouds", LARGE, "all")]
 JOBS += [("charges", "aug-cc-pvtz", s) for s in THREE]
+JOBS += [("orbitals", "sto-3g", "water")]
 RULES = ["Mulliken", "Loewdin", "intrinsic", "Hirshfeld", "field"]
 RADIUS = {"H": 1.2, "C": 1.7, "N": 1.55, "O": 1.52}  # angstrom, for the points of the rule "field"
 HEAD = {
@@ -290,9 +290,21 @@ def make():
             assert abs(v - sum(float(x[6]) * math.exp(-float(x[5]) * (d @ d)) for x in mine) * (1 if mine[0][4] == "s" else d["xyz".index(mine[0][4])])) < 1e-6
         add("functions", rows)
         c = f.mo_coeff[:, :5]
-        b = lo.Boys(mol, c[:, 1:])
-        b.conv_tol = 1e-10
-        pairs = np.c_[c[:, 0], b.kernel()]
+        r, t = mol.intor("int1e_r"), np.arange(1.0, 17.0).reshape(4, 4)
+        p = c[:, 1:] @ np.linalg.qr(np.sin(t))[0]  # a crooked start: a start with a mirror plane stops at a saddle
+        for _ in range(200):  # the rule of Boys: turn two at a time until the sum of the squares of the mean places is largest
+            most = 0.0
+            for i, j in ((1, 0), (2, 0), (2, 1), (3, 0), (3, 1), (3, 2)):
+                m = np.einsum("pi,xpq,qj->xij", p[:, [i, j]], r, p[:, [i, j]])
+                d, k = (m[:, 0, 0] - m[:, 1, 1]) / 2, m[:, 0, 1]
+                t = math.atan2(2 * (d @ k), d @ d - k @ k) / 4
+                p[:, [i, j]] = p[:, [i, j]] @ np.array([[math.cos(t), -math.sin(t)], [math.sin(t), math.cos(t)]])
+                most = max(most, abs(t))
+            if most < 1e-10:
+                break
+        else:
+            raise AssertionError("the turn does not come to rest")
+        pairs = np.c_[c[:, 0], p]
         out = [[basis, name, "levels", i + 1, "%.3f" % (27.2114 * f.mo_energy[i]), j + 1, "%.6f" % (c[j, i] + 0.0)] for i in range(5) for j in range(7)]
         out += [[basis, name, "pairs", i + 1, "", j + 1, "%.6f" % (pairs[j, i] + 0.0)] for i in range(5) for j in range(7)]
         add("orbitals", out)

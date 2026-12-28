@@ -12,3 +12,5 @@ url: https://arxiv.org/abs/1306.6884
 accessed: 2026-12-28
 open: true
 note: "We read the abstract, at arXiv. It says that the atomic orbitals are polarized by the molecule and that the filled orbitals of a self-consistent field can be written exactly with them."
+uses:
+  Q2/11: "The rule of intrinsic charges, from its summary."

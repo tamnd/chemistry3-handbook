@@ -39,7 +39,7 @@ The potential on the wall of water, methanol and formaldehyde, B3LYP/def2-TZVP. 
 
 ## Two choices behind each picture {#sec:chg-two-choices}
 
-The potential is a number of nature. The picture has two choices in it. The first is the scale. @fig:chg-scale has the same molecule three times, with the same data. On the left nothing seems to happen. On the right the molecule looks like a battery.
+The potential belongs to nature. The picture has two choices in it. The first is the scale. @fig:chg-scale has the same molecule three times, with the same data. On the left nothing seems to happen. On the right the molecule looks like a battery.
 
 ::: figure fig:chg-scale {fig=q2-11-scale-changes-the-story width=1}
 One molecule, one calculation, three scales. Only the numbers beside the colours tell you that the pictures agree.
@@ -53,7 +53,7 @@ The second choice is the wall. Further out all potentials get weaker. Go in, and
 Water with the same scale on two walls, at densities of 0.002 and 0.001 atomic units.
 :::
 
-So a picture needs four names: the method, the set, the wall and the scale. If one is missing, look at the shape and leave the colours alone.
+So a picture needs four names: the method, the set, the wall and the scale. If one is missing, look at the shape and do not read the colours.
 
 ## What a red place tells {#sec:chg-red-place}
 
