@@ -58,7 +58,7 @@ Hai bình giống nhau chứa helium (heli) và nitơ, cả hai ở 25 °C và 1
 *(c)* Cái bình chứa một lít. Khoảng bao lâu thì phần lớn chất khí đã thoát ra?
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: exercise exr:top-water-into-nothing {level=2 kind=computation}
 Trên mặt nước ở 25 °C, hơi nước cân bằng có áp suất 3170 Pa [@nistwatervapour2026]. Khi cân bằng, có bao nhiêu phân tử tới mặt nước thì có bấy nhiêu phân tử rời đi.
