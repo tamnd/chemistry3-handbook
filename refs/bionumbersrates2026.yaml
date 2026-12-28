@@ -9,3 +9,4 @@ open: true
 note: "40 to 80 letters and about 20 amino acids in a second for E. coli at its best."
 uses:
   B3/10: "How long the first enzyme needs."
+  B3/09: "About 20 amino acids in a second."

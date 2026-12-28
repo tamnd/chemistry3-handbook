@@ -1,0 +1,50 @@
+# B3, chapter 11. Two ends with k free letters each at 37 degrees. The hold is K = exp((5.9 (k + 1) - 8.1)/RT) in L/mol: k + 1 stacks of -5.9 kJ/mol, the mean of the ten steps, and a start
+# of +8.1. One end meets the other in a ball with the radius sqrt(2 x 50 nm x 0.34 nm x n), c = 1/(N_A V). The ring is closed for the share K c/(1 + K c) of the time. The open ring in the
+# picture is AATT with its own five steps, -15.05 kJ/mol. The still picture is figs/B3/b3-11-four-letters-hold-for-a-moment.py.
+inputs:
+  - key: k
+    label: {en: "Free letters at each end", vi: "Số chữ tự do ở mỗi đầu"}
+    min: 1
+    max: 14
+    step: 1
+    start: 4
+  - key: n
+    label: {en: "Pairs in the thread", vi: "Số cặp trong sợi"}
+    min: 1386
+    max: 49386
+    step: 1000
+    start: 5386
+readout:
+  - key: crowd
+    label: {en: "One end around the other", vi: "Nồng độ của đầu này quanh đầu kia"}
+    unit: "nmol/L"
+    digits: 1
+  - key: one
+    label: {en: "The ring is closed one moment in", vi: "Vòng khép kín một lần trong số lần là"}
+    digits: 0
+say:
+  rare:
+    en: "The ends meet and part. At nearly every moment the thread is open."
+    vi: "Hai đầu gặp nhau rồi rời nhau. Gần như lúc nào sợi cũng hở."
+  turns:
+    en: "Open and closed by turns. One letter more or less counts for a factor of ten in the hold."
+    vi: "Lúc hở, lúc khép. Thêm hay bớt một chữ làm độ giữ thay đổi mười lần."
+  shut:
+    en: "The ring is closed nearly always, and no ligase has come yet. The virus lambda has twelve such letters."
+    vi: "Vòng gần như luôn khép kín, dù chưa có ligase nào đến. Virus lambda có mười hai chữ như vậy."
+# Computed again in Python.
+checks:
+  - in: {k: 4, n: 5386}
+    out: {crowd: 5.058742681861515, one: 49193.23643354559, say: rare}
+  - in: {k: 1, n: 49386}
+    out: {crowd: 0.18219494975740577, one: 1307168731.6545463, say: rare}
+  - in: {k: 8, n: 5386}
+    out: {crowd: 5.058742681861515, one: 6.215846431293246, say: turns}
+  - in: {k: 9, n: 5386}
+    out: {crowd: 5.058742681861515, one: 1.529275575776571, say: turns}
+  - in: {k: 12, n: 5386}
+    out: {crowd: 5.058742681861515, one: 1.0005530355187569, say: shut}
+  - in: {k: 12, n: 48386}
+    out: {crowd: 0.18787220435584528, one: 1.0148913161098678, say: shut}
+  - in: {k: 14, n: 1386}
+    out: {crowd: 38.75228070651353, one: 1.0000007433827187, say: shut}

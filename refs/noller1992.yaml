@@ -1,0 +1,13 @@
+key: noller1992
+type: article
+authors: ["H. F. Noller", "V. Hoffarth", "L. Zimniak"]
+title: "Unusual resistance of peptidyl transferase to protein extraction procedures"
+journal: "Science"
+volume: "256"
+year: 1992
+pages: "1416-1419"
+doi: 10.1126/science.1604315
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "The large half still joins amino acids when most of its protein is gone."

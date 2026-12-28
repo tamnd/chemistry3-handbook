@@ -1,0 +1,11 @@
+key: epamtbe2007
+type: report
+title: "Robust Summaries and Test Plan: C3-5 Butene-Isobutylene-Rich (BIR) Stream (document 201-16651)"
+publisher: "U.S. Environmental Protection Agency, High Production Volume programme"
+year: 2007
+url: "https://19january2021snapshot.epa.gov/sites/static/files/2015-07/documents/c16651.pdf"
+accessed: 2026-12-28
+open: true
+note: "Written by the ExxonMobil Chemical Company and sent to the agency. Read in parts: the section on biodegradability."
+uses:
+  T3/08: "MTBE: 0 percent after 28 days."

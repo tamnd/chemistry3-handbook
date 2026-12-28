@@ -1,0 +1,13 @@
+key: youngbremer1976
+type: article
+authors: ["R. Young", "H. Bremer"]
+title: "Polypeptide-chain-elongation rate in Escherichia coli B/r as a function of growth rate"
+journal: "Biochemical Journal"
+volume: "160"
+year: 1976
+pages: "185-194"
+doi: 10.1042/bj1600185
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "17 amino acids in a second in fast growing cells and 12 in slow ones; 0.8 of the ribosomes at work."

@@ -1,0 +1,11 @@
+key: wikipediaeftu2026
+type: web
+title: "EF-Tu"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/EF-Tu"
+accessed: 2026-12-28
+open: true
+note: "The work of the protein that brings a loaded transfer RNA, and the cut of GTP."
+uses:
+  B3/09: "The protein that brings a loaded transfer RNA."

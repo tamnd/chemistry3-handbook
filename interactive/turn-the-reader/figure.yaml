@@ -1,0 +1,50 @@
+# B3, chapter 11. The entry 1ERI: the atoms CA of the two equal chains (261 each), the phosphorus atoms of the two strands (12 each) and the middle of the end of the side chain of
+# asparagine 141 in each chain, from data/B3/scissors-and-insulin/extract/scissors.csv. The axis of the DNA is x. The still picture is figs/B3/b3-11-turn-the-reader.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the DNA", vi: "Góc giữa hướng nhìn và DNA"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "You look from the side. The two chains stand on the same piece of DNA, one beside the other. Turn until the DNA points at you."
+    vi: "Bạn nhìn từ bên cạnh. Hai chuỗi đứng cạnh nhau trên cùng một đoạn DNA. Hãy xoay cho đến khi DNA chỉ về phía bạn."
+  between:
+    en: "Turn on until the DNA points at you."
+    vi: "Xoay tiếp cho đến khi DNA chỉ về phía bạn."
+  along:
+    en: "You look along the DNA. The chains reach round the helix, and each puts a finger to the letters."
+    vi: "Bạn nhìn dọc theo DNA. Hai chuỗi ôm quanh vòng xoắn, và mỗi chuỗi đưa một ngón tay đến các chữ."
+  above:
+    en: "You look from the top or from below. The half turn that changes one chain into the other is easy to see here."
+    vi: "Bạn nhìn từ trên hoặc từ dưới. Ở đây dễ thấy phép quay nửa vòng biến chuỗi này thành chuỗi kia."
+# The angle is that between two lines: its cosine is cos(tilt) times the sine of the turn, without the sign. Computed again in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {along: 90.0, say: side}
+  - in: {turn: 45, tilt: 0}
+    out: {along: 45.00000000000001, say: between}
+  - in: {turn: 90, tilt: 0}
+    out: {along: 0.0, say: along}
+  - in: {turn: -75, tilt: 10}
+    out: {along: 17.963860129831367, say: along}
+  - in: {turn: 30, tilt: 40}
+    out: {along: 67.478987881889, say: between}
+  - in: {turn: 0, tilt: 90}
+    out: {along: 90.0, say: above}
+  - in: {turn: -180, tilt: -70}
+    out: {along: 90.0, say: above}
