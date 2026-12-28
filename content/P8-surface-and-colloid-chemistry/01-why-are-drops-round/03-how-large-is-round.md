@@ -78,7 +78,7 @@ Compute $(r/l_\mathrm{c})^2$ for drops of water with the diameters 1, 2, 5 and 1
 Drops of water on a table that water does not wet at all, seen from the side. The number is the diameter that the drop would have as a ball. Computed for 25 °C.
 :::
 
-In @fig:dro-round-to-flat you can see the change happen. (On a screen, move the size yourself.) From 1 to 5 mm the drops get taller and wider together. After that they grow only to the sides. The drop of 5 mm is 3.7 mm high, the drop of 10 mm is 5.2 mm high, and the drop of 20 mm has only 5.7. A larger puddle is wider and not higher. Why this height?
+In @fig:dro-round-to-flat you can see the change happen. (On a screen, move the size yourself.) From 1 to 5 mm the drops get taller and wider together. After that they grow more and more to the sides. The drop of 5 mm is 3.7 mm high, the drop of 10 mm is 5.3 mm high, and the drop of 20 mm has only 5.7. A larger puddle is wider and not higher. Why this height?
 
 ## The height of a puddle {#sec:dro-height-of-a-puddle}
 
