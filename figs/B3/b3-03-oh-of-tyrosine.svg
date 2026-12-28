@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-03-oh-of-tyrosine from figs/B3/b3-03-oh-of-tyrosine.py, function tyrosine; fig:pkg-tyrosine -->
-<metadata id="m3-figure">{"name": "b3-03-oh-of-tyrosine", "source": "figs/B3/b3-03-oh-of-tyrosine.py", "function": "tyrosine", "labels": ["fig:pkg-tyrosine"], "sha256": "6fda5dee08fb57b0a5c120e71a4625c6bf6631cada3d0d7f2f63204eb2fc9659", "kind": "mechanism", "alt": "Two panels with a phosphorus in the middle. In the cut, an arrow goes from the oxygen of tyrosine to the phosphorus, and one from the bond to the oxygen of the sugar at the left. In the closing the arrows go the other way: the oxygen of the sugar attacks, and the oxygen of tyrosine leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-oh-of-tyrosine", "source": "figs/B3/b3-03-oh-of-tyrosine.py", "function": "tyrosine", "labels": ["fig:pkg-tyrosine"], "sha256": "bc05b593bc4119b11687a3db103ce017f0b58c9d6f551fc9a732e288d590ea92", "kind": "mechanism", "alt": "Two panels with a phosphorus in the middle. In the cut, an arrow goes from the oxygen of tyrosine to the phosphorus, and one from the bond to the oxygen of the sugar at the left. In the closing the arrows go the other way: the oxygen of the sugar attacks, and the oxygen of tyrosine leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

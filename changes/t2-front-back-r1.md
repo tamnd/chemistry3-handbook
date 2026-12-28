@@ -1,0 +1,2 @@
+- Safety: The kit page of T2 now asks for counters cut from paper, as the lab pages of Chapters 10 and 12 do, and no longer names beans or buttons.
+- Fixed: In the tables of T2 the first row on the column is the reflux ratio itself, and the heat is named with its reflux ratio.

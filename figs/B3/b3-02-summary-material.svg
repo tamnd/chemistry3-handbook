@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-02-summary-material from figs/B3/b3-02-summary-material.py, function material; fig:dhm-summary -->
-<metadata id="m3-figure">{"name": "b3-02-summary-material", "source": "figs/B3/b3-02-summary-material.py", "function": "material", "labels": ["fig:dhm-summary"], "sha256": "05d4494cc78875ac6db272be47786cf9f05ed49acbf91b5c2e90389fe46b21f8", "kind": "drawing", "alt": "Four boxes. Hold: three plates on each other. Choose: A and T with teeth that fit. Shield: two lines of minus signs with plus ions outside. Bend: a thread that is straight for 50 nanometres and curls beyond."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-summary-material", "source": "figs/B3/b3-02-summary-material.py", "function": "material", "labels": ["fig:dhm-summary"], "sha256": "17c0e198721ed97d60d5ddda43e32ad2fdb3ed4a82497d26b9b40d0232eea15a", "kind": "drawing", "alt": "Four boxes. Hold: three plates on each other. Choose: A and T with teeth that fit. Shield: two lines of minus signs with plus ions outside. Bend: a thread that is straight for 50 nanometres and curls beyond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

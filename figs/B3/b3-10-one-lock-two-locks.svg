@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-10-one-lock-two-locks from figs/B3/b3-10-one-lock-two-locks.py, function locks; fig:swi-one-lock-two-locks -->
-<metadata id="m3-figure">{"name": "b3-10-one-lock-two-locks", "source": "figs/B3/b3-10-one-lock-two-locks.py", "function": "locks", "labels": ["fig:swi-one-lock-two-locks"], "sha256": "161826b66ac99227ee0ea0124409b32d4fbdfe9fef4c69ec4caf4e0592a9a24d", "kind": "graph", "alt": "The free share of a gene against the sugar in steps of ten. Both curves begin at 1.6 percent and end at 1. The curve with two locks rises between 1.6 and 22 times the constant, the one with one lock between 5.7 and 540 times."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-one-lock-two-locks", "source": "figs/B3/b3-10-one-lock-two-locks.py", "function": "locks", "labels": ["fig:swi-one-lock-two-locks"], "sha256": "c0aac51b6914a48c82eaddab6da89c2c78927be55bae53cacd6c58d589fa6909", "kind": "graph", "alt": "The free share of a gene against the sugar in steps of ten. Both curves begin at 1.6 percent and end at 1. The curve with two locks rises between 1.6 and 22 times the constant, the one with one lock between 5.7 and 540 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

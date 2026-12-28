@@ -6,7 +6,7 @@ Salt has sodium. Limestone has carbonate. Both are cheap, and both lie in the gr
 
 $$ \ce{2NaCl + CaCO3 -> Na2CO3 + CaCl2} $$ {#eq:brn-wish}
 
-This is the wish of two hundred years of chemists. Put limestone into salt water, and nothing happens, not in a week and not in a century. In fact the swap wants to go the other way. Mix a solution of soda ash with one of calcium chloride, and white limestone falls out at once. By the tables the wish costs about 47 kJ for each mole of soda [@wagman1968]. And yet, in the balance, a Solvay works does exactly this. How can it?
+This is the wish of two hundred years of chemists. Limestone lies in salt water, and nothing happens, not in a week and not in a century. In fact the swap wants to go the other way. When a solution of soda ash meets one of calcium chloride, white limestone falls out at once. By the tables the wish costs about 47 kJ for each mole of soda [@wagman1968]. And yet, in the balance, a Solvay works does exactly this. How can it?
 
 ## Around the hill {#sec:brn-ring}
 

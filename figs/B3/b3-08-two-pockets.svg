@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-08-two-pockets from figs/B3/b3-08-two-pockets.py, function two_pockets; fig:cdn-two-pockets -->
-<metadata id="m3-figure">{"name": "b3-08-two-pockets", "source": "figs/B3/b3-08-two-pockets.py", "function": "two_pockets", "labels": ["fig:cdn-two-pockets"], "sha256": "079f2e3166c67ef92350e1945b106e669b0f640b8388cfdecba1adf4eb5d5bec", "kind": "drawing", "alt": "The same enzyme three times. Phenylalanine is too large for the first pocket. Isoleucine fits the first pocket and is too large for the second one, so it stays on the transfer RNA. Valine fits both, and the second pocket cuts it off again."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-two-pockets", "source": "figs/B3/b3-08-two-pockets.py", "function": "two_pockets", "labels": ["fig:cdn-two-pockets"], "sha256": "92c6efc4dc62836fa42e889dc0f87edde4b65e6cf3646fcb2dd8c7a0ebe2defc", "kind": "drawing", "alt": "The same enzyme three times. Phenylalanine is too large for the first pocket. Isoleucine fits the first pocket and is too large for the second one, so it stays on the transfer RNA. Valine fits both, and the second pocket cuts it off again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

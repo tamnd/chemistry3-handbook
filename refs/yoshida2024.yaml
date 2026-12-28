@@ -1,0 +1,14 @@
+key: yoshida2024
+type: article
+authors: [Kumi Yoshida]
+title: "Tracing the genealogy of research on the mechanism of blue flower coloration by anthocyanin based on Keita Shibata's work"
+journal: "Proceedings of the Japan Academy, Series B"
+volume: 100
+number: 8
+year: 2024
+pages: "446"
+doi: 10.2183/pjab.100.028
+open: true
+note: "CC BY-NC 4.0. A review of a hundred years of work. We read the text in Europe PMC and take single facts."
+uses:
+  E3/08: "Why a cornflower is blue and a rose is red with one pigment."

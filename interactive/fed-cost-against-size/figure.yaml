@@ -1,0 +1,45 @@
+# T4, chapter 2. The cost of a plant is size to the power, against the plant with the size 1 (size_cost in figs/T4/_t4_02.py).
+# The still picture is figs/T4/t4-02-cost-against-size.py.
+inputs:
+  - key: size
+    label: {en: "Size of the plant, small plant = 1", vi: "Cỡ nhà máy, nhà máy nhỏ = 1"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 2
+  - key: power
+    label: {en: "Power of the size", vi: "Số mũ của cỡ nhà máy"}
+    min: 0.4
+    max: 1
+    step: 0.05
+    start: 0.6
+readout:
+  - key: cost
+    label: {en: "Cost of the plant, small plant = 1", vi: "Chi phí xây nhà máy, nhà máy nhỏ = 1"}
+    digits: 3
+  - key: each
+    label: {en: "Cost for each tonne, percent of the small plant", vi: "Chi phí cho mỗi tấn, phần trăm so với nhà máy nhỏ"}
+    digits: 3
+say:
+  one:
+    en: "This is the small plant itself. Its cost is 1."
+    vi: "Đây chính là nhà máy nhỏ. Chi phí của nó là 1."
+  same:
+    en: "With the power 1 the cost grows in step with the size. A large plant saves nothing."
+    vi: "Với số mũ 1, chi phí tăng cùng nhịp với cỡ nhà máy. Nhà máy lớn không tiết kiệm được gì."
+  less:
+    en: "The cost grows slower than the tonnes. Each tonne carries less of it."
+    vi: "Chi phí tăng chậm hơn số tấn. Mỗi tấn gánh một phần nhỏ hơn."
+checks:
+  - in: {size: 2, power: 0.6}
+    out: {cost: 1.51571656651, each: 75.7858283255, say: less}
+  - in: {size: 1, power: 0.6}
+    out: {cost: 1, each: 100, say: one}
+  - in: {size: 10, power: 0.6}
+    out: {cost: 3.98107170553, each: 39.8107170553, say: less}
+  - in: {size: 10, power: 1}
+    out: {cost: 10, each: 100, say: same}
+  - in: {size: 10, power: 0.4}
+    out: {cost: 2.51188643151, each: 25.1188643151, say: less}
+  - in: {size: 4.5, power: 0.75}
+    out: {cost: 3.08965071586, each: 68.6589047969, say: less}

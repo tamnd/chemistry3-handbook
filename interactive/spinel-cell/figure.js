@@ -1,9 +1,9 @@
 /* I2, chapter 7: one cube of a spinel, built in three steps and turned; see figure.yaml. Places in parts of the edge, magnesium on the corners. */
 chbFigure("spinel-cell", (function () {
   var S = chbSpace, W = 440, H = 290, U = 0.238715, EDGE = 832.88, LINE = "#1a1a1a", ATOMS = [], EDGES = [], BONDS = [];
-  var KINDS = [{ en: "magnesium", vi: "magie", fill: "#94A3B8", r: 9, n: 8, near: { en: "4 oxygen near", vi: "4 oxy ở gần" } },
-    { en: "chromium", vi: "crom", fill: "#0F6868", r: 8, n: 16, near: { en: "6 oxygen near", vi: "6 oxy ở gần" } },
-    { en: "oxygen", vi: "oxy", fill: "#DC2626", r: 4.5, n: 32, near: { en: "1 Mg, 3 Cr near", vi: "1 Mg, 3 Cr ở gần" } }];
+  var KINDS = [{ en: "magnesium", vi: "magnesium", fill: "#94A3B8", r: 9, n: 8, near: { en: "4 oxygen near", vi: "4 oxygen ở gần" } },
+    { en: "chromium", vi: "chromium", fill: "#0F6868", r: 8, n: 16, near: { en: "6 oxygen near", vi: "6 oxygen ở gần" } },
+    { en: "oxygen", vi: "oxygen", fill: "#DC2626", r: 4.5, n: 32, near: { en: "1 Mg, 3 Cr near", vi: "1 Mg, 3 Cr ở gần" } }];
   function put(kind, q) {
     [[0, 0, 0], [0, 0.5, 0.5], [0.5, 0, 0.5], [0.5, 0.5, 0]].forEach(function (f) {
       ATOMS.push({ kind: kind, p: q.map(function (a, i) { var x = (((a + f[i] - 0.375) % 1) + 1) % 1; return x > 1 - 1e-9 || x < 1e-9 ? 0 : x; }) });

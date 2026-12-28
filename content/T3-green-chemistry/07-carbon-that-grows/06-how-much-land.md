@@ -45,8 +45,8 @@ One million tonnes of ethene is the work of one large plant in a year. Which are
 | beet | France | 0.54 | 0.25 |
 | beet | Germany | 0.67 | 0.24 |
 | beet | Poland | 0.72 | 0.30 |
-| maize | Brazil | 4.33 | 1.04 |
-| maize | Nigeria | 7.00 | 2.79 |
+| maize | Brazil | 4.32 | 1.04 |
+| maize | Nigeria | 6.99 | 2.79 |
 | maize | United States | 1.45 | 0.50 |
 
 The areas of 2024 differ by a factor of 11.7. Within one crop the factor is 1.4 for cane, 1.3 for beet and 5.5 for maize. So "maize" says little if the country is not beside it.

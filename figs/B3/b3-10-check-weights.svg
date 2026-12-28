@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-10-check-weights from figs/B3/b3-10-check-weights.py, function check_weights; fig:swi-check-weights -->
-<metadata id="m3-figure">{"name": "b3-10-check-weights", "source": "figs/B3/b3-10-check-weights.py", "function": "check_weights", "labels": ["fig:swi-check-weights"], "sha256": "5cb2404c93fe46d4006942c1d7983263d61f83fc5c2956f0c9044361cef7e159", "kind": "drawing", "alt": "Three panels: the empty start of a gene with the weight 1, the polymerase on it with 0.1, and the repressor on it with 3."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-check-weights", "source": "figs/B3/b3-10-check-weights.py", "function": "check_weights", "labels": ["fig:swi-check-weights"], "sha256": "b25d595238017b7cc9385c43586dc0a413c06c6486453721d9a577a0340b9602", "kind": "drawing", "alt": "Three panels: the empty start of a gene with the weight 1, the polymerase on it with 0.1, and the repressor on it with 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

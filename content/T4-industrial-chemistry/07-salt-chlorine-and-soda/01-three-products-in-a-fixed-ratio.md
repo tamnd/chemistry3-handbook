@@ -49,7 +49,7 @@ The equation gives moles, and the molar masses give tonnes. One mole of chlorine
 
 And water: two moles are used up, $36.03/70.90 = \qty{0.508}{t}$. Test the sum. In go $1.648 + 0.508 = \qty{2.156}{t}$, and out come $1 + 1.128 + 0.028 = \qty{2.156}{t}$.
 
-*Look back.* By mass the works makes *more* caustic soda than chlorine. The name "chlorine works" is a habit of speech. The third product is so light that you could forget it. But 28 kg of hydrogen are 14,000 moles, exactly as many as there are of the chlorine.
+*Look back.* By mass the works makes *more* caustic soda than chlorine. The name "chlorine works" is a habit of speech. The third product is so light that you could forget it, but no works does: hydrogen catches fire easily, and air with 4 to 75 percent of it burns or explodes [@wikipediahydrogensafety2026]. But 28 kg of hydrogen are 14,000 moles, exactly as many as there are of the chlorine.
 :::
 
 ::: figure fig:brn-tonne {fig=t4-07-one-tonne-of-chlorine width=1}

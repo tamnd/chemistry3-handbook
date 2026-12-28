@@ -1,0 +1,49 @@
+# E3, chapter 11. A place on the map of water activity and pH, a temperature, and six bacteria with their published extreme limits
+# (data/E3/three-limits, FDA Table A-1). A bacterium counts when all three numbers are at or over its limits, one condition at a time.
+# The still picture is figs/E3/e3-11-map-of-food.py. The count is no test of a food: nought means only that none of these six is listed.
+inputs:
+  - key: aw
+    label: {en: "Water activity", vi: "Hoạt độ nước"}
+    min: 0.8
+    max: 1
+    step: 0.005
+    start: 0.98
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 2
+    max: 8
+    step: 0.1
+    start: 5.7
+  - key: temp
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -5
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: count
+    label: {en: "Not stopped, of six", vi: "Không bị chặn, trong sáu loài"}
+    unit: ""
+    digits: 0
+say:
+  some:
+    en: "The bacteria with a filled dot can grow at such numbers. The limits are extreme values, one condition at a time."
+    vi: "Vi khuẩn có chấm đặc có thể mọc ở các số này. Các giới hạn là giá trị cực trị, xét từng điều kiện một."
+  none:
+    en: "None of these six grows by the table. They can still be alive, moulds and yeasts are not in it, and no food is safe by this."
+    vi: "Theo bảng, không loài nào trong sáu loài này mọc. Chúng vẫn có thể còn sống, nấm mốc và nấm men không có trong bảng, và không thực phẩm nào nhờ thế mà an toàn."
+checks:
+  - in: {aw: 0.98, ph: 5.7, temp: 20}
+    out: {count: 5, say: some}
+  - in: {aw: 0.98, ph: 5.7, temp: 4}
+    out: {count: 1, say: some}
+  - in: {aw: 0.86, ph: 3.2, temp: 20}
+    out: {count: 0, say: none}
+  - in: {aw: 0.88, ph: 5.2, temp: 20}
+    out: {count: 1, say: some}
+  - in: {aw: 1, ph: 8, temp: 40}
+    out: {count: 6, say: some}
+  - in: {aw: 0.98, ph: 5.7, temp: -5}
+    out: {count: 0, say: none}
+  - in: {aw: 0.94, ph: 3.7, temp: 6}
+    out: {count: 1, say: some}

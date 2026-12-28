@@ -16,7 +16,7 @@ How does one get the number? Nobody can switch the CO₂ of the earth on and off
 
 ::: law law:ghg-log (The logarithm of the forcing) {evidence=lab:ghg-ice-and-forcing lean="none: a fit to long calculations, and no exact law"}
 When the CO₂ of the air goes from $C_0$ to $C$, the forcing is about
-$$ \Delta F = 5.35\ \mathrm{W/m^2} \times \ln\frac{C}{C_0} . $$ {#eq:ghg-log}
+$$ \Delta F = \qty{5.35}{}\ \mathrm{W/m^2} \times \ln\frac{C}{C_0} . $$ {#eq:ghg-log}
 It holds for amounts not far from ours, between a half and some doublings of 280 ppm.
 :::
 
@@ -34,7 +34,7 @@ Around 1750 the air had 278 ppm, and in 2025 it had 425.6 ppm [@noaaaggi2026]. H
 A guess first. The air got 53 percent more of a gas that matters. Of the 240 W/m² perhaps a tenth?
 
 The sum.
-$$ \Delta F = 5.35 \times \ln\frac{425.6}{278} = 5.35 \times 0.426 = 2.28\ \mathrm{W/m^2}. $$
+$$ \Delta F = \qty{5.35}{} \times \ln\frac{\qty{425.6}{}}{278} = \qty{5.35}{} \times \qty{0.426}{} = \qty{2.28}{}\ \mathrm{W/m^2}. $$
 The NOAA index uses a newer and longer formula and gets 2.37 for the same year [@noaaaggi2026].
 
 *What this means:* it is one percent of the light that goes through the account. That seems little. But it works day and night on each square metre. Over a room of 20 m² it is a lamp of 46 W that somebody forgot to switch off, on the whole earth, for as long as the gas stays.
@@ -50,7 +50,7 @@ How large is the forcing from 280 to 420 ppm, from 420 to 560, and for a doublin
 A guess first. You made it at the beginning of the chapter.
 
 The sum. From 280 to 420 the factor is 1.5, and from 420 to 560 it is 1.333. So
-$$ 5.35 \ln 1.5 = 2.17 \qquad\text{and}\qquad 5.35 \ln 1.333 = 1.54\ \mathrm{W/m^2}. $$
+$$ \qty{5.35}{} \ln \qty{1.5}{} = \qty{2.17}{} \qquad\text{and}\qquad \qty{5.35}{} \ln \qty{1.333}{} = \qty{1.54}{}\ \mathrm{W/m^2}. $$
 The two together are $5.35 \ln 2 = 3.71$ W/m², a doubling.
 
 *What this means:* the next 140 ppm push less than the first, but still 71 percent as much. "Less" does not mean "nothing". To get a push of 2.17 once more, the CO₂ must again grow by a half, from 420 to 630 ppm.

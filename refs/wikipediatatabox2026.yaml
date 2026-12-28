@@ -9,3 +9,4 @@ open: true
 note: "Read for the place of this text before the start of a gene and for the bend that a protein makes in it."
 uses:
   B3/02: "A weak place before many genes."
+  B3/06: "The place of the box in human genes, and how many genes have one."
