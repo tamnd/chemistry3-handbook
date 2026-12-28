@@ -48,7 +48,7 @@ How large is the work of adhesion of water, 72 mN/m, at 0°, 60°, 110° and 150
 The work of adhesion of water against its contact angle. The points are the four solids of @fig:wtn-row-of-angles with a measured angle between 40 and 110°, computed from [@saini2026].
 :::
 
-In @fig:wtn-adhesion-curve the Teflon stands at 51 mJ/m². The best smooth and cheap surfaces give angles near 120°, and that is still a quarter of the full hold. To get lower, a solid must do something that has nothing to do with its molecules. Hold on to this thought until Section 3.3.
+In @fig:wtn-adhesion-curve the Teflon stands at 51 mJ/m². Few smooth solids are cheaper than Teflon, and this is still a third of the full hold. To get much lower, a solid must do something that has nothing to do with its molecules. Hold on to this thought until @sec:wtn-on-the-tops.
 
 ## Why the wet glass sticks {#sec:wtn-why-the-wet-glass-sticks}
 
@@ -77,7 +77,7 @@ Two glass plates of 5 cm by 5 cm have a film of water between them that is 10 µ
 So water holds two plates in two steps. The solid must hold the water, and this is the adhesion. And the film must be thin with a hollow edge. If the plates are greasy, so that the angle is above 90°, the edge bulges out instead. Then the pressure in the film is higher than outside, and the plates are pushed apart.
 
 ::: pitfall pit:wtn-adhesion-is-not-friction (Adhesion is no measure for holding on sideways)
-$W_\mathrm{a}$ says what it costs to lift a liquid straight off. It does not say how hard it is to push a drop *along* the floor. A drop that glides uncovers as much at the back as it covers in front. On a perfect floor this costs nothing, however large $W_\mathrm{a}$ is. Why a drop on a window holds on at all is the question of Section 3.4.
+$W_\mathrm{a}$ says what it costs to lift a liquid straight off. It does not say how hard it is to push a drop *along* the floor. A drop that glides uncovers as much at the back as it covers in front. On a perfect floor this costs nothing, however large $W_\mathrm{a}$ is. Why a drop on a window holds on at all is the question of @sec:wtn-what-holds-the-rim.
 :::
 
 ::: check chk:the-price-of-parting

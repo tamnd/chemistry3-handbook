@@ -60,7 +60,7 @@ Water stands at 77.6° on acrylic glass and at 107.2° on Teflon [@saini2026]. T
 
 *Teflon.* $72.5\times\cos 107.2° = \qty{-21.4}{mN/m}$. The covered solid costs more than the dry one.
 
-*Look back.* We have got two differences and no single value. And yet the water touches the Teflon. Why does it not jump off? Section 3.2 has the answer: it would have to pay for a new surface of its own.
+*Look back.* We have got two differences and no single value. And yet the water touches the Teflon. Why does it not jump off? @sec:wtn-one-edge-becomes-two has the answer: it would have to pay for a new surface of its own.
 :::
 
 ## The two that nobody can weigh {#sec:wtn-nobody-can-weigh}
