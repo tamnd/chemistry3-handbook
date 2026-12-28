@@ -1,7 +1,7 @@
 ---
 title: Những giọt đầu tiên của một khối nước đá
 source: content/E4-geochemistry/04-melting/06-the-first-drops-of-an-ice.md
-source_hash: 2a1fc3a0
+source_hash: dbf2571a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,9 +19,9 @@ Bạn sẽ làm nóng chảy một hòn đá làm bằng nước đá, và hứn
 - **Trước khi bắt đầu:** ghi vào đây số cấp cứu và số của trung tâm chống độc ở nước bạn: ______ Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Ai có mặt:** một người lớn, từ thìa đầu tiên đến thìa cuối cùng, nếu bạn dưới 16 tuổi. Không có trẻ dưới sáu tuổi và không có vật nuôi trong phòng khi các cốc còn ở ngoài. Nước có màu trong cốc trông như đồ uống.
 - **Đeo:** kính bảo hộ, cả hai người, vì nước muối lạnh có thể bắn lên khi khối nước đá rơi vào cái lọc. Mặc cả quần áo cũ nữa, vì phẩm màu làm bẩn vải và da.
-- **Không ai uống hay nếm thứ gì,** kể cả nước đá. Những giọt đầu tiên mặn hơn nước biển rất nhiều, và quá nhiều muối có thể làm người ta ngộ độc, nhất là người nhỏ [@poisoncontrolsalt2026]. Ghi "bài thực hành, không được uống" lên từng cốc.
+- **Không ai uống hay nếm thứ gì,** kể cả nước đá. Những giọt đầu tiên mặn hơn nước biển rất nhiều, và quá nhiều muối có thể làm người ta ngộ độc, nhất là người nhỏ [@poisoncontrolsalt2026]. Ghi "bài thực hành, không uống" lên từng cốc.
 - **Các cốc** bằng nhựa và để hở, và không bao giờ đầy quá một nửa. Nước nở ra khi đông. Cốc đầy hoặc đậy kín có thể nứt bung, còn thuỷ tinh thì vỡ.
-- **Ngăn đông:** các cốc đứng trên một cái khay phẳng có thành, ở tầng thấp nhất, xa thức ăn. Chỉ chạm vào thành ngăn đông khi tay khô hoặc qua một miếng vải khô, vì da ướt dính vào kim loại lạnh.
+- **Ngăn đông:** cả hai cốc đã có nhãn trước khi vào ngăn đông, và mọi người trong nhà đều biết về chúng. Nước đá có màu trông như đồ ăn. Các cốc đứng trên một cái khay phẳng có thành, ở tầng thấp nhất, xa thức ăn. Chỉ chạm vào thành ngăn đông khi tay khô hoặc qua một miếng vải khô, vì da ướt dính vào kim loại lạnh.
 - **Những giọt đầu tiên và phần nước đá nhão có thể lạnh đến −17 °C.** Không ngón tay nào nhúng vào đó. Cầm cốc có nước đá bằng một miếng vải khô, và chỉ lấy nước đá bằng thìa.
 - **Không rắc muối lên nước đá.** Muối chỉ cho vào nước, ở trên bàn. Nước đá có nhiều muối lạnh hơn cả ngăn đông của bạn, và nó làm da bị thương như bị bỏng.
 - **Sàn nhà:** lau ngay mỗi chỗ nước đổ, vì sàn ướt thì trơn.
@@ -37,9 +37,10 @@ Bạn sẽ làm nóng chảy một hòn đá làm bằng nước đá, và hứn
 
 **Tối hôm trước.**
 
-1. Đong 245 mL nước vào cốc đong. Khuấy muối vào, ít hơn một thìa cà phê gạt bằng một chút, và 10 giọt phẩm màu, cho đến khi không còn hạt nào. Đó là hòn đá của bạn.
-2. Rót một nửa vào cốc "A" và một nửa vào cốc "B". Bây giờ cả hai đều chưa đầy một nửa.
-3. Đặt cả hai lên khay và đặt khay vào ngăn đông, cho đến hôm sau.
+1. Viết "bài thực hành, không uống" lên hai cái nhãn, một nhãn thêm chữ "A", nhãn kia thêm chữ "B", rồi dán chúng lên hai cốc lớn.
+2. Đong 245 mL nước vào cốc đong. Khuấy muối vào, ít hơn một thìa cà phê gạt bằng một chút, và 10 giọt phẩm màu, cho đến khi không còn hạt nào. Đó là hòn đá của bạn.
+3. Rót một nửa vào cốc "A" và một nửa vào cốc "B". Bây giờ cả hai đều chưa đầy một nửa.
+4. Báo cho mọi người trong nhà biết rằng hai cốc nước màu không phải là đồ ăn thức uống. Rồi đặt cả hai lên khay và đặt khay vào ngăn đông, cho đến hôm sau.
 
 **Hôm sau.**
 
