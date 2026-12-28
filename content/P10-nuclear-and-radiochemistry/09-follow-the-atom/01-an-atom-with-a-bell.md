@@ -82,7 +82,7 @@ The second question is worth a sum.
 *Plan.* The number of decays in a second is the number of atoms divided by the mean life $\tau$, and $\tau = t_{1/2}/\ln 2$ (@eq:clk-mean-life). So $N = \mathcal{A}\,\tau$.
 
 *Work.* Phosphorus-32: $t_{1/2} = 14.266 \times 86\,400\ \mathrm{s} = 1.233 \times 10^6$ s, so $\tau = 1.778 \times 10^6$ s and
-$$ N = 1000\ \mathrm{s^{-1}} \times 1.778 \times 10^6\ \mathrm{s} = 1.8 \times 10^9 . $$
+$$ N = 1000\ \mathrm{s^{-1}} \times \qty{1.778}{} \times 10^6\ \mathrm{s} = \qty{1.8}{} \times 10^9 . $$
 
 Carbon-14: $t_{1/2} = 5700 \times 3.156 \times 10^7\ \mathrm{s} = 1.80 \times 10^{11}$ s, so $\tau = 2.60 \times 10^{11}$ s and $N = 2.6 \times 10^{14}$.
 

@@ -22,7 +22,7 @@ Carbon-14 is not in Volume O3, so let us see where its 92 comes from.
 *Plan.* The wavenumber goes with $1/\sqrt{\mu}$, where $\mu = m_1m_2/(m_1 + m_2)$. Half of the difference is the difference of the starting places. Then @eq:kie-zero-point.
 
 *Work.* With 12 and 12 the mass $\mu$ is 6.000, with 12 and 14 it is $168/26 = 6.462$. So the wavenumber is $1000 \times \sqrt{6.000/6.462} = 963.6$ cm⁻¹, which is 36.4 less. At 25 °C the thermal energy $k_\mathrm{B}T$ is 207.2 cm⁻¹ in the same unit. The largest effect is
-$$ \mathrm{e}^{36.4/(2 \times 207.2)} = \mathrm{e}^{0.0878} = 1.092 . $$
+$$ \mathrm{e}^{\qty{36.4}{}/(2 \times \qty{207.2}{})} = \mathrm{e}^{\qty{0.0878}{}} = \qty{1.092}{} . $$
 While 100 light bonds break, $100/1.092 = 92$ heavy ones do.
 
 *Check.* The same way with carbon-13: $\mu = 156/25 = 6.240$, the wavenumber is 980.6, and $\mathrm{e}^{19.4/414.4} = 1.048$. That is the number of Volume O3.
