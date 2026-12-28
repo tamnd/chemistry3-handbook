@@ -2,8 +2,8 @@
 title: Hot Oil
 ---
 
-::: note
-**This section is for reading, not for trying.** Hot oil burns the skin badly and can catch fire. Nothing in this chapter asks you to heat oil. When a pan burns: do not move it, *never* pour water on it, turn off the heat only if you can do it safely, leave the room, close the door and call the fire service [@lfbpanfires2026]. Fire service: ______
+::: remark rem:snp-only-reading (For reading, not for trying)
+Hot oil burns the skin badly and can catch fire. Nothing in this chapter asks you to heat oil. When a pan burns: do not move it, *never* pour water on it, turn off the heat only if you can do it safely, leave the room, close the door and call the fire service [@lfbpanfires2026]. Fire service: ______
 :::
 
 Water boils at 100 °C, and then its temperature stops. Oil in a pan goes past 100 °C and on past 180 °C, and nothing seems to happen. At some point a thin blue smoke comes. What is this smoke? The oil is not boiling. Its molecules are far too heavy for that.
