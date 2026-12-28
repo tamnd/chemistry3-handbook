@@ -20,7 +20,7 @@ title: Solutions
 ::: answer chk:the-granule-swells
 1. P swells first, from about 62 °C on. Q begins at about 76 °C. Behind the peak of P the soft grains tear under the paddle, and the paste gets thinner.
 2. Warmth is missing. There is water enough, but the crystals in the grains hold below the border.
-3. The grains fill $5 \times 13.7 = 68$ mL, and the whole has $100 + 5 \times 0.67 = 103$ mL. This is 66 percent. The grains still have room to pass each other, so it runs: a sauce.
+3. The grains fill $5 \times 13.7 = 68$ mL, and the whole has $100 + 5 \times 0.67 = 103$ mL. This is 66 percent. A third of the volume is still free water, and the grains are soft. They can push past each other, so it is thick and it still runs: a sauce.
 4. Yes. The order is gone already, so no crystal has to melt first. The dry chains take up cold water at once. Puddings that need no boiling are made in this way.
 :::
 

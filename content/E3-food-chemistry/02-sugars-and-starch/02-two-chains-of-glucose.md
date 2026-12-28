@@ -27,7 +27,7 @@ In most plants amylose is 20 to 25 percent of the mass and amylopectin 75 to 80 
 An amylose has from some hundred to some thousand units [@wikipediaamylose2026]. In warm water each chain is by itself and forms a loose coil. In @sec:swe-iodine iodine sat in this coil and turned blue. In a grain of starch it is another picture. There *two* chains wind round each other.
 
 ::: figure fig:sta-helix {fig=e3-02-helix-of-amylose width=1 interactive=turn-the-starch-pair}
-The double helix of starch in a grain. Each ball is one unit of glucose. One turn of a strand is 2.1 nm long and has six units, and the pair is about 1 nm wide [@tetlow2020]. On the screen you can turn the pair and make it longer.
+The double helix of starch in a grain. Each ball is one unit of glucose. One turn of a strand is 2.1 nm long and has six units, and the pair is about 1 nm wide [@tetlow2020]. Both strands are left-handed screws [@butler2026starch]. On the screen you can turn the pair and make it longer.
 :::
 
 There is no room for water or iodine inside this pair. The OH groups of one strand hold the other strand, and the outer ones hold the next pair. Such pairs, side by side, are the crystals of starch.

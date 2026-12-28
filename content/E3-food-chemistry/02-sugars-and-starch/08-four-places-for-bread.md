@@ -13,7 +13,7 @@ In 2021 a group in Germany asked what a household should do with its bread. They
 You need a pencil and graph paper. The work takes about 40 minutes.
 
 | Where | °C | Water lost, wheat | Firmer by, wheat | Water lost, sourdough | Firmer by, sourdough |
-| ---------------- | ----: | ----: | ----: | ----: | ----: |
+| ------------- | ---: | -----: | -------: | -------: | -------: |
 | room, paper bag | 21.3 | 10.3 | 0.51 ± 0.07 | 13.5 | 1.30 ± 0.14 |
 | room, bread box | 22.0 | 7.0 | 0.27 ± 0.07 | 8.9 | 1.27 ± 0.12 |
 | room, plastic bag | 21.9 | 3.5 | 0.29 ± 0.03 | 5.7 | 0.92 ± 0.05 |
