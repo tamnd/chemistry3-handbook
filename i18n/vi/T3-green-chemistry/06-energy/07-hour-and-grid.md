@@ -36,7 +36,7 @@ Về nơi chốn, hãy lấy các trung bình năm này, từ @ex:nrj-five-kilow
 4. Tính cho cả ba nơi nữa.
 5. Bây giờ hỗn hợp có 20 phần trăm. Làm lại bước 3.
 6. So sánh: bốn giờ *xấu nhất* với hỗn hợp đặc, và bốn giờ *tốt nhất* với hỗn hợp loãng.
-7. Một lò hơi đốt khí với 85 phần trăm cũng sấy được. Khí cháy cho 183 g với mỗi kilôoát giờ [@ukfactors2025]. Khi nào thì sợi dây thắng?
+7. Một lò hơi đốt khí có hiệu suất 85 phần trăm cũng sấy được. Khí cháy cho 183 g với mỗi kilôoát giờ [@ukfactors2025]. Khi nào thì sợi dây thắng?
 
 **Bạn ghi lại gì.** Một bảng có mười con số, và một câu khuyên chủ nhà máy.
 :::

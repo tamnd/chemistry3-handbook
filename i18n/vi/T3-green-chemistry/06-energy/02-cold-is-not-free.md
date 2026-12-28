@@ -58,18 +58,18 @@ Vậy nóng tốt hơn lạnh chăng? Cẩn thận. Chúng ta đã đổi hai th
 
 Hãy cho cách lạnh cũng đặc như cách nóng, 20 phần trăm. Khi ấy nó chỉ có 5 kg hỗn hợp, và máy khuấy lấy 0,86 MJ trong hai ngày. Việc sấy vẫn là 10,4 MJ. Cộng lại 11,2 MJ, còn cách nóng là 13,1. Bây giờ cách *lạnh* thắng, thắng một chút.
 
-Vậy câu "nóng hơn lạnh" là sai, và "lạnh hơn nóng" cũng chẳng khá hơn. Cái đã thắng là *đặc*. Hai cách hoà nhau ở độ đặc nào? Với cách lạnh, mỗi kilôgam hỗn hợp tốn 0,173 MJ cho việc khuấy, và nó mang theo nước của mình:
+Vậy câu "nóng thắng lạnh" là sai, và "lạnh thắng nóng" cũng chẳng khá hơn. Cái đã thắng là *đặc*. Hai cách hoà nhau ở độ đặc nào? Với cách lạnh, mỗi kilôgam hỗn hợp tốn 0,173 MJ cho việc khuấy, và nó mang theo nước của mình:
 $$ \frac{\qty{0.173}{}}{w} + \qty{2.59}{}\,\frac{1-w}{w} = \qty{13.1}{} , \qquad w = \qty{0.176}{} . $$
 
-Ở 17,6 phần trăm, cách lạnh cần bằng cách nóng ở 20. Tất cả số độ và tất cả số giờ chỉ đáng giá hai điểm rưỡi của độ đặc.
+Cách lạnh ở 17,6 phần trăm cần năng lượng ngang với cách nóng ở 20 phần trăm. Tất cả số độ và tất cả số giờ chỉ đáng giá hai điểm rưỡi phần trăm của độ đặc.
 
 ::: figure fig:nrj-cold-or-hot {fig=t3-06-nrj-cold-or-hot width=1 interactive=nrj-cold-or-hot}
-Năng lượng cho một kilôgam sản phẩm khô theo độ đặc của hỗn hợp. Trên giấy, đường liền là cách lạnh với 48 giờ khuấy, và đường đứt là cách nóng với 130 độ làm ấm. Trên màn hình, đường đứt là cách lạnh. Đường liền là của bạn: bạn chọn độ đặc, nhiệt độ, thời gian và phần nhiệt được đưa trở lại.
+Năng lượng cho một kilôgam sản phẩm khô theo độ đặc của hỗn hợp. Trên giấy, đường liền là cách lạnh với 48 giờ khuấy, và đường đứt là cách nóng, làm ấm thêm 130 độ. Trên màn hình, đường đứt là cách lạnh. Đường liền là của bạn: bạn chọn độ đặc, nhiệt độ, thời gian và phần nhiệt được đưa trở lại.
 :::
 
 Hãy xem hai đường cong của @fig:nrj-cold-or-hot chạy sát nhau đến thế nào. Một bài báo ghi nhiệt độ mà không ghi độ đặc thì đã cho bạn biết nó nằm trên đường nào trong hai đường. Nó chưa cho bạn biết nằm ở đâu.
 
-Khi nào lạnh là lựa chọn đúng? Khi sản phẩm vỡ vì nóng. Khi một phản ứng phụ nhanh lên nhiều hơn phản ứng mong muốn, nên nhiệt biến sản phẩm thành chất thải. Khi ấy kilôgam không bị bỏ phí đáng giá hơn số megajun. Hãy hỏi bằng các công cụ của Chương 3.
+Khi nào lạnh là lựa chọn đúng? Khi sản phẩm bị phân huỷ vì nóng. Khi một phản ứng phụ nhanh lên nhiều hơn phản ứng mong muốn, nên nhiệt biến sản phẩm thành chất thải. Khi ấy kilôgam không bị bỏ phí đáng giá hơn số megajun. Hãy hỏi bằng các công cụ của Chương 3.
 
 ## Nhiệt có thể quay lại {#sec:nrj-heat-back}
 
@@ -79,11 +79,11 @@ Khuấy thì trả một lần là mất. Nhiệt thì khác, và đây là lí 
 Một dòng nóng đi ra gặp một dòng lạnh đi vào. Một bức vách ngăn chúng. Mũi tên tím là phần nhiệt đi vòng, và mũi tên đỏ là phần vẫn phải mua.
 :::
 
-Hỗn hợp ra khỏi bình nóng ở 150 °C, và đằng nào cũng phải làm nguội. Mẻ hỗn hợp kế tiếp đứng đó ở 20 °C và phải làm ấm. Hãy cho chúng chạy qua nhau ở hai bên một bức vách (@fig:nrj-heat-comes-back). Tập T1 có bản cân bằng của một máy như thế (@sec:enf-exchanger), và tập T2 nói nó phải lớn đến đâu. Nếu 80 phần trăm nhiệt truyền sang, thì 2,7 MJ của cách nóng còn 0,54.
+Hỗn hợp ra khỏi bình nóng ở 150 °C, và đằng nào cũng phải làm nguội. Mẻ hỗn hợp kế tiếp đang chờ ở 20 °C và phải làm ấm. Hãy cho chúng chạy qua nhau ở hai bên một bức vách (@fig:nrj-heat-comes-back). Tập T1 có bản cân bằng của một máy như thế (@sec:enf-exchanger), và tập T2 nói nó phải lớn đến đâu. Nếu 80 phần trăm nhiệt truyền sang, thì 2,7 MJ của cách nóng còn 0,54.
 
 Với nước của việc sấy, chúng ta đã gặp cùng một mẹo, nồi này sau nồi kia. Vật nóng làm được việc ấy, còn vật âm ấm thì không. Nhiệt chỉ đi từ phía nóng hơn sang phía lạnh hơn. Thứ rời máy sấy ở 45 °C khó mà làm ấm được cái gì mà một nhà máy cần. Lên kế hoạch cho việc này trên cả một nhà máy thì gọi là [[heat-integration>|tích hợp nhiệt]], và tập T4 có một chương về nó.
 
-> **Ba câu hỏi cho một phản ứng ở nhiệt độ phòng.** Hỗn hợp đặc đến đâu? Nó khuấy bao nhiêu giờ? Và dung môi ra bằng cách nào?
+> **Ba câu hỏi cho một phản ứng ở nhiệt độ phòng.** Hỗn hợp đặc đến đâu? Phải khuấy bao nhiêu giờ? Và dung môi ra bằng cách nào?
 
 ::: figure fig:nrj-check-turn-the-verdict {fig=t3-06-check-turn-the-verdict width=1}
 Cho câu hỏi 2. Hai cách khác để có một sản phẩm, tính với những con số khác trong bài. Đường đứt cho thấy cách nóng ở 10 phần trăm.

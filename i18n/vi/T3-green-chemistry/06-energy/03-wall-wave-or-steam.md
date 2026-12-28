@@ -31,7 +31,7 @@ Vậy ta cần hoá đơn của cả quãng đường, từ nhiên liệu đến
 ::: example ex:nrj-behind-the-plug (Một megajun, bốn cách)
 *Câu hỏi.* Một megajun phải đến được trong bình. Phải đốt bao nhiêu nhiên liệu khi dùng hơi nước, dùng dây đốt nóng, và dùng lò vi sóng?
 
-*Các số tròn của chúng tôi.* Một lò hơi đưa 85 phần trăm nhiệt của nhiên liệu vào hơi nước. Một nhà máy điện đốt nhiên liệu đưa 45 phần trăm vào dòng điện. Một lò vi sóng đưa 50 phần trăm dòng điện vào chất lỏng. Một sợi dây ở trong chất lỏng đưa vào tất cả.
+*Các số tròn của chúng tôi.* Một lò hơi đưa 85 phần trăm nhiệt của nhiên liệu vào hơi nước. Một nhà máy điện đốt nhiên liệu đưa 45 phần trăm vào dòng điện. Một lò vi sóng đưa 50 phần trăm dòng điện vào chất lỏng. Một sợi dây ở trong chất lỏng đưa vào toàn bộ.
 
 *Hơi nước.* $1/0{,}85 = 1{,}18$ MJ.
 
@@ -54,7 +54,7 @@ Vì sao nhà máy điện mất hơn một nửa? Không phải vì kĩ sư củ
 Một megajun hơi nước và một megajun từ ổ cắm có cùng đơn vị nhưng không có cùng lịch sử. Ai cộng chúng lại thì phải nói cộng theo cách nào: như năng lượng đi qua đường ranh giới, hay như nhiên liệu ở phía sau. Trong chương này chúng tôi ghi $Q$ và $W$ riêng, và chỗ nào có tổng thì đó là năng lượng ở đường ranh giới.
 :::
 
-Hãy trở lại cách lạnh và cách nóng với điều này trong đầu. 8,6 MJ của máy khuấy là điện, còn 2,7 MJ của việc làm ấm có thể là hơi nước. Tính ra nhiên liệu thì là 19 MJ so với 3,2. Tổng của @ex:nrj-cold-or-hot còn đã nhẹ tay với cách lạnh.
+Hãy nhớ điều này và trở lại với cách lạnh và cách nóng. 8,6 MJ của máy khuấy là điện, còn 2,7 MJ của việc làm ấm có thể là hơi nước. Tính ra nhiên liệu thì là 19 MJ so với 3,2. Tổng của @ex:nrj-cold-or-hot còn đã nhẹ tay với cách lạnh.
 
 Còn nếu nhà máy điện không đốt gì? Với gió, nước, Mặt Trời hay uranium thì không có nhiên liệu theo nghĩa cũ, và số 2,2 mất ý nghĩa. Khi ấy câu hỏi đổi từ "bao nhiêu nhiên liệu?" thành "bao nhiêu carbon dioxide?", và @sec:nrj-which-grid hỏi câu đó.
 
@@ -62,7 +62,7 @@ Còn nếu nhà máy điện không đốt gì? Với gió, nước, Mặt Trờ
 
 Thêm một lời cảnh báo trước khi bạn mang đồng hồ đo vào phòng thí nghiệm. (Chúng tôi thì không: nó sẽ nằm giữa phích cắm và ổ cắm trên tường.)
 
-Một cái bình 100 mL trên bếp điện đứng trong luồng gió của tủ hút. Gần như toàn bộ nhiệt đi vào phòng. Một cái bình 10 m³ có thể tích gấp 100 000 lần, nhưng diện tích thành chỉ gấp chừng 2000 lần. Với mỗi lít, nó có thành để mất nhiệt ít hơn 46 lần. Vậy một con số đo với bình nhỏ nói nhiều về tủ hút và nói ít về phản ứng.
+Một cái bình 100 mL trên bếp điện đứng trong luồng gió của tủ hút. Gần như toàn bộ nhiệt đi vào phòng. Một cái bình 10 m³ có thể tích gấp 100 000 lần, nhưng diện tích thành chỉ gấp chừng 2000 lần. Tính cho mỗi lít, diện tích thành để nhiệt thoát ra nhỏ hơn 46 lần. Vậy một con số đo với bình nhỏ nói nhiều về tủ hút và nói ít về phản ứng.
 
 Vì thế không ai có thể nhân số megajun của phòng thí nghiệm với một triệu. Người ta tính nhà máy lớn từ bản cân bằng của nó, như trong @ex:nrj-one-kilogram, và đưa các phần mất vào dưới dạng một tỉ lệ.
 

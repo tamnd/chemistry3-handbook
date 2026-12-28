@@ -12,7 +12,7 @@ Bên trái: một cái bình ở nhiệt độ phòng, khuấy hai ngày. Bên p
 
 Một phản ứng chạy ở nhiệt độ phòng. Không lửa, không bếp điện, không hơi nước. Bài báo gọi nó là xanh, và trong tên bài có chữ "êm dịu".
 
-Nó khuấy hai ngày. Rồi sản phẩm có ở đó, hai phần trong một trăm, hoà tan trong nước. Có người muốn một kilôgam của nó ở dạng bột khô. Thế là chừng 50 lít nước bị đun bay hết (@fig:nrj-opening-two-days-of-stirring).
+Hỗn hợp được khuấy suốt hai ngày. Rồi sản phẩm đã có, hai phần trong một trăm, hoà tan trong nước. Có người muốn một kilôgam ở dạng bột khô. Thế là chừng 50 lít nước bị đun bay hết (@fig:nrj-opening-two-days-of-stirring).
 
 Năng lượng đã đi đâu?
 

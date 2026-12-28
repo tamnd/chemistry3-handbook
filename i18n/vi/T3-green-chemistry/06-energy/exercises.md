@@ -19,7 +19,7 @@ Bốn dung dịch trong nước có 1, 4, 25 và 40 phần trăm sản phẩm.
 :::
 
 ::: exercise exr:nrj-five-bands {level=1 kind=estimation}
-Một kilôgam sản phẩm có trong nước ở mức 5 phần trăm. Hỗn hợp được làm ấm từ 20 lên 60 °C và khuấy 10 giờ. Rồi sản phẩm rơi ra thành tinh thể. Một máy ép đẩy nước ra, với 500 J cho mỗi lít, đến khi 30 phần trăm của bánh lọc là nước. Các máy bơm lấy 0,05 MJ. Bánh lọc đi vào một máy sấy.
+Một kilôgam sản phẩm có trong nước ở mức 5 phần trăm. Hỗn hợp được làm ấm từ 20 lên 60 °C và khuấy 10 giờ. Rồi sản phẩm kết tinh. Một máy ép đẩy nước ra, với 500 J cho mỗi lít, đến khi 30 phần trăm của bánh lọc là nước. Các máy bơm lấy 0,05 MJ. Bánh lọc đi vào một máy sấy.
 
 - *(a)* Hãy đoán thứ tự của năm dải: làm ấm, khuấy, bơm, ép, sấy.
 - *(b)* Bây giờ hãy tính chúng.
@@ -52,11 +52,11 @@ Ba phản ứng chạy bằng dòng điện. Không electron nào bị mất.
 ## Hai ý cùng một lúc
 
 ::: exercise exr:nrj-turn-it-over {level=2 kind=computation}
-*Lật ngược lại.* Có người so sánh hai cách làm ra một sản phẩm. Lạnh: 5 phần trăm trong nước, 20 °C, 24 giờ. Nóng: 10 phần trăm, 100 °C, một giờ. Kết luận của ông ta: "Nóng tốt hơn, vì nó cần một nửa năng lượng."
+*Lật ngược lại.* Có người so sánh hai cách làm ra một sản phẩm. Lạnh: 5 phần trăm trong nước, 20 °C, 24 giờ. Nóng: 10 phần trăm, 100 °C, một giờ. Kết luận của người ấy: "Nóng tốt hơn, vì nó cần một nửa năng lượng."
 
 - *(a)* Tính cả hai bảng cân đối và kiểm tra con số ấy. Một giờ khuấy thì có thể bỏ qua.
 - *(b)* Ở độ đặc nào thì cách lạnh hoà với cách nóng?
-- *(c)* Trong cách lạnh, sản phẩm tự rơi ra, ở 6 phần trăm. Cái lọc để lại trong bánh lọc lượng nước bằng lượng sản phẩm. Bây giờ cách lạnh tốn bao nhiêu?
+- *(c)* Trong cách lạnh, sản phẩm tự kết tủa, ở 6 phần trăm. Cái lọc để lại trong bánh lọc lượng nước bằng lượng sản phẩm. Bây giờ cách lạnh tốn bao nhiêu?
 - *(d)* Hãy viết một kết luận có nêu rõ câu hỏi của nó.
 :::
 
@@ -74,7 +74,7 @@ Một hỗn hợp 0,50 kg, tính như nước, phải đi từ 20 lên 100 °C. 
 
 - *(a)* Lò vi sóng tốn bao nhiêu kilôoát giờ để làm ấm? Bồn dầu tốn gấp mấy lần chừng ấy?
 - *(b)* Năng lượng của bồn dầu đã đi đâu?
-- *(c)* Trong nhà máy, cùng hỗn hợp ấy được làm ấm bằng hơi nước từ một lò hơi 85 phần trăm. Điện đến từ một nhà máy điện 45 phần trăm. Với nửa kilôgam này, mỗi cách đốt bao nhiêu nhiên liệu?
+- *(c)* Trong nhà máy, cùng hỗn hợp ấy được làm ấm bằng hơi nước từ một lò hơi có hiệu suất 85 phần trăm. Điện đến từ một nhà máy điện có hiệu suất 45 phần trăm. Với nửa kilôgam này, mỗi cách đốt bao nhiêu nhiên liệu?
 - *(d)* Bạn khuyên phòng thí nghiệm điều gì, và khuyên nhà máy điều gì?
 :::
 
@@ -82,7 +82,7 @@ Một hỗn hợp 0,50 kg, tính như nước, phải đi từ 20 lên 100 °C. 
 Hãy nhìn các dải của @fig:nrj-where-the-heat-goes.
 
 - *(a)* Lập một bảng từ chúng, ghi số megajun và phần của mỗi dải tính bằng phần trăm.
-- *(b)* Bây giờ sản phẩm của nhà máy này rơi ra thành tinh thể. Một cái lọc lấy đi 8 kg nước ở dạng lỏng, tốn 0,02 MJ, và một kilôgam ở lại trong bánh lọc. Hãy vẽ các dải mới theo cùng một tỉ lệ.
+- *(b)* Bây giờ sản phẩm của nhà máy này kết tinh. Một cái lọc lấy đi 8 kg nước ở dạng lỏng, tốn 0,02 MJ, và một kilôgam ở lại trong bánh lọc. Hãy vẽ các dải mới theo cùng một tỉ lệ.
 - *(c)* Hãy vẽ một phân tử nước hai lần: nó ra đi qua cái lọc như thế nào, và ra đi trong nồi đang sôi như thế nào. Nó đã mất gì trong trường hợp này mà không mất trong trường hợp kia?
 - *(d)* Đi ngược lại. Một bảng ghi: làm ấm 0; khuấy 8,6; tách 124; sấy 2,6. Hãy viết câu có lẽ đứng trong bài báo.
 :::

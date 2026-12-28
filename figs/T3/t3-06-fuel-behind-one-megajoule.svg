@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-06-fuel-behind-one-megajoule from figs/T3/t3-06-fuel-behind-one-megajoule.py, function views; fig:nrj-fuel-behind-one-megajoule -->
-<metadata id="m3-figure">{"name": "t3-06-fuel-behind-one-megajoule", "source": "figs/T3/t3-06-fuel-behind-one-megajoule.py", "function": "views", "labels": ["fig:nrj-fuel-behind-one-megajoule"], "sha256": "49ea6c3656b86fbf6d88afa1dbcb53bfbdd872cad7605de3083dd331c997288a", "kind": "drawing", "alt": "Four lying bars on an axis of megajoules of fuel. Steam from a boiler 1.18, a wire in the liquid 2.2, a microwave oven 4.4, a heat pump 0.74. A broken upright line stands at 1, the megajoule in the flask."}</metadata>
+<metadata id="m3-figure">{"name": "t3-06-fuel-behind-one-megajoule", "source": "figs/T3/t3-06-fuel-behind-one-megajoule.py", "function": "views", "labels": ["fig:nrj-fuel-behind-one-megajoule"], "sha256": "647b0afe645170acf7c51b3847bbce1c06f2fb2131cd082eb5a4c2c69b098973", "kind": "drawing", "alt": "Four lying bars on an axis of megajoules of fuel. Steam from a boiler 1.18, a wire in the liquid 2.2, a microwave oven 4.4, a heat pump 0.74. A broken upright line stands at 1, the megajoule in the flask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
