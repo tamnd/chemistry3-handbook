@@ -65,7 +65,7 @@ The numbers of the example were invented, but not out of nothing. For organic mo
 The same excited molecule in a liquid and in a frozen glass. In the liquid the neighbours come and go, and one of them will take the energy. In the glass each one has its place. A drawing, not to scale.
 :::
 
-So the recipe in many books, "phosphorescence needs low temperature", is not quite right. It needs *stillness*. The NPB of the last section shone for 400 ms at room temperature, for it sat in a hard plastic. Other flat molecules shine for seconds in a warm solid [@bhattacharjee2021]. Cold is one way to stillness, and stiffness is another.
+So the recipe in many books, "phosphorescence needs low temperature", is only half right. It needs *stillness*. The NPB of the last section shone for 400 ms at room temperature, for it sat in a hard plastic. Other flat molecules shine for seconds in a warm solid [@bhattacharjee2021]. Cold is one way to stillness, and stiffness is another.
 
 ::: figure fig:aft-air {fig=p9-04-air-comes-in width=1}
 What oxygen does to the late light of a triplet that lives for 1 ms without it, computed for a solution in water. The dashed line marks water that has stood in air. A model with one encounter in nine that takes the energy, as in @exr:aft-glass-of-water.

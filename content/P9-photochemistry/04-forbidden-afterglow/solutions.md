@@ -87,7 +87,7 @@ T₁ lies above S₁. The glow has a wavy arrow. The change of spin has a straig
 1. $200 \times 0.70 = 140$ molecules get to T₁. Of these the share $2.0/(2.0 + 6.0) = 0.25$ gives light, so 35 photons.
 2. $35/200 = 0.175$.
 3. $1/(8.0\ \mathrm{s^{-1}}) = 0.125$ s.
-4. With $k_\mathrm{nr} = 3.0\ \mathrm{s^{-1}}$ the share is $2.0/5.0 = 0.40$. That makes 56 photons, 1.6 times as many. The loss appears below the line together with the light, and so it does not count alone.
+4. With $k_\mathrm{nr} = 3.0\ \mathrm{s^{-1}}$ the share is $2.0/5.0 = 0.40$. That makes 56 photons, 1.6 times as many. The loss appears below the line together with the light, and so the light rises less than twofold.
 :::
 
 ## Two ideas at once
@@ -137,7 +137,7 @@ Q has 0, R has 2.10 eV, P has 2.55 eV. The glow lies at 486 nm and the late ligh
 :::
 
 ::: answer exr:aft-ten-minutes
-0.87 eV. It becomes 0.76 eV. About 15 hours, and not quite 3 minutes.
+0.87 eV. It becomes 0.76 eV. About 15 hours, and less than 3 minutes.
 :::
 
 ::: solution exr:aft-ten-minutes

@@ -23,7 +23,7 @@ The chapter in four pictures: two orders of two spins, a door with a gap, a wait
 | --- | --- | --- |
 | $\Phi_\mathrm{ph} = \Phi_\mathrm{isc}\, k_\mathrm{ph}/(k_\mathrm{ph} + k_\mathrm{nr})$ | @eq:aft-late-yield | nothing comes back from T₁ to S₁, and each loss is of first order |
 | $k \propto (\text{coupling})^2$ | @law:aft-heavy-atom | molecules of one kind, and only the weight of one atom changes |
-| $\ce{^3M^*} + \ce{^3O2} \to \ce{^1M} + \ce{^1O2}$ | @eq:aft-exchange | T₁ lies at least 94.3 kJ/mol above S₀, and the two touch |
+| ${}^{3}\mathrm{M}^* + {}^{3}\mathrm{O_2} \to {}^{1}\mathrm{M} + {}^{1}\mathrm{O_2}$ | @eq:aft-exchange | T₁ lies at least 94.3 kJ/mol above S₀, and the two touch |
 | $t \approx s^{-1} e^{E_\mathrm{trap}/k_\mathrm{B}T}$ | @eq:aft-trap | traps of one depth, and no electron is caught twice |
 
 ## What goes wrong, and what helps

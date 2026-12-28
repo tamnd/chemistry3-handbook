@@ -11,7 +11,7 @@ The two outer electrons of $\ce{O2}$ in its three lowest states. Bottom: the oxy
 :::
 
 ::: definition def:aft-singlet-oxygen (Singlet oxygen) {lean="none: a definition, with nothing to prove"}
-**Singlet oxygen** is the oxygen molecule $\ce{O2}$ in its lowest singlet state. It lies 94.3 kJ/mol above the oxygen of the air. One writes $\ce{^1O2}$ for it and $\ce{^3O2}$ for the oxygen of the air.
+**Singlet oxygen** is the oxygen molecule $\ce{O2}$ in its lowest singlet state. It lies 94.3 kJ/mol above the oxygen of the air. One writes ${}^{1}\mathrm{O_2}$ for it and ${}^{3}\mathrm{O_2}$ for the oxygen of the air.
 :::
 
 It is the same molecule with the same two atoms. It has nothing to do with ozone, which has three. And yet it reacts in another way, for its electrons now come as a pair.
@@ -22,7 +22,7 @@ Ordinary oxygen gets on badly with most molecules of the living world, and that 
 
 Now let a molecule in T₁ meet an oxygen molecule. A triplet meets a triplet, and suddenly there is a way that needs no turning at all.
 
-$$ \ce{^3M^*} + \ce{^3O2} \;\to\; \ce{^1M} + \ce{^1O2} $$ {#eq:aft-exchange}
+$$ {}^{3}\mathrm{M}^* + {}^{3}\mathrm{O_2} \;\to\; {}^{1}\mathrm{M} + {}^{1}\mathrm{O_2} $$ {#eq:aft-exchange}
 
 Look at the spins. Before the meeting there were two pairs of equal arrows. If the two pairs point in opposite directions, the sum of all four is zero. After the meeting there are two singlets, and the sum is zero as well. No spin has turned. The two molecules have *exchanged* electrons: the excited one gives its upper electron and gets one with the other spin for its lower place.
 

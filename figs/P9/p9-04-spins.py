@@ -1,7 +1,7 @@
 """P9, Chapter 4: two orbitals, two electrons, two orders of the spins. The arrows are a shorthand for the states."""
 
 from _p9_aft import NIGHT, SEA, box, glowing, night, orbital, spin
-from _p9_jab import BAD, DONE, FULL, GLOW, GREY, HEAT, INK, SPIN, Plot, ball, bold, card, figure, heat, light, math, page, rows, state, tint, turn, words
+from _p9_jab import BAD, DONE, FILL, FULL, GLOW, GREY, HEAT, INK, SPIN, Plot, ball, bold, card, figure, heat, light, math, page, rows, state, tint, turn, words
 
 COLOURS = "real"
 PER_CM = 0.0119626565638697              # kJ/mol for one 1/cm
@@ -91,7 +91,7 @@ def gap(c):
     f = Plot(c, (1.2, 0.85, 13.2, 7.2), (0, 3), (-0.15, 2.3))
     f.axes(yticks=(0, 0.5, 1, 1.5, 2), ylabel="energy above T$_1$, eV", bottom=False)
     f.level(0.0256926, color=HEAT, dash="dotted", width=1.3)
-    words(c, 13.2, f.at(0, 0.026)[1] + 0.27, "one $k_\\mathrm{B}T$ at 25 °C", pos="left", color=HEAT)
+    words(c, 4.1, f.at(0, 0.026)[1] + 0.27, "one $k_\\mathrm{B}T$ at 25 °C", pos="right", color=HEAT)
     for k, (name, v) in enumerate((("carbon monoxide", 2.018), ("NPB, a film", 0.56), ("(BzP)PB, a film", 0.29))):
         x0, x1 = f.at(k + 0.15, 0)[0], f.at(k + 0.62, 0)[0]
         y0, y1 = f.at(0, 0)[1], f.at(0, v)[1]
@@ -100,7 +100,7 @@ def gap(c):
         c.arrow(((x0 + x1) / 2, y0), ((x0 + x1) / 2, y1), color=GREY, width=1.0)
         c.arrow(((x0 + x1) / 2, y1), ((x0 + x1) / 2, y0), color=GREY, width=1.0)
         words(c, x1 + 0.12, y1, "S$_1$", pos="right", color=GLOW)
-        words(c, x0 - 0.12, y0, "T$_1$", pos="left", color=SPIN)
+        words(c, x1 + 0.12, y0 - 0.22, "T$_1$", pos="right", color=SPIN)
         words(c, (x0 + x1) / 2 + 0.15, max((y0 + y1) / 2, y0 + 0.42), f"{v:g}", pos="right")
         words(c, (x0 + x1) / 2, 0.3, name)
 
@@ -127,8 +127,9 @@ def oxygen(c):
     e1, e2 = 7882.4 * PER_CM, 13120.9 * PER_CM
     assert round(e1, 1) == 94.3 and round(e2, 1) == 157.0
     page(c, FULL, 3.0)
-    f = Plot(c, (1.2, 1.05, 13.2, 6.75), (0, 1), (0, 160))
-    f.axes(yticks=(0, 50, 100, 150), ylabel="energy above the oxygen of the air, kJ/mol", bottom=False)
+    f = Plot(c, (1.2, 0.75, 13.2, 6.3), (0, 1), (0, 160))
+    f.axes(yticks=(0, 50, 100, 150), bottom=False)
+    words(c, 0.2, 7.2, "energy above the oxygen of the air, kJ/mol", pos="right")
     for v, a, b, name, more, hue in ((0, "u", "u", "the oxygen of the air", "a triplet, not excited", SPIN), (e1, "ud", "", "singlet oxygen", f"{e1:.1f} kJ/mol", GLOW), (e2, "u", "d", "a second singlet", f"{e2:.1f} kJ/mol", INK)):
         y = f.at(0, v)[1]
         c.segment((1.6, y), (4.6, y), color=hue, width=2.6)
@@ -140,7 +141,7 @@ def oxygen(c):
 
 def molecule(c, x, y, boxes, name, hue, wide=1.9, tall=2.9):
     """A molecule with its boxes: a list of (dx, dy, spins)."""
-    c.rounded_rect(x - wide / 2, y - tall / 2, x + wide / 2, y + tall / 2, 0.3, color=hue, width=1.3, fill=tint(hue, 0.93))
+    c.rounded_rect(x - wide / 2, y - tall / 2, x + wide / 2, y + tall / 2, 0.3, color=hue, width=1.3, fill=tint(hue, 0.93), layer=FILL)
     for dx, dy, s in boxes:
         orbital(c, x + dx, y + dy, s, side=0.78)
     words(c, x, y + tall / 2 + 0.3, name, color=hue)
