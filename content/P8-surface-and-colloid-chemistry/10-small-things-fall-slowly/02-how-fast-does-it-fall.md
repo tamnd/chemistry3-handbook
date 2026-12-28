@@ -55,7 +55,8 @@ This is an old and cheap way to size a powder that nobody can sieve. One stirs t
 ::: example ex:stl-clock (Starch in a tall glass)
 Starch is stirred into water at 20 °C. After 15 minutes the upper edge of the white has gone down by 6 cm. How large are the grains at this edge? Take 1500 kg/m³ for the starch, 998 kg/m³ and 1.00 mPa s for the water.
 
-$$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.060}{502 \times 9.81 \times 900}}\ \mathrm{m} = 1.6\times10^{-5}\ \mathrm{m} = 16\ \mathrm{µm} . $$
+$$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.060}{502 \times 9.81 \times 900}}\ \mathrm{m} = 1.6\times10^{-5}\ \mathrm{m} . $$
+That is 16 µm.
 
 *Look back.* With the light of a laser, half of a maize starch was found below 15.5 µm and half above [@domenelopez2019]. The order is right. But what is "the edge"? The large grains left it long ago, and the fine ones are still above it as a thin haze. The clock gives a size for a line that your eye draws.
 :::

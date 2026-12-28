@@ -8,7 +8,7 @@ Starch in cold water looks like milk. Is it like milk? One hour and the light of
 
 In @lab:tap-milky-glass you made grains stick, with vinegar. Here nothing sticks. You only wait.
 
-::: lab lab:stl-starch-and-milk (Which cup clears first?) {kind=home kit=kitchen,measuring adult=true materials="starch 2 g, milk 2 mL, water, plastic-cup 2 pieces, measuring-jug 1 piece, pocket-scale 1 piece, hand-lens 1 piece, safety-glasses 2 pieces"}
+::: lab lab:stl-starch-and-milk (Which cup clears first?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="starch 2 g, milk 2 mL, water, plastic-cup 2 pieces, measuring-jug 1 piece, pocket-scale 1 piece, hand-lens 1 piece, safety-glasses 2 pieces"}
 
 It takes ten minutes to set up and one hour to watch. After the hour the lab is over.
 
@@ -76,13 +76,13 @@ Suppose the edge in S fell 3.0 cm in 10 min, in water of 20 °C. How wide are th
 *Numbers.* Water at 20 °C has $\eta = 1.00\times10^{-3}$ Pa s and 998 kg/m³, and dry starch has about 1500 kg/m³. So
 $$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.030}{502 \times 9.81 \times 600}} = 1.35\times10^{-5}\ \mathrm{m} . $$
 
-*Look back.* 14 µm lies inside the range of maize. But starch takes up water and swells, so that a wet grain is wider and less dense than a dry one. The clock gives the width that a *dry and hard* ball would need. This is a number of the right order, and no measured size.
+*Look back.* 14 µm lies inside the range of maize. But starch takes up water and swells, so that a wet grain is wider and less dense than a dry one. The clock gives the width that a *dry and hard* ball would need. The order of size is right, and still it is no measured size.
 :::
 
 ## What your data rule out {#sec:stl-lab-rules-out}
 
 1. **One size.** If all grains were equal, the edge would be sharp, and it would fall at a steady speed. Draw your marks against the time. Is it a straight line? Where does the edge get dim?
-2. **"White means the same thing."** Both cups were white. Which number did the hour give for S, and which limit does it give for M? Take 1 mm as the smallest step that you would have seen, and 60 kg/m³ for the lack of density of a drop of fat. (It rises.) What is the largest drop that you could have missed?
+2. **White is white.** Both cups were white. Which number did the hour give for S, and which limit does it give for M? Take 1 mm as the smallest step that you would have seen, and 60 kg/m³ for the lack of density of a drop of fat. (It rises.) What is the largest drop that you could have missed?
 3. **The mean of your tool.** You looked at light. Do your marks follow the many small grains or the few large ones? What would a balance say that weighs the layer at the bottom?
 
 **Errors that a repeat does not show.** Stirring too short leaves lumps, and lumps fall like large grains, each time. Warm hands or a sunny window make a current that lifts fine grains again.

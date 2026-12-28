@@ -16,7 +16,7 @@ Now the grains dance. A step of a part of a wavelength is enough to turn the wav
 
 ## How long does the light remember? {#sec:stl-memory}
 
-One needs a number for the boiling. Take one point of the screen and note its brightness again and again. Then ask: how much is the brightness now like the brightness a time $\tau$ later? After a very short time it is nearly the same. After a long time the two have nothing to do with each other. The number for this likeness begins at 1 and falls to 0. The time in which it fades is the memory of the light.
+One needs a number for the boiling. Take one point of the screen and note its brightness again and again. Then ask: how much is the brightness now like the brightness a time $\tau$ later? After a short time it is nearly the same. After a long time the two have nothing to do with each other. The number for this likeness begins at 1 and falls to 0. The time in which it fades is the memory of the light.
 
 ::: figure fig:stl-memory {fig=p8-10-memory-of-light width=1}
 The likeness of the light with itself after the time $\tau$, for grains of 10, 100 and 1000 nm in water. Each curve has the same shape, and the time scale goes in steps of ten. Computed for red laser light at an angle of 90°.

@@ -25,7 +25,8 @@ The third power stands below. Take a grain ten times smaller, and the length gro
 How high does the warmth lift the four grains of quartz?
 
 *For 1 µm.* The volume is $5.24\times10^{-19}$ m³. So $F = 1653 \times 9.81 \times 5.24\times10^{-19} = 8.5\times10^{-15}$ N, and
-$$ l_\mathrm{g} = \frac{4.12\times10^{-21}}{8.5\times10^{-15}}\ \mathrm{m} = 4.9\times10^{-7}\ \mathrm{m} = 0.49\ \mathrm{µm} . $$
+$$ l_\mathrm{g} = \frac{4.12\times10^{-21}}{8.5\times10^{-15}}\ \mathrm{m} = 4.9\times10^{-7}\ \mathrm{m} . $$
+That is 0.49 µm.
 
 *The others.* For 10 µm the length is 0.49 nm, for 100 nm it is 0.49 mm, and for 10 nm it is 0.49 m.
 
@@ -95,7 +96,7 @@ In @fig:stl-crowded-bottom the thin top follows the law. Further down the balls 
 
 How high would Faraday's gold stand? We do not know the size of his grains. Take 10 nm as a guess, and 19,300 kg/m³ for the gold. Then @eq:stl-length gives 4.4 cm, about half the height of a small bottle. Such grains have fallen as far as they ever will. For 20 nm the length is 5.5 mm, and the red would be a layer at the bottom. For 50 nm it is 0.35 mm.
 
-So the first half of the answer is this: the finest gold has nothing left to fall. Its steady state is a cloud that is as high as the bottle. A bottle is also never quite still, because the room gets warmer and colder, and slow currents stir it.
+So the first half of the answer is this: the finest gold has nothing left to fall. Its steady state is a cloud that is as high as the bottle. A bottle is also never fully still, because the room gets warmer and colder, and slow currents stir it.
 
 But this answer has a hidden condition: the grains must stay *single*. If two of them meet and stick, the pair is heavier, and then a third one comes. Eight grains of 10 nm in one lump have the length of a grain of 20 nm. Why did they not stick, in 170 years? The dance does not explain this. It only makes it worse, since it brings the grains together. That is the question of Chapter 11.
 
