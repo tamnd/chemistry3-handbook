@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.1pt" height="165.67pt" viewBox="0 0 349.1 165.67">
 <!-- figure p8-09-look-here-first from figs/P8/p8-09-look-here-first.py, function look; fig:pck-look-here-first -->
-<metadata id="m3-figure">{"name": "p8-09-look-here-first", "source": "figs/P8/p8-09-look-here-first.py", "function": "look", "labels": ["fig:pck-look-here-first"], "sha256": "fc8c4ae6b30f39e923cbad609cfaef6f2486011e360e36fcd8b7beb994a4811b", "kind": "drawing", "alt": "On the left a molecule: a red ball with a minus, its head, and a yellow zigzag, its tail. On the right the room that it takes: a yellow cone with its point at the end of the tail. Its wide end is the head area a, its height is the length l, and what it holds is the volume v. The water is on the side of the head."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-look-here-first", "source": "figs/P8/p8-09-look-here-first.py", "function": "look", "labels": ["fig:pck-look-here-first"], "sha256": "55381abc383fc4df5a699a3d0fdb8b6a7073c44be1a8fc8c56c646fc2df2e7ae", "kind": "drawing", "alt": "On the left a molecule: a red ball with a minus, its head, and a yellow zigzag, its tail. On the right the room that it takes: a yellow cone with its point at the end of the tail. Its wide end is the head area a, its height is the length l, and what it holds is the volume v. The water is on the side of the head."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

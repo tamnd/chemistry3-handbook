@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure p8-09-second-tail from figs/P8/p8-09-second-tail.py, function second; fig:pck-second-tail -->
-<metadata id="m3-figure">{"name": "p8-09-second-tail", "source": "figs/P8/p8-09-second-tail.py", "function": "second", "labels": ["fig:pck-second-tail"], "sha256": "370fd593bb020b067591be82edac0b1b6bb3058c4d45f079faabbc960e3ba7d4", "kind": "drawing", "alt": "Three molecules with the same head at the top. The first has one tail and is a cone with the packing number 0.35. The second has two straight tails, is nearly a tube and has 0.70. The third has two tails and one of them has a kink. It is a little shorter and wider, and its number is higher still."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-second-tail", "source": "figs/P8/p8-09-second-tail.py", "function": "second", "labels": ["fig:pck-second-tail"], "sha256": "4fabf362bdd98e8d06cf16a32aaecbdeaad28f1c4575b1f78b49cde5e6be8570", "kind": "drawing", "alt": "Three molecules with the same head at the top. The first has one tail and is a cone with the packing number 0.35. The second has two straight tails, is nearly a tube and has 0.70. The third has two tails and one of them has a kink. It is a little shorter and wider, and its number is higher still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

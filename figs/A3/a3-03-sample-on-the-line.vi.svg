@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-03-sample-on-the-line from figs/A3/a3-03-mistakes.py, function half; fig:det-on-the-line -->
-<metadata id="m3-figure">{"name": "a3-03-sample-on-the-line", "source": "figs/A3/a3-03-mistakes.py", "function": "half", "labels": ["fig:det-on-the-line"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "graph", "sidecar": "3fe0c62ba9af6b5adb7f7d824c29590a8fb9f2aca5d89f557376aa4d8edf7a19", "alt": "A grey broken bell curve at 40 counts and a blue one at 43.3 counts. The upright line goes through the middle of the blue one. Its left half is dotted and called missed, its right half is called found."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-sample-on-the-line", "source": "figs/A3/a3-03-mistakes.py", "function": "half", "labels": ["fig:det-on-the-line"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "graph", "sidecar": "e95f932ae8215723356f33054b59d55e83145f12d637af56e1bb233bb978df98", "alt": "A grey broken bell curve at 40 counts and a blue one at 43.3 counts. The upright line goes through the middle of the blue one. Its left half is dotted and called missed, its right half is called found."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-03-problem-two-methods from figs/A3/a3-03-amount.py, function methods; fig:det-two-methods -->
-<metadata id="m3-figure">{"name": "a3-03-problem-two-methods", "source": "figs/A3/a3-03-amount.py", "function": "methods", "labels": ["fig:det-two-methods"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "4cb3fba61e19de3462baaba8b76589bff5d5bfe81b992c0047185f8260e49964", "alt": "Two panels with two bell curves each. Left, one minute for a reading: a wide grey bell at 50 counts, a wide blue one at 60, and the line at 59.9 through the middle of the blue one. Right, sixteen minutes: a narrow grey bell at 20 counts, a narrow blue one at 25, and the line at 22.5 between them."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-problem-two-methods", "source": "figs/A3/a3-03-amount.py", "function": "methods", "labels": ["fig:det-two-methods"], "sha256": "ce4927e47999d666c16953e74f8135f30b2ba80953443b26ddc652e7225c6b5e", "kind": "graph", "sidecar": "62a7fe008afdd5884c7f09ab0ad963b2b684ee5cb1497b1d946aeb22b910a195", "alt": "Two panels with two bell curves each. Left, one minute for a reading: a wide grey bell at 50 counts, a wide blue one at 60, and the line at 59.9 through the middle of the blue one. Right, sixteen minutes: a narrow grey bell at 20 counts, a narrow blue one at 25, and the line at 22.5 between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
