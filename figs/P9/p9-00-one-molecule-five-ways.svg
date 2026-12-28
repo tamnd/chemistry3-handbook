@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.98pt" height="219.67pt" viewBox="0 0 375.98 219.67">
-<!-- figure p9-00-one-molecule-five-ways from figs/P9/p9-00-one-molecule-five-ways.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "p9-00-one-molecule-five-ways", "source": "figs/P9/p9-00-one-molecule-five-ways.py", "function": "ways", "labels": [], "sha256": "7ab56215312d101a2c7549c9ad71602e18b6da2070de85b5b5804fd71e3fe1d4", "kind": "drawing", "alt": "A photon comes from the left to a molecule and lifts it. Five arrows leave the excited molecule, one for each way out. Heat: gives its energy to the shaking of the neighbours, Chapters 2, 3, 9. Glow: gives a photon back, mostly within nanoseconds, Chapters 2, 3, 5. Afterglow: turns a spin, waits, and gives a photon late, Chapter 4. Theft or jump: a neighbour takes the energy, Chapters 6, 7. Reaction: a bond breaks, forms or turns, or a charge moves, Chapters 8 to 14."}</metadata>
+<!-- figure p9-00-one-molecule-five-ways from figs/P9/p9-00-one-molecule-five-ways.py, function ways; fig:p9-five-ways -->
+<metadata id="m3-figure">{"name": "p9-00-one-molecule-five-ways", "source": "figs/P9/p9-00-one-molecule-five-ways.py", "function": "ways", "labels": ["fig:p9-five-ways"], "sha256": "7ab56215312d101a2c7549c9ad71602e18b6da2070de85b5b5804fd71e3fe1d4", "kind": "drawing", "alt": "A photon comes from the left to a molecule and lifts it. Five arrows leave the excited molecule, one for each way out. Heat: gives its energy to the shaking of the neighbours, Chapters 2, 3, 9. Glow: gives a photon back, mostly within nanoseconds, Chapters 2, 3, 5. Afterglow: turns a spin, waits, and gives a photon late, Chapter 4. Theft or jump: a neighbour takes the energy, Chapters 6, 7. Reaction: a bond breaks, forms or turns, or a charge moves, Chapters 8 to 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

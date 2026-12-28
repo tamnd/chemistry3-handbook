@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.28pt" height="234.07pt" viewBox="0 0 354.28 234.07">
-<!-- figure p9-00-read-a-map from figs/P9/p9-00-read-a-map.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p9-00-read-a-map", "source": "figs/P9/p9-00-read-a-map.py", "function": "draw", "labels": [], "sha256": "00e7617956155db18a6da66b38bc1c869e16095c559534229fb3422a760da376", "kind": "drawing", "alt": "An energy map with the states S0 at the bottom, S1 high on the left and T1 a little lower on the right, each a thick line with thin lines above it. A straight arrow goes up from S0 to above S1, a wavy one down to S1, a straight one down from S1 to S0. A dashed arrow goes sideways from S1 to T1, and a thin straight arrow goes down from T1. Six numbers mark what to read: the axis of energy, a state, an arrow of light, a wavy arrow, the dashed arrow and the empty place on the map."}</metadata>
+<!-- figure p9-00-read-a-map from figs/P9/p9-00-read-a-map.py, function draw; fig:p9-read-a-map -->
+<metadata id="m3-figure">{"name": "p9-00-read-a-map", "source": "figs/P9/p9-00-read-a-map.py", "function": "draw", "labels": ["fig:p9-read-a-map"], "sha256": "00e7617956155db18a6da66b38bc1c869e16095c559534229fb3422a760da376", "kind": "drawing", "alt": "An energy map with the states S0 at the bottom, S1 high on the left and T1 a little lower on the right, each a thick line with thin lines above it. A straight arrow goes up from S0 to above S1, a wavy one down to S1, a straight one down from S1 to S0. A dashed arrow goes sideways from S1 to T1, and a thin straight arrow goes down from T1. Six numbers mark what to read: the axis of energy, a state, an arrow of light, a wavy arrow, the dashed arrow and the empty place on the map."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

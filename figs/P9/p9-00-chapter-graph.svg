@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.02pt" height="255.67pt" viewBox="0 0 370.02 255.67">
-<!-- figure p9-00-chapter-graph from figs/P9/p9-00-chapter-graph.py, function views; no label -->
-<metadata id="m3-figure">{"name": "p9-00-chapter-graph", "source": "figs/P9/p9-00-chapter-graph.py", "function": "views", "labels": [], "sha256": "c5f56cc5636afca6320b97d5be5bfe93c255a0bac9e5b931cd5e60e11efcfb8f", "kind": "map", "alt": "A list of the fourteen chapters in four parts. A column says what each one uses: 2 uses 1; 3 uses 2; 4 uses 2; 6 uses 2; 7 uses 2; 8 uses 3; 9 uses 2; 10 uses 5; 11 uses 9; 12 uses 5; 13 uses 5, 7, 8; 14 uses 2, 5, 7, 8. Four columns on the right mark four ways: the whole book; light that comes back, with 1, 2, 3, 4, 6, 7; makes and breaks, with 1, 2, 3, 5, 8, 9, 10, 11, 13; light outdoors, with 1, 2, 5, 10, 12, 14. On the last way two small open circles stand for the borrowed Sections 7.2 and 8.4."}</metadata>
+<!-- figure p9-00-chapter-graph from figs/P9/p9-00-chapter-graph.py, function views; fig:p9-chapter-graph -->
+<metadata id="m3-figure">{"name": "p9-00-chapter-graph", "source": "figs/P9/p9-00-chapter-graph.py", "function": "views", "labels": ["fig:p9-chapter-graph"], "sha256": "c5f56cc5636afca6320b97d5be5bfe93c255a0bac9e5b931cd5e60e11efcfb8f", "kind": "map", "alt": "A list of the fourteen chapters in four parts. A column says what each one uses: 2 uses 1; 3 uses 2; 4 uses 2; 6 uses 2; 7 uses 2; 8 uses 3; 9 uses 2; 10 uses 5; 11 uses 9; 12 uses 5; 13 uses 5, 7, 8; 14 uses 2, 5, 7, 8. Four columns on the right mark four ways: the whole book; light that comes back, with 1, 2, 3, 4, 6, 7; makes and breaks, with 1, 2, 3, 5, 8, 9, 10, 11, 13; light outdoors, with 1, 2, 5, 10, 12, 14. On the last way two small open circles stand for the borrowed Sections 7.2 and 8.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

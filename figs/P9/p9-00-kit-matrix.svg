@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.58pt" height="205.27pt" viewBox="0 0 368.58 205.27">
-<!-- figure p9-00-kit-matrix from figs/P9/p9-00-kit-matrix.py, function views; no label -->
-<metadata id="m3-figure">{"name": "p9-00-kit-matrix", "source": "figs/P9/p9-00-kit-matrix.py", "function": "views", "labels": [], "sha256": "7d8dcf76f14ec4d93e8b8db0b1911827ac2cbce20fe14b06322f5cc89934b1a9", "kind": "map", "alt": "A table of dots with twelve rows of things against the seven chapters that have a lab at home: 1, 2, 6, 10, 11, 13 and 14. A dot means that the lab of the chapter uses the thing: sheets of paper in 1, 2, 6, 10, 11, 13, 14; scissors, blunt ends in 1, 10, 11, 13; one die, 12 mm or more in 2, 6; sticky tape in 10, 13; cold tap water in 13, 14; a paper bag in 10; two coffee filters in 13; flat plastic dishes in 13, 14; a clear plastic sheet in 13; safety glasses, two in 13; red cabbage, 100 g in 13; cress seeds, 80 in 14."}</metadata>
+<!-- figure p9-00-kit-matrix from figs/P9/p9-00-kit-matrix.py, function views; fig:p9-kit-matrix -->
+<metadata id="m3-figure">{"name": "p9-00-kit-matrix", "source": "figs/P9/p9-00-kit-matrix.py", "function": "views", "labels": ["fig:p9-kit-matrix"], "sha256": "7d8dcf76f14ec4d93e8b8db0b1911827ac2cbce20fe14b06322f5cc89934b1a9", "kind": "map", "alt": "A table of dots with twelve rows of things against the seven chapters that have a lab at home: 1, 2, 6, 10, 11, 13 and 14. A dot means that the lab of the chapter uses the thing: sheets of paper in 1, 2, 6, 10, 11, 13, 14; scissors, blunt ends in 1, 10, 11, 13; one die, 12 mm or more in 2, 6; sticky tape in 10, 13; cold tap water in 13, 14; a paper bag in 10; two coffee filters in 13; flat plastic dishes in 13, 14; a clear plastic sheet in 13; safety glasses, two in 13; red cabbage, 100 g in 13; cress seeds, 80 in 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
