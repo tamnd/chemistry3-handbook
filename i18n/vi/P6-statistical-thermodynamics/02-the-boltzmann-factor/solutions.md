@@ -185,7 +185,7 @@ Hai độ cao đầu cho một thừa số. Hãy dùng nó thêm một lần n�
 
 *(c)* $9^2/40 = 2{,}0$ hạt. Xác suất không gặp hạt nào là $\mathrm{e}^{-2{,}0} = 0{,}13$. Vậy cứ bảy hoặc tám loạt như thế thì có một loạt ra số không, và điều ấy không chống lại thừa số.
 
-*(d)* Hãy nhìn nhiều lần hơn ở độ cao trên cùng, chẳng hạn 500 lần thay cho 50. Khi ấy có thể chờ đợi chừng 20 hạt. Hoặc hãy so sánh *số đếm* với *số đếm chờ đợi*, thay vì so logarit với một đường thẳng. Khi ấy số không cũng là một con số như mọi con số khác.
+*(d)* Hãy nhìn nhiều lần hơn ở độ cao trên cùng, chẳng hạn 500 lần thay cho 50. Khi ấy con số dự đoán là chừng 20 hạt. Hoặc hãy so sánh *số đếm* với *số đếm dự đoán*, thay vì so logarit với một đường thẳng. Khi ấy số không cũng là một con số như mọi con số khác.
 :::
 
 ::: hint exr:bol-upside-down
