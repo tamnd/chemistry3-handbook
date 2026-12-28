@@ -404,7 +404,7 @@
     vi: giản đồ nhiễu xạ bột
   forms:
     en: [powder patterns]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/01-a-powder-has-every-direction
   prerequisites: [x-ray-diffraction, miller-indices]
 - id: structure-factor
   term:
@@ -412,7 +412,7 @@
     vi: thừa số cấu trúc
   forms:
     en: [structure factors]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/04-lines-that-are-missing
   prerequisites: [powder-pattern, fractional-coordinate]
 - id: systematic-absence
   term:
@@ -420,7 +420,7 @@
     vi: sự tắt hệ thống
   forms:
     en: [systematic absences]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/04-lines-that-are-missing
   prerequisites: [structure-factor]
 - id: crystallographic-record
   term:
@@ -428,7 +428,7 @@
     vi: tệp thông tin tinh thể học
   forms:
     en: [records of a crystal structure]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/06-a-record-read-with-doubt
   prerequisites: [asymmetric-unit, fractional-coordinate]
 - id: lattice-sum
   term:
