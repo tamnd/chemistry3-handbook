@@ -20,7 +20,7 @@ A **Schottky defect** is a set of vacancies on the places of the positive and th
 
 In salt one Schottky defect is a pair: one empty sodium place and one empty chloride place. The two need not be neighbours. In magnesium chloride, $\ce{MgCl2}$, it would be one empty magnesium place and *two* empty chloride places.
 
-Nobody carries an ion through a crystal. An ion beside the surface steps out, the next one steps into the empty place, and the gap walks inward. Chapter 11 follows this walk.
+Nobody carries an ion through a crystal. An ion beside the surface steps out, the next one steps into the empty place, and the empty place walks inward. Chapter 11 follows this walk.
 
 What does a pair cost? From the conductivity of salt crystals two physicists found 2.12 electronvolts (eV), with an uncertainty of 0.06 [@dreyfus1962]. The electronvolt is a handy unit for a *single* particle. For a *mole* of particles, 1 eV is 96.485 kJ/mol. So the enthalpy of one mole of Schottky pairs in salt is
 $$ \Delta H_\mathrm{S} = 2.12 \times \qty{96.485}{kJ/mol} = \qty{205}{kJ/mol} . $$
@@ -75,10 +75,10 @@ A calcium ion on a sodium place has the charge $+2$, and $+1$ belongs there. The
 
 Now your prediction. You took a sodium ion out. What is there? Nothing, with the charge 0. What belongs there? $+1$. So the empty place counts as $0 - 1 = -1$, and its sign is $\mathrm{V_{Na}^{\prime}}$. In the same way an empty chloride place counts as $0 - (-1) = +1$, and we write $\mathrm{V_{Cl}^{\bullet}}$.
 
-Is this only bookkeeping? No. Take a perfect crystal and add one charge of $-1$ at a sodium place, on top of the ion. The charges at this place then add up to zero, as if the ion were gone (@fig:vac-nothing). So a crystal with a gap acts on every other charge like a perfect crystal with one negative charge in it. An empty sodium place attracts a calcium ion and an empty chloride place, and it pushes away another one of its own kind.
+Is this only bookkeeping? No. Take a perfect crystal and add one charge of $-1$ at a sodium place, on top of the ion. The charges at this place then add up to zero, as if the ion were gone (@fig:vac-nothing). So a crystal with an empty place acts on every other charge like a perfect crystal with one negative charge in it. An empty sodium place attracts a calcium ion and an empty chloride place, and it pushes away another one of its own kind.
 
 ::: figure fig:vac-nothing {fig=m2-09-charge-of-nothing width=1}
-Why nothing counts as minus one. For all other charges the crystal with a gap is the perfect crystal and one charge of $-1$.
+Why nothing counts as minus one. For all other charges the crystal with an empty place is the perfect crystal and one charge of $-1$.
 :::
 
 ## Three balances {#sec:vac-balances}
