@@ -1,0 +1,1 @@
+- Fixed: the back pages of T4 say that all turning temperatures move when the heat capacities change and name the source of these heat capacities, the kit page lists the thermometer and the safety glasses, and Chapter 13 no longer says twice that it puts the boxes side by side.

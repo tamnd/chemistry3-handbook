@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure m2-01-summary-cubes from figs/M2/m2-01-summary-cubes.py, function f; fig:cub-summary -->
-<metadata id="m3-figure">{"name": "m2-01-summary-cubes", "source": "figs/M2/m2-01-summary-cubes.py", "function": "f", "labels": ["fig:cub-summary"], "sha256": "375b37626c680f3cc6fd92cca517201835604df8bb49f77a3ab7167b1305fa0e", "kind": "drawing", "alt": "Five pictures in a row with arrows between them: a net of points, a pair of ions, the cube of salt, the words 4 NaCl, and a balance with 2.16 grams per cubic centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-summary-cubes", "source": "figs/M2/m2-01-summary-cubes.py", "function": "f", "labels": ["fig:cub-summary"], "sha256": "4c3dd45b168871cebdfdc4c4c7fe84145293f4d86cf0ef27179c45e7acee0958", "kind": "drawing", "alt": "Five pictures in a row with arrows between them: a net of points, a pair of ions, the cube of salt, the words 4 NaCl, and a balance with 2.16 grams per cubic centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

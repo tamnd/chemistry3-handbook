@@ -9,3 +9,4 @@ open: true
 note: "Numbers of Ember and of the Energy Institute. Grams of carbon dioxide equivalent for a kilowatt hour, over the whole life of a power station. The world had 458 in 2025. The year is the year of reading."
 uses:
   T4/13: "Grams of carbon dioxide for a kilowatt hour, by country and year."
+  T4/99: "Carbon dioxide of a kilowatt-hour, in the list of the data."

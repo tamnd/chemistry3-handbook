@@ -56,7 +56,7 @@ Trong $\ce{H2 + D2 <=> 2 HD}$, không phân tử nào biến thành phân tử k
 
 ::: derivation der:keq-ratio (Một bước của phản ứng) {lean="none: tỉ số của hai tích trong giới hạn rất nhiều phân tử, dựa trên phép đếm của Chương 4"}
 1. Trong bình có ba chất khí không ảnh hưởng đến nhau. Mỗi khí có cái tổng của @law:mon-no-names, và ba cái tổng nhân với nhau. Phần của $\ce{H2}$ là $q_\mathrm{H_2}^{N}/N!$ với $N = N_\mathrm{H_2}$, và các phần kia trông cũng thế. Các sàn cho thêm một thừa số cho mỗi phân tử.
-2. Lấy đi một $\ce{H2}$. Khi đó $q_\mathrm{H_2}^N/N!$ thành $q_\mathrm{H_2}^{N-1}/(N-1)!$. Nó đã thay đổi một thừa số $N_\mathrm{H_2}/q_\mathrm{H_2}$. Với $\ce{D2}$ cũng thế.
+2. Lấy đi một $\ce{H2}$. Khi đó $q_\mathrm{H_2}^N/N!$ thành $q_\mathrm{H_2}^{N-1}/(N-1)!$. Nó đã thay đổi theo thừa số $N_\mathrm{H_2}/q_\mathrm{H_2}$. Với $\ce{D2}$ cũng thế.
 3. Thêm vào hai $\ce{HD}$. Với những số lớn, việc này cho thừa số $q_\mathrm{HD}^2/N_\mathrm{HD}^2$.
 4. Các sàn đã thay đổi $\Delta E_0/N_\mathrm{A}$. Vậy một bước của phản ứng nhân $Q$ với
 $$ \frac{q_\mathrm{HD}^2}{q_\mathrm{H_2}\,q_\mathrm{D_2}}\;\mathrm{e}^{-\Delta E_0/(RT)}\times\frac{N_\mathrm{H_2}\,N_\mathrm{D_2}}{N_\mathrm{HD}^2}. $$

@@ -98,7 +98,7 @@ Phép đếm cho 0,577 với bốn cánh tay và 0,707 với ba.
 - Ba cánh tay, bạn cứng: $(0{,}71 - 0{,}707)/0{,}71 = 0{,}4$ phần trăm, và trong phạm vi sai số của một phép đo như thế thì đó là không có gì.
 - Ba cánh tay, bạn ngắn và mềm dẻo: $(0{,}80 - 0{,}707)/0{,}80 = 12$ phần trăm.
 
-Bạn mềm dẻo làm phí nhiều nhất, bạn cứng ít nhất. Đó là thứ tự mà @sec:gel-test khiến bạn chờ đợi.
+Bạn mềm dẻo làm phí nhiều nhất, bạn cứng ít nhất. Đó đúng là thứ tự mà @sec:gel-test cho phép bạn dự đoán.
 :::
 
 ## Những con đường dài hơn

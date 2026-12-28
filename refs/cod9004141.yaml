@@ -10,3 +10,4 @@ note: "P 42/m n m, a = 4.593 Å, c = 2.959 Å, oxygen at x = y = 0.3051. The ent
 uses:
   M2/01: "The edges of a box that is no cube, its density and the distances of its planes."
   M2/02: "The cell of rutile, its symbol and its two lines of atoms."
+  M2/04: "The cell of rutile and the one number of its oxygen atoms."

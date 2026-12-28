@@ -126,7 +126,7 @@ For @exr:rsp-new-carrier. The ladder with a rung for W. W is invented.
 - *(a)* Derive @eq:rsp-share for a carrier with one electron. Where do the 61.5 mV come from?
 - *(b)* Derive the same law for a carrier that takes $n$ electrons at once.
 - *(c)* How far from $E^{\circ\prime}$ is a carrier with one electron when it is loaded to 99 percent? And one with two?
-- *(d)* Somebody measures shares with an error of one percent. In which range of the real potential can he use the share as a voltmeter? Give a sensible answer for one electron.
+- *(d)* Somebody measures shares with an error of one percent. In which range of the real potential can the share serve as a voltmeter? Give a sensible answer for one electron.
 :::
 
 ::: exercise exr:rsp-how-many-machines {level=3 kind=estimation}

@@ -1,0 +1,11 @@
+key: cod9008605
+type: web
+title: "Crystallography Open Database, entry 9008605: calcium oxide, CaO"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9008605.html
+accessed: 2026-12-28
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures, volume 1, 1963, pages 85 to 237. A cube of 481.05 pm."
+uses:
+  M2/04: "The distance of 240.5 pm between the ions."

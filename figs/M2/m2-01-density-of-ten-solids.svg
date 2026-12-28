@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m2-01-density-of-ten-solids from figs/M2/m2-01-density-of-ten-solids.py, function f; fig:cub-ten -->
-<metadata id="m3-figure">{"name": "m2-01-density-of-ten-solids", "source": "figs/M2/m2-01-density-of-ten-solids.py", "function": "f", "labels": ["fig:cub-ten"], "sha256": "0b095d889a8d96790f1bb5c4fe4f6b7955b84500e73da3f1c83af048a3951f43", "kind": "graph", "alt": "A chart with ten rows, one for each solid, and the ratio from 0.98 to 1.06 along the bottom. Nine marks lie in a band from 0.99 to 1.01. The mark of silver chloride lies far to the right at 1.047."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-density-of-ten-solids", "source": "figs/M2/m2-01-density-of-ten-solids.py", "function": "f", "labels": ["fig:cub-ten"], "sha256": "06795eb7f40005d15b757cb5a8a754d622c474984171daa60e0b5b8f52fe02e3", "kind": "graph", "alt": "A chart with ten rows, one for each solid, and the ratio from 0.98 to 1.06 along the bottom. Nine marks lie in a band from 0.99 to 1.01. The mark of silver chloride lies far to the right at 1.047."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

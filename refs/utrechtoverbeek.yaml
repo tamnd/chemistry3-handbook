@@ -1,0 +1,12 @@
+key: utrechtoverbeek
+type: web
+authors: [Utrecht University]
+title: "Theo Overbeek"
+publisher: Utrecht University
+year: 2026
+url: "https://overbeek.sites.uu.nl/biography-2/"
+accessed: 2026-12-28
+open: true
+note: "A biography in Dutch. The page has no date, so the year is the year of reading. Philips, Verwey and Hamaker, the work in the years of the war, and the question to Casimir."
+uses:
+  P8/11: "Overbeek and Verwey in the years of the war, and the question to Casimir."

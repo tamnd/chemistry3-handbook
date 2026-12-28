@@ -6,7 +6,7 @@ The file `extract/carriers.csv` has fifteen points of the 72 in Figure 3a of pag
 
 ## Two readings
 
-The thesis prints no table of its points. The first reading takes the centres of the points from the vector drawing in the PDF. The second reading, `extract/carriers-second-reading.csv`, looks for the black discs in a picture of the page with 1800 dots for each inch. The two differ by 1.2 percent at most, and by 0.5 percent on average. Both were made by a program on 2026-12-28. No person has compared the table with the page yet.
+The thesis prints no table of its points. The first reading takes the centres of the points from the vector drawing in the PDF. The second reading, `extract/carriers-second-reading.csv`, looks for the black discs in a picture of the page with 1800 dots for each inch. The two differ by 1.2 percent at most, and by 0.5 percent on average. Both were made by a program on 2026-12-28. A second reader, also an AI agent, read the drawing a third time with a script of its own, from the blue discs at 2400 dots for each inch. It found 72 points and a slope of -3895 K, and fourteen of the fifteen values agree with the table within 0.3 percent; the largest difference is 0.7 percent, at 110 °C. No person has compared the table with the page yet.
 
 ## Test against the source
 

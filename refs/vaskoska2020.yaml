@@ -12,3 +12,4 @@ open: true
 note: "Open, CC BY. Read in part: the introduction, the methods, the results and the pictures of loss and shrinkage. The numbers are in data/E3/cooking-loss."
 uses:
   E3/04: "What beef loses and how it shrinks between 50 and 80 °C, and the proteins that change there."
+  E3/00: "The credit page: the data of a figure."

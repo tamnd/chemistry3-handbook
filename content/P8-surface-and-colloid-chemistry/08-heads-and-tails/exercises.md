@@ -85,7 +85,7 @@ For @exr:mcl-rinse-the-cup. The total in the cup after each round, and the line 
 :::
 
 ::: exercise exr:mcl-five-numbers {level=2 kind=data}
-A study measured the cmc of our guide in five ways: 6.5 ± 1.1 from the tension, 8.4 ± 1.1 from the current, 8.8 ± 0.1 from the density, 9.2 ± 0.8 from a dye and 8.6 ± 0.2 from the speed of sound, all in mmol/L [@perinelli2020].
+These are five of the six ways of @sec:mcl-three-rooms to the cmc of our guide: 6.5 ± 1.1 from the tension, 8.4 ± 1.1 from the current, 8.8 ± 0.1 from the density, 9.2 ± 0.8 from a dye and 8.6 ± 0.2 from the speed of sound, all in mmol/L [@perinelli2020].
 
 - *(a)* The tension and the dye differ by 2.7. The error of a difference is the root of the sum of the two squares. Is the difference large?
 - *(b)* Compute the mean of the four without the tension. Give each the weight $1/s^2$, where $s$ is its error. Which two numbers decide?

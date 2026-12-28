@@ -58,7 +58,7 @@ Có người tính một hằng số, và cái sàn sai 1,0 kJ/mol.
 *(c)* Một liên kết 400 kJ/mol đứt ra. Câu trả lời của bạn cho (b) ở 298 K là bao nhiêu phần của nó?
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: exercise exr:keq-hd-fifty {level=2 kind=computation}
 HD ở 50 K. Dùng các con số của @lab:keq-hd-on-one-card.

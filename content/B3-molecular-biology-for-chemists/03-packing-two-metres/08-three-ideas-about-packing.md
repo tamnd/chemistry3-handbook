@@ -7,7 +7,7 @@ Stop after the question in each box and answer it first. For the first two ideas
 ::: misconception mis:pkg-always-an-x (A chromosome is always an X)
 Take a cell of your skin at a random moment. What do its chromosomes look like?
 
-Every book shows the X. So most people see 46 small X in each nucleus. In fact the X is there for about one hour of twenty, while the cell divides. It is *two* copies of one chromosome, joined at one place and packed to short rods. In the other hours each chromosome is a loose heap in its own part of the nucleus (@sec:pkg-loops), and the cell reads in it.
+The X is the picture in the books, and it is an easy slip to put 46 small X into each nucleus. The X is there for about one hour of twenty, while the cell divides. It is *two* copies of one chromosome, joined at one place and packed to short rods. In the other hours each chromosome is a loose heap in its own part of the nucleus (@sec:pkg-loops), and the cell reads in it.
 
 The idea has a good core. The X is the one form that you can see with a simple microscope, and there the chromosomes were discovered and counted.
 :::
