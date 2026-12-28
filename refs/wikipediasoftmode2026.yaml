@@ -1,0 +1,11 @@
+key: wikipediasoftmode2026
+type: web
+title: "Soft mode"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Soft_mode"
+accessed: 2026-12-28
+open: true
+note: "A vibration whose frequency goes to zero at a change of the crystal, and the theory of Cochran and Anderson. The papers that the page cites were not opened."
+uses:
+  M2/14: "The vibration that gets slow before the change."
