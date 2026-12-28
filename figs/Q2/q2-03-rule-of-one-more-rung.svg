@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure q2-03-rule-of-one-more-rung from figs/Q2/q2-03-rule-of-one-more-rung.py, function rule; fig:bas-one-more -->
-<metadata id="m3-figure">{"name": "q2-03-rule-of-one-more-rung", "source": "figs/Q2/q2-03-rule-of-one-more-rung.py", "function": "rule", "labels": ["fig:bas-one-more"], "sha256": "e707b086e1f5bca9783a6f9d41d0d968833e99e6665b5b2d3b16cbffa599efd1", "kind": "drawing", "alt": "A chain of boxes. Compute your number on one rung. Go one rung higher in the same family. Does the number move by less than you can bear? Yes: write down the number and the change. No: back to one rung higher."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-rule-of-one-more-rung", "source": "figs/Q2/q2-03-rule-of-one-more-rung.py", "function": "rule", "labels": ["fig:bas-one-more"], "sha256": "ad600d39ded9ab23403b659bf1d2f60cac4e7c82696389870ea9545f5c2368d8", "kind": "drawing", "alt": "A chain of boxes. Compute your number on one rung. Go one rung higher in the same family. Does the number move by less than you can bear? Yes: write down the number and the change. No: back to one rung higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

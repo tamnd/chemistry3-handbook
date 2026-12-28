@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.56pt" height="122.47pt" viewBox="0 0 360.56 122.47">
 <!-- figure q2-03-check-has-it-settled from figs/Q2/q2-03-check-has-it-settled.py, function four; fig:bas-check-settled -->
-<metadata id="m3-figure">{"name": "q2-03-check-has-it-settled", "source": "figs/Q2/q2-03-check-has-it-settled.py", "function": "four", "labels": ["fig:bas-check-settled"], "sha256": "3bb8d9c06abfa44605acac0448e56a9d043a6b6fd73f712112b68b927181a531", "kind": "drawing", "alt": "Four short tables. A, a dipole moment in D: cc-pVDZ 2.05, cc-pVTZ 2.02, cc-pVQZ 2.01. B, a binding energy in kJ/mol: minus 29, minus 25, minus 23. C, a polarizability in cubic ångström: 1.00, 1.20, 1.31. D, a barrier in kJ/mol: 6-31G 8.0, cc-pVDZ 7.1, def2-SVP 7.1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-has-it-settled", "source": "figs/Q2/q2-03-check-has-it-settled.py", "function": "four", "labels": ["fig:bas-check-settled"], "sha256": "76c73b150c409ad98eeb28057371a6f52930903da4b6b6209ae03896c62a72bc", "kind": "drawing", "alt": "Four short tables. A, a dipole moment in D: cc-pVDZ 2.05, cc-pVTZ 2.02, cc-pVQZ 2.01. B, a binding energy in kJ/mol: minus 29, minus 25, minus 23. C, a polarizability in cubic ångström: 1.00, 1.20, 1.31. D, a barrier in kJ/mol: 6-31G 8.0, cc-pVDZ 7.1, def2-SVP 7.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure q2-03-bells-in-a-bundle from figs/Q2/q2-03-bells-in-a-bundle.py, function bundle; fig:bas-bundle -->
-<metadata id="m3-figure">{"name": "q2-03-bells-in-a-bundle", "source": "figs/Q2/q2-03-bells-in-a-bundle.py", "function": "bundle", "labels": ["fig:bas-bundle"], "sha256": "69f0c48a1335928a0ff81f8bb653e6af2ee0b9f4b1ba6a92c17a5101b6fadf0e", "kind": "graph", "alt": "Left, six thin bell curves of different widths and their sum, a thick red curve, against the distance from the oxygen nucleus from 0 to 40 pm. Middle, the six exponents 5484.7, 825.2, 188.0, 53.0, 16.9 and 5.8 in a box. Lines lead from all six to one knob with the words: one weight."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-bells-in-a-bundle", "source": "figs/Q2/q2-03-bells-in-a-bundle.py", "function": "bundle", "labels": ["fig:bas-bundle"], "sha256": "47915752dcc7cc49b5cf9743a14a235d45a934333c0966123fdb65a09999b947", "kind": "graph", "alt": "Left, six thin bell curves of different widths and their sum, a thick red curve, against the distance from the oxygen nucleus from 0 to 40 pm. Middle, the six exponents 5484.7, 825.2, 188.0, 53.0, 16.9 and 5.8 in a box. Lines lead from all six to one knob with the words: one weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

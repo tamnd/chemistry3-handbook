@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.03pt" height="162.07pt" viewBox="0 0 373.03 162.07">
 <!-- figure q2-03-same-count-two-energies from figs/Q2/q2-03-same-count-two-energies.py, function same; fig:bas-same-count -->
-<metadata id="m3-figure">{"name": "q2-03-same-count-two-energies", "source": "figs/Q2/q2-03-same-count-two-energies.py", "function": "same", "labels": ["fig:bas-same-count"], "sha256": "bcd944844be326be2b8fa96512d98b4a6d65490746ff6f0fd13834305c4be69f", "kind": "graph", "alt": "Five horizontal bars: how far the HF energy of water lies above that in cc-pV5Z. With 13 functions: 3-21G 1264.5 kJ/mol, 6-31G 218.1. With 24 functions: def2-SVP 278.5, 6-31G** 116.7, cc-pVDZ 105.7."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-same-count-two-energies", "source": "figs/Q2/q2-03-same-count-two-energies.py", "function": "same", "labels": ["fig:bas-same-count"], "sha256": "08969bc3b2e8225c499838cd38e9cbdfb410b1566bd4db8c7fb54cc8b09630fe", "kind": "graph", "alt": "Five horizontal bars: how far the HF energy of water lies above that in cc-pV5Z. With 13 functions: 3-21G 1264.5 kJ/mol, 6-31G 218.1. With 24 functions: def2-SVP 278.5, 6-31G** 116.7, cc-pVDZ 105.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

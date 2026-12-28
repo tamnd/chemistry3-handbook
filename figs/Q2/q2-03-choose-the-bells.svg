@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure q2-03-choose-the-bells from figs/Q2/q2-03-choose-the-bells.py, function choose; fig:bas-choose -->
-<metadata id="m3-figure">{"name": "q2-03-choose-the-bells", "source": "figs/Q2/q2-03-choose-the-bells.py", "function": "choose", "labels": ["fig:bas-choose"], "sha256": "c08a5ffcc15bd05b5cc25f8553143198aadd8165e186a900ee8de277ce62e2bf", "kind": "graph", "alt": "The function of hydrogen dashed, two thin bells with the exponents 0.10 and 0.60, and their weighted sum as a thick red curve, against the distance from the nucleus from 0 to 200 pm. The words say: missed 0.7 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-choose-the-bells", "source": "figs/Q2/q2-03-choose-the-bells.py", "function": "choose", "labels": ["fig:bas-choose"], "sha256": "c147effd03ee69dfde411d030c6195da0ae9e8dc1052957d70882a7f66a3663e", "kind": "graph", "alt": "The function of hydrogen dashed, two thin bells with the exponents 0.10 and 0.60, and their weighted sum as a thick red curve, against the distance from the nucleus from 0 to 200 pm. The words say: missed 0.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure q2-03-label-taken-apart from figs/Q2/q2-03-label-taken-apart.py, function label; fig:bas-label -->
-<metadata id="m3-figure">{"name": "q2-03-label-taken-apart", "source": "figs/Q2/q2-03-label-taken-apart.py", "function": "label", "labels": ["fig:bas-label"], "sha256": "5ea76e91f96b9a9dff4fb3986d80ef3892a65ff987a4e1dc5643ec91b38491a8", "kind": "drawing", "alt": "Two names in large letters, cut into pieces with a meaning for each. 6-31G*: 6 is one bundle of six bells for the inner shell; 3 is a bundle of three bells and 1 a single bell for each outer orbital; G stands for Gaussians; the star is the next higher kind on heavy atoms. aug-cc-pVTZ: aug adds wide functions, cc is made for correlation, p has higher kinds, V means the outer shell is split, TZ means three functions for each outer orbital."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-label-taken-apart", "source": "figs/Q2/q2-03-label-taken-apart.py", "function": "label", "labels": ["fig:bas-label"], "sha256": "d11210118f42e0efadcb69fe36c87eca8dd70b99cde688b518b124c07659c3f8", "kind": "drawing", "alt": "Two names in large letters, cut into pieces with a meaning for each. 6-31G*: 6 is one bundle of six bells for the inner shell; 3 is a bundle of three bells and 1 a single bell for each outer orbital; G stands for Gaussians; the star is the next higher kind on heavy atoms. aug-cc-pVTZ: aug adds wide functions, cc is made for correlation, p has higher kinds, V means the outer shell is split, TZ means three functions for each outer orbital."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

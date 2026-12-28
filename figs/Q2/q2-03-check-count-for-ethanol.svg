@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.43pt" height="111.67pt" viewBox="0 0 340.43 111.67">
 <!-- figure q2-03-check-count-for-ethanol from figs/Q2/q2-03-check-count-for-ethanol.py, function ethanol; fig:bas-check-ethanol -->
-<metadata id="m3-figure">{"name": "q2-03-check-count-for-ethanol", "source": "figs/Q2/q2-03-check-count-for-ethanol.py", "function": "ethanol", "labels": ["fig:bas-check-ethanol"], "sha256": "85711e568fccf17e0c31e7fb58e6a6b4b6e6719ed91b5f36ad4830e293f82a81", "kind": "drawing", "alt": "A table of the functions of ethanol with empty places. STO-3G: 15 on the three heavy atoms, empty on the six hydrogens, 21 together. 6-31G*: empty, 12, empty. cc-pVDZ: 42, empty, empty. cc-pVTZ: empty, 84, empty."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-count-for-ethanol", "source": "figs/Q2/q2-03-check-count-for-ethanol.py", "function": "ethanol", "labels": ["fig:bas-check-ethanol"], "sha256": "b98e577484cfa8ca73e045e6a3850ee4ce0c43113ddf8a51add31c3fb2cd2aa3", "kind": "drawing", "alt": "A table of the functions of ethanol with empty places. STO-3G: 15 on the three heavy atoms, empty on the six hydrogens, 21 together. 6-31G*: empty, 12, empty. cc-pVDZ: 42, empty, empty. cc-pVTZ: empty, 84, empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

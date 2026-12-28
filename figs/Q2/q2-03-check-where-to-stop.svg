@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure q2-03-check-where-to-stop from figs/Q2/q2-03-check-where-to-stop.py, function stop; fig:bas-check-stop -->
-<metadata id="m3-figure">{"name": "q2-03-check-where-to-stop", "source": "figs/Q2/q2-03-check-where-to-stop.py", "function": "stop", "labels": ["fig:bas-check-stop"], "sha256": "a14649184c07ccf7cfbad051df6f177256853883484acaec2feb27b6c1809fc3", "kind": "graph", "alt": "Three graphs with the rungs D, T, Q and 5 to the right and a number in kJ/mol upwards, with the values at the points. A: 52, 41.5, 40.5, 40.2. B: 30, 24, 20.5, 19. C: 12.0, 12.4, 12.3, 12.3."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-where-to-stop", "source": "figs/Q2/q2-03-check-where-to-stop.py", "function": "stop", "labels": ["fig:bas-check-stop"], "sha256": "7a6e29b0428b24cc5a0846ee7ab3de4ee1b4fc2e512be4538d4a4895bcc4b083", "kind": "graph", "alt": "Three graphs with the rungs D, T, Q and 5 to the right and a number in kJ/mol upwards, with the values at the points. A: 52, 41.5, 40.5, 40.2. B: 30, 24, 20.5, 19. C: 12.0, 12.4, 12.3, 12.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

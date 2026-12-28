@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.95pt" height="147.67pt" viewBox="0 0 292.95 147.67">
 <!-- figure q2-03-check-name-the-three-runs from figs/Q2/q2-03-check-name-the-three-runs.py, function runs; fig:bas-check-runs -->
-<metadata id="m3-figure">{"name": "q2-03-check-name-the-three-runs", "source": "figs/Q2/q2-03-check-name-the-three-runs.py", "function": "runs", "labels": ["fig:bas-check-runs"], "sha256": "1e3baefb940c9e44f4a725e1404cf235eed6c455beff630ed5229bb59f498cd4", "kind": "drawing", "alt": "A table of six runs for two methanol molecules A and B. Run 1: nuclei of A and B, functions of A and B. Run 2: A, A. Run 3: A, A and B. Run 4: B, B. Run 5: B, A and B. Run 6: nuclei of A, functions of B."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-name-the-three-runs", "source": "figs/Q2/q2-03-check-name-the-three-runs.py", "function": "runs", "labels": ["fig:bas-check-runs"], "sha256": "dce2afb0727238519ce3866132d6223b1d5ba3af92a5cf5874df3fb114dd6562", "kind": "drawing", "alt": "A table of six runs for two methanol molecules A and B. Run 1: nuclei of A and B, functions of A and B. Run 2: A, A. Run 3: A, A and B. Run 4: B, B. Run 5: B, A and B. Run 6: nuclei of A, functions of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

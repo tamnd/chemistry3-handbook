@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure q2-03-too-wide-is-trouble from figs/Q2/q2-03-too-wide-is-trouble.py, function wide; fig:bas-too-wide -->
-<metadata id="m3-figure">{"name": "q2-03-too-wide-is-trouble", "source": "figs/Q2/q2-03-too-wide-is-trouble.py", "function": "wide", "labels": ["fig:bas-too-wide"], "sha256": "39a8177407110dbff7554dd22c10d65f5c6abd6ebf5db96a8426f3d53d808037", "kind": "drawing", "alt": "Two rows of six atoms with a bell curve on each. In the upper row the bells are narrow and hardly touch. In the lower row they are so wide that each one covers its neighbours and all look nearly the same."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-too-wide-is-trouble", "source": "figs/Q2/q2-03-too-wide-is-trouble.py", "function": "wide", "labels": ["fig:bas-too-wide"], "sha256": "8c6d8903c6246015decbf2913d18aa548ae21bdbc153141acd07a24d27115843", "kind": "drawing", "alt": "Two rows of six atoms with a bell curve on each. In the upper row the bells are narrow and hardly touch. In the lower row they are so wide that each one covers its neighbours and all look nearly the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

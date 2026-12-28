@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure q2-03-ghost-atoms from figs/Q2/q2-03-ghost-atoms.py, function ghosts; fig:bas-ghosts -->
-<metadata id="m3-figure">{"name": "q2-03-ghost-atoms", "source": "figs/Q2/q2-03-ghost-atoms.py", "function": "ghosts", "labels": ["fig:bas-ghosts"], "sha256": "c0f44bef3f4fc6c58f334a482fc6d46d33d109914a3a661aca22100b92367aaa", "kind": "drawing", "alt": "Three panels. Left, the pair of water molecules. Middle, only the first molecule, and dashed empty rings where the atoms of the second one were. Right, only the second molecule, and dashed empty rings where the atoms of the first one were."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-ghost-atoms", "source": "figs/Q2/q2-03-ghost-atoms.py", "function": "ghosts", "labels": ["fig:bas-ghosts"], "sha256": "63bfec887eedff23890fbf91373793e604dc5d4483c3a7e72c40997802386fef", "kind": "drawing", "alt": "Three panels. Left, the pair of water molecules. Middle, only the first molecule, and dashed empty rings where the atoms of the second one were. Right, only the second molecule, and dashed empty rings where the atoms of the first one were."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

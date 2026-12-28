@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-03-count-for-water from figs/Q2/q2-03-count-for-water.py, function dots; fig:bas-count-water -->
-<metadata id="m3-figure">{"name": "q2-03-count-for-water", "source": "figs/Q2/q2-03-count-for-water.py", "function": "dots", "labels": ["fig:bas-count-water"], "sha256": "2931cc9516a52c48095f78d820a41ec571951b73de52bb63565e00f87d7ac0e2", "kind": "drawing", "alt": "Five rows of dots, one dot for one function, in columns for the kinds s, p, d and f. Filled dots belong to oxygen, open dots to the two hydrogens. STO-3G has 7 dots, 6-31G 13, 6-31G* 18, cc-pVDZ 24, cc-pVTZ 58."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-count-for-water", "source": "figs/Q2/q2-03-count-for-water.py", "function": "dots", "labels": ["fig:bas-count-water"], "sha256": "86c53b919880bdfc81203dbfddd102198bf0f634f8562fc8774a7d1d5f513c3c", "kind": "drawing", "alt": "Five rows of dots, one dot for one function, in columns for the kinds s, p, d and f. Filled dots belong to oxygen, open dots to the two hydrogens. STO-3G has 7 dots, 6-31G 13, 6-31G* 18, cc-pVDZ 24, cc-pVTZ 58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

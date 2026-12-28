@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.45pt" height="129.67pt" viewBox="0 0 308.45 129.67">
 <!-- figure q2-03-check-star-or-plus from figs/Q2/q2-03-check-star-or-plus.py, function tasks; fig:bas-check-star -->
-<metadata id="m3-figure">{"name": "q2-03-check-star-or-plus", "source": "figs/Q2/q2-03-check-star-or-plus.py", "function": "tasks", "labels": ["fig:bas-check-star"], "sha256": "576971d94179951f5019a8feb66ad52a54d8f5fdcf772104bf80e2f7a1ada0b5", "kind": "drawing", "alt": "A table of five tasks with a set. The angle of ammonia in 6-31G. The energy of the extra electron of a chlorine atom in cc-pVTZ. The length of the C-C bond of ethane in def2-TZVP. The answer of water to an electric field in cc-pVTZ. The binding of two water molecules in 6-31G."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-check-star-or-plus", "source": "figs/Q2/q2-03-check-star-or-plus.py", "function": "tasks", "labels": ["fig:bas-check-star"], "sha256": "8cf8b92b4613744b433c3db03f42d2857f8e36c0da2325e09e37adb01ec70c95", "kind": "drawing", "alt": "A table of five tasks with a set. The angle of ammonia in 6-31G. The energy of the extra electron of a chlorine atom in cc-pVTZ. The length of the C-C bond of ethane in def2-TZVP. The answer of water to an electric field in cc-pVTZ. The binding of two water molecules in 6-31G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
