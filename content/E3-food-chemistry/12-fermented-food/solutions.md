@@ -213,13 +213,15 @@ In a molecule without charge all oxidation numbers add to zero. For (c) add the 
 
 *(c)* Add $S = 2c - b$ over all molecules on one side. The sum is twice the number of all O atoms minus the number of all H atoms. Water fits in as well, with $2 - 2 = 0$. Both numbers of atoms are the same on the two sides, so the sums are the same too.
 
-For $\ce{2 C2H4O + 2 CO2}$ the sum is $2 \times (2 - 4) + 2 \times 4 = +4$, and glucose has 0. Four electrons are left over, and with them four H. That is the hydrogen on the carriers. It has to go somewhere, and when ethanal takes it, ethanal becomes ethanol. So the last step of the yeast is not there for the alcohol. It empties the carriers.
+Now try ethanal and $\ce{CO2}$ and nothing else. Only ethanal holds hydrogen, so the twelve H of glucose need three ethanal. They take all six C, and no carbon is left for $\ce{CO2}$. And they hold only three of the six O. So no numbers fit.
+
+The way of the yeast takes one $\ce{CO2}$ off each half of the glucose. For $\ce{2 C2H4O + 2 CO2}$ the sum is $2 \times (2 - 4) + 2 \times 4 = +4$, and glucose has 0. Four electrons are left over, and with them four H. That is the hydrogen on the carriers. It has to go somewhere, and when ethanal takes it, ethanal becomes ethanol. So the last step of the yeast is not there for the alcohol. It empties the carriers.
 
 *(d)* From 0 to +24, so 24 electrons. Each $\ce{O2}$ takes four, and six of them are needed. This is the 6 in @eq:mbc-all-the-way.
 :::
 
 ::: answer exr:mbc-share-of-the-energy
-*(a)* 2 % to 3.5 %. *(b)* About 32 % to 52 %. *(c)* About 9 g. *(d)* 129 g from 77 g of sugar, which cannot be.
+*(a)* 2 % to 3.5 %. *(b)* About 32 % to 52 %. *(c)* About 9 g. *(d)* 128 g from 77 g of sugar, which cannot be.
 :::
 
 ::: hint exr:mbc-share-of-the-energy
@@ -233,7 +235,7 @@ For (d) compare the mass of the cells with the mass of the sugar.
 
 *(c)* 77 g of glucose are 0.428 mol and give 0.857 mol of ATP. That is enough for about 9 g of cells.
 
-*(d)* With 30 ATP it would be $0.428 \times 30 \times 10 = \qty{129}{g}$ of cells out of 77 g of sugar. The carbon for so many cells is not there. With oxygen the energy is not what is short. The matter is. A part of the sugar is burned for ATP, and the other part becomes cells.
+*(d)* With 30 ATP it would be $0.428 \times 30 \times 10 = \qty{128}{g}$ of cells out of 77 g of sugar. The carbon for so many cells is not there. With oxygen the energy is not what is short. The matter is. A part of the sugar is burned for ATP, and the other part becomes cells.
 
 *(e)* The maker of baker's yeast wants cells and blows air in. The brewer wants alcohol and does not. The yeast is the same.
 :::

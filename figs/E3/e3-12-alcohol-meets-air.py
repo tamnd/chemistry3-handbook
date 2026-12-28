@@ -40,4 +40,4 @@ def alcohol_meets_air(c):
         c.path([(x, 4.55), (x, 1.75)], color=GREY, width=1.4, dash="dashed", arrow="->")
     panel(c, 0.3, 0.35, 13.1, 1.6, WATER)
     atom(c, 6.33, 0.97, r"4\;H + O_2 \rightarrow 2\;H_2O", WATER)
-    lines(c, 6.33, 2.4, ("all four hydrogen atoms go", "to one oxygen from the air"), color="mutedtext")
+    lines(c, 6.33, 2.4, ("all four hydrogen atoms go to", "one molecule of oxygen, O₂"), color="mutedtext")
