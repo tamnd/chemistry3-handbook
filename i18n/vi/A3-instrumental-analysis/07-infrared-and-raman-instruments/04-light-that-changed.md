@@ -44,7 +44,7 @@ Thời của Raman chưa có laser. Ông có một ngọn đèn thuỷ ngân và
 
 Phần mà phân tử giữ lại không tuỳ vào tia laser. Đó là năng lượng dao động của nó. Vậy hãy đếm ánh sáng bằng số sóng trên một xentimét rồi trừ đi:
 
-$$\tilde\nu_\mathrm{out} = \tilde\nu_\mathrm{laser} - \Delta\tilde\nu, \qquad\text{with}\qquad \tilde\nu = \frac{\qty{10000000}{nm\,cm^-1}}{\lambda}.$$ {#eq:ift-raman-place}
+$$\tilde\nu_\mathrm{out} = \tilde\nu_\mathrm{laser} - \Delta\tilde\nu, \qquad\text{với}\qquad \tilde\nu = \frac{\qty{10000000}{nm\,cm^-1}}{\lambda}.$$ {#eq:ift-raman-place}
 
 ::: example ex:ift-shifted-green (Nhìn vào chỗ nào)
 *Câu hỏi.* Một dao động có $\qty{1602}{cm^-1}$. Vạch của nó đứng ở đâu với tia laser xanh lục 532 nm, và ở đâu với tia laser 785 nm?

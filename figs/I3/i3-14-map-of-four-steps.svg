@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-14-map-of-four-steps from figs/I3/i3-14-open.py, function atlas; fig:cbl-map -->
-<metadata id="m3-figure">{"name": "i3-14-map-of-four-steps", "source": "figs/I3/i3-14-open.py", "function": "atlas", "labels": ["fig:cbl-map"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "story", "alt": "A table of wheels and steps. Hydrogen and carbon monoxide use four steps: a neighbour leaves or comes, oxidative addition, reductive elimination, insertion. Chains use the first and insertion. Coupling uses the first three and the hand from metal to metal. Exchange uses the first and a ring of four."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-map-of-four-steps", "source": "figs/I3/i3-14-open.py", "function": "atlas", "labels": ["fig:cbl-map"], "sha256": "e1a57dc87fda6a0dfa706466926910ac590b27b8cdce93d9e356d2fb959e62f1", "kind": "story", "alt": "A table of wheels and steps. Hydrogen and carbon monoxide use four steps: a neighbour leaves or comes, oxidative addition, reductive elimination, insertion. Chains use the first and insertion. Coupling uses the first three and the hand from metal to metal. Exchange uses the first and a ring of four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,22 +220,16 @@
 <use xlink:href="#glyph-0-12" x="125.211" y="38.329"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="140.653" y="15.678"/>
-<use xlink:href="#glyph-0-16" x="143.48" y="15.678"/>
+<use xlink:href="#glyph-0-15" x="151.473" y="15.678"/>
+<use xlink:href="#glyph-0-16" x="154.299" y="15.678"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="150.099" y="15.678"/>
+<use xlink:href="#glyph-0-7" x="160.919" y="15.678"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="156.835" y="15.678"/>
-<use xlink:href="#glyph-0-7" x="160.664" y="15.678"/>
-<use xlink:href="#glyph-0-14" x="165.172" y="15.678"/>
-<use xlink:href="#glyph-0-2" x="172.239" y="15.678"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="178.473" y="15.678"/>
-<use xlink:href="#glyph-0-1" x="180.897" y="15.678"/>
-<use xlink:href="#glyph-0-17" x="185.746" y="15.678"/>
+<use xlink:href="#glyph-0-3" x="167.654" y="15.678"/>
+<use xlink:href="#glyph-0-1" x="170.078" y="15.678"/>
+<use xlink:href="#glyph-0-17" x="174.927" y="15.678"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="147.51" y="27.018"/>
@@ -265,21 +259,17 @@
 <use xlink:href="#glyph-0-1" x="174.493" y="38.329"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="190.43" y="15.678"/>
-<use xlink:href="#glyph-0-16" x="193.257" y="15.678"/>
+<use xlink:href="#glyph-0-15" x="196.039" y="15.678"/>
+<use xlink:href="#glyph-0-16" x="198.866" y="15.678"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="199.876" y="15.678"/>
+<use xlink:href="#glyph-0-7" x="205.485" y="15.678"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="206.612" y="15.678"/>
-<use xlink:href="#glyph-0-7" x="211.084" y="15.678"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="217.829" y="15.678"/>
-<use xlink:href="#glyph-0-8" x="222.337" y="15.678"/>
-<use xlink:href="#glyph-0-15" x="227.087" y="15.678"/>
-<use xlink:href="#glyph-0-17" x="229.914" y="15.678"/>
+<use xlink:href="#glyph-0-7" x="212.221" y="15.678"/>
+<use xlink:href="#glyph-0-8" x="216.729" y="15.678"/>
+<use xlink:href="#glyph-0-15" x="221.479" y="15.678"/>
+<use xlink:href="#glyph-0-17" x="224.305" y="15.678"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="194.205" y="27.018"/>

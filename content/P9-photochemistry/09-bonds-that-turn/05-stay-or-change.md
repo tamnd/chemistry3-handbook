@@ -18,6 +18,8 @@ Take the words with care, for they are a trap. Look at a molecule that comes fro
 
 So "to stay" and "to change" depend on what you look at. We ask about the character.
 
+And the dye of the eye? It comes from the left on the *upper* curve, for a photon has put it there. The same words hold. If it keeps its character, it changes the curve and goes down on the far side, to the straight form. If it stays on its curve, it is still excited.
+
 ::: law law:ret-landau-zener (Chance to keep the character) {concept=landau-zener-formula lean="none: a formula of physics for a model with two states and one straight way, given and not derived"}
 Two states have energies that change along a straight line, with the slopes $s_1$ and $s_2$. They are coupled by a constant energy $H_{12}$. A molecule runs once through the place where they would cross, with the constant speed $v$. The chance that it keeps its character is
 $$ P_\mathrm{LZ} = \exp\left(-\frac{2\pi H_{12}^2}{\hbar\,v\,|s_1 - s_2|}\right). $$ {#eq:ret-landau-zener}
@@ -72,11 +74,11 @@ The same crossing with a coupling of 5 kJ/mol, at 500, 1000, 2000 and 4000 m/s. 
 
 ## What the formula says about the eye {#sec:ret-formula-eye}
 
-It would be nice to put the 0.65 of the eye into the formula and to read off a coupling. Do not do it! The formula knows one direction and one pass. The dye has a touch in two directions or more, its hydrogen atoms move out of the plane, and it can come by a second time. Theory has shown since then that the picture with two states and one angle is too small: at least two coordinates and three states are needed for such a turn [@levine2007].
+It would be nice to put the 0.65 of the eye into the formula and to read off a coupling. Do not do it! The formula knows one direction and one pass. A touch needs two directions, the hydrogen atoms of the dye move out of the plane, and it can come by a second time. A review of the theory says that the picture with two states and one angle is too small. It asks for at least two coordinates and three states for such a turn [@levine2007].
 
-What stays is the direction of the answer. Speed helps the molecule to go straight on. The group in Berkeley found that the yield of the dye falls a little for light of more than 500 nm. A photon with less energy starts the turn with less speed, and the authors compared their numbers with a formula of this kind [@kim2003]. The effect is small, 5 parts in a hundred. It is what a formula of this kind asks for, and it is no proof that the simple model holds.
+What stays is the direction of the answer. Speed helps the molecule to go straight on. The group in Berkeley found that the yield of the dye falls a little for light of more than 500 nm. A photon with less energy starts the turn with less speed, and the authors compared their numbers with a formula of this kind. From 500 down to 450 nm the yield stays the same. There, they say, more of the extra energy goes into swings that do not turn the bond [@kim2003]. The effect is small, 5 parts in a hundred. It is what a formula of this kind asks for, and it is no proof that the simple model holds.
 
-And the cousin with its bend at 9-10, with its yield of 0.26? It takes longer to turn, says a calculation. In its excited state there is a small hill on the way [@chung2010]. Speed is lost before the funnel. *A photon gives the energy. The shape of the surfaces decides what becomes of it.*
+And the cousin with its bend at 9-10, with its yield of 0.26? It takes longer to turn, says a calculation. In its excited state there is a small hill on the way. Molecules are held up before it, and many fall to the lower curve before they have turned far. These come back to the old shape. The authors looked at the speed in the funnel as well, and they do not think that it is the main reason [@chung2010]. So here the formula with its one speed would lead us astray. *A photon gives the energy. The shape of the surfaces decides what becomes of it.*
 
 ::: check chk:ret-more-coupling (More coupling)
 @fig:ret-check-coupling shows two crossings, *A* and *B*, with the same lines and the same speed.

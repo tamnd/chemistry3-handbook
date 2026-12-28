@@ -61,7 +61,9 @@ What does a little copper do in steel? When the hot block of steel stands in the
 
 And iron in aluminium? It hardly dissolves. When the melt becomes solid, iron and aluminium form thin hard plates of their own, and they are brittle [@krall2026]. You know from @sec:tou-make-it-sharp what a sharp and brittle thing does inside a metal.
 
-If a guest cannot be taken out, it can be *thinned*. One adds new metal, and the share of the guest falls. That works, and it is done [@krall2026]. But it means that a circle with guests needs a stream of new metal for ever, even if not one atom gets lost.
+If a guest cannot be taken out, it can be *thinned*. One adds new metal, and the share of the guest falls. That works, and it is done [@krall2026]. But it means that such a circle needs a stream of new metal for ever, even if not one atom gets lost.
+
+The same study tries another way. It leaves the guests in the metal and breaks their plates into small round grains. Small and round, they help to make the metal strong [@krall2026]. So far this was shown with small blocks in a laboratory.
 
 ::: example ex:las-guests (Copper comes in with each round)
 *What you know.* In an invented circle each round brings 0.05 percent of copper into the steel, from wires and motors that nobody took out. After how many rounds is a limit of 0.25 percent reached? What if each melt has a fifth of new steel without copper?
@@ -93,13 +95,13 @@ All four fail in the same place: when two materials sit in *one* piece. A cup of
 Glass, paper, plastic and metal stand in the same row of bins. They have different fates, and the reason lies in their bonds. @fig:las-four-bins has the numbers of one source.
 
 ::: figure fig:las-four-bins {fig=m3-14-glass-paper-plastic-metal width=1}
-What one gets back from four bins. The energies and the share that is kept in one round come from one source, for the United States [@epawarmpackaging2023]. The energy is that of one kilogram from scrap, divided by that of a new one. For glass we found no value of the share that is kept.
+What one gets back from four bins. The energies and the share that is kept in one round come from one source, for the United States [@epawarmpackaging2023]. The energy is that of one kilogram from scrap, divided by that of a new one. The two question marks have two reasons. For glass we found no value. For aluminium the source puts the loss into the energy and gives no share of its own.
 :::
 
 - **Metal.** The bond does not care who its neighbours were. Melted metal is metal, as long as no guests come with it. From scrap, a block of aluminium needs 4 percent of the energy, and cans of steel 44.
 - **Glass.** It melts to the same glass. But the melting *is* the largest part of the bill, so scrap saves only a third of the energy.
 - **Paper.** The fibres of wood are used again, not their molecules. Each round breaks some of them, and the short ones are washed away. Of old office paper only 60 percent come back as paper.
-- **Plastic.** Each hot screw cuts some chains (@sec:lif-screw). A net of bonds, as in a rubber tyre or in the resin around carbon fibres, does not melt at all (@sec:lif-nets).
+- **Plastic.** Each hot screw cuts some chains (@sec:lif-screw), and air and light have cut others before (@sec:tir-chain). A net of bonds, as in a rubber tyre or in the resin around carbon fibres, does not melt at all (@sec:lif-nets).
 
 The last word hurts a champion. The rod of carbon fibre was the lightest pole and had a small bill. What happens at its end? One can grind it, and gets short bits that still carry some resin and are much weaker than the fibre was. There are chemical ways that free the long fibre and keep most of its strength, but to do it in large plants is still hard and dear [@eslamifarsani2026]. The dust of such fibres itches on the skin and does harm to the lungs, so nobody cuts or grinds them at home. When you choose a material for the bridge between two seats of a plane, its end stands in the bill too.
 
