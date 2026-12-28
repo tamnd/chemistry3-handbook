@@ -13,7 +13,7 @@ The bag from the bakery had one spot. You make two, one with water and one with 
 ::: safety
 - *Only daylight from the sky.* Hold the sheet in front of a window that the sun does not shine through. Never look at the sun, not even through the paper, because it burns the eye. Never use a candle or a hot lamp, because paper with oil burns easily.
 - *The oil is cooking oil from a new or clean bottle, and it stays cold.* Never take linseed oil or an oil for wood. On rags or paper it can heat itself until it burns [@npsrags2016].
-- *The sheet with the oil goes into a closed bag while it is wet, and the bag goes into the waste bin on the same day,* away from everything hot. It does not go into the waste paper, and it is not dried on a heater. An adult does this, and the bag stays out of the reach of children.
+- *When you are done, wet the sheet with cold water first. Then it goes into a closed bag, and the bag goes into the waste bin on the same day,* away from everything hot. It does not go into the waste paper, and it is not dried on a heater. An adult does this, and the bag stays out of the reach of children.
 - *Oil on the floor or on the table* is wiped up at once with paper, because one slips on it. This paper goes into the same bag.
 - *An adult cuts the paper before the lab* and stays in the room. No child under six years and no animal is there. Children above six sit beside an adult.
 - *Nobody eats or drinks at this table,* and nobody puts the paper or the drops into the mouth. What was used for the drops does not go back to the kitchen before it is washed. The oil that was poured out is not used for food.
