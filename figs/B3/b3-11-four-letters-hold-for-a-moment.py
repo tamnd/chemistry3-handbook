@@ -12,7 +12,7 @@ ONE = math.exp(-AATT / RT) * crowd(5386)
 
 
 @figure("b3-11-four-letters-hold-for-a-moment", size=(FULL, 2.9), aspect="auto", kind="graph",
-        alt="A graph with a scale of powers of ten. The share of the time as a ring rises as a straight line from 2 in a million millions with 0 letters to a tenth near 8 letters, then it bends and reaches one at 12 letters. An open ring just under the line at 4 letters stands for the end AATT.")
+        alt="A graph with a scale of powers of ten. The share of the time as a ring rises as a straight line from 2 in a hundred million with 1 letter to about a tenth at 8 letters, then it bends and reaches one at 12 letters. An open circle below the line at 4 letters stands for the end AATT.")
 def hold_on(c):
     page(c, FULL, 2.9)
     put = plot(c, 2.0, 1.2, 10.6, 5.35, (0, 14), (-8, 0), list(range(0, 15, 2)), list(range(-8, 1, 2)), "free letters at each end", "share of the time as a ring", True,

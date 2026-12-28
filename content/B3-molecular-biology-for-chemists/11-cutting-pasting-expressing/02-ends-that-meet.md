@@ -65,7 +65,7 @@ A chemist wants to know one more thing. Take *one* thread of DNA with such an en
 :::
 
 ::: figure fig:gtl-for-a-moment {fig=b3-11-four-letters-hold-for-a-moment interactive=four-letters-hold-for-a-moment width=1}
-The share of the time in which a thread of 5386 pairs is a ring, against the number of free letters at its ends. Computed at 37 °C with a mean step of −5.9 kJ/mol. The ring is for the lower point with the letters AATT. On the screen you change the number of letters and the length of the thread.
+The share of the time in which a thread of 5386 pairs is a ring, against the number of free letters at its ends. Computed at 37 °C with a mean step of −5.9 kJ/mol. The open circle is AATT. Its steps are weaker than the mean, so it lies below the line. On the screen you change the number of letters and the length of the thread.
 :::
 
 Each letter more counts for a factor of ten. With four letters the ring is a rare guest, and with twelve it is nearly always closed. There is an example in nature. The virus lambda has 48,502 pairs and at each end twelve free letters. When its DNA gets into a cell, it closes to a ring by itself [@wikipedialambdaphage2026].
