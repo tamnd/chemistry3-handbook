@@ -161,7 +161,7 @@ Hãy lật ngược $x = 1/(1 + 2\mathrm{e}^{-g/RT})$ rồi giải ra $T$. Với
 1. $T = g/(R\ln(2x/(1-x)))$ với $x = 0{,}40$: $\ln 1{,}333 = 0{,}288$, nên là 1590 K với 3,8 và 1170 K với 2,8. Phân tử đã tan rã từ lâu trước đó. Một phần ba là một giới hạn trên giấy.
 2. $1/(1 + 2\mathrm{e}^{3{,}0/2{,}48}) = 0{,}13$. Khi ấm lên thì phần này *tăng*, vì bây giờ anti là dạng nằm cao hơn.
 3. Một đường đi từ 1 xuống, một đường ở yên tại 1/3, và một đường leo lên từ 0. Ở mép bên phải cả ba đi đến 1/3. Nhiệt làm cho các thung lũng ngang nhau, dù ai đã làm chúng khác nhau.
-4. Không. Một phần cho một độ lệch, và độ lệch là một tổng. Trong đó sự xô đẩy và sự cho mượn không có dòng nào của riêng mình.
+4. Không. Phần của anti cho một độ lệch, và độ lệch là một tổng. Trong đó sự xô đẩy và sự cho mượn không có dòng nào của riêng mình.
 :::
 
 ::: hint exr:eth-next-experiment

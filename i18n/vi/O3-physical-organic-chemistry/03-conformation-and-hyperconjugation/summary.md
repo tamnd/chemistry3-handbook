@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trở lại với hai cái nĩa. Các bài báo bất đồng về điều gì? Không phải về phân tử. Tất cả đều có cùng ngọn đồi, cùng hình dạng và cùng các phần. Họ bất đồng về cách cắt một con số làm hai, và để cắt thì họ cần một phân tử ethane không ai làm ra được.
+Trở lại với hai cái nĩa. Các bài báo bất đồng về điều gì? Không phải về phân tử. Tất cả đều có cùng ngọn đồi, cùng hình dạng và cùng phần của từng dạng. Họ bất đồng về cách cắt một con số làm hai, và để cắt thì họ cần một phân tử ethane không ai làm ra được.
 
 ::: figure fig:eth-summary {fig=o3-03-summary-what-is-measured width=1}
 Cái gì đo được, cái gì tính ra và cái gì được chọn. Một câu nói về ngọn đồi phải cho biết nó lấy từ cột nào.

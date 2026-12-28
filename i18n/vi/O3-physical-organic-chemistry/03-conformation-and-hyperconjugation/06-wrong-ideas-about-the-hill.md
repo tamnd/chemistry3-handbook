@@ -33,7 +33,7 @@ Cách gỡ: hãy ghi một thời gian bên cạnh mỗi ngọn đồi. Với 12
 ::: misconception mis:eth-nobody-knows (Khi các chuyên gia bất đồng thì chẳng ai biết gì cả)
 "Lúc đầu họ nói là chen chúc, rồi nói là cho mượn, rồi lại chen chúc. Vậy tất cả chỉ là ý kiến."
 
-Hãy lập một danh sách những gì *không ai* trong cuộc cãi nhau này nghi ngờ: độ cao của ngọn đồi, ba thung lũng của nó, độ dài các liên kết, các phần, tốc độ. Đó là một danh sách dài, và mỗi dòng của nó đã được đo hay được tính hơn một lần. Cuộc cãi nhau chỉ sống trong một góc nhỏ, ở câu hỏi cắt một con số làm hai như thế nào (@sec:eth-papers).
+Hãy lập một danh sách những gì *không ai* trong cuộc cãi nhau này nghi ngờ: độ cao của ngọn đồi, ba thung lũng của nó, độ dài các liên kết, phần của từng dạng, tốc độ. Đó là một danh sách dài, và mỗi dòng của nó đã được đo hay được tính hơn một lần. Cuộc cãi nhau chỉ sống trong một góc nhỏ, ở câu hỏi cắt một con số làm hai như thế nào (@sec:eth-papers).
 
 Phần tóm tắt có một bảng ba cột cho việc này: đo được, tính ra, chọn lấy.
 

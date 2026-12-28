@@ -40,7 +40,7 @@ Nhiều cuốn sách tiếng Anh viết *eclipsed* cho dạng che khuất và *s
 
 ## Mối nguy của các chất {#sec:eth-hazards}
 
-Chương này không cần chất nào. Mọi ngọn đồi, độ dài và phần đều lấy từ các bảng và các phép tính, và không có gì ở đây là lí do để mua, mở hay ngửi một chất. Nếu bạn gặp một trong các chất này ở phòng thí nghiệm, nhãn của chính nó mới có giá trị. Các dòng dưới đây đã được rút gọn. Đây không phải là danh sách đầy đủ, và một chất không có ở đây không có nghĩa là vô hại.
+Chương này không cần chất nào. Mọi ngọn đồi, độ dài và phần của các dạng đều lấy từ các bảng và các phép tính, và không có gì ở đây là lí do để mua, mở hay ngửi một chất. Nếu bạn gặp một trong các chất này ở phòng thí nghiệm, nhãn của chính nó mới có giá trị. Các dòng dưới đây đã được rút gọn. Đây không phải là danh sách đầy đủ, và một chất không có ở đây không có nghĩa là vô hại.
 
 | Chất | Các dòng cảnh báo |
 | --- | --- |
