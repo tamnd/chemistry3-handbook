@@ -26,6 +26,6 @@ Twelve questions, about twenty minutes, one sheet of paper. Ten come from Volume
 **Weighing and counting**
 
 11. Why does a short piece of DNA or protein run ahead of a long one in a gel? (@sec:wgh-net)
-12. A machine has a fault in one part of a thousand. A device has 2000 such parts. How many faults do you expect, and what is the chance that there is none? (@eq:rbs-faultless)
+12. A machine has a fault in one part of a thousand. A device has 2000 such parts. How many faults do you expect, and what is the chance that there is none? (If it is new to you, @sec:rpl-product teaches it.)
 
 **Your score.** With ten or more, turn to Chapter 1. With six to nine, read the places that your wrong answers name, and then start. With fewer, read Chapters 7, 12 and 14 of Volume B1 first. They carry the most weight here. If only question 12 was hard, start all the same: Chapter 4 begins with cards and a die, and there you learn it.

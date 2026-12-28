@@ -4,16 +4,16 @@ from _b3 import STRUT, page, tint
 from _b3_00 import BLUE, W
 from chb.figlib import FULL, figure
 
-ROWS = [("What is a gene?", "1.2, 1.5, 2.1", "mark the five pieces of the gene"),
+ROWS = [("What is a gene?", "1.2, 1.5, 2.1", "mark five pieces of a gene"),
         ("How is DNA copied?", "4.1, 4.2, 4.3", "a fork with every 5$'$ and 3$'$"),
         ("Why so few errors?", "2.4, 4.4, 4.5", "the product of three tests"),
-        ("What is a mutation?", "5.1, 5.4, 5.5", "a wrong letter, two copyings later"),
-        ("Who reads a gene?", "6.1, 6.2, 7.1, 7.2", "write a message, count the bonds"),
-        ("Who knows the code?", "8.2, 8.4, 9.1, 9.3", "translate ten words of insulin"),
-        ("Who decides what is read?", "10.1, 10.3, 10.4", "four cases of sugar and repressor"),
+        ("What is a mutation?", "5.1, 5.4, 5.5", "follow a wrong letter twice"),
+        ("Who reads a gene?", "6.1, 6.2, 7.1, 7.2", "a message, and its bonds"),
+        ("What are the words?", "8.2, 8.4, 9.1, 9.3", "translate ten words of insulin"),
+        ("Who decides what is read?", "10.1, 10.3, 10.4", "four cases of one switch"),
         ("How do we copy and cut?", "12.1, 12.5, 14.2, 14.4", "three cycles on paper")]
 HEAD = ("the question", "sections", "with a pencil")
-COLS = (1.25, 4.95, 8.45)
+COLS = (1.25, 5.3, 8.75)
 H = 0.6
 
 
