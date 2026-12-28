@@ -44,7 +44,7 @@ The unit of @fig:btl-where-brackets-cut has a mass, and with it comes the first 
 
 ::: example ex:btl-units-in-pet (How many units has a chain of PET?)
 A chain of PET weighs 20,000 g for one mole of chains. One repeat unit, $\ce{C10H8O4}$, has
-$$ 10 \times 12.011 + 8 \times 1.008 + 4 \times 15.999 = \qty{192.17}{g/mol}. $$
+$$ 10 \times \qty{12.011}{} + 8 \times \qty{1.008}{} + 4 \times \qty{15.999}{} = \qty{192.17}{g/mol}. $$
 So the chain has
 $$ n = \frac{\qty{20000}{g/mol}}{\qty{192.17}{g/mol}} = 104 $$
 units. Each unit has ten atoms in a row in its backbone, if you take the short way round the ring. So this is a molecule with a thousand steps from one end to the other.
@@ -52,7 +52,7 @@ units. Each unit has ten atoms in a row in its backbone, if you take the short w
 
 ::: example ex:btl-chains-in-a-bottle (How many chains has a bottle?)
 An empty bottle weighs 25 g. We let all its chains have the 20,000 g/mol of the last example. Then
-$$ \frac{\qty{25}{g}}{\qty{20000}{g/mol}} \times \const[4]{N_A} = 7.5 \times 10^{20} $$
+$$ \frac{\qty{25}{g}}{\qty{20000}{g/mol}} \times \const[4]{N_A} = \qty{7.5e20}{} $$
 chains are in it. For each person on Earth this is about ninety thousand million chains. It also tells you something about a "giant" molecule. A chain is a giant beside water, and it is still far too small to see.
 :::
 
@@ -96,7 +96,7 @@ The repeat units of six plastics. The two bonds that go on are the ones that the
 
 ::: example ex:btl-chlorine-in-pvc (More than half is chlorine)
 The unit of poly(vinyl chloride) is $\ce{-CH2-CHCl}{-}$. It has the mass $2 \times 12.011 + 3 \times 1.008 + 35.45 = \qty{62.50}{g/mol}$. The share of chlorine is
-$$ \frac{\qty{35.45}{g/mol}}{\qty{62.50}{g/mol}} = 0.567. $$
+$$ \frac{\qty{35.45}{g/mol}}{\qty{62.50}{g/mol}} = \qty{0.567}{}. $$
 So 57 percent of this plastic did not come from oil. It came from salt. And you see at once why PVC is heavier than water when polypropylene is not: a chlorine atom is heavy for the room that it takes.
 :::
 
