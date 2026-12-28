@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 8
   - key: e
-    label: {en: "Chance of an error", vi: "Xác suất sai"}
+    label: {en: "Chance of an error", vi: "Xác suất có lỗi"}
     unit: "%"
     min: 0
     max: 30
@@ -19,7 +19,7 @@ readout:
     label: {en: "Wrong units", vi: "Số đơn vị vào sai"}
     digits: 0
   - key: rings
-    label: {en: "Letters r, the rings decide", vi: "Số chữ r khi hai vòng quyết định"}
+    label: {en: "Letters r, the rings decide", vi: "Số chữ r khi các vòng quyết định"}
     digits: 0
   - key: last
     label: {en: "Letters r, the last unit decides", vi: "Số chữ r khi đơn vị cuối quyết định"}
@@ -30,7 +30,7 @@ say:
     vi: "Chưa có lỗi nào. Hai mạch giống nhau, và không ai nói được bên nào đã chọn."
   same:
     en: "An error has just come, or the numbers are equal by accident. Go on by one unit."
-    vi: "Một lỗi vừa xuất hiện, hoặc hai số bằng nhau do tình cờ. Hãy thêm một đơn vị nữa."
+    vi: "Một lỗi vừa xuất hiện, hoặc hai số ngẫu nhiên bằng nhau. Hãy thêm một đơn vị nữa."
   differ:
     en: "Above, the chain goes back after an error, with two letters r. Below, it goes on on the new side, with one letter r."
     vi: "Ở trên, sau một lỗi mạch quay về phía cũ, với hai chữ r. Ở dưới, mạch đi tiếp ở phía mới, với một chữ r."
