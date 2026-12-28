@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p8-08-lab-count from figs/P8/p8-08-lab-count.py, function count; fig:mcl-lab-count -->
-<metadata id="m3-figure">{"name": "p8-08-lab-count", "source": "figs/P8/p8-08-lab-count.py", "function": "count", "labels": ["fig:mcl-lab-count"], "sha256": "4b67ef86de295e35b46288734be07c76ee99e2915bb37342a66fb65ba00c25cb", "kind": "apparatus", "alt": "A table with seven plastic cups in a row, marked 0, 1, 2, 4, 8, 16 and 32 for the drops of washing-up liquid in them. Beside them stands a small glass. A syringe without a needle points straight down, a finger's width over the glass, and one drop falls."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-lab-count", "source": "figs/P8/p8-08-lab-count.py", "function": "count", "labels": ["fig:mcl-lab-count"], "sha256": "1f6c3e1846970bcc9c7bd666d8ee02dcfa391d18f7d65f455ed2357c82ef5281", "kind": "apparatus", "alt": "A table with seven plastic cups in a row, marked 0, 1, 2, 4, 8, 16 and 32 for the drops of washing-up liquid in them. Beside them stands a small glass. A syringe without a needle points straight down, a finger's width over the glass, and one drop falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

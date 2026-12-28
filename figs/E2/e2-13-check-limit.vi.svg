@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-13-check-limit from figs/E2/e2-13-limit.py, function check_limit; fig:trc-check-limit -->
-<metadata id="m3-figure">{"name": "e2-13-check-limit", "source": "figs/E2/e2-13-limit.py", "function": "check_limit", "labels": ["fig:trc-check-limit"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "sidecar": "4a5c0d71428c1d6d1ab5db01bad6acec264617132c698e71b8671863842fb0ed", "alt": "Five open dots for each of three samples, in micrograms per litre, with two lines at 0.28 and 0.5. Sample P lies from 0.35 to 0.46, between the lines. Q lies from 0.78 to 0.92, above both. R lies from 0.02 to 0.20, below both."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-check-limit", "source": "figs/E2/e2-13-limit.py", "function": "check_limit", "labels": ["fig:trc-check-limit"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "graph", "sidecar": "9836d20f1a546fdd2d92d8d9c27366ea8f112ad523ca07a9e6c69719b9ffbedb", "alt": "Five open dots for each of three samples, in micrograms per litre, with two lines at 0.28 and 0.5. Sample P lies from 0.35 to 0.46, between the lines. Q lies from 0.78 to 0.92, above both. R lies from 0.02 to 0.20, below both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

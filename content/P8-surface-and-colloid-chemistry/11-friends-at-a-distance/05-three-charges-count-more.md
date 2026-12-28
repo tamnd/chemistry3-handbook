@@ -19,7 +19,7 @@ Here are the corners of two kinds of plastic balls, from the table of [@galli202
 | plus charge | $\ce{Fe(CN)6^3-}$ | 3 | 0.25 | 1000 |
 | plus charge | $\ce{Fe(CN)6^4-}$ | 4 | 0.030 | 8300 |
 
-Did you guess a third in the prediction? Or a ninth, because charges count squared? For the plastic with the plus charge it was a *thousandth*. A pinch in a bathtub does what a bucket of table salt did before.
+Did you guess a third in the prediction? Or a ninth, because charges count squared? For the plastic with the plus charge it was a *thousandth*. A spoonful in a bathtub does what a small bucket of table salt did before.
 
 And look which ion counts. Minus grains care for the plus ion of the salt, and plus grains for the minus ion. It is always the ion with the other sign, the one that fills the cloud. Lanthanum does it for the first kind of balls and would be nothing special for the second.
 
@@ -67,7 +67,7 @@ A plus grain and an ion that sticks to it. With a little of it, some charge is l
 
 One can see it in the walk of the plastic balls. In a salt with $\ce{Fe(CN)6^3-}$ they go to the minus side at first, as plus grains do. Near 0.0004 mol/L they hardly move. In 0.003 mol/L they walk the other way [@galli2020data]. And where they do not move, there they clump, for they have no charge left to push with.
 
-It does not even take three charges. Tianchi Cao and his colleagues gave plastic balls with a plus charge an ion with a single minus charge that is large and greasy, tetraphenylborate. It likes the skin of the plastic better than the water. With 0.001 mmol/L of it the balls had about +78 mV. Near 0.025 mmol/L they had none, and there they clumped at each meeting. With 10 mmol/L they had −77 mV and stayed apart, and only at several hundred mmol/L they clumped again [@cao2018data].
+It does not even take three charges. Tianchi Cao and his colleagues gave plastic balls with a plus charge an ion with a single minus charge that is large and greasy, tetraphenylborate. It likes the skin of the plastic better than the water. With 0.001 mmol/L of it the balls had about +80 mV. Near 0.025 mmol/L they had none, and there they clumped at each meeting. With 10 mmol/L they had −77 mV and stayed apart, and only at several hundred mmol/L they clumped again [@cao2018data].
 
 So there can be *too much* of a good thing. A salt that sticks clears the water at one dose and leaves it cloudy at a higher one, and only a great deal more salt clears it again. A works that doses its water must find the narrow place between too little and too much. This is one more reason for the row of jars.
 

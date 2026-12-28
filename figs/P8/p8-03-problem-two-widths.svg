@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.75pt" height="176.47pt" viewBox="0 0 295.75 176.47">
 <!-- figure p8-03-problem-two-widths from figs/P8/p8-03-problem-two-widths.py, function widths; fig:wtn-problem-two-widths -->
-<metadata id="m3-figure">{"name": "p8-03-problem-two-widths", "source": "figs/P8/p8-03-problem-two-widths.py", "function": "widths", "labels": ["fig:wtn-problem-two-widths"], "sha256": "5ecbd8fbde05ba1958bcf4752cd3d16f4fd5b03357ae3ea01d19d20a61589d68", "kind": "drawing", "alt": "Two dry glass tubes stand in water. Tube A is wide up to 5 centimetres above the water and narrow above that. Tube B is narrow up to 5 centimetres and wide above that."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-two-widths", "source": "figs/P8/p8-03-problem-two-widths.py", "function": "widths", "labels": ["fig:wtn-problem-two-widths"], "sha256": "115505cb5775af547e2846ae875495e0c4684752ebd8c9477dfe94278bd1cc12", "kind": "drawing", "alt": "Two dry glass tubes stand in water. Tube A is wide up to 5 centimetres above the water and narrow above that. Tube B is narrow up to 5 centimetres and wide above that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

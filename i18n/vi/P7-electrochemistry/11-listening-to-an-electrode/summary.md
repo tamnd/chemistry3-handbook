@@ -14,7 +14,7 @@ Từ một cái gõ lên điện cực đến câu hỏi phần nào chậm. Cá
 
 1. Tổng trở là tỉ số của hai mũi tên đang quay, điện áp chia cho dòng điện (@def:imp-impedance). Thời gian biến mất.
 2. Phần cùng nhịp là $Z'$, phần lệch một phần tư vòng là $Z''$. Cả hai đều đo được. Ta vẽ $-Z''$ lên trên, với một thang cho cả hai trục.
-3. Sóng phải nhỏ, 5 đến 10 mV. Phép thử: một nửa sóng cho cùng một điểm.
+3. Sóng phải nhỏ, 5 đến 10 mV. Phép thử: một sóng cao bằng một nửa cho cùng một điểm.
 4. Điện trở là một điểm cố định, lớp là một vạch đứng, và các bộ phận nối tiếp thì cộng lại (@law:imp-three-parts).
 5. Bước qua song song với lớp của nó làm ra một nửa vòng tròn. Đầu trái của nó là chất lỏng, bề rộng của nó là $R_\mathrm{ct}$, và tần số ở đỉnh cho $C_\mathrm{d}$ (@der:imp-half-circle).
 6. Bề rộng cho mật độ dòng trao đổi trong lúc điện cực vẫn nghỉ (@der:imp-from-butler-volmer).

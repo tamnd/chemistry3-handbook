@@ -32,7 +32,7 @@ At the end you can do these things.
 
 ## The milestone
 
-The last page of Chapter 14 is yours (@lab:trl-three-predictions). You make three predictions: which microbes the sugar of a jam holds off, what one minute at 72 °C is worth in milk, and how much faster an apple browns for 10 °C. For each one you also write what your number does not say. That second sentence is worth as much as the first one.
+The last page of Chapter 14 is yours (@lab:trl-three-predictions). You make three predictions: which microbes the sugar of a jam holds off, how long at 72 °C does as much in milk as 30 minutes at 63 °C, and how much faster an apple browns for 10 °C. For each one you also write what your number does not say. That second sentence is worth as much as the first one.
 
 ## What this book does not do
 

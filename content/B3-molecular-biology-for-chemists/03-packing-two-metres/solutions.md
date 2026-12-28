@@ -174,7 +174,7 @@ The chance for a C is 469/1431. How many places for a pair are there? For questi
 :::
 
 ::: answer exr:pkg-c-before-g
-Expected are 149 for CG and for GC, 83 for TG and 81 for CA. CG is three times too rare, TG and CA are too common. A lost amino group turns CG into TG, or into CA when it happens on the other strand.
+Expected are 149 for CG and for GC, 82 for TG and 81 for CA. CG is three times too rare, TG and CA are too common. A lost amino group turns CG into TG, or into CA when it happens on the other strand.
 :::
 
 ::: solution exr:pkg-c-before-g

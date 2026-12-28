@@ -14,7 +14,7 @@ A volume about chemical plants could have a dangerous kit. This one has the smal
 What the three home labs need. A large dot says that the lab of this chapter uses the thing.
 :::
 
-Most of it is in a kitchen already (@fig:t4-kit-matrix). In the shop you may need a small bottle of food colour and a thin cup of clear plastic. Our guess is that this costs less than 5 US dollars, and nobody has checked it in a shop. You also need a tray, two old plastic bowls, a spoon and a clock. What was used in a lab does not go back to the kitchen.
+Most of it is in a kitchen already (@fig:t4-kit-matrix). From the shop you may need a small bottle of food colour, a thin cup of clear plastic, a kitchen thermometer and safety glasses. Our guess is that the colour and the cup together cost less than 5 US dollars. The thermometer and the glasses cost more, and nobody has checked a price in a shop. You also need a tray, two old plastic bowls, a spoon and a clock. What was used in a lab does not go back to the kitchen.
 
 All other labs need paper, a pencil and a calculator, and some of them need coins, dice or scissors with round ends. A child cuts only beside an adult.
 

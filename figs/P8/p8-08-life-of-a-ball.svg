@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-08-life-of-a-ball from figs/P8/p8-08-life-of-a-ball.py, function life; fig:mcl-life -->
-<metadata id="m3-figure">{"name": "p8-08-life-of-a-ball", "source": "figs/P8/p8-08-life-of-a-ball.py", "function": "life", "labels": ["fig:mcl-life"], "sha256": "8ed28d27cce17097be2058782f323eeb5013ddb82e9fb9fe11946659ecb00695", "kind": "story", "alt": "One ball at four times. At the start all twenty molecules of the cut are marked red with a dark ring. After 13 nanoseconds one of them leaves. After 0.5 microseconds ten of the twenty are marked, and the others are new and grey. After 2.3 microseconds one marked molecule is left. The ball has the same size each time."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-life-of-a-ball", "source": "figs/P8/p8-08-life-of-a-ball.py", "function": "life", "labels": ["fig:mcl-life"], "sha256": "2350f9ea572d1be099330784ae95dc2113d023404e5c1edcb5830abaaf7fd144", "kind": "story", "alt": "One ball at four times. At the start all twenty molecules of the cut are marked red with a dark ring. After 13 nanoseconds one of them leaves. After 0.5 microseconds ten of the twenty are marked, and the others are new and grey. After 2.3 microseconds one marked molecule is left. The ball has the same size each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

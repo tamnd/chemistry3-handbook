@@ -60,7 +60,7 @@ You know this kind of root from chemistry. When a weak acid falls apart into two
 
 *Compare with a count.* In silicon at 300 K, a cubic centimetre has about $10^{10}$ electrons in the conduction band [@wikipediachargecarrierdensity2026; @wikipediadoping2026]. It also has $5 \times 10^{22}$ atoms, so there is one such electron for five million million atoms. The factor counts seats close to the edge of the band, and $10^{10}/(3.9 \times 10^{-10})$ says that there are $2.6 \times 10^{19}$ of them.
 
-*Back.* Take the same number of seats for diamond. Then one electron needs $1/(2.6 \times 10^{19} \times 1.1 \times 10^{-46}) = 3 \times 10^{26}$ cubic centimetres. That is a diamond with a third of the volume of the Earth. The little current that a real diamond lets through has other reasons, such as foreign atoms.
+*Back.* Take the same number of seats for diamond. Then one electron needs $1/(2.6 \times 10^{19} \times 1.1 \times 10^{-46}) = 3.5 \times 10^{26}$ cubic centimetres. That is a diamond with a third of the volume of the Earth. The little current that a real diamond lets through has other reasons, such as foreign atoms.
 :::
 
 ## Ten degrees {#sec:mse-ten-degrees}

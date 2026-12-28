@@ -28,7 +28,7 @@ Xem @fig:wim-doors. Với mỗi trường hợp, hãy nói cái tên dừng lạ
 :::
 
 ::: exercise exr:wim-smaller-door (Mười một người trong mười một năm) {level=1 kind=computation}
-Từ năm 1908, phụ nữ có thể thành "người đóng góp" (subscriber) của Hội Hoá học, với ít quyền hơn một hội viên. Trong mười một năm có mười một người làm thế. Năm 1920, khi họ được làm hội viên, trong một năm có 21 người vào.
+Từ năm 1908, phụ nữ có thể thành "người đăng kí" (subscriber) của Hội Hoá học, với ít quyền hơn một hội viên. Trong mười một năm có mười một người làm thế. Năm 1920, khi họ được làm hội viên, trong một năm có 21 người vào.
 
 1. Mỗi năm có bao nhiêu người đi qua cánh cửa nhỏ? Trong năm đầu tiên, số người đi qua cánh cửa thật gấp bao nhiêu lần?
 2. Năm 1915, một hội viên nói: "Chúng ta đã mở một cánh cửa, mà gần như không ai vào. Vậy là các bà không quan tâm." Các con số của năm 1920 trả lời ông ấy thế nào?

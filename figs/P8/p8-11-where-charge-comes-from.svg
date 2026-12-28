@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p8-11-where-charge-comes-from from figs/P8/p8-11-where-charge-comes-from.py, function where_charge_comes_from; fig:dlv-where-charge-comes-from -->
-<metadata id="m3-figure">{"name": "p8-11-where-charge-comes-from", "source": "figs/P8/p8-11-where-charge-comes-from.py", "function": "where_charge_comes_from", "labels": ["fig:dlv-where-charge-comes-from"], "sha256": "415caeef3c9e5c0097accc3ec52ce7ea0c2f9d24f69bdae1a5ddea9a6671d33a", "kind": "drawing", "alt": "Three pieces of surface in water. At the left a hydrogen ion leaves a group on the surface, and a minus stays. In the middle ions from the water sit down on the surface. At the right a crystal holds an aluminium in the place of a silicon, and a minus is left over."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-where-charge-comes-from", "source": "figs/P8/p8-11-where-charge-comes-from.py", "function": "where_charge_comes_from", "labels": ["fig:dlv-where-charge-comes-from"], "sha256": "77583d170e541c9386a8b716f8c354053ced0b5d53255dee0b050e83c17aaf47", "kind": "drawing", "alt": "Three pieces of surface in water. At the left a hydrogen ion leaves a group on the surface, and a minus stays. In the middle ions from the water sit down on the surface. At the right a crystal holds an aluminium in the place of a silicon, and a minus is left over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

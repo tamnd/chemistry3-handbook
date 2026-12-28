@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.89pt" height="175.99pt" viewBox="0 0 345.89 175.99">
 <!-- figure p8-03-rough-both-ways from figs/P8/p8-03-rough-both-ways.py, function rough; fig:wtn-rough-both-ways -->
-<metadata id="m3-figure">{"name": "p8-03-rough-both-ways", "source": "figs/P8/p8-03-rough-both-ways.py", "function": "rough", "labels": ["fig:wtn-rough-both-ways"], "sha256": "1bc8d7f9d7853ef9a6ff10831e212904cdc22787dbbf27417986e6bfa2c3358e", "kind": "graph", "alt": "The angle that is seen, from 0 to 180 degrees, against the angle on a smooth piece. A straight grey line is the smooth floor. A steeper curve crosses it at 90 degrees: below 90 it lies lower, above 90 it lies higher. Near the top a third line starts at 154 degrees for a smooth angle of 90 and rises slowly."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-rough-both-ways", "source": "figs/P8/p8-03-rough-both-ways.py", "function": "rough", "labels": ["fig:wtn-rough-both-ways"], "sha256": "efb1de8edf40c1b77a5dfdc75a03c2d3c5f819484d801e559e8dcbc83c10fa30", "kind": "graph", "alt": "The angle that is seen, from 0 to 180 degrees, against the angle on a smooth piece. A straight grey line is the smooth floor. A steeper curve crosses it at 90 degrees: below 90 it lies lower, above 90 it lies higher. Near the top a third line starts at 154 degrees for a smooth angle of 90 and rises slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

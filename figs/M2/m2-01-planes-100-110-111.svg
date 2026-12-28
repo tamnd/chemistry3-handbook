@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m2-01-planes-100-110-111 from figs/M2/m2-01-planes-100-110-111.py, function f; fig:cub-planes -->
-<metadata id="m3-figure">{"name": "m2-01-planes-100-110-111", "source": "figs/M2/m2-01-planes-100-110-111.py", "function": "f", "labels": ["fig:cub-planes"], "sha256": "ed54e484ed47bcb8cc013ea423188da80feb116d16c0c3cde346c377dfdbfd48", "kind": "crystal", "alt": "Three cubes with a shaded plane and an arrow from the front corner to the plane. (100) is the right wall of the cube, and the arrow is a whole edge. (110) stands upright on the diagonal of the floor. (111) is a triangle that cuts off the corner."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-planes-100-110-111", "source": "figs/M2/m2-01-planes-100-110-111.py", "function": "f", "labels": ["fig:cub-planes"], "sha256": "b06f2fb775aaffee9705777edb0a0a590914b9d7e812cd104ee35be5e3e35684", "kind": "crystal", "alt": "Three cubes with a shaded plane and an arrow from the front corner to the plane. (100) is the right wall of the cube, and the arrow is a whole edge. (110) stands upright on the diagonal of the floor. (111) is a triangle that cuts off the corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
