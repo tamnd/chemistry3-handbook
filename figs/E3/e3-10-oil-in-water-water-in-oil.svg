@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-10-oil-in-water-water-in-oil from figs/E3/e3-10-drops.py, function in_out; fig:yol-in-out -->
-<metadata id="m3-figure">{"name": "e3-10-oil-in-water-water-in-oil", "source": "figs/E3/e3-10-drops.py", "function": "in_out", "labels": ["fig:yol-in-out"], "sha256": "62d4eafb947211e9dbc6e812d003d4ebd6e690dbb836ebf7f37518b972ad641d", "kind": "particles", "alt": "Two boxes. Left, blue water with yellow drops of fat in it, and the round heads of the skin stand outside the drops, in the water. Right, yellow fat with blue drops of water in it, and the heads stand inside the drops, again in the water."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-oil-in-water-water-in-oil", "source": "figs/E3/e3-10-drops.py", "function": "in_out", "labels": ["fig:yol-in-out"], "sha256": "c1ba7b9961d261e67409df3edbf15668a6fdc4ba23441b5dd5b203ded5bb34a4", "kind": "particles", "alt": "Two boxes. Left, blue water with yellow drops of fat in it, and the round heads of the skin stand outside the drops, in the water. Right, yellow fat with blue drops of water in it, and the heads stand inside the drops, again in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

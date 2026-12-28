@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m3-02-summary-scales from figs/M3/m3-02-summary-scales.py, function draw; fig:spo-summary-scales -->
-<metadata id="m3-figure">{"name": "m3-02-summary-scales", "source": "figs/M3/m3-02-summary-scales.py", "function": "draw", "labels": ["fig:spo-summary-scales"], "sha256": "14fcf12f7bb5b43de3da11c4a882d054a3c4fb16aefadba7b3e69d29ad7ecb53", "kind": "drawing", "alt": "Six small pictures in a row, from left to right a spoon, scratches, a net of grains, a small round guest, rows of atoms at a border, and cells of iron. Under each stand a word, a length and an instrument."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-summary-scales", "source": "figs/M3/m3-02-summary-scales.py", "function": "draw", "labels": ["fig:spo-summary-scales"], "sha256": "97cbe48480d279fe79b339e3acd223516d8ee864496e5b902c13cd2012e1057b", "kind": "drawing", "alt": "Six small pictures in a row, from left to right a spoon, scratches, a net of grains, a small round guest, rows of atoms at a border, and cells of iron. Under each stand a word, a length and an instrument."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p8-09-ball-limit from figs/P8/p8-09-ball-limit.py, function limit; fig:pck-ball-limit -->
-<metadata id="m3-figure">{"name": "p8-09-ball-limit", "source": "figs/P8/p8-09-ball-limit.py", "function": "limit", "labels": ["fig:pck-ball-limit"], "sha256": "a17a728f4144052659fc9311ba97efa8efb2b622ba4407fcd66a850139eff76c", "kind": "drawing", "alt": "Left: a ball with the radius of one tail. The tails reach the middle. Right: a ball with a larger radius, the same tails, and an empty hole in the middle, with a cross. No tail reaches it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-ball-limit", "source": "figs/P8/p8-09-ball-limit.py", "function": "limit", "labels": ["fig:pck-ball-limit"], "sha256": "b15de38eacf1cc2792d557c755c87a45a6a25edfe87a71e5aec39735585bfbf4", "kind": "drawing", "alt": "Left: a ball with the radius of one tail. The tails reach the middle. Right: a ball with a larger radius, the same tails, and an empty hole in the middle, with a cross. No tail reaches it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

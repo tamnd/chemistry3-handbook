@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-foam-of-protein from figs/E3/e3-10-foams.py, function foam_protein; fig:yol-foam-protein -->
-<metadata id="m3-figure">{"name": "e3-10-foam-of-protein", "source": "figs/E3/e3-10-foams.py", "function": "foam_protein", "labels": ["fig:yol-foam-protein"], "sha256": "5a33fde658483488ebc835881bd0bd6e2507c6186b14b64329939ece9dd8090c", "kind": "particles", "alt": "A white bubble of air in pale blue water. Around it lies a wall of open red chains, crossing each other, with short parts that stick into the air. On the left folded red balls of protein float in the water, and arrows go from them to the border. Black rings mark places where chains hold each other."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-foam-of-protein", "source": "figs/E3/e3-10-foams.py", "function": "foam_protein", "labels": ["fig:yol-foam-protein"], "sha256": "07aabd9dd2cd40f8e3b7215bead067d5249580e3443b27737f6f73bc81c295bc", "kind": "particles", "alt": "A white bubble of air in pale blue water. Around it lies a wall of open red chains, crossing each other, with short parts that stick into the air. On the left folded red balls of protein float in the water, and arrows go from them to the border. Black rings mark places where chains hold each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

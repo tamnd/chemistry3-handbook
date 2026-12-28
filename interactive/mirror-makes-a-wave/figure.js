@@ -32,7 +32,7 @@ chbFigure("mirror-makes-a-wave", (function () {
       out.push(words(178, 222, (vi ? "lệch nhau " : "apart by ") + say(m.waves, 2, vi) + (vi ? " sóng" : " waves"), "start"));
       out.push(line(362, 200, 526, 200, GREY, 1.4), line(362, 200, 362, 44, GREY, 1.4), path(s, "#374151", 1.8));
       for (k = 0; k <= 2; k++) { out.push(line(sx(5 * k), 200, sx(5 * k), 205, GREY, 1.2), words(sx(5 * k), 219, String(5 * k), "middle")); }
-      out.push(words(526, 240, vi ? "hiệu hai quãng đường, µm" : "difference of the ways, µm", "end"));
+      out.push(words(526, 240, vi ? "hiệu đường đi, µm" : "difference of the ways, µm", "end"));
       out.push('<circle r="6" cx="' + sx(m.ways).toFixed(1) + '" cy="' + sy(m.bright).toFixed(1) + '" ' + ink("fill", ORANGE) + "/>");
       out.push(words(14, 270, (vi ? "độ sáng ở đầu dò: " : "brightness at the detector: ") + say(m.bright, 2, vi), "start", true));
       return out.join("");

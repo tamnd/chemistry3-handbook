@@ -50,7 +50,7 @@ When you hear "the light is stronger", ask which of these is meant:
 | "bluer" | larger photons | has more energy |
 | "more watts" | either of the two | you cannot tell |
 
-Students of physics mix up these two things as well. In classes on the photoelectric effect, a study found that many could not tell the intensity of light from its frequency, which means the flow of photons from the energy of a photon [@mckagan2007]. So take your time here.
+Students of physics mix up these two things as well. In classes on the photoelectric effect many could not tell the intensity of light from its frequency, which means the flow of photons from the energy of a photon. An earlier study found this, and a later one saw it again in its own classes [@mckagan2007]. So take your time here.
 
 ## The Sun on a table {#sec:mea-the-sun-on-a-table}
 

@@ -1,0 +1,12 @@
+key: shvets2020
+type: thesis
+authors: [Alexey Shvets]
+title: "Theory of colloidal stabilization by unattached polymers"
+publisher: "Université de Strasbourg"
+year: 2020
+url: "https://arxiv.org/abs/2010.08110"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. The year is that of the preprint server. The energy of chains in a thin solution, and free chains that pull at first and keep apart at high amounts."
+uses:
+  P8/12: "The energy of pairs of chain pieces, and what many free chains do."

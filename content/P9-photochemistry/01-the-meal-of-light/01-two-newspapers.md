@@ -16,10 +16,11 @@ Is it the light, or is it only warmth that the light brings? Somebody tested thi
 In 1967 Leary laid pieces of newspaper into light of one colour at a time, each a narrow band of 10 to 20 nm. Then he looked whether they had become more yellow or whiter. A review of 1982 prints his table [@feller1982].
 :::
 
-| Light of | A fresh page | A page that is yellow already |
+| Light of | A fresh page | A page that light has made yellow |
 | :------- | :----------- | :---------------------------- |
 | 330 to 355 nm | nothing seen | |
-| 360 and 365 nm | slight yellowing | |
+| 360 nm | the slightest yellowing | |
+| 365 nm | slight yellowing | |
 | 370 to 385 nm | yellowing | |
 | 390 nm | the slightest yellowing | |
 | 400 nm | | slight greying |

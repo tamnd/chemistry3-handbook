@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-10-small-feeds-large from figs/E3/e3-10-ways.py, function feeds; fig:yol-feeds -->
-<metadata id="m3-figure">{"name": "e3-10-small-feeds-large", "source": "figs/E3/e3-10-ways.py", "function": "feeds", "labels": ["fig:yol-feeds"], "sha256": "edd7deaeb8f5d6ff864d9da17a391c124c8991b86b60a272ba94f24831cbdcf2", "kind": "particles", "alt": "In blue water a small yellow drop on the left and a large one on the right, both with whole red skins. Single zigzag molecules of fat cross the water from the small drop to the large one. The small drop has the words: higher pressure. The large one: lower pressure."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-small-feeds-large", "source": "figs/E3/e3-10-ways.py", "function": "feeds", "labels": ["fig:yol-feeds"], "sha256": "622d81ca00aea01382192bfde8d8615a7f9e6721ebb8dab6aa44d44146100665", "kind": "particles", "alt": "In blue water a small yellow drop on the left and a large one on the right, both with whole red skins. Single zigzag molecules of fat cross the water from the small drop to the large one. The small drop has the words: higher pressure. The large one: lower pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

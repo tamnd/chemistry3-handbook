@@ -1,0 +1,64 @@
+# M3, chapter 8. A walk round the loop of the hard model magnet Q of data/M3/loops-model: 1.25 tanh((H + 900)/150) on the way down and
+# 1.25 tanh((H - 900)/150) on the way up, in tesla, with H in kA/m. The still picture is figs/M3/m3-08-loops.py, m3-08-walk-round-the-loop.
+inputs:
+  - key: way
+    label: {en: "How far round the loop", vi: "Đã đi được bao nhiêu phần của vòng"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 1
+    start: 25
+readout:
+  - key: field
+    label: {en: "Field", vi: "Từ trường"}
+    unit: "kA/m"
+    digits: 0
+  - key: answer
+    label: {en: "Answer of the magnet", vi: "Đáp ứng của nam châm"}
+    unit: "T"
+    digits: 2
+  - key: up
+    label: {en: "Domains that point up", vi: "Phần các đômen hướng lên"}
+    unit: "%"
+    digits: 1
+say:
+  full:
+    en: "A field to the right: nearly all domains point up."
+    vi: "Từ trường sang phải: gần như mọi đômen hướng lên."
+  keeps:
+    en: "The field is gone or points to the left, and the domains still point up. The magnet remembers."
+    vi: "Từ trường đã mất hoặc hướng sang trái, mà các đômen vẫn hướng lên. Nam châm còn nhớ."
+  turns:
+    en: "The field is near the coercivity. Here the domains turn, and at zero answer as many point up as down."
+    vi: "Từ trường gần bằng lực kháng từ. Các đômen đang lật, và khi đáp ứng bằng không, số lên bằng số xuống."
+  other:
+    en: "Nearly all domains point down now."
+    vi: "Bây giờ gần như mọi đômen hướng xuống."
+  keepsdown:
+    en: "The field points to the right again, and the domains still point down. The memory works in this direction, too."
+    vi: "Từ trường lại hướng sang phải, mà các đômen vẫn hướng xuống. Theo chiều này nam châm cũng nhớ."
+  back:
+    en: "At the coercivity on this side the domains turn back up."
+    vi: "Ở lực kháng từ phía bên này, các đômen lật trở lại hướng lên."
+# Two ways of writing the hyperbolic tangent, compared in Python.
+checks:
+  - in: {way: 0}
+    out: {field: 1500.0, answer: 1.25, up: 100.0, say: full}
+  - in: {way: 25}
+    out: {field: 0.0, answer: 1.24998463956, up: 99.9993855825, say: keeps}
+  - in: {way: 38}
+    out: {field: -780.0, answer: 0.830045962835, up: 83.2018385134, say: turns}
+  - in: {way: 40}
+    out: {field: -900.0, answer: 0.0, up: 50.0, say: turns}
+  - in: {way: 42}
+    out: {field: -1020.0, answer: -0.830045962835, up: 16.7981614866, say: turns}
+  - in: {way: 50}
+    out: {field: -1500.0, answer: -1.24916162467, up: 0.0335350130466, say: other}
+  - in: {way: 75}
+    out: {field: 0.0, answer: -1.24998463956, up: 0.000614417460215, say: keepsdown}
+  - in: {way: 90}
+    out: {field: 900.0, answer: 0.0, up: 50.0, say: back}
+  - in: {way: 92}
+    out: {field: 1020.0, answer: 0.830045962835, up: 83.2018385134, say: back}
+  - in: {way: 100}
+    out: {field: 1500.0, answer: 1.24916162467, up: 99.966464987, say: full}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-02-three-views-steel from figs/M3/m3-02-three-views-steel.py, function draw; fig:spo-three-views-steel -->
-<metadata id="m3-figure">{"name": "m3-02-three-views-steel", "source": "figs/M3/m3-02-three-views-steel.py", "function": "draw", "labels": ["fig:spo-three-views-steel"], "sha256": "0d3ddf88f0dd63c1c703c78a80f67554fdc8becfb64dcfef95ad434254c916c2", "kind": "three-views", "alt": "Three pictures side by side. A steel spoon, a round field of a microscope with grains and their borders, and a cube of iron with an atom at each corner and one in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-three-views-steel", "source": "figs/M3/m3-02-three-views-steel.py", "function": "draw", "labels": ["fig:spo-three-views-steel"], "sha256": "048f1e05bca459346b3c6d34bfe054137a13e469039efa9bd6d7e6996630a905", "kind": "three-views", "alt": "Three pictures side by side. A steel spoon, a round field of a microscope with grains and their borders, and a cube of iron with an atom at each corner and one in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

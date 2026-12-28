@@ -21,7 +21,7 @@ readout:
 say:
   zero:
     en: "The bond stays as it was. One line holds everything: this electron did nothing for the length."
-    vi: "Liên kết giữ nguyên. Một vạch chứa tất cả: electron này không ảnh hưởng gì đến độ dài."
+    vi: "Liên kết giữ nguyên. Một vạch chứa tất cả: electron này không làm gì cho độ dài."
   first:
     en: "The change is small. The first line is the tallest one."
     vi: "Thay đổi nhỏ. Vạch đầu tiên là vạch cao nhất."

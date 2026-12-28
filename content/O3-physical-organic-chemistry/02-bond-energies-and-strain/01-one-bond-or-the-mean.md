@@ -58,7 +58,7 @@ You met the order in @sec:rad-weakest: the bond at a carbon atom with one neighb
 **One C−H bond of 2-methylpropane.** *The heats of formation are −134.2 kJ/mol for the molecule, 48.0 for the radical without the hydrogen atom in the middle, and 218.0 for a hydrogen atom [@linstrom2026]. What does this bond cost?*
 
 *Solution.*
-$$ D = 48.0 + 218.0 - (-134.2) = \qty{400.2}{kJ/mol}. $$
+$$ D = \qty{48.0}{} + \qty{218.0}{} - (\qty{-134.2}{}) = \qty{400.2}{kJ/mol}. $$
 
 *Check.* The review has 404 [@blanksby2003]. The two differ by 4 kJ/mol, about as much as the errors of the heats of radicals allow. Both lie well below the 440 of methane.
 :::

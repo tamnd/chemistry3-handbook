@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p8-09-leaky-or-tight from figs/P8/p8-09-leaky-or-tight.py, function leaky; fig:pck-leaky-or-tight -->
-<metadata id="m3-figure">{"name": "p8-09-leaky-or-tight", "source": "figs/P8/p8-09-leaky-or-tight.py", "function": "leaky", "labels": ["fig:pck-leaky-or-tight"], "sha256": "93cf78bf7d51c4fafa7ce14d0b6c010635c29f2b1628cc7b06c269c926e38efa", "kind": "graph", "alt": "Bars on an axis of time in which each step is a factor. Water fills the bag in half a millisecond, urea in 0.4 seconds, glucose in 16 hours, and a sodium ion in about four months."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-leaky-or-tight", "source": "figs/P8/p8-09-leaky-or-tight.py", "function": "leaky", "labels": ["fig:pck-leaky-or-tight"], "sha256": "fd8ff86c26adacd3ea6b3024b5448fba6074514e68941c25bfbda627c2184152", "kind": "graph", "alt": "Bars on an axis of time in which each step is a factor. Water fills the bag in half a millisecond, urea in 0.4 seconds, glucose in 16 hours, and a sodium ion in about four months."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

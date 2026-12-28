@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-09-three-solids from figs/P8/p8-09-three-solids.py, function solids; fig:pck-three-solids -->
-<metadata id="m3-figure">{"name": "p8-09-three-solids", "source": "figs/P8/p8-09-three-solids.py", "function": "solids", "labels": ["fig:pck-three-solids"], "sha256": "7edd6fb55069f1ee3eb2fa09c748c731bc00c9535dd18d96a71978d5e9818865", "kind": "drawing", "alt": "Three panels. A pointed cone, and below it a ball of molecules cut open. A cone with a cut point, and below it a long rod with its round end cut. A tube, and below it a piece of a flat sheet of two layers. The packing numbers below are up to a third, a third to a half, and a half to one."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-three-solids", "source": "figs/P8/p8-09-three-solids.py", "function": "solids", "labels": ["fig:pck-three-solids"], "sha256": "f1a9d2451f6b34ea0a6608094fd3b4262744e4d722b4f5155c8d78485c096d69", "kind": "drawing", "alt": "Three panels. A pointed cone, and below it a ball of molecules cut open. A cone with a cut point, and below it a long rod with its round end cut. A tube, and below it a piece of a flat sheet of two layers. The packing numbers below are up to a third, a third to a half, and a half to one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

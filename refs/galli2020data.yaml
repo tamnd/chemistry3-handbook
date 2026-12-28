@@ -11,3 +11,4 @@ open: true
 note: "CC BY 4.0. The points for the amidine latex are in data/P8/latex-stability."
 uses:
   P8/11: "Measured stability ratios and mobilities of a latex with a plus charge, in the data lab and in four figures."
+  P8/13: "The measured walks and stability ratios for the last prediction."

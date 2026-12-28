@@ -9,3 +9,4 @@ open: true
 note: "Has 9.65e9 electrons in a cubic centimetre of pure silicon at 300 K, from a paper of Altermatt and others of 2003 that was not opened, and 8.47e22 in copper."
 uses:
   M2/08: "The number of electrons that move in pure silicon and in copper."
+  M3/09: "The free electrons of copper, beside those of a clear conductor."

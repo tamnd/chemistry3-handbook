@@ -80,7 +80,7 @@ A filter must keep all light above this limit away from the detector.
 The red light has 15,798 waves in a centimetre, measured in a vacuum. The machine takes one reading for each of them. Up to which wavenumber can you trust its spectrum? How many readings does it need for 4.15 cm of the way?
 
 **Solution.** The step is $1/15{,}798$ cm, that is 0.633 µm. So
-$$ \tilde\nu_\text{largest} = \tfrac12\times15{,}798\ \mathrm{cm^{-1}} = 7899\ \mathrm{cm^{-1}}. $$
+$$ \tilde\nu_\text{largest} = \tfrac12\times\qty{15798}{}\ \mathrm{cm^{-1}} = 7899\ \mathrm{cm^{-1}}. $$
 The first step of every shake lies below 4500 cm⁻¹, so there is room enough. The readings: $4.15\times15{,}798$, about 65,500.
 
 *This is where the sixty thousand points come from.* F5 Chapter 7 has 7901 cm⁻¹ for the same red light. It used the length of the wave in air, 632.8 nm. In air a wave is a little shorter than in a vacuum, by three parts in ten thousand, and there are a few more of them in each centimetre. Wavenumbers in tables are those of the vacuum.
@@ -101,4 +101,4 @@ From the raw signal to the band of hydrogen chloride. First the signal, then the
 
 What a pity if somebody shows you only the last picture! A spectrum is *made*, and not photographed. This is no reason to distrust it. Each step can be undone, and nothing is added. But at each step somebody has chosen something: which empty tube, how many points, how to end the signal. The next two sections are about these choices.
 
-(The formula of the first step needs the signal on both sides of the spike. Many machines record one side and use it twice. In a real machine the two sides differ a little, because a real plate delays each colour by its own amount. A small correction takes care of that, and we leave it out.)
+(The formula of the second step needs the signal on both sides of the spike. Many machines record one side and use it twice. In a real machine the two sides differ a little, because a real plate delays each colour by its own amount. A small correction takes care of that, and we leave it out.)

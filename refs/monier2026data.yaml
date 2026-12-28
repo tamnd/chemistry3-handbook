@@ -1,0 +1,13 @@
+key: monier2026data
+type: data
+authors: [Antoine Monier]
+title: "Soap Film Drainage Under Tunable Gravity Using a Centrifugal Thin Film Balance"
+publisher: "Zenodo"
+year: 2025
+doi: 10.5281/zenodo.17583548
+url: "https://zenodo.org/records/17583548"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A file with tables. The points that we use are in data/P8/soap-film-drains."
+uses:
+  P8/12: "The thickness of a soap film against time, in the data lab and one problem."
