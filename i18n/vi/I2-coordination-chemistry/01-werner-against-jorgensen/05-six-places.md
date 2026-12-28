@@ -1,7 +1,7 @@
 ---
 title: Sáu chỗ
 source: content/I2-coordination-chemistry/01-werner-against-jorgensen/05-six-places.md
-source_hash: 7370e350
+source_hash: 891668fc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

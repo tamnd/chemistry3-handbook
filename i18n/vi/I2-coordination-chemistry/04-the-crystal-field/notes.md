@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/I2-coordination-chemistry/04-the-crystal-field/notes.md
-source_hash: 6bcbf792
+source_hash: ef5c6a46
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -52,4 +52,4 @@ Các muối trong chương này là ảnh chụp, là con số, và là tinh th�
 - *Đồng sulfate trắng trong lọ*: ảnh của W. Oelen, 2006. Giấy phép CC BY-SA 3.0, lấy qua Wikimedia Commons. Chúng tôi đã lưu lại ảnh, và bản của chúng tôi có cùng giấy phép ấy.
 - *Bốn ống có nickel*: ảnh của LHcheM, 2012. Giấy phép CC BY-SA 3.0, lấy qua Wikimedia Commons. Chúng tôi đã lưu lại ảnh, và bản của chúng tôi có cùng giấy phép ấy.
 - *Các khe* là những giá trị riêng lẻ từ các trang được nêu tên trong bộ số liệu `gaps`. Chúng tôi đã dùng một chương trình để so từng giá trị với trang của nó. Phần lớn các giá trị bắt nguồn từ một cuốn sách in năm 1994 mà chúng tôi chưa mở.
-- *Các tinh thể* lấy từ Crystallography Open Database, có các bản ghi thuộc phạm vi công cộng. Chúng tôi tính các khoảng cách từ ô mạng và vị trí của các nguyên tử: đồng sulfate xanh [@cod7061270], đồng sulfate trắng [@cod7061269], cobalt với sáu nước [@cod2204139], cobalt với bốn chloride [@cod2107224], nickel với bốn cyanide [@cod1527717], chromium với sáu fluoride [@cod1518171] và với sáu cyanide [@cod2106310].
+- *Các tinh thể* lấy từ Crystallography Open Database. Chúng tôi tính từng khoảng cách từ ô mạng và vị trí của các nguyên tử: đồng sulfate xanh [@cod7061270], đồng sulfate trắng [@cod7061269], cobalt với sáu nước [@cod2204139], cobalt với bốn chloride [@cod2107224], nickel với bốn cyanide [@cod1527717], chromium với sáu fluoride [@cod1518171] và với sáu cyanide [@cod2106310]. Mỗi tệp có điều kiện sử dụng riêng. Các bản ghi 7061270, 7061269 và 1518171 ghi rằng dữ liệu của chúng thuộc phạm vi công cộng. Các bản ghi 2204139, 2106310 và 2107224 lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: Acta Crystallographica E 60, 2004, i114; B. N. Figgis, P. A. Reynolds và G. A. Williams, B 37, 1981, 504; B. N. Figgis, E. S. Kucharski và P. A. Reynolds, B 45, 1989, 232. Bản ghi 1527717 không mở được khi chúng tôi tìm điều kiện sử dụng vào ngày 28 tháng 12 năm 2026, và chúng tôi ghi công theo cùng một cách: F. K. Larsen, R. G. Hazell và S. E. Rasmussen, 1969.
