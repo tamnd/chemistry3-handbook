@@ -26,7 +26,7 @@ Hãy đọc phần này trước. Bài thực hành dùng giấy, vải, một c
 - **Chương trình nào:** người lớn mở một trang trống của chương trình ghi chú hoặc vẽ. Không để mở cuộc gọi, tin nhắn hay cửa hàng nào, vì một nét vẽ có thể bấm vào nút.
 - **Ai làm:** không để trẻ em dưới sáu tuổi hay vật nuôi ở trong phòng cho đến khi mọi thứ đã cất đi xong. Trẻ trên sáu tuổi làm bên cạnh người lớn. Cầm tờ giấy ở mặt phẳng, vì mép giấy có thể cắt vào tay.
 - **Mắt:** không cần kính bảo hộ, vì không có gì bị làm vỡ hay bị uốn, và không có gì bay ra.
-- **Bỏ đi:** giấy để lại vào chồng giấy hoặc bỏ vào chỗ thu giấy vụn. Sau đó bạn rửa tay.
+- **Bỏ đi:** cất lại giấy vào chồng giấy, hoặc bỏ nó vào thùng rác dành cho giấy vụn. Sau đó bạn rửa tay.
 - **Nếu có chuyện không hay:** nếu điện thoại nóng lên, có mùi lạ hoặc bốc khói, hãy tránh xa nó, đóng cửa phòng lại và dùng một điện thoại khác gọi số cấp cứu. Ở Việt Nam, hãy gọi 114 khi có khói hoặc cháy và 115 khi có người bị thương, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______. Nếu một vết đứt cứ chảy máu không cầm, hãy gọi bác sĩ: ______.
 
 :::
