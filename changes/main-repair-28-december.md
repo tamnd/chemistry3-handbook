@@ -1,0 +1,4 @@
+- Fixed: F6 Chapter 4, *An open vessel or a closed one* and *The cork on the balance*: the lines of these two moving figures could not be seen on the web.
+- Fixed: M1 Chapter 14, two moving figures: the bonds of the chains and one curve could not be seen on the web.
+- Fixed: Ten data folders of B2, B3, E3, M1, O3 and T2 now say where their source is, give its checksum, and keep a second reading of a graph as a file of its own. No number that the books print has changed.
+- Fixed: O2 Chapter 10 in Vietnamese: the percent signs of one picture are written like those in the text.

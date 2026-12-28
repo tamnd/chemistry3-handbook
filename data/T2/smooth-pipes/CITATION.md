@@ -14,6 +14,8 @@ The paper has several hundred rows. We chose rows by eye so that each pipe has s
 
 The numbers were typed from pictures of pages 218 to 224. The program computes the ratio again from the speed, the friction and the density. Each row agrees with the printed ratio to 3 percent.
 
+`SHA256SUMS` has the checksum of `paper.txt`, the text that a machine made of the scan, as archive.org gave it on 2026-12-28. The pictures of the pages have none.
+
 ## Uncertainty
 
 The authors say that the points of the four brass pipes lie within 2 percent of the mean curve, but for a few. The kinematic viscosity is theirs, and we did not change it.
