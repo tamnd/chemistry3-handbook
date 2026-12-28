@@ -10,7 +10,7 @@ title: Notes
 
 *From an encyclopedia.* The years 1919 and 1932 [@wikipedianuclearreaction2026], the barn [@wikipediabarn2026], the newer models of the sky [@wikipediacarbon142026], the times of excited nuclei [@wikipedianuclearisomer2026], and most of what is said about the element 43 [@wikipediatechnetium2026]. We used it for facts and took no sentence and no picture.
 
-*From a guide for hospital staff.* That the daughter has no strong hold on alumina, the 23 to 24 hours, and the three cages [@eanm2019].
+*From a guide for hospital staff.* That the daughter has no strong hold on alumina, the 23 hours to the top, and the three cages [@eanm2019].
 
 *Computed.* All values of $Q$, all shares, the tops, the stock of the air and the 165 half-lives. Two programs that do not share their code gave the same numbers.
 

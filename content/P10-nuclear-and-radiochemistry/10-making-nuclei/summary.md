@@ -41,7 +41,7 @@ You wrote down when the box holds the most: after 6 hours, after a day, or after
 | To forget that an electron counts $-1$ in the sum of the protons | Write it under the electron |
 | To take a positive $Q$ for a promise | Ask what keeps the partners apart |
 | To let the stock grow in a straight line | Look at the distance to the limit, and halve it |
-| To let the daughter fall with her own half-life while the mother is there | Behind the top both fall with that of the mother |
+| To let the daughter fall with her own half-life while the mother is there | After the top both fall with that of the mother |
 | To add up what was not washed | What you leave decays |
 | To look for chemistry that parts the two forms of technetium-99 | Count the protons: 43 and 43 |
 

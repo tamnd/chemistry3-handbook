@@ -6,7 +6,7 @@ Most things that a hospital needs can lie on a shelf. A box of bandages from las
 
 ## Ice on the road {#sec:mkn-ice}
 
-Think of somebody who sells ice in a hot country and has no freezer. It melts in the store, it melts on the road, and it melts in front of the customer. What counts is not how much there was. It counts how much is there *when it is needed*.
+Think of somebody who sells ice in a hot country and has no freezer. It melts in the store, it melts on the road, and it melts in front of the customer. What counts is not how much there was. What counts is how much is there *when it is needed*.
 
 ::: figure fig:mkn-ice {fig=p10-10-melting-ice-on-the-road width=1}
 What is left on the way. Half of the molybdenum-99 is there after 66 hours. If one sent technetium-99m itself, half would be gone after six. A model with two half-lives.

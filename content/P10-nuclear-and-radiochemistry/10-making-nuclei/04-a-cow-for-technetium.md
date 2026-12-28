@@ -21,7 +21,7 @@ Two ions on a surface. The one with two charges is held. After its decay it has 
 :::
 
 ::: definition def:mkn-generator (Radionuclide generator) {lean="none: a definition"}
-A **radionuclide generator** holds a mother nuclide that lives long, and lets its daughter, which lives shortly, be taken out by chemistry again and again.
+A **radionuclide generator** holds a mother nuclide with a long half-life. Its daughter has a short one, and chemistry can take the daughter out again and again.
 :::
 
 Two things are needed for it. The daughter must be *another element*, or no chemistry could part the two. And the mother must live longer than the daughter, so that there is time for the road to the hospital. @fig:mkn-generator shows the idea as one picture, and @fig:mkn-three-views shows the same thing three times: what you see, what the ions do, and what the numbers do.
@@ -35,7 +35,7 @@ One box, three views. Left the column. In the middle two ions on the surface of 
 :::
 
 ::: remark rem:mkn-found (A box that you did not look for)
-Sometimes a source is lost and lies among scrap metal. Who finds a package or a metal box with the radiation sign does not touch it, goes away and calls the police or the authorities. That is the advice of the International Atomic Energy Agency [@iaeasealedsources2013].
+Sometimes a source is lost and lies among scrap metal. Anyone who finds a package or a metal box with the radiation sign does not touch it, goes away and calls the police or the authorities. That is the advice of the International Atomic Energy Agency [@iaeasealedsources2013].
 :::
 
 ## How much is in the box? {#sec:mkn-in-the-box}
@@ -88,7 +88,7 @@ With @eq:mkn-daughter the activity, as a share of the activity of the molybdenum
 Mother and daughter after a wash. The top is at 22.8 h, and there the daughter has 87.6 percent of the activity that the mother has at the same moment. A model with @eq:mkn-daughter.
 :::
 
-A published guide for hospital staff says the same: the daughter is highest after about 23 to 24 hours, so one wash a day at a fixed time is a good habit [@eanm2019]. The label of one generator gives 95 percent of the maximum after 23 hours. F1 has looked at why this number differs a little from the model (@rem:req-label).
+A published guide for hospital staff says the same: the daughter is highest 23 hours after a wash, and one wash each day at a fixed time suits the box best [@eanm2019]. The label of one generator gives 95 percent of the maximum after 23 hours. F1 has looked at why this number differs a little from the model (@rem:req-label).
 
 ## Why Tuesday is not empty {#sec:mkn-why-tuesday}
 
@@ -147,7 +147,7 @@ A **nuclear isomer** is a nucleus that stays in an excited state for a time that
 :::
 
 ::: figure fig:mkn-excited {fig=p10-10-excited-for-six-hours width=1}
-From molybdenum-99 to ruthenium-99. The beta decays lead mostly to the step at 142.7 keV. It lives for six hours. Then come a tiny step of 2.2 keV and one of 140.5 keV, the gamma ray that doctors use. The ground state lives for 211,000 years. Values from [@iaealivechart2026].
+From molybdenum-99 to ruthenium-99. The beta decays lead mostly to the step at 142.7 keV. It lives for six hours. Then come a tiny step of 2.2 keV and one of 140.5 keV, the gamma ray that doctors use. The half-life of the ground state is 211,000 years. Values from [@iaealivechart2026].
 :::
 
 Why does it wait? A nucleus has a spin. On the high step it is 1/2, on the small step below it is 7/2, and in the ground state it is 9/2. A gamma ray must carry off the difference, and a large difference is hard to carry off. A tiny step in energy makes it harder still. So the way down is almost closed, and "almost" means six hours here. The chemist knows such a thing from light. A molecule that must turn a spin on its way down glows for seconds, and one that need not is dark in a billionth of a second.
