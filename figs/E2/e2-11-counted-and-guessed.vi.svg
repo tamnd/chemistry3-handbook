@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-11-counted-and-guessed from figs/E2/e2-11-story.py, function counted; fig:pop-counted -->
-<metadata id="m3-figure">{"name": "e2-11-counted-and-guessed", "source": "figs/E2/e2-11-story.py", "function": "counted", "labels": ["fig:pop-counted"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "graph", "sidecar": "997aa8c0e0086cfccf8253992c17fdfc0b41e9cdf9bb449d3cc7fc016780ed96", "alt": "A line from counted to computed with four cards on it. Pieces in nets, 6136 hauls, and things under six bridges in Amsterdam stand at the left, near counted. What leaves the rivers of Europe and all the waste since 1950 stand at the right, near computed with a model."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-counted-and-guessed", "source": "figs/E2/e2-11-story.py", "function": "counted", "labels": ["fig:pop-counted"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "graph", "sidecar": "3779d5a7228a06e6af0878312be38614bc11e99d035347dc37c61ea2290545ba", "alt": "A line from counted to computed with four cards on it. Pieces in nets, 6136 hauls, and things under six bridges in Amsterdam stand at the left, near counted. What leaves the rivers of Europe and all the waste since 1950 stand at the right, near computed with a model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

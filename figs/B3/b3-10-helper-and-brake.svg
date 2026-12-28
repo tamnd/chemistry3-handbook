@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.87pt" viewBox="0 0 378.1 255.87">
 <!-- figure b3-10-helper-and-brake from figs/B3/b3-10-helper-and-brake.py, function helper_brake; fig:swi-helper-and-brake -->
-<metadata id="m3-figure">{"name": "b3-10-helper-and-brake", "source": "figs/B3/b3-10-helper-and-brake.py", "function": "helper_brake", "labels": ["fig:swi-helper-and-brake"], "sha256": "fd2caddda26a6be14dbaadf0f2439d673918a86d465885460f409330a3dacc8c", "kind": "drawing", "alt": "Four rows. With grape sugar and without milk sugar the repressor sits on the DNA: off. With both sugars only a polymerase sits there loosely: a little. Without both the helper and the repressor sit there: off. With milk sugar only, the helper and the polymerase sit there: much."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-helper-and-brake", "source": "figs/B3/b3-10-helper-and-brake.py", "function": "helper_brake", "labels": ["fig:swi-helper-and-brake"], "sha256": "bb62639976206b28a746ce9f9b78e4f57fa0b428a87ba89f8526632dd43fd4b7", "kind": "drawing", "alt": "Four rows. With grape sugar and without milk sugar the repressor sits on the DNA: off. With both sugars only a polymerase sits there loosely: a little. Without both the helper and the repressor sit there: off. With milk sugar only, the helper and the polymerase sit there: much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

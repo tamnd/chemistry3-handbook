@@ -54,7 +54,7 @@ And the gas? Below the crossing the reaction runs forward, and it stops at the c
 
 *The end.* 415 °C and $X = 0.957$. Of the CO that came in, 4.3 percent is left.
 
-*Look back.* We took one heat and one heat capacity for the whole way. When both follow the temperature and the mixture, the end is at 412 °C and 0.958. The simple line is good to three degrees.
+*Look back.* We took one heat and one heat capacity for the whole way. When both follow the temperature and the mixture, and the other gas is nitrogen, the end is at 413 °C and 0.958. The simple line is good to two degrees here.
 :::
 
 So the bed can be three times as long, and nothing happens. The last grains sit in a gas that has no reason to react.

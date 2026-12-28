@@ -10,3 +10,6 @@ pages: "387-394"
 doi: 10.1002/jsfa.2740590316
 open: false
 note: "Abstract read through Europe PMC, the paper was not opened. Urine of dairy cows: 6.8 to 21.6 g of nitrogen in a litre, 69 percent of it as urea, 2.8 as ammonia, 1.3 as uric acid. The table is in data/B2/nitrogen-of-animals."
+uses:
+  B2/00: "The tables of structures and data at the back."
+  B2/09: "The nitrogen of six animals, in the data lab."

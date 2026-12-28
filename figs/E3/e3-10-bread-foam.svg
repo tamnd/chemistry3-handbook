@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="183.67pt" viewBox="0 0 376 183.67">
 <!-- figure e3-10-bread-foam from figs/E3/e3-10-foams.py, function bread; fig:yol-bread -->
-<metadata id="m3-figure">{"name": "e3-10-bread-foam", "source": "figs/E3/e3-10-foams.py", "function": "bread", "labels": ["fig:yol-bread"], "sha256": "ef7d395d804e7d5b509be81bef4adee2be114b649dd3668c1f52ff7e9678f489", "kind": "particles", "alt": "Three boxes. Dough: small white bubbles, each closed, in a pale brown mass. Risen: the bubbles are large and lie close, with thin stretched walls. Baked: the same bubbles with darker walls, and gaps in many walls join one bubble to the next."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-bread-foam", "source": "figs/E3/e3-10-foams.py", "function": "bread", "labels": ["fig:yol-bread"], "sha256": "5a33fde658483488ebc835881bd0bd6e2507c6186b14b64329939ece9dd8090c", "kind": "particles", "alt": "Three boxes. Dough: small white bubbles, each closed, in a pale brown mass. Risen: the bubbles are large and lie close, with thin stretched walls. Baked: the same bubbles with darker walls, and gaps in many walls join one bubble to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

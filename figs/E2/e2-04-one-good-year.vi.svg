@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-04-one-good-year from figs/E2/e2-04-sky.py, function good; fig:ozn-one-year -->
-<metadata id="m3-figure">{"name": "e2-04-one-good-year", "source": "figs/E2/e2-04-sky.py", "function": "good", "labels": ["fig:ozn-one-year"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "graph", "sidecar": "ff91cec22b2f681c768be2490777fe716581401e4eb5025f7ea610496abba11a", "alt": "The area of the ozone hole in each spring from 1979 to 2025. It rises from nearly zero to about 25 million square kilometres in the late 1990s. Three years are far below their neighbours: 1988 with 10, 2002 with 12 and 2019 with 9. The mean of 2000 to 2009 is 22.7 and that of 2010 to 2019 is 20.0."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-one-good-year", "source": "figs/E2/e2-04-sky.py", "function": "good", "labels": ["fig:ozn-one-year"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "graph", "sidecar": "a1b4f06346d734d08501ca05c89fdef57a1e4d7c83f9487a2ff2f6371b57d50d", "alt": "The area of the ozone hole in each spring from 1979 to 2025. It rises from nearly zero to about 25 million square kilometres in the late 1990s. Three years are far below their neighbours: 1988 with 10, 2002 with 12 and 2019 with 9. The mean of 2000 to 2009 is 22.7 and that of 2010 to 2019 is 20.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

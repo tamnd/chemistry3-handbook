@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-01-drop-in-free-fall from figs/P8/p8-01-drop-in-free-fall.py, function free_fall; fig:dro-drop-in-free-fall -->
-<metadata id="m3-figure">{"name": "p8-01-drop-in-free-fall", "source": "figs/P8/p8-01-drop-in-free-fall.py", "function": "free_fall", "labels": ["fig:dro-drop-in-free-fall"], "sha256": "79df5bbe28cef6d7427b854ca7558584f7a515f9c23a0616710aab900c633ccd", "kind": "drawing", "alt": "Three falling drops on one scale, each with a dashed circle of the same volume. The drop of 1 millimetre fills its circle. The drop of 3 is a little flat. The drop of 6 is much wider than high and has a flatter bottom."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-drop-in-free-fall", "source": "figs/P8/p8-01-drop-in-free-fall.py", "function": "free_fall", "labels": ["fig:dro-drop-in-free-fall"], "sha256": "fa8582f496bebe7589fd201d527bafeef44f18e6f6b5aa429609ce886ac4e476", "kind": "drawing", "alt": "Three falling drops on one scale, each with a dashed circle of the same volume. The drop of 1 millimetre fills its circle. The drop of 3 is a little flat. The drop of 6 is much wider than high and has a flatter bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
