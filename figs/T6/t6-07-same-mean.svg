@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-07-same-mean from figs/T6/t6-07-same-mean.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-same-mean", "source": "figs/T6/t6-07-same-mean.py", "function": "way", "labels": [], "sha256": "6d8e863ebfab31d9accf09251c60078b0f7e188eba606cea3822ab62f81fe5fd", "kind": "graph", "alt": "Four small graphs over one time axis in units of the space time. One tank falls from the start. Three tanks in a row make a hill. A tube makes one needle at one. A layered flow begins at one half with a sharp edge and has a long tail. Under each curve a small triangle stands at one: all four balance at the space time."}</metadata>
+<!-- figure t6-07-same-mean from figs/T6/t6-07-same-mean.py, function way; fig:rtd-same-mean -->
+<metadata id="m3-figure">{"name": "t6-07-same-mean", "source": "figs/T6/t6-07-same-mean.py", "function": "way", "labels": ["fig:rtd-same-mean"], "sha256": "6d8e863ebfab31d9accf09251c60078b0f7e188eba606cea3822ab62f81fe5fd", "kind": "graph", "alt": "Four small graphs over one time axis in units of the space time. One tank falls from the start. Three tanks in a row make a hill. A tube makes one needle at one. A layered flow begins at one half with a sharp edge and has a long tail. Under each curve a small triangle stands at one: all four balance at the space time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

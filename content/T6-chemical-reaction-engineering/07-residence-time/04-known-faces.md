@@ -6,7 +6,7 @@ A birdwatcher does not measure each bird. She has seen a swallow often enough, a
 
 ## The tank forgets {#sec:rtd-tank-forgets}
 
-In an ideal tank the stirrer does not know who came first. A molecule that has been in for an hour stands beside one that came in just now, and both have the same chance to be at the outlet in the next second. How large is this chance? In a second the share $\dot V/V = 1/\tau$ of the content leaves. So for each molecule the chance is $1/\tau$ in each second, again and again, as if it had no past.
+In an ideal tank the stirrer does not know who came first. A molecule that has been in for an hour stands beside one that came in just now, and both have the same chance to be at the outlet in the next second. How large is this chance? In a second the share $\dot V/V = 1/\tau$ of the content leaves. So for each molecule the chance is $1/\tau$ in each second, again and again, as if it had no past. It is the lottery in which the five molecules of @fig:tnk-way-of-five-molecules took part, and the die of @lab:tnk-a-die-for-a-vessel plays it too. Did you write down your longest story there? The throws of all stories in one picture make the curve that now follows: many short ones, and a few that do not want to end.
 
 ::: derivation der:rtd-tank-curve (The curve of the stirred tank) {lean="none: the washed-out tank of T1, divided by its area"}
 1. A pulse makes the tank dark at once, with the concentration $c_0$. After that the feed is clear. This is a tank that is washed out, so $c = c_0\,\mathrm{e}^{-t/\tau}$ (@thm:tim-washout).
