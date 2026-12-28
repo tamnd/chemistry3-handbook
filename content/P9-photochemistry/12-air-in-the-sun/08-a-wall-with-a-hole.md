@@ -15,7 +15,7 @@ A wall has one height, and it stops everything or nothing. The ozone is spread o
 :::
 
 ::: figure fig:chp-error-wall {fig=p9-12-error-a-wall-with-a-hole width=1}
-Left the wrong picture, a wall with a gap. Right a better one: colours that end at different heights, on a normal day and under thin ozone. The red cross marks the wrong picture.
+Left the wrong picture, a wall with a gap. Right a better one: colours that end at different heights, on a normal day and under thin ozone of 100 Dobson units. The red cross marks the wrong picture.
 :::
 
 ::: misconception mis:chp-mirror (Ozone throws the ultraviolet light back)

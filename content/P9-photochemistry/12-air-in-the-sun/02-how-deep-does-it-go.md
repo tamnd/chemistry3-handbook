@@ -69,10 +69,10 @@ Two hands make a hill. Ozone for each cubic centimetre, light of 280 nm that is 
 Do the same for all colours from 176 to 310 nm, with oxygen and ozone together, and draw the floor against the wavelength. You get @fig:chp-floors-by-colour.
 
 ::: figure fig:chp-floors-by-colour {fig=p9-12-height-of-most-loss width=1}
-The floor of each colour. Left of the dip oxygen takes most of the light, and right of it ozone does. Above 306 nm the line reaches the ground. Computed with the smooth part of the absorption of oxygen; its many narrow bands below 200 nm are left out, and with them the line would lie higher there.
+The floor of each colour. The dashed line is for ozone without the help of oxygen. Above 309 nm there is no floor. Computed with the smooth part of the absorption of oxygen; its many narrow bands below 200 nm are left out, and with them the line would lie higher there.
 :::
 
-There is a dip near 200 nm. Oxygen has its largest shadow at shorter waves, ozone at longer ones, and in between both are weak. So light of 200 nm gets down to 30 km, 15 km deeper than light of 250 nm. This solves the riddle of the last section: at 25 km the hard light that is left came through the gap.
+There is a dip near 200 nm. Oxygen has its largest shadow at shorter waves, ozone at longer ones, and in between both are weak. In the dip the two gases share the work, and oxygen takes nearly half of it. From 230 nm on ozone does nearly all. So light of 200 nm gets down to 30 km, 15 km deeper than light of 250 nm. This solves the riddle of the last section: at 25 km the hard light that is left came through the gap.
 
 The gap is not a curiosity. In it stands the light that can break a CFC. Such a gas lets all softer light pass, so on the ground nothing happens to it (@sec:ozn-cfc). With the cross section of CFC-11 [@demore1997] and our light we computed how long it lasts in full sun. At 15 km it is about four years, at 25 km nine days, and at 40 km less than a day. The photons that do this have around 200 nm. We come back to it in Section 5.
 
