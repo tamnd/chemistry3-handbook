@@ -125,6 +125,31 @@
   dim: 1
   unit: 1
   home: P8/08-heads-and-tails
+- symbol: \beta
+  name: share of the counter-ions that go with a micelle
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: n_\mathrm C
+  name: number of carbons in a tail
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: X_\mathrm{cmc}
+  name: critical micelle concentration as a share of all molecules
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm b
+  name: surfactant in micelles, counted as single molecules
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm s
+  name: added salt
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
 - symbol: v
   name: volume of one tail
   dim: L^3

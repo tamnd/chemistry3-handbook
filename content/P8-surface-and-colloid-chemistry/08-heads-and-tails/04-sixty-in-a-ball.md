@@ -10,7 +10,7 @@ Imagine a room full of people who like to dance, but only in rings of sixty. Wit
 The **aggregation number** $N_\mathrm{agg}$ of a micelle is the number of surfactant molecules in it. For a solution it is a mean, because the micelles are not all alike.
 :::
 
-Nobody can count them by eye. But waves can. Send X-rays or neutrons through the solution. Each molecule in a ball scatters a little, and all of them do it in step, so the ball shines much brighter forwards than its members would alone (@fig:mcl-number-from-scattering). The brightness gives the number. How fast it falls to the side gives the size.
+Nobody can count them by eye. But waves can. Send X-rays or neutrons through the solution. Each molecule in a ball scatters a little, and all of them do it in step, so the ball shines much brighter forwards than its members would one by one (@fig:mcl-number-from-scattering). The brightness gives the number. How fast it falls to the side gives the size.
 
 ::: figure fig:mcl-number-from-scattering {fig=p8-08-number-from-scattering width=1}
 What a ball does to X-rays, computed for a simple round ball with a radius of 1.7 nm. The brightness forwards grows with the number of molecules in one ball, and the width of the hill tells the size.
@@ -84,11 +84,11 @@ Two reasons to stop. Left: the heads push each other. Right: a round ball cannot
 
 *The heads push.* In a larger ball the surface for each head is smaller. The minus signs come closer, and this costs more than the tails win.
 
-*The tails are too short.* A tail of 12 carbons reaches 1.67 nm, not more. A round ball with a larger radius would have an empty middle, and there is no such thing. How many tails go into a ball with this radius? One tail takes up 0.350 nm³, so
+*The tails are too short.* A tail of 12 carbons reaches 1.67 nm, not more: 0.126 nm for each carbon (@ex:soa-size), and 0.15 nm for the end. A round ball with a larger radius would have an empty middle, and there is no such thing. How many tails go into a ball with this radius? One tail takes up 0.350 nm³, about as much as in a liquid oil, so
 $$ N_\text{max} = \frac{\tfrac{4}{3}\pi\,(\qty{1.67}{nm})^3}{\qty{0.350}{nm^3}} = 56 . $$
 Sixty are already too many for a round ball! So the balls must be a little flat, and this is what the neutrons see: at one percent and 40 °C the half axes of the inside are 1.4 and 2.1 nm [@hammouda2013]. If the heads allow a still larger crowd, the shape has to change. That is where Chapter 9 of this volume begins.
 
-## What it really looks like {#sec:mcl-real-ball}
+## What it looks like inside {#sec:mcl-real-ball}
 
 The books draw a star: sixty straight rays, all from one point. You have seen it a hundred times, and we have drawn it too. It is a sign, as a stick figure is a sign for a person.
 

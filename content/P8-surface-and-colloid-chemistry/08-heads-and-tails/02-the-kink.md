@@ -9,12 +9,12 @@ Three people measure the same soap solution. One of them measures the pull of th
 Take a glass of clean water and add our guide, sodium dodecyl sulfate, in small portions. Where does the first molecule go? Its tail costs the water something wherever it is, except at the top. There it can stick out into the air. So the first ones go up (@fig:mcl-where-first).
 
 ::: figure fig:mcl-where-first {fig=p8-08-where-they-go-first width=1}
-Three amounts of soap in water. Little: most of it is at the surface. More: the surface is nearly full, and some molecules swim alone. Still more: the surface takes no more, and balls form in the water.
+Three amounts of soap in water. Little: most of it is at the surface. More: the surface is nearly full, and some molecules are single in the water. Still more: the surface takes no more, and balls form in the water.
 :::
 
 The pull of the surface falls with each portion, from 72 to about 40 mN/m (@sec:soa-surface). *This* is the part of the soap's work that you see at the sink: water that spreads on a plate, and an edge of fat that lets go. And it is over *before* the first ball exists. Remember it, because many people believe the opposite (@mis:mcl-below).
 
-When the surface is full, the water has to take the rest. Alone in the water each tail costs something. From a certain amount on there is a cheaper way.
+When the surface is full, the water has to take the rest. In the water each tail costs something. From a certain amount on there is a cheaper way.
 
 ::: definition def:mcl-micelle (Micelle) {lean="none: a definition, with nothing to prove"}
 A **micelle** is a group of surfactant molecules in water that forms by itself, with the heads outside and the tails inside. It is in balance with single molecules: they leave it and join it all the time.
@@ -38,9 +38,9 @@ Why does each of the three curves bend?
 
 *The surface.* From the cmc on, the number of single molecules hardly grows. Only single molecules feed the surface, so its pull stays (@fig:mcl-three-kinks, left).
 
-*The current.* A salt with more ions carries more current, and so does the soap. Above the cmc the current goes on growing, but more slowly [@perinelli2020]. The new soap goes into balls, and a ball takes many of its sodium ions along. They pull in the other direction, and what they do together is less than what they did alone.
+*The current.* A salt with more ions carries more current, and so does the soap. Above the cmc the current goes on growing, but more slowly [@perinelli2020]. The new soap goes into balls, and a ball takes many of its sodium ions along. They pull in the other direction, and what they do together is less than what they did as single ions.
 
-*The light.* A single molecule is much too small to disturb a wave of light. Sixty together are still small, but the scattered light of a grain grows with the *square* of its size in molecules. Sixty in one ball scatter sixty times as much as sixty alone. So the light is dark up to the cmc and then goes up.
+*The light.* A single molecule is much too small to disturb a wave of light. Sixty together are still small, but the scattered light of a grain grows with the *square* of its size in molecules. Sixty in one ball scatter sixty times as much as sixty single ones. So the light is dark up to the cmc and then goes up.
 
 The three do not give exactly the same number. In 2020 a laboratory measured sodium dodecyl sulfate in six ways and used one rule for all [@perinelli2020].
 

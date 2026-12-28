@@ -6,7 +6,7 @@ title: Why do tails gather?
 
 ## A price for one molecule {#sec:mcl-price}
 
-Think of a single soap molecule in water that has balls in it. It has two places to be: alone in the water, or in a ball. All day long molecules go from one place to the other and back. At rest as many leave the balls as join them, so for one molecule neither place is better than the other.
+Think of a single soap molecule in water that has balls in it. It has two places to be: single in the water, or in a ball. All day long molecules go from one place to the other and back. At rest as many leave the balls as join them, so for one molecule neither place is better than the other.
 
 But the two places are not alike. In the water our molecule has much room. There are 55.4 mol of water in a litre and only 0.0082 mol of soap, so of every 6750 molecules one is a soap. Room is freedom, and freedom counts (@sec:pot-solute). The ball offers no such room. It must offer something else that is worth as much. So the cmc tells you the price: *the emptier the water still is when the balls begin, the more a place in a ball is worth.*
 
@@ -20,7 +20,7 @@ $$ X_\mathrm{cmc} = \frac{\qty{0.0082}{mol/L}}{\qty{55.4}{mol/L}} = \qty{1.48e-4
 
 *The soap by itself.* $RT \ln X_\mathrm{cmc} = \qty{2.479}{kJ/mol} \times (-8.82) = -21.9$ kJ/mol.
 
-*The sodium.* The heads carry a minus, and they do not come alone. Of each hundred sodium ions, about 69 stay so close to the ball that they travel with it. They give up their room too, and they had as much of it as the soap. So the step costs $1.69$ such pieces of freedom, and the place in the ball must pay for all of them:
+*The sodium.* The heads carry a minus, and they bring company. Of each hundred sodium ions, about 69 stay so close to the ball that they travel with it. They give up their room too, and they had as much of it as the soap. So the step costs $1.69$ such pieces of freedom, and the place in the ball must pay for all of them:
 $$ \Delta G^\circ = 1.69 \times (\qty{-21.9}{kJ/mol}) = \qty{-37}{kJ/mol} . $$
 
 *Look back.* That is about 15 times $RT$, the measure of the jostling in warm water. It is enough to gather the soap, and it is small enough to let each molecule go again. A bond between two carbon atoms is worth some ten times as much, and nobody shakes it open at 25 °C.
@@ -98,7 +98,7 @@ So "tails hate water" is wrong in two ways. The tail does not mind, and at room 
 
 If a place in the ball is so good, why does not all the soap go there from the first molecule on? The room in the water is one reason. The heads are the other. They all have a minus, and in a ball they must stand side by side.
 
-There is a surfactant with which you can see this alone. Its name is dimethyl dodecyl amine oxide, its tail has 12 carbons, and its head has no charge as a whole. Its cmc is 2.1 mmol/L at 27 °C. An acid gives the head a plus. It is the same molecule with the same tail and one more proton, and now it needs about 7 mmol/L [@mukerjee1971]. *Nothing but the charge has changed, and the balls begin three times later.*
+There is a surfactant that shows this and nothing else. Its name is dimethyl dodecyl amine oxide, its tail has 12 carbons, and its head has no charge as a whole. Its cmc is 2.1 mmol/L at 27 °C. An acid gives the head a plus. It is the same molecule with the same tail and one more proton, and now it needs about 7 mmol/L [@mukerjee1971]. *Nothing but the charge has changed, and the balls begin three times later.*
 
 So each ball is a truce. The tails bring the molecules together because of the water, and the heads push them apart. The next section shows what comes out of it: a crowd of a certain size.
 

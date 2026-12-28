@@ -6,7 +6,7 @@ Oil does not dissolve in water. But put a trace of oil into water that has enoug
 
 ## A dry place in the water {#sec:mcl-oil-inside}
 
-Think of what is in the glass. Each ball has an inside that is a tiny drop of oil itself, 3 nm wide. A molecule of oil that swims alone in the water is badly off, for the same reason as a tail. If it meets a ball, it slips in (@fig:mcl-oil-in-a-ball).
+Think of what is in the glass. Each ball has an inside that is a tiny drop of oil itself, 3 nm wide. A molecule of oil that is single in the water is badly off, for the same reason as a tail. If it meets a ball, it slips in (@fig:mcl-oil-in-a-ball).
 
 ::: figure fig:mcl-oil-in-a-ball {fig=p8-08-oil-in-a-ball width=1}
 A ball that carries three molecules of oil. The ball grows a little. The oil has not changed.
@@ -23,7 +23,7 @@ How much of it goes in? Below the cmc there is no inside, so nothing happens. Ab
 
 *Balls.* About 8 of the 40 are single (@ex:mcl-switch), so 32 are in balls. With 60 in each, there are $32/60 = \qty{0.53}{mmol/L}$ of balls. That is $3.2\times 10^{20}$ in a litre, more than all the grains of sand that you will ever see.
 
-*Room.* The tail of 32 mmol takes up $\qty{0.032}{mol} \times \const{N_A} \times \qty{0.350}{nm^3} = \qty{6.7}{cm^3}$. So a whole litre of quite strong soap water has a teaspoon and a half of "oil" in it, cut into $3\times10^{20}$ pieces.
+*Room.* The tail of 32 mmol takes up $\qty{0.032}{mol} \times \const{N_A} \times \qty{0.350}{nm^3} = \qty{6.7}{cm^3}$. So a whole litre of strong soap water has a teaspoon and a half of "oil" in it, cut into $3\times10^{20}$ pieces.
 
 *Look back.* A pan can have more fat on it than this. A ball cannot carry it all. There must be another way.
 :::
@@ -33,7 +33,7 @@ How much of it goes in? Below the cmc there is no inside, so nothing happens. Ab
 There is another way, and in a sink it does most of the work. The fat does not go *into* the balls molecule by molecule. It comes off in drops that are a thousand times as wide (@fig:mcl-wash).
 
 ::: figure fig:mcl-wash {fig=p8-08-wash-in-four-steps width=1}
-Wet, lift, hold, rinse. The balls stand by as a store. The single molecules do the work at the edges.
+Wet, lift, hold, rinse. The single molecules do the work at the edges.
 :::
 
 1. *Wet.* Single molecules go to all edges. Water spreads on the plate and creeps under the rim of the fat (Chapter 3 of this volume has the angle).
@@ -41,9 +41,9 @@ Wet, lift, hold, rinse. The balls stand by as a store. The single molecules do t
 3. *Hold.* Each drop has a coat of heads with a minus. The coats push each other away, so the drops do not join (Chapter 11 has the reason).
 4. *Rinse.* The water takes the drops away. Nothing was destroyed. The fat goes down the drain as fat.
 
-And the balls? They are the *store*. Each square millimetre of new edge takes single molecules out of the water. Then the balance is disturbed, and balls fall apart until it is there again. Soap in balls is soap that waits.
+And the balls? They are a *store*. New edges take single molecules out of the water. Then the balance is disturbed, and balls fall apart until it is there again. Soap in balls is soap that waits.
 
-So how much soap does a sink need? Enough to cover all the edges, and a little more. A dose far beyond it fills the store and does not clean better (@mis:mcl-more-soap).
+But a kitchen sink hardly needs this store, and it may not have one. A dose of 5 mL in 5 L makes 0.5 to 1 mmol/L (@ex:mcl-label), and question 3 below asks you how much of it the fat takes. It is a tiny part. The soap goes elsewhere: to the calcium of the water, into the foam, and into the drain with the dirt. A dose far beyond that makes balls and does not clean better (@mis:mcl-more-soap).
 
 ## A ball does not live long {#sec:mcl-life}
 
@@ -90,6 +90,6 @@ It does not destroy fat, and it does not react with it. It does not get stronger
 ::: check chk:mcl-carries
 1. A dye does not dissolve in water. You put a grain of it into soap water at half the cmc and into soap water at three times the cmc. In which one does the water get a colour? How could you use this to find a cmc?
 2. You dilute clear soap water that holds oil in its balls until the soap is below its cmc. What happens to the oil?
-3. A sink has a film of fat with an area of 2 m² in all when it is broken into drops. Why does the free soap in the water hardly fall while the drops form?
+3. The fat in a sink is broken into drops with an edge of 2 m² in all. One molecule of soap covers about 0.5 nm². How much soap sits at this edge? Compare it with the soap in 5 L at 0.5 mmol/L.
 4. Which of the four steps of washing would stop if the heads had no charge and were small?
 :::

@@ -2287,7 +2287,7 @@
     vi: mixen
   forms:
     en: [micelles]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [monolayer]
 - id: critical-micelle-concentration
   term:
@@ -2295,7 +2295,7 @@
     vi: nồng độ mixen tới hạn
   forms:
     en: [cmc]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/02-the-kink
   prerequisites: [micelle]
 - id: aggregation-number
   term:
@@ -2303,13 +2303,13 @@
     vi: số tập hợp
   forms:
     en: [aggregation numbers]
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/04-sixty-in-a-ball
   prerequisites: [micelle]
 - id: solubilization
   term:
     en: solubilization
     vi: sự hoà tan hoá trong mixen
-  home: P8/08-heads-and-tails
+  home: P8/08-heads-and-tails/06-what-a-ball-carries
   prerequisites: [micelle]
 - id: self-assembly
   term:
