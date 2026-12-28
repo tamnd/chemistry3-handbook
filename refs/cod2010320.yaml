@@ -1,0 +1,11 @@
+key: cod2010320
+type: web
+title: "Crystallography Open Database, entry 2010320: a pair of chromium atoms with six CO and two rings"
+publisher: Crystallography Open Database
+year: 1994
+url: "https://www.crystallography.net/cod/2010320.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From W. Chen, L. Y. Goh and M. S. Tay, Acta Crystallographica C 50, 1994, pages 1874 to 1875, doi 10.1107/S0108270194005585. 300 K."
+uses:
+  I3/14: "Cr to Cr 324.7 pm, computed from the record."
