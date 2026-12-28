@@ -1,0 +1,6 @@
+title: A Fair Comparison
+budget: 38
+concepts: [break-even-use, allocation]
+figures: [t3-11-opening-one-bag-against-a-stack, t3-11-three-views-a-bag, t3-11-look-here-first, t3-11-bags-for-a-month, t3-11-unfair-units, t3-11-check-same-service, t3-11-two-lines-cross, t3-11-fpr-when-they-tie, t3-11-tie-runs-away, t3-11-one-report-four-numbers, t3-11-second-life-as-a-liner, t3-11-check-does-it-tie, t3-11-three-products-one-current, t3-11-three-ways-to-share, t3-11-price-moves-the-share, t3-11-larger-line, t3-11-check-who-likes-which, t3-11-two-hills, t3-11-fpr-how-often-wins-b, t3-11-errors-in-common, t3-11-check-same-or-not, t3-11-six-lines-on-a-report, t3-11-tally-of-a-month, t3-11-history-nappies, t3-11-error-cotton-is-better, t3-11-error-science-is-for-sale, t3-11-problem-dryer-or-paper, t3-11-problem-shared-farm, t3-11-summary-ask-the-comparison]
+data: [T3/uk-factors-2025, T3/grid-factors]
+sources: [egrid2023, epalca2006, eurochlor2022, finnveden2009, lee2025cups, montalbo2011, truenorth2023, ukbags2011, ukfactors2025, uknappies2005, uknappies2008]

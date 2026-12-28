@@ -1,0 +1,15 @@
+key: ukbags2011
+type: report
+title: "Life cycle assessment of supermarket carrier bags: a review of the bags available in 2006"
+authors:
+  - "Chris Edwards"
+  - "Jonna Meyhoff Fry"
+publisher: "Environment Agency, Bristol, report SC030148"
+year: 2011
+isbn: "978-1-84911-226-0"
+url: https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/291023/scho0711buan-e-e.pdf
+accessed: 2026-12-28
+open: true
+note: "All rights reserved. We quote single numbers and keep no table of it."
+uses:
+  T3/11: "The bags for one month of shopping, their impact, and the four numbers of uses."

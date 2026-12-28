@@ -11,3 +11,4 @@ open: true
 note: "Written by Scientific Applications International Corporation. Read in the introduction, the history and the part on the goal."
 uses:
   T3/10: "The history of the first accounts, and the four parts of an account."
+  T3/11: "How an account deals with a process that has more than one product."

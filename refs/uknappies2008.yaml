@@ -1,0 +1,15 @@
+key: uknappies2008
+type: report
+title: "An updated lifecycle assessment study for disposable and reusable nappies"
+authors:
+  - "Simon Aumônier"
+  - "Michael Collins"
+  - "Peter Garrett"
+publisher: "Environment Agency, Science Report SC010018/SR2"
+year: 2008
+isbn: "978-1-84432-927-4"
+url: https://assets.publishing.service.gov.uk/media/5a7c4054e5274a1b00422810/scho0808boir-e-e.pdf
+accessed: 2026-12-28
+open: true
+uses:
+  T3/11: "How much the washing decides about a cloth nappy."
