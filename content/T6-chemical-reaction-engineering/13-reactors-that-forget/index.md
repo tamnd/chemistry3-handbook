@@ -18,7 +18,7 @@ The difficulty is that two times run in one vessel. A molecule is inside for sec
 An old catalyst in three views. What you see is a lower number on a sheet of paper. What happened is that places on the metal are covered or gone.
 :::
 
-> **A page to read, not to try.** The plants of this chapter are models with invented numbers. The cells are cells on paper: *no culture is grown at home*, because nobody can see which kind of cell has settled in a warm soup, and some kinds make people ill. We name no species, and we say of none how it is grown. The lamp of Section 13.6 is a sum. Lamps for chemistry often give ultraviolet light, which harms eyes and skin, so none is used at home. The labs need paper, a pencil and coins.
+> **A page to read, not to try.** The plants of this chapter are models with invented numbers. The cells are cells on paper: *no culture is grown at home*, because nobody can see which kind of cell has settled in a warm soup, and some kinds make people ill. We name no species, and we say of none how it is grown. The lamp of Section 13.6 is a sum. Lamps for chemistry often give ultraviolet light, which harms eyes and skin, so none is used at home. The labs need paper, a pencil, a calculator and forty counters of card.
 
 ## Goals
 
