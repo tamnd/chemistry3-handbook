@@ -736,13 +736,13 @@
     vi: tham số Hansen
   forms:
     en: [Hansen parameter]
-  home: T3/04-solvents
+  home: T3/04-solvents/02-a-map-of-liquids
   prerequisites: []
 - id: solvent-recovery
   term:
     en: solvent recovery
     vi: thu hồi dung môi
-  home: T3/04-solvents
+  home: T3/04-solvents/03-again-and-again
   prerequisites: [recycle, e-factor]
 - id: solvent-guide
   term:
@@ -750,7 +750,7 @@
     vi: hướng dẫn chọn dung môi
   forms:
     en: [solvent selection guides, solvent guide, solvent guides]
-  home: T3/04-solvents
+  home: T3/04-solvents/04-the-traffic-light
   prerequisites: [hazard]
 - id: stoichiometric-reagent
   term:
