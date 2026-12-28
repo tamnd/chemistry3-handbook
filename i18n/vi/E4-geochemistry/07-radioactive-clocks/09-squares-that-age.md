@@ -21,7 +21,7 @@ Trong bài thực hành này, một vòng tròn nhỏ trên giấy là một ngu
 - **Vật nhỏ làm nghẹn.** Ở đây không cắt và không xé gì, nên không có mảnh nhỏ nào. Nếu một góc giấy rời ra hoặc bút chì bị gãy, hãy cất ngay mẩu đó đi. Giữ nó xa trẻ dưới sáu tuổi và xa các con vật.
 - **Đếm.** Lúc đầu hai tờ giấy và một cây bút chì, lúc cuối cũng hai tờ giấy và một cây bút chì. Không để tờ nào trên sàn, vì giấy nằm trên sàn nhẵn rất trơn.
 - **Mắt và tay:** không cần kính bảo hộ và găng tay, vì không có gì bị cắt, ném hay đun nóng. Mép giấy có thể cứa vào ngón tay, nên đừng kéo nhanh một tờ giấy qua tay. Khi đứng dậy, hãy đặt bút chì xuống.
-- **Bỏ đi:** tất cả bỏ vào thùng giấy vụn.
+- **Vứt bỏ:** tất cả bỏ vào thùng giấy vụn.
 - **Khi cần giúp:** nếu có người không thở được, hãy gọi số cấp cứu ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ____________.
 
 :::
