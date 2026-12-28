@@ -25,9 +25,9 @@ def way(c):
         c.circle(p, 0.42, color=RIGHT, width=2.0, fill=tint(RIGHT, 0.25 if full else 0.85))
         c.text(p, n, pos="center", color="white" if full else "ink", gap=0)
         if a == 180:
-            words(c, p[0] + 0.5, p[1] + 0.25, name, pos="right")
+            words(c, p[0] + 0.5, p[1] + 0.35, name, pos="right")
         elif a == 0:
-            words(c, p[0] - 0.5, p[1] - 0.3, name, pos="left")
+            words(c, p[0] - 0.5, p[1] - 0.4, name, pos="left")
         else:
             words(c, p[0], p[1] + (0.75 if a > 0 else -0.75), name)
     for a, k in ((168, 1), (78, 2), (-12, 3), (-102, 4)):

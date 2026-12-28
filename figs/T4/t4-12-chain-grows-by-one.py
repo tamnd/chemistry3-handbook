@@ -24,12 +24,12 @@ def way(c):
             c.path([(x + 0.18 * n + 0.25, 5.9), (y - 0.18 * n - 0.5, 5.9)], color=PETROL, width=1.8, arrow="->")
             words(c, (x + y) / 2 - 0.1, 6.2, r"$\alpha$", colour=PETROL)
     words(c, 12.95, 5.9, "...", colour=PETROL)
-    words(c, 13.3, 8.3, "leaves", pos="left", colour=GONE)
+    words(c, xs[-1], 7.65, "leaves", colour=GONE)
     at = plot(c, (1.3, 1.05, 12.6, 3.7), (0.4, 12.6), (0, 25), range(1, 13), (0, 10, 20), "carbon atoms in the chain", "percent of the chains", True)
     for n in range(1, 13):
         q = 100 * (1 - A) * A ** (n - 1)
         (x0, y0), (x1, y1) = at(n - 0.3, 0), at(n + 0.3, q)
         rect(c, x0, y0, x1, y1, colour=PETROL, fill=tint(PETROL, 0.5))
         if n < 5:
-            words(c, (x0 + x1) / 2, y1 + 0.2, f"{q:.0f}", colour=PETROL, halo=True)
+            words(c, (x0 + x1) / 2, y1 + 0.24, f"{q:.0f}", colour=PETROL)
     says(c, 13.3, 4.35, r"computed for $\alpha = 0.76$")

@@ -47,5 +47,5 @@ def way(c):
     models.molecule(c, g, xyz=a, more=models.pieces(c, g, xyz=b, **look), **look)
     p, q = (models._place(a[5] + s * (b[1] - a[5]), look["turn"], look["tilt"], look["at"], look["scale"])[0] for s in (0.2, 0.75))
     c.segment(p, q, color=WATER, width=2.0, dash="dotted")
-    words(c, 6.7, 0.75, "hydrogen bond, 0.28 nm from oxygen to oxygen", colour=WATER)
+    words(c, 6.7, 4.2, "hydrogen bond, 0.28 nm from oxygen to oxygen", colour=WATER)
     says(c, 13.3, 6.2, "measured shape, the place of the second one is a model")
