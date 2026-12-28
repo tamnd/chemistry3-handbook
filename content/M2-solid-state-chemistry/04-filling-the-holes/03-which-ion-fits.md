@@ -26,7 +26,7 @@ The large hole. Right: the cut through the four balls of the middle plane, with 
 The small hole. Four balls sit on four corners of a cube. Right: the cut through two of them and the hole.
 :::
 
-Compare it with your guess from the first page. The answer is 0.4, and not 0.7. Most people guess too much. The hole looks larger than it is, because the eye sees the wide funnel between three balls and not the narrow middle.
+Compare it with your guess from the first page. The answer is 0.4. Did you say 0.7? Then your eye saw the wide funnel between three balls and not the narrow middle.
 
 In the same way you find 0.155 for a hole between three balls in a plane, and 0.732 for the middle of a cube of eight. The four numbers belong together: 3, 4, 6 and 8 neighbours.
 

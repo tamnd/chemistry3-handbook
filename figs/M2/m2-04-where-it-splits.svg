@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-04-where-it-splits from figs/M2/m2-04-layers.py, function splits; no label -->
-<metadata id="m3-figure">{"name": "m2-04-where-it-splits", "source": "figs/M2/m2-04-layers.py", "function": "splits", "labels": [], "sha256": "dc81b4812d25fbac0ce1344dccb078cb4dcba5776ad890cf7628a227041ab3f9", "kind": "structure", "alt": "Three drawings of linked balls from the side. Left, layers: strong lines run only to the right and left, and the weak floors between the layers are marked with dashed lines. The crystal splits in one direction. Middle, chains from their end: each chain is a pair of balls with nothing strong to its neighbours, weak lines run in two directions. Right, a net: strong lines in all directions, no weak floor."}</metadata>
+<!-- figure m2-04-where-it-splits from figs/M2/m2-04-layers.py, function splits; fig:hol-where-it-splits -->
+<metadata id="m3-figure">{"name": "m2-04-where-it-splits", "source": "figs/M2/m2-04-layers.py", "function": "splits", "labels": ["fig:hol-where-it-splits"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "structure", "alt": "Three drawings of linked balls from the side. Left, layers: strong lines run only to the right and left, and the weak floors between the layers are marked with dashed lines. The crystal splits in one direction. Middle, chains from their end: each chain is a pair of balls with nothing strong to its neighbours, weak lines run in two directions. Right, a net: strong lines in all directions, no weak floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

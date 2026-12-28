@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure m2-04-check-find-the-hole from figs/M2/m2-04-holes.py, function find_hole; no label -->
-<metadata id="m3-figure">{"name": "m2-04-check-find-the-hole", "source": "figs/M2/m2-04-holes.py", "function": "find_hole", "labels": [], "sha256": "f36d9cbc00ae32253394505d97cffb76ee305bc2974eb026299f4020a7aba957", "kind": "crystal", "alt": "One cube with balls at the corners and in the middle of the faces. Four white discs with the letters P, Q, R and S. P is in the middle of the lower left front eighth. Q is in the middle of an edge of the floor. R is in the middle of the cube. S lies on the floor, half way between the corner and the middle of the floor."}</metadata>
+<!-- figure m2-04-check-find-the-hole from figs/M2/m2-04-holes.py, function find_hole; fig:hol-check-find-the-hole -->
+<metadata id="m3-figure">{"name": "m2-04-check-find-the-hole", "source": "figs/M2/m2-04-holes.py", "function": "find_hole", "labels": ["fig:hol-check-find-the-hole"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "crystal", "alt": "One cube with balls at the corners and in the middle of the faces. Four white discs with the letters P, Q, R and S. P is in the middle of the lower left front eighth. Q is in the middle of an edge of the floor. R is in the middle of the cube. S lies on the floor, half way between the corner and the middle of the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-04-few-neighbours-on-purpose from figs/M2/m2-04-layers.py, function few; no label -->
-<metadata id="m3-figure">{"name": "m2-04-few-neighbours-on-purpose", "source": "figs/M2/m2-04-layers.py", "function": "few", "labels": [], "sha256": "80ca86ac81bfc426932dac6a55b392deb8f4b3ef282efa8b16fe9e71ff0fe373", "kind": "graph", "alt": "Share of the space that equal touching balls fill, against the number of neighbours. Diamond, 4 neighbours, 34 percent. Simple cube, 6, 52 percent. Body-centred, 8, 68 percent. Close packing, 12, 74 percent."}</metadata>
+<!-- figure m2-04-few-neighbours-on-purpose from figs/M2/m2-04-layers.py, function few; fig:hol-few-neighbours-on-purpose -->
+<metadata id="m3-figure">{"name": "m2-04-few-neighbours-on-purpose", "source": "figs/M2/m2-04-layers.py", "function": "few", "labels": ["fig:hol-few-neighbours-on-purpose"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "graph", "alt": "Share of the space that equal touching balls fill, against the number of neighbours. Diamond, 4 neighbours, 34 percent. Simple cube, 6, 52 percent. Body-centred, 8, 68 percent. Close packing, 12, 74 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

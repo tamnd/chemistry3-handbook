@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-04-lab-ball-in-the-hole from figs/M2/m2-04-end.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "m2-04-lab-ball-in-the-hole", "source": "figs/M2/m2-04-end.py", "function": "lab", "labels": [], "sha256": "d043ce1166f3728df461991e8142dca90588bace1c36933750365d093f2a1053", "kind": "drawing", "alt": "Three steps. Step 1: three clay balls touch in a triangle, seen from above. Step 2: a small ball lies in the middle of the triangle. Step 3: three more balls lie on top, turned, so that the small ball is inside. Under it three trials: a ball that is too small rattles, one that fits, and one that is too large and pushes the large balls apart."}</metadata>
+<!-- figure m2-04-lab-ball-in-the-hole from figs/M2/m2-04-end.py, function lab; fig:hol-lab-ball-in-the-hole -->
+<metadata id="m3-figure">{"name": "m2-04-lab-ball-in-the-hole", "source": "figs/M2/m2-04-end.py", "function": "lab", "labels": ["fig:hol-lab-ball-in-the-hole"], "sha256": "91fcc88ae88e95049b9b73908b1431011289cbaaed6f1269ba256628d29a1f0c", "kind": "drawing", "alt": "Three steps. Step 1: three clay balls touch in a triangle, seen from above. Step 2: a small ball lies in the middle of the triangle. Step 3: three more balls lie on top, turned, so that the small ball is inside. Under it three trials: a ball that is too small rattles, one that fits, and one that is too large and pushes the large balls apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

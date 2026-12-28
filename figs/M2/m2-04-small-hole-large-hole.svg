@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure m2-04-small-hole-large-hole from figs/M2/m2-04-holes.py, function two_holes; no label -->
-<metadata id="m3-figure">{"name": "m2-04-small-hole-large-hole", "source": "figs/M2/m2-04-holes.py", "function": "two_holes", "labels": [], "sha256": "ab3b2084e089c1dd783cfe15f876428d1edea5c48812cfda364b046223dc0f89", "kind": "crystal", "alt": "Three panels. Left: a layer of blue balls from above with three violet balls of a second layer on it, half clear. A small hole lies under one violet ball, and a large hole lies in the middle of the three violet balls. Middle: three balls below and one above, with a small hole in the middle of a tetrahedron. Right: three balls below and three above, with a large hole in the middle of an octahedron."}</metadata>
+<!-- figure m2-04-small-hole-large-hole from figs/M2/m2-04-holes.py, function two_holes; fig:hol-small-hole-large-hole -->
+<metadata id="m3-figure">{"name": "m2-04-small-hole-large-hole", "source": "figs/M2/m2-04-holes.py", "function": "two_holes", "labels": ["fig:hol-small-hole-large-hole"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "crystal", "alt": "Three panels. Left: a layer of blue balls from above with three violet balls of a second layer on it, half clear. A small hole lies under one violet ball, and a large hole lies in the middle of the three violet balls. Middle: three balls below and one above, with a small hole in the middle of a tetrahedron. Right: three balls below and three above, with a large hole in the middle of an octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

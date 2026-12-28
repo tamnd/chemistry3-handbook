@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-04-problem-linked-octahedra from figs/M2/m2-04-end.py, function chain; no label -->
-<metadata id="m3-figure">{"name": "m2-04-problem-linked-octahedra", "source": "figs/M2/m2-04-end.py", "function": "chain", "labels": [], "sha256": "d043ce1166f3728df461991e8142dca90588bace1c36933750365d093f2a1053", "kind": "structure", "alt": "Three endless chains of octahedra, three links of each. Chain 1: each octahedron shares two opposite corners. Chain 2: each shares two opposite edges. Chain 3: each shares two opposite faces."}</metadata>
+<!-- figure m2-04-problem-linked-octahedra from figs/M2/m2-04-end.py, function chain; fig:hol-problem-linked-octahedra -->
+<metadata id="m3-figure">{"name": "m2-04-problem-linked-octahedra", "source": "figs/M2/m2-04-end.py", "function": "chain", "labels": ["fig:hol-problem-linked-octahedra"], "sha256": "91fcc88ae88e95049b9b73908b1431011289cbaaed6f1269ba256628d29a1f0c", "kind": "structure", "alt": "Three endless chains of octahedra, three links of each. Chain 1: each octahedron shares two opposite corners. Chain 2: each shares two opposite edges. Chain 3: each shares two opposite faces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

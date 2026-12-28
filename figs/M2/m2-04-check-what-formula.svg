@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-04-check-what-formula from figs/M2/m2-04-links.py, function what_formula; no label -->
-<metadata id="m3-figure">{"name": "m2-04-check-what-formula", "source": "figs/M2/m2-04-links.py", "function": "what_formula", "labels": [], "sha256": "30b551b01e56d654364961f3c6324f05601945616a90487bb5ff095b9a539135", "kind": "structure", "alt": "Two flat nets of squares with a metal ion M in the middle of each square and an ion X at each corner. Net 1: squares that touch only at corners, like the black fields of a chess board, each corner belongs to two squares. Net 2: squares side by side without gaps, each corner belongs to four squares."}</metadata>
+<!-- figure m2-04-check-what-formula from figs/M2/m2-04-links.py, function what_formula; fig:hol-check-what-formula -->
+<metadata id="m3-figure">{"name": "m2-04-check-what-formula", "source": "figs/M2/m2-04-links.py", "function": "what_formula", "labels": ["fig:hol-check-what-formula"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "structure", "alt": "Two flat nets of squares with a metal ion M in the middle of each square and an ion X at each corner. Net 1: squares that touch only at corners, like the black fields of a chess board, each corner belongs to two squares. Net 2: squares side by side without gaps, each corner belongs to four squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

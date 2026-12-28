@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure m2-04-corner-edge-face from figs/M2/m2-04-links.py, function cef; no label -->
-<metadata id="m3-figure">{"name": "m2-04-corner-edge-face", "source": "figs/M2/m2-04-links.py", "function": "cef", "labels": [], "sha256": "30b551b01e56d654364961f3c6324f05601945616a90487bb5ff095b9a539135", "kind": "structure", "alt": "Three pairs of octahedra. Left: they share one corner, and the two metal ions are 2 steps apart. Middle: they share an edge with two corners, 1.41 steps apart. Right: they share a face with three corners, 1.15 steps apart. One step is the distance from the metal ion to a corner."}</metadata>
+<!-- figure m2-04-corner-edge-face from figs/M2/m2-04-links.py, function cef; fig:hol-corner-edge-face -->
+<metadata id="m3-figure">{"name": "m2-04-corner-edge-face", "source": "figs/M2/m2-04-links.py", "function": "cef", "labels": ["fig:hol-corner-edge-face"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "structure", "alt": "Three pairs of octahedra. Left: they share one corner, and the two metal ions are 2 steps apart. Middle: they share an edge with two corners, 1.41 steps apart. Right: they share a face with three corners, 1.15 steps apart. One step is the distance from the metal ion to a corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

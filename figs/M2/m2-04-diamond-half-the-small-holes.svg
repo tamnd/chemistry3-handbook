@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
-<!-- figure m2-04-diamond-half-the-small-holes from figs/M2/m2-04-layers.py, function diamond; no label -->
-<metadata id="m3-figure">{"name": "m2-04-diamond-half-the-small-holes", "source": "figs/M2/m2-04-layers.py", "function": "diamond", "labels": [], "sha256": "dc81b4812d25fbac0ce1344dccb078cb4dcba5776ad890cf7628a227041ab3f9", "kind": "crystal", "alt": "Left: a cube with carbon atoms at the corners and in the middle of the faces in grey and four atoms in small holes in orange. Right: the same atoms with lines, each orange atom has lines to four grey atoms. All atoms are carbon."}</metadata>
+<!-- figure m2-04-diamond-half-the-small-holes from figs/M2/m2-04-layers.py, function diamond; fig:hol-diamond-half-the-small-holes -->
+<metadata id="m3-figure">{"name": "m2-04-diamond-half-the-small-holes", "source": "figs/M2/m2-04-layers.py", "function": "diamond", "labels": ["fig:hol-diamond-half-the-small-holes"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "crystal", "alt": "Left: a cube with carbon atoms at the corners and in the middle of the faces in grey and four atoms in small holes in orange. Right: the same atoms with lines, each orange atom has lines to four grey atoms. All atoms are carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

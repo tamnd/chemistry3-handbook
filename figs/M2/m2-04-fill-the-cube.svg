@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure m2-04-fill-the-cube from figs/M2/m2-04-fillings.py, function fill; no label -->
-<metadata id="m3-figure">{"name": "m2-04-fill-the-cube", "source": "figs/M2/m2-04-fillings.py", "function": "fill", "labels": [], "sha256": "ce65de4fb38ab1e67767efe164441ca1ae50a859db04c97ea91780462cabc35c", "kind": "crystal", "alt": "Three cubes with the same stack of balls. Left: the four large holes are filled, the formula MX, salt. Middle: four of the eight small holes are filled, MX, sphalerite. Right: all eight small holes are filled, M2X, lithium oxide."}</metadata>
+<!-- figure m2-04-fill-the-cube from figs/M2/m2-04-fillings.py, function fill; fig:hol-fill-the-cube -->
+<metadata id="m3-figure">{"name": "m2-04-fill-the-cube", "source": "figs/M2/m2-04-fillings.py", "function": "fill", "labels": ["fig:hol-fill-the-cube"], "sha256": "14f58ad6e472a9803e072369ef45237ba6efac78da33e2cc4a6bd02fc24db7ee", "kind": "crystal", "alt": "Three cubes with the same stack of balls. Left: the four large holes are filled, the formula MX, salt. Middle: four of the eight small holes are filled, MX, sphalerite. Right: all eight small holes are filled, M2X, lithium oxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m2-04-size-that-fits from figs/M2/m2-04-holes.py, function fits_six; no label -->
-<metadata id="m3-figure">{"name": "m2-04-size-that-fits", "source": "figs/M2/m2-04-holes.py", "function": "fits_six", "labels": [], "sha256": "f36d9cbc00ae32253394505d97cffb76ee305bc2974eb026299f4020a7aba957", "kind": "drawing", "alt": "Left: six blue balls that touch, one of the four in the middle plane taken away to show a small teal ball in the hole. Right: the cut through the middle plane. Four circles of the radius r touch in a square with the side 2r. A small circle of the radius x sits in the middle. A triangle with a right angle has the short sides r and r and the long side r + x."}</metadata>
+<!-- figure m2-04-size-that-fits from figs/M2/m2-04-holes.py, function fits_six; fig:hol-size-that-fits -->
+<metadata id="m3-figure">{"name": "m2-04-size-that-fits", "source": "figs/M2/m2-04-holes.py", "function": "fits_six", "labels": ["fig:hol-size-that-fits"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "drawing", "alt": "Left: six blue balls that touch, one of the four in the middle plane taken away to show a small teal ball in the hole. Right: the cut through the middle plane. Four circles of the radius r touch in a square with the side 2r. A small circle of the radius x sits in the middle. A triangle with a right angle has the short sides r and r and the long side r + x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

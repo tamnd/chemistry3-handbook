@@ -2,7 +2,7 @@
 title: Layers and empty space
 ---
 
-Some crystals split if you only look at them. Others split nowhere. The filled holes tell you which is which.
+Some crystals split if you only look at them. Others hold in all directions. The filled holes tell you which is which.
 
 ## A sandwich of iodide {#sec:hol-sandwich}
 
@@ -30,7 +30,7 @@ Three ways to be linked, and how the crystal splits. Layers give sheets. Chains 
 
 *Chains* split between the chains. Such crystals often look like needles or fibres.
 
-*Nets* that are linked in all directions have no floor where nothing holds. That does not make them safe from splitting. Salt is such a net, and it breaks along the faces of its cubes. But there you must break strong contacts, and the plane with the fewest of them wins.
+*Nets* that are linked in all directions have no floor where nothing holds. That does not make them safe from splitting. Salt is such a net, and it breaks along the faces of its cubes. But there you must break strong contacts, and the plane with the fewest of them wins. Chapter 6 has more about this plane (@sec:hld-three-faces).
 
 So there are two steps. First look for an empty floor. If there is none, count the contacts that each plane cuts.
 

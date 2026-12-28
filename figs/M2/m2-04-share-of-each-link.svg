@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="90.07pt" viewBox="0 0 351.51 90.07">
-<!-- figure m2-04-share-of-each-link from figs/M2/m2-04-links.py, function share; no label -->
-<metadata id="m3-figure">{"name": "m2-04-share-of-each-link", "source": "figs/M2/m2-04-links.py", "function": "share", "labels": [], "sha256": "62db930de415247932bd7711feca5b2c361d11a64f03942ac6c8547db1cb0d8a", "kind": "graph", "alt": "One bar of 100 percent in three parts: 63 percent of the linked pairs share a corner, 27 percent an edge and 10 percent a face."}</metadata>
+<!-- figure m2-04-share-of-each-link from figs/M2/m2-04-links.py, function share; fig:hol-share-of-each-link -->
+<metadata id="m3-figure">{"name": "m2-04-share-of-each-link", "source": "figs/M2/m2-04-links.py", "function": "share", "labels": ["fig:hol-share-of-each-link"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "graph", "alt": "One bar of 100 percent in three parts: 63 percent of the linked pairs share a corner, 27 percent an edge and 10 percent a face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

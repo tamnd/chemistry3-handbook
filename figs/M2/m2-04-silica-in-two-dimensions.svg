@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-04-silica-in-two-dimensions from figs/M2/m2-04-layers.py, function silica; no label -->
-<metadata id="m3-figure">{"name": "m2-04-silica-in-two-dimensions", "source": "figs/M2/m2-04-layers.py", "function": "silica", "labels": [], "sha256": "80ca86ac81bfc426932dac6a55b392deb8f4b3ef282efa8b16fe9e71ff0fe373", "kind": "structure", "alt": "Left: one tetrahedron, a silicon atom with four oxygen atoms. Right: a flat net of triangles, each triangle is a tetrahedron from above, silicon in the middle. The triangles are linked in rings of six, and each corner belongs to two triangles."}</metadata>
+<!-- figure m2-04-silica-in-two-dimensions from figs/M2/m2-04-layers.py, function silica; fig:hol-silica-in-two-dimensions -->
+<metadata id="m3-figure">{"name": "m2-04-silica-in-two-dimensions", "source": "figs/M2/m2-04-layers.py", "function": "silica", "labels": ["fig:hol-silica-in-two-dimensions"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "structure", "alt": "Left: one tetrahedron, a silicon atom with four oxygen atoms. Right: a flat net of triangles, each triangle is a tetrahedron from above, silicon in the middle. The triangles are linked in rings of six, and each corner belongs to two triangles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

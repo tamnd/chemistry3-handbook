@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m2-04-table-of-fillings from figs/M2/m2-04-fillings.py, function table; fig:hol-table-of-fillings -->
-<metadata id="m3-figure">{"name": "m2-04-table-of-fillings", "source": "figs/M2/m2-04-fillings.py", "function": "table", "labels": ["fig:hol-table-of-fillings"], "sha256": "e91d720b3e2e42f1ab224ac063d4d978c0e4d26c4be3feeb01cb99b1bccd5b59", "kind": "drawing", "alt": "A table. The rows say which holes are filled, the columns are the cubic stack and the hexagonal stack. All large holes: NaCl and NiAs. Every second floor of large holes: CdCl2 and CdI2. Two thirds of the large holes: only the hexagonal stack, Al2O3. Half of the small holes: sphalerite and wurtzite. All small holes: CaF2 and Li2O in the cubic stack, a cross in the hexagonal one. Under the table: CsCl is no close packing."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-table-of-fillings", "source": "figs/M2/m2-04-fillings.py", "function": "table", "labels": ["fig:hol-table-of-fillings"], "sha256": "14f58ad6e472a9803e072369ef45237ba6efac78da33e2cc4a6bd02fc24db7ee", "kind": "drawing", "alt": "A table. The rows say which holes are filled, the columns are the cubic stack and the hexagonal stack. All large holes: NaCl and NiAs. Every second floor of large holes: CdCl2 and CdI2. Two thirds of the large holes: only the hexagonal stack, Al2O3. Half of the small holes: sphalerite and wurtzite. All small holes: CaF2 and Li2O in the cubic stack, a cross in the hexagonal one. Under the table: CsCl is no close packing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

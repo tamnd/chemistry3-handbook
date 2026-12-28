@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
-<!-- figure m2-04-rutile-chains from figs/M2/m2-04-links.py, function chains; no label -->
-<metadata id="m3-figure">{"name": "m2-04-rutile-chains", "source": "figs/M2/m2-04-links.py", "function": "chains", "labels": [], "sha256": "62db930de415247932bd7711feca5b2c361d11a64f03942ac6c8547db1cb0d8a", "kind": "structure", "alt": "Left: four octahedra on top of each other, each shares an edge with the next, and the titanium ions are 296 picometres apart. Middle: five such chains side by side in two colours, linked at corners. Right: the same crystal from above, each chain is seen from its end, and each chain touches four chains of the other colour at corners."}</metadata>
+<!-- figure m2-04-rutile-chains from figs/M2/m2-04-links.py, function chains; fig:hol-rutile-chains -->
+<metadata id="m3-figure">{"name": "m2-04-rutile-chains", "source": "figs/M2/m2-04-links.py", "function": "chains", "labels": ["fig:hol-rutile-chains"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "structure", "alt": "Left: four octahedra on top of each other, each shares an edge with the next, and the titanium ions are 296 picometres apart. Middle: five such chains side by side in two colours, linked at corners. Right: the same crystal from above, each chain is seen from its end, and each chain touches four chains of the other colour at corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-04-five-thousand-oxides from figs/M2/m2-04-ions.py, function oxides; no label -->
-<metadata id="m3-figure">{"name": "m2-04-five-thousand-oxides", "source": "figs/M2/m2-04-ions.py", "function": "oxides", "labels": [], "sha256": "24d34e4c204c5c0779e54afb693a26c2d8f69cac421c31d8bb8d587e795d9069", "kind": "graph", "alt": "Five bars. Rule 1, the ratio of the radii gives the number of neighbours: 66 percent. Rule 2, each oxygen gets its charge from its neighbours: about 20. Rule 4, ions with a high charge share nothing: 60. Rule 5, few kinds of surroundings: about 70. Rules 2 to 5 at once: 13 percent."}</metadata>
+<!-- figure m2-04-five-thousand-oxides from figs/M2/m2-04-ions.py, function oxides; fig:hol-five-thousand-oxides -->
+<metadata id="m3-figure">{"name": "m2-04-five-thousand-oxides", "source": "figs/M2/m2-04-ions.py", "function": "oxides", "labels": ["fig:hol-five-thousand-oxides"], "sha256": "b369db634dfc2250b1aefe2a23c4a70b2b1fe114919dd6b84e2ed90171f1ecec", "kind": "graph", "alt": "Five bars. Rule 1, the ratio of the radii gives the number of neighbours: 66 percent. Rule 2, each oxygen gets its charge from its neighbours: about 20. Rule 4, ions with a high charge share nothing: 60. Rule 5, few kinds of surroundings: about 70. Rules 2 to 5 at once: 13 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

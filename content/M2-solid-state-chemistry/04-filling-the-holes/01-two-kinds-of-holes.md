@@ -2,7 +2,7 @@
 title: Two kinds of holes
 ---
 
-A quarter of a close packing is empty (@eq:ccp-seventy-four). This empty space is not one large cave. It is cut into many small rooms, and there are only two sorts of them.
+A quarter of a close packing is empty (see @eq:ccp-seventy-four). This empty space is not one large cave. It is cut into many small rooms, and there are only two sorts of them.
 
 ## Four balls or six {#sec:hol-four-or-six}
 

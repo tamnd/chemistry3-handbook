@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-04-error-holes-of-the-cell from figs/M2/m2-04-holes.py, function wrong_count; no label -->
-<metadata id="m3-figure">{"name": "m2-04-error-holes-of-the-cell", "source": "figs/M2/m2-04-holes.py", "function": "wrong_count", "labels": [], "sha256": "e9f69368ede00a9d2d35d4a822c46af97c01d020bf935352735ef6a86eaabbc9", "kind": "drawing", "alt": "Two cubes with the same large holes. Left with a red cross: all rings are counted, 13 holes for 4 balls. Right with a green hook: the ring in the middle counts one, each ring on an edge counts a quarter, 4 holes for 4 balls."}</metadata>
+<!-- figure m2-04-error-holes-of-the-cell from figs/M2/m2-04-holes.py, function wrong_count; fig:hol-error-holes-of-the-cell -->
+<metadata id="m3-figure">{"name": "m2-04-error-holes-of-the-cell", "source": "figs/M2/m2-04-holes.py", "function": "wrong_count", "labels": ["fig:hol-error-holes-of-the-cell"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "drawing", "alt": "Two cubes with the same large holes. Left with a red cross: all rings are counted, 13 holes for 4 balls. Right with a green hook: the ring in the middle counts one, each ring on an edge counts a quarter, 4 holes for 4 balls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

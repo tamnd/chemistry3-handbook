@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-04-check-name-the-type from figs/M2/m2-04-fillings.py, function name_type; no label -->
-<metadata id="m3-figure">{"name": "m2-04-check-name-the-type", "source": "figs/M2/m2-04-fillings.py", "function": "name_type", "labels": [], "sha256": "eca6004c0c55163b2d72b42da1da3283c5194171a86785a3b8aee87a48540f8b", "kind": "crystal", "alt": "Four stacks from the side, named 1 to 4. Stack 1: letters A B C A, two filled small holes in each floor for each ball. Stack 2: A B A B, large holes filled in the first and the third floor, the second floor empty. Stack 3: A B C A, small holes filled over each lower ball. Stack 4: A B A B, large holes filled in each floor."}</metadata>
+<!-- figure m2-04-check-name-the-type from figs/M2/m2-04-fillings.py, function name_type; fig:hol-check-name-the-type -->
+<metadata id="m3-figure">{"name": "m2-04-check-name-the-type", "source": "figs/M2/m2-04-fillings.py", "function": "name_type", "labels": ["fig:hol-check-name-the-type"], "sha256": "14f58ad6e472a9803e072369ef45237ba6efac78da33e2cc4a6bd02fc24db7ee", "kind": "crystal", "alt": "Four stacks from the side, named 1 to 4. Stack 1: letters A B C A, two filled small holes in each floor for each ball. Stack 2: A B A B, large holes filled in the first and the third floor, the second floor empty. Stack 3: A B C A, small holes filled over each lower ball. Stack 4: A B A B, large holes filled in each floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

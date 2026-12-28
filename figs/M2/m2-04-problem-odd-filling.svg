@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure m2-04-problem-odd-filling from figs/M2/m2-04-end.py, function odd; no label -->
-<metadata id="m3-figure">{"name": "m2-04-problem-odd-filling", "source": "figs/M2/m2-04-end.py", "function": "odd", "labels": [], "sha256": "d043ce1166f3728df461991e8142dca90588bace1c36933750365d093f2a1053", "kind": "crystal", "alt": "Three cubes with the same stack of grey balls at the corners and in the middle of the faces. Cube 1: orange balls in all eight small holes. Cube 2: orange balls in four small holes, two low and two high, none above another. Cube 3: orange balls in the four lower small holes, the four upper ones are empty."}</metadata>
+<!-- figure m2-04-problem-odd-filling from figs/M2/m2-04-end.py, function odd; fig:hol-problem-odd-filling -->
+<metadata id="m3-figure">{"name": "m2-04-problem-odd-filling", "source": "figs/M2/m2-04-end.py", "function": "odd", "labels": ["fig:hol-problem-odd-filling"], "sha256": "91fcc88ae88e95049b9b73908b1431011289cbaaed6f1269ba256628d29a1f0c", "kind": "crystal", "alt": "Three cubes with the same stack of grey balls at the corners and in the middle of the faces. Cube 1: orange balls in all eight small holes. Cube 2: orange balls in four small holes, two low and two high, none above another. Cube 3: orange balls in the four lower small holes, the four upper ones are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

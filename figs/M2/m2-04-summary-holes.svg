@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure m2-04-summary-holes from figs/M2/m2-04-end.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-04-summary-holes", "source": "figs/M2/m2-04-end.py", "function": "summary", "labels": [], "sha256": "f3faa0048ec041b66ce6641b2d9ecdd487b71e63e650b9e577afe7be4910382f", "kind": "drawing", "alt": "Four pictures in a row, linked by arrows. A stack of balls; the stack with a filled hole; the filling as octahedra; and the name: all large holes of a cubic stack, NaCl."}</metadata>
+<!-- figure m2-04-summary-holes from figs/M2/m2-04-end.py, function summary; fig:hol-summary-holes -->
+<metadata id="m3-figure">{"name": "m2-04-summary-holes", "source": "figs/M2/m2-04-end.py", "function": "summary", "labels": ["fig:hol-summary-holes"], "sha256": "91fcc88ae88e95049b9b73908b1431011289cbaaed6f1269ba256628d29a1f0c", "kind": "drawing", "alt": "Four cubes in a row. The first has only the grey balls of a cubic stack. In the second the large holes are marked with dashed rings. In the third they are filled. In the fourth four of the filled holes are drawn as octahedra that share edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

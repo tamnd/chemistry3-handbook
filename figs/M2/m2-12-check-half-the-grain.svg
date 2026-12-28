@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.61pt" height="205.27pt" viewBox="0 0 281.61 205.27">
 <!-- figure m2-12-check-half-the-grain from figs/M2/m2-12-check-half-the-grain.py, function half; fig:mks-check-half -->
-<metadata id="m3-figure">{"name": "m2-12-check-half-the-grain", "source": "figs/M2/m2-12-check-half-the-grain.py", "function": "half", "labels": ["fig:mks-check-half"], "sha256": "5180fbe32d97be82d014c8e67bd79658efd258a19962d27be9a090864e8a065f", "kind": "graph", "alt": "A graph of the time in hours against the grain in micrometres. A known point stands at 10 micrometres and 14 hours. At 5 micrometres there are three marks: a at 7 hours, b at 3.5 hours and c at 1.75 hours."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-check-half-the-grain", "source": "figs/M2/m2-12-check-half-the-grain.py", "function": "half", "labels": ["fig:mks-check-half"], "sha256": "35e7d1b239304fbce73ffcf38c7739af453ea2ff706d8897efa2c6ba1b2f3e02", "kind": "graph", "alt": "A graph of the time in hours against the grain in micrometres. A known point stands at 10 micrometres and 14 hours. At 5 micrometres there are three marks: a at 7 hours, b at 3.5 hours and c at 1.75 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

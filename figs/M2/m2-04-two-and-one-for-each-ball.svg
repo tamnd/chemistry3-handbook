@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-04-two-and-one-for-each-ball from figs/M2/m2-04-holes.py, function two_and_one; no label -->
-<metadata id="m3-figure">{"name": "m2-04-two-and-one-for-each-ball", "source": "figs/M2/m2-04-holes.py", "function": "two_and_one", "labels": [], "sha256": "e9f69368ede00a9d2d35d4a822c46af97c01d020bf935352735ef6a86eaabbc9", "kind": "crystal", "alt": "Left: one dark blue ball with three violet balls above it and three grey balls below it. One small hole lies straight above the ball, one straight below it, and one large hole beside it, half a layer higher. Right: a stack of five layers from the side. A line runs round one ball and its three holes, and the same line fits round each other ball."}</metadata>
+<!-- figure m2-04-two-and-one-for-each-ball from figs/M2/m2-04-holes.py, function two_and_one; fig:hol-two-and-one-for-each-ball -->
+<metadata id="m3-figure">{"name": "m2-04-two-and-one-for-each-ball", "source": "figs/M2/m2-04-holes.py", "function": "two_and_one", "labels": ["fig:hol-two-and-one-for-each-ball"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "crystal", "alt": "Left: one dark blue ball with three violet balls above it and three grey balls below it. One small hole lies straight above the ball, one straight below it, and one large hole beside it, half a layer higher. Right: a stack of five layers from the side. A line runs round one ball and its three holes, and the same line fits round each other ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

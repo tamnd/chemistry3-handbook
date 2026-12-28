@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure m2-04-fluorite-and-its-mirror from figs/M2/m2-04-fillings.py, function mirror; no label -->
-<metadata id="m3-figure">{"name": "m2-04-fluorite-and-its-mirror", "source": "figs/M2/m2-04-fillings.py", "function": "mirror", "labels": [], "sha256": "ce65de4fb38ab1e67767efe164441ca1ae50a859db04c97ea91780462cabc35c", "kind": "crystal", "alt": "Two cubes with the same places. Left calcium fluoride: calcium on corners and faces, eight fluoride ions inside. Right lithium oxide: oxide on corners and faces, eight lithium ions inside."}</metadata>
+<!-- figure m2-04-fluorite-and-its-mirror from figs/M2/m2-04-fillings.py, function mirror; fig:hol-fluorite-and-its-mirror -->
+<metadata id="m3-figure">{"name": "m2-04-fluorite-and-its-mirror", "source": "figs/M2/m2-04-fillings.py", "function": "mirror", "labels": ["fig:hol-fluorite-and-its-mirror"], "sha256": "14f58ad6e472a9803e072369ef45237ba6efac78da33e2cc4a6bd02fc24db7ee", "kind": "crystal", "alt": "Two cubes with the same places. Left calcium fluoride: calcium on corners and faces, eight fluoride ions inside. Right lithium oxide: oxide on corners and faces, eight lithium ions inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

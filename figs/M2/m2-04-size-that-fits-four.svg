@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure m2-04-size-that-fits-four from figs/M2/m2-04-holes.py, function fits_four; no label -->
-<metadata id="m3-figure">{"name": "m2-04-size-that-fits-four", "source": "figs/M2/m2-04-holes.py", "function": "fits_four", "labels": [], "sha256": "f36d9cbc00ae32253394505d97cffb76ee305bc2974eb026299f4020a7aba957", "kind": "drawing", "alt": "Left: a cube with balls at four of its eight corners, so that no two of them are joined by an edge. The hole is in the middle. Right: the upright cut through two of the balls. Two circles of the radius r touch at the top. A small circle of the radius x sits in the middle below them. A triangle has the short sides r and r divided by the root of 2, and the long side r + x."}</metadata>
+<!-- figure m2-04-size-that-fits-four from figs/M2/m2-04-holes.py, function fits_four; fig:hol-size-that-fits-four -->
+<metadata id="m3-figure">{"name": "m2-04-size-that-fits-four", "source": "figs/M2/m2-04-holes.py", "function": "fits_four", "labels": ["fig:hol-size-that-fits-four"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "drawing", "alt": "Left: a cube with balls at four of its eight corners, so that no two of them are joined by an edge. The hole is in the middle. Right: the upright cut through two of the balls. Two circles of the radius r touch at the top. A small circle of the radius x sits in the middle below them. A triangle has the short sides r and r divided by the root of 2, and the long side r + x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

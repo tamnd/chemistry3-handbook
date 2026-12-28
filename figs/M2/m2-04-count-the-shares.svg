@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-04-count-the-shares from figs/M2/m2-04-links.py, function count; no label -->
-<metadata id="m3-figure">{"name": "m2-04-count-the-shares", "source": "figs/M2/m2-04-links.py", "function": "count", "labels": [], "sha256": "30b551b01e56d654364961f3c6324f05601945616a90487bb5ff095b9a539135", "kind": "structure", "alt": "Three octahedra with a number at each corner, the number of octahedra that own this corner. Rhenium trioxide: 2 at each corner, so 6 times one half is 3 oxygen ions. Rutile: 3 at each corner, 6 thirds are 2. Rock salt: 6 at each corner, 6 sixths are 1."}</metadata>
+<!-- figure m2-04-count-the-shares from figs/M2/m2-04-links.py, function count; fig:hol-count-the-shares -->
+<metadata id="m3-figure">{"name": "m2-04-count-the-shares", "source": "figs/M2/m2-04-links.py", "function": "count", "labels": ["fig:hol-count-the-shares"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "structure", "alt": "Three octahedra with a number at each corner, the number of octahedra that own this corner. Rhenium trioxide: 2 at each corner, so 6 times one half is 3 oxygen ions. Rutile: 3 at each corner, 6 thirds are 2. Rock salt: 6 at each corner, 6 sixths are 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure m2-04-holes-of-the-cube from figs/M2/m2-04-holes.py, function cube_holes; no label -->
-<metadata id="m3-figure">{"name": "m2-04-holes-of-the-cube", "source": "figs/M2/m2-04-holes.py", "function": "cube_holes", "labels": [], "sha256": "e9f69368ede00a9d2d35d4a822c46af97c01d020bf935352735ef6a86eaabbc9", "kind": "crystal", "alt": "Two cubes with balls at the corners and in the middle of the faces. Left: large holes in the middle of the cube and in the middle of each of the twelve edges, 1 and 12 quarters make 4. Right: eight small holes, one in the middle of each eighth of the cube."}</metadata>
+<!-- figure m2-04-holes-of-the-cube from figs/M2/m2-04-holes.py, function cube_holes; fig:hol-holes-of-the-cube -->
+<metadata id="m3-figure">{"name": "m2-04-holes-of-the-cube", "source": "figs/M2/m2-04-holes.py", "function": "cube_holes", "labels": ["fig:hol-holes-of-the-cube"], "sha256": "e9638f8b4a6f4cf5b006b406e81e8d5ad9b3b8e1f5c7aa23ec04c3df35889ce9", "kind": "crystal", "alt": "Two cubes with balls at the corners and in the middle of the faces. Left: large holes in the middle of the cube and in the middle of each of the twelve edges, 1 and 12 quarters make 4. Right: eight small holes, one in the middle of each eighth of the cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

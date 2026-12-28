@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure m2-04-soft-and-hard-ions from figs/M2/m2-04-ions.py, function soft; no label -->
-<metadata id="m3-figure">{"name": "m2-04-soft-and-hard-ions", "source": "figs/M2/m2-04-ions.py", "function": "soft", "labels": [], "sha256": "20aab9f5ae97266b91ca0529c9746379ac25288286091a8ac3af4de98596170e", "kind": "particles", "alt": "Left: a potassium ion and an iodide ion as two round balls that touch, measured 353 picometres, sum of radii 358. Right: a silver ion and an iodide ion, 282 picometres where the sum is 320. The two clouds overlap and the cloud of iodide is drawn out towards silver."}</metadata>
+<!-- figure m2-04-soft-and-hard-ions from figs/M2/m2-04-ions.py, function soft; fig:hol-soft-and-hard-ions -->
+<metadata id="m3-figure">{"name": "m2-04-soft-and-hard-ions", "source": "figs/M2/m2-04-ions.py", "function": "soft", "labels": ["fig:hol-soft-and-hard-ions"], "sha256": "b369db634dfc2250b1aefe2a23c4a70b2b1fe114919dd6b84e2ed90171f1ecec", "kind": "particles", "alt": "Left: a potassium ion and an iodide ion as two round balls that touch, measured 353 picometres, sum of radii 358. Right: a silver ion and an iodide ion, 282 picometres where the sum is 320. The two clouds overlap and the cloud of iodide is drawn out towards silver."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

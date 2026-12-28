@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure m2-04-lab-line-of-radii from figs/M2/m2-04-ions.py, function radii_line; no label -->
-<metadata id="m3-figure">{"name": "m2-04-lab-line-of-radii", "source": "figs/M2/m2-04-ions.py", "function": "radii_line", "labels": [], "sha256": "20aab9f5ae97266b91ca0529c9746379ac25288286091a8ac3af4de98596170e", "kind": "graph", "alt": "Fifteen points: the sum of the radii to the right, the measured distance upwards, both from 180 to 380 picometres. A slanted line shows where both are equal. Ten points of oxides, fluorides, chlorides and potassium iodide lie close to the line. Zinc sulfide, cadmium sulfide, silver bromide, cadmium iodide and silver iodide lie below it, silver iodide farthest."}</metadata>
+<!-- figure m2-04-lab-line-of-radii from figs/M2/m2-04-ions.py, function radii_line; fig:hol-lab-line-of-radii -->
+<metadata id="m3-figure">{"name": "m2-04-lab-line-of-radii", "source": "figs/M2/m2-04-ions.py", "function": "radii_line", "labels": ["fig:hol-lab-line-of-radii"], "sha256": "b369db634dfc2250b1aefe2a23c4a70b2b1fe114919dd6b84e2ed90171f1ecec", "kind": "graph", "alt": "Fifteen points: the sum of the radii to the right, the measured distance upwards, both from 180 to 380 picometres. A slanted line shows where both are equal. Ten points of oxides, fluorides, chlorides and potassium iodide lie close to the line. Zinc sulfide, cadmium sulfide, silver bromide, cadmium iodide and silver iodide lie below it, silver iodide farthest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

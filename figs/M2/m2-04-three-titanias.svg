@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure m2-04-three-titanias from figs/M2/m2-04-links.py, function titanias; no label -->
-<metadata id="m3-figure">{"name": "m2-04-three-titanias", "source": "figs/M2/m2-04-links.py", "function": "titanias", "labels": [], "sha256": "62db930de415247932bd7711feca5b2c361d11a64f03942ac6c8547db1cb0d8a", "kind": "structure", "alt": "One octahedron of titanium dioxide in blue with all octahedra that share an edge with it, and the shared edges in red. In rutile two neighbours, above and below, in a straight chain. In brookite three. In anatase four."}</metadata>
+<!-- figure m2-04-three-titanias from figs/M2/m2-04-links.py, function titanias; fig:hol-three-titanias -->
+<metadata id="m3-figure">{"name": "m2-04-three-titanias", "source": "figs/M2/m2-04-links.py", "function": "titanias", "labels": ["fig:hol-three-titanias"], "sha256": "5675f88ee594da0fda98964b1a75680c9ff85f4691785410ec74ab524d636cc1", "kind": "structure", "alt": "One octahedron of titanium dioxide in blue with all octahedra that share an edge with it, and the shared edges in red. In rutile two neighbours, above and below, in a straight chain. In brookite three. In anatase four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

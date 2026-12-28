@@ -44,7 +44,7 @@ The answers: A gives the hexagonal stack and C the cubic one. Along the diagonal
 
 > **Stacks and letters.** A packed layer has two sets of hollows, and only one of them can be used by the next layer. A B A B is the hexagonal close packing, A B C A B C the cubic one (@def:ccp-stacking). The cubic one contains a cube with balls at its corners and in the middle of its faces.
 
-> **Distance in a cube.** Subtract the coordinates, multiply by the edge, and use Pythagoras: $a\sqrt{x^2+y^2+z^2}$ (@eq:cub-length).
+> **Distance in a cube.** Subtract the coordinates, multiply by the edge, and use Pythagoras: $a\sqrt{x^2+y^2+z^2}$ (see @eq:cub-length).
 
 > **Shares.** An atom inside a cell counts 1, in a face $\frac12$, on an edge $\frac14$, at a corner $\frac18$.
 

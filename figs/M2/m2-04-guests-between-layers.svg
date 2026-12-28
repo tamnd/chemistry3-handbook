@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure m2-04-guests-between-layers from figs/M2/m2-04-layers.py, function guests; no label -->
-<metadata id="m3-figure">{"name": "m2-04-guests-between-layers", "source": "figs/M2/m2-04-layers.py", "function": "guests", "labels": [], "sha256": "dc81b4812d25fbac0ce1344dccb078cb4dcba5776ad890cf7628a227041ab3f9", "kind": "crystal", "alt": "Three stacks of two sandwiches of large balls. Left: the floor between the sandwiches is empty. Middle: small guests sit in the holes of this floor, and the stack is as high as before. Right: larger guests have pushed the two sandwiches apart, the stack is higher."}</metadata>
+<!-- figure m2-04-guests-between-layers from figs/M2/m2-04-layers.py, function guests; fig:hol-guests-between-layers -->
+<metadata id="m3-figure">{"name": "m2-04-guests-between-layers", "source": "figs/M2/m2-04-layers.py", "function": "guests", "labels": ["fig:hol-guests-between-layers"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "crystal", "alt": "Three stacks of two sandwiches of large balls. Left: the floor between the sandwiches is empty. Middle: small guests sit in the holes of this floor, and the stack is as high as before. Right: larger guests have pushed the two sandwiches apart, the stack is higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

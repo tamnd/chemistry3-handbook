@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure m2-04-limits-on-a-line from figs/M2/m2-04-ions.py, function limits; no label -->
-<metadata id="m3-figure">{"name": "m2-04-limits-on-a-line", "source": "figs/M2/m2-04-ions.py", "function": "limits", "labels": [], "sha256": "20aab9f5ae97266b91ca0529c9746379ac25288286091a8ac3af4de98596170e", "kind": "graph", "alt": "Ten salts in ten rows, each with a dot at its ratio of radii on a line from 0.1 to 1. Upright lines at 0.155, 0.225, 0.414 and 0.732 cut the picture in fields for 3, 4, 6 and 8 neighbours. Seven dots lie in the field of their true number: ZnS, TiO2, MgO, NaCl, CaO, CaF2 and CsCl. Three do not: AgI, KCl and KF."}</metadata>
+<!-- figure m2-04-limits-on-a-line from figs/M2/m2-04-ions.py, function limits; fig:hol-limits-on-a-line -->
+<metadata id="m3-figure">{"name": "m2-04-limits-on-a-line", "source": "figs/M2/m2-04-ions.py", "function": "limits", "labels": ["fig:hol-limits-on-a-line"], "sha256": "b369db634dfc2250b1aefe2a23c4a70b2b1fe114919dd6b84e2ed90171f1ecec", "kind": "graph", "alt": "Ten salts in ten rows, each with a dot at its ratio of radii on a line from 0.1 to 1. Upright lines at 0.155, 0.225, 0.414 and 0.732 cut the picture in fields for 3, 4, 6 and 8 neighbours. Seven dots lie in the field of their true number: ZnS, TiO2, MgO, NaCl, CaO, CaF2 and CsCl. Three do not: AgI, KCl and KF."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

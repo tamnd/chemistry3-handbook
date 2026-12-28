@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-04-salt-and-nickel-arsenide from figs/M2/m2-04-fillings.py, function salt_nias; no label -->
-<metadata id="m3-figure">{"name": "m2-04-salt-and-nickel-arsenide", "source": "figs/M2/m2-04-fillings.py", "function": "salt_nias", "labels": [], "sha256": "ce65de4fb38ab1e67767efe164441ca1ae50a859db04c97ea91780462cabc35c", "kind": "crystal", "alt": "Left: the cubic stack A B C A with all large holes filled, seen from the side. The filled holes of neighbouring floors stand in different columns. Right: the hexagonal stack A B A B with all large holes filled. All filled holes stand in one column, straight above each other. Beside each stack two octahedra: in salt they share an edge, in nickel arsenide a face."}</metadata>
+<!-- figure m2-04-salt-and-nickel-arsenide from figs/M2/m2-04-fillings.py, function salt_nias; fig:hol-salt-and-nickel-arsenide -->
+<metadata id="m3-figure">{"name": "m2-04-salt-and-nickel-arsenide", "source": "figs/M2/m2-04-fillings.py", "function": "salt_nias", "labels": ["fig:hol-salt-and-nickel-arsenide"], "sha256": "14f58ad6e472a9803e072369ef45237ba6efac78da33e2cc4a6bd02fc24db7ee", "kind": "crystal", "alt": "Left: the cubic stack A B C A with all large holes filled, seen from the side. The filled holes of neighbouring floors stand in different columns. Right: the hexagonal stack A B A B with all large holes filled. All filled holes stand in one column, straight above each other. Beside each stack two octahedra: in salt they share an edge, in nickel arsenide a face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

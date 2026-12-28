@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure m2-04-sandwich-of-iodide from figs/M2/m2-04-layers.py, function sandwich; no label -->
-<metadata id="m3-figure">{"name": "m2-04-sandwich-of-iodide", "source": "figs/M2/m2-04-layers.py", "function": "sandwich", "labels": [], "sha256": "3601da7767d19f70472bbe2b65c4f75ffa03d9dadea1ee588249e68ef825cd06", "kind": "crystal", "alt": "Left: cadmium iodide from the side. Rows of large iodide balls, small cadmium balls fill the first and the third floor, the second floor is empty. Right: the same crystal as two flat sheets of linked octahedra, one above the other, with a free gap between them."}</metadata>
+<!-- figure m2-04-sandwich-of-iodide from figs/M2/m2-04-layers.py, function sandwich; fig:hol-sandwich-of-iodide -->
+<metadata id="m3-figure">{"name": "m2-04-sandwich-of-iodide", "source": "figs/M2/m2-04-layers.py", "function": "sandwich", "labels": ["fig:hol-sandwich-of-iodide"], "sha256": "48d42b0448038d4d8dbd4162111017a506d6a359c6f300032cefe58c23203658", "kind": "crystal", "alt": "Left: cadmium iodide from the side. Rows of large iodide balls, small cadmium balls fill the first and the third floor, the second floor is empty. Right: the same crystal as two flat sheets of linked octahedra, one above the other, with a free gap between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
