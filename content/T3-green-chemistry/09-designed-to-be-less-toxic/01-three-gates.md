@@ -8,7 +8,9 @@ Harm from a molecule is not one event. It is a chain of three, and the chain bre
 The three gates in a row. A molecule does harm only if it passes the first *and* the second *and* the third. Close any one gate, and the molecule is quiet, even when it has not changed. A drawing.
 :::
 
-That word is the whole idea of designing for less harm. You do not have to make a molecule's poison weaker. You can leave the poison exactly as strong as it is and shut one of the gates in front of it. The colour in the drink at the start of the chapter still carried whatever it carried. Its maker shut the second gate, uptake, by tying the colour to a chain too large to cross the wall of the gut. The harm never began, because the molecule never got in.
+The picture has a limit, and it matters for safety. It is about harm that a molecule does *inside* the body. Some harm is done at the surface, with nothing taken up at all: a strong acid burns the skin or the eye that it touches, and a fine dust can harm the lung in which it settles, however large its molecules are. Against such harm the gate of uptake is no help. There only *reach* protects, or a molecule that no longer does this.
+
+That small *and* is the whole idea of designing for less harm. You do not have to make a molecule's poison weaker. You can leave the poison exactly as strong as it is and shut one of the gates in front of it. The colour in the drink at the start of the chapter still carried whatever it carried. Its maker shut the second gate, uptake, by tying the colour to a chain too large to cross the wall of the gut. The harm never began, because the molecule never got in.
 
 ## The first gate: reach {#sec:dlt-reach}
 
@@ -45,7 +47,7 @@ A warning before the warnings: this book does not run the chain the other way. I
 When you read that a new molecule is "milder", the first question is: which gate? The three are not the same kind of claim, and they fail in different ways.
 
 - Close *reach*, and the molecule is as dangerous as ever to anyone who does meet it, a worker in the factory, a fish downstream. You have moved the exposure, not removed the hazard.
-- Close *uptake*, and you lean on size and the octanol-water ratio. A cut, a solvent, or a hot day can change skin and open the gate again.
+- Close *uptake*, and you lean on size and the octanol-water ratio. A cut, a solvent, or a hot day can change skin and open the gate again. And a harm done at the surface, such as a burn, never needed this gate.
 - Close *act*, and you lean on a guess about shape that may be wrong, as the next section shows.
 
 ::: figure fig:dlt-check-which-gate {fig=t3-09-check-which-gate width=1}

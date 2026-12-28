@@ -53,7 +53,7 @@ Turn the same thousand the other way and the news is good. The test calls $720 +
 Set how often the test finds harm, how often it clears the harmless, and how rare harm is, and read the two worths. Of every hundred it calls harmful, how many are truly harmful; of every hundred it calls safe, how many are truly safe. The book's setting is finds 80, clears 80, one harmful in ten, where a yes is worth 31 and a no is worth 97.
 :::
 
-So the honest use of a weak test is backwards from what you would guess. Its *no* can be trusted and used to set molecules aside; its *yes* only marks a molecule for a closer look. A screen that clears a molecule has told you something; a screen that flags one has mostly told you to keep reading.
+So the honest use of a weak test is backwards from what you would guess. Its *no* is the stronger half: it can set molecules aside for now, though about three in a hundred of those are harmful all the same. Its *yes* only marks a molecule for a closer look. A screen that clears a molecule has told you something; a screen that flags one has mostly told you to keep reading.
 
 ## You cannot make both finds and clears high with one mark
 

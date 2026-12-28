@@ -6,7 +6,7 @@ title: Answers
 
 ::: answer chk:dlt-three-gates
 1. The reach gate. The solvent is the same liquid, but it no longer leaves the paint for the room air, so less of it reaches a person.
-2. The uptake gate. If the heavier molecule truly crosses neither skin nor gut, then swallowing a large amount still does little, because almost none is taken up. The one caveat: it must not break in the gut into small pieces that *can* be taken up.
+2. The uptake gate. If the heavier molecule truly crosses neither skin nor gut, almost none of it is taken up, and that is all the change promises. It does not say that a large amount may be swallowed. The molecule can break in the gut into small pieces that *are* taken up, a lighter part of the batch can still cross, and a substance can harm the mouth, the throat or the gut itself without any uptake.
 3. None of them. "Natural" is a story about where a thing comes from, not a property of reach, uptake or act (@sec:hzx-property-or-story, @mis:dlt-natural-mild). A natural molecule can be small, well taken up and strongly acting.
 :::
 

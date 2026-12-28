@@ -8,8 +8,8 @@ To make a molecule less harmful you work on one of three gates, and to tell whet
 On the left, design: three gates, reach, uptake and act, and shutting any one of them keeps harm from following. On the right, judgement: one test, which finds some harm and clears some safety and never gives a verdict.
 :::
 
-- *Harm needs three things, so you can stop it three ways.* It must reach the body (@sec:dlt-reach), be taken up (@sec:dlt-uptake) and act (@sec:dlt-act). Shut any one gate and no harm follows.
-- *One gate shut is enough.* You do not have to close all three; the cheapest or surest gate will do.
+- *Harm needs three things, so you can stop it three ways.* It must reach the body (@sec:dlt-reach), be taken up (@sec:dlt-uptake) and act (@sec:dlt-act). Shut any one gate and this harm does not follow. A harm done at the surface, such as a burn or a dust in the lung, needs no uptake: there only reach protects.
+- *One gate shut is enough, if it stays shut.* You do not have to close all three. Take the surest one, and ask what could open it again.
 - *"Natural" names no gate.* Where a molecule comes from tells you nothing about reach, uptake or act (@mis:dlt-natural-mild).
 - *A flagged shape is a question, not a verdict.* A structural alert says "ask", never "harmful" (@def:dlt-structural-alert).
 - *A clean sheet is not safety.* No known flag means only that no listed way was found (@sec:dlt-which-gate).
@@ -25,7 +25,7 @@ On the left, design: three gates, reach, uptake and act, and shutting any one of
 
 | Formula | Meaning | Where |
 | ------------------------------------------- | -------------------------------------------------- | --------------------- |
-| three gates: reach, uptake, act | shut any one and no harm follows | @sec:dlt-reach |
+| three gates: reach, uptake, act | shut any one and no harm inside the body follows | @sec:dlt-reach |
 | $\dfrac{fs}{fs+(1-c)(1-s)}$ | what a yes is worth, with finds $f$, clears $c$, harm share $s$ | @eq:dlt-value-of-a-yes |
 | $s^\star=\dfrac{1-c}{f+1-c}$ | the harm share below which a yes is worth less than a coin | @sec:dlt-worth |
 | finds $\times$ finds | share caught by two independent tests, both must flag | @fig:dlt-two-in-a-row |
