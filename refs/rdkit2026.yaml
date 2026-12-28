@@ -1,0 +1,11 @@
+key: rdkit2026
+type: web
+title: "RDKit: Open-source cheminformatics, licence file"
+publisher: RDKit
+year: 2026
+url: https://github.com/rdkit/rdkit/blob/master/license.txt
+accessed: 2026-12-28
+open: true
+note: "BSD 3-Clause License. The program builds shapes of molecules from a written structure."
+uses:
+  Q2/01: "The licence of a program that the box on installing names."

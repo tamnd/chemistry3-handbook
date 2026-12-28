@@ -1,0 +1,100 @@
+---
+title: Every question is a difference
+---
+
+One total energy says nothing that a chemist asks. Two of them can say a great deal, if they were made in the same way. In this section you learn to find the two calculations behind a question, and to see when a difference is no answer.
+
+## Find the two runs {#sec:pln-two-runs}
+
+Think of questions that people bring to a chemist. Which shape does this molecule have more often? Does this reaction give heat? Does it get easier with a methyl group here? Is it stronger in water than in the gas? They look different, and each one has two sides.
+
+::: figure fig:pln-question-as-difference {fig=q2-01-question-as-a-difference width=1}
+Four questions and their two sides. One shape and another, before and after, without and with, here and there.
+:::
+
+::: law law:pln-difference (A question is a difference) {lean="none: a rule of good practice and no statement of mathematics"}
+A question of chemistry asks for a difference between two numbers. The two numbers must be made in the same way: the same method, the same functions, the same settings, and the same atoms and electrons on both sides.
+:::
+
+We take two questions about ethanol through the whole chapter. Here it is only nine nuclei on paper.
+
+**Question 1.** *Ethanol and dimethyl ether have the same formula, $\ce{C2H6O}$. Which of the two lies lower, and by how much?* You met this pair in S14 (@sec:shr-one-formula-two-molecules). Dimethyl ether is a gas that catches fire easily [@cameodimethylether2026]. The two runs are one molecule of each.
+
+**Question 2.** *The O–H group of ethanol can point away from the carbon chain, or it can be bent to the side. Which shape lies lower, and by how much?* The two runs are the same molecule in two shapes.
+
+Both questions have a measured answer. From the heats of formation of the two gases, dimethyl ether lies 49.9 ± 2.1 kJ/mol above ethanol at 25 °C [@nistethanolgas2026; @nistdimethylether2026]. And from the light that the gas takes up, the bent shape of ethanol lies about 0.5 kJ/mol above the straight one [@nandi2022]. A large gap and a tiny one, for the same nine atoms. Remember these two, because @sec:pln-four-is-enough turns them into a lesson.
+
+## What cancels {#sec:pln-what-cancels}
+
+Now the runs. We computed all three molecules with two methods in eight sets of functions, always at the same three shapes. Here is a part of the table.
+
+| Method | Set | Straight ethanol, $E$ in $E_\mathrm{h}$ | Ether − ethanol, kJ/mol | Bent − straight, kJ/mol |
+| --- | --- | --- | --- | --- |
+{{ROWS}}
+
+::: figure fig:pln-what-cancels {fig=q2-01-what-cancels width=1}
+Ethanol and dimethyl ether by Hartree-Fock in eight sets of functions. Left, the two total energies, each counted from the lowest one of the graph. They fall by {{FALL}} kJ/mol and stay side by side. Right, the difference of the two, on a scale that is {{ZOOM}} times finer.
+:::
+
+Read the third column from top to bottom. {{READ3}} Now read the fourth column. {{READ4}} How can this be?
+
+The error of a total energy sits mostly near the nuclei. There the electrons are fast and close together, and a small set of functions describes them badly. But it describes them *equally* badly in both molecules, because both have the same two carbon atoms and the same oxygen atom. In the difference this part falls out. What stays is the part of the error that the two molecules do not share, and it is a hundred times smaller.
+
+This is the captain on the ship again. The scale for ships may be wrong by ten tonnes. If it is wrong by the same ten tonnes both times, the captain still gets his 70 kg.
+
+The rule has a price, and it stands in the words "in the same way". Take ethanol from one line of the table and ether from another one (@fig:pln-apples).
+
+::: figure fig:pln-apples {fig=q2-01-apples-and-pears width=1}
+Two numbers from two lines of the table. Nothing cancels, and the difference is a fact about the two sets of functions and not about the two molecules.
+:::
+
+{{APPLES}} This looks absurd, and with such a size you would notice it. The dangerous case is the small one: a paper that takes one number from its own program and the other from a table of somebody else, with "almost the same" settings. Then the difference is wrong by 5 or 20 kJ/mol, and nothing in the number tells you.
+
+## The atoms must balance {#sec:pln-balance}
+
+Your friend writes again. "I have also computed ethanol. It has {{ETOH}} $E_\mathrm{h}$, and water has only −76.03. So ethanol is twice as stable as water?"
+
+::: figure fig:pln-which-is-lower {fig=q2-01-check-which-is-lower width=0.95}
+Two molecules and two energies. Before you read on: which one is "more stable", and compared with what?
+:::
+
+No, and the reason is in the zero. Ethanol has 26 electrons and nine nuclei. Water has 10 electrons and three nuclei. Each molecule is counted from its own heap of particles. A larger heap falls farther, whether its molecule is stable or not. A comparison needs the same heap on both sides, and this is what an equation of a reaction gives you (@fig:pln-balance).
+
+::: figure fig:pln-balance {fig=q2-01-atoms-must-balance width=1}
+The same nuclei and the same number of electrons on both sides. Only then does the zero fall out, and the difference belongs to the reaction.
+:::
+
+For $\ce{CH3OCH3 -> C2H5OH}$ there are two carbon atoms, six hydrogen atoms, one oxygen atom and 26 electrons on each side, so the difference means something. For "water against ethanol" there is no such equation until you add other molecules. "Is A more stable than B?" is a complete question only when A can turn into B, at least on paper.
+
+## From E to something that one can measure {#sec:pln-from-e-to-h}
+
+The table says that ether lies {{B3GAP}} kJ/mol above ethanol, by B3LYP-D4 with the largest set. The measurement says 49.9. Is the method off by {{RAWMISS}} kJ/mol? Not so fast. The two numbers do not count the same thing. The computed one holds the nuclei still. In the calorimeter the nuclei move, and even at 0 K each vibration keeps half a quantum. So the bare difference of $E$ cannot be compared with a measured heat [@bursch2022].
+
+::: example ex:pln-ethanol-and-ether (Ether above ethanol, from E to heat)
+*By how much does the enthalpy of dimethyl ether gas lie above that of ethanol gas at 25 °C?*
+
+*Three parts.* All are "ether minus straight ethanol" in kJ/mol. The vibrations are those of B3LYP-D4/def2-SVP.
+
+| Part | Ethanol | Ether | Ether − ethanol |
+| --- | --- | --- | --- |
+{{HEATROWS}}
+
+*The sum.* {{HEATSUM}}
+
+*Compare.* {{HEATCOMPARE}}
+
+*What was left out.* A quarter of an hour of thinking about the real gas: a part of the ethanol molecules is bent and not straight. By question 2 this changes the mean by less than half a kilojoule.
+:::
+
+You do not need to know yet how the second and the third line are made. That is Chapter 6. For now, take one thing from the example: {{LESSON}} You can only see this if you ask, before you compare, what each of the two numbers counts.
+
+::: check chk:pln-differences
+1. Look at @fig:pln-find-runs. Which two runs answer each question?
+2. Two runs for a gap between two shapes have the same method and the same set, but one was started with a finer grid of points than the other. Is the rule kept?
+3. In a table the total energies are wrong by 0.4 $E_\mathrm{h}$, and the differences are good to 4 kJ/mol. Which part of the error has cancelled, in percent?
+4. Your friend asks, "Is oxygen or nitrogen more stable?" Give her two complete questions that she could mean.
+:::
+
+::: figure fig:pln-find-runs {fig=q2-01-check-find-the-two-runs width=0.95}
+For question 1 of @chk:pln-differences. Three questions, each with two empty places for the runs.
+:::
