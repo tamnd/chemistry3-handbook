@@ -2789,7 +2789,7 @@
   term:
     en: ionizing radiation
     vi: bức xạ ion hoá
-  home: P10/01-the-fogged-plate
+  home: P10/01-the-fogged-plate/02-three-kinds-of-rays
   prerequisites: [radioactive-decay, photon]
 - id: nuclide
   term:
@@ -2897,7 +2897,7 @@
   term:
     en: counting statistics
     vi: thống kê đếm
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/01-twelve-and-seven
   prerequisites: [radioactive-decay, standard-uncertainty]
 - id: background-count
   term:
@@ -2905,7 +2905,7 @@
     vi: số đếm nền
   forms:
     en: [background counts]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/03-minus-the-background
   prerequisites: [counting-statistics]
 - id: counting-efficiency
   term:
@@ -2913,7 +2913,7 @@
     vi: hiệu suất đếm
   forms:
     en: [counting efficiencies]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
   prerequisites: [radioactivity-activity, counting-statistics]
 - id: dead-time
   term:
@@ -2921,7 +2921,7 @@
     vi: thời gian chết của máy đếm
   forms:
     en: [dead times of counters]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
   prerequisites: [counting-efficiency]
 - id: gamma-spectrum
   term:
@@ -2929,7 +2929,7 @@
     vi: phổ gamma
   forms:
     en: [gamma spectra]
-  home: P10/04-how-sure-is-a-count
+  home: P10/04-how-sure-is-a-count/06-names-for-peaks
   prerequisites: [ionizing-radiation, background-count]
 - id: radiation-range
   term:
@@ -2965,7 +2965,7 @@
     vi: liều hấp thụ
   forms:
     en: [absorbed doses]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/01-joules-in-a-kilogram
   prerequisites: [ionizing-radiation]
 - id: effective-dose
   term:
@@ -2973,7 +2973,7 @@
     vi: liều hiệu dụng
   forms:
     en: [effective doses]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/02-weighing-rays-and-organs
   prerequisites: [absorbed-dose]
 - id: linear-no-threshold
   term:
@@ -2981,7 +2981,7 @@
     vi: mô hình tuyến tính không ngưỡng
   forms:
     en: [linear no-threshold models]
-  home: P10/06-what-a-dose-means
+  home: P10/06-what-a-dose-means/03-a-straight-line-to-zero
   prerequisites: [effective-dose]
 - id: radiometric-dating
   term:
@@ -3011,7 +3011,7 @@
     vi: chất mang
   forms:
     en: [carriers of traces]
-  home: P10/08-chemistry-with-invisible-amounts
+  home: P10/08-chemistry-with-invisible-amounts/03-a-carrier-takes-its-hand
   prerequisites: [radioactivity-activity]
 - id: radiochemical-separation
   term:
@@ -3019,7 +3019,7 @@
     vi: sự tách hoá phóng xạ
   forms:
     en: [radiochemical separations]
-  home: P10/08-chemistry-with-invisible-amounts
+  home: P10/08-chemistry-with-invisible-amounts/04-how-clean-is-clean
   prerequisites: [carrier]
 - id: radioactive-tracer
   term:
@@ -3081,7 +3081,7 @@
     vi: nguyên tố siêu nặng
   forms:
     en: [superheavy elements]
-  home: P10/12-the-edge-of-the-table
+  home: P10/12-the-edge-of-the-table/01-where-does-the-table-end
   prerequisites: [element, nuclear-reaction]
 - id: radiopharmaceutical
   term:

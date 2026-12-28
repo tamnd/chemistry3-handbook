@@ -99,7 +99,7 @@ How can the enzyme shift the price from one place to another? You know the answe
 In 1997 a group in Japan made the shaft of a single head visible. They fixed a glowing thread of protein to it, long enough to be seen under a microscope. Then they gave ATP to the head. It ran backwards, split ATP, and the thread went round and round, more than a hundred times, always in the same direction. The turning force was at least 40 pN·nm [@noji1997]. How much work is that for a third of a turn?
 
 *Solution.* The work of a turning force is the force times the angle, and a third of a turn is $2\pi/3 = 2.09$. So $40 \times 2.09 = 84$ pN·nm, that is $8.4 \times 10^{-20}$ J for one ATP. For a mole:
-$$ 8.4 \times 10^{-20} \times 6.022 \times 10^{23} = 50\ \text{kJ/mol} . $$
+$$ \qty{8.4}{} \times 10^{-20} \times \qty{6.022}{} \times 10^{23} = 50\ \text{kJ/mol} . $$
 
 *Check.* Compare it with the price of ATP in a cell, about 50 kJ/mol. A thread under a microscope and a table of concentrations give the same number! The two have nothing to do with each other, except that both are right.
 :::

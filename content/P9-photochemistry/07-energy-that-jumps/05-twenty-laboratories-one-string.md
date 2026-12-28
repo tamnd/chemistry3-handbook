@@ -44,7 +44,7 @@ Take the sentence apart. It has three parts, and each of them says something.
 
 - *Between 0.6 and 1.6.* Outside of this range the ruler is blind, as you know. The range is written with the ratio and not in nanometres. So it holds for other pairs too.
 - *Within ±0.6 nm.* This is not the spread between the laboratories. The spread is smaller, 0.13 and 0.25 nm. In the 0.6 nm there is also the doubt of the mark, $R_0$. All laboratories used the same value for it. If it is wrong, all are wrong together, and no spread will show it.
-- *Right.* Right means here: compared with the model of the string.
+- *Right.* The 0.6 nm are computed from all the doubts together. The model of the string is a second test. For the first pair the measured distances lie within 0.2 nm of the model, and for the second pair within about 0.4 nm [@hellenkamp2017preprint].
 
 Where does the doubt of $R_0$ come from? The authors give each of the four things under the sixth root its part.
 

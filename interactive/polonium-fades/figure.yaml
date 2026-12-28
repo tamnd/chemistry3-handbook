@@ -1,0 +1,44 @@
+# P10, chapter 1. The share of polonium-210 after a time is (1/2)^(t / 138.376 days). Half-life: IAEA Live Chart of Nuclides (refs/iaealivechart2026).
+# The still picture is figs/P10/p10-01-times.py (polonium). The checks come from a second calculation with 40 digits.
+# By hand: 276 days are nearly two half-lives, so about a quarter is left, 25.1 percent.
+inputs:
+  - key: day
+    label: {en: "Days", vi: "Số ngày"}
+    min: 0
+    max: 600
+    step: 2
+    start: 138
+readout:
+  - key: share
+    label: {en: "Polonium-210 that is left, percent", vi: "Phần poloni-210 còn lại, phần trăm"}
+    digits: 1
+  - key: halvings
+    label: {en: "Half-lives that have passed", vi: "Số chu kì bán rã đã trôi qua"}
+    digits: 2
+say:
+  first:
+    en: "Less than one half-life. More than half of the atoms are still polonium."
+    vi: "Chưa tới một chu kì bán rã. Hơn một nửa số nguyên tử vẫn là poloni."
+  second:
+    en: "Between one and two half-lives. The second half does not go at once: again only the half of it goes."
+    vi: "Giữa một và hai chu kì bán rã. Nửa thứ hai không mất đi một lần: lại chỉ một nửa của nó mất đi."
+  later:
+    en: "More than two half-lives. The steps get smaller, and the curve does not reach zero."
+    vi: "Hơn hai chu kì bán rã. Các bước nhỏ dần, và đường cong không chạm tới số không."
+checks:
+  - in: {day: 0}
+    out: {share: 100.000000000000, halvings: 0.000000000000, say: first}
+  - in: {day: 100}
+    out: {share: 60.597548247640, halvings: 0.722668670868, say: first}
+  - in: {day: 138}
+    out: {share: 50.094260900981, halvings: 0.997282765798, say: first}
+  - in: {day: 140}
+    out: {share: 49.594906336099, halvings: 1.011736139215, say: second}
+  - in: {day: 276}
+    out: {share: 25.094349752155, halvings: 1.994565531595, say: second}
+  - in: {day: 278}
+    out: {share: 24.844201773602, halvings: 2.009018905012, say: later}
+  - in: {day: 400}
+    out: {share: 13.484045600973, halvings: 2.890674683471, say: later}
+  - in: {day: 600}
+    out: {share: 4.951426296792, halvings: 4.336012025207, say: later}

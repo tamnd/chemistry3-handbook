@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 30,106 |
+| undergraduate | 48 | 30,395 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 109,865 |
+| total | 248 | 110,154 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [P Physical chemistry](P-physical.md) | 26 | 13,502 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,998 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 8,070 |
-| [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
+| [I Inorganic chemistry](I-inorganic.md) | 15 | 6,770 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,624 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 12,120 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,810 |
@@ -137,7 +137,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
 | [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 706 |
 
-### Year 4 (14 volumes, 7,294 pages)
+### Year 4 (14 volumes, 7,583 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [P9](P-physical.md#p9-photochemistry) | Photochemistry | P4, P5 |  |  | 654 |
 | [P10](P-physical.md#p10-nuclear-and-radiochemistry) | Nuclear and Radiochemistry | P4, A1 |  | H1 | 400 |
 | [Q2](Q-quantum-computational.md#q2-computational-chemistry) | Computational Chemistry | P6, F5 |  |  | 440 |
-| [I3](I-inorganic.md#i3-organometallic-chemistry) | Organometallic Chemistry | I2, O2 |  |  | 440 |
+| [I3](I-inorganic.md#i3-organometallic-chemistry) | Organometallic Chemistry | I2, O2 |  |  | 729 |
 | [O4](O-organic.md#o4-organic-synthesis) | Organic Synthesis | O3, A2 |  |  | 480 |
 | [O5](O-organic.md#o5-heterocyclic-chemistry) | Heterocyclic Chemistry | O3 |  |  | 420 |
 | [B4](B-biochemistry.md#b4-chemical-biology) | Chemical Biology | B3, O2 |  |  | 440 |

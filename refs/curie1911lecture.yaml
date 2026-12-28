@@ -1,0 +1,12 @@
+key: curie1911lecture
+type: web
+authors: [Marie Curie]
+title: "Radium and the new concepts in chemistry, Nobel lecture of 11 December 1911"
+publisher: The Nobel Foundation
+year: 1911
+url: https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/
+accessed: 2026-12-28
+open: true
+note: "Read as the web page of the lecture. Her life is on another page of the same site (nobelcurie1911)."
+uses:
+  P10/01: "The current between two plates, a few decigrams in a ton, 5 million times uranium, 118 calories in an hour, and the 140 days of polonium."
