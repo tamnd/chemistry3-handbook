@@ -72,7 +72,7 @@ How fast is one round? In 1976 it was measured in *E. coli*: 17 amino acids in a
 
 ::: example ex:rbs-how-long (How long for one chain?)
 The message of insulin has 110 words with an amino acid. How long does a ribosome need for the chain, at 20 words in a second?
-$$ t = \frac{110}{20\ \text{s}^{-1}} = 5.5\ \text{s} . $$
+$$ t = \frac{110}{20\ \text{s}^{-1}} = \qty{5.5}{}\ \text{s} . $$
 
 One round takes $1/20\ \text{s} = 50\ \text{ms}$. In this time all five things happen, and also the visits of all the wrong transfer RNAs.
 
