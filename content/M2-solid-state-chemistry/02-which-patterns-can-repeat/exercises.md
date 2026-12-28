@@ -10,7 +10,7 @@ Take 1 pm³ for each cell as $6.022\times 10^{-7}$ cm³ for a mole of cells. All
 Five invented crystals, with all that is known of their symmetry and their cell:
 
 | Crystal | Axes and planes | Cell |
-| --- | ------------------------------------ | -------------------------------------- |
+| ---------- | ------------------------------------ | ------------------------------ | |
 | A | only an inversion | $a=b=c$, three angles of 90° |
 | B | one $6_3$ | $a=b$, $\gamma=120°$ |
 | C | $2_1$ along each of three edges | $a=b$, three angles of 90° |
