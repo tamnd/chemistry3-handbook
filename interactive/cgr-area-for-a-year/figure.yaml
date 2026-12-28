@@ -1,0 +1,49 @@
+# T3, chapter 7. The area for the ethene of a year (figs/T3/_t3_07.py: CROPS and hectares). A harvest of 100 percent is the round value of the
+# text: 75 t of cane, 63 t of beet and 5.8 t of maize on a hectare. The still picture is figs/T3/t3-07-cgr-area-for-a-year.py.
+inputs:
+  - key: harvest
+    label: {en: "Harvest, in percent of the round value", vi: "Sản lượng, phần trăm của giá trị tròn"}
+    min: 50
+    max: 150
+    step: 5
+    start: 100
+  - key: part
+    label: {en: "Yield of the plant, in percent of the best yield", vi: "Hiệu suất của nhà máy, phần trăm của mức tốt nhất"}
+    min: 50
+    max: 100
+    step: 5
+    start: 85
+readout:
+  - key: cane
+    label: {en: "Hectares of cane for one tonne", vi: "Số hecta mía cho một tấn"}
+    digits: 2
+  - key: beet
+    label: {en: "Hectares of beet for one tonne", vi: "Số hecta củ cải đường cho một tấn"}
+    digits: 2
+  - key: maize
+    label: {en: "Hectares of maize for one tonne", vi: "Số hecta ngô cho một tấn"}
+    digits: 2
+say:
+  round:
+    en: "This is the picture in the book."
+    vi: "Đây là hình trong sách."
+  more:
+    en: "You need more land than in the book for the same ethene."
+    vi: "Bạn cần nhiều đất hơn trong sách cho cùng lượng ethene."
+  less:
+    en: "You need less land than in the book. A better harvest or a better plant can do this."
+    vi: "Bạn cần ít đất hơn trong sách. Mùa tốt hơn hoặc nhà máy tốt hơn đều làm được điều đó."
+# From Python (_t3_07.py: hectares).
+checks:
+  - in: {harvest: 100, part: 85}
+    out: {cane: 0.341774836405, beet: 0.316458181856, maize: 0.976944493169, say: round}
+  - in: {harvest: 50, part: 85}
+    out: {cane: 0.68354967281, beet: 0.632916363713, maize: 1.95388898634, say: more}
+  - in: {harvest: 150, part: 85}
+    out: {cane: 0.227849890937, beet: 0.210972121238, maize: 0.651296328779, say: less}
+  - in: {harvest: 100, part: 100}
+    out: {cane: 0.290508610944, beet: 0.268989454578, maize: 0.830402819194, say: less}
+  - in: {harvest: 50, part: 50}
+    out: {cane: 1.16203444378, beet: 1.07595781831, maize: 3.32161127677, say: more}
+  - in: {harvest: 150, part: 100}
+    out: {cane: 0.193672407296, beet: 0.179326303052, maize: 0.553601879462, say: less}

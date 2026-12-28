@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure i2-03-found-and-foretold from figs/I2/i2-03-found-and-foretold.py, function found_and_foretold; fig:cis-found -->
-<metadata id="m3-figure">{"name": "i2-03-found-and-foretold", "source": "figs/I2/i2-03-found-and-foretold.py", "function": "found_and_foretold", "labels": ["fig:cis-found"], "sha256": "a779859c5076b11f77c59ae9e0a8d461fce0f6f77ba9237f43ef1e0794f2d91e", "kind": "structure", "sidecar": "3a25e9c5a3371db0dbfc89f0b4bd2d83bd3ed40ce7cd1e9a57776cf9d11172d8", "alt": "A table. For four ligands of one kind and two of another the hexagon foretells 3 forms, the prism 3 and the octahedron 2, and 2 were found, in more than twenty series with cobalt and again with chromium. For three and three the numbers are 3, 3 and 2, and 2 were found in the one compound that Werner names."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-found-and-foretold", "source": "figs/I2/i2-03-found-and-foretold.py", "function": "found_and_foretold", "labels": ["fig:cis-found"], "sha256": "ef2aec1ed7e33bed2be6cc5ad645b7e673fb26a75fddd01e3072bebb6b5f9b67", "kind": "structure", "sidecar": "3a25e9c5a3371db0dbfc89f0b4bd2d83bd3ed40ce7cd1e9a57776cf9d11172d8", "alt": "A table. For four ligands of one kind and two of another the hexagon foretells 3 forms, the prism 3 and the octahedron 2, and 2 were found, in more than twenty series with cobalt and again with chromium. For three and three the numbers are 3, 3 and 2, and 2 were found in the one compound that Werner names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

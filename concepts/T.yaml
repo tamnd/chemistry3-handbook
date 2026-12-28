@@ -780,13 +780,13 @@
     vi: nguyên liệu sinh khối
   forms:
     en: [biomass feedstocks]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/01-old-carbon-young-carbon
   prerequisites: []
 - id: biogenic-carbon
   term:
     en: biogenic carbon
     vi: carbon có nguồn gốc sinh học
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/02-borrowed-from-the-air
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
   term:
@@ -794,7 +794,7 @@
     vi: phân tử nền
   forms:
     en: [platform molecules]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/03-too-much-oxygen
   prerequisites: [biomass-feedstock]
 - id: land-use-change
   term:
@@ -802,7 +802,7 @@
     vi: thay đổi sử dụng đất
   forms:
     en: [land use changes]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/04-a-field-for-a-tonne
   prerequisites: [biomass-feedstock]
 - id: design-for-degradation
   term:
