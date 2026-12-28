@@ -4674,6 +4674,211 @@ entries:
     home: P10
     source: GDPT 2018
     note: "only for radioactive decay; the half-life of a reaction is chu kì bán huỷ"
+  - en: ionizing radiation
+    vi: bức xạ ion hoá
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclide
+    vi: nuclit
+    home: P10
+    source: choice of this project
+    note: "a kind of atom, named by its numbers of protons and neutrons; no textbook was opened for this term yet"
+  - en: valley of stability
+    vi: thung lũng bền
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear binding energy
+    vi: năng lượng liên kết hạt nhân
+    home: P10
+    source: choice of this project
+    note: "here for each particle in the nucleus; no textbook was opened for this term yet"
+  - en: mass defect
+    vi: độ hụt khối
+    home: P10
+    source: choice of this project
+    note: "the mass that is missing in a nucleus beside its separate protons and neutrons; no textbook was opened for this term yet"
+  - en: beta decay
+    vi: phân rã beta
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron capture
+    vi: sự bắt electron
+    home: P10
+    source: choice of this project
+    note: "the nucleus takes an electron of its own atom; no textbook was opened for this term yet"
+  - en: alpha decay
+    vi: phân rã alpha
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: magic number
+    vi: số magic
+    home: P10
+    source: choice of this project
+    note: "a number of protons or neutrons that fills a shell of the nucleus; no textbook was opened for this term yet"
+  - en: decay constant
+    vi: hằng số phân rã
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity of a sample
+    vi: độ phóng xạ
+    home: P10
+    source: choice of this project
+    note: "decays in each second, in becquerel; the activity of a solution is hoạt độ and another word; no textbook was opened for this term yet"
+  - en: branching ratio
+    vi: tỉ số phân nhánh
+    home: P10
+    source: choice of this project
+    note: "the share of the decays that takes one way; no textbook was opened for this term yet"
+  - en: decay chain
+    vi: chuỗi phân rã
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: secular equilibrium
+    vi: cân bằng phóng xạ lâu dài
+    home: P10
+    source: choice of this project
+    note: "a daughter with a short life has the activity of its mother with a long one; no textbook was opened for this term yet"
+  - en: counting statistics
+    vi: thống kê đếm
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: background count
+    vi: số đếm nền
+    home: P10
+    source: choice of this project
+    note: "what a counter shows with no sample; no textbook was opened for this term yet"
+  - en: counting efficiency
+    vi: hiệu suất đếm
+    home: P10
+    source: choice of this project
+    note: "the share of the decays that the counter sees; no textbook was opened for this term yet"
+  - en: dead time of a counter
+    vi: thời gian chết của máy đếm
+    home: P10
+    source: choice of this project
+    note: "the time after one count in which a counter is blind; the dead time of P4 belongs to the mixing of two streams; no textbook was opened for this term yet"
+  - en: gamma spectrum
+    vi: phổ gamma
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: range of a charged particle
+    vi: quãng chạy
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: half-value layer
+    vi: bề dày giảm một nửa
+    home: P10
+    source: choice of this project
+    note: "the layer that halves a beam; no textbook was opened for this term yet"
+  - en: photoelectric effect
+    vi: hiệu ứng quang điện
+    home: P10
+    source: choice of this project
+    note: "here a photon with much energy is taken whole by an electron of an atom; no textbook was opened for this term yet"
+  - en: Compton scattering
+    vi: tán xạ Compton
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: absorbed dose
+    vi: liều hấp thụ
+    home: P10
+    source: choice of this project
+    note: "energy for each kilogram, in gray; no textbook was opened for this term yet"
+  - en: effective dose
+    vi: liều hiệu dụng
+    home: P10
+    source: choice of this project
+    note: "in sievert; no textbook was opened for this term yet"
+  - en: linear no-threshold model
+    vi: mô hình tuyến tính không ngưỡng
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiocarbon age
+    vi: tuổi carbon phóng xạ
+    home: P10
+    source: choice of this project
+    note: "in radiocarbon years before 1950, with the half-life of 5,568 years; no textbook was opened for this term yet"
+  - en: radiocarbon calibration
+    vi: hiệu chỉnh carbon phóng xạ
+    home: P10
+    source: choice of this project
+    note: "from a radiocarbon age to ranges of calendar years on a measured curve; no textbook was opened for this term yet"
+  - en: carrier of a trace
+    vi: chất mang
+    home: P10
+    source: choice of this project
+    note: "an amount that can be weighed of the same element, or of one like it, that takes the trace along; no textbook was opened for this term yet"
+  - en: radiochemical separation
+    vi: sự tách hoá phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radioactive tracer
+    vi: chất đánh dấu phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear reaction
+    vi: phản ứng hạt nhân
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear cross-section
+    vi: tiết diện hạt nhân
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear isomer
+    vi: đồng phân hạt nhân
+    home: P10
+    source: choice of this project
+    note: "an excited nucleus that lives long enough to be counted; no textbook was opened for this term yet"
+  - en: radionuclide generator
+    vi: máy phát nuclit phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nuclear fission
+    vi: sự phân hạch
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fission yield
+    vi: hiệu suất phân hạch
+    home: P10
+    source: choice of this project
+    note: "atoms of one product for a hundred splits; the sum over all products is 200; no textbook was opened for this term yet"
+  - en: superheavy element
+    vi: nguyên tố siêu nặng
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radiopharmaceutical
+    vi: dược chất phóng xạ
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: positron emission tomography
+    vi: chụp cắt lớp phát xạ positron
+    home: P10
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # Q1 Quantum Chemistry
   - en: Pauli principle
     vi: nguyên lí Pauli

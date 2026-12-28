@@ -1554,3 +1554,35 @@ events that are counted in a flask: số sự kiện đếm được trong một
 share of the light that a surface throws back: tỉ lệ ánh sáng bị một bề mặt phản xạ
 share of the acetyl radicals that break again: tỉ lệ gốc axetyl bị vỡ tiếp
 yield at the wavelength with which the others are compared: hiệu suất ở bước sóng dùng làm mốc so sánh
+
+# P10 Nuclear and Radiochemistry
+
+number of nuclei of one kind: số hạt nhân của một loại
+number of neutrons in a nucleus: số neutron trong một hạt nhân
+decays in each second: số phân rã trong mỗi giây
+decays in each second for each mass: số phân rã trong mỗi giây tính cho mỗi đơn vị khối lượng
+decays in each second for each area of ground: số phân rã trong mỗi giây tính cho mỗi đơn vị diện tích mặt đất
+decay constant: hằng số phân rã
+mean life of a nucleus: thời gian sống trung bình của một hạt nhân
+share of the decays that take one way: tỉ lệ số phân rã đi theo một con đường
+energy of a ray or of a particle: năng lượng của một tia hoặc một hạt
+binding energy for each particle in a nucleus: năng lượng liên kết tính cho mỗi hạt trong hạt nhân
+energy that one nuclear change sets free: năng lượng mà một biến đổi hạt nhân giải phóng
+number of counts: số đếm
+net rate of a counter: tốc độ đếm đã trừ nền
+gross rate of a counter: tốc độ đếm toàn phần
+rate of the background: tốc độ đếm nền
+share of the decays that a counter sees: tỉ lệ số phân rã mà máy đếm ghi được
+count above which something is there: số đếm mà vượt qua nó thì coi là có chất
+count of the smallest activity that is found nearly always: số đếm của độ phóng xạ nhỏ nhất hầu như luôn được phát hiện
+attenuation coefficient of a beam: hệ số suy giảm của một chùm tia
+layer that halves a beam: bề dày làm chùm tia giảm một nửa
+energy taken up by each kilogram: năng lượng mà mỗi kilôgam hấp thụ
+equivalent dose: liều tương đương
+effective dose: liều hiệu dụng
+share of the radiocarbon of the standard that is left: tỉ lệ carbon phóng xạ còn lại so với mẫu chuẩn
+distribution ratio: tỉ số phân bố
+cross-section of a nucleus for one reaction: tiết diện của hạt nhân đối với một phản ứng
+particles that cross an area in each second: số hạt đi qua một đơn vị diện tích trong mỗi giây
+yield of a fission product: hiệu suất của một sản phẩm phân hạch
+enthalpy of adsorption: enthalpy hấp phụ
