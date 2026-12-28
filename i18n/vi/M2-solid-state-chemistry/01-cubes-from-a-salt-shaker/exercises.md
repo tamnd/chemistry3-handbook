@@ -75,7 +75,7 @@ Không đếm điểm, hãy chứng minh rằng ô nhỏ của @ex:cub-small-cel
 :::
 
 ::: exercise exr:cub-missing-lattice {level=3 kind=derivation}
-Trong danh sách mười bốn mạng có một cái hộp đáy vuông với thêm một điểm ở tâm, gọi là bốn phương I. Không có cái nào đáy vuông với một điểm trên mỗi mặt. Giả sử có người tìm ra một tinh thể với đúng cái mạng ấy: đáy $a$, chiều cao $c$, và có điểm trên mọi mặt. Hãy chứng minh rằng nó đã có trong danh sách, dưới một cái tên khác. Cái hộp trong danh sách có đáy nào, chiều cao nào và thể tích nào? Và vì sao lập luận ấy không gạch *khối lập phương* tâm mặt ra khỏi danh sách?
+Trong danh sách mười bốn mạng có một cái hộp đáy vuông với thêm một điểm ở tâm, gọi là tứ phương I. Không có cái nào đáy vuông với một điểm trên mỗi mặt. Giả sử có người tìm ra một tinh thể với đúng cái mạng ấy: đáy $a$, chiều cao $c$, và có điểm trên mọi mặt. Hãy chứng minh rằng nó đã có trong danh sách, dưới một cái tên khác. Cái hộp trong danh sách có đáy nào, chiều cao nào và thể tích nào? Và vì sao lập luận ấy không gạch *khối lập phương* tâm mặt ra khỏi danh sách?
 :::
 
 ::: exercise exr:cub-one-tenth {level=3 kind=context}
