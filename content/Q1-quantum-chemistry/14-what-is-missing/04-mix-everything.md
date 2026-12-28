@@ -27,17 +27,17 @@ It is the integral that you know from the triplet of helium, @eq:spi-exchange-in
 *What you have.* $S = 0.6593$, $H_{11} = -1.1204$, $H_{12} = -0.9584$, and the pushes $(11|11) = 0.7746$, $(11|22) = 0.5697$, $(11|12) = 0.4441$, $(12|12) = 0.2970$ (@sec:scf-h2-one-step). We print four digits and compute with more, so your last digit may differ by one or two. One determinant has $E_1 = -1.1167\ E_\mathrm{h}$.
 
 *Step 1. The second configuration.* In $\psi_2 = (\mathrm{A} - \mathrm{B})/\sqrt{2(1 - S)}$ one electron has the bare energy
-$$ \frac{H_{11} - H_{12}}{1 - S} = \frac{-0.1620}{0.3407} = -0.4756 . $$
+$$ \frac{H_{11} - H_{12}}{1 - S} = \frac{-\qty{0.1620}{}}{\qty{0.3407}{}} = -\qty{0.4756}{} . $$
 Two electrons in it push each other with
-$$ \frac{(11|11) + (11|22) - 4\,(11|12) + 2\,(12|12)}{2\,(1 - S)^2} = \frac{0.1619}{0.2322} = 0.6975 . $$
+$$ \frac{(11|11) + (11|22) - 4\,(11|12) + 2\,(12|12)}{2\,(1 - S)^2} = \frac{\qty{0.1619}{}}{\qty{0.2322}{}} = \qty{0.6975}{} . $$
 With the push of the nuclei, $1/1.4 = 0.7143$, this makes
-$$ E_2 = 2 \times (-0.4756) + 0.6975 + 0.7143 = 0.4606\ E_\mathrm{h} . $$
+$$ E_2 = 2 \times (-\qty{0.4756}{}) + \qty{0.6975}{} + \qty{0.7143}{} = \qty{0.4606}{}\ E_\mathrm{h} . $$
 
 *Step 2. The tie.* Put $\psi_1$ and $\psi_2$ into @eq:mis-k12 and multiply out. Most terms cancel, and
-$$ K_{12} = \frac{(11|11) - (11|22)}{2\,(1 - S^2)} = \frac{0.2049}{1.1306} = 0.1813 . $$
+$$ K_{12} = \frac{(11|11) - (11|22)}{2\,(1 - S^2)} = \frac{\qty{0.2049}{}}{\qty{1.1306}{}} = \qty{0.1813}{} . $$
 
 *Step 3. The table.* Half of the distance is $(0.4606 + 1.1167)/2 = 0.7886$, and the mean is $-0.3281$. So
-$$ E = -0.3281 - \sqrt{0.7886^2 + 0.1813^2} = -0.3281 - 0.8092 = -1.1373\ E_\mathrm{h} . $$
+$$ E = -\qty{0.3281}{} - \sqrt{\qty{0.7886}{}^2 + \qty{0.1813}{}^2} = -\qty{0.3281}{} - \qty{0.8092}{} = -\qty{1.1373}{}\ E_\mathrm{h} . $$
 
 *Read it.* The energy went down by $0.0206\ E_\mathrm{h}$, or 0.56 eV. The exact value at this distance is $-1.1745$. So there is still a miss of $0.037\ E_\mathrm{h}$, or 1.0 eV. That is the fault of a set with two functions.
 :::
@@ -70,9 +70,9 @@ When the molecule and the set grow together, $D$ is *multiplied* by about the sa
 *The question.* How many determinants does one water molecule have in the set cc-pVDZ, with 24 functions? And two molecules?
 
 *The calculation.* There are 10 electrons, so
-$$ \binom{24}{5} = \frac{24 \times 23 \times 22 \times 21 \times 20}{5 \times 4 \times 3 \times 2 \times 1} = 42{,}504, \qquad D = 42{,}504^2 = 1.8 \times 10^{9} . $$
+$$ \binom{24}{5} = \frac{24 \times 23 \times 22 \times 21 \times 20}{5 \times 4 \times 3 \times 2 \times 1} = \qty{42504}{}, \qquad D = \qty{42504}{}^2 = \qty{1.8}{} \times 10^{9} . $$
 For two molecules with 20 electrons and 48 functions
-$$ D = \binom{48}{10}^2 = (6.54 \times 10^{9})^2 = 4.3 \times 10^{19} . $$
+$$ D = \binom{48}{10}^2 = (\qty{6.54}{} \times 10^{9})^2 = \qty{4.3}{} \times 10^{19} . $$
 
 *What does it mean?* Each determinant needs its number in the memory, 8 bytes. One water molecule fills 14 gigabytes, and a good computer has them. Two water molecules fill $3.4 \times 10^{20}$ bytes. That is 340 million disks of one terabyte. And cc-pVDZ is a small set.
 :::

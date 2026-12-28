@@ -1,0 +1,5 @@
+"Eight pairs of bars, the part of the measured bond that is missing in the calculation, in electronvolts. One determinant misses between 1 and 5, most for nitrogen and oxygen. Coupled clusters miss about one half for nitrogen and less for the others.": "Tám cặp cột: phần còn thiếu trong phép tính so với liên kết đo được, tính bằng electronvolt. Một định thức thiếu từ 1 đến 5, nhiều nhất ở nitrogen và oxygen. Chùm tương tác thiếu khoảng một nửa electronvolt ở nitrogen và ít hơn ở các phân tử khác."
+"pairs\\strut": "cặp\\strut"
+"missing in the bond, in eV\\strut": "phần còn thiếu của liên kết, eV\\strut"
+"one determinant\\strut": "một định thức\\strut"
+"coupled clusters\\strut": "chùm tương tác\\strut"
