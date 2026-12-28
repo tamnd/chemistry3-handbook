@@ -1,7 +1,7 @@
 ---
 title: Ba mươi mảnh giấy
 source: content/P6-statistical-thermodynamics/01-why-do-big-numbers-behave/06-thirty-squares.md
-source_hash: 5d8e23a5
+source_hash: fe83beeb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Bạn cần một tờ giấy, một cây bút chì, một cái thước, một 
 
 1. Trước khi tung, hãy viết ra hai dự đoán. Trong 20 lần tung, bao nhiêu lần có từ 10 đến 20 chấm? Bao nhiêu lần có đúng 15 chấm?
 2. Cắt 30 mảnh giấy vuông, cạnh khoảng 2 cm. Vẽ một chấm lên một mặt của mỗi mảnh. Ấn nhẹ thôi, để chấm không hằn sang mặt kia.
-3. Cho các mảnh vào phong bì, lấy tay giữ kín miệng và lắc trong năm giây.
+3. Cho các mảnh vào phong bì, lấy tay giữ kín miệng phong bì và lắc trong năm giây.
 4. Từ độ cao khoảng 30 cm, thả các mảnh xuống bàn. Mảnh nào nằm đè lên nhau thì cứ để thế mà đếm. Mảnh nào dựng đứng bên tường hoặc rơi xuống sàn thì tung lại riêng mảnh ấy.
 5. Đếm những chấm mà bạn nhìn thấy, và ghi con số vào danh sách.
 6. Làm như thế 20 lần. Lần tung nào cũng tính, kể cả lần mà bạn thấy có vẻ sai.

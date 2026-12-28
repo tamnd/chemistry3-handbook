@@ -29,13 +29,13 @@ say:
     vi: "Năm mươi chất không có màu, hoặc không sợi nào nhận chúng. Đây là lần giảm lớn nhất. Một chất có màu chưa phải là thuốc nhuộm."
   hold:
     en: "Twenty more go, because the washing or the sun takes them away. This question is older than chemistry."
-    vi: "Thêm hai mươi chất bị loại, vì giặt hoặc nắng làm chúng phai. Câu hỏi này có trước cả hóa học."
+    vi: "Thêm hai mươi chất bị loại, vì giặt hoặc nắng làm chúng phai. Câu hỏi này có trước cả hoá học."
   make:
     en: "Six are good dyes and too dear, or never twice the same. Now the engineers have asked."
-    vi: "Sáu chất là thuốc nhuộm tốt nhưng quá đắt, hoặc mỗi lần làm ra một khác. Lần này các kỹ sư là người hỏi."
+    vi: "Sáu chất là thuốc nhuộm tốt nhưng quá đắt, hoặc mỗi lần làm ra một khác. Lần này các kĩ sư là người hỏi."
   sold:
     en: "Two are sold. The other 98 have a description each, and the next idea may begin at the shelf."
-    vi: "Hai chất được bán. 98 chất còn lại đều có bản mô tả, và ý tưởng tiếp theo có thể bắt đầu từ chiếc kệ."
+    vi: "Hai chất được bán. 98 chất còn lại đều có bản mô tả, và ý tưởng tiếp theo có thể bắt đầu từ cái kệ."
 # Counted in Python from the row 100, 80, 30, 10, 4, 2.
 checks:
   - in: {step: 0}

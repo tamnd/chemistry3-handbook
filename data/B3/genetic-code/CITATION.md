@@ -13,7 +13,7 @@ The standard table of the genetic code, all 64 words, and one number for each of
 
 ## The tables of chance
 
-A table of chance keeps the groups of words and the three stop words, and deals the 20 names out anew. Its number is the mean change of the hydropathy index over all changes of one letter that do not lead to or from a stop word; a silent change counts as 0. The standard table has 2.03. In 1,000,000 tables of chance the mean was 2.58 and the smallest 1.63, and 3210 tables were as good as ours or better. With the square of the change it was 7966. This is our own computation of 2026-12-28, with one fixed start of the random numbers.
+A table of chance keeps the groups of words and the three stop words, and deals the 20 names out anew. Its number is the mean change of the hydropathy index over all changes of one letter that do not lead to or from a stop word; a silent change counts as 0. The standard table has 2.03. In 1,000,000 tables of chance the mean was 2.58 and the smallest 1.69, and 3011 tables were as good as ours or better. With the square of the change it was 7739. This is our own computation of 2026-12-28, with one fixed start of the random numbers. A second program with other random numbers and 20 million tables found 3080 and 7872 for each million.
 
 ## What it does not say
 
