@@ -6,7 +6,7 @@ Think of a sodium ion in salt. Six chloride ions hold it from six sides. It is n
 
 ## No ion flies through {#sec:hop-no-flight}
 
-In a perfect crystal it cannot. All sodium places around it are full, and no ion takes the place of another one for free. But one place in some thousands is empty (@def:vac-vacancy). Suppose that the empty place is right beside our ion. Now there is somewhere to go.
+In a perfect crystal it cannot. All sodium places around it are full, and no ion takes the place of another one for free. But a real crystal has some empty places (@def:vac-vacancy). Suppose that one of them is right beside our ion. Now there is somewhere to go.
 
 The way is short, only 399 pm, and still it is hard. Two chloride ions stand close on both sides of the straight line. In truth the ion makes a small bow, and goes through a triangle of three chloride ions into one of the small holes of the packing (@sec:hol-all-small). From there it goes through a second triangle into the empty place.
 
