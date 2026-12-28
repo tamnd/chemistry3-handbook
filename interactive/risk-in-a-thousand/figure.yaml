@@ -1,0 +1,46 @@
+# E3, chapter 14. A thousand people, the risk without the food and the relative risk. The still picture is
+# figs/E3/e3-14-hundred-people (in e3-14-lots.py), a hundred people with 5 ill and the ratio 1.18.
+inputs:
+  - key: risk
+    label: {en: "Ill among 1000 without the food", vi: "Số người bệnh trong 1000 người không ăn món đó"}
+    min: 1
+    max: 200
+    step: 1
+    start: 50
+  - key: ratio
+    label: {en: "Relative risk with the food", vi: "Nguy cơ tương đối khi ăn món đó"}
+    min: 0.5
+    max: 3
+    step: 0.02
+    start: 1.18
+readout:
+  - key: ill
+    label: {en: "Ill among 1000 with the food", vi: "Số người bệnh trong 1000 người ăn món đó"}
+    digits: 1
+  - key: gap
+    label: {en: "Difference among 1000", vi: "Chênh lệch trong 1000 người"}
+    digits: 1
+say:
+  same:
+    en: "The ratio is 1. The food changes nothing."
+    vi: "Tỉ số bằng 1. Món ăn không làm thay đổi gì."
+  less:
+    en: "Fewer people get ill. The ring shows who is spared."
+    vi: "Ít người bị bệnh hơn. Vòng tròn viền xanh là người thoát bệnh."
+  tiny:
+    en: "Less than one person in 1000 is added. The ratio in the headline does not tell you this."
+    vi: "Chưa đến một người trong 1000 bị thêm. Tỉ số trên tít báo không cho bạn biết điều này."
+  more:
+    en: "Red are the people whom the food adds. Now move the risk without, and leave the ratio."
+    vi: "Màu đỏ là những người bị thêm do món ăn. Giờ hãy đổi nguy cơ ban đầu và giữ nguyên tỉ số."
+checks:
+  - in: {risk: 50, ratio: 1.18}
+    out: {ill: 59, gap: 9, say: more}
+  - in: {risk: 5, ratio: 1.18}
+    out: {ill: 5.9, gap: 0.9, say: tiny}
+  - in: {risk: 100, ratio: 1}
+    out: {ill: 100, gap: 0, say: same}
+  - in: {risk: 4, ratio: 0.74}
+    out: {ill: 2.96, gap: -1.04, say: less}
+  - in: {risk: 200, ratio: 3}
+    out: {ill: 600, gap: 400, say: more}

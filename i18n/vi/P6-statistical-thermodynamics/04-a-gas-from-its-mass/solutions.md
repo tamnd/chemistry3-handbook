@@ -43,7 +43,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 
 *(c)* $q = 10^{-3}/(1{,}910\times10^{-11})^3 = 1{,}44\times10^{29}$.
 
-*(d)* Sóng phải dài ra từ 19,1 pm đến 3,45 nm, tức là 181 lần. Vậy nhiệt độ phải giảm $181^2$ lần, tức là chừng 33 000 lần. Đó là 0,009 K. Từ lâu trước đó, nitrogen đã là chất rắn.
+*(d)* Sóng phải dài ra từ 19,1 pm đến 3,45 nm, tức là 181 lần. Vậy nhiệt độ phải giảm $181^2$ lần, tức là chừng 33 000 lần. Đó là 0,009 K. Từ lâu trước đó, nitơ đã là chất rắn.
 :::
 
 ::: solution exr:mon-xenon-hot
@@ -147,7 +147,7 @@ Cắt cột khí thành những lớp mỏng. Mỗi lớp là một cái hộp n
 ::: answer exr:mon-column
 *(a)* Một lớp dày $\mathrm{d}z$ cho $\frac{A\,\mathrm{d}z}{\Lambda^3}\,\mathrm{e}^{-mgz/(kT)}$. Diện tích dưới đường cong này từ không trở lên là $kT/(mg)$. Vậy $q = Az_0/\Lambda^3$. Cột khí được tính như một cái hộp cao $z_0$. Ở độ cao ấy, khối lượng riêng của khí bằng $1/\mathrm{e}$ khối lượng riêng ở dưới.
 
-*(b)* 6,33 km cho argon và 9,02 km cho nitrogen, với $g = 9{,}81$ m/s².
+*(b)* 6,33 km cho argon và 9,02 km cho nitơ, với $g = 9{,}81$ m/s².
 
 *(c)* $q$ tăng theo $T^{3/2}\times T$. Độ dốc của $\tfrac52\ln T$ cho $\tfrac52kT$ cho mỗi nguyên tử, và nhiệt dung $\tfrac52R$ cho một mol.
 
