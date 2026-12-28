@@ -1,0 +1,5 @@
+"binds": "giữ"
+"pushes": "đẩy"
+"electrons from each atom": "số electron của mỗi nguyên tử"
+"gain of each atom, in $|\\beta|$": "phần lợi của mỗi nguyên tử, theo $|\\beta|$"
+"Left, the density of states of a chain with its lower half in green, marked binds, and its upper half in red, marked pushes. Right, a hill: the gain of each atom against the number of electrons from each atom. It is zero at 0 and at 2 electrons and has its top of 1.27 beta at 1 electron.": "Bên trái, mật độ trạng thái của một chuỗi, nửa dưới màu xanh lục ghi là giữ, nửa trên màu đỏ ghi là đẩy. Bên phải, một ngọn đồi: phần lợi của mỗi nguyên tử theo số electron của mỗi nguyên tử. Nó bằng không ở 0 và ở 2 electron, và cao nhất, 1,27 beta, ở 1 electron."
