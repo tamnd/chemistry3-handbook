@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m3-06-three-views-blue-diode from figs/M3/m3-06-three-views-blue-diode.py, function views; fig:jnc-three-views -->
-<metadata id="m3-figure">{"name": "m3-06-three-views-blue-diode", "source": "figs/M3/m3-06-three-views-blue-diode.py", "function": "views", "labels": ["fig:jnc-three-views"], "sha256": "6dc8f8a9baa4270b03ccf10830edfd351de999472ca81363673fe2ba1222b68b", "kind": "three-views", "alt": "Three pictures of a blue diode. For the eye: a clear cap with a small blue point. The atoms: a flat net in which each large gallium atom has four small nitrogen atoms around it, and each nitrogen atom four gallium atoms. On paper: an electron falls from the upper band into an empty seat of the lower band, and a blue wavy arrow leaves."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-three-views-blue-diode", "source": "figs/M3/m3-06-three-views-blue-diode.py", "function": "views", "labels": ["fig:jnc-three-views"], "sha256": "43634ec47ab1e5c6d7b75343bd20023150068b7675c7ec1fe42ccd98c25f727a", "kind": "three-views", "alt": "Three pictures of a blue diode. For the eye: a clear cap with a small blue point. The atoms: a flat net in which each large gallium atom has four small nitrogen atoms around it, and each nitrogen atom four gallium atoms. On paper: an electron falls from the upper band into an empty seat of the lower band, and a blue wavy arrow leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -300,9 +300,9 @@
 <use xlink:href="#glyph-0-4" x="211.257" y="169.78"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="254.605" y="94.165"/>
-<use xlink:href="#glyph-0-7" x="259.067" y="94.165"/>
-<use xlink:href="#glyph-0-11" x="263.146" y="94.165"/>
+<use xlink:href="#glyph-0-16" x="269.125" y="94.165"/>
+<use xlink:href="#glyph-0-7" x="273.587" y="94.165"/>
+<use xlink:href="#glyph-0-11" x="277.665" y="94.165"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="268.806" y="164.362"/>

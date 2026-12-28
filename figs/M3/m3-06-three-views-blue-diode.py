@@ -53,5 +53,5 @@ def views(c):
     dot(c, 10.6, 3.0, HOLE)
     c.path([(10.6, 4.42), (10.6, 3.2)], color=ELECTRON, width=1.4, arrow="->")
     wave(c, (10.95, 3.8), (12.9, 3.8), visible(467), n=3)
-    say(c, 9.25, 3.8, "gap", pos="right")
+    say(c, 10.4, 3.8, "gap", pos="left")
     say(c, 11.05, 1.2, "a fall over the gap", "gives one photon")

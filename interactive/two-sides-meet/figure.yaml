@@ -18,7 +18,7 @@ readout:
     label: {en: "Empty layers on each side", vi: "Số lớp trống ở mỗi bên"}
     digits: 1
   - key: chance
-    label: {en: "Chance of the next pair to meet", vi: "Khả năng cặp tiếp theo gặp nhau"}
+    label: {en: "Chance of the next pair to meet", vi: "Cơ hội để cặp tiếp theo gặp nhau"}
     unit: "%"
     digits: 0
   - key: left
@@ -32,16 +32,16 @@ readout:
 say:
   start:
     en: "Nothing has crossed yet. Both sides are neutral, and nothing holds the carriers back."
-    vi: "Chưa có gì đi qua. Cả hai bên đều trung hoà, và không có gì giữ các hạt tải lại."
+    vi: "Chưa có gì đi qua. Cả hai bên đều trung hoà, và không có gì giữ các hạt tải điện lại."
   easy:
     en: "The ions next to the border have lost their partners. They push back, but most pairs still meet."
     vi: "Các ion cạnh ranh giới đã mất bạn. Chúng đẩy lại, nhưng phần lớn các cặp vẫn gặp nhau."
   hard:
     en: "The push back is strong now. The next pair often fails."
-    vi: "Lực đẩy lại nay đã mạnh. Cặp tiếp theo thường không gặp được nhau."
+    vi: "Bây giờ sức đẩy lại đã mạnh. Cặp tiếp theo thường không gặp được nhau."
   still:
     en: "Hardly any pair can meet any more. The crossing stops, and the empty zone stays as wide as it is."
-    vi: "Hầu như không cặp nào còn gặp được nhau. Việc đi qua dừng lại, và vùng trống giữ nguyên độ rộng."
+    vi: "Hầu như không cặp nào còn gặp được nhau. Việc đi qua dừng lại, và lớp nghèo giữ nguyên bề rộng."
 # The numbers come from a second program in Python.
 checks:
   - in: {gone: 3, atoms: 1}
