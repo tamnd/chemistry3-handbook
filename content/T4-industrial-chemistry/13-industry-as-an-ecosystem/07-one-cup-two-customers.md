@@ -67,6 +67,6 @@ What the thermometer would show in round 1 if no heat went into the air. The num
 
 *Look at the clock.* In @fig:twn-lab-two-lines the lines run close to each other after some minutes and then hardly move. The last degree takes longer than the first ten. A works cannot wait for it. It takes a larger wall in place of a longer time, or it does without the last degree.
 
-*And if round 2 wins?* The gain is small, one eighth, so a loss can hide it. Ask three questions. Was the second warm water hotter than the first? Did the cup stand in the air between A and B? Was the cold water really the same? Then repeat the round that you trust least. A result that you do not like is no reason to throw it away. A reason is only a fault that you can name.
+*And if round 2 wins?* The gain is small, one eighth, so a loss can hide it. Ask three questions. Was the second warm water hotter than the first? Did the cup stand in the air between A and B? Was the cold water the same? Then repeat the round that you trust least. A result that you do not like is no reason to throw it away. A reason is only a fault that you can name.
 
 If you want to go on, think of a third bowl. Would you win another eighth?

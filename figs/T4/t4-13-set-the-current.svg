@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.26pt" height="212.76pt" viewBox="0 0 366.26 212.76">
 <!-- figure t4-13-set-the-current from figs/T4/t4-13-set-the-current.py, function f; fig:twn-set-the-current -->
-<metadata id="m3-figure">{"name": "t4-13-set-the-current", "source": "figs/T4/t4-13-set-the-current.py", "function": "f", "labels": ["fig:twn-set-the-current"], "sha256": "e4eeafb62940561dbb80017ae139d6dbbb083bc3861c5c587b820bc07ed75623", "kind": "graph", "alt": "A graph. The horizontal axis is the carbon dioxide of a kilowatt hour from 0 to 700 grams. A rising line gives the carbon dioxide of a tonne of ammonia from water: 0.25 tonnes in Norway, 1.0 in Denmark, 2.9 in Germany, about 4.1 in the world and in Vietnam, 6.0 in India. A level line at 1.54 is the route from gas. They meet at 173 grams."}</metadata>
+<metadata id="m3-figure">{"name": "t4-13-set-the-current", "source": "figs/T4/t4-13-set-the-current.py", "function": "f", "labels": ["fig:twn-set-the-current"], "sha256": "4b34ac26ac33ce12945afce01bcb3b4c0a6acaa1cbf1d23efef8ff803522f3ae", "kind": "graph", "alt": "A graph. The horizontal axis is the carbon dioxide of a kilowatt hour from 0 to 700 grams. A rising line gives the carbon dioxide of a tonne of ammonia from water: 0.25 tonnes in Norway, 1.0 in Denmark, 2.9 in Germany, about 4.1 in the world and in Vietnam, 6.0 in India. A level line at 1.54 is the route from gas. They meet at 173 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
