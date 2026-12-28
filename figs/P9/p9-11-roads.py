@@ -32,7 +32,7 @@ def valley(c):
     page(c, FULL, 2.8)
     x = np.linspace(0, 1, 200)
     hill = np.exp(-((x - 0.5) / 0.17) ** 2)
-    low = 1.35 + 0.7 * x + 2.35 * hill
+    low = 1.35 + 0.7 * x + 1.95 * hill
     high = 5.9 - 1.45 * hill
     u = 1.7 + 9.4 * x
     c.path(list(zip(u, low, strict=True)), color=INK, width=1.6)
@@ -43,13 +43,13 @@ def valley(c):
     star(c, 13.15, 5.95)
     photon(c, (2.1, 1.5), (2.1, 5.75), 300)
     words(c, 2.3, 3.4, "a photon", pos="right")
-    wavy(c, (6.4, 4.4), (6.4, 4.14), color=GREY, amp=0.05, turns=1)
-    words(c, 6.4, 5.05, "valley", color=STAR)
-    words(c, 6.4, 2.6, "mountain")
-    way(c, (5.75, 3.75), (4.95, 2.55), color=DONE)
-    way(c, (7.05, 3.95), (7.85, 2.75), color=DONE)
-    words(c, 4.7, 3.35, "back", pos="left", color=DONE)
-    words(c, 8.1, 3.55, "on to the ring", pos="right", color=DONE)
+    wavy(c, (6.4, 4.38), (6.4, 3.72), color=GREY, amp=0.07, turns=2)
+    words(c, 6.4, 4.95, "valley", color=STAR)
+    words(c, 6.4, 2.75, "mountain")
+    way(c, (5.3, 3.35), (4.55, 2.35), color=DONE)
+    way(c, (7.45, 3.5), (8.25, 2.6), color=DONE)
+    words(c, 4.6, 3.05, "back", pos="left", color=DONE)
+    words(c, 8.15, 3.3, "on to the ring", pos="right", color=DONE)
     words(c, 6.4, 6.75, "a sketch, not measured", color=GREY)
     c.arrow((3.9, 0.55), (9.0, 0.55), color=GREY, width=1.0)
     words(c, 6.4, 0.2, "the ends turn against each other", color=GREY)
@@ -77,7 +77,7 @@ def downhill(c):
     words(c, 10.3, b - 0.42, "cyclobutane")
     words(c, 10.3, b + 0.4, "26.6")
     t = np.linspace(0, 1, 80)
-    pts = [(4.6 + 4.4 * s, (1 - s) * a + s * b + 2.75 * math.sin(math.pi * s) ** 2) for s in t]
+    pts = [(4.6 + 4.4 * s, a + (b - a) * s * s * (3 - 2 * s) + 2.75 * math.sin(math.pi * s) ** 2) for s in t]
     c.path(pts[:22], color=GREY, width=1.4)
     c.path(pts[21:57], color=GREY, width=1.4, dash="dashed")
     c.path(pts[56:], color=GREY, width=1.4)
@@ -167,11 +167,13 @@ def cut(c):
     photon(c, (0.45, 5.25), (1.05, 4.6), 430)
     star(c, 2.85, 4.4)
     way(c, (5.07, 3.6), (5.07, 1.95), color=DONE)
-    words(c, 5.25, 2.85, "one electron", pos="right", color=DONE)
+    words(c, 5.25, 2.85 + 0.22, "one", pos="right", color=DONE)
+    words(c, 5.25, 2.85 - 0.22, "electron", pos="right", color=DONE)
     words(c, 8.39, 2.85, "one bond, then", color=BAD)
     words(c, 8.39, 2.35, "the other", color=BAD)
     way(c, (11.71, 1.95), (11.71, 3.6), color=DONE)
-    words(c, 11.89, 2.85, "one electron", pos="right", color=DONE)
+    words(c, 11.89, 2.85 + 0.22, "one", pos="right", color=DONE)
+    words(c, 11.89, 2.85 - 0.22, "electron", pos="right", color=DONE)
 
 
 @figure("p9-11-error-in-the-text", size=(FULL, 2.5), aspect="auto", kind="drawing",

@@ -29,11 +29,11 @@ chbFigure("marked-ends", (function () {
   function curl(x, y, r, clock, hex) {    /* an arrow round (x, y) over the top */
     var d = "", k, a, p, q, n = 24;
     for (k = 0; k <= n; k += 1) {
-      a = (clock ? -50 + 100 * k / n : 50 - 100 * k / n) * PI / 180;
+      a = (clock ? -36 + 72 * k / n : 36 - 72 * k / n) * PI / 180;
       p = [x + r * Math.sin(a), y - r * Math.cos(a)];
       d += (k ? "L" : "M") + p[0].toFixed(2) + " " + p[1].toFixed(2);
     }
-    a = (clock ? 50 : -50) * PI / 180;
+    a = (clock ? 36 : -36) * PI / 180;
     q = clock ? 1 : -1;
     d += "M" + (p[0] - q * 9 * Math.cos(a - q * 0.45)).toFixed(2) + " " + (p[1] - q * 9 * Math.sin(a - q * 0.45)).toFixed(2) + "L" + p[0].toFixed(2) + " " + p[1].toFixed(2);
     d += "L" + (p[0] - q * 9 * Math.cos(a + q * 0.55)).toFixed(2) + " " + (p[1] - q * 9 * Math.sin(a + q * 0.55)).toFixed(2);
