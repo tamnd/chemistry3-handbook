@@ -13,7 +13,7 @@ def walk(c):
     top = first_letters(28)
     for y, n in ((5.75, 12), (1.3, 22)):
         first = max(0, n - 10)
-        bubble(c, 0.85, y, top, (first - 1, n), (first, n - 1), 0.43, 0.35, "scriptsize", tail=(0.9, y + 2.75), names=False)
-        words(c, 1.2, y + 3.0, f"message, {n} letters", "right", RNA)
+        bubble(c, 1.5, y, top, (first - 2, n), (first, n - 1), 0.41, 0.34, "scriptsize", tail=(0.75, y + 2.75), names=False)
+        words(c, 1.7, y + 3.05, f"message, {n} letters", "right", RNA)
     words(c, 12.9, 8.75, "after 12 letters", "left")
     words(c, 12.9, 4.3, "after 22 letters", "left")
