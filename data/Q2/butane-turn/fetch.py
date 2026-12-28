@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Butane, turned about its middle bond: the energy by a force field, GFN2-xTB, HF, B3LYP with and without D4, and MP2. For Chapter 7 of volume Q2.
+
+usage:
+  python fetch.py --check        check the tables. Only the standard library, no network
+  python fetch.py --cheap XTB    the curves by MMFF94 (RDKit) and GFN2-xTB (the program XTB), every 15 degrees, some minutes
+  python fetch.py --make         six angles with PySCF. A stopped run goes on where it ended
+"""
+
+import csv
+import math
+import os
+import subprocess
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+KJ = 2625.4996                                    # kJ/mol for one hartree
+CAL = 4.184
+CC, CH = 1.53, 1.09                               # the lengths of the first guess, in angstrom
+ANGLES = (180, 120, 90, 65, 30, 0)                # 180 and 65 are free to move to their valley, the others are held
+METHODS = ("HF", "B3LYP", "B3LYP_D4", "MP2")
+
+
+def table(name):
+    path = os.path.join(HERE, "extract", name + ".csv")
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def write(name, head, rows):
+    with open(os.path.join(HERE, "extract", name + ".csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(head)
+        w.writerows(rows)
+
+
+def chain(turn):
+    """The places of the 14 atoms: carbon 0 to 3, then ten hydrogens. `turn` is the angle of the middle bond in degrees."""
+    half = math.acos(-1 / 3) / 2
+    c, s = math.cos(half), math.sin(half)
+    carbon = [(i * CC * s, (i % 2) * CC * c, 0.0) for i in range(4)]
+    atoms, hydrogen = [("C", p) for p in carbon], []
+    for i, (x, y, z) in enumerate(carbon):
+        up = 1 if i % 2 else -1
+        hydrogen += [(i, (x, y + up * CH * c, z + side * CH * s)) for side in (1, -1)]
+        if i in (0, 3):
+            hydrogen.append((i, (x + (-1 if i == 0 else 1) * CH * s, y - up * CH * c, z)))
+    # the second half is turned about the line from carbon 1 to carbon 2
+    a, b = carbon[1], carbon[2]
+    axis = [(q - p) / CC for p, q in zip(a, b)]
+    t = math.radians(turn - 180)
+
+    def moved(p):
+        v = [i - j for i, j in zip(p, b)]
+        along = sum(i * j for i, j in zip(v, axis))
+        side = (axis[1] * v[2] - axis[2] * v[1], axis[2] * v[0] - axis[0] * v[2], axis[0] * v[1] - axis[1] * v[0])
+        return tuple(b[k] + v[k] * math.cos(t) + side[k] * math.sin(t) + axis[k] * along * (1 - math.cos(t)) for k in range(3))
+    return [(e, moved(p) if i == 3 else p) for i, (e, p) in enumerate(atoms)] + [("H", moved(p) if i > 1 else p) for i, p in hydrogen]
+
+
+BONDS = [(0, 1), (1, 2), (2, 3), (0, 4), (0, 5), (0, 6), (1, 7), (1, 8), (2, 9), (2, 10), (3, 11), (3, 12), (3, 13)]
+
+
+def angle(x):
+    a, b, c, d = x[:4]
+    u, v, w = ([q - p for p, q in zip(s, t)] for s, t in ((a, b), (b, c), (c, d)))
+    n = (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+    m = (v[1] * w[2] - v[2] * w[1], v[2] * w[0] - v[0] * w[2], v[0] * w[1] - v[1] * w[0])
+    dot = [sum(i * j for i, j in zip(p, q)) for p, q in ((v, v), (u, m), (n, m))]
+    return abs(math.degrees(math.atan2(math.sqrt(dot[0]) * dot[1], dot[2])))
+
+
+def cheap(program):
+    from rdkit import Chem
+    from rdkit.Chem import rdForceFieldHelpers as F
+    from rdkit.Geometry import Point3D
+
+    q = Chem.RWMol()
+    for a, _ in chain(180):
+        q.AddAtom(Chem.Atom(a))
+    for i, j in BONDS:
+        q.AddBond(i, j, Chem.BondType.SINGLE)
+    for a in q.GetAtoms():
+        a.SetNoImplicit(True)
+    q = q.GetMol()
+    Chem.SanitizeMol(q)
+    p, rows = F.MMFFGetMoleculeProperties(q), []
+    for v in [*range(0, 181, 15), "valley", "far valley"]:
+        first = {"valley": 65, "far valley": 180}.get(v, v)
+        atoms, c = chain(first), Chem.Conformer(14)
+        for i, (_, x) in enumerate(atoms):
+            c.SetAtomPosition(i, Point3D(*x))
+        q.RemoveAllConformers()
+        q.AddConformer(c)
+        f = F.MMFFGetMoleculeForceField(q, p)
+        if v == first:
+            f.MMFFAddTorsionConstraint(0, 1, 2, 3, False, float(v), float(v), 5000.0)
+        f.Minimize(maxIts=20000, forceTol=1e-6, energyTol=1e-9)
+        force = F.MMFFGetMoleculeForceField(q, p).CalcEnergy() * CAL
+        x = [tuple(r) for r in q.GetConformer().GetPositions()]
+        y = xtb(program, x, ["--opt", "tight"], v if v == first else None)[1]
+        rows.append([v if v == first else "free", "%.1f" % angle(x), "%.3f" % force, "%.1f" % angle(y), "%.7f" % xtb(program, y, [])[0]])
+        print(*rows[-1], flush=True)
+    write("cheap", ["held_deg", "MMFF94_deg", "MMFF94_kJ_mol", "GFN2_deg", "GFN2_Eh"], rows)
+
+
+def xtb(program, x, args, hold=None):
+    """The energy in hartree and the places after the run."""
+    with tempfile.TemporaryDirectory() as d:
+        with open(os.path.join(d, "a.xyz"), "w", encoding="utf-8") as f:
+            f.write("14\n\n" + "".join("%s %.8f %.8f %.8f\n" % (a, *p) for (a, _), p in zip(chain(180), x)))
+        if hold is not None:
+            with open(os.path.join(d, "hold.inp"), "w", encoding="utf-8") as f:
+                f.write("$constrain\n  force constant=5.0\n  dihedral: 1, 2, 3, 4, %.3f\n$end\n" % hold)
+            args = args + ["--input", "hold.inp"]
+        r = subprocess.run([program, "a.xyz", "--gfn", "2"] + args, cwd=d, capture_output=True, text=True, env=dict(os.environ, OMP_NUM_THREADS="1"), check=False).stdout
+        e = [float(line.split()[-3]) for line in r.split("\n") if "TOTAL ENERGY" in line][-1]
+        end = os.path.join(d, "xtbopt.xyz")
+        if os.path.exists(end):
+            with open(end, encoding="utf-8") as f:
+                x = [tuple(float(v) for v in line.split()[1:4]) for line in f.read().split("\n")[2:16]]
+        return e, x
+
+
+def make():
+    from pyscf import dft, gto, lib, mp, scf
+    from pyscf.geomopt.geometric_solver import kernel
+
+    lib.num_threads(int(os.environ.get("OMP_NUM_THREADS", "1")))
+
+    def functional(m):
+        k = dft.RKS(m).density_fit()
+        k.xc, k.disp, k.conv_tol = "b3lyp", "d4", 1e-10
+        k.grids.level = 4
+        return k
+
+    rows = [list(r.values()) for r in table("good")]
+    shapes = [list(r.values()) for r in table("shapes")]
+    for v in ANGLES[len(rows):]:
+        m, more = gto.M(atom=chain(v), basis="def2-svp", verbose=0), {}
+        with tempfile.TemporaryDirectory() as d:
+            if v not in (180, 65):
+                more = {"constraints": os.path.join(d, "hold.txt")}
+                with open(more["constraints"], "w", encoding="utf-8") as f:
+                    f.write("$set\ndihedral 1 2 3 4 %d\n" % v)
+            ok, m = kernel(functional(m), maxsteps=80, **more)
+        x = [tuple(p) for p in m.atom_coords(unit="Angstrom").tolist()]
+        m = gto.M(atom=[(a, p) for (a, _), p in zip(chain(180), x)], basis="def2-tzvp", verbose=0)
+        k = functional(m).run()
+        far = k.scf_summary["dispersion"]                                    # D4 adds the same number to each shape that has these places
+        f = scf.RHF(m).density_fit().run(conv_tol=1e-10)
+        e = mp.MP2(f, frozen=4).run().e_tot                                  # the four inner pairs stay where they are
+        rows.append(["free" if v in (180, 65) else v, "%.1f" % angle(x)] + ["%.7f" % u for u in (f.e_tot, k.e_tot - far, k.e_tot, e)])
+        shapes += [[rows[-1][1], a] + ["%.5f" % u for u in p] for (a, _), p in zip(chain(180), x)]
+        print(ok, *rows[-1], flush=True)
+        write("shapes", ["angle_deg", "atom", "x_angstrom", "y_angstrom", "z_angstrom"], shapes)
+        write("good", ["held_deg", "angle_deg"] + [k + "_Eh" for k in METHODS], rows)
+
+
+def check():
+    few, good = table("cheap"), table("good")
+    assert len(few) == 15 and len(good) == 6 and len(table("shapes")) == 6 * 14
+    far = min(few, key=lambda r: float(r["GFN2_Eh"]))
+    print("angle  MMFF94   GFN2")
+    for r in few:
+        print("%5s %7.1f %7.1f" % (r["MMFF94_deg"], float(r["MMFF94_kJ_mol"]) - min(float(s["MMFF94_kJ_mol"]) for s in few), (float(r["GFN2_Eh"]) - float(far["GFN2_Eh"])) * KJ))
+    print("angle  " + "  ".join(METHODS))
+    for r in good:
+        assert r["held_deg"] == "free" or abs(float(r["angle_deg"]) - float(r["held_deg"])) < 0.6
+        t = [(float(r[k + "_Eh"]) - float(good[0][k + "_Eh"])) * KJ for k in METHODS]
+        assert all(v > -1e-9 for v in t)                                       # the flat zigzag is the lowest by each method
+        print("%5s " % r["angle_deg"] + " ".join("%7.1f" % v for v in t))
+    print("butane-turn: 6 angles, %d methods, all right" % (2 + len(METHODS)))
+
+
+if __name__ == "__main__":
+    if "--cheap" in sys.argv:
+        cheap(sys.argv[sys.argv.index("--cheap") + 1])
+    else:
+        if "--make" in sys.argv:
+            make()
+        check()
