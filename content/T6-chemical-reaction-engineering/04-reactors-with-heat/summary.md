@@ -13,7 +13,7 @@ The chapter in one sketch: line, curve, cooler, line.
 - *A straight line.* Without a wall that lets heat pass, temperature and conversion climb together. A thermometer is then a meter of conversion (@def:wrm-adiabatic-line).
 - *The line knows no time.* No rate and no volume stands in it (@sec:wrm-not-in-the-line).
 - *One bed has one end.* The line meets the falling curve once (@prop:wrm-one-bed-has-an-end). Our gas from 300 °C stops at 415 °C and 0.957.
-- *Colder in, further out,* as long as the bed is awake (@sec:wrm-start-colder, @sec:wrm-sleeping-bed).
+- *Colder in, further out,* as long as the bed is awake (@sec:wrm-start-colder).
 - *Faster and less far.* Warmth does both. Far from the curve the speed counts, close to it the limit (@sec:wrm-two-effects).
 - *A valley from heat.* Along the line the rate goes up and then down. A tank at the hot end can then beat a tube, in our liquid by 24 times (@sec:wrm-valley).
 - *Four places for the cold:* between beds, at the wall, as cold feed, through the feed. Each has a weak side (@sec:wrm-side-by-side).

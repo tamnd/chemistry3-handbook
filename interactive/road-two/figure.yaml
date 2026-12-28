@@ -1,0 +1,39 @@
+# P9, chapter 10. Road two of a ketone (Norrish type II), drawn with pentan-2-one. The record of the electrons is mechanisms/pentan-2-one-road-two.yaml.
+# The still picture is figs/P9/p9-10-roads.py (road_two).
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: pieces
+    label: {en: "Pieces", vi: "Số mảnh"}
+    digits: 0
+  - key: big
+    label: {en: "Carbon atoms in the larger piece", vi: "Số nguyên tử carbon trong mảnh lớn hơn"}
+    digits: 0
+say:
+  ring:
+    en: "The molecule has taken a photon. Its chain bends, and the oxygen atom reaches a hydrogen atom of the third carbon atom, γ."
+    vi: "Phân tử đã nhận một photon. Mạch của nó uốn lại, và nguyên tử oxy với tới một nguyên tử hydro ở nguyên tử carbon thứ ba, γ."
+  moved:
+    en: "The hydrogen atom has changed its owner. Two carbon atoms now have a single electron each. The bond between α and β is about to open."
+    vi: "Nguyên tử hydro đã đổi chủ. Nay hai nguyên tử carbon mỗi nguyên tử có một electron độc thân. Liên kết giữa α và β sắp mở."
+  cut:
+    en: "The chain is cut, and no radical is left. The two pieces are ethene and an enol."
+    vi: "Mạch đã bị cắt, và không còn gốc tự do nào. Hai mảnh là ethen và một enol."
+  end:
+    en: "The enol moves its hydrogen atom and becomes acetone. This step needs no light."
+    vi: "Enol chuyển nguyên tử hydro của nó và trở thành aceton. Bước này không cần ánh sáng."
+# By hand: pentan-2-one has five carbon atoms. Ethene takes two, and three are left for the enol and for acetone.
+checks:
+  - in: {n: 0}
+    out: {pieces: 1, big: 5, say: ring}
+  - in: {n: 1}
+    out: {pieces: 1, big: 5, say: moved}
+  - in: {n: 2}
+    out: {pieces: 2, big: 3, say: cut}
+  - in: {n: 3}
+    out: {pieces: 2, big: 3, say: end}

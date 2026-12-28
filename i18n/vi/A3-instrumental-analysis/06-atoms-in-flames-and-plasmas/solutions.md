@@ -1,5 +1,5 @@
 ---
-title: "title: Lời giải"
+title: Lời giải
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/solutions.md
 source_hash: 354a9688
 translator: agent:vi-2026-12

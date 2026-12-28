@@ -72,7 +72,7 @@ Now back to the copper on the silicon. No wall holds them. Each one holds the ot
 *Look back.* That is a tenth of a hair, and it sounds like nothing. As a strain it is 1.2 thousandths. The layer between the two has to take this up, each time the chip gets warm and cold again. Many small times can add up to a crack (Chapter 13).
 :::
 
-That is why the plate under a chip is asked two questions. It has to lead heat, and it has to grow like silicon. Copper wins the first and loses the second. Aluminium nitride and alumina are nearer to silicon in the second.
+That is why the plate under a chip is asked two questions. It has to lead heat, and it has to grow like silicon. Copper wins the first and loses the second. Alumina is much nearer to silicon in the second, with 4.6.
 
 If the two strips are thin, they find another way out. They bow.
 

@@ -1,0 +1,14 @@
+key: hood2023
+type: article
+authors: [Drew M. Hood, Ryan A. Johnson, David J. Vinyard, Frank R. Fronczek, George G. Stanley]
+title: "Cationic Cobalt(II) Bisphosphine Hydroformylation Catalysis: In Situ Spectroscopic and Reaction Studies"
+journal: "Journal of the American Chemical Society"
+year: 2023
+volume: "145"
+number: "36"
+pages: "19715-19726"
+doi: "10.1021/jacs.3c04866"
+open: true
+note: "Read in part. CC BY 4.0."
+uses:
+  I3/14: "A cobalt catalyst that comes near to rhodium, and the tests for what does the work."

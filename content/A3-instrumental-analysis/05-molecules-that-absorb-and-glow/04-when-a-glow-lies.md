@@ -86,7 +86,7 @@ The loan runs for about 19 nanoseconds. In this time a chloride ion of the salt 
 **Quenching** is the loss of glow because another particle takes the energy from the excited molecule before it can shine. The substance that is measured is not used up.
 :::
 
-How much salt does it need? The glow that is left is $1/(1 + K\,[\mathrm{Cl^-}])$. From the measured speed of these bumps, $5.2 \times 10^{9}$ L/(mol s) [@gutow2005], and the lifetime we get $K = 5.2 \times 10^{9} \times 19.3 \times 10^{-9} = 100$ L/mol. So with 10 mmol/L of chloride half of the glow is left. With 100 mg of chloride in a litre, 2.8 mmol/L, it is still 78 %. A drinking water can have that much. Somebody who makes the standards with pure water and dilutes the sample with tap water loses a fifth, and does not notice.
+How much salt does it need? The glow that is left is $1/(1 + K\,[\mathrm{Cl^-}])$. From the measured speed of these bumps, $5.2 \times 10^{9}$ L/(mol s) [@gutow2005], and the lifetime we get $K = 5.2 \times 10^{9} \times 19.2 \times 10^{-9} = 100$ L/mol. So with 10 mmol/L of chloride half of the glow is left. With 100 mg of chloride in a litre, 2.8 mmol/L, it is still 78 %. A drinking water can have that much. Somebody who makes the standards with pure water and dilutes the sample with tap water loses a fifth, and does not notice.
 
 ## One question to the sample {#sec:glw-dilute}
 

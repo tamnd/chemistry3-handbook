@@ -1,0 +1,12 @@
+key: hudson1969
+type: report
+authors: [C. Michael Hudson]
+title: "Effect of stress ratio on fatigue-crack growth in 7075-T6 and 2024-T3 aluminum-alloy specimens"
+publisher: "NASA Technical Note D-5390"
+year: 1969
+url: https://ntrs.nasa.gov/citations/19690025326
+accessed: 2026-12-28
+open: true
+note: "Read, with the page pictures of Tables I and II. Free for public use. The numbers of loads are means of repeated tests."
+uses:
+  M3/13: "The crack that grows with the number of loads; the toughness of thin sheet; the data set M3/fatigue-naca."

@@ -1,0 +1,14 @@
+key: chung2010
+type: article
+authors: [Wilfredo Credo Chung, Shinkoh Nanbu, Toshimasa Ishida]
+title: "Nonadiabatic ab initio dynamics of a model protonated Schiff base of 9-cis retinal"
+journal: "The Journal of Physical Chemistry A"
+volume: 114
+number: 32
+year: 2010
+pages: 8190-8201
+doi: 10.1021/jp103253b
+open: false
+note: "A calculation. The excited state of the 9-cis form has a barrier, and it turns more slowly and with a smaller yield. We read the abstract."
+uses:
+  P9/09: "Why the cousin is slower."

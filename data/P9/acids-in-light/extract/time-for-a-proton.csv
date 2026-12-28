@@ -1,0 +1,8 @@
+# rate constant for the loss of the proton of an excited photoacid, in 1/s
+acid,liquid,k_per_s
+B,water,3e11
+B,methanol,8e9
+B,ethanol,5e9
+B,DMSO,1.25e9
+B,acetone,0.25e9
+HMCH,water,9.1e11

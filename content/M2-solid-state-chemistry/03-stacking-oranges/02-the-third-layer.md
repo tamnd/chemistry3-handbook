@@ -52,7 +52,7 @@ The view from the side is the one that you should learn to draw (@fig:ccp-letter
 Is one of these stacks fuller than another?
 
 Think of the floor. In a packed layer each ball owns the same area, the rhombus of @fig:ccp-square-and-hexagon. Think of the height. A ball in a hollow stands on three balls. The four of them are a tetrahedron with the edge $d$, and its height is
-$$ h = \sqrt{\tfrac23}\;d = 0.816\,d . $$ {#eq:ccp-layer-height}
+$$ h = \sqrt{\tfrac23}\;d = \qty{0.816}{}\,d . $$ {#eq:ccp-layer-height}
 It does not ask whether the hollow was a B or a C. So each layer adds the same height with the same number of balls, and the stack fills the same share whatever its letters are.
 
 Why is the height $\sqrt{2/3}\,d$? The top of the tetrahedron stands over the middle of the triangle below, and the middle lies $d/\sqrt3$ from each corner. So $h^2 = d^2 - d^2/3 = \frac23 d^2$.

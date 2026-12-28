@@ -122,10 +122,10 @@ Nobody gets a grade here. Lost points show which pages to read once more.
 | Points lost in | Read again |
 | :-- | :-- |
 | Part 1 | @sec:rtd-colour-to-e and @sec:rtd-columns, with the ten rows |
-| Part 2 | @sec:rtd-mean-is-tau and @sec:rtd-tail |
+| Part 2 | @sec:rtd-mean-is-tau, to its end |
 | Part 3, the sum | @sec:mdl-ten-rows |
 | Part 3, the row | @sec:mdl-from-spread-to-n |
-| Part 4 | @sec:mdl-first-the-account and @sec:mdl-a-range |
+| Part 4 | @sec:mdl-first-the-account, to its end |
 
 With 16 points and more you have the whole way in your hands, from a record to a promise that you can keep. With fewer, wait a week and take the second record.
 

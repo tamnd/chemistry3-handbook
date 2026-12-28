@@ -1,0 +1,51 @@
+# M3, chapter 11. Each molecule tries one of 30 places, in an order that a formula gives and that looks like chance. It stays when the place is free. "mean" is the number of used
+# places after very many such runs, 30 (1 - (29/30)^n). The still picture is figs/M3/m3-11-one-layer-and-full.py.
+inputs:
+  - key: sent
+    label: {en: "Molecules that were sent", vi: "Số phân tử đã gửi đến"}
+    min: 0
+    max: 150
+    step: 5
+    start: 15
+readout:
+  - key: used
+    label: {en: "Places used", vi: "Số chỗ đã có phân tử"}
+    unit: ""
+    digits: 0
+  - key: vain
+    label: {en: "Came in vain", vi: "Số phân tử đến mà phải đi"}
+    unit: ""
+    digits: 0
+  - key: mean
+    label: {en: "Places used in the mean of many runs", vi: "Số chỗ đã dùng, trung bình của nhiều lần thử"}
+    unit: ""
+    digits: 1
+say:
+  empty:
+    en: "The surface is empty. Send the first molecules."
+    vi: "Bề mặt còn trống. Hãy gửi các phân tử đầu tiên đến."
+  early:
+    en: "Most molecules find a free place. The curve climbs almost as if all stayed."
+    vi: "Phần lớn phân tử gặp một chỗ trống. Đường cong đi lên gần như khi tất cả ở lại."
+  late:
+    en: "Now most of them find a taken place and leave. The curve gets flat."
+    vi: "Bây giờ phần lớn phân tử gặp chỗ đã có phân tử khác và đi mất. Đường cong nằm ngang dần."
+  full:
+    en: "All places are taken. Send as many as you like: the layer stays one layer."
+    vi: "Mọi chỗ đều đã có phân tử. Gửi thêm bao nhiêu cũng vậy: vẫn chỉ có một lớp."
+# A second calculation: used(n) in Python.
+checks:
+  - in: {sent: 0}
+    out: {used: 0, vain: 0, mean: 0, say: empty}
+  - in: {sent: 15}
+    out: {used: 11, vain: 4, mean: 11.9585099807, say: early}
+  - in: {sent: 30}
+    out: {used: 19, vain: 11, mean: 19.1501545962, say: early}
+  - in: {sent: 60}
+    out: {used: 26, vain: 34, mean: 26.0760284904, say: late}
+  - in: {sent: 100}
+    out: {used: 29, vain: 71, mean: 28.9888965956, say: late}
+  - in: {sent: 105}
+    out: {used: 30, vain: 75, mean: 29.1465476304, say: full}
+  - in: {sent: 150}
+    out: {used: 30, vain: 120, mean: 29.8143765964, say: full}

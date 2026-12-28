@@ -33,4 +33,4 @@ figures:
   - m2-01-problem-tetragonal-cell
 sims: []
 data: [M2/cells-of-m2]
-sources: [bragg1922, brock1980, casas2026, cod1011282, cod2300449, cod3500015, cod5000115, cod5000216, cod9000107, cod9000926, cod9003112, cod9003308, cod9004141, cod9007457, cod9007497, cod9008459, cod9008463, cod9008597, cod9008694, cod9008789, cod9011997, cod9011998, handbookchlorargyrite, handbookcopper, handbookcuprite, handbookgalena, handbookgold, handbookhalite, handbookmagnetite, handbookpyrite, handbookrutile, handbooksilver, handbooksylvite, handbookvilliaumite, mascarenhas2020, taber2012]
+sources: [bragg1922, brock1980, casas2026, cod1011282, cod2300449, cod3500015, cod5000115, cod5000216, cod9000107, cod9000926, cod9003112, cod9003308, cod9004141, cod9007457, cod9007497, cod9008459, cod9008463, cod9008597, cod9008694, cod9008789, cod9011997, cod9011998, handbookchlorargyrite, handbookcopper, handbookcuprite, handbookgalena, handbookgold, handbookhalite, handbookmagnetite, handbookpyrite, handbookrutile, handbooksilver, handbooksylvite, handbookvilliaumite, mascarenhas2020, poisoncontrol2026, taber2012]

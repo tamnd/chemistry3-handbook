@@ -72,7 +72,7 @@ It can be measured. The energy of a fault is given for its area, because twice t
 : Three metals with a cubic stack [@wikipediastackingfault2026].
 
 Is that much? Turn it into a number for each mole of atoms in the faulty layer. In copper an atom owns the area $\frac{\sqrt3}{2}d^2$ in its layer, with $d = 255.6$ pm. That is $5.66\times10^{-20}$ m². For 75 mJ/m²:
-$$ 0.075\times5.66\times10^{-20}\times6.022\times10^{23} = \qty{2.6e3}{J/mol} . $$
+$$ \qty{0.075}{}\times\qty{5.66e-20}{}\times\qty{6.022e23}{} = \qty{2.6e3}{J/mol} . $$
 
 So 2.6 kJ for a mole of atoms along the fault. To take copper apart into single atoms costs 338 kJ/mol [@wagman1968]. The fault is a matter of less than one percent, and only for the layer where it lies (@fig:ccp-two-stacks-almost-equal).
 

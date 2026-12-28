@@ -1,0 +1,14 @@
+key: ladanyi2017
+type: article
+authors: [Vít Ladányi, Pavel Dvořák, Jamaludin Al Anshori, Ľubica Vetráková, Jakob Wirz, Dominik Heger]
+title: "Azobenzene photoisomerization quantum yields in methanol redetermined"
+journal: "Photochemical & Photobiological Sciences"
+volume: 16
+number: 12
+year: 2017
+pages: 1757-1761
+doi: 10.1039/c7pp00315c
+open: false
+note: "We read the abstract. We took no number from it."
+uses:
+  P9/09: "Measured yields of azobenzene exist."

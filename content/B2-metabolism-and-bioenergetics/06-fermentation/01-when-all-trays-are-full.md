@@ -18,7 +18,7 @@ One glucose loads two trays, so the trays must be emptied as fast as they are lo
 A muscle, invented for this page, holds 0.5 mmol of empty NAD⁺ in each kilogram. In hard work it sends 1 mmol of glucose per kilogram through glycolysis in each second. *No tray is emptied any more. When does glycolysis stop?*
 
 *Solution.* Each glucose loads two trays, so 2 mmol of trays per kilogram are loaded in a second. The stock lasts for
-$$ t = \frac{0.5\ \text{mmol/kg}}{2\ \text{mmol/(kg s)}} = \qty{0.25}{s}. $$
+$$ t = \frac{\qty{0.5}{}\ \text{mmol/kg}}{2\ \text{mmol/(kg s)}} = \qty{0.25}{s}. $$
 
 *Check.* In this time only $0.25 \times 1 = 0.25$ mmol of glucose per kilogram has gone through. It has loaded $2 \times 0.25 = 0.5$ mmol of trays, and this is the whole stock.
 :::

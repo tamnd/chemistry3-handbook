@@ -1,0 +1,11 @@
+key: faafirstjet2026
+type: web
+title: "De Havilland DH-106 Comet 1 (Lessons Learned)"
+publisher: "Federal Aviation Administration"
+year: 2026
+url: https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV
+accessed: 2026-12-28
+open: true
+note: "Read. The page has the name of the type in its title. It gives the flights of the tank test, of the aircraft and of the trial body, and says why the trial misled."
+uses:
+  M3/13: "The body in the water tank, and the trial body that had borne twice the pressure."

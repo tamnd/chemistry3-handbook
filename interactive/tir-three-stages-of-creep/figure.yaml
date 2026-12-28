@@ -1,0 +1,50 @@
+# M3, chapter 13. The invented bar of the example "From six weeks to ten years": it breaks after 10^(18400/T - 20) hours (rule of Larson and Miller with
+# the number 20). The strain depends only on the used share of the life. The dashed curve is 800 K. The still picture is
+# figs/M3/m3-13-three-stages-of-creep.py.
+inputs:
+  - key: kelvin
+    label: {en: "Temperature of the bar", vi: "Nhiệt độ của thanh"}
+    unit: K
+    min: 775
+    max: 825
+    step: 1
+    start: 800
+readout:
+  - key: life
+    label: {en: "Hours until it breaks", vi: "Số giờ đến khi đứt"}
+    digits: 0
+  - key: days
+    label: {en: "The same in days", vi: "Tính theo ngày"}
+    digits: 0
+say:
+  still:
+    en: "Cooler: the bar is still whole at the right edge. It creeps all the same, and you see only its first stages."
+    vi: "Nguội hơn: đến mép phải thanh vẫn chưa đứt. Nó vẫn đang rão, bạn mới thấy những giai đoạn đầu."
+  all:
+    en: "All three stages are in view: slower and slower, steady, faster and faster. At the cross the bar breaks."
+    vi: "Thấy đủ ba giai đoạn: chậm dần, đều, rồi nhanh dần. Thanh đứt ở dấu chéo."
+  short:
+    en: "A little hotter, and the same three stages are over within days. The dashed curve is the bar at 800 K."
+    vi: "Nóng thêm một chút, ba giai đoạn ấy qua hết trong vài ngày. Đường nét đứt là thanh ở 800 K."
+# Computed again in Python with 40 digits, without the program of the figure.
+checks:
+  - in: {kelvin: 775}
+    out: {life: 5519.95432128, days: 229.99809672, say: still}
+  - in: {kelvin: 780}
+    out: {life: 3888.15518031, days: 162.006465846, say: still}
+  - in: {kelvin: 788}
+    out: {life: 2240.02985748, days: 93.3345773948, say: still}
+  - in: {kelvin: 789}
+    out: {life: 2092.46914203, days: 87.1862142513, say: all}
+  - in: {kelvin: 790}
+    out: {life: 1954.96614309, days: 81.4569226288, say: all}
+  - in: {kelvin: 800}
+    out: {life: 1000.0, days: 41.6666666667, say: all}
+  - in: {kelvin: 810}
+    out: {life: 520.055127551, days: 21.668963648, say: all}
+  - in: {kelvin: 811}
+    out: {life: 487.572786107, days: 20.3155327544, say: short}
+  - in: {kelvin: 820}
+    out: {life: 274.804848085, days: 11.4502020036, say: short}
+  - in: {kelvin: 825}
+    out: {life: 200.923300257, days: 8.37180417735, say: short}

@@ -1,0 +1,8 @@
+# Oh, Kwon, Yang, Kim 2026, Int. J. Mol. Sci. 27, 8425, text of the results: hours in an oven until half of the tensile strength is left; virgin and recycled polypropylene with talc
+material,temperature_c,hours
+virgin,135,2336
+virgin,145,1165
+virgin,155,347
+recycled,135,938
+recycled,145,224
+recycled,155,105

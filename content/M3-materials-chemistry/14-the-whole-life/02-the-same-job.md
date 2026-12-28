@@ -40,7 +40,7 @@ So a list by the kilogram answers a question that nobody asked. We will meet thi
 You know a better way than a table with six rows. In Chapter 5 we took the free size out of two equations, and a number remained that orders *all* materials for one job. There the aim was the mass. Nothing forbids us to take the energy as the aim.
 
 ::: derivation der:las-energy-index (The pole with the smallest bill) {lean="none: one line of algebra on a derivation of Chapter 5"}
-*The mass.* For a full round pole with a given stiffness $S$ and length $L$ we found $m = \left(\pi S L^5/12\right)^{1/2}\,\rho/E^{1/2}$ (@eq:idx-pole).
+*The mass.* For a full round pole with a given stiffness $S$ and length $L$ we found $m = \left(\pi S L^5/12\right)^{1/2}\,\rho/E^{1/2}$, see @eq:idx-pole.
 
 *The aim.* Now $Q_\mathrm{make} = m\,H_\mathrm{m}$ shall be small.
 

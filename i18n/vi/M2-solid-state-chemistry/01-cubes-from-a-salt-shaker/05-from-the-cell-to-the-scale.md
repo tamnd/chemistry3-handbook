@@ -52,7 +52,7 @@ W. L. Bragg đã đi qua cây cầu này theo chiều ngược lại. Năm 1913,
 
 Ai cũng mở được các tệp này trong Crystallography Open Database, theo các số trong bảng. Phần ghi chú của chương nêu nguồn của chúng.
 
-Rutile không phải là khối lập phương. Hộp của nó có đáy vuông với $a = b$ và chiều cao $c$ ngắn hơn, nên $V = a^2c$. Ô mạng dạng này gọi là ô *bốn phương*.
+Rutile không phải là khối lập phương. Hộp của nó có đáy vuông với $a = b$ và chiều cao $c$ ngắn hơn, nên $V = a^2c$. Ô mạng dạng này gọi là ô *tứ phương*.
 
 Hãy nhìn sodium chloride và potassium chloride. K⁺ nặng hơn Na⁺, vậy mà potassium chloride lại là chất rắn nhẹ hơn. Ion to hơn làm hộp to hơn, và thể tích hộp là luỹ thừa bậc ba của cạnh. Chuyện này hay gặp, và bảng khối lượng mol không báo trước cho bạn.
 

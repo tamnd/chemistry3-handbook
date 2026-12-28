@@ -1,0 +1,15 @@
+key: antalicz2023
+type: article
+title: "Observing Aqueous Proton-Uptake Reactions Triggered by Light"
+authors: [B. Antalicz, J. Versluis, H. J. Bakker]
+journal: "Journal of the American Chemical Society"
+year: 2023
+volume: "145"
+issue: "12"
+pages: "6682-6690"
+doi: 10.1021/jacs.2c11441
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read at Europe PMC (PMC10064335), in parts."
+uses:
+  P9/08: "Excited bases that take a proton from water."

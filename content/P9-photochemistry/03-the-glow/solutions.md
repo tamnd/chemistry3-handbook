@@ -228,5 +228,5 @@ Look at @sec:glo-area for the box, and at @sec:glo-trust for the doubts.
 1. $80{,}000 \times 1{,}500/20{,}000 = 6{,}000$ L/(mol cm).
 2. $k_\mathrm{f} = 2.88\times10^{-9} \times 1.36^2 \times 19{,}000^3 \times 6{,}000 = 2.2\times10^{8}\ \mathrm{s^{-1}}$. This gives $\tau_\mathrm{n} = 4.6$ ns and $\Phi_\mathrm{f} = 1.2/4.6 = 0.26$.
 3. The lifetime is the best number, good to a few percent. The box leaves out the shoulder, and a real band can have 20 or 30 percent more. The equation was off by up to a quarter for our three proteins. So 0.2 to 0.35 is an honest range.
-4. $k_\mathrm{f}$ is too large, or $\tau$ is too long. (a) A second state or a second substance hides in the band, so the area is too large. (b) The glow comes from another state than the strong band. (c) The solution was so strong that glow was taken and given out again, and this makes the lifetime look longer. Test (c) first: thin the solution and measure the lifetime again. It takes a quarter of an hour.
+4. $k_\mathrm{f}$ is too large, or $\tau$ is too long. (a) A second state or a second substance hides in the band, so the area is too large. (b) The glow comes from another state than the strong band. (c) The solution was so strong that glow was taken and given out again, and this makes the lifetime look longer. Test (c) first: thin the solution and measure the lifetime again.
 :::
