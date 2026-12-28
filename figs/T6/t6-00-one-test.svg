@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure t6-00-one-test from figs/T6/t6-00-one-test.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t6-00-one-test", "source": "figs/T6/t6-00-one-test.py", "function": "views", "labels": [], "sha256": "0e3bd55d17b2c3a73316fefbfc22c9ef66d6b461a48a94e275da088f9cafddfc", "kind": "graph", "alt": "A table of eleven vessels, all with two chances and a first-order reaction, sorted by the share of A that has reacted. a tank with a fifth of its room dead 0.615; a tank, a tenth runs past it 0.621; one stirred tank 0.667; a tube, ten litres go round for one 0.687; two tanks in a row 0.750; a tube, one litre goes round for one 0.775; a thin pipe with layers 0.781; three tanks 0.784; five tanks 0.814; ten tanks 0.838; a tube or a batch 0.865. A square on a line from 0.6 to 0.9 marks each share."}</metadata>
+<!-- figure t6-00-one-test from figs/T6/t6-00-one-test.py, function views; fig:t6-one-test -->
+<metadata id="m3-figure">{"name": "t6-00-one-test", "source": "figs/T6/t6-00-one-test.py", "function": "views", "labels": ["fig:t6-one-test"], "sha256": "0e3bd55d17b2c3a73316fefbfc22c9ef66d6b461a48a94e275da088f9cafddfc", "kind": "graph", "alt": "A table of eleven vessels, all with two chances and a first-order reaction, sorted by the share of A that has reacted. a tank with a fifth of its room dead 0.615; a tank, a tenth runs past it 0.621; one stirred tank 0.667; a tube, ten litres go round for one 0.687; two tanks in a row 0.750; a tube, one litre goes round for one 0.775; a thin pipe with layers 0.781; three tanks 0.784; five tanks 0.814; ten tanks 0.838; a tube or a batch 0.865. A square on a line from 0.6 to 0.9 marks each share."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

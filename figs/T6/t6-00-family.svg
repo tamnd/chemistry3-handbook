@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="255.67pt" viewBox="0 0 378.07 255.67">
-<!-- figure t6-00-family from figs/T6/t6-00-family.py, function all_vessels; no label -->
-<metadata id="m3-figure">{"name": "t6-00-family", "source": "figs/T6/t6-00-family.py", "function": "all_vessels", "labels": [], "sha256": "184ddba40b046ad0cc5cb11d5a065593ec5c5e2f6b8895476227bccc544d74d6", "kind": "apparatus", "alt": "Twelve small pictures of vessels, cut open and not to scale: a batch, a stirred tank and a tube from Chapter 1; tanks in a row, a tube with a loop and a slow feed from Chapter 3; a tank with a cold wall from Chapters 4 to 6; a packed bed from Chapters 9 to 11; a trickle bed from Chapter 11; grains that go in a circle between two vessels from Chapters 11 and 13; a tank with bubbles from Chapter 12; a vessel with a lamp from Chapter 13. Stirred tanks are blue and tubes orange."}</metadata>
+<!-- figure t6-00-family from figs/T6/t6-00-family.py, function all_vessels; fig:t6-family -->
+<metadata id="m3-figure">{"name": "t6-00-family", "source": "figs/T6/t6-00-family.py", "function": "all_vessels", "labels": ["fig:t6-family"], "sha256": "184ddba40b046ad0cc5cb11d5a065593ec5c5e2f6b8895476227bccc544d74d6", "kind": "apparatus", "alt": "Twelve small pictures of vessels, cut open and not to scale: a batch, a stirred tank and a tube from Chapter 1; tanks in a row, a tube with a loop and a slow feed from Chapter 3; a tank with a cold wall from Chapters 4 to 6; a packed bed from Chapters 9 to 11; a trickle bed from Chapter 11; grains that go in a circle between two vessels from Chapters 11 and 13; a tank with bubbles from Chapter 12; a vessel with a lamp from Chapter 13. Stirred tanks are blue and tubes orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
