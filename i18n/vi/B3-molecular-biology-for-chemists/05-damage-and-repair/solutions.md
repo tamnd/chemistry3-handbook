@@ -1,5 +1,5 @@
 ---
-title: Đáp số và lời giải
+title: Lời giải
 source: content/B3-molecular-biology-for-chemists/05-damage-and-repair/solutions.md
 source_hash: 02f18598
 translator: agent:vi-2026-12
