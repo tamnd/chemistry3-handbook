@@ -21,7 +21,7 @@ title: Answers
 ::: answer chk:pck-map
 1. A, rods in a honeycomb. B, sheets in a stack. C, solid crystals in a clear solution. D, a clear liquid with balls or short rods.
 2. Arrow 1 goes from the honeycomb through the narrow strip with both into the clear liquid. Arrow 2 crosses the border at which the first solid crystals come, and at 35 °C crystals and honeycomb lie side by side. Arrow 3 goes from the clear liquid into the honeycomb.
-3. A clear solution, a pile of balls, or another state that is the same in three directions. So dark does not mean "no order".
+3. A clear solution, a pile of balls, or another state that is the same in three directions. So dark does not mean "no order". And a stack whose sheets all lie flat on the glass is dark, too, because the light goes straight through the sheets.
 4. Time, because the water comes in slowly. And warmth, because in the cold much of the soap sits in solid crystals.
 :::
 
@@ -193,7 +193,7 @@ $$ r = \frac{3 \times 0.10}{1.2\times10^{26} \times 0.60\times10^{-18}} = \qty{4
 ::: solution exr:pck-five-hundred-percent
 *(a)* *What* was measured? "Arrives" could be an amount in a glass of water, in blood or in a cell. And at what time?
 
-*(b)* "500 percent more" is six times as much as before. An honest writer gives both numbers with their scatter, such as "12 units with a scatter of 5 in place of 2 with a scatter of 1". The less honest one can mean the same factor from 1 percent to 6 percent and does not say that 94 percent are lost in both cases. Or "500 percent of" the old amount, which is only five times. A sum without its start tells nothing.
+*(b)* "500 percent more" is six times as much as before. An honest writer gives both numbers with their scatter, such as "12 units with a scatter of 5 in place of 2 with a scatter of 1". The less honest one can mean the same factor from 1 percent to 6 percent and does not say that at least 94 percent are lost in both cases. Or "500 percent of" the old amount, which is only five times. A sum without its start tells nothing.
 
 *(c)* It proves that in one small spot of one sample there was something round with about this size. It does not prove that the bottle holds many of them, that the vitamin is inside, that they are still there after a month, or that anything arrives anywhere.
 
