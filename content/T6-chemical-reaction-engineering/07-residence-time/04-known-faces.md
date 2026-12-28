@@ -16,7 +16,7 @@ $$ E(t) = \frac{1}{\tau}\,\mathrm{e}^{-t/\tau} , \qquad F(t) = 1-\mathrm{e}^{-t/
 4. The mean is $\tau$, as @prop:rtd-mean-is-space-time asks. The standard deviation is $\tau$ as well. This is why $\sigma^2/\bar t^{\,2}$ is 1 for a tank.
 :::
 
-The highest point of this curve is at the start. *The most common stay in a stirred tank is no stay at all.* This sounds mad, and still it is what you saw in the pot under the tap: the outlet was darkest in the first second.
+The highest point of this curve is at the start. *The most common stay in a stirred tank is no stay at all.* This sounds mad, and still it is what happened in the pot under the tap: the outlet was darkest in the first second.
 
 ::: example ex:rtd-gone-after-one (Is the old water gone after one space time?)
 *What we know.* A stirred tank. We want the share that has left after one, two and three space times.

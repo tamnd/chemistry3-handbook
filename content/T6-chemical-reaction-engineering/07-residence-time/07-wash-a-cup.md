@@ -23,7 +23,7 @@ An adult mixes and pours, or stands beside you all the time. Plan half an hour. 
 - **The floor:** wipe up water at once, because a wet floor is slippery.
 - **The phone,** if you take photographs, stands on something firm beside the tray and not over the water.
 - **In an eye:** rinse at once with running water. Take contact lenses out after that, and rinse on for 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
-- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
+- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug and the spoon with soap before food goes in again. Wash your hands with soap.
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
@@ -90,7 +90,7 @@ An adult mixes and pours, or stands beside you all the time. Plan an hour.
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. Eight cups are more to watch than four, so nobody leaves them standing.
 - **The floor:** wipe up water at once, because a wet floor is slippery.
 - **In an eye:** rinse at once with running water for 15 to 20 minutes [@poisoncontrol2026]. Somebody calls the poison centre while you rinse.
-- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug with soap before food goes in again. Wash your hands with soap.
+- **Throw away:** all coloured water goes into the sink straight after the lab, with water after it. Broken cups and used tape go into the waste bin. Wash the measuring jug and the spoon with soap before food goes in again. Wash your hands with soap.
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
@@ -141,7 +141,7 @@ You had three cups, so $N$ should be 3. It will not be. The row of the model giv
 
 ## Change one thing {#sec:rtd-lab-change}
 
-- *One wall less.* Pour cups 1 and 2 together into one of 300 mL and play the game with two vessels, one twice as large as the other. The volume is the same. Is the first colour earlier now?
+- *One wall less.* Pour cups 1 and 2 together into one large cup of your eight, if it holds 300 mL with room to stir. Play the game with two vessels, one twice as large as the other. The rules of the box hold here too. The volume is the same. Is the first colour earlier now?
 - *Another gulp.* Take 25 mL in a round in the first lab. After how many rounds is the half reached now? Compute it before you pour.
 - *A dead cup.* Leave cup 2 unstirred in each round. Does cup 3 see it?
 

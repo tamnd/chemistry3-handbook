@@ -6,7 +6,7 @@ title: Residence Time
 A coloured pot under a running tap. After as much water as the pot holds has run through, 37 of 100 parts of the colour are still there. After three times as much, five are.
 :::
 
-Put a pot under the tap, let it fill, and let the water run on over the rim. Now drop some colour into it. Within a second the first coloured water runs down the outside. So a part of the colour has left the pot almost before it was in. Then wait until three more pots of water have run through (@fig:rtd-opening-drop-under-the-tap). Hold a sheet of white paper behind the pot, and you can still see colour.
+Think of a pot under a running tap. It is full, and the water runs over the rim. A drop of colour falls into it. Within a second the first coloured water runs down the outside. So a part of the colour has left the pot almost before it was in. And when three more pots of water have run through (@fig:rtd-opening-drop-under-the-tap), a sheet of white paper behind the pot would still show you colour. In @sec:rtd-lab-one-cup you see it with cups, by the rules of a lab.
 
 How long, then, does the colour stay in the pot? One second is a true answer, and so is a quarter of an hour. A molecule of dye has no ticket with a time on it. It is stirred round, and at some moment it happens to be at the rim. To ask *how long does a molecule stay* is to ask for a whole crowd of answers.
 
