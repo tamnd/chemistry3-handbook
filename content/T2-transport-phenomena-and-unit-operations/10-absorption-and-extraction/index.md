@@ -13,7 +13,7 @@ How do you make a gas go the other way, out of the air and into water?
 The tower in @fig:abx-opening-tower-of-rings does it all day long. It stands behind a farm, where bacteria make biogas out of manure and straw. This gas is methane, mixed with 40 percent of carbon dioxide, which does not burn. Water takes the carbon dioxide away. Look for the floors that you know from Chapter 8, and you will not find any. There is no tray, no stage and no place where gas and water come to rest with each other. There are only rings, and they are wet.
 
 ::: figure fig:abx-three-views-packing {fig=t2-10-three-views-packing width=1}
-Three views of the tower. The rings that you see, the film of water with gas beside it, and the two profiles from the bottom to the top. The molecules are counted by hand, and the profiles are computed.
+Three views of the tower. The rings that you see, the film of water with gas beside it, and the two profiles from the bottom to the top. The molecules are invented, and the profiles are computed.
 :::
 
 So how high must such a tower be? You cannot count floors that are not there. In this chapter you split the question in two. First: *how many chances does a molecule need?* That is a question about equilibrium, and you can answer it with a line and a curve. Then: *how many metres is one chance?* That is a question about speed, and the two films of Chapter 4 answer it.
