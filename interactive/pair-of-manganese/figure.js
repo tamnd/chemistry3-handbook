@@ -17,7 +17,7 @@ chbFigure("pair-of-manganese", (function () {
       return { angle: a, say: a <= 20 ? "end" : a >= 75 ? "side" : "other" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 34 }, out = S.molecule({ atoms: ATOMS, bonds: BONDS }, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 32 }, out = S.molecule({ atoms: ATOMS, bonds: BONDS }, o, t.f2);
       function stick(p, q, ra, rb, wide) {
         var d = Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]);
         var e = [ra / d, 1 - rb / d].map(function (s) { return S.place([0, 1, 2].map(function (k) { return p[k] + s * (q[k] - p[k]); }), o); });

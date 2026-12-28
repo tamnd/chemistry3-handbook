@@ -40,7 +40,7 @@ chbFigure("scd-dry-a-slab", (function () {
       out.push('<line class="ref" x1="' + L + '" y1="' + t.f2(py(m.left / 100)) + '" x2="' + R + '" y2="' + t.f2(py(m.left / 100)) + '"/>');
       out.push('<text class="lab" x="8" y="18" text-anchor="start">' + (vi ? "nước còn có thể ra (nét đứt: trung bình)" : "water that can still leave (broken line: the mean)") + "</text>");
       out.push('<text class="lab" x="' + L + '" y="' + (FOOT + 18) + '" text-anchor="start">' + (vi ? "mặt kín" : "closed side") + "</text>");
-      out.push('<text class="lab" x="' + R + '" y="' + (FOOT + 18) + '" text-anchor="end">' + (vi ? "mặt khô, có gió" : "skin, in the wind") + "</text>");
+      out.push('<text class="lab" x="' + R + '" y="' + (FOOT + 18) + '" text-anchor="end">' + (vi ? "mặt ngoài, có gió" : "skin, in the wind") + "</text>");
       return out.join("");
     },
   };

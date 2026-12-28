@@ -20,7 +20,7 @@ Five ways to open a forbidden line, each with an example and a size. "Of" means:
 
 ::: example ex:jmp-door-by-a-crack (The quadrupole band of carbon monoxide)
 The list of ExoMol has both kinds of lines for carbon monoxide [@exomolco]. The band by the dipole has the area 1.032 × 10⁻¹⁷ cm. The band by the quadrupole, at the same place, has 1.39 × 10⁻²⁶ cm. The ratio is
-$$ \frac{1.39\times10^{-26}}{1.032\times10^{-17}} = 1.3\times10^{-9}. $$
+$$ \frac{\qty{1.39e-26}{}}{\qty{1.032e-17}{}} = \qty{1.3e-9}{}. $$
 Our estimate from the two lengths was half of this. For a sum on the back of an envelope that is good. These lines are calculated.
 
 *Look back.* Nitrogen has the same quadrupole door and no dipole door beside it. So it has such lines, too, as weak as these.
@@ -52,7 +52,7 @@ This is the answer to the riddle of the green clouds. The oxygen ion in its exci
 
 ::: example ex:jmp-one-line-in-ten-million-years (One line in ten million years)
 In the hydrogen atom the electron and the nucleus are both small magnets. The state with parallel magnets lies higher, by only 0.0474 cm⁻¹. The way down turns one magnet over, so it is a jump by the magnetic field. It gives radio waves of 21 cm. The grip is the magnet of the electron, which counts like 0.00927 D. So @eq:jmp-handy gives
-$$ A = 3.136\times10^{-7} \cdot 0.00927^2 \cdot 0.04738^3 = \qty{2.87e-15}{s^{-1}}. $$
+$$ A = \qty{3.136e-7}{} \cdot \qty{0.00927}{}^2 \cdot \qty{0.04738}{}^3 = \qty{2.87e-15}{s^{-1}}. $$
 The value in the encyclopedia is 2.9 × 10⁻¹⁵ s⁻¹ [@wikipediahydrogenline2026]. The mean life is
 $$ \tau = \frac{1}{\qty{2.87e-15}{s^{-1}}} = \qty{3.5e14}{s}, $$
 which is 11 million years.

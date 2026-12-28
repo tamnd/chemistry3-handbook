@@ -72,7 +72,7 @@ reviewed_by: ""
 *(d)* Không. Ở đó định luật chất khí cho 83 cm³, và 48 là hơn một nửa của nó. Ở mật độ này, mỗi nguyên tử có vài láng giềng.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:vir-well-again
 *(a)* $\mathrm{e}^{93/400} - 1 = 0{,}2618$. Nhân với 3,913 được 1,024. $B = 36{,}49\times(1 - 1{,}024) = -0{,}9$ cm³/mol.

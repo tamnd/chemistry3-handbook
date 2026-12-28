@@ -1,0 +1,14 @@
+key: zabalaferrera2023
+type: article
+authors: [Oscar Zabala-Ferrera, Paige Liu, Peter J. Beltramo]
+title: "Determining the Bending Rigidity of Free-Standing Planar Phospholipid Bilayers"
+journal: "Membranes"
+volume: 13
+number: 2
+year: 2023
+pages: "129"
+doi: 10.3390/membranes13020129
+open: true
+note: "CC BY. The paper collects values for the same lipid from 2.1e-20 to 11e-20 J. They depend on the method."
+uses:
+  P8/09: "How stiff a sheet of lipids is against bending."

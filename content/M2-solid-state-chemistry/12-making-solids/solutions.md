@@ -54,7 +54,7 @@ title: Answers and Solutions
 
 ::: solution exr:mks-three-micrometres
 1. $t = (\qty{3e-6}{m})^2/(2 \times \qty{1e-15}{m^2/s}) = \qty{4500}{s}$, or 75 minutes.
-2. $\ell = \sqrt{2 \times 10^{-15} \times 86\,400} = \qty{1.3e-5}{m} = \qty{13}{\micro m}$.
+2. $\ell = \sqrt{2 \times 10^{-15} \times 86{,}400} = \qty{1.3e-5}{m} = \qty{13}{\micro m}$.
 3. The time goes with $1/D_\mathrm{eff}$, so it is a hundred times longer: 125 hours, or 5.2 days.
 4. Twice as thick needs four times the time, 5 hours. Half as thick needs a quarter of it, 19 minutes.
 :::
@@ -93,7 +93,7 @@ Farthest in the ground powders, shortest in the frame; about 10 µm, 10 nm and l
 3. One cube has $3.58 \times 10^6 \times (0.50 \times 10^{-6})^3 = \qty{4.5e-13}{g}$, so there are $2.2 \times 10^{12}$ of them.
 4. $a = 6/(\qty{3.58e6}{g/m^3} \times \qty{12}{m^2/g}) = \qty{1.4e-7}{m}$, or 0.14 µm.
 
-*Look back.* MgO, spinel and corundum all have densities between 3.6 and 4.0 g/cm³, so 1.7 m² for a gram of cubes of 1 µm is a number for all three.
+*Look back.* MgO, spinel and corundum all have densities between 3.5 and 4.0 g/cm³. So a gram of cubes of 1 µm has between 1.5 and 1.7 m² for all three.
 :::
 
 ## Two ideas at once

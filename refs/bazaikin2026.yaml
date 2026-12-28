@@ -1,0 +1,12 @@
+key: bazaikin2026
+type: dataset
+authors: [Yaroslav Bazaikin, Anna Parikova, David Kramolis, Karel Soukup, Marcel Stofik, Maria Zednikova, Jaromir Havlica]
+title: "Final figures and available supporting data for 'Phase-field interpretation of mercury porosimetry hysteresis: Capillary constrictions and connectivity-controlled trapping'"
+publisher: Zenodo
+year: 2026
+url: https://zenodo.org/records/24588409
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The table of mercury in and out is in data/P8/mercury-porogram. The record does not name the solid, and the article (Microporous and Mesoporous Materials 416, 114373) was not opened."
+uses:
+  P8/07: "Mercury pushed into a porous solid and let out again."

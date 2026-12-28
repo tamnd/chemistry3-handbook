@@ -1,0 +1,49 @@
+# I3, chapter 9. The share of RMgX against the constant of the Schlenk equilibrium, 1/(1 + 2 sqrt K), with as many carbon groups as halogens. The still picture
+# is figs/I3/i3-09-grignard.py, i3-09-share-against-constant.
+inputs:
+  - key: power
+    label: {en: "Power of ten of the constant K", vi: "Số mũ của mười trong hằng số K"}
+    min: -4
+    max: 2
+    step: 0.1
+    start: -2.6
+readout:
+  - key: constant
+    label: {en: "Constant K", vi: "Hằng số K"}
+    unit: ""
+    digits: 4
+  - key: own
+    label: {en: "Magnesium in RMgX", vi: "Magnesium trong RMgX"}
+    unit: "%"
+    digits: 1
+  - key: other
+    label: {en: "Magnesium in R2Mg, and as much in MgX2", vi: "Magnesium trong R2Mg, trong MgX2 cũng bằng thế"}
+    unit: "%"
+    digits: 1
+say:
+  label:
+    en: "Three quarters or more follow the label. Bromides in diethyl ether are in this part."
+    vi: "Từ ba phần tư trở lên đúng như nhãn chai. Các bromide trong diethyl ether nằm ở vùng này."
+  between:
+    en: "Most of the magnesium is still in RMgX, but the other two kinds are no longer rare."
+    vi: "Phần lớn magnesium vẫn ở trong RMgX, nhưng hai loại kia không còn hiếm."
+  half:
+    en: "About one half, as if the groups were dealt by chance. Bromides in THF are near here."
+    vi: "Khoảng một nửa, như khi chia bài ngẫu nhiên. Các bromide trong THF ở gần đây."
+  few:
+    en: "RMgX is the smaller part. We know of no measured constant this large in our table."
+    vi: "RMgX chỉ còn là phần nhỏ. Trong bảng của chương không có hằng số đo được nào lớn đến thế."
+# 1/(1 + 2 sqrt K) and half of the rest, computed with Python.
+checks:
+  - in: {power: -4}
+    out: {constant: 0.0001, own: 98.0392156863, other: 0.980392156863, say: label}
+  - in: {power: -2.6}
+    out: {constant: 0.00251188643151, own: 90.8894714478, other: 4.55526427608, say: label}
+  - in: {power: -2}
+    out: {constant: 0.01, own: 83.3333333333, other: 8.33333333333, say: label}
+  - in: {power: -0.6}
+    out: {constant: 0.251188643151, own: 49.9407087112, other: 25.0296456444, say: half}
+  - in: {power: 0}
+    out: {constant: 1.0, own: 33.3333333333, other: 33.3333333333, say: few}
+  - in: {power: 2}
+    out: {constant: 100.0, own: 4.7619047619, other: 47.619047619, say: few}

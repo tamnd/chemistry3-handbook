@@ -1,0 +1,11 @@
+key: cod4066277
+type: web
+title: "Crystallography Open Database, entry 4066277: methyllithium with an amine at 153 K"
+publisher: "Crystallography Open Database"
+year: 2010
+url: https://www.crystallography.net/cod/4066277.html
+accessed: 2026-12-28
+open: true
+note: "R 3, 153 K. From I. Kamps, B. Neumann, H.-G. Stammler and N. W. Mitzel, Organometallics 29, 2010, page 4746. The crystal holds cubes of four CH3Li in chains, and beside them a ring molecule with three nitrogen atoms. The file says that the data are in the public domain."
+uses:
+  I3/09: "Two cubes with 12 edges from Li to C each, 221.5 to 228.9 pm, and the contacts from cube to cube, 238.7 and 241.3 pm, computed from the record."

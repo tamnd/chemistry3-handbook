@@ -1,0 +1,41 @@
+# I3, chapter 3. The two flows between a metal and one carbon monoxide, in five steps. The still picture is figs/I3/i3-03-clouds.py, i3-03-give-and-take.
+# By hand: the flows shown are 0 before they meet, 1 for the giving, still 1 when the second pair of clouds meets, and 2 from the taking on.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: flows
+    label: {en: "Flows shown", vi: "Số dòng electron đang vẽ"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The metal has an empty place on the line. Carbon has a pair that points at it."
+    vi: "Kim loại có một chỗ trống trên đường nối. Carbon có một cặp electron hướng về đó."
+  gives:
+    en: "The pair of carbon leans over to the metal. Now both share it. This is the giving."
+    vi: "Cặp electron của carbon nghiêng sang kim loại. Giờ cả hai cùng giữ nó. Đó là phần cho."
+  meets:
+    en: "A second meeting, above and below the line: a full d cloud and the empty cloud with the star. Plus meets plus, and minus meets minus."
+    vi: "Cuộc gặp thứ hai, ở trên và dưới đường nối: một đám mây d đầy và đám mây trống có dấu sao. Dấu cộng gặp dấu cộng, dấu trừ gặp dấu trừ."
+  takes:
+    en: "The electrons of the metal spread into the cloud with the star. The bond to the metal gets stronger, and the bond to oxygen gets weaker."
+    vi: "Electron của kim loại lan vào đám mây có dấu sao. Liên kết với kim loại mạnh lên, còn liên kết với oxygen yếu đi."
+  both:
+    en: "In the molecule there is no first step. Giving and taking are two names for two parts of one cloud, and each helps the other."
+    vi: "Trong phân tử không có bước nào trước. Cho và nhận là hai tên gọi cho hai phần của cùng một đám mây, và phần này giúp phần kia."
+checks:
+  - in: {step: 0}
+    out: {flows: 0, say: start}
+  - in: {step: 1}
+    out: {flows: 1, say: gives}
+  - in: {step: 2}
+    out: {flows: 1, say: meets}
+  - in: {step: 3}
+    out: {flows: 2, say: takes}
+  - in: {step: 4}
+    out: {flows: 2, say: both}

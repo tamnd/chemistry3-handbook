@@ -1,0 +1,5 @@
+"factor": "thừa số"
+"crowd": "đám đông"
+"percent": "phần trăm"
+"calculated: two rows. The others are yours.": "tính ra: hai hàng. Các hàng khác là của bạn."
+"A table with the columns J, 2J+1, J(J+1), factor, crowd and percent, and with fourteen rows for J = 0 to 13. The rows for 0 and 1 are filled in: 1, 0, 1.000, 1.000 and 2.8 percent, and 3, 2, 0.946, 2.839 and 7.8 percent. All others are empty.": "Một bảng có các cột J, 2J+1, J(J+1), thừa số, đám đông và phần trăm, với mười bốn hàng cho J = 0 đến 13. Các hàng 0 và 1 đã điền: 1; 0; 1,000; 1,000 và 2,8 phần trăm, rồi 3; 2; 0,946; 2,839 và 7,8 phần trăm. Mọi hàng khác còn trống."

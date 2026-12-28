@@ -16,7 +16,7 @@ Hãy bắt đầu với trục đứng. Máy so ánh sáng đi qua với ánh s�
 
 Cách chọn kia là độ hấp thụ (@def:sol-absorbance),
 $$ A = -\log_{10}\frac{I}{I_0}, $$ {#eq:wlt-absorbance}
-và trên đường cong này, chính vạch ấy đứng lên. Với 40 phần trăm, độ hấp thụ bằng 0,40, do con số tình cờ như vậy. Với 10 phần trăm nó bằng 1, với 1 phần trăm nó bằng 2.
+và trên đường cong này, chính vạch ấy đứng lên. Với 40 phần trăm, độ hấp thụ bằng 0,40, đó chỉ là sự tình cờ của con số. Với 10 phần trăm nó bằng 1, với 1 phần trăm nó bằng 2.
 
 ::: figure fig:wlt-transmittance-and-absorbance {fig=p5-01-transmittance-and-absorbance width=1}
 Cùng ba vạch, vẽ hai lần. Ở trên là phần đi qua. Ở dưới là độ hấp thụ. Vạch thứ ba có số phân tử trong ánh sáng nhiều gấp mười vạch thứ hai, và chỉ đường cong ở dưới nói điều đó. Các vạch là tự nghĩ ra.
@@ -33,7 +33,7 @@ Có một giới hạn, và máy giấu nó đi. Ở độ hấp thụ 3, chỉ 
 Hãy nghĩ mỗi phân tử là một cái đĩa đen nhỏ trong chùm sáng. Nếu có ít đĩa thì phần ánh sáng mà chúng lấy là phần diện tích mà chúng che. Diện tích này là một con số cho một phân tử.
 
 ::: definition def:wlt-cross-section (Tiết diện hấp thụ) {lean="none: một định nghĩa"}
-**Tiết diện hấp thụ** $\sigma$ của một phân tử, với ánh sáng có một số sóng, là diện tích của cái bóng sẽ lấy lượng ánh sáng bằng lượng mà phân tử lấy. Đơn vị của nó là cm² cho mỗi phân tử. Với $n$ phân tử trong mỗi xentimét khối và một quãng đi dài $l$ xentimét,
+**Tiết diện hấp thụ** $\sigma$ của một phân tử, với ánh sáng có đúng một giá trị số sóng, là diện tích của cái bóng sẽ lấy lượng ánh sáng bằng lượng mà phân tử lấy. Đơn vị của nó là cm² cho mỗi phân tử. Với $n$ phân tử trong mỗi xentimét khối và một quãng đi dài $l$ xentimét,
 $$ I = I_0\,\mathrm{e}^{-n\sigma l}. $$ {#eq:wlt-cross-section}
 :::
 
@@ -51,7 +51,7 @@ Một chất nhuộm mạnh có $\varepsilon = 10^5$ L/(mol cm) ở đỉnh dả
 *Cùng con số ấy theo cách thứ hai.* Hãy lấy một lớp có $n\sigma l$ bằng 0,916, tức là $-\ln 0{,}40$. Nó cho 40 phần trăm đi qua. Độ hấp thụ của nó là $0{,}916/2{,}303 = 0{,}398$, và $-\log_{10} 0{,}40 = 0{,}398$. Hai định luật khớp nhau.
 :::
 
-Cái đĩa chỉ là một hình ảnh. Sóng của ánh sáng xanh lục dài gấp vài trăm lần phân tử, và ở ánh sáng không có gì sắc nét như mép của một cái đĩa. Hơn nữa, cái bóng không có kích thước cố định. Nó lớn ở một số sóng, và chỉ cách một vạch sắc nét một phần trăm số sóng, nó có thể gần bằng 0. Với một vạch hẹp trong một chất khí loãng, cái bóng ở đỉnh vạch có thể lớn hơn chính phân tử. Chương 2 hỏi *diện tích dưới* cả đường cong nói gì, và đó là câu hỏi hay hơn.
+Cái đĩa chỉ là một hình ảnh. Sóng của ánh sáng xanh lục dài gấp vài trăm lần phân tử, và ở ánh sáng không có gì sắc nét như mép của một cái đĩa. Hơn nữa, cái bóng không có kích thước cố định. Nó có thể lớn ở số sóng này, mà chỉ cách một vạch sắc nét 0,01 cm⁻¹ thì đã gần bằng 0. Với một vạch hẹp trong một chất khí loãng, cái bóng ở đỉnh vạch có thể lớn hơn chính phân tử. Chương 2 hỏi *diện tích dưới* cả đường cong nói gì, và đó là câu hỏi hay hơn.
 
 ## Trái hay phải? {#sec:wlt-left-or-right}
 
@@ -59,10 +59,10 @@ Bây giờ đến trục nằm ngang. Nó có thể ghi nanômét, micrômét, s
 
 - Trên trục ghi bước sóng, photon giàu nằm ở các số *nhỏ*, tức là bên trái.
 - Trên trục ghi tần số, số sóng hay năng lượng, photon giàu nằm ở các số *lớn*.
-- Trong một phổ hồng ngoại của người làm thực tế, số sóng chạy từ phải sang trái, từ 4000 ở bên trái đến 400 ở bên phải. Vậy ở đây photon giàu cũng nằm bên trái. Những chiếc máy đầu tiên có thang bước sóng, và thói quen ấy ở lại.
+- Trong phổ hồng ngoại thường dùng trong thực tế, số sóng chạy từ phải sang trái, từ 4000 ở bên trái đến 400 ở bên phải. Vậy ở đây photon giàu cũng nằm bên trái. Những chiếc máy đầu tiên có thang bước sóng, và thói quen ấy ở lại.
 
 ::: figure fig:wlt-axis-that-runs-backwards {fig=p5-01-axis-that-runs-backwards width=1}
-Chiếc lược của carbon monoxide trên ba trục, kèm một mũi tên chỉ về phía nhiều năng lượng hơn. Ở trên, vẽ theo bước sóng. Ở giữa, vẽ theo số sóng từ phải sang trái, như người làm thực tế. Ở dưới, vẽ theo số sóng từ trái sang phải, như trong những hình của tập sách này dùng để giải thích một định luật. Các vị trí là số đo [@plyler1960], còn độ sâu và chín vị trí mà bảng bỏ qua là tính ra.
+Chiếc lược của carbon monoxide trên ba trục, kèm một mũi tên chỉ về phía nhiều năng lượng hơn. Ở trên, vẽ theo bước sóng. Ở giữa, vẽ theo số sóng từ phải sang trái, như trong thực tế. Ở dưới, vẽ theo số sóng từ trái sang phải, như trong những hình của tập sách này dùng để giải thích một định luật. Các vị trí là số đo [@plyler1960], còn độ sâu và chín vị trí mà bảng bỏ qua là tính ra.
 :::
 
 Trong tập sách này, mỗi trục loại ấy có một mũi tên kèm chữ "nhiều năng lượng hơn". Các sách khác không có, vậy hãy tự vẽ thêm bằng bút chì.
@@ -77,18 +77,18 @@ Chưa đầu dò nào từng đo độ hấp thụ. Nó đo xem có bao nhiêu �
 Từ hai đường cong xấu xí đến một đường cong sạch. Hai đường cong thô là đo được, còn phần đi qua và độ hấp thụ là tính từ chúng. Các đường cong là tự nghĩ ra.
 :::
 
-Vậy một phổ là một thương. Nếu có thứ gì trong chùm sáng thay đổi giữa hai lần chạy, nó ở lại trong kết quả thành một vạch giả. Hơi thở trước máy là đủ, và nó có thể cho cả một đỉnh chỉ sai chiều. Khi thấy một vạch lạ, hãy hỏi xin hai đường cong thô.
+Vậy một phổ là một thương. Nếu có thứ gì trong chùm sáng thay đổi giữa hai lần chạy, nó ở lại trong kết quả thành một vạch giả. Hơi thở trước máy là đủ, và nó thậm chí có thể cho một đỉnh quay sai chiều. Khi thấy một vạch lạ, hãy hỏi xin hai đường cong thô.
 
 Ngay cả đường cong thô cũng có thể là một tổng do máy tính cộng lại. Trong phần lớn máy hồng ngoại ngày nay, đầu dò không thấy màu nào cả, chỉ thấy một tín hiệu thay đổi khi một tấm gương di chuyển. Chương 12 kể làm sao một phổ đi ra từ đó.
 
-Không phải phổ nào cũng cần một lần chạy không. Một ngọn đèn hay một ngọn lửa được đo bằng chính ánh sáng của nó. Và khi ánh sáng đánh bật electron, máy xếp các electron theo tốc độ rồi đếm chúng.
+Không phải phổ nào cũng cần một lần chạy không có mẫu. Một ngọn đèn hay một ngọn lửa được đo bằng chính ánh sáng của nó. Và khi ánh sáng đánh bật electron, máy xếp các electron theo tốc độ rồi đếm chúng.
 
 ## Bốn phổ của một chất khí {#sec:wlt-four-spectra}
 
 Bây giờ hãy đọc. Đây là bốn phổ của carbon monoxide, mỗi việc một phổ.
 
 ::: figure fig:wlt-four-spectra {fig=p5-01-four-spectra-one-page width=1}
-Bốn việc của một phân tử, mỗi việc vẽ trên các trục của nghề mình. Các vạch quay được tính từ các hằng số, các vị trí của chiếc lược là số đo [@plyler1960], trừ chín vị trí tính ra, còn các bậc ở tử ngoại xa và ba năng lượng của electron bị mất được vẽ từ các hằng số và giá trị của [@nistwebbookco2026]. Các độ cao là vẽ, không phải đo.
+Bốn việc của một phân tử, mỗi việc vẽ trên các trục của nghề mình. Các vạch quay được tính từ các hằng số, các vị trí của chiếc lược là số đo [@plyler1960], trừ chín vị trí tính ra, còn các bậc ở tử ngoại xa và ba năng lượng của electron bị mất được vẽ từ các hằng số và giá trị của [@nistwebbookco2026]. Các độ cao chỉ là vẽ ra, không phải đo được.
 :::
 
 *Phổ thứ nhất* ghi gigahéc ở dưới. Các vạch đứng lên và cách đều nhau 115 GHz. Đó là 3,845 cm⁻¹, vậy phân tử quay. Photon giàu nằm bên phải.
@@ -97,7 +97,7 @@ Bốn việc của một phân tử, mỗi việc vẽ trên các trục của n
 
 *Phổ thứ ba* ghi nanômét. Dải bắt đầu ở bên phải, tại 154,4 nm, và các bậc của nó đi sang trái: 151,0; 147,8; 144,8. Một electron được nâng lên, và các bậc là dao động ở trạng thái trên. Photon giàu nằm bên trái.
 
-*Phổ thứ tư* ghi electronvolt ở dưới, và máy đếm electron. Mọi ánh sáng có cùng một năng lượng, 21,22 eV, từ một ngọn đèn chứa helium (heli). Phần mà một gói còn lại sau khi đánh bật một electron là năng lượng chuyển động của electron ấy. Máy đo nó rồi làm phép trừ. Vậy 14,01; 16,54 và 19,67 eV là những năng lượng cần để kéo ba electron khác nhau ra. Trong bốn phổ, chỉ ở phổ này ánh sáng lúc nào cũng khớp.
+*Phổ thứ tư* ghi electronvolt ở dưới, và máy đếm electron. Mọi ánh sáng có cùng một năng lượng, 21,22 eV, từ một ngọn đèn chứa helium (heli). Phần còn lại của một gói sau khi đánh bật một electron là năng lượng chuyển động của electron ấy. Máy đo nó rồi làm phép trừ. Vậy 14,01; 16,54 và 19,67 eV là những năng lượng cần để kéo ba electron khác nhau ra. Trong bốn phổ, chỉ ở phổ này ánh sáng lúc nào cũng khớp.
 
 ::: figure fig:wlt-check-read-the-axes {fig=p5-01-check-read-the-axes width=1}
 Dùng cho câu hỏi 1. Một phổ không có lời nào nói nó là gì.
@@ -113,6 +113,6 @@ Dùng cho câu hỏi 1. Một phổ không có lời nào nói nó là gì.
 ::: check chk:how-to-read-a-spectrum
 1. Hãy hỏi bốn câu ấy với @fig:wlt-check-read-the-axes. Bạn đã gặp chất khí này. Nó là khí nào?
 2. Hai đỉnh trong một phổ có độ hấp thụ 0,5 và 1,0. Bao nhiêu phần ánh sáng đi qua ở mỗi đỉnh? Đỉnh thứ hai cần số phân tử nhiều gấp mấy, nếu cả hai thuộc cùng một vạch?
-3. Buổi sáng, một chiếc máy đo lần chạy không. Đến trưa, không khí trong phòng ẩm hơn, và có người đo một mẫu. Phổ sẽ cho thấy điều gì mà mẫu không có?
+3. Buổi sáng, một chiếc máy đo lần chạy không có mẫu. Đến trưa, không khí trong phòng ẩm hơn, và có người đo một mẫu. Phổ sẽ cho thấy điều gì mà mẫu không có?
 4. Một dải đi từ 200 đến 210 nm, và một dải khác từ 800 đến 850 nm. Dải nào rộng hơn tính theo năng lượng?
 :::

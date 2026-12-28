@@ -203,9 +203,9 @@ While D is used as fast as it comes, the feed rate equals the wanted rate, nearl
 
 *(b)* The loss is $k'c_\mathrm{D}^2$. Divide it by the feed $f$ and put in (a): $k'f/(k^2c_\mathrm{A}^2)$.
 
-*(c)* The feed is $1/T$ mol/L per minute. The loss is $4 \times 0.5/T$, so it is 2 minutes divided by $T$. For 50 minutes it is 0.04 and for 100 minutes 0.02. The program has 0.035 and 0.02. The formula is a little too high, because it forgets that lost D does not use up A.
+*(c)* The feed is $1/t_\mathrm{f}$ mol/L per minute. The loss is $4 \times 0.5/t_\mathrm{f}$, so it is 2 minutes divided by $t_\mathrm{f}$. For 50 minutes it is 0.04 and for 100 minutes 0.02. The program has 0.035 and 0.02. The formula is a little too high, because it forgets that lost D does not use up A.
 
-*(d)* 200 minutes. A program gives 0.0097 for this feed.
+*(d)* 200 minutes. A program gives 0.0096 for this feed.
 
 *(e)* The level would have to be ten times as high, from 0.1 to 0.2 mol/L. And (b) would give a loss of $100 \times 0.04 = 4$, which is 400 percent. This cannot be, so the formula has left the region where it holds. D is not used up as it comes any more, and most of it is lost to C. The pump runs as on every other day, and nobody sees a thing.
 :::

@@ -1,0 +1,13 @@
+key: fisher1966
+type: article
+authors: [B. Fisher, D. S. Tannhauser]
+title: "Electrical Properties of Cobalt Monoxide"
+journal: "The Journal of Chemical Physics"
+volume: 44
+year: 1966
+pages: "1663-1672"
+doi: 10.1063/1.1726906
+open: false
+note: "Only the abstract was read. The conductivity follows the fourth root of the pressure of oxygen in one range and the sixth root in another."
+uses:
+  M2/10: "Two slopes in cobalt oxide."

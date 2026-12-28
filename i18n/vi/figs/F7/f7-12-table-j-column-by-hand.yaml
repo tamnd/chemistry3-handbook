@@ -1,0 +1,4 @@
+"A sheet with ten columns for the ten kinds of moves of the square. The first line copies the characters of T1u: 3, 1, minus 1, minus 1, minus 1, minus 3, minus 1, 1, 1, 1. Then the row A2u of the square, the products with the number of moves, which add up to 16, and 16 divided by 16 gives 1. The same follows for the row Eu, with the sum 16 and the result 1.": "Một tờ giấy có mười cột cho mười loại phép của hình vuông. Dòng đầu chép các đặc biểu của T1u: 3; 1; trừ 1; trừ 1; trừ 1; trừ 3; trừ 1; 1; 1; 1. Rồi đến hàng A2u của hình vuông, các tích đã nhân với số phép, cộng lại được 16, và 16 chia 16 bằng 1. Hàng Eu cũng làm như vậy, với tổng 16 và kết quả 1."
+"copy": "chép"
+"multiply": "nhân"
+"$\\text{add: }\\; 16$": "$\\text{cộng: }\\; 16$"

@@ -9,3 +9,4 @@ open: true
 note: "The profile was read. Nickel compounds are listed as known to be human carcinogens."
 uses:
   M2/08: "The sentence on the harm of nickel oxide."
+  M2/10: "The sentence on the harm of nickel compounds."

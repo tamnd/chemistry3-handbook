@@ -42,8 +42,8 @@ A guess first. A carbon-oxygen double bond in carbon dioxide has 116 pm. Sulfur 
 *Where is the sulfur?* $M$ = 59.967 u and $\Delta m$ = 1.99580 u, so the reduced mass of the extra piece is 1.93151 u. Then $z_\mathrm{S}^2 = 20{,}822/1.93151 = 10{,}780$, and $z_\mathrm{S}$ = 103.83 pm.
 
 *Where are the other two?* They stand on the other side, and they must hold the balance and bring the rest of the moment:
-$$ 15.9949\,z_\mathrm{O} + 12\,z_\mathrm{C} = 31.9721 \times 103.83 = 3319.6, $$
-$$ 15.9949\,z_\mathrm{O}^2 + 12\,z_\mathrm{C}^2 = 831{,}011 - 31.9721 \times 10{,}780 = 486{,}350 . $$
+$$ \qty{15.9949}{}\,z_\mathrm{O} + 12\,z_\mathrm{C} = \qty{31.9721}{} \times \qty{103.83}{} = \qty{3319.6}{}, $$
+$$ \qty{15.9949}{}\,z_\mathrm{O}^2 + 12\,z_\mathrm{C}^2 = \qty{831011}{} - \qty{31.9721}{} \times \qty{10780}{} = \qty{486350}{} . $$
 Take $z_\mathrm{O}$ from the first equation and put it into the second. The answer is $z_\mathrm{C}$ = 52.1 pm and $z_\mathrm{O}$ = 168.4 pm.
 
 *The bonds:* O-C is $168.4 - 52.1 = 116.3$ pm, and C-S is $52.1 + 103.8 = 156.0$ pm, when you carry one digit more.

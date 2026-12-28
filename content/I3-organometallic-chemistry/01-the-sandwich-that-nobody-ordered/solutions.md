@@ -60,7 +60,7 @@ $\ce{NiC10H10}$ and $\ce{CrC12H12}$. In both cases about half a percent of the m
 :::
 
 ::: answer exr:snd-one-group
-1 : one. 2 : two. 3 : three, if mirror images do not count.
+1 : one. 2 : two. 3 : three.
 :::
 
 ::: solution exr:snd-one-group

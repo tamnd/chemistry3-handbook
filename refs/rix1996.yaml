@@ -1,0 +1,14 @@
+key: rix1996
+type: article
+authors: [Francis C. Rix, Maurice Brookhart, Peter S. White]
+title: "Mechanistic Studies of the Palladium(II)-Catalyzed Copolymerization of Ethylene with Carbon Monoxide"
+journal: "Journal of the American Chemical Society"
+year: 1996
+volume: "118"
+number: "20"
+pages: "4746-4764"
+doi: 10.1021/ja953276t
+open: false
+note: "Only the abstract was read, in OpenAlex."
+uses:
+  I3/08: "Three barriers of about 15, 17 and 19 kcal/mol for carbon monoxide and ethene at one palladium, and which partner is held more strongly."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-02-seats-and-beads from figs/I3/i3-02-labs.py, function seats; fig:ctn-seats -->
-<metadata id="m3-figure">{"name": "i3-02-seats-and-beads", "source": "figs/I3/i3-02-labs.py", "function": "seats", "labels": ["fig:ctn-seats"], "sha256": "84d2d22383ecf1ab97c05ade7dfb620e3e044471621b6569cb23a80100027826", "kind": "drawing", "alt": "A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it filled and open paper dots, and a tray on a cloth for those who use beads."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-seats-and-beads", "source": "figs/I3/i3-02-labs.py", "function": "seats", "labels": ["fig:ctn-seats"], "sha256": "f725ce20dde2708e4ebb4d8c39fc1fa8ac918173e2e8b60b781296481f42c417", "kind": "drawing", "alt": "A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it filled and open paper dots, and a tray on a cloth for those who use beads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

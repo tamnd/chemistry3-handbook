@@ -1,0 +1,11 @@
+key: orocarmona2007
+type: book
+authors: [Luis A. Oro, Daniel Carmona]
+title: "Rhodium, Chapter 1 of The Handbook of Homogeneous Hydrogenation, edited by J. G. de Vries and C. J. Elsevier"
+publisher: Wiley-VCH
+year: 2007
+isbn: 978-3-527-31161-3
+open: false
+note: "The first chapter was read in part. It contains preparations, and nothing of them is used, so there is no link here."
+uses:
+  I3/10: "Which complexes were seen, the factor of 10,000 between two and three phosphines, the relative rates of four phosphines, the second road of styrene, the dihydride with styrene that was seen with parahydrogen, and the first hydrogenations with a hand."

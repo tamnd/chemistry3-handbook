@@ -1,0 +1,14 @@
+key: sykes2020
+type: article
+authors: [Thomas C. Sykes, Alfonso A. Castrejón-Pita, J. Rafael Castrejón-Pita, David Harbottle, Zinedine Khatir, Harvey M. Thompson, Mark C. T. Wilson]
+title: "Surface jets and internal mixing during the coalescence of impacting and sessile droplets"
+journal: Physical Review Fluids
+volume: 5
+year: 2020
+pages: "023602"
+doi: 10.1103/physrevfluids.5.023602
+url: https://arxiv.org/abs/2002.10407
+open: true
+note: "Read in the version at arXiv, only Table I and the section on materials. Measured with a hanging drop and checked with a second method: 72.4, 58.0, 50.5 and 39.9 mN/m for water with 0, 4, 8 and 18 percent of ethanol by mass. The room had 23 degrees. The authors say that the values agree with the table of Vázquez and others of 1995."
+uses:
+  P8/04: "The measured surface tension of water with some alcohol."

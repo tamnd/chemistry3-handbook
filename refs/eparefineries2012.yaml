@@ -1,0 +1,11 @@
+key: eparefineries2012
+type: report
+title: "Regulatory Impact Analysis, Petroleum Refineries, New Source Performance Standards Ja"
+publisher: "U.S. Environmental Protection Agency"
+year: 2012
+url: https://www.epa.gov/sites/default/files/2020-07/documents/refineries_ria_final-nsps_2012-06.pdf
+accessed: 2026-12-28
+open: true
+note: "Read: page 2-4. The tower at the pressure of the air cannot distil the heaviest fractions without cracking them. So they go into a tower at a very low pressure."
+uses:
+  T2/09: "Why the residue of the first tower goes into a second tower at low pressure."

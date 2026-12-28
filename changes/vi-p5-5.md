@@ -1,0 +1,1 @@
+- Added: Chapter 5 of P5, "Shake and Spin Together", in Vietnamese ("Vừa dao động vừa quay"), with its figures.

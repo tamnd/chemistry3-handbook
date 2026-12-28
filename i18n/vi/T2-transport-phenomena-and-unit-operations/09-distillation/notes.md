@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T2-transport-phenomena-and-unit-operations/09-distillation/notes.md
-source_hash: bd1a0ac4
+source_hash: 058de45f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,11 +14,11 @@ Các nhiệt độ đến từ áp suất hơi trong một bộ dữ liệu côn
 
 Những con số sau là của chúng tôi, và không nguồn nào có chúng: 60 phần trăm cho một mâm, 5 cm chất lỏng trên mâm, 800 kg/m³ cho chất lỏng, hệ số $k$ của tốc độ cao nhất, và mọi giá tiền. Một thiết kế thật lấy chúng từ phép đo và từ người làm ra các mâm.
 
-Các điểm của ethanol và nước là mới, từ năm 2026 [@susialbadajoz2026]. Nhóm tác giả cho độ không chắc chắn 0,003 cho mỗi phần mol. Vậy các điểm cuối ở gần chỗ cắt đã sát giới hạn mà họ phân biệt được (@exr:dst-two-percents). Các bảng của Zawidzki được đọc từ bài báo của ông và gõ hai lần cho dự án này [@zawidzki1900].
+Các điểm của ethanol và nước là mới, từ năm 2026 [@susialbadajoz2026]. Nhóm tác giả cho độ không đảm bảo 0,003 cho mỗi phần mol. Vậy các điểm cuối ở gần chỗ cắt đã sát giới hạn mà họ phân biệt được (@exr:dst-two-percents). Họ đo được chỗ cắt ở 0,899. Công thức của họ dùng cho các áp suất khác lại cho 0,893 ở chính áp suất ấy. Vì thế trong bài có chỗ viết 90 phần trăm, có chỗ viết 89. Các bảng của Zawidzki được đọc từ bài báo của ông và gõ hai lần cho dự án này [@zawidzki1900].
 
 ## Những gì chúng tôi chưa mở
 
-Các bài báo của McCabe và Thiele [@mccabethiele1925], của Fenske [@fenske1932] và của Underwood [@underwood1949], chúng tôi chỉ biết qua một bảng tra có nhan đề, năm và số trang. Các chứng minh trong chương này được viết riêng cho nó, không chép từ các bài ấy. Về tốc độ cao nhất, về áp suất làm dời hỗn hợp đẳng phí, và về thứ tự các sản phẩm trong nhà máy lọc dầu, chúng tôi dùng các bài viết tổng quát [@wikipediasoudersbrown2026; @wikipediaazeotrope2026; @wikipediapetroleumrefining2026].
+Các bài báo của McCabe và Thiele [@mccabethiele1925], của Fenske [@fenske1932] và của Underwood [@underwood1949], chúng tôi chỉ biết qua một bảng tra có nhan đề, năm và số trang. Các chứng minh trong chương này được viết riêng cho nó, không chép từ các bài ấy. Có một điểm chỉ dựa vào một trang bách khoa toàn thư: khi không có lưới thì lấy một nửa hệ số $k$ [@wikipediasoudersbrown2026]. Một trang như thế không phải là bằng chứng, nên chúng tôi gọi $k$ của mình là một phỏng đoán.
 
 Người ta thích in ra con số cho biết bao nhiêu năng lượng của thế giới đi vào chưng cất. Chúng tôi không mở được bài báo thường được nêu tên cho con số ấy. Vì thế nó không có trong chương này.
 
@@ -38,12 +38,12 @@ Bài làm lớn ở @sec:dst-points có 20 điểm. Chúng tôi chọn cách chi
 
 ## Chương này dẫn đến đâu
 
-Chương 10 có những cái tháp không có tầng, ở đó một chất khí và một chất lỏng đi qua nhau trên lớp đệm. Chương 12 có những lớp màng phân loại theo kích thước, và nó hỏi hoá đơn thấp nhất mà một phép tách có thể có. Tập P3 có các hỗn hợp với một hỗn hợp đẳng phí (@sec:mix-azeotrope), và Tập F2 có đồ thuỷ tinh của phòng thí nghiệm (@sec:dis-never-closed).
+Chương 10 có những cái tháp không có tầng, ở đó một chất khí và một chất lỏng đi qua nhau trên lớp đệm. Chương 12 có những lớp màng phân loại theo kích thước, và nó hỏi hoá đơn thấp nhất mà một phép tách có thể có. Tập P3 có những cặp chất tạo thành hỗn hợp đẳng phí (@sec:mix-azeotrope), và Tập F2 có đồ thuỷ tinh của phòng thí nghiệm (@sec:dis-never-closed).
 
 ## Hãy trò chuyện
 
-1. Một nhà máy đứng bên một con sông không được phép ấm lên. Bây giờ dòng nào của tháp là một vấn đề, và làm gì được với nó?
+1. Một nhà máy đứng bên một con sông không được phép ấm lên. Bây giờ dòng nào của tháp gây ra vấn đề, và làm gì được với nó?
 2. Một khách hàng đòi 99,99 phần trăm và dùng chất ấy làm nhiên liệu. Trước khi xây, bạn sẽ hỏi gì?
 3. Hai cái tháp dùng chung một dòng nhiệt. Bạn được gì, và chuyện gì xảy ra vào ngày một trong hai tháp dừng lại?
 
-Và một việc để cho người khác xem. Hãy treo hình vẽ một cái tháp lên tường và để một người học làm một phân tử toluene đi vào cùng nguyên liệu. Ở mỗi tầng, cả lớp dùng một đồng xu không công bằng để quyết định nó đi lên hay đi xuống. Nó rời tháp ở đâu, và mất bao lâu?
+Và một trò để cả lớp cùng làm. Hãy treo hình vẽ một cái tháp lên tường và để một người học làm một phân tử toluene đi vào cùng nguyên liệu. Ở mỗi tầng, cả lớp dùng một đồng xu không công bằng để quyết định nó đi lên hay đi xuống. Nó rời tháp ở đâu, và mất bao lâu?
