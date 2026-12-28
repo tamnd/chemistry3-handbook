@@ -23,7 +23,7 @@ The viscosity falls when a liquid gets warm (@sec:vsc-warm). The numbers are in 
 
 ## B. How well a thing conducts heat {#sec:t2-table-solids}
 
-The thermal conductivity $\lambda$ (@sec:cdc-conductivity) and the thermal diffusivity $a$ (@def:cdc-thermal-diffusivity), near 20 °C. The first says how much heat goes through a wall, and the second how fast a wall gets warm. Both are rounded from collections [@wikipediathermalconductivities2026; @wikipediathermaldiffusivity2026]. An empty place means that this book did not need the number.
+The thermal conductivity $\lambda$ (@sec:cdc-conductivity) and the thermal diffusivity $a$ (@def:cdc-thermal-diffusivity), near 20 °C. The first says how much heat goes through a wall, and the second how fast a wall gets warm. Both are rounded from collections [@wikipediathermalconductivities2026; @wikipediathermaldiffusivity2026]. An empty place means that this book did not need the number. The two collections did not measure the same samples. So the air has 19 here, while Table C has 21, which comes from the numbers of Table A.
 
 | Material | $\lambda$, W/(m K) | $a$, 10⁻⁶ m²/s |
 | ------------------------ | ---: | ---: |
@@ -85,7 +85,7 @@ The friction factor of a smooth pipe falls slowly, and that of a rough one stops
 
 ## E. Heat through a wall {#sec:t2-table-heat}
 
-What one side gives, and what a whole wall lets through. The first four are of @sec:cnv-four-values and @sec:cnv-correlation, and the overall coefficients $U$ are of @sec:hxr-ladder. They are examples. Another speed gives another number.
+What one side gives, and what a whole wall lets through. The air of a room is our round number. The other three values of $h$ are of @sec:cnv-four-values and @sec:cnv-correlation, and the overall coefficients $U$ are of @sec:hxr-ladder. They are examples. Another speed gives another number.
 
 | One side | $h$, W/(m² K) |
 | ------------------------------------------------ | ---: |
@@ -105,11 +105,11 @@ What one side gives, and what a whole wall lets through. The first four are of @
 
 The column of the book: half and half at the feed, 95 percent at the top, 5 percent at the bottom, $\alpha$ = 2.5. All numbers are computed (@sec:dst-between).
 
-| Reflux ratio, in units of the least | 1.15 | 1.5 | 2 | 3 | 5 | all goes back |
+| Reflux ratio $R$, where the least is 1.10 | 1.15 | 1.5 | 2 | 3 | 5 | all goes back |
 | -------------------------------- | ---: | ---: | ---: | ---: | ---: | ---: |
 | stages | 20.2 | 12.7 | 10.4 | 8.8 | 7.8 | 6.4 |
 
-What makes it dear is the difference between the two substances, more than the purity (@sec:dst-close). The heat is for one mole of feed.
+What makes it dear is the difference between the two substances, more than the purity (@sec:dst-close). The heat is for one mole of feed, at one and a half times the least reflux ratio.
 
 | Relative volatility $\alpha$ | 1.05 | 1.2 | 1.5 | 2.5 | 5 |
 | -------------------------------- | ---: | ---: | ---: | ---: | ---: |

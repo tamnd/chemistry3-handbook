@@ -49,6 +49,7 @@ There are more things to name in this volume than there are letters. This list h
 | | the thermal conductivity | from Chapter 3 on |
 | $N$ | the number of steps of a walk | Chapter 1 |
 | | the turns of a stirrer in a second | Chapter 5 |
+| | with the index tu or without one, the number of transfer units | Chapters 7 and 10 |
 | | the number of stages | Chapters 8 to 10 |
 | | the flux of a gas into a bed | Chapter 12 |
 | $q$ | how much liquid a feed brings | Chapter 9 |
