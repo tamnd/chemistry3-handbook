@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-07-problem-two-media from figs/O3/o3-07-problem-two-media.py, function two_media; fig:ham-problem-media -->
-<metadata id="m3-figure">{"name": "o3-07-problem-two-media", "source": "figs/O3/o3-07-problem-two-media.py", "function": "two_media", "labels": ["fig:ham-problem-media"], "sha256": "54ae38cc8ea30f838c0a53c5203a53a2cba25387b301262662a34ed664fa5b92", "kind": "graph", "alt": "The logarithm of k against sigma. Circles for ethanol with water: from minus 3.94 for para OCH3 over minus 3.23 for no guest to minus 2.32 for meta Cl. Squares for acetone with water, higher: from minus 2.94 for para CH3 over minus 2.54 for no guest to minus 0.61 for para NO2. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-two-media", "source": "figs/O3/o3-07-problem-two-media.py", "function": "two_media", "labels": ["fig:ham-problem-media"], "sha256": "3c9202cb56205df1a641e59b1a635fbd49decc5125cd0dbd0fa08df2cbae98a0", "kind": "graph", "alt": "The logarithm of k against sigma. Circles for ethanol with water: from minus 3.94 for para OCH3 over minus 3.23 for no guest to minus 2.32 for meta Cl. Squares for acetone with water, higher: from minus 2.94 for para CH3 over minus 2.54 for no guest to minus 0.61 for para NO2. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -246,10 +246,10 @@
 <use xlink:href="#glyph-2-14" x="119.276" y="16.047"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="134.25" y="142.42"/>
-<use xlink:href="#glyph-2-12" x="139.098" y="142.42"/>
-<use xlink:href="#glyph-2-7" x="143.605" y="142.42"/>
-<use xlink:href="#glyph-2-15" x="148.453" y="142.42"/>
+<use xlink:href="#glyph-2-7" x="135.72" y="135.203"/>
+<use xlink:href="#glyph-2-12" x="140.568" y="135.203"/>
+<use xlink:href="#glyph-2-7" x="145.076" y="135.203"/>
+<use xlink:href="#glyph-2-15" x="149.923" y="135.203"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="116.153" y="149.131"/>
@@ -324,10 +324,10 @@
 <use xlink:href="#glyph-2-21" x="316.488" y="147.786"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="119.954" y="101.293"/>
-<use xlink:href="#glyph-2-12" x="124.801" y="101.293"/>
-<use xlink:href="#glyph-2-7" x="129.309" y="101.293"/>
-<use xlink:href="#glyph-2-15" x="134.157" y="101.293"/>
+<use xlink:href="#glyph-2-7" x="134.25" y="102.735"/>
+<use xlink:href="#glyph-2-12" x="139.098" y="102.735"/>
+<use xlink:href="#glyph-2-7" x="143.605" y="102.735"/>
+<use xlink:href="#glyph-2-15" x="148.453" y="102.735"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="98.114" y="107.645"/>
