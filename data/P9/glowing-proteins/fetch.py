@@ -21,6 +21,16 @@ SITE = "https://www.fpbase.org"
 AGENT = "chemistry3-handbook-fetch"
 SLUGS = {"EGFP": "egfp", "mTurquoise2": "mturquoise2", "mVenus": "mvenus"}
 
+# The same numbers, typed by columns, the yields in thousandths and the lifetimes in tenths of a nanosecond.
+AGAIN = """\
+column,quinine in acid,EGFP,mTurquoise2,mVenus,Ru(bpy)3 in water
+takes_nm,347.5,488,434,515,452
+gives_nm,450,507,474,527,620
+epsilon_l_per_mol_cm,,55900,30000,104000,14600
+yield_thousandths,546,600,930,640,28
+lifetime_tenths_ns,193,26,40,27,6500
+"""
+
 faults = []
 
 
@@ -36,7 +46,7 @@ def table(*path):
 
 def check():
     rows = table("extract", "five.csv")
-    again = {r["column"]: r for r in table("typed-again", "by-columns.csv")}
+    again = {r["column"]: r for r in csv.DictReader(AGAIN.splitlines())}
     for r in rows:
         n = r["name"]
         for c in ("takes_nm", "gives_nm", "epsilon_l_per_mol_cm"):

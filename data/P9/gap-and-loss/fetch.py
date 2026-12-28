@@ -20,6 +20,16 @@ URL = SITE + "/europepmc/webservices/rest/PMC11600331/fullTextXML"
 AGENT = "chemistry3-handbook-fetch"
 HCN = 6.02214076e23 * 6.62607015e-34 * 299792458.0  # J m/mol
 
+# The same table, typed by columns; lifetimes in tenths of a nanosecond, yields in hundredths, rate constants in 1e6 per second.
+AGAIN = """\
+column,H cyclohexane,H toluene,H dichloromethane,D cyclohexane,D toluene,D dichloromethane
+glow_nm,743,780,830,743,780,830
+lifetime,58,31,13,82,55,23
+yield,38,16,5,47,25,7
+k_rad,65,52,38,57,46,30
+k_ic,110,270,730,60,140,400
+"""
+
 faults = []
 
 
@@ -34,7 +44,7 @@ def table(*path):
 
 
 def check():
-    again = {r["column"]: r for r in table("typed-again", "by-columns.csv")}
+    again = {r["column"]: r for r in csv.DictReader(AGAIN.splitlines())}
     for r in table("extract", "dbt.csv"):
         n = f"{r['hydrogen']} {r['liquid']}"
         for c, col, factor in (("glow_nm", "glow_nm", 1), ("lifetime_ns", "lifetime", 10), ("yield", "yield", 100), ("k_rad_1e7_per_s", "k_rad", 10), ("k_ic_1e8_per_s", "k_ic", 100)):

@@ -13,9 +13,8 @@ For each of five substances the wavelength that it takes best, the wavelength at
 | File | What it holds |
 | --- | --- |
 | `extract/five.csv` | the table by rows, with the book reference of each row |
-| `typed-again/by-columns.csv` | the same numbers, typed by columns, with other units for the yield and the lifetime |
 
-Both typings are by one program, so this check is weaker than two separate readers. No person has compared them with the sources yet.
+`fetch.py` holds the same numbers a second time, typed by columns, with other units for the yield and the lifetime, and compares the two. Both typings are by one program, so this check is weaker than two separate readers. No person has compared them with the sources yet.
 
 ## Uncertainty
 

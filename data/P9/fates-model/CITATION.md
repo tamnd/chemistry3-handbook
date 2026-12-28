@@ -1,6 +1,6 @@
 # Citation
 
-Invented records of Chemistry 3.0, Volume P9, Chapter 2, made on 2026-12-28 by `fetch.py`. There is no other source. No substance, no machine and no die stands behind them.
+Invented records of Chemistry 3.0, Volume P9, Chapter 2, made on 2026-12-28 by `fetch.py`. The source is this book, <https://github.com/tamnd/chemistry3-handbook>, and there is no other one. No substance, no machine and no die stands behind them.
 
 ## Files
 

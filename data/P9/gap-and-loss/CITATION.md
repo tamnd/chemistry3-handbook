@@ -11,9 +11,8 @@ Dibenzoterrylene is a flat molecule of carbon and hydrogen that glows in the nea
 | File | What it holds |
 | --- | --- |
 | `extract/dbt.csv` | six rows of Table 1: `H` is the ordinary molecule, `D` the one with deuterium |
-| `typed-again/by-columns.csv` | the same numbers, typed by columns as whole numbers |
 
-We left out the rows for a molecule with twelve deuterium atoms and the rows for a plastic film. Both typings are by one program, so this check is weaker than two separate readers. No person has compared them with the paper yet.
+We left out the rows for a molecule with twelve deuterium atoms and the rows for a plastic film. `fetch.py` holds the same numbers a second time, typed by columns as whole numbers, and compares the two. Both typings are by one program, so this check is weaker than two separate readers. No person has compared them with the paper yet.
 
 ## Uncertainty
 

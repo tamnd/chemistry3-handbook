@@ -1,7 +1,0 @@
-# The same table, typed by columns; lifetimes in tenths of a nanosecond, yields in hundredths, rate constants in 1e6 per second.
-column,H cyclohexane,H toluene,H dichloromethane,D cyclohexane,D toluene,D dichloromethane
-glow_nm,743,780,830,743,780,830
-lifetime,58,31,13,82,55,23
-yield,38,16,5,47,25,7
-k_rad,65,52,38,57,46,30
-k_ic,110,270,730,60,140,400
