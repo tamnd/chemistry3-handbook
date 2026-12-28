@@ -1,7 +1,7 @@
 """Q2, Chapter 1, fig:pln-gas-or-bottle. Six sentences about ethanol to sort into molecule, gas and bottle."""
 from _q2_01 import ETHANOL, FILL, FULL, HYBRID, STRUT, card, ethanol, figure, lines, middle, page, tint
 
-WORDS = (("A", "Its energy with the nuclei", "at rest is −154.9 hartree."), ("B", "It boils at 78 °C.",), ("C", "If the molecules fly by themselves", r"at 25 °C, 62\,\% are bent."),
+WORDS = (("A", "Its energy with the nuclei", "at rest is −155.0 hartree."), ("B", "It boils at 78 °C.",), ("C", "If the molecules fly by themselves", r"at 25 °C, 62\,\% are bent."),
          ("D", "The angle at the oxygen", "atom of this shape is about 108°."), ("E", "It mixes with water", "in every ratio."), ("F", "It takes up infrared light, with", "side lines from the turning."))
 
 
