@@ -1,0 +1,11 @@
+key: cod1518803
+type: web
+title: "Crystallography Open Database, entry 1518803: a pair of molybdenum atoms with four bridges"
+publisher: Crystallography Open Database
+year: 2015
+url: "https://www.crystallography.net/cod/1518803.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From I. Mendoza and others, Inorganica Chimica Acta 424, 2015, pages 120 to 128. 100 K. In the public domain."
+uses:
+  I3/14: "Mo to Mo 208.8 pm, computed from the record."
