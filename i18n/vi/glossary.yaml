@@ -11173,3 +11173,199 @@ entries:
     home: M3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  # P9 Photochemistry
+  - en: photochemical reaction
+    vi: phản ứng quang hoá
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: laws of photochemistry
+    vi: các định luật quang hoá
+    home: P9
+    source: choice of this project
+    note: "two laws: only light that is absorbed works, and one photon lifts one molecule; no textbook was opened for this term yet"
+  - en: Jabłoński diagram
+    vi: giản đồ Jabłoński
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: internal conversion
+    vi: sự chuyển nội
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lifetime of an excited state
+    vi: thời gian sống của trạng thái kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vibrational relaxation
+    vi: sự hồi phục dao động
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Stokes shift
+    vi: độ dịch chuyển Stokes
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: mirror-image rule
+    vi: quy tắc đối xứng gương
+    home: P9
+    source: choice of this project
+    note: "the absorption and the glow are mirror images on a scale of energy; no textbook was opened for this term yet"
+  - en: Kasha's rule
+    vi: quy tắc Kasha
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intersystem crossing
+    vi: sự chuyển giữa các hệ
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heavy-atom effect
+    vi: hiệu ứng nguyên tử nặng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phosphorescence
+    vi: sự lân quang
+    home: P9
+    source: choice of this project
+    note: "phosphor is a word of E1 for a solid and is another thing; no textbook was opened for this term yet"
+  - en: singlet oxygen
+    vi: oxy đơn bội
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: persistent luminescence
+    vi: sự phát quang kéo dài
+    home: P9
+    source: choice of this project
+    note: "light from traps in a solid; no textbook was opened for this term yet"
+  - en: actinometer
+    vi: quang lượng kế hoá học
+    home: P9
+    source: choice of this project
+    note: "in P9 only as published data; no textbook was opened for this term yet"
+  - en: Stern-Volmer law
+    vi: định luật Stern-Volmer
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: static quenching
+    vi: sự dập tắt tĩnh
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excimer
+    vi: excime
+    home: P9
+    source: choice of this project
+    note: "with two different partners it is an exciplex; no textbook was opened for this term yet"
+  - en: Förster energy transfer
+    vi: sự truyền năng lượng Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Förster distance
+    vi: khoảng cách Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Dexter exchange
+    vi: sự trao đổi Dexter
+    home: P9
+    source: choice of this project
+    note: "transfer of energy by an exchange of two electrons; no textbook was opened for this term yet"
+  - en: photosensitizer
+    vi: chất nhạy quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoacid
+    vi: axit quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Förster cycle
+    vi: chu trình Förster
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: redox of an excited state
+    vi: tính oxi hoá khử của trạng thái kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoisomerization
+    vi: sự đồng phân hoá quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photostationary state
+    vi: trạng thái quang dừng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conical intersection
+    vi: giao điểm nón
+    home: P9
+    source: choice of this project
+    note: "first contact in P9; Q6 computes it; no textbook was opened for this term yet"
+  - en: Landau-Zener formula
+    vi: công thức Landau-Zener
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Norrish reactions
+    vi: phản ứng Norrish
+    home: P9
+    source: choice of this project
+    note: "type I breaks a bond beside the carbonyl group, type II moves a hydrogen atom first; no textbook was opened for this term yet"
+  - en: photodegradation
+    vi: sự lão hoá do ánh sáng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrocyclic reaction
+    vi: phản ứng điện vòng
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photocycloaddition
+    vi: phản ứng cộng vòng quang hoá
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: excited oxygen atom
+    vi: nguyên tử oxy kích thích
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: latent image
+    vi: ảnh ẩn
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoresist
+    vi: chất cản quang
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: photoredox catalyst
+    vi: xúc tác quang oxi hoá khử
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: solar fuel
+    vi: nhiên liệu mặt trời
+    home: P9
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quantum requirement
+    vi: số photon cần cho một biến cố
+    home: P9
+    source: choice of this project
+    note: "how many absorbed photons one event needs, the reciprocal of a yield; no textbook was opened for this term yet"
