@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc trường đại học.** Trang này kể người ta thấy gì khi đo caffeine trong trà bằng một cột lỏng. Trang bỏ qua các lượng, các bước làm, các cài đặt và việc chuẩn bị, nên không đủ để làm công việc ấy. Chưa có ai đi tham quan như thế này cho cuốn sách. Hướng dẫn làm việc và kế hoạch an toàn là của phòng thí nghiệm.
+**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc trường đại học.** Trang này kể người ta thấy gì khi đo caffeine trong trà bằng một cột sắc kí lỏng. Trang bỏ qua các lượng, các bước làm, các cài đặt và việc chuẩn bị, nên không đủ để làm công việc ấy. Chưa có ai đi tham quan như thế này cho cuốn sách. Hướng dẫn làm việc và kế hoạch an toàn là của phòng thí nghiệm.
 
 ::: figure fig:clm-page-tea {fig=a3-09-page-tea width=1}
 Đường đi của trà qua máy, từ cái cốc đến con số.
@@ -29,7 +29,7 @@ reviewed_by: ""
 
 :::
 
-**Người ta thấy gì.** Có thể bạn nghĩ màu nâu của trà sẽ làm nên chuyện gì đó. Không hề. Chất lỏng biến mất vào một cái hộp thép, và trong hơn một phút, màn hình chỉ có một đường nằm ngang. Rồi cả một đám đông đến cùng lúc ở gần $t_0$: mọi thứ mà chất nhồi không muốn giữ. Đường ấy lại hạ xuống. Sau đó là những ngọn đồi nhỏ chẳng ai biết tên. Rồi đến một ngọn cao hơn các ngọn khác và đứng riêng một mình, đúng ở thời gian mà caffeine đã biết đứng sáng nay.
+**Người ta thấy gì.** Có thể bạn nghĩ màu nâu của trà sẽ làm nên chuyện gì đó. Không hề. Chất lỏng biến mất vào một cái hộp thép, và trong hơn một phút, màn hình chỉ có một đường nằm ngang. Rồi cả một đám đông đến cùng lúc ở gần $t_0$: mọi thứ mà chất nhồi không muốn giữ. Đường ấy lại hạ xuống. Sau đó là những ngọn đồi nhỏ chẳng ai biết tên. Rồi đến một ngọn cao hơn các ngọn khác và đứng riêng một mình, đúng ở thời gian mà mẫu caffeine đã biết cho thấy sáng nay.
 
 Người ta nhìn sườn của ngọn đồi này lâu hơn nhìn con số của nó. Sườn có trơn không? Có cái vai nào không? Đường ấy có trở về đường nền không? Xong những câu ấy, con số mới có giá trị.
 

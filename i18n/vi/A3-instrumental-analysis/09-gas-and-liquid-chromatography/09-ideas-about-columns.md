@@ -27,5 +27,5 @@ Bất cứ chất nào cũng hay đến vào đúng lúc ấy. Ngọn đồi tro
 ::: misconception mis:clm-late-is-slow (Chất ra muộn là chất đi chậm)
 Pic ở phút 6 cần thời gian gấp đôi pic ở phút 3. Vậy các phân tử của nó đi chậm bằng một nửa?
 
-Lúc đang đi, chúng đi cùng đám đông. Trong @fig:clm-late, tất cả đều trôi trong cùng 1,5 phút, phần còn lại là ngồi (@sec:clm-rested). Đây không chỉ là chuyện chơi chữ. Bơm chạy nhanh gấp đôi làm *mọi chất* nhanh hơn, và thứ tự vẫn giữ nguyên. Muốn có thứ tự khác, hãy thay đổi xem chất nào thích ngồi: thay chất nhồi, chất lỏng hoặc nhiệt độ.
+Lúc đang đi, chúng đi cùng đám đông. Trong @fig:clm-late, tất cả đều trôi trong cùng 1,5 phút, phần còn lại là ngồi (@sec:clm-rested). Đây không chỉ là chuyện chơi chữ. Bơm chạy nhanh gấp đôi làm *mọi chất* nhanh hơn, và thứ tự vẫn giữ nguyên. Muốn có thứ tự khác, hãy thay đổi điều khiến mỗi chất ngồi lại: thay chất nhồi, chất lỏng hoặc nhiệt độ.
 :::

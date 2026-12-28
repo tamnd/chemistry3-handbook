@@ -45,7 +45,7 @@ David Harvey viết về các cột trong Chương 12 của cuốn sách mở c�
 ## Các con số của chúng tôi {#sec:clm-our-numbers}
 
 - Các con số về chất furan được đọc từ các tệp mở bằng một chương trình nhỏ của chúng tôi: đường nền từ 4,7 đến 5,2 phút, mỗi đầu là trung bình của năm số đọc. Các thời gian được làm tròn đến số đọc gần nhất.
-- Mọi sắc kí đồ có chữ "mô hình" là tổng của các đường cong chuẩn, vài đường có đuôi. Những cái dấu của từng phân tử đến từ một máy tính với số khởi đầu cố định.
+- Mọi sắc kí đồ có chữ "mô hình" là tổng của các đường cong phân bố chuẩn, vài đường có đuôi. Những cái dấu của từng phân tử đến từ một máy tính với số khởi đầu cố định.
 - Các con số về đi lang thang dùng giá trị tròn cho một phân tử nhỏ, $10^{-9}$ m²/s trong nước và $10^{-5}$ m²/s trong chất khí.
 - Các nhiệt độ sôi lấy từ các trang của PubChem, nơi thu thập chúng từ nhiều nguồn [@pubchem2026]. Chúng thường lệch nhau vài độ.
 - Cái lò, hỗn hợp thay đổi dần và ba tốc độ được vẽ để cho thấy một chiều hướng. Đừng lấy con số nào từ các hình ấy.

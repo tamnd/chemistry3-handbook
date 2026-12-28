@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:clm-wide
-1. Ở A, pic ra muộn rộng hơn mức đáng ra phải có rất nhiều, và mọi thời gian đều dài: bơm quá chậm, và các phân tử đã đi lang thang. Ở B, mọi pic đều ra sớm, rộng và nghiêng, vì các phân tử không kịp buông ra: bơm quá nhanh. Ở C, trước mỗi pic có một pic nhỏ chạy sớm hơn một phần năm thời gian của nó: một phần dòng chảy đã đi đường ngắn hơn qua lỗ hổng.
+1. Ở A, pic ra muộn rộng hơn nhiều so với mức đáng có, và mọi thời gian đều dài: bơm quá chậm, và các phân tử đã đi lang thang. Ở B, mọi pic đều ra sớm, rộng và nghiêng, vì các phân tử không kịp buông ra: bơm quá nhanh. Ở C, trước mỗi pic có một pic nhỏ chạy sớm hơn một phần năm thời gian của nó: một phần dòng chảy đã đi đường ngắn hơn qua lỗ hổng.
 2. $16 \times (8{,}0/0{,}32)^2 = 10\,000$.
 3. Với chất khí. Trong đó một phân tử đi lang thang nhanh hơn nhiều.
 4. Pic ở phút 8. Bề rộng ở chân của nó là $4 \times 8/100 = 0{,}32$ phút, còn của pic kia là 0,16. Nó rộng gấp đôi.
@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:clm-gas
-1. Đường đi với chất lỏng, vì nó vỡ ra trước khi bay. Mùi cam đi với chất khí, vì nó bay được trong một cái lò ấm. Caffeine đi cách nào cũng được, và từ một thứ đồ uống nhiều nước thì chất lỏng là con đường ngắn hơn. Muối đi với chất lỏng. Nó chỉ bay khi nóng đỏ.
+1. Đường ăn đi với chất lỏng, vì nó vỡ ra trước khi bay. Mùi cam đi với chất khí, vì nó bay được trong một cái lò ấm. Caffeine đi cách nào cũng được, và từ một thứ đồ uống nhiều nước thì chất lỏng là con đường ngắn hơn. Muối đi với chất lỏng. Nó chỉ bay khi nóng đỏ.
 2. Chất chỉ gồm carbon và hydrogen, vì phần carbon còn cháy được của nó nhiều hơn. Diện tích bằng nhau không có nghĩa là lượng bằng nhau. Mỗi chất cần chất chuẩn riêng.
 3. Nhiệt lay cho các phân tử rời ra sớm hơn. Chúng ngồi ngắn hơn và trôi lâu như trước.
 4. Chẳng hạn: "Không có gì trong mẫu này hấp thụ ánh sáng màu này đủ mạnh để nhìn thấy được; vẫn có thể có những chất khác."
@@ -78,7 +78,7 @@ Trước hết hãy trừ đường nền ra khỏi mỗi số đọc. Rồi c�
 ::: solution exr:clm-two-guests
 *(a)* $0{,}60/1{,}80 = 0{,}33$ và $3{,}60/4{,}80 = 0{,}75$.
 
-*(b)* $0{,}60/1{,}20 = 0{,}5$ và $3{,}60/1{,}20 = 3$ phút.
+*(b)* $0{,}60/1{,}20 = 0{,}5$ và $3{,}60/1{,}20 = 3$.
 
 *(c)* Mọi thời gian còn một nửa: cái gợn ở 0,60, hai pic ở 0,90 và 2,40 phút. Các tỉ số ở câu (b) giữ nguyên.
 :::
@@ -114,9 +114,9 @@ Vẫn cặp pic ấy với đường nền, các tiếp tuyến và các con s�
 :::
 
 ::: solution exr:clm-shoulder
-*(a)* Gập sườn bên trái sang bên phải. Ở nửa chiều cao, nửa bên trái rộng 0,12 phút, nên pic sạch sẽ rộng khoảng 0,24 phút ở đó. Pic thật rộng 0,28.
+*(a)* Gập sườn bên trái sang bên phải. Ở nửa chiều cao, nửa bên trái rộng 0,12 phút, nên nếu chỉ có một chất thì ở đó pic rộng khoảng 0,24 phút. Pic thật rộng 0,28.
 
-*(b)* Lấy ngọn đồi trong hình trừ đi ngọn đồi sạch. Phần còn lại có đỉnh ở gần 5,2 phút và cao khoảng 0,3 lần. Chúng tôi đã vẽ hình với 5,22 và 0,30. Nếu bạn tìm được từ 5,15 đến 5,3 và từ 0,2 đến 0,4 thì mắt bạn tốt.
+*(b)* Lấy ngọn đồi trong hình trừ đi ngọn đồi sạch. Phần còn lại có đỉnh ở gần 5,2 phút và cao bằng khoảng 0,3 chiều cao của ngọn đồi sạch. Chúng tôi đã vẽ hình với 5,22 và 0,30. Nếu bạn tìm được từ 5,15 đến 5,3 và từ 0,2 đến 0,4 thì mắt bạn tốt.
 
 *(c)* Cho mẫu chạy trên một cột có chất nhồi khác. Ở đó hai chất rất có thể sẽ tách ra. Một chất duy nhất có đuôi thì vẫn là một pic. Hoặc bơm vào một phần mười lượng mẫu. Hai chất thì giữ nguyên hình dạng, còn cái đuôi của một cột quá tải thì nhỏ lại.
 
@@ -130,7 +130,7 @@ Vẫn cặp pic ấy với đường nền, các tiếp tuyến và các con s�
 
 *(c)* Bề rộng trung bình là $0{,}30/0{,}9 = 0{,}333$ phút, nên $R_\mathrm{s} = 0{,}50/0{,}333 = 1{,}5$.
 
-*(d)* Có nhiều hơn một câu trả lời hay. Lời chào C giữ nguyên 8 phút và cái bơm, và với 40 mẫu mỗi ngày thì một tuần thử nghiệm sớm được bù lại. Câu hỏi đầu tiên là đã có ai tách được cặp này trên chất nhồi ấy chưa. Nếu không ai có thời gian thử, lời chào A chắc chắn làm được, và máy sẽ chạy cả buổi tối.
+*(d)* Có nhiều hơn một câu trả lời hay. Phương án C giữ nguyên 8 phút và cái bơm, và với 40 mẫu mỗi ngày thì một tuần thử nghiệm sớm được bù lại. Câu hỏi đầu tiên là đã có ai tách được cặp này trên chất nhồi ấy chưa. Nếu không ai có thời gian thử, phương án A chắc chắn làm được, và máy sẽ chạy cả buổi tối.
 :::
 
 ::: solution exr:clm-every-day-earlier
@@ -210,5 +210,5 @@ Vẫn cặp pic ấy với đường nền, các tiếp tuyến và các con s�
 
 *(c)* Với 0,8, khoảng cách là $3{,}2\,\sigma$, và ở đó ngọn đồi lớn còn $\mathrm{e}^{-3{,}2^2/2} = 0{,}0060$ chiều cao của nó. Như thế là 6 phần trăm chiều cao của pic nhỏ. Với 1,2, nó là một phần mười nghìn chiều cao của pic nhỏ.
 
-*(d)* Một chất nhồi khác, dời pic nhỏ ra khỏi bóng tối hoặc sang phía bên kia. Hoặc một đầu dò chỉ nhìn thấy pic nhỏ, chẳng hạn ánh sáng có màu mà chất của pic lớn không hấp thụ.
+*(d)* Một chất nhồi khác, dời pic nhỏ ra khỏi bóng của pic lớn hoặc sang phía bên kia. Hoặc một đầu dò chỉ nhìn thấy pic nhỏ, chẳng hạn ánh sáng có màu mà chất của pic lớn không hấp thụ.
 :::

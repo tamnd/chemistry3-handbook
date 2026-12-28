@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Ở Aachen, một nhóm nghiên cứu đã cho bốn dung dịch của một chất furan chạy qua một cột lỏng, và năm 2023 họ đặt mọi tệp lên một máy chủ mở [@fischer2023]. Trong F5, chính các tệp ấy được đọc bằng một chương trình. Ở đây bạn cần một cây bút chì, và câu hỏi của bạn thì khác: *một đường thẳng đi qua bốn điểm tốt đến đâu?*
+Ở Aachen, một nhóm nghiên cứu đã cho bốn dung dịch của một chất furan chạy qua một cột sắc kí lỏng, và năm 2023 họ đặt mọi tệp lên một máy chủ mở [@fischer2023]. Trong F5, chính các tệp ấy được đọc bằng một chương trình. Ở đây bạn cần một cây bút chì, và câu hỏi của bạn thì khác: *một đường thẳng đi qua bốn điểm tốt đến đâu?*
 
 ::: lab lab:clm-four-standards (Bốn dung dịch chuẩn) {kind=data data=F5/liquid-chromatogram}
 
@@ -28,8 +28,8 @@ Bốn pic từ các tệp mở, vẽ pic này phía trên pic kia, mỗi pic tr�
 1. *Đoán.* Hãy nhìn @fig:clm-four. Con số nào phải giống nhau ở cả bốn hàng, con số nào phải tăng theo nồng độ, và con số nào muốn sao cũng được?
 2. *Số đĩa.* Tính $N$ cho mỗi hàng. Các số đọc cách nhau 0,011 phút. Giá trị cuối cùng có phải là chuyện đáng nói không?
 3. *Chiều cao hay diện tích?* Ở mỗi hàng, chia diện tích cho nồng độ, rồi chia chiều cao cho nồng độ. Thương số nào ổn định hơn?
-4. *Một đường thẳng.* Đường thẳng khớp nhất với bốn diện tích là $125\,607\,c - 1899$, và các điểm phân tán quanh nó với 1330. Một dung dịch chưa biết cho diện tích 45 000. Nồng độ của nó là bao nhiêu?
-5. *Pic khổng lồ.* Trong mỗi tệp, dung môi tạo ra ở phía trước một pic cao khoảng 3 820 500 đơn vị. Vì sao bạn không dùng nó để so xem mỗi lần đã bơm vào bao nhiêu được?
+4. *Một đường thẳng.* Đường thẳng khớp nhất với bốn diện tích là $125\,607\,c - 1899$, và các điểm nằm quanh nó với độ phân tán 1330. Một dung dịch chưa biết cho diện tích 45 000. Nồng độ của nó là bao nhiêu?
+5. *Pic khổng lồ.* Trong mỗi tệp, dung môi tạo ra ở phía trước một pic cao khoảng 3 820 500 đơn vị. Vì sao không thể dùng nó để so lượng mẫu đã bơm vào mỗi lần?
 6. *Còn thiếu gì?* Mỗi dung dịch chỉ được bơm một lần. Bảng này không thể cho bạn thấy sai số nào?
 
 :::

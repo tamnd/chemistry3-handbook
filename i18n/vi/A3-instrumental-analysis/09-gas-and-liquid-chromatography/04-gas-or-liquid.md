@@ -48,7 +48,7 @@ Cái giá phải trả là giữa hai lượt chạy, lò phải nguội xuống
 Một máy sắc kí lỏng với năm cái hộp của nó. Bơm đứng ở phía trước, vì bột rất mịn.
 :::
 
-Ở đây ống ngắn, từ 30 đến 250 milimét, và chứa đầy bột mịn [@wikipediahplc2026]. Trong phần lớn các cột này, các hạt là silica được phủ một lớp áo gồm những mạch carbon dài. Vậy là bức tường nhóm OH của Chương 8 đã nằm khuất dưới một thứ giống như lớp dầu. Trò chơi đảo ngược lại: chất nào ưa nước thì chạy trước, chất nào ưa dầu thì ngồi lại. Đường ra gần $t_0$. Caffeine, với các vòng của nó, thì ở lại một lúc.
+Ở đây ống ngắn, từ 30 đến 250 milimét, và chứa đầy bột mịn [@wikipediahplc2026]. Trong phần lớn các cột này, các hạt là silica được phủ một lớp áo gồm những mạch carbon dài. Vậy là bức tường nhóm OH của Chương 8 đã nằm khuất dưới một thứ giống như lớp dầu. Trò chơi đảo ngược lại: chất nào ưa nước thì chạy trước, chất nào ưa dầu thì ngồi lại. Đường ăn ra ở gần $t_0$. Caffeine, với các vòng của nó, thì ở lại một lúc.
 
 Hỗn hợp nước và methanol là một dung môi rửa giải thường gặp. Methanol độc khi nuốt phải, hít phải hoặc dính vào da, và nó cháy được [@pubchem2026]. Cái bơm cũng chẳng hiền. Một chất lỏng dưới áp suất cao có thể xuyên qua da vào trong cơ thể [@wikipediainjectioninjury2026], nên không ai dùng ngón tay để dò chỗ rò. Đó là lí do thứ hai khiến máy này thuộc về người đã được đào tạo trong phòng thí nghiệm.
 
@@ -66,13 +66,13 @@ Bơm có làm được điều cái lò đã làm không? Có, như @fig:clm-gra
 Ba đầu dò ở cuối cột: mỗi cái nhìn thấy gì và không nhìn thấy gì.
 :::
 
-*Ngọn lửa.* Một ngọn lửa hydrogen tí hon cháy ở cuối cột khí. Hợp chất của carbon cháy trong đó tạo ra một ít ion, và một vòng kim loại phía trên ngọn lửa gom điện tích của chúng (@fig:clm-flame). Dòng điện gần như tỉ lệ với số nguyên tử carbon còn cháy được. Nước, carbon monoxide và carbon dioxide thì nó không nhìn thấy [@wikipediaflameionization2026].
+*Ngọn lửa.* Một ngọn lửa hydrogen tí hon cháy ở cuối cột sắc kí khí. Hợp chất của carbon cháy trong đó tạo ra một ít ion, và một vòng kim loại phía trên ngọn lửa gom điện tích của chúng (@fig:clm-flame). Dòng điện gần như tỉ lệ với số nguyên tử carbon còn cháy được. Nước, carbon monoxide và carbon dioxide thì nó không nhìn thấy [@wikipediaflameionization2026].
 
 ::: figure fig:clm-flame {fig=a3-09-flame-counts-carbon width=1}
 Ngọn lửa làm máy đếm carbon. Sáu nguyên tử carbon trong một giây cho dòng điện gấp khoảng hai lần so với ba nguyên tử.
 :::
 
-*Ánh sáng.* Sau cột lỏng, một đèn tử ngoại chiếu qua dòng chảy, và @law:bee-beer-lambert lo phần còn lại. Caffeine hấp thụ ánh sáng ở 275 nm, còn đường thì không. Vì thế một cốc trà ngọt không cho pic nào ứng với đường, dù đường nhiều hơn hẳn. Câu trả lời cho câu hỏi đầu tiên của chúng ta, rằng mọi chất khác ở đâu, bắt đầu từ đây: *nhiều chất đã đi qua, nhưng cái đèn không nhìn thấy chúng.*
+*Ánh sáng.* Sau cột sắc kí lỏng, một đèn tử ngoại chiếu qua dòng chảy, và @law:bee-beer-lambert lo phần còn lại. Caffeine hấp thụ ánh sáng ở 275 nm, còn đường thì không. Vì thế một cốc trà ngọt không cho pic nào ứng với đường, dù đường nhiều hơn hẳn. Câu trả lời cho câu hỏi đầu tiên của chúng ta, rằng mọi chất khác ở đâu, bắt đầu từ đây: *nhiều chất đã đi qua, nhưng cái đèn không nhìn thấy chúng.*
 
 *Máy đo phổ khối lượng.* Nó đập mỗi vị khách ra thành mảnh rồi cân các mảnh. Nó biết nhiều hơn một thời gian, và Chương 10 nói về nó.
 
