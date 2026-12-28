@@ -44,7 +44,7 @@ $$ \mathsf B\,\mathbf s = -\mathbf g, \qquad \mathbf s = -\mathsf B^{-1}\mathbf 
 The **Hessian** $\mathsf B$ of an energy is the table of all its second derivatives. The number in row $i$ and column $k$ tells how much the slope along $i$ changes for a small step along $k$. The table is symmetric, because the order of two derivatives does not matter (@thm:var-schwarz).
 :::
 
-The name honours Ludwig Otto Hesse. A water molecule has nine coordinates, so its Hessian has 81 numbers (@fig:min-matrix). Alanine has 13 atoms and 1521 numbers.
+It has its name from Ludwig Otto Hesse, who worked with such tables in the 19th century [@wikipediahessian2026]. A water molecule has nine coordinates, so its Hessian has 81 numbers (@fig:min-matrix). Alanine has 13 atoms and 1521 numbers.
 
 ::: figure fig:min-matrix {fig=q2-04-curvature-matrix-of-water width=1}
 The Hessian of water at its best shape, as coloured squares. HF/cc-pVDZ, computed here. Blue is above zero, red is below, and white is zero. H1 lies on the $x$ axis, so its large square is the one for $x$ with $x$. The rows for $z$ are white, because a move out of the plane begins as a turn of the whole molecule.
@@ -98,7 +98,7 @@ In all directions that the last step has not tested, it stays as near as possibl
 A **quasi-Newton method** goes downhill with the step of Newton, but with a *guessed* table of curvatures. After each step it mends the guess, so that the guess explains how the slope has changed.
 :::
 
-There are several ways to mend the table. The one that most programs use was found by four people in the same year, Broyden, Fletcher, Goldfarb and Shanno, and it has the name BFGS. In words:
+There are several ways to mend the table. A widely used one was found by four people in the same year, 1970: Broyden, Fletcher, Goldfarb and Shanno [@wikipediabfgs2026]. It has the name BFGS. In words:
 
 ::: algorithm alg:min-learned (Downhill with a learned curvature)
 1. Begin with a rough guess of the curvatures. The simplest one says that all directions are equally stiff.

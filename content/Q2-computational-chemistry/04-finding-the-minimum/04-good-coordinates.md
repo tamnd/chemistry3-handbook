@@ -53,7 +53,7 @@ Ethanol and its names: 8 lengths, 13 angles and 12 twists.
 Is it bad to have too many names? A person who wants to name each place in a town once would say so. The program says no. It keeps them all, because each name follows a direction that is either stiff or soft. Before each step it works out which changes fit together and belong to a real shape. The word for this is *redundant*. In a ring you cannot avoid it at all.
 
 ::: figure fig:min-ring-names {fig=q2-04-ring-has-too-many-names width=1}
-Cyclohexane, six carbon atoms in a ring. The six lengths, six angles and six twists of the ring are 18 names, and $3 \times 6 - 6 = 12$ of them are free. Turn one bond, and the others must follow.
+Cyclohexane, a liquid that burns easily [@wikipediacyclohexane2026], here only as a drawing of six carbon atoms in a ring. The six lengths, six angles and six twists of the ring are 18 names, and $3 \times 6 - 6 = 12$ of them are free. Turn one bond, and the others must follow.
 :::
 
 ## The same walk in two languages {#sec:min-two-languages}
@@ -70,7 +70,7 @@ We let ethanol and butane walk from the same rough start three times, with Hartr
 
 {{LANGREAD}}
 
-For you this has a practical side. If a walk takes 150 steps and does not end, look at the coordinates before you blame the method. Two molecules that only lean on each other have no bond between them, and then the names say nothing about how one lies on the other. The program that we use adds six more numbers for each molecule in such a case, three shifts and three turns [@wangsong2016].
+For you this has a practical side. If a walk takes 150 steps and does not end, look at the coordinates before you blame the method. Two molecules that only lean on each other have no bond between them, and then the names say nothing about how one lies on the other. The program that we use adds six more numbers for each molecule in such a case, three shifts and three turns [@geometricdocs2026].
 
 ::: check chk:min-names
 1. How many lengths, angles and twists has propane, $\ce{C3H8}$? How many free numbers fix its shape?

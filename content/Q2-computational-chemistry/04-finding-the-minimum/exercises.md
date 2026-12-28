@@ -99,7 +99,7 @@ For @exr:min-does-not-settle. The last eight of 60 calculations. The numbers are
 :::
 
 ::: exercise exr:min-names-of-a-ring {level=2 kind=context}
-Cyclohexane, $\ce{C6H12}$, is a ring of six carbon atoms, each with two hydrogen atoms. (The liquid catches fire easily, and here nobody touches it.)
+Cyclohexane, $\ce{C6H12}$, is a ring of six carbon atoms, each with two hydrogen atoms. (It is a liquid that catches fire easily [@wikipediacyclohexane2026]. Here it is a list of names.)
 
 - *(a)* Count all bonds, all angles and all twists, as in @ex:min-count-names. Every $\ce{C-C}$ bond has three neighbours at each end.
 - *(b)* How many free numbers has the shape?

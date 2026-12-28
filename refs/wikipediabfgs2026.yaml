@@ -1,0 +1,11 @@
+key: wikipediabfgs2026
+type: web
+title: "Broyden–Fletcher–Goldfarb–Shanno algorithm"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Broyden%E2%80%93Fletcher%E2%80%93Goldfarb%E2%80%93Shanno_algorithm
+accessed: 2026-12-28
+open: true
+note: "The rule that mends a guess of the curvatures, and the four papers of 1970 after which it is named. The four papers were not opened."
+uses:
+  Q2/04: "The four names and the year of the rule BFGS."

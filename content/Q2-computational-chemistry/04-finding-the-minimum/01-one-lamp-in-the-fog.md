@@ -69,6 +69,8 @@ The time of one energy and of all slopes for ethanol and butane, in two sets of 
 
 {{PRICES}}
 
+(Ethanol is a liquid and butane a gas, and both catch fire easily [@cameoethanol2026; @cameobutane2026]. In this chapter they are lists of places.)
+
 ## The walk has a name {#sec:min-optimization}
 
 Now you have all that the hiker has: a height, a slope in each direction, and the freedom to take a step.
