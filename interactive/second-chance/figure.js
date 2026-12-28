@@ -35,7 +35,7 @@ chbFigure("second-chance", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", s = shares(v), done = v.step < 2 ? 0 : v.step < 4 ? 1 : 2, out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>';
-      (vi ? ["lúc đến", "sau lần thử 1", "sau lần thử 2"] : ["they come", "after test 1", "after test 2"]).forEach(function (name, k) {
+      (vi ? ["lúc đến", "sau phép thử 1", "sau phép thử 2"] : ["they come", "after test 1", "after test 2"]).forEach(function (name, k) {
         var x = X[k], here = k <= done;
         out += '<g opacity="' + (here ? 1 : 0.35) + '"><rect x="' + x + '" y="6" width="' + B + '" height="268" rx="7" fill="' + GREY + '" fill-opacity="0.08" stroke-width="' + (k === done ? 2.2 : 1.1) + '" ' + mix("stroke", GREY) + "/>" + text(x + B / 2, 24, name);
         if (here) {

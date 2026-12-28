@@ -31,7 +31,7 @@ say:
     vi: "Giờ phân tử này che một phần phân tử kia. Có khi nào hai đầu mang amino acid ở A và P rời xa nhau không?"
   behind:
     en: "You look along the message. The transfer RNAs stand one behind the other, as people in a line."
-    vi: "Bạn đang nhìn dọc theo bản tin. Các RNA vận chuyển đứng nối nhau như người xếp hàng."
+    vi: "Bạn đang nhìn dọc theo lời nhắn. Các RNA vận chuyển đứng nối nhau như người xếp hàng."
 # From a second program (Python) that reads the rounded places.
 checks:
   - in: {turn: 0, tilt: 0}

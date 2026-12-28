@@ -1,0 +1,11 @@
+title: Ribosome
+budget: 44
+concepts: [translation-biology, ribosome, peptidyl-transferase-centre, kinetic-proofreading]
+figures: [b3-09-opening-who-made-the-first, b3-09-three-views-ribosome, b3-09-two-halves, b3-09-turn-the-three-places, b3-09-one-step-in-five-frames, b3-09-words-meet-far-away, b3-09-check-where-is-the-chain, b3-09-amine-attacks, b3-09-nothing-but-rna, b3-09-size-of-ten-million, b3-09-held-in-place, b3-09-check-what-is-lowered, b3-09-right-wrong-nearly, b3-09-in-and-out, b3-09-second-chance, b3-09-without-paying, b3-09-errors-against-price, b3-09-check-take-gtp-away, b3-09-start-in-the-right-frame, b3-09-stop-word, b3-09-price-of-a-protein, b3-09-many-at-once, b3-09-check-count-the-bonds, b3-09-ladder-of-errors, b3-09-faultless-chains, b3-09-two-doors-game, b3-09-data-near-misses, b3-09-machine-that-thinks, b3-09-problem-follow-one, b3-09-problem-other-end, b3-09-problem-arrows, b3-09-problem-slow-word, b3-09-summary-ribosome]
+sources: [bionumberserrors2026, bionumbersproteins2026, bionumbersrates2026, bionumbersribosomes2026, bouadloun1983, gromadski2004, hopfield1974, johansson2012, joshi2018, joshi2019, kramer2007, manickam2014, maracci2015, miller1970, mordret2019, niccum2018, ninio1975, nissen2000, noller1992, palade1955, pdb4y4p, polikanov2015, shinedalgarno1974, sievers2004, steitzjakes1975, thompson1977, traverse2016, wikipediabacterialtranslation2026, wikipediaefg2026, wikipediaeftu2026, wikipediapeptidebond2026, wikipediapeptidyl2026, wikipediapolysome2026, wikipediareleasefactor2026, wikipediaribosome2026, wikipediashinedalgarno2026, wikipediastartcodon2026, wikipediatranslation2026, youngbremer1976]
+sims: []
+data: [three-places, genetic-code]
+source: content/B3-molecular-biology-for-chemists/09-the-ribosome/chapter.yaml
+source_hash: c4731d2b
+translator: agent:vi-2026-12
+reviewed_by: ""
