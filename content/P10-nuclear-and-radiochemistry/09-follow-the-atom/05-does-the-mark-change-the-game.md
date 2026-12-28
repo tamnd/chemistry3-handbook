@@ -48,9 +48,9 @@ The owl and the lamp. Left: a small light far away, and the owl hunts. Right: a 
 
 ## Too loud {#sec:fol-too-loud}
 
-A radioactive mark has one more way to disturb. When it decays, it does not only click. It sends out a fast electron, and this electron breaks bonds on its way (Chapter 5). In a living cell that can stop the very thing you want to watch.
+A radioactive mark has one more way to disturb. When it decays, it does not only click. It sends out a fast electron, and this electron breaks bonds on its way (Chapter 5). In a living cell that can stop the thing you want to watch.
 
-Hevesy saw it with rays from outside. He measured how fast rats build new DNA, with phosphorus-32 as the mark. After strong X-rays the building went only half as fast as in the other animals [@hevesy1944]. The mark itself was not the cause there. But it is easy to see the danger: with *too much* of a mark, you measure the speed of a cell that you have harmed.
+Hevesy saw it with rays from outside. He measured how fast rats build new DNA, with phosphorus-32 as the mark. After strong X-rays the building went only half as fast as in the other animals [@hevesy1944]. The mark itself was not the cause there. But think of a mark that is *too loud*. Its own rays harm the cell, and you measure the speed of a cell that you have harmed.
 
 One more thing happens to the marked molecule. A phosphorus-32 atom that decays is a sulfur atom afterwards, and a molecule with sulfur in this place is not the same substance. The click tells where the atom *was*. After the click, this atom is out of the game.
 

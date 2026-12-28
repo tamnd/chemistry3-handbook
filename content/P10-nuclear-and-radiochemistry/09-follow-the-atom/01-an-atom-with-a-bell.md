@@ -18,7 +18,7 @@ Most people would have been sorry for the two years. Hevesy turned the failure r
 A **radioactive tracer** is a small number of radioactive atoms that are mixed with many atoms of the same element in the same chemical form. When they decay, they show where the atoms of this element have gone.
 :::
 
-People also say *mark* or *marked atom*, and we do so from here on. You know the idea from Volume O3, where a heavy oxygen atom showed which bond had broken (@def:evi-labelling), and from Volume T6, where a dye ran through a vessel (@def:rtd-tracer-experiment). New is the way we see it: one decay after the other, and so very few atoms are enough.
+People also say *mark* or *marked atom*, and we do so from here on. You know the idea from Volume O3, where a heavy oxygen atom showed which bond had broken (@def:evi-labelling), and from Volume T6, where a dye ran through a vessel (@def:rtd-tracer-experiment). New is the way we see it: one decay after the other, and so a few atoms are enough.
 
 ::: figure fig:fol-three-views {fig=p10-09-three-views-a-tracer width=1}
 Three views of the same tracer. What you see: a leaf that lay on a photographic film, and the dark places are those with the mark. What the atoms do: one carbon atom of a molecule is marked, and all others are not. What you count: a curve that rises while the mark comes in. Drawings of ours, with invented numbers.

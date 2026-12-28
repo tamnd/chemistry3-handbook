@@ -8,10 +8,11 @@ A large pool answers late. You have seen it as a formula in @sec:fol-pools. Here
 
 ::: safety {}
 
+- **Eyes:** safety glasses are not needed here, for nothing can splash or fly.
 - **Only paper and a pencil.** No beans, beads, sweets or coins take the place of the squares.
 - **Tear, do not cut.** You fold the sheet and tear it along the folds. A child does this with an adult. An edge of paper can cut a finger: rinse it with clean water and put a plaster on it.
 - **Small child, animal:** no child under six and no animal is in the room, for one can choke on a piece of paper. Nobody puts a square into the mouth.
-- **Count the forty squares** before and after. When one is missing, look for it first.
+- **Count:** forty squares before, and forty after. When one is missing, look for it first.
 - **If something goes wrong:** call the emergency number of your country, and call it at once when somebody chokes or cannot breathe. Write it here before you start: ______.
 - **Throw away:** the paper goes into the bin for waste paper.
 
@@ -54,7 +55,7 @@ A game with four dots is full of chance, and yours will not look like ours. The 
 
 *(a)* The first box after turn 2, the second after turn 4, the third after turn 6 or 7. In a single game the second box has its top mostly in turn 3 or 4. *(b)* The first one, $3.0/4 = 75$ percent. The second never gets above $2.7/12 = 22$ percent on the mean, and the third not above 20. The dots drown in the large box. *(c)* Size divided by stream: $4/2 = 2$ turns, $12/2 = 6$ turns and again 2 turns. This is $t_\mathrm{p}$ of @eq:fol-pool. *(d)* Mostly not in ten turns. On the mean 2.1 of the 4 are out after the tenth turn. *(e)* The second box would be quick and the third one late. But the dots that *leave* the last box come out at the same times on the mean: for the whole chain the order of the boxes does not matter.
 
-The third box has a small pool, and still it answers late. It cannot be earlier than the box before it. So a late answer has two possible reasons, and a tracer alone does not say which: *I am large*, or *I stand behind something large*.
+The third box has a small pool, and still it answers late. It cannot be earlier than the box before it. So a late answer has two possible reasons, and a tracer by itself does not say which: *I am large*, or *I stand behind something large*.
 
 ## Where paper is not like a cell {#sec:fol-squares-wrong}
 

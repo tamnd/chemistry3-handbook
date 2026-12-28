@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:fol-does-it-fit
-1. The mark for the water in a tree and the mark for the leaf that is watched for a week. Oxygen-15 is too short, for it is gone after half an hour, and the water needs hours. Carbon-14 for the carbon dioxide that must be gone from the room by evening is too long: it lasts for thousands of years.
+1. The mark for the water in a tree and the mark for the carbon dioxide in a room. Oxygen-15 is too short, for it is gone after half an hour, and the water needs hours. Carbon-14 for a mark that must be gone by evening is too long: it lasts for thousands of years.
 2. Phosphorus-32 for iron. Phosphorus goes its own ways.
 3. Tritium in a steel pipe. Its electrons do not even get through a sheet of paper.
 4. Phosphorus-32 for phosphate in a seedling, over ten days.
@@ -100,7 +100,7 @@ title: Solutions
 :::
 
 ::: solution exr:fol-five-grams
-*(a)* $t_\mathrm{p} = 5.0/2.0 = 2.5$ h. Grams will do in place of moles, for the unit falls out. *(b)* $x = 0.10\,(1 - \mathrm{e}^{-1}) = 0.063$ and $0.10\,(1 - \mathrm{e}^{-4}) = 0.098$. *(c)* $\mathrm{e}^{-t/t_\mathrm{p}} = 1/2$ gives $t = 2.5 \times 0.693 = 1.73$ h. *(d)* After an hour the first pool has $0.10\,(1 - \mathrm{e}^{-0.4}) = 3.3$ percent and the second one, with 5 h, has $0.10\,(1 - \mathrm{e}^{-0.2}) = 1.8$ percent. The second is lower because the same marked sugar is spread in twice the pool. From one share alone nobody can read a stream. The marked *amounts*, 0.165 g and 0.181 g, are nearly equal, and that is the better hint.
+*(a)* $t_\mathrm{p} = 5.0/2.0 = 2.5$ h. Grams will do in place of moles, for the unit falls out. *(b)* $x = 0.10\,(1 - \mathrm{e}^{-1}) = 0.063$ and $0.10\,(1 - \mathrm{e}^{-4}) = 0.098$. *(c)* $\mathrm{e}^{-t/t_\mathrm{p}} = 1/2$ gives $t = 2.5 \times 0.693 = 1.73$ h. *(d)* After an hour the first pool has $0.10\,(1 - \mathrm{e}^{-0.4}) = 3.3$ percent and the second one, with 5 h, has $0.10\,(1 - \mathrm{e}^{-0.2}) = 1.8$ percent. The second is lower because the same marked sugar is spread in twice the pool. From one share nobody can read a stream. The marked *amounts*, 0.165 g and 0.181 g, are nearly equal, and that is the better hint.
 :::
 
 ::: answer exr:fol-lamp-out
@@ -147,14 +147,20 @@ A good page has (c), and it does not say "the plant wants". The step that light 
 
 ## An evening each
 
+::: hint exr:fol-old-leaves
+Ask what a leaf can have that did not exist during the pulse.
+:::
+
 ::: answer exr:fol-old-leaves
 *(b)* 13 percent of phosphorus-32, 32 percent of phosphorus-33. *(d)* Mark in a young leaf that grew after the pulse.
 :::
 
 ::: solution exr:fol-old-leaves
-*Hint.* Ask what a leaf can have that did not exist during the pulse.
-
 *(a)* There is no stable mark for phosphorus. It must be a radioactive one, and so this is work for a laboratory that is made for it. *(b)* 42 days: $2^{-42/14.27} = 0.13$ and $2^{-42/25.38} = 0.32$. Both can be counted, and the second one leaves more time. *(c)* A pulse of a few days while the later "old" leaves are growing, then food without a mark. Compare old and young leaves of the same plant after each week, and correct for the decay. *(d)* A leaf that opened *after* the pulse has a mark, and the old leaves have lost some. A second story: the mark waited in the roots or in the stem, and came from there. For this the roots have to be counted as well, or a marked spot is put on a single old leaf only. A third story is exchange: atoms go both ways, and the old leaf loses mark without losing phosphorus. *(e)* The phosphorus in the old leaf by common analysis, once in summer and once before it falls. Only a loss of *phosphorus* shows that the plant saves something. The mark shows where it went.
+:::
+
+::: hint exr:fol-smallest-share
+The share that is found goes with the net count divided by the time.
 :::
 
 ::: answer exr:fol-smallest-share
@@ -162,9 +168,11 @@ A good page has (c), and it does not say "the plant wants". The step that light 
 :::
 
 ::: solution exr:fol-smallest-share
-*Hint.* The share that is found goes with the net count divided by the time.
-
 *(a)* 10 mg of carbon are $0.0100/12.011 = 8.33 \times 10^{-4}$ mol, or $5.0 \times 10^{20}$ atoms. The share is $3.0 \times 10^9/(5.0 \times 10^{20}) = 6.0 \times 10^{-12}$. *(b)* For 1000 minutes $2.71 + 4.65\sqrt{2000} = 211$ counts, for 4000 minutes $2.71 + 4.65\sqrt{8000} = 419$. In a minute that is 0.211 and 0.105. So half. *(c)* Without the small 2.71 the share goes with $1/\sqrt{t}$. A tenth needs a hundred times as long: $100\,000$ minutes, which is 69 days. *(d)* $2.71 + 4.65\sqrt{1000} = 150$ in place of 211, a factor of 0.71. Twice the time gives $(2.71 + 4.65\sqrt{4000})/2 = 148$, the same. A thick wall of lead costs less than a second counter that works for weeks. *(e)* In 69 days only 23 of a billion atoms of carbon-14 decay. All the others are there and say nothing. Who weighs the atoms one by one need not wait for them (Chapter 7).
+:::
+
+::: hint exr:fol-your-calcium
+Turn the kilogram into moles first.
 :::
 
 ::: answer exr:fol-your-calcium
@@ -172,9 +180,11 @@ A good page has (c), and it does not say "the plant wants". The step that light 
 :::
 
 ::: solution exr:fol-your-calcium
-*Hint.* Turn the kilogram into moles first.
-
 *(b)* 1 kg is $1000/40.08 = 25$ mol. In a year 5 to 10 mmol a day are 1.8 to 3.7 mol, which is 7 to 15 percent. *(c)* An ion that goes from bone to blood and back into bone is not new. New to the body is what comes from the food and stays for a while: 5 mmol a day, 1.8 mol a year, 7 percent. Even this is an upper bound, for some of the new ions leave again on the same day. *(d)* The *amount* of new calcium is the same in the beginning, but it is all in one fifth. This fifth has 5 mol and a stream of 1.8 mol a year, so $t_\mathrm{p} = 2.7$ years. After a year $1 - \mathrm{e}^{-1/2.7} = 31$ percent of *it* is new, which is 6 percent of all. After ten years the fifth is nearly all new, and the rest is still old. So the answer for one year hardly changes, and the one for ten years changes much: 20 percent in place of about 50. *(e)* The one with the rabbits: 29 percent in the ends of the long bones and 7 percent in the middle, in the same time.
+:::
+
+::: hint exr:fol-two-models
+In the second model the marked *amount* does not change.
 :::
 
 ::: answer exr:fol-two-models
@@ -182,9 +192,11 @@ A good page has (c), and it does not say "the plant wants". The step that light 
 :::
 
 ::: solution exr:fol-two-models
-*Hint.* In the second model the marked *amount* does not change.
-
 *(a)* First: @eq:fol-pool with $x_0 = 0$ gives $x = x_1\,\mathrm{e}^{-t/t_\mathrm{p}}$ with $t_\mathrm{p} = n_\mathrm{p}/\dot n$. Second: the marked amount stays $x_1n_\mathrm{p}$, and the whole amount is $n_\mathrm{p} + \dot nt$. So $x = x_1n_\mathrm{p}/(n_\mathrm{p} + \dot nt) = x_1/(1 + t/t_\mathrm{p})$. *(b)* First: $t_\mathrm{p} = 30/0.693 = 43.3$ days. Second: $1 + 30/t_\mathrm{p} = 2$, so 30 days. *(c)* After 15 days $\mathrm{e}^{-15/43.3} = 0.71$ against $1/1.5 = 0.67$. The two differ by 6 percent, and with a doubt of 5 percent in each nobody can say. After 60 days it is 0.25 against $1/3 = 0.33$. That can be seen, if somebody waits. *(d)* The total mark is the marked share times the amount. In the first model it falls to a half after 30 days, in the second it stays. So count the *whole* bone, once at the beginning and once after 30 days. Or put it on a balance: in the second model it is twice as heavy.
+:::
+
+::: hint exr:fol-years-of-search
+Add up the first three lines before you compute.
 :::
 
 ::: answer exr:fol-years-of-search
@@ -192,7 +204,5 @@ A good page has (c), and it does not say "the plant wants". The step that light 
 :::
 
 ::: solution exr:fol-years-of-search
-*Hint.* Add up the first three lines before you compute.
-
 *(a)* From the first minute to the film it takes $60 + 40 + 200 = 300$ min, or $300/20.36 = 14.7$ half-lives. $2^{-14.7} = 3.7 \times 10^{-5}$ is left. Of the carbon-14, $1 - 2^{-14/(5700 \times 365.25)} = 4.7 \times 10^{-6}$ is lost in 14 days, five parts in a million. *(b)* The first two lines go, and with haste a rough parting into a few groups. The careful parting is on the edge, and the film for two weeks is out of the question. *(c)* The *order*. After 60 minutes in marked gas the mark is in hundreds of substances, and the first one has a small share. Only short times help, and they give few counts. So one needs a mark that waits for a long count. *(d)* The sum "three is one and two". The search for a substance with two carbon atoms took years, and the mark had been right all along. *(e)* There is no single right answer. One good order is: the mark that does not wait, then the parting of the substances, then the long times in the gas, then the wrong sum. The first was cured by carbon-14, the second by paper, the third by the fast stop, and the fourth by turning off the lamp.
 :::

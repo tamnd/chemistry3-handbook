@@ -1,8 +1,8 @@
 ---
-title: Who Was First?
+title: "Five Spots, Six Times"
 ---
 
-**All numbers of this lab are invented. No plant and no cell has them.** They come from a small program of ours with five pools and a stream of carbon through them. So we know the answer, and you can find it from the counts alone, as people had to do it with real spots.
+**All numbers of this lab are invented. No plant and no cell has them.** They come from a small program of ours with five pools and a stream of carbon through them. So we know the answer, and you can find it from the counts, as people had to do it with real spots.
 
 **Not yet tested by a person.** A program has done the sums. No class has.
 

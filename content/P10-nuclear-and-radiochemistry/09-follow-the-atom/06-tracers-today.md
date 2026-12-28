@@ -48,7 +48,7 @@ Nitrogen-15, carbon-13, deuterium and oxygen-18 are stable. No counter hears the
 Four stable marks. The second column is what nature has anyway, and it is the background of this method: the mark must stand out from it. Shares in nature from the tables of the National Institute of Standards and Technology [@nistisotopes2015].
 :::
 
-Why would anybody still take a radioactive one? Because of the numbers. Nature has very little carbon-14 and much carbon-13.
+Why would anybody still take a radioactive one? Because of the numbers. In nature one carbon atom in a hundred is carbon-13, and about one in a million millions is carbon-14.
 
 ::: figure fig:fol-click-or-weigh {fig=p10-09-click-or-weigh width=1}
 How many marked atoms must be there to be found, on a scale of powers of ten. Filled bars: marks that click, with a background of 2 counts in a minute, a count of 1000 minutes, and 3 of 10 decays counted. Open bar: carbon-13 in one milligram of carbon, if a rise by one part in a thousand can be seen. The conditions are our choice. Computed in `data/P10/tracer-marks`.

@@ -3021,7 +3021,7 @@
     vi: chất đánh dấu phóng xạ
   forms:
     en: [radioactive tracers]
-  home: P10/09-follow-the-atom
+  home: P10/09-follow-the-atom/01-an-atom-with-a-bell
   prerequisites: [tracer-experiment, radioactivity-activity]
 - id: nuclear-reaction
   term:

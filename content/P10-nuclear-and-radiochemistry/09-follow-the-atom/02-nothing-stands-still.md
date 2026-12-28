@@ -32,7 +32,7 @@ You can go on with this number.
 
 ## Exchange or growth? {#sec:fol-exchange-or-growth}
 
-A mark comes into a bone. *What have you seen?* There are two quite different ways to get there.
+A mark comes into a bone. *What have you seen?* There are two different ways to get there.
 
 *Exchange.* An atom goes in, and another one goes out. The amount stays as it was.
 
@@ -52,7 +52,7 @@ less than one percent, of the phosphorus-32 is left. So each count is divided by
 
 ## Atoms that write the year {#sec:fol-year}
 
-One tracer was put into the world by nobody's plan. The tests of nuclear weapons raised the carbon-14 of the whole atmosphere, and since the end of the tests in the air it has gone down from year to year. Chapter 14 follows this curve. Plants take the carbon in, we eat the plants, and each new cell is made with the carbon of its year. In most parts of a cell the atoms are replaced later. The DNA is different: it keeps the carbon it got when the cell was made.
+The share of carbon-14 in the air is not the same in each year. Plants take the carbon in, we eat the plants, and each new cell is made with the carbon of its year. In most parts of a cell the atoms are replaced later. The DNA is different: it keeps the carbon it got when the cell was made.
 
 So a cell can be dated. In this way a group in Stockholm found that about ten percent of the fat cells of an adult are replaced in each year, while their number stays the same [@spalding2008]. With the muscle cells of the heart it goes much more slowly, 1 percent in a year at the age of 25 and 0.45 percent at 75. Fewer than half of them are replaced in a long life [@bergmann2009].
 

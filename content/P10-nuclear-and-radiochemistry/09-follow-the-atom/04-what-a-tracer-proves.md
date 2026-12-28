@@ -45,7 +45,7 @@ $$ x = x_0\left(1 - \mathrm{e}^{-t/t_\mathrm{p}}\right) . $$ {#eq:fol-filling}
 
 Read @eq:fol-pool aloud: *a pool runs after its source, and the time it needs is pool divided by stream.* It is the residence time of Volume E2 (@def:wdg-residence-time), and it was the 13.5 days of the water in a body.
 
-Two things can be read off without a sum. As long as $x$ is smaller than $x_0$, it rises. So a pool never has a larger marked share than its source has had. And at the very start the slope is $x_0/t_\mathrm{p}$: the smaller the pool, the steeper.
+Two things can be read off without a sum. As long as $x$ is smaller than $x_0$, it rises. So a pool never has a larger marked share than its source has had. And at the first moment the slope is $x_0/t_\mathrm{p}$: the smaller the pool, the steeper.
 
 ::: example ex:fol-pool (Three minutes to 63 percent)
 *Question.* A pool holds 30 units, and 10 units run through it in each minute. All molecules that come in are marked from the time zero on. Which share of the pool is marked after 3 minutes, and after 10?
@@ -77,7 +77,7 @@ There is a second story, and it often is the right one. The two can be told apar
 
 Hevesy used this rule to find where an egg gets its fats with phosphorus. After marked phosphate had been given to a hen, he compared the marked share in the liver, in the blood and in the ovary. It was highest in the liver, less high in the blood and lowest in the ovary. So these fats are made in the liver and carried by the blood [@hevesy1944]. For milk the same rule gave a "no". The simple phosphate of the milk had a high marked share. The phosphorus fats of the blood had a low one, and so they could not be its source.
 
-*A tracer is best at saying no.* A pool with a low mark is not the only source of a pool with a high mark. That is certain. "It *is* the source" stays a guess, as long as somebody can think of a third substance.
+*A tracer is best at saying no.* A pool whose marked share has been low all the time is not the only source of a pool with a high one. That is certain. "It *is* the source" stays a guess, as long as somebody can think of a third substance.
 
 ::: check chk:fol-what-else (What else could it be?)
 @fig:fol-check-else has three results and the sentence that somebody made of each.
