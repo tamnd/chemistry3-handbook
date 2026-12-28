@@ -33,7 +33,7 @@ Three analyses of wüstite gave 76.08, 76.40 and 76.72 percent of iron by mass. 
 5. How many percent of iron by mass would an analysis find?
 :::
 
-::: figure fig:fex-problem-layer {fig=m2-10-problem-drawn-layer width=0.75}
+::: figure fig:fex-problem-layer {fig=m2-10-problem-drawn-layer width=0.8}
 A layer of an iron oxide with some empty places, for a problem.
 :::
 
@@ -66,7 +66,7 @@ A tough ceramic is made of 97 units of $\ce{ZrO2}$ for 3 units of $\ce{Y2O3}$.
 4. A mixed crystal of $\ce{NaCl}$ and $\ce{KCl}$ has an edge of 611.6 pm. Read the share of potassium by the straight line. Then improve it with the right side of @fig:fex-edges.
 :::
 
-::: figure fig:fex-problem-mixed {fig=m2-10-problem-mixed-crystal width=0.75}
+::: figure fig:fex-problem-mixed {fig=m2-10-problem-mixed-crystal width=0.8}
 Two edges and a mixed crystal between them, for a problem [@cod9003112; @cod9009741].
 :::
 
@@ -130,7 +130,7 @@ In an oxide $\ce{MO}$ an empty metal place holds one of the two missing charges 
 5. The largest $x$ is 0.28 [@wikipediaceria2026]. How many milligrams would the sample lose on the way there?
 :::
 
-::: figure fig:fex-problem-mass {fig=m2-10-problem-loss-of-mass width=0.75}
+::: figure fig:fex-problem-mass {fig=m2-10-problem-loss-of-mass width=0.8}
 The mass of an invented sample of ceria against time, for a problem.
 :::
 

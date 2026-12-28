@@ -55,7 +55,7 @@ He won with the oxides of iron, of all things! His analyses were not sharp enoug
 
 This is a lesson on laws. The law of fixed proportions was never false. It was a law for *molecules* that people took for a law on all solids, because nobody had weighed well enough.
 
-::: figure fig:fex-check-x {fig=m2-10-check-read-the-x width=0.75}
+::: figure fig:fex-check-x {fig=m2-10-check-read-the-x width=0.8}
 One line of the table is filled in. The other one is for you.
 :::
 

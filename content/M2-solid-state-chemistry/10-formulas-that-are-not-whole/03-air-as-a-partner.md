@@ -95,7 +95,7 @@ So use @eq:fex-sixth where its condition holds. Nickel oxide has few faults, and
 
 One more thing follows from the partner outside. In a balance with a gas, each pressure of oxygen belongs to one $x$. If you find a piece of wüstite in a drawer, its $x$ is a memory. It tells of the gas and the temperature in which the solid was in balance for the last time. Below about 570 °C wüstite is no stable solid at all [@gavarri2018]. It is still there because at room temperature its ions hardly move.
 
-::: figure fig:fex-check-slope {fig=m2-10-check-slope width=0.75}
+::: figure fig:fex-check-slope {fig=m2-10-check-slope width=0.8}
 Invented points for the empty places of an oxide.
 :::
 

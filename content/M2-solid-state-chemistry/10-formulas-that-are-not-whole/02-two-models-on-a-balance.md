@@ -90,7 +90,7 @@ So there is a second way to $x$, without any analysis. Measure the edge, and rea
 
 You may also ask for the edge of $\ce{FeO}$ with all places full. The line gives 433.2 pm at $x = 0$. A database lists a record with this edge, and it calls the solid a *hypothetical* end [@jette1933]. No such crystal was in the hand of anybody there. It is the point where a ruler hits the axis.
 
-::: figure fig:fex-check-model {fig=m2-10-check-which-model width=0.75}
+::: figure fig:fex-check-model {fig=m2-10-check-which-model width=0.8}
 An invented oxide $\mathrm{MO_{2-x}}$, and one measured point.
 :::
 

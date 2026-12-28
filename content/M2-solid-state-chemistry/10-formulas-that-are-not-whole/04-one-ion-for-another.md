@@ -73,7 +73,7 @@ The three lower lines are the interesting ones. There the guest has a charge tha
 
 The rule behind it is the balance of charge, and there are only a few ways to keep it. *A guest with more charge* empties a place of a positive ion, or it brings one more negative ion, or a neighbour takes up an electron. *A guest with less charge* empties a place of a negative ion, or a neighbour gives up an electron. Which way a crystal takes, no rule tells you for sure. Weigh it.
 
-::: figure fig:fex-check-composition {fig=m2-10-check-composition width=0.75}
+::: figure fig:fex-check-composition {fig=m2-10-check-composition width=0.8}
 An invented pair of salts with the same pattern, and a mixed crystal.
 :::
 
