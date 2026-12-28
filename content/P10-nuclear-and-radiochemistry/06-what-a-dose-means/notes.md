@@ -16,7 +16,7 @@ Nobody has done the two labs yet.
 
 ## What we did not open
 
-Of the study of the people of Hiroshima and Nagasaki [@grant2017] and of the study of the workers [@richardson2023] we read the summaries. We did not get to the books of the commission that sets the weights, or to the papers on which the older risk numbers rest.
+Of the study of the people of Hiroshima and Nagasaki [@grant2017], of the study of the workers [@richardson2023] and of the two studies of the ideas of students [@millar1996; @prather2005] we read the summaries. We did not get to the books of the commission that sets the weights, or to the papers on which the older risk numbers rest.
 
 The chapter gives no dose at which a person falls ill, and no list of signs. Whoever needs this knowledge for work learns it with teachers. Whoever is worried asks a doctor, the poison centre or the radiation authority.
 
