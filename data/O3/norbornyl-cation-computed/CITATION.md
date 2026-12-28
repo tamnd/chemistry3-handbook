@@ -1,10 +1,10 @@
 # Citation
 
-- Computed for Chemistry 3.0 in December 2026 with PySCF and geomeTRIC on a computer with free programs.
+- Computed for Chemistry 3.0 in December 2026 with two free programs, PySCF 2.15.1 and geomeTRIC 1.1.1. PySCF: Q. Sun and others, *Recent developments in the PySCF program package*, The Journal of Chemical Physics **153**, 024109 (2020), doi:[10.1063/5.0006074](https://doi.org/10.1063/5.0006074). The places of the atoms have no source outside this book, so `SHA256SUMS` has the checksum of the package of PySCF for Linux, as pypi.org gives it.
 
 ## How it was computed
 
-Second-order perturbation theory (MP2) with frozen inner shells, on closed shells, for one molecule in a vacuum. The basis is def2-SVP; the bridged ion was computed once more with the larger basis def2-TZVP. The first places came from a simple force field with a *classical* ion, and the computer found the bridge by itself. For `scan.csv` the distance C2-C6 was held at seven values and everything else was free. The energies are those of the electrons, without the energy of the vibrations.
+Second-order perturbation theory (MP2) with density fitting and frozen inner shells, on closed shells, for one molecule in a vacuum. The basis is def2-SVP; the bridged ion was computed once more with the larger basis def2-TZVP. The first places came from a simple force field with a *classical* ion, and the computer found the bridge by itself. For `scan.csv` the distance C2-C6 was held at seven values and everything else was free. The energies are those of the electrons, without the energy of the vibrations.
 
 ## Files
 

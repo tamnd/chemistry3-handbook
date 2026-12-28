@@ -1,0 +1,13 @@
+key: ober2002
+type: report
+authors: [Joyce A. Ober]
+title: "Materials Flow of Sulfur"
+publisher: "U.S. Geological Survey"
+year: 2002
+doi: 10.3133/ofr02298
+url: https://pubs.usgs.gov/of/2002/of02-298/
+accessed: 2026-12-28
+open: true
+note: "Open-File Report 02-298. Where the sulfur of the United States came from in the 20th century, how the acid is made and where it goes."
+uses:
+  T4/06: "The uses and the sources of sulfur, the two series of the data lab, the gas between two passes, and the steam that becomes electricity."

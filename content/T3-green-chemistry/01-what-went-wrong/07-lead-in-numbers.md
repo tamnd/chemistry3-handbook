@@ -31,7 +31,7 @@ A curve that falls tells you when something worked. Can it also tell you *what* 
 
 1. Draw the lead in petrol against the year, and join the points with straight lines.
 2. Read off when half of the amount of 1975 was left. When was a quarter left, and when an eighth?
-3. How many tonnes went through the exhaust pipes from 1975 to 1990 in all? Take the area under your lines.
+3. How many tonnes went into the petrol from 1975 to 1990 in all? Take the area under your lines.
 4. The limit fell from 1.7 to 0.6 by 1978. By which factor? By which factor had the lead fallen in 1980? Compare.
 5. The lead in batteries grew. Was the change then for nothing?
 
@@ -44,7 +44,7 @@ Cover this part until your lines are drawn.
 
 *The halves.* Half was left in 1982, a quarter at the end of 1984 and an eighth in the autumn of 1988. So the first half took seven years, and the next two took three and four. With points for each fifth year only, each of these dates can be off by a year.
 
-*The mass.* The three strips are 793, 435 and 155 thousand tonnes. In all 1.4 million tonnes went into the air *after* the law had begun. That is the price of a slow fall, and it does not show in a sentence like "lead fell by 92 percent".
+*The mass.* The three strips are 793, 435 and 155 thousand tonnes. In all 1.4 million tonnes went into the petrol *after* the law had begun. That is the price of a slow fall, and it does not show in a sentence like "lead fell by 92 percent".
 
 *The factors.* On paper the limit fell to 35 percent within three years. The lead fell to 68 percent within five. So the paper was faster than the pipe. One reason stands in the press release of 1985: the limit of about 0.5 g had been put off until the years from 1980 to 1982 [@epalead1985]. *A date in a law is a plan. The curve shows what happened.*
 

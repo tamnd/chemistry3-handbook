@@ -86,7 +86,7 @@ One question for each, with the numbers 1 or 12, 4, 10 and 10.
 - the gas: "What breaks it down, and where?" Number 10.
 - the powder against insects: "How long does it stay?" Number 10.
 
-*(c)* The lead can be weighed: what goes into the tank comes out of the exhaust. How long the powder stays in a soil can be measured in a few years. The way of the gas could not be measured in 1930. But the question could have been written down.
+*(c)* The lead can be weighed: what goes into the tank and does not stay in the car comes out of the exhaust. How long the powder stays in a soil can be measured in a few years. The way of the gas could not be measured in 1930. But the question could have been written down.
 :::
 
 ::: answer exr:www-one-in-ten
@@ -234,7 +234,7 @@ It can be true, and it says nothing about the salt; 5 t a year; 0.5 mg in a litr
 ::: solution exr:www-one-percent-of-the-rain
 *(a)* The share can be right. It is a share of the *water*, and nobody worries about the water. One needs to know what is in it, how much of it, and what it does.
 
-*(b)* One percent is 100,000 m³. With 50 g in each cubic metre that is 5 t a year. Mixed with all the rain it would be $5\times10^{12}\ \mathrm{mg} / 10^{10}\ \mathrm{L}$, so 0.5 mg in a litre.
+*(b)* One percent is 100,000 m³. With 50 g in each cubic metre that is 5 t a year. Mixed with all the rain it would be $5\times10^{9}\ \mathrm{mg} / 10^{10}\ \mathrm{L}$, so 0.5 mg in a litre.
 
 *(c)* The waste water leaves at one point and enters one stream. And in a dry summer it runs on, while the rain does not. A third one: much of the rain dries up or feeds the trees and never meets the pipe.
 

@@ -12,7 +12,7 @@ The rings do one thing: they give the water a *surface*. The oldest kind is a pi
 Four things to fill a tower with: a plain ring, a ring with windows, a saddle, and folded sheets in a pile. Drawn by us, not to scale.
 :::
 
-How much surface is that? One type of ring is sold in sizes that give 60 to 440 m² in each cubic metre of tower [@wikipediaraschigring2026]. In our examples a cubic metre has 100 m² of wet surface. That is a floor of 10 m by 10 m, packed into a box that you can put your arms around. We write $a_\mathrm{p}$ for it, with the unit m²/m³. And most of the box is still empty, so that the gas can pass.
+How much surface is that? One type of the later rings is sold in sizes that give 60 to 440 m² in each cubic metre of tower [@wikipediaraschigring2026]. In our examples a cubic metre has 100 m² of wet surface. That is a floor of 10 m by 10 m, packed into a box that you can put your arms around. We write $a_\mathrm{p}$ for it, with the unit m²/m³. And most of the box is still empty, so that the gas can pass.
 
 ## Split the question {#sec:abx-split}
 

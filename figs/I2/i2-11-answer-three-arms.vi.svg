@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.59pt" viewBox="0 0 378.1 182.59">
 <!-- figure i2-11-answer-three-arms from figs/I2/i2-11-lab.py, function three_arms_answer; fig:che-three-arms-answer -->
-<metadata id="m3-figure">{"name": "i2-11-answer-three-arms", "source": "figs/I2/i2-11-lab.py", "function": "three_arms_answer", "labels": ["fig:che-three-arms-answer"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "graph", "sidecar": "bd655d5483458911f9e1d18a2b1853680c4b1adf08451a08550e9c866055566b", "alt": "The same graph as in the problem, with a band from 10 to 12 at three hands, between 7.32 for two hands and 12.79 for four."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-answer-three-arms", "source": "figs/I2/i2-11-lab.py", "function": "three_arms_answer", "labels": ["fig:che-three-arms-answer"], "sha256": "1f58f7bf06343fe85f2d38f4fdc36bb58ec133eda2d282639ab985670968b7c1", "kind": "graph", "sidecar": "9d9b375a4b0e86e2065a4e5925833e77a0e72100f0d92a9a21ba68a0bf4ad304", "alt": "The same graph as in the problem, with a band from 10 to 12 at three hands, between 7.32 for two hands and 12.79 for four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -13,7 +13,7 @@ Fourteen chapters around one spectrum. Drawn.
 - *Two witnesses.* The place speaks of the spring and the teeth speak of the size. Twenty teeth of one band are one witness (@law:unk-two-witnesses).
 - *The needle speaks of the shape.* A hole for two atoms and for a stretch along the axis, a needle for a bend across it (@sec:unk-needle).
 - *The hole is a test of the comb.* Two steps wide: a full comb. One and a half: every second tooth is missing (@ex:unk-teeth-that-are-missing).
-- *Silent is not empty.* A flat infrared strip can hold nitrogen or oxygen, and Raman light sees them. No light of this volume sees argon (@sec:unk-silent-one).
+- *Silent is not empty.* A flat infrared strip can hold nitrogen or oxygen, and Raman light sees them. Neither of the two sees argon (@sec:unk-silent-one).
 - *Four traps.* The water of the room, a bent floor, a full detector and a library that always answers (@sec:unk-water, @sec:unk-floor, @sec:unk-full, @sec:unk-library).
 - *A match is a witness and not a chance.* Name the library, the number and the second name (@law:unk-name-the-library).
 - *Not found, and less than.* The smallest visible amount is three times the noise, divided by the slope. An amount at this limit is seen every second time (@def:unk-smallest-visible-amount).

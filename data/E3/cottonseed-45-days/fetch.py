@@ -15,8 +15,8 @@ import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAPERS = {"two-oils": "https://www.mdpi.com/2304-8158/15/10/1680",
-          "walnut": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9031923/fullTextXML"}
+PAPERS = {"two-oils": ("two-oils.html", "https://www.mdpi.com/2304-8158/15/10/1680"),
+          "walnut": ("PMC9031923.xml", "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9031923/fullTextXML")}
 faults = []
 
 
@@ -26,13 +26,13 @@ def table(name):
 
 
 def words(folder):
-    for name, address in PAPERS.items():
-        request = urllib.request.Request(address, headers={"User-Agent": "Mozilla/5.0 (compatible; reader/1.0)"})
+    for name, (file, address) in PAPERS.items():
+        request = urllib.request.Request(address, headers={"User-Agent": "chemistry3-handbook-fetch"})
         with urllib.request.urlopen(request, timeout=90) as page:
-            text = page.read().decode("utf-8")
-        text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", text)))
-        with open(os.path.join(folder, name + ".txt"), "w", encoding="utf-8") as f:
-            f.write(text)
+            raw = page.read()
+        with open(os.path.join(folder, file), "wb") as f:
+            f.write(raw)
+        text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", raw.decode("utf-8"))))
         for row in table(name):
             if name == "walnut":
                 some = [f"−{row[k]}(" for k in ("first_rate", "second_rate") if row[k]]

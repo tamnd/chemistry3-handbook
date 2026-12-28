@@ -1,0 +1,16 @@
+key: li2024bread
+type: article
+authors: [Cheng Li, Shuaibo Shao, Xueer Yi, Senbin Cao, Wenwen Yu, Bin Zhang, Hongsheng Liu, Robert G. Gilbert]
+title: "Influence of Storage Temperature on Starch Retrogradation and Digestion of Chinese Steamed Bread"
+journal: Foods
+volume: 13
+number: 4
+pages: "517"
+year: 2024
+doi: 10.3390/foods13040517
+url: https://doi.org/10.3390/foods13040517
+accessed: 2026-12-26
+open: true
+note: "Read in the open text. Returned starch melts at about 42 to 58 °C with 1 to 2 J/g, raw starch at 56 to 68 °C with 5 to 7 J/g. After two days the order at 4 °C and at 25 °C was much alike, and at -18 °C it was less."
+uses:
+  E3/02: "Heat of melting of raw and of returned starch, and bread that was as stale at 25 °C as at 4 °C."

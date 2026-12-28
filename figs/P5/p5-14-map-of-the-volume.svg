@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure p5-14-map-of-the-volume from figs/P5/p5-14-map-of-the-volume.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-map-of-the-volume", "source": "figs/P5/p5-14-map-of-the-volume.py", "function": "draw", "labels": [], "sha256": "ac4d0a53281d4aa5c71e1da19c6203efcba1c16ce9886dc6eea40665e38a91b8", "kind": "map", "alt": "In the middle a box with the words one spectrum. Around it eight boxes with the numbers of the chapters: 1 and 2 which job and who may, 3 teeth and size, 4 and 6 places and springs, 5 bands, holes and needles, 7 Raman light, 8, 9 and 11 electrons, 10 width, 12 the machine, 13 air and stars. Below stands 14, a name with two witnesses."}</metadata>
+<!-- figure p5-14-map-of-the-volume from figs/P5/p5-14-map-of-the-volume.py, function draw; fig:unk-map -->
+<metadata id="m3-figure">{"name": "p5-14-map-of-the-volume", "source": "figs/P5/p5-14-map-of-the-volume.py", "function": "draw", "labels": ["fig:unk-map"], "sha256": "3271b2df76723aeb3ce0bf78639e3c64fbdc0fd8c4bebed17290278be1faccdf", "kind": "map", "alt": "In the middle a box with the words one spectrum. Around it eight boxes with the numbers of the chapters: 1 and 2 which job and who may, 3 teeth and size, 4 and 6 places and springs, 5 bands, holes and needles, 7 Raman light, 8, 9 and 11 electrons, 10 width, 12 the machine, 13 air and stars. Below stands 14, a name with two witnesses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

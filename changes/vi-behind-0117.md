@@ -1,0 +1,2 @@
+- Fixed: Eleven Vietnamese files of B1, E2, F7 and O1 follow their English file again, so that these volumes can stand in the Vietnamese book.
+- Fixed: The lab with dice in Chapter 14 of B1 in Vietnamese says "trục số" for the number line, so that the check does not take it for sugar.

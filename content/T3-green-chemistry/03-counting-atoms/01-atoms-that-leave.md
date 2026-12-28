@@ -72,7 +72,7 @@ So additions and rearrangements are thrifty by birth. The other two are not, and
 Seven equations as bars. In the book you see them all. On the screen you choose one, and the bar splits into the product and what leaves.
 :::
 
-The last two rows are a surprise. Both make hydrogen, and both look terrible: 11.2 and 15.5 percent. Is the reaction so bad? The trouble is that hydrogen is so *light*. From two molecules of water, 32 g of oxygen leave beside 4 g of hydrogen. The atom economy counts grams, and most of the grams are in the oxygen. But oxygen does no harm in the air. So a poor atom economy can also mean "the product is light", and not only "the reaction is wasteful".
+The last two rows are a surprise. Both make hydrogen, and both look terrible: 11.2 and 15.5 percent. Is the reaction so bad? The trouble is that hydrogen is so *light*. From two moles of water, 32 g of oxygen leave beside 4 g of hydrogen. The atom economy counts grams, and most of the grams are in the oxygen. But oxygen does no harm in the air. So a poor atom economy can also mean "the product is light", and not only "the reaction is wasteful".
 
 ## Three roads to one bottle {#sec:cta-three-roads}
 

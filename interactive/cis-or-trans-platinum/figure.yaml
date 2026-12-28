@@ -32,10 +32,10 @@ readout:
 say:
   cis:
     en: "The two chlorides are neighbours. Turn the square as you like: they stay side by side."
-    vi: "Hai chloride là hàng xóm. Xoay hình vuông thế nào cũng được: chúng vẫn ở cạnh nhau."
+    vi: "Hai chloride là láng giềng. Xoay hình vuông thế nào thì chúng vẫn ở cạnh nhau."
   trans:
     en: "The two chlorides stand opposite. No turn makes the other form of it. For that a ligand would have to leave."
-    vi: "Hai chloride đứng đối diện nhau. Không cách xoay nào biến nó thành dạng kia. Muốn vậy, một phối tử phải rời đi."
+    vi: "Hai chloride đứng đối diện nhau. Không cách xoay nào biến dạng này thành dạng kia. Muốn thế thì một phối tử phải rời đi."
 checks:
   - in: {form: 1, turn: 20, tilt: 15}
     out: {cl: 328.0975464705581, n: 288.4995667241114, say: cis}

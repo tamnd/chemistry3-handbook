@@ -1,0 +1,11 @@
+# Two ethyl radicals join to butane.
+id: two-ethyl-radicals-meet
+name: two ethyl radicals meet
+states:
+  - smiles: "[CH3:1][CH2:2].[CH2:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.2, 0], 3: [3.0, 0], 4: [4.2, 0]}
+    arrows:
+      - {from: 2, to: 2-3, electrons: 1}
+      - {from: 3, to: 2-3, electrons: 1}
+  - smiles: "[CH3:1][CH2:2][CH2:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.2, 0], 3: [2.4, 0], 4: [3.6, 0]}

@@ -1,0 +1,45 @@
+# T3, chapter 10. A power station, a steel works and a workshop. The workshop asks for 4.0 kWh and 0.50 kg of steel. Each kWh needs 0.10 kWh
+# and 0.010 kg of steel again, each kg of steel 2.0 kWh. One step is one round. 0.4 kg CO2e for 1 kWh, 1.6 for 1 kg of steel, 0.1 for the
+# workshop. All of these are our round numbers. The still picture is figs/T3/t3-10-lca-round-and-round.py.
+inputs:
+  - key: step
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 8
+    step: 1
+    start: 2
+readout:
+  - key: kwh
+    label: {en: "Electricity", vi: "Điện"}
+    unit: "kWh"
+    digits: 3
+  - key: steel
+    label: {en: "Steel", vi: "Thép"}
+    unit: "kg"
+    digits: 4
+  - key: climate
+    label: {en: "CO₂e", vi: "CO₂e"}
+    unit: "kg"
+    digits: 2
+say:
+  start:
+    en: "Only what the workshop asks for. Nobody has asked yet how the electricity and the steel are made."
+    vi: "Chỉ những gì xưởng cần. Chưa ai hỏi điện và thép được làm ra như thế nào."
+  moves:
+    en: "Each round adds something, and each time it is less."
+    vi: "Mỗi vòng thêm một ít, và lần nào cũng ít hơn lần trước."
+  still:
+    en: "The first two digits behind the point stand still. The account has come to rest."
+    vi: "Hai chữ số đầu sau dấu thập phân đứng yên. Bản tính đã ổn định."
+# From Python, twice: round by round, and as the sum of the powers of the table.
+checks:
+  - in: {step: 0}
+    out: {kwh: 4.00000000, steel: 0.50000000, climate: 2.50000000, say: start}
+  - in: {step: 1}
+    out: {kwh: 5.40000000, steel: 0.54000000, climate: 3.12400000, say: moves}
+  - in: {step: 2}
+    out: {kwh: 5.62000000, steel: 0.55400000, climate: 3.23440000, say: moves}
+  - in: {step: 4}
+    out: {kwh: 5.67940000, steel: 0.55670000, climate: 3.26248000, say: still}
+  - in: {step: 8}
+    out: {kwh: 5.68181434, steel: 0.55681799, climate: 3.26363452, say: still}

@@ -75,7 +75,7 @@ Take @fig:www-lead-goes-up-and-down with its filled points.
 
 - *Curve:* in which years are 100, 50 and 25 thousand tonnes reached?
 - *Symbols:* suppose that the lead fell by the same share each year from 1980 to 1990. How large is the share, and what is the time for each half? How well does this hit the point of 1985?
-- *Particles:* one litre of petrol of 1975 held about 0.45 g of lead. How many atoms of lead come out of the exhaust with it? The molar mass is 207 g/mol.
+- *Particles:* one litre of petrol of 1975 held about 0.45 g of lead. How many atoms of lead go into the engine with it? The molar mass is 207 g/mol.
 :::
 
 ::: exercise exr:www-price-of-the-last-percent {level=2 kind=computation}

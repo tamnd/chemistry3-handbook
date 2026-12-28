@@ -49,7 +49,7 @@ All twelve curves above their ground, on a log scale, with the line at 0.1. Twin
 
 *Step 2.* $(26.51 - 8.77)/5 = 3.55$ cycles for a factor of ten. So $1 + y = 10^{1/3.55} = 1.91$, and the yield is 0.91. The best straight line through all twelve points gives 3.51 and 0.93.
 
-*Step 3.* The steps are 3.84, 3.81, 2.90, 3.72 and 3.47 cycles. The third one is *too short*. In 2.90 cycles nothing can grow by more than $2^{2.90} = 7.5$. So between 500,000 and 5,000,000 copies there was no factor of ten, in both twins. Most likely the glasses with "500,000" had less than that, for the step before is long. Nobody sees this in the curves. You found it with one subtraction.
+*Step 3.* The steps are 3.84, 3.81, 2.90, 3.72 and 3.47 cycles. The third one is *too short*. In 2.90 cycles nothing can grow by more than $2^{2.90} = 7.5$. So between 500,000 and 5,000,000 copies there was no factor of ten, in both twins. Most likely the glasses with "500,000" had more than that, for they cross 0.4 cycles earlier than the straight line asks, and the step before them is long. Nobody sees this in the curves. You found it with one subtraction.
 
 *Step 4.* Above the ground stand 0.0136, 0.0277, 0.0545, 0.1018, 0.1828, 0.3093 and 0.4589. The factors are 2.04, 1.97, 1.87, 1.80, 1.69 and 1.48.
 

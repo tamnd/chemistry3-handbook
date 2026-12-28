@@ -15,13 +15,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 faults = []
 
 
-def table(folder):
-    with open(os.path.join(HERE, folder, "rounds.csv"), newline="", encoding="utf-8") as f:
+def table(name):
+    with open(os.path.join(HERE, "extract", name + ".csv"), newline="", encoding="utf-8") as f:
         return [{k: float(v) for k, v in row.items()} for row in csv.DictReader(f)]
 
 
 def check():
-    first, second = table("extract"), table("typed-again")
+    first, second = table("rounds"), table("rounds-second-reading")
     for a, b in zip(first, second, strict=True):
         for name in a:
             if abs(a[name] - b[name]) > 0.006 * max(a[name], b[name]):

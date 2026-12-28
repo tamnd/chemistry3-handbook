@@ -1,0 +1,14 @@
+key: chandrashekar2006
+type: article
+authors: [Jayaram Chandrashekar, Mark A. Hoon, Nicholas J. P. Ryba, Charles S. Zuker]
+title: "The receptors and cells for mammalian taste"
+journal: "Nature"
+volume: 444
+number: 7117
+year: 2006
+pages: "288-294"
+doi: 10.1038/nature05401
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/09: "Five tastes, each with its own cells."
