@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.02pt" height="255.67pt" viewBox="0 0 363.02 255.67">
 <!-- figure p2-00-kit-matrix from figs/P2/p2-00-kit-matrix.py, function matrix; fig:p2-kit-matrix -->
-<metadata id="m3-figure">{"name": "p2-00-kit-matrix", "source": "figs/P2/p2-00-kit-matrix.py", "function": "matrix", "labels": ["fig:p2-kit-matrix"], "sha256": "f2026f10dad5c73b8885ed072eecbd56941b97486f847edf762dba2718eef6b8", "kind": "map", "alt": "A table of dots with twenty-one things of the kit against the thirteen chapters, and the amount for the whole volume. Baking soda and vinegar serve in the most chapters. The strips and the multimeter serve only in Chapters 11 and 12."}</metadata>
+<metadata id="m3-figure">{"name": "p2-00-kit-matrix", "source": "figs/P2/p2-00-kit-matrix.py", "function": "matrix", "labels": ["fig:p2-kit-matrix"], "sha256": "6a083671b137f672a35a2c13bc87e4a200d33fd774e03e7c7763fada6b56746b", "kind": "map", "alt": "A table of dots with twenty-one things of the kit against the thirteen chapters, and the amount for the whole volume. Baking soda and vinegar serve in the most chapters. The strips and the multimeter serve only in Chapters 11 and 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ How many molecules are in one mole? A battery, a meter, a clock and a tube with 
 
 Write your prediction before you start: at 60 mA the tube has 4.8 mL of gas after ______ minutes, because ______.
 
-::: lab lab:mol-battery (Electrons in, molecules out) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
+::: lab lab:mol-battery (Electrons in, molecules out) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces, resistor 5 pieces, multimeter 1 piece"}
 
 You fill one tube with hydrogen, twice. Read the safety box to its end before you take the battery out of its box.
 
@@ -20,11 +20,12 @@ A young reader does this lab with an adult beside them, from the first step to t
 
 - **Wear:** safety glasses the whole time, and gloves when you mix or touch the solution.
 - **No flame.** The window is open. No candle, no gas stove and no cigarette burns in the room.
-- **Four limits.** One 9 V battery. At most 100 mA. At most 5 mL of gas in the tube. At most 25 minutes of current in all, both runs and the start together. At the first limit that you reach, take the battery off.
+- **Four limits.** One 9 V battery. At most 100 mA, which is 2.0 V on the meter. At most 5 mL of gas in the tube. At most 25 minutes of current in all, both runs and the start together. At the first limit that you reach, take the battery off.
 - **Only the negative pencil stands under the tube.** The other pencil makes oxygen. Hydrogen and oxygen in one tube can explode. The positive pencil stays at least 5 cm from the mouth of the tube, and its gas goes into the air (@fig:mol-lab-one-pencil).
 - **The tube is open at the bottom, always.** The plunger stays out of the barrel for the whole lab. The wide end of the barrel stays open and under water. So the gas can push the water out, and no pressure builds up.
 - **Only washing soda. Never table salt.** Salt water with a current makes chlorine, which hurts the lungs. If salt got into the bowl, or if you smell a swimming pool, take the battery off, leave the room and let the air change. Then pour the water away.
-- **The battery.** Its poles never touch each other, a coin or another piece of metal. If a wire or a pencil gets warm, take the battery off. No child under six is at the table. The battery, the clay and the sharp pencils stay out of the reach of small children and pets.
+- **The battery.** Its poles never touch each other, a coin or another piece of metal. The two pencils do not touch each other either. If a wire, a pencil or a resistor gets warm, take the battery off. No child under six is at the table. The battery, the resistors, the clay and the sharp pencils stay out of the reach of small children and pets.
+- **The meter stays on volts of direct current**, in the range of 20 V. Never turn it to amperes or to ohms in this lab. The lid of its battery stays closed.
 - **A spill:** take the battery off, then wipe the table with a wet cloth.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, drink one or two glasses of water, and call the poison centre at once [@pubchem2026].
@@ -42,7 +43,7 @@ A young reader does this lab with an adult beside them, from the first step to t
 - Clay: a small lump closes the tip, and two larger ones hold the pencils.
 - Safety glasses and a pair of gloves for each person.
 - An open bowl about 11 cm wide, so that 500 mL of water stand 5 cm deep in it.
-- A multimeter and three wires with clips.
+- A multimeter with its two wires, five resistors of 100 ohm with a tolerance of 1 percent, and three wires with clips.
 - A clock, a thermometer and a ruler.
 
 **Get ready.** The battery stays in its box until step 7.
@@ -60,24 +61,24 @@ Where the tube stands. Left: only the negative pencil is under the open tube, an
 
 **The start.**
 
-7. Set the meter to its 10 A socket. Join the positive pole to the meter, the meter to pencil A, and pencil B to the negative pole. Never put the meter across the battery.
-8. Bring the current to a value from 50 to 80 mA. Move the pencils nearer or farther apart, but keep the 5 cm. If the current stays too small, take the battery off, stir in 5 g more of the soda and try again. The bowl gets at most 25 g in all.
-9. The 10 A socket shows 60 mA only roughly. When the current is below 100 mA, take the battery off. Put the plug of the meter into its mA socket, choose the range of 200 mA, and join the battery again.
+7. Join all five resistors side by side, each one from the same clip to the same clip. This group has 20 ohm. Set the meter to volts of direct current, in the range of 20 V, and clip its two wires to the two ends of the group. Now join the positive pole to the group, the group to pencil A, and pencil B to the negative pole.
+8. The current is the voltage of the group, divided by 20 ohm. Bring the voltage to a value from 1.0 to 1.6 V, which is 50 to 80 mA. Move the pencils nearer or farther apart, but keep the 5 cm. If the voltage stays too small, take the battery off, stir in 5 g more of the soda and try again. The bowl gets at most 25 g in all.
+9. Read the voltage once more after a minute. If it is above 2.0 V, take the battery off and move the pencils farther apart.
 10. Let the current run for 5 minutes. The gas goes into the air. The water around pencil B takes up some hydrogen, so that it takes less from your tube later.
 
 **One run.**
 
 11. Move the wide end of the barrel over pencil B, and only over pencil B. The whole black point must be under the mouth, because the gas comes only from the graphite. When no bubble rises outside, start the clock.
-12. Read the current after 15 s, and then every 30 s. Stop after 10 minutes, or earlier when the gas is at 5 mL. Write down the time.
+12. Read the voltage after 15 s, and then every 30 s. Stop after 10 minutes, or earlier when the gas is at 5 mL. Write down the time and the mean of the voltages. Divide this mean by 20 ohm, and you have the mean current: 1.20 V is 0.060 A, or 60 mA.
 13. Take the battery off. Tap the barrel, so that bubbles on its wall rise.
 14. Move the barrel until the water stands equally high inside and outside. Read the volume at the lowest point of the curved surface. If the water stands 1 cm higher inside, the gas is under 0.1 kPa less than the air. That changes the result by only 0.1 percent.
 15. Lift the barrel at the open window and take off the clay. The hydrogen goes out.
 16. Fill the barrel with water again and do a second run. Stop when the current has run for 25 minutes in all, also when the tube is not full.
 
-| Run | Time, s | Mean current, mA | Volume, mL | Water, °C | Air, kPa |
-| --- | --- | --- | --- | --- | --- |
-| 1 | | | | | |
-| 2 | | | | | |
+| Run | Time, s | Mean voltage, V | Mean current, mA | Volume, mL | Water, °C | Air, kPa |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | | | | | | |
+| 2 | | | | | | |
 
 :::
 
@@ -104,7 +105,7 @@ You need the mean current $I$ in ampere, the time $t$ in seconds and the volume 
 $$ V_\mathrm{dry} = V \times \frac{p - p_\mathrm{w}}{\qty{100}{kPa}} \times \frac{\qty{298}{K}}{T}, \qquad n = \frac{V_\mathrm{dry}}{V_\mathrm{m}}. $$ {#eq:mol-lab-dry}
 Chapter 13 tells why both corrections are simple ratios.
 3. **The number in one mole.** Divide: $N_\mathrm{A} = N/n$.
-4. **The budget.** Write down how wrong each of your readings can be, and add the squares, as in @eq:mol-budget. For our planned run the volume gives 2.1 percent, the current 2.0, the temperature 1.1, the pressure 1.0 and the time 0.3. Together they give 3.3 percent.
+4. **The budget.** Write down how wrong each of your readings can be, and add the squares, as in @eq:mol-budget. For our planned run the volume gives 2.1 percent, the current 2.0, the temperature 1.1, the pressure 1.0 and the time 0.3. Together they give 3.3 percent. The resistors and the meter share the 2.0 percent of the current: if the resistors take 1 percent of it, 1.7 percent are left for the meter, because $1^2 + 1.7^2$ is about $2^2$.
 
 You have reached the goal with two things: a value from 5.4 to 6.6 times $10^{23}$, and a budget that says which reading limits you.
 
@@ -142,7 +143,7 @@ These are the causes that we expect, because no reader has sent a result yet.
 - **Your number is near 6.2 or 6.3 times $10^{23}$.** Part of this can be the hydrogen that the water keeps. It goes to the same side in each run, so it is not in the budget.
 - **Your number is 7 or 8 times $10^{23}$.** Gas is missing. Look first for bubbles that rise beside the tube. Then look at the clay on the tip. Did you leave out the five minutes at the start?
 - **Your number is about 12 times $10^{23}$.** The wires are exchanged, and the tube has oxygen, half as much gas. Take the battery off, empty the tube at the window, and join the wires as in step 7.
-- **The meter shows nothing.** A clip does not touch the graphite, or the fuse of the meter is gone. Put the plug back into the 10 A socket and look if a current flows.
+- **The meter shows nothing.** A clip does not touch the graphite, or a wire is loose. The meter stays on volts.
 
 ## Change one thing
 
