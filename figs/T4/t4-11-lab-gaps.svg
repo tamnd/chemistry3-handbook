@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure t4-11-lab-gaps from figs/T4/t4-11-lab-gaps.py, function draw; fig:btx-lab-gaps -->
-<metadata id="m3-figure">{"name": "t4-11-lab-gaps", "source": "figs/T4/t4-11-lab-gaps.py", "function": "draw", "labels": ["fig:btx-lab-gaps"], "sha256": "0bc8d58a209648e75c190eab94c6fe1760127e47502824be4ac01961a2da5b82", "kind": "graph", "alt": "Ten families of isomers with two bars each. The upper bar, the gap in boiling, is from 3 to 36 kelvin. The lower bar, the gap in melting, is longer in all ten families, from 13 to 158 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-lab-gaps", "source": "figs/T4/t4-11-lab-gaps.py", "function": "draw", "labels": ["fig:btx-lab-gaps"], "sha256": "2ee8eb747a048a78e2479669bc576089b2b745ab58d174850c8ef3030c33a24e", "kind": "graph", "alt": "Ten families of isomers with two bars each. The upper bar, the gap in boiling, is from 3 to 36 kelvin. The lower bar, the gap in melting, is longer in all ten families, from 13 to 158 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -121,7 +121,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 346.77 -225.89 L 346.77 -223.15 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 142.84 -223.15 L 353.11 -223.15 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="#d2986b" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 142.84 -29.42 L 150.49 -29.42 L 150.49 -22.31 L 142.84 -22.31 Z M 142.84 -29.42 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
-<path fill="#82a9d0" stroke-width="0.797" stroke="#2f6fb0" stroke-miterlimit="10" d="M 142.84 -37.65 L 226.94 -37.65 L 226.94 -30.53 L 142.84 -30.53 Z M 142.84 -37.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
+<path fill="#82a9d0" stroke-width="0.797" stroke="#2f6fb0" stroke-miterlimit="10" d="M 142.84 -37.65 L 220.59 -37.65 L 220.59 -30.53 L 142.84 -30.53 Z M 142.84 -37.65 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="#d2986b" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 142.84 -49.69 L 175.98 -49.69 L 175.98 -42.58 L 142.84 -42.58 Z M 142.84 -49.69 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="#82a9d0" stroke-width="0.797" stroke="#2f6fb0" stroke-miterlimit="10" d="M 142.84 -57.91 L 326.36 -57.91 L 326.36 -50.8 L 142.84 -50.8 Z M 142.84 -57.91 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="#d2986b" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 142.84 -69.99 L 156.87 -69.99 L 156.87 -62.85 L 142.84 -62.85 Z M 142.84 -69.99 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
@@ -224,8 +224,8 @@
 <use xlink:href="#glyph-0-5" x="153.389" y="30.129"/>
 </g>
 <g fill="#2f6fb0">
-<use xlink:href="#glyph-0-5" x="229.687" y="39.433"/>
-<use xlink:href="#glyph-0-5" x="233.846" y="39.433"/>
+<use xlink:href="#glyph-0-5" x="223.324" y="39.433"/>
+<use xlink:href="#glyph-0-3" x="227.484" y="39.433"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="95.739" y="55.015"/>

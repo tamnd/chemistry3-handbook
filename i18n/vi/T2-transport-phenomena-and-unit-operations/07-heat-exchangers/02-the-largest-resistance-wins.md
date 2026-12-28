@@ -39,7 +39,7 @@ Một bức vách bằng thép không gỉ dày 1 mm đứng giữa hai chất l
 
 *Gấp đôi số 50.* Một cái quạt mạnh hơn biến 20 thành 10. Tổng là 10,26, và $U = 97$.
 
-*Nhìn lại.* Khi một bên là không khí, $U$ là hệ số của không khí và gần như chẳng còn gì khác. Bỏ công ở phía nước thì được thêm nửa phần trăm. Cũng công ấy bỏ ở phía không khí thì nhiệt tăng gấp đôi. *Hãy tìm nhiệt trở lớn nhất trước khi tiêu bất cứ thứ gì.*
+*Nhìn lại.* Khi một bên là không khí, $U$ là hệ số của không khí và gần như chẳng còn gì khác. Bỏ công ở phía nước thì được thêm nửa phần trăm. Vẫn công ấy mà bỏ ở phía không khí thì nhiệt tăng gấp đôi. *Hãy tìm nhiệt trở lớn nhất trước khi tiêu bất cứ thứ gì.*
 :::
 
 ::: figure fig:hxr-largest-wins {fig=t2-07-largest-wins width=1}
@@ -52,7 +52,7 @@ Còn thép thì sao? Khi hai bên đều là nước, nó giữ 14 % của toàn
 
 ## Cánh tản nhiệt {#sec:hxr-fins}
 
-Không phải lúc nào bạn cũng làm cho bên kém tốt lên được. Không khí vẫn là không khí. Nhưng bạn có thể cho nó nhiều vách hơn. Mật độ dòng qua một mét vuông vẫn kém, vậy hãy mời nó mười mét vuông.
+Không phải lúc nào bạn cũng làm cho bên kém tốt lên được. Không khí vẫn là không khí. Nhưng bạn có thể cho nó nhiều vách hơn. Mật độ dòng qua một mét vuông vẫn kém, vậy hãy cho nhiệt mười mét vuông để đi qua.
 
 ::: figure fig:hxr-fins {fig=t2-07-fins width=1}
 Một cái ống, trong là nước và ngoài là không khí. Mỗi cánh là một con đường bằng kim loại dẫn ra giữa không khí. Các lá mỏng cho không khí bề mặt lớn gấp mười lần ống trơn, hoặc hơn.

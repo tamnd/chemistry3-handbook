@@ -14,7 +14,7 @@ Các điểm của ống nhẵn do hai nhóm đo, ở Princeton và ở Oregon, 
 
 Các điểm của ống nhám lấy từ bản quét của bản tiếng Anh báo cáo của Nikuradse [@nikuradse1950]. Những gì chúng tôi nói về con người ông là theo một bài viết [@wikipedianikuradse2026]. Chương trình của chúng tôi đọc bản quét. Nó chỉ giữ một hàng khi các con số trong hàng khớp với nhau, được 273 hàng trên 354. Vậy là thiếu một số hàng, nhưng chúng tôi không tự tay chọn chúng. Bộ số liệu `T2/pipe-friction` có mọi điểm và nói rõ nó được làm ra thế nào.
 
-Các đường cong của cái bơm ở Surat là do chúng tôi đọc từ hình in [@baloni2025]. Bài báo cho lưu lượng dưới dạng một con số thuần tuý và không nói con số ấy được lập thế nào. Vì thế chúng tôi vẽ theo phần của điểm tốt nhất, ở đó không cần đơn vị.
+Các đường cong của cái bơm ở Surat là do chúng tôi đọc từ hình in [@baloni2025]. Bài báo cho lưu lượng dưới dạng một con số thuần tuý và không nói con số ấy được lập thế nào. Vì thế chúng tôi vẽ tỉ số với điểm tốt nhất, như thế không cần đơn vị.
 
 Đây là những số tròn của chính chúng tôi: ngôi nhà và đường ống của nó, cái bơm với $32 - 0{,}08\,\dot V^2$, năm áp kế trên ống nằm ngang, và 2,5 m cần ở cửa vào. Giá của các ống là bịa ra.
 

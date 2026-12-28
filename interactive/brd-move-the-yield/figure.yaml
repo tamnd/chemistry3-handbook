@@ -10,7 +10,7 @@ inputs:
 readout:
   - key: need
     label: {en: "Land that is needed in 1898", vi: "Đất cần có vào năm 1898"}
-    unit: "million acres"
+    unit: {en: "million acres", vi: "triệu acre"}
     digits: 0
   - key: year
     label: {en: "Year in which the land is used up", vi: "Năm dùng hết đất"}

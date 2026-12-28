@@ -149,7 +149,7 @@ Three runs are the best, and two are nearly as good. Between 2 and 3 the cost ha
 
 ::: solution exr:scd-a-wetter-day
 *(a)* On the dry day $m_\mathrm{s}/(A w_0) = 2/(3\times 0.100) = 6.67$ h. The first part takes $6.67\times 0.35 = 2.3$ h, and the second part
-$$ \qty{6.67}{h}\times 0.19\,\ln\frac{0.19}{0.09} = \qty{0.95}{h} . $$
+$$ \qty{6.67}{h}\times \qty{0.19}{}\,\ln\frac{\qty{0.19}{}}{\qty{0.09}{}} = \qty{0.95}{h} . $$
 Together that is 3.3 h. On the wet day the same quotient is 16.7 h. The two parts are 5.8 h and $16.7\times 0.13\,\ln(0.13/0.03) = 3.2$ h, together 9.0 h.
 
 *(b)* With $X^* = 0.06$ the second part is 2.4 h, and the sum is 8.2 h. So the smaller $w_0$ costs 4.9 h, and the larger $X^*$ costs only 0.8 h.

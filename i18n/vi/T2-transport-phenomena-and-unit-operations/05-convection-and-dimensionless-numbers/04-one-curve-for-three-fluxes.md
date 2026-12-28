@@ -66,7 +66,7 @@ Hãy xem cái gì *không* có trong phương trình này. Không có tốc đ�
 Với nước trong không khí, $\mathrm{Sc}$ là 0,61 và $\mathrm{Pr}$ là 0,71. Hệ số là 0,90, gần 1 đến mức người ta dễ quên nó. Với những cặp khác thì không như thế. Với hơi của một dung môi nặng, $\mathrm{Sc}$ vào khoảng 2.
 
 ::: example ex:cnv-wet-cloth (Ba ngày mùa hè)
-Phương trình có $T_\mathrm w$ ở cả hai vế, vì $\omega_\mathrm w$ đi theo nó. Vậy hãy đoán, tính hai vế, rồi đoán lại. Với 25 °C và 50 phần trăm, $\omega$ là 0,0099. Hãy thử 17,6 °C. Ở đó, áp suất hơi của nước là 2,01 kPa [@iapws2012], nên $\omega_\mathrm w$ là 0,0126, và hiệu là 0,00273. Vế nhiệt cho $1006\times0{,}90\times7{,}4$ = 6700 J với mỗi kilôgam không khí, vế nước cho $2{,}46\times10^6\times0{,}00273$ = 6700 J. Đoán đúng rồi.
+Phương trình có $T_\mathrm w$ ở cả hai vế, vì $\omega_\mathrm w$ phụ thuộc vào nó. Vậy hãy đoán, tính hai vế, rồi đoán lại. Với 25 °C và 50 phần trăm, $\omega$ là 0,0099. Hãy thử 17,6 °C. Ở đó, áp suất hơi của nước là 2,01 kPa [@iapws2012], nên $\omega_\mathrm w$ là 0,0126, và hiệu là 0,00273. Vế nhiệt cho $1006\times0{,}90\times7{,}4$ = 6700 J với mỗi kilôgam không khí, vế nước cho $2{,}46\times10^6\times0{,}00273$ = 6700 J. Đoán đúng rồi.
 
 | Không khí | Độ ẩm | Vải ướt |
 | ---: | ---: | ---: |
@@ -93,7 +93,7 @@ Sự tương tự nói về những phần chất lưu chạm vào vách. Có ba
 Bên trái là một tấm phẳng nằm dọc theo gió: toàn bộ lực cản là ma sát, và sự tương tự dùng được. Bên phải là một quả cầu: phần lớn lực cản là sức kéo của áp suất trong vùng xoáy phía sau.
 :::
 
-*Dòng chảy êm trong ống.* Ở đó không có xoáy. Hệ số ma sát là $f = 64/\mathrm{Re}$, và với một ống dài có thành ở một nhiệt độ, lí thuyết cho $\mathrm{Nu}$ = 3,66 ở mọi tốc độ [@lienhard2024]. Với không khí ở $\mathrm{Re}$ = 1000, phần ma sát là 0,0080 còn $j$ là 0,0041. Sai gấp hai lần.
+*Dòng chảy êm trong ống.* Ở đó không có xoáy. Hệ số ma sát là $f = 64/\mathrm{Re}$, và với một ống dài có thành ở một nhiệt độ, lí thuyết cho $\mathrm{Nu}$ = 3,66 ở mọi tốc độ [@lienhard2024]. Với không khí ở $\mathrm{Re}$ = 1000, phần ma sát là 0,0080 còn $j$ là 0,0041. Hai số lệch nhau hai lần.
 
 *Kim loại lỏng.* Nó dẫn nhiệt tốt đến nỗi $\mathrm{Pr}$ gần 0,01. Ở đó nhiệt không cần xoáy, và nó chạy trước động lượng. Đường cong chưa bao giờ được đo cho trường hợp này.
 

@@ -56,7 +56,7 @@ $$ H_\mathrm{tu} = \frac{u}{k_\mathrm{o}\,a_\mathrm{p}} . $$ {#eq:abx-unit-heigh
 
 Nói bằng lời: trong một [[transfer-unit|đơn vị truyền]], phần mol trong khí giảm đi đúng bằng khoảng cách trung bình đến đường cong. Vậy một đơn vị là một cơ hội tốt.
 
-Hãy nghĩ về $H_\mathrm{tu}$ bằng cái đồng hồ. Một cục khí bay qua với tốc độ $u$. Trong một mét khối, bề mặt ướt vét khí với nhịp $k_\mathrm{o}a_\mathrm{p}$, tính bằng 1/s. Vậy $1/(k_\mathrm{o}a_\mathrm{p})$ là thời gian cho một cơ hội, và $H_\mathrm{tu}$ là quãng đường khí bay được trong thời gian ấy. Khí nhanh thì cần tháp cao, cũng như xe nhanh thì cần quãng đường dài để phanh.
+Hãy nghĩ về $H_\mathrm{tu}$ bằng cái đồng hồ. Một cụm khí bay qua với tốc độ $u$. Trong một mét khối, bề mặt ướt vét khí với nhịp $k_\mathrm{o}a_\mathrm{p}$, tính bằng 1/s. Vậy $1/(k_\mathrm{o}a_\mathrm{p})$ là thời gian cho một cơ hội, và $H_\mathrm{tu}$ là quãng đường khí bay được trong thời gian ấy. Khí nhanh thì cần tháp cao, cũng như xe nhanh thì cần quãng đường dài để phanh.
 
 ::: theorem thm:abx-height (Chiều cao của tháp đệm) {lean="none: một phép cân bằng trên mô hình của một cái tháp, không phải một mệnh đề chỉ thuộc toán học"}
 Một chất khí loãng được rửa ngược chiều trong một cái tháp cao $Z$, với cùng $u$, $k_\mathrm{o}$ và $a_\mathrm{p}$ ở mọi độ cao. Khi ấy
@@ -76,10 +76,10 @@ Chia ở bên trong logarit thì được @eq:abx-units.
 5. Nếu $\Phi = 1$ thì khoảng cách ở đâu cũng là $y_\mathrm{out}$, và tích phân là $(y_\mathrm{in} - y_\mathrm{out})/y_\mathrm{out}$.
 :::
 
-Hãy so với @eq:abx-stages. Logarit thì giống nhau, chỉ có con số ở dưới là khác. Vì thế, với mỗi phép rửa, hai cách đếm có một tỉ số cố định, $N_\mathrm{tu}/N = \ln\Phi/(1 - 1/\Phi)$. Với $\Phi$ = 1,425, tỉ số ấy là 1,19. Một bậc là một cú nhảy, còn một đơn vị truyền là một đoạn trượt, và một cú nhảy đáng giá khoảng một đoạn trượt.
+Hãy so với @eq:abx-stages. Logarit thì giống nhau, chỉ có con số ở dưới là khác. Vì thế, với mỗi phép rửa, hai cách đếm có một tỉ số cố định, $N_\mathrm{tu}/N = \ln\Phi/(1 - 1/\Phi)$. Với $\Phi$ = 1,425, tỉ số ấy là 1,19. Một bậc là một cú nhảy, còn một đơn vị truyền là một đoạn trượt, và một cú nhảy bằng khoảng một đoạn trượt.
 
 ::: figure fig:abx-chances-as-an-area {fig=t2-10-chances-as-an-area width=1}
-Số đơn vị truyền là diện tích ở dưới $1/(y - y^*)$, từ chỗ đi ra đến chỗ đi vào. Vẽ cho phép rửa với lượng nước gấp 1,5 lần ít nhất. Một nửa diện tích nằm bên trái 0,63 phần trăm, nơi khí gần như đã sạch. Do tính ra.
+Số đơn vị truyền là diện tích ở dưới đường $1/(y - y^*)$, từ phần mol đi ra đến phần mol đi vào. Vẽ cho phép rửa với lượng nước gấp 1,5 lần ít nhất. Một nửa diện tích nằm bên trái 0,63 phần trăm, nơi khí gần như đã sạch. Do tính ra.
 :::
 
 Nếu đường cân bằng không thẳng thì không có công thức. Khi ấy hãy vẽ $1/(y - y^*)$ theo $y$ rồi đếm các ô vuông ở dưới nó (@fig:abx-chances-as-an-area). Hình vẽ còn nói thêm một điều: phần cuối cùng là phần đắt nhất. Ở đó, khí hầu như chẳng còn gì để cho, nên khoảng cách nhỏ và cột đứng cao.
@@ -104,7 +104,7 @@ tức là khoảng 0,6 m.
 :::
 
 ::: figure fig:abx-grow-the-tower {fig=t2-10-grow-the-tower width=1 interactive=abx-grow-the-tower}
-Phần mol trong khí theo chiều cao, cho phép rửa có $K$ = 1,2. Đường gạch là phần mol sẽ đồng ý với nước ở cùng độ cao. Khoảng cách giữa hai đường đẩy phép rửa đi. Do tính ra.
+Phần mol trong khí theo chiều cao, cho phép rửa có $K$ = 1,2. Đường nét gạch là phần mol sẽ cân bằng với nước ở cùng độ cao. Khoảng cách giữa hai đường đẩy phép rửa đi. Do tính ra.
 :::
 
 Trong bản động của @fig:abx-grow-the-tower, bạn có thể làm cho tháp cao thêm, mở vòi, và đổi chiều cao của một đơn vị. Hãy thử một điều trước. Vặn nước xuống dưới lượng ít nhất, rồi cho tháp cao tuỳ thích. Hai đường gặp nhau ở đáy, và khí ở đỉnh không bao giờ sạch.

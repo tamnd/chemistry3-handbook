@@ -16,7 +16,7 @@ inputs:
 readout:
   - key: more
     label: {en: "More than at the start", vi: "Nặng thêm so với lúc đầu"}
-    unit: "grains"
+    unit: {en: "grains", vi: "grain"}
     digits: 0
 say:
   start:

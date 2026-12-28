@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t2-09-real-tray from figs/T2/t2-09-real-tray.py, function views; fig:dst-real-tray -->
-<metadata id="m3-figure">{"name": "t2-09-real-tray", "source": "figs/T2/t2-09-real-tray.py", "function": "views", "labels": ["fig:dst-real-tray"], "sha256": "dbd43235d4f2055d79ab5fb4bace75fe76678a3bdd11d5f24c53539011fb6f5d", "kind": "apparatus", "sidecar": "0a45833530aceb8cf24d3a09792bdbfad3546b50ae376fc535ee293a375c8862", "alt": "A plate with holes between two walls. Liquid comes down a channel on the left, runs to the right across the plate and falls over a small wall into a channel on the right. Vapour rises through the holes, makes bubbles and a layer of froth, and a few drops fly up above it."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-real-tray", "source": "figs/T2/t2-09-real-tray.py", "function": "views", "labels": ["fig:dst-real-tray"], "sha256": "dbd43235d4f2055d79ab5fb4bace75fe76678a3bdd11d5f24c53539011fb6f5d", "kind": "apparatus", "sidecar": "a39ed6128049bc42506a53b125dd2edd2254ca24425297942ba43e4592667214", "alt": "A plate with holes between two walls. Liquid comes down a channel on the left, runs to the right across the plate and falls over a small wall into a channel on the right. Vapour rises through the holes, makes bubbles and a layer of froth, and a few drops fly up above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

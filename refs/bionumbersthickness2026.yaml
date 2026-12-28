@@ -9,3 +9,4 @@ open: true
 note: "About 3 nm for the oily part and about 4 nm for the whole sheet without proteins."
 uses:
   B1/11: "The thickness of the sheet."
+  P8/04: "The thickness of the sheet around a cell, on the ladder of thin things and beside the two layers of 1925."

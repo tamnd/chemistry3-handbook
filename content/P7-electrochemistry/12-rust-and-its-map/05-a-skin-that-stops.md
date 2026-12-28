@@ -16,7 +16,7 @@ How much charge goes into a layer of $\ce{Fe2O3}$ that is 3 nm thick, on one squ
 *The amount.* One mole of $\ce{Fe2O3}$ fills 30.27 cm³ [@robie1995]. The layer has $3\times10^{-7}$ cm³, so it is $9.9\times10^{-9}$ mol.
 
 *The charge.* Each unit has two iron atoms with three electrons gone from each, so six electrons:
-$$ Q = 6 \times 96{,}485 \times 9.9\times10^{-9} = \qty{5.7e-3}{C}. $$
+$$ Q = 6 \times \qty{96485}{} \times \qty{9.9}{}\times10^{-9} = \qty{5.7e-3}{C}. $$
 
 *The time.* At 21.6 µA/cm² this takes 265 s, between four and five minutes.
 

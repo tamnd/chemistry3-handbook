@@ -20,7 +20,7 @@ Cái tháp trong @fig:abx-opening-tower-of-rings làm việc ấy suốt ngày. 
 Cái tháp dưới ba góc nhìn. Những cái vòng mà bạn thấy, màng nước có khí ở bên cạnh, và hai đường phân bố từ đáy lên đỉnh. Các phân tử là bịa ra, còn hai đường thì do tính ra.
 :::
 
-Vậy một cái tháp như thế phải cao bao nhiêu? Bạn không đếm được những tầng không có. Trong chương này, bạn chẻ câu hỏi làm đôi. Trước hết: *một phân tử cần bao nhiêu cơ hội?* Đó là câu hỏi về cân bằng, và bạn trả lời được bằng một đường thẳng và một đường cong. Rồi đến: *một cơ hội dài mấy mét?* Đó là câu hỏi về tốc độ, và hai lớp màng của Chương 4 trả lời nó.
+Vậy một cái tháp như thế phải cao bao nhiêu? Bạn không đếm được những tầng không có. Trong chương này, bạn chẻ câu hỏi làm đôi. Trước hết: *một phân tử cần bao nhiêu cơ hội?* Đó là câu hỏi về cân bằng, và bạn trả lời được bằng một đường thẳng và một đường cong. Rồi đến: *một cơ hội cao mấy mét?* Đó là câu hỏi về tốc độ, và hai lớp màng của Chương 4 trả lời nó.
 
 ::: figure fig:abx-look-here-first {fig=t2-10-look-here-first width=1}
 Hãy nhìn vào đây trước. Tháp nào trong chương này cũng là một cái hộp có bốn dòng. Khí vào ở dưới và ra ở trên, còn chất lỏng đi ngược lại.
@@ -41,7 +41,7 @@ Học xong chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Áo và nước đi qua ba cái chậu theo hai chiều ngược nhau. Cứ một thể tích ở lại trong áo thì có hai thể tích nước đi đến. Bao nhiêu phần xà phòng đi ra theo cái áo?
-2. Một chất khí có tỉ số hoà tan $s$ = 100. Nước đồng ý với một chất khí có 0,02 mol/m³. Nước có bao nhiêu?
+2. Một chất khí có tỉ số hoà tan $s$ = 100. Nước cân bằng với một chất khí có 0,02 mol/m³. Nước có bao nhiêu?
 3. Một bức tường có hai lớp với trở lực 50 và 7. Bạn bỏ lớp thứ hai đi thì mật độ dòng tăng bao nhiêu phần trăm?
 
 Đây là câu trả lời. Ở câu 1 là $1/(1+2+4+8)$, tức 6,7 phần trăm. Ở câu 2, nước có 2 mol/m³. Ở câu 3, mật độ dòng tăng 57/50 lần, tức là thêm 14 phần trăm. Nếu hai trong ba câu bạn trả lời được ngay, hãy đi tiếp. Nếu không, hãy đọc các khung sau.
@@ -56,7 +56,7 @@ Học xong chương này, bạn có thể:
 
 ## Chương này đứng ở đâu
 
-Chương 8 đã tìm ra bậc và đường làm việc. Chương 9 dùng chúng cho những hỗn hợp đang sôi, nơi nhiệt đẩy hơi đi lên và hơi quay về thành chất lỏng. Ở đây không có gì sôi. Một chất thứ hai từ ngoài đi vào, gọi là *dung môi*, và nó mang một thứ đi theo. Vì thế có một câu hỏi mới: sau đó bạn làm gì với dung môi? Và có một dụng cụ mới: một cái tháp mà bạn đếm bằng mét. Tập F2 đã lấy một chất màu ra khỏi nước bằng một chất lỏng thứ hai, một lần và bằng tay (@def:dis-extraction). Ở đây, cũng việc ấy chạy mãi không dừng.
+Chương 8 đã tìm ra bậc và đường làm việc. Chương 9 dùng chúng cho những hỗn hợp đang sôi, nơi nhiệt đẩy hơi đi lên và hơi quay về thành chất lỏng. Ở đây không có gì sôi. Một chất thứ hai từ ngoài đi vào, gọi là *dung môi*, và nó mang một thứ đi theo. Vì thế có một câu hỏi mới: sau đó bạn làm gì với dung môi? Và có một công cụ mới: một cái tháp mà bạn đếm bằng mét. Tập F2 đã lấy một chất màu ra khỏi nước bằng một chất lỏng thứ hai, một lần và bằng tay (@def:dis-extraction). Ở đây, cũng việc ấy chạy mãi không dừng.
 
 ## Dự đoán
 

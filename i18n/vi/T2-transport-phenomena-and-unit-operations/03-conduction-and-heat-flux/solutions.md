@@ -172,7 +172,7 @@ Mật độ dòng là 18 W/m². Mặt ngoài có 19,8 °C và mặt trong có �
 - *(a)* $0{,}05/0{,}026 = 1{,}9$ m² K/W.
 - *(b)* Không khí bay lên bên lớp gạch ấm và chìm xuống bên lớp gạch lạnh, và cứ thế mang nhiệt sang. Mặt ấm cũng gửi bức xạ sang mặt lạnh. Cả hai cộng lại làm cái khe tệ hơn không khí đứng yên mười lần.
 - *(c)* Các sợi giữ không khí ở nguyên chỗ, và chặn bức xạ dọc đường. Như thế được $0{,}05/0{,}04 = 1{,}25$ m² K/W, gấp bảy lần giá trị của khe rỗng.
-- *(d)* Không có khí thì chẳng có gì để truyền tay nhau nhiệt và chẳng có gì để chảy. Tấm gương hắt bức xạ trở lại. Phần còn sót đi qua cổ bình và nút bình.
+- *(d)* Không có khí thì chẳng có gì để truyền nhiệt và chẳng có gì để chảy. Tấm gương hắt bức xạ trở lại. Phần còn sót đi qua cổ bình và nút bình.
 :::
 
 ::: answer exr:cdc-three-walls
@@ -214,7 +214,7 @@ Hãy làm theo chứng minh của @thm:cdc-pipe với diện tích $4\pi r^2$. D
 ::: solution exr:cdc-ball
 - *(a)* $\dot Q = -\lambda\,4\pi r^2\,\mathrm dT/\mathrm dr$ như nhau ở mọi bán kính. Vậy $\mathrm dT = -\dot Q/(4\pi\lambda)\;\mathrm dr/r^2$, và tổng của các độ giảm này là $T_1 - T_2 = \dot Q\,(1/r_1 - 1/r_2)/(4\pi\lambda)$.
 - *(b)* $4\pi\times0{,}04\times50 = 25{,}1$ W m. Với 2 cm, chia cho $1/0{,}10 - 1/0{,}12 = 1{,}67$ trên mét: được 15 W. Cứ như thế bạn được 7,5; 5,0 và 3,4 W.
-- *(c)* Số hạng $1/r_2$ tiến về không, và còn lại 2,5 W. Tường phẳng thì làm kín bao nhiêu cũng được, ống cũng vậy, nhưng ống chỉ làm được theo logarit. Quả cầu thì không.
+- *(c)* Số hạng $1/r_2$ tiến về 0, và còn lại 2,5 W. Tường phẳng thì làm kín bao nhiêu cũng được, ống cũng vậy, nhưng ống chỉ làm được theo logarit. Quả cầu thì không.
 - *(d)* Ngay cả trong không khí đứng yên trải ra vô tận, quả cầu mất nhiệt tỉ lệ với bán kính của nó, còn khối lượng đi theo $r^3$. Vậy phần mất đi trên mỗi kilôgam đi theo $1/r^2$, và bộ lông không thay đổi được quy luật này.
 :::
 
@@ -249,7 +249,7 @@ Với câu (b), hãy lập cân bằng cho phần tường từ giữa đến $x
 :::
 
 ::: hint exr:cdc-paint-claim
-Phần mất đi còn 60 % nghĩa là tổng lớn gấp $1/0{,}6$ lần. Lớp sơn phải góp vào phần chênh lệch ấy.
+Phần mất đi còn 60 % nghĩa là tổng lớn gấp $1/0{,}6$ lần. Lớp sơn phải bù phần chênh lệch ấy.
 :::
 
 ::: answer exr:cdc-paint-claim

@@ -1,0 +1,14 @@
+key: kocovsky2014
+type: article
+authors: [Pavel Kočovský, Jan-E. Bäckvall]
+title: "The syn/anti-Dichotomy in the Palladium-Catalyzed Addition of Nucleophiles to Alkenes"
+journal: "Chemistry, A European Journal"
+year: 2015
+volume: "21"
+number: "1"
+pages: "36-56"
+doi: 10.1002/chem.201404070
+open: true
+note: "Only the abstract was read, in OpenAlex. The article came online in 2014."
+uses:
+  I3/04: "Strong support for the far side in the oxidation of ethene."

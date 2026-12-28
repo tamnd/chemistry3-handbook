@@ -40,7 +40,7 @@ Các con số được làm tròn từ một bảng [@wikipediathermaldiffusivit
 Lát mỏng có nhiệt và lát mỏng có đường theo cùng một quy tắc, chỉ thay $D$ bằng $a$. Vậy mọi điều Chương 1 rút ra từ lát mỏng đều đúng ở đây. Đám đông phân tử lan ra theo $\sqrt{2Dt}$, còn đám đông jun lan ra theo $\sqrt{2at}$. Đồng hồ là
 $$ t_L = \frac{L^2}{2a} . $$ {#eq:cdc-clock}
 
-Nó tốt ngang với đồng hồ của Chương 1, tức là sai hai hay ba lần. Hãy dùng nó để nói "vài giây" hay "vài giờ", và dùng nhiệt kế để nói chính xác hơn.
+Nó tốt ngang với đồng hồ của Chương 1, tức là có thể sai hai hay ba lần. Hãy dùng nó để nói "vài giây" hay "vài giờ", và dùng nhiệt kế để nói chính xác hơn.
 
 ::: example ex:cdc-clock (Hai xentimét của ba thứ)
 *Câu hỏi.* Nhiệt cần bao lâu để đi qua 2 cm nước đứng yên, 2 cm nhôm, và 25 cm gạch?
@@ -51,7 +51,7 @@ Tính như thế, nhôm cần 2 s. Bức tường gạch cần 62 500 s, tức l
 :::
 
 ::: figure fig:cdc-warm-front {fig=t2-03-warm-front width=1}
-Một bức tường dày nhận một mặt nóng ở thời điểm không. Vùng ấm đi vào, lúc đầu nhanh rồi chậm dần. Sau thời gian gấp bốn, nó vào sâu gấp đôi. Do tính ra.
+Một bức tường dày nhận một mặt nóng ở thời điểm 0. Vùng ấm đi vào, lúc đầu nhanh rồi chậm dần. Sau thời gian gấp bốn, nó vào sâu gấp đôi. Do tính ra.
 :::
 
 ::: figure fig:cdc-same-clock-two-names {fig=t2-03-same-clock-two-names width=1}
@@ -76,7 +76,7 @@ Còn có cả sự chậm trễ. Càng xuống sâu, lúc ấm càng đến mu�
 
 ## Một nhiệt độ hay nhiều nhiệt độ? {#sec:cdc-one-or-many}
 
-Miếng thịt dày có vỏ nóng và ruột lạnh. Cái thìa thép mỏng trong cùng chảo ấy thì chỗ nào cũng một nhiệt độ. Khi nào bạn được phép coi một vật như chỉ có một nhiệt độ?
+Miếng thịt dày có vỏ nóng và ruột lạnh. Cái thìa thép mỏng trong cùng chảo ấy thì chỗ nào cũng có cùng một nhiệt độ. Khi nào bạn được phép coi một vật như chỉ có một nhiệt độ?
 
 ::: figure fig:cdc-one-temperature-or-many {fig=t2-03-one-temperature-or-many width=1}
 Hai vật nguội đi trong cùng một không khí. Trong miếng thép mỏng, nhiệt ra đến bề mặt dễ dàng, và chỗ hẹp là không khí. Trong khối gỗ dày, chính bên trong là chỗ hẹp, và nhiệt độ khác nhau từ chỗ này sang chỗ kia. Do tính ra.

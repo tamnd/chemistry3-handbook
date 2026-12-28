@@ -1,0 +1,4 @@
+- Fixed: T4 Chapter 11 gives the melting point, the heat and the entropy of melting of m-xylene from newer measurements that agree with each other (225 K, 11.6 kJ/mol), and one cooling of the mixture yields at most about 75 percent.
+- Fixed: In a picture of T4 Chapter 11 the double bonds of anthracene and phenanthrene are now possible ones.
+- Fixed: Three sentences in T4 Chapter 11 on returned bottles, on the washing of a direct dye and on a share that is left after ten rounds say what the source or the sum gives.
+- Safety: In the lab on blue paper of T4 Chapter 11 the spoon and the tray also do not go back to the kitchen.

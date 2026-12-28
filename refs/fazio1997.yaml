@@ -1,0 +1,11 @@
+key: fazio1997
+type: article
+authors: ["V. S. U. Fazio", L. Komitov, "S. T. Lagerwall"]
+title: "Alignment and alignment dynamics of nematic liquid crystals on Langmuir-Blodgett mono-layers"
+journal: "arXiv:cond-mat/9707043"
+year: 1997
+url: https://arxiv.org/abs/cond-mat/9707043
+open: true
+note: "Read for Table 2 and the curves of stearic and behenic acid only. The table follows a book by Petty of 1996, which was not opened: in two kinds of layer the chains lean, and in the solid at higher pressure they stand upright."
+uses:
+  P8/04: "Chains that lean, and chains that stand up."

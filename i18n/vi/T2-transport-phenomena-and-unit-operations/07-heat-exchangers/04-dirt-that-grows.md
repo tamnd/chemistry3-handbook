@@ -22,7 +22,7 @@ $$ \frac1{U_\text{dirty}} = \frac1{U_\text{clean}} + R_\text{f} . $$ {#eq:hxr-fo
 Một vách thép 1 mm với nửa milimét cặn. Lớp cặn mỏng hơn thép, mà giữ nhiệt lại gấp ba lần rưỡi. Hình vẽ, với các nhiệt trở do tính ra.
 :::
 
-Cặn phần lớn là calcite, có một ít nước trong các lỗ xốp. Những khối calcite có 10 đến 20 % nước bên trong thì dẫn nhiệt với 2,5 đến 2,1 W/(m K) [@wikipediathermalconductivities2026]. Chúng tôi lấy 2,2. Đó là một phần bảy độ dẫn nhiệt của lớp thép bên dưới. Vậy một lớp cặn đáng kể như một lớp thép dày gấp bảy lần (@fig:hxr-scale-under-a-lens).
+Cặn phần lớn là calcite, có một ít nước trong các lỗ xốp. Những khối calcite có 10 đến 20 % nước bên trong thì dẫn nhiệt với 2,5 đến 2,1 W/(m K) [@wikipediathermalconductivities2026]. Chúng tôi lấy 2,2. Đó là một phần bảy độ dẫn nhiệt của lớp thép bên dưới. Vậy một lớp cặn cản nhiệt bằng một lớp thép dày gấp bảy lần (@fig:hxr-scale-under-a-lens).
 
 ::: example ex:hxr-scale (Một phần mười milimét lấy đi bao nhiêu?)
 Hai vách thép 1 mm cùng bị một lớp cặn như nhau. Vách thứ nhất có nước chảy nhanh ở hai bên, với 5000 W/(m² K). Vách thứ hai có nước ở một bên và không khí với 50 W/(m² K) ở bên kia. Lớp cặn 0,1 mm và 0,5 mm làm $U$ thay đổi thế nào?
@@ -60,7 +60,7 @@ Hai cách giữ cho vách sạch. Dòng chảy nhanh kéo chất bẩn còn lỏ
 
 Đây là việc đầu tiên bạn làm được để chống bám cặn: hãy cho dòng chạy nhanh (@fig:hxr-sweeping-away). Với nước trong ống, người ta thường nhắm đến khoảng 2 m/s [@wikipediafouling2026]. Cái giá là một cái bơm mạnh hơn, và Chương 2 cho bạn biết mạnh hơn bao nhiêu. Việc thứ hai là cho dòng bẩn đi vào chỗ mà bàn chải với tới được, tức là trong những ống thẳng chứ không phải trong cái vỏ quanh ống. Việc thứ ba là giữ cho vách đừng quá nóng. Việc thứ tư là rửa.
 
-Có một cách tiết kiệm mà thật ra không phải là cách. Nếu bạn đặt một thiết bị quá lớn thì các dòng trong đó chạy chậm, mà dòng chậm thì bám cặn nhiều hơn. Khi ấy phần diện tích thêm lại mời đến đúng thứ chất bẩn mà nó được mua để chống lại.
+Có một cách tiết kiệm mà thật ra không phải là cách. Nếu bạn đặt một thiết bị quá lớn thì các dòng trong đó chạy chậm, mà dòng chậm thì bám cặn nhiều hơn. Khi ấy phần diện tích thêm lại rước về đúng thứ chất bẩn mà người ta mua nó để chống.
 
 ## Hãy chọn một ngày {#sec:hxr-clean}
 
@@ -71,14 +71,14 @@ $$ k(t) = \frac Kt + \frac{ct}2 . $$ {#eq:hxr-clean}
 Bạn càng chờ thì phần thứ nhất càng giảm, còn phần thứ hai càng tăng. Tổng nhỏ nhất ở chỗ hai phần bằng nhau, và đó là $t = \sqrt{2K/c}$.
 
 ::: derivation der:hxr-clean (Ngày tốt nhất) {lean="none: một lập luận ngắn với một bình phương"}
-Hãy viết tổng thành một bình phương: $\dfrac Kt+\dfrac{ct}2 = \left(\sqrt{\dfrac Kt}-\sqrt{\dfrac{ct}2}\right)^2 + \sqrt{2Kc}$. Phần cuối không phụ thuộc vào $t$. Bình phương thì không bao giờ âm, và nó bằng không khi $K/t = ct/2$. Vậy tiền trung bình nhỏ nhất là $\sqrt{2Kc}$, và nó đến ở $t = \sqrt{2K/c}$.
+Hãy viết tổng thành một bình phương: $\dfrac Kt+\dfrac{ct}2 = \left(\sqrt{\dfrac Kt}-\sqrt{\dfrac{ct}2}\right)^2 + \sqrt{2Kc}$. Phần cuối không phụ thuộc vào $t$. Bình phương thì không bao giờ âm, và nó bằng 0 khi $K/t = ct/2$. Vậy tiền trung bình nhỏ nhất là $\sqrt{2Kc}$, và nó đến ở $t = \sqrt{2K/c}$.
 :::
 
 ::: figure fig:hxr-day-to-clean {fig=t2-07-day-to-clean width=1}
 Tiền trung bình của một ngày theo số ngày giữa hai lần rửa, khi một lần rửa tốn 400 € và phần mất tăng thêm 10 € mỗi ngày. Giá tiền là bịa ra, các đường cong do tính ra.
 :::
 
-Khi một lần rửa tốn 400 € và phần mất tăng thêm 10 € mỗi ngày, vòng tốt nhất có 9 ngày và tốn 89 € một ngày (@fig:hxr-day-to-clean). Hãy nhìn hình dạng của đường cong gần điểm thấp nhất. Rửa sau 12 ngày thay cho 9 ngày thì bạn trả 93 €. *Ngày tốt nhất không sắc nét.* Vậy hãy rửa khi tiện, vào hôm nhà máy đằng nào cũng nghỉ. Nhưng đừng đi quá xa ngày ấy. Rửa sau 2 ngày hay sau 40 ngày thì bạn trả 210 €.
+Khi một lần rửa tốn 400 € và phần mất tăng thêm 10 € mỗi ngày, vòng tốt nhất có 9 ngày và tốn 89 € một ngày (@fig:hxr-day-to-clean). Hãy nhìn hình dạng của đường cong gần điểm thấp nhất. Rửa sau 12 ngày thay cho 9 ngày thì bạn trả 93 €. *Lệch ngày tốt nhất một chút cũng không sao.* Vậy hãy rửa khi tiện, vào hôm nhà máy đằng nào cũng nghỉ. Nhưng đừng đi quá xa ngày ấy. Rửa sau 2 ngày hay sau 40 ngày thì bạn trả 210 €.
 
 ::: check chk:dirt-that-grows
 1. Một thiết bị sạch có $U = 2000$ W/(m² K). Sau một tháng, nó có 1600. Nhiệt trở của lớp bám là bao nhiêu? Nếu đó là cặn thì nó dày bao nhiêu?
