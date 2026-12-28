@@ -15,7 +15,7 @@ The reaction needs heat, 136.9 kJ for each mole of ethane. In return there is mo
 
 *The first step.* $\ce{C2H6 -> C2H4 + H2}$ has $\Delta H = 136.9$ kJ/mol and $\Delta S = 219.6 + 130.7 - 229.6 = 120.6$ J/(K mol). So
 
-$$T_1 = \frac{136{,}900}{120.6}\ \text{K} = 1135\ \text{K} = 862\ \text{°C}.$$
+$$T_1 = \frac{\qty{136900}{}}{\qty{120.6}{}}\ \text{K} = 1135\ \text{K} = 862\ \text{°C}.$$
 
 *The second step.* $\ce{C2H4 -> C2H2 + H2}$ has 174.5 kJ/mol and 112.1 J/(K mol), which gives 1557 K, or 1284 °C.
 
