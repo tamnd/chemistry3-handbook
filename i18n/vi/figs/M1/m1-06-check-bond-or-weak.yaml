@@ -1,0 +1,5 @@
+"How stiff a sample is, in factors of ten, against the temperature from 0 to 250 degrees. K is stiff, falls a little and drops to the bottom near 200 degrees. L is stiff, falls near 120 degrees to a flat part and stays there. M is soft and drops to the bottom at about 35 degrees. N is flat at a middle height from left to right.": "Độ cứng của mẫu theo hệ số mười, theo nhiệt độ từ 0 đến 250 độ. K cứng, giảm một chút rồi rơi xuống đáy ở gần 200 độ. L cứng, giảm ở gần 120 độ xuống một đoạn phẳng và ở lại đó. M mềm và rơi xuống đáy ở khoảng 35 độ. N phẳng ở độ cao vừa phải từ trái sang phải."
+"temperature, °C": "nhiệt độ, °C"
+"how stiff (factors of ten)": "độ cứng (theo hệ số mười)"
+"stiff": "cứng"
+"liquid": "lỏng"
