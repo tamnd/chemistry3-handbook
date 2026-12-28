@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-08-two-tails from figs/T3/t3-08-two-tails.py, function views; fig:dgr-two-tails -->
-<metadata id="m3-figure">{"name": "t3-08-two-tails", "source": "figs/T3/t3-08-two-tails.py", "function": "views", "labels": ["fig:dgr-two-tails"], "sha256": "cad562f446afa5678e749660343f5f3a759f5fabb071f45b35f9d7f4bebf8759", "kind": "structure", "alt": "Two molecules, each with a sulfonate group and a benzene ring on the left. The upper tail runs straight. The lower tail has a side branch at every second carbon atom. Both have the formula C18 H29 S O3 with one negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-two-tails", "source": "figs/T3/t3-08-two-tails.py", "function": "views", "labels": ["fig:dgr-two-tails"], "sha256": "d364042e1d3bfecd2ded949d1b0f94d0f61edbba371cdfa7c15c6729b51431cd", "kind": "structure", "alt": "Two molecules, each with a sulfonate group and a benzene ring on the left. The upper tail runs straight. The lower tail has a side branch at every second carbon atom. Both have the formula C18 H29 S O3 with one negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

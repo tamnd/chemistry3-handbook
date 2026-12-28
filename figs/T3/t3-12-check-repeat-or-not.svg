@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-12-check-repeat-or-not from figs/T3/t3-12-check-repeat-or-not.py, function views; fig:gwr-check-repeat -->
-<metadata id="m3-figure">{"name": "t3-12-check-repeat-or-not", "source": "figs/T3/t3-12-check-repeat-or-not.py", "function": "views", "labels": ["fig:gwr-check-repeat"], "sha256": "034da9362c3a4a9c4e09dc7bbaa48569e9bd672d823bc8b85361f4831d5594bf", "kind": "drawing", "alt": "Three panels with an arrow down in each. 1: bisphenol A becomes bisphenol S, only the bridge changes. 2: a soap tail with four branches becomes a straight tail. 3: a slip with a coating that darkens becomes a slip that is printed with a pigment."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-check-repeat-or-not", "source": "figs/T3/t3-12-check-repeat-or-not.py", "function": "views", "labels": ["fig:gwr-check-repeat"], "sha256": "d41ac1a8031e4d73a3f615d28605c7ccb3bd2e666d140aa80407dd1e5fdaf8ea", "kind": "drawing", "alt": "Three panels with an arrow down in each. 1: bisphenol A becomes bisphenol S, only the bridge changes. 2: a soap tail with four branches becomes a straight tail. 3: a slip with a coating that darkens becomes a slip that is printed with a pigment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

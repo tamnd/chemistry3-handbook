@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-08-signs-in-a-formula from figs/T3/t3-08-signs-in-a-formula.py, function views; fig:dgr-signs -->
-<metadata id="m3-figure">{"name": "t3-08-signs-in-a-formula", "source": "figs/T3/t3-08-signs-in-a-formula.py", "function": "views", "labels": ["fig:dgr-signs"], "sha256": "fae031deab01ffab9cc1d23faa1c2fc0722e88394d358568efc0a98593444b2d", "kind": "molecule-3d", "alt": "Five small molecules. Methyl benzoate has its ester marked in blue-green, hexanol has its free end and its OH group marked. Chlorobenzene has its chlorine marked in red, neopentyl glycol its middle carbon, nitrobenzene its nitro group."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-signs-in-a-formula", "source": "figs/T3/t3-08-signs-in-a-formula.py", "function": "views", "labels": ["fig:dgr-signs"], "sha256": "0ee09f00128a610c3111dd2d16ceb856adc5a74602d61658c75ec969e6545777", "kind": "molecule-3d", "alt": "Five small molecules. Methyl benzoate has its ester marked in blue-green, hexanol has its free end and its OH group marked. Chlorobenzene has its chlorine marked in red, neopentyl glycol its middle carbon, nitrobenzene its nitro group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

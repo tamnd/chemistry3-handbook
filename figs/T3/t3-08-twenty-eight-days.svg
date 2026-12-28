@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-twenty-eight-days from figs/T3/t3-08-twenty-eight-days.py, function views; fig:dgr-twenty-eight -->
-<metadata id="m3-figure">{"name": "t3-08-twenty-eight-days", "source": "figs/T3/t3-08-twenty-eight-days.py", "function": "views", "labels": ["fig:dgr-twenty-eight"], "sha256": "9baff6b239daf2099e26c1773fad98c13ac61b03e25afdd2873f011d247bee75", "kind": "graph", "alt": "Three curves over 28 days with a dashed line at 60 percent. Curve A rises steeply and reaches the line in its window of ten days, drawn as a grey band. Curve B rises slowly and reaches the line on day 24, when its window has long been closed. Curve C stays at 25 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-twenty-eight-days", "source": "figs/T3/t3-08-twenty-eight-days.py", "function": "views", "labels": ["fig:dgr-twenty-eight"], "sha256": "4f0ea81545e224602fb078c893eb6e03f59dd711f0190401b6122ed4614b883c", "kind": "graph", "alt": "Three curves over 28 days with a dashed line at 60 percent. Curve A rises steeply and reaches the line in its window of ten days, drawn as a grey band. Curve B rises slowly and reaches the line on day 24, when its window has long been closed. Curve C stays at 25 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-07-years-to-pay-back from figs/T3/t3-07-years-to-pay-back.py, function views; fig:cgr-payback -->
-<metadata id="m3-figure">{"name": "t3-07-years-to-pay-back", "source": "figs/T3/t3-07-years-to-pay-back.py", "function": "views", "labels": ["fig:cgr-payback"], "sha256": "16377bec358cedf4a60982f62f90cf37e018581e5f8e8b92031b8c1e486b0085", "kind": "graph", "alt": "Tonnes of carbon dioxide saved against years. An old field begins at 0 and climbs to 600. Cleared grass begins at minus 90 and crosses zero in year 15. A cleared forest begins at minus 480 and crosses zero in year 80."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-years-to-pay-back", "source": "figs/T3/t3-07-years-to-pay-back.py", "function": "views", "labels": ["fig:cgr-payback"], "sha256": "0a6e1ff7abb339dde19a9fc87d8d26c99903d2d74609edd3bfc3596db27b1372", "kind": "graph", "alt": "Tonnes of carbon dioxide saved against years. An old field begins at 0 and climbs to 600. Cleared grass begins at minus 90 and crosses zero in year 15. A cleared forest begins at minus 480 and crosses zero in year 80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

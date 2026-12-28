@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-07-oxygen-in-and-out from figs/T3/t3-07-oxygen-in-and-out.py, function views; fig:cgr-map-of-oxygen -->
-<metadata id="m3-figure">{"name": "t3-07-oxygen-in-and-out", "source": "figs/T3/t3-07-oxygen-in-and-out.py", "function": "views", "labels": ["fig:cgr-map-of-oxygen"], "sha256": "358b71713ddaa21c3d43db0ef39d5179cf73b388a17ffd46e492ce7f883f1c8d", "kind": "graph", "alt": "A map. Across: atoms of oxygen for one atom of carbon, from 0 to 1. Up: atoms of hydrogen for one atom of carbon. Glucose and lactic acid stand at 1 and 2, polylactide at 0.67 and 1.33, HMF at 0.5 and 1, ethanol at 0.5 and 3, plant fat at 0.12 and 1.9, ethene and polyethylene at 0 and 2. Arrows lead from glucose over ethanol to ethene, and from glucose to polylactide."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-oxygen-in-and-out", "source": "figs/T3/t3-07-oxygen-in-and-out.py", "function": "views", "labels": ["fig:cgr-map-of-oxygen"], "sha256": "c81b8e58ccf65610de3a876bc2dabd200a7701a8ff7e91e54df42118f6149701", "kind": "graph", "alt": "A map. Across: atoms of oxygen for one atom of carbon, from 0 to 1. Up: atoms of hydrogen for one atom of carbon. Glucose and lactic acid stand at 1 and 2, polylactide at 0.67 and 1.33, HMF at 0.5 and 1, ethanol at 0.5 and 3, plant fat at 0.12 and 1.9, ethene and polyethylene at 0 and 2. Arrows lead from glucose over ethanol to ethene, and from glucose to polylactide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

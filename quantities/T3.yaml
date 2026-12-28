@@ -393,3 +393,13 @@
   dim: 1
   unit: 1
   home: T3/11-a-fair-comparison
+- symbol: R_\mathrm{a}
+  name: distance of two liquids on the map, in its own unit
+  dim: 1
+  unit: 1
+  home: T3/04-solvents
+- symbol: R
+  name: radius of the area around a plant
+  dim: L
+  unit: m
+  home: T3/07-carbon-that-grows

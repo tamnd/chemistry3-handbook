@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-07-count-the-young-ones from figs/T3/t3-07-count-the-young-ones.py, function views; fig:cgr-count-young -->
-<metadata id="m3-figure">{"name": "t3-07-count-the-young-ones", "source": "figs/T3/t3-07-count-the-young-ones.py", "function": "views", "labels": ["fig:cgr-count-young"], "sha256": "e363c4c092955d134ea0a4a71cd2f1637a00859e787324fe5cafb1982947369c", "kind": "graph", "alt": "A falling curve from 1 at age 0. It passes 0.5 at 5700 years, 0.25 at 11,400 years and is near 0 at 40,000 years. Cane of last year stands at the top left. Oil lies far beyond the right end. A dashed line from 0.20 leads to 13,200 years."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-count-the-young-ones", "source": "figs/T3/t3-07-count-the-young-ones.py", "function": "views", "labels": ["fig:cgr-count-young"], "sha256": "c1377635c972ec14a12317c2354d0cbe99961b49d03f79fcf7f0a51265634dd0", "kind": "graph", "alt": "A falling curve from 1 at age 0. It passes 0.5 at 5700 years, 0.25 at 11,400 years and is near 0 at 40,000 years. Cane of last year stands at the top left. Oil lies far beyond the right end. A dashed line from 0.20 leads to 13,200 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="241.47pt" viewBox="0 0 368.63 241.47">
 <!-- figure t3-08-opening-foam from figs/T3/t3-08-opening-foam.py, function views; fig:dgr-opening -->
-<metadata id="m3-figure">{"name": "t3-08-opening-foam", "source": "figs/T3/t3-08-opening-foam.py", "function": "views", "labels": ["fig:dgr-opening"], "sha256": "d5ce01f35e697e3a147d2f9c253e583fc387166715b6c8980cf68bb695739612", "kind": "drawing", "alt": "A river falls over a weir. Below the weir a white heap of bubbles stands on the water, higher than the person on the bank. Flakes of foam blow to the right over the bank towards two houses."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-opening-foam", "source": "figs/T3/t3-08-opening-foam.py", "function": "views", "labels": ["fig:dgr-opening"], "sha256": "dbd9bc4848bff3692b9dc70e4b31caca5dfadc6f2a4b66ffe8d1c65b3433f835", "kind": "drawing", "alt": "A river falls over a weir. Below the weir a white heap of bubbles stands on the water, higher than the person on the bank. Flakes of foam blow to the right over the bank towards two houses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

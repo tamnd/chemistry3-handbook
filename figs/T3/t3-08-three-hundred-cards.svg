@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t3-08-three-hundred-cards from figs/T3/t3-08-three-hundred-cards.py, function views; fig:dgr-cards -->
-<metadata id="m3-figure">{"name": "t3-08-three-hundred-cards", "source": "figs/T3/t3-08-three-hundred-cards.py", "function": "views", "labels": ["fig:dgr-cards"], "sha256": "7e2d68b00a34340cb094e340df3c3aae124b415159a5956b2f8dc04c03282111", "kind": "graph", "alt": "Fourteen rows of dots. At the left of each row four small squares show which signs the substances have: a halogen, a carbon atom with four neighbours, nitrogen, a ring. Full dots were ready, rings were not. Full dots stand mostly in the four upper rows, where there is no halogen and no such carbon atom. The rows with a halogen are nearly all rings."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-three-hundred-cards", "source": "figs/T3/t3-08-three-hundred-cards.py", "function": "views", "labels": ["fig:dgr-cards"], "sha256": "ae4ef12987682d9bb126f678aac6ca444f2fe322a7aff29ee9c80343bc8f217a", "kind": "graph", "alt": "Fourteen rows of dots. At the left of each row four small squares show which signs the substances have: a halogen, a carbon atom with four neighbours, nitrogen, a ring. Full dots were ready, rings were not. Full dots stand mostly in the four upper rows, where there is no halogen and no such carbon atom. The rows with a halogen are nearly all rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

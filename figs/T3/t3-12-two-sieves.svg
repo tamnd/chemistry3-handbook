@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-12-two-sieves from figs/T3/t3-12-two-sieves.py, function views; fig:gwr-two-sieves -->
-<metadata id="m3-figure">{"name": "t3-12-two-sieves", "source": "figs/T3/t3-12-two-sieves.py", "function": "views", "labels": ["fig:gwr-two-sieves"], "sha256": "c577a850eed1064d8732bdddbd1e7160087c26a3969fc9a16fea4e2d30b7b53c", "kind": "drawing", "alt": "Two sieves with the same six substances. On the left sieve lies one cross, the one on the list, and five fall through, among them a cross with a dashed ring. On the right sieve lie three marks with a dashed ring, and three tested ones fall through, among them the cross."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-two-sieves", "source": "figs/T3/t3-12-two-sieves.py", "function": "views", "labels": ["fig:gwr-two-sieves"], "sha256": "5fa5bf226096d18374d65044ac4de942cae551454d19043f9644972c3ce81c8c", "kind": "drawing", "alt": "Two sieves with the same six substances. On the left sieve lies one cross, the one on the list, and five fall through, among them a cross with a dashed ring. On the right sieve lie three marks with a dashed ring, and three tested ones fall through, among them the cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

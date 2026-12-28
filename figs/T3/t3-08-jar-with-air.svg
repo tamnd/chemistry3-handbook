@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-08-jar-with-air from figs/T3/t3-08-jar-with-air.py, function views; fig:dgr-jar -->
-<metadata id="m3-figure">{"name": "t3-08-jar-with-air", "source": "figs/T3/t3-08-jar-with-air.py", "function": "views", "labels": ["fig:dgr-jar"], "sha256": "5d84082346ad9c24a651b41704df98aa783f495509c5e6935896a11c075a7cfa", "kind": "apparatus", "alt": "A closed jar with water up to the middle and air above it. In the water are a few molecules with tails and small round microbes. An arrow for oxygen goes from the air into the water, an arrow for carbon dioxide goes up. A pipe leads to a meter that counts what is breathed."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-jar-with-air", "source": "figs/T3/t3-08-jar-with-air.py", "function": "views", "labels": ["fig:dgr-jar"], "sha256": "a4afb00b548be4f87fc88e4297e8f5c8698bf9a1a900daba8e1bc22d83b43e85", "kind": "apparatus", "alt": "A closed jar with water up to the middle and air above it. In the water are a few molecules with tails and small round microbes. An arrow for oxygen goes from the air into the water, an arrow for carbon dioxide goes up. A pipe leads to a meter that counts what is breathed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t3-08-error-biodegradable-anywhere from figs/T3/t3-08-error-biodegradable-anywhere.py, function views; fig:dgr-wrong-anywhere -->
-<metadata id="m3-figure">{"name": "t3-08-error-biodegradable-anywhere", "source": "figs/T3/t3-08-error-biodegradable-anywhere.py", "function": "views", "labels": ["fig:dgr-wrong-anywhere"], "sha256": "f4805c298d7d62d27d7f7786a56fb16842a2af5cbcfe05c74c63aef396a29fd4", "kind": "graph", "alt": "Two bars on a scale of months from 0 to 36. The bar for the sea ends before 3 months. The bar for the soil goes to 27 months and has an open end with an arrow."}</metadata>
+<metadata id="m3-figure">{"name": "t3-08-error-biodegradable-anywhere", "source": "figs/T3/t3-08-error-biodegradable-anywhere.py", "function": "views", "labels": ["fig:dgr-wrong-anywhere"], "sha256": "0833006e7428cbb3cac5697081847a458b5ed2310519643b74e508cf34ef5d7b", "kind": "graph", "alt": "Two bars on a scale of months from 0 to 36. The bar for the sea ends before 3 months. The bar for the soil goes to 27 months and has an open end with an arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

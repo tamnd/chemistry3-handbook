@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-12-three-views-a-substitute from figs/T3/t3-12-three-views-a-substitute.py, function views; fig:gwr-three-views -->
-<metadata id="m3-figure">{"name": "t3-12-three-views-a-substitute", "source": "figs/T3/t3-12-three-views-a-substitute.py", "function": "views", "labels": ["fig:gwr-three-views"], "sha256": "0a23c32175beb5569e5c7d61eaa10993876b3270f9560c779f106b2c9d88e203", "kind": "three-views", "alt": "Three panels. Seen: a bottle with an old label, and the same bottle with a new label, Free of BPA. Drawn: bisphenol A and bisphenol S, two molecules that differ in the bridge in the middle. Written: in the samples of one clinic bisphenol A falls by 6.3 percent a year and bisphenol S rises by 3.9 percent a year."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-three-views-a-substitute", "source": "figs/T3/t3-12-three-views-a-substitute.py", "function": "views", "labels": ["fig:gwr-three-views"], "sha256": "e61c5ed38eac929a7c48b6a0b97ad9f18ac0fbfadb7bc2902d37367f3c8937cc", "kind": "three-views", "alt": "Three panels. Seen: a bottle with an old label, and the same bottle with a new label, Free of BPA. Drawn: bisphenol A and bisphenol S, two molecules that differ in the bridge in the middle. Written: in the samples of one clinic bisphenol A falls by 6.3 percent a year and bisphenol S rises by 3.9 percent a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-12-use-falls from figs/T3/t3-12-use-falls.py, function views; fig:gwr-use-falls -->
-<metadata id="m3-figure">{"name": "t3-12-use-falls", "source": "figs/T3/t3-12-use-falls.py", "function": "views", "labels": ["fig:gwr-use-falls"], "sha256": "91a5ec6a6263f0a2577b08b4f65602418698e254adf59b8ad5e8a3983c94ed4c", "kind": "graph", "alt": "A graph from 1986 to 2021. All six groups together begin at 1303 thousand tonnes, reach 1658 in 1989 and fall to 263 in 2000 and 17 in 2021. CFCs alone begin at 1085 and are near zero from 2009 on. Dates are marked: Montreal 1987, London 1990, Copenhagen 1992."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-use-falls", "source": "figs/T3/t3-12-use-falls.py", "function": "views", "labels": ["fig:gwr-use-falls"], "sha256": "de7ba9fb1914982f886884e907a44663a151f8dc0a02404ffb50c79bd5713b0e", "kind": "graph", "alt": "A graph from 1986 to 2021. All six groups together begin at 1303 thousand tonnes, reach 1658 in 1989 and fall to 263 in 2000 and 17 in 2021. CFCs alone begin at 1085 and are near zero from 2009 on. Dates are marked: Montreal 1987, London 1990, Copenhagen 1992."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

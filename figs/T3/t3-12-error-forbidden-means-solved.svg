@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-12-error-forbidden-means-solved from figs/T3/t3-12-error-forbidden-means-solved.py, function views; fig:gwr-wrong-solved -->
-<metadata id="m3-figure">{"name": "t3-12-error-forbidden-means-solved", "source": "figs/T3/t3-12-error-forbidden-means-solved.py", "function": "views", "labels": ["fig:gwr-wrong-solved"], "sha256": "f859f823a6ec5fecb99dca4e325857d95be1abbf890366284b86edfb1d43c220", "kind": "graph", "alt": "Two curves over 80 years. The use is flat at 100 and falls to zero in year 40. The store is at 571 in year 40 and at 56 in year 62. The time between is marked as 22 years."}</metadata>
+<metadata id="m3-figure">{"name": "t3-12-error-forbidden-means-solved", "source": "figs/T3/t3-12-error-forbidden-means-solved.py", "function": "views", "labels": ["fig:gwr-wrong-solved"], "sha256": "f1515f81837df9740cef492161c5b2c3564dda3169023a2c23fd83d7fdd30541", "kind": "graph", "alt": "Two curves over 80 years. The use is flat at 100 and falls to zero in year 40. The store is at 571 in year 40 and at 56 in year 62. The time between is marked as 22 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
