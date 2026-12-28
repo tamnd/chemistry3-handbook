@@ -6,6 +6,8 @@ title: Pictures, data and where to go next
 
 Programs of the book drew every graph and every drawing, and each program is in the folder `figs/E1` of the repository. The programs have the MIT licence, so you may change them. The text has the licence CC BY-NC-SA 4.0: share it and change it, name the source, do not sell it, and pass it on under the same terms. The packs, brands and prices in the drawings are invented.
 
+The places of the atoms of apatite in Chapter 3 come under the terms of their records and not under the licence of this book. They are the entries 9001232 and 9001233 of the Crystallography Open Database, from the article of J. M. Hughes, M. Cameron and K. D. Crowley, *American Mineralogist* 74, 1989, 870. Both files say that the contributors have placed the data in the public domain.
+
 ## The photographs
 
 These pictures are not ours, and each keeps its own licence. We cut some of them and put names or a scale on them. The folder `photos` has for each one the page where we found it and what we changed. Thank you to all who gave them away.
