@@ -10,7 +10,7 @@ The bag of slips had to follow our rule, for we made it so. Living cells have no
 
 ::: lab lab:swi-model-and-cells (The model and the cells) {kind=data data=B3/repressors-and-genes}
 
-**These numbers are measured** [@razomejia2018]. The share is the product with the repressor divided by the product without it, and there is no sugar. "Hands" are pairs of protein chains. Each pair can hold one place, and a whole repressor has two of them. The scatter is that of the single runs.
+These numbers are measured [@razomejia2018]. The share is the product with the repressor divided by the product without it, and there is no sugar. "Hands" are pairs of protein chains. Each pair can hold one place, and a whole repressor has two of them. The scatter is that of the single runs.
 
 | Hands in a cell | Place B: share | Scatter | Place C: share | Scatter |
 | ---: | ---: | ---: | ---: | ---: |

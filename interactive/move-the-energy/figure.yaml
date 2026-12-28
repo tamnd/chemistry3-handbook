@@ -10,17 +10,17 @@ inputs:
     step: 0.5
     start: 15
   - key: n
-    label: {en: "Repressors in the cell", vi: "Số phân tử ức chế trong tế bào"}
+    label: {en: "Repressors in the cell", vi: "Số protein ức chế trong tế bào"}
     min: 5
     max: 200
     step: 5
     start: 10
 readout:
   - key: weight
-    label: {en: "Weight of the repressor", vi: "Trọng số của chất ức chế"}
+    label: {en: "Weight of the repressor", vi: "Trọng số của protein ức chế"}
     digits: 2
   - key: taken
-    label: {en: "Time with the repressor", vi: "Thời gian có chất ức chế"}
+    label: {en: "Time with the repressor", vi: "Thời gian có protein ức chế"}
     unit: "%"
     digits: 1
   - key: fold
@@ -29,7 +29,7 @@ readout:
 say:
   open:
     en: "The repressors are lost among the many other places. The gene hardly notices them."
-    vi: "Các phân tử ức chế bị lạc giữa rất nhiều chỗ khác. Gen gần như không nhận ra chúng."
+    vi: "Các protein ức chế bị lạc giữa rất nhiều chỗ khác. Gen gần như không nhận ra chúng."
   half:
     en: "The place is taken and free by turns. This gene is neither on nor off."
     vi: "Chỗ này lúc bị chiếm, lúc trống. Gen này không bật cũng không tắt."

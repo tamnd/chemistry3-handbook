@@ -26,7 +26,7 @@ What can happen at the start of our gene? Make a list.
 2. The polymerase sits there, and the gene can be read.
 3. The repressor sits there, and the polymerase cannot get in.
 
-There is no fourth line, since the two are in each other's way. Give the empty state the weight 1. This is our choice, and we may make it because only ratios count. Each other state gets a **weight**: the number that says how many times as often it occurs as the empty state. You know such weights from Volume B1 (@sec:prt-two-doors).
+There is no fourth line, since the two are in each other's way. Give the empty state the weight 1. This is our choice, and we may make it because only ratios count. Each other state gets a *weight*: the number that says how many times as often it occurs as the empty state. You know such weights from Volume B1 (@sec:prt-two-doors).
 
 ::: figure fig:swi-three-states {fig=b3-10-three-states width=1}
 The three states and their weights. Under each stands its share, for a polymerase of weight 0.05 and ten repressors with $15\,RT$. The energies and the numbers of copies are chosen for this page.

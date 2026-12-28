@@ -3,7 +3,7 @@
 # of 10 and of 90 percent. The weights are chosen for the page. The still picture is figs/B3/b3-10-one-lock-two-locks.py.
 inputs:
   - key: w
-    label: {en: "Weight of the repressor without sugar", vi: "Trọng số của chất ức chế khi không có đường"}
+    label: {en: "Weight of the repressor without sugar", vi: "Trọng số của protein ức chế khi không có đường"}
     min: 20
     max: 300
     step: 10

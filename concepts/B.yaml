@@ -926,7 +926,7 @@
   term:
     en: gene regulation
     vi: sự điều hoà gen
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [transcription]
 - id: repressor
   term:
@@ -934,7 +934,7 @@
     vi: protein ức chế phiên mã
   forms:
     en: [repressors]
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [gene-regulation, promoter]
 - id: operon
   term:
@@ -942,7 +942,7 @@
     vi: operon
   forms:
     en: [operons]
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [gene-regulation]
 - id: restriction-enzyme
   term:

@@ -129,7 +129,7 @@ Off in all four cases. The cell starves beside its food.
 
 ::: solution exr:swi-never-lets-go
 1. The repressor sits on its place in all four cases, and the product is "off" four times. The helper comes when there is no grape sugar, but the polymerase cannot get in.
-2. It grows very slowly or not at all. It has the genes for its food and cannot read them. A child cell with a change that breaks the repressor or its place would have a great advantage here.
+2. It grows slowly or not at all. It has the genes for its food and cannot read them. A child cell with a change that breaks the repressor or its place would have a great advantage here.
 3. With fewer repressors the first cell makes more product, as @eq:swi-fold-change says. The cell with the broken promoter does not, since there it is the polymerase that does not sit down.
 :::
 

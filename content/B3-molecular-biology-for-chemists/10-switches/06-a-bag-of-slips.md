@@ -6,7 +6,7 @@ title: A bag of slips
 
 ::: lab lab:swi-bag-of-slips (A bag of slips) {kind=activity materials="paper 2 pieces" kit=kitchen adult=true}
 
-**The question.** A cell has 1, 3 or 10 repressors, and one good place among many poor ones. How often is the good place taken, and what does the sugar change? I expect that with three repressors it is taken in ______ of 30 rounds.
+**The question.** A cell has 1, 3 or 10 repressors, and one good place among many poor ones. How often is the good place taken, and what changes when a small molecule sits in the pockets? I expect that with three repressors it is taken in ______ of 30 rounds.
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
@@ -26,7 +26,7 @@ You need two sheets of paper, scissors, a pencil, a bag of cloth or a large enve
 2. Draw one slip, read it, fold it, put it back and shake. This was the first repressor.
 3. Go on until you draw *the place*. Write down the number of this draw. If ten draws bring only *any place*, write "none". That is one round.
 4. Play 30 rounds.
-5. Now comes the sugar. It sits in nine of ten repressors, and they do not hold any more. Instead of changing the draws, take nine of the ten slips *the place* out of the bag and lay them aside. There are 30 slips in the bag now.
+5. Now comes the small molecule that opens the switch. It sits in nine of ten repressors, and they do not hold any more. Instead of changing the draws, take nine of the ten slips *the place* out of the bag and lay them aside. There are 30 slips in the bag now.
 6. Play 20 more rounds.
 7. Count the slips, and put the scissors away.
 :::

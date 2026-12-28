@@ -6,7 +6,7 @@ One riddle from the first page is still open. The cells of Monod had milk sugar 
 
 ## A helper beside the brake {#sec:swi-helper}
 
-The promoter of the three genes is a poor one. The polymerase sits down there badly, so $w_\mathrm{P}$ is small even when the place is free. Beside the promoter is a place for a second protein. When this one sits there, the polymerase finds a neighbour that it can hold on to, and it stays more often. A protein that raises $w_\mathrm{P}$ in this way is a **helper**. (The books say *activator*.)
+The promoter of the three genes is a poor one. The polymerase sits down there badly, so $w_\mathrm{P}$ is small even when the place is free. Beside the promoter is a place for a second protein. When this one sits there, the polymerase finds a neighbour that it can hold on to, and it stays more often. A protein that raises $w_\mathrm{P}$ in this way is a *helper*. (The books say *activator*.)
 
 The helper has a pocket too. It holds the DNA only when a small signal molecule is in it, and the cell makes much of this signal when it is hungry. So we have two proteins, two small molecules and four cases [@wikipedialacoperon2026].
 

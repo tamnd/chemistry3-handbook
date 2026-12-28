@@ -16,7 +16,7 @@ chbFigure("move-the-energy", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", s = shares(v.e, v.n), out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', x = L;
-      var names = vi ? ["trống", "polymerase", "chất ức chế"] : ["empty", "polymerase", "repressor"];
+      var names = vi ? ["trống", "polymerase", "protein ức chế"] : ["empty", "polymerase", "repressor"];
       s.forEach(function (q, k) {
         out += '<rect x="' + f1(x) + '" y="30" width="' + f1(q * (R - L)) + '" height="22" fill-opacity="' + (k ? 0.85 : 0.3) + '" ' + ink("fill", INK[k]) + "/>";
         x += q * (R - L);

@@ -31,7 +31,7 @@ The sugar comes, and the gene is turned on. So what does the sugar do to the rep
 
 After teaching, 115 students in the United States answered questions about this operon. Three in ten said that the sugar signal makes the repressor *active*, and two more in ten said this of milk sugar itself. Nearly four in ten said that the repressor sits on the promoter, and not on a place of its own [@stefanski2016].
 
-The sugar makes the repressor *let go*. Two times "no" gives a "yes" here: the repressor stops the polymerase, and the sugar stops the repressor. Write it as signs, and the mistake cannot happen: minus times minus is plus.
+The sugar makes the repressor *let go* (@sec:swi-two-shapes). Two times "no" gives a "yes" here: the repressor stops the polymerase, and the sugar stops the repressor. Write it as signs, and the mistake cannot happen: minus times minus is plus.
 
 And the place? It is a stretch of its own, just behind the start of the copy. It is easy to mix them up, since the two lie side by side and even touch. The test is the question *who sits there*. The polymerase sits on the promoter, and the repressor on its place.
 :::
