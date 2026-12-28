@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-10-bath-with-tap-and-drain from figs/P10/p10-10-stock.py, function bath; fig:mkn-bath -->
-<metadata id="m3-figure">{"name": "p10-10-bath-with-tap-and-drain", "source": "figs/P10/p10-10-stock.py", "function": "bath", "labels": ["fig:mkn-bath"], "sha256": "0d2d8703430bca152c7ceda4688dd616a3fd0cc87c97e38969c7d85a7d535bc1", "kind": "drawing", "alt": "Three tubs with the same stream from the tap. In the first the water is low and a thin stream leaves, so the level climbs. In the second it is higher and more leaves. In the third the stream out is as thick as the stream in, and the level stays."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-bath-with-tap-and-drain", "source": "figs/P10/p10-10-stock.py", "function": "bath", "labels": ["fig:mkn-bath"], "sha256": "f7229b1bc6dcd52a601b1e1f693f2f1d0391aa847cabe35b78509d58bd03c40c", "kind": "drawing", "alt": "Three tubs with the same stream from the tap. In the first the water is low and a thin stream leaves, so the level climbs. In the second it is higher and more leaves. In the third the stream out is as thick as the stream in, and the level stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

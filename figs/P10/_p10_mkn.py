@@ -33,16 +33,16 @@ assert abs(float(daughter(24)) - 0.6884) < 1e-4 and abs(float(daughter(TOP)) / f
 
 
 def washed(times, end, n=60):
-    """Points (t, activity) of the daughter from 0 to `end` with a wash at each of the times. At a wash the curve falls to zero."""
-    xs, ys, before = [], [], 0.0
+    """The daughter from 0 to `end` with a wash at each of the times: one list of points (ts, activities) from wash to wash. Each ends with the fall to zero."""
+    parts, before = [], 0.0
     for stop in [*times, end]:
         if stop <= before:
             continue
         t = np.linspace(before, stop, n)
-        xs += list(t)
-        ys += list(daughter(t - before, float(mother(before))))
+        y = daughter(t - before, float(mother(before)))
+        parts.append(([*t, stop], [*y, 0.0]) if stop < end else (list(t), list(y)))
         before = stop
-    return xs, ys
+    return parts
 
 
 def proton(c, x, y, r=0.13):

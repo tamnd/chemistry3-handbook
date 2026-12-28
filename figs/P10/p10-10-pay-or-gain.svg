@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.66pt" height="234.07pt" viewBox="0 0 376.66 234.07">
 <!-- figure p10-10-pay-or-gain from figs/P10/p10-10-reactions.py, function pay; fig:mkn-pay -->
-<metadata id="m3-figure">{"name": "p10-10-pay-or-gain", "source": "figs/P10/p10-10-reactions.py", "function": "pay", "labels": ["fig:mkn-pay"], "sha256": "de92ae4647bb0435aece8ca5e9ca880720046dcd24a9bdf3393e0e975e329f3b", "kind": "graph", "alt": "Five steps from a common level. Aluminium-27 and alpha to silicon-30 and a proton goes down by 2.37 MeV, nitrogen-14 and a neutron to carbon-14 and a proton goes down by 0.63. Nitrogen-14 and alpha to oxygen-17 goes up by 1.19, oxygen-16 and a neutron to carbon-13 goes up by 2.22, and aluminium-27 and alpha to phosphorus-30 goes up by 2.64."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-pay-or-gain", "source": "figs/P10/p10-10-reactions.py", "function": "pay", "labels": ["fig:mkn-pay"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "graph", "alt": "Five steps from a common level. Aluminium-27 and alpha to silicon-30 and a proton goes down by 2.37 MeV, nitrogen-14 and a neutron to carbon-14 and a proton goes down by 0.63. Nitrogen-14 and alpha to oxygen-17 goes up by 1.19, oxygen-16 and a neutron to carbon-13 goes up by 2.22, and aluminium-27 and alpha to phosphorus-30 goes up by 2.64."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

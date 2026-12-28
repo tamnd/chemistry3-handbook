@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.53pt" height="198.07pt" viewBox="0 0 359.53 198.07">
 <!-- figure p10-10-a-chemists-proof from figs/P10/p10-10-reactions.py, function proof; fig:mkn-proof -->
-<metadata id="m3-figure">{"name": "p10-10-a-chemists-proof", "source": "figs/P10/p10-10-reactions.py", "function": "proof", "labels": ["fig:mkn-proof"], "sha256": "de92ae4647bb0435aece8ca5e9ca880720046dcd24a9bdf3393e0e975e329f3b", "kind": "drawing", "alt": "Left a sheet with many grey aluminium atoms and three orange active atoms. Two arrows lead to two fields. The gas, above, holds hydrogen molecules and the three orange atoms, and it is marked active. The liquid, below, holds the grey atoms and is marked silent."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-a-chemists-proof", "source": "figs/P10/p10-10-reactions.py", "function": "proof", "labels": ["fig:mkn-proof"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "drawing", "alt": "Left a sheet with many grey aluminium atoms and three orange active atoms. Two arrows lead to two fields. The gas, above, holds hydrogen molecules and the three orange atoms, and it is marked active. The liquid, below, holds the grey atoms and is marked silent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

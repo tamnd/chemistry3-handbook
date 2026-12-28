@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p10-10-up-to-the-limit from figs/P10/p10-10-stock.py, function limit; fig:mkn-limit -->
-<metadata id="m3-figure">{"name": "p10-10-up-to-the-limit", "source": "figs/P10/p10-10-stock.py", "function": "limit", "labels": ["fig:mkn-limit"], "sha256": "0d2d8703430bca152c7ceda4688dd616a3fd0cc87c97e38969c7d85a7d535bc1", "kind": "graph", "alt": "The stock as a part of the limit against time in half-lives. The curve reaches 50 percent after one half-life, 75 after two, 87.5 after three and 93.75 after four, and comes near the line at 100. A dashed straight line, for a stock of which nothing decays, passes 100 percent at 1.44 half-lives."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-up-to-the-limit", "source": "figs/P10/p10-10-stock.py", "function": "limit", "labels": ["fig:mkn-limit"], "sha256": "f7229b1bc6dcd52a601b1e1f693f2f1d0391aa847cabe35b78509d58bd03c40c", "kind": "graph", "alt": "The stock as a part of the limit against time in half-lives. The curve reaches 50 percent after one half-life, 75 after two, 87.5 after three and 93.75 after four, and comes near the line at 100. A dashed straight line, for a stock of which nothing decays, passes 100 percent at 1.44 half-lives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

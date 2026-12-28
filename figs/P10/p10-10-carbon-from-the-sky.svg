@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.07pt" height="248.47pt" viewBox="0 0 371.07 248.47">
 <!-- figure p10-10-carbon-from-the-sky from figs/P10/p10-10-stock.py, function sky; fig:mkn-sky -->
-<metadata id="m3-figure">{"name": "p10-10-carbon-from-the-sky", "source": "figs/P10/p10-10-stock.py", "function": "sky", "labels": ["fig:mkn-sky"], "sha256": "0d2d8703430bca152c7ceda4688dd616a3fd0cc87c97e38969c7d85a7d535bc1", "kind": "story", "alt": "Four steps from above to below. A fast particle from space breaks a nucleus high in the air and a neutron comes free. The neutron meets nitrogen-14, a proton leaves, and carbon-14 stays. The carbon-14 joins two oxygen atoms and becomes carbon dioxide. A plant on the ground takes it up."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-carbon-from-the-sky", "source": "figs/P10/p10-10-stock.py", "function": "sky", "labels": ["fig:mkn-sky"], "sha256": "f7229b1bc6dcd52a601b1e1f693f2f1d0391aa847cabe35b78509d58bd03c40c", "kind": "story", "alt": "Four steps from above to below. A fast particle from space breaks a nucleus high in the air and a neutron comes free. The neutron meets nitrogen-14, a proton leaves, and carbon-14 stays. The carbon-14 joins two oxygen atoms and becomes carbon dioxide. A plant on the ground takes it up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

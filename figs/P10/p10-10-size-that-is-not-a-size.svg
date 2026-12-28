@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p10-10-size-that-is-not-a-size from figs/P10/p10-10-reactions.py, function size; fig:mkn-size -->
-<metadata id="m3-figure">{"name": "p10-10-size-that-is-not-a-size", "source": "figs/P10/p10-10-reactions.py", "function": "size", "labels": ["fig:mkn-size"], "sha256": "de92ae4647bb0435aece8ca5e9ca880720046dcd24a9bdf3393e0e975e329f3b", "kind": "graph", "alt": "Two rows. For a neutron the apparent disc is large at low speed and shrinks to the grey true disc, and its curve falls. For a particle with positive charge the disc is hardly there at low speed and grows when it is fast, and its curve rises. A grey line in both graphs is the area of the true disc."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-size-that-is-not-a-size", "source": "figs/P10/p10-10-reactions.py", "function": "size", "labels": ["fig:mkn-size"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "graph", "alt": "Two rows. For a neutron the apparent disc is large at low speed and shrinks to the grey true disc, and its curve falls. For a particle with positive charge the disc is hardly there at low speed and grows when it is fast, and its curve rises. A grey line in both graphs is the area of the true disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

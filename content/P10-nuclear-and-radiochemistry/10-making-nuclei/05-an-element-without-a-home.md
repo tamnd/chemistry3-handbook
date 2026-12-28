@@ -64,7 +64,7 @@ The gamma ray must do two things that go against each other. It must come out of
 Which share passes 10 cm of water, and which share passes 1 mm of lead, for photons of different energy. At 140 keV a fair share passes the water, and little passes the lead. Computed from the table of attenuation in [@nistattenuation2026], for photons that go straight through.
 :::
 
-Through 10 cm of water pass 21 percent of the photons of 140.5 keV without a hit. Of the 511 keV of a positron 38 percent do. That sounds better. But take 1 mm of lead: 6.8 percent pass at 140.5 keV, and 84 percent at 511 keV. A camera needs a plate with holes that sorts the photons by their direction. At 140 keV thin walls between the holes are enough. At 511 keV one needs another idea, and Chapter 13 has it.
+Through 10 cm of water pass 22 percent of the photons of 140.5 keV without a hit. Of the 511 keV of a positron 38 percent do. That sounds better. But take 1 mm of lead: 6.8 percent pass at 140.5 keV, and 84 percent at 511 keV. A camera needs a plate with holes that sorts the photons by their direction. At 140 keV thin walls between the holes are enough. At 511 keV one needs another idea, and Chapter 13 has it.
 
 A half-thickness belongs to these numbers: 4.5 cm of water or 0.26 mm of lead let half of them through. *Half still comes through.* This is a sentence about a camera, and it is no advice on protection.
 

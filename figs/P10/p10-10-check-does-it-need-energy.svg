@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure p10-10-check-does-it-need-energy from figs/P10/p10-10-reactions.py, function need; fig:mkn-check-energy -->
-<metadata id="m3-figure">{"name": "p10-10-check-does-it-need-energy", "source": "figs/P10/p10-10-reactions.py", "function": "need", "labels": ["fig:mkn-check-energy"], "sha256": "de92ae4647bb0435aece8ca5e9ca880720046dcd24a9bdf3393e0e975e329f3b", "kind": "drawing", "alt": "Two rows with the masses before and after. A: oxygen-16 and a neutron, 17.003580, become carbon-13 and an alpha particle, 17.005958. B: nitrogen-14 and a neutron, 15.011739, become carbon-14 and a proton, 15.011067."}</metadata>
+<metadata id="m3-figure">{"name": "p10-10-check-does-it-need-energy", "source": "figs/P10/p10-10-reactions.py", "function": "need", "labels": ["fig:mkn-check-energy"], "sha256": "66a86c90dbb8838977f72aaa0f4293143bd66cf026c78c5cd7b50387bffba5c4", "kind": "drawing", "alt": "Two rows with the masses before and after. A: oxygen-16 and a neutron, 17.003580, become carbon-13 and an alpha particle, 17.005958. B: nitrogen-14 and a neutron, 15.011739, become carbon-14 and a proton, 15.011067."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
