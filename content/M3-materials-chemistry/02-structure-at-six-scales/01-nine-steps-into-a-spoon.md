@@ -40,7 +40,7 @@ Look where light stands on this line. Red light has a wavelength of about 0.65 �
 *From the density.* Iron has 7.874 g/cm³ [@swanson1955]. The spoon weighs $5 \times 7.874 = 39.4$ g. One mole of iron is 55.85 g, so this is 0.705 mol, or $0.705 \times 6.022\times10^{23} = 4.2\times10^{23}$ atoms.
 
 *From the cell.* The cell is a cube with an edge of 286.6 pm [@swanson1955], and two atoms belong to it. In 5 cm³ there are
-$$ \frac{\qty{5e-6}{m^3}}{(\qty{286.6e-12}{m})^3} = 2.1\times10^{23} \ \text{cells}, $$
+$$ \frac{\qty{5e-6}{m^3}}{(\qty{286.6e-12}{m})^3} = \qty{2.1e23}{} \ \text{cells}, $$
 and twice as many atoms.
 
 *Look back.* Both ways give one number, as they should. Nobody can think of $4.2\times10^{23}$ things. So it is good that nature has put a step between.

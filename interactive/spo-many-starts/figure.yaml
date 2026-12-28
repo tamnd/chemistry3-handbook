@@ -28,10 +28,10 @@ say:
     vi: "Mỗi tinh thể lớn lên một mình. Không tinh thể nào biết hướng của tinh thể khác."
   touch:
     en: "Neighbours touch. Neither gives way, so a border stays where they meet."
-    vi: "Các tinh thể gần nhau đã chạm nhau. Không bên nào nhường, nên chỗ gặp nhau để lại một biên hạt."
+    vi: "Những hàng xóm đã chạm nhau. Không bên nào nhường, nên chỗ gặp nhau để lại một biên giới."
   solid:
     en: "No liquid is left. Each start has become one grain, and its neighbours gave it its shape."
-    vi: "Không còn chất lỏng. Mỗi mầm đã thành một hạt, và hình dạng của hạt là do các hạt bên cạnh để lại."
+    vi: "Không còn chất lỏng. Mỗi mầm đã thành một hạt, và hình dạng của hạt là do các hàng xóm chừa lại."
 # A second calculation: the same areas from the Python program of figs/M3/_micro.py.
 checks:
   - in: {starts: 12, time: 0}
