@@ -1,0 +1,6 @@
+"larger grains": "hạt lớn hơn"
+"smaller grains": "hạt nhỏ hơn"
+"height / µm": "độ cao / µm"
+"logarithm of (grains / grains at 5 µm)": "logarit của (số hạt / số hạt ở 5 µm)"
+"factor, 20 °C": "thừa số, 20 °C"
+"The logarithm of the number of grains, set to zero at the lowest height, against the height from 5 to 105 micrometres. The larger grains fall steeply to minus 2.1 at 95 micrometres. The smaller grains fall slowly to minus 0.69 at 105 micrometres. A dashed line of the factor lies a little above each series.": "Logarit của số hạt, đặt bằng không ở độ cao thấp nhất, theo độ cao từ 5 đến 105 micrômét. Các hạt lớn hơn giảm dốc đến âm 2,1 ở 95 micrômét. Các hạt nhỏ hơn giảm chậm đến âm 0,69 ở 105 micrômét. Ngay phía trên mỗi loạt có một đường đứt của thừa số."
