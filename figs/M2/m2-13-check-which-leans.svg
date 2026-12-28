@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m2-13-check-which-leans from figs/M2/m2-13-frames.py, function which; fig:pvk-check-which-leans -->
-<metadata id="m3-figure">{"name": "m2-13-check-which-leans", "source": "figs/M2/m2-13-frames.py", "function": "which", "labels": ["fig:pvk-check-which-leans"], "sha256": "3d0e661c917169f1ecb0ee7e5e627c543ab8d794230bb72d57f675b16426af35", "kind": "drawing", "alt": "A table with three solids. Strontium zirconate: A 144 picometres, B 72. Calcium stannate: A 134, B 69. Barium zirconate: A 161, B 72. The columns for the factor and for the lean are empty."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-check-which-leans", "source": "figs/M2/m2-13-frames.py", "function": "which", "labels": ["fig:pvk-check-which-leans"], "sha256": "5f54aa18af239918eb3ba9c5f2abccdd693ecf19e8ee79b52bf610d96da7cb1b", "kind": "drawing", "alt": "A table with three solids. Strontium zirconate: A 144 picometres, B 72. Calcium stannate: A 134, B 69. Barium zirconate: A 161, B 72. The columns for the factor and for the lean are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

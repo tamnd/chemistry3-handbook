@@ -10,7 +10,7 @@ Can you turn *one* octahedron in a frame and leave its neighbours in peace? Try 
 Nine squares that hold each other at the corners. Left: straight. Right: each square is turned by 12 degrees, its neighbours the other way. The letters show what you measure at one hole.
 :::
 
-::: lab lab:pvk-squares-that-lean (Squares that lean) {kind=home kit=models,measuring adult=true materials="paper 3 pieces, scissors 1 piece, sticky-tape 1 piece"}
+::: lab lab:pvk-squares-that-lean (Squares that lean) {kind=home kit=models,measuring,kitchen adult=true materials="paper 3 pieces, scissors 1 piece, sticky-tape 1 piece"}
 
 An hour is enough. You need three sheets of thick paper, a ruler, a pencil, sticky tape and scissors with blunt ends.
 
@@ -19,7 +19,9 @@ An hour is enough. You need three sheets of thick paper, a ruler, a pencil, stic
 - **Scissors.** An adult cuts the squares for a child. Nobody walks with open scissors. After the cutting they lie closed on the table.
 - **Tape.** It goes on paper and never on skin. Loose bits go into the waste bin at once, so that no small child puts one into its mouth.
 - **Magnets.** This chapter speaks of magnets, and this lab has none. Children who swallowed several small strong magnets were badly hurt, and some died [@wikipedianeodymiummagnet2026]. Do not add any.
+- **Wear:** safety glasses are not needed, because nothing is heated, thrown or broken.
 - **Throw away:** the net goes to the waste paper.
+- **Help.** If somebody has cut a finger, wash it with clean water and press a clean cloth on it. If a cut does not stop bleeding, or if somebody chokes, call the emergency number of your country. If a child has swallowed something that is not food, call the poison centre. Write both numbers here before you start: ______
 
 :::
 

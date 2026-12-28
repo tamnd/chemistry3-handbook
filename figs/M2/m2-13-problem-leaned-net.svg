@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m2-13-problem-leaned-net from figs/M2/m2-13-end.py, function leaned; fig:pvk-problem-leaned-net -->
-<metadata id="m3-figure">{"name": "m2-13-problem-leaned-net", "source": "figs/M2/m2-13-end.py", "function": "leaned", "labels": ["fig:pvk-problem-leaned-net"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "structure", "alt": "Four squares that hold each other at the corners, with a hole between them. Left: straight, the hole is a square with the side s. Right: the squares are turned by the angle theta, their neighbours the other way, and the hole is a narrow rhombus with the same side s."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-problem-leaned-net", "source": "figs/M2/m2-13-end.py", "function": "leaned", "labels": ["fig:pvk-problem-leaned-net"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "structure", "alt": "Four squares that hold each other at the corners, with a hole between them. Left: straight, the hole is a square with the side s. Right: the squares are turned by the angle theta, their neighbours the other way, and the hole is a narrow rhombus with the same side s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

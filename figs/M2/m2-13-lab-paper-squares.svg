@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure m2-13-lab-paper-squares from figs/M2/m2-13-end.py, function lab; fig:pvk-lab-paper-squares -->
-<metadata id="m3-figure">{"name": "m2-13-lab-paper-squares", "source": "figs/M2/m2-13-end.py", "function": "lab", "labels": ["fig:pvk-lab-paper-squares"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "drawing", "alt": "Two nets of nine paper squares that stand on their tips and are joined with tape at the corners. Left: straight, with a square hole and equal diagonals p and q. Right: leaned by 12 degrees, the hole is a rhombus with a short diagonal p and a long diagonal q. Below each net the distance w from the middle of the first to the middle of the third square."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-lab-paper-squares", "source": "figs/M2/m2-13-end.py", "function": "lab", "labels": ["fig:pvk-lab-paper-squares"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "drawing", "alt": "Two nets of nine paper squares that stand on their tips and are joined with tape at the corners. Left: straight, with a square hole and equal diagonals p and q. Right: leaned by 12 degrees, the hole is a rhombus with a short diagonal p and a long diagonal q. Below each net the distance w from the middle of the first to the middle of the third square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

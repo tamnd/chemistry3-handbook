@@ -16,7 +16,7 @@ What do they have in common? Not the elements. It is one *frame*: octahedra that
 Strontium titanate in three views. What you see: a clear, cut stone. The particles: octahedra of oxygen around titanium, and a strontium ion in the hole. The symbols: the formula, the edge of the cell and the place of each ion [@cod9006864].
 :::
 
-In a textbook this frame is a perfect cube. Strontium titanate at room temperature is really like this. But look at the first member of the family, the one that gave the name. Its cell is no cube. Barium titanate at room temperature is no cube, and the mineral deep in the Earth is none. In a list of all known perovskites, fewer than one in ten is a cube [@bartel2019].
+In a textbook this frame is a perfect cube. Strontium titanate at room temperature is such a cube. But look at the first member of the family, the one that gave the name. Its cell is no cube. Barium titanate at room temperature is no cube, and the mineral deep in the Earth is none. In a list of all known perovskites, fewer than one in ten is a cube [@bartel2019].
 
 *So why is nearly none of them a perfect cube?* This is the question of the chapter. The answer is a matter of a few picometres. If the big ion is too small for its hole, the octahedra lean over. If it is large, the ion inside the octahedron has room to move. The first gives crystals with bent links, the second gives crystals that carry a voltage.
 
@@ -44,7 +44,7 @@ The answers: three of the six, and so MX₃. The middle of an edge is at $a/\sqr
 
 > **Linked polyhedra.** One replaces each metal ion by the body that its neighbours make. A corner that belongs to two octahedra counts half for each. So $6\cdot\frac12 = 3$ (@def:hol-linked-polyhedra, @sec:hol-count-shares).
 
-> **A radius has a number of neighbours.** The more neighbours an ion has, the longer the distances get (@sec:hol-company). All radii here are those of Shannon [@shannon1976; @shannonpymatgen2023], in pm.
+> **A radius depends on the count of neighbours.** The more neighbours an ion has, the longer the distances get (@sec:hol-company). All radii here are those of Shannon [@shannon1976; @shannonpymatgen2023], in pm.
 
 > **High spin.** Fe³⁺ has five d electrons. In an oxide they fill the five d orbitals one by one, all with the same spin. Fe²⁺ has six, and the sixth must pair (@def:spn-high-low).
 

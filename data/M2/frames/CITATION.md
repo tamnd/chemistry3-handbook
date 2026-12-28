@@ -34,7 +34,7 @@ The authors of the papers measured the edges of the cells and the places of the 
 
 ## Uncertainty
 
-- The two records of barium titanate differ by 12 pm in the shortest distance from titanium to oxygen. The first gives the place of titanium with an error of 0.005 of the edge, which is 2 pm.
+- The two records of barium titanate differ by 12 pm in the shortest distance from titanium to oxygen. The first gives the place of titanium with an error of 0.005 of the edge, which is 2 pm, and those of the oxide ions with an error of 0.013, which is 5 pm.
 - The record 2100858 lists no symmetry operations. `fetch.py` has the eight operations of its group, P 4 m m.
 - The paper of 1983 prints the formula MgFe2O4 in two rows of its table with different values and orders, so it is left out here. It prints MgV2O4 a second time among the spinels with a charge of 4, where the formula must be a slip. The row among the spinels with charges 2 and 3 is used.
 - In that table normal means that less than two thirds of a small place are held by the ion with charge 3, and inverse means more.

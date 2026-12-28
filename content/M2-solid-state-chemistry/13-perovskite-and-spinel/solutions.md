@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:titanium-off-centre
 1. Only drawing 2. In drawing 1 the ion sits in the middle. In drawing 3 the frame leans, and the ion is still in the middle of its octahedron, so each B ion is a centre. The rule: a crystal with a centre has no moment.
 2. No. Above 120 °C it is a cube without a moment. When it cools again, it chooses anew, and different regions choose different ways.
-3. The titanium ion stays in the middle of its octahedron. For each oxide ion there is one on the other side at the same distance. The lean alone does not take the centre away.
+3. The titanium ion stays in the middle of its octahedron. For each oxide ion there is one on the other side at the same distance. The lean by itself does not take the centre away.
 :::
 
 ::: answer chk:spinel-two-kinds-of-places

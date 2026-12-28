@@ -66,7 +66,7 @@ $$ s_0 = \pm\sqrt{\frac{A}{2B}} . $$
 Now lay a voltage on the crystal. The field pulls titanium in one direction and oxygen in the other. If the voltage is weak, titanium stays in its bottom. If it is strong enough, all the titanium ions of a region go over the hill, and the moment points the other way. Take the voltage off, and they stay there.
 
 ::: definition def:pvk-ferroelectric (Ferroelectric) {lean="none: a definition, with nothing to prove"}
-A solid shows [[ferroelectricity]] if it has an electric moment without a voltage, and if a voltage can turn this moment around. The moment of one cubic metre is the **polarization** $P$, in C/m². It is the charge on one square metre of the face.
+A solid shows **ferroelectricity** if it has an electric moment without a voltage, and if a voltage can turn this moment around. The moment of one cubic metre is the *polarization* $P$, in C/m². It is the charge on one square metre of the face.
 :::
 
 ::: figure fig:pvk-loop-of-a-switch {fig=m2-13-loop-of-a-switch width=1}
@@ -98,7 +98,7 @@ This is a good crystal for learning caution. Three equal edges do not make a cub
 
 ## Why titanium and not zirconium? {#sec:pvk-why-titanium}
 
-Free space alone is not enough. Barium zirconate, $\ce{BaZrO3}$, has a factor of 1.00. Barium stannate, $\ce{BaSnO3}$, has 1.02. Let us not ask only about size. Ask what titanium *gains* when it goes to one wall.
+Free space is not enough. Barium zirconate, $\ce{BaZrO3}$, has a factor of 1.00. Barium stannate, $\ce{BaSnO3}$, has 1.02. Let us not ask only about size. Ask what titanium *gains* when it goes to one wall.
 
 Ti⁴⁺ has no d electrons. Its five d orbitals are empty, and they lie not far above the filled p orbitals of oxygen. In the middle of the octahedron, symmetry keeps them apart. When titanium moves, they can mix. The filled level goes down, the empty one goes up, and only the lower one holds electrons (@fig:pvk-electrons-help-the-shift). So the crystal wins energy. You have met this twice: a chain of atoms that pairs up by itself (@sec:rtb-by-itself), and the two levels that help each other (@der:brk-two-levels).
 

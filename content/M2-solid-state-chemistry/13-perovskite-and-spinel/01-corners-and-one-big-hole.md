@@ -36,7 +36,7 @@ $$ 2+4+3\cdot(-2) = 0 . $$
 This is strontium titanate, $\ce{SrTiO3}$. Its cube has the edge 390.53 pm [@cod9006864]. The strontium ion has twelve oxide ions at $390.53/\sqrt2 = 276.1$ pm (@fig:pvk-twelve-around-one), and titanium has six at 195.3 pm.
 
 ::: definition def:pvk-perovskite (Perovskite structure) {lean="none: a definition, with nothing to prove"}
-A solid ABX₃ has the [[perovskite-structure]] if its B ions sit in octahedra of X that share all their corners, each with one neighbour, and its A ions sit in the large rooms between eight octahedra. In the *ideal* form the cell is a cube, A has twelve neighbours at the same distance, and each link B–X–B is straight.
+A solid ABX₃ has the **perovskite structure** if its B ions sit in octahedra of X that share all their corners, each with one neighbour, and its A ions sit in the large rooms between eight octahedra. In the *ideal* form the cell is a cube, A has twelve neighbours at the same distance, and each link B-X-B is straight.
 :::
 
 Read the definition once more. It does not ask for a cube. It asks for the *frame*. You will need this in a minute.

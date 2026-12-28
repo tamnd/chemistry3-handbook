@@ -9,7 +9,7 @@ Five ideas again. For the first one the many meanings of the name are to blame. 
 
 **Why it feels right.** The news uses the word in this way.
 
-**What is wrong.** It is a mineral, $\ce{CaTiO3}$, and it is the name of its *frame*. Hundreds of solids have the frame, and most of them do nothing in a solar cell (@def:pvk-perovskite).
+**What is wrong.** It is a mineral, $\ce{CaTiO3}$, and it is the name of its *frame*. Hundreds of solids have the frame, and most of them do nothing in a solar cell (@sec:pvk-moves-in).
 
 **Test yourself.** Somebody says that perovskite is poisonous. What do you ask? Which one? The ones with lead are, and strontium titanate has no lead in it.
 :::
@@ -19,7 +19,7 @@ Five ideas again. For the first one the many meanings of the name are to blame. 
 
 **Why it feels right.** Each book begins with the cube, and so did we.
 
-**What is wrong.** Fewer than one in ten of the known perovskites is a cube [@bartel2019] (@fig:pvk-error-cube-is-normal). The cube needs a factor near 1 and no wish of any ion to move. The lean is the rule.
+**What is wrong.** Fewer than one in ten of the known perovskites is a cube [@bartel2019] (@fig:pvk-error-cube-is-normal). The cube needs a factor near 1 and no wish of any ion to move. The lean is the rule (@sec:pvk-lean).
 
 **Test yourself.** Is a leaned crystal a bad crystal? No. All its cells lean in the same way. A fault is a place where the plan is broken. The lean *is* the plan.
 :::
@@ -43,7 +43,7 @@ What the books draw, and what is found. Each small square stands for one perovsk
 
 **Why it feels right.** It is so in a piece of iron, inside one region.
 
-**What is wrong.** All in one direction would give 14 magnetons for a formula. About 4 are measured. The two groups point against each other (@ex:pvk-moment).
+**What is wrong.** All in one direction would give 14 magnetons for a formula. About 4 are measured. The two groups point against each other (@sec:pvk-two-sides).
 
 **Test yourself.** Can a solid full of single electrons lift no nail? Yes. In manganese oxide the two groups are equal.
 :::

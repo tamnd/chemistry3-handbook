@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.21pt" height="198.07pt" viewBox="0 0 253.21 198.07">
 <!-- figure m2-13-loop-of-a-switch from figs/M2/m2-13-shift.py, function loop; fig:pvk-loop-of-a-switch -->
-<metadata id="m3-figure">{"name": "m2-13-loop-of-a-switch", "source": "figs/M2/m2-13-shift.py", "function": "loop", "labels": ["fig:pvk-loop-of-a-switch"], "sha256": "d41df9c2c8cbc3e854e97ce2d2bc96c7bda8241d684269718f52d3651ba9cba0", "kind": "graph", "alt": "A closed loop in a cross of two axes, the voltage to the right and the charge on the face upwards. The upper branch runs to the left and the lower branch to the right. At zero voltage the loop has two points, one with positive and one with negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-loop-of-a-switch", "source": "figs/M2/m2-13-shift.py", "function": "loop", "labels": ["fig:pvk-loop-of-a-switch"], "sha256": "a575f7f14c1dbd98c0dbdd274f2893cbd58c5a3732b5be2eb3d09785d0241b97", "kind": "graph", "alt": "A closed loop in a cross of two axes, the voltage to the right and the charge on the face upwards. The upper branch runs to the left and the lower branch to the right. At zero voltage the loop has two points, one with positive and one with negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

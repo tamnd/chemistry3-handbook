@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m2-13-corners-only from figs/M2/m2-13-frames.py, function corners; fig:pvk-corners-only -->
-<metadata id="m3-figure">{"name": "m2-13-corners-only", "source": "figs/M2/m2-13-frames.py", "function": "corners", "labels": ["fig:pvk-corners-only"], "sha256": "3d0e661c917169f1ecb0ee7e5e627c543ab8d794230bb72d57f675b16426af35", "kind": "structure", "alt": "Two drawings of rhenium trioxide. Left: eight octahedra at the corners of a cube, each touches its neighbours at corners only. Right: the front four are gone, and one sees an empty room in the middle, marked with a dashed ring, with red oxide ions on its walls."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-corners-only", "source": "figs/M2/m2-13-frames.py", "function": "corners", "labels": ["fig:pvk-corners-only"], "sha256": "5f54aa18af239918eb3ba9c5f2abccdd693ecf19e8ee79b52bf610d96da7cb1b", "kind": "structure", "alt": "Two drawings of rhenium trioxide. Left: eight octahedra at the corners of a cube, each touches its neighbours at corners only. Right: the front four are gone, and one sees an empty room in the middle, marked with a dashed ring, with red oxide ions on its walls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

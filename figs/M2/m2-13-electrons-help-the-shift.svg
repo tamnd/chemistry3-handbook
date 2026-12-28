@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure m2-13-electrons-help-the-shift from figs/M2/m2-13-shift.py, function electrons; fig:pvk-electrons-help-the-shift -->
-<metadata id="m3-figure">{"name": "m2-13-electrons-help-the-shift", "source": "figs/M2/m2-13-shift.py", "function": "electrons", "labels": ["fig:pvk-electrons-help-the-shift"], "sha256": "9ebe8f30b94a3e1ad8db65a74d41c54796811759fb65f3cdac7066c038d79848", "kind": "energy-profile", "alt": "Two diagrams of levels with a row of oxygen, titanium, oxygen below. Left: titanium in the middle, an empty level of titanium above a filled level of oxygen, not joined. Right: titanium near the right oxygen, the empty level has gone up and the filled level with two electrons has gone down. Broken lines join the levels before and after."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-electrons-help-the-shift", "source": "figs/M2/m2-13-shift.py", "function": "electrons", "labels": ["fig:pvk-electrons-help-the-shift"], "sha256": "a575f7f14c1dbd98c0dbdd274f2893cbd58c5a3732b5be2eb3d09785d0241b97", "kind": "energy-profile", "alt": "Two diagrams of levels with a row of oxygen, titanium, oxygen below. Left: titanium in the middle, an empty level of titanium above a filled level of oxygen, not joined. Right: titanium near the right oxygen, the empty level has gone up and the filled level with two electrons has gone down. Broken lines join the levels before and after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

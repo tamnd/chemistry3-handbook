@@ -28,7 +28,7 @@ $$ r_\mathrm{A}+r_\mathrm{X} = \sqrt2\,(r_\mathrm{B}+r_\mathrm{X}) . $$
 :::
 
 ::: definition def:pvk-tolerance (Tolerance factor) {lean="none: a definition; the division is derived above"}
-The [[tolerance-factor]] of Goldschmidt is
+The **tolerance factor** of Goldschmidt is
 $$ t_\mathrm{G} = \frac{r_\mathrm{A}+r_\mathrm{X}}{\sqrt2\,(r_\mathrm{B}+r_\mathrm{X})} . $$ {#eq:pvk-tolerance}
 It is 1 if both pairs of ions touch in the same cube. It is less than 1 if the A ion is too small for its room, and more than 1 if it is too large.
 :::
@@ -63,7 +63,7 @@ One floor of the frame from above, drawn for three sizes of the big ion. The oct
 :::
 
 ::: definition def:pvk-tilt (Tilt) {lean="none: a definition, with nothing to prove"}
-A **[[octahedral-tilt|tilt]]** is a turn of the octahedra in a frame, each against its neighbours, with the corners still shared. The angle B–X–B at a shared corner is 180° in the straight frame and smaller in a tilted one.
+A **tilt of octahedra** is a turn of the octahedra in a frame, each against its neighbours, with the corners still shared. The angle B-X-B at a shared corner is 180° in the straight frame and smaller in a tilted one.
 :::
 
 The lean costs nearly nothing for the octahedra, and the big ion gains. That is why it wins. How far must they go? You can compute it for the simplest lean, where all octahedra turn about one axis.
@@ -86,14 +86,14 @@ Put in $t_\mathrm{G} = 0.966$: $\sin2\theta = 0.134$, and $\theta = 3.8°$. So w
 
 ## Measured: calcium has eight friends {#sec:pvk-measured}
 
-Two researchers measured the places of all ions in calcium titanate [@cod1567488]. The cell is a box with the edges 537.89, 543.61 and 763.88 pm, and it holds four formula units. This alone says: no simple cube.
+Two researchers measured the places of all ions in calcium titanate [@cod1567488]. The cell is a box with the edges 537.89, 543.61 and 763.88 pm, and it holds four formula units. So it is no simple cube.
 
 ::: example ex:pvk-tilt (A lean in a list of distances)
 *The question.* What do the distances say about the shape of the frame?
 
 *From titanium:* two oxide ions each at 195.1, 195.3 and 196.1 pm. The octahedron is regular within half a percent. It has not been bent.
 
-*The link.* The angle Ti–O–Ti is 155.6° for one kind of oxygen and 156.0° for the other. In a straight frame it would be 180°. For a simple lean the link is $180°-2\theta$, so the lean is about 12° and not 4°.
+*The link.* The angle Ti-O-Ti is 155.6° for one kind of oxygen and 156.0° for the other. In a straight frame it would be 180°. For a simple lean the link is $180°-2\theta$, so the lean is about 12° and not 4°.
 
 *From calcium,* in pm:
 
@@ -159,6 +159,6 @@ For the check: three solids with their radii. The oxide ion has 140 pm.
 
 ::: check chk:when-the-big-ion-is-too-small
 1. Compute the factors of the three solids in @fig:pvk-check-which-leans. Which frame leans most, and which is nearly straight?
-2. In a perovskite the angle B–X–B is 164°. How large is the lean, if all octahedra turn about one axis?
+2. In a perovskite the angle B-X-B is 164°. How large is the lean, if all octahedra turn about one axis?
 3. A friend says: "Its factor is 0.99, so it must be a perovskite." What do you answer, and what do you ask about the B ion?
 :::

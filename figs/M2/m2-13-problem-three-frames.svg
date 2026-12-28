@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m2-13-problem-three-frames from figs/M2/m2-13-end.py, function three; fig:pvk-problem-three-frames -->
-<metadata id="m3-figure">{"name": "m2-13-problem-three-frames", "source": "figs/M2/m2-13-end.py", "function": "three", "labels": ["fig:pvk-problem-three-frames"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "structure", "alt": "Three frames of six octahedra from the side. 1: the small ball is in the middle of each. 2: in each octahedron it has moved up. 3: it has moved up in the first column, down in the second and up in the third."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-problem-three-frames", "source": "figs/M2/m2-13-end.py", "function": "three", "labels": ["fig:pvk-problem-three-frames"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "structure", "alt": "Three frames of nine octahedra from the side. 1: the small ball is in the middle of each. 2: in each octahedron it has moved up. 3: it has moved up in the first column, down in the second and up in the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

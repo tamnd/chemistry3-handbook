@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure m2-13-two-ways-to-draw-it from figs/M2/m2-13-frames.py, function two_ways; fig:pvk-two-ways-to-draw-it -->
-<metadata id="m3-figure">{"name": "m2-13-two-ways-to-draw-it", "source": "figs/M2/m2-13-frames.py", "function": "two_ways", "labels": ["fig:pvk-two-ways-to-draw-it"], "sha256": "3d0e661c917169f1ecb0ee7e5e627c543ab8d794230bb72d57f675b16426af35", "kind": "crystal", "alt": "Two cubes of one crystal. Left: small B ions at the corners, red X ions in the middle of the edges, the large A ion in the middle of the cube. Right: large A ions at the corners, red X ions in the middle of the faces, and the small B ion in the middle, inside an octahedron."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-two-ways-to-draw-it", "source": "figs/M2/m2-13-frames.py", "function": "two_ways", "labels": ["fig:pvk-two-ways-to-draw-it"], "sha256": "5f54aa18af239918eb3ba9c5f2abccdd693ecf19e8ee79b52bf610d96da7cb1b", "kind": "crystal", "alt": "Two cubes of one crystal. Left: small B ions at the corners, red X ions in the middle of the edges, the large A ion in the middle of the cube. Right: large A ions at the corners, red X ions in the middle of the faces, and the small B ion in the middle, inside an octahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

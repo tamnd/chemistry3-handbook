@@ -40,7 +40,7 @@ If you know I2, you may wonder about the number 4. There a complex with four sin
 Louis Néel explained this in 1948, and he gave the thing a name [@wikipediaferrimagnetism2026].
 
 ::: definition def:pvk-ferrimagnet (Ferrimagnet) {lean="none: a definition, with nothing to prove"}
-A solid shows [[ferrimagnetism]] if its moments form two groups that point against each other and are not equally strong. The difference is what one sees from outside.
+A solid shows **ferrimagnetism** if its moments form two groups that point against each other and are not equally strong. The difference is what one sees from outside.
 :::
 
 Compare the four kinds in @fig:pvk-magnets-of-four-kinds. In a piece of iron all moments point the same way. In manganese oxide, $\ce{MnO}$, two equal groups cancel at low temperature, and no nail is lifted, though each ion is a strong magnet. Magnetite stands between them. And above a certain temperature there is no order at all in any of them.

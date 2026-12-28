@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m2-13-error-cube-is-normal from figs/M2/m2-13-end.py, function wrong_cube; fig:pvk-error-cube-is-normal -->
-<metadata id="m3-figure">{"name": "m2-13-error-cube-is-normal", "source": "figs/M2/m2-13-end.py", "function": "wrong_cube", "labels": ["fig:pvk-error-cube-is-normal"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "drawing", "alt": "Left, under a cross: the cube of the books with large ions at the corners, oxide ions in the faces and a small ion in the middle. Right, under a hook: a hundred small squares, and only nine of them are coloured as cubes."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-error-cube-is-normal", "source": "figs/M2/m2-13-end.py", "function": "wrong_cube", "labels": ["fig:pvk-error-cube-is-normal"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "drawing", "alt": "Left, under a cross: the cube of the books with large ions at the corners, oxide ions in the faces and a small ion in the middle. Right, under a hook: a hundred small squares, and only nine of them are coloured as cubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

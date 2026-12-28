@@ -30,8 +30,8 @@ Some relatives hold lead, as in lead titanate and in the halides that people tes
 
 Do you see the pattern? The frame is always the same. The gift comes from the ion that one puts into it, and from a few picometres. Goldschmidt asked: does it fit? The better question may be: *how badly* does it fit, and what does the crystal do about it?
 
-::: note
-**Helen Megaw** (1907 to 2002) worked on the structure of barium titanate in 1945, and in 1957 her book *Ferroelectricity in Crystals* appeared. For the Festival of Britain in 1951 she gave designers pictures of crystals from X-ray work, and they made fabrics and other products from them. Some of the fabrics are kept in a museum in London. A perovskite has her name, *megawite*, $\ce{CaSnO3}$ [@wikipediahelenmegaw2026]. You compute its factor in the lab.
+::: note {for=history}
+Helen Megaw (1907 to 2002) worked on the structure of barium titanate in 1945, and in 1957 her book *Ferroelectricity in Crystals* appeared. For the Festival of Britain in 1951 she gave designers pictures of crystals from X-ray work, and they made fabrics and other products from them. Some of the fabrics are kept in a museum in London. A perovskite has her name, *megawite*, $\ce{CaSnO3}$ [@wikipediahelenmegaw2026]. You compute its factor in the lab.
 :::
 
 ::: check chk:one-frame-many-gifts

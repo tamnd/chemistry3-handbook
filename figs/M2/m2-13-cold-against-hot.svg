@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.45pt" height="190.87pt" viewBox="0 0 273.45 190.87">
 <!-- figure m2-13-cold-against-hot from figs/M2/m2-13-magnet.py, function cold; fig:pvk-cold-against-hot -->
-<metadata id="m3-figure">{"name": "m2-13-cold-against-hot", "source": "figs/M2/m2-13-magnet.py", "function": "cold", "labels": ["fig:pvk-cold-against-hot"], "sha256": "bdd8d368a861a0fc71b791e135a3bd5e89818ea03a342fe7696eba3f31a8d9f1", "kind": "graph", "alt": "Three curves against the temperature. The group on the large places starts high and positive, the group on the small places starts negative, and their difference starts between them and positive. All three fall slowly at first, then faster, and meet at zero at the Curie temperature, 858 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-cold-against-hot", "source": "figs/M2/m2-13-magnet.py", "function": "cold", "labels": ["fig:pvk-cold-against-hot"], "sha256": "fd7f31c15aadf7170d583b4588c8cd26844898401b30687582f98349b44ecf66", "kind": "graph", "alt": "Three curves against the temperature. The group on the large places starts high and positive, the group on the small places starts negative, and their difference starts between them and positive. All three fall slowly at first, then faster, and meet at zero at the Curie temperature, 858 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

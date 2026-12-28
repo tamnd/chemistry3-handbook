@@ -10,7 +10,7 @@ Above: a frame with a room, and what happens if the guest is too small or too la
 
 - *A perovskite is a frame.* Octahedra BX₃ share all their corners, and A sits in the room between eight of them (@def:pvk-perovskite). It has twelve neighbours in the ideal form.
 - *It is also a stack.* A and X make a cubic close packing, and B fills a quarter of the large holes (@sec:pvk-moves-in).
-- *One edge, two distances.* B–X and A–X must agree in one cube. The tolerance factor says how well (@def:pvk-tolerance).
+- *One edge, two distances.* B-X and A-X must agree in one cube. The tolerance factor says how well (@def:pvk-tolerance).
 - *If A is too small, the frame leans.* The octahedra keep their shape, only the links bend (@def:pvk-tilt). In calcium titanate the link has 156°, and eight of twelve neighbours are near.
 - *The cube is rare.* Fewer than one in ten perovskites is one.
 - *The factor is a guess with a known quality:* right for 74 percent of 576 solids, for 83 percent of the oxides and for 33 percent of the iodides (@sec:pvk-how-good).

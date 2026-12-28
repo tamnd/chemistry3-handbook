@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure m2-13-summary-two-families from figs/M2/m2-13-end.py, function summary; fig:pvk-summary-two-families -->
-<metadata id="m3-figure">{"name": "m2-13-summary-two-families", "source": "figs/M2/m2-13-end.py", "function": "summary", "labels": ["fig:pvk-summary-two-families"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "drawing", "alt": "Five panels. Above: nine octahedra from above with ions that fit; nine leaned octahedra with smaller ions; one octahedron with the small ion shifted up. Below: a small place with four oxide ions beside a large place with six; and two groups of arrows, five short ones down and nine up, with four left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-summary-two-families", "source": "figs/M2/m2-13-end.py", "function": "summary", "labels": ["fig:pvk-summary-two-families"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "drawing", "alt": "Five panels. Above: nine octahedra from above with ions that fit; nine leaned octahedra with smaller ions; one octahedron with the small ion shifted up. Below: a small place with four oxide ions beside a large place with six; and two groups of arrows, five short ones down and nine up, with four left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

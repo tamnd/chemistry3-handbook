@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m2-13-distances-of-calcium from figs/M2/m2-13-fit.py, function calcium; fig:pvk-distances-of-calcium -->
-<metadata id="m3-figure">{"name": "m2-13-distances-of-calcium", "source": "figs/M2/m2-13-fit.py", "function": "calcium", "labels": ["fig:pvk-distances-of-calcium"], "sha256": "2474dfd4479579f2f276f194d4f0733e0f11c1b7010734ebf5e26317f03ae4af", "kind": "graph", "alt": "Two number lines from 225 to 335 picometres. Above, the straight cube: one tall mark at 276.5 with the number 12. Below, the measured crystal: marks at 235.3, 237.2, 247.0, 261.1 and 266.8 for eight near oxide ions, a gap, and marks at 303.7, 305.7 and 323.9 for four far ones."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-distances-of-calcium", "source": "figs/M2/m2-13-fit.py", "function": "calcium", "labels": ["fig:pvk-distances-of-calcium"], "sha256": "d340c884746f89fcf97f841a9ef922530de7f1ad7ac26048774a07d43804b86e", "kind": "graph", "alt": "Two number lines from 225 to 335 picometres. Above, the straight cube: one tall mark at 276.5 with the number 12. Below, the measured crystal: marks at 235.3, 237.2, 247.0, 261.1 and 266.8 for eight near oxide ions, a gap, and marks at 303.7, 305.7 and 323.9 for four far ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m2-13-arrows-of-magnetite from figs/M2/m2-13-magnet.py, function arrows; fig:pvk-arrows-of-magnetite -->
-<metadata id="m3-figure">{"name": "m2-13-arrows-of-magnetite", "source": "figs/M2/m2-13-magnet.py", "function": "arrows", "labels": ["fig:pvk-arrows-of-magnetite"], "sha256": "bdd8d368a861a0fc71b791e135a3bd5e89818ea03a342fe7696eba3f31a8d9f1", "kind": "drawing", "alt": "Three fields and a sum. Small place: an iron ion with the charge 3 plus and five arrows down. Large places: an iron ion with the charge 3 plus and five arrows up, and an iron ion with the charge 2 plus and four arrows up. The sum on the right: four arrows up."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-arrows-of-magnetite", "source": "figs/M2/m2-13-magnet.py", "function": "arrows", "labels": ["fig:pvk-arrows-of-magnetite"], "sha256": "fd7f31c15aadf7170d583b4588c8cd26844898401b30687582f98349b44ecf66", "kind": "drawing", "alt": "Three fields and a sum. Small place: an iron ion with the charge 3 plus and five arrows down. Large places: an iron ion with the charge 3 plus and five arrows up, and an iron ion with the charge 2 plus and four arrows up. The sum on the right: four arrows up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.03pt" height="237.13pt" viewBox="0 0 362.03 237.13">
 <!-- figure m2-13-four-forms-in-a-row from figs/M2/m2-13-shift.py, function forms; fig:pvk-four-forms-in-a-row -->
-<metadata id="m3-figure">{"name": "m2-13-four-forms-in-a-row", "source": "figs/M2/m2-13-shift.py", "function": "forms", "labels": ["fig:pvk-four-forms-in-a-row"], "sha256": "d41df9c2c8cbc3e854e97ce2d2bc96c7bda8241d684269718f52d3651ba9cba0", "kind": "graph", "alt": "A graph with the temperature in degrees Celsius to the right and the edges of the small cell in picometres upwards. At minus 173 degrees all three edges are 400.4. At minus 43 they are 398.4, 401.8 and 401.8. At 25 degrees they are 399.3, 399.3 and 403.7. At 140 degrees all are 401.0. Broken lines stand at minus 90, 5 and 120 degrees. Above, small cubes show titanium toward a corner, an edge, a face and in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-four-forms-in-a-row", "source": "figs/M2/m2-13-shift.py", "function": "forms", "labels": ["fig:pvk-four-forms-in-a-row"], "sha256": "a575f7f14c1dbd98c0dbdd274f2893cbd58c5a3732b5be2eb3d09785d0241b97", "kind": "graph", "alt": "A graph with the temperature in degrees Celsius to the right and the edges of the small cell in picometres upwards. At minus 173 degrees all three edges are 400.4. At minus 43 they are 398.4, 401.8 and 401.8. At 25 degrees they are 399.3, 399.3 and 403.7. At 140 degrees all are 401.0. Broken lines stand at minus 90, 5 and 120 degrees. Above, small cubes show titanium toward a corner, an edge, a face and in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

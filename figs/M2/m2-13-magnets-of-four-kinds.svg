@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m2-13-magnets-of-four-kinds from figs/M2/m2-13-magnet.py, function kinds; fig:pvk-magnets-of-four-kinds -->
-<metadata id="m3-figure">{"name": "m2-13-magnets-of-four-kinds", "source": "figs/M2/m2-13-magnet.py", "function": "kinds", "labels": ["fig:pvk-magnets-of-four-kinds"], "sha256": "bdd8d368a861a0fc71b791e135a3bd5e89818ea03a342fe7696eba3f31a8d9f1", "kind": "drawing", "alt": "Four rows of arrows. 1, ferromagnet, iron: all arrows up and of one length. 2, antiferromagnet, manganese oxide: up and down in turn, of one length. 3, ferrimagnet, magnetite: long arrows up and short arrows down in turn. 4, no order, hot: arrows in all directions. Rows 1 and 3 pull at a nail, rows 2 and 4 do not."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-magnets-of-four-kinds", "source": "figs/M2/m2-13-magnet.py", "function": "kinds", "labels": ["fig:pvk-magnets-of-four-kinds"], "sha256": "fd7f31c15aadf7170d583b4588c8cd26844898401b30687582f98349b44ecf66", "kind": "drawing", "alt": "Four rows of arrows. 1, ferromagnet, iron: all arrows up and of one length. 2, antiferromagnet, manganese oxide: up and down in turn, of one length. 3, ferrimagnet, magnetite: long arrows up and short arrows down in turn. 4, no order, hot: arrows in all directions. Rows 1 and 3 pull at a nail, rows 2 and 4 do not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

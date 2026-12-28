@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m2-13-twelve-around-one from figs/M2/m2-13-frames.py, function twelve; fig:pvk-twelve-around-one -->
-<metadata id="m3-figure">{"name": "m2-13-twelve-around-one", "source": "figs/M2/m2-13-frames.py", "function": "twelve", "labels": ["fig:pvk-twelve-around-one"], "sha256": "3d0e661c917169f1ecb0ee7e5e627c543ab8d794230bb72d57f675b16426af35", "kind": "structure", "alt": "Left: a strontium ion in the middle of a cube with twelve oxide ions on the middles of the twelve edges, joined by lines. Four are above, four at the same height and four below. Right: the same twelve as a body with triangles and squares."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-twelve-around-one", "source": "figs/M2/m2-13-frames.py", "function": "twelve", "labels": ["fig:pvk-twelve-around-one"], "sha256": "5f54aa18af239918eb3ba9c5f2abccdd693ecf19e8ee79b52bf610d96da7cb1b", "kind": "structure", "alt": "Left: a strontium ion in the middle of a cube with twelve oxide ions on the middles of the twelve edges, joined by lines. Four are above, four at the same height and four below. Right: the same twelve as a body with triangles and squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

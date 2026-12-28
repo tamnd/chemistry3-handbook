@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m2-13-shift-of-titanium from figs/M2/m2-13-shift.py, function shift; fig:pvk-shift-of-titanium -->
-<metadata id="m3-figure">{"name": "m2-13-shift-of-titanium", "source": "figs/M2/m2-13-shift.py", "function": "shift", "labels": ["fig:pvk-shift-of-titanium"], "sha256": "9ebe8f30b94a3e1ad8db65a74d41c54796811759fb65f3cdac7066c038d79848", "kind": "structure", "alt": "Two octahedra of red oxide ions with a small titanium ion. Left, hot: titanium in the middle, six distances of 200.5 picometres. Right, near room temperature: titanium has moved up, 187.2 to the upper oxide ion, 214.6 to the lower one and four times 200.4 to the sides."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-shift-of-titanium", "source": "figs/M2/m2-13-shift.py", "function": "shift", "labels": ["fig:pvk-shift-of-titanium"], "sha256": "a575f7f14c1dbd98c0dbdd274f2893cbd58c5a3732b5be2eb3d09785d0241b97", "kind": "structure", "alt": "Two octahedra of red oxide ions with a small titanium ion. Left, hot: titanium in the middle, six distances of 200.5 picometres. Right, near room temperature: titanium has moved up, 187.2 to the upper oxide ion, 214.6 to the lower one and four times 200.4 to the sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

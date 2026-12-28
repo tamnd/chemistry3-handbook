@@ -12,7 +12,7 @@ readout:
     label: {en: "Lean, degrees", vi: "Góc nghiêng, độ"}
     digits: 1
   - key: link
-    label: {en: "Angle B–X–B, degrees", vi: "Góc B–X–B, độ"}
+    label: {en: "Angle B-X-B, degrees", vi: "Góc B-X-B, độ"}
     digits: 1
   - key: near
     label: {en: "Four near oxide ions, pm", vi: "Bốn ion oxit gần, pm"}

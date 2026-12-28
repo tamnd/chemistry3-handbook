@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.9pt" height="198.07pt" viewBox="0 0 273.9 198.07">
 <!-- figure m2-13-problem-spinel-moments from figs/M2/m2-13-end.py, function zinc; fig:pvk-problem-spinel-moments -->
-<metadata id="m3-figure">{"name": "m2-13-problem-spinel-moments", "source": "figs/M2/m2-13-end.py", "function": "zinc", "labels": ["fig:pvk-problem-spinel-moments"], "sha256": "73884193baf9d68b47c384a46371f88df4b22aae47384844d1027658f69decd2", "kind": "graph", "alt": "A graph with the part x of zinc from 0 to 0.5 to the right and the moment of a kilogram upwards. The line of the rule rises from 96 to 165. The four measured dots are below it: 76.4 at 0, 97.1 at 0.1, 120.1 at 0.3 and 110.1 at 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-problem-spinel-moments", "source": "figs/M2/m2-13-end.py", "function": "zinc", "labels": ["fig:pvk-problem-spinel-moments"], "sha256": "d05c493d3e9fd453f7bcc8a862f435958da0cb603473b3e924a5bb2eb5a6d605", "kind": "graph", "alt": "A graph with the part x of zinc from 0 to 0.5 to the right and the moment of a kilogram upwards. The line of the rule rises from 96 to 165. The four measured dots are below it: 76.4 at 0, 97.1 at 0.1, 120.1 at 0.3 and 110.1 at 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

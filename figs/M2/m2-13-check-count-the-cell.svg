@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.26pt" height="190.87pt" viewBox="0 0 225.26 190.87">
 <!-- figure m2-13-check-count-the-cell from figs/M2/m2-13-frames.py, function count; fig:pvk-check-count-the-cell -->
-<metadata id="m3-figure">{"name": "m2-13-check-count-the-cell", "source": "figs/M2/m2-13-frames.py", "function": "count", "labels": ["fig:pvk-check-count-the-cell"], "sha256": "3d0e661c917169f1ecb0ee7e5e627c543ab8d794230bb72d57f675b16426af35", "kind": "crystal", "alt": "A cube with three kinds of ions. Place 1: violet balls at the eight corners. Place 2: green balls in the middle of the six faces. Place 3: a small yellow ball in the middle of the cube."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-check-count-the-cell", "source": "figs/M2/m2-13-frames.py", "function": "count", "labels": ["fig:pvk-check-count-the-cell"], "sha256": "5f54aa18af239918eb3ba9c5f2abccdd693ecf19e8ee79b52bf610d96da7cb1b", "kind": "crystal", "alt": "A cube with three kinds of ions. Place 1: violet balls at the eight corners. Place 2: green balls in the middle of the six faces. Place 3: a small yellow ball in the middle of the cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

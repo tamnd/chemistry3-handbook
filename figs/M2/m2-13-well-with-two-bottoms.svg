@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m2-13-well-with-two-bottoms from figs/M2/m2-13-shift.py, function well; fig:pvk-well-with-two-bottoms -->
-<metadata id="m3-figure">{"name": "m2-13-well-with-two-bottoms", "source": "figs/M2/m2-13-shift.py", "function": "well", "labels": ["fig:pvk-well-with-two-bottoms"], "sha256": "d41df9c2c8cbc3e854e97ce2d2bc96c7bda8241d684269718f52d3651ba9cba0", "kind": "graph", "alt": "Two curves of the energy against the shift of titanium. Left, hot: one bottom at zero with a ball in it. Right, cool: two bottoms of the same depth, one to the left and one to the right, with a hill at zero. A ball lies in the right bottom."}</metadata>
+<metadata id="m3-figure">{"name": "m2-13-well-with-two-bottoms", "source": "figs/M2/m2-13-shift.py", "function": "well", "labels": ["fig:pvk-well-with-two-bottoms"], "sha256": "a575f7f14c1dbd98c0dbdd274f2893cbd58c5a3732b5be2eb3d09785d0241b97", "kind": "graph", "alt": "Two curves of the energy against the shift of titanium. Left, hot: one bottom at zero with a ball in it. Right, cool: two bottoms of the same depth, one to the left and one to the right, with a hill at zero. A ball lies in the right bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
