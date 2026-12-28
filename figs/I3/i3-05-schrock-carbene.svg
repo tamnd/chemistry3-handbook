@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-05-schrock-carbene from figs/I3/i3-05-carbenes.py, function schrock; fig:mca-schrock -->
-<metadata id="m3-figure">{"name": "i3-05-schrock-carbene", "source": "figs/I3/i3-05-carbenes.py", "function": "schrock", "labels": ["fig:mca-schrock"], "sha256": "2e67c716cb0b7fbc7198ab56e2d6ac60bf5696f586bb6d6eaaff1025d2a112c2", "kind": "structure", "alt": "A tantalum atom with Cp in front and behind, a single line to CH3 with 237 pm and a double line to CH2 with 204 pm. Beside it two bars for the lengths, and the difference of 33 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-schrock-carbene", "source": "figs/I3/i3-05-carbenes.py", "function": "schrock", "labels": ["fig:mca-schrock"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "structure", "alt": "A tantalum atom with Cp in front and behind, a single line to CH3 with 237 pm and a double line to CH2 with 204 pm. Beside it two bars for the lengths, and the difference of 33 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

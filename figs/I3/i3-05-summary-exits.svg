@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i3-05-summary-exits from figs/I3/i3-05-tasks.py, function summary; fig:mca-summary -->
-<metadata id="m3-figure">{"name": "i3-05-summary-exits", "source": "figs/I3/i3-05-tasks.py", "function": "summary", "labels": ["fig:mca-summary"], "sha256": "22c3f8599834e3995ad65ec56dc75735e2a318c6418e60a08f5a795225a574fe", "kind": "drawing", "alt": "A table with three columns: the exit, what closes it, a witness. Beta hydrogen, as an alkene: no beta hydrogen, benzyl; no empty place, titanium with a neighbour with two hands; no common plane, a ring of platinum. Alpha hydrogen, as an alkane: only one large group, or none beside it. Breaking in the middle: a stronger bond."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-summary-exits", "source": "figs/I3/i3-05-tasks.py", "function": "summary", "labels": ["fig:mca-summary"], "sha256": "9952b19c507d329a6a8223db6a494f62ab57feb1af3f26e30a8e12dc61139c12", "kind": "drawing", "alt": "A table with three columns: the exit, what closes it, a witness. Beta hydrogen, as an alkene: no beta hydrogen, benzyl; no empty place, titanium with a neighbour with two hands; no common plane, a ring of platinum. Alpha hydrogen, as an alkane: only one large group, or none beside it. Breaking in the middle: a stronger bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

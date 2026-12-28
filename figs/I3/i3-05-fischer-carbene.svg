@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-05-fischer-carbene from figs/I3/i3-05-carbenes.py, function fischer_two; fig:mca-fischer -->
-<metadata id="m3-figure">{"name": "i3-05-fischer-carbene", "source": "figs/I3/i3-05-carbenes.py", "function": "fischer_two", "labels": ["fig:mca-fischer"], "sha256": "2e67c716cb0b7fbc7198ab56e2d6ac60bf5696f586bb6d6eaaff1025d2a112c2", "kind": "structure", "alt": "Two drawings of one molecule with a double arrow between them. Left Cr(CO)5 has a double line to a carbon with OCH3 and a ring of benzene. Right the line to chromium is single, the line to oxygen is double, chromium has a minus and oxygen a plus."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-fischer-carbene", "source": "figs/I3/i3-05-carbenes.py", "function": "fischer_two", "labels": ["fig:mca-fischer"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "structure", "alt": "Two drawings of one molecule with a double arrow between them. Left Cr(CO)5 has a double line to a carbon with OCH3 and a ring of benzene. Right the line to chromium is single, the line to oxygen is double, chromium has a minus and oxygen a plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-05-where-a-base-goes from figs/I3/i3-05-carbenes.py, function base; fig:mca-base-goes -->
-<metadata id="m3-figure">{"name": "i3-05-where-a-base-goes", "source": "figs/I3/i3-05-carbenes.py", "function": "base", "labels": ["fig:mca-base-goes"], "sha256": "2e67c716cb0b7fbc7198ab56e2d6ac60bf5696f586bb6d6eaaff1025d2a112c2", "kind": "mechanism", "alt": "Left, the carbene of chromium with a partner that has a free pair; a bent arrow goes from the pair to the carbon, and a second one from the double line to chromium. Right, the same picture with an oxygen atom in the place of chromium with its five carbon monoxide: an ester."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-where-a-base-goes", "source": "figs/I3/i3-05-carbenes.py", "function": "base", "labels": ["fig:mca-base-goes"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "mechanism", "alt": "Left, the carbene of chromium with a partner that has a free pair; a bent arrow goes from the pair to the carbon, and a second one from the double line to chromium. Right, the same picture with an oxygen atom in the place of chromium with its five carbon monoxide: an ester."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

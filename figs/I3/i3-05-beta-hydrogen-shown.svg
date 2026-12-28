@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-05-beta-hydrogen-shown from figs/I3/i3-05-exit.py, function beta; fig:mca-beta -->
-<metadata id="m3-figure">{"name": "i3-05-beta-hydrogen-shown", "source": "figs/I3/i3-05-exit.py", "function": "beta", "labels": ["fig:mca-beta"], "sha256": "758f9a2c241fab1fc8c941da696b85c06910d6f3b2b6de6c59257a01161fd779", "kind": "structure", "alt": "Four chains on a metal M. Methyl: one carbon atom with three open hydrogen atoms. Ethyl: the second carbon has three filled hydrogen atoms. Butyl: the second carbon has two filled hydrogen atoms. Neopentyl: the second carbon holds three methyl groups and no hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-beta-hydrogen-shown", "source": "figs/I3/i3-05-exit.py", "function": "beta", "labels": ["fig:mca-beta"], "sha256": "02cf8e9d4dfc19281f661cf72bd76353f8615abf7ac94fd4f0ca322ee9f15ddb", "kind": "structure", "alt": "Four chains on a metal M. Methyl: one carbon atom with three open hydrogen atoms. Ethyl: the second carbon has three filled hydrogen atoms. Butyl: the second carbon has two filled hydrogen atoms. Neopentyl: the second carbon holds three methyl groups and no hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

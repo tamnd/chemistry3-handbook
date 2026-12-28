@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-05-bond-strengths-measured from figs/I3/i3-05-exit.py, function strengths; fig:mca-strengths -->
-<metadata id="m3-figure">{"name": "i3-05-bond-strengths-measured", "source": "figs/I3/i3-05-exit.py", "function": "strengths", "labels": ["fig:mca-strengths"], "sha256": "758f9a2c241fab1fc8c941da696b85c06910d6f3b2b6de6c59257a01161fd779", "kind": "graph", "alt": "Five bars for the mean energy of a bond to a methyl group: tungsten 158 with an error of 6, lead 160, zinc 184, germanium about 265, silicon about 330 kJ/mol. Beside tungsten and lead, which are marked, stands what happens: one gives off methane at room temperature, the other can be boiled whole."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-bond-strengths-measured", "source": "figs/I3/i3-05-exit.py", "function": "strengths", "labels": ["fig:mca-strengths"], "sha256": "02cf8e9d4dfc19281f661cf72bd76353f8615abf7ac94fd4f0ca322ee9f15ddb", "kind": "graph", "alt": "Five bars for the mean energy of a bond to a methyl group: tungsten 158 with an error of 6, lead 160, zinc 184, germanium about 265, silicon about 330 kJ/mol. Beside tungsten and lead, which are marked, stands what happens: one gives off methane at room temperature, the other can be boiled whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

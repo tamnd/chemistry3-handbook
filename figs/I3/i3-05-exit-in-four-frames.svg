@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-05-exit-in-four-frames from figs/I3/i3-05-exit.py, function frames; fig:mca-frames -->
-<metadata id="m3-figure">{"name": "i3-05-exit-in-four-frames", "source": "figs/I3/i3-05-exit.py", "function": "frames", "labels": ["fig:mca-frames"], "sha256": "758f9a2c241fab1fc8c941da696b85c06910d6f3b2b6de6c59257a01161fd779", "kind": "mechanism", "alt": "Four frames. 1: a metal with an ethyl group above and an empty place beside it, count 16. 2: the chain leans and a filled hydrogen atom of its beta carbon touches the place, count 18. 3: the hydrogen atom sits on the metal and ethene lies above it, count 18. 4: ethene leaves, the upper place is empty, count 16."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-exit-in-four-frames", "source": "figs/I3/i3-05-exit.py", "function": "frames", "labels": ["fig:mca-frames"], "sha256": "02cf8e9d4dfc19281f661cf72bd76353f8615abf7ac94fd4f0ca322ee9f15ddb", "kind": "mechanism", "alt": "Four frames. 1: a metal with an ethyl group above and an empty place beside it, count 16. 2: the chain leans and a filled hydrogen atom of its beta carbon touches the place, count 18. 3: the hydrogen atom sits on the metal and ethene lies above it, count 18. 4: ethene leaves, the upper place is empty, count 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

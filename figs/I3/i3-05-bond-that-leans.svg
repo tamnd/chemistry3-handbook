@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.75pt" height="187.27pt" viewBox="0 0 362.75 187.27">
 <!-- figure i3-05-bond-that-leans from figs/I3/i3-05-carbenes.py, function leans; fig:mca-leans -->
-<metadata id="m3-figure">{"name": "i3-05-bond-that-leans", "source": "figs/I3/i3-05-carbenes.py", "function": "leans", "labels": ["fig:mca-leans"], "sha256": "2e67c716cb0b7fbc7198ab56e2d6ac60bf5696f586bb6d6eaaff1025d2a112c2", "kind": "structure", "alt": "A metal with an ethyl group that leans over: the hydrogen of the beta carbon touches the empty side of the metal. A tinted three-sided field joins beta carbon, hydrogen and metal, with two dots in it. Beside it: M to H 180 to 230 pm, angle at hydrogen 90 to 140 degrees, splitting 70 to 100 Hz against 125."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-bond-that-leans", "source": "figs/I3/i3-05-carbenes.py", "function": "leans", "labels": ["fig:mca-leans"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "structure", "alt": "A metal with an ethyl group that leans over: the hydrogen of the beta carbon touches the empty side of the metal. A tinted three-sided field joins beta carbon, hydrogen and metal, with two dots in it. Beside it: M to H 180 to 230 pm, angle at hydrogen 90 to 140 degrees, splitting 70 to 100 Hz against 125."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

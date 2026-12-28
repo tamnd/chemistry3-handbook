@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-05-halfway-distances from figs/I3/i3-05-carbenes.py, function halfway; fig:mca-halfway -->
-<metadata id="m3-figure">{"name": "i3-05-halfway-distances", "source": "figs/I3/i3-05-carbenes.py", "function": "halfway", "labels": ["fig:mca-halfway"], "sha256": "2e67c716cb0b7fbc7198ab56e2d6ac60bf5696f586bb6d6eaaff1025d2a112c2", "kind": "graph", "alt": "Two rulers in pm. Upper one, chromium to carbon: 221 for a single bond, foretold, 204 in the carbene, 187 to carbon monoxide. Lower one, carbon to oxygen: 143 in ether, 133 in the carbene, 123 in acetone. In both the carbene stands in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-halfway-distances", "source": "figs/I3/i3-05-carbenes.py", "function": "halfway", "labels": ["fig:mca-halfway"], "sha256": "4a820b5efce6de82cf61dba3d9250db6f538b26ecff460a883b1d0bf7f610405", "kind": "graph", "alt": "Two rulers in pm. Upper one, chromium to carbon: 221 for a single bond, foretold, 204 in the carbene, 187 to carbon monoxide. Lower one, carbon to oxygen: 143 in ether, 133 in the carbene, 123 in acetone. In both the carbene stands in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

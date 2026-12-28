@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-05-valley-and-wall from figs/I3/i3-05-exit.py, function valley; fig:mca-valley -->
-<metadata id="m3-figure">{"name": "i3-05-valley-and-wall", "source": "figs/I3/i3-05-exit.py", "function": "valley", "labels": ["fig:mca-valley"], "sha256": "758f9a2c241fab1fc8c941da696b85c06910d6f3b2b6de6c59257a01161fd779", "kind": "energy-profile", "alt": "Two curves with valleys of the same depth. Left the wall goes up to a high plain where the two pieces are apart. Right a low pass leads out of the valley to a deeper one. A ball lies in each first valley."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-valley-and-wall", "source": "figs/I3/i3-05-exit.py", "function": "valley", "labels": ["fig:mca-valley"], "sha256": "02cf8e9d4dfc19281f661cf72bd76353f8615abf7ac94fd4f0ca322ee9f15ddb", "kind": "energy-profile", "alt": "Two curves with valleys of the same depth. Left the wall goes up to a high plain where the two pieces are apart. Right a low pass leads out of the valley to a deeper one. A ball lies in each first valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
