@@ -54,7 +54,7 @@ Write the two steps under each other, and look at water. The first step makes on
 *Look back.* So iodine carries more than its share by mass, and it stands in no equation of the product. That is the first half of the answer to the opening question. You can turn up something that is not food, and the speed can still depend on it.
 :::
 
-People often say that iodide is a *helper* here. T4 has the word [[catalyst-promoter]] for something that is no catalyst by itself and makes one better. Is iodide such a thing? For the wheel as a whole you can say so. But look closer, and you find that it has a job of its own with a beginning and an end: it carries a methyl group from an oxygen atom to a metal. We will meet a helper of another kind in Section 4.
+People often say that iodide is a *helper* here. There is the word *promoter* (@def:hab-promoter) for something that is no catalyst by itself and makes one better. Is iodide such a thing? For the wheel as a whole you can say so. But look closer, and you find that it has a job of its own with a beginning and an end: it carries a methyl group from an oxygen atom to a metal. We will meet a helper of another kind in Section 4.
 
 ## What stands in the vessel {#sec:cbn-in-the-vessel}
 

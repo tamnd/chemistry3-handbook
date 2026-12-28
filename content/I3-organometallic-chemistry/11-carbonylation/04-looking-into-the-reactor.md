@@ -83,7 +83,7 @@ So the path that fits is this. The methyl complex loses an iodide. A carbon mono
 ::: derivation der:cbn-iridium (A share that does the work) {lean="none: a balance and a sum, with the lines given in full"}
 Call the waiting complex B and the one with three carbon monoxide T. Between them there is a balance:
 
-$$\ce{B + CO <=> T + I-}, \qquad \frac{[\mathrm{T}]}{[\mathrm{B}]} = K\,\frac{[\ce{CO}]}{[\ce{I-}]} = x.$$
+$$\mathrm{B} + \ce{CO} \rightleftharpoons \mathrm{T} + \ce{I-}, \qquad \frac{[\mathrm{T}]}{[\mathrm{B}]} = K\,\frac{[\ce{CO}]}{[\ce{I-}]} = x.$$
 
 Methyl can move in both, with the constants $k_\mathrm{B}$ and $k_\mathrm{T}$. All the metal is in B or T. So B has the share $1/(1+x)$, T has the share $x/(1+x)$, and
 
@@ -116,7 +116,7 @@ Why should that be? In B two carbon monoxide share what the metal gives back. In
 
 Now you can design a helper yourself. What must it do?
 
-It must take iodide away. A thing that makes a reaction with a catalyst faster and does no work of its own is called a [[catalyst-promoter]]. With iridium the plants use ruthenium. A ruthenium with carbon monoxide and iodine, without a charge, has room for one more iodide.
+It must take iodide away. A thing that makes a reaction with a catalyst faster and does no work of its own is called a *promoter* (@def:hab-promoter). With iridium the plants use ruthenium. A ruthenium with carbon monoxide and iodine, without a charge, has room for one more iodide.
 
 ::: figure fig:cbn-promoter {fig=i3-11-promoter-takes-iodide width=1}
 The second metal takes an iodide, and a place on iridium is free for a carbon monoxide. Later the iodide goes back into the loop outside. The second metal makes no bond between two carbon atoms.

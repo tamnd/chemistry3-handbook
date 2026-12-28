@@ -13,7 +13,7 @@ Look at the four bars on the first page. Twice the methanol and twice the carbon
 ::: misconception mis:cbn-zero-not-needed (Order zero means that it is not needed)
 "Carbon monoxide has the order zero, so the reaction does not need it."
 
-Take all of it away, and the wheel stops at the acetyl complex (@prop:cbn-zero-order). An order says what a *little more* or a *little less* does. It does not say what *nothing* does. The law holds only as long as there is enough, and the last slider of @fig:cbn-slide shows the end of it.
+Take all of it away, and the wheel stops at the acetyl complex (@sec:cbn-order-zero). An order says what a *little more* or a *little less* does. It does not say what *nothing* does. The law holds only as long as there is enough, and the last slider of @fig:cbn-slide shows the end of it.
 :::
 
 ::: misconception mis:cbn-iodide-is-dirt (Iodide is a dirt that one should take out)

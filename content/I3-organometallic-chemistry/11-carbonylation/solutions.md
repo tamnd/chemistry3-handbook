@@ -214,7 +214,7 @@ Look at the second carbon atom of the chain and at what it carries. For question
 ::: solution exr:cbn-ethyl-has-a-choice
 1. It is the elimination of @def:mig-beta-elimination. It needs a hydrogen on the second carbon atom. Methyl has no second carbon atom.
 2. The step needs an empty place, and 18 electrons mean that there is none. An iodide or a carbon monoxide leaves first.
-3. A hydrogen of $\ce{CH3}$ goes to the metal, and $\ce{CH2=CD2}$ lies there. If the hydrogen goes back to the same carbon atom, nothing has changed: $\ce{CH3CD2COOH}$. If it goes to the $\ce{CD2}$ end, the metal gets the $\ce{CH2}$ end, and the chain is $\ce{CHD2CH2{-}}$. The acid is $\ce{CHD2CH2COOH}$.
+3. A hydrogen of $\ce{CH3}$ goes to the metal, and $\ce{CH2=CD2}$ lies there. If the hydrogen goes back to the same carbon atom, nothing has changed: $\ce{CH3CD2COOH}$. If it goes to the $\ce{CD2}$ end, the metal gets the $\ce{CH2}$ end, and the chain is $\ce{CHD2CH2}$, held by its second carbon atom. The acid is $\ce{CHD2CH2COOH}$.
 4. The metal sits on the middle carbon atom: $\ce{(CH3)2CHCOOH}$. After a hydrogen has gone off and on again, it can sit at the end: $\ce{CH3CH2CH2COOH}$.
 5. One alcohol gives one acid. The metal cannot wander along a chain that is one atom long. That is a part of the reason why more than 99 percent of the methanol become acetic acid.
 

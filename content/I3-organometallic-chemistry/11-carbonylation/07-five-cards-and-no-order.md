@@ -35,7 +35,7 @@ The parts: five cards for the metal in no order, four cards for the arrows, two 
 
 *Ask*
 
-Somebody has measured this reaction. The orders are 1 in rhodium, 1 in iodomethane, 0 in carbon monoxide and 0 in methanol.
+Somebody has measured this reaction. The four orders are in @fig:cbn-orders.
 
 5. Make a table with four lines, one for each arrow. Suppose that this arrow is the slow one and all the others are fast and go one way only. Which card would then hold most of the metal? Which order would iodomethane have, and which order carbon monoxide?
 6. Which line fits the measured orders?
