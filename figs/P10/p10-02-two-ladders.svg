@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-02-two-ladders from figs/P10/p10-02-forces.py, function two_ladders; fig:nls-two-ladders -->
-<metadata id="m3-figure">{"name": "p10-02-two-ladders", "source": "figs/P10/p10-02-forces.py", "function": "two_ladders", "labels": ["fig:nls-two-ladders"], "sha256": "09a4b9a5f75734bb2fa82612623d87119499ee25ceaccb4b03732855b91b5d7d", "kind": "energy-profile", "alt": "Three pictures with a ladder for protons and one for neutrons. Left, four steps are filled on both, and both end at the same height. In the middle, three steps with protons and five with neutrons; a blue arrow leads from the highest neutron down to a free place on the fourth step of the protons. Right, the whole ladder of the protons is lifted: five filled steps of the protons end as high as seven of the neutrons."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-two-ladders", "source": "figs/P10/p10-02-forces.py", "function": "two_ladders", "labels": ["fig:nls-two-ladders"], "sha256": "a2c0518a5c77c91b3eaac6e89e03d206c54fba5b82f4996ebcd192230329c0f0", "kind": "energy-profile", "alt": "Three pictures with a ladder for protons and one for neutrons. Left, four steps are filled on both, and both end at the same height. In the middle, three steps with protons and five with neutrons; a blue arrow leads from the highest neutron down to a free place on the fourth step of the protons. Right, the whole ladder of the protons is lifted: five filled steps of the protons end as high as seven of the neutrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

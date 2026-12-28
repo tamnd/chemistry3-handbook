@@ -87,7 +87,7 @@ Here are eight nuclides that you will meet again in Chapter 3. They are ordered 
 | Nuclide | $Q$, MeV | Half-life | $\log_{10}$ of the half-life in s |
 | :--- | ---: | ---: | ---: |
 | uranium-238 | 4.270 | 4.47 billion y | 17.1 |
-| thorium-230 | 4.770 | 75,400 y | 12.4 |
+| thorium-230 | 4.770 | 75,600 y | 12.4 |
 | uranium-234 | 4.858 | 245,500 y | 12.9 |
 | radium-226 | 4.871 | 1600 y | 10.7 |
 | polonium-210 | 5.408 | 138 d | 7.1 |

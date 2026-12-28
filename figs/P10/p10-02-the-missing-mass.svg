@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure p10-02-the-missing-mass from figs/P10/p10-02-energies.py, function missing; fig:nls-missing-mass -->
-<metadata id="m3-figure">{"name": "p10-02-the-missing-mass", "source": "figs/P10/p10-02-energies.py", "function": "missing", "labels": ["fig:nls-missing-mass"], "sha256": "717e90e39f094f437f4128d65c59f595609b7de68939b073695bf95e750a706f", "kind": "mechanism", "alt": "A balance with two pans. On the left pan, which hangs lower, stand two hydrogen atoms and two neutrons, 4.03298 u. On the right pan stands one helium atom, 4.00260 u. Between them the difference: 0.03038 u."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-the-missing-mass", "source": "figs/P10/p10-02-energies.py", "function": "missing", "labels": ["fig:nls-missing-mass"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "mechanism", "alt": "A balance with two pans. On the left pan, which hangs lower, stand two hydrogen atoms and two neutrons, 4.03298 u. On the right pan stands one helium atom, 4.00260 u. Between them the difference: 0.03038 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

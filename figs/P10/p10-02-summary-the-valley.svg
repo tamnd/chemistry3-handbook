@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p10-02-summary-the-valley from figs/P10/p10-02-energies.py, function summary; fig:nls-summary -->
-<metadata id="m3-figure">{"name": "p10-02-summary-the-valley", "source": "figs/P10/p10-02-energies.py", "function": "summary", "labels": ["fig:nls-summary"], "sha256": "a3041dab10911f7cb95b7602207cda829e0ee4eecf0eb2d903bb39852fa4b061", "kind": "drawing", "alt": "Four cards. First, the map with its black band. Second, the curve of the binding energy with its top near mass number 60. Third, a valley with a ball at the bottom, a blue arrow down from the left and a violet one from the right. Fourth, two bars of the stable nuclides: 140 with both numbers even, 4 with both odd."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-summary-the-valley", "source": "figs/P10/p10-02-energies.py", "function": "summary", "labels": ["fig:nls-summary"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "drawing", "alt": "Four cards. First, the map with its black band. Second, the curve of the binding energy with its top near mass number 60. Third, a valley with a ball at the bottom, a blue arrow down from the left and a violet one from the right. Fourth, two bars of the stable nuclides: 140 with both numbers even, 4 with both odd."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

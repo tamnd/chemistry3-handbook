@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-02-band-that-bends from figs/P10/p10-02-maps.py, function bends; fig:nls-band-bends -->
-<metadata id="m3-figure">{"name": "p10-02-band-that-bends", "source": "figs/P10/p10-02-maps.py", "function": "bends", "labels": ["fig:nls-band-bends"], "sha256": "c3652b7b17e7dc68b95e97b2c86c8def3eeee7d88748cfcb5cc2a9d23b29d954", "kind": "graph", "alt": "A graph of the neutrons for each proton against the number of protons, with 244 points. From helium to calcium most points lie between 1.0 and 1.2. Then they rise slowly to 1.5 at lead. Three open points for thorium and uranium follow at 1.6. A dashed line marks the ratio one."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-band-that-bends", "source": "figs/P10/p10-02-maps.py", "function": "bends", "labels": ["fig:nls-band-bends"], "sha256": "9242157ab88a42acdc9c2c451abad324064f8631ea579c6a2a630edbbc18982d", "kind": "graph", "alt": "A graph of the neutrons for each proton against the number of protons, with 244 points. From helium to calcium most points lie between 1.0 and 1.2. Then they rise slowly to 1.5 at lead. Three open points for thorium and uranium follow at 1.6. A dashed line marks the ratio one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure p10-02-one-square from figs/P10/p10-02-maps.py, function one_square; fig:nls-one-square -->
-<metadata id="m3-figure">{"name": "p10-02-one-square", "source": "figs/P10/p10-02-maps.py", "function": "one_square", "labels": ["fig:nls-one-square"], "sha256": "c582918e749727ee7c38ffe4de0353edb1cdc8b04131406fa7b82650947e1934", "kind": "map", "alt": "Four large squares with words under them. Black, iron-56: it lasts. Blue with beta minus, carbon-14: 5700 years, 0.16 MeV. Violet with epsilon, beryllium-7: 53 days, 0.86 MeV. Yellow with alpha, radium-226: 1600 years, 4.87 MeV. The last three go this one way in 100 of 100 cases."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-one-square", "source": "figs/P10/p10-02-maps.py", "function": "one_square", "labels": ["fig:nls-one-square"], "sha256": "9242157ab88a42acdc9c2c451abad324064f8631ea579c6a2a630edbbc18982d", "kind": "map", "alt": "Four large squares with words under them. Black, iron-56: it lasts. Blue with beta minus, carbon-14: 5700 years, 0.16 MeV. Violet with epsilon, beryllium-7: 53 days, 0.86 MeV. Yellow with alpha, radium-226: 1600 years, 4.87 MeV. The last three go this one way in 100 of 100 cases."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

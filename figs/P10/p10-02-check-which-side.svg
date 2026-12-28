@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure p10-02-check-which-side from figs/P10/p10-02-maps.py, function which_side; fig:nls-check-side -->
-<metadata id="m3-figure">{"name": "p10-02-check-which-side", "source": "figs/P10/p10-02-maps.py", "function": "which_side", "labels": ["fig:nls-check-side"], "sha256": "c582918e749727ee7c38ffe4de0353edb1cdc8b04131406fa7b82650947e1934", "kind": "map", "alt": "Four pieces of the map, each with five rows and five columns. Black squares are nuclides that last. The letter A stands at 7 protons and 9 neutrons, right of the black squares. B stands at 11 and 11, left of the black square. C stands at 26 protons and 30 neutrons, on a black square. D stands at 55 protons and 82 neutrons, right of the black squares."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-check-which-side", "source": "figs/P10/p10-02-maps.py", "function": "which_side", "labels": ["fig:nls-check-side"], "sha256": "9242157ab88a42acdc9c2c451abad324064f8631ea579c6a2a630edbbc18982d", "kind": "map", "alt": "Four pieces of the map, each with five rows and five columns. Black squares are nuclides that last. The letter A stands at 7 protons and 9 neutrons, right of the black squares. B stands at 11 and 11, left of the black square. C stands at 26 protons and 30 neutrons, on a black square. D stands at 55 protons and 82 neutrons, right of the black squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

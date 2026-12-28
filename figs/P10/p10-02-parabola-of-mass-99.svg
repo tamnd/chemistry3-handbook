@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p10-02-parabola-of-mass-99 from figs/P10/p10-02-energies.py, function mass_99; fig:nls-mass-99 -->
-<metadata id="m3-figure">{"name": "p10-02-parabola-of-mass-99", "source": "figs/P10/p10-02-energies.py", "function": "mass_99", "labels": ["fig:nls-mass-99"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "graph", "alt": "The mass excess of eight nuclides with mass number 99 against the number of protons, 40 to 47. The points lie near a grey parabola, the model. Ruthenium-99 with 44 protons is the lowest at minus 87.6 MeV. Blue arrows with beta minus lead to it from the left, violet ones with epsilon from the right."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-parabola-of-mass-99", "source": "figs/P10/p10-02-energies.py", "function": "mass_99", "labels": ["fig:nls-mass-99"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "The mass excess of eight nuclides with mass number 99 against the number of protons, 40 to 47. The points lie near a grey parabola, the model. Ruthenium-99 with 44 protons is the lowest at minus 87.6 MeV. Blue arrows with beta minus lead to it from the left, violet ones with epsilon from the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

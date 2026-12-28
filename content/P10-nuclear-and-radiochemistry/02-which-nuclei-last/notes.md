@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-*Measured by others.* All masses, and all energies that follow from them, come from one evaluation, the *Atomic Mass Evaluation 2020* [@wang2021b]. Half-lives, ways, shares, radii and the word *stable* come from the ground states of the data service of the International Atomic Energy Agency [@iaealivechart2026]. We did not use marked estimates of a mass in the text.
+*Measured by others.* All masses, and all energies that follow from them, come from one evaluation, the *Atomic Mass Evaluation 2020* [@wang2021b]. Half-lives, ways, shares, radii and the word *stable* come from the ground states of the data service of the International Atomic Energy Agency [@iaealivechart2026]. The large table of that service is of 2023. Three half-lives have changed there since then: thorium-230 (75,600 years, before 75,400), thorium-234 and, in the fourth digit, radon-222. The table of @sec:nls-energy-and-time has the new values. We did not use marked estimates of a mass in the text.
 
 *Counted with a program.* The 3386 nuclides, the 244 stable ones, the four groups of even and odd, the rows and the columns, the five nuclides that leave the bottom of their row, the 65 stable ones that could throw out helium, and the 1154 threes. Three rows without a proton are among the 3386: the neutron and two groups of neutrons.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p10-02-helium-leaves from figs/P10/p10-02-energies.py, function leaves; fig:nls-helium-leaves -->
-<metadata id="m3-figure">{"name": "p10-02-helium-leaves", "source": "figs/P10/p10-02-energies.py", "function": "leaves", "labels": ["fig:nls-helium-leaves"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "graph", "alt": "Six bars for pieces that could leave uranium-238. Five point downward: a neutron 6.15 MeV, a proton 7.51, hydrogen-2 11.16, hydrogen-3 9.93 and helium-3 11.64 MeV, all to be paid. Only helium-4 points upward, with 4.27 MeV set free."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-helium-leaves", "source": "figs/P10/p10-02-energies.py", "function": "leaves", "labels": ["fig:nls-helium-leaves"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "Six bars for pieces that could leave uranium-238. Five point downward: a neutron 6.15 MeV, a proton 7.51, hydrogen-2 11.16, hydrogen-3 9.93 and helium-3 11.64 MeV, all to be paid. Only helium-4 points upward, with 4.27 MeV set free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

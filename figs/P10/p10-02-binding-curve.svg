@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p10-02-binding-curve from figs/P10/p10-02-energies.py, function curve; fig:nls-binding-curve -->
-<metadata id="m3-figure">{"name": "p10-02-binding-curve", "source": "figs/P10/p10-02-energies.py", "function": "curve", "labels": ["fig:nls-binding-curve"], "sha256": "717e90e39f094f437f4128d65c59f595609b7de68939b073695bf95e750a706f", "kind": "graph", "alt": "Two graphs of the binding energy for each particle against the mass number. Above, from 0 to 240: the points rise steeply, with a peak at helium-4 at 7.07 MeV, are flat near 8.7 around mass number 60, and fall slowly to 7.57 at uranium-238. Below, the part from 40 to 80 between 8.5 and 8.8 MeV, with nickel-62 highest, iron-58 next and iron-56 close behind."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-binding-curve", "source": "figs/P10/p10-02-energies.py", "function": "curve", "labels": ["fig:nls-binding-curve"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "Two graphs of the binding energy for each particle against the mass number. Above, from 0 to 240: the points rise steeply, with a peak at helium-4 at 7.07 MeV, are flat near 8.7 around mass number 60, and fall slowly to 7.57 at uranium-238. Below, the part from 40 to 80 between 8.5 and 8.8 MeV, with nickel-62 highest, iron-58 next and iron-56 close behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

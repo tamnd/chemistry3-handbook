@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure p10-02-potassium-goes-both-ways from figs/P10/p10-02-energies.py, function potassium; fig:nls-potassium -->
-<metadata id="m3-figure">{"name": "p10-02-potassium-goes-both-ways", "source": "figs/P10/p10-02-energies.py", "function": "potassium", "labels": ["fig:nls-potassium"], "sha256": "a3041dab10911f7cb95b7602207cda829e0ee4eecf0eb2d903bb39852fa4b061", "kind": "energy-profile", "alt": "Three levels. Potassium-40 in the middle is the highest. A violet arrow goes down to the left to argon-40, the lowest: 10.7 percent, 1.50 MeV. A blue arrow goes down to the right to calcium-40: 89.3 percent, 1.31 MeV. Calcium-40 lies 0.19 MeV above argon-40."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-potassium-goes-both-ways", "source": "figs/P10/p10-02-energies.py", "function": "potassium", "labels": ["fig:nls-potassium"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "energy-profile", "alt": "Three levels. Potassium-40 in the middle is the highest. A violet arrow goes down to the left to argon-40, the lowest: 10.7 percent, 1.50 MeV. A blue arrow goes down to the right to calcium-40: 89.3 percent, 1.31 MeV. Calcium-40 lies 0.19 MeV above argon-40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

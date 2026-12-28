@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p10-02-problem-mass-137 from figs/P10/p10-02-energies.py, function problem_137; fig:nls-problem-137 -->
-<metadata id="m3-figure">{"name": "p10-02-problem-mass-137", "source": "figs/P10/p10-02-energies.py", "function": "problem_137", "labels": ["fig:nls-problem-137"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "graph", "alt": "The mass excess of seven isobars with mass number 137 against the number of protons, 53 to 59: iodine minus 76.4 MeV, xenon minus 82.4, caesium minus 86.5, barium minus 87.7, lanthanum minus 87.1, cerium minus 85.9, praseodymium minus 83.2."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-problem-mass-137", "source": "figs/P10/p10-02-energies.py", "function": "problem_137", "labels": ["fig:nls-problem-137"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "The mass excess of seven isobars with mass number 137 against the number of protons, 53 to 59: iodine minus 76.4 MeV, xenon minus 82.4, caesium minus 86.5, barium minus 87.7, lanthanum minus 87.1, cerium minus 85.9, praseodymium minus 83.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure p10-02-million-times-fire from figs/P10/p10-02-energies.py, function million; fig:nls-million -->
-<metadata id="m3-figure">{"name": "p10-02-million-times-fire", "source": "figs/P10/p10-02-energies.py", "function": "million", "labels": ["fig:nls-million"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "graph", "alt": "A scale from one electronvolt to one thousand million electronvolts, each step a factor of ten. Four marks stand on it: a carbon atom burns, 4.1 eV. A uranium nucleus throws out helium, 4.27 million eV. Four hydrogen atoms become helium, 26.7 million eV. A heavy nucleus splits, about 200 million eV."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-million-times-fire", "source": "figs/P10/p10-02-energies.py", "function": "million", "labels": ["fig:nls-million"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "A scale from one electronvolt to one thousand million electronvolts, each step a factor of ten. Four marks stand on it: a carbon atom burns, 4.1 eV. A uranium nucleus throws out helium, 4.27 million eV. Four hydrogen atoms become helium, 26.7 million eV. A heavy nucleus splits, about 200 million eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

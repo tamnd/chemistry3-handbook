@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p10-02-error-broken-nucleus from figs/P10/p10-02-forces.py, function broken; fig:nls-error-broken -->
-<metadata id="m3-figure">{"name": "p10-02-error-broken-nucleus", "source": "figs/P10/p10-02-forces.py", "function": "broken", "labels": ["fig:nls-error-broken"], "sha256": "09a4b9a5f75734bb2fa82612623d87119499ee25ceaccb4b03732855b91b5d7d", "kind": "mechanism", "alt": "Left, an egg with a zigzag crack across it, and a red cross. Right, a whole ball on a slope above a valley, with an arrow downwards."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-error-broken-nucleus", "source": "figs/P10/p10-02-forces.py", "function": "broken", "labels": ["fig:nls-error-broken"], "sha256": "a2c0518a5c77c91b3eaac6e89e03d206c54fba5b82f4996ebcd192230329c0f0", "kind": "mechanism", "alt": "Left, an egg with a zigzag crack across it, and a red cross. Right, a whole ball on a slope above a valley, with an arrow downwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

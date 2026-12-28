@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure p10-02-recoil from figs/P10/p10-02-energies.py, function recoil; fig:nls-recoil -->
-<metadata id="m3-figure">{"name": "p10-02-recoil", "source": "figs/P10/p10-02-energies.py", "function": "recoil", "labels": ["fig:nls-recoil"], "sha256": "a3041dab10911f7cb95b7602207cda829e0ee4eecf0eb2d903bb39852fa4b061", "kind": "mechanism", "alt": "A large grey ball, lead-206, and a small yellow ball, helium-4. A very short arrow points from the lead to the left, and a long yellow arrow from the helium to the right. The long arrow is 51 times as long as the short one."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-recoil", "source": "figs/P10/p10-02-energies.py", "function": "recoil", "labels": ["fig:nls-recoil"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "mechanism", "alt": "A large grey ball, lead-206, and a small yellow ball, helium-4. A very short arrow points from the lead to the left, and a long yellow arrow from the helium to the right. The long arrow is 51 times as long as the short one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

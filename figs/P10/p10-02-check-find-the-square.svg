@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="149.12pt" viewBox="0 0 378.1 149.12">
 <!-- figure p10-02-check-find-the-square from figs/P10/p10-02-maps.py, function find_square; fig:nls-check-square -->
-<metadata id="m3-figure">{"name": "p10-02-check-find-the-square", "source": "figs/P10/p10-02-maps.py", "function": "find_square", "labels": ["fig:nls-check-square"], "sha256": "c582918e749727ee7c38ffe4de0353edb1cdc8b04131406fa7b82650947e1934", "kind": "map", "alt": "A piece of the map with 5 to 9 protons and 4 to 12 neutrons. Four squares carry letters. A lies at 6 protons and 6 neutrons, B at 7 and 7, C at 6 and 8, D at 8 protons and 11 neutrons."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-check-find-the-square", "source": "figs/P10/p10-02-maps.py", "function": "find_square", "labels": ["fig:nls-check-square"], "sha256": "9242157ab88a42acdc9c2c451abad324064f8631ea579c6a2a630edbbc18982d", "kind": "map", "alt": "A piece of the map with 5 to 9 protons and 4 to 12 neutrons. Four squares carry letters. A lies at 6 protons and 6 neutrons, B at 7 and 7, C at 6 and 8, D at 8 protons and 11 neutrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="242.72pt" viewBox="0 0 378.1 242.72">
 <!-- figure p10-02-chart-of-nuclides from figs/P10/p10-02-maps.py, function chart; fig:nls-chart -->
-<metadata id="m3-figure">{"name": "p10-02-chart-of-nuclides", "source": "figs/P10/p10-02-maps.py", "function": "chart", "labels": ["fig:nls-chart"], "sha256": "c582918e749727ee7c38ffe4de0353edb1cdc8b04131406fa7b82650947e1934", "kind": "map", "alt": "The map of 3386 nuclides in colours. A thin black band runs from the lower left to the upper right. Right of it lies a wide blue area with the letter beta minus, left of it a violet one with the letter epsilon. The upper end is mostly yellow, with the letter alpha."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-chart-of-nuclides", "source": "figs/P10/p10-02-maps.py", "function": "chart", "labels": ["fig:nls-chart"], "sha256": "9242157ab88a42acdc9c2c451abad324064f8631ea579c6a2a630edbbc18982d", "kind": "map", "alt": "The map of 3386 nuclides in colours. A thin black band runs from the lower left to the upper right. Right of it lies a wide blue area with the letter beta minus, left of it a violet one with the letter epsilon. The upper end is mostly yellow, with the letter alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

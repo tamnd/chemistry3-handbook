@@ -1,6 +1,6 @@
 # Citation
 
-International Atomic Energy Agency, Nuclear Data Section, *Live Chart of Nuclides*, data service, <https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html>. The table of all ground states, read on 2026-12-28. The service made this table on 2023-10-18. In the references of the book it is `iaealivechart2026`.
+International Atomic Energy Agency, Nuclear Data Section, *Live Chart of Nuclides*, data service, <https://www-nds.iaea.org/relnsd/vcharthtml/api_v0_guide.html>. The table of all ground states, read on 2026-12-28. The service made this table on 2023-10-18. Asked for single nuclides on 2026-12-28, it gives newer half-lives for thorium-230 (75,584 years), thorium-234 (24.157 days) and radon-222 (3.8222 days): see `data/P10/nuclides`. In the references of the book it is `iaealivechart2026`.
 
 ## Files
 

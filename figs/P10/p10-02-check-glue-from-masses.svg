@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure p10-02-check-glue-from-masses from figs/P10/p10-02-energies.py, function check_glue; fig:nls-check-glue -->
-<metadata id="m3-figure">{"name": "p10-02-check-glue-from-masses", "source": "figs/P10/p10-02-energies.py", "function": "check_glue", "labels": ["fig:nls-check-glue"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "drawing", "alt": "Three cards with masses. Hydrogen-1 has 1.00782503 u, the neutron 1.00866492 u, oxygen-16 15.99491462 u."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-check-glue-from-masses", "source": "figs/P10/p10-02-energies.py", "function": "check_glue", "labels": ["fig:nls-check-glue"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "drawing", "alt": "Three cards with masses. Hydrogen-1 has 1.00782503 u, the neutron 1.00866492 u, oxygen-16 15.99491462 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

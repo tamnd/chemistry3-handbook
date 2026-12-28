@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure p10-02-ten-kinds-of-tin from figs/P10/p10-02-energies.py, function tin; fig:nls-tin -->
-<metadata id="m3-figure">{"name": "p10-02-ten-kinds-of-tin", "source": "figs/P10/p10-02-energies.py", "function": "tin", "labels": ["fig:nls-tin"], "sha256": "a3041dab10911f7cb95b7602207cda829e0ee4eecf0eb2d903bb39852fa4b061", "kind": "graph", "alt": "A bar for each element from 1 to 82 protons shows its number of stable isotopes. The dark bars of even numbers go up to seven and eight, and tin with 50 protons has ten. The light bars of odd numbers are one or two high. At 43 and 61 there is no bar."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-ten-kinds-of-tin", "source": "figs/P10/p10-02-energies.py", "function": "tin", "labels": ["fig:nls-tin"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "A bar for each element from 1 to 82 protons shows its number of stable isotopes. The dark bars of even numbers go up to seven and eight, and tin with 50 protons has ten. The light bars of odd numbers are one or two high. At 43 and 61 there is no bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

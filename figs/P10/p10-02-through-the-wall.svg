@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure p10-02-through-the-wall from figs/P10/p10-02-energies.py, function wall; fig:nls-wall -->
-<metadata id="m3-figure">{"name": "p10-02-through-the-wall", "source": "figs/P10/p10-02-energies.py", "function": "wall", "labels": ["fig:nls-wall"], "sha256": "717e90e39f094f437f4128d65c59f595609b7de68939b073695bf95e750a706f", "kind": "energy-profile", "alt": "Two graphs of the energy of a helium nucleus against the distance from the middle of the large nucleus. In both a high wall begins near 9.5 fm and falls with the distance. Left, for uranium-238, the energy line at 4.27 MeV crosses the wall from 9.6 to 60.7 fm. Right, for polonium-214, the line at 7.83 MeV crosses it only from 9.3 to 30.1 fm. The word model stands at both."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-through-the-wall", "source": "figs/P10/p10-02-energies.py", "function": "wall", "labels": ["fig:nls-wall"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "energy-profile", "alt": "Two graphs of the energy of a helium nucleus against the distance from the middle of the large nucleus. In both a high wall begins near 9.5 fm and falls with the distance. Left, for uranium-238, the energy line at 4.27 MeV crosses the wall from 9.6 to 60.7 fm. Right, for polonium-214, the line at 7.83 MeV crosses it only from 9.3 to 30.1 fm. The word model stands at both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p10-02-join-or-split from figs/P10/p10-02-energies.py, function join_split; fig:nls-join-or-split -->
-<metadata id="m3-figure">{"name": "p10-02-join-or-split", "source": "figs/P10/p10-02-energies.py", "function": "join_split", "labels": ["fig:nls-join-or-split"], "sha256": "e6f3e85defb535bef31bc43f0ceef343798e4d4c51ad8ff11c246478bf46ee56", "kind": "graph", "alt": "The curve of the binding energy for each particle, drawn as a line. A long teal arrow at the left goes up from hydrogen to helium, with the words joining, about 7 MeV. A short orange arrow goes from uranium-235 up and to the left to the middle of the curve, with the words splitting, about 0.9 MeV."}</metadata>
+<metadata id="m3-figure">{"name": "p10-02-join-or-split", "source": "figs/P10/p10-02-energies.py", "function": "join_split", "labels": ["fig:nls-join-or-split"], "sha256": "b5e71f32d10d3533c8ef1ba3bcb17501cdea7ae4a95c7f3c97ece322969b9827", "kind": "graph", "alt": "The curve of the binding energy for each particle, drawn as a line. A long teal arrow at the left goes up from hydrogen to helium, with the words joining, about 7 MeV. A short orange arrow goes from uranium-235 up and to the left to the middle of the curve, with the words splitting, about 0.9 MeV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
