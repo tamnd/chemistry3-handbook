@@ -26,7 +26,7 @@ No person has done @lab:cdn-ask-the-machine or @lab:cdn-read-insulin yet. The nu
 
 ## Where it goes
 
-Chapter 9 has the machine itself: how the ribosome joins two amino acids, how it moves by three letters, and how often it errs. Chapter 10 asks which messages are made at all. In Chapter 11 a gene of one living thing is read by another one, and this works because both have the same table. Codes that people have changed on purpose belong to *Synthetic Biology* (B13). Where the table came from is a question of *The Origins of Life* (X1).
+Chapter 9 has the machine itself: how the ribosome joins two amino acids, how it moves by three letters, and how often it errs. Chapter 10 asks which messages are made at all. In Chapter 11 a gene of one living thing is read by another one, and this works because both have the same table. Codes that people have changed on purpose belong to *Synthetic Biology and Engineered Metabolism* (B21). Where the table came from is a question of *The Origins of Life* (X1).
 
 ## Other books
 

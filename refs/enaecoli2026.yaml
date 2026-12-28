@@ -8,4 +8,5 @@ accessed: 2026-12-28
 open: true
 note: "4,641,652 letters. We counted words in it: data/B3/places-in-lambda. Access is free for all."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/11: "How often GAATTC stands in the DNA of a bacterium."

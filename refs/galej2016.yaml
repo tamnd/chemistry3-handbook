@@ -10,4 +10,5 @@ doi: 10.1038/nature19316
 open: true
 note: "Read in the version of the authors at Europe PMC: the introduction and the overview of the structure."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/07: "The order in which the parts come and go, and the helicases of yeast."

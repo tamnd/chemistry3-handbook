@@ -29,13 +29,13 @@ readout:
 say:
   below:
     en: "Below the top. A warmer test gives more activity."
-    vi: "Dưới đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính lớn hơn."
+    vi: "Chưa tới đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính lớn hơn."
   top:
     en: "At the top. The gain of the rate and the loss of the enzyme are equal here."
     vi: "Ở đỉnh. Tại đây phần tốc độ tăng thêm bằng phần enzyme mất đi."
   above:
     en: "Above the top. A warmer test gives less activity, because less enzyme is left."
-    vi: "Trên đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính nhỏ hơn, vì enzyme còn lại ít hơn."
+    vi: "Đã qua đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính nhỏ hơn, vì enzyme còn lại ít hơn."
 checks:
   - in: {time: 10, temp: 50}
     out: {top: 68.437114918, left: 98.577124186, act: 49.845387655, say: below}

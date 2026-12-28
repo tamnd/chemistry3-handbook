@@ -36,7 +36,7 @@ chbFigure("roll-call", (function () {
       out.push('<line x1="' + t.f2(gx) + '" y1="162" x2="' + t.f2(gx) + '" y2="185" stroke="' + ORANGE + '" stroke-width="2.5" stroke-dasharray="4 3"/>');
       if (got) out.push('<line x1="' + t.f2(at(got)) + '" y1="185" x2="' + t.f2(at(got)) + '" y2="208" stroke="' + BLUE + '" stroke-width="3"/>');
       [0.5, 1, 2, 4, 8].forEach(function (w) { out.push('<line class="line" style="stroke-width:1" x1="' + t.f2(at(w)) + '" y1="208" x2="' + t.f2(at(w)) + '" y2="213"/>'); text(at(w), 226, t.num(w, w < 1 ? 1 : 0), "middle"); });
-      text(270, 248, vi ? "bước sóng theo Å; trên: quy tắc, dưới: bảng" : "wavelength in Å; upper half: rule, lower half: table", "middle");
+      text(270, 248, vi ? "bước sóng (Å); nửa trên: quy tắc, nửa dưới: bảng" : "wavelength in Å; upper half: rule, lower half: table", "middle");
       return out.join("");
     }
   };

@@ -10,4 +10,5 @@ doi: 10.1017/S1355838200000364
 open: false
 note: "The abstract was read."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/08: "The paper that belongs to the entry 1EHZ."

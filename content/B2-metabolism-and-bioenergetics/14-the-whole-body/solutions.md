@@ -27,7 +27,7 @@ title: Solutions
 :::
 
 ::: solution exr:bdy-another-spoon
-$4.0 \times 4.4 = 17.6$ mmol, and $0.0176 \times 180.2 = 3.2$ g. This gives $3.2 \times 15.6 = 49$ kJ. With @eq:bdy-store: $49\,000/116 = 430$ s, or 7 minutes.
+$4.0 \times 4.4 = 17.6$ mmol, and $0.0176 \times 180.2 = 3.17$ g. This gives $3.17 \times 15.6 = 49.5$ kJ. With @eq:bdy-store: $49\,500/116 = 430$ s, or 7 minutes.
 :::
 
 ::: solution exr:bdy-lactate-of-a-day
@@ -90,7 +90,7 @@ With a door for both, each cut unit could run off into the blood. The store woul
 :::
 
 ::: solution exr:bdy-acid-twice
-$24 - 8 = 16$ mmol/L of $\ce{HCO3-}$ are left. Open: $6.1 + \log(16/1.2) = 7.22$. Closed: the $\ce{CO2}$ is $1.2 + 8.0 = 9.2$, and $6.1 + \log(16/9.2) = 6.34$. The difference is 0.88, so there is $10^{0.88} = 7.7$ times as much H⁺. It is the ratio $9.2/1.2$.
+$24 - 8 = 16$ mmol/L of $\ce{HCO3-}$ are left. Open: $6.1 + \log(16/1.2) = 7.22$. Closed: the $\ce{CO2}$ is $1.2 + 8.0 = 9.2$, and $6.1 + \log(16/9.2) = 6.34$. With more digits the difference is 0.885, so there is $10^{0.885} = 7.7$ times as much H⁺. It is the ratio $9.2/1.2$.
 :::
 
 ## Longer ones

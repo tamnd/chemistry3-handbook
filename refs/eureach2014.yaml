@@ -1,0 +1,11 @@
+key: eureach2014
+type: "web"
+title: "Regulation (EC) No 1907/2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), consolidated text of 10 April 2014"
+publisher: "European Union"
+year: 2014
+url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02006R1907-20140410"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: Articles 5, 6, 12, 14, 33 and one line of Annex XVII. A later text of the regulation can differ."
+uses:
+  T3/12: "No data, no market; and the steps at 1, 10, 100 and 1000 tonnes a year."

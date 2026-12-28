@@ -73,7 +73,7 @@ A salt is a mixture of the chlorides of barium and of a heavier metal. The mean 
 
 Let *x* be the part. Then the mean is
 
-$$137\,(1 - x) + 225\,x = 145.8, \qquad x = \frac{145.8 - 137}{225 - 137} = \frac{8.8}{88} = 0.10.$$
+$$137\,(1 - x) + 225\,x = \qty{145.8}{}, \qquad x = \frac{\qty{145.8}{} - 137}{225 - 137} = \frac{\qty{8.8}{}}{88} = \qty{0.10}{}.$$
 
 So one metal atom in ten is radium. For 140 you get $3/88 = 0.034$, one in thirty. And the first sure sign, one unit above barium, needs $1/88$, one atom in about ninety. Below this the balance is blind, and the balance is not to blame.
 
@@ -87,7 +87,7 @@ In 1902 she weighed 0.09192 gram of the purest chloride, without water, and it g
 
 One formula unit $\ce{RaCl2}$ gives two of $\ce{AgCl}$, and $2 \times 143.2 = 286.4$. So the chloride has the weight
 
-$$286.4 \times \frac{0.09192}{0.08890} = 296.1,$$
+$$\qty{286.4}{} \times \frac{\qty{0.09192}{}}{\qty{0.08890}{}} = \qty{296.1}{},$$
 
 and without the two chlorines $296.1 - 70.8 = 225.3$. She prints 225.3. Her next two pairs of weights give us 225.9 and 223.9, and she prints 225.8 and 224.0. The mean is 225.0 for us and 225 for her.
 

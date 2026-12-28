@@ -16,7 +16,7 @@ Gerty and Carl Cori shared a Nobel Prize in 1947 for their work on glycogen [@wi
 
 - *How much of the brain's energy?* The review says that after three days ketone bodies give about 25 percent of what the brain needs. From its own grams, 41 of glucose and 21 of ketone bodies, one gets nearer to two fifths. We could not find the reason, and so the figure shows grams and no percent [@bougneres2026]. The amounts after six weeks come from another study with other people.
 - *A model of the run.* The two times of @eq:bdy-three-shares are chosen. In a real sprint they depend on the person, on the pace and on what was done before.
-- *Oxygen for fat.* Our 15 percent more ATP for each oxygen comes from the round numbers 32 and 106. The review says that fat needs about 10 percent more oxygen for the same ATP [@braunsperger2026].
+- *Oxygen for fat.* Our 16 percent more ATP for each oxygen comes from the round numbers 32 and 106. The review says that fat needs about 10 percent more oxygen for the same ATP [@braunsperger2026].
 - *Nine runners.* They were young men who trained. The glycogen was measured in the calf and in the liver by magnetic resonance, with an error of about 5 to 10 percent of each mean.
 - *Loss of nitrogen.* The nitrogen of the urine is not all in urea, and 6.25 is a mean for proteins.
 - *Two organs that are missing.* The kidney builds glucose, more so when a fast is long. The heart burns nearly anything. Both would make the map better and the page fuller.
