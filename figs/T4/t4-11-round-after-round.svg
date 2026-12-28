@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.72pt" height="212.47pt" viewBox="0 0 350.72 212.47">
 <!-- figure t4-11-round-after-round from figs/T4/t4-11-round-after-round.py, function draw; fig:btx-round-after-round -->
-<metadata id="m3-figure">{"name": "t4-11-round-after-round", "source": "figs/T4/t4-11-round-after-round.py", "function": "draw", "labels": ["fig:btx-round-after-round"], "sha256": "0eb51270142657ba0538e2347868967f082800f25ddccf2595a3cb41dc0d5720", "kind": "graph", "alt": "Two curves of points against the number of rounds from 0 to 12. The upper one, for 24 percent a round, reaches 75 percent after five rounds and 94 after ten. The lower one, for 16.8 percent a round, reaches 60 percent after five and 84 after ten."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-round-after-round", "source": "figs/T4/t4-11-round-after-round.py", "function": "draw", "labels": ["fig:btx-round-after-round"], "sha256": "9e7e56bdcd3a9df740b8144022f90a39fc0dd5088895f6d91919df310fad3581", "kind": "graph", "alt": "Two curves of points against the number of rounds from 0 to 12. The upper one, for 24 percent a round, reaches 75 percent after five rounds and 94 after ten. The lower one, for 16.8 percent a round, reaches 60 percent after five and 84 after ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

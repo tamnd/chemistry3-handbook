@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.72pt" height="194.47pt" viewBox="0 0 350.72 194.47">
 <!-- figure t4-11-boil-and-melt from figs/T4/t4-11-boil-and-melt.py, function draw; fig:btx-boil-and-melt -->
-<metadata id="m3-figure">{"name": "t4-11-boil-and-melt", "source": "figs/T4/t4-11-boil-and-melt.py", "function": "draw", "labels": ["fig:btx-boil-and-melt"], "sha256": "0ee8ffe54669268696f9b0f2b12a3946a0b7a118da0cf1ea807e4cf0ccf3f2c2", "kind": "graph", "alt": "Three bars on a scale from minus 60 to 160 degrees Celsius. Ortho-xylene melts at minus 25.4 and boils at 143.9, meta-xylene melts at minus 48 and boils at 139.2, para-xylene melts at 13.2 and boils at 138.3. The left ends lie far apart, the right ends almost under each other."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-boil-and-melt", "source": "figs/T4/t4-11-boil-and-melt.py", "function": "draw", "labels": ["fig:btx-boil-and-melt"], "sha256": "418247bf767eb183f231b9e5bcf7f8f3980d09141a32dca31b1152780a06d548", "kind": "graph", "alt": "Three bars on a scale from minus 60 to 160 degrees Celsius. Ortho-xylene melts at minus 25.4 and boils at 143.9, meta-xylene melts at minus 48 and boils at 139.2, para-xylene melts at 13.2 and boils at 138.3. The left ends lie far apart, the right ends almost under each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

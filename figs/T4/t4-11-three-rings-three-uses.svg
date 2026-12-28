@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t4-11-three-rings-three-uses from figs/T4/t4-11-three-rings-three-uses.py, function draw; fig:btx-three-rings-three-uses -->
-<metadata id="m3-figure">{"name": "t4-11-three-rings-three-uses", "source": "figs/T4/t4-11-three-rings-three-uses.py", "function": "draw", "labels": ["fig:btx-three-rings-three-uses"], "sha256": "e4940af8ffafc58b6bd9840201a4aa8a15ed895f15683972d3c9031452f19d8d", "kind": "drawing", "alt": "Three columns: benzene, toluene, xylenes, each with its ring. Bars give their shares of BTX in the liquid of a cracker, 48, 33 and 19 percent, and of a reformer, 17, 39 and 44 percent. Below stands what each becomes."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-three-rings-three-uses", "source": "figs/T4/t4-11-three-rings-three-uses.py", "function": "draw", "labels": ["fig:btx-three-rings-three-uses"], "sha256": "2a2ff1f069eb466a8dd491fece4634c8ed3e00b824c4ac8fa653f0c492c0e65e", "kind": "drawing", "alt": "Three columns: benzene, toluene, xylenes, each with its ring. Bars give their shares of BTX in the liquid of a cracker, 48, 33 and 19 percent, and of a reformer, 17, 39 and 44 percent. Below stands what each becomes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

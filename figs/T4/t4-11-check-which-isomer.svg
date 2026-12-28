@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t4-11-check-which-isomer from figs/T4/t4-11-check-which-isomer.py, function draw; fig:btx-check-which-isomer -->
-<metadata id="m3-figure">{"name": "t4-11-check-which-isomer", "source": "figs/T4/t4-11-check-which-isomer.py", "function": "draw", "labels": ["fig:btx-check-which-isomer"], "sha256": "f030c241525f7b8725410322434037738d96833e5c109731091fa78ebfa11337", "kind": "drawing", "alt": "Mixture A: benzene, melts at 5.5 and boils at 80.1 degrees, and ortho-xylene, melts at minus 25.4 and boils at 143.9. Mixture B: phenanthrene, three rings in a bent row, melts at 99 and boils at 336, and anthracene, three rings in a straight row, melts at 216 and boils at 340."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-check-which-isomer", "source": "figs/T4/t4-11-check-which-isomer.py", "function": "draw", "labels": ["fig:btx-check-which-isomer"], "sha256": "9410fb92b724d3a9a1139519bd86946297b4a672dbf54fe63bec6d954151f0fb", "kind": "drawing", "alt": "Mixture A: benzene, melts at 5.5 and boils at 80.1 degrees, and ortho-xylene, melts at minus 25.4 and boils at 143.9. Mixture B: phenanthrene, three rings in a bent row, melts at 99 and boils at 336, and anthracene, three rings in a straight row, melts at 216 and boils at 340."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

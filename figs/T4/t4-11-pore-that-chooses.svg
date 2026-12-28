@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t4-11-pore-that-chooses from figs/T4/t4-11-pore-that-chooses.py, function draw; fig:btx-pore-that-chooses -->
-<metadata id="m3-figure">{"name": "t4-11-pore-that-chooses", "source": "figs/T4/t4-11-pore-that-chooses.py", "function": "draw", "labels": ["fig:btx-pore-that-chooses"], "sha256": "cb7488885cf0ada10a50f2144f43308822cff5901a3e3d0b708f8fc8f856bc88", "kind": "drawing", "alt": "Two solids with pores. On the left the pore is narrow: slim molecules lie in it, broad ones stay outside. On the right the pore is wide: all kinds are in it, and slim ones sit close at the wall while broad ones move on and leave at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "t4-11-pore-that-chooses", "source": "figs/T4/t4-11-pore-that-chooses.py", "function": "draw", "labels": ["fig:btx-pore-that-chooses"], "sha256": "c640090ae7ceada2fba08c9f2fede9dd0d373af4a57a446e678218409a24c46b", "kind": "drawing", "alt": "Two solids with pores. On the left the pore is narrow: slim molecules lie in it, broad ones stay outside. On the right the pore is wide: all kinds are in it, and slim ones sit close at the wall while broad ones move on and leave at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -74,8 +74,8 @@ def hexa(c, x, y, r=0.55, groups=(), turn=0, colour="ink", width=1.2, fill=None,
     p = [at(turn + 60 * k) for k in range(6)]
     c.path(p, closed=True, color=colour, width=width, fill=fill, layer=layer)
     if inner:
-        for k in (0, 2, 4):
-            a, b = p[k], p[k + 1]
+        for k in inner if isinstance(inner, tuple) else (0, 2, 4):
+            a, b = p[k], p[(k + 1) % 6]
             s, e = [(x + 0.77 * (q[0] - x), y + 0.77 * (q[1] - y)) for q in (a, b)]
             c.segment((s[0] + 0.1 * (e[0] - s[0]), s[1] + 0.1 * (e[1] - s[1])), (e[0] - 0.1 * (e[0] - s[0]), e[1] - 0.1 * (e[1] - s[1])), color=colour, width=width, layer=layer)
     for a, what, ink in groups:
