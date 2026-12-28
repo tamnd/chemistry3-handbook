@@ -24,7 +24,7 @@ What does the formula say at its two ends? When the whole rock is liquid, $F = 1
 *Question.* A trace has $D = 0.01$. How much richer than the rock is the melt at $F$ = 0, 1, 5 and 20 percent?
 
 *Work.* Divide by $C_0$ and put in the numbers. For one percent:
-$$ \frac{C}{C_0} = \frac{1}{0.01 + 0.01\times0.99} = \frac{1}{0.0199} = 50 . $$
+$$ \frac{C}{C_0} = \frac{1}{\qty{0.01}{} + \qty{0.01}{}\times\qty{0.99}{}} = \frac{1}{\qty{0.0199}{}} = 50 . $$
 In the same way you get 100 for the first drop, 17 at five percent and 4.8 at twenty percent.
 
 *Check.* At 20 percent and $D$ near zero, a fifth of the rock holds all of the trace. So the melt should be nearly five times as rich. It is 4.8, and the missing part is still in the crystals.
@@ -60,8 +60,8 @@ It is easy to count in units of the chondrite. A rock with 2.7 has 2.7 times as 
 *Question.* The rock of @ex:ppm-bulk-d has 2.7 times the cerium and the ytterbium of the chondrite. Seven percent of it melts in one batch. What do the melt and the crystals have?
 
 *Work.* For cerium $D = 0.0212$, and
-$$ C = \frac{2.7}{0.0212 + 0.07\times0.9788} = \frac{2.7}{0.0897} = 30.1 , $$
-$$ C_\mathrm{s} = 0.0212\times30.1 = 0.64 . $$
+$$ C = \frac{\qty{2.7}{}}{\qty{0.0212}{} + \qty{0.07}{}\times\qty{0.9788}{}} = \frac{\qty{2.7}{}}{\qty{0.0897}{}} = \qty{30.1}{} , $$
+$$ C_\mathrm{s} = \qty{0.0212}{}\times\qty{30.1}{} = \qty{0.64}{} . $$
 For ytterbium $D = 0.1272$, and the same steps give 14.3 in the melt and 1.82 in the crystals.
 
 *Check.* The balance must close: $0.07\times30.1 + 0.93\times0.64 = 2.11 + 0.60 = 2.7$. It does.
@@ -98,7 +98,7 @@ The same trace, $D = 0.1$, in three liquids: one batch, the drop that leaves now
 *Question.* How much cerium does our rock give at 7 percent, once as a batch and once as all drops together?
 
 *Work.* The batch has 30.1. For the drops, $1/D = 1/0.0212 = 47.2$ and $0.93^{47.2} = 0.033$, so
-$$ \bar C = \frac{2.7}{0.07}\,(1-0.033) = 37.3 . $$
+$$ \bar C = \frac{\qty{2.7}{}}{\qty{0.07}{}}\,(1-\qty{0.033}{}) = \qty{37.3}{} . $$
 
 *Check.* If all cerium were in the melt, it would have $2.7/0.07 = 38.6$. Both numbers are below it, and they must be.
 

@@ -44,7 +44,7 @@ The rock with a tenth of melt. Four squares are melt, and each has a place. Of t
 With 4 slips *melt* among 13, a guest gets into the melt with a chance of $4/13 = 0.31$. Of twenty guests this is 6 on the average. With 8 of 16 it is 10, and with 20 of 25 it is 16.
 
 Now ask how *rich* the melt is. At a tenth of melt, 6.2 of 20 guests are 31 percent of the trace, in 10 percent of the rock. So the melt is 3.1 times as rich as the rock. @eq:ppm-batch says
-$$ \frac{C}{C_0} = \frac{1}{0.25 + 0.1\times0.75} = 3.1 . $$
+$$ \frac{C}{C_0} = \frac{1}{\qty{0.25}{} + \qty{0.1}{}\times\qty{0.75}{}} = \qty{3.1}{} . $$
 The same number. For the other two it is 2.5 and 1.6. The slips *are* the formula: the melt has $F$ places, the crystals have $D(1-F)$ places, and the melt gets its part $F/(F + D(1-F))$ of the guests.
 
 | Melted share | Guests in the melt, mean | Usual scatter | How much richer | One simulated game |

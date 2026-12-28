@@ -62,8 +62,8 @@ Garnet stands in mantle rock only where the pressure is high. In a rock with alu
 *Question.* We put 4 percent of garnet into our mantle rock and scale the other three down. Seven percent melts. What changes for cerium, and what for ytterbium?
 
 *Work.* The new coefficients are
-$$ D_\mathrm{Ce} = 0.96\times0.0212 + 0.04\times0.028 = 0.021 , $$
-$$ D_\mathrm{Yb} = 0.96\times0.1272 + 0.04\times11.5 = 0.582 . $$
+$$ D_\mathrm{Ce} = \qty{0.96}{}\times\qty{0.0212}{} + \qty{0.04}{}\times\qty{0.028}{} = \qty{0.021}{} , $$
+$$ D_\mathrm{Yb} = \qty{0.96}{}\times\qty{0.1272}{} + \qty{0.04}{}\times\qty{11.5}{} = \qty{0.582}{} . $$
 With @eq:ppm-batch and 2.7 at the start the melt has 30.0 of cerium and 4.4 of ytterbium.
 
 *Check.* Without garnet it was 30.1 and 14.3. The cerium has not noticed anything, and this is right, because its $D$ hardly moved.

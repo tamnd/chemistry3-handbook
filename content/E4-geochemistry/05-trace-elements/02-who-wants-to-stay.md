@@ -49,8 +49,8 @@ This is the *bulk* coefficient. It is a mean of the minerals, and each counts wi
 *Question.* The upper mantle is mostly olivine and pyroxene. Our model rock, the one of @sec:fdr-peridotite, has 57 percent olivine, 28 percent orthopyroxene and 15 percent diopside. What is $D$ for cerium and for ytterbium?
 
 *Work.*
-$$ D_\mathrm{Ce} = 0.57\times0.0069 + 0.28\times0.024 + 0.15\times0.070 = 0.021 , $$
-$$ D_\mathrm{Yb} = 0.57\times0.014 + 0.28\times0.34 + 0.15\times0.16 = 0.127 . $$
+$$ D_\mathrm{Ce} = \qty{0.57}{}\times\qty{0.0069}{} + \qty{0.28}{}\times\qty{0.024}{} + \qty{0.15}{}\times\qty{0.070}{} = \qty{0.021}{} , $$
+$$ D_\mathrm{Yb} = \qty{0.57}{}\times\qty{0.014}{} + \qty{0.28}{}\times\qty{0.34}{} + \qty{0.15}{}\times\qty{0.16}{} = \qty{0.127}{} . $$
 
 *Check.* A mean must lie between the smallest and the largest value: 0.021 lies between 0.0069 and 0.070, and 0.127 between 0.014 and 0.34.
 

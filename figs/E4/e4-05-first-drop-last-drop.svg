@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-05-first-drop-last-drop from figs/E4/e4-05-batch.py, function three; fig:ppm-first-drop-last-drop -->
-<metadata id="m3-figure">{"name": "e4-05-first-drop-last-drop", "source": "figs/E4/e4-05-batch.py", "function": "three", "labels": ["fig:ppm-first-drop-last-drop"], "sha256": "a39d0d6aa96f19334dff3d8fc992645ece8873f79a88ec1fc6d8306b89ad8723", "kind": "graph", "alt": "Three lines against the melted share from 0 to 40 percent, for D = 0.1, all starting at 10 times. The drop that leaves now falls fastest and is near zero at 30 percent. All drops together and the batch fall slowly side by side, to 2.5 and 2.2 at 40 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-first-drop-last-drop", "source": "figs/E4/e4-05-batch.py", "function": "three", "labels": ["fig:ppm-first-drop-last-drop"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "graph", "alt": "Three lines against the melted share from 0 to 40 percent, for D = 0.1, all starting at 10 times. The drop that leaves now falls fastest and is near zero at 30 percent. All drops together and the batch fall slowly side by side, to 2.5 and 2.2 at 40 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

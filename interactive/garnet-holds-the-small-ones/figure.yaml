@@ -3,43 +3,43 @@
 # The still picture is figs/E4/e4-05-patterns.py, garnet-holds-the-small-ones.
 inputs:
   - key: garnet
-    label: {en: "Garnet in the rock, percent", vi: "Granat trong đá, phần trăm"}
+    label: {en: "Garnet in the rock, percent", vi: "Garnet trong hòn đá, phần trăm"}
     min: 0
     max: 10
     step: 0.5
     start: 4
   - key: share
-    label: {en: "Melted share of the rock, percent", vi: "Phần đá đã nóng chảy, phần trăm"}
+    label: {en: "Melted share of the rock, percent", vi: "Phần nóng chảy của hòn đá, phần trăm"}
     min: 1
     max: 20
     step: 1
     start: 7
 readout:
   - key: ce
-    label: {en: "Cerium of the melt, over the chondrite", vi: "Ceri của phần chảy, so với chondrite"}
+    label: {en: "Cerium of the melt, over the chondrite", vi: "Cerium trong khối nóng chảy, so với chondrite"}
     digits: 1
   - key: yb
-    label: {en: "Ytterbium of the melt, over the chondrite", vi: "Ytterbi của phần chảy, so với chondrite"}
+    label: {en: "Ytterbium of the melt, over the chondrite", vi: "Ytterbium trong khối nóng chảy, so với chondrite"}
     digits: 1
   - key: slope
-    label: {en: "Slope, cerium over ytterbium", vi: "Độ dốc, ceri trên ytterbi"}
+    label: {en: "Slope, cerium over ytterbium", vi: "Độ dốc, cerium trên ytterbium"}
     digits: 1
 say:
   start:
     en: "The state of the text: 4 percent of garnet, 7 percent melted. Take the garnet away and watch both ends."
-    vi: "Trạng thái của bài: 4 phần trăm granat, 7 phần trăm nóng chảy. Hãy bỏ granat đi và xem cả hai đầu."
+    vi: "Đây là trường hợp trong bài: 4 phần trăm garnet, 7 phần trăm nóng chảy. Hãy bỏ garnet đi và nhìn cả hai đầu."
   no-garnet:
     en: "No garnet: the slope comes from the small share. Melt more, and the line becomes flatter."
-    vi: "Không có granat: độ dốc đến từ phần chảy nhỏ. Cho chảy nhiều hơn thì đường bằng hơn."
+    vi: "Không có garnet: độ dốc là do phần nóng chảy nhỏ. Cho đá nóng chảy nhiều hơn thì đường bớt dốc."
   steeper:
     en: "Steeper than in the text. Look which end has moved."
-    vi: "Dốc hơn trong bài. Hãy xem đầu nào đã đổi."
+    vi: "Dốc hơn trong bài. Hãy xem đầu nào đã dịch chuyển."
   gentler:
     en: "Gentler than in the text. Less garnet does it, and a larger share as well."
-    vi: "Thoải hơn trong bài. Ít granat hơn làm được điều đó, và phần chảy lớn hơn cũng vậy."
+    vi: "Thoải hơn trong bài. Bớt garnet thì được như vậy, và tăng phần nóng chảy cũng thế."
   as-steep:
     en: "The same slope as in the text, from another rock and another share. The slope cannot tell the two apart."
-    vi: "Cùng độ dốc như trong bài, từ một đá khác và một phần chảy khác. Độ dốc không phân biệt được hai trường hợp."
+    vi: "Cùng độ dốc như trong bài, nhưng từ một hòn đá khác và một phần nóng chảy khác. Chỉ nhìn độ dốc thì không phân biệt được hai trường hợp."
 # The numbers come from a second program, which solves the balance of masses by halving an interval and does not use the formula of the figure.
 checks:
   - in: {garnet: 4, share: 7}

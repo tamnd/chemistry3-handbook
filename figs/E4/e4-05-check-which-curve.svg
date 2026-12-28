@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e4-05-check-which-curve from figs/E4/e4-05-batch.py, function which; fig:ppm-check-which-curve -->
-<metadata id="m3-figure">{"name": "e4-05-check-which-curve", "source": "figs/E4/e4-05-batch.py", "function": "which", "labels": ["fig:ppm-check-which-curve"], "sha256": "a39d0d6aa96f19334dff3d8fc992645ece8873f79a88ec1fc6d8306b89ad8723", "kind": "graph", "alt": "Three lines against the melted share from 0 to 30 percent, on a scale of powers of ten. A starts near 8 and falls to 2.6. B is nearly flat just below 1. C starts above 100 and falls steeply to 3.3."}</metadata>
+<metadata id="m3-figure">{"name": "e4-05-check-which-curve", "source": "figs/E4/e4-05-batch.py", "function": "which", "labels": ["fig:ppm-check-which-curve"], "sha256": "29cfde7e5b0835c7d5f3a2aa021c9c23673b22bb4882d6af049aec098c1af778", "kind": "graph", "alt": "Three lines against the melted share from 0 to 30 percent, on a scale of powers of ten. A starts near 8 and falls to 2.6. B is nearly flat just below 1. C starts above 100 and falls steeply to 3.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

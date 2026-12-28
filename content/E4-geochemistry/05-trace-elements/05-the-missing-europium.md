@@ -36,8 +36,8 @@ where $F$ is now the share of the melt that is *still liquid*. For $D = 0$ it is
 *Question.* A melt has a flat pattern: Sm, Eu and Gd are all 1. Half of it crystallises, and only plagioclase forms and leaves. How deep is the notch in the melt?
 
 *Work.* With $F = 0.5$ and $D$ = 0.067, 0.34 and 0.063:
-$$ \mathrm{Sm}: 0.5^{-0.933} = 1.91 , \qquad \mathrm{Eu}: 0.5^{-0.66} = 1.58 , \qquad \mathrm{Gd}: 0.5^{-0.937} = 1.91 . $$
-$$ \mathrm{Eu/Eu^{*}} = \frac{1.58}{1.91} = 0.83 . $$
+$$ \mathrm{Sm}: \qty{0.5}{}^{\qty{-0.933}{}} = \qty{1.91}{} , \qquad \mathrm{Eu}: \qty{0.5}{}^{\qty{-0.66}{}} = \qty{1.58}{} , \qquad \mathrm{Gd}: \qty{0.5}{}^{\qty{-0.937}{}} = \qty{1.91}{} . $$
+$$ \mathrm{Eu/Eu^{*}} = \frac{\qty{1.58}{}}{\qty{1.91}{}} = \qty{0.83}{} . $$
 
 *Check.* The crystals that left must have what is missing. Half of the mass, with $2-1.91 = 0.09$ of samarium and $2-1.58 = 0.42$ of europium. Their own ratio is 4.8, a high hill. Notch and hill together give back the flat line.
 
