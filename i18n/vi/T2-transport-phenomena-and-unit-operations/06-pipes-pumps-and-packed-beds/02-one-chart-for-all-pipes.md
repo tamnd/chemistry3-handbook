@@ -18,30 +18,30 @@ $$ \Delta p = f\,\frac{L}{d}\,\frac{\rho\bar u^2}{2},\qquad H_\mathrm{f} = f\,\f
 $\Delta p$ là áp suất mà ma sát lấy đi. Con số $f$ không có đơn vị.
 :::
 
-Có thể đọc $f$ như một phần chia. Qua một đoạn ống có chiều dài bằng bề ngang, dòng chảy mất một phần $f$ động năng của nó. Giá trị thường gặp là 0,02. Vậy sau quãng đường bằng năm mươi lần bề ngang, toàn bộ động năng đã được trả một lần.
+Có thể đọc $f$ như một tỉ lệ. Qua một đoạn ống có chiều dài bằng bề ngang, dòng chảy mất đi $f$ lần động năng của nó. Giá trị thường gặp là 0,02. Vậy sau quãng đường bằng năm mươi lần bề ngang, toàn bộ động năng đã được trả một lần.
 
 Hãy cẩn thận khi mở một cuốn sách khác. Nhiều sách dùng một hệ số ma sát *nhỏ hơn bốn lần*, cũng với chữ ấy. Hệ số của chúng tôi là hệ số bằng $64/\mathrm{Re}$ khi chảy êm.
 
 Số 64 ấy từ đâu ra? Đó không phải một định luật mới. Hãy đặt $\Delta p = 32\,\eta L\bar u/d^2$, tức là định luật Hagen-Poiseuille viết với tốc độ trung bình, vào định nghĩa:
 $$ f = \frac{32\,\eta L\bar u}{d^2}\times\frac{2d}{L\rho\bar u^2} = \frac{64\,\eta}{\rho\bar ud} = \frac{64}{\mathrm{Re}} . $$ {#eq:pum-laminar}
 
-Còn dòng chảy rối? Hệ số ma sát chỉ có thể phụ thuộc vào những con số thuần tuý. Với ống có thành nhẵn bóng thì chỉ có một con số như thế, là số Reynolds. Vậy mọi ống nhẵn, hẹp hay rộng, đựng nước, không khí hay dầu, đều phải nằm trên *một đường cong*. Có đúng thế không?
+Còn dòng chảy rối? Hệ số ma sát chỉ có thể phụ thuộc vào những con số thuần tuý. Với ống có thành nhẵn bóng thì chỉ có một con số như thế, là số Reynolds. Vậy mọi ống nhẵn, hẹp hay rộng, dẫn nước, không khí hay dầu, đều phải nằm trên *một đường cong*. Có đúng thế không?
 
 ## Giản đồ {#sec:pum-chart}
 
 ::: figure fig:pum-friction-chart {fig=t2-06-friction-chart width=1}
-Hệ số ma sát của các ống nhẵn, do đo được [@josephyang2008]. Vòng rỗng là của một ống ở Oregon, chấm đặc là của một cỗ máy lớn ở Princeton. Đường thẳng là $64/\mathrm{Re}$, còn đường cong là @eq:pum-smooth. Cả hai trục đều đi theo luỹ thừa của mười.
+Hệ số ma sát của các ống nhẵn, số liệu đo được [@josephyang2008]. Vòng rỗng là của một ống ở Oregon, chấm đặc là của một cỗ máy lớn ở Princeton. Đường thẳng là $64/\mathrm{Re}$, còn đường cong là @eq:pum-smooth. Cả hai trục đều đi theo luỹ thừa của mười.
 :::
 
 Đúng thế (@fig:pum-friction-chart). Trong hình có 85 điểm đo của hai nhóm nghiên cứu. Khó có hai cỗ máy nào khác nhau hơn. Ở Princeton, không khí nén đi qua một cỗ máy nặng khoảng 25 tấn. Ở Oregon, các chất khí và helium lỏng đi qua một cái ống nặng khoảng 30 gam [@josephyang2008]. Ở chỗ hai bộ điểm chồng lên nhau, chúng khớp nhau trong vòng vài phần trăm.
 
 Hãy đi dọc hình từ trái sang phải.
 
-- *Đến khoảng 2300*, các điểm đi theo $64/\mathrm{Re}$. Chúng tôi đếm được 29 điểm ở dưới 2000, và chúng nằm từ thấp hơn đường 3 % đến cao hơn đường 16 %. Đây là một định luật, và không có gì phải khớp.
+- *Đến khoảng 2300*, các điểm đi theo $64/\mathrm{Re}$. Chúng tôi đếm được 29 điểm ở dưới 2000, và chúng nằm từ thấp hơn đường 3 % đến cao hơn đường 16 %. Đây là một định luật, và không có con số nào phải chỉnh cho khớp.
 - *Từ 2300 đến khoảng 4000*, các điểm nhảy lung tung. Lúc này dòng chảy êm, lúc khác lại rối. Đừng tin con số nào ở đây, dù đọc trên giản đồ hay tính bằng công thức.
 - *Trên 4000*, các điểm giảm chậm, theo một đường cong càng lúc càng thoải.
 
-Cho phần cuối này có một công thức được khớp với các phép đo:
+Phần cuối này có một công thức, tìm ra bằng cách khớp với các số đo:
 $$ \frac{1}{\sqrt f} = 2\log_{10}\!\left(\frac{\mathrm{Re}\,\sqrt f}{\qty{2.51}{}}\right) . $$ {#eq:pum-smooth}
 Đó là một *công thức thực nghiệm*. Nó dùng cho ống nhẵn khi chảy rối, từ 4000 đến hết hình ở 35 triệu, và cả 44 điểm ở đó cách nó không quá 5 %. Ẩn $f$ đứng ở cả hai vế. Trông đáng sợ hơn thực tế. Đặt 0,02 vào vế phải, bạn được một $f$ tốt hơn, rồi lại đặt nó vào. Sau ba vòng thì nó đứng yên.
 
@@ -80,7 +80,7 @@ Hãy viết $k_\mathrm{s}$ cho chiều cao của các hạt. Colebrook và White
 $$ \frac{1}{\sqrt f} = -2\log_{10}\!\left(\frac{k_\mathrm{s}}{\qty{3.7}{}\,d} + \frac{\qty{2.51}{}}{\mathrm{Re}\,\sqrt f}\right) . $$ {#eq:pum-rough}
 Đây cũng là một công thức thực nghiệm. Nó dùng được trên 4000. Bỏ phần thứ nhất trong ngoặc, nó là @eq:pum-smooth. Bỏ phần thứ hai, nó là định luật của phần nằm ngang,
 $$ f = \frac{1}{\left(2\log_{10}(\qty{3.7}{}\,d/k_\mathrm{s})\right)^2} . $$ {#eq:pum-flat}
-Trong ngoặc là $k_\mathrm{s}/d$, và đó mới là điều đáng kể: chiều cao của các gờ *so với bề ngang của ống*.
+Trong ngoặc là $k_\mathrm{s}/d$, và đó mới là điều quan trọng: chiều cao của các gờ *so với bề ngang của ống*.
 
 | Ống mới bằng | $k_\mathrm{s}$, mm | $f$ ít nhất trong ống 100 mm |
 | --- | ---: | ---: |
@@ -104,7 +104,7 @@ Năm 1944, Lewis Moody, giáo sư thuỷ lực ở Princeton, vẽ các đườn
 
 Bây giờ đến câu hỏi lúc đầu. Lưu lượng $\dot V$ đã cho, và ống rộng gấp đôi. Tốc độ tỉ lệ với $1/d^2$, nên nó giảm còn một phần tư. Đặt $\bar u = 4\dot V/(\pi d^2)$ vào @eq:pum-friction:
 $$ \Delta p = \frac{8}{\pi^2}\,f\,\frac{\rho L\dot V^2}{d^5} . $$ {#eq:pum-fifth}
-Ở đó có luỹ thừa *năm*. Bốn lần là do tốc độ, vì nó được tính hai lần, và một lần là do $1/d$. Với cùng $f$, ma sát giảm còn $1/32$. Hệ số ma sát có thay đổi chút ít, nên trong ống thật thì còn khoảng một phần ba mươi.
+Ở đó có luỹ thừa *năm*. Bốn bậc là do tốc độ, vì tốc độ có mặt hai lần, và một bậc là do $1/d$. Với cùng $f$, ma sát giảm còn $1/32$. Hệ số ma sát có thay đổi chút ít, nên trong ống thật thì còn khoảng một phần ba mươi.
 
 ::: figure fig:pum-width-and-loss {fig=t2-06-width-and-loss width=1}
 Ma sát của 10 m³/h nước dọc 1 km ống thép theo bề ngang, tính bằng @eq:pum-rough. Bốn chấm là bốn ống của ví dụ. Từ 50 lên 100 mm, tổn thất giảm còn một phần ba mươi.

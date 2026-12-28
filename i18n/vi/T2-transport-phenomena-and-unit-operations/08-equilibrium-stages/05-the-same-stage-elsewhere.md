@@ -34,7 +34,7 @@ $$ \frac{1}{1 + r + r^2 + \dots + r^n} . $$ {#eq:eqs-counter-wash}
 2. Cân bằng của chậu $i$: áo mang vào $c_{i-1}$ và nước mang vào $r\,c_{i+1}$. Đi ra là $c_i$ theo áo và $r\,c_i$ theo nước. Vậy $c_{i-1} - c_i = r\,(c_i - c_{i+1})$.
 3. Nói bằng lời: *mỗi độ giảm lớn gấp $r$ lần độ giảm ở ngay sau nó.*
 4. Nước cuối dãy là nước sạch, nên $c_{n+1} = 0$, và độ giảm cuối cùng chính là $c_n$. Các độ giảm trước nó là $r\,c_n$, $r^2c_n$, và cứ thế đến $r^nc_n$.
-5. Mọi độ giảm cộng lại đưa từ $c_0$ về không: $c_0 = c_n\,(1 + r + \dots + r^n)$. Rồi chia.
+5. Mọi độ giảm cộng lại đưa từ $c_0$ về 0: $c_0 = c_n\,(1 + r + \dots + r^n)$. Rồi chia.
 :::
 
 ::: example ex:eqs-buckets (Một lượng nước, ba thứ tự)
@@ -44,7 +44,7 @@ Có ba thể tích nước cho một thể tích ở lại trong vải. Còn l�
 - *Chia làm ba phần:* $1/(1 + 1)^3 = 12{,}5$ phần trăm.
 - *Ba chậu, ngược chiều:* $1/(1 + 3 + 9 + 27) = 1/40 = 2{,}5$ phần trăm.
 
-*Nhìn lại.* Cách thứ ba tốt hơn cách thứ hai năm lần, với cùng lượng nước và cùng số chậu. Nó có hai điều kiện. Phải có nhiều cái áo nối nhau, và phải có người chuyển nước từ chậu này sang chậu kia. Với chỉ một cái áo thì cách thứ hai là cách tốt nhất mà bạn làm được.
+*Nhìn lại.* Cách thứ ba tốt gấp năm lần cách thứ hai, với cùng lượng nước và cùng số chậu. Nó có hai điều kiện. Phải có nhiều cái áo nối nhau, và phải có người chuyển nước từ chậu này sang chậu kia. Với chỉ một cái áo thì cách thứ hai là cách tốt nhất mà bạn làm được.
 :::
 
 ::: figure fig:eqs-wash-curves {fig=t2-08-wash-curves width=1}
@@ -57,7 +57,7 @@ Bây giờ bạn thấy xô nước và cái tháp là một. Hồi lưu ở đ�
 
 ## Hai chất lỏng không trộn vào nhau {#sec:eqs-two-liquids}
 
-Hãy lắc một chất lỏng kiểu nước với một chất lỏng kiểu dầu, và một chất tan đi từ bên này sang bên kia cho đến khi hai bên đồng ý. Rồi để chúng lắng. Đó cũng là một bậc (@fig:eqs-two-liquids-a-stage). Tập F2 đã làm việc này với một chất màu trong bếp (@def:dis-extraction), và thấy rằng nhiều phần nhỏ lấy ra được nhiều hơn một phần lớn (@law:dis-many-portions). Bạn vừa gặp lại chính định luật ấy với một cái áo. Chỉ có một điều mới là chất tan thích một trong hai chất lỏng hơn: ở đây hai bên không đồng ý ở cùng một nồng độ, mà ở một *tỉ số* cố định.
+Hãy lắc một chất lỏng kiểu nước với một chất lỏng kiểu dầu, và một chất tan đi từ bên này sang bên kia cho đến khi hai bên đồng ý. Rồi để chúng lắng. Đó cũng là một bậc (@fig:eqs-two-liquids-a-stage). Tập F2 đã làm việc này với một chất màu trong bếp (@def:dis-extraction), và thấy rằng nhiều phần nhỏ lấy ra được nhiều hơn một phần lớn (@law:dis-many-portions). Bạn vừa gặp lại chính định luật ấy với một cái áo. Chỉ có một điều mới là chất tan thích một trong hai chất lỏng hơn: ở đây hai bên không đồng ý ở *cùng một* nồng độ, mà ở một *tỉ số* cố định.
 
 ::: figure fig:eqs-two-liquids-a-stage {fig=t2-08-two-liquids-a-stage width=1}
 Trước, trong và sau khi lắc. Các chấm là chất tan. Trong khi bạn lắc, các giọt nhỏ và quãng đường ngắn. Sau khi lắng thì có hai dòng đồng ý với nhau.

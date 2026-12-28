@@ -31,7 +31,7 @@ You have already seen these numbers in the stacks. In the cubic stack the filled
 Rutile is one form of titanium dioxide. The white powder in wall paint is often this. Its cell is a box with a square floor, 459.3 pm by 459.3 pm, and it is only 295.9 pm high [@cod9004141]. Titanium sits at the corners and in the middle. All four oxide ions of the cell come from a single number.
 
 ::: example ex:hol-rutile (Six distances from one number)
-In rutile oxide sits at $(x,x,0)$, and the paper gives $x = 0.3051$. How far is it from titanium?
+In rutile oxide sits at $(x,x,0)$, and the paper gives $x = 0.3051$. (Here $x$ is a place in the cell, as a share of the edge $a$. It is not the radius of a guest, as in @sec:hol-two-triangles.) How far is oxide from titanium?
 
 *Titanium at the corner.* The distance is along the diagonal of the floor:
 $$ \sqrt2\cdot0.3051\cdot\qty{459.3}{pm} = \qty{198.2}{pm} . $$
@@ -87,7 +87,7 @@ What do the crystals say? Among the linked pairs in 5000 oxides 63 percent share
 How the pairs of polyhedra in about 5000 oxides are linked [@george2020]. Counted for polyhedra with up to 8 corners only, faces are less than 2 percent.
 :::
 
-The rule holds as a trend. And there are crystals that pay the price. In corundum, Al₂O₃, pairs of octahedra share a face [@cod1000017]. Two thirds of the large holes in a hexagonal stack are filled, and no way of filling them avoids all the faces. But look at the distances. In ideal octahedra the two aluminium ions would be 221 pm apart. The record gives 265 pm. Both ions have moved away from the shared face, toward the free side. Three oxide ions are now at 186 pm and three at 197 pm.
+The rule holds as a trend. And there are crystals that pay the price. In corundum, Al₂O₃, pairs of octahedra share a face [@cod1000017]. Two thirds of the large holes in a hexagonal stack are filled, and no way of filling them avoids all the faces. But look at the distances. In ideal octahedra the two aluminium ions would be 221 pm apart. The record gives 265.5 pm. Both ions have moved away from the shared face, toward the free side. Three oxide ions are now at 186 pm and three at 197 pm.
 
 A sapphire scratches nearly every other stone [@wikipediacorundum2026], and its octahedra share faces. So "less stable" in a rule is a comparison. It is not a verdict.
 

@@ -14,10 +14,10 @@ Hãy nhìn lại @eq:rdc-living. Chất khơi mào đứng dưới một dấu c
 
 Còn độ dài? Số mạch đang sống gấp đôi, nên mỗi mạch gặp bạn sớm gấp đôi. Nó sống bằng một nửa thời gian, và nhận một nửa số đơn vị. Độ dài trung bình giảm còn *một nửa*.
 
-Ở trang đầu, bạn đã chọn "gấp đôi" và "một nửa" chưa? Nếu có, bạn đã thấy điều cốt lõi. Nếu bạn chọn "gấp bốn" cho tốc độ, bạn đã đếm các lần ra đời và quên các cái chết. Nếu bạn chọn "dài hơn" cho độ dài, bạn đang ở trong cái bẫy của @mis:rdc-more-starter.
+Ở trang đầu, có phải bạn đã chọn "gấp đôi" và "một nửa"? Nếu đúng thế, bạn đã thấy điều cốt lõi. Nếu bạn chọn "gấp bốn" cho tốc độ, bạn đã đếm các lần ra đời và quên các cái chết. Nếu bạn chọn "dài hơn" cho độ dài, bạn đang ở trong cái bẫy của @mis:rdc-more-starter.
 
 ::: figure fig:rdc-root {fig=m1-07-rate-with-the-square-root width=1}
-Tốc độ và độ dài theo lượng chất khơi mào, cả hai tính bằng bội số của bình đầu tiên, trên các trục đi theo những hệ số bằng nhau. Một đường lên với độ dốc 1/2, đường kia xuống với độ dốc −1/2. Kết quả tính.
+Tốc độ và độ dài theo lượng chất khơi mào, cả hai tính bằng bội số của bình đầu tiên, trên các trục mà mỗi nấc nhân với cùng một số. Một đường lên với độ dốc 1/2, đường kia xuống với độ dốc −1/2. Kết quả tính.
 :::
 
 ::: figure fig:rdc-double {fig=m1-07-double-the-starter interactive=double-the-starter width=1}

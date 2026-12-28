@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đặt một nhóm methyl lên đúng nguyên tử carbon ấy của styrene, và trần của nó rơi từ 395 xuống 66 °C. Một bảng nhiệt độ trần của các monomer nguyên chất nói như vậy [@wikipediaceiling2026]. Một nhóm nhỏ làm mất hơn 300 độ. Sao nó làm được điều đó?
+Đặt thêm một nhóm methyl vào đúng chỗ, trên một nguyên tử carbon của styrene, và trần của nó rơi từ 395 xuống 66 °C. Một bảng nhiệt độ trần của các monomer nguyên chất nói như vậy [@wikipediaceiling2026]. Một nhóm nhỏ làm mất hơn 300 độ. Sao nó làm được điều đó?
 
 ::: figure fig:cei-two-groups {fig=m1-08-two-groups-in-the-way width=1}
 Styrene và α-methylstyrene, mỗi chất kèm mắt xích của nó. Ở styrene, một nguyên tử carbon của liên kết đôi có một nhóm và nguyên tử kia không có nhóm nào. Ở α-methylstyrene, cũng nguyên tử ấy có hai nhóm.
@@ -28,7 +28,7 @@ Roberts đã làm phép tính này năm 1950 [@roberts1950heats, pages 222 and 2
 Hiệu số là 6,4 kcal/mol, tức 27 kJ/mol. Một phần ba nhiệt đã tiêu vào sự chen chúc.
 :::
 
-Ông tìm thấy cùng phần ấy ở cả ba loại monomer chen chúc trong danh sách của mình, 2-methylpropene, α-methylstyrene và các methacrylate: chúng toả khoảng hai phần ba mức mà người ta chờ đợi. Và ông thấy rằng hai đơn vị đứng với nhau thì chưa cảm thấy gì. Sự chen chúc bắt đầu từ đơn vị thứ ba [@roberts1950heats, pages 228 and 229].
+Ông tìm thấy cùng phần ấy ở cả ba loại monomer chen chúc trong danh sách của mình, 2-methylpropene, α-methylstyrene và các methacrylate: chúng toả khoảng hai phần ba mức dự đoán. Và ông thấy rằng hai đơn vị đứng với nhau thì chưa cảm thấy gì. Sự chen chúc bắt đầu từ đơn vị thứ ba [@roberts1950heats, pages 228 and 229].
 
 ## Từ ít nhiệt hơn đến trần thấp hơn {#sec:cei-less-heat}
 
@@ -62,9 +62,9 @@ Bảng ấy có mục thứ tám, và nó nằm ngoài hình của chúng ta: 11
 
 ## Quy tắc hết hiệu lực ở đâu {#sec:cei-where-the-rule-ends}
 
-Có thể làm cho sự chen chúc lớn đến mức không gì lớn lên được nữa không? Có. Theo kinh nghiệm, một monomer mà bên cạnh nhóm thứ hai có một nhóm to hơn methyl thì khó polymer hoá, nói chung là thế. Khi thay methyl bằng ethyl ở các methacrylate, trần rơi thêm khoảng 150 °C [@lohmann2024].
+Có thể làm cho sự chen chúc lớn đến mức không gì lớn lên được nữa không? Có. Theo kinh nghiệm, một monomer mà bên cạnh nhóm thứ hai có một nhóm to hơn methyl thì nói chung rất khó polymer hoá. Khi thay methyl bằng ethyl ở các methacrylate, trần rơi thêm khoảng 150 °C [@lohmann2024].
 
-Quy tắc này chỉ nhìn một nguyên tử carbon. Nếu hai nhóm nằm trên hai nguyên tử *khác nhau* của liên kết đôi thì cái trần không phải là rắc rối duy nhất. Khi ấy đầu đang sống khó đến gần, và sự lớn lên chậm ngay cả khi còn xa dưới trần. Chậm và không thể là hai điều khác nhau: một sự lớn lên chậm thì cần thời gian, hoặc cần một kẻ giúp việc. Một sự lớn lên không thể xảy ra thì cần nhiệt độ khác hoặc nồng độ khác.
+Quy tắc này chỉ nhìn một nguyên tử carbon. Nếu hai nhóm nằm trên hai nguyên tử *khác nhau* của liên kết đôi thì cái trần không phải là rắc rối duy nhất. Khi ấy đầu đang sống khó đến gần, và sự lớn lên chậm ngay cả khi còn xa dưới trần. Chậm và không thể là hai điều khác nhau: một sự lớn lên chậm thì cần thời gian, hoặc cần một chất giúp. Một sự lớn lên không thể xảy ra thì cần nhiệt độ khác hoặc nồng độ khác.
 
 ::: check chk:crowded-monomers
 1. Vì sao hai nhóm trên một nguyên tử carbon gây khó cho mạch mà không gây khó cho monomer?

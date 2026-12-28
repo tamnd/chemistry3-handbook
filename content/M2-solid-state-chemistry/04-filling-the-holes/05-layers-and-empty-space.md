@@ -47,7 +47,7 @@ Computed with hard balls for the layers of cadmium iodide. A lithium ion fits in
 :::
 
 ::: remark rem:hol-guests (What the balls leave out)
-This is geometry, and only that. A lithium *ion* brings the charge +1, and somebody must take the electron that belongs to it. In cadmium iodide nobody wants to. A metal that can change its charge must be in the filled floor, for example titanium or cobalt. A sulfide or an oxide with layers of this kind can take lithium up and give it back, again and again. The battery of a phone works in this way. Volume M13 is about these hosts.
+This is geometry, and only that. A lithium *ion* brings the charge +1, and somebody must take the electron that belongs to it. In cadmium iodide no ion has a place for it. A metal that can change its charge must be in the filled floor, for example titanium or cobalt. A sulfide or an oxide with layers of this kind can take lithium up and give it back, again and again. The battery of a phone works in this way. Volume M13 is about these hosts.
 :::
 
 So the empty floor is good for two things. The crystal can split there, and small guests can go in and out there. Both come from one line in the table of fillings: *large holes, every second floor*.

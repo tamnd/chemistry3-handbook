@@ -90,7 +90,7 @@ Nước 25 °C dưới không khí chứa 0,27 mol/m³ oxygen khi đã no. Một
 *Trở lực nào?* Da ướt có 34 °C. Không khí sát mặt nước chứa 2,08 mol/m³ hơi nước, và căn phòng 25 °C có 0,64 mol/m³. Lấy một màng đứng yên 3 mm và $D = 2{,}5\times10^{-5}$ m²/s. Một mol nước mang theo 43,6 kJ.
 
 - *(a)* Tính trở lực của màng không khí, mật độ dòng, và lượng nhiệt rời một mét vuông trong một giây.
-- *(b)* Da khô cho ra ít nước hơn nhiều. Lấy 6 g cho một mét vuông trong một giờ, đây là số tròn của chúng tôi. Bây giờ cả trở lực là bao nhiêu, và phần của chính lớp da là bao nhiêu?
+- *(b)* Da khô cho ra ít nước hơn nhiều. Lấy 6 g cho một mét vuông trong một giờ, đây là số tròn của chúng tôi. Bây giờ toàn bộ trở lực là bao nhiêu, và phần của chính lớp da là bao nhiêu?
 - *(c)* Quạt làm màng không khí mỏng đi một nửa. Điều này thay đổi gì với da ướt, và thay đổi gì với phần nước đi qua da khô?
 :::
 
@@ -162,9 +162,9 @@ Có người cân bốn cái cốc giống nhau trong hai căn phòng, cốc nà
 | phòng yên tĩnh | 3,94 | 2,42 | 1,13 | 0,73 |
 | phòng có quạt | 15,8 | 4,50 | 1,43 | 0,85 |
 
-- *(a)* Tính xem mô hình màng đứng yên báo trước điều gì cho bốn độ sâu. Nó sai ở đâu?
+- *(a)* Tính xem mô hình màng đứng yên dự đoán điều gì cho bốn độ sâu. Nó sai ở đâu?
 - *(b)* Vẽ đồ thị của một chia cho lượng nước mất theo độ sâu, cho cả hai phòng. Bạn được gì?
-- *(c)* Đọc độ sâu mà ở đó mỗi đường gặp số không. Độ dài này cho bạn biết gì ở mỗi phòng?
+- *(c)* Đọc độ sâu mà ở đó mỗi đường xuống đến 0. Độ dài này cho bạn biết gì ở mỗi phòng?
 - *(d)* Bạn muốn đo $D$ bằng một cái cốc, và cả hai tác dụng ấy chỉ được gây sai nhiều nhất 5 phần trăm. Mặt nước phải sâu bao nhiêu?
 - *(e)* Cái quạt đã làm gì với *độ dốc* của đường thẳng, và vì sao?
 :::

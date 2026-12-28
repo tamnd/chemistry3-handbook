@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:a-map-of-two-phases
-1. P nằm trên đường cong, nên cặp này có thể ra khỏi một bậc. Ở R, hơi nghèo hơn mức mà đường cong đòi, nên A đi từ chất lỏng sang hơi. Ở Q thì ngược lại.
+1. P nằm trên đường cong, nên cặp này có thể ra khỏi một bậc. Ở R, hơi nghèo A hơn mức mà đường cong đòi, nên A đi từ chất lỏng sang hơi. Ở Q thì ngược lại.
 2. Đường cong cho 0,50, và công thức cho $4\times0{,}2/(1 + 3\times0{,}2) = 0{,}50$.
 3. Tỉ số là $2{,}5/9 = 0{,}28$. Cứ 100 phân tử của hơi thì khoảng 22 phân tử là A.
 4. Ở một trong hai góc, (0; 0) hoặc (1; 1). Đun sôi thêm một lần chẳng làm được gì: hơi cũng tinh khiết như chất lỏng.
@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:send-some-back
-1. Đường dốc nhất, đường b. Đường nằm ngang nhất, đường c, cần nhiều tầng nhất, vì ở đó khoảng cách giữa đường thẳng và đường cong ngắn.
+1. Đường dốc nhất, đường b. Đường thoải nhất, đường c, cần nhiều tầng nhất, vì ở đó khoảng cách giữa đường thẳng và đường cong ngắn.
 2. $y = 0{,}75\,x + 0{,}225$. Nó gặp cạnh trái ở 0,225.
 3. Nó giảm. Không có chất lỏng nào đến tầng trên cùng, nên không có gì gột B ra khỏi hơi. Chẳng bao lâu, hơi đi qua mọi tầng mà không thay đổi, và cả cái tháp chỉ làm được bằng cái nồi ở dưới nó.
 4. Cặp (a) theo đường cong, vì cả hai ra khỏi cùng một tầng. Cặp (b) theo đường thẳng, vì hai dòng đi qua nhau giữa tầng 4 và tầng 5.
@@ -44,7 +44,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-number-that-runs-away
-1. Bạn chia cho $y$ và cho $1 - y$. Ở giữa bảng, cả hai đều lớn so với sai số. Ở đầu bảng, một trong hai chỉ nhỉnh hơn chính sai số ấy.
+1. Bạn chia cho $y$ và cho $1 - y$. Ở giữa bảng, cả hai đều lớn so với sai số. Ở hai đầu bảng, một trong hai số chỉ nhỉnh hơn chính sai số ấy.
 2. Không. Với cặp này, con số đi từ 5 xuống 0,26, và trên đường đi nó qua 1. Bạn cần cả đường cong.
 :::
 
@@ -79,7 +79,7 @@ $\alpha$ là 2,38 ở hàng thứ nhất, 2,50 ở hàng thứ ba và 2,60 ở h
 :::
 
 ::: solution exr:eqs-lens-to-square
-- *Đường cong:* mỗi đoạn nằm ngang của thấu kính có hai đầu. Đầu trái là chỗ trên trục $x$, đầu phải là chiều cao $y$. Cả năm điểm đều nằm trên đường chéo.
+- *Đường cong:* mỗi đoạn nằm ngang của thấu kính có hai đầu. Đầu trái là chỗ trên trục $x$, đầu phải là chiều cao $y$. Cả năm điểm đều nằm phía trên đường chéo.
 - *Kí hiệu:* $0{,}209/0{,}791\times0{,}900/0{,}100 = 2{,}38$. Hàng thứ ba cho $0{,}714/0{,}286 = 2{,}50$. Hàng cuối cho $0{,}959/0{,}041\times0{,}100/0{,}900 = 2{,}60$.
 - *Các hạt:* trong chất lỏng mỗi loại năm phân tử. Trong hơi có bảy benzene và ba toluene, và giữa chúng có nhiều chỗ trống hơn hẳn.
 :::
@@ -105,7 +105,7 @@ Chỉ hai chậu ngược chiều đã hơn được mọi cách chia phần. Ch
 ::: solution exr:eqs-on-a-mountain
 - *(a)* $0{,}5\times1{,}151 + 0{,}5\times0{,}449 = 0{,}800$ bar. Đó là áp suất của không khí ở đó.
 - *(b)* $y = 0{,}5755/0{,}800 = 0{,}719$.
-- *(c)* Với cặp này, điều lợi thì nhỏ, nhưng bậc nào cũng làm được nhiều hơn một chút, và nồi mát hơn 8 °C. Điều này có ích cho một chất lỏng dễ hỏng vì nóng. Hãy hỏi áp suất thấp đòi giá bao nhiêu: tháp phải kín, bơm phải chạy, và hơi chiếm nhiều chỗ hơn.
+- *(c)* Với cặp này, điều lợi thì nhỏ, nhưng bậc nào cũng làm được nhiều hơn một chút, và nồi bớt nóng đi 8 °C. Điều này có ích cho một chất lỏng dễ hỏng vì nóng. Hãy hỏi áp suất thấp đòi giá bao nhiêu: tháp phải kín, bơm phải chạy, và hơi chiếm nhiều chỗ hơn.
 :::
 
 ::: answer exr:eqs-alpha-to-the-n

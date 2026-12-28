@@ -25,7 +25,7 @@ How much iron does 1 µA/cm² take in one year, and how much zinc?
 *Units.* 1 µA/cm² is 0.0100 A/m². A year has $3.156\times10^{7}$ s.
 
 *Iron,* with 55.85 g/mol and 7870 kg/m³:
-$$ d = \frac{0.0100 \times 0.05585 \times 3.156\times10^{7}}{2 \times 96{,}485 \times 7870} = \qty{1.16e-5}{m} = 11.6\ \text{µm}. $$
+$$ d = \frac{\qty{0.0100}{} \times \qty{0.05585}{} \times \qty{3.156}{}\times10^{7}}{2 \times \qty{96485}{} \times 7870} = \qty{1.16e-5}{m} = \qty{11.6}{}\ \text{µm}. $$
 
 *Zinc,* with 65.38 g/mol and 7130 kg/m³: 15.0 µm.
 

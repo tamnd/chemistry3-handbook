@@ -12,8 +12,8 @@ Trước khi tính một thiết bị trao đổi nhiệt, hãy vẽ hai vạch 
 Cả chương trong bốn hình: hai chiều chảy, ba cái cổng, lớp bẩn và điểm thắt.
 :::
 
-- *Dòng cùng chiều dừng ở mức giữa.* Độ chênh chết dần, và thêm vách cũng không giúp gì (@sec:hxr-together).
-- *Dòng ngược chiều vượt qua mức giữa.* Độ chênh còn sống từ đầu này đến đầu kia (@def:hxr-counter-flow).
+- *Dòng cùng chiều dừng ở mức giữa.* Độ chênh tắt dần, và thêm vách cũng không giúp gì (@sec:hxr-together).
+- *Dòng ngược chiều vượt qua mức giữa.* Độ chênh không tắt, từ đầu này đến đầu kia (@def:hxr-counter-flow).
 - *Thứ bạn mua là độ chênh.* Nửa độ chênh là nửa hoá đơn và gấp đôi vách (@ex:hxr-dairy).
 - *Ba cái cổng nối tiếp* làm nên hệ số truyền nhiệt tổng (@def:hxr-overall-coefficient).
 - *Nhiệt trở lớn nhất quyết định.* Khi một bên là không khí thì chỉ không khí là quan trọng (@sec:hxr-money).
@@ -22,7 +22,7 @@ Cả chương trong bốn hình: hai chiều chảy, ba cái cổng, lớp bẩn
 - *Một đơn vị truyền* làm dòng nhỏ dời đi một độ chênh (@def:hxr-transfer-unit).
 - *Với hai dòng bằng nhau, chín đơn vị cho chín phần mười* (@thm:hxr-effectiveness).
 - *Lớp bẩn làm hại thiết bị tốt nhiều nhất.* Nửa milimét cặn có thể lấy đi một phần ba (@sec:hxr-fouling).
-- *Ngày tốt nhất để rửa không sắc nét* (@sec:hxr-clean).
+- *Rửa lệch ngày tốt nhất một chút cũng không sao* (@sec:hxr-clean).
 - *Lượng nhiệt ít nhất của một nhà máy* biết được trước khi vẽ thiết bị đầu tiên (@sec:hxr-pinch).
 - *Không cho gì đi qua điểm thắt.* Mỗi kilôoát đi qua phải trả tiền hai lần (@sec:hxr-across).
 
@@ -30,7 +30,7 @@ Kí hiệu và công thức:
 
 | Kí hiệu hoặc công thức | Ý nghĩa | Ở đâu |
 | --- | --- | --- |
-| $C = \dot mc_p$ | dòng nhiệt của một độ, tính bằng kW/K | phần đầu của chương |
+| $C = \dot mc_p$ | dòng nhiệt ứng với một độ, tính bằng kW/K | phần đầu của chương |
 | $1/U = 1/h_1 + d/\lambda + 1/h_2$ | hệ số truyền nhiệt tổng của một bức vách | @eq:hxr-overall |
 | $\dot Q = UA\,\Delta T_\text{lm}$ | nhiệt tính từ diện tích và độ chênh trung bình | @eq:hxr-log-mean |
 | $N_\text{tu} = UA/C_\text{min}$ | số đơn vị truyền | @eq:hxr-transfer-unit |

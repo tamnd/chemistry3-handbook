@@ -50,11 +50,11 @@ Trong phòng là 22 °C, và mặt trong của bức tường ngoài có 14 °C.
 :::
 
 ::: exercise exr:cdc-which-distance {level=1 kind=estimation}
-Hãy nêu chiều dài nào là đáng kể, và ước lượng thời gian bằng đồng hồ ở @sec:cdc-clock.
+Hãy nêu chiều dài nào là quan trọng, và ước lượng thời gian bằng đồng hồ ở @sec:cdc-clock.
 
 - *(a)* Một quả táo 8 cm vừa ra khỏi tủ lạnh. Khi nào phần giữa của nó nhận ra căn phòng? Lấy con số của nước.
 - *(b)* Cán của một cái thìa thép không gỉ dài 15 cm, và đầu thìa nằm trong canh nóng.
-- *(c)* Cũng cái thìa ấy, làm bằng gỗ.
+- *(c)* Vẫn cái thìa ấy, nhưng làm bằng gỗ.
 - *(d)* Một cái chảo có đáy nhôm 5 mm đặt lên bếp nóng.
 :::
 

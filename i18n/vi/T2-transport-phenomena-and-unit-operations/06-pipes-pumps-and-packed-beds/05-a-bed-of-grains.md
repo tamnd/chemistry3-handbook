@@ -22,7 +22,7 @@ Cát, gạo và những viên bi nhỏ được đổ vào rồi lắc thì có 
 
 Trong tầng hạt, ta không biết tốc độ ở từng lối nhỏ. Ta biết lưu lượng $\dot V$ và diện tích $A$ của cái bình rỗng. Vì thế ta tính với tốc độ mà chất lỏng *sẽ có nếu bình rỗng*, $u_0 = \dot V/A$. Giữa các hạt nó nhanh hơn, trung bình là $u_0/\varepsilon$.
 
-Bây giờ hãy đoán một điều, và đó là một điều đoán hay. Hãy coi tầng hạt như một bó ống nhỏ, có tổng khoảng trống và tổng diện tích vách như tầng hạt (@fig:pum-grains-and-ways).
+Bây giờ hãy đoán một điều, và đoán như thế khá trúng. Hãy coi tầng hạt như một bó ống nhỏ, có tổng khoảng trống và tổng diện tích vách như tầng hạt (@fig:pum-grains-and-ways).
 
 ::: derivation der:pum-bed (Từ cái ống đến tầng hạt) {lean="none: một mô hình coi tầng hạt như một bó ống"}
 1. Trong một mét khối tầng hạt có những hạt với thể tích $1 - \varepsilon$. Quả cầu đường kính $d_\mathrm{p}$ có $6/d_\mathrm{p}$ bề mặt cho mỗi đơn vị thể tích của nó. Vậy diện tích vách trong một mét khối là $6(1-\varepsilon)/d_\mathrm{p}$, và khoảng trống là $\varepsilon$.
@@ -50,7 +50,7 @@ Hai phần của @eq:pum-ergun cho tầng hạt 1 mm với nước. Ở tốc đ
 
 Phần thứ nhất chứa độ nhớt và tăng theo tốc độ. Đó là dòng chảy êm của Chương 2. Phần thứ hai chứa khối lượng riêng và tăng theo bình phương tốc độ. Đó là những khối chất lỏng đập vào hạt. Trong ống, từ phần này sang phần kia có một bước nhảy. Trong tầng hạt thì chuyển êm hơn, vì các lối đi không đổi cùng một lúc (@fig:pum-ergun-two-parts).
 
-Phần nào đáng kể? Hãy chia phần thứ hai cho phần thứ nhất, và còn lại số Reynolds của hạt:
+Phần nào là phần chính? Hãy chia phần thứ hai cho phần thứ nhất, và còn lại số Reynolds của hạt:
 $$ \frac{\text{phần thứ hai}}{\text{phần thứ nhất}} = \frac{\qty{1.75}{}}{150}\times\frac{\rho\,u_0 d_\mathrm{p}}{\eta(1-\varepsilon)} . $$ {#eq:pum-ratio}
 Nếu $\rho u_0d_\mathrm{p}/\eta$ nhỏ hơn khoảng 1 thì chỉ phần thứ nhất là đáng kể. Trong lòng đất hầu như lúc nào cũng vậy. Ở đó lưu lượng tỉ lệ với áp suất, và vì thế các nhà địa chất có một định luật đơn giản đến thế cho nước ngầm.
 
@@ -72,7 +72,7 @@ Nước trong 20 °C đi xuống với $u_0 = 5$ mm/s qua 1 m hạt có $\vareps
 Áp suất cho 1 m tầng hạt theo cỡ hạt, với nước đi 5 mm/s. Hạt nhỏ đi một nửa thì áp suất gấp bốn, chừng nào phần thứ nhất còn là chính. Cả hai trục đi theo luỹ thừa của mười.
 :::
 
-Hạt nhỏ đi một nửa, áp suất gấp bốn (@fig:pum-small-grain-large-price). Đó là chỗ khác nhau giữa bãi cát và đất sét. Hạt sét nhỏ hơn hạt cát khoảng vài trăm lần, nên với cùng lưu lượng, áp suất sẽ lớn hơn khoảng vài chục nghìn lần. Nhưng hạt nhỏ có nhiều bề mặt hơn và giữ được nhiều cặn hơn. Vì thế bộ lọc nào cũng là một cuộc mặc cả giữa nước sạch và áp suất, và một thiết bị phản ứng chứa hạt xúc tác cũng vậy.
+Hạt nhỏ đi một nửa, áp suất gấp bốn (@fig:pum-small-grain-large-price). Đó là chỗ khác nhau giữa bãi cát và đất sét. Hạt sét nhỏ hơn hạt cát cỡ một trăm lần, nên với cùng lưu lượng, áp suất sẽ lớn hơn cỡ mười nghìn lần. Nhưng hạt nhỏ có nhiều bề mặt hơn và giữ được nhiều cặn hơn. Vì thế bộ lọc nào cũng là một cuộc mặc cả giữa nước sạch và áp suất, và một thiết bị phản ứng chứa hạt xúc tác cũng vậy.
 
 Có một câu trả lời đã cũ cho cuộc mặc cả này: cứ chậm. Bộ lọc cát *chậm* mỗi giờ chỉ cho 200 đến 400 L qua mỗi mét vuông, tức là 0,1 mm/s [@wikipediaslowfilter2026]. Ở tốc độ ấy, cát mịn hầu như không tốn áp suất.
 

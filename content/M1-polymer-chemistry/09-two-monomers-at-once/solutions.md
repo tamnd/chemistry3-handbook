@@ -158,7 +158,7 @@ The equation is @eq:cop-quotient. Three times larger constants change nothing.
 2. $k_{12}[\text{A}^\bullet][\text{B}] = k_{21}[\text{B}^\bullet][\text{A}]$: as many ends turn from A to B as from B to A.
 3. Divide both speeds by this one crossing speed. In the first the terms become $r_1 [\text{A}]/[\text{B}]$ and 1, in the second 1 and $r_2 [\text{B}]/[\text{A}]$. So
 $$ \frac{F_1}{F_2} = \frac{1 + r_1 f_1/f_2}{1 + r_2 f_2/f_1} , $$
-and this is @eq:cop-quotient, with top and bottom multiplied by $f_1/f_2$.
+and this is @eq:cop-quotient.
 4. *The long chain:* we did not count the units that come in at the births, and we used the steady state. *Only the last unit:* we wrote four constants. With the last two units there are eight.
 5. Nothing. Only quotients of constants are in the equation. The chains just grow three times as fast.
 :::

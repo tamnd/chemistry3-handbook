@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-13-what-to-write from figs/E2/e2-13-limit.py, function what_to_write; fig:trc-what-to-write -->
-<metadata id="m3-figure">{"name": "e2-13-what-to-write", "source": "figs/E2/e2-13-limit.py", "function": "what_to_write", "labels": ["fig:trc-what-to-write"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "96495c49e0dac1469c64d3df21893290ab4971d56ff09424dc8406c1a0d3fbfb", "alt": "A table of four readings in micrograms per litre. Minus 0.05 and 0.15 are left of the detection limit: write below 0.28, and do not write zero or 0.15. 0.38 lies between the two limits: write found, but below 0.5, and do not write 0.38. 0.92 lies above both: write 0.9, and do not write 0.9200."}</metadata>
+<metadata id="m3-figure">{"name": "e2-13-what-to-write", "source": "figs/E2/e2-13-limit.py", "function": "what_to_write", "labels": ["fig:trc-what-to-write"], "sha256": "5d216a1315da3dfef7b741ad160b9a835f3ffbcb2ba9c8aaac3d5f65fa614e40", "kind": "drawing", "sidecar": "9836d20f1a546fdd2d92d8d9c27366ea8f112ad523ca07a9e6c69719b9ffbedb", "alt": "A table of four readings in micrograms per litre. Minus 0.05 and 0.15 are left of the detection limit: write below 0.28, and do not write zero or 0.15. 0.38 lies between the two limits: write found, but below 0.5, and do not write 0.38. 0.92 lies above both: write 0.9, and do not write 0.9200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
