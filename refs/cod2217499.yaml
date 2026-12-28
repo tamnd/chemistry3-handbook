@@ -1,0 +1,11 @@
+key: cod2217499
+type: web
+title: "Crystallography Open Database, entry 2217499: bis(dppm)bis(ethene)dinickel(0), with toluene"
+publisher: Crystallography Open Database
+year: 2008
+url: https://www.crystallography.net/cod/2217499.html
+accessed: 2026-12-28
+open: true
+note: "183 K. From J. Langer, R. Fischer, H. Görls and D. Walther, Acta Crystallographica E 64, 2008, page m412, doi 10.1107/S1600536808002110."
+uses:
+  I3/04: "C to C of two ethene molecules on nickel(0), 143.3(10) and 139.4(11) pm."
