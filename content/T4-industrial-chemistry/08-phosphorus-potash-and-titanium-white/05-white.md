@@ -14,7 +14,7 @@ $$ R = \left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2. $$ {#eq:ore-one-face}
 
 If the two are equal, nothing comes back, and you cannot see the border. The binder of a paint has about 1.5. Rutile, the usual form of titanium dioxide, has 2.61 [@wikipediatitaniumdioxide2026]. Zinc oxide, an older white, has 2.02 [@wikipediazincoxide2026]. So
 
-$$ R_\text{rutile} = \left(\frac{1.11}{4.11}\right)^2 = 7.3\ \%, \qquad R_\text{zinc oxide} = \left(\frac{0.52}{3.52}\right)^2 = 2.2\ \%. $$
+$$ R_\text{rutile} = \left(\frac{\qty{1.11}{}}{\qty{4.11}{}}\right)^2 = \qty{7.3}{}\ \%, \qquad R_\text{zinc oxide} = \left(\frac{\qty{0.52}{}}{\qty{3.52}{}}\right)^2 = \qty{2.2}{}\ \%. $$
 
 ::: figure fig:ore-white {fig=t4-08-why-it-is-white width=1}
 Light in two films with the same number of grains. At each face of a grain some of it turns back. Drawn, with shares from @eq:ore-one-face.

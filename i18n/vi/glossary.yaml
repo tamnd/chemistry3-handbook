@@ -10217,6 +10217,26 @@ entries:
     home: T4
     source: choice of this project
     note: "a chlor-alkali cell in which a stream of mercury carries the sodium away. No textbook was opened for this term yet"
+  - en: potash
+    vi: potash
+    home: T4
+    source: choice of this project
+    note: "the potassium salts of the trade; bồ tạt at the first use. No textbook was opened for this term yet"
+  - en: single superphosphate
+    vi: superphosphate đơn
+    home: T4
+    source: choice of this project
+    note: "made with sulfuric acid, with its calcium sulfate. No textbook was opened for this term yet"
+  - en: triple superphosphate
+    vi: superphosphate kép
+    home: T4
+    source: choice of this project
+    note: "made with phosphoric acid; kép and not ba. No textbook was opened for this term yet"
+  - en: sulfate process
+    vi: con đường sulfate
+    home: T4
+    source: choice of this project
+    note: "titanium dioxide by way of sulfuric acid. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
