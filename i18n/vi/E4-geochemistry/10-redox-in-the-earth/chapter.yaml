@@ -1,0 +1,11 @@
+title: Oxi hoá khử trong lòng Trái Đất
+budget: 44
+concepts: [oxygen-fugacity, mineral-buffer, banded-iron-formation, great-oxidation]
+figures: [e4-10-opening-red-wall, e4-10-three-views-red-skin, e4-10-map-with-stones, e4-10-how-much-iron-may-dissolve, e4-10-waters-on-the-map, e4-10-check-clear-or-red, e4-10-a-pressure-nobody-pumps, e4-10-two-minerals-hold-the-price, e4-10-ladder-of-buffers, e4-10-distance-from-the-pair, e4-10-check-which-pair, e4-10-three-colours-of-iron, e4-10-where-the-oxygen-went, e4-10-leaf-and-rust, e4-10-check-oxygen-in-two-stones, e4-10-bands, e4-10-ore-in-time, e4-10-iron-travels, e4-10-light-or-little-oxygen, e4-10-check-why-not-today, e4-10-three-witnesses, e4-10-sulfur-without-a-shield, e4-10-air-in-steps, e4-10-check-which-witness, e4-10-pyrite-in-the-rain, e4-10-error-oxygen-in-the-stone-is-a-gas, e4-10-problem-three-waters, e4-10-problem-two-basalts, e4-10-problem-buried-leaves, e4-10-problem-a-core-from-a-lake, e4-10-problem-two-seas, e4-10-summary-colour-is-a-measurement]
+sources: [amils2014, aulbach2019, crockford2026, dreher2021, farquhar2000, gumsley2017, hem1985, hsesilica2024, hu2024, ioc2010, lantink2022, luo2016, philippot2018, poulton2021, robie1995, shawwa2024, thompson2019, uveges2023, wagman1968, warke2020, wikipediaacidminedrainage2026, wikipediabandediron2026, wikipediagreatoxidation2026, wikipediaironcycle2026, wikipediamineralbuffer2026, wikipediapyrite2026, wikipediaredbeds2026, wikipediashale2026, williams2024]
+sims: []
+data: [mineral-energies]
+source: content/E4-geochemistry/10-redox-in-the-earth/chapter.yaml
+source_hash: "f575a8aa"
+translator: agent:vi-2026-12
+reviewed_by: ""

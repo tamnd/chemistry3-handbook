@@ -8,7 +8,7 @@ inputs:
     step: 0.1
     start: 7
   - key: E
-    label: {en: "Potential, <var>E</var>", vi: "Thế, <var>E</var>"}
+    label: {en: "Potential, <var>E</var>", vi: "Điện thế, <var>E</var>"}
     unit: V
     min: -0.45
     max: 0.3
@@ -34,7 +34,7 @@ say:
     vi: "Hầu như không còn sắt trong nước. Sắt lắng xuống."
   red:
     en: "The red solid holds the iron back. Go down by 0.06 V, or one step to the left in pH, and compare."
-    vi: "Chất rắn đỏ giữ sắt lại. Hãy giảm thế 0,06 V, hoặc giảm pH một đơn vị, rồi so sánh."
+    vi: "Chất rắn đỏ giữ sắt lại. Hãy giảm điện thế 0,06 V, hoặc giảm pH một đơn vị, rồi so sánh."
   black:
     en: "Now magnetite is the stable solid. Down here the iron grows more slowly, ten times for 0.09 V."
     vi: "Lúc này magnetite là chất rắn bền. Ở vùng này sắt tan tăng chậm hơn: mười lần cho mỗi 0,09 V."

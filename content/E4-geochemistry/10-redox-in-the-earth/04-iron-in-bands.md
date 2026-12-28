@@ -27,7 +27,7 @@ Banded iron formations in time, from [@wikipediabandediron2026]. The oldest have
 A layer that spreads evenly over a sea floor as wide as a country was not washed together by a river. The iron came with the water, dissolved. So it was $\ce{Fe^2+}$.
 
 How much could the sea hold? People who study it work with 0.02 to 0.5 mmol/L [@dreher2021]. That is 1 to 28 mg in a litre, as in the well water of @sec:rbd-five-waters, and in the whole sea. The map says what it takes. With @eq:rbd-iron-line and 0.1 mmol/L the potential at pH 7 must stay below
-$$ 0.658 - 0.1775 \times 7 + 0.0592 \times 4 = \qty{-0.35}{V}, $$
+$$ \qty{0.658}{} - \qty{0.1775}{} \times 7 + \qty{0.0592}{} \times 4 = \qty{-0.35}{V}, $$
 and at −0.41 V water gives hydrogen. Such a sea is as poor in oxygen as the mud of a swamp. For magnetite the border is lower still, −0.42 V. So by the map this much iron should have left the water as a black solid at once. The map says nothing about the time (@sec:rbd-map-silent), and the stones say that much iron did travel.
 
 ::: figure fig:rbd-iron-travels {fig=e4-10-iron-travels width=1}

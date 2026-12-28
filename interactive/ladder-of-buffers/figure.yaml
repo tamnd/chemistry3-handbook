@@ -10,7 +10,7 @@ inputs:
     start: 1000
 readout:
   - key: qfm
-    label: {en: "Log of the fugacity, quartz with fayalite and magnetite", vi: "Log fugacity, thạch anh với fayalite và magnetite"}
+    label: {en: "Log of the fugacity, quartz with fayalite and magnetite", vi: "Log hoạt áp, thạch anh với fayalite và magnetite"}
     digits: 1
   - key: hm
     label: {en: "Hematite with magnetite lies above it by", vi: "Hematite với magnetite nằm cao hơn"}
