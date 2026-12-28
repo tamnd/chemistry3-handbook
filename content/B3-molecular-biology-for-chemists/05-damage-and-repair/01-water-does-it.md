@@ -106,7 +106,7 @@ On the left DNA as it is. A U is a stranger, and it can be found. On the right a
 
 Look at the right side of @fig:dmg-why-t. If DNA wrote U for T, an enzyme that looks for U would find it at about three places in ten. It could not tell a right U from a broken C. With the methyl group of T each right letter bears a stamp, and *each U in DNA is a mistake*. One enzyme can take them all out without reading a word of the text.
 
-There is one weak place in this plan. Cells put a methyl group on some of their C, mostly where a G follows. It is a mark for reading, and Chapter 10 is about it. What does water make of such a letter?
+There is one weak place in this plan. Cells put a methyl group on some of their C, mostly where a G follows. It is a mark for reading, and you met it in @sec:pkg-methyl. What does water make of such a letter?
 
 ::: check chk:dmg-methyl-c
 ::: figure fig:dmg-check-methyl-c {fig=b3-05-check-methyl-c width=1}

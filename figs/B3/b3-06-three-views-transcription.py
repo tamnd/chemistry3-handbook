@@ -29,4 +29,4 @@ def three_views(c):
     c.segment((10.1, 4.05), (12.95, 4.05), color="ink", width=1.0)
     words(c, 11.5, 3.6, "50 letters in a second")
     words(c, 11.5, 2.7, "= 29 seconds")
-    words(c, 11.5, 0.65, "one gene, one copy")
+    words(c, 11.5, 0.65, "one gene, one message")

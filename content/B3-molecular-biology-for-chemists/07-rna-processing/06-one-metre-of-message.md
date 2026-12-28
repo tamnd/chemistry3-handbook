@@ -10,7 +10,7 @@ title: One metre of message
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
-- *No child under six years and no pet* is in the room, for small pieces of paper and tape lie about. Put the scissors away afterwards. A long strip on the floor is a trap for feet, so work on a table.
+- *No child under six years and no animal* is in the room, for small pieces of paper and tape lie about. Put the scissors away afterwards. A long strip on the floor is a trap for feet, so work on a table.
 - *Afterwards* the paper goes into the paper bin.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
 :::
