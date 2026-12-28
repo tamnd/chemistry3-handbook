@@ -44,7 +44,7 @@ Năm 1950, Donald Roberts ở National Bureau of Standards tại Washington gom 
 Nhiệt mà tám monomer toả ra khi nối vào mạch, tính cho một mol đơn vị. Số đo, lấy từ bảng năm 1950 [@roberts1950heats, pages 222 to 224]. Đường nét đứt là ước đoán của @ex:cei-heat-from-bonds. Hai dấu của α-methylstyrene (α-metylstiren) thuộc về các mạch ngắn có trung bình 15 và 7,5 đơn vị. Giá trị của propene (propen) được đo ở −74,5 °C.
 :::
 
-Hãy nhìn đầu thấp trước. Styrene cho 69,9 kJ/mol và methyl methacrylate cho 54,4. Ước đoán từ hai liên kết nói là 83. Với α-methylstyrene thì chưa còn được một nửa ước đoán. Tất cả các monomer này đều mở cùng một loại liên kết pi và đóng cùng một loại liên kết sigma. Vậy phần nhiệt còn thiếu không nằm ở hai liên kết ấy, và ta phải tìm nó ở các nhóm bên cạnh. @sec:crowded-monomers làm việc đó.
+Hãy nhìn đầu thấp trước. Styrene cho 69,9 kJ/mol và methyl methacrylate cho 54,4. Ước đoán từ hai liên kết nói là 83. Với α-methylstyrene thì còn chưa tới một nửa ước đoán. Tất cả các monomer này đều mở cùng một loại liên kết pi và đóng cùng một loại liên kết sigma. Vậy phần nhiệt còn thiếu không nằm ở hai liên kết ấy, và ta phải tìm nó ở các nhóm bên cạnh. @sec:crowded-monomers làm việc đó.
 
 Các monomer chỉ có mặt ở đây như những con số trong một bảng. Vài chất trong số chúng là chất độc, và chỉ nhà máy mới làm việc với chúng. Chất dẻo đã làm xong là một chất khác.
 
