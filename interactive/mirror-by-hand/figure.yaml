@@ -2,7 +2,7 @@
 # law:ift-one-colour, 50 (1 + cos 2 pi x / wave) percent with x = 2 mirror. The still picture is figs/A3/a3-07-mirror-by-hand.py.
 inputs:
   - key: mirror
-    label: {en: "Way of the mirror, micrometres", vi: "Quãng đường của gương, micrômét"}
+    label: {en: "Way of the mirror, micrometres", vi: "Quãng đi của gương, micrômét"}
     min: 0
     max: 10
     step: 0.25
@@ -19,7 +19,7 @@ readout:
     unit: "µm"
     digits: 1
   - key: late
-    label: {en: "The second wave is late by", vi: "Sóng thứ hai trễ"}
+    label: {en: "The second wave is late by", vi: "Sóng thứ hai chậm"}
     unit: {en: "waves", vi: "bước sóng"}
     digits: 2
   - key: light
@@ -29,16 +29,16 @@ readout:
 say:
   equal:
     en: "Both ways are equally long. The two waves are in step, and all the light arrives."
-    vi: "Hai đường đi dài bằng nhau. Hai sóng cùng nhịp, và toàn bộ ánh sáng tới nơi."
+    vi: "Hai đường đi dài bằng nhau. Hai sóng đúng nhịp, và toàn bộ ánh sáng đến nơi."
   whole:
     en: "The second wave is late by a whole number of waves. Nobody can see this from the light: it is as bright as at the start."
-    vi: "Sóng thứ hai trễ một số nguyên bước sóng. Nhìn ánh sáng thì không ai nhận ra: nó sáng như lúc đầu."
+    vi: "Sóng thứ hai chậm đúng một số nguyên bước sóng. Nhìn ánh sáng thì không ai nhận ra điều đó: vẫn sáng như lúc đầu."
   half:
     en: "Crest meets trough. The detector is dark, and the light goes back to the lamp."
-    vi: "Đỉnh gặp đáy. Đầu dò tối, và ánh sáng quay về phía đèn."
+    vi: "Đỉnh gặp hõm. Đầu dò tối, và ánh sáng quay về ngọn đèn."
   between:
     en: "The waves are neither in step nor against each other. A part of the light arrives."
-    vi: "Hai sóng không cùng nhịp mà cũng không ngược nhau. Một phần ánh sáng tới nơi."
+    vi: "Hai sóng không đúng nhịp mà cũng không ngược nhịp. Một phần ánh sáng đến nơi."
 checks:
   - in: {mirror: 0, wave: 10}
     out: {path: 0, late: 0, light: 100, say: equal}
