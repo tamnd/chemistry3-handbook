@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p8-03-coat-of-cloth from figs/P8/p8-03-coat-of-cloth.py, function cloth; fig:wtn-coat-of-cloth -->
-<metadata id="m3-figure">{"name": "p8-03-coat-of-cloth", "source": "figs/P8/p8-03-coat-of-cloth.py", "function": "cloth", "labels": ["fig:wtn-coat-of-cloth"], "sha256": "9fc0d68eb1fbf1c6ff2720cc070b4a1a4e67cad667250214eaf77a4fed3fa3b9", "kind": "drawing", "alt": "Five round threads of a cloth, cut across, with a brown coat. Water lies on them and bulges a little into each gap, where its surface ends at the coat. Below the cloth dashed arrows go up through the gaps, and they are named vapour."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-coat-of-cloth", "source": "figs/P8/p8-03-coat-of-cloth.py", "function": "cloth", "labels": ["fig:wtn-coat-of-cloth"], "sha256": "94c484488104e2ee7920d427dd821953bd932b6baf23b21ecf2c0808c03a1097", "kind": "drawing", "alt": "Five round threads of a cloth, cut across, with a brown coat. Water lies on them and bulges a little into each gap, where its surface ends at the coat. Below the cloth dashed arrows go up through the gaps, and they are named vapour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

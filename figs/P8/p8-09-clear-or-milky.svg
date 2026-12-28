@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.65pt" height="185.69pt" viewBox="0 0 363.65 185.69">
 <!-- figure p8-09-clear-or-milky from figs/P8/p8-09-clear-or-milky.py, function two; fig:pck-clear-or-milky -->
-<metadata id="m3-figure">{"name": "p8-09-clear-or-milky", "source": "figs/P8/p8-09-clear-or-milky.py", "function": "two", "labels": ["fig:pck-clear-or-milky"], "sha256": "63dba30ad3aae81120a4e0888a9965893f9b6409c1679c4f4a9417843e7c12c6", "kind": "drawing", "alt": "Two glasses in front of a striped card. Through the left one the stripes cannot be seen, it is white. A magnified circle shows large drops of oil of a micrometre. Through the right one the stripes are sharp. A circle that is magnified a hundred times more shows small equal drops of ten nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-clear-or-milky", "source": "figs/P8/p8-09-clear-or-milky.py", "function": "two", "labels": ["fig:pck-clear-or-milky"], "sha256": "0fe7712a0139e4b7e471065fb536ff5c8974c8ee6d9255980db3f4b11e7c9172", "kind": "drawing", "alt": "Two glasses in front of a striped card. Through the left one the stripes cannot be seen, it is white. A magnified circle shows large drops of oil of a micrometre. Through the right one the stripes are sharp. A circle that is magnified a hundred times more shows small equal drops of ten nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

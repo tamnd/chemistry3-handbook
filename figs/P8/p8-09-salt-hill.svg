@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-09-salt-hill from figs/P8/p8-09-salt-hill.py, function salt; fig:pck-salt-hill -->
-<metadata id="m3-figure">{"name": "p8-09-salt-hill", "source": "figs/P8/p8-09-salt-hill.py", "function": "salt", "labels": ["fig:pck-salt-hill"], "sha256": "551d41fde78190c3ce24d93bc98851d0276251e9623b29751cc53e88d0d30312", "kind": "graph", "alt": "The thickness of a soap liquid against table salt from 0 to 500 millimoles per litre. The curve is low, rises to a top at 250 and falls again. On the left stand short rods, at the top a net of long worms, on the right worms with joints."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-salt-hill", "source": "figs/P8/p8-09-salt-hill.py", "function": "salt", "labels": ["fig:pck-salt-hill"], "sha256": "743c0c1cfea724e6fd1089f6b3efbd617bcbdb2973dba3e2265ca77d63784512", "kind": "graph", "alt": "The thickness of a soap liquid against table salt from 0 to 500 millimoles per litre. The curve is low, rises to a top at 250 and falls again. On the left stand short rods, at the top a net of long worms, on the right worms with joints."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

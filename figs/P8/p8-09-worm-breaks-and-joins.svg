@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p8-09-worm-breaks-and-joins from figs/P8/p8-09-worm-breaks-and-joins.py, function joins; fig:pck-worm-breaks -->
-<metadata id="m3-figure">{"name": "p8-09-worm-breaks-and-joins", "source": "figs/P8/p8-09-worm-breaks-and-joins.py", "function": "joins", "labels": ["fig:pck-worm-breaks"], "sha256": "625d18f3b7e133d6e76d63e23616f556ab99a1bf7f5233fdd73ad8718bd35554", "kind": "drawing", "alt": "Three moments. First two worms are stretched between the left and the right side, with arrows that pull. Then the upper worm has broken in the middle, and one new end lies near the lower worm. Last the pieces have joined in a new way, the worms are bent again, and the arrows are gone."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-worm-breaks-and-joins", "source": "figs/P8/p8-09-worm-breaks-and-joins.py", "function": "joins", "labels": ["fig:pck-worm-breaks"], "sha256": "368c5b7a54a4b68b01058bf50fef3c283903ddfa3178ec1398e1e9325cacf1f3", "kind": "drawing", "alt": "Three moments. First two worms are stretched between the left and the right side, with arrows that pull. Then the upper worm has broken in the middle, and one new end lies near the lower worm. Last the pieces have joined in a new way, the worms are bent again, and the arrows are gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

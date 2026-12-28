@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-09-mould from figs/P8/p8-09-mould.py, function mould; fig:pck-mould -->
-<metadata id="m3-figure">{"name": "p8-09-mould", "source": "figs/P8/p8-09-mould.py", "function": "mould", "labels": ["fig:pck-mould"], "sha256": "370ae0de4935542b10374d13f55a2ed30caea50b39a4393c8786693eb34e61af", "kind": "three-views", "alt": "Three steps, seen along the rods. First seven rods of soap in water, with plus signs on their heads. Then a grey wall of silica with minus signs fills all room between them. Last the wall stands, and in the places of the rods are empty round holes."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-mould", "source": "figs/P8/p8-09-mould.py", "function": "mould", "labels": ["fig:pck-mould"], "sha256": "3c9ab7e0dcf10bb5e5787367f2519139f5b33c3eb27666f6ceb5ab5761930ab7", "kind": "three-views", "alt": "Three steps, seen along the rods. First seven rods of soap in water, with plus signs on their heads. Then a grey wall of silica with minus signs fills all room between them. Last the wall stands, and in the places of the rods are empty round holes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

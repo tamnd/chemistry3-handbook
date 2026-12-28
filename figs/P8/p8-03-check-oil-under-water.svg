@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.1pt" height="140.47pt" viewBox="0 0 292.1 140.47">
 <!-- figure p8-03-check-oil-under-water from figs/P8/p8-03-check-oil-under-water.py, function oil_under_water; fig:wtn-check-oil-under-water -->
-<metadata id="m3-figure">{"name": "p8-03-check-oil-under-water", "source": "figs/P8/p8-03-check-oil-under-water.py", "function": "oil_under_water", "labels": ["fig:wtn-check-oil-under-water"], "sha256": "43fb4078a92011ad59982207786e7737dafd4f1351d2a3bc73ac8f00b5f0abe9", "kind": "drawing", "alt": "A dish with water. On a plate at its bottom lies a yellow drop of oil. At its left rim an angle marked A lies in the water. At its right rim an angle marked B lies in the oil."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-check-oil-under-water", "source": "figs/P8/p8-03-check-oil-under-water.py", "function": "oil_under_water", "labels": ["fig:wtn-check-oil-under-water"], "sha256": "3fc1d73d5085fc8ef2fb1f0a4750cedb35fbcdae87772c9b816d7e08e3bf77de", "kind": "drawing", "alt": "A dish with water. On a plate at its bottom lies a yellow drop of oil. At its left rim an angle marked A lies in the water. At its right rim an angle marked B lies in the oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

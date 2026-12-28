@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p8-03-problem-oil-under-water from figs/P8/p8-03-problem-oil-under-water.py, function oil; fig:wtn-problem-oil-under-water -->
-<metadata id="m3-figure">{"name": "p8-03-problem-oil-under-water", "source": "figs/P8/p8-03-problem-oil-under-water.py", "function": "oil", "labels": ["fig:wtn-problem-oil-under-water"], "sha256": "2697a1443f20ffc31592853834705aea149a908dffcf5544f3f6c4d4dfa2e917", "kind": "drawing", "alt": "The same solid three times. First a drop of water in air with the angle theta 1 inside the water. Then a drop of oil in air with theta 2 inside the oil. Then a drop of oil under water with theta 3 inside the oil."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-oil-under-water", "source": "figs/P8/p8-03-problem-oil-under-water.py", "function": "oil", "labels": ["fig:wtn-problem-oil-under-water"], "sha256": "43f612f43f3cdecf4fde9d7f471d10bfd989f70d897785face5513ec99a1fd0f", "kind": "drawing", "alt": "The same solid three times. First a drop of water in air with the angle theta 1 inside the water. Then a drop of oil in air with theta 2 inside the oil. Then a drop of oil under water with theta 3 inside the oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

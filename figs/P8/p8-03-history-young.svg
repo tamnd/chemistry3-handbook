@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.73pt" height="172.87pt" viewBox="0 0 331.73 172.87">
 <!-- figure p8-03-history-young from figs/P8/p8-03-history-young.py, function history; fig:wtn-history-young -->
-<metadata id="m3-figure">{"name": "p8-03-history-young", "source": "figs/P8/p8-03-history-young.py", "function": "history", "labels": ["fig:wtn-history-young"], "sha256": "4120ec73d1a7b2a6aaff0661475e7bf3205c13bcc59ef473c9686388ee92f074", "kind": "story", "alt": "Three rows with an arrow in each. Left, in words of 1805: each pair of a solid and a fluid has its own angle; three forces meet at the rim and balance; mercury meets glass at about 140 degrees. Right, today: the contact angle theta c; the Young equation; about 140 degrees, still in our tables."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-history-young", "source": "figs/P8/p8-03-history-young.py", "function": "history", "labels": ["fig:wtn-history-young"], "sha256": "44585931c1ec943fd2c6992556b576c98eee1b90ba7512364cc4634ef3265635", "kind": "story", "alt": "Three rows with an arrow in each. Left, in words of 1805: each pair of a solid and a fluid has its own angle; three forces meet at the rim and balance; mercury meets glass at about 140 degrees. Right, today: the contact angle theta c; the Young equation; about 140 degrees, still in our tables."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

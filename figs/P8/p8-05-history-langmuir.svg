@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="169.27pt" viewBox="0 0 366.82 169.27">
 <!-- figure p8-05-history-langmuir from figs/P8/p8-05-pictures.py, function history; fig:sts-history -->
-<metadata id="m3-figure">{"name": "p8-05-history-langmuir", "source": "figs/P8/p8-05-pictures.py", "function": "history", "labels": ["fig:sts-history"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "story", "alt": "A line of time with four marks. 1909: Langmuir begins in a laboratory of the lamp industry. The gas in a hot bulb disappears. 1918: the paper with the law. 1932: the Nobel lecture. Below stands the question that leads from one to the next."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-history-langmuir", "source": "figs/P8/p8-05-pictures.py", "function": "history", "labels": ["fig:sts-history"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "story", "alt": "A line of time with four marks. 1909: Langmuir begins in a laboratory of the lamp industry. The gas in a hot bulb disappears. 1918: the paper with the law. 1932: the Nobel lecture. Below stands the question that leads from one to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

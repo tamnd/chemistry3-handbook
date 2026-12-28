@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="201.87pt" viewBox="0 0 369.2 201.87">
 <!-- figure p8-09-chain-cancels from figs/P8/p8-09-chain-cancels.py, function cancels; fig:pck-chain-cancels -->
-<metadata id="m3-figure">{"name": "p8-09-chain-cancels", "source": "figs/P8/p8-09-chain-cancels.py", "function": "cancels", "labels": ["fig:pck-chain-cancels"], "sha256": "126bbdef5ab4542030792a027c949f93fb26568fb274bbccc16dc841a81e752f", "kind": "graph", "alt": "Left: the smallest head area for a ball, a rod and a sheet against the number of carbons from 8 to 18. Three level lines at 0.63, 0.42 and 0.21 square nanometres. Right: the number of molecules in a full ball rises from 27 at 8 carbons over 56 at 12 and 94 at 16 to 117 at 18."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-chain-cancels", "source": "figs/P8/p8-09-chain-cancels.py", "function": "cancels", "labels": ["fig:pck-chain-cancels"], "sha256": "b677eab2074272d1d044b7568cb83ed3aca759fe30ad91289cb6a3e5c6c16be5", "kind": "graph", "alt": "Left: the smallest head area for a ball, a rod and a sheet against the number of carbons from 8 to 18. Three level lines at 0.63, 0.42 and 0.21 square nanometres. Right: the number of molecules in a full ball rises from 27 at 8 carbons over 56 at 12 and 94 at 16 to 117 at 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.46pt" height="181.89pt" viewBox="0 0 365.46 181.89">
 <!-- figure p8-09-sponge-of-two-liquids from figs/P8/p8-09-sponge-of-two-liquids.py, function sponge; fig:pck-sponge -->
-<metadata id="m3-figure">{"name": "p8-09-sponge-of-two-liquids", "source": "figs/P8/p8-09-sponge-of-two-liquids.py", "function": "sponge", "labels": ["fig:pck-sponge"], "sha256": "86c94d412c249e5978542f4b99f536e31eaf1ce0d8e971c0995b85d5e91f3829", "kind": "particles", "alt": "A cut through a sponge. Yellow and blue regions of about equal width wind through each other, some of them islands. A red film lies between them everywhere. No region is a round drop."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-sponge-of-two-liquids", "source": "figs/P8/p8-09-sponge-of-two-liquids.py", "function": "sponge", "labels": ["fig:pck-sponge"], "sha256": "2c6786def00888450dcf62bd4d1af88b917c8799f86ff6a9d22ae0df8b34bcc5", "kind": "particles", "alt": "A cut through a sponge. Yellow and blue regions of about equal width wind through each other, some of them islands. A red film lies between them everywhere. No region is a round drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

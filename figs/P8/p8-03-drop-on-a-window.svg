@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure p8-03-drop-on-a-window from figs/P8/p8-03-drop-on-a-window.py, function window; fig:wtn-drop-on-a-window -->
-<metadata id="m3-figure">{"name": "p8-03-drop-on-a-window", "source": "figs/P8/p8-03-drop-on-a-window.py", "function": "window", "labels": ["fig:wtn-drop-on-a-window"], "sha256": "3911ef7ef4fa27818ee0470db2c7c2452ea0a059d4da2a9432cbe2d9d9895ad1", "kind": "drawing", "alt": "A vertical pane of glass from the side with one drop on it. The drop is thin above and fat below. The angle inside the water is 30 degrees at the upper rim and 60 degrees at the lower rim. An arrow shows the weight."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-drop-on-a-window", "source": "figs/P8/p8-03-drop-on-a-window.py", "function": "window", "labels": ["fig:wtn-drop-on-a-window"], "sha256": "0a234c0e749aa656c2fffd8dd768e57a7c483cbc571e9b3f7c3b93ddc5154349", "kind": "drawing", "alt": "A vertical pane of glass from the side with one drop on it. The drop is thin above and fat below. The angle inside the water is 30 degrees at the upper rim and 60 degrees at the lower rim. An arrow shows the weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

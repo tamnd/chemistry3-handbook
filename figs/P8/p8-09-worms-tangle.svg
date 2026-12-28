@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p8-09-worms-tangle from figs/P8/p8-09-worms-tangle.py, function tangle; fig:pck-worms-tangle -->
-<metadata id="m3-figure">{"name": "p8-09-worms-tangle", "source": "figs/P8/p8-09-worms-tangle.py", "function": "tangle", "labels": ["fig:pck-worms-tangle"], "sha256": "7cd5bf412f37e2014a1b86975ee1cc4695ebe36bb2b3c124d5fcd31b1059f02d", "kind": "particles", "alt": "Four fields with more and more salt. First separate balls. Then short rods. Then long worms that lie across one another like cooked noodles. Last, worms that are joined at places where three arms meet."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-worms-tangle", "source": "figs/P8/p8-09-worms-tangle.py", "function": "tangle", "labels": ["fig:pck-worms-tangle"], "sha256": "747a7ac7a727d75ec084adc091b28abae8a8481ee1f7027afc6c8305627e5ae3", "kind": "particles", "alt": "Four fields with more and more salt. First separate balls. Then short rods. Then long worms that lie across one another like cooked noodles. Last, worms that are joined at places where three arms meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

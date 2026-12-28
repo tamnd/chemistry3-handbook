@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p8-09-check-on-the-map from figs/P8/p8-09-check-on-the-map.py, function check; fig:pck-check-map -->
-<metadata id="m3-figure">{"name": "p8-09-check-on-the-map", "source": "figs/P8/p8-09-check-on-the-map.py", "function": "check", "labels": ["fig:pck-check-map"], "sha256": "91df7667a4228b135c0fc1ff7e33891dc9f6b3d9f4ce516ca56ead72447dca90", "kind": "graph", "alt": "The same map of soap and water without names. Point A is at 50 percent and 60 °C, B at 78 percent and 65 °C, C at 60 percent and 15 °C, D at 20 percent and 40 °C. Arrow 1 goes from A to 30 percent, arrow 2 from B down to 35 °C, arrow 3 from D to 50 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-check-on-the-map", "source": "figs/P8/p8-09-check-on-the-map.py", "function": "check", "labels": ["fig:pck-check-map"], "sha256": "76900de4a9d2be9512ca0df54ce9eb0de3a74f89e029c848dfcdfa93b853de8c", "kind": "graph", "alt": "The same map of soap and water without names. Point A is at 50 percent and 60 °C, B at 78 percent and 65 °C, C at 60 percent and 15 °C, D at 20 percent and 40 °C. Arrow 1 goes from A to 30 percent, arrow 2 from B down to 35 °C, arrow 3 from D to 50 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

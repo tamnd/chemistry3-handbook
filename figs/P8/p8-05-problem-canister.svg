@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p8-05-problem-canister from figs/P8/p8-05-pictures.py, function canister; fig:sts-problem-canister -->
-<metadata id="m3-figure">{"name": "p8-05-problem-canister", "source": "figs/P8/p8-05-pictures.py", "function": "canister", "labels": ["fig:sts-problem-canister"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "drawing", "alt": "A closed case with 1 kilogram of carbon grains. 4 moles of butane go in as a gas. The heat of adsorption is 31.6 kilojoules per mole. The question: how much warmer does the carbon get when no heat leaves?"}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-problem-canister", "source": "figs/P8/p8-05-pictures.py", "function": "canister", "labels": ["fig:sts-problem-canister"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "drawing", "alt": "A closed case with 1 kilogram of carbon grains. 4 moles of butane go in as a gas. The heat of adsorption is 31.6 kilojoules per mole. The question: how much warmer does the carbon get when no heat leaves?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

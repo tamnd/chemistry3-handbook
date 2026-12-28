@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-03-why-it-stops from figs/P8/p8-03-why-it-stops.py, function stops; fig:wtn-why-it-stops -->
-<metadata id="m3-figure">{"name": "p8-03-why-it-stops", "source": "figs/P8/p8-03-why-it-stops.py", "function": "stops", "labels": ["fig:wtn-why-it-stops"], "sha256": "996b8f9151a1520592c99c50dbc61c041d4170523738ac1bbd5d70866322301e", "kind": "drawing", "alt": "Left, a tube in water with three marked points: A in the air above the hollow surface, B below the surface, C inside the tube at the height of the water outside. Right, the pressure against the height. Going up from C it falls along a straight line to B, and at the surface it jumps back to the pressure of the air."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-why-it-stops", "source": "figs/P8/p8-03-why-it-stops.py", "function": "stops", "labels": ["fig:wtn-why-it-stops"], "sha256": "f69e843bb80d491aec2b844a39f110e273d6566ca94e4c29b108957437850cfa", "kind": "drawing", "alt": "Left, a tube in water with three marked points: A in the air above the hollow surface, B below the surface, C inside the tube at the height of the water outside. Right, the pressure against the height. Going up from C it falls along a straight line to B, and at the surface it jumps back to the pressure of the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

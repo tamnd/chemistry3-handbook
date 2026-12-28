@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-03-ore-on-bubbles from figs/P8/p8-03-ore-on-bubbles.py, function ore; fig:wtn-ore-on-bubbles -->
-<metadata id="m3-figure">{"name": "p8-03-ore-on-bubbles", "source": "figs/P8/p8-03-ore-on-bubbles.py", "function": "ore", "labels": ["fig:wtn-ore-on-bubbles"], "sha256": "a1119132e1b8842857dc646c9d113c8c1057d481fc0bcf0570d0116c5f76c009", "kind": "drawing", "alt": "Left, a bubble in water sits on a grain with a brown greasy coat. The angle through the water at its rim is large, and an arrow points up. Right, a grain without a coat lies below another bubble. Water stays between them, and an arrow points down."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-ore-on-bubbles", "source": "figs/P8/p8-03-ore-on-bubbles.py", "function": "ore", "labels": ["fig:wtn-ore-on-bubbles"], "sha256": "cff69737baea8c902ea15ee455697bd0ef91a459c1755b9ac66a06a50192ef16", "kind": "drawing", "alt": "Left, a bubble in water sits on a grain with a brown greasy coat. The angle through the water at its rim is large, and an arrow points up. Right, a grain without a coat lies below another bubble. Water stays between them, and an arrow points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

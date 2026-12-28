@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.97pt" height="205.27pt" viewBox="0 0 368.97 205.27">
 <!-- figure p8-05-four-assumptions from figs/P8/p8-05-pictures.py, function four; fig:sts-four-assumptions -->
-<metadata id="m3-figure">{"name": "p8-05-four-assumptions", "source": "figs/P8/p8-05-pictures.py", "function": "four", "labels": ["fig:sts-four-assumptions"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "drawing", "alt": "Four small pictures. One: each seat takes one molecule. Two: all seats are equal. Three: neighbours do not feel each other. Four: molecules land and leave, and wait long enough for balance. Under each picture stands where the sentence breaks."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-four-assumptions", "source": "figs/P8/p8-05-pictures.py", "function": "four", "labels": ["fig:sts-four-assumptions"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "drawing", "alt": "Four small pictures. One: each seat takes one molecule. Two: all seats are equal. Three: neighbours do not feel each other. Four: molecules land and leave, and wait long enough for balance. Under each picture stands where the sentence breaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

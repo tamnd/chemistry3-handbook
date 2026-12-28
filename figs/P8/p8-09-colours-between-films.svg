@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-09-colours-between-films from figs/P8/p8-09-colours-between-films.py, function colours; fig:pck-colours -->
-<metadata id="m3-figure">{"name": "p8-09-colours-between-films", "source": "figs/P8/p8-09-colours-between-films.py", "function": "colours", "labels": ["fig:pck-colours"], "sha256": "014a49aa22d7d08d612febd860e08ed2ce57272a59395732baf06c6d9b07fa06", "kind": "drawing", "alt": "Two rows. In each one light goes from a lamp through a film, a sample and a second film that is turned by a right angle. In the upper row the sample is water with balls, the swing of the light stays upright, and the eye sees dark. In the lower row it is a stack of sheets, the swing comes out turned, and a part of the light gets to the eye."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-colours-between-films", "source": "figs/P8/p8-09-colours-between-films.py", "function": "colours", "labels": ["fig:pck-colours"], "sha256": "b9239b0cc7b8ccba7d784b8a4b10059f430ea36241adf5176b1b5a51074acb28", "kind": "drawing", "alt": "Two rows. In each one light goes from a lamp through a film, a sample and a second film that is turned by a right angle. In the upper row the sample is water with balls, the swing of the light stays upright, and the eye sees dark. In the lower row it is a stack of sheets, the swing comes out turned, and a part of the light gets to the eye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

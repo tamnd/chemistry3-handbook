@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="180.27pt" viewBox="0 0 368.18 180.27">
 <!-- figure p8-09-size-of-bags from figs/P8/p8-09-size-of-bags.py, function sizes; fig:pck-size-of-bags -->
-<metadata id="m3-figure">{"name": "p8-09-size-of-bags", "source": "figs/P8/p8-09-size-of-bags.py", "function": "sizes", "labels": ["fig:pck-size-of-bags"], "sha256": "5368ea4349e81ad45f6323a0f0e54d72d2c72a88a4b01384e59c13ce5a48adff", "kind": "drawing", "alt": "Four rings of the same drawn size with walls to scale. For a bag of 25 nanometres the wall is a third of the radius, and the outer layer has 2.16 molecules for each one inside. For 100 nanometres it is 1.18, for 1 micrometre 1.02, for 8 micrometres 1.002."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-size-of-bags", "source": "figs/P8/p8-09-size-of-bags.py", "function": "sizes", "labels": ["fig:pck-size-of-bags"], "sha256": "5c31fa2a1299d98b1e7bc9bc7c3a89e224a13d98de341a6c09d409f6e274ef74", "kind": "drawing", "alt": "Four rings of the same drawn size with walls to scale. For a bag of 25 nanometres the wall is a third of the radius, and the outer layer has 2.16 molecules for each one inside. For 100 nanometres it is 1.18, for 1 micrometre 1.02, for 8 micrometres 1.002."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

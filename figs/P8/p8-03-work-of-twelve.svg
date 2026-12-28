@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.64pt" height="172.76pt" viewBox="0 0 349.64 172.76">
 <!-- figure p8-03-work-of-twelve from figs/P8/p8-03-work-of-twelve.py, function twelve; fig:wtn-work-of-twelve -->
-<metadata id="m3-figure">{"name": "p8-03-work-of-twelve", "source": "figs/P8/p8-03-work-of-twelve.py", "function": "twelve", "labels": ["fig:wtn-work-of-twelve"], "sha256": "42e3ae829f68a7abf2e098bb8a41d1b6e0d7bee010db753f18c33464962751bc", "kind": "graph", "alt": "Four rows, one for each solid, and three marks in each row for water, glycerol and ethylene glycol. On Teflon the work of adhesion is 51, 50 and 55 millijoules for each square metre, on nylon 71, 80 and 75, on acrylic glass 88, 77 and 76, on glass 125, 101 and 91."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-work-of-twelve", "source": "figs/P8/p8-03-work-of-twelve.py", "function": "twelve", "labels": ["fig:wtn-work-of-twelve"], "sha256": "88bec8311065960dde194b8116c257c07e28f72f0b665b287ebf0e96b2e1a8e3", "kind": "graph", "alt": "Four rows, one for each solid, and three marks in each row for water, glycerol and ethylene glycol. On Teflon the work of adhesion is 51, 50 and 55 millijoules for each square metre, on nylon 71, 80 and 75, on acrylic glass 88, 77 and 76, on glass 125, 101 and 91."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

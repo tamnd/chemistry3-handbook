@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-09-edge-or-bend from figs/P8/p8-09-edge-or-bend.py, function edge; fig:pck-edge-or-bend -->
-<metadata id="m3-figure">{"name": "p8-09-edge-or-bend", "source": "figs/P8/p8-09-edge-or-bend.py", "function": "edge", "labels": ["fig:pck-edge-or-bend"], "sha256": "09f8fd7cd91dc7e6095f4ecaaa2f210d3f4312cfc65990f9cacf69ac2d6f7b48", "kind": "graph", "alt": "Energy in units of kT against the way from the flat disc to the closed bag. A disc with a radius of 5 nanometres begins low and climbs to 503. One with 11 nanometres begins at 653, goes over a hill and ends at 503. One with 18 nanometres begins at 1106 and goes downhill all the way to 503."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-edge-or-bend", "source": "figs/P8/p8-09-edge-or-bend.py", "function": "edge", "labels": ["fig:pck-edge-or-bend"], "sha256": "3b32b013c864ee152a7c3d17745c9c31c7c361aced9632b6ff250f83f6b3e1cd", "kind": "graph", "alt": "Energy in units of kT against the way from the flat disc to the closed bag. A disc with a radius of 5 nanometres begins low and climbs to 503. One with 11 nanometres begins at 653, goes over a hill and ends at 503. One with 18 nanometres begins at 1106 and goes downhill all the way to 503."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-09-three-limits-derived from figs/P8/p8-09-three-limits-derived.py, function derived; fig:pck-limits-derived -->
-<metadata id="m3-figure">{"name": "p8-09-three-limits-derived", "source": "figs/P8/p8-09-three-limits-derived.py", "function": "derived", "labels": ["fig:pck-limits-derived"], "sha256": "91b0ce03e74a6395d01820d62ff0f293e0017d8b455d5ec2af2ae77371bba6b9", "kind": "drawing", "alt": "Three solids with the radius r. A ball: volume four thirds pi r cubed over area four pi r squared is r over 3. A rod of the length L: pi r squared L over 2 pi r L is r over 2. A sheet with the thickness 2 r and the side S: 2 r S over 2 S is r. Below each stands its limit: one third, one half, one."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-three-limits-derived", "source": "figs/P8/p8-09-three-limits-derived.py", "function": "derived", "labels": ["fig:pck-limits-derived"], "sha256": "07841e7a43d144c9b17f92c4c4ef6ce9680ae3a6179c2a11726e7e1cec925935", "kind": "drawing", "alt": "Three solids with the radius r. A ball: volume four thirds pi r cubed over area four pi r squared is r over 3. A rod of the length L: pi r squared L over 2 pi r L is r over 2. A sheet with the thickness 2 r and the side S: 2 r S over 2 S is r. Below each stands its limit: one third, one half, one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

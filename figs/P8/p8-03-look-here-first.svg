@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
 <!-- figure p8-03-look-here-first from figs/P8/p8-03-look-here-first.py, function look_here_first; fig:wtn-look-here-first -->
-<metadata id="m3-figure">{"name": "p8-03-look-here-first", "source": "figs/P8/p8-03-look-here-first.py", "function": "look_here_first", "labels": ["fig:wtn-look-here-first"], "sha256": "3a59696b33ff63576f79e9f834ac599302311dc6f5641f01769b1e318d0d0541", "kind": "drawing", "alt": "Two drops on a floor from the side. In each a dot marks the rim, an arrow goes along the floor into the water, and an arc turns up to the surface of the drop. The left angle is 50 degrees, the right one 130 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-look-here-first", "source": "figs/P8/p8-03-look-here-first.py", "function": "look_here_first", "labels": ["fig:wtn-look-here-first"], "sha256": "185dff3b6de934896be9807c1c63d1aafede0808b1aa1cc1e269b81521a11d97", "kind": "drawing", "alt": "Two drops on a floor from the side. In each a dot marks the rim, an arrow goes along the floor into the water, and an arc turns up to the surface of the drop. The left angle is 50 degrees, the right one 130 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
