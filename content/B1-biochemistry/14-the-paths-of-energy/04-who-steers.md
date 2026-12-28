@@ -76,7 +76,7 @@ This is a model with units of its own: $P = 1$ is the normal level, and at the s
 The cell suddenly needs only half as much, so $k$ goes from 1 to 0.5. Where does $P$ come to rest without a brake, and where with a brake of $h = 4$? What is the flow then?
 
 *Solution.* Without a brake 1 is still made, so $0.5P = 1$ and $P = 2$. The product doubles, and the flow stays at 1. With the brake
-$$ \frac{2}{1 + P^4} = 0.5P, \qquad \text{so} \qquad P + P^5 = 4 . $$
+$$ \frac{2}{1 + P^4} = \qty{0.5}{}P, \qquad \text{so} \qquad P + P^5 = 4 . $$
 Try 1.2: $1.2 + 2.49 = 3.69$, too small. Try 1.25: $1.25 + 3.05 = 4.30$, too large. $P = 1.23$ is the place. The flow is $0.5 \times 1.23 = 0.61$.
 
 *Check.* In the rate with the brake $2/(1 + 1.23^4) = 0.61$ comes out again.
