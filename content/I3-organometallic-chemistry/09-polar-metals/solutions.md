@@ -72,8 +72,8 @@ Two pairs, four contacts, one electron for each, four neighbours. The shorter di
 
 ::: solution exr:slk-zinc-counts
 1. $12 + 1 + 1 = 14$. Two pairs outside the full shell: a line.
-2. $14 + 2 = 16$. Three pairs: a triangle, not quite regular, for the ether is held less strongly than the carbon groups.
-3. $16 + 2 = 18$. Four pairs: a tetrahedron, again not quite regular.
+2. $14 + 2 = 16$. Three pairs: a triangle, not a regular one, for the ether is held less strongly than the carbon groups.
+3. $16 + 2 = 18$. Four pairs: a tetrahedron, again not a regular one.
 4. $12 + 4 + 2 = 18$. The charge 2− *adds* two. Four pairs: a tetrahedron. *Look back.* The shapes follow the pairs in the bonds, 2, 3, 4 and 4. The ten d electrons take no part.
 :::
 

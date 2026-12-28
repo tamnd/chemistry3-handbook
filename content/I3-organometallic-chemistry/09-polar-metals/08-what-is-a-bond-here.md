@@ -49,7 +49,7 @@ The radii for a single bond, in pm [@cordero2008]: C 76, Li 128, Zn 122, Pb 146,
 
 *A and B* are too long, and the pairs are not there. A line in the cube shows a neighbour.
 
-*E is the trap.* If you had only the ruler, you would say yes. The distance is that of a good single bond. But there are ten contacts, and a count of 18 cannot have ten pairs in it. In @sec:snd-two-rings you saw what holds the rings: clouds that belong to a whole ring and the iron atom. So a distance alone is not a proof of a pair.
+*E is the trap.* If you had only the ruler, you would say yes. The distance is that of a good single bond. But there are ten contacts, and a count of 18 cannot have ten pairs in it. In @sec:snd-two-rings you saw what holds the rings: clouds that belong to a whole ring and the iron atom. So a distance is not a proof of a pair.
 
 *F is the other surprise.* The bond is about 30 pm *shorter* than a single bond. One pair comes from carbon. What makes it so short? Something must come back from the metal, and Chapter 3 is about this.
 

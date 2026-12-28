@@ -14,7 +14,7 @@ You need paper and a pencil. No substance is in this lab. We think that it takes
 The sheet: twenty circles for twenty magnesium atoms, each with two places. Copy it by hand. Beside it the forty squares, twenty with R and twenty with X.
 :::
 
-::: lab lab:slk-cards-that-swap (Twenty magnesium atoms) {kind=home kit=kitchen materials="paper 3 piece, pencil 1 piece"}
+::: lab lab:slk-cards-that-swap (Twenty magnesium atoms) {kind=home kit=kitchen materials="paper 3 pieces"}
 
 ::: safety {}
 

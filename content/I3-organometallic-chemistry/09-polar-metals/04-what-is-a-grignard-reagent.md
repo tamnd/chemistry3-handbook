@@ -25,7 +25,7 @@ On the left, what the label seems to say. On the right, a drawing of a solution 
 In 1929 Wilhelm Schlenk and his son, who had the same name, wrote down what happens between the particles [@wikipediaschlenkequilibrium2026]. Two $\ce{RMgX}$ meet, and one gives its carbon group for the halogen of the other.
 
 ::: definition def:slk-schlenk-equilibrium (Schlenk equilibrium) {lean="none: a definition, with nothing to prove"}
-In a solution of a Grignard reagent the carbon groups and the halogens change places between the magnesium atoms, in both directions, until the mixture is at rest:
+In a solution of a Grignard reagent the carbon groups and the halogens change places between the magnesium atoms, in both directions, until the mixture is at rest. This is the **Schlenk equilibrium**:
 $$\ce{2RMgX <=> R2Mg + MgX2}.$$
 Its constant is $K = \dfrac{[\ce{R2Mg}][\ce{MgX2}]}{[\ce{RMgX}]^2}$.
 :::
@@ -38,7 +38,7 @@ One warning before you use a number from a paper. Some authors write the reactio
 
 ## From the constant to the share {#sec:slk-share}
 
-How much of the magnesium is really in $\ce{RMgX}$? Let $s$ be its share. We have as many carbon groups as halogens. So $\ce{R2Mg}$ and $\ce{MgX2}$ must be equal in amount, and each has the share $(1-s)/2$. Put this into $K$:
+How much of the magnesium is in $\ce{RMgX}$? Let $s$ be its share. We have as many carbon groups as halogens. So $\ce{R2Mg}$ and $\ce{MgX2}$ must be equal in amount, and each has the share $(1-s)/2$. Put this into $K$:
 $$K = \frac{\left(\frac{1-s}{2}\right)^2}{s^2}, \qquad \sqrt{K} = \frac{1-s}{2s}.$$
 Solve for $s$:
 $$s = \frac{1}{1 + 2\sqrt{K}}.$$ {#eq:slk-share}
@@ -104,7 +104,7 @@ How many formulas $\ce{RMgX}$ stand together in one particle, on average, agains
 
 The bridges are made of halogen and not of carbon [@winokur1969]. A bromine atom has pairs left over, and a carbon group has spent its only one.
 
-What does the mean *not* tell you? Which of the three kinds you have. $\ce{RMgX}$ alone has the mean 1. A mixture of $\ce{R2Mg}$ and $\ce{MgX2}$, half and half, has it too. The thermometer counts heads. It does not ask for names.
+What does the mean *not* tell you? Which of the three kinds you have. Pure $\ce{RMgX}$ has the mean 1. A mixture of $\ce{R2Mg}$ and $\ce{MgX2}$, half and half, has it too. The thermometer counts heads. It does not ask for names.
 
 ## One signal for three {#sec:slk-one-signal}
 

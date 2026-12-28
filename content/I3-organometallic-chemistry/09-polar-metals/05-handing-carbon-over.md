@@ -11,8 +11,8 @@ A carbon group goes from magnesium to zinc, and a chloride goes the other way. I
 ## The rule {#sec:slk-rule}
 
 ::: definition def:slk-transmetalation (Transmetalation) {lean="none: a definition, with nothing to prove"}
-*Transmetalation* is a reaction in which a carbon group goes from one metal to another. In most cases the second metal hands over a halogen for it:
-$$\ce{M^1-R + M^2-X -> M^1-X + M^2-R}.$$
+In a **transmetalation** a carbon group goes from one metal to another. In most cases the second metal hands over a halogen for it:
+$$\mathrm{M{-}R + M'{-}X \longrightarrow M{-}X + M'{-}R}.$$
 :::
 
 The word is long, the event is short. The carbon atom moves *with* its pair. So neither metal loses or gains an electron in the count, and both keep their oxidation state (@sec:ctn-assigned). They exchange partners, like two couples on a dance floor.
@@ -63,7 +63,7 @@ Follow the river to its end. There sit tin, mercury and lead.
 The least polar bonds from metal to carbon in this chapter: no fire by themselves, no reaction with water, and poison that goes through the skin [@pubchem2026].
 :::
 
-They do not mind air or water, and that sounds like a good neighbour. It is the opposite. A substance that water destroys does not come far in a body. A substance that water leaves alone gets in whole. These molecules have no charge and look oily from outside, so they pass through skin and collect in fat and in the nervous system. The metal goes in with them.
+They do not mind air or water, and that sounds like a good neighbour. It is the opposite. A substance that water destroys does not come far in a body. A substance that water does not touch gets in whole. These molecules have no charge and look oily from outside, so they pass through skin and collect in fat and in the nervous system. The metal goes in with them.
 
 The world has paid for this lesson. Tetraethyllead was in petrol for decades, and the lead went out through the exhaust into the air of the cities (E2 tells it). Lead can harm almost every organ, and it harms children most [@atsdrlead2020]. Methylmercury, which bacteria make from mercury in water, comes to people with the fish [@atsdrmercury2024].
 
