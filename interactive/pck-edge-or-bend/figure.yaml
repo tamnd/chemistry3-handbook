@@ -1,0 +1,67 @@
+# P8, chapter 9. The energy of a sheet on its way from a flat disc to a closed bag, for a size and a price of the edge that the reader
+# chooses. The bending stiffness is 20 kT. The still picture is figs/P8/p8-09-edge-or-bend.py.
+inputs:
+  - key: size
+    label: {en: "Radius of the flat disc", vi: "Bán kính của đĩa phẳng"}
+    unit: "nm"
+    min: 3
+    max: 20
+    step: 0.5
+    start: 12
+  - key: edge
+    label: {en: "Price of the edge", vi: "Giá của mép"}
+    unit: "pN"
+    min: 10
+    max: 60
+    step: 5
+    start: 40
+readout:
+  - key: flat
+    label: {en: "The flat disc costs, kT", vi: "Đĩa phẳng tốn, kT"}
+    digits: 0
+  - key: bag
+    label: {en: "The bag costs, kT", vi: "Cái túi tốn, kT"}
+    digits: 0
+  - key: equal
+    label: {en: "Both cost the same at a radius of, nm", vi: "Hai bên tốn như nhau khi bán kính là, nm"}
+    digits: 1
+  - key: hill
+    label: {en: "Hill on the way to the bag, kT", vi: "Đồi trên đường đến cái túi, kT"}
+    digits: 0
+say:
+  open:
+    en: "The flat disc has less energy than the bag. A small sheet stays open."
+    vi: "Đĩa phẳng có năng lượng thấp hơn cái túi. Một tấm nhỏ thì cứ mở."
+  hill:
+    en: "The bag has less energy, but a hill stands before it. The heat knocks with about 1 kT, so a high hill holds the sheet open."
+    vi: "Cái túi có năng lượng thấp hơn, nhưng trước nó có một ngọn đồi. Nhiệt chỉ đẩy với khoảng 1 kT, nên đồi cao giữ cho tấm mở."
+  runs:
+    en: "No hill is left. The edge is so long that the sheet bends and closes, downhill all the way."
+    vi: "Không còn đồi nữa. Mép dài đến mức tấm cong lại rồi khép kín, xuống dốc suốt đường."
+# From the Python program of the still pictures (_p8_09.py). By hand: the bag costs 8 pi times 20 = 503 kT, and at 40 pN the edge costs
+# 40e-21/4.1e-21 = 9.76 kT for each nanometre, so both are equal at 80/9.76 = 8.2 nm.
+checks:
+  - in: {size: 12, edge: 40}
+    out: {flat: 735.5924262064, bag: 502.6548245744, equal: 8.2, hill: 36.18157868739, say: hill}
+  - in: {size: 8, edge: 40}
+    out: {flat: 490.3949508043, bag: 502.6548245744, equal: 8.2, hill: 131.8683983565, say: open}
+  - in: {size: 8.5, edge: 40}
+    out: {flat: 521.0446352295, bag: 502.6548245744, equal: 8.2, hill: 116.6370003037, say: hill}
+  - in: {size: 16, edge: 40}
+    out: {flat: 980.7899016085, bag: 502.6548245744, equal: 8.2, hill: 0.299021311466, say: hill}
+  - in: {size: 16.5, edge: 40}
+    out: {flat: 1011.439586034, bag: 502.6548245744, equal: 8.2, hill: 0, say: runs}
+  - in: {size: 20, edge: 60}
+    out: {flat: 1838.981065516, bag: 502.6548245744, equal: 5.466666666667, hill: 0, say: runs}
+  - in: {size: 3, edge: 10}
+    out: {flat: 45.9745266379, bag: 502.6548245744, equal: 32.8, hill: 457.7315447346, say: open}
+  - in: {size: 20, edge: 10}
+    out: {flat: 306.4968442527, bag: 502.6548245744, equal: 32.8, hill: 242.8800602383, say: open}
+  - in: {size: 20, edge: 30}
+    out: {flat: 919.490532758, bag: 502.6548245744, equal: 10.93333333333, hill: 3.663011065459, say: hill}
+  - in: {size: 10, edge: 35}
+    out: {flat: 536.3694774422, bag: 502.6548245744, equal: 9.371428571429, hill: 109.3717168767, say: hill}
+  - in: {size: 5.5, edge: 60}
+    out: {flat: 505.7197930169, bag: 502.6548245744, equal: 5.466666666667, hill: 124.1358941303, say: hill}
+  - in: {size: 5, edge: 60}
+    out: {flat: 459.745266379, bag: 502.6548245744, equal: 5.466666666667, hill: 148.0342380076, say: open}
