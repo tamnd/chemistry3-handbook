@@ -1,0 +1,3 @@
+"Five squares in a row with the numbers 1 to 5. Between neighbours is a line, and over each of the four lines stands yes, with p below it. To the right of the fifth square is a cross, with no above it and one minus p below it.": "Năm ô vuông trong một hàng, mang các số từ 1 đến 5. Giữa hai láng giềng có một vạch nối, và trên mỗi vạch trong bốn vạch ấy ghi chữ có, với p ở dưới. Bên phải ô thứ năm là một dấu gạch chéo, với chữ không ở trên và một trừ p ở dưới."
+"yes": "có"
+"no": "không"
