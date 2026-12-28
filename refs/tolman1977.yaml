@@ -1,0 +1,13 @@
+key: tolman1977
+type: article
+authors: [Chadwick A. Tolman]
+title: "Steric effects of phosphorus ligands in organometallic chemistry and homogeneous catalysis"
+journal: Chemical Reviews
+year: 1977
+volume: "77"
+pages: "313-348"
+doi: 10.1021/cr60307a002
+open: false
+note: "Only the title was read. The numbers of this paper stand in this book as three open texts repeat them."
+uses:
+  I3/06: "The paper behind both scales."

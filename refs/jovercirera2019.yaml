@@ -1,0 +1,14 @@
+key: jovercirera2019
+type: article
+authors: [Jesús Jover, Jordi Cirera]
+title: "Computational assessment on the Tolman cone angles for P-ligands"
+journal: Dalton Transactions
+year: 2019
+volume: "48"
+pages: "15036-15048"
+doi: 10.1039/c9dt02876e
+url: https://diposit.ub.edu/server/api/core/bitstreams/483a43f9-f1ed-4335-b3fb-86832495fdee/content
+open: true
+note: "The copy of the authors in the archive of the University of Barcelona was read. Its Table 1 prints Tolman's angles beside three computed ones for 119 molecules."
+uses:
+  I3/06: "Tolman's cone angles of sixteen phosphines, the computed ones beside them, how the first angles were measured with models, and the loss of a phosphine from titanium that follows the computed angle and not Tolman's."
