@@ -95,7 +95,7 @@ $75 / 0{,}020 = 3750$ hạt. Một năm có 52 tuần, nên bảy bữa mỗi tu
 :::
 
 ::: solution exr:gra-mixed-bag
-(a) và (b) Mỗi lần bạn lấy ra hai đồng 5 g, bạn bỏ vào được năm đồng 2 g, và khối lượng vẫn là 100 g. Vậy có mười một câu trả lời, từ 50 đồng nhỏ đến 20 đồng lớn. Một con số không thể xác định hai số chưa biết. (c) Nếu cả 32 đồng đều nhỏ, chúng sẽ có 64 g. Nhưng như vậy còn thiếu 36 g. Mỗi đồng lớn thay cho một đồng nhỏ thêm vào 3 g, nên có $36 / 3 = 12$ đồng lớn, và 20 đồng nhỏ. Kiểm tra: $12 \times 5 + 20 \times 2 = 100$ g. (d) Bạn cần một phép đo thứ hai, đối xử với hai loại khác với cách của cái cân. Nếu mọi đồng xu dày như nhau, hãy xếp chúng thành một chồng và đo chiều cao. Cách ấy đếm đồng xu, dù khối lượng của chúng là bao nhiêu.
+(a) và (b) Mỗi lần bạn lấy ra hai đồng 5 g, bạn bỏ vào được năm đồng 2 g, và khối lượng vẫn là 100 g. Vậy có mười một câu trả lời, từ 50 đồng nhỏ đến 20 đồng lớn. Một con số không thể xác định hai số chưa biết. (c) Nếu cả 32 đồng đều nhỏ, chúng sẽ có 64 g. Nhưng như vậy còn thiếu 36 g. Mỗi đồng lớn thay cho một đồng nhỏ thêm vào 3 g, nên có $36 / 3 = 12$ đồng lớn, và 20 đồng nhỏ. Kiểm tra: $12 \times 5 + 20 \times 2 = 100$ g. (d) Bạn cần đo thêm một thứ khác, không phải khối lượng. Nếu mọi đồng xu dày như nhau, hãy xếp chúng thành một chồng và đo chiều cao. Cách ấy đếm đồng xu, dù khối lượng của chúng là bao nhiêu.
 :::
 
 ::: answer exr:gra-twelve-balls
@@ -183,9 +183,9 @@ Hãy viết tỉ số thành một phân số có $N$ ở trên và ở dưới.
 :::
 
 ::: hint exr:gra-atoms-in-the-foil
-(b) lại là phép tính của tấm giấy nhôm: từ khối lượng đến thể tích. Với (c), bạn cần một số mà $a \times a \times a$ cho 16,6. Hãy thử 2,5 và 2,6, và viết $1{,}66 \times 10^{-23}$ thành $16{,}6 \times 10^{-24}$.
+(b) lại là phép tính của tấm giấy nhôm: từ khối lượng đến thể tích. Với (c), hãy tìm số $a$ sao cho $a \times a \times a = 16{,}6$. Hãy thử 2,5 và 2,6, và viết $1{,}66 \times 10^{-23}$ thành $16{,}6 \times 10^{-24}$.
 :::
 
 ::: solution exr:gra-atoms-in-the-foil
-(a) $0{,}43 / (4{,}48 \times 10^{-23}) = 9{,}6 \times 10^{21}$. (b) $4{,}48 \times 10^{-23} / 2{,}70 = 1{,}66 \times 10^{-23}$ cm³. (c) Hãy viết nó thành $16{,}6 \times 10^{-24}$. Cạnh bằng $10^{-8}$ cm nhân với một số mà nhân ba lần với nhau thì cho 16,6: $2{,}5 \times 2{,}5 \times 2{,}5 = 15{,}6$ và $2{,}55 \times 2{,}55 \times 2{,}55 = 16{,}6$. Vậy cạnh là $2{,}55 \times 10^{-8}$ cm, tức là 0,255 nm. (d) $(1{,}6 \times 10^{-3}) / (2{,}55 \times 10^{-8}) = 6{,}3 \times 10^4$. Trong kim loại thật, nguyên tử là những quả cầu nằm vào chỗ lõm của lớp kế bên. Vì vậy số lớp thật lớn hơn một chút, nhưng vẫn cùng cỡ.
+(a) $0{,}43 / (4{,}48 \times 10^{-23}) = 9{,}6 \times 10^{21}$. (b) $4{,}48 \times 10^{-23} / 2{,}70 = 1{,}66 \times 10^{-23}$ cm³. (c) Hãy viết nó thành $16{,}6 \times 10^{-24}$. Cạnh dài $a \times 10^{-8}$ cm, trong đó $a \times a \times a = 16{,}6$. Ta thử: $2{,}5 \times 2{,}5 \times 2{,}5 = 15{,}6$ và $2{,}55 \times 2{,}55 \times 2{,}55 = 16{,}6$. Vậy cạnh là $2{,}55 \times 10^{-8}$ cm, tức là 0,255 nm. (d) $(1{,}6 \times 10^{-3}) / (2{,}55 \times 10^{-8}) = 6{,}3 \times 10^4$. Trong kim loại thật, nguyên tử là những quả cầu nằm vào chỗ lõm của lớp kế bên. Vì vậy số lớp thật lớn hơn một chút, nhưng vẫn cùng cỡ.
 :::

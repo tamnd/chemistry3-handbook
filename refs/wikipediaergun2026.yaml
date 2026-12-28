@@ -1,0 +1,11 @@
+key: wikipediaergun2026
+type: web
+title: "Ergun equation"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Ergun_equation&oldid=1392290566
+accessed: 2026-12-27
+open: true
+note: "We read the version 1392290566, not the papers that it names."
+uses:
+  T2/06: "The equation of Ergun from 1952 with the numbers 150 and 1.75."
