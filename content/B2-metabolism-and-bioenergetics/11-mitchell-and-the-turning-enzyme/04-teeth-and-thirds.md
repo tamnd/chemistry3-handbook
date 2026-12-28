@@ -18,7 +18,7 @@ Rings with 8, 10 and 14 teeth over the same three thirds. On the site you move a
 
 But then how does the shaft stand still between 2 and 3 teeth, in a place where no pocket is ready? It does not have to. The shaft and the holder are not stiff. In the pictures of the machine one sees them twist and bend [@zhou2015]. So the wheel can go on by one tooth, and the head waits and lets the shaft wind up a little. *That is the spring we were looking for.* Three H⁺ need not meet. They come one after the other, and the shaft keeps the sum.
 
-The number of teeth is not the same in all living things. Cattle have eight, and probably all animals with a backbone do. Fungi, bacteria and leaves have between ten and fifteen [@watt2010]. In spinach there are 14.
+The number of teeth is not the same in all living things. Cattle have eight, and probably all animals with a backbone do. Fungi, bacteria and leaves have between ten and fifteen [@watt2010]. In the green sacs of leaves there are 14 [@yokoyama2023].
 
 ## Is it enough? {#sec:mtc-is-it-enough}
 
