@@ -181,13 +181,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 
 ## A long way
 
+::: hint exr:hxr-mean-by-hand
+In counter-flow both temperatures fall when you walk from the hot end to the cold end.
+:::
+
 ::: answer exr:hxr-mean-by-hand
 (d) 21.6 K, between 20 and 25 K; (e) the line where $U$ is taken out of the sum.
 :::
 
 ::: solution exr:hxr-mean-by-hand
-*Hint.* In counter-flow both temperatures fall when you walk from the hot end to the cold end.
-
 - *(a)* The piece passes $\mathrm dq = U\,\Delta T\,\mathrm dA$. The hot stream has lost this heat when it leaves the piece, so $\mathrm dT_\text h = -\mathrm dq/C_\text h$. The cold stream flows the other way and has not yet gained it, so $\mathrm dT_\text c = -\mathrm dq/C_\text c$.
 - *(b)* $\mathrm d(\Delta T) = \mathrm dT_\text h - \mathrm dT_\text c = -\left(\dfrac1{C_\text h}-\dfrac1{C_\text c}\right)U\,\Delta T\,\mathrm dA$.
 - *(c)* Divide by $\Delta T$ and add up all pieces: $\ln\dfrac{\Delta T_2}{\Delta T_1} = -\left(\dfrac1{C_\text h}-\dfrac1{C_\text c}\right)UA$. The account of the heat says that $\dot Q/C_\text h$ is the whole fall of the hot stream, and $\dot Q/C_\text c$ is the whole rise of the cold one. Their difference is $\Delta T_1-\Delta T_2$. So the bracket is $(\Delta T_1-\Delta T_2)/\dot Q$. Solve for $\dot Q$, and you have @eq:hxr-log-mean.
@@ -195,13 +197,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 - *(e)* In (c) the $U$ stands outside the sum over all pieces. If it changes along the wall, you must add $U\,\mathrm dA$ piece by piece. This is what @exr:hxr-u-on-the-way does.
 :::
 
+::: hint exr:hxr-never-worse
+Multiply out first, and look at the sign of $1-N$.
+:::
+
 ::: answer exr:hxr-never-worse
 (e) for few units; 9.1 % and 9.1 % for $N = 0.1$.
 :::
 
 ::: solution exr:hxr-never-worse
-*Hint.* Multiply out first, and look at the sign of $1-N$.
-
 - *(a)* $\dfrac N{1+N}$ for counter-flow and $\dfrac{1-e^{-2N}}2$ for co-flow.
 - *(b)* The claim is $\dfrac{2N}{1+N} \ge 1-e^{-2N}$. Bring the 1 to the left: $e^{-2N} \ge 1-\dfrac{2N}{1+N} = \dfrac{1-N}{1+N}$.
 - *(c)* For $N\ge1$ the right side is zero or negative, and the left side is positive.
@@ -209,13 +213,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 - *(e)* For $N = 0.1$ the shares are $0.1/1.1 = 0.0909$ and $(1-e^{-0.2})/2 = 0.0906$. A small exchanger hardly changes the temperatures, so the step is the same everywhere in both cases. The direction matters when you want much.
 :::
 
+::: hint exr:hxr-best-step
+Write $n = 1+N$. Then the cost is $an + b/n - a$.
+:::
+
 ::: answer exr:hxr-best-step
 (a) 98,300 €; (d) 18.8 units, 95 %, 9660 €; with 9 units 12,100 € and with 32 units 11,000 €; (e) it is about halved.
 :::
 
 ::: solution exr:hxr-best-step
-*Hint.* Write $n = 1+N$. Then the cost is $an + b/n - a$.
-
 - *(a)* $273\times6000\times0.06 = 98{,}300$ €.
 - *(b)* The plates cost $a$ for each unit. The bought share is $1-E = 1/(1+N)$.
 - *(c)* $an+\dfrac bn = \left(\sqrt{an}-\sqrt{\dfrac bn}\right)^2+2\sqrt{ab}$. The square is zero at $n^2 = b/a$, so $N = \sqrt{b/a}-1$.
@@ -223,13 +229,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 - *(e)* $n$ doubles, to about 40. The step is the whole way divided by $n$, so it falls from 3.5 to 1.8 K. The dear years of oil made many exchangers larger.
 :::
 
+::: hint exr:hxr-one-too-few
+A heat that is not handed over is missing at the cold stream and left over at the hot stream.
+:::
+
 ::: answer exr:hxr-one-too-few
 (a) 110 kW of heat and 180 kW of cold; (b) 155 and 225 kW; (c) 5.8 m²; (d) after about 7 months; (e) the pinch lets no more through.
 :::
 
 ::: solution exr:hxr-one-too-few
-*Hint.* A heat that is not handed over is missing at the cold stream and left over at the hot stream.
-
 - *(a)* This exchanger hands over $1.5\times50 = 75$ kW. Heat: $35+75 = 110$ kW. Cold: $105+75 = 180$ kW.
 - *(b)* It hands over $3\times40 = 120$ kW. Heat: 155 kW. Cold: 225 kW. So the owner chose the right one to leave out.
 - *(c)* The steps are $150-117.5 = 32.5$ K and $100-80 = 20$ K. The mean is $12.5/\ln1.625 = 25.7$ K. The area is $75{,}000/(500\times25.7) = 5.8$ m².
@@ -237,13 +245,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 - *(e)* Above the pinch the cold streams need 35 kW more than the hot ones have there. Heat from below the pinch cannot help, because it would have to go over a smaller step, or uphill.
 :::
 
+::: hint exr:hxr-ninety-seven
+Turn $E = N/(1+N)$ round. For (c) you need the formula with $r$.
+:::
+
 ::: answer exr:hxr-ninety-seven
 (a) 32; (b) 3.6 times and 5.3 times; (c) 96 %; (d) cold air comes in through gaps; (e) see the solution.
 :::
 
 ::: solution exr:hxr-ninety-seven
-*Hint.* Turn $E = N/(1+N)$ round. For (c) you need the formula with $r$.
-
 - *(a)* $N = 0.97/0.03 = 32$.
 - *(b)* The box has 8.9 units at 80 m³/h and 6.1 at 150 m³/h. So the wall must be $32/8.9 = 3.6$ or $32/6.1 = 5.3$ times as large, with the same air speed at the wall.
 - *(c)* $r = 1/1.25 = 0.8$. With $e^{-9\times0.2} = 0.165$ you get $E = (1-0.165)/(1-0.8\times0.165) = 0.96$. The same box has 90 % with equal streams.
@@ -251,13 +261,15 @@ The lowest sum is −30. So 30 kW must come in, and at the bottom $30-20 = 10$ k
 - *(e)* For example: "With equal streams of 80 m³/h our box gives back 90 % of the heat, measured over 30 minutes."
 :::
 
+::: hint exr:hxr-u-on-the-way
+The step changes evenly with the heat that has gone over.
+:::
+
 ::: answer exr:hxr-u-on-the-way
 (a) 120 kW; 50, 42.5, 35, 27.5 and 20 K; (c) 16.9 m²; (d) 15.9 m²; (e) at the cold end.
 :::
 
 ::: solution exr:hxr-u-on-the-way
-*Hint.* The step changes evenly with the heat that has gone over.
-
 - *(a)* $2.0\times60 = 120$ kW. At the cold end the step is $70-20 = 50$ K, and at the hot end it is $100-80 = 20$ K. The other values lie evenly between them.
 - *(b)* In m²/kW: 0.200, 0.147, 0.124, 0.121 and 0.139.
 - *(c)* Four strips of 30 kW: $30\times\left(\dfrac{0.200+0.139}2+0.147+0.124+0.121\right) = 16.9$ m².

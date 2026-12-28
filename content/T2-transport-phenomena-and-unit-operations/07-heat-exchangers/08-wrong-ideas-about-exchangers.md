@@ -47,7 +47,7 @@ The heat that still goes through, against the thickness of the steel. With fast 
 
 **Why it feels right.** In daily speech "hot" and "much heat" are nearly the same. Students of engineering also mix up heat, energy and temperature, and some still do so after a course [@prince2012].
 
-**What is wrong.** A temperature belongs to a place, and heat is what crosses the wall. How far a stream is warmed depends on the two flows as well. In @ex:hxr-units the same hot milk warms one stream to 67 °C and a stream of double size to 39 °C only.
+**What is wrong.** A temperature belongs to a place, and heat is what crosses the wall. How far a stream is warmed depends on the two flows and on the wall as well (@sec:hxr-units). In @ex:hxr-units the same hot milk warms one stream to 67 °C and a stream of double size to 39 °C only.
 
 **A test.** Think of a thin stream of boiling water that runs along a full river. How warm does the river get?
 :::
