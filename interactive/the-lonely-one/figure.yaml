@@ -22,18 +22,18 @@ inputs:
     start: 18
 readout:
   - key: overlap
-    label: {en: "Overlap with each hydrogen atom, percent of the value on the axis", vi: "Độ xen phủ với mỗi nguyên tử hydro, phần trăm của giá trị trên trục"}
+    label: {en: "Overlap with each hydrogen atom, percent of the value on the axis", vi: "Độ xen phủ với mỗi nguyên tử hydrogen, phần trăm của giá trị trên trục"}
     digits: 0
 say:
   zero:
     en: "The cloud stands across the plane. The mirror in this plane keeps both hydrogen atoms and exchanges plus and minus, so both overlaps are zero."
-    vi: "Đám mây đứng ngang qua mặt phẳng. Gương trong mặt phẳng này giữ nguyên hai nguyên tử hydro và đổi chỗ cộng với trừ, nên cả hai độ xen phủ bằng không."
+    vi: "Đám mây vuông góc với mặt phẳng. Cái gương trong mặt phẳng này giữ nguyên hai nguyên tử hydrogen và đổi chỗ cộng với trừ, nên cả hai độ xen phủ bằng 0."
   some:
     en: "The cloud leans. It belongs to no single row now, and it meets both hydrogen atoms a little."
-    vi: "Đám mây bị nghiêng. Bây giờ nó không thuộc riêng một hàng nào, và nó gặp cả hai nguyên tử hydro một chút."
+    vi: "Đám mây bị nghiêng. Bây giờ nó không thuộc riêng một hàng nào, và nó gặp cả hai nguyên tử hydrogen một chút."
   down:
     en: "Now the cloud lies in the plane, along the axis of the half turn. It belongs to the row a₁ and meets both hydrogen atoms."
-    vi: "Bây giờ đám mây nằm trong mặt phẳng, dọc theo trục của phép quay nửa vòng. Nó thuộc hàng a₁ và gặp cả hai nguyên tử hydro."
+    vi: "Bây giờ đám mây nằm trong mặt phẳng, dọc theo trục của phép quay nửa vòng. Nó thuộc hàng a₁ và gặp cả hai nguyên tử hydrogen."
 checks:
   - in: {lean: 0, turn: 0, tilt: 0}
     out: {overlap: 0, say: zero}

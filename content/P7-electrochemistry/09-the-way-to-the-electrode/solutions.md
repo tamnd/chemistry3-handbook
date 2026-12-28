@@ -69,7 +69,7 @@ $\delta = \sqrt{\pi\times7\times10^{-10}\times3600} = 2.8\times10^{-3}$ m, so 2.
 $I\sqrt t$ is 152, 153, 150, 153 and 152 µA s$^{1/2}$. It is the same within 2 percent over a factor of 16 in time, and that is what the law asks for. The mean is 152.
 
 @eq:way-cottrell gives $I\sqrt t = zFAc^*\sqrt{D/\pi}$. So
-$$ \sqrt{\frac D\pi} = \frac{1.52\times10^{-4}}{96{,}485\times5.0\times10^{-5}\times2.0} = 1.58\times10^{-5}, \qquad D = \qty{7.8e-10}{m^2/s}. $$
+$$ \sqrt{\frac D\pi} = \frac{\qty{1.52}{}\times10^{-4}}{\qty{96485}{}\times\qty{5.0}{}\times10^{-5}\times\qty{2.0}{}} = \qty{1.58}{}\times10^{-5}, \qquad D = \qty{7.8e-10}{m^2/s}. $$
 $D$ goes with $1/A^2$. The true plate is 5 percent larger than the number that he uses, so his $D$ is about 10 percent too large.
 :::
 

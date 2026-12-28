@@ -113,7 +113,7 @@ Vậy Amazon đã gặp ít đá vôi hơn, và nó gặp nhiều mưa hơn hẳ
 
 Còn một điều nữa ẩn trong các phương trình, và nó trả lời một câu hỏi mà Chương 6 để ngỏ. Núi lửa thải carbon dioxide suốt. Vì sao trong một tỉ năm không khí không đầy lên vì nó?
 
-Hãy đi theo carbon. Một feldspar calcium lấy hai $\ce{CO2}$ từ không khí và cho con sông một $\ce{Ca^2+}$ cùng hai $\ce{HCO3-}$. Ở biển, một con trai hoặc một con san hô làm vỏ từ các ion ấy, theo @rxn:rvr-limestone đọc từ phải sang trái. Một $\ce{CO2}$ trở về. Cái kia nằm lại dưới đáy biển thành đá vôi [@wikipediacarbonatesilicate2026]. Với đá vôi trên đất liền thì không có phần lời ấy: nó lấy một và trả lại một.
+Hãy đi theo carbon. Một feldspar calcium lấy hai $\ce{CO2}$ từ không khí và cho con sông một $\ce{Ca^2+}$ cùng hai $\ce{HCO3-}$. Ở biển, một con vẹm hoặc một con san hô làm vỏ từ các ion ấy, theo @rxn:rvr-limestone đọc từ phải sang trái. Một $\ce{CO2}$ trở về. Cái kia nằm lại dưới đáy biển thành đá vôi [@wikipediacarbonatesilicate2026]. Với đá vôi trên đất liền thì không có phần lời ấy: nó lấy một và trả lại một.
 
 Vậy chính đá granite, kẻ chậm chạp, dọn dẹp phía sau núi lửa. Và nó làm nhanh hơn khi trời ấm và ẩm. Nhiều carbon dioxide hơn thì Trái Đất ấm hơn, mưa ấm ăn đá nhanh hơn, và khí bị dùng hết nhanh hơn. Nó hoạt động như một bộ điều nhiệt. Nhưng hãy nhìn tốc độ của một hạt feldspar. Bộ điều nhiệt này cần hàng trăm nghìn năm. Với lượng khí của một thế kỉ thì nó không giúp được gì.
 

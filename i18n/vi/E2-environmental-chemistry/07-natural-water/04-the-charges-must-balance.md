@@ -17,7 +17,7 @@ Trong mọi thứ nước, tổng điện tích của tất cả các ion dươn
 $$ 2[\ce{Ca^2+}] + 2[\ce{Mg^2+}] + [\ce{Na+}] + [\ce{K+}] + [\ce{H+}] + \dots = [\ce{HCO3-}] + 2[\ce{SO4^2-}] + [\ce{Cl-}] + [\ce{NO3-}] + \dots $$ {#eq:rvr-charge}
 :::
 
-Thiên nhiên giữ điều này nghiêm đến mức nào? Giả sử trong một lít nước sông, cứ một triệu điện tích dương thì có một điện tích mất bạn. Đó là vài nanomol điện tích, nghe như chẳng có gì. Nhưng một đám điện tích tự do cỡ ấy, giữ trong một quả cầu một lít, sẽ có điện thế hàng chục triệu vôn ở rìa. Một tia sét đã kết thúc nó từ lâu. Vậy một chỗ hụt trong bảng không bao giờ nằm ở trong nước. Nó luôn nằm ở trong *bảng*.
+Thiên nhiên giữ điều này nghiêm đến mức nào? Giả sử trong một lít nước sông, cứ một triệu điện tích dương thì có một điện tích không còn bạn đi cùng. Đó là vài nanomol điện tích, nghe như chẳng có gì. Nhưng một đám điện tích tự do cỡ ấy, giữ trong một quả cầu một lít, sẽ có điện thế hàng chục triệu vôn ở rìa. Một tia sét đã kết thúc nó từ lâu. Vậy một chỗ hụt trong bảng không bao giờ nằm ở trong nước. Nó luôn nằm ở trong *bảng*.
 
 ::: example ex:rvr-mississippi (Mississippi, từng hàng một)
 Các con số ở đầu chương có khớp không? Một lít có 38 mg calcium, 10 mg magnesium, 20 mg natri và 2,9 mg kali. Bên kia là 113 mg hydrogencarbonate, 51 mg sulfate, 24 mg chloride, 0,3 mg fluoride và 2,4 mg nitrate [@hem1985].

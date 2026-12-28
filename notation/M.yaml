@@ -642,37 +642,37 @@ symbols:
     macro: ""
     meaning: "share of the sites that are empty"
     concept: vacancy
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: \Delta H_\mathrm{S}
     macro: ""
     meaning: "enthalpy of one mole of Schottky pairs, in kJ/mol, with the energy of one pair in eV beside it"
     concept: schottky-defect
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: \Delta H_\mathrm{F}
     macro: ""
     meaning: "enthalpy of one mole of Frenkel pairs, in kJ/mol, with the energy of one pair in eV beside it"
     concept: frenkel-defect
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: \mathrm{V_{Na}^{\prime}}
     macro: ""
     meaning: "an empty sodium place; below stands the place, above the charge against the perfect crystal"
     concept: kroger-vink-notation
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: \mathrm{Cl_{Cl}^{\times}}
     macro: ""
     meaning: "a chloride ion on its own place, with no charge against the perfect crystal"
     concept: kroger-vink-notation
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: \mathrm{Ca_{Na}^{\bullet}}
     macro: ""
     meaning: "a calcium ion on a sodium place, with one positive charge against the perfect crystal"
     concept: kroger-vink-notation
-    volume: M2/09-what-is-missing
+    volume: M2/09-empty-places
     local: false
   - latex: '[\ ]'
     macro: ""

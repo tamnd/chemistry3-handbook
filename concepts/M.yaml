@@ -530,7 +530,7 @@
     vi: khuyết tật điểm
   forms:
     en: [point defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/01-four-kinds-of-fault
   prerequisites: [unit-cell]
 - id: vacancy
   term:
@@ -538,7 +538,7 @@
     vi: nút khuyết
   forms:
     en: [vacancies]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/01-four-kinds-of-fault
   prerequisites: [point-defect]
 - id: schottky-defect
   term:
@@ -546,7 +546,7 @@
     vi: khuyết tật Schottky
   forms:
     en: [Schottky defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, entropy]
 - id: frenkel-defect
   term:
@@ -554,13 +554,13 @@
     vi: khuyết tật Frenkel
   forms:
     en: [Frenkel defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, tetrahedral-hole]
 - id: kroger-vink-notation
   term:
     en: Kröger-Vink notation
     vi: kí hiệu Kröger-Vink
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, schottky-defect, frenkel-defect]
 - id: colour-centre
   term:
@@ -568,7 +568,7 @@
     vi: tâm màu
   forms:
     en: [colour centres]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/05-salt-that-turned-yellow
   prerequisites: [vacancy, kroger-vink-notation]
 - id: nonstoichiometry
   term:
