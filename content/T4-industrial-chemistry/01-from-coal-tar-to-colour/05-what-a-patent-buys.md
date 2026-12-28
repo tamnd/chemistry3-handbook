@@ -24,7 +24,7 @@ And why not keep it secret? A firm tried it with a yellow dye called primuline. 
 
 ## Three stories about dates and borders {#sec:tar-dates}
 
-*A mistake with a date.* Perkin had a patent in Britain from August 1856. His patent in France was not valid, because of a mistake with the date. So French makers were free to make his violet, and they did. It cost him the largest market of fashion. Yet the French fashion made the violet known, and then the English printers wanted it from Perkin [@gardner1915, page 155].
+*A mistake with a date.* Perkin had a patent in Britain from August 1856. His patent in France was not valid, because of a mistake with the date. So French makers were free to make his violet, and they did. It cost him the French buyers. Yet the French fashion made the violet known, and then the English printers wanted it from Perkin [@gardner1915, page 155].
 
 *A country without a law.* Before 1877 no law for the whole of Germany protected an invention. A young firm there could use what was printed in London. Holland even gave its patent law up in 1869 [@gardner1915, page 272]. Is this theft or is it learning? The answer depended on which side of the border you had your works. When the German firms had inventions of their own, they asked for a law. The six largest of them took 948 patents in England between 1886 and 1900 [@gardner1915, page 198].
 
@@ -68,7 +68,7 @@ A case of our time is the battery with lithium. In 1991 a battery for one kilowa
 For question 3 of @chk:what-a-patent-buys. A firm X has made 1000 units, and a firm Y begins now. Both learn with the same ratio.
 :::
 
-Do you see why a small lead can become a large one? The one who has made more is cheaper, sells more, and so learns faster. The new one pays for his first units while the old one sells his thousandth. This, and not only the patents, is why it was so hard to catch up with the German dye works. After 1914 it was done all the same, with the money of governments and with prices ten times as high.
+Do you see why a small lead can become a large one? The one who has made more is cheaper, sells more, and so learns faster. The new one pays for his first units while the old one sells his thousandth. This, and not only the patents, is why it was so hard to catch up with the German dye works. The war of 1914 broke this circle by force, because the blue and the other colours no longer came (@sec:dye-war).
 
 ::: check chk:what-a-patent-buys
 1. What does the public get from a patent, and when does it get it?

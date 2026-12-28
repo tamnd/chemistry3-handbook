@@ -2,7 +2,7 @@
 title: From One Flask to a Plant
 ---
 
-A cup of tea is cold after half an hour. A bathtub of hot water is still warm after two hours. Both stand in the same air. Why does the size make such a difference? A works for dyes had to find out, and the answer has burned down more than one building.
+A cup of tea is cold after half an hour. A bathtub of hot water is still warm after two hours. Both stand in the same air. Why does the size make such a difference? A works for dyes had to find out, and the answer is a matter of safety.
 
 ## The skin and the inside {#sec:tar-skin}
 
@@ -22,19 +22,19 @@ A cylinder is as high as it is wide. A small one holds 1 litre, and a large one 
 *Look back.* $554/25.7 = 21.5$. This is the factor of the length again, as it must be: skin for each volume goes with one over the length.
 :::
 
-What does this mean? Suppose the reaction makes the same heat in each litre, and the wall lets the heat through in the same way. Then the small vessel is perhaps 2 degrees warmer than its water bath, and nobody notices it. The large one has to be 21.5 times as much warmer to get rid of its heat. That is 43 degrees. *But warmer means faster, and faster means more heat.* The same reaction that behaves well in a flask can run away in a tank. Chapter 5 of this book is about nothing else.
+What does this mean? Suppose the reaction makes the same heat in each litre, and the wall lets the heat through in the same way. Then the small vessel is perhaps 2 degrees warmer than its water bath, and nobody notices it. The large one has to be 21.5 times as much warmer to get rid of its heat. That is 43 degrees. *But warmer means faster, and faster means more heat.* The same reaction that behaves well in a flask can run away in a tank. For this reason nobody makes a larger amount of something that warms itself on their own, at home or in a school. Volume T2 computes a cooled wall in full (@sec:cnv-wall-falls-behind).
 
 Nobody changed the chemistry. Someone made it larger.
 
 ## Four more things that grow {#sec:tar-four-more}
 
-*Stirring.* In a flask a drop is mixed in a second. In a tank it can take a minute, and in this minute there is too much at one place and too little at another. Chapter 4 treats it.
+*Stirring.* In a flask a drop is mixed in a second. In a tank it takes longer, and until then there is too much at one place and too little at another (@sec:cnv-what-stays).
 
 *Waste.* A gram of brown mud in a flask goes into a bottle for waste. If each tonne of dye brings a tonne of mud, a works with ten tonnes a day needs a place for it every day, and the place is often the river.
 
-*Money.* In the laboratory pure benzene is cheap, because you need so little. In a hall the price of the raw material is most of the price of the dye. So the question "how much of it do we lose?" becomes the first one.
+*Money.* In the laboratory pure benzene is cheap, because you need so little. In a hall the raw material is a large part of the price of the dye. So the question "how much of it do we lose?" becomes the first one.
 
-*People.* In a flask that boils over there are a few grams of something bad. In a still there are hundreds of litres. You know from @sec:tar-five-rings what happened to Charles Mansfield. *What is a mistake in a flask is an accident in a hall.* So a works needs rules, walls and distances before it needs a better dye, and Chapter 14 asks who writes them.
+*People.* In a flask that boils over there are a few grams of something bad. In a still there are hundreds of litres. You know from @sec:tar-five-rings what happened to Charles Mansfield. *What is a mistake in a flask is an accident in a hall.* So a works needs rules, walls and distances before it needs a better dye.
 
 That is why the house of @fig:tar-works-laboratory has a floor in the middle. You do not go from one litre to ten thousand in one step. You go to fifty first and look what gets warm.
 
