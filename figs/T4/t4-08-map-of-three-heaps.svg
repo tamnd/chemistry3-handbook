@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-08-map-of-three-heaps from figs/T4/t4-08-map-of-three-heaps.py, function f; fig:ore-map -->
-<metadata id="m3-figure">{"name": "t4-08-map-of-three-heaps", "source": "figs/T4/t4-08-map-of-three-heaps.py", "function": "f", "labels": ["fig:ore-map"], "sha256": "2c52cb63e11115f5c9089f5a59df935abeaeec927f3b8edd4a0ebb33296b6d5c", "kind": "map", "alt": "A map of the Atlantic with the coasts of America, Europe and Africa. Three filled dots: Piney Point in Florida, Kėdainiai in Lithuania, Sfax in Tunisia, each with the years and what is there."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-map-of-three-heaps", "source": "figs/T4/t4-08-map-of-three-heaps.py", "function": "f", "labels": ["fig:ore-map"], "sha256": "29e2165b3b8d1b076bb13fb7e20f2e2b0b7f61b85e8243bf3a7aab1c5cd9fcca", "kind": "map", "alt": "A map of the Atlantic with the coasts of America, Europe and Africa. Three filled dots: Piney Point in Florida, Kėdainiai in Lithuania, Sfax in Tunisia, each with the years and what is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

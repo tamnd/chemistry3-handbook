@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t4-10-three-polyethylenes from figs/T4/t4-10-three-polyethylenes.py, function views; fig:ole-three-polyethylenes -->
-<metadata id="m3-figure">{"name": "t4-10-three-polyethylenes", "source": "figs/T4/t4-10-three-polyethylenes.py", "function": "views", "labels": ["fig:ole-three-polyethylenes"], "sha256": "b3a973498a0638e048cf013cf296206638edb10fdee35f66e15782be9edec846", "kind": "drawing", "alt": "Three long lines. The upper one, LDPE, has three long branches and four short ones in no order, and one long branch carries a branch itself. The middle one, HDPE, has none. The lower one, LLDPE, has fifteen short branches along a straight chain."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-three-polyethylenes", "source": "figs/T4/t4-10-three-polyethylenes.py", "function": "views", "labels": ["fig:ole-three-polyethylenes"], "sha256": "994d059f517b119bbfa637cb1cba5052a25ab396d0c2799c00891fb94ecdda98", "kind": "drawing", "alt": "Three long lines. The upper one, LDPE, has three long branches and four short ones in no order, and one long branch carries a branch itself. The middle one, HDPE, has none. The lower one, LLDPE, has fifteen short branches along a straight chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

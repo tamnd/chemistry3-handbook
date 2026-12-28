@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure t4-03-where-it-turns from figs/T4/t4-03-where-it-turns.py, function way; fig:rfm-where-it-turns -->
-<metadata id="m3-figure">{"name": "t4-03-where-it-turns", "source": "figs/T4/t4-03-where-it-turns.py", "function": "way", "labels": ["fig:rfm-where-it-turns"], "sha256": "8e084fdca64a7fd35af467a065d49ffa91f261b52793e623a0a25fed9c36fd7f", "kind": "graph", "alt": "Four small graphs of the Gibbs energy against the temperature. Heat goes in and the entropy rises: the line falls and crosses zero, so the reaction goes when it is hot. Heat comes out and the entropy falls: the line rises and crosses zero, so it goes when it is cold. Heat comes out and the entropy rises: the line is always below zero. Heat goes in and the entropy falls: it is always above zero."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-where-it-turns", "source": "figs/T4/t4-03-where-it-turns.py", "function": "way", "labels": ["fig:rfm-where-it-turns"], "sha256": "61d77935689bab3ed7407a2f3cc525a091c65add8eebbf2b5846a4d2d32ebdfd", "kind": "graph", "alt": "Four small graphs of the Gibbs energy against the temperature. Heat goes in and the entropy rises: the line falls and crosses zero, so the reaction goes when it is hot. Heat comes out and the entropy falls: the line rises and crosses zero, so it goes when it is cold. Heat comes out and the entropy rises: the line is always below zero. Heat goes in and the entropy falls: it is always above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

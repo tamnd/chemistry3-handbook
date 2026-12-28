@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-08-chloride-way from figs/T4/t4-08-chloride-way.py, function f; fig:ore-chloride -->
-<metadata id="m3-figure">{"name": "t4-08-chloride-way", "source": "figs/T4/t4-08-chloride-way.py", "function": "f", "labels": ["fig:ore-chloride"], "sha256": "83f9a27df3895113c0a914ed85ab562ac8eb6874682324f5835bc277ce225f10", "kind": "drawing", "alt": "Two boxes. Left: ore meets chlorine, right: the vapour meets oxygen. On top 2.37 tonnes of titanium tetrachloride go from left to right, below 1.78 tonnes of chlorine go back from right to left. Into the left box go 1.00 tonne of ore and 0.15 of carbon, out of it 0.55 of carbon dioxide. Into the right box go 0.40 tonnes of oxygen, out of it comes 1.00 tonne of white pigment. A thin arrow with a bar leaves the left box: some chlorine goes out with the iron."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-chloride-way", "source": "figs/T4/t4-08-chloride-way.py", "function": "f", "labels": ["fig:ore-chloride"], "sha256": "2f05b049db3e60e57cc1bc39301cfae0f7bfe793b956b056052323a9c61d8f94", "kind": "drawing", "alt": "Two boxes. Left: ore meets chlorine, right: the vapour meets oxygen. On top 2.37 tonnes of titanium tetrachloride go from left to right, below 1.78 tonnes of chlorine go back from right to left. Into the left box go 1.00 tonne of ore and 0.15 of carbon, out of it 0.55 of carbon dioxide. Into the right box go 0.40 tonnes of oxygen, out of it comes 1.00 tonne of white pigment. A thin arrow with a bar leaves the left box: some chlorine goes out with the iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

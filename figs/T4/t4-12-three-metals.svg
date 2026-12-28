@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t4-12-three-metals from figs/T4/t4-12-three-metals.py, function way; fig:mtl-three-metals -->
-<metadata id="m3-figure">{"name": "t4-12-three-metals", "source": "figs/T4/t4-12-three-metals.py", "function": "way", "labels": ["fig:mtl-three-metals"], "sha256": "784f5c61c5d53929af391c5c7c6d5dd528d88f6e6e290e8cc45d58cb06bc5491", "kind": "graph", "alt": "Three panels. Cobalt, 1960: a tall bar for 600 bar, 230 degrees Celsius. Rhodium, 1970: a low bar for 30 to 60 atmospheres, 150 to 200 degrees. Iridium, 1990s: no bar, with the words in the vessels of rhodium, with less water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-three-metals", "source": "figs/T4/t4-12-three-metals.py", "function": "way", "labels": ["fig:mtl-three-metals"], "sha256": "c348396a0156dd131dfe7be0a1a10bd0e7d8f6f774e51d78aeab725cffe9802d", "kind": "graph", "alt": "Three panels. Cobalt, 1960: a tall bar for 600 bar, 230 degrees Celsius. Rhodium, 1970: a low bar for 30 to 60 atmospheres, 150 to 200 degrees. Iridium, 1990s: no bar, with the words in the vessels of rhodium, with less water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
