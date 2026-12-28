@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure e3-00-week-plan from figs/E3/e3-00-front.py, function week_plan; fig:e3-week-plan -->
-<metadata id="m3-figure">{"name": "e3-00-week-plan", "source": "figs/E3/e3-00-front.py", "function": "week_plan", "labels": ["fig:e3-week-plan"], "sha256": "f2030f4bb8b6d90e6d05b9f9e1f4b1f5f4ffb36a56984c7484dd5dd7c519ea39", "kind": "drawing", "alt": "Four rows of boxes, one box for each week. The whole book takes 18 weeks with four free weeks. The baker and why it goes bad take 8 weeks each, with two free weeks. What the news says takes 7 weeks."}</metadata>
+<metadata id="m3-figure">{"name": "e3-00-week-plan", "source": "figs/E3/e3-00-front.py", "function": "week_plan", "labels": ["fig:e3-week-plan"], "sha256": "fc0df70220740c585fcae8966398200158aec09d7d7e2f347530b62d82b22d7b", "kind": "drawing", "alt": "Four rows of boxes, one box for each week. The whole book takes 18 weeks with four free weeks. The baker and why it goes bad take 8 weeks each, with two free weeks. What the news says takes 7 weeks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

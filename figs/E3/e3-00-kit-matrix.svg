@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e3-00-kit-matrix from figs/E3/e3-00-front.py, function kit_matrix; fig:e3-kit-matrix -->
-<metadata id="m3-figure">{"name": "e3-00-kit-matrix", "source": "figs/E3/e3-00-front.py", "function": "kit_matrix", "labels": ["fig:e3-kit-matrix"], "sha256": "f2030f4bb8b6d90e6d05b9f9e1f4b1f5f4ffb36a56984c7484dd5dd7c519ea39", "kind": "drawing", "alt": "A table of the things of the eight home labs. Each row is one thing, each column one of the seven chapters 1, 2, 3, 4, 6, 8 and 10, and a dot stands where a lab of the chapter uses the thing. The pocket scale has a dot in every column but 10, the safety glasses in every column but 2 and 3. The last column has the largest amount for one lab."}</metadata>
+<metadata id="m3-figure">{"name": "e3-00-kit-matrix", "source": "figs/E3/e3-00-front.py", "function": "kit_matrix", "labels": ["fig:e3-kit-matrix"], "sha256": "fc0df70220740c585fcae8966398200158aec09d7d7e2f347530b62d82b22d7b", "kind": "drawing", "alt": "A table of the things of the eight home labs. Each row is one thing, each column one of the seven chapters 1, 2, 3, 4, 6, 8 and 10, and a dot stands where a lab of the chapter uses the thing. The pocket scale has a dot in every column but 10, the safety glasses in every column but 2 and 3. The last column has the largest amount for one lab."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

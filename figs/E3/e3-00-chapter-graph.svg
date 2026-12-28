@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure e3-00-chapter-graph from figs/E3/e3-00-front.py, function chapter_graph; fig:e3-chapter-graph -->
-<metadata id="m3-figure">{"name": "e3-00-chapter-graph", "source": "figs/E3/e3-00-front.py", "function": "chapter_graph", "labels": ["fig:e3-chapter-graph"], "sha256": "f2030f4bb8b6d90e6d05b9f9e1f4b1f5f4ffb36a56984c7484dd5dd7c519ea39", "kind": "drawing", "alt": "Four boxes. What food is made of has Chapters 1 to 4. An arrow leads from it to What happens in the pan, 5 to 7, and one to What you see, smell and feel, 8 to 10. From the pan an arrow leads to Keeping and making, 11 to 14. Small numbers say that 6 leans on 5, 11 on 1 and 5, 12 on 4, and 13 on 11. Below, four rows of dots show the chapters of the four ways."}</metadata>
+<metadata id="m3-figure">{"name": "e3-00-chapter-graph", "source": "figs/E3/e3-00-front.py", "function": "chapter_graph", "labels": ["fig:e3-chapter-graph"], "sha256": "fc0df70220740c585fcae8966398200158aec09d7d7e2f347530b62d82b22d7b", "kind": "drawing", "alt": "Four boxes. What food is made of has Chapters 1 to 4. An arrow leads from it to What happens in the pan, 5 to 7, and one to What you see, smell and feel, 8 to 10. From the pan an arrow leads to Keeping and making, 11 to 14. Small numbers say that 6 leans on 5, 11 on 1 and 5, 12 on 4, and 13 on 11. Below, four rows of dots show the chapters of the four ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

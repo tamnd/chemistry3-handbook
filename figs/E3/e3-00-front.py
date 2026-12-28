@@ -67,11 +67,11 @@ def one_plate(c):
             wide = long * grams / 100
             if wide > 0.02:
                 c.polygon([(at, y - 0.36), (at + wide, y - 0.36), (at + wide, y + 0.36), (at, y + 0.36)], color=FOOD[what], fill=FILL[what], width=0.8, layer=FILL_LAYER)
-            if wide > 1.0:
+            if wide > 1.3:
                 sign(c, what, at + 0.32, y, 0.7)
                 words(c, at + 0.62, y, f"{grams:.0f} g", pos="right", size=FINE)
             elif wide > 0.28:
-                words(c, at + wide / 2, y, f"{grams:.0f}", size=FINE)
+                words(c, at + wide / 2, y, f"{grams:.0f} g" if wide > 0.7 else f"{grams:.0f}", size=FINE)
             at += wide
         c.polygon([(left, y - 0.36), (left + long, y - 0.36), (left + long, y + 0.36), (left, y + 0.36)], color=INK, width=0.8)
     for at, what, name in ((0.55, "water", "water"), (2.75, "sugar", "sugar and starch"), (6.9, "fat", "fat"), (9.1, "protein", "protein")):
@@ -197,7 +197,7 @@ def four_molecules(c):
     way(c, (2.6, 6.2), (3.55, 6.2))
     words(c, 3.07, 6.55, "heat", size=FINE)
     chain(c, wave((3.8, 5.6), (6.3, 6.8), 0.3, 2.4))
-    words(c, 5.0, 4.75, "open, same bonds", size=FINE)
+    words(c, 5.0, 4.75, "open, the same chain", size=FINE)
     enzyme(c, 9.3, 6.1, 0.95, 0)
     hexagon(c, 10.0, 6.1, 0.26)
     words(c, 9.3, 4.75, "the enzyme", size=FINE)

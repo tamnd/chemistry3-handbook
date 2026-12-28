@@ -7,7 +7,7 @@ Begin with Chapter 1. It has the number that tells how easily water leaves a foo
 ## Four ways through the book {#sec:e3-four-ways}
 
 ::: figure fig:e3-chapter-graph {fig=e3-00-chapter-graph width=1}
-The chapters, and which one leans on which. An arrow means that the later chapter uses a law or a result of the earlier one. Below stand four ways through the book.
+The chapters, and which one leans on which. An arrow leads from the part to read first to the part that builds on it. A small number behind a name is a chapter whose law or result comes back there. Below stand four ways through the book.
 :::
 
 - **The whole book** goes from 1 to 14. We think that one chapter takes about a week. Nobody has measured this.
@@ -22,10 +22,10 @@ If a short way sends you to a chapter that you left out, read only the section t
 Most sentences about food lack a number. In @fig:e3-three-questions the left side has three of them, as people say them. On the right each has got back what was missing.
 
 ::: figure fig:e3-three-questions {fig=e3-00-three-questions width=1}
-Three sentences before and after the questions. The amount is from @sec:how-much-skin, the time from Chapter 8, for one juice in one study [@hututui2026], and the temperature from Chapter 11, for one fresh cheese [@marquezgonzalez2022].
+Three sentences before and after the questions. The amount is from @sec:how-much-skin, for our round number of 2 mg on each square metre. The time is from Chapter 8, for one extract in one study [@hututui2026]. The temperature is from Chapter 11, for one fresh cheese [@marquezgonzalez2022].
 :::
 
-The sentences on the right are longer, and they claim less. The last one speaks about one microbe in one cheese, and it says that a tenth is *left*. The short sentence sounds as if all of them were dead. Make this a habit while you read, and ask it of this book, too.
+The sentences on the right are longer, and they claim less. The last one speaks about one microbe in one cheese, and it says that a tenth is *left*. The short sentence sounds as if all of them were dead. It is a measurement and no rule for a kitchen, and nobody may heat a food after it. Make this a habit while you read, and ask it of this book, too.
 
 ## How a chapter goes {#sec:e3-how-a-chapter-goes}
 
