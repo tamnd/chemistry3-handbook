@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: note {for=teachers}
 - *Bề rộng dải phổ, độ phân giải, bề rộng khe.* Chương này gọi *bề rộng dải phổ* là bề rộng ở nửa chiều cao của tấm ảnh mà một bước sóng duy nhất tạo ra. Một số nhà sản xuất in *bề rộng khe* tính bằng nanômét, và họ muốn nói cùng một điều. *Độ phân giải* được dùng cho hiệu nhỏ nhất còn nhìn thấy được, và cũng được dùng cho tỉ số của bước sóng với hiệu ấy. Hãy hỏi xem người ta muốn nói điều nào.
-- *Máy đo phổ, máy đo quang phổ, kính quang phổ, máy chụp quang phổ.* Chúng tôi gọi mọi máy cho ra con số theo bước sóng là *máy đo phổ*. Cái hộp để nhìn phổ của Tập P1 đã thành một máy đo phổ khi nó có một thang đo kèm sai số.
+- *Máy đo phổ, máy quang phổ, kính quang phổ, máy chụp quang phổ.* Chúng tôi gọi mọi máy cho ra con số theo bước sóng là *máy đo phổ*. Cái hộp để nhìn phổ của Tập P1 đã thành một máy đo phổ khi nó có một thang đo kèm sai số.
 - *Bậc.* Nhiều sách viết quy tắc với $n$. Chúng tôi dùng $m$, vì $n$ dùng để đếm mol.
 :::
 
