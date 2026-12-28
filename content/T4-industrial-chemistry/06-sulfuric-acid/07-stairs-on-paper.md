@@ -10,18 +10,18 @@ You need a sheet with squares, a pencil, a ruler and a strip of stiff paper. The
 
 **Guess first.** Write down how many beds the gas needs for a conversion of 98 percent, if its trioxide stays in it all the time.
 
-**Draw the map.** Put the temperature on the level axis, from 400 to 640 °C, 1 cm for 20 K. Put the conversion on the upright axis, from 0 to 100 percent, 1 cm for 5 percent. Now draw the curve of our gas from the second row of the table.
+**Draw the map.** Put the temperature on the level axis, from 400 to 640 °C, 1 cm for 20 K. Put the conversion on the upright axis, from 0 to 100 percent, 1 cm for 5 percent. The table gives the conversion on the curve in percent. Now draw the curve of our gas from the row "ours". The row "washed" is for the second round.
 
 | Temperature, °C | 400 | 440 | 460 | 480 | 500 | 520 | 540 | 560 | 580 | 600 | 620 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| our gas, % | 99.2 | 97.9 | 96.8 | 95.1 | 92.8 | 89.8 | 86.0 | 81.4 | 75.9 | 69.9 | 63.4 |
-| the gas after a washing, % | 99.3 | 98.0 | 96.9 | 95.3 | 93.0 | 90.0 | 86.1 | 81.2 | 75.5 | 69.0 | 61.9 |
+| ours | 99.2 | 97.9 | 96.8 | 95.1 | 92.8 | 89.8 | 86.0 | 81.4 | 75.9 | 69.9 | 63.4 |
+| washed | 99.3 | 98.0 | 96.9 | 95.3 | 93.0 | 90.0 | 86.1 | 81.2 | 75.5 | 69.0 | 61.9 |
 
 **Make the ruler.** The line of a bed rises by 10 percent for each 30 K. Draw one such line on the strip, from corner to corner, and cut the strip along it, or fold it there. Now each bed is one stroke along its edge, if the strip stands upright on the sheet.
 
 **First round.** Start at 420 °C and 0 percent. Draw along the strip up to the curve. Go level to the left to 440 °C. Draw again. Then once more to 440 °C, and after this always to 430 °C. Write down the conversion after each bed. Stop when you are above 98 percent.
 
-**Second round.** Do beds 1 and 2 as before. Now the trioxide is washed out. Take a second sheet with the last row of the table. The conversion on this sheet counts only *what was left*. The gas is so thin now that its line is nearly upright: it gets warmer by 33 K for 100 percent. Draw one bed from 440 °C. Read its end, and take the same share of what was left.
+**Second round.** Do beds 1 and 2 as before. Now the trioxide is washed out. Take a second sheet with the row "washed" of the table. The conversion on this sheet counts only *what was left*. The gas is so thin now that its line is nearly upright: it gets warmer by 33 K for 100 percent. Draw one bed from 440 °C. Read its end, and take the same share of what was left.
 
 **Third round.** The same, but wash after bed 3, and go on from 430 °C. The line rises by only 11 K for 100 percent.
 :::
