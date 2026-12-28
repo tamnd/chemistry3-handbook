@@ -1,0 +1,11 @@
+key: wikipediastackingfault2026
+type: web
+title: "Stacking-fault energy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Stacking-fault_energy
+accessed: 2026-12-28
+open: true
+note: "A table of energies in millijoules for a square metre: silver 25, gold 75, copper 70 to 78, nickel 90, magnesium 125, aluminium 160 to 250. The papers that the table cites were not opened."
+uses:
+  M2/03: "What a wrong layer costs in copper, silver and aluminium."

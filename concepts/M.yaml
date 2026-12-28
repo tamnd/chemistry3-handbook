@@ -270,7 +270,7 @@
   term:
     en: close packing
     vi: sự xếp chặt
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/02-the-third-layer
   prerequisites: [unit-cell]
 - id: crystal-basis
   term:
@@ -350,7 +350,7 @@
     vi: độ chặt khít
   forms:
     en: [packing fractions]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/01-how-full-is-a-box
   prerequisites: [unit-cell]
 - id: stacking-sequence
   term:
@@ -358,7 +358,7 @@
     vi: thứ tự xếp lớp
   forms:
     en: [stacking sequences]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/02-the-third-layer
   prerequisites: [close-packing]
 - id: polytype
   term:
@@ -366,7 +366,7 @@
     vi: dạng đa kiểu
   forms:
     en: [polytypes]
-  home: M2/03-stacking-oranges
+  home: M2/03-stacking-oranges/05-stacks-that-cannot-decide
   prerequisites: [stacking-sequence]
 - id: octahedral-hole
   term:

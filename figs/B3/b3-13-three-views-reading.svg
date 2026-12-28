@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="190.87pt" viewBox="0 0 374.36 190.87">
 <!-- figure b3-13-three-views-reading from figs/B3/b3-13-three-views-reading.py, function three_views; fig:sqc-three-views -->
-<metadata id="m3-figure">{"name": "b3-13-three-views-reading", "source": "figs/B3/b3-13-three-views-reading.py", "function": "three_views", "labels": ["fig:sqc-three-views"], "sha256": "87f3f04178a9496aa068fff816c15fef109f06126f38b4f0c06b3ca6cf2677d1", "kind": "three-views", "alt": "Three panels. For the eye: a film with four lanes and ten dark stripes at different heights. For the molecule: a pattern strand with a new chain above it that ends with an H in place of OH, so that the next letter finds no place. On paper: a curve that falls from 100 percent at letter 0 to 37 percent at letter 500."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-three-views-reading", "source": "figs/B3/b3-13-three-views-reading.py", "function": "three_views", "labels": ["fig:sqc-three-views"], "sha256": "29f44afcc61a77eaa0263f707fbf29b0d083cf1023d3ed65bc38928d7394cef8", "kind": "three-views", "alt": "Three panels. For the eye: a film with four lanes and ten dark stripes at different heights. For the molecule: a pattern strand with a new chain above it that ends with an H in place of OH, so that the next letter finds no place. On paper: a curve that falls from 100 percent at letter 0 to 37 percent at letter 500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

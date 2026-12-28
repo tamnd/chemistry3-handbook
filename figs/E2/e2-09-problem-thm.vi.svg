@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.45pt" height="202.35pt" viewBox="0 0 359.45 202.35">
 <!-- figure e2-09-problem-thm from figs/E2/e2-09-graphs.py, function fifteen; fig:tap-problem-thm -->
-<metadata id="m3-figure">{"name": "e2-09-problem-thm", "source": "figs/E2/e2-09-graphs.py", "function": "fifteen", "labels": ["fig:tap-problem-thm"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Fifteen columns in order of time, in micrograms in a litre. A dashed line marks the limit of 100. Three columns reach 80, 73 and 60, one is zero, and most others lie between 9 and 32. In the high columns the part with bromine is by far the larger one."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-problem-thm", "source": "figs/E2/e2-09-graphs.py", "function": "fifteen", "labels": ["fig:tap-problem-thm"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Fifteen columns in order of time, in micrograms in a litre. A dashed line marks the limit of 100. Three columns reach 80, 73 and 60, one is zero, and most others lie between 9 and 32. In the high columns the part with bromine is by far the larger one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

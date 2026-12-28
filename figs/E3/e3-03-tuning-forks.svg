@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.07pt" height="188.27pt" viewBox="0 0 370.07 188.27">
 <!-- figure e3-03-tuning-forks from figs/E3/e3-03-packing.py, function forks; fig:snp-forks -->
-<metadata id="m3-figure">{"name": "e3-03-tuning-forks", "source": "figs/E3/e3-03-packing.py", "function": "forks", "labels": ["fig:snp-forks"], "sha256": "75dc61702bbd322f918ac8fe3995e2cb288dc937411c54166ad47db7e34eafc2", "kind": "drawing", "alt": "Left, one fat molecule drawn as a tuning fork: two straight chains go up, and one bent chain goes down. Middle, forks that point up and down in turns make a layer two chains thick, 4.5 nanometres. Right, the bent chains of two rows of forks lie together in the middle, with straight pairs above and below. This layer is three chains thick, 6.4 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-tuning-forks", "source": "figs/E3/e3-03-packing.py", "function": "forks", "labels": ["fig:snp-forks"], "sha256": "13a6522bacaa2e55d02434e9bf0e8f634b9223edc3cc955d6458cec56d7936fa", "kind": "drawing", "alt": "Left, one fat molecule drawn as a tuning fork: two straight chains go up, and one bent chain goes down. Middle, forks that point up and down in turns make a layer two chains thick, 4.5 nanometres. Right, the bent chains of two rows of forks lie together in the middle, with straight pairs above and below. This layer is three chains thick, 6.4 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

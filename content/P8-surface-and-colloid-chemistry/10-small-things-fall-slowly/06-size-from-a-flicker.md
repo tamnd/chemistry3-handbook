@@ -23,7 +23,7 @@ The likeness of the light with itself after the time $\tau$, for grains of 10, 1
 :::
 
 ::: theorem thm:stl-dls (The flicker and the size) {lean="none: from the walk without an aim and the phase of a wave; the last step rests on a relation from a source"}
-Light of the wavelength $\lambda$ falls on equal small grains in a liquid with the index of refraction $n$. One looks at the angle $\theta$. Then the likeness of the light after the time $\tau$ is
+Light of the wavelength $\lambda$ falls on equal small grains in a liquid with the index of refraction $n$. One looks at the angle $\theta$ to the beam (an angle here, and no share of seats). Then the likeness of the light after the time $\tau$ is
 $$ g(\tau) = \mathrm{e}^{-2Dq^2\tau} , \qquad q = \frac{4\pi n}{\lambda}\,\sin\frac{\theta}{2} . $$ {#eq:stl-flicker}
 Here $D$ is the diffusion coefficient of the grains (@eq:stl-stokes-einstein).
 :::

@@ -43,6 +43,8 @@ Heights are in ball diameters $d$. The second column is the mean number of balls
 
 The length shrinks all the way up and comes to rest near one half. The weight that went into the computer says exactly 0.5. So the thin top tells the truth to about 10 percent. In the middle the same formula is wrong by a factor of 8.
 
+For `gravity` 1.0 the computer had the length 1.0. The slices of half a diameter in the thin top give 1.3 at a height of 34 and 1.05 at a height of 35. Leave out the points above 36.2: a plate closes the box there, and the crowd ends at once.
+
 Why is the crowd *higher* where it is dense? Each ball takes room from the others. To go down into a full place costs more than the weight gives back. A dense crowd pushes back harder than the same balls would if they took no room. When the balls fill one percent of the volume, this already makes 8 percent.
 
 With 0.5 µm for $l_\mathrm{g}$ a ball weighs $8.2\times10^{-15}$ N in water, and its stuff is 1600 kg/m³ denser than water. It could be quartz.

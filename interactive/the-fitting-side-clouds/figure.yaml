@@ -36,16 +36,16 @@ say:
     vi: "Chưa dùng đám mây nào. Hãy cho mỗi cặp phối tử một dấu."
   half:
     en: "Two of the four ligands work with xy. The other two do nothing."
-    vi: "Hai trong bốn phối tử khớp với xy. Hai phối tử kia không làm gì."
+    vi: "Hai trong bốn phối tử khớp với xy. Hai phối tử còn lại không làm gì."
   fit:
     en: "Each plus half lies beside a plus lobe. This is the partner of xy."
-    vi: "Mỗi nửa dương nằm cạnh một thùy dương. Đây là bạn của xy."
+    vi: "Mỗi nửa cộng nằm cạnh một thuỳ cộng. Đây là bạn của xy."
   turned:
     en: "All signs are reversed. It is the same combination, and it fits as well as before."
-    vi: "Mọi dấu đều đảo ngược. Đây vẫn là tổ hợp ấy, và nó khớp tốt như trước."
+    vi: "Mọi dấu đều đổi. Đây vẫn là tổ hợp ấy, và nó khớp tốt như trước."
   cancel:
     en: "One pair works with xy and the other pair works against it. The sum is zero. This combination belongs to t₁g."
-    vi: "Một cặp khớp với xy và cặp kia chống lại nó. Tổng bằng không. Tổ hợp này thuộc t₁g."
+    vi: "Một cặp khớp với xy và cặp kia chống lại nó. Tổng bằng 0. Tổ hợp này thuộc t₁g."
 checks:
   - in: {a: -1, b: -1, turn: 0, tilt: 0}
     out: {overlap: -100, say: turned}

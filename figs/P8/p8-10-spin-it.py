@@ -11,7 +11,7 @@ from chb.figlib import figure
      alt="Left a tube stands upright, and a short arrow on a grain points down: 114 days for 10 cm. Right a tube lies flat at the end of an arm that turns about an axis, and a long broken arrow on the grain points outward: 2.7 hours for 10 cm.")
 def spin_it(c):
     page(c, 5.3, 2.7)
-    c.polygon([(1.3, 1.6), (2.3, 1.6), (2.3, 5.2), (1.3, 5.2)], fill=tint(WATER, 0.86), color=None, width=0, layer=BACK)
+    c.polygon([(1.3, 1.9), (1.5, 1.6), (2.1, 1.6), (2.3, 1.9), (2.3, 5.2), (1.3, 5.2)], fill=tint(WATER, 0.86), color=None, width=0, layer=BACK)
     c.path([(1.3, 5.6), (1.3, 1.9), (1.5, 1.6), (2.1, 1.6), (2.3, 1.9), (2.3, 5.6)], color="ink", width=1.4)
     grain(c, 1.8, 4.2, 0.16)
     arrow(c, (1.8, 4.0), (1.8, 3.5), RED, 2.0)
@@ -21,7 +21,7 @@ def spin_it(c):
     c.circle((X, 3.6), 0.16, fill="ink", color="ink")
     c.path([(X + 1.0 * math.cos(t / 20), 3.6 + 1.0 * math.sin(t / 20)) for t in range(12, 100)], color="ink", width=1.3, arrow="->")
     c.segment((X, 3.6), (7.3, 3.6), color="ink", width=1.8)
-    c.polygon([(7.3, 3.1), (11.6, 3.1), (11.6, 4.1), (7.3, 4.1)], fill=tint(WATER, 0.86), color=None, width=0, layer=BACK)
+    c.polygon([(7.3, 3.1), (11.3, 3.1), (11.6, 3.3), (11.6, 3.9), (11.3, 4.1), (7.3, 4.1)], fill=tint(WATER, 0.86), color=None, width=0, layer=BACK)
     c.path([(7.3, 4.1), (11.3, 4.1), (11.6, 3.9), (11.6, 3.3), (11.3, 3.1), (7.3, 3.1), (7.3, 4.1)], color="ink", width=1.4)
     grain(c, 8.2, 3.6, 0.16)
     c.segment((8.4, 3.6), (9.4, 3.6), color=RED, width=2.0)

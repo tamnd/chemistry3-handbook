@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-04-twice-too-much from figs/E2/e2-04-layer.py, function twice; fig:ozn-twice -->
-<metadata id="m3-figure">{"name": "e2-04-twice-too-much", "source": "figs/E2/e2-04-layer.py", "function": "twice", "labels": ["fig:ozn-twice"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "The ozone column against the latitude from the equator to the north pole. The computed line falls from 616 DU at the equator to 276 at 60 degrees. The measured bars of 2024 rise from 257 DU at the equator to 272, 339 and 377 near the pole. The two cross at about 53 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-twice-too-much", "source": "figs/E2/e2-04-layer.py", "function": "twice", "labels": ["fig:ozn-twice"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "The ozone column against the latitude from the equator to the north pole. The computed line falls from 616 DU at the equator to 276 at 60 degrees. The measured bars of 2024 rise from 257 DU at the equator to 272, 339 and 377 near the pole. The two cross at about 53 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -29,7 +29,7 @@ assert not BAD & {n for r in ROWS for n in r}
 
 @figure("e3-13-one-bad-grain", size=(FULL, 2.7), aspect="auto", kind="drawing",
         alt="A field of ten thousand small pale points, 80 rows of 125. One of them, right of the middle and a little up, is red. Beside the field "
-            "stands: 10 000 grains, one of them holds all of the poison, and a ring with the words a handful of 100.")
+            "stands: 10,000 grains, one of them holds all of the poison, and a ring with the words a handful of 100.")
 def bad(c):
     page(c, FULL, 2.7)
     step = 2 * 2.54 / 72.27                    # a dotted line has one dot for every two points of the printer
@@ -40,7 +40,7 @@ def bad(c):
             c.segment((x0 + step * a, y), (x0 + step * (b - 0.72), y), color=ORANGE, width=0.75, dash="dotted")
     c.circle((x0 + step * (place + 0.12), y0 + step * row), 0.02, fill=HEAT, color=HEAT, width=0.5)
     c.circle((x0 + 30 * step, y0 + 20 * step), 5.64 * step, fill=None, color=INK, width=1.0)
-    lines(c, 11.35, 4.9, ["10 000 grains.", "One of them holds", "all of the poison."])
+    lines(c, 11.35, 4.9, ["10,000 grains.", "One of them holds", "all of the poison."])
     lines(c, 11.35, 2.4, ["The ring is a", "sample of 100."], color=GREY)
 
 

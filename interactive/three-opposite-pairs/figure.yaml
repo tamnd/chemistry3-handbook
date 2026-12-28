@@ -33,10 +33,10 @@ readout:
 say:
   meet:
     en: "Plus meets plus, and minus meets minus. These two are partners."
-    vi: "Dấu cộng gặp dấu cộng, dấu trừ gặp dấu trừ. Hai đám mây này là một cặp."
+    vi: "Dấu cộng gặp dấu cộng, dấu trừ gặp dấu trừ. Hai bên là bạn của nhau."
   zero:
     en: "Each ball meets as much plus as minus, so the overlap is zero."
-    vi: "Mỗi quả cầu gặp phần dương và phần âm bằng nhau, nên độ xen phủ bằng không."
+    vi: "Mỗi quả cầu gặp phần cộng và phần trừ bằng nhau, nên độ xen phủ bằng 0."
 checks:
   - in: {pattern: 1, orbital: 1, turn: 0, tilt: 0}
     out: {overlap: 100, say: meet}

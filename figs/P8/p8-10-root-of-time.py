@@ -18,6 +18,6 @@ def root_of_time(c):
         c.text((q[0] + 0.15, q[1]), STRUT + n, pos="right", color=col, gap=0)
     q, r = p.at(100, way(1e-7, 100) * 1e6), p.at(1e4, way(1e-7, 1e4) * 1e6)
     c.path([q, (r[0], q[1]), r], color="ink", width=0.9)
-    words(c, (q[0] + r[0]) / 2, q[1] - 0.28, "100 times", size="small")
+    words(c, r[0] - 0.65, q[1] - 0.28, "100 times", size="small")
     c.text((r[0] + 0.1, (q[1] + r[1]) / 2 - 0.1), STRUT + "10 times", pos="right", size="small", gap=0)
     says(c, 13.2, 7.75, "computed for water at 25 °C")

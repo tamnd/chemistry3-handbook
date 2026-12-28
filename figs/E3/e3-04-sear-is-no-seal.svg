@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure e3-04-sear-is-no-seal from figs/E3/e3-04-sear-is-no-seal.py, function sear; fig:egg-sear -->
-<metadata id="m3-figure">{"name": "e3-04-sear-is-no-seal", "source": "figs/E3/e3-04-sear-is-no-seal.py", "function": "sear", "labels": ["fig:egg-sear"], "sha256": "fe808666d1d8b17381ee8f840c6f3d6d7dce07e88601fb7062ccef30416724d8", "kind": "graph", "alt": "Two bars, each 400 grams long. Without a sear 305 grams of meat are left and 95 grams are lost. With a sear 305 grams are left and 95 grams are lost. The two bars look the same."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-sear-is-no-seal", "source": "figs/E3/e3-04-sear-is-no-seal.py", "function": "sear", "labels": ["fig:egg-sear"], "sha256": "e640b07040da5ca6d3361c1f36229ee69b1f3db26fe27f82551496884baaba1f", "kind": "graph", "alt": "Two bars, each 400 grams long. Without a sear 305 grams of meat are left and 95 grams are lost. With a sear 305 grams are left and 95 grams are lost. The two bars look the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
