@@ -25,8 +25,8 @@ Read this first. The liquid irritates the eyes, a film that bursts throws small 
 - **The liquid:** only washing-up liquid for washing by hand, never tablets, powder or capsules for a machine, because those can burn the skin and the eyes. Its bottle has no word of bleach or chlorine and no sign for corrosion. It meets water and nothing else here: no other cleaner, no bleach and no vinegar stands on the table or in the sink, because mixed cleaners can give off dangerous fumes. Leave the lab out if your skin is broken or reacts to it. Wash your hands afterwards.
 - **The floor:** work over the tray, and wipe up drops at once, because this liquid makes a floor slippery.
 - **Drink:** write "lab, do not drink" on the cup before the liquid goes in. Nobody tastes anything.
-- **Throw away:** pour the liquid into the sink with much water. The cup never holds food or drink again. Wash the tray before it goes back to the kitchen.
-- **If something goes wrong:** liquid in an eye: rinse at once with water that runs gently, and call the poison centre. Swallowed: rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. When somebody chokes or has swallowed a clip, call the emergency number at once. Write both numbers here before you start: ______
+- **Throw away:** pour the liquid into the sink with much water. The cup never holds food or drink again. Wash the teaspoon and the tray before they go back to the kitchen. Count the three wires, rinse them, and put them in a closed box where no small child can reach it.
+- **If something goes wrong:** liquid in an eye: rinse at once with water that runs gently, and call the poison centre. Swallowed: rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person vomit. When somebody chokes, collapses, cannot breathe, has a seizure or cannot be awakened, call the emergency number at once [@poisoncontrolfirstaid2026]. Do the same when somebody has swallowed a clip. Write both numbers here before you start: ______
 
 :::
 
