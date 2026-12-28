@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure m2-01-the-solid-that-fails from figs/M2/m2-01-the-solid-that-fails.py, function f; fig:cub-fails -->
-<metadata id="m3-figure">{"name": "m2-01-the-solid-that-fails", "source": "figs/M2/m2-01-the-solid-that-fails.py", "function": "f", "labels": ["fig:cub-fails"], "sha256": "454b5f5d309ac888c295d733f71eb36d9d93bb627977a54db5e657cb1083a954", "kind": "graph", "alt": "A chart with three rows and the ratio from 0.98 to 1.06 along the bottom. Copper lies at 0.998 and rutile at 1.004, both in the band of one percent. The invented oxide lies at 1.04, outside the band."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-the-solid-that-fails", "source": "figs/M2/m2-01-the-solid-that-fails.py", "function": "f", "labels": ["fig:cub-fails"], "sha256": "143add7a41cfcd9a9b98ecc4afdb2078c65722c3dee7d8722f55d1a31b61e71e", "kind": "graph", "alt": "A chart with three rows and the ratio from 0.98 to 1.06 along the bottom. Copper lies at 0.998 and rutile at 1.004, both in the band of one percent. The invented oxide lies at 1.04, outside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,15 +15,15 @@ inputs:
     start: 0
 readout:
   - key: r
-    label: {en: "Resistance of the step", vi: "Điện trở của bước phản ứng"}
+    label: {en: "Resistance of the step", vi: "Điện trở của bước qua"}
     unit: "ohm cm²"
     digits: 1
   - key: top
-    label: {en: "Top of the half circle without the walk", vi: "Đỉnh của nửa đường tròn khi không có phần khuếch tán"}
+    label: {en: "Top of the half circle without the walk", vi: "Đỉnh của nửa vòng tròn khi không có việc tự đi"}
     unit: Hz
     digits: 0
   - key: way
-    label: {en: "The walk weighs as much as the step at", vi: "Phần khuếch tán nặng bằng bước phản ứng tại"}
+    label: {en: "The walk weighs as much as the step at", vi: "Việc tự đi nặng bằng bước qua ở"}
     unit: Hz
     digits: 2
 say:
@@ -32,13 +32,13 @@ say:
     vi: "Đây là điện cực trong bài. Đường cong của nó được giữ lại bằng nét mảnh."
   apart:
     en: "The two frequencies lie far apart. The half circle is nearly complete before the line begins."
-    vi: "Hai tần số cách xa nhau. Nửa đường tròn gần như trọn vẹn rồi đường thẳng mới bắt đầu."
+    vi: "Hai tần số cách xa nhau. Nửa vòng tròn gần như trọn vẹn rồi vạch mới bắt đầu."
   lean:
     en: "The arc and the line touch. You see a hump that leans over."
-    vi: "Cung tròn và đường thẳng chạm nhau. Bạn thấy một cái bướu nghiêng."
+    vi: "Cái cung và vạch chạm nhau. Bạn thấy một cái bướu ngả sang một bên."
   one:
     en: "The walk begins before the half circle is complete. No clean arc is left to measure."
-    vi: "Phần khuếch tán bắt đầu trước khi nửa đường tròn khép lại. Không còn cung tròn rõ ràng để đo."
+    vi: "Việc tự đi bắt đầu trước khi nửa vòng tròn vẽ xong. Không còn cái cung nào rõ ràng để đo."
 # By hand for the start: 142.35 / 25.7 = 5.539, its square 30.68, and over 2 pi that is 4.883 Hz.
 checks:
   - in: {supply: 0, step: 0}

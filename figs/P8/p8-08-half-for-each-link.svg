@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p8-08-half-for-each-link from figs/P8/p8-08-half-for-each-link.py, function half; fig:mcl-half-for-each-link -->
-<metadata id="m3-figure">{"name": "p8-08-half-for-each-link", "source": "figs/P8/p8-08-half-for-each-link.py", "function": "half", "labels": ["fig:mcl-half-for-each-link"], "sha256": "657692b93cf75d3d9f0841d3bbaf2a73c9b8afc3ba95b3323cdbf386238d294a", "kind": "graph", "alt": "The cmc in millimoles per litre against the number of carbons in the tail, from 8 to 16. The scale on the left goes in factors of ten. Five measured points, 136, 33, 8.6, 2.2 and 0.52, stand on one straight line. Two carbons more make the cmc four times smaller."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-half-for-each-link", "source": "figs/P8/p8-08-half-for-each-link.py", "function": "half", "labels": ["fig:mcl-half-for-each-link"], "sha256": "4a44572e33e9c153f4406610adb6b10d508d84d8a616162c913541a2e920f4e0", "kind": "graph", "alt": "The cmc in millimoles per litre against the number of carbons in the tail, from 8 to 16. The scale on the left goes in factors of ten. Five measured points, 136, 33, 8.6, 2.2 and 0.52, stand on one straight line. Two carbons more make the cmc four times smaller."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ title: Notes
 
 *Measured by others, in open files.* The nitrogen on silica, on the zeolite NaY, on a carbon and on LiChrospher comes from the files of pyGAPS [@pygaps2026]. The MCM-41, the other solids of the 61 laboratories and all their areas come from the open data of the study [@osterrieth2022]. We made all lines, windows and areas from these points with our own programs.
 
-*By agreement.* The tile of 0.162 nm² for nitrogen, 0.166 for argon and 0.202 for krypton [@betsi2026]. If you pack balls as closely as you can and give them the density of liquid nitrogen, 0.81 g/cm³, you get 0.163 nm². We tell this as the idea behind the number, and we did not open the paper in which it was first used.
+*By agreement.* The tile of 0.162 nm² for nitrogen, 0.166 for argon and 0.202 for krypton [@betsi2026]. If you pack balls as closely as you can and give them the density of liquid nitrogen, 0.81 g/cm³, you get 0.162 nm². We tell this as the idea behind the number, and we did not open the paper in which it was first used.
 
 *Computed, not measured.* The tile of water, 0.105 nm², from the density of water in the same way. The heat of the first layer on the silica, from $C$. It holds only roughly.
 
@@ -25,9 +25,9 @@ From two wrong kinks to a ruler for powders.
 :::
 
 ::: note {for=history}
-Paul Emmett told the story himself, and Oregon State University keeps it [@osuemmett2026]. From 1926 he worked in the Fixed Nitrogen Research Laboratory, on the catalyst for ammonia. There he read of measurements by Benton with nitrogen at −195 °C. The curve had two kinks, at 13 and at 48 centimetres of mercury. Could the first one be the end of the first layer?
+Paul Emmett told the story himself, and Oregon State University keeps it [@osuemmett2026]. From 1926 he worked in the Fixed Nitrogen Research Laboratory, on the catalyst for ammonia. A. F. Benton, once his supervisor, measured nitrogen at −195 °C on one of the catalysts of the laboratory. The curve had two kinks, at 13 and at 48 centimetres of mercury. Could the first one be the end of the first layer?
 
-The kinks went away when the gas was treated as a real gas. Emmett and his colleagues measured on their own, with areas from 1 to 15 m²/g, and found no kinks but a round knee. They tried several places on it and liked one best, *point B*. Stephen Brunauer worked on the theory with Edward Teller. The paper of the three appeared in 1938, and the method has their first letters.
+The kinks went away when the gas was treated as a real gas. Emmett and his colleagues measured on their own. They chose a point on their curves for the full layer, *point B*, and came to areas from 1 to 15 m²/g. Stephen Brunauer worked on the theory with Edward Teller. The paper of the three appeared in 1938, and the method has their first letters.
 
 We have not read the paper of 1938, because it was not open to us.
 :::

@@ -53,7 +53,7 @@ The measured shares, and the lines of the model. Each line was fixed by one poin
 | 1220 | 0.0036 | 0.0065 | too low, within two |
 | 1740 | 0.0025 | 0.0064 | too low, within two |
 
-The first number is a tenth, the last one a few thousandths, and the model stays within a factor of 2.6. *One number foretold how the others fall.*
+The first foretold number is seven hundredths, the last one a few thousandths, and the model stays within a factor of 2.6. *One number foretold how the others fall.*
 
 *Step 5.* $1/0.181 - 1 = 4.52$, or 0.0026 for one pair. The foretold shares are 0.95, 0.87, 0.76, 0.60 and 0.24. Each of them agrees with the table within one scatter.
 

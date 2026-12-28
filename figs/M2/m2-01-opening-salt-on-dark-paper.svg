@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m2-01-opening-salt-on-dark-paper from figs/M2/m2-01-opening-salt-on-dark-paper.py, function f; fig:cub-opening -->
-<metadata id="m3-figure">{"name": "m2-01-opening-salt-on-dark-paper", "source": "figs/M2/m2-01-opening-salt-on-dark-paper.py", "function": "f", "labels": ["fig:cub-opening"], "sha256": "a53dd3942c4edc52d1a97d1c8cf8b9f846ba4bd43d372a0f786598462254af02", "kind": "drawing", "alt": "Dark paper with two groups of grains. The thirty grains on the left are small boxes, some of them broken. The twenty-five grains on the right are blocks with slanted corners."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-opening-salt-on-dark-paper", "source": "figs/M2/m2-01-opening-salt-on-dark-paper.py", "function": "f", "labels": ["fig:cub-opening"], "sha256": "bd4ee362e8a894670a7c12c5e9352ebde14758137574b99df192539e029393d2", "kind": "drawing", "alt": "Dark paper with two groups of grains. The thirty grains on the left are small boxes, some of them broken. The twenty-five grains on the right are blocks with slanted corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

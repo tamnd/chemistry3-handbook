@@ -91,7 +91,7 @@ Bốn năm, bốn cách cân. Các dấu tô kín cho thấy cái gì đã đư�
 
 ## Paris, ngày lễ Các Thánh {#sec:phg-paris}
 
-Ngày 1 tháng 11 năm 1772, Antoine Lavoisier, 29 tuổi, trao một bản ghi có niêm phong cho thư kí của Viện Hàn lâm ở Paris. Chưa ai được mở nó. Ông muốn một ngày nào đó chứng minh được rằng mình là người đầu tiên. Trong đó viết rằng lưu huỳnh và phosphorus *nặng thêm* khi chúng cháy, và phần thêm ấy đến từ một lượng lớn không khí. Ông cho rằng calx của các kim loại cũng như thế [@lavoisier1862, page 103]. Về thời ấy, sau này ông viết: "Tôi còn trẻ; ... tôi thèm khát vinh quang" (bản dịch của chúng tôi) [@lavoisier1862, page 102].
+Ngày 1 tháng 11 năm 1772, Antoine Lavoisier, 29 tuổi, trao một bản ghi có niêm phong cho thư kí của Viện Hàn lâm ở Paris. Chưa ai được mở nó. Ông muốn một ngày nào đó chứng minh được rằng mình là người đầu tiên. Trong đó viết rằng lưu huỳnh và phosphorus (photpho) *nặng thêm* khi chúng cháy, và phần thêm ấy đến từ một lượng lớn không khí. Ông cho rằng calx của các kim loại cũng như thế [@lavoisier1862, page 103]. Về thời ấy, sau này ông viết: "Tôi còn trẻ; ... tôi thèm khát vinh quang" (bản dịch của chúng tôi) [@lavoisier1862, page 102].
 
 Nhưng Boyle đứng chắn đường ông. Một người cẩn thận như Boyle đã đóng kín bình, vậy mà kim loại vẫn nặng thêm. Lavoisier viết rằng điều đó hoàn toàn đủ để khiến ông dè chừng với chính ý kiến của mình. Vì vậy ông nghĩ trước khi cân, và ông đặt hai câu trả lời cạnh nhau [@lavoisier1862, pages 106 and 107].
 

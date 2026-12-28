@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.06pt" height="162.07pt" viewBox="0 0 367.06 162.07">
 <!-- figure m2-12-opening-tea-and-two-crystals from figs/M2/m2-12-opening-tea-and-two-crystals.py, function opening; fig:mks-opening -->
-<metadata id="m3-figure">{"name": "m2-12-opening-tea-and-two-crystals", "source": "figs/M2/m2-12-opening-tea-and-two-crystals.py", "function": "opening", "labels": ["fig:mks-opening"], "sha256": "3a8d8d68c33afe35790e7bc78354960486d876bb3c7a29b619d033d91f5587e0", "kind": "drawing", "alt": "On the left a glass cup of tea with a spoon in it: after one minute the sugar is gone. On the right a glass case with two clear crystals that touch, sugar and salt: after a hundred years both are still there."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-opening-tea-and-two-crystals", "source": "figs/M2/m2-12-opening-tea-and-two-crystals.py", "function": "opening", "labels": ["fig:mks-opening"], "sha256": "b1626551200568fec8e5fcb1f94588e6a239837e314690b075b52f39436518e0", "kind": "drawing", "alt": "On the left a glass cup of tea with a spoon in it: after one minute the sugar is gone. On the right a glass case with two clear crystals that touch, sugar and salt: after a hundred years both are still there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

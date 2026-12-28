@@ -1,0 +1,3 @@
+- Fixed: T3 Chapter 9: no sentence rests any more on a patent page that could not be opened, and its entry in the list of works is gone.
+- Fixed: T3: six labs now say that no person has tested them, as the preface promises.
+- Fixed: T3 front pages: where a safety box stands, what the four cases of Chapter 1 are, and a pocket calculator for Chapter 12.

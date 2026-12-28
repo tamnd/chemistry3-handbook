@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p8-08-lab-count-expected from figs/P8/p8-08-lab-count-expected.py, function expected; fig:mcl-lab-expected -->
-<metadata id="m3-figure">{"name": "p8-08-lab-count-expected", "source": "figs/P8/p8-08-lab-count-expected.py", "function": "expected", "labels": ["fig:mcl-lab-expected"], "sha256": "7e849b038a9b866c1c8df5eef24c6409d9de33242f80754ff3163da23b75fbf3", "kind": "graph", "alt": "The number of drops of water in two millilitres against the drops of washing-up liquid in the cup, with the same step for each doubling. Invented runs: 37 without liquid, then 52, 62, 78, 84, 86 and 87. A steep line and a nearly level line meet between 5 and 6 drops of liquid."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-lab-count-expected", "source": "figs/P8/p8-08-lab-count-expected.py", "function": "expected", "labels": ["fig:mcl-lab-expected"], "sha256": "f34e3fb674e95b64d074312c34f18d11b48a77a8a5a6ed9e2fed201c2f8e1b24", "kind": "graph", "alt": "The number of drops of water in two millilitres against the drops of washing-up liquid in the cup, with the same step for each doubling. Invented runs: 37 without liquid, then 52, 62, 78, 84, 86 and 87. A steep line and a nearly level line meet between 5 and 6 drops of liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

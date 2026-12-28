@@ -12,3 +12,4 @@ open: true
 note: "CC BY 4.0. Read in parts: the table of thresholds in water, which the authors took from the same handbook as Chen and others."
 uses:
   E3/09: "A second list of thresholds in water."
+  E3/00: "The credit page: the data of a figure."

@@ -23,7 +23,7 @@ Nếu ít thời gian, hãy lấy ba mục đầu. Hình tứ diện có thể l
 ## Các con số từ đâu ra
 
 - *Các hàng, hình mẫu và độ mạnh.* Một chương trình làm mọi phép với năm hàm d và bảy hàm f, rồi tách các dãy số ra. Nó dùng các bảng trong `data/F7/character-tables`. Nó cũng tính độ mạnh cho hình bát diện, hình tứ diện, hình vuông, hình lập phương, hình tam giác và hình chóp, với đám mây nhìn thẳng vào kim loại và với đám mây ngang.
-- *Khoảng cách giữa hai mức của ion titanium* lấy từ một trang mở [@libretextscrystalfield2022]. Tập I2 dùng cũng con số ấy.
+- *Khoảng cách giữa hai mức của ion titanium* lấy từ một trang mở [@libretextscrystalfield2022]. Tập I2 dùng chính con số ấy.
 - *Màu của ion titanium.* Một bảng các ion có sáu phân tử nước ghi rằng nó màu tím [@wikipediametalaquo2026].
 - *Các hợp chất carbonyl.* Công thức, hình dạng và số electron lấy từ một sách giáo khoa mở [@libretextssaitocarbonyls2024]. Câu về mối nguy của hợp chất nickel lấy từ một trang bách khoa [@wikipedianickelcarbonyl2026].
 - *Hình vẽ các orbital.* Chúng là phác hoạ. Các dấu và các hướng là đúng, còn các cỡ thì không tính. Chiều cao trong các sơ đồ mức cũng là phác hoạ.

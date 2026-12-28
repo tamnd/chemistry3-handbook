@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="151.43pt" viewBox="0 0 378.07 151.43">
 <!-- figure m2-06-faces-and-their-cost from figs/M2/m2-06-why-salt-splits-flat.py, function faces; fig:hld-faces -->
-<metadata id="m3-figure">{"name": "m2-06-faces-and-their-cost", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "faces", "labels": ["fig:hld-faces"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "drawing", "alt": "Salt from the side with a cut in three directions. On the face (100) plus and minus stand in turn and the planes are 282 pm apart. On (110) they also stand in turn, 199 pm apart. On (111) each plane has one kind of ion, 163 pm apart."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-faces-and-their-cost", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "faces", "labels": ["fig:hld-faces"], "sha256": "b3e0651709bebbaf7d59a7b901ae2b1dcf2c9750b4778f154db3966048aaac11", "kind": "drawing", "alt": "Salt from the side with a cut in three directions. On the face (100) plus and minus stand in turn and the planes are 282 pm apart. On (110) they also stand in turn, 199 pm apart. On (111) each plane has one kind of ion, 163 pm apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

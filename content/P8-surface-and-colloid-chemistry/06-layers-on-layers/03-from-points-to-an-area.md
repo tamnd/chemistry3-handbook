@@ -91,7 +91,7 @@ How can a gram have so much floor? It must be fine. A ball has little area for i
 *Work.* A ball of the width $d$ has the area $\pi d^2$ and the mass $\rho\,\pi d^3/6$. So
 $$ A_\mathrm{s} = \frac{6}{\rho\,d}, \qquad d = \frac{6}{\rho A_\mathrm{s}} = \frac{6}{2.2\times10^{6}\ \mathrm{g/m^3}\times 217\ \mathrm{m^2/g}} = 1.3\times10^{-8}\ \mathrm{m}. $$
 
-*What it means.* 13 nm. Balls of this size could give the area. Or the grains are much larger and full of holes. The area cannot say which. The gap between the two ways in @fig:bet-silica-points speaks for holes.
+*What it means.* 13 nm. Balls of this size could give the area. Or the grains are much larger and full of holes. The area cannot say which. The end of the curve in @fig:bet-silica-points knows more, and Chapter 7 reads it.
 :::
 
 Now you see the price of the edge in this chapter. For each square metre some bonds were left open. In this powder a gram pays for the edge of a whole house, and nitrogen makes the smallest of payments back.
@@ -99,7 +99,7 @@ Now you see the price of the edge in this chapter. For each square metre some bo
 ::: check chk:bet-area
 1. A solid has the slope 0.19 and the cut 0.010 g/mmol. Compute $n_\mathrm{m}$, $C$ and the area.
 2. In @fig:bet-check-units somebody got an area of $2\times10^{20}$. Which factor is missing?
-3. The tile were 0.15 nm² in place of 0.162. How does the area change, and how does the order of ten powders change?
+3. Suppose that the tile were 0.15 nm² and not 0.162. How would the area change, and how would the order of ten powders change?
 4. You break each ball of a powder into eight equal smaller balls. What happens to the area of a gram?
 :::
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="225.97pt" viewBox="0 0 370.9 225.97">
 <!-- figure m2-03-third-layer-has-a-choice from figs/M2/m2-03-layers.py, function choice; fig:ccp-third-layer-has-a-choice -->
-<metadata id="m3-figure">{"name": "m2-03-third-layer-has-a-choice", "source": "figs/M2/m2-03-layers.py", "function": "choice", "labels": ["fig:ccp-third-layer-has-a-choice"], "sha256": "8f5f0683348d48e2ba7d87e88de8f6dea2b33d07f52be0dd6e0d39c441a26fe6", "kind": "crystal", "alt": "Two piles of three layers. Each one is drawn from the side with small balls, and below that from above with balls that touch. Left the top layer lies straight over the lowest layer, and the letters read A, B, A. Right the top layer lies over free hollows, and the letters read A, B, C."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-third-layer-has-a-choice", "source": "figs/M2/m2-03-layers.py", "function": "choice", "labels": ["fig:ccp-third-layer-has-a-choice"], "sha256": "01dfe956af45d0c315f23727b2c48f43b4f01aaacb62902cf66c2e6f002d2c8b", "kind": "crystal", "alt": "Two piles of three layers. Each one is drawn from the side with small balls, and below that from above with balls that touch. Left the top layer lies straight over the lowest layer, and the letters read A, B, A. Right the top layer lies over free hollows, and the letters read A, B, C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

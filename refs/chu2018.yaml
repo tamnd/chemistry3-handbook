@@ -1,0 +1,13 @@
+key: chu2018
+type: article
+authors: [Yang Chu, Jiahui Chen, Fadi Haso, Yunyi Gao, Jennifer E. S. Szymanowski, Peter C. Burns, Tianbo Liu]
+title: "Expanding the Schulze-Hardy Rule and the Hofmeister Series to Nanometer-scaled Hydrophilic Macroions"
+journal: "Chemistry: A European Journal"
+year: 2018
+doi: 10.1002/chem.201706101
+url: "https://www.osti.gov/biblio/1470427"
+accessed: 2026-12-28
+open: true
+note: "Read as a whole in the accepted version, without the extra tables. The power of the charge number grows from 2.6 to 6.1 with the charge on the surface of the ions."
+uses:
+  P8/11: "Measured powers of the charge number between 2.6 and 6.1."

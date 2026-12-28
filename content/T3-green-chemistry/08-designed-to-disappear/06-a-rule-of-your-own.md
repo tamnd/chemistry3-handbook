@@ -4,6 +4,8 @@ title: A Rule of Your Own
 
 In @sec:dgr-rule you got a rule from us. Now you make one, and you find out whether it is any good. For this you need a pencil and the table below, and no jar and no river.
 
+**Not yet tested by a person.** This lab needs paper and a pencil. A program has done the counts, and no class has tried it.
+
 ::: lab lab:dgr-rule-on-trial (A rule on trial) {kind=data data=T3/ready-in-28-days materials=none}
 **The question.** Can a rule with at most three signs beat the answer "never"?
 

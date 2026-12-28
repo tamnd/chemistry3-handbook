@@ -1,0 +1,40 @@
+# T6, chapter 10. A still film and a surface of first order in a row. s is the power of ten of k_s over k_m. The stream has the
+# concentration 1. The surface keeps 1 / (1 + k_s / k_m), and the rate is counted in units of the most that the film can bring.
+# The still picture is figs/T6/t6-10-slide-the-surface.
+inputs:
+  - key: s
+    label: {en: "Surface over film, power of ten", vi: "Bề mặt so với màng, lũy thừa của 10"}
+    min: -1.3
+    max: 1.3
+    step: 0.1
+    start: 0.3
+readout:
+  - key: ratio
+    label: {en: "Surface over film", vi: "Bề mặt so với màng"}
+    digits: 2
+  - key: left
+    label: {en: "Concentration at the surface, stream = 1", vi: "Nồng độ ở bề mặt, dòng = 1"}
+    digits: 2
+  - key: rate
+    label: {en: "Rate, the most of the film = 1", vi: "Tốc độ, mức cao nhất của màng = 1"}
+    digits: 2
+  - key: share
+    label: {en: "The film's part of the resistance, percent", vi: "Phần của màng trong trở lực, phần trăm"}
+    digits: 0
+say:
+  surface:
+    en: "The surface is in charge. It sees nearly the whole concentration of the stream."
+    vi: "Bề mặt quyết định. Nó gặp gần như trọn nồng độ của dòng."
+  both:
+    en: "Both count. A change of either one shows, but only in part."
+    vi: "Cả hai đều có phần. Đổi bên nào cũng thấy, nhưng chỉ thấy một phần."
+  film:
+    en: "The film is in charge. A faster surface brings hardly anything now."
+    vi: "Màng quyết định. Bề mặt nhanh hơn nữa cũng hầu như không được thêm gì."
+checks:
+  - in: {s: 0.3}
+    out: {ratio: 1.9952623149688795, left: 0.3338605754168779, rate: 0.666139424583122, share: 66.61394245831221, say: both}
+  - in: {s: -1}
+    out: {ratio: 0.1, left: 0.9090909090909091, rate: 0.09090909090909091, share: 9.090909090909093, say: surface}
+  - in: {s: 1.3}
+    out: {ratio: 19.952623149688797, left: 0.0477267210342039, rate: 0.952273278965796, share: 95.22732789657961, say: film}

@@ -166,7 +166,7 @@ Bạn là một người học rộng vào năm 900. Một người bạn nói: 
 :::
 
 ::: exercise exr:alc-contradiction (Ba manh mối cãi nhau) {level=3 kind=data}
-Một cuốn sách về kim loại không ghi năm. Bạn có ba manh mối. (A) Nó trích một cuốn sách viết xong khoảng năm 900. (B) Một người viết sách chết năm 880 trích một câu của nó. (C) Bản chép cổ nhất ghi năm 1100.
+Một cuốn sách về kim loại không ghi năm. Bạn có ba manh mối. (A) Nó trích một cuốn sách viết xong khoảng năm 900. (B) Một người viết sách mất năm 880 trích một câu của nó. (C) Bản chép cổ nhất ghi năm 1100.
 
 1. Mỗi manh mối cho khoảng năm nào? Vì sao cả ba không thể cùng đúng theo cách đơn giản?
 2. Hãy tìm ít nhất ba cách giải thích mà không ai phải là người nói dối.

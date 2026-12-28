@@ -1,0 +1,6 @@
+"molecules": "phân tử"
+"lines": "đường nối"
+"ways, all counted": "số cách, đếm đủ"
+"for each molecule": "cho mỗi phân tử"
+"short count": "phép đếm ngắn"
+"A table. Molecules 4, 9, 16, 25, 36. Lines 8, 18, 32, 50, 72. Good ways 18, 148, 2970, 143,224, 16,448,400. For each molecule 2.060, 1.742, 1.648, 1.608, 1.587. Short count, 1.5 to the power of the molecules: 5, 38, 657, 25,251, 2,184,164.": "Một cái bảng. Số phân tử 4, 9, 16, 25, 36. Số đường nối 8, 18, 32, 50, 72. Số cách hợp lệ 18; 148; 2970; 143 224; 16 448 400. Cho mỗi phân tử 2,060; 1,742; 1,648; 1,608; 1,587. Phép đếm ngắn, 1,5 luỹ thừa số phân tử: 5; 38; 657; 25 251; 2 184 164."
