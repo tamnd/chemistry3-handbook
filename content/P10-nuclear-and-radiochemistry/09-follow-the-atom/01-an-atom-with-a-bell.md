@@ -32,7 +32,7 @@ All of this rests on one law. You have used it since your first chemistry lesson
 Atoms of one element with different masses take part in the same reactions and go the same ways, whether they are radioactive or not. Their speeds differ a little, because their masses differ. The difference is largest for hydrogen and small for heavy atoms.
 :::
 
-The reason is in the shell. Chemistry is what the electrons do, and the number of electrons follows from the charge of the nucleus. A nucleus with more neutrons has the same charge. And a nucleus that will decay tomorrow gives no sign of it today: *no nucleus gets older, it waits* (Chapter 3).
+The reason is in the shell. Chemistry is what the electrons do, and the number of electrons follows from the charge of the nucleus. A nucleus with more neutrons has the same charge. And a nucleus that will decay tomorrow gives no sign of it today: *no nucleus gets older, it waits* (@sec:clk-no-memory).
 
 The second half of the law is a limit, and @sec:fol-heavier is about it. For lead the masses differ by one or two parts in a hundred, and nobody has to think of it.
 
@@ -79,7 +79,7 @@ The second question is worth a sum.
 ::: example ex:fol-enough-clicks (The same clicks from few atoms and from many)
 *Question.* Two samples have 1000 decays in a second each. One has phosphorus-32 with a half-life of 14.266 days, the other has carbon-14 with 5700 years. How many marked atoms are in each? How many decay in a day?
 
-*Plan.* The number of decays in a second is the number of atoms divided by the mean life $\tau$, and $\tau = t_{1/2}/\ln 2$ (Chapter 3). So $N = \mathcal{A}\,\tau$.
+*Plan.* The number of decays in a second is the number of atoms divided by the mean life $\tau$, and $\tau = t_{1/2}/\ln 2$ (@eq:clk-mean-life). So $N = \mathcal{A}\,\tau$.
 
 *Work.* Phosphorus-32: $t_{1/2} = 14.266 \times 86\,400\ \mathrm{s} = 1.233 \times 10^6$ s, so $\tau = 1.778 \times 10^6$ s and
 $$ N = 1000\ \mathrm{s^{-1}} \times 1.778 \times 10^6\ \mathrm{s} = 1.8 \times 10^9 . $$
