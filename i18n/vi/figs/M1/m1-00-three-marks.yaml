@@ -1,0 +1,8 @@
+"Three small graphs. Measured: eight full dots rise in a nearly straight line, the thickening of a solution against the length of the chains. Computed: a smooth line that falls from left to right, the share of the chains of each length. Simulated: open rings that scatter around a falling course, the same share from 1000 digits.": "Ba đồ thị nhỏ. Đo được: tám chấm đặc đi lên gần như thẳng hàng, độ đặc lên của một dung dịch theo độ dài của mạch. Tính ra: một đường trơn đi xuống từ trái sang phải, phần các mạch có mỗi độ dài. Mô phỏng: những vòng rỗng tản mát quanh một đường đi xuống, cũng phần ấy từ 1000 chữ số."
+"units in a chain": "số đơn vị trong mạch"
+"\\textbf{measured}": "\\textbf{đo được}"
+"Staudinger, eight samples": "Staudinger, tám mẫu"
+"\\textbf{computed}": "\\textbf{tính ra}"
+"the law of Flory": "định luật Flory"
+"\\textbf{simulated}": "\\textbf{mô phỏng}"
+"96 chains from digits": "96 mạch từ các chữ số"
