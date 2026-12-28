@@ -1,0 +1,42 @@
+# P10, chapter 2. The eight nuclides with mass number 99 from zirconium to silver: measured mass excesses of data/P10/masses-2020, half-lives of
+# data/P10/ground-states. The grey parabola is fitted to the eight points. The energy of a step is the difference of two mass excesses.
+# The still picture is figs/P10/p10-02-energies.py.
+inputs:
+  - key: protons
+    label: {en: "Number of protons", vi: "Số proton"}
+    min: 40
+    max: 47
+    step: 1
+    start: 42
+readout:
+  - key: excess
+    label: {en: "Mass excess", vi: "Độ dư khối lượng"}
+    unit: MeV
+    digits: 3
+  - key: step
+    label: {en: "Energy set free by the next step", vi: "Năng lượng tỏa ra ở bước tiếp theo"}
+    unit: MeV
+    digits: 2
+say:
+  beta:
+    en: "Too many neutrons: the next step goes to the right, down to ruthenium."
+    vi: "Thừa neutron: bước tiếp theo đi sang phải, xuống dần tới ruthenium."
+  bottom:
+    en: "Ruthenium-99, the bottom of the valley. No step leads down from here."
+    vi: "Ruthenium-99, đáy thung lũng. Từ đây không có bước nào đi xuống."
+  capture:
+    en: "Too many protons: the next step goes to the left, down to ruthenium."
+    vi: "Thừa proton: bước tiếp theo đi sang trái, xuống dần tới ruthenium."
+checks:
+  - in: {protons: 40}
+    out: {excess: -77.61667, step: 4.718674, say: beta}
+  - in: {protons: 41}
+    out: {excess: -82.335344, step: 3.634762, say: beta}
+  - in: {protons: 43}
+    out: {excess: -87.327869, step: 0.297516, say: beta}
+  - in: {protons: 44}
+    out: {excess: -87.625385, step: 0, say: bottom}
+  - in: {protons: 45}
+    out: {excess: -85.584522, step: 2.040863, say: capture}
+  - in: {protons: 47}
+    out: {excess: -76.712483, step: 5.470378, say: capture}

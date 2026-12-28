@@ -1,0 +1,11 @@
+key: wikipediaalphadecay2026
+type: web
+title: "Alpha decay"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Alpha_decay"
+accessed: 2026-12-28
+open: true
+note: "For the year 1928 and the names of Gamow, Gurney and Condon."
+uses:
+  P10/02: "The tunnel effect as the reason of alpha decay."
