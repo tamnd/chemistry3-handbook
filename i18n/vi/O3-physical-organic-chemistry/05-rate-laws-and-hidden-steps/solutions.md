@@ -12,12 +12,12 @@ reviewed_by: ""
 1. Đổi 0,0020/0,030, tức là 7 %.
 2. Lần thẳng. Khi dư nhiều, logarit nằm trên một đường thẳng. Ở lần chạy kia, B cũng vơi đi, nên các điểm cong lên trên.
 3. Ở chỗ $0{,}25\,[\ce{B}] = 0{,}0050$, vậy là ở 0,020 mol/L.
-4. Không biết gì. Trong một lần chạy, B không đổi, và thứ không đổi thì không thể cho bạn biết tác dụng của nó. Bạn cần một lần chạy thứ hai với một lượng khác.
+4. Không cho biết điều gì. Trong một lần chạy, B không đổi, và thứ không đổi thì không thể cho bạn biết tác dụng của nó. Bạn cần một lần chạy thứ hai với một lượng khác.
 :::
 
 ::: answer chk:the-bend
 1. 0,30; 0,45 và 0,54 mỗi giây. Các phần là 1/2, 3/4 và 9/10.
-2. Trần khoảng 1,2 mỗi giây, và điểm nửa khoảng 0,030 mol/L. Trần đáng tin ít hơn, vì nó nằm quá điểm cuối cùng, và điểm nửa thừa hưởng sai số của nó.
+2. Trần khoảng 1,2 mỗi giây, và điểm nửa khoảng 0,030 mol/L. Trần ít đáng tin hơn, vì nó nằm quá điểm cuối cùng, và điểm nửa thừa hưởng sai số của nó.
 3. "Ở 0,004 mol/L, $K[\ce{B}]$ mới chỉ là 0,08. Ở đó đường cong thấp hơn đoạn thẳng đầu tiên của nó 7 %. Bạn có nhìn ra 7 % không? Hãy lấy một điểm ở 0,05 mol/L."
 4. Trần có được là do A đã đầy. Trong một cái bình có ít A và nhiều B, chính B làm đầy A. Nếu B không dư thì nó hết trước khi A đầy.
 :::
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:catching-the-hidden-one
 1. Từ $0{,}40 = x/(1 + x)$ ta được $x = 0{,}667$ ở 0,020 mol/L. Khi nhiều gấp ba, $x = 2{,}0$, và phần bắt được là 2/3, tức 67 %.
-2. Thí nghiệm 1: tốc độ giữ nguyên và có sản phẩm mới, vậy một chất ẩn đã bị bắt sau cuộc leo dốc. Thí nghiệm 2: tốc độ tăng và có sản phẩm mới, điều này phù hợp với sự tấn công trực tiếp. Thí nghiệm 3: không có gì đổi, và vì thế nó không nói gì.
+2. Thí nghiệm 1: tốc độ giữ nguyên và có sản phẩm mới, vậy một chất ẩn đã bị bắt sau cuộc leo dốc. Thí nghiệm 2: tốc độ tăng và có sản phẩm mới, điều này phù hợp với sự tấn công trực tiếp. Thí nghiệm 3: không có gì đổi, và vì thế nó không cho biết điều gì.
 3. Thời gian ở lại là lượng có sẵn chia cho dòng: $10^{-7}/10^{-4} = 10^{-3}$ s, một mili giây.
 4. Bromide không chỉ đi qua cation tự do này. Có một đường thứ hai chạy bên cạnh, hoặc cation phản ứng trong lúc bromide của nó còn ngồi gần đó. Việc bắt đầu từ giữa đường đã loại bỏ mô hình đơn giản nhất.
 :::
@@ -78,7 +78,7 @@ reviewed_by: ""
 ::: solution exr:hid-share-of-pairs
 *(a)* $K[\ce{B}]$ bằng 0,30 và 3,0. Các phần là $0{,}30/1{,}30 = 0{,}23$ và $3{,}0/4{,}0 = 0{,}75$.
 
-*(b)* 90 % cần $K[\ce{B}] = 9$, vậy $9/150 = 0{,}060$ mol/L. Đó là chín lần điểm nửa, lúc nào cũng thế.
+*(b)* 90 % cần $K[\ce{B}] = 9$, vậy $9/150 = 0{,}060$ mol/L. Đó là gấp chín lần điểm nửa, lúc nào cũng thế.
 
 *(c)* Bậc là phần còn tự do: 0,77 và 0,25. Phản ứng có một cơ chế và hai bậc.
 :::
@@ -124,7 +124,7 @@ Ba bộ số liệu cùng những đường khớp với chúng nhất.
 
 *(b)* Đoạn đầu: $\ln(1/0{,}90)/55 = 1{,}92\times 10^{-3}$ mỗi giây. Đoạn cuối: $\ln(25/10)/(1853 - 1011) = 1{,}09\times 10^{-3}$ mỗi giây.
 
-*(c)* Ở giữa đoạn cuối, RCl còn 17,5 %, vậy 82,5 % của 0,010 mol/L đã làm thoát ra chloride: 0,0083 mol/L. Nếu lấy con số thứ nhất làm $k_1$ thì $1 + x = 1{,}92/1{,}09 = 1{,}76$, và $k_{-1}/k_2 = 0{,}76/0{,}0083 = 92$ L/mol. Đoạn đầu cũng đã bị hãm một chút, do 0,0005 mol/L. Sửa chỗ ấy, bạn được $k_1 = 2{,}0\times 10^{-3}$ mỗi giây và 100 L/mol.
+*(c)* Ở giữa đoạn cuối, RCl còn 17,5 %, vậy 82,5 % của 0,010 mol/L đã làm thoát ra chloride: 0,0083 mol/L. Nếu lấy con số thứ nhất làm $k_1$ thì $1 + x = 1{,}92/1{,}09 = 1{,}76$, và $k_{-1}/k_2 = 0{,}76/0{,}0083 = 92$ L/mol. Đoạn đầu cũng đã bị hãm một chút, do có 0,0005 mol/L chloride. Sửa chỗ ấy, bạn được $k_1 = 2{,}0\times 10^{-3}$ mỗi giây và 100 L/mol.
 
 *(d)* Dung môi có mặt nhiều gấp một nghìn lần RCl, nên nó không thể hết được. Muốn thuyết phục người bạn, hãy bắt đầu một lần chạy với 0,010 mol/L sodium chloride. Dung môi còn mới. Nếu nó chậm ngay từ giây đầu tiên thì lí do là chloride. Hãy chạy một muối khác bên cạnh.
 :::
@@ -162,7 +162,7 @@ Sự tấn công trực tiếp của cái bẫy bị loại. $k_\mathrm{T}/k_2$ 
 ::: solution exr:hid-another-cation
 *(a)* Dung môi: $0{,}85 \times (6{,}68 - 4{,}72) = 1{,}67$, vậy là 46 mỗi giây. Chloride: $0{,}60 \times (13{,}00 - 4{,}72) = 4{,}97$, vậy là $9{,}3\times 10^4$ L/(mol s).
 
-*(b)* $46/(9{,}3\times 10^4) = 5{,}0\times 10^{-4}$ mol/L. Đó là ba mươi mg muối ăn trong một lít.
+*(b)* $46/(9{,}3\times 10^4) = 5{,}0\times 10^{-4}$ mol/L. Đó là ba mươi miligam muối ăn trong một lít.
 
 *(c)* $\lg(k_2/k_{-1}) = 0{,}85(6{,}68 + E) - 0{,}60(13{,}00 + E) = 5{,}68 - 7{,}80 + 0{,}25E = -2{,}12 + 0{,}25E$. Cation điềm tĩnh hơn thì có $E$ nhỏ hơn, và vì thế nó cần ít chloride hơn. Lí do là $s_\mathrm{N}$ của dung môi lớn hơn: khi một cation điềm tĩnh hơn, hằng số của nó với dung môi giảm nhanh hơn hằng số với chloride.
 
@@ -180,14 +180,14 @@ Hãy viết một dòng cho cation: phần tạo ra bằng tổng của mọi ph
 :::
 
 ::: solution exr:hid-trap-lifts-the-brake
-*(a)* Trạng thái dừng: $k_1[\ce{RX}] = (k_{-1}[\ce{X-}] + k_2 + k_\mathrm{T}[\ce{T}])[\ce{R+}]$. RX mất đi hẳn theo hai đường sau, nên tốc độ là $(k_2 + k_\mathrm{T}[\ce{T}])[\ce{R+}]$. Gộp lại:
+*(a)* Trạng thái dừng: $k_1[\ce{RX}] = (k_{-1}[\ce{X-}] + k_2 + k_\mathrm{T}[\ce{T}])[\ce{R+}]$. RX mất đi hẳn theo hai đường cuối, nên tốc độ là $(k_2 + k_\mathrm{T}[\ce{T}])[\ce{R+}]$. Gộp lại:
 $$ k_\mathrm{obs} = k_1\,\frac{k_2 + k_\mathrm{T}[\ce{T}]}{k_{-1}[\ce{X-}] + k_2 + k_\mathrm{T}[\ce{T}]}. $$
 
 *(b)* Khi có nhiều chất bẫy, phân số tiến đến 1. Không còn cation nào về nhà nữa, và $k_\mathrm{obs} = k_1$.
 
 *(c)* Chậm lại còn một phần ba có nghĩa là $k_{-1}[\ce{X-}] = 2k_2$. Gọi $y = k_2 + k_\mathrm{T}[\ce{T}]$ theo đơn vị $k_2$. Hai phần ba cần $y/(2 + y) = 2/3$, vậy $y = 4$, và $k_\mathrm{T}[\ce{T}] = 3k_2$.
 
-*(d)* Hãy nhìn cái trần. Một cái bẫy chỉ bắt cation thì đưa tốc độ trở về được đến $k_1$ rồi thôi. Ta biết $k_1$ từ một lần chạy không thêm X. Một cái bẫy tấn công RX thì làm tốc độ tăng quá $k_1$, theo tỉ lệ. Khi không có ion chung, cái bẫy thứ nhất không làm gì với tốc độ, còn cái thứ hai vẫn có tác dụng.
+*(d)* Hãy nhìn cái trần. Một cái bẫy chỉ bắt cation thì đưa tốc độ trở về được đến $k_1$ rồi thôi. Ta biết $k_1$ từ một lần chạy không thêm X. Một cái bẫy tấn công RX thì làm tốc độ vượt quá $k_1$, tỉ lệ với lượng chất bẫy. Khi không có ion chung, cái bẫy thứ nhất không ảnh hưởng đến tốc độ, còn cái thứ hai vẫn có tác dụng.
 :::
 
 ::: hint exr:hid-two-pairs-at-once
@@ -203,9 +203,9 @@ Toàn bộ A là A tự do cộng Y cộng Z. Hãy viết từng thứ theo A t�
 
 *(b)* Hãy so nó với @eq:hid-bend. *Tổng* đứng ở chỗ của $K$, nên điểm nửa là $1/(K_\mathrm{Y} + K_\mathrm{Z})$. Trần bằng $k$ nhân với phần của Y trong số các cặp.
 
-*(c)* Với tổng. Nếu hai loại cặp có cùng một màu thì phép đo màu đếm mọi cặp. Vậy khi một màu và một chỗ cong phù hợp với nhau, điều đó nói rằng bạn đã đếm các cặp. Nó không nói rằng cặp nào cũng đi đường.
+*(c)* Với tổng. Nếu hai loại cặp có cùng một màu thì phép đo màu đếm mọi cặp. Vậy khi một màu và một chỗ cong phù hợp với nhau, điều đó nói rằng bạn đã đếm các cặp. Nó không nói rằng cặp nào cũng đi tiếp đến sản phẩm.
 
-*(d)* Không. Trong phương trình chỉ có tích $kK_\mathrm{Y}$ và tổng $K_\mathrm{Y} + K_\mathrm{Z}$. Hãy thử hai đầu: với $K_\mathrm{Z} = 0$ bạn được mô hình A, còn với $K_\mathrm{Y}$ nhỏ và $k$ lớn bạn được mô hình B. Hai mô hình là hai góc của một mô hình này.
+*(d)* Không. Trong phương trình chỉ có tích $kK_\mathrm{Y}$ và tổng $K_\mathrm{Y} + K_\mathrm{Z}$. Hãy thử hai đầu: với $K_\mathrm{Z} = 0$ bạn được mô hình A, còn với $K_\mathrm{Y}$ nhỏ và $k$ lớn bạn được mô hình B. Hai mô hình ấy là hai đầu của chính mô hình này.
 :::
 
 ::: hint exr:hid-could-you-see-it
@@ -221,7 +221,7 @@ Lượng có sẵn = dòng × thời gian ở lại trung bình. Trước hết 
 
 *(b)* Dòng là $0{,}010 \times 0{,}020 = 2\times 10^{-4}$ mol/(L s). Thời gian ở lại phải là $2\times 10^{-8}/(2\times 10^{-4}) = 1\times 10^{-4}$ s.
 
-*(c)* Vậy cation phải ra đi với chưa đến $10^4$ mỗi giây. Bốn cation trong bảng ra đi với $3{,}3\times 10^4$ trở lên, và bạn không thấy cation nào trong số đó. Cation thứ nhất chỉ trượt ba lần, và với một phép ước lượng như thế này thì đó là sít sao. Cation có hai nhóm diphenylamino ra đi với 46 mỗi giây và ở lại 22 ms. Lượng có sẵn của nó sẽ là $4\times 10^{-6}$ mol/L, gấp hai trăm lần mức bạn cần.
+*(c)* Vậy cation phải ra đi với chưa đến $10^4$ mỗi giây. Bốn cation trong bảng ra đi với $3{,}3\times 10^4$ trở lên, và bạn không thấy cation nào trong số đó. Cation thứ nhất ra đi nhanh hơn mức ấy chỉ khoảng ba lần, và với một phép ước lượng như thế này thì vậy là sít sao. Cation có hai nhóm diphenylamino ra đi với 46 mỗi giây và ở lại 22 ms. Lượng có sẵn của nó sẽ là $4\times 10^{-6}$ mol/L, gấp hai trăm lần mức bạn cần.
 
 *(d)* Chẳng hạn: "Chúng tôi không thấy dải phổ nào. Nếu cation hấp thụ ánh sáng với $5\times 10^4$ L/(mol cm) thì đã có ít hơn $2\times 10^{-8}$ mol/L cation, vậy nó ở lại chưa đến 0,1 ms." Câu ấy có một con số và một điều kiện, và nó không nói rằng không có cation.
 :::
@@ -247,7 +247,7 @@ Trong 80 ms, A bị dùng ít đến mức ta bỏ qua phần mất đi.
 
 *Ngõ cụt:* vào lúc đầu tiên, toàn bộ A còn tự do, và tốc độ là $k_2[\ce{B}] = 1{,}2 \times 40 \times 0{,}100 = 4{,}8$ mỗi giây. Nó giảm xuống 0,96 mỗi giây, theo từng nhịp 4,0 ms. Phần được thêm là $(4{,}8 - 0{,}96) \times 0{,}0040 = 1{,}5$ %.
 
-*(d)* Giả sử mô hình A đúng và đồng hồ chạy trễ 20 ms. Trong lần chạy thứ nhất, đường thẳng sẽ bắt đầu ở $+10 - 20 = -10$ ms, đúng như ta đã thấy. Trong lần thứ hai, nó sẽ bắt đầu ở $+4 - 20 = -16$ ms và cắt trục ở $0{,}96 \times 0{,}016 = 1{,}5$ %. Đó chính là điều ngõ cụt dự đoán. Hai điểm xuất phát luôn cách nhau 20 ms, thời gian sống trung bình của một cặp, $1/50$ s, với mọi lượng B. Vậy một lượng B mới không lật mặt được cái đồng hồ. Hãy thử chính cái đồng hồ, bằng một phản ứng nhanh có hằng số đã biết. Trông như một chi tiết nhỏ, nhưng cả phán quyết treo trên nó.
+*(d)* Giả sử mô hình A đúng và đồng hồ chạy trễ 20 ms. Trong lần chạy thứ nhất, đường thẳng sẽ bắt đầu ở $+10 - 20 = -10$ ms, đúng như ta đã thấy. Trong lần thứ hai, nó sẽ bắt đầu ở $+4 - 20 = -16$ ms và cắt trục ở $0{,}96 \times 0{,}016 = 1{,}5$ %. Đó chính là điều ngõ cụt dự đoán. Hai điểm xuất phát luôn cách nhau 20 ms, thời gian sống trung bình của một cặp, $1/50$ s, với mọi lượng B. Vậy một lượng B mới không lật mặt được cái đồng hồ. Hãy thử chính cái đồng hồ, bằng một phản ứng nhanh có hằng số đã biết. Trông như một chi tiết nhỏ, nhưng cả lời kết luận phụ thuộc vào nó.
 :::
 
 ::: hint exr:hid-the-missing-brake
@@ -255,7 +255,7 @@ Hãy lấy dòng cuối của bảng trong @sec:hid-no-brake. Rồi hỏi xem th
 :::
 
 ::: answer exr:hid-the-missing-brake
-*(a)* Một muối khác với cùng lượng. *(b)* 2 %. *(c)* Chẳng hạn một cái bẫy, và chloride mang dấu. *(d)* Một cặp ion.
+*(a)* Một muối khác với cùng lượng. *(b)* 2 %. *(c)* Chẳng hạn một cái bẫy, và chloride được đánh dấu. *(d)* Một cặp ion.
 :::
 
 ::: solution exr:hid-the-missing-brake
@@ -265,7 +265,7 @@ Hãy lấy dòng cuối của bảng trong @sec:hid-no-brake. Rồi hỏi xem th
 
 *(c)* Thứ nhất, *một cái bẫy đã ở sẵn bên cạnh.* Dung môi có cả nước lẫn ethanol. Cả hai đều bắt cation, và một cation háo hức như cation này hầu như không kén chọn. Nhóm 2 phải dự đoán được phần của hai sản phẩm từ một nguồn khác của chính cation ấy. Nhóm 1 không có lí do gì để nghĩ sẽ thấy các phần ấy. Thứ hai, *hình dạng.* Nếu nguyên tử carbon của R mang bốn nhóm khác nhau thì sự tấn công một giai đoạn từ phía sau chỉ cho dạng ảnh gương (@sec:sub-evidence). Một cation tự do cho cả hai dạng.
 
-*(d)* Có. Liên kết có thể mở ra, và cation có thể phản ứng trong lúc chloride của nó còn ngồi bên cạnh. Khi ấy có một cation, và nó không lúc nào tự do. Chloride thêm vào chẳng có gì để nói về nó. Chương 11 đi tìm những cặp như thế.
+*(d)* Có. Liên kết có thể mở ra, và cation có thể phản ứng trong lúc chloride của nó còn ngồi bên cạnh. Khi ấy có một cation, và nó không lúc nào tự do. Chloride thêm vào không cho biết điều gì về nó. Chương 11 đi tìm những cặp như thế.
 :::
 
 ::: hint exr:hid-without-the-reciprocal

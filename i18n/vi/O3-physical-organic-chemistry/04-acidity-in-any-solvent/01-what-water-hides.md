@@ -16,7 +16,7 @@ Máy chỉ 2,00; 2,00 và 2,00.
 Một acid và hai chất lỏng, theo ba cách nhìn. Điều bạn thấy là hai lần cùng một chất lỏng không màu. Các hạt thì khác: trong nước, proton nằm trên một phân tử nước và anion có nước vây quanh. Kí hiệu nói điều đó bằng cách ghi thêm tên của dung môi.
 :::
 
-Các con số trong bảng cho biết vì sao. Ta hãy đếm xem còn bao nhiêu phân tử HCl nguyên vẹn. Với một acid có $K_\mathrm{a} = 10^{7{,}3}$, tỉ số giữa phân tử nguyên vẹn và anion là $[\ce{H3O+}]/K_\mathrm{a} = 0{,}010/10^{7{,}3} = 5 \times 10^{-10}$. Cứ hai tỉ phân tử thì một phân tử còn giữ proton. Với HI thì là một trong hai triệu triệu. Acid thứ ba *đúng là* cho proton đi giỏi hơn một nghìn lần. Nhưng khi chẳng ai còn gì để cho nữa thì giỏi hơn cũng không lộ ra.
+Các con số trong bảng cho biết vì sao. Ta hãy đếm xem còn bao nhiêu phân tử HCl nguyên vẹn. Với một acid có $K_\mathrm{a} = 10^{7{,}3}$, tỉ số giữa phân tử nguyên vẹn và anion là $[\ce{H3O+}]/K_\mathrm{a} = 0{,}010/10^{7{,}3} = 5 \times 10^{-10}$. Cứ hai tỉ phân tử thì một phân tử còn giữ proton. Với HI thì là một trong hai nghìn tỉ. Acid thứ ba *đúng là* cho proton đi giỏi gấp một nghìn lần. Nhưng khi chẳng ai còn gì để cho nữa thì giỏi hơn cũng không lộ ra.
 
 ::: figure fig:sup-look-equal {fig=o3-04-strong-acids-look-equal width=1}
 Ba acid mạnh trong nước. Hãy tìm một phân tử acid còn nguyên: cả ba hình đều không có. Cái còn lại là cùng một ion $\ce{H3O+}$, với cùng một lượng.
@@ -62,7 +62,7 @@ Bốn cửa sổ trên cái thước của nước. Trong ammonia, hydrogen chlo
 
 Hãy nhìn dọc theo một đường thẳng đứng trong @fig:sup-window-each, và bạn tìm thấy hai câu lạ lùng, mà câu nào cũng đúng. *Trong ammonia lỏng, giấm là một acid mạnh.* Acetic acid có 4,76, tường trái ở 9,2, nên ammonia lấy hết mọi proton. Hydrogen chloride ở đó cũng làm đúng như thế, không hơn gì. *Trong acetic acid tinh khiết, hydrogen chloride là một acid yếu* [@wikipedialeveling2026]. Chất lỏng này là một base kém, nên một phần HCl vẫn nguyên vẹn, và bỗng nhiên người ta thấy được rằng HI giỏi hơn HCl.
 
-Chất lỏng nào dễ nhận proton thì làm cho các acid mạnh bằng nhau. Chất lỏng nào ngại nhận thì giữ chúng tách ra. Muốn so các acid mạnh, hãy lấy một base kém làm dung môi. Muốn so các acid yếu nhất, hãy lấy một chất lỏng mà bản thân hầu như không phải là acid. Mục sau làm việc thứ hai.
+Chất lỏng nào dễ nhận proton thì làm cho các acid mạnh trông như nhau. Chất lỏng nào ngại nhận thì để chúng lộ ra chỗ khác nhau. Muốn so các acid mạnh, hãy lấy một base kém làm dung môi. Muốn so các acid yếu nhất, hãy lấy một chất lỏng mà bản thân hầu như không phải là acid. Mục sau làm việc thứ hai.
 
 ::: figure fig:sup-check-window {fig=o3-04-check-inside-the-window width=1}
 Hai cửa sổ và năm acid, từ A đến E, cho @chk:sup-window.

@@ -27,7 +27,7 @@ Sản phẩm đến từ dung môi. Có nhiều dung môi đến mức $k_2$ đ�
 
 ## Cái phanh mạnh đến đâu? {#sec:hid-the-brake}
 
-::: derivation der:hid-brake (Phương trình của cái phanh) {lean="none: trạng thái dừng của một chất ẩn, mọi bước đều ở trên trang"}
+::: derivation der:hid-brake (Phương trình của cái phanh) {lean="none: trạng thái dừng của một chất ẩn, mọi bước đều có trên trang này"}
 *Một.* Cation là một chất ẩn: nó được tạo ra chậm và ra đi nhanh. Vậy ta được phép dùng trạng thái dừng (@def:nev-steady-state). Phần tạo ra bằng phần ra đi:
 $$ k_1[\ce{RCl}] = k_{-1}[\ce{R+}][\ce{Cl-}] + k_2[\ce{R+}]. $$
 
@@ -36,7 +36,7 @@ $$ k_1[\ce{RCl}] = k_{-1}[\ce{R+}][\ce{Cl-}] + k_2[\ce{R+}]. $$
 *Ba.* Sản phẩm đến với tốc độ $k_2[\ce{R+}]$. Hãy chia cho $[\ce{RCl}]$, rồi chia cả tử lẫn mẫu cho $k_2$:
 $$ k_\mathrm{obs} = \frac{k_1}{1 + k_{-1}[\ce{Cl-}]/k_2}. $$
 
-*Bốn.* Hãy thử hai đầu. Không có chloride thì ta có $k_1$: cation nào cũng đi tiếp, và chỉ việc mở ra là đáng kể. Khi có nhiều chloride, phương trình tiến đến $k_1k_2/(k_{-1}[\ce{Cl-}])$: bậc trừ một theo chloride. Đó là trường hợp cân bằng nhanh đứng trước giai đoạn sau.
+*Bốn.* Hãy thử hai đầu. Không có chloride thì ta có $k_1$: cation nào cũng đi tiếp, và chỉ việc mở ra quyết định tốc độ. Khi có nhiều chloride, phương trình tiến đến $k_1k_2/(k_{-1}[\ce{Cl-}])$: bậc trừ một theo chloride. Đó là trường hợp cân bằng nhanh đứng trước giai đoạn sau.
 :::
 
 ::: theorem thm:hid-brake (Cái phanh của ion chung) {lean="none: suy ra trên chính trang này từ trạng thái dừng"}
@@ -45,7 +45,7 @@ $$ k_\mathrm{obs} = \frac{k_1}{1 + k_{-1}[\mathrm{X}^-]/k_2}. $$ {#eq:hid-brake}
 Tốc độ bằng một nửa $k_1$ khi $[\mathrm{X}^-] = k_2/k_{-1}$.
 :::
 
-Cái phanh không hỏi RX mở ra nhanh thế nào. Chỉ ngã ba là đáng kể: cation háo hức với chloride đến đâu, và háo hức với dung môi đến đâu? Hai con số này có thể tìm được mà không cần phản ứng SN1 nào. H. Mayr và nhóm của ông đã đo xem nhiều cation gặp nhiều chất tham gia nhanh thế nào. Từ ba con số, ta có hằng số cho một cặp [@mayrdatabase2026]. Chương 10 kể cách làm. Ở đây ta chỉ lấy kết quả, cùng lời cảnh báo của nó: một hằng số tính ra như vậy có thể sai gấp đôi, và trong vài trường hợp sai gấp mười hay hơn nữa.
+Cái phanh không hỏi RX mở ra nhanh thế nào. Chỉ ngã ba là quan trọng: cation háo hức với chloride đến đâu, và háo hức với dung môi đến đâu? Hai con số này có thể tìm được mà không cần phản ứng SN1 nào. H. Mayr và nhóm của ông đã đo xem nhiều cation gặp nhiều chất tham gia nhanh thế nào. Từ ba con số, ta có hằng số cho một cặp [@mayrdatabase2026]. Chương 10 kể cách làm. Ở đây ta chỉ lấy kết quả, cùng lời cảnh báo của nó: một hằng số tính ra như vậy có thể sai đến hai lần, và trong vài trường hợp sai đến mười lần hay hơn nữa.
 
 ::: example ex:hid-chloride (Bao nhiêu muối thì tốc độ còn một nửa?)
 Hãy lấy một cation có hai nhóm *p*-methoxyphenyl, $\ce{(CH3OC6H4)2CH+}$, trong ethanol 80 % ở 20 °C. Các hằng số tính ra là $\qty{4.8e5}{s^{-1}}$ với dung môi và $\qty{6.3e7}{L/(mol s)}$ với chloride. Nồng độ chloride nào làm tốc độ còn một nửa? Ở 0,050 mol/L thì còn lại bao nhiêu?
@@ -66,7 +66,7 @@ Còn lại bao nhiêu tốc độ khi chloride có mặt ngay từ đầu. Tính
 Bạn không cần muối cũng thấy được điều này. Phản ứng tự làm ra chloride. Lúc đầu chưa có chút nào, và phản ứng chạy tự do. Lúc cuối, toàn bộ chloride của chất đầu bơi trong bình, và cái phanh đã siết.
 
 ::: figure fig:hid-product-as-a-brake {fig=o3-05-product-as-a-brake width=1}
-Phần còn lại của 0,020 mol/L chloride trong @ex:hid-chloride, vẽ theo $k_1t$. Đường nét gạch là một lần chạy bậc một bình thường. Tính ra.
+Phần còn lại của 0,020 mol/L hợp chất chloride ở @ex:hid-chloride, vẽ theo $k_1t$. Đường nét đứt là một lần chạy bậc một bình thường. Tính ra.
 :::
 
 Một lần chạy bậc một bình thường cần $k_1t = 0{,}69$ cho nửa đầu. Có cái phanh thì cần 1,20. Để đi hết 90 %, các con số là 2,3 và 6,0. Trên thang logarit, các điểm không nằm trên một đường thẳng: chúng cong lên trên. Nhiều nhà hoá học đã thấy chỗ cong này rồi đổ lỗi cho cái nhiệt kế.

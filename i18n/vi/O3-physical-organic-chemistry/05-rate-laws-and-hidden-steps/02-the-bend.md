@@ -61,7 +61,7 @@ Mô hình. Trước hết tìm trần. Rồi đi xuống một nửa của nó, 
 ::: example ex:hid-two-points (Nó đã cong chưa?)
 B đi từ 0,005 lên 0,010 mol/L, với $K$ = 20 L/mol. Một phản ứng bậc một theo B sẽ nhanh gấp đôi. Phản ứng này nhanh lên bao nhiêu?
 
-*Lời giải.* Các phần là $0{,}10/1{,}10 = 0{,}0909$ và $0{,}20/1{,}20 = 0{,}1667$. Tỉ số của chúng là 1,83, vậy là kém gấp đôi 8 %.
+*Lời giải.* Các phần là $0{,}10/1{,}10 = 0{,}0909$ và $0{,}20/1{,}20 = 0{,}1667$. Tỉ số của chúng là 1,83, vậy là thấp hơn mức gấp đôi 8 %.
 
 *Kiểm tra.* Nếu các hằng số tốc độ của bạn chỉ đúng đến 5 % thì bạn khó mà thấy điều ấy. Một đường thẳng ở một phần mười đầu tiên của đường cong không phải là bằng chứng chống lại một cặp. Nó chỉ nói rằng $K[\ce{B}]$ còn nhỏ.
 :::

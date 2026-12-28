@@ -71,7 +71,7 @@ Hãy đưa anion $\ce{B-}$ và acid AH vào bẫy. Proton đi sang rồi lại �
 $$ \ce{AH + B- <=> BH + A-}, $$ {#eq:sup-compete}
 và sau một thời gian, máy đếm các ion. Tỉ số của chúng là một hằng số cân bằng, và hằng số ấy cho $\Delta G$, tức là *hiệu* của hai acid. Phần lớn các giá trị trong bảng đến từ những hiệu như thế [@linstrom2026]. Một cặp cho một bậc thang, và nhiều cặp cho một cái thang. Nhưng cái thang còn lơ lửng trên không cho đến khi có một bậc được buộc xuống đất. Để làm việc đó, người ta lấy một acid có giá trị từ một loại thí nghiệm khác, chẳng hạn HCl (Mục 4.4).
 
-Điều này đem lại một kết quả có ích về sai số. Nếu cái bậc được buộc lệch đi 8 kJ/mol thì mọi bậc đều lệch đi đúng 8 ấy. Khoảng cách giữa hai bậc của cùng một bài báo thì không bận tâm. Về bốn alcohol, có ba bài báo cho đủ cả thang, và từ methanol xuống *tert*-butanol, chúng cho 23, 29 và 26 kJ/mol. Vậy các giá trị tuyệt đối chỉ biết được trong khoảng 4 đến 10 kJ/mol, thế mà không ai nghi ngờ thứ tự.
+Điều này đem lại một kết quả có ích về sai số. Nếu cái bậc được buộc lệch đi 8 kJ/mol thì mọi bậc đều lệch đi đúng 8 ấy. Khoảng cách giữa hai bậc của cùng một bài báo thì không đổi. Về bốn alcohol, có ba bài báo cho đủ cả thang, và từ methanol xuống *tert*-butanol, chúng cho 23, 29 và 26 kJ/mol. Vậy các giá trị tuyệt đối chỉ biết được trong khoảng 4 đến 10 kJ/mol, thế mà không ai nghi ngờ thứ tự.
 
 ::: figure fig:sup-errors {fig=o3-04-error-bars-of-the-ladder width=1}
 Cái thang của pha khí với các sai số. Ở chỗ hai thanh chồng lên nhau, bảng này không nói được acid nào mạnh hơn.
@@ -90,7 +90,7 @@ Ba cái thang không ghi tên, cho @chk:sup-gas. Một cái là nước, một c
 :::
 
 ::: check chk:sup-gas
-1. Trong @fig:sup-check-gas, cái thang nào là nơi nào? Bạn tìm ra bằng cách nào?
+1. Trong @fig:sup-check-gas, cái thang nào ứng với môi trường nào? Bạn tìm ra bằng cách nào?
 2. "$\Delta H_\mathrm{acid}$ của methane là 1744 kJ/mol, vậy methane là một acid mạnh." Sai ở đâu?
 3. Bạn đặt 1-propanol vào chỗ nào trên cái thang của pha khí? Hãy cho hai con số mà nó phải nằm ở giữa.
 4. Một trường hợp bịa ra: hai bài báo cho 1451 ± 9 và 1462 ± 10 với hai acid. Bài thứ ba để cả hai acid trong một cái bẫy, và ở đó acid thứ nhất tốt hơn 11 ± 1. Bây giờ bạn biết thêm điều gì mà trước đó bạn chưa biết?
