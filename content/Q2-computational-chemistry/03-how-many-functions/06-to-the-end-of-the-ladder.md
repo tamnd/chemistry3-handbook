@@ -18,7 +18,7 @@ $$ E_X = E_\infty + \frac{A}{X^3}. $$ {#eq:bas-cube}
 For the HF energy the missing part falls much faster.
 :::
 
-Helgaker, Klopper, Koch and Noga studied this for water in 1997. They found the form useful for MP2 and for coupled cluster methods, from double zeta up to very large sets [@helgaker1997]. Two rungs give two equations, and two equations give the two unknowns.
+Helgaker, Klopper, Koch and Noga studied this for water in 1997. They found the form useful for MP2 and for coupled cluster methods, from double zeta up to sets with hundreds of functions [@helgaker1997]. Two rungs give two equations, and two equations give the two unknowns.
 
 ::: derivation der:bas-two-rungs (From two rungs to the end)
 *Step 1. Write both rungs.* With $E_X$ on the lower rung and $E_{X+1}$ on the next one,
