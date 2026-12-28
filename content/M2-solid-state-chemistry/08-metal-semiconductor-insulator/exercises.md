@@ -125,11 +125,11 @@ A crystal of silicon has $10^{16}$ phosphorus atoms in each cubic centimetre. At
 :::
 
 ::: exercise exr:mse-two-edges {level=3 kind=data}
+The gap of the sulfide is 2.42 eV and the gap of the selenide is 1.72 eV [@strehlow1973].
+
 ::: figure fig:mse-problem-edges {fig=m2-08-problem-two-edges width=1}
 The light that passes through two thin layers, a and b. Both hold cadmium, sulfur and selenium in the same amounts. Drawn with straight steps.
 :::
-
-The gap of the sulfide is 2.42 eV and the gap of the selenide is 1.72 eV [@strehlow1973].
 
 1. Which layer is made of one kind of crystal, and which one of two kinds of grains?
 2. Read the edges in @fig:mse-problem-edges and turn them into gaps.

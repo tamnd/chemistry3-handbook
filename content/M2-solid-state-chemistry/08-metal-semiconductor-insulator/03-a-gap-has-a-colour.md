@@ -86,7 +86,7 @@ The same warning holds here: these colours are for looking at. The compounds are
 
 ## Short bonds, wide gaps {#sec:mse-short-bonds}
 
-Why has diamond such a wide gap and germanium a narrow one? They have the same net, the same number of electrons and the same kind of bond. The length differs. From the cell you get it with one line, because in this net the bond is a quarter of the long diagonal of the cube, $\tfrac{\sqrt3}{4}a$.
+Why has diamond such a wide gap and germanium a narrow one? They have the same net, the same number of electrons and the same kind of bond. The length differs. From the cell you get it with one line, because in this net the bond is a quarter of the long diagonal of the cube, $0.433\,a$.
 
 ::: figure fig:mse-net-gap {fig=m2-08-gap-and-net width=1}
 The gap against the length of the bond for eleven solids with the net of diamond. Dark: one element. Blue: an element of group 13 with one of group 15. Orange: one of group 12 with one of group 16. Gaps from [@strehlow1973; @wikipediazincsulfide2026], cells from [@wikipedialatticeconstant2026].
