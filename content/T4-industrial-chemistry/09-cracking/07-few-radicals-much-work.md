@@ -12,7 +12,9 @@ In a cracker only one ethane in many breaks at the start, and still nearly all o
 The cards to copy. A dot is a single electron. A card with a dot can never lie still: it has to act in every round.
 :::
 
-**Before you start.** This takes about 40 minutes. You need two sheets of stiff paper, blunt scissors, a pencil and two dice. Dice and small cards can choke a small child, so no child under six years is in the room. A child cuts beside an adult. Count the cards and the dice now, and write the number here: ______. Then write down your guess: how many ethene do you get for *one* ethane that breaks in the middle? My guess: ______.
+**Before you start.** This takes about 40 minutes. You need two sheets of stiff paper, blunt scissors, a pencil and two dice. Dice and small cards can choke a small child. No child under six years and no animal is in the room until all cards and dice are put away. A child cuts beside an adult. Cut at a table, sitting, and put the scissors away before the first throw. Count the cards and the dice now, and write the number here: ______. Then write down your guess: how many ethene do you get for *one* ethane that breaks in the middle? My guess: ______.
+
+**Help.** Call the emergency number at once when somebody chokes, cannot breathe, or has swallowed a die or a card. Write the number here before you begin: ____________.
 
 1. Copy the cards of @fig:crk-lab-chain-with-cards: ten ethane, two methyl radicals, two ethyl radicals and two hydrogen atoms. Those are 16 cards. Make a tally sheet with four columns: methane, ethene, hydrogen, ethane used.
 2. *Start.* Take one ethane away, and lay down two methyl cards. One ethane is used.
