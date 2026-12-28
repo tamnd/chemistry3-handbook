@@ -26,9 +26,9 @@ Ngọn đồi của cột thứ nhất tách thành hai trên cột thứ hai c�
 
 Nếu hai chất ngồi lâu như nhau trong cột thứ nhất, chẳng có lí do gì để chúng lại như thế trong cột thứ hai (@fig:clm-another). Nếu ngọn đồi vẫn là một ngọn đồi, câu nói của bạn đã mạnh hơn. Nhưng nó chưa thành bằng chứng chắc chắn. Vậy một pic chứng tỏ được điều gì? Nó chứng tỏ *cái gì không có mặt*. Nếu caffeine ra ở phút 3,4 và mẫu không cho gì ở thời gian ấy, thì mẫu không có caffeine, tính đến lượng nhỏ nhất mà máy nhìn thấy được. Đây là một câu mạnh, và nhiều phép kiểm tra thực phẩm sống nhờ nó.
 
-## Diện tích mới là số đếm {#sec:clm-area}
+## Diện tích cho biết lượng chất {#sec:clm-area}
 
-Có bao nhiêu chất? *Diện tích* của một pic tăng theo lượng chất, chừng nào đầu dò còn đáp ứng như thế. Sao không lấy chiều cao? Vì một pic ra muộn hơn thì thấp hơn và rộng hơn, mà vẫn chứa cùng một lượng. Diện tích không bận tâm đến chuyện đó.
+Lượng chất là bao nhiêu? *Diện tích* của một pic tăng theo lượng chất, chừng nào đầu dò còn đáp ứng như thế. Sao không lấy chiều cao? Vì một pic ra muộn hơn thì thấp hơn và rộng hơn, mà vẫn chứa cùng một lượng. Diện tích không bận tâm đến chuyện đó.
 
 Với một ngọn đồi chuẩn, diện tích bằng $1{,}064$ nhân chiều cao nhân bề rộng ở nửa chiều cao. Pic furan của @ex:clm-furan cao 117 340 đơn vị, nên ta được $1{,}064 \times 117\,340 \times 0{,}0907 = 11\,300$. Cộng tất cả các số đọc lại thì được 11 700. Chênh lệch 3 phần trăm không phải là tính nhầm. Pic có một cái đuôi, và quy tắc đơn giản kia không biết gì về nó.
 
@@ -69,7 +69,7 @@ Diện tích dưới một cái trần không có giá trị gì. Phần bị m�
 ## Từ một diện tích đến một cốc trà {#sec:clm-cup}
 
 ::: example ex:clm-tea-in-a-cup (Caffeine trong trà xanh)
-*Một nghiên cứu ở Istanbul mua sáu loại trà và đo caffeine bằng một cột lỏng. Trung bình của mười hai loại trà xanh nằm giữa 11 và 28 mg trong 200 mL, tuỳ theo nước nóng đến đâu và ngâm bao lâu. Giới hạn phát hiện của phương pháp là 0,13 mg/L [@ayakdas2025]. Giới hạn ấy có gây khó khăn không?*
+*Một nghiên cứu ở Istanbul mua sáu loại trà và đo caffeine bằng một cột sắc kí lỏng. Trung bình của mười hai loại trà xanh nằm giữa 11 và 28 mg trong 200 mL, tuỳ theo nước nóng đến đâu và ngâm bao lâu. Giới hạn phát hiện của phương pháp là 0,13 mg/L [@ayakdas2025]. Giới hạn ấy có gây khó khăn không?*
 
 *Lời giải.* Một lít gấp năm lần 200 mL, nên các trung bình là từ 55 đến 140 mg/L. Ngay cả trung bình thấp nhất cũng gấp khoảng 420 lần giới hạn.
 

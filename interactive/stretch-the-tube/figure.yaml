@@ -28,7 +28,7 @@ say:
     vi: "Đây là cột trong ví dụ, độ phân giải 1,0. Hãy kéo dài nó."
   long:
     en: "The gap grows with the root of the length. The wait and the pressure grow with the length itself."
-    vi: "Khoảng cách tăng theo căn bậc hai của chiều dài. Thời gian chờ và áp suất tăng theo chính chiều dài."
+    vi: "Độ phân giải tăng theo căn bậc hai của chiều dài. Thời gian chờ và áp suất tăng theo chính chiều dài."
   four:
     en: "Four times the tube, four times the wait and the pressure, and twice the gap."
     vi: "Cột dài gấp bốn, chờ gấp bốn, áp suất gấp bốn, còn độ phân giải chỉ gấp đôi."

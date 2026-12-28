@@ -24,13 +24,13 @@ Một **đĩa lí thuyết** là một bước trong một hàng tưởng tượ
 
 Cái tên này đến từ những ngọn tháp cao, nơi người ta tách các chất lỏng bằng cách đun sôi. Trong tháp có đĩa thật. Trong một cái cột thì bạn tìm bao lâu cũng không thấy cái đĩa nào. Ở đây, đĩa là một cách đếm.
 
-::: law law:clm-plates (Tính số đĩa từ một pic) {evidence=lab:clm-four-standards lean="none: một quy tắc cho pic có hình đường cong chuẩn, xem phần suy dẫn bên dưới"}
-Với một pic có hình đường cong chuẩn,
+::: law law:clm-plates (Tính số đĩa từ một pic) {evidence=lab:clm-four-standards lean="none: một quy tắc cho pic có hình đường cong phân bố chuẩn, xem phần suy dẫn bên dưới"}
+Với một pic có hình đường cong phân bố chuẩn,
 $$ N = \qty{5.54}{} \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} = 16 \left(\frac{t_\mathrm{R}}{w}\right)^{2} . $$ {#eq:clm-plates}
 Một pic có đuôi không thoả điều kiện này, và khi đó hai dạng cho hai kết quả khác nhau.
 :::
 
-::: derivation der:clm-half-height (Hai số 5,54 và 16 từ đâu ra) {lean="none: hai bề rộng của đường cong chuẩn"}
+::: derivation der:clm-half-height (Hai số 5,54 và 16 từ đâu ra) {lean="none: hai bề rộng của đường cong phân bố chuẩn"}
 Ngọn đồi là $h\,\mathrm{e}^{-x^2/2\sigma^2}$, trong đó $x$ tính từ đỉnh của nó. Nó còn nửa chiều cao ở chỗ $\mathrm{e}^{-x^2/2\sigma^2} = 1/2$, tức là ở $x = \pm\,\sigma\sqrt{2\ln 2}$. Vậy
 $$ w_{1/2} = 2\sqrt{2 \ln 2}\;\sigma = \qty{2.355}{}\,\sigma , \qquad \left(\frac{t_\mathrm{R}}{\sigma}\right)^{2} = 8\ln 2 \left(\frac{t_\mathrm{R}}{w_{1/2}}\right)^{2} , $$
 và $8 \ln 2 = 5{,}545$, người ta viết là 5,54. Hai đường thẳng kéo dọc theo hai sườn gặp đáy ở $x = \pm 2\sigma$. (Bạn có thể chứng tỏ điều này trong @exr:clm-flanks.) Vậy $w = 4\sigma$, và $4^2 = 16$.
@@ -67,7 +67,7 @@ Nhiều đường đi. Ba phân tử xuất phát cùng lúc và đi vòng qua c
 
 *Lời giải.* Năm phút trong chất lỏng cho $\sqrt{2 \times 10^{-9} \times 300} = 7{,}7 \times 10^{-4}$ m, tức là 0,8 mm. Một giờ cho 2,7 mm. Trong chất khí, chỉ một phút đã cho $\sqrt{2 \times 10^{-5} \times 60} = 0{,}035$ m, tức là 35 mm.
 
-*Kiểm tra.* Thời gian gấp mười hai lần cho độ phân tán gấp $\sqrt{12} = 3{,}5$ lần, và $3{,}5 \times 0{,}77 = 2{,}7$. Vậy cột lỏng bỏ qua cho một giờ nghỉ. Cột khí thì không.
+*Kiểm tra.* Thời gian gấp mười hai lần cho độ phân tán gấp $\sqrt{12} = 3{,}5$ lần, và $3{,}5 \times 0{,}77 = 2{,}7$. Vậy cột sắc kí lỏng bỏ qua cho một giờ nghỉ. Cột sắc kí khí thì không.
 :::
 
 ::: figure fig:clm-slow {fig=a3-09-slow-to-let-go width=1}

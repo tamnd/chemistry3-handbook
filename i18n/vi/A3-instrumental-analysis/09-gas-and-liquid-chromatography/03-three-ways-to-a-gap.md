@@ -21,7 +21,7 @@ $$ R_\mathrm{s} = \frac{2\,(t_2 - t_1)}{w_1 + w_2} . $$ {#eq:clm-gap}
 Hai ngọn đồi bằng nhau với độ phân giải 0,75; 1,0 và 1,5.
 :::
 
-Các con số trong @fig:clm-gap có nghĩa gì với công việc của bạn? Hãy cắt thung lũng giữa hai ngọn đồi bằng nhau ở chính giữa. Với $R_\mathrm{s} = 1{,}0$, mỗi nửa mất 2,3 phần trăm sang láng giềng. Với 1,5 thì chỉ còn 0,13 phần trăm, và phần lớn mọi người hài lòng. Với 0,75 thì mất gần 7 phần trăm, và thung lũng giữa hai ngọn đồi không còn sâu nữa. Những phần này đúng cho hai ngọn đồi cùng cỡ. Một pic nhỏ đứng cạnh một pic lớn cần nhiều chỗ hơn.
+Các con số trong @fig:clm-gap có nghĩa gì với công việc của bạn? Hãy cắt thung lũng giữa hai ngọn đồi bằng nhau ở chính giữa. Với $R_\mathrm{s} = 1{,}0$, mỗi nửa mất 2,3 phần trăm sang láng giềng. Với 1,5 thì chỉ còn 0,13 phần trăm, và phần lớn mọi người hài lòng. Với 0,75 thì mất gần 7 phần trăm, và thung lũng giữa hai ngọn đồi không còn sâu nữa. Những con số này đúng cho hai ngọn đồi cùng cỡ. Một pic nhỏ đứng cạnh một pic lớn cần nhiều chỗ hơn.
 
 ::: figure fig:clm-gap-machine {fig=a3-09-three-ways-to-a-gap width=1 interactive=gap-machine}
 Một cặp pic và kết quả của ba cách chữa, theo một mô hình. Trong bản trên mạng, bạn tự chọn số đĩa và thời gian của pic thứ hai.
@@ -74,7 +74,7 @@ Với hai thời gian cũ, độ phân giải phải tăng $2{,}38/1{,}22 = 1{,}
 *Kiểm tra.* Một ống có 38 000 đĩa thì dài gấp 3,8 lần. Lượt chạy mất 40 phút thay vì 11.
 :::
 
-Chỉ cần thay đổi chút ít xem chất nào bám lại là đã đáng giá bằng một ống dài gần gấp bốn. Cái khó là không ai tính trước được điều ấy cho tốt khi chưa làm thí nghiệm. Ống dài hơn là món lời chắc chắn nhưng nhỏ. Hoá học khác là một lần đánh cược, và nó còn có thể làm hai pic đổi chỗ cho nhau.
+Một thay đổi nhỏ về việc chất nào bám chặt hơn đã đáng giá bằng một ống dài gần gấp bốn. Cái khó là không ai tính trước được điều ấy cho tốt khi chưa làm thí nghiệm. Ống dài hơn là món lời chắc chắn nhưng nhỏ. Hoá học khác là một lần đánh cược, và nó còn có thể làm hai pic đổi chỗ cho nhau.
 
 ## Cách thứ ba: kiên nhẫn hơn {#sec:clm-patience}
 

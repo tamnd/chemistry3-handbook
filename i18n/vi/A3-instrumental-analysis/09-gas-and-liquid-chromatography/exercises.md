@@ -14,7 +14,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 **Số đĩa của một pic.** Một pic ra ở 6,40 phút và rộng 0,080 phút ở nửa chiều cao. Cột dài 150 mm.
 
 - *(a)* Pic này cho thấy bao nhiêu đĩa?
-- *(b)* Nó rộng bao nhiêu ở chân, nếu nó có hình đường cong chuẩn?
+- *(b)* Nó rộng bao nhiêu ở chân, nếu nó có hình đường cong phân bố chuẩn?
 - *(c)* Một đĩa dài bao nhiêu? So nó với một sợi tóc dày 0,07 mm.
 :::
 
@@ -27,7 +27,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 :::
 
 ::: exercise exr:clm-can-it-fly {level=1 kind=context views=true}
-**Hai vị khách trong căn phòng nóng.** Chất tạo mùi chuối và đường được nhỏ vào lối vào nóng của một cột cho chất khí.
+**Hai vị khách trong căn phòng nóng.** Đường ăn và chất tạo mùi chuối được nhỏ vào lối vào nóng của một cột cho chất khí.
 
 - *(a)* Vẽ điều xảy ra với mỗi chất theo ba cách nhìn: mắt sẽ thấy gì ở lối vào, sáu phân tử của mỗi chất làm gì, và sắc kí đồ cho thấy gì.
 - *(b)* Có người chạy hỗn hợp này và viết: "Mẫu không có đường." Bạn nói gì?
@@ -45,7 +45,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 ## Hai ý cùng lúc
 
 ::: exercise exr:clm-lemon-pair {level=2 kind=data}
-**Hai pic của vỏ chanh.** Mùi thơm của một vỏ chanh đã đi qua một cột khí dài 30 m. @fig:clm-lemon cho thấy hai láng giềng trong lượt chạy ấy.
+**Hai pic của vỏ chanh.** Mùi thơm của một vỏ chanh đã đi qua một cột sắc kí khí dài 30 m. @fig:clm-lemon cho thấy hai láng giềng trong lượt chạy ấy.
 
 ::: figure fig:clm-lemon {fig=a3-09-problem-lemon-pair width=1}
 Hai láng giềng từ mùi thơm của vỏ chanh, theo một mô hình. Hình ghi bề rộng của chúng ở nửa chiều cao.
@@ -73,11 +73,11 @@ Một pic ở 5,0 phút, theo một mô hình. Sườn bên phải của nó có
 ::: exercise exr:clm-three-offers {level=2 kind=context}
 **Bạn sẽ trả tiền cho cái gì?** Một phòng thí nghiệm chạy 40 mẫu mỗi ngày. Một lượt chạy mất 8 phút ở 100 bar, và bơm đạt được đến 300 bar. Hai pic có độ phân giải 0,9, mà cần 1,5. Có ba lời chào hàng trên bàn.
 
-*Lời chào A* là một ống dài hơn với cùng chất nhồi. *Lời chào B* là một ống dài như cũ với các hạt nhỏ bằng một nửa. Nhà sản xuất hứa số đĩa gấp đôi. *Lời chào C* là một chất nhồi khác. Có thể nó dời pic thứ hai từ 0,30 đến 0,50 phút sau pic thứ nhất. Phải có người thử nó trong một tuần.
+*Phương án A* là một ống dài hơn với cùng chất nhồi. *Phương án B* là một ống dài như cũ với các hạt nhỏ bằng một nửa. Nhà sản xuất hứa số đĩa gấp đôi. *Phương án C* là một chất nhồi khác. Có thể nó dời pic thứ hai từ 0,30 đến 0,50 phút sau pic thứ nhất. Phải có người thử nó trong một tuần.
 
-- *(a)* Lời chào A cần gì về thời gian, về áp suất và về số giờ mỗi ngày?
-- *(b)* Lời chào B đem lại gì? Bơm có làm nổi không?
-- *(c)* Lời chào C cho độ phân giải bao nhiêu, nếu nó thành công và các bề rộng giữ nguyên?
+- *(a)* Phương án A cần gì về thời gian, về áp suất và về số giờ mỗi ngày?
+- *(b)* Phương án B đem lại gì? Bơm có làm nổi không?
+- *(c)* Phương án C cho độ phân giải bao nhiêu, nếu nó thành công và các bề rộng giữ nguyên?
 - *(d)* Bạn sẽ trả tiền cho cái gì, và sẽ hỏi điều gì trước?
 :::
 
@@ -161,7 +161,7 @@ Một pic ở 5,0 phút, theo một mô hình. Sườn bên phải của nó có
 :::
 
 ::: exercise exr:clm-hidden-tenth {level=3 kind=estimation}
-**Một phần mười trong bóng tối.** Cạnh một pic lớn có một pic nhỏ chỉ cao bằng một phần mười. Cả hai rộng như nhau.
+**Một phần mười trong bóng của pic lớn.** Cạnh một pic lớn có một pic nhỏ chỉ cao bằng một phần mười. Cả hai rộng như nhau.
 
 - *(a)* Cách đỉnh của mình bao xa thì ngọn đồi lớn hạ xuống còn một phần mười chiều cao? Hãy tính theo $\sigma$.
 - *(b)* Vậy độ phân giải phải vào khoảng bao nhiêu thì pic nhỏ mới có đỉnh riêng? So với hai ngọn đồi bằng nhau, vốn hiện ra hai đỉnh ngay khi $R_\mathrm{s}$ lớn hơn 0,5.
