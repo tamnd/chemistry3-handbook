@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i2-04-problem-passport from figs/I2/i2-04-problem-passport.py, function problem_passport; fig:cfs-passport -->
-<metadata id="m3-figure">{"name": "i2-04-problem-passport", "source": "figs/I2/i2-04-problem-passport.py", "function": "problem_passport", "labels": ["fig:cfs-passport"], "sha256": "664defb664bf9accc7021ba54aa7efd99158e73a792789551e81e2b3a89a8251", "kind": "structure", "sidecar": "ed3f7e942a4cd44bd2f568eb07b6fc8cb4144f6ee02236046f06fe826c0cc3d5", "alt": "Left an iron with six water round it. Right its passport: the formula; six neighbours, octahedron; the lines for the oxidation number, the d electrons and the energy of the gap are for the reader; the gap is 10,400 per centimetre; the other lines say: not in this chapter."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-problem-passport", "source": "figs/I2/i2-04-problem-passport.py", "function": "problem_passport", "labels": ["fig:cfs-passport"], "sha256": "bd54e5a7c378301c2b9429236adeab460e39812927fad46f60d23c88be6ca263", "kind": "structure", "sidecar": "06c5eb4e5731c28ed324c1bed7a13aacf9ad2dd4672ab46f242f4604fd4f0e88", "alt": "Left an iron with six water round it. Right its passport: the formula; six neighbours, octahedron; the lines for the oxidation number, the d electrons and the energy of the gap are for the reader; the gap is 10,400 per centimetre; the other lines say: a later chapter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -40,7 +40,7 @@ Một bao 50 kg với 16 phần trăm $\ce{P2O5}$ có trên giấy $0{,}16 \time
 
 3,5 kg phosphorus: bằng lượng mà năm người có trong cơ thể. Đó là một cái bao.
 
-Số đầu tiên trên nhãn là nitơ, và một phần của nó có thể là ammonium nitrate (amoni nitrat). Muối này là một loại phân bón tốt, và nó có một gương mặt thứ hai. Đã có những kho muối này bốc cháy rồi nổ. Ngày 17 tháng 4 năm 2013, chuyện đó xảy ra ở thị trấn West, bang Texas. Mười lăm người chết, mười hai người trong số đó là lính cứu hoả tình nguyện, và 260 người bị thương. Cơ quan điều tra những tai nạn như thế đã yêu cầu 19 thay đổi về quy định và đào tạo [@csbwest2016]. Các quy định cho những kho như vậy đã lớn lên từ những tai nạn như vụ này. Nếu có lúc nào bạn thấy khói bốc lên từ một kho phân bón, hãy đi thật xa khỏi đó, rồi từ chỗ ấy gọi số khẩn cấp.
+Số đầu tiên trên nhãn là nitơ, và một phần của nó có thể là ammonium nitrate (amoni nitrat). Muối này là một loại phân bón tốt, và nó có một gương mặt thứ hai. Đã có những kho muối này bốc cháy rồi nổ. Ngày 17 tháng 4 năm 2013, chuyện đó xảy ra ở thị trấn West, bang Texas. Mười lăm người chết, mười hai người trong số đó là lính cứu hoả tình nguyện, và 260 người bị thương. Cơ quan điều tra những tai nạn như thế đã yêu cầu 19 thay đổi về quy định và đào tạo [@csbwest2016]. Các quy định cho những kho như vậy đã lớn lên từ những tai nạn như vụ này. Nếu có lúc nào bạn thấy khói bốc lên từ một kho phân bón, hãy đi thật xa khỏi đó, rồi mới gọi cứu hoả. Ở Việt Nam, hãy gọi 114, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 
 ## Cái hồ có tấm màn {#sec:pho-lake}
 

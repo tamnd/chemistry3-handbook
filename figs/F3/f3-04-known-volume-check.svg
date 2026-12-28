@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.65pt" height="152.7pt" viewBox="0 0 298.65 152.7">
 <!-- figure f3-04-known-volume-check from figs/F3/f3-04-known-volume-check.py, function known_volume_check; fig:tru-known-volume-check -->
-<metadata id="m3-figure">{"name": "f3-04-known-volume-check", "source": "figs/F3/f3-04-known-volume-check.py", "function": "known_volume_check", "labels": ["fig:tru-known-volume-check"], "sha256": "ca0e06328e1184d6f4e7dc33a2b391494f02e118c91118cb9fae8e2d09179b45", "kind": "graph", "alt": "Three points with bars on a graph of display minus expected display against the expected display. At 9.97 grams the deviation is 0.13, at 19.94 grams 0.36, and at 49.85 grams 0.85. A line through zero with a slope of 1.5 percent passes near all three."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-known-volume-check", "source": "figs/F3/f3-04-known-volume-check.py", "function": "known_volume_check", "labels": ["fig:tru-known-volume-check"], "sha256": "b8713ec438fa42d5e191b269f8be5f88a994004cd366c03ad0eeb81f1a65af62", "kind": "graph", "alt": "Three points with bars on a graph of display minus expected display against the expected display. At 9.97 grams the deviation is 0.13, at 19.94 grams 0.36, and at 49.86 grams 0.84. A line through zero with a slope of 1.5 percent passes near all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,12 +128,12 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.096" stroke="#b3471b" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 22.34 -111.15 L 296.59 -48.64 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
 </g>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 72.96 -108.82 L 72.96 -93.4 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 123.62 -94.28 L 123.62 -72.46 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
-<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 275.53 -62.82 L 275.53 -28.29 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
-<path fill="#4c7391" d="M 70.45 102.38 C 70.45 100.79 69.16 99.5 67.57 99.5 C 65.98 99.5 64.68 100.79 64.68 102.38 C 64.68 103.98 65.98 105.27 67.57 105.27 C 69.16 105.27 70.45 103.98 70.45 102.38 Z M 70.45 102.38 "/>
-<path fill="#4c7391" d="M 121.01 84.67 C 121.01 83.08 119.71 81.79 118.12 81.79 C 116.53 81.79 115.24 83.08 115.24 84.67 C 115.24 86.27 116.53 87.55 118.12 87.55 C 119.71 87.55 121.01 86.27 121.01 84.67 Z M 121.01 84.67 "/>
-<path fill="#4c7391" d="M 272.62 46.93 C 272.62 45.34 271.33 44.05 269.74 44.05 C 268.14 44.05 266.85 45.34 266.85 46.93 C 266.85 48.52 268.14 49.82 269.74 49.82 C 271.33 49.82 272.62 48.52 272.62 46.93 Z M 272.62 46.93 "/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 72.99 -108.99 L 72.99 -93.54 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 123.62 -94.59 L 123.62 -72.77 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
+<path fill="none" stroke-width="1.096" stroke="#5b3e8c" stroke-miterlimit="10" d="M 275.59 -63.58 L 275.59 -29.05 " transform="matrix(0.998, 0, 0, -0.998, -5.254, 1.467)"/>
+<path fill="#4c7391" d="M 70.48 102.52 C 70.48 100.93 69.19 99.64 67.59 99.64 C 66 99.64 64.71 100.93 64.71 102.52 C 64.71 104.12 66 105.41 67.59 105.41 C 69.19 105.41 70.48 104.12 70.48 102.52 Z M 70.48 102.52 "/>
+<path fill="#4c7391" d="M 121.01 84.98 C 121.01 83.39 119.71 82.1 118.12 82.1 C 116.53 82.1 115.24 83.39 115.24 84.98 C 115.24 86.57 116.53 87.87 118.12 87.87 C 119.71 87.87 121.01 86.57 121.01 84.98 Z M 121.01 84.98 "/>
+<path fill="#4c7391" d="M 272.68 47.7 C 272.68 46.1 271.39 44.81 269.79 44.81 C 268.2 44.81 266.91 46.1 266.91 47.7 C 266.91 49.29 268.2 50.58 269.79 50.58 C 271.39 50.58 272.68 49.29 272.68 47.7 Z M 272.68 47.7 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.19" y="129.21"/>
 </g>
