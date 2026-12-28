@@ -79,7 +79,7 @@ Các số đọc có sẵn là tự nghĩ ra.
 4. **So sánh.** Với không khí ở 20 °C, công thức $H = RT/(Mg)$ cho 8,6 km. Bạn đã tìm ra chiều cao của không khí bằng một cầu thang cao 22 m.
 
 ::: figure fig:atm-lab-stairs {fig=e2-03-lab-stairs width=1}
-Các số trong bảng theo độ cao. Vòng rỗng: tự nghĩ ra, khi lên và khi xuống. Đường thẳng đi qua số trung bình của chúng. Các điểm của chính bạn thì vẽ vào những ô trống bên cạnh.
+Các số trong bảng theo độ cao. Vòng rỗng: tự nghĩ ra, khi lên và khi xuống. Vạch thẳng đi qua số trung bình của chúng. Các điểm của chính bạn thì vẽ vào những ô trống bên cạnh.
 :::
 
 **Chắc chắn đến đâu?** Độ dốc của lượt lên là 0,123 và của lượt xuống là 0,113. Vậy hãy lấy $0{,}118 \pm 0{,}005$ hPa cho một mét, và độ cao đặc trưng nằm giữa 8,2 và 8,9 km.
