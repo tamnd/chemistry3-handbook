@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-03-check-which-has-fewer from figs/B3/b3-03-check-which-has-fewer.py, function fewer; fig:pkg-check-fewer -->
-<metadata id="m3-figure">{"name": "b3-03-check-which-has-fewer", "source": "figs/B3/b3-03-check-which-has-fewer.py", "function": "fewer", "labels": ["fig:pkg-check-fewer"], "sha256": "7b20ed27bdd446ae4f69856a17dfa5816e66453ea6babc48e916052d9c7c4ba0", "kind": "drawing", "alt": "Four closed lines of the same length, A to D. A passes over itself once, B is an open ring, C passes over itself four times and is slim, and D passes over itself twice."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-check-which-has-fewer", "source": "figs/B3/b3-03-check-which-has-fewer.py", "function": "fewer", "labels": ["fig:pkg-check-fewer"], "sha256": "6d9096bd8253685fe3a7531567e81e8817b2e2ebfd1d9c70a7754278b55609e0", "kind": "drawing", "alt": "Four closed lines of the same length, A to D. A passes over itself once, B is an open ring, C passes over itself four times and is slim, and D passes over itself twice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

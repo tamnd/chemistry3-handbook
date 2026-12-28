@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-03-a-number-that-stays from figs/B3/b3-03-a-number-that-stays.py, function stays; fig:pkg-number-stays -->
-<metadata id="m3-figure">{"name": "b3-03-a-number-that-stays", "source": "figs/B3/b3-03-a-number-that-stays.py", "function": "stays", "labels": ["fig:pkg-number-stays"], "sha256": "f2a9de94cd940be3a969eae9b65aa8dc02333d695a17e380cb703f4941a097fb", "kind": "drawing", "alt": "Left: two linked rings with two crossings, both plus one. Half of two is one. Right: a loop of the first ring is pushed over the second. There are four crossings, three with plus one and one with minus one, and half of the sum is one again."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-a-number-that-stays", "source": "figs/B3/b3-03-a-number-that-stays.py", "function": "stays", "labels": ["fig:pkg-number-stays"], "sha256": "314257a6df7038a1541f14c0a5e00dfea9f3d833150e8446512d2f0e41ec29f9", "kind": "drawing", "alt": "Left: two linked rings with two crossings, both plus one. Half of two is one. Right: a loop of the first ring is pushed over the second. There are four crossings, three with plus one and one with minus one, and half of the sum is one again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

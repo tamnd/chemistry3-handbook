@@ -12,8 +12,10 @@ from pathlib import Path
 
 import numpy as np
 from _b3 import DNA, EDGE, PROTEIN, tint
+from _b3_02 import seen
 
 RED, BLUE, PAPER = "#BE123C", "#1D4ED8", "#FBF3DC"
+SECOND = "#6D8FD8"
 PLUS, MINUS = "#0F6868", "#B45309"
 HERE = Path(__file__).resolve().parents[2] / "data/B3/path-round-the-bead/extract"
 BEND = 0.332                                     # nm for a pair
@@ -164,7 +166,7 @@ def bead(c, x, y, r=0.5, ink=PROTEIN, thread=DNA, turn=0.0, width=2.0, tails=Fal
         out = []
         for k in range(n + 1):
             t = a + (b - a) * k / n
-            out.append((at(1.06 * math.sin(t), 0.62 - 0.36 * t / math.pi), math.cos(t)))
+            out.append((at(1.06 * math.sin(t), 0.3 * (1 - t / math.pi)), math.cos(t)))
         return out
     back = [w[0] for w in way(math.pi / 2, 3 * math.pi / 2)]
     c.path(back, color=tint(thread, 0.55), width=width)
@@ -173,6 +175,21 @@ def bead(c, x, y, r=0.5, ink=PROTEIN, thread=DNA, turn=0.0, width=2.0, tails=Fal
     for a, b in ((-math.pi / 2, math.pi / 2), (3 * math.pi / 2, 5 * math.pi / 2)):
         c.path([w[0] for w in way(a, b)], color=thread, width=width)
     return at
+
+
+def pair_marks(c, x, y, top, up=(), down=(), old="", w=0.52, h=0.56):
+    """A short double strand as fields with letters; (x, y) is its middle. up and down are the numbers of the letters with a methyl group, counted from the left on the page.
+    old names the strands from before the copying: "t" the upper one, "b" the lower one; the others are pale."""
+    low = "".join({"A": "T", "T": "A", "G": "C", "C": "G"}[a] for a in top)
+    x0 = x - len(top) * w / 2
+    for letters, s, marks, name in ((top, 1, up, "t"), (low, -1, down, "b")):
+        for k, a in enumerate(letters):
+            u, v = x0 + k * w, y + 0.03 * s
+            c.polygon([(u, v), (u + w, v), (u + w, v + s * h), (u, v + s * h)], fill=tint(DNA, 0.62 if name in old else 0.92), color=DNA, width=0.8)
+            c.text((u + w / 2, v + s * h / 2), r"\strut " + a, color="ink", gap=0)
+            if k in marks:
+                c.segment((u + w / 2, v + s * h), (u + w / 2, v + s * (h + 0.16)), color=RED, width=1.4)
+                c.circle((u + w / 2, v + s * (h + 0.28)), 0.13, fill=RED, color="white", width=0.5)
 
 
 def path():
@@ -184,4 +201,60 @@ def path():
     return out
 
 
-__all__ = ["BEND", "BLUE", "EDGE", "MINUS", "PAPER", "PLUS", "RED", "band", "bead", "coil", "crossings", "path", "ring_of", "signs", "tangle", "turned_strip", "way"]
+def heap(o, r, n, step, seed, stiff=0.35, high=1.0):
+    """A thread of n steps that stays inside an oval round o, as points. It bends back when it comes near the edge."""
+    rng = np.random.default_rng(seed)
+    p, a, out = np.zeros(2), rng.uniform(0, 6.28), []
+    for _ in range(n):
+        out.append((o[0] + p[0], o[1] + high * p[1]))
+        a += rng.normal(0, math.sqrt(2 * step / stiff))
+        far = np.linalg.norm(p) / r
+        if far > 0.6:
+            home = math.atan2(-p[1], -p[0])
+            a += (0.55 * min(1, (far - 0.6) / 0.3)) * math.atan2(math.sin(home - a), math.cos(home - a))
+        q = p + step * np.array([math.cos(a), math.sin(a)])
+        p = q if np.linalg.norm(q) < r else q * r / np.linalg.norm(q)
+    return out
+
+
+def loop(x, y, r, turn=90, foot=14, n=60):
+    """A loop with its foot at (x, y); turn is the direction in which it stands, in degrees."""
+    a = math.radians(turn)
+    m = (x + r * math.cos(a), y + r * math.sin(a))
+    return [(m[0] + r * math.cos(b), m[1] + r * math.sin(b)) for b in (a + math.pi + math.radians(foot + (360 - 2 * foot) * k / n) for k in range(n + 1))]
+
+
+def real_bead(c, o, scale, turn, tilt):
+    """All pieces from back to front: units of protein, strands with their atoms, and a bar for each pair."""
+    threads, _, protein = path()
+    at, all_ = seen(o, scale, turn, tilt), []
+    for *_, x, y, z in protein:
+        p = at((x, y, z))
+        all_.append((p[2], "unit", p))
+    strand = {s: {int(n): np.array([x, y, z]) for t, n, x, y, z in threads if t == s} for s in "IJ"}
+    for s, ink in (("I", DNA), ("J", SECOND)):
+        q = strand[s]
+        for n in q:
+            if n + 1 in q:
+                a, b = at(q[n]), at(q[n + 1])
+                all_.append(((a[2] + b[2]) / 2, "line", (a, b, (ink, 0), 2.6)))
+    for n, a in strand["I"].items():
+        b = strand["J"].get(-n)
+        if b is not None:
+            p, q = at(a), at(b)
+            m = tuple((u + v) / 2 for u, v in zip(p, q, strict=True))
+            all_.append((p[2] * 0.75 + q[2] * 0.25, "line", (p, m, (DNA, 0.55), 0.9)))
+            all_.append((p[2] * 0.25 + q[2] * 0.75, "line", (m, q, (SECOND, 0.45), 0.9)))
+    low, high = min(e[0] for e in all_), max(e[0] for e in all_)
+    for z, kind, e in sorted(all_, key=lambda e: e[0]):
+        far = 0.45 * (high - z) / (high - low)
+        if kind == "unit":
+            c.circle(e[:2], 0.24 * scale, fill=tint(PROTEIN, 0.52 + 0.8 * far), color=tint(PROTEIN, 0.3 + far), width=0.3)
+        else:
+            a, b, (ink, pale), w = e
+            if w > 2:
+                c.segment(a[:2], b[:2], color="white", width=w + 1.4)
+            c.segment(a[:2], b[:2], color=tint(ink, 1 - (1 - pale) * (1 - far)), width=w)
+
+
+__all__ = ["BEND", "BLUE", "EDGE", "MINUS", "PAPER", "PLUS", "RED", "band", "bead", "coil", "crossings", "pair_marks", "heap", "loop", "path", "real_bead", "ring_of", "signs", "tangle", "turned_strip", "way"]

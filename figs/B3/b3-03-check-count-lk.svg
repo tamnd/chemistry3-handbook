@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure b3-03-check-count-lk from figs/B3/b3-03-check-count-lk.py, function count_lk; fig:pkg-check-lk -->
-<metadata id="m3-figure">{"name": "b3-03-check-count-lk", "source": "figs/B3/b3-03-check-count-lk.py", "function": "count_lk", "labels": ["fig:pkg-check-lk"], "sha256": "69fe36b64287dd0b32a267fa6ef1b61d4092107c6a205caa9df5a4baaeafb7d8", "kind": "drawing", "alt": "Three pairs of closed lines with arrows, A to C. In A the orange ring lies on the blue one at both crossings. In B it passes over at the upper crossing and under at the lower one. In C two ovals cross at four places, over and under in turn."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-check-count-lk", "source": "figs/B3/b3-03-check-count-lk.py", "function": "count_lk", "labels": ["fig:pkg-check-lk"], "sha256": "4ab444366c52d5a082b1c1b53398f93571cdcb750467d30156dc3f7300c051bb", "kind": "drawing", "alt": "Three pairs of closed lines with arrows, A to C. In A the orange ring lies on the blue one at both crossings. In B it passes over at the upper crossing and under at the lower one. In C two ovals cross at four places, over and under in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

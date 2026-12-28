@@ -23,7 +23,7 @@ The path of the DNA round a nucleosome, made from the 292 phosphorus atoms and t
 So a **nucleosome** is a spool with a little less than two turns of thread. Turn the bead of @fig:pkg-turn-the-bead until you look along its axis. The two turns of DNA lie one behind the other, 2.7 nm apart. Now look from the side. The DNA itself is a right-handed screw. The path round the bead goes to the *left*.
 
 ::: figure fig:pkg-from-above {fig=b3-03-bead-from-above width=1}
-The bead seen along its axis. Each small number stands at a pair, counted from the middle, which is 0. After 77 pairs the thread is once round. Places computed from entry 1KX5 [@davey2002], CC0 1.0, seen along the axis that we fitted.
+The bead seen along its axis. Each small number stands at a pair, counted from the middle, which is 0. After 79 pairs the thread is once round, so 40 lies at the same place as −39. The tails of the proteins are left out. Places computed from entry 1KX5 [@davey2002], CC0 1.0, seen along the axis that we fitted.
 :::
 
 The first sharp picture came in 1997 [@luger1997], and a sharper one in 2002 [@davey2002]. With it you can check each number, and @lab:pkg-round-the-bead lets you do so.
@@ -63,7 +63,7 @@ You wrote down a number at the start. Now count.
 Your number was perhaps 300. That is a good thought, and it would make a bead with no charge at all. But a bead without charge would stick to all its neighbours, and the ball would be a lump. A cell needs a thread that is packed *and* can be opened.
 
 ::: figure fig:pkg-plus-minus {fig=b3-03-plus-and-minus-of-a-bead width=1}
-Where the plus charges of the eight proteins are. Nearly two in five sit on the tails, the loose ends that reach out past the DNA. We took 220 of the 980 units as tails. Counted from the list of units of entry 1KX5 [@davey2002].
+Where the plus charges of the eight proteins are. Nearly two in five sit on the tails, the loose ends that reach out past the DNA. We took 226 of the 980 units as tails. Counted from the list of units of entry 1KX5 [@davey2002].
 :::
 
 The tails deserve a second look. At the end of each histone, some 15 to 35 units have no fixed fold. They hang out between the turns of DNA into the water, and they are full of lysine. The first 20 units of H4 have eight plus charges and not one minus. A thread of plus charges next to threads of minus charges: it reaches for the DNA of its own bead and for the bead next door.

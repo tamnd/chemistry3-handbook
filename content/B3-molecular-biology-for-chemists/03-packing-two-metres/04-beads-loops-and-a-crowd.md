@@ -7,7 +7,7 @@ The bead is known to an atom. What comes after it is less well known, and here m
 ## Ten steps of scale {#sec:pkg-ten-steps}
 
 ::: figure fig:pkg-ten-steps {fig=b3-03-ten-steps-of-scale width=1}
-From the pair to the dividing cell. Each picture shows a larger piece than the one before. Under each stands its width, and whether its shape is well known.
+From the pair to the dividing cell. Under each picture stands how many pairs it holds. A green bar: we know the shape to the atom. A brown bar: people have seen it, and it looks different each time.
 :::
 
 ::: definition def:pkg-chromatin (Chromatin) {lean="none: a definition, with nothing to prove"}
