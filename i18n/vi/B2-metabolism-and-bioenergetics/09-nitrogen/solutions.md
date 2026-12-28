@@ -158,7 +158,7 @@ Hãy đi từ protein đến N bằng 16 phần trăm. Một hecta là 10 000 m�
 :::
 
 ::: solution exr:ure-town-and-field
-*(1)* $100\,000 \times 11{,}2$ g $= 1{,}12$ t N. Tính ra urea, đó là $1{,}12 \times 2{,}144 = 2{,}4$ t. *(2)* $1{,}12 \times 365 = 409$ t. *(3)* $409\,000/150 = 2700$ ha, và đó là 27 km², một hình vuông có cạnh khoảng 5 km. *(4)* Trẻ em đang lớn giữ lại một phần, và trên đường đi nhiều N mất vào không khí hay vào sông. Trong nước thải có mầm bệnh, có cả thuốc và kim loại. Làm sạch nó là việc của một nhà máy có người được đào tạo. *(5)* Nó đến từ cây, hoặc từ con vật đã ăn cây. Cây lấy nó từ đất, và đất có nó từ phân bón hoặc từ vi khuẩn lấy N₂ của không khí. Tập F6 kể câu chuyện này.
+*(1)* $100\,000 \times 11{,}2$ g $= 1{,}12$ t N. Tính ra urea, đó là $1{,}12 \times 2{,}144 = 2{,}4$ t. *(2)* $1{,}12 \times 365 = 409$ t. *(3)* $409\,000/150 = 2700$ ha, và đó là 27 km², một hình vuông có cạnh khoảng 5 km. *(4)* Trẻ em đang lớn giữ lại một phần, và trên đường đi nhiều N mất vào không khí hay vào sông. Trong nước thải có cả thuốc và kim loại. Làm sạch nó là việc của một nhà máy có người được đào tạo. *(5)* Nó đến từ cây, hoặc từ con vật đã ăn cây. Cây lấy nó từ đất, và đất có nó từ phân bón hoặc từ vi khuẩn lấy N₂ của không khí. Tập F6 kể câu chuyện này.
 :::
 
 ::: hint exr:ure-before-a-slow-step
