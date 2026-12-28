@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="212.47pt" viewBox="0 0 366.37 212.47">
 <!-- figure m3-12-fingers-between-strangers from figs/M3/m3-12-fingers-between-strangers.py, function fingers; fig:ply-fingers -->
-<metadata id="m3-figure">{"name": "m3-12-fingers-between-strangers", "source": "figs/M3/m3-12-fingers-between-strangers.py", "function": "fingers", "labels": ["fig:ply-fingers"], "sha256": "4e73e3b2bde101cb848d5aa6d5dddf890ec880cbe2566c3c82e9d7c7c511413a", "kind": "drawing", "alt": "Two pictures of the face between glass below and resin above. On the left both just touch, and a thin empty gap opens at one side. On the right a row of small molecules stands between them. Each has a square head that sits on the glass, a short string, and a round head that sits among the chains of the resin."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-fingers-between-strangers", "source": "figs/M3/m3-12-fingers-between-strangers.py", "function": "fingers", "labels": ["fig:ply-fingers"], "sha256": "d285b942774c17dc54516652b16754ba7e613060e965a11d893f832fd880bccc", "kind": "drawing", "alt": "Two pictures of the face between glass below and resin above. On the left both just touch, and a thin empty gap opens at one side. On the right a row of small molecules stands between them. Each has a square head that sits on the glass, a short string, and a round head that sits among the chains of the resin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.87pt" viewBox="0 0 378.1 255.87">
 <!-- figure m3-12-plies-that-cross from figs/M3/m3-12-plies-that-cross.py, function stacks; fig:ply-cross -->
-<metadata id="m3-figure">{"name": "m3-12-plies-that-cross", "source": "figs/M3/m3-12-plies-that-cross.py", "function": "stacks", "labels": ["fig:ply-cross"], "sha256": "3274d0f92dd3cda6ac34c63578511671835063fbeb6c3be11b2236cc689fd52d", "kind": "drawing", "alt": "On the left four sheets one above the other, seen from the side, with threads at 0, 45, 90 and 135 degrees. On the right three closed curves around one point: the modulus of a stack for each direction. All sheets alike: a slim tongue to 210 gigapascals on both sides, and 7 across. Every second sheet crosswise: a star with four arms of 109 and hollows of 19 between them. Each sheet turned by 45 degrees: a circle of 77."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-plies-that-cross", "source": "figs/M3/m3-12-plies-that-cross.py", "function": "stacks", "labels": ["fig:ply-cross"], "sha256": "e1620bd1eb1fe60af4167937344f3790a1937ddc612fc5d0aec2d6a2db1145ca", "kind": "drawing", "alt": "On the left four sheets one above the other, seen from the side, with threads at 0, 45, 90 and 135 degrees. On the right three closed curves around one point: the modulus of a stack for each direction. All sheets alike: a slim tongue to 210 gigapascals on both sides, and 7 across. Every second sheet crosswise: a star with four arms of 109 and hollows of 19 between them. Each sheet turned by 45 degrees: a circle of 77."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure m3-12-lab-between-paper from figs/M3/m3-12-lab-between-paper.py, function sheet; fig:ply-lab-paper -->
-<metadata id="m3-figure">{"name": "m3-12-lab-between-paper", "source": "figs/M3/m3-12-lab-between-paper.py", "function": "sheet", "labels": ["fig:ply-lab-paper"], "sha256": "6852ac2b23674ed7cb1ac4babe58df48b99c8b0e50d02650ac8ffe8311a2e6e9", "kind": "graph", "alt": "An empty sheet with the modulus on the upright axis, from 1 to 200 gigapascals with powers of ten. Six places lie side by side: K1, G1, A1, K2, G2 and A2. In the first one a bar goes from 7.35 to 135. The other five are empty."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-lab-between-paper", "source": "figs/M3/m3-12-lab-between-paper.py", "function": "sheet", "labels": ["fig:ply-lab-paper"], "sha256": "25aed92843761f687a4efe3bcfaf9f09172d6140c546d3c22fc40d25e1d291d2", "kind": "graph", "alt": "An empty sheet with the modulus on the upright axis, from 1 to 200 gigapascals with powers of ten. Six places lie side by side: K1, G1, A1, K2, G2 and A2. In the first one a bar goes from 7.35 to 135. The other five are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

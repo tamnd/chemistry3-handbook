@@ -147,7 +147,7 @@ Take care with the powers of ten: 68 GPa is 68,000 MPa.
 ::: hint exr:ply-half-angle
 Half of the modulus means twice the value of $1/E$. So look for the angle at which the right side is $2/210$.
 
-Try 5, 10 and 9 degrees, and write down each of the three terms by itself.
+Begin with 5 and 20 degrees, close in, and write down each of the three terms by itself.
 :::
 
 ::: solution exr:ply-half-angle

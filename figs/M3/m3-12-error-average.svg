@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.61pt" height="226.87pt" viewBox="0 0 356.61 226.87">
 <!-- figure m3-12-error-average from figs/M3/m3-12-error-average.py, function mean; fig:ply-error-average -->
-<metadata id="m3-figure">{"name": "m3-12-error-average", "source": "figs/M3/m3-12-error-average.py", "function": "mean", "labels": ["fig:ply-error-average"], "sha256": "0df5c6c85af7eb36d5d681b384a9a7977bd4befff1f8608a28708b48b93c4eec", "kind": "graph", "alt": "The modulus against the share of the volume, for threads of 223 gigapascals in a resin of 3. The upper limit is a straight line, and it is the mean. The lower limit stays near the bottom up to a share of 0.8 and then climbs steeply. A dot at 0.60 and 135 lies on the upper line. A dot at 0.60 and 10 lies next to the lower line. A dot at 0.50 and 70 lies between them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-error-average", "source": "figs/M3/m3-12-error-average.py", "function": "mean", "labels": ["fig:ply-error-average"], "sha256": "0fd9f1e4a3ea75acdf1062ebce9aa570b26a5339922a64baa0e4df4cd0b61ed4", "kind": "graph", "alt": "The modulus against the share of the volume, for threads of 223 gigapascals in a resin of 3. The upper limit is a straight line, and it is the mean. The lower limit stays near the bottom up to a share of 0.8 and then climbs steeply. A dot at 0.60 and 135 lies on the upper line. A dot at 0.60 and 10 lies next to the lower line. A dot at 0.50 and 70 lies between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

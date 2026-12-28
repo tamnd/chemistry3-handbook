@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-12-check-weak-direction from figs/M3/m3-12-check-weak-direction.py, function three; fig:ply-check-weak -->
-<metadata id="m3-figure">{"name": "m3-12-check-weak-direction", "source": "figs/M3/m3-12-check-weak-direction.py", "function": "three", "labels": ["fig:ply-check-weak"], "sha256": "6d3d0af0bdd8cee638cdc690d9573cf497fd1f83a70be2f8775855e89cecb8a1", "kind": "drawing", "alt": "Three flat pieces of wood with level lines of grain. A: pulled left and right, along the grain. B: pulled up and down, straight across the grain. C: seen from the side, it lies on two supports and is pressed down in the middle, and the grain runs from one support to the other."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-check-weak-direction", "source": "figs/M3/m3-12-check-weak-direction.py", "function": "three", "labels": ["fig:ply-check-weak"], "sha256": "7cfb101af7b904dc6eaf18e158046bc4e9ae86affd5945dfa3a369b727f806f8", "kind": "drawing", "alt": "Three flat pieces of wood with level lines of grain. A: pulled left and right, along the grain. B: pulled up and down, straight across the grain. C: seen from the side, it lies on two supports and is pressed down in the middle, and the grain runs from one support to the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.13pt" height="248.47pt" viewBox="0 0 369.13 248.47">
 <!-- figure m3-12-problem-broken-face from figs/M3/m3-12-problem-broken-face.py, function faces; fig:ply-problem-face -->
-<metadata id="m3-figure">{"name": "m3-12-problem-broken-face", "source": "figs/M3/m3-12-problem-broken-face.py", "function": "faces", "labels": ["fig:ply-problem-face"], "sha256": "876436b0853e2e5e60ccdc55eece784b2da1c8e56d42665d4a8b710c1508b0a8", "kind": "drawing", "alt": "Three broken parts, A, B and C, each from the side and from above. A: long clean threads stand out, there are deep holes, and small bubbles sit beside the threads. B: short threads stand out, and there are a few holes. C: all threads end in the face, and there is no hole."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-problem-broken-face", "source": "figs/M3/m3-12-problem-broken-face.py", "function": "faces", "labels": ["fig:ply-problem-face"], "sha256": "baf6b97f5f741087c8561144b3e75ea0d8e566472f7e92ff150d85630eb4d1d1", "kind": "drawing", "alt": "Three broken parts, A, B and C, each from the side and from above. A: long clean threads stand out, there are deep holes, and small bubbles sit beside the threads. B: short threads stand out, and there are a few holes. C: all threads end in the face, and there is no hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

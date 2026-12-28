@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure m3-12-summary-composites from figs/M3/m3-12-summary-composites.py, function cards; fig:ply-summary -->
-<metadata id="m3-figure">{"name": "m3-12-summary-composites", "source": "figs/M3/m3-12-summary-composites.py", "function": "cards", "labels": ["fig:ply-summary"], "sha256": "aef1d033bc057bfa31330549c527fb41e635c8bea242d69fc214e6711f546f46", "kind": "drawing", "alt": "Four cards. A pair: a cut through resin with round threads, one carries and one holds. Two limits: the modulus against the share of the volume, with a straight upper and a hollow lower line. The face: the load enters a thread through its side, and the stress climbs from the end. The crack: threads hold the two sides together behind the tip."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-summary-composites", "source": "figs/M3/m3-12-summary-composites.py", "function": "cards", "labels": ["fig:ply-summary"], "sha256": "53504ad32f8f81151a6588e5f62eec522ac3a8c8177c0a7a8a7cea559db721aa", "kind": "drawing", "alt": "Four cards. A pair: a cut through resin with round threads, one carries and one holds. Two limits: the modulus against the share of the volume, with a straight upper and a hollow lower line. The face: the load enters a thread through its side, and the stress climbs from the end. The crack: threads hold the two sides together behind the tip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

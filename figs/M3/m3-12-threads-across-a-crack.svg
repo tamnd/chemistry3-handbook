@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure m3-12-threads-across-a-crack from figs/M3/m3-12-threads-across-a-crack.py, function across; fig:ply-bridge -->
-<metadata id="m3-figure">{"name": "m3-12-threads-across-a-crack", "source": "figs/M3/m3-12-threads-across-a-crack.py", "function": "across", "labels": ["fig:ply-bridge"], "sha256": "522639a93254043d10b8f9b8df05b0fb31de2d439fedc1dc0d5e6e1ea366327d", "kind": "drawing", "alt": "A block of resin with upright threads. A crack has come from the left, wide open there and closed at its tip on the right. Near the tip the threads still cross the crack and pull its faces together. Far on the left the threads are drawn out of their holes and hold nothing. On the right of the tip the threads are whole."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-threads-across-a-crack", "source": "figs/M3/m3-12-threads-across-a-crack.py", "function": "across", "labels": ["fig:ply-bridge"], "sha256": "893cad5da48d456d24bc2611d175d43c3c15243f296df160d5a7ff19ec3c41cf", "kind": "drawing", "alt": "A block of resin with upright threads. A crack has come from the left, wide open there and closed at its tip on the right. Near the tip the threads still cross the crack and pull its faces together. Far on the left the threads are drawn out of their holes and hold nothing. On the right of the tip the threads are whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

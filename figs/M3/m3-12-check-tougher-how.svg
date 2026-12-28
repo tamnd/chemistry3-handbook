@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m3-12-check-tougher-how from figs/M3/m3-12-check-tougher-how.py, function tougher; fig:ply-check-tougher -->
-<metadata id="m3-figure">{"name": "m3-12-check-tougher-how", "source": "figs/M3/m3-12-check-tougher-how.py", "function": "tougher", "labels": ["fig:ply-check-tougher"], "sha256": "da589c79388608f82ca87a5008eaba96426a191d1dde4cebbf32a247df26b9a8", "kind": "drawing", "alt": "Three small stacks of two sheets with level threads. Way 1: stiffer threads, drawn darker and with nothing else changed. Way 2: a few short threads stand upright between the two sheets. Way 3: each thread has a thin coat that lets it slip."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-check-tougher-how", "source": "figs/M3/m3-12-check-tougher-how.py", "function": "tougher", "labels": ["fig:ply-check-tougher"], "sha256": "317c96af68ea4088aca97a08a3be51e0b90f76e07d6006cad8cafd3ad9aa9117", "kind": "drawing", "alt": "Three small stacks of two sheets with level threads. Way 1: stiffer threads, drawn darker and with nothing else changed. Way 2: a few short threads stand upright between the two sheets. Way 3: each thread has a thin coat that lets it slip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
