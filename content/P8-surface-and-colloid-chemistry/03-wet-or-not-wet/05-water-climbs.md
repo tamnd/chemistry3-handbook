@@ -52,7 +52,7 @@ A tube could lift water 30 cm, but it is cut off at 10 cm. Does water run out at
 
 The tallest Douglas fir that was found alive is 100 m high, and older reports go up to 127 m [@domec2008]. Can water climb there by itself?
 
-Look at the pipes first. In 139 trees of one kind, the horseradish tree, the water pipes at the foot of the trunk were 108 µm wide on average, and those at the tips 64 µm [@echeverria2019]. Put their radii into @eq:wtn-rise. The wide ones lift water 27 cm, the narrow ones 47 cm. A tree that worked like a straw would be as high as your knee.
+Look at the pipes first. In 139 trees of one kind, the horseradish tree, the water pipes at the foot of the trunk were 108 µm wide on average, and those at the tips 64 µm [@echeverria2019]. Put their radii into @eq:wtn-rise. The wide ones lift water 28 cm, the narrow ones 46 cm. A tree that worked like a straw would be as high as your knee.
 
 ::: figure fig:wtn-tree-is-no-straw {fig=p8-03-tree-is-no-straw width=1}
 Where the narrow place is. The pipes in the trunk are wide and full of water. The surface of the water is bent only in the walls of the cells of the leaf, where the gaps are a thousand times narrower.
