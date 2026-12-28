@@ -30,7 +30,7 @@ A word of care about such lists. One page has 94 million tonnes for 2021, and an
 
 ## The ratio decides {#sec:rfm-ratio}
 
-Methanol has the formula $\ce{CH3OH}$. Count its atoms, and you see what it wants:
+Methanol has the formula $\ce{CH3OH}$. Count its atoms, and you see what it needs:
 $$ \ce{CO + 2 H2 -> CH3OH} . $$ {#eq:rfm-methanol}
 Two hydrogen for one carbon monoxide, so the ratio is 2. If the gas has the ratio 3, a third of the hydrogen finds no partner. If it has the ratio 1, half of the carbon monoxide is left over.
 
@@ -38,7 +38,7 @@ Two hydrogen for one carbon monoxide, so the ratio is 2. If the gas has the rati
 A ruler for the ratio. Above it stands what a product needs, and below it what a reaction gives.
 :::
 
-@fig:rfm-ratio-ruler has other customers. Aldehydes, the start of many plastics and detergents, take one to one. Long chains for wax and diesel need a little more than two, one $\ce{CH2}$ after the other and two hydrogen atoms more for the ends. Ammonia wants *no* carbon monoxide at all, because this gas ruins its catalyst.
+@fig:rfm-ratio-ruler has other customers. Aldehydes, the start of many plastics and detergents, take one to one. Long chains for wax and diesel need a little more than two, one $\ce{CH2}$ after the other and two hydrogen atoms more for the ends. For ammonia there must be *no* carbon monoxide at all, because this gas ruins its catalyst.
 
 Below the ruler stand the sources. You find each of these ratios by counting:
 $$ \begin{aligned} \ce{C + H2O &-> CO + H2} && \text{ratio 1} \\ \ce{CH4 + CO2 &-> 2 CO + 2 H2} && \text{ratio 1} \\ \ce{2 CH4 + O2 &-> 2 CO + 4 H2} && \text{ratio 2} \\ \ce{CH4 + H2O &-> CO + 3 H2} && \text{ratio 3} \end{aligned} $$ {#eq:rfm-four-ways}

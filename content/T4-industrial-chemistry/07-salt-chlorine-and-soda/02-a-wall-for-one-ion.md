@@ -65,7 +65,7 @@ And the wall has an enemy. Calcium ions have a double plus. They sit down on the
 ::: check chk:brn-who-passes (Who gets through?)
 Five visitors stand at the left side of the membrane: $\ce{Na+}$, $\ce{K+}$, $\ce{Cl-}$, $\ce{Ca^2+}$ and a molecule of sugar in water.
 
-1. Which of them does the wall like to let in, and which not? Give the reason with one word for each.
+1. Which of them does the wall let in, and which not? Give the reason with one word for each.
 2. One of them gets in and causes harm. Which one, and why?
 3. Someone pulls the wires off the cell. Do sodium ions still cross in large numbers? Why?
 :::

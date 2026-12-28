@@ -42,7 +42,7 @@ chbFigure("swap-two-corners", (function () {
       });
       function say(x, y, words, colour) { out.push('<text class="lab" x="' + x + '" y="' + y + '" text-anchor="middle" style="font-size:14px' + (colour ? ";" + ink("fill", colour) : "") + '">' + words + "</text>"); }
       say(104, 238, vi ? "dạng đầu" : "first form", HAND[1]);
-      say(336, 238, m.say === "mirror" ? (vi ? "dạng trong gương" : "mirror form") : (vi ? "dạng đầu" : "first form"), HAND[m.say === "mirror" ? -1 : 1]);
+      say(336, 238, m.say === "mirror" ? (vi ? "dạng gương" : "mirror form") : (vi ? "dạng đầu" : "first form"), HAND[m.say === "mirror" ? -1 : 1]);
       [v.one, v.two].forEach(function (n, k) { if (n) say(220, 92 + 24 * k, PAIRS[n][0] + " ↔ " + PAIRS[n][1]); });
       return out.join("");
     },

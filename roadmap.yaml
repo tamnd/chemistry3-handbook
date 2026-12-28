@@ -1443,7 +1443,7 @@ volumes:
     shelf: O
     level: undergraduate
     year: 3
-    budget: 440
+    budget: 686
     prerequisites: [O2, P4]
     math3: []
     phys3: []

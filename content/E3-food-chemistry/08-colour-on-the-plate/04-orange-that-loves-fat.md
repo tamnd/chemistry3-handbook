@@ -27,7 +27,7 @@ The place of the band against the number of double bonds in the row, measured [@
 
 *Solution.* From six to eleven double bonds the band moves by $451 - 369 = \qty{82}{nm}$, so by about 16 nm for each double bond. From 369 nm there are 31 nm to go. This is $31/16 = 1.9$. So a chain with eight double bonds has the middle of its band at the edge of the visible light.
 
-*Check.* A band has a width. The band of a chain with seven double bonds already reaches into the violet with its flank, and such a substance looks pale yellow. So the answer is seven to eight. The steps get smaller as the row grows, 44 nm from four to five and 16 nm for each later one. A chain with 20 double bonds would not be blue.
+*Check.* A band has a width. The band of a chain with seven double bonds already reaches into the violet with its flank, and such a substance looks pale yellow. So the answer is seven to eight. The steps get smaller as the row grows: 44 nm from four to five, 23 nm from five to six, and then about 16 nm each. A chain with 20 double bonds would not be blue.
 :::
 
 ## Fat takes it, water does not {#sec:rgo-fat-takes-it}

@@ -34,7 +34,7 @@ The right side of @fig:rgo-colour-left is the reason why chemists like the logar
 
 The same paper has four half-lives for the same powder: 39.1 h at 50 °C, 4.27 h at 70 °C, 2.22 h at 90 °C, and 3.43 h at 121 °C [@ali2026]. Go through them one after the other.
 
-From 50 °C to 70 °C the loss gets 9.1 times as fast. That is a factor of 3.0 for each 10 °C. From 70 °C to 90 °C it gets only 1.9 times as fast, a factor of 1.4 for each 10 °C. And from 90 °C to 121 °C it gets *slower*. No reaction that we have met so far does that.
+From 50 °C to 70 °C the loss gets 9.2 times as fast. That is a factor of 3.0 for each 10 °C. From 70 °C to 90 °C it gets only 1.9 times as fast, a factor of 1.4 for each 10 °C. And from 90 °C to 121 °C it gets *slower*. No reaction that we have met so far does that.
 
 What went wrong? Perhaps nothing in the measurement. The tests did not all last the same time. The one at 121 °C ended after one hour, when 82 percent was still there. A half-life from such a test is an extrapolation. It says how long it would take if things went on as in the first hour. And the test at 50 °C ran for 72 hours. At the end 14 percent was left, and @eq:rgo-left gives 28 percent for the half-life in the table. So the loss got faster with time there, or it was not of first order.
 
@@ -59,7 +59,7 @@ So for a real food the question has three parts, and they are the rule of this b
 | cabbage water is blue | alkali, or a metal | which of the two |
 | a drink is pale | time, light, warmth, or the wrong pH | how many vitamins it has |
 
-The third line needs a word. In minced beef from a pack with much oxygen, the iron is ready to go brown, and it can do so in the pan before the meat has reached the temperature that kills germs [@carpenter2024]. It looks done and is not. So a colour cannot replace a thermometer. The other way round, meat can be safe and still pink. In neither direction does the eye know.
+The third line needs a word. In minced beef from a pack with much oxygen, the iron is ready to go brown, and it can do so in the pan before the meat has reached the temperature that kills germs [@carpenter2024]. It looks done and is not. So a colour cannot replace a thermometer. The other way round, meat can have reached that temperature and still be pink. In neither direction does the eye know.
 
 ::: check chk:how-long-does-a-colour-last
 1. A colour has a half-life of 6 weeks. How much is left after 12 weeks, and how much after 3 weeks?

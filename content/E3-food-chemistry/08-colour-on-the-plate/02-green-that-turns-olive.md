@@ -38,15 +38,17 @@ Where does the acid come from? From the bean itself. A living cell keeps its aci
 
 ## How fast? {#sec:rgo-how-fast-olive}
 
-The loss is of first order in the pigment. In each minute the same share of what is left goes. For a green puree of coriander leaves a review gives constants that we use as a model for a green vegetable. At 100 °C they are 0.023 per minute at pH 4.5 and 0.0042 per minute at pH 5.5 [@aamir2013]. The second one is our own computation, from the constants at 105 °C to 145 °C.
+The loss is of first order in the pigment. In each minute the same share of what is left goes. For beans a review names two measured values. After one minute in water at 100 °C green beans had kept 94.4 percent of their chlorophyll, and after five minutes 75.5 percent [@aamir2013]. Both give nearly the same constant, 0.058 and 0.056 per minute. So the green of a bean has a half-life of about 12 minutes in boiling water.
+
+And the acid? For a green puree of coriander leaves the same review gives constants at different pH. At 100 °C they are 0.023 per minute at pH 4.5 and 0.0042 per minute at pH 5.5 [@aamir2013]. The second one is our own computation, from the constants at 105 °C to 145 °C.
 
 One unit of pH is ten times as many hydrogen ions, and here it gives about 5.5 times the speed. That is a strong effect, and it is less than the ten times that a simple step with one hydrogen ion would give.
 
 ::: figure fig:rgo-beans {fig=e3-08-beans-against-time width=1}
-The share of green that is left at 100 °C, computed with two published constants for coriander puree [@aamir2013]. It is a model for a pot of beans, and no measurement on beans.
+The share of green that is left at 100 °C. The two dots are measured on beans, and the dashed line carries them on. The other lines are computed with published constants for coriander puree [@aamir2013].
 :::
 
-Read @fig:rgo-beans from left to right. After 5 minutes the two pots differ by a few percent, and no eye sees it. After 30 minutes half of the green is gone at pH 4.5, and an eighth of it at pH 5.5. So the short time is the best protection. A bean that is tender after 6 minutes has no reason to be there for 20.
+Read @fig:rgo-beans from left to right. After 5 minutes three quarters of the green of the beans is left. If the line goes on in the same way, less than a fifth is left after 30 minutes, and the beans are olive. The puree is much slower. After 30 minutes half of its green is gone at pH 4.5, and an eighth of it at pH 5.5. So take from the puree only what the *acid* does, and take the *time* from the beans. Why the beans lose their green so much faster than the puree, the review does not say. For both, the short time is the best protection. A bean that is tender after 6 minutes has no reason to be there for 20.
 
 Above pH 5.5 the review shows no clear further gain. So do not carry the line of the model on to pH 8. There is an old kitchen trick with baking soda in the water. It does keep beans green, for it takes away the hydrogen ions. But the alkaline water also breaks the pectin that holds the cells together, and the beans become soft and slimy. How much soda, how long and how warm decides about both, and we have no good numbers for that. Take it as a piece of chemistry, and not as advice.
 

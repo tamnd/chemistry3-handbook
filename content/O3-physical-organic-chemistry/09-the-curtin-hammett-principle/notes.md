@@ -30,7 +30,7 @@ The common objection "but the rare shape would be used up" is worth ten minutes 
 
 ## Where it goes
 
-Volume O5 has catalysts that choose, and Volume A2 has the spectra in which two peaks melt. In Chapter 12 a pocket of an enzyme meets the trap of a deep valley again. Chapter 13 has a case in which even the heights of the passes do not decide, because the molecules do not stay long enough in the valley between them.
+Volume O9 has catalysts that choose, and Volume A2 has the spectra in which two peaks melt. In Chapter 12 a pocket of an enzyme meets the trap of a deep valley again. Chapter 13 has a case in which even the heights of the passes do not decide, because the molecules do not stay long enough in the valley between them.
 
 ## Other books
 
