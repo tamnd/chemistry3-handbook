@@ -10137,6 +10137,16 @@ entries:
     home: T4
     source: choice of this project
     note: "the furnace and the plant around it. No textbook was opened for this term yet"
+  - en: reformer
+    vi: lò reforming
+    home: T4
+    source: choice of this project
+    note: "the furnace with the tubes; the process is reforming hơi nước. No textbook was opened for this term yet"
+  - en: steam to carbon ratio
+    vi: tỉ lệ hơi nước trên carbon
+    home: T4
+    source: choice of this project
+    note: "moles of steam for one mole of carbon in the feed, S/C. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2

@@ -51,7 +51,7 @@ Why not only the cool bed? Copper works at 200 °C, and it suffers when it gets 
 *The rise.* $13{,}600 / 191 = 71$ K. So the gas leaves at 421 °C.
 
 *Is it at rest?* Now there is $0.311 + 0.356 = 0.667$ mol of carbon dioxide, $2.717 + 0.356 = 3.073$ mol of hydrogen, and $1.887 - 0.356 = 1.531$ mol of steam. The volume and the pressure cancel, so moles are enough:
-$$ \frac{0.667 \times 3.073}{0.135 \times 1.531} = 9.9 . $$
+$$ \frac{\qty{0.667}{} \times \qty{3.073}{}}{\qty{0.135}{} \times \qty{1.531}{}} = \qty{9.9}{} . $$
 At 421 °C the constant is 9.9. It fits.
 
 *Look back.* Rise and equilibrium belong together. More reaction means more heat, and more heat means less reaction. The bed finds the one temperature where both agree.

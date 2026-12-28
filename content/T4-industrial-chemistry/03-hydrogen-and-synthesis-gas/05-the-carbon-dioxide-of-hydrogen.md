@@ -25,9 +25,9 @@ So first the gas goes over zinc oxide. The solid takes the sulfur and gives wate
 ## Carbon from the equation, carbon from the fire {#sec:rfm-two-carbons}
 
 Reforming and shift together make one short equation:
-$$ \ce{CH4 + 2 H2O -> CO2 + 4 H2} , \qquad \Delta H^\circ = +206.1 - 41.2 = \qty{+164.9}{kJ/mol} . $$ {#eq:rfm-sum-of-both}
+$$ \ce{CH4 + 2 H2O -> CO2 + 4 H2} , \qquad \Delta H^\circ = +\qty{206.1}{} - \qty{41.2}{} = \qty{+164.9}{kJ/mol} . $$ {#eq:rfm-sum-of-both}
 For 4 mol of hydrogen, 8.064 g, there is 1 mol of carbon dioxide, 44.01 g. So for one tonne
-$$ \frac{44.01}{8.064} = 5.46 \ \text{t of carbon dioxide}. $$
+$$ \frac{\qty{44.01}{}}{\qty{8.064}{}} = \qty{5.46}{} \ \text{t of carbon dioxide}. $$
 This is the number from the first page. No engineer can make it smaller, as long as methane is the source. It stands in the equation.
 
 But the equation also needs heat, and in a usual plant this heat comes from burning methane.
