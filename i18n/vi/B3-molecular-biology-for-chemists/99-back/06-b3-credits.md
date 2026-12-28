@@ -69,7 +69,7 @@ Mỗi bộ nằm trong `data/B3`, kèm một chương trình nhỏ để lấy h
 
 Có một bảng không phải là đo được, và trang của nó nói rõ như thế. Trong `two-labels`, sáu số đếm là tự đặt ra: một chương trình làm ra chúng từ các tỉ lệ của bài báo, cộng thêm độ phân tán do ngẫu nhiên.
 
-Với `bands-of-1958` và `cold-and-warm`, chúng tôi không tìm được giấy phép tự do nào. Vì vậy hai thư mục này chỉ có vài con số lẻ, không có bảng, hình hay câu văn nào của bài báo.
+Với `bands-of-1958` và `cold-and-warm`, chúng tôi không tìm được giấy phép tự do nào. Vì vậy hai thư mục này chỉ có từng con số riêng, không có bảng, hình hay câu văn nào của bài báo.
 
 Chúng tôi mang ơn những con người này. Gregory Boggy và Peter Woolf cho in ánh sáng của từng ống sau từng chu kì, chứ không chỉ in kết quả. Nhờ vậy ở Chương 12 chính bạn tìm được chỗ một đường cong vượt vạch. Manuel Razo-Mejia và các đồng nghiệp đưa những tỉ lệ mình đo được cho mọi người, nên Chương 10 đặt được một tổng theo các trạng thái bên cạnh chúng. Còn một phòng thí nghiệm đã đưa một lần chạy thử đơn giản với phage lambda vào một kho lưu trữ công khai, nên ở Chương 13 chúng ta đếm được những lỗi có thật.
 

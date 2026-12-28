@@ -16,9 +16,9 @@ Sáu trạm. Hãy chép lại các ô và điền dần vào năm dòng trống 
 
 ## Văn bản {#sec:b3-milestone-text}
 
-Đây là văn bản chuẩn của gen, trên mạch có cùng các chữ với lời nhắn [@ensemblinsulin2026]. Gen nằm trên nhiễm sắc thể 11 và ở đó chạy ngược chiều đánh số của nhiễm sắc thể. Với chúng ta, chữ đầu tiên là chữ số 1. Những khoảng trống sau mỗi mười chữ chỉ để cho dễ nhìn.
+Đây là văn bản chuẩn của gen, trên mạch có cùng các chữ với lời nhắn [@ensemblinsulin2026]. Gen nằm trên nhiễm sắc thể 11 và ở đó chạy ngược chiều đánh số của nhiễm sắc thể. Với chúng ta, chữ đầu tiên là chữ thứ 1. Những khoảng trống sau mỗi mười chữ chỉ để cho dễ nhìn.
 
-| Chữ số | Văn bản |
+| Chữ thứ | Văn bản |
 | ---: | --- |
 | 1 | AGCCCTCCAG GACAGGCTGC ATCAGAAGAG GCCATCAAGC AGGTCTGTTC |
 | 51 | CAAGGGCCTT TGCGTCAGGT GGGCTCAGGA TTCCAGGGTG GCTGGACCCC |
