@@ -81,7 +81,7 @@ There is one more condition, and it is about energy. The taker's triplet must no
 Now put this to work. Many molecules take no visible light at all, or they take it and never become triplets. Give them a helper. The helper takes the photon, turns into a triplet and hands it on.
 
 ::: definition def:rul-photosensitizer (Photosensitizer)
-A **photosensitizer** is a substance that takes light and brings about a change in *another* molecule, and that comes out of it unchanged. Often it does this by way of its triplet.
+A **photosensitizer** is a substance that takes light and brings about a change in *another* molecule, and that comes out of it unchanged. Often it does this by way of its triplet [@wikipediaphotosensitizer2026].
 :::
 
 It is a catalyst that eats light. After the exchange it is back in its lowest state and can take the next photon. In a yield it stands with its photons under the line, and the event above the line belongs to the partner.
