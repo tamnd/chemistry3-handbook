@@ -14,7 +14,7 @@ The masses are known with many digits, from the paths of ions in electric and ma
 | neutron | 1.00866492 |
 | helium-4, the whole atom | 4.00260325 |
 
-Two hydrogen atoms and two neutrons have together $2 \times 1.00782503 + 2 \times 1.00866492 = 4.03297990$ u. The helium atom has 0.030377 u less. That is 0.76 percent. One gram of helium lacks 7.6 mg, and a school balance would show this if you could weigh the parts first.
+Two hydrogen atoms and two neutrons have together $2 \times 1.00782503 + 2 \times 1.00866492 = 4.03297990$ u. The helium atom has 0.030377 u less. That is 0.76 percent of its own mass. One gram of helium lacks 7.6 mg, and a school balance would show this if you could weigh the parts first.
 
 ::: figure fig:nls-missing-mass {fig=p10-02-the-missing-mass width=1}
 On the left pan the parts, on the right pan one helium atom. The electrons are the same on both sides. The scale is a thought: single atoms are weighed by their paths, not on a pan.
@@ -49,7 +49,7 @@ A binding energy is a *debt*, not a store. A nucleus with a large binding energy
 
 *A second way.* The nucleus of heavy hydrogen, hydrogen-2, has a binding energy of 2.22 MeV. Two of them hold 4.45 MeV. If they join to helium, the masses say that 23.85 MeV come out. The sum is 28.30 MeV again.
 
-*Look back.* To take helium apart costs seven times as much for each particle as to take apart hydrogen-2 (1.11 MeV). *Keep this large number in mind.* It explains in @sec:nls-price-list why helium can leave a heavy nucleus.
+*Look back.* To take helium apart costs more than six times as much for each particle as to take apart hydrogen-2 (1.11 MeV). *Keep this large number in mind.* It explains in @sec:nls-price-list why helium can leave a heavy nucleus.
 :::
 
 ## The curve {#sec:nls-curve}

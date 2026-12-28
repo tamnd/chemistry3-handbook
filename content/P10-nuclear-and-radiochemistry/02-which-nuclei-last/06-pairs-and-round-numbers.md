@@ -83,7 +83,7 @@ A **magic number** is a number of protons or of neutrons with which a shell of t
 
 An encyclopedia says that the word came from Eugene Wigner. Maria Goeppert Mayer explained them with shells in the years around 1949 and developed the model with Hans Jensen. All three shared the Nobel Prize in Physics of 1963 [@wikipediamagicnumber2026]. The numbers differ from those of the electron shells, for the force and the well are different.
 
-Some nuclides have two round numbers: helium-4 (2 and 2), oxygen-16 (8 and 8), calcium-40 (20 and 20), calcium-48 (20 and 28) and lead-208 (82 and 126). Helium is the peak of the curve, and lead is the last black square. Polonium-210 has 126 neutrons too. A line through twelve other alpha emitters gives it a half-life of about a day. It has 138 days.
+Some nuclides have two round numbers: helium-4 (2 and 2), oxygen-16 (8 and 8), calcium-40 (20 and 20), calcium-48 (20 and 28) and lead-208 (82 and 126). Helium is the peak of the curve, and lead is the last black square. Polonium-210 has 126 neutrons too. Twelve other nuclides of polonium with an even number of neutrons throw out helium as their first way. A straight line through these twelve (the logarithm of the half-life against the energy) gives polonium-210 a half-life of about four days. It has 138 days.
 
 ## How good is the rule of pairs? {#sec:nls-rule-tested}
 

@@ -12,7 +12,7 @@ The chapter in four pictures: the map with its band, the curve with its top, the
 - *Two forces.* The strong force holds neighbours only. The electric push reaches every proton (@sec:nls-two-forces).
 - *Two ladders.* Protons and neutrons fill their levels apart from each other, so a crowd of one kind sits high (@sec:nls-spacers).
 - *The band bends.* The push lifts the ladder of the protons. From 1.0 neutrons for each proton the band goes to 1.54 in lead (@sec:nls-band-bends).
-- *The missing mass is the glue.* A nucleus is lighter than its parts, by 0.76 percent in helium (@law:nls-binding).
+- *The missing mass is the glue.* A nucleus is lighter than its parts, in helium by 0.76 percent of its own mass (@law:nls-binding).
 - *The curve has a top.* It is nickel-62 with 8.795 MeV for each particle. Small nuclei can join, and the largest ones can split (@sec:nls-join-split).
 - *Isobars form a valley.* β⁻ comes down from the right side. A positron or a captured electron leads down from the left side (@sec:nls-parabola, @sec:nls-other-side).
 - *Unstable is not broken.* A lower place can be reached, and that is all (@sec:nls-not-broken).
