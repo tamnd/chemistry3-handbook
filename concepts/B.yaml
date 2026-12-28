@@ -617,7 +617,7 @@
     vi: tác dụng của insulin
   forms:
     en: [actions of insulin]
-  home: B2/14-the-whole-body
+  home: B2/14-the-whole-body/02-after-a-meal
   prerequisites: [gluconeogenesis]
 
 - id: gene

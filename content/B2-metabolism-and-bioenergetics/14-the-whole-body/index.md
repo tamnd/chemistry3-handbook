@@ -10,7 +10,7 @@ There is little sugar in your blood. If you could pick all the glucose out of it
 
 Your brain burns glucose day and night, about 5 g in an hour. So the spoon should be empty after an hour. But you sleep for eight hours and eat nothing. In the morning the blood holds nearly as much glucose as in the evening, and you wake up and know your name.
 
-Look at a real night. Volunteers wore a small instrument that measured their glucose every five minutes. In one of the curves the level at six in the morning is within 5 percent of the level after midnight [@hall2018]. After breakfast it goes up by three quarters, and two hours later it is down again.
+Look at a real night. Volunteers wore a small instrument that measured their glucose every five minutes. In one of the curves the level at six in the morning is within 5 percent of the level after midnight [@hall2018]. After seven it goes up by half within an hour, and one more hour later it is down again.
 
 Somebody fills the spoon while you sleep. Who? And how does he know how much?
 
