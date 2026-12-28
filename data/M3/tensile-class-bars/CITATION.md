@@ -27,6 +27,6 @@ The readings after the bar was in two are left out: a curve ends two readings be
 ## Uncertainty
 
 - **The modulus is not a value of the metal.** The slope of one curve changes with the range that you fit. For the first bar of steel 4130 it is 199 GPa between 2 and 15 percent of the largest load, and 327 GPa between 30 and 45 percent. Two bars of the same name differ by up to 70 percent.
-- **Strength and yield.** Bars of the same name differ by up to 14 percent in strength and 25 percent in yield. The sheets give no error of a reading.
+- **Strength and yield.** Bars of the same name differ by up to 25 percent in strength and 29 percent in yield, both in the two bars of copper. The sheets give no error of a reading.
 - **The end of the curve.** The gauge sees only the piece on which it sits. In the two bars of steel 1018 it ends near 3 percent, while the marks moved apart by 13 and 14 percent. That the neck formed outside the gauge is our own guess.
 - Our own values are computed from all readings. The extract is thinner, and with it the modulus, the yield and the areas change by less than one unit of the last digit that the book prints.
