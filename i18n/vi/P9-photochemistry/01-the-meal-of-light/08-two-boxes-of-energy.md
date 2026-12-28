@@ -21,7 +21,7 @@ Hãy đọc phần này trước. Bài thực hành chỉ dùng giấy và kéo.
 - **Ô giấy nhỏ:** đếm chúng trước và sau bài thực hành. Chúng có thể làm trẻ nhỏ bị hóc.
 - **Mắt:** không cần kính bảo hộ, vì ở đây chỉ cắt giấy và không có gì bắn ra.
 - **Không dùng gì khác:** bạn không cần đèn, không cần lửa và không cần chất lỏng nào.
-- **Bỏ đi:** giấy vào chỗ thu gom giấy để tái chế. Rồi bạn rửa tay.
+- **Vứt bỏ:** giấy vào chỗ thu gom giấy để tái chế. Rồi bạn rửa tay.
 - **Nếu có chuyện không ổn:** rửa một vết cắt nhỏ bằng nước sạch và băng lại. Khi có người bị hóc hoặc không thở được, hãy gọi số cấp cứu ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số ấy vào đây trước khi bắt đầu: ______.
 :::
 
