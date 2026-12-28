@@ -65,10 +65,6 @@ The heights of the four rows. Light lifts the whole flask by 2.10 V. The two jum
 
 The photon lends 2.10 V. The two jumps spend 0.60 V, and this becomes heat. The rest, 1.50 V, sits in the two products. The photon pays *once*, on the way up. All the other steps run by themselves.
 
-::: figure fig:lgt-with-without {fig=p9-13-with-and-without-light width=1}
-The same change from the left to the right. Without light it climbs by 1.50 V. With the catalyst and a photon the way leads over two steps down.
-:::
-
 But A⁻ and D⁺ stand 1.50 V above the start. If they meet, the electron goes home, and the photon has warmed the flask. This is the way back of @sec:nap-way-back. A chemist needs an A⁻ that does not wait. It must fall apart in a moment, for example into a radical and a small ion. Then nobody is there to take the electron back, and the radical goes on to make a new bond. *The art of the field is to choose partners that burn the bridge behind them.*
 
 ::: figure fig:lgt-check-pays {fig=p9-13-check-where-it-pays width=1}
@@ -98,6 +94,6 @@ And what is the gain? Think before you answer. The catalyst goes around thousand
 
 The first reaction of this kind that a recent history names is from 1978, by the group of Richard Kellogg. Light and a dye took a sulfur group off a salt. In 1981 a group around Chyongjin Pac used the ruthenium complex to put hydrogen on a double bond. For almost thirty years there were only single papers of this sort [@akita2025].
 
-Then the field woke up. In 2008 David Nicewicz and David MacMillan let the ruthenium complex work side by side with a small organic catalyst. Together they joined a carbon group to the neighbour carbon of an aldehyde, and mostly one of the two mirror forms came out [@nicewicz2008]. From about 2010 on the number of papers grew steeply [@akita2025]. Nothing in the complex had changed since 1978. What had changed was the question that people asked of it.
+Then the field woke up. In 2008 David Nicewicz and David MacMillan let the ruthenium complex work side by side with a small organic catalyst. Together they joined a carbon group to the neighbour carbon of an aldehyde, and mostly one of the two mirror forms came out [@nicewicz2008]. From about 2010 on the number of papers grew steeply [@akita2025]. Nothing in the complex had changed since 1981. What had changed was the question that people asked of it.
 
 This section stays with the electrons. It gives no recipe and no conditions for a synthesis, and our A and D are letters and no substances. What one can build in this way belongs to O18.

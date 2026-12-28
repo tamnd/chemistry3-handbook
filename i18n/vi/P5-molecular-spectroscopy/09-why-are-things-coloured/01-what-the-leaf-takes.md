@@ -74,7 +74,7 @@ Bây giờ hãy xếp chồng các chiếc lá. Hai lớp có độ hấp thụ 
 
 Các con số là những phần đi qua. Có hai điều đáng xem. Hai chiếc lá không tối gấp đôi. Chiếc thứ nhất đã lấy gần hết màu xanh lam, và chiếc thứ hai chẳng còn mấy để lấy. Và hãy nhìn cột cuối cùng. Màu đỏ thẫm ở quá 680 nm đi qua tốt hơn màu lục. Phía sau mười lớp, nó là ánh sáng mạnh nhất còn lại. Mắt chúng ta hầu như không thấy ánh sáng này, nên đối với chúng ta chiếc lá dày vẫn màu lục. Với một con mắt thấy 690 nm rõ như 550 nm, một chiếc lá dày sẽ có màu đỏ.
 
-Một chiếc lá thật không chỉ là phẩm màu trong nước. Nó đầy những vách nhỏ và không khí, và ánh sáng đi tới đi lui trong đó. Vì vậy màu lục bị lấy đi nhiều hơn trong mô hình của chúng ta. Bài thực hành @lab:cfl-through-the-leaf cho bạn xem một chiếc lá thật.
+Một chiếc lá thật không chỉ là phẩm màu trong nước. Nó đầy những vách nhỏ và không khí, và ánh sáng đi tới đi lui trong đó. Vì vậy màu lục bị lấy đi nhiều hơn so với mô hình của chúng ta. Bài thực hành @lab:cfl-through-the-leaf cho bạn xem một chiếc lá thật.
 
 ## Không có đường về {#sec:cfl-no-way-back}
 

@@ -2,7 +2,7 @@
 # shaft, which waits at the last full third, and the ring goes on alone. The still picture figs/B2/b2-11-teeth-against-thirds.py has 8, 10 and 14 teeth.
 inputs:
   - key: teeth
-    label: {en: "Teeth of the ring", vi: "Số răng của vòng"}
+    label: {en: "Teeth of the ring", vi: "Số răng của vành"}
     min: 8
     max: 15
     step: 1
@@ -15,10 +15,10 @@ inputs:
     start: 2
 readout:
   - key: atp
-    label: {en: "ATP made", vi: "Số ATP đã tạo"}
+    label: {en: "ATP made", vi: "Số ATP đã làm ra"}
     digits: 0
   - key: wound
-    label: {en: "The ring is ahead of the shaft by", vi: "Vòng đi trước trục"}
+    label: {en: "The ring is ahead of the shaft by", vi: "Vành đi trước trục"}
     unit: "°"
     digits: 0
   - key: mean
@@ -30,10 +30,10 @@ say:
     vi: "Chưa có H⁺ nào đi vào. Hãy cho H⁺ đầu tiên vào."
   wait:
     en: "The third is not full. The head waits, and the shaft is wound up like a spring."
-    vi: "Chưa đủ một phần ba vòng. Phần đầu chờ, còn trục bị xoắn lại như lò xo."
+    vi: "Chưa đủ một phần ba vòng. Cái đầu chờ, còn cái trục bị xoắn lại như một lò xo."
   third:
     en: "This tooth has filled a third. One more ATP is ready, and what is left over stays in the spring."
-    vi: "Răng này đã làm đầy một phần ba vòng. Thêm một ATP hoàn thành, phần dư nằm lại trong lò xo."
+    vi: "Răng này đã làm đầy một phần ba vòng. Thêm một ATP xong, phần dư nằm lại trong lò xo."
   whole:
     en: "A whole turn, and three ATP for it. The spring is slack, and the count begins again."
     vi: "Trọn một vòng, được ba ATP. Lò xo chùng lại, và việc đếm bắt đầu lại từ đầu."

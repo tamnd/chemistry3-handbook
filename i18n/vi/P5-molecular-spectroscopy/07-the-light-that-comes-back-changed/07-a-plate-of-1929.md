@@ -41,8 +41,8 @@ Bảng cho khoảng cách giữa hai chiếc răng của một cặp, chiếc b�
 2. **Các bước.** Với mỗi chất khí, tính bước trung bình từ cặp này sang cặp sau: cặp cuối trừ cặp đầu, chia cho số bước.
 3. **Khoảng cách đầu tiên tính bằng bước.** Chia khoảng cách đầu tiên cho bước trung bình. Bạn không cần thang cho việc này.
 4. **Những số nào?** Định luật @eq:ram-turning-lines nói rằng vạch $J$ đứng ở $(J + \frac32)$ bước của chiếc lược *đầy đủ*. Nếu cứ hai chiếc răng chỉ thấy một, đó là $(J + \frac32)/2$ bước của chiếc lược mà bạn thấy. Lập một danh sách cho $J$ = 4 đến 8, và tìm $J$ của cặp đầu tiên cho cả hai chất khí.
-5. **Số sóng.** Đổi mọi khoảng cách ra cm⁻¹. Vẽ chúng theo $J + \frac32$, và kẻ vạch thẳng tốt nhất *đi qua điểm 0*. Độ dốc của nó là $4\tilde B$.
-6. **Số sai.** Làm như thế cho oxygen với $J$ đầu tiên lớn hơn một. Bây giờ vạch thẳng khớp tốt đến đâu, và nó trượt ở chỗ nào?
+5. **Số sóng.** Đổi mọi khoảng cách ra cm⁻¹. Vẽ chúng theo $J + \frac32$, và kẻ đường thẳng tốt nhất *đi qua điểm 0*. Độ dốc của nó là $4\tilde B$.
+6. **Số sai.** Làm như thế cho oxygen với $J$ đầu tiên lớn hơn một. Bây giờ đường thẳng khớp tốt đến đâu, và nó trượt ở chỗ nào?
 7. **Các độ dài.** Tính cả hai liên kết theo $R = 410{,}58/\sqrt{m_\mathrm{r}\tilde B}$, bằng pm.
 
 :::
@@ -63,7 +63,7 @@ Hãy làm phần của bạn trước.
 | định luật cho $J$ = 6 | **3,75** | 3,75 |
 | định luật cho $J$ = 7 | 4,25 | 4,25 |
 
-Chiếc răng mạnh đầu tiên của nitơ trên bản in có $J$ = 6, vậy các răng mạnh là các răng *chẵn*. Chiếc răng đầu tiên của oxygen có $J$ = 5, vậy ở đây chỉ có các răng *lẻ*. Với oxygen, 3,37 không trúng lắm. Nhưng nó gần 3,25 hơn gần 3,75 ba lần.
+Chiếc răng mạnh đầu tiên của nitơ trên bản in có $J$ = 6, vậy các răng mạnh là các răng *chẵn*. Chiếc răng đầu tiên của oxygen có $J$ = 5, vậy ở đây chỉ có các răng *lẻ*. Với oxygen, 3,37 không trúng lắm. Nhưng từ nó đến 3,75 xa gấp ba lần từ nó đến 3,25.
 
 ::: figure fig:ram-lab-lines {fig=p5-07-data-lines-of-rasetti width=1}
 Năm chiếc răng mạnh của nitơ, đo trên bản in, theo $J + \frac32$. Đường thẳng đi qua số 0, và độ dốc của nó cho $\tilde B$ = 1,98 cm⁻¹.
@@ -81,7 +81,7 @@ Mười chiếc răng của oxygen với ba bộ số khác nhau, bắt đầu t
 
 **Dữ liệu nói gì.** Có thể tìm ra số của các răng dù những răng đầu tiên bị che. Chính cái đèn là một chiếc răng mà ai cũng thấy: nó đứng ở số 0. Các mức chẵn của oxygen vắng mặt.
 
-**Dữ liệu không nói gì.** *Vì sao* chúng vắng mặt. Điều này liên quan đến các hạt nhân, và P6 Chương 6 có lí do. Bản in cũng không cho thấy các răng yếu của nitơ. Chúng ta biết chúng có ở đó từ bài viết của Rasetti, người có chính các tấm kính ảnh trước mặt.
+**Điều mà dữ liệu không nói.** *Vì sao* chúng vắng mặt. Điều này liên quan đến các hạt nhân, và P6 Chương 6 có lí do. Bản in cũng không cho thấy các răng yếu của nitơ. Chúng ta biết chúng có ở đó từ bài viết của Rasetti, người có chính các tấm kính ảnh trước mặt.
 
 **Chắc chắn đến đâu?** Một sai lệch nhỏ của thang làm đổi $\tilde B$ nhưng không làm đổi các số $J$. Vì thế bước 3 đứng trước thang. Các răng của oxygen trên bản in cực kì mờ, một hay hai bậc xám trong 255. Không một chiếc răng riêng lẻ nào chứng minh được điều gì. Mười cặp với những bước bằng nhau thì có.
 

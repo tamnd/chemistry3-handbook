@@ -28,7 +28,7 @@ Từ quãng đường của gương đến phổ: quãng đường, sóng, tổn
 | $I(\delta) = \tfrac12I_0(1+\cos2\pi\tilde\nu\delta)$ | @eq:ftr-one-colour | một màu, một tấm chia đều, hai tấm gương thẳng |
 | $I(\delta) = \int S(\tilde\nu)\cos(2\pi\tilde\nu\delta)\,\mathrm d\tilde\nu$ | @eq:ftr-sum | đã bỏ phần không đổi, và đầu dò chưa đầy |
 | $S(\tilde\nu) \propto \sum_k I(\delta_k)\cos(2\pi\tilde\nu\delta_k)$ | @eq:ftr-back | các bước bằng nhau, cả hai phía của cú vọt |
-| $\tilde\nu_\text{lớn nhất} = 1/(2\Delta\delta)$ | @eq:ftr-points | luôn luôn. Cái gì nằm trên đó thì phải chặn lại |
+| $\tilde\nu_\text{lớn nhất} = 1/(2\Delta\delta)$ | @eq:ftr-points | luôn luôn. Cái gì cao hơn mức ấy thì phải chặn lại |
 | $\delta_\text{max} \approx 1/\Delta\tilde\nu$ | @eq:ftr-way | một quy tắc có thừa số giữa khoảng 0,6 và 2 |
 | $\text{nhiễu}_N = \text{nhiễu}_1/\sqrt N$ | @eq:ftr-scans | mỗi lượt quét có nhiễu riêng, và không có gì khác thay đổi |
 
@@ -53,7 +53,7 @@ Có hai cặp số đáng thuộc lòng. Một phần tư xentimét quãng đư�
 | $\delta_\text{max}$ | giá trị lớn nhất của $\delta$ trong một lượt quét, cm | @eq:ftr-way |
 | $\Delta\delta$ | bước từ số đo này đến số đo kế tiếp, cm | @eq:ftr-points |
 | $I(\delta)$ | tín hiệu thô | @eq:ftr-one-colour |
-| $S(\tilde\nu)$ | độ sáng ở một số sóng | @eq:ftr-sum |
+| $S(\tilde\nu)$ | độ sáng ở số sóng $\tilde\nu$ | @eq:ftr-sum |
 | $\Delta\tilde\nu$ | khoảng cách của hai vạch mà bạn muốn tách, cm⁻¹ | @eq:ftr-way |
 | $N$ | số lượt quét | @eq:ftr-scans |
 
@@ -61,7 +61,7 @@ Có hai cặp số đáng thuộc lòng. Một phần tư xentimét quãng đư�
 
 1. Vì sao tín hiệu thô có một cú vọt cao mà không phải hai?
 2. Bạn cho gương dừng ở nửa đường. Nửa nào của phổ bị thiếu?
-3. Hai vạch cách nhau một phần mười của một số sóng. Gương phải đi xa bao nhiêu?
+3. Hai vạch cách nhau 0,1 cm⁻¹. Gương phải đi xa bao nhiêu?
 4. Phổ của bạn nhiều nhiễu, và các vạch của nó quá rộng. Bạn vặn núm nào cho lỗi nào?
 5. Vì sao máy ghi chùm sáng trống, nếu trong đó chẳng có gì?
 6. Khi nào bạn thà dùng một cái khe?

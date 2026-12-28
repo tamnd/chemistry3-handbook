@@ -26,7 +26,7 @@ trong đó $v$ là vận tốc dọc theo chùm, mang dấu dương với một 
 
 Trong một chất khí, mọi tốc độ cùng có mặt. Trong P1, Chương 13, bạn đã thấy một đám đông chia nhau các tốc độ ra sao. Ở đây chúng ta cần ít hơn thế, vì chúng ta chỉ cần vận tốc dọc theo một hướng. Một phân tử bay lên hay bay ngang thế nào thì không quan trọng với một chùm sáng chạy từ trái sang phải.
 
-Với một hướng, thừa số $v^2$ của @eq:gas-maxwell không có mặt. Nó đếm số cách một mũi tên có thể chỉ, mà dọc theo một đường thẳng thì chỉ có hai cách. Cái ở lại là giá phải trả: phần phân tử đi theo $\mathrm{e}^{-mv^2/(2kT)}$. Đó là một hình chuông có đỉnh ở $v = 0$. Phần lớn phân tử hầu như không chuyển động *dọc theo chùm*, dù chúng bay nhanh đến đâu.
+Với một hướng, thừa số $v^2$ của @eq:gas-maxwell không có mặt. Nó đếm số hướng của một mũi tên, mà dọc theo một đường thẳng thì chỉ có hai hướng. Cái ở lại là giá phải trả: phần phân tử đi theo $\mathrm{e}^{-mv^2/(2kT)}$. Đó là một hình chuông có đỉnh ở $v = 0$. Phần lớn phân tử hầu như không chuyển động *dọc theo chùm*, dù chúng bay nhanh đến đâu.
 
 Mỗi vận tốc lấy màu riêng của nó. Vậy bạn có thể đọc hình chuông lần thứ hai: hãy viết các số sóng ở dưới nó thay cho các vận tốc, và nó chính là vạch (@fig:wid-crowd-line).
 

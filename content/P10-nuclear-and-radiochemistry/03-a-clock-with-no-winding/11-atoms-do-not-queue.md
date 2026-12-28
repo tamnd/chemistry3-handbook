@@ -7,7 +7,7 @@ Four sentences that sound right. For the first one there are studies of learners
 ::: misconception mis:clk-old-atom (An old atom is about to decay)
 *"This atom has waited for a million years. Now it must be its turn."*
 
-Things that people make do wear out, and living things age. An atom does neither. It has no part that gets thinner and no counter that runs down, so an atom that has waited has the same chance in the next second as a new one (@sec:clk-no-memory). In studies, trouble with the half-life went together with a wrong picture of the atom [@prather2005], and many students cut a single nucleus into a half that has decayed and a half that has not [@hull2026].
+Things that people make do wear out, and living things age. An atom does neither. It has no part that gets thinner and no counter that runs down, so an atom that has waited has the same chance in the next second as a new one (@sec:clk-no-memory). In studies, trouble with the half-life went together with a wrong picture of the atom [@prather2005], and many students cut a single nucleus into a half that has decayed and a half that has not [@hull2026]. In other questions the same students often gave the right answer, so the idea is not a fixed one.
 
 *A test.* Look at @fig:clk-no-age and say which box is the old one. If age counted, the old box would empty faster. In the lab with a hundred circles you can count it (@lab:clk-a-hundred-atoms).
 

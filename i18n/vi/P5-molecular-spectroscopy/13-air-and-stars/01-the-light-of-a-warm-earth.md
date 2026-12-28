@@ -73,7 +73,7 @@ Bây giờ rời bức tường để lên vệ tinh. Aqua bay quanh Trái Đấ
 
 Hãy đặt ngón tay lên đường cong 280 K và đi từ phải sang trái. Ở bên phải các bậc đi theo nó. Ở 1032 cm⁻¹ có một vết khía. Rồi chúng lại đi theo, xuống đến 818. Và rồi chúng tụt: 766, 719, 677, 641. Ở bên trái chúng từ từ trở lại.
 
-Trước khi đọc ra điều gì từ hình này, hãy hỏi nó được làm ra thế nào. Có hai thứ trong đó không phải là đo được.
+Trước khi đọc ra điều gì từ hình này, hãy hỏi nó được làm ra thế nào. Có hai thứ trong đó không phải là số đo.
 
 - *Đầu bên trái.* AIRS dừng ở 15,4 µm, tức là 650 cm⁻¹. Những gì nằm bên trái chỗ đó thì có người đã điền vào bằng một phép tính. Phép tính ấy đã học từ nhiều phổ xem ánh sáng bên trái đi đôi với ánh sáng bên phải thế nào [@huang2008]. Chúng tôi vẽ các bậc này bằng gạch chéo.
 - *Mọi hướng.* Cái máy mỗi lần nhìn theo một hướng. Bước từ đó sang mọi hướng cũng là một phép tính.
@@ -99,7 +99,7 @@ $$ q = \frac{\qty{3.742e-8}{}\times\qty{677.8}{}^3\times\qty{38.7}{}}{\qty{6.21}
 
 *Cột kia.* Điểm giữa là 879,1 và bề rộng là 65,1 cm⁻¹. Vậy $q$ = 86,4 và $T$ = 283 K.
 
-*Điều này nghĩa là:* một cột nói 10 °C, một đêm tháng 9 mát mẻ. Cột kia nói 46 độ *dưới* không. Đêm ấy trên mặt đất ở đó không có nơi nào như vậy. Ánh sáng trong vết cắn không đến từ mặt đất.
+*Điều này nghĩa là:* một cột nói 10 °C, một đêm tháng 9 mát mẻ. Cột trong vết cắn nói 46 độ *dưới* 0. Đêm ấy trên mặt đất ở đó không có nơi nào như vậy. Ánh sáng trong vết cắn không đến từ mặt đất.
 :::
 
 Đó là câu trả lời cho phần dự đoán: ở 667 Trái Đất trông lạnh hơn, hơn 50 độ. @fig:sky-strip-temperatures cho thấy cả mười ba cột.

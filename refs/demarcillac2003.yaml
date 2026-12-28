@@ -1,0 +1,13 @@
+key: demarcillac2003
+type: article
+authors: [Pierre de Marcillac, Noël Coron, Gérard Dambier, Jacques Leblanc, Jean-Pierre Moalic]
+title: "Experimental detection of α-particles from the radioactive decay of natural bismuth"
+journal: Nature
+volume: 422
+year: 2003
+pages: 876-878
+doi: 10.1038/nature01541
+open: false
+note: "We read the abstract only: a detector cooled to 20 mK, an energy of 3137 keV and a half-life of (1.9 ± 0.2) × 10¹⁹ years."
+uses:
+  P10/02: "Bismuth-209 does decay."

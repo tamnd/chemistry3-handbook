@@ -41,7 +41,7 @@ Lí do nằm ở những cái chân của các đường cong. Một dải thậ
 ::: misconception mis:cfl-every-colour-a-dye (Màu nào cũng đến từ một phẩm màu)
 "Bầu trời xanh, vậy trong đó phải có một thứ gì xanh."
 
-Phẩm màu là một con đường đến một màu. Những vật nhỏ tán xạ sóng ngắn nhiều hơn (@sec:cfl-the-sky), và những lớp mỏng triệt tiêu một số sóng và tăng gấp đôi những sóng khác (@sec:cfl-film). Trong cả hai trường hợp, không photon nào mất đi, và nhà hoá học đi tìm chất màu xanh thì không tìm thấy gì. Chúng tôi không tìm thấy nghiên cứu nào về ý này.
+Phẩm màu là một con đường đến một màu. Những vật nhỏ tán xạ sóng ngắn nhiều hơn (@sec:cfl-the-sky), và những lớp mỏng triệt tiêu những sóng này và tăng gấp đôi những sóng kia (@sec:cfl-film). Trong cả hai trường hợp, không photon nào mất đi, và nhà hoá học đi tìm chất màu xanh thì không tìm thấy gì. Chúng tôi không tìm thấy nghiên cứu nào về ý này.
 
 *Một câu tốt hơn:* một màu nói rằng ánh sáng đã được phân loại, và phải có một phép thử mới biết bằng cách nào.
 :::

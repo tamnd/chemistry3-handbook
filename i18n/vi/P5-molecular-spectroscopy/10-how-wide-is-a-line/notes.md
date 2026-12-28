@@ -38,7 +38,7 @@ Một phân tử cảm thấy một phân tử khác từ xa đến đâu? Bề 
 
 ## Từ đây đi đâu
 
-Chương 11 có những trạng thái vỡ ra nhanh đến nỗi các vạch của chúng là những vạch rộng nhất của sách. Trong Chương 12, chính bạn cắt một sóng, bằng cách dừng một tấm gương, và nhận được một bề rộng. Trong Chương 13, các cánh của carbon dioxide đáng kể với độ ấm của cả một hành tinh. Việc làm khớp hình dạng trộn lẫn với các điểm nằm trong A9. Hai vạch nhoè thành một vì một phân tử chuyển qua lại giữa hai dạng nằm trong A2 Chương 9. Trong P15, cũng định luật này cho các bề rộng trong cộng hưởng từ. Còn các cuộc gặp mang năng lượng đi thế nào là đề tài của P9 và P14.
+Chương 11 có những trạng thái vỡ ra nhanh đến nỗi các vạch của chúng là những vạch rộng nhất của sách. Trong Chương 12, chính bạn cắt một sóng, bằng cách dừng một tấm gương, và nhận được một bề rộng. Trong Chương 13, các cánh của carbon dioxide quan trọng đối với độ ấm của cả một hành tinh. Việc làm khớp hình dạng trộn lẫn với các điểm nằm trong A9. Hai vạch nhoè thành một vì một phân tử chuyển qua lại giữa hai dạng nằm trong A2 Chương 9. Trong P15, cũng định luật này cho các bề rộng trong cộng hưởng từ. Còn các cuộc gặp mang năng lượng đi thế nào là đề tài của P9 và P14.
 
 ## Các sách khác
 

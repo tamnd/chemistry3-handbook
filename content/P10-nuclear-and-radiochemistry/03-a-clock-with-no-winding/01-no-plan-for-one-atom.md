@@ -24,7 +24,7 @@ A die is a good atom. In one throw it has six ways to fall, and one of them is a
 One throw. Five sides let the atom live on, one side ends it. After ten throws without a 1 the picture is the same as before the first one.
 :::
 
-Suppose a die has been thrown ten times and has never shown a 1. Is a 1 now "due"? Many people feel that it is. But the die has no place where it could store the ten throws. It has the same six sides as on the first day, and so the chance is one in six, once more.
+Suppose a die has been thrown ten times and has never shown a 1. Is a 1 now "due"? It may feel like that. But the die has no place where it could store the ten throws. It has the same six sides as on the first day, and so the chance is one in six, once more.
 
 An atom is like this. It does not wear out as a tyre does, and it does not ripen as a fruit does. @fig:clk-no-age puts two groups side by side. One was made this minute. The other one is what is left of a much larger group that was made ten half-lives ago.
 

@@ -1,0 +1,11 @@
+key: wikipediabanana2026
+type: web
+title: "Banana equivalent dose"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Banana_equivalent_dose
+accessed: 2026-12-28
+open: true
+note: "The year is the year of reading."
+uses:
+  P10/06: "31 becquerel in each gram of potassium, and why the doses of bananas do not add up."

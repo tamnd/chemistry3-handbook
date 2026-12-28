@@ -61,7 +61,7 @@ Giá trị trong bách khoa toàn thư là 2,9 × 10⁻¹⁵ s⁻¹ [@wikipediah
 $$ \tau = \frac{1}{\qty{2.87e-15}{s^{-1}}} = \qty{3.5e14}{s}, $$
 tức là 11 triệu năm.
 
-Trong đó, bao nhiêu là do nam châm yếu, và bao nhiêu là do màu? Với moment lưỡng cực 1 D và cùng một số sóng, chính công thức ấy cho 3,3 × 10⁻¹¹ s⁻¹, tức là một nghìn năm. Vì nam châm yếu, tốc độ giảm 11 600 lần. Tất cả phần còn lại là luỹ thừa ba của một con số nhỏ.
+Trong đó, bao nhiêu là do nam châm yếu, và bao nhiêu là do màu? Với moment lưỡng cực 1 D và chính số sóng ấy, chính công thức ấy cho 3,3 × 10⁻¹¹ s⁻¹, tức là một nghìn năm. Vì nam châm yếu, tốc độ giảm 11 600 lần. Tất cả phần còn lại là luỹ thừa ba của một con số nhỏ.
 
 *Nhìn lại.* Vậy mà các kính thiên văn vô tuyến nghe được vạch này từ khắp Dải Ngân Hà. Ở đó có rất nhiều nguyên tử.
 :::

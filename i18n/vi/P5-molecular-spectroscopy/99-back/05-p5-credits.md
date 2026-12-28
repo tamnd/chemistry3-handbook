@@ -49,7 +49,7 @@ Không phải tập nào sau những cánh cửa này cũng đã viết xong. K�
 - *Một phổ nói gì về một chất mới trong bình?* Tập A2, Quang phổ và cấu trúc, đặt ánh sáng hồng ngoại, nam châm và khối lượng cạnh nhau.
 - *Bên trong cái hộp có gì?* Tập A3 tháo các thiết bị ra, cùng với đầu dò và nhiễu của chúng.
 - *Vì sao các điệu múa mang tên của các loại đối xứng?* Tập F7, ở chương về ánh sáng hồng ngoại và ánh sáng Raman.
-- *Làm sao tính được tất cả những điều này mà chỉ có các hạt nhân và các electron?* Tập Q1, và sau nó là Tập Q2.
+- *Làm sao tính được tất cả những điều này chỉ từ các hạt nhân và các electron?* Tập Q1, và sau nó là Tập Q2.
 - *Một phân tử đã lên mức cao làm gì trước khi rơi xuống?* Tập P9 nói về ánh sáng khởi động phản ứng hoá học.
 - *Carbon dioxide tăng thêm làm gì với khí hậu?* Tập E2 đi tiếp từ chỗ Chương 13 dừng lại.
 

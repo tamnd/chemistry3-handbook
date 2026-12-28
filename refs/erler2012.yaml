@@ -1,0 +1,13 @@
+key: erler2012
+type: article
+authors: [Jochen Erler, Noah Birge, Markus Kortelainen, Witold Nazarewicz, Erik Olsen, Alexander M. Perhac, Mario Stoitsov]
+title: "The limits of the nuclear landscape"
+journal: Nature
+volume: 486
+year: 2012
+pages: 509-512
+doi: 10.1038/nature11188
+open: false
+note: "We read the abstract only: about 7,000 bound nuclides with between 2 and 120 protons."
+uses:
+  P10/02: "How many nuclides may exist."

@@ -14,7 +14,7 @@ Trái tim của cái máy là một tấm cho một nửa ánh sáng đi qua và
 Cái máy nhìn từ trên xuống. Ánh sáng của thanh nóng đỏ bị chia ra ở tấm tách chùm. Một nửa đi đến tấm gương đứng yên, nửa kia đến tấm gương di chuyển. Chúng nhập lại, đi qua chất khí và kết thúc ở đầu dò. Hình vẽ phỏng, không đúng tỉ lệ.
 :::
 
-Nếu hai đường dài bằng nhau, hai nửa trở về cùng nhịp. Bây giờ có người lùi một tấm gương đi một khoảng $d$. Ánh sáng vừa đi *vừa* về, nên đường của nó dài thêm $2d$. Hiệu của hai đường này mới là cái đáng kể, và ta gọi nó là $\delta$. (F5 viết $x$ cho nó. Trong tập này $x$ đã có việc khác.)
+Nếu hai đường dài bằng nhau, hai nửa trở về cùng nhịp. Bây giờ có người lùi một tấm gương đi một khoảng $d$. Ánh sáng vừa đi *vừa* về, nên đường của nó dài thêm $2d$. Cái quan trọng là hiệu của hai đường này, và ta gọi hiệu ấy là $\delta$. (F5 viết $x$ cho nó. Trong tập này $x$ đã có việc khác.)
 
 Đầu dò thấy gì? Điều đó tuỳ vào $\delta$ so với một sóng của ánh sáng. Nếu $\delta$ là một sóng trọn, hay hai, hay mười, hai nửa lại cùng nhịp: đỉnh chồng lên đỉnh, và sáng. Nếu $\delta$ là nửa sóng, đỉnh rơi vào đáy, và tối (@fig:ftr-in-step).
 
@@ -25,7 +25,7 @@ Hai nửa của một ánh sáng với ba hiệu đường đi: không có, mộ
 Bạn có thể hỏi ánh sáng đi đâu khi ở đầu dò tối. Nó không mất đi. Nó quay về thanh nóng, nơi nó đã ra đi, vì tấm tách chùm có hai lối ra. Khi lối này tối thì lối kia sáng.
 
 ::: remark rem:ftr-photon (Từng photon một)
-Bạn cũng có thể hỏi *ai* gặp ai. Trong một cái máy cho ánh sáng yếu, nhiều khi chỉ có không quá một [[photon]] đang trên đường. Hoạ tiết vẫn thế. Vậy ở đây một photon không gặp một photon khác. Mỗi photon có hai đường mở ra trước mặt, và cái đáng kể là hiệu của hai đường, như với các electron của Q1.
+Bạn cũng có thể hỏi *ai* gặp ai. Trong một cái máy cho ánh sáng yếu, nhiều khi không có quá một [[photon]] đang trên đường. Hoạ tiết vẫn thế. Vậy ở đây một photon không gặp một photon khác. Mỗi photon có hai đường mở ra trước mặt, và điều quan trọng là hiệu của hai đường, như với các electron của Q1.
 :::
 
 ## Một màu trở thành một sóng chậm {#sec:ftr-slow-wave}
@@ -37,7 +37,7 @@ Một màu theo ba cách nhìn: tấm gương di chuyển, hai nửa của ánh 
 :::
 
 ::: law law:ftr-one-colour (Một màu cho một sóng) {evidence=xp:ftr-gas-library lean="none: bình phương của tổng hai cosin, lấy trung bình trên một dao động, điều mà thư viện Mathlib có"}
-Ánh sáng có một số sóng $\tilde\nu$ cho đầu dò, ở hiệu đường đi $\delta$, độ sáng
+Ánh sáng một màu, với số sóng $\tilde\nu$, cho đầu dò, ở hiệu đường đi $\delta$, độ sáng
 $$ I(\delta) = \tfrac12 I_0\,\bigl(1 + \cos 2\pi\tilde\nu\delta\bigr). $$ {#eq:ftr-one-colour}
 $I_0$ là độ sáng khi hai đường bằng nhau. Tín hiệu có $\tilde\nu$ sóng trọn cho mỗi xentimét của $\delta$.
 :::

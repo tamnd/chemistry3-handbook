@@ -54,7 +54,7 @@ Your last digit can differ by one.
 
 ## How good is the simple sum? {#sec:pes-how-good}
 
-Here are the shares of the second band in three ways. The second row takes two unequal springs whose steps get smaller, and we solved it with a computer.
+Here are the shares of the second band in two ways. The second row takes two unequal springs whose steps get smaller, and we solved it with a computer.
 
 | Line | 1 | 2 | 3 | 4 | 5 | 6 |
 | ------------------------ | ---- | ---- | ---- | ---- | ---- | ---- |

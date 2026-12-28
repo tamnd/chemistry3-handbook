@@ -28,7 +28,7 @@ Cứ mỗi phân tử ở $J$ = 0 thì có bao nhiêu phân tử ở $J$ = 1, �
 *Phép tính.* Mức này có ba trạng thái và nằm cao 5,53 K. Vậy
 $$ \frac{N_1}{N_0} = 3\,\mathrm{e}^{-\qty{5.53}{}/10} = \qty{1.7}{} \quad\text{và}\quad 3\,\mathrm{e}^{-\qty{5.53}{}/20} = \qty{2.3}{} . $$
 
-*Điều này nghĩa là:* ngay cả ở 10 độ trên nhiệt độ thấp nhất có thể có, số phân tử quay vẫn nhiều hơn số phân tử nằm yên. Chỉ nhờ ba trạng thái của tầng trên mà được như vậy.
+*Điều này nghĩa là:* ngay cả khi chỉ cao hơn nhiệt độ thấp nhất có thể có 10 độ, số phân tử quay vẫn nhiều hơn số phân tử nằm yên. Chỉ nhờ ba trạng thái của tầng trên mà được như vậy.
 :::
 
 Vạch đầu tiên thay đổi ít giữa 10 và 20 K. Hãy đi lên cao hơn trên cái thang, và đám đông trở thành một nhiệt kế tốt hơn nhiều (@fig:sky-four-ladders).
@@ -60,7 +60,7 @@ Quy tắc này có một giới hạn mà bạn đã biết từ không khí. Đ
 
 ## Những vạch bị đẩy {#sec:sky-pushed}
 
-Vạch đầu tiên của carbon monoxide có 115,271 GHz [@jplco2026]. Nếu nó đến nơi với 115,240 thì có phải ai đó đã đo dở không? Không. Con số ấy thuộc về phân tử, và ngoài kia không có gì thay đổi được nó nhiều đến thế. Thứ có thể dời vạch là chuyển động. Ở Chương 10 bạn đã thấy điều đó với từng phân tử bay về mọi hướng, và ở đó nó làm vạch rộng ra. Khi *cả một đám mây* bay về một hướng, cả vạch cùng dời.
+Vạch đầu tiên của carbon monoxide có 115,271 GHz [@jplco2026]. Nếu nó đến nơi với 115,240 thì có phải ai đó đã đo kém không? Không. Con số ấy thuộc về phân tử, và ngoài kia không có gì thay đổi được nó nhiều đến thế. Thứ có thể dời vạch là chuyển động. Ở Chương 10 bạn đã thấy điều đó với từng phân tử bay về mọi hướng, và ở đó nó làm vạch rộng ra. Khi *cả một đám mây* bay về một hướng, cả vạch cùng dời.
 
 ::: law law:sky-doppler (Độ dời của cả một đám mây) {evidence=xp:sky-two-directions lean="none: một định luật của tự nhiên, ở đây cho những tốc độ nhỏ hơn nhiều so với tốc độ ánh sáng"}
 Nếu một đám mây đi về phía ta với tốc độ $v$, ánh sáng của nó đến nơi với tần số cao hơn. Nếu nó đi ra xa, tần số thấp hơn. Với những tốc độ nhỏ hơn nhiều so với tốc độ ánh sáng

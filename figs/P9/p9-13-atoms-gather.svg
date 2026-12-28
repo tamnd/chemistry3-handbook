@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
 <!-- figure p9-13-atoms-gather from figs/P9/p9-13-silver.py, function gather; fig:lgt-atoms-gather -->
-<metadata id="m3-figure">{"name": "p9-13-atoms-gather", "source": "figs/P9/p9-13-silver.py", "function": "gather", "labels": ["fig:lgt-atoms-gather"], "sha256": "8e3cf35c35697119c0424feaf79648fc2ac601e03cfeb25bb358ba67f741e20c", "kind": "particles", "alt": "Four fields in a row for four rounds. In each one a grain with loose silver ions and a trap at its edge. The number of silver atoms in the trap grows from one to four, and the number of loose ions falls from five to two."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-atoms-gather", "source": "figs/P9/p9-13-silver.py", "function": "gather", "labels": ["fig:lgt-atoms-gather"], "sha256": "ac0135a53b637b2aec0aa6bd2a935a2555e9a93e41fd21d9f0cdae670a13508c", "kind": "particles", "alt": "Four fields in a row for four rounds. In each one a grain with loose silver ions and a trap at its edge. The number of silver atoms in the trap grows from one to four, and the number of loose ions falls from five to two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ title: Notes
 
 *Chosen or simulated.* The games with dice, the mixture of the data lab, and all curves without the name of a nuclide. The programs have fixed seeds, and the page says "simulated", "invented" or "model" each time.
 
-*A simplification.* The table of the chain leaves out ways with less than one decay in a thousand. In truth two atoms of polonium-218 and of bismuth-214 in ten thousand take a side way, and all ways meet again at lead-206.
+*A simplification.* The table of the chain leaves out ways with less than two decays in a thousand. In truth two atoms of polonium-218 and of bismuth-214 in ten thousand take a side way. Of the excited nuclei of protactinium-234, 16 in ten thousand first fall to the ground state, and this sends out a beta later. All ways meet again at lead-206.
 
 *Not done.* No person has done the three labs.
 
@@ -25,7 +25,7 @@ title: Notes
 ::: note {for=history}
 Ernest Rutherford measured how the effect of the gas from thorium fell to a half, and again to a half, and printed it in 1900 [@rutherford1900]. The equations of a chain of nuclides were set up by him in 1905 and solved for any length by the mathematician Harry Bateman in 1910. (We have this from an encyclopedia [@wikipediabateman2026].) Our @eq:clk-daughter is the case with two.
 
-Rutherford's law came before anybody knew the nucleus. He had counted only how something fades, and that was enough for the law. That there is chance behind it, and no hidden plan, took much longer to accept.
+Rutherford's law came before anybody knew the nucleus. He had only followed how something fades, and that was enough for the law. That there is chance behind it, and no hidden plan, took much longer to accept.
 :::
 
 ## One open question

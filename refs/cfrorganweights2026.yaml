@@ -1,0 +1,11 @@
+key: cfrorganweights2026
+type: web
+title: "10 CFR 20.1003: Definitions"
+publisher: "Legal Information Institute, Cornell Law School"
+year: 2026
+url: https://www.law.cornell.edu/cfr/text/10/20.1003
+accessed: 2026-12-28
+open: true
+note: "A copy of a rule of the government of the United States. It has the weights of 1977. The year is the year of reading."
+uses:
+  P10/06: "The older set of weights for organs."

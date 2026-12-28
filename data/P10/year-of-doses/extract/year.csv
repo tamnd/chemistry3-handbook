@@ -1,0 +1,12 @@
+part,mSv_in_a_year,group
+radon and thoron,2.28,nature
+computed tomography,1.47,medicine
+nuclear medicine,0.77,medicine
+interventional fluoroscopy,0.43,medicine
+space,0.33,nature
+conventional radiography and fluoroscopy,0.33,medicine
+internal,0.29,nature
+terrestrial,0.21,nature
+consumer,0.13,other
+occupational,0.005,other
+industrial,0.003,other

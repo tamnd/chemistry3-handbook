@@ -60,6 +60,6 @@ Sau đó các chồng có hai, ba hoặc bốn tấm thẻ, và thêm một ho�
 
 **Trò chơi gian lận ở đâu?** Một dải giấy thật không nói có hoặc không. Nó nói "có lẽ có một cái kim nhỏ". Và trong trò chơi, bạn biết rằng chất khí là một trong mười một. Trong phòng thí nghiệm, lúc nào nó cũng có thể là chất thứ mười hai. Ở đó câu hỏi cuối cùng là: *tấm thẻ còn lại có khớp không?* Nếu không khớp thì không tấm thẻ nào đúng.
 
-**Nếu một lượt mất hơn bốn câu hỏi,** hãy nhìn những câu chỉ che được một hoặc hai tấm thẻ. Nếu cuối cùng không còn tấm nào, thì có một câu trả lời sai, hoặc có người đã đọc chữ "không có trật tự" trên thẻ của nước thành ra có răng.
+**Nếu một lượt mất hơn bốn câu hỏi,** hãy nhìn những câu chỉ che được một hoặc hai tấm thẻ. Nếu cuối cùng không còn tấm nào, thì có một câu trả lời sai, hoặc có người đã đọc chữ "lộn xộn" trên thẻ của nước thành ra có răng.
 
 **Thay đổi một điều.** Hãy để nguyên các con số trên thẻ, nhưng chỉ cho phép hỏi về *vị trí*, chẳng hạn "Bạn có gì ở trên 2500 không?" Bây giờ bạn cần bao nhiêu câu hỏi? Và không cần chơi: bao nhiêu câu hỏi thì chắc chắn đủ cho mười sáu tấm thẻ, và bao nhiêu cho mười bảy?

@@ -31,7 +31,7 @@ reviewed_by: ""
 1. $Fd\bar 3m$: "Tinh thể thuộc hệ lập phương" và "Chỗ thứ nhất là mặt trượt, đẩy một phần tư". $P4_12_12$: "Mọi phân tử có thể cùng một tay" và "Quay một phần tư vòng thì leo một phần tư cạnh". $C2/m$: "Hai mặt đối nhau có một điểm ở giữa" và "Có mặt gương vuông góc với phương đặc biệt duy nhất".
 2. Tứ phương, lục phương, đơn tà, lập phương. Với kí hiệu cuối, hãy nhìn chỗ thứ hai: đó là số 3.
 3. Ba mặt trượt, vuông góc với mỗi cạnh có một mặt, với các phép đẩy dọc theo $b$, $c$ và $a$. Bỏ các phép đẩy đi thì lớp là $mmm$.
-4. Chúng là ảnh trong gương của nhau. Với một khoáng vật như thạch anh, ta có thể chờ đợi hai số gần bằng nhau. Nhưng các mục không chỉ là thạch anh. Phân tử của sinh vật chỉ có một tay, và người ta chọn thứ mình đo. Vậy một chỗ chênh lệch không chứng tỏ điều gì về tự nhiên.
+4. Chúng là ảnh trong gương của nhau. Với một khoáng vật như thạch anh, ta có thể nghĩ hai số sẽ gần bằng nhau. Nhưng các mục không chỉ là thạch anh. Phân tử của sinh vật chỉ có một tay, và người ta chọn thứ mình đo. Vậy một chỗ chênh lệch không chứng tỏ điều gì về tự nhiên.
 :::
 
 ::: answer chk:one-molecule-fills-the-cell

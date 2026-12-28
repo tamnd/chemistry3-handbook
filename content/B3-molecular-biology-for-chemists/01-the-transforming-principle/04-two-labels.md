@@ -30,7 +30,7 @@ Now you can look at your guess. The blender took 75 percent of the sulfur off th
 
 ::: example ex:tfp-books-of-two-labels (The books of two labels)
 What stays with the cells? Of the sulfur $100 - 75 = 25$ percent, and of the phosphorus $100 - 15 = 85$ percent. If every phage brought one coat and one thread, there is now for each coat with the cells
-$$ \frac{85}{25} = 3.4 $$
+$$ \frac{85}{25} = \qty{3.4}{} $$
 threads. The thread goes in, and most coats can be taken away.
 
 *But read the numbers with care.* One quarter of the coats stayed. Do they stick outside so well that the blender cannot take them, or are they inside? These numbers do not say. And 15 percent of the threads were outside. Perhaps they came from phages that had not yet let go of them.
@@ -50,7 +50,7 @@ What is left of the two labels, day by day. Both begin at 100. On the screen you
 
 ::: example ex:tfp-labels-fade (Back to day zero)
 Four weeks after the experiment, what part of each label is left? With the half-life $T$ and the time $t$ the share is $2^{-t/T}$.
-$$ \ce{^{32}P}\!: \quad 2^{-28/14.27} = 0.257 , \qquad \ce{^{35}S}\!: \quad 2^{-28/87.37} = 0.801 . $$
+$$ \ce{^{32}P}\!: \quad 2^{-28/\qty{14.27}{}} = \qty{0.257}{} , \qquad \ce{^{35}S}\!: \quad 2^{-28/\qty{87.37}{}} = \qty{0.801}{} . $$
 About 26 percent of the phosphorus and 80 percent of the sulfur.
 
 *Back.* A tube with phosphorus gives 1520 counts in a minute on day 28. On day 0 it would have given $1520/0.257 = 5900$. Forget this step, and you lose three quarters of your DNA on paper.

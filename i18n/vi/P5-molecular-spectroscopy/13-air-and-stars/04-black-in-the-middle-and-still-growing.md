@@ -19,7 +19,7 @@ Nhưng bạn cũng đã thấy vạch ấy làm gì thay vào đó. Nó rộng r
 Ở cách điểm giữa một quãng, dải mạnh đến đâu? Muốn có câu trả lời, người ta làm trơn hàng nghìn vạch của dao động uốn. Độ mạnh giảm về cả hai phía, và nó giảm theo một cách đơn giản: *cứ mỗi bước 8 cm⁻¹ nó còn một nửa* [@jeevanjee2020]. Ở tám bước, tức là cách điểm giữa 64 cm⁻¹, nó yếu hơn 256 lần. Trên một thang chia theo những thừa số đều nhau, đó là một cái lều có hai mái thẳng (@fig:sky-wings).
 
 ::: figure fig:sky-wings {fig=p5-13-wings-that-fall-evenly width=1}
-Độ sâu quang học của toàn bộ không khí cho dao động uốn của carbon dioxide, đã làm trơn, với 420 ppm. Một vạch chia của thang đứng là một thừa số mười. Ở chỗ cái lều nằm trên vạch số một, mặt đất bị che. Tính ra với các con số của mô hình nhỏ của chúng tôi [@jeevanjee2020].
+Độ sâu quang học của toàn bộ không khí cho dao động uốn của carbon dioxide, đã làm trơn, với 420 ppm. Một vạch chia của thang đứng là một thừa số mười. Ở chỗ cái lều cao hơn vạch số một, mặt đất bị che. Tính ra với các con số của mô hình nhỏ của chúng tôi [@jeevanjee2020].
 :::
 
 Vì sao lại đều? Một vạch nằm xa điểm giữa thuộc về một phân tử quay nhanh, hoặc một phân tử đã uốn sẵn trước khi ánh sáng đến. Những phân tử như vậy hiếm trong không khí lạnh, và thừa số Boltzmann làm chúng hiếm đi theo những thừa số đều nhau cho những bậc năng lượng đều nhau. Dải thật gồ ghề hơn một cái lều. Nó có các dải phụ và các chỗ trống giữa các vạch, nhưng tính trung bình thì hai mái là thẳng.
@@ -72,7 +72,7 @@ Bên phải của vết cắn cho 280 và cho 560 ppm. Mẩu tô màu giữa hai
 
 Lời phản đối này hay gặp. Jean-Louis Dufresne và ba đồng nghiệp nói như vậy trong phần tóm tắt của một bài báo năm 2020, và họ gọi nó là sai. Họ cũng đã tính các phần: khoảng chín phần mười điều mà carbon dioxide tăng thêm gây ra ngày nay đến từ *độ cao* mà ánh sáng rời đi, và chỉ phần nhỏ còn lại đến từ ánh sáng trước kia còn được cho đi qua [@dufresne2020].
 
-## Chương này không nói gì {#sec:sky-belongs-to-e2}
+## Những điều chương này không nói {#sec:sky-belongs-to-e2}
 
 Bây giờ bạn có một bề rộng tính bằng cm⁻¹, các độ cao và các nhiệt độ. Một mét vuông mất đi ít hơn bao nhiêu oát, mặt đất khi đó làm gì, nước và mây đáp lại ra sao, và con người có liên quan gì đến 420 ppm kia: đó là những câu hỏi khác, với dữ liệu khác và những chỗ không chắc chắn khác. Chương 6 của E2 đi qua từng câu một. Từ phân tử bạn có mắt xích đầu tiên của cả chuỗi, và đó là một mắt xích chắc. *Mỗi lần gấp đôi có tác dụng gần như nhau.* Bài báo của Romps và hai người khác đưa ra chính lí do này, trong tên bài và trong bài [@romps2022].
 
