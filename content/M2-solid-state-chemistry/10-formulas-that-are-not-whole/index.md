@@ -38,7 +38,7 @@ After this chapter you can:
 3. Which three things do you count to check an equation with defects?
 4. For $\ce{N2O4(g) <=> 2NO2(g)}$ the constant is $K$. By which factor does $p(\ce{NO2})$ change when the pressure of $\ce{N2O4}$ becomes 100 times larger?
 
-The answers are these. In question 1 the sign is $\mathrm{V_{Fe}^{\prime\prime}}$, because nothing is there and $+2$ belongs there (@sec:vac-signs). In question 2 you need the mass of a mole of $\ce{FeO}$ and Avogadro's constant (@eq:cub-density). In question 3 you count places, mass and charge (@law:vac-three-balances). In question 4 the factor is 10, for the pressure of $\ce{NO2}$ stands squared in $K$ (@law:far-mass-action).
+The answers are these. In question 1 the sign is $\mathrm{V_{Fe}^{\prime\prime}}$, because nothing is there and $+2$ belongs there (@sec:vac-signs). In question 2 you need the mass of a mole of $\ce{FeO}$ and Avogadro's constant @eq:cub-density. In question 3 you count places, mass and charge (@law:vac-three-balances). In question 4 the factor is 10, for the pressure of $\ce{NO2}$ stands squared in $K$ (@law:far-mass-action).
 
 If question 4 was hard, read @sec:far-power once more. The middle of this chapter is a question of the same kind.
 

@@ -12,8 +12,8 @@ You need @fig:fex-lab-weigh on paper. The molar masses are 55.845 g/mol for iron
 
 1. Compute $x$ for each of the six samples, and fill the fourth column.
 2. Compute the volume of the cell in cm³. An edge of 429.97 pm is $4.2997 \times 10^{-8}$ cm. Keep five digits.
-3. Compute the density with empty places for iron (@eq:fex-empty). Two samples are enough by hand. For all six a table on a computer is faster.
-4. Divide by $1 - x$, and you have the density with added oxygen (@eq:fex-added).
+3. Compute the density with empty places for iron @eq:fex-empty. Two samples are enough by hand. For all six a table on a computer is faster.
+4. Divide by $1 - x$, and you have the density with added oxygen @eq:fex-added.
 5. Take "measured minus computed" for both models, and write the mean into the last line. Which model stays?
 6. Draw the edge against $x$ on squared paper. Lay the ruler through the points. By how many picometres does the edge fall when $x$ grows by 0.01?
 7. Follow your line to $x = 0$. Which edge do you read there? How far away is the nearest sample?

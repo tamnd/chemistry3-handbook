@@ -155,7 +155,7 @@ The mixed crystals of $\ce{NaCl}$ and $\ce{KCl}$ in @fig:fex-edges lie above the
 :::
 
 ::: exercise exr:fex-half-an-oxygen {level=3 kind=derivation}
-An oxide $\mathrm{MO_{2-\delta}}$ has the pattern of fluorite. The metal can have the charges $+4$ and $+3$. Now $\delta$ goes from 0 to 0.5.
+An oxide $\mathrm{MO}_{2-\delta}$ has the pattern of fluorite. The metal can have the charges $+4$ and $+3$. Now $\delta$ goes from 0 to 0.5.
 
 1. Show that the share of $\ce{M^3+}$ is $2\delta$.
 2. Which formula and which charges does the end have? Why can $\delta$ not go further in this way?

@@ -42,7 +42,7 @@ When defects are few, they behave like dissolved particles. The law of mass acti
 
 1. Write the constant. The oxide ions and the iron ions of the crystal are nearly all at home, so their shares are close to 1. With $p$ for the pressure of oxygen in bar
 $$ K = \frac{[\mathrm{Fe_{Fe}^{\bullet}}]^2\,[\mathrm{V_{Fe}^{\prime\prime}}]}{p^{1/2}} . $$
-2. The crystal is neutral, so $[\mathrm{Fe_{Fe}^{\bullet}}] = 2\,[\mathrm{V_{Fe}^{\prime\prime}}]$ (@eq:fex-neutral).
+2. The crystal is neutral, so $[\mathrm{Fe_{Fe}^{\bullet}}] = 2\,[\mathrm{V_{Fe}^{\prime\prime}}]$ @eq:fex-neutral.
 3. Put the second line into the first one:
 $$ K = \frac{4\,[\mathrm{V_{Fe}^{\prime\prime}}]^3}{p^{1/2}} . $$
 4. Solve for the share of empty places:

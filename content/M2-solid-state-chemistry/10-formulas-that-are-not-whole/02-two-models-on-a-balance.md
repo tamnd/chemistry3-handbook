@@ -18,7 +18,7 @@ You used the same idea for calcium in salt (@sec:vac-density). There the two lin
 
 ## Who pays for the missing charge? {#sec:fex-charges}
 
-Before we weigh, settle the charge. A $\ce{Fe^2+}$ that leaves takes two positive charges with it. What is left is a place that counts as $-2$, or $\mathrm{V_{Fe}^{\prime\prime}}$ (@eq:vac-charge). The crystal as a whole must be neutral. Who gives the two positive charges back?
+Before we weigh, settle the charge. A $\ce{Fe^2+}$ that leaves takes two positive charges with it. What is left is a place that counts as $-2$, or $\mathrm{V_{Fe}^{\prime\prime}}$ @eq:vac-charge. The crystal as a whole must be neutral. Who gives the two positive charges back?
 
 ::: figure fig:fex-three-charges {fig=m2-10-iron-with-three-charges width=1}
 One empty place and two iron ions with three charges. In the signs of Chapter 9 the sum is zero.

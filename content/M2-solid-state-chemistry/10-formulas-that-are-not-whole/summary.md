@@ -15,7 +15,7 @@ The chapter in six pictures.
 - *Density.* Two models with one formula differ by the factor $1/(1-x)$. In wüstite the places for iron are empty (@sec:fex-density).
 - *Air.* Oxygen is a partner in the equilibrium. For few gaps with two charges their share grows with $p^{1/6}$, and the exponent tells the charge (@der:fex-sixth-root).
 - *One ion for another.* In a solid solution the edge moves almost along a straight line. The line is a rule from experience, with exceptions (@law:fex-vegard).
-- *On purpose.* Each pair of yttrium ions in zirconia empties one oxygen place, and it stays empty in the cold (@eq:fex-yttria).
+- *On purpose.* Each pair of yttrium ions in zirconia empties one oxygen place, and it stays empty in the cold @eq:fex-yttria.
 - *Order.* Many gaps do not stay single. They form groups, rows and at last new compounds with large whole numbers (@sec:fex-new-compound).
 
 ## What goes wrong, and what helps
