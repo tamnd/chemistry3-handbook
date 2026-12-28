@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="180.07pt" viewBox="0 0 377.22 180.07">
 <!-- figure e3-10-loose-close-squeezed from figs/E3/e3-10-drops.py, function squeezed; fig:yol-loose-close -->
-<metadata id="m3-figure">{"name": "e3-10-loose-close-squeezed", "source": "figs/E3/e3-10-drops.py", "function": "squeezed", "labels": ["fig:yol-loose-close"], "sha256": "1ddc99a5e4298ee73b84b0be734fd7eaf3acb53d51957fea44cda2f5c3c90ba7", "kind": "particles", "alt": "Three boxes. At 30 percent, yellow drops far from each other in blue water. At 64 percent, round drops that touch from wall to wall. At 80 percent, drops with flat sides and round corners, with only thin blue films between them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-loose-close-squeezed", "source": "figs/E3/e3-10-drops.py", "function": "squeezed", "labels": ["fig:yol-loose-close"], "sha256": "3f9da3ffdc2b8b12da0c0f5030560c86636ef823d151298f17c0d6b39104b3dc", "kind": "particles", "alt": "Three boxes. At 30 percent, yellow drops far from each other in blue water. At 64 percent, round drops that touch from wall to wall. At 80 percent, drops with flat sides and round corners, with only thin blue films between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

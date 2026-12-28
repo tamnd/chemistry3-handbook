@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-10-halve-the-drop from figs/E3/e3-10-drops.py, function halve; fig:yol-halve -->
-<metadata id="m3-figure">{"name": "e3-10-halve-the-drop", "source": "figs/E3/e3-10-drops.py", "function": "halve", "labels": ["fig:yol-halve"], "sha256": "1ddc99a5e4298ee73b84b0be734fd7eaf3acb53d51957fea44cda2f5c3c90ba7", "kind": "drawing", "alt": "Left, one large yellow ball of the width d. An arrow goes to eight balls of half the width, two rows of four. Below: volume 1 and area 1 on the left, volume 1 and area 8 times one quarter, which is 2, on the right."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-halve-the-drop", "source": "figs/E3/e3-10-drops.py", "function": "halve", "labels": ["fig:yol-halve"], "sha256": "3f9da3ffdc2b8b12da0c0f5030560c86636ef823d151298f17c0d6b39104b3dc", "kind": "drawing", "alt": "Left, one large yellow ball of the width d. An arrow goes to eight balls of half the width, two rows of four. Below: volume 1 and area 1 on the left, volume 1 and area 8 times one quarter, which is 2, on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

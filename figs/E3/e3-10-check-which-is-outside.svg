@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure e3-10-check-which-is-outside from figs/E3/e3-10-drops.py, function outside; fig:yol-check-outside -->
-<metadata id="m3-figure">{"name": "e3-10-check-which-is-outside", "source": "figs/E3/e3-10-drops.py", "function": "outside", "labels": ["fig:yol-check-outside"], "sha256": "1ddc99a5e4298ee73b84b0be734fd7eaf3acb53d51957fea44cda2f5c3c90ba7", "kind": "particles", "alt": "Three boxes A, B and C. A: blue with yellow drops, each with a red line around it. B: yellow with blue drops, each with a red line around it. C: blue with yellow drops without any line."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-check-which-is-outside", "source": "figs/E3/e3-10-drops.py", "function": "outside", "labels": ["fig:yol-check-outside"], "sha256": "3f9da3ffdc2b8b12da0c0f5030560c86636ef823d151298f17c0d6b39104b3dc", "kind": "particles", "alt": "Three boxes A, B and C. A: blue with yellow drops, each with a red line around it. B: yellow with blue drops, each with a red line around it. C: blue with yellow drops without any line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

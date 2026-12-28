@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="252.07pt" viewBox="0 0 372.49 252.07">
 <!-- figure e3-10-summary-soft-foods from figs/E3/e3-10-foams.py, function soft_foods; fig:yol-summary -->
-<metadata id="m3-figure">{"name": "e3-10-summary-soft-foods", "source": "figs/E3/e3-10-foams.py", "function": "soft_foods", "labels": ["fig:yol-summary"], "sha256": "d782e1d4a9c1d85ed5f580eb0d6d92165a863000d5051c0cbeafd82595befa25", "kind": "drawing", "alt": "Eight cards, each with a small box that shows the pieces and what is outside. Milk, cream and mayonnaise: fat in water, held by skins, in mayonnaise also by the crowd. Butter: water in fat, held by crystals of fat. Beaten egg white: air in water, held by a net of protein. Whipped cream: air and fat in water, held by a net of joined drops. Bread: air in a set wall. Ice cream: ice, air and fat in syrup."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-summary-soft-foods", "source": "figs/E3/e3-10-foams.py", "function": "soft_foods", "labels": ["fig:yol-summary"], "sha256": "ef7d395d804e7d5b509be81bef4adee2be114b649dd3668c1f52ff7e9678f489", "kind": "drawing", "alt": "Eight cards, each with a small box that shows the pieces and what is outside. Milk, cream and mayonnaise: fat in water, held by skins, in mayonnaise also by the crowd. Butter: water in fat, held by crystals of fat. Beaten egg white: air in water, held by a net of protein. Whipped cream: air and fat in water, held by a net of joined drops. Bread: air in a set wall. Ice cream: ice, air and fat in syrup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

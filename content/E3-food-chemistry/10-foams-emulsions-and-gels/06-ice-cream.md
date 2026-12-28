@@ -41,7 +41,7 @@ The mix had 91 mL before the freezing: 62 of water, 10.9 of fat and 18.1 of diss
 *What this means.* The fat is the smallest part, and it does the hardest work: it holds up the air, which has four times its volume.
 :::
 
-Studies report quite different overruns. In one with light ice cream it was around 50 percent and in one case 62 percent [@hossain2021]. One can put in much more. An overrun of 100 percent means that half of the tub is air, and one litre weighs about 550 g.
+Studies report different overruns. In one with light ice cream it was around 50 percent and in one case 62 percent [@hossain2021]. One can put in much more. An overrun of 100 percent means that half of the tub is air, and one litre weighs about 550 g.
 
 Is that cheating? Air is no poor filler. It makes the thing what it is. But a price for one litre does not tell you how much of the litre is air. The label tells it, if it has both the volume and the mass. @sec:yol-lab-tubs works this out for ten tubs.
 

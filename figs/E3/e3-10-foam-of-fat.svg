@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-foam-of-fat from figs/E3/e3-10-foams.py, function foam_fat; fig:yol-foam-fat -->
-<metadata id="m3-figure">{"name": "e3-10-foam-of-fat", "source": "figs/E3/e3-10-foams.py", "function": "foam_fat", "labels": ["fig:yol-foam-fat"], "sha256": "d782e1d4a9c1d85ed5f580eb0d6d92165a863000d5051c0cbeafd82595befa25", "kind": "particles", "alt": "Left, two white bubbles in pale blue liquid. Yellow drops of fat sit on their borders and form a chain from one bubble to the other. Right, two drops enlarged: each has straight brown crystals in it, one crystal of the left drop goes through both skins into the right drop, and a yellow neck joins them."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-foam-of-fat", "source": "figs/E3/e3-10-foams.py", "function": "foam_fat", "labels": ["fig:yol-foam-fat"], "sha256": "ef7d395d804e7d5b509be81bef4adee2be114b649dd3668c1f52ff7e9678f489", "kind": "particles", "alt": "Left, two white bubbles in pale blue liquid. Yellow drops of fat sit on their borders and form a chain from one bubble to the other. Right, two drops enlarged: each has straight brown crystals in it, one crystal of the left drop goes through both skins into the right drop, and a yellow neck joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

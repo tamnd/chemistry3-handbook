@@ -14,7 +14,7 @@ Look at what is strange here. Oil runs. Vinegar runs. A yolk runs, too. The mixt
 
 *How does one egg yolk hold a cup of oil?*
 
-The answer has two parts, and most people expect only the first one. The yolk gives a skin to each drop of oil. And then the drops have no room left to move. With these two ideas you can explain a mayonnaise, the cream on a cake, the white of a meringue, the holes in bread and the inside of an ice cream. All of them are the same trick with other actors: something small is cut up very fine in something else, and a skin keeps it so.
+The answer has two parts, and most people expect only the first one. The yolk gives a skin to each drop of oil. And then the drops have no room left to move. With these two ideas you can explain a mayonnaise, the cream on a cake, the white of a meringue, the holes in bread and the inside of an ice cream. All of them are the same trick with other actors: something small is cut up fine in something else, and a skin keeps it so.
 
 This chapter is for paper and for the eye. A cold sauce with raw yolk can carry *Salmonella*, because an egg can have it inside a clean shell [@fdaeggs2026]. So no raw egg is used in any lab here, and no number of this chapter is a recipe.
 

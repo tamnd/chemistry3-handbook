@@ -107,7 +107,7 @@ $5.1\times10^{20}$ molecules, 0.67 g, 1.85 mg for each square metre. One yolk ha
 
 *What else?* Skin. 180 mL of oil in drops of the same size have 2.25 times the area. If there is not enough emulsifier left in the water, the drops get coarser. In a yolk there usually is enough.
 
-The step that one overlooks: 5 percent more or less of the oil share needs a lot of oil and very little water.
+The step that one overlooks: 5 percent more or less of the oil share needs a lot of oil and little water.
 :::
 
 ::: answer exr:yol-butter-yellow
@@ -236,7 +236,7 @@ Drops are not hard, and they are not alike. Water rinses a mayonnaise off, and u
 ::: solution exr:yol-more-than-fits
 *Not hard.* A drop can be pressed flat. The third box of @fig:yol-loose-close has 80 percent, and the water is still outside, in thin films. Flat films can hold any share of oil, and the price is more border and thinner films.
 
-*Not alike.* Small balls fit into the gaps between large ones. If the large ones fill 64 percent and very small ones fill 64 percent of the gaps, then $0.64 + 0.36 \times 0.64 = 0.87$ is full, without any flat place.
+*Not alike.* Small balls fit into the gaps between large ones. If the large ones fill 64 percent and tiny ones fill 64 percent of the gaps, then $0.64 + 0.36 \times 0.64 = 0.87$ is full, without any flat place.
 
 *What decides what is outside.* First, water rinses it off a spoon, and it does not do that with butter (@sec:yol-outside). Second, the photograph: with a dye in the oil, the drops are green (@fig:yol-micrograph). A dye that dissolves only in water would be another way: it spreads through what is outside.
 
