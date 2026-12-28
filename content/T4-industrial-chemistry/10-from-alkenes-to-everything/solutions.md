@@ -103,7 +103,7 @@ Hydrogen; hydrogen bromide; another ethene; water; carbon monoxide with hydrogen
 ::: solution exr:ole-ethene-at-ninety
 *(a)* $0.637/0.80 = 0.796$ t and $0.637/0.90 = 0.708$ t of ethene. $2.00\times(1/0.80 - 1) = 0.50$ t and $2.00\times(1/0.90 - 1) = 0.22$ t of carbon dioxide.
 
-*(b)* Ethene: $300\,000\times(0.796 - 0.708) = 26\,500$ t. Carbon dioxide: $300\,000\times(0.500 - 0.222) = 83\,000$ t.
+*(b)* Ethene: $300{,}000\times(0.796 - 0.708) = 26{,}500$ t. Carbon dioxide: $300{,}000\times(0.500 - 0.222) = 83{,}000$ t.
 
 *(c)* $1/S - 1 = 0.10/2.00 = 0.050$, so $S = 1/1.050 = 0.952$.
 :::
@@ -125,7 +125,7 @@ Hydrogen; hydrogen bromide; another ethene; water; carbon monoxide with hydrogen
 :::
 
 ::: solution exr:ole-turns-of-palladium
-*(a)* 10 t are $10^7/44.05 = 227\,000$ mol of ethanal. 1 g is $1/106.42 = 0.00940$ mol of palladium. The quotient is 24.2 million.
+*(a)* 10 t are $10^7/44.05 = 227{,}000$ mol of ethanal. 1 g is $1/106.42 = 0.00940$ mol of palladium. The quotient is 24.2 million.
 
 *(b)* 8000 hours are $2.88\times10^7$ s. So $24.2/28.8 = 0.84$ turns in a second. A slow and patient worker.
 
@@ -187,7 +187,7 @@ Write $C$ as a fraction, $(p + q/x)$ over $(S_0 - ax)$. At the lowest point the 
 
 *(b)* The slope is zero when $-\dfrac{q}{x^2}(S_0 - ax) + a\left(p + \dfrac{q}{x}\right) = 0$. Times $x^2$: $apx^2 + 2aqx - qS_0 = 0$. The positive root is the formula of the problem.
 
-*(c)* $x = \dfrac{-20 + \sqrt{400 + 18\,000}}{1000} = \dfrac{-20 + 135.6}{1000} = 0.116$. $S = 0.90 - 0.116 = 0.784$. $C = \dfrac{0.637}{0.784}\times\left(1000 + \dfrac{20}{0.116}\right) = 952$ dollars.
+*(c)* $x = \dfrac{-20 + \sqrt{400 + 18{,}000}}{1000} = \dfrac{-20 + 135.6}{1000} = 0.116$. $S = 0.90 - 0.116 = 0.784$. $C = \dfrac{0.637}{0.784}\times\left(1000 + \dfrac{20}{0.116}\right) = 953$ dollars.
 
 *(d)* $x = \dfrac{-10 + \sqrt{100 + 9200}}{500} = 0.173$. $S = 0.834$ and $C = 853$ dollars. The plant pays 100 dollars less for each tonne. Notice that the better silver gives *two* gifts: less burns, and more may react in each pass, so less goes round.
 :::
@@ -203,9 +203,9 @@ For part *(c)* compute what is earned in a year before and after: the worth less
 ::: solution exr:ole-worth-of-a-ratio
 *(a)* The straight share is $r/(1 + r)$, and each straight tonne is worth 400 dollars more than a branched one. With $r$ = 1, 4, 10, 16 and 24 this gives 800, 920, 963.6, 976.5 and 984 dollars.
 
-*(b)* $500\,000\times(984 - 963.6) = 10.2$ million dollars.
+*(b)* $500{,}000\times(984 - 963.6) = 10.2$ million dollars.
 
-*(c)* Before: $500\,000\times(963.6 - 850) = 56.8$ million. After: $490\,000\times(984 - 850) - 4 = 65.7 - 4 = 61.7$ million. The plant gains 4.8 million a year. The change is worth it, but a loss of one or two percent more in speed would eat it up. A better selectivity is never the whole account.
+*(c)* Before: $500{,}000\times(963.6 - 850) = 56.8$ million. After: $490{,}000\times(984 - 850) - 4 = 65.7 - 4 = 61.7$ million. The plant gains 4.8 million a year. The change is worth it, but each percent of speed costs about 0.7 million, so a loss of seven percent more would eat the gain up. A better selectivity is never the whole account.
 :::
 
 ::: answer exr:ole-heat-of-a-loop
@@ -217,7 +217,7 @@ Go from tonnes a year to tonnes in an hour first. A gigajoule in an hour is 0.27
 :::
 
 ::: solution exr:ole-heat-of-a-loop
-*(a)* $100\,000/8000 = 12.5$ t in an hour. $12.5\times3.79 = 47.4$ GJ in an hour, or 13.2 MW.
+*(a)* $100{,}000/8000 = 12.5$ t in an hour. $12.5\times3.79 = 47.4$ GJ in an hour, or 13.2 MW.
 
 *(b)* $13.2\times10^6/(4180\times20) = 157$ kg in each second. That is a full bathtub each second, 570 m³ in an hour.
 
@@ -253,7 +253,7 @@ The energy for one mole is the charge of two moles of electrons times the voltag
 ::: solution exr:ole-cheap-electricity
 *(a)* $44.05/(28.05 + 18.02) = 95.6$ percent. With the hydrogen as a second product everything is used.
 
-*(b)* $2\times96\,485\times3.0 = 579$ kJ for each mole. For one tonne $579/44.05 = 13.1$ GJ, or $13.1/3.6 = 3.65$ MWh.
+*(b)* $2\times96{,}485\times3.0 = 579$ kJ for each mole. For one tonne $579/44.05 = 13.1$ GJ, or $13.1/3.6 = 3.65$ MWh.
 
 *(c)* $3.65\times50 = 183$ dollars. The hydrogen weighs $2.016/44.05 = 45.8$ kg for one tonne and brings 92 dollars. So 91 dollars are left to pay.
 

@@ -1,0 +1,8 @@
+"ease (potassium at rest = 1)": "độ thấm (potassium khi nghỉ = 1)"
+"time, ms": "thời gian, ms"
+"inside minus outside, mV": "trong trừ ngoài, mV"
+"potassium at rest": "cân bằng của potassium"
+"sodium at rest": "cân bằng của sodium"
+"potassium": "potassium"
+"sodium": "sodium"
+"Two graphs with the same time from 0 to 5 milliseconds. Above: the ease of sodium starts at 0.04, jumps to 20, falls to 0.001 and comes slowly back; the ease of potassium stays near 1 and rises to 1.8 for a while. Below: the voltage starts at minus 60, jumps to plus 38, falls to about minus 74 and comes back. Dashed lines show the balances of sodium at plus 47 and of potassium at minus 90.": "Hai đồ thị có cùng trục thời gian từ 0 đến 5 mili giây. Bên trên: độ thấm của sodium bắt đầu ở 0,04, nhảy lên 20, tụt xuống 0,001 rồi từ từ trở về; độ thấm của potassium ở gần 1 và có một lúc tăng đến 1,8. Bên dưới: điện áp bắt đầu ở trừ 60, nhảy lên 38, tụt xuống khoảng trừ 74 rồi trở về. Các đường nét đứt cho thấy cân bằng của sodium ở 47 và của potassium ở trừ 90."

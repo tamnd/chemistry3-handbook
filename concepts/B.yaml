@@ -950,7 +950,7 @@
     vi: enzyme giới hạn
   forms:
     en: [restriction enzymes]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/01-scissors-that-read
   prerequisites: [double-helix, enzyme]
 - id: dna-ligase
   term:
@@ -958,13 +958,13 @@
     vi: DNA ligase
   forms:
     en: [DNA ligases]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/02-ends-that-meet
   prerequisites: [double-helix, enzyme]
 - id: recombinant-dna
   term:
     en: recombinant DNA
     vi: DNA tái tổ hợp
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/03-a-text-from-two-places
   prerequisites: [restriction-enzyme, dna-ligase]
 - id: polymerase-chain-reaction
   term:
@@ -1004,17 +1004,17 @@
   term:
     en: CRISPR
     vi: CRISPR
-  home: B3/14-crispr
+  home: B3/14-crispr/01-a-pattern-nobody-ordered
   prerequisites: [nucleic-acid]
 - id: cas9
   term:
     en: Cas9
     vi: Cas9
-  home: B3/14-crispr
+  home: B3/14-crispr/02-a-protein-with-a-guide
   prerequisites: [crispr, enzyme]
 - id: genome-editing
   term:
     en: genome editing
     vi: sự chỉnh sửa bộ gen
-  home: B3/14-crispr
+  home: B3/14-crispr/04-the-cell-does-the-rest
   prerequisites: [cas9, genome]

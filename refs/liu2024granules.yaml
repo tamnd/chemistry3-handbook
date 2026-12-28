@@ -1,0 +1,16 @@
+key: liu2024granules
+type: article
+authors: [Wenyan Liu, Jingxia Cao, Qixin Zhang, Weiqin Wang, Yuanping Ye, Senwang Zhang, Leiyan Wu]
+title: "Interfacial Properties and Structure of Emulsions and Foams Co-Stabilized by Span Emulsifiers of Varying Carbon Chain Lengths and Egg Yolk Granules"
+journal: Foods
+volume: 14
+number: 1
+pages: "35"
+year: 2024
+doi: 10.3390/foods14010035
+url: https://doi.org/10.3390/foods14010035
+accessed: 2026-12-28
+open: true
+note: "Read for one number: the interfacial tension between water and an oil (MCT) without an emulsifier was 22 mN/m."
+uses:
+  E3/10: "What a border between oil and water costs."

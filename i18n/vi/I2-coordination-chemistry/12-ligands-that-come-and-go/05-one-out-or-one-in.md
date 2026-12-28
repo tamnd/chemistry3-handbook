@@ -45,7 +45,7 @@ $$\text{tốc độ} = k_2\,[\ce{ML6}][\ce{Y}]$$
 Gấp đôi Y thì nhanh gấp đôi. Và một Y thích gắn vào kim loại này thì nhanh hơn một Y không thích.
 
 ::: figure fig:exg-newcomer {fig=i2-12-does-the-newcomer-count width=1}
-Tốc độ theo nồng độ của phối tử mới, với một phức chất và hai phối tử mới Y và Z. Trái, một ra trước: cả hai cho cùng một đường nằm ngang. Phải, một vào trước: hai đường thẳng đi qua số không, mỗi đường một độ dốc. Tính từ hai định luật với những hằng số do chúng tôi đặt ra.
+Tốc độ theo nồng độ của phối tử mới, với một phức chất và hai phối tử mới Y và Z. Trái, một ra trước: cả hai cho cùng một đường nằm ngang. Phải, một vào trước: hai đường thẳng đi qua số 0, mỗi đường một độ dốc. Tính từ hai định luật với những hằng số do chúng tôi đặt ra.
 :::
 
 Vậy là có một thí nghiệm. Hãy đổi lượng phối tử mới, rồi đổi chính phối tử mới. Nếu tốc độ không bận tâm thì một ra trước. Nếu có thì một vào trước, hoặc ít nhất cũng giúp một tay.
@@ -57,7 +57,7 @@ Các ion hình vuông ở @sec:exg-mark đã qua phép thử này. Với $\ce{[N
 
 1. Cái nào đi theo cách một ra trước?
 2. Cái nào đi theo cách một vào trước?
-3. Cái thứ ba bắt đầu ở trên số không rồi đi lên. Hãy giải thích đơn giản bằng cả hai cách cùng một lúc.
+3. Cái thứ ba bắt đầu ở trên số 0 rồi đi lên. Hãy giải thích đơn giản bằng cả hai cách cùng một lúc.
 :::
 
 ::: figure fig:exg-check-way {fig=i2-12-check-which-way width=1}

@@ -8,7 +8,7 @@ One high hurdle stops everybody. But who wants to eat behind it? At pH 2 or at a
 
 A group in Germany has measured twenty batches of a salami to which no nitrite is added [@buhler2026]. When it left the factory it had a mean pH of 5.17 and a mean water activity of 0.881. Look for it on the map (@fig:hur-map).
 
-The pH by itself does nothing against *Listeria*, which grew down to 4.4. The water activity stops *Listeria* and *Salmonella*, and it does not stop *Staphylococcus aureus*, with its 0.83. So why does this sausage work?
+The pH by itself does nothing against *Listeria*, which grew down to 4.4. The water activity stops *Listeria* and *Salmonella*, and it does not stop *Staphylococcus aureus*, with its 0.83. So why does this sausage keep?
 
 Because it does not start with this water activity. In the first days the meat is wet, and there the danger is greatest. Good bacteria are in it from the start, and they make lactic acid out of sugar. After about a week the pH is below 5. They also eat what others would need. While the sausage dries, for weeks, the acid holds the place. Later the dryness takes over, and the pH may go up a little again, as it did in this one. The smoke guards the skin, and the cool room slows down everybody. The hurdles do not all stand there at the same time. They come one after the other, like runners who hand on a stick.
 
@@ -34,7 +34,7 @@ You can now read a label in a new way. Take three foods.
 
 - *A jam.* Sugar lowers the water activity to about 0.86. Fruit has acid, near pH 3. It was filled in hot. The lid keeps out mould. When you open it the last hurdle falls, and so it says "keep cold after opening".
 - *A soft cheese.* Its rind has a water activity near 1, and it gets less sour while it ripens. Few hurdles are left: the good moulds on the rind, and the cold. Soft ripened cheese is one of the foods in which *Listeria* has been found [@wikipedialisteria2026]. So the date is short.
-- *A salami.* Salt, dryness, acid, good bacteria and smoke. It can do without the cold until it is cut.
+- *A salami.* Salt, dryness, acid, good bacteria and smoke. Some hang in the shop without cold, because the factory has planned and tested them for this. What to do with one at home is on its label.
 
 ::: figure fig:hur-check-remove {fig=e3-11-check-remove-one width=1}
 For the check question 2. A factory changes a recipe. The hurdles before and after. An invented product.

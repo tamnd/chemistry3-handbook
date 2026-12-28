@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Chúng tôi đã tìm các nghiên cứu về việc người học hình dung buổi đầu của hoá học thế nào, và không tìm thấy nghiên cứu nào. Vì vậy hai ý nghĩ dưới đây là những ý mà chúng tôi *chờ đợi* sẽ gặp, vì chúng tôi đã gặp chúng trong sách, trong phim và trong chính mình.
+Chúng tôi đã tìm các nghiên cứu về việc người học hình dung buổi đầu của hoá học thế nào, và không tìm thấy nghiên cứu nào. Vì vậy hai ý nghĩ dưới đây là những ý mà chúng tôi *nghĩ sẽ* gặp, vì chúng tôi đã gặp chúng trong sách, trong phim và trong chính mình.
 
 ::: misconception mis:fcm-book-in-europe (Hoá học bắt đầu bằng một cuốn sách ở châu Âu)
 "Lúc đầu người ta làm được nhờ may rủi. Rồi có người ở châu Âu viết một cuốn sách, và hoá học bắt đầu." Hãy đặt các nơi trong chương này lên bản đồ trước khi trả lời.

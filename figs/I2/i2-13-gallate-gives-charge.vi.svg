@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-13-gallate-gives-charge from figs/I2/i2-13-ink.py, function gives; fig:wrk-gallate-gives -->
-<metadata id="m3-figure">{"name": "i2-13-gallate-gives-charge", "source": "figs/I2/i2-13-ink.py", "function": "gives", "labels": ["fig:wrk-gallate-gives"], "sha256": "8534d33e94d1a702b6e68a8bb2d019298503583abf2bb3d46b7e859c0698a5d7", "kind": "orbital", "sidecar": "8afb487904acdfbbd23aff5d022099445356027f21afa995af56074ae11e9174", "alt": "Left: five boxes of iron(III) in two shelves with one arrow up in each. A jump from the lower to the upper shelf is crossed out, since a spin would have to turn. Right: a shelf of the ligand with a pair, and an arrow of 214 kJ/mol to the boxes of the iron."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-gallate-gives-charge", "source": "figs/I2/i2-13-ink.py", "function": "gives", "labels": ["fig:wrk-gallate-gives"], "sha256": "8534d33e94d1a702b6e68a8bb2d019298503583abf2bb3d46b7e859c0698a5d7", "kind": "orbital", "sidecar": "cb8f98948b6b2c21c6e09ec794ed77c8251e9390e9780dd632f3ea3fdae0b306", "alt": "Left: five boxes of iron(III) in two shelves with one arrow up in each. A jump from the lower to the upper shelf is crossed out, since a spin would have to turn. Right: a shelf of the ligand with a pair, and an arrow of 214 kJ/mol to the boxes of the iron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,12 +27,12 @@ $$(0{,}4\,a - 0{,}6\,b)\,\Delta_\mathrm{o}.$$
 Chúng ta viết nó thành số dương khi các electron nằm thấp hơn. Nhiều sách lại ghi dấu trừ. Trước khi chép một bảng, hãy xem cuốn sách ấy dùng cách nào.
 
 ::: pitfall pit:hmp-gap-and-gain (Khe chưa phải là phần lợi)
-Khe là khoảng cách giữa hai kệ. Năng lượng bền hoá là phần lợi của tất cả các electron d cộng lại. Với nickel, khe là 102 kJ/mol còn năng lượng bền hoá là 122. Với manganese(II), khe cũng là 102, còn năng lượng bền hoá bằng không.
+Khe là khoảng cách giữa hai kệ. Năng lượng bền hoá là phần lợi của tất cả các electron d cộng lại. Với nickel, khe là 102 kJ/mol còn năng lượng bền hoá là 122. Với manganese(II), khe cũng là 102, còn năng lượng bền hoá bằng 0.
 :::
 
 ## Ion nào không được lợi gì {#sec:hmp-count}
 
-Bây giờ hãy đi dọc theo hàng, từ không electron đến mười, luôn luôn với spin cao. Ba electron đầu lần lượt ngồi xuống dưới. Mỗi electron đem về 0,4, nên tổng tăng dần: 0,4, 0,8, 1,2. Electron thứ tư phải lên trên, electron thứ năm cũng vậy. Mỗi electron lấy đi 0,6: còn 0,6, rồi 0. Từ electron thứ sáu, mọi chuyện lặp lại từ đầu.
+Bây giờ hãy đi dọc theo hàng, từ 0 electron đến 10, luôn luôn với spin cao. Ba electron đầu lần lượt ngồi xuống dưới. Mỗi electron đem về 0,4, nên tổng tăng dần: 0,4, 0,8, 1,2. Electron thứ tư phải lên trên, electron thứ năm cũng vậy. Mỗi electron lấy đi 0,6: còn 0,6, rồi 0. Từ electron thứ sáu, mọi chuyện lặp lại từ đầu.
 
 ::: figure fig:hmp-stabilization {fig=i2-07-stabilization-of-d0-to-d10 width=1}
 Năng lượng bền hoá với sáu phối tử và spin cao, tính theo khe. Từ 5 đến 10, bức tranh của đoạn 0 đến 5 hiện ra thêm một lần nữa.
@@ -40,8 +40,8 @@ Năng lượng bền hoá với sáu phối tử và spin cao, tính theo khe. T
 
 Hai cái bướu. Để có chúng, ta chưa hề nhìn đến một con số nhiệt nào, chỉ cần hai số 0,4 và 0,6 cùng một quy tắc xếp chỗ.
 
-::: law law:hmp-zero-for-0-5-10 (Không, năm và mười) {lean="none: a sum over a filling, done by hand in the text"}
-Khi spin cao, ion có 0, 5 hoặc 10 electron d có năng lượng bền hoá bởi trường tinh thể bằng không. Điều này đúng với sáu láng giềng giống nhau và cả với bốn, dù khe rộng bao nhiêu.
+::: law law:hmp-zero-for-0-5-10 (0, 5 và 10) {lean="none: a sum over a filling, done by hand in the text"}
+Khi spin cao, ion có 0, 5 hoặc 10 electron d có năng lượng bền hoá bởi trường tinh thể bằng 0. Điều này đúng với sáu láng giềng giống nhau và cả với bốn, dù khe rộng bao nhiêu.
 :::
 
 Vì sao với khe nào cũng phải thế? Có năm electron độc thân thì mỗi orbital trong năm orbital giữ đúng một electron. Có orbital đi lên, có orbital đi xuống, còn mức trung bình thì không nhúc nhích. Với mười electron cũng vậy, khi mỗi orbital giữ hai. Còn khi không có electron nào thì chẳng có ai để được lợi.

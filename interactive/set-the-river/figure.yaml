@@ -5,13 +5,13 @@
 # The checks were computed by halving the interval of the slope and by small steps. The still picture is figs/E2/e2-08-sag.py (four-rivers).
 inputs:
   - key: demand
-    label: {en: "Oxygen demand below the pipe, mg/L", vi: "Nhu cầu oxy ngay sau ống xả, mg/L"}
+    label: {en: "Oxygen demand below the pipe, mg/L", vi: "Nhu cầu oxygen ngay sau đường ống, mg/L"}
     min: 0
     max: 40
     step: 5
     start: 20
   - key: air
-    label: {en: "New air at 20 °C, part of the deficit each day", vi: "Oxy mới từ không khí ở 20 °C, phần của độ thiếu hụt mỗi ngày"}
+    label: {en: "New air at 20 °C, part of the deficit each day", vi: "Oxygen mới từ không khí ở 20 °C, phần của độ thiếu hụt mỗi ngày"}
     min: 0.2
     max: 2
     step: 0.1
@@ -28,7 +28,7 @@ readout:
     unit: ""
     digits: 1
   - key: oxygen
-    label: {en: "Oxygen there, mg/L", vi: "Oxy ở đó, mg/L"}
+    label: {en: "Oxygen there, mg/L", vi: "Oxygen ở đó, mg/L"}
     unit: ""
     digits: 1
   - key: left
@@ -38,16 +38,16 @@ readout:
 say:
   gone:
     en: "The oxygen is gone. Here the formula is no longer valid."
-    vi: "Oxy đã hết. Ở đây công thức không còn đúng nữa."
+    vi: "Oxygen đã hết. Ở đây công thức không còn đúng nữa."
   pipe:
     en: "The air is faster than the waste. The oxygen rises from the pipe on."
-    vi: "Không khí nhanh hơn chất thải. Oxy tăng ngay từ ống xả."
+    vi: "Không khí nhanh hơn chất thải. Oxygen tăng ngay từ đường ống."
   low:
     en: "At the worst place there is less than 5 mg/L."
-    vi: "Ở chỗ tệ nhất, oxy ít hơn 5 mg/L."
+    vi: "Ở chỗ xấu nhất, oxygen ít hơn 5 mg/L."
   enough:
     en: "At the worst place there is still 5 mg/L or more."
-    vi: "Ở chỗ tệ nhất vẫn còn từ 5 mg/L trở lên."
+    vi: "Ở chỗ xấu nhất vẫn còn từ 5 mg/L trở lên."
 checks:
   - in: {demand: 20, air: 0.6, warmth: 20}
     out: {day: 2.13951295391, oxygen: 3.82684210526, left: 10.5263157895, say: low}

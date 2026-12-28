@@ -28,7 +28,7 @@ Hốc loại thứ nhất có bốn ion oxide vây quanh, thành hình tứ di�
 Một khối lập phương của magnesium chromite, dựng lên trong ba bước. Cạnh dài 832,9 pm. Trong hình động, bạn xoay được nó.
 :::
 
-Hãy đếm trong @fig:hmp-cell: 8 magnesium, 16 chromium, 32 ion oxide. Không phải hốc nào cũng có người ở. Một khối như thế có chỗ cho 64 ion có bốn láng giềng và 32 ion có sáu láng giềng, vậy cứ tám hốc nhỏ thì bảy hốc bỏ trống, còn loại kia thì trống một nửa [@tarantino2016]. Các ion thừa chỗ để ngồi theo cách khác. Vậy vì sao chúng lại ngồi như thế này?
+Hãy đếm trong @fig:hmp-cell: 8 magnesium, 16 chromium, 32 ion oxide. Không phải hốc nào cũng có người ở. Một khối như thế có chỗ cho 64 ion có bốn láng giềng và 32 ion có sáu láng giềng, vậy cứ tám hốc nhỏ thì bảy hốc bỏ trống, còn loại kia thì trống một nửa [@tarantino2016]. Các ion có thừa chỗ để ngồi theo cách khác. Vậy vì sao chúng lại ngồi như thế này?
 
 ## Một cái hốc đáng giá bao nhiêu {#sec:hmp-worth}
 
@@ -51,7 +51,7 @@ Với sáu láng giềng, các electron d được lợi hơn bao nhiêu so vớ
 :::
 
 ::: law law:hmp-site-preference (Hốc nào có lợi hơn cho các electron d) {lean="none: a sum over two fillings, with 4/9 from a model"}
-Khi spin cao và các khoảng cách bằng nhau, ở hốc có bốn láng giềng các electron d không bao giờ được lợi hơn ở hốc có sáu. Tính theo khe của hình bát diện, hốc có sáu hơn 0,844 khi có ba và tám electron d, 0,422 khi có bốn và chín, 0,267 khi có hai và bảy, 0,133 khi có một và sáu, và bằng không khi có không, năm và mười.
+Khi spin cao và các khoảng cách bằng nhau, ở hốc có bốn láng giềng các electron d không bao giờ được lợi hơn ở hốc có sáu. Tính theo khe của hình bát diện, hốc có sáu hơn 0,844 khi có ba và tám electron d, 0,422 khi có bốn và chín, 0,267 khi có hai và bảy, 0,133 khi có một và sáu, và bằng 0 khi có 0, 5 và 10.
 :::
 
 Ta gọi phần hơn này là *lá phiếu* của một ion. Nó là một năng lượng, không phải một ý kiến. Vậy các electron d chỉ bỏ phiếu cho hốc có sáu, hoặc không bỏ phiếu. Nhưng trong mỗi công thức vẫn phải có một ion vào hốc có bốn. Ai vào? Ion nào mất ít nhất.

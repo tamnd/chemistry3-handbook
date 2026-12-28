@@ -67,7 +67,7 @@ A enzyme, B air, C microbe, D water.
 :::
 
 ::: solution exr:hur-who-was-it
-A: "within an hour, only on the outside". Microbes need longer, and the cut gives the enzyme its oxygen. B: "dry" rules out microbes, and the smell of paint is the sign of oxidized fat. C: "bubbles" are a gas that somebody makes, and the soup stood for two days. It goes away without being tasted. D: "weighs less" means that something has left, and it was water.
+A: "within an hour, only on the outside". Microbes need longer, and the cut gives the enzyme its oxygen. B: "dry" rules out microbes, and the smell of paint is the sign of oxidized fat. C: "bubbles" are a gas that somebody makes, and the soup stood for two days. It goes into the bin, and nobody tastes it. D: "weighs less" means that something has left, and it was water.
 :::
 
 ::: answer exr:hur-read-z

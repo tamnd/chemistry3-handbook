@@ -15,7 +15,7 @@ Three ideas make a cracker harder to understand than it is. We found no study th
 :::
 
 ::: figure fig:crk-error-most-stable {fig=t4-09-error-most-stable width=1}
-Where the three states lie at 850 °C and 1 bar: the Gibbs energy for each mole of ethane that went in, computed from the tables of heat and entropy. The hills between them are drawn by hand.
+Where the three states lie at 850 °C and 1 bar: the Gibbs energy for each mole of ethane that went in, computed from the heats and entropies of 25 °C. When they follow the temperature, ethene with hydrogen lies about 8 kJ/mol below the ethane. The hills between them are drawn by hand.
 :::
 
 ::: misconception mis:crk-longer-is-more (Hotter and longer is always more)
@@ -23,7 +23,7 @@ Where the three states lie at 850 °C and 1 bar: the Gibbs energy for each mole 
 
 **Why it feels right.** With a cake it is like that, at least for a while. And in the first tenth of a second it is true here too.
 
-**What is wrong.** *Hotter* does help, if the time gets shorter at the same moment. *Longer* helps only up to the top of the hill (@sec:crk-station). After that each moment turns ethene into soot. At 850 °C the model gives 69 ethene from 100 ethane after a quarter of a second, and 59 after half a second.
+**What is wrong.** *Hotter* does help, if the time gets shorter at the same moment. *Longer* helps only up to the top of the hill (@sec:crk-station). After that each moment turns ethene into soot. At 850 °C the model gives 65 ethene from 100 ethane after 0.21 s, and 54 after half a second.
 
 **A test.** Think of toast. When did you last make it better by leaving it in?
 :::

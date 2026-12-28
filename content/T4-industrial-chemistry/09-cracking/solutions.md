@@ -15,7 +15,7 @@ title: Answers
 1. A lower pressure. Ethene and hydrogen have to meet to go back, and in a thin gas they meet seldom. Ethane needs no partner to break.
 2. It takes room. At the same total pressure the three gases of the equation have less pressure each, so they meet less often.
 3. No. At 500 °C the curve lies near the bottom, at a few percent. The catalyst gets there faster, but there is nothing to get.
-4. Larger, about 88 percent. The gas is thinner than at 2 bar.
+4. Larger, about 83 percent. The gas is thinner than at 2 bar.
 :::
 
 ::: answer chk:a-quarter-of-a-second
@@ -57,7 +57,7 @@ A C−C bond, into a methyl and an ethyl radical; one in the middle, which leave
 
 *(b)* The one in the middle, because it costs 10 kJ/mol less. The radical has its single electron on the middle carbon atom.
 
-*(c)* A hydrogen atom meets the six more often than the two. At 850 °C a difference of 10 kJ/mol counts little: $\mathrm{e}^{-10\,000/(8.314\times1123)} = 0.34$. So each hydrogen at the end is taken about a third as often as one in the middle, but there are three times as many. The two kinds of radicals come out about even. This is only an estimate, because the whole difference of the bonds need not count in the speed.
+*(c)* A hydrogen atom meets the six more often than the two. At 850 °C a difference of 10 kJ/mol counts little: $\mathrm{e}^{-10{,}000/(8.314\times1123)} = 0.34$. So each hydrogen at the end is taken about a third as often as one in the middle, but there are three times as many. The two kinds of radicals come out about even. This is only an estimate, because the whole difference of the bonds need not count in the speed.
 :::
 
 ::: answer exr:crk-turn-propane
@@ -65,9 +65,9 @@ At 962 K, or 689 °C; ethane; one molecule becomes two both times.
 :::
 
 ::: solution exr:crk-turn-propane
-*(a)* $T_1 = 125\,000/130 = 962$ K, which is 689 °C.
+*(a)* $T_1 = 125{,}000/130 = 962$ K, which is 689 °C.
 
-*(b)* Ethane turns at 862 °C. So ethane needs the hotter tube.
+*(b)* By the same simple count, with the numbers of 25 °C, ethane turns at 862 °C. So ethane needs the hotter tube.
 
 *(c)* Most of the disorder comes from the number of molecules in the gas. In both reactions one molecule becomes two, and one of the two is hydrogen.
 :::
@@ -79,7 +79,7 @@ About 0.15 s; 4.5 s⁻¹ and 0.15 s; 26 percent; about 755 °C.
 ::: solution exr:crk-half-life-820
 *(a)* The curve passes between 0.1 and 0.2 s there.
 
-*(b)* $T = 1093.15$ K, so $272\,000/(8.314\times1093.15) = 29.93$. $k = 4.5\times10^{13}\times\mathrm{e}^{-29.93} = 4.5$ s⁻¹, and the half-life is $0.693/4.5 = 0.15$ s.
+*(b)* $T = 1093.15$ K, so $272{,}000/(8.314\times1093.15) = 29.93$. $k = 4.5\times10^{13}\times\mathrm{e}^{-29.93} = 4.5$ s⁻¹, and the half-life is $0.693/4.5 = 0.15$ s.
 
 *(c)* $\mathrm{e}^{-4.53\times0.30} = 0.26$. That is about two half-lives, and two halves make a quarter.
 
@@ -91,25 +91,25 @@ About 0.15 s; 4.5 s⁻¹ and 0.15 s; 26 percent; about 755 °C.
 :::
 
 ::: solution exr:crk-hydrogen-of-a-tonne
-*(a)* One hydrogen comes with each ethene: $10^6/28.05 = 35\,650$ mol, times 2.016 g gives 72 kg.
+*(a)* One hydrogen comes with each ethene: $10^6/28.05 = 35{,}650$ mol, times 2.016 g gives 72 kg.
 
-*(b)* $35\,650\times242$ kJ = 8.6 GJ.
+*(b)* $35{,}650\times242$ kJ = 8.6 GJ.
 
 *(c)* The reaction needs 4.9 GJ, so on paper it is enough. In a furnace a part of the heat leaves with the hot gas of the flame, and the feed and the steam must be heated as well. And the hydrogen would then be missing as a product.
 :::
 
 ::: answer exr:crk-one-bar
-88 percent; 68 percent; 0.47 bar.
+83 percent; 60 percent; 0.45 bar.
 :::
 
 ::: solution exr:crk-one-bar
 Without steam @eq:crk-steam becomes $K = x^2P/(1 - x^2)$, so $x^2 = K/(K + P)$.
 
-*(a)* $x = \sqrt{3.49/4.49} = 0.88$.
+*(a)* $x = \sqrt{2.24/3.24} = 0.83$.
 
-*(b)* $x = \sqrt{3.49/7.49} = 0.68$. Four times the pressure costs a good fifth of the ethene.
+*(b)* $x = \sqrt{2.24/6.24} = 0.60$. Four times the pressure costs more than a quarter of the ethene.
 
-*(c)* From 1 mol of ethane there are $1 + x = 1.88$ mol of gas, and 0.88 of them are hydrogen. That is 47 percent of the pressure, or 0.47 bar.
+*(c)* From 1 mol of ethane there are $1 + x = 1.83$ mol of gas, and 0.83 of them are hydrogen. That is 45 percent of the pressure, or 0.45 bar.
 :::
 
 ::: answer exr:crk-gentle-furnace
@@ -193,7 +193,7 @@ The first half is about speed. The second half is about the end of the reaction,
 :::
 
 ::: answer exr:crk-how-much-steam
-2.7 mol of steam for each mole of ethane.
+5.3 mol of steam for each mole of ethane.
 :::
 
 ::: hint exr:crk-how-much-steam
@@ -205,7 +205,7 @@ Begin with a table of moles. The pressure of each gas is its share of the moles,
 
 *(b)* $\dfrac{x^2}{1 - x} = \dfrac{K(1 + x + n)}{P}$. The right side grows without a limit when $n$ grows. The left side can only grow so if $1 - x$ goes to 0.
 
-*(c)* $n = \dfrac{x^2P}{(1 - x)K} - 1 - x = \dfrac{0.81\times2}{0.10\times3.49} - 1.90 = 2.7$.
+*(c)* $n = \dfrac{x^2P}{(1 - x)K} - 1 - x = \dfrac{0.81\times2}{0.10\times2.24} - 1.90 = 5.3$.
 
 *(d)* All this steam has to be made and heated to 850 °C, and in the cooler it turns to water again. And it takes the room of ethane in the tube, so the plant needs more tubes for the same ethene.
 :::

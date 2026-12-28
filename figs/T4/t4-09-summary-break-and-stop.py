@@ -38,7 +38,7 @@ def views(c):
     c.path([(x, 4.5), (x, 2.0), (x + 2.05, 2.0)], color="ink", width=1.0)
     for j, ink in ((2, GOOD), (3, SOOT)):
         c.path([(x + 1.95 * r[0], 2.0 + 2.9 * r[j]) for r in rows[::40]], color=ink, width=1.8)
-    c.path([(x + 1.95 * 0.226, 2.0), (x + 1.95 * 0.226, 4.6)], color=LINE, width=1.8, dash="dotted")
+    c.path([(x + 1.95 * 0.21, 2.0), (x + 1.95 * 0.21, 4.6)], color=LINE, width=1.8, dash="dotted")
     x = 9.3
     c.rounded_rect(x - 0.3, 2.15, x + 0.3, 4.35, 0.2, fill=tint(STEAM, 0.8), color=STEAM, width=1.2)
     for v in (2.6, 2.9, 3.2, 3.5, 3.8):

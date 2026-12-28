@@ -52,7 +52,7 @@ Có ba kiểu bài tập là của riêng tập này, và chương nào cũng c�
 
 **Điền hộ chiếu.** Bạn nhận một phức chất và vài phép đo, rồi điền những dòng bạn điền được.
 
-**Thí nghiệm nào phân xử được?** Hai người nói hai điều khác nhau về cùng một cái chai. Bạn nêu một phép đo mà kết quả sẽ khác nhau, và nói mỗi người phải chờ đợi kết quả nào. "Đo tất cả" không phải là câu trả lời.
+**Thí nghiệm nào phân xử được?** Hai người nói hai điều khác nhau về cùng một cái chai. Bạn nêu một phép đo mà kết quả sẽ khác nhau, và nói mỗi người phải dự đoán kết quả nào. "Đo tất cả" không phải là câu trả lời.
 
 **Chấm ba hình vẽ.** Một hình đúng, còn hai hình mang một lỗi mà người ta mắc thật. Nói hình nào đúng là nửa dễ hơn. Hãy nói trong một câu rằng hai hình kia sai ở đâu.
 

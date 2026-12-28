@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-10-straight-or-branched from figs/T4/t4-10-straight-or-branched.py, function views; fig:ole-straight-or-branched -->
-<metadata id="m3-figure">{"name": "t4-10-straight-or-branched", "source": "figs/T4/t4-10-straight-or-branched.py", "function": "views", "labels": ["fig:ole-straight-or-branched"], "sha256": "ffc38b889f843d5c4beccd40ca6f12c7a0551e31fd75f0605b0095fa589e7364", "kind": "drawing", "alt": "Propene on the left, with carbon monoxide and hydrogen on two arrows. Above butanal: the new carbon atom stands at the end of a straight chain. Below 2-methylpropanal: the new carbon atom stands on the middle carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-straight-or-branched", "source": "figs/T4/t4-10-straight-or-branched.py", "function": "views", "labels": ["fig:ole-straight-or-branched"], "sha256": "a9b26919636d34834a519943c5d309117084d1fd7a92c5405cd3b55c69df3d4f", "kind": "drawing", "alt": "Propene on the left, with carbon monoxide and hydrogen on two arrows. Above butanal: the new carbon atom stands at the end of a straight chain. Below 2-methylpropanal: the new carbon atom stands on the middle carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,11 +104,11 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 254.9 -45.21 L 238.79 -55.45 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 326.33 -46.06 L 339.48 -53.94 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 327.58 -43.97 L 340.73 -51.88 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 261.24 -147.41 L 245.99 -155.03 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 275.78 -147.41 L 291.04 -155.03 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 268.5 -135.64 L 268.5 -120.76 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 276.52 -110.72 L 288.51 -105.93 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 275.62 -108.48 L 287.6 -103.66 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 259.8 -148.14 L 247.44 -154.32 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 277.23 -148.14 L 289.59 -154.32 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 268.5 -134.02 L 268.5 -122.37 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 278.02 -110.13 L 287.01 -106.53 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#6d28d9" stroke-miterlimit="10" d="M 277.12 -107.86 L 286.1 -104.29 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="20.487" y="110.33"/>
 <use xlink:href="#glyph-0-1" x="26.276" y="110.33"/>
