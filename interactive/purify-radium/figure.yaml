@@ -3,40 +3,40 @@
 # The still picture is figs/F6/f6-11-weights-of-the-salt.py.
 inputs:
   - key: step
-    label: {en: "Times that half of the barium was taken away", vi: "Số lần đã bỏ đi một nửa bari"}
+    label: {en: "Times that half of the barium was taken away", vi: "Số lần đã bỏ đi một nửa barium"}
     min: 0
     max: 22
     step: 1
     start: 0
 readout:
   - key: ba
-    label: {en: "Barium atoms for each radium atom", vi: "Số nguyên tử bari cho mỗi nguyên tử radium"}
+    label: {en: "Barium atoms for each radium atom", vi: "Số nguyên tử barium cho mỗi nguyên tử radium"}
     digits: 2
   - key: share
-    label: {en: "Radium among the metal atoms, in percent", vi: "Radium trong số nguyên tử kim loại, theo phần trăm"}
+    label: {en: "Radium among the metal atoms, in percent", vi: "Phần radium trong số nguyên tử kim loại, tính bằng phần trăm"}
     digits: 3
   - key: rays
     label: {en: "Rays, compared with the first salt", vi: "Tia, so với muối ban đầu"}
     digits: 0
   - key: mean
-    label: {en: "Mean atomic weight", vi: "Khối lượng nguyên tử trung bình"}
+    label: {en: "Mean atomic weight", vi: "Trọng lượng nguyên tử trung bình"}
     digits: 1
 say:
   start:
     en: "The electrometer already sees this salt. The balance says 137, as for pure barium."
-    vi: "Điện kế đã nhận ra muối này. Chiếc cân nói 137, như với bari nguyên chất."
+    vi: "Tĩnh điện kế đã thấy muối này. Cái cân nói 137, như với barium tinh khiết."
   asleep:
     en: "The rays double and double, and the balance sees nothing. Work with one instrument only, and you give up here."
-    vi: "Tia cứ tăng gấp đôi, còn chiếc cân không thấy gì. Nếu chỉ có một dụng cụ, bạn sẽ bỏ cuộc ở đây."
+    vi: "Tia cứ tăng gấp đôi rồi lại gấp đôi, còn cái cân không thấy gì. Nếu chỉ làm với một dụng cụ, bạn sẽ bỏ cuộc ở đây."
   wakes:
     en: "Now the balance wakes. About one metal atom in a hundred must be radium before the weight moves by one."
-    vi: "Bây giờ chiếc cân mới tỉnh. Khoảng một phần trăm nguyên tử kim loại phải là radium thì khối lượng mới tăng một đơn vị."
+    vi: "Bây giờ cái cân mới tỉnh. Trong khoảng một trăm nguyên tử kim loại phải có một radium thì trọng lượng mới dời đi một đơn vị."
   climbs:
     en: "The weight climbs fast. Each step now changes it by more than all the first ten together."
-    vi: "Khối lượng tăng nhanh. Mỗi bước bây giờ làm nó thay đổi nhiều hơn cả mười bước đầu cộng lại."
+    vi: "Trọng lượng leo lên nhanh. Bây giờ mỗi bước dời nó đi nhiều hơn cả mười bước đầu cộng lại."
   stops:
     en: "The number hardly moves any more. That is how you see that the salt is nearly pure."
-    vi: "Con số gần như không đổi nữa. Nhờ vậy bạn biết muối đã gần nguyên chất."
+    vi: "Con số gần như không dời nữa. Nhờ vậy bạn biết muối đã gần tinh khiết."
 # From a program in Python with fractions: 137 plus 88 times the share of radium.
 checks:
   - in: {step: 0}

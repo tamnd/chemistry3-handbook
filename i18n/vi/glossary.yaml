@@ -1053,6 +1053,11 @@ entries:
     home: F2
     source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
     note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project. H272 and H304 are fuller than in the circular, and the notes of F2 Chapter 2 say why"
+  - en: abdominal thrust
+    vi: ép bụng
+    home: S2
+    source: Sức khoẻ và Đời sống, the newspaper of the Ministry of Health of Vietnam
+    note: "first aid for choking, from the age of one year on. The blows between the shoulder blades are vỗ lưng, with the heel of the hand, gót bàn tay. The name thủ thuật Heimlich can stand beside it"
   - en: precautionary statement
     vi: câu phòng ngừa
     home: F2
@@ -7891,6 +7896,11 @@ entries:
     home: F6
     source: choice of this project
     note: a room and its people paid by a firm to look for new substances, a word of history here. No school or university textbook was opened for this term yet
+  - en: X-ray line
+    vi: vạch tia X
+    home: F6
+    source: choice of this project
+    note: the sharp line of one element in the X-rays that it sends out, a word of history here. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6
@@ -10540,5 +10550,155 @@ entries:
   - en: isodesmic reaction
     vi: phản ứng isodesmic
     home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: batch reactor
+    vi: thiết bị phản ứng gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stirred tank reactor
+    vi: thiết bị phản ứng khuấy trộn liên tục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: plug flow reactor
+    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: space time
+    vi: thời gian thể tích
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Damköhler number
+    vi: số Damköhler
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: differential reactor
+    vi: thiết bị phản ứng vi phân
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tanks in series
+    vi: dãy bình khuấy nối tiếp
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semi-batch operation
+    vi: vận hành bán gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: adiabatic line
+    vi: đường đoạn nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steady-state multiplicity
+    vi: đa trạng thái dừng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ignition and extinction
+    vi: bắt cháy và tắt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal runaway
+    vi: mất kiểm soát nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Semenov number
+    vi: số Semenov
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: residence time distribution
+    vi: phân bố thời gian lưu
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tracer experiment
+    vi: thí nghiệm chất chỉ thị dòng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dead zone
+    vi: vùng chết
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: axial dispersion
+    vi: phân tán dọc trục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: segregated flow
+    vi: dòng phân tách
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effective diffusivity
+    vi: hệ số khuếch tán hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Thiele modulus
+    vi: môđun Thiele
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effectiveness factor
+    vi: hệ số hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transport limitation
+    vi: giới hạn do truyền khối
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hot spot
+    vi: điểm nóng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: trickle bed
+    vi: tầng chảy nhỏ giọt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hatta number
+    vi: số Hatta
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enhancement factor
+    vi: hệ số tăng cường
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst deactivation
+    vi: sự mất hoạt tính xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst poison
+    vi: chất đầu độc xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemostat
+    vi: bình nuôi cấy ổn định
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: washout
+    vi: hiện tượng rửa trôi
+    home: T6
     source: choice of this project
     note: "no textbook was opened for this term yet"

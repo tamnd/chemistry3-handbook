@@ -1,0 +1,6 @@
+"A graph with two logarithmic axes: the reported molar mass against the true one, from 1000 to 300,000 grams per mole. A straight blue line lies in an orange band. The band is as thin as the line up to 10,000 and then opens like a trumpet: at 100,000 it goes from 77,000 to 143,000.": "Một đồ thị có hai trục logarit: khối lượng mol báo cáo theo khối lượng mol thật, từ 1000 đến 300 000 gam trên mol. Một đường thẳng màu xanh lam nằm trong một dải màu cam. Dải này mỏng như đường thẳng cho đến 10 000, rồi loe ra như kèn: ở 100 000 nó đi từ 77 000 đến 143 000."
+"true molar mass in g/mol": "khối lượng mol thật, g/mol"
+"reported molar mass in g/mol": "khối lượng mol báo cáo, g/mol"
+"\\textbf{too little base read}": "\\textbf{đọc thiếu base}"
+"\\textbf{too much base read}": "\\textbf{đọc thừa base}"
+"computed": "kết quả tính"

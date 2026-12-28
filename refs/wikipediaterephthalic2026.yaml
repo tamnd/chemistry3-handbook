@@ -9,3 +9,4 @@ open: true
 note: "Read in the version with the number 1380001427."
 uses:
   O2/11: "The acid for bottles from 1,4-dimethylbenzene and air."
+  T4/11: "The solvent of the plant and the part of it that is lost."

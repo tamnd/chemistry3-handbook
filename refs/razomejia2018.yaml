@@ -10,4 +10,5 @@ doi: 10.1016/j.cels.2018.02.004
 open: true
 note: "Read in parts: the model, the counts of repressors with their scatter, the energies, the 4.6 million places and the two constants of the sugar. CC BY 4.0. The data are in the repository of the authors under the MIT licence."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/10: "The measured shares, the energies and the model with two shapes."

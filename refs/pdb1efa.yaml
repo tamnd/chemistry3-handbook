@@ -8,4 +8,5 @@ accessed: 2026-12-27
 open: true
 note: "2.6 angstrom. From C. E. Bell and M. Lewis, 2000. Data files of the archive are free of copyright, CC0 1.0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/10: "The repressor on its place, drawn and measured from the coordinates."

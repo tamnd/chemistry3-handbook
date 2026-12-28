@@ -1,7 +1,7 @@
 ---
 title: Một cái bát ở nhà
 source: content/M1-polymer-chemistry/01-the-bottle-the-bag-and-the-jacket/06-one-bowl-at-home.md
-source_hash: 2bc67e0a
+source_hash: a9af712a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hãy viết điều bạn đoán trước khi bắt đầu. Lấy mã của các
 Mặt bàn trước khi bắt đầu: một bát nước máy, một bát nước muối có nhãn, các mẩu đã đếm nằm trên khay, một cái thìa và một cái khăn.
 :::
 
-::: lab lab:btl-one-bowl-three-groups (Một bát nước, ba nhóm) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces, measuring-jug 1 piece"}
+::: lab lab:btl-one-bowl-three-groups (Một bát nước, ba nhóm) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water, salt 100 g, shop-plastic 8 pieces, safety-glasses 2 pieces, measuring-jug 1 piece, cloth 1 piece"}
 
 Bài thực hành kéo dài nửa giờ. Người lớn cắt các mẩu, và người lớn ở lại cho đến khi nước muối đã đổ hết xuống bồn rửa.
 
@@ -31,7 +31,7 @@ Bài thực hành kéo dài nửa giờ. Người lớn cắt các mẩu, và ng
 - **Cân:** cân nhà bếp có thể có pin cúc áo. Một viên pin mắc trong họng trẻ nhỏ có thể gây tổn thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Nắp pin luôn đóng kín. Sau bài thực hành, cân được cất ở nơi trẻ nhỏ không với tới.
 - **Chỉ có nước và muối.** Không dùng chất lỏng nào khác cho phép thử này. Ở đây nhựa được phân loại bằng cách thả nổi, và không bằng cách nào khác.
 - **Bỏ đi:** các mẩu nhựa cho vào thùng rác nhựa, hoặc vào rác sinh hoạt nếu nơi bạn ở không có thùng riêng. Không mẩu nào được trôi xuống cống. Cả hai thứ nước đổ xuống bồn rửa. Rửa bát, thìa và hai tay.
-- **Nếu có người bị hóc:** nếu người ấy ho được thành tiếng to thì cứ để họ ho, và ở lại bên cạnh. Khi ho không ra tiếng hoặc người ấy không hít vào được, hãy kêu to để có người đến giúp. Dùng gốc bàn tay vỗ mạnh vào giữa hai bả vai, tối đa năm lần, rồi ấn bụng tối đa năm lần, và cứ thế luân phiên. Đừng thọc ngón tay vào miệng người bị hóc. Nếu mẩu nhựa không ra, hãy gọi số cấp cứu và tiếp tục làm. Cách này dùng cho người từ một tuổi trở lên [@nhschoking2026].
+- **Nếu có người bị hóc:** nếu người ấy ho được thành tiếng to thì cứ để họ ho, và ở lại bên cạnh. Khi ho không ra tiếng hoặc người ấy không hít vào được, hãy kêu to để có người đến giúp. Dùng gót bàn tay vỗ mạnh vào giữa hai bả vai, tối đa năm lần, rồi ép bụng tối đa năm lần, và cứ thế luân phiên. Đừng thọc ngón tay vào miệng người bị hóc. Nếu mẩu nhựa không ra, hãy gọi số cấp cứu và tiếp tục làm. Cách này dùng cho người từ một tuổi trở lên [@nhschoking2026].
 - **Nếu trẻ đã nuốt một mẩu nhựa, một viên pin hoặc nước muối:** gọi ngay, và đừng làm cho trẻ nôn. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::

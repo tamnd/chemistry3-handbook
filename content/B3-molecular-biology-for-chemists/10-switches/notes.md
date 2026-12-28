@@ -26,7 +26,7 @@ No person has done @lab:swi-bag-of-slips or @lab:swi-model-and-cells yet. The ex
 
 ## Where it goes
 
-Chapter 11 uses proteins that find their place on DNA and cut there. Chapter 14 begins with another answer of a bacterium to something that comes in from outside. Hormones that act on repressors and helpers are in Volume B4, and networks of switches in Volume B13.
+Chapter 11 uses proteins that find their place on DNA and cut there. Chapter 14 begins with another answer of a bacterium to something that comes in from outside. Hormones that act on repressors and helpers are in Volume B13, and networks of switches in Volume P17.
 
 ## Other books
 
