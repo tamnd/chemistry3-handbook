@@ -24,6 +24,13 @@ SITE = "https://physics.nist.gov"
 PAGE = SITE + "/PhysRefData/Handbook/Tables/{}table5.htm"
 AGENT = "chemistry3-handbook-fetch"
 
+# The same numbers, typed a second time by columns and in other units.
+AGAIN = """column,fluorine,chlorine,bromine,iodine
+protons,9,17,35,53
+distance_per_m,40414.1,88235,368524,760315
+lifetime_ms,1000,,6.3,
+"""
+
 faults = []
 
 
@@ -40,7 +47,7 @@ def table(*path):
 def check():
     levels = {r["atom"]: r for r in table("extract", "levels.csv")}
     lives = {r["atom_at_the_edge"]: float(r["lifetime_s"]) for r in table("extract", "lifetimes.csv")}
-    again = {r["column"]: r for r in table("typed-again", "by-columns.csv")}
+    again = {r["column"]: r for r in csv.DictReader(AGAIN.splitlines())}
     for atom, r in levels.items():
         if r["protons"] != again["protons"][atom]:
             fault(f"{atom}: the protons differ")

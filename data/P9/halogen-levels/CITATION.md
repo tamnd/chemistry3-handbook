@@ -9,7 +9,7 @@
 | --- | --- |
 | `extract/levels.csv` | for four halogen atoms the number of protons and the distance of the two lowest levels, in 1/cm |
 | `extract/lifetimes.csv` | for three copies of one phthalimide, with hydrogen, fluorine or bromine at the edge, the lifetime of the late light in a frozen solution at 77 K |
-| `typed-again/by-columns.csv` | the same numbers, typed by columns and in other units |
+| `AGAIN` in `fetch.py` | the same numbers, typed by columns and in other units |
 
 `fetch.py --check` compares the two typings and prints the table of the lab. Both typings are by one program, so this check is weaker than two separate readers. No person has compared them with the sources yet.
 
