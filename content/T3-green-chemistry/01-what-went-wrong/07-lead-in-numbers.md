@@ -4,6 +4,8 @@ title: Data lab, lead in numbers
 
 A curve that falls tells you when something worked. Can it also tell you *what* worked?
 
+**Not yet tested by a person.** This lab needs paper, a pencil and a ruler. The numbers are from open reports, and no class has worked with them.
+
 ::: lab lab:www-lead-in-numbers (Lead in petrol, 1973 to 1996) {kind=data data=T3/lead-in-petrol}
 **Question.** How fast did the lead leave the petrol, and which step of the law can you see in the numbers?
 

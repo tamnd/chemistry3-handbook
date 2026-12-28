@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p8-11-half-time from figs/P8/p8-11-half-time.py, function half_time; fig:dlv-half-time -->
-<metadata id="m3-figure">{"name": "p8-11-half-time", "source": "figs/P8/p8-11-half-time.py", "function": "half_time", "labels": ["fig:dlv-half-time"], "sha256": "0870f9839265a33ec2b45edb613c345d832b42932248134995a979979218af71", "kind": "graph", "alt": "A graph of the share of pieces that are left against the time, which goes in steps of ten from 1 second to 1 million seconds. Four curves of the same shape fall from 100 to 0 percent. They pass 50 percent at 16 seconds, 2.7 minutes, 27 minutes and 4.5 hours for the ratios 1, 10, 100 and 1000."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-half-time", "source": "figs/P8/p8-11-half-time.py", "function": "half_time", "labels": ["fig:dlv-half-time"], "sha256": "ab0eac792dd5aa621f8b2828b8c8a528a18cbe8b2e6edb0e85f707d7a0e5822e", "kind": "graph", "alt": "A graph of the share of pieces that are left against the time, which goes in steps of ten from 1 second to 1 million seconds. Four curves of the same shape fall from 100 to 0 percent. They pass 50 percent at 16 seconds, 2.7 minutes, 27 minutes and 4.5 hours for the ratios 1, 10, 100 and 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

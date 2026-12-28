@@ -4,7 +4,9 @@ title: Notes
 
 ## Our numbers
 
-*Computed.* The film around our bead comes from the curve for a ball that Davis and Davis give [@davis2003]. The bead itself is invented: 1 s⁻¹, and pores in which molecules move as freely as in water, as in a soft gel. The effectiveness factors come from the formula for a ball in Chapter 9. In that formula the size is a sixth of the diameter.
+*Computed.* The film around our bead comes from the curve for a ball that Davis and Davis give [@davis2003]. The bead itself is invented: 1 s⁻¹, and pores in which molecules move as freely as in water, as in a soft gel. The effectiveness factors come from the formula for a ball in Chapter 9 (@eq:pel-sphere-share). In that formula the size is a sixth of the diameter.
+
+*The same bead, another liquid.* Inside, our bead is the model bead of Chapter 9, with the same $k$, the same $D_\mathrm{eff}$ and the same effectiveness factors. The liquid outside is not the same. In Chapter 9 a molecule moves four times as freely outside as in the pores, with $4.0\times10^{-9}$ m²/s. Here it moves equally fast in both. With the liquid of Chapter 9 and the same stream, the film of the bead of 4 mm would need 8.6 s in place of 21.9 s. Then the pores would have the longest block.
 
 *The map and the three slopes* belong to one model grain in a gas. At 500 K it has $k$ = 100 s⁻¹, $D_\mathrm{eff} = 1.0\times10^{-7}$ m²/s and $k_\mathrm{m}$ = 0.010 m/s for 4 mm. The barrier is 80 kJ/mol, and both diffusions grow with the power 1.75 of the temperature. For water vapour in air the measured power is 2.07 [@marreromason1972], and other gases have others. In the map $k_\mathrm{m}$ grows with one over the size, as in still gas. The numbers are chosen so that all three regions fit into one picture. With a better film the third region begins only where many catalysts are too hot to live.
 

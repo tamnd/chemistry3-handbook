@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p8-11-error-salt-gives-charge from figs/P8/p8-11-error-salt-gives-charge.py, function error_salt_gives_charge; fig:dlv-error-charge -->
-<metadata id="m3-figure">{"name": "p8-11-error-salt-gives-charge", "source": "figs/P8/p8-11-error-salt-gives-charge.py", "function": "error_salt_gives_charge", "labels": ["fig:dlv-error-charge"], "sha256": "ecfd81c4ffc82fea6fdf57b31e096ca865d099ecb33fefe4f12f14af2cc144c0", "kind": "drawing", "alt": "Two pictures. Left, with a red cross: a grain without any charges, and minus signs that swim away. Right, with a green hook: a grain with all its minus charges and plus ions in a thin layer close around it."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-error-salt-gives-charge", "source": "figs/P8/p8-11-error-salt-gives-charge.py", "function": "error_salt_gives_charge", "labels": ["fig:dlv-error-charge"], "sha256": "1fdac7c66a45e6c3959a678eee1a6ef483753952c118cce01797012456879803", "kind": "drawing", "alt": "Two pictures. Left, with a red cross: a grain without any charges, and minus signs that swim away. Right, with a green hook: a grain with all its minus charges and plus ions in a thin layer close around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

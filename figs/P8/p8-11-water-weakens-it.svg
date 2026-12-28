@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure p8-11-water-weakens-it from figs/P8/p8-11-water-weakens-it.py, function water_weakens_it; fig:dlv-water-weakens-it -->
-<metadata id="m3-figure">{"name": "p8-11-water-weakens-it", "source": "figs/P8/p8-11-water-weakens-it.py", "function": "water_weakens_it", "labels": ["fig:dlv-water-weakens-it"], "sha256": "b5e486fd1a79d23fabd3134708efb673d7efd127ae076c9c45f3a6a80ab8f6a1", "kind": "graph", "alt": "Bars for five stuffs in units of ten to the minus twenty joules. Silica 6.5 in air and 0.8 in water, mica 9.9 and 2.1, polystyrene 6.6 and 0.95, Teflon 2.75 and 0.33. Gold has no value in air, and in water 40 calculated and 25 measured."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-water-weakens-it", "source": "figs/P8/p8-11-water-weakens-it.py", "function": "water_weakens_it", "labels": ["fig:dlv-water-weakens-it"], "sha256": "3f75587fe7e205c4623061c41c3e80d0e23ce1d284a094f8d32a2c78e50dfec4", "kind": "graph", "alt": "Bars for five stuffs in units of ten to the minus twenty joules. Silica 6.5 in air and 0.8 in water, mica 9.9 and 2.1, polystyrene 6.6 and 0.95, Teflon 2.75 and 0.33. Gold has no value in air, and in water 40 calculated and 25 measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

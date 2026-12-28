@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p8-11-sixth-or-second from figs/P8/p8-11-sixth-or-second.py, function sixth_or_second; fig:dlv-sixth-or-second -->
-<metadata id="m3-figure">{"name": "p8-11-sixth-or-second", "source": "figs/P8/p8-11-sixth-or-second.py", "function": "sixth_or_second", "labels": ["fig:dlv-sixth-or-second"], "sha256": "c8859d247d99a87a4c4a5d5de869dcee510cfeba6a4eae81e41bd86763bccafc", "kind": "graph", "alt": "A graph with steps of ten on both axes. The charge number goes from 1 to 4. The steep line of the sixth power reaches 729 at 3 and 4096 at 4. The gentle line of the square reaches 9 at 3 and 16 at 4. Measured points for charge 2 lie at 3.0, 4.4 and 8.6. For charge 3 they lie at 69 and 1000, and for charge 4 at 8300."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-sixth-or-second", "source": "figs/P8/p8-11-sixth-or-second.py", "function": "sixth_or_second", "labels": ["fig:dlv-sixth-or-second"], "sha256": "874a8bf453a987f8778de1a9856005c081c4444afa5cebc740dd845e99a42752", "kind": "graph", "alt": "A graph with steps of ten on both axes. The charge number goes from 1 to 4. The steep line of the sixth power reaches 729 at 3 and 4096 at 4. The gentle line of the square reaches 9 at 3 and 16 at 4. Measured points for charge 2 lie at 3.0, 4.4 and 8.6. For charge 3 they lie at 69 and 1000, and for charge 4 at 8300."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

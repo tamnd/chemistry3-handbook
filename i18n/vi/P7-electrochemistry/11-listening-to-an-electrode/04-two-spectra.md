@@ -70,7 +70,7 @@ Vậy phương pháp này vô dụng sao? Không. Nhưng một cái tên cần m
 - *Thay đổi một điều.* Trong một pin ấm hơn, bước qua trở nên nhanh hơn, còn lá kim loại hầu như không đổi. Với diện tích gấp đôi, kích thước thay đổi, còn tần số thì không. Trong một chất lỏng được khuấy, chỉ có vạch dời đi.
 - *Bên cạnh có một con số đã biết.* Một lớp có 5 đến 50 µF/cm². Nếu phép khớp của bạn nói 5000 thì đó không phải là một lớp phẳng nhẵn.
 - *Một chỗ tiếp xúc thứ ba.* Người làm pin thử nghiệm đặt vào một điện cực so sánh, và khi ấy họ thấy riêng một trong hai điện cực (@sec:sit-rulers).
-- *Một nửa sóng.* Nếu đường cong đổi theo thì sóng thứ nhất đã quá lớn.
+- *Một sóng cao bằng một nửa.* Nếu đường cong đổi theo thì sóng thứ nhất đã quá lớn.
 - *Đo lại các điểm chậm.* Nếu chúng không rơi vào các điểm cũ thì pin đã thay đổi trong lúc đo.
 
 Mọi việc này đều là việc của phòng thí nghiệm. Không ai hâm nóng hay mở một pin mua ở cửa hàng.

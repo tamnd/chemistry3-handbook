@@ -685,3 +685,15 @@ symbols:
     concept: ""
     volume: A3/01-inside-the-box
     local: true
+  - latex: 'g'
+    macro: ""
+    meaning: "shift of a group"
+    concept: ""
+    volume: A3/13-validation
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "true mean, with the name of the bottle as the index"
+    concept: ""
+    volume: A3/13-validation
+    local: true

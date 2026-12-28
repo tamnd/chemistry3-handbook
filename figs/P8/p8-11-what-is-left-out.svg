@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.01pt" height="234.27pt" viewBox="0 0 365.01 234.27">
 <!-- figure p8-11-what-is-left-out from figs/P8/p8-11-what-is-left-out.py, function what_is_left_out; fig:dlv-what-is-left-out -->
-<metadata id="m3-figure">{"name": "p8-11-what-is-left-out", "source": "figs/P8/p8-11-what-is-left-out.py", "function": "what_is_left_out", "labels": ["fig:dlv-what-is-left-out"], "sha256": "371aa452b67823b9a17ad4da356a0ddc777972e33dcc247fb415aff52bfa17e9", "kind": "drawing", "alt": "Four small pictures in two rows, each with two pieces of surface that face each other. Rough skin: bumps keep the surfaces apart. Water at the wall: a layer of molecules sits on each surface. Ions that stick: ions sit on the skin itself. Coats: long threads stand out from each surface."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-what-is-left-out", "source": "figs/P8/p8-11-what-is-left-out.py", "function": "what_is_left_out", "labels": ["fig:dlv-what-is-left-out"], "sha256": "b8cda680d7ef871457b9bc35a6760d2592478f6e2955ee1749ac3c24d8b9259a", "kind": "drawing", "alt": "Four small pictures in two rows, each with two pieces of surface that face each other. Rough skin: bumps keep the surfaces apart. Water at the wall: a layer of molecules sits on each surface. Ions that stick: ions sit on the skin itself. Coats: long threads stand out from each surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

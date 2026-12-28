@@ -2198,3 +2198,219 @@ symbols:
     concept: disjoining-pressure
     volume: P8/12-foams-gels-and-guards
     local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a swing"
+    concept: ""
+    volume: P4/14-back-and-forth
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of the light"
+    concept: ""
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a disc that turns"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "constant of Newton's law of cooling for a calorimeter"
+    concept: ""
+    volume: P3/03-the-heat-tables
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: "steepness of the wall of the upper valley"
+    concept: ""
+    volume: P5/08-frozen-nuclei
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "height of a grain"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "steepness of the fall in a column of grains, one divided by a length"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "one divided by kT, in other books"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "ratio of the two heat capacities"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/07-equilibrium-from-spectra
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "function of Mayer"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "share of the tray that the beads cover"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "outer edge of a ring in units of the bead"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "radius of a ball in a liquid"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed constant of the crossing at an electrode, in cm/s"
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a small ball"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "current of a simulation, without a unit"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\mathrm{i}'
+    macro: ""
+    meaning: "imaginary unit"
+    concept: ""
+    volume: P5/10-how-wide-is-a-line
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "any quantity that depends on the temperature"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "factor of a full place"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/14-rates-from-counting
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential at a place"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "resistance inside one pair of the pile"
+    concept: ""
+    volume: P7/02-where-the-voltage-sits
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a tiny ball"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "surface step, a part of the inner potential"
+    concept: ""
+    volume: P7/14-the-absolute-question
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for J(J+1)"
+    concept: ""
+    volume: P6/05-spinning-and-shaking
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance from the middle of an ion or a ball"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "force times the length of a link, divided by kT"
+    concept: ""
+    volume: P6/12-ups-and-downs
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for an energy divided by kT"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "activity coefficient"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "activity"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "selectivity constant of an electrode, a plain number"
+    concept: ""
+    volume: P7/08-walls-that-choose
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant"
+    concept: ""
+    volume: P3
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed of the crossing at an electrode, in metres in a second"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant of a first-order step"
+    concept: ""
+    volume: P7
+    local: true

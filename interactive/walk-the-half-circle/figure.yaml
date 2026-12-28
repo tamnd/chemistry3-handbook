@@ -2,7 +2,7 @@
 # the frequency. The still picture is figs/P7/p7-11-walk-the-half-circle.py.
 inputs:
   - key: lg
-    label: {en: "Frequency, as a power of ten of a hertz", vi: "Tần số, là luỹ thừa của mười tính bằng hertz"}
+    label: {en: "Frequency, as a power of ten of a hertz", vi: "Tần số, là luỹ thừa của mười, tính bằng héc"}
     min: 0
     max: 5
     step: 0.05
@@ -21,22 +21,22 @@ readout:
     unit: "ohm cm²"
     digits: 1
   - key: layer
-    label: {en: "Height of the layer current, as a part of both heights together", vi: "Độ cao dòng của lớp điện so với tổng hai độ cao"}
+    label: {en: "Height of the layer current, as a part of both heights together", vi: "Độ cao của dòng điện vào lớp, so với tổng hai độ cao"}
     unit: "%"
     digits: 0
 say:
   slow:
     en: "A slow wave. Nearly all of the current goes over the border, and the point hardly moves any more."
-    vi: "Sóng chậm. Gần như toàn bộ dòng đi qua ranh giới, và điểm hầu như không nhúc nhích nữa."
+    vi: "Sóng chậm. Gần như cả dòng điện đi qua ranh giới, và điểm hầu như không nhúc nhích nữa."
   arc:
     en: "In between. The layer and the step share the current."
-    vi: "Ở khoảng giữa. Lớp điện và bước phản ứng chia nhau dòng."
+    vi: "Ở khoảng giữa. Lớp và bước qua chia nhau dòng điện."
   top:
     en: "Close to the top. The layer and the step take equally much."
-    vi: "Gần đỉnh. Lớp điện và bước phản ứng nhận phần bằng nhau."
+    vi: "Gần đỉnh. Lớp và bước qua nhận phần bằng nhau."
   fast:
     en: "A fast wave. The layer takes nearly all of the current, and only the liquid is left to see."
-    vi: "Sóng nhanh. Lớp điện nhận gần hết dòng, và chỉ còn thấy chất lỏng."
+    vi: "Sóng nhanh. Lớp nhận gần hết dòng điện, và chỉ còn thấy chất lỏng."
 # By hand for the start: 316.2 Hz gives x = 6.2832 times 316.2 times 5.14e-4 = 1.0213, so 5 + 25.7 / 2.0430 = 17.58.
 checks:
   - in: {lg: 2.5}
