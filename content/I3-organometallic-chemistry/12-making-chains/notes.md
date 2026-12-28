@@ -48,7 +48,7 @@ The substances of this chapter are formulas and drawings. You need none of them,
 | ethene | a gas that catches fire extremely easily (H220); may make people drowsy or dizzy (H336) [@pubchem2026] |
 | hydrogen | a gas that catches fire extremely easily (H220) [@pubchem2026] |
 | triethylaluminium, as an example of the helpers | catches fire by itself in air (H250); with water it gives gases that may catch fire by themselves (H260); severe burns of the skin and damage to the eyes (H314) [@pubchem2026] |
-| zirconocene dichloride | we found no official line in the collection that we used; this does not mean that it is harmless |
+| zirconocene dichloride | irritates the skin and seriously irritates the eyes, and may irritate the airways. The companies do not agree about the eyes: a smaller part of them reports serious damage [@pubchem2026] |
 | the cations of zirconium and the alkyls of titanium | formulas; many metal alkyls catch fire in air |
 
 ## Credits for the pictures and the data {#sec:zng-credits}
