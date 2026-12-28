@@ -1,0 +1,11 @@
+key: wikipediafrictionformulae2026
+type: web
+title: "Darcy friction factor formulae"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/w/index.php?title=Darcy_friction_factor_formulae&oldid=1390331674
+accessed: 2026-12-27
+open: true
+note: "We read the version 1390331674, not the papers that it names."
+uses:
+  T2/06: "The formula of Colebrook and White, the range between 2300 and 4000, and the accuracy that Moody gave."

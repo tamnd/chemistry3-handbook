@@ -96,7 +96,7 @@ On the left six measurements as they were made. On the right empty axes with the
 | --- | --- | ---: | ---: | ---: | ---: |
 | 1 | water | 12.55 | 1.70 and 2.43 | 9.66 and 17.7 | 1.14 and 1.11 × 10⁻⁶ |
 | 2 | air | 28.55 | 6.07 and 16.45 | 0.170 and 1.00 | 1.48 × 10⁻⁵ |
-| 3 | air | 126.2 | 10.0 and 13.4 | 0.292 and 0.484 | 1.49 × 10⁻⁵ |
+| 3 | air | 126.2 | 10.04 and 13.42 | 0.292 and 0.484 | 1.49 × 10⁻⁵ |
 
 - *Symbols:* compute $\mathrm{Re}$ and $f$ for the six points. The densities are 999, 1.226 and 1.219 kg/m³.
 - *Curve:* put the six points into the empty axes. Which set lies farthest to the right, and why is it not the one with the fastest stream?

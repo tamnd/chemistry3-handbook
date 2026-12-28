@@ -57,7 +57,7 @@ The two fluxes at the cloth against its temperature, for air of 25 °C and 50 pe
 $$ T - T_\mathrm w = \frac{\Delta_\mathrm{vap}h}{c_p\,(\mathrm{Sc}/\mathrm{Pr})^{2/3}}\,(\omega_\mathrm w - \omega) . $$ {#eq:cnv-wet-bulb}
 :::
 
-Look at what is *not* in this equation. There is no speed, no size of the thermometer and no $h$. Twice the wind brings twice as much heat and takes twice as much vapour. So the instrument shows the same in a breeze and in a storm, and nobody has to measure the wind. Without the analogy this would be a wonder.
+Look at what is *not* in this equation. There is no speed, no size of the thermometer and no $h$. A faster wind brings more heat and takes more vapour, both by the same factor. So the instrument shows the same in a breeze and in a storm, and nobody has to measure the wind. Without the analogy this would be a wonder.
 
 For water in air $\mathrm{Sc}$ is 0.61 and $\mathrm{Pr}$ is 0.71. The factor is 0.90, so near to 1 that it is easy to forget. For other pairs it is not. For the vapour of a heavy solvent $\mathrm{Sc}$ is about 2.
 

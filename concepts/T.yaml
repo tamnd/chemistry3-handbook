@@ -478,7 +478,7 @@
     vi: hệ số ma sát
   forms:
     en: [friction factors]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/02-one-chart-for-all-pipes
   prerequisites: [reynolds-number, shear-stress]
 - id: pump-curve
   term:
@@ -486,13 +486,13 @@
     vi: đường đặc tính bơm
   forms:
     en: [pump curves]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/03-a-pump-meets-a-pipe
   prerequisites: [friction-factor]
 - id: cavitation
   term:
     en: cavitation
     vi: sự xâm thực
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/04-why-you-cannot-suck-from-the-moon
   prerequisites: [vapour-pressure, pump-curve]
 - id: packed-bed
   term:
@@ -500,7 +500,7 @@
     vi: tầng hạt cố định
   forms:
     en: [packed beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/05-a-bed-of-grains
   prerequisites: [friction-factor]
 - id: fluidized-bed
   term:
@@ -508,7 +508,7 @@
     vi: tầng sôi
   forms:
     en: [fluidized beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/06-when-the-bed-begins-to-float
   prerequisites: [packed-bed, settling-velocity]
 - id: counter-current-flow
   term:
