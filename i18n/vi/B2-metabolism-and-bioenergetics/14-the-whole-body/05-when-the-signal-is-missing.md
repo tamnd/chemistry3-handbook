@@ -37,10 +37,10 @@ Máu làm ví dụ có 24 mmol/L $\ce{HCO3-}$ và 1,2 mmol/L $\ce{CO2}$ hoà tan
 *Lời giải.* Acid dùng hết một phần $\ce{HCO3-}$: $24 - 5 = 19$ mmol/L.
 
 Có phổi thì $\ce{CO2}$ vẫn ở 1,2:
-$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{1.2}{}} = 7.30. $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{1.2}{}} = 7{,}30. $$
 
 Trong cái chai đóng kín, $\ce{CO2}$ tăng đến $1{,}2 + 5 = 6{,}2$ mmol/L:
-$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{6.2}{}} = 6.59. $$
+$$ \mathrm{pH} = \qty{6.1}{} + \log\frac{19}{\qty{6.2}{}} = 6{,}59. $$
 
 *Kiểm tra.* Tỉ số giảm từ 20 xuống 15,8 khi có phổi, và xuống 3,1 khi không có. Phổi làm phần lớn công việc, như trong @sec:buf-two-doors. Nhưng phổi không mang lại được phần $\ce{HCO3-}$ đã mất. Đây là một phép tính về một hệ đệm, không phải cách đọc một kết quả thử máu.
 :::
