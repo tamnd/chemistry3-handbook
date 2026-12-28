@@ -89,7 +89,7 @@ A row of six atoms with one function each. Above, with tight functions: six diff
 ::: example ex:bas-too-wide (How equal are two wide functions?)
 *In aug-cc-pVTZ the widest function of a hydrogen atom has the exponent 0.02526. How large is the overlap of the two such functions in a water molecule?*
 
-*The distance.* The two hydrogen atoms are $2 \times 95.78\ \mathrm{pm} \times \sin(52.24^\circ) = 151.5$ pm apart, or 2.862 bohr.
+*The distance.* The two hydrogen atoms are $2 \times 95.78\ \mathrm{pm} \times \sin(52.24^\circ) = 151.4$ pm apart, or 2.862 bohr.
 
 *The formula.* Two equal bells at the distance $R$ have the overlap $S = \mathrm e^{-gR^2/2}$.
 

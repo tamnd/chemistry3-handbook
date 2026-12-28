@@ -1,0 +1,6 @@
+"A line for the dipole moment from 1.7 to 2.8 D. A filled dot at 1.855 is the measured value, an open circle at 1.984 the end of the HF ladder, an open circle at 2.631 the value in 6-31G. An orange arrow of 0.647 leads from 1.984 to 2.631, the error of the set. A grey arrow of 0.129 leads from 1.855 to 1.984, the error of the method.": "Một đường thẳng cho moment lưỡng cực từ 1,7 đến 2,8 D. Chấm đặc ở 1,855 là giá trị đo được, vòng tròn rỗng ở 1,984 là điểm cuối của cái thang HF, vòng tròn rỗng ở 2,631 là giá trị trong 6-31G. Một mũi tên cam dài 0,647 dẫn từ 1,984 đến 2,631, đó là sai số của bộ hàm. Một mũi tên xám dài 0,129 dẫn từ 1,855 đến 1,984, đó là sai số của phương pháp."
+"method,": "phương pháp,"
+"error of the set, +0.647 D": "sai số của bộ hàm, +0.647 D"
+"measured": "đo được"
+"end of the ladder": "điểm cuối của cái thang"
+"dipole moment of water, D": "moment lưỡng cực của nước, D"

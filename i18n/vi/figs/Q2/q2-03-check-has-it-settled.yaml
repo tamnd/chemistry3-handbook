@@ -1,0 +1,7 @@
+"Four short tables. A, a dipole moment in D: cc-pVDZ 2.05, cc-pVTZ 2.02, cc-pVQZ 2.01. B, a binding energy in kJ/mol: minus 29, minus 25, minus 23. C, a polarizability in cubic ångström: 1.00, 1.20, 1.31. D, a barrier in kJ/mol: 6-31G 8.0, cc-pVDZ 7.1, def2-SVP 7.1.": "Bốn bảng ngắn. A, một moment lưỡng cực tính bằng D: cc-pVDZ 2,05, cc-pVTZ 2,02, cc-pVQZ 2,01. B, một năng lượng liên kết tính bằng kJ/mol: âm 29, âm 25, âm 23. C, một độ phân cực hoá tính bằng ångström khối: 1,00, 1,20, 1,31. D, một hàng rào tính bằng kJ/mol: 6-31G 8,0, cc-pVDZ 7,1, def2-SVP 7,1."
+"A: dipole, D": "A: lưỡng cực, D"
+"B: pair, kJ/mol": "B: cặp, kJ/mol"
+"C: polariz., Å³": "C: phân cực, Å³"
+"D: barrier, kJ/mol": "D: hàng rào, kJ/mol"
+"set": "bộ hàm"
+"result": "kết quả"
