@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure e2-14-who-pays-who-gains from figs/E2/e2-14-graphs.py, function who_pays; fig:jdg-who-pays -->
-<metadata id="m3-figure">{"name": "e2-14-who-pays-who-gains", "source": "figs/E2/e2-14-graphs.py", "function": "who_pays", "labels": ["fig:jdg-who-pays"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "a53632f368f483ad1221b5acfad103f1598483f6163bfd12ebeb2ba0e1193130", "alt": "Nine level bars on a scale of powers of ten. The cost for a household in a year falls from 327 dollars in works for fewer than 100 people to 86 cents in works for more than a million."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-who-pays-who-gains", "source": "figs/E2/e2-14-graphs.py", "function": "who_pays", "labels": ["fig:jdg-who-pays"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "1e9e6d9f900277152e04f85d537690cd04fa5af3a53743d36fbe75b440afd131", "alt": "Nine level bars on a scale of powers of ten. The cost for a household in a year falls from 327 dollars in works for fewer than 100 people to 86 cents in works for more than a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
