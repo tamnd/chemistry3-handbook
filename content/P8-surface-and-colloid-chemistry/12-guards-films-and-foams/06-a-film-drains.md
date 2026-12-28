@@ -41,7 +41,7 @@ $1/h^2$ is 0.07, 0.39, 0.83 and 2.04. The first three lie on a line, and the las
 
 *Would you bet on the four days?* You should not. The data end at 0.7 µm, and at 0.03 µm something else holds the film, the push between its faces (@def:fom-disjoining-pressure). And real films get black at their thinnest place much sooner, because thin pieces form at the edge and wander. The authors saw such pieces, and in their article they use another formula, in which the late power is −2/3. Our simple line and their formula both go through these points within the steps of the ruler. *A curve that fits is no proof of the picture behind it.*
 
-The steps are the rings. From a dark ring to the bright one beside it the thickness changes by 0.14 µm, and between two rings one cannot read anything. This ruler has marks and nothing between them, and it is still the best that one can have for a wall of water.
+The steps are the rings. From a dark ring to the bright one beside it the thickness changes by 0.14 µm, and between two rings one cannot read anything. Did you expect 0.10 µm, from @eq:fom-colour with green light of 532 nm? That rule is for light that comes straight at the film. Here the light and the camera stood at a slant, 70° away from straight [@monier2026]. Then the two waves differ by less for the same thickness, and the steps are longer. This ruler has marks and nothing between them, and it is still the best that one can have for a wall of water.
 
 **What the data rule out.** The film does not lose the same thickness in each second. In the first 36 s it lost 1.5 µm, and in the last 173 s 0.3 µm. A thin film holds its water better than a thick one.
 
