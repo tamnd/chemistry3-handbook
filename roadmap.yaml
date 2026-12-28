@@ -1679,7 +1679,7 @@ volumes:
     shelf: B
     level: undergraduate
     year: 3
-    budget: 420
+    budget: 646
     prerequisites: [B1]
     math3: []
     phys3: []

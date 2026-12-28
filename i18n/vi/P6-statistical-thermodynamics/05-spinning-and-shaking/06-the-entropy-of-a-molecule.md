@@ -59,7 +59,7 @@ Trạng thái thấp nhất của các electron trong $\ce{N2}$ và trong $\ce{O
 ::: example ex:stp-oxygen-spin (Oxygen ở 25 °C)
 $$ \qty{152.08}{} + \qty{43.88}{} + \qty{0.04}{} + \qty{9.13}{} = \qty{205.13}{J/(K mol)}. $$
 
-*Nhìn lại.* Nhiệt dung không hề biết đến ba trạng thái này, cũng như không hề biết đến $s$. Thừa số 3 như nhau ở mọi nhiệt độ. (Gần không độ thì nó sẽ lộ ra. Ở đó, so với $kT$, ba năng lượng không còn bằng nhau nữa. Nhưng oxygen đã thành chất rắn từ rất lâu trước đó.)
+*Nhìn lại.* Nhiệt dung không hề biết đến ba trạng thái này, cũng như không hề biết đến $s$. Thừa số 3 như nhau ở mọi nhiệt độ. (Gần 0 K thì nó sẽ lộ ra. Ở đó, so với $kT$, ba năng lượng không còn bằng nhau nữa. Nhưng oxygen đã thành chất rắn từ rất lâu trước đó.)
 :::
 
 ## Nước quay quanh ba trục {#sec:stp-water}
@@ -92,10 +92,10 @@ Cộng với phần bay và phần dao động, ta được $144{,}91 + 43{,}77 
 Các tổng của ta khớp với bảng số đến vài phần trăm đơn vị. Đây có phải là một phép thử không? Đến giờ bạn đã quen câu hỏi này. Trong các bảng số, entropy của các khí nhỏ được *tính* từ phổ, theo đúng cách của ta và cẩn thận hơn. Hai cái tổng khớp nhau chỉ cho biết rằng ta cộng đúng.
 
 ::: figure fig:stp-table-or-test {fig=p6-05-table-or-test width=1}
-Hai con đường đến entropy của một chất khí. Con đường ánh sáng cần khối lượng và các mức. Con đường nhiệt bắt đầu từ một tinh thể gần không độ. Hầu hết bảng số in con đường ánh sáng. Phải có cả hai thì mới thành một phép thử.
+Hai con đường đến entropy của một chất khí. Con đường ánh sáng cần khối lượng và các mức. Con đường nhiệt bắt đầu từ một tinh thể ở gần 0 K. Hầu hết bảng số in con đường ánh sáng. Phải có cả hai thì mới thành một phép thử.
 :::
 
-Một phép thử cần con đường kia của @fig:stp-table-or-test: một tinh thể gần không độ, một sợi dây đốt, và mọi bước nhảy cho đến chất khí. Với oxygen, người ta đã đi cả hai con đường, và chúng khớp nhau (@sec:low-size). Với ba khí thì chúng không khớp:
+Một phép thử cần con đường kia của @fig:stp-table-or-test: một tinh thể ở gần 0 K, một sợi dây đốt, và mọi bước nhảy cho đến chất khí. Với oxygen, người ta đã đi cả hai con đường, và chúng khớp nhau (@sec:low-size). Với ba khí thì chúng không khớp:
 
 - Với carbon monoxide, con đường nhiệt cho ít hơn 4,6 J/(K mol) (@sec:low-co). Trong tinh thể, một số phân tử nằm ngược đầu, và dây đốt không nhìn thấy điều đó.
 - Với hơi nước, con đường ấy cho ít hơn 3,4. Chương 9 đếm xem các hydrogen của nước đá có thể nằm theo bao nhiêu cách.

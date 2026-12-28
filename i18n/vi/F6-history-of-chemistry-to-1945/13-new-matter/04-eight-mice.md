@@ -71,7 +71,7 @@ Dành cho @chk:nmt-chance. Mọi cách chọn ba trong sáu con, và một cách
 
 ## Những chiếc bô bệnh viện {#sec:nmt-bedpans}
 
-Cũng trang bách khoa toàn thư ấy kể rằng Florey nhắc mọi người nhớ một con số: con người nặng gấp 3000 lần con chuột [@wikipediapenicillinhistory2026]. Nếu một người bệnh cần nhiều bột hơn đúng chừng ấy lần thì lấy đâu ra?
+Chính trang bách khoa toàn thư ấy kể rằng Florey nhắc mọi người nhớ một con số: con người nặng gấp 3000 lần con chuột [@wikipediapenicillinhistory2026]. Nếu một người bệnh cần nhiều bột hơn đúng chừng ấy lần thì lấy đâu ra?
 
 Nấm mốc chỉ mọc ở nơi có không khí, nên nó làm thành một lớp da trên mặt một lớp chất lỏng nông. Bạn không cần một cái nồi sâu. Bạn cần *bề mặt*. Thế là phòng thí nghiệm dần trông như một căn bếp sau trận lụt. Người ta dùng chai, hộp thiếc, bình đựng sữa và bô dẹt của bệnh viện. Bô dẹt là tốt nhất: nông, có nắp, và có một lỗ ở bên cạnh. Trong chiến tranh không có đủ bô. Vì vậy Heatley vẽ một cái tốt hơn, và một xưởng gốm làm ra hàng trăm cái [@uarpenicillin2026; @wikipediaheatley2026].
 

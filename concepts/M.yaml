@@ -436,7 +436,7 @@
     vi: tổng mạng
   forms:
     en: [lattice sums]
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/02-sums-that-arrive
   prerequisites: [madelung-constant]
 - id: bulk-modulus
   term:
@@ -444,13 +444,13 @@
     vi: môđun nén khối
   forms:
     en: [bulk moduli]
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/03-the-push
   prerequisites: [lattice-enthalpy]
 - id: cleavage
   term:
     en: cleavage
     vi: sự tách lớp
-  home: M2/06-what-holds-salt-together
+  home: M2/06-what-holds-salt-together/05-why-salt-splits-flat
   prerequisites: [miller-indices, ionic-lattice]
 - id: energy-band
   term:

@@ -9,3 +9,4 @@ open: true
 note: A cycle for NaCl, and a table that compares estimated and measured lattice energies of the silver halides. Licence CC BY-SA 4.0. The page has no year of its own, so the year is the year of reading.
 uses:
   I1/02: The gaps for AgF, AgCl, AgBr and AgI with a better estimate.
+  M2/06: "The gaps that stay when the clouds are counted, for the halides of silver."

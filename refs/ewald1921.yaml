@@ -1,0 +1,14 @@
+key: ewald1921
+type: article
+authors: [P. P. Ewald]
+title: "Die Berechnung optischer und elektrostatischer Gitterpotentiale"
+journal: "Annalen der Physik"
+volume: 369
+number: "3"
+year: 1921
+pages: "253-287"
+doi: 10.1002/andp.19213690304
+open: false
+note: "Only the title was read."
+uses:
+  M2/06: "The first paper of the sum that is split into two quick sums."
