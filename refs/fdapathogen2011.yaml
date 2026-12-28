@@ -1,0 +1,11 @@
+key: fdapathogen2011
+type: web
+title: "Fish and Fishery Products Hazards and Controls Guidance, fourth edition, Appendix 4: Bacterial Pathogen Growth and Inactivation"
+publisher: "U.S. Food and Drug Administration"
+year: 2011
+url: https://www.fda.gov/media/80390/download
+accessed: 2026-12-27
+open: true
+note: "Table A-1 gives the lowest water activity, made with table salt, at which each of fourteen dangerous bacteria was seen to grow. The page calls the numbers extreme limits among its references."
+uses:
+  E3/01: "The limits for growth in the third section and in the data lab."
