@@ -6,10 +6,10 @@ Seven tables that several chapters share. The numbers are those of the chapters,
 
 ## A. Cells {#sec:m2-table-cells}
 
-The density is computed from the cell and the molar mass (@eq:cub-density). The measured ones are from the pages of a handbook of minerals, and @sec:from-the-cell-to-the-scale names them.
+The last two columns are densities in g/cm³. The first of them is computed from the cell and the molar mass (@eq:cub-density). The second one is measured. Its numbers are from the pages of a handbook of minerals, which @sec:from-the-cell-to-the-scale names.
 
-| Solid | Record | Cell, pm | $Z_\mathrm{f}$ | From the cell, g/cm³ | Measured, g/cm³ |
-| :-------- | :------- | :------------- | --: | --: | --: |
+| Solid | Record | Cell, pm | $Z_\mathrm{f}$ | From the cell | Measured |
+| :------------ | :------- | :--------------------- | ---: | ----------: | --------: |
 | NaCl | 9003308 | 564.01 | 4 | 2.164 | 2.168 |
 | KCl | 9003112 | 628.79 | 4 | 1.992 | 1.993 |
 | CsCl | 9008789 | 412.3 | 1 | 3.989 | |
@@ -34,8 +34,10 @@ All of these follow from geometry (@sec:ccp-equally-dense, @der:hol-sizes).
 | cubic, hexagonal and every other close packing | 12 | 0.7405 |
 | diamond | 4 | 0.3401 |
 
-| Hole | Balls around it | Largest guest, as a share of $r$ | Holes for each ball |
-| :------------------------ | --: | --: | --: |
+The largest guest is the radius of the ball that just fits, as a share of the radius $r$ of the big balls.
+
+| Hole | Balls around | Largest guest | Holes for each ball |
+| :-------------------- | -----------: | ------------: | :--------------------- |
 | in a flat triangle | 3 | 0.155 | |
 | small, tetrahedral | 4 | 0.225 | 2 |
 | large, octahedral | 6 | 0.414 | 1 |
@@ -109,7 +111,9 @@ The shares are computed with the entropy of the neighbours. A crystal from a sho
 | MgAl₂O₄ | 9002044 | 808.36 | 191.4 pm in the small place, 193.1 pm in the large one |
 | Fe₃O₄ | 9000926 | 839.58 | 188.6 and 206.0 pm; the small place holds $\ce{Fe^3+}$ only |
 
-| Spinel | Curie temperature, K [@wikipediacurietemperature2026] |
+Above its Curie temperature a spinel no longer pulls like a magnet. These four numbers are from a table in an encyclopedia [@wikipediacurietemperature2026].
+
+| Spinel | Curie temperature, K |
 | :---------------- | --: |
 | Fe₃O₄, NiFe₂O₄ | 858 |
 | CuFe₂O₄ | 728 |
@@ -118,14 +122,14 @@ The shares are computed with the entropy of the neighbours. A crystal from a sho
 
 ## G. Solids that change {#sec:m2-table-changes}
 
-| Solid | From, on warming | To | Near | What it does |
-| :----------- | :------------- | :------------- | --: | :---------------------------- |
-| quartz | low form | high form | 573 °C | a turn; 0.45 percent longer at the change |
-| tin | grey | white | 13 °C | a break; grey tin needs 26 percent more room |
-| zirconia | monoclinic | tetragonal | 1170 °C | a shift; the cold form needs 5 percent more room |
-| zirconia | tetragonal | cubic | 2370 °C | a small shift |
-| barium titanate | tetragonal | cubic | 120 °C | titanium goes to the middle, on average |
-| sulfur | orthorhombic | monoclinic | 95.5 °C | the rings of eight stay whole and stack in another way |
-| silica | quartz | tridymite | 870 °C | a break, and it waits very long |
+| Solid | From, on warming | To | Near, °C | What it does |
+| :------------- | :-------------- | :------------- | --------: | :---------------------------- |
+| quartz | low form | high form | 573 | a turn; 0.45 percent longer at the change |
+| tin | grey | white | 13 | a break; grey tin needs 26 percent more room |
+| zirconia | monoclinic | tetragonal | 1170 | a shift; the cold form needs 5 percent more room |
+| zirconia | tetragonal | cubic | 2370 | a small shift |
+| barium titanate | tetragonal | cubic | 120 | titanium goes to the middle, on average |
+| sulfur | orthorhombic | monoclinic | 95.5 | the rings of eight stay whole and stack in another way |
+| silica | quartz | tridymite | 870 | a break, and it waits very long |
 
 The sources and the exact words are in @sec:flp-two-solids and in the sections of Chapter 14 on each solid. The numbers for one solid can differ by some tens of degrees from book to book, because impure samples and slow changes shift them.

@@ -2,10 +2,42 @@
 title: Symbols
 ---
 
-The table lists the quantities that are new in this volume, with their symbols and their SI units. The chapters often use handier units: picometres for a distance, g/cm³ for a density, electronvolts for a gap and gigapascals for a pressure.
+The table lists the quantities of this volume with their symbols, their SI units and the chapter where they come in. The chapters often use handier units: picometres for a distance, g/cm³ for a density, electronvolts for a gap and gigapascals for a pressure.
 
-::: quantities
-:::
+| Symbol | Quantity | SI unit | Chapter |
+| :--------------- | :------------------------------------------ | :------------------ | --: |
+| $a$, $b$, $c$ | the three edges of the cell | m | 1 |
+| $\alpha$, $\beta$, $\gamma$ | the three angles of the cell | rad, printed in degrees | 1 |
+| $(x, y, z)$ | a place in the cell, as shares of the edges | none | 1 |
+| $Z_\mathrm{f}$ | formula units in one cell | none | 1 |
+| $d_{hkl}$ | distance between neighbouring planes of one set | m | 1 |
+| $\varphi$ | packing fraction, the share of space that the balls fill | none | 3 |
+| $r_+$, $r_-$ | radius of a positive ion, and of a negative one | m | 4 |
+| $F_{hkl}$ | structure factor of one reflection | none, in electrons | 5 |
+| $f$ | strength with which one atom scatters | none, in electrons | 5 |
+| $r_0$ | nearest distance between two ions | m | 6 |
+| $M_\mathrm{A}$ | Madelung constant | none | 6 |
+| $C$ | energy of one mole of pairs of charges, times their distance | J m/mol | 6 |
+| $n$ | Born exponent | none | 6 |
+| $\ell$ | length over which the push falls by the factor e | m | 6 |
+| $B$ | bulk modulus | Pa | 6 |
+| $\alpha$, $\beta$ | energy of one orbital, and link between two neighbours | J | 7 |
+| $k$ | counter of the waves in a chain | 1/m | 7 |
+| $W$ | width of a band | J | 7 |
+| $E_\mathrm{g}$ | band gap | J | 7 |
+| $g(E)$ | density of states | 1/J for one piece | 7 |
+| $\kappa$ | electric conductivity | S/m | 8 |
+| $x_\mathrm{v}$ | share of the sites that are empty | none | 9 |
+| $\Delta H_\mathrm{S}$, $\Delta H_\mathrm{F}$ | enthalpy of one mole of Schottky pairs, and of Frenkel pairs | J/mol | 9 |
+| $\delta$ | what is missing or too much in a formula | none | 10 |
+| $x$ | share in a formula that is not whole | none | 10 |
+| $\Gamma$ | hops of an ion in one second | 1/s | 11 |
+| $\nu_0$ | tries of an ion to hop in one second | 1/s | 11 |
+| $E_\mathrm{m}$ | height of the hill between two sites | J | 11 |
+| $D$ | diffusion coefficient | m²/s | 11 |
+| $t_\mathrm{G}$ | tolerance factor | none | 13 |
+| $u$ | place of the oxygen in a spinel | none | 13 |
+| $T_\mathrm{c}$ | temperature at which a solid changes into another | K | 14 |
 
 ## What stands around a letter {#sec:m2-around-a-letter}
 

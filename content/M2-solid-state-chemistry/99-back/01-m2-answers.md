@@ -12,7 +12,7 @@ These are the answers to the twelve questions of @sec:m2-are-you-ready. Look at 
 6. **Five.** Five electrons in five orbitals, one in each, and all are single. This is the ion that makes many iron oxides magnetic.
 7. **Two.** Four oxide ions have the charge $-8$. Three iron ions must bring $+8$, and $2 + 3 + 3$ does it.
 8. **Two levels, and two electrons.** As many levels come out as orbitals went in. Each level has two seats, so both electrons sit in the lower one. In Chapter 7 the same rule is used for 10²⁰ atoms.
-9. **1.9 times.** The exponent changes by $\frac{50{,}000}{8.314}\left(\frac{1}{298}-\frac{1}{308}\right) = 0.655$, and $\mathrm{e}^{0.655} = 1.93$. For a price of 50 kJ/mol ten degrees nearly double the share. With a higher price they do more.
+9. **1.9 times.** The exponent changes by $(50{,}000/8.314)\,(1/298 - 1/308) = 0.655$, and $\mathrm{e}^{0.655} = 1.93$. For a price of 50 kJ/mol ten degrees nearly double the share. With a higher price they do more.
 10. **Above about 284 K, or 11 °C.** The two forms are equal at $T = \Delta H/\Delta S = 2100/7.4 = 284$ K. The solid is tin, with rounded numbers, and Chapter 14 tells what happens below this temperature.
 11. **At a lower one.** Pressure helps the smaller form, and here this is the water. So the line of melting leans to the left, which is rare.
 12. **Zero.** One way to arrange things, no entropy. In Chapter 9 you will see that this holds for the *perfect* crystal only, and that a warm crystal has a good reason not to be perfect.
