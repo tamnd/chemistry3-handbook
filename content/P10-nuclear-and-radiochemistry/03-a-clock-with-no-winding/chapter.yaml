@@ -1,0 +1,7 @@
+title: "A Clock with No Winding"
+budget: 48
+concepts: [decay-constant, radioactivity-activity, branching-ratio, decay-chain, secular-equilibrium]
+figures: [p10-03-opening-jar-of-atoms, p10-03-three-views-fading, p10-03-which-one-goes-next, p10-03-chance-in-one-throw, p10-03-no-atom-is-old, p10-03-check-the-next-minute, p10-03-thousand-dice, p10-03-half-and-half-again, p10-03-mean-life-and-half-life, p10-03-straight-on-a-log, p10-03-check-which-half-life, p10-03-three-questions, p10-03-few-fast-or-many-slow, p10-03-becquerels-in-a-gram, p10-03-check-grams-or-becquerels, p10-03-two-exits-one-clock, p10-03-potassium-split, p10-03-two-steps-in-numbers, p10-03-bath-with-two-drains, p10-03-daughter-rises-and-falls, p10-03-check-top-of-the-daughter, p10-03-uranium-staircase, p10-03-narrow-steps-same-flow, p10-03-radon-grows-in, p10-03-check-in-step-or-not, p10-03-electron-near-the-nucleus, p10-03-sheet-of-atoms, p10-03-sheet-of-two-steps, p10-03-pile-of-counts, p10-03-error-queue-of-atoms, p10-03-problem-three-jars, p10-03-problem-five-readings, p10-03-problem-mixed-curve, p10-03-problem-missing-stair, p10-03-problem-day-count, p10-03-summary-one-chance]
+sims: []
+data: [P10/nuclides, P10/chain-model]
+sources: [goodwin2009, hull2026, iaealivechart2026, ohtsuki2004, poisoncontrolfirstaid2026, pomme2016, prather2005, rutherford1900, usdafdc2025, wikipediabateman2026]
