@@ -149,7 +149,7 @@ At a place without a line somebody measures the area eight times. The results ar
 A rough machine without teeth sees a band with two hills that are 37 cm⁻¹ apart. The constants $\tilde B$ are 0.390 for $\ce{CO2}$, 0.419 for $\ce{N2O}$ and 1.92 cm⁻¹ for $\ce{CO}$.
 
 - *(a)* Which temperature would each of the three gases need?
-- *(b)* What does the distance of the hills alone tell you, and what does it not tell?
+- *(b)* What does the distance of the hills by itself tell you, and what does it not tell?
 - *(c)* Which one look decides between the three?
 - *(d)* A warm gas also spoils an amount. The share of the molecules that sit on the level $J$ is about $(2J+1)\,\tilde B hc/kT\;\mathrm{e}^{-\tilde B J(J+1)hc/kT}$. How large is it for $J$ = 7 of carbon monoxide at 298 K and at 600 K? A calibration was made at 298 K, and the tube is at 600 K. By how much is the amount wrong, if somebody reads it from R(7)?
 :::

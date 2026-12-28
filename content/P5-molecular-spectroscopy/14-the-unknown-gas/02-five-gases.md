@@ -47,7 +47,7 @@ What kind of molecule has teeth nearly 20 apart and two needles?
 
 Methane has one needle at 1306 and none here. The bend of water stands at 1595, with no order that a ruler can find. And ammonia is the umbrella that turns inside out (@sec:nmd-umbrella). Because it can stand on two sides, each level of it is a pair. Two pairs give two needles, 35 cm⁻¹ apart.
 
-Turn it round as well: if the hill in the middle of the umbrella were very high, the two needles would fall on one place. No other gas on the list has a reason for a pair like this.
+Turn it round as well: if the hill in the middle of the umbrella were as high as a wall, the two needles would fall on one place. No other gas on the list has a reason for a pair like this.
 :::
 
 *Two witnesses.* The pair of needles, which comes from the turning inside out, and the steps of nearly 20, which come from the size. **B is ammonia.**

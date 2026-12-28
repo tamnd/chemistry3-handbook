@@ -76,6 +76,8 @@ Why ten and not one? If you read each tooth to a tenth of a wavenumber, then one
 A part of the band in bottle A, traced from the record of 1960 [@plyler1960]. Two rulers lie below it. One has a mark each 4.1 cm⁻¹ and fits, the other one has a mark each 5.0 and fits nowhere.
 :::
 
+On a screen you can move the ruler from 3 to 6 cm⁻¹. At a wrong distance some marks still meet a tooth. That is chance, and it is a good thing to see once.
+
 What does the distance say? It says how large and how heavy the molecule is. For two atoms the teeth stand about $2\tilde B$ apart, and $\tilde B$ belongs to a mass and a length by @eq:rgd-length. A light molecule has wide teeth, a heavy one narrow teeth. Look at the scale that this gives:
 
 | Teeth in cm⁻¹ | What it means |
@@ -86,7 +88,7 @@ What does the distance say? It says how large and how heavy the molecule is. For
 | 1 to 2 | three atoms in a straight line |
 | cannot be seen | large, or heavy, or the machine is too rough |
 
-But look out: *these are sizes, not names.* A straight molecule whose two ends are equal can have every second tooth missing, and then the distance is $4\tilde B$ and not $2\tilde B$ (@sec:hcl-second-tooth). The ruler alone does not see this. We come back to it with bottle C.
+But look out: *these are sizes, not names.* A straight molecule whose two ends are equal can have every second tooth missing, and then the distance is $4\tilde B$ and not $2\tilde B$ (@sec:hcl-second-tooth). The ruler does not see this. We come back to it with bottle C.
 
 ## Is there a needle? {#sec:unk-needle}
 
@@ -100,9 +102,9 @@ So a needle is worth much. *It says something about the shape that no distance o
 
 The fifth question is the one that people forget. We like to look at lines. But an empty place is an observation too, if the machine could have seen something there.
 
-"I saw no line at 2224." What is it worth? It depends on the noise. In a strip with thick noise it is worth nothing: a line could be hidden there. In a good strip it can throw out a suspect. So never write "no line" alone. Write: *no line, and a line as deep as this would have been seen.* How one gets the number for "this" comes in @sec:unk-smallest.
+"I saw no line at 2224." What is it worth? It depends on the noise. In a strip with thick noise it is worth nothing: a line could be hidden there. In a good strip it can throw out a suspect. So never write only "no line". Write: *no line, and a line as deep as this would have been seen.* How one gets the number for "this" comes in @sec:unk-smallest.
 
-And the suspect has to have promised the line. Nitrous oxide promises a band at 2224 that is much stronger than its lines at 2150. If the strong one is missing, it cannot be the weak one. The other way round it does not work. If carbon dioxide has a very weak band somewhere and you do not see it, carbon dioxide is still possible.
+And the suspect has to have promised the line. Nitrous oxide promises a band at 2224 that is much stronger than its lines at 2150. If the strong one is missing, it cannot be the weak one. The other way round it does not work. If carbon dioxide has a weak band somewhere and you do not see it, carbon dioxide is still possible.
 
 *A missing line counts against a gas when the gas has stronger claims there than at the places where you do see something.*
 

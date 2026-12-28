@@ -28,7 +28,7 @@ In the left picture there is a wide valley at 2380. Is it a band? It has no teet
 
 The valley comes from the machine. A lamp does not shine equally at all colours, a mirror does not throw them all back, and a window takes some of them. All of this together is the *floor*, and it can bend, rise and wave. After division by the empty spectrum it is flat, and only the gas is left.
 
-**The test.** Two tests, to be exact. Divide by the empty spectrum. And ask about the *shape*: a band of a small gas molecule has teeth, or at least two hills. A smooth valley without any of this is the floor, or a drop of liquid on a window, or a machine that rests too roughly to show teeth. In a liquid the bands are really smooth, so this test holds for gases only (@sec:wid-window).
+**The test.** Two tests, to be exact. Divide by the empty spectrum. And ask about the *shape*: a band of a small gas molecule has teeth, or at least two hills. A smooth valley without any of this is the floor, or a drop of liquid on a window, or a machine that rests too roughly to show teeth. In a liquid the bands are smooth by nature, so this test holds for gases only (@sec:wid-window).
 
 ## Full is full {#sec:unk-full}
 
@@ -36,7 +36,7 @@ In bottle B the two needles had flat bottoms. In a strip of carbon monoxide with
 
 It can get worse. When the detector gets more light than it can count, it also gives a wrong answer, but at the other end. The bright places are cut, and the spectrum gets false hills at places where no light is (@sec:ftr-full).
 
-**The test.** Look at the deepest place. If it lies on zero, or if its bottom is flat, the people at the machine measure again with less gas or with a shorter way for the light. Then a tooth that really is twice as strong becomes twice as large, and one that was full does not follow. The *places* of the lines you may still use. A black line stands where it stood (@rem:wid-what-survives).
+**The test.** Look at the deepest place. If it lies on zero, or if its bottom is flat, the people at the machine measure again with less gas or with a shorter way for the light. Then a tooth that is twice as strong becomes twice as large, and one that was full does not follow. The *places* of the lines you may still use. A black line stands where it stood (@rem:wid-what-survives).
 
 ## A library that always answers {#sec:unk-library}
 
@@ -74,7 +74,7 @@ In the figure the gas in the tube is carbon monoxide all the time. To the left t
 
 So the number says how much two *curves* are alike. It does not ask what else is in the beam, and it does not ask how many other curves would fit as well. A chance needs more: all the possible names, and how likely each of them was before the measurement. No library knows this.
 
-What helps? Take the water out first, by division. Then compare only the pieces where the gas has lines. And do not look at the first number alone, look at the *distance* to the second one. A 0.98 next to a 0.23 is a good sign. A 0.72 next to a 0.70 says: two suspects, go on.
+What helps? Take the water out first, by division. Then compare only the pieces where the gas has lines. And do not look only at the first number, look at the *distance* to the second one. A 0.98 next to a 0.23 is a good sign. A 0.72 next to a 0.70 says: two suspects, go on.
 
 ::: check chk:unk-four-traps (Four strips, four traps)
 Each of the four pictures has one of the traps of this section in it. The gas in the tube of S is on the list of this chapter, but not in the library.

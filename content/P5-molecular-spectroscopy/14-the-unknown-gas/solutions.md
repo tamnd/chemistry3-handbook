@@ -56,7 +56,7 @@ For strip 4 the second witness is weak, because "no order" and "this field" are 
 :::
 
 ::: answer exr:unk-who-cannot
-- *(a)* Carbon monoxide at 2143, carbon dioxide at 668 and 2349, nitrous oxide at 2224, ammonia at 931 and 966, water at 1595, hydrogen chloride near 2886, hydrogen bromide near 2559, acetylene at 730. All these places are flat. Methane has both of its bands here. Hydrogen chloride needs care: its teeth reach up to 3000, where the band of methane begins. Between 2700 and 2850 it would stand alone.
+- *(a)* Carbon monoxide at 2143, carbon dioxide at 668 and 2349, nitrous oxide at 2224, ammonia at 931 and 966, water at 1595, hydrogen chloride near 2886, hydrogen bromide near 2559, acetylene at 730. All these places are flat. Methane has both of its bands here. Hydrogen chloride needs care: its teeth reach up to 3000, where the band of methane begins. Between 2700 and 2850 it would have no neighbour.
 - *(b)* Nitrogen and oxygen.
 - *(c)* "This light does not see nitrogen and oxygen, so the methane may be thin in them. Their share is not known."
 :::

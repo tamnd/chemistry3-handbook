@@ -16,7 +16,7 @@ Bottle E and strip 6 come from a plate that Franco Rasetti took in 1929, one yea
 
 *The strips.* A to D and the strips 1 to 5 are traced from the printed records of the report of 1960 [@plyler1960], and the tables of lines were typed two times by a program and compared. No person has compared them with the print. The report has no scale for the depth, so the strips have none. The numbers for the state of the gas in the tubes are in the report. We left them out, because nobody needs them to read a strip.
 
-*Bottle E.* The infrared strip is drawn as a straight line: nitrogen has no band there that shows in a tube of this kind. In a very long way of thick air it has a weak one, because the molecules push each other when they meet. The Raman teeth are read by us on the print of 1929 [@rasetti1929a], and the two shakings are in his letters [@rasetti1929].
+*Bottle E.* The infrared strip is drawn as a straight line: nitrogen has no band there that shows in a tube of this kind. In a long way of thick air it has a weak one, because the molecules push each other when they meet. The Raman teeth are read by us on the print of 1929 [@rasetti1929a], and the two shakings are in his letters [@rasetti1929].
 
 *The places on the cards* are rounded from tables of measured values [@nistco2vib2026; @nistmethanevib2026; @nistacetylenevib2026; @nistvibtables2026; @nistwatervib2026; @cccbdbairgases2022] and from the records of 1960. For ammonia and methane the cards have the places of the needles, which are not exactly the same as the numbers of the shaking in the tables.
 
