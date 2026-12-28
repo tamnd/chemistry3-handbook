@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure e4-13-a-weak-young-sun from figs/E4/e4-13-stays.py, function sun; no label -->
-<metadata id="m3-figure">{"name": "e4-13-a-weak-young-sun", "source": "figs/E4/e4-13-stays.py", "function": "sun", "labels": [], "sha256": "71574cb92e7bf6734e8e39cb9e17d3ae32ac54bf93cb9263b517625090b52d6c", "kind": "graph", "alt": "The computed temperature of the ground with the air of today, against the time before today. It is 15 degrees now and falls below zero 3.1 billion years ago. A bar shows that the rocks tell of liquid water back to 3.5 billion years, and perhaps 3.8."}</metadata>
+<!-- figure e4-13-a-weak-young-sun from figs/E4/e4-13-stays.py, function sun; fig:lng-young-sun -->
+<metadata id="m3-figure">{"name": "e4-13-a-weak-young-sun", "source": "figs/E4/e4-13-stays.py", "function": "sun", "labels": ["fig:lng-young-sun"], "sha256": "71574cb92e7bf6734e8e39cb9e17d3ae32ac54bf93cb9263b517625090b52d6c", "kind": "graph", "alt": "The computed temperature of the ground with the air of today, against the time before today. It is 15 degrees now and falls below zero 3.1 billion years ago. A bar shows that the rocks tell of liquid water back to 3.5 billion years, and perhaps 3.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

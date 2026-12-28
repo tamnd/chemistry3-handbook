@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-13-problem-the-sea-runs-dry from figs/E4/e4-13-problems.py, function dry; no label -->
-<metadata id="m3-figure">{"name": "e4-13-problem-the-sea-runs-dry", "source": "figs/E4/e4-13-problems.py", "function": "dry", "labels": [], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The carbon in air and sea against the time after the inflow stops, for three constant outflows. With 0.0106 billion tonnes a year the line hardly falls in 600 thousand years. With 0.0738 it reaches zero after 530 thousand years, and with 0.1 after 391 thousand."}</metadata>
+<!-- figure e4-13-problem-the-sea-runs-dry from figs/E4/e4-13-problems.py, function dry; fig:lng-sea-runs-dry -->
+<metadata id="m3-figure">{"name": "e4-13-problem-the-sea-runs-dry", "source": "figs/E4/e4-13-problems.py", "function": "dry", "labels": ["fig:lng-sea-runs-dry"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The carbon in air and sea against the time after the inflow stops, for three constant outflows. With 0.0106 billion tonnes a year the line hardly falls in 600 thousand years. With 0.0738 it reaches zero after 530 thousand years, and with 0.1 after 391 thousand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

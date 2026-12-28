@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure e4-13-problem-a-late-brake from figs/E4/e4-13-problems.py, function delay; no label -->
-<metadata id="m3-figure">{"name": "e4-13-problem-a-late-brake", "source": "figs/E4/e4-13-problems.py", "function": "delay", "labels": [], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The surplus after each of 12 steps, from minus 150 to 150. A brake that acts at once halves the surplus at each step. A brake that is one step late falls below zero after three steps, to minus 25, and comes back."}</metadata>
+<!-- figure e4-13-problem-a-late-brake from figs/E4/e4-13-problems.py, function delay; fig:lng-late-brake -->
+<metadata id="m3-figure">{"name": "e4-13-problem-a-late-brake", "source": "figs/E4/e4-13-problems.py", "function": "delay", "labels": ["fig:lng-late-brake"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The surplus after each of 12 steps, from minus 150 to 150. A brake that acts at once halves the surplus at each step. A brake that is one step late falls below zero after three steps, to minus 25, and comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

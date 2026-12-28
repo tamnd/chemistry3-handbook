@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-13-brake-after-a-push from figs/E4/e4-13-stays.py, function brake; no label -->
-<metadata id="m3-figure">{"name": "e4-13-brake-after-a-push", "source": "figs/E4/e4-13-stays.py", "function": "brake", "labels": [], "sha256": "27ef70e1801e5ba944ab05c9ad27fe58db1417983650364b96fee613be9b10be", "kind": "graph", "alt": "The part of a push of 5 percent that is left, against the time in thousand years up to one million. Without a brake all of it stays. With a brake of strength 1 there are 15 percent left at the end, with strength 2 there are 2 percent, with strength 5 it is down to 37 percent after 100 thousand years and gone after 500 thousand."}</metadata>
+<!-- figure e4-13-brake-after-a-push from figs/E4/e4-13-stays.py, function brake; fig:lng-brake-after-a-push -->
+<metadata id="m3-figure">{"name": "e4-13-brake-after-a-push", "source": "figs/E4/e4-13-stays.py", "function": "brake", "labels": ["fig:lng-brake-after-a-push"], "sha256": "71574cb92e7bf6734e8e39cb9e17d3ae32ac54bf93cb9263b517625090b52d6c", "kind": "graph", "alt": "The part of a push of 5 percent that is left, against the time in thousand years up to one million. Without a brake all of it stays. With a brake of strength 1 there are 15 percent left at the end, with strength 2 there are 2 percent, with strength 5 it is down to 37 percent after 100 thousand years and gone after 500 thousand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

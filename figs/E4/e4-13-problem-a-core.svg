@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure e4-13-problem-a-core from figs/E4/e4-13-problems.py, function core; no label -->
-<metadata id="m3-figure">{"name": "e4-13-problem-a-core", "source": "figs/E4/e4-13-problems.py", "function": "core", "labels": [], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "drawing", "alt": "An invented drill core that lies on its side, 100 metres long. The left end is the top and 100 million years old, the right end is 110 million years old. Most of it is white chalk. A black band one metre thick lies at 40 metres, and a thin grey layer of volcanic ash at 75 metres."}</metadata>
+<!-- figure e4-13-problem-a-core from figs/E4/e4-13-problems.py, function core; fig:lng-core -->
+<metadata id="m3-figure">{"name": "e4-13-problem-a-core", "source": "figs/E4/e4-13-problems.py", "function": "core", "labels": ["fig:lng-core"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "drawing", "alt": "An invented drill core that lies on its side, 100 metres long. The left end is the top and 100 million years old, the right end is 110 million years old. Most of it is white chalk. A black band one metre thick lies at 40 metres, and a thin grey layer of volcanic ash at 75 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

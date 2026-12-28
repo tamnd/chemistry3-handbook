@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
-<!-- figure e4-13-summary-slow-wheel from figs/E4/e4-13-problems.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "e4-13-summary-slow-wheel", "source": "figs/E4/e4-13-problems.py", "function": "summary", "labels": [], "sha256": "ef7d538d4cac9a9cc613fd58c083d858825990dfe04917e247cbe4d145dcd090", "kind": "drawing", "alt": "The slow wheel in one picture. Air and sea hold 39,120 billion tonnes of carbon. Rain, rivers and shells bring carbon into stone, which holds 75 million. Down with the plates go 0.04 to 0.11 a year. Heat and water free the gas, and volcanoes and cracks bring up 0.02 to 0.11. In the middle stands the brake, with its time of 100,000 years. Beside it people bring in 10.3 a year."}</metadata>
+<!-- figure e4-13-summary-slow-wheel from figs/E4/e4-13-problems.py, function summary; fig:lng-summary -->
+<metadata id="m3-figure">{"name": "e4-13-summary-slow-wheel", "source": "figs/E4/e4-13-problems.py", "function": "summary", "labels": ["fig:lng-summary"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "drawing", "alt": "The slow wheel in one picture. Air and sea hold 39,120 billion tonnes of carbon. Rain, rivers and shells bring carbon into stone, which holds 75 million. Down with the plates go 0.04 to 0.11 a year. Heat and water free the gas, and volcanoes and cracks bring up 0.02 to 0.11. In the middle stands the brake, with its time of 100,000 years. Beside it people bring in 10.3 a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

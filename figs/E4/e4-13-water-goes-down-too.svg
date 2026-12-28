@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.05pt" height="198.07pt" viewBox="0 0 366.05 198.07">
-<!-- figure e4-13-water-goes-down-too from figs/E4/e4-13-plate.py, function water; no label -->
-<metadata id="m3-figure">{"name": "e4-13-water-goes-down-too", "source": "figs/E4/e4-13-plate.py", "function": "water", "labels": [], "sha256": "fd77acd56461a29176bb39fadf62b34f9779c2f66c5c828efbeeb9c88a6fd7b5", "kind": "drawing", "alt": "A sinking plate with blue drops in it. Many drops leave early, from pores and clay near the edge of the land. More leave at about 100 kilometres below a volcano, where the hot rock above melts. A few go on down in serpentine."}</metadata>
+<!-- figure e4-13-water-goes-down-too from figs/E4/e4-13-plate.py, function water; fig:lng-water-goes-down -->
+<metadata id="m3-figure">{"name": "e4-13-water-goes-down-too", "source": "figs/E4/e4-13-plate.py", "function": "water", "labels": ["fig:lng-water-goes-down"], "sha256": "bf219fd59142f23c95b8a415e54016aa6f2198087134c2bebad8eaba7ec3b637", "kind": "drawing", "alt": "A sinking plate with blue drops in it. Many drops leave early, from pores and clay near the edge of the land. More leave at about 100 kilometres below a volcano, where the hot rock above melts. A few go on down in serpentine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,30 +84,25 @@
 <path clip-rule="nonzero" d="M 122 42 L 362.75 42 L 362.75 120 L 122 120 Z M 122 42 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 277 1.98 L 296 1.98 L 296 18 L 277 18 Z M 277 1.98 "/>
-</clipPath>
-<clipPath id="clip-2">
 <path clip-rule="nonzero" d="M 2.37 72 L 282 72 L 282 189 L 2.37 189 Z M 2.37 72 "/>
 </clipPath>
 </defs>
-<path fill="#f7e4cd" d="M 179.07 105.47 L 216.43 105.47 L 356.85 86.57 L 356.85 174.34 L 267.13 174.34 Z M 179.07 105.47 "/>
+<path fill="#f7e4cd" d="M 136.36 87.92 L 179.07 105.47 L 216.43 105.47 L 356.85 86.57 L 356.85 174.34 L 267.13 174.34 Z M 136.36 87.92 "/>
 <path fill="#bed0f9" d="M 8.26 86.57 L 152.38 86.57 L 152.38 66.34 L 8.26 66.34 Z M 8.26 86.57 "/>
 <path fill="#e3d6ca" d="M 136.36 86.57 L 152.38 63.63 L 168.38 56.89 L 356.85 56.89 L 356.85 86.57 L 216.43 105.47 L 179.07 105.47 Z M 136.36 86.57 "/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.996" stroke="#374151" stroke-miterlimit="10" d="M 150.55 -84.42 L 166.65 -61.37 L 182.72 -54.6 L 372.08 -54.6 L 372.08 -84.42 L 231 -103.41 L 193.47 -103.41 Z M 150.55 -84.42 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
 </g>
-<path fill="#cbd1db" d="M 276.47 23.65 C 276.47 20.67 274.08 18.26 271.14 18.26 C 268.19 18.26 265.8 20.67 265.8 23.65 C 265.8 26.62 268.19 29.04 271.14 29.04 C 274.08 29.04 276.47 26.62 276.47 23.65 Z M 276.47 23.65 "/>
-<path fill="#cbd1db" d="M 283.95 15.02 C 283.95 10.84 280.6 7.45 276.47 7.45 C 272.34 7.45 268.99 10.84 268.99 15.02 C 268.99 19.19 272.34 22.58 276.47 22.58 C 280.6 22.58 283.95 19.19 283.95 15.02 Z M 283.95 15.02 "/>
-<g clip-path="url(#clip-1)">
-<path fill="#cbd1db" d="M 295.43 8.27 C 295.43 3.21 291.36 -0.9 286.34 -0.9 C 281.32 -0.9 277.26 3.21 277.26 8.27 C 277.26 13.34 281.32 17.44 286.34 17.44 C 291.36 17.44 295.43 13.34 295.43 8.27 Z M 295.43 8.27 "/>
-</g>
+<path fill="#cbd1db" d="M 276.47 29.07 C 276.47 26.09 274.08 23.68 271.14 23.68 C 268.19 23.68 265.8 26.09 265.8 29.07 C 265.8 32.04 268.19 34.45 271.14 34.45 C 274.08 34.45 276.47 32.04 276.47 29.07 Z M 276.47 29.07 "/>
+<path fill="#cbd1db" d="M 283.95 20.4 C 283.95 16.23 280.6 12.84 276.47 12.84 C 272.34 12.84 268.99 16.23 268.99 20.4 C 268.99 24.58 272.34 27.96 276.47 27.96 C 280.6 27.96 283.95 24.58 283.95 20.4 Z M 283.95 20.4 "/>
+<path fill="#cbd1db" d="M 295.43 13.66 C 295.43 8.6 291.36 4.49 286.34 4.49 C 281.32 4.49 277.26 8.6 277.26 13.66 C 277.26 18.73 281.32 22.83 286.34 22.83 C 291.36 22.83 295.43 18.73 295.43 13.66 Z M 295.43 13.66 "/>
 <path fill="#b7bbc1" d="M 8.26 124.38 L 115 124.38 L 144.37 132.5 L 205.73 174.34 L 267.13 174.34 L 163.05 97.37 L 128.34 86.57 L 8.26 86.57 Z M 8.26 124.38 "/>
-<g clip-path="url(#clip-2)">
+<g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.996" stroke="#374151" stroke-miterlimit="10" d="M 21.85 -122.4 L 129.09 -122.4 L 158.6 -130.57 L 220.25 -172.6 L 281.94 -172.6 L 177.37 -95.27 L 142.5 -84.42 L 21.85 -84.42 Z M 21.85 -122.4 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
 </g>
 <path fill="#87bab6" d="M 8.26 93.34 L 125.69 93.34 L 159.04 102.79 L 256.46 174.34 L 267.13 174.34 L 163.05 97.37 L 128.34 86.57 L 8.26 86.57 Z M 8.26 93.34 "/>
-<path fill="#ae9886" stroke-width="1.096" stroke="#374151" stroke-miterlimit="10" d="M 261.84 -54.6 L 277.32 -33.96 L 280.52 -28.8 L 288.71 -28.8 L 292.37 -33.96 L 307.42 -54.6 Z M 261.84 -54.6 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
-<path fill="#d97706" d="M 268.2 56.89 L 268.43 31.21 L 271.16 31.21 L 271.39 56.89 Z M 268.2 56.89 "/>
+<path fill="#ae9886" stroke-width="1.096" stroke="#374151" stroke-miterlimit="10" d="M 263.17 -54.6 L 277.74 -38.3 L 280.75 -34.24 L 288.49 -34.24 L 291.92 -38.3 L 306.06 -54.6 Z M 263.17 -54.6 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
+<path fill="#d97706" d="M 268.32 56.89 L 268.51 36.63 L 271.08 36.63 L 271.3 56.89 Z M 268.32 56.89 "/>
 <path fill="#bed0f9" stroke-width="0.996" stroke="#2563eb" stroke-miterlimit="10" d="M 32.57 -86.29 L 34.02 -88.1 L 34.16 -88.27 L 34.27 -88.5 L 34.36 -88.73 L 34.41 -88.95 L 34.44 -89.18 L 34.44 -89.44 L 34.41 -89.66 L 34.36 -89.89 L 34.27 -90.12 L 34.16 -90.31 L 34.02 -90.51 L 33.88 -90.68 L 33.68 -90.85 L 33.48 -90.96 L 33.28 -91.08 L 33.05 -91.16 L 32.8 -91.19 L 32.57 -91.22 L 32.12 -91.16 L 31.89 -91.08 L 31.66 -90.96 L 31.47 -90.85 L 31.3 -90.68 L 31.12 -90.51 L 30.98 -90.31 L 30.87 -90.12 L 30.78 -89.89 L 30.73 -89.66 L 30.7 -89.44 L 30.7 -89.18 L 30.73 -88.95 L 30.78 -88.73 L 30.87 -88.5 L 30.98 -88.27 L 31.12 -88.1 Z M 32.57 -86.29 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
 <path fill="#bed0f9" stroke-width="0.996" stroke="#2563eb" stroke-miterlimit="10" d="M 44.64 -86.29 L 46.07 -88.1 L 46.21 -88.27 L 46.43 -88.73 L 46.49 -88.95 L 46.52 -89.18 L 46.52 -89.44 L 46.49 -89.66 L 46.43 -89.89 L 46.35 -90.12 L 46.23 -90.31 L 46.09 -90.51 L 45.92 -90.68 L 45.75 -90.85 L 45.55 -90.96 L 45.33 -91.08 L 45.1 -91.16 L 44.64 -91.22 L 44.39 -91.19 L 44.17 -91.16 L 43.94 -91.08 L 43.74 -90.96 L 43.54 -90.85 L 43.34 -90.68 L 43.2 -90.51 L 43.06 -90.31 L 42.94 -90.12 L 42.86 -89.89 L 42.8 -89.66 L 42.78 -89.44 L 42.78 -89.18 L 42.8 -88.95 L 42.86 -88.73 L 42.94 -88.5 L 43.06 -88.27 L 43.2 -88.1 Z M 44.64 -86.29 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>
 <path fill="#bed0f9" stroke-width="0.996" stroke="#2563eb" stroke-miterlimit="10" d="M 56.69 -86.29 L 58.14 -88.1 L 58.28 -88.27 L 58.4 -88.5 L 58.48 -88.73 L 58.54 -88.95 L 58.56 -89.18 L 58.56 -89.44 L 58.54 -89.66 L 58.48 -89.89 L 58.4 -90.12 L 58.28 -90.31 L 58.17 -90.51 L 58 -90.68 L 57.8 -90.85 L 57.6 -90.96 L 57.4 -91.08 L 57.18 -91.16 L 56.95 -91.19 L 56.69 -91.22 L 56.47 -91.19 L 56.24 -91.16 L 56.01 -91.08 L 55.79 -90.96 L 55.59 -90.85 L 55.42 -90.68 L 55.25 -90.51 L 55.11 -90.31 L 54.99 -90.12 L 54.91 -89.89 L 54.85 -89.66 L 54.82 -89.44 L 54.82 -89.18 L 54.85 -88.95 L 54.93 -88.73 L 55.02 -88.5 L 55.13 -88.27 L 55.28 -88.1 Z M 56.69 -86.29 " transform="matrix(0.995, 0, 0, -0.995, -13.49, 2.544)"/>

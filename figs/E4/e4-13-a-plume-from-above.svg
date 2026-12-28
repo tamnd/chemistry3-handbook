@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="205.27pt" viewBox="0 0 372.83 205.27">
-<!-- figure e4-13-a-plume-from-above from figs/E4/e4-13-back.py, function plume; no label -->
-<metadata id="m3-figure">{"name": "e4-13-a-plume-from-above", "source": "figs/E4/e4-13-back.py", "function": "plume", "labels": [], "sha256": "521d300047136abbee50dc2876ccf4f836d41ab37a8b36ccffbdcb9071c256eb", "kind": "drawing", "alt": "A satellite looks down on the plume of a volcano and measures sulfur dioxide by the ultraviolet light that comes back from the ground. At the crater a sensor measures the ratio of carbon dioxide to sulfur dioxide. The product is the carbon dioxide of the volcano."}</metadata>
+<!-- figure e4-13-a-plume-from-above from figs/E4/e4-13-back.py, function plume; fig:lng-plume -->
+<metadata id="m3-figure">{"name": "e4-13-a-plume-from-above", "source": "figs/E4/e4-13-back.py", "function": "plume", "labels": ["fig:lng-plume"], "sha256": "90d3db2ea8558b976f426b511d448fb6c696c1c5745cbe4f8dad382d791f1d9b", "kind": "drawing", "alt": "A satellite looks down on the plume of a volcano and measures sulfur dioxide by the ultraviolet light that comes back from the ground. At the crater a sensor measures the ratio of carbon dioxide to sulfur dioxide. The product is the carbon dioxide of the volcano."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

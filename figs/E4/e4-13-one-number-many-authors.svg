@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure e4-13-one-number-many-authors from figs/E4/e4-13-back.py, function authors; no label -->
-<metadata id="m3-figure">{"name": "e4-13-one-number-many-authors", "source": "figs/E4/e4-13-back.py", "function": "authors", "labels": [], "sha256": "521d300047136abbee50dc2876ccf4f836d41ab37a8b36ccffbdcb9071c256eb", "kind": "graph", "alt": "Five estimates of the carbon dioxide from volcanoes in million tonnes a year. Older sums from 66 to 540. Werner 88 plus or minus 21. Thirty-three plumes 59.7. Fischer 51.3 plus or minus 5.7. The 91 strongest volcanoes 38.7 plus or minus 2.9."}</metadata>
+<!-- figure e4-13-one-number-many-authors from figs/E4/e4-13-back.py, function authors; fig:lng-authors -->
+<metadata id="m3-figure">{"name": "e4-13-one-number-many-authors", "source": "figs/E4/e4-13-back.py", "function": "authors", "labels": ["fig:lng-authors"], "sha256": "90d3db2ea8558b976f426b511d448fb6c696c1c5745cbe4f8dad382d791f1d9b", "kind": "graph", "alt": "Five estimates of the carbon dioxide from volcanoes in million tonnes a year. Older sums from 66 to 540. Werner 88 plus or minus 21. Thirty-three plumes 59.7. Fischer 51.3 plus or minus 5.7. The 91 strongest volcanoes 38.7 plus or minus 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

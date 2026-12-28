@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
-<!-- figure e4-13-check-which-store from figs/E4/e4-13-wheel.py, function which; no label -->
-<metadata id="m3-figure">{"name": "e4-13-check-which-store", "source": "figs/E4/e4-13-wheel.py", "function": "which", "labels": [], "sha256": "ae252486889daf313088075540071d8e31968e3540c9cfa596d285fada4a9a77", "kind": "drawing", "alt": "A table with four carbon atoms: in the sugar of an apple, in a stair of marble, in the hydrogencarbonate of sea water, in the fuel of a car. The columns for the store, its size and the wheel are empty."}</metadata>
+<!-- figure e4-13-check-which-store from figs/E4/e4-13-wheel.py, function which; fig:lng-check-which-store -->
+<metadata id="m3-figure">{"name": "e4-13-check-which-store", "source": "figs/E4/e4-13-wheel.py", "function": "which", "labels": ["fig:lng-check-which-store"], "sha256": "9c34e019fc643310f4aa12f8deb4e030e80c66876b852ee44aad8c9f6c9a47d3", "kind": "drawing", "alt": "A table with four carbon atoms: in the sugar of an apple, in a stair of marble, in the hydrogencarbonate of sea water, in the fuel of a car. The columns for the store, its size and the wheel are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

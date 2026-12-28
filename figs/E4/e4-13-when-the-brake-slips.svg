@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.21pt" height="241.27pt" viewBox="0 0 370.21 241.27">
-<!-- figure e4-13-when-the-brake-slips from figs/E4/e4-13-stays.py, function slips; no label -->
-<metadata id="m3-figure">{"name": "e4-13-when-the-brake-slips", "source": "figs/E4/e4-13-stays.py", "function": "slips", "labels": [], "sha256": "27ef70e1801e5ba944ab05c9ad27fe58db1417983650364b96fee613be9b10be", "kind": "graph", "alt": "Above, a line of the last 800 million years with two long ice ages between 717 and 635 million years ago and a hot time 56 million years ago. Below, how long things last, in powers of ten: people have burnt coal for 175 years, the brake needs about 100 thousand years, the hot time lasted 200 thousand, the way out of the ice 4 to 30 million, the two ice ages 57 and 15 million years."}</metadata>
+<!-- figure e4-13-when-the-brake-slips from figs/E4/e4-13-stays.py, function slips; fig:lng-slips -->
+<metadata id="m3-figure">{"name": "e4-13-when-the-brake-slips", "source": "figs/E4/e4-13-stays.py", "function": "slips", "labels": ["fig:lng-slips"], "sha256": "71574cb92e7bf6734e8e39cb9e17d3ae32ac54bf93cb9263b517625090b52d6c", "kind": "graph", "alt": "Above, a line of the last 800 million years with two long ice ages between 717 and 635 million years ago and a hot time 56 million years ago. Below, how long things last, in powers of ten: people have burnt coal for 175 years, the brake needs about 100 thousand years, the hot time lasted 200 thousand, the way out of the ice 4 to 30 million, the two ice ages 57 and 15 million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

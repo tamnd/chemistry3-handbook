@@ -8,7 +8,7 @@ One breath, and the same atoms a hundred million years earlier. The picture is d
 
 Breathe out. Some 700 billion billion atoms of carbon have left you, each in a molecule of carbon dioxide. Last week they were in bread or in an apple. A year ago most of them were in the air, and a leaf took them in.
 
-Now go back a hundred million years. Dinosaurs walk through forests, and a warm sea lies where there is land today. The air has carbon dioxide, the leaves have sugar, the dinosaurs breathe out. But the atoms of your breath are not among them. Of 1800 atoms that you breathed out just now, about one was in the air, in the sea or in a living thing on that day.
+Now go back a hundred million years. Dinosaurs walk through forests, and a warm sea lies where there is land today. The air has carbon dioxide, the leaves have sugar, the dinosaurs breathe out. But the atoms of your breath are not among them. Of 1800 atoms that you breathed out a moment ago, about one was in the air, in the sea or in a living thing on that day.
 
 *Where were the other 1799, and how did they get out?*
 
@@ -16,7 +16,7 @@ Now go back a hundred million years. Dinosaurs walk through forests, and a warm 
 Carbon in stone in three views. You see a white cliff. In the model, each carbon atom sits in the middle of three oxygen atoms, between calcium ions. In signs, one reaction makes the stone where it is cool, and gives the gas back where it is hot.
 :::
 
-They were in stone. Nearly all carbon near the surface of the Earth is in stone, and it always goes round: out of a volcano, into the rain, down a river, into a shell, down with the sea floor and up again through a volcano. One round takes longer than the time since the last dinosaur. You cannot watch it. But you can compute it, because for a wheel it is enough to know how much is on it and how fast it turns.
+They were in stone. Nearly all carbon near the surface of the Earth is in stone, and it always goes round. Out of a volcano it comes, into the rain, down a river and into a shell. Then it goes down with the sea floor and up again through a volcano. One round takes longer than the time since the last dinosaur. You cannot watch it. But you can compute it, because for a wheel it is enough to know how much is on it and how fast it turns.
 
 This wheel looks far away from daily life. It is not. It decides how much carbon dioxide the air has in the long run, and so it decides whether there is liquid water on the Earth. And only somebody who knows the slow wheel can say how strange the last 200 years are.
 

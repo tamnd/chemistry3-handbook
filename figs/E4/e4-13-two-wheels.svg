@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-13-two-wheels from figs/E4/e4-13-wheel.py, function wheels; no label -->
-<metadata id="m3-figure">{"name": "e4-13-two-wheels", "source": "figs/E4/e4-13-wheel.py", "function": "wheels", "labels": [], "sha256": "ae252486889daf313088075540071d8e31968e3540c9cfa596d285fada4a9a77", "kind": "drawing", "alt": "A small wheel on the rim of a large one. The small wheel turns between air, plants, soil and sea in years to thousands of years and holds 41 thousand billion tonnes of carbon. The large wheel goes through river, limestone, plate and volcano in hundreds of millions of years and holds 75 million billion tonnes."}</metadata>
+<!-- figure e4-13-two-wheels from figs/E4/e4-13-wheel.py, function wheels; fig:lng-two-wheels -->
+<metadata id="m3-figure">{"name": "e4-13-two-wheels", "source": "figs/E4/e4-13-wheel.py", "function": "wheels", "labels": ["fig:lng-two-wheels"], "sha256": "9c34e019fc643310f4aa12f8deb4e030e80c66876b852ee44aad8c9f6c9a47d3", "kind": "drawing", "alt": "A small wheel on the rim of a large one. The small wheel turns between air, plants, soil and sea in years to thousands of years and holds 41 thousand billion tonnes of carbon. The large wheel goes through river, limestone, plate and volcano in hundreds of millions of years and holds 75 million billion tonnes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

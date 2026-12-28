@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-13-problem-planet-without-plates from figs/E4/e4-13-problems.py, function planet; no label -->
-<metadata id="m3-figure">{"name": "e4-13-problem-planet-without-plates", "source": "figs/E4/e4-13-problems.py", "function": "planet", "labels": [], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The carbon in air and sea of a planet without volcanoes, as a part of the old store, against the time up to three million years. Without a brake it is gone after half a million years. With strength 1 it falls to a half after 0.37 million years. With strength 5 it falls to a half after 2 million years and is still at 45 percent after three."}</metadata>
+<!-- figure e4-13-problem-planet-without-plates from figs/E4/e4-13-problems.py, function planet; fig:lng-without-plates -->
+<metadata id="m3-figure">{"name": "e4-13-problem-planet-without-plates", "source": "figs/E4/e4-13-problems.py", "function": "planet", "labels": ["fig:lng-without-plates"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "graph", "alt": "The carbon in air and sea of a planet without volcanoes, as a part of the old store, against the time up to three million years. Without a brake it is gone after half a million years. With strength 1 it falls to a half after 0.37 million years. With strength 5 it falls to a half after 2 million years and is still at 45 percent after three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

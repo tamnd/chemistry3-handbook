@@ -101,7 +101,7 @@ $$ t = \frac{\qty{75000000}{}}{\qty{0.1}{}\ \text{per year}} = 750\ \text{millio
 
 *Check.* With 0.01 the time is 7.5 billion years, which is longer than the Earth has existed. So either the flow is nearer to 0.1, or a large part of the rock has never made a round.
 
-*What it means.* An atom on the slow wheel has made perhaps six rounds since the Earth was born, and the wheel is in no hurry. An average hides a lot: limestone on the sea floor goes down after a hundred million years, and limestone in the middle of an old continent can stay for a billion or more.
+*What it means.* An atom on the slow wheel has made perhaps six rounds since the Earth was born, and the wheel is in no hurry. An average hides much: limestone on the sea floor goes down after a hundred million years, and limestone in the middle of an old continent can stay for a billion or more.
 :::
 
 ::: misconception mis:lng-leaves-and-breath (Carbon moves only between air and living things)

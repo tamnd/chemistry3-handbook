@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure e4-13-check-shell-in-the-slab from figs/E4/e4-13-plate.py, function plates; no label -->
-<metadata id="m3-figure">{"name": "e4-13-check-shell-in-the-slab", "source": "figs/E4/e4-13-plate.py", "function": "plates", "labels": [], "sha256": "fd77acd56461a29176bb39fadf62b34f9779c2f66c5c828efbeeb9c88a6fd7b5", "kind": "drawing", "alt": "A table with three plates: old and cold, young and warm, and one with much serpentine. The columns water, carbonate and what the volcano gets are empty."}</metadata>
+<!-- figure e4-13-check-shell-in-the-slab from figs/E4/e4-13-plate.py, function plates; fig:lng-check-plates -->
+<metadata id="m3-figure">{"name": "e4-13-check-shell-in-the-slab", "source": "figs/E4/e4-13-plate.py", "function": "plates", "labels": ["fig:lng-check-plates"], "sha256": "bf219fd59142f23c95b8a415e54016aa6f2198087134c2bebad8eaba7ec3b637", "kind": "drawing", "alt": "A table with three plates: old and cold, young and warm, and one with much serpentine. The columns water, carbonate and what the volcano gets are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

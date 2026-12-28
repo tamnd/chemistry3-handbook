@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-13-who-takes-it-back from figs/E4/e4-13-hand.py, function back; no label -->
-<metadata id="m3-figure">{"name": "e4-13-who-takes-it-back", "source": "figs/E4/e4-13-hand.py", "function": "back", "labels": [], "sha256": "2d0355b9aca356dcf38603d2dab2c70785d0ff5cab85d5cf2a69798726b1bf6b", "kind": "graph", "alt": "The share of a burst of a thousand billion tonnes of carbon that is still in the air, against the time from one year to one million years. 34 percent after 100 years, 16 after 1000, 11 after 10 thousand, 4 after 100 thousand. Above the curve stand the helpers: sea water and plants in the first thousand years, limestone of the sea floor up to ten thousand years, silicate rock after that."}</metadata>
+<!-- figure e4-13-who-takes-it-back from figs/E4/e4-13-hand.py, function back; fig:lng-who-takes-it-back -->
+<metadata id="m3-figure">{"name": "e4-13-who-takes-it-back", "source": "figs/E4/e4-13-hand.py", "function": "back", "labels": ["fig:lng-who-takes-it-back"], "sha256": "418a2cdd70535e0586013ee1064458788da3ebdc4d14e76bd67bccf23dc9a818", "kind": "graph", "alt": "The share of a burst of a thousand billion tonnes of carbon that is still in the air, against the time from one year to one million years. 34 percent after 100 years, 16 after 1000, 11 after 10 thousand, 4 after 100 thousand. Above the curve stand the helpers: sea water and plants in the first thousand years, limestone of the sea floor up to ten thousand years, silicate rock after that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

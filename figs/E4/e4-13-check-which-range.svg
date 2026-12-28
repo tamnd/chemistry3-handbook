@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="133.27pt" viewBox="0 0 373.23 133.27">
-<!-- figure e4-13-check-which-range from figs/E4/e4-13-back.py, function ranges; no label -->
-<metadata id="m3-figure">{"name": "e4-13-check-which-range", "source": "figs/E4/e4-13-back.py", "function": "ranges", "labels": [], "sha256": "521d300047136abbee50dc2876ccf4f836d41ab37a8b36ccffbdcb9071c256eb", "kind": "graph", "alt": "Three ranges on one axis. A from 3 to 8, B from 6 to 15, C from 20 to 30."}</metadata>
+<!-- figure e4-13-check-which-range from figs/E4/e4-13-back.py, function ranges; fig:lng-check-ranges -->
+<metadata id="m3-figure">{"name": "e4-13-check-which-range", "source": "figs/E4/e4-13-back.py", "function": "ranges", "labels": ["fig:lng-check-ranges"], "sha256": "90d3db2ea8558b976f426b511d448fb6c696c1c5745cbe4f8dad382d791f1d9b", "kind": "graph", "alt": "Three ranges on one axis. A from 3 to 8, B from 6 to 15, C from 20 to 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

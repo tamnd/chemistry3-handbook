@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-13-oxygen-on-the-same-wheel from figs/E4/e4-13-stays.py, function oxygen; no label -->
-<metadata id="m3-figure">{"name": "e4-13-oxygen-on-the-same-wheel", "source": "figs/E4/e4-13-stays.py", "function": "oxygen", "labels": [], "sha256": "7242e400e2793d8c3c7ca02aea0f46e7ab0558556e74c5e8186ba257de164cc4", "kind": "drawing", "alt": "A leaf splits carbon dioxide and water into sugar and oxygen. A fire or a mouth takes the oxygen back. If the dead leaf is buried in mud, its oxygen stays behind. On the right two squares to scale: 40 million billion tonnes of oxygen came with the black mud of all times, and the air holds 1.2, that is 34 times less."}</metadata>
+<!-- figure e4-13-oxygen-on-the-same-wheel from figs/E4/e4-13-stays.py, function oxygen; fig:lng-oxygen -->
+<metadata id="m3-figure">{"name": "e4-13-oxygen-on-the-same-wheel", "source": "figs/E4/e4-13-stays.py", "function": "oxygen", "labels": ["fig:lng-oxygen"], "sha256": "71574cb92e7bf6734e8e39cb9e17d3ae32ac54bf93cb9263b517625090b52d6c", "kind": "drawing", "alt": "A leaf splits carbon dioxide and water into sugar and oxygen. A fire or a mouth takes the oxygen back. If the dead leaf is buried in mud, its oxygen stays behind. On the right two squares to scale: 40 million billion tonnes of oxygen came with the black mud of all times, and the air holds 1.2, that is 34 times less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

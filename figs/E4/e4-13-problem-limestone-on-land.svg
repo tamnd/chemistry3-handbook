@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-13-problem-limestone-on-land from figs/E4/e4-13-problems.py, function land; no label -->
-<metadata id="m3-figure">{"name": "e4-13-problem-limestone-on-land", "source": "figs/E4/e4-13-problems.py", "function": "land", "labels": [], "sha256": "ef7d538d4cac9a9cc613fd58c083d858825990dfe04917e247cbe4d145dcd090", "kind": "particles", "alt": "Two rows with three stations each, the hill, the river and the sea. Upper row, limestone: one atom of carbon from the stone and one from the air meet on the hill, both go down the river, and in the sea one of them goes into a shell and one goes back to the air. Lower row, silicate: two atoms from the air go in on the hill, and river and sea have question marks."}</metadata>
+<!-- figure e4-13-problem-limestone-on-land from figs/E4/e4-13-problems.py, function land; fig:lng-limestone-on-land -->
+<metadata id="m3-figure">{"name": "e4-13-problem-limestone-on-land", "source": "figs/E4/e4-13-problems.py", "function": "land", "labels": ["fig:lng-limestone-on-land"], "sha256": "b8eedd6d4d196af149331ae3d4a1c160878256b447c69ab750039817971e3545", "kind": "particles", "alt": "Two rows with three stations each, the hill, the river and the sea. Upper row, limestone: one atom of carbon from the stone and one from the air meet on the hill, both go down the river, and in the sea one of them goes into a shell and one goes back to the air. Lower row, silicate: two atoms from the air go in on the hill, and river and sea have question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

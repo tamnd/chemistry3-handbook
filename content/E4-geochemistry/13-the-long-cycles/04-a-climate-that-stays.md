@@ -16,15 +16,15 @@ What the ground should have been, with the air of today and a weaker Sun. The ba
 *Question.* How warm was the ground 3.5 billion years ago, if only the Sun was different?
 
 *Work.* In @ex:ghg-bare-ball the Earth without its air has 255 K, and the air adds 33 K. The energy that a warm ball sends out goes with the fourth power of its temperature. So the bare ball had
-$$ T = \qty{255}{K}\times 0.765^{1/4} = 255\times 0.935 = \qty{238.5}{K} . $$
-With the 33 K of today it makes 271.5 K, which is about $-2$ °C on average.
+$$ T = \qty{255}{K}\times 0.765^{1/4} = 255\times 0.935 = \qty{238.4}{K} . $$
+With the 33 K of today it makes 271.4 K, which is about $-2$ °C on average.
 
-*Check.* In a small step, one percent less light gives a quarter of a percent less temperature. The light is 23.5 percent less. So one expects some 6 percent of 255 K, which is 15 K. The sum gives 16.5 K.
+*Check.* In a small step, one percent less light gives a quarter of a percent less temperature. The light is 23.5 percent less. So one expects some 6 percent of 255 K, which is 15 K. The sum gives 16.6 K.
 
 *What it means.* The mean would lie under the freezing point. And ice is white and sends light back, so once there is much ice, it gets colder still. The seas should have been frozen.
 :::
 
-They were not. Rocks of that time were laid down under liquid water, and nothing in them tells of ice all over the Earth. So the air of those days must have held the warmth better. More carbon dioxide would do it, and the brake says why it should have been there: on a cold Earth silicates weather slowly, volcanoes go on, and the gas piles up until there is liquid water and rain again. As the Sun got brighter, the gas went into limestone, step by step.
+They were not. Rocks of that time were laid down under liquid water, and nothing in them tells of ice all over the Earth. So the air of those days must have held the warmth better. More carbon dioxide would do it, and the brake says why it should have been there. On a cold Earth silicates weather slowly and volcanoes go on. So the gas piles up until there is liquid water and rain again. As the Sun got brighter, the gas went into limestone, step by step.
 
 That is a good story, and it is not proven. How much carbon dioxide the air had then is hard to read from rocks that old. Other gases may have helped, and the author of the review that we used writes that the problem cannot be regarded as solved. What stands is the riddle itself, and that something held the temperature.
 
@@ -85,7 +85,7 @@ So you can compute how much oxygen ever came with the black mud in the crust. Ea
 
 And when a mountain lifts the black shale up again, the air takes its carbon back, slowly, and loses the same oxygen. So the oxygen that you breathe hangs on two slow flows, the burying and the weathering of black mud. They have been near each other for long. Sulfur turns on the same wheel, as sulfate and as pyrite, and salt does as well: it dries out of old seas, lies in beds under the ground, and rain brings it back.
 
-*Will we run out of oxygen when we burn coal and oil?* No. All fossil fuel that is known has 4130 billion tonnes of carbon. To use up the oxygen of the air one would have to burn 445,000. The trouble is the carbon dioxide and not the oxygen: the air has 500 molecules of oxygen for one of carbon dioxide, so what is a small change for one is a large one for the other.
+*Will we run out of oxygen when we burn coal and oil?* No. All fossil fuel that is known has 4130 billion tonnes of carbon. To use up the oxygen of the air one would have to burn 445,000. The trouble is the carbon dioxide and not the oxygen. The air has 500 molecules of oxygen for one of carbon dioxide. So the same change is small for one and large for the other.
 
 ::: figure fig:lng-check-signs {fig=e4-13-check-sign-of-an-arrow width=1}
 A brake in four arrows.

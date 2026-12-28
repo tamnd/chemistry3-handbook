@@ -45,7 +45,7 @@ Limestone and silica do nothing together on a beach, not in a million years. In 
 $$ \Delta G = (-1128.5-856.3)-(-1549.0-394.4) = \qty{-41.4}{kJ/mol} . $$
 Limestone and silica win. At 500 K the same sum gives $-9.1$, and at 600 K it gives $+6.6$. On a straight line between them it is zero at 558 K, which is 285 °C. Above that the gas wins.
 
-*Check.* Another way uses enthalpy and entropy. The reaction frees 89.8 kJ/mol of heat at 25 °C. With $\Delta G = \Delta H - T\,\Delta S$ the entropy is $(-89.8+41.4)/298 = \qty{-0.162}{kJ/(mol.K)}$, and $T = 89.8/0.162 = 553$ K. That is 5 K beside the first answer, because the entropy changes a little with the temperature.
+*Check.* Another way uses enthalpy and entropy. The reaction frees 89.8 kJ/mol of heat at 25 °C. With $\Delta G = \Delta H - T\,\Delta S$ the entropy is $(-89.8+41.4)/298 = \qty{-0.1624}{kJ/(mol.K)}$, and $T = 89.8/0.1624 = 553$ K. That is 5 K beside the first answer, because the entropy changes a little with the temperature.
 
 *What it means.* A gas has much entropy, and a solid has little. Where it is cool, the energy decides, and the gas goes into the stone. Where it is hot, the entropy decides, and it comes out again.
 :::
@@ -73,7 +73,7 @@ Water on its way down. It leaves the pores first, then the clay, and serpentine 
 
 The pores and the clay are empty soon, still near the trench. Other minerals hold on until the plate is about 100 kilometres deep. There the water rises into the hot rock above and lowers its melting temperature (@def:fdr-partial-melting). Melt collects and rises, and at the surface stands a row of volcanoes, side by side and all at about the same distance from the trench. The row is a map of the place where the water leaves.
 
-The temperature of the plate matters most. A young plate is warm, it gives its water early and with it more of its carbon. An old plate is cold, and it holds both. In the model, a plate of 60 million years keeps nearly all its carbon dioxide and 93 percent of its water down to 200 kilometres. A plate with much serpentine keeps less: as little as 80 percent of the carbon and 21 percent of the water, because water that comes from below washes the carbon out of the layers above it. The authors add that their numbers are likely too high, because real water flows in channels and not evenly.
+The temperature of the plate matters most. A young plate is warm, it gives its water early and with it more of its carbon. An old plate is cold, and it holds both. In the model, a plate of 60 million years keeps nearly all its carbon dioxide and 93 percent of its water down to 200 kilometres. A plate with much serpentine keeps less: as little as 80 percent of the carbon and 21 percent of the water. Water that comes from below washes the carbon out of the layers above it. The authors add that their numbers are likely too high, because real water flows in channels and not evenly.
 
 ::: figure fig:lng-check-plates {fig=e4-13-check-shell-in-the-slab width=1}
 Three plates go down. Which of them feeds the volcano best?

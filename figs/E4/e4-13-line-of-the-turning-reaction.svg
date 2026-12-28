@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.27pt" viewBox="0 0 378.1 198.27">
-<!-- figure e4-13-line-of-the-turning-reaction from figs/E4/e4-13-plate.py, function turning; no label -->
-<metadata id="m3-figure">{"name": "e4-13-line-of-the-turning-reaction", "source": "figs/E4/e4-13-plate.py", "function": "turning", "labels": [], "sha256": "fd77acd56461a29176bb39fadf62b34f9779c2f66c5c828efbeeb9c88a6fd7b5", "kind": "graph", "alt": "The pressure of carbon dioxide over limestone, silica and calcium silicate against the temperature from 25 to 627 degrees Celsius, on powers of ten. It rises from 0.00000006 bar over 1 bar at 285 degrees to 1000 bar. Above the line limestone is stable, below it the gas comes out."}</metadata>
+<!-- figure e4-13-line-of-the-turning-reaction from figs/E4/e4-13-plate.py, function turning; fig:lng-turning-reaction -->
+<metadata id="m3-figure">{"name": "e4-13-line-of-the-turning-reaction", "source": "figs/E4/e4-13-plate.py", "function": "turning", "labels": ["fig:lng-turning-reaction"], "sha256": "bf219fd59142f23c95b8a415e54016aa6f2198087134c2bebad8eaba7ec3b637", "kind": "graph", "alt": "The pressure of carbon dioxide over limestone, silica and calcium silicate against the temperature from 25 to 627 degrees Celsius, on powers of ten. It rises from 0.00000006 bar over 1 bar at 285 degrees to 1000 bar. Above the line limestone is stable, below it the gas comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

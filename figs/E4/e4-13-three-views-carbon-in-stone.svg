@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure e4-13-three-views-carbon-in-stone from figs/E4/e4-13-wheel.py, function views; no label -->
-<metadata id="m3-figure">{"name": "e4-13-three-views-carbon-in-stone", "source": "figs/E4/e4-13-wheel.py", "function": "views", "labels": [], "sha256": "3e63078f69d77089a6d026d8480e8dcc2dbf342eca80999e98107f202efca988", "kind": "three-views", "alt": "Three panels. What you see: a white cliff at the sea. The model: calcium ions and flat carbonate groups in rows, with a dark carbon atom in the middle of each group. In signs: calcium silicate and carbon dioxide become calcium carbonate and silica, and back."}</metadata>
+<!-- figure e4-13-three-views-carbon-in-stone from figs/E4/e4-13-wheel.py, function views; fig:lng-three-views -->
+<metadata id="m3-figure">{"name": "e4-13-three-views-carbon-in-stone", "source": "figs/E4/e4-13-wheel.py", "function": "views", "labels": ["fig:lng-three-views"], "sha256": "9c34e019fc643310f4aa12f8deb4e030e80c66876b852ee44aad8c9f6c9a47d3", "kind": "three-views", "alt": "Three panels. What you see: a white cliff at the sea. The model: calcium ions and flat carbonate groups in rows, with a dark carbon atom in the middle of each group. In signs: calcium silicate and carbon dioxide become calcium carbonate and silica, and back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

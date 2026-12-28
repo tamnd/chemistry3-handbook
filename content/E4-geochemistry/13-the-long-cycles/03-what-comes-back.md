@@ -43,7 +43,7 @@ Why do they differ? Look at what each of them counts.
 
 So 38.7 and 540 are not two answers to one question. They are answers to two questions, and the second one was worked out with fewer data. And note the small error, plus or minus 2.9. It says how far the sum moves when the 91 numbers move. It does not say what is missing from the list.
 
-Most of the volcanoes of the Earth stand under water, along the ridges in the middle of the oceans. No satellite sees their gas. Their flow is worked out from helium: a rare kind of helium comes only out of the mantle, and one measures how much carbon dioxide goes with it [@kelemen2015]. The estimates go from 8 to 42 million tonnes of carbon a year, with some islands counted in.
+Most of the volcanoes of the Earth stand under water, along the ridges in the middle of the oceans. No satellite sees their gas. Their flow is worked out from helium: one rare isotope of helium comes only out of the mantle, and one measures how much carbon dioxide goes with it [@kelemen2015]. The estimates go from 8 to 42 million tonnes of carbon a year, with some islands counted in.
 
 ## Down and up {#sec:lng-down-and-up}
 
@@ -53,7 +53,7 @@ Now put everything together, all of it in tonnes of *carbon*. Is the wheel close
 The books of the slow wheel, with the lowest and the highest values that we found. From [@aiuppa2019; @fischer2019volcanoes; @kelemen2015].
 :::
 
-Down go 40 to 114 million tonnes, and up come 19 to 110. If you take the low end above and the high end below, you find that the Earth is swallowing its carbon, and that air and sea would be empty in less than half a million years. If you take the ends the other way round, the Earth is pouring it out. Each of these stories could go into a newspaper, with sources.
+Down go 40 to 114 million tonnes, and up come 19 to 110. Take the low end above and the high end below, and the Earth is swallowing its carbon. Air and sea would be empty in less than half a million years. If you take the ends the other way round, the Earth is pouring it out. Each of these stories could go into a newspaper, with sources.
 
 ## How to use a range {#sec:lng-use-a-range}
 

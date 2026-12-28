@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure e4-13-way-of-one-atom from figs/E4/e4-13-wheel.py, function way; no label -->
-<metadata id="m3-figure">{"name": "e4-13-way-of-one-atom", "source": "figs/E4/e4-13-wheel.py", "function": "way", "labels": [], "sha256": "ae252486889daf313088075540071d8e31968e3540c9cfa596d285fada4a9a77", "kind": "drawing", "alt": "A landscape cut open, with eight stations for one atom of carbon: 1 air, 2 rain on stone, 3 river, 4 sea, 5 shell, 6 limestone on the sea floor, 7 the plate that sinks, 8 a volcano, and back to the air."}</metadata>
+<!-- figure e4-13-way-of-one-atom from figs/E4/e4-13-wheel.py, function way; fig:lng-way-of-one-atom -->
+<metadata id="m3-figure">{"name": "e4-13-way-of-one-atom", "source": "figs/E4/e4-13-wheel.py", "function": "way", "labels": ["fig:lng-way-of-one-atom"], "sha256": "9c34e019fc643310f4aa12f8deb4e030e80c66876b852ee44aad8c9f6c9a47d3", "kind": "drawing", "alt": "A landscape cut open, with eight stations for one atom of carbon: 1 air, 2 rain on stone, 3 river, 4 sea, 5 shell, 6 limestone on the sea floor, 7 the plate that sinks, 8 a volcano, and back to the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.49pt" height="190.87pt" viewBox="0 0 344.49 190.87">
-<!-- figure e4-13-stores-to-scale from figs/E4/e4-13-wheel.py, function stores; no label -->
-<metadata id="m3-figure">{"name": "e4-13-stores-to-scale", "source": "figs/E4/e4-13-wheel.py", "function": "stores", "labels": [], "sha256": "ae252486889daf313088075540071d8e31968e3540c9cfa596d285fada4a9a77", "kind": "graph", "alt": "Seven stores of carbon on a scale of powers of ten in billion tonnes. Limestone 60 million, old remains in rock 15 million, sea 38,400, coal, oil and gas 4,130, plants and soil 2,000, air 720, life in water about 1.5."}</metadata>
+<!-- figure e4-13-stores-to-scale from figs/E4/e4-13-wheel.py, function stores; fig:lng-stores-to-scale -->
+<metadata id="m3-figure">{"name": "e4-13-stores-to-scale", "source": "figs/E4/e4-13-wheel.py", "function": "stores", "labels": ["fig:lng-stores-to-scale"], "sha256": "9c34e019fc643310f4aa12f8deb4e030e80c66876b852ee44aad8c9f6c9a47d3", "kind": "graph", "alt": "Seven stores of carbon on a scale of powers of ten in billion tonnes. Limestone 60 million, old remains in rock 15 million, sea 38,400, coal, oil and gas 4,130, plants and soil 2,000, air 720, life in water about 1.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

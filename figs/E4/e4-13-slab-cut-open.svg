@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-13-slab-cut-open from figs/E4/e4-13-plate.py, function slab; no label -->
-<metadata id="m3-figure">{"name": "e4-13-slab-cut-open", "source": "figs/E4/e4-13-plate.py", "function": "slab", "labels": [], "sha256": "fd77acd56461a29176bb39fadf62b34f9779c2f66c5c828efbeeb9c88a6fd7b5", "kind": "drawing", "alt": "A column through a plate that goes down. On top half a kilometre of mud and shells, then six kilometres of basalt and gabbro, then mantle rock. Beside each layer a bar shows its carbon in million tonnes a year: 13 to 23, 22 to 29, and 4 to 15."}</metadata>
+<!-- figure e4-13-slab-cut-open from figs/E4/e4-13-plate.py, function slab; fig:lng-slab-cut-open -->
+<metadata id="m3-figure">{"name": "e4-13-slab-cut-open", "source": "figs/E4/e4-13-plate.py", "function": "slab", "labels": ["fig:lng-slab-cut-open"], "sha256": "bf219fd59142f23c95b8a415e54016aa6f2198087134c2bebad8eaba7ec3b637", "kind": "drawing", "alt": "A column through a plate that goes down. On top half a kilometre of mud and shells, then six kilometres of basalt and gabbro, then mantle rock. Beside each layer a bar shows its carbon in million tonnes a year: 13 to 23, 22 to 29, and 4 to 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

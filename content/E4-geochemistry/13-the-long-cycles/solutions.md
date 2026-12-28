@@ -37,7 +37,7 @@ title: Answers
 1. A holds everywhere: at most 1.4 percent. B holds for 38.7 and 146 and fails for 540, where it is 70 times. C is wrong for each estimate: 42 million tonnes against 37,700.
 2. Because the ranges lie far apart. Even the highest value for the volcanoes is 70 times smaller than the value for people.
 3. Nearly nothing. In a hundred years sea and plants do the work.
-4. For example: "Silicate rock takes back most of a burst of carbon dioxide within some hundred thousand years." If your sentence has a time and the word *silicate*, *rock* or *weathering* in it, it will do.
+4. For example: "Silicate rock takes back most of a burst of carbon dioxide within some hundred thousand years." A sentence is good if it names a time and the rock.
 :::
 
 ## The problems
@@ -157,7 +157,7 @@ In the sea the same thing happens as before. The sum is $\ce{CaSiO3 + CO2 -> CaC
 
 *(c)* 55 percent of 1030 is 570. So it lies between 460 and 1600.
 
-*(d)* For example: "The volcano gave three times as much sulfur dioxide in April as in March, and about the same carbon dioxide. The ratio comes from one sensor at one crater, and the flow is uncertain by about half." Whoever measures volcanoes looks at such a change of the ratio closely, because something may have changed in the depth. What it is, two numbers do not say.
+*(d)* For example: "The volcano gave three times as much sulfur dioxide in April as in March, and about the same carbon dioxide. The ratio comes from one sensor at one crater, and the flow is uncertain by about half." Such a change of the ratio can mean that something has changed in the depth. What it is, two numbers do not say.
 :::
 
 ::: answer exr:lng-which-side-of-the-line
@@ -165,7 +165,7 @@ In the sea the same thing happens as before. The sum is $\ce{CaSiO3 + CO2 -> CaC
 :::
 
 ::: solution exr:lng-which-side-of-the-line
-*(a)* $RT$ is 5.82 kJ/mol at 700 K, and $\mathrm{e}^{22.0/5.82} = 44$ bar. At 1000 K it is 8.31, and $\mathrm{e}^{66.7/8.31} = 3050$ bar. A real gas at such a pressure is not ideal, so the second number is rough.
+*(a)* At 700 K $\Delta G/RT = 22.0/5.820 = 3.78$, and $\mathrm{e}^{3.78} = 44$, so 44 bar. At 1000 K the fraction is $66.7/8.314 = 8.023$, and this makes 3050 bar. A real gas at such a pressure is not ideal, so the second number is rough.
 
 *(b)* The stone gives up gas where the pressure is below the line. Beach: $\qty{6e-8}{}$ bar on the line and 0.0004 there, so the limestone stays. Oven: 44 against 0.0004, so it gives gas. Third place: 44 against 300, so it stays. Fourth place: 3050 against 1000, so it gives gas.
 
@@ -185,7 +185,7 @@ In the sea the same thing happens as before. The sum is $\ce{CaSiO3 + CO2 -> CaC
 
 *(c)* One metre is a hundredth of the core, so 100,000 years. It weighs 2 tonnes and holds 100 kg of buried carbon. That left $100\times32/12 = 270$ kg of oxygen. The air over one square metre has about 2350 kg of it. So one metre of black mud all over the Earth would be a ninth of the oxygen of the air.
 
-*(d)* White: much life with shells, and a floor that is not so deep that shells dissolve. Black: living things sank faster than they rotted, so there was little oxygen at the floor. Grey: a volcano was near enough for its ash, on a few days in ten million years.
+*(d)* White: much life with shells, and a floor where shells do not dissolve. Black: living things sank faster than they rotted, so there was little oxygen at the floor. Grey: a volcano was near enough for its ash, on a few days in ten million years.
 
 *(e)* The core does not show where the calcium came from. If rain dissolved older limestone on land, the chalk is the old stone in a new place. And during those ten million years volcanoes gave gas back. A core shows one flow of the wheel, and never the balance.
 :::
@@ -244,7 +244,7 @@ In the steady state the flow of the model is busy already: it takes what the vol
 
 *(c)* 20 billion tonnes a year are $20/0.0738 = 270$ times all the silicate weathering of the Earth.
 
-*(d)* $20\times116.2/12.01 = 193$ billion tonnes of $\ce{CaSiO3}$ in a year. That is nineteen times the carbon that people burn, in tonnes, and all of it would have to be dug, ground, spread and dissolved. The sum does not say that a small part of this is useless. It says that it is far easier not to bring a tonne up than to bring it down again.
+*(d)* $20\times116.16/12.011 = 193$ billion tonnes of $\ce{CaSiO3}$ in a year. That is nineteen times the carbon that people burn, in tonnes, and all of it would have to be dug, ground, spread and dissolved. The sum does not say that a small part of this is useless. It says that it is far easier not to bring a tonne up than to bring it down again.
 :::
 
 ::: hint exr:lng-a-late-brake
@@ -285,7 +285,7 @@ One atom of carbon stands for one molecule of oxygen. Take the molar masses. In 
 
 *(b)* The air has 1.2 million billion tonnes, which stand for $\qty{1200000}{}\times12/32 = 450{,}000$ billion tonnes of carbon. $450000/0.05$ is 9 million years.
 
-*(c)* The rest is $0.005\times32/12 = 0.0133$ billion tonnes of oxygen. One molecule of it, 32.0 g, rusts four $\ce{FeO}$, $4\times71.8 = 287$ g. So $0.0133\times287/32.0 = 0.120$ billion tonnes, or 120 million.
+*(c)* The rest is $0.005\times32.00/12.01 = 0.01332$ billion tonnes of oxygen. One molecule of it, 32.0 g, rusts four $\ce{FeO}$, $4\times71.8 = 287$ g. So $0.01332\times287.4/32.00 = 0.120$ billion tonnes, or 120 million.
 
 *(d)* The oxygen may change by 1.2 million billion tonnes in $10^8$ years, which is 0.012 billion tonnes a year. In carbon this is 0.0045. If the flows are 0.05, they may differ by 9 percent and not more. So over long times two slow flows must be near each other, or something that depends on the oxygen must bring them together. For carbon dioxide you know that something from @sec:lng-push.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure e4-13-down-and-up from figs/E4/e4-13-back.py, function down_up; no label -->
-<metadata id="m3-figure">{"name": "e4-13-down-and-up", "source": "figs/E4/e4-13-back.py", "function": "down_up", "labels": [], "sha256": "521d300047136abbee50dc2876ccf4f836d41ab37a8b36ccffbdcb9071c256eb", "kind": "graph", "alt": "Bars in million tonnes of carbon a year. Down with the plates: 40 to 114. Up: volcanoes above plates 7 to 43, ridges and ocean islands 8 to 42, soils, springs and lakes 4 to 25. The sum of what comes up: 19 to 110."}</metadata>
+<!-- figure e4-13-down-and-up from figs/E4/e4-13-back.py, function down_up; fig:lng-down-and-up -->
+<metadata id="m3-figure">{"name": "e4-13-down-and-up", "source": "figs/E4/e4-13-back.py", "function": "down_up", "labels": ["fig:lng-down-and-up"], "sha256": "90d3db2ea8558b976f426b511d448fb6c696c1c5745cbe4f8dad382d791f1d9b", "kind": "graph", "alt": "Bars in million tonnes of carbon a year. Down with the plates: 40 to 114. Up: volcanoes above plates 7 to 43, ridges and ocean islands 8 to 42, soils, springs and lakes 4 to 25. The sum of what comes up: 19 to 110."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
