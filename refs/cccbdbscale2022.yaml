@@ -1,0 +1,11 @@
+key: cccbdbscale2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: vibrational scaling factors"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/vibscalejustx.asp
+accessed: 2026-12-28
+open: true
+note: "One table with a factor for each pair of method and set. Eight single factors were taken."
+uses:
+  Q2/10: "The factors of Hartree-Fock, B3LYP, PBE and MP2 with two sets each."

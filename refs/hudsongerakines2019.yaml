@@ -1,0 +1,15 @@
+key: hudsongerakines2019
+type: article
+authors: [Reggie L. Hudson, Perry A. Gerakines]
+title: "Molecular identifications in experiments with astronomical ice analogues: new data, old strategies, and the N2 + acetone system"
+journal: Monthly Notices of the Royal Astronomical Society
+volume: 485
+number: 1
+pages: "861-871"
+year: 2019
+doi: 10.1093/mnras/stz254
+accessed: 2026-12-28
+open: false
+note: "The workbook with the measured curve was read, see data/Q2/frozen-films. The paper was not opened."
+uses:
+  Q2/10: "The curve of a frozen film of ethanol."

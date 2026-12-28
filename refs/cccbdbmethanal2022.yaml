@@ -9,3 +9,4 @@ open: true
 note: "The measured lengths, angles, dipole moment and vibrations of methanal, each with its source."
 uses:
   O2/01: "The C=O bond of methanal, 1.205 angstrom, its angles and its dipole moment, 2.33 D."
+  Q2/10: "The strengths of the six bands of formaldehyde by Nakanaga and others, 1982."
