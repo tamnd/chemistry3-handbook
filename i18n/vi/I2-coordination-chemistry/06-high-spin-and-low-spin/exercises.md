@@ -20,10 +20,10 @@ Hai ion đều có sáu láng giềng. Một ion có năm electron d, ion kia c�
 :::
 
 ::: exercise exr:spn-five-moments {level=1 kind=computation}
-1. Tính momen chỉ do spin cho từ một đến năm electron độc thân.
+1. Tính moment chỉ do spin cho từ một đến năm electron độc thân.
 2. Tính $\chi_\mathrm{m}T$ cho cả năm trường hợp ấy.
 3. Một mol có năm electron độc thân bị kéo mạnh gấp mấy lần một mol có một electron?
-4. Một người bạn chia momen đo được cho 1,73 để ra số electron. Với năm electron độc thân thì bạn ấy tìm được mấy?
+4. Một người bạn chia moment đo được cho 1,73 để ra số electron. Với năm electron độc thân thì bạn ấy tìm được mấy?
 :::
 
 ::: exercise exr:spn-who-has-a-choice {level=1 kind=context}
@@ -31,11 +31,11 @@ Sáu ion, ion nào cũng có sáu láng giềng: vanadium(III), chromium(III), m
 
 1. Ion nào có thể có spin cao hoặc spin thấp?
 2. Cho biết số electron độc thân của từng ion, và ghi cả hai số nếu có hai.
-3. Có người đo được momen 3,8 cho một phức. Con số ấy khớp với ion nào trong sáu ion mà không cần hỏi gì thêm? Với ion nào thì nó chỉ khớp sơ sơ, và vì sao?
+3. Có người đo được moment 3,8 cho một phức. Con số ấy khớp với ion nào trong sáu ion mà không cần hỏi gì thêm? Với ion nào thì nó chỉ khớp sơ sơ, và vì sao?
 :::
 
 ::: exercise exr:spn-three-drawings {level=1 kind=context}
-**Phân xử ba hình vẽ.** @fig:spn-problem-three có ba hình vẽ cùng một tiêu đề: "Năm electron d của $\ce{[Fe(H2O)6]^3+}$". Khe của ion này là $\qty{14300}{cm^-1}$, và muối của nó cho momen 5,89.
+**Chấm ba hình vẽ.** @fig:spn-problem-three có ba hình vẽ cùng một tiêu đề: "Năm electron d của $\ce{[Fe(H2O)6]^3+}$". Khe của ion này là $\qty{14300}{cm^-1}$, và muối của nó cho moment 5,89.
 
 1. Hình nào đúng?
 2. Một trong hai hình còn lại đúng cho một ion sắt(III) khác trong chương này. Đó là ion nào?
@@ -44,7 +44,7 @@ Sáu ion, ion nào cũng có sáu láng giềng: vanadium(III), chromium(III), m
 :::
 
 ::: figure fig:spn-problem-three {fig=i2-06-problem-three-drawings width=1}
-Cho @exr:spn-three-drawings.
+Dành cho @exr:spn-three-drawings.
 :::
 
 ::: exercise exr:spn-passport {level=1 kind=data}
@@ -71,7 +71,7 @@ Cho @exr:spn-three-drawings.
 ::: exercise exr:spn-a-cobalt-salt {level=2 kind=data}
 @fig:spn-problem-cobalt có số liệu của một muối cobalt(II), lấy từ bảng năm 1929.
 
-1. Tính momen.
+1. Tính moment.
 2. Cobalt có cách xếp nào trong hai cách P và Q? Bạn chắc đến đâu?
 3. Một người bạn nhìn vào bậc thang rồi nói: "4,88 là bốn electron độc thân." Hãy đưa cho bạn ấy một lí lẽ không cần đến phép đo nào.
 4. Nếu cobalt có cách xếp kia và không có phần do orbital thì lực kéo lên một gam là bao nhiêu?
@@ -85,13 +85,13 @@ Số liệu, và hai cách xếp chỗ cho bảy electron, cho @exr:spn-a-cobalt
 Một dung dịch chứa 20 mmol/L một ion có sáu phân tử nước. Ion ấy là đồng(II), chromium(III) hoặc manganese(II). @fig:spn-problem-evans là phổ tính ra của chất đánh dấu ở 293 K.
 
 1. Hãy đọc độ dời.
-2. Tính độ cảm từ của một mol và momen.
+2. Tính độ cảm từ của một mol và moment.
 3. Đó là ion nào?
 4. Với hai ion còn lại, vạch cao sẽ nằm ở đâu nếu chỉ kể spin?
 :::
 
 ::: figure fig:spn-problem-evans {fig=i2-06-problem-evans-backwards width=1}
-Cho @exr:spn-evans-backwards. Vạch nhỏ là của ống trong.
+Dành cho @exr:spn-evans-backwards. Vạch nhỏ là của ống trong.
 :::
 
 ::: exercise exr:spn-two-colours {level=2 kind=data}
@@ -99,12 +99,12 @@ Một chất rắn của sắt(II) với sáu láng giềng nitơ có hai dạng
 
 1. Tính bước sóng của từng dải. Dải nào nằm trong vùng nhìn thấy?
 2. Dạng nào trắng, dạng nào có màu? Bạn đoán đó là màu gì?
-3. Dạng nào có khe rộng hơn? Mỗi dạng có mấy electron độc thân, và bạn chờ đợi momen bao nhiêu?
+3. Dạng nào có khe rộng hơn? Mỗi dạng có mấy electron độc thân, và bạn dự đoán moment bao nhiêu?
 4. Một dạng bền ở 80 K, dạng kia bền ở 300 K. Dạng nào ở đâu?
 :::
 
 ::: figure fig:spn-problem-colours {fig=i2-06-problem-two-colours width=1}
-Cho @exr:spn-two-colours. Dải màu cho biết màu của ánh sáng ở mỗi chỗ trên trục.
+Dành cho @exr:spn-two-colours. Dải màu cho biết màu của ánh sáng ở mỗi chỗ trên trục.
 :::
 
 ::: exercise exr:spn-price-of-a-pair {level=2 kind=estimation}
@@ -117,16 +117,16 @@ Với cobalt(III), giá của một cặp nằm đâu đó giữa khe của $\ce
 :::
 
 ::: exercise exr:spn-factor-one-four {level=2 kind=data}
-Trong một cuốn vở có ghi: "Gadolinium sulfate, $\ce{Gd2(SO4)3.8H2O}$. $72{,}9\times10^{-6}\ \unit{cm^3/g}$ ở 290 K, 746,8 g/mol, các lớp đầy $-274\times10^{-6}$. Momen 11,3."
+Trong một cuốn vở có ghi: "Gadolinium sulfate, $\ce{Gd2(SO4)3.8H2O}$. $72{,}9\times10^{-6}\ \unit{cm^3/g}$ ở 290 K, 746,8 g/mol, các lớp đầy $-274\times10^{-6}$. Moment 11,3."
 
 1. Phép tính có đúng không?
 2. Kết quả có thể có thật không? Hãy so với spin của bảy electron độc thân.
-3. Chia hai momen cho nhau. Con số ấy có làm bạn nhớ đến gì không? Hãy tìm chỗ nhầm.
+3. Chia hai moment cho nhau. Con số ấy có làm bạn nhớ đến gì không? Hãy tìm chỗ nhầm.
 4. Những muối sắt nào trong chương này dễ làm người ta nhầm như vậy, và vì sao $\ce{FeSO4.7H2O}$ thì không?
 :::
 
 ::: exercise exr:spn-which-experiment {level=2 kind=context}
-**Thí nghiệm nào quyết định?** Một chất rắn trắng của sắt(II) với sáu láng giềng nitơ hoá tía khi bị làm lạnh. Ba người giải thích:
+**Thí nghiệm nào phân xử được?** Một chất rắn trắng của sắt(II) với sáu láng giềng nitơ hoá tía khi bị làm lạnh. Ba người giải thích:
 
 - "Nó đã đổi từ spin cao sang spin thấp."
 - "Một phối tử đã rời khỏi sắt. Phối tử ấy vẫn còn trong tinh thể, nhưng sắt chỉ còn năm láng giềng."
@@ -154,7 +154,7 @@ Vòng heme nhìn từ cạnh, cho @exr:spn-haem. Khoảng cách theo chiều lê
 :::
 
 ::: exercise exr:spn-how-cold-for-copper {level=2 kind=computation}
-Một mol muối manganese trong @ex:spn-manganese-moment có 0,0150 $\unit{cm^3/mol}$ ở 290 K. Một muối đồng(II) có momen 1,93 thì yếu hơn.
+Một mol muối manganese trong @ex:spn-manganese-moment có 0,0150 $\unit{cm^3/mol}$ ở 290 K. Một muối đồng(II) có moment 1,93 thì yếu hơn.
 
 1. Ở 290 K, một mol muối đồng mạnh bao nhiêu?
 2. Phải làm lạnh muối đồng đến nhiệt độ nào để một mol của nó bị kéo mạnh bằng muối manganese trong phòng ấm?
@@ -176,15 +176,15 @@ $$x = \frac{1}{1 + \exp\left(\dfrac{\Delta H}{RT} - \dfrac{\Delta S}{R}\right)}.
 :::
 
 ::: exercise exr:spn-one-ion-or-two {level=3 kind=context views=true}
-Một chất bột chỉ có một loại kim loại cho momen 3,9 ở một nhiệt độ. @fig:spn-problem-mean có hai cách giải thích.
+Một chất bột chỉ có một loại kim loại cho moment 3,9 ở một nhiệt độ. @fig:spn-problem-mean có hai cách giải thích.
 
-1. *Kí hiệu.* Ở P, ion nào cũng có ba electron độc thân. Ở Q, một số ion có bốn, số còn lại không có. Nếu chỉ kể spin thì bao nhiêu phần ion phải có bốn? Hãy tính với $\chi_\mathrm{m}T$, đừng tính với momen. Vì sao?
-2. Các ion có bốn electron độc thân có thể có phần do orbital. Hãy tính lại cho các ion có momen 5,49, như trong một muối sắt năm 1929.
+1. *Kí hiệu.* Ở P, ion nào cũng có ba electron độc thân. Ở Q, một số ion có bốn, số còn lại không có. Nếu chỉ kể spin thì bao nhiêu phần ion phải có bốn? Hãy tính với $\chi_\mathrm{m}T$, đừng tính với moment. Vì sao?
+2. Các ion có bốn electron độc thân có thể có phần do orbital. Hãy tính lại cho các ion có moment 5,49, như trong một muối sắt năm 1929.
 3. *Các hạt.* Hãy kể một ion kim loại khớp với P và một ion khớp với Q. Mỗi ion có mấy electron d?
 4. *Đo được gì.* Thí nghiệm nào phân biệt được P với Q? Hãy nêu hai thí nghiệm làm được, và mỗi thí nghiệm phải cho thấy điều gì. Nêu thêm một thí nghiệm không làm được.
-5. Có người lấy trung bình của các momen, $0{,}63 \times 4{,}90 = 3{,}1$, rồi nói rằng Q không khớp. Người ấy sai ở đâu?
+5. Có người lấy trung bình của các moment, $0{,}63 \times 4{,}90 = 3{,}1$, rồi nói rằng Q không khớp. Người ấy sai ở đâu?
 :::
 
 ::: figure fig:spn-problem-mean {fig=i2-06-problem-mean-moment width=1}
-Cho @exr:spn-one-ion-or-two. Mỗi hình tròn là một ion, ghi số electron độc thân của nó.
+Dành cho @exr:spn-one-ion-or-two. Mỗi hình tròn là một ion, ghi số electron độc thân của nó.
 :::

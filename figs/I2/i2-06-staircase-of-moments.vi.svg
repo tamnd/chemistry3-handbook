@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-06-staircase-of-moments from figs/I2/i2-06-staircase-of-moments.py, function staircase_of_moments; fig:spn-staircase -->
-<metadata id="m3-figure">{"name": "i2-06-staircase-of-moments", "source": "figs/I2/i2-06-staircase-of-moments.py", "function": "staircase_of_moments", "labels": ["fig:spn-staircase"], "sha256": "f6de8c9d070f6aa9201081d3026cf44a6929e0c3acf9e1eb5cbc94951857abce", "kind": "graph", "sidecar": "42b626ec6fe07c29cb794d0bc2fa9571d3a0c7fb59b629fe891d13e0dd038f2b", "alt": "A staircase with the steps 0, 1.73, 2.83, 3.87, 4.90, 5.92, 6.93 and 7.94 for 0 to 7 single electrons. Measured points near room temperature lie on the steps for chromium, manganese, iron(III) and gadolinium, a little above for copper and nickel, and higher for iron(II), cobalt(II) and iron(III) with cyanide."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-staircase-of-moments", "source": "figs/I2/i2-06-staircase-of-moments.py", "function": "staircase_of_moments", "labels": ["fig:spn-staircase"], "sha256": "f6de8c9d070f6aa9201081d3026cf44a6929e0c3acf9e1eb5cbc94951857abce", "kind": "graph", "sidecar": "03997a620de133a03530aed2dc5363b166d586da5559e859af1893bc4a71a02a", "alt": "A staircase with the steps 0, 1.73, 2.83, 3.87, 4.90, 5.92, 6.93 and 7.94 for 0 to 7 single electrons. Measured points near room temperature lie on the steps for chromium, manganese, iron(III) and gadolinium, a little above for copper and nickel, and higher for iron(II), cobalt(II) and iron(III) with cyanide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,6 +249,7 @@
 <use xlink:href="#glyph-1-13" x="46.386" y="11.934"/>
 <use xlink:href="#glyph-1-2" x="53.444" y="11.934"/>
 <use xlink:href="#glyph-1-8" x="57.438" y="11.934"/>
+<use xlink:href="#glyph-1-5" x="62.281" y="11.934"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-14" x="88.064" y="150.906"/>

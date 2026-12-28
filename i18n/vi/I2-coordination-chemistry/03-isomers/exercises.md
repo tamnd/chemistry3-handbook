@@ -38,7 +38,7 @@ Một phức chất có bốn A, một B và một C trên hình bát diện.
 :::
 
 ::: figure fig:cis-problem-hand {fig=i2-03-problem-which-hand width=1}
-Cho @exr:cis-which-hand. Tô đậm là gần, tô nhạt là xa.
+Dành cho @exr:cis-which-hand. Tô đậm là gần, tô nhạt là xa.
 :::
 
 ::: exercise exr:cis-linkage-pairs {level=1 kind=context}
@@ -63,7 +63,7 @@ Platinum có bốn phối tử *khác nhau* A, B, C và D (@fig:cis-problem-squa
 :::
 
 ::: figure fig:cis-problem-square {fig=i2-03-problem-count-a-square width=1}
-Cho @exr:cis-square-or-tetrahedron. Một trong các dạng trên hình vuông, và một dạng trên hình tứ diện. Các hình là hình lí tưởng, không phải đo được.
+Dành cho @exr:cis-square-or-tetrahedron. Một trong các dạng trên hình vuông, và một dạng trên hình tứ diện. Các hình là hình lí tưởng, không phải đo được.
 :::
 
 ::: exercise exr:cis-ma3b3 {level=2 kind=derivation}
@@ -108,7 +108,7 @@ Ion $\ce{[CoCl2(en)(NH3)2]+}$ có một en, hai chloride và hai ammonia.
 :::
 
 ::: exercise exr:cis-three-drawings {level=2 kind=context views=true}
-**Phân xử ba hình vẽ.** @fig:cis-three-drawings cho thấy một ion có ba en, do ba người J, K và L vẽ.
+**Chấm ba hình vẽ.** @fig:cis-three-drawings cho thấy một ion có ba en, do ba người J, K và L vẽ.
 
 1. *Nhìn.* Trong mỗi hình, kim loại có bao nhiêu láng giềng? Cái cân và cây kim phân biệt được những hình nào?
 2. *Tưởng tượng.* Đặt một tấm gương trước mỗi hình. Với hình nào thì ảnh là một ion khác?
@@ -117,11 +117,11 @@ Ion $\ce{[CoCl2(en)(NH3)2]+}$ có một en, hai chloride và hai ammonia.
 :::
 
 ::: figure fig:cis-three-drawings {fig=i2-03-problem-three-drawings width=1}
-Cho @exr:cis-three-drawings. Một công thức, ba hình. Đường cong thay cho hai nguyên tử carbon nằm giữa hai nguyên tử nitơ.
+Dành cho @exr:cis-three-drawings. Một công thức, ba hình. Đường cong thay cho hai nguyên tử carbon nằm giữa hai nguyên tử nitơ.
 :::
 
 ::: exercise exr:cis-which-experiment {level=2 kind=context}
-**Thí nghiệm nào quyết định?** Một ion mới có hai en và hai bromide, $\ce{[MBr2(en)2]+}$. Người ta biết hai dạng, một dạng nâu và một dạng lục. Một nhà hoá học vẽ hình lục giác phẳng, người kia vẽ hình bát diện.
+**Thí nghiệm nào phân xử được?** Một ion mới có hai en và hai bromide, $\ce{[MBr2(en)2]+}$. Người ta biết hai dạng, một dạng nâu và một dạng lục. Một nhà hoá học vẽ hình lục giác phẳng, người kia vẽ hình bát diện.
 
 Có người đề nghị bốn thí nghiệm.
 
@@ -155,7 +155,7 @@ Hãy đếm số dạng của $\ce{[MA2B2C2]}$ trên hình bát diện chỉ b�
 :::
 
 ::: figure fig:cis-turns {fig=i2-03-problem-count-by-turns width=1}
-Cho @exr:cis-count-by-turns. Năm loại phép xoay của hình bát diện, kèm số phép xoay của mỗi loại. Đường nét đứt là trục.
+Dành cho @exr:cis-count-by-turns. Năm loại phép xoay của hình bát diện, kèm số phép xoay của mỗi loại. Đường nét đứt là trục.
 :::
 
 ::: exercise exr:cis-how-sure {level=3 kind=estimation views=true}

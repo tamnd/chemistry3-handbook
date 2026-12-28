@@ -66,7 +66,7 @@ Cho đến lúc đó, ta giữ lại hai cái kệ và quên các điểm đi.
 
 ## Trở lại với hai thứ bột {#sec:cfs-back-to-the-powders}
 
-Còn một câu đố, chính là câu đầu tiên. Trong muối trắng, quanh đồng là các ion sulfate. Sulfate có điện tích 2−. Trong muối xanh là nước trung hoà. Ai tin vào điện tích điểm thì phải chờ đợi khe *lớn hơn* ở phía sulfate. Khi đó muối trắng phải là muối nhận ánh sáng có nhiều năng lượng hơn.
+Còn một câu đố, chính là câu đầu tiên. Trong muối trắng, quanh đồng là các ion sulfate. Sulfate có điện tích 2−. Trong muối xanh là nước trung hoà. Ai tin vào điện tích điểm thì phải dự đoán khe *lớn hơn* ở phía sulfate. Khi đó muối trắng phải là muối nhận ánh sáng có nhiều năng lượng hơn.
 
 Sự thật thì ngược lại. Bốn dải của muối trắng nằm từ $\qty{7320}{cm^-1}$ đến $\qty{11720}{cm^-1}$ [@wildner2014], còn dải của đồng với nước có đỉnh ở 12 400 [@raiguel2026]. Cả bốn đều thấp hơn. Láng giềng có điện tích lại làm được *ít hơn* láng giềng trung hoà. Khe nhỏ đẩy toàn bộ ánh sáng bị hấp thụ ra khỏi vùng nhìn thấy, sang vùng hồng ngoại. Vì vậy bột trắng là trắng, đối với mắt người. Với một con mắt nhìn được ở 1000 nm thì đó là một thứ bột sẫm.
 

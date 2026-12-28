@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/13-complexes-at-work/solutions.md
 source_hash: 04b962b4
 translator: agent:vi-2026-12
@@ -91,7 +91,7 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 4. Tỉ số là 0,0344. Cứ một phần thì có 0,0344 và 0,0864. Tổng là 1,121. Vậy là 89 %, 3 % và 8 %.
 5. Với 20 mmol/L, chỉ 48 % đã mất một chloride, còn với 4 mmol/L, cũng phép tính ấy cho 82 %. Từ "phần lớn" đúng với con số này mà sai với con số kia. Điều đúng với cả hai là *chiều*: trong tế bào, phần mở nhiều hơn hẳn bên ngoài.
 
-*Kiểm tra.* Hãy cho chloride tăng mãi. Mọi tỉ số tiến về không và chỉ còn dạng đóng. Đó đúng là điều phản ứng nói.
+*Kiểm tra.* Hãy cho chloride tăng mãi. Mọi tỉ số tiến về 0 và chỉ còn dạng đóng. Đó đúng là điều phản ứng nói.
 :::
 
 ::: solution exr:wrk-oil-order
@@ -102,7 +102,7 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 :::
 
 ::: solution exr:wrk-visits
-1. $5400\ \text{s}/(1{,}08 \times 10^{-7}\ \text{s}) = 5{,}0 \times 10^{10}$, năm mươi nghìn triệu.
+1. $5400\ \text{s}/(1{,}08 \times 10^{-7}\ \text{s}) = 5{,}0 \times 10^{10}$, năm mươi tỉ.
 2. $5400/(4{,}8 \times 86\,400) = 0{,}013$. Trong 100 trường hợp thì 99 lần chưa có ai đến.
 3. Các spin của nó chỉ tác động lên vài phân tử nước ngồi trên nó. Chúng ở lại hàng ngày trời, nên tin không đến được phần nước còn lại. Sự kiên nhẫn giữ phối tử cũng giữ luôn nước. (Ba electron độc thân cũng là nam châm yếu hơn bảy.)
 4. Không. Nếu một proton ở gần nam châm quá ngắn thì nó gần như chưa bị ảnh hưởng gì đã đi. Có một thời gian tốt nhất ở khoảng giữa. Nhiều lượt ghé hơn chỉ có ích khi mỗi lượt còn làm được việc gì đó.
@@ -116,10 +116,10 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 :::
 
 ::: solution exr:wrk-blood
-1. Ở W. Nó giống mực lúc được hoàn thành: sắt(II) đưa một electron cho oxygen. Nhưng ở mực, electron đi hẳn. Ở đây nó trở về khi oxygen rời đi, và đó là toàn bộ ý nghĩa của máu. Ở xanh Phổ, *ánh sáng* đưa electron đi trong chốc lát. Ở đây nó đi, một phần, mà không cần ánh sáng nào.
+1. Ở W. Chuyện này giống như ở lọ mực lúc chưa viết: sắt(II) đưa một electron cho oxygen. Nhưng ở mực, electron đi hẳn. Ở đây nó trở về khi oxygen rời đi, và đó là toàn bộ ý nghĩa của máu. Ở xanh Phổ, *ánh sáng* đưa electron đi trong chốc lát. Ở đây nó đi, một phần, mà không cần ánh sáng nào.
 2. Ở cả ba, cuối cùng các spin đều triệt tiêu. Nam châm thấy tổng, và tổng lần nào cũng bằng 0.
 3. Không. 123 ± 8 pm trải từ 115 đến 131 pm, và 126 ± 8 trải từ 118 đến 134. Cả hai khoảng đều chứa 121 pm của oxygen tự do, và cả 128 pm mà I1 ghi cho oxygen có thêm một electron. Các con số không sai. Chúng quá thô cho câu hỏi này.
-4. Câu hỏi đã quá hẹp. Ba bức hình là hình vẽ với những electron nguyên vẹn, còn phân tử thật nằm ở khoảng giữa. Môi trường xung quanh đổi một chút là nó xích lại gần bức này hay bức kia. Vì thế người ta hỏi "mỗi bức bao nhiêu phần?", và đo bằng phép đo nào.
+4. Câu hỏi đã quá hẹp. Ba bức hình là hình vẽ với những electron nguyên vẹn, còn phân tử thật nằm ở khoảng giữa. Môi trường xung quanh đổi một chút là nó xích lại gần bức này hay bức kia. Vì thế người ta hỏi "mỗi bức bao nhiêu phần?", và đo bằng cách nào.
 :::
 
 ::: solution exr:wrk-which-experiment
