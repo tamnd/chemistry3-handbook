@@ -91,7 +91,7 @@ Cái bàn cho @lab:jdg-town-meeting. Sáu tấm thẻ nằm quanh con số. Ở 
 | Thẻ | Ai | Người này biết gì, và điều gì quan trọng với người ấy |
 | ---: | --- | --- |
 | 1 | người đứng đầu nhà máy | Giếng có 11 µg/L, bốn mẫu liên tiếp. Một bộ lọc tốn 600 000, sau đó 40 000 mỗi năm. Xây mất hai năm. |
-| 2 | một người mẹ | Con chị ba tháng tuổi, và bình sữa của bé pha bằng thứ chảy ra từ vòi. Chị muốn biết ngày mai mình phải làm gì, không phải hai năm nữa. |
+| 2 | một người mẹ | Con chị ba tháng tuổi, và bình bú của bé pha bằng thứ chảy ra từ vòi. Chị muốn biết ngày mai mình phải làm gì, không phải hai năm nữa. |
 | 3 | nhà hoá học của phòng thí nghiệm | Kết quả sau có thể là 10 hoặc 12 mà trong giếng không có gì thay đổi. Với rủi ro suốt đời, chị đưa ra được một khoảng, không đưa ra được một con số. |
 | 4 | thị trưởng | Năm nay thị trấn có 700 000. Mái trường học cần 300 000 trong số đó. |
 | 5 | một nông dân | Giếng riêng của ông nằm ngoài thị trấn, và chưa ai từng đo nó. Nếu giá trong thị trấn tăng, ông sẽ dùng cái giếng ấy. |
