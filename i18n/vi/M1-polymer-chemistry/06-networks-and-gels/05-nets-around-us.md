@@ -96,7 +96,7 @@ Table: Những tấm lưới có liên kết hoá học, những tấm lưới c
 Một chất dẻo đã cứng lại thành tấm lưới gọi là [nhựa nhiệt rắn]{.idx}. Không thể làm nó nóng chảy để cho nó hình dạng mới [@wikipediathermoset2026]. Vì thế một chiếc lốp cũ rất khó dùng lại. Chương 14 sẽ trở lại với nó.
 
 ::: figure fig:gel-check-bond-or-weak {fig=m1-06-check-bond-or-weak width=1}
-Bốn mẫu, từ K đến N, cứng đến đâu khi chúng ấm lên. Các mẫu là bịa ra.
+Bốn mẫu, từ K đến N, cứng đến đâu khi chúng ấm lên. Các mẫu do chúng tôi đặt ra.
 :::
 
 ::: check chk:gel-nets-around-us
