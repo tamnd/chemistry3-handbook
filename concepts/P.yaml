@@ -2776,8 +2776,14 @@
     vi: số photon cần cho một biến cố
   forms:
     en: [quantum requirements]
-  home: P9/14-the-green-machine
+  home: P9/14-the-green-machine/02-eight-or-nine-and-a-half
   prerequisites: [quantum-yield, photosystem]
+- id: non-photochemical-quenching
+  term:
+    en: non-photochemical quenching
+    vi: sự dập tắt phi quang hoá
+  home: P9/14-the-green-machine/04-too-much-of-a-good-thing
+  prerequisites: [quenching, photosystem]
 # P10 Nuclear and Radiochemistry
 - id: ionizing-radiation
   term:

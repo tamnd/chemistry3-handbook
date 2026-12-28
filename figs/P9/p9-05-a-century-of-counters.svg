@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.95pt" height="187.27pt" viewBox="0 0 364.95 187.27">
 <!-- figure p9-05-a-century-of-counters from figs/P9/p9-05-reference.py, function century; fig:qyd-timeline -->
-<metadata id="m3-figure">{"name": "p9-05-a-century-of-counters", "source": "figs/P9/p9-05-reference.py", "function": "century", "labels": ["fig:qyd-timeline"], "sha256": "b64a60443bd97438594dbfd78f15d2fbc4b97ef82a8076169d8143ede29b39ce", "kind": "graph", "alt": "A line of time from 1950 to 2025 with seven papers: 1953 Parker, 1956 Hatchard and Parker, 1964 Lee and Seliger, 2007 Goldstein and co-workers, 2011 Bolton and co-workers, 2018 Straub and co-workers, 2021 Rabani and co-workers."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-a-century-of-counters", "source": "figs/P9/p9-05-reference.py", "function": "century", "labels": ["fig:qyd-timeline"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "alt": "A line of time from 1950 to 2025 with seven papers: 1953 Parker, 1956 Hatchard and Parker, 1964 Lee and Seliger, 2007 Goldstein and co-workers, 2011 Bolton and co-workers, 2018 Straub and co-workers, 2021 Rabani and co-workers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
