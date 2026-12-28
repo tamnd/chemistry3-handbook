@@ -46,13 +46,13 @@ Two layers that are glued together. One gets longer in the field, the other does
 
 The white disc is glued to a disc of metal. In a field the ceramic gets a little wider or narrower, and the metal does not. So the pair must bend, like a strip of two metals that turns with the heat in an old thermostat. A small difference in length becomes a large movement in the middle.
 
-*How large?* Let two layers of 0.1 mm lie on each other, and let one of them grow by one part in 10 000 (chosen). The growth of a strip of 20 mm is then 2 µm. Now bend it. The two middle planes of the layers are 0.1 mm apart, and their lengths differ by $10^{-4}$. If each layer kept its own length, they would lie on circles with a radius of $0.1\ \mathrm{mm}/10^{-4} = 1$ m. The middle of the strip would stand up by $L^2/8R = 50$ µm. In truth each layer holds the other one back a little. The full sum, which we do not show, gives three quarters of it, 38 µm. This is almost twenty times the growth.
+*How large?* Let two layers of 0.1 mm lie on each other, and let one of them grow by one part in 10,000 (chosen). The growth of a strip of 20 mm is then 2 µm. Now bend it. The two middle planes of the layers are 0.1 mm apart, and their lengths differ by $10^{-4}$. If each layer kept its own length, they would lie on circles with a radius of $0.1\ \mathrm{mm}/10^{-4} = 1$ m. The middle of the strip would stand up by $L^2/8R = 50$ µm. In truth each layer holds the other one back a little. The full sum, which we do not show, gives three quarters of it, 38 µm. This is almost twenty times the growth.
 
 What the disc gains in way it loses in force. That suits a beep. A disc of this kind works best between about 1 and 5 kHz, and that is why the watch, the oven and the signal at a crossing sound so much alike [@wikipediapiezospeaker2026]. For the deep notes of a cello it is the wrong material, or better, the wrong shape.
 
 ## Ringing on one note {#sec:fie-one-note}
 
-There is a job in which a *small* number is no harm: to keep time. In the watch sits also a tiny fork of quartz. A voltage bends its arms, and when they swing back, they make a voltage again. It swings 32 768 times in a second (@ex:flp-watch).
+There is a job in which a *small* number is no harm: to keep time. In the watch sits also a tiny fork of quartz. A voltage bends its arms, and when they swing back, they make a voltage again. It swings 32,768 times in a second (@ex:flp-watch).
 
 PZT would answer two hundred times more strongly. Nobody takes it for a watch. Here it does not matter how loud the answer is. What counts is that the fork swings at the same speed today and in a year, in the cold and on a warm arm. Quartz is hard, it hardly loses energy, and one can cut it so that near 25 °C its speed hardly changes with the warmth [@wikipediaquartzclock2026].
 

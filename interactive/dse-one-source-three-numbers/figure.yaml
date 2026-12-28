@@ -1,0 +1,56 @@
+# P10, chapter 6. An invented source: each decay gives 1 MeV as rays, and 5.5 percent of it stays in a person of 70 kg who sits beside it.
+# The weight of the ray is a slide of its own, as a thought: the same joules, but from another kind of ray. The still picture is figs/P10/p10-06-stone.py.
+inputs:
+  - key: activity
+    label: {en: "Activity, Bq", vi: "Hoạt độ, Bq"}
+    min: 500
+    max: 20000
+    step: 500
+    start: 5000
+  - key: hours
+    label: {en: "Hours beside it, each day", vi: "Số giờ ở bên cạnh mỗi ngày"}
+    min: 1
+    max: 24
+    step: 1
+    start: 24
+  - key: weight
+    label: {en: "Weight of the ray", vi: "Trọng số của tia"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: gray
+    label: {en: "Energy in each kilogram, in a year", vi: "Năng lượng trong mỗi kilôgam, trong một năm"}
+    unit: "µGy"
+    digits: 1
+  - key: sievert
+    label: {en: "Dose after the weight, in a year", vi: "Liều sau khi nhân trọng số, trong một năm"}
+    unit: "µSv"
+    digits: 1
+say:
+  same:
+    en: "The weight of gamma rays is 1, so gray and sievert have the same number. They still say different things."
+    vi: "Trọng số của tia gamma bằng 1, nên gray và sievert có cùng một con số. Chúng vẫn nói hai điều khác nhau."
+  time:
+    en: "The becquerel did not change. The energy did, because the person is there for a shorter time."
+    vi: "Số becquerel không đổi. Năng lượng thì đổi, vì người đó ở đấy ít thời gian hơn."
+  weight:
+    en: "Now think of other rays that leave the same joules. Only the third number grows. For alpha particles the weight is 20."
+    vi: "Bây giờ hãy nghĩ đến những tia khác để lại cùng số jun. Chỉ con số thứ ba tăng. Với hạt alpha, trọng số là 20."
+# A second calculation: decays in a year, then joules, then the mass, in Python.
+checks:
+  - in: {activity: 5000, hours: 24, weight: 1}
+    out: {gray: 19.8631908142, sievert: 19.8631908142, say: same}
+  - in: {activity: 5000, hours: 8, weight: 1}
+    out: {gray: 6.6210636047, sievert: 6.6210636047, say: time}
+  - in: {activity: 5000, hours: 24, weight: 20}
+    out: {gray: 19.8631908142, sievert: 397.2638162831, say: weight}
+  - in: {activity: 500, hours: 1, weight: 1}
+    out: {gray: 0.0827632951, sievert: 0.0827632951, say: time}
+  - in: {activity: 20000, hours: 24, weight: 20}
+    out: {gray: 79.4527632566, sievert: 1589.0552651323, say: weight}
+  - in: {activity: 10000, hours: 12, weight: 1}
+    out: {gray: 19.8631908142, sievert: 19.8631908142, say: time}
+  - in: {activity: 10000, hours: 12, weight: 2}
+    out: {gray: 19.8631908142, sievert: 39.7263816283, say: weight}

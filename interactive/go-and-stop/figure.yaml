@@ -2,30 +2,30 @@
 # The still picture is figs/A3/a3-08-share-of-time.py.
 inputs:
   - key: blue
-    label: {en: "Share of the time in the water, blue", vi: "Phần thời gian ở trong nước, màu xanh"}
+    label: {en: "Share of the time in the water, blue", vi: "Phần thời gian ở trong nước, màu xanh lam"}
     min: 0
     max: 1
     step: 0.1
     start: 0.4
   - key: ochre
-    label: {en: "Share of the time in the water, ochre", vi: "Phần thời gian ở trong nước, màu vàng đất"}
+    label: {en: "Share of the time in the water, ochre", vi: "Phần thời gian ở trong nước, màu vàng nâu"}
     min: 0
     max: 1
     step: 0.1
     start: 0.8
   - key: front
-    label: {en: "Way of the front, mm", vi: "Quãng đường của mép nước, mm"}
+    label: {en: "Way of the front, mm", vi: "Quãng đường của mép trước, mm"}
     min: 10
     max: 80
     step: 5
     start: 60
 readout:
   - key: first
-    label: {en: "Way of the blue spot", vi: "Quãng đường của vết xanh"}
+    label: {en: "Way of the blue spot", vi: "Quãng đường của vết xanh lam"}
     unit: "mm"
     digits: 1
   - key: second
-    label: {en: "Way of the ochre spot", vi: "Quãng đường của vết vàng đất"}
+    label: {en: "Way of the ochre spot", vi: "Quãng đường của vết vàng nâu"}
     unit: "mm"
     digits: 1
   - key: gap
@@ -35,13 +35,13 @@ readout:
 say:
   same:
     en: "Both colours have the same share. One spot lies on the other, however far the water goes."
-    vi: "Hai màu có cùng một phần thời gian. Vết này nằm trên vết kia, dù nước đi xa đến đâu."
+    vi: "Hai màu có cùng một phần thời gian. Hai vết nằm chồng lên nhau, dù nước đi xa đến đâu."
   near:
     en: "The shares are not the same, but the spots still touch. Let the water go on."
     vi: "Hai phần thời gian khác nhau, nhưng hai vết còn chạm nhau. Hãy để nước đi tiếp."
   apart:
     en: "Two spots with white paper between them. The gap grows with the way of the front."
-    vi: "Hai vết với giấy trắng ở giữa. Khoảng cách tăng theo quãng đường của mép nước."
+    vi: "Hai vết có giấy trắng ở giữa. Khoảng cách tăng theo quãng đường của mép trước."
 # By hand: 0.4 x 60 = 24, 0.8 x 60 = 48, 48 - 24 = 24. The spots are drawn 6 mm high, so they touch below 6 mm.
 checks:
   - in: {blue: 0.4, ochre: 0.8, front: 60}

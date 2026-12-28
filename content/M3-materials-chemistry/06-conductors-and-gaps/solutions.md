@@ -241,6 +241,6 @@ About 12 layers, $1.2 \times 10^{13}$ atoms, and ten thousand falls in each seco
 1. $3/0.519 \times 2 = 11.6$, so about 12.
 2. The base of a cell is $0.866 \times 0.319^2 = 0.0881$ nm². The chip has $(3 \times 10^{5}\ \text{nm})^2 = 9 \times 10^{10}$ nm², so one layer has $1.02 \times 10^{12}$ gallium atoms. Times 11.6 that is $1.2 \times 10^{13}$.
 3. $1.25 \times 10^{17}/(1.2 \times 10^{13}) \approx 10^{4}$ electrons in each second.
-4. $70\,000/3 \approx 23\,000$.
+4. $70{,}000/3 \approx 23{,}000$.
 5. In a second ten thousand electrons fall near each atom. A place that catches an electron without light can do so again and again. So a few bad places among many good ones can eat a large part of the light, and a clean crystal decides about a lamp.
 :::

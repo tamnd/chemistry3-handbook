@@ -1,0 +1,14 @@
+key: pomme2016
+type: article
+authors: [S. Pommé, H. Stroh, J. Paepen, R. Van Ammel, M. Marouli, T. Altzitzoglou, M. Hult, K. Kossert, O. Nähle, H. Schrader, F. Juget, C. Bailat, Y. Nedjadi, F. Bochud, T. Buchillier, C. Michotte, S. Courte, M. W. van Rooy, M. J. van Staden, J. Lubbe, B. R. S. Simpson, A. Fazio, P. De Felice, T. W. Jackson, W. M. Van Wyngaardt, M. I. Reinhard, J. Golya, S. Bourke, T. Roy, R. Galea, J. D. Keightley, K. M. Ferreira, S. M. Collins, A. Ceccatelli, M. Unterweger, R. Fitzgerald, D. E. Bergeron, L. Pibida, L. Verheyen, M. Bruggeman, B. Vodenik, M. Korun, V. Chisté, M.-N. Amiot]
+title: "Evidence against solar influence on nuclear decay constants"
+journal: Physics Letters B
+volume: 761
+year: 2016
+pages: 281-286
+doi: 10.1016/j.physletb.2016.08.038
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Only the abstract was read: 14 laboratories, series of 200 days to four decades, no yearly wave above 0.0006 to 0.008 percent."
+uses:
+  P10/03: "That the Sun does not change a half-life."

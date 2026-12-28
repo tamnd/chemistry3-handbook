@@ -1,0 +1,11 @@
+key: wikipediabateman2026
+type: web
+title: "Bateman equation"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Bateman_equation
+accessed: 2026-12-28
+open: true
+note: "Read for the years 1905 and 1910 only. The papers behind them were not read."
+uses:
+  P10/03: "Who wrote down the equations of a chain, and who solved them."

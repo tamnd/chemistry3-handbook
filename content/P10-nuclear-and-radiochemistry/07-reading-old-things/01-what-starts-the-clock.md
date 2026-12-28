@@ -12,7 +12,7 @@ Because at the event something else happened. A door was shut. While the plant w
 In **radiometric dating** one finds the time since an object was closed. One compares the number of mothers that are left with the number at the start, or with the number of daughters that have gathered. It needs three things. The half-life must be known. The amount of mother or of daughter at the start must be known. And since the start neither mother nor daughter may have come in or gone out, except by decay.
 :::
 
-The first need is a matter for the laboratory. A half-life can be measured once, by counting, and it holds for each sample. Chapter 3 told you that heat, pressure and chemical bonds do not change it for the nuclides of this chapter. The other two are about the object and its history. No instrument can guarantee them.
+The first need is a matter for the laboratory. A half-life can be measured once, by counting, and it holds for each sample. Heat, pressure and chemical bonds do not change it for the nuclides of this chapter (@sec:clk-what-to-do). The other two are about the object and its history. No instrument can guarantee them.
 
 ::: figure fig:old-starts-of-clocks {fig=p10-07-starts-of-clocks width=1}
 Three starts. A leaf dies, and no new carbon comes in. A crystal grows, and takes uranium in and leaves lead out. A lava sets, and argon can no longer leave.

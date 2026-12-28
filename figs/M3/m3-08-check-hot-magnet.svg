@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-08-check-hot-magnet from figs/M3/m3-08-atoms.py, function hot; fig:dom-check-hot-magnet -->
-<metadata id="m3-figure">{"name": "m3-08-check-hot-magnet", "source": "figs/M3/m3-08-atoms.py", "function": "hot", "labels": ["fig:dom-check-hot-magnet"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "graph", "alt": "Four curves of the share of order against the temperature in degrees Celsius. The curve of neodymium iron boron ends at 312 degrees, of the ferrite at 469, of samarium cobalt at 747 and of iron at 770. A dashed line stands at 500 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-check-hot-magnet", "source": "figs/M3/m3-08-atoms.py", "function": "hot", "labels": ["fig:dom-check-hot-magnet"], "sha256": "47f44137840e180a32dc35c682811250bac10c075b0e61d8fb75048bd97d7104", "kind": "graph", "alt": "Four curves of the share of order against the temperature in degrees Celsius. The curve of neodymium iron boron ends at 312 degrees, of the ferrite at 469, of samarium cobalt at 747 and of iron at 770. A dashed line stands at 500 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

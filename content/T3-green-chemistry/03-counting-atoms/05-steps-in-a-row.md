@@ -14,7 +14,7 @@ The first step of an invented road has $E = 5$. The second step has $E = 5$ too.
 A guess first. Is it 5, 10, or something else?
 
 *The sum.* The second step makes 1 kg of product and 5 kg of waste. For it, the first step must make 1.2 kg and not 1 kg. So the first bin gets
-$$ 5 \times 1.2\ \text{kg} = 6.0\ \text{kg}. $$
+$$ 5 \times \qty{1.2}{}\ \text{kg} = \qty{6.0}{}\ \text{kg}. $$
 Together the two bins hold $6.0 + 5.0 = 11.0$ kg for one kilogram of the last product, and $E = 11$.
 
 *Check it at the gate.* The first step takes in $1.2 + 6.0 = 7.2$ kg. The second takes in 6 kg, but 1.2 kg of this come from the first step and not through the gate. So $7.2 + 4.8 = 12.0$ kg are bought. One kilogram is product, and 11 are waste.
@@ -63,7 +63,7 @@ One mole of ibuprofen weighs 206.3 g. On the older road the formulas of all reag
 *Yield of all steps.* $0.9^6 = 53.1$ percent, and $0.9^3 = 72.9$ percent.
 
 *What goes in for one kilogram.* If all reagents went in at the first step, this would be
-$$ \frac{1}{0.401 \times 0.531} = 4.70\ \text{kg}, \qquad \frac{1}{0.775 \times 0.729} = 1.77\ \text{kg}. $$
+$$ \frac{1}{\qty{0.401}{} \times \qty{0.531}{}} = \qty{4.70}{}\ \text{kg}, \qquad \frac{1}{\qty{0.775}{} \times \qty{0.729}{}} = \qty{1.77}{}\ \text{kg}. $$
 So $E = 3.70$ and $E = 0.77$, without solvent and water.
 
 *Look back.* The new road wins twice: fewer atoms leave, and fewer steps lose something. But the two masses are upper limits. A reagent that comes in at the fifth step meets only the losses of the last two. If every step took the same share of the reagents, we would find 3.67 and 1.60 kg. The order stays, the numbers do not. In both counts the newer road needs less than half of the reagents.

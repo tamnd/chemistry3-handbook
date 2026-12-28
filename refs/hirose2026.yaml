@@ -1,0 +1,15 @@
+key: hirose2026
+type: article
+authors: [Atsushi Hirose, Tomoko M. Nakanishi, Keitaro Tanoi, Natsuko I. Kobayashi]
+title: "Visualizing the distribution of various inorganic metals in brown rice by radiotracer experiments"
+journal: "Metallomics"
+volume: 18
+year: 2026
+pages: mfag006
+doi: 10.1093/mtomcs/mfag006
+url: "https://europepmc.org/article/PMC/PMC13017146"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in parts at Europe PMC: slices of 5 µm, 10 µm for each point, nickel-63 against time, the half-life of nickel-63, and the share of yttrium-90 in the pictures of strontium-90."
+uses:
+  P10/08: "Pictures of a trace in slices of rice grains."

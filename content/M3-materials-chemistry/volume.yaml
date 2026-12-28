@@ -5,14 +5,14 @@ description: >-
 slug: materials-chemistry
 level: undergraduate
 year: 4
-budget: 460                      # the number of the catalogue; the plan guesses 624 and gets a new number from the built Chapters 4 and 5 (plan, Section 2.3)
+budget: 734
 prerequisites: [M1, M2]
 math3: []
 phys3: []
 cas: [57, 66, 76]
 units: SI
 lean_lib: M3
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here
 chapters:
   - 01-a-phone-in-pieces
   - 02-structure-at-six-scales

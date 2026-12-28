@@ -12,7 +12,7 @@ Zircon is zirconium silicate, $\ce{ZrSiO4}$. It grows in cooling melts, often in
 A growing crystal of zircon. Uranium takes a place of zirconium here and there. Lead stays in the melt. So all lead that is found inside later was made inside.
 :::
 
-So the crystal starts with some uranium and with no lead [@wikipediauraniumlead2026]. Uranium decays through a long chain of steps, and at its end stands lead, which is stable. The steps between are short compared with the first one. After a few million years as much leaves each step as comes in, and one may write simply "uranium becomes lead". Chapter 3 tells about such chains.
+So the crystal starts with some uranium and with no lead [@wikipediauraniumlead2026]. Uranium decays through a long chain of steps, and at its end stands lead, which is stable. The steps between are short compared with the first one. After a few million years as much leaves each step as comes in, and one may write simply "uranium becomes lead". @sec:clk-staircase goes down this chain step by step.
 
 *Lead in a zircon is a strange thing to find, like a snowman in a locked greenhouse.* It cannot have come in as lead.
 

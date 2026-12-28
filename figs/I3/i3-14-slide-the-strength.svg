@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.94pt" height="194.47pt" viewBox="0 0 369.94 194.47">
 <!-- figure i3-14-slide-the-strength from figs/I3/i3-14-ways-to-break.py, function slide; fig:cbl-slide -->
-<metadata id="m3-figure">{"name": "i3-14-slide-the-strength", "source": "figs/I3/i3-14-ways-to-break.py", "function": "slide", "labels": ["fig:cbl-slide"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "graph", "alt": "A straight line on a graph of half-life at 37 degrees, in powers of ten of a second, against the strength from 60 to 180 kilojoules for each mole. At 67 the half-life is 0.02 seconds, at 131 it is 39 years, at 172 more than a hundred million years."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-slide-the-strength", "source": "figs/I3/i3-14-ways-to-break.py", "function": "slide", "labels": ["fig:cbl-slide"], "sha256": "97a04b7721a6b644c739a903a79aa93144f70e18c1d548385858f4ba05cc03ad", "kind": "graph", "alt": "A straight line on a graph of half-life at 37 degrees, in powers of ten of a second, against the strength from 60 to 180 kilojoules for each mole. At 67 the half-life is 0.02 seconds, at 131 it is 39 years, at 172 more than a hundred million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

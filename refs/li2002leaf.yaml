@@ -1,0 +1,16 @@
+key: li2002leaf
+type: article
+authors: [Xiao-Ping Li, Patricia Müller-Moulé, Adam M. Gilmore, Krishna K. Niyogi]
+title: "PsbS-dependent enhancement of feedback de-excitation protects photosystem II from photoinhibition"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 99
+number: 23
+year: 2002
+pages: "15222-15227"
+doi: 10.1073/pnas.232447699
+url: https://doi.org/10.1073/pnas.232447699
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read."
+uses:
+  P9/14: "Plants without the fast valve are harmed more by strong light."

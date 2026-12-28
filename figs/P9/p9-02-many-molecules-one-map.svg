@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-02-many-molecules-one-map from figs/P9/p9-02-maps.py, function thirty; fig:jab-many -->
-<metadata id="m3-figure">{"name": "p9-02-many-molecules-one-map", "source": "figs/P9/p9-02-maps.py", "function": "thirty", "labels": ["fig:jab-many"], "sha256": "a267e387d1d100d77c66e832a4b2fa0080bb544343f47e77dcd6d40b6ba4a462", "kind": "particles", "alt": "A map with S1 at the top, S0 at the bottom and T1 at the side. Three arrows leave S1. Beside the arrow of the glow stand 12 blue dots, beside the arrow of heat 17 grey dots, and at the triplet one orange dot."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-many-molecules-one-map", "source": "figs/P9/p9-02-maps.py", "function": "thirty", "labels": ["fig:jab-many"], "sha256": "17f21fd34f8cc2acf57ca57a1911f7a860e38db6f9ced30c9c42d0806d09e700", "kind": "particles", "alt": "A map with S1 at the top, S0 at the bottom and T1 at the side. Three arrows leave S1. Beside the arrow of the glow stand 12 blue dots, beside the arrow of heat 17 grey dots, and at the triplet one orange dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

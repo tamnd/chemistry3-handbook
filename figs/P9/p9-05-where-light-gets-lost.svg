@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.51pt" height="183.67pt" viewBox="0 0 373.51 183.67">
 <!-- figure p9-05-where-light-gets-lost from figs/P9/p9-05-lost-light.py, function lost; fig:qyd-where-lost -->
-<metadata id="m3-figure">{"name": "p9-05-where-light-gets-lost", "source": "figs/P9/p9-05-lost-light.py", "function": "lost", "labels": ["fig:qyd-where-lost"], "sha256": "e021b1279bb94beebbe8301820021a201f8448ae1bca89810257a9dbb3fd33bf", "kind": "apparatus", "alt": "A cell from the side. A wide violet stream comes from the left and gets thinner. Thin arrows lead back from both faces, one goes on behind the cell, one ends at an orange disc. The rest ends at violet discs."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-where-light-gets-lost", "source": "figs/P9/p9-05-lost-light.py", "function": "lost", "labels": ["fig:qyd-where-lost"], "sha256": "b2e700fdd6f58520b3c92786a9dd8771d9a4a52d72b7584624a4d7fb3c97cb9f", "kind": "apparatus", "alt": "A cell from the side. A wide violet stream comes from the left and gets thinner. Thin arrows lead back from both faces, one goes on behind the cell, one ends at an orange disc. The rest ends at violet discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

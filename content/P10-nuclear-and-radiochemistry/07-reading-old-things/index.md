@@ -12,7 +12,7 @@ The strip is invented. The answer is not strange, though. Laboratories write suc
 
 *A plant dies once. How can it have two dates?*
 
-You know from Chapter 3 that decay runs evenly. Nothing winds this clock, and nothing slows it down. But look at a clock on the wall without its hands and its numbers. A steady tick does not tell the time. Somebody must have started it, you must know where the hand stood at the start, and nobody may have touched it since. For old things each of these three is a question of its own, and most of the work goes into them.
+You know that decay runs evenly (@law:clk-exponential). Nothing winds this clock, and nothing slows it down. But look at a clock on the wall without its hands and its numbers. A steady tick does not tell the time. Somebody must have started it, you must know where the hand stood at the start, and nobody may have touched it since. For old things each of these three is a question of its own, and most of the work goes into them.
 
 So this chapter turns around a common picture. A date is not written inside a thing like a price on a label. *A laboratory counts atoms. The date is what we conclude from the count, together with an event and a history.*
 
@@ -41,11 +41,11 @@ After this chapter you can:
 
 Compare. In question 1 a quarter is left, and then $2^{-0.5} = 0.71$. In question 2 the net rate is 30 counts per minute. The doubts of the counts are 20 and 10. Together they make $\sqrt{500} = 22$ counts, so the rate has a doubt of 2.2 counts per minute. In question 3 it is about 60. The boxes help where a question was hard.
 
-> **The law of decay.** In each second each nucleus has the same chance $\lambda$ to decay. From $N_0$ nuclei $N = N_0\,\mathrm e^{-\lambda t}$ are left after the time $t$. The half-life is $t_{1/2} = \ln 2/\lambda$. After one mean life (@def:are-mean-life), $\tau = 1/\lambda$, a share of 0.37 is left. Chapter 3 tells how one finds this law from single atoms that know nothing about time.
+> **The law of decay.** In each second each nucleus has the same chance $\lambda$ to decay. From $N_0$ nuclei $N = N_0\,\mathrm e^{-\lambda t}$ are left after the time $t$. The half-life is $t_{1/2} = \ln 2/\lambda$ (@eq:clk-half-life). After one mean life (@def:are-mean-life), $\tau = 1/\lambda$, a share of 0.37 is left. @sec:clk-one-chance-to-curve finds this law from single atoms that know nothing about time.
 
-> **The doubt of a count.** A count of $n$ random events has a standard uncertainty of $\sqrt n$. The background is counted as well and taken off, and both doubts add as squares (@law:prp-squares). In relative terms, 10,000 counts are known to one percent. Chapter 4 has the reason.
+> **The doubt of a count.** A count of $n$ random events has a standard uncertainty of $\sqrt n$. The background is counted as well and taken off, and both doubts add as squares (@law:prp-squares). In relative terms, 10,000 counts are known to one percent. @law:sur-square-root gives the rule and its reason, and @eq:sur-net the doubt of a net rate.
 
-> **Two ways out.** Some nuclides decay in two ways. Each way takes a fixed share of all decays. Both ways draw from the same store of mothers, so there is only one half-life.
+> **Two ways out.** Some nuclides decay in two ways. Each way takes a fixed share of all decays. Both ways draw from the same store of mothers, so there is only one half-life (@sec:clk-two-exits).
 
 > **Isotopes in small shares.** Two samples of one element can differ a little in their isotopes. One compares each with a common standard and not with each other. Volume F3 writes such a difference in thousandths (@def:awt-delta).
 

@@ -1,0 +1,11 @@
+key: cod7033932
+type: web
+title: "Crystallography Open Database, entry 7033932: ferrocene at 298 K, a second crystal"
+publisher: Crystallography Open Database
+year: 2015
+url: https://www.crystallography.net/cod/7033932.html
+accessed: 2026-12-28
+open: true
+note: "From Y. Miyamoto and S. Takamizawa, Dalton Transactions 44, 2015, page 5688. The rings are disordered. The file says that the data are in the public domain. The entry 7033930 is the first crystal of the same paper."
+uses:
+  I3: "The table of the sandwiches in the back pages: the two sites of the ring with their shares 0.66 and 0.34, and the distances, computed from the record."

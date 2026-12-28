@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure m3-12-load-through-the-side from figs/M3/m3-12-load-through-the-side.py, function side; fig:ply-side -->
-<metadata id="m3-figure">{"name": "m3-12-load-through-the-side", "source": "figs/M3/m3-12-load-through-the-side.py", "function": "side", "labels": ["fig:ply-side"], "sha256": "b3b18d54268cbceb66f38bbef71688990d1484a932f572b7d43fd1b5432a8dcd", "kind": "drawing", "alt": "Above, a level thread inside a block of resin. Two thick arrows pull the resin to the left and to the right. Small arrows on the skin of the thread point outwards from its middle, on the left half to the left and on the right half to the right. Below, the stress in the thread: zero at both ends, a straight rise from each end and a flat top in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-load-through-the-side", "source": "figs/M3/m3-12-load-through-the-side.py", "function": "side", "labels": ["fig:ply-side"], "sha256": "c390949129616e452e3dc0c65eff9b3a7b9987e0e54058b6d7c68d543157db81", "kind": "drawing", "alt": "Above, a level thread inside a block of resin. Two thick arrows pull the resin to the left and to the right. Small arrows on the skin of the thread point outwards from its middle, on the left half to the left and on the right half to the right. Below, the stress in the thread: zero at both ends, a straight rise from each end and a flat top in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

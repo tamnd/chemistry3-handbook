@@ -1,0 +1,11 @@
+key: epafoodradioactivity2026
+type: web
+title: "Natural Radioactivity in Food"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/radtown/natural-radioactivity-food
+accessed: 2026-12-28
+open: true
+note: "A work of the government of the United States. The year is the year of reading."
+uses:
+  P10/06: "The dose that is given for one banana."

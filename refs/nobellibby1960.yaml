@@ -1,12 +1,14 @@
 key: nobellibby1960
 type: web
-authors: [Willard F. Libby]
-title: "Radiocarbon dating"
-publisher: The Nobel Foundation
+authors: ["Willard F. Libby"]
+last_names: [Libby]
+title: "Radiocarbon dating (Nobel Lecture, December 12, 1960)"
+publisher: "The Nobel Foundation"
 year: 1960
-url: https://www.nobelprize.org/uploads/2018/06/libby-lecture.pdf
+url: "https://www.nobelprize.org/uploads/2018/06/libby-lecture.pdf"
 accessed: 2026-12-28
 open: true
-note: "Nobel Lecture, 12 December 1960. Read whole. The fourteen points of its Figure 3, things of known age, were read from the printed graph with the grid lines as ruler."
+note: "Read whole for Chapter 7, and for Chapter 4 in parts: the counter, its shield and its ring of counters, and the count rates. The fourteen points of its Figure 3, things of known age, were read from the printed graph with the grid lines as ruler."
 uses:
+  P10/04: "The three backgrounds of the counter, the iron, the ring, and 75 counts per minute for living carbon."
   P10/07: "The sum of neutrons and carbon, the first half-life, and the things of known age."

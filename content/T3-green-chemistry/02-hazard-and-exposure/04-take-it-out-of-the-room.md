@@ -34,7 +34,7 @@ How bad is a small failure? Take a glove that is nearly perfect.
 *A guess first.* The glove is 99.9 percent good, and he wears it on 95 percent of the days. So it must be something near a tenth of a percent?
 
 *The sum.* On 95 days one thousandth arrives, and on 5 days everything does:
-$$ 0.95\times 0.001 + 0.05\times 1 = 0.051 . $$
+$$ \qty{0.95}{}\times \qty{0.001}{} + \qty{0.05}{}\times 1 = \qty{0.051}{} . $$
 
 *The answer.* It is 5.1 percent, fifty times the value on a good day. And 98 percent of it came on the five days without the glove.
 

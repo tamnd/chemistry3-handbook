@@ -69,9 +69,9 @@ Look at step 8. Malate gives two electrons to NAD⁺. The potentials of Chapter 
 How large is the climb, and how much oxaloacetate stands in balance with malate?
 
 The two electrons go from −0.17 V up to −0.32 V. With $F$ = 96.485 kJ/(mol V):
-$$ \Delta G^{\circ\prime} = -2 \times 96.485 \times (-0.32 - (-0.17)) = +28.9\ \mathrm{kJ/mol}. $$
+$$ \Delta G^{\circ\prime} = -2 \times \qty{96.485}{} \times (-\qty{0.32}{} - (-\qty{0.17}{})) = +\qty{28.9}{}\ \mathrm{kJ/mol}. $$
 At 25 °C the constant of this balance is $e^{-28.95/2.479} = 8.5 \times 10^{-6}$. Suppose that a mitochondrion holds 1 mmol/L malate and eight NAD⁺ for each NADH. Then
-$$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = 6.8 \times 10^{-5}\ \mathrm{mmol/L} = 0.07\ \text{µmol/L}. $$
+$$ [\text{oxaloacetate}] = \qty{8.5}{} \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = \qty{6.8}{} \times 10^{-5}\ \mathrm{mmol/L} = \qty{0.07}{}\ \text{µmol/L}. $$
 
 *What this means:* for each oxaloacetate there are about 15,000 molecules of malate. (The table belongs to 25 °C, and a mitochondrion of ours is at 37 °C. That moves the numbers a little. The pH moves them more: the table belongs to pH 7, and step 8 gives off an H⁺. At pH 8 there would be ten times as much oxaloacetate, still less than 1 µmol/L.) If step 1 waited for more, the circle would stand still.
 :::
@@ -86,7 +86,7 @@ Step 1 does not wait. The broken thioester pushes it so hard that it takes oxalo
 The person of Chapter 1 takes in 21.7 mol of $\ce{O2}$ on a quiet day. How many moles of acetyl groups can go through the circle?
 
 Each acetyl group has eight electrons, enough for two $\ce{O2}$. So at most
-$$ 21.7 / 2 = 10.9\ \mathrm{mol}. $$
+$$ \qty{21.7}{} / 2 = \qty{10.9}{}\ \mathrm{mol}. $$
 
 *What this means:* not all oxygen goes to acetyl groups, for the trays of the earlier steps need some as well. So 11 mol is a ceiling. If they all came from sugar, it would be two thirds of that, about 7 mol. Oxaloacetate for so many turns weighs nearly 1 kg. No mitochondrion holds that. The same molecules go round and round.
 :::
