@@ -94,7 +94,7 @@ Two developed plates, for @exr:fog-two-plates. Each was wrapped in black paper, 
 | Who | Radium is so many times as active as uranium |
 | :--- | ---: |
 | Becquerel, 1903 [@nobelbecquerel1903] | about 1 million |
-| Marie Curie, 1911 [@curie1911lecture] | about 5 million |
+| Marie Curie, 1911 [@curielecture1911] | about 5 million |
 | our count of the first step, for equal mass | 2.9 million |
 
 - *(a)* Compute the ratio for equal *numbers of atoms*, first step only. Why does it differ from 2.9 million by so little?

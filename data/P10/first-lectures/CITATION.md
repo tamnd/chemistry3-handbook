@@ -2,7 +2,7 @@
 
 Henri Becquerel, *On radioactivity, a new property of matter*, Nobel lecture, 11 December 1903, <https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf>. The book reference is `nobelbecquerel1903`.
 
-Marie Curie, *Radium and the new concepts in chemistry*, Nobel lecture, 11 December 1911, <https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>. The book reference is `curie1911lecture`.
+Marie Curie, *Radium and the new concepts in chemistry*, Nobel lecture, 11 December 1911, <https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/>. The book reference is `curielecture1911`.
 
 Half-lives and energies: Live Chart of Nuclides, International Atomic Energy Agency, Nuclear Data Section. The book reference is `iaealivechart2026`.
 
