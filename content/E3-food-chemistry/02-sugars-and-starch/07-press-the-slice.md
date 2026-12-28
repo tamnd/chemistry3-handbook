@@ -19,7 +19,7 @@ You test six slices of bread in closed bags. You start on one day and end not la
 - **Not for a person with an allergy to wheat,** and this person is not in the room. An adult is there the whole time.
 - **Nothing of it is eaten.** Nobody tastes it or smells at it, and no animal gets it. Write LAB, DO NOT EAT, DO NOT DRINK and the date on each bag.
 - **A fresh loaf** inside its date, opened on the day of the start. The room has at most 25 °C, and no bag lies in the sun.
-- **The bags stay closed** from the first to the last minute. You press only through the bag.
+- **The bags stay closed** from the first to the last minute. You press only through the bag. Nothing splashes, so you need no safety glasses.
 - **Look for spots before each touch.** One spot of mould on one slice ends the lab for all six. The bags go into the bin unopened.
 - **In the fridge and in the freezer** the bags lie in a second closed box with the same label, apart from the food.
 - **Small children and pets:** no child under six and no pet is in the room, and the bags are kept where they cannot get them. A bag over the face stops the breath.
@@ -76,7 +76,7 @@ The test from the side. The ruler stands outside of the bag. *Left:* the height 
 2. **Read the two numbers.** The difference is 0.3 mm, and a ruler shows no less than half a millimetre. So box against fridge can come out in either order, and this is no error of yours. The freezer against the fridge is another matter. If the freezer slice is as soft as a fresh one, it is 4 mm against 2.4 mm. That you can see.
 3. **Compare with your order.** Which of your two comparisons, box with fridge and freezer with fridge, do your data decide?
 
-**What your data rule out.** If the fridge slice is clearly firmer than the freezer slice, then "cold keeps bread soft, and the colder the better or the worse" is wrong in both forms. If all three differ, "stale means dry" is wrong too, for all bags were closed.
+**What your data rule out.** If the fridge slice is firmer than the freezer slice by more than one millimetre, two sentences are wrong at once: "the colder, the softer it stays" and "the colder, the harder it gets". If all three differ, "stale means dry" is wrong too, for all bags were closed.
 
 **What they do not show.** They say nothing about starch. A ruler cannot see a crystal. The melting and the X-rays of the laboratories can. They also do not show which bread keeps longest without mould.
 

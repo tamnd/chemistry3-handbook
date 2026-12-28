@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
-<!-- figure e3-02-check-which-sugar from figs/E3/e3-02-rings.py, function which; no label -->
-<metadata id="m3-figure">{"name": "e3-02-check-which-sugar", "source": "figs/E3/e3-02-rings.py", "function": "which", "labels": [], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "A molecule of lactose as two flat rings. Four bonds have the letters A to D: A is the bond from carbon 4 of the left ring to its OH group, B a bond between two carbon atoms of the left ring, C the bond from the left ring to the oxygen atom between the rings, D the bond from the right ring to its oxygen atom."}</metadata>
+<!-- figure e3-02-check-which-sugar from figs/E3/e3-02-rings.py, function which; fig:sta-check-which -->
+<metadata id="m3-figure">{"name": "e3-02-check-which-sugar", "source": "figs/E3/e3-02-rings.py", "function": "which", "labels": ["fig:sta-check-which"], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "A molecule of lactose as two flat rings. Four bonds have the letters A to D: A is the bond from carbon 4 of the left ring to its OH group, B a bond between two carbon atoms of the left ring, C the bond from the left ring to the oxygen atom between the rings, D the bond from the right ring to its oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

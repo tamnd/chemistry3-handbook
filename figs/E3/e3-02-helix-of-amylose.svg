@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure e3-02-helix-of-amylose from figs/E3/e3-02-chains.py, function double_helix; no label -->
-<metadata id="m3-figure">{"name": "e3-02-helix-of-amylose", "source": "figs/E3/e3-02-chains.py", "function": "double_helix", "labels": [], "sha256": "825023b2411b38f96030032094460870ff71bd58227a547583c4b9802d23e376", "kind": "molecule-3d", "alt": "A double helix of starch from the side. Two strands of balls, one ochre and one dark brown, wind round each other. Each ball is one unit of glucose. A bracket marks one turn of the ochre strand, 2.1 nanometres and six balls. Another bracket marks the width, about one nanometre."}</metadata>
+<!-- figure e3-02-helix-of-amylose from figs/E3/e3-02-chains.py, function double_helix; fig:sta-helix -->
+<metadata id="m3-figure">{"name": "e3-02-helix-of-amylose", "source": "figs/E3/e3-02-chains.py", "function": "double_helix", "labels": ["fig:sta-helix"], "sha256": "eb8469bf045594717d9f50f4ab3c91ab6ad2d6ff1c77e7d30e8e3bbea79dbbef", "kind": "molecule-3d", "alt": "A double helix of starch from the side. Two strands of balls, one ochre and one dark brown, wind round each other. Each ball is one unit of glucose. A bracket marks one turn of the ochre strand, 2.1 nanometres and six balls. Another bracket marks the width, about one nanometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

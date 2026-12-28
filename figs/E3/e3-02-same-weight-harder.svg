@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure e3-02-same-weight-harder from figs/E3/e3-02-plots.py, function same; no label -->
-<metadata id="m3-figure">{"name": "e3-02-same-weight-harder", "source": "figs/E3/e3-02-plots.py", "function": "same", "labels": [], "sha256": "c99e353c1bae23e01ffb38be8921b96bc3732dfe96a12df79f1c9ce3aa5ee5dd", "kind": "graph", "alt": "Two pairs of bars for wheat bread in a closed plastic bag in the fridge, fresh and after ten days. Left, the water in 100 grams of bread: 45.4 grams, then 42.3. Right, the firmness: 100 percent, then 424 percent."}</metadata>
+<!-- figure e3-02-same-weight-harder from figs/E3/e3-02-plots.py, function same; fig:sta-same-weight -->
+<metadata id="m3-figure">{"name": "e3-02-same-weight-harder", "source": "figs/E3/e3-02-plots.py", "function": "same", "labels": ["fig:sta-same-weight"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Two pairs of bars for wheat bread in a closed plastic bag in the fridge, fresh and after ten days. Left, the water in 100 grams of bread: 45.4 grams, then 42.3. Right, the firmness: 100 percent, then 424 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

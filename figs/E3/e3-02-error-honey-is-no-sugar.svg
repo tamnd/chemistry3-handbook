@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure e3-02-error-honey-is-no-sugar from figs/E3/e3-02-plots.py, function error_honey; no label -->
-<metadata id="m3-figure">{"name": "e3-02-error-honey-is-no-sugar", "source": "figs/E3/e3-02-plots.py", "function": "error_honey", "labels": [], "sha256": "205974279001179449d08c396c529bbf5dc057d1f868452f7d99e7be2cac6d30", "kind": "graph", "alt": "Three bars: the grams of sugar in one level tablespoon. White sugar 12.6 grams, brown sugar pressed down 13.4 grams, honey 17.2 grams."}</metadata>
+<!-- figure e3-02-error-honey-is-no-sugar from figs/E3/e3-02-plots.py, function error_honey; fig:sta-error-honey -->
+<metadata id="m3-figure">{"name": "e3-02-error-honey-is-no-sugar", "source": "figs/E3/e3-02-plots.py", "function": "error_honey", "labels": ["fig:sta-error-honey"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Three bars: the grams of sugar in one level tablespoon. White sugar 12.6 grams, brown sugar pressed down 13.4 grams, honey 17.2 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

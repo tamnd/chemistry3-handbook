@@ -9,7 +9,7 @@ Put a spoon of flour into a glass of cold water and stir. The water gets white, 
 A plant does not store its starch as loose chains. It packs them into *granules*, small solid grains. Each kind of plant has its own.
 
 ::: figure fig:sta-four-plants {fig=e3-02-grains-of-four-plants width=1}
-Grains of starch from four plants, all on one scale. Potato has the largest ones and rice the smallest. Wheat has two kinds. The sizes follow @tetlow2020, and the shapes are drawn as an idea.
+Grains of starch from four plants, all on one scale. Potato has the largest ones and rice the smallest. Wheat has two kinds. The sizes follow a review [@tetlow2020], and the shapes are drawn as an idea.
 :::
 
 A potato grain can be 100 µm wide, which is about as wide as a hair. A rice grain of starch is a few micrometres wide [@tetlow2020; @wikipediastarch2026]. (The word *grain* has two meanings here. One grain of rice from the bag is a seed, and it holds more than a hundred million grains of starch.)
@@ -77,14 +77,14 @@ At 95 °C one gram of wheat starch has become 14.0 g of swollen grains. For pota
 
 So a sauce is not thick because the water itself has changed. It is thick because it is full of soft balls that leave each other no room. The amylose outside them helps a little.
 
-Now you can say where lumps come from. If dry flour falls into hot water, the outer grains of each clump swell at once and close the way in. The inner grains stay dry. Cooks stir the flour into cold water first, so that every grain is alone before the border comes.
+Now you can say where lumps come from. If dry flour falls into hot water, the outer grains of each clump swell at once and close the way in. The inner grains stay dry. Cooks stir the flour into cold water first, so that every grain is separate before the border comes.
 
 ## The life of a paste {#sec:sta-paste}
 
 Laboratories measure a paste with a small paddle. It turns in the pot, and a motor measures how hard it has to push. The temperature follows a fixed plan: 1 minute at 50 °C, up to 95 °C, a short wait, and down again.
 
 ::: figure fig:sta-thickness {fig=e3-02-thickness-while-it-heats width=1}
-Thickness of a paste during such a test. *Above:* the temperature. *Below:* the thickness. A model curve in the usual shape. The plan of the temperatures follows @renzetti2025.
+Thickness of a paste during such a test. *Above:* the temperature. *Below:* the thickness. A model curve in the usual shape. The plan of the temperatures is that of a study with five starches [@renzetti2025].
 :::
 
 Read the curve from A to D in @fig:sta-thickness.

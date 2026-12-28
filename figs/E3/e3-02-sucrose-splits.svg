@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
-<!-- figure e3-02-sucrose-splits from figs/E3/e3-02-rings.py, function splits; no label -->
-<metadata id="m3-figure">{"name": "e3-02-sucrose-splits", "source": "figs/E3/e3-02-rings.py", "function": "splits", "labels": [], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "Left, sucrose, a glucose ring and a fructose ring with an ochre oxygen atom between them, and a molecule of water in blue. An arrow to the right. Right, a glucose ring with an ochre OH group and a fructose ring with a blue OH group. Under the drawing the masses 342.3 and 18.0 on the left and 180.2 and 180.2 on the right."}</metadata>
+<!-- figure e3-02-sucrose-splits from figs/E3/e3-02-rings.py, function splits; fig:sta-splits -->
+<metadata id="m3-figure">{"name": "e3-02-sucrose-splits", "source": "figs/E3/e3-02-rings.py", "function": "splits", "labels": ["fig:sta-splits"], "sha256": "ac78c1724c185deee158e36e8ab88a416f2068e02272c0e8ce8fd31d4c917e09", "kind": "structure", "alt": "Left, sucrose, a glucose ring and a fructose ring with an ochre oxygen atom between them, and a molecule of water in blue. An arrow to the right. Right, a glucose ring with an ochre OH group and a fructose ring with a blue OH group. Under the drawing the masses 342.3 and 18.0 on the left and 180.2 and 180.2 on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

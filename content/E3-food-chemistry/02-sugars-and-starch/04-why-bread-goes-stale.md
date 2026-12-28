@@ -44,7 +44,7 @@ This is the second riddle of the opening. In a toaster the inside of a slice get
 The same wall of a pore three times. *Left:* cold bread with knots. *Middle:* at 60 °C the knots are open. *Right:* cool again. The knots come back, and warm bread that has cooled gets firm again. Drawn as an idea.
 :::
 
-It is a loan and no cure. Now and again you find that bread that was warmed and cooled is worse than before. It has lost some real water in the heat, and the chains go back to their partners. The first softness does not come back in full either [@loncaric2026].
+It is a loan and no cure. When the bread cools, the chains go back to their partners, and in the heat it has lost some real water as well. And heat makes old bread fresh only in part [@wikipediastaling2026]. The knots of the amylose have stayed.
 
 ## A seed and a walk {#sec:sta-seed-and-walk}
 

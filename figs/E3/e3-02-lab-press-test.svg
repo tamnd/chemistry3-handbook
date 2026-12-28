@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e3-02-lab-press-test from figs/E3/e3-02-scenes.py, function press_test; no label -->
-<metadata id="m3-figure">{"name": "e3-02-lab-press-test", "source": "figs/E3/e3-02-scenes.py", "function": "press_test", "labels": [], "sha256": "e8c9d674d4d066b6abf422848d0b601fe91b83c0b4c23287f357913a8923df4d", "kind": "apparatus", "alt": "Side view of the test. Left, a slice of bread lies flat in a closed bag on a table and a ruler stands beside it: the height before. Right, a flat box of 200 grams lies on the closed bag and the slice is thinner: the height after ten seconds."}</metadata>
+<!-- figure e3-02-lab-press-test from figs/E3/e3-02-scenes.py, function press_test; fig:sta-lab -->
+<metadata id="m3-figure">{"name": "e3-02-lab-press-test", "source": "figs/E3/e3-02-scenes.py", "function": "press_test", "labels": ["fig:sta-lab"], "sha256": "3f567649c2477c5738e20b9dc52828e1f52a9468363617798520dc4600a98373", "kind": "apparatus", "alt": "Side view of the test. Left, a slice of bread lies flat in a closed bag on a table and a ruler stands beside it: the height before. Right, a flat box of 200 grams lies on the closed bag and the slice is thinner: the height after ten seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

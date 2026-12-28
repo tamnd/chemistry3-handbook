@@ -2,7 +2,7 @@
 title: Two Chains of Glucose
 ---
 
-A potato and a cotton shirt are made of the same small ring. Both are chains of glucose. You can boil a potato soft and live on it. You can boil the shirt for an hour, and it stays a shirt. The only difference is the direction of one bond.
+A potato and a cotton shirt are made of the same small ring. Both are chains of glucose. You can boil a potato soft and eat it. You can boil the shirt for an hour, and it stays a shirt. The only difference is the direction of one bond.
 
 ## The link goes down, or it goes up {#sec:sta-two-links}
 
@@ -12,7 +12,7 @@ Three units from a chain of starch and three from a chain of cellulose. The gree
 
 In both chains carbon 1 of one ring is joined to carbon 4 of the next. In starch the link at carbon 1 points down (α). In cellulose it points up (β). It looks like a small thing. But the angle comes back at every unit, and after some hundred units it decides the shape of the whole chain. A chain with links that point up and with every second ring turned is *straight*. A chain with links that point down bends always to the same side, and it becomes a *screw*.
 
-Straight chains lie close side by side, and a very large number of hydrogen bonds hold them. Water does not get in. That is wood, cotton and the wall of a plant cell. A screw is a loose thing in comparison, and hot water can take it apart. @sec:swe-long-chains has the two shapes in space.
+Straight chains lie close side by side, and thousands of hydrogen bonds hold them. Water does not get in. That is wood, cotton and the wall of a plant cell. A screw is a loose thing in comparison, and hot water can take it apart. @sec:swe-long-chains has the two shapes in space.
 
 *Why is cellulose no food for us?* It is not a question of energy. The units are the same, and burnt in a flame they give nearly the same heat. It is a question of the tool. The enzyme in our mouth and bowel that cuts starch holds a link that points down. The link that points up does not fit into it, and the human body does not make an enzyme that fits. Cows have microbes in their stomachs that make one [@wikipediacellulose2026].
 
@@ -22,9 +22,9 @@ Straight chains lie close side by side, and a very large number of hydrogen bond
 **Starch** is the store of glucose of a plant. It lies in the cells as small solid grains. It consists of two kinds of chains, both with α links: *amylose*, which has hardly any branches, and *amylopectin*, which has many.
 :::
 
-In most plants amylose is 20 to 25 percent of the mass and amylopectin 75 to 80 percent [@wikipediastarch2026]. The shares can be quite different. Sticky rice has hardly anything but amylopectin [@wikipediaamylopectin2026].
+In most plants amylose is 20 to 25 percent of the mass and amylopectin 75 to 80 percent [@wikipediastarch2026]. The shares can also be far from this. Sticky rice has hardly anything but amylopectin [@wikipediaamylopectin2026].
 
-An amylose has from some hundred to some thousand units [@wikipediaamylose2026]. In warm water each chain is alone and forms a loose coil. In @sec:swe-iodine iodine sat in this coil and turned blue. In a grain of starch it is another picture. There *two* chains wind round each other.
+An amylose has from some hundred to some thousand units [@wikipediaamylose2026]. In warm water each chain is by itself and forms a loose coil. In @sec:swe-iodine iodine sat in this coil and turned blue. In a grain of starch it is another picture. There *two* chains wind round each other.
 
 ::: figure fig:sta-helix {fig=e3-02-helix-of-amylose width=1 interactive=turn-the-starch-pair}
 The double helix of starch in a grain. Each ball is one unit of glucose. One turn of a strand is 2.1 nm long and has six units, and the pair is about 1 nm wide [@tetlow2020]. On the screen you can turn the pair and make it longer.

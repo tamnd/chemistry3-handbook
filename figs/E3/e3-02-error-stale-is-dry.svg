@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure e3-02-error-stale-is-dry from figs/E3/e3-02-plots.py, function error_dry; no label -->
-<metadata id="m3-figure">{"name": "e3-02-error-stale-is-dry", "source": "figs/E3/e3-02-plots.py", "function": "error_dry", "labels": [], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "How fast wheat bread gets firm against the water it lost in ten days, for four places. A grey dashed line shows the idea that drier means firmer. The bag in the fridge lost least, 3.1 points, and is far above the line at 0.41. The bag in the room lost 3.5 points and has 0.29."}</metadata>
+<!-- figure e3-02-error-stale-is-dry from figs/E3/e3-02-plots.py, function error_dry; fig:sta-error-dry -->
+<metadata id="m3-figure">{"name": "e3-02-error-stale-is-dry", "source": "figs/E3/e3-02-plots.py", "function": "error_dry", "labels": ["fig:sta-error-dry"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "How fast wheat bread gets firm against the water it lost in ten days, for four places. A grey dashed line shows the idea that drier means firmer. The bag in the fridge lost least, 3.1 points, and is far above the line at 0.41. The bag in the room lost 3.5 points and has 0.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure e3-02-data-four-places from figs/E3/e3-02-plots.py, function places; no label -->
-<metadata id="m3-figure">{"name": "e3-02-data-four-places", "source": "figs/E3/e3-02-plots.py", "function": "places", "labels": [], "sha256": "205974279001179449d08c396c529bbf5dc057d1f868452f7d99e7be2cac6d30", "kind": "graph", "alt": "Two groups of four bars, the firming rate in newton per day. Wheat bread: paper bag 0.51, bread box 0.27, plastic bag 0.29, plastic bag in the fridge 0.41. Sourdough bread: 1.30, 1.27, 0.92 and 1.38. Each bar has a line for one standard deviation."}</metadata>
+<!-- figure e3-02-data-four-places from figs/E3/e3-02-plots.py, function places; fig:sta-data-places -->
+<metadata id="m3-figure">{"name": "e3-02-data-four-places", "source": "figs/E3/e3-02-plots.py", "function": "places", "labels": ["fig:sta-data-places"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Two groups of four bars, the firming rate in newton per day. Wheat bread: paper bag 0.51, bread box 0.27, plastic bag 0.29, plastic bag in the fridge 0.41. Sourdough bread: 1.30, 1.27, 0.92 and 1.38. Each bar has a line for one standard deviation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

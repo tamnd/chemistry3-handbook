@@ -35,7 +35,7 @@ title: Solutions
 1. Acid. At pH 4.2 too many of the acid groups have lost their proton. The chains have minus signs and push each other away.
 2. It has more pectin than strawberries.
 3. It gives the calcium ions that join two chains of the pectin with few ester groups.
-4. No. Na⁺ has one plus sign only. It can sit at one $\ce{-COO-}$, but it cannot hold two of them together.
+4. No. Na⁺ has one plus sign only. It can sit at one $\ce{COO-}$, but it cannot hold two of them together.
 :::
 
 ::: answer chk:brown-sugar-and-honey
@@ -113,7 +113,7 @@ A grain of 10 µm has a volume that is smaller by $1.5^3 = 3.4$. So there are 3.
 
 *(b)* After two hours: in M long unbranched chains form pairs between the grains of starch, and the branches of the trees are still loose. In N all chains are loose. After a day: in both, branches of amylopectin lie in pairs, too.
 
-*(c)* The amylopectin is slow, but it does come. In rice N it is alone, and its knots show only after 8 to 12 hours.
+*(c)* The amylopectin is slow, but it does come. Rice N has nothing else, and its knots show only after 8 to 12 hours.
 
 *(d)* The knots of amylopectin open at 50 to 60 °C. Those of amylose would need about 150 °C, and rice with water in it does not get so hot in an open pot.
 :::
@@ -125,7 +125,7 @@ A grain of 10 µm has a volume that is smaller by $1.5^3 = 3.4$. So there are 3.
 ::: solution exr:sta-jam-with-less-sugar
 *(a)* Jam A lies inside the window of the first kind, over 60 percent and pH 2.8 to 3.6. Jam B has too little sugar for this, and its label names the calcium.
 
-*(b)* The pectin of A has few $\ce{-COO-}$ groups, so the calcium finds no hands. And with 35 percent of sugar too much water stays round the chains. The jam runs.
+*(b)* The pectin of A has few $\ce{COO-}$ groups, so the calcium finds no hands. And with 35 percent of sugar too much water stays round the chains. The jam runs.
 
 *(c)* At pH 5 the free acid groups have lost their protons. The chains have minus signs along their length and stay apart, also when there is enough sugar.
 :::

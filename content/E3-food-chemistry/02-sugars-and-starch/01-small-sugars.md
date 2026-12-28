@@ -55,13 +55,13 @@ The mixture of equal parts is called *invert sugar* [@wikipediainvertsugar2026],
 What is in 100 g of honey. The other sugars are maltose, galactose and a rest of sucrose, 0.9 g. Numbers from FoodData Central [@usdafdc2025].
 :::
 
-Honey is a solution that is stranger than it looks. Its 17 g of water hold 82 g of sugars. A strong syrup of sucrose alone soon grows crystals. In honey two things help against it. Fructose is the most soluble of the common sugars. And several kinds are there at once, so they are in each other's way when a crystal begins.
+Honey is a solution that is stranger than it looks. Its 17 g of water hold 82 g of sugars. A strong syrup with sucrose as its only sugar soon grows crystals. In honey two things help against it. Fructose is the most soluble of the common sugars. And several kinds are there at once, so they are in each other's way when a crystal begins.
 
 It does not always work. Many jars get cloudy after some months, and then hard. The crystals are glucose. Fructose stays in the liquid between them. @sec:sug-honey tells how the shares of glucose and water decide it.
 
 One detail is worth a second look. The crystals in honey grow fastest between 13 and 17 °C. When it is colder than 5 °C, honey hardly crystallizes at all [@wikipediahoney2026]. Warm honey stays clear, and cold honey also does. The worst place lies in between. You will meet this pattern again with the bread, and then we shall explain it.
 
-::: figure fig:sta-check-which {fig=e3-02-check-which-sugar width=0.85}
+::: figure fig:sta-check-which {fig=e3-02-check-which-sugar width=0.95}
 Lactose, with letters at four bonds, for question 1.
 :::
 

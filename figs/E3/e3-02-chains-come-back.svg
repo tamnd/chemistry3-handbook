@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure e3-02-chains-come-back from figs/E3/e3-02-chains.py, function back_again; no label -->
-<metadata id="m3-figure">{"name": "e3-02-chains-come-back", "source": "figs/E3/e3-02-chains.py", "function": "back_again", "labels": [], "sha256": "eb8469bf045594717d9f50f4ab3c91ab6ad2d6ff1c77e7d30e8e3bbea79dbbef", "kind": "particles", "alt": "Three pictures from left to right. In the raw grain all chains lie side by side as short double helices. In hot water the chains are loose and drops of water lie between them. After cooling and a day of waiting, some chains lie side by side again and a drop of water stands outside."}</metadata>
+<!-- figure e3-02-chains-come-back from figs/E3/e3-02-chains.py, function back_again; fig:sta-come-back -->
+<metadata id="m3-figure">{"name": "e3-02-chains-come-back", "source": "figs/E3/e3-02-chains.py", "function": "back_again", "labels": ["fig:sta-come-back"], "sha256": "eb8469bf045594717d9f50f4ab3c91ab6ad2d6ff1c77e7d30e8e3bbea79dbbef", "kind": "particles", "alt": "Three pictures from left to right. In the raw grain all chains lie side by side as short double helices. In hot water the chains are loose and drops of water lie between them. After cooling and a day of waiting, some chains lie side by side again and a drop of water stands outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -39,7 +39,7 @@ The eight rates as bars, with one standard deviation up and down. The two scales
 
 *Temperature only.* The loss of water is nearly the same in both plastic bags, 3.5 and 3.1, or 5.7 and 5.5. The rates are not. The quotients are $0.41/0.29 = 1.41$ and $1.38/0.92 = 1.50$. The bread in the fridge got firm 40 to 50 percent faster, with the same water in it.
 
-*The doubt.* For wheat it is $\sqrt{0.03^2 + 0.08^2} = 0.085$, and the difference 0.12 is 1.4 times this. That alone is weak. For sourdough it is $\sqrt{0.05^2 + 0.16^2} = 0.17$, and the difference 0.46 is 2.7 times this. Two breads that point the same way are more than one. But three loaves for each number are few.
+*The doubt.* For wheat it is $\sqrt{0.03^2 + 0.08^2} = 0.085$, and the difference 0.12 is 1.4 times this. As the only sign, that is weak. For sourdough it is $\sqrt{0.05^2 + 0.16^2} = 0.17$, and the difference 0.46 is 2.7 times this. Two breads that point the same way are more than one. But three loaves for each number are few.
 
 **What the data say.** In a closed bag, bread gets firm faster at 8 °C than at 22 °C. Water cannot be the reason. This is the right side of the hill in @fig:sta-seed.
 
@@ -47,4 +47,4 @@ The eight rates as bars, with one standard deviation up and down. The two scales
 
 **A trap.** The rate is the slope of a straight line through ten days. For the bread box and wheat the line is a poor one: it explains 61 percent of the spread. The authors say that this bread left the line after day five. So a single number, 0.27, hides a curve.
 
-**Change one thing.** Mould decides, too. In this study the wheat bread in the closed bag at room temperature stayed softest, and it was also the first with visible mould, from day 4 or 5 on [@alpers2021]. Which place would you choose for a family that eats a loaf in two days, and which for a person who needs ten?
+**Change one thing.** Mould decides, too. In this study the wheat bread in the closed bag at room temperature was among the softest, and it was also the first with visible mould, from day 4 or 5 on. In the fridge no mould was found in ten days [@alpers2021]. Which place would you choose for a family that eats a loaf in two days, and which for a person who needs ten?

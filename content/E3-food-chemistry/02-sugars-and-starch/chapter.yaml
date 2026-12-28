@@ -1,3 +1,38 @@
 title: "Sugars and Starch"
 budget: 40
 concepts: [starch, gelatinization, retrogradation, pectin]
+figures:
+  - e3-02-opening-three-slices
+  - e3-02-three-views-starch
+  - e3-02-four-small-sugars
+  - e3-02-sucrose-splits
+  - e3-02-what-is-in-honey
+  - e3-02-check-which-sugar
+  - e3-02-two-links-two-shapes
+  - e3-02-helix-of-amylose
+  - e3-02-tree-of-amylopectin
+  - e3-02-grains-of-four-plants
+  - e3-02-rings-in-a-grain
+  - e3-02-grain-in-hot-water
+  - e3-02-thickness-while-it-heats
+  - e3-02-check-read-the-paste
+  - e3-02-same-weight-harder
+  - e3-02-chains-come-back
+  - e3-02-amylose-and-amylopectin-melt
+  - e3-02-why-warm-bread-is-soft
+  - e3-02-seed-and-walk
+  - e3-02-check-where-to-keep
+  - e3-02-pectin-with-acid-and-sugar
+  - e3-02-pectin-with-calcium
+  - e3-02-three-sweeteners
+  - e3-02-lab-press-test
+  - e3-02-data-four-places
+  - e3-02-error-stale-is-dry
+  - e3-02-error-honey-is-no-sugar
+  - e3-02-problem-rice
+  - e3-02-problem-two-dishes
+  - e3-02-problem-lorry
+  - e3-02-summary-chains-of-glucose
+sims: []
+data: [staling, foods-composition]
+sources: [alpers2021, chen2025starch, frosi2023, li2024bread, loncaric2026, nhshoney2026, poisoncontrolbattery2026, renzetti2025, riva2000, tetlow2020, usdafdc2025, white1962, wikipediaamylopectin2026, wikipediaamylose2026, wikipediabrownsugar2026, wikipediacellulose2026, wikipediagelatinization2026, wikipediahoney2026, wikipediainvertsugar2026, wikipediapectin2026, wikipediaretrogradation2026, wikipediastaling2026, wikipediastarch2026]

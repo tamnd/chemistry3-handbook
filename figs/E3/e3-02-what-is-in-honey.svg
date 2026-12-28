@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
-<!-- figure e3-02-what-is-in-honey from figs/E3/e3-02-plots.py, function honey; no label -->
-<metadata id="m3-figure">{"name": "e3-02-what-is-in-honey", "source": "figs/E3/e3-02-plots.py", "function": "honey", "labels": [], "sha256": "c99e353c1bae23e01ffb38be8921b96bc3732dfe96a12df79f1c9ce3aa5ee5dd", "kind": "graph", "alt": "One bar for 100 grams of honey. Fructose has 40.9 grams, glucose 35.8, water 17.1, other sugars 5.4 and the rest 0.8."}</metadata>
+<!-- figure e3-02-what-is-in-honey from figs/E3/e3-02-plots.py, function honey; fig:sta-honey -->
+<metadata id="m3-figure">{"name": "e3-02-what-is-in-honey", "source": "figs/E3/e3-02-plots.py", "function": "honey", "labels": ["fig:sta-honey"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "One bar for 100 grams of honey. Fructose has 40.9 grams, glucose 35.8, water 17.1, other sugars 5.4 and the rest 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

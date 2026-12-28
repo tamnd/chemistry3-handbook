@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure e3-02-check-where-to-keep from figs/E3/e3-02-scenes.py, function where; no label -->
-<metadata id="m3-figure">{"name": "e3-02-check-where-to-keep", "source": "figs/E3/e3-02-scenes.py", "function": "where", "labels": [], "sha256": "e8c9d674d4d066b6abf422848d0b601fe91b83c0b4c23287f357913a8923df4d", "kind": "drawing", "alt": "Four places in a row with a letter: A a bread box at 20 degrees, B a fridge at 4 degrees, C a freezer at minus 18 degrees, D a sunny window at 35 degrees. Under them a loaf of bread and a pot of cooked beans."}</metadata>
+<!-- figure e3-02-check-where-to-keep from figs/E3/e3-02-scenes.py, function where; fig:sta-check-keep -->
+<metadata id="m3-figure">{"name": "e3-02-check-where-to-keep", "source": "figs/E3/e3-02-scenes.py", "function": "where", "labels": ["fig:sta-check-keep"], "sha256": "3f567649c2477c5738e20b9dc52828e1f52a9468363617798520dc4600a98373", "kind": "drawing", "alt": "Four places in a row with a letter: A a bread box at 20 degrees, B a fridge at 4 degrees, C a freezer at minus 18 degrees, D a sunny window at 35 degrees. Under them a loaf of bread and a pot of cooked beans."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

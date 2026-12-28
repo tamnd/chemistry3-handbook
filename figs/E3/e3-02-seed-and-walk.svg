@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
-<!-- figure e3-02-seed-and-walk from figs/E3/e3-02-plots.py, function seed_walk; no label -->
-<metadata id="m3-figure">{"name": "e3-02-seed-and-walk", "source": "figs/E3/e3-02-plots.py", "function": "seed_walk", "labels": [], "sha256": "9129595eff26337af2fd9f0cd3c2d94f881bd17f05c8c10ef2fec6c1f3ed4806", "kind": "graph", "alt": "Three curves against temperature from minus 20 to 65 degrees. A blue dashed curve, how easily a seed forms, falls from 1 at minus 5 to zero at 60. A red dashed curve, how easily the chains move, rises from zero at minus 5. A thick ochre curve, the product of both, has its top at 4 degrees. The freezer lies where the product is zero, the fridge at the top, the room at about one third."}</metadata>
+<!-- figure e3-02-seed-and-walk from figs/E3/e3-02-plots.py, function seed_walk; fig:sta-seed -->
+<metadata id="m3-figure">{"name": "e3-02-seed-and-walk", "source": "figs/E3/e3-02-plots.py", "function": "seed_walk", "labels": ["fig:sta-seed"], "sha256": "9570a2b922ea789d1669df58af65861536ec90e885738103e280becc211349e9", "kind": "graph", "alt": "Three curves against temperature from minus 20 to 65 degrees. A blue dashed curve, how easily a seed forms, falls from 1 at minus 5 to zero at 60. A red dashed curve, how easily the chains move, rises from zero at minus 5. A thick ochre curve, the product of both, has its top at 4 degrees. The freezer lies where the product is zero, the fridge at the top, the room at about one third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

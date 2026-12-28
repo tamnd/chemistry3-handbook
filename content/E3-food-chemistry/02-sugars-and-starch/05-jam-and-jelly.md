@@ -10,7 +10,7 @@ Boil strawberries for a while, let them cool, and you have a red soup. Boil them
 **Pectin** is a group of long chains that hold the cells of a fruit together. Their units are rings of galacturonic acid. This is a sugar ring with a $\ce{COOH}$ group in the place where galactose has its $\ce{CH2OH}$.
 :::
 
-In a pectin some of the acid groups carry a $\ce{CH3}$ group, as an ester. In others the acid is free, and in water many of the free ones have lost their proton: $\ce{-COO-}$. So the chain has minus signs along its length.
+In a pectin some of the acid groups carry a $\ce{CH3}$ group, as an ester. In others the acid is free, and in water many of the free ones have lost their proton: $\ce{COO-}$. So the chain has minus signs along its length.
 
 Apples, plums, quinces and the peel of citrus fruits have much pectin. Strawberries, cherries and grapes have less [@wikipediapectin2026]. The powder in the shop comes to 85 percent from citrus peel and to 14 percent from apples that have been pressed for juice [@frosi2023].
 
@@ -22,7 +22,7 @@ In the hot juice the chains are loose and far apart. Two things keep them so whe
 Pectin with many ester groups. *Left:* in fruit juice the chains have minus signs and water all round. *Right:* acid has put protons on the minus signs, and sugar holds the water. The chains touch, and many weak bonds join them. Drawn as an idea.
 :::
 
-- *Acid* brings protons. A $\ce{-COO-}$ that takes a proton becomes $\ce{-COOH}$, and its minus sign is gone.
+- *Acid* brings protons. A $\ce{COO-}$ that takes a proton becomes $\ce{COOH}$, and its minus sign is gone.
 - *Sugar*, a lot of it, takes water for itself. Each molecule of sucrose has eight OH groups, and they hold water that was round the chains before.
 
 Now the chains come near each other, and in some places they stay together. These places are the knots. Between them the chain is free, and in the holes of the net sits the water with its sugar. A small part of a percent of pectin can so hold a whole pot of juice in place. We call this a *gel*, and Chapter 10 is about gels of all kinds.
@@ -51,11 +51,11 @@ There is a second kind of pectin. The maker has taken off so many ester groups t
 Pectin with few ester groups. A calcium ion with two plus signs sits between two minus signs, one from each chain. The chains run in a zigzag, and the ions lie in the rooms between them like eggs in a box. Drawn as an idea.
 :::
 
-One $\ce{Ca^2+}$ holds two $\ce{-COO-}$, one on each side. Many ions in a row hold two chains firmly. Here nobody has to take the minus signs away. On the contrary, they are the hands. So this gel can do with little sugar, 10 to 70 percent, and with a wide range of pH, 2.6 to 7.0 [@wikipediapectin2026]. Jams with less sugar are made with it, and also the fruit layer below a yoghurt, because milk brings calcium.
+One $\ce{Ca^2+}$ holds two $\ce{COO-}$, one on each side. Many ions in a row hold two chains firmly. Here nobody has to take the minus signs away. On the contrary, they are the hands. So this gel can do with little sugar, 10 to 70 percent, and with a wide range of pH, 2.6 to 7.0 [@wikipediapectin2026]. Jams with less sugar are made with it, and also the fruit layer below a yoghurt, because milk brings calcium.
 
 | | Many ester groups | Few ester groups |
 | ------------------------ | ------------------------ | ------------------------ |
-| What holds two chains | hydrogen bonds and the $\ce{CH3}$ groups | $\ce{Ca^2+}$ between two $\ce{-COO-}$ |
+| What holds two chains | hydrogen bonds and the $\ce{CH3}$ groups | $\ce{Ca^2+}$ between two $\ce{COO-}$ |
 | Sugar | more than about 60 % | 10 to 70 % |
 | pH | 2.8 to 3.6 | 2.6 to 7.0 |
 | What is missing when it runs | pectin, acid or sugar | pectin or calcium |
