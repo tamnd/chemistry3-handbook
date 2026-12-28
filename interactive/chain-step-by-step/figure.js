@@ -27,10 +27,10 @@ chbFigure("chain-step-by-step", (function () {
         words(x, y + 5, w, 'style="font-size:15px' + (on ? "" : ";opacity:0.45") + '"');
       }
       // the start, above the wheel
-      radical(44, 34, "C₂H₆", s === 0);
-      radical(152, 34, "2 CH₃•", s === 1);
-      arrow([[78, 34], [104, 34]], s === 1, GREY);
-      arrow([[152, 56], [138, 92]], s === 2, GREY);
+      radical(56, 34, "C₂H₆", s === 0);
+      radical(160, 34, "2 CH₃•", s === 1);
+      arrow([[86, 34], [106, 34]], s === 1, GREY);
+      arrow([[156, 56], [140, 92]], s === 2, GREY);
       words(166, 78, "− 2 CH₄", 'style="font-size:13px"', "start");
       // the wheel
       radical(X, Y - B, "2 C₂H₅•", s >= 2 && s % 2 === 0);

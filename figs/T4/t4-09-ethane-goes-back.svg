@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t4-09-ethane-goes-back from figs/T4/t4-09-ethane-goes-back.py, function views; fig:crk-ethane-goes-back -->
-<metadata id="m3-figure">{"name": "t4-09-ethane-goes-back", "source": "figs/T4/t4-09-ethane-goes-back.py", "function": "views", "labels": ["fig:crk-ethane-goes-back"], "sha256": "facffdfb3eaf0d72aefa273081ae4be6d9e26a8e546505672b544b84e7c60bb5", "kind": "drawing", "alt": "A flow sheet. 1.34 tonnes of fresh ethane meet 0.72 tonnes that come back, so 2.06 tonnes go into the furnace. The columns part them into 1 tonne of ethene, 0.34 tonnes of other products and the 0.72 tonnes of ethane that go round."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-ethane-goes-back", "source": "figs/T4/t4-09-ethane-goes-back.py", "function": "views", "labels": ["fig:crk-ethane-goes-back"], "sha256": "0e9698f8a69907ed2b717e8f57adcd699f4aa7aace86140746c3a1c929edcbc9", "kind": "drawing", "alt": "A flow sheet. 1.34 tonnes of fresh ethane meet 0.72 tonnes that come back, so 2.06 tonnes go into the furnace. The columns part them into 1 tonne of ethene, 0.34 tonnes of other products and the 0.72 tonnes of ethane that go round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -29,7 +29,7 @@ One double bond, four large doors, and the catalyst that opens each of them. The
 3. *Carbon monoxide together with hydrogen.* The chain gets longer by one carbon atom.
 4. *Another ethene.* Then the next one, and the next. That is polyethylene.
 
-These are the large doors. There are smaller ones. Water adds and gives ethanol, and @sec:ole-graveyard comes back to it. Benzene adds and gives ethylbenzene, from which the foam cup is made. Chapter 11 has that one. In the United States and in Europe about nine tenths of all ethene go through four of these doors: more ethene, oxygen to the ring, chlorine, and benzene [@wikipediaethylene2026].
+These are the large doors. There are smaller ones. Water adds and gives ethanol, and @sec:ole-graveyard comes back to it. Benzene adds and gives ethylbenzene, from which the foam cup is made. Chapter 11 has that one. Benzene raises the risk of leukemia [@ncibenzene2024]. In the United States and in Europe about nine tenths of all ethene go through four of these doors: more ethene, oxygen to the ring, chlorine, and benzene [@wikipediaethylene2026].
 
 ::: example ex:ole-subtract-the-ethene (Subtract the ethene)
 *The question.* Propanal is $\ce{C3H6O}$. What was added to ethene?
