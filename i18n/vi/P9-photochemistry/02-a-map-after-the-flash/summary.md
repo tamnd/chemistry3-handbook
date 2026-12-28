@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn đã hỏi sau một nanô giây, tức một triệu femtô giây, điều gì đã được quyết định. Với phần lớn phân tử thì như sau. Đám mây đã thay đổi trong femtô giây đầu tiên. Các nguyên tử theo sau trong vài chục hay vài trăm femtô giây. Trong khoảng mười picô giây, phân tử đã ở bậc thấp nhất của S₁, dù photon là gì, và năng lượng dư đã ở trong chất lỏng. Từ đó nó chờ, và chưa có gì về nó được quyết định, ngoài các cơ hội.
+Bạn đã hỏi sau một nanô giây, tức một triệu femtô giây, điều gì đã được quyết định. Với phần lớn phân tử thì như sau. Đám mây đã thay đổi trong femtô giây đầu tiên. Các nguyên tử theo sau trong vài chục hay vài trăm femtô giây. Trong khoảng mười picô giây, phân tử đã ở bậc thấp nhất của S₁, dù photon là gì, và năng lượng dư đã ở trong chất lỏng. Từ đó nó chờ, và về nó chưa có gì được quyết định, ngoài các xác suất.
 
 ::: figure fig:jab-summary {fig=p9-02-summary-count-the-fates width=1}
 Hãy đếm các số phận: các lối, tốc độ của chúng, phần của chúng, và một thời gian sống cho tất cả.
@@ -29,7 +29,7 @@ Hãy đếm các số phận: các lối, tốc độ của chúng, phần của
 | $\Phi_i = k_i/\sum_j k_j$ | @eq:jab-shares | như trên, và mỗi photon đưa phân tử của nó đến trạng thái này |
 | $k_\mathrm{f} = \Phi_\mathrm{f}/\tau$ | @eq:jab-natural | như trên, và cả hai con số thuộc về cùng một dung dịch |
 | $k_\mathrm{nr} = (1 - \Phi_\mathrm{f})/\tau$ | @eq:jab-dark | như trên |
-| $\ln F = \ln F_0 - t/\tau$ | @eq:jab-line | ánh chớp ngắn, và có một loại phân tử ở một loại nơi chốn |
+| $\ln F = \ln F_0 - t/\tau$ | @eq:jab-line | ánh chớp ngắn, và chỉ có một loại phân tử trong một loại môi trường |
 
 ## Những chỗ hay sai
 
@@ -38,7 +38,7 @@ Hãy đếm các số phận: các lối, tốc độ của chúng, phần của
 | "trước hết nó phát sáng, rồi nó sang T₁" | tấm bản đồ bị đọc như một câu chuyện | hỏi có bao nhiêu phân tử đi theo mỗi mũi tên |
 | hai thời gian đã bị cộng lại | thời gian của hai lối mở cùng một lúc | cộng các tốc độ |
 | "nó sống lâu hơn, nên nó sáng hơn" | hai chất có $k_\mathrm{f}$ khác nhau | tính $k_\mathrm{f}$ cho cả hai |
-| đường thẳng trên thang luỹ thừa bị gãy | hai loại phân tử, hoặc ánh sáng từ nơi khác | nhìn phần cuối muộn trước |
+| đường thẳng trên thang luỹ thừa bị gãy | hai loại phân tử, hoặc ánh sáng từ nơi khác | nhìn phần cuối, tức phần muộn, trước |
 | một thời gian sống quá ngắn | hơn một photon sau một ánh chớp | làm cho ánh sáng yếu đi |
 | hai bài báo với hai thời gian sống | một chất lỏng khác, hoặc các ánh chớp nối nhau quá nhanh | so khoảng cách giữa hai ánh chớp với $\tau$ |
 
