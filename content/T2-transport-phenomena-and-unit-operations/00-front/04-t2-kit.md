@@ -2,7 +2,7 @@
 title: The kit and the rules
 ---
 
-**No child under six years and no pet is in the room during the eight labs with things.** A small child can swallow the battery of a scale, and can drown in a bowl. All the other labs of this volume are work with paper and with data.
+**No child under six years and no pet is in the room during the eight labs with things.** A small child can swallow the battery of a scale, and can drown in a bowl. All the other labs of this volume are work with paper and with data. The small counters of Chapters 10 and 12 have the same rule, because a small child can choke on them.
 
 ## What to buy, and what is there {#sec:t2-what-to-buy}
 
@@ -16,11 +16,11 @@ What the eight labs need. The numbers on top are the chapters, and a large dot s
 - **The pocket scale** shows 0.1 g. For Chapter 8 one that shows 0.01 g is better. Look at its lid before you buy it: it should close with a screw or a catch.
 - **The thermometer** has no mercury in it. One for the kitchen or for a bath is fine.
 - **The sheet** of Chapter 2 is one stiff flat piece of plastic, and never a bag or a thin foil. An adult cuts it.
-- **The cloth** is five cotton socks in Chapter 3, and two equal pieces of cotton in Chapter 8.
+- **The cloth** is five cotton socks in Chapter 3, one cloth under the bowl in Chapter 5, and two equal pieces of cotton in Chapter 8.
 - **The sand** is washed and coarse, from a shop for aquariums. Fine dry sand makes dust.
 - **The safety glasses** are for you and for the adult in Chapter 11. The other seven labs do not need them, and each page says why.
 
-For the work on paper you need squared paper, a ruler, a pencil and small counters such as beans or buttons, which are kept away from small children.
+For the work on paper you need squared paper, a ruler, a pencil and small counters. Cut the counters from paper. Take no beans, no buttons and no coins, because a small child can swallow or choke on such small hard things.
 
 ## Rules for the eight labs {#sec:t2-rules}
 
