@@ -58,4 +58,4 @@ You know this from a bicycle. In a low gear you get up every hill, and you have 
 
 **What this lab shows and what it does not.** It shows how whole steps make a broken mean, and that no half proton is needed. It does *not* show that the ring turns. You turned it yourself! That it turns was seen under a microscope (@ex:mtc-torque).
 
-**Change one thing.** Invent a ring with nine teeth. How large is the spring now? Why did people once expect that every ring has three, six, nine or twelve teeth?
+**Change one thing.** Invent a ring with nine teeth. How large is the spring now? Is this the better machine? Say what it wins and what it pays.
