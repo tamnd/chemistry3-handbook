@@ -4,7 +4,7 @@ title: The Push, From a Squeeze
 
 ## Two shapes for one push {#sec:hld-two-shapes}
 
-Charges pull, and something must stop them. When the electron clouds of two ions begin to overlap, the energy goes up steeply. In @sec:cyc-how-sudden the push had the shape $B/r^n$, and the Born exponent $n$ came from a table: 8 for salt. The table gives a round number for each kind of ion. No measurement on salt went into it.
+Charges pull, and something must stop them. When the electron clouds of two ions begin to overlap, the energy goes up steeply. In @sec:cyc-how-sudden the push had the shape $b/r^n$, and the Born exponent $n$ came from a table: 8 for salt. The table gives a round number for each kind of ion. No measurement on salt went into it.
 
 Two things are not nice here. The number is borrowed. And quantum theory gives no reason for a power of $r$. The clouds of electrons thin out towards the outside like an exponential, and so the overlap of two clouds should do the same. In 1932 Max Born and Joseph Mayer wrote the push in this form [@bornmayer1932]:
 
@@ -102,7 +102,7 @@ Is that luck? Take six salts whose edges and bulk moduli were measured near the 
 The energies are in kJ/mol and without their minus sign. The two open boxes for $\ce{LiF}$ are for you (@exr:hld-lithium-fluoride).
 
 ::: figure fig:hld-six {fig=m2-06-six-salts-again width=1}
-By how much three estimates miss the value from heats. With $n$ from a table they are 3 to 6 % short, with the exponential push 2 % or less.
+By how much three estimates miss the value from heats. With $n$ from a table they are 3 to 6 % short, with the exponential push about 2 % or less.
 :::
 
 Look at the column $\ell$. The distances run from 200 to 312 pm, and $\ell$ stays between 27 and 30 pm. The exponent $n$ wanders from 6 to 9. A number that stays the same from salt to salt has caught something of the real push. A number that wanders has to be looked up.

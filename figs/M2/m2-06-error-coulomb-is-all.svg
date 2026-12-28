@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="162.35pt" viewBox="0 0 367.73 162.35">
-<!-- figure m2-06-error-coulomb-is-all from figs/M2/m2-06-one-number.py, function error; no label -->
-<metadata id="m3-figure">{"name": "m2-06-error-coulomb-is-all", "source": "figs/M2/m2-06-one-number.py", "function": "error", "labels": [], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "alt": "On the left one long bar with the words, the sum of the charges is the lattice energy, struck out. On the right the same bar with a push of 108 upwards, clouds of 24 downwards and a motion of 6 upwards beside it."}</metadata>
+<!-- figure m2-06-error-coulomb-is-all from figs/M2/m2-06-one-number.py, function error; fig:hld-coulomb -->
+<metadata id="m3-figure">{"name": "m2-06-error-coulomb-is-all", "source": "figs/M2/m2-06-one-number.py", "function": "error", "labels": ["fig:hld-coulomb"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "alt": "On the left one long bar with the words, the sum of the charges is the lattice energy, struck out. On the right the same bar with a push of 108 upwards, clouds of 24 downwards and a motion of 6 upwards beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

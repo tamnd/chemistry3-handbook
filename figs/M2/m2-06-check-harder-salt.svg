@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.65pt" height="166.99pt" viewBox="0 0 302.65 166.99">
-<!-- figure m2-06-check-harder-salt from figs/M2/m2-06-the-push.py, function harder; no label -->
-<metadata id="m3-figure">{"name": "m2-06-check-harder-salt", "source": "figs/M2/m2-06-the-push.py", "function": "harder", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Three straight lines from zero: the relative loss of volume in percent against the pressure up to one gigapascal. Line A ends at 1.4 percent, line B at 3.8 percent, line C at 5.1 percent."}</metadata>
+<!-- figure m2-06-check-harder-salt from figs/M2/m2-06-the-push.py, function harder; fig:hld-check-harder -->
+<metadata id="m3-figure">{"name": "m2-06-check-harder-salt", "source": "figs/M2/m2-06-the-push.py", "function": "harder", "labels": ["fig:hld-check-harder"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Three straight lines from zero: the relative loss of volume in percent against the pressure up to one gigapascal. Line A ends at 1.4 percent, line B at 3.8 percent, line C at 5.1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

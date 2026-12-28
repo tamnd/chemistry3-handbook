@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.84pt" height="174.38pt" viewBox="0 0 360.84 174.38">
-<!-- figure m2-06-order-of-a-sum from figs/M2/m2-06-sums-that-arrive.py, function order; no label -->
-<metadata id="m3-figure">{"name": "m2-06-order-of-a-sum", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "order", "labels": [], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "graph", "alt": "The same terms one, minus one half, plus one third and so on, added in two orders. One plus and one minus in turn go to 0.693. One plus and two minus in turn go to 0.347."}</metadata>
+<!-- figure m2-06-order-of-a-sum from figs/M2/m2-06-sums-that-arrive.py, function order; fig:hld-order -->
+<metadata id="m3-figure">{"name": "m2-06-order-of-a-sum", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "order", "labels": ["fig:hld-order"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "graph", "alt": "The same terms one, minus one half, plus one third and so on, added in two orders. One plus and one minus in turn go to 0.693. One plus and two minus in turn go to 0.347."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

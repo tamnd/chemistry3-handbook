@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="159.63pt" viewBox="0 0 300.5 159.63">
-<!-- figure m2-06-silver-does-not-fit from figs/M2/m2-06-the-push.py, function silver; no label -->
-<metadata id="m3-figure">{"name": "m2-06-silver-does-not-fit", "source": "figs/M2/m2-06-the-push.py", "function": "silver", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Bars for the part of the lattice enthalpy that a model of ions does not reach: 34 kilojoules per mole for silver fluoride, 75 for silver chloride, 84 for silver bromide and 105 for silver iodide."}</metadata>
+<!-- figure m2-06-silver-does-not-fit from figs/M2/m2-06-the-push.py, function silver; fig:hld-silver -->
+<metadata id="m3-figure">{"name": "m2-06-silver-does-not-fit", "source": "figs/M2/m2-06-the-push.py", "function": "silver", "labels": ["fig:hld-silver"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Bars for the part of the lattice enthalpy that a model of ions does not reach: 34 kilojoules per mole for silver fluoride, 75 for silver chloride, 84 for silver bromide and 105 for silver iodide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

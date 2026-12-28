@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.83pt" height="193.24pt" viewBox="0 0 299.83 193.24">
-<!-- figure m2-06-squeeze-a-crystal from figs/M2/m2-06-the-push.py, function squeeze; no label -->
-<metadata id="m3-figure">{"name": "m2-06-squeeze-a-crystal", "source": "figs/M2/m2-06-the-push.py", "function": "squeeze", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "The volume of salt, as a part of the volume without pressure, against the pressure up to 30 gigapascals. Seven measured dots fall from 0.95 at 1.4 to 0.65 at 29. A straight line with the slope of the start leaves the dots soon and reaches 0.8 at 4.7 gigapascals."}</metadata>
+<!-- figure m2-06-squeeze-a-crystal from figs/M2/m2-06-the-push.py, function squeeze; fig:hld-squeeze-curve -->
+<metadata id="m3-figure">{"name": "m2-06-squeeze-a-crystal", "source": "figs/M2/m2-06-the-push.py", "function": "squeeze", "labels": ["fig:hld-squeeze-curve"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "The volume of salt, as a part of the volume without pressure, against the pressure up to 30 gigapascals. Seven measured dots fall from 0.95 at 1.4 to 0.65 at 29. A straight line with the slope of the start leaves the dots soon and reaches 0.8 at 4.7 gigapascals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

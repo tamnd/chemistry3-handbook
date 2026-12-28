@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="193.21pt" viewBox="0 0 302.15 193.21">
-<!-- figure m2-06-two-kinds-of-push from figs/M2/m2-06-the-push.py, function two; no label -->
-<metadata id="m3-figure">{"name": "m2-06-two-kinds-of-push", "source": "figs/M2/m2-06-the-push.py", "function": "two", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Two model curves of the energy of salt against the distance, one with the push as a power and one with the push as an exponential. Both have the lowest place at 282 pm. The power gives minus 753 there, the exponential minus 763. The curves differ most at short distance."}</metadata>
+<!-- figure m2-06-two-kinds-of-push from figs/M2/m2-06-the-push.py, function two; fig:hld-two-kinds -->
+<metadata id="m3-figure">{"name": "m2-06-two-kinds-of-push", "source": "figs/M2/m2-06-the-push.py", "function": "two", "labels": ["fig:hld-two-kinds"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "Two model curves of the energy of salt against the distance, one with the push as a power and one with the push as an exponential. Both have the lowest place at 282 pm. The power gives minus 753 there, the exponential minus 763. The curves differ most at short distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

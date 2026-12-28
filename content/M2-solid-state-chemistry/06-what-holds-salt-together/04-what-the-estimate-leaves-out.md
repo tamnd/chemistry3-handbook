@@ -4,7 +4,7 @@ title: What the Estimate Leaves Out
 
 ## Every cloud pulls on every cloud {#sec:hld-clouds}
 
-The estimate stays a few percent short for every salt. A fault that always has the same sign is no accident. Something that pulls is missing.
+The simple estimate stays a few percent short for each of these salts. A fault that always has the same sign is no accident. Something that pulls is missing.
 
 You know this pull from atoms that have no charge at all. The electrons of two neighbours move, and they avoid each other a little. This gives the dispersion force, which makes argon a liquid in the cold. Ions have electrons too. A chloride ion has as many as an argon atom, and it holds them less tightly. So clouds pull on clouds in salt as well, chloride on sodium and chloride on chloride.
 

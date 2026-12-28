@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.87pt" height="175.42pt" viewBox="0 0 360.87 175.42">
-<!-- figure m2-06-one-step-aside from figs/M2/m2-06-why-salt-splits-flat.py, function aside; no label -->
-<metadata id="m3-figure">{"name": "m2-06-one-step-aside", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "aside", "labels": [], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "graph", "alt": "Left: the upper half of a piece of salt is moved to the side by one step, so that equal signs stand over each other. Right: the energy against the shift. It starts at minus 20, passes zero before half a step and ends at plus 48 kilojoules per mole."}</metadata>
+<!-- figure m2-06-one-step-aside from figs/M2/m2-06-why-salt-splits-flat.py, function aside; fig:hld-aside -->
+<metadata id="m3-figure">{"name": "m2-06-one-step-aside", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "aside", "labels": ["fig:hld-aside"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "graph", "alt": "Left: the upper half of a piece of salt is moved to the side by one step, so that equal signs stand over each other. Right: the energy against the shift. It starts at minus 20, passes zero before half a step and ends at plus 48 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

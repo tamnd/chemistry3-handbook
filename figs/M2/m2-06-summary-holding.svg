@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.36pt" height="67.03pt" viewBox="0 0 352.36 67.03">
-<!-- figure m2-06-summary-holding from figs/M2/m2-06-one-number.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-06-summary-holding", "source": "figs/M2/m2-06-one-number.py", "function": "summary", "labels": [], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "alt": "Six boxes in a chain: pattern, constant, distance, push, clouds, faces. Under each box stands what it gives."}</metadata>
+<!-- figure m2-06-summary-holding from figs/M2/m2-06-one-number.py, function summary; fig:hld-summary -->
+<metadata id="m3-figure">{"name": "m2-06-summary-holding", "source": "figs/M2/m2-06-one-number.py", "function": "summary", "labels": ["fig:hld-summary"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "alt": "Six boxes in a chain: pattern, constant, distance, push, clouds, faces. Under each box stands what it gives."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

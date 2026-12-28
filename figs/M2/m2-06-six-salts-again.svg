@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-06-six-salts-again from figs/M2/m2-06-the-push.py, function six; no label -->
-<metadata id="m3-figure">{"name": "m2-06-six-salts-again", "source": "figs/M2/m2-06-the-push.py", "function": "six", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "For six salts, how far three estimates lie from the lattice enthalpy, in percent. With an exponent from a table the misses are 3 to 6 percent. With an exponent from the squeeze they are 2 to 4 percent. With an exponential push they are 0 to 2 percent."}</metadata>
+<!-- figure m2-06-six-salts-again from figs/M2/m2-06-the-push.py, function six; fig:hld-six -->
+<metadata id="m3-figure">{"name": "m2-06-six-salts-again", "source": "figs/M2/m2-06-the-push.py", "function": "six", "labels": ["fig:hld-six"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "For six salts, how far three estimates lie from the lattice enthalpy, in percent. With an exponent from a table the misses are 3 to 6 percent. With an exponent from the squeeze they are 2 to 4 percent. With an exponential push they are 0 to 2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

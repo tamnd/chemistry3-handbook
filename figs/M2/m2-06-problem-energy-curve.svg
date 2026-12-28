@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="178.85pt" viewBox="0 0 302.15 178.85">
-<!-- figure m2-06-problem-energy-curve from figs/M2/m2-06-the-push.py, function curve; no label -->
-<metadata id="m3-figure">{"name": "m2-06-problem-energy-curve", "source": "figs/M2/m2-06-the-push.py", "function": "curve", "labels": [], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "The bottom of a model curve of salt between 270 and 295 pm. The lowest place is at 282 pm with minus 753.4 kilojoules per mole. A second mark stands one percent further, at 284.8 pm, a little higher at minus 753.1."}</metadata>
+<!-- figure m2-06-problem-energy-curve from figs/M2/m2-06-the-push.py, function curve; fig:hld-energy-curve -->
+<metadata id="m3-figure">{"name": "m2-06-problem-energy-curve", "source": "figs/M2/m2-06-the-push.py", "function": "curve", "labels": ["fig:hld-energy-curve"], "sha256": "9777935a4e7954718840c9d49ecc4aa95dc8f126660a661c02505bdd4b029814", "kind": "graph", "alt": "The bottom of a model curve of salt between 270 and 295 pm. The lowest place is at 282 pm with minus 753.4 kilojoules per mole. A second mark stands one percent further, at 284.8 pm, a little higher at minus 753.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

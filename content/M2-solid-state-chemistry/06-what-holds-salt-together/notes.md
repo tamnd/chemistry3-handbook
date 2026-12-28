@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 In 1921 Ewald split the difficult sum into two quick ones [@ewald1921]. In 1932 H. M. Evjen asked in a paper which ionic crystals are stable [@evjen1932], and the sum over neutral blocks carries his name today. In the same year Born and Mayer took the step from a power to an exponential push [@bornmayer1932]. One year later Mayer showed that the clouds pull more than people had thought, and that this explains the type of caesium chloride [@mayer1933].
 
-Benson's paper of 1956 has three pages [@benson1956]. It came at a time when such sums were still done with pencil and desk machine, and a formula with three terms was a gift. In 1985 David and Jonathan Borwein and Keith Taylor proved which ways of adding arrive and which do not [@borwein1985]. The books had used the sum over shells as an example for sixty years, and it is one of those that never arrive.
+Benson's paper of 1956 has three pages and the word "simple" in its title [@benson1956]. In 1985 David and Jonathan Borwein and Keith Taylor proved which ways of adding arrive and which do not [@borwein1985]. The sum over growing balls is one of those that never arrive.
 :::
 
 ## For teachers

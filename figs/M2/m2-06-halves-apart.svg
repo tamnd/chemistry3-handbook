@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.87pt" height="175.43pt" viewBox="0 0 360.87 175.43">
-<!-- figure m2-06-halves-apart from figs/M2/m2-06-why-salt-splits-flat.py, function apart; no label -->
-<metadata id="m3-figure">{"name": "m2-06-halves-apart", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "apart", "labels": [], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "graph", "alt": "Left: two halves of salt with a gap between them. Right: the energy of the two halves against the gap. The whole sum starts at minus 20 kilojoules for each mole of ions of the face, stands at minus 5 at a gap of 141 pm and near zero at 300 pm."}</metadata>
+<!-- figure m2-06-halves-apart from figs/M2/m2-06-why-salt-splits-flat.py, function apart; fig:hld-halves -->
+<metadata id="m3-figure">{"name": "m2-06-halves-apart", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "apart", "labels": ["fig:hld-halves"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "graph", "alt": "Left: two halves of salt with a gap between them. Right: the energy of the two halves against the gap. The whole sum starts at minus 20 kilojoules for each mole of ions of the face, stands at minus 5 at a gap of 141 pm and near zero at 300 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

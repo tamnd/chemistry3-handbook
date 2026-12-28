@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-06-ewald-in-pictures from figs/M2/m2-06-sums-that-arrive.py, function ewald; no label -->
-<metadata id="m3-figure">{"name": "m2-06-ewald-in-pictures", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "ewald", "labels": [], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "drawing", "alt": "Three rows. First, sharp charges up and down in turn. Second, the same sharp charges, each with a cloud of the other sign around it. Third, only soft clouds, which add to a smooth wave. The first row is the second one plus the third one."}</metadata>
+<!-- figure m2-06-ewald-in-pictures from figs/M2/m2-06-sums-that-arrive.py, function ewald; fig:hld-ewald -->
+<metadata id="m3-figure">{"name": "m2-06-ewald-in-pictures", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "ewald", "labels": ["fig:hld-ewald"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "drawing", "alt": "Three rows. First, sharp charges up and down in turn. Second, the same sharp charges, each with a cloud of the other sign around it. Third, only soft clouds, which add to a smooth wave. The first row is the second one plus the third one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
