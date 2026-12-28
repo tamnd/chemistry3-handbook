@@ -1,5 +1,5 @@
 ---
-title: "title: Chín thứ quặng, một câu hỏi"
+title: Chín thứ quặng, một câu hỏi
 source: content/E4-geochemistry/12-ores/07-nine-ores-one-question.md
 source_hash: "60802a80"
 translator: agent:vi-2026-12

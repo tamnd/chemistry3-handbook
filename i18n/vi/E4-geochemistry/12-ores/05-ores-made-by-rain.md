@@ -1,5 +1,5 @@
 ---
-title: "title: Quặng do mưa làm ra"
+title: Quặng do mưa làm ra
 source: content/E4-geochemistry/12-ores/05-ores-made-by-rain.md
 source_hash: "73bcad3f"
 translator: agent:vi-2026-12

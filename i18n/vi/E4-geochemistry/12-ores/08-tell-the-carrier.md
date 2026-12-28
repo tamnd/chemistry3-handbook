@@ -1,5 +1,5 @@
 ---
-title: "title: Đoán ra kẻ mang"
+title: Đoán ra kẻ mang
 source: content/E4-geochemistry/12-ores/08-tell-the-carrier.md
 source_hash: "e461308d"
 translator: agent:vi-2026-12

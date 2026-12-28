@@ -1,5 +1,5 @@
 ---
-title: "title: Ghi chú"
+title: Ghi chú
 source: content/E4-geochemistry/12-ores/notes.md
 source_hash: "5197436f"
 translator: agent:vi-2026-12

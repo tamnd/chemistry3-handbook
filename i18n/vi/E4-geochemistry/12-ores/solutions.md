@@ -1,5 +1,5 @@
 ---
-title: "title: Lời giải"
+title: Lời giải
 source: content/E4-geochemistry/12-ores/solutions.md
 source_hash: "c97c13ed"
 translator: agent:vi-2026-12

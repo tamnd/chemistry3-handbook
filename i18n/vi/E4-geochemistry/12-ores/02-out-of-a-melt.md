@@ -1,5 +1,5 @@
 ---
-title: "title: Ra khỏi một khối nóng chảy"
+title: Ra khỏi một khối nóng chảy
 source: content/E4-geochemistry/12-ores/02-out-of-a-melt.md
 source_hash: "6796c560"
 translator: agent:vi-2026-12

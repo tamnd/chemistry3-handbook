@@ -1,5 +1,5 @@
 ---
-title: "title: Nước muối nóng"
+title: Nước muối nóng
 source: content/E4-geochemistry/12-ores/03-hot-salt-water.md
 source_hash: "3891eb06"
 translator: agent:vi-2026-12

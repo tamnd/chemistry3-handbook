@@ -1,5 +1,5 @@
 ---
-title: "title: Bao nhiêu lần?"
+title: Bao nhiêu lần?
 source: content/E4-geochemistry/12-ores/01-how-many-times.md
 source_hash: "0c76198f"
 translator: agent:vi-2026-12

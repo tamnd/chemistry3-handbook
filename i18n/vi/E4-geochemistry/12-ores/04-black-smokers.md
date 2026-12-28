@@ -1,5 +1,5 @@
 ---
-title: "title: Những ống khói đen"
+title: Những ống khói đen
 source: content/E4-geochemistry/12-ores/04-black-smokers.md
 source_hash: "c884957f"
 translator: agent:vi-2026-12

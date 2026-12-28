@@ -1,5 +1,5 @@
 ---
-title: "title: Những ý nghĩ sai về quặng"
+title: Những ý nghĩ sai về quặng
 source: content/E4-geochemistry/12-ores/09-wrong-ideas-about-ores.md
 source_hash: "a79b41c7"
 translator: agent:vi-2026-12

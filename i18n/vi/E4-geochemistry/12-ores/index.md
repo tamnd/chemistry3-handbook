@@ -1,5 +1,5 @@
 ---
-title: "title: Quặng"
+title: Quặng
 source: content/E4-geochemistry/12-ores/index.md
 source_hash: "54687bb0"
 translator: agent:vi-2026-12

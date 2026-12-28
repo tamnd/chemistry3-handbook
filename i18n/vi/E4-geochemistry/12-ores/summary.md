@@ -1,5 +1,5 @@
 ---
-title: "title: Tóm tắt"
+title: Tóm tắt
 source: content/E4-geochemistry/12-ores/summary.md
 source_hash: "ef1d71c2"
 translator: agent:vi-2026-12

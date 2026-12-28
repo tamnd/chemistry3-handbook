@@ -1,5 +1,5 @@
 ---
-title: "title: Bài tập"
+title: Bài tập
 source: content/E4-geochemistry/12-ores/exercises.md
 source_hash: "9409eaa5"
 translator: agent:vi-2026-12

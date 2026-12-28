@@ -1,5 +1,5 @@
 ---
-title: "title: Còn lại bao nhiêu đồng?"
+title: Còn lại bao nhiêu đồng?
 source: content/E4-geochemistry/12-ores/06-how-much-copper-is-left.md
 source_hash: "b7fd07c3"
 translator: agent:vi-2026-12
