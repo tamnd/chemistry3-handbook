@@ -1,0 +1,11 @@
+key: wikipediatensilestrength2026
+type: web
+title: "Ultimate tensile strength"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ultimate_tensile_strength
+accessed: 2026-12-28
+open: true
+note: "Read for strengths in its table: copper with a yield strength of 70 MPa, annealed glass 41 MPa, concrete 2 to 5 MPa in a pull, polyethylene of high density 26 to 33 MPa, nylon 75 to 85 MPa. The sources of the table were not opened."
+uses:
+  M3/05: "Strengths of copper, glass, concrete, polyethylene and nylon."

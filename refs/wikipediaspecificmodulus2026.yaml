@@ -1,0 +1,11 @@
+key: wikipediaspecificmodulus2026
+type: web
+title: "Specific modulus"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Specific_modulus
+accessed: 2026-12-28
+open: true
+note: "Read for pairs of modulus and density in its table: concrete, diamond, plastic with glass fibre, plastic with 70 percent of carbon fibre along one direction (181 GPa and 1.6 g/cm3), rubber, polystyrene, two foams of polystyrene and a foam of aluminium. The sources of the table were not opened."
+uses:
+  M3/05: "Modulus and density of carbon fibre in resin, diamond, rubber, polystyrene and foams."

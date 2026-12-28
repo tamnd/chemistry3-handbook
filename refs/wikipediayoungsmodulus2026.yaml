@@ -1,0 +1,11 @@
+key: wikipediayoungsmodulus2026
+type: web
+title: "Young's modulus"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Young%27s_modulus
+accessed: 2026-12-28
+open: true
+note: "Read for moduli in its table: annealed copper 110 GPa, float glass 47.7 to 83.6, high-strength concrete 30, polyethylene of high density 0.97 to 1.38, nylon 66 2.93. The sources of the table were not opened."
+uses:
+  M3/05: "Moduli of copper, window glass, concrete, polyethylene and nylon."
