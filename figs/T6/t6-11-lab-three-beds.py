@@ -14,10 +14,10 @@ H = 2.75
 
 
 @figure("t6-11-lab-three-beds", size=(FULL, H), kind="drawing",
-        alt="Three cards. Ball of 2 millimetres: 14.6 metres and 64 kilopascals. Ring of 2 millimetres: 11.9 metres and 28 kilopascals. Wheel of 2 millimetres: 9.1 metres and 26 kilopascals. Beside them a slip: the tower has a height of at most 12 metres, the fan gives at most 30 kilopascals.")
+        alt="Three cards. Ball of 2 millimetres: 14.6 metres and 64 kilopascals. Ring of 2 millimetres: 11.9 metres and 28 kilopascals. Wheel of 2 millimetres: 9.0 metres and 26 kilopascals. Beside them a slip: the tower has a height of at most 12 metres, the fan gives at most 30 kilopascals.")
 def way(c):
     page(c, FULL, H)
-    for i, (name, metres, kpa) in enumerate((("ball", "14.6", "64"), ("ring", "11.9", "28"), ("wheel", "9.1", "26"))):
+    for i, (name, metres, kpa) in enumerate((("ball", "14.6", "64"), ("ring", "11.9", "28"), ("wheel", "9.0", "26"))):
         x, y = 0.4 + 3.1 * i, 1.35
         panel(c, x, y, x + 2.8, y + 5.0, colour=CLAY)
         cx, cy, r = x + 1.4, y + 3.95, 0.6
