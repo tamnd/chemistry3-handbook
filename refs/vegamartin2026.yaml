@@ -1,0 +1,14 @@
+key: vegamartin2026
+type: article
+authors: [Jorge Vega Martín, Daniel G. Trabada, Diego Soler-Polo, C. Roldán-Piñero, Jesús I. Mendieta-Moreno, José Ortega]
+title: "Partial Atomic Charges, Dipole Moments and Electrostatic Potentials"
+journal: Journal of Computational Chemistry
+volume: 47
+issue: 25
+pages: e70496
+year: 2026
+doi: 10.1002/jcc.70496
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13594691/
+accessed: 2026-12-28
+open: true
+note: "Read in part, through Europe PMC. Six rules for 37 molecules. Only the fit to the potential and a new rule of the authors give good dipole moments for all of them. The fit gives strange charges inside hydrocarbons. The rules of Mulliken and Löwdin are known to depend on the set."
