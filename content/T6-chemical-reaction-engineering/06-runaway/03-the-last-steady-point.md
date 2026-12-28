@@ -10,7 +10,7 @@ How many degrees make a reaction 2.7 times faster? The law of Arrhenius answers 
 $$ \frac{k(T)}{k(T_0)} = \exp\!\left[\frac{E_\mathrm{a}}{R}\left(\frac{1}{T_0} - \frac{1}{T}\right)\right] = \exp\!\left[\frac{E_\mathrm{a}\,(T - T_0)}{R\,T_0\,T}\right] . $$
 We care for rises that are small against $T_0$ itself: ten degrees against 300. So we write $T_0$ in place of the $T$ in the denominator. Then the exponent is the rise, divided by a fixed number of degrees.
 
-This number is a **step**. Call it $\Delta T_e$, and count the rise in steps with the sign $\theta$ (theta):
+This number is a [step]{.idx}. Call it $\Delta T_e$, and count the rise in steps with the sign $\theta$ (theta):
 $$ \Delta T_e = \frac{RT_0^2}{E_\mathrm{a}} , \qquad \theta = \frac{T - T_0}{\Delta T_e} , \qquad \frac{k(T)}{k(T_0)} \approx e^{\theta} . $$ {#eq:rwy-step}
 After one step the reaction runs $e$ = 2.72 times as fast, after two steps 7.4 times, after three 20 times.
 
@@ -37,9 +37,7 @@ $$ \psi = \frac{q_0}{a\,\Delta T_e} = \frac{q_0}{a}\,\frac{E_\mathrm{a}}{RT_0^2}
 
 It has no unit. A small $\psi$ means that little is made and much can leave. For the cube of 10 cm it is $1/(0.6\times9.35) = 0.18$.
 
-::: aside {title="The name" kind=history}
-Nikolai Semenov worked in Leningrad on flames and on chains of reactions. In 1928 he gave a theory of how a mixture lights itself when its heat cannot leave [@wikipediasemyonov2026]. We know this paper from an encyclopedia only. In 1956 he shared the Nobel Prize in Chemistry with Cyril Hinshelwood, for work on how reactions go, and his lecture speaks about chains and about combustion [@semenov1956]. You met him in Volume P4 (@sec:whl-story).
-:::
+*The name.* Nikolai Semenov worked in Leningrad on flames and on chains of reactions. In 1928 he gave a theory of how a mixture lights itself when its heat cannot leave [@wikipediasemyonov2026]. We know this paper from an encyclopedia only. In 1956 he shared the Nobel Prize in Chemistry with Cyril Hinshelwood, for work on how reactions go, and his lecture speaks about chains and about combustion [@semenov1956]. You met him in Volume P4 (@sec:whl-story).
 
 ## The hump {#sec:rwy-the-hump}
 
@@ -107,7 +105,7 @@ On the map of @fig:rwy-boundary a larger cube is a walk to the left. A stronger 
 
 ## What the model hides {#sec:rwy-what-the-model-hides}
 
-One number that decides over a vessel is a beautiful thing. Before anybody believes it, we list what was left out.
+One number that decides over a vessel is worth a lot. Before anybody believes it, we list what was left out.
 
 ::: remark rem:rwy-limits-of-the-model (Four things that the model does not know)
 1. *Nothing is used up.* In the model the reactant lasts for ever. In a real pot it gets less while the mixture warms up. When the whole heat of the reaction is small, so that $\Delta T_\mathrm{ad}$ is only a few steps, the edge gets soft: the mixture warms up and calms down again. In a pot that makes much heat the edge is sharp.

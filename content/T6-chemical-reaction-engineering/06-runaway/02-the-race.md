@@ -28,9 +28,7 @@ And what waits for it up there? In Chapter 5 a third crossing came, a hot state 
 **Thermal runaway** is the warming of a reacting mixture that speeds itself up, because the mixture makes heat faster than its surroundings can take it, and because this gap grows with the temperature.
 :::
 
-::: aside {title="Where the words come from" kind=etymology}
-A horse that has thrown off its rider and gallops away is a *runaway*. So was a cart on a hill without a brake. Both have one thing in common with the vessel: whoever stands beside them and pulls at the reins comes too late.
-:::
+*Where the word comes from.* A horse that has thrown off its rider and gallops away is a *runaway*. So was a cart on a hill without a brake. Both have one thing in common with the vessel: whoever stands beside them and pulls at the reins comes too late.
 
 ## A line that gets flatter {#sec:rwy-line-gets-flatter}
 

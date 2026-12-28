@@ -10,13 +10,15 @@ The first lab shows the half of the chapter that is safe to touch: a large body 
 
 **Guess first.** One cup has 50 mL of warm water and one has 400 mL. The small one needs 20 minutes to cool down to some temperature. How long does the large one need to come to the same temperature? ______
 
-::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring adult=true materials="warm-water 450 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
+::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring adult=true materials="warm-water 450 mL, water 200 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
 
 Nothing in this lab makes heat. It is water that cools, and it is no trial of a runaway. An adult mixes the water, reads the thermometer and pours. Plan an hour.
 
 ::: safety
 - **Only this.** Warm water from the tap, at most 45 °C. No kettle, no stove, no microwave oven. Nothing goes into the water, and nothing else takes its place.
 - **Warm water:** from some taps the water comes hotter than 50 °C and burns the skin. So an adult mixes warm and cold water in the jug and reads the thermometer *before* a cup is filled. Above 45 °C cold water goes in first.
+- **Wear:** safety glasses, everybody at the table, because warm water can splash.
+- **The thermometer:** it has no mercury in it. An old one with a silver thread stays in its case.
 - **Open cups.** No lid, no foil and no plate on a cup.
 - **Not for food or drink.** Write "LAB, do not drink" on both cups before they are filled. Nobody drinks from a cup or the jug, and nobody eats at the table. The cups never go back to food.
 - **Small children and pets:** no child under six years and no pet is in the room until all is empty and put away. An older child sits beside an adult.
@@ -26,7 +28,7 @@ Nothing in this lab makes heat. It is water that cools, and it is no trial of a 
 - **If something goes wrong:** cool a burn with cool running water, and call the poison centre or a doctor. If somebody chokes, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
-**On the table.** @fig:rwy-lab-two-cups shows it. You need two clear plastic cups, one of 0.5 L and one as small as you have. You need a plastic measuring jug, a tray, a watch, a thermometer without mercury, paper and a pencil. Keep away from an open window and from a heater.
+**On the table.** @fig:rwy-lab-two-cups shows it. You need two clear plastic cups, one of 0.5 L and one as small as you have. You need a plastic measuring jug, a tray, a watch, a kitchen thermometer, paper and a pencil. Keep away from an open window and from a heater.
 
 ::: figure fig:rwy-lab-two-cups {fig=t6-06-lab-two-cups width=1}
 The tray. The same water stands in both cups, and one thermometer goes from one to the other.
@@ -75,7 +77,7 @@ It will not be 2, and it is a good question why. Your cups are no cubes. A littl
 
 *It did not work?* If both cups cool in the same way, the thermometer was perhaps too slow, and you read the number of the other cup. Wait longer. If the first number of the small cup is much below 45 °C, the cold cup took the heat at once. Take the number at five minutes as your start for both.
 
-**Change one thing.** Pour the 50 mL into the *wide* cup in a second run, with the same rules. Now shape alone makes the difference. Is it faster or slower than before?
+**Change one thing.** Pour the 50 mL into the *wide* cup in a second run, with the same rules. Now the shape by itself makes the difference. Is it faster or slower than before?
 
 ## Six cards {#sec:rwy-lab-cards}
 
@@ -88,8 +90,10 @@ Two people can do it better than one, because they will not agree. Plan half an 
 ::: safety
 - **Cutting:** an adult cuts, or a child cuts beside an adult, with scissors with blunt ends. They lie closed on the table when nobody cuts.
 - **Small children:** the cards are for reading. No child under six years is at the table, because small pieces of paper go into mouths.
+- **Eyes:** paper does not splash, so safety glasses are not needed.
 - **The subject:** in these stories people die. If somebody does not like to go on, stop and talk about it.
 - **On paper only.** You sort reports that are finished. You do not look for such weak points at a real plant or at your school. If you see something at a real place that worries you, tell an adult, or the people who are responsible there.
+- **Throw away:** the cards and the cut pieces go into the bin for paper, straight after the lab.
 - **If something goes wrong:** when somebody chokes on a piece of paper, call the emergency number at once [@poisoncontrolfirstaid2026]. Write it here: ______
 :::
 

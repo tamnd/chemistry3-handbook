@@ -38,7 +38,7 @@ What does it mean for a mixture that makes heat? In Volume T2 a mixture gave off
 *The question.* The mixture makes 10 W in each litre, all the time and at each temperature. How much warmer than the air must it be, so that the wall takes this heat?
 
 *What to do.* In the steady state the heat made is the heat that goes through the wall. For each cubic metre 10 W in each litre are 10,000 W. So
-$$ \qty{10000}{W/m^3} = \qty{10}{W/(m^2.K)}\times\frac{6}{L}\times\Delta T . $$
+$$ \qty{10000}{W/m^3} = \qty{10}{W/m^2/K}\times\frac{6}{L}\times\Delta T . $$
 
 *The cube of 10 cm.* $\Delta T = 10\,000/(10\times60) = \qty{17}{K}$.
 

@@ -40,7 +40,7 @@ The board wrote about T2 that the cooling had no second source. How much does a 
 *With the cable.* When it fails, all three are gone. So
 $$ P = 0.001 + 0.999\times10^{-6} \approx 0.001 . $$
 
-*Look back.* It is once in a thousand, a thousand times worse. The cable is ten times better than each of the helpers, and still it decides alone. A second pump on the same cable would change nothing. What helps is something of another kind: a pump with its own engine, or cold water from a tank that stands higher and needs no pump.
+*Look back.* It is once in a thousand, a thousand times worse. The cable is ten times better than each of the helpers, and still it decides by itself. A second pump on the same cable would change nothing. What helps is something of another kind: a pump with its own engine, or cold water from a tank that stands higher and needs no pump.
 :::
 
 These numbers are invented. The rule in them is not: *before you add a layer, look for what it shares with the others.*
