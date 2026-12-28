@@ -34,7 +34,7 @@ Look at the shape of the curve in @fig:las-year-by-year. From one year to two it
 
 ## What brings the end? {#sec:las-what-ends}
 
-Metal and glass of a phone do not get tired in three years. Why does it end, then? Write down four reasons before you look at @fig:las-what-ends-a-phone.
+Chapter 13 gave a part three clocks. They count loads (@sec:tir-back-and-forth), hours under a steady load (@sec:tir-a-load-that-stays), and years with air and light (@sec:tir-nobody-touched-it). In three years the metal frame of a phone hardly moves on any of them. Why does the phone end, then? Write down four reasons before you look at @fig:las-what-ends-a-phone.
 
 ::: figure fig:las-what-ends-a-phone {fig=m3-14-what-ends-a-phone width=1}
 Four ways in which a phone comes to its end, and what each of them has to do with a material. We found no count that we trust of how often each one happens, so the picture gives no numbers.
@@ -45,7 +45,7 @@ Four ways in which a phone comes to its end, and what each of them has to do wit
 - **The plug wears out.** Two metals rub on each other a thousand times.
 - **The programs move on.** The phone still works, and nobody writes the new programs for it. No material can help here.
 
-Only one of the four, the last, concerns the whole phone at once. In the other three *one part* ends and takes all the others with it. The part with the shortest life decides, like the shortest plank of a barrel. So there are two ways out. One can make this part last longer. Or one can make it easy to change.
+Only one of the four, the last, concerns the whole phone at once. In the other three *one part* ends and takes all the others with it. The part with the shortest life decides, like the shortest plank of a barrel. So there are two ways out. One can make this part last longer. For a part under many loads, @sec:tir-ten-percent showed how much a little less stress can do. Or one can make the part easy to change.
 
 Say a new cell costs 3 kg of carbon dioxide. This number is invented. If it brings two more years, the phone comes to $(48 + 3 + 3)/5 + 7/3 = 13.1$ kg a year in place of 19.3. The repair cost 3 kg and saves 6 kg in each year.
 
