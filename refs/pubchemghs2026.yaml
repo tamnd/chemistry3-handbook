@@ -7,6 +7,6 @@ year: 2026
 url: https://pubchem.ncbi.nlm.nih.gov/
 accessed: 2026-12-28
 open: true
-note: "The labels that firms have reported, read for chromium trioxide (compound 14915), chromium(III) sulfate (24930), manganese dioxide (14801), manganese sulfate (24580), sulfuric acid (1118), sodium hydroxide (14798), sodium borohydride (4311764), hydrogen peroxide (784), oxygen (977), hydrogen (783), and powders of iron (23925), nickel (935), cobalt (104730), copper (23978), palladium (23938) and platinum (23939). Firms do not report the same classes, and we print the main ones. What counts for a real bottle is its own label."
+note: "The labels that firms have reported, read for chromium trioxide (compound 14915), chromium(III) sulfate (24930), manganese dioxide (14801), manganese sulfate (24580), sulfuric acid (1118), sodium hydroxide (14798), sodium borohydride (4311764), hydrogen peroxide (784), oxygen (977), hydrogen (783), ethene (6325), ethanol (702), acetic acid (176), and powders of iron (23925), nickel (935), cobalt (104730), copper (23978), palladium (23938) and platinum (23939). Firms do not report the same classes, and we print the main ones. What counts for a real bottle is its own label."
 uses:
   T3/05: "The main hazard beside the name of each reagent and metal."

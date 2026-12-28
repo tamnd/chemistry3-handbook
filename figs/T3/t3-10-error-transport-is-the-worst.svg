@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure t3-10-error-transport-is-the-worst from figs/T3/t3-10-error-transport-is-the-worst.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-error-transport-is-the-worst", "source": "figs/T3/t3-10-error-transport-is-the-worst.py", "function": "fig", "labels": [], "sha256": "b0cdfabee81112c169941eadacd60e4ae57130da65de1e394c429ec57a5a1bbb", "kind": "graph", "alt": "Five bars in kilograms of carbon dioxide equivalent: making the cloth 3.35, fifty turns in the dryer 0.66, fifty washes 0.16, landfill 0.07, and 1000 kilometres by lorry 0.015, marked in red and hardly to be seen."}</metadata>
+<!-- figure t3-10-error-transport-is-the-worst from figs/T3/t3-10-error-transport-is-the-worst.py, function fig; fig:lca-wrong-transport -->
+<metadata id="m3-figure">{"name": "t3-10-error-transport-is-the-worst", "source": "figs/T3/t3-10-error-transport-is-the-worst.py", "function": "fig", "labels": ["fig:lca-wrong-transport"], "sha256": "b0cdfabee81112c169941eadacd60e4ae57130da65de1e394c429ec57a5a1bbb", "kind": "graph", "alt": "Five bars in kilograms of carbon dioxide equivalent: making the cloth 3.35, fifty turns in the dryer 0.66, fifty washes 0.16, landfill 0.07, and 1000 kilometres by lorry 0.015, marked in red and hardly to be seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

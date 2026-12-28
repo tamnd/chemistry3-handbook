@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure t3-10-then-the-yield from figs/T3/t3-10-then-the-yield.py, function fig; no label -->
-<metadata id="m3-figure">{"name": "t3-10-then-the-yield", "source": "figs/T3/t3-10-then-the-yield.py", "function": "fig", "labels": [], "sha256": "f8c4a3e70414e28463dfa31119e8db8eaa7a4eb8883f88e9be04c137d40dde31", "kind": "graph", "alt": "Two stacked bars of what goes in for one kilogram. Older road 4.70 kilograms: 1.00 product, 1.50 left over on paper, 2.20 more because of the yield of 53.1 percent. Road of 1992 1.77 kilograms: 1.00, 0.29 and 0.48, yield 72.9 percent."}</metadata>
+<!-- figure t3-10-then-the-yield from figs/T3/t3-10-then-the-yield.py, function fig; fig:lca-then-yield -->
+<metadata id="m3-figure">{"name": "t3-10-then-the-yield", "source": "figs/T3/t3-10-then-the-yield.py", "function": "fig", "labels": ["fig:lca-then-yield"], "sha256": "f8c4a3e70414e28463dfa31119e8db8eaa7a4eb8883f88e9be04c137d40dde31", "kind": "graph", "alt": "Two stacked bars of what goes in for one kilogram. Older road 4.70 kilograms: 1.00 product, 1.50 left over on paper, 2.20 more because of the yield of 53.1 percent. Road of 1992 1.77 kilograms: 1.00, 0.29 and 0.48, yield 72.9 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
