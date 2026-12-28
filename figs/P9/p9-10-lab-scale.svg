@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure p9-10-lab-scale from figs/P9/p9-10-paper.py, function scale; fig:ktn-lab-scale -->
-<metadata id="m3-figure">{"name": "p9-10-lab-scale", "source": "figs/P9/p9-10-paper.py", "function": "scale", "labels": ["fig:ktn-lab-scale"], "sha256": "8a5980f6d5e21c7390cf5dc0a04fe3d295d7a18daa6ce9b44f21c3bfc0ddb078", "kind": "drawing", "alt": "Seven squares in a row with the numbers 0 to 6. Their colour goes from the light grey of new newspaper to dark yellow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-lab-scale", "source": "figs/P9/p9-10-paper.py", "function": "scale", "labels": ["fig:ktn-lab-scale"], "sha256": "8e0e96dd301fd4d347a39639e1878d5c90239f989ce1c47ecf910fcd4601335b", "kind": "drawing", "alt": "Seven squares in a row with the numbers 0 to 6. Their colour goes from the light grey of new newspaper to dark yellow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

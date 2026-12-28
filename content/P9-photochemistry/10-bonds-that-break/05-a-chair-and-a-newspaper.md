@@ -6,7 +6,7 @@ Back into the garden. The chair is made of polypropylene, long chains of carbon 
 
 ## A guest takes the light {#sec:ktn-guest}
 
-A pure chain has only C-C and C-H bonds, and it takes only light below about 250 nm. The sunlight that reaches the ground begins between 280 and 290 nm [@wikipediaphotooxidation2026]. So a pure chair would let the harmful packets pass (@sec:lif-sun).
+A pure chain has only C-C and C-H bonds, and it takes only light below about 250 nm. The sunlight that reaches the ground begins between 280 and 290 nm [@wikipediaphotooxidation2026]. Below 300 nm the ozone lets hardly any of it through (@law:chp-share). So a pure chair would let the harmful packets pass (@sec:lif-sun).
 
 No chair is pure. When the plastic was melted in the factory, a little oxygen came to it, and here and there it left a C=O group or a peroxide in a chain. These guests take light above 290 nm. They are rare, and we draw one of them in a tangle of long chains.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure p9-10-check-old-newspaper from figs/P9/p9-10-paper.py, function check; fig:ktn-check-paper -->
-<metadata id="m3-figure">{"name": "p9-10-check-old-newspaper", "source": "figs/P9/p9-10-paper.py", "function": "check", "labels": ["fig:ktn-check-paper"], "sha256": "8a5980f6d5e21c7390cf5dc0a04fe3d295d7a18daa6ce9b44f21c3bfc0ddb078", "kind": "drawing", "alt": "Three strips of newspaper with the letters A, B and C. A is light grey, B is yellow, and C is light grey like A."}</metadata>
+<metadata id="m3-figure">{"name": "p9-10-check-old-newspaper", "source": "figs/P9/p9-10-paper.py", "function": "check", "labels": ["fig:ktn-check-paper"], "sha256": "8e0e96dd301fd4d347a39639e1878d5c90239f989ce1c47ecf910fcd4601335b", "kind": "drawing", "alt": "Three strips of newspaper with the letters A, B and C. A is light grey, B is yellow, and C is light grey like A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
