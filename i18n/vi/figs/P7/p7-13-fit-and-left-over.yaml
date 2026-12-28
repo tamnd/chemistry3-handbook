@@ -1,0 +1,8 @@
+"current density, A/cm²": "mật độ dòng điện, A/cm²"
+"measured minus computed, mV": "đo được trừ tính ra, mV"
+"two losses": "hai phần mất"
+"three losses": "ba phần mất"
+"scatter of one": "độ tản của một"
+"reading: less than": "số đọc: ngắn hơn"
+"this bar": "vạch này"
+"Measured minus computed in millivolts, from -5 to 5, against current density from 0 to 1.9. Open squares, two losses: a bow that begins at 0, sinks to -3.5, climbs to 3.1 and falls to -4.6 at the last load. Filled dots, three losses: a smaller bow that stays between -2.2 and 3.2 and ends near 0.": "Đo được trừ tính ra, bằng milivôn, từ trừ 5 đến 5, theo mật độ dòng điện từ 0 đến 1,9. Ô vuông rỗng, hai phần mất: một đường cong bắt đầu ở 0, xuống trừ 3,5, lên 3,1 rồi rơi xuống trừ 4,6 ở mức tải cuối. Chấm đặc, ba phần mất: một đường cong nhỏ hơn, nằm giữa trừ 2,2 và 3,2, và kết thúc gần 0."

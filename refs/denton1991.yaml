@@ -1,0 +1,13 @@
+key: denton1991
+type: article
+authors: [A. R. Denton, N. W. Ashcroft]
+title: "Vegard's law"
+journal: "Physical Review A"
+volume: 43
+year: 1991
+pages: "3161-3164"
+doi: 10.1103/PhysRevA.43.3161
+open: false
+note: "Only the title was read. It is named for a reader who wants to know when the line bends."
+uses:
+  M2/10: "Where to read on about the straight line."

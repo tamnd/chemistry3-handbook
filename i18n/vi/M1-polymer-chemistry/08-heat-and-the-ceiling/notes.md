@@ -12,7 +12,7 @@ reviewed_by: ""
 Những người đầu tiên gặp cái trần thật ra đang tìm thứ khác. Họ muốn có chất dẻo từ sulfur dioxide và các olefin, những chất khí rẻ tiền, và hỗn hợp của họ không chịu phản ứng khi trời ấm. Một chất giết các mạch là một ước đoán hay, vì người ta đã biết nhiều chất như thế. Điều chống lại nó là dung môi: một chất độc không mạnh lên khi bạn pha loãng nó, còn bức tường này thì có [@lohmann2024].
 :::
 
-Chúng tôi không đọc được bài báo năm 1948 của Dainton và Ivin, và cả sách giáo khoa năm 1999 đã cho ra bảng nhiệt độ trần của chúng ta. Chúng tôi kể điều mà một bài tổng quan và một bách khoa thư nói về chúng. Bài báo năm 1950 của Roberts thì ai cũng đọc được, và đáng xem vì sự thận trọng của nó: bên cạnh mỗi giá trị nhiệt có ghi trạng thái trước và sau, và vài giá trị được ghi là giá trị ban đầu [@roberts1950heats].
+Chúng tôi không đọc được bài báo năm 1948 của Dainton và Ivin, và cả sách giáo khoa năm 1999 đã cho ra bảng nhiệt độ trần của chúng ta. Chúng tôi kể điều mà một bài tổng quan và một bách khoa thư nói về chúng. Bài báo năm 1950 của Roberts thì ai cũng đọc được, và đáng xem vì sự thận trọng của nó: bên cạnh mỗi giá trị nhiệt có ghi trạng thái trước và sau, và vài giá trị được ghi là giá trị sơ bộ [@roberts1950heats].
 
 Các bảng nhiệt dung của Gaur, Wunderlich và những người khác được làm cho một mục đích khác. Họ muốn hiểu các mạch rắn rung thế nào. Việc người ta tính được nhiệt độ trần từ đó là một món quà.
 

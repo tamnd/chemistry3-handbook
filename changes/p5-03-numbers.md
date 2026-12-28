@@ -1,0 +1,2 @@
+- Changed: Ten equations of Chapter 3 of P5 write their numbers so that each language can print them its own way.
+- Fixed: The description of the picture "from gap to length" in Chapter 3 of P5 gives the moment of inertia as 87,685 u pm², as the picture does.

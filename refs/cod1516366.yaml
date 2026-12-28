@@ -9,3 +9,4 @@ open: true
 note: "100 K. From A. O. Borissova and others, Journal of Physical Chemistry A 113, 2009, page 10845, doi 10.1021/jp905841r."
 uses:
   I3/02: "Mn to C of the ring 214.3 to 214.7 pm, computed from the record; the drawing of the molecule."
+  I3/04: "The drawing of the molecule with a ring and three carbon monoxide."

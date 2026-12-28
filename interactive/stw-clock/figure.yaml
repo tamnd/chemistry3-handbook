@@ -2,7 +2,7 @@
 # The slider `tens` is the power of ten of the way in metres. The still picture is figs/T2/t2-01-clock-slider.py.
 inputs:
   - key: tens
-    label: {en: "Way, as a power of ten of a metre", vi: "Quãng đường, theo lũy thừa mười của mét"}
+    label: {en: "Way, as a power of ten of a metre", vi: "Quãng đường, theo luỹ thừa mười của mét"}
     min: -6
     max: 0
     step: 0.1

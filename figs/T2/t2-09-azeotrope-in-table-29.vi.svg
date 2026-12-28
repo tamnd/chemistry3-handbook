@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t2-09-azeotrope-in-table-29 from figs/T2/t2-09-azeotrope-in-table-29.py, function views; fig:dst-azeotrope-in-table-29 -->
-<metadata id="m3-figure">{"name": "t2-09-azeotrope-in-table-29", "source": "figs/T2/t2-09-azeotrope-in-table-29.py", "function": "views", "labels": ["fig:dst-azeotrope-in-table-29"], "sha256": "79528c5fa4ad5f21208f68c80a25f78f0bfbac1c48f17cb1c8d7dc7c1a4f32de", "kind": "graph", "sidecar": "025b372b5a22eec018ab66cfb78664d64425fb0e3d1510281cfeaa0a6ed89ee4", "alt": "On the left measured points of vapour against liquid, below the diagonal up to 0.58 and above it from 0.66. On the right the total pressure, which falls from 344 millimetres of mercury to 248 near 0.6 and climbs again to 293. Two dotted lines at 0.58 and 0.66 run through both pictures."}</metadata>
+<metadata id="m3-figure">{"name": "t2-09-azeotrope-in-table-29", "source": "figs/T2/t2-09-azeotrope-in-table-29.py", "function": "views", "labels": ["fig:dst-azeotrope-in-table-29"], "sha256": "79528c5fa4ad5f21208f68c80a25f78f0bfbac1c48f17cb1c8d7dc7c1a4f32de", "kind": "graph", "sidecar": "166dc7ad205dfadb2b67bd09cb04ad7db8a1409960f584b5c7d7ea6da854f996", "alt": "On the left measured points of vapour against liquid, below the diagonal up to 0.58 and above it from 0.66. On the right the total pressure, which falls from 344 millimetres of mercury to 248 near 0.6 and climbs again to 293. Two dotted lines at 0.58 and 0.66 run through both pictures."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

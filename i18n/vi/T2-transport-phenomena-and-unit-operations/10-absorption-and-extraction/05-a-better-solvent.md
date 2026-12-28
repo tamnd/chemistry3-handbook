@@ -6,12 +6,12 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Lượng dung môi ít nhất treo vào một con số, là $K$. Vậy cách tốt nhất để tiết kiệm dung môi không phải là một cái tháp tốt hơn. Đó là một dung môi tốt hơn.
+Lượng dung môi ít nhất tuỳ vào đúng một con số, là $K$. Vậy cách tốt nhất để tiết kiệm dung môi không phải là một cái tháp tốt hơn. Đó là một dung môi tốt hơn.
 
 ## Nước cho một trang trại {#sec:abx-water-for-a-farm}
 
 ::: example ex:abx-biogas (Khí sinh học và nước)
-Khí sinh học có 40 phần trăm carbon dioxide và 60 phần trăm methane. Nó phải ra với 2 phần trăm. Một mét khối khí ấy cần bao nhiêu nước, ở 25 °C và 10 bar?
+Khí sinh học có 40 phần trăm carbon dioxide và 60 phần trăm methane. Khi đi ra, nó chỉ được còn 2 phần trăm carbon dioxide. Một mét khối khí ấy cần bao nhiêu nước, ở 25 °C và 10 bar?
 
 *Cân bằng.* Ở 25 °C và 1 bar, cứ mỗi pascal thì nước giữ $3{,}4\times10^{-4}$ mol/m³ carbon dioxide [@sander2023]. Một mét khối nước có 55 300 mol. Vậy
 $$ K = \frac{\qty{5.53e4}{}}{\qty{3.4e-4}{}\times10^{5}} = 1630 $$
@@ -19,14 +19,14 @@ $$ K = \frac{\qty{5.53e4}{}}{\qty{3.4e-4}{}\times10^{5}} = 1630 $$
 
 *Cái gì phải đi sang.* Hãy tính cho mỗi mol methane, vì trên đường đi khí mất khá nhiều. Khi ấy 0,667 mol carbon dioxide đi vào và 0,0204 mol được ở lại. Vậy 0,646 mol đi vào nước.
 
-*Lượng nước ít nhất.* Tốt nhất là nước ở đáy đồng ý với 40 phần trăm: $x = 0{,}40/163 = 0{,}00245$. Với 0,646 mol, cần $0{,}646/0{,}00246 = 262$ mol nước. (Số 0,00246 là tỉ số $X$, @eq:abx-ratios.)
+*Lượng nước ít nhất.* Nhiều nhất là nước ở đáy cân bằng với khí 40 phần trăm: $x = 0{,}40/163 = 0{,}00245$. Với 0,646 mol, cần $0{,}646/0{,}00246 = 262$ mol nước. (Số 0,00246 là tỉ số $X$, @eq:abx-ratios.)
 
 *Ra lít.* Một mét khối khí sinh học, tính ở 0 °C và 1 bar, có 44 mol, trong đó 26,4 mol là methane. Vậy nước là $262\times26{,}4 = 6900$ mol, tức 125 L.
 
 *Nhìn lại.* Ở 1 bar thì sẽ là 1250 L, hơn một mét khối nước cho một mét khối khí. Vì thế những nhà máy như vậy làm việc dưới áp suất. Họ còn làm lạnh nước, thường là dưới 10 °C [@wikipediabiogas2026]. Ở 10 °C, lượng ít nhất giảm từ 125 xuống 83 L.
 :::
 
-Nước còn lấy theo một ít methane, vài phần trăm của nó. Đó là tiền mất đi, và methane trong không khí làm khí hậu nóng lên. Vì thế phải chấm điểm một phép rửa bằng hai con số: nó lấy được gì, và nó lấy *nhầm* cái gì.
+Nước còn lấy theo một ít methane, vài phần trăm lượng methane đi vào. Đó là tiền mất đi, và methane trong không khí làm khí hậu nóng lên. Vì thế phải chấm điểm một phép rửa bằng hai con số: nó lấy được gì, và nó lấy *nhầm* cái gì.
 
 ## Một dung môi biết phản ứng {#sec:abx-amines}
 
@@ -62,7 +62,7 @@ Không có nó, mỗi kilôgam dung môi phải được đun nóng thêm 80 K, 
 
 ## Chất lỏng thay cho chất khí {#sec:abx-liquid}
 
-Bây giờ hãy để cả *nguyên liệu* cũng là chất lỏng. Một acid tan loãng trong nước, và bạn muốn lấy nó ra. Đun cho bay hết nước thì tốn rất nhiều nhiệt. Vậy hãy đưa vào một chất lỏng thứ hai, không trộn với nước và giữ acid tốt hơn. Đó là phép chiết (@def:dis-extraction), và mọi dụng cụ của chương này đều dùng được.
+Bây giờ hãy để cả *nguyên liệu* cũng là chất lỏng. Một acid tan loãng trong nước, và bạn muốn lấy nó ra. Đun cho bay hết nước thì tốn rất nhiều nhiệt. Vậy hãy đưa vào một chất lỏng thứ hai, không trộn lẫn với nước và giữ acid tốt hơn. Đó là phép chiết (@def:dis-extraction), và mọi công cụ của chương này đều dùng được.
 
 ::: figure fig:abx-acid-in-two-liquids {fig=t2-10-acid-in-two-liquids width=1}
 Một acid giữa nước và một chất lỏng thứ hai, sau khi lắc và để lắng. Tỉ số là 2, và hai thể tích bằng nhau. Vì thế trong 30 phân tử có 20 ở trên và 10 ở dưới. Đếm bằng tay.
@@ -112,7 +112,7 @@ Khí và nước tự chia tay nhau trong chốc lát. Hai chất lỏng thì kh
 Ba bậc đứng thành hàng, mỗi bậc có một bình trộn và một bình lắng. Trong bình trộn, hai chất lỏng đi đến chỗ đồng ý. Trong bình lắng, chúng chia tay. Nước đi sang phải và dung môi đi sang trái.
 :::
 
-Bình trộn nên khuấy mạnh đến đâu? Giọt nhỏ có nhiều bề mặt, và acid đi sang nhanh. Nhưng giọt nhỏ cũng nổi lên chậm. Theo @eq:vsc-settling, tốc độ đi theo *bình phương* của bề ngang. Hãy lấy dầu trong nước, với khối lượng riêng chênh nhau 200 kg/m³. Giọt 0,1 mm nổi lên 10 cm trong 1,5 phút. Giọt 10 µm mất 2,5 giờ, và giọt 1 µm mất mười ngày.
+Bình trộn nên khuấy mạnh đến đâu? Giọt nhỏ có nhiều bề mặt, và acid đi sang nhanh. Nhưng giọt nhỏ cũng nổi lên chậm. Theo @eq:vsc-settling, tốc độ tỉ lệ với *bình phương* của bề ngang. Hãy lấy dầu trong nước, với khối lượng riêng chênh nhau 200 kg/m³. Giọt 0,1 mm nổi lên 10 cm trong 1,5 phút. Giọt 10 µm mất 2,5 giờ, và giọt 1 µm mất mười ngày.
 
 ::: figure fig:abx-drops-too-small {fig=t2-10-drops-too-small width=1}
 Cùng hai chất lỏng ấy, sau khi khuấy nhẹ và sau khi khuấy quá mạnh. Bên trái, các giọt đã nhập lại và có hai lớp. Bên phải, các giọt nhỏ đến nỗi chúng lơ lửng trong nước.

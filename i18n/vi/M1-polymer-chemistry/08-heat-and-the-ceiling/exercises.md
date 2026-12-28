@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một cái bảng. Ba sao có thể mất cả một buổi tối, và bài nào trong số đó cũng có một gợi ý ở phần lời giải. Hãy đoán câu trả lời trước khi tính, và viết điều đoán ra. Các monomer không có tên là do chúng tôi bịa ra, và các con số của chúng cũng thế. Tất cả những việc này đều diễn ra trên giấy.
+Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một cái bảng. Ba sao có thể mất cả một buổi tối, và bài nào trong số đó cũng có một gợi ý ở phần lời giải. Hãy đoán câu trả lời trước khi tính, và viết điều đoán ra. Các monomer không có tên là do chúng tôi đặt ra, và các con số của chúng cũng thế. Tất cả những việc này đều diễn ra trên giấy.
 
 ## Những bước đầu tiên
 
@@ -33,7 +33,7 @@ Một chiếc cốc polystyrene nặng 5 g. Giả sử mạch nào trong đó c�
 ## Hai ý cùng một lúc
 
 ::: exercise exr:cei-line-of-five {level=2 kind=data}
-Có người đã giữ các mạch đang sống của một monomer mới ở năm nhiệt độ và đo lượng monomer còn lại. Các con số là bịa ra:
+Có người đã giữ các mạch đang sống của một monomer mới ở năm nhiệt độ và đo lượng monomer còn lại. Các con số do chúng tôi đặt ra:
 
 | Nhiệt độ, °C | 40 | 60 | 80 | 100 | 120 |
 | ------------ | ----- | ----- | ----- | ----- | ----- |
@@ -43,7 +43,7 @@ Có người đã giữ các mạch đang sống của một monomer mới ở n
 :::
 
 ::: figure fig:cei-problem-line {fig=m1-08-problem-line-of-a-new-monomer width=1}
-Cho @exr:cei-line-of-five. Logarit của monomer tự do tính bằng mol/L theo 1000 chia cho nhiệt độ tính bằng kelvin. Dữ liệu bịa ra.
+Cho @exr:cei-line-of-five. Logarit của monomer tự do tính bằng mol/L theo 1000 chia cho nhiệt độ tính bằng kelvin. Dữ liệu do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:cei-three-tubes {level=2 kind=context views=true}
@@ -77,7 +77,7 @@ Cho @exr:cei-judge-three-drawings. Hình nào cũng bắt đầu với năm mạ
 ## Cho một buổi tối dài
 
 ::: exercise exr:cei-two-rates {level=3 kind=derivation}
-Hãy cho cả hai hằng số tốc độ dạng của Arrhenius, $k_\mathrm{p} = A_\mathrm{p}\,\mathrm{e}^{-E_\mathrm{p}/RT}$ và $k_\mathrm{dp} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/RT}$. Hãy suy ra nhiệt độ trần từ @eq:cei-balance. So sánh nó với @eq:cei-ceiling và nói $\Delta H$ và $\Delta S$ là gì theo bốn hằng số ấy. Rồi đặt vào những con số bịa ra: $E_\mathrm{p} = 30$ và $E_\mathrm{dp} = 100$ kJ/mol, $A_\mathrm{p} = 1{,}0 \times 10^7$ L/(mol s), $A_\mathrm{dp} = 2{,}4 \times 10^{13}$ 1/s, và 1 mol/L monomer. Ở trần, một đầu mạch mất đơn vị thường xuyên đến đâu, và ở 25 °C thì thường xuyên đến đâu?
+Hãy cho cả hai hằng số tốc độ dạng của Arrhenius, $k_\mathrm{p} = A_\mathrm{p}\,\mathrm{e}^{-E_\mathrm{p}/RT}$ và $k_\mathrm{dp} = A_\mathrm{dp}\,\mathrm{e}^{-E_\mathrm{dp}/RT}$. Hãy suy ra nhiệt độ trần từ @eq:cei-balance. So sánh nó với @eq:cei-ceiling và nói $\Delta H$ và $\Delta S$ là gì theo bốn hằng số ấy. Rồi đặt vào những con số do chúng tôi đặt ra: $E_\mathrm{p} = 30$ và $E_\mathrm{dp} = 100$ kJ/mol, $A_\mathrm{p} = 1{,}0 \times 10^7$ L/(mol s), $A_\mathrm{dp} = 2{,}4 \times 10^{13}$ 1/s, và 1 mol/L monomer. Ở trần, một đầu mạch mất đơn vị thường xuyên đến đâu, và ở 25 °C thì thường xuyên đến đâu?
 :::
 
 ::: exercise exr:cei-error-of-a-ceiling {level=3 kind=computation}

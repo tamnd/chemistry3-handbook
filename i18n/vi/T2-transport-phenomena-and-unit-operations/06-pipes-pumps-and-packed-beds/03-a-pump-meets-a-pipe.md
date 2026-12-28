@@ -23,7 +23,7 @@ Loại bơm thông dụng nhất là một bánh xe quay trong một cái vỏ (
 :::
 
 ::: figure fig:pum-pump-curve-measured {fig=t2-06-pump-curve-measured width=1}
-Một cái bơm, đo trong một phòng thí nghiệm ở Surat, Ấn Độ [@baloni2025]. Cột áp, hiệu suất và công suất theo lưu lượng, mỗi đại lượng tính theo phần của giá trị ở điểm tốt nhất. Chúng tôi đọc các điểm từ hình in, nên mỗi điểm có thể sai vài phần trăm.
+Một cái bơm, đo trong một phòng thí nghiệm ở Surat, Ấn Độ [@baloni2025]. Cột áp, hiệu suất và công suất theo lưu lượng, mỗi đại lượng chia cho giá trị của nó ở điểm tốt nhất. Chúng tôi đọc các điểm từ hình in, nên mỗi điểm có thể sai vài phần trăm.
 :::
 
 @fig:pum-pump-curve-measured là một đường như thế. Khi van đóng, bơm cho cột áp lớn nhất, gấp 1,3 lần cột áp ở điểm tốt nhất. Rồi đường cong đi xuống, lúc đầu chậm, sau đó nhanh. Hiệu suất là phần công suất trở thành áp suất của nước. Nó lên đến 66 % rồi lại giảm. Một cái bơm chạy xa điểm tốt nhất của nó là một cái lò sưởi có bánh xe. Ngay cả khi lưu lượng chỉ còn một phần mười, cái bơm này vẫn ăn một nửa công suất.
@@ -34,13 +34,13 @@ Cái ống cũng có đường cong của nó. Nước phải lên độ cao $z$
 $$ H = z + C\,\dot V^2 . $$ {#eq:pum-system}
 Con số $C$ gom cả chiều dài, bề ngang, độ nhám, khuỷu và van. Khép van lại một chút thì $C$ lớn lên.
 
-Bơm *mời* một cột áp giảm theo lưu lượng. Ống đòi một cột áp tăng theo lưu lượng. Khi dòng chảy đều, hai bên phải bằng nhau, nên chỉ có điểm cắt của hai đường cong là đứng được lâu dài (@fig:pum-two-curves-agree).
+Bơm *cấp* một cột áp giảm theo lưu lượng. Ống đòi một cột áp tăng theo lưu lượng. Khi dòng chảy đều, hai bên phải bằng nhau, nên chỉ có điểm cắt của hai đường cong là đứng được lâu dài (@fig:pum-two-curves-agree).
 
 ::: figure fig:pum-two-curves-agree {fig=t2-06-two-curves-agree width=1 interactive=pum-two-curves-agree}
 Đường đi xuống là bơm, đường đi lên là ống. Chúng đồng ý với nhau ở một điểm. Các con số là số tròn của chúng tôi. Trên màn hình, bạn chỉnh độ cao của bể và cái van, và điểm ấy đi theo.
 :::
 
-Nếu có lúc lưu lượng hơi lớn quá thì sao? Khi ấy ống đòi nhiều hơn bơm mời. Nước chậm lại cho đến khi hai bên lại đồng ý. Nếu lưu lượng nhỏ quá, bơm mời nhiều hơn ống đòi, và nước nhanh lên. Vậy điểm ấy tự giữ lấy mình, như hòn bi trong lòng bát.
+Nếu có lúc lưu lượng hơi lớn quá thì sao? Khi ấy ống đòi nhiều hơn mức bơm cấp. Nước chậm lại cho đến khi hai bên lại đồng ý. Nếu lưu lượng nhỏ quá, bơm cấp nhiều hơn mức ống đòi, và nước nhanh lên. Vậy điểm ấy tự giữ lấy mình, như hòn bi trong lòng bát.
 
 ::: example ex:pum-duty (Lưu lượng nào sẽ chảy ra?)
 Một cái bơm cho $H_\mathrm{p} = 32 - 0{,}08\,\dot V^2$, tính bằng mét khi $\dot V$ tính bằng m³/h. Bể ở cao hơn 12 m, và ống đòi $H = 12 + 0{,}12\,\dot V^2$.
@@ -66,9 +66,9 @@ Dùng cho câu hỏi thứ hai bên dưới. Bể ở trên đầy dần, và m�
 
 Bây giờ ngôi nhà chỉ cần 6,3 m³/h. Có hai cách. Cách thứ nhất là vặn van cho đến khi lưu lượng vừa đúng. Cách thứ hai là cho bánh xe quay chậm lại.
 
-Van thì nhanh và rẻ. Nó làm đường cong của ống dốc hơn. Ở 6,3 m³/h, bơm mời 28,8 m, nhiều hơn lúc trước. Ống không có van thì chỉ đòi 16,8 m. Khoảng chênh 12 m bị vứt đi trong van. Đó là 42 % những gì bơm đã cho.
+Van thì nhanh và rẻ. Nó làm đường cong của ống dốc hơn. Ở 6,3 m³/h, bơm cấp 28,8 m, nhiều hơn lúc trước. Ống không có van thì chỉ đòi 16,8 m. Khoảng chênh 12 m bị vứt đi trong van. Đó là 42 % những gì bơm đã cho.
 
-Bánh xe quay chậm hơn thì sao? Nếu nó quay với một phần $n$ tốc độ cũ thì mọi tốc độ bên trong cũng còn một phần $n$. Vậy lưu lượng ở cùng góc của cánh tỉ lệ với $n$, cột áp tỉ lệ với bình phương của tốc độ, tức là $n^2$, còn công suất, bằng lưu lượng nhân cột áp, tỉ lệ với $n^3$. Đó là các *định luật đồng dạng* của bơm [@wikipediaaffinity2026]. Chúng là một mô hình coi hiệu suất không đổi, và khi thay đổi vừa phải thì điều này gần đúng. Ở Surat, hiệu suất tốt nhất là 66 % khi quay hết tốc độ và 64 % khi quay một nửa tốc độ [@baloni2025].
+Bánh xe quay chậm hơn thì sao? Nếu tốc độ quay chỉ còn $n$ lần tốc độ cũ thì mọi tốc độ bên trong cũng chỉ còn $n$ lần. Vậy lưu lượng ở cùng góc của cánh tỉ lệ với $n$, cột áp tỉ lệ với bình phương của tốc độ, tức là $n^2$, còn công suất, bằng lưu lượng nhân cột áp, tỉ lệ với $n^3$. Đó là các *định luật đồng dạng* của bơm [@wikipediaaffinity2026]. Chúng là một mô hình coi hiệu suất không đổi, và khi thay đổi vừa phải thì điều này gần đúng. Ở Surat, hiệu suất tốt nhất là 66 % khi quay hết tốc độ và 64 % khi quay một nửa tốc độ [@baloni2025].
 
 ::: figure fig:pum-valve-or-slower {fig=t2-06-valve-or-slower width=1}
 Cùng 6,3 m³/h theo hai cách. Bên trái, người ta vặn van, và phần gạch chéo là công suất mà van vứt đi. Bên phải, bánh xe quay với 79 % tốc độ, và không có gì bị vứt đi.

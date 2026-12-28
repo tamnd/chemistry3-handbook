@@ -85,4 +85,4 @@ Có một điều giấu trong cột đầu tiên. Trong không khí, hơn một
 
 ## Thay đổi một điều {#sec:cnv-lab-change}
 
-Hãy làm lại lần thứ ba, và để một người nữa khuấy chậm nước trong *cốc* suốt thời gian ấy. Hãy nói trước bạn chờ đợi điều gì. Theo bảng, bây giờ trở lực lớn nhất nằm ở phía trong, nên lần khuấy này phải giúp được nhiều hơn lần trước.
+Hãy làm lại lần thứ ba, và để một người nữa khuấy chậm nước trong *cốc* suốt thời gian ấy. Hãy nói trước bạn dự đoán điều gì. Theo bảng, bây giờ trở lực lớn nhất nằm ở phía trong, nên lần khuấy này phải giúp được nhiều hơn lần trước.

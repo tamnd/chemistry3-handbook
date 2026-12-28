@@ -1,0 +1,54 @@
+# T6, chapter 11. The bed for a conversion of 0.8 with the model grain (k = 1.0 1/s, D = 1.0e-9 m2/s in its pores) in a gas at 0.5 m/s with 1.2 kg/m3 and
+# 1.8e-5 Pa s. The still picture is figs/T6/t6-11-the-dilemma-of-size.py.
+inputs:
+  - key: width
+    label: {en: "Width of the grain, mm", vi: "Bề rộng của hạt, mm"}
+    min: 0.2
+    max: 8
+    step: 0.1
+    start: 3
+  - key: gap
+    label: {en: "Empty part of the bed, of each 100", vi: "Phần rỗng của lớp hạt, trên mỗi 100"}
+    min: 32
+    max: 60
+    step: 1
+    start: 40
+readout:
+  - key: length
+    label: {en: "Length of the bed", vi: "Chiều dài lớp hạt"}
+    unit: "m"
+    digits: 1
+  - key: loss
+    label: {en: "Loss of pressure", vi: "Áp suất mất đi"}
+    unit: "kPa"
+    digits: 0
+  - key: works
+    label: {en: "Share of the grain that works", vi: "Phần của hạt làm việc"}
+    unit: "%"
+    digits: 1
+say:
+  fine:
+    en: "The bed is short, and the loss is high. Each step to a finer grain costs more than the step before."
+    vi: "Lớp hạt ngắn mà áp suất mất nhiều. Mỗi bước sang hạt nhỏ hơn lại tốn hơn bước trước."
+  between:
+    en: "Here a choice is possible: some more metres for some less pressure."
+    vi: "Ở đây còn lựa chọn được: thêm vài mét để bớt chút áp suất."
+  coarse:
+    en: "The loss hardly falls any more, and the bed only gets longer. A wider gap helps, a wider grain does not."
+    vi: "Áp suất mất đi hầu như không giảm nữa, còn lớp hạt cứ dài thêm. Khe rộng hơn thì có ích, hạt to hơn thì không."
+# A second calculation: the level in the sphere added up over its shells, and the loss from a friction factor.
+checks:
+  - in: {width: 0.2, gap: 40}
+    out: {length: 2.056771692292, loss: 441.0811168235, works: 65.20890312659, say: fine}
+  - in: {width: 1, gap: 40}
+    out: {length: 7.545985523211, loss: 94.44272506394, works: 17.77366596101, say: fine}
+  - in: {width: 3, gap: 40}
+    out: {length: 21.66290052557, loss: 53.81876849321, works: 6.191221987003, say: between}
+  - in: {width: 6, gap: 40}
+    out: {length: 42.8642417463, loss: 44.20374930087, works: 3.128944326835, say: coarse}
+  - in: {width: 8, gap: 40}
+    out: {length: 57.00051257347, loss: 41.83191913961, works: 2.352958245126, say: coarse}
+  - in: {width: 1, gap: 55}
+    out: {length: 10.06131403095, loss: 30.81891608127, works: 17.77366596101, say: between}
+  - in: {width: 3, gap: 36}
+    out: {length: 20.30896924272, loss: 75.49699128639, works: 6.191221987003, say: between}

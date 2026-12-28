@@ -1,0 +1,49 @@
+# M2, Chapter 13. One crystal ABX3, and the corner of the cell moves from a B ion to an A ion. The still picture is figs/M2/m2-13-frames.py.
+# The checks: an ion on a face counts one half, on an edge one quarter, at a corner one eighth. The sums are 1, 1 and 3 for each place of the box (computed by hand).
+uses: space
+inputs:
+  - key: move
+    label: {en: "Corner of the cell: 0 on B, 1 on A", vi: "Đỉnh của ô: 0 ở B, 1 ở A"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: a
+    label: {en: "A ions in the cell", vi: "Số ion A trong ô"}
+    digits: 0
+  - key: b
+    label: {en: "B ions in the cell", vi: "Số ion B trong ô"}
+    digits: 0
+  - key: x
+    label: {en: "X ions in the cell", vi: "Số ion X trong ô"}
+    digits: 0
+say:
+  small:
+    en: "B sits at the corners, X on the edges and the large A in the middle."
+    vi: "B nằm ở các đỉnh, X trên các cạnh và ion A lớn ở chính giữa."
+  large:
+    en: "Now A sits at the corners, X in the faces and the small B in the middle. No ion has moved."
+    vi: "Bây giờ A nằm ở các đỉnh, X ở tâm các mặt và ion B nhỏ ở chính giữa. Không ion nào di chuyển."
+  between:
+    en: "The box is on its way. The ions stay, and the count is the same all the time."
+    vi: "Hộp đang di chuyển. Các ion đứng yên, và số đếm luôn không đổi."
+checks:
+  - in: {move: 0, turn: 20, tilt: 15}
+    out: {a: 1, b: 1, x: 3, say: small}
+  - in: {move: 1, turn: 20, tilt: 15}
+    out: {a: 1, b: 1, x: 3, say: large}
+  - in: {move: 0.4, turn: 0, tilt: 0}
+    out: {a: 1, b: 1, x: 3, say: between}

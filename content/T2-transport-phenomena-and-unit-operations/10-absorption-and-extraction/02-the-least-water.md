@@ -25,7 +25,7 @@ $$ \left(\frac{\dot n_\mathrm{L}}{\dot n_\mathrm{G}}\right)_\mathrm{min} = \frac
 3. Put the largest $x_\mathrm{out}$ into the balance and divide. Less liquid would have to hold more than it can.
 :::
 
-This is the same edge as the least reflux in Chapter 8. There a line that touched meant a tower without an end, and here it does too. Take care of one word in the theorem: the curve has to be straight. If it bends, the line can touch it in the middle of the tower, and you have to look at the picture.
+This is the same edge as the least reflux in Chapter 9. There a line that touched meant a tower without an end, and here it does too. Take care of one word in the theorem: the curve has to be straight. If it bends, the line can touch it in the middle of the tower, and you have to look at the picture.
 
 ## Count the stages {#sec:abx-stages}
 

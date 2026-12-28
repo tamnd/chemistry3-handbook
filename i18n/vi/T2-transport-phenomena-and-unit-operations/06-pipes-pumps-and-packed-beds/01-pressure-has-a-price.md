@@ -36,11 +36,11 @@ $$ \frac{p_1}{\rho g} + z_1 + \frac{\bar u_1^2}{2g} + H_\mathrm{p} = \frac{p_2}{
 
 ::: derivation der:pum-balance (Những số mét ấy từ đâu ra) {lean="none: bản tính công cho một kilôgam"}
 1. Lấy một kilôgam chất lỏng. Thể tích của nó là $1/\rho$, và thể tích này không đổi.
-2. Ở chỗ 1, chất lỏng phía sau đẩy nó vào. Công này bằng áp suất nhân thể tích, $p_1/\rho$. Ở chỗ 2, nó đẩy chất lỏng phía trước và cho đi công $p_2/\rho$.
+2. Ở chỗ 1, chất lỏng phía sau đẩy nó vào. Công này bằng áp suất nhân thể tích, $p_1/\rho$. Ở chỗ 2, nó đẩy chất lỏng phía trước và tốn công $p_2/\rho$.
 3. Giữa hai chỗ, nó leo lên $z_2 - z_1$. Việc này tốn $g(z_2 - z_1)$.
 4. Động năng của nó tăng thêm $(\bar u_2^2 - \bar u_1^2)/2$. (Trong dòng chảy rối, mọi phần của chất lỏng đều đi gần với tốc độ trung bình, nên ở đây ta được phép viết tốc độ trung bình.)
 5. Bơm đưa vào công $w_\mathrm{p}$. Các lớp và các xoáy cọ vào nhau, biến công $w_\mathrm{f}$ thành nhiệt.
-6. Cái gì vào thì phải ra: $p_1/\rho + gz_1 + \bar u_1^2/2 + w_\mathrm{p} = p_2/\rho + gz_2 + \bar u_2^2/2 + w_\mathrm{f}$. Chia mỗi số hạng cho $g$. Công của một kilôgam chia cho $g$ là một độ cao.
+6. Cái gì vào thì phải ra: $p_1/\rho + gz_1 + \bar u_1^2/2 + w_\mathrm{p} = p_2/\rho + gz_2 + \bar u_2^2/2 + w_\mathrm{f}$. Chia mỗi số hạng cho $g$. Công tính cho một kilôgam, đem chia cho $g$, là một độ cao.
 :::
 
 Đây là một định luật, vì nó chính là bản tính năng lượng của Tập T1, với phần nhiệt gom vào một số hạng. Tất cả những gì ta chưa biết đều nằm trong $H_\mathrm{f}$. Phần còn lại của chương đi săn con số duy nhất này.

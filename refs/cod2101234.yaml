@@ -1,0 +1,11 @@
+key: cod2101234
+type: web
+title: "Crystallography Open Database, entry 2101234: zirconia, cubic, with yttrium"
+publisher: Crystallography Open Database
+year: 1994
+url: https://www.crystallography.net/cod/2101234.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 5.14335 Å. The entry takes it from M. Yashima and others, Acta Crystallographica B 50, 1994, pages 663 to 672, a paper on zirconia with yttrium. The numbers were read in the answer of the search page of the database."
+uses:
+  M2/14: "The cell of the cubic form of zirconia, kept by yttrium."

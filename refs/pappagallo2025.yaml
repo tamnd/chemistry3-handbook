@@ -1,0 +1,16 @@
+key: pappagallo2025
+type: article
+authors: [Mauro Andrea Pappagallo, Tilman J. Schildhauer, Oliver Kröcher, Emanuele Moioli]
+title: "Modeling of the Performance Loss due to Catalyst Deactivation in Fixed- and Fluidized-Bed Reactors"
+journal: "Industrial & Engineering Chemistry Research"
+year: 2025
+volume: 64
+issue: 36
+pages: 17529-17542
+doi: 10.1021/acs.iecr.5c02248
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12426883/
+accessed: 2026-12-28
+open: true
+note: "Read as the text of Europe PMC, licence CC BY 4.0. The study is a computation, not a measurement."
+uses:
+  T6/11: "One dying catalyst in a bed at rest and in a flying bed: the temperatures along the bed and the hours that each lasts."
