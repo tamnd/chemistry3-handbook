@@ -193,7 +193,7 @@ Multiply the number of spores in a year by the share that is left. The result is
 :::
 
 ::: answer exr:hur-no-promise
-$10^8 \times 10^{-12} = 10^{-4}$ spores in a year, or one in 10 000 years. The sum leaves out leaks and cans that were not heated as planned.
+$10^8 \times 10^{-12} = 10^{-4}$ spores in a year, or one in 10,000 years. The sum leaves out leaks and cans that were not heated as planned.
 :::
 
 ::: solution exr:hur-no-promise

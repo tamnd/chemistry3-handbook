@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-13-lab-one-bad-grain from figs/E3/e3-13-grains.py, function sheet; fig:enm-lab-sheet -->
-<metadata id="m3-figure">{"name": "e3-13-lab-one-bad-grain", "source": "figs/E3/e3-13-grains.py", "function": "sheet", "labels": ["fig:enm-lab-sheet"], "sha256": "92ac83709d164ce05652c216e738a50035a79142e2d5289d13cb743d0d6fe8de", "kind": "drawing", "alt": "A sheet of 1000 squares in 20 rows of 50. The 60 grains of the first three samples are marked in three colours and with the numbers of the samples in the legend. Nearly all squares stay empty. The bad grains are not marked."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-lab-one-bad-grain", "source": "figs/E3/e3-13-grains.py", "function": "sheet", "labels": ["fig:enm-lab-sheet"], "sha256": "62e735992329b4221f2b5c612dcbde866eae4440c545d40d210ba2a3767964b2", "kind": "drawing", "alt": "A sheet of 1000 squares in 20 rows of 50. The 60 grains of the first three samples are marked in three colours and with the numbers of the samples in the legend. Nearly all squares stay empty. The bad grains are not marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
