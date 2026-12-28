@@ -38,7 +38,7 @@ In a tumour not every cell carries the address. Are those without it safe? Not a
 A lump of 0.4 mm, cut through. Seven of ten cells carry the address. Sixty atoms of lutetium-177 have decayed in them. The red cell has no address, and four electrons passed it all the same. Simulated in a flat picture, with straight ways of 0.28 mm. Real ways are crooked.
 :::
 
-An electron that crosses 14 cells does not ask which of them has the protein. So a cell can be hit from its neighbours. This is an advantage of the electron over the alpha particle in a large lump. In a small one it is a loss. Look at the edge of @fig:pet-many-hits: many ways end outside of the lump, where they do no good and may do harm.
+The cells in this lump are 0.02 mm wide, so the mean electron crosses 14 of them. It does not ask which of them has the protein. So a cell can be hit from its neighbours. This is an advantage of the electron over the alpha particle in a large lump. In a small one it is a loss. Look at the edge of @fig:pet-many-hits: many ways end outside of the lump, where they do no good and may do harm.
 
 So the way of the ray should fit the size of the target. For one cell in the blood the way of an electron is far too long. For a lump of a centimetre the way of an alpha particle is short, and each cell needs its own hit.
 
