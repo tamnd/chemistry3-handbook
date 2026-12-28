@@ -1,0 +1,11 @@
+key: cccbdbammonia2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for ammonia"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: "https://cccbdb.nist.gov/exp2x.asp?casno=7664417&charge=0"
+accessed: 2026-12-28
+open: true
+note: "The measured length of the bond, 101.2 pm, and the angle, 106.67 degrees, both with the source 1966Herzberg, which was not opened."
+uses:
+  Q2/03: "The angle between two bonds of ammonia."
