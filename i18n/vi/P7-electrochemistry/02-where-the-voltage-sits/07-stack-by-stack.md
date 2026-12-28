@@ -1,7 +1,7 @@
 ---
 title: Từng cặp một
 source: content/P7-electrochemistry/02-where-the-voltage-sits/07-stack-by-stack.md
-source_hash: 9c26bee6
+source_hash: caec2546
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hầu hết mọi người nghĩ rằng hai con số sẽ tăng như nhau. Hãy 
 
 Còn con số thứ ba mà bạn nên đoán trước khi đọc. Giữa hai cặp, một lá kẽm nằm ngay trên một lá đồng. Volta coi chỗ này là nguồn. Nếu bạn chạm cả hai lá ở đó, đồng hồ sẽ chỉ bao nhiêu? ______
 
-::: lab lab:sit-stack-by-stack (Từng cặp một) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, copper-strip 4 pieces, zinc-strip 4 pieces, resistor 1 piece, coffee-filter 2 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:sit-stack-by-stack (Từng cặp một) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, copper-strip 4 pieces, zinc-strip 4 pieces, resistor 1 piece, coffee-filter 2 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 Bạn xếp kẽm, giấy ướt và đồng chồng lên nhau, nhiều nhất là bốn cặp. Cả bài mất khoảng một giờ. Hãy đọc hết khung an toàn trước khi chạm vào các lá kim loại.
 

@@ -1,7 +1,7 @@
 ---
 title: Một con số từ viên pin
 source: content/P1-general-chemistry-the-structure-of-matter/02-counting-by-weighing/08-a-number-from-a-battery.md
-source_hash: 2a790d17
+source_hash: 423c951e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong một mol có bao nhiêu phân tử? Một viên pin, một đồng hồ �
 
 Hãy viết dự đoán trước khi bắt đầu: ở 60 mA, trong ống có 4,8 mL khí sau ______ phút, vì ______.
 
-::: lab lab:mol-battery (Electron vào, phân tử ra) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:mol-battery (Electron vào, phân tử ra) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 Bạn cho hydrogen vào đầy một cái ống, hai lần. Hãy đọc khung an toàn đến hết trước khi lấy pin ra khỏi hộp.
 

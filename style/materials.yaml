@@ -1107,3 +1107,44 @@ clean-packs:
   buy: {en: "none: the packs of the home", vi: "không mua: bao bì có sẵn trong nhà"}
   disposal: {en: "the collections for paper, plastic and glass on the same day", vi: "bỏ vào nơi thu gom giấy, nhựa và thuỷ tinh ngay trong ngày"}
   note: "The packs of one week, 40 at most. Of food and paper goods only, washed and dry, for weighing. Metal, sharp edges, broken glass, spray cans and packs of cleaning products, medicines, paints and garden products stay out and are only counted. An adult puts whole glass on the scale. No plastic bag lies within reach of a small child, because a bag over the face stops the breath. Nobody cuts, presses or opens a pack for the lab."
+
+# Four things of many labs: a meter, a tray, scissors and tape (safety reading of the lab list of M2, #2788). The words of the last three are the long name on purpose: a tray, scissors or tape that a text only speaks of stands in more than a hundred labs, and those labs stay as they are.
+
+multimeter:
+  name: {en: "multimeter for direct voltage and resistance", vi: "đồng hồ vạn năng để đo điện áp một chiều và điện trở"}
+  words: {en: ["multimeter", "multimeters"], vi: ["đồng hồ vạn năng"]}
+  kit: electric
+  limits:
+    high: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for electronic parts or for tools", vi: "cửa hàng linh kiện điện tử hoặc cửa hàng dụng cụ"}
+  disposal: {en: "keep it for the next lab; its batteries go to the collection of old batteries", vi: "giữ lại cho lần sau; pin cũ đem đến điểm thu gom pin"}
+  note: "Only on parts that have no mains voltage: a battery of the kit up to 9 V, or paper and a resistor with no battery at all. The range is direct voltage up to 20 V, or resistance. Never the range for current, because the meter is then like a bare wire. Never a wall socket, a cable, a lamp or a device of the house, never the battery of a phone, a lithium cell or a car battery, and never on the skin. The lid of its own battery is closed with a screw. A meter with a cracked case, or with a cable that shows metal, is not used. The tips are pointed. An adult puts it away after the lab."
+tray:
+  name: {en: "flat tray with an edge", vi: "khay phẳng có thành"}
+  words: {en: ["flat tray with an edge", "flat trays with an edge"], vi: ["khay phẳng có thành"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 1 piece}
+  buy: {en: "a shop for kitchen things", vi: "cửa hàng đồ nhà bếp"}
+  disposal: {en: "wash it and keep it for the next lab, not for food", vi: "rửa sạch rồi giữ lại cho lần sau, không dùng cho đồ ăn nữa"}
+  note: "Of plastic or metal, never of glass, with an edge of 2 cm or more. It stands flat on a table. After a lab it does not go back to food."
+scissors:
+  name: {en: "scissors with blunt ends", vi: "kéo đầu tù"}
+  words: {en: ["scissors with blunt ends"], vi: ["kéo đầu tù"]}
+  kit: models
+  limits:
+    elementary: {amount: 1 piece}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
+  note: "For paper, card, tape, string and foil only. They lie closed on the table when nobody cuts, and nobody walks with them open. An adult cuts for a child under six years and for everybody who asks."
+sticky-tape:
+  name: {en: "roll of sticky tape", vi: "cuộn băng dính"}
+  words: {en: ["roll of sticky tape", "rolls of sticky tape"], vi: ["cuộn băng dính"]}
+  kit: models
+  limits:
+    elementary: {amount: 1 piece}
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin, loose bits as well", vi: "thùng rác, cả những mẩu vụn"}
+  note: "One roll counts as one piece. Paper tape or clear tape from a shop for school things. Never on the skin, the hair or an animal, never around a battery, a plug or a cable, and it never closes a vessel. Loose bits go into the bin."

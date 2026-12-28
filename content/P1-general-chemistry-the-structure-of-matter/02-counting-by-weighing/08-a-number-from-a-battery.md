@@ -10,7 +10,7 @@ How many molecules are in one mole? A battery, a meter, a clock and a tube with 
 
 Write your prediction before you start: at 60 mA the tube has 4.8 mL of gas after ______ minutes, because ______.
 
-::: lab lab:mol-battery (Electrons in, molecules out) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:mol-battery (Electrons in, molecules out) {kind=home kit=kitchen,pharmacy,measuring,electric,models adult=true materials="water, washing-soda 25 g 5 %, battery-9-v 1 piece, pencil-lead 2 pieces, syringe 1 piece, clay 100 g, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You fill one tube with hydrogen, twice. Read the safety box to its end before you take the battery out of its box.
 

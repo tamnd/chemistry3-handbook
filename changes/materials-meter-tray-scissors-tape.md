@@ -1,0 +1,1 @@
+- Safety: the list of materials for home labs has four new rows with their limits: a multimeter for direct voltage and resistance, a flat tray with an edge, scissors with blunt ends, and a roll of sticky tape. Eight labs of P1, P2, P7 and Q1 now list the multimeter that they use.
