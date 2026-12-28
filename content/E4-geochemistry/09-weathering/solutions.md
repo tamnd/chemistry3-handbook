@@ -27,7 +27,7 @@ title: Answers
 
 ::: answer chk:wea-a-mountain-in-a-spring
 1. Spring 2. It has much silica, and it has more sodium than calcium. Spring 1 has much calcium and hydrogencarbonate and little silica, as a limestone gives.
-2. Half of the water went back into the air. All other dissolved substances then doubled, too, and you must divide by two before you ask the rock.
+2. Half of the water went back into the air. All other dissolved substances then doubled, too, and you must divide by two before you ask the rock. Or water from the deep, with more chloride, has mixed in.
 3. None (@eq:wea-anorthite). The spring would have much calcium, no sodium from the feldspar, and only the 39 µmol of silica from biotite and potassium feldspar.
 4. A water takes along what reacts quickly, and quartz is the slowest mineral of all.
 :::

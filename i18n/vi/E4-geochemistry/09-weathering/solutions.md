@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E4-geochemistry/09-weathering/solutions.md
-source_hash: d5b5701a
+source_hash: 71a9fd46
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ reviewed_by: ""
 ::: solution exr:wea-two-beaches
 *(a)* Olivine là một trong những khoáng vật ra đi đầu tiên. Trên một lục địa già, nó đã hết từ lâu, trên đường đi hoặc ngay trong đá.
 
-*(b)* Sóng hoặc một dòng suối phải mang hạt mới từ đá đến. Điều bạn thấy là thế cân bằng giữa đến và đi, như nước trong bồn tắm khi vòi mở và lỗ thoát cũng mở. (Biển không phải là chiếc cốc. Biển ít chua hơn, nên ở đó olivine tồn tại lâu hơn. Nhưng cũng không phải hàng thời đại.)
+*(b)* Sóng hoặc một dòng suối phải mang hạt mới từ đá đến. Điều bạn thấy là thế cân bằng giữa đến và đi, như nước trong bồn tắm khi vòi mở và lỗ thoát cũng mở. (Biển không phải là chiếc cốc. Biển ít chua hơn, nên ở đó olivine tồn tại lâu hơn. Nhưng cũng không phải mãi mãi.)
 
 *(c)* Không. Phong hoá không biến olivine thành thạch anh. Trong đá không có thạch anh thì trong cát của nó cũng không. Hòn đảo sẽ có đất sét và gỉ.
 :::
@@ -145,7 +145,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:wea-potassium-feldspar
-*(a)* Hai feldspar cho hai nhôm của đất sét. Hai kali ra đi, cùng với hai hydrogencarbonate. Sáu silicon trừ hai còn bốn silica. Hydrogen ở vế phải đòi 11 phân tử nước:
+*(a)* Hai feldspar cho hai nhôm của đất sét. Hai kali ra đi, cùng với hai hydrogencarbonate. Sáu silicon trừ hai còn bốn silica. Hydrogen ở vế phải cần 11 phân tử nước:
 $$ \ce{2 KAlSi3O8 + 2 CO2 + 11 H2O -> Al2Si2O5(OH)4 + 2 K+ + 2 HCO3- + 4 H4SiO4} . $$
 
 *(b)* Vế trái $16+4+11 = 31$, vế phải $9+6+16 = 31$.
@@ -168,7 +168,7 @@ $$ \ce{2 KAlSi3O8 + 2 CO2 + 11 H2O -> Al2Si2O5(OH)4 + 2 K+ + 2 HCO3- + 4 H4SiO4}
 
 *(c)* $(57\,400/8{,}314)\times(1/293{,}15-1/298{,}15) = 0{,}395$, và $\mathrm{e}^{0{,}395} = 1{,}48$. Trong định luật có $1/T$, và ở nhiệt độ cao hơn, năm độ làm $1/T$ thay đổi ít hơn.
 
-*(d)* Một đường cong lên mỗi lúc một dốc: 1 ở 10 °C, 1,5 ở 15, 2,3 ở 20, 3,4 ở 25.
+*(d)* Một đường cong lên mỗi lúc một dốc: 1 ở 10 °C; 1,5 ở 15; 2,3 ở 20; 3,4 ở 25.
 
 *(e)* Đỉnh đồi có thể nhận nhiều mưa hơn, hoặc có đá mới lộ ra, vì sườn dốc và đất cũ trượt đi. Khi ấy nó có thể phong hoá nhanh hơn dù lạnh hơn.
 :::
@@ -265,7 +265,7 @@ $$ \qty{0.30}{}+\qty{0.35}{}\times\qty{0.68}{}+\qty{0.25}{}\times\qty{0.46}{}+\q
 
 *(c)* $0{,}69/0{,}60 = \qty{1.1}{m}$.
 
-*(d)* Phần lớn người ta chờ một lớp mỏng. Vậy mà lớp đất dày bằng khối đá trước kia, hoặc hơn một chút. Phần mất đi, khoảng một phần ba chất rắn, nằm ở các lỗ rỗng. Vì thế granite đã mục có thể giữ nguyên hình dáng của khối đá cũ mà vẫn rã ra trong tay.
+*(d)* Phần lớn mọi người nghĩ đến một lớp mỏng. Vậy mà lớp đất dày bằng khối đá trước kia, hoặc hơn một chút. Phần mất đi, khoảng một phần ba chất rắn, nằm ở các lỗ rỗng. Vì thế granite đã mục có thể giữ nguyên hình dáng của khối đá cũ mà vẫn rã ra trong tay.
 
 *(e)* 100 cm, với 1 cm trong 1000 năm: 100 000 năm. Một lớp đất bị vài cơn giông cuốn đi không trở lại trong khoảng thời gian của con người. Nó là vốn, không phải thu nhập.
 :::

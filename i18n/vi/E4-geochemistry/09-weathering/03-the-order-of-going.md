@@ -1,7 +1,7 @@
 ---
 title: Thứ tự ra đi
 source: content/E4-geochemistry/09-weathering/03-the-order-of-going.md
-source_hash: 3970aab3
+source_hash: e41e3e13
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Ba hạt nằm trong cùng một thứ nước mưa. Một hạt hết sau hai t
 
 ## Tốc độ cho mỗi mét vuông {#sec:wea-rate}
 
-Bạn không chờ được đến lúc kết thúc, nhưng có thể nắm được lúc bắt đầu. Một nhà hoá học cho bột của một khoáng vật vào cốc có nhiều nước, pH đã biết, rồi khuấy. Chị biết bề mặt của bột là bao nhiêu mét vuông. Thỉnh thoảng chị đo xem trong nước đã có bao nhiêu khoáng vật ấy. Nước nhiều đến mức không bao giờ gần no. Kết quả là một *tốc độ hoà tan* $k_\mathrm{r}$: số mol rời khỏi một mét vuông trong một giây.
+Bạn không chờ được đến lúc kết thúc, nhưng có thể nắm được lúc bắt đầu. Một nhà hoá học cho bột của một khoáng vật vào cốc có nhiều nước, pH đã biết, rồi khuấy. Chị biết bề mặt của bột là bao nhiêu mét vuông. Thỉnh thoảng chị đo xem trong nước đã có bao nhiêu khoáng vật ấy. Nước nhiều đến mức không bao giờ gần no, tức là gần bão hoà. Kết quả là một *tốc độ hoà tan* $k_\mathrm{r}$: số mol rời khỏi một mét vuông trong một giây.
 
 Người ta đã đo như thế với nhiều khoáng vật, ở nhiều pH và nhiều nhiệt độ. Năm 2004, hai nhà địa hoá học gom các phép đo lại và viết cho mỗi khoáng vật một công thức [@palandri2004]:
 $$ k_\mathrm{r} = k_\mathrm{a}\,\mathrm{e}^{-\frac{E_\mathrm{a}}{R}\left(\frac1T-\frac1{T_{25}}\right)}\,10^{-n\,\mathrm{pH}} + k_\mathrm{n}\,\mathrm{e}^{-\frac{E_\mathrm{n}}{R}\left(\frac1T-\frac1{T_{25}}\right)} . $$ {#eq:wea-rate}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-09-problem-five-degrees from figs/E4/e4-09-problems.py, function five; fig:wea-five-degrees -->
-<metadata id="m3-figure">{"name": "e4-09-problem-five-degrees", "source": "figs/E4/e4-09-problems.py", "function": "five", "labels": ["fig:wea-five-degrees"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "graph", "sidecar": "d1fe0cd68796420afef9a9f516119125a5d656834711a55a636b66390437e651", "alt": "The rate of andesine against the temperature from 0 to 30 degrees Celsius, on a scale with powers of ten and lines for 1 to 9. The line rises and looks nearly straight. Points stand at 10, 15, 20 and 25 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-problem-five-degrees", "source": "figs/E4/e4-09-problems.py", "function": "five", "labels": ["fig:wea-five-degrees"], "sha256": "9599ae4c76cf2ee285113ad2d09954def7501f4eb1b83ca4425bb483343af392", "kind": "graph", "sidecar": "93174223ce09b0ff36c9dc8e2516ba22b0a09f4b4cedb2ca8dca96e286cbafd5", "alt": "The rate of andesine against the temperature from 0 to 30 degrees Celsius, on a scale with powers of ten and lines for 1 to 9. The line rises and looks nearly straight. Points stand at 10, 15, 20 and 25 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
