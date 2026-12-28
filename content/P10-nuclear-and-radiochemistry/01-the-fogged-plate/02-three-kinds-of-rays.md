@@ -16,7 +16,7 @@ Now take a magnet. A moving charge is pushed sideways between its poles, and a p
 Three rays between the poles of a magnet. The field points at you. The bend of the alpha ray is drawn far too large. In truth a typical beta ray turns some seventy times more sharply.
 :::
 
-At the end of 1899 several people saw that a part of the rays of radium is bent, and it is bent like a stream of electrons [@nobelbecquerel1903]. That was beta. For alpha the magnet seemed to do nothing. Rutherford needed a stronger field and a better plan until he saw a small bend, in 1902, and it went *to the other side* [@nobelrutherford1908]. So alpha is positive and hard to turn, which means heavy or fast. Gamma was never bent by any magnet.
+At the end of 1899 several people saw that a part of the rays of radium is bent, and it is bent like a stream of electrons [@nobelbecquerel1903]. That was beta. For alpha the magnet seemed to do nothing. Rutherford tried again and again for two years. Only in 1902, with a strong sample of radium, did he see a small bend, and it went *to the other side* [@nobelrutherford1908]. So alpha is positive and hard to turn, which means heavy or fast. Gamma was never bent by any magnet.
 
 ::: definition def:fog-ionizing-radiation (Ionizing radiation) {lean="none: a definition of words, with nothing to prove"}
 **Ionizing radiation** is any radiation whose single particles or photons have enough energy to knock an electron out of an atom or a molecule. Alpha, beta and gamma rays belong to it, and so do X-rays.

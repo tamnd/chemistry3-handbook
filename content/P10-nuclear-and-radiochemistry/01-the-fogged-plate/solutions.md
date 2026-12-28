@@ -197,7 +197,7 @@ $2\times 10^{8}$ atoms. With one mark for each ray it takes 19 days, about 90 ti
 
 *(c)* Five hours are 18,000 s, so we are wrong by a factor of 90.
 
-*(d)* "One ray marks one grain" is the weakest one. A ray does not stop at the first grain. With 90 grains for each ray the five hours come out, and for a fast electron on a slanting way through a layer full of grains this is not absurd. We have no measurement for it. There is a second gap. The alpha rays of uranium-238 end in the paper. What marks the plate are the beta rays of its daughters, and an old salt has two of those for each decay of uranium-238. So our picture had the right number and the wrong ray.
+*(d)* "One ray marks one grain" is the weakest one. A ray does not stop at the first grain. With 90 grains for each ray the five hours come out, and for a fast electron on a slanting way through a layer full of grains this is not absurd. We have no measurement for it. There is a second gap. The alpha rays of uranium-238 end in the paper. What marks the plate are the beta rays of its daughters, and an old salt has two of those for each decay of uranium-238. One of the two, from thorium-234, is weak, and most of it stays in the crust and in the paper. That leaves about one ray for each decay. So our picture had about the right number and the wrong ray.
 :::
 
 ::: hint exr:fog-down-to-lead
@@ -257,9 +257,9 @@ $1.15\times 10^{18}$ atoms or 43 mm³. With all four steps 172 mm³.
 
 *(b)* Four times as much, 172 mm³.
 
-*(c)* $134/172 = 0.78$, so 22 percent below. A part of the helium can stay locked in the solid salt. And if some of the radon got away, the three steps after it were lost.
+*(c)* $134/172 = 0.78$, so 22 percent below. A part of the helium can stay locked in the solid salt. And if some of the radon got away, its own step and the two after it were lost with it.
 
-*(d)* With two unit charges for each particle there are half as many particles, so 120 mm³. Now he is 30 percent too *low*. So the charge of the particle was not all. The unit charge itself was not well known in 1905, and the amount of radium in the thin film was not either. We cannot say from the lecture which of them it was. When he and Geiger had counted the particles one by one, he got 158 [@nobelrutherford1908].
+*(d)* With two unit charges for each particle there are half as many particles, so 120 mm³. Now he is 30 percent too *low*. So the charge of the particle was not all. What can still be wrong is the charge that he measured, or the amount of radium in his thin film. The size of the unit charge can hardly do it: the total charge divided by the charge of one mole gives the moles, and no counting of single particles is needed. The lecture does not say which of the two it was. When he and Geiger had counted the particles one by one, he got 158 [@nobelrutherford1908].
 :::
 
 ::: hint exr:fog-does-not-fit
