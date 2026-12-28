@@ -4,9 +4,9 @@ from _t4_09 import FEED, FULL, GAS, GOOD, GREY, SOOT, constant, figure, math, pa
 
 H = 3.1
 T = 850 + 273.15
-G1 = -8.314462618e-3 * T * math.log(constant("ethene", 850))                  # with the heat capacities, as in the figures of the text
+G1 = -8.314462618e-3 * T * math.log(constant("ethene", 850, False))           # with the heat and the entropy of 25 °C, as for the soot
 LEVEL = {"ethane": 0.0, "ethene": 1.4, "soot": -110.7}
-assert abs(G1) < 13 and GAS
+assert abs(G1 - LEVEL["ethene"]) < 0.06 and abs(LEVEL["ethene"] - GAS["C2H4"][0] - T * (2 * 5.74 + 2 * GAS["H2"][1] - GAS["C2H4"][1]) / 1000 - LEVEL["soot"]) < 0.1  # 5.74: graphite
 
 
 @figure("t4-09-error-most-stable", size=(FULL, H), aspect="auto", kind="graph",
@@ -28,4 +28,4 @@ def views(c):
     words(c, 9.2, y(45) + 0.35, "slower")
     words(c, 0.4, 7.45, "Gibbs energy in kJ for each mole of ethane", pos="right")
     words(c, 4.6, 2.2, ["The deepest valley is the soot.", "A cracker stops one valley before."])
-    says(c, 13.2, 0.3, "computed for 1 bar; the hills are drawn by hand")
+    says(c, 13.2, 0.3, "computed with the values of 25 °C; hills drawn by hand")
