@@ -63,8 +63,8 @@ The table of IAPWS has 69.60 mN/m at 40 °C, 67.94 at 50 °C and 64.48 at 70 °C
 ## Think longer {#sec:dro-think-longer}
 
 ::: exercise exr:dro-puddle-angle {level=3 kind=derivation}
-**The height of any puddle.** A wide puddle lies on a table and meets it with the angle $\theta$, measured inside the water. For a table that water does not touch, $\theta$ is 180°. Cut out a slice of the rim that is 1 m long. Three things push or pull it sideways: the pressure of the water behind it, the edge on top, and the edge at the foot, which pulls with $\gamma\cos\theta$. Show that the height is
-$$ h = 2\,l_\mathrm{c}\,\sin\frac\theta2. $$
+**The height of any puddle.** A wide puddle lies on a table and meets it with the angle $\theta_\mathrm{c}$, measured inside the water. For a table that water does not touch, $\theta_\mathrm{c}$ is 180°. Cut out a slice of the rim that is 1 m long. Three things push or pull it sideways: the pressure of the water behind it, the edge on top, and the edge at the foot, which pulls with $\gamma\cos\theta_\mathrm{c}$. Show that the height is
+$$ h = 2\,l_\mathrm{c}\,\sin\frac{\theta_\mathrm{c}}2. $$
 Check it with @sec:dro-height-of-a-puddle. A puddle on a kitchen table is 2.0 mm high. How large is its angle?
 :::
 
