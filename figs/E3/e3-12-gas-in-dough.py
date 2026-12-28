@@ -14,17 +14,17 @@ from _e3_12 import (
 )
 
 
-@figure("e3-12-gas-in-dough", size=(FULL, 3.1), aspect="auto", kind="drawing",
+@figure("e3-12-gas-in-dough", size=(FULL, 2.45), aspect="auto", kind="drawing",
         alt="At the left a small ochre cube with an edge of 0.9 centimetres is one gram of glucose. An arrow leads to a large cube "
             "at the right with an edge of 6.6 centimetres. It is the carbon dioxide from this gram, 0.28 litres.")
 def gas_in_dough(c):
-    page(c, FULL, 3.1)
+    page(c, FULL, 2.45)
     def cube(x, y, e, fill, color):
         d = 0.35 * e
         c.polygon([(x, y), (x + e, y), (x + e, y + e), (x, y + e)], fill=tint(fill, 0.75), color=color, width=1.3)
         c.polygon([(x, y + e), (x + e, y + e), (x + e + d, y + e + d), (x + d, y + e + d)], fill=tint(fill, 0.88), color=color, width=1.3)
         c.polygon([(x + e, y), (x + e + d, y + d), (x + e + d, y + e + d), (x + e, y + e)], fill=tint(fill, 0.6), color=color, width=1.3)
-    S = 0.75
+    S = 0.57
     small = (1 / 1.54) ** (1 / 3)
     litres = 2 / 180.16 * 0.08314 * 308.15
     large = (1000 * litres) ** (1 / 3)

@@ -13,15 +13,15 @@ from _e3_12 import (
 )
 
 
-@figure("e3-12-alcohol-in-a-hot-dish", size=(FULL, 2.85), aspect="auto", kind="graph",
+@figure("e3-12-alcohol-in-a-hot-dish", size=(FULL, 2.6), aspect="auto", kind="graph",
         alt="Left, four bars show the alcohol that is left: 85 percent when it goes into a boiling liquid that is taken off the "
             "heat, 75 percent after flaming, 70 percent after a night without heat, 45 percent after baking without stirring. "
             "Right, six dots fall from 40 percent at a quarter of an hour over 25 percent at one hour to 5 percent at two and a "
             "half hours.")
 def alcohol_in_a_hot_dish(c):
-    page(c, FULL, 2.85)
+    page(c, FULL, 2.6)
     rows = retained()
-    f = graph(c, (0, 100), (0, 4), (0.5, 1.35, 6.5, 6.3), [0, 25, 50, 75, 100], [], r"alcohol left in \%", "without a series of times")
+    f = graph(c, (0, 100), (0, 4), (0.5, 1.35, 6.5, 5.65), [0, 25, 50, 75, 100], [], r"alcohol left in \%", "without a series of times")
     BARS = (("added to boiling", "into boiling liquid, off the heat"), ("flamed", "flamed"), ("no heat", "no heat, one night"), ("baked", "baked 25 min, not stirred"))
     for k, (key, says) in enumerate(BARS):
         v = next(r[2] for r in rows if r[0].startswith(key))
@@ -31,7 +31,7 @@ def alcohol_in_a_hot_dish(c):
         words(c, p[0] + 0.1, q[1] + 0.24, says, "right")
     time = [(h, v) for way, h, v in rows if way == "baked or simmered"]
     assert time == [(0.25, 40), (0.5, 35), (1, 25), (1.5, 20), (2, 10), (2.5, 5)]
-    e = graph(c, (0, 3), (0, 100), (7.9, 1.35, 13.1, 6.3), [0, 1, 2, 3], [0, 25, 50, 75, 100], "hours in the oven or on the stove", "stirred in, then cooked")
+    e = graph(c, (0, 3), (0, 100), (7.9, 1.35, 13.1, 5.65), [0, 1, 2, 3], [0, 25, 50, 75, 100], "hours in the oven or on the stove", "stirred in, then cooked")
     e.trace([h for h, v in time], [v for h, v in time], tint(ALCOHOL, 0.4), 1.2, "dashed")
     for h, v in time:
         dot(c, e.P((h, v)), r=0.12)
