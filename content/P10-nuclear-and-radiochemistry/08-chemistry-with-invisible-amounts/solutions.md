@@ -46,7 +46,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:inv-books
-1. He sees 2,068 on day 1 and 1,235 on day 3, and he says that the bottle has given half of it back. In truth its share has grown from 31 to 43 percent.
+1. He sees 2,068 on day 1 and 1,235 on day 3, and he says that the bottle has given two fifths of it back. In truth its share has grown from 31 to 43 percent.
 2. Within one row it makes no difference, for all four counts belong to one day. You may add first and divide afterwards. The correction is needed as soon as you compare *rows*, or a row with the 10,000 of the beginning. So the question has a trap, and the word "must" is wrong.
 3. The bottle should fall to nearly nothing, and the liquid should rise by the same amount. The filter should take less. The pipette and the missing part may fall too, if their seats were the reason.
 :::
@@ -198,7 +198,7 @@ The number of atoms stands in @ex:inv-how-dilute. From it come the moles, the ma
 1. $1.6 \times 10^{9}$ ions are $2.6 \times 10^{-15}$ mol, and so $6.1 \times 10^{-13}$ g of barium sulfate. With 4.5 g/cm³ this is $1.4 \times 10^{-13}$ cm³. The edge is $5.2 \times 10^{-5}$ cm, or 0.5 µm. No eye sees it, and a good microscope shows a point.
 2. The grain of dust is 10 µm wide, twenty times as much. In a beaker with a little dust nobody would find the cube.
 3. 20 mg of barium make 34 mg of barium sulfate, with 7.6 mm³. The edge is 2 mm. This is a thing for tweezers.
-4. The cube has $\sqrt[3]{1.6 \times 10^{9}} \approx 1200$ ions along each edge. On six faces lie $6 \times 1200^2 = 8 \times 10^{6}$ ions, about one of two hundred. So the crystal, once it is there, has little surface and many guests. The trouble is the *beginning*: the first few ions would have to meet, and they are a fifth of a millimetre apart. The wall is nearer than the next barium ion.
+4. The cube has $\sqrt[3]{1.6 \times 10^{9}} \approx 1200$ ions along each edge. On six faces lie $6 \times 1200^2 = 8 \times 10^{6}$ ions, about one of two hundred. So the crystal, once it is there, has little surface and many guests. The trouble is the *beginning*: the first few ions would have to come together in one place, and they are a fiftieth of a millimetre apart. This is more than forty thousand times the distance in the crystal. On their way they meet grains of dust and a wall with more seats than there are ions.
 :::
 
 ::: hint exr:inv-two-leaves
