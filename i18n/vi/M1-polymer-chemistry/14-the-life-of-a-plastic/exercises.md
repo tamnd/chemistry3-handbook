@@ -53,7 +53,7 @@ Cả hai trung bình của một chiếc kẹp bằng polypropylene. Mô phỏng
 :::
 
 ::: exercise exr:lif-guard-left {level=2 kind=computation}
-**Còn lại bao nhiêu người gác?** Một cái ống có 0,20 phần trăm chất chống oxy hoá. Giả sử cứ ba năm thì một nửa số đang có bị dùng hết. Sau mười năm còn lại bao nhiêu? Khi nào chỉ còn một phần trăm của lượng ban đầu? Người làm ống tăng gấp đôi lượng ấy. Cái ống bền thêm được bao lâu, nếu nó bền cho đến khi chất gác tụt xuống 0,01 phần trăm? Bạn sẽ nói gì với người ấy?
+**Còn lại bao nhiêu người gác?** Một cái ống có 0,20 phần trăm chất chống oxi hoá. Giả sử cứ ba năm thì một nửa số đang có bị dùng hết. Sau mười năm còn lại bao nhiêu? Khi nào chỉ còn một phần trăm của lượng ban đầu? Người làm ống tăng gấp đôi lượng ấy. Cái ống bền thêm được bao lâu, nếu nó bền cho đến khi chất gác tụt xuống 0,01 phần trăm? Bạn sẽ nói gì với người ấy?
 :::
 
 ## Những con đường dài hơn {#sec:lif-longer}

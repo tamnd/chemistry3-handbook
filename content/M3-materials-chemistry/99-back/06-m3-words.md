@@ -39,7 +39,7 @@ Three words of daily talk have one job each in this volume. *Stiff* means that a
 | :---------------- | :-------------------------------- | :------------- | :----------------- |
 | dopant | a few foreign atoms that give a solid electrons or electron holes | @def:jnc-dopant | chất pha tạp |
 | p-n junction | the place in a crystal where the side with electron holes meets the side with electrons | @def:jnc-junction | lớp tiếp giáp p-n |
-| light-emitting diode | a junction that gives light when a current goes through it | @def:jnc-diode | điôt phát quang |
+| light-emitting diode | a junction that gives light when a current goes through it | @def:jnc-diode | điốt phát quang |
 | dielectric | an insulator that shifts its charges a little in a field | @def:fie-dielectric | chất điện môi |
 | electric polarization | how much the charges of a solid are shifted, for each volume | @def:fie-polarization | độ phân cực điện |
 | dielectric breakdown | the moment when a field tears a way for a current through an insulator | @def:fie-breakdown | sự đánh thủng điện môi |
@@ -69,7 +69,7 @@ Three words of daily talk have one job each in this volume. *Stiff* means that a
 | thin film | a layer much thinner than it is wide, on something that carries it | @def:rte-film | màng mỏng |
 | sintering | grains of a powder grow together in the heat, below the melting point | @def:rte-sintering | sự thiêu kết |
 | printing in layers | a part is built up from many thin layers | @def:rte-printing | chế tạo đắp lớp |
-| composite | two or more solids joined to a new one, each of them still there | @def:ply-composite | vật liệu compozit |
+| composite | two or more solids joined to a new one, each of them still there | @def:ply-composite | vật liệu composite |
 | critical length of a fibre | a shorter fibre slips out before it can break | @def:ply-critical-length | chiều dài tới hạn của sợi |
 | bridging of a crack | fibres or grains hold the two sides of a crack together | @def:ply-bridging | sự bắc cầu qua vết nứt |
 | fatigue | many small loads break what one of them does not harm | @def:tir-fatigue | sự mỏi |

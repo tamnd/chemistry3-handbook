@@ -16,7 +16,7 @@ Cả chương trong một hình: bánh xe mà oxygen làm quay, cái que chặn 
 - *Bánh xe.* Một gốc tự do nhận oxygen, lấy một nguyên tử hydrogen của mạch bên cạnh, và lại có mặt. Dầu và oxygen bị dùng hết, còn gốc tự do thì không (@def:oil-autoxidation).
 - *Thêm bánh xe.* Hydroperoxide có một liên kết yếu. Khi nó vỡ, có hai gốc tự do mới (@sec:oil-more-wheels).
 - *Chỗ yếu.* Lấy một nguyên tử hydrogen ở giữa hai liên kết đôi chỉ tốn 320 kJ/mol. Các acid không có, có một và có hai chỗ như thế phản ứng theo tỉ lệ 1 : 40 : 100 (@ex:oil-four-oils).
-- *Người gác.* Chất chống oxy hoá trao nguyên tử hydrogen của nó trước. Nó làm cho dầu bị ôi muộn hơn chứ không chậm hơn (@law:oil-lag), và quá nhiều thì có thể làm dầu bị ôi sớm hơn.
+- *Người gác.* Chất chống oxi hoá trao nguyên tử hydrogen của nó trước. Nó làm cho dầu bị ôi muộn hơn chứ không chậm hơn (@law:oil-lag), và quá nhiều thì có thể làm dầu bị ôi sớm hơn.
 - *Con số.* Chỉ số peroxide đếm những sản phẩm đầu tiên. Nó tăng rồi giảm, nên cần một con số thứ hai ở bên cạnh (@def:oil-peroxide-value).
 - *Bao bì.* Nó giữ ánh sáng, oxygen và hơi ấm ở ngoài. Một chai vơi một nửa chứa đủ oxygen để làm hỏng dầu của nó (@ex:oil-headspace).
 - *Bài thực hành.* Hai thứ dầu có lượng tocopherol khác nhau 44 lần không theo lời dự báo, vì số lần khởi đầu của chúng không bằng nhau (@lab:oil-45-days).
@@ -25,8 +25,8 @@ Cả chương trong một hình: bánh xe mà oxygen làm quay, cái que chặn 
 
 | Công thức | Ở đâu | Đúng khi |
 | ------------------------ | ------------ | ------------------------------ |
-| $\text{tốc độ quay} = k_\mathrm{p}[\ce{RH}]\sqrt{R_\mathrm{i}/(2k_\mathrm{t})}$ | @eq:oil-free-wheel | không có chất chống oxy hoá, có đủ oxygen, và các lần khởi đầu đến đều đặn |
-| $t_\mathrm{lag} = n[\mathrm{AH}]_0/R_\mathrm{i}$ | @eq:oil-lag | chất chống oxy hoá nhận gần như mọi gốc tự do, gốc của chính nó vẫn trầm lặng, và các lần khởi đầu đến đều đặn |
+| $\text{tốc độ quay} = k_\mathrm{p}[\ce{RH}]\sqrt{R_\mathrm{i}/(2k_\mathrm{t})}$ | @eq:oil-free-wheel | không có chất chống oxi hoá, có đủ oxygen, và các lần khởi đầu đến đều đặn |
+| $t_\mathrm{lag} = n[\mathrm{AH}]_0/R_\mathrm{i}$ | @eq:oil-lag | chất chống oxi hoá nhận gần như mọi gốc tự do, gốc của chính nó vẫn trầm lặng, và các lần khởi đầu đến đều đặn |
 
 ## Kí hiệu
 
@@ -35,9 +35,9 @@ Cả chương trong một hình: bánh xe mà oxygen làm quay, cái que chặn 
 | $R_\mathrm{i}$ | tốc độ khởi đầu: số gốc tự do mới trong mỗi lít trong mỗi giây, mol/(L s) | @sec:a-wheel-that-turns-itself |
 | $k_\mathrm{p}$ | hằng số tốc độ của bước chậm trong bánh xe, L/(mol s) | @sec:a-wheel-that-turns-itself |
 | $2k_\mathrm{t}$ | hằng số tốc độ của bước dừng, L/(mol s) | @sec:a-wheel-that-turns-itself |
-| $n$ | số gốc tự do mà một phân tử chất chống oxy hoá lấy ra | @sec:a-stick-in-the-wheel |
+| $n$ | số gốc tự do mà một phân tử chất chống oxi hoá lấy ra | @sec:a-stick-in-the-wheel |
 | $t_\mathrm{lag}$ | quãng chờ, s hoặc h | @sec:a-stick-in-the-wheel |
-| $\ce{RH}$, $\ce{AH}$ | một mạch dầu có nguyên tử hydrogen dễ mất; một chất chống oxy hoá | @sec:a-wheel-that-turns-itself |
+| $\ce{RH}$, $\ce{AH}$ | một mạch dầu có nguyên tử hydrogen dễ mất; một chất chống oxi hoá | @sec:a-wheel-that-turns-itself |
 
 ## Sáu câu hỏi cho ngày mai
 

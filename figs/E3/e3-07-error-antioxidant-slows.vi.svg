@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-07-error-antioxidant-slows from figs/E3/e3-07-error-antioxidant-slows.py, function slows; fig:oil-error-slower -->
-<metadata id="m3-figure">{"name": "e3-07-error-antioxidant-slows", "source": "figs/E3/e3-07-error-antioxidant-slows.py", "function": "slows", "labels": ["fig:oil-error-slower"], "sha256": "9a4bbcac0f75abf125da3a5ae5e3bb674c5a7dba55d7ddc537f54437aaaab29a", "kind": "graph", "sidecar": "49aee2cdcbc014068538d38f41a1c26bf50fe2a91bda0fbd244e36316a6e626e", "alt": "Two graphs with the same grey curve of an oil with one part of antioxidant. Left, crossed out, the curve for two parts leaves zero at once and rises half as steeply. Right, with a hook, the curve for two parts has the same slope and a lag twice as long."}</metadata>
+<metadata id="m3-figure">{"name": "e3-07-error-antioxidant-slows", "source": "figs/E3/e3-07-error-antioxidant-slows.py", "function": "slows", "labels": ["fig:oil-error-slower"], "sha256": "9a4bbcac0f75abf125da3a5ae5e3bb674c5a7dba55d7ddc537f54437aaaab29a", "kind": "graph", "sidecar": "619801e7619fe96194336533f0d7442a6e377b4dd000a7166e3960c8a286199d", "alt": "Two graphs with the same grey curve of an oil with one part of antioxidant. Left, crossed out, the curve for two parts leaves zero at once and rises half as steeply. Right, with a hook, the curve for two parts has the same slope and a lag twice as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

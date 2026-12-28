@@ -55,7 +55,7 @@ Vì sao không? Đường thẳng của gamma-tocopherol trông đúng như đ�
 
 Rồi hãy nhìn bước 5. Không khí trong một cái ống kín có thể đưa chỉ số peroxide lên thêm 9, mà ba mẫu của cùng một ngày thường khác nhau nhiều hơn thế. Vậy ngay cả một sự oxi hoá mạnh cũng không thể hiện ra trong con số này. Chúng tôi không biết các nắp kín đến đâu. Bài báo không nói.
 
-**Số liệu loại bỏ điều gì.** Ý cho rằng một mình lượng chất chống oxy hoá quyết định thứ nào giữ được lâu hơn trong hai thứ dầu khác nhau.
+**Số liệu loại bỏ điều gì.** Ý cho rằng một mình lượng chất chống oxi hoá quyết định thứ nào giữ được lâu hơn trong hai thứ dầu khác nhau.
 
 **Số liệu không nói được điều gì.** Mỗi thứ dầu sẽ giữ được bao lâu ngoài không khí. Cả hai đã cũ khi phép thử bắt đầu, vì chỉ số peroxide của chúng là 59 và 45. Chúng đến từ những hạt khác nhau và cách làm khác nhau. Và muốn có một phép thử mà chỉ một điều khác nhau thì cần cùng một thứ dầu với các lượng tocopherol khác nhau, như trong nghiên cứu về dầu óc chó.
 

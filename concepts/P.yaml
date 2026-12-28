@@ -2284,7 +2284,7 @@
 - id: micelle
   term:
     en: micelle
-    vi: mixen
+    vi: micelle
   forms:
     en: [micelles]
   home: P8/08-heads-and-tails/02-the-kink
@@ -2292,7 +2292,7 @@
 - id: critical-micelle-concentration
   term:
     en: critical micelle concentration
-    vi: nồng độ mixen tới hạn
+    vi: nồng độ micelle tới hạn
   forms:
     en: [cmc]
   home: P8/08-heads-and-tails/02-the-kink
@@ -2308,7 +2308,7 @@
 - id: solubilization
   term:
     en: solubilization
-    vi: sự hoà tan hoá trong mixen
+    vi: sự hoà tan hoá trong micelle
   home: P8/08-heads-and-tails/06-what-a-ball-carries
   prerequisites: [micelle]
 - id: self-assembly
@@ -2320,7 +2320,7 @@
 - id: wormlike-micelle
   term:
     en: wormlike micelle
-    vi: mixen dạng sợi
+    vi: micelle dạng sợi
   forms:
     en: [wormlike micelles]
   home: P8/09-shape-from-packing/02-worms
@@ -2581,7 +2581,7 @@
 - id: singlet-oxygen
   term:
     en: singlet oxygen
-    vi: oxy đơn bội
+    vi: oxygen đơn bội
   home: P9/04-forbidden-afterglow/05-the-gas-that-is-a-triplet
   prerequisites: [singlet-and-triplet]
 - id: persistent-luminescence
@@ -2651,7 +2651,7 @@
 - id: photoacid
   term:
     en: photoacid
-    vi: axit quang
+    vi: acid quang
   forms:
     en: [photoacids]
   home: P9/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds
@@ -2733,7 +2733,7 @@
 - id: excited-oxygen-atom
   term:
     en: excited oxygen atom
-    vi: nguyên tử oxy kích thích
+    vi: nguyên tử oxygen kích thích
   forms:
     en: [excited oxygen atoms]
   home: P9/12-air-in-the-sun/04-an-atom-with-a-choice

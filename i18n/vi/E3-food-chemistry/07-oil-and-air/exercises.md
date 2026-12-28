@@ -37,7 +37,7 @@ Ba tờ giấy của phòng thí nghiệm ghi các chỉ số peroxide 4, 20 và
 :::
 
 ::: exercise exr:oil-half-the-guard {level=1 kind=computation}
-Một thứ dầu có quãng chờ 36 ngày. Quãng chờ là bao nhiêu nếu chất chống oxy hoá chỉ còn một nửa? Nếu còn một nửa mà số lần khởi đầu tăng gấp hai? Nếu chất chống oxy hoá nhiều gấp 100 lần? Trong ba đáp số này, bạn không tin đáp số nào, và vì sao?
+Một thứ dầu có quãng chờ 36 ngày. Quãng chờ là bao nhiêu nếu chất chống oxi hoá chỉ còn một nửa? Nếu còn một nửa mà số lần khởi đầu tăng gấp hai? Nếu chất chống oxi hoá nhiều gấp 100 lần? Trong ba đáp số này, bạn không tin đáp số nào, và vì sao?
 :::
 
 ## Hai ý cùng một lúc
@@ -59,7 +59,7 @@ Có bốn chai cùng một thứ dầu, chai nào cũng đầy và kín. Hai cha
 :::
 
 ::: exercise exr:oil-two-guards {level=2 kind=context views=true}
-Một thứ dầu có 0,5 mmol/L vitamin E, và mỗi phân tử của nó nhận hai gốc tự do. Bây giờ thêm vào 1,0 mmol/L một chất chống oxy hoá thứ hai, chất này không bao giờ tự mình gặp gốc peroxyl. Mỗi phân tử của nó trao một nguyên tử hydrogen cho gốc trầm lặng của vitamin E và làm ra vitamin E trở lại. Hỗn hợp nhận được bao nhiêu gốc tự do, và quãng chờ dài hơn bao nhiêu? Hãy vẽ cả hai lượng theo thời gian. Rồi kể câu chuyện từ ba phía: phía vitamin E, phía chất chống oxy hoá thứ hai và phía bánh xe.
+Một thứ dầu có 0,5 mmol/L vitamin E, và mỗi phân tử của nó nhận hai gốc tự do. Bây giờ thêm vào 1,0 mmol/L một chất chống oxi hoá thứ hai, chất này không bao giờ tự mình gặp gốc peroxyl. Mỗi phân tử của nó trao một nguyên tử hydrogen cho gốc trầm lặng của vitamin E và làm ra vitamin E trở lại. Hỗn hợp nhận được bao nhiêu gốc tự do, và quãng chờ dài hơn bao nhiêu? Hãy vẽ cả hai lượng theo thời gian. Rồi kể câu chuyện từ ba phía: phía vitamin E, phía chất chống oxi hoá thứ hai và phía bánh xe.
 :::
 
 ::: exercise exr:oil-copper-and-iron {level=2 kind=context}
@@ -73,15 +73,15 @@ Một cái nhãn ghi: "Không có chất bảo quản, nên tươi hơn." Hãy x
 ## Một buổi tối dài
 
 ::: exercise exr:oil-derive-the-lag {level=3 kind=derivation}
-Hãy rút ra @eq:oil-lag từ một phép đếm gốc tự do. Viết ra cái gì làm ra gốc tự do và cái gì lấy chúng đi khi chất chống oxy hoá còn đó, và nói bạn bỏ số hạng nào. Rồi thử định luật trên @fig:oil-problem-lag. Các quãng chờ tự nghĩ ra: 3,1; 5,9; 8,8; 11,7 và 14,4 ngày cho 0,2; 0,4; 0,6; 0,8 và 1,0 mmol/L, và 21 ngày cho 2,0 mmol/L. $R_\mathrm{i}$ lớn bao nhiêu, với $n = 2$? Bạn nói gì về điểm cuối cùng?
+Hãy rút ra @eq:oil-lag từ một phép đếm gốc tự do. Viết ra cái gì làm ra gốc tự do và cái gì lấy chúng đi khi chất chống oxi hoá còn đó, và nói bạn bỏ số hạng nào. Rồi thử định luật trên @fig:oil-problem-lag. Các quãng chờ tự nghĩ ra: 3,1; 5,9; 8,8; 11,7 và 14,4 ngày cho 0,2; 0,4; 0,6; 0,8 và 1,0 mmol/L, và 21 ngày cho 2,0 mmol/L. $R_\mathrm{i}$ lớn bao nhiêu, với $n = 2$? Bạn nói gì về điểm cuối cùng?
 :::
 
 ::: figure fig:oil-problem-lag {fig=e3-07-problem-lag-line width=1}
-Cho @exr:oil-derive-the-lag. Quãng chờ của một thứ dầu với sáu lượng chất chống oxy hoá. Số liệu tự nghĩ ra.
+Cho @exr:oil-derive-the-lag. Quãng chờ của một thứ dầu với sáu lượng chất chống oxi hoá. Số liệu tự nghĩ ra.
 :::
 
 ::: exercise exr:oil-turns-from-two-rates {level=3 kind=computation}
-Trong một cái bình ở 30 °C, người ta biết số lần khởi đầu, $R_\mathrm{i} = \qty{1.5e-9}{mol/(L s)}$. Dầu không có gì che chở nhận oxygen với tốc độ $\qty{6.0e-7}{mol/(L s)}$. Dây chuyền dài bao nhiêu? Khi có một chất chống oxy hoá, cũng dầu ấy chỉ nhận $\qty{1.6e-9}{mol/(L s)}$. Mỗi lần khởi đầu còn lại bao nhiêu vòng quay? Với $k_\mathrm{p}[\ce{RH}] = \qty{133}{s^{-1}}$, $k_\mathrm{inh} = 3{,}5 \times 10^6$ L/(mol s) và $n = 2$, vào lúc này trong dầu có bao nhiêu chất chống oxy hoá?
+Trong một cái bình ở 30 °C, người ta biết số lần khởi đầu, $R_\mathrm{i} = \qty{1.5e-9}{mol/(L s)}$. Dầu không có gì che chở nhận oxygen với tốc độ $\qty{6.0e-7}{mol/(L s)}$. Dây chuyền dài bao nhiêu? Khi có một chất chống oxi hoá, cũng dầu ấy chỉ nhận $\qty{1.6e-9}{mol/(L s)}$. Mỗi lần khởi đầu còn lại bao nhiêu vòng quay? Với $k_\mathrm{p}[\ce{RH}] = \qty{133}{s^{-1}}$, $k_\mathrm{inh} = 3{,}5 \times 10^6$ L/(mol s) và $n = 2$, vào lúc này trong dầu có bao nhiêu chất chống oxi hoá?
 :::
 
 ::: exercise exr:oil-four-samples {level=3 kind=data views=true}

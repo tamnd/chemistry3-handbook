@@ -16,7 +16,7 @@ You need half an hour on the first day, and then two minutes for each reading. T
 
 - **Before you begin:** write here the emergency number and the number of the poison centre of your country: ______
 - **Who is there:** an adult is there on the first day and on the last one. The lab is not for a child under six years.
-- **The right sand:** use only washed sand with grains that you can see, for example from a shop for aquariums. Never use a fine powder, and raise no dust.
+- **The right sand:** use only washed sand with grains that you can see, for example from a shop for aquariums. Never use a fine powder, and raise no dust, because fine dust of quartz harms the lungs [@hsesilica2024].
 - **No dust:** pour the sand slowly and close to the bowl. Nobody blows on it, shakes it or rubs it between the fingers, neither at the start nor when it is dry.
 - **Eyes:** you and the adult wear safety glasses while you pour and stir. If a grain gets into an eye, do not rub. Rinse with clean running water. If it still hurts after that, ask a doctor.
 - **The place:** the bowls stand where no child under six years and no animal can reach them, away from the edge of the table and away from every device with a cable. Nobody eats or drinks from them.

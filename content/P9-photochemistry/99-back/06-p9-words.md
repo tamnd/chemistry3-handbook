@@ -34,7 +34,7 @@ Three words of daily talk have one job each in this volume. The *glow* is quick 
 | Kasha's rule | a molecule glows from S₁, whichever state the light reached | @law:glo-kasha | quy tắc Kasha |
 | phosphorescence | light from a triplet, late and slow | @def:aft-phosphorescence | sự lân quang |
 | heavy-atom effect | heavy atoms make each change of spin quicker | @law:aft-heavy-atom | hiệu ứng nguyên tử nặng |
-| singlet oxygen | the oxygen molecule in its lowest singlet state | @def:aft-singlet-oxygen | oxy đơn bội |
+| singlet oxygen | the oxygen molecule in its lowest singlet state | @def:aft-singlet-oxygen | oxygen đơn bội |
 | persistent luminescence | light from a solid that keeps charges in traps and frees them slowly | @def:aft-light-from-traps | sự phát quang kéo dài |
 
 ## Partners
@@ -53,7 +53,7 @@ Three words of daily talk have one job each in this volume. The *glow* is quick 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :---------------- | :---------------------------------- | :------------- | :----------------- |
-| photoacid | a molecule that is a much stronger acid in light | @def:nap-photoacid | axit quang |
+| photoacid | a molecule that is a much stronger acid in light | @def:nap-photoacid | acid quang |
 | Förster cycle | a way round a square that gives the acid strength in light from two colours | @law:nap-forster-cycle | chu trình Förster |
 | redox of an excited state | a star gives an electron more easily, and takes one more easily too | @def:nap-excited-redox | tính oxi hoá khử của trạng thái kích thích |
 | photoredox catalyst | a dye that moves electrons between two partners in the light and is then as before | @def:lgt-photoredox | xúc tác quang oxi hoá khử |
@@ -75,7 +75,7 @@ Three words of daily talk have one job each in this volume. The *glow* is quick 
 
 | Word | Its meaning | Read | In Vietnamese |
 | :---------------- | :---------------------------------- | :------------- | :----------------- |
-| excited oxygen atom | the oxygen atom in its lowest singlet state, which can break water | @def:chp-excited-oxygen | nguyên tử oxy kích thích |
+| excited oxygen atom | the oxygen atom in its lowest singlet state, which can break water | @def:chp-excited-oxygen | nguyên tử oxygen kích thích |
 | latent image | a few silver atoms in a grain, a picture that nobody sees yet | @def:lgt-latent-image | ảnh ẩn |
 | photoresist | a layer that dissolves better, or worse, where light has been | @def:lgt-photoresist | chất cản quang |
 | solar fuel | a substance made with the energy of sunlight, which gives it back when it burns | @def:lgt-solar-fuel | nhiên liệu mặt trời |

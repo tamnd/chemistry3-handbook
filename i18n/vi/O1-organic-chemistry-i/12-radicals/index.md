@@ -27,7 +27,7 @@ Học xong chương này, bạn có thể:
 - từ năng lượng liên kết, tính xem bước nào tốn và bước nào trả lại;
 - đoán trước nguyên tử hydrogen nào rời đi, với phần tính bằng phần trăm;
 - nói vì sao hydrogen bromide có thể cộng vào một alkene theo chiều ngược lại;
-- nói một chất chống oxy hoá kết thúc dây chuyền ra sao, và vì sao nhiều hơn không phải lúc nào cũng tốt hơn.
+- nói một chất chống oxi hoá kết thúc dây chuyền ra sao, và vì sao nhiều hơn không phải lúc nào cũng tốt hơn.
 
 ## Bạn đã sẵn sàng chưa?
 

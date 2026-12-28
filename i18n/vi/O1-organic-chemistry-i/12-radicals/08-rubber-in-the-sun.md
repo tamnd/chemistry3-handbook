@@ -110,7 +110,7 @@ Hai kết quả tưởng tượng cho chiều dài khi có vật nặng. Mỗi t
 
 Đây là những nguyên nhân mà chúng tôi đoán. Chưa có bạn đọc nào gửi kết quả.
 
-- **Tám tuần mà không có gì thay đổi.** Kính giữ lại phần lớn tia tử ngoại, và vào mùa đông thì ít nắng. Nhiều sợi dây còn có sẵn một chất chống oxy hoá, và khi ấy khoảng yên tĩnh ở @sec:rad-oil có thể dài hơn sự kiên nhẫn của bạn. Hãy để các sợi dây ở chỗ của chúng thêm bốn tuần nữa.
+- **Tám tuần mà không có gì thay đổi.** Kính giữ lại phần lớn tia tử ngoại, và vào mùa đông thì ít nắng. Nhiều sợi dây còn có sẵn một chất chống oxi hoá, và khi ấy khoảng yên tĩnh ở @sec:rad-oil có thể dài hơn sự kiên nhẫn của bạn. Hãy để các sợi dây ở chỗ của chúng thêm bốn tuần nữa.
 - **Cả mười sáu sợi thay đổi như nhau.** Chính vật nặng làm sợi dây giãn thêm một ít và không co lại hết. Vì thế sợi nào cũng mang cùng một vật nặng trong cùng một thời gian.
 - **Dây không làm bằng cao su thiên nhiên.** Một số dây làm bằng chất dẻo không có liên kết đôi trong mạch. Khi ấy gốc peroxyl hầu như không tìm thấy hydrogen rẻ nào.
 

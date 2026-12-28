@@ -1,0 +1,4 @@
+- Safety: The sand of the drying test in T2 Chapter 11 has the reason for "raise no dust" again, now with its source.
+- Fixed: The entropy of one square metre of surface in P8 has the kelvin in its dimension.
+- Fixed: The Vietnamese words for antioxidant, micelle, photoacid, singlet oxygen, composite, diode, chemical shift and resolution are the same in the word lists and in the chapters.
+- Added: A Vietnamese word for non-photochemical quenching stands in the glossary.

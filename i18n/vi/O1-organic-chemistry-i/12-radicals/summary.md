@@ -18,7 +18,7 @@ Cả chương trong một trang: khởi đầu, vòng quay, kết thúc, và k�
 - *Hydrogen nào?* Phần của một sản phẩm đi theo số hydrogen của nó và tốc độ của mỗi hydrogen. Chlorine có đèo sớm và vội vàng. Bromine có đèo muộn và kén chọn.
 - *Đầu kia.* Khi có peroxide, thứ đến với alkene đầu tiên là một nguyên tử bromine chứ không phải proton. Quy tắc của cả hai lần là một: hạt trung gian tốt hơn quyết định. Chỉ hydrogen bromide có hai bước dễ.
 - *Không khí.* Oxygen ghép ngay vào một gốc carbon, và gốc mới lấy một hydrogen rẻ. Các peroxide hình thành tạo ra những khởi đầu mới, nên sự hỏng nhanh dần lên.
-- *Người cứu.* Một chất chống oxy hoá cho đi một nguyên tử hydrogen và để lại một gốc trầm lặng (@def:rad-antioxidant). Nhiều hơn không phải lúc nào cũng tốt hơn, trong dầu cũng như trong viên thuốc.
+- *Người cứu.* Một chất chống oxi hoá cho đi một nguyên tử hydrogen và để lại một gốc trầm lặng (@def:rad-antioxidant). Nhiều hơn không phải lúc nào cũng tốt hơn, trong dầu cũng như trong viên thuốc.
 
 ## Các định luật và giới hạn của chúng
 

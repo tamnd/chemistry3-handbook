@@ -6060,7 +6060,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: antioxidant
-    vi: chất chống oxy hoá
+    vi: chất chống oxi hoá
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10558,12 +10558,12 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: micelle
-    vi: mixen
+    vi: micelle
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: critical micelle concentration
-    vi: nồng độ mixen tới hạn
+    vi: nồng độ micelle tới hạn
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10573,7 +10573,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: solubilization
-    vi: sự hoà tan hoá trong mixen
+    vi: sự hoà tan hoá trong micelle
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10583,7 +10583,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: wormlike micelle
-    vi: mixen dạng sợi
+    vi: micelle dạng sợi
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -10873,7 +10873,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: plug flow reactor
-    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    vi: thiết bị phản ứng dòng đẩy lí tưởng
     home: T6
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11234,7 +11234,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: light-emitting diode
-    vi: điôt phát quang
+    vi: điốt phát quang
     home: M3
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11334,7 +11334,7 @@ entries:
     source: choice of this project
     note: "in 3D is the everyday name; no textbook was opened for this term yet"
   - en: composite
-    vi: vật liệu compozit
+    vi: vật liệu composite
     home: M3
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11440,7 +11440,7 @@ entries:
     source: choice of this project
     note: "phosphor is a word of E1 for a solid and is another thing; no textbook was opened for this term yet"
   - en: singlet oxygen
-    vi: oxy đơn bội
+    vi: oxygen đơn bội
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11490,7 +11490,7 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: photoacid
-    vi: axit quang
+    vi: acid quang
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -11545,10 +11545,15 @@ entries:
     source: choice of this project
     note: "no textbook was opened for this term yet"
   - en: excited oxygen atom
-    vi: nguyên tử oxy kích thích
+    vi: nguyên tử oxygen kích thích
     home: P9
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: non-photochemical quenching
+    vi: sự dập tắt phi quang hoá
+    home: P9
+    source: choice of this project
+    note: no textbook was opened for this term yet
   - en: latent image
     vi: ảnh ẩn
     home: P9

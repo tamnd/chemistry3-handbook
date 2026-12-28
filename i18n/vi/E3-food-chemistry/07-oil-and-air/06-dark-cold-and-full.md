@@ -74,7 +74,7 @@ Trong chai nhựa, chỉ số peroxide tăng 0,55 mỗi ngày. Trong hai loại 
 :::
 
 ::: check chk:dark-cold-and-full
-1. Vì sao một vết đồng làm được nhiều đến thế, trong khi một vết chất chống oxy hoá bị dùng hết rất nhanh?
+1. Vì sao một vết đồng làm được nhiều đến thế, trong khi một vết chất chống oxi hoá bị dùng hết rất nhanh?
 2. Một cái chai chỉ còn một phần tư. Nắp kín. Phần nào của bao bì đã thôi làm việc?
 3. Trong bốn công cụ, cái nào giúp được trước phần oxygen đã tan sẵn trong dầu?
 4. Một cái lon và một cái chai thuỷ tinh trong suốt đứng trong tủ bếp tối. Lợi thế của cái lon còn lại gì?

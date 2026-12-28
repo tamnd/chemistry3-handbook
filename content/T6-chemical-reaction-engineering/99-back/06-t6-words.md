@@ -10,7 +10,7 @@ Each line has the plain meaning of a word and the place that explains it. The wo
 | :---------------- | :-------------------------------- | :------------- | :----------------- |
 | batch reactor | a vessel that is filled, waits, and is emptied | @def:tnk-batch | thiết bị phản ứng gián đoạn |
 | stirred tank reactor | a steady vessel in which everything has the state of the outlet | @def:tnk-stirred-tank | thiết bị phản ứng khuấy trộn liên tục |
-| plug flow reactor | a tube in which nothing mixes along the way | @def:tnk-plug-flow | thiết bị phản ứng dòng đẩy lý tưởng |
+| plug flow reactor | a tube in which nothing mixes along the way | @def:tnk-plug-flow | thiết bị phản ứng dòng đẩy lí tưởng |
 | space time | the volume of a vessel divided by the flow at its inlet | @def:tnk-space-time | thời gian thể tích |
 | Damköhler number | the time that is given, divided by the time that the reaction needs | @def:tnk-damkohler | số Damköhler |
 | differential reactor | a bed so thin that the rate is nearly the same in all of it | @def:rfd-differential-reactor | thiết bị phản ứng vi phân |
