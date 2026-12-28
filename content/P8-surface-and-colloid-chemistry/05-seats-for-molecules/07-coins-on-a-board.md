@@ -24,7 +24,7 @@ No chemical, no heat and no sharp tool is used, so there is no pictogram. The da
 - **Adult:** a reader under 14 plays with an adult beside.
 - **Afterwards:** wash your hands with soap, because many people have touched the coins.
 - **Throw away:** nothing. The coins go back into the purse and the dice into their box.
-- **If something goes wrong:** if somebody has swallowed a coin or a die, or perhaps has, call the emergency number of your country at once. Do the same if somebody breathes badly after a piece was in the mouth. Do not wait for a sign, and do not make the person vomit. Write the number here before you start: ______
+- **If something goes wrong:** if somebody has swallowed a coin or a die, or perhaps has, call the emergency number of your country at once. Do the same if somebody breathes badly after a piece was in the mouth. Do not wait for a sign, and do not make the person vomit [@poisoncontrolfirstaid2026]. Write the number here before you start: ______
 
 :::
 

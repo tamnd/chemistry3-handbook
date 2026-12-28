@@ -50,7 +50,7 @@ We want the amount $n$. The quick way is to count the molecules floor by floor. 
 The floors of the towers, one above the other, drawn for $x = 0.5$. Lay them in one row, and they have a length with an end, though there are endlessly many of them.
 :::
 
-::: derivation thm:bet-equation (The BET equation) {lean="none: a geometric row, summed for x between 0 and 1"}
+::: derivation der:bet-equation (The BET equation) {lean="none: a geometric row, summed for x between 0 and 1"}
 *All floors.* The floors make a geometric row, and for $x < 1$ it has a finite sum:
 $$ \frac{n}{n_\mathrm{m}} = \theta_1\,(1 + x + x^2 + \dots) = \frac{\theta_1}{1-x}. $$ {#eq:bet-floors}
 
