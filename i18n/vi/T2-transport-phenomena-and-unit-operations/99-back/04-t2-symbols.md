@@ -70,8 +70,8 @@ Chữ $R$ gây rắc rối nhiều nhất. Hãy nhìn đơn vị của nó: m, m
 
 ## Một thứ, hai cái tên {#sec:t2-two-names}
 
-- *Đối lưu* (convection) trong sách này là sự truyền giữa một bức vách và một chất lỏng hay chất khí đang chuyển động. Các sách khác dùng từ ấy cho mọi sự mang đi theo dòng chảy. Khi ấy chúng tôi nói *sự mang đi theo dòng chảy*.
-- *Hệ số truyền nhiệt tổng* (overall coefficient), *U-value* và *heat transmittance* là một đại lượng. Cửa sổ của một ngôi nhà có nó, và các tấm của nhà máy sữa cũng có nó.
+- *Đối lưu* (convection) trong sách này là sự truyền giữa một bức vách và một chất lỏng hay chất khí đang chuyển động. Các sách khác dùng từ ấy cho mọi sự mang đi theo dòng chảy. Với nghĩa ấy, chúng tôi nói *sự mang đi theo dòng chảy*.
+- *Hệ số truyền nhiệt tổng* (overall coefficient), *U-value* và *heat transmittance* là cùng một đại lượng. Cửa sổ của một ngôi nhà có nó, và các tấm của nhà máy sữa cũng có nó.
 - *Độ bay hơi tương đối* (relative volatility) và *hệ số tách* (separation factor) là cùng một con số, khi nói về hai chất lỏng đang sôi.
 - *Độ ẩm tới hạn* (critical moisture) không liên quan gì đến điểm tới hạn của Tập P3. Đó chỉ là chỗ mà một đường cong bị bẻ gập.
 - *Độ nhớt động học* (kinematic viscosity) và *hệ số khuếch tán động lượng* (momentum diffusivity) đều là $\eta/\rho$. Sách này viết hẳn phân số ấy ra.

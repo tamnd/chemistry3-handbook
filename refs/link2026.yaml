@@ -1,0 +1,15 @@
+key: link2026
+type: article
+authors: [Carolin Link, Lars Puiman, Ralf Takors]
+title: "Simulating large-scale biotech bubble columns: challenges and insights from the parcel approach"
+journal: Bioprocess and Biosystems Engineering
+volume: 49
+number: 9
+year: 2026
+pages: "2441"
+doi: 10.1007/s00449-026-03397-5
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts, for the surface, the size of the bubbles and the coefficient in the simulated column. These are results of a simulation and not of a measurement."
+uses:
+  T6/12: "The surface between gas and liquid in a large column, simulated."

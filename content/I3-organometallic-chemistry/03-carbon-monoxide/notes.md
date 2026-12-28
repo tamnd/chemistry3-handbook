@@ -41,7 +41,7 @@ The substances of this chapter are formulas and numbers. You need none of them, 
 | Substance | Lines |
 | --- | --- |
 | carbon monoxide | burns easily (H220); toxic if breathed in (H331); may harm an unborn child (H360) [@pubchem2026]; no colour and no smell, and a poison that kills people at home [@nhscarbonmonoxide2025] |
-| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330); suspected of causing cancer (H351) [@pubchem2026] |
+| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330); may harm an unborn child (H360); suspected of causing cancer (H351) [@pubchem2026] |
 | iron pentacarbonyl | burns easily (H225); fatal if swallowed, on the skin or breathed in (H300, H310, H330) [@pubchem2026] |
 | vanadium hexacarbonyl | toxic if swallowed (H301), fatal if breathed in (H330) [@pubchem2026] |
 | chromium hexacarbonyl | toxic if swallowed (H301), may cause cancer if breathed in (H350i) [@pubchem2026] |

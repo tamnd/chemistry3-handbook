@@ -27,7 +27,7 @@ Bên trái là hình sai: có người đứng ở cửa và nói không. Bên p
 ::: misconception mis:jmp-twins-do-not-shake (Nitơ không dao động, vì nó không hấp thụ ánh sáng hồng ngoại)
 Có người nhìn phổ, không thấy vạch nào, rồi kết luận rằng không có chuyển động. Chúng tôi không tìm thấy nghiên cứu nào về chuyện này.
 
-Nitơ dao động ở khoảng 2330 cm⁻¹ [@huberherzberg2026], nhanh hơn carbon monoxide một chút, và nó cũng quay. Ánh sáng hồng ngoại không bám được vào các chuyển động này, vì hai đầu bằng nhau ở mọi thời điểm. Một loại ánh sáng khác, ánh sáng bị tán xạ, thì thấy chúng (Chương 7).
+Nitơ dao động ở khoảng 2330 cm⁻¹ [@huberherzberg2026], nhanh hơn carbon monoxide một chút, và nó cũng quay. Ánh sáng hồng ngoại không bám được vào các chuyển động này, vì hai đầu giống nhau ở mọi thời điểm. Một loại ánh sáng khác, ánh sáng bị tán xạ, thì thấy chúng (Chương 7).
 
 *Một câu hay hơn:* phổ cho thấy các chuyển động mà ánh sáng bám vào được, và một vạch vắng mặt không nói gì về chuyển động (@sec:jmp-shake-it).
 :::
@@ -45,7 +45,7 @@ Mỗi quy tắc trong chương này đều đi ra từ một tích phân và hì
 ## Một con đường cho điện tích? {#sec:jmp-no-path}
 
 ::: misconception mis:jmp-wave-is-a-path (Đường cong của hàm sóng là con đường mà electron chạy trên đó)
-Trong các hình của chúng ta, đường cong đi lên đi xuống qua cái hộp, và trông như một con đường. Một nhóm quanh Jordan Beck hỏi các sinh viên hoá lí về những phân tử dao động và quay. Họ báo cáo rằng một phần đáng kể các sinh viên chật vật với ý nghĩa của hàm sóng [@beck2020]. (Chúng tôi đọc bản tóm tắt, chưa đọc cả bài báo.)
+Trong các hình của chúng ta, đường cong đi lên đi xuống qua cái hộp, và trông như một con đường. Nhóm của Jordan Beck đã hỏi các sinh viên hoá lí về những phân tử dao động và quay. Họ báo cáo rằng một phần đáng kể các sinh viên chật vật với ý nghĩa của hàm sóng [@beck2020]. (Chúng tôi đọc bản tóm tắt, chưa đọc cả bài báo.)
 
 Độ cao của đường cong không phải là một vị trí. Bình phương của nó nói xác suất tìm thấy electron ở vị trí bên dưới là bao nhiêu. Trong một trạng thái, không có gì chạy dọc theo đường cong, và không có gì đi qua đi lại. Có chuyển động khi *hai* trạng thái trộn vào nhau, và cái chuyển động là đám mây.
 
@@ -56,8 +56,8 @@ Trong các hình của chúng ta, đường cong đi lên đi xuống qua cái h
 
 | Câu hỏi | Đo được | Tính ra từ một mô hình | Còn bỏ ngỏ |
 | -------------- | -------------- | -------------- | -------------- |
-| Tốc độ có đi theo bình phương không? | thời gian sống của OH trong một cái bẫy [@vandemeerakker2005] | chính thời gian sống ấy, từ moment lưỡng cực | ở đây không có gì |
+| Tốc độ có tỉ lệ với bình phương không? | thời gian sống của OH trong một cái bẫy [@vandemeerakker2005] | chính thời gian sống ấy, từ moment lưỡng cực | ở đây không có gì |
 | 2p của hydrogen sống bao lâu? | ở đây không dùng đến | 1,60 ns; các bảng cũng ghi thế [@kramida2024] | ở đây không có gì |
-| Hai bậc của CO mạnh đến đâu? | các vạch mà tác giả của danh sách đã khớp | diện tích của cả dải [@exomolco] | các vạch yếu nhất tốt đến đâu |
-| Dải tứ cực mạnh đến đâu? | ở đây không dùng đến | 1,3 × 10⁻⁹ của dải thứ nhất [@exomolco] | con số này tốt đến đâu |
+| Hai bậc của CO mạnh đến đâu? | các vạch mà tác giả của danh sách đã khớp | diện tích của cả dải [@exomolco] | các vạch yếu nhất đáng tin đến đâu |
+| Dải tứ cực mạnh đến đâu? | ở đây không dùng đến | 1,3 × 10⁻⁹ của dải thứ nhất [@exomolco] | con số này đáng tin đến đâu |
 | Vạch ở 21 cm chờ bao lâu? | chính vạch ấy [@wikipediahydrogenline2026] | 11 triệu năm | không ai chờ một nguyên tử |

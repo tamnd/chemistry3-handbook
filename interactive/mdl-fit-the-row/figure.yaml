@@ -1,0 +1,56 @@
+# T6, chapter 8. Ten invented points and the curve of a row of N equal tanks with the mean m. The sliders are 10 N and 20 m.
+# E = N^N x^(N-1) exp(-N x)/(Gamma(N) m) with x = t/m. Spread m/sqrt(N). Conversion for k = 0.6 per min. The still picture is figs/T6/t6-08-fit-the-row.
+inputs:
+  - key: n
+    label: {en: "Number of tanks, in tenths", vi: "Số bình, tính theo phần mười"}
+    min: 10
+    max: 100
+    step: 1
+    start: 15
+  - key: m
+    label: {en: "Mean time, in twentieths of a minute", vi: "Thời gian trung bình, phần hai mươi phút"}
+    min: 40
+    max: 100
+    step: 1
+    start: 80
+readout:
+  - key: wide
+    label: {en: "Spread in min", vi: "Độ rộng, phút"}
+    digits: 2
+  - key: gap
+    label: {en: "Largest distance from a point", vi: "Khoảng cách lớn nhất tới một điểm"}
+    digits: 3
+  - key: conv
+    label: {en: "X of the row, with k = 0.6 per min", vi: "X của dãy bình, k = 0,6 mỗi phút"}
+    digits: 3
+say:
+  short:
+    en: "The mean is too short. The hill stands too far to the left."
+    vi: "Trung bình quá ngắn. Ngọn đồi đứng lệch sang trái."
+  long:
+    en: "The mean is too long. The hill stands too far to the right."
+    vi: "Trung bình quá dài. Ngọn đồi đứng lệch sang phải."
+  broad:
+    en: "The mean is right, and the hill is too broad. Take more tanks."
+    vi: "Trung bình đã đúng, mà ngọn đồi quá rộng. Hãy thêm bình."
+  narrow:
+    en: "The mean is right, and the hill is too narrow. Take fewer tanks."
+    vi: "Trung bình đã đúng, mà ngọn đồi quá hẹp. Hãy bớt bình."
+  good:
+    en: "The mean is 3.35 min and the spread 1.84 min, or nearly. The row fits, though not each point."
+    vi: "Trung bình 3,35 phút và độ rộng 1,84 phút, hoặc gần như vậy. Dãy bình khớp, dù không khớp từng điểm."
+checks:
+  - in: {n: 15, m: 80}
+    out: {wide: 3.2659863237109046, gap: 0.0769003868438628, conv: 0.7614716642515221, say: long}
+  - in: {n: 33, m: 67}
+    out: {wide: 1.844114306586654, gap: 0.031045830002818298, conv: 0.7918942490346071, say: good}
+  - in: {n: 10, m: 67}
+    out: {wide: 3.35, gap: 0.29850746268656714, conv: 0.6677740863787376, say: broad}
+  - in: {n: 60, m: 67}
+    out: {wide: 1.3676317730539413, gap: 0.11012808560929266, conv: 0.823350502733931, say: narrow}
+  - in: {n: 33, m: 50}
+    out: {wide: 1.3762047064079508, gap: 0.09884779185354664, conv: 0.709597789212731, say: short}
+  - in: {n: 100, m: 100}
+    out: {wide: 1.5811388300841895, gap: 0.22353761661789923, conv: 0.9274618497135942, say: long}
+  - in: {n: 10, m: 40}
+    out: {wide: 2.0, gap: 0.5, conv: 0.5454545454545454, say: short}

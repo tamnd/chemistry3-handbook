@@ -42,7 +42,7 @@ Three towers with the same number of floors. Twice the feed needs twice the area
 
 What sets the highest speed? A drop in the rising vapour feels its weight and the drag of the vapour. If the vapour is too fast, the drop goes up with it. A correlation of Souders and Brown says
 $$ u_\mathrm{max} = k\,\sqrt{\frac{\rho_\mathrm{L} - \rho_\mathrm{V}}{\rho_\mathrm{V}}} . $$ {#eq:dst-souders}
-Here $\rho_\mathrm{L}$ and $\rho_\mathrm{V}$ are the densities of liquid and vapour. The factor $k$ is measured and not computed. For a vessel with a mesh that catches the drops one source gives 0.107 m/s, and for a rough size without the mesh one takes half of it [@wikipediasoudersbrown2026]. We take $k = 0.054$ m/s, which is a guess for our tower and no design. With $\rho_\mathrm{V} = 2.84$ kg/m³ from the gas law and with 800 kg/m³ for the liquid, a round number of ours, the speed is 0.90 m/s.
+Here $\rho_\mathrm{L}$ and $\rho_\mathrm{V}$ are the densities of liquid and vapour. The factor $k$ is measured and not computed. For a mesh of wire that catches the drops, a report for the environment agency of the United States gives 0.35 ft/s for most cases, and this is 0.107 m/s [@calvert1975, p. 69]. An encyclopedia page says that one takes half of it for a rough size without the mesh [@wikipediasoudersbrown2026]. We found no second source for this half. We take $k = 0.054$ m/s, which is a guess for our tower and no design. With $\rho_\mathrm{V} = 2.84$ kg/m³ from the gas law and with 800 kg/m³ for the liquid, a round number of ours, the speed is 0.90 m/s.
 
 The square root tells you something useful. Thin vapour may go fast, but there is so much of it that the tower must still be wide. We need this in @sec:dst-vacuum.
 

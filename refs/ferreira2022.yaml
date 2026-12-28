@@ -1,0 +1,15 @@
+key: ferreira2022
+type: article
+authors: ["Ferreira, Hendrik", "Conradie, Marrigje Marianne", "Conradie, Jeanet"]
+title: "Kinetic Study of the Oxidative Addition Reaction between Methyl Iodide and [Rh(imino-β-diketonato)(CO)(PPh)3] Complexes, Utilizing UV-Vis, IR Spectrophotometry, NMR Spectroscopy and DFT Calculations"
+journal: "Molecules"
+volume: "27"
+number: "6"
+pages: "1931"
+year: 2022
+doi: 10.3390/molecules27061931
+accessed: 2026-12-28
+open: true
+note: "Read in part in Europe PMC (PMC8954617), under CC BY 4.0. Table 4 has the rate constants at five temperatures."
+uses:
+  I3/07: "Rate constants of iodomethane and a rhodium complex at five temperatures."

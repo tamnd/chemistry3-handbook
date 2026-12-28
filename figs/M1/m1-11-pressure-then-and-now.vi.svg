@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-11-pressure-then-and-now from figs/M1/m1-11-pressure-then-and-now.py, function pressure_then_and_now; fig:tac-pressure -->
-<metadata id="m3-figure">{"name": "m1-11-pressure-then-and-now", "source": "figs/M1/m1-11-pressure-then-and-now.py", "function": "pressure_then_and_now", "labels": ["fig:tac-pressure"], "sha256": "4cd39ec2c79d221210107e64d86efacc558bc51a18c01fcc1919b37cd9cd277d", "kind": "graph", "sidecar": "9bad28075a41a7a2a2ad3e7cf52b16ad144d16b0c8856b7e09792f6ce16a198f", "alt": "A scale of pressure from 1 to 10,000 atmospheres, each mark ten times the one before. A bar for the old plants lies at 1000 to 2000. Four points for the tests of 1953 stand at 100, 20, 5 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-pressure-then-and-now", "source": "figs/M1/m1-11-pressure-then-and-now.py", "function": "pressure_then_and_now", "labels": ["fig:tac-pressure"], "sha256": "4cd39ec2c79d221210107e64d86efacc558bc51a18c01fcc1919b37cd9cd277d", "kind": "graph", "sidecar": "0816482e8a3aa86a0f3bb5f763d0db761fe1956b6b28c58ba160c1500aae8c31", "alt": "A scale of pressure from 1 to 10,000 atmospheres, each mark ten times the one before. A bar for the old plants lies at 1000 to 2000. Four points for the tests of 1953 stand at 100, 20, 5 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

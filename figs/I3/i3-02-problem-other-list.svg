@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-02-problem-other-list from figs/I3/i3-02-problems.py, function other; fig:ctn-problem-list -->
-<metadata id="m3-figure">{"name": "i3-02-problem-other-list", "source": "figs/I3/i3-02-problems.py", "function": "other", "labels": ["fig:ctn-problem-list"], "sha256": "ace9f3e86754cd465735ff7c226202f9572d2956e26720143525df8ff57882d2", "kind": "graph", "alt": "Bars for the totals of fourteen ions with six water. 13: 1, 14: 1, 15: 2, 16: 2, 17: 2, 18: 2, 19: 1, 20: 1, 21: 1, 22: 1. No number stands out."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-problem-other-list", "source": "figs/I3/i3-02-problems.py", "function": "other", "labels": ["fig:ctn-problem-list"], "sha256": "6be199f8dfb0bf27be9c3e9186d6490c0e6296b222468332241e45f1d7f919f6", "kind": "graph", "alt": "Bars for the totals of fourteen ions with six water. 13: 1, 14: 1, 15: 2, 16: 2, 17: 2, 18: 2, 19: 1, 20: 1, 21: 1, 22: 1. No number stands out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

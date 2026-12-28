@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-04-chloride-ends-and-bridges from figs/I3/i3-04-salt.py, function ends; fig:hap-chloride-ends -->
-<metadata id="m3-figure">{"name": "i3-04-chloride-ends-and-bridges", "source": "figs/I3/i3-04-salt.py", "function": "ends", "labels": ["fig:hap-chloride-ends"], "sha256": "12a910f225d7604aff0748e09265ef95c3e9afe0c135973de44ca3f55b8b4dda", "kind": "graph", "alt": "A scale from 224 to 240 pm with nine points in three rows. At the end: 225.7, 226.1, 227.4. In the bridge, across from chloride: 232.4, 232.5, 232.8. In the bridge, across from ethene: 236.3, 236.6, 237.6."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-chloride-ends-and-bridges", "source": "figs/I3/i3-04-salt.py", "function": "ends", "labels": ["fig:hap-chloride-ends"], "sha256": "bb96ae6e83bc76870f30ae0354d9d0271896a28a4d5ce6648fe5ef604d339e96", "kind": "graph", "alt": "A scale from 224 to 240 pm with nine points in three rows. At the end: 225.7, 226.1, 227.4. In the bridge, across from chloride: 232.4, 232.5, 232.8. In the bridge, across from ethene: 236.3, 236.6, 237.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

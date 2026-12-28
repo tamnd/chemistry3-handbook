@@ -32,7 +32,7 @@ Count again with the blocks. Four blocks of the first kind have one small place 
 
 ## The oxide ions can move a little {#sec:pvk-oxygen-moves}
 
-In the stack of Chapter 2 no ball has a choice. In spinel the oxide ion has one. Look at one of them: its neighbours are one metal in a small hole and three in large holes. It can come nearer to the first and go away from the three, or the other way round. The plan of the crystal stays the same.
+In the stack of Chapter 3 no ball has a choice. In spinel the oxide ion has one. Look at one of them: its neighbours are one metal in a small hole and three in large holes. It can come nearer to the first and go away from the three, or the other way round. The plan of the crystal stays the same.
 
 So the whole crystal has two numbers and not one. The first is the edge $a$. The second says where on the diagonal of the cube the oxide ion sits. It is called $u$.
 

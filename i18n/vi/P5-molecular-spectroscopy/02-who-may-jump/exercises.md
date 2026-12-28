@@ -39,7 +39,7 @@ Mức trên của một trong hai vạch vàng của natri rơi xuống với t�
 ::: exercise exr:jmp-direction-of-a-moment {level=1 kind=computation}
 Mũi tên của một phẩm màu phẳng có độ lớn 8 D và nằm dọc theo trục $x$. Ánh sáng đi đến dọc theo trục $z$.
 
-- *(a)* Trường của ánh sáng chỉ dọc theo $x$. Rồi nó chỉ dọc theo $y$. Rồi nó đứng ở góc 45° giữa hai trục ấy. Trong mỗi trường hợp, phẩm màu có bao nhiêu phần của độ mạnh trọn vẹn?
+- *(a)* Trường của ánh sáng hướng theo trục $x$. Rồi nó hướng theo trục $y$. Rồi nó nằm ở góc 45° giữa hai trục ấy. Trong mỗi trường hợp, phẩm màu có bao nhiêu phần của độ mạnh trọn vẹn?
 - *(b)* Ở góc nào thì phần ấy là một phần tư?
 - *(c)* Phẩm màu được hoà tan trong nước. Bây giờ bạn nhận được phần nào, và vì sao nó không tuỳ vào hướng của trường?
 :::
@@ -50,7 +50,7 @@ Mũi tên của một phẩm màu phẳng có độ lớn 8 D và nằm dọc th
 - *(a)* Dải thứ hai nằm ở đâu so với hai lần dải thứ nhất? Chỗ khác nhau ấy nói gì về cái thang?
 - *(b)* Nó mạnh bằng bao nhiêu so với dải thứ nhất?
 - *(c)* Nó phá quy tắc nào, và quy tắc ấy được làm ra cho mô hình nào?
-- *(d)* Còn thiếu gì? Hãy kể tên một nhóm vạch mà chính chất khí ấy phải có ở tít bên dưới, nếu moment lưỡng cực lúc nghỉ của nó khác 0.
+- *(d)* Còn thiếu gì? Hãy kể tên một nhóm vạch mà chính chất khí ấy phải có ở số sóng thấp hơn nhiều, nếu moment lưỡng cực lúc nghỉ của nó khác 0.
 :::
 
 ## Hai ý
@@ -82,7 +82,7 @@ Từ trạng thái 1 của cái hộp, ánh sáng có thể dẫn đến các tr
 :::
 
 ::: exercise exr:jmp-mean-of-a-direction {level=2 kind=derivation}
-Trong một chất khí, mũi tên của các moment lưỡng cực chuyển mức chỉ theo mọi hướng.
+Trong một chất khí, mũi tên của các moment lưỡng cực chuyển mức hướng về mọi phía.
 
 - *(a)* Bình phương của các bóng mà một mũi tên dài 1 đổ xuống ba trục $x$, $y$ và $z$ cộng lại bằng 1. Vì sao? Vậy trung bình của mỗi bình phương là bao nhiêu?
 - *(b)* Tìm ra kết quả ấy từ một tích phân. Phần các hướng nằm giữa $\theta$ và $\theta + \mathrm{d}\theta$ là $\tfrac12\sin\theta\,\mathrm{d}\theta$.
@@ -102,7 +102,7 @@ Trong một bước nhảy nhờ lưỡng cực, photon mang đến một đơn 
 Trong một cái ống dài 1 cm, dải thứ nhất của carbon monoxide lấy đi một phần mười ánh sáng ở giữa vạch mạnh nhất của nó.
 
 - *(a)* Ước lượng chiều dài của một cái ống có cùng chất khí ấy để dải hai bậc lấy đi cùng một phần như vậy. Hãy nói bạn giả thiết gì về bề rộng các vạch.
-- *(b)* Làm như thế cho dải tứ cực, với thừa số $1{,}3 \times 10^{-9}$. So sánh chiều dài ấy với kích thước của một nước hoặc của Trái Đất.
+- *(b)* Làm như thế cho dải tứ cực, với thừa số $1{,}3 \times 10^{-9}$. So sánh chiều dài ấy với kích thước của một quốc gia hoặc của Trái Đất.
 - *(c)* Một cái ống có gương ở mỗi đầu có giúp được không? Trong 1 m, ánh sáng phải đi qua đi lại mấy lần để đủ cho câu *(a)*?
 :::
 
@@ -148,7 +148,7 @@ Một điện trường $\mathcal E$ dọc theo cái hộp làm một bức tư�
 Mọi quy tắc đều cho phép một vạch, mà không ai thấy nó. Hãy tìm càng nhiều lí do càng tốt, và với mỗi lí do cho một con số hoặc một ví dụ từ tập này. Ít nhất hãy dùng những gợi ý sau.
 
 - *(a)* Moment lưỡng cực chuyển mức có thể nhỏ mà không bằng 0. Bước 1 lên 4 trong cái hộp yếu đến đâu?
-- *(b)* Trạng thái mà vạch bắt đầu phải có phân tử. Ở 298 K có bao nhiêu phân tử carbon monoxide ở $v = 1$? Bậc là 2143 cm⁻¹, còn $kT$ là 207 cm⁻¹.
+- *(b)* Ở trạng thái mà từ đó vạch bắt đầu phải có phân tử. Ở 298 K có bao nhiêu phân tử carbon monoxide ở $v = 1$? Bậc là 2143 cm⁻¹, còn $kT$ là 207 cm⁻¹.
 - *(c)* Đường đi lên và ánh sáng được gọi ra có thể triệt tiêu nhau. Khi nào?
 - *(d)* Máy đo có vai trò gì ở đây?
 :::

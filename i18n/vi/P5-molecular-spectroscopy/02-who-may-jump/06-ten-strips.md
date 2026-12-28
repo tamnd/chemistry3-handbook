@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Tích phân nghe như chuyện của người chuyên môn. Thật ra nó là một tổng có nhiều phần nhỏ, và mười phần là đủ để thấy nó có bằng 0 hay không. Vậy hãy cộng một moment lưỡng cực chuyển mức bằng tay, và tận mắt thấy qua cây bút chì của mình rằng một cánh cửa đang đóng.
+Tích phân nghe như chuyện của người chuyên môn. Thật ra nó là một tổng có nhiều phần nhỏ, và mười phần là đủ để thấy nó có bằng 0 hay không. Vậy hãy cộng một moment lưỡng cực chuyển mức bằng tay, và tự tay kiểm tra bằng bút chì rằng một cánh cửa đang đóng.
 
 Trước khi bắt đầu, hãy viết hai dự đoán cho một cái hộp dài 1. Tổng cho bước 1 lên 2 sẽ là ______. Tổng cho bước 1 lên 3 sẽ là ______.
 
@@ -22,7 +22,7 @@ Bạn cần một cây bút chì, giấy kẻ ô và một máy tính đơn gi�
 Tờ làm bài. Hai hàng đầu của các tích đã điền sẵn, còn tám hàng chờ bạn.
 :::
 
-1. **Dấu trước.** Vẽ một hàng mười dải cho bước nhảy từ 1 lên 2, và đánh dấu điểm giữa. Lần này hãy tính vị trí từ điểm giữa, nên bên trái là trừ và bên phải là cộng. Với mỗi dải, chỉ viết dấu của tích ba thừa số: trạng thái 1, vị trí, trạng thái 2. @fig:jmp-lab-signs cho thấy những dải đầu tiên.
+1. **Dấu trước.** Vẽ một hàng mười dải cho bước nhảy từ 1 lên 2, và đánh dấu điểm giữa. Lần này hãy tính vị trí từ điểm giữa, nên bên trái mang dấu trừ và bên phải mang dấu cộng. Với mỗi dải, chỉ viết dấu của tích ba thừa số: trạng thái 1, vị trí, trạng thái 2. @fig:jmp-lab-signs cho thấy những dải đầu tiên.
 2. **Làm như thế cho bước 1 lên 3.** Bây giờ bạn nói được tổng nào sẽ bằng 0 chưa?
 
 ::: figure fig:jmp-lab-signs {fig=p5-02-lab-plus-minus width=0.9}
@@ -54,7 +54,7 @@ Hãy làm phần của mình trước. Đây là các tích của chúng tôi, v
 
 *Với mốc 0 ở giữa*, các tích cho bước 1 lên 2 là −0,044; −0,255; −0,352; −0,215 và −0,031 ở bên trái, và đúng năm con số ấy ở bên phải, theo thứ tự ngược lại. Cả mười đều âm. Tổng lại là −1,79, và kết quả là −0,180.
 
-**Các con số nói gì.** Với mốc 0 ở giữa, bạn thấy lí do của mỗi kết quả. Với bước 1 lên 2, hai bên đẩy về cùng một hướng. Với bước 1 lên 3, mỗi dải ở bên trái có một bạn ở bên phải, trái dấu với nó. Không dải nào bằng 0, mà tổng thì bằng 0. Cửa đóng vì hai nửa triệt tiêu nhau, không phải vì ở đó không có gì.
+**Các con số nói gì.** Với mốc 0 ở giữa, bạn thấy lí do của mỗi kết quả. Với bước 1 lên 2, hai bên đẩy về cùng một hướng. Với bước 1 lên 3, mỗi dải ở bên trái có một dải tương ứng ở bên phải, trái dấu với nó. Không dải nào bằng 0, mà tổng thì bằng 0. Cửa đóng vì hai nửa triệt tiêu nhau, không phải vì ở đó không có gì.
 
 **Nếu số của bạn khác.** Nếu tổng cho bước 1 lên 2 ra gần +4,29, bạn đã đánh rơi các dấu trừ ở nửa bên phải. Nếu nó gần +1,25, bạn mới chỉ cộng nửa bên trái. Nếu tổng cho bước 1 lên 3 không gần 0, hãy xem lại dấu của trạng thái 3 trong khoảng từ 0,35 đến 0,65.
 

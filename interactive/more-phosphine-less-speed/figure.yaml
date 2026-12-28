@@ -1,0 +1,50 @@
+# I3, chapter 10. A waiting complex W gives a phosphine P away and becomes A, which works. K = [A][P]/[W], and the share that works is 1/(1 + [P]/K). The still
+# picture is figs/I3/i3-10-curves.py, i3-10-more-phosphine-less-speed, at four times K.
+inputs:
+  - key: phosphine
+    label: {en: "Free phosphine, in multiples of K", vi: "Phosphine tự do, tính bằng số lần K"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 4
+readout:
+  - key: works
+    label: {en: "Speed, and share that works", vi: "Tốc độ, cũng là phần đang làm việc"}
+    unit: "%"
+    digits: 1
+  - key: waits
+    label: {en: "Share that waits", vi: "Phần đang chờ"}
+    unit: "%"
+    digits: 1
+say:
+  none:
+    en: "No free phosphine in this model: all the metal works. Now add a little."
+    vi: "Trong mô hình này không có phosphine tự do: toàn bộ kim loại làm việc. Bây giờ hãy thêm một ít."
+  little:
+    en: "Less phosphine than K. More than half of the metal works."
+    vi: "Phosphine ít hơn K. Hơn một nửa kim loại làm việc."
+  same:
+    en: "As much phosphine as K. Half of the metal waits and half works. So you can read K from the curve."
+    vi: "Phosphine bằng đúng K. Một nửa kim loại chờ, một nửa làm việc. Vì vậy bạn đọc được K từ đường cong."
+  more:
+    en: "Most of the metal waits now. Double the phosphine: does the speed fall to a half already?"
+    vi: "Bây giờ phần lớn kim loại đang chờ. Hãy tăng phosphine gấp đôi: tốc độ đã giảm còn một nửa chưa?"
+  much:
+    en: "Far above K. Twice the phosphine gives nearly half the speed: an order close to minus one."
+    vi: "Cao hơn K rất nhiều. Phosphine gấp đôi thì tốc độ chỉ còn gần một nửa: bậc gần bằng âm một."
+# From the second form of the law: the share that waits is [P]/(K + [P]).
+checks:
+  - in: {phosphine: 0}
+    out: {works: 100, waits: 0, say: none}
+  - in: {phosphine: 0.5}
+    out: {works: 66.6666666667, waits: 33.3333333333, say: little}
+  - in: {phosphine: 1}
+    out: {works: 50, waits: 50, say: same}
+  - in: {phosphine: 4}
+    out: {works: 20, waits: 80, say: more}
+  - in: {phosphine: 8}
+    out: {works: 11.1111111111, waits: 88.8888888889, say: more}
+  - in: {phosphine: 10}
+    out: {works: 9.09090909091, waits: 90.9090909091, say: much}
+  - in: {phosphine: 20}
+    out: {works: 4.7619047619, waits: 95.2380952381, say: much}

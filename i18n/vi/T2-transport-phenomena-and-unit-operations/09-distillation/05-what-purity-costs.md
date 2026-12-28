@@ -1,7 +1,7 @@
 ---
 title: Độ tinh khiết giá bao nhiêu
 source: content/T2-transport-phenomena-and-unit-operations/09-distillation/05-what-purity-costs.md
-source_hash: 0b67b73d
+source_hash: a0e40d14
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Ba cái tháp có cùng số tầng. Nguyên liệu gấp đôi thì cần diệ
 
 Cái gì đặt ra tốc độ cao nhất? Một giọt nhỏ trong hơi đang đi lên chịu trọng lượng của nó và lực cản của hơi. Nếu dòng hơi quá nhanh, giọt đi lên theo. Một công thức thực nghiệm của Souders và Brown nói
 $$ u_\mathrm{max} = k\,\sqrt{\frac{\rho_\mathrm{L} - \rho_\mathrm{V}}{\rho_\mathrm{V}}} . $$ {#eq:dst-souders}
-Ở đây $\rho_\mathrm{L}$ và $\rho_\mathrm{V}$ là khối lượng riêng của chất lỏng và của hơi. Hệ số $k$ có được nhờ đo, không phải nhờ tính. Với một bình có tấm lưới bắt giọt, một nguồn cho 0,107 m/s, và để ước lượng thô khi không có lưới thì lấy một nửa [@wikipediasoudersbrown2026]. Chúng tôi lấy $k = 0{,}054$ m/s. Đó là một phỏng đoán cho cái tháp của chúng ta, không phải một thiết kế. Với $\rho_\mathrm{V} = 2{,}84$ kg/m³ theo định luật khí và 800 kg/m³ cho chất lỏng, một số tròn của chúng tôi, tốc độ là 0,90 m/s.
+Ở đây $\rho_\mathrm{L}$ và $\rho_\mathrm{V}$ là khối lượng riêng của chất lỏng và của hơi. Hệ số $k$ có được nhờ đo, không phải nhờ tính. Với một tấm lưới dây kim loại để bắt giọt, một báo cáo cho cơ quan môi trường của Hoa Kỳ cho 0,35 ft/s trong phần lớn trường hợp, tức là 0,107 m/s [@calvert1975, p. 69]. Một trang bách khoa toàn thư nói rằng để ước lượng thô khi không có lưới thì lấy một nửa [@wikipediasoudersbrown2026]. Chúng tôi không tìm được nguồn thứ hai cho chuyện một nửa này. Chúng tôi lấy $k = 0{,}054$ m/s. Đó là một phỏng đoán cho cái tháp của chúng ta, không phải một thiết kế. Với $\rho_\mathrm{V} = 2{,}84$ kg/m³ theo định luật khí và 800 kg/m³ cho chất lỏng, một số tròn của chúng tôi, tốc độ là 0,90 m/s.
 
 Căn bậc hai nói cho bạn một điều có ích. Hơi loãng được phép đi nhanh, nhưng nó nhiều đến mức tháp vẫn phải rộng. Ta cần điều này ở @sec:dst-vacuum.
 

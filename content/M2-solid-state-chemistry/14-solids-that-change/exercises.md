@@ -29,7 +29,7 @@ Four changes, each with one fact:
 
 - *a*: cristobalite becomes smaller at about 250 °C on each cooling, and nobody can prevent it.
 - *b*: diamond turns to graphite only when it is made extremely hot.
-- *c*: barium titanate at 120 °C. The small ion moves by a few picometres.
+- *c*: barium titanate at 120 °C. On cooling, the small ion moves by about 14 pm.
 - *d*: quartz turns to coesite in a rock on which a meteorite falls, and the coesite is still there today.
 
 1. Which ones are a turn, and which ones a break?

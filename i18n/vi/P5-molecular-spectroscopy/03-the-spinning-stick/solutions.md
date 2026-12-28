@@ -18,13 +18,13 @@ reviewed_by: ""
 ::: answer chk:rgd-colder-or-warmer
 1. B. Răng dài nhất của nó đứng gần số 0 hơn.
 2. Răng dài nhất của A là răng thứ chín, nên nó xuất phát từ $J$ = 8.
-3. Không. Chỗ đứng là của phân tử, còn các độ dài là của nhiệt độ.
+3. Không. Chỗ đứng do phân tử quyết định, còn độ dài do nhiệt độ quyết định.
 4. Từ một $J$ lớn hơn. Với $\tilde B$ nhỏ hơn, các mức nằm sát nhau hơn, và đám đông với lên cao hơn. $\tilde B$ nhỏ đi bốn lần thì $J + 1$ lớn lên khoảng hai lần.
 :::
 
 ::: answer chk:rgd-which-isotope
-1. Của nguyên tử ở xa khối tâm nhất. $\Delta I$ lớn lên theo bình phương của khoảng cách.
-2. Của Y, nguyên tử nằm gần như ngay ở khối tâm. $\Delta I$ của nó gần bằng 0, và khi ấy một sai số nhỏ của hai moment đã lớn hơn hiệu của chúng.
+1. Nguyên tử ở xa khối tâm nhất. $\Delta I$ lớn lên theo bình phương của khoảng cách.
+2. Nguyên tử Y, vì nó nằm gần như ngay ở khối tâm. $\Delta I$ của nó gần bằng 0, và khi ấy một sai số nhỏ của hai moment đã lớn hơn hiệu của chúng.
 3. Ở khối tâm, hoặc gần đó đến mức không phân biệt được.
 :::
 
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: solution exr:rgd-length-of-cs
 - *(a)* $m_\mathrm{r} = 12 \cdot 31{,}972/43{,}972 = 8{,}7252$ u. $B$ bằng nửa vạch, 24 495,49 MHz, nên $\tilde B = 0{,}81708$ cm⁻¹. Khi ấy $R^2 = 168\,576/(8{,}7252 \cdot 0{,}81708) = 23\,646$ pm² và $R = 153{,}8$ pm.
-- *(b)* Ở $J$ = 0. Độ dài là một trung bình trên trạng thái dao động thấp nhất.
+- *(b)* Ở $J$ = 0. Độ dài ấy là giá trị trung bình ở trạng thái dao động thấp nhất.
 - *(c)* Ở $\ce{CS}$, nhưng chỉ khác nhau 2 pm. Cả hai là liên kết đôi hoặc hơn thế một chút.
 :::
 
@@ -67,7 +67,7 @@ reviewed_by: ""
 ::: solution exr:rgd-hill-of-hcl
 - *(a)* 1; 2,71; 3,70; 3,82; 3,28; 2,43; 1,57; 0,89. Tổng có kể cả vài mức phía trên là 20,2, nên tính bằng phần trăm chúng là 5,0; 13,4; 18,3; 18,9; 16,3; 12,0; 7,8; 4,4.
 - *(b)* $J$ = 3, và $J$ = 2 theo sát phía sau. Công thức cho 2,65, nằm giữa hai số ấy.
-- *(c)* Nguyên tử hydrogen nhẹ. Khối lượng rút gọn của $\ce{HCl}$ nhỏ hơn bảy lần, nên $\tilde B$ của nó lớn hơn 5,4 lần, và các mức của nó nằm cách xa nhau hơn.
+- *(c)* Nguyên tử hydrogen nhẹ. Khối lượng rút gọn của $\ce{HCl}$ chỉ bằng một phần bảy, nên $\tilde B$ của nó lớn gấp 5,4 lần, và các mức của nó nằm cách xa nhau hơn.
 - *(d)* Đỉnh chỉ phụ thuộc vào $T/\theta$. Vậy $T = 298 \cdot 2{,}766/15{,}02 = 55$ K.
 :::
 
@@ -88,7 +88,7 @@ reviewed_by: ""
 ::: solution exr:rgd-heavier-carbon
 - *(a)* Thấp hơn. Khối lượng lớn hơn làm moment lớn hơn. Khoảng 4 phần trăm.
 - *(b)* Các khối lượng rút gọn là 6,85621 và 7,17241 u. Vạch nằm ở $115\,271{,}20 \cdot 6{,}85621/7{,}17241 = 110\,189{,}3$ MHz.
-- *(c)* Đo được là 110 201,35 MHz [@jplcatalog2026]. Số này cao hơn 12 MHz, khoảng một phần 9200.
+- *(c)* Đo được là 110 201,35 MHz [@jplcatalog2026]. Số này cao hơn 12 MHz, khoảng 1 phần trong 9200 phần.
 - *(d)* Vạch cao hơn nghĩa là moment nhỏ hơn. Phân tử nặng hơn dao động ít hơn, và độ dài trung bình của nó ngắn hơn 0,006 pm.
 :::
 
@@ -103,7 +103,7 @@ reviewed_by: ""
 - *(a)* Theo bình phương của điện trường.
 - *(b)* $1000 \cdot \sqrt{0{,}1/5{,}68} = 133$ V/cm.
 - *(c)* Chỉ tích của lưỡng cực và điện trường là đáng kể, nên nó cần điện trường gấp đôi, 265 V/cm.
-- *(d)* Độ dời đi theo $\mu^2/B$. Vậy nó là $5{,}68 \cdot (0{,}110/0{,}715)^2 \cdot 6081/57\,636 = 0{,}014$ MHz. Như thế là nhỏ hơn bề rộng của vạch rất nhiều. Điện trường mạnh gấp mười làm nó lớn gấp một trăm.
+- *(d)* Độ dời tỉ lệ với $\mu^2/B$. Vậy nó là $5{,}68 \cdot (0{,}110/0{,}715)^2 \cdot 6081/57\,636 = 0{,}014$ MHz. Như thế là nhỏ hơn bề rộng của vạch rất nhiều. Điện trường mạnh gấp mười làm nó lớn gấp một trăm.
 :::
 
 ::: solution exr:rgd-comb-to-ladder
@@ -116,7 +116,7 @@ reviewed_by: ""
 ::: solution exr:rgd-two-combs-in-one
 - *(a)* 3, 6, 9, 12, 15, 18, 21, 24 và 4, 8, 12, 16, 20, 24.
 - *(b)* 12 và 24 cm⁻¹. Ở đó hai răng đứng chồng lên nhau.
-- *(c)* $\tilde B$ là 1,5 và 2,0 cm⁻¹. Với cùng độ dài thì các khối lượng đi theo chiều ngược lại, 4 trên 3.
+- *(c)* $\tilde B$ là 1,5 và 2,0 cm⁻¹. Với cùng độ dài thì tỉ số các khối lượng là tỉ số đảo ngược, 4 trên 3.
 - *(d)* Ở chiếc lược hẹp. Răng ở cùng một chỗ thì trong chiếc lược này xuất phát từ một mức cao hơn: răng ở 24 cm⁻¹ xuất phát từ $J$ = 7 ở 84 cm⁻¹ trong chiếc lược hẹp, và từ $J$ = 5 ở 60 cm⁻¹ trong chiếc lược rộng. Một chất khí lạnh bỏ mức cao hơn trước. (Với những răng có cùng *số thứ tự* thì ngược lại.)
 :::
 
@@ -144,22 +144,22 @@ Tìm các moment bằng $I = 5{,}053790\times10^9/B$. Rồi đi như trong @ex:r
 :::
 
 ::: hint exr:rgd-which-error
-$R$ đi theo căn bậc hai. Một sai số tương đối của vạch hay của khối lượng chỉ cho độ dài một nửa sai số ấy.
+$R$ phụ thuộc vào chúng qua căn bậc hai. Một sai số tương đối của vạch hay của khối lượng chỉ cho độ dài một nửa sai số ấy.
 
 *Đường đi và kết quả.*
 
 - *(a)* Vạch, độ dãn, khối lượng, độ cứng.
-- *(b)* Vạch: $\tfrac12 \cdot 0{,}0005/115\,271 = 2\times10^{-9}$, hay $2\times10^{-7}$ pm. Độ dãn: $4D$ là 0,73 MHz trên 115 271, một nửa của nó là $3\times10^{-6}$, hay 0,0004 pm. Khối lượng: đổi khối lượng của carbon 0,001 u thì $m_\mathrm{r}$ đổi 0,0048 phần trăm, nên độ dài đổi 0,0027 pm. Độ cứng: 0,26 pm, gấp khoảng một trăm lần khối lượng.
-- *(c)* "113,09 pm, một trung bình trên trạng thái thấp nhất" là câu trung thực. Với điểm thấp nhất của thung lũng, ngay cả 112,8 pm cũng đã nói quá nhiều nếu thiếu những chữ gọi tên nó.
+- *(b)* Vạch: $\tfrac12 \cdot 0{,}0005/115\,271 = 2\times10^{-9}$, hay $2\times10^{-7}$ pm. Độ dãn: $4D$ là 0,73 MHz trên 115 271, một nửa của nó là $3\times10^{-6}$, hay 0,0004 pm. Khối lượng: đổi khối lượng của carbon 0,001 u thì $m_\mathrm{r}$ đổi 0,0048 phần trăm, nên độ dài đổi 0,0027 pm. Độ cứng: 0,26 pm, gấp khoảng một trăm lần lỗi do khối lượng.
+- *(c)* "113,09 pm, giá trị trung bình ở trạng thái thấp nhất" là câu trung thực. Với điểm thấp nhất của thung lũng, ngay cả 112,8 pm cũng đã nói quá nhiều nếu thiếu những chữ gọi tên nó.
 :::
 
 ::: hint exr:rgd-why-oxygen-is-short
-Hãy theo dấu từng bước một. Đừng tính độ dài nào trước câu (c).
+Hãy theo dõi dấu cộng hay trừ qua từng bước. Đừng tính độ dài nào trước câu (c).
 
 *Đường đi và kết quả.*
 
 - *(a)* Quá nhỏ.
-- *(b)* $\Delta I$ là moment nặng trừ moment nhẹ, nên nó cũng quá nhỏ. $z_\mathrm{O}$ đi theo căn bậc hai của nó và ra quá nhỏ.
+- *(b)* $\Delta I$ là moment nặng trừ moment nhẹ, nên nó cũng quá nhỏ. $z_\mathrm{O}$ tỉ lệ với căn bậc hai của nó, nên cũng ra quá nhỏ.
 - *(c)* $\Delta I = 1{,}939425 \cdot 168{,}425^2 = 55\,015{,}6$ u pm². Đo được là 54 862,9. Vậy còn thiếu 153 u pm², tức 1,7 phần vạn của moment. Tính ra độ dài thì đó là khoảng 0,01 pm.
 - *(d)* Oxygen có vẻ quá gần, nên phần của nó trong moment quá nhỏ. Moment của cả phân tử thì cố định, và phần còn lại phải đến từ carbon và lưu huỳnh. Chúng buộc phải đứng xa nhau hơn.
 :::
