@@ -574,7 +574,7 @@
   term:
     en: nonstoichiometry
     vi: tính không hợp thức
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/01-a-label-that-is-wrong
   prerequisites: [vacancy, oxidation-number]
 - id: defect-equilibrium
   term:
@@ -582,7 +582,7 @@
     vi: cân bằng khuyết tật
   forms:
     en: [defect equilibria]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/03-air-as-a-partner
   prerequisites: [kroger-vink-notation, equilibrium-constant]
 - id: solid-solution
   term:
@@ -590,7 +590,7 @@
     vi: dung dịch rắn
   forms:
     en: [solid solutions]
-  home: M2/10-formulas-that-are-not-whole
+  home: M2/10-formulas-that-are-not-whole/04-one-ion-for-another
   prerequisites: [structure-type, entropy]
 - id: fast-ion-conductor
   term:

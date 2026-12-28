@@ -452,7 +452,7 @@ def still(c):
 
 @figure("p8-05-lab-coins", size=(FULL, 2.9), aspect="auto", kind="apparatus",
         alt="A board of six times six fields with numbers from 1 to 6 on two sides. Eight coins lie on fields. Beside it a pile of twelve coins, two dice, a sheet with a table, "
-            "and a cup with a lid for the coins after the game.")
+            "and a card that says: count 20 coins and 2 dice.")
 def coins(c):
     """P8, Chapter 5, fig:sts-lab-board."""
     page(c, FULL, 2.9)
@@ -481,7 +481,7 @@ def coins(c):
     for k, s in enumerate(("round \\quad on the board", "1 \\quad \\quad ....", "2 \\quad \\quad ....", "3 \\quad \\quad ....", "and so on")):
         words(c, 7.5, 3.45 - 0.6 * k, s, pos="right")
     card(c, 11.4, 1.1, 13.1, 3.0, fill="#F3F4F6")
-    lines(c, 11.6, 2.6, ["cup, lid:", "count the", "coins"])
+    lines(c, 11.6, 2.6, ["count:", "20 coins,", "2 dice"])
 
 
 @figure("p8-05-problem-canister", size=(FULL, 2.2), aspect="auto", kind="drawing",

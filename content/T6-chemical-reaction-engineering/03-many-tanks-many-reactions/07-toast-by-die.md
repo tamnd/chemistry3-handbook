@@ -83,7 +83,7 @@ You need a sheet with squares, a ruler and a pencil. Here is the rate of an inve
 
 **One tank.** Its balance is $r = (c_\mathrm{in} - c)/\tau$. On your sheet this is a straight line. It starts at $c_\mathrm{in}$ on the bottom axis and climbs to the left. With $\tau = 0.45$ minutes it reaches the height 1 at $c_\mathrm{in} - 0.45$. Where the line meets the curve, the tank is at work.
 
-**The row.** The feed has 1 mol/L. Draw the line, and find the point. Go straight down to the axis. There you have the feed of the next tank. Draw the next line, with the same slope. Go on until less than 10 percent of A is left.
+**The row.** The feed has 1 mol/L. Draw the line, and find the point. Go straight down to the axis. There you have the feed of the next tank. Draw the next line, with the same slope. Go on until only about 10 percent of A is left.
 
 **Count.** How many tanks do you need?
 :::

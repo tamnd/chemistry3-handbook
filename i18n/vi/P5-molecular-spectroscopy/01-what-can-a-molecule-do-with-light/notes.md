@@ -13,7 +13,7 @@ Con đường của chương này, từ một chỗ khuyết trong ánh sáng đ
 :::
 
 ::: note {for=history}
-Albert Einstein cần đến ánh sáng tự đến và ánh sáng do ánh sáng gọi ra cho một phép tính vào năm 1916 [@wikipediaeinsteincoefficients2026]. Chúng tôi biết điều này từ một bách khoa toàn thư và chưa đọc các bài báo của ông. Charles Townes, James Gordon và Herbert Zeiger làm ra maser đầu tiên năm 1953 [@wikipediamaser2026] và viết về nó năm 1954 [@gordon1954]. Với bài báo của họ, chúng tôi chỉ thấy nhan đề và số trang. Giữa phép tính và cỗ máy là 37 năm, và trong phần lớn những năm ấy không ai thấy ánh sáng được gọi ra có ích gì.
+Albert Einstein cần đến ánh sáng tự phát ra và ánh sáng do ánh sáng gọi ra cho một phép tính vào năm 1916 [@wikipediaeinsteincoefficients2026]. Chúng tôi biết điều này từ một bách khoa toàn thư và chưa đọc các bài báo của ông. Charles Townes, James Gordon và Herbert Zeiger làm ra maser đầu tiên năm 1953 [@wikipediamaser2026] và viết về nó năm 1954 [@gordon1954]. Với bài báo của họ, chúng tôi chỉ thấy nhan đề và số trang. Giữa phép tính và cỗ máy là 37 năm, và trong phần lớn những năm ấy không ai thấy ánh sáng được gọi ra có ích gì.
 :::
 
 ## Những đầu mối còn bỏ ngỏ
@@ -23,7 +23,7 @@ Albert Einstein cần đến ánh sáng tự đến và ánh sáng do ánh sáng
 - *Chữ $A$ nào?* Trong mọi cuốn sách, độ hấp thụ và hệ số Einstein dùng cùng một chữ. Ở đây hệ số có hai chỉ số, $A_{ul}$. Trong phần dẫn ra công thức, chúng tôi bỏ các chỉ số, vì trên trang ấy không có độ hấp thụ nào.
 - *Không có thang cho độ sâu.* Các dải của năm 1960 cho vị trí mà không cho độ sâu. Chỗ nào một hình của chương này cần độ sâu thì độ sâu được tính từ các hằng số của phân tử, và chú thích nói rõ như vậy.
 - *Các hằng số của carbon monoxide.* Bậc dao động thứ nhất là 2143,27 cm⁻¹, và các răng của chiếc lược là 2143,27 cộng hoặc trừ một bậc quay. Lỗ trống của chiếc lược nằm ở chỗ này.
-- *Chất khí và mối nguy của nó.* Với carbon monoxide và hydrogen chloride, tập sách này không cho cách nào để có chúng, không cho lượng nào và áp suất nào. Các phổ có ở đây để đọc, và không phổ nào trong cuốn sách này nói rằng không khí an toàn để thở.
+- *Chất khí và mối nguy của nó.* Với carbon monoxide và hydrogen chloride, tập sách này không chỉ cách lấy chúng ở đâu, không nêu lượng và áp suất nào. Các phổ có ở đây để đọc, và không phổ nào trong cuốn sách này nói rằng không khí an toàn để thở.
 
 ## Các bài thực hành
 
