@@ -1,0 +1,5 @@
+"A graph against the angle from minus 180 to 180 degrees. With s functions only the line is level. With p functions it has a round valley at 0 degrees. With d functions and with functions up to g the valley gets deeper and its bottom narrower, but it stays round. A small drawing shows two electrons at the same distance from a nucleus with the angle between them.": "Đồ thị theo góc từ trừ 180 đến 180 độ. Chỉ với hàm s, đường nằm ngang. Với hàm p, có một thung lũng tròn ở 0 độ. Với hàm d và với các hàm đến g, thung lũng sâu hơn và đáy hẹp hơn, nhưng vẫn tròn. Một hình nhỏ cho thấy hai electron cách hạt nhân bằng nhau và góc giữa chúng."
+"s to g\\strut": "s đến g\\strut"
+"angle\\strut": "góc\\strut"
+"angle between the electrons\\strut": "góc giữa hai electron\\strut"
+"size of the function\\strut": "độ lớn của hàm\\strut"

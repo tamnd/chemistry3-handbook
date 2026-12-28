@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-05-problem-a-family-tree from figs/B3/b3-05-problem-a-family-tree.py, function problem_a_family_tree; fig:dmg-problem-tree -->
-<metadata id="m3-figure">{"name": "b3-05-problem-a-family-tree", "source": "figs/B3/b3-05-problem-a-family-tree.py", "function": "problem_a_family_tree", "labels": ["fig:dmg-problem-tree"], "sha256": "2051587577d1c45ce44a428489c926bd5c5727f7af7001d1f2e3f0eb70eb78cd", "kind": "drawing", "alt": "A tree of cells from one cell to sixteen in five rows. In the last row the cells 5 to 8 and the cell 14 are red. All other rows are drawn without colour and with question marks."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-problem-a-family-tree", "source": "figs/B3/b3-05-problem-a-family-tree.py", "function": "problem_a_family_tree", "labels": ["fig:dmg-problem-tree"], "sha256": "18576ff645ac92a94ea92e1641d0c834187870ac5413c0eba04400facbc31410", "kind": "drawing", "alt": "A tree of cells from one cell to sixteen in five rows. In the last row the cells 5 to 8 and the cell 14 are red. All other rows are drawn without colour and with question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

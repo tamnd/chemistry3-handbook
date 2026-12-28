@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="180.07pt" viewBox="0 0 376.23 180.07">
 <!-- figure i2-12-electrons-that-push from figs/I2/i2-12-electrons.py, function push; fig:exg-push -->
-<metadata id="m3-figure">{"name": "i2-12-electrons-that-push", "source": "figs/I2/i2-12-electrons.py", "function": "push", "labels": ["fig:exg-push"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "orbital", "sidecar": "c768c8d8b6be62ff452cdffa17f6b4269a372123067d33f5ca2e177f6973683d", "alt": "Left: a metal between four ligands, with an electron in an orbital that points at them. The bond to the right one is longer, with an arrow outwards. Right: an orbital that points between the ligands. A newcomer comes in from the corner between two of them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-electrons-that-push", "source": "figs/I2/i2-12-electrons.py", "function": "push", "labels": ["fig:exg-push"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "orbital", "sidecar": "b52e4b42b67f8a22d6d32f14659b66ac3dd4a0267adace3ef1d9d4b21754e277", "alt": "Left: a metal between four ligands, with an electron in an orbital that points at them. The bond to the right one is longer, with an arrow outwards. Right: an orbital that points between the ligands. A newcomer comes in from the corner between two of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

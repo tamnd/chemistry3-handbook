@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-03-twist-becomes-writhe from figs/B3/b3-03-twist-becomes-writhe.py, function twist_to_writhe; fig:pkg-twist-to-writhe -->
-<metadata id="m3-figure">{"name": "b3-03-twist-becomes-writhe", "source": "figs/B3/b3-03-twist-becomes-writhe.py", "function": "twist_to_writhe", "labels": ["fig:pkg-twist-to-writhe"], "sha256": "60425c61a7e6a46d8cf84275d74e534c2377a19fcfa326e737598f86b681b412", "kind": "drawing", "alt": "Four pictures of one ring. Open: twist 497 and writhe 0. With one crossing: 498 and minus 1. With two: 499 and minus 2. With three: 500 and minus 3. The sum is 497 in each."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-twist-becomes-writhe", "source": "figs/B3/b3-03-twist-becomes-writhe.py", "function": "twist_to_writhe", "labels": ["fig:pkg-twist-to-writhe"], "sha256": "62be5b15450c60696db8d31a351f4bb3b1cfe4b8a609cfe68b99c578083ba010", "kind": "drawing", "alt": "Four pictures of one ring. Open: twist 497 and writhe 0. With one crossing: 498 and minus 1. With two: 499 and minus 2. With three: 500 and minus 3. The sum is 497 in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

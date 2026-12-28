@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure i2-13-summary-passports-at-work from figs/I2/i2-13-problems.py, function passports; fig:wrk-summary -->
-<metadata id="m3-figure">{"name": "i2-13-summary-passports-at-work", "source": "figs/I2/i2-13-problems.py", "function": "passports", "labels": ["fig:wrk-summary"], "sha256": "315d5ec68e8db2aa3b56ff008b60a5c214da9dcf33dda108f13d7ed7fb8ff5c4", "kind": "drawing", "sidecar": "a26f9f6cdcbd8b743504898d21b74ec0afcb4aa207a0678afda4af962bd6f40b", "alt": "A table of five jobs with four columns: neighbours, gap, spin and electrons, strength and time. The filled field is the last but one for the ink, the blue; the last for the platinum and the extraction together with the gap; both of the last two for the contrast agent."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-summary-passports-at-work", "source": "figs/I2/i2-13-problems.py", "function": "passports", "labels": ["fig:wrk-summary"], "sha256": "6504c004d06df1534459f890b54734c395462ff3aa8f265f751eebe4a26760ab", "kind": "drawing", "sidecar": "917ad137c0bb36a7fea48e83919fd8ef5c624e78e778df6e2b5d85d8b3c5206d", "alt": "A table of five jobs with four columns: neighbours, gap, spin and electrons, strength and time. The filled field is the last but one for the ink, the blue; the last for the platinum and the extraction together with the gap; both of the last two for the contrast agent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

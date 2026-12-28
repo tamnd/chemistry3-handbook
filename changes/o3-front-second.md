@@ -1,0 +1,3 @@
+- Safety: Volume O3, the labs with beans, coins, dice and paprika now say, as the kit page does, that two people do them and that one of them is an adult. The labs with coins and with paprika ask for two pairs of safety glasses.
+- Safety: O3 Chapter 14, an adult cuts the cards of the court.
+- Fixed: Volume O3, the page on the use of the book says which chapters two of the three ways jump over. The preface names the sign of the charge, and three lines on other pages at the front and the back are clearer.

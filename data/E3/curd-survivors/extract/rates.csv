@@ -1,0 +1,11 @@
+microbe,temperature_c,rate_per_min,rate_sd,d_min,r_squared,se_of_fit
+Salmonella enterica,48,-0.0109,0.0056,91.74,0.488,0.232
+Salmonella enterica,54,-0.0623,0.0148,16.05,0.878,0.282
+Salmonella enterica,60,-0.2222,0.0327,4.50,0.922,0.323
+Salmonella enterica,65,-0.6182,0.1098,1.62,0.835,0.553
+Salmonella enterica,70,-1.2430,0.1653,0.80,0.928,0.281
+Listeria monocytogenes,48,-0.0104,0.0048,96.15,0.706,0.155
+Listeria monocytogenes,54,-0.0427,0.0089,23.42,0.792,0.263
+Listeria monocytogenes,60,-0.1644,0.0215,6.08,0.936,0.210
+Listeria monocytogenes,65,-0.4314,0.0850,2.32,0.870,0.336
+Listeria monocytogenes,70,-1.1173,0.1074,0.90,0.867,0.352

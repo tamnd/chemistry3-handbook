@@ -77,7 +77,7 @@ $300/75 = 4$ nguyên tử. Với "lúc nào cũng thành cặp", nguyên tử c�
 2. Không. Khi ấy chất hơi gồm Hg với 200 và $\ce{HgCl2}$ với 200 là thuỷ ngân. Mọi phần vẫn là 200, như trước.
 3. Nó ủng hộ Kekulé, vì sublimate chính là thứ mà sự tách của ông tạo ra. Nó không phải là bằng chứng, vì lượng ấy nhỏ. Có thể một ít chất hơi tách ra, còn lại vẫn là HgCl.
 4. Đó không phải là một phép đo. Đó là cảm giác xem điều gì thì công bằng giữa hai nguyên tử như nhau. Một cảm giác như thế có thể dẫn đến một câu hỏi hay, nhưng nó không trả lời được câu hỏi nào.
-5. $28{,}87 \times 8{,}35 = 241$. Số 235,7 không phải là số mà tỉ khối cho. Đó là trọng lượng của HgCl, tính từ các nguyên tử. Vậy sách in con số chờ đợi vào chỗ của con số đo được. Hai số lệch nhau 2 phần trăm, và một tỉ khối cũng khó làm tốt hơn thế nhiều.
+5. $28{,}87 \times 8{,}35 = 241$. Số 235,7 không phải là số mà tỉ khối cho. Đó là trọng lượng của HgCl, tính từ các nguyên tử. Vậy sách in con số dự đoán vào chỗ của con số đo được. Hai số lệch nhau 2 phần trăm, và một tỉ khối cũng khó làm tốt hơn thế nhiều.
 :::
 
 ::: solution exr:krl-against-him

@@ -1,0 +1,15 @@
+key: montalbo2011
+type: report
+title: "Life Cycle Assessment of Hand Drying Systems"
+authors:
+  - "Trisha Montalbo"
+  - "Jeremy Gregory"
+  - "Randolph Kirchain"
+publisher: "Materials Systems Laboratory, Massachusetts Institute of Technology, for Dyson"
+year: 2011
+url: http://viso.com.sg/dysonairblade/wp-content/uploads/2014/03/HandDryingLCA-Report.pdf
+accessed: 2026-12-28
+open: true
+note: "Read in the parts on the unit, the dry times, the results and the uncertainty."
+uses:
+  T3/11: "Seven ways to dry a pair of hands, and how often a second place is really a second place."

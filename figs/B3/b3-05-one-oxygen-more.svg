@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-05-one-oxygen-more from figs/B3/b3-05-one-oxygen-more.py, function one_oxygen_more; fig:dmg-one-oxygen -->
-<metadata id="m3-figure">{"name": "b3-05-one-oxygen-more", "source": "figs/B3/b3-05-one-oxygen-more.py", "function": "one_oxygen_more", "labels": ["fig:dmg-one-oxygen"], "sha256": "83fe921840cf5036c221aed561301e645451187e3d9b333963df796e40682bf5", "kind": "structure", "alt": "Two flat rings on their sugars. On the left G, whose nitrogen 7 bears no hydrogen. On the right 8-oxoguanine: carbon 8 has a red C=O group, and nitrogen 7 has a hydrogen. The edge with O, NH and NH2 is the same in both and is marked with a blue line."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-one-oxygen-more", "source": "figs/B3/b3-05-one-oxygen-more.py", "function": "one_oxygen_more", "labels": ["fig:dmg-one-oxygen"], "sha256": "0a63c24142119ee392d65c00ad76c8a1153300fcfad9c7989183a782592596fb", "kind": "structure", "alt": "Two flat rings on their sugars. On the left G, whose nitrogen 7 bears no hydrogen. On the right 8-oxoguanine: carbon 8 has a red C=O group, and nitrogen 7 has a hydrogen. The edge with O, NH and NH2 is the same in both and is marked with a blue line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

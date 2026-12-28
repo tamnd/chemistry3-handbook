@@ -19,18 +19,18 @@ Manganese, sắt, cobalt, nickel, đồng, kẽm. Chúng đứng cạnh nhau tro
 | --- | --- | --- | --- | --- | --- | --- |
 | $\log K_1$ | 2,74 | 4,26 | 5,5 | 7,32 | 10,5 | 5,66 |
 
-*Từng bước.* Từ manganese đến đồng, kim loại sau giữ en chặt hơn kim loại trước: hơn 1,5, 1,2, 1,8 và 3,2 luỹ thừa của mười. Rồi đến kẽm, và hằng số tụt xuống 4,8.
+*Từng bước.* Từ manganese đến đồng, kim loại sau giữ en chặt hơn kim loại trước: hơn 1,5; 1,2; 1,8 và 3,2 luỹ thừa của mười. Rồi đến kẽm, và hằng số tụt xuống 4,8.
 
 *Hai đầu.* Từ manganese đến đồng là $10{,}5 - 2{,}74 = 7{,}8$ luỹ thừa của mười, tức sáu mươi triệu lần. Mà hai kim loại chỉ cách nhau bốn ô.
 
-*Thử lại với bảng thứ hai.* Bjerrum có 2,73, 4,28, 5,89, 7,66 và 5,92 cho các kim loại trừ đồng, đo trong nước muối [@bjerrum1945]. Số khác, mà thứ tự vẫn thế.
+*Thử lại với bảng thứ hai.* Bjerrum có 2,73; 4,28; 5,89; 7,66 và 5,92 cho các kim loại trừ đồng, đo trong nước muối [@bjerrum1945]. Số khác, mà thứ tự vẫn thế.
 :::
 
 ::: figure fig:stb-row {fig=i2-10-row-from-mn-to-zn width=1}
 Hằng số thứ nhất của sáu ion kim loại với en và với EDTA. EDTA có thể giữ kim loại bằng sáu nguyên tử cùng lúc, nên đường của nó nằm cao hơn hẳn. (Vì sao như thế là câu hỏi của chương sau.)
 :::
 
-Có phải chỉ en mới thế? Hãy lấy những phối tử khác. Glycine giữ bằng một nguyên tử nitrogen và một nguyên tử oxygen. Citrate, có trong quả chanh, chỉ giữ bằng các nguyên tử oxygen. Salicylate, họ hàng gần của aspirin, giữ bằng hai nguyên tử oxygen.
+Có phải chỉ en mới thế? Hãy lấy những phối tử khác. Glycine giữ bằng một nguyên tử nitơ và một nguyên tử oxygen. Citrate, có trong quả chanh, chỉ giữ bằng các nguyên tử oxygen. Salicylate, họ hàng gần của aspirin, giữ bằng hai nguyên tử oxygen.
 
 ::: figure fig:stb-many {fig=i2-10-row-with-many-ligands width=1}
 Cũng sáu kim loại ấy với bảy phối tử. Năm đường đi lên đến đồng rồi xuống ở kẽm. Acetate và sulfate gần như nằm ngang. Trong bảng thiếu sắt với glutamate.
@@ -46,7 +46,7 @@ $$\ce{Mn} < \ce{Fe} < \ce{Co} < \ce{Ni} < \ce{Cu} > \ce{Zn}$$
 Đây là **dãy Irving-Williams**. Nó dành cho những ion có chỗ cho sáu láng giềng và có số electron độc thân nhiều nhất có thể [@wikipediastability2026].
 :::
 
-Lại là chữ "thường". Trong bảng của ta, một phối tử phá vỡ thứ tự: tartrate, với 3,38, 3,10, 3,05, 3,46, 3,97 và 3,43. Ở đó manganese đứng quá cao. Các bước chỉ vài phần mười, mà như bạn biết từ chương trước, hai bảng tốt cũng có thể lệch nhau chừng ấy. Phải có bảng thứ hai mới phân xử được đây là chuyện của tartrate hay chuyện của cái bảng. Còn với acetate và sulfate thì hầu như chẳng thấy thứ tự nào: acetate có 1,4, 1,4, 1,38, 1,37, 2,21 và 1,58. *Phối tử yếu làm nên một hàng phẳng.* Quy tắc có ích ở nơi các hằng số lớn.
+Lại là chữ "thường". Trong bảng của ta, một phối tử phá vỡ thứ tự: tartrate, với 3,38; 3,10; 3,05; 3,46; 3,97 và 3,43. Ở đó manganese đứng quá cao. Các bước chỉ vài phần mười, mà như bạn biết từ chương trước, hai bảng tốt cũng có thể lệch nhau chừng ấy. Phải có bảng thứ hai mới phân xử được đây là chuyện của tartrate hay chuyện của cái bảng. Còn với acetate và sulfate thì hầu như chẳng thấy thứ tự nào: acetate có 1,4; 1,4; 1,38; 1,37; 2,21 và 1,58. *Phối tử yếu làm nên một hàng phẳng.* Quy tắc có ích ở nơi các hằng số lớn.
 
 ## Nhỏ dần, và thêm một cái bướu {#sec:stb-humps}
 
@@ -69,7 +69,7 @@ Ba en gộp lại, $\log\beta_3$, từ bảng của Bjerrum. Đường thẳng t
 | ở kệ trên | 2 | 2 | 2 | 2 | 4 |
 | năng lượng, tính theo khe | 0 | −0,4 | −0,8 | −1,2 | 0 |
 
-(Hãy tự đếm, mỗi electron ở dưới là −0,4 và mỗi electron ở trên là +0,6, @sec:cfs-add-electrons.) Khi quanh kim loại là nước thì có một cái khe, còn khi là en thì khe rộng hơn. Vậy khi en thay chỗ nước, ion được lợi 0,4, 0,8 hay 1,2 lần *hiệu* của hai khe. Với manganese và kẽm, tổng bằng 0, dù khe rộng bao nhiêu. Kẻ đường thẳng qua hai điểm ấy là đúng.
+(Hãy tự đếm, mỗi electron ở dưới là −0,4 và mỗi electron ở trên là +0,6, @sec:cfs-add-electrons.) Khi quanh kim loại là nước thì có một cái khe, còn khi là en thì khe rộng hơn. Vậy khi en thay chỗ nước, ion được lợi 0,4; 0,8 hay 1,2 lần *hiệu* của hai khe. Với manganese và kẽm, tổng bằng 0, dù khe rộng bao nhiêu. Kẻ đường thẳng qua hai điểm ấy là đúng.
 
 ::: remark rem:stb-humps-in-energy (Độ cao của bướu có khớp không?)
 Với nickel, khe rộng từ $\qty{8500}{cm^-1}$ khi có nước lên $\qty{11200}{cm^-1}$ khi có en (@sec:cfs-four-colours). Chênh nhau $\qty{2700}{cm^-1}$, tức 32,3 kJ/mol. Vì không có số nào tốt hơn, chúng tôi dùng luôn hiệu này cho sắt và cobalt.
@@ -123,7 +123,7 @@ Nhờ đó bạn cũng biết *sai số* của phương pháp, và điều này 
 :::
 
 ::: figure fig:stb-check-order {fig=i2-10-check-order-the-metals width=1}
-Cho @chk:stb-order-metals. NTA là phối tử giữ bằng một nguyên tử nitrogen và ba nguyên tử oxygen.
+Cho @chk:stb-order-metals. NTA là phối tử giữ bằng một nguyên tử nitơ và ba nguyên tử oxygen.
 :::
 
 ## Giữ chặt mà vẫn không có đó {#sec:stb-soil}

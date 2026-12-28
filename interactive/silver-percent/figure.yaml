@@ -1,0 +1,47 @@
+# T4, chapter 10. Ethene in, carbon dioxide out and heat for one tonne of ethylene oxide, when the share S of the ethene becomes the oxide and the rest burns.
+# Balances only: the figure says nothing on how a plant reaches a share. The still picture is figs/T4/t4-10-selectivity-and-carbon.py.
+inputs:
+  - key: s
+    label: {en: "Share of the ethene that becomes the oxide, %", vi: "Phần ethene trở thành ethylene oxide, %"}
+    min: 50
+    max: 100
+    step: 1
+    start: 80
+readout:
+  - key: ethene
+    label: {en: "Ethene in, tonnes", vi: "Ethene đi vào, tấn"}
+    digits: 3
+  - key: ash
+    label: {en: "Carbon dioxide out, tonnes", vi: "Carbon dioxide sinh ra, tấn"}
+    digits: 2
+  - key: heat
+    label: {en: "Heat to carry away, GJ", vi: "Nhiệt phải lấy đi, GJ"}
+    digits: 1
+say:
+  heavy:
+    en: "The carbon dioxide weighs as much as the product, or more."
+    vi: "Lượng carbon dioxide nặng bằng sản phẩm hoặc hơn."
+  light:
+    en: "Each point to the right saves ethene, and it saves even more heat."
+    vi: "Mỗi điểm phần trăm sang phải đều tiết kiệm ethene, và còn giảm nhiệt nhiều hơn nữa."
+  limit:
+    en: "This is the end of the ruler: no carbon dioxide from the reaction. The ethene and some heat stay."
+    vi: "Đây là đầu mút của thang đo: phản ứng không sinh carbon dioxide. Vẫn cần ethene và vẫn có nhiệt."
+# Check values: counted from the moles in one tonne of the oxide, in Python.
+checks:
+  - in: {s: 50}
+    out: {ethene: 1.27364765169, ash: 1.99800240619, heat: 32.4225364901, say: heavy}
+  - in: {s: 60}
+    out: {ethene: 1.06137304308, ash: 1.33200160413, heat: 22.4103541946, say: heavy}
+  - in: {s: 66}
+    out: {ethene: 0.964884584615, ash: 1.02927396683, heat: 17.859362242, say: heavy}
+  - in: {s: 67}
+    out: {ethene: 0.950483322158, ash: 0.984090737378, heat: 17.1801097118, say: light}
+  - in: {s: 80}
+    out: {ethene: 0.796029782308, ash: 0.499500601548, heat: 9.89512632511, say: light}
+  - in: {s: 90}
+    out: {ethene: 0.707582028718, ash: 0.222000267355, heat: 5.72338370195, say: light}
+  - in: {s: 99}
+    out: {ethene: 0.643256389744, ash: 0.0201818424868, heat: 2.68938906693, say: light}
+  - in: {s: 100}
+    out: {ethene: 0.636823825846, ash: 0, heat: 2.38598960343, say: limit}

@@ -1,0 +1,11 @@
+key: efsaacrylamide2026
+type: web
+title: "Acrylamide"
+publisher: "European Food Safety Authority"
+year: 2026
+url: https://www.efsa.europa.eu/en/topics/topic/acrylamide
+accessed: 2026-12-28
+open: true
+note: "The page on the topic. It names temperature, storage, soaking and toasting, and it calls the evidence from studies with people limited and inconsistent. The opinion of 2015 itself was closed to us (error 403)."
+uses:
+  E3/05: "What raises and what lowers acrylamide, and the strength of the evidence."

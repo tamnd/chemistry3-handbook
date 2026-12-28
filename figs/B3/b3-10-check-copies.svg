@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-10-check-copies from figs/B3/b3-10-check-copies.py, function check_copies; fig:swi-check-copies -->
-<metadata id="m3-figure">{"name": "b3-10-check-copies", "source": "figs/B3/b3-10-check-copies.py", "function": "check_copies", "labels": ["fig:swi-check-copies"], "sha256": "57858fac8b2fa98e34a6ce7e384880981308e5925815655a93b218826845f6b6", "kind": "graph", "alt": "The free share against the number of copies for two repressors. The curve of P falls through one half at 3 copies, and that of Q at 30 copies."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-check-copies", "source": "figs/B3/b3-10-check-copies.py", "function": "check_copies", "labels": ["fig:swi-check-copies"], "sha256": "b084a44d697d626d50f96a42f4c0cfe94cc95bdf00eede78429688b087951f92", "kind": "graph", "alt": "The free share against the number of copies for two repressors. The curve of P falls through one half at 3 copies, and that of Q at 30 copies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

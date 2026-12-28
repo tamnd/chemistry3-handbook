@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.66pt" height="194.47pt" viewBox="0 0 361.66 194.47">
 <!-- figure b3-03-error-loose-spaghetti from figs/B3/b3-03-error-loose-spaghetti.py, function spaghetti; fig:pkg-error -->
-<metadata id="m3-figure">{"name": "b3-03-error-loose-spaghetti", "source": "figs/B3/b3-03-error-loose-spaghetti.py", "function": "spaghetti", "labels": ["fig:pkg-error"], "sha256": "a3a0ffd1b4350f10d55765ef853a308628fec4d1125808edb65d64dc5fd4647c", "kind": "story", "alt": "Three panels. A heap: it fits into the nucleus and can be read, but neighbours do not stay together. A perfect fibre: it fits and keeps its neighbours, but it cannot be read. Loops with feet: all three marks are right."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-error-loose-spaghetti", "source": "figs/B3/b3-03-error-loose-spaghetti.py", "function": "spaghetti", "labels": ["fig:pkg-error"], "sha256": "a27d4bb5eb6f36d174c2080523c5bbff00a15a6a652fbf819221f25cba1781d4", "kind": "story", "alt": "Three panels. A heap: it fits into the nucleus and can be read, but neighbours do not stay together. A perfect fibre: it fits and keeps its neighbours, but it cannot be read. Loops with feet: all three marks are right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

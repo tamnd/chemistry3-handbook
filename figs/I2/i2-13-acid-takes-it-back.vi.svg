@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-13-acid-takes-it-back from figs/I2/i2-13-oil.py, function cycle; fig:wrk-cycle -->
-<metadata id="m3-figure">{"name": "i2-13-acid-takes-it-back", "source": "figs/I2/i2-13-oil.py", "function": "cycle", "labels": ["fig:wrk-cycle"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "drawing", "sidecar": "da02be3538d7f93cd7a7a16700f60c6d8ca94eceb44fa32f476d6d479bb2b260", "alt": "Two tanks, each with water below and oil above. In the left one, at pH 5.85, cobalt goes up and two H plus come down. In the right one, with acid, cobalt goes down and two H plus go up. Above, the loaded oil goes to the right, below it the empty oil comes back to the left."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-acid-takes-it-back", "source": "figs/I2/i2-13-oil.py", "function": "cycle", "labels": ["fig:wrk-cycle"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "drawing", "sidecar": "fe1c23a171e727db064f8b7eb9f5fce00abb5564b48643a9b45267bc87408523", "alt": "Two tanks, each with water below and oil above. In the left one, at pH 5.85, cobalt goes up and two H plus come down. In the right one, with acid, cobalt goes down and two H plus go up. Above, the loaded oil goes to the right, below it the empty oil comes back to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

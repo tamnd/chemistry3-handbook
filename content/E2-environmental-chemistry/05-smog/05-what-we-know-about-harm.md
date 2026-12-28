@@ -22,7 +22,7 @@ The second report on the six cities gives 1.16 for each 10 µg/m³ [@laden2006].
 A guess first: 17.6 µg/m³ are nearly twice ten. So is it nearly twice 1.16?
 
 The sum. A factor works like interest. Each 10 µg/m³ multiply the rate by 1.16, so 17.6 µg/m³ multiply it by
-$$ 1.16^{1.76} = 1.30. $$
+$$ \qty{1.16}{}^{\qty{1.76}{}} = \qty{1.30}{}. $$
 
 *What this means:* the slope from all six towns gives the step between the first and the last one. "Nearly twice 1.16" was the trap. What doubles is the part above one: 0.16 becomes 0.30.
 :::

@@ -79,4 +79,4 @@ Nếu khối lượng riêng của bạn *nhỏ hơn hẳn*, có lẽ đồng xu
 
 ## Thay đổi một điều {#sec:alc-coin-change}
 
-Hãy treo năm đồng xu cùng lúc vào vòng, và cũng cân năm đồng ấy cùng một lần. Một vạch của cân vẫn là 0,01 g. Bạn chờ đợi khoảng của khối lượng riêng sẽ ra sao? Và bạn không còn thấy được điều gì nữa?
+Hãy treo năm đồng xu cùng lúc vào vòng, và cũng cân năm đồng ấy cùng một lần. Một vạch của cân vẫn là 0,01 g. Bạn nghĩ khoảng của khối lượng riêng sẽ ra sao? Và bạn không còn thấy được điều gì nữa?

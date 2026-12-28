@@ -44,7 +44,7 @@ Bạn cần khoảng 30 phút. Bạn cần 20 hạt đậu nành khô, 80 hạt 
 :::
 
 ::: figure fig:fcm-lab-cup {fig=f6-01-lab-shake-the-cup width=1}
-Cái cốc nhìn từ bên cạnh, trước khi lắc và sau khi lắc. Khi cốc chuyển động, những khe nhỏ mở ra. Hạt nhỏ rơi vào khe nhỏ, còn hạt to thì không. Vì vậy hạt nhỏ đi xuống và hạt to bị bỏ lại ở trên. Đây là điều chúng tôi chờ đợi sẽ thấy. Lớp đậu mỏng, nên hình bạn vẽ sẽ không rõ như hình của chúng tôi.
+Cái cốc nhìn từ bên cạnh, trước khi lắc và sau khi lắc. Khi cốc chuyển động, những khe nhỏ mở ra. Hạt nhỏ rơi vào khe nhỏ, còn hạt to thì không. Vì vậy hạt nhỏ đi xuống và hạt to bị bỏ lại ở trên. Đây là điều chúng tôi nghĩ sẽ thấy. Lớp đậu mỏng, nên hình bạn vẽ sẽ không rõ như hình của chúng tôi.
 :::
 
 ## So sánh {#sec:fcm-shake-compare}
@@ -61,4 +61,4 @@ Với những con số nghĩ ra ấy, lượt thứ nhất cho hàm lượng 0,5
 
 ## Thay đổi một điều {#sec:fcm-shake-change}
 
-Hãy lấy 5 hạt to và 95 hạt nhỏ thay cho 20 và 80. Bạn đã làm cho quặng nghèo đi. Làm lại bài thực hành. Bạn chờ đợi độ thu hồi sau ba lượt thế nào, và hàm lượng thế nào? Trong hai con số ấy, con số nào làm người thợ mỏ thiệt hơn?
+Hãy lấy 5 hạt to và 95 hạt nhỏ thay cho 20 và 80. Bạn đã làm cho quặng nghèo đi. Làm lại bài thực hành. Bạn nghĩ độ thu hồi sau ba lượt sẽ thế nào, và hàm lượng sẽ thế nào? Trong hai con số ấy, con số nào làm người thợ mỏ thiệt hơn?

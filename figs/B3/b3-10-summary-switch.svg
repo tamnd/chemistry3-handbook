@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-10-summary-switch from figs/B3/b3-10-summary-switch.py, function summary; fig:swi-summary -->
-<metadata id="m3-figure">{"name": "b3-10-summary-switch", "source": "figs/B3/b3-10-summary-switch.py", "function": "summary", "labels": ["fig:swi-summary"], "sha256": "6d26c836fc820fea49e022a2dc8f633ef6619de88b376973ea1b37dd23b2582c", "kind": "drawing", "alt": "Above, three states of the start of a gene with their weights: 1 for empty, w of the polymerase, and w of the repressor. Then the share of the polymerase as its weight over the sum. Below, a list: more repressors, a better place and a loop raise the weight of the repressor, sugar lowers it, and a helper raises the weight of the polymerase."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-summary-switch", "source": "figs/B3/b3-10-summary-switch.py", "function": "summary", "labels": ["fig:swi-summary"], "sha256": "6b44bade33f3aee3840a9d7b17c246ab7ea3a4894c74d5586ed72d6d2e80d94d", "kind": "drawing", "alt": "Above, three states of the start of a gene with their weights: 1 for empty, w of the polymerase, and w of the repressor. Then the share of the polymerase as its weight over the sum. Below, a list: more repressors, a better place and a loop raise the weight of the repressor, sugar lowers it, and a helper raises the weight of the polymerase."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

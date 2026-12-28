@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.05pt" height="208.87pt" viewBox="0 0 382.05 208.87">
 <!-- figure i2-13-iron-catcher from figs/I2/i2-13-oil.py, function catcher; fig:wrk-iron-catcher -->
-<metadata id="m3-figure">{"name": "i2-13-iron-catcher", "source": "figs/I2/i2-13-oil.py", "function": "catcher", "labels": ["fig:wrk-iron-catcher"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "molecule-3d", "sidecar": "da02be3538d7f93cd7a7a16700f60c6d8ca94eceb44fa32f476d6d479bb2b260", "alt": "An iron ion with six oxygen atoms round it, two from each of three arms. The arms are chains of carbon with a nitrogen, and all three end on one ring of six links with three nitrogen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-iron-catcher", "source": "figs/I2/i2-13-oil.py", "function": "catcher", "labels": ["fig:wrk-iron-catcher"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "molecule-3d", "sidecar": "fe1c23a171e727db064f8b7eb9f5fce00abb5564b48643a9b45267bc87408523", "alt": "An iron ion with six oxygen atoms round it, two from each of three arms. The arms are chains of carbon with a nitrogen, and all three end on one ring of six links with three nitrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

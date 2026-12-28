@@ -10,3 +10,4 @@ open: true
 note: "Average price of gold in 2024, an estimate, 2,400 dollars per troy ounce."
 uses:
   T1/12: "One mark on the ruler of prices, an estimate for 2024."
+  T4/10: "The price of gold in 2024 beside the one of rhodium."

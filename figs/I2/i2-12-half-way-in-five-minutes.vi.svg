@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-12-half-way-in-five-minutes from figs/I2/i2-12-needle.py, function half_way; fig:exg-half-way -->
-<metadata id="m3-figure">{"name": "i2-12-half-way-in-five-minutes", "source": "figs/I2/i2-12-needle.py", "function": "half_way", "labels": ["fig:exg-half-way"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "611bbb532640a31851b6b4968944c1a46453d28b358f2c9c7efa07e314e0e690", "alt": "The part of the way still to go on a scale of powers, from 1 down to 0.05. The points 1, 0.485, 0.286, 0.206, 0.168 and 0.085 bend away from the straight dashed line of one single step, which is at 0.06 after 20 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-half-way-in-five-minutes", "source": "figs/I2/i2-12-needle.py", "function": "half_way", "labels": ["fig:exg-half-way"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "1c9bb6875316f040cafc5e1680c4a425d64e7226dd1065754ee23664bd637f7d", "alt": "The part of the way still to go on a scale of powers, from 1 down to 0.05. The points 1, 0.485, 0.286, 0.206, 0.168 and 0.085 bend away from the straight dashed line of one single step, which is at 0.06 after 20 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
