@@ -1074,7 +1074,7 @@
   term:
     en: rock carbon cycle
     vi: chu trình carbon chậm
-  home: E4/13-the-long-cycles
+  home: E4/13-the-long-cycles/01-a-wheel-of-stone
   prerequisites: [silicate-thermostat, residence-time]
 - id: runaway-greenhouse
   term:

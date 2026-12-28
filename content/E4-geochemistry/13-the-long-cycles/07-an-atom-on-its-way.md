@@ -1,12 +1,12 @@
 ---
-title: The journey of an atom
+title: An atom on its way
 ---
 
 **Not yet tested by a person.** This is a game on paper for one to six people. You need a pencil and about 20 minutes. The time is a guess.
 
 You are an atom of carbon. You do not choose your way. A list of digits does it for you.
 
-::: lab lab:lng-the-journey-of-an-atom (The journey of an atom) {kind=activity materials=none}
+::: lab lab:lng-an-atom-on-its-way (An atom on its way) {kind=activity materials=none}
 
 *The question.* One move of this game is ten million years. In thirty moves, how many do you spend in stone?
 
@@ -42,7 +42,7 @@ You are an atom of carbon. You do not choose your way. A list of digits does it 
 1. Take a row. Each person takes another one.
 2. Move thirty times. Write the number of the place after each move.
 3. Count how often you were in stone. Places 2, 3, 4, 5 and 7 are stone. Places 1 and 6 are not.
-4. Tell your journey aloud, in five sentences, as "I". Where was the longest wait? Did you ever see a volcano?
+4. Tell your story aloud, in five sentences, as "I". Where was the longest wait? Did you ever see a volcano?
 
 *Questions.*
 
@@ -70,9 +70,9 @@ Our program played all six rows.
 | E | 29 | 1 | 0 | deep mantle |
 | F | 28 | 1 | 1 | sea floor |
 
-*(a)* From 26 to 30. When a program adds up all possible journeys with their chances, the mean is 27.2 of 30.
+*(a)* From 26 to 30. When a program adds up all possible ways with their chances, the mean is 27.2 of 30.
 
-*(b)* All but B. In the mean over all journeys an atom comes back twice in 300 million years, and 7 in 100 never do.
+*(b)* All but B. In the mean over all ways an atom comes back twice in 300 million years, and 7 in 100 never do.
 
 *(c)* The atom of row B goes into limestone and rests there. Whoever follows it says "There is no wheel. Carbon goes into stone and stays." The atom of row D has seen the plate, a volcano, black mud and a mountain. No single atom shows the wheel. Many together do.
 

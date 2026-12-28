@@ -6,7 +6,7 @@ Ask somebody to draw the cycle of carbon. You get a tree, a cow, a cloud and som
 
 ## Where the carbon is {#sec:lng-stores}
 
-Carbon comes in stores. Here they are, in billion tonnes of carbon, and one billion tonnes is $\qty{e12}{kg}$.
+Carbon comes in stores. Here they are, in billion tonnes of carbon, and one billion tonnes is $\qty{1e12}{kg}$.
 
 | Store | Carbon, billion tonnes | In which form |
 | --- | --- | --- |

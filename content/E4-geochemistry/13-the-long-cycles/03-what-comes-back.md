@@ -1,5 +1,5 @@
 ---
-title: The way back
+title: What comes back
 ---
 
 *How much carbon dioxide do all volcanoes give in a year?* Serious people have answered 66 million tonnes. Other serious people have answered 540 [@aiuppa2019]. Nobody cheated. This section shows how such a number is made, why it moves, and what you can do with a number that moves.
@@ -72,7 +72,7 @@ A last thought keeps the wheel from flying apart. If much more went down than ca
 Three flows, each with its range.
 :::
 
-::: check chk:lng-the-way-back
+::: check chk:lng-what-comes-back
 1. In @fig:lng-check-ranges, which of these sentences hold in the whole range? *(a)* B is larger than A. *(b)* C is larger than B. *(c)* C is more than twice as large as A. *(d)* C is more than twice as large as B.
 2. Why does the satellite measure sulfur dioxide when we want to know the carbon dioxide?
 3. A report says "volcanoes give 14 million tonnes a year", and another one says "51 million tonnes a year". Both use the paper of Fischer. How can this be?

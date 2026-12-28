@@ -32,7 +32,7 @@ Three ends for the carbon of a plate. Nobody has seen any of them below the firs
 
 *On down.* The rest goes into the deep mantle. It may come up again under a ridge or an ocean island, in hundreds of millions of years, or much later.
 
-Which share takes which way? Older reviews say that about half goes on into the deep mantle. Kelemen and Manning say that it may be very little, and a model of the chemistry in a plate lets 80 to 100 percent pass beyond 200 kilometres [@tian2019]. These answers do not fit together. The authors know it, and they say how uncertain their numbers are.
+Which share takes which way? Older reviews say that about half goes on into the deep mantle. Kelemen and Manning say that it may be next to nothing, and a model of the chemistry in a plate lets 80 to 100 percent pass beyond 200 kilometres [@tian2019]. These answers do not fit together. The authors know it, and they say how uncertain their numbers are.
 
 ## Where the stone gives up the gas {#sec:lng-turns-round}
 
