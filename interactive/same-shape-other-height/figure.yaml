@@ -23,7 +23,7 @@ say:
     vi: "Không điểm nào nằm trên 1. Với thang đo như vậy, bước đầu tiên có thể xảy ra ở mọi bước sóng."
   one:
     en: "The point at 302 nm stands above 1. One photon cannot give more than one acetyl radical in the first step."
-    vi: "Điểm ở 302 nm nằm trên 1. Một photon không thể cho nhiều hơn một gốc axetyl ở bước đầu tiên."
+    vi: "Điểm ở 302 nm nằm trên 1. Một photon không thể cho nhiều hơn một gốc acetyl ở bước đầu tiên."
   more:
     en: "Two or more points stand above 1. The shape is the same as before, and the height is not possible."
     vi: "Từ hai điểm trở lên nằm trên 1. Hình dạng vẫn như cũ, nhưng độ cao này không thể có."

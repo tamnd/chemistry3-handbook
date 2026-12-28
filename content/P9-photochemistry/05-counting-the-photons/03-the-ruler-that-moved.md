@@ -67,7 +67,7 @@ Now think of all the yields that were measured against it. A chemist in 1975 fou
 *The question.* A yield of 0.80 at 254 nm was measured against the counter with 1.25. What is it with 1.39?
 
 *Compute.* In @eq:qyd-relative the reference stands as a factor in front: $\Phi = \Phi_\mathrm{ref} \times (\text{what was measured})$. What was measured does not change. So
-$$ \Phi_\mathrm{new} = 0.80 \times \frac{1.39}{1.25} = 0.89 . $$
+$$ \Phi_\mathrm{new} = \qty{0.80}{} \times \frac{\qty{1.39}{}}{\qty{1.25}{}} = \qty{0.89}{} . $$
 
 *Look back.* The result grew, and nobody touched the old flask. Many people guess that it shrinks: "the reference got more, so there is less for the others". But the reference is no rival. It is the ruler. If a ruler turns out to be longer than was written on it, then everything that was measured with it is longer too.
 :::
