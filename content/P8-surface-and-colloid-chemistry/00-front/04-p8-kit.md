@@ -22,6 +22,8 @@ What the ten labs need. The numbers on top are the chapters, and a large dot say
 - **The pocket scale** runs on a battery and has no cable. Look at its lid before you buy it: it should close with a screw or a catch.
 - **The thermometer** has no mercury in it.
 - **Starch, gelatine, milk, sugar and salt** come from a food shop. What has been on the lab table does not go back into the kitchen.
+- **The hand lens** of Chapter 10 never lies in the sun, because it can start a fire. Nobody looks through it at the sun or at the light of the phone, because that harms the eyes. The adult puts it away after the lab.
+- **The scissors:** a child cuts only beside an adult.
 - **The safety glasses** are for everybody at the table, one pair each, in all ten labs.
 
 For the work on paper you need squared paper, a ruler, a pencil and a calculator. One activity needs twenty coins and two dice of at least 12 mm, and one needs twelve cones that you cut from paper with blunt scissors.
@@ -30,11 +32,11 @@ For the work on paper you need squared paper, a ruler, a pencil and a calculator
 
 Read the rules once with the people who will sit at the table with you. The safety box of each lab adds its own.
 
-1. **An adult is at the table,** from the first cup to the clean sink. The adult pours the washing-up liquid, mixes the warm water, bends the paper clips and handles the hot things. There are few of them.
+1. **An adult is at the table,** from the first cup to the clean sink. The adult pours the washing-up liquid, mixes the warm water, bends the paper clips and handles the warm cups.
 2. **Safety glasses on before a bottle is opened,** for everybody, because soap water that splashes hurts the eyes.
 3. **Only the things of the list, and washing-up liquid only with water, salt or sugar.** No other cleaner, no bleach, no vinegar, no citric acid and no soda stands on the table or in the sink, because mixed cleaners can give dangerous fumes [@poisoncontroldishsoap2026].
 4. **Nothing is heated.** No stove, no kettle, no microwave oven and no flame. The hottest thing is water from the tap, mixed by the adult to 50 °C at most. The thermometer is read *before* the water is used, because hotter water burns the skin.
-5. **No foam and no fog in the air.** Nobody blows into soap water, sucks at a straw or a syringe, sprays, or shakes a closed vessel, because drops of soap in the lungs and eyes do harm. All cups stay open.
+5. **No foam and no fog in the air.** Nobody blows into soap water, sucks at a straw or a syringe, sprays, or shakes a closed vessel, because drops of soap in the lungs and eyes do harm. The cups stay open. Only the jelly of Chapter 13 waits in a box with a lid and a label, one night in the fridge. A box with a spot or a smell in it goes into the bin unopened.
 6. **Nothing is eaten, drunk or tasted.** Each cup has the label "LAB, DO NOT DRINK" on it before anything goes in, because soap water, white water and a jelly look like food.
 7. **Ask about allergies and skin first.** Who is allergic to milk, to gelatine or to something in the washing-up liquid does not do that lab. Broken skin stays out of soap water.
 8. **Small things are counted,** before and after: paper clips, coins, caps. They could be swallowed.
@@ -42,7 +44,7 @@ Read the rules once with the people who will sit at the table with you. The safe
 10. **Starch is wetted with the spoon close to the water,** and no flame is near, because dry dust irritates the lungs and can burn.
 11. **A phone that takes pictures** is off its charger, dry, and lies on two books and not over the water.
 12. **Drops on the floor are wiped up at once,** because soap makes it slippery.
-13. **At the end** the soap water goes down an empty sink with much water, and starch, jelly and wet paper go into the bin. The cups and the syringe stay with the lab things. Everybody washes their hands.
+13. **At the end** the soap water goes down an empty sink with much water, and starch and wet paper go into the bin. The cups with jelly go into the bin with their jelly, and nothing with jelly goes into the sink, because it can set there. The other cups and the syringe stay with the lab things. Everybody washes their hands.
 
 **The numbers on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 

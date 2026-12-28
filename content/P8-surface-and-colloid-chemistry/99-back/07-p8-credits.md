@@ -41,14 +41,14 @@ We owe much to the people who put their raw points on the net, also the ones tha
 
 The volumes of this list stand on this one. Most of them are planned and not yet written.
 
-- *You want to see single atoms on a metal.* **P13 Surface Science** takes the solid of Chapter 5, cleans it, and looks at it in a vacuum.
-- *You want to know why a catalyst works.* **T7 Heterogeneous Catalysis** begins where Chapter 5 ends: two molecules sit side by side, and something happens.
-- *You want holes that somebody has planned.* **M10 Porous Materials**, after Chapter 7.
-- *You liked the balls, rods and sheets.* **M6 Soft Matter, Liquid Crystals and Self-Assembly**, after Chapter 9.
-- *You liked grains that are too small to see.* **M5 Nanochemistry**, after Chapters 10 to 12.
-- *You want to know what a paint or a detergent is made of, and why.* **T12 Coatings, Surfactants and Formulation**, after Chapters 8 to 13.
-- *You want to know how a medicine is packed.* **B12 Pharmaceutical Chemistry and Drug Delivery**.
-- *You are hungry.* **E3 Food Chemistry** is written already. Mayonnaise, whipped cream and jelly are waiting in it.
+- *You want to see single atoms on a metal.* *P13 Surface Science* takes the solid of Chapter 5, cleans it, and looks at it in a vacuum.
+- *You want to know why a catalyst works.* *T7 Heterogeneous Catalysis* begins where Chapter 5 ends: two molecules sit side by side, and something happens.
+- *You want holes that somebody has planned.* *M10 Porous Materials*, after Chapter 7.
+- *You liked the balls, rods and sheets.* *M6 Soft Matter, Liquid Crystals and Self-Assembly*, after Chapter 9.
+- *You liked grains that are too small to see.* *M5 Nanochemistry*, after Chapters 10 to 12.
+- *You want to know what a paint or a detergent is made of, and why.* *T12 Coatings, Surfactants and Formulation*, after Chapters 8 to 13.
+- *You want to know how a medicine is packed.* *B12 Pharmaceutical Chemistry and Drug Delivery*.
+- *You are hungry.* *E3 Food Chemistry* is written already. Mayonnaise, whipped cream and jelly are waiting in it.
 
 Two old books are still a pleasure, and both are free. Jean Perrin tells in *Les Atomes*, in French, how he counted grains under a microscope and got the size of a molecule out of it [@perrin1913]. And the article of James Clerk Maxwell on capillary action shows how far one can get with drops, wires, patience and hardly any apparatus [@maxwell1911].
 

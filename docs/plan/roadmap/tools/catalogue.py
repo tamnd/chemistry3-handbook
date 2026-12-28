@@ -364,7 +364,7 @@ PAGES_FROM_DRAFTS = {
  "Q1": "counted in the draft of the whole volume: 14 chapters 646, front matter 18, back matter with the index 24, solutions 50 (docs/plan/volumes/Q1.md, section 2.3).",
  "P6": "counted in the draft of the whole volume: 14 chapters 590, front matter 16, back matter with the index 21, solutions 44 (docs/plan/volumes/P6.md, section 2.3).",
  "P7": "counted in the draft of the whole volume: 14 chapters 568, front matter 18, back matter with the index 25, solutions 42 (docs/plan/volumes/P7.md, section 2.3).",
- "P8": "counted in the draft of the whole volume: 13 chapters 580, solutions 50, index 2; front matter 14 and back matter 22 from the plan (docs/plan/volumes/P8.md, section 2.3).",
+ "P8": "counted in the draft of the whole volume: 13 chapters 580, front matter 14, back matter 22, solutions 50, index 2 (docs/plan/volumes/P8.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",

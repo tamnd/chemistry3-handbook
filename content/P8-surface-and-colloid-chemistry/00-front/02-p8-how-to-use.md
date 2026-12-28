@@ -25,19 +25,19 @@ A word stands beside each colour, so you can read the pictures in grey, too. If 
 
 These three come back in the problems of the whole volume, often with other words.
 
-**What does the edge cost?** You get a thing, and you find its surface, the price of a square metre, and who pays. How much edge is lost when eight drops join? How little energy can make a litre of fog? Try @exr:dro-eight-drops-join and @exr:dro-cheap-fog. This question belongs to Chapters 1 to 4, and it comes back in 9 and 12.
+**What does the edge cost?** You get a thing, and you find its surface, the price of a square metre, and who pays. How much edge is lost when eight drops join? How little energy can make a litre of fog? Try @exr:dro-eight-drops-join and @exr:dro-cheap-fog. It belongs to Chapters 1 to 4, 9 and 12.
 
-**Which window?** A law holds only for a part of the points, and a straight line can lie. You choose the points that may stay, and you say why *before* you see the result. @exr:bet-broken-window and @exr:mcl-which-window are of this kind. You meet it from Chapter 4 on, and in Chapter 6 it decides everything.
+**Which window?** A law holds only for a part of the points, and a straight line can lie. You choose the points that may stay, and you say why *before* you see the result. @exr:bet-broken-window and @exr:mcl-which-window are of this kind. In Chapter 6 it decides everything.
 
 **What holds it apart?** Something is mixed that should not stay mixed. You name the guard, you say how strong it is, and you find what would take it away. Begin with @exr:dlv-ink-with-lumps and @exr:fom-five-guards. This is the question of Chapters 8 to 13.
 
 ## How a chapter goes
 
-1. **The opening.** A thing, and a question about it. Then a short test, "Are you ready?", and a prediction for you to write down. One of the sections comes back to it.
+1. **The opening.** A thing, and a question about it. Then a short test and a prediction.
 2. **The sections.** Each one has one new idea. First comes a case with numbers that you work out by hand, and the rule comes after it. The questions at the end let you check yourself, and their answers are at the end of the chapter.
 3. **The labs.** Ten are for the kitchen table. The others work with paper and coins, or with numbers that somebody measured.
 4. **The wrong ideas.** Each of them feels right. The page says what speaks against it.
-5. **The summary,** the **problems** and the **notes:** who found it, what we read, and what comes next.
+5. **The summary,** the **problems** and the **notes:** who found it, and what comes next.
 
 ## The boxes
 
@@ -53,6 +53,6 @@ A word in bold is new at that place. @sec:p8-words has all of them. The stars of
 
 *Measured* means that an instrument gave the number, *computed* that it follows from other numbers, and *invented* that we chose it. In a figure a measured point is a full dot, and a computed result is a line.
 
-Numbers about surfaces are less sure than most numbers in chemistry. A trace of fat, less than you can see, changes the tension of water. Sixty-one laboratories got the same points of a gas on a solid, and their areas lay far apart (@sec:bet-one-set). So look first at who measured a number and how clean the thing was. After that two good digits are enough. If your last digit differs from ours, that may be rounding on the way.
+Numbers about surfaces are less sure than most numbers in chemistry. A trace of fat, less than you can see, changes the tension of water. Sixty-one laboratories got the same points of a gas on a solid, and their areas lay far apart (@sec:bet-one-set). So look first at who measured a number and how clean the thing was. After that two good digits are enough. Your last digit may differ from ours.
 
 One letter may have two or more jobs in this volume. @sec:p8-letters-many-jobs lists them. The most dangerous one is $h$: a height in Chapter 3, and a gap of a few nanometres in Chapter 11.
