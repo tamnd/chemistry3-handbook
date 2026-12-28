@@ -25,8 +25,8 @@ say:
     vi: "Dao động ra ngoài xa hơn vào trong, nên điểm giữa dời ra ngoài. Trong chất rắn mọi liên kết đều như thế, và chất rắn nở ra."
 checks:
   - in: {e: 5}
-    out: {inn: 20.1803, out: 25.3096, mid: 2.5647, say: low}
+    out: {inn: 20.18028888120161, out: 25.309618319956662, mid: 2.564664719377527, say: low}
   - in: {e: 20}
-    out: {inn: 36.9640, out: 59.2784, mid: 11.1572, say: high}
+    out: {inn: 36.96400494024985, out: 59.27836007167082, mid: 11.157177565710485, say: high}
   - in: {e: 60}
-    out: {inn: 57.3573, out: 148.9864, mid: 45.8145, say: high}
+    out: {inn: 57.35731685107027, out: 148.9863900384858, mid: 45.814536593707764, say: high}

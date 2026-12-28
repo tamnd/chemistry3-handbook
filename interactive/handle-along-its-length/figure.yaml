@@ -34,8 +34,8 @@ say:
     vi: "Bàn tay đủ chỗ ở phần nguội. Hãy thử chất dẫn nhiệt tốt hơn và xem thanh phải dài thêm bao nhiêu."
 checks:
   - in: {lam: 16, len: 150}
-    out: {decay: 51.6398, end: 37.4718, room: 40.0666, say: part}
+    out: {decay: 51.63977794943222, end: 37.47181428304839, room: 40.066579721767695, say: part}
   - in: {lam: 400, len: 150}
-    out: {decay: 258.1989, end: 156.3385, room: 0, say: hot}
+    out: {decay: 258.1988897471611, end: 156.33848226542608, room: 0, say: hot}
   - in: {lam: 16, len: 300}
-    out: {decay: 51.6398, end: 20.9597, room: 199.8134, say: cool}
+    out: {decay: 51.63977794943222, end: 20.95967267375323, room: 199.81335016872887, say: cool}

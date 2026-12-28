@@ -30,7 +30,7 @@ $$ x_\mathrm{mid} = -\frac{1}{2a}\ln\!\Big(1 - \frac{V}{D}\Big) \approx \frac{1}
 ## The number for growth {#sec:xpn-growth}
 
 ::: definition def:xpn-expansion (Thermal expansion) {concept=thermal-expansion lean="none: a definition of a measured number"}
-The **coefficient of linear expansion** $\alpha_\mathrm{L}$ is the part of its length by which a solid grows for one kelvin:
+**Thermal expansion** is the growth of a solid when it gets warmer. The *coefficient of linear expansion* $\alpha_\mathrm{L}$ is the part of its length by which a solid grows for one kelvin:
 $$ \Delta L = \alpha_\mathrm{L}\, L\, \Delta T . $$ {#eq:xpn-expansion}
 It is given in $10^{-6}\,\mathrm{K^{-1}}$, so in µm for each metre and each kelvin.
 :::

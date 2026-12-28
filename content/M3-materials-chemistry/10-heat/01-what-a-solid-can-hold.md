@@ -38,7 +38,7 @@ Measured heat capacities at 25 °C for one mole of atoms [@janaf1998]. The line 
 
 Five of the eight solids in @fig:xpn-one-mole lie within 8 percent of the line. Three do not, and they have something in common. Silicon, beryllium and boron have light atoms and stiff bonds. Their atoms shake so fast that room temperature is still cold for them. A quantum of such a shaking costs more than the heat can pay (@sec:qui-cannot-start).
 
-This helps with a guess from a formula alone.
+This helps when you know only the formula of a solid.
 
 ::: example ex:xpn-alumina (Heat for a plate of alumina)
 *Question.* How much heat does one gram of alumina, $\ce{Al2O3}$, take up for each kelvin?

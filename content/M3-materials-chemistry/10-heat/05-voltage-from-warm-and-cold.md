@@ -13,7 +13,7 @@ Two rods between warm and cold. Left the carriers are electrons, and the cold en
 :::
 
 ::: definition def:xpn-thermoelectric (Thermoelectric effect) {concept=thermoelectric-effect lean="none: a definition of a measured number"}
-A rod with a warm and a cold end has a voltage between its ends. For each kelvin of difference it is the **Seebeck coefficient** $\alpha_\mathrm{S}$, in µV/K. It is negative when electrons carry the current and positive when electron holes do (@def:mse-electron-hole).
+The **thermoelectric effect** is the voltage between the ends of a rod with a warm and a cold end. For each kelvin of difference it is the *Seebeck coefficient* $\alpha_\mathrm{S}$, in µV/K. It is negative when electrons carry the current and positive when electron holes do (@def:mse-electron-hole).
 :::
 
 The effect carries the name of Thomas Johann Seebeck. In 1821 he saw a needle of a compass move beside a ring of two metals when one joint was warm. He thought of magnetism. Hans Christian Ørsted saw that a current was at work, and he gave the effect its name [@wikipediaseebeckperson2026].

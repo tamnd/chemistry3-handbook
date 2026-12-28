@@ -105,7 +105,7 @@ $$ T(x) = T_\mathrm{air} + (T_\mathrm{pan} - T_\mathrm{air})\,\frac{\cosh\big((L
 The word *cosh* only says that little heat leaves through the small end.
 
 ::: example ex:xpn-handle (Four handles of one shape)
-*Given.* A bar of 20 mm by 4 mm, 150 mm long, on a pan of 180 °C. The air has 20 °C, and we choose $h = \qty{10}{W/(m^2.K)}$ for still air in a kitchen. So $A = \qty{80}{mm^2}$ and $u = \qty{48}{mm}$.
+*Given.* A bar of 20 mm by 4 mm, 150 mm long, on a pan of 180 °C. The air has 20 °C, and we choose $h = \qty{10}{W/(m^2 K)}$ for still air in a kitchen. So $A = \qty{80}{mm^2}$ and $u = \qty{48}{mm}$.
 
 *Stainless steel.* With 16.3 W/(m K) we get $\ell = \sqrt{16.3 \times 8.0 \times 10^{-5}/(10 \times 0.048)} = \qty{0.052}{m}$.
 

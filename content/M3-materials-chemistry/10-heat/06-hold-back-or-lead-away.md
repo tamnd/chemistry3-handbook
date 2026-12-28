@@ -16,7 +16,7 @@ How much does the coat do? A sprayed coat has about 1.0 W/(m K) when it is new. 
 $$ \Delta T = \frac{J_q\,d}{\lambda_\mathrm{th}} = \frac{10^{6} \times 0.25 \times 10^{-3}}{1.0} = \qty{250}{K} . $$
 The metal below is colder by this much, behind a coat that is not thicker than three sheets of paper.
 
-But the coat gets old. After twenty hours in the heat of the test the same report gives 1.4 W/(m K). Pores had closed. Now the drop is only 179 K. And there is a second trouble, one that you know from @sec:xpn-tied. The coat and the metal do not grow alike, and with each flight the coat is pulled and pushed. So the coat has to do three jobs: hold heat back, grow like the metal, and not change with time. Nobody would find it by looking for the lowest conductivity alone.
+But the coat gets old. After twenty hours in the heat of the test the same report gives 1.4 W/(m K). Pores had closed. Now the drop is only 179 K. And there is a second trouble, one that you know from @sec:xpn-tied. The coat and the metal do not grow alike, and with each flight the coat is pulled and pushed. So the coat has to do three jobs: hold heat back, grow like the metal, and not change with time. Nobody would find it by looking only for the lowest conductivity.
 
 ## Lead it away {#sec:xpn-lead-away}
 

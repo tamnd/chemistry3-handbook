@@ -17,7 +17,7 @@ So the skin is under a pull. Glass does not yield, and a pull opens the small cr
 This also tells you why cooling is worse than heating. When cold glass meets hot water, the skin wants to *grow* and the body holds it back. Then the skin is pushed together, and a push closes a crack. The pull sits deeper inside, where no hand has scratched, and it is weaker.
 
 ::: definition def:xpn-shock (Thermal shock) {concept=thermal-shock lean="none: a definition of an event and of a first estimate"}
-**Thermal shock** is the stress in a solid whose parts have different temperatures, because the temperature changed faster than heat could flow. The **jump that a solid stands** is the largest sudden cooling at which the stress in its skin stays below its strength.
+**Thermal shock** is the stress in a solid whose parts have different temperatures, because the temperature changed faster than heat could flow. The *jump that a solid stands* is the largest sudden cooling at which the stress in its skin stays below its strength.
 :::
 
 ## How large a jump? {#sec:xpn-jump}

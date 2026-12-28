@@ -43,7 +43,7 @@ The bridge of problem 5. One end is fixed, and the other one lies on a roller.
 ::: exercise exr:xpn-two-thermometers {level=2 kind=data}
 A long round rod of 10 mm is held at 100 °C at one end. The air has 20 °C. @fig:xpn-problem-rod shows five readings along it. They are invented.
 
-*(a)* Read $\ell$ from the points. *(b)* Compute the conductivity, with $h = \qty{10}{W/(m^2.K)}$. *(c)* Which solid of Table G comes nearest?
+*(a)* Read $\ell$ from the points. *(b)* Compute the conductivity, with $h = \qty{10}{W/(m^2 K)}$. *(c)* Which solid of Table G comes nearest?
 :::
 
 ::: figure fig:xpn-problem-rod {fig=m3-10-problem-readings-on-a-rod width=1}
