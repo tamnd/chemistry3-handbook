@@ -24,7 +24,7 @@ A nucleus with too many neutrons turns one of them into a proton and sends out a
 
 ## Down the stairs {#sec:spt-walk}
 
-Follow the mass number 137. Here are its last four stairs. At each step down one electron leaves, and we do not write it.
+Follow the mass number 137. Here are its last four stairs. At each step one electron leaves, and we do not write it.
 
 <!-- chb:allow Q003 a staircase of beta decays; the text says that the electrons are not written -->
 $$\ce{^{137}_{53}I ->[\text{24.5 s}] ^{137}_{54}Xe ->[\text{3.8 min}] ^{137}_{55}Cs ->[\text{30 a}] ^{137}_{56}Ba}$$
