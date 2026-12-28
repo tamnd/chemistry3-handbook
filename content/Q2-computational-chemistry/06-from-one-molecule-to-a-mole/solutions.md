@@ -140,7 +140,7 @@ $\Delta G(\qty{1}{mol/L}) = \Delta G(\qty{1}{bar}) - \qty{7.96}{kJ/mol}$. *(d)* 
 *Pictures.* In one litre the molecules are 24.79 times as crowded, so an A meets a B 24.79 times as often. A lonely C falls apart as often as before. The small box favours C.
 
 *Symbols.* Each gas climbs by $RT\ln24.79$:
-$$ \Delta G(\qty{1}{mol/L}) = [G_C + 7.96] - [G_A + 7.96] - [G_B + 7.96] = \Delta G(\qty{1}{bar}) - \qty{7.96}{kJ/mol}. $$
+$$ \Delta G(\qty{1}{mol/L}) = [G_C + \qty{7.96}{}] - [G_A + \qty{7.96}{}] - [G_B + \qty{7.96}{}] = \Delta G(\qty{1}{bar}) - \qty{7.96}{kJ/mol}. $$
 
 *Curve.* The pair of free molecules has the slope $2RT$ and C has $RT$. Two molecules lose places, and C loses them once. So the line of the pair is steeper, and the lines come apart in favour of C, or C comes down below the pair.
 

@@ -1,0 +1,4 @@
+"A straight line on a mass axis with equal factors from 2 to 64 u. Hydrogen has 117.6, helium 126.2, methane 143.5, neon 146.3, nitrogen 150.4, argon 154.8 and butane 159.5 joules per kelvin and mole. Each doubling of the mass adds 8.6.": "Một đường thẳng trên một trục khối lượng có các thừa số bằng nhau từ 2 đến 64 u. Hydrogen có 117,6, helium 126,2, methane 143,5, neon 146,3, nitơ 150,4, argon 154,8 và butane 159,5 jun trên kelvin và mol. Mỗi lần khối lượng gấp đôi thì thêm 8,6."
+"mass of the molecule in u, equal factors": "khối lượng của phân tử, u, các thừa số bằng nhau"
+"$S_\\mathrm{fly}$ in J/(mol K) at 298.15 K and 1 bar": "$S_\\mathrm{fly}$, J/(mol K), ở 298.15 K và 1 bar"
+"+8.6 for twice the mass": "+8.6 khi khối lượng gấp đôi"

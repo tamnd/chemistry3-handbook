@@ -17,12 +17,12 @@ The same number of molecules in two rooms at 298.15 K. At 1 bar a mole of gas fi
 2. We press it into one litre and hold the temperature. The energy of a thin gas does not change, and neither does $H$.
 3. The number of places for each molecule falls by the factor 24.79. The turning and the shaking do not notice the walls. So $\Delta S = -R\ln 24.79$.
 4. $G = H - TS$, and therefore
-$$ G(\qty{1}{mol/L}) - G(\qty{1}{bar}) = RT\ln 24.79 = \qty{7.96}{kJ/mol} \quad\text{at 298.15 K.} $$ {#eq:ens-litre}
+$$ G(\qty{1}{mol/L}) - G(\qty{1}{bar}) = RT\ln \qty{24.79}{} = \qty{7.96}{kJ/mol} \quad\text{at 298.15 K.} $$ {#eq:ens-litre}
 :::
 
 ::: example ex:ens-litre (Bar and atmosphere)
 One atmosphere is 1.01325 bar, so a mole fills $24.79/1.01325 = \qty{24.47}{L}$.
-$$ RT\ln 24.47 = \qty{2.479}{kJ/mol}\times 3.1973 = \qty{7.93}{kJ/mol}. $$
+$$ RT\ln \qty{24.47}{} = \qty{2.479}{kJ/mol}\times \qty{3.1973}{} = \qty{7.93}{kJ/mol}. $$
 
 *Look back.* From 1 bar it is 7.96 and from 1 atm 7.93 kJ/mol. The step between bar and atmosphere is only $RT\ln 1.01325 = \qty{0.03}{kJ/mol}$. The documents of GoodVibes print the step from 1 atm to 1 mol/L as 1.89 kcal/mol [@goodvibes2026]. Our 7.93 kJ/mol are 1.895 kcal/mol, so the two differ by less than a hundredth.
 :::

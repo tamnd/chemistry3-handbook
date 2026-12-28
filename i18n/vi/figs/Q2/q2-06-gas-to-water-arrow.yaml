@@ -1,0 +1,8 @@
+"Three rows. Above, A and B go to AB in the gas at 1 bar. An arrow leads down to the gas at 1 mole per litre: 7.96 kilojoules per mole for each gas. From there an arrow leads down to water at 1 mole per litre: the energy of solvation of each. Below, A and B go to AB in water.": "Ba hàng. Ở trên, A và B thành AB trong pha khí ở 1 bar. Một mũi tên dẫn xuống chất khí ở 1 mol trên lít: 7,96 kilôjun trên mol cho mỗi chất khí. Từ đó một mũi tên dẫn xuống nước ở 1 mol trên lít: năng lượng solvat hoá của từng chất. Ở dưới, A và B thành AB trong nước."
+"gas, 1 bar": "khí, 1 bar"
+"gas, 1 mol/L": "khí, 1 mol/L"
+"water, 1 mol/L": "nước, 1 mol/L"
+"$\\Delta G^\\circ$ of the output": "$\\Delta G^\\circ$ của kết quả in ra"
+"what the chemist wants": "thứ nhà hoá học cần"
+"solvation": "solvat hoá"
+"the energy of solvation has the same standard state on both sides, 1 mol/L": "năng lượng solvat hoá có cùng trạng thái chuẩn ở hai phía, 1 mol/L"

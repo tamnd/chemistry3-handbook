@@ -17,7 +17,7 @@ Here $m$ is the mass of one molecule, $p$ the pressure, and $s$ the number of tu
 :::
 
 These formulas look long. At 298.15 K and 1 bar they shrink. The energy $kT$ is as large as $hc\tilde\nu$ for a wave of 207.22 cm⁻¹, so *207.22 cm⁻¹ is the measure of a warm day*. Everything in the output is large or small compared with it. For the flight, all constants join in one number:
-$$ S_\mathrm{fly} = \left(12.472\,\ln\frac{M}{\qty{1}{u}} + 108.86\right)\,\unit{J/(mol K)} \quad\text{at 298.15 K and 1 bar.} $$ {#eq:ens-fly-handy}
+$$ S_\mathrm{fly} = \left(\qty{12.472}{}\,\ln\frac{M}{\qty{1}{u}} + \qty{108.86}{}\right)\,\unit{J/(mol K)} \quad\text{at 298.15 K and 1 bar.} $$ {#eq:ens-fly-handy}
 
 ::: figure fig:ens-flight-from-a-mass {fig=q2-06-flight-from-a-mass width=1}
 The entropy of flight at 298.15 K and 1 bar against the mass. The mass axis is logarithmic, and the law is a straight line on it. Each doubling of the mass adds 8.64 J/(mol K), whatever the molecule looks like.
@@ -111,7 +111,7 @@ Water has $M = \qty{18.015}{u}$, three constants $27.877$, $14.512$ and $\qty{9.
 *Flying.* $12.472\times\ln 18.015 + 108.86 = \qty{144.91}{J/(mol K)}$.
 
 *Turning.* The number of states is
-$$ \frac{\sqrt\pi}{2}\sqrt{\frac{207.22^3}{27.877\times14.512\times9.285}} = 43.13, $$
+$$ \frac{\sqrt\pi}{2}\sqrt{\frac{\qty{207.22}{}^3}{\qty{27.877}{}\times\qty{14.512}{}\times\qty{9.285}{}}} = \qty{43.13}{}, $$
 and so $S_\mathrm{turn} = \qty{8.3145}{J/(mol K)}\times(\ln 43.13 + 1.5) = \qty{43.77}{J/(mol K)}$.
 
 *Shaking.* Only the bend counts. $x = 1595/207.22 = 7.697$ gives $\qty{0.03}{J/(mol K)}$.

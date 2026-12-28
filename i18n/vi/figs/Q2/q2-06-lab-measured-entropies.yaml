@@ -1,0 +1,5 @@
+"An empty graph for the reader. Six gases stand along the bottom with the entropy of the table in joules per kelvin and mole: water 188.84, methane 186.37, nitrogen 191.61, carbon monoxide 197.66, carbon dioxide 213.79 and ethane 229.16. The upright axis is your sum minus this value, from minus 1.5 to plus 1, with a line at zero.": "Một đồ thị trống dành cho người đọc. Sáu chất khí đứng dọc theo cạnh dưới, kèm entropy của bảng tính bằng jun trên kelvin và mol: nước 188,84, methane 186,37, nitơ 191,61, carbon monoxide 197,66, carbon dioxide 213,79 và ethane 229,16. Trục đứng là tổng của bạn trừ đi giá trị này, từ âm 1,5 đến cộng 1, với một đường ở số không."
+"water": "nước"
+"nitrogen": "nitơ"
+"your value minus the table, in J/(mol K)": "giá trị của bạn trừ bảng, J/(mol K)"
+"the entropy of the table under each name, in J/(mol K) at 298.15 K and 1 bar": "dưới mỗi tên là entropy của bảng, J/(mol K), ở 298.15 K và 1 bar"

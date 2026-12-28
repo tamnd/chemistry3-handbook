@@ -22,7 +22,7 @@ The opening of this chapter showed a table with one bad row, and @sec:ens-the-ro
 **1. Flight.** Use @eq:ens-fly-handy for each gas.
 
 **2. Turning.** For $\ce{CO2}$ take the form for a line of atoms, as in the first lab. For the other three, the second form of @eq:ens-turn shrinks at 298.15 K to
-$$ S_\mathrm{turn} = \qty{8.3145}{J/(mol K)}\times\left[\ln\frac{5287.2}{s\sqrt{B_1B_2B_3}} + 1.5\right]. $$
+$$ S_\mathrm{turn} = \qty{8.3145}{J/(mol K)}\times\left[\ln\frac{\qty{5287.2}{}}{s\sqrt{B_1B_2B_3}} + \qty{1.5}{}\right]. $$
 
 **3. Shaking.** Use @eq:ens-shake for each wave of the table. For ethane do only the wave at 289 cm⁻¹ and add 2.74 for the others.
 

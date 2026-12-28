@@ -1,0 +1,6 @@
+"The misfit in kilojoules per mole against the temperature from 0 to 1600 K. Rings on the line at zero: our sums with no mistake. A flat dashed line at minus 5: Delta E too low by 5. A solid line that falls from zero at 0 K to minus 1.7 at 298 K and minus 8.6 at 1500 K: the number s of hydrogen forgotten.": "Độ lệch tính bằng kilôjun trên mol theo nhiệt độ từ 0 đến 1600 K. Các vòng tròn trên đường ở số không: các phép cộng của chúng tôi khi không có lỗi. Một đường nét đứt nằm ngang ở âm 5: Delta E thấp quá 5. Một đường liền đi xuống từ số không ở 0 K đến âm 1,7 ở 298 K và âm 8,6 ở 1500 K: quên con số s của hydrogen."
+"$T$ in K": "$T$, K"
+"$\\delta$ in kJ/mol: our sum minus tables": "$\\delta$, kJ/mol: phép cộng của chúng tôi trừ bảng"
+"no mistake": "không có lỗi"
+"$\\Delta E$ too low by 5 kJ/mol": "$\\Delta E$ thấp quá 5 kJ/mol"
+"$s$ of hydrogen forgotten": "quên $s$ của hydrogen"
