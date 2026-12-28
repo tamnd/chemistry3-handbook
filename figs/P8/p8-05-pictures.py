@@ -105,7 +105,7 @@ def views(c):
     f = Plot(c, (9.9, 1.4, 13.2, 5.0), (0, 6), (0, 1))
     f.axes(xticks=(), yticks=(0, 0.5, 1))
     f.curve(theta, color=SEAT, width=1.9)
-    words(c, 11.5, 4.1, "$\\theta = \\dfrac{Kp}{1+Kp}$")
+    words(c, 11.9, 2.6, "$\\theta = \\dfrac{Kp}{1+Kp}$")
     words(c, 11.5, 1.05, "pressure")
     words(c, 11.5, 0.4, "the law")
 
@@ -239,8 +239,8 @@ def sliders(c):
 def four(c):
     """P8, Chapter 5, fig:sts-four-assumptions."""
     page(c, FULL, 2.9)
-    head = ("1. One seat, one guest", "2. All seats alike", "3. No talk at the side", "4. Both ways, in balance")
-    fails = (("breaks when a second", "layer comes (Chapter 6)"), ("breaks at edges, steps", "and narrow holes"), ("breaks when guests like", "or hinder each other"), ("breaks when a bond", "is too strong to leave"))
+    head = ("1. One guest a seat", "2. All seats alike", "3. No side talk", "4. Both ways")
+    fails = (("breaks when a second", "layer comes (Chapter 6)"), ("breaks at edges, steps", "and narrow holes"), ("breaks when guests", "like or hinder others"), ("breaks when no", "guest can leave"))
     for k in range(4):
         x = 0.1 + 3.36 * k
         card(c, x, 2.0, x + 3.16, 7.2)
@@ -335,11 +335,11 @@ def swing(c):
         c.rounded_rect(x, 1.5, x + 2.0, 5.1, 0.25, color=INK, fill="#F8FAFC", width=1.5, layer=BACK)
         for i in range(8):
             for j in range(4):
-                gx, gy = x + 0.3 + 0.44 * j + 0.13 * (i % 2), 1.8 + 0.42 * i
+                gx, gy = x + 0.26 + 0.42 * j + 0.1 * (i % 2), 1.8 + 0.42 * i
                 c.circle((gx, gy), 0.17, color=INK, fill=SOLID, width=0.6)
                 if (k == 0 and i < 6) or (k == 1 and (i + j) % 5 == 0):
                     ball(c, gx + 0.17, gy + 0.13, 0.085, other=True)
-        words(c, x + 1.0, 5.95 if k else 6.25, ("\\textbf{high pressure: fill}", "\\textbf{low pressure: empty}")[k])
+        words(c, x + 1.0, 6.25, ("\\textbf{high pressure: fill}", "\\textbf{low pressure: empty}")[k])
     way(c, (2.6, 0.7), (2.6, 1.4), color=INK, width=2.0)
     words(c, 2.6, 0.35, "mixture in")
     way(c, (2.6, 5.2), (2.6, 5.9), color=SEAT, width=2.0)
@@ -440,13 +440,13 @@ def still(c):
             ball(c, *p, 0.27)
         if k == 0:
             c.polygon([(x, 2.45), (x + 5.5, 2.45), (x + 5.5, 2.75), (x, 2.75)], fill="#9CA3AF", color=INK, width=1.0)
-            words(c, x + 2.75, 3.3, "full, so nothing moves", color=GREY)
+            words(c, x + 2.75, 4.3, "full, so nothing moves", color=GREY)
             c.segment((x + 0.4, 1.0), (x + 5.1, 3.9), color=HOT, width=2.2)
         else:
             for i in (0, 2, 5, 7):
                 way(c, (s[i][0] - 0.12, 3.5), (s[i][0] - 0.12, 2.35), color=SEAT, width=1.4)
                 way(c, (s[i][0] + 0.14, 2.35), (s[i][0] + 0.14, 3.5), color=GREY, width=1.4)
-            words(c, x + 2.75, 4.0, "full, and as many leave as land")
+            words(c, x + 2.75, 4.3, "full, and as many leave as land")
         words(c, x + 2.75, 0.55, ("wrong", "right")[k], color=(HOT, SEAT)[k])
 
 
@@ -481,7 +481,7 @@ def coins(c):
     for k, s in enumerate(("round \\quad on the board", "1 \\quad \\quad ....", "2 \\quad \\quad ....", "3 \\quad \\quad ....", "and so on")):
         words(c, 7.5, 3.45 - 0.6 * k, s, pos="right")
     card(c, 11.4, 1.1, 13.1, 3.0, fill="#F3F4F6")
-    lines(c, 11.6, 2.6, ["cup with a", "lid: count", "the coins"])
+    lines(c, 11.6, 2.6, ["cup, lid:", "count the", "coins"])
 
 
 @figure("p8-05-problem-canister", size=(FULL, 2.2), aspect="auto", kind="drawing",

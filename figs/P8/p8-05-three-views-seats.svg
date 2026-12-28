@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.54pt" height="176.47pt" viewBox="0 0 376.54 176.47">
 <!-- figure p8-05-three-views-seats from figs/P8/p8-05-pictures.py, function views; fig:sts-three-views -->
-<metadata id="m3-figure">{"name": "p8-05-three-views-seats", "source": "figs/P8/p8-05-pictures.py", "function": "views", "labels": ["fig:sts-three-views"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "three-views", "alt": "Left: a heap of black grains in a glass tube. Middle: a row of seats on a solid, five of nine with a molecule, and molecules in the gas above. Right: the curve of the law, the share of the seats against the pressure."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-three-views-seats", "source": "figs/P8/p8-05-pictures.py", "function": "views", "labels": ["fig:sts-three-views"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "three-views", "alt": "Left: a heap of black grains in a glass tube. Middle: a row of seats on a solid, five of nine with a molecule, and molecules in the gas above. Right: the curve of the law, the share of the seats against the pressure."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,29 +227,29 @@
 <use xlink:href="#glyph-1-3" x="265.426" y="41.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="297.79" y="65.041"/>
+<use xlink:href="#glyph-2-0" x="308.812" y="105.399"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="304.343" y="65.041"/>
+<use xlink:href="#glyph-2-1" x="315.365" y="105.399"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="320.78" y="58.528"/>
+<use xlink:href="#glyph-2-2" x="331.802" y="98.886"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="327.422" y="58.528"/>
+<use xlink:href="#glyph-2-3" x="338.444" y="98.886"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.23 71.77 L -33.51 71.77 " transform="matrix(0.997, 0, 0, -0.997, 372.873, 134.273)"/>
+<path fill="none" stroke-width="0.583" stroke="#1f2328" stroke-miterlimit="10" d="M -59.23 71.77 L -33.51 71.77 " transform="matrix(0.997, 0, 0, -0.997, 383.895, 174.631)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="313.818" y="71.299"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="319.96" y="71.299"/>
+<use xlink:href="#glyph-2-4" x="324.84" y="111.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="327.737" y="71.299"/>
+<use xlink:href="#glyph-2-5" x="330.982" y="111.657"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="334.379" y="71.299"/>
+<use xlink:href="#glyph-2-2" x="338.759" y="111.657"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-3" x="345.401" y="111.657"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="303.792" y="147.315"/>
