@@ -1,0 +1,14 @@
+key: farquhar2000
+type: article
+authors: [James Farquhar, Huiming Bao, Mark Thiemens]
+title: "Atmospheric Influence of Earth's Earliest Sulfur Cycle"
+journal: "Science"
+year: 2000
+volume: "289"
+number: "5480"
+pages: "756-758"
+doi: "10.1126/science.289.5480.756"
+open: false
+note: "Only the abstract was read."
+uses:
+  E4/10: "The sulfur signal that ends between 2,450 and 2,090 million years ago."
