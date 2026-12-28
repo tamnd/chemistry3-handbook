@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.16pt" height="190.87pt" viewBox="0 0 370.16 190.87">
 <!-- figure b3-12-long-and-short from figs/B3/b3-12-long-and-short.py, function long_and_short; fig:pcr-long-and-short -->
-<metadata id="m3-figure">{"name": "b3-12-long-and-short", "source": "figs/B3/b3-12-long-and-short.py", "function": "long_and_short", "labels": ["fig:pcr-long-and-short"], "sha256": "2dc72d89dfd8ab8dde5f860eb7a5b9d41029aa08929ce94e38891045ba0cb0a8", "kind": "graph", "alt": "The number of single strands on a log scale against the cycle, from 1 to 30. The long ones rise slowly to 60. The short ones begin with 2 in cycle 2, pass the long ones in cycle 3 and reach two thousand million in cycle 30."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-long-and-short", "source": "figs/B3/b3-12-long-and-short.py", "function": "long_and_short", "labels": ["fig:pcr-long-and-short"], "sha256": "3224e21d99ad7c06a6ae207d2f9e017c3be13b57af8aa71eefccd376481d7793", "kind": "graph", "alt": "The number of single strands on a log scale against the cycle, from 1 to 30. The long ones rise slowly to 60. The short ones begin with 2 in cycle 2, pass the long ones in cycle 3 and reach two thousand million in cycle 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

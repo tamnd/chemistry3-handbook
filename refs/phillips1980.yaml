@@ -10,3 +10,4 @@ doi: 10.1016/0022-2836(80)90262-4
 note: "We read the entry 1MBO of the Protein Data Bank, not the article. The atoms are in data/B1/haemoglobin-two-shapes."
 uses:
   B1/06: "The place of oxygen in myoglobin."
+  E3/08: "The place of the haem and of oxygen, for the moving figure."

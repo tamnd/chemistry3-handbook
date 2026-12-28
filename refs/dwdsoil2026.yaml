@@ -9,3 +9,4 @@ open: true
 note: "The archive of the station 3987 (Potsdam) with the depths 5, 10, 20, 50 and 100 cm, and the description of the data. The hours are in UTC. The control of the rows in the recent folder is not finished. Licence CC BY 4.0."
 uses:
   T2/03: "The hours of 3 August 2026 and the means of the months from December 2025 to November 2026, in data/T2/soil-temperatures."
+  T2/99: "The source of data/T2/soil-temperatures, on the page with the data."

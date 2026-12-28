@@ -1,0 +1,11 @@
+key: wikipedianaphtha2026
+type: web
+title: "Naphtha"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Naphtha
+accessed: 2026-12-28
+open: true
+note: "Read for the length of the chains in naphtha. The limits differ from one source to the next."
+uses:
+  T4/02: "What naphtha is."

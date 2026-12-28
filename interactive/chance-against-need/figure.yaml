@@ -1,0 +1,43 @@
+# B3, chapter 6. The places at which a signal of n letters stands by chance, on both strands. The still picture is figs/B3/b3-06-chance-against-need.py.
+inputs:
+  - key: n
+    label: {en: "Letters in the signal", vi: "Số chữ của tín hiệu"}
+    min: 1
+    max: 20
+    step: 1
+    start: 6
+  - key: who
+    label: {en: "Library: 1 E. coli, 2 human", vi: "Thư viện: 1 E. coli, 2 người"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: places
+    label: {en: "Places by chance", vi: "Số chỗ trùng ngẫu nhiên"}
+    unit: ""
+    digits: 1
+say:
+  crowd:
+    en: "The signal stands at thousands of places that mean nothing. It cannot point to one gene."
+    vi: "Tín hiệu có mặt ở hàng nghìn chỗ chẳng có nghĩa gì. Nó không thể chỉ ra một gen."
+  some:
+    en: "There are still false places. The machine would lose time at each of them."
+    vi: "Vẫn còn những chỗ giả. Ở mỗi chỗ như vậy, cỗ máy sẽ mất thời gian."
+  safe:
+    en: "Less than one place by chance. A signal of this length, without a mistake, can point to one gene."
+    vi: "Chưa tới một chỗ ngẫu nhiên. Tín hiệu dài chừng này, nếu không sai chữ nào, có thể chỉ đúng một gen."
+# From a second program (Python): 9.28e6 / 4 ** n and 6.11e9 / 4 ** n.
+checks:
+  - in: {n: 6, who: 1}
+    out: {places: 2265.625, say: crowd}
+  - in: {n: 12, who: 1}
+    out: {places: 0.553131103515625, say: safe}
+  - in: {n: 6, who: 2}
+    out: {places: 1491699.21875, say: crowd}
+  - in: {n: 12, who: 2}
+    out: {places: 364.1843795776367, say: some}
+  - in: {n: 17, who: 2}
+    out: {places: 0.35564880818128586, say: safe}
+  - in: {n: 11, who: 1}
+    out: {places: 2.2125244140625, say: some}

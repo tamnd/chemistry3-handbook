@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-03-beads-on-a-string from figs/B3/b3-03-beads-on-a-string.py, function string; fig:pkg-string -->
-<metadata id="m3-figure">{"name": "b3-03-beads-on-a-string", "source": "figs/B3/b3-03-beads-on-a-string.py", "function": "string", "labels": ["fig:pkg-string"], "sha256": "0a36961c4684bff9d516c8b263a3dd57aa824efa2fafe4b6f87524218c4be6f8", "kind": "drawing", "alt": "Above a straight thread 332 nanometres long. Below the same thread with five beads, each 11 nanometres wide, with 18 nanometres of free thread between them. It is 145 nanometres long."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-beads-on-a-string", "source": "figs/B3/b3-03-beads-on-a-string.py", "function": "string", "labels": ["fig:pkg-string"], "sha256": "a4c378238b4bc9c3cde6ade17672e88754d727ea69dca9c66081d11217415335", "kind": "drawing", "alt": "Above a straight thread 332 nanometres long. Below the same thread with five beads, each 11 nanometres wide, with 18 nanometres of free thread between them. It is 145 nanometres long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

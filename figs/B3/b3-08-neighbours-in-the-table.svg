@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="219.67pt" viewBox="0 0 373.4 219.67">
 <!-- figure b3-08-neighbours-in-the-table from figs/B3/b3-08-neighbours-in-the-table.py, function neighbours; fig:cdn-neighbours -->
-<metadata id="m3-figure">{"name": "b3-08-neighbours-in-the-table", "source": "figs/B3/b3-08-neighbours-in-the-table.py", "function": "neighbours", "labels": ["fig:cdn-neighbours"], "sha256": "a78476911501a11071b24703cfbdff641b6c14032555c82ca244528cb80aa1b0", "kind": "graph", "alt": "Left: three bars for the mean change of the hydropathy index: 1.65 for the first letter, 4.02 for the second and 0.41 for the third. Right: a hill of a million tables of chance between 1.6 and 3.4 with its top at 2.6. Our table stands at 2.03, at the left foot of the hill."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-neighbours-in-the-table", "source": "figs/B3/b3-08-neighbours-in-the-table.py", "function": "neighbours", "labels": ["fig:cdn-neighbours"], "sha256": "2f2d35cfdba139156d144d1053a1175111e95946e8ad166578c6e6f7566712fc", "kind": "graph", "alt": "Left: three bars for the mean change of the hydropathy index: 1.65 for the first letter, 4.02 for the second and 0.41 for the third. Right: a hill of a million tables of chance between 1.6 and 3.4 with its top at 2.6. Our table stands at 2.03, at the left foot of the hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

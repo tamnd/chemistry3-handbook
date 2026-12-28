@@ -932,7 +932,7 @@
     vi: nguyên liệu đầu vào
   forms:
     en: [feedstocks]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/01-ten-things-from-the-earth
   prerequisites: [mass-balance]
 - id: platform-chemical
   term:
@@ -940,7 +940,7 @@
     vi: hoá chất nền
   forms:
     en: [platform chemicals]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/03-seven-substances-carry-the-rest
   prerequisites: [feedstock]
 - id: product-tree
   term:
@@ -948,7 +948,7 @@
     vi: cây sản phẩm
   forms:
     en: [product trees]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/04-the-tree
   prerequisites: [feedstock, platform-chemical]
 - id: co-product
   term:
@@ -956,7 +956,7 @@
     vi: sản phẩm đồng hành
   forms:
     en: [co-products]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/05-nobody-makes-one-thing
   prerequisites: [mass-balance, atom-economy]
 - id: synthesis-gas
   term:
@@ -964,7 +964,7 @@
     vi: khí tổng hợp
   forms:
     en: [syngas]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/01-two-gases-in-one-pipe
   prerequisites: [feedstock]
 - id: steam-reforming
   term:
@@ -972,19 +972,19 @@
     vi: reforming hơi nước
   forms:
     en: [steam reformer]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/02-steam-against-methane
   prerequisites: [synthesis-gas, chemical-equilibrium]
 - id: water-gas-shift
   term:
     en: water-gas shift
     vi: phản ứng chuyển hoá CO bằng hơi nước
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/03-the-shift
   prerequisites: [synthesis-gas, equilibrium-constant]
 - id: autothermal-operation
   term:
     en: operation that feeds its own heat
     vi: vận hành tự cấp nhiệt
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/04-a-fire-inside
   prerequisites: [steam-reforming, energy-balance]
 - id: haber-bosch-process
   term:
@@ -1072,7 +1072,7 @@
   term:
     en: chlor-alkali process
     vi: quá trình điện phân xút-clo
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/01-three-products-in-a-fixed-ratio
   prerequisites: [electrolysis, co-product]
 - id: ion-exchange-membrane
   term:
@@ -1080,19 +1080,19 @@
     vi: màng trao đổi ion
   forms:
     en: [ion-exchange membranes]
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/02-a-wall-for-one-ion
   prerequisites: [electrolysis]
 - id: leblanc-process
   term:
     en: Leblanc process
     vi: quá trình Leblanc
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/04-the-soda-that-stank
   prerequisites: [co-product]
 - id: solvay-process
   term:
     en: Solvay process
     vi: quá trình Solvay
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/05-a-ring-for-ammonia
   prerequisites: [recycle, solubility-product]
 - id: superphosphate
   term:

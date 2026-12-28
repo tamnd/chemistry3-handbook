@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure b3-03-acetyl-on-lysine from figs/B3/b3-03-acetyl-on-lysine.py, function acetyl; fig:pkg-acetyl -->
-<metadata id="m3-figure">{"name": "b3-03-acetyl-on-lysine", "source": "figs/B3/b3-03-acetyl-on-lysine.py", "function": "acetyl", "labels": ["fig:pkg-acetyl"], "sha256": "571728aca76f7195471197440f9eda1006fa625b8c6cb6cc40983bf07571f46e", "kind": "structure", "alt": "Left: a chain of four carbon atoms on the thread of the protein ends in NH3 with a plus, charge plus one. An arrow with the words acetyl-CoA in leads to the right. There the nitrogen has one H and holds a carbon with a double bond to oxygen and a CH3, both in red. Its charge is zero."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-acetyl-on-lysine", "source": "figs/B3/b3-03-acetyl-on-lysine.py", "function": "acetyl", "labels": ["fig:pkg-acetyl"], "sha256": "670fe2eddfb8c8e630a2aba969afbbac327b5b867bae8ce5cf9905d30f28bd70", "kind": "structure", "alt": "Left: a chain of four carbon atoms on the thread of the protein ends in NH3 with a plus, charge plus one. An arrow with the words acetyl-CoA in leads to the right. There the nitrogen has one H and holds a carbon with a double bond to oxygen and a CH3, both in red. Its charge is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,7 +10,7 @@ Room A is five times as full as room B. The exit of room B is fast. With an open
 
 ::: lab lab:cuh-two-rooms (Two rooms and a door) {kind=activity kit=kitchen,models materials="dice 2 pieces, card-counter 20 pieces"}
 
-One person needs about half an hour, and two people are quicker. You need two dice in two colours, red and white, 20 counters, paper and a pencil. An adult cuts the counters from thick card before the game, 2 cm wide.
+Two people need about half an hour, and one of them is an adult. You need two dice in two colours, red and white, 20 counters, paper and a pencil. An adult cuts the counters from thick card before the game, 2 cm wide.
 
 ::: safety {ghs=none}
 

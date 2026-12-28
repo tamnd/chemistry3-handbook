@@ -14,7 +14,8 @@ def views(c):
     page(c, FULL, 3.0)
     f = Paper(c, (1.9, 11.0), (1.4, 6.6), (0, 60), (-300, 300))
     f.bottom([0, 10, 20, 30, 40, 50, 60], "years")
-    f.left([-300, -200, -100, 0, 100, 200, 300], "tonnes of CO₂ won on one hectare", grid=True)
+    f.left([-300, -200, -100, 0, 100, 200, 300], "tonnes of CO₂ won on one hectare",
+           names=[f"{t}".replace("-", "−") for t in range(-300, 301, 100)], grid=True)
     for x in (10, 20, 30, 40, 50, 60):
         c.segment(f.at(x, -300), f.at(x, 300), color="light", width=0.6)
     c.segment(f.at(0, 0), f.at(60, 0), color="ink", width=1.3)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-03-summary-packing from figs/B3/b3-03-summary-packing.py, function summary; fig:pkg-summary -->
-<metadata id="m3-figure">{"name": "b3-03-summary-packing", "source": "figs/B3/b3-03-summary-packing.py", "function": "summary", "labels": ["fig:pkg-summary"], "sha256": "4cb7a3ad60acc80239ab33e38db23a9f96ecfc2b680e1150e9a926a7b54cb447", "kind": "drawing", "alt": "Four pictures. A ring of DNA that crosses itself three times. A bead with two turns of thread. A loop with a ring at its foot. A pair of letters CG with a red dot on each C."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-summary-packing", "source": "figs/B3/b3-03-summary-packing.py", "function": "summary", "labels": ["fig:pkg-summary"], "sha256": "5887e9dc980cd4bd9c42a6e04c5cdd9b8d0ed1493faaa3a52f2e9fc02ee5b625", "kind": "drawing", "alt": "Four pictures. A ring of DNA that crosses itself three times. A bead with two turns of thread. A loop with a ring at its foot. A pair of letters CG with a red dot on each C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

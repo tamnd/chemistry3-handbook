@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-03-mark-is-copied from figs/B3/b3-03-mark-is-copied.py, function copied; fig:pkg-mark-is-copied -->
-<metadata id="m3-figure">{"name": "b3-03-mark-is-copied", "source": "figs/B3/b3-03-mark-is-copied.py", "function": "copied", "labels": ["fig:pkg-mark-is-copied"], "sha256": "d2c9919a5f925ba26bb6350535907947cddc4d8beb3d8f157795fdd79d15884c", "kind": "drawing", "alt": "Three states. First one double strand with CG above and GC below, each C with a red dot. Then two daughters: each has one dark old strand with a dot and one pale new strand without. Then both daughters have dots on both strands again."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-mark-is-copied", "source": "figs/B3/b3-03-mark-is-copied.py", "function": "copied", "labels": ["fig:pkg-mark-is-copied"], "sha256": "7c10b55dacd1e699b2bf42fc91d987e65b7b85b4c3cb85443b369312dd05933a", "kind": "drawing", "alt": "Three states. First one double strand with CG above and GC below, each C with a red dot. Then two daughters: each has one dark old strand with a dot and one pale new strand without. Then both daughters have dots on both strands again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

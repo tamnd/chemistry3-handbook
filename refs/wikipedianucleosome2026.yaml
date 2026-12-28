@@ -9,3 +9,4 @@ open: true
 note: "Read in parts: the discovery, the measures of the bead, the linker and the contacts."
 uses:
   B3/03: "The measures of the bead, 1.67 turns, and what the contacts are."
+  B3/06: "How much DNA lies around one bead."

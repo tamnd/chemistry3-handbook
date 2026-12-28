@@ -1,0 +1,12 @@
+key: milo2015faster
+type: web
+authors: [Ron Milo, Rob Phillips]
+title: "Cell Biology by the Numbers: What is faster, transcription or translation?"
+publisher: "book.bionumbers.org"
+year: 2015
+url: "https://book.bionumbers.org/what-is-faster-transcription-or-translation/"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. Draft of the printed book."
+uses:
+  B3/06: "Letters in a second, in a bacterium and in a human cell."

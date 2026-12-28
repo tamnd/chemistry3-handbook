@@ -1,7 +1,7 @@
 ---
 title: Cái vòng trong đĩa
 source: content/A1-quantitative-analysis/09-precipitates-and-gravimetry/07-the-ring-in-the-dish.md
-source_hash: 0599b8ba
+source_hash: b6c4e5c1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Trước hết hãy viết dự đoán của bạn ra. Các ion trên nhãn củ
 Hai cái đĩa nhẹ có nhãn, dưới cùng một mái giấy. Một đĩa nhận nước, đĩa kia để rỗng và cũng trải qua những ngày ấy. Đây là hình vẽ.
 :::
 
-::: lab lab:grv-ring-in-the-dish (Cái vòng trong đĩa) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:grv-ring-in-the-dish (Cái vòng trong đĩa) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, plastic-dish 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Bạn để một thứ nước khoáng không ga khô đi trong không khí, ba lần trong cùng một cái đĩa, rồi cân cái vòng mà nó để lại. Việc làm mất vài phút mỗi ngày, trong một số ngày. Một người lớn có mặt trong lúc bạn làm.
 

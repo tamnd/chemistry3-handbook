@@ -17,12 +17,6 @@
   dim: 1
   unit: 1
   home: T4/02-feedstocks-and-the-product-tree
-- symbol: p^\circ
-  name: standard pressure
-  dim: M L^-1 T^-2
-  unit: Pa
-  home: T4/03-hydrogen-and-synthesis-gas
-  chapters: [T4/06-sulfuric-acid]
 - symbol: K
   name: equilibrium constant
   dim: 1
@@ -88,6 +82,11 @@
   name: Faraday constant
   dim: I T N^-1
   unit: C/mol
+  home: T4/07-salt-chlorine-and-soda
+- symbol: f_I
+  name: share of the current that is used
+  dim: 1
+  unit: 1
   home: T4/07-salt-chlorine-and-soda
 - symbol: t_\mathrm{c}
   name: contact time

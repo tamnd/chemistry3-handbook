@@ -1,0 +1,11 @@
+key: doechemistry2000
+type: report
+title: "Energy and Environmental Profile of the U.S. Chemical Industry, Chapter 1: Overview"
+publisher: U.S. Department of Energy, Office of Industrial Technologies
+year: 2000
+url: https://www1.eere.energy.gov/manufacturing/resources/chemicals/pdfs/profile_chap1.pdf
+accessed: 2026-12-28
+open: true
+note: "The date on the title page is May 2000. Written by Joan L. Pellegrino of Energetics, Incorporated. Read in parts: the minerals that the industry takes, its fuels and its feedstocks in 1997, and the lists of products."
+uses:
+  T4/02: "The industry of the United States takes more oil and gas as a material than as a fuel, and it needs phosphate, salt, sulfur, potash and lime."
