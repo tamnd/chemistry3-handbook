@@ -1,0 +1,62 @@
+# P8, chapter 4. The film pressure of palmitic acid on water, read from two graphs of Langmuir's paper of 1917 (data P8/palmitic-layer-1917), with straight lines between the points and zero where nothing was read. The height is 0.45 nm³ divided by the area. The room in the layer counts 0.145 nm² for each standing molecule at 16 °C and 0.20 nm² at 45 °C; both are choices for the drawing and not measured. Still: figs/P8/p8-04-push-the-barrier.py.
+inputs:
+  - key: a
+    label: {en: "Area for each molecule, in nm² (this moves the wall)", vi: "Diện tích cho mỗi phân tử, nm² (thanh này dịch vách)"}
+    min: 0.1
+    max: 0.4
+    step: 0.005
+    start: 0.3
+  - key: t
+    label: {en: "Temperature of the water, in °C (two curves were measured)", vi: "Nhiệt độ của nước, °C (đã đo hai đường)"}
+    min: 16
+    max: 45
+    step: 29
+    start: 16
+readout:
+  - key: p
+    label: {en: "Film pressure", vi: "Áp suất màng"}
+    unit: "mN/m"
+    digits: 1
+  - key: h
+    label: {en: "Height that one row would need", vi: "Chiều cao mà một lớp phân tử phải có"}
+    unit: "nm"
+    digits: 1
+say:
+  islands:
+    en: "The molecules hold together in an island. The wall takes away empty water, and its push is too small to be measured."
+    vi: "Các phân tử bám vào nhau thành một đảo. Vách chỉ lấy đi mặt nước trống, và lực đẩy nhỏ đến mức không đo được."
+  solid:
+    en: "The islands have met. Chain stands next to chain, and each small step of the wall costs a large push. This is a flat solid."
+    vi: "Các đảo đã chạm nhau. Mạch đứng sát mạch, và mỗi bước nhỏ của vách cần thêm lực đẩy lớn. Đây là một chất rắn phẳng."
+  broken:
+    en: "One row would have to be taller than the molecule is long. So the layer has broken, and some molecules have climbed on top of the others. They are not drawn."
+    vi: "Nếu chỉ có một lớp thì lớp này phải cao hơn chiều dài của phân tử. Vậy đơn lớp đã vỡ, và một số phân tử đã trèo lên trên các phân tử khác. Hình không vẽ chúng."
+  open:
+    en: "The wall is farther out than the first point of the graph. The paper gives no push for so much room."
+    vi: "Vách ở xa hơn điểm đầu tiên của đồ thị. Bài báo không cho lực đẩy nào khi các phân tử có nhiều chỗ như vậy."
+  liquid:
+    en: "The chains swing and bend, and each needs more room than in the cold. The push grows slowly. This is a flat liquid."
+    vi: "Các mạch đung đưa và uốn cong, và mỗi mạch cần nhiều chỗ hơn khi lạnh. Lực đẩy tăng chậm. Đây là một chất lỏng phẳng."
+  leaking:
+    en: "Do not trust this part. A warm chain does not stand on so little, so many molecules were no longer in the layer. The paper does not show where they had gone."
+    vi: "Đừng tin phần này. Một mạch ấm không thể đứng trên diện tích nhỏ như vậy, nên nhiều phân tử không còn ở trong lớp nữa. Bài báo không cho biết chúng đã đi đâu."
+# computed again in Python
+checks:
+  - in: {t: 16, a: 0.3}
+    out: {p: 0, h: 1.5, say: islands}
+  - in: {t: 16, a: 0.21}
+    out: {p: 1.98, h: 2.142857142857143, say: solid}
+  - in: {t: 16, a: 0.19}
+    out: {p: 16.3, h: 2.3684210526315788, say: solid}
+  - in: {t: 16, a: 0.17}
+    out: {p: 37.32727272727272, h: 2.6470588235294117, say: solid}
+  - in: {t: 16, a: 0.13}
+    out: {p: 60.973333333333336, h: 3.4615384615384617, say: broken}
+  - in: {t: 45, a: 0.4}
+    out: {p: 0, h: 1.125, say: open}
+  - in: {t: 45, a: 0.25}
+    out: {p: 7.239130434782609, h: 1.8, say: liquid}
+  - in: {t: 45, a: 0.17}
+    out: {p: 14, h: 2.6470588235294117, say: leaking}
+  - in: {t: 45, a: 0.1}
+    out: {p: 25.54, h: 4.5, say: leaking}

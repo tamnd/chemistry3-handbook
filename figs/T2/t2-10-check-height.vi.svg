@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t2-10-check-height from figs/T2/t2-10-check-height.py, function views; fig:abx-check-height -->
-<metadata id="m3-figure">{"name": "t2-10-check-height", "source": "figs/T2/t2-10-check-height.py", "function": "views", "labels": ["fig:abx-check-height"], "sha256": "0475d5edec6ae1dd3586e0c524a71bcb2669bbf7461c00856da7249e98d1a73f", "kind": "graph", "sidecar": "88d3e3590088a668ef0c0850815ccb08e3baadf76d7162846c29f967795e6090", "alt": "A graph with two falling curves of one over the distance against the share in the gas. The curve of wash A lies below the curve of wash B everywhere except at the left end."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-check-height", "source": "figs/T2/t2-10-check-height.py", "function": "views", "labels": ["fig:abx-check-height"], "sha256": "0475d5edec6ae1dd3586e0c524a71bcb2669bbf7461c00856da7249e98d1a73f", "kind": "graph", "sidecar": "dbbbffed7c71a010cce892d72f1d18bbdd79f8641e6f9ec2abe0eef7dc7617f7", "alt": "A graph with two falling curves of one over the distance against the share in the gas. The curve of wash A lies below the curve of wash B everywhere except at the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

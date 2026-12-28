@@ -69,7 +69,7 @@ reviewed_by: ""
 *(e)* Có một phần, và ta không đếm được. Thuỷ tinh không có mạng, nên chỉ hỏi một phân tử nằm ở chỗ của nó ra sao thì chưa đủ.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:lef-four-ways
 *(a)* Cánh đặc biệt có bốn hướng: 4 cách, và $R\ln4 = 11{,}53$ J/(K mol).

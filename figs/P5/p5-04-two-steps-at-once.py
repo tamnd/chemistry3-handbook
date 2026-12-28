@@ -46,5 +46,5 @@ def draw(c):
         say(c, 10.1, y + 2.1, head, pos="center", size="normalsize")
         say(c, 8.45, y + 0.9, what, pos="left", color="mutedtext")
         say(c, 11.75, y + 0.05, "length", color="mutedtext")
-        c.arrow((7.2, y + 0.9 if y < 2 else y + 0.6), (5.9, 3.1 if y < 2 else 4.0), color=GREY, width=1.3)
+        c.arrow((6.8, 2.24) if y < 2 else (7.2, y + 0.6), (5.9, 3.1 if y < 2 else 4.0), color=GREY, width=1.3)
     says(c, 13.3, 0.2, "drawn, dashed is the perfect case")

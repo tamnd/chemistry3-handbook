@@ -1,0 +1,14 @@
+key: leng2024
+type: article
+authors: [Kaiqi Leng, Baoshan Guan, Weidong Liu, Chen Jiang, Sunan Cong, Baoliang Peng, Yufan Tao]
+title: "Advance of Microemulsion and Application for Enhanced Oil Recovery"
+journal: "Nanomaterials"
+volume: 14
+number: 12
+year: 2024
+pages: "1004"
+doi: 10.3390/nano14121004
+open: true
+note: "CC BY. A review with a table that compares emulsions and microemulsions, and the tension of 0.01 to 0.001 millinewtons per metre."
+uses:
+  P8/09: "Emulsion against microemulsion, and the tiny tension between them."

@@ -79,7 +79,7 @@ chbFigure("pel-pore-in-space", (function () {
     drag: { x: "turn", y: "tilt" },
     model: function (v) {
       var near = net(v.closed).near, r = road(near), steps = Math.max(0, r.length - 1);
-      return { steps: steps, through: steps ? 100 * passes(near) : 0, say: !steps ? "blocked" : steps > 6 ? "bends" : "straight" };
+      return { steps: steps, through: steps ? 100 * passes(near) : 0, say: !steps ? "blocked" : steps > 6 ? "bends" : v.closed ? "straight" : "open" };
     },
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2 + 6, scale: 46 }, all = [], vi = t.lang === "vi", now = net(v.closed), r = road(now.near), hot = {};

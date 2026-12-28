@@ -17,7 +17,7 @@ def before_after(c):
     marks = (10000, 20000, 60000)
     for k, what in enumerate(("first block", "after the second monomer")):
         x0 = 0.7 + 6.6 * k
-        f = graph(c, (3.8, 5.1), (0, 1.1), (x0, 1.2, x0 + 5.8, 4.4), tuple(math.log10(m) for m in marks), (), "mass of the chains in g/mol", "mass" if k == 0 else "", up=0.12, xl=tuple(f"{m:,}" for m in marks))
+        f = graph(c, (3.8, 5.1), (0, 1.1), (x0, 1.2, x0 + 5.8, 4.4), tuple(math.log10(m) for m in marks), (), "mass of the chains in g/mol", "mass" if k == 0 else "", up=0.12, xl=tuple(f"{m:,}".replace(",", "{,}") for m in marks))
         if k == 0:
             f.curve(lambda x: peak(x, 20000, 1), 3.8, 5.1, color=TWO, width=1.9, n=260)
         else:

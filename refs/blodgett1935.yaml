@@ -1,0 +1,14 @@
+key: blodgett1935
+type: article
+authors: [Katharine B. Blodgett]
+title: "Films Built by Depositing Successive Monomolecular Layers on a Solid Surface"
+journal: Journal of the American Chemical Society
+volume: 57
+number: 6
+year: 1935
+pages: 1007-1022
+doi: 10.1021/ja01309a011
+open: false
+note: "Read in a copy at the Technical University of Chemnitz. Layers of calcium stearate are 2.44 nm thick each, have the index 1.471 and are dark in yellow light at 39, 121 and 203 layers. More than 200 layers were put on one glass."
+uses:
+  P8/04: "The number of layers that turn the light off, and the thickness of one layer."

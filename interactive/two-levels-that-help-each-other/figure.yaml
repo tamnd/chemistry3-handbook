@@ -25,21 +25,21 @@ readout:
     label: {en: "Spring that is left at the start", vi: "Lò xo còn lại lúc đầu"}
     digits: 2
   - key: place
-    label: {en: "Distance of the lowest place from the middle", vi: "Khoảng cách từ chỗ thấp nhất đến điểm giữa"}
+    label: {en: "Distance of the lowest place from the middle", vi: "Khoảng cách từ điểm giữa đến chỗ thấp nhất"}
     digits: 2
   - key: energy
-    label: {en: "Energy at the shift q", vi: "Năng lượng tại độ dịch q"}
+    label: {en: "Energy at the shift q", vi: "Năng lượng ở độ dịch q"}
     digits: 2
 say:
   valley:
     en: "The spring wins. The regular shape lies in a valley."
-    vi: "Lò xo thắng. Hình đều nằm trong thung lũng."
+    vi: "Lò xo thắng. Hình dạng đều nằm trong thung lũng."
   flat:
     en: "The mixing eats the whole spring at the start. The bottom is flat."
-    vi: "Sự trộn lấy hết lò xo ở lúc đầu. Đáy phẳng."
+    vi: "Lúc đầu sự trộn ăn hết lò xo. Đáy phẳng."
   top:
     en: "The mixing wins at the start. The regular shape lies on a top, and there is a valley on each side."
-    vi: "Sự trộn thắng ở lúc đầu. Hình đều nằm trên đỉnh, và mỗi phía có một thung lũng."
+    vi: "Lúc đầu sự trộn thắng. Hình dạng đều nằm trên đỉnh đồi, và mỗi phía có một thung lũng."
 checks:
   - in: {gap: 1.6, mix: 1, q: 0}
     out: {spring: 0.375, place: 0, energy: -1.6, say: valley}

@@ -1026,6 +1026,72 @@ symbols:
     concept: tanks-in-series
     volume: T6/03-many-tanks-many-reactions
     local: true
+  - latex: R_\mathrm{b}
+    macro: ""
+    meaning: "share that goes back in a loop: litres that go back for each litre that leaves; not the gas constant"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_1
+    macro: ""
+    meaning: "rate constant of the first of two steps in a row, or of the road to B side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_2
+    macro: ""
+    meaning: "rate constant of the second step, B to C, or of the road to C side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: t_\mathrm{top}
+    macro: ""
+    meaning: "time at which B is highest in a tube or a batch"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: n_\mathrm{B}
+    macro: ""
+    meaning: "order of the reaction to B in A; it has no dot and is no flow"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "price of parting one mole of the outlet, as a share of the price of one mole of A"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "share of the rise in temperature that an exchanger gives back to the feed"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "heat that a cooled wall takes for each kelvin, divided by what the stream takes"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: T_\mathrm{w}
+    macro: ""
+    meaning: "temperature of the cooled wall"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "slope of the heat made at a steady state, in one problem; no selectivity"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: u
+    macro: ""
+    meaning: "degrees between the tank and its adiabatic line"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
   - latex: D_\mathrm{ax}
     macro: ""
     meaning: "dispersion coefficient along a vessel"

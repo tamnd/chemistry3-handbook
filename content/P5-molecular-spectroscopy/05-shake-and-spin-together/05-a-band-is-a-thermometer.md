@@ -38,7 +38,7 @@ Somebody gives you four areas of a band of hydrogen chloride and not the tempera
 A guess first. In a room the strongest line is R(2), and R(4) has 0.83 of its height. Here R(4) is nearly as strong as R(2). So the tube is warmer than a room.
 
 The sum, with the first and the last one. Divide by $J+1$: 39.7 and 7.63. Divide by the places 2906 and 3014, and only their ratio counts: the last one becomes $7.63 \times 2906/3014 = 7.36$. Then
-$$ \ln\frac{39.7}{7.36} = 1.685 = \frac{1.4388 \times 437.6}{T}, \qquad T = 374\ \mathrm{K}. $$
+$$ \ln\frac{\qty{39.7}{}}{\qty{7.36}{}} = \qty{1.685}{} = \frac{\qty{1.4388}{} \times \qty{437.6}{}}{T}, \qquad T = 374\ \mathrm{K}. $$
 
 *What this means:* it is about 100 °C. The right answer is 373 K. If you had forgotten the places, you would have found 382 K. If you had taken the bare areas without $J+1$, the logarithm would even have the wrong sign, and the temperature would be negative. The directions are not a small correction.
 :::

@@ -50,7 +50,7 @@ Look at the two powders through a microscope that we only think of. Each grain i
 A mole of MgO takes 11.25 cm³ [@robie1995], and its cell has four units of the formula. So the cell has the volume
 $$ \frac{4 \times \qty{11.25e-6}{m^3}}{6.022 \times 10^{23}} = \qty{7.47e-29}{m^3} , $$
 and the edge is the third root of it, 421 pm. A grain of 10 µm is
-$$ \frac{\qty{10e-6}{m}}{\qty{421e-12}{m}} = 24\,000 $$
+$$ \frac{\qty{10e-6}{m}}{\qty{421e-12}{m}} = 24{,}000 $$
 cells wide.
 
 *Look back.* An ion in the middle has twelve thousand cells to go before it sees the outside. If each cell were a house of 10 m, this would be 120 km of houses in a row.
@@ -77,7 +77,7 @@ Think of two people who shake hands, and at each shake somebody lays a sheet of 
 In a flask this does not happen, for a stirred liquid carries its product away. A solid product stays where it was born. This is the heart of the chapter: *in a reaction between solids the product is the wall.*
 
 ::: figure fig:mks-check-allowed {fig=m2-12-check-allowed width=1}
-Three pairs of solids, with their Gibbs energies of formation at 25 °C. Data: [@robie1995].
+Three pairs of solids, with their Gibbs energies of formation at 25 °C. The value of $\ce{Al2SiO5}$ is the one of the mineral kyanite. Data: [@robie1995].
 :::
 
 ::: check chk:mks-allowed

@@ -1,0 +1,11 @@
+key: cod9002044
+type: web
+title: "Crystallography Open Database, entry 9002044: spinel, MgAl2O4, at 299 K"
+publisher: "Crystallography Open Database"
+year: 1999
+url: "https://www.crystallography.net/cod/9002044.html"
+accessed: 2026-12-28
+open: true
+note: "From S. A. T. Redfern, R. J. Harrison, H. St. C. O'Neill and D. R. R. Wood, American Mineralogist 84, 1999, pages 299 to 310. A cube of 808.36 pm, the oxygen at 0.26171, and 21.8 percent of the small places hold aluminium."
+uses:
+  M2/13: "The distances in both kinds of places and the share of swapped ions."

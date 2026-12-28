@@ -12,29 +12,29 @@ readout:
     unit: "cm⁻¹"
     digits: 0
   - key: tooth
-    label: {en: "The tallest tooth on the right starts from <var>J</var>", vi: "Vạch cao nhất bên phải đi từ <var>J</var>"}
+    label: {en: "The tallest tooth on the right starts from <var>J</var>", vi: "Chiếc răng cao nhất bên phải đi từ <var>J</var>"}
     digits: 0
   - key: high
-    label: {en: "Its height, compared with 298 K", vi: "Chiều cao của nó so với ở 298 K"}
+    label: {en: "Its height, compared with 298 K", vi: "Độ cao của nó so với ở 298 K"}
     unit: "%"
     digits: 0
   - key: far
-    label: {en: "R(8), compared with the tallest tooth", vi: "R(8) so với vạch cao nhất"}
+    label: {en: "R(8), compared with the tallest tooth", vi: "R(8) so với chiếc răng cao nhất"}
     unit: "%"
     digits: 1
 say:
   cold:
     en: "Cold gas: a few tall teeth close to the hole. R(8) is nearly nothing."
-    vi: "Khí lạnh: vài vạch cao sát khoảng trống. R(8) gần như không có."
+    vi: "Khí lạnh: vài chiếc răng cao sát cái hố. R(8) gần như không có."
   room:
     en: "At 298 K the fullest level is J = 3, but the tallest tooth on the right is R(2). The height counts the open directions as well."
-    vi: "Ở 298 K mức đông nhất là J = 3, nhưng vạch cao nhất bên phải là R(2). Chiều cao còn tính cả số hướng được phép."
+    vi: "Ở 298 K mức đông nhất là J = 3, nhưng chiếc răng cao nhất bên phải là R(2). Độ cao còn tính cả số hướng mở ra."
   hot:
     en: "The hills are lower and wider, and their tops stand farther apart. The hole stays where it was."
-    vi: "Hai ngọn đồi thấp và rộng hơn, hai đỉnh xa nhau hơn. Khoảng trống vẫn ở chỗ cũ."
+    vi: "Hai ngọn đồi thấp và rộng hơn, hai đỉnh xa nhau hơn. Cái hố vẫn ở chỗ cũ."
   flame:
     en: "As hot as a flame. A few molecules shake already before the photon comes, at 2300 K about one in six. Their own bands are not drawn."
-    vi: "Nóng như ngọn lửa. Một số phân tử đã rung trước khi photon đến, ở 2300 K khoảng một phần sáu. Các dải riêng của chúng không được vẽ."
+    vi: "Nóng như ngọn lửa. Một số phân tử đã dao động sẵn trước khi photon đến, ở 2300 K khoảng một phần sáu. Các dải riêng của chúng không được vẽ."
 # From a second program in Python with a sum over 60 levels.
 checks:
   - in: {k: 100}
