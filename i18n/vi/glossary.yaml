@@ -10307,6 +10307,11 @@ entries:
     home: T4
     source: choice of this project
     note: "in the text also đổi, for the turning of the xylenes into each other. No textbook was opened for this term yet"
+  - en: chain-growth probability
+    vi: xác suất dài thêm
+    home: T4
+    source: choice of this project
+    note: "the number alpha of a Flory distribution. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
