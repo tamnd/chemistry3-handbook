@@ -117,7 +117,7 @@ Trong @der:msp-flight, cú đẩy không mất thời gian. Bây giờ ion bắt
 :::
 
 ::: exercise exr:msp-longer-or-stronger {level=3 kind=derivation}
-Bạn muốn một cái ống cho độ phân giải tốt hơn, còn đồng hồ vẫn như cũ: hai lần đến được phân biệt khi chúng cách nhau $\Delta t$.
+Bạn muốn một cái ống cho độ phân giải tốt hơn, còn đồng hồ vẫn như cũ: hai ion được phân biệt khi thời điểm chúng đến cách nhau $\Delta t$.
 
 - *(a)* Bắt đầu từ $t = L\sqrt{m/2zeU}$ và suy ra $R = t/2\Delta t$ cho những sai khác nhỏ.
 - *(b)* Viết $R$ theo $L$, $U$ và $m$. Bạn được lợi bao nhiêu với một cái ống dài gấp đôi, và bao nhiêu với một nửa điện áp?
@@ -171,7 +171,7 @@ Một phòng thí nghiệm theo dõi hai cặp, 195 sang 138 và 195 sang 110. T
 - *(a)* Sau bốn vạch ấy là những chất nào?
 - *(b)* Trừ đi số của tháng trước. Giữa các phần mới của 28, 32 và 40 có những tỉ số nào?
 - *(c)* Không khí khô có 78,1 phần trăm nitơ, 20,9 phần trăm oxygen và 0,93 phần trăm argon. Chuyện gì đã xảy ra?
-- *(d)* Có người nói "hôm nay bơm quá yếu". Con số nào phản lại điều đó?
+- *(d)* Có người nói "hôm nay bơm quá yếu". Con số nào cho thấy không phải vậy?
 - *(e)* Vì sao lúc nào cũng có nước?
 - *(f)* Trong @fig:msp-three-pumps-in-a-row, một chỗ rò nhỏ ở đâu thì gây hại nhiều nhất?
 :::

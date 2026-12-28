@@ -96,7 +96,7 @@ Dùng cho @chk:msp-flight. Bản ghi mô hình của một cuộc đua: tín hi�
 
 Ta đã nói rằng mọi ion nhận cùng một năng lượng. Điều đó chỉ gần đúng. Lúc cú đẩy đến, ion này đứng gần tấm mang điện áp hơn một chút, còn ion kia đã có sẵn một ít tốc độ. Một sai khác nhỏ về năng lượng gây ra điều gì?
 
-Thời gian tỉ lệ nghịch với căn bậc hai của năng lượng. Vậy năng lượng nhiều hơn 1 phần trăm làm thời gian ngắn đi 0,5 phần trăm: 35 ns trên 7,110 µs. Đó là gấp đôi khoảng cách giữa 195 và 196! Với độ tản mát như thế, hai ngọn đồi sẽ nhập làm một.
+Thời gian tỉ lệ nghịch với căn bậc hai của năng lượng. Vậy năng lượng tăng 1 phần trăm thì thời gian ngắn đi 0,5 phần trăm: 35 ns trên 7,110 µs. Đó là gấp đôi khoảng cách giữa 195 và 196! Với độ tản mát như thế, hai ngọn đồi sẽ nhập làm một.
 
 Cách chữa là một tấm gương. Ở cuối ống có một điện trường đẩy các ion quay lại. Ion nhanh đi sâu hơn vào đó và ở lại lâu hơn. Ion chậm quay đầu sớm hơn. Vì thế trong gương, ion nhanh mất đi phần nó đã được lợi trên đường.
 
@@ -108,4 +108,4 @@ Gương phải sâu bao nhiêu? Gọi $L$ là chiều dài của cả hai chặn
 
 $$ t = \frac{L}{v} + \frac{4d}{v} . $$ {#eq:msp-mirror}
 
-Khi năng lượng nhiều hơn, $v$ tăng, và phần thứ nhất ngắn lại. Độ sâu $d$ tỉ lệ với năng lượng, tức là với $v^2$, nên phần thứ hai dài ra. Hai thay đổi bù trừ nhau khi $4d = L$. Với $L = \qty{1}{m}$, đó là độ sâu 25 cm. Khi ấy một ion có năng lượng nhiều hơn 1 phần trăm chỉ đến muộn 0,2 ns, chứ không còn sớm hơn 35 ns nữa. Quãng đường cũng dài hơn, nên các ngọn đồi đứng xa nhau hơn. Ý tưởng là của S. G. Alikhanov, và năm 1973 B. A. Mamyrin đã dựng một tấm gương như thế trong phòng thí nghiệm của ông [@wikipediareflectron2026].
+Khi năng lượng nhiều hơn, $v$ tăng, và phần thứ nhất ngắn lại. Độ sâu $d$ tỉ lệ với năng lượng, tức là với $v^2$, nên phần thứ hai dài ra. Hai thay đổi bù trừ nhau khi $4d = L$. Với $L = \qty{1}{m}$, đó là độ sâu 25 cm. Khi ấy một ion có năng lượng lớn hơn mức chung 1 phần trăm chỉ đến muộn 0,2 ns, chứ không còn sớm hơn 35 ns nữa. Quãng đường cũng dài hơn, nên các ngọn đồi đứng xa nhau hơn. Ý tưởng là của S. G. Alikhanov, và năm 1973 B. A. Mamyrin đã dựng một tấm gương như thế trong phòng thí nghiệm của ông [@wikipediareflectron2026].

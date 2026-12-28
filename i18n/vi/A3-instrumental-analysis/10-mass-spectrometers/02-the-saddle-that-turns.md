@@ -75,7 +75,7 @@ $\Omega = 2\pi \times \qty{1.5e6}{1/s} = \qty{9.425e6}{1/s}$. Khối lượng l�
 $$ V = \frac{\qty{0.706}{} \times \qty{3.239e-25}{} \times (\qty{4.0e-3}{})^2 \times (\qty{9.425e6}{})^2}{4 \times \qty{1.602e-19}{}} = \qty{507}{V} . $$
 Từ $a = 0{,}237$, cũng cách tính ấy cho $U = \qty{85}{V}$. Tỉ số $U/V$ là 0,168.
 
-Với $m/z = 138{,}0662$, mọi thứ nhỏ hơn theo hệ số $138{,}07/195{,}09$: 359 V và 60 V. Cứ thêm một đơn vị $m/z$, bạn cần thêm 2,6 V.
+Với $m/z = 138{,}0662$, mọi thứ nhỏ đi theo tỉ lệ $138{,}07/195{,}09$: 359 V và 60 V. Cứ thêm một đơn vị $m/z$, bạn cần thêm 2,6 V.
 :::
 
 ## Vặn cả hai núm {#sec:msp-scan}
@@ -88,7 +88,7 @@ Một lượt quét trên giấy. Biên độ dao động lớn dần từ trái
 
 Chuyện gì xảy ra ở một $m/z$ mà bạn không có ion nào? Không có gì đi qua, và đầu dò im lặng. Nó vẫn đếm được chút ít, vài xung từ nhiễu của chính nó. Đó là nền của phổ.
 
-Muốn nhìn hết tất cả thì phải trả giá gì? Ở mỗi thời điểm các thanh chỉ cho một loại đi qua, và mọi ion khác mất trên các thanh. Nếu bạn quét từ 50 đến 550, mỗi loại được 1/500 thời gian. Nếu bạn dừng ở một khối lượng, nó được toàn bộ thời gian. Vì thế một ion được đo tốt hơn nhiều khi bạn không đòi cả phổ. Cách chọn này gọi là *theo dõi một ion*, và @sec:msp-pair biến nó thành một công cụ mạnh.
+Muốn nhìn hết tất cả thì phải trả giá gì? Ở mỗi thời điểm các thanh chỉ cho một loại đi qua, còn mọi ion khác đập vào các thanh và mất đi. Nếu bạn quét từ 50 đến 550, mỗi loại được 1/500 thời gian. Nếu bạn dừng ở một khối lượng, nó được toàn bộ thời gian. Vì thế một ion được đo tốt hơn nhiều khi bạn không đòi cả phổ. Cách chọn này gọi là *theo dõi một ion*, và @sec:msp-pair biến nó thành một công cụ mạnh.
 
 Sự lựa chọn sắc nét đến đâu? Đường thẳng chạy càng sát cái đỉnh thì khe càng hẹp. Với $U/V = 0{,}160$, các thanh của ta cho mọi thứ từ 193 đến 206 đi qua cùng với caffeine. Với 0,167 thì là từ 194,8 đến 196,1. Cái giá phải trả là ion đúng loại cũng bị mất, vì đường bay của chúng đến gần các thanh. Và các ion phải trải qua đủ số dao động. Một ion bay nhanh đã đi hết ống trước khi các thanh kịp quyết định.
 

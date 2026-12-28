@@ -39,7 +39,7 @@ Có một điều kiện. Ngọn đồi phải là của *một* ion. Nếu có 
 ::: example ex:msp-a-place-between-two (Một con số đẹp mà vô ích)
 Một ngọn đồi gồm 70 phần trăm caffeine (195,0877) và 30 phần trăm ion kia (195,1240), và thiết bị có $R = 1000$. Chỗ giữa của nó ở đâu?
 
-Ở $0{,}7 \times 195{,}0877 + 0{,}3 \times 195{,}1240 = 195{,}0986$. Con số này lớn hơn mức đúng 0,011, tức là 56 phần triệu. Một thiết bị tìm được vị trí chính xác đến 3 phần triệu in ra 195,0986 mà không chút áy náy. Không công thức nào gần với caffeine khớp với số ấy, và cuộc tìm kiếm bắt đầu ở sai chỗ.
+Ở $0{,}7 \times 195{,}0877 + 0{,}3 \times 195{,}1240 = 195{,}0986$. Con số này lớn hơn mức đúng 0,011, tức là 56 phần triệu. Một thiết bị tìm được vị trí chính xác đến 3 phần triệu in ra 195,0986 mà không chút áy náy. Không công thức nào gần với caffeine khớp với số ấy, và cuộc tìm kiếm bắt đầu sai chỗ.
 :::
 
 ## Điều mà không khối lượng nào cho biết được {#sec:msp-same-mass}
@@ -77,4 +77,4 @@ Ba bộ phân tích đặt cạnh nhau. Các con số là những giá trị th�
 
 Loại nào tốt nhất? Chưa có nhiệm vụ thì câu hỏi này không có câu trả lời. Với một chất đã biết trong mười nghìn mẫu, bạn muốn một thứ rẻ và bền, chuyên theo dõi một ion: bốn thanh. Với một chất chưa biết, bạn cần mọi ion và khối lượng chính xác: một cái ống hoặc một cái bẫy. Với bẫy, bạn trả giá bằng thời gian. Muốn độ phân giải gấp đôi thì phải chờ lâu gấp đôi, mà ở cuối một cái cột thì sau vài giây chất đã đi mất.
 
-Loại nào cũng cho bạn $m/z$, và loại nào cũng có những giới hạn nói trong phần này. Không số tiền nào mua được một cái tên từ một khối lượng.
+Loại nào cũng cho bạn $m/z$, và loại nào cũng có những giới hạn nói trong phần này. Dù trả bao nhiêu tiền cũng không mua được một cái tên từ một khối lượng.
