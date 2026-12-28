@@ -40,7 +40,7 @@ A pen draws a line on paper while everybody sleeps. In the morning there is a cu
 
 Do your own work first. These are our numbers.
 
-- **The steepest part** is from hour 3 to hour 4. The pH falls by 0.66 there.
+- **The steepest part** is from hour 3 to hour 4. The pH falls by 0.66 there. But this is not the hour with the most acid. The second table has 31 mmol/L more from hour 3 to hour 4, and 33 mmol/L more from hour 4 to hour 5, when the pH falls by only 0.50. So the pH is no even ruler for acid. If you guessed from the first table that hour 3 to 4 made the most, you were near, but not right.
 - **The setting.** Between 3.5 and 4 hours the line goes through 5.13. We read 4.0 hours. It goes through 4.6 between 5 and 5.5 hours, and we read 5.1 hours. So the milk took about one hour to get from the first weak net to the point without charge.
 - **The unsplit share** is 1.2 % at 3 hours, 5.2 % at 4 hours, 15 % at 5 hours and 28 % at 8 hours.
 - **The unsplit acid** is 0.43, 3.5, 15 and 40 mmol/L. All of the lactic acid grew four times from hour 3 to hour 8. The unsplit part grew more than ninety times.
