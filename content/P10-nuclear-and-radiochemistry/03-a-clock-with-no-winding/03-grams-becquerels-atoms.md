@@ -61,7 +61,7 @@ $$ \mathcal{A} = \lambda N = 3.2\times 10^{12}\ \mathrm{Bq}. $$
 *What it means.* When a map gives thousands of becquerels of caesium for a square metre of soil, the mass behind it is about a billionth of a gram. No balance finds this, and a counter does it with ease.
 :::
 
-@tbl:clk-nuclides has the seventeen nuclides that this volume uses most.
+Here are the seventeen nuclides that this volume uses most.
 
 | Nuclide | Half-life | What it does | Decays per second in 1 g | Atoms behind 1 Bq |
 | :--- | ---: | :--- | ---: | ---: |
@@ -83,7 +83,7 @@ $$ \mathcal{A} = \lambda N = 3.2\times 10^{12}\ \mathrm{Bq}. $$
 | uranium-238 | 4.468 × 10⁹ years | alpha | 1.2 × 10⁴ | 2.0 × 10¹⁷ |
 | flerovium-289 | about 2.4 s | alpha | never weighed | 3.5 |
 
-: Seventeen nuclides. The half-lives are from the data service of the International Atomic Energy Agency [@iaealivechart2026], and the last two columns are computed from them with a year of 365.25 days. The set is in `data/P10/nuclides`. {#tbl:clk-nuclides}
+: Seventeen nuclides. The half-lives are from the data service of the International Atomic Energy Agency [@iaealivechart2026], and the last two columns are computed from them with a year of 365.25 days. The set is in `data/P10/nuclides`.
 
 Put the fourth column against the second one, as in @fig:clk-gram, and the order jumps out. *Gram for gram, the short-lived nuclide is the more active one.* It has the same number of atoms, give or take a factor of ten for their weight, but each of them goes sooner. A gram of iodine-131 has 370 billion times as many decays per second as a gram of uranium-238.
 

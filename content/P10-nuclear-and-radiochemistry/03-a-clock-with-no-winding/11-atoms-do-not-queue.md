@@ -21,7 +21,7 @@ Left the wrong picture, atoms in a queue with numbered tickets. Right a better o
 ::: misconception mis:clk-two-halves (After two half-lives everything is gone)
 *"Half goes in the first half-life, and the other half in the second."*
 
-This would be true if a fixed number went in each hour, as with a candle. But what goes is a fixed *share* of what is there. In the second half-life it is half of the half, so a quarter is left, and after the third one an eighth (@fig:clk-half-again). S13 has met the same sentence (@mis:dec-two-half-lives).
+This would be true if a fixed number went in each hour, as with a candle. But what goes is a fixed *share* of what is there. In the second half-life it is half of the half, so a quarter is left, and after the third one an eighth (@sec:clk-half-again and @fig:clk-half-again). S13 has met the same sentence (@mis:dec-two-half-lives).
 
 *A test.* Take a sheet of paper and fold it, again and again. After two folds, is there no paper?
 
@@ -43,7 +43,7 @@ Fire and acids move electrons at the edge of the atom, and the nucleus takes no 
 
 It is the other way round. For the same number of atoms, a long half-life means few decays per second. A gram of iodine-131 has 370 billion times the activity of a gram of uranium-238 (@sec:clk-grams). But the opposite sentence, "long means harmless", is wrong as well. What a substance does depends on how much of it there is, on the kind of its rays, on where it is and on its daughters. A half-life says none of this. It says for how long one has to look after it.
 
-*A test.* Put three nuclides of @tbl:clk-nuclides in the order of their half-lives, and then in the order of their activity for one gram.
+*A test.* Put three nuclides of the table in @sec:clk-grams in the order of their half-lives, and then in the order of their activity for one gram.
 
 *A better sentence.* "Short means strong and soon over, long means weak and here to stay, for the same number of atoms."
 :::

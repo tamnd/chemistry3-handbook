@@ -30,7 +30,7 @@ A **decay chain** is a row of nuclides in which each one decays into the next, u
 | 14 | polonium-210 | alpha | 138.4 days |
 | 15 | lead-206 | nothing | stable |
 
-: The chain from uranium-238 to lead-206 [@iaealivechart2026]. Rare side ways with less than one decay in a thousand are left out. The half-life in line 3 is that of the excited nucleus. {#tbl:clk-chain}
+: The chain from uranium-238 to lead-206 [@iaealivechart2026]. Rare side ways with less than one decay in a thousand are left out. The half-life in line 3 is that of the excited nucleus.
 
 ::: figure fig:clk-staircase {fig=p10-03-uranium-staircase width=1 interactive=uranium-staircase}
 The chain on the map of nuclides, with neutrons to the right and protons upward. An alpha step goes two down and two to the left. A beta step goes one up and one to the left. The small picture shows which corner of the whole map this is.
@@ -98,5 +98,5 @@ Two pairs of mother and daughter, for @chk:clk-in-step. The axes show activities
 1. In which of the two pairs of @fig:clk-in-step does the daughter keep step with a mother that hardly changes?
 2. What is the half-life of the daughter in pair A, read from the figure?
 3. In pair B the daughter is a little more active than the mother in the end. Is this a mistake in the drawing?
-4. In an old rock, which nuclide of @tbl:clk-chain has the fewest atoms?
+4. In an old rock, which nuclide of the table in @sec:clk-staircase has the fewest atoms?
 :::

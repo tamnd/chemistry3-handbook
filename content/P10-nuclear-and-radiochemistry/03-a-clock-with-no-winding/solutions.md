@@ -297,7 +297,7 @@ The count over the share that is seen gives the decays. From there it is $\lambd
 
 *(b)* $1.00\times 10^{-3}/238.05\times 6.022\times 10^{23} = 2.53\times 10^{18}$.
 
-*(c)* $\lambda = 12.46/2.53\times 10^{18} = 4.93\times 10^{-18}$ s⁻¹. $0.6931/\lambda = 1.41\times 10^{17}$ s, or $4.46\times 10^{9}$ years. @tbl:clk-nuclides has 4.468.
+*(c)* $\lambda = 12.46/2.53\times 10^{18} = 4.93\times 10^{-18}$ s⁻¹. $0.6931/\lambda = 1.41\times 10^{17}$ s, or $4.46\times 10^{9}$ years. The table in @sec:clk-grams has 4.468.
 
 *(d)* $12.46\times 86400/2.53\times 10^{18} = 4.3\times 10^{-13}$, four atoms of ten million million. One need not wait for a half-life, because the law ties the activity to the number at each moment.
 

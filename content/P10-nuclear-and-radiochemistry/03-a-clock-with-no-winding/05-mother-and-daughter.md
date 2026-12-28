@@ -51,7 +51,7 @@ $$ N_2 = \lambda_1 N_1(0)\,\mathrm{e}^{-\lambda_2 t}\int_0^t \mathrm{e}^{(\lambd
 
 $$ N_2 = N_1(0)\,\frac{\lambda_1}{\lambda_2-\lambda_1}\left(\mathrm{e}^{-\lambda_1 t} - \mathrm{e}^{-\lambda_2 t}\right). $$ {#eq:clk-daughter}
 
-Test it at the two ends. At $t = 0$ both exponentials are 1, and there is no daughter. After a very long time both are 0, and there is no daughter again. In between there is a hill. If the two constants are equal, the formula gives zero over zero, and F1 has the way out (@sec:req-equal).
+Test it at the two ends. At $t = 0$ both exponentials are 1, and there is no daughter. After many half-lives both are 0, and there is no daughter again. In between there is a hill. If the two constants are equal, the formula gives zero over zero, and F1 has the way out (@sec:req-equal).
 
 ## The top of the hill {#sec:clk-top}
 

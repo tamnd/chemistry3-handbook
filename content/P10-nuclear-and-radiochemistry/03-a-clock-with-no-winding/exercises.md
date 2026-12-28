@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is a first step. Two stars need two ideas, or a graph. Three stars can take an evening, and each of them has a hint in the solutions. Guess before you compute. All of this is work on paper, and invented numbers are marked. Half-lives stand in @tbl:clk-nuclides. A year has 365.25 days.
+One star is a first step. Two stars need two ideas, or a graph. Three stars can take an evening, and each of them has a hint in the solutions. Guess before you compute. All of this is work on paper, and invented numbers are marked. Half-lives stand in the table in @sec:clk-grams. A year has 365.25 days.
 
 ## First steps
 
@@ -125,7 +125,7 @@ Counts per minute of a sample with two nuclides, on an axis with equal factors, 
 - *(b)* Find the sum.
 - *(c)* The smooth curve $\mathrm{e}^{-\lambda t}$ with $\lambda = -\ln(1-p)$ goes through the same shares. How large is the area under it?
 - *(d)* The two numbers differ by about a half. Draw the shares as steps and the curve over them, and say where the half is.
-- *(e)* What happens to the two numbers when $p$ is very small, as for an atom in one second?
+- *(e)* What happens to the two numbers when $p$ is tiny, as for an atom in one second?
 :::
 
 ::: exercise exr:clk-while-you-read {level=3 kind=estimation}
@@ -164,7 +164,7 @@ Counts in each of 24 hours, for @exr:clk-billions-in-a-day. Invented, with the s
 - *(c)* Compute the decay constant and the half-life.
 - *(d)* Which share of the atoms went in this day?
 - *(e)* The share of 32 percent is known to ±1. The count scatters by its root. Which of the two decides how sure the half-life is?
-- *(f)* Why must the counter know the alphas by their energy? Look at @tbl:clk-chain.
+- *(f)* Why must the counter know the alphas by their energy? Look at the table in @sec:clk-staircase.
 :::
 
 ::: exercise exr:clk-smooth-to-a-percent {level=3 kind=estimation}

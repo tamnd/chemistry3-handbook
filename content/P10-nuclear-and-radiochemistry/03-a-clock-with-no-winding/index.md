@@ -8,13 +8,13 @@ A hundred atoms of one kind lie in a jar. One of them will go next. Which one? Y
 A jar with a hundred places. One of them has become empty, and nothing announced it. The watch beside the jar has a spring that somebody must wind. The jar has none.
 :::
 
-Nothing in the jar moves the hands. No atom gets a signal from its neighbours, and none of them counts the days. The whole clock comes out of one rule: *each atom has the same chance in each second, whatever its age.* In this chapter you get a law out of this rule, and out of the law a half-life, a number of decays per second, and the way in which a whole family of atoms fills and empties.
+Nothing in the jar moves the hands. No atom gets a signal from its neighbours, and none of them counts the days. The whole clock comes out of one rule: *each atom has the same chance in each second, whatever its age.* In this chapter you get a law out of this rule, and out of the law a half-life, a count of decays for each second, and the way in which a whole family of atoms fills and empties.
 
 ::: figure fig:clk-three-views {fig=p10-03-three-views-fading width=1}
 Three views of one sample that fades. Left, what a counter tells: the clicks become rare. In the middle, full and empty places. Right, the law in one line.
 :::
 
-S13 has shown you the first steps of this, with the half-life as a rule: half, and half again. Here you see where the rule comes from. You need nothing from the other chapters of this volume. A **nuclide** is a kind of atom with a certain number of protons and of neutrons, and we write it as radon-222 or ²²²Rn.
+S13 has shown you the first steps of this, with the half-life as a rule: half, and half again. Here you see where the rule comes from. You need nothing from the other chapters of this volume. A [[nuclide]] is a kind of atom with a certain number of protons and of neutrons, and we write it as radon-222 or ²²²Rn.
 
 Everything in this chapter happens on paper, with a pencil and at most five dice. No radioactive material is used, and nobody needs to look for any.
 

@@ -37,7 +37,7 @@ In the banana of @ex:clk-banana 13.4 atoms of potassium-40 decay in each second.
 $$ 0.1072\times \qty{13.4}{Bq} = \qty{1.4}{Bq}, \qquad 0.8928\times \qty{13.4}{Bq} = \qty{12.0}{Bq}. $$
 In a hundred seconds some 144 atoms of argon are made, and 1196 of calcium.
 
-*What if only one exit were open?* Then the half-life would be longer. With the first exit alone it would be $1.248/0.8928 = 1.40$ billion years, and with the second one alone $1.248/0.1072 = 11.6$ billion years. Nobody sees these two times in any sample. They are only another way to write $\lambda_1$ and $\lambda_2$.
+*What if only one exit were open?* Then the half-life would be longer. With only the first exit it would be $1.248/0.8928 = 1.40$ billion years, and with only the second one $1.248/0.1072 = 11.6$ billion years. Nobody sees these two times in any sample. They are only another way to write $\lambda_1$ and $\lambda_2$.
 :::
 
 Argon is a gas, and a mineral that grows from a melt has next to none of it. What is found later in a closed crystal has been made there, atom by atom. So the narrow exit is the one that dates volcanic rock. The clock counts eleven of a hundred, and whoever forgets the other 89 gets a wrong age. Chapter 7 does this calculation.
