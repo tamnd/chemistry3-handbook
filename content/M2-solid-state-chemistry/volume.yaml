@@ -1,0 +1,30 @@
+code: M2
+title: Solid State Chemistry
+description: >-
+  Shake a little salt on dark paper and look at it through a hand lens. Most grains are small boxes, because the ions inside stand in the same pattern, repeated hundreds of thousands of times along each edge. In this volume you start from one small box of that pattern and get to things that you can measure: how heavy the crystal is, where its lines stand in an X-ray picture, how much energy holds it together, which colour it stops. You stack balls and fill the holes between them, and most simple solids come out. You join orbitals in a row until their levels become a band, and you see why copper conducts, silicon conducts a little and salt does not. Then you look for what is missing. Every real crystal has empty places, and they let ions walk, change the formula of an iron oxide and give clear salt a colour. At the end you know why solids are hard to make, and how some of them turn into another solid without losing an atom.
+slug: solid-state-chemistry
+level: undergraduate
+year: 4
+budget: 440                      # the number of the catalogue; the plan guesses 618 and gets a new number from the built Chapters 1 and 4 (plan, Section 2.3)
+prerequisites: [I2, P3]
+math3: [A3]
+phys3: []
+cas: [75, 78]
+units: SI
+lean_lib: M2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-cubes-from-a-salt-shaker
+  - 02-which-patterns-can-repeat
+  - 03-stacking-oranges
+  - 04-filling-the-holes
+  - 05-reading-a-structure
+  - 06-what-holds-salt-together
+  - 07-from-molecule-to-band
+  - 08-metal-semiconductor-insulator
+  - 09-what-is-missing
+  - 10-formulas-that-are-not-whole
+  - 11-ions-that-walk
+  - 12-making-solids
+  - 13-perovskite-and-spinel
+  - 14-solids-that-change
