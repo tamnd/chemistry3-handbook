@@ -33,7 +33,7 @@ Which question first? A tree to copy on one sheet, with empty lines for a reacti
 
 ## The constants of groups {#sec:o3-table-sigma}
 
-σ from the acids in water at 25 °C, for a group in *meta* or in *para* [@roberts1977]. Bromine is from a general article [@wikipediahammett2026], and we computed the row of the cyano group from two acids at 30 °C. The last column is $\sigma^+$ for a group in *para* that can help a plus [@fernandes2021].
+σ from the acids in water at 25 °C, for a group in *meta* or in *para* [@roberts1977]. Bromine is from a general article [@wikipediahammett2026], and we computed the row of the cyano group from three acids at 30 °C. The last column is $\sigma^+$ for a group in *para* that can help a plus [@fernandes2021].
 
 | Group | $\sigma_m$ | $\sigma_p$ | $\sigma^+_p$ |
 | :-------- | --: | --: | --: |
