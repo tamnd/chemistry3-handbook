@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t4-08-potash-by-country from figs/T4/t4-08-potash-by-country.py, function f; fig:ore-potash -->
-<metadata id="m3-figure">{"name": "t4-08-potash-by-country", "source": "figs/T4/t4-08-potash-by-country.py", "function": "f", "labels": ["fig:ore-potash"], "sha256": "ee869818a2d363cbee4cefa003081ff4fbbca4d4045afc99af5cadc107aa5311", "kind": "graph", "alt": "Bars that lie, in million tonnes of K2O for 2024: Canada 15, Russia 9, Belarus 7, China 6.3, Germany 3, Israel 2.4, Jordan 1.8, Laos 1.5, all others 2.0."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-potash-by-country", "source": "figs/T4/t4-08-potash-by-country.py", "function": "f", "labels": ["fig:ore-potash"], "sha256": "791eb7a840f605c4ce959d4c6a93c08dcefb74c6fbdf33496c4b02d53da55046", "kind": "graph", "alt": "Bars that lie, in million tonnes of K2O for 2024: Canada 15, Russia 9, Belarus 7, China 6.3, Germany 3, Israel 2.4, Jordan 1.8, Laos 1.5, all others 2.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

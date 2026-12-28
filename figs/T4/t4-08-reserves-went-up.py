@@ -1,6 +1,6 @@
 """T4, Chapter 8: the reserve as printed in four years, and what was dug between"""
 
-from _t4_08 import bars, graph, GREY, page, PHOSPHATE_INK, says, SHEETS, words, WRONG
+from _t4_08 import bars, graph, page, PHOSPHATE_INK, says, SHEETS, words, WRONG
 
 from chb.figlib import FULL, figure
 

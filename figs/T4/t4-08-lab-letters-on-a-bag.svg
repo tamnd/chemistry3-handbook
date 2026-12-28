@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-08-lab-letters-on-a-bag from figs/T4/t4-08-lab-letters-on-a-bag.py, function f; fig:ore-lab-bags -->
-<metadata id="m3-figure">{"name": "t4-08-lab-letters-on-a-bag", "source": "figs/T4/t4-08-lab-letters-on-a-bag.py", "function": "f", "labels": ["fig:ore-lab-bags"], "sha256": "bede844b6c77b194b3ac720e89696e1f27bd81ec4f3f3a4de677b0b97ecdac19", "kind": "drawing", "alt": "Six bags in one row, each with a letter, four numbers for N, P2O5, K2O and S, and a price. A: 46-0-0-0, 17.00 euros. B: 0-18-0-12, 10.50. C: 0-45-0-0, 19.50. D: 0-0-60-0, 14.00. E: 15-15-15-0, 21.00. F: 0-0-50-18, 19.00. Each has 25 kg."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-lab-letters-on-a-bag", "source": "figs/T4/t4-08-lab-letters-on-a-bag.py", "function": "f", "labels": ["fig:ore-lab-bags"], "sha256": "c104218980ef65ed8a46c8838a01f0369b10a9150ed4d0466c7ca9832e94e048", "kind": "drawing", "alt": "Six bags in one row, each with a letter, four numbers for N, P2O5, K2O and S, and a price. A: 46-0-0-0, 17.00 euros. B: 0-18-0-12, 10.50. C: 0-45-0-0, 19.50. D: 0-0-60-0, 14.00. E: 15-15-15-0, 21.00. F: 0-0-50-18, 19.00. Each has 25 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

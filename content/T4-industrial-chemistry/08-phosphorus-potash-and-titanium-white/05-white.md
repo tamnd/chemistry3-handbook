@@ -34,7 +34,7 @@ For zinc oxide one face gives $0.0218/0.9782 = 0.0223$, and one needs about 400 
 
 ## How fine shall it be? {#sec:ore-grain}
 
-Finer grains have more faces in the same mass. So should one grind the pigment as fine as possible? No. When a grain gets much smaller than the wave of the light, the wave no longer notices it as a thing with two faces. Very fine titanium dioxide lies as a clear film on your skin when you use a sun cream. And large grains are few.
+Finer grains have more faces in the same mass. So should one grind the pigment as fine as possible? No. When a grain gets much smaller than the wave of the light, the wave no longer notices it as a thing with two faces. Titanium dioxide in grains of a few hundredths of a micrometre lies as a clear film on your skin when you use a sun cream. And large grains are few.
 
 ::: figure fig:ore-grain {fig=t4-08-grain-size-and-white width=1 interactive=grain-size-and-white}
 How much light the same mass of pigment turns back when its grains have different sizes. A model: round grains, far from each other, computed from the equations for a wave and a ball. On the website you can move the size and the refractive index.
@@ -85,16 +85,16 @@ $$ \ce{TiCl4 + O2 -> TiO2 + 2Cl2} $$ {#eq:ore-chloride-2}
 Now add them. The tetrachloride cancels, and so does the chlorine. Even the titanium dioxide stands on both sides. What is left is $\ce{C + O2 -> CO2}$. So on paper this whole works burns coal, and nothing else. But the titanium dioxide on the left is brown sand, and that on the right is a clean white.
 
 ::: definition def:ore-chloride-process (Chloride process) {lean="none: a definition"}
-In the **chloride process** the titanium of an ore becomes titanium tetrachloride, which is cleaned as a liquid and a vapour. Oxygen turns it into titanium dioxide, and the chlorine goes back to the start.
+In the **chloride process for titanium dioxide** the titanium of an ore becomes titanium tetrachloride, which is cleaned as a liquid and a vapour. Oxygen turns it into titanium dioxide, and the chlorine goes back to the start.
 :::
 
 ::: figure fig:ore-chloride {fig=t4-08-chloride-way width=1}
 The ring of chlorine for one tonne of pigment. Computed from @eq:ore-chloride-1 and @eq:ore-chloride-2 for an ore of pure titanium dioxide. The small loss is what the other metals take along.
 :::
 
-Both substances of the ring are dangerous. Chlorine burns the lungs and can kill [@njchlorine2015]. Titanium tetrachloride turns damp air into a thick white fog with hydrochloric acid in it, and it is very toxic to breathe [@wikipediatitaniumtetrachloride2026; @pubchemtitaniumtetrachloride2026]. They stay inside closed walls, and people outside are safe only as long as the walls hold.
+Both substances of the ring are dangerous. Chlorine burns the lungs and can kill [@njchlorine2015]. Titanium tetrachloride turns damp air into a thick white fog with hydrochloric acid in it, and it is toxic to breathe, even in small amounts [@wikipediatitaniumtetrachloride2026; @pubchemtitaniumtetrachloride2026]. They stay inside closed walls, and people outside are safe only as long as the walls hold.
 
-The ring is not quite closed. Iron and other metals in the ore become chlorides, too, and they carry chlorine out with them [@wikipediachlorideprocess2026]. So this way likes an ore with little iron. Such an ore is rarer: in 2024 a tonne of rutile from Australia cost 1310 dollars and a tonne of ilmenite 500 [@usgstitaniumminerals2025]. The one way pays at the gate, the other one at the back door.
+The ring has a gap. Iron and other metals in the ore become chlorides, too, and they carry chlorine out with them [@wikipediachlorideprocess2026]. So this way likes an ore with little iron. Such an ore is rarer: in 2024 a tonne of rutile from Australia cost 1310 dollars and a tonne of ilmenite 500 [@usgstitaniumminerals2025]. The one way pays at the gate, the other one at the back door.
 
 ::: check chk:ore-two-ways (Which way?)
 For each sentence say whether it fits the sulfate way, the chloride way, or both.

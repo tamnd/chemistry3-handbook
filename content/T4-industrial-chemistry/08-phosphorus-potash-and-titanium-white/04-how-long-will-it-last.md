@@ -25,7 +25,7 @@ $$ \int_0^t u\,\mathrm{e}^{g t'}\,\mathrm{d}t' = \frac{u}{g}\left(\mathrm{e}^{gt
 
 With $S/u = 308$ years and $g = 0.02$ a year this is $\ln(7.17)/0.02 = 98$ years.
 
-*Look back.* For a very small $g$ the logarithm becomes $gS/u$, and we get the simple division back, as we should. And the test for sense: a use that grows by 2 percent is seven times as large after 98 years. Would anybody spread seven times as much on the fields? Hardly. So 98 is no date either. It shows how much the answer hangs on a guess.
+*Look back.* For a small $g$ the logarithm becomes $gS/u$, and we get the simple division back, as we should. And the test for sense: a use that grows by 2 percent is seven times as large after 98 years. Would anybody spread seven times as much on the fields? Hardly. So 98 is no date either. It shows how much the answer hangs on a guess.
 :::
 
 ::: figure fig:ore-went-up {fig=t4-08-reserves-went-up width=1}

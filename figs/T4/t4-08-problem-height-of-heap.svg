@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t4-08-problem-height-of-heap from figs/T4/t4-08-problem-height-of-heap.py, function f; fig:ore-height -->
-<metadata id="m3-figure">{"name": "t4-08-problem-height-of-heap", "source": "figs/T4/t4-08-problem-height-of-heap.py", "function": "f", "labels": ["fig:ore-height"], "sha256": "7bb4c52bb6c18993dcfe56d363b290754775ac89b804835145076665c15a3eb1", "kind": "drawing", "alt": "A heap from the side, its foot 1000 metres wide. The slopes are flat: 3 metres to the side for each metre up. The height at the peak is marked with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-problem-height-of-heap", "source": "figs/T4/t4-08-problem-height-of-heap.py", "function": "f", "labels": ["fig:ore-height"], "sha256": "f309b87b7745ac9bd42a376b01c70e9cd4be6aa4b56d6da667c84d4c7763190d", "kind": "drawing", "alt": "A heap from the side, its foot 1000 metres wide. The slopes are flat: 3 metres to the side for each metre up. The height at the peak is marked with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

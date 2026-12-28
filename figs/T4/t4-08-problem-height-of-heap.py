@@ -1,6 +1,6 @@
 """T4, Chapter 8: a heap on a square piece of land from the side"""
 
-from _t4_08 import GREY, ground, GYPSUM_INK, heap, page, says, tint, words, WRONG
+from _t4_08 import GREY, ground, GYPSUM_INK, page, says, tint, words, WRONG
 
 from chb.figlib import FULL, figure
 

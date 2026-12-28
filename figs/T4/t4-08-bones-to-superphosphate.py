@@ -1,6 +1,6 @@
 """T4, Chapter 8: from bones to a powder, and the strips of the field"""
 
-from _t4_08 import ACID_INK, arrow, bag, GREY, ground, page, panel, PHOSPHATE_INK, ROCK_INK, says, tint, wheat, words
+from _t4_08 import ACID_INK, arrow, bag, GREY, page, PHOSPHATE_INK, ROCK_INK, says, tint, wheat, words
 
 from chb.figlib import FULL, figure
 

@@ -56,7 +56,7 @@ At 50 µm paint A sends back 83 percent and paint B 58. For 90 percent A needs 9
 :::
 
 ::: solution exr:ore-years-of-three
-China 34 years, the United States 50, Morocco 1670. The number of the world is no mean of the three numbers. One divides the sum of the reserves by the sum of the digging, and in the sum of the reserves Morocco counts for more than two thirds. After 60 years, if nothing else changed, nobody would dig in China and in the United States, and most of the rock of the world would come from one country. This is the number to think about, more than the 308. (Something will change, of course: the price, and with it the reserves of the two.)
+China 34 years, the United States 50, Morocco 1670. The number of the world is no mean of the three numbers. One divides the sum of the reserves by the sum of the digging, and in the sum of the reserves Morocco counts for more than two thirds. After 60 years, if nothing else changed, nobody would dig in China and in the United States, and most of the rock of the world would come from one country. This is the number to think about, more than the 308. (Something will change: the price, and with it the reserves of the two.)
 :::
 
 ## Two ideas at once
@@ -114,7 +114,7 @@ Write both ways as a price for one kilogram of phosphorus. In one tonne of the r
 ::: solution exr:ore-sewer-price
 In a tonne of rock are $1000 \cdot 0.30 \cdot 0.436 = \qty{131}{kg}$ of phosphorus. So a kilogram costs 0.76 dollars as rock and 1.76 as fertilizer. From ash it costs 4.50. The two are equal when the kilogram in the rock costs 3.50 dollars, and that is $3.50 \cdot 131 = 458$ dollars for a tonne of rock, four and a half times the price of today.
 
-By law: $(4.50 - 1.76) \cdot 0.0035 = 0.0096$ dollars, about one cent for a kilogram of wheat. So nobody would notice it at the baker's. But a farmer notices it, for he sells the wheat by the thousand tonnes, and his neighbour in another country has no such law. This is why the price alone does not do it, though the sum is small.
+By law: $(4.50 - 1.76) \cdot 0.0035 = 0.0096$ dollars, about one cent for a kilogram of wheat. So nobody would notice it at the baker's. But a farmer notices it, for he sells the wheat by the thousand tonnes, and his neighbour in another country has no such law. This is why the price by itself does not do it, though the sum is small.
 :::
 
 ::: hint exr:ore-three-ores
@@ -174,7 +174,7 @@ The owner is answered by the *first* well. If the sulfate came from the farmer, 
 
 The third well is six times as far away. If the water goes 50 m in two to three years, it needs 12 to 18 years for 300 m. So "nothing in well 3" is no good news yet. It means "not yet".
 
-One would also measure fluoride and phosphate, or how sour the water is, for fertilizer brings little fluoride. Radium, too, because of its limit. And one would look at the direction of the flow again. One well alone shows a number with nothing beside it. Is 40 much? Is it from the heap, from the rock, from a field? Only the difference between above and below, and between before and after, answers this.
+One would also measure fluoride and phosphate, or how sour the water is, for fertilizer brings little fluoride. Radium, too, because of its limit. And one would look at the direction of the flow again. One well by itself shows a number with nothing beside it. Is 40 much? Is it from the heap, from the rock, from a field? Only the difference between above and below, and between before and after, answers this.
 :::
 
 ::: hint exr:ore-three-offers

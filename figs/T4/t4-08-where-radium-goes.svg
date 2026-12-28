@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure t4-08-where-radium-goes from figs/T4/t4-08-where-radium-goes.py, function f; fig:ore-radium -->
-<metadata id="m3-figure">{"name": "t4-08-where-radium-goes", "source": "figs/T4/t4-08-where-radium-goes.py", "function": "f", "labels": ["fig:ore-radium"], "sha256": "1ccfc88ae9d0a2e979e48bb2c88baf756d5536594008b0020fd8fada0745150e", "kind": "drawing", "alt": "From the rock on the left two bands leave: uranium in green and radium in red. Most of the uranium goes up to the phosphoric acid. 80 percent of the radium goes down into the gypsum, and 20 percent up into the acid."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-where-radium-goes", "source": "figs/T4/t4-08-where-radium-goes.py", "function": "f", "labels": ["fig:ore-radium"], "sha256": "15a6697472859098d669c0e6b989c2d140cad067db12dfcfa20edb7d96b7f0d2", "kind": "drawing", "alt": "From the rock on the left two bands leave: uranium in green and radium in red. Most of the uranium goes up to the phosphoric acid. 80 percent of the radium goes down into the gypsum, and 20 percent up into the acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

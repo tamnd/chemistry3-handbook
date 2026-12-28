@@ -8,7 +8,7 @@ A field, and a white hill behind it. The phosphorus went to the field. What was 
 
 Drive over flat land in Florida, and at some point a hill stands there that does not belong. Its top is flat, its sides are steep, and it is white-grey. No river made it. It is as high as a church tower and larger than a village, and people built it from the rest of a rock.
 
-The rock was phosphate, and what they wanted from it was phosphorus for fields. For each tonne of phosphoric acid that a works makes, about three tonnes of gypsum are left over. In the United States alone more than seventy such heaps stand, up to 60 metres high [@epatenormfertilizer2026]. The acid has long become fertilizer, and the fertilizer has become bread. The product is on the field, and the heap stays.
+The rock was phosphate, and what they wanted from it was phosphorus for fields. For each tonne of phosphoric acid that a works makes, about three tonnes of gypsum are left over. In the United States more than seventy such heaps stand, up to 60 metres high [@epatenormfertilizer2026]. The acid has long become fertilizer, and the fertilizer has become bread. The product is on the field, and the heap stays.
 
 In a school book an ore becomes a product, and an arrow stands between the two. In this chapter we ask about the other arrow. **What do ores leave behind?**
 

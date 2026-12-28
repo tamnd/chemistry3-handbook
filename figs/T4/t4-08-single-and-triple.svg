@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure t4-08-single-and-triple from figs/T4/t4-08-single-and-triple.py, function f; fig:ore-single-triple -->
-<metadata id="m3-figure">{"name": "t4-08-single-and-triple", "source": "figs/T4/t4-08-single-and-triple.py", "function": "f", "labels": ["fig:ore-single-triple"], "sha256": "23fb3d8fdd5e9f8bc22cd7b94ea1b2de225e0b6d11b5e99b191e548fec5d5bd4", "kind": "drawing", "alt": "Two long bars for 100 kg of each powder, if it were pure. Single: 44 kg of phosphate salt and 56 kg of calcium sulfate, with 24.9 kg counted as P2O5, which is 10.9 kg of phosphorus. Triple: 100 kg of phosphate salt, with 56.3 kg counted as P2O5, which is 24.6 kg of phosphorus."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-single-and-triple", "source": "figs/T4/t4-08-single-and-triple.py", "function": "f", "labels": ["fig:ore-single-triple"], "sha256": "61aec65e54ec125d4cee0e7e006374e1bf62fad4dd62801e8f5f4d2679fdc7c3", "kind": "drawing", "alt": "Two long bars for 100 kg of each powder, if it were pure. Single: 44 kg of phosphate salt and 56 kg of calcium sulfate, with 24.9 kg counted as P2O5, which is 10.9 kg of phosphorus. Triple: 100 kg of phosphate salt, with 56.3 kg counted as P2O5, which is 24.6 kg of phosphorus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

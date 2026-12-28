@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-08-problem-three-ores from figs/T4/t4-08-problem-three-ores.py, function f; fig:ore-three-ores -->
-<metadata id="m3-figure">{"name": "t4-08-problem-three-ores", "source": "figs/T4/t4-08-problem-three-ores.py", "function": "f", "labels": ["fig:ore-three-ores"], "sha256": "a255952a4e6945428d7ee2cdb561d4c463c056706556aa124c94ad9659366367", "kind": "graph", "alt": "Three bars that lie, each for 100 kilograms of ore. Rutile: 95 titanium dioxide, 1 iron oxide, 4 other; 1310 dollars a tonne. Slag: 85, 10 and 5; 990 dollars. Ilmenite: 52.6 and 47.4; 500 dollars."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-problem-three-ores", "source": "figs/T4/t4-08-problem-three-ores.py", "function": "f", "labels": ["fig:ore-three-ores"], "sha256": "2801cd1d503ef6a26d52b87991099f1c63e1754169f3663f3b5a0286a4039f15", "kind": "graph", "alt": "Three bars that lie, each for 100 kilograms of ore. Rutile: 95 titanium dioxide, 1 iron oxide, 4 other; 1310 dollars a tonne. Slag: 85, 10 and 5; 990 dollars. Ilmenite: 52.6 and 47.4; 500 dollars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

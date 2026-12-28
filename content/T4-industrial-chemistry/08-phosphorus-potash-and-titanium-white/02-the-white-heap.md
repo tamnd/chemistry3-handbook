@@ -63,7 +63,7 @@ How much is it? In the heaps of the United States 0.4 to 1.3 Bq were measured in
 The limit for a use on fields, and what was measured in the heaps of the United States. Data: [@epatenormfertilizer2026].
 :::
 
-Now you can say why the heap is still there. Nobody decided to build a hill. The gypsum was a bit too sour, a bit too radioactive and far too much, and it stood at the wrong place. Each of these reasons alone could be overcome.
+Now you can say why the heap is still there. Nobody decided to build a hill. The gypsum was a bit too sour, a bit too radioactive and far too much, and it stood at the wrong place. Each of these reasons by itself could be overcome.
 
 ## Three hills on a map {#sec:ore-three-heaps}
 

@@ -1,6 +1,6 @@
 """T4, Chapter 8: the light that a mass of pigment turns back against the size of its grains, the still picture of grain-size-and-white"""
 
-from _t4_08 import dot, graph, GREY, INDEX, math, page, SALT_INK, says, TITAN_INK, words
+from _t4_08 import graph, INDEX, math, page, SALT_INK, says, TITAN_INK, words
 
 from chb.figlib import FULL, figure
 

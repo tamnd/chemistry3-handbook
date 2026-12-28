@@ -1,6 +1,6 @@
 """T4, Chapter 8: the gypsum from the filter, larger at each step"""
 
-from _t4_08 import ACID_INK, BACK, CALCIUM, GREY, ground, GYPSUM_INK, heap, math, page, panel, PHOSPHATE_INK, SALT_INK, says, tint, words
+from _t4_08 import ACID_INK, CALCIUM, GREY, ground, GYPSUM_INK, heap, math, page, panel, PHOSPHATE_INK, SALT_INK, says, tint, words
 
 from chb.figlib import FULL, figure
 

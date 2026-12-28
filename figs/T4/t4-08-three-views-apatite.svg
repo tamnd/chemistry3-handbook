@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure t4-08-three-views-apatite from figs/T4/t4-08-three-views-apatite.py, function f; fig:ore-three-views -->
-<metadata id="m3-figure">{"name": "t4-08-three-views-apatite", "source": "figs/T4/t4-08-three-views-apatite.py", "function": "f", "labels": ["fig:ore-three-views"], "sha256": "e975c95cd11a646c19baf3b92b556b6bccd14186e1f9634889bcc67ecbd14be8", "kind": "three-views", "alt": "Three panels. What you see: a grey-brown lump of rock with grains. What the particles do: a small piece of the crystal, violet calcium ions, brown phosphate groups with four pale oxygen atoms and green fluoride ions, close together. How we write it: Ca5(PO4)3F, five times two plus, three times three minus, one minus, sum zero."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-three-views-apatite", "source": "figs/T4/t4-08-three-views-apatite.py", "function": "f", "labels": ["fig:ore-three-views"], "sha256": "91184d4d2ed9b473c4edaf97c8a0eb4775d02afec738e06441131e1a46154ba1", "kind": "three-views", "alt": "Three panels. What you see: a grey-brown lump of rock with grains. What the particles do: a small piece of the crystal, violet calcium ions, brown phosphate groups with four pale oxygen atoms and green fluoride ions, close together. How we write it: Ca5(PO4)3F, five times two plus, three times three minus, one minus, sum zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,6 +1,6 @@
 """T4, Chapter 8: a lump of rock, the ions in it, and its formula"""
 
-from _t4_08 import apatite, CALCIUM, chem, FLUORIDE, GREY, math, page, panel, PHOSPHATE_INK, ROCK_INK, says, tint, words
+from _t4_08 import apatite, CALCIUM, chem, GREY, math, page, panel, ROCK_INK, says, tint, words
 
 from chb.figlib import FULL, figure
 

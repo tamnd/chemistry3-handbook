@@ -1,6 +1,6 @@
 """T4, Chapter 8: three places with a heap"""
 
-from _t4_08 import BACK, data, dot, FILL, GREY, GYPSUM_INK, page, SALT_INK, says, tint, words, WRONG
+from _t4_08 import BACK, data, dot, FILL, GREY, page, SALT_INK, says, tint, words, WRONG
 
 from chb.figlib import FULL, figure
 

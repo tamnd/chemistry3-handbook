@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.28pt" height="183.67pt" viewBox="0 0 377.28 183.67">
 <!-- figure t4-08-gypsum-needles from figs/T4/t4-08-gypsum-needles.py, function f; fig:ore-needles -->
-<metadata id="m3-figure">{"name": "t4-08-gypsum-needles", "source": "figs/T4/t4-08-gypsum-needles.py", "function": "f", "labels": ["fig:ore-needles"], "sha256": "b23bdb445ff6f10b20193373dde80174d1183fb4db8adc9e7b9f9f825798f77b", "kind": "particles", "alt": "Three pictures, each a part of the one before. A heap. A handful of it: many small needles that lie across each other, with blue water between them. One needle: a crystal with rows of calcium and sulfate ions and water, in one place a phosphate stands in place of a sulfate, and outside in the water swim hydrogen ions and phosphate."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-gypsum-needles", "source": "figs/T4/t4-08-gypsum-needles.py", "function": "f", "labels": ["fig:ore-needles"], "sha256": "b23f806e2a70f3010ea672f1382c2621959e890ae960a6699f4eb3d32136064a", "kind": "particles", "alt": "Three pictures, each a part of the one before. A heap. A handful of it: many small needles that lie across each other, with blue water between them. One needle: a crystal with rows of calcium and sulfate ions and water, in one place a phosphate stands in place of a sulfate, and outside in the water swim hydrogen ions and phosphate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

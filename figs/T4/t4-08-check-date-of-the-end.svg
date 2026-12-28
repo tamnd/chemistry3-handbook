@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-08-check-date-of-the-end from figs/T4/t4-08-check-date-of-the-end.py, function f; fig:ore-check-end -->
-<metadata id="m3-figure">{"name": "t4-08-check-date-of-the-end", "source": "figs/T4/t4-08-check-date-of-the-end.py", "function": "f", "labels": ["fig:ore-check-end"], "sha256": "162b2b4b891d475b9e7307fa0f7751df3940cfcfe96969519067410365aa408a", "kind": "graph", "alt": "Year of the sheet from 2000 to 2025 to the right, the computed last year of rock upwards from 2000 to 2400. Filled dots: 2086, 2134, 2110, 2379, 2319, 2307, 2338, 2349 and 2332. Between the sheets of 2010 and 2011 the dot jumps from 2110 to 2379."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-check-date-of-the-end", "source": "figs/T4/t4-08-check-date-of-the-end.py", "function": "f", "labels": ["fig:ore-check-end"], "sha256": "a6e9a63ca2d87ad139348197d0f54641ed00418d13be81c18a845bf7de24a6d5", "kind": "graph", "alt": "Year of the sheet from 2000 to 2025 to the right, the computed last year of rock upwards from 2000 to 2400. Filled dots: 2086, 2134, 2110, 2379, 2319, 2307, 2338, 2349 and 2332. Between the sheets of 2010 and 2011 the dot jumps from 2110 to 2379."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

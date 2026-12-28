@@ -1,6 +1,6 @@
 """T4, Chapter 8: a heap, three wells, and the sulfate in their water over five years"""
 
-from _t4_08 import arrow, dot, graph, GREY, GYPSUM_INK, heap, MASS, page, RIGHT, ROCK_INK, says, tint, water, words, WRONG
+from _t4_08 import arrow, dot, graph, GREY, heap, MASS, page, RIGHT, ROCK_INK, says, tint, words, WRONG
 
 from chb.figlib import FULL, figure
 

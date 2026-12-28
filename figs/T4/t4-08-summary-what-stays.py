@@ -1,6 +1,6 @@
 """T4, Chapter 8: four products and what each of them leaves behind"""
 
-from _t4_08 import bag, CHLORINE_INK, GREY, ground, GYPSUM_INK, heap, IRON_INK, page, PHOSPHATE_INK, POTASH_INK, SALT_INK, says, tint, TITAN_INK, words
+from _t4_08 import bag, CHLORINE_INK, GREY, ground, GYPSUM_INK, heap, IRON_INK, page, PHOSPHATE_INK, POTASH_INK, SALT_INK, says, TITAN_INK, words
 
 from chb.figlib import FULL, figure
 

@@ -9,7 +9,7 @@ title: Summary
 - Phosphogypsum is not wanted because it is a bit sour, a bit radioactive, far too much and at the wrong place. The limit for fields in the United States is 0.37 Bq of radium in a gram, and the heaps there have 0.4 to 1.3.
 - Potash is the last salt of a sea that dried out. Its rest is table salt, two tonnes for each tonne.
 - Labels count in oxides. $\ce{P2O5}$ times 0.436 is phosphorus, and $\ce{K2O}$ times 0.830 is potassium.
-- **A reserve is what pays.** Reserve over use gives a number of years, and this number is no date. From 2000 to 2025 it went from 87 to 308.
+- **A reserve is what pays.** Reserve over use gives years, and this number is no date. From 2000 to 2025 it went from 87 to 308.
 - With a growing use the years are $t = \ln(1 + gS/u)/g$. For 308 years and 2 percent this is 98.
 - Of 17.5 million tonnes of phosphorus that were dug, people ate 3.
 - Titanium dioxide is white because light turns back at each of its faces. One face in a binder sends back 7.3 percent, and one of zinc oxide 2.2. The best grain is a bit smaller than half a wave.

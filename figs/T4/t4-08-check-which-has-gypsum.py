@@ -1,6 +1,6 @@
 """T4, Chapter 8: two bags with their labels"""
 
-from _t4_08 import bag, chem, GREY, GYPSUM_INK, page, PHOSPHATE_INK, says, words
+from _t4_08 import bag, GREY, page, says, words
 
 from chb.figlib import FULL, figure
 

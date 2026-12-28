@@ -1,6 +1,6 @@
 """T4, Chapter 8: a field, and the white hill behind it"""
 
-from _t4_08 import arrow, BACK, FILL, ground, GYPSUM_INK, heap, house, IRON_INK, page, panel, PHOSPHATE_INK, says, tint, wheat, words, works
+from _t4_08 import arrow, BACK, GYPSUM_INK, heap, house, page, PHOSPHATE_INK, says, tint, wheat, words, works
 
 from chb.figlib import FULL, figure
 

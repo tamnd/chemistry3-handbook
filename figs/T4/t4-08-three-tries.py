@@ -1,6 +1,6 @@
 """T4, Chapter 8: three tries to sell what is left"""
 
-from _t4_08 import dot, GREY, GYPSUM_INK, hook, IRON_INK, page, panel, RIGHT, ROCK_INK, says, tint, water, words, WRONG
+from _t4_08 import GREY, GYPSUM_INK, hook, IRON_INK, page, panel, ROCK_INK, says, tint, water, words, WRONG
 
 from chb.figlib import FULL, figure
 

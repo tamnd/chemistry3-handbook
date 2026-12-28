@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure t4-08-old-sea from figs/T4/t4-08-old-sea.py, function f; fig:ore-old-sea -->
-<metadata id="m3-figure">{"name": "t4-08-old-sea", "source": "figs/T4/t4-08-old-sea.py", "function": "f", "labels": ["fig:ore-old-sea"], "sha256": "f32ffcddbb1309ba1e29dcd6a60980c0f971b55b4c1c9190b92b9995f630b31a", "kind": "story", "alt": "Five basins side by side with less and less water. In the first one only water with the sun above. In the second a thin grey layer of gypsum on the floor. In the third a thick white layer of table salt on it. In the fourth a violet layer of potassium salts on top and only a puddle of water. In the fifth no water, and clay covers all layers."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-old-sea", "source": "figs/T4/t4-08-old-sea.py", "function": "f", "labels": ["fig:ore-old-sea"], "sha256": "fd5aeb9f56f8f5bfd8d4c096e0dd59b00670e27024cb709ea20263f5ea8d44c3", "kind": "story", "alt": "Five basins side by side with less and less water. In the first one only water with the sun above. In the second a thin grey layer of gypsum on the floor. In the third a thick white layer of table salt on it. In the fourth a violet layer of potassium salts on top and only a puddle of water. In the fifth no water, and clay covers all layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

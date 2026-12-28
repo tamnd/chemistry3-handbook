@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t4-08-why-it-is-white from figs/T4/t4-08-why-it-is-white.py, function f; fig:ore-white -->
-<metadata id="m3-figure">{"name": "t4-08-why-it-is-white", "source": "figs/T4/t4-08-why-it-is-white.py", "function": "f", "labels": ["fig:ore-white"], "sha256": "7c813759211e6deecc03a18b03d10da082fb0c189614b2785d19cd1c846cfdbe", "kind": "drawing", "alt": "Two films side by side with the same number of round grains, light coming from above. Left: rutile, index 2.61, 7.3 percent of the light turns back at each face; thick arrows leave upwards and a thin one goes through. Right: zinc oxide, index 2.02, 2.2 percent at each face; thin arrows leave upwards and a thick one goes through."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-why-it-is-white", "source": "figs/T4/t4-08-why-it-is-white.py", "function": "f", "labels": ["fig:ore-white"], "sha256": "472a56a62a5f9dff585a03024cb9e91eec998aa6f3225ce1e491d87eb45b1b04", "kind": "drawing", "alt": "Two films side by side with the same number of round grains, light coming from above. Left: rutile, index 2.61, 7.3 percent of the light turns back at each face; thick arrows leave upwards and a thin one goes through. Right: zinc oxide, index 2.02, 2.2 percent at each face; thin arrows leave upwards and a thick one goes through."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

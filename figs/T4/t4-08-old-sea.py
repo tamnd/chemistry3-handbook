@@ -11,7 +11,6 @@ H = 2.5
         alt="Five basins side by side with less and less water. In the first one only water with the sun above. In the second a thin grey layer of gypsum on the floor. In the third a thick white layer of table salt on it. In the fourth a violet layer of potassium salts on top and only a puddle of water. In the fifth no water, and clay covers all layers.")
 def f(c):
     page(c, FULL, H)
-    heads = ("1", "2", "3", "4", "5")
     below = (["a full", "bay"], ["gypsum", "falls"], ["table salt", "falls"], ["potash falls", "in the last puddle"], ["clay comes", "on top"])
     layers = ((), ((0.18, GYPSUM_INK, 0.45),), ((0.18, GYPSUM_INK, 0.45), (0.95, GREY, 0.97)), ((0.18, GYPSUM_INK, 0.45), (1.25, GREY, 0.97), (0.24, POTASH_INK, 0.35)), ((0.18, GYPSUM_INK, 0.45), (1.25, GREY, 0.97), (0.24, POTASH_INK, 0.35), (0.75, ROCK_INK, 0.55)))
     level = (2.4, 2.05, 1.7, 1.85, 0)

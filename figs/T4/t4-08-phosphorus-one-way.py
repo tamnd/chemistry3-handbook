@@ -1,6 +1,6 @@
 """T4, Chapter 8: phosphorus from the mine to the sea"""
 
-from _t4_08 import arrow, band, GREY, GYPSUM_INK, IRON_INK, page, panel, PHOSPHATE_INK, ROCK_INK, SALT_INK, says, tint, words
+from _t4_08 import arrow, band, GREY, IRON_INK, page, panel, PHOSPHATE_INK, ROCK_INK, SALT_INK, says, words
 
 from chb.figlib import FULL, figure
 

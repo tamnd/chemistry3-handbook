@@ -30,7 +30,7 @@ In 2024 about 47.5 million tonnes of $\ce{P2O5}$ went onto the fields of the wor
 - Hydrogen fluoride: deadly when it is breathed in or gets onto the skin [@pubchemhydrogenfluoride2026].
 - Radium and radon in the heaps: both can cause cancer [@epaphosphogypsum2026]. A heap is no place to walk or play.
 - Chlorine: it burns the lungs, and enough of it kills [@njchlorine2015].
-- Titanium tetrachloride: it makes hydrochloric acid with damp air and is very toxic to breathe [@pubchemtitaniumtetrachloride2026].
+- Titanium tetrachloride: it makes hydrochloric acid with damp air and is toxic to breathe, even in small amounts [@pubchemtitaniumtetrachloride2026].
 - Titanium dioxide as dust: it irritates the lungs and may cause cancer when it is breathed in for years [@njtitaniumdioxide1861].
 
 None of these substances is needed for the work in this chapter, and none should be made or brought into a home for it. The chapter gives no conditions for any process.

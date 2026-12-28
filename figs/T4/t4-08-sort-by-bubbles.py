@@ -1,6 +1,6 @@
 """T4, Chapter 8: two grains in one bath, and only one has a coat"""
 
-from _t4_08 import arrow, GREY, math, page, POTASH_INK, RIGHT, SALT_INK, says, tint, water, words
+from _t4_08 import arrow, GREY, page, POTASH_INK, RIGHT, SALT_INK, says, tint, water, words
 
 from chb.figlib import FULL, figure
 
@@ -22,7 +22,7 @@ def f(c):
 
 
     def soap(x, y, dx, dy):
-        q = (x + 0.95 * dx, y + 0.95 * dy)
+        (x + 0.95 * dx, y + 0.95 * dy)
         pts = [(x + dx * 0.95 * k / 8 + dy * 0.05 * (-1) ** k, y + dy * 0.95 * k / 8 + dx * 0.05 * (-1) ** k) for k in range(1, 9)]
         c.path([(x, y)] + pts, color="#92400E", width=1.3)
         c.circle((x, y), 0.16, fill=RIGHT, color="ink", width=0.5)

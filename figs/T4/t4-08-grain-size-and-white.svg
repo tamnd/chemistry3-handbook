@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.89pt" height="198.07pt" viewBox="0 0 371.89 198.07">
 <!-- figure t4-08-grain-size-and-white from figs/T4/t4-08-grain-size-and-white.py, function f; fig:ore-grain -->
-<metadata id="m3-figure">{"name": "t4-08-grain-size-and-white", "source": "figs/T4/t4-08-grain-size-and-white.py", "function": "f", "labels": ["fig:ore-grain"], "sha256": "dabe7fe044333594bf8c1ba7daac13139d825b775e2eef3d7507902bcc5911fb", "kind": "graph", "alt": "Size of the grains from 0 to 1 micrometre to the right; upwards how strongly a given volume of grains turns light back, from 0 to 10. The curve of rutile climbs steeply from almost nothing to a peak of 9.8 near 0.21 micrometres and falls slowly. The curve of zinc oxide is low, with its peak of 2.1 at 0.28. Three marks on the curve of rutile: 1 too fine, a clear film; 2 the best size; 3 too coarse, too few grains."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-grain-size-and-white", "source": "figs/T4/t4-08-grain-size-and-white.py", "function": "f", "labels": ["fig:ore-grain"], "sha256": "df59884bda99d66a11954465bdf37a5c79f4a919db4364dfb7789e2653e16881", "kind": "graph", "alt": "Size of the grains from 0 to 1 micrometre to the right; upwards how strongly a given volume of grains turns light back, from 0 to 10. The curve of rutile climbs steeply from almost nothing to a peak of 9.8 near 0.21 micrometres and falls slowly. The curve of zinc oxide is low, with its peak of 2.1 at 0.28. Three marks on the curve of rutile: 1 too fine, a clear film; 2 the best size; 3 too coarse, too few grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

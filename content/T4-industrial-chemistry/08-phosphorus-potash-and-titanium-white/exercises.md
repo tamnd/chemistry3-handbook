@@ -89,7 +89,7 @@ What follows for $N$ equal faces? How much light does a stack of 20 faces of rut
 :::
 
 ::: exercise exr:ore-does-it-leak {level=3 kind=data}
-**Does the heap leak?** Beside a new heap are three wells: one above it in the flow of the ground water, and two below. Each year somebody measures the sulfate in them (@fig:ore-wells). Does the heap leak? In which year did it reach the first well? The owner says: "The sulfate comes from the fertilizer of the farmer above us." Which well answers him, and how? When do you expect it in the third well? Name two more things that you would measure in the water, and say why one well alone would tell nobody anything.
+**Does the heap leak?** Beside a new heap are three wells: one above it in the flow of the ground water, and two below. Each year somebody measures the sulfate in them (@fig:ore-wells). Does the heap leak? In which year did it reach the first well? The owner says: "The sulfate comes from the fertilizer of the farmer above us." Which well answers him, and how? When do you expect it in the third well? Name two more things that you would measure in the water, and say why one well by itself would tell nobody anything.
 :::
 
 ::: figure fig:ore-wells {fig=t4-08-problem-three-wells width=1}

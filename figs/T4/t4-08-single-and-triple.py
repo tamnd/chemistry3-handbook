@@ -1,6 +1,6 @@
 """T4, Chapter 8: what is in 100 kg of each of the two superphosphates"""
 
-from _t4_08 import chem, GREY, GYPSUM_INK, P_IN_OXIDE, page, PHOSPHATE_INK, SALT_OF_PHOSPHATE, says, SINGLE, SULFATE, tint, TRIPLE, words
+from _t4_08 import GREY, GYPSUM_INK, P_IN_OXIDE, page, PHOSPHATE_INK, SALT_OF_PHOSPHATE, says, SINGLE, SULFATE, tint, TRIPLE, words
 
 from chb.figlib import FULL, figure
 

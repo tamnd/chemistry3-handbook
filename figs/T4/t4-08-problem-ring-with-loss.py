@@ -1,6 +1,6 @@
 """T4, Chapter 8: the ring of chlorine with a loss of three percent"""
 
-from _t4_08 import arrow, band, CHLORINE_INK, GONE, GREY, page, panel, says, TITAN_INK, words
+from _t4_08 import arrow, CHLORINE_INK, GONE, GREY, page, panel, says, TITAN_INK, words
 
 from chb.figlib import FULL, figure
 

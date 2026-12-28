@@ -1,6 +1,6 @@
 """T4, Chapter 8: what becomes of one tonne of pure rock"""
 
-from _t4_08 import ACID_INK, arrow, band, GREY, ground, GYPSUM_INK, heap, page, panel, PHOSPHATE_INK, ROCK_INK, SALT_INK, says, WET, wheat, words
+from _t4_08 import ACID_INK, band, GREY, ground, GYPSUM_INK, heap, page, panel, PHOSPHATE_INK, ROCK_INK, SALT_INK, says, WET, wheat, words
 
 from chb.figlib import FULL, figure
 

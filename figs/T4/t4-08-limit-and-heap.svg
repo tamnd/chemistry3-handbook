@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure t4-08-limit-and-heap from figs/T4/t4-08-limit-and-heap.py, function f; fig:ore-limit -->
-<metadata id="m3-figure">{"name": "t4-08-limit-and-heap", "source": "figs/T4/t4-08-limit-and-heap.py", "function": "f", "labels": ["fig:ore-limit"], "sha256": "e9c0ad4ab4e2453e6ff4aa2b38a7d27b4918ea43c197329fc4a491345794cef4", "kind": "graph", "alt": "One axis with becquerels of radium in each gram of gypsum, from 0 to 1.4. A line at 0.37: the limit for fields. A bar from 0.4 to 1.3: the heaps of the United States. The whole bar lies to the right of the limit."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-limit-and-heap", "source": "figs/T4/t4-08-limit-and-heap.py", "function": "f", "labels": ["fig:ore-limit"], "sha256": "0d4778a48aefbc519895506b5d9ff9f2f0e8d01aa27799102e8e2e9bcc23ee29", "kind": "graph", "alt": "One axis with becquerels of radium in each gram of gypsum, from 0 to 1.4. A line at 0.37: the limit for fields. A bar from 0.4 to 1.3: the heaps of the United States. The whole bar lies to the right of the limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

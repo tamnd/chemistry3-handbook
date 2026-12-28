@@ -1,6 +1,6 @@
 """T4, Chapter 8: a model of the rock of the world sorted by its cost, the still picture of reserve-over-use"""
 
-from _t4_08 import dot, graph, GREY, page, PHOSPHATE_INK, RIGHT, says, tint, words
+from _t4_08 import dot, graph, GREY, page, PHOSPHATE_INK, says, tint, words
 
 from chb.figlib import FULL, figure
 
