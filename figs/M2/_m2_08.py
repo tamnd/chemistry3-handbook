@@ -41,8 +41,8 @@ from _m2_bands import (
 
 K = 8.617333e-5                                                        # Boltzmann's constant in eV/K
 GAP = {"C": 5.47, "ZnS": 3.54, "GaP": 2.22, "Si": 1.12, "Ge": 0.665, "Sn": 0.08, "GaAs": 1.42, "GaN": 3.39, "CdS": 2.42, "CdSe": 1.72,
-       "NaCl": 8.97, "ZnO": 3.35, "ZnSe": 2.67, "ZnTe": 2.25, "InP": 1.34, "InAs": 0.356, "CdTe": 1.517}
-CELL = {"C": 3.567, "Si": 5.431, "Ge": 5.658, "GaP": 5.4505, "GaAs": 5.653, "InP": 5.869, "InAs": 6.0583, "ZnS": 5.420, "CdTe": 6.482}
+       "NaCl": 8.97, "ZnO": 3.35, "ZnSe": 2.67, "ZnTe": 2.25, "InP": 1.34, "InAs": 0.356, "CdTe": 1.517, "InSb": 0.17}
+CELL = {"C": 3.567, "Si": 5.431, "Ge": 5.658, "GaP": 5.4505, "GaAs": 5.653, "InP": 5.869, "InAs": 6.0583, "ZnS": 5.420, "CdTe": 6.482, "InSb": 6.479}
 LOOK = {"C": "#F3F6F8", "ZnS": "#FFFFFF", "GaP": "#E8923A", "Si": "#8A93A0"}      # drawn colours, no measurement
 ELECTRON, HOLE = "#1D4ED8", "#BE123C"
 MINUS_SIGN = "\N{MINUS SIGN}"
@@ -72,6 +72,33 @@ def visible(nm):
             t = (nm - a) / (b - a)
             return "#" + "".join(f"{round(255 * (p + t * (q - p))):02X}" for p, q in zip(first, last, strict=True))
     raise ValueError(f"{nm} nm is not visible")
+
+
+WAVES = np.arange(380, 781, 2.0)                                        # nm
+
+
+def _bell(m, a, b):
+    return np.exp(-0.5 * ((WAVES - m) / np.where(WAVES < m, a, b)) ** 2)
+
+
+# The eye: the fit of Wyman, Sloan and Shirley (2013) to the table of the CIE for 2 degrees, as in figs/P5/_p5_09.py
+EYE = np.array([1.056 * _bell(599.8, 37.9, 31.0) + 0.362 * _bell(442.0, 16.0, 26.7) - 0.065 * _bell(501.1, 20.4, 26.2),
+                0.821 * _bell(568.8, 46.9, 40.5) + 0.286 * _bell(530.9, 16.3, 31.1),
+                1.217 * _bell(437.0, 11.8, 36.0) + 0.681 * _bell(459.0, 26.0, 13.8)])
+SCREEN = np.array([[3.2406, -1.5372, -0.4986], [-0.9689, 1.8758, 0.0415], [0.0557, -0.2040, 1.0570]])
+
+
+def passes(nm, soft=6.0):
+    """The share of the light that a solid with its edge at nm lets pass, on WAVES: a step, a little soft."""
+    return 1 / (1 + np.exp(-(WAVES - nm) / soft))
+
+
+def look(share):
+    """The computed colour of a light with these shares on a screen. White is a light with the same energy at every wavelength."""
+    v = SCREEN @ ((EYE * share).sum(axis=1) / EYE.sum(axis=1))
+    v = np.clip(v / (SCREEN @ np.ones(3)), 0, 1)
+    v = np.where(v <= 0.0031308, 12.92 * v, 1.055 * np.power(v, 1 / 2.4) - 0.055)
+    return "#" + "".join(f"{round(255 * x):02X}" for x in v)
 
 
 def rainbow(c, f, y0, y1, a=400, b=700, step=5, pale=0.0):
@@ -181,6 +208,7 @@ __all__ = [
     "MINUS_SIGN",
     "PLUS",
     "SECOND",
+    "WAVES",
     "K",
     "axis",
     "card",
@@ -188,11 +216,14 @@ __all__ = [
     "edge",
     "factor",
     "figure",
+    "look",
+    "lump",
     "math",
     "net",
     "note",
     "np",
     "page",
+    "passes",
     "pl",
     "rainbow",
     "rungs",
