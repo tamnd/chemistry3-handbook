@@ -34,7 +34,7 @@ def download(folder):
 
 
 def cells(row):
-    return [re.sub(r"\s+", "", re.sub("<[^>]+>", "", x)).replace("−", "-").replace("–", "-") for x in re.findall(r"<td.*?</td>", row, re.DOTALL)]
+    return [re.sub(r"\s+", "", re.sub("<[^>]+>", "", x)).replace("−", "-").replace("\u2013", "-") for x in re.findall(r"<td.*?</td>", row, re.DOTALL)]
 
 
 def places(text):
