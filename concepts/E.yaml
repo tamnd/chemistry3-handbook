@@ -633,7 +633,7 @@
   term:
     en: myoglobin
     vi: myoglobin
-  home: E3/08-colour/01-one-ring-four-colours
+  home: E3/08-colour-on-the-plate/01-one-ring-four-colours
   prerequisites: [protein]
 - id: anthocyanin
   term:
@@ -641,7 +641,7 @@
     vi: anthocyanin
   forms:
     en: [anthocyanins]
-  home: E3/08-colour/03-red-violet-blue-yellow
+  home: E3/08-colour-on-the-plate/03-red-violet-blue-yellow
   prerequisites: [chromophore]
 - id: carotenoid
   term:
@@ -649,7 +649,7 @@
     vi: carotenoid
   forms:
     en: [carotenoids]
-  home: E3/08-colour/04-orange-that-loves-fat
+  home: E3/08-colour-on-the-plate/04-orange-that-loves-fat
   prerequisites: [chromophore]
 - id: flavour
   term:
