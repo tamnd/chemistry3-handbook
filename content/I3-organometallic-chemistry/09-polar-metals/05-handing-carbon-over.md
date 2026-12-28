@@ -53,7 +53,7 @@ For magnesium and zinc it is $118 \times 0.34 = 40$ kJ/mol. For lithium and magn
 
 Do not carry the formula too far. It is rough, P1 warned you of arguments that hang on a tenth, and it knows nothing about bridges, solvents and salts that fall out as solids. Between aluminium (1.61) and zinc (1.65) it gives 5 kJ/mol, and that decides nothing.
 
-*Mind the row.* A carbon group can also go to a metal of the later chapters. Nickel and palladium have larger electronegativities than zinc, so the river flows that way too. This is the beginning of a large part of modern synthesis: magnesium, zinc, tin or boron holds the carbon group ready, and palladium takes it over. How palladium then joins two groups is the subject of Chapter 13.
+*Mind the row.* A carbon group can also go to a metal of the later chapters. Nickel and palladium have larger electronegativities than zinc, so the river flows that way too. This is the beginning of a large part of modern synthesis: magnesium, zinc, tin or boron holds the carbon group ready, and palladium takes it over [@wikipediatransmetalation2026]. How palladium then joins two groups is the subject of Chapter 13.
 
 ## The quiet end of the scale {#sec:slk-quiet}
 
