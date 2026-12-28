@@ -65,7 +65,7 @@ The air has 25 °C, and it holds half of the water vapour that it can hold. The 
 *The crowd.* Water at 25 °C has a vapour pressure of 3.17 kPa [@iapws1992]. Half of it is 1.58 kPa of 101.3, a share of 0.0156. The rest is dry air with 78.1 percent nitrogen and 20.9 percent oxygen.
 
 *The rates.* For each partner take the constant times its share.
-$$ \ce{N2}{:}\ 2.60 \times 0.769 = 2.00, \qquad \ce{O2}{:}\ 4.05 \times 0.206 = 0.83, \qquad \ce{H2O}{:}\ 22 \times 0.0156 = 0.34. $$
+$$ \ce{N2}{:}\ \qty{2.60}{} \times \qty{0.769}{} = \qty{2.00}{}, \qquad \ce{O2}{:}\ \qty{4.05}{} \times \qty{0.206}{} = \qty{0.83}{}, \qquad \ce{H2O}{:}\ 22 \times \qty{0.0156}{} = \qty{0.34}{}. $$
 The sum is 3.17. (All in units of $10^{-11}$, before the number of molecules comes in.)
 
 *The shares.* Nitrogen 63 percent, oxygen 26 percent, water 10.8 percent.
@@ -101,7 +101,7 @@ From light to a clean air, in four steps. The numbers are for 305 nm, at the gro
 :::
 
 And then? The radical takes a hydrogen atom from methane, or it gives its oxygen to carbon monoxide. E2 calls it the gas that cleans (@sec:atm-one-missing). We can test one of its numbers. Take air with 100 ppb of carbon monoxide, which is our choice, and with 1.9 ppm of methane, the value of E2. With the measured constants $2.4\times 10^{-13}$ and $6.3\times 10^{-15}$ [@demore1997] the radical is lost by
-$$ \qty{2.4e-13}{} \times \qty{2.46e12}{} + \qty{6.3e-15}{} \times \qty{4.7e13}{} = 0.59 + 0.29 = 0.88 $$
+$$ \qty{2.4e-13}{} \times \qty{2.46e12}{} + \qty{6.3e-15}{} \times \qty{4.7e13}{} = \qty{0.59}{} + \qty{0.29}{} = \qty{0.88}{} $$
 in each second. So it lasts about one second. That is the "about a second" of E2, which came by another road. Two of three radicals go to carbon monoxide, and one to methane.
 
 How many are born in a second? With 40 ppb of ozone, $J = 3.3\times 10^{-5}$ s⁻¹ and the 10.8 percent it is seven million in each cubic centimetre, at noon with the Sun straight above. Seven million born in each second, and each one lives for a second: so some millions are there at noon. The mean over the globe, over day and night, is one million [@naik2013]. The sum fits as well as it can.
